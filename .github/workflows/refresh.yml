@@ -70,11 +70,16 @@ jobs:
             sleep 3
           done
           warp-cli --accept-tos status || true
-          warp-cli --accept-tos settings | grep -i protocol || true
+          SETTINGS=$(warp-cli --accept-tos settings || true)
+          echo "$SETTINGS" | grep -i protocol || true
           TRACE=$(curl -fsS --max-time 20 https://www.cloudflare.com/cdn-cgi/trace || true)
           echo "$TRACE" | grep -E '^(warp|ip|loc)=' || true
+          if ! echo "$SETTINGS" | grep -i 'protocol' | grep -qi 'masque'; then
+            echo "::error::tunnel protocol is not MASQUE (QUIC/HTTP3) — no fallback allowed"
+            exit 1
+          fi
           if [ "$CONNECTED" = "1" ] && echo "$TRACE" | grep -q 'warp=on'; then
-            echo "WARP tunnel active (MASQUE)"
+            echo "WARP tunnel active over MASQUE (QUIC/HTTP3)"
           else
             echo "::error::WARP tunnel not active after retries (status Connected=$CONNECTED, trace: $(echo "$TRACE" | grep '^warp=' || echo none))"
             exit 1
