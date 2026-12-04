@@ -58,6 +58,7 @@ from email.utils import parsedate_to_datetime
 import httpx
 from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
+from urllib.parse import urljoin
 
 try:
     import hishel
@@ -75,6 +76,7 @@ FEED_URL = 'https://www.voachinese.com/z/1739（改為爬取列表頁，唔用 R
 LICENSE = 'Public domain（僅限 VOA 原創內容）'
 LICENSE_NOTE = 'VOA 原創報導屬美國公共領域（public domain）；AP、路透社、AFP 等第三方通訊社素材除外，本轉載只轉文字。'
 PUBLIC_FUND_NOTE = 'VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.'
+NO_IMAGES = False
 FETCH_FULLTEXT = False
 LOAD_ARTICLE_PAGE = True
 OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'voachinese' + ".xml")
@@ -298,6 +300,9 @@ def _pick_content_node(soup):
 
 
 def _extract_content_html(soup):
+    if NO_IMAGES:
+        for img_tag in soup.find_all("img"):
+            img_tag.decompose()
     node = _pick_content_node(_clean_soup_for_content(soup))
     paras = []
     seen_srcs = set()
@@ -406,7 +411,7 @@ async def fetch_article_page(client, url):
     author = _og_text(soup, "article:author")
     published = _extract_published(soup, url)
     body = _extract_content_html(soup)
-    if "<img" not in body:
+    if not NO_IMAGES and "<img" not in body:
         og_image = _og_text(soup, "og:image")
         if og_image:
             body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
@@ -437,6 +442,12 @@ async def process_item(client, item):
 async def optimize_item_images(client, item):
     body = item["content_html"]
     if not body:
+        return
+    if NO_IMAGES:
+        soup = BeautifulSoup(body, "lxml")
+        for img_tag in soup.find_all("img"):
+            img_tag.decompose()
+        item["content_html"] = str(soup)
         return
     soup = BeautifulSoup(body, "lxml")
     semaphore = asyncio.Semaphore(4)
@@ -632,10 +643,7 @@ def _og_text(soup, prop):
 def _absolutize(href, page_url):
     if href.startswith("//"):
         return "https:" + href
-    if href.startswith("/"):
-        origin = re.match(r"^(https?://[^/]+)", page_url)
-        return origin.group(1) + href if origin else href
-    return href
+    return urljoin(page_url, href)
 
 
 async def fetch_items(client):

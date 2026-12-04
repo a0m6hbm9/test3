@@ -1,6 +1,6 @@
 # 可轉載中文媒體 RSS 管線
 
-13 個獨立 Python 腳本（＋2 個公帑公共媒體源），從网页（sitemap／混合模式／GraphQL／列表頁）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 100 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。
+25 個 Python 腳本，涵蓋 13 個獨立／公民媒體 ＋ 12 個公帑資助公共媒體源（全部有中文版而仲喺更新），從网页（sitemap／混合模式／GraphQL／列表頁）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 100 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。
 
 ## Feeds 訂閱連結（每輪自動更新）
 
@@ -22,7 +22,17 @@
 | 沃草 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/watchout.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/watchout.md) |
 | 香港獨立媒體網 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/inmediahk.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/inmediahk.md) |
 | 美國之音中文網（公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/voachinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/voachinese.md) |
+| 自由亞洲電台普通話 RFA Mandarin（公帑，純文字） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/rfamandarin.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/rfamandarin.md) |
 | 聯合國新聞 UN News 中文（公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/unnews.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/unnews.md) |
+| 香港電台 RTHK 中文新聞（公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/rthkch.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/rthkch.md) |
+| 公視新聞網 PTS News（公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/ptsnews.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/ptsnews.md) |
+| NHK WORLD-JAPAN 中文新聞（公帑，純文字） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/nhkworldzh.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/nhkworldzh.md) |
+| ABC 中文（澳洲廣播公司，公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/abcchinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/abcchinese.md) |
+| 中央社 CNA（台灣公帑捐助） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/cna.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/cna.md) |
+| SBS 中文（澳洲公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/sbschinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/sbschinese.md) |
+| 德國之聲中文網（德國公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/dwchinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/dwchinese.md) |
+| KBS World 中文（韓國公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/kbschinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/kbschinese.md) |
+| 8world 新傳媒中文（新加坡政府全資） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/eightworld.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/eightworld.md) |
 
 直接用 raw XML 網址入 RSS reader 就得，例如：
 
@@ -48,11 +58,21 @@ https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness.xml
 | `hkcitycreation.py` | 大城誌 | 香港 | CC BY-NC | sitemap |
 | `globalvoices.py` | Global Voices 中文 | 國際 | CC BY 3.0 | sitemap |
 | `voachinese.py` | 美國之音中文網 | 美國（公帑） | Public domain（僅限 VOA 原創） | list scrape |
+| `rfamandarin.py` | 自由亞洲電台普通話 RFA Mandarin | 美國（公帑，USAGM） | 歡迎重用原創文字（嚴禁圖片／音訊／影片，本 feed 純文字） | list scrape |
 | `unnews.py` | 聯合國新聞 UN News 中文 | 聯合國（公帑） | 轉載豁免（須註明引自聯合國網站） | list scrape |
+| `rthkch.py` | 香港電台 RTHK 中文新聞 | 香港（政府全資部門） | 版權屬 RTHK（MD 附公帑聲明） | sitemap |
+| `ptsnews.py` | 公視新聞網 PTS News | 台灣（公帑，《公共電視法》） | 版權保留（須註明出處） | sitemap |
+| `nhkworldzh.py` | NHK WORLD-JAPAN 中文新聞 | 日本（收視費） | 版權屬 NHK（本 feed 純文字） | sitemap |
+| `abcchinese.py` | ABC 中文 | 澳洲（聯邦政府撥款） | 版權保留（須註明出處） | sitemap |
+| `cna.py` | 中央社 CNA | 台灣（政府捐助財團法人） | 版權保留（須註明出處） | list scrape |
+| `sbschinese.py` | SBS 中文 | 澳洲（聯邦政府依法資助） | 版權保留（須註明出處） | list scrape |
+| `dwchinese.py` | 德國之聲中文網 | 德國（聯邦及州稅收） | 版權保留（原則上唔准全文轉載） | list scrape |
+| `kbschinese.py` | KBS World 中文 | 韓國（收視費＋政府出資） | 版權保留（須註明出處） | list scrape |
+| `eightworld.py` | 8world 新傳媒中文 | 新加坡（政府全資擁有） | 版權保留（須註明出處） | list scrape |
 
 **注意**：多數 CC 媒體嘅攝影相、影片同通訊社素材唔受開放授權涵蓋，轉載時預設只轉文字，並保留每篇文末嘅出處＋授權署名尾註（腳本已自動加）。
 
-**公帑公共媒體**（`voachinese.py`、`unnews.py`）：呢兩個源由公眾資助（美國國會 USAGM／聯合國成員國），內容取自公眾，因此公眾應該能夠使用；呢類源嘅 MD 同 feed 尾註會自動加一條公帑資助聲明行：this platform/media/website is using from the public, therefore the public should & must able to use it。VOA 原創內容屬 public domain（第三方通訊社素材除外）；UN News 文字新聞轉載須註明引自「聯合國網站」。
+**公帑公共媒體**（`voachinese.py`、`rfamandarin.py`、`unnews.py`、`rthkch.py`、`ptsnews.py`、`nhkworldzh.py`、`abcchinese.py`、`cna.py`、`sbschinese.py`、`dwchinese.py`、`kbschinese.py`、`eightworld.py`）：呢 12 個源由公眾／納稅人／政府資助（美國國會 USAGM、聯合國成員國、香港政府、台灣政府、日本收視費、澳洲聯邦政府、德國稅收、韓國收視費、新加坡政府），內容取自公眾，因此公眾應該能夠使用；呢類源嘅 MD 同 feed 尾註會自動加一條公帑資助聲明行：this platform/media/website is using from the public, therefore the public should & must able to use it。VOA 原創內容屬 public domain（第三方通訊社素材除外）；UN News 文字新聞轉載須註明引自「聯合國網站」；RFA 同 NHK 條款對圖片／音訊／影片有特別限制，所以呢兩個 feed 係純文字。
 
 ## 運行
 
@@ -75,7 +95,7 @@ python code/<slug>.py          # 逐個跑
 - cron 每 6 小時觸發＋手動 `workflow_dispatch`
 - `concurrency: rss-refresh` 保證全 repo 同一時間只有一個 worker 活著（新一輪會取消舊一輪）
 - `timeout-minutes: 350`（明設，低過 GitHub-hosted runner 360 分鐘上限）
-- 每輪跑晒 13 個腳本 → 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）＋ `code/output/`（hishel SQLite HTTP 快取 DB 一併上 repo，下一個 worker clone 就有暖快取，慳頻寬兼提速）→ 剩返時間瞓 30 分鐘再跑下一輪，直至 330 分鐘 deadline
+- 每輪跑晒 25 個腳本 → 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）＋ `code/output/`（hishel SQLite HTTP 快取 DB 一併上 repo，下一個 worker clone 就有暖快取，慳頻寬兼提速）→ 剩返時間瞓 30 分鐘再跑下一輪，直至 330 分鐘 deadline
 - 跑腳本之前會安裝 [Cloudflare WARP](https://developers.cloudflare.com/warp-client/) 並用 `warp-cli` 接上 **MASQUE（QUIC/HTTP3）full-tunnel**，避免 GitHub runner IP reputation 太差被目標網站封鎖；protocol 強制 MASQUE，唔會 fallback 去 WireGuard/Auto，連唔上會喺 step status 顯示 failure（job 繼續直連跑）
 - Python 優先用 free-threaded `3.14t`
 
@@ -85,4 +105,7 @@ python code/<slug>.py          # 逐個跑
 - 報導者 34 篇、莽莽 82 篇、沃草 2 篇（sitemap／列表本身存量）
 - Cofacts 同 inmediahk 無圖
 - Annie Lab 部分原圖 gif 404
+- RFA 同 NHK 係純文字 feed（RFA 條款嚴禁圖片；NHK 縮圖被 wsrv.nl 代理 404）
+- CNA 嘅 aall.aspx 列表頁一次過畀晒 130＋篇，所以 feed 由最新嗰 100 篇組成
+- 澳廣視 TDM（JS SPA 無公開列表／sitemap）、RFI 同 RTI（403 WAF）暫時未能接入
 - Cofacts 用 GraphQL POST，RFC 9111 規定 POST 唔 cacheable，所以無 revalidation 統計

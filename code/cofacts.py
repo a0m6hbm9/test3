@@ -58,6 +58,7 @@ from email.utils import parsedate_to_datetime
 import httpx
 from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
+from urllib.parse import urljoin
 
 try:
     import hishel
@@ -75,6 +76,7 @@ FEED_URL = 'https://api.cofacts.tw/graphql'
 LICENSE = 'CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）'
 LICENSE_NOTE = '須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。'
 PUBLIC_FUND_NOTE = ''
+NO_IMAGES = False
 FETCH_FULLTEXT = False
 LOAD_ARTICLE_PAGE = False
 OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'cofacts' + ".xml")
@@ -298,6 +300,9 @@ def _pick_content_node(soup):
 
 
 def _extract_content_html(soup):
+    if NO_IMAGES:
+        for img_tag in soup.find_all("img"):
+            img_tag.decompose()
     node = _pick_content_node(_clean_soup_for_content(soup))
     paras = []
     seen_srcs = set()
@@ -406,7 +411,7 @@ async def fetch_article_page(client, url):
     author = _og_text(soup, "article:author")
     published = _extract_published(soup, url)
     body = _extract_content_html(soup)
-    if "<img" not in body:
+    if not NO_IMAGES and "<img" not in body:
         og_image = _og_text(soup, "og:image")
         if og_image:
             body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
@@ -437,6 +442,12 @@ async def process_item(client, item):
 async def optimize_item_images(client, item):
     body = item["content_html"]
     if not body:
+        return
+    if NO_IMAGES:
+        soup = BeautifulSoup(body, "lxml")
+        for img_tag in soup.find_all("img"):
+            img_tag.decompose()
+        item["content_html"] = str(soup)
         return
     soup = BeautifulSoup(body, "lxml")
     semaphore = asyncio.Semaphore(4)

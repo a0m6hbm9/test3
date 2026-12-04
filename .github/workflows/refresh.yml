@@ -93,7 +93,7 @@ jobs:
           GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
         run: |
           set -u
-          SCRIPTS="thewitness thecollectivehk factchecklab annielab tfc hkcitycreation mangmang mygopen globalvoices twreporter cofacts watchout voachinese unnews inmediahk"
+          SCRIPTS="thewitness thecollectivehk factchecklab annielab tfc hkcitycreation mangmang mygopen globalvoices twreporter cofacts watchout voachinese rfamandarin unnews inmediahk rthkch ptsnews nhkworldzh abcchinese cna sbschinese dwchinese kbschinese eightworld"
           DEADLINE=$((SECONDS + 330 * 60))
           ROUND=0
           while [ $SECONDS -lt $DEADLINE ]; do

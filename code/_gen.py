@@ -22,6 +22,7 @@ from email.utils import parsedate_to_datetime
 import httpx
 from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
+from urllib.parse import urljoin
 
 try:
     import hishel
@@ -39,6 +40,7 @@ FEED_URL = @@FEED_URL@@
 LICENSE = @@LICENSE@@
 LICENSE_NOTE = @@LICENSE_NOTE@@
 PUBLIC_FUND_NOTE = @@PUBLIC_FUND_NOTE@@
+NO_IMAGES = @@NO_IMAGES@@
 FETCH_FULLTEXT = @@FETCH_FULLTEXT@@
 LOAD_ARTICLE_PAGE = @@LOAD_ARTICLE_PAGE@@
 OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", @@SLUG@@ + ".xml")
@@ -262,6 +264,9 @@ def _pick_content_node(soup):
 
 
 def _extract_content_html(soup):
+    if NO_IMAGES:
+        for img_tag in soup.find_all("img"):
+            img_tag.decompose()
     node = _pick_content_node(_clean_soup_for_content(soup))
     paras = []
     seen_srcs = set()
@@ -370,7 +375,7 @@ async def fetch_article_page(client, url):
     author = _og_text(soup, "article:author")
     published = _extract_published(soup, url)
     body = _extract_content_html(soup)
-    if "<img" not in body:
+    if not NO_IMAGES and "<img" not in body:
         og_image = _og_text(soup, "og:image")
         if og_image:
             body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
@@ -401,6 +406,12 @@ async def process_item(client, item):
 async def optimize_item_images(client, item):
     body = item["content_html"]
     if not body:
+        return
+    if NO_IMAGES:
+        soup = BeautifulSoup(body, "lxml")
+        for img_tag in soup.find_all("img"):
+            img_tag.decompose()
+        item["content_html"] = str(soup)
         return
     soup = BeautifulSoup(body, "lxml")
     semaphore = asyncio.Semaphore(4)
@@ -785,10 +796,7 @@ EXCLUDE_KEYWORDS = @@EXCLUDE_KEYWORDS@@
 def _absolutize(href, page_url):
     if href.startswith("//"):
         return "https:" + href
-    if href.startswith("/"):
-        origin = re.match(r"^(https?://[^/]+)", page_url)
-        return origin.group(1) + href if origin else href
-    return href
+    return urljoin(page_url, href)
 
 
 def _collect_list_links(soup, page_url):
@@ -923,10 +931,7 @@ def _og_text(soup, prop):
 def _absolutize(href, page_url):
     if href.startswith("//"):
         return "https:" + href
-    if href.startswith("/"):
-        origin = re.match(r"^(https?://[^/]+)", page_url)
-        return origin.group(1) + href if origin else href
-    return href
+    return urljoin(page_url, href)
 
 
 async def fetch_items(client):
@@ -1184,6 +1189,35 @@ CONFIGS = [
         exclude_keywords=['/z/', '/p/', 'VOAapps', 'audio', 'embed'],
     ),
     dict(
+        slug='rfamandarin',
+        source='自由亞洲電台普通話 RFA Mandarin',
+        site='rfa.org',
+        source_url='https://www.rfa.org/mandarin/',
+        feed_url='https://www.rfa.org/mandarin/（改為爬取列表頁，唔用 RSS）',
+        license='歡迎重用 RFA 原創文字內容',
+        license_note='RFA 條款：歡迎重用原創文字，但嚴禁音訊、影片及圖片，因此本轉載只含文字；須附 RFA 指定致謝字句、原文網址，並保留文中所有超連結。',
+        public_fund_note='RFA 由美國國會撥款（USAGM）資助嘅非營利私營媒體，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        no_images=True,
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=[
+            'https://www.rfa.org/mandarin/',
+            'https://www.rfa.org/mandarin/yataibaodao',
+            'https://www.rfa.org/mandarin/xinwenkuaixun',
+            'https://www.rfa.org/mandarin/zhengzhi',
+            'https://www.rfa.org/mandarin/guoji',
+            'https://www.rfa.org/mandarin/shehui',
+            'https://www.rfa.org/mandarin/wenhua',
+            'https://www.rfa.org/mandarin/shangye/jingji',
+            'https://www.rfa.org/mandarin/shishi-hecha',
+            'https://www.rfa.org/mandarin/guandian/pinglun',
+        ],
+        link_pattern='rfa\\.org/mandarin/.+?/2\\d{3}/\\d{2}/\\d{2}/[^/?#]+/?$',
+        exclude_keywords=['/video/', '/podcasts', '/audio', '/duomeiti/', '/manhua/'],
+    ),
+    dict(
         slug='unnews',
         source='聯合國新聞 UN News（中文）',
         site='news.un.org',
@@ -1212,6 +1246,196 @@ CONFIGS = [
         timeout=25,
         default_items=100,
         mode='feed',
+    ),
+    dict(
+        slug='rthkch',
+        source='香港電台 RTHK 中文新聞',
+        site='news.rthk.hk',
+        source_url='https://news.rthk.hk/rthk/ch/',
+        feed_url='https://news.rthk.hk/sitemap.xml（改用 sitemap，唔用 RSS）',
+        license='版權屬香港電台（RTHK）所有',
+        license_note='香港電台係香港特區政府全資資助嘅公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='香港電台（RTHK）由香港納稅人公帑全資資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=False,
+        timeout=90,
+        default_items=100,
+        mode='sitemap',
+        sitemap_urls=['https://news.rthk.hk/sitemap.xml'],
+        sitemap_child_pattern='',
+        link_pattern='news\\.rthk\\.hk/rthk/ch/component/k2/\\d+-2\\d{7}\\.htm',
+        exclude_keywords=[],
+        max_sitemap_files=2,
+    ),
+    dict(
+        slug='ptsnews',
+        source='公視新聞網 PTS News',
+        site='news.pts.org.tw',
+        source_url='https://news.pts.org.tw/',
+        feed_url='https://news.pts.org.tw/xml/sitemap.xml（改用 Google News sitemap）',
+        license='版權屬公共電視文化事業基金會（公視）',
+        license_note='公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。',
+        public_fund_note='公視由台灣納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='sitemap',
+        sitemap_urls=['https://news.pts.org.tw/xml/sitemap.xml'],
+        sitemap_child_pattern='',
+        link_pattern='news\\.pts\\.org\\.tw/article/\\d+',
+        exclude_keywords=[],
+        max_sitemap_files=2,
+    ),
+    dict(
+        slug='nhkworldzh',
+        source='NHK WORLD-JAPAN 中文新聞',
+        site='www3.nhk.or.jp',
+        source_url='https://www3.nhk.or.jp/nhkworld/zh/',
+        feed_url='https://www3.nhk.or.jp/nhkworld/data/zh/news/sitemap.xml（改用 sitemap）',
+        license='版權屬日本放送協會（NHK）',
+        license_note='NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。',
+        public_fund_note='NHK 由日本國民收視費（公帑性質）資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        no_images=True,
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='sitemap',
+        sitemap_urls=[
+            'https://www3.nhk.or.jp/nhkworld/data/zh/news/sitemap.xml',
+            'https://www3.nhk.or.jp/nhkworld/data/zt/news/sitemap.xml',
+        ],
+        sitemap_child_pattern='',
+        link_pattern='nhk\\.or\\.jp/nhkworld/(zh|zt)/news/\\d{8}',
+        exclude_keywords=[],
+        max_sitemap_files=4,
+    ),
+    dict(
+        slug='abcchinese',
+        source='ABC 中文（澳洲廣播公司）',
+        site='abc.net.au',
+        source_url='https://www.abc.net.au/news/chinese',
+        feed_url='https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（改用 sitemap）',
+        license='版權屬澳洲廣播公司（ABC）',
+        license_note='ABC 由澳洲聯邦政府撥款資助；須註明出處 ABC 中文並附原文連結。',
+        public_fund_note='ABC 由澳洲納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=False,
+        timeout=60,
+        default_items=100,
+        mode='sitemap',
+        sitemap_urls=['https://www.abc.net.au/sitemaps/sitemap-index.xml.gz'],
+        sitemap_child_pattern='chinese',
+        link_pattern='abc\\.net\\.au/chinese/2\\d{3}-\\d{2}-\\d{2}/',
+        exclude_keywords=[],
+        max_sitemap_files=3,
+    ),
+    dict(
+        slug='cna',
+        source='中央社 CNA 全球書面語新聞',
+        site='cna.com.tw',
+        source_url='https://www.cna.com.tw/',
+        feed_url='https://www.cna.com.tw/list/aall.aspx（改為爬取列表頁）',
+        license='版權屬中央通訊社（中央社 CNA）',
+        license_note='中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。',
+        public_fund_note='中央社由台灣政府（公帑）捐助營運，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://www.cna.com.tw/list/aall.aspx'],
+        link_pattern='cna\\.com\\.tw/news/[a-z]+/2\\d{10,}\\.aspx',
+        exclude_keywords=['/list/', '/topic/', 'newsletter'],
+    ),
+    dict(
+        slug='sbschinese',
+        source='SBS 中文（澳洲特別廣播服務）',
+        site='sbs.com.au',
+        source_url='https://www.sbs.com.au/language/chinese/zh-hant',
+        feed_url='https://www.sbs.com.au/language/chinese/zh-hant/topic/news（改為爬取列表頁）',
+        license='版權屬澳洲特別廣播服務公司（SBS）',
+        license_note='SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。',
+        public_fund_note='SBS 由澳洲納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=False,
+        timeout=40,
+        default_items=100,
+        mode='list',
+        list_urls=[
+            'https://www.sbs.com.au/language/chinese/zh-hant/topic/news',
+            'https://www.sbs.com.au/language/chinese/zh-hans/topic/news',
+            'https://www.sbs.com.au/language/chinese/zh-hant',
+            'https://www.sbs.com.au/language/chinese/zh-hans',
+        ],
+        link_pattern='sbs\\.com\\.au/language/chinese/(zh-hant|zh-hans)/article/',
+        exclude_keywords=['podcast-episode', '/listen', '/watch', 'collection'],
+    ),
+    dict(
+        slug='dwchinese',
+        source='德國之聲中文網 Deutsche Welle 中文',
+        site='dw.com',
+        source_url='https://www.dw.com/zh-hant/',
+        feed_url='https://www.dw.com/zh-hant/（改為爬取列表頁）',
+        license='版權屬德國之聲（Deutsche Welle）',
+        license_note='DW 由德國聯邦政府及各州稅收資助；DW 條款原則上唔准全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。',
+        public_fund_note='DW 由德國納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://www.dw.com/zh-hant/'],
+        link_pattern='dw\\.com/zh-hant/.+/a-\\d+',
+        exclude_keywords=['/suche', '/mediathek', '/av-'],
+    ),
+    dict(
+        slug='kbschinese',
+        source='KBS World 韓國廣播公司中文新聞',
+        site='world.kbs.co.kr',
+        source_url='https://world.kbs.co.kr/chinese/index.htm',
+        feed_url='https://world.kbs.co.kr/service/news_list.htm?lang=c（改為爬取列表頁）',
+        license='版權屬韓國廣播公司（KBS）',
+        license_note='KBS 依韓國《廣播法》由收視費及政府出資資助；須註明出處 KBS World 並附原文連結。',
+        public_fund_note='KBS 由韓國國民收視費（公帑性質）資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=[
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=latestnews',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=issues',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=northkorea',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=business',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=culture',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=lifestyle',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=history',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=people',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=travel',
+        ],
+        link_pattern='kbs\\.co\\.kr/service/news_view\\.htm\\?lang=c&Seq_Code=\\d+',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='eightworld',
+        source='8world 新傳媒中文新聞',
+        site='8world.com',
+        source_url='https://www.8world.com/',
+        feed_url='https://www.8world.com/singapore（改為爬取列表頁）',
+        license='版權屬新傳媒私人有限公司（Mediacorp）',
+        license_note='新傳媒係新加坡政府全資擁有（淡馬錫控股）嘅媒體集團；須註明出處 8world 並附原文連結。',
+        public_fund_note='新傳媒（8world）由新加坡政府全資擁有，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=False,
+        timeout=40,
+        default_items=100,
+        mode='list',
+        list_urls=[
+            'https://www.8world.com/singapore',
+            'https://www.8world.com/world',
+            'https://www.8world.com/malaysia',
+            'https://www.8world.com/asia',
+            'https://www.8world.com/china',
+            'https://www.8world.com/business',
+            'https://www.8world.com/sports',
+            'https://www.8world.com/lifestyle',
+            'https://www.8world.com/entertainment',
+        ],
+        link_pattern='8world\\.com/[a-z-]+/[^/"\\s]+-\\d+$',
+        exclude_keywords=['/watch/', '/topic/', '/in-depth/', 'vibes', 'soyoung'],
     ),
 ]
 
@@ -1313,6 +1537,7 @@ def render(cfg):
     out = out.replace("@@LICENSE@@", py_literal(cfg["license"]))
     out = out.replace("@@LICENSE_NOTE@@", py_literal(cfg["license_note"]))
     out = out.replace("@@PUBLIC_FUND_NOTE@@", py_literal(cfg.get("public_fund_note", "")))
+    out = out.replace("@@NO_IMAGES@@", repr(bool(cfg.get("no_images", False))))
     out = out.replace("@@FETCH_FULLTEXT@@", repr(cfg["fetch_fulltext"]))
     out = out.replace("@@LOAD_ARTICLE_PAGE@@", repr(load_page))
     out = out.replace("@@SLUG@@", py_literal(cfg["slug"]))
