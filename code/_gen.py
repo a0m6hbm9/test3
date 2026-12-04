@@ -12,6 +12,7 @@ import os
 import random
 import re
 import signal
+import sqlite3
 import sys
 import sysconfig
 import threading
@@ -47,6 +48,7 @@ OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__fil
 OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", @@SLUG@@ + ".md")
 LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", @@SLUG@@ + ".log"))
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", @@SLUG@@ + ".httpcache")
+STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", @@SLUG@@ + ".state.sqlite3")
 
 MAX_ITEMS = int(os.environ.get("MAX_ITEMS", @@DEFAULT_ITEMS@@))
 TIMEOUT = float(os.environ.get("TIMEOUT", @@TIMEOUT@@))
@@ -568,16 +570,19 @@ def build_markdown(items):
             body = "<p>" + it["summary"] + "</p>"
         if body:
             soup = BeautifulSoup(body, "lxml")
-            paragraphs = [p.get_text(" ", strip=True) for p in soup.find_all("p")]
-            paragraphs = [p for p in paragraphs if p]
-            if paragraphs:
-                lines.append("")
-                lines.extend(paragraphs)
-            for img in soup.find_all("img"):
-                img_src = (img.get("src") or "").strip()
-                if img_src.startswith("http"):
-                    lines.append("")
-                    lines.append("![圖片](" + img_src + ")")
+            for el in soup.find_all(["p", "img"]):
+                if getattr(el, "name", "") == "img":
+                    img_src = (el.get("src") or el.get("data-src") or "").strip()
+                    if img_src.startswith("//"):
+                        img_src = "https:" + img_src
+                    if img_src.startswith("http"):
+                        lines.append("")
+                        lines.append("![圖片](" + img_src + ")")
+                else:
+                    text = el.get_text(" ", strip=True)
+                    if text:
+                        lines.append("")
+                        lines.append(text)
         lines.append("")
         lines.append("> 原文出處：[" + it["title"] + "](" + it["link"] + ")｜授權：" + LICENSE)
         lines.append("")
@@ -590,6 +595,45 @@ def atomic_write(path, text):
     with open(tmp, "w", encoding="utf-8") as handle:
         handle.write(text)
     os.replace(tmp, path)
+
+
+STATE_SCHEMA = "CREATE TABLE IF NOT EXISTS processed (url TEXT PRIMARY KEY, title TEXT, first_seen TEXT)"
+
+
+def state_load_seen():
+    try:
+        os.makedirs(os.path.dirname(STATE_DB), exist_ok=True)
+        conn = sqlite3.connect(STATE_DB)
+        try:
+            conn.execute(STATE_SCHEMA)
+            rows = conn.execute("SELECT url FROM processed").fetchall()
+        finally:
+            conn.close()
+        return {row[0] for row in rows}
+    except Exception:
+        return set()
+
+
+def state_mark_processed(pairs):
+    if not pairs:
+        return
+    try:
+        os.makedirs(os.path.dirname(STATE_DB), exist_ok=True)
+        conn = sqlite3.connect(STATE_DB)
+        try:
+            with conn:
+                conn.execute(STATE_SCHEMA)
+                conn.executemany(
+                    "INSERT OR IGNORE INTO processed (url, title, first_seen) VALUES (?, ?, ?)",
+                    [
+                        (url, title[:200], datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
+                        for url, title in pairs
+                    ],
+                )
+        finally:
+            conn.close()
+    except Exception as exc:
+        log("⚠️", f"狀態 DB 寫入失敗（照樣繼續）：{type(exc).__name__}: {exc}")
 
 
 @@FETCH_ITEMS@@
@@ -626,7 +670,14 @@ def main():
         if not items:
             log("❌", "完全抓唔到任何文章，不寫出檔案")
             return 2
-        items = items[:MAX_ITEMS]
+        seen_urls = state_load_seen()
+        if len(items) > MAX_ITEMS and seen_urls:
+            unseen = [it for it in items if it["link"] not in seen_urls]
+            known = [it for it in items if it["link"] in seen_urls]
+            log("🗂️", f"狀態 DB：{len(unseen)} 篇未處理過優先，{len(known)} 篇已見過補位")
+            items = (unseen + known)[:MAX_ITEMS]
+        else:
+            items = items[:MAX_ITEMS]
         log("✅", f"共取得 {len(items)} 篇文章")
         workers = worker_count(len(items))
         if workers > 1:
@@ -644,6 +695,10 @@ def main():
         log("💾", f"已寫入 {OUTPUT_FILE}（{size} bytes）")
         log("💾", f"已寫入 {OUTPUT_MD}（{os.path.getsize(OUTPUT_MD)} bytes）")
         print_image_stats(IMAGE_RECORDS, IMAGE_FAILURES)
+        failed_links = {f.get("url") for f in IMAGE_FAILURES}
+        done_items = [it for it in items if it["link"] not in failed_links]
+        state_mark_processed([(it["link"], it["title"]) for it in done_items])
+        log("🗂️", f"狀態 DB 已更新：{len(done_items)} 篇標記為已處理（失敗嘅留返下輪重試）")
         log("♻️", f"HTTP 快取：條件式 revalidate {COUNTERS['http_revalidated']} 次（304 用返快取 body），直接命中 {COUNTERS['http_from_cache']} 次")
         log("🏁", f"完成：{len(items)} 篇文章，共用 {elapsed:.1f} 秒")
         return 0
@@ -702,6 +757,73 @@ async def fetch_items(client):
         published = _parse_date(node.get("createdAt") or "")
         items.append(_item(title, link, published, "Cofacts 真的假的（社群查核資料）", paragraphs, first_line[:200]))
     return items
+'''
+
+TDM_FETCH_ITEMS = '''TDM_API = "https://www.tdm.com.mo/api/v1.0/news"
+TDM_BASE_PARAMS = {"IsShowSevenDay": "true", "Slug": "news_list", "Type": "immediately_all", "PreRecordAd": "5"}
+TDM_PAGE_SIZE = 25
+
+
+def _parse_tdm_date(raw):
+    try:
+        return datetime.strptime((raw or "").strip(), "%m/%d/%Y %H:%M:%S").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return _parse_date(raw)
+
+
+async def fetch_items(client):
+    items = []
+    seen_links = set()
+    page = 1
+    while page <= 8 and len(items) < MAX_ITEMS:
+        params = dict(TDM_BASE_PARAMS)
+        params["Page"] = str(page)
+        params["PageSize"] = str(TDM_PAGE_SIZE)
+        resp = await fetch_with_retry(client, TDM_API, params=params)
+        resp.raise_for_status()
+        payload = resp.json()
+        news_list = (payload.get("data") or {}).get("newsList") or []
+        got = 0
+        for group in news_list:
+            for node in (group.get("data") or []):
+                node_id = node.get("id")
+                title = (node.get("title") or "").strip()
+                body = (node.get("content") or "").strip()
+                if not node_id or not title or not body:
+                    continue
+                link = "https://www.tdm.com.mo/zh-hant/news/" + str(node_id)
+                if link in seen_links:
+                    continue
+                seen_links.add(link)
+                imgs = []
+                seen_src = set()
+                for im in (node.get("images") or []):
+                    src = (im.get("file") or "").strip()
+                    if src.startswith("http") and src not in seen_src:
+                        seen_src.add(src)
+                        imgs.append(src)
+                cover = (node.get("cover") or "").strip()
+                if cover.startswith("http") and cover not in seen_src:
+                    imgs.insert(0, cover)
+                img_html = "".join(
+                    '<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>' for src in imgs
+                )
+                body_html = (img_html + "<p>" + body + "</p>") if img_html else "<p>" + body + "</p>"
+                body_html = body_html.replace(chr(13) + chr(10), chr(10))
+                items.append(_item(
+                    title,
+                    link,
+                    _parse_tdm_date(node.get("date")),
+                    "澳廣視 TDM（澳門廣播電視）",
+                    body_html,
+                    "",
+                ))
+                got += 1
+        if got == 0:
+            break
+        page += 1
+    log("📡", f"TDM API 共取得 {len(items)} 篇文章（{page - 1} 頁）")
+    return items[:MAX_ITEMS]
 '''
 
 SITEMAP_FETCH_ITEMS = '''SITEMAP_URLS = @@SITEMAP_URLS@@
@@ -977,7 +1099,7 @@ CONFIGS = [
         license_note='須署名作者並附原文連結；第三方多媒體除外，本轉載 只轉載文字。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=['https://zht.globalvoices.org/wp-sitemap.xml'],
         sitemap_child_pattern='posttype-post',
@@ -995,7 +1117,7 @@ CONFIGS = [
         license_note='須標明出處《法庭線》；相片及影片版權保留，本轉載 只轉載文字。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='hybrid',
         list_urls=['https://thewitnesshk.com/'],
         link_pattern='thewitnesshk\\.com/.+/$',
@@ -1011,7 +1133,7 @@ CONFIGS = [
         license_note='須標明出處《集誌社》；相片及影片版權可能屬第三方，本轉載 只轉載文字。',
         fetch_fulltext=False,
         timeout=30,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=['https://thecollectivehk.com/wp-sitemap.xml'],
         sitemap_child_pattern='post-sitemap',
@@ -1029,7 +1151,7 @@ CONFIGS = [
         license_note='禁改作：轉載須一字不改、加上官方指定聲明句、附原文網址並保留所有參考資料。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=['https://www.factchecklab.org/sitemap.xml'],
         sitemap_child_pattern='sitemap-posts',
@@ -1047,7 +1169,7 @@ CONFIGS = [
         license_note='禁改作：須署名並附原文及授權連結。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=['https://annielab.org/wp-sitemap.xml'],
         sitemap_child_pattern='annielab\\.org/sitemap-1\\.xml',
@@ -1065,7 +1187,7 @@ CONFIGS = [
         license_note='須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='graphql',
     ),
     dict(
@@ -1078,7 +1200,7 @@ CONFIGS = [
         license_note='限非商業用途；須標明出處《大城誌》。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=['https://hkcitycreation.com/sitemap.xml'],
         sitemap_child_pattern='hkcitycreation\\.com/sitemap-1\\.xml',
@@ -1096,7 +1218,7 @@ CONFIGS = [
         license_note='限非商業＋禁改作；僅限正職記者文字及資料新聞，專欄、評論、攝影、圖表及影音除外；須標明《報導者》出處並附原文連結。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='hybrid',
         list_urls=['https://www.twreporter.org/'],
         link_pattern='twreporter\\.org/a/[A-Za-z0-9\\-]+',
@@ -1112,7 +1234,7 @@ CONFIGS = [
         license_note='限非商業＋禁改作；須署名作者及《莽莽》出處。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=['https://read.mangmang.run/sitemap.xml'],
         sitemap_child_pattern=None,
@@ -1130,7 +1252,7 @@ CONFIGS = [
         license_note='須載明出處及日期；商業用途及語料分析（包括非營利）均須事先向 MyGoPen 申請。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=['https://www.mygopen.com/sitemap.xml'],
         sitemap_child_pattern='sitemap\\.xml\\?page=',
@@ -1148,7 +1270,7 @@ CONFIGS = [
         license_note='須維持原意不可竄改，並清楚註明資料來源《台灣事實查核中心》。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=['https://tfc-taiwan.org.tw/sitemap.xml'],
         sitemap_child_pattern='post-sitemap',
@@ -1168,7 +1290,7 @@ CONFIGS = [
         license_note='限非商業＋相同方式分享；須署名《沃草》並附原文連結。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='watchout',
     ),
     dict(
@@ -1182,7 +1304,7 @@ CONFIGS = [
         public_fund_note='VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=100,
+        default_items=50,
         mode='list',
         list_urls=['https://www.voachinese.com/z/1739', 'https://www.voachinese.com/'],
         link_pattern='voachinese\\.com/a/.+\\.html',
@@ -1200,7 +1322,7 @@ CONFIGS = [
         no_images=True,
         fetch_fulltext=False,
         timeout=30,
-        default_items=100,
+        default_items=50,
         mode='list',
         list_urls=[
             'https://www.rfa.org/mandarin/',
@@ -1228,7 +1350,7 @@ CONFIGS = [
         public_fund_note='UN News 由聯合國成員國公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it。',
         fetch_fulltext=False,
         timeout=30,
-        default_items=100,
+        default_items=50,
         mode='list',
         list_urls=['https://news.un.org/zh/news', 'https://news.un.org/zh/news?page=1', 'https://news.un.org/zh/news?page=2', 'https://news.un.org/zh/features', 'https://www.un.org/zh/'],
         link_pattern='news\\.un\\.org/zh/story/2\\d{3}/\\d{2}/\\d+',
@@ -1244,7 +1366,7 @@ CONFIGS = [
         license_note='香港獨立媒體網無公開轉載政策；本 feed 僅供個人追蹤閱讀，公開轉載前須先聯絡該網取得授權；已附最完整署名。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=100,
+        default_items=50,
         mode='feed',
     ),
     dict(
@@ -1258,7 +1380,7 @@ CONFIGS = [
         public_fund_note='香港電台（RTHK）由香港納稅人公帑全資資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
         fetch_fulltext=False,
         timeout=90,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=['https://news.rthk.hk/sitemap.xml'],
         sitemap_child_pattern='',
@@ -1277,7 +1399,7 @@ CONFIGS = [
         public_fund_note='公視由台灣納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=['https://news.pts.org.tw/xml/sitemap.xml'],
         sitemap_child_pattern='',
@@ -1297,7 +1419,7 @@ CONFIGS = [
         no_images=True,
         fetch_fulltext=False,
         timeout=30,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=[
             'https://www3.nhk.or.jp/nhkworld/data/zh/news/sitemap.xml',
@@ -1319,7 +1441,7 @@ CONFIGS = [
         public_fund_note='ABC 由澳洲納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
         fetch_fulltext=False,
         timeout=60,
-        default_items=100,
+        default_items=50,
         mode='sitemap',
         sitemap_urls=['https://www.abc.net.au/sitemaps/sitemap-index.xml.gz'],
         sitemap_child_pattern='chinese',
@@ -1338,7 +1460,7 @@ CONFIGS = [
         public_fund_note='中央社由台灣政府（公帑）捐助營運，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=100,
+        default_items=50,
         mode='list',
         list_urls=['https://www.cna.com.tw/list/aall.aspx'],
         link_pattern='cna\\.com\\.tw/news/[a-z]+/2\\d{10,}\\.aspx',
@@ -1355,7 +1477,7 @@ CONFIGS = [
         public_fund_note='SBS 由澳洲納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
         fetch_fulltext=False,
         timeout=40,
-        default_items=100,
+        default_items=50,
         mode='list',
         list_urls=[
             'https://www.sbs.com.au/language/chinese/zh-hant/topic/news',
@@ -1377,7 +1499,7 @@ CONFIGS = [
         public_fund_note='DW 由德國納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=100,
+        default_items=50,
         mode='list',
         list_urls=['https://www.dw.com/zh-hant/'],
         link_pattern='dw\\.com/zh-hant/.+/a-\\d+',
@@ -1394,7 +1516,7 @@ CONFIGS = [
         public_fund_note='KBS 由韓國國民收視費（公帑性質）資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=100,
+        default_items=50,
         mode='list',
         list_urls=[
             'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=latestnews',
@@ -1421,7 +1543,7 @@ CONFIGS = [
         public_fund_note='新傳媒（8world）由新加坡政府全資擁有，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
         fetch_fulltext=False,
         timeout=40,
-        default_items=100,
+        default_items=50,
         mode='list',
         list_urls=[
             'https://www.8world.com/singapore',
@@ -1436,6 +1558,34 @@ CONFIGS = [
         ],
         link_pattern='8world\\.com/[a-z-]+/[^/"\\s]+-\\d+$',
         exclude_keywords=['/watch/', '/topic/', '/in-depth/', 'vibes', 'soyoung'],
+    ),
+    dict(
+        slug='bbcchinese',
+        source='BBC News 中文',
+        site='bbc.com',
+        source_url='https://www.bbc.com/zhongwen/trad',
+        feed_url='https://feeds.bbci.co.uk/zhongwen/trad/rss.xml',
+        license='版權屬英國廣播公司（BBC）',
+        license_note='BBC 內容受版權保護，須註明出處 BBC News 中文 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='BBC 由英國納稅人嘅電視牌照費（licence fee）公幣資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=True,
+        timeout=30,
+        default_items=50,
+        mode='feedpage',
+    ),
+    dict(
+        slug='tdm',
+        source='澳廣視 TDM 新聞（澳門廣播電視股份有限公司）',
+        site='tdm.com.mo',
+        source_url='https://www.tdm.com.mo/zh-hant/news',
+        feed_url='https://www.tdm.com.mo/api/v1.0/news（官方 JSON API）',
+        license='版權屬澳門廣播電視股份有限公司（TDM）',
+        license_note='TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='TDM 由澳門特別行政區政府主要出資（公帑資助），內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='tdm',
     ),
 ]
 
@@ -1452,6 +1602,10 @@ def make_docstring(cfg):
         how = "抓取網站 sitemap（非 feed）取得文章連結＋lastmod 排序，再逐篇抓文章頁（og:title／og:description／發布日期／作者＋完整全文）"
     elif mode == "hybrid":
         how = "混合模式：RSS feed＋網站列表頁攞文章連結，再逐篇抓文章頁（og:title／og:description／發布日期／作者＋完整全文）"
+    elif mode == "feedpage":
+        how = "feedpage 模式：官方 feed 只攞文章清單（feed 內文常係 summary），再逐篇抓文章頁取完整全文"
+    elif mode == "tdm":
+        how = "澳廣視 TDM 官方 JSON API（/api/v1.0/news）：直接取標題＋完整 HTML 內文＋圖片＋日期，免抓 SPA 頁面"
     else:
         how = f"抓取 RSS/ATOM feed：{cfg['feed_url']}"
     fulltext = "完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB"
@@ -1525,6 +1679,12 @@ def render(cfg):
         fetch = fetch.replace("@@HYBRID_LINK_PATTERN@@", py_literal(cfg["link_pattern"]))
         fetch = fetch.replace("@@EXCLUDE_KEYWORDS@@", py_literal(cfg["exclude_keywords"]))
         load_page = True
+    elif mode == "feedpage":
+        fetch = FEED_FETCH_ITEMS
+        load_page = True
+    elif mode == "tdm":
+        fetch = TDM_FETCH_ITEMS
+        load_page = False
     else:
         fetch = FEED_FETCH_ITEMS
         load_page = False

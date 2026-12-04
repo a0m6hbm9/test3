@@ -1,0 +1,309 @@
+🚀 12-04 09:01:45 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 09:01:47 │ feed 內有 10 篇文章
+✅ 12-04 09:01:47 │ 共取得 10 篇文章
+🧵 12-04 09:01:47 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 09:02:01 │ 圖片優化完成：共 20 張，20 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 09:02:01 │ 已寫入 /tmp/rss_sources/output/tfc.xml（83984 bytes）
+💾 12-04 09:02:01 │ 已寫入 /tmp/rss_sources/output/tfc.md（57892 bytes）
+📊 12-04 09:02:01 │ 圖片 20 張：原始 2.21 MB → 最終 0.78 MB，總共慳咗 1.43 MB（64.6%）
+📊 12-04 09:02:01 │ q=75 : 20 張（100.00%）
+🏁 12-04 09:02:01 │ 完成：10 篇文章，共用 15.8 秒
+🚀 12-04 09:02:55 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+🛑 12-04 09:02:55 │ 收到中斷訊號，結束
+🚀 12-04 10:25:43 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+🚀 12-04 10:25:43 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:25:44 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 10:25:45 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 10:25:45 │ sitemap 共搵到 1000 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 10:25:45 │ 共取得 100 篇文章
+🧵 12-04 10:25:45 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+📡 12-04 10:25:46 │ sitemap 共搵到 1000 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 10:25:46 │ 共取得 100 篇文章
+🧵 12-04 10:25:46 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 10:30:13 │ 圖片優化完成：共 378 張，370 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:30:13 │ 已寫入 /tmp/rss_sources/output/tfc.xml（713381 bytes）
+💾 12-04 10:30:13 │ 已寫入 /tmp/rss_sources/output/tfc.md（566465 bytes）
+📊 12-04 10:30:13 │ 圖片 370 張：原始 250.70 MB → 最終 12.58 MB，總共慳咗 238.13 MB（95.0%）
+📊 12-04 10:30:13 │ q=75 : 365 張（98.65%）
+📊 12-04 10:30:13 │ q=70 : 1 張（0.27%）
+📊 12-04 10:30:13 │ q=60 : 1 張（0.27%）
+📊 12-04 10:30:13 │ q=40 : 1 張（0.27%）
+📊 12-04 10:30:13 │ q=35 : 1 張（0.27%）
+📊 12-04 10:30:13 │ q=30 : 1 張（0.27%）
+ℹ️ 12-04 10:30:13 │ 非預設品質（非 q=75）圖片：共 5 張
+   12-04 10:30:13 │ #1 COVID-19 新冠肺炎專區 - 台灣事實查核中心 ─ q=30 ─ 90.5 KB ─ Fupload%2Fnode%2Ffield_blog_images%2F49645120251_ee9b0312bc_h.jpg&q=30
+   12-04 10:30:13 │ #2 【烏俄戰爭】親俄造謠者新手法：發布假查核報告來嫁禍烏克蘭 - 台灣事實查核中心 ─ q=40 ─ 100.0 KB ─ iginal%2Ffiles%2Fdrive_api%2F20220311_140709-oxh5VIRH7ZVaIuHC.png&q=40
+   12-04 10:30:13 │ #3 【烏俄戰爭】親俄造謠者新手法：發布假查核報告來嫁禍烏克蘭 - 台灣事實查核中心 ─ q=35 ─ 94.1 KB ─ iginal%2Ffiles%2Fdrive_api%2F20220311_140706-GTQ6RGa5Np4mokut.png&q=35
+   12-04 10:30:13 │ #4 【地圖尋寶】練習題_82 - 台灣事實查核中心 ─ q=60 ─ 98.0 KB ─ iginal%2Ffiles%2Fdrive_api%2F20210816_170430-d-I9xL4Rjhvj4ALK.png&q=60
+   12-04 10:30:13 │ #5 【地圖尋寶】練習題_83 - 台灣事實查核中心 ─ q=70 ─ 97.8 KB ─ iginal%2Ffiles%2Fdrive_api%2F20210816_170649-nsIXqwF-i54NnxDh.png&q=70
+⚠️ 12-04 10:30:13 │ 圖片失敗：共 8 張
+⚠️ 12-04 10:30:13 │ #1 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ontent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F02.jpg
+⚠️ 12-04 10:30:13 │ #2 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ tent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F06_0.jpg
+⚠️ 12-04 10:30:13 │ #3 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 7VoFPRiUtgXW-4s_0QLbgfSBk2r8exfoxIzPhM33bJcKZ2ZB0QK-RBdjRLq4
+⚠️ 12-04 10:30:13 │ #4 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 9sWlIfOda5tRHMFi2CEzgr_w7duVKDNoBCOluHpwa58DIJIIj2mrzQXhY_eQ
+⚠️ 12-04 10:30:13 │ #5 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ bSx9PRDlBooJjxuXItrQxfERkNxXWgya6k2i0SpEr77jI1NvARTpsoj84Ygf
+⚠️ 12-04 10:30:13 │ #6 【以圖搜圖】練習題_176 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ K_Npn6mxYNMjy0aXNFD1F48-K7lakwQHvKgk_fed4pEQqouKd6vMY6kpbar5
+⚠️ 12-04 10:30:13 │ #7 【以圖搜圖】練習題_177 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ K8OwDGc6us742LDv7xG59Ru-7l5pIUN4fCG66L7aN-orvCbitEn8uHWDFNsP
+⚠️ 12-04 10:30:13 │ #8 【地圖尋寶】練習題_86 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ d%2F1lHwEDdI-1G6i9yg4pttiFm0ciXn5ydON%2Fview%3Fusp%3Dsharing
+🏁 12-04 10:30:13 │ 完成：100 篇文章，共用 270.6 秒
+🖼️ 12-04 10:30:50 │ 圖片優化完成：共 378 張，370 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:30:50 │ 已寫入 /tmp/rss_sources/output/tfc.xml（712885 bytes）
+💾 12-04 10:30:50 │ 已寫入 /tmp/rss_sources/output/tfc.md（565931 bytes）
+📊 12-04 10:30:50 │ 圖片 370 張：原始 259.98 MB → 最終 13.09 MB，總共慳咗 246.89 MB（95.0%）
+📊 12-04 10:30:50 │ q=75 : 365 張（98.65%）
+📊 12-04 10:30:50 │ q=70 : 1 張（0.27%）
+📊 12-04 10:30:50 │ q=60 : 2 張（0.54%）
+📊 12-04 10:30:50 │ q=40 : 1 張（0.27%）
+📊 12-04 10:30:50 │ q=35 : 1 張（0.27%）
+ℹ️ 12-04 10:30:50 │ 非預設品質（非 q=75）圖片：共 5 張
+   12-04 10:30:50 │ #1 【烏俄戰爭】親俄造謠者新手法：發布假查核報告來嫁禍烏克蘭 - 台灣事實查核中心 ─ q=40 ─ 100.0 KB ─ iginal%2Ffiles%2Fdrive_api%2F20220311_140709-oxh5VIRH7ZVaIuHC.png&q=40
+   12-04 10:30:50 │ #2 【烏俄戰爭】親俄造謠者新手法：發布假查核報告來嫁禍烏克蘭 - 台灣事實查核中心 ─ q=35 ─ 94.1 KB ─ iginal%2Ffiles%2Fdrive_api%2F20220311_140706-GTQ6RGa5Np4mokut.png&q=35
+   12-04 10:30:50 │ #3 媒體素養 - 台灣事實查核中心 ─ q=60 ─ 95.5 KB ─ BC%9A%E8%BB%8D%E7%81%AB%E8%B7%B3%E8%9A%A4%E5%B8%82%E5%A0%B4fb.png&q=60
+   12-04 10:30:50 │ #4 【地圖尋寶】練習題_82 - 台灣事實查核中心 ─ q=60 ─ 98.0 KB ─ iginal%2Ffiles%2Fdrive_api%2F20210816_170430-d-I9xL4Rjhvj4ALK.png&q=60
+   12-04 10:30:50 │ #5 【地圖尋寶】練習題_83 - 台灣事實查核中心 ─ q=70 ─ 97.8 KB ─ iginal%2Ffiles%2Fdrive_api%2F20210816_170649-nsIXqwF-i54NnxDh.png&q=70
+⚠️ 12-04 10:30:50 │ 圖片失敗：共 8 張
+⚠️ 12-04 10:30:50 │ #1 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ontent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F02.jpg
+⚠️ 12-04 10:30:50 │ #2 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ tent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F06_0.jpg
+⚠️ 12-04 10:30:50 │ #3 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ bSx9PRDlBooJjxuXItrQxfERkNxXWgya6k2i0SpEr77jI1NvARTpsoj84Ygf
+⚠️ 12-04 10:30:50 │ #4 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 7VoFPRiUtgXW-4s_0QLbgfSBk2r8exfoxIzPhM33bJcKZ2ZB0QK-RBdjRLq4
+⚠️ 12-04 10:30:50 │ #5 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 9sWlIfOda5tRHMFi2CEzgr_w7duVKDNoBCOluHpwa58DIJIIj2mrzQXhY_eQ
+⚠️ 12-04 10:30:50 │ #6 【地圖尋寶】練習題_86 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ d%2F1lHwEDdI-1G6i9yg4pttiFm0ciXn5ydON%2Fview%3Fusp%3Dsharing
+⚠️ 12-04 10:30:50 │ #7 【以圖搜圖】練習題_176 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ K_Npn6mxYNMjy0aXNFD1F48-K7lakwQHvKgk_fed4pEQqouKd6vMY6kpbar5
+⚠️ 12-04 10:30:50 │ #8 【以圖搜圖】練習題_177 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ K8OwDGc6us742LDv7xG59Ru-7l5pIUN4fCG66L7aN-orvCbitEn8uHWDFNsP
+🏁 12-04 10:30:50 │ 完成：100 篇文章，共用 306.7 秒
+🚀 12-04 10:38:43 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:38:45 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 10:38:46 │ sitemap 共搵到 1000 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 10:38:46 │ 共取得 100 篇文章
+🧵 12-04 10:38:46 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 10:39:46 │ 圖片優化完成：共 378 張，370 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:39:46 │ 已寫入 /tmp/rss_sources/output/tfc.xml（711929 bytes）
+💾 12-04 10:39:46 │ 已寫入 /tmp/rss_sources/output/tfc.md（565013 bytes）
+📊 12-04 10:39:46 │ 圖片 370 張：原始 236.46 MB → 最終 12.67 MB，總共慳咗 223.78 MB（94.6%）
+📊 12-04 10:39:46 │ q=75 : 365 張（98.65%）
+📊 12-04 10:39:46 │ q=70 : 1 張（0.27%）
+📊 12-04 10:39:46 │ q=60 : 1 張（0.27%）
+📊 12-04 10:39:46 │ q=55 : 1 張（0.27%）
+📊 12-04 10:39:46 │ q=40 : 1 張（0.27%）
+📊 12-04 10:39:46 │ q=35 : 1 張（0.27%）
+ℹ️ 12-04 10:39:46 │ 非預設品質（非 q=75）圖片：共 5 張
+   12-04 10:39:46 │ #1 COVID-19 新冠肺炎專區 - 台灣事實查核中心 ─ q=55 ─ 95.9 KB ─ 2Foriginal%2Ffiles%2Fupload%2Fnode%2Ffield_blog_images%2F00_5.jpg&q=55
+   12-04 10:39:46 │ #2 【烏俄戰爭】親俄造謠者新手法：發布假查核報告來嫁禍烏克蘭 - 台灣事實查核中心 ─ q=40 ─ 100.0 KB ─ iginal%2Ffiles%2Fdrive_api%2F20220311_140709-oxh5VIRH7ZVaIuHC.png&q=40
+   12-04 10:39:46 │ #3 【烏俄戰爭】親俄造謠者新手法：發布假查核報告來嫁禍烏克蘭 - 台灣事實查核中心 ─ q=35 ─ 94.1 KB ─ iginal%2Ffiles%2Fdrive_api%2F20220311_140706-GTQ6RGa5Np4mokut.png&q=35
+   12-04 10:39:46 │ #4 【地圖尋寶】練習題_83 - 台灣事實查核中心 ─ q=70 ─ 97.8 KB ─ iginal%2Ffiles%2Fdrive_api%2F20210816_170649-nsIXqwF-i54NnxDh.png&q=70
+   12-04 10:39:46 │ #5 【地圖尋寶】練習題_82 - 台灣事實查核中心 ─ q=60 ─ 98.0 KB ─ iginal%2Ffiles%2Fdrive_api%2F20210816_170430-d-I9xL4Rjhvj4ALK.png&q=60
+⚠️ 12-04 10:39:46 │ 圖片失敗：共 8 張
+⚠️ 12-04 10:39:46 │ #1 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ontent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F02.jpg
+⚠️ 12-04 10:39:46 │ #2 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ tent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F06_0.jpg
+⚠️ 12-04 10:39:46 │ #3 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ bSx9PRDlBooJjxuXItrQxfERkNxXWgya6k2i0SpEr77jI1NvARTpsoj84Ygf
+⚠️ 12-04 10:39:46 │ #4 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 9sWlIfOda5tRHMFi2CEzgr_w7duVKDNoBCOluHpwa58DIJIIj2mrzQXhY_eQ
+⚠️ 12-04 10:39:46 │ #5 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 7VoFPRiUtgXW-4s_0QLbgfSBk2r8exfoxIzPhM33bJcKZ2ZB0QK-RBdjRLq4
+⚠️ 12-04 10:39:46 │ #6 【以圖搜圖】練習題_176 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ K_Npn6mxYNMjy0aXNFD1F48-K7lakwQHvKgk_fed4pEQqouKd6vMY6kpbar5
+⚠️ 12-04 10:39:46 │ #7 【地圖尋寶】練習題_86 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ d%2F1lHwEDdI-1G6i9yg4pttiFm0ciXn5ydON%2Fview%3Fusp%3Dsharing
+⚠️ 12-04 10:39:46 │ #8 【以圖搜圖】練習題_177 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ K8OwDGc6us742LDv7xG59Ru-7l5pIUN4fCG66L7aN-orvCbitEn8uHWDFNsP
+🏁 12-04 10:39:46 │ 完成：100 篇文章，共用 62.6 秒
+🚀 12-04 11:01:08 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:01:09 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 11:01:10 │ sitemap 共搵到 1000 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 11:01:10 │ 共取得 100 篇文章
+🧵 12-04 11:01:10 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 11:02:11 │ 圖片優化完成：共 378 張，370 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:02:11 │ 已寫入 /tmp/rss_sources/output/tfc.xml（711327 bytes）
+💾 12-04 11:02:11 │ 已寫入 /tmp/rss_sources/output/tfc.md（564430 bytes）
+📊 12-04 11:02:11 │ 圖片 370 張：原始 251.96 MB → 最終 12.80 MB，總共慳咗 239.16 MB（94.9%）
+📊 12-04 11:02:11 │ q=75 : 366 張（98.92%）
+📊 12-04 11:02:11 │ q=70 : 1 張（0.27%）
+📊 12-04 11:02:11 │ q=60 : 1 張（0.27%）
+📊 12-04 11:02:11 │ q=40 : 1 張（0.27%）
+📊 12-04 11:02:11 │ q=35 : 1 張（0.27%）
+ℹ️ 12-04 11:02:11 │ 非預設品質（非 q=75）圖片：共 4 張
+   12-04 11:02:11 │ #1 【烏俄戰爭】親俄造謠者新手法：發布假查核報告來嫁禍烏克蘭 - 台灣事實查核中心 ─ q=40 ─ 100.0 KB ─ iginal%2Ffiles%2Fdrive_api%2F20220311_140709-oxh5VIRH7ZVaIuHC.png&q=40
+   12-04 11:02:11 │ #2 【烏俄戰爭】親俄造謠者新手法：發布假查核報告來嫁禍烏克蘭 - 台灣事實查核中心 ─ q=35 ─ 94.1 KB ─ iginal%2Ffiles%2Fdrive_api%2F20220311_140706-GTQ6RGa5Np4mokut.png&q=35
+   12-04 11:02:11 │ #3 【地圖尋寶】練習題_82 - 台灣事實查核中心 ─ q=60 ─ 98.0 KB ─ iginal%2Ffiles%2Fdrive_api%2F20210816_170430-d-I9xL4Rjhvj4ALK.png&q=60
+   12-04 11:02:11 │ #4 【地圖尋寶】練習題_83 - 台灣事實查核中心 ─ q=70 ─ 97.8 KB ─ iginal%2Ffiles%2Fdrive_api%2F20210816_170649-nsIXqwF-i54NnxDh.png&q=70
+⚠️ 12-04 11:02:11 │ 圖片失敗：共 8 張
+⚠️ 12-04 11:02:11 │ #1 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ontent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F02.jpg
+⚠️ 12-04 11:02:11 │ #2 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ tent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F06_0.jpg
+⚠️ 12-04 11:02:11 │ #3 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 9sWlIfOda5tRHMFi2CEzgr_w7duVKDNoBCOluHpwa58DIJIIj2mrzQXhY_eQ
+⚠️ 12-04 11:02:11 │ #4 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 7VoFPRiUtgXW-4s_0QLbgfSBk2r8exfoxIzPhM33bJcKZ2ZB0QK-RBdjRLq4
+⚠️ 12-04 11:02:11 │ #5 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ bSx9PRDlBooJjxuXItrQxfERkNxXWgya6k2i0SpEr77jI1NvARTpsoj84Ygf
+⚠️ 12-04 11:02:11 │ #6 【以圖搜圖】練習題_176 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ K_Npn6mxYNMjy0aXNFD1F48-K7lakwQHvKgk_fed4pEQqouKd6vMY6kpbar5
+⚠️ 12-04 11:02:11 │ #7 【以圖搜圖】練習題_177 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ K8OwDGc6us742LDv7xG59Ru-7l5pIUN4fCG66L7aN-orvCbitEn8uHWDFNsP
+⚠️ 12-04 11:02:11 │ #8 【地圖尋寶】練習題_86 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ d%2F1lHwEDdI-1G6i9yg4pttiFm0ciXn5ydON%2Fview%3Fusp%3Dsharing
+🏁 12-04 11:02:11 │ 完成：100 篇文章，共用 63.4 秒
+🚀 12-04 11:08:10 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:08:12 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 11:08:13 │ sitemap 共搵到 1000 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 11:08:13 │ 共取得 100 篇文章
+🧵 12-04 11:08:13 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 11:09:11 │ 圖片優化完成：共 378 張，370 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:09:11 │ 已寫入 /tmp/rss_sources/output/tfc.xml（711330 bytes）
+💾 12-04 11:09:11 │ 已寫入 /tmp/rss_sources/output/tfc.md（564414 bytes）
+📊 12-04 11:09:11 │ 圖片 370 張：原始 232.58 MB → 最終 12.73 MB，總共慳咗 219.85 MB（94.5%）
+📊 12-04 11:09:11 │ q=75 : 365 張（98.65%）
+📊 12-04 11:09:11 │ q=70 : 1 張（0.27%）
+📊 12-04 11:09:11 │ q=60 : 1 張（0.27%）
+📊 12-04 11:09:11 │ q=55 : 1 張（0.27%）
+📊 12-04 11:09:11 │ q=40 : 1 張（0.27%）
+📊 12-04 11:09:11 │ q=35 : 1 張（0.27%）
+ℹ️ 12-04 11:09:11 │ 非預設品質（非 q=75）圖片：共 5 張
+   12-04 11:09:11 │ #1 COVID-19 新冠肺炎專區 - 台灣事實查核中心 ─ q=55 ─ 95.9 KB ─ 2Foriginal%2Ffiles%2Fupload%2Fnode%2Ffield_blog_images%2F00_5.jpg&q=55
+   12-04 11:09:11 │ #2 【烏俄戰爭】親俄造謠者新手法：發布假查核報告來嫁禍烏克蘭 - 台灣事實查核中心 ─ q=40 ─ 100.0 KB ─ iginal%2Ffiles%2Fdrive_api%2F20220311_140709-oxh5VIRH7ZVaIuHC.png&q=40
+   12-04 11:09:11 │ #3 【烏俄戰爭】親俄造謠者新手法：發布假查核報告來嫁禍烏克蘭 - 台灣事實查核中心 ─ q=35 ─ 94.1 KB ─ iginal%2Ffiles%2Fdrive_api%2F20220311_140706-GTQ6RGa5Np4mokut.png&q=35
+   12-04 11:09:11 │ #4 【地圖尋寶】練習題_82 - 台灣事實查核中心 ─ q=60 ─ 98.0 KB ─ iginal%2Ffiles%2Fdrive_api%2F20210816_170430-d-I9xL4Rjhvj4ALK.png&q=60
+   12-04 11:09:11 │ #5 【地圖尋寶】練習題_83 - 台灣事實查核中心 ─ q=70 ─ 97.8 KB ─ iginal%2Ffiles%2Fdrive_api%2F20210816_170649-nsIXqwF-i54NnxDh.png&q=70
+⚠️ 12-04 11:09:11 │ 圖片失敗：共 8 張
+⚠️ 12-04 11:09:11 │ #1 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ tent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F06_0.jpg
+⚠️ 12-04 11:09:11 │ #2 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ontent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F02.jpg
+⚠️ 12-04 11:09:11 │ #3 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ bSx9PRDlBooJjxuXItrQxfERkNxXWgya6k2i0SpEr77jI1NvARTpsoj84Ygf
+⚠️ 12-04 11:09:11 │ #4 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 9sWlIfOda5tRHMFi2CEzgr_w7duVKDNoBCOluHpwa58DIJIIj2mrzQXhY_eQ
+⚠️ 12-04 11:09:11 │ #5 【謠言風向球】當查核遇上傳言偷埋的迷因梗　 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 7VoFPRiUtgXW-4s_0QLbgfSBk2r8exfoxIzPhM33bJcKZ2ZB0QK-RBdjRLq4
+⚠️ 12-04 11:09:11 │ #6 【地圖尋寶】練習題_86 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ d%2F1lHwEDdI-1G6i9yg4pttiFm0ciXn5ydON%2Fview%3Fusp%3Dsharing
+⚠️ 12-04 11:09:11 │ #7 【以圖搜圖】練習題_176 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ K_Npn6mxYNMjy0aXNFD1F48-K7lakwQHvKgk_fed4pEQqouKd6vMY6kpbar5
+⚠️ 12-04 11:09:11 │ #8 【以圖搜圖】練習題_177 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ K8OwDGc6us742LDv7xG59Ru-7l5pIUN4fCG66L7aN-orvCbitEn8uHWDFNsP
+🏁 12-04 11:09:11 │ 完成：100 篇文章，共用 61.0 秒
+🚀 12-04 11:09:31 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:09:32 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 11:09:33 │ sitemap 共搵到 1000 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 11:09:33 │ 共取得 100 篇文章
+🧵 12-04 11:09:33 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 11:11:53 │ 圖片優化完成：共 339 張，328 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:11:54 │ 已寫入 /tmp/rss_sources/output/tfc.xml（867930 bytes）
+💾 12-04 11:11:54 │ 已寫入 /tmp/rss_sources/output/tfc.md（723668 bytes）
+📊 12-04 11:11:54 │ 圖片 328 張：原始 78.65 MB → 最終 9.92 MB，總共慳咗 68.73 MB（87.4%）
+📊 12-04 11:11:54 │ q=75 : 325 張（99.09%）
+📊 12-04 11:11:54 │ q=65 : 2 張（0.61%）
+📊 12-04 11:11:54 │ q=50 : 1 張（0.30%）
+ℹ️ 12-04 11:11:54 │ 非預設品質（非 q=75）圖片：共 3 張
+   12-04 11:11:54 │ #1 臺大農藝系郭華仁教授回覆作物永續發展協會的三點意見 - 台灣事實查核中心 ─ q=50 ─ 99.2 KB ─ 2Fupload%2Fnode%2Ffield_blog_images%2Fsoybeans-182295_960_720.jpg&q=50
+   12-04 11:11:54 │ #2 【明鏡週刊】Love Is in the Air - doch sie hat  ─ q=65 ─ 97.9 KB ─ ginal%2Ffiles%2Fdrive_api%2F20210812_231047-9YQfgxOSoEV_Q7lt.jpeg&q=65
+   12-04 11:11:54 │ #3 一條隱形的全球防疫戰線：台灣事實查核中心協力全球查核組織破解不實傳言 - 台灣事 ─ q=65 ─ 99.7 KB ─ nt%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F20200302_10.jpg&q=65
+⚠️ 12-04 11:11:54 │ 圖片失敗：共 11 張
+⚠️ 12-04 11:11:54 │ #1 【新聞】研究發現假新聞網站易形成高互動 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 5202018-07-31%2520%25E4%25B8%258A%25E5%258D%258811.10.12.png
+⚠️ 12-04 11:11:54 │ #2 【新聞】遏制假新聞 多數美國人不要政府介入 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 5202018-07-31%2520%25E4%25B8%258A%25E5%258D%258811.05.31.png
+⚠️ 12-04 11:11:54 │ #3 【新聞】研究發現假新聞網站易形成高互動 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 5202018-07-31%2520%25E4%25B8%258A%25E5%258D%258811.10.12.png
+⚠️ 12-04 11:11:54 │ #4 【2019亞洲事實查核專業論壇／網路平台場】平台業者攜手查核單位 多管齊下打擊不 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F2.JPG
+⚠️ 12-04 11:11:54 │ #5 【2019亞洲事實查核專業論壇／網路平台場】平台業者攜手查核單位 多管齊下打擊不 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F1_0.JPG
+⚠️ 12-04 11:11:54 │ #6 【2019亞洲事實查核專業論壇／學界反饋場】事實查核確保民主價值 導入AI協助判 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F4.jpg
+⚠️ 12-04 11:11:54 │ #7 【2019亞洲事實查核專業論壇／南亞場】假新聞成印度嚴重問題 無辜民眾因此喪生  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F2_3.jpg
+⚠️ 12-04 11:11:54 │ #8 【海峽時報】Concerted effort in Taiwan to figh ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ author%2F2020%2F12%2F01%2Fkatherinewei.png%3Fitok%3DmNmY4PSL
+⚠️ 12-04 11:11:54 │ #9 國際查核報告觀察：不實傳言的歧視陷阱 - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ DX2IfG9nydqTdB7MCO0OIFDz9IVGKweM1vIt2i2OyqDwbE0j1z5EmTOh_24w
+⚠️ 12-04 11:11:54 │ #10 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ontent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F02.jpg
+⚠️ 12-04 11:11:54 │ #11 【查核開箱文】令人心碎的寵物摔死照片是真的嗎？ - 台灣事實查核中心 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ tent%2Fuploads%2Foriginal%2Ffiles%2Fimce%2Fimages%2F06_0.jpg
+🏁 12-04 11:11:54 │ 完成：100 篇文章，共用 142.8 秒
+🚀 12-04 11:12:08 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:12:10 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 11:12:11 │ sitemap 共搵到 798 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 11:12:11 │ 共取得 100 篇文章
+🧵 12-04 11:12:11 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 11:14:55 │ 圖片優化完成：共 235 張，235 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:14:55 │ 已寫入 /tmp/rss_sources/output/tfc.xml（647249 bytes）
+💾 12-04 11:14:55 │ 已寫入 /tmp/rss_sources/output/tfc.md（516223 bytes）
+📊 12-04 11:14:55 │ 圖片 235 張：原始 16.58 MB → 最終 8.65 MB，總共慳咗 7.92 MB（47.8%）
+📊 12-04 11:14:55 │ q=75 : 234 張（99.57%）
+📊 12-04 11:14:55 │ q=70 : 1 張（0.43%）
+ℹ️ 12-04 11:14:55 │ 非預設品質（非 q=75）圖片：共 1 張
+   12-04 11:14:55 │ #1 中聯油品事件資訊專區 - 台灣事實查核中心 ─ q=70 ─ 98.8 KB ─ tfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4244-1.jpg&q=70
+🏁 12-04 11:14:55 │ 完成：100 篇文章，共用 167.0 秒
+🚀 12-04 11:18:05 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:18:07 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 11:18:08 │ sitemap 共搵到 798 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 11:18:08 │ 共取得 100 篇文章
+🧵 12-04 11:18:08 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 11:18:50 │ 圖片優化完成：共 235 張，235 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:18:50 │ 已寫入 /tmp/rss_sources/output/tfc.xml（647249 bytes）
+💾 12-04 11:18:50 │ 已寫入 /tmp/rss_sources/output/tfc.md（516223 bytes）
+📊 12-04 11:18:50 │ 圖片 235 張：原始 16.58 MB → 最終 8.65 MB，總共慳咗 7.92 MB（47.8%）
+📊 12-04 11:18:50 │ q=75 : 234 張（99.57%）
+📊 12-04 11:18:50 │ q=70 : 1 張（0.43%）
+ℹ️ 12-04 11:18:50 │ 非預設品質（非 q=75）圖片：共 1 張
+   12-04 11:18:50 │ #1 中聯油品事件資訊專區 - 台灣事實查核中心 ─ q=70 ─ 98.8 KB ─ tfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4244-1.jpg&q=70
+🏁 12-04 11:18:50 │ 完成：100 篇文章，共用 44.7 秒
+🚀 12-04 11:53:03 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:53:04 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 11:53:05 │ sitemap 共搵到 100 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 11:53:05 │ 共取得 100 篇文章
+🧵 12-04 11:53:05 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 11:55:22 │ 圖片優化完成：共 235 張，235 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:55:22 │ 已寫入 /tmp/rss_sources/output/tfc.xml（647249 bytes）
+💾 12-04 11:55:22 │ 已寫入 /tmp/rss_sources/output/tfc.md（516223 bytes）
+📊 12-04 11:55:22 │ 圖片 235 張：原始 16.58 MB → 最終 8.65 MB，總共慳咗 7.92 MB（47.8%）
+📊 12-04 11:55:22 │ q=75 : 234 張（99.57%）
+📊 12-04 11:55:22 │ q=70 : 1 張（0.43%）
+ℹ️ 12-04 11:55:22 │ 非預設品質（非 q=75）圖片：共 1 張
+   12-04 11:55:22 │ #1 中聯油品事件資訊專區 - 台灣事實查核中心 ─ q=70 ─ 98.8 KB ─ tfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4244-1.jpg&q=70
+💾 12-04 11:55:22 │ 狀態＋快取已儲存（100 篇）：下次執行用 HEAD／ETag／lastmod 做平價 revalidation
+🏁 12-04 11:55:22 │ 完成：100 篇文章，共用 139.1 秒
+🚀 12-04 12:05:29 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:05:31 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 12:05:32 │ sitemap 共搵到 798 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:05:32 │ 共取得 100 篇文章
+🧵 12-04 12:05:32 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:08:23 │ 圖片優化完成：共 235 張，235 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:08:23 │ 已寫入 /tmp/rss_sources/output/tfc.xml（647249 bytes）
+💾 12-04 12:08:23 │ 已寫入 /tmp/rss_sources/output/tfc.md（516223 bytes）
+📊 12-04 12:08:23 │ 圖片 235 張：原始 16.58 MB → 最終 8.65 MB，總共慳咗 7.92 MB（47.8%）
+📊 12-04 12:08:23 │ q=75 : 234 張（99.57%）
+📊 12-04 12:08:23 │ q=70 : 1 張（0.43%）
+ℹ️ 12-04 12:08:23 │ 非預設品質（非 q=75）圖片：共 1 張
+   12-04 12:08:23 │ #1 中聯油品事件資訊專區 - 台灣事實查核中心 ─ q=70 ─ 98.8 KB ─ tfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4244-1.jpg&q=70
+♻️ 12-04 12:08:23 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:08:23 │ 完成：100 篇文章，共用 173.9 秒
+🚀 12-04 12:11:16 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:11:18 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 12:11:19 │ sitemap 共搵到 798 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:11:19 │ 共取得 100 篇文章
+🧵 12-04 12:11:19 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:11:21 │ 圖片優化完成：共 235 張，235 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:11:21 │ 已寫入 /tmp/rss_sources/output/tfc.xml（647249 bytes）
+💾 12-04 12:11:21 │ 已寫入 /tmp/rss_sources/output/tfc.md（516223 bytes）
+📊 12-04 12:11:21 │ 圖片 235 張：原始 16.58 MB → 最終 8.65 MB，總共慳咗 7.92 MB（47.8%）
+📊 12-04 12:11:21 │ q=75 : 234 張（99.57%）
+📊 12-04 12:11:21 │ q=70 : 1 張（0.43%）
+ℹ️ 12-04 12:11:21 │ 非預設品質（非 q=75）圖片：共 1 張
+   12-04 12:11:21 │ #1 中聯油品事件資訊專區 - 台灣事實查核中心 ─ q=70 ─ 98.8 KB ─ tfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4244-1.jpg&q=70
+♻️ 12-04 12:11:21 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:11:21 │ 完成：100 篇文章，共用 5.4 秒
+🚀 12-04 12:24:13 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:24:14 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 12:24:15 │ sitemap 共搵到 798 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:24:15 │ 共取得 100 篇文章
+🧵 12-04 12:24:15 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:26:51 │ 圖片優化完成：共 235 張，235 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:26:51 │ 已寫入 /tmp/rss_sources/output/tfc.xml（647249 bytes）
+💾 12-04 12:26:51 │ 已寫入 /tmp/rss_sources/output/tfc.md（516223 bytes）
+📊 12-04 12:26:51 │ 圖片 235 張：原始 16.58 MB → 最終 8.65 MB，總共慳咗 7.92 MB（47.8%）
+📊 12-04 12:26:51 │ q=75 : 234 張（99.57%）
+📊 12-04 12:26:51 │ q=70 : 1 張（0.43%）
+ℹ️ 12-04 12:26:51 │ 非預設品質（非 q=75）圖片：共 1 張
+   12-04 12:26:51 │ #1 中聯油品事件資訊專區 - 台灣事實查核中心 ─ q=70 ─ 98.8 KB ─ tfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4244-1.jpg&q=70
+♻️ 12-04 12:26:51 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:26:51 │ 完成：100 篇文章，共用 158.2 秒
+🚀 12-04 12:34:45 │ 台灣事實查核中心 TFC 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:34:46 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 12:34:47 │ sitemap 共搵到 798 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:34:47 │ 共取得 100 篇文章
+🧵 12-04 12:34:47 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:37:08 │ 圖片優化完成：共 235 張，235 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:37:08 │ 已寫入 /tmp/rss_sources/output/tfc.xml（647249 bytes）
+💾 12-04 12:37:08 │ 已寫入 /tmp/rss_sources/output/tfc.md（516223 bytes）
+📊 12-04 12:37:08 │ 圖片 235 張：原始 16.58 MB → 最終 8.65 MB，總共慳咗 7.92 MB（47.8%）
+📊 12-04 12:37:08 │ q=75 : 234 張（99.57%）
+📊 12-04 12:37:08 │ q=70 : 1 張（0.43%）
+ℹ️ 12-04 12:37:08 │ 非預設品質（非 q=75）圖片：共 1 張
+   12-04 12:37:08 │ #1 中聯油品事件資訊專區 - 台灣事實查核中心 ─ q=70 ─ 98.8 KB ─ tfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4244-1.jpg&q=70
+♻️ 12-04 12:37:08 │ HTTP 快取：條件式 revalidate 1 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:37:08 │ 完成：100 篇文章，共用 143.3 秒
+🚀 12-04 17:21:23 │ 台灣事實查核中心 TFC 轉載器啟動（最多 12 篇，逾時 25 秒）
+📡 12-04 17:21:24 │ sitemap index 內有 3 個子 sitemap
+📡 12-04 17:21:25 │ sitemap 共搵到 798 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 17:21:25 │ 共取得 12 篇文章
+🧵 12-04 17:21:25 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 17:21:42 │ 圖片優化完成：共 32 張，32 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 17:21:42 │ 已寫入 /tmp/feeds/tfc.xml（97804 bytes）
+💾 12-04 17:21:42 │ 已寫入 /tmp/feeds/tfc.md（79307 bytes）
+📊 12-04 17:21:42 │ 圖片 32 張：原始 3.04 MB → 最終 1.16 MB，總共慳咗 1.88 MB（61.9%）
+📊 12-04 17:21:42 │ q=75 : 32 張（100.00%）
+🗂️ 12-04 17:21:42 │ 狀態 DB 已更新：12 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-04 17:21:42 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 17:21:42 │ 完成：12 篇文章，共用 18.9 秒

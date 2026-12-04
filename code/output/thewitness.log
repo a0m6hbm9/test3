@@ -1,0 +1,171 @@
+🚀 12-04 09:00:55 │ 法庭線 The Witness 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 09:00:56 │ feed 內有 10 篇文章
+✅ 12-04 09:00:56 │ 共取得 10 篇文章
+🧵 12-04 09:00:56 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 09:00:56 │ 圖片優化完成：共 10 張，10 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 09:00:56 │ 已寫入 /tmp/rss_sources/output/thewitness.xml（99989 bytes）
+💾 12-04 09:00:56 │ 已寫入 /tmp/rss_sources/output/thewitness.md（40601 bytes）
+📊 12-04 09:00:56 │ 圖片 10 張：原始 4.65 MB → 最終 0.32 MB，總共慳咗 4.33 MB（93.1%）
+📊 12-04 09:00:56 │ q=75 : 10 張（100.00%）
+🏁 12-04 09:00:56 │ 完成：10 篇文章，共用 1.3 秒
+🚀 12-04 09:28:40 │ 法庭線 The Witness 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 09:28:41 │ feed 內有 10 篇文章
+🔁 12-04 09:28:41 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-04 09:28:43 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-04 09:28:47 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-04 09:28:53 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-04 09:28:53 │ 共取得 10 篇文章
+🧵 12-04 09:28:53 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 09:28:53 │ 圖片優化完成：共 9 張，9 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 09:28:53 │ 已寫入 /tmp/rss_sources/output/thewitness.xml（94642 bytes）
+💾 12-04 09:28:53 │ 已寫入 /tmp/rss_sources/output/thewitness.md（37371 bytes）
+📊 12-04 09:28:53 │ 圖片 9 張：原始 3.59 MB → 最終 0.27 MB，總共慳咗 3.31 MB（92.4%）
+📊 12-04 09:28:53 │ q=75 : 9 張（100.00%）
+🏁 12-04 09:28:53 │ 完成：10 篇文章，共用 13.4 秒
+🚀 12-04 09:52:13 │ 法庭線 The Witness 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 09:52:14 │ feed 內有 10 篇文章
+🔁 12-04 09:52:14 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-04 09:52:16 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-04 09:52:20 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-04 09:52:26 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-04 09:52:26 │ 共取得 10 篇文章
+🧵 12-04 09:52:26 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 09:52:26 │ 圖片優化完成：共 9 張，9 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 09:52:26 │ 已寫入 /tmp/rss_sources/output/thewitness.xml（95122 bytes）
+💾 12-04 09:52:26 │ 已寫入 /tmp/rss_sources/output/thewitness.md（37747 bytes）
+📊 12-04 09:52:26 │ 圖片 9 張：原始 3.59 MB → 最終 0.27 MB，總共慳咗 3.31 MB（92.4%）
+📊 12-04 09:52:26 │ q=75 : 9 張（100.00%）
+🏁 12-04 09:52:26 │ 完成：10 篇文章，共用 13.2 秒
+🚀 12-04 10:36:05 │ 法庭線 The Witness 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:36:06 │ feed 內有 10 篇文章
+🔁 12-04 10:36:06 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-04 10:36:08 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-04 10:36:12 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-04 10:36:18 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-04 10:36:18 │ 共取得 10 篇文章
+🧵 12-04 10:36:18 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 10:36:28 │ 圖片優化完成：共 16 張，16 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:36:28 │ 已寫入 /tmp/rss_sources/output/thewitness.xml（112702 bytes）
+💾 12-04 10:36:28 │ 已寫入 /tmp/rss_sources/output/thewitness.md（47617 bytes）
+📊 12-04 10:36:28 │ 圖片 16 張：原始 10.90 MB → 最終 0.53 MB，總共慳咗 10.37 MB（95.2%）
+📊 12-04 10:36:28 │ q=75 : 16 張（100.00%）
+🏁 12-04 10:36:28 │ 完成：10 篇文章，共用 22.6 秒
+🚀 12-04 10:58:07 │ 法庭線 The Witness 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:58:09 │ feed 內有 10 篇文章
+🔁 12-04 10:58:09 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-04 10:58:11 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-04 10:58:15 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-04 10:58:21 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-04 10:58:21 │ 共取得 10 篇文章
+🧵 12-04 10:58:21 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 10:58:21 │ 圖片優化完成：共 16 張，16 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:58:21 │ 已寫入 /tmp/rss_sources/output/thewitness.xml（112702 bytes）
+💾 12-04 10:58:21 │ 已寫入 /tmp/rss_sources/output/thewitness.md（47617 bytes）
+📊 12-04 10:58:21 │ 圖片 16 張：原始 10.90 MB → 最終 0.53 MB，總共慳咗 10.37 MB（95.2%）
+📊 12-04 10:58:21 │ q=75 : 16 張（100.00%）
+🏁 12-04 10:58:21 │ 完成：10 篇文章，共用 13.5 秒
+🚀 12-04 11:15:21 │ 法庭線 The Witness 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:15:22 │ feed 內有 10 篇文章
+🔁 12-04 11:15:22 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-04 11:15:24 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-04 11:15:28 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-04 11:15:34 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-04 11:15:34 │ 共取得 10 篇文章
+🧵 12-04 11:15:34 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 11:15:34 │ 圖片優化完成：共 16 張，16 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:15:34 │ 已寫入 /tmp/rss_sources/output/thewitness.xml（112702 bytes）
+💾 12-04 11:15:34 │ 已寫入 /tmp/rss_sources/output/thewitness.md（47617 bytes）
+📊 12-04 11:15:34 │ 圖片 16 張：原始 10.90 MB → 最終 0.53 MB，總共慳咗 10.37 MB（95.2%）
+📊 12-04 11:15:34 │ q=75 : 16 張（100.00%）
+🏁 12-04 11:15:34 │ 完成：10 篇文章，共用 13.4 秒
+🚀 12-04 11:46:49 │ 法庭線 The Witness 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:46:50 │ feed 內有 10 篇文章
+🔁 12-04 11:46:50 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-04 11:46:52 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-04 11:46:56 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-04 11:47:02 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-04 11:47:02 │ 共取得 10 篇文章
+🧵 12-04 11:47:02 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 11:47:02 │ 圖片優化完成：共 12 張，12 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:47:02 │ 已寫入 /tmp/rss_sources/output/thewitness.xml（109951 bytes）
+💾 12-04 11:47:02 │ 已寫入 /tmp/rss_sources/output/thewitness.md（46440 bytes）
+📊 12-04 11:47:02 │ 圖片 12 張：原始 9.25 MB → 最終 0.41 MB，總共慳咗 8.84 MB（95.6%）
+📊 12-04 11:47:02 │ q=75 : 12 張（100.00%）
+💾 12-04 11:47:02 │ 狀態＋快取已儲存（10 篇）：下次執行用 HEAD／ETag／lastmod 做平價 revalidation
+🏁 12-04 11:47:02 │ 完成：10 篇文章，共用 13.4 秒
+🚀 12-04 12:00:00 │ 法庭線 The Witness 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:00:02 │ feed 內有 10 篇文章
+🔁 12-04 12:00:02 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-04 12:00:04 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-04 12:00:08 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-04 12:00:14 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-04 12:00:14 │ 共取得 10 篇文章
+🧵 12-04 12:00:14 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:00:14 │ 圖片優化完成：共 12 張，12 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:00:14 │ 已寫入 /tmp/rss_sources/output/thewitness.xml（109951 bytes）
+💾 12-04 12:00:14 │ 已寫入 /tmp/rss_sources/output/thewitness.md（46440 bytes）
+📊 12-04 12:00:14 │ 圖片 12 張：原始 9.25 MB → 最終 0.41 MB，總共慳咗 8.84 MB（95.6%）
+📊 12-04 12:00:14 │ q=75 : 12 張（100.00%）
+♻️ 12-04 12:00:14 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:00:14 │ 完成：10 篇文章，共用 13.4 秒
+🚀 12-04 12:10:18 │ 法庭線 The Witness 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:10:19 │ feed 內有 10 篇文章
+🔁 12-04 12:10:19 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-04 12:10:21 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-04 12:10:25 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-04 12:10:31 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-04 12:10:31 │ 共取得 10 篇文章
+🧵 12-04 12:10:31 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:10:31 │ 圖片優化完成：共 12 張，12 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:10:31 │ 已寫入 /tmp/rss_sources/output/thewitness.xml（109951 bytes）
+💾 12-04 12:10:31 │ 已寫入 /tmp/rss_sources/output/thewitness.md（46440 bytes）
+📊 12-04 12:10:31 │ 圖片 12 張：原始 9.25 MB → 最終 0.41 MB，總共慳咗 8.84 MB（95.6%）
+📊 12-04 12:10:31 │ q=75 : 12 張（100.00%）
+♻️ 12-04 12:10:31 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:10:31 │ 完成：10 篇文章，共用 13.3 秒
+🚀 12-04 12:19:57 │ 法庭線 The Witness 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:19:58 │ feed 內有 10 篇文章
+🔁 12-04 12:19:58 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-04 12:20:00 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-04 12:20:04 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-04 12:20:10 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-04 12:20:10 │ 共取得 10 篇文章
+🧵 12-04 12:20:10 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:20:10 │ 圖片優化完成：共 12 張，12 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:20:10 │ 已寫入 /tmp/rss_sources/output/thewitness.xml（109951 bytes）
+💾 12-04 12:20:10 │ 已寫入 /tmp/rss_sources/output/thewitness.md（46440 bytes）
+📊 12-04 12:20:10 │ 圖片 12 張：原始 9.25 MB → 最終 0.41 MB，總共慳咗 8.84 MB（95.6%）
+📊 12-04 12:20:10 │ q=75 : 12 張（100.00%）
+♻️ 12-04 12:20:10 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:20:10 │ 完成：10 篇文章，共用 13.6 秒
+🚀 12-04 12:31:39 │ 法庭線 The Witness 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:31:40 │ feed 內有 10 篇文章
+🔁 12-04 12:31:40 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-04 12:31:42 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-04 12:31:46 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-04 12:31:52 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-04 12:31:52 │ 共取得 10 篇文章
+🧵 12-04 12:31:52 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:31:52 │ 圖片優化完成：共 12 張，12 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:31:52 │ 已寫入 /tmp/rss_sources/output/thewitness.xml（109951 bytes）
+💾 12-04 12:31:52 │ 已寫入 /tmp/rss_sources/output/thewitness.md（46440 bytes）
+📊 12-04 12:31:52 │ 圖片 12 張：原始 9.25 MB → 最終 0.41 MB，總共慳咗 8.84 MB（95.6%）
+📊 12-04 12:31:52 │ q=75 : 12 張（100.00%）
+♻️ 12-04 12:31:52 │ HTTP 快取：條件式 revalidate 1 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:31:52 │ 完成：10 篇文章，共用 13.3 秒
+🚀 12-04 17:21:23 │ 法庭線 The Witness 轉載器啟動（最多 12 篇，逾時 25 秒）
+📡 12-04 17:21:24 │ feed 內有 10 篇文章
+🔁 12-04 17:21:24 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-04 17:21:26 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-04 17:21:31 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-04 17:21:37 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-04 17:21:37 │ 共取得 10 篇文章
+🧵 12-04 17:21:37 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 17:21:37 │ 圖片優化完成：共 12 張，12 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 17:21:37 │ 已寫入 /tmp/feeds/thewitness.xml（109951 bytes）
+💾 12-04 17:21:37 │ 已寫入 /tmp/feeds/thewitness.md（46609 bytes）
+📊 12-04 17:21:37 │ 圖片 12 張：原始 9.25 MB → 最終 0.41 MB，總共慳咗 8.84 MB（95.6%）
+📊 12-04 17:21:37 │ q=75 : 12 張（100.00%）
+🗂️ 12-04 17:21:37 │ 狀態 DB 已更新：10 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-04 17:21:37 │ HTTP 快取：條件式 revalidate 1 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 17:21:37 │ 完成：10 篇文章，共用 13.8 秒

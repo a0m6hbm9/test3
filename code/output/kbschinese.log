@@ -1,0 +1,39 @@
+🚀 12-04 16:47:58 │ KBS World 韓國廣播公司中文新聞 轉載器啟動（最多 12 篇，逾時 30 秒）
+📄 12-04 16:47:59 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=latestnews → 13 條連結（累計 13）
+📄 12-04 16:47:59 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=issues → 0 條連結（累計 13）
+📄 12-04 16:48:01 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=northkorea → 0 條連結（累計 13）
+📄 12-04 16:48:01 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=business → 0 條連結（累計 13）
+📄 12-04 16:48:03 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=culture → 0 條連結（累計 13）
+📄 12-04 16:48:03 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=lifestyle → 0 條連結（累計 13）
+📄 12-04 16:48:03 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=history → 0 條連結（累計 13）
+📄 12-04 16:48:04 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=people → 0 條連結（累計 13）
+📄 12-04 16:48:05 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=travel → 0 條連結（累計 13）
+✅ 12-04 16:48:05 │ 共取得 12 篇文章
+🧵 12-04 16:48:05 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 16:48:15 │ 圖片優化完成：共 12 張，12 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 16:48:15 │ 已寫入 /tmp/feeds/kbschinese.xml（23397 bytes）
+💾 12-04 16:48:15 │ 已寫入 /tmp/feeds/kbschinese.md（7590 bytes）
+📊 12-04 16:48:15 │ 圖片 12 張：原始 0.74 MB → 最終 0.32 MB，總共慳咗 0.42 MB（57.0%）
+📊 12-04 16:48:15 │ q=75 : 12 張（100.00%）
+♻️ 12-04 16:48:15 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 16:48:15 │ 完成：12 篇文章，共用 16.3 秒
+🚀 12-04 17:22:04 │ KBS World 韓國廣播公司中文新聞 轉載器啟動（最多 12 篇，逾時 30 秒）
+📄 12-04 17:22:06 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=latestnews → 13 條連結（累計 13）
+📄 12-04 17:22:06 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=issues → 0 條連結（累計 13）
+📄 12-04 17:22:07 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=northkorea → 0 條連結（累計 13）
+📄 12-04 17:22:08 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=business → 0 條連結（累計 13）
+📄 12-04 17:22:08 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=culture → 0 條連結（累計 13）
+📄 12-04 17:22:09 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=lifestyle → 0 條連結（累計 13）
+📄 12-04 17:22:09 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=history → 0 條連結（累計 13）
+📄 12-04 17:22:10 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=people → 0 條連結（累計 13）
+📄 12-04 17:22:10 │ https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=travel → 0 條連結（累計 13）
+✅ 12-04 17:22:10 │ 共取得 12 篇文章
+🧵 12-04 17:22:10 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 17:22:18 │ 圖片優化完成：共 12 張，12 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 17:22:18 │ 已寫入 /tmp/feeds/kbschinese.xml（23397 bytes）
+💾 12-04 17:22:18 │ 已寫入 /tmp/feeds/kbschinese.md（7590 bytes）
+📊 12-04 17:22:18 │ 圖片 12 張：原始 0.74 MB → 最終 0.32 MB，總共慳咗 0.42 MB（57.0%）
+📊 12-04 17:22:18 │ q=75 : 12 張（100.00%）
+🗂️ 12-04 17:22:18 │ 狀態 DB 已更新：12 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-04 17:22:18 │ HTTP 快取：條件式 revalidate 21 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 17:22:18 │ 完成：12 篇文章，共用 13.7 秒

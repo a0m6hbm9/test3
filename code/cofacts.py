@@ -12,7 +12,7 @@
     python3 cofacts.py
 
 環境變數：
-    MAX_ITEMS    最多輸出幾多篇（預設 100）
+    MAX_ITEMS    最多輸出幾多篇（預設 50）
     TIMEOUT      單一 HTTP 請求逾時秒數（預設 25）
     MAX_RETRIES  每個請求最多重試幾多次（預設 3）
     RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
@@ -48,6 +48,7 @@ import os
 import random
 import re
 import signal
+import sqlite3
 import sys
 import sysconfig
 import threading
@@ -83,8 +84,9 @@ OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__fil
 OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'cofacts' + ".md")
 LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'cofacts' + ".log"))
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'cofacts' + ".httpcache")
+STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'cofacts' + ".state.sqlite3")
 
-MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '100'))
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '50'))
 TIMEOUT = float(os.environ.get("TIMEOUT", '25'))
 MAX_RETRIES = int(os.environ.get("MAX_RETRIES", "3"))
 RETRY_BACKOFF = float(os.environ.get("RETRY_BACKOFF", "2"))
@@ -604,16 +606,19 @@ def build_markdown(items):
             body = "<p>" + it["summary"] + "</p>"
         if body:
             soup = BeautifulSoup(body, "lxml")
-            paragraphs = [p.get_text(" ", strip=True) for p in soup.find_all("p")]
-            paragraphs = [p for p in paragraphs if p]
-            if paragraphs:
-                lines.append("")
-                lines.extend(paragraphs)
-            for img in soup.find_all("img"):
-                img_src = (img.get("src") or "").strip()
-                if img_src.startswith("http"):
-                    lines.append("")
-                    lines.append("![圖片](" + img_src + ")")
+            for el in soup.find_all(["p", "img"]):
+                if getattr(el, "name", "") == "img":
+                    img_src = (el.get("src") or el.get("data-src") or "").strip()
+                    if img_src.startswith("//"):
+                        img_src = "https:" + img_src
+                    if img_src.startswith("http"):
+                        lines.append("")
+                        lines.append("![圖片](" + img_src + ")")
+                else:
+                    text = el.get_text(" ", strip=True)
+                    if text:
+                        lines.append("")
+                        lines.append(text)
         lines.append("")
         lines.append("> 原文出處：[" + it["title"] + "](" + it["link"] + ")｜授權：" + LICENSE)
         lines.append("")
@@ -628,9 +633,48 @@ def atomic_write(path, text):
     os.replace(tmp, path)
 
 
+STATE_SCHEMA = "CREATE TABLE IF NOT EXISTS processed (url TEXT PRIMARY KEY, title TEXT, first_seen TEXT)"
+
+
+def state_load_seen():
+    try:
+        os.makedirs(os.path.dirname(STATE_DB), exist_ok=True)
+        conn = sqlite3.connect(STATE_DB)
+        try:
+            conn.execute(STATE_SCHEMA)
+            rows = conn.execute("SELECT url FROM processed").fetchall()
+        finally:
+            conn.close()
+        return {row[0] for row in rows}
+    except Exception:
+        return set()
+
+
+def state_mark_processed(pairs):
+    if not pairs:
+        return
+    try:
+        os.makedirs(os.path.dirname(STATE_DB), exist_ok=True)
+        conn = sqlite3.connect(STATE_DB)
+        try:
+            with conn:
+                conn.execute(STATE_SCHEMA)
+                conn.executemany(
+                    "INSERT OR IGNORE INTO processed (url, title, first_seen) VALUES (?, ?, ?)",
+                    [
+                        (url, title[:200], datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
+                        for url, title in pairs
+                    ],
+                )
+        finally:
+            conn.close()
+    except Exception as exc:
+        log("⚠️", f"狀態 DB 寫入失敗（照樣繼續）：{type(exc).__name__}: {exc}")
+
+
 GRAPHQL_URL = "https://api.cofacts.tw/graphql"
 GRAPHQL_QUERY = (
-    "query { ListArticles(orderBy: [{ createdAt: DESC }], first: 100) "
+    "query { ListArticles(orderBy: [{ createdAt: DESC }], first: 50) "
     "{ edges { node { id text createdAt } } } }"
 )
 
@@ -698,7 +742,14 @@ def main():
         if not items:
             log("❌", "完全抓唔到任何文章，不寫出檔案")
             return 2
-        items = items[:MAX_ITEMS]
+        seen_urls = state_load_seen()
+        if len(items) > MAX_ITEMS and seen_urls:
+            unseen = [it for it in items if it["link"] not in seen_urls]
+            known = [it for it in items if it["link"] in seen_urls]
+            log("🗂️", f"狀態 DB：{len(unseen)} 篇未處理過優先，{len(known)} 篇已見過補位")
+            items = (unseen + known)[:MAX_ITEMS]
+        else:
+            items = items[:MAX_ITEMS]
         log("✅", f"共取得 {len(items)} 篇文章")
         workers = worker_count(len(items))
         if workers > 1:
@@ -716,6 +767,10 @@ def main():
         log("💾", f"已寫入 {OUTPUT_FILE}（{size} bytes）")
         log("💾", f"已寫入 {OUTPUT_MD}（{os.path.getsize(OUTPUT_MD)} bytes）")
         print_image_stats(IMAGE_RECORDS, IMAGE_FAILURES)
+        failed_links = {f.get("url") for f in IMAGE_FAILURES}
+        done_items = [it for it in items if it["link"] not in failed_links]
+        state_mark_processed([(it["link"], it["title"]) for it in done_items])
+        log("🗂️", f"狀態 DB 已更新：{len(done_items)} 篇標記為已處理（失敗嘅留返下輪重試）")
         log("♻️", f"HTTP 快取：條件式 revalidate {COUNTERS['http_revalidated']} 次（304 用返快取 body），直接命中 {COUNTERS['http_from_cache']} 次")
         log("🏁", f"完成：{len(items)} 篇文章，共用 {elapsed:.1f} 秒")
         return 0

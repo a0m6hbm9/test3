@@ -1,0 +1,537 @@
+🚀 12-04 09:01:09 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 09:01:09 │ feed 內有 15 篇文章
+✅ 12-04 09:01:09 │ 共取得 15 篇文章
+🧵 12-04 09:01:09 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 09:01:15 │ 圖片優化完成：共 71 張，65 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 09:01:15 │ 已寫入 /tmp/rss_sources/output/annielab.xml（259724 bytes）
+💾 12-04 09:01:15 │ 已寫入 /tmp/rss_sources/output/annielab.md（82983 bytes）
+📊 12-04 09:01:15 │ 圖片 65 張：原始 55.74 MB → 最終 2.51 MB，總共慳咗 53.23 MB（95.5%）
+📊 12-04 09:01:15 │ q=75 : 64 張（98.46%）
+📊 12-04 09:01:15 │ q=1  : 1 張（1.54%）
+ℹ️ 12-04 09:01:15 │ 非預設品質（非 q=75）圖片：共 1 張
+   12-04 09:01:15 │ #1 虚假：网传军服男子与李雪主自拍视频疑似AI生成 ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+⚠️ 12-04 09:01:15 │ 圖片失敗：共 7 張
+⚠️ 12-04 09:01:15 │ #1 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 09:01:15 │ #2 虚假：网传军服男子与李雪主自拍视频疑似AI生成 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 09:01:15 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 09:01:15 │ #4 虚假：网传军服男子与李雪主自拍视频疑似AI生成 ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 09:01:15 │ #5 虚假：网传军服男子与李雪主自拍视频疑似AI生成 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 09:01:15 │ #6 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 09:01:15 │ #7 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+🏁 12-04 09:01:15 │ 完成：15 篇文章，共用 6.7 秒
+🚀 12-04 09:45:21 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 09:45:22 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 09:45:22 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 09:45:22 │ 共取得 100 篇文章
+🧵 12-04 09:45:22 │ 單一 event loop 模式（GIL build 或文章量少）
+🚀 12-04 10:03:42 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:03:43 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 10:03:43 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 10:03:43 │ 共取得 100 篇文章
+🧵 12-04 10:03:43 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 10:03:51 │ 圖片優化完成：共 642 張，631 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:03:51 │ 已寫入 /tmp/rss_sources/output/annielab.xml（777446 bytes）
+💾 12-04 10:03:51 │ 已寫入 /tmp/rss_sources/output/annielab.md（611373 bytes）
+📊 12-04 10:03:51 │ 圖片 631 張：原始 420.02 MB → 最終 17.30 MB，總共慳咗 402.71 MB（95.9%）
+📊 12-04 10:03:51 │ q=75 : 618 張（97.94%）
+📊 12-04 10:03:51 │ q=70 : 5 張（0.79%）
+📊 12-04 10:03:51 │ q=55 : 2 張（0.32%）
+📊 12-04 10:03:51 │ q=45 : 2 張（0.32%）
+📊 12-04 10:03:51 │ q=1  : 4 張（0.63%）
+ℹ️ 12-04 10:03:51 │ 非預設品質（非 q=75）圖片：共 13 張
+   12-04 10:03:51 │ #1 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-04 10:03:51 │ #2 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-04 10:03:51 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-04 10:03:51 │ #4 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ 2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+   12-04 10:03:51 │ #5 Analysis: Viral ‘broken-leg women’ video ─ q=70 ─ 94.5 KB ─ %2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1-921x1024.png&q=70
+   12-04 10:03:51 │ #6 Analysis: Viral ‘broken-leg women’ video ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 10:03:51 │ #7 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=70 ─ 95.3 KB ─ ploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1-920x1024.png&q=70
+   12-04 10:03:51 │ #8 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 10:03:51 │ #9 Misleading: ‘Fake Chinese sea cucumber’  ─ q=55 ─ 99.8 KB ─ -content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=55
+   12-04 10:03:51 │ #10 HKU Business School not yet accepting bi ─ q=70 ─ 99.4 KB ─ ntent%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3-998x1024.jpg&q=70
+   12-04 10:03:51 │ #11 False: This image used in news reports o ─ q=55 ─ 97.6 KB ─ nt%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2-878x1024.png&q=55
+   12-04 10:03:51 │ #12 虚假：香港街边橙色垃圾桶位置与可吸烟范围无关 | annie lab ─ q=70 ─ 99.9 KB ─ rg%2Fwp-content%2Fuploads%2F2024%2F05%2F20240521_no_smoking-2.png&q=70
+   12-04 10:03:51 │ #13 False: Orange rubbish bins in Hong Kong  ─ q=70 ─ 99.9 KB ─ rg%2Fwp-content%2Fuploads%2F2024%2F05%2F20240521_no_smoking-2.png&q=70
+⚠️ 12-04 10:03:51 │ 圖片失敗：共 15 張
+⚠️ 12-04 10:03:51 │ #1 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-04 10:03:51 │ #2 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 10:03:51 │ #3 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 10:03:51 │ #4 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+⚠️ 12-04 10:03:51 │ #5 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-04 10:03:51 │ #6 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-04 10:03:51 │ #7 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-04 10:03:51 │ #8 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 10:03:51 │ #9 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 10:03:51 │ #10 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 10:03:51 │ #11 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 10:03:51 │ #12 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-04 10:03:51 │ #13 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-04 10:03:51 │ #14 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ nnielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+⚠️ 12-04 10:03:51 │ #15 False: Viral video of bridge collapse in ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ g%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_3.gif
+🏁 12-04 10:03:51 │ 完成：100 篇文章，共用 1109.3 秒
+🖼️ 12-04 10:03:56 │ 圖片優化完成：共 642 張，631 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:03:56 │ 已寫入 /tmp/rss_sources/output/annielab.xml（777446 bytes）
+💾 12-04 10:03:56 │ 已寫入 /tmp/rss_sources/output/annielab.md（611373 bytes）
+📊 12-04 10:03:56 │ 圖片 631 張：原始 420.02 MB → 最終 17.30 MB，總共慳咗 402.71 MB（95.9%）
+📊 12-04 10:03:56 │ q=75 : 618 張（97.94%）
+📊 12-04 10:03:56 │ q=70 : 5 張（0.79%）
+📊 12-04 10:03:56 │ q=55 : 2 張（0.32%）
+📊 12-04 10:03:56 │ q=45 : 2 張（0.32%）
+📊 12-04 10:03:56 │ q=1  : 4 張（0.63%）
+ℹ️ 12-04 10:03:56 │ 非預設品質（非 q=75）圖片：共 13 張
+   12-04 10:03:56 │ #1 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-04 10:03:56 │ #2 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-04 10:03:56 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-04 10:03:56 │ #4 Analysis: Viral ‘broken-leg women’ video ─ q=70 ─ 94.5 KB ─ %2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1-921x1024.png&q=70
+   12-04 10:03:56 │ #5 Analysis: Viral ‘broken-leg women’ video ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 10:03:56 │ #6 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=70 ─ 95.3 KB ─ ploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1-920x1024.png&q=70
+   12-04 10:03:56 │ #7 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 10:03:56 │ #8 False: Orange rubbish bins in Hong Kong  ─ q=70 ─ 99.9 KB ─ rg%2Fwp-content%2Fuploads%2F2024%2F05%2F20240521_no_smoking-2.png&q=70
+   12-04 10:03:56 │ #9 HKU Business School not yet accepting bi ─ q=70 ─ 99.4 KB ─ ntent%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3-998x1024.jpg&q=70
+   12-04 10:03:56 │ #10 Misleading: ‘Fake Chinese sea cucumber’  ─ q=55 ─ 99.8 KB ─ -content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=55
+   12-04 10:03:56 │ #11 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ 2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+   12-04 10:03:56 │ #12 False: This image used in news reports o ─ q=55 ─ 97.6 KB ─ nt%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2-878x1024.png&q=55
+   12-04 10:03:56 │ #13 虚假：香港街边橙色垃圾桶位置与可吸烟范围无关 | annie lab ─ q=70 ─ 99.9 KB ─ rg%2Fwp-content%2Fuploads%2F2024%2F05%2F20240521_no_smoking-2.png&q=70
+⚠️ 12-04 10:03:56 │ 圖片失敗：共 15 張
+⚠️ 12-04 10:03:56 │ #1 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-04 10:03:56 │ #2 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-04 10:03:56 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 10:03:56 │ #4 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 10:03:56 │ #5 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 10:03:56 │ #6 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 10:03:56 │ #7 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-04 10:03:56 │ #8 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-04 10:03:56 │ #9 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 10:03:56 │ #10 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-04 10:03:56 │ #11 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+⚠️ 12-04 10:03:56 │ #12 False: Viral video of bridge collapse in ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ g%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_3.gif
+⚠️ 12-04 10:03:56 │ #13 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 10:03:56 │ #14 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-04 10:03:56 │ #15 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ nnielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+🏁 12-04 10:03:56 │ 完成：100 篇文章，共用 13.5 秒
+🚀 12-04 10:37:16 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:37:17 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 10:37:17 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 10:37:17 │ 共取得 100 篇文章
+🧵 12-04 10:37:17 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 10:37:42 │ 圖片優化完成：共 642 張，631 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:37:42 │ 已寫入 /tmp/rss_sources/output/annielab.xml（777446 bytes）
+💾 12-04 10:37:42 │ 已寫入 /tmp/rss_sources/output/annielab.md（611373 bytes）
+📊 12-04 10:37:42 │ 圖片 631 張：原始 420.02 MB → 最終 17.30 MB，總共慳咗 402.71 MB（95.9%）
+📊 12-04 10:37:42 │ q=75 : 618 張（97.94%）
+📊 12-04 10:37:42 │ q=70 : 5 張（0.79%）
+📊 12-04 10:37:42 │ q=55 : 2 張（0.32%）
+📊 12-04 10:37:42 │ q=45 : 2 張（0.32%）
+📊 12-04 10:37:42 │ q=1  : 4 張（0.63%）
+ℹ️ 12-04 10:37:42 │ 非預設品質（非 q=75）圖片：共 13 張
+   12-04 10:37:42 │ #1 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-04 10:37:42 │ #2 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-04 10:37:42 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-04 10:37:42 │ #4 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ 2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+   12-04 10:37:42 │ #5 Misleading: ‘Fake Chinese sea cucumber’  ─ q=55 ─ 99.8 KB ─ -content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=55
+   12-04 10:37:42 │ #6 False: This image used in news reports o ─ q=55 ─ 97.6 KB ─ nt%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2-878x1024.png&q=55
+   12-04 10:37:42 │ #7 虚假：香港街边橙色垃圾桶位置与可吸烟范围无关 | annie lab ─ q=70 ─ 99.9 KB ─ rg%2Fwp-content%2Fuploads%2F2024%2F05%2F20240521_no_smoking-2.png&q=70
+   12-04 10:37:42 │ #8 Analysis: Viral ‘broken-leg women’ video ─ q=70 ─ 94.5 KB ─ %2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1-921x1024.png&q=70
+   12-04 10:37:42 │ #9 Analysis: Viral ‘broken-leg women’ video ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 10:37:42 │ #10 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=70 ─ 95.3 KB ─ ploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1-920x1024.png&q=70
+   12-04 10:37:42 │ #11 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 10:37:42 │ #12 False: Orange rubbish bins in Hong Kong  ─ q=70 ─ 99.9 KB ─ rg%2Fwp-content%2Fuploads%2F2024%2F05%2F20240521_no_smoking-2.png&q=70
+   12-04 10:37:42 │ #13 HKU Business School not yet accepting bi ─ q=70 ─ 99.4 KB ─ ntent%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3-998x1024.jpg&q=70
+⚠️ 12-04 10:37:42 │ 圖片失敗：共 15 張
+⚠️ 12-04 10:37:42 │ #1 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-04 10:37:42 │ #2 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-04 10:37:42 │ #3 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-04 10:37:42 │ #4 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 10:37:42 │ #5 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 10:37:42 │ #6 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 10:37:42 │ #7 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+⚠️ 12-04 10:37:42 │ #8 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 10:37:42 │ #9 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 10:37:42 │ #10 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-04 10:37:42 │ #11 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 10:37:42 │ #12 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-04 10:37:42 │ #13 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ nnielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+⚠️ 12-04 10:37:42 │ #14 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-04 10:37:42 │ #15 False: Viral video of bridge collapse in ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ g%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_3.gif
+🏁 12-04 10:37:42 │ 完成：100 篇文章，共用 25.9 秒
+🚀 12-04 10:46:05 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:46:06 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 10:46:06 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 10:46:06 │ 共取得 100 篇文章
+🧵 12-04 10:46:06 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🔁 12-04 10:46:12 │ 第 1/3 次重試 https://annielab.org/2025/04/15/%e6%b2%a1%e6%9c%89%e8%af%81%e6%8d%ae%e8%af%81%e6%98%8e%e9%99%88%e5%90%af%e5%ae%97%e6%8c%87%e6%8e%a7%e4%b8%ad%e5%9b%bd%e6%9f%90%e7%90%86%e5%b7%a5%e5%a4%a7%e5%ad%a6%e6%8c%aa%e7%94%a8%e6%8d%90%e6%ac%be/（HTTPStatusError: HTTP 429），2 秒後再試
+🔁 12-04 10:46:12 │ 第 1/3 次重試 https://annielab.org/2025/05/02/misleading-viral-video-does-not-show-nine-year-old-child-bride-in-iraq-she-is-his-niece/（HTTPStatusError: HTTP 429），2 秒後再試
+🔁 12-04 10:46:12 │ 第 1/3 次重試 https://annielab.org/2025/04/10/no-record-shows-ronnie-chan-accused-a-chinese-university-of-misusing-his-donations/（HTTPStatusError: HTTP 429），2 秒後再試
+🖼️ 12-04 10:47:15 │ 圖片優化完成：共 637 張，626 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:47:15 │ 已寫入 /tmp/rss_sources/output/annielab.xml（771675 bytes）
+💾 12-04 10:47:15 │ 已寫入 /tmp/rss_sources/output/annielab.md（606694 bytes）
+📊 12-04 10:47:15 │ 圖片 626 張：原始 410.49 MB → 最終 16.93 MB，總共慳咗 393.55 MB（95.9%）
+📊 12-04 10:47:15 │ q=75 : 614 張（98.08%）
+📊 12-04 10:47:15 │ q=70 : 3 張（0.48%）
+📊 12-04 10:47:15 │ q=55 : 2 張（0.32%）
+📊 12-04 10:47:15 │ q=45 : 2 張（0.32%）
+📊 12-04 10:47:15 │ q=10 : 1 張（0.16%）
+📊 12-04 10:47:15 │ q=1  : 4 張（0.64%）
+ℹ️ 12-04 10:47:15 │ 非預設品質（非 q=75）圖片：共 12 張
+   12-04 10:47:15 │ #1 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-04 10:47:15 │ #2 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-04 10:47:15 │ #3 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-04 10:47:15 │ #4 Analysis: Viral ‘broken-leg women’ video ─ q=70 ─ 94.5 KB ─ %2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1-921x1024.png&q=70
+   12-04 10:47:15 │ #5 Analysis: Viral ‘broken-leg women’ video ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 10:47:15 │ #6 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ 2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+   12-04 10:47:15 │ #7 False: This image used in news reports o ─ q=55 ─ 97.6 KB ─ nt%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2-878x1024.png&q=55
+   12-04 10:47:15 │ #8 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=70 ─ 95.3 KB ─ ploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1-920x1024.png&q=70
+   12-04 10:47:15 │ #9 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 10:47:15 │ #10 Misleading: ‘Fake Chinese sea cucumber’  ─ q=55 ─ 99.8 KB ─ -content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=55
+   12-04 10:47:15 │ #11 HKU Business School not yet accepting bi ─ q=70 ─ 99.4 KB ─ ntent%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3-998x1024.jpg&q=70
+   12-04 10:47:15 │ #12 False: No arrest at CK Hutchison has bee ─ q=10 ─ 83.8 KB ─ p-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_3.gif&q=10
+⚠️ 12-04 10:47:15 │ 圖片失敗：共 15 張
+⚠️ 12-04 10:47:15 │ #1 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-04 10:47:15 │ #2 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 10:47:15 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 10:47:15 │ #4 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 10:47:15 │ #5 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 10:47:15 │ #6 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 10:47:15 │ #7 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 10:47:15 │ #8 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-04 10:47:15 │ #9 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-04 10:47:15 │ #10 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-04 10:47:15 │ #11 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-04 10:47:15 │ #12 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+⚠️ 12-04 10:47:15 │ #13 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-04 10:47:15 │ #14 False: Viral video of bridge collapse in ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ g%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_3.gif
+⚠️ 12-04 10:47:15 │ #15 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ nnielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+🏁 12-04 10:47:15 │ 完成：100 篇文章，共用 70.1 秒
+🚀 12-04 10:59:45 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:59:46 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 10:59:46 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 10:59:46 │ 共取得 100 篇文章
+🧵 12-04 10:59:46 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 10:59:59 │ 圖片優化完成：共 637 張，626 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:59:59 │ 已寫入 /tmp/rss_sources/output/annielab.xml（771675 bytes）
+💾 12-04 10:59:59 │ 已寫入 /tmp/rss_sources/output/annielab.md（606694 bytes）
+📊 12-04 10:59:59 │ 圖片 626 張：原始 410.49 MB → 最終 16.93 MB，總共慳咗 393.55 MB（95.9%）
+📊 12-04 10:59:59 │ q=75 : 614 張（98.08%）
+📊 12-04 10:59:59 │ q=70 : 3 張（0.48%）
+📊 12-04 10:59:59 │ q=55 : 2 張（0.32%）
+📊 12-04 10:59:59 │ q=45 : 2 張（0.32%）
+📊 12-04 10:59:59 │ q=10 : 1 張（0.16%）
+📊 12-04 10:59:59 │ q=1  : 4 張（0.64%）
+ℹ️ 12-04 10:59:59 │ 非預設品質（非 q=75）圖片：共 12 張
+   12-04 10:59:59 │ #1 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ 2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+   12-04 10:59:59 │ #2 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-04 10:59:59 │ #3 Misleading: ‘Fake Chinese sea cucumber’  ─ q=55 ─ 99.8 KB ─ -content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=55
+   12-04 10:59:59 │ #4 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-04 10:59:59 │ #5 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-04 10:59:59 │ #6 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=70 ─ 95.3 KB ─ ploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1-920x1024.png&q=70
+   12-04 10:59:59 │ #7 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 10:59:59 │ #8 Analysis: Viral ‘broken-leg women’ video ─ q=70 ─ 94.5 KB ─ %2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1-921x1024.png&q=70
+   12-04 10:59:59 │ #9 Analysis: Viral ‘broken-leg women’ video ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 10:59:59 │ #10 HKU Business School not yet accepting bi ─ q=70 ─ 99.4 KB ─ ntent%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3-998x1024.jpg&q=70
+   12-04 10:59:59 │ #11 False: This image used in news reports o ─ q=55 ─ 97.6 KB ─ nt%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2-878x1024.png&q=55
+   12-04 10:59:59 │ #12 False: No arrest at CK Hutchison has bee ─ q=10 ─ 83.8 KB ─ p-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_3.gif&q=10
+⚠️ 12-04 10:59:59 │ 圖片失敗：共 15 張
+⚠️ 12-04 10:59:59 │ #1 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 10:59:59 │ #2 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-04 10:59:59 │ #3 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-04 10:59:59 │ #4 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 10:59:59 │ #5 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ nnielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+⚠️ 12-04 10:59:59 │ #6 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 10:59:59 │ #7 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 10:59:59 │ #8 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 10:59:59 │ #9 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 10:59:59 │ #10 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-04 10:59:59 │ #11 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-04 10:59:59 │ #12 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-04 10:59:59 │ #13 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-04 10:59:59 │ #14 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+⚠️ 12-04 10:59:59 │ #15 False: Viral video of bridge collapse in ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ g%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_3.gif
+🏁 12-04 10:59:59 │ 完成：100 篇文章，共用 13.9 秒
+🚀 12-04 11:16:45 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:16:46 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 11:16:46 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 11:16:46 │ 共取得 100 篇文章
+🧵 12-04 11:16:46 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 11:16:58 │ 圖片優化完成：共 637 張，626 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:16:58 │ 已寫入 /tmp/rss_sources/output/annielab.xml（771675 bytes）
+💾 12-04 11:16:58 │ 已寫入 /tmp/rss_sources/output/annielab.md（606694 bytes）
+📊 12-04 11:16:58 │ 圖片 626 張：原始 410.49 MB → 最終 16.93 MB，總共慳咗 393.55 MB（95.9%）
+📊 12-04 11:16:58 │ q=75 : 614 張（98.08%）
+📊 12-04 11:16:58 │ q=70 : 3 張（0.48%）
+📊 12-04 11:16:58 │ q=55 : 2 張（0.32%）
+📊 12-04 11:16:58 │ q=45 : 2 張（0.32%）
+📊 12-04 11:16:58 │ q=10 : 1 張（0.16%）
+📊 12-04 11:16:58 │ q=1  : 4 張（0.64%）
+ℹ️ 12-04 11:16:58 │ 非預設品質（非 q=75）圖片：共 12 張
+   12-04 11:16:58 │ #1 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-04 11:16:58 │ #2 False: This image used in news reports o ─ q=55 ─ 97.6 KB ─ nt%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2-878x1024.png&q=55
+   12-04 11:16:58 │ #3 False: No arrest at CK Hutchison has bee ─ q=10 ─ 83.8 KB ─ p-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_3.gif&q=10
+   12-04 11:16:58 │ #4 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ 2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+   12-04 11:16:58 │ #5 Misleading: ‘Fake Chinese sea cucumber’  ─ q=55 ─ 99.8 KB ─ -content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=55
+   12-04 11:16:58 │ #6 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-04 11:16:58 │ #7 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-04 11:16:58 │ #8 Analysis: Viral ‘broken-leg women’ video ─ q=70 ─ 94.5 KB ─ %2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1-921x1024.png&q=70
+   12-04 11:16:58 │ #9 Analysis: Viral ‘broken-leg women’ video ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 11:16:58 │ #10 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=70 ─ 95.3 KB ─ ploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1-920x1024.png&q=70
+   12-04 11:16:58 │ #11 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 11:16:58 │ #12 HKU Business School not yet accepting bi ─ q=70 ─ 99.4 KB ─ ntent%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3-998x1024.jpg&q=70
+⚠️ 12-04 11:16:58 │ 圖片失敗：共 15 張
+⚠️ 12-04 11:16:58 │ #1 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 11:16:58 │ #2 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 11:16:58 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 11:16:58 │ #4 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 11:16:58 │ #5 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-04 11:16:58 │ #6 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-04 11:16:58 │ #7 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-04 11:16:58 │ #8 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 11:16:58 │ #9 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ nnielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+⚠️ 12-04 11:16:58 │ #10 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 11:16:58 │ #11 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-04 11:16:58 │ #12 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-04 11:16:58 │ #13 False: Viral video of bridge collapse in ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ g%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_3.gif
+⚠️ 12-04 11:16:58 │ #14 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-04 11:16:58 │ #15 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+🏁 12-04 11:16:58 │ 完成：100 篇文章，共用 13.8 秒
+🚀 12-04 11:49:31 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:49:32 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 11:49:32 │ sitemap 共搵到 100 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 11:49:32 │ 共取得 100 篇文章
+🧵 12-04 11:49:32 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 11:50:22 │ 圖片優化完成：共 637 張，626 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:50:22 │ 已寫入 /tmp/rss_sources/output/annielab.xml（771675 bytes）
+💾 12-04 11:50:22 │ 已寫入 /tmp/rss_sources/output/annielab.md（606694 bytes）
+📊 12-04 11:50:22 │ 圖片 626 張：原始 410.49 MB → 最終 16.93 MB，總共慳咗 393.55 MB（95.9%）
+📊 12-04 11:50:22 │ q=75 : 614 張（98.08%）
+📊 12-04 11:50:22 │ q=70 : 3 張（0.48%）
+📊 12-04 11:50:22 │ q=55 : 2 張（0.32%）
+📊 12-04 11:50:22 │ q=45 : 2 張（0.32%）
+📊 12-04 11:50:22 │ q=10 : 1 張（0.16%）
+📊 12-04 11:50:22 │ q=1  : 4 張（0.64%）
+ℹ️ 12-04 11:50:22 │ 非預設品質（非 q=75）圖片：共 12 張
+   12-04 11:50:22 │ #1 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-04 11:50:22 │ #2 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-04 11:50:22 │ #3 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-04 11:50:22 │ #4 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ 2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+   12-04 11:50:22 │ #5 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=70 ─ 95.3 KB ─ ploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1-920x1024.png&q=70
+   12-04 11:50:22 │ #6 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 11:50:22 │ #7 Analysis: Viral ‘broken-leg women’ video ─ q=70 ─ 94.5 KB ─ %2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1-921x1024.png&q=70
+   12-04 11:50:22 │ #8 Analysis: Viral ‘broken-leg women’ video ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 11:50:22 │ #9 Misleading: ‘Fake Chinese sea cucumber’  ─ q=55 ─ 99.8 KB ─ -content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=55
+   12-04 11:50:22 │ #10 HKU Business School not yet accepting bi ─ q=70 ─ 99.4 KB ─ ntent%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3-998x1024.jpg&q=70
+   12-04 11:50:22 │ #11 False: This image used in news reports o ─ q=55 ─ 97.6 KB ─ nt%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2-878x1024.png&q=55
+   12-04 11:50:22 │ #12 False: No arrest at CK Hutchison has bee ─ q=10 ─ 83.8 KB ─ p-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_3.gif&q=10
+⚠️ 12-04 11:50:22 │ 圖片失敗：共 15 張
+⚠️ 12-04 11:50:22 │ #1 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 11:50:22 │ #2 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 11:50:22 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 11:50:22 │ #4 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 11:50:22 │ #5 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 11:50:22 │ #6 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-04 11:50:22 │ #7 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 11:50:22 │ #8 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-04 11:50:22 │ #9 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-04 11:50:22 │ #10 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+⚠️ 12-04 11:50:22 │ #11 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-04 11:50:22 │ #12 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-04 11:50:22 │ #13 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-04 11:50:22 │ #14 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ nnielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+⚠️ 12-04 11:50:22 │ #15 False: Viral video of bridge collapse in ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ g%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_3.gif
+💾 12-04 11:50:22 │ 狀態＋快取已儲存（100 篇）：下次執行用 HEAD／ETag／lastmod 做平價 revalidation
+🏁 12-04 11:50:22 │ 完成：100 篇文章，共用 50.9 秒
+🚀 12-04 12:02:38 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:02:39 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 12:02:39 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:02:39 │ 共取得 100 篇文章
+🧵 12-04 12:02:39 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:02:57 │ 圖片優化完成：共 637 張，626 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:02:57 │ 已寫入 /tmp/rss_sources/output/annielab.xml（771675 bytes）
+💾 12-04 12:02:57 │ 已寫入 /tmp/rss_sources/output/annielab.md（606694 bytes）
+📊 12-04 12:02:57 │ 圖片 626 張：原始 410.49 MB → 最終 16.93 MB，總共慳咗 393.55 MB（95.9%）
+📊 12-04 12:02:57 │ q=75 : 614 張（98.08%）
+📊 12-04 12:02:57 │ q=70 : 3 張（0.48%）
+📊 12-04 12:02:57 │ q=55 : 2 張（0.32%）
+📊 12-04 12:02:57 │ q=45 : 2 張（0.32%）
+📊 12-04 12:02:57 │ q=10 : 1 張（0.16%）
+📊 12-04 12:02:57 │ q=1  : 4 張（0.64%）
+ℹ️ 12-04 12:02:57 │ 非預設品質（非 q=75）圖片：共 12 張
+   12-04 12:02:57 │ #1 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-04 12:02:57 │ #2 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-04 12:02:57 │ #3 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-04 12:02:57 │ #4 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ 2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+   12-04 12:02:57 │ #5 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=70 ─ 95.3 KB ─ ploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1-920x1024.png&q=70
+   12-04 12:02:57 │ #6 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 12:02:57 │ #7 Analysis: Viral ‘broken-leg women’ video ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 12:02:57 │ #8 Analysis: Viral ‘broken-leg women’ video ─ q=70 ─ 94.5 KB ─ %2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1-921x1024.png&q=70
+   12-04 12:02:57 │ #9 Misleading: ‘Fake Chinese sea cucumber’  ─ q=55 ─ 99.8 KB ─ -content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=55
+   12-04 12:02:57 │ #10 HKU Business School not yet accepting bi ─ q=70 ─ 99.4 KB ─ ntent%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3-998x1024.jpg&q=70
+   12-04 12:02:57 │ #11 False: This image used in news reports o ─ q=55 ─ 97.6 KB ─ nt%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2-878x1024.png&q=55
+   12-04 12:02:57 │ #12 False: No arrest at CK Hutchison has bee ─ q=10 ─ 83.8 KB ─ p-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_3.gif&q=10
+⚠️ 12-04 12:02:57 │ 圖片失敗：共 15 張
+⚠️ 12-04 12:02:57 │ #1 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 12:02:57 │ #2 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 12:02:57 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 12:02:57 │ #4 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 12:02:57 │ #5 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 12:02:57 │ #6 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 12:02:57 │ #7 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-04 12:02:57 │ #8 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+⚠️ 12-04 12:02:57 │ #9 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-04 12:02:57 │ #10 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-04 12:02:57 │ #11 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-04 12:02:57 │ #12 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-04 12:02:57 │ #13 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-04 12:02:57 │ #14 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ nnielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+⚠️ 12-04 12:02:57 │ #15 False: Viral video of bridge collapse in ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ g%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_3.gif
+♻️ 12-04 12:02:57 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:02:57 │ 完成：100 篇文章，共用 18.9 秒
+🚀 12-04 12:10:48 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:10:49 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 12:10:49 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:10:49 │ 共取得 100 篇文章
+🧵 12-04 12:10:49 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:10:52 │ 圖片優化完成：共 637 張，626 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:10:52 │ 已寫入 /tmp/rss_sources/output/annielab.xml（771675 bytes）
+💾 12-04 12:10:52 │ 已寫入 /tmp/rss_sources/output/annielab.md（606694 bytes）
+📊 12-04 12:10:52 │ 圖片 626 張：原始 410.49 MB → 最終 16.93 MB，總共慳咗 393.55 MB（95.9%）
+📊 12-04 12:10:52 │ q=75 : 614 張（98.08%）
+📊 12-04 12:10:52 │ q=70 : 3 張（0.48%）
+📊 12-04 12:10:52 │ q=55 : 2 張（0.32%）
+📊 12-04 12:10:52 │ q=45 : 2 張（0.32%）
+📊 12-04 12:10:52 │ q=10 : 1 張（0.16%）
+📊 12-04 12:10:52 │ q=1  : 4 張（0.64%）
+ℹ️ 12-04 12:10:52 │ 非預設品質（非 q=75）圖片：共 12 張
+   12-04 12:10:52 │ #1 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-04 12:10:52 │ #2 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-04 12:10:52 │ #3 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-04 12:10:52 │ #4 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ 2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+   12-04 12:10:52 │ #5 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=70 ─ 95.3 KB ─ ploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1-920x1024.png&q=70
+   12-04 12:10:52 │ #6 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 12:10:52 │ #7 Analysis: Viral ‘broken-leg women’ video ─ q=70 ─ 94.5 KB ─ %2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1-921x1024.png&q=70
+   12-04 12:10:52 │ #8 Analysis: Viral ‘broken-leg women’ video ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 12:10:52 │ #9 Misleading: ‘Fake Chinese sea cucumber’  ─ q=55 ─ 99.8 KB ─ -content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=55
+   12-04 12:10:52 │ #10 HKU Business School not yet accepting bi ─ q=70 ─ 99.4 KB ─ ntent%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3-998x1024.jpg&q=70
+   12-04 12:10:52 │ #11 False: This image used in news reports o ─ q=55 ─ 97.6 KB ─ nt%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2-878x1024.png&q=55
+   12-04 12:10:52 │ #12 False: No arrest at CK Hutchison has bee ─ q=10 ─ 83.8 KB ─ p-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_3.gif&q=10
+⚠️ 12-04 12:10:52 │ 圖片失敗：共 15 張
+⚠️ 12-04 12:10:52 │ #1 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 12:10:52 │ #2 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 12:10:52 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 12:10:52 │ #4 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 12:10:52 │ #5 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 12:10:52 │ #6 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 12:10:52 │ #7 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-04 12:10:52 │ #8 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+⚠️ 12-04 12:10:52 │ #9 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-04 12:10:52 │ #10 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-04 12:10:52 │ #11 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-04 12:10:52 │ #12 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-04 12:10:52 │ #13 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-04 12:10:52 │ #14 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ nnielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+⚠️ 12-04 12:10:52 │ #15 False: Viral video of bridge collapse in ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ g%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_3.gif
+♻️ 12-04 12:10:52 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:10:52 │ 完成：100 篇文章，共用 4.4 秒
+🚀 12-04 12:23:24 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:23:25 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 12:23:25 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:23:25 │ 共取得 100 篇文章
+🧵 12-04 12:23:25 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:24:12 │ 圖片優化完成：共 637 張，626 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:24:12 │ 已寫入 /tmp/rss_sources/output/annielab.xml（771675 bytes）
+💾 12-04 12:24:12 │ 已寫入 /tmp/rss_sources/output/annielab.md（606694 bytes）
+📊 12-04 12:24:12 │ 圖片 626 張：原始 410.49 MB → 最終 16.93 MB，總共慳咗 393.55 MB（95.9%）
+📊 12-04 12:24:12 │ q=75 : 614 張（98.08%）
+📊 12-04 12:24:12 │ q=70 : 3 張（0.48%）
+📊 12-04 12:24:12 │ q=55 : 2 張（0.32%）
+📊 12-04 12:24:12 │ q=45 : 2 張（0.32%）
+📊 12-04 12:24:12 │ q=10 : 1 張（0.16%）
+📊 12-04 12:24:12 │ q=1  : 4 張（0.64%）
+ℹ️ 12-04 12:24:12 │ 非預設品質（非 q=75）圖片：共 12 張
+   12-04 12:24:12 │ #1 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-04 12:24:12 │ #2 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-04 12:24:12 │ #3 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-04 12:24:12 │ #4 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ 2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+   12-04 12:24:12 │ #5 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=70 ─ 95.3 KB ─ ploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1-920x1024.png&q=70
+   12-04 12:24:12 │ #6 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 12:24:12 │ #7 Analysis: Viral ‘broken-leg women’ video ─ q=70 ─ 94.5 KB ─ %2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1-921x1024.png&q=70
+   12-04 12:24:12 │ #8 Analysis: Viral ‘broken-leg women’ video ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 12:24:12 │ #9 Misleading: ‘Fake Chinese sea cucumber’  ─ q=55 ─ 99.8 KB ─ -content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=55
+   12-04 12:24:12 │ #10 HKU Business School not yet accepting bi ─ q=70 ─ 99.4 KB ─ ntent%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3-998x1024.jpg&q=70
+   12-04 12:24:12 │ #11 False: This image used in news reports o ─ q=55 ─ 97.6 KB ─ nt%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2-878x1024.png&q=55
+   12-04 12:24:12 │ #12 False: No arrest at CK Hutchison has bee ─ q=10 ─ 83.8 KB ─ p-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_3.gif&q=10
+⚠️ 12-04 12:24:12 │ 圖片失敗：共 15 張
+⚠️ 12-04 12:24:12 │ #1 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 12:24:12 │ #2 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 12:24:12 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 12:24:12 │ #4 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 12:24:12 │ #5 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 12:24:12 │ #6 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-04 12:24:12 │ #7 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 12:24:12 │ #8 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-04 12:24:12 │ #9 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-04 12:24:12 │ #10 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-04 12:24:12 │ #11 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+⚠️ 12-04 12:24:12 │ #12 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-04 12:24:12 │ #13 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-04 12:24:12 │ #14 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ nnielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+⚠️ 12-04 12:24:12 │ #15 False: Viral video of bridge collapse in ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ g%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_3.gif
+♻️ 12-04 12:24:12 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:24:12 │ 完成：100 篇文章，共用 47.6 秒
+🚀 12-04 12:34:29 │ Annie Lab 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:34:30 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 12:34:30 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:34:30 │ 共取得 100 篇文章
+🧵 12-04 12:34:30 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:34:44 │ 圖片優化完成：共 637 張，626 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:34:44 │ 已寫入 /tmp/rss_sources/output/annielab.xml（771675 bytes）
+💾 12-04 12:34:44 │ 已寫入 /tmp/rss_sources/output/annielab.md（606694 bytes）
+📊 12-04 12:34:44 │ 圖片 626 張：原始 410.49 MB → 最終 16.93 MB，總共慳咗 393.55 MB（95.9%）
+📊 12-04 12:34:44 │ q=75 : 614 張（98.08%）
+📊 12-04 12:34:44 │ q=70 : 3 張（0.48%）
+📊 12-04 12:34:44 │ q=55 : 2 張（0.32%）
+📊 12-04 12:34:44 │ q=45 : 2 張（0.32%）
+📊 12-04 12:34:44 │ q=10 : 1 張（0.16%）
+📊 12-04 12:34:44 │ q=1  : 4 張（0.64%）
+ℹ️ 12-04 12:34:44 │ 非預設品質（非 q=75）圖片：共 12 張
+   12-04 12:34:44 │ #1 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ %2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-04 12:34:44 │ #2 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-04 12:34:44 │ #3 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ b.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-04 12:34:44 │ #4 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ 2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+   12-04 12:34:44 │ #5 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=70 ─ 95.3 KB ─ ploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1-920x1024.png&q=70
+   12-04 12:34:44 │ #6 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段 | annie ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 12:34:44 │ #7 Analysis: Viral ‘broken-leg women’ video ─ q=70 ─ 94.5 KB ─ %2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1-921x1024.png&q=70
+   12-04 12:34:44 │ #8 Analysis: Viral ‘broken-leg women’ video ─ q=45 ─ 97.5 KB ─ Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45
+   12-04 12:34:44 │ #9 Misleading: ‘Fake Chinese sea cucumber’  ─ q=55 ─ 99.8 KB ─ -content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-1.png&q=55
+   12-04 12:34:44 │ #10 HKU Business School not yet accepting bi ─ q=70 ─ 99.4 KB ─ ntent%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3-998x1024.jpg&q=70
+   12-04 12:34:44 │ #11 False: This image used in news reports o ─ q=55 ─ 97.6 KB ─ nt%2Fuploads%2F2025%2F09%2F20250918_London-Protest_2-878x1024.png&q=55
+   12-04 12:34:44 │ #12 False: No arrest at CK Hutchison has bee ─ q=10 ─ 83.8 KB ─ p-content%2Fuploads%2F2025%2F04%2F20250401_LiKashing_arrest_3.gif&q=10
+⚠️ 12-04 12:34:44 │ 圖片失敗：共 15 張
+⚠️ 12-04 12:34:44 │ #1 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ %2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-04 12:34:44 │ #2 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-04 12:34:44 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-04 12:34:44 │ #4 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-04 12:34:44 │ #5 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ annielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-04 12:34:44 │ #6 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-04 12:34:44 │ #7 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ -content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-04 12:34:44 │ #8 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+⚠️ 12-04 12:34:44 │ #9 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-04 12:34:44 │ #10 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-04 12:34:44 │ #11 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ 2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-04 12:34:44 │ #12 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-04 12:34:44 │ #13 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ ntent%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-04 12:34:44 │ #14 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ nnielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+⚠️ 12-04 12:34:44 │ #15 False: Viral video of bridge collapse in ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ g%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_3.gif
+♻️ 12-04 12:34:44 │ HTTP 快取：條件式 revalidate 102 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:34:44 │ 完成：100 篇文章，共用 14.6 秒
+🚀 12-04 17:21:23 │ Annie Lab 轉載器啟動（最多 12 篇，逾時 25 秒）
+📡 12-04 17:21:25 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 17:21:25 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 17:21:25 │ 共取得 12 篇文章
+🧵 12-04 17:21:25 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 17:21:26 │ 圖片優化完成：共 65 張，65 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 17:21:26 │ 已寫入 /tmp/feeds/annielab.xml（84471 bytes）
+💾 12-04 17:21:26 │ 已寫入 /tmp/feeds/annielab.md（65746 bytes）
+📊 12-04 17:21:26 │ 圖片 65 張：原始 26.25 MB → 最終 1.75 MB，總共慳咗 24.50 MB（93.3%）
+📊 12-04 17:21:26 │ q=75 : 65 張（100.00%）
+🗂️ 12-04 17:21:26 │ 狀態 DB 已更新：12 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-04 17:21:26 │ HTTP 快取：條件式 revalidate 14 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 17:21:26 │ 完成：12 篇文章，共用 3.1 秒

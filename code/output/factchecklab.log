@@ -1,0 +1,595 @@
+🚀 12-04 09:01:05 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 09:01:07 │ feed 內有 15 篇文章
+✅ 12-04 09:01:07 │ 共取得 15 篇文章
+🧵 12-04 09:01:07 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 09:01:08 │ 圖片優化完成：共 98 張，98 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 09:01:08 │ 已寫入 /tmp/rss_sources/output/factchecklab.xml（274765 bytes）
+💾 12-04 09:01:08 │ 已寫入 /tmp/rss_sources/output/factchecklab.md（84931 bytes）
+📊 12-04 09:01:08 │ 圖片 98 張：原始 54.58 MB → 最終 3.94 MB，總共慳咗 50.63 MB（92.8%）
+📊 12-04 09:01:08 │ q=75 : 95 張（96.94%）
+📊 12-04 09:01:08 │ q=70 : 1 張（1.02%）
+📊 12-04 09:01:08 │ q=60 : 1 張（1.02%）
+📊 12-04 09:01:08 │ q=55 : 1 張（1.02%）
+ℹ️ 12-04 09:01:08 │ 非預設品質（非 q=75）圖片：共 3 張
+   12-04 09:01:08 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ -cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 09:01:08 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片 ─ q=70 ─ 100.0 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 09:01:08 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成 ─ q=55 ─ 98.9 KB ─ factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+🏁 12-04 09:01:08 │ 完成：15 篇文章，共用 2.8 秒
+🚀 12-04 09:31:38 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 09:31:39 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 09:31:40 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 09:31:40 │ 共取得 100 篇文章
+🧵 12-04 09:31:40 │ 單一 event loop 模式（GIL build 或文章量少）
+🚀 12-04 09:37:34 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 09:37:35 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 09:37:37 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 09:37:37 │ 共取得 100 篇文章
+🧵 12-04 09:37:37 │ 單一 event loop 模式（GIL build 或文章量少）
+🛑 12-04 09:41:37 │ 收到中斷訊號，結束
+🛑 12-04 09:45:21 │ 收到中斷訊號，結束
+🚀 12-04 09:58:46 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 09:58:47 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 09:58:48 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 09:58:48 │ 共取得 100 篇文章
+🧵 12-04 09:58:48 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 10:03:41 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:03:41 │ 已寫入 /tmp/rss_sources/output/factchecklab.xml（771917 bytes）
+💾 12-04 10:03:41 │ 已寫入 /tmp/rss_sources/output/factchecklab.md（593963 bytes）
+📊 12-04 10:03:41 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 10:03:41 │ q=75 : 811 張（95.41%）
+📊 12-04 10:03:41 │ q=70 : 8 張（0.94%）
+📊 12-04 10:03:41 │ q=65 : 4 張（0.47%）
+📊 12-04 10:03:41 │ q=60 : 2 張（0.24%）
+📊 12-04 10:03:41 │ q=55 : 4 張（0.47%）
+📊 12-04 10:03:41 │ q=50 : 4 張（0.47%）
+📊 12-04 10:03:41 │ q=45 : 2 張（0.24%）
+📊 12-04 10:03:41 │ q=40 : 4 張（0.47%）
+📊 12-04 10:03:41 │ q=35 : 3 張（0.35%）
+📊 12-04 10:03:41 │ q=30 : 2 張（0.24%）
+📊 12-04 10:03:41 │ q=20 : 2 張（0.24%）
+📊 12-04 10:03:41 │ q=10 : 1 張（0.12%）
+📊 12-04 10:03:41 │ q=5  : 1 張（0.12%）
+📊 12-04 10:03:41 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 10:03:41 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 10:03:41 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ -cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 10:03:41 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 10:03:41 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 10:03:41 │ #4 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 10:03:41 │ #5 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ 1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 10:03:41 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ %2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 10:03:41 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 10:03:41 │ #8 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ ps%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 10:03:41 │ #9 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 10:03:41 │ #10 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 10:03:41 │ #11 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 10:03:41 │ #12 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ -cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+   12-04 10:03:41 │ #13 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 10:03:41 │ #14 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 10:03:41 │ #15 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ s%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 10:03:41 │ #16 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 10:03:41 │ #17 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 10:03:41 │ #18 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ =https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 10:03:41 │ #19 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 10:03:41 │ #20 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ actchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+🏁 12-04 10:03:41 │ 完成：100 篇文章，共用 295.5 秒
+🚀 12-04 10:36:47 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:36:48 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 10:36:49 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 10:36:49 │ 共取得 100 篇文章
+🧵 12-04 10:36:49 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 10:37:15 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:37:15 │ 已寫入 /tmp/rss_sources/output/factchecklab.xml（771917 bytes）
+💾 12-04 10:37:15 │ 已寫入 /tmp/rss_sources/output/factchecklab.md（593963 bytes）
+📊 12-04 10:37:15 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 10:37:15 │ q=75 : 811 張（95.41%）
+📊 12-04 10:37:15 │ q=70 : 8 張（0.94%）
+📊 12-04 10:37:15 │ q=65 : 4 張（0.47%）
+📊 12-04 10:37:15 │ q=60 : 2 張（0.24%）
+📊 12-04 10:37:15 │ q=55 : 4 張（0.47%）
+📊 12-04 10:37:15 │ q=50 : 4 張（0.47%）
+📊 12-04 10:37:15 │ q=45 : 2 張（0.24%）
+📊 12-04 10:37:15 │ q=40 : 4 張（0.47%）
+📊 12-04 10:37:15 │ q=35 : 3 張（0.35%）
+📊 12-04 10:37:15 │ q=30 : 2 張（0.24%）
+📊 12-04 10:37:15 │ q=20 : 2 張（0.24%）
+📊 12-04 10:37:15 │ q=10 : 1 張（0.12%）
+📊 12-04 10:37:15 │ q=5  : 1 張（0.12%）
+📊 12-04 10:37:15 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 10:37:15 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 10:37:15 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ -cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 10:37:15 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 10:37:15 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 10:37:15 │ #4 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ 1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 10:37:15 │ #5 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 10:37:15 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ %2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 10:37:15 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 10:37:15 │ #8 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ ps%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 10:37:15 │ #9 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 10:37:15 │ #10 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 10:37:15 │ #11 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ s%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 10:37:15 │ #12 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 10:37:15 │ #13 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 10:37:15 │ #14 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 10:37:15 │ #15 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 10:37:15 │ #16 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 10:37:15 │ #17 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ =https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 10:37:15 │ #18 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ -cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+   12-04 10:37:15 │ #19 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 10:37:15 │ #20 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ actchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+🏁 12-04 10:37:15 │ 完成：100 篇文章，共用 28.5 秒
+🚀 12-04 10:59:11 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:59:12 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 10:59:13 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 10:59:13 │ 共取得 100 篇文章
+🧵 12-04 10:59:13 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 10:59:44 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:59:44 │ 已寫入 /tmp/rss_sources/output/factchecklab.xml（771917 bytes）
+💾 12-04 10:59:44 │ 已寫入 /tmp/rss_sources/output/factchecklab.md（593963 bytes）
+📊 12-04 10:59:44 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 10:59:44 │ q=75 : 811 張（95.41%）
+📊 12-04 10:59:44 │ q=70 : 8 張（0.94%）
+📊 12-04 10:59:44 │ q=65 : 4 張（0.47%）
+📊 12-04 10:59:44 │ q=60 : 2 張（0.24%）
+📊 12-04 10:59:44 │ q=55 : 4 張（0.47%）
+📊 12-04 10:59:44 │ q=50 : 4 張（0.47%）
+📊 12-04 10:59:44 │ q=45 : 2 張（0.24%）
+📊 12-04 10:59:44 │ q=40 : 4 張（0.47%）
+📊 12-04 10:59:44 │ q=35 : 3 張（0.35%）
+📊 12-04 10:59:44 │ q=30 : 2 張（0.24%）
+📊 12-04 10:59:44 │ q=20 : 2 張（0.24%）
+📊 12-04 10:59:44 │ q=10 : 1 張（0.12%）
+📊 12-04 10:59:44 │ q=5  : 1 張（0.12%）
+📊 12-04 10:59:44 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 10:59:44 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 10:59:44 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ -cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 10:59:44 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 10:59:44 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 10:59:44 │ #4 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ 1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 10:59:44 │ #5 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 10:59:44 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ %2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 10:59:44 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 10:59:44 │ #8 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 10:59:44 │ #9 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ ps%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 10:59:44 │ #10 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 10:59:44 │ #11 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 10:59:44 │ #12 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 10:59:44 │ #13 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ s%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 10:59:44 │ #14 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ =https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 10:59:44 │ #15 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 10:59:44 │ #16 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 10:59:44 │ #17 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 10:59:44 │ #18 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 10:59:44 │ #19 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ actchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+   12-04 10:59:44 │ #20 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ -cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+🏁 12-04 10:59:44 │ 完成：100 篇文章，共用 33.0 秒
+🚀 12-04 11:15:59 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:16:00 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 11:16:01 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 11:16:01 │ 共取得 100 篇文章
+🧵 12-04 11:16:01 │ 自由執行緒模式：4 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 11:16:44 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:16:44 │ 已寫入 /tmp/rss_sources/output/factchecklab.xml（771917 bytes）
+💾 12-04 11:16:44 │ 已寫入 /tmp/rss_sources/output/factchecklab.md（593963 bytes）
+📊 12-04 11:16:44 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 11:16:44 │ q=75 : 811 張（95.41%）
+📊 12-04 11:16:44 │ q=70 : 8 張（0.94%）
+📊 12-04 11:16:44 │ q=65 : 4 張（0.47%）
+📊 12-04 11:16:44 │ q=60 : 2 張（0.24%）
+📊 12-04 11:16:44 │ q=55 : 4 張（0.47%）
+📊 12-04 11:16:44 │ q=50 : 4 張（0.47%）
+📊 12-04 11:16:44 │ q=45 : 2 張（0.24%）
+📊 12-04 11:16:44 │ q=40 : 4 張（0.47%）
+📊 12-04 11:16:44 │ q=35 : 3 張（0.35%）
+📊 12-04 11:16:44 │ q=30 : 2 張（0.24%）
+📊 12-04 11:16:44 │ q=20 : 2 張（0.24%）
+📊 12-04 11:16:44 │ q=10 : 1 張（0.12%）
+📊 12-04 11:16:44 │ q=5  : 1 張（0.12%）
+📊 12-04 11:16:44 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 11:16:44 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 11:16:44 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ -cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 11:16:44 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 11:16:44 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 11:16:44 │ #4 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ 1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 11:16:44 │ #5 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 11:16:44 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ %2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 11:16:44 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ ps%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 11:16:44 │ #8 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 11:16:44 │ #9 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 11:16:44 │ #10 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 11:16:44 │ #11 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 11:16:44 │ #12 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 11:16:44 │ #13 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 11:16:44 │ #14 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 11:16:44 │ #15 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 11:16:44 │ #16 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ s%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 11:16:44 │ #17 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ =https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 11:16:44 │ #18 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 11:16:44 │ #19 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ actchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+   12-04 11:16:44 │ #20 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ -cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+🏁 12-04 11:16:44 │ 完成：100 篇文章，共用 44.8 秒
+🚀 12-04 11:47:46 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:47:47 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 11:47:48 │ sitemap 共搵到 100 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 11:47:48 │ 共取得 100 篇文章
+🧵 12-04 11:47:48 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 11:49:30 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:49:30 │ 已寫入 /tmp/rss_sources/output/factchecklab.xml（771917 bytes）
+💾 12-04 11:49:30 │ 已寫入 /tmp/rss_sources/output/factchecklab.md（593963 bytes）
+📊 12-04 11:49:30 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 11:49:30 │ q=75 : 811 張（95.41%）
+📊 12-04 11:49:30 │ q=70 : 8 張（0.94%）
+📊 12-04 11:49:30 │ q=65 : 4 張（0.47%）
+📊 12-04 11:49:30 │ q=60 : 2 張（0.24%）
+📊 12-04 11:49:30 │ q=55 : 4 張（0.47%）
+📊 12-04 11:49:30 │ q=50 : 4 張（0.47%）
+📊 12-04 11:49:30 │ q=45 : 2 張（0.24%）
+📊 12-04 11:49:30 │ q=40 : 4 張（0.47%）
+📊 12-04 11:49:30 │ q=35 : 3 張（0.35%）
+📊 12-04 11:49:30 │ q=30 : 2 張（0.24%）
+📊 12-04 11:49:30 │ q=20 : 2 張（0.24%）
+📊 12-04 11:49:30 │ q=10 : 1 張（0.12%）
+📊 12-04 11:49:30 │ q=5  : 1 張（0.12%）
+📊 12-04 11:49:30 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 11:49:30 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 11:49:30 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ -cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 11:49:30 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 11:49:30 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 11:49:30 │ #4 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ 1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 11:49:30 │ #5 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 11:49:30 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ %2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 11:49:30 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 11:49:30 │ #8 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ ps%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 11:49:30 │ #9 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 11:49:30 │ #10 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ s%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 11:49:30 │ #11 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 11:49:30 │ #12 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 11:49:30 │ #13 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 11:49:30 │ #14 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ =https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 11:49:30 │ #15 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 11:49:30 │ #16 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 11:49:30 │ #17 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 11:49:30 │ #18 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ -cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+   12-04 11:49:30 │ #19 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 11:49:30 │ #20 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ actchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+💾 12-04 11:49:30 │ 狀態＋快取已儲存（100 篇）：下次執行用 HEAD／ETag／lastmod 做平價 revalidation
+🏁 12-04 11:49:30 │ 完成：100 篇文章，共用 103.8 秒
+🚀 12-04 12:00:52 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:00:53 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 12:00:54 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:00:54 │ 共取得 100 篇文章
+🧵 12-04 12:00:54 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:02:37 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:02:37 │ 已寫入 /tmp/rss_sources/output/factchecklab.xml（771917 bytes）
+💾 12-04 12:02:37 │ 已寫入 /tmp/rss_sources/output/factchecklab.md（593963 bytes）
+📊 12-04 12:02:37 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 12:02:37 │ q=75 : 811 張（95.41%）
+📊 12-04 12:02:37 │ q=70 : 8 張（0.94%）
+📊 12-04 12:02:37 │ q=65 : 4 張（0.47%）
+📊 12-04 12:02:37 │ q=60 : 2 張（0.24%）
+📊 12-04 12:02:37 │ q=55 : 4 張（0.47%）
+📊 12-04 12:02:37 │ q=50 : 4 張（0.47%）
+📊 12-04 12:02:37 │ q=45 : 2 張（0.24%）
+📊 12-04 12:02:37 │ q=40 : 4 張（0.47%）
+📊 12-04 12:02:37 │ q=35 : 3 張（0.35%）
+📊 12-04 12:02:37 │ q=30 : 2 張（0.24%）
+📊 12-04 12:02:37 │ q=20 : 2 張（0.24%）
+📊 12-04 12:02:37 │ q=10 : 1 張（0.12%）
+📊 12-04 12:02:37 │ q=5  : 1 張（0.12%）
+📊 12-04 12:02:37 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 12:02:37 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 12:02:37 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ -cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 12:02:37 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 12:02:37 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 12:02:37 │ #4 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ 1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 12:02:37 │ #5 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 12:02:37 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ %2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 12:02:37 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 12:02:37 │ #8 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ ps%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 12:02:37 │ #9 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 12:02:37 │ #10 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ s%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 12:02:37 │ #11 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 12:02:37 │ #12 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 12:02:37 │ #13 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 12:02:37 │ #14 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ =https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 12:02:37 │ #15 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 12:02:37 │ #16 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 12:02:37 │ #17 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 12:02:37 │ #18 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ -cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+   12-04 12:02:37 │ #19 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 12:02:37 │ #20 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ actchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+♻️ 12-04 12:02:37 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:02:37 │ 完成：100 篇文章，共用 105.6 秒
+🚀 12-04 12:10:41 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:10:43 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 12:10:43 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:10:43 │ 共取得 100 篇文章
+🧵 12-04 12:10:43 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:10:46 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:10:47 │ 已寫入 /tmp/rss_sources/output/factchecklab.xml（771917 bytes）
+💾 12-04 12:10:47 │ 已寫入 /tmp/rss_sources/output/factchecklab.md（593963 bytes）
+📊 12-04 12:10:47 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 12:10:47 │ q=75 : 811 張（95.41%）
+📊 12-04 12:10:47 │ q=70 : 8 張（0.94%）
+📊 12-04 12:10:47 │ q=65 : 4 張（0.47%）
+📊 12-04 12:10:47 │ q=60 : 2 張（0.24%）
+📊 12-04 12:10:47 │ q=55 : 4 張（0.47%）
+📊 12-04 12:10:47 │ q=50 : 4 張（0.47%）
+📊 12-04 12:10:47 │ q=45 : 2 張（0.24%）
+📊 12-04 12:10:47 │ q=40 : 4 張（0.47%）
+📊 12-04 12:10:47 │ q=35 : 3 張（0.35%）
+📊 12-04 12:10:47 │ q=30 : 2 張（0.24%）
+📊 12-04 12:10:47 │ q=20 : 2 張（0.24%）
+📊 12-04 12:10:47 │ q=10 : 1 張（0.12%）
+📊 12-04 12:10:47 │ q=5  : 1 張（0.12%）
+📊 12-04 12:10:47 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 12:10:47 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 12:10:47 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ -cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 12:10:47 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 12:10:47 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 12:10:47 │ #4 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ 1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 12:10:47 │ #5 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 12:10:47 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ %2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 12:10:47 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 12:10:47 │ #8 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ ps%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 12:10:47 │ #9 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 12:10:47 │ #10 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ s%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 12:10:47 │ #11 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 12:10:47 │ #12 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 12:10:47 │ #13 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 12:10:47 │ #14 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ =https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 12:10:47 │ #15 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 12:10:47 │ #16 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 12:10:47 │ #17 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 12:10:47 │ #18 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ -cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+   12-04 12:10:47 │ #19 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 12:10:47 │ #20 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ actchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+♻️ 12-04 12:10:47 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:10:47 │ 完成：100 篇文章，共用 5.2 秒
+🚀 12-04 12:21:36 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:21:37 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 12:21:38 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:21:38 │ 共取得 100 篇文章
+🧵 12-04 12:21:38 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:23:23 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:23:23 │ 已寫入 /tmp/rss_sources/output/factchecklab.xml（771917 bytes）
+💾 12-04 12:23:23 │ 已寫入 /tmp/rss_sources/output/factchecklab.md（593963 bytes）
+📊 12-04 12:23:23 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 12:23:23 │ q=75 : 811 張（95.41%）
+📊 12-04 12:23:23 │ q=70 : 8 張（0.94%）
+📊 12-04 12:23:23 │ q=65 : 4 張（0.47%）
+📊 12-04 12:23:23 │ q=60 : 2 張（0.24%）
+📊 12-04 12:23:23 │ q=55 : 4 張（0.47%）
+📊 12-04 12:23:23 │ q=50 : 4 張（0.47%）
+📊 12-04 12:23:23 │ q=45 : 2 張（0.24%）
+📊 12-04 12:23:23 │ q=40 : 4 張（0.47%）
+📊 12-04 12:23:23 │ q=35 : 3 張（0.35%）
+📊 12-04 12:23:23 │ q=30 : 2 張（0.24%）
+📊 12-04 12:23:23 │ q=20 : 2 張（0.24%）
+📊 12-04 12:23:23 │ q=10 : 1 張（0.12%）
+📊 12-04 12:23:23 │ q=5  : 1 張（0.12%）
+📊 12-04 12:23:23 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 12:23:23 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 12:23:23 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ -cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 12:23:23 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 12:23:23 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 12:23:23 │ #4 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ 1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 12:23:23 │ #5 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 12:23:23 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ %2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 12:23:23 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 12:23:23 │ #8 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ ps%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 12:23:23 │ #9 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 12:23:23 │ #10 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ s%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 12:23:23 │ #11 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 12:23:23 │ #12 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 12:23:23 │ #13 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 12:23:23 │ #14 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ =https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 12:23:23 │ #15 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 12:23:23 │ #16 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 12:23:23 │ #17 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 12:23:23 │ #18 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ -cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+   12-04 12:23:23 │ #19 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 12:23:23 │ #20 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ actchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+♻️ 12-04 12:23:23 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:23:23 │ 完成：100 篇文章，共用 107.3 秒
+🚀 12-04 12:32:41 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:32:42 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 12:32:43 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 12:32:43 │ 共取得 100 篇文章
+🧵 12-04 12:32:43 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:34:28 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:34:28 │ 已寫入 /tmp/rss_sources/output/factchecklab.xml（771917 bytes）
+💾 12-04 12:34:28 │ 已寫入 /tmp/rss_sources/output/factchecklab.md（593963 bytes）
+📊 12-04 12:34:28 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 12:34:28 │ q=75 : 811 張（95.41%）
+📊 12-04 12:34:28 │ q=70 : 8 張（0.94%）
+📊 12-04 12:34:28 │ q=65 : 4 張（0.47%）
+📊 12-04 12:34:28 │ q=60 : 2 張（0.24%）
+📊 12-04 12:34:28 │ q=55 : 4 張（0.47%）
+📊 12-04 12:34:28 │ q=50 : 4 張（0.47%）
+📊 12-04 12:34:28 │ q=45 : 2 張（0.24%）
+📊 12-04 12:34:28 │ q=40 : 4 張（0.47%）
+📊 12-04 12:34:28 │ q=35 : 3 張（0.35%）
+📊 12-04 12:34:28 │ q=30 : 2 張（0.24%）
+📊 12-04 12:34:28 │ q=20 : 2 張（0.24%）
+📊 12-04 12:34:28 │ q=10 : 1 張（0.12%）
+📊 12-04 12:34:28 │ q=5  : 1 張（0.12%）
+📊 12-04 12:34:28 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 12:34:28 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 12:34:28 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ -cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 12:34:28 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 12:34:28 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 12:34:28 │ #4 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ 1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 12:34:28 │ #5 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 12:34:28 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ %2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 12:34:28 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 12:34:28 │ #8 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ ps%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 12:34:28 │ #9 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 12:34:28 │ #10 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ s%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 12:34:28 │ #11 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 12:34:28 │ #12 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 12:34:28 │ #13 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 12:34:28 │ #14 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ =https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 12:34:28 │ #15 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 12:34:28 │ #16 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 12:34:28 │ #17 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 12:34:28 │ #18 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ -cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+   12-04 12:34:28 │ #19 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 12:34:28 │ #20 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ actchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+♻️ 12-04 12:34:28 │ HTTP 快取：條件式 revalidate 102 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:34:28 │ 完成：100 篇文章，共用 107.0 秒
+🚀 12-04 15:24:32 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 15:24:33 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 15:24:34 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 15:24:34 │ 共取得 100 篇文章
+🧵 12-04 15:24:34 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 15:26:28 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 15:26:28 │ 已寫入 /tmp/feeds/factchecklab.xml（771917 bytes）
+💾 12-04 15:26:28 │ 已寫入 /tmp/feeds/factchecklab.md（593963 bytes）
+📊 12-04 15:26:28 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 15:26:28 │ q=75 : 811 張（95.41%）
+📊 12-04 15:26:28 │ q=70 : 8 張（0.94%）
+📊 12-04 15:26:28 │ q=65 : 4 張（0.47%）
+📊 12-04 15:26:28 │ q=60 : 2 張（0.24%）
+📊 12-04 15:26:28 │ q=55 : 4 張（0.47%）
+📊 12-04 15:26:28 │ q=50 : 4 張（0.47%）
+📊 12-04 15:26:28 │ q=45 : 2 張（0.24%）
+📊 12-04 15:26:28 │ q=40 : 4 張（0.47%）
+📊 12-04 15:26:28 │ q=35 : 3 張（0.35%）
+📊 12-04 15:26:28 │ q=30 : 2 張（0.24%）
+📊 12-04 15:26:28 │ q=20 : 2 張（0.24%）
+📊 12-04 15:26:28 │ q=10 : 1 張（0.12%）
+📊 12-04 15:26:28 │ q=5  : 1 張（0.12%）
+📊 12-04 15:26:28 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 15:26:28 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 15:26:28 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ -cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 15:26:28 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 15:26:28 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 15:26:28 │ #4 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ 1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 15:26:28 │ #5 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 15:26:28 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ %2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 15:26:28 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ ps%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 15:26:28 │ #8 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 15:26:28 │ #9 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 15:26:28 │ #10 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ s%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 15:26:28 │ #11 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 15:26:28 │ #12 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ &url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 15:26:28 │ #13 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 15:26:28 │ #14 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ =https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 15:26:28 │ #15 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 15:26:28 │ #16 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 15:26:28 │ #17 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ =1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 15:26:28 │ #18 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ -cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+   12-04 15:26:28 │ #19 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 15:26:28 │ #20 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ actchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+♻️ 12-04 15:26:28 │ HTTP 快取：條件式 revalidate 102 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 15:26:28 │ 完成：100 篇文章，共用 115.5 秒
+🚀 12-04 15:38:20 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 15:38:21 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 15:38:22 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 15:38:22 │ 共取得 100 篇文章
+🧵 12-04 15:38:22 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 15:40:09 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 15:40:09 │ 已寫入 /tmp/feeds/factchecklab.xml（771917 bytes）
+💾 12-04 15:40:09 │ 已寫入 /tmp/feeds/factchecklab.md（594458 bytes）
+📊 12-04 15:40:09 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 15:40:09 │ q=75 : 811 張（95.41%）
+📊 12-04 15:40:09 │ q=70 : 8 張（0.94%）
+📊 12-04 15:40:09 │ q=65 : 4 張（0.47%）
+📊 12-04 15:40:09 │ q=60 : 2 張（0.24%）
+📊 12-04 15:40:09 │ q=55 : 4 張（0.47%）
+📊 12-04 15:40:09 │ q=50 : 4 張（0.47%）
+📊 12-04 15:40:09 │ q=45 : 2 張（0.24%）
+📊 12-04 15:40:09 │ q=40 : 4 張（0.47%）
+📊 12-04 15:40:09 │ q=35 : 3 張（0.35%）
+📊 12-04 15:40:09 │ q=30 : 2 張（0.24%）
+📊 12-04 15:40:09 │ q=20 : 2 張（0.24%）
+📊 12-04 15:40:09 │ q=10 : 1 張（0.12%）
+📊 12-04 15:40:09 │ q=5  : 1 張（0.12%）
+📊 12-04 15:40:09 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 15:40:09 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 15:40:09 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 15:40:09 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 15:40:09 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 15:40:09 │ #4 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 15:40:09 │ #5 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 15:40:09 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 15:40:09 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 15:40:09 │ #8 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 15:40:09 │ #9 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 15:40:09 │ #10 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 15:40:09 │ #11 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 15:40:09 │ #12 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 15:40:09 │ #13 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 15:40:09 │ #14 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 15:40:09 │ #15 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 15:40:09 │ #16 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 15:40:09 │ #17 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 15:40:09 │ #18 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+   12-04 15:40:09 │ #19 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 15:40:09 │ #20 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+♻️ 12-04 15:40:09 │ HTTP 快取：條件式 revalidate 102 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 15:40:09 │ 完成：100 篇文章，共用 108.9 秒
+🚀 12-04 16:20:23 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 16:20:25 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 16:20:26 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 16:20:26 │ 共取得 100 篇文章
+🧵 12-04 16:20:26 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 16:22:09 │ 圖片優化完成：共 850 張，850 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 16:22:09 │ 已寫入 /tmp/feeds/factchecklab.xml（771917 bytes）
+💾 12-04 16:22:09 │ 已寫入 /tmp/feeds/factchecklab.md（594458 bytes）
+📊 12-04 16:22:09 │ 圖片 850 張：原始 539.55 MB → 最終 35.09 MB，總共慳咗 504.46 MB（93.5%）
+📊 12-04 16:22:09 │ q=75 : 811 張（95.41%）
+📊 12-04 16:22:09 │ q=70 : 8 張（0.94%）
+📊 12-04 16:22:09 │ q=65 : 4 張（0.47%）
+📊 12-04 16:22:09 │ q=60 : 2 張（0.24%）
+📊 12-04 16:22:09 │ q=55 : 4 張（0.47%）
+📊 12-04 16:22:09 │ q=50 : 4 張（0.47%）
+📊 12-04 16:22:09 │ q=45 : 2 張（0.24%）
+📊 12-04 16:22:09 │ q=40 : 4 張（0.47%）
+📊 12-04 16:22:09 │ q=35 : 3 張（0.35%）
+📊 12-04 16:22:09 │ q=30 : 2 張（0.24%）
+📊 12-04 16:22:09 │ q=20 : 2 張（0.24%）
+📊 12-04 16:22:09 │ q=10 : 1 張（0.12%）
+📊 12-04 16:22:09 │ q=5  : 1 張（0.12%）
+📊 12-04 16:22:09 │ q=1  : 2 張（0.24%）
+ℹ️ 12-04 16:22:09 │ 非預設品質（非 q=75）圖片：共 39 張
+   12-04 16:22:09 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 16:22:09 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-04 16:22:09 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+   12-04 16:22:09 │ #4 網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck ─ q=1 ─ 97.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1
+   12-04 16:22:09 │ #5 網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班 ─ q=70 ─ 99.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6.png&q=70
+   12-04 16:22:09 │ #6 網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab ─ q=55 ─ 97.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55
+   12-04 16:22:09 │ #7 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=40 ─ 99.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40
+   12-04 16:22:09 │ #8 網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息 ─ q=35 ─ 96.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35
+   12-04 16:22:09 │ #9 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck ─ q=55 ─ 95.1 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55
+   12-04 16:22:09 │ #10 網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab ─ q=20 ─ 93.7 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20
+   12-04 16:22:09 │ #11 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=65 ─ 97.1 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65
+   12-04 16:22:09 │ #12 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=40 ─ 96.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40
+   12-04 16:22:09 │ #13 2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck L ─ q=35 ─ 97.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=35
+   12-04 16:22:09 │ #14 網傳「韓國示威現場航拍照片」為AI生成 ─ q=70 ─ 93.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70
+   12-04 16:22:09 │ #15 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=65 ─ 97.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=65
+   12-04 16:22:09 │ #16 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=50 ─ 96.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=50
+   12-04 16:22:09 │ #17 網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab ─ q=45 ─ 96.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=45
+   12-04 16:22:09 │ #18 網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab ─ q=65 ─ 99.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=65
+   12-04 16:22:09 │ #19 網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab ─ q=70 ─ 97.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=70
+   12-04 16:22:09 │ #20 網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Fac ─ q=50 ─ 99.1 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=50
+♻️ 12-04 16:22:09 │ HTTP 快取：條件式 revalidate 102 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 16:22:09 │ 完成：100 篇文章，共用 105.9 秒
+🚀 12-04 17:21:23 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 12 篇，逾時 25 秒）
+📡 12-04 17:21:24 │ sitemap index 內有 1 個子 sitemap
+📡 12-04 17:21:25 │ sitemap 共搵到 437 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-04 17:21:25 │ 共取得 12 篇文章
+🧵 12-04 17:21:25 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 17:21:38 │ 圖片優化完成：共 85 張，85 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 17:21:38 │ 已寫入 /tmp/feeds/factchecklab.xml（85489 bytes）
+💾 12-04 17:21:38 │ 已寫入 /tmp/feeds/factchecklab.md（66081 bytes）
+📊 12-04 17:21:38 │ 圖片 85 張：原始 48.47 MB → 最終 3.26 MB，總共慳咗 45.21 MB（93.3%）
+📊 12-04 17:21:38 │ q=75 : 83 張（97.65%）
+📊 12-04 17:21:38 │ q=70 : 1 張（1.18%）
+📊 12-04 17:21:38 │ q=60 : 1 張（1.18%）
+ℹ️ 12-04 17:21:38 │ 非預設品質（非 q=75）圖片：共 2 張
+   12-04 17:21:38 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-04 17:21:38 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+🗂️ 12-04 17:21:38 │ 狀態 DB 已更新：12 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-04 17:21:38 │ HTTP 快取：條件式 revalidate 14 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 17:21:38 │ 完成：12 篇文章，共用 15.1 秒

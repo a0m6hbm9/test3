@@ -1,0 +1,319 @@
+🚀 12-04 09:02:02 │ 沃草 Watchout 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 09:02:03 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 09:02:05 │ 共取得 2 篇文章
+🧵 12-04 09:02:05 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 09:02:08 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 09:02:08 │ 已寫入 /tmp/rss_sources/output/watchout.xml（10213 bytes）
+💾 12-04 09:02:08 │ 已寫入 /tmp/rss_sources/output/watchout.md（7389 bytes）
+⚠️ 12-04 09:02:08 │ 圖片失敗：共 17 張
+⚠️ 12-04 09:02:08 │ #1 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 09:02:08 │ #2 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 09:02:08 │ #3 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 09:02:08 │ #4 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 09:02:08 │ #5 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+⚠️ 12-04 09:02:08 │ #6 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 09:02:08 │ #7 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 09:02:08 │ #8 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 09:02:08 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 09:02:08 │ #10 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 09:02:08 │ #11 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 09:02:08 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+⚠️ 12-04 09:02:08 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+⚠️ 12-04 09:02:08 │ #14 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 09:02:08 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 09:02:08 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+⚠️ 12-04 09:02:08 │ #17 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+🏁 12-04 09:02:08 │ 完成：2 篇文章，共用 6.6 秒
+🚀 12-04 10:30:14 │ 沃草 Watchout 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:30:16 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 10:30:17 │ 共取得 2 篇文章
+🧵 12-04 10:30:17 │ 自由執行緒模式：2 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 10:30:37 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:30:37 │ 已寫入 /tmp/rss_sources/output/watchout.xml（10213 bytes）
+💾 12-04 10:30:37 │ 已寫入 /tmp/rss_sources/output/watchout.md（7389 bytes）
+⚠️ 12-04 10:30:37 │ 圖片失敗：共 17 張
+⚠️ 12-04 10:30:37 │ #1 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 10:30:37 │ #2 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 10:30:37 │ #3 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 10:30:37 │ #4 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+⚠️ 12-04 10:30:37 │ #5 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 10:30:37 │ #6 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 10:30:37 │ #7 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 10:30:37 │ #8 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 10:30:37 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 10:30:37 │ #10 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 10:30:37 │ #11 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 10:30:37 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 10:30:37 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+⚠️ 12-04 10:30:37 │ #14 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 10:30:37 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+⚠️ 12-04 10:30:37 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+⚠️ 12-04 10:30:37 │ #17 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+🏁 12-04 10:30:37 │ 完成：2 篇文章，共用 23.2 秒
+🚀 12-04 10:30:51 │ 沃草 Watchout 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:30:53 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 10:30:54 │ 共取得 2 篇文章
+🧵 12-04 10:30:54 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 10:30:54 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:30:54 │ 已寫入 /tmp/rss_sources/output/watchout.xml（10213 bytes）
+💾 12-04 10:30:54 │ 已寫入 /tmp/rss_sources/output/watchout.md（7389 bytes）
+⚠️ 12-04 10:30:54 │ 圖片失敗：共 17 張
+⚠️ 12-04 10:30:54 │ #1 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 10:30:54 │ #2 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 10:30:54 │ #3 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 10:30:54 │ #4 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 10:30:54 │ #5 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+⚠️ 12-04 10:30:54 │ #6 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 10:30:54 │ #7 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 10:30:54 │ #8 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 10:30:54 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 10:30:54 │ #10 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+⚠️ 12-04 10:30:54 │ #11 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 10:30:54 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 10:30:54 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 10:30:54 │ #14 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+⚠️ 12-04 10:30:54 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+⚠️ 12-04 10:30:54 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 10:30:54 │ #17 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+🏁 12-04 10:30:54 │ 完成：2 篇文章，共用 3.1 秒
+🚀 12-04 10:39:47 │ 沃草 Watchout 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 10:39:48 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 10:39:50 │ 共取得 2 篇文章
+🧵 12-04 10:39:50 │ 自由執行緒模式：2 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 10:39:56 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 10:39:56 │ 已寫入 /tmp/rss_sources/output/watchout.xml（10213 bytes）
+💾 12-04 10:39:56 │ 已寫入 /tmp/rss_sources/output/watchout.md（7389 bytes）
+⚠️ 12-04 10:39:56 │ 圖片失敗：共 17 張
+⚠️ 12-04 10:39:56 │ #1 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 10:39:56 │ #2 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 10:39:56 │ #3 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 10:39:56 │ #4 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+⚠️ 12-04 10:39:56 │ #5 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+⚠️ 12-04 10:39:56 │ #6 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 10:39:56 │ #7 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 10:39:56 │ #8 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 10:39:56 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 10:39:56 │ #10 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 10:39:56 │ #11 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 10:39:56 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+⚠️ 12-04 10:39:56 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 10:39:56 │ #14 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 10:39:56 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+⚠️ 12-04 10:39:56 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 10:39:56 │ #17 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+🏁 12-04 10:39:56 │ 完成：2 篇文章，共用 9.2 秒
+🚀 12-04 11:02:12 │ 沃草 Watchout 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:02:14 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 11:02:15 │ 共取得 2 篇文章
+🧵 12-04 11:02:15 │ 自由執行緒模式：2 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 11:02:32 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:02:32 │ 已寫入 /tmp/rss_sources/output/watchout.xml（10213 bytes）
+💾 12-04 11:02:32 │ 已寫入 /tmp/rss_sources/output/watchout.md（7389 bytes）
+⚠️ 12-04 11:02:32 │ 圖片失敗：共 17 張
+⚠️ 12-04 11:02:32 │ #1 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 11:02:32 │ #2 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+⚠️ 12-04 11:02:32 │ #3 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 11:02:32 │ #4 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 11:02:32 │ #5 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 11:02:32 │ #6 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 11:02:32 │ #7 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 11:02:32 │ #8 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 11:02:32 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 11:02:32 │ #10 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+⚠️ 12-04 11:02:32 │ #11 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 11:02:32 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+⚠️ 12-04 11:02:32 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+⚠️ 12-04 11:02:32 │ #14 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 11:02:32 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 11:02:32 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 11:02:32 │ #17 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+🏁 12-04 11:02:32 │ 完成：2 篇文章，共用 19.3 秒
+🚀 12-04 11:18:51 │ 沃草 Watchout 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:18:52 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 11:18:54 │ 共取得 2 篇文章
+🧵 12-04 11:18:54 │ 自由執行緒模式：2 條 worker threads，每條獨立 event loop＋httpx client
+🖼️ 12-04 11:19:06 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:19:06 │ 已寫入 /tmp/rss_sources/output/watchout.xml（10213 bytes）
+💾 12-04 11:19:06 │ 已寫入 /tmp/rss_sources/output/watchout.md（7389 bytes）
+⚠️ 12-04 11:19:06 │ 圖片失敗：共 17 張
+⚠️ 12-04 11:19:06 │ #1 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 11:19:06 │ #2 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 11:19:06 │ #3 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 11:19:06 │ #4 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 11:19:06 │ #5 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 11:19:06 │ #6 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+⚠️ 12-04 11:19:06 │ #7 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 11:19:06 │ #8 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 11:19:06 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 11:19:06 │ #10 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 11:19:06 │ #11 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+⚠️ 12-04 11:19:06 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 11:19:06 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+⚠️ 12-04 11:19:06 │ #14 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+⚠️ 12-04 11:19:06 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 11:19:06 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 11:19:06 │ #17 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+🏁 12-04 11:19:06 │ 完成：2 篇文章，共用 15.7 秒
+🚀 12-04 11:55:23 │ 沃草 Watchout 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 11:55:24 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 11:55:26 │ 共取得 2 篇文章
+🧵 12-04 11:55:26 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 11:55:49 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 11:55:49 │ 已寫入 /tmp/rss_sources/output/watchout.xml（10213 bytes）
+💾 12-04 11:55:49 │ 已寫入 /tmp/rss_sources/output/watchout.md（7389 bytes）
+⚠️ 12-04 11:55:49 │ 圖片失敗：共 17 張
+⚠️ 12-04 11:55:49 │ #1 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 11:55:49 │ #2 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 11:55:49 │ #3 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 11:55:49 │ #4 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+⚠️ 12-04 11:55:49 │ #5 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 11:55:49 │ #6 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 11:55:49 │ #7 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 11:55:49 │ #8 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+⚠️ 12-04 11:55:49 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 11:55:49 │ #10 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 11:55:49 │ #11 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 11:55:49 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 11:55:49 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+⚠️ 12-04 11:55:49 │ #14 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 11:55:49 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+⚠️ 12-04 11:55:49 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 11:55:49 │ #17 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+💾 12-04 11:55:49 │ 狀態＋快取已儲存（2 篇）：下次執行用 HEAD／ETag／lastmod 做平價 revalidation
+🏁 12-04 11:55:49 │ 完成：2 篇文章，共用 26.6 秒
+🚀 12-04 12:08:24 │ 沃草 Watchout 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:08:26 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 12:08:27 │ 共取得 2 篇文章
+🧵 12-04 12:08:27 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:08:35 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:08:35 │ 已寫入 /tmp/rss_sources/output/watchout.xml（10213 bytes）
+💾 12-04 12:08:35 │ 已寫入 /tmp/rss_sources/output/watchout.md（7389 bytes）
+⚠️ 12-04 12:08:35 │ 圖片失敗：共 17 張
+⚠️ 12-04 12:08:35 │ #1 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 12:08:35 │ #2 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 12:08:35 │ #3 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 12:08:35 │ #4 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+⚠️ 12-04 12:08:35 │ #5 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 12:08:35 │ #6 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 12:08:35 │ #7 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+⚠️ 12-04 12:08:35 │ #8 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 12:08:35 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 12:08:35 │ #10 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 12:08:35 │ #11 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 12:08:35 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 12:08:35 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 12:08:35 │ #14 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 12:08:35 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+⚠️ 12-04 12:08:35 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+⚠️ 12-04 12:08:35 │ #17 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+♻️ 12-04 12:08:35 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:08:35 │ 完成：2 篇文章，共用 11.5 秒
+🚀 12-04 12:11:22 │ 沃草 Watchout 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:11:24 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 12:11:26 │ 共取得 2 篇文章
+🧵 12-04 12:11:26 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:11:26 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:11:26 │ 已寫入 /tmp/rss_sources/output/watchout.xml（10213 bytes）
+💾 12-04 12:11:26 │ 已寫入 /tmp/rss_sources/output/watchout.md（7389 bytes）
+⚠️ 12-04 12:11:26 │ 圖片失敗：共 17 張
+⚠️ 12-04 12:11:26 │ #1 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 12:11:26 │ #2 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 12:11:26 │ #3 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 12:11:26 │ #4 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 12:11:26 │ #5 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+⚠️ 12-04 12:11:26 │ #6 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 12:11:26 │ #7 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+⚠️ 12-04 12:11:26 │ #8 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 12:11:26 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 12:11:26 │ #10 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 12:11:26 │ #11 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 12:11:26 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 12:11:26 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 12:11:26 │ #14 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+⚠️ 12-04 12:11:26 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+⚠️ 12-04 12:11:26 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 12:11:26 │ #17 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+♻️ 12-04 12:11:26 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:11:26 │ 完成：2 篇文章，共用 3.2 秒
+🚀 12-04 12:31:19 │ 沃草 Watchout 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:31:21 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 12:31:22 │ 共取得 2 篇文章
+🧵 12-04 12:31:22 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:31:31 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:31:31 │ 已寫入 /tmp/rss_sources/output/watchout.xml（10213 bytes）
+💾 12-04 12:31:31 │ 已寫入 /tmp/rss_sources/output/watchout.md（7389 bytes）
+⚠️ 12-04 12:31:31 │ 圖片失敗：共 17 張
+⚠️ 12-04 12:31:31 │ #1 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 12:31:31 │ #2 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 12:31:31 │ #3 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 12:31:31 │ #4 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 12:31:31 │ #5 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+⚠️ 12-04 12:31:31 │ #6 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 12:31:31 │ #7 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 12:31:31 │ #8 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 12:31:31 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+⚠️ 12-04 12:31:31 │ #10 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 12:31:31 │ #11 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 12:31:31 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 12:31:31 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 12:31:31 │ #14 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+⚠️ 12-04 12:31:31 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+⚠️ 12-04 12:31:31 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 12:31:31 │ #17 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+♻️ 12-04 12:31:31 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:31:31 │ 完成：2 篇文章，共用 11.6 秒
+🚀 12-04 12:39:32 │ 沃草 Watchout 轉載器啟動（最多 100 篇，逾時 25 秒）
+📡 12-04 12:39:34 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 12:39:35 │ 共取得 2 篇文章
+🧵 12-04 12:39:35 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 12:39:38 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 12:39:38 │ 已寫入 /tmp/rss_sources/output/watchout.xml（10213 bytes）
+💾 12-04 12:39:38 │ 已寫入 /tmp/rss_sources/output/watchout.md（7389 bytes）
+⚠️ 12-04 12:39:38 │ 圖片失敗：共 17 張
+⚠️ 12-04 12:39:38 │ #1 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 12:39:38 │ #2 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 12:39:38 │ #3 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 12:39:38 │ #4 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+⚠️ 12-04 12:39:38 │ #5 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 12:39:38 │ #6 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 12:39:38 │ #7 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+⚠️ 12-04 12:39:38 │ #8 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 12:39:38 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 12:39:38 │ #10 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 12:39:38 │ #11 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 12:39:38 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 12:39:38 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 12:39:38 │ #14 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+⚠️ 12-04 12:39:38 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 12:39:38 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+⚠️ 12-04 12:39:38 │ #17 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+♻️ 12-04 12:39:38 │ HTTP 快取：條件式 revalidate 3 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 12:39:38 │ 完成：2 篇文章，共用 5.7 秒
+🚀 12-04 17:22:04 │ 沃草 Watchout 轉載器啟動（最多 12 篇，逾時 25 秒）
+📡 12-04 17:22:06 │ 列表頁搵到 2 篇文章連結
+✅ 12-04 17:22:08 │ 共取得 2 篇文章
+🧵 12-04 17:22:08 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-04 17:22:30 │ 圖片優化完成：共 17 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-04 17:22:30 │ 已寫入 /tmp/feeds/watchout.xml（10213 bytes）
+💾 12-04 17:22:30 │ 已寫入 /tmp/feeds/watchout.md（7414 bytes）
+⚠️ 12-04 17:22:30 │ 圖片失敗：共 17 張
+⚠️ 12-04 17:22:30 │ #1 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSq6M8Q6.jpeg
+⚠️ 12-04 17:22:30 │ #2 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FEbVPRGS.jpeg
+⚠️ 12-04 17:22:30 │ #3 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FeGnNno9.jpeg
+⚠️ 12-04 17:22:30 │ #4 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FlYbakCC.jpeg
+⚠️ 12-04 17:22:30 │ #5 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2Fax0J2NK.jpeg
+⚠️ 12-04 17:22:30 │ #6 立委助理恐成國安破口？／防災新篇章／假訊息溝通術／《草報》第 96 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FvSDDh5u.jpeg
+⚠️ 12-04 17:22:30 │ #7 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FowBdefw.jpeg
+⚠️ 12-04 17:22:30 │ #8 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FW7sRbj9.jpeg
+⚠️ 12-04 17:22:30 │ #9 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F3rTVqqA.jpeg
+⚠️ 12-04 17:22:30 │ #10 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FgN9wv38.jpeg
+⚠️ 12-04 17:22:30 │ #11 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FkacovzV.jpeg
+⚠️ 12-04 17:22:30 │ #12 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F8YrwpZe.jpeg
+⚠️ 12-04 17:22:30 │ #13 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FQ0DK7lI.jpeg
+⚠️ 12-04 17:22:30 │ #14 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FSjLuGnS.jpeg
+⚠️ 12-04 17:22:30 │ #15 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F49lwN3E.jpeg
+⚠️ 12-04 17:22:30 │ #16 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2FaimQ0Ms.jpeg
+⚠️ 12-04 17:22:30 │ #17 2026 新氣象，草報改版啦！／《草報》第 95 期／沃草 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.waa.tw%2F2cgRStg.jpeg
+🗂️ 12-04 17:22:30 │ 狀態 DB 已更新：2 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-04 17:22:30 │ HTTP 快取：條件式 revalidate 3 次（304 用返快取 body），直接命中 0 次
+🏁 12-04 17:22:30 │ 完成：2 篇文章，共用 26.0 秒
