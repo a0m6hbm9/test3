@@ -449,7 +449,7 @@ async def _worker_main(worker_index, chunk):
                         "reason": "文章處理失敗（全文／圖片階段）",
                         "error": f"{type(exc).__name__}: {exc}",
                     })
-                log("⚠️", f"文章處理失敗 {short_url(item['link'], 60)}（{type(exc).__name__}: {exc}）")
+                log("⚠️", f"文章處理失敗 {item['link']}（{type(exc).__name__}: {exc}）")
 
 
 def _thread_worker(worker_index, chunk):
@@ -473,11 +473,11 @@ def print_image_stats(records, failures):
         if not_default:
             log("ℹ️", f"非預設品質（非 q=75）圖片：共 {len(not_default)} 張")
             for i, r in enumerate(not_default[:20], 1):
-                log("  ", f"#{i} {r['article'][:40]} ─ q={r['final_q']} ─ {r['final_size'] / 1024:.1f} KB ─ {short_url(r['url'], 70)}")
+                log("  ", f"#{i} {r['article'][:40]} ─ q={r['final_q']} ─ {r['final_size'] / 1024:.1f} KB ─ {r['url']}")
     if failures:
         log("⚠️", f"圖片失敗：共 {len(failures)} 張")
         for i, f in enumerate(failures[:20], 1):
-            log("⚠️", f"#{i} {f['article'][:40]} ─ {f['reason']} ─ {f['error'] or ''} ─ {short_url(f['url'], 60)}")
+            log("⚠️", f"#{i} {f['article'][:40]} ─ {f['reason']} ─ {f['error'] or ''} ─ {f['url']}")
 
 
 def attribution_footer(link):
@@ -532,7 +532,10 @@ def build_markdown(items):
         "- 產生時間：" + datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "",
     ]
-    for it in items:
+    for idx, it in enumerate(items):
+        if idx:
+            lines.append("")
+            lines.append("---")
         meta = []
         if it["published"] and it["published"].tzinfo is not None:
             meta.append(it["published"].strftime("%Y-%m-%d"))

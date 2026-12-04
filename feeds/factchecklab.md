@@ -3,7 +3,7 @@
 - 官方網站：https://www.factchecklab.org/
 - 授權條款：CC BY-ND 4.0
 - 轉載條件：禁改作：轉載須一字不改、加上官方指定聲明句、附原文網址並保留所有參考資料。
-- 產生時間：2026-12-04 12:34 UTC
+- 產生時間：2026-12-04 15:40 UTC
 
 ## [網傳「特斯拉機器人流暢打釘」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20261201-2/)
 
@@ -42,6 +42,8 @@
 
 > 原文出處：[網傳「特斯拉機器人流暢打釘」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20261201-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符](https://www.factchecklab.org/20261201/)
 
 *2026-11-30*
@@ -76,6 +78,8 @@ Factcheck Lab下載有關數據後，整理出德州及各縣的2025年推算成
 
 > 原文出處：[網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符](https://www.factchecklab.org/20261201/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「韓國考生假指甲藏攝錄機作弊」源自AI生成圖片，方法與實際作弊案不符](https://www.factchecklab.org/20261130-2/)
 
 *2026-11-30*
@@ -105,6 +109,8 @@ Factcheck Lab下載有關數據後，整理出德州及各縣的2025年推算成
 
 > 原文出處：[網傳「韓國考生假指甲藏攝錄機作弊」源自AI生成圖片，方法與實際作弊案不符](https://www.factchecklab.org/20261130-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「戰機護送特朗普前往中國」影片實為數碼製作片段｜Factcheck Lab](https://www.factchecklab.org/20261130/)
 
 *2026-11-30*
@@ -138,6 +144,8 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 
 > 原文出處：[網傳「戰機護送特朗普前往中國」影片實為數碼製作片段｜Factcheck Lab](https://www.factchecklab.org/20261130/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳AOC稱「共和黨人試圖通過只允許美國公民投票來操縱選舉」為虛構言論](https://www.factchecklab.org/20260730-2/)
 
 *2026-07-30*
@@ -182,6 +190,8 @@ Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上
 
 > 原文出處：[網傳AOC稱「共和黨人試圖通過只允許美國公民投票來操縱選舉」為虛構言論](https://www.factchecklab.org/20260730-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文稱「民主黨支持者在聚會中感到怪異」，惟挪用索馬里獨立慶祝活動影片](https://www.factchecklab.org/20261121-2/)
 
 *2026-11-20*
@@ -218,6 +228,8 @@ Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上
 
 > 原文出處：[網傳帖文稱「民主黨支持者在聚會中感到怪異」，惟挪用索馬里獨立慶祝活動影片](https://www.factchecklab.org/20261121-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳美國中期選舉「民主黨平空兩年多兩千萬票」圖表數據有誤｜Factcheck Lab](https://www.factchecklab.org/20261121/)
 
 *2026-11-20*
@@ -279,6 +291,8 @@ Factcheck Lab亦收集了《衛報》（The Guardian）列出的眾議院選舉�
 
 > 原文出處：[網傳美國中期選舉「民主黨平空兩年多兩千萬票」圖表數據有誤｜Factcheck Lab](https://www.factchecklab.org/20261121/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文以阿舒拉節遊行影片錯誤宣稱「穆斯林要求實施伊斯蘭教法」](https://www.factchecklab.org/20261120-2/)
 
 *2026-11-20*
@@ -306,6 +320,8 @@ Facebook用戶「志苑葉」於11月7日發佈相同截圖並作類似宣稱，
 
 > 原文出處：[網傳帖文以阿舒拉節遊行影片錯誤宣稱「穆斯林要求實施伊斯蘭教法」](https://www.factchecklab.org/20261120-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「黃仁勳被揭婚外情後首度與妻子公開露面」影片實為較早前到訪哈薩克片段](https://www.factchecklab.org/20261120/)
 
 *2026-11-20*
@@ -338,6 +354,8 @@ Factcheck Lab未能找到網傳影片出處。阿科達總統府的官方影片�
 
 > 原文出處：[網傳「黃仁勳被揭婚外情後首度與妻子公開露面」影片實為較早前到訪哈薩克片段](https://www.factchecklab.org/20261120/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab](https://www.factchecklab.org/20261116/)
 
 *2026-11-16*
@@ -375,6 +393,8 @@ Factcheck Lab未能找到網傳影片出處。阿科達總統府的官方影片�
 
 > 原文出處：[網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab](https://www.factchecklab.org/20261116/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「自由神像換上萬聖節服裝」影片為特效工作室製作｜Factcheck Lab](https://www.factchecklab.org/20261112/)
 
 *2026-11-12*
@@ -409,6 +429,8 @@ Facebook專頁「萬年東海模型玩具」於10月31日發佈相同圖片並�
 
 > 原文出處：[網傳「自由神像換上萬聖節服裝」影片為特效工作室製作｜Factcheck Lab](https://www.factchecklab.org/20261112/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [帖文宣稱「美司法部長指若起訴艾普斯坦案所有涉案者，司法系統將崩潰」並無根據](https://www.factchecklab.org/20260223/)
 
 *2026-02-23*
@@ -443,6 +465,8 @@ a. 原文「同樣未發現任何證據顯示拜迪曾發表有關言論」將�
 
 > 原文出處：[帖文宣稱「美司法部長指若起訴艾普斯坦案所有涉案者，司法系統將崩潰」並無根據](https://www.factchecklab.org/20260223/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「男子因澳洲議員對巴勒斯坦支持不足施襲」說法並無根據，犯案動機仍在調查中](https://www.factchecklab.org/20261031/)
 
 *2026-10-31*
@@ -480,6 +504,8 @@ Facebook上有其他用戶分享了「張桂堂」的帖文，例如用戶「蘇
 
 > 原文出處：[網傳「男子因澳洲議員對巴勒斯坦支持不足施襲」說法並無根據，犯案動機仍在調查中](https://www.factchecklab.org/20261031/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「巴黎街頭販賣騷亂期間名店失竊贓物」影片實際攝於西班牙｜Factcheck Lab](https://www.factchecklab.org/20261030/)
 
 *2026-10-30*
@@ -517,6 +543,8 @@ Facebook專頁「8视界新闻新加坡 8world News」影片左上角註明來�
 
 > 原文出處：[網傳「巴黎街頭販賣騷亂期間名店失竊贓物」影片實際攝於西班牙｜Factcheck Lab](https://www.factchecklab.org/20261030/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20261029/)
 
 *2026-10-29*
@@ -569,6 +597,8 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 
 > 原文出處：[網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20261029/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文稱「法國學生抗議不見法國國旗」惟挪用無關集會舊片](https://www.factchecklab.org/20261026/)
 
 *2026-10-26*
@@ -608,6 +638,8 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 
 > 原文出處：[網傳帖文稱「法國學生抗議不見法國國旗」惟挪用無關集會舊片](https://www.factchecklab.org/20261026/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「彌敦道改用電子街名牌」圖片為AI生成｜Factcheck Lab 事實查核實驗室](https://www.factchecklab.org/20251129/)
 
 *2025-11-29*
@@ -644,6 +676,8 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 
 > 原文出處：[網傳「彌敦道改用電子街名牌」圖片為AI生成｜Factcheck Lab 事實查核實驗室](https://www.factchecklab.org/20251129/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「女子在天安門前揮中華民國旗被捕」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260121/)
 
 *2026-01-21*
@@ -685,6 +719,8 @@ X用戶「Nationalist_R.O.C」發佈的影片中有OpenAI旗下影音生成模�
 
 > 原文出處：[網傳「女子在天安門前揮中華民國旗被捕」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260121/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「世界盃看台出現貌似希特拉觀眾」圖片經AI後製｜Factcheck Lab](https://www.factchecklab.org/20260629/)
 
 *2026-06-29*
@@ -727,6 +763,8 @@ SynthID是一項不可見的浮水印技術，透過將浮水印直接嵌入AI�
 
 > 原文出處：[網傳「世界盃看台出現貌似希特拉觀眾」圖片經AI後製｜Factcheck Lab](https://www.factchecklab.org/20260629/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260920-2/)
 
 *2026-09-19*
@@ -768,6 +806,8 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 > 原文出處：[網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260920-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「法國暴動現場書店老闆喝咖啡」圖片源自AI生成影片｜Factcheck Lab](https://www.factchecklab.org/20261020-4/)
 
 *2026-10-20*
@@ -811,6 +851,8 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 > 原文出處：[網傳「法國暴動現場書店老闆喝咖啡」圖片源自AI生成影片｜Factcheck Lab](https://www.factchecklab.org/20261020-4/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文宣稱「俄羅斯鼠疫已傳至中國」惟挪用無關抖音影片｜Factcheck Lab](https://www.factchecklab.org/20261020/)
 
 *2026-10-20*
@@ -856,6 +898,8 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 > 原文出處：[網傳帖文宣稱「俄羅斯鼠疫已傳至中國」惟挪用無關抖音影片｜Factcheck Lab](https://www.factchecklab.org/20261020/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班](https://www.factchecklab.org/20261019/)
 
 *2026-10-19*
@@ -906,6 +950,8 @@ Threads用戶「richmond.777」及「signmking」的帖文及影片均沒有提�
 
 > 原文出處：[網傳帖文稱「俄國強制為伊爾庫茨克乘客量體溫」，惟所用影片攝於泰國往莫斯科航班](https://www.factchecklab.org/20261019/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「梅拉尼婭拒與習近平握手」影片抽離脈絡，略去二人早前握手畫面](https://www.factchecklab.org/20261018/)
 
 *2026-10-18*
@@ -944,6 +990,8 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 > 原文出處：[網傳「梅拉尼婭拒與習近平握手」影片抽離脈絡，略去二人早前握手畫面](https://www.factchecklab.org/20261018/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab](https://www.factchecklab.org/20261020-2/)
 
 *2026-10-20*
@@ -975,6 +1023,8 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 > 原文出處：[網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab](https://www.factchecklab.org/20261020-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「莫斯科機場陷入混亂」影片實為烏克蘭攻擊所致｜Factcheck Lab](https://www.factchecklab.org/20261020-3/)
 
 *2026-10-20*
@@ -1012,6 +1062,8 @@ Google逆向搜尋的另一結果為《莫斯科時報》（The Moscow Times）�
 
 > 原文出處：[網傳「莫斯科機場陷入混亂」影片實為烏克蘭攻擊所致｜Factcheck Lab](https://www.factchecklab.org/20261020-3/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳圖片宣稱「佛羅里達州老太太鑲金牙後頭痛」或改寫自真實案例，惟挪用無關照片](https://www.factchecklab.org/20260930-2/)
 
 *2026-09-30*
@@ -1044,6 +1096,8 @@ Google逆向搜尋的另一結果為《莫斯科時報》（The Moscow Times）�
 
 > 原文出處：[網傳圖片宣稱「佛羅里達州老太太鑲金牙後頭痛」或改寫自真實案例，惟挪用無關照片](https://www.factchecklab.org/20260930-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「男子在公路上被可樂加萬樂珠噴射至空中」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260930/)
 
 *2026-09-30*
@@ -1076,6 +1130,8 @@ Facebook用戶「Wen Wen」以及用戶「Keith Choy」分別於群組「TEMERLO
 
 > 原文出處：[網傳「男子在公路上被可樂加萬樂珠噴射至空中」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260930/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「記者穿低胸裝直播報導颱風新聞」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260920-4/)
 
 *2026-09-20*
@@ -1138,6 +1194,8 @@ Facebook用戶「Wen Wen」以及用戶「Keith Choy」分別於群組「TEMERLO
 
 > 原文出處：[網傳「記者穿低胸裝直播報導颱風新聞」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260920-4/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [無證據顯示網傳「教授不滿學生用AI答問題大叫」影片為真實課堂記錄](https://www.factchecklab.org/20260920-5/)
 
 *2026-09-20*
@@ -1187,6 +1245,8 @@ Facebook用戶「Wen Wen」以及用戶「Keith Choy」分別於群組「TEMERLO
 
 > 原文出處：[無證據顯示網傳「教授不滿學生用AI答問題大叫」影片為真實課堂記錄](https://www.factchecklab.org/20260920-5/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [保健品網店錯誤宣稱維他命B12為「劇毒」，惟錯誤解讀研究及未考慮劑量](https://www.factchecklab.org/20260920-3/)
 
 *2026-09-20*
@@ -1227,6 +1287,8 @@ Facebook用戶「Wen Wen」以及用戶「Keith Choy」分別於群組「TEMERLO
 
 > 原文出處：[保健品網店錯誤宣稱維他命B12為「劇毒」，惟錯誤解讀研究及未考慮劑量](https://www.factchecklab.org/20260920-3/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文稱「中國男子機上打人，全家被取消簽證遣返」惟挪用另一事件舊片](https://www.factchecklab.org/20260920/)
 
 *2026-09-19*
@@ -1269,6 +1331,8 @@ Factcheck Lab亦向CBP電郵求證，截稿前暫未獲回覆。
 
 > 原文出處：[網傳帖文稱「中國男子機上打人，全家被取消簽證遣返」惟挪用另一事件舊片](https://www.factchecklab.org/20260920/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳影片並非尼泊爾泥石流冰川崩塌源頭，實於阿拉斯加拍攝｜Factcheck Lab](https://www.factchecklab.org/20260916/)
 
 *2026-09-16*
@@ -1302,6 +1366,8 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 > 原文出處：[網傳影片並非尼泊爾泥石流冰川崩塌源頭，實於阿拉斯加拍攝｜Factcheck Lab](https://www.factchecklab.org/20260916/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「虹橋機場一半中國旅客被拒登機」缺乏證據｜Factcheck Lab](https://www.factchecklab.org/20260831-2/)
 
 *2026-08-31*
@@ -1345,6 +1411,8 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 > 原文出處：[網傳「虹橋機場一半中國旅客被拒登機」缺乏證據｜Factcheck Lab](https://www.factchecklab.org/20260831-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳圖片曲解美國CDC數據，錯誤宣稱「疫苗致50萬兒童及青壯年死亡」](https://www.factchecklab.org/20260901-2/)
 
 *2026-08-31*
@@ -1372,6 +1440,8 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 > 原文出處：[網傳圖片曲解美國CDC數據，錯誤宣稱「疫苗致50萬兒童及青壯年死亡」](https://www.factchecklab.org/20260901-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息](https://www.factchecklab.org/20260901/)
 
 *2026-08-31*
@@ -1417,6 +1487,8 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 > 原文出處：[網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息](https://www.factchecklab.org/20260901/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「熊貓雙眼紅腫吃蜂蜜」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260831/)
 
 *2026-08-31*
@@ -1460,6 +1532,8 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 > 原文出處：[網傳「熊貓雙眼紅腫吃蜂蜜」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260831/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文引述服用杜蟲藥治癌論文結果，惟未提研究方法限制｜Factcheck Lab](https://www.factchecklab.org/20260827/)
 
 *2026-08-27*
@@ -1494,6 +1568,8 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 > 原文出處：[網傳帖文引述服用杜蟲藥治癌論文結果，惟未提研究方法限制｜Factcheck Lab](https://www.factchecklab.org/20260827/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「中國兩名男子在醫院樓頂扮演黑白無常」圖片改自英國照片](https://www.factchecklab.org/20260819-2/)
 
 *2026-08-19*
@@ -1536,6 +1612,8 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 > 原文出處：[網傳「中國兩名男子在醫院樓頂扮演黑白無常」圖片改自英國照片](https://www.factchecklab.org/20260819-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「金正恩演講時軍官電話響」影片經AI修改｜Factcheck Lab](https://www.factchecklab.org/20260818/)
 
 *2026-08-18*
@@ -1565,6 +1643,8 @@ MyGoPen的報告提到，被編輯的原始影片為《法新社》（AFP）2022
 
 > 原文出處：[網傳「金正恩演講時軍官電話響」影片經AI修改｜Factcheck Lab](https://www.factchecklab.org/20260818/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck Lab](https://www.factchecklab.org/20260817/)
 
 *2026-08-17*
@@ -1609,6 +1689,8 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 > 原文出處：[網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck Lab](https://www.factchecklab.org/20260817/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「中國學生劉立軍被ICE遣返」改編自舊傳聞，說法沒有根據｜Factcheck Lab](https://www.factchecklab.org/20260819/)
 
 *2026-08-19*
@@ -1643,6 +1725,8 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 > 原文出處：[網傳「中國學生劉立軍被ICE遣返」改編自舊傳聞，說法沒有根據｜Factcheck Lab](https://www.factchecklab.org/20260819/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「日本參議院女子」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260815/)
 
 *2026-08-15*
@@ -1694,6 +1778,8 @@ Facebook專頁「Manhwa Time Z」的帖文在2026年8月6日早上4時發佈，�
 
 > 原文出處：[網傳「日本參議院女子」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260815/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「2021年運動員猝死人數高於之前50年總和」說法並無根據，數據源頭有若干錯處](https://www.factchecklab.org/20260731/)
 
 *2026-07-31*
@@ -1731,6 +1817,8 @@ Facebook專頁「Manhwa Time Z」的帖文在2026年8月6日早上4時發佈，�
 
 > 原文出處：[網傳「2021年運動員猝死人數高於之前50年總和」說法並無根據，數據源頭有若干錯處](https://www.factchecklab.org/20260731/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「解放軍擺拍雨中睡覺」影片經後期編輯，原照片並無大雨｜Factcheck Lab](https://www.factchecklab.org/20260720/)
 
 *2026-07-20*
@@ -1767,6 +1855,8 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 
 > 原文出處：[網傳「解放軍擺拍雨中睡覺」影片經後期編輯，原照片並無大雨｜Factcheck Lab](https://www.factchecklab.org/20260720/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「韓國總統夫人與蒙古總統握手後甩手」影片抽離脈絡｜Factcheck Lab](https://www.factchecklab.org/20260730/)
 
 *2026-07-30*
@@ -1803,6 +1893,8 @@ Meta AI的回應指網傳片段「可能是誤植對象或移花接木」的說�
 
 > 原文出處：[網傳「韓國總統夫人與蒙古總統握手後甩手」影片抽離脈絡｜Factcheck Lab](https://www.factchecklab.org/20260730/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「夏蘭特被鏡中自己嚇到」影片經AI換臉，原為中國男子搞笑片段｜Factcheck Lab](https://www.factchecklab.org/20260718/)
 
 *2026-07-18*
@@ -1845,6 +1937,8 @@ Threads用戶「Henry」於2026年6月30日發佈相同片段，並配上一句�
 
 > 原文出處：[網傳「夏蘭特被鏡中自己嚇到」影片經AI換臉，原為中國男子搞笑片段｜Factcheck Lab](https://www.factchecklab.org/20260718/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「世界盃觀眾雙眼全黑」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260712/)
 
 *2026-07-12*
@@ -1882,6 +1976,8 @@ Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個
 
 > 原文出處：[網傳「世界盃觀眾雙眼全黑」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260712/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「委內瑞拉地震影片」實為2023年影片及遊戲模擬片段｜Factcheck Lab](https://www.factchecklab.org/20260715/)
 
 *2026-07-15*
@@ -1931,6 +2027,8 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 > 原文出處：[網傳「委內瑞拉地震影片」實為2023年影片及遊戲模擬片段｜Factcheck Lab](https://www.factchecklab.org/20260715/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「天上現紅激光」影片於委內瑞拉地震前流傳，源自大量發佈類似片段TikTok用戶](https://www.factchecklab.org/20260713/)
 
 *2026-07-13*
@@ -1977,6 +2075,8 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 > 原文出處：[網傳「天上現紅激光」影片於委內瑞拉地震前流傳，源自大量發佈類似片段TikTok用戶](https://www.factchecklab.org/20260713/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳陳穎欣宣稱「焚書坑儒最終為秦朝帶嚟社會穩定」說法屬虛構｜Factcheck Lab](https://www.factchecklab.org/20260719/)
 
 *2026-07-18*
@@ -2017,6 +2117,8 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 > 原文出處：[網傳陳穎欣宣稱「焚書坑儒最終為秦朝帶嚟社會穩定」說法屬虛構｜Factcheck Lab](https://www.factchecklab.org/20260719/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳韓國「步槍對著人民」片段攝於2024年戒嚴期間，非2026年選舉後事件](https://www.factchecklab.org/20260615/)
 
 *2026-06-15*
@@ -2046,6 +2148,8 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 > 原文出處：[網傳韓國「步槍對著人民」片段攝於2024年戒嚴期間，非2026年選舉後事件](https://www.factchecklab.org/20260615/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab](https://www.factchecklab.org/20260620-2/)
 
 *2026-06-20*
@@ -2083,6 +2187,8 @@ Facebook用戶「蔣終政」於5月26日亦發佈類似說法，宣稱蓋茨基
 
 > 原文出處：[網傳「蓋茨資助蜱蟲研究引致美國蜱蟲數量大增」並無根據｜Factcheck Lab](https://www.factchecklab.org/20260620-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck Lab](https://www.factchecklab.org/20260620/)
 
 *2026-06-20*
@@ -2128,6 +2234,8 @@ Facebook專頁「全民起義 改朝換代」圖片下方顯示《ReNews》標�
 
 > 原文出處：[2026年韓國選舉引發抗議，有帖文誤配2019年集會影片｜Factcheck Lab](https://www.factchecklab.org/20260620/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳白宮發言人錯誤比較特朗普及拜登任內失業率，惟說法純屬虛構｜Factcheck Lab](https://www.factchecklab.org/20260630-2/)
 
 *2026-06-30*
@@ -2156,6 +2264,8 @@ Facebook專頁「全民起義 改朝換代」圖片下方顯示《ReNews》標�
 
 > 原文出處：[網傳白宮發言人錯誤比較特朗普及拜登任內失業率，惟說法純屬虛構｜Factcheck Lab](https://www.factchecklab.org/20260630-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文稱「加拿大將《聖經》定為犯罪」與相關法案條文不符｜Factcheck Lab](https://www.factchecklab.org/20260630/)
 
 *2026-06-30*
@@ -2186,6 +2296,8 @@ CCLA曾就《打擊仇恨法案》發表聲明，表示多個公民團體擔心�
 
 > 原文出處：[網傳帖文稱「加拿大將《聖經》定為犯罪」與相關法案條文不符｜Factcheck Lab](https://www.factchecklab.org/20260630/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「加州丟棄選票」圖片為2020年舊圖，圖中為過期選舉材料｜Factcheck Lab](https://www.factchecklab.org/20260620-3/)
 
 *2026-06-20*
@@ -2218,6 +2330,8 @@ Threads用戶「a6820092」及Facebook用戶「廖太郎」也有發佈相同圖
 
 > 原文出處：[網傳「加州丟棄選票」圖片為2020年舊圖，圖中為過期選舉材料｜Factcheck Lab](https://www.factchecklab.org/20260620-3/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「韓國示威現場航拍照片」為AI生成](https://www.factchecklab.org/20260616/)
 
 *2026-06-16*
@@ -2261,6 +2375,8 @@ Facebook用戶「王師」指圖片來源為X（前稱Twitter）。在Google逆�
 
 > 原文出處：[網傳「韓國示威現場航拍照片」為AI生成](https://www.factchecklab.org/20260616/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab](https://www.factchecklab.org/20260614/)
 
 *2026-06-14*
@@ -2299,6 +2415,8 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 > 原文出處：[網傳「因體型被排擠的大象」圖片經AI編輯｜Factcheck Lab](https://www.factchecklab.org/20260614/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260531-2/)
 
 *2026-05-31*
@@ -2351,6 +2469,8 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 > 原文出處：[網傳「年老囚犯入獄多年獲釋」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260531-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab](https://www.factchecklab.org/20260530/)
 
 *2026-05-30*
@@ -2392,6 +2512,8 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 > 原文出處：[網傳「三名美軍飛行員在飛行表演事故中喪生」為虛構訊息｜Factcheck Lab](https://www.factchecklab.org/20260530/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「印度60度高溫」圖片為2022年舊圖，數字顯示地表溫度｜Factcheck Lab](https://www.factchecklab.org/20260531/)
 
 *2026-05-31*
@@ -2426,6 +2548,8 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 > 原文出處：[網傳「印度60度高溫」圖片為2022年舊圖，數字顯示地表溫度｜Factcheck Lab](https://www.factchecklab.org/20260531/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「特朗普團隊停機坪棄置中國禮物」圖片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260530-2/)
 
 *2026-05-30*
@@ -2473,6 +2597,8 @@ Facebook專頁「Me-Anywhere」於同一日發佈相似圖片，圖片左右經�
 
 > 原文出處：[網傳「特朗普團隊停機坪棄置中國禮物」圖片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260530-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「地球上空圓柱裝置突然消失」影片為2016年電腦動畫｜Factcheck Lab](https://www.factchecklab.org/20260520-3/)
 
 *2026-05-20*
@@ -2506,6 +2632,8 @@ Facebook專頁「Me-Anywhere」於同一日發佈相似圖片，圖片左右經�
 
 > 原文出處：[網傳「地球上空圓柱裝置突然消失」影片為2016年電腦動畫｜Factcheck Lab](https://www.factchecklab.org/20260520-3/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Factcheck Lab](https://www.factchecklab.org/20260520-2/)
 
 *2026-05-20*
@@ -2539,6 +2667,8 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 > 原文出處：[網傳美國議員「World War 11」口誤影片屬實，惟略去立即更正片段｜Factcheck Lab](https://www.factchecklab.org/20260520-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「女童電梯被擄走」影片實為劇情短片，非真實影像｜Factcheck Lab](https://www.factchecklab.org/20260520/)
 
 *2026-05-20*
@@ -2579,6 +2709,8 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 > 原文出處：[網傳「女童電梯被擄走」影片實為劇情短片，非真實影像｜Factcheck Lab](https://www.factchecklab.org/20260520/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「中國油輪在霍爾木茲海峽被炸」影片實為另一事件舊片｜Factcheck Lab](https://www.factchecklab.org/20260519-2/)
 
 *2026-05-19*
@@ -2617,6 +2749,8 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 > 原文出處：[網傳「中國油輪在霍爾木茲海峽被炸」影片實為另一事件舊片｜Factcheck Lab](https://www.factchecklab.org/20260519-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「圍繞水池商務宴會」圖片經AI編輯，出自家庭聚餐影片｜Factcheck Lab](https://www.factchecklab.org/20260519/)
 
 *2026-05-18*
@@ -2658,6 +2792,8 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 > 原文出處：[網傳「圍繞水池商務宴會」圖片經AI編輯，出自家庭聚餐影片｜Factcheck Lab](https://www.factchecklab.org/20260519/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「瑞典國王拒絕與澤連斯基握手」影片誤導，僅展示握手前片段](https://www.factchecklab.org/20260513/)
 
 *2026-05-13*
@@ -2694,6 +2830,8 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 > 原文出處：[網傳「瑞典國王拒絕與澤連斯基握手」影片誤導，僅展示握手前片段](https://www.factchecklab.org/20260513/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文宣稱教宗曾「公開宣揚與天主教信仰背道而馳的立場」並無根據](https://www.factchecklab.org/20260430-2/)
 
 *2026-04-30*
@@ -2727,6 +2865,8 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 > 原文出處：[網傳帖文宣稱教宗曾「公開宣揚與天主教信仰背道而馳的立場」並無根據](https://www.factchecklab.org/20260430-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「伊朗貨輪在霍爾木茲海峽起火」影片實為2025年事故片段｜Factcheck Lab](https://www.factchecklab.org/20260430/)
 
 *2026-04-30*
@@ -2773,6 +2913,8 @@ Threads用戶「masters.degree.meme」發佈的第一段影片下半部分顯示
 
 > 原文出處：[網傳「伊朗貨輪在霍爾木茲海峽起火」影片實為2025年事故片段｜Factcheck Lab](https://www.factchecklab.org/20260430/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳圖片曲解瑞典穆斯林就頭巾禁令發言｜Factcheck Lab](https://www.factchecklab.org/20260429/)
 
 *2026-04-29*
@@ -2823,6 +2965,8 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 > 原文出處：[網傳圖片曲解瑞典穆斯林就頭巾禁令發言｜Factcheck Lab](https://www.factchecklab.org/20260429/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文挪用2019年影片，錯誤宣稱「金正恩稱將與特朗普調解伊朗問題」](https://www.factchecklab.org/20260420-2/)
 
 *2026-04-20*
@@ -2856,6 +3000,8 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 > 原文出處：[網傳帖文挪用2019年影片，錯誤宣稱「金正恩稱將與特朗普調解伊朗問題」](https://www.factchecklab.org/20260420-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「男子接住墮樓嬰兒反被告」影片使用AI生成片段，挪用無關審訊畫面](https://www.factchecklab.org/20260420/)
 
 *2026-04-20*
@@ -2922,6 +3068,8 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 > 原文出處：[網傳「男子接住墮樓嬰兒反被告」影片使用AI生成片段，挪用無關審訊畫面](https://www.factchecklab.org/20260420/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文稱「女子闖進收容所救狗，被法官撤銷控罪」並無根據｜Factcheck Lab](https://www.factchecklab.org/20260419/)
 
 *2026-04-19*
@@ -2958,6 +3106,8 @@ Factcheck Lab於Meta內容檔案庫（Meta Content Library）搜尋「woman dog 
 
 > 原文出處：[網傳帖文稱「女子闖進收容所救狗，被法官撤銷控罪」並無根據｜Factcheck Lab](https://www.factchecklab.org/20260419/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「伊朗擊落美軍飛機生擒俘虜」影片挪用利比亞軍事訓練片段｜Factcheck Lab](https://www.factchecklab.org/20260417/)
 
 *2026-04-17*
@@ -2995,6 +3145,8 @@ Factcheck Lab於Meta內容檔案庫（Meta Content Library）搜尋「woman dog 
 
 > 原文出處：[網傳「伊朗擊落美軍飛機生擒俘虜」影片挪用利比亞軍事訓練片段｜Factcheck Lab](https://www.factchecklab.org/20260417/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文稱「美軍派兵前往中東」挪用舊影片｜Factcheck Lab](https://www.factchecklab.org/20260413/)
 
 *2026-04-13*
@@ -3031,6 +3183,8 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 > 原文出處：[網傳帖文稱「美軍派兵前往中東」挪用舊影片｜Factcheck Lab](https://www.factchecklab.org/20260413/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「湖北男子醫院檢查遭遺忘六小時」影片為AI生成，取材自真實報導](https://www.factchecklab.org/20260411/)
 
 *2026-04-11*
@@ -3072,6 +3226,8 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 > 原文出處：[網傳「湖北男子醫院檢查遭遺忘六小時」影片為AI生成，取材自真實報導](https://www.factchecklab.org/20260411/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳截圖錯誤宣稱通貝里登船前往古巴｜Factcheck Lab](https://www.factchecklab.org/20260331-2/)
 
 *2026-03-31*
@@ -3110,6 +3266,8 @@ a. Factcheck Lab使用MediaVault備份部分平台上的資訊，惟MediaVault�
 
 > 原文出處：[網傳截圖錯誤宣稱通貝里登船前往古巴｜Factcheck Lab](https://www.factchecklab.org/20260331-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [西班牙25歲女子安樂死，網傳「2022年受未成年移民性侵」與其親身說法不符](https://www.factchecklab.org/20260401/)
 
 *2026-03-31*
@@ -3156,6 +3314,8 @@ a. Factcheck Lab使用MediaVault備份部分平台上的資訊，惟MediaVault�
 
 > 原文出處：[西班牙25歲女子安樂死，網傳「2022年受未成年移民性侵」與其親身說法不符](https://www.factchecklab.org/20260401/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「印度陸軍參謀長承認向美國透露伊朗軍艦情報」影片發言與原片不符](https://www.factchecklab.org/20260331/)
 
 *2026-03-31*
@@ -3197,6 +3357,8 @@ Factcheck Lab檢視兩段影片相應段落中德維韋迪的口型並發現當�
 
 > 原文出處：[網傳「印度陸軍參謀長承認向美國透露伊朗軍艦情報」影片發言與原片不符](https://www.factchecklab.org/20260331/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「霍金穿裙與克林頓合照」為AI生成圖片](https://www.factchecklab.org/20260317/)
 
 *2026-03-17*
@@ -3240,6 +3402,8 @@ Factcheck Lab檢視兩段影片相應段落中德維韋迪的口型並發現當�
 
 > 原文出處：[網傳「霍金穿裙與克林頓合照」為AI生成圖片](https://www.factchecklab.org/20260317/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「杜拜機場遭伊朗轟炸後起火」影片為AI生成](https://www.factchecklab.org/20260319/)
 
 *2026-03-19*
@@ -3284,6 +3448,8 @@ X（前稱Twitter）用戶「界立建」於2026年3月3日發佈相同影片及
 
 > 原文出處：[網傳「杜拜機場遭伊朗轟炸後起火」影片為AI生成](https://www.factchecklab.org/20260319/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「哈梅內伊被美空軍女飛行員炸死」說法無根據，帖文挪用無關照片](https://www.factchecklab.org/20260310/)
 
 *2026-03-10*
@@ -3324,6 +3490,8 @@ X（前稱Twitter）用戶「界立建」於2026年3月3日發佈相同影片及
 
 > 原文出處：[網傳「哈梅內伊被美空軍女飛行員炸死」說法無根據，帖文挪用無關照片](https://www.factchecklab.org/20260310/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文錯誤宣稱《CNN》指「克林頓」照片中人為特朗普，圖片實為藝術創作](https://www.factchecklab.org/20260315/)
 
 *2026-03-15*
@@ -3380,6 +3548,8 @@ Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢�
 
 > 原文出處：[網傳帖文錯誤宣稱《CNN》指「克林頓」照片中人為特朗普，圖片實為藝術創作](https://www.factchecklab.org/20260315/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「杜拜美國CIA設施遇襲」影片挪用2015年沙迦大火片段｜Factcheck Lab](https://www.factchecklab.org/20260313/)
 
 *2026-03-13*
@@ -3421,6 +3591,8 @@ Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢�
 
 > 原文出處：[網傳「杜拜美國CIA設施遇襲」影片挪用2015年沙迦大火片段｜Factcheck Lab](https://www.factchecklab.org/20260313/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「永遠懷念哈梅內伊」翡翠台截圖為虛構圖片｜Factcheck Lab](https://www.factchecklab.org/20260306/)
 
 *2026-03-06*
@@ -3471,6 +3643,8 @@ a. 加上附錄顯示與Threads用戶「姜嘉偉」相關之Instagram帳戶及F
 
 > 原文出處：[網傳「永遠懷念哈梅內伊」翡翠台截圖為虛構圖片｜Factcheck Lab](https://www.factchecklab.org/20260306/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「父親阻跨性別女性進入女廁」並無根據，圖片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260228/)
 
 *2026-02-28*
@@ -3507,6 +3681,8 @@ Snopes向該專頁管理員查詢，對方表示圖片使用xAI的人工智能�
 
 > 原文出處：[網傳「父親阻跨性別女性進入女廁」並無根據，圖片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260228/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [社交媒體流傳圖片稱「奇洛李維斯捐助ICE」，說法源自可疑網站｜Factcheck Lab](https://www.factchecklab.org/20260218/)
 
 *2026-02-18*
@@ -3545,6 +3721,8 @@ Snopes向該專頁管理員查詢，對方表示圖片使用xAI的人工智能�
 
 > 原文出處：[社交媒體流傳圖片稱「奇洛李維斯捐助ICE」，說法源自可疑網站｜Factcheck Lab](https://www.factchecklab.org/20260218/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文宣稱「動物驅蟲藥治癌」，惟缺乏資料來源及完整脈絡｜Factcheck Lab](https://www.factchecklab.org/20260228-2/)
 
 *2026-02-28*
@@ -3588,6 +3766,8 @@ Science Feedback指出，根據宣稱以芬苯達唑治癒癌症的男子自述�
 
 > 原文出處：[網傳帖文宣稱「動物驅蟲藥治癌」，惟缺乏資料來源及完整脈絡｜Factcheck Lab](https://www.factchecklab.org/20260228-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文稱《寶貝智多星》童星指「米高·積遜拯救了我」，惟相關影片配上虛假發言](https://www.factchecklab.org/20260227-2/)
 
 *2026-02-27*
@@ -3630,6 +3810,8 @@ Science Feedback指出，根據宣稱以芬苯達唑治癒癌症的男子自述�
 
 > 原文出處：[網傳帖文稱《寶貝智多星》童星指「米高·積遜拯救了我」，惟相關影片配上虛假發言](https://www.factchecklab.org/20260227-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「艾普斯坦與紐約市長曼達尼母子合照」為AI生成圖片｜Factcheck Lab](https://www.factchecklab.org/20260227/)
 
 *2026-02-27*
@@ -3680,6 +3862,8 @@ Google Gemini檢測顯示網傳圖片包括SynthID浮水印，圖片大部分或
 
 > 原文出處：[網傳「艾普斯坦與紐約市長曼達尼母子合照」為AI生成圖片｜Factcheck Lab](https://www.factchecklab.org/20260227/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「上海外灘無人機表演出現中華民國旗」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260213/)
 
 *2026-02-13*
@@ -3734,6 +3918,8 @@ Instagram用户「lilylily」和Facebook用戶「自由中國」亦於2026年1�
 
 > 原文出處：[網傳「上海外灘無人機表演出現中華民國旗」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260213/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳「堪察加半島8層樓高積雪」影像為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260217/)
 
 *2026-02-17*
@@ -3850,6 +4036,8 @@ Would you like me to help you draft a similar post or analyze the specific AI in
 
 > 原文出處：[網傳「堪察加半島8層樓高積雪」影像為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260217/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳艾普斯坦文件中「雞肉及人腳塗黑照片」實為經後製創作圖片｜Factcheck Lab](https://www.factchecklab.org/20260215/)
 
 *2026-02-15*
@@ -3907,6 +4095,8 @@ a. 查核期間該文件無法存取，Factcheck Lab 於本文發佈後再檢視
 
 > 原文出處：[網傳艾普斯坦文件中「雞肉及人腳塗黑照片」實為經後製創作圖片｜Factcheck Lab](https://www.factchecklab.org/20260215/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網上流傳明尼蘇達被槍殺男子錯誤照片，分別為改圖及他人相片｜Factcheck Lab](https://www.factchecklab.org/20260131/)
 
 *2026-01-31*
@@ -3950,6 +4140,8 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 
 > 原文出處：[網上流傳明尼蘇達被槍殺男子錯誤照片，分別為改圖及他人相片｜Factcheck Lab](https://www.factchecklab.org/20260131/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文提及中國連續兩次發射火箭失敗，惟附上俄美舊片段｜Factcheck Lab](https://www.factchecklab.org/20260130/)
 
 *2026-01-30*
@@ -3988,6 +4180,8 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 
 > 原文出處：[網傳帖文提及中國連續兩次發射火箭失敗，惟附上俄美舊片段｜Factcheck Lab](https://www.factchecklab.org/20260130/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [帖文稱《CBC》描述馬杜羅為「民眾擁戴的人」說法源於譯文，並與報導內容不符](https://www.factchecklab.org/20260130-2/)
 
 *2026-01-30*
@@ -4033,6 +4227,8 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 
 > 原文出處：[帖文稱《CBC》描述馬杜羅為「民眾擁戴的人」說法源於譯文，並與報導內容不符](https://www.factchecklab.org/20260130-2/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳帖文稱「日本成人糖尿病盛行率高達11%」惟數字未經調整，並引用虛構論文](https://www.factchecklab.org/20260127/)
 
 *2026-01-27*
@@ -4071,6 +4267,8 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 
 > 原文出處：[網傳帖文稱「日本成人糖尿病盛行率高達11%」惟數字未經調整，並引用虛構論文](https://www.factchecklab.org/20260127/)｜授權：CC BY-ND 4.0
 
+
+---
 ## [網傳碧瑤灣工人抗議追薪圖片經修改，橫額上文字與原照片不符](https://www.factchecklab.org/20260129-2/)
 
 *2026-01-29*

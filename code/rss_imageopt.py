@@ -68,7 +68,6 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
     chosen_q = 1
     original_size = 0
     final_size = 0
-    tag = short_url(wsrv_base, 50)
 
     def _append(target, entry):
         if target is None:
@@ -92,7 +91,7 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
                 await asyncio.sleep(attempt)
 
         if response is None:
-            _log("⚠️", f"圖片大小查詢失敗，用 q=1 保底 ─ {tag} ─ {type(last_err).__name__}: {last_err}")
+            _log("⚠️", f"圖片大小查詢失敗，用 q=1 保底 ─ {url_with_q} ─ {type(last_err).__name__}: {last_err}")
             _append(failures, {
                     "url": wsrv_base,
                     "article": article or "(未知標題)",
@@ -106,7 +105,7 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
             if q > 1:
                 q = 1
                 continue
-            _log("⚠️", f"無法獲取圖片 (HTTP {response.status_code})，使用 q=1 保底 ─ {tag}")
+            _log("⚠️", f"無法獲取圖片 (HTTP {response.status_code})，使用 q=1 保底 ─ {url_with_q}")
             _append(failures, {
                     "url": wsrv_base,
                     "article": article or "(未知標題)",
@@ -130,11 +129,11 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
 
         if q <= 1:
             if upstream and upstream <= MAX_IMAGE_BYTES:
-                _log("ℹ️", f"圖片代理無縮細，改用原圖 {upstream / 1024:.1f} KB ─ {tag}")
+                _log("ℹ️", f"圖片代理無縮細，改用原圖 {upstream / 1024:.1f} KB ─ {url_with_q}")
                 chosen_q = 1
                 final_size = upstream
             else:
-                _log("⚠️", f"圖片已降至最低品質仍為 {content_length / 1024:.1f} KB > 100 KB，使用 q=1 保底 ─ {tag}")
+                _log("⚠️", f"圖片已降至最低品質仍為 {content_length / 1024:.1f} KB > 100 KB，使用 q=1 保底 ─ {url_with_q}")
                 _append(failures, {
                         "url": wsrv_base,
                         "article": article or "(未知標題)",
