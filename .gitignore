@@ -1,9 +1,1 @@
-*.log
-*.sqlite3
-*.sqlite3-journal
-*.sqlite3-wal
-*.sqlite3-shm
-__pycache__/
-*.pyc
-output/*.state.json
-output/*.cache.json
+code/output/

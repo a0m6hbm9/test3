@@ -16,13 +16,13 @@
     TIMEOUT      單一 HTTP 請求逾時秒數（預設 25）
     MAX_RETRIES  每個請求最多重試幾多次（預設 3）
     RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
-    LOG_FILE     檔案日誌路徑（預設 output/cofacts.log）
+    LOG_FILE     檔案日誌路徑（預設 code/output/cofacts.log）
 
-輸出：output/cofacts.xml（RSS 2.0）＋ output/cofacts.md（Markdown 匯總），
-      每篇附出處＋授權署名尾註，全部原子寫入；另產 output/cofacts.log 檔案日誌
+輸出：<repo>/feeds/cofacts.xml（RSS 2.0）＋ <repo>/feeds/cofacts.md（Markdown 匯總），
+      每篇附出處＋授權署名尾註，全部原子寫入；另產 code/output/cofacts.log 檔案日誌
 
 HTTP 快取（平價 revalidation，同 rthk.py 一套設計）：
-    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（output/cofacts.httpcache*.sqlite3，
+    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（code/output/cofacts.httpcache*.sqlite3，
       每條 worker thread 獨立一個 DB，免鎖競爭）
     · 所有回應一律改寫成 Cache-Control: max-age=0, must-revalidate（保留 no-store）→ 強制每次重用
       前都要向 origin 做條件式 revalidate（If-None-Match／If-Modified-Since），server 回 304 就直接用返
@@ -76,8 +76,8 @@ LICENSE = 'CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經
 LICENSE_NOTE = '須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。'
 FETCH_FULLTEXT = False
 LOAD_ARTICLE_PAGE = False
-OUTPUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'cofacts' + ".xml")
-OUTPUT_MD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'cofacts' + ".md")
+OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'cofacts' + ".xml")
+OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'cofacts' + ".md")
 LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'cofacts' + ".log"))
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'cofacts' + ".httpcache")
 

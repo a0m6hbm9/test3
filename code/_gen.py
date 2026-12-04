@@ -40,8 +40,8 @@ LICENSE = @@LICENSE@@
 LICENSE_NOTE = @@LICENSE_NOTE@@
 FETCH_FULLTEXT = @@FETCH_FULLTEXT@@
 LOAD_ARTICLE_PAGE = @@LOAD_ARTICLE_PAGE@@
-OUTPUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", @@SLUG@@ + ".xml")
-OUTPUT_MD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", @@SLUG@@ + ".md")
+OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", @@SLUG@@ + ".xml")
+OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", @@SLUG@@ + ".md")
 LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", @@SLUG@@ + ".log"))
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", @@SLUG@@ + ".httpcache")
 
@@ -1151,15 +1151,15 @@ def make_docstring(cfg):
         "    TIMEOUT      單一 HTTP 請求逾時秒數（預設 " + str(cfg["timeout"]) + "）\n"
         "    MAX_RETRIES  每個請求最多重試幾多次（預設 3）\n"
         "    RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）\n"
-        "    LOG_FILE     檔案日誌路徑（預設 output/" + cfg["slug"] + ".log）\n"
+        "    LOG_FILE     檔案日誌路徑（預設 code/output/" + cfg["slug"] + ".log）\n"
     )
     if mode == "sitemap":
         doc += "    MAX_SITEMAP_FILES  最多抓幾多個 sitemap 檔（預設 " + str(cfg.get("max_sitemap_files", 6)) + "）\n"
     doc += (
-        "\n輸出：output/" + cfg["slug"] + ".xml（RSS 2.0）＋ output/" + cfg["slug"] + ".md（Markdown 匯總），\n"
-        "      每篇附出處＋授權署名尾註，全部原子寫入；另產 output/" + cfg["slug"] + ".log 檔案日誌\n\n"
+        "\n輸出：<repo>/feeds/" + cfg["slug"] + ".xml（RSS 2.0）＋ <repo>/feeds/" + cfg["slug"] + ".md（Markdown 匯總），\n"
+        "      每篇附出處＋授權署名尾註，全部原子寫入；另產 code/output/" + cfg["slug"] + ".log 檔案日誌\n\n"
         "HTTP 快取（平價 revalidation，同 rthk.py 一套設計）：\n"
-        "    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（output/" + cfg["slug"] + ".httpcache*.sqlite3，\n"
+        "    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（code/output/" + cfg["slug"] + ".httpcache*.sqlite3，\n"
         "      每條 worker thread 獨立一個 DB，免鎖競爭）\n"
         "    · 所有回應一律改寫成 Cache-Control: max-age=0, must-revalidate（保留 no-store）→ 強制每次重用\n"
         "      前都要向 origin 做條件式 revalidate（If-None-Match／If-Modified-Since），server 回 304 就直接用返\n"

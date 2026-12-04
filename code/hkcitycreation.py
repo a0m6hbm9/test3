@@ -16,14 +16,14 @@
     TIMEOUT      單一 HTTP 請求逾時秒數（預設 25）
     MAX_RETRIES  每個請求最多重試幾多次（預設 3）
     RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
-    LOG_FILE     檔案日誌路徑（預設 output/hkcitycreation.log）
+    LOG_FILE     檔案日誌路徑（預設 code/output/hkcitycreation.log）
     MAX_SITEMAP_FILES  最多抓幾多個 sitemap 檔（預設 3）
 
-輸出：output/hkcitycreation.xml（RSS 2.0）＋ output/hkcitycreation.md（Markdown 匯總），
-      每篇附出處＋授權署名尾註，全部原子寫入；另產 output/hkcitycreation.log 檔案日誌
+輸出：<repo>/feeds/hkcitycreation.xml（RSS 2.0）＋ <repo>/feeds/hkcitycreation.md（Markdown 匯總），
+      每篇附出處＋授權署名尾註，全部原子寫入；另產 code/output/hkcitycreation.log 檔案日誌
 
 HTTP 快取（平價 revalidation，同 rthk.py 一套設計）：
-    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（output/hkcitycreation.httpcache*.sqlite3，
+    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（code/output/hkcitycreation.httpcache*.sqlite3，
       每條 worker thread 獨立一個 DB，免鎖競爭）
     · 所有回應一律改寫成 Cache-Control: max-age=0, must-revalidate（保留 no-store）→ 強制每次重用
       前都要向 origin 做條件式 revalidate（If-None-Match／If-Modified-Since），server 回 304 就直接用返
@@ -77,8 +77,8 @@ LICENSE = 'CC BY-NC 4.0'
 LICENSE_NOTE = '限非商業用途；須標明出處《大城誌》。'
 FETCH_FULLTEXT = False
 LOAD_ARTICLE_PAGE = True
-OUTPUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'hkcitycreation' + ".xml")
-OUTPUT_MD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'hkcitycreation' + ".md")
+OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'hkcitycreation' + ".xml")
+OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'hkcitycreation' + ".md")
 LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'hkcitycreation' + ".log"))
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'hkcitycreation' + ".httpcache")
 

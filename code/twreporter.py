@@ -16,13 +16,13 @@
     TIMEOUT      單一 HTTP 請求逾時秒數（預設 25）
     MAX_RETRIES  每個請求最多重試幾多次（預設 3）
     RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
-    LOG_FILE     檔案日誌路徑（預設 output/twreporter.log）
+    LOG_FILE     檔案日誌路徑（預設 code/output/twreporter.log）
 
-輸出：output/twreporter.xml（RSS 2.0）＋ output/twreporter.md（Markdown 匯總），
-      每篇附出處＋授權署名尾註，全部原子寫入；另產 output/twreporter.log 檔案日誌
+輸出：<repo>/feeds/twreporter.xml（RSS 2.0）＋ <repo>/feeds/twreporter.md（Markdown 匯總），
+      每篇附出處＋授權署名尾註，全部原子寫入；另產 code/output/twreporter.log 檔案日誌
 
 HTTP 快取（平價 revalidation，同 rthk.py 一套設計）：
-    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（output/twreporter.httpcache*.sqlite3，
+    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（code/output/twreporter.httpcache*.sqlite3，
       每條 worker thread 獨立一個 DB，免鎖競爭）
     · 所有回應一律改寫成 Cache-Control: max-age=0, must-revalidate（保留 no-store）→ 強制每次重用
       前都要向 origin 做條件式 revalidate（If-None-Match／If-Modified-Since），server 回 304 就直接用返
@@ -76,8 +76,8 @@ LICENSE = 'CC BY-NC-ND 3.0 TW'
 LICENSE_NOTE = '限非商業＋禁改作；僅限正職記者文字及資料新聞，專欄、評論、攝影、圖表及影音除外；須標明《報導者》出處並附原文連結。'
 FETCH_FULLTEXT = False
 LOAD_ARTICLE_PAGE = True
-OUTPUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'twreporter' + ".xml")
-OUTPUT_MD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'twreporter' + ".md")
+OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'twreporter' + ".xml")
+OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'twreporter' + ".md")
 LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'twreporter' + ".log"))
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'twreporter' + ".httpcache")
 

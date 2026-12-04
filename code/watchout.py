@@ -16,13 +16,13 @@
     TIMEOUT      單一 HTTP 請求逾時秒數（預設 25）
     MAX_RETRIES  每個請求最多重試幾多次（預設 3）
     RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
-    LOG_FILE     檔案日誌路徑（預設 output/watchout.log）
+    LOG_FILE     檔案日誌路徑（預設 code/output/watchout.log）
 
-輸出：output/watchout.xml（RSS 2.0）＋ output/watchout.md（Markdown 匯總），
-      每篇附出處＋授權署名尾註，全部原子寫入；另產 output/watchout.log 檔案日誌
+輸出：<repo>/feeds/watchout.xml（RSS 2.0）＋ <repo>/feeds/watchout.md（Markdown 匯總），
+      每篇附出處＋授權署名尾註，全部原子寫入；另產 code/output/watchout.log 檔案日誌
 
 HTTP 快取（平價 revalidation，同 rthk.py 一套設計）：
-    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（output/watchout.httpcache*.sqlite3，
+    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（code/output/watchout.httpcache*.sqlite3，
       每條 worker thread 獨立一個 DB，免鎖競爭）
     · 所有回應一律改寫成 Cache-Control: max-age=0, must-revalidate（保留 no-store）→ 強制每次重用
       前都要向 origin 做條件式 revalidate（If-None-Match／If-Modified-Since），server 回 304 就直接用返
@@ -76,8 +76,8 @@ LICENSE = 'CC BY-NC-SA 4.0'
 LICENSE_NOTE = '限非商業＋相同方式分享；須署名《沃草》並附原文連結。'
 FETCH_FULLTEXT = False
 LOAD_ARTICLE_PAGE = False
-OUTPUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'watchout' + ".xml")
-OUTPUT_MD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'watchout' + ".md")
+OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'watchout' + ".xml")
+OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'watchout' + ".md")
 LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'watchout' + ".log"))
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'watchout' + ".httpcache")
 
