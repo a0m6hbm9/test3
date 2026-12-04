@@ -2,6 +2,32 @@
 
 13 個獨立 Python 腳本，從网页（sitemap／混合模式／GraphQL）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`code/output/<slug>.xml`）＋ Markdown 匯總（`code/output/<slug>.md`），每個 feed 上限 100 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。
 
+## Feeds 訂閱連結（每輪自動更新）
+
+每 6 小時 Actions worker 會將最新 feed XML 同 Markdown 檔案 commit 上嚟呢個 repo。下面每個源都有 **raw**（直接入 RSS reader 訂閱用）連結；要去 GitHub 網頁睇（blob），就入 [output 目錄](https://github.com/a0m6hbm9/test3/blob/main/code/output/) 揀檔案。
+
+| 源 | Feed XML (raw) | Markdown (raw) |
+|---|---|---|
+| 法庭線 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/thewitness.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/thewitness.md) |
+| 集誌社 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/thecollectivehk.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/thecollectivehk.md) |
+| 事實查核實驗室 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/factchecklab.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/factchecklab.md) |
+| Annie Lab | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/annielab.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/annielab.md) |
+| 大城誌 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/hkcitycreation.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/hkcitycreation.md) |
+| 莽莽 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/mangmang.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/mangmang.md) |
+| MyGoPen | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/mygopen.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/mygopen.md) |
+| 台灣事實查核中心 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/tfc.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/tfc.md) |
+| Global Voices 中文 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/globalvoices.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/globalvoices.md) |
+| 報導者 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/twreporter.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/twreporter.md) |
+| Cofacts 真的假的 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/cofacts.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/cofacts.md) |
+| 沃草 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/watchout.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/watchout.md) |
+| 香港獨立媒體網 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/inmediahk.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/inmediahk.md) |
+
+直接用 raw XML 網址入 RSS reader 就得，例如：
+
+```
+https://raw.githubusercontent.com/a0m6hbm9/test3/main/code/output/thewitness.xml
+```
+
 ## 來源同授權
 
 | 腳本 | 媒體 | 地區 | 授權 | 抓取模式 |
@@ -43,7 +69,8 @@ python code/<slug>.py          # 逐個跑
 - cron 每 6 小時觸發＋手動 `workflow_dispatch`
 - `concurrency: rss-refresh` 保證全 repo 同一時間只有一個 worker 活著（新一輪會取消舊一輪）
 - `timeout-minutes: 350`（明設，低過 GitHub-hosted runner 360 分鐘上限）
-- 每輪跑晒 13 個腳本 → 自動 commit＋push `code/output/` → 剩返時間瞓 30 分鐘再跑下一輪，直至 330 分鐘 deadline
+- 每輪跑晒 13 個腳本 → 自動 commit＋push `code/output/`（最新 feed XML＋MD 檔案全部上 repo）→ 剩返時間瞓 30 分鐘再跑下一輪，直至 330 分鐘 deadline
+- 跑腳本之前會安裝 [Cloudflare WARP](https://developers.cloudflare.com/warp-client/) 並用 `warp-cli` 接上 **MASQUE（QUIC/HTTP3）full-tunnel**，避免 GitHub runner IP reputation 太差被目標網站封鎖；protocol 強制 MASQUE，唔會 fallback 去 WireGuard/Auto，連唔上會喺 step status 顯示 failure（job 繼續直連跑）
 - Python 優先用 free-threaded `3.14t`
 
 ## 已知可接受情況（唔係 bug）
