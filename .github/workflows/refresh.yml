@@ -17,9 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Checkout (SHA-256 aware)
+        run: git clone --depth 1 "https://x-access-token:${GITHUB_TOKEN}@github.com/a0m6hbm9/test3.git" .
 
       - name: Set up Python (free-threaded first)
         uses: actions/setup-python@v5
