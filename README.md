@@ -1,1 +1,55 @@
-# test3
+# 可轉載中文媒體 RSS 管線
+
+13 個獨立 Python 腳本，從网页（sitemap／混合模式／GraphQL）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`code/output/<slug>.xml`）＋ Markdown 匯總（`code/output/<slug>.md`），每個 feed 上限 100 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。
+
+## 來源同授權
+
+| 腳本 | 媒體 | 地區 | 授權 | 抓取模式 |
+|---|---|---|---|---|
+| `thecollectivehk.py` | 集誌社 | 香港 | CC BY | sitemap |
+| `thewitness.py` | 法庭線 | 香港 | CC BY | hybrid |
+| `factchecklab.py` | 事實查核實驗室 | 香港 | CC BY-ND | sitemap |
+| `inmediahk.py` | 香港獨立媒體網 | 香港 | 未見公開授權（轉載前請向該台查詢） | feed |
+| `annielab.py` | Annie Lab | 香港／亞洲 | CC BY-ND 4.0 | sitemap |
+| `twreporter.py` | 報導者 | 台灣 | CC BY-NC-ND 3.0 TW | hybrid |
+| `mangmang.py` | 莽莽 | 離散華人 | CC BY-NC-ND 2.0 | sitemap |
+| `mygopen.py` | MyGoPen 麥擱騙 | 台灣 | 公益無償授權 | sitemap |
+| `tfc.py` | 台灣事實查核中心 | 台灣 | 非營利轉載 | sitemap |
+| `watchout.py` | 沃草 | 台灣 | CC BY-NC-SA 4.0 | list scrape |
+| `cofacts.py` | Cofacts 真的假的 | 台灣 | CC BY-SA 4.0（g0v 慣例） | GraphQL |
+| `hkcitycreation.py` | 大城誌 | 香港 | CC BY-NC | sitemap |
+| `globalvoices.py` | Global Voices 中文 | 國際 | CC BY 3.0 | sitemap |
+
+**注意**：多數 CC 媒體嘅攝影相、影片同通訊社素材唔受開放授權涵蓋，轉載時預設只轉文字，並保留每篇文末嘅出處＋授權署名尾註（腳本已自動加）。
+
+## 運行
+
+```bash
+pip install -r code/requirements.txt
+python code/<slug>.py          # 逐個跑
+```
+
+每個腳本完全異步（httpx HTTP/2 ＋ asyncio，每條 worker thread 獨立 event loop），喺 free-threaded build（python3.14t，PEP 703/779）會自動開多條 worker。
+
+## HTTP 快取（平價 revalidation）
+
+- [hishel](https://github.com/karpetrosyan/hishel)（RFC 9111 模式）＋ `AsyncSqliteStorage` 內嵌 SQLite 快取（`code/output/<slug>.httpcache*.sqlite3`，每條 worker thread 一個 DB，免鎖競爭）
+- 所有回應一律改寫成 `Cache-Control: max-age=0, must-revalidate`（保留 `no-store`）→ 強制每次重用前向 origin 做條件式 revalidate（`If-None-Match`／`If-Modified-Since`），server 回 304 就直接用返快取 body——即係 `always_revalidate` 嘅語義，平＋快＋輕
+- `CacheOptions(allow_stale=True, shared=False)`：allow_stale 已開啟；RFC 規定 must-revalidate 回應不得用 stale，所以呢個選項喺呢個組合下係保底性質
+- `response.extensions["caching"]` 統計 revalidated／from_cache 次數，執行完會印出
+
+## GitHub Actions worker（`.github/workflows/refresh.yml`）
+
+- cron 每 6 小時觸發＋手動 `workflow_dispatch`
+- `concurrency: rss-refresh` 保證全 repo 同一時間只有一個 worker 活著（新一輪會取消舊一輪）
+- `timeout-minutes: 350`（明設，低過 GitHub-hosted runner 360 分鐘上限）
+- 每輪跑晒 13 個腳本 → 自動 commit＋push `code/output/` → 剩返時間瞓 30 分鐘再跑下一輪，直至 330 分鐘 deadline
+- Python 優先用 free-threaded `3.14t`
+
+## 已知可接受情況（唔係 bug）
+
+- 法庭線首頁間歇 403（hybrid 模式照樣出 10 篇）
+- 報導者 34 篇、莽莽 82 篇、沃草 2 篇（sitemap／列表本身存量）
+- Cofacts 同 inmediahk 無圖
+- Annie Lab 部分原圖 gif 404
+- Cofacts 用 GraphQL POST，RFC 9111 規定 POST 唔 cacheable，所以無 revalidation 統計
