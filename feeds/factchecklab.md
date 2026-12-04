@@ -3,8 +3,116 @@
 - 官方網站：https://www.factchecklab.org/
 - 授權條款：CC BY-ND 4.0
 - 轉載條件：禁改作：轉載須一字不改、加上官方指定聲明句、附原文網址並保留所有參考資料。
-- 產生時間：2026-12-04 17:21 UTC
+- 產生時間：2026-12-04 23:58 UTC
 
+## [氣候、健康與科學新聞報導入門新手包](https://www.factchecklab.org/reporting-toolkit/)
+
+*2024-06-17*
+
+極端天氣越趨嚴峻，氣候危機的影響既涉及環境，亦與經濟、規劃及社會公義息息相關，然而礙於議題的複雜性、新聞界對氣候議題又缺乏關注，很多本地媒體尚缺少深入而在地化的報導。
+
+事實查核實驗室及科普網媒《 科學狗 》去年獲地球新聞網絡（Earth Journalism Network, EJN）的亞太媒體項目 支持 ，合辦「氣候變化×公共衞生」新聞培訓計劃，由香港記者協會擔任協辦機構。本次培訓計劃包含網上培訓、實體教學與交流活動，以及小額報導資助，共取錄了27位學員，大多為本地媒體從業員。
+
+本計劃在2023年10月至12月期間舉行了6節 網上工作坊 ，在新聞工作者、事實查核員及學者的講解及分享下，讓學員能掌握更多關於報導氣候與科學議題的全球趨勢、實用技巧與資源。
+
+本計劃亦於2024年2月3日為學員舉辦了一次實體活動，跟學員分享了申請國際報導資助和投稿提案的經驗及建議，並邀請了 EJN 的亞太項目代表 Amy Sim 以視像會議形式向學員簡介 EJN 的網上資源與資助機會。團隊也邀請到三位代表不同界別的本地專家及專業人士，分別講解綠色金融與企業環境數據披露、亞太地區能源轉型，以及新界土地規劃對濕地生態的影響，與學員親身交流。
+
+本頁是我們整理出的6節培訓工作坊重點與資源，幫助香港以至大中華地區新聞工作者「有從入手」報導與氣候危機相關的跨領域議題，在吸引讀者的同時傳達準確的信息。
+
+此節工作坊集中講解如何在新聞報導中正確地引用研究作為證據。科學研究和實驗的種類繁多，而且作用及可靠程度都不盡相同；本次工作坊從基礎入手，讓學員了解證據的等級（Hierachy of Evidence），以及科學研究方法的基本原理與限制，避免報導的行文敘事令人誤解不同事件之間有直接而經研究確立的因果關係。
+
+本節亦講解了記者在引述研究前，能如何確認該研究是否已在可靠的期刊中發表、是否與過往相關的研究結論有明顯差異，以至判斷期刊的公信力等。講者亦分享了引用大學研究新聞稿時值得留意或追問的細節。
+
+另一方面，很多本地科學新聞的來源都來自外電編譯，記者不宜直接抄譯或一味以「標題黨」形式選題，應思考新聞來源是否恰當、引述內容有否科學根據。
+
+此節工作坊由葉清霖分享他在美國創辦及營運科學網絡媒體 The Xylom 的經驗出發，集中講述美國的科學報導與香港的差異，並輔以實際例子，解說記者如何可挖掘潛在、有趣且相對鮮為人知的題材，從而找到自己的定位。本節亦提醒記者要多用不同手法，例如圖像、數據視覺化呈現手法去報導解釋性故事。
+
+另外，本節解釋了甚麼是解困新聞學（Solutions Journalism），記者可如何介入社會問題，探索該問題的不同解決途徑，並強調沒有甚麼故事是小得不值報道。
+
+主講︰鄭家榆與 Purple Romero
+
+此節工作坊分上下部份。第一部份由鄭家榆主講，解釋「假新聞」與「失實資訊」兩者的差異，進而探討失實資訊流傳的四大成因︰無心之失、網絡平台設計、輿論操縱，以及認知偏差，並簡介了國際與本地的事實查核機構，以及查核及澄清資訊的推薦工具與方法。講者重點解說了氣候失實資訊的成因和政經因素，這類失實資訊的常見傳播手法，提醒記者在網絡年代中，應在報導前確保資料無誤，避免報導出錯及在資訊發布後方才釐清事實。
+
+本節 第二部份 由 Purple Romero 以英語主講，集中分享她早前於港大事實查核中心 Annie Lab 團隊有份研究及撰寫的 報告 ，探討中國氣候失實資訊的常見敘述與成因，並分享了部份常見的事實查核手法，特別是跟圖片、影像相關的失實資訊。
+
+此節工作坊首先講解氣候議題中一些重要的術語、領域，以及聯合國倡議或各國在氣候行動上爭議的背景，並逐一解說氣候議題如何涉及各大報導領域或議題，包括財經與商業、健康與公共衞生、性別、人權與公義、政治及司法訴訟，甚至文化面向。
+
+本節亦就提供了一些更準確、更人性化報導本地或國際氣候議題的建議，例如多用數據以及適當的配圖報導、聚焦應對方案與本地問題的報導（見第二節關於解困新聞學的討論），並提醒謹記氣候變化的科學共識，在「平衡」報導時也應避免使文章成為氣候否定論者發表言論或散播虛假資訊的平台。
+
+兩位講者最後亦分享了一些進行跨領域或跨境協作報導的資源與建議，以及不少能幫助記者緊貼氣候議題發展與討論的推薦讀物及 Podcast 頻道。
+
+主講︰何盈恩博士與 Dr. Peter Chan
+
+此節工作坊由兩位學者講解氣候及極端天氣與人類健康（包括精神健康）的關係，包括酷熱、乾早、空氣污染、傳染病的爆發性傳播風險，以及對水質管理、糧食供應的影響。講者亦解釋一些重要術語（例如健康的社會決定因素、「複合事件」及「級聯事件」）和本港的個案例子，例如蚊媒疾病、熱島效應、暴雨應對措施等。
+
+兩位講者亦解釋「健康共同效益」（Health co-benefits）的概念，探討部份應對氣候危機的策略如何能同時對環境及人類健康有正面影響。
+
+此節工作坊首先回顧上一節工作坊「氣候危機與人類健康」的一些知識，然後介紹了「同一健康」（One health）這個概念，即增強對人類、禽畜和野生動物健康之間關係的認識，並促進維護和改善生態環境的框架。
+
+另外，兩位講者介紹了跨政府氣候變化委員會（IPCC）提出的幾個適應或抵禦氣候危機方向︰減緩、調適、韌性。我們也必須要知道不同地區的氣候變化脆弱性，才能作出針對性應對方案。講者更舉例講解更可持續的城市設計，以及建立能抵禦氣候危機的醫療系統等將會是城市抗逆力的重要一環，也集中討論了香港現時的環境與氣候適應能力，以及一些值得探討的本地報導方向。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd22wa9lur9zjjr.cloudfront.net%2Fassets%2Fimages%2Ffavicon%2F512x512.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd32kak7w9u5ewj.cloudfront.net%2Fmedia%2Fimage%2F2024%2F05%2F6cd65ea8ef574752ad81b6f472095846.jpg%3FimageView2%2F1%2Fw%2F1080%2Fh%2F432&q=75)
+
+A post shared by 船灣人 (@shuenwaners)
+
+A post shared by 船灣人 (@shuenwaners)
+
+![圖片](https://finance.mingpao.com/fin/daily/image/finance_logo_512.png)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ffs.mingpao.com%2Ffin%2F20240611%2Fs00002%2F017b790283e6498f97844779443add02.jpg&q=75)
+
+> 原文出處：[氣候、健康與科學新聞報導入門新手包](https://www.factchecklab.org/reporting-toolkit/)｜授權：CC BY-ND 4.0
+
+
+---
+## [查核手記：Google進階搜尋術｜Factcheck Lab](https://www.factchecklab.org/20230227-2/)
+
+*2023-02-27*
+
+Google搜尋是事實查核工作不可或缺的工具之一，當我們面對大量資訊時，如何可以快速準確找到所需信息更為重要。Google search operator就是一個更加有效的方式，幫助我們找到相關資料並確認其真偽。
+
+「Google search operator」一般翻譯為「搜尋運算子」，可理解為語法或指令，是指在Google搜尋時使用特定符號或關鍵字，以限定搜尋範圍，從而更加、精準地找到所需的資訊。以下為大家介紹一些常用的Google search operator，讓搜尋工作能夠事半功倍。
+
+「site:」用於搜尋特定網站內的資訊，可在「 site: 」後輸入網站域名，另配合關鍵詞一拼搜尋。例如你想搜尋香港政府網站提及「口罩」的資訊，可以在搜尋欄內輸入「口罩 site:gov.hk」（不含引號），Google就會列出港府網站內包含該關鍵字的搜尋結果。
+
+若希望將搜尋進一步收窄至由個別部門，例如衞生防護中心發佈的資訊，可轉換指令中的域名，修改為輸入「口罩 site:chp.gov.hk」。
+
+「site:」的用法不限於政府機構，亦適用於各類型網站。例如你想搜尋《明報》提及「口罩」的報導，則可以輸入「口罩 site:mingpao.com」。運用「site:」的前題是要 先設定特定搜尋範圍， 找到相關網站及其域名 。
+
+除此之外，「site」亦可以用作搜尋社交媒體的帖文，不同域名代表著不同的搜尋範圍，例如：
+
+Google搜尋引擎或未能盡攬社交媒體的帖文，大家亦可採用社交媒體平台內的搜尋功能，以助查找相對較齊全的資訊。
+
+Google搜尋結果頁面設有「工具」一欄，點擊後可以揀選日期範圍，系統附有多個預設選項，如：「過去1小時」、「過去1週」至「過去1年」不等，亦可點擊「自訂日期範圍」後再在日曆設定。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F03%2Fgoogle-search_time-1.png&q=75)
+
+但「自訂日期範圍」只限於桌面版Google搜尋頁面，若使用手機則需要將瀏覽器設定為「電腦版網站/Desktop site」才能使用相關功能。
+
+無論用甚麼裝置，只要使用指令「before:」及「after:」，就可以將Google搜尋範圍收窄至某個時段內發佈的信息。 譬如COVID-19疫情持續數年，政府在不同時間的措施各有差異，以下例子說明如何運用指令快速鎖定相關資訊。
+
+「filetype:」用於搜尋特定類型的檔案，只要在「 filetype: 」後輸入相應的文件類型，再配合關鍵詞就可以查找網站附載的不同文件。例如：
+
+搜尋時要留意所輸入的相應檔案格式，若輸入「doc」找不到所需文件，可以嘗試改用「docx」，或將「xls」改為「xlsx」。
+
+Google搜尋時可以結合不同指令應用，例如輸入「疫苗 site:gov.hk before:2020 filetype:pdf 」可以查找2020年前（即COVID-19疫情爆前）由政府網站發出涉及疫苗的PDF文件。另須緊記 輸入指令後毋須加上任何空格 ，如搜尋政府網站資訊應輸入「site:gov.hk」而非「site: gov.hk」，否則該字串只會成為其中一組搜尋的關鍵詞，而非指令。
+
+若然忘記具體指令操作，可以直接使用 Google進階搜尋 頁面，按預設欄目設定搜查範圍。
+
+Google指令雖然可以收窄搜尋範圍，有助快速查找資料，但使用時仍要注意相關搜尋結果是否可信的資料來源，能否直接運用至事實查核工作。
+
+--------------------
+
+（原載於 Factcheck Lab Patreon 。）
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
+
+> 原文出處：[查核手記：Google進階搜尋術｜Factcheck Lab](https://www.factchecklab.org/20230227-2/)｜授權：CC BY-ND 4.0
+
+
+---
 ## [網傳「特斯拉機器人流暢打釘」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20261201-2/)
 
 *2026-11-30*
@@ -200,66 +308,6 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 經查核，網傳片段於2026年9月在Facebook發佈，發佈者表明影片為數碼製作，發佈時間亦早於特朗普相關行程。
 
 > 原文出處：[網傳「戰機護送特朗普前往中國」影片實為數碼製作片段｜Factcheck Lab](https://www.factchecklab.org/20261130/)｜授權：CC BY-ND 4.0
-
-
----
-## [網傳AOC稱「共和黨人試圖通過只允許美國公民投票來操縱選舉」為虛構言論](https://www.factchecklab.org/20260730-2/)
-
-*2026-07-30*
-
-2026年7月22日，Threads用戶「Bing Zhang」發佈帖文，宣稱美國民主黨眾議員奧卡西奧·科爾特斯（Alexandria Ocasio-Cortez，簡稱為AOC）表示「共和黨人試圖通過只允許美國公民投票來操縱選舉」。帖文附上一張奧卡西奧·科爾特斯的照片，配上該句言論的英語版本並註明出自她。 [1] 翌日，Threads用戶「Cha｜ money is coming」發佈相同圖片。 [2] 兩則帖文共獲得1,514個讚好、282個留言、347次分享及逾4.6萬次瀏覽。
-
-Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上圖片。帖文獲2,388個讚好及139次分享。由於該用戶的留言設定，Facebook未有直接顯示留言數量，經人手點算，該帖文共有46個留言。 [3]
-
-7月21日，X（前稱Twitter）用戶「桃花岛主(Lucky) 」發佈相同宣稱及圖片，帖文獲得689個讚好、299個留言、143次分享及4.8萬次瀏覽。 [4]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-101bio.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-aninraelccc.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook----.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX------Lucky-.png&q=75)
-
-圖1-4：Threads用戶「Bing Zhang」、「Cha｜ money is coming」 、Facebook用戶「張原禎」及X用戶「桃花岛主(Lucky) 」帖文截圖。
-
-在Google搜尋網傳圖片中的句子並檢視新聞結果，並未發現任何顯示奧卡西奧·科爾特斯曾發表有關言論的報導。 [5] 結果中包含大量社交媒體帖文，可見在X、Instagram及Facebook上均有獲認證用戶的帖文顯示相同宣稱，並配上不同照片。這些帖文最早發佈於2026年4月，合共獲得近40萬個讚好及逾3萬次分享。 [6-8]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX-LarryJones.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-patrickwcutler_official.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-Terrence-K-Williams.png&q=75)
-
-圖5-7：X用戶「🇺🇸 Larry 🇺🇸」、Instagram用戶「Patrick W. Cutler」及Facebook用戶「Terrence K Williams」帖文截圖。
-
-上述搜尋結果當中亦包含事實查核機構Snopes於2026年4月24日發佈的查核報告。該報告指出當時社交媒體流傳帖文， 錯誤宣稱 奧卡西奧·科爾特斯表示「共和黨人試圖通過只允許美國公民投票來操縱選舉」。Snopes搜尋了奧卡西奧·科爾特的名字及網傳言論，並未發現任何可靠的新聞報導、影片或新聞稿記錄她曾發表類似說法。 [9]
-
-另外，Snopes的查核報告指出奧卡西奧·科爾特在2023年曾於國會辦論中，反對共和黨阻止美國首都哥倫比亞特區（District of Columbia）議會通過新例，容許非公民在該區的地區選舉投票。然而她的立場為哥倫比亞特區議會有權作出相關決定而不受國會干預，而非支持非公民投票或認為只容許公民投票屬「操縱選舉」。該法案在美國參議院未獲通過，哥倫比亞特區成為美國少數容許非公民在地區選擇（而非聯邦或州選舉）投票的地區。 [10]
-
-在「Bing Zhang」的帖文下，有用戶向Meta AI查詢奧卡西奧·科爾特是否曾說過網傳言論，Meta AI指該言論為「在社群平台流傳的虛假引用」，並指說法源自諷刺網站「Genesius Times」的迷因圖。 [11] 在Google搜尋「Genesius Times AOC republican voting」即可找到相關網頁，網頁最上方紅底白字「Genesius Times」下亦註明是「全球最可靠的假新聞來源」（The Most Reliable Source of Fake News on the Planet），顯示「Genesius Times」為諷刺新聞網站，非真實消息來源。 [12]
-
-不過，該網站顯示的文章發佈時間為2026年5月12日，該網站的Facebook專頁相關帖文、Instagram帖文亦在同一日發佈，遲於2026年4月在社交媒體流傳的圖片、帖文。 [13,14] 由此可推論 該說法並非源自「Genesius Times」 。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-Meta-AI.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FGenesius-Times.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-Genesius-Times.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-genesiustimes.png&q=75)
-
-圖8-11：Threads用戶「meta.ai」帖文、「Genesius Times」網頁、Facebook專頁帖文及Instagram帳戶帖文截圖。
-
-2026年7月，社交媒體流傳中文帖文，宣稱美國眾議員奧卡西奧·科爾特斯（Alexandria Ocasio-Cortez，簡稱為AOC）表示「共和黨人試圖通過只允許美國公民投票來操縱選舉」。
-
-有關帖文沒有提供消息來源，搜尋附圖中的英文句子，並無任何資料顯示奧卡西奧·科爾特斯曾發表有關言論。
-
-類似的英語帖文於2026年4月已經流傳，事實查核機構Snopes亦判斷說法錯誤。
-
-在Threads上，Meta AI指說法源自諷刺網站「Genesius Times」，惟該網站相關文章、帖文均較遲發佈，並非源頭。
-
-> 原文出處：[網傳AOC稱「共和黨人試圖通過只允許美國公民投票來操縱選舉」為虛構言論](https://www.factchecklab.org/20260730-2/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -589,50 +637,182 @@ Facebook專頁「萬年東海模型玩具」於10月31日發佈相同圖片並�
 
 
 ---
-## [帖文宣稱「美司法部長指若起訴艾普斯坦案所有涉案者，司法系統將崩潰」並無根據](https://www.factchecklab.org/20260223/)
+## [網傳「男子因澳洲議員對巴勒斯坦支持不足施襲」說法並無根據，犯案動機仍在調查中](https://www.factchecklab.org/20261031/)
 
-*2026-02-23*
+*2026-10-31*
 
-2019年7月，美國富商艾普斯坦（Jeffrey Epstein）因未成年人性交易案而被捕，8月於獄中死亡，屍檢結果判定為自殺但疑點重重。 [1] 2026年1月30日，美國政府公開最新一批相關文件，其中包括逾300萬頁文件、18萬張圖像和2000段影片，內容有艾普斯坦與多位知名人士之間的電子郵件，引發全球熱議。 [2]
+2026年10月19日，澳洲國會議員海恩斯（Helen Haines）於當地時間中午遇襲，她在其議員辦事處外被車撞到，雙腿須截肢。其後涉事司機、43歲男子紐金特（Brendan Nugent）被捕，紐金特的家人發聲明指他們跟海恩斯是多年朋友，形容是次襲擊令人震驚及難以理解。 [1,2]
 
-2026年2月12日，Threads用戶「jeffrey_epstein.chinese」發佈帖文宣稱美國司法部長邦迪（Pam Bondi，帖文僅稱之為「佛羅裡達州前總檢察長」）表示如果全面起訴艾普斯坦案檔案中所有人，可能會導致整個司法系統崩潰，並貼出一張邦迪出席新聞發佈會的圖片，圖中文字與帖文宣稱相同。同日，「jeffrey_epstein.chinese」亦在其Instagram帳戶發佈相同內容。兩則帖文合計獲得171個讚好、21個留言、57次轉發分享以及9,423次瀏覽。 [3,4]
+10月24日，Threads用戶「林政國」發佈一張截圖，圖中的X（前稱Twitter）帖文宣稱海恩斯支持巴勒斯坦、批評以色列，而施襲者是「激進的穆斯林移民」，認為海恩斯支持不夠於是開貨車撞她。帖文獲得4,852個讚好、147個留言、740次分享及13萬次瀏覽。 [3] 「林政國」於帖文下貼出一篇相關報導的連結，為台灣Yahoo新聞轉載《信傳媒》的報導。 [4]
 
-次日，Threads用戶「sam_navy_021」貼出相同圖片，並表示處理艾普斯坦案的所有涉案官員並不困難。帖文獲得7個讚好、2個留言、1次轉發分享以及132次瀏覽。 [5]
+同日Facebook用戶「張桂堂」發佈類似帖文，同樣宣稱海恩斯「支持巴勒斯坦，對以色列極為批評」，然後稱施擊者為「支持巴勒斯坦的左翼激進派」（但未有稱其為穆斯林移民），因為認為海恩斯給予巴勒斯坦的支持不夠、不夠進步而開車撞她。帖文獲得423個表情反應及207次分享。 [5]
 
-相同說法在Facebook亦有流傳。2月10日，Facebook用戶「蔣終政」發佈帖文，同樣宣稱邦迪表示全面起訴艾普斯坦案所有涉案者會導致整個司法系統崩潰，並貼出圖片。該圖片與「jeffrey_epstein.chinese」發佈圖片不同，圖中邦迪坐在右邊回答問題，美國總統特朗普（Donald Trump）雙手抱胸坐在左邊看向邦迪，圖中文字與帖文宣稱相同。「蔣終政」的帖文獲得81個讚好、16個留言、18次轉發分享以及約10萬次瀏覽。 [6]
+Facebook上有其他用戶分享了「張桂堂」的帖文，例如用戶「蘇志成」及「桑普」，前者稱「完全無法同情」，後者稱「左派的最大威脅來自極左派，但從來沒有自我反省」。兩人分享的帖文合共獲得922個表情反應、50個留言及49次分享。 [6,7]
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-masakuni_0604.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-----------1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-----------2.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-------.png&q=75)
 
-圖1-4：Threads用戶「jeffrey_epstein.chinese」、Instagram用戶「jeffrey_epstein.chinese」、Threads用戶「sam_navy_021」及Facebook用戶「蔣終政」帖文截圖。
+圖1-4：Threads用戶「林政國」、Facebook用戶「張桂堂」、「蘇志成」及「桑普」帖文截圖。
 
-上述帖文均未提及說法及圖片來源。在Google逆向搜尋「jeffrey_epstein.chinese」發佈圖片中間部分，可找到《CBS》新聞2025年11月20日發佈在其YouTube頻道的影片。對比發現，影片中邦迪的髮型、衣著以及其身後司法部副部長布蘭奇（Todd Blanche）的髮型、衣著皆與網傳圖片中一致。影片中聯邦調查局局長帕特爾（Kash Pate）的灰色西裝上衣也與圖片中邦迪右後側露出的灰色西裝上衣一致。 [7]
+「林政國」帖文附圖顯示為X用戶「El Trumpista」帖文，原文使用西班牙語，以X內置翻譯工具轉換成中文後內容與「林政國」帖文附圖相同。 [10] 「張桂堂」的帖文未有附上資料來源，惟其附圖與「El Trumpista」帖文相同，說法亦相似。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FX-El-Trumpista.png&q=75)
 
-在美國司法部網站可找到該場新聞發佈會完整影片紀錄。 [8,9] 根據影片，此次新聞發佈會主題是前加拿大奧運選手韋丁（Ryan James Wedding）的跨國販毒案。影片23分45秒起，記者接連就艾普斯坦案提問，邦迪四度回答，就艾普斯坦案司法部會繼續依法行事，並保持最大程度的透明度，同時將永遠鼓勵所有受害者站出來。在整個發佈會中，邦迪並沒有表示「全面起訴艾普斯坦案涉案人員會令司法系統崩潰」。 [10-14]
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FX-El-Trumpista-translated.png&q=75)
 
-在Google逆向搜尋「蔣終政」發佈圖片，可找到圖庫網站Getty Images的照片。對比這兩張圖片，可發現邦迪的衣著、姿勢以及特朗普的衣著、姿勢、表情一致。 [15]
+圖5-6：X用戶「El Trumpista」帖文及翻譯版本截圖。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-6.jpg&q=75)
+「El Trumpista」未有為其說法提供出處。
 
-在Google搜尋「February 22, 2018 school safety Bondi」，可找到美國國家檔案和記錄管理局（National Archives and Records Administration）網站存檔的此次會議的文字紀錄。查看紀錄，可發現該次會議沒有提及艾普斯坦案。 [16]
+檢視「林政國」貼出的報導，《信傳媒》引述《The Nightly》等外媒報導指疑犯紐金特「一向關注環保議題，但在以哈戰爭爆發後，他的社群網路貼文轉為極其激進的反以色列、強烈批評西方和澳洲政界領袖的內容，甚至轉發為哈瑪斯及胡塞武裝辯護的貼文」，然而該報導同時指「澳洲警方與反恐特別工作小組已介入調查」，尚未將此案定調為反猶或政治恐襲，犯案動機「仍待法庭與反恐小組進一步釐清」。此外，該報導並未宣稱紐金特為穆斯林移民。[10]
 
-在Google搜尋「Bondi Epstein System Collapse」並將時間限制在2019年7月1日至2026年2月10日，沒有發現支持說法的新聞報導。 [17] 搜尋結果中包含事實查核機構Snopes的查核報告，同樣未發現任何證據顯示邦迪曾發表有關言論。 [a] Snopes亦透過電郵向美國司法部查詢，並獲回覆指網傳說法為捏造。 [18]
+在Google搜尋「the nightly helen haines brendan nugent social media」，可找到《The Nightly》於2026年10月20日的報導，內容為紐金特的社交媒體帖文。[11]報導提到，紐金特從關注環保運動變成批評澳洲政治人物對加沙戰爭的立場，散佈為哈馬斯（Hamas）及胡塞武裝（Houthis）辯護的內容並嘲諷官員。該報導同時指出，在「憤怒的政治評論」背後，紐金特的帖文揭示了他的困境，包括殘疾、慢性疼痛、經濟困難及失業。報導提到當地警方及反恐部門正檢視其網上活動，以調查是次襲擊，但未有提及紐金特的動機。[12]
 
-綜上所述，網傳說法並無根據，配圖源自無關新聞發佈會及會議。
+《ABC News》亦有類似報導，提到紐金特曾在社交媒體上稱讚海恩斯，以及他過往關注環保運動，近年則支持巴勒斯坦及批評以色列，亦有帖文提及其殘疾和慢性疼痛。此外，《ABC News》指網上記錄顯示紐金特於澳洲城市旺加拉塔（Wangaratta）就讀高中，有照片顯示他在1998年為學校足球隊成員（以他現時43歲推算，當時約15歲）。[13]以上報導均沒有顯示紐金特曾表示海恩斯不夠支持巴勒斯坦。
 
-2026年2月，社交媒體流傳帖文，宣稱美司法部長邦迪表示起訴艾普斯坦案所有涉案人員會「令司法系統崩潰」。
+根據《衛報》（The Guardian）及《路透社》（Reuters）報導，紐金特於10月21日首次上庭時未有發言，亦未有申請保釋，將還押至2027年2月預審。紐金特的律師指他患有罕見的神經系統疾病。兩篇報導均指其動機仍在調查當中。[14,15]
 
-經查證，在網傳圖片中的新聞發佈會及會議中，邦迪並無發表有關言論，亦沒有報導顯示邦迪曾在其他場合作類似宣稱。
+在Google搜尋「Brendan Nugent attack motive Palestine」並限制在2026年10月24日前及檢視新聞結果，未發現有報導指他認為海恩斯給予巴勒斯坦的支持不夠而施襲。[18]在Google搜尋「Brendan Nugent Muslim immigrant」並限制在2026年10月24日前及檢視新聞結果，未見有報導指他是穆斯林或移民。[17]
 
-綜合證據判斷，網傳說法並無根據，配圖源自無關事件。
+綜合以上資料判斷，目前紐金特的犯案動機仍未清楚，沒有證據顯示他是穆斯林或移民。
 
-a. 原文「同樣未發現任何證據顯示拜迪曾發表有關言論」將「邦迪」誤寫成「拜迪」，現已更正。（更新時間：2026-02-24 13:16）
+2026年10月19日，澳洲國會議員海恩斯（Helen Haines）遇襲，涉事司機、43歲男子紐金特（Brendan Nugent）被捕。
 
-> 原文出處：[帖文宣稱「美司法部長指若起訴艾普斯坦案所有涉案者，司法系統將崩潰」並無根據](https://www.factchecklab.org/20260223/)｜授權：CC BY-ND 4.0
+其後社交媒體流傳帖文，宣稱紐金特是激進穆斯林移民，認為海恩斯給予巴勒斯坦的支持不夠而施襲。有關說法源自一則X帖文，該帖文未有提供資料來源。
+
+翻查報導，紐金特的社交媒體帖文過往關注環保運動，近年則支持巴勒斯坦及批評以色列。其帖文亦顯示他受多項困擾，包括殘疾、慢性疼痛、經濟困難及失業。
+
+根據多家媒體報導，紐金特的犯案動機仍在調查當中。沒有報導顯示紐金特為穆斯林移民，或曾批評海恩斯對巴勒斯坦的支持不夠。
+
+> 原文出處：[網傳「男子因澳洲議員對巴勒斯坦支持不足施襲」說法並無根據，犯案動機仍在調查中](https://www.factchecklab.org/20261031/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳「巴黎街頭販賣騷亂期間名店失竊贓物」影片實際攝於西班牙｜Factcheck Lab](https://www.factchecklab.org/20261030/)
+
+*2026-10-30*
+
+2026年9月起，法國學生舉行抗議活動反對教育經費不足，後議題擴大並演變為全國性示威，法國多地爆發騷亂，有暴力和搶劫事件發生。 [1,2] Facebook專頁「渾水財經Channel」於2026年10月20日發佈一張商販在街邊出售手袋的圖片，宣稱「巴黎名店被搶，戰火蔓延至歐洲各地，網傳第二日已經擺地攤兜售」。 [3] Facebook專頁「8视界新闻新加坡 8world News」於10月21日發佈相似影片，字幕宣稱法國街頭有疑似騷亂失竊贓物的名牌貨遭出售，但帖文則指可信度「有待證實」。 [4] 以上帖文獲得9,533個讚好、858個回應及831次分享。
+
+Threads用戶「劉小涼」於10月20日發佈相似影片並作類似宣稱。帖文獲得逾1.9萬次讚好、605個留言，逾3萬次分享及逾215萬次瀏覽。 [5]
+
+相似影片亦於YouTube傳播。YouTube頻道「财经冷眼」10月21日發佈的影片獲得逾1,700次喜歡、419個評論及9.5萬次觀看。 [6]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-4.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-4.png&q=75)
+
+圖1-3：Facebook專頁「渾水財經Channel」、「8视界新闻新加坡 8world News」及Threads用戶「劉小涼」帖文截圖。
+
+Facebook專頁「8视界新闻新加坡 8world News」影片左上角註明來源為X用戶「@duritos7」，在X搜尋可見同名用戶「날먹봇(Premium+)」發佈於2026年10月20日的影片。 [7] 該影片下方顯示讀者添加的「社群筆記」，根據X內置的中文翻譯理解，社群筆記指影片顯示「在馬德里Gran Vía等地銷售的假冒偽劣名牌包」。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F4-4.png&q=75)
+
+進一步檢視該影片的細節，第13秒畫面（見圖5）與Facebook專頁「渾水財經Channel」發佈圖片場景及人物一致。畫面左上角有一塊模糊不清的標牌，但文字近似「Gran Via」。使用Google地圖搜尋「Gran Via」，可找到西班牙馬德里的街道格蘭大道（Gran Vía）。 [8] 通過Google地圖查看該街道實景，可發現格蘭大道地鐵站的一處出口標誌和欄杆設計與X影片第13秒處一致。 [9]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F6-1.jpg&q=75)
+
+圖5-6：X用戶「날먹봇(Premium+)」影片第13秒和Google地圖實景截圖。
+
+此外，地鐵站附近另一處地點的建築物和綠色十字藥店招牌與該影片第31秒一致。 [10] 由此可見，網傳影片實際攝於西班牙馬德里的格蘭大道，並非巴黎。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F7-1.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F8.jpg&q=75)
+
+圖7-8：X用戶「날먹봇(Premium+)」影片第13秒和Google地圖實景截圖。
+
+在Google搜尋「Gran Vía Los manteros」（格蘭大道 街頭小販），可以發現西班牙媒體《國家報》（EL PAÍS）2018年的相關報導，提到格蘭大道有多個小販在行人路上擺攤售賣冒牌的手袋、運動鞋、香水及衣物等，影響行人和附近商戶。[11]西班牙歐洲通訊社（Europa Press）2019年報導顯示，警方在格蘭大道沿線街頭小販的儲物櫃中查獲逾千件假冒商品。 [12]
+
+西班牙查核組織「Maldita.es」於2026年10月發布查核報告，判定網傳影片實際攝於馬德里 ，並且在法國發生搶劫事件之前就已流傳。 [13] 《法新社》事實查核（AFP Fact Check）則聯絡到網傳影片的原始發佈者，確認片段攝於2026年9月的馬德里。 [14]
+
+據法國經濟財政部網站，法國抗議事件中有大量贓物被發佈在網絡交易平台出售，當局推出監管措施要求平台打擊贓物轉售，並加強與有關部門的合作。 [15]
+
+2026年9月起，法國學生舉行抗議活動反對教育經費不足，後演變為全國性示威，有暴力和搶劫事件發生。
+
+社交媒體流傳一段商販在街邊擺攤售賣手袋等物品的影片，相關說法宣稱法國巴黎街頭有人販賣名店失竊贓物。
+
+對比Google地圖街景，可確認網傳影片攝於西班牙馬德里的格蘭大道（Gran Vía）。《法新社》聯絡到影片原始發佈者，確認攝於2026年9月。
+
+法國抗議事件中有贓物被發佈在網絡交易平台出售，當局推出監管措施，要求平台打擊贓物轉售。
+
+> 原文出處：[網傳「巴黎街頭販賣騷亂期間名店失竊贓物」影片實際攝於西班牙｜Factcheck Lab](https://www.factchecklab.org/20261030/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20261029/)
+
+*2026-10-29*
+
+2026年9月，法國巴黎有高中生不滿教育資源與人手短缺而封鎖校門抗議，示威其後擴展至其他地區，議題亦由教育政策擴大至對警暴、不平等、公共開支及生活水平等的不滿。 [1-3] 至10月17及18日的週末，法國多地爆發騷亂，有人焚燒汽車和建築物、搶掠店鋪。 [4,5]
+
+在10月19日，Threads用戶「G時新聞」發佈影片，顯示有人在鐵塔頂部掛上兩面旗幟，其中較低位置垂掛的為巴勒斯坦旗，懸掛的則為加上白色五角星的巴勒斯坦旗（但並非約旦國旗，後者紅色部分中間為白色七角星）。影片下方顯示黑底白字「巴勒斯坦首都 ～巴黎」及「網：那些毫無選擇地引進共匪移民的傢伙是不是應該被追責？」。「G時新聞」帖文亦與影片中的文字類似（沒有「共匪」兩字及把「傢伙」換成「人」），並加上多個標籤。 [6] 同日，Threads用戶「Tsubasa Asuka」發佈同一影片截圖及表示「法國巴黎鐵塔升上巴勒斯坦國旗」。 [7] 兩則帖文合共獲得4,575個讚好、242個留言、3,355次分享及超過41萬次瀏覽。
+
+同日，Facebook用戶「Chiu Saki」於群組「香港交通及突發事故報料區」發佈同一影片截圖，批評難民「吞埋人哋國家」及「客家佔地主」。帖文獲得1,264個表情反應、588個留言及86次分享。 [8]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-f34.5777.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-asukaryosuke.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Chiu-Saki---------------------------------------.png&q=75)
+
+圖1-3：Threads用戶「G時新聞」、「Tsubasa Asuka」及「Chiu Saki」帖文截圖。
+
+在Google逆向搜尋影片截圖，選取上方沒有中文字的部分並檢視「完全相符的結果」，可找到Instagram用戶「Jaranor Films」在2026年10月18日發佈的影片，為目前可見之最早出處。
+
+該影片與網傳影片相同，但沒有下方的黑底白字。影片介紹為法語，透過Instagram內置翻譯為英語理解，發佈者宣稱「巴勒斯坦旗在巴黎鐵塔（Tour Eiffel，又譯作艾菲爾鐵塔）上」，但同時括註「虛假內容 — AI」。Instagram顯示該介紹經編輯，惟系統並無顯示編輯記錄，影片亦沒有加上AI內容標籤。 [9,10]
+
+檢視「Jaranor Films」的主頁，可見此用戶曾發佈大量類似影片（見圖5）。其簡介顯示為「影音製作者及AI」，並附上相關的Facebook專頁及YouTube頻道連結。 [11] 在其YouTube頻道中，可找到同樣於2026年10月18日發佈的相同影片，而且註明為AI生成。 [12]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FYouTube-Jaranor-Films.png&q=75)
+
+圖4-6：Instagram用戶「Jaranor Films」帖文、Instagram頁面及其YouTube影片截圖。
+
+在「Jaranor Films」影片的首數秒可見，片中鐵塔中下方模糊不清，而且結構扭曲，畫面並不自然。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvideo-0003.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvideo-0004.jpg&q=75)
+
+在Google搜尋「Eiffel Tower top close up」，可找到圖庫網站Getty Images一張巴黎鐵塔頂端照片。 [13]
+
+另外亦可找到巴黎鐵塔網站頁面中，顯示了一張巴黎鐵塔頂部的圖片（見圖9）。 [14] 中文版及英文版《維基百科》的巴黎鐵塔相關條目中，分別有兩張顯示為2010年及2015年拍攝的巴黎鐵塔頂部照片（見圖10及圖11）。 [15,16] 對比以上四張圖片，可見細節、比例一致。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FEiffel-Tower-website.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FEiffel_Tower_spire-_10_October_2010.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FTour_Eiffel_le_sommet_08-2015-1.jpg&q=75)
+
+圖9-11：巴黎鐵塔網站截圖、《維基百科》照片（Photo Credit: Taxiarchos228, Siren-Com）
+
+對比網傳影片及圖10可見，網傳影片顯示的鐵塔頂部與真實照片結構不同，例如頂部最下方呈八角形的結構、遊客觀賞的位置有高於人群並向內彎的圍欄等。而且對比人和鐵塔的比例，可見網傳影片中的鐵塔比真實的巴黎鐵塔小（見圖12）。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fcomparison.jpg&q=75)
+
+《法新社》（AFP）、事實查核機構Full Fact及MyGoPen均有查核網傳影片，並同樣判斷為AI生成。 [17-19] 三篇查核報告均提到，Meta的AI偵測工具判斷該影片為AI生成。
+
+Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影像加入「Content Seal」隱形水印，可以使用其偵測工具檢查影像是否含有相關水印。 [20] Factcheck Lab使用該工具檢查「Jaranor Films」的影片[21]，結果顯示該影片含有Meta產生之隱形水印（見圖13）。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FMeta-AI-Identification.png&q=75)
+
+綜合以上資料，可判斷網傳影片為AI生成。
+
+2026年9月，法國有學生不滿教育資源不足而抗議，其後示威範圍、議題擴展，至10月中法國多地爆發騷亂。其後社交媒體流傳帖文及影片，宣稱有人在巴黎鐵塔頂部掛上巴勒斯坦國旗。
+
+經搜尋，可見之最早出處為一發佈AI生成影片的Instagram帳戶，影片介紹亦註明為AI生成。仔細檢視網傳影片可見，當中的鐵塔結構扭曲、頂部細節與真實照片不符，而且人物比例亦過大。
+
+使用Meta的偵測工具檢查影片，顯示網傳影片含有使用Meta AI影像生成工具附帶之隱形水印。
+
+> 原文出處：[網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20261029/)｜授權：CC BY-ND 4.0
