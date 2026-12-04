@@ -98,7 +98,10 @@ python code/<slug>.py          # 逐個跑
 
 - cron 每 6 小時觸發＋手動 `workflow_dispatch`
 - `concurrency: rss-refresh` 保證全 repo 同一時間只有一個 worker 活著（新一輪會取消舊一輪）
-- `timeout-minutes: 90`（明設；worker 跑一輪就完結，唔會無限 loop）
+- `timeout-minutes: 120`（明設；worker 跑一輪就完結，唔會無限 loop）
+- `GITHUB_TOKEN: ${{ github.token }}` 明設喺 job env（修復：舊版冇定義，令 push 次次 `Invalid username or token` 失敗，feeds 永遠冇更新）
+- 每個腳本 `timeout 600`；**每個腳本跑完即時 commit＋push**（唔係成輪最後先 commit），就算中途出事都已落嘅進度唔會流失；push 失敗會自動 `fetch`＋`reset --soft origin/main` 重新 commit 再試（最多 3 次）
+- sitemap mode 腳本如果 sitemap 抓唔到文（例如出口 IP 被目標站 Cloudflare 擋），會自動 fallback 用 RSS 攞文單（事實查核實驗室已實測生效）
 - 每輪跑晒 27 個腳本（每個腳本單次執行，一輪為止）→ 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）＋ `code/output/`（hishel SQLite HTTP 快取 DB＋每源文章狀態 DB 一併上 repo，下一個 worker clone 就有暖快取＋狀態記錄，慳頻寬兼提速）
 - 跑腳本之前會安裝 [Cloudflare WARP](https://developers.cloudflare.com/warp-client/) 並用 `warp-cli` 接上 **MASQUE（QUIC/HTTP3）full-tunnel**，避免 GitHub runner IP reputation 太差被目標網站封鎖；protocol 強制 MASQUE，唔會 fallback 去 WireGuard/Auto，連唔上會喺 step status 顯示 failure（job 繼續直連跑）
 - Python 優先用 free-threaded `3.14t`

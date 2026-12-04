@@ -754,6 +754,24 @@ async def fetch_items(client):
         ranked = list(posts.items())
     links = [url for url, _ in ranked]
     log("📡", f"sitemap 共搵到 {len(links)} 篇文章（用咗 {files_used} 個 sitemap 檔）")
+    if not links and FEED_URL:
+        log("⚠️", f"sitemap 抓唔到任何文章，改用 RSS 後備：{FEED_URL}")
+        try:
+            resp = await fetch_with_retry(client, FEED_URL)
+            resp.raise_for_status()
+            for match in re.finditer(r"<item\b[^>]*>(.*?)</item>", resp.text, re.S | re.I):
+                block = match.group(1)
+                m = re.search(r"<link>\s*([^<]+?)\s*</link>", block, re.I)
+                if not m:
+                    m = re.search(r"<guid[^>]*>\s*([^<]+?)\s*</guid>", block, re.I)
+                if not m:
+                    continue
+                url = m.group(1).strip().replace("<![CDATA[", "").replace("]]>", "").strip()
+                if _is_post_url(url) and url not in links:
+                    links.append(url)
+            log("ℹ️", f"RSS 後備搵到 {len(links)} 篇文章")
+        except Exception as exc:
+            log("⚠️", f"RSS 後備都失敗（{type(exc).__name__}: {exc}）")
     return [_item("", url, None) for url in links[:MAX_ITEMS]]
 
 
