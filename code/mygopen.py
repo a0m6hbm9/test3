@@ -75,6 +75,7 @@ SOURCE_URL = 'https://www.mygopen.com/'
 FEED_URL = 'https://www.mygopen.com/feeds/posts/default'
 LICENSE = '公益目的無償授權（非標準 CC 條款）'
 LICENSE_NOTE = '須載明出處及日期；商業用途及語料分析（包括非營利）均須事先向 MyGoPen 申請。'
+PUBLIC_FUND_NOTE = ''
 FETCH_FULLTEXT = False
 LOAD_ARTICLE_PAGE = True
 OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'mygopen' + ".xml")
@@ -518,12 +519,16 @@ def print_image_stats(records, failures):
 
 
 def attribution_footer(link):
-    note = ("<br/>" + LICENSE_NOTE) if LICENSE_NOTE else ""
-    return (
-        '<hr/><p>📄 原文出處：<a href="' + html_mod.escape(link, quote=True) + '">' + SOURCE + "</a><br/>"
-        "⚖️ 授權條款：" + html_mod.escape(LICENSE) + note + "<br/>"
-        "本文由程式自動整理轉載，如有出入一律以原文為準。</p>"
-    )
+    parts = [
+        '<hr/><p>📄 原文出處：<a href="' + html_mod.escape(link, quote=True) + '">' + SOURCE + "</a><br/>",
+        "⚖️ 授權條款：" + html_mod.escape(LICENSE),
+    ]
+    if LICENSE_NOTE:
+        parts.append("<br/>" + LICENSE_NOTE)
+    if PUBLIC_FUND_NOTE:
+        parts.append("<br/>🏛️ 公帑資助聲明：" + html_mod.escape(PUBLIC_FUND_NOTE))
+    parts.append("<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>")
+    return "".join(parts)
 
 
 def build_feed(items):
@@ -565,6 +570,8 @@ def build_markdown(items):
     ]
     if LICENSE_NOTE:
         lines.append("- 轉載條件：" + LICENSE_NOTE)
+    if PUBLIC_FUND_NOTE:
+        lines.append("- 公帑資助聲明：" + PUBLIC_FUND_NOTE)
     lines += [
         "- 產生時間：" + datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "",

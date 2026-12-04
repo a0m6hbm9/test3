@@ -74,6 +74,7 @@ SOURCE_URL = 'https://watchout.tw/'
 FEED_URL = 'https://watchout.tw/news（無 RSS feed，改為爬取列表頁）'
 LICENSE = 'CC BY-NC-SA 4.0'
 LICENSE_NOTE = '限非商業＋相同方式分享；須署名《沃草》並附原文連結。'
+PUBLIC_FUND_NOTE = ''
 FETCH_FULLTEXT = False
 LOAD_ARTICLE_PAGE = False
 OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'watchout' + ".xml")
@@ -517,12 +518,16 @@ def print_image_stats(records, failures):
 
 
 def attribution_footer(link):
-    note = ("<br/>" + LICENSE_NOTE) if LICENSE_NOTE else ""
-    return (
-        '<hr/><p>📄 原文出處：<a href="' + html_mod.escape(link, quote=True) + '">' + SOURCE + "</a><br/>"
-        "⚖️ 授權條款：" + html_mod.escape(LICENSE) + note + "<br/>"
-        "本文由程式自動整理轉載，如有出入一律以原文為準。</p>"
-    )
+    parts = [
+        '<hr/><p>📄 原文出處：<a href="' + html_mod.escape(link, quote=True) + '">' + SOURCE + "</a><br/>",
+        "⚖️ 授權條款：" + html_mod.escape(LICENSE),
+    ]
+    if LICENSE_NOTE:
+        parts.append("<br/>" + LICENSE_NOTE)
+    if PUBLIC_FUND_NOTE:
+        parts.append("<br/>🏛️ 公帑資助聲明：" + html_mod.escape(PUBLIC_FUND_NOTE))
+    parts.append("<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>")
+    return "".join(parts)
 
 
 def build_feed(items):
@@ -564,6 +569,8 @@ def build_markdown(items):
     ]
     if LICENSE_NOTE:
         lines.append("- 轉載條件：" + LICENSE_NOTE)
+    if PUBLIC_FUND_NOTE:
+        lines.append("- 公帑資助聲明：" + PUBLIC_FUND_NOTE)
     lines += [
         "- 產生時間：" + datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "",

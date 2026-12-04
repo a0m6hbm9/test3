@@ -1,6 +1,6 @@
 # 可轉載中文媒體 RSS 管線
 
-13 個獨立 Python 腳本，從网页（sitemap／混合模式／GraphQL）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 100 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。
+13 個獨立 Python 腳本（＋2 個公帑公共媒體源），從网页（sitemap／混合模式／GraphQL／列表頁）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 100 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。
 
 ## Feeds 訂閱連結（每輪自動更新）
 
@@ -21,6 +21,8 @@
 | Cofacts 真的假的 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/cofacts.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/cofacts.md) |
 | 沃草 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/watchout.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/watchout.md) |
 | 香港獨立媒體網 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/inmediahk.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/inmediahk.md) |
+| 美國之音中文網（公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/voachinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/voachinese.md) |
+| 聯合國新聞 UN News 中文（公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/unnews.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/unnews.md) |
 
 直接用 raw XML 網址入 RSS reader 就得，例如：
 
@@ -45,8 +47,12 @@ https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness.xml
 | `cofacts.py` | Cofacts 真的假的 | 台灣 | CC BY-SA 4.0（g0v 慣例） | GraphQL |
 | `hkcitycreation.py` | 大城誌 | 香港 | CC BY-NC | sitemap |
 | `globalvoices.py` | Global Voices 中文 | 國際 | CC BY 3.0 | sitemap |
+| `voachinese.py` | 美國之音中文網 | 美國（公帑） | Public domain（僅限 VOA 原創） | list scrape |
+| `unnews.py` | 聯合國新聞 UN News 中文 | 聯合國（公帑） | 轉載豁免（須註明引自聯合國網站） | list scrape |
 
 **注意**：多數 CC 媒體嘅攝影相、影片同通訊社素材唔受開放授權涵蓋，轉載時預設只轉文字，並保留每篇文末嘅出處＋授權署名尾註（腳本已自動加）。
+
+**公帑公共媒體**（`voachinese.py`、`unnews.py`）：呢兩個源由公眾資助（美國國會 USAGM／聯合國成員國），內容取自公眾，因此公眾應該能夠使用；呢類源嘅 MD 同 feed 尾註會自動加一條公帑資助聲明行：this platform/media/website is using from the public, therefore the public should & must able to use it。VOA 原創內容屬 public domain（第三方通訊社素材除外）；UN News 文字新聞轉載須註明引自「聯合國網站」。
 
 ## 運行
 

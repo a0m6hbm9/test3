@@ -38,6 +38,7 @@ SOURCE_URL = @@SOURCE_URL@@
 FEED_URL = @@FEED_URL@@
 LICENSE = @@LICENSE@@
 LICENSE_NOTE = @@LICENSE_NOTE@@
+PUBLIC_FUND_NOTE = @@PUBLIC_FUND_NOTE@@
 FETCH_FULLTEXT = @@FETCH_FULLTEXT@@
 LOAD_ARTICLE_PAGE = @@LOAD_ARTICLE_PAGE@@
 OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", @@SLUG@@ + ".xml")
@@ -481,12 +482,16 @@ def print_image_stats(records, failures):
 
 
 def attribution_footer(link):
-    note = ("<br/>" + LICENSE_NOTE) if LICENSE_NOTE else ""
-    return (
-        '<hr/><p>📄 原文出處：<a href="' + html_mod.escape(link, quote=True) + '">' + SOURCE + "</a><br/>"
-        "⚖️ 授權條款：" + html_mod.escape(LICENSE) + note + "<br/>"
-        "本文由程式自動整理轉載，如有出入一律以原文為準。</p>"
-    )
+    parts = [
+        '<hr/><p>📄 原文出處：<a href="' + html_mod.escape(link, quote=True) + '">' + SOURCE + "</a><br/>",
+        "⚖️ 授權條款：" + html_mod.escape(LICENSE),
+    ]
+    if LICENSE_NOTE:
+        parts.append("<br/>" + LICENSE_NOTE)
+    if PUBLIC_FUND_NOTE:
+        parts.append("<br/>🏛️ 公帑資助聲明：" + html_mod.escape(PUBLIC_FUND_NOTE))
+    parts.append("<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>")
+    return "".join(parts)
 
 
 def build_feed(items):
@@ -528,6 +533,8 @@ def build_markdown(items):
     ]
     if LICENSE_NOTE:
         lines.append("- 轉載條件：" + LICENSE_NOTE)
+    if PUBLIC_FUND_NOTE:
+        lines.append("- 公帑資助聲明：" + PUBLIC_FUND_NOTE)
     lines += [
         "- 產生時間：" + datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "",
@@ -901,6 +908,54 @@ async def fetch_items(client):
     return [item for item in results if item]
 '''
 
+LIST_FETCH_ITEMS = '''LIST_URLS = @@LIST_URLS@@
+LIST_LINK_PATTERN = @@LIST_LINK_PATTERN@@
+EXCLUDE_KEYWORDS = @@EXCLUDE_KEYWORDS@@
+
+
+def _og_text(soup, prop):
+    tag = soup.find("meta", attrs={"property": prop})
+    if tag is None:
+        tag = soup.find("meta", attrs={"name": prop})
+    return (tag.get("content") or "").strip() if tag else ""
+
+
+def _absolutize(href, page_url):
+    if href.startswith("//"):
+        return "https:" + href
+    if href.startswith("/"):
+        origin = re.match(r"^(https?://[^/]+)", page_url)
+        return origin.group(1) + href if origin else href
+    return href
+
+
+async def fetch_items(client):
+    items = []
+    seen = set()
+    for page_url in LIST_URLS:
+        try:
+            resp = await fetch_with_retry(client, page_url)
+            resp.raise_for_status()
+        except Exception as exc:
+            log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
+            continue
+        links = []
+        for anchor in BeautifulSoup(resp.text, "lxml").find_all("a", href=True):
+            href = _absolutize(anchor["href"].strip(), page_url).split("#")[0]
+            if not href.startswith("http"):
+                continue
+            if not re.search(LIST_LINK_PATTERN, href):
+                continue
+            if any(keyword in href for keyword in EXCLUDE_KEYWORDS):
+                continue
+            if href not in seen:
+                seen.add(href)
+                links.append(href)
+        items.extend(_item("", link, None) for link in links)
+        log("📄", f"{page_url} → {len(links)} 條連結（累計 {len(seen)}）")
+    return items[:MAX_ITEMS]
+'''
+
 
 def py_literal(value):
     return repr(value)
@@ -1112,6 +1167,40 @@ CONFIGS = [
         mode='watchout',
     ),
     dict(
+        slug='voachinese',
+        source='美國之音中文網 VOA Chinese',
+        site='voachinese.com',
+        source_url='https://www.voachinese.com/',
+        feed_url='https://www.voachinese.com/z/1739（改為爬取列表頁，唔用 RSS）',
+        license='Public domain（僅限 VOA 原創內容）',
+        license_note='VOA 原創報導屬美國公共領域（public domain）；AP、路透社、AFP 等第三方通訊社素材除外，本轉載只轉文字。',
+        public_fund_note='VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://www.voachinese.com/z/1739', 'https://www.voachinese.com/'],
+        link_pattern='voachinese\\.com/a/.+\\.html',
+        exclude_keywords=['/z/', '/p/', 'VOAapps', 'audio', 'embed'],
+    ),
+    dict(
+        slug='unnews',
+        source='聯合國新聞 UN News（中文）',
+        site='news.un.org',
+        source_url='https://news.un.org/zh/',
+        feed_url='https://news.un.org/zh/news（改為爬取列表頁，唔用 RSS）',
+        license='UN 新聞資料轉載豁免（須註明引自「聯合國網站」）',
+        license_note='文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。',
+        public_fund_note='UN News 由聯合國成員國公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it。',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://news.un.org/zh/news', 'https://news.un.org/zh/news?page=1', 'https://news.un.org/zh/news?page=2', 'https://news.un.org/zh/features', 'https://www.un.org/zh/'],
+        link_pattern='news\\.un\\.org/zh/story/2\\d{3}/\\d{2}/\\d+',
+        exclude_keywords=[],
+    ),
+    dict(
         slug='inmediahk',
         source='香港獨立媒體網 inmediahk.net',
         site='inmediahk.net',
@@ -1133,6 +1222,8 @@ def make_docstring(cfg):
         how = "經 https://api.cofacts.tw/graphql API 取得最新查核紀錄"
     elif mode == "watchout":
         how = "網站無 RSS feed，抓取 https://watchout.tw/news 列表頁再逐篇取 og 資料"
+    elif mode == "list":
+        how = "純列表頁爬取（唔用 RSS）：抓取設定嘅列表頁抽文章連結，再逐篇抓文章頁取 og 資料＋內文"
     elif mode == "sitemap":
         how = "抓取網站 sitemap（非 feed）取得文章連結＋lastmod 排序，再逐篇抓文章頁（og:title／og:description／發布日期／作者＋完整全文）"
     elif mode == "hybrid":
@@ -1188,6 +1279,12 @@ def render(cfg):
     elif mode == "watchout":
         fetch = WATCHOUT_FETCH_ITEMS
         load_page = False
+    elif mode == "list":
+        fetch = LIST_FETCH_ITEMS
+        fetch = fetch.replace("@@LIST_URLS@@", py_literal(cfg["list_urls"]))
+        fetch = fetch.replace("@@LIST_LINK_PATTERN@@", py_literal(cfg["link_pattern"]))
+        fetch = fetch.replace("@@EXCLUDE_KEYWORDS@@", py_literal(cfg["exclude_keywords"]))
+        load_page = True
     elif mode == "sitemap":
         fetch = SITEMAP_FETCH_ITEMS
         fetch = fetch.replace("@@SITEMAP_URLS@@", py_literal(cfg["sitemap_urls"]))
@@ -1215,6 +1312,7 @@ def render(cfg):
     out = out.replace("@@FEED_URL@@", py_literal(cfg["feed_url"]))
     out = out.replace("@@LICENSE@@", py_literal(cfg["license"]))
     out = out.replace("@@LICENSE_NOTE@@", py_literal(cfg["license_note"]))
+    out = out.replace("@@PUBLIC_FUND_NOTE@@", py_literal(cfg.get("public_fund_note", "")))
     out = out.replace("@@FETCH_FULLTEXT@@", repr(cfg["fetch_fulltext"]))
     out = out.replace("@@LOAD_ARTICLE_PAGE@@", repr(load_page))
     out = out.replace("@@SLUG@@", py_literal(cfg["slug"]))
