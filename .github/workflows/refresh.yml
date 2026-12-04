@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python (free-threaded first)
         uses: actions/setup-python@v5
