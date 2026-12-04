@@ -69,7 +69,7 @@ python code/<slug>.py          # 逐個跑
 - cron 每 6 小時觸發＋手動 `workflow_dispatch`
 - `concurrency: rss-refresh` 保證全 repo 同一時間只有一個 worker 活著（新一輪會取消舊一輪）
 - `timeout-minutes: 350`（明設，低過 GitHub-hosted runner 360 分鐘上限）
-- 每輪跑晒 13 個腳本 → 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）→ 剩返時間瞓 30 分鐘再跑下一輪，直至 330 分鐘 deadline
+- 每輪跑晒 13 個腳本 → 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）＋ `code/output/`（hishel SQLite HTTP 快取 DB 一併上 repo，下一個 worker clone 就有暖快取，慳頻寬兼提速）→ 剩返時間瞓 30 分鐘再跑下一輪，直至 330 分鐘 deadline
 - 跑腳本之前會安裝 [Cloudflare WARP](https://developers.cloudflare.com/warp-client/) 並用 `warp-cli` 接上 **MASQUE（QUIC/HTTP3）full-tunnel**，避免 GitHub runner IP reputation 太差被目標網站封鎖；protocol 強制 MASQUE，唔會 fallback 去 WireGuard/Auto，連唔上會喺 step status 顯示 failure（job 繼續直連跑）
 - Python 優先用 free-threaded `3.14t`
 
