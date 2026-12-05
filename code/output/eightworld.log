@@ -191,3 +191,52 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 🗂️ 12-05 00:35:15 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 00:35:15 │ HTTP 快取：條件式 revalidate 55 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 00:35:15 │ 完成：50 篇文章，共用 107.0 秒
+🚀 12-05 01:16:15 │ 8world 新傳媒中文新聞 轉載器啟動（最多 50 篇，逾時 40 秒）
+📄 12-05 01:16:16 │ https://www.8world.com/singapore → 12 條連結（累計 12）
+📄 12-05 01:16:16 │ https://www.8world.com/world → 12 條連結（累計 24）
+⚠️ 12-05 01:16:18 │ 列表頁抓取失敗 https://www.8world.com/malaysia（HTTPStatusError: Client error '404 Not Found' for url 'https://www.8world.com/malaysia'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+⚠️ 12-05 01:16:20 │ 列表頁抓取失敗 https://www.8world.com/asia（HTTPStatusError: Client error '404 Not Found' for url 'https://www.8world.com/asia'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+⚠️ 12-05 01:16:22 │ 列表頁抓取失敗 https://www.8world.com/china（HTTPStatusError: Client error '404 Not Found' for url 'https://www.8world.com/china'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+⚠️ 12-05 01:16:23 │ 列表頁抓取失敗 https://www.8world.com/business（HTTPStatusError: Client error '404 Not Found' for url 'https://www.8world.com/business'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+📄 12-05 01:16:25 │ https://www.8world.com/sports → 12 條連結（累計 36）
+📄 12-05 01:16:26 │ https://www.8world.com/lifestyle → 38 條連結（累計 74）
+📄 12-05 01:16:27 │ https://www.8world.com/entertainment → 0 條連結（累計 74）
+✅ 12-05 01:16:27 │ 共取得 50 篇文章
+🧵 12-05 01:16:27 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 01:18:17 │ 圖片優化完成：共 1115 張，1115 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 01:18:17 │ 已寫入 /home/runner/work/test3/test3/feeds/eightworld.xml（632341 bytes）
+💾 12-05 01:18:17 │ 已寫入 /home/runner/work/test3/test3/feeds/eightworld.md（424166 bytes）
+📊 12-05 01:18:17 │ 圖片 1115 張：原始 164.53 MB → 最終 32.34 MB，總共慳咗 132.19 MB（80.3%）
+📊 12-05 01:18:17 │ q=75 : 1041 張（93.36%）
+📊 12-05 01:18:17 │ q=70 : 1 張（0.09%）
+📊 12-05 01:18:17 │ q=40 : 36 張（3.23%）
+📊 12-05 01:18:17 │ q=35 : 1 張（0.09%）
+📊 12-05 01:18:17 │ q=1  : 36 張（3.23%）
+ℹ️ 12-05 01:18:17 │ 非預設品質（非 q=75）圖片：共 74 張
+   12-05 01:18:17 │ #1 擅将多层停车场变“杂物室” 加东购物中心接违规通知 ─ q=40 ─ 95.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40
+   12-05 01:18:17 │ #2 擅将多层停车场变“杂物室” 加东购物中心接违规通知 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 01:18:17 │ #3 The Assembly Place网站遭未经授权访问 ─ q=40 ─ 95.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40
+   12-05 01:18:17 │ #4 The Assembly Place网站遭未经授权访问 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 01:18:17 │ #5 苏西尔耐尔明年接任少数种族权利总统理事会主席 ─ q=40 ─ 95.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40
+   12-05 01:18:17 │ #6 苏西尔耐尔明年接任少数种族权利总统理事会主席 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 01:18:17 │ #7 15岁少女失踪十天 警方吁公众提供线索 ─ q=40 ─ 95.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40
+   12-05 01:18:17 │ #8 15岁少女失踪十天 警方吁公众提供线索 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 01:18:17 │ #9 第一通与星和承诺合并后保留低价配套一年 ─ q=40 ─ 95.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40
+   12-05 01:18:17 │ #10 第一通与星和承诺合并后保留低价配套一年 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 01:18:17 │ #11 脚踏车骑士接连命丧公路 当局探讨加强道路安全措施 ─ q=40 ─ 95.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40
+   12-05 01:18:17 │ #12 脚踏车骑士接连命丧公路 当局探讨加强道路安全措施 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 01:18:17 │ #13 本地一幼儿园因租约失效停业 人力部调查拖欠薪金事件 ─ q=40 ─ 95.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40
+   12-05 01:18:17 │ #14 本地一幼儿园因租约失效停业 人力部调查拖欠薪金事件 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 01:18:17 │ #15 新能源服务中断事故 陆路交通管理局介入调查 ─ q=40 ─ 95.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40
+   12-05 01:18:17 │ #16 新能源服务中断事故 陆路交通管理局介入调查 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 01:18:17 │ #17 新加坡国际马拉松今晚拉开序幕 赛事分三天举行 ─ q=40 ─ 95.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40
+   12-05 01:18:17 │ #18 新加坡国际马拉松今晚拉开序幕 赛事分三天举行 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 01:18:17 │ #19 印尼绿色电力报价高昂 能源贸工部：不太可能按此价格进口 ─ q=40 ─ 95.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40
+   12-05 01:18:17 │ #20 印尼绿色电力报价高昂 能源贸工部：不太可能按此价格进口 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+🗂️ 12-05 01:18:17 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 01:18:17 │ HTTP 快取：條件式 revalidate 55 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 01:18:17 │ 完成：50 篇文章，共用 122.4 秒
