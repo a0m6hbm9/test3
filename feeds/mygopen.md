@@ -25,9 +25,9 @@
 
 本人承諾蔣萬安當台北市長我就送出30台筆電💻已準備好 從按讚、留言送出💻說到做到 先到先得
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgsQtEg1XD5mdndiSz3u7_jgGF2dRx92mwoemu1ypK9a2FzJdp1rZPn-Lsk2WQgqb9x_A0MXoDh5hGEzADJZeokTm_UgT4yKf8Q7iTL2arv_-h-GljnexGJDERmjuhqHipaVyxRJYb2rD-ODh1Xj2PD25yTbb9Y19REaNYKlzac8TyA4v2LmM_o5XuL_Dc%2Fs599%2Fnew-01.png&q=75)
+![網傳何欣純當選就送筆電貼文截圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgsQtEg1XD5mdndiSz3u7_jgGF2dRx92mwoemu1ypK9a2FzJdp1rZPn-Lsk2WQgqb9x_A0MXoDh5hGEzADJZeokTm_UgT4yKf8Q7iTL2arv_-h-GljnexGJDERmjuhqHipaVyxRJYb2rD-ODh1Xj2PD25yTbb9Y19REaNYKlzac8TyA4v2LmM_o5XuL_Dc%2Fs599%2Fnew-01.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEijMXqwrVUvvyJTWU4YhBIWWEHr-TcQtRIOA8cszH5rJCUWlOJLCjdmz5b9h5NzV2r3VTMX295R3dEgS7hQe6re8yBdUp7Qkbl_M1iUsUeXWuCK-UwKO1Jr6dZcwvg0_7FXdU3iA3Bau474ArM3oo1SF4WkWOPCG0OlhDbZ5RZgV3DlkTufmIztjC6nle8%2Fs613%2Fnew-02.png&q=75)
+![網傳蔣萬安當選就送筆電貼文截圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEijMXqwrVUvvyJTWU4YhBIWWEHr-TcQtRIOA8cszH5rJCUWlOJLCjdmz5b9h5NzV2r3VTMX295R3dEgS7hQe6re8yBdUp7Qkbl_M1iUsUeXWuCK-UwKO1Jr6dZcwvg0_7FXdU3iA3Bau474ArM3oo1SF4WkWOPCG0OlhDbZ5RZgV3DlkTufmIztjC6nle8%2Fs613%2Fnew-02.png&q=75)
 
 近年在 Threads 等社群平台上，頻繁出現結合選舉或時事話題的「免費贈獎」詐騙貼文。這類貼文鎖定高單價 3C 產品（如筆電、iPhone）為誘餌，利用支持者熱情打出「當選就送 30 至 60 台筆電」、「按讚留言先到先得」等話術，藉此在短時間內騙取互動與演算法推薦。 然而仔細檢視這些發文帳號，，屬於剛註冊的免洗假帳號或遭盜用的個人帳號，與政治人物本人及其競選團隊完全無關。 透過「政治支持者＋大批現貨＋驚人財力」的視覺組合，刻意營造出「金主已自掏腰包備好獎品」的假象，藉此降低網友戒心，誘使民眾信以為真並積極留言互動。 這類免費抽獎貼文的真正目的，並非送出筆電，而是為了篩選出容易上鉤的目標族群。民眾一旦按讚或留言，後續通常會面臨以下兩大連環陷阱： 網友留言後，假帳號會私訊通知「恭喜中獎」，並要求加入特定 LINE 帳號核對資格；接著便以「支付運費」、「預繳手續費」或「帳戶資金驗證」等名目，誘騙民眾匯款或交付金融帳戶資訊。 詐騙帳號常提供假的賣貨便或宅配連結，要求填寫姓名、電話、地址、身分證字號等個資作為寄送依據。這類釣魚網站不僅會盜賣個人隱私，若誤輸社群帳密或下載不明檔案，更可能導致手機中毒、帳號被盜用，進而波及親友。 當加入不明 LINE 帳號表示有意領取免費筆電後，以這個案例來說，對方會宣稱將透過「全家店到店」方式寄出筆電，隨後傳送一組網址，要求填寫收件姓名與地址。。 點入可疑連結並填完收件資料後，畫面會跳出「實名認證」視窗。但事實上，「賣貨便」、「全家店到店」與「全家好賣+」皆不會要求收件人進行實名認證，。 一旦點擊「去認證」，畫面便會引導用戶掃描 QR code 加入假冒的「全家 FamyilMart 線上客服」LINE 帳號；仔細檢視即可發現，該帳號不僅沒有官方認證盾牌，連「FamilyMart」的英文都拼錯成「FamyilMart」。 若未理會該連結或未主動回報，對方還會進一步傳送與網頁相同的假「實名認證」截圖追問：「你在全家是沒實名認證過嗎？為什麼我賣場顯示訂單失敗」、「是第一次使用嗎」，並催促「麻煩你聯絡客服認證恢復一下訂單就可以了」，試圖製造交易異常的急迫感，誘使民眾依照指示聯繫假客服。 警方（165 反詐騙專線）指出，。詐騙集團擅長結合熱門時事吸引流量，例如假借慶祝政治人物當選贈送 3C 產品，或趁知名韓星來台開唱宣稱送周邊商品等，皆為常見的社群詐騙套路。 網傳「政治人物當選免費送筆電」貼文為典型的社群詐騙手法。提醒民眾切勿輕信互動，若遇到要求「加私人 LINE 領獎」或「操作賣場實名認證」等情事，一律都是詐騙，請立即檢舉與封鎖並撥打 165 反詐騙專線查證，以免個資外洩或遭詐財。
 
@@ -37,9 +37,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi5i08UNk3Sg6nrgr5NmC4J5YkvsC6XzVMKl81P80NYQqlVDkjngVqZajdkhhrp2ItguwOVSdVGODxlxR_OjQNt4hMHZrqtz3NvwLrpSkM8mLu2J_GCqGKWuVuygo9dLy722qBe_cX7GGST5IlCCNLW720T5ESnQj08r29qjgSuisOhR75OhlRZKuI6JIM%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-05%2520%25E4%25B8%258A%25E5%258D%25888.45.48-side-stamped%2520%25281%2529.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjS1qb9FTUYcm_qCEaIOkz3Y9uyg5NSDYoGfueMR_vMDgBXy6hyphenhyphen9m7mJgEwFkM552KJIy912_Z5lQDGB3mhjJg5k3524JSabIsfHp7rCsEa_VMc59cteekTgXMYD7dfzndVWE0kdQrqELmbsuhY8cMNj7yScZo8KOIJuFc4QfuSpkAjIhvPmZb4jBq-bjU%2Fs0%2Flaptop-scam-wide-stacked.png&q=75)
+![兩則要求加 LINE 的社群截圖（上下對照）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjS1qb9FTUYcm_qCEaIOkz3Y9uyg5NSDYoGfueMR_vMDgBXy6hyphenhyphen9m7mJgEwFkM552KJIy912_Z5lQDGB3mhjJg5k3524JSabIsfHp7rCsEa_VMc59cteekTgXMYD7dfzndVWE0kdQrqELmbsuhY8cMNj7yScZo8KOIJuFc4QfuSpkAjIhvPmZb4jBq-bjU%2Fs0%2Flaptop-scam-wide-stacked.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhv7MzFjkq5ahRz2IklDvA3-3WnUQ43upIiB5R50FUNAAjiVJbGFKCMYgMGXapIEaO9yF9PR0Vo7KT8OmgiupKNlWQxBXxO3jpRDNvFYq1-GpLMkqL6wXkW8LWbZl2ItX6KbEdFn-GyQVgzZiD52BXseHWZpF0tFgMCdfVnQEYC6lVW2l217Y9Zh8CcVNQ%2Fs0%2Flaptop-scam-chat-side-by-side.png&q=75)
+![兩組不明 LINE 帳號的對話截圖（左右對照）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhv7MzFjkq5ahRz2IklDvA3-3WnUQ43upIiB5R50FUNAAjiVJbGFKCMYgMGXapIEaO9yF9PR0Vo7KT8OmgiupKNlWQxBXxO3jpRDNvFYq1-GpLMkqL6wXkW8LWbZl2ItX6KbEdFn-GyQVgzZiD52BXseHWZpF0tFgMCdfVnQEYC6lVW2l217Y9Zh8CcVNQ%2Fs0%2Flaptop-scam-chat-side-by-side.png&q=75)
 
 假借寄送名義，誘騙掃碼加假客服進行實名認證
 
@@ -49,9 +49,9 @@
 
 凡是寄取貨時要求「實名認證」或「聯絡客服認證」的，一律都是詐騙
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj4K2A8wU8YpKJkYrJisd0915-AUdG5DpQNx8UVbQl4sh1KHFP55yG5cpQMmT751SmBrbjrcwcQxsaOUS8bnhcFC-hfkRLh6ge4DHV1KzgJPyVogOfM6yqYFBT5auRxBZ7II2M7qtIpt-f3feegz4doklAqY-lLYnmMkwH4nKQSdkQU7z9N9dGgzXhzIro%2Fs1315%2Fnew-09.png&q=75)
+![假實名認證提示與假冒全家 LINE 客服帳號（左右對照）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj4K2A8wU8YpKJkYrJisd0915-AUdG5DpQNx8UVbQl4sh1KHFP55yG5cpQMmT751SmBrbjrcwcQxsaOUS8bnhcFC-hfkRLh6ge4DHV1KzgJPyVogOfM6yqYFBT5auRxBZ7II2M7qtIpt-f3feegz4doklAqY-lLYnmMkwH4nKQSdkQU7z9N9dGgzXhzIro%2Fs1315%2Fnew-09.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgDF02Fk7-tGPGA-qhbmpFxARaksL7J80AbT0ABRY1DYhXM23vs9jfT27sCVfGYFLLZd_5XchgzMH0o7xiMOB-faLw7oLGDvu8q1MtxOUNjdGPr3yrJxIRtdz94ONt4NeRii6ympPIS2N9xEFzqReKVgP0ttTzCUOfPQzp8zgB7ZHNIJ0g2qJJkX4l-7xQ%2Fs1034%2Fnew-12.png&q=75)
+![假客服催促完成認證的對話截圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgDF02Fk7-tGPGA-qhbmpFxARaksL7J80AbT0ABRY1DYhXM23vs9jfT27sCVfGYFLLZd_5XchgzMH0o7xiMOB-faLw7oLGDvu8q1MtxOUNjdGPr3yrJxIRtdz94ONt4NeRii6ympPIS2N9xEFzqReKVgP0ttTzCUOfPQzp8zgB7ZHNIJ0g2qJJkX4l-7xQ%2Fs1034%2Fnew-12.png&q=75)
 
 警方提醒：利用時事誘導加私人 LINE，為典型社群抽獎詐騙
 
@@ -81,7 +81,7 @@
 
 太扯了！檢舉兩次沒人來？！江翠國中到底在開什麼票？ #2026縣市長選舉 #民進黨 #國民黨 #開票 #開票亂象
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhv0_BsA17hIl57OFxh5IyQ3-LR9npH0CuD7L_gHlk1yj-DZpYH5bmQ3eMn8GuY2M_d5EoQ-yj1TArKFFqGDM44hLdkdIsPj1l4Ebk57N21Gje6w1A83C0R14quDZ0bE-yP7jqyrCbHoYGs4fopXDC6ptlqu6-nlE3JR6r2XbJhyphenhyphen7LkNowPq9f8iF35Cjo%2Fs1216%2Fjiangcui-polling-screenshot.jpg&q=75)
+![江翠國中投開票所影片的社群流傳截圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhv0_BsA17hIl57OFxh5IyQ3-LR9npH0CuD7L_gHlk1yj-DZpYH5bmQ3eMn8GuY2M_d5EoQ-yj1TArKFFqGDM44hLdkdIsPj1l4Ebk57N21Gje6w1A83C0R14quDZ0bE-yP7jqyrCbHoYGs4fopXDC6ptlqu6-nlE3JR6r2XbJhyphenhyphen7LkNowPq9f8iF35Cjo%2Fs1216%2Fjiangcui-polling-screenshot.jpg&q=75)
 
 以「江翠國中、開票」等關鍵字進行搜索，發現網傳影片於 YouTube、Facebook 等社群平台皆有流傳，內容聲稱新北江翠國中投開票所發生選舉舞弊，有選務人員開票時整個人趴在選票箱內，難保有作票嫌疑，且現場一度不讓民眾錄影。 檢視新北市選委會公布的「」，光從影片畫面無法判斷使哪一投開票所發生的事情。 MyGoPen 實際詢問新北市選舉委員會，副總幹事黃堯章表示，經板橋區公所確認，，有關選務人員壓低身資一事，該投開票所主任管理員與主任監察員表示，該選務人員壓低身姿進票匭裡面檢票，是因票匭較深，必須彎腰進票匭內取票，位加速開票流程，由 1 位檢票員從票匭取出選票，交予唱票員身旁的管理員收取選票，再逐張給予唱票員唱票，投票匭開票完畢，也有向參觀席參觀民眾展示空票匭 新北市選委會表示，。 檢視規定，開票時每組分配原則是檢票員 1 人、唱票員 1 人、記票員 1 人、整票計票員 1 人，主任管理員得視人力多寡分配之。檢票管理員職務是「投票匭啟封後，將選舉票及公投票逐張檢取，立即轉交唱票管理員唱呼」。 上述可知，手冊規定檢票員 1 人，且選舉票因「逐張檢取」並立即轉交唱票員。不過實務上為了加速開票流程，主任管理員可以調整人力，以 1123 投開票所為例，因票匭深度較深，為避免檢票員不斷彎腰，因此分配一人在票箱檢票，交給旁邊的管理員後，再由管理員交給唱票員唱票。 部分民眾認為檢票員拿著「一疊選票」，再逐張給唱票員唱票，即為「先整票再唱票」，屬於違規行為，但實務上規範的違規整票方式，是唱票前「先把選票分類」再交由唱票員唱票。部分開票現場為了加快開票流程，手持一疊選票的作法，屬於選務瑕疵，尚難認選舉舞弊。 攝影方面，手冊也有「開票期間民眾攝影注意事項」規定，開票期間民眾攝影不得有下列行為： 1. 使用閃光燈、補光燈或其他光源。2. 攝影民眾或其所持有之器材越過參觀席。3. 攝影器材阻擋其他觀看開票民眾視線。4. 以言語、手勢等方式，指揮、干擾或中斷開票作業。5. 針對特定開票所工作人員進行拍攝。1123 投開票所最終開票結果，1 號蘇巧慧拿到 527 票，3 號李四川拿到 472 票。 總結來說，網傳影片是新北市板橋區 1123 投開票所的畫面，為了加快開票流程，設 3 個人負責檢票與唱票作業，攝影部分則是因主任管理員認為有民眾針對個人進行拍攝，因此出言制止。
 
@@ -159,7 +159,7 @@
 
 想要預防白內障，平常應該戴太陽眼鏡、用 3C 時配戴防藍光的眼鏡，40 歲以上、高度近視、有青光眼或糖尿病等高風險族群，則建議每年至少到眼科檢查一次
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twhealth.org.tw%2Fuploadfiles%2Fimages%2FCP%25202018-05-16%25201.17.24.jpg&q=75)
+![正常眼睛及白內障示意圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twhealth.org.tw%2Fuploadfiles%2Fimages%2FCP%25202018-05-16%25201.17.24.jpg&q=75)
 
 【秒懂該眼科】白內障初期症狀你注意哪些？
 
@@ -215,7 +215,7 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 
 LINE年底將刪「這類帳號」！貼圖、聊天紀錄救不回 3步驟檢查
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjta5Y9ik9r4TLenLQdJEuyjrt4sVjDjpAY8DQNnSevmgQK858PP61caKgsyw8FxdiB11M2Gg7w0DbEsJTCBcF5IfVqeZj3Czct5C2JKythyphenhyphenKsybrx_OI0riFTnXgRQV_STZjGRPmd1BM-SxZ9JIobtRu6JOiC8oqpuTAiAX2bZFMpo9TU0BiMUpZYHsDY%2Fs1350%2Fmygopen-line-fb-525397-social.jpg&q=75)
+![社群流傳的 LINE 帳號安全提醒圖卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjta5Y9ik9r4TLenLQdJEuyjrt4sVjDjpAY8DQNnSevmgQK858PP61caKgsyw8FxdiB11M2Gg7w0DbEsJTCBcF5IfVqeZj3Czct5C2JKythyphenhyphenKsybrx_OI0riFTnXgRQV_STZjGRPmd1BM-SxZ9JIobtRu6JOiC8oqpuTAiAX2bZFMpo9TU0BiMUpZYHsDY%2Fs1350%2Fmygopen-line-fb-525397-social.jpg&q=75)
 
 經查證，LINE 官方已於 2026 年 9 月正式發布重要公告，。 一旦超過期限未完成綁定，帳號將遭到系統自動刪除，屆時無法再透過 Facebook 登入，帳號內的貼圖、代幣、購買項目及重要聊天紀錄都將無法恢復。 LINE 官方公告強調帳號皆需設定獨立電話號碼，是為減少人頭帳號與詐騙風險，也讓整體使用環境更安全。 這項政策僅針對「只綁定 Facebook 且未設定電話號碼」的帳號，一般正常使用手機門號註冊的用戶不受影響。可透過以下簡單步驟自行檢查： 為了避免帳號被系統清除，或日後換手機時無法順利移轉資料，建議打開手機確認以下項目是否都已設定完成： 防詐小提醒：。只要看到附帶連結、要求登入帳號密碼的訊息，千萬別點，以免落入詐騙陷阱！ 總結來說，此為真實官方公告，僅影響「只綁定 Facebook 且無電話號碼」的帳號。一般用手機號碼註冊的用戶不受影響。請在 2026 年 12 月 31 日前直接於 LINE App 內完成補綁，切勿點擊任何外部不明認證連結以防詐騙。
 
@@ -243,7 +243,7 @@ LINE 將清除「僅連結 FB」且未綁定電話的帳號
 
 ：往下滑動頁面，建議在 Apple 或 Google 帳號中至少選擇其中一個進行同步連結（顯示為「取消同步」即代表已綁定成功），多一層保障。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiNFd8eayd0fA0DNztB5xT3X2RiPZCe0IXBBYuqIuf2KD38QCLG1O36O-LHYKfvzfhBxD8JwNxtRhXq6C95oi3WzA1IobEXHC_qaXPghELh3gfAInucvMD-Owie9YVa7NLqZX48wODST_ERMr0QBXvh3lYmTpxCoHRfFyyZbsVUzQXTXWPj5iTFCzCW2Vw%2Fs585%2Fmygopen-line-fb-525397-setting.png&q=75)
+![LINE 我的帳號設定畫面](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiNFd8eayd0fA0DNztB5xT3X2RiPZCe0IXBBYuqIuf2KD38QCLG1O36O-LHYKfvzfhBxD8JwNxtRhXq6C95oi3WzA1IobEXHC_qaXPghELh3gfAInucvMD-Owie9YVa7NLqZX48wODST_ERMr0QBXvh3lYmTpxCoHRfFyyZbsVUzQXTXWPj5iTFCzCW2Vw%2Fs585%2Fmygopen-line-fb-525397-setting.png&q=75)
 
 所有的綁定動作都只需要在自己手機的 LINE App 裡面操作就好，完全不需要透過任何「網頁」進行認證
 
@@ -633,9 +633,9 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於官方 YouTube 頻道發
 
 台中市南屯國小0909投開票所主任委員帶頭作亂不事先公開領票人數跟她反映了還說之前就是這樣做了你想要知道的話我可以給你知道最後也沒有公布出來另外還把山地原住民議員 平地原住民議員的票都先拿出來整票拿到旁邊自己開票紀錄 完全沒有唱票亮票
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiNoyG7ProPJ3HeP5LfH5ya9UCiyJ8wJpbpxNxNwIWBCzcgLFl-BxX97FyCghuvxKgIcUMAnIlskL2ZxfLtvZUZGbHbpTz-yO_K-YjKUWk5GjMeEmisjYgkabw9r83AmAAd91W__gouFboh2anRynOaMti9Kq_IutAg0gdqkjTVD0lXXE36nnFuP-aEj5I%2Fs1600%2Fimage.jpeg&q=75)
+![社群流傳截圖 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiNoyG7ProPJ3HeP5LfH5ya9UCiyJ8wJpbpxNxNwIWBCzcgLFl-BxX97FyCghuvxKgIcUMAnIlskL2ZxfLtvZUZGbHbpTz-yO_K-YjKUWk5GjMeEmisjYgkabw9r83AmAAd91W__gouFboh2anRynOaMti9Kq_IutAg0gdqkjTVD0lXXE36nnFuP-aEj5I%2Fs1600%2Fimage.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgblo22jsHAQJTDFz2Z0LMkp_jb_1m4_Dd2X1PXehKjhs3ATk4AUTaipiMh0NTA7ZWBp2rqgj5UbaSL4ftaAn6nGdEnlYEakWcIUhVU1vi_v0axEhu0IqzME2-derHpTh29CbiBUeHpDpLZmhAkDQdywDt3q7e1O9Cip9wYTdSkGuYZu6ci6d7qTnvnCRc%2Fs1600%2Fimage.jpeg&q=75)
+![社群流傳截圖 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgblo22jsHAQJTDFz2Z0LMkp_jb_1m4_Dd2X1PXehKjhs3ATk4AUTaipiMh0NTA7ZWBp2rqgj5UbaSL4ftaAn6nGdEnlYEakWcIUhVU1vi_v0axEhu0IqzME2-derHpTh29CbiBUeHpDpLZmhAkDQdywDt3q7e1O9Cip9wYTdSkGuYZu6ci6d7qTnvnCRc%2Fs1600%2Fimage.jpeg&q=75)
 
 網傳影片最早由 Threads 用戶「vs42642610」發布，有超過 4,400 則留言，後續中天新聞網旗下的「快點TV」在官方 YouTube 頻道也有發布短影音，Facebook 也有民眾轉發分享，聲稱在台中投開票所看到有計票員未唱票就直接計票，疑似選舉舞弊。經查證，網傳影片拍攝地點為台中市南屯國小 0909 投開票所，MyGoPen 向中選會求證後，確認網傳影片中的人物是該投開票所的主任管理員，。0909 投開票所山地原住民議員開票結果，呂秀惠（無）11 票，瓦力司．比尤（無）1 票，朱元宏（中國國民黨）3 票，柯靜志（無）1 票，有效票數 16 票。總結來說，網傳影片出現自行計票情事屬於選務瑕疵，經現場民眾反映後，已重新公開唱票、計票，並完成開票程序。
 
@@ -665,7 +665,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於官方 YouTube 頻道發
 
 1744投開票所,灌了兩票,最後總票數也多兩張,但說不能處理,要我跟公所反應 喊沈伯洋的票劃在蔣萬安那,大家還在抗議,選務人員手擋著,一移開瞬間又多一張票,沈伯洋的票有補回去了,但蔣萬安的票沒有扣掉,最終總票數比最初領票數多兩張,選務人員說要以總票數為主
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhL8PDSaxCwVAMv2RbQPt-FuaJHGzuPTZmA3CrM1TSWKPHjCKjYdv-wKF_MD3AO0okWzJ76eatPDtOw35T-czZsKfHWTOtVrgYWLR4wMTvoVBoQpIjo0YB5VNBJQdXb4mDkyN5nQsl_0WHLsJrl1ynpLcx4WpQj0HB7_pYi0h7QigmcoNj-446MkOYhx6c%2Fs1600%2Fimage.jpeg&q=75)
+![社群流傳截圖 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhL8PDSaxCwVAMv2RbQPt-FuaJHGzuPTZmA3CrM1TSWKPHjCKjYdv-wKF_MD3AO0okWzJ76eatPDtOw35T-czZsKfHWTOtVrgYWLR4wMTvoVBoQpIjo0YB5VNBJQdXb4mDkyN5nQsl_0WHLsJrl1ynpLcx4WpQj0HB7_pYi0h7QigmcoNj-446MkOYhx6c%2Fs1600%2Fimage.jpeg&q=75)
 
 網傳影片在 Threads 上有超過 5,000 則留言，YouTube 上也有近百萬點閱，該影片拍攝地點為台北市文山區實踐國中 1744 投開票所，畫面顯示當唱票員唸到「3 號沈伯洋一票」時，計票員雖然也跟著複誦一次，但卻是畫在蔣萬安那一欄，經現場民眾出聲制止才停下，質疑可能有作票嫌疑。MyGoPen 詢問中選會當日開票情形，中選會表示，有關台北市市長選舉 1744 投開票所候選人得票數疑義案，經文山區公所查復表示，該所投開票結果登錄情形與投開票報告表一致。中選會表示，針對網路流傳的影片疑義，經向該投開票所主任管理員查證當日實際情況，。根據中選會最終，1744 投開票所沈伯洋獲得 405 票，蔣萬安獲得 599 票。總結來說，網傳影片屬於計票瑕疵，當下發生錯誤後已進行更正，最終投開票結果登錄情形與投開票報告表一致。
 
@@ -843,7 +843,7 @@ FACT FOCUS: Social media posts falsely claim ballots marked by a poll worker wil
 
 台積電在美、日、德設廠的震盪效應，天下雜誌也統計出來，預計半導體關聯上下游企業，有超2300家將同步外移，除台積電本身外派的18000名工程師之外，這2300家企業總計也要外移約十萬工程技術菁英。 影響所及，26年起台灣經濟將開始快速衰退，這些外移者不僅不會在台灣消費，同時還會賣掉他們在新竹、竹北、頭份、台中、台南等科技聚集城市的房子… 其子女也將一併外移。 因此，未來三年所帶動含家屬的菁英人口外移約20萬人。 這已是不可逆轉的衰落，加上官僚貪腐，台灣成為另一個“菲律賓“，幾乎是未來十年無法轉變的命運。 另外一篇瘋傳文撰也有同樣看法，細述台灣墮落如后； 台灣正在“菲律賓“化進行式！ 你不應該擔心快被統一， 而是注意台灣正在被慢慢被掏空。 只解情緒，不解問題 • 電價漲→補貼 • 健保破→推延 • 房價高→租金補助 政府治理邏輯：先讓你閉嘴，後面怎樣再說，這不是政策，這是止痛藥上癮。 台積電等企業出走，甚至債留台灣，台灣變生產代工地 • 學貸壓力爆炸、碩士外送成常態 • GDP高？你口袋有錢嗎？ 一個國家的主權不是國旗，是產業與人才的主導權。 • 社會永遠在內耗 • 真問題從不解決 • 被騙了還幫兇手辯護
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhzFuvD_EtCsXmaGQKiv_dqvjFFeDnwJGSiINOoRGDhEKLWb0whI7pMdwoAAokwaItQkiABdazrWFGpqR-9945wuHK_WnJoXkX3bftipG8tcKXKCOOYbG_kK0Bl0kmygb9ANXeq1wcb_GiL_XsWBF8kgpMlQptisXjKqcORHc2yu-7XNcSavM7rn9Mf9xQ%2Fs1600%2Fclipboard.jpeg&q=75)
+![社群轉傳的工程師外移訊息，帳號已遮蔽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhzFuvD_EtCsXmaGQKiv_dqvjFFeDnwJGSiINOoRGDhEKLWb0whI7pMdwoAAokwaItQkiABdazrWFGpqR-9945wuHK_WnJoXkX3bftipG8tcKXKCOOYbG_kK0Bl0kmygb9ANXeq1wcb_GiL_XsWBF8kgpMlQptisXjKqcORHc2yu-7XNcSavM7rn9Mf9xQ%2Fs1600%2Fclipboard.jpeg&q=75)
 
 MyGoPen 於 2025 年 7 月 4 日發布的，當時社群流傳一段聲稱是前內政部長李鴻源評論碳稅的謠言，中段從「台積電在美、日、德設廠的震盪效應…」開始，到「…菁英人口外移約 20 萬人。」為止，經檢視後確認與網傳訊息完全相同，可以得知。 以「天下雜誌、工程師外移」等關鍵字進行搜索，可以找到官網於 2026 年 1 月 17 日發布的聲明稿，表示「近日，網路盛傳『台積電在美、日、德設廠的震盪效應，天下雜誌統計出來，預計半導體關聯上下游企業，有超2300家將同步外移，除台積電本身外派的18000名工程師之外，這2300家企業總計也要外移約十萬工程技術菁英。』。」總結來說，傳言改編自 2025 年 7 月的謠言，《天下雜誌》於 2026 年 1 月已澄清，沒有發布過類似的文章，網傳訊息不正確。
 
@@ -873,9 +873,9 @@ MyGoPen 於 2025 年 7 月 4 日發布的，當時社群流傳一段聲稱是前
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgqzVJBfQuoctz2m1cqhQMlsj9ZU6XfgFZaq9yGP-Uoiej8C7ISBY43QrcOiIoUtCx88868kvaQJfBdprEQdldJvWrXq5zUkdzTz9c4TjYp1xXztPk2WuL2wAApvyzdDM5WEHwunIXs6Fu4g3vBPz1c72rSBBwPMLXRE4ptwjCnZKyffI409Rb4IQ-QOMA%2Fs1600%2Fsocial-cover-1795615104428.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhF-_1mTkmmwJv0BCL4YKDC6XR4LVKKW_HX9SpW22MA9eOkRPxcAzmyo35o-w5w6ifiQAe4E8zycGZW0ZSef5HASsJSHTM1sFAo85TgM1QzBEr5W1ku3R1lJsfv8PvkYGBhGcfN0bn2k59ccaFcThXmkAvzDW_9yCvM6MkYkGZTmLzoLM5d0jk7pF6KBMA%2Fs1600%2Fclipboard.jpeg&q=75)
+![網傳兩圖對照：左為街邊飄帶圖，右為競選傳單畫面](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhF-_1mTkmmwJv0BCL4YKDC6XR4LVKKW_HX9SpW22MA9eOkRPxcAzmyo35o-w5w6ifiQAe4E8zycGZW0ZSef5HASsJSHTM1sFAo85TgM1QzBEr5W1ku3R1lJsfv8PvkYGBhGcfN0bn2k59ccaFcThXmkAvzDW_9yCvM6MkYkGZTmLzoLM5d0jk7pF6KBMA%2Fs1600%2Fclipboard.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj0nbWOyUnwPdEUdmABlhhqPdQfqHR9nVYrc-RCJZIxag-jNkL_MD-uoRJ4n6ZcWqwzJ37JN1RoDySl_J4JfNDZGLdB1Uey_jxvCVmb-L52kINn2vQ24ANSsxkVPd6ZsU5inTTBOnEYKRMRLct-_lNn06aPBQQbL6LSyJg2jU_8c-fzl4amVvXUcdt1h_E%2Fs1600%2Fclipboard.jpeg&q=75)
+![社群流傳的兩張垃圾桶圖片，帳號已遮蔽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj0nbWOyUnwPdEUdmABlhhqPdQfqHR9nVYrc-RCJZIxag-jNkL_MD-uoRJ4n6ZcWqwzJ37JN1RoDySl_J4JfNDZGLdB1Uey_jxvCVmb-L52kINn2vQ24ANSsxkVPd6ZsU5inTTBOnEYKRMRLct-_lNn06aPBQQbL6LSyJg2jU_8c-fzl4amVvXUcdt1h_E%2Fs1600%2Fclipboard.jpeg&q=75)
 
 MyGoPen 使用 Google Lens 分別反搜兩張圖，未找到第一張街景的相同照片。Hive Moderation 將第一張判為高度疑似 AI 生成，SynthID Detector 則偵測到浮水印，顯示這張圖曾使用 OpenAI 工具製作或編輯。。圖中部分飄帶的中文字難以辨識；背景同時出現「西屯區」告示與台中銀行招牌。查核時比對 後，未發現符合圖中外觀的西屯區分行。反搜第二張照片時，可在 找到同款競選傳單。第二張未檢出 AI 生成痕跡；未檢出不單獨證明照片真偽，這張圖也不能證明街邊垃圾桶的場景確有其事。網傳訊息把不同場景的兩張圖片並列，其中街邊垃圾桶塞滿飄帶的畫面有 AI 處理痕跡，網傳訊息部分錯誤。
 
@@ -883,7 +883,7 @@ MyGoPen 使用 Google Lens 分別反搜兩張圖，未找到第一張街景的�
 
 這表示影像經過 AI 處理，不能當成未經變造的街景照片
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhPJ7L-RaDX21fgkUguKs1bRrKaAqf74RF7Dib_oelLffFRATFy1OM2_0HKpk6m_pNc90O8bVAe_MeYBJwCwrWY-ZYYJ141sUOIUpxYpRzennQs6vdWBJB4fwlkcnnwAKqNrS7VCcZvrmLxdv9SYC8tK0uHFHYcwiit_XZQupfqB1DVEizTJcN32BAvIJ4%2Fs1600%2Fclipboard.jpeg&q=75)
+![SynthID Detector 顯示第一張圖曾使用 OpenAI 工具製作或編輯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhPJ7L-RaDX21fgkUguKs1bRrKaAqf74RF7Dib_oelLffFRATFy1OM2_0HKpk6m_pNc90O8bVAe_MeYBJwCwrWY-ZYYJ141sUOIUpxYpRzennQs6vdWBJB4fwlkcnnwAKqNrS7VCcZvrmLxdv9SYC8tK0uHFHYcwiit_XZQupfqB1DVEizTJcN32BAvIJ4%2Fs1600%2Fclipboard.jpeg&q=75)
 
 11 月 19 日的 Threads 貼文
 
@@ -949,19 +949,19 @@ MyGoPen 使用 Google Lens 分別反搜兩張圖，未找到第一張街景的�
 
 APEC 美中俄元首會晤並排坐照片曝光？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEib18N3N7-KOIrljvYRtBuKorw3cT7DEDal225Kl-IWWzXDRANHE0Mz4bjwRib8DCfV9fWTNI3mgJdt-Edg-urcagGXs0RGqpfUO2Y8_vi-ZDVfXspfhuURMlWf6o17cD2YjgUkE4WSJVnBkqJpeW2bWLMzNKcL7PD-MsKhzpR4hN1jXMoTMTduGYzI4_Y%2Fs1600%2Fclipboard.jpeg&q=75)
+![網傳雅爾達會議與所謂 2026 年 APEC 峰會的對照圖；下半部不是現場實拍](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEib18N3N7-KOIrljvYRtBuKorw3cT7DEDal225Kl-IWWzXDRANHE0Mz4bjwRib8DCfV9fWTNI3mgJdt-Edg-urcagGXs0RGqpfUO2Y8_vi-ZDVfXspfhuURMlWf6o17cD2YjgUkE4WSJVnBkqJpeW2bWLMzNKcL7PD-MsKhzpR4hN1jXMoTMTduGYzI4_Y%2Fs1600%2Fclipboard.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhwixM__6y2aOcq-IWnU8jfMZ09nmteCZ3guzNd3Hi2JEWiAmEshuzIILUjYz1DtAkJiRBsxI4zKShzWw2ocQilwxuKGo79tOaHOssQW8-f9oXooftniyVyCqrzYMhorAkoSRhtKKPQ9Hc190M1Ngb-Z_SHLuo6t3b4rVI9MH8F8ay6uyVyWHMm3qbo8o8%2Fs1600%2Fclipboard.jpeg&q=75)
+![網傳貼文截圖，帳號及頭像已遮蔽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhwixM__6y2aOcq-IWnU8jfMZ09nmteCZ3guzNd3Hi2JEWiAmEshuzIILUjYz1DtAkJiRBsxI4zKShzWw2ocQilwxuKGo79tOaHOssQW8-f9oXooftniyVyCqrzYMhorAkoSRhtKKPQ9Hc190M1Ngb-Z_SHLuo6t3b4rVI9MH8F8ay6uyVyWHMm3qbo8o8%2Fs1600%2Fclipboard.jpeg&q=75)
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，確認上圖是 1945 年 2 月英國首相邱吉爾、美國總統小羅斯福、蘇聯領導人史達林在雅爾達舉行會議的照片，可以找到當時的照片。下方圖片則是中共領導人習近平、美國總統川普與俄羅斯總統普丁並排而坐，聲稱是 APEC 峰會期間，美俄中召開三國會議的照片。以「APEC、Trump、Xi、Putin」等關鍵字搜尋美聯社、等國際通訊社的影音庫，可以找到 3 人出席會議的影像紀錄，不過，，推測網傳圖片可能並非真實畫面。MyGoPen 將網傳圖中標示「2026」的部分交由多款影像工具檢測。Hive Moderation 與 Sightengine 均判為疑似 AI 影像，這些分數僅供輔助；原稿附的 SynthID 驗證結果則顯示，。總結來說，網傳圖片是 AI 生成影像，並非美中俄元首在 APEC 峰會的真實畫面。
 
 根據現有的公開畫面會發現，3 人除了一起走向背板、在背板前拍照，以及圓桌會議開會的畫面，並沒有三人併排坐的合照
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhl-Y0wqWaKNYt6OZ8hTWhKH7smd28qeV0hQr497X-WQlY9hvYbobrF-Y5TXgJC3PRlVSTBPJNdTL1zxfWHuo_uDEFM75B-iCqj4z3EOT8DH8OlVMsyHsfCiU8cpLLTxnw6-r2jS6b5It8sO_Bo9icCJl1zvf95N_CzSzTC5swwiRDHDzO-OI8SqZyqOB8%2Fs1600%2Fclipboard.jpeg&q=75)
+![通訊社圖庫所示的三人行進、合照及圓桌會議畫面](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhl-Y0wqWaKNYt6OZ8hTWhKH7smd28qeV0hQr497X-WQlY9hvYbobrF-Y5TXgJC3PRlVSTBPJNdTL1zxfWHuo_uDEFM75B-iCqj4z3EOT8DH8OlVMsyHsfCiU8cpLLTxnw6-r2jS6b5It8sO_Bo9icCJl1zvf95N_CzSzTC5swwiRDHDzO-OI8SqZyqOB8%2Fs1600%2Fclipboard.jpeg&q=75)
 
 該影像曾以 OpenAI 的工具生成或編輯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh-y1CzbvTwyL2rRx6mot7CgOtpfD6iVDgZJzfG9fvDmOuIV-cyB35kdcsfPRthW9FNh4Nl2DAkCp5XExxfwGsVPmnvAe-ZV1OtZ5KXaaKbU1EPXqYVrgn5OadDHHOtBUHgCwUG3LmSig4svfDqQOnnO1bH7apeYgYmHgC60JCvxUOquDMx202AwkHiwCY%2Fs1600%2Fclipboard.jpeg&q=75)
+![影像偵測分數與 SynthID 浮水印驗證結果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh-y1CzbvTwyL2rRx6mot7CgOtpfD6iVDgZJzfG9fvDmOuIV-cyB35kdcsfPRthW9FNh4Nl2DAkCp5XExxfwGsVPmnvAe-ZV1OtZ5KXaaKbU1EPXqYVrgn5OadDHHOtBUHgCwUG3LmSig4svfDqQOnnO1bH7apeYgYmHgC60JCvxUOquDMx202AwkHiwCY%2Fs1600%2Fclipboard.jpeg&q=75)
 
 Second World War: Yalta Conference 1945
 
@@ -989,7 +989,7 @@ China: Chinese President Xi holds China-Russia-US summit with Putin, Trump in Ch
 
 普丁是不是被習近平羞辱了？ 普丁的臉色變了.....友誼的小船説翻就翻？兩個人尷尬的樣子。 天哪，我還以為是深度偽造的呢。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi5h1f-w_-5kI3QlWnLvuOBr-mAFdMR5z6U57hTcj2-HpTe4tlPjkyXvA6_0dX4mKgBZFaQXgFMP3sgPBLzmhycOWqmRfyZ8CyRWbjLNzABJzZW3mGyw08yihOgEACWAUH1RPYW-r1gVTeUDHhHRsX3LtlS-sc6RPfEnFAAsAEBWvx_3W36l07KZI9WfVE%2Fs1600%2Fimage.jpeg&q=75)
+![網傳習近平與普丁影片擷圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi5h1f-w_-5kI3QlWnLvuOBr-mAFdMR5z6U57hTcj2-HpTe4tlPjkyXvA6_0dX4mKgBZFaQXgFMP3sgPBLzmhycOWqmRfyZ8CyRWbjLNzABJzZW3mGyw08yihOgEACWAUH1RPYW-r1gVTeUDHhHRsX3LtlS-sc6RPfEnFAAsAEBWvx_3W36l07KZI9WfVE%2Fs1600%2Fimage.jpeg&q=75)
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳片段在 Facebook、Threads、X 等社群平台皆有出現，影片左上角有浮水印「@Av8r07」，以此進行關鍵字搜索，可以找到同名的 X 用戶，他在 2026 年 11 月 19 日發布的（Cold as Ice…），所附影片經檢視後，確認即為網傳影片原始出處。 在個人簡介有註明自己是「諷刺無俚頭貼文者」（Satire Shitposter），發布的影片幾乎都是 AI 生成的迷因影片，可以得知網傳影片有大概率並非真實情況。 以「Putin、Xi、meet」等關鍵字進行搜索，可以找到法新社（AFP）於 2026 年 11 月 18 日在官方 YouTube 頻道，。 進一步反搜後，可以找到俄羅斯外交部於 2026 年 8 月 31 日在 ，提到普丁與習近平在吉爾吉斯首都比什凱克（Bishkek）舉行雙邊會談，所附影片經檢視後，確認與網傳影片為同一場景，由此可知，。 總結來說，網傳影片出自普丁與習近平於 8 月 31 日召開的雙邊會議，再利用 AI 技術，生成兩人不握手的影像，並非真實畫面，網傳訊息不正確。
 
@@ -1025,7 +1025,7 @@ Xi expects stronger foundation, brighter future for China-Russia ties
 
 突破盲腸，厚顏萊爾真的是丟臉丟到國外去，希望他提早結業，不想再忍
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhRn2zTd6KDD9EwjBHrVWU3B1oNNu22R24kIL3FZe1GtK5IKBAfgj-X1AhQ7Ei-ELSaaXJPAMInYh9Kb4u4QtmKoDNfl1o23-C1NaC1v-oNdgY-4Gdc2idUBYTFyxQwTMP1-Lm3aWSXku-GQaQAz7VX6oBLr4wKLZ8qneFFiyxiuoIgO0Zfe1_uRxjMX4A%2Fs1600%2Fimage.jpeg&q=75)
+![網傳川普受訪片段擷圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhRn2zTd6KDD9EwjBHrVWU3B1oNNu22R24kIL3FZe1GtK5IKBAfgj-X1AhQ7Ei-ELSaaXJPAMInYh9Kb4u4QtmKoDNfl1o23-C1NaC1v-oNdgY-4Gdc2idUBYTFyxQwTMP1-Lm3aWSXku-GQaQAz7VX6oBLr4wKLZ8qneFFiyxiuoIgO0Zfe1_uRxjMX4A%2Fs1600%2Fimage.jpeg&q=75)
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖片主要在 X 平台流傳，內容聲稱美國總統川普在中國參加完 APEC 峰會後，回到美國接受媒體專訪，除了盛讚中國強大，也批評台灣總統賴清德無知。 檢視相似的圖片搜尋結果，發現網傳圖片出自美國福斯新聞（FOX News）於 2026 年 5 月 16 日在官方 YouTube 頻道，這是福斯新聞主播部萊特拜爾（Bret Baier）於 15 日對川普進行 30 分鐘專訪的片段，由此可知，。 根據 ，整場專訪雙方提到「Taiwan」的地方共有 13 處。網傳擷圖的字幕顯示，川普訪問時表示「他們有一個什麼都不懂的總統」，不過檢視整段訪問，，所有與台灣相關的訪問片段翻譯，可參考。中共外交部於 2026 年 11 月 19 日，提到習近平與川普會面，後半段出現「美国不支持“台独”」（The United States does not support “Taiwan Independence.”）的文字，被部分媒體解讀為「川普表示不支持台獨」。 不過，檢視川普在這次 APEC 峰會的成果，無論是 11 月 19 日發布的（U.S.-Russia-China Heads of State Declaration toward Peace）、11 月 20 日白宮發布的，還是 11 月 22 日由他本人主持的，都沒有提到與台灣統獨相關的議題。 上述可知，；「美國不支持台獨」變成「川普不支持台獨」，是部分社群平台上的解釋，川普近期並沒有發表這項言論。總結來說，網傳擷圖是川普在 2026 年 5 月的專訪片段，他在 APEC 峰會期間與會後，都沒有提到與台灣總統相關的內容，網傳訊息不正確。
 

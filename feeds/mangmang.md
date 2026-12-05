@@ -3491,7 +3491,7 @@ Riot grrrl文化之所以能活跃多年、不断更新，是因为其不仅强�
 
 过去十年间，简中网络关于“暴女运动”的内容逐渐增加，各种音乐和文化媒体都开始翻译暴女的历史、搬运暴女乐队的演出视频，出现了更多的本土化暴女创作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21UbDF%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F92eda822-9289-4b98-a463-2d6be412d9f5_292x400.jpeg&q=75)
+![ファイル:Guazaihezishang 13.jpg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21UbDF%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F92eda822-9289-4b98-a463-2d6be412d9f5_292x400.jpeg&q=75)
 
 暴女文化启发了很多人对“女权+摇滚”的想法。在本文的受访者里，有人表示是观看了暴女纪录片后开始自己的行动，但也有人是先开始在摇滚乐领域进行女权主义的实践，之后才接触暴女文化，再借助这个文化脉络，让关注者更容易理解自己在做的事情。
 
@@ -5609,7 +5609,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 《莽莽》希望以此篇报道推动年轻世代行动者对不同世代的活动人士的关注，也在此提出某种愿景：不同世代、不同议题下的抗争者彼此能有更多对话，彼此相互关注对方的议题。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dkoq%21%2Cw_140%2Ch_140%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F39a1747e-f80e-4352-b40e-dfc6bee3ef19_1080x720.jpeg&q=75)
+![一个延长的709: “律师的律师”李昱函的执着与不屈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dkoq%21%2Cw_140%2Ch_140%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F39a1747e-f80e-4352-b40e-dfc6bee3ef19_1080x720.jpeg&q=75)
 
 > 原文出處：[特别面孔｜编辑手记：一个延长的709: “律师的律师”李昱函的执着与不屈](https://read.mangmang.run/p/709-9d8)｜授權：CC BY-NC-ND 2.0
 
@@ -5905,7 +5905,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 我相信，很多人在那两天的情绪都非常激动。社交媒体的广泛应用使得全世界的突发新闻都进入了多角度现场直播模式，在推特和 Instagram 上面海量的图片视频冲击着我的大脑。 中国人，这个我以为我最熟悉的族群，以我最没有想到的样式呈现出了我最希望看到的团结、勇气和不屈的精神——当然也喊出了我做梦都没有想到的口号。 在迷迷糊糊睡了几个小时之后，白纸革命这个名称已经遍传各大社交媒体——甚至包括中国那些接受严格审查的APP。在持续的亢奋中，我一边继续刷手机，生怕错过什么重大时刻，一边将自己各个社交媒体、头像都改为白纸革命的标志。到了傍晚，德国一台最重要的新闻节目 Tagesschau 在头条报道了中国爆发的抗议运动之后，我就收到了一位关系非常亲密的同事发来的信息:“我太喜欢你的新头像了”。沉浸在兴奋中的我看到之后就不假思索地给她打了电话，在挂完电话之后，我突然意识到我们之间这次谈话完全没有重复过往的那种模式。这一次我没有把自己当作旁观者或者评论者；这是我参与的活动，是属于我的抗议，是我的政治表达。我并非被指定成为某一个角色，而是自己选择成为了其中一份子。而我的同事，也没有将我当作一个“中国问题专家”来期待我表明自己的立场；相反，我能感受到我是她的朋友，而她在尽力支持她的朋友。我突然发现我原来可以选择成为“中国人”和被他人指定为“中国人”，是完全不一样的感受。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21mesp%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff117c8dd-2cc3-4338-a105-7f02497379e6_768x432.jpeg&q=75)
+![Proteste gegen harten Null-Covid-Kurs in China richten sich auch gegen die Regierung | tagesschau.de](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21mesp%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff117c8dd-2cc3-4338-a105-7f02497379e6_768x432.jpeg&q=75)
 
 其实那天晚上我更多的情绪还是兴奋和激动，我还想着要让更多的同事看到中国发生的事情。虽然 ta 们肯定都通过媒体知道中国爆发了前所未有的抗议活动，但我这次是真的想要给ta们一个“真切的”感受。于是我打印了几张抗议的图片，用二维码制作了相关信息，第二天一上班就贴在了我的个人储物柜上。让我感到高兴和安慰的是，很快我的储物柜上就出现了同事们贴的纸条，传递了ta们对我和“我们”的支持，更有一位同事在数天之后悄悄地将 ta 从台湾二二八纪念馆带回来的写有“民主”二字的小书签放在了我办公桌上。那几天我和关系比较近的同事们聊了很多关于抗议的事情，也聊了很多有关中国的事情，包括德国企业在中国人权问题上迄今为止仍然在扮演的不光彩角色。我渐渐发现如果接受我中国人的身份，为德国社会带来我自己的经验和视角，我反而能够更好地在这个社会中找到属于我的价值。
 
