@@ -4,10 +4,8 @@
     <title>ABC 中文（澳洲廣播公司）（轉載 feed）</title>
     <link>https://www.abc.net.au/news/chinese</link>
     <description>ABC 中文（澳洲廣播公司） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）</description>
-    <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>rss_sources pipeline</generator>
     <language>zh-Hant</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:59:26 +0000</lastBuildDate>
     <item>
       <title>金正恩盛赞习近平 北京对朝鲜核问题“避而不谈”</title>
       <link>https://www.abc.net.au/chinese/2026-12-03/xi-jinping-kim-jong-un-meeting-key-takeaways/107452696</link>
