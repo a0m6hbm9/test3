@@ -133,3 +133,23 @@
 🗂️ 12-05 05:36:35 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 05:36:35 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 05:36:35 │ 完成：50 篇文章，共用 69.1 秒
+🚀 12-05 06:15:47 │ 澳廣視 TDM 新聞（澳門廣播電視股份有限公司） 轉載器啟動（最多 50 篇，逾時 30 秒）
+📡 12-05 06:15:50 │ TDM API 共取得 74 篇文章（3 頁）
+✅ 12-05 06:15:50 │ 共取得 50 篇文章
+🧵 12-05 06:15:50 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 06:16:16 │ 圖片優化完成：共 77 張，77 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 06:16:16 │ 已寫入 /home/runner/work/test3/test3/feeds/tdm.xml（123925 bytes）
+💾 12-05 06:16:16 │ 已寫入 /home/runner/work/test3/test3/feeds/tdm.md（74964 bytes）
+📊 12-05 06:16:16 │ 圖片 77 張：原始 52.47 MB → 最終 3.84 MB，總共慳咗 48.63 MB（92.7%）
+📊 12-05 06:16:16 │ q=75 : 73 張（94.81%）
+📊 12-05 06:16:16 │ q=70 : 2 張（2.60%）
+📊 12-05 06:16:16 │ q=65 : 1 張（1.30%）
+📊 12-05 06:16:16 │ q=45 : 1 張（1.30%）
+ℹ️ 12-05 06:16:16 │ 非預設品質（非 q=75）圖片：共 4 張
+   12-05 06:16:16 │ #1 國際馬拉松嘉年華一連2日舉行 ─ q=70 ─ 98.7 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ba0e9cd526deb2041a7f3bd01e8ef96.jpg&q=70
+   12-05 06:16:16 │ #2 國際馬拉松嘉年華一連2日舉行 ─ q=70 ─ 96.7 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F48b3d2a7d0a218d74a5d1986fcb5e011.jpg&q=70
+   12-05 06:16:16 │ #3 國際馬拉松嘉年華一連2日舉行 ─ q=65 ─ 98.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3cb9c3ea1f75dda84446cd4ebacf6296.jpg&q=65
+   12-05 06:16:16 │ #4 近輕軌海洋站私家車撞石壆1傷 ─ q=45 ─ 98.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5162bbf9adae340d968e2ce3d7b4043f.jpg&q=45
+🗂️ 12-05 06:16:16 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 06:16:16 │ HTTP 快取：條件式 revalidate 0 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 06:16:16 │ 完成：50 篇文章，共用 29.4 秒
