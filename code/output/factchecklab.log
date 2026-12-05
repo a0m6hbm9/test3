@@ -800,3 +800,26 @@
 🗂️ 12-05 04:02:05 │ 狀態 DB 已更新：15 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 04:02:05 │ HTTP 快取：條件式 revalidate 17 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 04:02:05 │ 完成：15 篇文章，共用 20.7 秒
+🚀 12-05 05:18:50 │ Factcheck Lab 事實查核實驗室 轉載器啟動（最多 50 篇，逾時 25 秒）
+📡 12-05 05:18:51 │ sitemap 共搵到 0 篇文章（用咗 1 個 sitemap 檔）
+⚠️ 12-05 05:18:51 │ sitemap 抓唔到任何文章，改用 RSS 後備：https://www.factchecklab.org/rss/
+ℹ️ 12-05 05:18:52 │ RSS 後備搵到 15 篇文章
+✅ 12-05 05:18:52 │ 共取得 15 篇文章
+🧵 12-05 05:18:52 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 05:19:08 │ 圖片優化完成：共 100 張，99 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 05:19:08 │ 已寫入 /home/runner/work/test3/test3/feeds/factchecklab.xml（108736 bytes）
+💾 12-05 05:19:08 │ 已寫入 /home/runner/work/test3/test3/feeds/factchecklab.md（84710 bytes）
+📊 12-05 05:19:08 │ 圖片 99 張：原始 54.57 MB → 最終 3.97 MB，總共慳咗 50.60 MB（92.7%）
+📊 12-05 05:19:08 │ q=75 : 96 張（96.97%）
+📊 12-05 05:19:08 │ q=70 : 1 張（1.01%）
+📊 12-05 05:19:08 │ q=60 : 1 張（1.01%）
+📊 12-05 05:19:08 │ q=55 : 1 張（1.01%）
+ℹ️ 12-05 05:19:08 │ 非預設品質（非 q=75）圖片：共 3 張
+   12-05 05:19:08 │ #1 網傳圖片宣稱德州「97個縣的選民數超過實際成年公民總數」與官方數據推算結果不符 ─ q=60 ─ 96.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60
+   12-05 05:19:08 │ #2 網傳帖文稱「波蘭爆發大規模抗議」惟挪用2017年舊片｜Factcheck Lab ─ q=70 ─ 100.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---8.png&q=70
+   12-05 05:19:08 │ #3 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab ─ q=55 ─ 98.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55
+⚠️ 12-05 05:19:08 │ 圖片失敗：共 1 張
+⚠️ 12-05 05:19:08 │ #1 氣候、健康與科學新聞報導入門新手包 ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ffinance.mingpao.com%2Ffin%2Fdaily%2Fimage%2Ffinance_logo_512.png
+🗂️ 12-05 05:19:08 │ 狀態 DB 已更新：15 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 05:19:08 │ HTTP 快取：條件式 revalidate 17 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 05:19:08 │ 完成：15 篇文章，共用 18.6 秒
