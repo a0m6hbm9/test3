@@ -4,7 +4,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 中文 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人嘅電視牌照費（licence fee）公幣資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-05 02:08 UTC
+- 最新文章時間：2026-12-05 00:14 UTC
 
 ## [調查：越來越多非洲年輕人欲赴中國留學就業 - BBC News 中文](https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss)
 
