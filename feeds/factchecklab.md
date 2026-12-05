@@ -211,68 +211,6 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 
 
 ---
-## [網傳AOC稱「共和黨人試圖通過只允許美國公民投票來操縱選舉」為虛構言論](https://www.factchecklab.org/20260730-2/)
-
-*2026-07-30*
-
-社交媒體流傳帖文，宣稱美國眾議員AOC表示「共和黨人試圖通過只允許美國公民投票來操縱選舉」，惟有關說法純屬虛構。
-
-2026年7月22日，Threads用戶「Bing Zhang」發佈帖文，宣稱美國民主黨眾議員奧卡西奧·科爾特斯（Alexandria Ocasio-Cortez，簡稱為AOC）表示「共和黨人試圖通過只允許美國公民投票來操縱選舉」。帖文附上一張奧卡西奧·科爾特斯的照片，配上該句言論的英語版本並註明出自她。 [1] 翌日，Threads用戶「Cha｜ money is coming」發佈相同圖片。 [2] 兩則帖文共獲得1,514個讚好、282個留言、347次分享及逾4.6萬次瀏覽。
-
-Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上圖片。帖文獲2,388個讚好及139次分享。由於該用戶的留言設定，Facebook未有直接顯示留言數量，經人手點算，該帖文共有46個留言。 [3]
-
-7月21日，X（前稱Twitter）用戶「桃花岛主(Lucky) 」發佈相同宣稱及圖片，帖文獲得689個讚好、299個留言、143次分享及4.8萬次瀏覽。 [4]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-101bio.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-aninraelccc.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook----.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX------Lucky-.png&q=75)
-
-圖1-4：Threads用戶「Bing Zhang」、「Cha｜ money is coming」 、Facebook用戶「張原禎」及X用戶「桃花岛主(Lucky) 」帖文截圖。
-
-在Google搜尋網傳圖片中的句子並檢視新聞結果，並未發現任何顯示奧卡西奧·科爾特斯曾發表有關言論的報導。 [5] 結果中包含大量社交媒體帖文，可見在X、Instagram及Facebook上均有獲認證用戶的帖文顯示相同宣稱，並配上不同照片。這些帖文最早發佈於2026年4月，合共獲得近40萬個讚好及逾3萬次分享。 [6-8]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX-LarryJones.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-patrickwcutler_official.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-Terrence-K-Williams.png&q=75)
-
-圖5-7：X用戶「🇺🇸 Larry 🇺🇸」、Instagram用戶「Patrick W. Cutler」及Facebook用戶「Terrence K Williams」帖文截圖。
-
-上述搜尋結果當中亦包含事實查核機構Snopes於2026年4月24日發佈的查核報告。該報告指出當時社交媒體流傳帖文， 錯誤宣稱 奧卡西奧·科爾特斯表示「共和黨人試圖通過只允許美國公民投票來操縱選舉」。Snopes搜尋了奧卡西奧·科爾特的名字及網傳言論，並未發現任何可靠的新聞報導、影片或新聞稿記錄她曾發表類似說法。 [9]
-
-另外，Snopes的查核報告指出奧卡西奧·科爾特在2023年曾於國會辦論中，反對共和黨阻止美國首都哥倫比亞特區（District of Columbia）議會通過新例，容許非公民在該區的地區選舉投票。然而她的立場為哥倫比亞特區議會有權作出相關決定而不受國會干預，而非支持非公民投票或認為只容許公民投票屬「操縱選舉」。該法案在美國參議院未獲通過，哥倫比亞特區成為美國少數容許非公民在地區選擇（而非聯邦或州選舉）投票的地區。 [10]
-
-在「Bing Zhang」的帖文下，有用戶向Meta AI查詢奧卡西奧·科爾特是否曾說過網傳言論，Meta AI指該言論為「在社群平台流傳的虛假引用」，並指說法源自諷刺網站「Genesius Times」的迷因圖。 [11] 在Google搜尋「Genesius Times AOC republican voting」即可找到相關網頁，網頁最上方紅底白字「Genesius Times」下亦註明是「全球最可靠的假新聞來源」（The Most Reliable Source of Fake News on the Planet），顯示「Genesius Times」為諷刺新聞網站，非真實消息來源。 [12]
-
-不過，該網站顯示的文章發佈時間為2026年5月12日，該網站的Facebook專頁相關帖文、Instagram帖文亦在同一日發佈，遲於2026年4月在社交媒體流傳的圖片、帖文。 [13,14] 由此可推論 該說法並非源自「Genesius Times」 。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-Meta-AI.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FGenesius-Times.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-Genesius-Times.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-genesiustimes.png&q=75)
-
-圖8-11：Threads用戶「meta.ai」帖文、「Genesius Times」網頁、Facebook專頁帖文及Instagram帳戶帖文截圖。
-
-2026年7月，社交媒體流傳中文帖文，宣稱美國眾議員奧卡西奧·科爾特斯（Alexandria Ocasio-Cortez，簡稱為AOC）表示「共和黨人試圖通過只允許美國公民投票來操縱選舉」。
-
-有關帖文沒有提供消息來源，搜尋附圖中的英文句子，並無任何資料顯示奧卡西奧·科爾特斯曾發表有關言論。
-
-類似的英語帖文於2026年4月已經流傳，事實查核機構Snopes亦判斷說法錯誤。
-
-在Threads上，Meta AI指說法源自諷刺網站「Genesius Times」，惟該網站相關文章、帖文均較遲發佈，並非源頭。
-
-> 原文出處：[網傳AOC稱「共和黨人試圖通過只允許美國公民投票來操縱選舉」為虛構言論](https://www.factchecklab.org/20260730-2/)｜授權：CC BY-ND 4.0
-
-
----
 ## [網傳帖文稱「民主黨支持者在聚會中感到怪異」，惟挪用索馬里獨立慶祝活動影片](https://www.factchecklab.org/20261121-2/)
 
 *2026-11-20*
@@ -611,58 +549,6 @@ Facebook專頁「萬年東海模型玩具」於10月31日發佈相同圖片並�
 
 
 ---
-## [帖文宣稱「美司法部長指若起訴艾普斯坦案所有涉案者，司法系統將崩潰」並無根據](https://www.factchecklab.org/20260223/)
-
-*2026-02-23*
-
-社交媒體流傳帖文，宣稱美司法部長邦迪表示起訴艾普斯坦案所有涉案人員會令司法系統崩潰，惟並無證據顯示邦迪曾發表有關言論。
-
-2019年7月，美國富商艾普斯坦（Jeffrey Epstein）因未成年人性交易案而被捕，8月於獄中死亡，屍檢結果判定為自殺但疑點重重。 [1] 2026年1月30日，美國政府公開最新一批相關文件，其中包括逾300萬頁文件、18萬張圖像和2000段影片，內容有艾普斯坦與多位知名人士之間的電子郵件，引發全球熱議。 [2]
-
-2026年2月12日，Threads用戶「jeffrey_epstein.chinese」發佈帖文宣稱美國司法部長邦迪（Pam Bondi，帖文僅稱之為「佛羅裡達州前總檢察長」）表示如果全面起訴艾普斯坦案檔案中所有人，可能會導致整個司法系統崩潰，並貼出一張邦迪出席新聞發佈會的圖片，圖中文字與帖文宣稱相同。同日，「jeffrey_epstein.chinese」亦在其Instagram帳戶發佈相同內容。兩則帖文合計獲得171個讚好、21個留言、57次轉發分享以及9,423次瀏覽。 [3,4]
-
-次日，Threads用戶「sam_navy_021」貼出相同圖片，並表示處理艾普斯坦案的所有涉案官員並不困難。帖文獲得7個讚好、2個留言、1次轉發分享以及132次瀏覽。 [5]
-
-相同說法在Facebook亦有流傳。2月10日，Facebook用戶「蔣終政」發佈帖文，同樣宣稱邦迪表示全面起訴艾普斯坦案所有涉案者會導致整個司法系統崩潰，並貼出圖片。該圖片與「jeffrey_epstein.chinese」發佈圖片不同，圖中邦迪坐在右邊回答問題，美國總統特朗普（Donald Trump）雙手抱胸坐在左邊看向邦迪，圖中文字與帖文宣稱相同。「蔣終政」的帖文獲得81個讚好、16個留言、18次轉發分享以及約10萬次瀏覽。 [6]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-2.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-3.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-4.png&q=75)
-
-圖1-4：Threads用戶「jeffrey_epstein.chinese」、Instagram用戶「jeffrey_epstein.chinese」、Threads用戶「sam_navy_021」及Facebook用戶「蔣終政」帖文截圖。
-
-上述帖文均未提及說法及圖片來源。在Google逆向搜尋「jeffrey_epstein.chinese」發佈圖片中間部分，可找到《CBS》新聞2025年11月20日發佈在其YouTube頻道的影片。對比發現，影片中邦迪的髮型、衣著以及其身後司法部副部長布蘭奇（Todd Blanche）的髮型、衣著皆與網傳圖片中一致。影片中聯邦調查局局長帕特爾（Kash Pate）的灰色西裝上衣也與圖片中邦迪右後側露出的灰色西裝上衣一致。 [7]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-5.png&q=75)
-
-在美國司法部網站可找到該場新聞發佈會完整影片紀錄。 [8,9] 根據影片，此次新聞發佈會主題是前加拿大奧運選手韋丁（Ryan James Wedding）的跨國販毒案。影片23分45秒起，記者接連就艾普斯坦案提問，邦迪四度回答，就艾普斯坦案司法部會繼續依法行事，並保持最大程度的透明度，同時將永遠鼓勵所有受害者站出來。在整個發佈會中，邦迪並沒有表示「全面起訴艾普斯坦案涉案人員會令司法系統崩潰」。 [10-14]
-
-在Google逆向搜尋「蔣終政」發佈圖片，可找到圖庫網站Getty Images的照片。對比這兩張圖片，可發現邦迪的衣著、姿勢以及特朗普的衣著、姿勢、表情一致。 [15]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-6.jpg&q=75)
-
-在Google搜尋「February 22, 2018 school safety Bondi」，可找到美國國家檔案和記錄管理局（National Archives and Records Administration）網站存檔的此次會議的文字紀錄。查看紀錄，可發現該次會議沒有提及艾普斯坦案。 [16]
-
-在Google搜尋「Bondi Epstein System Collapse」並將時間限制在2019年7月1日至2026年2月10日，沒有發現支持說法的新聞報導。 [17] 搜尋結果中包含事實查核機構Snopes的查核報告，同樣未發現任何證據顯示邦迪曾發表有關言論。 [a] Snopes亦透過電郵向美國司法部查詢，並獲回覆指網傳說法為捏造。 [18]
-
-綜上所述，網傳說法並無根據，配圖源自無關新聞發佈會及會議。
-
-2026年2月，社交媒體流傳帖文，宣稱美司法部長邦迪表示起訴艾普斯坦案所有涉案人員會「令司法系統崩潰」。
-
-經查證，在網傳圖片中的新聞發佈會及會議中，邦迪並無發表有關言論，亦沒有報導顯示邦迪曾在其他場合作類似宣稱。
-
-綜合證據判斷，網傳說法並無根據，配圖源自無關事件。
-
-a. 原文「同樣未發現任何證據顯示拜迪曾發表有關言論」將「邦迪」誤寫成「拜迪」，現已更正。（更新時間：2026-02-24 13:16）
-
-> 原文出處：[帖文宣稱「美司法部長指若起訴艾普斯坦案所有涉案者，司法系統將崩潰」並無根據](https://www.factchecklab.org/20260223/)｜授權：CC BY-ND 4.0
-
-
----
 ## [網傳「男子因澳洲議員對巴勒斯坦支持不足施襲」說法並無根據，犯案動機仍在調查中](https://www.factchecklab.org/20261031/)
 
 *2026-10-31*
@@ -907,242 +793,6 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 
 
 ---
-## [網傳「彌敦道改用電子街名牌」圖片為AI生成｜Factcheck Lab 事實查核實驗室](https://www.factchecklab.org/20251129/)
-
-*2025-11-29*
-
-2025年11月，社交媒體上流傳AI生成圖片，顯示彌敦道的街名牌變為螢幕，並非真實畫面。
-
-2025年11月24日，Facebook用戶「Charles Ng」於群組「全港店舖執笠結業消息 關注組☠️🏦🥜 禁off topic (分流/後備免批版店舖/ 餐廳/ 零售/ 小店/ 大集團)  」發佈一張街景圖片，當中顯示的彌敦道街名牌為螢幕，並附上一句「全港將改用電子拼幕街道牌？？？？？」。有用戶留言批評街名牌毋需使用高科技、更換沒有必要以及多餘等，並獲得多個「讚好」及其他表情反應。 [1,2] 同日用戶「Woo Whales」亦有轉載該帖文及圖片，並加上一句「內有什麼電子儀器？🤔」。 [3]
-
-上述兩則帖文共獲1,545個表情反應（以「哈哈」為主）、1,207個留言及88次分享。
-
-同日Threads用戶「Jeffrey KO」貼出「Charles Ng」的帖文截圖，並指政府又製造浪費，其後留言補充指圖片右下角有Google人工智能（AI）程式Gemini的標誌，未必是真實照片，然後再留言稱其帖文作用為令市民提防使用AI生成圖片的詐騙。 [4]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2025%2F11%2FFacebook-Charles-Ng-----------------------off-topic----_-------_---_---_---_------.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2025%2F11%2FFacebook-Woo-Whales.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2025%2F11%2FThreads-kojf8441.png&q=75)
-
-圖1-3：Facebook用戶「Charles Ng」、「Woo Whales」及Threads用戶「Jeffrey KO」帖文。
-
-在Google逆向搜尋「Charles Ng」發佈的圖片，目前可見之最早出處為其帖文。
-
-該圖片除右下方出現Google Gemini標誌，顯示可能是以該工具生成外，亦有多個可疑之處。圖中粉紅色招牌顯示外型疑似「大鏡」的文字，惟放大檢視可見該疑似「鏡」字實際上並非漢字（見圖4）。同一招牌下方數字「0760-3012」亦非香港電話號碼，意義不明，在Google搜尋僅可找到同一圖片，未見其他街景照片。 [5] 圖片背景另一緣框招牌可隱約見到橙字「蔡興記大廳」（首字或為「茶」），惟在Google搜尋並未發現同名商鋪。 [6]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2025%2F11%2Fcrop.jpg&q=75)
-
-圖片顯示的街名牌位於彌敦道200至212號。在Google地圖搜尋「彌敦道 200」並使用街景服務檢視可見，最接近門牌號數的街名牌位於近彌敦道與柯士甸道交界，該街名牌標示彌敦道178至190號及192至212號，相鄰街名牌則標示彌敦道192至212號及216至252號，均與網傳圖片僅顯示一個方向為200至212號有別。 [7,8]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2025%2F11%2FGoogle-Maps-Nathan-Road-1.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2025%2F11%2FGoogle-Maps-Nathan-Road-2.jpg&q=75)
-
-圖5-6：Google地圖街景服務截圖。
-
-在Google地圖使用街景服務檢視於彌敦道200至202號位置、如網傳圖片般背對212號方向可見，前方右邊為尖沙咀分區警署，周圍的建築物與網傳圖片有顯著分別。 [9]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2025%2F11%2FGoogle-Maps-Nathan-Road-3.jpg&q=75)
-
-圖片流傳後，《香港01》的相關報導提到，路政署回覆查詢時表示「過往及現時從沒有在彌敦道安裝及使用電子螢幕街道名牌，亦沒有計劃在彌敦道或其他路段試行或推行」，以及曾派員到現場視察，並未發現有關街名牌。報導亦附上路政署提供的照片，顯示上文提及的彌敦道街名牌。 [10]
-
-2025年11月，社交媒體上流傳圖片，顯示彌敦道的街名牌變為螢幕。
-
-該圖片右下方出現Google Gemini標誌，顯示可能以人工智能生成。而且圖中顯示的招牌文字亦有可疑之處，包括現實中並無相關店鋪資料。
-
-翻查Google地圖，網傳圖片中的街名牌號碼、附近建築物均與現實不符。
-
-路政署回覆傳媒查詢時提到，從未於彌敦道安裝電子螢幕街道名牌，並曾派員到現場視察，未發現有關街名牌。
-
-綜合以上資料判斷，網傳圖片以人工智能生成，並非真實照片。
-
-> 原文出處：[網傳「彌敦道改用電子街名牌」圖片為AI生成｜Factcheck Lab 事實查核實驗室](https://www.factchecklab.org/20251129/)｜授權：CC BY-ND 4.0
-
-
----
-## [網傳「女子在天安門前揮中華民國旗被捕」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260121/)
-
-*2026-01-21*
-
-社交媒體流傳一名女子在天安門揮中華民國旗後被捕的影片，惟影片屬AI生成。
-
-2026年1月5日，Threads用戶「gotham7291」發佈一段影片及兩張圖片，影片及圖片均為翻攝自螢幕畫面。影片中一名女子在天安門廣場揮舞中華民國國旗並高呼「台灣不是中國的，台灣萬歲。你們聽到了嗎？台灣是自由的」，隨後被兩名公安帶走。圖片則為拍攝X用戶「Lujun Quan」帖文的照片。帖文合計獲得1萬個表情反應、610個留言、662次轉發分享以及約38萬次查看。 [1]
-
-查看X用戶「Lujun Quan」的主頁，可找到與「gotham7291」發佈照片中內容一致的帖文。該帖文於2026年1月3日發佈，宣稱有人在天安門廣場高呼「台灣不是中國的，台灣萬歲」後被帶走，並附上「gotham7291」所拍攝的影片。「Lujun Quan」的帖文合計獲得6,287個表情反應、1,065個留言、1,388次轉發分享、475次收藏以及113.9萬次查看。 [2]
-
-影片亦有在其他社交媒體流傳。2025年1月3日，Facebook用戶「Thanh Ha」在群組「我哋真係好撚鍾意香港2.0」發佈相同影片，獲得292個讚好、68個留言、16次分享以及1,200次觀看。 [3]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-1-Threads---gotham7291-.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-2-X---Lujun-Quan-.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-3-Facebook---Thanh-Ha-.png&q=75)
-
-圖1-3：Threads用戶「gotham7291」、X用戶「Lujun Quan」及Facebook用戶「Thanh Ha」帖文截圖。
-
-在Google逆向搜尋上述影片截圖，可見的影片最早發佈者為X用戶「Lujun Quan」，發佈時間為2026年1月3日上午5點。 [4]
-
-查看影片，可發現影片中存在不合理之處，例如影片第5秒起，女子手中的旗幟與旗桿在兩名公安捉住她轉身一圈後憑空消失（見圖4），周圍的人群則全程靜止不動。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-4-------.jpg&q=75)
-
-在圖庫網站Getty Images搜尋「天安門」，可找到2025年11月5日發佈的天安門照片。照片顯示，天安門右邊的標語為「中华人民共和国万岁」和「世界人民大团结万岁」。 [5] 《路透社》（Reuters）於2025年12月4日拍攝的照片亦顯示相同標語。 [6]
-
-檢視影片中天安門右邊標語，雖然較為朦糊而無法確定具體文字，但根據上述照片，由左至右第二個字應為「界」，影片中的文字輪廓可見筆劃較少，並非「界」字；由左至右第三及四個字應為「人民」，影片中的文字輪廓可見筆劃較多，並非「人民」兩字（見圖5）。由此可判斷該標語與天安門現場有別。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-5-----.png&q=75)
-
-另外，在Google逆向搜尋上述影片截圖，可找到多段遊客在天安門前揮舞中華民國國旗的影片，例如Threads用戶「davd8964g」發佈的影片以及X用戶「Nationalist_R.O.C」發佈的影片（見圖6及圖7）。 [7,8]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-6-Threads---davd8964g-.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-7-X---Nationalist_R.O.C---.png&q=75)
-
-圖6-7：Threads用戶「davd8964g」及X用戶「Nationalist_R.O.C」帖文截圖。
-
-Threads用戶「davd8964g」的影片存在不合理之處。影片背景中，天安門左邊標語，由左至右第一個字應為「中」，雖然影片中的文字較為朦糊，但輪廓可見筆劃較多，並非「中」字；第二個字應為「华」，影片中第二個字下半部分文字輪廓不是「十」，並非「华」字（見圖8）。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-8-----.png&q=75)
-
-X用戶「Nationalist_R.O.C」發佈的影片中有OpenAI旗下影音生成模型及社交媒體Sora的浮水印。而且，影片背景中天安門左邊標語，由左至右第一及第二個字輪廓也與現場的「中华」不符（見圖9）。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-9-----.png&q=75)
-
-由此可判斷，這兩條影片中的標語與天安門現場有別，同樣並非真實畫面。
-
-社交媒體流傳一段影片，顯示一名女子在北京天安門廣場揮舞中華民國國旗後被捕。
-
-經查證，影片最早發佈者為X用戶「Lujun Quan」。網傳影片中存在不合理之處，例如女子手中的旗幟憑空消失，背景中天安門上的標語文字輪廓與實際不符。
-
-綜合證據判斷，網傳影片為AI生成短片，並非真實畫面。
-
-> 原文出處：[網傳「女子在天安門前揮中華民國旗被捕」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260121/)｜授權：CC BY-ND 4.0
-
-
----
-## [網傳「世界盃看台出現貌似希特拉觀眾」圖片經AI後製｜Factcheck Lab](https://www.factchecklab.org/20260629/)
-
-*2026-06-29*
-
-2026年世界盃期間，網上流傳一張圖片，顯示看台上一名貌似希特拉的觀眾。對比直播影片可見，該觀眾外貌被修改。
-
-2026年世界盃於6月12日開幕。 [1] 2026年6月15日，Facebook用戶「白影」於群組「地獄梗圖社 3.0」發佈一張直播圖片，圖中看台有一位貌似希特拉（Adolf Hitler）的觀眾手持德國國旗，左上角顯示2026年世界盃E組德國（GER）對庫拉索（CUW）的比賽計分板。 [2] 同日，Facebook用戶「江以諾」於群組「地獄梗圖社 2.0」發佈相同圖片，配文稱「把對手當猶太人踢？」。 [3] 以上帖文共獲得1535個讚好、112個回應及77次分享。
-
-Threads用戶「Shouki」於2026年6月15日發佈相同圖片，該帖文下方「第三方查證」標註指類似相片經過變造。有用戶留言透過標記詢問Meta的人工智能助手Meta AI圖中男子是誰，Meta AI表示男子是在模仿希特拉，圖片大概率為經合成的改圖，但稱世界盃還未開始比賽且庫拉索並不與德國同組。 [4,5]
-
-Threads用戶「衍生的整奇怪圖日常」於同日發佈相似圖片，惟圖片上方加上文字「好在大炒對方7:1 不然要去集中營集體洗澡了」。帖文共獲得逾6.9萬個讚好、379個留言、逾2.8萬次分享及111萬次檢視。 [6]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F1-1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F2-1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F3.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F4-2.png&q=75)
-
-圖1-4：Facebook用戶「白影」和「江以諾」、Threads用戶「Shouki」和「衍生的整奇怪圖日常」帖文截圖。
-
-網傳圖片中央顯示兩行白色浮水印文字，使用Google翻譯識別為希伯來文「חדשות בטחון מהשטח ללא צנזורה」，意為「來自現場未經審查的安全新聞」。 [7] 使用Google搜索可發現一個同名Telegram頻道，該頻道早前發佈的其他影像顯示相同浮水印，但並未發現相同的網傳圖片。 [8]
-
-查看國際足協（FIFA）官方網站的2026年世界盃賽事資料，世界盃E組德國對庫拉索的比賽於香港時間6月15日凌晨1時舉行，德國最終7:1擊敗庫拉索。 [9] 上文中的Meta AI帖文發佈於6月15日下午4時，當時比賽已經結束，Meta AI卻聲稱「世界盃2026還沒開打，而且CUW是庫拉索，並不在德國同組」（見圖3），與事實不符。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-2.png&q=75)
-
-在Google搜索關鍵詞「Germany Curacao FIFA 2026」，可發現《FOX體育頻道》（FOX Sports）6月15日發佈於YouTube的比賽片段。 [10] 影片第12分49秒處可見相同比賽計分板和觀眾人群，惟畫面中手持德國國旗的男子髮型及面部特徵不同。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-2.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.jpeg&q=75)
-
-圖6-7：YouTube頻道「FOX Sports」影片截圖和網傳圖片。
-
-將網傳圖片上傳至OpenAI和Google Gemini驗證。 [11,12] Gemini檢測結果顯示，這張圖片並非由Google AI產生，但無法排除圖片由其他公司的AI工具或影像編輯程式產生或修改的可能性。OpenAI結果則顯示偵測到SynthID浮水印，圖片為使用OpenAI工具生成。
-
-SynthID是一項不可見的浮水印技術，透過將浮水印直接嵌入AI生成的媒體中，藉此標記和辨識AI生成內容。 [13,14]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8-2.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.png&q=75)
-
-圖8-9：OpenAI和Google Gemini檢測結果截圖。
-
-使用Google翻譯理解德國黑森廣播公司（Hessischer Rundfunk）旗下的新聞網站《Hessenschau》報導，網傳圖片實際經AI修改，圖中面部經修改的男子名為Jan Weitzel。當日他帶著兒子觀看了德國的世界盃比賽，隨後卻發現改圖在網絡遭到廣泛傳播，他未成年兒子的面部卻清晰可見。目前他已在德國和美國對改圖製作者提起訴訟。 [15]
-
-《德國之聲》和《法新社》（AFP）均就相同發表事實查核報告。《德國之聲》判定網傳圖片經AI修改，《法新社》則判定該圖片經修改的諷刺內容，部分傳播這張虛假照片的賬號自稱是惡搞賬號。 [16,17]
-
-2026年世界盃於6月12日開幕。網絡流傳一張世界盃德國對庫拉索比賽的直播圖片，顯示看台出現貌似希特拉的觀眾手持德國國旗。
-
-翻查2026年6月15日比賽回顧片段可見，畫面中該男子髮型及面部特徵和網傳圖片不同。
-
-將網傳圖片上傳OpenAI檢測存在SynthID浮水印，圖片為使用OpenAI工具生成。
-
-圖中面部經修改的男子接受德國媒體採訪表示，目前已對改圖製作者提起訴訟。
-
-> 原文出處：[網傳「世界盃看台出現貌似希特拉觀眾」圖片經AI後製｜Factcheck Lab](https://www.factchecklab.org/20260629/)｜授權：CC BY-ND 4.0
-
-
----
-## [網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260920-2/)
-
-*2026-09-19*
-
-網傳帖文稱有一大群狗聚集於曾投餵流浪狗的獨居老人門前，惟有關圖片源自大量創作類似題材的TikTok用戶，圖片為AI生成，故事純屬虛構。
-
-2026年9月10日，Facebook用戶「Lầm Vĩnh Phúng」發佈帖文，宣稱一位經常投餵流浪狗的獨居老人離世後，其門外陸續有很多狗聚集。帖文附上一段監視器靜止畫面的影片，片中上半部分為一隻狗獨坐在房屋門前，下半部分為一大群狗在同一門前聚集，左上角顯示監視器日期為2024年11月2日。 [1]
-
-Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」亦發佈相似圖片作類似宣稱。 [2-4] 「Danny Chan」帖文說法略有分別，宣稱第一隻狗在老人健康惡化時出現，然後數百隻狗陸續聚集，最終救援人員趕到發現老人還活著。「Danny Chan」發佈圖片飽和度更高、顏色更鮮明，惟左上角並無標示日期。「全马疯传新闻视频」圖片上方則顯示文字「百兽相送 功德圆满」。
-
-以上四則帖文共獲得2,840個讚好（「Lim Conny」的帖文隱藏表情反應數字，未有計算在內）、152個回應及1,052次分享。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F1-1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F3-1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F4-1.png&q=75)
-
-圖1-4：Facebook用戶「Lầm Vĩnh Phúng」、「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」帖文截圖。
-
-以上帖文中，僅「Lim Conny」註明影片和圖片轉載自抖音，其他帖文均未註明出處。在抖音搜尋片中文字「午夜监控画面 百只狗送别恩人」，可發現抖音用戶「大崔闲唠」發佈於9月8日的相同片段，該影片被抖音標註為內容真實性存疑，同樣並未提及訊息來源（見圖5）。 [5]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F5-1.png&q=75)
-
-使用Google逆向搜尋網傳影像，可發現最早結果為TikTok用戶「Wildly Ridiculous」發佈於2026年9月3日的圖片。 [6] 該圖片被TikTok標註為「包含AI生成媒體」，與網傳影像相比畫面更為清晰，配文同樣作類似聲稱指監視器拍到流浪狗聚集在獨居老人門前。 [7]
-
-「Wildly Ridiculous」帳戶簡介稱「我創作故事」（I make stories)，瀏覽該帳戶其他內容，可見大多數題材與動物的感人故事有關，且畫面上方顯示與網傳影像相似的監視器日期。其中有圖片顯示猩猩在博物館欣賞畫作、獅子使用公廁馬桶等，其圖片均被TikTok標註為「包含AI生成媒體」。 [8-10]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F6-1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F7.png&q=75)
-
-圖6-7：TikTok用戶「Wildly Ridiculous」帖文和主頁截圖。
-
-將「Wildly Ridiculous」的圖片上傳至OpenAI驗證，檢測結果顯示圖片包含SynthID浮水印，為使用OpenAI工具生成。 [11] SynthID是一項不可見的浮水印技術，透過將浮水印直接嵌入AI生成的媒體中，藉此標記和辨識AI生成內容。 [12]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F8.png&q=75)
-
-在Google搜尋「dogs assembled in front of an elderly man's house」並將搜尋結果限於2024年11月（即網傳圖片顯示監視器月份），並未發現到相關報導或其他角度的影像。 [13]
-
-希臘事實查核機構「Ellinika Hoaxes」於2026年9月發佈查核報告，判定網傳圖片為AI生成，故事屬虛構捏造。 [14]
-
-2026年9月，網絡流傳帖文，宣稱一大群狗聚集在一位曾投餵流浪狗的獨居老人門前，並配上相關的監視器畫面影像。
-
-網傳帖文有不同版文，有指老人離世後狗隻聚集送行，亦有指救援人員趕到時老人還活著。
-
-經搜尋，圖片源頭為大量發佈類似動物監視器題材創作的TikTok用戶「Wildly Ridiculous」，其圖片均被TikTok標註為「包含AI生成媒體」。
-
-將網傳圖片上傳至OpenAI檢測，結果顯示存在SynthID浮水印，圖片以OpenAI工具生成。
-
-搜尋帖文關鍵字並無任何相關報導，網傳說法屬虛構故事。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
-> 原文出處：[網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260920-2/)｜授權：CC BY-ND 4.0
-
-
----
 ## [網傳「法國暴動現場書店老闆喝咖啡」圖片源自AI生成影片｜Factcheck Lab](https://www.factchecklab.org/20261020-4/)
 
 *2026-10-20*
@@ -1262,6 +912,106 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳帖文宣稱「俄羅斯鼠疫已傳至中國」惟挪用無關抖音影片｜Factcheck Lab](https://www.factchecklab.org/20261020/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab](https://www.factchecklab.org/20261020-2/)
+
+*2026-10-20*
+
+2026年10月2日，Facebook群組「Australia Bargain Hunter / Brisbane Foodie 全能資訊分享站」的管理員「Runcorn Lee」在該群組發佈帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖（☯），圖片下方顯示文字「有史以來第一次，科學家得以在光子相互作用時直接觀察到量子糾纏」。帖文獲得1,501個表情反應、143個留言及454次分享。 [1]
+
+同日，Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」發佈同一圖片，表示「第一次影像化量子糾纏～而竟然！是個太極圖！」。 [2] 在10月3日，Threads用戶「Allen」發佈同一圖片，表示「以後就叫（量子糾纏）太極了」。 [3] 兩則帖文共獲得逾3,000個讚好、173個留言、623次分享及超過22萬次瀏覽。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-kpsoil.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-allen_09011004.png&q=75)
+
+圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」及「Allen」帖文截圖。
+
+「Runcorn Lee」帖文中提到資料來源為《Nature Photonics》及「來自加拿大渥太華大學與義大利羅馬第一大學的研究團隊」。在Google搜尋「quantum entanglement yin yang nature」，可找到一篇在2023年8月14日發表於期刊《自然-光子學》（Nature Photonics）的論文，研究作者分別來自加拿大渥太華大學（University of Ottawa）及意大利羅馬大學（Sapienza Università di Roma，又稱羅馬第一大學），與「Runcorn Lee」帖文資料吻合。 [4]
+
+檢視論文內容，可見論文中的「圖6a」（Fig. 6a）右上角的小圖與網傳圖片相似，網傳圖片經水平翻轉、加強對比度和清晰度（見圖4）。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F41566_2023_1272_Fig6_HTML.png&q=75)
+
+在Google搜尋論文標題及渥太華大學英文名稱，可找到該大學就此論文發佈的新聞稿。根據新聞稿介紹，這項研究示範了一項新技術，可以即時把兩個糾纏的光子的波函數以視覺呈現，比過程需要數小時甚至數日的時間短得多。 [5]
+
+根據論文介紹，這項研究引入雙光子數位全像術（biphoton digital holography），將兩個雙光子態（biphoton states，糾纏的光子對的量子態）——一個未知，另一個已知作為參考——進行量子疊加，再從其符合成像（coincidence image，一種捕捉量子糾纏資訊的技術）重構未知雙光子波函數（wavefunction）的振幅與相位之空間分佈。 [6]
+
+其中，網傳圖片所用的圖像出處（即圖4）出現於論文近最後部分（在結論之前），作者表示該圖示範了雙光子數位全像術的潛在應用。在該實驗中，研究人員以製造出太極圖形狀的泵浦光束（pump beam）作為例子，示範如何重構出有關圖像，即論文中的「圖6b」（Fig. 6b）（見圖4右方）。 [7]
+
+論文及相關新聞稿均沒有宣稱太極圖是「第一次影像化量子糾纏」的結果。
+
+換言之，太極圖象是研究人員選擇用作示範的例子，而網傳帖文宣稱「科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖」忽略了這個前提。
+
+2026年10月，網上流傳帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖。另有帖文宣稱「第一次影像化量子糾纏竟然是太極圖」。
+
+有關圖片出自2023年刊登於期刊《自然-光子學》的研究，該研究採用新方法把兩個糾纏的光子的波函數以視覺呈現。網傳圖片可見於該論文後段，研究人員以太極圖形狀的來源作為例子，示範如何重構圖像。
+
+論文及相關新聞稿均沒有宣稱太極圖是「第一次影像化量子糾纏」的結果。
+
+太極圖為研究人員的選擇，並非在實驗中觀察到量子糾纏的畫面。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
+
+> 原文出處：[網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab](https://www.factchecklab.org/20261020-2/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳「莫斯科機場陷入混亂」影片實為烏克蘭攻擊所致｜Factcheck Lab](https://www.factchecklab.org/20261020-3/)
+
+*2026-10-20*
+
+2026年10月，有社交媒體帳戶貼出影片，聲稱莫斯科機場因為鼠疫陷入混亂。惟有關影片實際上是因為烏克蘭襲擊莫斯科，引起航班限制及機場有人群聚集。
+
+2026年10月，俄羅斯伊爾庫茨克州一間研究鼠疫病毒的實驗室中，有研究人員死於不明原因肺炎，當局隔離近200名密切接觸者。 [1,2] 2026年10月10日，Threads用戶「Soo Lee」發佈一段人潮擁擠的影片，聲稱「這是不是 跟黑死病 鼠疫有關？2026年10月10日：莫斯科機場陷入完全混亂！已有超過370班航班延誤，數十班航班被取消」。 [3] 帖文獲得逾2,125個讚好、72個留言、1,335次分享及逾22萬次瀏覽。「So Lee」亦於相連的Instagram主頁發佈相同影片，獲得283個讚好。 [4]
+
+相同影片亦於Facebook和Instagram傳播。Facebook用戶「Xian Xiu Cai」發佈的影片獲得272個讚好、38個回應及53次分享。 [5]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-3.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-3.png&q=75)
+
+圖1-3：Threads用戶「Soo Lee」、Instagram用戶「So Lee」和Facebook用戶「Xian Xiu Cai」帖文截圖。
+
+以上帖文均未提供出處。使用Google逆向搜尋片段截圖，可發現最早結果為Telegram頻道「Крыша ТурДома」發佈於2026年10月9日的影片。對比網傳片段，該段Telegram影片沒有中文標題且畫面更為清晰。 [6] 該頻道簡介顯示，「Крыша ТурДома」為俄羅斯旅遊資訊網站「Tourdom.ru」的認證帳號。 [7,8] 透過Google翻譯理解影片描述，一位頻道訂閱者分享了莫斯科伏努科沃國際機場的現狀，有約1000人正試圖進入，但只開了一扇門，現場有警方設置的警戒線，警員們都攜帶著武器。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F4-3.png&q=75)
+
+Google逆向搜尋的另一結果為《莫斯科時報》（The Moscow Times）發佈於2026年10月10日的YouTube影片，前10秒畫面與網傳片段一致。[9]影片簡介附上一段連結，為《莫斯科時報》發佈於10月9日的報導。 [10]
+
+影片簡介和報導指出，由於俄羅斯首都地區受到烏克蘭無人機和氣球襲擊，伏努科沃等四個莫斯科機場暫停運作，實施臨時飛行限制。報導引述即時航班追蹤網站「FlightRadar24」指，伏努科沃機場受影響最為嚴重，超過40%航班延誤，有航班被取消。《俄新社》10月9日援引莫斯科北部的雅羅斯拉夫爾州當局報告稱，從烏克蘭境內放飛的小型偵察氣球在該地區上空被擊落。 [11] 莫斯科市長於10月10日宣佈，有接近首都的無人機已被摧毀。 [12]
+
+俄羅斯媒體「Lenta.ru」和英國《每日電訊報》（The Telegraph）於10月9日的報導中，亦使用相同影片報導伏努科沃機場因航班限制措施而引發人群聚集。 [13,14]
+
+據俄羅斯聯邦航空署（Rosaviatsia）新聞發佈處的Telegram頻道，10月8日起伏努科沃機場因「確保飛行安全」的原因，多次對飛機起降實施及解除臨時限制。 [15,16]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F5-3.png&q=75)
+
+網傳影片第2秒顯示俄語「Терминал A」（航站樓A），在Google搜尋「Vnukovo Airport Terminal A」（伏努科沃機場A航站樓）可以發現一間工作室為伏努科沃機場設計的視覺導覽項目頁面，其中一張實景圖片與網傳影片第2秒處機場的門口一致，可以確定網傳影片確實攝於伏努科沃機場。 [17]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvko-navigation-intro-01.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F7.jpg&q=75)
+
+圖6-7：工作室「Artlebedev」為伏努科沃機場設計的視覺導覽和網傳影片第2秒截圖。
+
+《香港電台》於2026年10月11日報導，世界衞生組織於表示仍未清楚該研究人員死於肺炎的具體原因，也沒有錄得任何鼠疫個案。根據俄羅斯監管機構報告，對這名已逝研究人員及其密切接觸者的鼠疫檢測結果均為陰性。 [18]
+
+2026年10月，俄羅斯有鼠疫病毒實驗室的研究人員死於不明原因肺炎，當局隔離近200人。
+
+其後網上流傳一段人潮擁擠的影片，帖文聲稱莫斯科機場因為鼠疫陷入混亂。
+
+經查核，網傳影片攝於2026年10月的莫斯科伏努科沃機場。當時烏克蘭無人機和氣球襲擊莫斯科，伏努科沃機場因航班限制措施而引發人群聚集。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
+
+> 原文出處：[網傳「莫斯科機場陷入混亂」影片實為烏克蘭攻擊所致｜Factcheck Lab](https://www.factchecklab.org/20261020-3/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -1393,106 +1143,6 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 
 ---
-## [網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab](https://www.factchecklab.org/20261020-2/)
-
-*2026-10-20*
-
-2026年10月2日，Facebook群組「Australia Bargain Hunter / Brisbane Foodie 全能資訊分享站」的管理員「Runcorn Lee」在該群組發佈帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖（☯），圖片下方顯示文字「有史以來第一次，科學家得以在光子相互作用時直接觀察到量子糾纏」。帖文獲得1,501個表情反應、143個留言及454次分享。 [1]
-
-同日，Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」發佈同一圖片，表示「第一次影像化量子糾纏～而竟然！是個太極圖！」。 [2] 在10月3日，Threads用戶「Allen」發佈同一圖片，表示「以後就叫（量子糾纏）太極了」。 [3] 兩則帖文共獲得逾3,000個讚好、173個留言、623次分享及超過22萬次瀏覽。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=55)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-kpsoil.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-allen_09011004.png&q=75)
-
-圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」及「Allen」帖文截圖。
-
-「Runcorn Lee」帖文中提到資料來源為《Nature Photonics》及「來自加拿大渥太華大學與義大利羅馬第一大學的研究團隊」。在Google搜尋「quantum entanglement yin yang nature」，可找到一篇在2023年8月14日發表於期刊《自然-光子學》（Nature Photonics）的論文，研究作者分別來自加拿大渥太華大學（University of Ottawa）及意大利羅馬大學（Sapienza Università di Roma，又稱羅馬第一大學），與「Runcorn Lee」帖文資料吻合。 [4]
-
-檢視論文內容，可見論文中的「圖6a」（Fig. 6a）右上角的小圖與網傳圖片相似，網傳圖片經水平翻轉、加強對比度和清晰度（見圖4）。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F41566_2023_1272_Fig6_HTML.png&q=75)
-
-在Google搜尋論文標題及渥太華大學英文名稱，可找到該大學就此論文發佈的新聞稿。根據新聞稿介紹，這項研究示範了一項新技術，可以即時把兩個糾纏的光子的波函數以視覺呈現，比過程需要數小時甚至數日的時間短得多。 [5]
-
-根據論文介紹，這項研究引入雙光子數位全像術（biphoton digital holography），將兩個雙光子態（biphoton states，糾纏的光子對的量子態）——一個未知，另一個已知作為參考——進行量子疊加，再從其符合成像（coincidence image，一種捕捉量子糾纏資訊的技術）重構未知雙光子波函數（wavefunction）的振幅與相位之空間分佈。 [6]
-
-其中，網傳圖片所用的圖像出處（即圖4）出現於論文近最後部分（在結論之前），作者表示該圖示範了雙光子數位全像術的潛在應用。在該實驗中，研究人員以製造出太極圖形狀的泵浦光束（pump beam）作為例子，示範如何重構出有關圖像，即論文中的「圖6b」（Fig. 6b）（見圖4右方）。 [7]
-
-論文及相關新聞稿均沒有宣稱太極圖是「第一次影像化量子糾纏」的結果。
-
-換言之，太極圖象是研究人員選擇用作示範的例子，而網傳帖文宣稱「科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖」忽略了這個前提。
-
-2026年10月，網上流傳帖文，宣稱科學家以實驗數據重建兩個光子的量子狀態，呈現出來的影像看起來像太極圖。另有帖文宣稱「第一次影像化量子糾纏竟然是太極圖」。
-
-有關圖片出自2023年刊登於期刊《自然-光子學》的研究，該研究採用新方法把兩個糾纏的光子的波函數以視覺呈現。網傳圖片可見於該論文後段，研究人員以太極圖形狀的來源作為例子，示範如何重構圖像。
-
-論文及相關新聞稿均沒有宣稱太極圖是「第一次影像化量子糾纏」的結果。
-
-太極圖為研究人員的選擇，並非在實驗中觀察到量子糾纏的畫面。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
-> 原文出處：[網傳帖文稱「量子糾纏影像是太極圖」誤解相關研究｜Factcheck Lab](https://www.factchecklab.org/20261020-2/)｜授權：CC BY-ND 4.0
-
-
----
-## [網傳「莫斯科機場陷入混亂」影片實為烏克蘭攻擊所致｜Factcheck Lab](https://www.factchecklab.org/20261020-3/)
-
-*2026-10-20*
-
-2026年10月，有社交媒體帳戶貼出影片，聲稱莫斯科機場因為鼠疫陷入混亂。惟有關影片實際上是因為烏克蘭襲擊莫斯科，引起航班限制及機場有人群聚集。
-
-2026年10月，俄羅斯伊爾庫茨克州一間研究鼠疫病毒的實驗室中，有研究人員死於不明原因肺炎，當局隔離近200名密切接觸者。 [1,2] 2026年10月10日，Threads用戶「Soo Lee」發佈一段人潮擁擠的影片，聲稱「這是不是 跟黑死病 鼠疫有關？2026年10月10日：莫斯科機場陷入完全混亂！已有超過370班航班延誤，數十班航班被取消」。 [3] 帖文獲得逾2,125個讚好、72個留言、1,335次分享及逾22萬次瀏覽。「So Lee」亦於相連的Instagram主頁發佈相同影片，獲得283個讚好。 [4]
-
-相同影片亦於Facebook和Instagram傳播。Facebook用戶「Xian Xiu Cai」發佈的影片獲得272個讚好、38個回應及53次分享。 [5]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-3.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-3.png&q=75)
-
-圖1-3：Threads用戶「Soo Lee」、Instagram用戶「So Lee」和Facebook用戶「Xian Xiu Cai」帖文截圖。
-
-以上帖文均未提供出處。使用Google逆向搜尋片段截圖，可發現最早結果為Telegram頻道「Крыша ТурДома」發佈於2026年10月9日的影片。對比網傳片段，該段Telegram影片沒有中文標題且畫面更為清晰。 [6] 該頻道簡介顯示，「Крыша ТурДома」為俄羅斯旅遊資訊網站「Tourdom.ru」的認證帳號。 [7,8] 透過Google翻譯理解影片描述，一位頻道訂閱者分享了莫斯科伏努科沃國際機場的現狀，有約1000人正試圖進入，但只開了一扇門，現場有警方設置的警戒線，警員們都攜帶著武器。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F4-3.png&q=75)
-
-Google逆向搜尋的另一結果為《莫斯科時報》（The Moscow Times）發佈於2026年10月10日的YouTube影片，前10秒畫面與網傳片段一致。[9]影片簡介附上一段連結，為《莫斯科時報》發佈於10月9日的報導。 [10]
-
-影片簡介和報導指出，由於俄羅斯首都地區受到烏克蘭無人機和氣球襲擊，伏努科沃等四個莫斯科機場暫停運作，實施臨時飛行限制。報導引述即時航班追蹤網站「FlightRadar24」指，伏努科沃機場受影響最為嚴重，超過40%航班延誤，有航班被取消。《俄新社》10月9日援引莫斯科北部的雅羅斯拉夫爾州當局報告稱，從烏克蘭境內放飛的小型偵察氣球在該地區上空被擊落。 [11] 莫斯科市長於10月10日宣佈，有接近首都的無人機已被摧毀。 [12]
-
-俄羅斯媒體「Lenta.ru」和英國《每日電訊報》（The Telegraph）於10月9日的報導中，亦使用相同影片報導伏努科沃機場因航班限制措施而引發人群聚集。 [13,14]
-
-據俄羅斯聯邦航空署（Rosaviatsia）新聞發佈處的Telegram頻道，10月8日起伏努科沃機場因「確保飛行安全」的原因，多次對飛機起降實施及解除臨時限制。 [15,16]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F5-3.png&q=75)
-
-網傳影片第2秒顯示俄語「Терминал A」（航站樓A），在Google搜尋「Vnukovo Airport Terminal A」（伏努科沃機場A航站樓）可以發現一間工作室為伏努科沃機場設計的視覺導覽項目頁面，其中一張實景圖片與網傳影片第2秒處機場的門口一致，可以確定網傳影片確實攝於伏努科沃機場。 [17]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvko-navigation-intro-01.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F7.jpg&q=75)
-
-圖6-7：工作室「Artlebedev」為伏努科沃機場設計的視覺導覽和網傳影片第2秒截圖。
-
-《香港電台》於2026年10月11日報導，世界衞生組織於表示仍未清楚該研究人員死於肺炎的具體原因，也沒有錄得任何鼠疫個案。根據俄羅斯監管機構報告，對這名已逝研究人員及其密切接觸者的鼠疫檢測結果均為陰性。 [18]
-
-2026年10月，俄羅斯有鼠疫病毒實驗室的研究人員死於不明原因肺炎，當局隔離近200人。
-
-其後網上流傳一段人潮擁擠的影片，帖文聲稱莫斯科機場因為鼠疫陷入混亂。
-
-經查核，網傳影片攝於2026年10月的莫斯科伏努科沃機場。當時烏克蘭無人機和氣球襲擊莫斯科，伏努科沃機場因航班限制措施而引發人群聚集。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
-> 原文出處：[網傳「莫斯科機場陷入混亂」影片實為烏克蘭攻擊所致｜Factcheck Lab](https://www.factchecklab.org/20261020-3/)｜授權：CC BY-ND 4.0
-
-
----
 ## [網傳圖片宣稱「佛羅里達州老太太鑲金牙後頭痛」或改寫自真實案例，惟挪用無關照片](https://www.factchecklab.org/20260930-2/)
 
 *2026-09-30*
@@ -1586,6 +1236,66 @@ Facebook用戶「Wen Wen」以及用戶「Keith Choy」分別於群組「TEMERLO
 影片源頭為X用戶「TechHalla」，該用戶已註明影片為AI生成，並詳細解釋製作過程。
 
 > 原文出處：[網傳「男子在公路上被可樂加萬樂珠噴射至空中」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260930/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260920-2/)
+
+*2026-09-19*
+
+網傳帖文稱有一大群狗聚集於曾投餵流浪狗的獨居老人門前，惟有關圖片源自大量創作類似題材的TikTok用戶，圖片為AI生成，故事純屬虛構。
+
+2026年9月10日，Facebook用戶「Lầm Vĩnh Phúng」發佈帖文，宣稱一位經常投餵流浪狗的獨居老人離世後，其門外陸續有很多狗聚集。帖文附上一段監視器靜止畫面的影片，片中上半部分為一隻狗獨坐在房屋門前，下半部分為一大群狗在同一門前聚集，左上角顯示監視器日期為2024年11月2日。 [1]
+
+Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」亦發佈相似圖片作類似宣稱。 [2-4] 「Danny Chan」帖文說法略有分別，宣稱第一隻狗在老人健康惡化時出現，然後數百隻狗陸續聚集，最終救援人員趕到發現老人還活著。「Danny Chan」發佈圖片飽和度更高、顏色更鮮明，惟左上角並無標示日期。「全马疯传新闻视频」圖片上方則顯示文字「百兽相送 功德圆满」。
+
+以上四則帖文共獲得2,840個讚好（「Lim Conny」的帖文隱藏表情反應數字，未有計算在內）、152個回應及1,052次分享。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F1-1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=1)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F3-1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F4-1.png&q=75)
+
+圖1-4：Facebook用戶「Lầm Vĩnh Phúng」、「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」帖文截圖。
+
+以上帖文中，僅「Lim Conny」註明影片和圖片轉載自抖音，其他帖文均未註明出處。在抖音搜尋片中文字「午夜监控画面 百只狗送别恩人」，可發現抖音用戶「大崔闲唠」發佈於9月8日的相同片段，該影片被抖音標註為內容真實性存疑，同樣並未提及訊息來源（見圖5）。 [5]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F5-1.png&q=75)
+
+使用Google逆向搜尋網傳影像，可發現最早結果為TikTok用戶「Wildly Ridiculous」發佈於2026年9月3日的圖片。 [6] 該圖片被TikTok標註為「包含AI生成媒體」，與網傳影像相比畫面更為清晰，配文同樣作類似聲稱指監視器拍到流浪狗聚集在獨居老人門前。 [7]
+
+「Wildly Ridiculous」帳戶簡介稱「我創作故事」（I make stories)，瀏覽該帳戶其他內容，可見大多數題材與動物的感人故事有關，且畫面上方顯示與網傳影像相似的監視器日期。其中有圖片顯示猩猩在博物館欣賞畫作、獅子使用公廁馬桶等，其圖片均被TikTok標註為「包含AI生成媒體」。 [8-10]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F6-1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F7.png&q=75)
+
+圖6-7：TikTok用戶「Wildly Ridiculous」帖文和主頁截圖。
+
+將「Wildly Ridiculous」的圖片上傳至OpenAI驗證，檢測結果顯示圖片包含SynthID浮水印，為使用OpenAI工具生成。 [11] SynthID是一項不可見的浮水印技術，透過將浮水印直接嵌入AI生成的媒體中，藉此標記和辨識AI生成內容。 [12]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F8.png&q=75)
+
+在Google搜尋「dogs assembled in front of an elderly man's house」並將搜尋結果限於2024年11月（即網傳圖片顯示監視器月份），並未發現到相關報導或其他角度的影像。 [13]
+
+希臘事實查核機構「Ellinika Hoaxes」於2026年9月發佈查核報告，判定網傳圖片為AI生成，故事屬虛構捏造。 [14]
+
+2026年9月，網絡流傳帖文，宣稱一大群狗聚集在一位曾投餵流浪狗的獨居老人門前，並配上相關的監視器畫面影像。
+
+網傳帖文有不同版文，有指老人離世後狗隻聚集送行，亦有指救援人員趕到時老人還活著。
+
+經搜尋，圖片源頭為大量發佈類似動物監視器題材創作的TikTok用戶「Wildly Ridiculous」，其圖片均被TikTok標註為「包含AI生成媒體」。
+
+將網傳圖片上傳至OpenAI檢測，結果顯示存在SynthID浮水印，圖片以OpenAI工具生成。
+
+搜尋帖文關鍵字並無任何相關報導，網傳說法屬虛構故事。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
+
+> 原文出處：[網傳「流浪狗聚集獨居老人門前」屬虛構故事，相關圖片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260920-2/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -1921,70 +1631,6 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 
 ---
-## [網傳「虹橋機場一半中國旅客被拒登機」缺乏證據｜Factcheck Lab](https://www.factchecklab.org/20260831-2/)
-
-*2026-08-31*
-
-2026年8月，網絡流傳說法，聲稱上海虹橋機場一半的中國旅客被拒登機。惟有關說法僅源自一則匿名投稿帖文，附圖有可疑之處，而且當中提到的是浦東機場。
-
-2026年7月底，中國宣佈將從9月15日起實施出入境新規。新規包括賦權邊檢人員「勸阻」公民，引發爭議。 [1] 在海外「危害國家安全和利益」的公民回國後會被禁止出境，科研技術人員亦被納入管控。移民中介在新規定下也被加強監管。 [2]
-
-2026年8月23日，Threads用戶「ryanpualpual」發佈帖文聲稱，8月22日快報中國大鎖國開始，有至少一半的中國旅客被拒絕登機、禁止出境。中國位於三藩市（帖文譯為舊金山）辦事處將停止受理護照換發，辦證人必須先回中國接受審查。「ryanpualpual」帖文附上一張圖片，圖中顯示一架東方航空的客機及文字「中國上海虹橋機場」和「一半的中國旅客被拒登機」。帖文獲得18個讚好、2則留言、6次分享以及321次觀看。 [3]
-
-翌日，Threads用戶「pcc9431」發佈帖文作相同宣稱，帖文獲得327個讚好、32則留言、63次分享以及2,951次觀看。 [4]
-
-類似的宣稱在Facebook亦有流傳。Facebook專頁「自由之聲」發佈帖文附上相同圖片，獲得超過152個讚好、21則留言以及9次分享。 [5]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-1-Threads---ryanpualpual--.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-2-Threads---pcc9431-.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-3-Facebook--------.png&q=75)
-
-圖1-3：Threads用戶「ryanpualpual」、Threads用戶「pcc9431」及Facebook專頁「自由之聲」發佈的帖文截圖。
-
-上述帖文沒有提及資訊及圖片來源。在Google逆向搜尋圖片，可發現類似的圖片亦有在網絡流傳。Facebook專頁「人民報」2026年8月23日發佈帖文宣稱，有網民宣稱中國出境審查收緊有旅客未能登機，另外還傳出三藩市領事館收緊部分護照換發申請。不過該帖文引述的網民提及事件發生在上海浦東機場，與上述網傳帖文提及的虹橋機場。 [6]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-4-Facebook-------.png&q=75)
-
-20日的文章。該文章指8月19日有網民向X（前稱Twitter）用戶「羅翔～破幕推牆」投稿，聲稱18日經浦東機場出境時受阻，被要求填寫出境訊息表。文章中還提及有網民留言聲稱，三藩市前兩周開始拒絕受理護照更換，要求當事人回國換護照。 [7] 在Google搜尋「“虹橋機場” 禁止出境」，可找到同樣指資訊來源為X用戶「羅翔～破幕推牆」的文章。 [8] 而且在「“浦東機場” 禁止出境」和「“虹橋機場” 禁止出境」近一個月的搜尋記錄中，均未發現其他消息來源。 [9,10]
-
-在X搜尋「羅翔～破幕推牆」可找到同名用戶，在其主頁可找到發佈於2026年8月19日的帖文，帖文為匿名網民投稿。投稿者聲稱自己於18日搭乘17:24從浦東飛往西雅圖的航班時，被機場工作人員要求填寫涉及隱私的出境訊息表，並附上一張「出境登記表」圖片（見圖6）。 [11] 另外，帖文下可見有網民貼出另一宣稱三藩市領事館拒絕更換護照要求當事人回國的帖文截圖（見圖7）。
-
-由此可判斷該帖文為網傳說法源頭，而網傳帖文稱事件發生在虹橋機場，與此帖文描述不一致。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-5-X---------.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-6------.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-7-------.jpeg&q=75)
-
-圖5-7：X用戶「羅翔～破幕推牆」帖文截圖、顯示「出境登記表」之附圖及帖文下另一網民回應截圖。
-
-在Google搜尋「8月18日 浦東 西雅圖」，可在航班追蹤平台「FlightAware」找到符合帖文描述的達美航空航班「DAL280 / DL280」，而非網傳圖片顯示的東方航空。該次航班原定於8月18日下午5點30分從浦東機場起飛，實際早6分鐘於5點24分起飛。 [12,13] 在Google搜尋「DL280」及「DAL280」及結果限定於2026年8月間，未發現關於此趟航班有半數旅客在浦東機場被阻止登機的新聞報導。 [14,15]
-
-另外，帖文附圖中的「出境登記表」亦有可疑之處，例如表格沒有預留填寫訊息的空位。參考Google Fonts顯示的思源黑體標準漢字字型，可見表中多處使用日本漢字而非簡體中文（見圖8）。 [16,17]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-8.png&q=75)
-
-在Google進一步搜尋「旧金山总领馆 西雅图 2026年」，可找到中華人民共和國駐舊金山總領事館8月6日發佈通知，表示將於8月22日至23日在西雅圖市受理中國護照及旅行證申請、養老金領取資格審核業務。 [18] 另外可找到「美西在线」發佈的文章，提及中國領事館於該兩天在西雅圖中國城服務，其中22日上午因南西雅圖發生大規模停電，工作人員一度須使用手電筒與手機照明辦公，文中附上相關照片。 [19]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-9.png&q=75)
-
-綜合以上所述，網傳帖文稱「8月22日虹橋機場至少一半中國旅客被禁止登機出境」及「中國位於三藩市辦事處將停止受理護照換發」缺乏證據。
-
-2026年中國宣佈將從9月15日起實施出入境新規，加強管理賦予邊檢人員「勸阻」公民出境權利。2026年8月，網絡流傳帖文及圖片，聲稱上海虹橋機場一半的中國旅客被拒登機。
-
-經查核，網傳資訊出自X上一則匿名投稿帖文，最早流傳版本宣稱事發地為上海浦東機場，而非虹橋機場。投稿帖文附圖顯示的出境登記表亦存在不合理之處，例如沒有預留填寫內容的空位，中文簡體漢字與日文漢字夾雜使用。
-
-另外，搜尋符合網傳帖文描述的航班編號，未見相關報導。
-
-綜合以上資料判斷，網傳「虹橋機場至少一半中國旅客被禁止登機出境」說法缺乏證據。
-
-> 原文出處：[網傳「虹橋機場一半中國旅客被拒登機」缺乏證據｜Factcheck Lab](https://www.factchecklab.org/20260831-2/)｜授權：CC BY-ND 4.0
-
-
----
 ## [網傳圖片曲解美國CDC數據，錯誤宣稱「疫苗致50萬兒童及青壯年死亡」](https://www.factchecklab.org/20260901-2/)
 
 *2026-08-31*
@@ -2094,6 +1740,70 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳帖文引述美參議員說法，重提2021年「接種疫苗後流產率82%」錯誤訊息](https://www.factchecklab.org/20260901/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳「虹橋機場一半中國旅客被拒登機」缺乏證據｜Factcheck Lab](https://www.factchecklab.org/20260831-2/)
+
+*2026-08-31*
+
+2026年8月，網絡流傳說法，聲稱上海虹橋機場一半的中國旅客被拒登機。惟有關說法僅源自一則匿名投稿帖文，附圖有可疑之處，而且當中提到的是浦東機場。
+
+2026年7月底，中國宣佈將從9月15日起實施出入境新規。新規包括賦權邊檢人員「勸阻」公民，引發爭議。 [1] 在海外「危害國家安全和利益」的公民回國後會被禁止出境，科研技術人員亦被納入管控。移民中介在新規定下也被加強監管。 [2]
+
+2026年8月23日，Threads用戶「ryanpualpual」發佈帖文聲稱，8月22日快報中國大鎖國開始，有至少一半的中國旅客被拒絕登機、禁止出境。中國位於三藩市（帖文譯為舊金山）辦事處將停止受理護照換發，辦證人必須先回中國接受審查。「ryanpualpual」帖文附上一張圖片，圖中顯示一架東方航空的客機及文字「中國上海虹橋機場」和「一半的中國旅客被拒登機」。帖文獲得18個讚好、2則留言、6次分享以及321次觀看。 [3]
+
+翌日，Threads用戶「pcc9431」發佈帖文作相同宣稱，帖文獲得327個讚好、32則留言、63次分享以及2,951次觀看。 [4]
+
+類似的宣稱在Facebook亦有流傳。Facebook專頁「自由之聲」發佈帖文附上相同圖片，獲得超過152個讚好、21則留言以及9次分享。 [5]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-1-Threads---ryanpualpual--.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-2-Threads---pcc9431-.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-3-Facebook--------.png&q=75)
+
+圖1-3：Threads用戶「ryanpualpual」、Threads用戶「pcc9431」及Facebook專頁「自由之聲」發佈的帖文截圖。
+
+上述帖文沒有提及資訊及圖片來源。在Google逆向搜尋圖片，可發現類似的圖片亦有在網絡流傳。Facebook專頁「人民報」2026年8月23日發佈帖文宣稱，有網民宣稱中國出境審查收緊有旅客未能登機，另外還傳出三藩市領事館收緊部分護照換發申請。不過該帖文引述的網民提及事件發生在上海浦東機場，與上述網傳帖文提及的虹橋機場。 [6]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-4-Facebook-------.png&q=75)
+
+20日的文章。該文章指8月19日有網民向X（前稱Twitter）用戶「羅翔～破幕推牆」投稿，聲稱18日經浦東機場出境時受阻，被要求填寫出境訊息表。文章中還提及有網民留言聲稱，三藩市前兩周開始拒絕受理護照更換，要求當事人回國換護照。 [7] 在Google搜尋「“虹橋機場” 禁止出境」，可找到同樣指資訊來源為X用戶「羅翔～破幕推牆」的文章。 [8] 而且在「“浦東機場” 禁止出境」和「“虹橋機場” 禁止出境」近一個月的搜尋記錄中，均未發現其他消息來源。 [9,10]
+
+在X搜尋「羅翔～破幕推牆」可找到同名用戶，在其主頁可找到發佈於2026年8月19日的帖文，帖文為匿名網民投稿。投稿者聲稱自己於18日搭乘17:24從浦東飛往西雅圖的航班時，被機場工作人員要求填寫涉及隱私的出境訊息表，並附上一張「出境登記表」圖片（見圖6）。 [11] 另外，帖文下可見有網民貼出另一宣稱三藩市領事館拒絕更換護照要求當事人回國的帖文截圖（見圖7）。
+
+由此可判斷該帖文為網傳說法源頭，而網傳帖文稱事件發生在虹橋機場，與此帖文描述不一致。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-5-X---------.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-6------.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-7-------.jpeg&q=75)
+
+圖5-7：X用戶「羅翔～破幕推牆」帖文截圖、顯示「出境登記表」之附圖及帖文下另一網民回應截圖。
+
+在Google搜尋「8月18日 浦東 西雅圖」，可在航班追蹤平台「FlightAware」找到符合帖文描述的達美航空航班「DAL280 / DL280」，而非網傳圖片顯示的東方航空。該次航班原定於8月18日下午5點30分從浦東機場起飛，實際早6分鐘於5點24分起飛。 [12,13] 在Google搜尋「DL280」及「DAL280」及結果限定於2026年8月間，未發現關於此趟航班有半數旅客在浦東機場被阻止登機的新聞報導。 [14,15]
+
+另外，帖文附圖中的「出境登記表」亦有可疑之處，例如表格沒有預留填寫訊息的空位。參考Google Fonts顯示的思源黑體標準漢字字型，可見表中多處使用日本漢字而非簡體中文（見圖8）。 [16,17]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-8.png&q=75)
+
+在Google進一步搜尋「旧金山总领馆 西雅图 2026年」，可找到中華人民共和國駐舊金山總領事館8月6日發佈通知，表示將於8月22日至23日在西雅圖市受理中國護照及旅行證申請、養老金領取資格審核業務。 [18] 另外可找到「美西在线」發佈的文章，提及中國領事館於該兩天在西雅圖中國城服務，其中22日上午因南西雅圖發生大規模停電，工作人員一度須使用手電筒與手機照明辦公，文中附上相關照片。 [19]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-9.png&q=75)
+
+綜合以上所述，網傳帖文稱「8月22日虹橋機場至少一半中國旅客被禁止登機出境」及「中國位於三藩市辦事處將停止受理護照換發」缺乏證據。
+
+2026年中國宣佈將從9月15日起實施出入境新規，加強管理賦予邊檢人員「勸阻」公民出境權利。2026年8月，網絡流傳帖文及圖片，聲稱上海虹橋機場一半的中國旅客被拒登機。
+
+經查核，網傳資訊出自X上一則匿名投稿帖文，最早流傳版本宣稱事發地為上海浦東機場，而非虹橋機場。投稿帖文附圖顯示的出境登記表亦存在不合理之處，例如沒有預留填寫內容的空位，中文簡體漢字與日文漢字夾雜使用。
+
+另外，搜尋符合網傳帖文描述的航班編號，未見相關報導。
+
+綜合以上資料判斷，網傳「虹橋機場至少一半中國旅客被禁止登機出境」說法缺乏證據。
+
+> 原文出處：[網傳「虹橋機場一半中國旅客被拒登機」缺乏證據｜Factcheck Lab](https://www.factchecklab.org/20260831-2/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -2269,6 +1979,58 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 
 ---
+## [網傳「中國學生劉立軍被ICE遣返」改編自舊傳聞，說法沒有根據｜Factcheck Lab](https://www.factchecklab.org/20260819/)
+
+*2026-08-19*
+
+2026年8月中，社交媒體流傳「UCLA中國學生劉立軍被ICE遣返」的說法，源自較早前的類似訊息，惟同樣沒有證據。
+
+2026年8月14日，Threads用戶「Akira Hayashi」發佈帖文宣稱「中国学生刘立军，因公开支持巴勒斯坦，被美国ICE遣返回中国」，並附上一段影片。影片畫面為《霍士新聞台》（Fox News）的突發新聞片段，顯示一名亞裔女子被捕，影片左上方標註地點為加州大學洛杉磯分校（UCLA）及直播（LIVE），下方亦有文字顯示「示威者被捕」（protesters arrested）。帖文獲得2.8萬個讚好、1,542個留言、909次分享及116萬次瀏覽。 [1]
+
+8月16日，Facebook專頁「兩岸時事評論」發佈同樣包含上述《霍士新聞》片段的垂直影片，上方附上紅底白字宣稱「2024年，中國紅粉學生劉麗君在美國擺出江姐大無畏鏡頭，和穆斯林一起支持巴勒斯坦被抓」以及「兩年後美國通過法律審判，判決強制驅逐劉麗君」。帖文獲得1,200個讚好、130個留言、48次分享及12萬次觀看。 [2]
+
+有關片段在Instagram上亦有流傳，用戶「🌐希望 のぞみ🌐」在8月15日發佈含相同片段影片，指被捕者叫「劉立軍」並「被美國ICE遣返」。 [3]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-akirshayashi.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook-------.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-xw73370.png&q=75)
+
+圖1-3：Threads用戶「Akira Hayashi」、Facebook專頁「兩岸時事評論」及Instagram用戶「🌐希望 のぞみ🌐」帖文截圖。
+
+早於2025年1月，網上流傳「中國學生劉麗君簽證被撤銷及逮捕」的說法，有關帖文亦附上該段影片。Factcheck Lab當時曾作查核，發現影片為《霍士新聞台》就2024年5月2日UCLA示威清場的直播報導，報導中未有提及該示威者名字或身份。Factcheck Lab亦翻查最早作有關宣稱的社交媒體帖文，未發現該示威者是中國學生或叫「劉麗君」的證據。 [4]
+
+另外，南加州大學學生媒體《Annenberg Media》引述匿名消息來源稱該示威者並非叫「Liu Lijun」。他們亦向美國移民及海關執法局（U.S. Immigration and Customs Enforcement, ICE）查詢有關消息，所得答覆為「我們並無任何資訊支持有關宣稱為真」。 [5]
+
+在Google搜尋「Chinese student UCLA Palestine」及「Chinese UCLA student deported」並把結果限制在2026年6月1日至8月15日期間，並沒有任何新聞報導或相關記錄顯示有UCLA的中國學生因參與聲援巴勒斯坦的示威而被遣返。 [6]
+
+在X（前稱Twitter）分別搜尋「刘立军」及「Liu Lijun」並把結果限制在2026年6月1日至8月15日 [7] ，可發現用戶「谢万军 Wanjun Xie」及「GBC」分別於8月13日及12日以簡體中文和英文發佈有關影片並作類似宣稱，為「中國學生劉立軍被ICE遣返」此一說法目前可見之最早出處。 [8,9] 然而兩則帖文均沒有說明消息來源。根據事實查核機構Annie Lab的查核報告，這兩個帳戶均曾發佈錯誤訊息。 [10,11]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-----Wanjun-Xie.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-GBC.png&q=75)
+
+圖4-5：X用戶「谢万军 Wanjun Xie」及「GBC」帖文截圖。
+
+綜合以上資料判斷，2026年8月中流傳「UCLA中國學生劉立軍／劉麗君／Liu Lijun被ICE遣返」的說法，源自2025年流傳宣稱「UCLA中國學生劉麗君／Liu Lijun被撤銷及逮捕」的類似訊息。然而，沒有資料顯示該示威者為中國學生或叫「劉麗君／Liu Lijun」，2026年6月至8月中亦沒有「UCLA中國學生被遣返」的相關報導。
+
+2026年8月中，社交媒體流傳「UCLA中國學生劉立軍被ICE遣返」的說法，並附上一段影片。
+
+有關影片在2025年初已經流傳，當時被用作宣稱「UCLA中國學生劉麗君簽證被撤銷及逮捕」。Factcheck Lab曾查核有關說法，發現片段來自《霍士新聞台》就2024年5月2日UCLA示威清場的直播報導，惟沒有任何證據顯示該示威者為中國學生或叫「劉麗君」。
+
+經搜尋，2026年8月有關說法的可見最早出處為兩個曾發佈錯誤訊息的X帳戶。
+
+搜尋相關字眼，2026年6月至8月中期間並無任何報導或證據顯示有UCLA中國學生被遣返。
+
+網傳「UCLA中國學生劉立軍被ICE遣返」的說法源自較早前流傳的類似訊息，惟同樣沒有證據。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
+
+> 原文出處：[網傳「中國學生劉立軍被ICE遣返」改編自舊傳聞，說法沒有根據｜Factcheck Lab](https://www.factchecklab.org/20260819/)｜授權：CC BY-ND 4.0
+
+
+---
 ## [網傳「金正恩演講時軍官電話響」影片經AI修改｜Factcheck Lab](https://www.factchecklab.org/20260818/)
 
 *2026-08-18*
@@ -2372,58 +2134,6 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 翻查報導，韓國股民近期並無舉行與網傳影片中相似的大型集會抗議。
 
 > 原文出處：[網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck Lab](https://www.factchecklab.org/20260817/)｜授權：CC BY-ND 4.0
-
-
----
-## [網傳「中國學生劉立軍被ICE遣返」改編自舊傳聞，說法沒有根據｜Factcheck Lab](https://www.factchecklab.org/20260819/)
-
-*2026-08-19*
-
-2026年8月中，社交媒體流傳「UCLA中國學生劉立軍被ICE遣返」的說法，源自較早前的類似訊息，惟同樣沒有證據。
-
-2026年8月14日，Threads用戶「Akira Hayashi」發佈帖文宣稱「中国学生刘立军，因公开支持巴勒斯坦，被美国ICE遣返回中国」，並附上一段影片。影片畫面為《霍士新聞台》（Fox News）的突發新聞片段，顯示一名亞裔女子被捕，影片左上方標註地點為加州大學洛杉磯分校（UCLA）及直播（LIVE），下方亦有文字顯示「示威者被捕」（protesters arrested）。帖文獲得2.8萬個讚好、1,542個留言、909次分享及116萬次瀏覽。 [1]
-
-8月16日，Facebook專頁「兩岸時事評論」發佈同樣包含上述《霍士新聞》片段的垂直影片，上方附上紅底白字宣稱「2024年，中國紅粉學生劉麗君在美國擺出江姐大無畏鏡頭，和穆斯林一起支持巴勒斯坦被抓」以及「兩年後美國通過法律審判，判決強制驅逐劉麗君」。帖文獲得1,200個讚好、130個留言、48次分享及12萬次觀看。 [2]
-
-有關片段在Instagram上亦有流傳，用戶「🌐希望 のぞみ🌐」在8月15日發佈含相同片段影片，指被捕者叫「劉立軍」並「被美國ICE遣返」。 [3]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-akirshayashi.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook-------.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-xw73370.png&q=75)
-
-圖1-3：Threads用戶「Akira Hayashi」、Facebook專頁「兩岸時事評論」及Instagram用戶「🌐希望 のぞみ🌐」帖文截圖。
-
-早於2025年1月，網上流傳「中國學生劉麗君簽證被撤銷及逮捕」的說法，有關帖文亦附上該段影片。Factcheck Lab當時曾作查核，發現影片為《霍士新聞台》就2024年5月2日UCLA示威清場的直播報導，報導中未有提及該示威者名字或身份。Factcheck Lab亦翻查最早作有關宣稱的社交媒體帖文，未發現該示威者是中國學生或叫「劉麗君」的證據。 [4]
-
-另外，南加州大學學生媒體《Annenberg Media》引述匿名消息來源稱該示威者並非叫「Liu Lijun」。他們亦向美國移民及海關執法局（U.S. Immigration and Customs Enforcement, ICE）查詢有關消息，所得答覆為「我們並無任何資訊支持有關宣稱為真」。 [5]
-
-在Google搜尋「Chinese student UCLA Palestine」及「Chinese UCLA student deported」並把結果限制在2026年6月1日至8月15日期間，並沒有任何新聞報導或相關記錄顯示有UCLA的中國學生因參與聲援巴勒斯坦的示威而被遣返。 [6]
-
-在X（前稱Twitter）分別搜尋「刘立军」及「Liu Lijun」並把結果限制在2026年6月1日至8月15日 [7] ，可發現用戶「谢万军 Wanjun Xie」及「GBC」分別於8月13日及12日以簡體中文和英文發佈有關影片並作類似宣稱，為「中國學生劉立軍被ICE遣返」此一說法目前可見之最早出處。 [8,9] 然而兩則帖文均沒有說明消息來源。根據事實查核機構Annie Lab的查核報告，這兩個帳戶均曾發佈錯誤訊息。 [10,11]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-----Wanjun-Xie.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-GBC.png&q=75)
-
-圖4-5：X用戶「谢万军 Wanjun Xie」及「GBC」帖文截圖。
-
-綜合以上資料判斷，2026年8月中流傳「UCLA中國學生劉立軍／劉麗君／Liu Lijun被ICE遣返」的說法，源自2025年流傳宣稱「UCLA中國學生劉麗君／Liu Lijun被撤銷及逮捕」的類似訊息。然而，沒有資料顯示該示威者為中國學生或叫「劉麗君／Liu Lijun」，2026年6月至8月中亦沒有「UCLA中國學生被遣返」的相關報導。
-
-2026年8月中，社交媒體流傳「UCLA中國學生劉立軍被ICE遣返」的說法，並附上一段影片。
-
-有關影片在2025年初已經流傳，當時被用作宣稱「UCLA中國學生劉麗君簽證被撤銷及逮捕」。Factcheck Lab曾查核有關說法，發現片段來自《霍士新聞台》就2024年5月2日UCLA示威清場的直播報導，惟沒有任何證據顯示該示威者為中國學生或叫「劉麗君」。
-
-經搜尋，2026年8月有關說法的可見最早出處為兩個曾發佈錯誤訊息的X帳戶。
-
-搜尋相關字眼，2026年6月至8月中期間並無任何報導或證據顯示有UCLA中國學生被遣返。
-
-網傳「UCLA中國學生劉立軍被ICE遣返」的說法源自較早前流傳的類似訊息，惟同樣沒有證據。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
-> 原文出處：[網傳「中國學生劉立軍被ICE遣返」改編自舊傳聞，說法沒有根據｜Factcheck Lab](https://www.factchecklab.org/20260819/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -2559,57 +2269,65 @@ Facebook專頁「Manhwa Time Z」的帖文在2026年8月6日早上4時發佈，�
 
 
 ---
-## [網傳「解放軍擺拍雨中睡覺」影片經後期編輯，原照片並無大雨｜Factcheck Lab](https://www.factchecklab.org/20260720/)
+## [網傳AOC稱「共和黨人試圖通過只允許美國公民投票來操縱選舉」為虛構言論](https://www.factchecklab.org/20260730-2/)
 
-*2026-07-20*
+*2026-07-30*
 
-2026年7月，社交媒體流傳帖文，宣稱一段影片為解放軍擺拍大雨下睡在路邊。然而該影片經後製，原圖為2021年7月鄭州暴雨救災後的救災照片，原圖並無大雨。
+社交媒體流傳帖文，宣稱美國眾議員AOC表示「共和黨人試圖通過只允許美國公民投票來操縱選舉」，惟有關說法純屬虛構。
 
-2026年7月上旬，受颱風「美莎克」影響，廣西持續大雨導致嚴重洪澇災害。據當局統計，受災人口超過260萬人，直接經濟損失高達221.8億元人民幣。 [1]
+2026年7月22日，Threads用戶「Bing Zhang」發佈帖文，宣稱美國民主黨眾議員奧卡西奧·科爾特斯（Alexandria Ocasio-Cortez，簡稱為AOC）表示「共和黨人試圖通過只允許美國公民投票來操縱選舉」。帖文附上一張奧卡西奧·科爾特斯的照片，配上該句言論的英語版本並註明出自她。 [1] 翌日，Threads用戶「Cha｜ money is coming」發佈相同圖片。 [2] 兩則帖文共獲得1,514個讚好、282個留言、347次分享及逾4.6萬次瀏覽。
 
-2026年7月15日，Threads用戶「caishuangqi」發佈一段影片，顯示大雨中多名身穿軍裝的人躺在馬路兩側，旁白高聲大叫「抗洪時不見佛祖，救災時不見菩薩。生死關頭，衝在最前面的永遠是我們的子弟兵。你進廟它坐着，你得跪着；進烈士陵園，他們躺着，卻讓你有尊嚴地站着。這話有錯嗎？怎麼就沒人支持？」不過帖文質疑影片造假，指其為「設計場景」，並表示「雨只下鏡頭前的場景而且水龍頭噴的也太不均勻了」。。同日，Threads用戶「chrislov84」用簡體中文發佈相同帖文，並附上相同影片。兩則帖文合計共獲得超過1萬個讚好、1,759則留言、1,936次分享以及超過68萬次觀看。 [2,3]
+Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上圖片。帖文獲2,388個讚好及139次分享。由於該用戶的留言設定，Facebook未有直接顯示留言數量，經人手點算，該帖文共有46個留言。 [3]
 
-Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a」在7月15日發佈帖文，貼出相似的影片，與上述影片分別主要為上方顯示黃底黑字「这雨很有党性」。帖文合計共獲得44個讚好、14則留言以及8次分享。 [4]
+7月21日，X（前稱Twitter）用戶「桃花岛主(Lucky) 」發佈相同宣稱及圖片，帖文獲得689個讚好、299個留言、143次分享及4.8萬次瀏覽。 [4]
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-1---Threads---Caishuangqi-.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-101bio.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-2---Threads---chrislov84-.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-aninraelccc.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-3---Instagram---stan77a-.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook----.png&q=75)
 
-圖1-3：Threads用戶「caishuangqi」、「chrislov84」及Instagram用戶「stan77a」帖文截圖。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX------Lucky-.png&q=75)
 
-仔細檢視網傳影片可見，當中存在不合理之處，例如雨水滴到路上積水時沒有出現漣漪，水中的樹影也靜止不動。
+圖1-4：Threads用戶「Bing Zhang」、「Cha｜ money is coming」 、Facebook用戶「張原禎」及X用戶「桃花岛主(Lucky) 」帖文截圖。
 
-上述帖文沒有標註影片資訊來源。在Google逆向搜尋影片截圖，最早可見《大公報》在2021年7月21日鄭州暴雨的報導中有類似照片，標註為「就地休息的抗洪官兵」（見圖4）。 [5]
+在Google搜尋網傳圖片中的句子並檢視新聞結果，並未發現任何顯示奧卡西奧·科爾特斯曾發表有關言論的報導。 [5] 結果中包含大量社交媒體帖文，可見在X、Instagram及Facebook上均有獲認證用戶的帖文顯示相同宣稱，並配上不同照片。這些帖文最早發佈於2026年4月，合共獲得近40萬個讚好及逾3萬次分享。 [6-8]
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-4--------.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX-LarryJones.png&q=75)
 
-對比該圖片與網傳影片截圖，可發現多個畫面細節相同，包括躺在地上的抗洪部隊成員姿勢、積水位置及地上積水中的樹影等，惟報導配圖中照片中沒有大雨，而且最前方睡覺的人腳邊沒有礦泉水樽（見圖5）。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-patrickwcutler_official.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-5------.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-Terrence-K-Williams.png&q=75)
 
-在百度識圖逆向搜尋影片截圖，可發現類似內容同樣最早於2021年7月21日在網絡流傳，例如2021年7月21日抖音用戶「福派麻椒鸡，」發佈的影片以及微博用戶「周大静同学」發佈的帖文附圖。這些影象都是靜態圖片，而非雨中的影片。 [6,7]
+圖5-7：X用戶「🇺🇸 Larry 🇺🇸」、Instagram用戶「Patrick W. Cutler」及Facebook用戶「Terrence K Williams」帖文截圖。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-6-------.png&q=75)
+上述搜尋結果當中亦包含事實查核機構Snopes於2026年4月24日發佈的查核報告。該報告指出當時社交媒體流傳帖文， 錯誤宣稱 奧卡西奧·科爾特斯表示「共和黨人試圖通過只允許美國公民投票來操縱選舉」。Snopes搜尋了奧卡西奧·科爾特的名字及網傳言論，並未發現任何可靠的新聞報導、影片或新聞稿記錄她曾發表類似說法。 [9]
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-7-------.png&q=75)
+另外，Snopes的查核報告指出奧卡西奧·科爾特在2023年曾於國會辦論中，反對共和黨阻止美國首都哥倫比亞特區（District of Columbia）議會通過新例，容許非公民在該區的地區選舉投票。然而她的立場為哥倫比亞特區議會有權作出相關決定而不受國會干預，而非支持非公民投票或認為只容許公民投票屬「操縱選舉」。該法案在美國參議院未獲通過，哥倫比亞特區成為美國少數容許非公民在地區選擇（而非聯邦或州選舉）投票的地區。 [10]
 
-圖6-7：抖音用戶「福派麻椒鸡，」影片及微博用戶「周大静同学」帖文截圖。
+在「Bing Zhang」的帖文下，有用戶向Meta AI查詢奧卡西奧·科爾特是否曾說過網傳言論，Meta AI指該言論為「在社群平台流傳的虛假引用」，並指說法源自諷刺網站「Genesius Times」的迷因圖。 [11] 在Google搜尋「Genesius Times AOC republican voting」即可找到相關網頁，網頁最上方紅底白字「Genesius Times」下亦註明是「全球最可靠的假新聞來源」（The Most Reliable Source of Fake News on the Planet），顯示「Genesius Times」為諷刺新聞網站，非真實消息來源。 [12]
 
-在抖音逆向搜尋影片截圖，可找到「新华日报交汇点」2021年7月22日發佈的鄭州抗洪救災後影片。影片中出現與上述照片中相同的車與沙包，士兵躺在馬路兩旁休息。影片中沒有降雨，也未見擺拍及人造雨的痕跡。 [8]
+不過，該網站顯示的文章發佈時間為2026年5月12日，該網站的Facebook專頁相關帖文、Instagram帖文亦在同一日發佈，遲於2026年4月在社交媒體流傳的圖片、帖文。 [13,14] 由此可推論 該說法並非源自「Genesius Times」 。
 
-綜合以上資料判斷，網傳「解放軍人工造景擺拍雨中睡覺」的影片經後期編輯，以2021年7月鄭州暴雨後的救災照片添加下雨特效後製成。該影片無法作為「解放軍人工造景擺拍雨中睡覺」的證據。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-Meta-AI.png&q=75)
 
-2026年7月上旬，受颱風「美莎克」影響，廣西持續性強降雨，現嚴重洪澇災害，損失嚴重。隨後社交媒體流傳帖文，宣稱一段影片為解放軍擺拍大雨下睡在路邊。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FGenesius-Times.png&q=75)
 
-仔細檢視可發現網傳影片中存在不合理之處，例如積水中沒有漣漪、水中樹影靜止不動。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-Genesius-Times.png&q=75)
 
-早於2021年7月，網上已流傳相同畫面的照片，圖中為鄭州暴雨救災期間就地休息的抗洪部隊成員，但照片中並沒有大雨。當時另一角度的影片顯示，抗洪部隊成員沒有在大雨中休息。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-genesiustimes.png&q=75)
 
-綜合資料判斷，網傳影片使用鄭州暴雨後的照片，再以後期製作加上大雨特效，影片並非擺拍證據。
+圖8-11：Threads用戶「meta.ai」帖文、「Genesius Times」網頁、Facebook專頁帖文及Instagram帳戶帖文截圖。
 
-> 原文出處：[網傳「解放軍擺拍雨中睡覺」影片經後期編輯，原照片並無大雨｜Factcheck Lab](https://www.factchecklab.org/20260720/)｜授權：CC BY-ND 4.0
+2026年7月，社交媒體流傳中文帖文，宣稱美國眾議員奧卡西奧·科爾特斯（Alexandria Ocasio-Cortez，簡稱為AOC）表示「共和黨人試圖通過只允許美國公民投票來操縱選舉」。
+
+有關帖文沒有提供消息來源，搜尋附圖中的英文句子，並無任何資料顯示奧卡西奧·科爾特斯曾發表有關言論。
+
+類似的英語帖文於2026年4月已經流傳，事實查核機構Snopes亦判斷說法錯誤。
+
+在Threads上，Meta AI指說法源自諷刺網站「Genesius Times」，惟該網站相關文章、帖文均較遲發佈，並非源頭。
+
+> 原文出處：[網傳AOC稱「共和黨人試圖通過只允許美國公民投票來操縱選舉」為虛構言論](https://www.factchecklab.org/20260730-2/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -2664,6 +2382,120 @@ Meta AI的回應指網傳片段「可能是誤植對象或移花接木」的說�
 對比新聞影片可見，金惠景握手前曾多次嘗試拉弓並甩手以放鬆手部。網傳片段刪去了相關畫面，抽離原有脈絡，令人認為金惠景因與呼日勒蘇赫握手而甩手。
 
 > 原文出處：[網傳「韓國總統夫人與蒙古總統握手後甩手」影片抽離脈絡｜Factcheck Lab](https://www.factchecklab.org/20260730/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳「解放軍擺拍雨中睡覺」影片經後期編輯，原照片並無大雨｜Factcheck Lab](https://www.factchecklab.org/20260720/)
+
+*2026-07-20*
+
+2026年7月，社交媒體流傳帖文，宣稱一段影片為解放軍擺拍大雨下睡在路邊。然而該影片經後製，原圖為2021年7月鄭州暴雨救災後的救災照片，原圖並無大雨。
+
+2026年7月上旬，受颱風「美莎克」影響，廣西持續大雨導致嚴重洪澇災害。據當局統計，受災人口超過260萬人，直接經濟損失高達221.8億元人民幣。 [1]
+
+2026年7月15日，Threads用戶「caishuangqi」發佈一段影片，顯示大雨中多名身穿軍裝的人躺在馬路兩側，旁白高聲大叫「抗洪時不見佛祖，救災時不見菩薩。生死關頭，衝在最前面的永遠是我們的子弟兵。你進廟它坐着，你得跪着；進烈士陵園，他們躺着，卻讓你有尊嚴地站着。這話有錯嗎？怎麼就沒人支持？」不過帖文質疑影片造假，指其為「設計場景」，並表示「雨只下鏡頭前的場景而且水龍頭噴的也太不均勻了」。。同日，Threads用戶「chrislov84」用簡體中文發佈相同帖文，並附上相同影片。兩則帖文合計共獲得超過1萬個讚好、1,759則留言、1,936次分享以及超過68萬次觀看。 [2,3]
+
+Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a」在7月15日發佈帖文，貼出相似的影片，與上述影片分別主要為上方顯示黃底黑字「这雨很有党性」。帖文合計共獲得44個讚好、14則留言以及8次分享。 [4]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-1---Threads---Caishuangqi-.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-2---Threads---chrislov84-.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-3---Instagram---stan77a-.png&q=75)
+
+圖1-3：Threads用戶「caishuangqi」、「chrislov84」及Instagram用戶「stan77a」帖文截圖。
+
+仔細檢視網傳影片可見，當中存在不合理之處，例如雨水滴到路上積水時沒有出現漣漪，水中的樹影也靜止不動。
+
+上述帖文沒有標註影片資訊來源。在Google逆向搜尋影片截圖，最早可見《大公報》在2021年7月21日鄭州暴雨的報導中有類似照片，標註為「就地休息的抗洪官兵」（見圖4）。 [5]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-4--------.jpg&q=75)
+
+對比該圖片與網傳影片截圖，可發現多個畫面細節相同，包括躺在地上的抗洪部隊成員姿勢、積水位置及地上積水中的樹影等，惟報導配圖中照片中沒有大雨，而且最前方睡覺的人腳邊沒有礦泉水樽（見圖5）。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-5------.jpg&q=75)
+
+在百度識圖逆向搜尋影片截圖，可發現類似內容同樣最早於2021年7月21日在網絡流傳，例如2021年7月21日抖音用戶「福派麻椒鸡，」發佈的影片以及微博用戶「周大静同学」發佈的帖文附圖。這些影象都是靜態圖片，而非雨中的影片。 [6,7]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-6-------.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-7-------.png&q=75)
+
+圖6-7：抖音用戶「福派麻椒鸡，」影片及微博用戶「周大静同学」帖文截圖。
+
+在抖音逆向搜尋影片截圖，可找到「新华日报交汇点」2021年7月22日發佈的鄭州抗洪救災後影片。影片中出現與上述照片中相同的車與沙包，士兵躺在馬路兩旁休息。影片中沒有降雨，也未見擺拍及人造雨的痕跡。 [8]
+
+綜合以上資料判斷，網傳「解放軍人工造景擺拍雨中睡覺」的影片經後期編輯，以2021年7月鄭州暴雨後的救災照片添加下雨特效後製成。該影片無法作為「解放軍人工造景擺拍雨中睡覺」的證據。
+
+2026年7月上旬，受颱風「美莎克」影響，廣西持續性強降雨，現嚴重洪澇災害，損失嚴重。隨後社交媒體流傳帖文，宣稱一段影片為解放軍擺拍大雨下睡在路邊。
+
+仔細檢視可發現網傳影片中存在不合理之處，例如積水中沒有漣漪、水中樹影靜止不動。
+
+早於2021年7月，網上已流傳相同畫面的照片，圖中為鄭州暴雨救災期間就地休息的抗洪部隊成員，但照片中並沒有大雨。當時另一角度的影片顯示，抗洪部隊成員沒有在大雨中休息。
+
+綜合資料判斷，網傳影片使用鄭州暴雨後的照片，再以後期製作加上大雨特效，影片並非擺拍證據。
+
+> 原文出處：[網傳「解放軍擺拍雨中睡覺」影片經後期編輯，原照片並無大雨｜Factcheck Lab](https://www.factchecklab.org/20260720/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳陳穎欣宣稱「焚書坑儒最終為秦朝帶嚟社會穩定」說法屬虛構｜Factcheck Lab](https://www.factchecklab.org/20260719/)
+
+*2026-07-18*
+
+2026年7月，國安處搜查香港兩家書店並拘捕五人後，網上流傳立法會議員陳穎欣表示「焚書坑儒最終為秦朝帶嚟社會穩定」，惟說法純屬虛構。
+
+2026年7月15日，香港書店留下書舍及田園書屋遭警方搜查並檢取物品，有書店店員被捕。香港政府發新聞稿指，香港海關在一批寄到香港的貨物中「發現具煽動意圖的書籍」後轉介警務處國家安全處（國安處），國安處於搜查行動中拘捕五人，並指他們涉嫌違反《維護國家安全條例》第24條「出於煽動意圖作出具煽動意圖的作為」罪。同年3月及6月，國安處亦曾分別搜查書店一拳書館及獵人書店，並拘捕相關書店店主及店員。 [1-6]
+
+2026年7月17日，Threads用戶「Vincent Hiu Fai Chan」及「Travel the world」分別發佈帖文，附圖均顯示文字：
+
+「Vincent Hiu Fai Chan」的帖文質疑圖中說法「詛咒中華人民共和國」，「Travel the world」亦質疑陳穎欣是否知道自己在說甚麼。兩則帖文合共有逾1萬2千個讚好、1,037個留言、5,505次分享及超過37萬次瀏覽。 [7,8]
+
+在社交媒體X（前稱Twitter）上，用戶「暱名」亦發佈了另一則包含同一圖片的帖文截圖。 [9]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-vincentchantt.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-2026_travel_world.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX---.png&q=75)
+
+圖1-3：Threads用戶「Vincent Hiu Fai Chan」、「Travel the world」及X用戶「暱名」帖文截圖。
+
+以上帖文沒有提供出處。「Vincent Hiu Fai Chan」及「暱名」帖文附圖分別顯示為Facebook專頁「全球喊打劉細良2號機」及「偏見書房」的帖文截圖，兩個專頁的名稱、頭像均與兩張附圖吻合。但檢視兩個專頁2026年7月16及17日的帖文，未見相關內容。 [10,11]
+
+逆向搜尋網傳圖片，僅可見類似的社交媒體帖文，沒有標註任何明確出處。在Google搜尋「焚書坑儒最終為秦朝帶嚟社會穩定，希望仍想經營書店嘅人認清紅線」一句，亦未見有任何報導或資料顯示陳穎欣曾發表有關言論。 [12]
+
+在Google搜尋「陳穎欣」並把結果限制在2026年7月15及16日，可找到香港特區政府新聞公報的新聞稿，顯示創新科技及工業局局長孫東教授書面回覆7月15日陳穎欣在立法會會議上的提問，惟提問內容與1823聯絡中心的服務有關，並沒有談及書店。 [13,14] 翻查當日立法會會議議程，陳穎欣僅提出書面質詢，未有發言。 [15]
+
+檢視立法會網站上陳穎欣的出席記錄，她在2026年7月15日出席了立法會會議（見圖4）。 [16] 翻查會議記錄，7月15日的會議於當日下午6時16分暫停，並於翌日繼續及結束。兩日的會議記錄中，陳穎欣均沒有發言。 [17,18] 檢視立法會的YouTube頻道影片，陳穎欣出席了7月16日內務委員會特別會議並曾經提問，惟該會議主題為《皇崗口岸港方口岸區條例草案》 ，陳穎欣發言主要針對草案中「公職人員」的定義問題，內容與書店無關。從影片亦可見，她當日衣著與網傳圖片有別（見圖5）。 [19]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F---------.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FYouTube--------------.png&q=75)
+
+圖4-5：立法會網站陳穎欣出席記錄、立法會YouTube頻道影片截圖。
+
+檢視陳穎欣的YouTube頻道，可見她在7月15至16日期間只發佈了一段影片。在該段影片中，陳穎欣提及自己在內務委員會特別會議的發言（見上文），而影片主要談論世界盃四強阿根廷對英格蘭的賽事，並延伸談論兩國歷史和兩國足球隊在世界盃相遇的賽事。影片中未有提及書店。 [20]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FYouTube-------------.png&q=75)
+
+另外，YouTube頻道「工聯會立法會議員聯合辦事處」發佈多段陳穎欣於立法會發言的片段。在該頻道搜尋「陳穎欣」，可發現一段陳穎欣於2025年10月23日的發言片段，當中她的衣著、髮型等細節均與網傳圖片吻合（見圖7）。 [21,22] 在Google搜尋該會議主題「改革滲水問題處理機制」，可找到立法會YouTube頻道的當日會議影片，陳穎欣亦有相同衣著及發言。 [23] 陳穎欣在該次發言中，同樣沒有提及書店。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FYouTube--------.png&q=75)
+
+2026年7月15日，香港警務處國家安全處搜查書店留下書舍及田園書屋，並拘捕5人。
+
+其後社交媒體流傳圖片，宣稱立法會議員陳穎欣表示「焚書坑儒最終為秦朝帶嚟社會穩定，希望仍想經營書店嘅人認清紅線」。有關帖文沒有為說法提供出處。
+
+在Google搜尋相關時段中陳穎欣的新聞，未見網傳圖片言論。檢視陳穎欣在相關時段於立法會的發言及個人YouTube頻道影片，同樣未發現網傳圖片言論。
+
+翻查影片，網傳圖片為陳穎欣2025年10月在立法會發言，當時陳穎欣沒有提及書店。
+
+網傳圖片純屬虛構，陳穎欣並無發表相關言論。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
+
+> 原文出處：[網傳陳穎欣宣稱「焚書坑儒最終為秦朝帶嚟社會穩定」說法屬虛構｜Factcheck Lab](https://www.factchecklab.org/20260719/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -2722,60 +2554,6 @@ Threads用戶「Henry」於2026年6月30日發佈相同片段，並配上一句�
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳「夏蘭特被鏡中自己嚇到」影片經AI換臉，原為中國男子搞笑片段｜Factcheck Lab](https://www.factchecklab.org/20260718/)｜授權：CC BY-ND 4.0
-
-
----
-## [網傳「世界盃觀眾雙眼全黑」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260712/)
-
-*2026-07-12*
-
-2026年7月初，社交媒體流傳一段AI生成影片，顯示身穿巴西球衣的男子雙眼完全漆黑，然後立即變回正常。
-
-2026年7月1日，Facebook專頁「無法理解的空中現象」發佈一段長約42秒的影片，顯示一名身穿巴西國家隊球衣的男子雙眼完全漆黑，約一秒後變回正常眼珠。影片多次重播該片段，普通話旁白宣稱該男子在2026年世界盃巴西對日本賽事的觀眾席上，以及指當他意識到被拍下時「立刻將眼睛轉換成人眼」。帖文內容與旁白相似。該影片在Facebook上獲得4,122個讚好、484個留言、538次分享及21萬次觀看。 [1]
-
-Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個帳戶名稱、帳號及頭像與「陳熯忠」相同的TikTok用戶在同日發佈相同影片及配上相同描述，影片獲得近1.8萬個讚好、793個留言、5,774次分享及逾100萬次觀看。 [3]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook----------.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-qoomessage.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTiktok-qoomessage.png&q=75)
-
-圖1-3：Facebook專頁「無法理解的空中現象」、Threads用戶「陳熯忠」及TikTok用戶「陳熯忠」影片截圖。
-
-在Google逆向搜尋「無法理解的空中現象」影片截圖，可發現X用戶「DeepWebSlinger」於2026年7月1日發佈相同男子影片，影片僅長9秒，同樣顯示該男子眼珠由全黑變為正常。影片沒有普通話旁白，也沒有多次重播相同片段，同時顯示更多畫面，如上方顯示巴西對日本的比分。影片顯示TikTok水印，包括其標誌、名字以及帳號「@theearthboys」。 [4]
-
-而在Google逆向搜尋「DeepWebSlinger」影片截圖，則可找到TikTok用戶「theearthboys」於6月30日發佈的相同影片，為目前可見之最早出處。該用戶帳號與「DeepWebSlinger」影片水印顯示相同。該影片在TikTok上獲得逾千萬次觀看及10萬次分享。 [5]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX-DeepWebSlinger.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTikTok-theearthboys.png&q=75)
-
-圖4-5：X用戶「DeepWebSlinger」及TikTok用戶「theearthboys」影片截圖。
-
-檢視「theearthboys」的主頁，可見該用戶在發佈網傳影片前，亦曾發佈三段相似影片，從縮圖可見，三段影片均顯示身穿阿根廷球衣的男子雙眼漆黑。 [6]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTikTok-theearthboys-profile.png&q=75)
-
-三段影片中，其中兩段影片中的男子雙眼全黑，再變回正常，另一段影片中的男子雙眼沒有變化。另外，其中兩段影片中的男子分別貌似已故巴西球星比利（Pelé）和阿根廷球星馬勒當拿（Diego Maradona），而網傳影片中的男子外貌亦與馬勒當拿相似。 [7-9] 兩人分別於2022年及2020年逝世。 [10,11]
-
-另外，把網傳影片截圖上傳至OpenAI的驗證工具，結果顯示有關影像使用OpenAI的工具生成，並含有源自OpenAI的SynthID水印。 [12] SynthID為Google Deepmind開發的技術，在AI生成的影像中加入肉眼無法察覺的數碼水印，以協助判斷影像是否由AI生成。 [13,14]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FOpenAI-verify-1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FOpenAI-verify-2.png&q=75)
-
-圖7-8：OpenAI驗證工具網頁截圖。
-
-綜合以上內容判斷，網傳影片源自TikTok，透過AI生成，並非真實影像。
-
-2026年7月初，社交媒體流傳一段影片，顯示身穿巴西球衣的男子雙眼完全漆黑，然後立即變回正常。
-
-經搜尋，影片源自一個TikTok帳戶，該用戶曾發佈數段相似影片，顯示穿球衣的男子雙眼漆黑再變回正常。其中兩段影片中的人物分別貌似已故球星比利和馬勒當拿，網傳影片中的男子亦與馬勒當拿相似。
-
-上傳影片截圖至OpenAI的驗證工具，結果顯示網傳影片為AI生成，並非真實影像。
-
-> 原文出處：[網傳「世界盃觀眾雙眼全黑」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260712/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -2908,3 +2686,205 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
 
 > 原文出處：[網傳「天上現紅激光」影片於委內瑞拉地震前流傳，源自大量發佈類似片段TikTok用戶](https://www.factchecklab.org/20260713/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳「世界盃觀眾雙眼全黑」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260712/)
+
+*2026-07-12*
+
+2026年7月初，社交媒體流傳一段AI生成影片，顯示身穿巴西球衣的男子雙眼完全漆黑，然後立即變回正常。
+
+2026年7月1日，Facebook專頁「無法理解的空中現象」發佈一段長約42秒的影片，顯示一名身穿巴西國家隊球衣的男子雙眼完全漆黑，約一秒後變回正常眼珠。影片多次重播該片段，普通話旁白宣稱該男子在2026年世界盃巴西對日本賽事的觀眾席上，以及指當他意識到被拍下時「立刻將眼睛轉換成人眼」。帖文內容與旁白相似。該影片在Facebook上獲得4,122個讚好、484個留言、538次分享及21萬次觀看。 [1]
+
+Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個帳戶名稱、帳號及頭像與「陳熯忠」相同的TikTok用戶在同日發佈相同影片及配上相同描述，影片獲得近1.8萬個讚好、793個留言、5,774次分享及逾100萬次觀看。 [3]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook----------.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-qoomessage.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTiktok-qoomessage.png&q=75)
+
+圖1-3：Facebook專頁「無法理解的空中現象」、Threads用戶「陳熯忠」及TikTok用戶「陳熯忠」影片截圖。
+
+在Google逆向搜尋「無法理解的空中現象」影片截圖，可發現X用戶「DeepWebSlinger」於2026年7月1日發佈相同男子影片，影片僅長9秒，同樣顯示該男子眼珠由全黑變為正常。影片沒有普通話旁白，也沒有多次重播相同片段，同時顯示更多畫面，如上方顯示巴西對日本的比分。影片顯示TikTok水印，包括其標誌、名字以及帳號「@theearthboys」。 [4]
+
+而在Google逆向搜尋「DeepWebSlinger」影片截圖，則可找到TikTok用戶「theearthboys」於6月30日發佈的相同影片，為目前可見之最早出處。該用戶帳號與「DeepWebSlinger」影片水印顯示相同。該影片在TikTok上獲得逾千萬次觀看及10萬次分享。 [5]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX-DeepWebSlinger.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTikTok-theearthboys.png&q=75)
+
+圖4-5：X用戶「DeepWebSlinger」及TikTok用戶「theearthboys」影片截圖。
+
+檢視「theearthboys」的主頁，可見該用戶在發佈網傳影片前，亦曾發佈三段相似影片，從縮圖可見，三段影片均顯示身穿阿根廷球衣的男子雙眼漆黑。 [6]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTikTok-theearthboys-profile.png&q=75)
+
+三段影片中，其中兩段影片中的男子雙眼全黑，再變回正常，另一段影片中的男子雙眼沒有變化。另外，其中兩段影片中的男子分別貌似已故巴西球星比利（Pelé）和阿根廷球星馬勒當拿（Diego Maradona），而網傳影片中的男子外貌亦與馬勒當拿相似。 [7-9] 兩人分別於2022年及2020年逝世。 [10,11]
+
+另外，把網傳影片截圖上傳至OpenAI的驗證工具，結果顯示有關影像使用OpenAI的工具生成，並含有源自OpenAI的SynthID水印。 [12] SynthID為Google Deepmind開發的技術，在AI生成的影像中加入肉眼無法察覺的數碼水印，以協助判斷影像是否由AI生成。 [13,14]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FOpenAI-verify-1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FOpenAI-verify-2.png&q=75)
+
+圖7-8：OpenAI驗證工具網頁截圖。
+
+綜合以上內容判斷，網傳影片源自TikTok，透過AI生成，並非真實影像。
+
+2026年7月初，社交媒體流傳一段影片，顯示身穿巴西球衣的男子雙眼完全漆黑，然後立即變回正常。
+
+經搜尋，影片源自一個TikTok帳戶，該用戶曾發佈數段相似影片，顯示穿球衣的男子雙眼漆黑再變回正常。其中兩段影片中的人物分別貌似已故球星比利和馬勒當拿，網傳影片中的男子亦與馬勒當拿相似。
+
+上傳影片截圖至OpenAI的驗證工具，結果顯示網傳影片為AI生成，並非真實影像。
+
+> 原文出處：[網傳「世界盃觀眾雙眼全黑」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260712/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳白宮發言人錯誤比較特朗普及拜登任內失業率，惟說法純屬虛構｜Factcheck Lab](https://www.factchecklab.org/20260630-2/)
+
+*2026-06-30*
+
+2026年6月26日，Threads用戶「IDS」轉發一則英語帖文，宣稱白宮發言人萊維特（Karoline Leavitt）表示美國總統特朗普（Donald Trump，又譯川普）治下的美國失業率為「歷史新低4.3%」，而前美國總統拜登（Joe Biden）當政時相關數字為「超糟糕的3.4%」。帖文在該句下澄清指拜登當政時失業率超過兩年維持在4%以下，並強調3.4%比4.3%低，意指拜登任內失業率較好。「IDS」引用的英語帖文則僅指萊維特發表有關言論，未有提供出處。 [1]
+
+6月27日Threads用戶「Thomas」同樣宣稱萊維特發佈相同言論，並形容有關言論為「玩反諷」。帖文附上一張圖片，顯示萊維特發言的相片、一張圓形的特朗普頭像以及下方有相同言論。 [2] 兩則帖文共獲得186個讚好、20個留言、27次分享及逾8千次瀏覽。
+
+「IDS」引用的英語帖文則獲得近4,000個讚好、786個留言、619次分享及逾19萬次瀏覽。 [3]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-ids_100.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-thomas.c.1984.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-god_bless_america0.png&q=75)
+
+圖1-3：Threads用戶「IDS」、「Thomas」及「#TRUCK _ BEST TRUCKS」帖文截圖。
+
+在Google搜尋上述帖文中的英語句子，可見之最早出處為X（前稱Twtitter）用戶於2026年6月24日的帖文。 [4,5] 帖文同樣僅得該句言論，並指為萊維特所說，以及一張附上相同文字、以萊維特照片作背景的圖片。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FX-James-Tate.png&q=75)
+
+在Google搜尋2026年6月1日至24日期間關於萊維特的新聞報導 [6] ，可發現《ABC News 4》於6月24日報導指萊維特剛放完產假復職 [7] ，惟未見提及失業率之報導。在Google搜尋2026年6月24日或以前關於萊維特及失業率的報導，並按時間排序，並未發現任何顯示她提及網傳言論的報導。 [8]
+
+在Google搜尋「unemployment rate Trump 4.3% Biden 3.4%」並把結果限制在2026年6月1日至24日之間，並未發現任何可靠資訊顯示有人曾比較兩個數字，並認為4.3%為較佳的失業率。 [9]
+
+翻查資料，美國勞工部於2026年6月5日發佈5月的美國就業數據，顯示失業率維持在4.3% [10,11] ，2023年1月的美國就業數據則顯示當時美國失業率為3.4%。 [12,13]
+
+事實查核機構Snopes於2026年6月26日曾查核相同說法，指出沒有報導顯示萊維特曾宣稱特朗普任內的4.3%失業率為歷史新低，也沒有跟拜登任內相關數字比較。Snopes判斷網傳說法錯誤。 [14]
+
+2026年6月，社交媒體流傳帖文，宣稱白宮發言人萊維特錯誤比較特朗普及拜登任內的失業率。有關帖文指萊維特稱特朗普任內的失業率為「歷史新低4.3%」，拜登當政時相關數字則為「超糟糕的3.4%」。
+
+網傳說法最早可見於一則X帖文，惟並無任何出處。搜尋相關字眼，並無發現任何報導顯示萊維特曾發表類似言論。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
+
+> 原文出處：[網傳白宮發言人錯誤比較特朗普及拜登任內失業率，惟說法純屬虛構｜Factcheck Lab](https://www.factchecklab.org/20260630-2/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳帖文稱「加拿大將《聖經》定為犯罪」與相關法案條文不符｜Factcheck Lab](https://www.factchecklab.org/20260630/)
+
+*2026-06-30*
+
+2026年6月8日，Threads用戶「Tony」發佈兩張圖片，首張圖片宣稱「加拿大剛將《聖經》定為犯罪」，並指該國「C-9法案」已獲參議院通過，取消了宗教保護條款；第二張圖片顯示分析該法案及相關爭議的文字，當中提到「法案條文並未明文禁止閱讀《聖經》或引用經文。 [1] 該用戶又在帖文下留言指「其實簡單啲講就係聖經人唔可以再用聖經誣捏同性戀」，並認為是「的確為和平踏上一小小小小步」。 [2]
+
+在此前一天，Threads用戶「唐康妮」亦發佈帖文宣稱「加拿大參議院已通過 C-9 法案，移除宗教保護條例，將聖經刑事化」，又指「若公開引用聖經關於婚姻、罪惡或上帝對性行為的看法，會視聖經為 『 仇恨言論』 ，因而導致『 故意宣揚仇恨』 」。 [3] 兩則帖文共獲得628個讚好、159個留言、791次分享及逾20萬次瀏覽。
+
+類似說法在更早時間亦於Facebook上流傳。Facebook用戶「Philip Ma」於2026年3月31日發佈帖文，同樣宣稱「加拿大剛剛將《聖經》定為有罪」及提到「C-9法案」，並指「一般基督徒僅僅因為在網路上或公共場合分享上帝的話語就面臨風險」，並附上以英語作類似宣稱的圖片。帖文獲得383個讚好、45個留言及245次分享。 [4]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-tonywongaya.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-tongtong.0509.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook-Philip-Ma.png&q=75)
+
+圖1-3：Threads用戶「Tony」、「唐康妮」及Facebook用戶「Philip Ma」帖文截圖。
+
+上述帖文均提到加拿大及「C-9法案」。在Google搜尋「Canada Bill C-9」，可找到加拿大司法部網站關於《打擊仇恨法案》（Combatting Hate Act，即C-9法案）的網頁，以及加拿大國會上此法案的頁面。 [5,6] 另外亦可找到《CBC新聞》的相關報導。 [7]
+
+《打擊仇恨法案》旨在修訂加拿大《刑事法典》（Criminal Code）中關於仇恨犯罪的條文，並禁止部分行為，例如恐嚇和阻撓他人進入宗教場所、學校、社區中心或其他主要由特定群體使用的場所，以及在公共場所展示某些符號以煽動對任何特定群體的仇恨等。 [8] 根據《CBC新聞》的報導，法案其中一項修訂引起宗教團體關注，該修訂移除仇恨言論罪容許人出於善意表達「基於相信宗教經典而形成的意見」（an opinion based on a belief in a religious text）的豁免。 [9]
+
+翻查《打擊仇恨法案》條文，移除的相關條文為《刑事法典》第319(3)(b)及319(3.1)(b)條，分別為「蓄意煽動仇恨」（Wilful promotion of hatred）及「蓄意宣揚反猶主義」（Wilful promotion of antisemitism）兩項罪名的豁免。 [10]
+
+根據《打擊仇恨法案》的定義，「仇恨」（hatred）為「一種強烈且極端的情感，明顯與辱斥（vilification）和憎惡（detestation）相連」。法案亦註明，不能僅因為一項言論「詆毀、羞辱、傷害或冒犯」（discredits, humiliates, hurts or offends），而視發表有關言論為煽動或促進仇恨。 [11]
+
+《打擊仇恨法案》最後的部分釐清，「蓄意煽動仇恨」、「蓄意宣揚反猶主義」及新增禁止展示「恐怖主義及仇恨符號」（terrorism and hate symbols）罪名的相關條文，不得解釋為「禁止任何人就公共利益事項發表言論，包括在討論、出版或辯論過程中發表的教育、宗教、政治或科學言論」，除非是故意通過發表有關言論「煽動對特定群體的仇恨」或「透過縱容、否認或淡化大屠殺表達反猶主義」。 [12]
+
+根據以上條文，《打擊仇恨法案》移除原本相關的仇恨罪行中以「出於善意」表達「基於相信宗教經典而形成的意見」之豁免，此修訂引起宗教團體關注。惟該法案並未把《聖經》「定為犯罪」，單純引用《聖經》亦不屬於法案定義的仇恨言論。
+
+事實查核機構Snopes於2026年3月底曾查核類似說法，指出加拿大並未刑事化公開閱讀、引述《聖經》內容。 [13] 《法新社》（AFP）亦於4月查核類似說法，其查核報告引述加拿大溫莎大學法學院（University of Windsor）榮休教授穆恩（Richard Moon）指出，法院過往對仇恨言論罪的定義狹窄，主要集中在「極端言論」或「構成誹謗、憎惡某群體成員的言論」。該報告同時引述加拿大公民自由協會（Canadian Civil Liberties Association, CCLA）的律師表示，移除相關豁免但沒有替代條文，或導致對某些宗教少數群體的迫害。 [14]
+
+CCLA曾就《打擊仇恨法案》發表聲明，表示多個公民團體擔心法案的含糊語言會令和平示威變得非法，並壓制不受歡迎的言論。聲明又批評加拿大政府在立法過程中沒有回應有關憂慮。 [15]
+
+2026年3月底，網上流傳帖文宣稱加拿大「將《聖經》定為犯罪」，並指在公開場合引用《聖經》亦可能被起訴，類似帖文於6月再度流傳。
+
+有關帖文提及的法案為加拿大《打擊仇恨法案》，這項法案修訂仇恨犯罪相關條文，其中移除「出於善意」表達「基於相信宗教經典而形成的意見」的豁免引起宗教及公民團體關注。
+
+翻查法案內容，該法案並未把《聖經》「定為犯罪」，單純引用《聖經》亦不屬於法案定義的仇恨言論。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
+
+> 原文出處：[網傳帖文稱「加拿大將《聖經》定為犯罪」與相關法案條文不符｜Factcheck Lab](https://www.factchecklab.org/20260630/)｜授權：CC BY-ND 4.0
+
+
+---
+## [網傳「世界盃看台出現貌似希特拉觀眾」圖片經AI後製｜Factcheck Lab](https://www.factchecklab.org/20260629/)
+
+*2026-06-29*
+
+2026年世界盃期間，網上流傳一張圖片，顯示看台上一名貌似希特拉的觀眾。對比直播影片可見，該觀眾外貌被修改。
+
+2026年世界盃於6月12日開幕。 [1] 2026年6月15日，Facebook用戶「白影」於群組「地獄梗圖社 3.0」發佈一張直播圖片，圖中看台有一位貌似希特拉（Adolf Hitler）的觀眾手持德國國旗，左上角顯示2026年世界盃E組德國（GER）對庫拉索（CUW）的比賽計分板。 [2] 同日，Facebook用戶「江以諾」於群組「地獄梗圖社 2.0」發佈相同圖片，配文稱「把對手當猶太人踢？」。 [3] 以上帖文共獲得1535個讚好、112個回應及77次分享。
+
+Threads用戶「Shouki」於2026年6月15日發佈相同圖片，該帖文下方「第三方查證」標註指類似相片經過變造。有用戶留言透過標記詢問Meta的人工智能助手Meta AI圖中男子是誰，Meta AI表示男子是在模仿希特拉，圖片大概率為經合成的改圖，但稱世界盃還未開始比賽且庫拉索並不與德國同組。 [4,5]
+
+Threads用戶「衍生的整奇怪圖日常」於同日發佈相似圖片，惟圖片上方加上文字「好在大炒對方7:1 不然要去集中營集體洗澡了」。帖文共獲得逾6.9萬個讚好、379個留言、逾2.8萬次分享及111萬次檢視。 [6]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F1-1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F2-1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F3.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F4-2.png&q=75)
+
+圖1-4：Facebook用戶「白影」和「江以諾」、Threads用戶「Shouki」和「衍生的整奇怪圖日常」帖文截圖。
+
+網傳圖片中央顯示兩行白色浮水印文字，使用Google翻譯識別為希伯來文「חדשות בטחון מהשטח ללא צנזורה」，意為「來自現場未經審查的安全新聞」。 [7] 使用Google搜索可發現一個同名Telegram頻道，該頻道早前發佈的其他影像顯示相同浮水印，但並未發現相同的網傳圖片。 [8]
+
+查看國際足協（FIFA）官方網站的2026年世界盃賽事資料，世界盃E組德國對庫拉索的比賽於香港時間6月15日凌晨1時舉行，德國最終7:1擊敗庫拉索。 [9] 上文中的Meta AI帖文發佈於6月15日下午4時，當時比賽已經結束，Meta AI卻聲稱「世界盃2026還沒開打，而且CUW是庫拉索，並不在德國同組」（見圖3），與事實不符。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-2.png&q=75)
+
+在Google搜索關鍵詞「Germany Curacao FIFA 2026」，可發現《FOX體育頻道》（FOX Sports）6月15日發佈於YouTube的比賽片段。 [10] 影片第12分49秒處可見相同比賽計分板和觀眾人群，惟畫面中手持德國國旗的男子髮型及面部特徵不同。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-2.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.jpeg&q=75)
+
+圖6-7：YouTube頻道「FOX Sports」影片截圖和網傳圖片。
+
+將網傳圖片上傳至OpenAI和Google Gemini驗證。 [11,12] Gemini檢測結果顯示，這張圖片並非由Google AI產生，但無法排除圖片由其他公司的AI工具或影像編輯程式產生或修改的可能性。OpenAI結果則顯示偵測到SynthID浮水印，圖片為使用OpenAI工具生成。
+
+SynthID是一項不可見的浮水印技術，透過將浮水印直接嵌入AI生成的媒體中，藉此標記和辨識AI生成內容。 [13,14]
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8-2.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.png&q=75)
+
+圖8-9：OpenAI和Google Gemini檢測結果截圖。
+
+使用Google翻譯理解德國黑森廣播公司（Hessischer Rundfunk）旗下的新聞網站《Hessenschau》報導，網傳圖片實際經AI修改，圖中面部經修改的男子名為Jan Weitzel。當日他帶著兒子觀看了德國的世界盃比賽，隨後卻發現改圖在網絡遭到廣泛傳播，他未成年兒子的面部卻清晰可見。目前他已在德國和美國對改圖製作者提起訴訟。 [15]
+
+《德國之聲》和《法新社》（AFP）均就相同發表事實查核報告。《德國之聲》判定網傳圖片經AI修改，《法新社》則判定該圖片經修改的諷刺內容，部分傳播這張虛假照片的賬號自稱是惡搞賬號。 [16,17]
+
+2026年世界盃於6月12日開幕。網絡流傳一張世界盃德國對庫拉索比賽的直播圖片，顯示看台出現貌似希特拉的觀眾手持德國國旗。
+
+翻查2026年6月15日比賽回顧片段可見，畫面中該男子髮型及面部特徵和網傳圖片不同。
+
+將網傳圖片上傳OpenAI檢測存在SynthID浮水印，圖片為使用OpenAI工具生成。
+
+圖中面部經修改的男子接受德國媒體採訪表示，目前已對改圖製作者提起訴訟。
+
+> 原文出處：[網傳「世界盃看台出現貌似希特拉觀眾」圖片經AI後製｜Factcheck Lab](https://www.factchecklab.org/20260629/)｜授權：CC BY-ND 4.0
