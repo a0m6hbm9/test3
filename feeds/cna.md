@@ -4,7 +4,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA） and the public
 - 轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 20:43 UTC
+- 最新文章時間：2026-12-05 21:01 UTC
 
 ## [北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050209.aspx)
 
@@ -320,6 +320,44 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 
 ---
+## [職業撞球巡迴賽高雄站　柯秉中返台參賽挺進16強 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612050211.aspx)
+
+*2026-12-05*
+
+（中央社記者 黎建忠 台北5日電）2026 CTPBA職業撞球巡迴賽高雄站今起點燃戰火，大會頭號種子「天王殺手」柯秉中特意趕回台參賽，首戰以9比0完勝廖鴻雁，接著再以10比3力退業餘好手黃昭男，順利挺進16強淘汰賽。
+
+柯秉中剛在中國奪下中式9號球冠軍、抱回人民幣200萬元（約新台幣990萬元）獎金，隨即趕回高雄參賽，首戰碰上自家撞球學院的學生廖鴻雁。
+
+儘管比賽中，廖鴻雁獲得幾次上場出桿機會，但受限於現場觀眾眾多、比賽張力太強，廖鴻雁顯得相當緊張，最終遭到柯秉中壓制，以0比9慘敗；柯秉中表示，比賽中自己也沒辦法指導他，賽後簡單聊了幾句，提醒學員放輕鬆一點。
+
+談到球具與球台感覺，柯秉中指出，平時在大陸打中式9號球，雖然使用的是同一款球，但這次在台灣打起來感覺球比較重，另外球台布摩擦力不同，顆星反彈感也有差異，比賽中花了一點時間適應。
+
+第2戰柯秉中對上業餘好手黃昭男，雖然一度以2比3落後，但找回節奏的柯秉中一口氣連下7局，拉開成9比3領先，提前奠定勝基。
+
+柯秉中平時主要專注於中式9號球訓練與比賽，因此這次回台打職業巡迴賽，他抱持放輕鬆的心態，一切順其自然、盡力發揮，期盼在16強淘汰賽繼續向冠軍挺進。
+
+本屆2026 CTPBA職業撞球巡迴賽高雄站由Fullcan Sports主辦，今、明2天在高雄市「Monster概念撞球場」舉行，總獎金新台幣34萬8000元，冠軍獨得10萬元。（編輯：李亨山）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[職業撞球巡迴賽高雄站　柯秉中返台參賽挺進16強 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612050211.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
 ## [今彩539第115294期開獎 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050210.aspx)
 
 *2026-12-05*
@@ -489,44 +527,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[國防部：明年教召12/9開放上網查詢　無試行20天規劃 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050204.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [新竹市耶誕點燈　火車站、州廳推光雕展演 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050203.aspx)
-
-*2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000138.jpg&q=75)
-
-（中央社記者 魯鋼駿 新竹市5日電）「2026新竹FUN聖誕」今天晚間登場，以「雙子座流星雨」為主題，串聯新竹火車站、新竹州廳、東門圓環及護城河等城市地標，其中火車站及新竹州廳規劃光雕展演。
-
-新竹市政府今天晚間舉辦耶誕點燈祈福儀式，安排教會團體詩歌獻唱、牧師及神父祈福等活動，並結合心願卡圓夢活動，共11家企業為500多名孩童實現心願。
-
-新竹市長高虹安表示，今年在新竹火車站及新竹州廳2處古蹟規劃整點光雕展演，其中火車站以新竹市吉祥物「皮卡」為主題，州廳則融入新竹玻璃工藝、耶誕節及百年前州廳改建等意象。
-
-高虹安說，新竹火車站站前廣場設有8公尺高的耶誕樹，東門城則設有7公尺高的皮卡及其夥伴，並安排定時雪景展演，民眾可從新竹州廳、護城河耶誕市集一路走到新竹火車站站前廣場，沿途欣賞各處耶誕景點。
-
-新竹市政府城市行銷處指出，新竹州廳光雕以「百年州廳的時空重奏」為主題，結合舊城印記、玻璃鑲嵌工藝及晶片科技；新竹火車站則以「皮卡的聖誕奇幻旅程」為主題，將星河、積木城堡與耶誕意象投影至百年建築。
-
-城銷處表示，護城河沿線設有「星落城河」、「流星織網」及「護城河水幕」等作品，耶誕燈飾即日起展出至12月31日，每天晚間5時至10時點亮，雙場域光雕於每天晚間6時至10時整點展演，其中新竹州廳光雕展至12月29日。（編輯：李亨山）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[新竹市耶誕點燈　火車站、州廳推光雕展演 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050203.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
