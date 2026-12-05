@@ -6,18 +6,18 @@
 - 公帑資助聲明：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-05 16:43 UTC
 
-## [https://news.un.org/zh/story/2026/12/1143306](https://news.un.org/zh/story/2026/12/1143306)
+## `https://news.un.org/zh/story/2026/12/1143306`
 
 > 原文出處：[https://news.un.org/zh/story/2026/12/1143306](https://news.un.org/zh/story/2026/12/1143306)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」） and the public
 
 
 ---
-## [https://news.un.org/zh/story/2026/12/1143308](https://news.un.org/zh/story/2026/12/1143308)
+## `https://news.un.org/zh/story/2026/12/1143308`
 
 > 原文出處：[https://news.un.org/zh/story/2026/12/1143308](https://news.un.org/zh/story/2026/12/1143308)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」） and the public
 
 
 ---
-## [https://news.un.org/zh/story/2026/12/1143310](https://news.un.org/zh/story/2026/12/1143310)
+## `https://news.un.org/zh/story/2026/12/1143310`
 
 > 原文出處：[https://news.un.org/zh/story/2026/12/1143310](https://news.un.org/zh/story/2026/12/1143310)｜授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」） and the public

@@ -6,7 +6,7 @@
 - 公帑資助聲明：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-05 16:44 UTC
 
-## [Man Utd v Coventry match delayed by fan protest](https://news.rthk.hk/rthk/en/component/k2/1880447-20261205.htm)
+## Man Utd v Coventry match delayed by fan protest
 
 Manchester United&#039;s Premier League match against Coventry on Saturday was delayed after United players and staff we...
 
@@ -24,7 +24,7 @@ Manchester United's Premier League match against Coventry on Saturday was delaye
 
 
 ---
-## [Marchand and Douglass shatter world records in Beijing](https://news.rthk.hk/rthk/en/component/k2/1880446-20261205.htm)
+## Marchand and Douglass shatter world records in Beijing
 
 French superstar L&eacute;on Marchand and US sensation Kate Douglass both set world records at the short-course world sw...
 
@@ -42,7 +42,7 @@ French superstar Léon Marchand and US sensation Kate Douglass both set world re
 
 
 ---
-## [Evening News on TV32 - Dec 5](https://news.rthk.hk/rthk/en/component/k2/1880437-20261205.htm)
+## Evening News on TV32 - Dec 5
 
 &lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Saturday, Dec 5, 2026&lt;/b&gt;&...
 
@@ -58,7 +58,7 @@ Top stories for Saturday, Dec 5, 2026
 
 
 ---
-## [Senior Citizen Card era to end as JoyYou comes of age](https://news.rthk.hk/rthk/en/component/k2/1880432-20261205.htm)
+## Senior Citizen Card era to end as JoyYou comes of age
 
 Hong Kong&#039;s Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou Ca...
 
@@ -76,7 +76,7 @@ Hong Kong's Senior Citizen Card is to be retired in February 2027 after more tha
 
 
 ---
-## [Tianwen-2 collects sample from Earth-circling asteroid](https://news.rthk.hk/rthk/en/component/k2/1880429-20261205.htm)
+## Tianwen-2 collects sample from Earth-circling asteroid
 
 China&#039;s Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 on Saturday, according to the...
 
@@ -94,7 +94,7 @@ China's Tianwen-2 probe carried out its first sampling operation on asteroid 201
 
 
 ---
-## [110,000 put on alert after hacking of accounting body](https://news.rthk.hk/rthk/en/component/k2/1880421-20261205.htm)
+## 110,000 put on alert after hacking of accounting body
 
 110,000 put on alert after hacking of accounting body
 
@@ -110,7 +110,7 @@ The Hong Kong Institute of Certified Public Accountants has reported a data brea
 
 
 ---
-## [Multiple killed in Pakistan mine hostage standoff](https://news.rthk.hk/rthk/en/component/k2/1880423-20261205.htm)
+## Multiple killed in Pakistan mine hostage standoff
 
 Multiple killed in Pakistan mine hostage standoff
 
@@ -126,7 +126,7 @@ Separatist militants launched a deadly attack on the major Reko Diq mining site 
 
 
 ---
-## [Niemann four clear at Aus Open as McIlroy slips behind](https://news.rthk.hk/rthk/en/component/k2/1880424-20261205.htm)
+## Niemann four clear at Aus Open as McIlroy slips behind
 
 Niemann four clear at Aus Open as McIlroy slips behind
 
@@ -142,7 +142,7 @@ A rock-solid Joaquin Niemann opened up a four-shot lead at the Australian Open o
 
 
 ---
-## [Students get aid pledge as mainland uni options boom](https://news.rthk.hk/rthk/en/component/k2/1880410-20261205.htm)
+## Students get aid pledge as mainland uni options boom
 
 Students get aid pledge as mainland uni options boom
 
@@ -158,7 +158,7 @@ Secretary for Education Christine Choi said on Saturday the government would con
 
 
 ---
-## [Game on for sports dispute resolution pilot](https://news.rthk.hk/rthk/en/component/k2/1880417-20261205.htm)
+## Game on for sports dispute resolution pilot
 
 Hong Kong&#039;s pilot scheme for resolving sports disputes is gaining traction in its first year, having already settle...
 
@@ -176,7 +176,7 @@ Hong Kong's pilot scheme for resolving sports disputes is gaining traction in it
 
 
 ---
-## [Trump picks UN envoy to be White House press secretary](https://news.rthk.hk/rthk/en/component/k2/1880411-20261205.htm)
+## Trump picks UN envoy to be White House press secretary
 
 Trump picks UN envoy to be White House press secretary
 
@@ -192,7 +192,7 @@ US President Donald Trump said United Nations ambassador Mike Waltz, who left a 
 
 
 ---
-## [Completion of bypass &#039;to bring momentum to economy&#039;](https://news.rthk.hk/rthk/en/component/k2/1880400-20261205.htm)
+## Completion of bypass &#039;to bring momentum to economy&#039;
 
 Completion of bypass 'to bring momentum to economy'
 
@@ -210,7 +210,7 @@ Edited by Robert Kemp
 
 
 ---
-## [US pilot rescued after F-16 jet crashes in Hormuz](https://news.rthk.hk/rthk/en/component/k2/1880404-20261205.htm)
+## US pilot rescued after F-16 jet crashes in Hormuz
 
 US pilot rescued after F-16 jet crashes in Hormuz
 
@@ -228,7 +228,7 @@ Edited by Robert Kemp
 
 
 ---
-## [Top court clears way for execution of Fort Hood killer](https://news.rthk.hk/rthk/en/component/k2/1880398-20261205.htm)
+## Top court clears way for execution of Fort Hood killer
 
 Top court clears way for execution of Fort Hood killer
 
@@ -246,7 +246,7 @@ Edited by Robert Kemp
 
 
 ---
-## [Twenty-six killed in Fujian expressway tunnel fire](https://news.rthk.hk/rthk/en/component/k2/1880402-20261205.htm)
+## Twenty-six killed in Fujian expressway tunnel fire
 
 Twenty-six killed in Fujian expressway tunnel fire
 
@@ -262,7 +262,7 @@ Edited by Robert Kemp
 
 
 ---
-## [Hong Kong to consolidate trade ties with Asean](https://news.rthk.hk/rthk/en/component/k2/1880394-20261205.htm)
+## Hong Kong to consolidate trade ties with Asean
 
 Hong Kong to consolidate trade ties with Asean
 
@@ -276,7 +276,7 @@ Edited by Robert Kemp
 
 
 ---
-## [US markets end lower as AI concerns unsettle investors](https://news.rthk.hk/rthk/en/component/k2/1880383-20261205.htm)
+## US markets end lower as AI concerns unsettle investors
 
 US markets end lower as AI concerns unsettle investors
 
@@ -294,7 +294,7 @@ Edited by Robert Kemp
 
 
 ---
-## [John Bolton sentenced to six months in jail](https://news.rthk.hk/rthk/en/component/k2/1880382-20261205.htm)
+## John Bolton sentenced to six months in jail
 
 John Bolton, who served as Donald Trump&#039;s national security advisor before becoming an outspoken critic of the US p...
 
@@ -314,7 +314,7 @@ Edited by Robert Kemp
 
 
 ---
-## [US economy unexpectedly shed jobs in November](https://news.rthk.hk/rthk/en/component/k2/1880365-20261204.htm)
+## US economy unexpectedly shed jobs in November
 
 US economy unexpectedly shed jobs in November
 
@@ -330,7 +330,7 @@ The US economy unexpectedly lost jobs in November, but the unemployment rate fel
 
 
 ---
-## [Cathay extends Dubai, Riyadh flight suspension](https://news.rthk.hk/rthk/en/component/k2/1880362-20261204.htm)
+## Cathay extends Dubai, Riyadh flight suspension
 
 Cathay extends Dubai, Riyadh flight suspension
 
@@ -346,7 +346,7 @@ Cathay Pacific has extended its suspension of flights to and from Dubai and Riya
 
 
 ---
-## [HKMU says cyberattack affected 670,000](https://news.rthk.hk/rthk/en/component/k2/1880357-20261204.htm)
+## HKMU says cyberattack affected 670,000
 
 HKMU says cyberattack affected 670,000
 
@@ -362,7 +362,7 @@ Hong Kong Metropolitan University (HKMU) on Friday confirmed a data breach after
 
 
 ---
-## [Evening News on TV32 - Dec 4](https://news.rthk.hk/rthk/en/component/k2/1880350-20261204.htm)
+## Evening News on TV32 - Dec 4
 
 &lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Friday, Dec 4, 2026&lt;/b&gt;&lt...
 
@@ -378,7 +378,7 @@ Top stories for Friday, Dec 4, 2026
 
 
 ---
-## [Five killed in fire at Russia&#039;s nuclear research hub](https://news.rthk.hk/rthk/en/component/k2/1880340-20261204.htm)
+## Five killed in fire at Russia&#039;s nuclear research hub
 
 An emergency that triggered a fire at Russia&#039;s main nuclear research centre in Sarov left five people dead, the cou...
 
@@ -398,7 +398,7 @@ Edited by Edmond Fong
 
 
 ---
-## [&#039;More help for middle-income families over childbirth&#039;](https://news.rthk.hk/rthk/en/component/k2/1880344-20261204.htm)
+## &#039;More help for middle-income families over childbirth&#039;
 
 'More help for middle-income families over childbirth'
 
@@ -418,7 +418,7 @@ Edited by Edmond Fong
 
 
 ---
-## [Beverage makers to carry the can in recycling push](https://news.rthk.hk/rthk/en/component/k2/1880325-20261204.htm)
+## Beverage makers to carry the can in recycling push
 
 Beverage makers to carry the can in recycling push
 
@@ -436,7 +436,7 @@ Edited by Edmond Fong
 
 
 ---
-## [HK, regional markets retreat as OpenAI fuels AI fears](https://news.rthk.hk/rthk/en/component/k2/1880329-20261204.htm)
+## HK, regional markets retreat as OpenAI fuels AI fears
 
 HK, regional markets retreat as OpenAI fuels AI fears
 
@@ -454,7 +454,7 @@ Edited by Edmond Fong
 
 
 ---
-## [13 FEHD staff arrested, suspended over leave &#039;fraud&#039;](https://news.rthk.hk/rthk/en/component/k2/1880335-20261204.htm)
+## 13 FEHD staff arrested, suspended over leave &#039;fraud&#039;
 
 13 FEHD staff arrested, suspended over leave 'fraud'
 
@@ -470,7 +470,7 @@ Edited by Edmond Fong
 
 
 ---
-## [Constitution powers national planning: CE](https://news.rthk.hk/rthk/en/component/k2/1880328-20261204.htm)
+## Constitution powers national planning: CE
 
 Constitution powers national planning: CE
 
@@ -488,7 +488,7 @@ Edited by Edmond Fong
 
 
 ---
-## [Sara Duterte takes stand in impeachment trial](https://news.rthk.hk/rthk/en/component/k2/1880314-20261204.htm)
+## Sara Duterte takes stand in impeachment trial
 
 Sara Duterte takes stand in impeachment trial
 
@@ -506,7 +506,7 @@ Edited by Edmond Fong
 
 
 ---
-## [Woolworths hit as hackers access data on 14m customers](https://news.rthk.hk/rthk/en/component/k2/1880312-20261204.htm)
+## Woolworths hit as hackers access data on 14m customers
 
 Woolworths hit as hackers access data on 14m customers
 
@@ -524,7 +524,7 @@ Edited by Edmond Fong
 
 
 ---
-## [&#039;Kwong family gets what they deserve’](https://news.rthk.hk/rthk/en/component/k2/1880318-20261204.htm)
+## &#039;Kwong family gets what they deserve’
 
 &ldquo;The Kwong family has gotten what they deserved,&rdquo; Abby Choi&#039;s partner, Chris Tam, said after Choi&#039;...
 
@@ -540,7 +540,7 @@ Edited by Edmond Fong
 
 
 ---
-## [Nepal returns flood victims&#039; bodies after DNA matches](https://news.rthk.hk/rthk/en/component/k2/1880321-20261204.htm)
+## Nepal returns flood victims&#039; bodies after DNA matches
 
 Nepal returns flood victims' bodies after DNA matches
 
@@ -556,7 +556,7 @@ Nepal has started handing over the remains of victims killed in an August flood 
 
 
 ---
-## [Trio found guilty of murdering Abby Choi](https://news.rthk.hk/rthk/en/component/k2/1880303-20261204.htm)
+## Trio found guilty of murdering Abby Choi
 
 Abby Choi&#039;s ex-husband, his father and brother were on Friday found guilty of murdering the 28-year-old celebrity m...
 
@@ -578,7 +578,7 @@ Edited by Edmond Fong
 
 
 ---
-## [Hang Seng Index slips amid wait on US jobs data](https://news.rthk.hk/rthk/en/component/k2/1880290-20261204.htm)
+## Hang Seng Index slips amid wait on US jobs data
 
 Hang Seng Index slips amid wait on US jobs data
 
@@ -596,7 +596,7 @@ Edited by Edmond Fong
 
 
 ---
-## [HK marks Constitution Day with flag-raising ceremony](https://news.rthk.hk/rthk/en/component/k2/1880291-20261204.htm)
+## HK marks Constitution Day with flag-raising ceremony
 
 HK marks Constitution Day with flag-raising ceremony
 
@@ -614,7 +614,7 @@ Edited by Cecil Wong
 
 
 ---
-## [Absconders working to destabilise HK, govt warns](https://news.rthk.hk/rthk/en/component/k2/1880278-20261204.htm)
+## Absconders working to destabilise HK, govt warns
 
 Absconders working to destabilise HK, govt warns
 
@@ -632,7 +632,7 @@ Edited by Cecil Wong
 
 
 ---
-## [US unemployment claims tumble to lowest since 1969](https://news.rthk.hk/rthk/en/component/k2/1880246-20261204.htm)
+## US unemployment claims tumble to lowest since 1969
 
 US unemployment claims tumble to lowest since 1969
 
@@ -650,7 +650,7 @@ Edited by Cecil Wong
 
 
 ---
-## [Barca&#039;s Yamal out until new year with hamstring injury](https://news.rthk.hk/rthk/en/component/k2/1880248-20261204.htm)
+## Barca&#039;s Yamal out until new year with hamstring injury
 
 Barca's Yamal out until new year with hamstring injury
 
@@ -668,7 +668,7 @@ Edited by Cecil Wong
 
 
 ---
-## [Tiger struggles to 77 in return to competitive golf](https://news.rthk.hk/rthk/en/component/k2/1880266-20261204.htm)
+## Tiger struggles to 77 in return to competitive golf
 
 Tiger struggles to 77 in return to competitive golf
 
@@ -686,7 +686,7 @@ Edited by Cecil Wong
 
 
 ---
-## [Fulham, Tottenham play to 1-1 draw in Premier League](https://news.rthk.hk/rthk/en/component/k2/1880268-20261204.htm)
+## Fulham, Tottenham play to 1-1 draw in Premier League
 
 Fulham, Tottenham play to 1-1 draw in Premier League
 
@@ -704,7 +704,7 @@ Edited by Cecil Wong
 
 
 ---
-## [China visit advanced ties to new stage: Kim Jong Un](https://news.rthk.hk/rthk/en/component/k2/1880277-20261204.htm)
+## China visit advanced ties to new stage: Kim Jong Un
 
 Democratic People&#039;s Republic of Korea leader Kim Jong Un returned home on Friday after concluding his first state v...
 
@@ -724,7 +724,7 @@ Edited by Cecil Wong
 
 
 ---
-## [Record El Nino fuels extremes as global heat rises](https://news.rthk.hk/rthk/en/component/k2/1880254-20261204.htm)
+## Record El Nino fuels extremes as global heat rises
 
 Record El Nino fuels extremes as global heat rises
 
@@ -742,7 +742,7 @@ Edited by Cecil Wong
 
 
 ---
-## [Nvidia chief acknowledges chips being smuggled abroad](https://news.rthk.hk/rthk/en/component/k2/1880258-20261204.htm)
+## Nvidia chief acknowledges chips being smuggled abroad
 
 Nvidia chief acknowledges chips being smuggled abroad
 
@@ -762,7 +762,7 @@ Edited by Cecil Wong
 
 
 ---
-## [Bitcoin slides after encryption alert, Nvidia dips](https://news.rthk.hk/rthk/en/component/k2/1880272-20261204.htm)
+## Bitcoin slides after encryption alert, Nvidia dips
 
 Bitcoin slides after encryption alert, Nvidia dips
 
@@ -780,7 +780,7 @@ Edited by Cecil Wong
 
 
 ---
-## [Minibus driver warned over food delivery on shift](https://news.rthk.hk/rthk/en/component/k2/1880237-20261203.htm)
+## Minibus driver warned over food delivery on shift
 
 Minibus driver warned over food delivery on shift
 
@@ -796,7 +796,7 @@ The Transport Department has told a minibus operator to ensure its drivers focus
 
 
 ---
-## [Jury in Abby Choi trial to resume deliberations on Fri](https://news.rthk.hk/rthk/en/component/k2/1880238-20261203.htm)
+## Jury in Abby Choi trial to resume deliberations on Fri
 
 Jury in Abby Choi trial to resume deliberations on Fri
 
@@ -814,7 +814,7 @@ Edited by Raymond Yeung
 
 
 ---
-## [Interpol adopts measures to tackle evolving threats](https://news.rthk.hk/rthk/en/component/k2/1880224-20261203.htm)
+## Interpol adopts measures to tackle evolving threats
 
 Interpol adopts measures to tackle evolving threats
 
@@ -832,7 +832,7 @@ Edited by Raymond Yeung
 
 
 ---
-## [Hong Kong police eye stronger Africa ties](https://news.rthk.hk/rthk/en/component/k2/1880212-20261203.htm)
+## Hong Kong police eye stronger Africa ties
 
 Hong Kong police eye stronger Africa ties
 
@@ -850,7 +850,7 @@ Edited by Raymond Yeung
 
 
 ---
-## [Evening News on TV32 - Dec 3](https://news.rthk.hk/rthk/en/component/k2/1880229-20261203.htm)
+## Evening News on TV32 - Dec 3
 
 &lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Thursday, Dec 3, 2026&lt;/b&gt;&...
 
@@ -866,7 +866,7 @@ Top stories for Thursday, Dec 3, 2026
 
 
 ---
-## [Study links sleep disorder with neurodegeneration](https://news.rthk.hk/rthk/en/component/k2/1880214-20261203.htm)
+## Study links sleep disorder with neurodegeneration
 
 Study links sleep disorder with neurodegeneration
 

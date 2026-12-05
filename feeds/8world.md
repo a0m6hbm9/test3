@@ -6,7 +6,7 @@
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-03 23:45 UTC
 
-## [淡滨尼组屋火患 基层义工将发起募捐助居民度难关](https://www.8world.com/singapore/tampines-fire-followup-3361461)
+## 淡滨尼组屋火患 基层义工将发起募捐助居民度难关
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--B6AO3awP--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F936169124_1999323580791664_1137018350020050497_n.jpg%3Fitok%3Dc7SCow_v&q=75)
 
@@ -32,7 +32,7 @@
 
 
 ---
-## [男子见警员到场后逃跑 涉推搡辱骂警员被捕](https://www.8world.com/singapore/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang-3361486)
+## 男子见警员到场后逃跑 涉推搡辱骂警员被捕
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--R3KlgehK--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_231046.png%3Fitok%3DaimGKStu&q=75)
 
@@ -56,7 +56,7 @@ The man was arrested for allegedly using criminal force to deter a public servan
 
 
 ---
-## [樟宜机场将迎来三层楼玻璃屋 设餐厅酒吧及活动空间](https://www.8world.com/singapore/new-3-storey-glasshouse-in-changi-3361471)
+## 樟宜机场将迎来三层楼玻璃屋 设餐厅酒吧及活动空间
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rqr6ASb5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fchangi_3_storey_glass.png%3Fitok%3DAcK-fWW5&q=75)
 
@@ -82,7 +82,7 @@ The man was arrested for allegedly using criminal force to deter a public servan
 
 
 ---
-## [私召车冲上路缘再撞组屋墙壁 50岁司机助查](https://www.8world.com/singapore/electric-suv-car-gostan-into-hdb-block-3361436)
+## 私召车冲上路缘再撞组屋墙壁 50岁司机助查
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2qmnwHW0--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fdesign_untitled_24.png%3Fitok%3DUCfrjqRK&q=75)
 
@@ -102,7 +102,7 @@ The man was arrested for allegedly using criminal force to deter a public servan
 
 
 ---
-## [尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作](https://www.8world.com/singapore/cadet-commission-3361466)
+## 尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作
 
 尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作
 
@@ -128,7 +128,7 @@ President Tharman said the SAF's future strength depends on whether Commandants 
 
 
 ---
-## [新加坡国际动漫展登场 创作者：人工原创艺术作品仍有市场](https://www.8world.com/singapore/comic-con-2026-day-one-3361456)
+## 新加坡国际动漫展登场 创作者：人工原创艺术作品仍有市场
 
 新加坡国际动漫展登场 创作者：人工原创艺术作品仍有市场
 
@@ -162,7 +162,7 @@ artificial intelligence
 
 
 ---
-## [武吉知马住宅疑遭破门行窃 现金外币及珠宝被偷](https://www.8world.com/singapore/bukit-timah-break-in-3361351)
+## 武吉知马住宅疑遭破门行窃 现金外币及珠宝被偷
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--IOxXetND--%2Fc_crop%2Ch_543%2Cw_966%2Cx_141%2Cy_31%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_204825.png%3Fitok%3DO0nDFZKn&q=75)
 
@@ -184,7 +184,7 @@ Police have not disclosed the total value of the missing items, and investigatio
 
 
 ---
-## [系统出现异常活动？Instarem暂停旗下所有服务](https://www.8world.com/singapore/instarem-service-suspended-3361176)
+## 系统出现异常活动？Instarem暂停旗下所有服务
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BmifwDgE--%2Fc_crop%2Ch_835%2Cw_1486%2Cx_212%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_174210.png%3Fitok%3D6qPBozu-&q=75)
 
@@ -210,7 +210,7 @@ Instarem疑似发给用户的电邮截图。（图：Reddit/Intentionallyabadger
 
 
 ---
-## [在家打麻将赌钱合法吗？专家：收费或找陌生人凑脚恐触法](https://www.8world.com/singapore/cna-explains-when-does-mahjong-or-other-social-gambling-become-illegal-3361306)
+## 在家打麻将赌钱合法吗？专家：收费或找陌生人凑脚恐触法
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Zsur6RdJ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_172907.png%3Fitok%3DQLbbekmk&q=75)
 
@@ -300,7 +300,7 @@ Low指出，主办人不能单凭自己认识所有玩家，就把来自不同�
 
 
 ---
-## [金文泰自然步道开放 陈圣辉：须发挥创意将大自然融入城市环境](https://www.8world.com/singapore/clementi-nature-trail-3361191)
+## 金文泰自然步道开放 陈圣辉：须发挥创意将大自然融入城市环境
 
 全长约两公里的金文泰自然步道今天（5日）正式开放。国家发展部兼外交部政务部长陈圣辉表示，在土地资源有限的情况下，我国必须发挥创意，设法将大自然融入城市环境。 连接金文泰路、铁道走廊和乌鲁班丹公园连道的金文泰自然步道，为公众提供一个能亲近大自然的新休闲去处。步道之前是由社区参与规划建设。 国家公园局自然保护处副处长林玮玲说：“居民和社区一直与我们携手提升这里的自然栖息地，沿途中也种植了本地原生的树木。” 国家发展部兼外交部政务部长陈圣辉出席金文泰自然步道的推介仪式时表示，在本地，保护绿地并非理所当然，而是经过深思熟虑后作出的抉择。 他说：“我们未必会对每一项发展计划或每一个决定都持有相同的看法，但我们可以相互聆听，体谅彼此所面对的限制，同时肯定大家持续携手取得的进展。因此让我们保持沟通渠道畅通，给予彼此一些信任。” 国家公园局今天（5日）也在Facebook发文表示，随着这条步道竣工，规划中全长18公里的休闲绿化网络，已有约14公里向公众开放。整个网络最终将连接铁道走廊和裕廊湖花园。
 
@@ -308,7 +308,7 @@ Low指出，主办人不能单凭自己认识所有玩家，就把来自不同�
 
 
 ---
-## [渣打网上和手机银行服务暂无法使用 银行：正努力恢复](https://www.8world.com/singapore/stanchart-singapore-online-and-mobile-banking-services-temporarily-3361291)
+## 渣打网上和手机银行服务暂无法使用 银行：正努力恢复
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XR5Q5Q1k--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2F3846882-20171006-sg-stanchart-inquiry-2.jpg%3Fitok%3DwkojabVw&q=75)
 
@@ -332,7 +332,7 @@ standard chartered bank
 
 
 ---
-## [草根书室明年8月底结业 读者感惋惜](https://www.8world.com/singapore/readers-feel-saddened-that-grassroots-bookroom-is-going-to-close-down-3361076)
+## 草根书室明年8月底结业 读者感惋惜
 
 本地华文书店草根书室宣布，由于位于武吉巴梳路的店址不获续租，加上资金即将耗尽，书店将在明年8月31日结束营业。 草根书室董事林韦地接受《8视界新闻网》访问时透露，书室大约三个月前接到业主通知，表示有其他租户开出更高的租金。考虑到搬迁所需的开销庞大，以及未来经营的不确定性，书店决定不续租并结束营业。 书店三名股东在2014年投入一笔资金，原本只做好经营三年的准备，却在读者的支持下走过了12个年头，期间只追加过一次资金。
 
@@ -346,7 +346,7 @@ standard chartered bank
 
 
 ---
-## [枪杀美国医保巨头总裁 枪手道歉求刑不超过25年](https://www.8world.com/world/mangione-asks-us-judge-for-no-more-than-25-year-sentence-3361426)
+## 枪杀美国医保巨头总裁 枪手道歉求刑不超过25年
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4hMIC65P--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F2026-12-04t200420z_566893421_rc2gymad4x70_rtrmadp_5_unitedhealth-ceo-mangione.jpg%3Fitok%3DL4a-Vh3r&q=75)
 
@@ -376,7 +376,7 @@ standard chartered bank
 
 
 ---
-## [一艘油轮在阿联酋附近海域遭不明物体击中引发火患](https://www.8world.com/world/uae-oil-tanker-3361346)
+## 一艘油轮在阿联酋附近海域遭不明物体击中引发火患
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--n6bS7Cm3--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F2026-12-04t153744z_2081682655_rc231pa45toh_rtrmadp_3_iran-crisis-shipping-emirates.jpg%3Fitok%3DLH6E_YHC&q=75)
 
@@ -404,7 +404,7 @@ An oil tanker caught fire after being hit by an unknown object 18 nautical miles
 
 
 ---
-## [美国母子遭自养三只大型犬袭击身亡](https://www.8world.com/world/man-81-year-mother-fatally-mauled-3-large-dog-3361196)
+## 美国母子遭自养三只大型犬袭击身亡
 
 美国弗吉尼亚州中部一名男子与八旬母亲在家中，遭自养的三只大型卡斯罗犬袭击身亡。美联社报道，坎贝尔县警长办公室副主管布莱恩·默里（Brian Murray）说，警方星期三（2日）深夜接获通报赶抵现场时，三只狗极具攻击性，导致警员无法靠近检查受害者情况，最终不得不开枪将狗击毙。两人在不同地方被攻击警方在车道上发现48岁男子的尸体，他81岁的母亲则倒毙在后院。调查人员相信，老妇可能在早些时候遇害。儿子稍后抵达住家时，可能刚下车便遭狗群袭击。警方猜测，儿子甚至不知道母亲死在20多米的地方。法医表示，两人的死因均为多处“锐器及钝器伤“，伤势确认由狗造成。目前案件仍在调查中。美国年均43人遭狗攻击死亡卡斯罗犬是源自意大利的大型獒犬，过去主要用于看守及狩猎，成年犬的肩高可达68公分，体重可超过45公斤。犬类行为专家指出，不能单凭犬种认定狗会攻击主人，而狗的行为受到遗传、训练、社会化、健康及环境等多重因素影响。若狗突然攻击家人，背后可能涉及疾病、神经系统变化、疼痛、恐惧或压力等因素。根据美国疾病控制与预防中心的数据，在2011年至2021年间，美国共有468人因遭犬只咬伤或撞击而死亡，平均每年有43人。
 
@@ -432,7 +432,7 @@ An oil tanker caught fire after being hit by an unknown object 18 nautical miles
 
 
 ---
-## [巴基斯坦西南部采矿营地遭袭击 至少五人死亡](https://www.8world.com/world/pakistan-mine-attack-3361126)
+## 巴基斯坦西南部采矿营地遭袭击 至少五人死亡
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RJaG6UT4--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_170917.png%3Fitok%3D70Fjln5l&q=75)
 
@@ -458,7 +458,7 @@ A separatist militant attack on the camp for the Reko Diq copper-gold mining pro
 
 
 ---
-## [黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情](https://www.8world.com/world/jensen-huang-testimony-transcript-3361086)
+## 黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--W4AuENVF--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjensen.jpg%3Fitok%3DBxofT1FA&q=75)
 
@@ -492,7 +492,7 @@ The US Parliament released the transcript of Jensen Huang's closed-door question
 
 
 ---
-## [特朗普任命美国驻联合国大使沃尔兹为白宫新闻秘书](https://www.8world.com/world/mike-waltz-appointed-as-white-house-press-secretary-3361081)
+## 特朗普任命美国驻联合国大使沃尔兹为白宫新闻秘书
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--pnfVX-n6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fimages.jpg%3Fitok%3DjCiBA_ad&q=75)
 
@@ -524,7 +524,7 @@ white house press secretary
 
 
 ---
-## [纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治](https://www.8world.com/world/us-chef-dies-after-subway-attack-3361051)
+## 纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EzoEWMg_--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Funtitled.jpg%3Fitok%3D5E1dxsV4&q=75)
 
@@ -554,7 +554,7 @@ white house press secretary
 
 
 ---
-## [日本西部和东部接下来几天或出现降和强风](https://www.8world.com/world/japan-weather-3361041)
+## 日本西部和东部接下来几天或出现降和强风
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--G3frO9uq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F29%2F2026-09-29_15h47_35.png%3Fitok%3DdzbTbgHJ&q=75)
 
@@ -584,7 +584,7 @@ Japan's Meteorological Agency warned that western and eastern Japan could see he
 
 
 ---
-## [美国官员：政府系统网络入侵事件 黑客或同中国有关联](https://www.8world.com/world/chinese-linked-hackers-us-breach-3361031)
+## 美国官员：政府系统网络入侵事件 黑客或同中国有关联
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Bh8N9oaP--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2F19_4.jpg%3Fitok%3DcAN8bzIP&q=75)
 
@@ -606,7 +606,7 @@ Japan's Meteorological Agency warned that western and eastern Japan could see he
 
 
 ---
-## [脚下地面突塌陷 土耳其三路人坠五米深坑](https://www.8world.com/world/turkey-sinkhole-3361001)
+## 脚下地面突塌陷 土耳其三路人坠五米深坑
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--UrkdZuoM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_073011_3.png%3Fitok%3DTePPWfYQ&q=75)
 
@@ -646,7 +646,7 @@ Authorities evacuated people from a nearby five-storey building and the shops be
 
 
 ---
-## [曾称新加坡人“最肮脏” 韩部长提名人惹议](https://www.8world.com/world/south-koreas-interior-minister-nominee-under-fire-3360951)
+## 曾称新加坡人“最肮脏” 韩部长提名人惹议
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Th-FPIc5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fkorea.jpg%3Fitok%3DDn1CR4kd&q=75)
 
@@ -678,7 +678,7 @@ Authorities evacuated people from a nearby five-storey building and the shops be
 
 
 ---
-## [美军战机在霍尔木兹海峡附近坠毁 飞行员获救](https://www.8world.com/world/pilot-rescued-after-us-fighter-jet-went-down-near-strait-of-hormuz-3360916)
+## 美军战机在霍尔木兹海峡附近坠毁 飞行员获救
 
 一架美军F-16战斗机昨天（4日）在霍尔木兹海峡附近坠毁，飞行员获救。美国有线电视新闻网（CNN）引述两名知情人士报道，初步迹象显示，战机可能是被击落的，但坠毁原因仍有待查明。其中一名消息人士透露，飞行员落入海峡后，先由一艘无人艇救起，再由美国空军搜救特遣队接走。美国总统特朗普接受福克斯新闻访问时称，飞行员目前状况良好。他随后在加利福尼亚州出席里根国防论坛时指出，也可能是飞机本身出现故障，目前尚无法确定坠毁原因。霍尔木兹海峡多艘油轮遇袭英国海上贸易行动办公室通报，霍尔木兹海峡在本星期一、星期三和星期五均有油轮遇袭。美国中央司令部也发布视频，显示美军星期四攻击一艘据称试图布设水雷的伊朗无人艇。今年4月，一架美军F-15战机在伊朗上空被击落，美军随后展开大规模搜救行动。战争初期，也有三架美军F-15战机遭科威特防空部队误击坠毁。
 
@@ -716,7 +716,7 @@ A US military F-16 fighter jet crashed near the Strait of Hormuz on the 4th, and
 
 
 ---
-## [新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军](https://www.8world.com/sports/international-marathon-3361451)
+## 新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军
 
 新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军
 
@@ -734,7 +734,7 @@ Singapore runners swept the men's and women's half marathon titles at the Singap
 
 
 ---
-## [足坛消息：托特纳姆在英超 以1比1踢和富勒姆](https://www.8world.com/sports/epl-itacup-3359941)
+## 足坛消息：托特纳姆在英超 以1比1踢和富勒姆
 
 英格兰超级足球联赛消息：托特纳姆以1比1，踢和富勒姆。意大利杯足球赛消息：尤文图斯在16强赛中，以2比1击退萨索洛，成功打进复赛。
 
@@ -754,7 +754,7 @@ Italian Cup round of 16: Juventus beat Sassuolo 2-1 to advance to the quarter-fi
 
 
 ---
-## [亚洲冠军杯二级足球联赛 狮城水手队晋级16强](https://www.8world.com/sports/afc-champions-3359876)
+## 亚洲冠军杯二级足球联赛 狮城水手队晋级16强
 
 *2026-12-03*
 
@@ -782,7 +782,7 @@ Lion City Sailors Football Club
 
 
 ---
-## [国际乒联混合团体世界杯：中国和日本队提前晋级半决赛](https://www.8world.com/sports/ttf-mixed-team-world-cup-3359686)
+## 国际乒联混合团体世界杯：中国和日本队提前晋级半决赛
 
 *2026-12-03*
 
@@ -814,7 +814,7 @@ China and Japan both booked their places in the semi-finals early after winning 
 
 
 ---
-## [西甲：皇家社会0比4惨败给皇马](https://www.8world.com/sports/la-liga-real-sociedad-real-madrid-3357991)
+## 西甲：皇家社会0比4惨败给皇马
 
 *2026-12-03*
 
@@ -832,7 +832,7 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 
 
 ---
-## [英超：切尔西补时连进两球 2比1险胜水晶宫](https://www.8world.com/sports/epl-chelsea-crystal-palace-3357976)
+## 英超：切尔西补时连进两球 2比1险胜水晶宫
 
 *2026-12-03*
 
@@ -858,7 +858,7 @@ English Premier League
 
 
 ---
-## [意大利杯：克雷莫内塞2比0战胜科莫 打进复赛](https://www.8world.com/sports/coppa-italia-us-cremonese-3357966)
+## 意大利杯：克雷莫内塞2比0战胜科莫 打进复赛
 
 *2026-12-03*
 
@@ -878,7 +878,7 @@ In the Italian Cup round of 16, Cremonese beat Como 2-0 away from home. Cremones
 
 
 ---
-## [德国杯：莱比锡加时赛5比4险胜莱沃库森 晋级复赛](https://www.8world.com/sports/dfb-pokal-leipzig-3357961)
+## 德国杯：莱比锡加时赛5比4险胜莱沃库森 晋级复赛
 
 *2026-12-03*
 
@@ -902,7 +902,7 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 
 
 ---
-## [意杯：国际米兰1比0胜热那亚](https://www.8world.com/sports/coppa-italia-3357166)
+## 意杯：国际米兰1比0胜热那亚
 
 意大利杯足球赛消息：国际米兰在16强赛中，以1比0小胜热那亚，成功打进复赛。
 
@@ -914,7 +914,7 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 
 
 ---
-## [德国杯：霍尔斯坦基尔5比2力挫科隆](https://www.8world.com/sports/dfb-pokal-3357136)
+## 德国杯：霍尔斯坦基尔5比2力挫科隆
 
 德国杯足球赛消息：霍尔斯坦基尔在16强赛中，以5比2力挫科隆，成功打进复赛。斯图加特以2比1，淘汰德累斯顿迪纳摩。拜仁慕尼黑以6比1，轻取柏林赫塔，轻松过关。门兴格拉德巴赫以1比2，输给达姆施塔特，无缘八强。
 
@@ -932,7 +932,7 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 
 
 ---
-## [英超：考文垂击败伊普斯维奇](https://www.8world.com/sports/premier-league-3357126)
+## 英超：考文垂击败伊普斯维奇
 
 英格兰超级足球联赛消息：考文垂以2比0，击败伊普斯维奇。
 
@@ -946,7 +946,7 @@ English Premier League
 
 
 ---
-## [意甲：亚特兰大击败莱切 体育米兰小胜卡利亚里](https://www.8world.com/sports/italy-serie-a-3356206)
+## 意甲：亚特兰大击败莱切 体育米兰小胜卡利亚里
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vKGxJd3G--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75)
 
@@ -964,7 +964,7 @@ Cagliari were beaten 1-0 by AC Milan.
 
 
 ---
-## [搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲](https://www.8world.com/e-news/tay-yin-yin-3361336)
+## 搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲
 
 Chris Hemsworth险遭男子飞扑，对方是在狮城突袭Ariana Grande的惯犯！
 
@@ -1012,7 +1012,7 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 
 ---
-## [Chris Hemsworth险遭男子飞扑，对方是在狮城突袭Ariana Grande的惯犯！](https://www.8world.com/e-news/chris-hemsworth-3360996)
+## Chris Hemsworth险遭男子飞扑，对方是在狮城突袭Ariana Grande的惯犯！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SfskDudR--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_chrishemsworth_01.jpg%3Fitok%3DWYEYfzTU&q=75)
 
@@ -1048,7 +1048,7 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 
 ---
-## [升格二宝爸后准备结扎？高尔宣自曝太幸福反而写不出歌！](https://www.8world.com/people/osn-3360946)
+## 升格二宝爸后准备结扎？高尔宣自曝太幸福反而写不出歌！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1uWSsL8j--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
@@ -1118,7 +1118,7 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 
 ---
-## [靠歌曲版税实现财富自由，黄小琥扬言：可养10个小鲜肉！](https://www.8world.com/e-news/tiger-huang-3360926)
+## 靠歌曲版税实现财富自由，黄小琥扬言：可养10个小鲜肉！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--AEt8Tbvd--%2Fc_crop%2Ch_720%2Cw_1280%2Cx_0%2Cy_75%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20260512_ent_tigerhuang.jpg%3Fitok%3DlDjJHzeu&q=75)
 
@@ -1160,7 +1160,7 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 
 ---
-## [BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)
+## BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1uWSsL8j--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
@@ -1210,7 +1210,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 
 ---
-## [言承旭、张钧甯狮城患急性肠胃炎缺席活动，曹瑞原导演代为致歉](https://www.8world.com/e-news/jerry-yan-ning-chang-3360881)
+## 言承旭、张钧甯狮城患急性肠胃炎缺席活动，曹瑞原导演代为致歉
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4WAJyxQr--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_jerryyan.jpg%3Fitok%3DhgGiREFZ&q=75)
 
@@ -1250,7 +1250,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 
 ---
-## [晒超声波照分享喜悦，关楚耀要当爸爸了！](https://www.8world.com/e-news/kelvin-kwan-3361356)
+## 晒超声波照分享喜悦，关楚耀要当爸爸了！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9zGFU83x--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_kelvinkwan.jpg%3Fitok%3D0jg9oLQ8&q=75)
 
@@ -1282,7 +1282,7 @@ Joann也罕有分享怀孕初期的辛酸，透露当时孕吐相当严重，加
 
 
 ---
-## [BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://www.8world.com/travel/new-arts-space-bkk-3361286)
+## BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kn6SFoNE--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3DPQHi2SYO&q=75)
 
@@ -1406,7 +1406,7 @@ Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。
 
 
 ---
-## [凭实力提前退休！日本两只山羊靠吃超额完成KPI](https://www.8world.com/omg/jr-goat-3361261)
+## 凭实力提前退休！日本两只山羊靠吃超额完成KPI
 
 别人打工吃苦，它们打工吃草，竟然还吃到提前退休！JR东日本今年10月9日迎来两名萌系员工，分别是1岁的公羊Nagi和2岁的母羊Pokke。它们在东京四谷站上班，工作内容只有一个：吃！这项另类除草计划由车站员工提出，希望减少机器除草产生的噪音及环境负担。两只山羊从神奈川县租借而来，负责清理约900平方米的草地。原定年底完成的任务，这对吃货搭档只花了约一个半月，就把能吃的杂草几乎啃光了。眼看工作餐告罄，车站员工还得额外提供牧草。JR东日本因此安排它们于12月1日提前退休，返回牧场过冬。
 
@@ -1442,7 +1442,7 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 
 ---
-## [连AI都不想上班了？机器人便利店员工竟然跑路！](https://www.8world.com/omg/ai-work-strike-3361256)
+## 连AI都不想上班了？机器人便利店员工竟然跑路！
 
 还在担心饭碗被AI抢走？人家连试用期都未必过得了！中国机器人公司智元机器人（AGIBOT）早前在上海一家便利店展开24小时打工挑战，派出6台精灵G2人形机器人担任试用期员工，负责迎宾、取货、补货、冲咖啡、收银、准备熟食及清洁等工作，吸引超过200万人在线观看直播，当起线上监工。为了测试机器人的应变能力，考官故意弄乱货架，甚至亲自充当人形路障。一番花式刁难竟惹来机器人吐槽“工作好难”，还回怼考官：“你胆子真是肥嘟嘟的！”
 
@@ -1476,7 +1476,7 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 
 ---
-## [晒病床照宣布取消多项工作，黄小柔发文向亲友致歉！](https://www.8world.com/e-news/sunnie-huang-3361251)
+## 晒病床照宣布取消多项工作，黄小柔发文向亲友致歉！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--mWaUm5xJ--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_sunniehuang.jpg%3Fitok%3D93WrnRa4&q=75)
 
@@ -1514,7 +1514,7 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 
 ---
-## [停工8年传来好消息，张宇正在规划个人巡演](https://www.8world.com/music/phil-chang-3361181)
+## 停工8年传来好消息，张宇正在规划个人巡演
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VM6NXJtT--%2Fc_crop%2Ch_540%2Cw_960%2Cx_0%2Cy_109%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_philchang_01.jpg%3Fitok%3DM7YI_G0w&q=75)
 
@@ -1554,7 +1554,7 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 
 ---
-## [屡遭追问爱子被淋奶油一事，郑嘉颖当场黑脸拒绝回应！](https://www.8world.com/e-news/kevin-cheng-3361171)
+## 屡遭追问爱子被淋奶油一事，郑嘉颖当场黑脸拒绝回应！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--dQIzUUeJ--%2Fc_crop%2Ch_1305%2Cw_2320%2Cx_339%2Cy_101%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_kevincheng_01.png%3Fitok%3DFbyl4GFn&q=75)
 
@@ -1604,7 +1604,7 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 
 ---
-## [节目表（12月7日至12月13日）](https://www.8world.com/movies-shows/tv-highlights-3361101)
+## 节目表（12月7日至12月13日）
 
 Signal: Part 2悬疑神剧“Signal”正式推出第2季，李帝勋、金憓秀、赵震雄3大主演原班回归，金牌编剧金银姬也再度操刀。故事延续首季留下的悬念，过去与现在的刑警再次透过神秘无线电联手查案，这回更将深挖政商勾结与公权力腐败的黑幕。12月7日，星期一，HBO Max上线。
 
