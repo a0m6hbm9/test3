@@ -4,10 +4,8 @@
     <title>聯合國新聞 UN News（中文）（轉載 feed）</title>
     <link>https://news.un.org/zh/</link>
     <description>聯合國新聞 UN News（中文） 自動轉載 ─ 授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）</description>
-    <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>rss_sources pipeline</generator>
     <language>zh-Hant</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:47:45 +0000</lastBuildDate>
     <item>
       <title>https://news.un.org/zh/story/2026/12/1143306</title>
       <link>https://news.un.org/zh/story/2026/12/1143306</link>
