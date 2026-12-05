@@ -65,8 +65,6 @@ The department reported seven major fires, involving factories, a banquet hall, 
 
 The Independent also reported firework-related incidents in other Indian states, including Tamil Nadu, Madhya Pradesh, and Rajasthan, where people were killed. Hundreds more were treated for burn injuries nationwide.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F85fd41522262882203e1d9ae4c225ee85bb98213f766fa2face773b9ede74f49%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[Video of man twirling with firecrackers filmed in south India, unrelated to Delhi fire | annie lab](https://annielab.org/2026/12/03/video-of-man-twirling-with-firecrackers-filmed-in-south-india-unrelated-to-delhi-fire/)｜授權：CC BY-ND 4.0
 
 
@@ -117,8 +115,6 @@ A Threads post in Chinese, for example, uses a screenshot of Nepali on stage wit
 
 Nepali himself also posted on his TikTok page an excerpt from the contest and later shared the link to it on his Facebook (archived here ) on Nov. 10. Some of the circulating versions of the clip featuring his opening recollection has a watermark of his TikTok account. While his account remains active, the clip has been removed.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F78d243edba255e4917e21e622f71fac00f18594401fd041149c2ef7a3618b146%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[Japanese speech contest winner’s remarks taken out of context, portrayed as provocative | annie lab](https://annielab.org/2026/11/27/japanese-speech-contest-winners-remarks-taken-out-of-context-portrayed-as-provocative/)｜授權：CC BY-ND 4.0
 
 
@@ -168,8 +164,6 @@ The agency’s Xiaohongshu profile also displayed business credentials. By scann
 We contacted the Embassy of Japan in China via email to clarify the current visa requirements, but we have not received a response at the time of publication.
 
 Meanwhile, the embassy’s guidance lists pension certificates and other financial documents, such as property ownership certificate, and credit card records, as alternatives to an employment certificate for certain tourist visa applications.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fd0ba329056213b3258270d4011b4d7066e73674346f7281bd942df8d6f480ca1%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[Japan did not introduce visa-free entry for Chinese citizens 65 and older | annie lab](https://annielab.org/2026/11/19/japan-did-not-introduce-visa-free-entry-for-chinese-citizens-65-and-older/)｜授權：CC BY-ND 4.0
 
@@ -228,8 +222,6 @@ Overseas Filipino workers gathered outside the United Centre in Admiralty, where
 The protest was livestreamed through BAYAN Hongkong & Macau’s Facebook page on Nov. 8.
 
 Philippine media outlet Rappler also fact-checked the same claim and concluded that unrelated audio was added to the video.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fb2eebb5018274a28423f304df60cedf3cb03600c9b95aceb99f622e9444b0b46%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[False: Video of Sara Duterte’s Hong Kong event altered with unrelated chanting | annie lab](https://annielab.org/2026/11/17/false-video-of-sara-dutertes-hong-kong-event-altered-with-unrelated-chanting/)｜授權：CC BY-ND 4.0
 
@@ -313,8 +305,6 @@ Euronews reported that on Sept. 4, Nunez met with three police unions that compl
 
 Alliance Police Nationale posted a compilation of photographs on Facebook on Sept. 15. In another Facebook post, the union expressed support in French for colleagues deployed during the Oct. 24 protests.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fb2eebb5018274a28423f304df60cedf3cb03600c9b95aceb99f622e9444b0b46%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[No evidence suggests French police joined Oct. 24 protest march | annie lab](https://annielab.org/2026/11/14/no-evidence-suggests-french-police-joined-oct-24-protest-march/)｜授權：CC BY-ND 4.0
 
 
@@ -373,12 +363,6 @@ Reported reasons for the protests include high living costs, economic pressures,
 
 Full Fact examined several viral claims about the protests involving AI-generated images and videos, edited photographs, or footage from unrelated events. The fact-checking organization found that some material shared as evidence of the unrest was fabricated or presented without proper context.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F9aa040de1b087d25d7cbb0986cb236cf814d3f64ac40db395d08102f57024f5b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F78d243edba255e4917e21e622f71fac00f18594401fd041149c2ef7a3618b146%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
-
 > 原文出處：[False: Images of Paris shops hanging ham outside are manipulated using AI | annie lab](https://annielab.org/2026/11/04/false-images-of-paris-shops-hanging-ham-outside-are-manipulated-using-ai/)｜授權：CC BY-ND 4.0
 
 
@@ -416,10 +400,6 @@ In another protest on Oct. 24, demonstrators responded to allegations that two p
 Organizers called for greater police accountability and an end to what they described as impunity within the police force. CBC said some demonstrators were arrested.
 
 AFP Canada recently fact-checked the same claim and added further information regarding the current situation in Canada.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F85fd41522262882203e1d9ae4c225ee85bb98213f766fa2face773b9ede74f49%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fd0ba329056213b3258270d4011b4d7066e73674346f7281bd942df8d6f480ca1%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[2024 Montreal demonstration clip misleadingly shown as recent unrest linked to France riots | annie lab](https://annielab.org/2026/11/03/2024-montreal-demonstration-clip-misleadingly-shown-as-recent-unrest-linked-to-france-riots/)｜授權：CC BY-ND 4.0
 
@@ -493,12 +473,6 @@ Based on the social media posts from the temple, the Ganpati Visarjan procession
 
 Such immersions generally require permission from authorities. A member of a Hindu temple in Toronto told Annie Lab that organizers there must contact the port authority, and that idols must be made of materials that dissolve naturally in water.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F78d243edba255e4917e21e622f71fac00f18594401fd041149c2ef7a3618b146%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fb2eebb5018274a28423f304df60cedf3cb03600c9b95aceb99f622e9444b0b46%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F85fd41522262882203e1d9ae4c225ee85bb98213f766fa2face773b9ede74f49%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[Misleading: Idol immersion clip was filmed in India, not Lake Ontario; no threat to salmon | annie lab](https://annielab.org/2026/10/22/misleading-idol-immersion-video-was-filmed-in-india-not-lake-ontario-no-threat-to-salmon/)｜授權：CC BY-ND 4.0
 
 
@@ -571,10 +545,6 @@ In January 2025, The Journal reported that O’Keeffe had been charged in connec
 
 In February 2025, The Irish Times reported that Musk had engaged with and amplified O’Keeffe’s posts on X, exposing them to a much wider audience and helping him gain more followers.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F85fd41522262882203e1d9ae4c225ee85bb98213f766fa2face773b9ede74f49%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
-
 > 原文出處：[Misleading: Most Irish visas granted to Indians are for short-term stays, not migration | annie lab](https://annielab.org/2026/10/12/misleading-most-irish-visas-granted-to-indians-are-for-short-stays/)｜授權：CC BY-ND 4.0
 
 
@@ -620,10 +590,6 @@ Reuters published photographs of public-sector workers protesting against the co
 We found no news coverage of clashes of a similar scale around the time of the post.
 
 Other clips from February 2025 protests have also been shared misleadingly as recent unrest in Athens. Full Fact , Euronews , Reuters , and Lead Stories have published fact-checks on similar claims.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F9aa040de1b087d25d7cbb0986cb236cf814d3f64ac40db395d08102f57024f5b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fd0ba329056213b3258270d4011b4d7066e73674346f7281bd942df8d6f480ca1%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[Misleading: Dated protest video from Athens falsely shared as recent unrest | annie lab](https://annielab.org/2026/10/12/misleading-dated-protest-video-from-athens-falsely-shared-as-recent-unrest/)｜授權：CC BY-ND 4.0
 
@@ -680,10 +646,6 @@ A freelance journalist posted a video of the same event on Instagram (archived h
 On Sept. 21, the Scottish Trades Union Congress released a statement (archived here ) calling for Construcciones y Auxiliar de Forrocarriles S.A (CAF) to be removed from the shortlist of bidders for a new ScotRail suburban train fleet.
 
 The STUC cited CAF’s role in expanding the Jerusalem Light Rail system into illegal Israeli settlements in the occupied West Bank, and noted that the company is listed in the UN database of businesses involved in such activity.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fb2eebb5018274a28423f304df60cedf3cb03600c9b95aceb99f622e9444b0b46%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F9aa040de1b087d25d7cbb0986cb236cf814d3f64ac40db395d08102f57024f5b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[Misleading: Old pro-Palestinian march video in Scotland presented as recent | annie lab](https://annielab.org/2026/09/23/misleading-old-pro-palestinian-protest-video-in-scotland-presented-as-recent/)｜授權：CC BY-ND 4.0
 
@@ -801,10 +763,6 @@ A review of news reports and aviation records found no confirmation of a jetline
 
 The same video has also been fact-checked by Lead Stories and Polígrafo .
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F003f61f6662667e1663db58ab3f56cd2a3fd282e395838120a6cd4dc20d77511%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3b4b2c8a6f223bbc2239bb399cb1d7ec4a62fe8af45b1b6c0e4905edc5fdeba%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[False: Video does not show a real plane crash in the US state of Georgia | annie lab](https://annielab.org/2026/09/03/false-video-does-not-show-a-real-plane-crash-in-the-us-state-of-georgia/)｜授權：CC BY-ND 4.0
 
 
@@ -860,8 +818,6 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 根据韩国媒体的报道，金正恩曾于 2015 、 2017 及2018年（在 此处 以及 此处 存档）三次访问三泉鲇鱼厂，而该男子在历次视察的新闻照片中均有出现，但报道未曾提及其姓名。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage9.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fc101f133dede85bea4cb5213cb2cf4bd499d27ddc32e237dd5ca2f88f1b74a3b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab](https://annielab.org/2026/08/25/%e8%99%9a%e5%81%87%ef%bc%9a%e7%bd%91%e4%bc%a0%e5%86%9b%e6%9c%8d%e7%94%b7%e5%ad%90%e4%b8%8e%e6%9d%8e%e9%9b%aa%e4%b8%bb%e8%87%aa%e6%8b%8d%e8%a7%86%e9%a2%91%e7%96%91%e4%bc%bcai%e7%94%9f%e6%88%90/)｜授權：CC BY-ND 4.0
 
@@ -948,8 +904,6 @@ Their uniforms can be found on their company’s Instagram page ( here and here 
 The vest shown in the viral video does not resemble those examples, although Annie Lab cannot rule out the possibility that airport workers use other uniform variations.
 
 The Ben Gurion Airport website is accessible only from Israeli or U.S. IP addresses. We have linked to an archived version of the site on the Wayback Machine for reference.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F39f45ffddd3748ae64f06ef4e864a142df5b067f1c510d58c790972bf838196f%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[Dated AI video used to falsely claim Iran struck Israeli airport | annie lab](https://annielab.org/2026/08/24/dated-ai-video-used-to-falsely-claim-iran-struck-israeli-airport/)｜授權：CC BY-ND 4.0
 
@@ -1047,8 +1001,6 @@ Some of the related claims have also been examined by Chinese-language fact-chec
 
 In October 2022, MyGoPen published a fact-check addressing claims about thimerosal and aluminum hydroxide in seasonal vaccines.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
-
 > 原文出處：[Analysis: Video falsely links metal experiment to vaccine ingredients | annie lab](https://annielab.org/2026/08/17/analysis-video-falsely-links-metal-experiment-to-vaccine-ingredients/)｜授權：CC BY-ND 4.0
 
 
@@ -1121,8 +1073,6 @@ The same man appeared in news photographs from each visit, although he was not i
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image8-1024x411.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fc101f133dede85bea4cb5213cb2cf4bd499d27ddc32e237dd5ca2f88f1b74a3b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[False: Video of man taking a selfie with Ri Sol Ju is manipulated, likely AI-generated | annie lab](https://annielab.org/2026/08/14/false-video-of-man-taking-a-selfie-with-ri-sol-ju-is-manipulated-likely-ai-generated/)｜授權：CC BY-ND 4.0
 
 
@@ -1180,8 +1130,6 @@ The program covers five sparsely populated municipalities on the island: the cit
 Meanwhile, in Kanagawa prefecture (神奈川県), digital photo pet ID cards were once issued in 2020 to promote the microchip program, but those ID cards were for social media sharing and not part of official documentation.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_3.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F39f45ffddd3748ae64f06ef4e864a142df5b067f1c510d58c790972bf838196f%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[Viral cat photo ID guide is a meme, not a Japanese pet license requirement | annie lab](https://annielab.org/2026/08/13/viral-cat-photo-id-guide-is-a-meme-not-a-japanese-pet-license-requirement/)｜授權：CC BY-ND 4.0
 
@@ -1241,12 +1189,6 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 
 網上多次流傳有關三峽大壩裂縫或變形的不實說法，Annie Lab曾於2020年 3月 和 6月 先後進行事實查核。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F003f61f6662667e1663db58ab3f56cd2a3fd282e395838120a6cd4dc20d77511%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3b4b2c8a6f223bbc2239bb399cb1d7ec4a62fe8af45b1b6c0e4905edc5fdeba%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[誤導：網傳三峽大壩衛星圖現裂痕 實為樓梯 | annie lab](https://annielab.org/2026/08/07/%e8%aa%a4%e5%b0%8e%ef%bc%9a%e7%b6%b2%e5%82%b3%e4%b8%89%e5%b3%bd%e5%a4%a7%e5%a3%a9%e8%a1%9b%e6%98%9f%e5%9c%96%e7%8f%be%e8%a3%82%e7%97%95-%e5%af%a6%e7%82%ba%e6%a8%93%e6%a2%af/)｜授權：CC BY-ND 4.0
 
 
@@ -1282,8 +1224,6 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 事发两天后，当地官方微信公众号“文明揭东”发布一则 情况通报 ，表示4名涉事人员均未满14周岁，已送专门学校接受教育。当局又称涉事人员未成年，呼吁网民不要传播相关信息，拒绝网暴。
 
 风传媒 报道，中国各大社交媒体平台也屏蔽了包括“揭阳旺旺”、“揭阳虐狗”在内的关键词，有关支持动物权益的帖子也已被下架。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fc101f133dede85bea4cb5213cb2cf4bd499d27ddc32e237dd5ca2f88f1b74a3b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[没有证据表明杭州警方就“旺旺”大屏事件发布警情通报 | annie lab](https://annielab.org/2026/08/06/%e6%b2%a1%e6%9c%89%e8%af%81%e6%8d%ae%e8%a1%a8%e6%98%8e%e6%9d%ad%e5%b7%9e%e8%ad%a6%e6%96%b9%e5%b0%b1%e6%97%ba%e6%97%ba%e5%a4%a7%e5%b1%8f%e5%8f%91%e8%ad%a6%e6%83%85%e9%80%9a%e6%8a%a5/)｜授權：CC BY-ND 4.0
 
@@ -1359,12 +1299,6 @@ Remote-sensing examinations (archived here ) done by Taiwan’s National Central
 
 Annie Lab previously debunked similar misleading claims in March and June 2020.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3b4b2c8a6f223bbc2239bb399cb1d7ec4a62fe8af45b1b6c0e4905edc5fdeba%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F003f61f6662667e1663db58ab3f56cd2a3fd282e395838120a6cd4dc20d77511%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[Misleading: Satellite image does not show crack in Three Gorges Dam | annie lab](https://annielab.org/2026/08/05/misleading-satellite-image-does-not-show-crack-in-three-gorges-dam/)｜授權：CC BY-ND 4.0
 
 
@@ -1398,8 +1332,6 @@ SynthID是由Google DeepMind研發的AI生成內容標識技術。它能將肉�
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-Chi-2.png&q=75)
 
 文匯報 7月17日報道，陳穎欣發聲明嚴厲譴責不法之徒冒充其身分發表抹黑國安處執法行動的言論，批評是借發布虛假資訊搞「軟對抗」（ 網頁存檔 ）。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[虛假：網傳陳穎欣立會蹲坐發言圖片實經AI篡改 | annie lab](https://annielab.org/2026/08/05/%e8%99%9b%e5%81%87%ef%bc%9a%e7%b6%b2%e5%82%b3%e9%99%b3%e7%a9%8e%e6%ac%a3%e7%ab%8b%e6%9c%83%e8%b9%b2%e5%9d%90%e7%99%bc%e8%a8%80%e5%9c%96%e7%89%87%e5%af%a6%e7%b6%93ai%e7%af%a1%e6%94%b9/)｜授權：CC BY-ND 4.0
 
@@ -1445,8 +1377,6 @@ It found that the original upload was posted on March 2 by a Facebook account of
 
 The footage was described as a digitally rendered hypothetical scenario showing Iran striking Israel. The Facebook account regularly publishes CGI videos portraying military scenarios.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F39f45ffddd3748ae64f06ef4e864a142df5b067f1c510d58c790972bf838196f%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[Old footage and CGI clips used to spread false claim of Iranian retaliation against Ukraine | annie lab](https://annielab.org/2026/08/04/old-footage-and-cgi-clips-used-to-spread-false-claim-of-iranian-retaliation-against-ukraine/)｜授權：CC BY-ND 4.0
 
 
@@ -1490,8 +1420,6 @@ In the AI-generated version, the Chinese character “秒 (seconds)” in the sp
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260803_Joephy-Chan-2.png&q=75)
 
 In a statement, Chan denied the previously circulated fabricated quote and condemned the creation of fake images impersonating her to smear law enforcement, calling it an act of “soft resistance,” Wen Wei Po reported on July 17 (archived here ).
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[AI-generated image falsely shows Hong Kong lawmaker Joephy Chan crouching on desk | annie lab](https://annielab.org/2026/08/03/ai-generated-image-falsely-shows-hong-kong-lawmaker-joephy-chan-crouching-on-desk/)｜授權：CC BY-ND 4.0
 
@@ -1551,8 +1479,6 @@ As the images spread across Chinese and overseas platforms, many users condemned
 
 Chinese platforms have since censored relevant keywords including “Jieyang Wang Wang” and “Jieyang dog abuse,” and posts supporting animal rights have been taken down.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fc101f133dede85bea4cb5213cb2cf4bd499d27ddc32e237dd5ca2f88f1b74a3b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[No evidence of Hangzhou police issuing notice linking Wang Wang billboard to ‘subversion’ | annie lab](https://annielab.org/2026/08/01/no-evidence-of-hangzhou-police-issuing-notice-linking-wang-wang-billboard-to-subversion/)｜授權：CC BY-ND 4.0
 
 
@@ -1610,8 +1536,6 @@ The X post in question was made by a user whose handle is @GBC_Press.
 Its profile describes itself as a provider of “curated content and insights covering major events and ideas from diverse perspectives.”
 
 Its posts often use expressions like “BREAKING” or “JUST IN” in all capitalized letters, but they do not usually provide evidence or sources.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F39f45ffddd3748ae64f06ef4e864a142df5b067f1c510d58c790972bf838196f%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[False: US Supreme Court did not strip Trump of immunity in Epstein-related case | annie lab](https://annielab.org/2026/07/29/false-us-supreme-court-did-not-strip-trump-of-immunity-in-epstein-related-case/)｜授權：CC BY-ND 4.0
 
@@ -1676,8 +1600,6 @@ We did not find any report about IRGC headquarters being damaged during the July
 The same video also circulated on Facebook and through another X account in recent months, falsely identifying the person as Walid Haniyeh who is described as Hamas commander.
 
 Taiwanese media outlet NewTalk also used the image of the video in its report, misidentifying the man. The report later appeared on news portals such as Yahoo News and LINE .
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fc101f133dede85bea4cb5213cb2cf4bd499d27ddc32e237dd5ca2f88f1b74a3b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[Misleading: Viral Tehran strike video shows old footage and misidentifies man in image | annie lab](https://annielab.org/2026/07/28/misleading-viral-tehran-strike-video-shows-old-footage-and-misidentifies-man-in-image/)｜授權：CC BY-ND 4.0
 
@@ -1773,14 +1695,6 @@ Fact-checks by USA Today , Climate Fact Checks , Reuters , AFP , and others have
 
 Climate change denier Justin Haskins is affiliated with the Heartland Institute, a Chicago-based conservative think tank that has long questioned climate science . In October 2021, PolitiFact fact-checked the Institute’s claim that U.S. wildfires burn far fewer acres today than in the early 20th century and rated it “Mostly False,” noting that it relied on flawed pre-1983 federal data that double-counted some fires and included intentional burns as wildfires.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3b4b2c8a6f223bbc2239bb399cb1d7ec4a62fe8af45b1b6c0e4905edc5fdeba%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F39f45ffddd3748ae64f06ef4e864a142df5b067f1c510d58c790972bf838196f%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
-
 > 原文出處：[Misleading claim misuses US heat wave index to downplay worsening heat waves | annie lab](https://annielab.org/2026/07/21/misleading-claim-misuses-us-heat-wave-index-to-downplay-worsening-heat-waves/)｜授權：CC BY-ND 4.0
 
 
@@ -1858,16 +1772,6 @@ FIFA, meanwhile, rejected accusations of bias, according to a report by Reuters 
 Similarly, on June 24, Al-Jazeera’s Arabic service fact-checked claims portraying Egypt’s national team as praying against Christians and Jews.
 
 The news outlet found that they were based on a misrepresentation of a video showing players reciting common Quranic prayers before a match and concluded some social media accounts misleadingly amplified the footage as “religious incitement.”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F39f45ffddd3748ae64f06ef4e864a142df5b067f1c510d58c790972bf838196f%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fc101f133dede85bea4cb5213cb2cf4bd499d27ddc32e237dd5ca2f88f1b74a3b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3b4b2c8a6f223bbc2239bb399cb1d7ec4a62fe8af45b1b6c0e4905edc5fdeba%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[Misleading: Egypt’s football team did not curse ‘infidels’ in viral locker-room video | annie lab](https://annielab.org/2026/07/17/misleading-egypts-football-team-did-not-curse-infidels-in-viral-locker-room-video/)｜授權：CC BY-ND 4.0
 
@@ -1961,18 +1865,6 @@ Other claims promote alternatives to sunscreen, such as antioxidant-rich foods o
 
 Some online posts recommended homemade or “natural” sunscreen. In a July 2024 fact-check article, AFP included expert warnings that homemade products may not provide reliable SPF, water resistance or stability, and may leave users inadequately protected from UV radiation.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fc101f133dede85bea4cb5213cb2cf4bd499d27ddc32e237dd5ca2f88f1b74a3b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F39f45ffddd3748ae64f06ef4e864a142df5b067f1c510d58c790972bf838196f%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3b4b2c8a6f223bbc2239bb399cb1d7ec4a62fe8af45b1b6c0e4905edc5fdeba%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F003f61f6662667e1663db58ab3f56cd2a3fd282e395838120a6cd4dc20d77511%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
-
 > 原文出處：[Analysis: Viral post misleadingly links sunscreen use to higher cancer risk | annie lab](https://annielab.org/2026/07/08/analysis-viral-post-misleadingly-links-sunscreen-use-to-higher-cancer-risk/)｜授權：CC BY-ND 4.0
 
 
@@ -2028,16 +1920,6 @@ One of the more notable discrepancies involves the logo of ADI Predictstreet, th
 Finally, a SynthID watermark was detected in the viral image using OpenAI’s verification tool , which stated the “content was generated using OpenAI tools,” such as ChatGPT, the OpenAI API, or Codex.
 
 Since May of this year, OpenAI has incorporated Google DeepMind’s SynthID invisible watermark into images generated with its models. SynthIDs are imperceptible to the human eye and are designed to withstand modifications such as cropping or application of image filters, according to Google DeepMind .
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F39f45ffddd3748ae64f06ef4e864a142df5b067f1c510d58c790972bf838196f%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fc101f133dede85bea4cb5213cb2cf4bd499d27ddc32e237dd5ca2f88f1b74a3b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3b4b2c8a6f223bbc2239bb399cb1d7ec4a62fe8af45b1b6c0e4905edc5fdeba%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[Just in case: No, Harry Kane did not compare Mexico fans to UK closing-time pub crowds | annie lab](https://annielab.org/2026/07/08/just-in-case-no-harry-kane-did-not-compare-mexico-fans-to-uk-closing-time-pub-crowds/)｜授權：CC BY-ND 4.0
 
@@ -2119,10 +2001,6 @@ All information we gathered indicates that the festival’s water parade along t
 
 Annie Lab found no evidence that authorities blocked views to force visitors to buy tickets, nor that the temporary barriers were related to ticketed entry rather than crowd control.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fc101f133dede85bea4cb5213cb2cf4bd499d27ddc32e237dd5ca2f88f1b74a3b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F003f61f6662667e1663db58ab3f56cd2a3fd282e395838120a6cd4dc20d77511%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[Misleading: Video does not show Suzhou dragon boat event blocking views to sell tickets | annie lab](https://annielab.org/2026/07/02/misleading-video-does-not-show-suzhou-dragon-boat-event-blocking-views-to-sell-tickets/)｜授權：CC BY-ND 4.0
 
 
@@ -2166,10 +2044,6 @@ While the Hawaii video is being misrepresented, Annie Lab identified recent case
 In November 2024, on the day before a football match in Amsterdam, Israeli football fans were filmed tearing down a Palestinian flag from a building facade and burning it. According to a report by The Guardian (archived here ), they also shouted vulgar, offensive language about Palestine and damaged a taxi.
 
 Another incident was reported in Siargao, Philippines, in May 2026. Several media outlets including Arab News and Bilyonaryo (archived here and here ) reported that two Israeli tourists assaulted the owners of a cafe after seeing items that expressed support for Palestine, such as a Palestinian flag. Some influencers in the Philippines also posted videos on Facebook and Instagram (archived here and here ) criticizing the alleged behavior of the Israeli tourists in Siargao and calling for stricter enforcement of local laws.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F39f45ffddd3748ae64f06ef4e864a142df5b067f1c510d58c790972bf838196f%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fc101f133dede85bea4cb5213cb2cf4bd499d27ddc32e237dd5ca2f88f1b74a3b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[Misleading: Sand sculpture vandalism video falsely linked to Israeli tourists in Hawaii | annie lab](https://annielab.org/2026/06/26/misleading-sand-sculpture-vandalism-video-falsely-linked-to-israeli-tourists-in-hawaii/)｜授權：CC BY-ND 4.0
 
@@ -2244,10 +2118,6 @@ Nature is treated within the economy as though it’s unlimited, and predominant
 But I think it’s important to note that simply bringing it into accounting and having better understanding won’t automatically lead to better decision making. Business decision-making is not affected only by their own assessment of risk, it’s also by the regulatory landscape that they’re in, and by the market signals. Many of the leading businesses that we work with are between a rock and a hard place. They’ve got direct risks from nature affecting them. They know that they need to shift. They’ve got increasing pressure to disclose some of those risks. Their stakeholders, their staff, their customers would love them to be shifting, and a lot of them know what it would take, but the challenge is, at the moment, it’s predominantly voluntary.
 
 If they take action and bear the costs of transition that their competitors aren’t, they risk being punished in the markets for absorbing those costs, so they need markets to be tilted, so they’re no longer having to take a trade-off between short-term commerciality and protecting themselves against long-term nature risks. There’s a need for action by government and by financial markets, alongside business, so that capital is directed to activity that’s good for nature, and away from business that’s fundamentally damaging the planet.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3b4b2c8a6f223bbc2239bb399cb1d7ec4a62fe8af45b1b6c0e4905edc5fdeba%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F003f61f6662667e1663db58ab3f56cd2a3fd282e395838120a6cd4dc20d77511%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[Misleading: Viral WEF clip does not show proposal to ‘monetize’ air or breathing | annie lab](https://annielab.org/2026/06/25/misleading-viral-wef-clip-does-not-show-proposal-to-monetize-air-or-breathing/)｜授權：CC BY-ND 4.0
 
@@ -2339,12 +2209,6 @@ We found identical footage used in an advertising video posted on Dec. 21, 2025,
 
 The advertisement is accessible only via WeChat. We obtained and reviewed a screen recording of it for this fact check.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fc101f133dede85bea4cb5213cb2cf4bd499d27ddc32e237dd5ca2f88f1b74a3b%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F39f45ffddd3748ae64f06ef4e864a142df5b067f1c510d58c790972bf838196f%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F003f61f6662667e1663db58ab3f56cd2a3fd282e395838120a6cd4dc20d77511%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[Misleading: Viral video compilation largely unrelated to recent extreme weather in Harbin | annie lab](https://annielab.org/2026/06/11/misleading-viral-video-compilation-largely-unrelated-to-recent-extreme-weather-in-harbin/)｜授權：CC BY-ND 4.0
 
 
@@ -2390,10 +2254,6 @@ A 2024 video by Lotus TV recorded an announcer who explained that the training e
 Soldiers are competing to push the vehicle 30 meters to a designated safe zone before repairs can be carried out.
 
 This original report can only be viewed on WeChat, but Annie Lab obtained and reviewed a screen recording for this fact check.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
 
 > 原文出處：[Misleading: Video of PLA soldiers pushing armored vehicles shows drill, not malfunction | annie lab](https://annielab.org/2026/06/09/misleading-video-of-pla-soldiers-pushing-armored-vehicles-shows-drill-not-malfunction/)｜授權：CC BY-ND 4.0
 
@@ -2450,10 +2310,6 @@ The Commission’s Directorate General for Internal Market, Industry, Entreprene
 The service declined to reply and referred us to the Europe Direct contact center.
 
 In its written response, Europe Direct said it cannot interpret EU law or assess compliance of specific models, and referred us to general EU guidance.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
 
 > 原文出處：[Analysis: Overlapping EU regulations fueled confusion over smartphone batteries | annie lab](https://annielab.org/2026/06/08/analysis-overlapping-eu-regulations-fueled-confusion-over-smartphone-batteries/)｜授權：CC BY-ND 4.0
 
@@ -2561,10 +2417,6 @@ Academics and the media have also scrutinized McCullough’s work. For instance,
 
 Note : Perplexity’s Deep Research tool was used during the initial phase of this investigation to identify academic references, relevant media coverage, and experts in the field. Annie Lab reporters and editors independently verified all information and original sources before finalizing this story.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[Explainer: Viral posts misrepresent decades‑long hantavirus vaccine research | annie lab](https://annielab.org/2026/05/27/explainer-viral-posts-misrepresent-decades-long-hantavirus-vaccine-research/)｜授權：CC BY-ND 4.0
 
 
@@ -2665,16 +2517,6 @@ While past reporting has documented cases of food fraud in China (see Global Tim
 
 We also debunked another video compilation falsely claiming that counterfeit sea cucumbers are manufactured in China.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fe75a1a5682b548c2d6f74894454b638903fc618522d0ddcf483321741b93c7e4%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F95696bfd632d20cb3e63deb6c8770ef3afd5115e3b23485ce4d0421b3ad7c118%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F07567687a81f97489d37816f24c7cbcd792af408998b143e6d2bcb4609e49e8a%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F61da1fa3ef71f62b5479b79b66f6549291e51bc005f4e7bb92529da1a02f0c66%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F32aa535d332ed24eed0dbad1eaa0cd981eff56430facac821fadb8aa3e406f82%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[Misleading: Video of ‘fake shrimp’ in China shows food replicas, seafood processing | annie lab](https://annielab.org/2026/04/28/misleading-video-of-fake-shrimp-production-in-china-shows-food-replicas-seafood-processing/)｜授權：CC BY-ND 4.0
 
 
@@ -2711,10 +2553,6 @@ The third clip showing a train station departure board shaking violently matches
 
 The final segment (from 1:06 to 2:05) shows prolonged shaking inside an office. It corresponds to footage broadcast by ANN News (archived here ) on Jan. 4, 2024. It identified the location as Toyama City during the Noto earthquake. This footage also appeared in Forbes’ breaking news coverage on Jan. 1, 2024.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F95696bfd632d20cb3e63deb6c8770ef3afd5115e3b23485ce4d0421b3ad7c118%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F07567687a81f97489d37816f24c7cbcd792af408998b143e6d2bcb4609e49e8a%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[Misleading: Viral video does not show scenes from recent earthquake in Japan | annie lab](https://annielab.org/2026/04/27/misleading-viral-video-does-not-show-scenes-from-recent-earthquake-in-japan/)｜授權：CC BY-ND 4.0
 
 
@@ -2746,8 +2584,6 @@ Taplin was treated in hospital for several hours and discharged the next day. In
 There is no credible evidence that she suffered permanent paralysis or long-term physical damage, contrary to what the viral post claims.
 
 The segment of This Morning show in which she recounts the incident and confirms her full recovery is available on YouTube .
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3cf4a3350c77b6609cb6cee6ccc9d7e426dcda620d0342a4e29c652ed7ddc19%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[False: Old UK drink-spiking case resurfaces with misleading claims about suspect and injury | annie lab](https://annielab.org/2026/04/24/false-old-u-k-drink-spiking-case-resurfaces-with-misleading-claims-about-suspect-and-injury/)｜授權：CC BY-ND 4.0
 
@@ -2821,12 +2657,6 @@ Since 2017, users in China have been required to register with their real names 
 
 Last November, Annie Lab investigated a viral claim about a “new law” requiring influencers to prove their qualifications in medicine, law, finance, and education. We found the claim to be misleading because it conflated this 2022 regulation for livestreamers.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F07567687a81f97489d37816f24c7cbcd792af408998b143e6d2bcb4609e49e8a%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2FSeren-Yinuo-Chen-e1768876103876-60x60.jpg%3Fcrop%3D1&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3cf4a3350c77b6609cb6cee6ccc9d7e426dcda620d0342a4e29c652ed7ddc19%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[Explainer: China requires real-name registration online, but not public ‘face reveals’ for VTubers | annie lab](https://annielab.org/2026/04/23/explainer-china-requires-real-name-registration-online-but-not-public-face-reveals-for-vtubers/)｜授權：CC BY-ND 4.0
 
 
@@ -2869,10 +2699,6 @@ AI图中郑丽文旁边的 石碑 虽然的确存在，但它距离郑丽文已�
 
 台湾的事实核查机构，包括 台湾事实核查中心 与 MyGoPen ，也核查了此图。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3cf4a3350c77b6609cb6cee6ccc9d7e426dcda620d0342a4e29c652ed7ddc19%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[虚假：郑丽文在“中华民国”石碑前大笑合照为AI生成 | annie lab](https://annielab.org/2026/04/16/%e8%99%9a%e5%81%87%ef%bc%9a%e9%83%91%e4%b8%bd%e6%96%87%e5%9c%a8%e4%b8%ad%e5%8d%8e%e6%b0%91%e5%9b%bd%e7%9f%b3%e7%a2%91%e5%89%8d%e5%a4%a7%e7%ac%91%e5%90%88%e7%85%a7%e4%b8%baai%e7%94%9f/)｜授權：CC BY-ND 4.0
 
 
@@ -2912,10 +2738,6 @@ Annie Lab曾就上述傳聞向入境處查詢。處方僅引用公開資訊，�
 媒體報道指，近年涉及入境事務的詐騙案件有 上升趨勢 。部分移民中介或顧問公司疑似散播虛假的居留準則，趁機推銷收費「配套服務」， 聲稱可提高申請成功率。
 
 部分帖文亦疑似刻意混淆視聽，把 「優秀人才入境計劃」 的計分制度與永久性居民身份的審批程序混爲一談。然而兩者循完全不同的法律要求，後者跟任何計分審批制度無關。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F61da1fa3ef71f62b5479b79b66f6549291e51bc005f4e7bb92529da1a02f0c66%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
 
 > 原文出處：[虛假：網傳香港永久性居民申請設「加分制」說法不實 | annie lab](https://annielab.org/2026/04/14/%e8%99%9b%e5%81%87%ef%bc%9a%e7%b6%b2%e5%82%b3%e9%a6%99%e6%b8%af%e6%b0%b8%e5%b1%85%e7%94%b3%e8%ab%8b%e8%a8%ad%e3%80%8c%e5%8a%a0%e5%88%86%e5%88%b6%e3%80%8d%e8%aa%aa%e6%b3%95%e4%b8%8d%e5%af%a6/)｜授權：CC BY-ND 4.0
 
@@ -2966,10 +2788,6 @@ Moreover, the inscription is engraved high above ground level, making it physica
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_5.png&q=75)
 
 MyGoPen and Taiwan FactCheck Center , two Taiwanese fact-checking outlets, also looked into the AI image and concluded that it was fabricated.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3cf4a3350c77b6609cb6cee6ccc9d7e426dcda620d0342a4e29c652ed7ddc19%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F50a67b752433cc3c0fdd5f359c7b7c1152550ab3a852a7cb4781943f4d060b35%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[False: Image of Taiwan KMT leader at ‘1949’ monument in Nanjing is AI-made | annie lab](https://annielab.org/2026/04/13/false-image-of-taiwan-kmt-leader-at-1949-monument-in-nanjing-is-ai-made/)｜授權：CC BY-ND 4.0
 
@@ -3023,10 +2841,6 @@ The term “excess mortality (超额死亡)” appears in the social media posts
 
 But this is a misuse of the term. In fact, “ excess mortality ” refers to deaths from all causes above an expected baseline during a defined period, such as a pandemic or an extreme weather event. Describing routine deaths from diseases or accidents as “excessive” without any baseline for comparison is a misrepresentation of the concept.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff3cf4a3350c77b6609cb6cee6ccc9d7e426dcda620d0342a4e29c652ed7ddc19%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2FCrystal-Chow-2024-60x60.jpg%3Fcrop%3D1&q=75)
-
 > 原文出處：[False: No recent data shows ‘half of Chinese men die before 68’ | annie lab](https://annielab.org/2026/04/10/false-no-recent-data-shows-half-of-chinese-men-die-before-68/)｜授權：CC BY-ND 4.0
 
 
@@ -3076,10 +2890,6 @@ Other suspected AI-generated videos related to the recent Iran crisis also appea
 Similar false videos and claims have circulated on social media since the escalation of tensions in Iran. AFP , CRBC news , and the Arabic-language newspaper An-Nahar have debunked AI-generated content over the past months.
 
 In early March , a senior Iranian security official claimed several U.S. soldiers had been captured and imprisoned. The U.S. Central Command denied the claim. To date, no U.S. or Israeli soldiers have been confirmed captured by Iran.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F61da1fa3ef71f62b5479b79b66f6549291e51bc005f4e7bb92529da1a02f0c66%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F32aa535d332ed24eed0dbad1eaa0cd981eff56430facac821fadb8aa3e406f82%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[False: Video showing Iran’s capture of US and Israeli soldiers is AI-generated | annie lab](https://annielab.org/2026/04/09/false-video-showing-irans-capture-of-us-and-israeli-soldiers-is-ai-generated/)｜授權：CC BY-ND 4.0
 
@@ -3131,10 +2941,6 @@ We reached out to the Douyin account and asked what specific AI tools were used 
 
 Newsmobile , an Indian fact-checking organization, also concluded that the same clip is AI-generated.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F32aa535d332ed24eed0dbad1eaa0cd981eff56430facac821fadb8aa3e406f82%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F221b442ed420aac3433b0f2407fe1d519691af59f4d94097cdf45f28ab3d1682%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
-
 > 原文出處：[False: Viral ‘new car on fire’ video during firecrackers celebration is made by AI | annie lab](https://annielab.org/2026/03/31/false-viral-new-car-on-fire-video-during-firecrackers-celebration-is-made-by-ai/)｜授權：CC BY-ND 4.0
 
 
@@ -3172,8 +2978,6 @@ Additional uploads from the same account feature the same corridor layout and id
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260320_US-army-in-UAE.2.png&q=75)
 
 Versions of the clip circulating on social media omit the original location tag and include misleading captions, falsely suggesting it was filmed in a different location in the Gulf.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F32aa535d332ed24eed0dbad1eaa0cd981eff56430facac821fadb8aa3e406f82%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[Misleading: Viral video does not show US troops awaiting evacuation in UAE | annie lab](https://annielab.org/2026/03/30/misleading-viral-video-does-not-show-us-troops-awaiting-evacuation-in-uae/)｜授權：CC BY-ND 4.0
 
@@ -3222,7 +3026,5 @@ Tzofar-Red Alert , a platform that compiles historical data from Israel’s offi
 Israel and the United States carried out airstrikes against Iran on Feb. 28 “to remove threats” from Tehran, followed by retaliatory attacks in early March.
 
 Tzofar recorded 2,170 alerts in Israel during this period, with 1,664 marked in red color indicating rocket or missile attacks, as well as 503 for intrusions by hostile aircraft, and 3 for suspected terrorist infiltrations.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F221b442ed420aac3433b0f2407fe1d519691af59f4d94097cdf45f28ab3d1682%3Fs%3D60%26d%3Dmp%26r%3Dg&q=75)
 
 > 原文出處：[False: Viral videos falsely claim Israeli nuclear facility attacked | annie lab](https://annielab.org/2026/03/27/false-viral-videos-falsely-claim-israeli-nuclear-facility-attacked/)｜授權：CC BY-ND 4.0

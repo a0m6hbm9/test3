@@ -1,0 +1,235 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""清理已生成嘅 feeds/<slug>.md 同 feeds/<slug>.xml：剔除唔屬於文章嘅樣板／系統雜訊，
+廣告（如贊助呼籲、APP 下載、宣傳橫額）保留但一律搬到每篇文章末尾（出處署名尾註之前）。
+規則同 code/feed_clean.py 一套，同抓取腳本日後嘅輸出保持一致。
+
+用法：python code/clean_feeds.py [slug ...]     # 唔帶參數就清晒全部
+"""
+import glob
+import html as html_mod
+import os
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from feed_clean import (  # noqa: E402
+    CROSSDUP_MIN_COUNT,
+    CROSSDUP_MIN_RATIO,
+    CROSSDUP_SLUGS,
+    TEXT_CROSSDUP_MIN_COUNT,
+    TEXT_CROSSDUP_MIN_LEN,
+    TEXT_CROSSDUP_MIN_RATIO,
+    TEXT_CROSSDUP_SLUGS,
+    TEXT_CROSSDUP_THRESHOLDS,
+    _crossdup_threshold,
+    clean_article_html,
+    classify,
+    crossdup_srcs,
+    crossdup_texts,
+    real_src,
+)
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FEEDS_DIR = os.path.join(ROOT, "feeds")
+
+META_LINE_RE = re.compile(r"^\*([^*]+)\*$")
+IMG_LINE_RE = re.compile(r"^!\[([^\]]*)\]\(([^)]+)\)$")
+ATTR_LINE_RE = re.compile(r"^> 原文出處：")
+CONTENT_RE = re.compile(r"(<content:encoded>)(.*?)(</content:encoded>)", re.S)
+IMAGE_LINE_PREFIX = "!["
+
+
+def _fix_meta(line):
+    m = META_LINE_RE.match(line)
+    if not m:
+        return line
+    parts = m.group(1).split("｜")
+    if len(parts) > 1 and any(p.strip().startswith("http") for p in parts[1:]):
+        return "*" + parts[0] + "*"
+    return line
+
+
+def _crossdup_drop(slug, articles):
+    total = len(articles)
+    if not total:
+        return frozenset()
+    counts = {}
+    for art in articles:
+        for line in art["lines"]:
+            if line.startswith(IMAGE_LINE_PREFIX):
+                m = IMG_LINE_RE.match(line)
+                if m:
+                    src = real_src(m.group(2))
+                    if src:
+                        counts[src] = counts.get(src, 0) + 1
+    threshold = _crossdup_threshold(slug, total, CROSSDUP_MIN_COUNT, CROSSDUP_MIN_RATIO)
+    return frozenset(
+        src for src, n in counts.items()
+        if n >= threshold and classify(slug, "img", src) != "ad"
+    )
+
+
+def _crossdup_texts(slug, articles):
+    total = len(articles)
+    if not total:
+        return frozenset()
+    counts = {}
+    for art in articles:
+        seen = set()
+        for line in art["lines"]:
+            if line.startswith(IMAGE_LINE_PREFIX) or line.startswith("## ["):
+                continue
+            text = re.sub(r"\s+", " ", line.strip())
+            if len(text) >= TEXT_CROSSDUP_MIN_LEN and text not in seen:
+                seen.add(text)
+                counts[text] = counts.get(text, 0) + 1
+    threshold = _crossdup_threshold(
+        slug, total, TEXT_CROSSDUP_MIN_COUNT, TEXT_CROSSDUP_MIN_RATIO,
+        TEXT_CROSSDUP_THRESHOLDS,
+    )
+    return frozenset(
+        text for text, n in counts.items()
+        if n >= threshold and classify(slug, "text", text) != "ad"
+    )
+
+
+def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
+    attr_idx = None
+    for i, line in enumerate(lines):
+        if ATTR_LINE_RE.match(line):
+            attr_idx = i
+            break
+    body_end = attr_idx if attr_idx is not None else len(lines)
+    body = lines[:body_end]
+    tail = lines[body_end:]
+    out = []
+    ads = []
+    for line in body:
+        if not line.strip():
+            out.append(line)
+            continue
+        if line.startswith(IMAGE_LINE_PREFIX):
+            m = IMG_LINE_RE.match(line)
+            if m:
+                src = real_src(m.group(2))
+                verdict = classify(slug, "img", m.group(2)) if src else "keep"
+                if src and (verdict == "junk" or src in drop_srcs):
+                    continue
+                if verdict == "ad":
+                    if line not in ads:
+                        ads.append(line)
+                    continue
+            out.append(line)
+        else:
+            text = re.sub(r"\s+", " ", line.strip())
+            verdict = classify(slug, "text", text)
+            if verdict == "junk" or (drop_texts and text in drop_texts):
+                continue
+            if verdict == "ad":
+                if line not in ads:
+                    ads.append(line)
+                continue
+            out.append(line)
+    cleaned = []
+    prev_blank = False
+    for line in out:
+        blank = not line.strip()
+        if blank and prev_blank:
+            continue
+        cleaned.append(line)
+        prev_blank = blank
+    while cleaned and not cleaned[-1].strip():
+        cleaned.pop()
+    result = cleaned
+    if ads:
+        result = result + [""]
+        for ad in ads:
+            result = result + [ad, ""]
+    result = result + [""]
+    return result + tail
+
+
+def _clean_markdown(slug, path):
+    with open(path, encoding="utf-8") as handle:
+        text = handle.read()
+    lines = text.splitlines()
+    header = []
+    i = 0
+    while i < len(lines) and not lines[i].startswith("## ["):
+        header.append(lines[i])
+        i += 1
+    articles = []
+    cur = None
+    for line in lines[i:]:
+        if line.startswith("## ["):
+            if cur is not None:
+                articles.append(cur)
+            cur = {"head": [], "lines": [line]}
+        elif cur is None:
+            header.append(line)
+        else:
+            cur["lines"].append(line)
+    if cur is not None:
+        articles.append(cur)
+    drop_srcs = _crossdup_drop(slug, articles) if slug in CROSSDUP_SLUGS else frozenset()
+    drop_texts = _crossdup_texts(slug, articles) if slug in TEXT_CROSSDUP_SLUGS else frozenset()
+    out = list(header)
+    for art in articles:
+        out.extend(_clean_article_lines(
+            slug, [_fix_meta(l) for l in art["lines"]], drop_srcs, drop_texts
+        ))
+    new_text = "\n".join(out).rstrip() + "\n"
+    changed = new_text != text
+    if changed:
+        with open(path, "w", encoding="utf-8") as handle:
+            handle.write(new_text)
+    return changed
+
+
+def _clean_rss(slug, path):
+    with open(path, encoding="utf-8") as handle:
+        raw = handle.read()
+    items_html = []
+
+    def _grab(m):
+        items_html.append(html_mod.unescape(m.group(2)))
+        return m.group(1) + "\0CLEAN%d\0" % (len(items_html) - 1) + m.group(3)
+
+    raw = CONTENT_RE.sub(_grab, raw)
+    pseudo_items = [{"content_html": h} for h in items_html]
+    drop_srcs = crossdup_srcs(slug, pseudo_items)
+    drop_texts = crossdup_texts(slug, pseudo_items)
+
+    def _put(m):
+        html_text = items_html[int(m.group(1))]
+        return html_mod.escape(
+            clean_article_html(slug, html_text, drop_srcs=drop_srcs, drop_texts=drop_texts),
+            quote=False,
+        )
+
+    raw = re.sub(r"\0CLEAN(\d+)\0", _put, raw)
+    ET.fromstring(raw)
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write(raw)
+    return True
+
+
+def main():
+    slugs = set(sys.argv[1:])
+    md_files = sorted(glob.glob(os.path.join(FEEDS_DIR, "*.md")))
+    if slugs:
+        md_files = [p for p in md_files if os.path.splitext(os.path.basename(p))[0] in slugs]
+    for md_path in md_files:
+        slug = os.path.splitext(os.path.basename(md_path))[0]
+        xml_path = os.path.join(FEEDS_DIR, slug + ".xml")
+        if os.path.exists(xml_path):
+            _clean_rss(slug, xml_path)
+            print("cleaned xml:", slug)
+        _clean_markdown(slug, md_path)
+        print("cleaned md:", slug)
+
+
+if __name__ == "__main__":
+    main()

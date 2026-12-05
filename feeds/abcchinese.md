@@ -10,8 +10,6 @@
 
 *2026-12-03*
 
-Topic: World Politics
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fce379bb61ef1891f6ba31bfc05b0b0c2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2284%26cropW%3D4061%26xPos%3D0%26yPos%3D285%26width%3D862%26height%3D485&q=75)
 
 习近平在北京以高规格仪仗欢迎金正恩到访。 ( Reuters: Korean Central News Agency )
@@ -120,9 +118,7 @@ Topic: World Politics
 ---
 ## [黄仁勋“王者”归来 芯片流入中国的“地下网络”浮出水面](https://www.abc.net.au/chinese/2026-11-26/nvidia-megaspeed-jensen-huang-alice-huang-scandal-explained/107428642)
 
-*2026-11-26｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
-
-Topic: Business, Economics and Finance
+*2026-11-26*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbc82f7c99e9ee685b0c004fae96816ff%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2801%26cropW%3D4979%26xPos%3D0%26yPos%3D259%26width%3D862%26height%3D485&q=75)
 
@@ -238,9 +234,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 ---
 ## [90分钟、五段话：中美俄历史性峰会结束 各方反应迥异](https://www.abc.net.au/chinese/2026-11-20/trump-xi-and-putin-release-peace-declaration-from-summit/107407930)
 
-*2026-11-20｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
-
-Topic: World Politics
+*2026-11-20*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3606561ce952197a47a2115ff0b4df33%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2379%26cropW%3D4229%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
@@ -396,7 +390,7 @@ Topic: World Politics
 ---
 ## [外卖骑手街头遇害 墨尔本“宜居城市”美誉遭质疑](https://www.abc.net.au/chinese/2026-11-16/melbourne-crime-fears-challenge-liveability-reputation/107389722)
 
-*2026-11-16｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
+*2026-11-16*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F347b245bfdc67ab5b45eeafcd443dfbc%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
 
@@ -504,8 +498,6 @@ Topic: World Politics
 
 *2026-11-06*
 
-Topic: World Politics
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Faf878b1029cbb368396336a4dd40b9d0%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D231%26width%3D862%26height%3D485&q=75)
 
 去年中国灵活就业人员数量已超过2亿人。 ( AP:Andy Wong )
@@ -584,9 +576,7 @@ Topic: World Politics
 ---
 ## [香港“反送中”入狱者获释后 新生活之路举步维艰](https://www.abc.net.au/chinese/2026-11-05/hongkongers-struggle-to-start-new-life-after-protests/107348900)
 
-*2026-11-05｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: World Politics
+*2026-11-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fce6d6def17e0b77764402d613bcc5044%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1680%26cropW%3D2982%26xPos%3D0%26yPos%3D274%26width%3D862%26height%3D485&q=75)
 
@@ -768,7 +758,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 ---
 ## [澳洲独立议员海恩斯遭汽车撞倒 伤势危重](https://www.abc.net.au/chinese/2026-10-20/mp-helen-haines-attacked-in-the-street/107286926)
 
-*2026-10-20｜https://www.abc.net.au/chinese/michael-li/11318130*
+*2026-10-20*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F34001583035a380e5e9db4ce543ce645%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3004%26cropW%3D5340%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D485&q=75)
 
@@ -864,7 +854,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 ---
 ## [澳洲初步裁定中国进口铝制门窗存在倾销 立即开征临时保证金](https://www.abc.net.au/chinese/2026-10-16/chinese-aluminium-windows-doors-imports-trade-remedies-report/107270076)
 
-*2026-10-16｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
+*2026-10-16*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2675f33c694bfa27900093f17377c593%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3375%26cropW%3D6000%26xPos%3D0%26yPos%3D625%26width%3D862%26height%3D485&q=75)
 
@@ -1044,7 +1034,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 ---
 ## [北京禁止持有无人机 机主纷纷转移或低价出售](https://www.abc.net.au/chinese/2026-10-12/beijing-residents-dispose-drones-ahead-of-ban-on-ownership/107255342)
 
-*2026-10-12｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
+*2026-10-12*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdf6b41e430791c1c3a9f2a464e4bdf37%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2785%26cropW%3D4951%26xPos%3D49%26yPos%3D450%26width%3D862%26height%3D485&q=75)
 
@@ -1136,9 +1126,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 ---
 ## [澳大利亚成为中国游客“黄金周”假期的热门目的地之一](https://www.abc.net.au/chinese/2026-10-08/chinese-tourist-visit-australia-in-golden-week/107241992)
 
-*2026-10-08｜https://www.abc.net.au/chinese/iris-zhao/11318148*
-
-Topic: Tourism and Leisure Industry
+*2026-10-08*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F26f0d1c5ca94306d1b5aba25e558e596%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D608%26cropW%3D1080%26xPos%3D0%26yPos%3D113%26width%3D862%26height%3D485&q=75)
 
@@ -1204,9 +1192,7 @@ Topic: Tourism and Leisure Industry
 ---
 ## [从“战隼”到“蝰蛇”：新型F16战机将给台湾带来什么？](https://www.abc.net.au/chinese/2026-10-07/taiwan-receives-first-two-f-16v-fighters-after-xi-trump-summit/107236188)
 
-*2026-10-07｜https://www.abc.net.au/chinese/michael-li/11318130*
-
-Topic: Defence and National Security
+*2026-10-07*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9399d2c4cdfd8942ea39fae48f2a3047%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2531%26cropW%3D4500%26xPos%3D0%26yPos%3D234%26width%3D862%26height%3D485&q=75)
 
@@ -1281,8 +1267,6 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 ## [习近平访美：一场象征意义浓厚的特习会](https://www.abc.net.au/chinese/2026-09-25/trump-welcomes-china-s-xi-with-fanfare-but-no-breakthroughs/107196682)
 
 *2026-09-25*
-
-Topic: World Politics
 
 美国总统特朗普周四在白宫欢迎中国国家主席习近平，双方举行了峰会。整场会面象征意义浓厚，实质成果有限，在人工智能、贸易、台湾问题以及与伊朗的战争等棘手议题上，都没有取得突破的迹象。
 
@@ -1838,9 +1822,7 @@ Information Technology Industry
 ---
 ## [“特习会”能带来什么？中国问题专家看法不一](https://www.abc.net.au/chinese/2026-09-23/donald-trump-xi-jinping-meeting-washington-trade-ai/107184036)
 
-*2026-09-23｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: World Politics
+*2026-09-23*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F57b6fd8af78bce906b826a347241de44%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2365%26cropW%3D4205%26xPos%3D0%26yPos%3D141%26width%3D862%26height%3D485&q=75)
 
@@ -1960,7 +1942,7 @@ Topic: World Politics
 ---
 ## [“后悔没有退赛” 失禁后仍继续比赛的澳洲HYROX运动员致歉](https://www.abc.net.au/chinese/2026-09-18/soiled-hyrox-athlete-gives-back-points/107167828)
 
-*2026-09-18｜https://www.abc.net.au/news/anna-cox/104796488*
+*2026-09-18*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe1b06e049b8dbd38d167b39531b38d9a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3943%26cropW%3D3943%26xPos%3D548%26yPos%3D0%26width%3D160%26height%3D160&q=75)
 
@@ -2022,9 +2004,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 ---
 ## [中国货轮经北极抵达英国 “冰上丝绸之路”启动常态化航行](https://www.abc.net.au/chinese/2026-09-10/chinese-cargo-ship-completes-arctic-voyage-to-uk/107138856)
 
-*2026-09-10｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
-
-Topic: Marine Transport Industry
+*2026-09-10*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc056281d101205ed5d91fe5448e0a2b4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1688%26cropW%3D3000%26xPos%3D0%26yPos%3D359%26width%3D862%26height%3D485&q=75)
 
@@ -2134,9 +2114,7 @@ Topic: Marine Transport Industry
 ---
 ## [头条：太平洋岛国就中国试射导弹发出“团结一致”的批评](https://www.abc.net.au/chinese/2026-09-04/pacific-leaders-criticise-china-missile-test/107115396)
 
-*2026-09-04｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
-
-Topic: World Politics
+*2026-09-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F186aa11566197d56679b41c3414372fd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D84%26width%3D862%26height%3D485&q=75)
 
@@ -2224,9 +2202,7 @@ Topic: World Politics
 ---
 ## [头条：三分之一澳洲人不确定美国会否在中国攻击时保护澳洲](https://www.abc.net.au/chinese/2026-09-03/one-in-three-australians-unsure-us-would-defend-them/107110446)
 
-*2026-09-03｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
-
-Topic: Government and Politics
+*2026-09-03*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe76509f7260db4cf6c1b614c5bfc9e92%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D134%26width%3D862%26height%3D485&q=75)
 
@@ -2287,8 +2263,6 @@ Topic: Government and Politics
 ## [报告显示尼泊尔冰川坍塌前数日出现预警迹象](https://www.abc.net.au/chinese/2026-09-02/warning-signs-visible-before-glacier-collapse-in-nepal/107106402)
 
 *2026-09-02*
-
-Topic: Disaster Preparedness
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F88bbacb74d0f995954b0d2df525b6384%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1600%26xPos%3D0%26yPos%3D83%26width%3D862%26height%3D485&q=75)
 
@@ -2436,9 +2410,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 ---
 ## [头条：路透社报道中国航运巨头中远集团利用隐蔽设备为北京收集情报](https://www.abc.net.au/chinese/2026-09-02/chinese-shipper-cosco-allegedly-collects-intel-for-beijing/107105852)
 
-*2026-09-02｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
-
-Topic: Community and Society
+*2026-09-02*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F36b69ad2ce5fbe935fdee7546fbd86dc%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2786%26cropW%3D4953%26xPos%3D0%26yPos%3D201%26width%3D862%26height%3D485&q=75)
 
@@ -2542,8 +2514,6 @@ Topic: Community and Society
 
 *2026-09-01*
 
-Topic: Community and Society
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2fe7885e5888406ea818715c0030ea56%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
 
 第55届太平洋岛国论坛领导人会议在帕劳召开。 ( AFP: Saeed Khan )
@@ -2608,9 +2578,7 @@ Topic: Community and Society
 ---
 ## [头条：泥石流灾难前尼泊尔曾请求中国提供早期预警](https://www.abc.net.au/chinese/2026-08-31/nepal-asked-china-for-early-warnings-before-flood-catastrophe/107096952)
 
-*2026-08-31｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: Disasters, Accidents and Emergency Incidents
+*2026-08-31*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7fe16327d7ea8d1b4fbfa59a217ae277%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D107%26width%3D862%26height%3D485&q=75)
 
@@ -2688,7 +2656,7 @@ Topic: Disasters, Accidents and Emergency Incidents
 ---
 ## [家乡山洪肆虐 澳洲尼泊尔和藏人社区牵挂亲友安危](https://www.abc.net.au/chinese/2026-08-28/nepali-australian-community-anxiously-await-news-flash-flood/107090044)
 
-*2026-08-28｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
+*2026-08-28*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7614831695463afc202203f9be874fde%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D576%26cropW%3D1024%26xPos%3D0%26yPos%3D96%26width%3D862%26height%3D485&q=75)
 
@@ -2848,9 +2816,7 @@ Has Video Duration: 1 minute 42 seconds .
 ---
 ## [头条：尼泊尔西藏两个堰塞湖形成 恐引发第二轮泥石流和洪水](https://www.abc.net.au/chinese/2026-08-28/new-flood-warnings-issued-in-nepal-tibet-as-death-toll-rises/107088352)
 
-*2026-08-28｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
-
-Topic: Disaster Relief
+*2026-08-28*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd18e012eb5487a92808fec900955ea10%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2391%26cropW%3D4250%26xPos%3D0%26yPos%3D171%26width%3D862%26height%3D485&q=75)
 
@@ -2970,7 +2936,7 @@ Topic: Disaster Relief
 ---
 ## [头条：尼泊尔-西藏交界山洪暴发 34名澳洲人失联](https://www.abc.net.au/chinese/2026-08-27/australian-missing-in-nepal-flood/107081340)
 
-*2026-08-27｜https://www.abc.net.au/chinese/jason-fang/11318124*
+*2026-08-27*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0181dad5c673cce7ef01fba6740efdcb%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D740%26cropW%3D1316%26xPos%3D0%26yPos%3D136%26width%3D862%26height%3D485&q=75)
 
@@ -3096,7 +3062,7 @@ DFAT提醒，需要紧急领事协助的澳大利亚人，可拨打领事紧急�
 ---
 ## [“不要波及无辜”：澳洲警方打击走私 华人消费者包裹清关受阻](https://www.abc.net.au/chinese/2026-08-26/tobacco-crackdown-puts-legitimate-parcels-in-limbo/107079718)
 
-*2026-08-26｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
+*2026-08-26*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F33eaf716ea62982a0db28a1f2ec8fe1a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D450%26cropW%3D800%26xPos%3D0%26yPos%3D75%26width%3D862%26height%3D485&q=75)
 
@@ -3200,9 +3166,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 ---
 ## [头条：卫星图像显示中国在南中国海加速军事部署](https://www.abc.net.au/chinese/2026-08-26/new-installations-emerge-islet-china-accelerates-build-up/107078720)
 
-*2026-08-25｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: World Politics
+*2026-08-25*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feb0c466b3adf9eb0000d18eb7e6a7d1d%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D613%26cropW%3D1089%26xPos%3D0%26yPos%3D128%26width%3D862%26height%3D485&q=75)
 
@@ -3306,9 +3270,7 @@ H-1B是美国针对高技能外国劳工的工作签证项目，允许美国雇�
 ---
 ## [头条：美国公布制裁伊朗的“经济决战日”措施](https://www.abc.net.au/chinese/2026-08-25/us-unveils-economic-d-day-of-sanctions/107074324)
 
-*2026-08-25｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: World Politics
+*2026-08-25*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffc77f9369973222ec2045a4ad60b1f04%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
 
@@ -3464,9 +3426,7 @@ Has Video Duration: 1 minute 42 seconds .
 ---
 ## [头条：印度外海货轮沉没 22名船员失踪包括18名中国籍](https://www.abc.net.au/chinese/2026-08-24/japan-election-sanae-takaichi-landslide-victory/107070444)
 
-*2026-08-24｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: Accidents and Emergency Incidents
+*2026-08-24*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feec2871c4a86c3afef2b5f7fd8266dec%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D281%26cropW%3D500%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
@@ -3596,8 +3556,6 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 *2026-08-21*
 
-Topic: Community and Society
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F77ab0bd9dd1adb21a61ae896993df298%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D540%26cropW%3D960%26xPos%3D0%26yPos%3D405%26width%3D862%26height%3D485&q=75)
 
 胡女士牵着女儿的手。 ( Supplied: Amy Hu )
@@ -3720,9 +3678,7 @@ Topic: Community and Society
 ---
 ## [头条：美国敦促盟友和中国加入最新“摧毁”伊朗的经济攻势](https://www.abc.net.au/chinese/2026-08-21/us-economic-warfare-iran-allies-china/107062150)
 
-*2026-08-21｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: World Politics
+*2026-08-21*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F41baf56331396a326de3118007e7e573%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2812%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
@@ -3828,7 +3784,7 @@ Topic: World Politics
 ---
 ## [头条：中澳联手捣毁跨国走私烟草团伙  逾6000万支香烟被查获](https://www.abc.net.au/chinese/2026-08-20/china-and-australia-work-together-on-tobacco-syndicate/107056840)
 
-*2026-08-20｜https://www.abc.net.au/chinese/jason-fang/11318124*
+*2026-08-20*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5527933bb947fc2e972f82cd0d326321%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D860%26cropW%3D1529%26xPos%3D7%26yPos%3D643%26width%3D862%26height%3D485&q=75)
 
@@ -3898,9 +3854,7 @@ Topic: World Politics
 ---
 ## [头条：中国敦促澳洲不要以国家安全为由限制教育和科研合作](https://www.abc.net.au/chinese/2026-08-19/china-urges-australia-stop-restrict-education-research-ties/107053048)
 
-*2026-08-19｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: World Politics
+*2026-08-19*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb7410eb494fde8520e036909449af0a4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
@@ -3982,7 +3936,7 @@ Topic: World Politics
 ---
 ## [头条：澳洲警方捣毁走私烟草犯罪网络 涉案跨境物流清关公司大批包裹被查扣](https://www.abc.net.au/chinese/2026-08-18/alleged-illegal-tobacco-trade-sees-two-men-arrested/107048946)
 
-*2026-08-18｜https://www.abc.net.au/chinese/jason-fang/11318124*
+*2026-08-18*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5f5ab2b9c46819e6517246771e5b81fd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2208%26cropW%3D3925%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
@@ -4114,9 +4068,7 @@ Carol Kong认为，中国经济不会再经历高速增长。
 ---
 ## [头条：澳洲据报以国家安全为由终止两所知名大学与中国的合作项目](https://www.abc.net.au/chinese/2026-08-17/penny-wong-shuts-down-anu-joint-venture-with-shandong-university/107045494)
 
-*2026-08-17｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: National Security
+*2026-08-17*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F54a5f13422a77ec4ab8f43a1476bb1ac%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3510%26cropW%3D6240%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D485&q=75)
 
@@ -4192,9 +4144,7 @@ ABC财经节目主持人兼专栏作家艾伦·科勒（Alan Kohler）在一篇 
 ---
 ## [志愿者实习项目遭质疑 维州自由党候选人接受党内“谈话”](https://www.abc.net.au/chinese/2026-08-14/liberal-party-jacky-sun-international-student-volunteers/107036994)
 
-*2026-08-14｜https://www.abc.net.au/news/kate-ashton/10895420*
-
-Topic: Political Campaigns
+*2026-08-14*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4f127f5c0c443eb916202e6bf75a5a34%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1600%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
@@ -4310,9 +4260,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 ---
 ## [头条：澳洲总理与特朗普“长时间”通话 美国考虑对澳洲豁免关税](https://www.abc.net.au/chinese/2026-08-14/albanese-trump-call/107036712)
 
-*2026-08-13｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: World Politics
+*2026-08-13*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F66d71495109bd1e832238f804eb08a27%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D905%26cropW%3D1610%26xPos%3D341%26yPos%3D104%26width%3D862%26height%3D485&q=75)
 
@@ -4394,9 +4342,7 @@ Topic: World Politics
 ---
 ## [头条：中国科考船“割草机”式频闯南太海域 被质疑收集军事情报](https://www.abc.net.au/chinese/2026-08-13/chinese-research-vessels-spark-alarm-in-palau/107031604)
 
-*2026-08-12｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: World Politics
+*2026-08-12*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffd853de3264045c404723a2d46331034%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
@@ -4492,8 +4438,6 @@ Topic: World Politics
 
 *2026-08-12*
 
-Topic: Government and Politics
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F37192463c7bb7a46577113eed8998ae6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1136%26cropW%3D2019%26xPos%3D0%26yPos%3D142%26width%3D862%26height%3D485&q=75)
 
 朱镕基1928年10月出生于湖南长沙，1998年至2003年担任中国国务院总理。 ( REUTERS: Andy Mettler )
@@ -4572,9 +4516,7 @@ Topic: Government and Politics
 ---
 ## [头条：澳洲前驻华大使警告澳中关系依然脆弱](https://www.abc.net.au/chinese/2026-08-12/former-ambassador-warns-china-relationship-vulnerable/107027064)
 
-*2026-08-12｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: World Politics
+*2026-08-12*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7285a12baf671cf57366430829208855%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1374%26cropW%3D2443%26xPos%3D0%26yPos%3D242%26width%3D862%26height%3D485&q=75)
 
@@ -4676,9 +4618,7 @@ Topic: World Politics
 ---
 ## [头条：中国长征七号甲运载火箭发射失败](https://www.abc.net.au/chinese/2026-08-11/china-says-long-march-7a-rocket-launch-failed/107022834)
 
-*2026-08-11｜https://www.abc.net.au/chinese/iris-zhao/11318148*
-
-Topic: Space Exploration
+*2026-08-11*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F738540fc6404a8e16d688167710c9805%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2803%26cropW%3D4983%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
 
@@ -4762,9 +4702,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 ---
 ## [头条：台风“白海豚”袭击中国东部沿海 超百万人被疏散](https://www.abc.net.au/chinese/2026-08-10/typhoon-dolphin-hits-china-s-east-coast/107016086)
 
-*2026-08-10｜https://www.abc.net.au/chinese/jason-fang/11318124*
-
-Topic: Extreme Weather Events
+*2026-08-10*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbbbd9674090882efac1ccdb11e275c0c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2531%26cropW%3D4500%26xPos%3D0%26yPos%3D234%26width%3D862%26height%3D485&q=75)
 
@@ -4838,7 +4776,7 @@ Topic: Extreme Weather Events
 ---
 ## [“编码为华人祖源”：在澳港人2026年人口普查仍无法填写香港祖先来源](https://www.abc.net.au/chinese/2026-08-07/census-2026-hong-kong-ancestry-chinese-community/107008428)
 
-*2026-08-07｜https://www.abc.net.au/chinese/jason-fang/11318124*
+*2026-08-07*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbf8e859f6cb703f5916777a3b6dae073%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1680%26cropW%3D2983%26xPos%3D17%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
@@ -4972,8 +4910,6 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 *2026-08-07*
 
-Topic: Community and Society
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F438f279725874375781bc7191162b5d3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D180%26width%3D862%26height%3D485&q=75)
 
 悉尼市政厅外，抗议者声援中国流浪狗“旺旺”。 ( Supplied: Tomoko Horrell )
@@ -5056,9 +4992,7 @@ Topic: Community and Society
 ---
 ## [头条：据报TikTok和阿里巴巴计划在澳洲设立数据中心](https://www.abc.net.au/chinese/2026-08-07/tiktok-and-alibaba-want-to-build-data-centre-in-australia/107007942)
 
-*2026-08-07｜https://www.abc.net.au/chinese/xiaoning-mo/11318138*
-
-Topic: Science and Technology
+*2026-08-07*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F328c7fa6cae0b16eb7ed891ce56b7eed%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2704%26cropW%3D4807%26xPos%3D0%26yPos%3D88%26width%3D862%26height%3D485&q=75)
 

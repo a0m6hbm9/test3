@@ -9,8 +9,6 @@
 
 *2026-12-03*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261203172731-2f89ee3e8fde40f3d973dd49c5357d65-mobile.jpg&q=75)
 
 這件悲劇令人不安的，不只是事件本身揭露的虐待與住民死亡，而是監督制度的死亡。 這兩家機構分別在2024、2025年通過衛福部的評鑑，而地方政府衛生局的年度考核也從未回報異常。為何一個受虐精神疾患住民只能把求救訊息寫在鞋底的護理之家，在「制度」運作中卻是「合格」的機構？監督、考核的公信力何在？如果政府的評鑑並不反映真實，人民又該如何為家人選擇安心的住宿照顧處所？
@@ -57,14 +55,6 @@
 
 衛福部此刻啟動抽查、檢討申訴機制是必要的，但抽查看到的只是查核「當天」。每天都在現場的，是照顧工作者。如果我們讓他們敢說、說了有用、說了不會被犧牲，下一次，或許就不必等到有人把求救訊息寫在鞋底。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-© 2026 All rights reserved.
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251122184028-ebe2da3a69b1dd314adbf9b3d12698df-w400.jpg&q=75)
 
 「老人家是人，不是商品，要有活著的尊嚴。」《報導者》獨家訪問一名「評鑑顧問」，他坦承，有些機構在他協助之下獲得品質優秀的獎勵補助，但照顧現場卻讓他「看了心好痛」。
@@ -89,6 +79,12 @@
 
 儘管台灣簽署多項國際人權公約，但近日洲美社區家園遭在地抵制，再次讓人看到成見從未改變，融入社區的理想難如登天？
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -97,19 +93,16 @@
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？](https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -118,8 +111,6 @@ Copyright © The Reporter.
 ## [徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪](https://www.twreporter.org/a/opinion-chen-po-liang-20-years-100-caps)
 
 *2026-12-01*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201144120-9e7f122c830967ba3403f50060c51e5e-mobile.jpg&q=75)
 
@@ -233,14 +224,6 @@ Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201143956-8d51ff0acd61ac36d35afeaf9c001465-mobile.jpg&q=75)
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-© 2026 All rights reserved.
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250501182915-b10cabd4c2b57e19f09a6a6bd80dccf3-w400.jpg&q=75)
 
 我也有「這樣的協會是否還值得公部門更多資源挹注」的掙扎。但看著一群群在公園開心踢足球的孩子，我們該如何許他們一個還說得過去的未來？
@@ -265,6 +248,12 @@ Copyright © The Reporter.
 
 從港援到華裔、混血與歸化球員，台灣國足今日的「海外徵召」不只是求勝，更是與世界體制連結，產生新的族裔融和，更拉開運動員成就自我的空間。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -273,13 +262,9 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
@@ -287,15 +272,12 @@ Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
+
 > 原文出處：[徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪](https://www.twreporter.org/a/opinion-chen-po-liang-20-years-100-caps)｜授權：CC BY-NC-ND 3.0 TW
 
 
 ---
 ## [【選後觀察】張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳](https://www.twreporter.org/a/2026-local-elections-teng-chi-chang-view)
-
-*2026-11-28*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-mobile.jpg&q=75)
 
@@ -321,37 +303,23 @@ Copyright © The Reporter.
 
 整體而言，民眾黨算是穩住腳步，民眾黨仍會變成政黨之間的樞紐，不會像過去新黨或是親民黨一樣泡沫化。但民眾黨現在的氣勢是否能維持到2028的立委大選？在單一選區兩票制的情況下，區域立委雖然還是很難跟藍綠抗衡，但不分區政黨票可能還是能通過5％門檻拿到席次，下一屆的立法院若民進黨無法單獨過半，民眾黨仍有可能維持這屆三黨都不過半的國會生態。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
+
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
-
-日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
-
-本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
-
-成大政治系教授王奕婷觀察，洋流吸引的是傾向進步價值的選民，國民黨在選戰中打毒品、光電議題是訴求保守的選民，而台北市不僅藍營基本盤穩固、又是較高齡化的都市，從結果來看，保守價值勝過進步訴求。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
-
-你家附近都投誰？《報導者》盤點中選會數據，為讀者呈現2026選舉各政黨版圖位移的結果，以及備受矚目的台北、新北和台中各行政區、村里投票意向。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
-
-一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵⋯⋯
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
-
-面對候選人洋洋灑灑的各類政見，究竟要如何全面了解並評比？我們請12位六都市長主要候選人，填寫生養住育、社會安全網、交通安全與綠運輸、都市韌性與產業政策四大面向，再由專業團體檢視與解讀。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
@@ -361,13 +329,9 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
@@ -375,15 +339,12 @@ Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
+
 > 原文出處：[【選後觀察】張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳](https://www.twreporter.org/a/2026-local-elections-teng-chi-chang-view)｜授權：CC BY-NC-ND 3.0 TW
 
 
 ---
 ## [【選後觀察】野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央](https://www.twreporter.org/a/2026-local-elections-nojima-tsuyoshi-view)
-
-*2026-11-28*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-mobile.jpg&q=75)
 
@@ -433,37 +394,23 @@ Copyright © The Reporter.
 
 A post shared by 報導者 The Reporter (@twreporter)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
+
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
-
-日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
-
-本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
-
-成大政治系教授王奕婷觀察，洋流吸引的是傾向進步價值的選民，國民黨在選戰中打毒品、光電議題是訴求保守的選民，而台北市不僅藍營基本盤穩固、又是較高齡化的都市，從結果來看，保守價值勝過進步訴求。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
-
-你家附近都投誰？《報導者》盤點中選會數據，為讀者呈現2026選舉各政黨版圖位移的結果，以及備受矚目的台北、新北和台中各行政區、村里投票意向。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
-
-台大政治系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但「洋流」確實有外溢到其他縣市，綠營小勝；國民黨最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，成功穩住腳步，避免泡沫化。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
-
-面對候選人洋洋灑灑的各類政見，究竟要如何全面了解並評比？我們請12位六都市長主要候選人，填寫生養住育、社會安全網、交通安全與綠運輸、都市韌性與產業政策四大面向，再由專業團體檢視與解讀。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
@@ -473,13 +420,9 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
@@ -487,15 +430,12 @@ Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
+
 > 原文出處：[【選後觀察】野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央](https://www.twreporter.org/a/2026-local-elections-nojima-tsuyoshi-view)｜授權：CC BY-NC-ND 3.0 TW
 
 
 ---
 ## [【選後觀察】王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲](https://www.twreporter.org/a/2026-local-elections-yi-ting-wang-view)
-
-*2026-11-28*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-mobile.jpg&q=75)
 
@@ -521,37 +461,23 @@ Copyright © The Reporter.
 
 最後則是這次地方大選結果會不會影響2028立委、總統大選？我認為，兩大政黨在論述上不會做出太明顯調整，國民黨如果在雙北其中一都輸掉，就有可能重新檢討，但結果是成功穩住雙北，即使掉了台中一都，看不出有被選民懲罰，依舊會持續強化保守議題，包括光電或普發現金，似乎都有收到成效；另一方面，民進黨也在此次選舉中有所斬獲，或許對於議題拿捏上會更謹慎，但應該不至於大幅度調整，仍會持續較進步議題的論述路線。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
+
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
-
-日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
-
-本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
-
-你家附近都投誰？《報導者》盤點中選會數據，為讀者呈現2026選舉各政黨版圖位移的結果，以及備受矚目的台北、新北和台中各行政區、村里投票意向。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
-
-台大政治系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但「洋流」確實有外溢到其他縣市，綠營小勝；國民黨最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，成功穩住腳步，避免泡沫化。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
-
-一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵⋯⋯
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
-
-面對候選人洋洋灑灑的各類政見，究竟要如何全面了解並評比？我們請12位六都市長主要候選人，填寫生養住育、社會安全網、交通安全與綠運輸、都市韌性與產業政策四大面向，再由專業團體檢視與解讀。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
@@ -561,13 +487,9 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
@@ -575,15 +497,12 @@ Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
+
 > 原文出處：[【選後觀察】王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲](https://www.twreporter.org/a/2026-local-elections-yi-ting-wang-view)｜授權：CC BY-NC-ND 3.0 TW
 
 
 ---
 ## [【選後觀察】卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察](https://www.twreporter.org/a/2026-local-elections-chung-pei-pien-view)
-
-*2026-11-28*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-mobile.jpg&q=75)
 
@@ -623,37 +542,23 @@ Copyright © The Reporter.
 
 A post shared by 報導者 The Reporter (@twreporter)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
+
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
-
-日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
-
-成大政治系教授王奕婷觀察，洋流吸引的是傾向進步價值的選民，國民黨在選戰中打毒品、光電議題是訴求保守的選民，而台北市不僅藍營基本盤穩固、又是較高齡化的都市，從結果來看，保守價值勝過進步訴求。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
-
-你家附近都投誰？《報導者》盤點中選會數據，為讀者呈現2026選舉各政黨版圖位移的結果，以及備受矚目的台北、新北和台中各行政區、村里投票意向。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
-
-台大政治系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但「洋流」確實有外溢到其他縣市，綠營小勝；國民黨最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，成功穩住腳步，避免泡沫化。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
-
-一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵⋯⋯
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
-
-面對候選人洋洋灑灑的各類政見，究竟要如何全面了解並評比？我們請12位六都市長主要候選人，填寫生養住育、社會安全網、交通安全與綠運輸、都市韌性與產業政策四大面向，再由專業團體檢視與解讀。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
@@ -663,13 +568,9 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
@@ -677,15 +578,12 @@ Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
+
 > 原文出處：[【選後觀察】卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察](https://www.twreporter.org/a/2026-local-elections-chung-pei-pien-view)｜授權：CC BY-NC-ND 3.0 TW
 
 
 ---
 ## [18張圖表，帶你看2026九合一大選關鍵結果](https://www.twreporter.org/a/data-reporter-2026-local-elections-result-charts)
-
-*2026-11-28*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-mobile.png&q=75)
 
@@ -787,37 +685,23 @@ Copyright © The Reporter.
 
 ★延伸閱讀： 〈8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投〉
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
+
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
-
-日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
-
-本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
-
-成大政治系教授王奕婷觀察，洋流吸引的是傾向進步價值的選民，國民黨在選戰中打毒品、光電議題是訴求保守的選民，而台北市不僅藍營基本盤穩固、又是較高齡化的都市，從結果來看，保守價值勝過進步訴求。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
-
-台大政治系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但「洋流」確實有外溢到其他縣市，綠營小勝；國民黨最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，成功穩住腳步，避免泡沫化。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
-
-一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵⋯⋯
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
-
-面對候選人洋洋灑灑的各類政見，究竟要如何全面了解並評比？我們請12位六都市長主要候選人，填寫生養住育、社會安全網、交通安全與綠運輸、都市韌性與產業政策四大面向，再由專業團體檢視與解讀。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
@@ -827,13 +711,9 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
@@ -841,15 +721,12 @@ Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
+
 > 原文出處：[18張圖表，帶你看2026九合一大選關鍵結果](https://www.twreporter.org/a/data-reporter-2026-local-elections-result-charts)｜授權：CC BY-NC-ND 3.0 TW
 
 
 ---
 ## [【選後觀察】小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view)
-
-*2026-11-28*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129162405-8a0d83311fe1e229296a25ec46a9dd0e-mobile.jpg&q=75)
 
@@ -883,37 +760,25 @@ Copyright © The Reporter.
 
 尤其是多位2024年才剛當選的國民黨籍區域立委，經營選區時間較短，而且是依靠民眾黨選票才打敗民進黨候選人，也就是藍白合，看似2028年仍要依靠藍白合，但在非藍營優勢選區時，藍白合是不是也能發揮關鍵作用，甚至贏得連任，這些將充滿變數，也會影響下一屆國會各黨席次的變化 。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240408133146-4e1f6df81f7bcf503fc583143580a6a7-w400.jpg&q=75)
 
 「要了解那個國家的政治，就需要了解地方政治。」年初曾以最大誤差值僅約3.5個百分點，神準預測台灣總統大選結果的日本學者小笠原欣幸，獨家接受專訪，談他如何透過細緻到鄰里等級的地方訪談，精準掌握台灣選情。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
 
-本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
-
-成大政治系教授王奕婷觀察，洋流吸引的是傾向進步價值的選民，國民黨在選戰中打毒品、光電議題是訴求保守的選民，而台北市不僅藍營基本盤穩固、又是較高齡化的都市，從結果來看，保守價值勝過進步訴求。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
 
-你家附近都投誰？《報導者》盤點中選會數據，為讀者呈現2026選舉各政黨版圖位移的結果，以及備受矚目的台北、新北和台中各行政區、村里投票意向。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
-
-台大政治系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但「洋流」確實有外溢到其他縣市，綠營小勝；國民黨最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，成功穩住腳步，避免泡沫化。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
 
-一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵⋯⋯
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
@@ -923,19 +788,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【選後觀察】小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -944,8 +806,6 @@ Copyright © The Reporter.
 ## [連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身](https://www.twreporter.org/a/opinion-iwp-cate-dicharry)
 
 *2026-11-26*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261125174109-0f47b7a020eb479a2b83c666f2f2606f-mobile.jpg&q=75)
 
@@ -1043,14 +903,6 @@ Copyright © The Reporter.
 
 世界依舊混亂，然而，當每一個體開始聆聽各種聲音，認真思考必須面對的問題，那便可能成為改變與行動的開始。文學無法提供答案，國際寫作計畫也無法立即產生席捲性的力量，但在閱讀與創作之中，卻能增添理解的可能。至少，我們必須抱持這樣的信念。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-© 2026 All rights reserved.
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260527163904-b4b98689164a0960257e9b32b712f7d4-w400.jpg&q=75)
 
 一本結構與題材都不易歸類的台灣小說，如何穿越語言、市場與文化差異，抵達國際讀者？斬獲國際布克獎的《臺灣漫遊錄》，超出想像的世界漫遊背後，是一場以才華、機緣、出版勞動、以及對文學的熱情所交織而成的接力賽。
@@ -1075,6 +927,12 @@ Copyright © The Reporter.
 
 甘迺迪設立至今已64年的USAID，曾拯救數千萬人性命，也曾幫助台灣和韓國的經濟起飛，更讓國際發展成為與軍事國防、政治外交並行的美國國安戰略三大骨幹之一。但這些援助成就，為何始終無法讓美國政壇信服？「砍掉重練」USAID恐將為中俄留下絕佳的國際真空？
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -1083,19 +941,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身](https://www.twreporter.org/a/opinion-iwp-cate-dicharry)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1104,8 +959,6 @@ Copyright © The Reporter.
 ## [【Podcast】從社宅多元取得，到家庭支持體系，解讀六都市長候選人「生養住育」政見，誰能讓我「安居樂業」？](https://www.twreporter.org/a/podcast-2026-11-26)
 
 *2026-11-25*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123215028-2e8cc94d08b8ea1ed221672e1e2b5176-mobile.jpg&q=75)
 
@@ -1117,21 +970,11 @@ Copyright © The Reporter.
 
 感謝您的收聽！邀請您透過Apple Podcast、Spotify或其他收聽平台免費訂閱《The Real Story》，及早接收更新通知，節目資訊不漏接！
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-© 2026 All rights reserved.
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122194416-b5d7da9aa7516ea60a3a927dda442404-w400.jpg&q=75)
 
 NGO指出，公共化產前教育、產時自主與產後持續支持，雖已獲多位候選人正面回應，但部分政見仍停留在理念支持或宣傳口號，未具體說明由誰執行、投入多少資源，以及如何評估服務是否真正回應需求。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
-
-面對候選人洋洋灑灑的各類政見，究竟要如何全面了解並評比？我們請12位六都市長主要候選人，填寫生養住育、社會安全網、交通安全與綠運輸、都市韌性與產業政策四大面向，再由專業團體檢視與解讀。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122144621-d2cd66d64960286858d64e67e56d77aa-w400.jpg&q=75)
 
@@ -1149,6 +992,12 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 《報導者》與NGO組織合作，針對六都主要市長候人提問並進行政見檢視。這集，副採訪主任嚴文廷分享如何規劃政見專題，並邀請地球公民基金會從都市韌性與產業政策切入，談候選人的政見中可被期待的願景與藍圖。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -1157,19 +1006,16 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【Podcast】從社宅多元取得，到家庭支持體系，解讀六都市長候選人「生養住育」政見，誰能讓我「安居樂業」？](https://www.twreporter.org/a/podcast-2026-11-26)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1178,8 +1024,6 @@ Copyright © The Reporter.
 ## [【Long Game】陳子軒／等待運動場上的公民力量──更超越勝負、更開放參與的「洋流」](https://www.twreporter.org/a/saturday-features-long-game-quest-for-civic-energy-in-taiwan-sports-culture)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261202183947-f4d3bdf5a735f88d8a513cbe1b73abbc-mobile.jpg&q=75)
 
@@ -1237,14 +1081,6 @@ Copyright © The Reporter.
 
 Long Game，《報導者》的運動專欄，由研究專長為運動社會學、流行文化與媒體觀察的國立體育大學體育研究所教授、美國職棒MLB球評陳子軒執筆。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-© 2026 All rights reserved.
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260206155449-0fc5bef299f95ce855c58480557d0d31-w400.jpg&q=75)
 
 「球迷來拿票會聊天、吐露失業、求職等生活狀況，讓足球成為社工介入的契機。」1月親赴德國球場觀賽，陳子軒近距離感受聖保利這支以左派價值聞名的球隊，如何在票價、球迷經營與隊歌文化的爭辯之中，實踐另類思維。
@@ -1269,6 +1105,12 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 「來到棒球場上，我們總是希望自己支持的球隊和別人不同，逐漸發展出各隊特色，接著又希望自己的國家隊和別人不同，所以我們會引用台灣的既有元素，或者從零開始建立台灣的模樣。」
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -1277,19 +1119,16 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【Long Game】陳子軒／等待運動場上的公民力量──更超越勝負、更開放參與的「洋流」](https://www.twreporter.org/a/saturday-features-long-game-quest-for-civic-energy-in-taiwan-sports-culture)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1387,14 +1226,6 @@ Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260909163902-7762dda657ff257cd4aba00448975e64-desktop.png&q=75)
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914193637-44315304b996badf037906a315cdb2ad-w400.jpg&q=75)
 
 在孤獨死案件及政府的「有名無主」死亡公告裡，我們看見愈來愈多「無人知曉的死亡」。曾經大眾所熟悉、以家庭為核心的支持網絡，正在弱化。那些過去由家人承擔的照顧、陪伴與人生最後的安排，未來又會由誰承接？
@@ -1419,6 +1250,12 @@ Copyright © The Reporter.
 
 不只是高齡者，現在有許多年輕人也以獨居、單身、不生育且沒有朋友的方式生活。無論你已是獨活者，或預期未來可能一個人老去，走向終點前可能都得面對緊急救援、醫療決定，以及最後的身後事；這些事，可以提早做好哪些準備？
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -1427,19 +1264,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[家人缺席之後：陪伴陌生人走完最後一程的有緣人](https://www.twreporter.org/a/age-of-disconnection-strangers-last-journey)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1448,8 +1282,6 @@ Copyright © The Reporter.
 ## [【總論篇】檢視六都市長候選人政見：擴大公共服務，誰能做到制度和效率改革？](https://www.twreporter.org/a/2026-local-elections-municipality-mayor-candidates-policies-introduction)
 
 *2026-11-24*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-mobile.jpg&q=75)
 
@@ -1529,14 +1361,6 @@ Copyright © The Reporter.
 
 而針對產業政策及配套條件，地公特別詢問：「如何協助電網穩定布建、水資源供應、並在國土規劃上預作準備？」黃靖庭指出，即將擔任地方首長的候選人會談很多招商、引進產業等政策，但以專業團體的立場，更希望看到地方政府能在國土規劃上先做好準備，而確實有幾位候選人重視配套，包括柯志恩提到優先盤點工業區土地，以及黃世杰提到重新盤點全市國土功能分區等，都值得肯定。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122194416-b5d7da9aa7516ea60a3a927dda442404-w400.jpg&q=75)
 
 NGO指出，公共化產前教育、產時自主與產後持續支持，雖已獲多位候選人正面回應，但部分政見仍停留在理念支持或宣傳口號，未具體說明由誰執行、投入多少資源，以及如何評估服務是否真正回應需求。
@@ -1555,11 +1379,13 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
 
-日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
 
-本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
@@ -1569,19 +1395,16 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【總論篇】檢視六都市長候選人政見：擴大公共服務，誰能做到制度和效率改革？](https://www.twreporter.org/a/2026-local-elections-municipality-mayor-candidates-policies-introduction)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1590,8 +1413,6 @@ Copyright © The Reporter.
 ## [【Hello World】當晶片的巨人在間諜醜聞中難堪倒下，黃仁勳下台風暴洗牌美中台晶片賽局？](https://www.twreporter.org/a/hello-world-2026-11-12)
 
 *2026-11-11*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261112215546-141278d7f31f62a1c84b225d8c56ce93-mobile.jpg&q=75)
 
@@ -1735,14 +1556,6 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 此外，黃仁勳的閃電歸來，雖在美國政壇引發強烈爭議，但商業界的反應卻是普遍叫好。像是NVIDIA的重要股東之一、半導體與晶片類股的著名投資人貝克（Gavin Becker），就公開直持復職黃仁勳的決定，甚至引用奇幻文學經典《魔戒》（The Lord of the Rings）典故向黃仁勳喊話：「要記得，比起灰袍甘道夫（Gandalf the Grey），死地重生後的白袍甘道夫（Gandalf the White）在各方各面都更加強大。」
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261105131523-65aa63cc1ecac76c497232fa0fe6d8f2-w400.jpg&q=75)
 
 在野的民主黨不僅成功贏得參眾兩院過半席次，更睽違38年攻破了共和黨最重要的票倉德州。選舉失利的川普強調自己仍手握總統否決權，輿論預測政治對抗張力將升高；美國國會裡的「台灣之友」，也因大洗牌出現變化⋯⋯
@@ -1767,6 +1580,12 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 儘管台灣的AI資料中心並非以超大型為主，直接用電需求不是目前電力供應最迫切壓力來源，但因台灣相關設置多集中於北部都會區，已對既有電網形成新的壓力。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -1775,19 +1594,16 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【Hello World】當晶片的巨人在間諜醜聞中難堪倒下，黃仁勳下台風暴洗牌美中台晶片賽局？](https://www.twreporter.org/a/hello-world-2026-11-12)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1796,8 +1612,6 @@ Copyright © The Reporter.
 ## [吃盤乾炒牛河，找到善惡背後的理解──《善男信女》楊兩全的香港浮世繪](https://www.twreporter.org/a/2026-taipei-golden-horse-film-festival-we-are-born-good)
 
 *2026-11-20*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121001005-5abb6d5c055f66cfa75eeabbaf88e3c2-mobile.jpg&q=75)
 
@@ -1881,14 +1695,6 @@ Copyright © The Reporter.
 
 這個相信與理解，是楊兩全想透過《善男信女》傳遞給所有觀眾的核心意義與答案，具體體現在片中的兩名主角──從一開始彼此的無法理解，最終發現有些苦痛和困境是相通的，然後就會在某個意想不到的瞬間，接住彼此，成為黑暗中的一點微光，就和結尾的那盤「乾炒牛河」一樣，吃飽了，就有力氣往下走了。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-© 2026 All rights reserved.
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261119023559-900dd0e3347025cbdd6e71bd34a9a332-w400.jpg&q=75)
 
 「張震就是我的不二人選，」金馬執委會前任主席李屏賓斬釘截鐵地說。從台灣電影的舊時代走來，張震扛下了大旗朝著新世代前去，在那條承先啟後的路上，金馬的下一局江湖儼然成形。
@@ -1913,6 +1719,12 @@ Copyright © The Reporter.
 
 《搭錯車》問世43年過去，「我真的很意外還有人記得我。」從拍電影到拍紀錄片、從紀錄消逝的傳統文化到傳承畢生所學的寶貴經驗，虞戡平始終記得自己所在的位置，只拍那些值得被挑戰、被記得、被看見的故事。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -1921,19 +1733,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[吃盤乾炒牛河，找到善惡背後的理解──《善男信女》楊兩全的香港浮世繪](https://www.twreporter.org/a/2026-taipei-golden-horse-film-festival-we-are-born-good)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1969,14 +1778,6 @@ Copyright © The Reporter.
 
 礙於瀏覽器與行動裝置顯示限制，〈通學路上〉遊戲會自動根據效能顯示約100～1,800萬組降解析度後的高斯點，部分街道與場景細節可能有所缺失。《報導者》盡可能還原現場通學狀況與障礙物，然場景僅捕捉清晨現況，且模型訓練過程中經重建與後製處理，僅作為通學體驗現況參考。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204517-0b080f668021e4deef890fd7c7b53b26-w400.png&q=75)
 
 《報導者》以民團檢核的基礎安全項目，擴大分析至全台3,396筆國中小學校地周邊行路環境，發現在建議通學區範圍內，近7成道路兩側都沒有人行道，速限在30公里以下學校也僅5成多；即使設有人行道，也常因寬度不足或障礙物阻擋，無法讓學童安全通行。
@@ -2001,6 +1802,12 @@ Copyright © The Reporter.
 
 25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -2009,19 +1816,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【POV遊戲】通學路上：體驗孩童上學考驗](https://www.twreporter.org/a/school-zone-safety-pov-game)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2030,8 +1834,6 @@ Copyright © The Reporter.
 ## [Bolt司機台64線丟包乘客案，國民法官一審「遺棄致死罪」判刑13年](https://www.twreporter.org/a/bolt-driver-gets-13-years-in-fatal-abandonment-case)
 
 *2026-11-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106180203-7f424538ab9360e98496d4ef4fae2697-mobile.jpg&q=75)
 
@@ -2105,14 +1907,6 @@ Copyright © The Reporter.
 
 審理最後一天，當審判長問被告，最後還有什麼話要說時，林宇濬解釋自己理解力不好，之前被詢問「重回當時是否會有其他選擇」的時候，以為是問「那一天」，而他重新想了一下，「如果回到那一刻，或許我不要那麼膽小，待在車上或是下車在旁邊報警、等待警察，或許這所有的事情都不會發生。」
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250513171918-c9b852f031d9c697553675da254be309-w400.png&q=75)
 
 剴剴案審理中後段發生戲劇性轉折，被告保母姊妹從堅不認罪，到鑑定醫師接續提出事證使整個法庭情緒潰堤，劉彩萱與辯護人改變策略，全部認罪。最終國民法官法庭在個人責任與制度缺失之間的拉鋸辯論之後，做出重判判決⋯⋯
@@ -2137,6 +1931,12 @@ Copyright © The Reporter.
 
 國民法官制度是讓公民重新複習憲法基本權與刑事訴訟基本原則的可貴？還是讓大眾參加有職業法官帶隊的「正義旅行團」？作者從目前幾起國民法官案件，反思刑事司法體系多年來「佛系辯護」的積習。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -2145,19 +1945,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[Bolt司機台64線丟包乘客案，國民法官一審「遺棄致死罪」判刑13年](https://www.twreporter.org/a/bolt-driver-gets-13-years-in-fatal-abandonment-case)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2166,8 +1963,6 @@ Copyright © The Reporter.
 ## [那一天來臨前，我該怎麼做──善終對話，持續進行](https://www.twreporter.org/a/controversy-over-vsed-in-taiwan-end-of-life-conversations)
 
 *2026-10-27*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261028101348-591457f553ce1fda18c84a9c95f83d01-mobile.png&q=75)
 
@@ -2217,14 +2012,6 @@ Copyright © The Reporter.
 
 ※本文依據黃勝堅、黃曉峰醫師以及奇美與亞東安寧病房的訪談整理。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-© 2026 All rights reserved.
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023092534-bb8f9cebd78d3000bf78d98cb12cabc1-w400.jpg&q=75)
 
 有人不願再反覆送醫，有人希望撤除鼻胃管，也有人想透過停止飲食飲水，讓生命提前結束。當不同的臨床處境都在台灣民間被稱為「斷食善終」，但，斷食就等於善終嗎？真正需要解決的問題是什麼？
@@ -2249,6 +2036,12 @@ Copyright © The Reporter.
 
 安寧病房、在宅善終、《自主法》上路多年，國人使用安寧緩和醫療狀況卻不如預期；從醫院往社區、居家推廣安寧療護，障礙一關又一關，諸如人力銜接、照護觀念、拿麻管藥都是關卡⋯⋯
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -2257,19 +2050,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[那一天來臨前，我該怎麼做──善終對話，持續進行](https://www.twreporter.org/a/controversy-over-vsed-in-taiwan-end-of-life-conversations)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2278,8 +2068,6 @@ Copyright © The Reporter.
 ## [台南廢棄物爆炸毀民宅：溯源失靈、難究責，居民災後3週仍求償無門](https://www.twreporter.org/a/tainan-magnesium-explosion)
 
 *2026-09-13*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260913231126-3c409a8dfc9d3eb0ea302d122ff8b73b-mobile.jpg&q=75)
 
@@ -2423,14 +2211,6 @@ Copyright © The Reporter.
 
 集體訴訟方面，南市府統計，目前已收到44戶的選定當事人書，損失總額初估約4,000多萬元，選定當事人同意書預計收件至中秋連假前截止。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260210001916-bcc1db1604b6390221e4a1e6442a295f-w400.jpg&q=75)
 
 丹娜絲重創嘉南，許多老屋毀損甚至塌陷。有人無力修復卻也只能「走一步算一步」；有人為重建祖厝二度就業當保全；有人想辦法為更弱勢的家戶找資源⋯⋯記者在年關前再次走訪災區，記下災民修復家園的艱難與互助。
@@ -2455,6 +2235,12 @@ Copyright © The Reporter.
 
 丹娜絲颱風的停電災情，再次凸顯台灣「集中式電網」面對極端災害的脆弱性。不過，在停電期間部分「自發自用」的光電設備發揮電網韌性，不必等台電搶修，在放晴後即迅速供電。但此分散式電網的建置，為何難推動？
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -2463,19 +2249,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[台南廢棄物爆炸毀民宅：溯源失靈、難究責，居民災後3週仍求償無門](https://www.twreporter.org/a/tainan-magnesium-explosion)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2484,8 +2267,6 @@ Copyright © The Reporter.
 ## [8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投](https://www.twreporter.org/a/2026-local-elections-referendum-to-abolish-the-nuclear-free-policy)
 
 *2026-11-19*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120214321-e501de776413dbf96b5886fdcb117ed0-mobile.jpg&q=75)
 
@@ -2595,14 +2376,6 @@ Copyright © The Reporter.
 
 賴建信強調，核廢料的處理、核電是否重啟都是高度專業的問題，「不是靠政治或公投就能解決。」政府始終抱持著核安無虞、核廢有解、社會有共識3個前提在面對核電問題，「無論是既有的核電廠或是新式核電廠，面臨的地質條件、極端氣候風險是否可以管理，機組的老化與劣化如何更新？是否可以安全無虞地運轉？我們希望讓專業人員進行專業的評估與判斷，核電場的安全風險、專業的科學驗證，都無法透過一張公投票去取代。」
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250816150844-7573a4107c98d8a5ca5bb1a08f7c4073-w400.jpg&q=75)
 
 重啟核三公投將在8月23日投票，此前正反方於5場意見發表會上，針對核電成本、老舊電廠重啟的核安疑慮、核廢料處置等議題進行攻防。《報導者》以7大爭點整理正反方意見，並進行資料補充，提供讀者參考。
@@ -2627,6 +2400,12 @@ Copyright © The Reporter.
 
 綠能開發進度不如預期，燃氣發電又有供氣不確定性，面對景氣強力復甦與產業不斷擴充的大量用電需求，政府應重新調整現行的能源轉型政策。唯有務實納入續用核電的選項，方可讓民眾與企業都放心。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -2635,19 +2414,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投](https://www.twreporter.org/a/2026-local-elections-referendum-to-abolish-the-nuclear-free-policy)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2656,8 +2432,6 @@ Copyright © The Reporter.
 ## [從保護學生到成為教師噩夢：校事會議三次修法，能否走出信任危機？](https://www.twreporter.org/a/amendment-of-the-campus-incident-resolution-council-regulations)
 
 *2026-10-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008110614-38a8f209a6f7b2bace73053d7237048d-mobile.jpg&q=75)
 
@@ -2771,14 +2545,6 @@ A老師認為，問卷存在嚴重瑕疵，三題除了預設「老師有大吼�
 
 但不論採取任何補救措施，如何在保護學生與保障教師程序正義之間重新取得平衡，將決定「校事會議」這套制度能否重新贏回校園的信任。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg&q=75)
 
 30年來，台灣校園走向開放，重視兒少主體權，對遊走法律邊緣的少年採「行政輔導先行，司法為後盾」處遇模式。立意雖好，配套卻尚未確實跟上。新北國中生殺人案，逼社會再次面對司法、教學和家庭功能的震盪和不足之處。
@@ -2803,6 +2569,12 @@ A老師認為，問卷存在嚴重瑕疵，三題除了預設「老師有大吼�
 
 涉犯性侵、猥褻兒少的教練，即使判刑、甚至假釋出獄後，雖已離開校園，卻能輕易流入坊間各種民間俱樂部、社團擔任教練。民間呼籲速修《國體法》、建立兒少工作證制度，可行度如何？
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -2811,19 +2583,16 @@ A老師認為，問卷存在嚴重瑕疵，三題除了預設「老師有大吼�
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[從保護學生到成為教師噩夢：校事會議三次修法，能否走出信任危機？](https://www.twreporter.org/a/amendment-of-the-campus-incident-resolution-council-regulations)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2832,8 +2601,6 @@ Copyright © The Reporter.
 ## [線上收聽：《報導者》Podcast節目The Real Story、路邊攤計畫列表](https://www.twreporter.org/a/podcast-list)
 
 *2021-12-22*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200904151610-a67a5b009bdc4d85ea9fe993c2b59370-mobile.jpg&q=75)
 
@@ -2869,14 +2636,6 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 如果你支持我們、想要聽到Podcast做出更多好內容，歡迎 「點擊此處」 成為報導者贊助夥伴。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20201022160015-f5ea2955cbc5ea7c70d99d7dd5ef314d-w400.jpg&q=75)
 
 在SoundOn、Spotify、Apple Podcast、Google Podcast、KKBOX各大平台上訂閱我們，可以更早接收到節目更新喔！
@@ -2893,6 +2652,12 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 《報導者》影響力報告用「擴大能見度、主動發聲、產生回應、促成改變」 四大指標，追蹤調查報導的影響力視覺化，邀您在看見新聞促成的改變後，加入贊助《報導者》的行列。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -2901,19 +2666,16 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[線上收聽：《報導者》Podcast節目The Real Story、路邊攤計畫列表](https://www.twreporter.org/a/podcast-list)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2973,14 +2735,6 @@ Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011349-11c84c017cf31a96b0ad1090be8c046f-mobile.jpg&q=75)
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261119023559-900dd0e3347025cbdd6e71bd34a9a332-w400.jpg&q=75)
 
 「張震就是我的不二人選，」金馬執委會前任主席李屏賓斬釘截鐵地說。從台灣電影的舊時代走來，張震扛下了大旗朝著新世代前去，在那條承先啟後的路上，金馬的下一局江湖儼然成形。
@@ -3005,6 +2759,12 @@ Copyright © The Reporter.
 
 《女孩》是舒淇導演半自傳處女作，片中兩位「女孩」一靜一動彷彿雙生火焰，用不同的方式面對複雜的世界；她們透過電影學習壓抑情緒、理解倔強、擁抱自己，提早懂得那些長大成人的難題⋯⋯
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -3013,19 +2773,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【圖輯】金馬63：把艱難化為永恆的光](https://www.twreporter.org/a/photo-2026-taipei-golden-horse-film-festival)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3099,14 +2856,6 @@ Copyright © The Reporter.
 
 巨大人造空間被大自然反噬的後末日景象，詭異令人不安，除了模糊虛實的界線，無疑展現出「生命」永遠會找到它的出口。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-© 2026 All rights reserved.
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250220102845-1bcf6769a807e1488f9ffe1d6734a403-w400.jpg&q=75)
 
 這些無人的「名場面」，既逼真地重現出簡潔、冷調的現代性氛圍，另方面又以充滿細節的紙模型吸引觀眾凝視，呈現出宏大歷史圖像中，如紙張一般脆弱、存在著裂隙與操縱斧鑿的現實。
@@ -3131,6 +2880,12 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 面對價值觀已過時的紀念雕像，應保留還是移除？作者以前東德攝影師記錄紀念碑「解／建構」過程的作品、德國藝術家重複傾倒的馬背英雄雕像動態雕塑、哥倫比亞藝術家翻轉與移除紀念碑的錄像，嘗試提出思考方向。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -3139,19 +2894,16 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[詹育杰／在資本主義的無盡「後室」，尋找文化理論家馬克．費雪的藍色幽靈](https://www.twreporter.org/a/photo-backrooms-art-liminal-space-mark-fisher)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3205,14 +2957,6 @@ Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031203522-b68f5db9c2221e0242df2e66522d5603-mobile.jpg&q=75)
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031164245-d06feef8e89489aa0965642f08fd912f-w400.jpg&q=75)
 
 在各項全國性及市政議題上，蔣萬安、沈伯洋多次抨擊對方「對市政不熟」、「沒有回答問題」、「雙重標準」。學者評論認為，蔣「展現出現任市長應該有的樣子」，攻擊性強、表現穩健；沈相對較緊張、仍守住主打正面選戰的訴求。
@@ -3237,6 +2981,12 @@ Copyright © The Reporter.
 
 遊行呼籲正視性平教育，瞭解生命基本需求的各種欲望，看見多元、進而尊重差異，減少因性別產生的歧視、霸凌及傷害。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -3245,19 +2995,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【現場圖輯】2026台灣同志大遊行：西門町同志酒吧搜索爭議下，蔣萬安現身再致歉、沈伯洋提性別審計制度](https://www.twreporter.org/a/photo-2026-taiwan-lgbtq-pride-parade)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3266,8 +3013,6 @@ Copyright © The Reporter.
 ## [【Hello World】從天而降的「高山海嘯」：冰河退縮、救災矛盾和沉默的跨境預警，如何加劇尼泊爾世紀洪災？](https://www.twreporter.org/a/hello-world-2026-08-31)
 
 *2026-08-30*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260831130412-08bd14ea459c4646e579a2884da141b7-mobile.jpg&q=75)
 
@@ -3365,8 +3110,6 @@ Copyright © The Reporter.
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -3375,19 +3118,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【Hello World】從天而降的「高山海嘯」：冰河退縮、救災矛盾和沉默的跨境預警，如何加劇尼泊爾世紀洪災？](https://www.twreporter.org/a/hello-world-2026-08-31)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3396,8 +3136,6 @@ Copyright © The Reporter.
 ## [「高深」莫測，三度發布紅色警戒又解除：花蓮萬里溪堰塞湖穩定溢流，互動地圖看災防過程](https://www.twreporter.org/a/hualien-wanli-creek-barrier-lake)
 
 *2026-07-21*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722190022-5b031fd6c0fa6bbaa3882cdcc6b1cff8-mobile.jpg&q=45)
 
@@ -3511,8 +3249,6 @@ Copyright © The Reporter.
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -3521,19 +3257,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[「高深」莫測，三度發布紅色警戒又解除：花蓮萬里溪堰塞湖穩定溢流，互動地圖看災防過程](https://www.twreporter.org/a/hualien-wanli-creek-barrier-lake)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3542,8 +3275,6 @@ Copyright © The Reporter.
 ## [【Data Reporter】獨家圖解：橋梁機車道實體分隔島拆除後，交通事故降低多少？](https://www.twreporter.org/a/rethinking-motorcycle-lane-safety-on-the-danjiang-bridge-2)
 
 *2026-06-10*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260610101726-47d406946542be3eb940dadc6855e629-mobile.jpg&q=75)
 
@@ -3635,14 +3366,6 @@ Copyright © The Reporter.
 
 陽明交大運輸與物流管理學系教授吳昆峯表示，員警在處理橋梁事故時的最優先任務往往是恢復車流通行而不是處理事故，出現大量隨意填寫GPS點位的情形並不令人意外。但員警填寫的文字資訊相對可靠，可初步作為事故位置的依據。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260608154703-eb0bf017a3d881b1a9def7bb2284a910-w400.jpg&q=75)
 
 從規劃到動工歷時數十年的淡江大橋，2026年5月終於正式通車，卻爆出實體分隔機車道「車道寬太窄」的爭議。到底車道寬怎麼計算？工程師的真心話是？機車在台灣交通法規裡的定位為何長期處於灰色地帶？
@@ -3667,6 +3390,12 @@ Copyright © The Reporter.
 
 25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -3675,19 +3404,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【Data Reporter】獨家圖解：橋梁機車道實體分隔島拆除後，交通事故降低多少？](https://www.twreporter.org/a/rethinking-motorcycle-lane-safety-on-the-danjiang-bridge-2)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3696,8 +3422,6 @@ Copyright © The Reporter.
 ## [《報導者》常見問題 Q&A](https://www.twreporter.org/a/about-us-questions)
 
 *2018-07-31*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-mobile.png&q=75)
 
@@ -3793,13 +3517,13 @@ Google Podcast｜ https://bit.ly/2E5TrtX
 
 KKBOX｜ https://bit.ly/3vHAeED
 
+© 2018 All rights reserved.
+
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-© 2018 All rights reserved.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
@@ -3809,19 +3533,16 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[《報導者》常見問題 Q&A](https://www.twreporter.org/a/about-us-questions)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3830,8 +3551,6 @@ Copyright © The Reporter.
 ## [《報導者》影響力報告：看見深度追蹤報導對社會的實質改變](https://www.twreporter.org/a/impact-and-annual-report)
 
 *2021-02-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191219171039-fc73619ec35625e291329bf349e93304-mobile.jpg&q=75)
 
@@ -3859,14 +3578,6 @@ Copyright © The Reporter.
 
 2025年是帶著感謝的一年。感謝讀者的支持與受訪者的信任，讓我們能堅守獨立精神走過10年。這一年，我們的多項報導在社會發揮關鍵影響力，在10歲之際，我們也舉辦一系列活動和讀者分享這項里程碑。這份影響力報告，記錄了我們與無數讀者、支持夥伴共同成就的旅程。
 
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75)
 
 想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
@@ -3879,6 +3590,12 @@ Copyright © The Reporter.
 
 成立6年的《報導者》，獲得卓越新聞獎「社會公器獎」殊榮，評審召集人、中正大學傳播系胡元輝肯定《報導者》追求公共社會價值的調查報導，在新聞業面臨信任危機與轉型挑戰的此刻，以非營利方式與獨立報導風格，在當代深具啟示價值。
 
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -3887,19 +3604,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[《報導者》影響力報告：看見深度追蹤報導對社會的實質改變](https://www.twreporter.org/a/impact-and-annual-report)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3908,8 +3622,6 @@ Copyright © The Reporter.
 ## [《報導者》公益合作](https://www.twreporter.org/a/cooperation)
 
 *2024-06-27*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095751-763d48f4f3eabe52000cb183e04369ef-mobile.png&q=75)
 
@@ -3943,13 +3655,13 @@ Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095640-60e4653f4475aa042302c200572e64f9-mobile.png&q=1)
 
+© 2024 All rights reserved.
+
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-© 2024 All rights reserved.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
@@ -3959,19 +3671,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[《報導者》公益合作](https://www.twreporter.org/a/cooperation)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3980,8 +3689,6 @@ Copyright © The Reporter.
 ## [5個方法讓你第一時間掌握《報導者》最新消息](https://www.twreporter.org/a/how-to-follow-the-reporter)
 
 *2020-02-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-mobile.jpg&q=75)
 
@@ -4017,8 +3724,6 @@ Copyright © The Reporter.
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -4027,19 +3732,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[5個方法讓你第一時間掌握《報導者》最新消息](https://www.twreporter.org/a/how-to-follow-the-reporter)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -4048,8 +3750,6 @@ Copyright © The Reporter.
 ## [授權許可](https://www.twreporter.org/a/license-footer)
 
 *2015-12-14*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 本基金會所經營之網站與數位服務（包括但不限於《報導者》、《少年報導者》、「報導者觀測站」、「報導者學院」，以下合稱「本服務」）上所載之內容，如文字報導、資料編輯等著作，除以下所列例外情形外，經財團法人報導者文化基金會及著作人同意，以創用CC（Creative Commons）姓名標示-非商業性-禁止改作3.0台灣（CC BY-NC-ND 3.0 TW）授權條款釋出。
 
@@ -4063,13 +3763,13 @@ Copyright © The Reporter.
 
 若您不確定某篇內容是否適用CC授權，或希望進行商業使用、改作或其他未包含於授權範圍之利用方式，請與本基金會聯繫： [email protected]
 
+© 2015 All rights reserved.
+
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-© 2015 All rights reserved.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
@@ -4079,19 +3779,16 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[授權許可](https://www.twreporter.org/a/license-footer)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -4100,8 +3797,6 @@ Copyright © The Reporter.
 ## [報導者－隱私權保護](https://www.twreporter.org/a/privacy-footer)
 
 *2015-12-14*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header.release.svg&q=75)
 
 《報導者》非常重視您的隱私權。請您閱讀以下有關隱私權保護政策的更多內容。
 
@@ -4141,8 +3836,6 @@ Copyright © The Reporter.
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-本文僅文字內容依 CC 創用姓名標示－非商業性－禁止改作 3.0 台灣授權條款釋出， 文中照片不在此授權範圍內。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
@@ -4151,18 +3844,15 @@ Copyright © The Reporter.
 
 這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-footer-white.release.svg&q=75)
-
 台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-Copyright © The Reporter.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[報導者－隱私權保護](https://www.twreporter.org/a/privacy-footer)｜授權：CC BY-NC-ND 3.0 TW

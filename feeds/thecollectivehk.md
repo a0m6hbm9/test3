@@ -79,6 +79,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[聚焦．Podcast｜29 分鐘回顧宏福苑大火悼念　援助基金所餘無幾？　北京關注宏福苑因由](https://thecollectivehk.com/podcast-29%e5%88%86%e9%90%98-%e5%9b%9e%e9%a1%a7%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e6%82%bc%e5%bf%b5-%e5%9f%ba%e9%87%91%e4%b8%83%e4%b8%83%e5%85%ab%e5%85%ab-%e5%8c%97%e4%ba%ac%e9%97%9c/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -104,6 +105,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 宏福苑大火一年｜拒賣業權何小姐 連日懷疑被跟蹤 「不如你直接埋來同我講」
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜影像記錄｜拒賣業權何小姐　連日懷疑被跟蹤](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e5%bd%b1%e5%83%8f%e8%a8%98%e9%8c%84-%e6%8b%92%e8%b3%a3%e6%a5%ad%e6%ac%8a%e4%bd%95%e5%b0%8f%e5%a7%90%e6%87%b7%e7%96%91%e8%a2%ab%e8%b7%9f/)｜授權：CC BY（見官方版權聲明）
 
@@ -205,6 +207,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[蔡天鳳案．第46日｜控方結案陳詞　指三被告有預謀殺害、肢解：冷靜沉著互相配合](https://thecollectivehk.com/%e8%94%a1%e5%a4%a9%e9%b3%b3%e6%a1%88-%e7%ac%ac46%e6%97%a5-%e6%8e%a7%e6%96%b9%e7%b5%90%e6%a1%88%e9%99%b3%e8%a9%9e-%e4%b8%89%e8%a2%ab%e5%91%8a%e6%9c%89%e9%a0%90%e8%ac%80%e6%ae%ba%e5%ae%b3%e8%82%a2/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -269,6 +272,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[台灣九合一選舉　台北市長之戰　「洋流」掃街](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e5%8f%b0%e5%8c%97%e5%b8%82%e9%81%b8%e8%88%89%e3%80%80%e3%80%8c%e6%b4%8b%e6%b5%81%e3%80%8d%e6%8e%83%e8%a1%97/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -326,6 +330,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F18-2-1024x683.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[台灣九合一選舉｜國民黨台北「安可」保衛戰](https://thecollectivehk.com/%e5%8f%b0%e7%81%a3%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89%ef%bd%9c%e5%9c%8b%e6%b0%91%e9%bb%a8%e5%8f%b0%e5%8c%97%e3%80%8c%e5%ae%89%e5%8f%af%e3%80%8d%e4%bf%9d%e8%a1%9b%e6%88%b0/)｜授權：CC BY（見官方版權聲明）
 
@@ -393,6 +398,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[告別牛池灣鄉](https://thecollectivehk.com/%e5%91%8a%e5%88%a5%e7%89%9b%e6%b1%a0%e7%81%a3%e9%84%89/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -425,6 +431,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[圖輯｜一年後給亡妻的說話](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e4%b8%80%e5%b9%b4%e5%be%8c%e7%b5%a6%e4%ba%a1%e5%a6%bb%e7%9a%84%e8%aa%aa%e8%a9%b1/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -436,6 +443,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 宏福苑大火奪去 168 人的寶貴性命，為家人、親友帶來難以磨滅的傷痛。2026 年 11 月 26 日，多名罹難者親友選擇用不同的方式，悼念死難者。有喪夫的太太帶同年幼子女獻花，只求默默弔唁；一家七口剩三口的李家，叔叔哭成淚人，在下午 2 時 51 分大火發生一刻默哀，之後望向家園大叫「你哋好走喇」。痛失丈夫和愛女吳女士則哭訴，「一年喇，佢哋終於出嚟道歉喇」。 選擇的悼念方式或許不同，相同的是，受訪難屬、親友都批評大火是人禍，但當被問如何看政府鞠躬道歉和稱要追究責任，都面有難色，以「無話可說」、「問題好難答」、「我唔識」等回應。這天亦出現鮮花的攻防戰，民安隊下午和入黑度兩度要清走鮮花，稱要騰出空間讓更多市民獻花，到場悼念的市民、遺屬與官方鬥智鬥力，不時你收我再獻。 相關報道： 宏福苑大火一年｜遺屬哭崩　市民獻花、寫悼詞　「大埔人，香港人永不忘記」 宏福苑大火一年｜災民臨時獲告知可入封鎖區悼念　政府：理解悼念心情　居民：好多街坊都係唔知 宏福苑大火一年｜拒賣業權何小姐　連日懷疑被跟蹤　「不如你直接埋來同我講」 宏福苑大火一年｜民安隊「收花」　悼念者「護花」：將我哋心意收埋呀？　警開咪：騰空間獻花，將轉送
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜影像記錄｜11.26 這一天](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e5%bd%b1%e5%83%8f%e8%a8%98%e9%8c%84-1126%e9%80%99%e4%b8%80%e5%a4%a9/)｜授權：CC BY（見官方版權聲明）
 
@@ -623,6 +631,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜遺屬哭崩　市民獻花、寫悼詞　「大埔人，香港人永不忘記」](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%b8%82%e6%b0%91%e7%8d%bb%e8%8a%b1%e6%82%bc%e5%bf%b5/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -679,6 +688,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜民安隊「收花」　悼念者「護花」：將我哋心意收埋呀？　警開咪：騰空間獻花，將轉送](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e6%b0%91%e5%ae%89%e9%9a%8a%e3%80%8c%e6%94%b6%e8%8a%b1%e3%80%8d%e3%80%80%e6%82%bc%e5%bf%b5%e8%80%85%e3%80%8c%e8%ad%b7%e8%8a%b1/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -727,6 +737,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜聖母聖衣堂追思彌撒　兩度被警方「關心」　神父羅國輝：可能今日亦有人喺我哋當中](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e7%81%ab%e7%81%bd%e4%b8%80%e5%b9%b4%ef%bd%9c%e8%81%96%e6%af%8d%e8%81%96%e8%a1%a3%e5%a0%82%e5%ae%89%e6%81%af%e5%bd%8c%e6%92%92%e3%80%80%e6%82%bc%e5%ae%8f%e7%a6%8f%e8%8b%91/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -769,6 +780,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜災民臨時獲告知可入封鎖區悼念　政府：理解悼念心情　居民：好多街坊都係唔知](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e7%81%bd%e6%b0%91%e8%87%a8%e6%99%82%e7%8d%b2%e5%91%8a%e7%9f%a5%e5%8f%af%e5%85%a5%e5%b0%81%e9%8e%96%e5%8d%80%e6%82%bc%e5%bf%b5/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -799,6 +811,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜拒賣業權何小姐　連日懷疑被跟蹤　「不如你直接埋來同我講」](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e6%8b%92%e8%b3%a3%e6%a5%ad%e6%ac%8a%e4%bd%95%e5%b0%8f%e5%a7%90%e3%80%80%e9%80%a3%e6%97%a5%e6%87%b7%e7%96%91%e8%a2%ab%e8%b7%9f/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -820,6 +833,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 徐滿柑其後回應記者指，一直默默做協助居民，現希希居民慢慢回復正常，安居樂業，「有個家，先可以從新開始」，他又說，做了壞事的人，利用宏福苑，做過壞事，利用宏福苑貪過一分一毫的人，都希望上天可將他們繩之於法，「希望仲有良知嘅人，知內情嘅人，將佢哋知嘅嘢，話畀警方知」。「有做過壞事，有貪婪嘅人都要繩之於法」。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜前法團主席徐滿柑現身遭街坊圍攻](https://thecollectivehk.com/%e5%89%8d%e6%b3%95%e5%9c%98%e4%b8%bb%e5%b8%ad%e5%be%90%e6%bb%bf%e6%9f%91%e7%8f%be%e8%ba%ab%e9%81%ad%e8%a1%97%e5%9d%8a%e5%9c%8d%e6%94%bb%e3%80%80/)｜授權：CC BY（見官方版權聲明）
 
@@ -991,6 +1005,7 @@ Phyllis 說稍後會回宏福苑，帶上一束花悼念 168 個死難者，「�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一周年專頁](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%91%a8%e5%b9%b4%e5%b0%88%e9%a0%81/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1081,6 +1096,7 @@ Dorz 批評，政府的姿態和處事方法，「真係覺得係對生者係一
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜輪迴情緒漩渦　跑步、見心理學家自救　把宏福紋在身上「行落去」](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e8%bc%aa%e8%bf%b4%e6%83%85%e7%b7%92%e6%bc%a9%e6%b8%a6-%e8%b7%91%e6%ad%a5%e8%87%aa%e6%95%91-%e5%ae%8f%e7%a6%8f%e7%b4%8b%e5%9c%a8/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1108,6 +1124,7 @@ Dorz 批評，政府的姿態和處事方法，「真係覺得係對生者係一
 退休的Titus提到縱然身在外地，亦記掛在香港的弟兄姊妹。他指天主教為大公教會，眾人故奉香港教區主教周守仁樞機訓諭，邀請香港各堂區在大火周年當日舉行彌撒為亡者祈禱之時，同在英國舉行追思彌撒。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜倫敦法國聖母堂追思彌撒　近百在英港人出席](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%80%ab%e6%95%a6%e6%b3%95%e5%9c%8b%e8%81%96%e6%af%8d%e5%a0%82%e8%bf%bd%e6%80%9d%e5%bd%8c%e6%92%92%e3%80%80%e8%bf%91%e7%99%be/)｜授權：CC BY（見官方版權聲明）
 
@@ -1245,6 +1262,7 @@ Phyllis 再解釋之前說的「洗傷口論」，指每一次遺屬談及事件
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜複製媽媽味道　重繪抱曾孫一幕　遺屬以藝術品悼至親　「我唔覺得要去撳低個傷痛」](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e8%a4%87%e8%a3%bd%e5%aa%bd%e5%aa%bd%e5%91%b3%e9%81%93%e3%80%80%e9%87%8d%e7%b9%aa%e6%8a%b1%e6%9b%be%e5%ad%ab%e4%b8%80%e5%b9%95/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1256,6 +1274,7 @@ Phyllis 再解釋之前說的「洗傷口論」，指每一次遺屬談及事件
 宏福苑大火奪去十名外傭的生命，包括當日帶着五歲女童煦翹逃生的菲傭 Maryan。《集誌社》訪問 Maryan 的同性伴侶 Cristine，大火發生前，兩人才剛慶祝拍拖三週年，原定去年 12 月到菲律賓舉行結婚儀式；Maryan 也打算辭工返鄉，但最終命喪火海，遺下十歲兒子。 過去一年，Cristine 由起初以淚洗面，到上樓取回遺物後內心稍為釋懷，「我慢慢接受她已離去」。後頸和手腕的紋身、手指上的訂婚和承諾戒指，皆是愛的見證；她也一步步實踐以往與 Maryan 的共同願望，買房子、照顧她的家人，「我告訴自己，即使她不在，我也能做到。」時日過去，但感覺猶在，回憶也沒有消失。「不論發生什麼事，不論她身在何方，我仍然愛她，很掛念她。」 文字報道： 宏福苑大火一年｜外傭 Maryan 回鄉結婚夢碎　愛侶兌現承諾辦婚禮　向遺照許諾「永不會忘記」 宏福苑大火一年｜工權會訪菲傭遺屬　二姐緊抱紀念冊痛哭：只有公義能帶來平靜
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜影像記錄｜一個人的婚禮](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e5%bd%b1%e5%83%8f%e8%a8%98%e9%8c%84-%e4%b8%80%e5%80%8b%e4%ba%ba%e7%9a%84%e5%a9%9a%e7%a6%ae/)｜授權：CC BY（見官方版權聲明）
 
@@ -1391,6 +1410,7 @@ Cristine 仍不時向 Maryan 發訊息，談及對她的愛意和思念、工作
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜外傭 Maryan 回鄉結婚夢碎　愛侶兌現承諾辦婚禮　向遺照許諾「永不會忘記」](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-maryan-%e7%b5%90%e5%a9%9a%e5%a4%a2%e7%a2%8e-%e6%84%9b%e4%be%b6%e8%be%a6%e5%a9%9a%e7%a6%ae-%e5%90%91%e9%81%ba%e7%85%a7%e8%a8%b1%e8%ab%be/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1420,6 +1440,7 @@ Cristine 仍不時向 Maryan 發訊息，談及對她的愛意和思念、工作
 法官押後案件至本周五由控方結案陳詞、下周一起三名被告方陳詞，之後由法官總結案件引導陪審團，料陪審團將於 12 月 7 日（星期一）退庭商議。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[蔡天鳳案．第45日｜鄺港智作供完畢　周五結案陳詞](https://thecollectivehk.com/%e8%94%a1%e5%a4%a9%e9%b3%b3%e6%a1%88-%e7%ac%ac45%e6%97%a5-%e9%84%ba%e6%b8%af%e6%99%ba%e4%bd%9c%e4%be%9b%e5%ae%8c%e7%95%a2-%e5%91%a8%e4%ba%94%e7%b5%90%e6%a1%88%e9%99%b3%e8%a9%9e/)｜授權：CC BY（見官方版權聲明）
 
@@ -1511,6 +1532,7 @@ Cristine 仍不時向 Maryan 發訊息，談及對她的愛意和思念、工作
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜八旬母命喪宏新閣　女兒窮追消防救援配調　「我阿媽係可以唔使死」](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%85%ab%e6%97%ac%e6%af%8d%e5%91%bd%e5%96%aa%e5%ae%8f%e6%96%b0%e9%96%a3%e3%80%80%e5%a5%b3%e5%85%92%e7%aa%ae%e8%bf%bd%e6%b6%88-2/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1589,6 +1611,7 @@ Maryan 離世後，其姐姐曾製作 T 裇，印有 Maryan 的頭像及「You�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜工權會訪菲傭遺屬　二姐緊抱紀念冊痛哭：只有公義能帶來平靜](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e5%b7%a5%e6%ac%8a%e6%9c%83%e8%a8%aa%e8%8f%b2%e5%82%ad%e9%81%ba%e5%b1%ac-%e5%a7%90%e6%8a%b1%e7%b4%80%e5%bf%b5%e5%86%8a%e7%97%9b%e5%93%ad/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1649,6 +1672,7 @@ Rhodora 現時與兩隻貓咪和姐姐同住，愛貓成為她的心靈寄託。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜工傷菲傭面臨身心後遺　恐情緒失控「寧收埋」　工權會稱追討賠償或需十年八載](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e5%b7%a5%e5%82%b7%e8%8f%b2%e5%82%ad%e8%ba%ab%e5%bf%83%e5%be%8c%e9%81%ba-%e5%af%a7%e6%94%b6%e5%9f%8b%e6%83%85%e7%b7%92/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1698,6 +1722,7 @@ Apple 知道，在搬新屋、安定下來前，會繼續創作有關宏福苑�
 相關報道： 宏福苑大火一年｜以遺屬之名助人且療傷　感母愛不滅　羅曉琪嘆公義未彰顯 宏福苑大火一年｜軍裝、便衣警駐守廣福邨外　市民到場獻花：擺支花咋嘛，咁都唔畀呀？ 宏福苑大火一年｜思念雙親　遺屬蘇生預以十年計爭公義　盼官方立碑悼念　「佢哋太太太冤枉」 宏福苑大火一年｜葉家駒：災民如螻蟻、被逼上梁山　帶著傷痛前行尋公義
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜聾人藝術家以畫筆療癒心靈　盼房屋局局長親自向居民說「對不起」](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e8%81%be%e4%ba%ba%e8%97%9d%e8%a1%93%e5%ae%b6%e7%95%ab%e7%99%82%e7%99%92%e5%bf%83%e9%9d%88/)｜授權：CC BY（見官方版權聲明）
 
@@ -1793,6 +1818,7 @@ Apple 知道，在搬新屋、安定下來前，會繼續創作有關宏福苑�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[蔡天鳳案．第44日｜鄺港智曾向警表示願做「特赦證人」指證鄺球　要求豁免起訴](https://thecollectivehk.com/%e8%94%a1%e5%a4%a9%e9%b3%b3%e6%a1%88-%e7%ac%ac44%e6%97%a5-%e9%84%ba%e6%b8%af%e6%99%ba%e6%9b%be%e5%90%91%e8%ad%a6%e8%a1%a8%e7%a4%ba%e5%81%9a%e7%89%b9%e8%b5%a6%e8%ad%89%e4%ba%ba-%e8%a6%81%e6%b1%82/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -1832,6 +1858,7 @@ Apple 知道，在搬新屋、安定下來前，會繼續創作有關宏福苑�
 郭莎樂指鄺港傑、鄺球和鄺母在 24 日相繼被捕，鄺港智是在知悉後安排潛逃離港。鄺港智稱相信自己是在 24 日安排離港，以為成功安排但被人欺騙「交咗我出嚟」；又否認父親租凱旋門單位是為了讓其匿藏。審訊明日繼續，鄺港智一方將覆問。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[蔡天鳳案．第44日｜鄺港智否認「掂過」涉案鎚仔　稱檢獲其 DNA「匪夷所思」](https://thecollectivehk.com/%e8%94%a1%e5%a4%a9%e9%b3%b3%e6%a1%88-%e7%ac%ac44%e6%97%a5-%e9%84%ba%e6%b8%af%e6%99%ba%e5%90%a6%e8%aa%8d%e6%8e%82%e9%81%8e%e6%b6%89%e6%a1%88%e9%8e%9a%e4%bb%94-%e6%aa%a2%e7%8d%b2dna%e5%8c%aa%e5%a4%b7/)｜授權：CC BY（見官方版權聲明）
 
@@ -1931,6 +1958,7 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜以遺屬之名助人且療傷　感母愛不滅　羅曉琪嘆公義未彰顯](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e4%bb%a5%e9%81%ba%e5%b1%ac%e4%b9%8b%e5%90%8d%e5%88%86%e4%ba%ab%e7%b6%93%e6%ad%b7%e3%80%80%e5%8a%a9%e4%ba%ba%e4%b8%94%e7%99%82/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2009,6 +2037,7 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜思念雙親　遺屬蘇生預以十年計爭公義　盼官方立碑悼念　「佢哋太太太冤枉」](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e6%80%9d%e5%bf%b5%e9%9b%99%e8%a6%aa%e3%80%80%e9%81%ba%e5%b1%ac%e8%98%87%e7%94%9f%e9%a0%90%e4%bb%a5%e5%8d%81%e5%b9%b4%e8%a8%88/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2052,6 +2081,7 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 相關報道： 影像記錄｜宏福苑大火一年　父親的印記 宏福苑大火一年｜上樓見亡父骸骨自責　重繪父親印記　問責是為了別讓瓦礫尋親痛再現
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[採訪手記｜宏福苑大火一年　爸爸的印記](https://thecollectivehk.com/%e6%8e%a1%e8%a8%aa%e6%89%8b%e8%a8%98%ef%bd%9c%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%e3%80%80%e7%88%b8%e7%88%b8%e7%9a%84%e5%8d%b0%e8%a8%98/)｜授權：CC BY（見官方版權聲明）
 
@@ -2131,6 +2161,7 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜葉家駒：災民如螻蟻、被逼上梁山　帶著傷痛前行尋公義](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e8%91%89%e5%ae%b6%e9%a7%92-%e7%81%bd%e6%b0%91%e5%a6%82%e8%9e%bb%e8%9f%bb-%e9%80%bc%e4%b8%8a%e6%a2%81%e5%b1%b1/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2174,6 +2205,7 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 特首李家超指就火災帶給受影響居民的傷痛，「政府感同身受，深感難過」，強調自事件以來全力支援災民、讓居民盡早展開新生活，又指各人員必須汲取教訓，認真落實改革工作，防止悲劇再發生。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜向每戶業主發放 30 萬元「新生活」補助　罹難者家屬另獲發放 20 萬元](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e5%90%91%e6%af%8f%e6%88%b6%e6%a5%ad%e4%b8%bb%e7%99%bc30%e8%90%ac%e6%96%b0%e7%94%9f%e6%b4%bb%e8%a3%9c%e5%8a%a9-%e7%bd%b9%e9%9b%a3/)｜授權：CC BY（見官方版權聲明）
 
@@ -2305,6 +2337,7 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[打擊圍標｜特遣隊拘 33 人　涉 15 屋苑 1.3 億工程　據了解兩間被搜公司曾入標宏福苑](https://thecollectivehk.com/%e6%89%93%e6%93%8a%e5%9c%8d%e6%a8%99%ef%bd%9c%e7%89%b9%e9%81%a3%e9%9a%8a%e6%8b%98-33-%e4%ba%ba%e3%80%80%e6%b6%89-15-%e5%b1%8b%e8%8b%91-1-3-%e5%84%84%e5%b7%a5%e7%a8%8b%e3%80%80%e6%93%9a%e4%ba%86/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2354,6 +2387,7 @@ Beel 指出鄺港智一方早前呈堂鄺港傑所寫信件，是關於蔡遇害
 主控郭莎樂打斷盤問，法官要求陪審團避席。審訊明日繼續，鄺球一方將盤問鄺港智。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[蔡天鳳案．第43日｜鄺港傑一方質疑虛構證供「一路講一路作」　鄺港智否認](https://thecollectivehk.com/%e8%94%a1%e5%a4%a9%e9%b3%b3%e6%a1%88-%e7%ac%ac43%e6%97%a5-%e9%84%ba%e6%b8%af%e6%99%ba-%e5%90%a6%e8%aa%8d%e8%99%9b%e6%a7%8b%e8%ad%89%e4%be%9b/)｜授權：CC BY（見官方版權聲明）
 
@@ -2428,6 +2462,7 @@ Yanny 和其他倖存外傭，以書寫等方法舒緩不安的情緒。
 廣福休憩處的地上已貼了界線的貼紙，有指是用來畫作獻花區。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年｜好友葬火海　倖存外傭理大做話劇悼亡者　遇「不可預計因素」取消](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%80%96%e5%ad%98%e5%a4%96%e5%82%ad%e7%90%86%e5%a4%a7%e5%81%9a%e8%a9%b1%e5%8a%87%e3%80%81%e7%99%bc%e5%b8%83%e6%96%b0%e6%9b%b8/)｜授權：CC BY（見官方版權聲明）
 
@@ -2507,6 +2542,7 @@ Yanny 和其他倖存外傭，以書寫等方法舒緩不安的情緒。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑大火一年｜拒賣業權成最後 13 戶　前管委患創傷後壓力症　與子拍宏福遇警阻稱「太敏感」](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e5%89%8d%e7%ae%a1%e5%a7%94%e8%88%87%e5%ad%90%e6%8b%8d%e5%ae%8f%e7%a6%8f%e9%81%87%e8%ad%a6%e9%98%bb%e5%a4%aa%e6%95%8f%e6%84%9f/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2579,9 +2615,10 @@ Yanny 和其他倖存外傭，以書寫等方法舒緩不安的情緒。
 
 成拒賣業權 13 戶，歐太說未來只能見步行步，眼前心願是有第三次上樓，讓小朋友跟家園好好道別。她經常向兒子強調「人在家在，有屋企人嘅地方就係你屋企」。
 
+相關報道： 宏福苑收購｜限期前不交信　一家六口歐太　盼政府「以情為先」給災民空間考慮 宏福苑火災半年｜再回家婚戒未尋回　從崩潰到放下　歐太：每上去多一次，對件事放低多啲 宏福苑回家｜悼念街坊　淚崩執拾　屋內三小時記錄
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
-相關報道： 宏福苑收購｜限期前不交信　一家六口歐太　盼政府「以情為先」給災民空間考慮 宏福苑火災半年｜再回家婚戒未尋回　從崩潰到放下　歐太：每上去多一次，對件事放低多啲 宏福苑回家｜悼念街坊　淚崩執拾　屋內三小時記錄
 
 > 原文出處：[宏福苑大火一年｜三兄弟童年回憶被毀　遙望宏福苑流淚](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e4%b8%89%e5%85%84%e5%bc%9f%e9%81%99%e6%9c%9b%e5%ae%8f%e7%a6%8f%e8%8b%91%e6%b5%81%e6%b7%9a/)｜授權：CC BY（見官方版權聲明）
 
@@ -2598,6 +2635,7 @@ Yanny 和其他倖存外傭，以書寫等方法舒緩不安的情緒。
 宏福苑大火一年｜拒賣業權成最後 13 戶 前管委患創傷後壓力症 與子拍宏福遇警阻稱「太敏感」
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[宏福苑大火一年．影像記錄｜三兄弟童年回憶被毀　一夜長大](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4-%e5%bd%b1%e5%83%8f%e8%a8%98%e9%8c%84-%e7%ab%a5%e5%b9%b4%e5%9b%9e%e6%86%b6%e8%a2%ab%e6%af%80-%e4%b8%89%e5%85%84%e5%bc%9f%e4%b8%80/)｜授權：CC BY（見官方版權聲明）
 
@@ -2661,6 +2699,7 @@ Apple 透過持續創作，抒發內心感受和療傷。其中一幅畫，是�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
 
+
 > 原文出處：[宏福苑火災｜居八鄉過渡屋　聾人藝術家念舊居溫暖　簡約過節慳錢租屋　新年盼「盡快安居」](https://thecollectivehk.com/%e5%ae%8f%e7%a6%8f%e8%8b%91%e7%81%ab%e7%81%bd%e5%b1%85%e5%85%ab%e9%84%89%e9%81%8e%e6%b8%a1%e5%b1%8b%e8%81%be%e4%ba%ba%e8%97%9d%e8%a1%93%e5%ae%b6%e5%bf%b5%e8%88%8a%e5%b1%85%e6%ba%ab%e6%9a%96%e7%b0%a1/)｜授權：CC BY（見官方版權聲明）
 
 
@@ -2674,5 +2713,6 @@ Apple 透過持續創作，抒發內心感受和療傷。其中一幅畫，是�
 宏福苑大火一年｜一家剩三口 墳前開「家庭會議」 苦笑、服藥負傷行 盼立碑悼亡者
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237.png&q=75)
+
 
 > 原文出處：[影像記錄｜宏福苑大火一年　IT’S OK TO BE NOT OK !](https://thecollectivehk.com/%e5%bd%b1%e5%83%8f%e8%a8%98%e9%8c%84%ef%bd%9c%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%e3%80%80its-ok-to-be-not-ok/)｜授權：CC BY（見官方版權聲明）

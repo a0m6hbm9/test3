@@ -20,15 +20,11 @@
 
 這項調查是由名為「伊奇科維奇家庭基金會」（Ichikowitz Family Foundation）進行的，每兩年一次。該基金會的創始人、南非企業家伊奇科維奇（Ivor Ichikowitz）向China.Table表示， 美國和歐洲從非洲撤出 的同時，中國卻並未放鬆在非洲的投入。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 China.Table記者採訪伊奇科維奇時，他表示，從2024年起，中國開始成為具有吸引力的移民目的地。伊奇科維奇說，中國政府大力在非洲 推廣語言文化 ，包括開設學校。許多非洲人如今已經去過中國。非洲在中國的認可度和受尊重的程度都有很大的提升。中國社會將非洲國家視為長期文化、戰略夥伴的意識加強。
 
 與此同時，中國在非洲的媒體以及社群網站也扮演了重要的角色。
 
 伊奇科維奇還指出，如今還有一個新趨勢：年輕的非洲人在談到移民的時候，並不是要永遠離開非洲大陸，而是想要將來返回自己的家鄉。
-
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
 
 China.Table記者問及，為何自2022年起，非洲年輕人對中國的關注度顯著升高。
 
@@ -38,11 +34,8 @@ China.Table記者問及，為何自2022年起，非洲年輕人對中國的關�
 
 記者也問及，畢竟中國在工業水準上具有統領地位，年輕的非洲人如何看待這一點？伊奇科維奇表示，2026年，多個非洲國家政府也經歷了一個轉折點。儘管嚴重依賴於中國，這些國家政府仍開始制定將原材料在本地進行加工的相關法律。辛巴威、贊比亞、加蓬等國家表示：我們本國需要就業崗位。伊奇科維奇評價說，這是具有勇氣的步驟。他說，中國並未對這樣的舉措作出強烈的反對，這出乎他的預期。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[一項民調顯示 青睞中國作為移民目的地的非洲年輕人與想要移民歐洲的比例接近](https://www.dw.com/zh-hant/非洲年輕人調查中國幾乎與歐洲一樣有吸引力/a-80143835)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -71,8 +64,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 「許多來自非洲的金屬材料對能源轉型至關重要。《中國在非洲 - 贊比亞的故事》一書的作者、曾在多個歐洲國家擔任過贊比亞大使的穆克維塔（ Anthony Mukwita）表示，參與競爭的國家越多，對非洲大陸就越為有利。
 
 穆克維塔說： 『中國已經成了一個新的競爭者，這對贊比亞是件好事 。對很多非洲國家來說，這也意味著自治自主權利的提升，因為這些國家可以自行選擇合作夥伴。』」
-
-摘編自其他媒體的內容，不代表德國之聲的立場或觀點。 © 2024年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究
 
 > 原文出處：[德語媒體：圍繞非洲大陸的新爭奪](https://www.dw.com/zh-hant/德語媒體圍繞非洲大陸的新爭奪/a-70134492)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -134,7 +125,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[俄羅斯一家核中心發生嚴重事故，5名工作人員喪生，據悉核輻射沒有外洩。這個核研發中心曾為蘇聯研製了第一顆原子彈。](https://www.dw.com/zh-hant/俄羅斯一家核中心發生嚴重事故-核輻射沒有外洩/a-80143887)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -152,8 +142,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 狄嘉信說，「我們不是在談論兩個互不相關的局勢。所有一切都在一個整體框架內。對德國和歐洲來說，台灣有事，等於歐洲有事。」
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 狄嘉信進一步談到，「究竟是一個虛弱孤立的台灣，還是一個強韌且與外界聯繫緊密的台灣，更能降低衝突發生的可能性？我們的目標非常明確，那就是盡可能降低衝突發生的風險。一個有韌性的台灣，最有可能在台灣海峽起到威懾衝突的作用。」
 
 就狄嘉信上述言論，中國外交部未立即回應置評請求。與大多數國家一樣，德國與台灣沒有正式的外交關係。
@@ -162,11 +150,8 @@ To view this video please enable JavaScript, and consider upgrading to a web bro
 
 德國一直積極爭取台灣的科技投資。全球最大的晶片代工製造商台積電（TSMC）正與英飛凌（Infineon）、恩智浦（NXP）及博世（Robert Bosch）合作，在德國德勒斯登建設一座總投資額達100億歐元的新工廠。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[今年6月，台灣外長林佳龍來到德國，雖然不是官方邀請，也沒有媒體報導，但這種訪問幾年前難以想像。11月，台灣安全會議副秘書長林飛帆在柏林與德國軍方同台討論。這些折射出德國對台政策的悄然變化。](https://www.dw.com/zh-hant/德國在台協會負責人台灣有事等於歐洲有事/a-80141443)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -180,15 +165,11 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 （德國之聲中文網）中國電動汽車製造商比亞迪周四（12月3日）表示，將加大在匈牙利的投資，並深化與當地供應商的合作。此前一天，比亞迪董事長王傳福在布達佩斯與匈牙利總理毛焦爾（Peter Magyar）會面，雙方討論了比亞迪在當地的營運、供應鏈合作和發展規劃，以及發展和擴建科馬羅姆（Komarom）巴士工廠的計畫。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 會見後，毛焦爾在臉書上發文說，比亞迪位於匈牙利南部城市塞格德（Szeged）的乘用車工廠將於2027年投產， 屆時將成為歐洲最大的電動汽車工廠。
 
 該廠規劃年產能30萬輛。比亞迪表示，工廠投產後預計將創造逾1萬個製造業崗位，並優先聘用當地人。自工廠動工以來，已有200多家匈牙利供應商參與，其中約六成是中小企業。
 
 據美國電動車新聞網站Electrek報導，這座工廠原定2025年底投產，比亞迪執行副總裁李柯今年10月還表示， 將在2026年第四季度開始量產 。比亞迪這次的聲明沒有給出投產日期。
-
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
 
 據彭博社報導，毛焦爾在會見中強調了遵守環境和勞動法律的重要性。他在臉書上寫道，所有在匈牙利經營的企業都必須全面遵守匈牙利和歐盟的法律法規，特別是環保和勞動法規；重大投資應首先為匈牙利工人創造就業，並在供應鏈中盡可能多地吸納本土企業。比亞迪方面重申，將遵守匈牙利和歐盟的規則。
 
@@ -196,15 +177,12 @@ To view this video please enable JavaScript, and consider upgrading to a web bro
 
 比亞迪自2017年起在科馬羅姆營運電動巴士工廠，2025年在布達佩斯設立了歐洲總部和研發中心。比亞迪還計畫到2027年底在歐洲30多個國家建設3000座閃充站，其中50座在匈牙利。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 目前，比亞迪在歐洲的銷量正在快速增長。據歐洲汽車製造商協會（ACEA）的數據，今年前十個月，比亞迪在歐盟的新車註册量為23.7萬輛，同比增長150.8%，明顯超過同期註册約19.8萬輛的特斯拉。與特斯拉不同，比亞迪在歐洲除了純電動汽車，還銷售插電式混合動力汽車。
 
 在歐盟境內生產， 比亞迪可以避開歐盟對中國產電動汽車加徵的額外關稅。
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[比亞迪承諾加大匈牙利投資，塞格德工廠投產推遲至2027年](https://www.dw.com/zh-hant/比亞迪推遲匈牙利廠投產毛焦爾總理須守環保勞工法規/a-80140457)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -226,8 +204,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 此次問卷還顯示，僅11%的受訪者對德國政府的工作感到滿意，對總理梅爾茨感到滿意的也僅為11%。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 德國政府的改革措施也未贏得信任。例如，有關養老金改革中，是否取消「63歲提前退休」，引起很大爭議。迄今為止，繳納養老金的年份特別長的人，可以提前於63歲退休。德國執政兩黨為此爭執數月，原本希望取消這一規定，因為沒有足夠的財力支持。但如今，提前退休的規定儘管會收緊，但將繼續保留。
 
 ARD-德國趨勢的問卷中，62%的受訪者認為，63歲提前退休的規定應當保留。僅24%表示，適用這一規定的人數應予以限制——這大致是政府目前的計畫。6%的受訪者表示，應完全取消這一允許提前退休的規定。
@@ -244,11 +220,8 @@ AfD的首席候選人西格蒙德（Ulrich Siegmund）將接受83名州議員的
 
 民意調查機構infratest dimap所進行的此次ARD-德國趨勢問卷，於本周周一至周三對1426名有代表性的德國民眾進行了電話和網路调查。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[德國最新民意調查顯示 民眾對援助烏克蘭支持力度下降 薩安州可能選出選擇黨主席令人不安](https://www.dw.com/zh-hant/德國趨勢半數民眾認為對烏克蘭資金援助過多/a-80139669)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -266,8 +239,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 美國媒體報導，法官查看執法人員隨身攝影機錄像後，還認為政府關於Eva在被捕過程中反抗執法的說法有所誇大。 法院還禁止在未發生變化的情況下，再次逮捕或拘留Eva。該限制適用於她出席預定移民程序等情形，在其庇護申請（包括相關上訴）獲得最終裁決之前持續有效。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 Eva Yi Xie的代理律師Kerry Doyle在當天的聯邦法院聽證中，對政府方面出庭的兩名ICE官員進行了交叉詢問，其中包括負責籌備行政逮捕令的主管官員。庭審重點涉及逮捕令的簽發和執行，以及 ICE是否對Eva的持續拘留作出過個案評估。
 
 Doyle此前向德國之聲確認，Eva原定於12月3日上午9時在移民法庭出席首次聽證，並由同一位移民法官同時審理她的保釋申請；當天下午3時，弗吉尼亞東區聯邦地區法院將審理她提出的人身保護令申請。 不過，原定於當天上午舉行的移民法庭保釋聽證最終沒有進行：聯邦法院的釋放令已經使這場單獨的保釋聽證沒有必要。
@@ -275,8 +246,6 @@ Doyle此前向德國之聲確認，Eva原定於12月3日上午9時在移民法�
 Doyle在聲明中表示，律師團隊對Eva即將獲釋感到欣慰，她將能夠回到朋友、家人、社區以及普林斯頓大學的實驗室。
 
 她同時指出，當前 ICE採取的激進執法行動 導致聯邦地區法院介入，令人遺憾，但律師團隊也為法治再次發揮作用深受鼓舞。 律師事務所表示，預計Eva將於12月3日晚間獲釋，但截至其發稿時，她實際離開拘留設施的情況尚未得到確認。
-
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
 
 Eva於2016年3月隨父母持B-2訪客簽證來到美國，當時年僅14歲。她的母親在同年為家庭提交庇護申請，Eva作為未成年子女被列入申請。她原有的訪客身份停留期限於2016年9月15日屆滿，但家庭的庇護申請一直沒有獲得最終裁決。
 
@@ -293,8 +262,6 @@ Eva的律師則指出，她的家庭庇護申請仍在審理中，她本人持�
 賓夕法尼亞州立大學迪金森法學院助理教授Patrick J. Glen曾在美國司法部工作約20年。他在接受德國之聲採訪時表示，根據《移民與國籍法》，處於遞解程序中的非公民可能被依法拘留。但對於此前獲准入境美國的人，政府應當有初步的拘留評估，當事人也應有機會向移民法官證明自己不會潛逃，也不會對社區構成危險。
 
 Glen還從一般法律框架解釋了行政逮捕令的作用。他表示，通常情況下，ICE應當持有行政逮捕令實施逮捕；如果沒有逮捕令，則必須滿足相關法定條件，例如有證據支持當事人可能在取得逮捕令之前逃離。如果執法人員沒有逮捕令，也不符合相關法定例外，聯邦地區法院可能認定逮捕違法。
-
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
 
 Eva的家庭背景近期也引發中文輿論爭議。一些中文媒體和社群網站曝光了疑似與其父母有關的中國民事借貸及債務訴訟記錄，質疑家庭當年赴美申請政治庇護的真實原因。
 
@@ -316,7 +283,6 @@ Glen對德國之聲分析稱，本案並非政府移民政策發生重大轉變�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[十多年前未成年的Eva隨父母來美國，居留期限早過，但父母申請庇護的程序尚未結束。ICE將已是博士生的Eva抓捕後，美聯邦法官認為沒有必要並下令立即釋放Eva。](https://www.dw.com/zh-hant/美聯邦法官下令釋放被ice拘留的中國籍博士生/a-80139337)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -374,7 +340,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[黃仁勳公開聽證 美兩黨議員嚴詞質疑輝達危害國安](https://www.dw.com/zh-hant/黃仁勳醜聞後首公開聽證-回應晶片走私中國疑雲/a-80137713)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -404,7 +369,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[未來戰爭中衛星導航將扮演重要作用，德國為維護自身利益，必須有制衡對方的進攻能力。](https://www.dw.com/zh-hant/太空不再和平-德國斥巨資研發太空進攻武器/a-80129531)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -428,8 +392,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 儘管這一轉變可能推進北京的技術自主自強目標，但業內高管和分析人士說，依賴中國的替代產品可能拖慢人工智慧模型的開發，而且無法保證國產技術能隨著時間推移縮小與英偉達的差距。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 兩名知情人士說，騰訊正考慮把租用和購買英偉達晶片及相關硬體的預算轉移最多一半給國內供應商。他們還說，如果騰訊完全失去英偉達晶片的來源，這部分支出大多會轉向國內。
 
 一名知情人士說，騰訊原計畫明年在英偉達晶片上至少花費300億元人民幣（42億美元）。
@@ -448,8 +410,6 @@ To view this video please enable JavaScript, and consider upgrading to a web bro
 
 燧原、華為和寒武紀沒有回應路透社置評請求。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 知情人士說，這一轉變可能難以落實， 因為國內產能跟不上需求。
 
 根據美國新規，中國人工智慧晶片設計公司在使用三星電子和台積電這兩家海外代工廠方面也面臨更嚴格的限制，而中國最大的晶片代工廠中芯國際的擴產也受到限制。
@@ -464,7 +424,6 @@ To view this video please enable JavaScript, and consider upgrading to a web bro
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[轉向國產晶片也恐跟不上，騰訊總裁稱美國新規「讓中國所有人都倒退了」](https://www.dw.com/zh-hant/美國封堵海外算力-騰訊總裁稱讓中國所有人都倒退了/a-80117054)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -514,7 +473,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[巴菲特去世 成為股市傳奇人物 始終生活相對儉樸並樂於捐贈](https://www.dw.com/zh-hant/巴菲特96歲去世-有奧馬哈先知之稱/a-80116972)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -548,7 +506,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[黃仁勳稱不認為黃樂是間諜 議員批對國安風險「刻意視而不見」](https://www.dw.com/zh-hant/黃仁勳赴國會閉門訊問-美議員質疑不夠坦白/a-80112985)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -578,7 +535,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[金正恩執政15年首次以國事訪問規格訪華，與普丁川普同級待遇](https://www.dw.com/zh-hant/金正恩首次國事訪華-與普丁川普同級待遇/a-80108164)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -616,8 +572,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 部分網友在社群平台針對公投結果是否擴大授權立法院推動「重啟核電」表達疑慮，亦有人針對未來核廢料存放地點展開論戰。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 台灣老舊核電機組陸續除役，去年5月核三廠2號機組執照到期、停止運轉後，台灣核電正式歸零，進入「非核」時代。
 
 但一年多以來，台灣內部持續有「重返核能」聲音。在野的國民黨及民眾黨立委去年8月發起「重啟核三廠」公投，最終投票率過低而未通過。
@@ -630,7 +584,6 @@ To view this video please enable JavaScript, and consider upgrading to a web bro
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[台灣通過廢除非核家園公投案 同意逾743萬票 AI用電與核廢處置成焦點](https://www.dw.com/zh-hant/台灣通過廢除非核家園公投-重啟核電路徑仍未明/a-80096045)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -670,7 +623,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究
 
 > 原文出處：[德語媒體：中國模式不值得西方效仿](https://www.dw.com/zh-hant/德語媒體習近平讓高層人人自危/a-80143868)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -688,15 +640,11 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 警方說，截至10月底，這套系統協助偵破2,192宗案件、拘捕2,831人；「人臉識別須經審批才能使用，不會被濫用」。警務處處長周一鳴說，這「對良好市民來說是一個保障」。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 「良好市民」四個字，讓人想起另一個詞：「良民」。這個詞在中國輿論中比較敏感，因為日本侵華期間，日軍和汪精衛政權曾在佔領區向居民發放「良民證」，用來管控人口、防範抗日人士。在今天的中國網路上，「良民證」成了諷刺官方評級制度的現成說法：2014年江蘇睢寧給居民 信用評級 ，2020年蘇州推出「文明碼」，都被網民譏為「良民證」，《中國青年報》還曾刊文反駁這種說法。也許香港的警務處處長對這段歷史一無所知，但這並不妨礙警方採用類似的手段。
 
 通常，人們認為香港正在一步步「內地化」。有批評者認為，事實更加嚴峻。法律學者戴大為（Michael C. Davis）2020年就說，中國正在把香港變成「西藏或新疆」；研究香港教育的學者維克斯（Edward Vickers）和莫禮時（Paul Morris），則用「內部殖民主義」來分析北京對香港的治理。
 
 AI人臉識別在多大程度上用於防範刑事案件，多大程度上用於監控異議人士？警方說，系統主要用於偵查刑事案件和尋找失蹤者。但在今天的香港，國安案件也是刑事案件，而這些保證沒有獨立機構可以核實，民眾心知肚明。有記者問：戴著口罩的人臉，系統能否識別？周一鳴不肯透露系統的能力，只說：「不論你用何方法，若犯案，我們有能力將你拘捕。」
-
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
 
 關於口罩的提問背後，是香港人的沉痛記憶。2019年，香港爆發大規模 「反送中」抗爭 。示威者擔心，警方用錄像監控他們，以便秋後算賬。同年8月，示威者在觀塘鋸倒「智慧燈柱」，懷疑裡面藏著監控設備。10月， 港府援引《緊急情況規例條例》頒布「禁蒙面法」。
 
@@ -728,7 +676,6 @@ To view this video please enable JavaScript, and consider upgrading to a web bro
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[長平觀察：警方啟用AI人臉識別，「老大哥」睜開一萬隻眼睛，香港進一步新疆化](https://www.dw.com/zh-hant/長平觀察-老大哥在香港睜開一萬隻眼睛/a-80138728)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -752,8 +699,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 至少從表面上看，習近平已經成了東亞安全秩序的核心。今年年內，他已兩度接待來訪的俄羅斯和美國總統，現在又迎來了金正恩。稍後他將再度前往美國會晤川普。「
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 《商報》評論寫道，同祖父金日成一樣，北韓領導人 金正恩 也非常善於利用大國之間的矛盾，將國力較弱的北韓置於左右逢源的有利地位：
 
 」曾幾何時，中國和俄羅斯也曾在聯合國安理會對金正恩的核武政策表示反對，並參與了對北韓的國際制裁。但這一切顯然已經成為過去。現在，中國黨和國家領導人習近平也對金正恩的魅力外交做出了回應，並給予了這位鄰國當權者最高的外交禮遇。
@@ -770,7 +715,6 @@ To view this video please enable JavaScript, and consider upgrading to a web bro
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究
 
 > 原文出處：[德語媒體：北京為何不再提朝鮮半島無核化](https://www.dw.com/zh-hant/德語媒體大國相爭-北韓獲益/a-80132830)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -810,7 +754,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究
 
 > 原文出處：[德語媒體：中國」入世「25周年 西方的期望落空了](https://www.dw.com/zh-hant/德語媒體加入世貿反而鞏固了共產黨的一黨專政/a-80119112)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -846,7 +789,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究
 
 > 原文出處：[德語媒體：台灣地方選舉 - 北京的恐嚇適得其反](https://www.dw.com/zh-hant/德語媒體台灣選民不怕北京的恐嚇/a-80099287)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -874,8 +816,6 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 2023年，史丹佛大學的羅斯高（Scott Rozelle）與懷默霆合作做了一次線上調查，參與者32000人，是此前3000人的十倍以上。文章列出幾項變化：「認為經濟體制不公平的人從以往的百分之二十一上升到百分之三十六」；關係從第三位升到第一位；把成功歸因於能力與努力的人從約七成降到不足四成；2004與2014年幾乎沒人說家庭經濟狀況變差，2023年有27%這樣說；低收入者中自認比五年前過得好的，從近八成降到28%。
 
-To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
-
 殷惠敏把問題接到結構選擇上。文章說，2013年後轉向「國進民退」，「國企多半是營運效能差的，有些還是所謂僵屍企業」，而「銀行貸款的大部分仍流向基建工程、公用事業和建築等國有企業」；「在私企與外資合資企業內，還規定要建黨支部」。
 
 作者引述媒體與學界估算，2026年與安全相關的預算約2.1兆元人民幣，高於前一年1.78兆元的國防預算，「比例不斷升高，甚至超過了國防預算的增長率」。
@@ -886,7 +826,6 @@ To view this video please enable JavaScript, and consider upgrading to a web bro
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
 
-© 2026 年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[牆外文摘：接班資格為什麼成了政治風險？習近平該負什麼責任？](https://www.dw.com/zh-hant/牆外文摘接班資格為什麼成了政治風險/a-80090272)｜授權：版權屬德國之聲（Deutsche Welle）
 
@@ -1106,45 +1045,23 @@ Barrier: ARIA Landmarks
 
 Description: The awarding of dw.com has not yet been fully completed. As a result the ARIA Landmark for the main content of a website has not yet been awarded
 
-Measures: dw.com is constantly being improved. Fixing this issue is a work in progress.
-
-Time schedule: Expected resolution in 2025.
-
 Barrier: Labeling of form fields
 
 Description: Currently, the user data fields in our forms do not use autocomplete attributes, which are necessary to make the fields easier to fill out. Additionally, some fields lack clear labels, making it difficult to understand what the selections refer to. This can cause screen readers to produce confusing outputs.
 
-Measures: dw.com is constantly being improved. Fixing this issue is a work in progress.
-
-Time schedule: Expected resolution in 2025.
-
 Description: dw.com uses some individually designed buttons. The design and labeling of these buttons does not yet meet the latest WCAG 2.1 requirements. This applies to various buttons on article pages, structure pages and personal pages.
-
-Measures: dw.com is constantly being improved. Fixing this issue is a work in progress.
-
-Time schedule: Expected resolution in 2025.
 
 Barrier: Error messages in form fields
 
 Description: Error messages are not positioned in the label or directly next to the form field, making them hard to identify and associate correctly.
 
-Measures: dw.com is constantly being improved. Fixing this issue is a work in progress.
-
-Time schedule: Expected resolution in 2025.
-
 Description: Currently a mouseover or hover box effect is not available for all elements. This applies to the logo, the rich text links and the main navigation.
 
 Measures: dw.com will be continuously developed. The barrier was recognized and is in the development stage.
 
-Time schedule: Expected resolution in 2025.
-
 Barrier: Non-Text Content Lacks Descriptive Alternative Text
 
 Description: Some images either lack alternative text or have alternative text that is not descriptive enough. This makes it difficult for blind users and screen readers to interpret these graphics.
-
-Measures: dw.com is constantly being improved. Fixing this issue is a work in progress.
-
-Time schedule: Expected resolution in 2025.
 
 Barrier: Contrast Mode
 

@@ -8,39 +8,9 @@
 
 ## [Factory output defies Gulf shocks to expand in China](https://news.rthk.hk/rthk/en/component/k2/1852999-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Factory output defies Gulf shocks to expand in China
 
 2026-04-30 HKT 11:34
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1852999_1_L_20260430110458.jpg&q=75)
 
@@ -50,51 +20,15 @@ China's factory activity expanded for a second straight month in April on firmer
 
 Edited by Thomas McAlinden
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Factory output defies Gulf shocks to expand in China](https://news.rthk.hk/rthk/en/component/k2/1852999-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Iran expects more US talks after Oman](https://news.rthk.hk/rthk/en/component/k2/1842999-20260207.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Iran expects more US talks after Oman
 
 2026-02-07 HKT 05:49
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1842999_1_L_20260207042305.jpg&q=75)
 
@@ -102,51 +36,15 @@ Iranian Foreign Minister Abbas Araqchi (left) shakes hands with Omani Foreign Mi
 
 Iran said on Friday it expected to hold more negotiations with the United States, hailing a "positive atmosphere" during a day of talks in Oman but warning against threats after Washington raised the spectre of new military action. The talks were the first between the two countries since the United States joined Israel's war with Iran in June with strikes on nuclear sites. Foreign Minister Abbas Araghchi, who led Iran's delegation in Muscat, said talks "focused exclusively" on the Iranian nuclear programme, which the West believes is aimed at making an atomic bomb but Tehran insists is peaceful. The US delegation, led by Middle East envoy Steve Witkoff and US President Donald Trump's influential son-in-law Jared Kushner, had also wanted Tehran's backing for militant groups, its ballistic missile programme and treatment of protesters on the agenda. "In a very positive atmosphere, our arguments were exchanged and the views of the other side were shared with us," Araghchi told Iranian state TV, adding that the two sides had "agreed to continue negotiations, but we will decide on the modalities and timing at a later date". Speaking to the official IRNA news agency, he expressed hope that Washington would refrain from "threats and pressure" so that "the talks can continue". There was no immediate comment from the American delegation in Muscat. (AFP)
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Iran expects more US talks after Oman](https://news.rthk.hk/rthk/en/component/k2/1842999-20260207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [HK and Asian stocks slip amid optimism over AI plays](https://news.rthk.hk/rthk/en/component/k2/1852997-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 HK and Asian stocks slip amid optimism over AI plays
 
 2026-04-30 HKT 10:50
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1852997_1_L_20260430104844.jpg&q=75)
 
@@ -156,51 +54,15 @@ AI-related shares fared well in Asia on Thursday after a raft of generally posit
 
 Edited by Robert Kemp
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[HK and Asian stocks slip amid optimism over AI plays](https://news.rthk.hk/rthk/en/component/k2/1852997-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Curfew and alcohol ban for US troops on Okinawa](https://news.rthk.hk/rthk/en/component/k2/1872995-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Curfew and alcohol ban for US troops on Okinawa
 
 2026-10-07 HKT 13:12
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872995_1_L_20261007131236.jpg&q=75)
 
@@ -210,51 +72,15 @@ US forces on Okinawa were on Wednesday barred from drinking alcohol for 48 hours
 
 Edited by Tony Sabine
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Curfew and alcohol ban for US troops on Okinawa](https://news.rthk.hk/rthk/en/component/k2/1872995-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [India&#039;s central bank hikes interest rate to 5.5pc](https://news.rthk.hk/rthk/en/component/k2/1872991-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 India's central bank hikes interest rate to 5.5pc
 
 2026-10-07 HKT 12:58
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872991_1_L_20261007125857.jpg&q=75)
 
@@ -264,51 +90,15 @@ The Indian central bank raised its benchmark repo rate by 25 basis points to 5.5
 
 Edited by Tony Sabine
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[India&#039;s central bank hikes interest rate to 5.5pc](https://news.rthk.hk/rthk/en/component/k2/1872991-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Trump orders new 50pc tariff on many Canadian goods](https://news.rthk.hk/rthk/en/component/k2/1862986-20260721.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Trump orders new 50pc tariff on many Canadian goods
 
 2026-07-21 HKT 09:07
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862986_1_L_20260721055517.jpg&q=75)
 
@@ -318,51 +108,15 @@ US President Donald Trump signed orders on Monday to impose new 50-percent tarif
 
 Edited by Tony Sabine
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Trump orders new 50pc tariff on many Canadian goods](https://news.rthk.hk/rthk/en/component/k2/1862986-20260721.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Brazilian runs 24h on treadmill in &#039;most boring&#039; feat](https://news.rthk.hk/rthk/en/component/k2/1842985-20260206.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Brazilian runs 24h on treadmill in 'most boring' feat
 
 2026-02-06 HKT 22:04
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1842985_1_L_20260206220447.jpg&q=75)
 
@@ -370,51 +124,15 @@ Brazilian athlete Pepe Fiamoncini celebrates after completing his challenge of r
 
 A Brazilian man with a penchant for sporting records has broken a new one after tackling the most boring physical challenge he could dream up: running on a treadmill for 24 hours. Pepe Fiamoncini ran 188 kilometres – more than four marathons – on a treadmill at an open-air gym on Rio de Janeiro's Ipanema beach. Once validated by officials who watched the challenge via live stream, the feat will earn him a third Guinness World Record. The 35-year-old took only short breaks to change his shoes or go to the bathroom. "I define myself with one word: curious. I'm curious about my abilities," Fiamoncini said. He said he started doing sport during the Covid pandemic, when he signed up for an Iron Man, a long-distance triathlon, which he saw as the "pinnacle of human capacity." After conquering that he did an Ultraman – more than double the distance – and set his sights on Guinness World Records. The first record he broke was in May 2023, when he crossed the Uyuni salt flats in Bolivia, covering 170km in a little over 33 hours. The vast white expanse sits at 3,600 metres above sea level, with extreme temperatures ranging from 30 degrees Celsius during the day to -10 degrees Celsius at night. The previous record was 55 hours. Having conquered such extremes he sought to challenge his mental limits. "So I thought, what's the most boring thing I hate? Running non-stop in the same place." In October, Fiamoncini set his second Guinness record when he ran 110km in 12 hours on a treadmill as a warm up for the challenge he finished on Thursday. (AFP)
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Brazilian runs 24h on treadmill in &#039;most boring&#039; feat](https://news.rthk.hk/rthk/en/component/k2/1842985-20260206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [&#039;Rural development a vast opportunity for HK firms&#039;](https://news.rthk.hk/rthk/en/component/k2/1872984-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay Related items by tag End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 'Rural development a vast opportunity for HK firms'
 
 2026-10-07 HKT 12:20
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872984_1_L_20261007122006.jpg&q=75)
 
@@ -423,8 +141,6 @@ Jonathan Choi has invested in a modern tea factory in Yunnan while encouraging o
 The chairman of the Chinese General Chamber of Commerce, Jonathan Choi, said placing rural modernisation at the centre of national development offers immense opportunities for Hong Kong businesses. Priorities on revitalising rural areas are outlined in the country’s 15th Five-Year Plan for the 2026-2030 period, which maps out initiatives to accelerate rural modernisation, develop countryside leisure tourism, and provide incentives for rural entrepreneurship. In 2023, Choi began participating in poverty alleviation work in Malipo County in the southeastern part of Yunnan province, where he invested in a modern tea factory to standardise local production. The tea products have since been presented as national gifts during state visits and showcased at the United Nations. Speaking on RTHK’s “Vision 15: Hong Kong's Chapter” programme, Choi, also a Standing Committee member of the Chinese People's Political Consultative Conference, stressed that Hong Kong merchants should seize the opportunity to expand or relocate their operations to rural areas on the mainland. “You can set up a tea factory, you can set up a coffee factory, you can set up many food factories. If you're in manufacturing, you can bring Hong Kong's light industry there. Because land over there is cheap, labour is cheap, and other resources are also quite cheap,” he said. “It’s really industrial relocation: they can be relocated from the Pearl River Delta to more remote places. So the urbanisation of rural areas benefits the local area, and for Hong Kong businesses, it is also a development opportunity.” Choi added that Hong Kong businesses can also play a vital role in helping mainland talent and products go global.
 
 Edited by Tony Sabine
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fheaders%2Fsub-headers%2Frelated_news_e.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1877258_1_S_20261110160541.jpg&q=75)
 
@@ -522,51 +238,15 @@ Pilot scheme for foreign elderly carers begins in 2027
 
 2026-10-04 HKT 12:52
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[&#039;Rural development a vast opportunity for HK firms&#039;](https://news.rthk.hk/rthk/en/component/k2/1872984-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [New strikes as Trump warns Iran will pay for US deaths](https://news.rthk.hk/rthk/en/component/k2/1862982-20260721.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 New strikes as Trump warns Iran will pay for US deaths
 
 2026-07-21 HKT 09:03
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862982_1_L_20260721053222.jpg&q=75)
 
@@ -576,51 +256,15 @@ US President Donald Trump warned Iran on Monday that it would pay "many times ov
 
 Edited by Tony Sabine
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[New strikes as Trump warns Iran will pay for US deaths](https://news.rthk.hk/rthk/en/component/k2/1862982-20260721.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [US stocks drop on Middle East fighting, tech earnings](https://news.rthk.hk/rthk/en/component/k2/1862981-20260721.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 US stocks drop on Middle East fighting, tech earnings
 
 2026-07-21 HKT 05:19
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862981_1_L_20260721051104.jpg&q=75)
 
@@ -630,51 +274,15 @@ Wall Street stocks retreated on Monday with early gains fading as the escalating
 
 Edited by Robert Kemp
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[US stocks drop on Middle East fighting, tech earnings](https://news.rthk.hk/rthk/en/component/k2/1862981-20260721.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Victoria Park CNY stall fetches HK$280k at auction](https://news.rthk.hk/rthk/en/component/k2/1872979-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Victoria Park CNY stall fetches HK$280k at auction
 
 2026-10-07 HKT 11:32
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872979_1_L_20261007113253.jpg&q=75)
 
@@ -684,53 +292,17 @@ Bidding for stalls at the Victoria Park Chinese New Year Fair began on Wednesday
 
 Edited by Tony Sabine
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Victoria Park CNY stall fetches HK$280k at auction](https://news.rthk.hk/rthk/en/component/k2/1872979-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [World champs Spain cheered by two million on bus tour](https://news.rthk.hk/rthk/en/component/k2/1862979-20260721.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 World champs Spain cheered by two million on bus tour
 
 2026-07-21 HKT 04:16
 
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
 videoThumbnail: https://newsstatic.rthk.hk/images/mfile_1862979_2_L_20260721035202.jpg
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862979_1_L_20260721035202.jpg&q=35)
 
@@ -744,49 +316,15 @@ New World Cup champions Spain began their celebration parade on an open-top bus 
 
 Edited by Robert Kemp
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[World champs Spain cheered by two million on bus tour](https://news.rthk.hk/rthk/en/component/k2/1862979-20260721.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Kenya confirms first case of Ebola as patient dies](https://news.rthk.hk/rthk/en/component/k2/1872978-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Kenya confirms first case of Ebola as patient dies
 
 2026-10-07 HKT 11:08
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Audio Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
 
 videoThumbnail: https://newsstatic.rthk.hk/images/mfile_1872978_1_L_20261007105755.jpg
 
@@ -796,53 +334,15 @@ Kenya confirmed its first Ebola case after a Kenyan citizen who had travelled fr
 
 Edited by Altis Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Kenya confirms first case of Ebola as patient dies](https://news.rthk.hk/rthk/en/component/k2/1872978-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Zhao Xintong knocked out of snooker championship](https://news.rthk.hk/rthk/en/component/k2/1852978-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Zhao Xintong knocked out of snooker championship
 
 2026-04-30 HKT 08:03
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1852978_1_L_20260430080353.jpg&q=75)
 
@@ -852,51 +352,15 @@ Defending champion Zhao Xintong fell victim to the "Crucible curse" as he was kn
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Zhao Xintong knocked out of snooker championship](https://news.rthk.hk/rthk/en/component/k2/1852978-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Saudi to end Liv Golf funding this year: reports](https://news.rthk.hk/rthk/en/component/k2/1852976-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Saudi to end Liv Golf funding this year: reports
 
 2026-04-30 HKT 07:54
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1852976_1_L_20260430075439.jpg&q=75)
 
@@ -906,51 +370,15 @@ Saudi Arabia's sovereign wealth fund will stop financing Liv Golf at the end of 
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Saudi to end Liv Golf funding this year: reports](https://news.rthk.hk/rthk/en/component/k2/1852976-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Houthis declare maritime blockade of Saudi Arabia](https://news.rthk.hk/rthk/en/component/k2/1862975-20260721.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Houthis declare maritime blockade of Saudi Arabia
 
 2026-07-21 HKT 05:18
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862975_2_L_20260721051629.jpg&q=75)
 
@@ -960,51 +388,15 @@ Yemen's Houthi rebels announced a maritime embargo of Saudi Arabia on Monday, st
 
 Edited by Robert Kemp
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Houthis declare maritime blockade of Saudi Arabia](https://news.rthk.hk/rthk/en/component/k2/1862975-20260721.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Trump says US may cut troops in Germany](https://news.rthk.hk/rthk/en/component/k2/1852974-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Trump says US may cut troops in Germany
 
 2026-04-30 HKT 07:40
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1852974_1_L_20260430074007.jpg&q=75)
 
@@ -1014,51 +406,15 @@ US President Donald Trump said Wednesday that the United States is considering r
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Trump says US may cut troops in Germany](https://news.rthk.hk/rthk/en/component/k2/1852974-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Stocks flat as investors await signals from the Fed](https://news.rthk.hk/rthk/en/component/k2/1872973-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Stocks flat as investors await signals from the Fed
 
 2026-10-07 HKT 11:13
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872973_1_L_20261007111330.jpg&q=75)
 
@@ -1068,51 +424,15 @@ Trading in local and regional markets was flat on Wednesday morning as investors
 
 Edited by Tony Sabine
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Stocks flat as investors await signals from the Fed](https://news.rthk.hk/rthk/en/component/k2/1872973-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Indian police fire tear gas at exam protest march](https://news.rthk.hk/rthk/en/component/k2/1862972-20260721.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Indian police fire tear gas at exam protest march
 
 2026-07-21 HKT 08:59
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862972_2_L_20260721005737.jpg&q=75)
 
@@ -1130,51 +450,15 @@ Indian police fired tear gas on Monday to stop thousands of protesters demanding
 
 Edited by Tony Sabine
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Indian police fire tear gas at exam protest march](https://news.rthk.hk/rthk/en/component/k2/1862972-20260721.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Alphabet soars as Meta stumbles over AI costs](https://news.rthk.hk/rthk/en/component/k2/1852972-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Alphabet soars as Meta stumbles over AI costs
 
 2026-04-30 HKT 07:29
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1852972_1_L_20260430072943.jpg&q=75)
 
@@ -1184,51 +468,15 @@ Google-parent Alphabet impressed Wall Street with its latest quarterly earnings 
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Alphabet soars as Meta stumbles over AI costs](https://news.rthk.hk/rthk/en/component/k2/1852972-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Messi bids farewell in emotional Argentina send-off](https://news.rthk.hk/rthk/en/component/k2/1872971-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Messi bids farewell in emotional Argentina send-off
 
 2026-10-07 HKT 10:14
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872971_1_L_20261007100541.jpg&q=75)
 
@@ -1238,51 +486,15 @@ Lionel Messi brought the curtain down on his 21-year international career on Tue
 
 Edited by Robert Kemp
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Messi bids farewell in emotional Argentina send-off](https://news.rthk.hk/rthk/en/component/k2/1872971-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Mexican drug lord &#039;El Mayo&#039; sentenced to life in jail](https://news.rthk.hk/rthk/en/component/k2/1862971-20260721.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Mexican drug lord 'El Mayo' sentenced to life in jail
 
 2026-07-21 HKT 04:45
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862971_1_L_20260721004654.jpg&q=75)
 
@@ -1292,51 +504,15 @@ Mexican drug lord Ismael "El Mayo" Zambada was sentenced on Monday to life in pr
 
 Edited by Robert Kemp
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Mexican drug lord &#039;El Mayo&#039; sentenced to life in jail](https://news.rthk.hk/rthk/en/component/k2/1862971-20260721.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Legco debate on policy blueprints begins](https://news.rthk.hk/rthk/en/component/k2/1872970-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay Related items by tag End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Legco debate on policy blueprints begins
 
 2026-10-07 HKT 11:26
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872970_2_L_20261007114430.jpg&q=75)
 
@@ -1345,8 +521,6 @@ Eric Chan says the government will take the initiative and act proactively to de
 A three-day debate on motions involving Hong Kong’s first five-year plan and the 2026 Policy Address began in the Legislative Council on Wednesday. In his opening remarks, Chief Secretary Eric Chan said implementing the five-year plan is a complex undertaking, promising that the government would take the initiative and act proactively to deliver tangible results. “Implementing Hong Kong's five-year plan is a massive and complex project. Only with a robust implementation framework can this grand blueprint be turned into real results. The government will take the lead, be proactive, and work alongside every sector of society to fully drive the plan forward,” he said. “At the same time, we will use the Policy Address as our annual agenda for implementing the five-year plan, translating the macro direction, strategic goals, and development framework into actionable policy measures that deliver visible progress.” Chan added that when the chief executive delivers his annual duty visit report to the central government, he would also outline progress on the five-year plan, review performance, and put forward recommendations for improvement. The Budget, Chan noted, would provide the necessary financial resources to execute the plan while adhering to the principle of maintaining fiscal sustainability. The three-day debate is split into six sessions, each focusing on a distinct policy theme. Wednesday's discussion centred on strengthening the city’s traditional four centres, developing Hong Kong into an international home for top-tier talent, and consolidating its global competitive edges. Lawmakers have each been allocated a total of 20 minutes across the sessions to share their views on the two policy blueprints.
 
 Edited by Tony Sabine
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fheaders%2Fsub-headers%2Frelated_news_e.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1877258_1_S_20261110160541.jpg&q=75)
 
@@ -1444,51 +618,15 @@ Pilot scheme for foreign elderly carers begins in 2027
 
 2026-10-04 HKT 12:52
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Legco debate on policy blueprints begins](https://news.rthk.hk/rthk/en/component/k2/1872970-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Former Liverpool great Kevin Keegan dies](https://news.rthk.hk/rthk/en/component/k2/1862969-20260720.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Former Liverpool great Kevin Keegan dies
 
 2026-07-20 HKT 22:52
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862969_1_L_20260720225248.jpg&q=75)
 
@@ -1498,49 +636,15 @@ Former Liverpool and England star Kevin Keegan has died aged 75 after battling c
 
 Edited by Edmond Fong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Former Liverpool great Kevin Keegan dies](https://news.rthk.hk/rthk/en/component/k2/1862969-20260720.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Arsenal, Atletico draw in semi-final first leg](https://news.rthk.hk/rthk/en/component/k2/1852968-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Arsenal, Atletico draw in semi-final first leg
 
 2026-04-30 HKT 06:57
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
 
 videoThumbnail: https://newsstatic.rthk.hk/images/mfile_1852968_1_L_20260430055711.jpg
 
@@ -1548,53 +652,15 @@ Julian Alvarez's penalty secured Atletico Madrid a 1-1 draw against Arsenal in a
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Arsenal, Atletico draw in semi-final first leg](https://news.rthk.hk/rthk/en/component/k2/1852968-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [&#039;MOU boosts cultural exchanges between HK, Uzbekistan&#039;](https://news.rthk.hk/rthk/en/component/k2/1862967-20260720.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 'MOU boosts cultural exchanges between HK, Uzbekistan'
 
 2026-07-20 HKT 22:23
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862967_1_L_20260720222355.jpg&q=75)
 
@@ -1604,51 +670,15 @@ The director of the Hong Kong Palace Museum said he's hoping to bring artefacts 
 
 Edited by Edmond Fong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[&#039;MOU boosts cultural exchanges between HK, Uzbekistan&#039;](https://news.rthk.hk/rthk/en/component/k2/1862967-20260720.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Wall Street ends mixed over rates, oil and earnings](https://news.rthk.hk/rthk/en/component/k2/1852965-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Wall Street ends mixed over rates, oil and earnings
 
 2026-04-30 HKT 06:48
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1852965_1_L_20260430054438.jpg&q=75)
 
@@ -1658,51 +688,15 @@ Wall Street oscillated on Wednesday, as investors juggled spiking crude prices, 
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Wall Street ends mixed over rates, oil and earnings](https://news.rthk.hk/rthk/en/component/k2/1852965-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Burnham takes over as PM, pledges break from past](https://news.rthk.hk/rthk/en/component/k2/1862964-20260720.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Burnham takes over as PM, pledges break from past
 
 2026-07-20 HKT 21:33
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862964_1_L_20260720213303.jpg&q=75)
 
@@ -1712,51 +706,15 @@ Andy Burnham became Britain's seventh prime minister in a decade on Monday, pled
 
 Edited by Edmond Fong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Burnham takes over as PM, pledges break from past](https://news.rthk.hk/rthk/en/component/k2/1862964-20260720.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Trump draws outrage with monkey video of Obama, wife](https://news.rthk.hk/rthk/en/component/k2/1842963-20260206.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Trump draws outrage with monkey video of Obama, wife
 
 2026-02-06 HKT 18:13
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1842963_1_L_20260206181024.jpg&q=75)
 
@@ -1764,51 +722,15 @@ Barack Obama and wife Michelle have been staunch opponents of Donald Trump and h
 
 US President Donald Trump has posted an election conspiracy video that depicted former president Barack Obama and his wife Michelle as monkeys, drawing condemnation from prominent Democrats. Near the end of a one-minute-long video posted on Trump's Truth Social platform, the Obamas are shown with their faces on the bodies of monkeys for about one second. The song "The Lion Sleeps Tonight" plays in the background when the Obamas appear. The video repeated false allegations that ballot-counting company Dominion Voting Systems helped steal the 2020 election from Trump. As of early Friday morning, the video had been liked several thousand times on the president's social media platform. The office of California governor Gavin Newsom, a potential 2028 Democratic presidential candidate and a prominent Trump critic, slammed the post. "Disgusting behavior by the President. Every single Republican must denounce this. Now," Newsom's press office account posted on X. Ben Rhodes, a former top national security advisor and close confidant to Barack Obama, also condemned the imagery. "Let it haunt Trump and his racist followers that future Americans will embrace the Obamas as beloved figures while studying him as a stain on our history," he wrote on X. Obama is the only Black president in American history and backed Trump's opponent Kamala Harris on the campaign trail in the 2024 presidential election. (AFP)
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Trump draws outrage with monkey video of Obama, wife](https://news.rthk.hk/rthk/en/component/k2/1842963-20260206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [&#039;Beijing study tour helps lawmakers better serve HK&#039;](https://news.rthk.hk/rthk/en/component/k2/1862962-20260720.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 'Beijing study tour helps lawmakers better serve HK'
 
 2026-07-20 HKT 21:49
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862962_1_L_20260720212518.jpg&q=75)
 
@@ -1818,49 +740,15 @@ Legco President Starry Lee said on Monday that she and fellow legislators will l
 
 Edited by Edmond Fong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[&#039;Beijing study tour helps lawmakers better serve HK&#039;](https://news.rthk.hk/rthk/en/component/k2/1862962-20260720.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Evening News on TV32 - Jul 20](https://news.rthk.hk/rthk/en/component/k2/1862960-20260720.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Evening News on TV32 - Jul 20
 
 2026-07-20 HKT 20:51
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
 
 videoThumbnail: https://newsstatic.rthk.hk/images/mfile_1862960_1_L_20260720205151.jpg
 
@@ -1868,51 +756,15 @@ Missed RTHK's on TV32? Revisit the full TV newscast here! ______________________
 
 Top stories for Monday, July 20 2026
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Evening News on TV32 - Jul 20](https://news.rthk.hk/rthk/en/component/k2/1862960-20260720.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Putin offers ideas on Iran, Ukraine in call with Trump](https://news.rthk.hk/rthk/en/component/k2/1852958-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Putin offers ideas on Iran, Ukraine in call with Trump
 
 2026-04-30 HKT 04:31
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
 
 videoThumbnail: https://newsstatic.rthk.hk/images/mfile_1852958_1_L_20260430031655.jpg
 
@@ -1920,51 +772,15 @@ Vladimir Putin and Donald Trump held a phone call on Wednesday in which the Russ
 
 Edited by Robert Kemp
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Putin offers ideas on Iran, Ukraine in call with Trump](https://news.rthk.hk/rthk/en/component/k2/1852958-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Powell to stay as Fed governor, citing legal attacks](https://news.rthk.hk/rthk/en/component/k2/1852957-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Powell to stay as Fed governor, citing legal attacks
 
 2026-04-30 HKT 04:27
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
 
 videoThumbnail: https://newsstatic.rthk.hk/images/mfile_1852957_3_L_20260430063524.jpg
 
@@ -1974,53 +790,15 @@ Last updated: 2026-04-30 HKT 06:34
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Powell to stay as Fed governor, citing legal attacks](https://news.rthk.hk/rthk/en/component/k2/1852957-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Kane marks 125th England cap with victory](https://news.rthk.hk/rthk/en/component/k2/1872954-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Kane marks 125th England cap with victory
 
 2026-10-07 HKT 08:27
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872954_1_L_20261007064859.jpg&q=75)
 
@@ -2030,51 +808,15 @@ Harry Kane celebrated his record-equalling 125th England cap with two trademark 
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Kane marks 125th England cap with victory](https://news.rthk.hk/rthk/en/component/k2/1872954-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [New Thai high-speed rail to connect to China](https://news.rthk.hk/rthk/en/component/k2/1862954-20260720.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 New Thai high-speed rail to connect to China
 
 2026-07-20 HKT 19:45
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862954_1_L_20260720194520.jpg&q=75)
 
@@ -2084,51 +826,15 @@ Thailand aims to complete by 2030 the construction of a 250km section of a high-
 
 Edited by Edmond Fong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[New Thai high-speed rail to connect to China](https://news.rthk.hk/rthk/en/component/k2/1862954-20260720.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Govt plans more lay members to join Medical Council](https://news.rthk.hk/rthk/en/component/k2/1842954-20260206.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Govt plans more lay members to join Medical Council
 
 2026-02-06 HKT 18:00
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1842954_1_L_20260206173701.jpg&q=75)
 
@@ -2136,51 +842,15 @@ The government says the amendments will not take away the Medical Council's prof
 
 Health officials are seeking to bring in more non-professionals to the Medical Council while maintaining "a certain proportion" of doctors on the watchdog, as part of a preliminary proposal amending legislation to reform the body. Proposing changes to the Medical Registration Ordinance on Friday, authorities also said they would require the watchdog to set targets in handling complaints against practitioners at various stages. The council came under scrutiny following a years-long delay in an inquiry into a case in 2009, which involved a mainland couple complaining that negligence by a Baptist Hospital paediatrician had led to their newborn's cerebral palsy. The disciplinary proceedings were initially terminated, before the council overturned its ruling in November last year. A Health Bureau spokesperson said officials hoped the legislative amendments would prevent the recurrence of such cases, but noted the proposal was not trying to take away the council's professional autonomy. "We don’t want to give the false impression that the government intends to intervene in the operation of the council," the spokesperson said. "We are mainly pushing for the council's reform through amending legislation." One of the planned changes involved adding more non-professionals to the council, which currently makes up a quarter of body members. While officials have yet to detail the council's composition, the spokesperson said the proportion of doctors should be "maintained at a certain level" to conduct peer review when assessing a practitioner's professionalism and conduct. It is also "very likely" to add more members to the 32-strong council, the spokesperson added. On improving the system handling complaints, the administration is looking to require the council to set a target timeframe and make them public during disciplinary proceedings. The spokesperson said it would be up to the watchdog to come up with such targets, but the requirement could hope to push parties involved in expediting the process. The government also hopes to write into law to specify the inquiry panel conducting disciplinary proceedings to "adopt the finding of facts" by courts in convicting the individual in question, and de-register a doctor convicted of a serious offence and jailed for a certain period. Other than reforming the council, the bureau proposed widening the special registration pathway to no longer differentiate between permanent and non-permanent residents.
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Govt plans more lay members to join Medical Council](https://news.rthk.hk/rthk/en/component/k2/1842954-20260206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Ronaldo breaks silence over abrupt Portugal exit](https://news.rthk.hk/rthk/en/component/k2/1872953-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Ronaldo breaks silence over abrupt Portugal exit
 
 2026-10-07 HKT 08:28
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872953_1_L_20261007063448.jpg&q=75)
 
@@ -2190,51 +860,15 @@ Cristiano Ronaldo opened the door for a return to the Portuguese national team o
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Ronaldo breaks silence over abrupt Portugal exit](https://news.rthk.hk/rthk/en/component/k2/1872953-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Iran war has cost US military US$25bn so far: Pentagon](https://news.rthk.hk/rthk/en/component/k2/1852952-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Iran war has cost US military US$25bn so far: Pentagon
 
 2026-04-30 HKT 04:32
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1852952_1_L_20260430013748.jpg&q=75)
 
@@ -2244,51 +878,15 @@ The war against Iran has cost the US military US$25 billion since it was launche
 
 Edited by Robert Kemp
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Iran war has cost US military US$25bn so far: Pentagon](https://news.rthk.hk/rthk/en/component/k2/1852952-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Christa Pike conscious and speaking, says lawyer](https://news.rthk.hk/rthk/en/component/k2/1872948-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Christa Pike conscious and speaking, says lawyer
 
 2026-10-07 HKT 07:30
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872948_2_L_20261007073037.jpg&q=75)
 
@@ -2298,49 +896,15 @@ The female inmate who survived a failed execution in a US prison last week is no
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Christa Pike conscious and speaking, says lawyer](https://news.rthk.hk/rthk/en/component/k2/1872948-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Two Jewish men stabbed in &#039;terrorist&#039; attack in London](https://news.rthk.hk/rthk/en/component/k2/1852947-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Two Jewish men stabbed in 'terrorist' attack in London
 
 2026-04-30 HKT 04:34
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Audio Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
 
 videoThumbnail: https://newsstatic.rthk.hk/images/mfile_1852947_1_L_20260430001711.jpg
 
@@ -2352,53 +916,15 @@ Last updated: 2026-04-30 HKT 06:42
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Two Jewish men stabbed in &#039;terrorist&#039; attack in London](https://news.rthk.hk/rthk/en/component/k2/1852947-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [HK unveils Transport Strategy Blueprint](https://news.rthk.hk/rthk/en/component/k2/1842947-20260206.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 HK unveils Transport Strategy Blueprint
 
 2026-02-06 HKT 17:44
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1842947_1_L_20260206174458.jpg&q=75)
 
@@ -2406,51 +932,15 @@ The Transport Strategy Blueprint revolves around three main themes with six key 
 
 The government on Friday unveiled a new blueprint outlining Hong Kong’s transport strategy for the next two decades. The plan is built around three main themes: “Enjoyable Journeys”, “Well-Connected City”, and “Healthy Mobility”, along with six key strategies and 25 recommendations. As part of the blueprint, the entirety of Route 6, under the “Eight Vertical and Eight Horizontal Corridors” rail and road infrastructure layout, will be opened later this year. There are also plans to build transport interchange hubs at strategic locations, such as Hung Shui Kiu, San Tin and Hung Hom. On autonomous vehicles, the Commissioner for Transport will chair a working group to develop a roadmap for the broader application of the technology. The blueprint also aims to bring forward the first batch of licensed ride-hailing platforms into operation in the fourth quarter of this year. Transport secretary Mable Chan said authorities were working to ensure the plans were completed successfully. “When we are ready with the whole package, we will of course consult the current term Legco. That will form a basis for us to take forward the various necessary legislative amendment exercise so that we can regulate the licensing for drivers, ride-hailing platforms, as well as vehicles,” she said. The government is also studying ways to expand cross-harbour traffic capacity and regularise more than 20 drone projects to promote the low-altitude economy. By the end of the year, the government aims to add over 12,000 car parking spaces to increase supply and will also launch a study on future demand and supply of car parks. To improve the pedestrian environment, diagonal crossings at 15 suitable junctions across Hong Kong, including near Tseung Kwan O and Shek Mun stations, will be implemented from this year. The blueprint also mentions plans to submit an amendment bill to Legco this year to introduce regulatory arrangements on the use of electric mobility devices. The transport minister also said the government plans to expand the "Southbound Travel for Guangdong Vehicles" scheme which allows cars from Guangdong into Hong Kong. "So far, I think it has been implemented safely, smoothly. While there were a few teething issues at the very beginning, we have actually worked very quickly to step up various measures on road safety," she said. "Our current task will focus on the existing four cities in Guangdong Province. And so far, I think the demand and the booking figures are picking up and are steady, and we will monitor it closely in order to enable ourselves to accumulate more experience in order to scale up this scheme." She added the government would work towards the mutual recognition of commercial vehicle licences for drivers in Hong Kong, Guangdong and Macao by next year.
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[HK unveils Transport Strategy Blueprint](https://news.rthk.hk/rthk/en/component/k2/1842947-20260206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [S&amp;P, Nasdaq hit records as oil prices stabilise](https://news.rthk.hk/rthk/en/component/k2/1872945-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 S&P, Nasdaq hit records as oil prices stabilise
 
 2026-10-07 HKT 06:24
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872945_1_L_20261007051547.jpg&q=75)
 
@@ -2460,51 +950,15 @@ US stocks ended higher on Tuesday as crude prices steadied and US Treasury yield
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[S&amp;P, Nasdaq hit records as oil prices stabilise](https://news.rthk.hk/rthk/en/component/k2/1872945-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Guerrillas say deadly Colombia attack was an &#039;error&#039;](https://news.rthk.hk/rthk/en/component/k2/1852945-20260430.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Guerrillas say deadly Colombia attack was an 'error'
 
 2026-04-30 HKT 07:02
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1852945_1_L_20260429235145.jpg&q=75)
 
@@ -2514,51 +968,15 @@ Dissident guerrillas from Colombia's defunct Farc rebel army took responsibility
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Guerrillas say deadly Colombia attack was an &#039;error&#039;](https://news.rthk.hk/rthk/en/component/k2/1852945-20260430.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [&#039;Public views to be gathered for bus seatbelt mandate&#039;](https://news.rthk.hk/rthk/en/component/k2/1842944-20260206.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 'Public views to be gathered for bus seatbelt mandate'
 
 2026-02-06 HKT 18:18
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1842944_1_L_20260206170626.jpg&q=75)
 
@@ -2566,51 +984,15 @@ Mable Chan said the government would consider public opinions in reviewing the s
 
 Transport secretary Mable Chan on Friday said the government would launch a public consultation on requiring passengers to put on seatbelts on public buses. This came as the government repealed the legal clauses on such a requirement on the same day. Speaking at a press conference, Chan said her bureau would review the seatbelt arrangement and collect public opinions. Authorities would carefully review suggestions including whether different seatbelt requirements could be adopted for different seats, as well as for upper and lower decks, of public buses, she said. Chan added that a public consultation could allow officials to explore options to enhance the seatbelt arrangement. The government would also invite experts to look into the design, installation and effectiveness of seatbelts while continuing to carry out public education, she said.
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[&#039;Public views to be gathered for bus seatbelt mandate&#039;](https://news.rthk.hk/rthk/en/component/k2/1842944-20260206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Movie and TV icon Patrick Tse dies at 89](https://news.rthk.hk/rthk/en/component/k2/1862943-20260720.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Movie and TV icon Patrick Tse dies at 89
 
 2026-07-20 HKT 18:36
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1862943_2_L_20260720183629.jpg&q=75)
 
@@ -2620,51 +1002,15 @@ Veteran actor Patrick Tse, one of Hong Kong's best known entertainers whose film
 
 Edited by Edmond Fong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Movie and TV icon Patrick Tse dies at 89](https://news.rthk.hk/rthk/en/component/k2/1862943-20260720.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Saudi coalition &#039;intercepts Yemeni missile&#039;](https://news.rthk.hk/rthk/en/component/k2/1872940-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Saudi coalition 'intercepts Yemeni missile'
 
 2026-10-07 HKT 06:36
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872940_2_L_20261007063630.jpg&q=75)
 
@@ -2674,51 +1020,15 @@ The Saudi-led coalition battling Yemen's Houthis said on Tuesday that it interce
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Saudi coalition &#039;intercepts Yemeni missile&#039;](https://news.rthk.hk/rthk/en/component/k2/1872940-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Paramount completes Warner takeover, creating Skydance](https://news.rthk.hk/rthk/en/component/k2/1872939-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Paramount completes Warner takeover, creating Skydance
 
 2026-10-07 HKT 06:58
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872939_1_L_20261007032011.jpg&q=75)
 
@@ -2728,51 +1038,15 @@ Paramount on Tuesday completed its takeover of Warner Bros Discovery, uniting tw
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Paramount completes Warner takeover, creating Skydance](https://news.rthk.hk/rthk/en/component/k2/1872939-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Stroke fight to get third force at Prince of Wales](https://news.rthk.hk/rthk/en/component/k2/1842939-20260206.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Stroke fight to get third force at Prince of Wales
 
 2026-02-06 HKT 18:07
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Audio Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1842939_1_L_20260206175239.jpg&q=75)
 
@@ -2782,51 +1056,15 @@ Kelvin Tsoi speaks to Henry Siu
 
 The Hospital Authority said a third stroke centre was in the process of being set up at Prince of Wales Hospital amid hopes that it could achieve national accreditation by the end of this year. The move follows the founding of stroke centres at Tuen Mun and Queen Mary hospitals last year, with the two treatment hubs quickly meeting the national accreditation standard for stroke care by late December. Kelvin Tsoi, a department of medicine and geriatrics consultant at Tuen Mun Hospital, said green channels at stroke centres speed up treatment by dealing away with the need to brief staff up the chain multiple times on the condition of patients. Under the green-channel system, he said, "once the A&E doctor notices that there's a stroke patient, then they will activate a stroke call in the Hospital Authority system, and then every one of us will know that we've got a stroke patient. "We'll come to assess the stroke patient very quickly, and we'll arrange all the investigation and treatment accordingly in a very fast way, and without any obstacles." There is, Tsoi added, also an in-house communication app for staff to keep track of a patient's condition and assessments of their progress. The moves to set up such treatment centres are timely, with Chris Tsang, chief manager of integrated clinical services at the Hospital Authority, saying last year saw 19,000 stroke admissions last year. Younger people were also increasingly affected, with the number of patients aged between 18 and 55 increasing by one fifth in 2021 compared to 20 years ago. Tsang also pointed out that there were 55.7 stroke cases per 100,000 people in 2021, up from 39.1 cases in 2001. Stroke patient care performance in Hong Kong has also improved, meeting the national accreditation standard. Tsang said the door-to-needle time – the time between when patients arrive at an accident and emergency department to when they receive the clot-busting treatment – has improved from 68 minutes in 2021 to 58 minutes in 2025. The door-to-puncture time – the time from arrival to receiving endovascular therapy – also decreased from 110 minutes in 2021 to 93 minutes in 2025. That, Tsang added, has been accompanied by a drop in the mortality rate for stroke patients from 24.6 percent in 2021 to 16.4 percent in 2025.
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Stroke fight to get third force at Prince of Wales](https://news.rthk.hk/rthk/en/component/k2/1842939-20260206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Hundreds arrested as French school protests go on](https://news.rthk.hk/rthk/en/component/k2/1872938-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Hundreds arrested as French school protests go on
 
 2026-10-07 HKT 06:51
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Audio Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872938_1_L_20261007030905.jpg&q=75)
 
@@ -2838,51 +1076,15 @@ Mass protests over decrepit conditions at French high schools descended into spo
 
 Edited by Cecil Wong
 
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
-
 > 原文出處：[Hundreds arrested as French school protests go on](https://news.rthk.hk/rthk/en/component/k2/1872938-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)
 
 
 ---
 ## [Veteran US prosecutor to review Cornell gang rape case](https://news.rthk.hk/rthk/en/component/k2/1872937-20261007.htm)
 
-<a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
-
-s: div: st-module-content e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fgh_btn_share_e.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-facebook-s.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fsocial_icons%2Ffc-webicon-twitter-s.png&q=75)
-
-s: div: st-module-content style="min-width:" e: div: st-module-content
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Fst_tyneo%2FRTHK-logo_eng.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Ftemperature.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fmod_sp_weather%2Fimages%2Fhumidity.png&q=75)
-
-<a class="youtube" href="#" target="_blank">&nbsp;</a> <a class="instagram" href="#" target="_blank">&nbsp;</a>
-
-Start K2 Item Layout rthkkk Plugins: BeforeDisplay K2 Plugins: K2BeforeDisplay End K2 Item Layout Start of test code add at 2015-12-21 End of test code add at 2015-12-21 JoomlaWorks "K2" (v2.6.8) | Learn more about K2 at http://getk2.org
-
-Plugins: AfterDisplayTitle Social sharing added by RTHK K2 Plugins: K2AfterDisplayTitle Plugins: AfterDisplay K2 Plugins: K2AfterDisplay
-
 Veteran US prosecutor to review Cornell gang rape case
 
 2026-10-07 HKT 07:31
-
-Plugins: BeforeDisplayContent K2 Plugins: K2BeforeDisplayContent added K2Multiimage Item Image Audio Item text Plugins: AfterDisplayContent K2 Plugins: K2AfterDisplayContent
-
-width: 618px; height: 464px;
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Ffrontend_images%2Fimages%2Frthk%2Finternal%2Fwaiting.gif&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872937_1_L_20261007022832.jpg&q=75)
 
@@ -2893,11 +1095,5 @@ US correspondent Simon Marks reports
 Cornell University on Tuesday named a former top US prosecutor to assess the elite college's handling of an alleged 2024 gang rape of a student that has provoked national outrage. The incident, as alleged in a graphic lawsuit filed last month, has drawn accusations that the Ivy League institution in New York state failed to properly punish the men involved. Cornell said that Sally Yates, who served as deputy US attorney general from 2015 to 2017 and briefly led the Justice Department, would conduct a "detailed review" of the university's response to the rape allegations. The accuser, referred to as Jane Doe, has claimed she was "pressured... into snorting" ketamine, assaulted and raped by seven members of the Chi Phi fraternity, a social club for male students. Following her initial allegations in 2024, Cornell shut down the fraternity and temporarily suspended the accused male students, two of whom were later expelled. But critics have said the university's response was too lenient, prompting it to launch an independent review. "It is imperative that Cornell be willing to examine itself with the same rigour we expect of others," Anne Meinig Smalling, chair of the university's board of trustees, said in a statement. "We want to understand not just what happened in 2024, but how Cornell can become a leader in preventing sexual violence, supporting those who come forward and responding to allegations rigorously, fairly and compassionately," she said. Thousands of students and faculty members rallied on Monday at Cornell to demand justice for the accuser, displaying signs reading "Hold them accountable" and "Protect survivors." Meanwhile, social media users have shown support by sharing the hashtag #IAmJaneDoe on TikTok, X and Instagram. A criminal investigation into the alleged gang rape was reopened last week, with New York Governor Kathy Hochul appointing the state's top prosecutor, Attorney General Letitia James, to lead the case. That came after local authorities said they declined to prosecute in 2024 because the complainant's testimony did not establish a lack of consent. In the United States, one in four female undergraduates reported forced sexual contact or sexual contact for which they could not consent, according to a 2020 study of 33 institutions by the Association of American Universities. (AFP)
 
 Edited by Cecil Wong
-
-start module everywhere googleoff: index googleon: index end module everywhere
-
-START: Modules Anywhere END: Modules Anywhere
-
-script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
 > 原文出處：[Veteran US prosecutor to review Cornell gang rape case](https://news.rthk.hk/rthk/en/component/k2/1872937-20261007.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)

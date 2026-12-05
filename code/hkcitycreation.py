@@ -71,6 +71,7 @@ except Exception:
     HESHEL_AVAILABLE = False
 
 from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, wsrv_base_url
+from feed_clean import clean_article_html, dedup_items
 
 SOURCE = '大城誌'
 SITE_NAME = 'hkcitycreation.com'
@@ -303,12 +304,16 @@ def _is_junk_text(t):
 
 
 def _item(title, link, published=None, author="", content_html="", summary=""):
+    author = _CTRL_CHARS_RE.sub("", author).strip()
+    if author.startswith("http"):
+        author = ""
+    content_html = clean_article_html('hkcitycreation', _CTRL_CHARS_RE.sub("", content_html or ""))
     return {
         "title": _strip_title_suffix(_CTRL_CHARS_RE.sub("", title.strip())) or link,
         "link": link,
         "published": published,
-        "author": _CTRL_CHARS_RE.sub("", author),
-        "content_html": _CTRL_CHARS_RE.sub("", content_html or ""),
+        "author": author,
+        "content_html": content_html,
         "summary": _CTRL_CHARS_RE.sub("", summary or ""),
     }
 
@@ -895,6 +900,7 @@ def main():
             log("🧵", "單一 event loop 模式（GIL build 或文章量少）")
         _spawn_and_join([items[i::workers] for i in range(workers)])
         log("🖼️", f"圖片優化完成：共 {COUNTERS['total']} 張，{COUNTERS['changed']} 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）")
+        items = dedup_items('hkcitycreation', items)
         fg = build_feed(list(reversed(items)))
         xml_text = fg.rss_str(pretty=True).decode("utf-8")
         xml_text = chr(10).join(line for line in xml_text.splitlines() if "<lastBuildDate>" not in line and "<docs>" not in line)
