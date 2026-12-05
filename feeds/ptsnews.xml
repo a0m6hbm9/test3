@@ -4,10 +4,8 @@
     <title>公視新聞網 PTS News（轉載 feed）</title>
     <link>https://news.pts.org.tw/</link>
     <description>公視新聞網 PTS News 自動轉載 ─ 授權：版權屬公共電視文化事業基金會（公視）</description>
-    <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>rss_sources pipeline</generator>
     <language>zh-Hant</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:17:13 +0800</lastBuildDate>
     <item>
       <title>南韓戒嚴風波兩週年 尹錫悅涉內亂罪仍審理中 ｜ 公視新聞 PNN</title>
       <link>https://news.pts.org.tw/article/838719</link>
