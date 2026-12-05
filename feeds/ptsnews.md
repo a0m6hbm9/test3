@@ -6,7 +6,7 @@
 - 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-05 19:30 UTC
 
-## [規劃自駕巴士串聯桃機至淡水 交通部目標2027年提建置方案  ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838790)
+## 規劃自駕巴士串聯桃機至淡水 交通部目標2027年提建置方案  ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -26,7 +26,7 @@
 
 
 ---
-## [小飛機盤旋首都投傳單籲爭自由 古巴總統批侵犯主權 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838789)
+## 小飛機盤旋首都投傳單籲爭自由 古巴總統批侵犯主權 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -50,7 +50,7 @@
 
 
 ---
-## [含普發兩萬任內共11次不副署 卓揆：擋下逾1兆違憲支出 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838788)
+## 含普發兩萬任內共11次不副署 卓揆：擋下逾1兆違憲支出 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -76,7 +76,7 @@
 
 
 ---
-## [台鐵台南段電車線斷裂 拚明首班車前恢復雙線通車 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838787)
+## 台鐵台南段電車線斷裂 拚明首班車前恢復雙線通車 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -100,7 +100,7 @@
 
 
 ---
-## [我國未能參與國際刑警組織大會 刑事局長投書英媒籲挺台灣參與 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838786)
+## 我國未能參與國際刑警組織大會 刑事局長投書英媒籲挺台灣參與 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -126,7 +126,7 @@
 
 
 ---
-## [家屬指控護理之家不當對待長者 台中市衛生局：立案調查 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838773)
+## 家屬指控護理之家不當對待長者 台中市衛生局：立案調查 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -146,7 +146,7 @@
 
 
 ---
-## [黃仁勳坦承存在晶片走私轉運 川普態度現鬆動跡象  ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838772)
+## 黃仁勳坦承存在晶片走私轉運 川普態度現鬆動跡象  ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -170,7 +170,7 @@
 
 
 ---
-## [台積電鳳凰城擴廠 漸形成半導體產業聚落 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838757)
+## 台積電鳳凰城擴廠 漸形成半導體產業聚落 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -204,7 +204,7 @@
 
 
 ---
-## [台鐵新市站電車線脫落 搶修3小時後恢復單線雙向通車 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838756)
+## 台鐵新市站電車線脫落 搶修3小時後恢復單線雙向通車 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -228,7 +228,7 @@
 
 
 ---
-## [台積電亞利桑納五期晶圓廠動土 美總統川普親自出席 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838755)
+## 台積電亞利桑納五期晶圓廠動土 美總統川普親自出席 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -250,7 +250,7 @@
 
 
 ---
-## [徵信業涉助中國跨境鎮壓 政院擬修法分流管理 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838754)
+## 徵信業涉助中國跨境鎮壓 政院擬修法分流管理 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -274,7 +274,7 @@
 
 
 ---
-## [騎士遭車輛逆向衝撞拖行不治 肇事駕駛酒測值超標被捕 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838753)
+## 騎士遭車輛逆向衝撞拖行不治 肇事駕駛酒測值超標被捕 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -296,7 +296,7 @@
 
 
 ---
-## [國軍轉型無人機扮重要角色 外媒：以「地獄景象」反制共軍 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838751)
+## 國軍轉型無人機扮重要角色 外媒：以「地獄景象」反制共軍 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -322,7 +322,7 @@
 
 
 ---
-## [傳北市小內閣將「藍白合」？ 蔣萬安：有共同理念都願考慮 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838750)
+## 傳北市小內閣將「藍白合」？ 蔣萬安：有共同理念都願考慮 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -348,7 +348,7 @@
 
 
 ---
-## [家族捲農路拓寬案 吳秀華：交由司法處理 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838749)
+## 家族捲農路拓寬案 吳秀華：交由司法處理 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -370,7 +370,7 @@
 
 
 ---
-## [週末西半部高溫上看33℃ 下週二鋒面接近北部轉雨 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838745)
+## 週末西半部高溫上看33℃ 下週二鋒面接近北部轉雨 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -388,7 +388,7 @@
 
 
 ---
-## [鳳山「東福橋」機車自摔事故頻 高市府：將加強橋面止滑 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838742)
+## 鳳山「東福橋」機車自摔事故頻 高市府：將加強橋面止滑 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -412,7 +412,7 @@
 
 
 ---
-## [引入日本撿垃圾團體競技賽 環境部今辦示範友誼賽 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838741)
+## 引入日本撿垃圾團體競技賽 環境部今辦示範友誼賽 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -440,7 +440,7 @@
 
 
 ---
-## [助中小微企業數位與淨零轉型 政府每年將挹注250億 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838735)
+## 助中小微企業數位與淨零轉型 政府每年將挹注250億 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -460,7 +460,7 @@
 
 
 ---
-## [伊拉克宗教法典上路逾一年 童婚風險引憂慮 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838725)
+## 伊拉克宗教法典上路逾一年 童婚風險引憂慮 ｜ 公視新聞 PNN
 
 *2026-12-05*
 
@@ -502,7 +502,7 @@
 
 
 ---
-## [南韓戒嚴風波兩週年 尹錫悅涉內亂罪仍審理中 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838719)
+## 南韓戒嚴風波兩週年 尹錫悅涉內亂罪仍審理中 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -528,7 +528,7 @@
 
 
 ---
-## [對抗數位疲勞、手機成癮 美青年改回使用一般手機 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838714)
+## 對抗數位疲勞、手機成癮 美青年改回使用一般手機 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -550,7 +550,7 @@
 
 
 ---
-## [花蓮縣長選舉重新計票啟動 張峻、游淑貞首日皆未現身 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838708)
+## 花蓮縣長選舉重新計票啟動 張峻、游淑貞首日皆未現身 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -586,7 +586,7 @@
 
 
 ---
-## [因應公投卓揆指須凝聚共識修法 重啟核二、核三及SMR納選項 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838707)
+## 因應公投卓揆指須凝聚共識修法 重啟核二、核三及SMR納選項 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -612,7 +612,7 @@
 
 
 ---
-## [台東地檢偵辦農路拓寬案 吳秀華列被告訊後請回 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838706)
+## 台東地檢偵辦農路拓寬案 吳秀華列被告訊後請回 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -638,7 +638,7 @@
 
 
 ---
-## [芬園鄉長當選人指控遭恐嚇 彰化警方持續追查來源 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838705)
+## 芬園鄉長當選人指控遭恐嚇 彰化警方持續追查來源 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -660,7 +660,7 @@
 
 
 ---
-## [11月外資淨匯出逾兆 加重台幣貶值壓力 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838703)
+## 11月外資淨匯出逾兆 加重台幣貶值壓力 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -686,7 +686,7 @@
 
 
 ---
-## [八旬婦長期照顧九旬姊 起口角釀命案法官減刑判4年 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838700)
+## 八旬婦長期照顧九旬姊 起口角釀命案法官減刑判4年 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -708,7 +708,7 @@
 
 
 ---
-## [台中長者經行穿線遭右轉車撞 目擊者指駕駛撞到人才打燈 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838699)
+## 台中長者經行穿線遭右轉車撞 目擊者指駕駛撞到人才打燈 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -730,7 +730,7 @@
 
 
 ---
-## [美胡德堡槍擊案釀13死 死刑延期後律師再聲請暫緩執行 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838698)
+## 美胡德堡槍擊案釀13死 死刑延期後律師再聲請暫緩執行 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -752,7 +752,7 @@
 
 
 ---
-## [戰火致加薩學童中斷學習3年 逾95%校舍受損 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838697)
+## 戰火致加薩學童中斷學習3年 逾95%校舍受損 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -778,7 +778,7 @@
 
 
 ---
-## [火星探路者號升空30週年 曾以探測車發現水存在證據 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838696)
+## 火星探路者號升空30週年 曾以探測車發現水存在證據 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -804,7 +804,7 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 
 
 ---
-## [沙拉油缺貨、價格上漲 經濟部：將協調業者增產 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838693)
+## 沙拉油缺貨、價格上漲 經濟部：將協調業者增產 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -830,7 +830,7 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 
 
 ---
-## [「普栓達」藥價調降近7成 藥師公會憂缺藥潮 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838692)
+## 「普栓達」藥價調降近7成 藥師公會憂缺藥潮 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -850,7 +850,7 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 
 
 ---
-## [獲頒「一等景星勳章」 楊麗花盼歌仔戲持續傳承 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838691)
+## 獲頒「一等景星勳章」 楊麗花盼歌仔戲持續傳承 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -870,7 +870,7 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 
 
 ---
-## [首屆「語言復振影展」登場 精選台、客、原民語言電影 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838690)
+## 首屆「語言復振影展」登場 精選台、客、原民語言電影 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -896,7 +896,7 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 
 
 ---
-## [全台家戶年均浪費106個便當 放過期、買太多成剩食主因 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838659)
+## 全台家戶年均浪費106個便當 放過期、買太多成剩食主因 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -920,7 +920,7 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 
 
 ---
-## [Điều lệ phát 20.000 Đài tệ trước nguy cơ bị thủ tướng từ chối ký  ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838658)
+## Điều lệ phát 20.000 Đài tệ trước nguy cơ bị thủ tướng từ chối ký  ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -942,7 +942,7 @@ Về phương án phát 10.000 Đài tệ do Viện Hành chính đề xuất, n
 
 
 ---
-## [Giáo chủ một tổ chức tôn giáo bị cáo buộc bạo hành tín đồ tử vong ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838657)
+## Giáo chủ một tổ chức tôn giáo bị cáo buộc bạo hành tín đồ tử vong ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -962,7 +962,7 @@ Kết quả điều tra hé lộ những tình tiết rúng động về cái ch
 
 
 ---
-## [Bi kịch chăm sóc dài hạn, 2 mẹ con chết trong nhà đã nhiều ngày ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838656)
+## Bi kịch chăm sóc dài hạn, 2 mẹ con chết trong nhà đã nhiều ngày ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -976,7 +976,7 @@ Một vụ án khiến hai mẹ con tử vong tại khu dân cư ở Đài Trung
 
 
 ---
-## [8 "ông lớn" công nghệ cảnh báo thách thức nâng cấp mã hóa ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838655)
+## 8 "ông lớn" công nghệ cảnh báo thách thức nâng cấp mã hóa ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -998,7 +998,7 @@ Trong kỷ nguyên tăng tốc kép của AI và điện toán lượng tử, kh
 
 
 ---
-## [Hội thao Sinh viên Việt Nam toàn Đài Loan thu hút hàng nghìn người ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838654)
+## Hội thao Sinh viên Việt Nam toàn Đài Loan thu hút hàng nghìn người ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -1010,7 +1010,7 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 
 
 ---
-## [สภาฯ ผ่านกฎหมายแจกเงินถ้วนหน้า 2 หมื่น นายกฯ จั๋วไม่ลงนาม ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838653)
+## สภาฯ ผ่านกฎหมายแจกเงินถ้วนหน้า 2 หมื่น นายกฯ จั๋วไม่ลงนาม ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -1032,7 +1032,7 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 
 
 ---
-## [สลดคาห้องพักไทจง คาดลูกดูแลแม่ไม่ไหวจบชีวิต แม่ไร้คนดูแลสิ้นใจตาม ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838652)
+## สลดคาห้องพักไทจง คาดลูกดูแลแม่ไม่ไหวจบชีวิต แม่ไร้คนดูแลสิ้นใจตาม ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -1046,7 +1046,7 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 
 
 ---
-## [เจ้าสำนักบนเขาหยางหมิงซาน ถูกกล่าวหาว่าทำร้ายสาวกจนเสียชีวิต ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838651)
+## เจ้าสำนักบนเขาหยางหมิงซาน ถูกกล่าวหาว่าทำร้ายสาวกจนเสียชีวิต ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -1066,7 +1066,7 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 
 
 ---
-## [8 บิ๊กเทคเตือน! เร่งใช้ระบบเข้ารหัสต้านควอนตัม ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838650)
+## 8 บิ๊กเทคเตือน! เร่งใช้ระบบเข้ารหัสต้านควอนตัม ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -1088,7 +1088,7 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 
 
 ---
-## [อุณหภูมิสวิง เตือนผู้ป่วยเบาหวาน-ความดัน-ไขมัน ระวังโรคหลอดเลือดสมอง ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838649)
+## อุณหภูมิสวิง เตือนผู้ป่วยเบาหวาน-ความดัน-ไขมัน ระวังโรคหลอดเลือดสมอง ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -1104,7 +1104,7 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 
 
 ---
-## [聾人聯盟提四大訴求 呼籲落實聾人人權 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838648)
+## 聾人聯盟提四大訴求 呼籲落實聾人人權 ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -1130,7 +1130,7 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 
 
 ---
-## [Tragedi PJP di Taichung, ibu+anak ditemukan tewas di rumah setelah berhari-hari ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838647)
+## Tragedi PJP di Taichung, ibu+anak ditemukan tewas di rumah setelah berhari-hari ｜ 公視新聞 PNN
 
 *2026-12-04*
 
@@ -1142,7 +1142,7 @@ Tragedi yang terjadi di sebuah komunitas di Taichung ini terkuak saat pengelola 
 
 
 ---
-## [Ketua organisasi keagamaan di Yangminshan dituduh siksa umat hingga tewas ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838646)
+## Ketua organisasi keagamaan di Yangminshan dituduh siksa umat hingga tewas ｜ 公視新聞 PNN
 
 *2026-12-04*
 
