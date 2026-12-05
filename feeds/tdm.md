@@ -4,8 +4,30 @@
 - 授權條款：版權屬澳門廣播電視股份有限公司（TDM） and the public
 - 轉載條件：TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 23:32 UTC
+- 最新文章時間：2026-12-06 06:39 UTC
 
+## 澳門國際馬拉松清晨6時開跑
+
+*2026-12-06｜澳廣視 TDM（澳門廣播電視）*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2fca7d32d34c79a775a25e3f4804c24c.jpg&q=60)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F09f0d9c3881140594c78a9568f6d9556.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5b91cf58cfc3e7ce18e048caf55037d1.jpg&q=65)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feb676a3271cd90b90e1092fb73ffdc6c.jpg&q=75)
+
+(澳門電台消息) 第 45屆澳門國際馬拉松清晨 6時在氹仔奧林匹克體育中心運動場開跑，文化體育局局長梁惠敏等人主持起跑儀式。
+
+今屆 3項比賽全馬、半馬和迷馬，有來自 53個國家和地區共 1.2萬人參與，其中在全馬項目，賽事紀錄保持者兼上屆男子組冠軍、肯尼亞跑手杰志釗和爭取衛冕女子組冠軍、埃塞俄比亞的辛妮等多名跑手來澳角逐。
+
+今屆路線繼續途經嘉樂庇總督大橋、世遺景點媽閣廟及西灣大橋等。賽事期間路氹多處道路、澳門中南區至科學館一帶賽道範圍及周邊道路臨時交管，多條巴士路線需臨時改道及調整停靠站點。 (潘幸暉  梁舒婷)
+
+> 原文出處：[澳門國際馬拉松清晨6時開跑](https://www.tdm.com.mo/zh-hant/news/1269720)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
+
+
+---
 ## 澳門“一國兩制”歐洲巡展於比利時舉行
 
 *2026-12-05｜澳廣視 TDM（澳門廣播電視）*
@@ -35,30 +57,6 @@
 治安警指，數據顯示日均入境旅客11.8萬人次，按年錄得約8.3%的升幅，預料將突破歷史最高紀錄。為應對通關客流持續上升，當局持續加強與本澳、內地及香港相關部門協作，推進智能化口岸建設及系統升級，研究擴展便利通關措施，並將人流預測預警系統推展至橫琴口岸。踏入12月，澳門將迎來多個重要節慶，預料各口岸將出現出入境高峰，會提前部署落實各項應對預案，保障節慶期間通關安全順暢。
 
 > 原文出處：[本年度累計訪澳旅客破4千萬人次](https://www.tdm.com.mo/zh-hant/news/1269573)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
-
-
----
-## 今年訪澳旅客已4007萬人次  創歷史新高
-
-*2026-12-05｜澳廣視 TDM（澳門廣播電視）*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff460353037bc30e02d64edc7d63f67c0.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F35b7a87cfc90e1312a864f2784e907b7.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feeee15bbe13550a3246b1c17b0016ace.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fde2ad3cd8b78b05f104eea5aa06c63b9.jpg&q=75)
-
-(澳門電台消息) 今年(2026年)訪澳旅客已突破 4,000萬人次，較去年提前 26天；日均入境旅客累 計11.8萬人次，按年升約 8.3%。治安警表示，截至 12月 5日下午 5時，今年至今訪澳旅客總量已達到 4,007萬人次，超過去年 4,006萬人次訪澳旅客的歷史最高紀錄。
-
-治安警表示，受惠國家惠澳政策持續落地及大型盛事活動接連舉辦，訪澳旅客數量持續上升。本澳本月(12月)將迎來回歸紀念日、聖誕節及除夕等重要節慶，預料各口岸將出現出入境客流高峰，警方會提前周密部署，落實各項應對預案，保障節慶期間通關安全順暢。
-
-當局又稱，將持續加強與本澳、內地及香港相關部門協作，推進智能化口岸建設及系統升級，研究擴展便利通關措施，並將人流預測預警系統推展至橫琴口岸，確保通關安全有序。 (謝娜娜  黃翠婷)
-
-註: 此稿 23:51更新內容
-
-> 原文出處：[今年訪澳旅客已4007萬人次  創歷史新高](https://www.tdm.com.mo/zh-hant/news/1269558)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
 
 
 ---
@@ -137,6 +135,26 @@
 《澳門講場特派員》是由澳廣視中文電台新聞及資訊節目科製作的網上短視頻或圖文的節目。我們的特派員會跟進了解《澳門講場》聽眾反映的問題，採訪真情實況。歡迎大家透過澳廣視網站電台節目《澳門講場》網上重溫、澳廣視Facebook專頁、TDM 微信公眾號，以及訂閱TDM YouTube頻道收看短視頻節目。
 
 > 原文出處：[《澳門講場特派員》2026年11月30日](https://www.tdm.com.mo/zh-hant/news/1267488)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
+
+
+---
+## 俄核動力破冰船“列寧格勒”號下水
+
+*2026-12-06｜澳廣視 TDM（澳門廣播電視）*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6c5ed1969d95cad8abeb580e669cd7ea.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5a5f6c1f5c661f0fcf9bc3f385a9ce5d.jpg&q=75)
+
+(澳門電台消息) 俄羅斯核動力破冰船“列寧格勒”號下水。
+
+下水儀式在聖彼得堡波羅的海造船廠舉行，由總統普京發出下水指令。他指出，俄羅斯依靠自身技術建造強大的現代化船舶，未來幾年將在北極地區改造城鎮、修建跨北極運輸走廊及工業物流中心。
+
+“列寧格勒”是目前全球動力最強的破冰船，2024年初開始建造，主要任務是開發北方航道的運輸潛力。克里姆林宮稱，“列寧格勒”下水後仍要開展完工、繫泊和海試程序，再正式加入核動力破冰船隊。
+
+俄羅斯現有 45艘破冰船服役，當中核動力佔 8艘，另有 2艘核動力破冰船正建造。 (梁舒婷  何嘉敏)
+
+> 原文出處：[俄核動力破冰船“列寧格勒”號下水](https://www.tdm.com.mo/zh-hant/news/1269723)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
 
 
 ---
@@ -928,6 +946,30 @@
 
 
 ---
+## 今年訪澳旅客已4007萬人次  創歷史新高
+
+*2026-12-05｜澳廣視 TDM（澳門廣播電視）*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff460353037bc30e02d64edc7d63f67c0.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F35b7a87cfc90e1312a864f2784e907b7.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feeee15bbe13550a3246b1c17b0016ace.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fde2ad3cd8b78b05f104eea5aa06c63b9.jpg&q=75)
+
+(澳門電台消息) 今年(2026年)訪澳旅客已突破 4,000萬人次，較去年提前 26天；日均入境旅客累 計11.8萬人次，按年升約 8.3%。治安警表示，截至 12月 5日下午 5時，今年至今訪澳旅客總量已達到 4,007萬人次，超過去年 4,006萬人次訪澳旅客的歷史最高紀錄。
+
+治安警表示，受惠國家惠澳政策持續落地及大型盛事活動接連舉辦，訪澳旅客數量持續上升。本澳本月(12月)將迎來回歸紀念日、聖誕節及除夕等重要節慶，預料各口岸將出現出入境客流高峰，警方會提前周密部署，落實各項應對預案，保障節慶期間通關安全順暢。
+
+當局又稱，將持續加強與本澳、內地及香港相關部門協作，推進智能化口岸建設及系統升級，研究擴展便利通關措施，並將人流預測預警系統推展至橫琴口岸，確保通關安全有序。 (謝娜娜  黃翠婷)
+
+註: 此稿 23:51更新內容
+
+> 原文出處：[今年訪澳旅客已4007萬人次  創歷史新高](https://www.tdm.com.mo/zh-hant/news/1269558)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
+
+
+---
 ## 解放軍3主戰艦抵珠海將展示裝備
 
 *2026-12-05｜澳廣視 TDM（澳門廣播電視）*
@@ -945,43 +987,3 @@
 珠海航展下週一 (7日) 起一連 7天舉辦。新華社報道，將展示包括空軍殲-35A、殲-20A、新一代軍用大型運輸機運-20B等。(何嘉敏  鄭家賜)
 
 > 原文出處：[解放軍3主戰艦抵珠海將展示裝備](https://www.tdm.com.mo/zh-hant/news/1269552)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
-
-
----
-## 國際馬拉松嘉年華一連2日舉行
-
-*2026-12-05｜澳廣視 TDM（澳門廣播電視）*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ba0e9cd526deb2041a7f3bd01e8ef96.jpg&q=70)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3cb9c3ea1f75dda84446cd4ebacf6296.jpg&q=65)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc17967ee59dfd2086f7f842ca12a6d76.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F48b3d2a7d0a218d74a5d1986fcb5e011.jpg&q=70)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff3a63d90b9c70f8590cd39cf8fca68f3.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe8f0d70b8a0e75ae16c3150cd9ded9d3.jpg&q=75)
-
-(澳門電台消息) 2026年澳門國際馬拉松明日(6日)清晨開鑼，延伸活動之一國際馬拉松嘉年華今日( 5日)起一連 2天在百老滙美食街舉行，文化體育局副局長李詩靈等主持開幕儀式。
-
-活動設有主題打卡位、攤位遊戲和表演等，吸引不少參加馬拉松的跑手和市民旅客到場。市民張小姐第 2次參賽，領取號碼布號到場參與嘉年華，認為現場氛圍可提升選手活動參與感，指出賽道途經本澳 2條跨海大橋可觀賞日出，期望能安全完賽並參與更多大眾活動同樂；旅客梅小姐則是首次來澳參賽，亦趁機來澳旅遊 2天，認為天氣漸涼，期待正賽可刷新個人最佳紀錄。
-
-活動亦設有不少馬拉松聯乘文創商品，本澳商戶何小姐認為嘉年華人流較預期更多，形容喜出望外，今次亦因應馬拉松特意設計主題產品，備足貨源期望能全數售罄。 (潘幸暉  雷翠雲)
-
-> 原文出處：[國際馬拉松嘉年華一連2日舉行](https://www.tdm.com.mo/zh-hant/news/1269546)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
-
-
----
-## 閩隧道致命火災  棄車逃生拖頭司機被控制
-
-*2026-12-05｜澳廣視 TDM（澳門廣播電視）*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faa2792859f7eb6c436ceb5958d30c51a.jpg&q=75)
-
-(澳門電台消息) 福建寧德市吉坑隧道的火災造成 26人喪生。省政府經初步核查，載有編織袋的拖頭貨車輪胎起火，司機隨即駕駛車頭自行逃生，將起火的拖架留在隧道內，他目前已被控制。
-
-事發於午夜 12時許，新華社報道，起火貨車距離隧道出口約 600米，車上編織袋燃燒速度快，短時間內產生大量濃煙。貨車後方有 2輛大巴，共載有 80人，事故遇難者主要是其中 1輛大巴的乘客。當局正有序開展道路交通管制、事故調查等善後工作。 (何嘉敏  歐婉姍)
-
-> 原文出處：[閩隧道致命火災  棄車逃生拖頭司機被控制](https://www.tdm.com.mo/zh-hant/news/1269543)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public

@@ -100,7 +100,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 5 December 2026 12:21 pm
 
-Updated 20 hrs ago, 12:26 pm
+Updated 22 hrs ago, 12:26 pm
 
 澳洲動物福利組織「Humane World for Animals Australia」周六（12 月 5 日）發表最新報告指出，2021 年至 2025 年間，全澳各州合共發出近 1,150 萬個批准殺害本土動物的許可證。
 
@@ -197,46 +197,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[Woolworths 遭黑客入侵 1,400 萬顧客私隱恐外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-my-rewards-hack-scam/e1psmuzk8)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
-
-
----
-## 維州新政府公布內閣名單 再有華裔議員任廳長
-
-*2026-12-03*
-
-維州兩黨聯盟政府在取得壓倒性勝利後，公布內閣名單，多位資深成員被委以重任，也有一些新面孔。
-
-![Woman speaks at a lectern during a press conference, with a man standing behind and Australian flags displayed on either side against a dark backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F3dc063d%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4435x2495%2B36%2B460%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F0a%252F9d%252F98ac3b71469d9c596f56096c9924%252F20261201194860701295-original.jpg%26imwidth%3D1280&q=75)
-
-Published 3 December 2026 5:20 pm
-
-By David Smith , Koma Cheng
-
-新上任的兩黨聯盟政府勝出維州選舉五天後，公布內閣名單。新州長威爾遜 (Jess Wilson) 罕有地兼任財政廳長這一要職，國家黨領袖、副州長奧布萊恩 (Danny O'Brien) 兼任道路廳長，主要處理道路坑洞問題。
-
-曾兩次出任反對黨領袖、輸掉選舉的前黨魁馬仲佳 (Matthew Guy)，獲委任為運輸廳長。另一位前黨魁、去年底被威爾遜取代的巴廷 (Brad Battin)，獲警察及緊急服務廳長一職。
-
-自由黨副黨魁索斯威克 (David Southwick) 身兼多職，除了擔任貿易及投資廳長，還負責體育、旅遊、重大活動和墨爾本市區事務。
-
-大部份內閣成員維持影子內閣時期的職務，以下為完整名單：
-
-維州綠黨桑德爾確認在澳洲全國政壇史上，第一次成為反對黨，她本人成為維州反對黨領袖。該黨贏得了 8 個下議院議席，在選舉中獲得 14.5% 首選票。
-
-桑德爾表示，優先事項是阻止新政府廢除與原住民簽署的歷史性條約、阻止政府將公共產業私有化。「綠黨實際上要做，是提出一個大膽、積極的願景，政府可以而應該是甚麼樣子；一個為人民服務，而不是為利益服務，並以關懷和同情為核心的政府。」
-
-她表示待點票完全結束後，再確定影子內閣名單。「實際上，我們這裡有些同僚的處境岌岌可危，有些席位最終可能不在綠黨手中。」
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[維州新政府公布內閣名單 再有華裔議員任廳長](https://www.sbs.com.au/language/chinese/zh-hant/article/jess-wilson-victoria-ministry-opposition-greens-full-list/ma52jirre)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -759,6 +719,46 @@ Published 5 December 2026 10:00 am
 Share this with family and friends
 
 > 原文出處：[全澳多地本周末将持续出现高温天气](https://www.sbs.com.au/language/chinese/zh-hans/article/heat-wave-to-persist-across-many-parts-of-australia-this-weekend/73qrnvnv1)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
+
+
+---
+## 維州新政府公布內閣名單 再有華裔議員任廳長
+
+*2026-12-03*
+
+維州兩黨聯盟政府在取得壓倒性勝利後，公布內閣名單，多位資深成員被委以重任，也有一些新面孔。
+
+![Woman speaks at a lectern during a press conference, with a man standing behind and Australian flags displayed on either side against a dark backdrop.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F3dc063d%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4435x2495%2B36%2B460%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F0a%252F9d%252F98ac3b71469d9c596f56096c9924%252F20261201194860701295-original.jpg%26imwidth%3D1280&q=75)
+
+Published 3 December 2026 5:20 pm
+
+By David Smith , Koma Cheng
+
+新上任的兩黨聯盟政府勝出維州選舉五天後，公布內閣名單。新州長威爾遜 (Jess Wilson) 罕有地兼任財政廳長這一要職，國家黨領袖、副州長奧布萊恩 (Danny O'Brien) 兼任道路廳長，主要處理道路坑洞問題。
+
+曾兩次出任反對黨領袖、輸掉選舉的前黨魁馬仲佳 (Matthew Guy)，獲委任為運輸廳長。另一位前黨魁、去年底被威爾遜取代的巴廷 (Brad Battin)，獲警察及緊急服務廳長一職。
+
+自由黨副黨魁索斯威克 (David Southwick) 身兼多職，除了擔任貿易及投資廳長，還負責體育、旅遊、重大活動和墨爾本市區事務。
+
+大部份內閣成員維持影子內閣時期的職務，以下為完整名單：
+
+維州綠黨桑德爾確認在澳洲全國政壇史上，第一次成為反對黨，她本人成為維州反對黨領袖。該黨贏得了 8 個下議院議席，在選舉中獲得 14.5% 首選票。
+
+桑德爾表示，優先事項是阻止新政府廢除與原住民簽署的歷史性條約、阻止政府將公共產業私有化。「綠黨實際上要做，是提出一個大膽、積極的願景，政府可以而應該是甚麼樣子；一個為人民服務，而不是為利益服務，並以關懷和同情為核心的政府。」
+
+她表示待點票完全結束後，再確定影子內閣名單。「實際上，我們這裡有些同僚的處境岌岌可危，有些席位最終可能不在綠黨手中。」
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[維州新政府公布內閣名單 再有華裔議員任廳長](https://www.sbs.com.au/language/chinese/zh-hant/article/jess-wilson-victoria-ministry-opposition-greens-full-list/ma52jirre)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
