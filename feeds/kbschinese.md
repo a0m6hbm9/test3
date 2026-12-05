@@ -4,7 +4,7 @@
 - 授權條款：版權屬韓國廣播公司（KBS）
 - 轉載條件：KBS 依韓國《廣播法》由收視費及政府出資資助；須註明出處 KBS World 並附原文連結。
 - 公帑資助聲明：KBS 由韓國國民收視費（公帑性質）資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-04 17:22 UTC
+- 產生時間：2026-12-05 00:14 UTC
 
 ## [12月4日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91454)
 
@@ -123,3 +123,13 @@
 《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
 
 > 原文出處：[金正恩热情款待访北俄罗斯代表团 俄北关系持续深化](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91372)｜授權：版權屬韓國廣播公司（KBS）
+
+
+---
+## [11月27日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91383)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+> 原文出處：[11月27日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91383)｜授權：版權屬韓國廣播公司（KBS）
