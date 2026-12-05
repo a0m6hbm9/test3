@@ -8,7 +8,7 @@
 
 ## [調查：越來越多非洲年輕人欲赴中國留學就業](https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-05｜https://www.facebook.com/bbcworldservice/*
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
 
@@ -27,12 +27,6 @@
 「這有力地反映出全球機遇的版圖正在如何改變。」《非洲青年調查》的創辦人及委託人伊沃·伊奇科維茨（Ivor Ichikowitz）說。
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
@@ -106,7 +100,7 @@
 ---
 ## [香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生](https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-04｜https://www.facebook.com/bbcworldservice/*
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
@@ -129,12 +123,6 @@
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fc47d%2Flive%2F70195000-efa7-11f1-99b6-a35a62fa4264.png.webp&q=75)
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
@@ -190,7 +178,7 @@
 ---
 ## [黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴](https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-04｜https://www.facebook.com/bbcworldservice/*
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F406d%2Flive%2F55a619e0-efa4-11f1-b120-bf9a001014d4.jpg.webp&q=75)
 
@@ -212,21 +200,13 @@
 
 法官以13年監禁作為量刑起點，但由於黃之鋒認罪答辯及求情，將量刑起點下調三年，判處監禁10年刑期。該刑期中有2個月2日與「47人案」尚餘刑期同期執行。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
-
 > 原文出處：[黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴](https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）
 
 
 ---
 ## [中國提新規 擬限制人類與機器人建立情感關係](https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-04｜https://www.facebook.com/bbcworldservice/*
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F412f%2Flive%2F58e4c990-ef35-11f1-a793-e34931e6e386.jpg.webp&q=75)
 
@@ -245,14 +225,6 @@
 這款外貌年輕、與真人等身的人形機器人同時推出女性和男性版本，買家甚至可以自行訂製外觀。
 
 有人擔憂，這款人形機器人以及其他公司推出的類似產品，最終可能取代現實生活中的親密關係。然而，工信部提出的方案（將進行公眾諮詢），旨在規範用於日常及非親密互動的機器人。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 工信部表示，人形機器人正「快速」進入中國家庭，在長者照護、醫療需求及兒童看護等方面提供協助。
 
@@ -278,7 +250,7 @@
 ---
 ## [黃仁勳在聽證會承認「晶片被走私到中國」](https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-04｜https://www.facebook.com/bbcworldservice/*
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F512xn%2Fp0pr9c15.jpg.webp&q=75)
 
@@ -297,14 +269,6 @@ Nvidia（輝達；英偉達）執行長黃仁勳在美國國會聽證會上，�
 他在婚外情曝光後曾辭去執行長一職，但離任僅11天便恢復原職。
 
 黃仁勳承認婚外情，向議員表示他與她有過性關係，但否認向她透露敏感資訊，也否認知道她是中國間諜。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 被問及是否相信與黃樂有關聯的公司Megaspeed曾向中國企業轉移晶片時，黃仁勳回答：「根據我們的調查，我們沒有發現證據顯示這些指控屬實。」
 
@@ -370,7 +334,7 @@ Nvidia（輝達；英偉達）執行長黃仁勳在美國國會聽證會上，�
 ---
 ## [在太空建造AI數據中心：更環保的方案還是高風險的實驗？](https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-04｜https://www.facebook.com/bbcworldservice/*
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F10c1%2Flive%2Faae019f0-ee6f-11f1-a094-5fdc692f3e33.png.webp&q=75)
 
@@ -391,14 +355,6 @@ Nvidia（輝達；英偉達）執行長黃仁勳在美國國會聽證會上，�
 這些數據中心運作時需要消耗大量電力，不僅推高碳排放，也可能對當地電網造成壓力。它們還需要大量用水來冷卻設備，引發外界擔憂，部分地區可能因此出現缺水問題。
 
 SpaceX等公司認為，在太空設置數據中心是兼具成本效益和能源效率的替代方案，因為它們可以直接利用陽光取得能源，而不必依賴電網，也無需與地球上的其他用途爭奪土地和水資源。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 然而，大多數專家表示，太空軌道數據中心是否具有環保效益，仍遠未得到證實。
 
@@ -494,7 +450,7 @@ SpaceX表示，希望在明年發射Starmind計劃的首顆衛星。根據美國
 ---
 ## [今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高](https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-04｜https://www.facebook.com/bbcworldservice/*
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fb2c1%2Flive%2Ff7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg.webp&q=75)
 
@@ -513,14 +469,6 @@ SpaceX表示，希望在明年發射Starmind計劃的首顆衛星。根據美國
 她告訴BBC新聞：「這完全超出了以往的紀錄範圍。」
 
 在英國，厄爾尼諾現象的影響並不明確，但可能增加冬季中後期出現寒冷、乾燥天氣的機率。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 科學家衡量厄爾尼諾現象強度的主要方法之一，是監測熱帶太平洋中部和東部大片海域的海面溫度。
 
@@ -582,7 +530,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 ---
 ## [中國男子將一位日本女子推落東京鐵軌，將被控謀殺](https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-03｜https://www.facebook.com/bbcworldservice/*
+*2026-12-03*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
@@ -599,12 +547,6 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 根據當地傳媒報道，張雨軒向調查人員表示，他「想死，但……不想感受痛苦」，因此決定犯下一宗嚴重罪行。
 
 他向調查人員表示，自己特意選擇了一個沒有月台幕門的車站，並鎖定一名身高比自己矮的女性作為目標，因為她較不可能反抗。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
@@ -634,7 +576,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 ---
 ## [Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭](https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-01｜https://www.facebook.com/bbcworldservice/*
+*2026-12-01*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fb583%2Flive%2Fba079dc0-ecf5-11f1-a094-5fdc692f3e33.png.webp&q=75)
 
@@ -656,19 +598,11 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 但隨著時間推移，其高端微晶片——稱為圖形處理單元（GPUs）——在更多產業找到用途，從機器人到自駕車，公司也因此擴張。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
 2011年11月底，輝達市值為90億美元，但到2018年已攀升至1000億美元，2021年達到8000億美元。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Ff01d%2Flive%2F0ef4c1d0-eeec-11f1-99b6-a35a62fa4264.png.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.files.bbci.co.uk%2Fws%2Fsimorgh-assets%2Fpublic%2Fimages%2Ficons%2Fchevron-forward.svg&q=75)
 
 然而，該公司的成長在2022年急劇加速，這發生在OpenAI的ChatGPT推出，以及其他生成式AI聊天機器人隨後出現之後。
 
@@ -716,7 +650,7 @@ BBC科技記者柔伊·克萊因曼（Zoe Kleinman）說：沒有人是不可取
 ---
 ## [中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治](https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-03｜https://www.facebook.com/bbcworldservice/*
+*2026-12-03*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
 
@@ -733,14 +667,6 @@ BBC科技記者柔伊·克萊因曼（Zoe Kleinman）說：沒有人是不可取
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -806,7 +732,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 ---
 ## [中餐獲聯合國教科文組織非物質文化遺產地位](https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-03｜https://www.facebook.com/bbcworldservice/*
+*2026-12-03*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F4e62%2Flive%2F0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg.webp&q=75)
 
@@ -825,12 +751,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 中國為此次申報提交的名錄更詳細說明了何謂中國菜，列出了大量地域性的烹調技法和飲食傳統，反映出中國多元社群的特色。
 
 其中包括製作山西風味月餅、西安湯包和蘭州牛肉麵的技藝，以及泥鰍捕、冬季捕魚和「徐州伏羊食俗」等飲食實踐。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
@@ -856,7 +776,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 ---
 ## [俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損](https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-03｜https://www.facebook.com/bbcworldservice/*
+*2026-12-03*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F512xn%2Fp0pr2wml.jpg.webp&q=75)
 
@@ -875,12 +795,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 烏克蘭內政部長伊萬·維希夫斯基（Ivan Vyhivskyi）表示，全國各地共有超過90人受傷。據烏克蘭國家緊急服務局指出，其中50人位於基輔。
 
 俄羅斯總統普京（Vladimir Putin）於2022年2月對烏克蘭發動全面入侵，迄今已拒絕了基輔及其歐洲盟友提出的所有停火建議。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
@@ -964,7 +878,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 ---
 ## [股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富](https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-02｜https://www.facebook.com/bbcworldservice/*
+*2026-12-02*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F512xn%2Fp0pqylbd.jpg.webp&q=75)
 
@@ -985,12 +899,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F2056%2Flive%2Fa85d3de0-ede6-11f1-8f7f-9f802976b4bc.jpg.webp&q=75)
 
 巴菲特發展出自己的經營方式，專注於長期投資、「價值投資」，並避開快速買賣股票——他稱之為「投機」。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
@@ -1060,8 +968,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 「很多人唱歌比我好得多，」他總是說，「我只是比大多數人更會賺錢。」
 
-此文包含Google YouTube提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。  您可能在給予許可前希望閲讀Google YouTube 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
-
 傑弗里·羅戈（Geoffrey Rogow）BBC Studios執行編輯
 
 巴菲特（Warren Buffett）曾打電話給我，請求幫忙。
@@ -1094,7 +1000,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 ---
 ## [美國國會議員如何拷問黃仁勳？](https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-04｜https://www.facebook.com/bbcworldservice/*
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_zhongwen%2Fce8d%2Flive%2F0b88c220-efbf-11f1-a094-5fdc692f3e33.jpg&q=75)
 
@@ -1106,7 +1012,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 ---
 ## [BBC記者如何跟隨普京報導中美俄峰會](https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-02｜https://www.facebook.com/bbcworldservice/*
+*2026-12-02*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_zhongwen%2F1755%2Flive%2F4b0ce680-ee5a-11f1-a094-5fdc692f3e33.jpg&q=75)
 
@@ -1120,7 +1026,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 ---
 ## [台灣「九合一」選舉落幕 誰才是真贏家？](https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-29｜https://www.facebook.com/bbcworldservice/*
+*2026-11-29*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_zhongwen%2F89d7%2Flive%2Fa4b893e0-ebf9-11f1-a094-5fdc692f3e33.jpg&q=75)
 
@@ -1138,7 +1044,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 ---
 ## [台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長](https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-28｜https://www.facebook.com/bbcworldservice/*
+*2026-11-28*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_zhongwen%2Ff984%2Flive%2F872c4910-eb55-11f1-a094-5fdc692f3e33.jpg&q=75)
 
@@ -1154,7 +1060,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 ---
 ## [香港宏福苑大火一週年：災後餘生，家在何方？](https://www.bbc.com/zhongwen/articles/cqvg261dkxp7o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-24｜https://www.facebook.com/bbcworldservice/*
+*2026-11-24*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1200%2Fbranded_zhongwen%2F0dd6%2Flive%2F7bfeb2f0-e860-11f1-99b6-a35a62fa4264.jpg&q=75)
 
@@ -1174,7 +1080,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 ---
 ## [美國國防部稱中國測試新型太空武器，可擊中衛星](https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-02｜https://www.facebook.com/bbcworldservice/*
+*2026-12-02*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fae7e%2Flive%2Fb483fd50-edf7-11f1-a33e-c34faf513a6e.jpg.webp&q=75)
 
@@ -1193,14 +1099,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 週二被問及中國這次太空武器測試時，美國總統特朗普表示，美方正在「關注」此事，並補充稱：「我們也在太空測試很多東西。」
 
 今年9月，美國首次公開承認曾測試太空武器。美國空軍部長（Secretary of the Air Force）特洛伊·梅因克（Troy Meink）當時表示，這種「軌道武器」（on-orbit weapon）是保護美軍部隊免受敵對行動威脅所必需的。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 中國當時回應稱，應警惕在太空展開「軍備競賽」。
 
@@ -1222,7 +1120,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 ---
 ## [黃仁勳復職：英偉達風波如何暴露亞洲押注AI的風險](https://www.bbc.com/zhongwen/articles/cq62p0n4er0wo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-27｜https://www.facebook.com/bbcworldservice/*
+*2026-11-27*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F512xn%2Fp0pq5clf.jpg.webp&q=75)
 
@@ -1241,14 +1139,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 這些因素令英偉達在AI生態系統的多個層面都佔據核心地位。
 
 首先，英偉達通過外包晶片生產，無需投入大量資金興建自己的工廠，從而得以迅速擴張。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 它的大部分晶片都交由台灣晶片製造巨頭台積電生產。
 
@@ -1326,7 +1216,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 ---
 ## [中美俄「三巨頭」坐在了一起，世界正滑向大國共管嗎？](https://www.bbc.com/zhongwen/articles/cvglr9r243x6o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-19｜https://www.facebook.com/bbcworldservice/*
+*2026-11-19*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Face6%2Flive%2F728fbf50-e353-11f1-acd4-25eaaa5def63.jpg.webp&q=75)
 
@@ -1343,12 +1233,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 但這場會晤也引發了一些擔憂。烏克蘭總統澤連斯基（Volodymyr Zelensky）上個月公開表示：「我們絕不希望看到局面演變成某種『雅爾塔2.0、3.0或4.0』，導致勢力範圍的重新劃分。」日本和韓國的外交官據報也表達了擔憂。
 
 那麼，在全球貿易保護主義升溫、地緣政治競爭加劇之際，深圳究竟會見證一場凝聚亞太共識的多邊峰會，還是淪為三個大國重新劃定權力邊界的博弈場？
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
@@ -1468,7 +1352,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 ---
 ## [分析：APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利](https://www.bbc.com/zhongwen/articles/cq702kdw845ro/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-22｜https://www.facebook.com/bbcworldservice/*
+*2026-11-22*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fddd1%2Flive%2F5f0eea10-e339-11f1-9479-d17d3e98c29d.jpg.webp&q=75)
 
@@ -1482,19 +1366,9 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 「我們看到此類例子，包括孤立我國俄羅斯的企圖失敗，我國正面臨前所未有的制裁壓力，」普京在亞太經濟合作會議（APEC）商業論壇上表示。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.files.bbci.co.uk%2Fws%2Fsimorgh-assets%2Fpublic%2Fimages%2Ficons%2Fchevron-forward.svg&q=75)
-
 但克里姆林宮表示，深圳的「壓軸」活動是普京與習近平、特朗普的三方會談。這讓他得以扮演全球政治家角色，即便俄羅斯軍隊仍在持續砲轟烏克蘭城鎮，克里姆林宮也持續拒絕無條件、全面停火的想法。
 
 一場短暫會談不太可能重塑世界。但重點在於「畫面」——那張照片、那次合影機會：三位領導人、三大強權，討論重大議題。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 某種程度上，普京將利用這場會談向全世界寄出一張「假期明信片」。不是寫「希望你也在這裡」，而是簽上：「看：我就在這裡。」
 
@@ -1503,8 +1377,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 特朗普表明，在深圳討論他「最感興趣的話題」——烏克蘭戰爭。
 
 克里姆林宮則歡迎在沒有烏克蘭官員或歐洲領導人在場的情況下，向特朗普與習近平陳述己方立場。
-
-此文包含Google YouTube提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。  您可能在給予許可前希望閲讀Google YouTube 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
 上個月，烏克蘭總統弗拉基米爾·澤連斯基（Volodymyr Zelensky 澤倫斯基）對此表達擔憂，認為普京-特朗普-習近平會談可能類似1945年的雅爾塔會議（Yalta Conference）。
 
@@ -1530,7 +1402,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 ---
 ## [中美能源大戰，如何影響你的帳單？](https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-12｜https://www.facebook.com/bbcworldservice/*
+*2026-11-12*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Ff941%2Flive%2Fbbd385b0-dc42-11f1-a701-fddedf244c16.jpg.webp&q=75)
 
@@ -1550,14 +1422,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 本週，各國領袖在土耳其安塔利亞（Antalya）出席聯合國氣候峰會COP31之際，全球各地都在面對同樣的矛盾。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
-
 能源和氣候政策已成為兩大能源超級大國競爭的前線，而其他國家則夾在其中。
 
 美國押注於化石燃料，持續開採創紀錄數量的石油和天然氣，並推動盟友購買相關能源產品。
@@ -1569,8 +1433,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 英國目前近四分之一進口天然氣來自美國，而大量潔淨能源設備則依賴中國供應，因此正同時受到兩種路線的牽引。
 
 那麼，英國將會選擇哪一條道路？是否存在折衷方案？而這一切又將如何影響民眾的能源開支？
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.files.bbci.co.uk%2Fws%2Fsimorgh-assets%2Fpublic%2Fimages%2Ficons%2Fchevron-forward.svg&q=75)
 
 位於蘇格蘭因弗內斯（Inverness；延文禮士）附近莫瑞灣（Moray Firth）沿岸的懷特尼斯角（Whiteness Head），有一道由沙洲和沙丘組成、向海延伸的狹長地帶。
 
@@ -1708,7 +1570,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 ---
 ## [香港宏福苑大火一年後：居民受壓、媒體噤聲，為何悼念也變得小心翼翼？](https://www.bbc.com/zhongwen/articles/cw8dv46pv125o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-24｜https://www.facebook.com/bbcworldservice/*
+*2026-11-24*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fb501%2Flive%2F4704feb0-e80b-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
@@ -1726,21 +1588,11 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 遺屬的聲音能否被聽見？市民可否集體悼念？對於會否舉行官方悼念活動，政府一直未有明確表態。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
-
 至周年兩日前（周二），政務司司長陳國基表示，坊間已有悼念活動，政府不會舉辦官方活動，亦不會妨礙巿民參與合法悼念，又指留意網上有人呼籲藉機破壞，提醒市民小心選擇活動；若有破壞，政府會執法。
 
 BBC中文梳理大火發生至周年前夕的社會氛圍，遺屬與居民如何承受壓力，在前線記錄的新聞工作者又如何經歷言論空間的改變。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fb088%2Flive%2F9e410c20-e94e-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.files.bbci.co.uk%2Fws%2Fsimorgh-assets%2Fpublic%2Fimages%2Ficons%2Fchevron-forward.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F788e%2Flive%2F5dc307c0-e56b-11f1-aa65-81e09d293007.jpg.webp&q=75)
 
@@ -1932,7 +1784,7 @@ BBC中文梳理大火發生至周年前夕的社會氛圍，遺屬與居民如�
 ---
 ## [宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案](https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-25｜https://www.facebook.com/bbcworldservice/*
+*2026-11-25*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F512xn%2Fp0ppqr8t.jpg.webp&q=75)
 
@@ -1953,14 +1805,6 @@ BBC中文梳理大火發生至周年前夕的社會氛圍，遺屬與居民如�
 「到真的做完所有事，停下來的時候，我就會覺得整個人好Empty（空虛）。」
 
 有時她會拿起手機，用通訊軟件WhatsApp向丈夫的電話號碼發訊息，聊聊兒子的成績，分享與子女搭渡輪時拍到的海面。「小朋友生病的時候，又會想起，啊，如果有多一個人在就好了。」
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 Christy的丈夫在逃生時倒在樓梯間，是大火的168名遇難者之一。大火那天，她從公司趕回宏福苑，一直聯繫不上丈夫，遺憾來不及道別，事發時，兩人的女兒及兒子分別9歲和6歲。
 
@@ -2048,7 +1892,7 @@ Christy問女兒：「那你現在在哪裡？」
 ---
 ## [白紙運動四年之後，上海青年公共空間去哪兒了？](https://www.bbc.com/zhongwen/articles/cwe851kg1kj1o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-26｜https://www.facebook.com/bbcworldservice/*
+*2026-11-26*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F3706%2Flive%2F9cf86d60-e7cb-11f1-b4f7-b50a198373f6.jpg.webp&q=75)
 
@@ -2067,14 +1911,6 @@ Christy問女兒：「那你現在在哪裡？」
 多位接受BBC中文採訪的白紙親歷者、研究中國社會運動的學者不約而同地提到同一個變化：城市裡供年輕人聚集、交談的空間，以及陌生人之間建立安全連結的場所，正在一個個消失。
 
 通過親歷者們、酒吧經營者和研究社會運動的學者，BBC中文試圖記錄這些空間如何消失，以及那些連結流向了哪裡。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F66ff%2Flive%2Fcb3e5730-e7c5-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
 
@@ -2152,7 +1988,7 @@ BBC中文訪問仍在營業的酒吧老闆時，一些店主提到「白紙」�
 ---
 ## [陳吉寧被調查：「清華系」失勢、「上海跳板」失靈與政治局委員落馬創紀錄](https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-24｜https://www.facebook.com/bbcworldservice/*
+*2026-11-24*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fd057%2Flive%2F8d390820-e80d-11f1-ab42-55d8d8278025.jpg.webp&q=75)
 
@@ -2164,8 +2000,6 @@ BBC中文訪問仍在營業的酒吧老闆時，一些店主提到「白紙」�
 
 剛剛閉幕的五中全會通過了「推進全面從嚴治黨」相關決定，觀察人士普遍認為，這是習近平將「常態化高壓反腐」確立為長期治理模式的延續。而陳吉寧落馬的時點尤其敏感：距離二十一大換屆不到一年，他本是外界觀察下屆常委佈局的關鍵人物，被查前僅僅六天仍在公開調研。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.files.bbci.co.uk%2Fws%2Fsimorgh-assets%2Fpublic%2Fimages%2Ficons%2Fchevron-forward.svg&q=75)
-
 陳吉寧1964年2月生，吉林梨樹人，2022年10月當選中央政治局委員，繼而出任上海市委書記。
 
 從中國媒體公開報導所見，他最近一次公開露面是在上星期三（11月18日），會見瑞士藥企羅氏集團（Roche）董事會主席施萬（Severin Schwan）。
@@ -2173,14 +2007,6 @@ BBC中文訪問仍在營業的酒吧老闆時，一些店主提到「白紙」�
 陳吉寧在清華大學取得學士學位，1988年公派留英，其後在倫敦帝國理工學院取得博士學位。留英近十年後，他於1998年返回清華環境系任教，一路升至清華大學校長。
 
 2015年1月，他出任環境保護部黨組書記，次月接任部長，接替他的清華校長空缺由中央任命邱勇填補。 該次任命曾引起輿論爭議 。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 官方中共《人民日報》旗下雜誌《人民文摘》曾介紹，陳吉寧是一位水處理專家，曾先後介入過一些重大環境事件，包括2005年北京圓明園湖底防滲項目環評和2010年的 松花江化工原料污染 治理等。
 
@@ -2262,7 +2088,7 @@ BBC中文訪問仍在營業的酒吧老闆時，一些店主提到「白紙」�
 ---
 ## [「台灣乾爹」光環崩塌：黃仁勳事件如何震動台灣產業、政治與社會？](https://www.bbc.com/zhongwen/articles/cmn80j39wq06o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-13｜https://www.facebook.com/bbcworldservice/*
+*2026-11-13*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F06bc%2Flive%2Fb968be70-df3b-11f1-b441-2b33b063138f.jpg.webp&q=75)
 
@@ -2284,19 +2110,9 @@ BBC中文解析台灣產業、政界與社會，如何重新審視這幾年來�
 
 圖像來源， Bloomberg via Getty Images
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.files.bbci.co.uk%2Fws%2Fsimorgh-assets%2Fpublic%2Fimages%2Ficons%2Fchevron-forward.svg&q=75)
-
 輝達與台灣產業鏈的連結極深，淵源遠早於AI浪潮。
 
 科技專家林宏文在 台媒專欄 稱，輝達和台積電的合作從1990年代末就開始了，彼時輝達還是小公司，台積電也還不是今天的台積電，兩家公司一路互相成就：輝達絕大多數的GPU（Graphics Processing Unit，圖形處理單元）都由台積電製造，台積電的先進製程和CoWoS（Chip-on-Wafer-on-Substrate）先進封裝，也在輝達的訂單推動下不斷往前衝。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 到了AI時代，這條供應鏈更擴大成一整個半導體產業聚落——大廠鴻海、廣達等上百家台灣公司，讓「台灣是AI島」不再只是口號。
 
@@ -2372,7 +2188,7 @@ BBC中文解析台灣產業、政界與社會，如何重新審視這幾年來�
 ---
 ## [失去伊朗石油供應，中國小型煉油廠如何應對？](https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-27｜https://www.facebook.com/bbcworldservice/*
+*2026-11-27*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F832e%2Flive%2Fa99e84b0-e789-11f1-a094-5fdc692f3e33.png.webp&q=75)
 
@@ -2397,14 +2213,6 @@ BBC中文解析台灣產業、政界與社會，如何重新審視這幾年來�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2512,7 +2320,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 ---
 ## [朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾](https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-01｜https://www.facebook.com/bbcworldservice/*
+*2026-12-01*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fde0c%2Flive%2Fe16a33d0-e711-11f1-8eab-2f1116919fa3.jpg.webp&q=75)
 
@@ -2531,14 +2339,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 根據聯合國世界糧食計劃署的數據，超過40%的人口——近1100萬人——仍處於營養不良狀態。
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
@@ -2610,8 +2410,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 據首爾的國家安全戰略研究所（Institute for National Security Strategy）估計，這帶來約140億美元（107億英鎊）的收入。
 
-此文包含Google YouTube提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。  您可能在給予許可前希望閲讀Google YouTube 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
-
 此外，其駭客網絡也被指控參與近年多起重大網路攻擊。
 
 上個月，全球最大加密貨幣交易所幣安在一場廣泛被認為由朝鮮人策動的網路竊案中損失63億美元（47億英鎊），平壤方面予以否認。
@@ -2640,7 +2438,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 ---
 ## [從台灣的倉頡換成大陸的漢語拼音：電腦輸入法會影響下一代學習中文嗎？](https://www.bbc.com/zhongwen/articles/cxq6e216p7ylo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-20｜https://www.facebook.com/bbcworldservice/*
+*2026-11-20*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F55f3%2Flive%2Ff7ef2680-e4a8-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
@@ -2664,17 +2462,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 圖像來源， South China Morning Post via Getty Images
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.files.bbci.co.uk%2Fws%2Fsimorgh-assets%2Fpublic%2Fimages%2Ficons%2Fchevron-forward.svg&q=75)
-
 這是教育局首次在課程文件中，明確提出學生應該掌握的中文輸入法。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 早在2000年，政府就小學生的中文輸入能力訂下學習目標。 時任教育統籌局局長王永平表示 ，小一至小三學生要學習用手寫輸入；而小四至小六學生則用鍵盤輸入。
 
@@ -2814,7 +2602,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 ---
 ## [台灣地方選舉倒數：「里長」赴中接受旅遊招待為何受到關注？](https://www.bbc.com/zhongwen/articles/cm3elx8gxdn3o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-16｜https://www.facebook.com/bbcworldservice/*
+*2026-11-16*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F7e59%2Flive%2F86a92b40-d75d-11f1-b441-2b33b063138f.jpg.webp&q=75)
 
@@ -2832,21 +2620,11 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F955e%2Flive%2Fb9a397d0-e19c-11f1-902c-ad301cbf1208.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.files.bbci.co.uk%2Fws%2Fsimorgh-assets%2Fpublic%2Fimages%2Ficons%2Fchevron-forward.svg&q=75)
-
 台灣的村里制度可追溯到日治時期的保甲制度，戰後，中華民國政府沿用並逐步調整，成為地方自治最基層的一環。
 
 全台7,700位里長，每四年改選一次，沒有連任限制。村里長族群以50至69歲的中高齡男性為主，多數村里長以無黨籍身分名義參選。本屆村里長中，無黨籍當選者就占約85%。
 
 他們作為最基層的民選公職，每月有補助費5至6萬多元新台幣，負責政令宣導、社會福利、道路維護、長者照顧、防災及地方事務協調等工作。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 由於與民眾往來密切，里長長期以來被視為市長、議員等候選人的重要「樁腳」。
 
@@ -3058,7 +2836,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 ---
 ## [不只「一孕傻三年」：懷孕如何重塑母親的大腦？](https://www.bbc.com/zhongwen/articles/cm20vzqlg18yo/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-04｜https://www.facebook.com/bbcworldservice/*
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
@@ -3077,12 +2855,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 為了了解母親的大腦發生了甚麼變化，卡莫娜和其他科學家把研究重點放在大腦中由「灰質」（grey matter）構成的區域。許多高階思考、學習和記憶功能都在這些區域進行。
 
 研究顯示，大腦這個重要部分似乎會在懷孕期間萎縮。例如，卡莫娜及其同事分析了127名初為人母的女性的大腦掃描影像，發現與資訊處理、情緒及同理心有關的腦區，其灰質體積縮小了約5%。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
@@ -3170,7 +2942,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 ---
 ## [「心流」為何是幸福的關鍵？要如何進入狀態？](https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-02｜https://www.facebook.com/bbcworldservice/*
+*2026-12-02*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F8906%2Flive%2F0a7133e0-ecdb-11f1-bea7-dbdff43ac2cf.jpg.webp&q=75)
 
@@ -3192,14 +2964,6 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 
 我可以完全沉浸在尋找正確的結構、敘事與引言中。這就像拼湊拼圖的碎片。我能想到的最好描述是，我太興奮想分享所學到的東西，以至於文字從我的手指傾瀉而出。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
-
 這感覺極具回報，也讓我充滿能量。我的經驗與研究相呼應。達到心流的人更可能擁有更強的幸福感並減少憂鬱。他們也被證明更有創意，對心理健康問題更具韌性。
 
 此外，定期體驗心流與較低的倦怠水平有關。
@@ -3207,8 +2971,6 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 「進入心流、發揮個人最佳表現、做好你想做的事，然後真正專注，這是幸福最重要的關鍵之一，」荷蘭鹿特丹伊拉斯姆斯大學（Erasmus University Rotterdam）組織心理學教授迪米特里·范德林登（Dimitri van der Linden）說。
 
 這種狀態可能難以進入。幸運的是，有幾個技巧可以幫助我保持在這狀態。
-
-此文包含Google YouTube提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。  您可能在給予許可前希望閲讀Google YouTube 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
 研究顯示，要進入心流狀態，某項活動必須具有足夠的吸引力和滿足感，讓人做起來幾乎毫不費力。
 
@@ -3270,7 +3032,7 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 ---
 ## [獨自上高級餐廳，為何成為「照顧自己」的新潮流？](https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-30｜https://www.facebook.com/bbcworldservice/*
+*2026-11-30*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F73b9%2Flive%2F3a553890-ec6d-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
@@ -3293,14 +3055,6 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 來自約克郡（Yorkshire）的凱薩琳，每個月至少一次到高級餐廳獨自用餐，單次花費通常在100至200英鎊之間。
 
 她表示，許多朋友是純素或素食者，而自己則是「非常愛吃肉的人」。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 「能夠自己出門選餐廳，不必先仔細查看菜單確認是否適合他們，我覺得很不錯。」
 
@@ -3364,7 +3118,7 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 ---
 ## [避孕藥為何不再是女性的首選](https://www.bbc.com/zhongwen/articles/cjkgk463wyw0o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-12-01｜https://www.facebook.com/bbcworldservice/*
+*2026-12-01*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fca2e%2Flive%2Fd1477ea0-ec92-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
 
@@ -3381,14 +3135,6 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 我們詢問了三位英國年輕女性對避孕藥的感受，並與專家討論女性對生育控制態度的轉變。
 
 24歲的麥迪森·米德爾頓（Maddison Middleton）去年停用了複合型避孕藥。她15歲時因痛經開始服用，雖然它讓經痛變得較可控制，但隨著時間推移，麥迪森開始質疑長期服用是否對身體安全。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 她說：「純粹只是覺得一直吃這種藥不自然。」她現在使用保險套，並搭配生育追蹤應用程式。
 
@@ -3411,8 +3157,6 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 因為她的醫生認為她可能對黃體素敏感，於是今年較早時停用了避孕藥。她向記者說，改用抗憂鬱藥也有幫助，但停藥後幾天內，「我只是覺得更清醒、感覺更好……這片烏雲被掀開了」。
 
 艾爾-梅認為醫生常常「太輕易就開出避孕藥」，卻沒有討論副作用。
-
-此文包含Google YouTube提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。  您可能在給予許可前希望閲讀Google YouTube 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
 研究性與生殖健康的NHS顧問醫師內哈·帕塔克（Dr Neha Pathak）表示，全國性態度與生活方式調查（Natsal）的發現，與她在診所所見相符。
 
@@ -3496,7 +3240,7 @@ NHS指出，生育追蹤應用程式——利用體溫等測量來追蹤易孕�
 ---
 ## [小行星撞地球有解嗎？科學家揭示首次行星防禦實驗成果](https://www.bbc.com/zhongwen/articles/crvg238j0g47o/trad?at_medium=RSS&at_campaign=rss)
 
-*2026-11-27｜https://www.facebook.com/bbcworldservice/*
+*2026-11-27*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F8562%2Flive%2F1f8d5d00-e8ec-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
@@ -3515,14 +3259,6 @@ NHS指出，生育追蹤應用程式——利用體溫等測量來追蹤易孕�
 撞擊威力之大，使碎片形成一條長約1萬公里（6200英里）的尾跡，地面和太空中的望遠鏡都觀測到了這一景象。
 
 迪莫弗斯直徑約150米（500英尺）。它之所以被選為撞擊目標，部分原因是它屬於一個雙小行星系統，環繞着另一顆直徑約730米（2400英尺）、名為迪迪莫斯（Didymos）的較大小行星運行。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 這次撞擊證明，人類有能力改變較小那顆小行星的運行軌道。
 

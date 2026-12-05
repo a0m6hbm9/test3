@@ -8,9 +8,7 @@
 
 ## [雲林斗南阿丹里長選舉差1票當選　驗票出爐未翻盤 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050101.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmkn_284828652049_0.jpg&q=75)
 
@@ -18,13 +16,15 @@
 
 葉傳盛原獲375票，歐乾解有374票，雲林選委會今天告訴中央社記者，法院驗票後，原本3張無效票變有效票，葉傳盛獲2張、歐乾解只獲1張，未改變選舉結果。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 此外，雲林褒忠鄉民代表第1選舉區8人角逐4席，開票結果落選頭無黨籍褒忠鄉代候選人許銘陞獲273票，排名第4當選人無黨籍曾朝和有277票，許銘陞向法院聲請驗票，預計17日下午重新計票。
 
 台灣雲林地方法院說，雲林縣長選舉預計7日起展開驗票，而雲林斗六市長選舉中國國民黨斗六市長候選人黃尤美以27票險勝民主進步黨斗六市長候選人尹令瑛，尹令瑛聲請驗票，將在雲林縣長選舉驗票結束後開始驗票。（編輯：李明宗）1151205
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_161722015861_202611293003000000.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -34,7 +34,6 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[雲林斗南阿丹里長選舉差1票當選　驗票出爐未翻盤 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050101.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -42,9 +41,7 @@
 ---
 ## [賴總統選後整軍　策勵營助新科首長兌現政見 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050048.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社記者 葉素萍 台北5日電）九合一選舉落幕，兼任民進黨主席的總統賴清德規劃邀集選將餐敘，並為新科縣市長舉辦策勵營。黨內高層今天說，此次當選縣市長席次增加，且多數為新任首長，盼透過策勵營讓新任首長儘速上手、順利實踐政見，回應人民期待。
 
@@ -56,11 +53,13 @@
 
 至於13日餐敘，黨內人士說，主要是賴總統希望慰勞此次投入地方選舉的候選人，對象不僅限於縣市長候選人，也包括鄉鎮市長候選人。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 黨內人士說，這次選舉有不少人是在賴總統堅持各地應有人參選的情況下，放棄原有政治布局或生活安排，投入艱困選區，即使選前已知勝選不易，仍願意為黨承擔；賴總統相當重情義，希望藉由餐敘向這些候選人表達感謝。
 
 府方表示，總統預計邀請當選及未當選的候選人餐敘，除了向新任縣市首長當選人表達祝賀之外，也慰勉所有候選人的辛勞，感謝承擔責任、全力以赴，並在大選期間深入地方、傾聽民意。總統也深切期盼大家持續在各自崗位上深耕服務，回應民眾期待。（編輯：翟思嘉）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -70,7 +69,6 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[賴總統選後整軍　策勵營助新科首長兌現政見 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050048.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -78,9 +76,7 @@
 ---
 ## [人工智慧實驗室報告　揭「藍色天空」選前抹黑手法 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612040268.aspx)
 
-*2026-12-04｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-04*
 
 （中央社記者 吳書緯 台北4日電）台灣人工智慧實驗室今天發布報告，分析九合一選前匿名爆料網站「藍色天空1010」傳播途徑與協同帳號網絡，揭其運用「只影射、不明說」暗喻手法，進行高密度在地化抹黑與輿論動員，協同帳號亦出現「索羅斯資助沈伯洋」爭議留言。
 
@@ -92,11 +88,13 @@
 
 第2，台灣人工智慧實驗室說明，「藍色天空」的協同非真實行為（CIB）占比為21.29%，且主要採取「高留言、低發文」的滲透模式，641 個CIB帳號僅發布14則貼文，卻在臉書留言區留下726則留言（占當日總留言18%）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 台灣人工智慧實驗室指出，參與「藍色天空」留言的CIB帳號中，有高達35%同時出現在「索羅斯資助沈伯洋爭議」的留言群，證實了在選前最後一週，同一批選舉協同帳號部隊在多個攻防戰場之間機動轉場，交叉發動洗版攻擊。
 
 第3，台灣人工智慧實驗室談及，為了規避社群平台的審查下架，與潛在的法律追訴，操作帳號展現高度隱蔽的新型傳播手法，首先是二手轉述去連結化，以「懶人包」形式轉述爆料內容；其次為引導網友向AI提問，藉由AI模型的回答，間接揭露影射對象；再者採影視化圖卡與心理暗示，將候選人的冷處理曲解為默認心虛，強迫候選人陷入難以自證清白的泥淖。（編輯：林興盟）1151204
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -106,7 +104,6 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[人工智慧實驗室報告　揭「藍色天空」選前抹黑手法 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612040268.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -114,9 +111,7 @@
 ---
 ## [民團揭九合一選戰境外資訊操作　AI政治短影音引關注 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612040156.aspx)
 
-*2026-12-04｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1350x900_wmky_0_C20261204000061.jpg&q=75)
 
@@ -132,13 +127,15 @@
 
 台灣民主實驗室認為，AI讓操作者能大量產出每則都不一樣的內容，取代過去容易辨識的複製貼上，部分內容更打入主流媒體與政治人物的實際內容。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾宣傳）是牛津大學選出的今年度代表詞彙，現在AI影片已經重塑政治傳播的生態，混淆虛構與真實，分析8月1日至11月28日，158個創作與傳播AI政治短影音的臉書Reels帳號分析，發現高度內容協同，累積6.75億次觀看，部分帳號甚至有境外管理者，且部分帳號甚至在中國十一長假期間停止更新。
 
 馬麗昕提及，AI影片的傳播規模、影響範圍均較2025年大罷免期間擴大，也進入實際的政治場域，也有政治人物仿效AI影片的服飾或造型，顯示AI迷因已從線上社群走入實際政治場域，政治人物也清楚選民會觀看哪些AI影片。（編輯：翟思嘉）1151204
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1350x900_wmky_0_C20261204000060.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -148,7 +145,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[民團揭九合一選戰境外資訊操作　AI政治短影音引關注 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612040156.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -156,9 +152,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [花蓮縣長選舉驗票　截至中午張峻、游淑貞都有增加票數 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612040145.aspx)
 
-*2026-12-04｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1600x1200_wmkn_306641016464_0.jpg&q=75)
 
@@ -172,8 +166,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 游淑貞接受中央社記者電話採訪表示，依據律師回報進度，得知自己增加2票，有信心最終得票數與驗票前不會有太大落差，相信會給大眾公正的結果。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 游淑貞表示，從投票到重新計票程序，始終相信選委會的公正性及司法的專業守護，更相信選務人員是依法守法協助民主投票的工作任務，他們的努力跟付出不容質疑。
 
 實際增減票數，仍須以花蓮地方法院公告為主。媒體向花蓮地院詢問驗票進度，花蓮地院表示，待行政團隊討論是否對外發布新聞訊息。（編輯：龍柏安）1151204
@@ -184,6 +176,10 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F900x1200_wmkn_0_C20261204003004.jpg&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
@@ -192,7 +188,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[花蓮縣長選舉驗票　截至中午張峻、游淑貞都有增加票數 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612040145.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -200,9 +195,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [學者：九合一藍綠勢均力敵　人口大縣成2028選戰關鍵 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612040120.aspx)
 
-*2026-12-04｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F2000x2000_wmkn_92191351245231_0.jpg&q=75)
 
@@ -218,8 +211,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 從中國角度分析，廖小娟指出，1979年「告台灣同胞書」曾提出「寄希望於1700萬台灣人民，也寄希望於台灣當局」的雙軌路線，但中國國家主席習近平在該書發表40週年紀念會上已拿掉「寄希望於當局」；中國近期連「寄希望於人民」也漸漸不談，甚至出現「台灣民意不可信」的論調，因為中國注意到天然獨世代人數增加。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 她認為，中國目前將統一台灣的關鍵鎖定在美國，已將更多重心轉向對美施壓與談判。
 
 台北醫學大學通識教育中心教授兼副主任張國城認為，此次選舉可說是3位主席的勝利，包括民進黨在席次、得票率表現上明顯成長，是民進黨主席賴清德的勝利；國民黨雖面臨席次下滑，但成功守住雙北，是國民黨主席鄭麗文的勝利；中國主導的境外介選及認知戰發揮作用，是習近平的勝利。（編輯：蘇志宗）1151204
@@ -230,6 +221,10 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1200x900_wmky_0_C20261204000065.jpg&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
@@ -238,7 +233,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[學者：九合一藍綠勢均力敵　人口大縣成2028選戰關鍵 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612040120.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -246,9 +240,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [雲林縣長選舉遺失2名冊　地院赴斗六公所存票處尋獲 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612040109.aspx)
 
-*2026-12-04｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F2000x1500_wmky_81284933521899_202612020018000000.jpg&q=75)
 
@@ -258,13 +250,15 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 雲林縣選舉委員會告訴中央社記者，法院今天派人在斗六市公所找到這2本選舉人名冊。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 雲林地院發言人王子榮表示，在選舉人通知書的袋子裡，發現這2本選舉人名冊；初步研判因顏色有點相近，可能選務相關人員忙中有錯，就把顏色相近者全部包在這個塑膠袋裡。
 
 王子榮表示，地院昨天針對遺失文件的相對應5處投開票所票袋啟封尋找，已找到2袋用餘票，目前只剩1袋用餘票仍未尋獲。稍早雲林地院決議，剛找到的選舉人名冊將會封存在選委會，以利7日開始的重新計票作業。（編輯：吳素柔）1151204
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1302x900_wmkn_0_C20261204000044.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -274,7 +268,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[雲林縣長選舉遺失2名冊　地院赴斗六公所存票處尋獲 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612040109.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -282,9 +275,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [花蓮縣長選舉啟動驗票　近17萬張選票20天內完成 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612040038.aspx)
 
-*2026-12-04｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1200x900_wmky_0_C20261204000009.jpg&q=75)
 
@@ -298,11 +289,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 張峻競選總部主任胡慧君表示，選票封袋被開封、選監人員回報的開票爭議等，呼籲檢調單位盡快介入，還給選民真相。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 花蓮縣選委會統計，縣內選舉人數26萬餘人，其中縣長選舉投票數16萬9944票，投票率約64%，無效票數2642票。
 
 花蓮地方法院查封344個票匭，包括花蓮縣長選舉之有效票、無效票、用餘票、已領未投票及計票紙等相關票袋，考量保管及安全性，重新計票作業於查封標的物存放處進行，也就是花蓮縣選委會。（編輯：李錫璋）1151204
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -312,7 +305,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[花蓮縣長選舉啟動驗票　近17萬張選票20天內完成 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612040038.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -320,9 +312,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [威力盃少棒賽嘉縣2勝晉級　莊森硯攻守有表現、偶像是張政禹 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612050109.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000061.jpg&q=75)
 
@@ -338,11 +328,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 被問起今天比賽可以翻轉局面的關鍵，洪菘錞點名隊長莊森硯具備開轟能力，也是各隊重點鎖定的好手，今天前兩次打擊打不好，提醒之後馬上做出調整，今天攻守有表現，5局敲出安打串聯攻勢，也有傳三壘抓到跑者關鍵守備。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 鄒族的莊森硯小學二年級因為阿公喜歡棒球的關係開始打棒球，一開始是外野手，小學四年級開始練捕手，但沒有特別喜歡哪個位置，最有自信的還是打擊。
 
 莊森硯細數五、六年級合計敲出6轟，在上個月關懷盃敲出2發過牆全壘打，他也把握機會拿給偶像「張家兄弟」職棒好手張政禹、張士綸簽名，欣賞張政禹很帥、守備很好。（編輯：李錫璋）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -352,7 +344,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[威力盃少棒賽嘉縣2勝晉級　莊森硯攻守有表現、偶像是張政禹 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612050109.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -360,9 +351,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [故宮與雲科大簽署MOU 啟動文物修護人才培育計畫 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612050110.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社記者 蔡智明 嘉義縣5日電）國立故宮博物院今天與雲林科技大學簽署合作備忘錄（MOU），要結合博物館第一線實務經驗與學校學術能量，共同培育文物保存與修護能力兼具的人才。
 
@@ -374,11 +363,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 蕭宗煌指出，從科學檢測技術的引進，到高等教育體系逐步建立，台灣文物保存修復專業持續朝向科學化、專業化與制度化發展，甚至跨國協助。去年南院辦理「抵岸-海洋東南亞的文化交會」，雲科大協助修護馬來西亞青雲亭的「李為經肖像」，使南院得以順利借展。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 故宮典藏近70萬組件文物，肩負保存與傳承珍貴文化資產的重要責任。蕭宗煌說，故宮將持續充實專業修復人力、改善修復空間，並推動南部院區「國家級文物修護保存與科學研究中心」建設，希望透過更完善的設施與制度，結合科學研究、修復實務及人才培育，提升整體文物保存能量。
 
 明年故宮南院與台南藝術大學合辦「第二屆博物館學與保存維護國際雙年學術研討會」，也將邀請雲科大共同參與，期望透過雙方持續交流合作，在學術研究上更加精進。（編輯：陳清芳）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -388,7 +379,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[故宮與雲科大簽署MOU 啟動文物修護人才培育計畫 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612050110.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -396,9 +386,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [台灣閱讀節登場　教育部次長盼藉閱讀讓青少年遠離3C | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050108.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社記者 黃巧雯 台北5日電）年度台灣閱讀節今天在中正紀念堂園區登場，教育部次長劉國偉表示，面對許多孩子，尤其青少年3C產品成癮、誤用或受到誤導問題，希望透過閱讀引導年輕人遠離3C，促進身心健康。
 
@@ -408,11 +396,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 教育部說，閱讀是奠定新課綱素養教育基石，持續投入資源，建構友善閱讀環境，從優化學校圖書館空間、充實資源，到推廣家庭共讀與校園晨讀，期盼讓閱讀成為國民日常習慣與生活所需，培養孩子具獨立思考、跨域整合與解決問題核心能力，這是國家未來人才最需要的競爭力。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 此外，教育部積極推動Big Maker、合作共享、多元閱讀推廣及嬰幼兒閱讀等相關公共圖書館計畫，根據統計，今年補助直轄市、縣（市）政府超過新台幣14.47億元，在教育部與各級政府大力支持下，持續突破發展全國公共圖書館空間建設改造、充實館藏資源及閱讀活動推廣等。
 
 人工智慧（AI）時代，為讓智慧科技成為民眾自主學習幫手，教育部說，推動「館館有AI」政策，在國家圖書館、國立公共資訊圖書館及國立台灣圖書館率先試辦，館內配置電腦並提供付費版生成式AI工具，落實數位平權。（編輯：李明宗）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -422,7 +412,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[台灣閱讀節登場　教育部次長盼藉閱讀讓青少年遠離3C | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050108.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -430,9 +419,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [福建高速公路隧道火燒車26死　陸委會表達慰問 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050107.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社記者 廖文綺 台北5日電）中國福建省寧德市境內的瀋海高速公路一處隧道昨天深夜發生貨車起火事故，已造成26人喪生。陸委會今天代表政府向中方表達慰問，目前陸委會登錄系統顯示有734國人在福建，正透過海基會掌握當地情況與國人安危。
 
@@ -440,11 +427,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 陸委會指出，獲知訊息後已請海基會儘速透過管道掌握當地情況與國人安危；另經檢視目前在福建有734名國人已於陸委會「赴陸港澳動態登錄系統」中進行登錄，政府將持續密切注意當地最新訊息與實際情況，並請在當地國人留意自身安全。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 據中國官媒央視新聞今天報導，4日晚間11時50分左右（後更新為5日零時），瀋海高速A道1874公里400公尺處吉坑隧道內（寧德福鼎市至霞浦縣方向）一輛重型半掛牽引車發生起火事故，導致後方車輛和人員被困。
 
 新華社最新報導，該事故已造成26人罹難，起火貨車司機已被控制。（編輯：朱建陵）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -454,7 +443,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[福建高速公路隧道火燒車26死　陸委會表達慰問 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050107.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -462,9 +450,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [輝達內控風波　投顧：台股短線震盪長線看多 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050106.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社記者 何秀玲 台北5日電）輝達因內控重大缺失延後提交季度財報，股價4日挫逾7%。富邦投顧董事長陳奕光接受中央社記者訪問表示，預期下週一台股開盤將面臨考驗，12月16日台指期結算前，不排除跌破4萬點，不過台股基本面良好，維持明年底挑戰5萬5000點的看法，只是「過程將較為顛簸」。
 
@@ -476,11 +462,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 他預期，12月16日台指期結算前，市場面臨期貨及現貨賣壓，台股可能在4萬點附近震盪，不排除跌破4萬點；16日之後，隨著法人及集團作帳行情展開，台股有機會回升至4萬2000點至4萬3000點。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 富邦投顧日前於2027富邦財經趨勢論壇預估，台股有機會挑戰5萬5000點。對於輝達風波，陳奕光表示，對明年第1季台股持續向上的看法不變，而明年1月台積電法人說明會將是農曆年前的重要觀察指標，預期明年台積電獲利可望維持年成長。
 
 他認為，台股基本面良好，即使短線受到利空消息衝擊，市場將評估股價修正後的投資價值，因此維持明年底台股挑戰5萬5000點的目標。（編輯：翟思嘉）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -490,7 +478,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[輝達內控風波　投顧：台股短線震盪長線看多 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050106.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -498,9 +485,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [台積電亞利桑那州廠擴建　專家：台灣研發、美國擴產互補模式成形 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050105.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1125_wmky_46423128355383_202612040007000000.jpg&q=75)
 
@@ -516,11 +501,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 不過這名分析師認為，台積電赴美擴產除因應客戶需求，背後還有地緣政治因素，目前台積電海外產能占比不到1成，若未來提高到3至4成，國際客戶對台灣生產基地的依賴程度恐怕會降低，進而影響台灣在全球半導體供應鏈的不可替代性。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 另外，分析師指出，美國建廠及營運成本較高，台積電持續擴大美國產能，對整體毛利率將造成壓力。
 
 台積電財務長黃仁昭今年10月於法說會上表示，美國將有更多晶圓廠陸續進入產能爬坡階段，預期未來幾年，台積電海外晶圓廠對毛利率的稀釋幅度將擴大到3至4個百分點；台積電會善用美國亞利桑那州廠區持續擴大的營運規模，並優化營運，改善成本結構。（編輯：林淑媛）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -530,7 +517,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[台積電亞利桑那州廠擴建　專家：台灣研發、美國擴產互補模式成形 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050105.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -538,9 +524,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [澎湖海事職場社會情緒學習教案　教師團隊獲特優 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050104.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1179x900_wmkn_0_C20261205000059.jpg&q=75)
 
@@ -550,11 +534,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 澎湖海事水產職校由校長顏嘉禾率柯秝貽、蔡秀金及許筱儀等3位老師參與研習，設計的職場社會情緒學習教案「櫃台壓力來了，我能穩住自己！」，以學生未來職場適應為核心，透過情緒覺察、正向溝通及人際互動等學習活動，培養學生建立良好人際關係、融入團隊及適應職場的能力，展現教師將教育理念融入教學現場的用心與成果，獲得特優殊榮。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 校方表示，自教育部於民國96年起推動「高職優質化輔助方案」以來，積極參與計畫，並已展現教學成果，未來將持續改善教學環境、充實教育設備、精進專業等課程，並透過教師專業成長與教學創新，讓教育資源轉化為學生實際的學習成果。
 
 此外，校方未來也將持續推動數位創新與人工智慧應用、素養導向跨域課程、職場英語溝通、職場社會情緒學習及綠色技能等五大方向，積極回應未來產業發展與人才培育需求。（編輯：吳素柔）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -564,7 +550,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[澎湖海事職場社會情緒學習教案　教師團隊獲特優 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050104.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -572,9 +557,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [中國福建隧道火災致26死　涉事貨車駕駛獨自撤離逃生 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050103.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260714%2F800x600_wmkn_183744681534_0.jpg&q=75)
 
@@ -584,11 +567,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 經有關部門初步核查，涉事的重型半掛貨車行駛至距隧道出口約600公尺處時輪胎起火，貨車司機隨即分離車頭與掛車，並駕駛車頭先行撤離逃生，起火掛車則滯留隧道內。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 福建省福鼎市應急管理局通報表示，經初步調查，起火車輛在行駛中車輪起火而引燃車載的編織袋等塑膠製品，造成大量煙霧。受困和罹難者主要是起火車輛後方的大客車乘客。
 
 官方尚未公布貨車輪胎起火的具體原因，據報導這名司機已被控制。（編輯： 周慧盈 /朱建陵）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -598,7 +583,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[中國福建隧道火災致26死　涉事貨車駕駛獨自撤離逃生 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050103.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -606,9 +590,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [賴總統：民主無回頭路　團結一心才能守住民主防線 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050096.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1212x900_wmky_0_C20261205000045.jpg&q=75)
 
@@ -628,8 +610,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 賴總統表示，政府強化國防、提升全社會防衛韌性，目的就是守護和平、守護台灣人民自決、決定未來權利，「我們一定要堅持。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 賴總統說，對外展現防衛決心，對內把民主根基打得更穩，行政院今年成立「強化民主韌性專案辦公室」，就是要整合跨部會資源，妥善運用基金，結合民間力量，讓轉型正義扎根在社會每個角落。
 
 賴總統表示，對外捍衛自由或對內落實轉型正義是呼應普世人權核心精神，聯合國在第二次世界大戰後的1948年通過「世界人權宣言」，立下自由與尊嚴共同標準，期盼迫害與苦難永遠不再發生，「走過威權統治的台灣，對此感同身受。」（編輯：李明宗）1151205
@@ -640,6 +620,10 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1239x900_wmky_0_C20261205000044.jpg&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
@@ -648,7 +632,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[賴總統：民主無回頭路　團結一心才能守住民主防線 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050096.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -656,9 +639,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [盧秀燕談路線檢討：眼前最大問題是要不要藍白合 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050090.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1350x900_wmkn_0_C20261205000052.jpg&q=75)
 
@@ -668,11 +649,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 是否角逐總統選舉，盧秀燕表示，任期剩20天，一定做好市政工作到最後1分鐘，未來動向及下一步，以後再向大家報告。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 至於近日台中空氣品質議題，盧秀燕說，過去8年她一直奮鬥反空氣污染，雖將卸任，如果她還很關心的一些事就是希望大家要繼續關心、反空污，她會成為終身志工。
 
 盧秀燕上午出席台中豐原區豐田國民小學校慶運動會暨仁愛樓落成啟用典禮表示，豐田國小歷史悠久，很多校舍相對老舊甚至危險，台中市政府基於師生安全，斥資新台幣1.7億元拆除重建。（編輯：李明宗）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -682,7 +665,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[盧秀燕談路線檢討：眼前最大問題是要不要藍白合 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050090.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -690,9 +672,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [卓榮泰：11度執行不副署權力　已阻止立院違憲支出1兆元 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050087.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1013x768_wmky_623749965837_c20241105000062.jpg&q=75)
 
@@ -702,11 +682,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 卓榮泰今天透過臉書表示，他依據憲法第37條，已經11次執行了行政院院長不予副署的權力，總共阻止立法院違憲增加超過1兆元的國家財政支出，當中包含財政收支劃分法、立法院組織法（助理費除罪）、台灣兒少成長及未來帳戶條例、老人福利法、老年農民福利津貼暫行條例，合計3995億元，且這是每一年都要發生一次的經常性支出，將對國家財政造成持續性的負擔。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 他還說，不副署普發2萬特別條例，也減少了4711億元的一次性支出，另有關老舊眷村改建條例，潛在性的財政負擔，也約略在2100億元以上。
 
 卓榮泰強調，行政院長行使不副署的憲法權力，不但捍衛權力分立的憲政秩序，也盡力維護國家財政紀律，政院也已秉持「不增加實質舉債、不排擠其他政策及合法合憲」3原則，編列AI紅利普發1萬元的預算送請立法院審議，只要立法院在明年1月5日前完成下年度中央政府總預算的審查，春節前民眾就可以領取AI紅利的1萬元，「懇請立法院加油，好嗎？」（編輯：林淑媛）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -716,7 +698,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[卓榮泰：11度執行不副署權力　已阻止立院違憲支出1兆元 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050087.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -724,9 +705,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [內政部辦替代役驗證型戶外訓練　強化防救災應變能力 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050084.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1350x900_wmkn_0_C20261205000034.jpg&q=75)
 
@@ -736,11 +715,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 內政部說明，透過5大訓練關卡，要求各隊在時間及資源有限的情況下，妥善進行任務分工與人力調度，藉此考驗團隊協作、溝通協調、臨場應變及決策能力，展現替代役「平時訓練、災時即用」的培訓成果。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 針對空拍機運用，內政部提到，採雙人互助模式，由一人負責空拍偵察及影像回傳，另一人則依據回傳資訊執行無人機操控任務，此關卡模擬科技救災與勘查情境，不僅考驗參訓人員的操作技巧，更展現團隊協作默契。
 
 內政部表示，透過驗證型戶外訓練，除可檢視替代役平時訓練成果，也能進一步強化團隊合作及防救災應變能力，訓練成果將有助於防災協作中心及各項防救災工作。（編輯：翟思嘉）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -750,7 +731,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[內政部辦替代役驗證型戶外訓練　強化防救災應變能力 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050084.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -758,9 +738,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [談族群政治參與　民進黨：應從選舉動員延伸至日常治理 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050079.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1350x900_wmkn_0_C20261205000053.jpg&q=75)
 
@@ -776,11 +754,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 民進黨客家事務部主任黃駿翔則表示，客家選票在多個選區具有不可忽視的影響力。透過客家青年培力營，已有學員投入地方選舉並獲得選民肯定，展現人才培育及地方扎根的成果。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 黃駿翔指出，語言是連結族群情感與地方認同的重要媒介。此次選戰期間，桃園市長候選人黃世杰使用客語引發網路迴響，民進黨新竹市長候選人莊競程妻子以客語致詞獲得好評，苗栗縣長候選人陳品安主動學習客語與鄉親交流，新竹縣長當選人鄭朝方則將客家文化融入藝術創作，均展現語言、文化與地方認同的連結。
 
 民進黨表示，此次選舉也提供重新檢視族群政策與地方治理的契機。從客語在公共場域的使用，到新住民透過多語資訊認識公共政策，均顯示語言不僅是文化傳承的媒介，也是政治參與的重要基礎。（編輯：林淑媛）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -790,7 +770,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[談族群政治參與　民進黨：應從選舉動員延伸至日常治理 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050079.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -798,9 +777,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [白提修法超徵稅收先還債　藍：應從財政制度著手 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050077.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社記者 王承中 台北5日電）民眾黨團提案修正預算法，明定超徵稅收應先還債、加強照顧弱勢。國民黨團書記長許宇甄今天表示，即使修法明定超徵稅收優先還債，仍無法杜絕政府今年還債、明年舉債的問題，肯定民眾黨推動修法的初衷，但應從整體財政制度著手，才能達到改革目的。
 
@@ -812,11 +789,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 許宇甄表示，相較於單純規範超徵稅收的用途，歷年累積歲計賸餘的動支條件、使用順位及監督機制，更需要透過修法加以規範。同時，政府應覈實估列歲入、嚴格控管新增舉債，避免特別預算常態化，才能從根本建立完整的財政紀律。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 許宇甄指出，選舉已經落幕，政策討論應回歸制度面與專業面，藍白兩黨可以在既有合作基礎上，充分交換意見、凝聚共識，共同提出更具實質約束力的財政改革方案。
 
 許宇甄表示，藍白合作的價值，在於相互補強政策、共同監督政府。真正的財政紀律，不是政府帳面上還了多少錢，而是整體債務是否有效控管、財政資源是否合理運用。唯有堵住制度漏洞，避免政府左手還債、右手舉債，才能真正減輕下一代的財政負擔，這也應是藍白共同努力的方向。（編輯：林淑媛）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -826,7 +805,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[白提修法超徵稅收先還債　藍：應從財政制度著手 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050077.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -834,9 +812,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [外交部：輸出智慧醫療產業　深化與友邦合作 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050054.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1053x900_wmkn_0_C20261205000033.jpg&q=75)
 
@@ -844,11 +820,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 外交部今天發布新聞稿指出，醫療衛生外交諮詢小組第4次會議昨天在衛福部展開，由外交部長林佳龍與衛福部長石崇良共同主持，議題聚焦明年5月世界衛生大會（WHA）期間衛福部專業論壇的規劃、智慧醫療與健康產業合作新作為，以及友邦醫療支援方案等。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 外交部表示，與會各方就智慧醫療與健康產業合作新作為充分交換意見，盼藉由「榮邦計畫」架構深化既有合作、建立新合作場域、推動區域拓展，將能力建構與醫療資訊作為基礎，強化相關應用，串聯台灣在醫療、科技與產業的量能，以夥伴國需求為核心，加強在地自主運作能力。
 
 針對台灣太平洋、拉美及加海地區友邦醫療合作部分，外交部說，未來將持續運用「以醫帶產」的行動計畫，結合醫療機構、產業界、公協會的力量，以智慧醫療輸出、深化醫療外交協助友邦跨越地理與人力限制，帶動台灣智慧醫療產業輸出，展現台灣醫療專業，深化與友邦的醫衛合作，展現台灣在全球健康韌性中不可或缺的關鍵地位。（編輯：翟思嘉）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -858,7 +836,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[外交部：輸出智慧醫療產業　深化與友邦合作 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050054.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -866,9 +843,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [對台140億美元軍售案　川普：將作出決定 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050053.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20241224%2F1500x1000_wmkn_640320170751_0.jpg&q=75)
 
@@ -880,11 +855,13 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 川普和中國國家主席習近平今年頻頻會面之際，外界持續關注尚待川普政府批准的140億美元對台軍售案進展。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 繼5月北京峰會、9月華府峰會後，川習兩人11月在中國深圳舉行的亞太經濟合作會議（APEC）峰會期間，再度舉行雙邊會，這是兩人今年第三度會面。習近平也預計在12月中旬赴美國佛羅里達州參加川普主持的20國集團（G20）峰會。
 
 川普2.0上一次宣布對台軍售是在去年12月，批准價值110億美元的軍售案。（編輯：唐佩君）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -894,7 +871,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[對台140億美元軍售案　川普：將作出決定 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050053.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -902,9 +878,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ---
 ## [黃仁勳眾院閉門作證逐字稿　留下許多問題未解答 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050098.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1500_wmky_31644066827505_202606050033000000.jpg&q=75)
 
@@ -944,11 +918,13 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 黃仁勳1日接受議員閉門詢問後，議員表示對他的回答存疑，認為他的答覆暴露出他對國家安全疑慮存在嚴重誤解。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 根據逐字稿，黃仁勳表示，他是在新加坡一場活動中經由他的業務團隊成員介紹而認識黃樂。他說：「在這3年間，也就是2023年至2026年間，我們有過3、4次性接觸。」
 
 黃仁勳被問到是否曾在中國做出可能被中國當局用來對付他的行為。他談到這些性接觸時說：「有兩次在中國，一次在上海，一次在北京。」（編譯： 盧映孜 ）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -958,7 +934,6 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[黃仁勳眾院閉門作證逐字稿　留下許多問題未解答 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050098.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -966,13 +941,9 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 ---
 ## [美國駐聯大使瓦爾茲將出任白宮新聞秘書　曾誤邀記者入敏感群組 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050093.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
+*2026-12-05*
 
 美國駐聯大使瓦爾茲將出任白宮新聞秘書 曾誤邀記者入敏感群組
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-請同意我們的隱私權規範，才能啟用聽新聞的功能。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F960x640_wmkn_238361436018_0.jpg&q=75)
 
@@ -990,6 +961,8 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 華郵：川普徵詢盟友意見 探詢戰爭部長赫格塞斯接班人選
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
@@ -998,7 +971,6 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[美國駐聯大使瓦爾茲將出任白宮新聞秘書　曾誤邀記者入敏感群組 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050093.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1006,9 +978,7 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 ---
 ## [加拿大企業巴基斯坦礦場遇襲　武裝分子挾持人質含外國人 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050086.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社巴基斯坦奎達市5日綜合外電報導）巴基斯坦俾路支省（Balochistan）政府今天表示，分離主義武裝分子攻擊西南部一處由加拿大公司營運的採礦計畫並挾持多名人質，其中包括外籍人士。
 
@@ -1030,11 +1000,13 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 俾路支省政府起初將這起襲擊歸咎於另一個分離主義武裝團體俾路支解放軍（Balochistan Liberation Army）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 俾路支省在聲明中補充指出：「這個印度代理組織鎖定從事經濟與發展活動的巴基斯坦人與外籍人士下手，是應受譴責且令人無法接受的恐怖主義行徑。」
 
 巴基斯坦經常指控印度支持俾路支省的分離主義武裝分子，新德里當局則否認相關指控。（編譯： 張曉雯 ）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1044,7 +1016,6 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[加拿大企業巴基斯坦礦場遇襲　武裝分子挾持人質含外國人 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050086.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1052,9 +1023,7 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 ---
 ## [黃仁勳參院作證　稱川普盧特尼克為主要政府聯繫窗口 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050076.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社華盛頓4日綜合外電報導）輝達（Nvidia）執行長黃仁勳昨天出席聯邦參議院聽證會作證時表示，美國總統川普與商務部長盧特尼克（Howard Lutnick）是他與川普政府之間的主要聯繫窗口。
 
@@ -1076,11 +1045,13 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 黃仁勳說：「我平時沒有保留訊息的習慣。」被問及是否設定自動刪除簡訊功能時，他表示：「可能是自動刪除，或者…我沒有設定，但我就是不會保留訊息。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 當被明確問到是否刪除過與川普和盧特尼克的訊息時，黃仁勳回答：「我不記得了。」
 
 黃仁勳也表示，不記得自己與川普的對話是否有留下任何筆記。（編譯： 李佩珊 ）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1090,7 +1061,6 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[黃仁勳參院作證　稱川普盧特尼克為主要政府聯繫窗口 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050076.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1098,9 +1068,7 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 ---
 ## [黃仁勳眾院作證逐字稿重點一次看　坦承存在晶片走私轉運 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050074.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1024x682_wmkn_934863389974_0.jpg&q=75)
 
@@ -1136,11 +1104,13 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 黃仁勳一再表示，他記不起有關輝達營運、出口管制合規，以及他與美國官員聯繫的細節。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 根據外交事務委員會統計，黃仁勳在約談期間說了138次「我不記得」，以及122次「我不知道」。
 
 眾議院委員會主席馬斯特（Brian Mast）與穆勒納爾（John Moolenaar）指控黃仁勳對國安風險「蓄意視而不見」，敦促國會在今年底前，通過出口管制相關立法。（編譯： 屈享平 ）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1150,7 +1120,6 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[黃仁勳眾院作證逐字稿重點一次看　坦承存在晶片走私轉運 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050074.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1158,9 +1127,7 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 ---
 ## [黃仁勳稱范斯曾致電　轉達政府願就回任執行長向董事會提供保證 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050071.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1333_wmky_03026384946519_202511050058000000.jpg&q=75)
 
@@ -1180,11 +1147,13 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 黃仁勳說：「其中一件事是，政府願意與董事會對話，協助向他們保證，讓我回任執行長不會構成國家安全風險，而且我並未從事任何違法行為。因此，我在那個週末跟董事會談話，讓他們知道政府願意與他們對話，並提供這項保證。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 他說：「我也花了相當多的時間，為我的私事向董事會道歉。我們談了很多關於我在私事上不夠坦率的地方，以及對於公司的策略、業務和營運，我在任何情況下都始終保持透明、誠實並主動說明。」
 
 黃仁勳指出：「我們花了很多時間讓我道歉，並承諾全心投入自我改進，那場對話主要圍繞我和董事會的關係。」（編譯： 張曉雯 ）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1194,7 +1163,6 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[黃仁勳稱范斯曾致電　轉達政府願就回任執行長向董事會提供保證 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050071.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1202,9 +1170,7 @@ Megaspeed曾向輝達採購價值數以十億計美元晶片，因涉嫌將部�
 ---
 ## [日本退稅新制上路首月　6大百貨4家業績下滑、旅客怨聲載道 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050066.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F800x533_wmkn_91829542158_0.jpg&q=75)
 
@@ -1236,11 +1202,13 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 然而，新制能否有效杜絕不法行為，仍有待觀察。熟悉轉賣市場的日本自由撰稿人奧窪優木指出，過去利用免稅制度牟利的不法集團，有不少在新制上路後迅速找到新的漏洞。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 他說：「典型手法是動員外國旅客大量購買免稅商品，陪他們前往機場接受海關確認，之後再取回商品，在日本國內轉賣。」
 
 日本政府原本希望透過制度改革，防止逃漏稅。然而，新制上路僅一個月，百貨業已感受到免稅銷售額下滑的壓力，外國旅客也對繁瑣手續及額外費用怨聲載道。如何在防堵不法行為與維持觀光購物便利性之間取得平衡，將成為日本政府及零售業接下來面臨的一大課題。（編輯：唐聲揚）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1250,7 +1218,6 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[日本退稅新制上路首月　6大百貨4家業績下滑、旅客怨聲載道 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050066.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1258,9 +1225,7 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 ---
 ## [彭博：黃仁勳稱輝達每年評估50至100項投資 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612053003.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社舊金山4日綜合外電報導）彭博（Bloomberg News）報導，人工智慧（AI）晶片巨擘輝達執行長黃仁勳本週稍早接受國會議員詢問時進一步說明輝達促成交易做法，稱輝達每年評估50至100項投資，他經常親自參與過程。
 
@@ -1270,11 +1235,13 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 黃仁勳以事必躬親的領導風格聞名，直接向他報告的部屬有數十人。他1日接受眾議員閉門詢問時表示，若投資案涉及英特爾公司（Intel Corp.）或康寧公司（Corning Inc.）等供應鏈夥伴，他會「相當早」就參與其中。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 例如，黃仁勳表示，他曾就輝達應取得Groq技術授權提出意見，這筆交易價值200億美元。不過他說，最終決策由不同部門的人員共同做出，包括業務開發、財務及法務部門，有時董事會也會參與。
 
 上個月在黃仁勳短暫下台後代理執行長的克瑞斯（Colette Kress）表示，公司財務機制將變得更加審慎。這番話顯示輝達基調有所轉變。輝達過去幾年投入超過1000億美元於股權投資及其他形式財務支持，對象包括OpenAI、Anthropic PBC、CoreWeave及美滿電子科技（Marvell Technology）等公司。（編譯：盧映孜）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1284,7 +1251,6 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[彭博：黃仁勳稱輝達每年評估50至100項投資 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612053003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1292,9 +1258,7 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 ---
 ## [台菲合作逮2台籍洗錢通緝犯 涉案金額逾440億元 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050052.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F900x1200_wmkn_0_C20261205000022.jpg&q=75)
 
@@ -1308,11 +1272,13 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 菲律賓移民局另表示，2人逃至菲律賓之後，涉嫌持續為非法網路博弈及詐騙集團處理資金，早在2023年就已遭菲律賓移民局下令遣返，台灣方面當時也立即撤銷他們的護照。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 兩名嫌犯現被關押於菲律賓移民局收容所，遣返後將被列入黑名單，未來不得再進入菲律賓。刑事局駐菲警察聯絡官將持續掌握遣返進度。
 
 今年下半年以來，透過台菲雙方、台日菲3方執法合作，已有至少14名台籍嫌犯在菲律賓被捕，大多涉及網路詐騙。（編輯：周永捷）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1322,7 +1288,6 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[台菲合作逮2台籍洗錢通緝犯 涉案金額逾440億元 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050052.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1330,9 +1295,7 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 ---
 ## [相隔近10年　波蘭總理7日訪中 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050075.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社台北5日電）波蘭總理圖斯克將於7日訪問中國，中國國家主席習近平屆時將會見圖斯克。這是相隔近10年再有波蘭總理訪中，外界預期俄烏戰爭是其中一項討論重點。
 
@@ -1340,11 +1303,13 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 這是相隔近10年再有波蘭總理訪中，習近平屆時將會見圖斯克。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 報導提到，波蘭總理上一次訪問中國是於2017年5月，時任總理席多（Beata Szydlo）赴北京出席首屆「一帶一路」國際合作高峰論壇，此後近10年再無波蘭總理正式訪中，主要由於雙邊關係因地緣政治立場分歧而降溫，直到圖斯克政府近期調整對中政策，才促成這次訪問。
 
 中國外交部表示，圖斯克訪問期間將與中方領導人針對兩國關係及共同關心的問題深入交換意見。外界預期俄烏戰爭是雙方溝通的重點之一。（編輯： 周慧盈 /朱建陵）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1354,7 +1319,6 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[相隔近10年　波蘭總理7日訪中 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050075.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1362,9 +1326,7 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 ---
 ## [強化能源安全　中國2060年能源自給率達95% | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050065.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社記者 李雅雯 上海5日電）中國國家級智庫中國石油集團經濟技術研究院發布「2060年世界與中國能源展望報告（2026版）」。報告指出，中國2060年能源自給率將達95%；2025年能源自給率為84.4%。
 
@@ -1378,11 +1340,13 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 葉金強調，能源安全不僅關於能源供應，也關於能源能否抵達需要它的地方以及運輸價格是否處在可承受範圍內。過去幾十年，能源企業主要追求能源系統效率，如今必須將韌性放在同等重要位置，儲能能力、替代運輸路線、電網韌性和供應來源多元化都將成為能源安全重要組成部分。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 中國石油集團經濟技術研究院副院長吳謀遠在論壇上指出，過去全球能源發展強調效率優先、清潔優先，現在更加注重自主可控、因地制宜。不同國家和地區將根據自身資源條件、能源結構和安全需求，選擇差異化發展道路。
 
 吳謀遠表示，今年中國大幅減少原油進口量，國內油氣及油品供應依然充足穩定，未出現斷供現象，這是得益於10多年來持續增加國內油氣產量、推動進口來源多元化以及增加能源儲備等一系列措施，使中國有效應對國際能源危機帶來的供應風險。（編輯：朱建陵）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1392,7 +1356,6 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[強化能源安全　中國2060年能源自給率達95% | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050065.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1400,19 +1363,17 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 ---
 ## [中國福建高速公路隧道內貨車起火　22死4傷 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050050.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
+*2026-12-05*
 
 中國福建高速公路隧道內貨車起火 22死4傷
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-請同意我們的隱私權規範，才能啟用聽新聞的功能。
 
 （中央社台北5日電）陸媒報導，中國福建省寧德市境內的瀋海高速公路一處隧道昨天深夜發生貨車起火事故，導致後方汽車及人員被困，已造成22人喪生，另有4人受傷送醫。
 
 中國官媒央視新聞今天報導，4日晚間11時50分左右，瀋海高速A道1874公里400公尺處吉坑隧道內（寧德福鼎市至霞浦縣方向）一輛重型半掛牽引車發生起火事故，導致後方車輛和人員被困。
 
 相關部門搜救後發現現場26人被困，其中22人死亡、4人送醫。報導未提及車輛起火具體原因及傷者情況。（編輯：/朱建陵）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1422,7 +1383,6 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[中國福建高速公路隧道內貨車起火　22死4傷 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050050.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1430,9 +1390,7 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 ---
 ## [傳中國利用在軌衛星發射武器　攔截地面發射飛彈 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050043.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x675_wmkn_14774527489_0.jpg&q=75)
 
@@ -1454,11 +1412,13 @@ FASHIONSNAP、讀賣新聞報導指出，日本主要百貨公司公布11月銷�
 
 報導認為，一旦此類武器實現規模化部署，可能從根本上改變戰爭形態。搭載攔截武器的衛星不僅可用於攔截彈道飛彈，也可能對敵方衛星構成威脅，隨著技術進一步發展，甚至可能用於打擊地面目標。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 不過，要建立一套可靠、覆蓋全球的天基攔截系統，仍須部署數量龐大的衛星，並克服諸多技術難題。中國國防部及中國駐美國大使館均未回應路透社的置評請求，美國國防部則拒絕置評。
 
 Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展迅速，美國必須加快步伐。他說：「如今，僅僅掌握一顆衛星在軌道上的位置已遠遠不夠。我們必須了解它具備哪些能力，並及早察覺其行為變化，以便及時採取行動。」（編輯： 朱建陵 /周慧盈）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1468,7 +1428,6 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[傳中國利用在軌衛星發射武器　攔截地面發射飛彈 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050043.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1476,9 +1435,7 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 ---
 ## [出售北京工廠後  資生堂再宣布12月底上海工廠停產 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612040317.aspx)
 
-*2026-12-04｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-04*
 
 （中央社台北4日電）日本化妝品公司資生堂今天宣布，將於本月底停止中國上海子公司工廠的生產，此舉是為優化生產和物流體制，提高全球工廠的整體產能利用率，並改善成本效益。資生堂於11月還出售旗下子公司與北京工廠，調整在中國的布局。
 
@@ -1490,11 +1447,13 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 資生堂於11月曾宣布，將旗下子公司資生堂麗源化妝品有限公司的全部股權轉讓給由IDG資本主導的投資者聯盟。此次轉讓涵蓋資生堂麗源的北京工廠及其生產設備。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 據資生堂介紹，資生堂麗源為資生堂與北京市政府相關企業於1991年合資成立的公司，自1994年起負責中國專屬品牌「歐珀萊」化妝品的生產與銷售。
 
 資生堂當時公告稱，隨著電子商務發展、消費者行為改變，以及市場參與者日益多元，中國市場的經營環境持續變化，資生堂計劃將資源集中投入具競爭優勢的領域。（編輯： 廖文綺 /陳鎧妤）1151204
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1504,7 +1463,6 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[出售北京工廠後  資生堂再宣布12月底上海工廠停產 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612040317.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1512,9 +1470,7 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 ---
 ## [路透：陳吉寧落馬後　2間國資支持AI公司叫停香港上市計畫 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612040298.aspx)
 
-*2026-12-04｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F2000x1125_wmky_62776207056177_202310150046000000.jpg&q=75)
 
@@ -1524,11 +1480,13 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 上海國投公司是大型國有資本投資平台公司，於2024年與階躍星辰及無問芯穹等多間初創公司簽署合作協議。上海國投公司也成為階躍星辰的股東。直至今年8月，上海國投公司管理41個基金，價值超過人民幣3000億元（約新台幣1.4兆元）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 報導表示，中國監管當局正審查與陳吉寧有關的科技投資項目。不過，並非所有上海科技公司也受影響，當陳吉寧的繼任人確定後，部分投資延宕的情況可望緩解。
 
 62歲的陳吉寧是第20屆中共中央政治局委員及上海市委書記。新華社於11月24日晚報導，陳吉寧涉嫌嚴重違紀違法，正接受中央紀委國家監委審查調查。但中國官方至今沒有透露案件詳情。（編輯： 陳鎧妤 /廖文綺）1151204
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1538,7 +1496,6 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[路透：陳吉寧落馬後　2間國資支持AI公司叫停香港上市計畫 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612040298.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1546,9 +1503,7 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 ---
 ## [美國會將換屆  中國駐美公使稱會向新任議員說明中美關係 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612040263.aspx)
 
-*2026-12-04｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-04*
 
 （中央社台北4日電）美國新一屆國會明年1月3日將就任，同時國會正推動將多項針對中國的法案納入「國防授權法案」。中國駐美公使邱文星表示，中方會向新任參眾議員解釋中美兩國關係的邏輯，以及為何兩國應當和睦相處。
 
@@ -1564,11 +1519,13 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 對此，邱文星表示，北京已注意到美方針對中國電動車提出的相關法案，並敦促美方改變形塑對中政策的心態和思維。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 他說，相信中國企業到美投資時，會聘用當地員工，也會依法納稅。
 
 報導形容，傳統上中國在美國國會扮演一個較為幕後的角色，傾向透過私下的外交接觸、與智庫對話以及美國商業團體合作，而非公開試圖主導國會議員對中政策的討論方向。（編輯： 陳鎧妤 /廖文綺）1151204
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1578,7 +1535,6 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[美國會將換屆  中國駐美公使稱會向新任議員說明中美關係 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612040263.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1586,9 +1542,7 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 ---
 ## [泰國聯手輝達培育AI開發人才　5萬組免費API金鑰開放申請 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050100.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社記者 李宗憲 曼谷5日專電）泰國政府攜手輝達（NVIDIA），將推AI開發計畫「AiPASS 3.0」，提供5萬組免費應用程式介面（API）金鑰，盼協助民眾從使用AI工具進一步轉向自主開發應用程式及解決方案。
 
@@ -1600,11 +1554,13 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 據統計，原訂目標為500萬名使用者，目前已有超過200萬人註冊，約160萬名活躍使用者。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 曼谷郵報指出，「AiPASS 3.0」提供的開放權重AI模型將透過設於泰國境內的基礎設施提供服務，使用輝達的GPU及AI推論軟體處理模型。
 
 數位經濟與社會部消息人士表示，這項合作旨在降低取得先進AI技術的成本門檻，同時鼓勵以泰國國內基礎設施推動創新。他說：「透過這項服務處理的資料將留在泰國境內。」（編輯：唐佩君）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1614,7 +1570,6 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[泰國聯手輝達培育AI開發人才　5萬組免費API金鑰開放申請 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050100.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1622,9 +1577,7 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 ---
 ## [公股銀衝刺信用卡收益　聚焦高端商務、旅遊族群 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050091.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社記者 呂晏慈 台北5日電）8大公股銀行信用卡今年前3季累計刷近新台幣2661.6億元，年增7.7%，且簽帳手續費、循環信用利息收入、預借現金手續費等收益項目亦呈年增。觀察各銀行信用卡策略，深耕海外旅遊、高端商務客群成為不容忽視的關鍵字。
 
@@ -1640,11 +1593,13 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 兆豐銀表示，前3季簽帳金額創歷年同期新高，帶動相關手續費收入年增，後續發卡策略為「精準行銷」，強調卡友品質與後續使用率，在維持客戶品質的前提下穩健提升卡數，並將透過精準客群行銷強化客戶黏著度，以挹注整體簽帳動能。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 彰銀指出，目前發卡策略並非單以「全新有效卡戶」為唯一目標，而是採取「新戶規模拓展」與「既有卡戶價值活化」雙軌並進的平衡策略。除了持續以食衣住行各項多元通路進行異業合作增加曝光度，為滿足高端商務客群、家庭客群需求，擬於明年推出以自費支付優惠差額即享進口豪車機場接送等服務，以提高卡友黏著度。
 
 合庫銀說明，前3季信用卡簽帳金額創同期新高，持續聚焦旅遊、電商購物、餐飲及行動支付等消費場域，並針對不同客群規劃差異化優惠回饋，持續深耕高端、年輕及旅遊消費客群。（編輯：林淑媛）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1654,7 +1609,6 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[公股銀衝刺信用卡收益　聚焦高端商務、旅遊族群 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050091.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1662,9 +1616,7 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 ---
 ## [科技疑慮引爆比特幣拋售潮　MaiCoin籲理性區辨市場臆測 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050083.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1131_wmkn_76942332062677_0.jpg&q=75)
 
@@ -1674,11 +1626,13 @@ Vantor首席執行官斯穆特（Dan Smoot）說，中國在太空領域發展�
 
 面對相關技術發展引發市場對虛擬資產所仰賴的密碼演算法長期安全性的疑慮，MaiCoin今天表示，高度重視相關技術發展及其因應措施的急迫性，即便量子運算所帶來的潛在威脅值得進一步關注，但截至目前，尚無公開實證顯示量子電腦已具備破解比特幣所使用的數位簽章演算法的能力。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 MaiCoin指出，值得注意的是，此一潛在威脅並非虛擬資產產業所獨有，全球許多金融及數位基礎設施同樣仰賴傳統公開金鑰密碼技術。
 
 MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對虛擬資產安全的影響，亦呼籲用戶持續關注產業因應量子運算威脅的相關進展，理性區辨經證實的資訊與市場臆測。（編輯：林淑媛）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1688,7 +1642,6 @@ MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[科技疑慮引爆比特幣拋售潮　MaiCoin籲理性區辨市場臆測 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050083.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1696,9 +1649,7 @@ MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對�
 ---
 ## [搶稀土能源、併海外通路　台灣主權基金操盤戰略與挑戰一次看 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050067.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20230504%2F2000x1333_wmky_75303222633842_0.jpg&q=75)
 
@@ -1756,11 +1707,13 @@ MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對�
 
 不過前行政院副院長、中研院人社中心兼任研究員施俊吉對主權基金抱持憂慮，他與4名經濟學者共同研究並針對財務、治理、人才與實務、地緣政治、台美政經等層面，提出5大風險。財務層面，可能存在機會成本高昂、投資風險不對稱的問題，難以確保淨利差。治理方面則存在黑箱作業、圖利特定對象等道德風險。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 人才與實務方面，施俊吉指出，若採委外經營模式，延攬專業經理人操盤，為了提供足夠誘因，薪酬制度勢必有別於現行體制，卻可能招致「肥貓」批評；若採自主經營模式，台灣又缺乏國際資產配置及投資管理經驗，從如何篩選海外投資標的，到建立如國際知名主權基金般的投資管理能力，都需要經歷漫長的學習曲線。
 
 施俊吉表示，地緣政治層面，須留意中國爭奪主權基金資產；台美政經層面，主權基金是否會變成「口袋」，發生提款機效應，也要謹慎以對。（編輯：潘羿菁）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1770,7 +1723,6 @@ MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[搶稀土能源、併海外通路　台灣主權基金操盤戰略與挑戰一次看 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050067.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1778,9 +1730,7 @@ MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對�
 ---
 ## [台北2大商場明年拚晉身百億俱樂部　百貨版圖重組 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050041.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x735_wmky_625751275752_202609160065000000.jpg&q=75)
 
@@ -1806,13 +1756,15 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 
 蔡明璋認為，「因為東區、大巨蛋和信義區各自特色都出來了，我認為商圈應該會擴大，很多從國外或中南部來的遊客，都會到這些地方走走，帶動整個商圈。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 至於南港，蔡明璋說，南港原本就是台北市政府都市規劃的重心之一，隨科技、軟體、生技及展覽等產業聚集，企業辦公室進駐，衍生新的消費需求；LaLaport以家庭型購物中心為定位，雖可能分流部分信義區消費，卻能將消費腹地延伸至汐止及基隆。
 
 展望明年百貨產業，蔡明璋持樂觀看法，預期產業將持續成長，各商圈如何發展不同特色、突破原有消費腹地限制，將是未來經營的關鍵。（編輯：張良知）1151205
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_102540113390_202504030034000000.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1822,7 +1774,6 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[台北2大商場明年拚晉身百億俱樂部　百貨版圖重組 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050041.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1830,11 +1781,7 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 ---
 ## [股市受挫及年末交投清淡構成壓力　油價跌 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050008.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-請同意我們的隱私權規範，才能啟用聽新聞的功能。
+*2026-12-05*
 
 （中央社紐約4日綜合外電報導）避險情緒令全球市場普遍承壓，加上接近年底，交易員紛紛退場觀望，市場流動性降低，油價今天下跌。
 
@@ -1842,6 +1789,8 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 
 倫敦市場北海布倫特原油的2月期貨價格下跌1.4%，收在每桶91.63美元。（編譯：）1151205
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
@@ -1850,7 +1799,6 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[股市受挫及年末交投清淡構成壓力　油價跌 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1858,9 +1806,7 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 ---
 ## [台糖橋頭住宅暫緩租給外籍員工　空屋優先供在地青年 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612040289.aspx)
 
-*2026-12-04｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-04*
 
 （中央社記者 梁家柔 台北4日電）針對媒體報導高雄橋頭出租住宅因外籍人員進住，引發周邊居民對社區安寧、生活品質的關切，台糖今天表示，在尚未取得地方共識之前，將不再增加外籍人員進住，日前也已配合地方民代進行現場會勘，後續將提出替代方式，以消弭地方疑義。
 
@@ -1868,11 +1814,13 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 
 台糖指出，在尚未取得地方共識之前，將協調承租廠商，不再增加外籍人員進住，並調整已進住的員工至其他適合住宿地點。目前尚未出租的樓層，優先提供給在地就業青年及一般民眾居住，期盼能兼顧產業發展需求與地方社區安寧。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 台糖表示，台糖高度重視居民的心聲，未來將加強人員宣導、門禁管制、噪音及環境管理，降低對周邊社區的影響，並督促承租廠商提出管理精進方案及具體敦親睦鄰措施。
 
 台糖指出，加強住宿人員的日常管控與生活自律是台糖與租商向當地的承諾，此外，台糖也會加強不定期現場稽查，要求嚴格落實管理。（編輯：楊凱翔）1151204
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1882,7 +1830,6 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[台糖橋頭住宅暫緩租給外籍員工　空屋優先供在地青年 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612040289.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1890,19 +1837,19 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 ---
 ## [外陸資11月淨匯出82.78億美元　創單月新高 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612040274.aspx)
 
-*2026-12-04｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-04*
 
 （中央社記者 高華謙 台北4日電）台股11月震盪劇烈，金管會今天指出，今年11月單月外陸資淨匯出82.78億美元，創史上單月新高，不過今年截至11月底仍累計淨匯入936.51億美元，創近5年同期第1大累計淨匯入。
 
 金管會今天發布外資及陸資投資國內證券情形。金管會表示，11月單月外陸資賣超上市櫃股票新台幣9906.06億元，創近5年單月第1大賣超。今年截至11月底，累計賣超3兆2853.16億元，創近5年同期第1大累計賣超；平均每月賣超2986.65億元，但今年仍有單月買超。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 另外，金管會說，今年11月單月外陸資淨匯出82.78億美元，創史上單月新高。今年截至11月底累計淨匯入936.51億美元，創近5年同期第1大累計淨匯入。
 
 根據金管會資料，外陸資今年多數月份呈現匯入，不過，隨美伊戰爭2月底爆發後，國際股市與台股波動加劇，拖累台股3月表現，外陸資3月轉呈小幅匯出，市場回穩後，外陸資4月到6月呈現匯入，7月台股修正又轉呈匯出；台股8月反彈逾3000點、9月也延續漲勢，外陸資呈現淨匯入。10月台股受國際股市影響，外資轉呈匯出。（編輯：楊蘭軒）1151204
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1912,7 +1859,6 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[外陸資11月淨匯出82.78億美元　創單月新高 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612040274.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1920,9 +1866,7 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 ---
 ## [盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1436_wmky_02815784827987_202509010141000000.jpg&q=75)
 
@@ -1936,11 +1880,13 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 
 同時，證交所11月中公布第2階段，盤中零股撮合間隔將從現行的5秒，再縮短至1秒，新制將從2027年7月5日起實施，進一步拉齊盤中零股交易與整股交易的遊戲規則。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
 雖然盤中零股交易與整股交易的規則逐漸拉齊，但證交所強調，兩者分屬不同市場，兩市場各自依投資人買賣委託情形決定開盤價格，因此同1檔股票在整股與盤中零股市場的開盤價格可能有所差異。
 
 另外，證券營業員也特別提醒，盤中零股交易與整股交易有不同下單介面，投資人在介面轉換時需特別留意，零股交易的下單單位是「股」，一般整股交易的單位為「張」，投資人要避免下單1股變成1張，會造成價款放大千倍，甚至違約交割。（編輯：林淑媛）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1950,7 +1896,6 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)｜授權：版權屬中央通訊社（中央社 CNA）
 
@@ -1958,9 +1903,7 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 ---
 ## [大立光11月營收49.79億元年月雙減　估12月動能下滑 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050040.aspx)
 
-*2026-12-05｜https://www.facebook.com/cnanewstaiwan*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+*2026-12-05*
 
 （中央社記者趙敏雅台北5日電）光學鏡頭廠大立光自結11月合併營收新台幣49.79億元，月減15%、年減6%，大立光表示，市場進入淡季，預估12月出貨動能將較11月下滑。
 
@@ -1968,11 +1911,13 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 
 以11月出貨鏡頭規格來看，大立光2000萬畫素以上的高階鏡頭占比約10%以內，千萬畫素等級鏡頭占比約70%至80%，800萬畫素等級占10%以內，其他產品占比約10%至20%。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
 大立光近期公告，斥資新台幣逾5億元取得廠務工程及設備，交易對象為中瑞工程股份有限公司，目的為供生產及營運用。法人認為，大立光加快共同封裝光學（CPO）布局腳步。
 
 大立光董事長林恩平先前表示，光纖陣列（FA）已通過客戶認證，預計2027年第2季底建置產能；因應客戶要求，大立光也將業務延伸至光纖陣列單元（FAU），已向客戶展示產線，預計2027年下半年量產。（編輯：林淑媛）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1982,6 +1927,5 @@ KidZania已於今年11月24日起試營運，提供近50種職業體驗，預估
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。
 
 > 原文出處：[大立光11月營收49.79億元年月雙減　估12月動能下滑 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050040.aspx)｜授權：版權屬中央通訊社（中央社 CNA）

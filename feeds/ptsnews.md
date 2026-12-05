@@ -10,14 +10,6 @@
 
 *2026-12-05*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 拿起金色鏟子用力鏟土，台積電美國廠的第5期晶圓廠動土典禮，4日亞利桑納州的鳳凰城舉行，美國總統川普也親自飛往當地，與台積電董事長魏哲家共同主持動土典禮。
 
 台積電董事長魏哲家說：「今天我在這裡要宣布 ，再（投資）加碼1000億美元，我致力於在美國 打造最先進的生態系，在這裡，我也要感謝川普總統的鼓勵，與他的執政團隊所提供的協助。」
@@ -37,14 +29,6 @@
 ## [徵信業涉助中國跨境鎮壓 政院擬修法分流管理 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838754)
 
 *2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 立委沈伯洋遭跟監、網紅八炯和閩南狼被跟拍、查個資，案件經檢方偵辦，都查出牽涉跨境鎮壓，尤其對岸或香港人士，經常委託國內徵信業者協助。就怕徵信社屢屢淪為跨境鎮壓工具，行政院已展開跨部會研商，將在年底前提出相關修法草案。
 
@@ -68,14 +52,6 @@
 
 *2026-12-05*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 救護人員在路口替已經昏迷的機車騎士進行急救，隨後緊急送往醫院搶救；5日凌晨3時多，台中市西屯區大鵬路和長安路口發生一起車禍，一輛黑色休旅車高速逆向撞上對向一輛行進中的機車，機車騎士連人帶車卡在休旅車底，被拖行至少40公尺。
 
 目擊民眾說：「從那邊就過來了，對，整個撞到裡面去了，從那邊就開始撞了。」
@@ -95,14 +71,6 @@
 ## [國軍轉型無人機扮重要角色 外媒：以「地獄景象」反制共軍 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838751)
 
 *2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 面對中國海警船兵分二路襲擾金門海域，海巡在前線守護海疆，4日上午，4艘中國海警船分別從料羅東方及翟山西南方航入金門限制水域，海巡艦艇採取併航監控，強勢驅離。
 
@@ -128,14 +96,6 @@
 
 *2026-12-05*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 受到學生、家長熱情歡迎，台北市長蔣萬安5日到文山區萬興國小參加校慶；不過，順利連任後小內閣是否異動也備受關注。
 
 台北市長蔣萬安說：「我想人事有異動，確定我們會跟大家報告，其實不分黨派只要有共同的理念，而且同樣願意為台北市來一起打拼，我想我們都會願意考慮廣納人才。」
@@ -159,14 +119,6 @@
 ## [家族捲農路拓寬案 吳秀華：交由司法處理 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838749)
 
 *2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 台東縣新科縣長吳秀華，選前捲入家族開發渡假村的農路拓寬弊案，4日以被告身份到地檢署出庭應訊，5日就接著跑行程，針對案件表示一切交由司法處理，要趕快在25日就職前努力學習縣政，推動台東發展。不過在縣議會這個任期最後一次召開的臨時會中，當初質疑弊案的無黨籍縣議員林參天表示，會繼續監督。
 
@@ -192,14 +144,6 @@
 
 週末西半部高溫上看33℃ 下週二鋒面接近北部轉雨
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 已進入12月，近期天氣卻熱得像夏天，氣象署表示，受到偏南風影響，暖空氣持續北上，加上陽光充足，週末西半部高溫上看33℃，不過，這波暖熱天氣將在下週出現轉折。
 
 氣象署預報員曾昭誠指出，「台灣地區受到比較偏南風的影響，環境會比較偏溫暖一些些，因為南方來的空氣會是比較溫暖的，比較受到太平洋高壓邊緣的影響，在台灣地區的雲量也會是比較少的，所以這段時間台灣地區的溫度，受到太陽加熱的影響，偏溫暖、偏熱的一個天氣，但是這段時間大約會維持大概5天左右，但是在後面北方冷空氣再一次南下時候，台灣又會轉為比較偏涼。」
@@ -215,14 +159,6 @@
 ## [鳳山「東福橋」機車自摔事故頻 高市府：將加強橋面止滑 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838742)
 
 *2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 這座建於清朝道光21年的東福橋，過去是鳳山居民通往萬丹、屏東必經的橋梁，現在是往返鳳山巿區的便道，每天車流量大，一分鐘內就可看到20幾輛機車經過。
 
@@ -245,14 +181,6 @@
 ## [引入日本撿垃圾團體競技賽 環境部今辦示範友誼賽 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838741)
 
 *2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 大太陽下全家人一起找垃圾，一起撿垃圾，雖然有點辛苦，可是孩子們都很投入，原來他們是參加一場結合撿垃圾和運動的團隊競技運動，十分有趣。
 
@@ -280,14 +208,6 @@
 
 *2026-12-05*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 熱烈掌聲歡迎總統賴清德，出席台灣連鎖加盟促進協會會員大會，慶祝協會成立30週年並頒獎致意。賴總統致詞時指出，自己對連鎖加盟產業的重視程度不亞於科技業，目前全台有近2880家連鎖總部、超過11萬家門市，遍及食衣住行育樂，並串聯冷鏈物流與數位行銷，支撐內需市場。面對AI浪潮，政府也將全力協助產業升級。
 
 總統賴清德說：「另一方面，是要讓人工智慧及數位工具，成為提升企業競爭力的重要助力，那我們期盼，在2040年之前，至少幫助100萬家中小微企業，進行數位、智慧以及淨零轉型。」
@@ -305,14 +225,6 @@
 ## [伊拉克宗教法典上路逾一年 童婚風險引憂慮 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838725)
 
 *2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 週五這一天，巴格達什葉派人口占多數的貧困社區薩德城有一場婚禮。美容院裡擠滿了客人。前來做婚禮造型的客人當中，不乏未成年少女。
 
@@ -354,14 +266,6 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 2024年12月4日，南韓前總統尹錫悅表示，「我宣布戒嚴令，來保護大韓民國，不受北韓共黨勢力的威脅。」
 
 南韓前總統尹錫悅宣布戒嚴的風波，在3日就屆滿2周年。南韓總統李在明在X上發出貼文，表示感謝許多國民在當時奮不顧身共同抗爭，最終迫使這場「自我政變」在短時間內就結束。
@@ -386,14 +290,6 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 在人手一支智慧型手機的今日，許多年輕人從出生到成長，都有智慧型手機為伴。不過，過多的刺激也可能讓人身心疲累、反應遲鈍，形成類似「大腦腐化」的感受。
 
 因此，這位23歲的先生主動選了一支掀蓋式手機。打字要用鍵盤，不能聽音樂，當然也沒有社群媒體或AI功能。他表示，曾經不敢和手機分開，就怕錯過網路上的最新動態，但是換手機後，反而找回了自信。
@@ -413,14 +309,6 @@
 ## [花蓮縣長選舉重新計票啟動 張峻、游淑貞首日皆未現身 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838708)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 花蓮縣選委會內外實施高規格管制，因為花蓮縣長選舉重新計票程序，在4日上午8時30分正式啟動，法官與選務人員等人展開驗票作業，有近17萬張選票要逐張認定。
 
@@ -456,14 +344,6 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 到新北八里宮廟參拜後，新北市長當選人李四川繼續車掃謝票行程。同時外界關注，「廢除非核家園」公投案以743萬票跨過同意門檻，正在評估再運轉的核二廠以及封存的核四都位在新北，李四川前一日就表態，在安全無虞等前提下，會支持核二重啟。
 
 新北市長當選人李四川表示，「只要是安全，要提供給該有穩定的電源，我想這一個大概是所有市民需要的。只要在安全無虞之下，我都同意。」
@@ -487,14 +367,6 @@
 ## [台東地檢偵辦農路拓寬案 吳秀華列被告訊後請回 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838706)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 接近中午現身台東地檢署，才剛當選台東縣長的現任議長吳秀華，選後遭檢方傳喚，面對媒體提問，表示來協助釐清案情。
 
@@ -520,14 +392,6 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 九合一選舉落幕，彰化縣芬園鄉長當選人洪千芸，勝選後卻傳出遭人恐嚇，地方甚至流傳「要蓋布袋」等威脅言語，還有人提供疑似揚言對她不利的對話截圖。
 
 彰化縣芬園鄉長當選人洪千芸表示，「比較嚴重的就是說，叫我們不要去山上啊，會被人蓋布袋什麼的，這個絕對不是候選人本人說的啦，然後再來就是說我們開車出門啊，他們有人說，看到我們就要撞我們這個話，我覺得就是可能比較偏激的支持者的對話而已啦。」
@@ -547,14 +411,6 @@
 ## [11月外資淨匯出逾兆 加重台幣貶值壓力 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838703)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 新台幣兌美元從今（2026）年9月初收盤的31元，走勢不斷偏弱、貶值擴大，到了11月共累計貶值4.68角。就連12月累計4個交易日，收盤都向33元靠攏，從2日到4日，盤中都一度觸及33元，4日收32.981元、貶3.5分。
 
@@ -580,14 +436,6 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 拉起封鎖線的民宅內，發生老老照顧悲歌。今年4月28日深夜，台南1名84歲葉姓婦人涉嫌持刀殺害91歲胞姊。婦人是胞姊主要照顧者，2人同住十幾年，也被當地里長通報為需要關懷的獨居長者。
 
 檢方調查，婦人因照顧細節與胞姊起口角引發殺機，依《刑法》家庭暴力之殺人罪起訴，具體求刑7年。4日下午全案宣判，法官認定情堪憫恕、酌予減刑，判刑4年，可上訴。
@@ -607,14 +455,6 @@
 ## [台中長者經行穿線遭右轉車撞 目擊者指駕駛撞到人才打燈 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838699)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 被小客車撞上的外籍男子，往後空翻後摔倒在地，雖然還能自行爬起，但獲報趕到現場的警消，還是將他送醫。
 
@@ -636,14 +476,6 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 2009年11月5日，美國德州胡德堡軍事基地發生重大槍擊案。當年39歲，擔任陸軍精神科醫師的少校哈桑，以裝有雷射瞄準器的手槍對基地內的無武裝現役軍人開槍，造成13人死亡、30多人受傷。他本人也在與員警交火後，胸部與脊髓中槍、下半身癱瘓，哈桑後來在2013年被軍事法院判處死刑定讞。
 
 胡德堡槍擊案倖存者、美陸軍退役上校普拉托尼表示，「眼睜睜看著朋友們抬著自己人，那是我一生最恐怖的記憶。」
@@ -663,14 +495,6 @@
 ## [戰火致加薩學童中斷學習3年 逾95%校舍受損 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838697)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 敘利亞阿塞德政權倒台近2年，33歲的莎瑪赫一家仍住在黎巴嫩東部的難民營，距離敘利亞邊境約20公里。她想帶孩子返鄉定居，但老家已毀。她表示，7名親人在清理住家周邊時，因地雷爆炸喪生。家園重建無望，加上安全疑慮，讓她遲遲不敢返鄉。
 
@@ -696,14 +520,6 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 美國佛州甘迺迪太空中心人員倒數，「啟動主引擎，搭載火星探路者號的三角洲火箭升空。」
 
 在太空中心人員的倒數聲下，火箭脫離發射塔，開啟任務。這是30年前在美國佛州「卡納維爾角空軍基地」展開的火星探測任務。經歷7個月飛行後，「火星探路者號」透過超大型安全氣囊緩衝彈跳，成功著陸在火星表面；隨後只有微波爐大小的探測車「旅居者號」慢慢開出來，成為人類史上第一輛在另一顆行星表面移動探索的機器人，也證明探測車能離開固定著陸點，深入分析岩石成分。
@@ -727,14 +543,6 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 ## [沙拉油缺貨、價格上漲 經濟部：將協調業者增產 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838693)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 食用油在油炸爐中預熱，做營業前準備，一家鹽酥雞店一天需用油約2桶，但今年7月，中聯油脂爆發油品食安問題停工後，食用油價格持續攀升，18公升桶裝油現在價格落在1100至1400元不等，讓店家快吃不消。
 
@@ -760,14 +568,6 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 這款口服抗凝血劑「普栓達膠囊」用來預防與治療血栓，降低中風或血管栓塞風險的藥品，近期傳出健保大砍藥價，導致藥局進貨成本高於健保給付價，引發基層藥師不滿，各藥局開始消化庫存不再進貨，恐怕出現缺藥潮，預期12月底到明年1月中旬，民眾可能無法在藥局領到這款藥物。
 
 藥師公會全聯會發言人黃彥儒指出，「它一盒的差價，60顆就差價到1400元，那我們調劑服務費，藥師服務費才75點，所以藥局真的沒辦法吸收，這麼大的藥品的價差，這就導致說變成藥局現在開始能做的，假設政府沒有幫忙狀況之下，藥局就只能把我們庫存儘量減少。」
@@ -786,14 +586,6 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 靈活的身段，中氣十足的唱腔，還有揉合了英氣和溫婉的臉孔，歌仔戲國寶楊麗花每次出場，所到之處萬人空巷。70多年來，楊麗花為台灣戲曲與民間文化留下無數精彩演繹。總統賴清德4日親自頒授一等景星勳章，肯定她對歌仔戲表演與藝術發展、人才培育，甚至母語保存的貢獻。
 
 歌仔戲國寶楊麗花指出，「這麼崇高的獎項，我要獻給我天上的父母，從小，我父母就告訴我、教導我，說做人要飲水思源。」
@@ -811,14 +603,6 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 ## [首屆「語言復振影展」登場 精選台、客、原民語言電影 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838690)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 一句出自導演侯孝賢的威尼斯金獅獎作品《悲情城市》的台詞，勾起了民眾思索族群衝突，以及各母語使用的情況。從1988年的「還我母語運動」以來，台灣語言的復振之路，從過去爭取母語的使用權利，到如今母語獲得制度保障，卻面臨母語流失的壓力，如何保存、推廣母語，成了重要課題。
 
@@ -846,14 +630,6 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303875%2Fconversions%2FzADSQD49H01xzUzdBci408kucXdrpP7l9koxJZoW-cover_lg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 環境部3日公布《2026年台灣家庭剩食行為研究》，發現全台家戶1年平均丟棄約53公斤食物，相當於一年浪費106個便當、損失超過萬元。
 
 調查結果發現，造成家庭剩食的三大主因為「放到過期」、「買太多」與「未妥善保存」，其中「放到忘記」造成最大量的剩食產生，「促銷折扣」則是誘發過量採購主因，是造成剩食的兩大核心破口。
@@ -873,14 +649,6 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 ## [Điều lệ phát 20.000 Đài tệ trước nguy cơ bị thủ tướng từ chối ký  ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838658)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 Trong phiên trả lời chất vấn tại Viện Lập pháp, khi được hỏi về điều lệ đặc biệt do đảng Quốc Dân đề xuất, vừa được Viện Lập pháp thông qua vòng 3, yêu cầu Viện Hành chính phát tiền mặt 20.000 Đài tệ cho toàn dân, ông Trác Vinh Thái đã nhấn mạnh ngay trước khi vào nghị trường rằng vai trò của Viện Hành chính và Viện Lập pháp không thể hoán đổi. Trước chất vấn của các ủy viên lập pháp, ông càng thẳng thắn khẳng định lập trường từ chối ký sắc lệnh; nếu làm đúng như tuyên bố, đây sẽ là lần thứ 11 ông từ chối ký sắc lệnh đối với các đạo luật trong nhiệm kỳ của mình.
 
@@ -904,14 +672,6 @@ Về phương án phát 10.000 Đài tệ do Viện Hành chính đề xuất, n
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303873%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 Lực lượng cảnh sát hình sự đã trèo qua cửa phụ, đột kích vào cơ sở của tổ chức tôn giáo và chia thành nhiều mũi tiến vào khám xét. Trước đó, cảnh sát tiếp nhận đơn trình báo của một tín đồ, khai báo rằng 5 năm trước đã nghe theo chỉ thị của "Thượng nhân họ Chu" và gây ra cái chết cho một tín đồ khác; do lương tâm bất an nên đã quyết định đứng ra tố giác sự việc.
 
 Người phụ nữ họ Chu (77 tuổi) trong chiếc áo phao màu hồng đào chính là vị "Thượng nhân" được các tín đồ tôn sùng. Lập ra một Hiệp hội Quan Âm tại núi Dương Minh (Đài Bắc), bà ta tự xưng là "Cửu Thiên Huyền Nữ chuyển thế" để lôi kéo tín đồ. Không chỉ bị cáo buộc lợi dụng vỏ bọc tôn giáo để vơ vét tiền bạc và huy động trái phép hàng trăm triệu Đài tệ, bà Chu còn bị tình nghi dựng lên những lý do vô lý như làm vỡ ngọc thạch để vu khống nạn nhân gánh khoản nợ hàng chục triệu Đài tệ, sau đó xúi giục các tín đồ dùng nhục hình hành hạ dã man.
@@ -930,14 +690,6 @@ Kết quả điều tra hé lộ những tình tiết rúng động về cái ch
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303872%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 Một vụ án khiến hai mẹ con tử vong tại khu dân cư ở Đài Trung vừa được phát hiện. Do căn hộ bốc mùi bất thường, đồng thời suốt gần một tuần không thấy hai mẹ con ra ngoài, nhân viên quản lý đã phối hợp với cảnh sát và trưởng khu phố phá cửa kiểm tra, phát hiện cả hai đã tử vong, trong khi cửa ra vào và cửa sổ đều đóng kín, bước đầu loại trừ khả năng có người bên ngoài đột nhập. Dựa trên tình trạng thi thể, người con trai 41 tuổi được xác định đã tử vong trước đó khá lâu, bên cạnh có thư tuyệt mệnh. Người mẹ 67 tuổi vốn nằm liệt giường, không loại trừ khả năng tử vong do thiếu người chăm sóc. Cảnh sát đã đề nghị Sở Kiểm sát Đài Trung tiến hành khám nghiệm tử thi để làm rõ nguyên nhân vụ việc.
 
 > 原文出處：[Bi kịch chăm sóc dài hạn, 2 mẹ con chết trong nhà đã nhiều ngày ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838656)｜授權：版權屬公共電視文化事業基金會（公視）
@@ -949,14 +701,6 @@ Một vụ án khiến hai mẹ con tử vong tại khu dân cư ở Đài Trung
 *2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303871%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 Ngày 2/12, 8 tập đoàn công nghệ lớn gồm Amazon, Apple, Google, Microsoft, OpenAI... đã có động thái hiếm thấy khi cùng ra tuyên bố chung, công khai ủng hộ hướng dẫn an toàn thông tin của chính phủ Mỹ và kêu gọi doanh nghiệp cùng các cơ quan chính phủ toàn cầu đẩy nhanh quá trình chuyển đổi sang chuẩn mã hóa hậu lượng tử (PQC) để nâng cấp hệ thống bảo mật. Động thái này xuất phát từ cảnh báo mới đây của Cơ quan An ninh Quốc gia Mỹ (NSA), cùng phát hiện từ công ty AI Anthropic khi thử nghiệm mô hình mới nhất cho thấy AI có khả năng phân tích các điểm yếu tiềm ẩn của thuật toán mã hóa. Dù chi tiết chưa được công bố đầy đủ, thông tin này đã đủ khiến giới chức phải sớm gióng lên hồi chuông cảnh báo.
 
@@ -978,14 +722,6 @@ Trong kỷ nguyên tăng tốc kép của AI và điện toán lượng tử, kh
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303870%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào hứng tranh tài trong phần thi nhảy bao bố. Đại hội Thể thao Sinh viên Việt Nam toàn Đài Loan lần thứ 4 đã diễn ra ngày 29/11 với chủ đề "Kết nối sức trẻ Việt", thu hút hàng nghìn sinh viên đến từ 21 trường đại học, tranh tài ở 7 bộ môn, đáng chú ý năm nay lần đầu tiên xuất hiện bộ môn thể thao điện tử E-sport, góp phần lan tỏa sức trẻ và tinh thần đoàn kết của cộng đồng du học sinh Việt Nam tại Đài Loan. Theo thống kê mới nhất của Bộ Giáo dục, năm 2025, số lượng du học sinh Việt Nam tại Đài Loan đã vượt mốc 50.000 người, tiếp tục đứng đầu và chiếm khoảng 30% tổng lượng sinh viên quốc tế tại Đài Loan. Đại diện phía Việt Nam cho biết, chất lượng giáo dục và thế mạnh công nghệ của Đài Loan đang trở thành những tiêu chí quan trọng thu hút học sinh Việt Nam lựa chọn nơi đây làm điểm đến du học.
 
 > 原文出處：[Hội thao Sinh viên Việt Nam toàn Đài Loan thu hút hàng nghìn người ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838654)｜授權：版權屬公共電視文化事業基金會（公視）
@@ -995,14 +731,6 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 ## [สภาฯ ผ่านกฎหมายแจกเงินถ้วนหน้า 2 หมื่น นายกฯ จั๋วไม่ลงนาม ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838653)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 นายกรัฐมนตรีจั๋วหรงไท่ถูกถามถึงแนวทางรับมือ หลังสภาฯ ผ่านร่างกฎหมายพิเศษที่เสนอโดยกลุ่ม ส.ส. พรรคก๊กมินตั๋งในวาระที่ 3 ซึ่งกำหนดให้แจกเงินสดถ้วนหน้าคนละ 20,000 เหรียญไต้หวัน โดยก่อนเข้าห้องประชุม นายกฯ จั๋วย้ำว่า ฝ่ายบริหารและฝ่ายนิติบัญญัติไม่สามารถสลับบทบาทกันได้ ก่อนจะยืนยันว่าจะไม่ลงนามรับรองกฎหมายฉบับนี้ ซึ่งนับเป็นครั้งที่ 11 นับตั้งแต่เข้ารับตำแหน่ง
 
@@ -1026,14 +754,6 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303868%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 เจ้าหน้าที่นิติฯ อาคารในนครไทจง ได้กลิ่นผิดปกติลอยออกมาจากห้องพักของสองแม่ลูก ประกอบกับไม่เห็นทั้งคู่ออกจากห้องมาเกือบหนึ่งสัปดาห์ จึงเอะใจและประสานตำรวจพร้อมผู้ใหญ่บ้านพังประตูเข้าตรวจสอบ ก่อนพบว่าทั้งคู่เสียชีวิตแล้ว จากการตรวจสอบสถานที่เกิดเหตุ ตำรวจพบว่าประตูและหน้าต่างปิดสนิท และกลอนประตูไม่มีร่องรอยการงัดแงะ จึงตัดประเด็นบุคคลภายนอกเข้ามาทำร้าย จากสภาพศพคาดว่าบุตรชายวัย 41 ปีเสียชีวิตก่อน และพบจดหมายลาตายอยู่ข้างกาย ขณะที่มารดาวัย 67 ปีซึ่งเป็นผู้ป่วยติดเตียงมานาน อาจเสียชีวิตเนื่องจากขาดคนดูแล ทั้งนี้ ตำรวจได้ส่งเรื่องให้อัยการนครไทจงดำเนินการชันสูตรศพและสอบสวนหาสาเหตุการเสียชีวิตแล้ว
 
 > 原文出處：[สลดคาห้องพักไทจง คาดลูกดูแลแม่ไม่ไหวจบชีวิต แม่ไร้คนดูแลสิ้นใจตาม ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838652)｜授權：版權屬公共電視文化事業基金會（公視）
@@ -1045,14 +765,6 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 *2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303867%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 ตำรวจปีนข้ามประตูด้านข้าง บุกสำนักพร้อมกระจายกำลังเข้าตรวจค้น หลังสาวกรายหนึ่งเข้าแจ้งความ โดยอ้างว่าเมื่อ 5 ปีก่อน ตนได้ทำตามคำสั่งของ “อาจารย์โจว” จนทำให้สาวกรายหนึ่งเสียชีวิต ด้วยความรู้สึกผิด จึงตัดสินใจออกมาเปิดโปงเรื่องราวดังกล่าว
 
@@ -1071,14 +783,6 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 *2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303866%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 8 บริษัทเทคโนโลยียักษ์ใหญ่อย่าง Amazon, Apple, Google, Microsoft และ OpenAi ออกแถลงการณ์ร่วมกันเมื่อวันที่ 2 ธ.ค. โดยประกาศสนับสนุนรัฐบาลสหรัฐฯ ในแนวทางด้านความปลอดภัย พร้อมเรียกร้องให้ภาคธุรกิจและหน่วยงานรัฐบาลเร่งเปลี่ยนผ่านสู่มาตรฐานการเข้ารหัสยุคหลังควอนตัม สาเหตุหลักที่ทำให้บริษัทเหล่านี้ออกมาเคลื่อนไหวมาจากคำเตือนของสำนักงานความมั่นคงแห่งชาติสหรัฐฯ และบริษัท Anthropic ระหว่างการทดสอบ AI รุ่นล่าสุดพบว่า สามารถวิเคราะห์จุดอ่อนการเข้ารหัส แม้รายละเอียดทั้งหมดจะยังไม่ถูกเปิดเผย แต่ก็เพียงพอที่จะยกระดับเฝ้าระวังและส่งสัญญาณเตือนล่วงหน้า
 
@@ -1100,14 +804,6 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303865%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 เมื่ออากาศเปลี่ยนแปลงฉับพลัน เดี๋ยวร้อนเดี๋ยวหนาว ผู้มีอาการระบบทางเดินหายใจ โรคหอบหืด และภูมิแพ้ เข้าพบแพทย์มากขึ้น ขณะที่ผู้เชี่ยวชาญด้านอุตุนิยมวิทยาวิเคราะห์ว่า ตลอด 3 วันข้างหน้า หลายพื้นที่จะมีอากาศแจ่มใสถึงมีเมฆเป็นบางส่วน จากอิทธิพลของลมใต้และลมตะวันออกเฉียงใต้ ตอนกลางวัน ภาคตะวันตก อุณหภูมิสูงสุด อาจแตะ 30 องศาเซลเซียส อย่างไรก็ตาม ผลจากปรากฏการณ์การแผ่รังสีความร้อน จะทำให้ตั้งแต่ช่วงค่ำถึงเช้าตรู่ อากาศหนาวขึ้นอย่างชัดเจน
 
 ช่วงเช้าตรู่ พื้นที่ภาคกลางและภาคใต้ มักมีหมอกหรือเมฆต่ำในบางจุด ซึ่งอาจทำให้ทัศนวิสัยลดลงต่ำกว่า 200 เมตร ขณะที่ตั้งแต่วันอังคารหน้าเป็นต้นไป แนวปะทะอากาศเริ่มเคลื่อนเข้าใกล้ ทำให้พื้นที่รับลมทางภาคเหนือและภาคตะวันออกเฉียงเหนือมีฝนตกประปราย ทั้งนี้ ตั้งแต่วันพุธเป็นต้นไป ลมมรสุมตะวันออกเฉียงเหนือจะทวีกำลังแรงขึ้น ส่งผลให้อากาศเย็นลงชัดเจน
@@ -1119,14 +815,6 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 ## [聾人聯盟提四大訴求 呼籲落實聾人人權 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838648)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 抗議現場拿著手語近用、拒絕形式、聾童語言刻不容緩的標語，台灣聾人聯盟理事長黃淑芬與多個身障團體，3號上午前往行政院召開記者會，對於CRPD第三次國家報告國際審查結論性意見提出建言，呼籲落實障礙人權不延宕。
 
@@ -1152,14 +840,6 @@ Tiếng cổ vũ vang dội khắp sân đấu, các vận động viên hào h�
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 Tragedi yang terjadi di sebuah komunitas di Taichung ini terkuak saat pengelola komunitas mencium bau tak sedap, setelah tidak menjumpai kedua korban selama hampir sepekan. Curiga, ia pun mendobrak pintu bersama polisi dan lurah dan menemukan keduanya sudah meninggal dunia. Polisi memeriksa dan menemukan, pintu dan jendela tertutup rapat, kunci pintu tidak rusak, sehingga dugaan keterlibatan faktor ekternal dikesampingkan untuk sementara. Berdasarkan kondisi jenazah, pria 41 tahun diduga meninggal lebih lama dan meninggalkan surat wasiat, sementara sang ibu yang berusia 67 tahun yang sudah lama terbaring mungkin meninggal akibat kurangnya perawatan. Polisi telah meminta Kejaksaan Distrik Taichung untuk melakukan autopsi guna memastikan penyebab kematian.
 
 > 原文出處：[Tragedi PJP di Taichung, ibu+anak ditemukan tewas di rumah setelah berhari-hari ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838647)｜授權：版權屬公共電視文化事業基金會（公視）
@@ -1171,14 +851,6 @@ Tragedi yang terjadi di sebuah komunitas di Taichung ini terkuak saat pengelola 
 *2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303863%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 Petugas memanjat gerbang samping, menyergap dan menggeledah sebuah organisasi keagamaan, setelah seorang umat meninggal karena mengikuti petunjuk “Yang Mulia Chou” lima tahun lalu. Tak tega, umat lainnya memutuskan untuk melapor polisi.
 
@@ -1197,14 +869,6 @@ Hasil investigasi mengungkapkan, korban adalah wanita 50-an tahun yang menjadi p
 *2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303862%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 PM Cho Jung-tai tiba di Yuan Legislatif untuk menjalani interogasi mengenai tanggapan terhadap pengesahan RUU yang diajukan fraksi KMT yang mewajibkan Yuan Eksekutif mendistribusikan uang tunai NT$20.000 per orang. Sebelum memasuki ruang sidang pun, ia telah menegaskan bahwa peran Yuan Eksekutif dan Yuan Legislatif tidak bisa saling diputar-balik. Dalam sesi interpelasi, ia menegaskan sikapnya dengan menolak menandatangani RUU, yang kini merupakan ke-11 kalinya.
 
@@ -1228,14 +892,6 @@ Mengenai proposal distribusi uang tunai NT$10.000 yang diajukan Yuan Eksekutif d
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303861%2Fconversions%2Fcover-cover_lg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 Cuaca dingin dan panas datang silih berganti, pasien saluran pernapasan, asma dan alergi yang berobat pun bertambah. Pakar meteorologi menganalisis, cuaca tiga hari ke depan cerah berawan seiring pengaruh angin selatan yang berembus ke tenggara, suhu tertinggi siang hari di wilayah barat mencapai 30°C. Namun akibat efek pendinginan radiatif, suhu jelang malam dan subuh terasa jauh lebih rendah.
 
 Selain mewaspadai perbedaan suhu siang dan malam, wilayah tengah dan selatan juga berpotensi diselimuti kabut sporadis atau awan rendah pada subuh hari, dengan jarak pandang kurang dari 200 meter. Fron awan tiba Selasa depan, menurunkan hujan singkat di wilayah utara dan timur laut. Mulai Rabu, angin monsun timur laut menguat, suhu turun drastis.
@@ -1249,14 +905,6 @@ Selain mewaspadai perbedaan suhu siang dan malam, wilayah tengah dan selatan jug
 *2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303860%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 Delapan korporasi teknologi, mencakup Amazon, Apple, Google, Microsoft dan OpenAI merilis pernyataan bersama tanggal 2, mendukung secara terbuka pedoman keamanan siber yang diumumkan pemerintah AS dan mendesak perusahaan dan lembaga pemerintah di seluruh dunia untuk mempercepat transisi menuju standar kriptografi pasca-kuantum. Hal ini dipicu oleh peringatan dari Badan Keamanan Nasional AS dan temuan dari perusahaan AI, Anthropic saat menguji model terbaru produknya belum lama ini. Mereka menemukan bahwa AI memiliki kemampuan dalam menganalisis potensi kelemahan algoritma kriptografi.
 
@@ -1277,14 +925,6 @@ Di era serba teknologi AI dan komputasi kuantum, tidak ada gembok digital yang t
 *2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303844%2Fconversions%2FlyDXx0rIClBdFaeZG7EjEOLqBTO0nEIDdn37z1Pc-cover_lg.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 輝達執行長黃仁勳3日出席美國參議院聽證會，根據外媒報導，黃仁勳在長達3個多小時的聽證會中，除坦言自己確實認為有搭載輝達晶片的電腦流入中國外，同時回應與黃樂的婚外情細節，並與現場參議員出現多次言語交鋒。
 
@@ -1318,14 +958,6 @@ BBC報導 則提及 ，當被問及是否相信Megaspeed曾為中國企業轉運
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 行政院長卓榮泰表示，「國家的預算經過行政院的編製，請立法院來審議，不能亂了這個角色或是對換這個角色。」
 
 到立法院備詢，被問到如何因應立法院三讀通過國民黨團提案的特別條例，要求行政院普發現金2萬，卓榮泰進議場前就先預告，行政院、立法院角色不能對換，立委質詢時，卓榮泰更直接表明立場。
@@ -1352,14 +984,6 @@ BBC報導 則提及 ，當被問及是否相信Megaspeed曾為中國企業轉運
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
-
 台股今（4）日早盤在台積電、聯發科等權值股領軍下，指數開盤即上漲305點，隨後電子股買氣湧現，一度來到4萬2466點。但盤中再陷震盪，自高點一度下跌超過1千點。
 
 盤中因為金融股和傳產股走弱，加上ABF載板、AI以及低軌衛星族群陸續出現賣壓，加上台積電也由紅翻黑，拖累指數急轉直下，從盤中最高點一度急殺超過1千點，一度跌破4萬2000點，4萬2000點大關保衛戰再起。
@@ -1371,14 +995,6 @@ BBC報導 則提及 ，當被問及是否相信Megaspeed曾為中國企業轉運
 ## [新光人壽電子保單遭異常存取 金管會證實逾500保戶受影響 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838597)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 繼先前國內金融業接連爆出資安事件，現在連壽險業也遭到攻擊。新光人壽11月29日收到客戶反映，在沒經過OTP保護授權下，電子保單卻遭到異常存取。金管會3日證實，新光人壽有超過500名保戶受到波及。
 
@@ -1399,14 +1015,6 @@ BBC報導 則提及 ，當被問及是否相信Megaspeed曾為中國企業轉運
 ## [選後贈競選小物成詐騙誘餌 民眾為索取免費提袋遭騙68萬 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838596)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 印有候選人標語的飄帶飾品、提袋和各式限量紀念品，讓不少支持者看了好想要；但有民眾在社群平台留言索取之後，卻落入詐騙集團圈套。
 
@@ -1429,14 +1037,6 @@ BBC報導 則提及 ，當被問及是否相信Megaspeed曾為中國企業轉運
 ## [花蓮地院啟動縣長選舉驗票 近17萬張選票依法20日內驗完 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838595)
 
 *2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-fb2.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-line.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-twitter-b.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Fimages%2Ficon-link.svg&q=75)
 
 大批警力部署，場外嚴密戒備，花蓮縣選委會實施高規格管制。因為花蓮縣長選舉的重新計票程序，在4日上午8時30分正式啟動，每日會有8組人馬，包含法官、書記官與選務人員等人，展開驗票作業。
 

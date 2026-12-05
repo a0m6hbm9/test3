@@ -8,15 +8,13 @@
 
 ## [【澳洲都有未知紅線？】新國防法允許『秘密法律』惹爭議](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-government-secret-laws-defence-legislation/iusw2fa6u)
 
-*2026-12-05｜https://www.facebook.com/sbslanguage*
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F6c57394%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7396x4160%2B0%2B385%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F6b%252F9d%252Fae7ba75f4903a91d8e0af92ad90c%252F20261016134135067489-original.jpg%26imwidth%3D1280&q=75)
 
 Published 5 December 2026 12:56 pm
 
 Source : The Conversation
-
-Share this with family and friends
 
 聯邦政府在國會年度會期結束前通過的新國防法例，近日因被指容許制定「秘密法律」（secret laws）而備受批評。
 
@@ -78,7 +76,10 @@ Share this with family and friends
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[【澳洲都有未知紅線？】新國防法允許『秘密法律』惹爭議](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-government-secret-laws-defence-legislation/iusw2fa6u)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -86,15 +87,13 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 ---
 ## [【五年過千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-native-wildlife-licence-to-kill-permits-wombats-kangaroos-report/av0wawwrd)
 
-*2026-12-05｜https://www.facebook.com/sbslanguage*
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fad2b500%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7008x3942%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fd1%252Fc5%252F0bb3f3d74265968232b66014bd30%252F20261123194071638449-original.jpg%26imwidth%3D1280&q=75)
 
 Published 5 December 2026 12:21 pm
 
 Updated 5 hrs ago, 12:26 pm
-
-Share this with family and friends
 
 澳洲動物福利組織「Humane World for Animals Australia」周六（12 月 5 日）發表最新報告指出，2021 年至 2025 年間，全澳各州合共發出近 1,150 萬個批准殺害本土動物的許可證。
 
@@ -126,7 +125,10 @@ Share this with family and friends
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[【五年過千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-native-wildlife-licence-to-kill-permits-wombats-kangaroos-report/av0wawwrd)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -134,13 +136,11 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 ---
 ## [Woolworths 遭黑客入侵 1,400 萬顧客私隱恐外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-my-rewards-hack-scam/e1psmuzk8)
 
-*2026-12-05｜https://www.facebook.com/sbslanguage*
+*2026-12-05*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F9f50e43%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F6167x3469%2B0%2B183%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F76%252F87%252Fbdd6e042472bb591cd70b99ceb57%252Fwoolworths-rewards-data-leak-hack-breach.jpg%26imwidth%3D1280&q=75)
 
 Published 5 December 2026 11:39 am
-
-Share this with family and friends
 
 剛被裁定在超市折扣宣傳上誤導消費者的超市巨頭Woolworths於周四晚間偵測到系統出現異常活動，並於周五上午確認顧客資料已遭洩露。
 
@@ -176,7 +176,10 @@ Woolworths 表示正審視有關裁決並考慮下一步行動。
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[Woolworths 遭黑客入侵 1,400 萬顧客私隱恐外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-my-rewards-hack-scam/e1psmuzk8)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -184,15 +187,13 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 ---
 ## [維州新政府公布內閣名單 再有華裔議員任廳長](https://www.sbs.com.au/language/chinese/zh-hant/article/jess-wilson-victoria-ministry-opposition-greens-full-list/ma52jirre)
 
-*2026-12-03｜https://www.facebook.com/sbslanguage*
+*2026-12-03*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F3dc063d%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4435x2495%2B36%2B460%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F0a%252F9d%252F98ac3b71469d9c596f56096c9924%252F20261201194860701295-original.jpg%26imwidth%3D1280&q=75)
 
 Published 3 December 2026 5:20 pm
 
 By David Smith , Koma Cheng
-
-Share this with family and friends
 
 新上任的兩黨聯盟政府勝出維州選舉五天後，公布內閣名單。新州長威爾遜 (Jess Wilson) 罕有地兼任財政廳長這一要職，國家黨領袖、副州長奧布萊恩 (Danny O'Brien) 兼任道路廳長，主要處理道路坑洞問題。
 
@@ -210,7 +211,10 @@ Share this with family and friends
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[維州新政府公布內閣名單 再有華裔議員任廳長](https://www.sbs.com.au/language/chinese/zh-hant/article/jess-wilson-victoria-ministry-opposition-greens-full-list/ma52jirre)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -218,13 +222,11 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 ---
 ## [中國再延長對澳洲等49國免簽安排至2028年底](https://www.sbs.com.au/language/chinese/zh-hant/article/china-extends-visa-free-entry-for-australia-until-the-end-of-2028/vo4lkanu4)
 
-*2026-12-02｜https://www.facebook.com/sbslanguage*
+*2026-12-02*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F5b07dac%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7399x4162%2B0%2B231%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fd4%252Fbe%252Fdb393d4c4c5d81165200fce1d1fb%252F20250708177896157966-original.jpg%26imwidth%3D1280&q=75)
 
 Published 2 December 2026 7:28 pm
-
-Share this with family and friends
 
 中國自 2024 年 6 月國務院總理李強訪澳後，將澳洲納入單方面免簽國家範圍；翌年對 45 國延長免簽至 2026 年底。
 
@@ -238,7 +240,10 @@ Share this with family and friends
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[中國再延長對澳洲等49國免簽安排至2028年底](https://www.sbs.com.au/language/chinese/zh-hant/article/china-extends-visa-free-entry-for-australia-until-the-end-of-2028/vo4lkanu4)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -246,15 +251,13 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 ---
 ## [財長警告明年經濟恐更差 專家教路慳錢應對2027年挑戰](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-cost-of-living-economic-pain-jim-chalmers-household-finance-tips-2027/7jfsct1zy)
 
-*2026-11-24｜https://www.facebook.com/sbslanguage*
+*2026-11-24*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Faa15d5e%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1920x1080%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F04%252Fa4%252Fbfa41cb64239a13a8f56f623f6cb%252Fgfx-251126-economic-pain-lead-image.png%26imwidth%3D1280&q=75)
 
 Published 25 November 2026 10:15 am
 
 Updated 25 November 2026 1:56 pm
-
-Share this with family and friends
 
 財長查默斯星期一 (11 月 23 日) 罕有地在國會發表聲明，警告澳洲經濟正處於嚴峻時刻，政府必須作出重大決策應付。
 
@@ -328,7 +331,10 @@ Canstar 研究發現，家庭只要針對五項最大宗開支，嘗試轉換服
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[財長警告明年經濟恐更差 專家教路慳錢應對2027年挑戰](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-cost-of-living-economic-pain-jim-chalmers-household-finance-tips-2027/7jfsct1zy)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -336,7 +342,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 ---
 ## [生活成本高企 三代同堂如何住得和諧？](https://www.sbs.com.au/language/chinese/zh-hant/article/three-generation-living-under-the-same-roof-amid-cost-of-living-crisis-in-australia/ab9myu0k8)
 
-*2026-11-13｜https://www.facebook.com/sbslanguage*
+*2026-11-13*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F2825fd9%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F5990x3369%2B0%2B312%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F1f%252F7a%252F993896cd414ba4bb807aeecd2186%252Fgettyimages-1743082727.jpg%26imwidth%3D1280&q=75)
 
@@ -345,8 +351,6 @@ Published 13 November 2026 3:00 pm
 Updated 13 November 2026 8:38 pm
 
 By Yee Ching Gloria Lau
-
-Share this with family and friends
 
 澳洲樓價、租金及生活開支持續高企，越來越多家庭選擇與父母同住，除了分擔經濟壓力外，亦可互相照應。三代人生活在同一屋簷下，生活習慣、思想和價值觀各有不同，難免出現磨擦。
 
@@ -432,7 +436,10 @@ David 從事酒店維修保養工程，工作讓他接觸到不同能源設備�
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[生活成本高企 三代同堂如何住得和諧？](https://www.sbs.com.au/language/chinese/zh-hant/article/three-generation-living-under-the-same-roof-amid-cost-of-living-crisis-in-australia/ab9myu0k8)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -440,15 +447,13 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 ---
 ## [美國投資大師「股神」巴菲特逝世 終年96歲](https://www.sbs.com.au/language/chinese/zh-hant/article/us-billionaire-warren-buffett-dies-aged-96/b7l7j0q3p)
 
-*2026-12-02｜https://www.facebook.com/sbslanguage*
+*2026-12-02*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fbd3d9d6%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4853x2730%2B1%2B26%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F25%252Fa4%252F6712c1a24c149e6f860c6dc12cce%252F20261202189026617984-original.jpg%26imwidth%3D1280&q=75)
 
 Published 2 December 2026 11:23 am
 
 Source : AFP, Reuters
-
-Share this with family and friends
 
 巴菲特創立的投資旗艦「巴郡公司」(Berkshire Hathaway) 星期三 (12 月 2 日) 發表聲明，巴菲特當日安詳離世，未有公布死因，亦未有透露離世地點。
 
@@ -464,7 +469,10 @@ Share this with family and friends
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[美國投資大師「股神」巴菲特逝世 終年96歲](https://www.sbs.com.au/language/chinese/zh-hant/article/us-billionaire-warren-buffett-dies-aged-96/b7l7j0q3p)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -472,15 +480,13 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 ---
 ## [再有本地公司受網絡攻擊影響 客戶護照資料或外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/flight-centre-data-breach-passport-information-exposed/3r06dls6o)
 
-*2026-11-26｜https://www.facebook.com/sbslanguage*
+*2026-11-26*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F3d9712b%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4852x2729%2B1%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fd7%252F70%252F1d13f03c47aab66cb30017e3f839%252F20250826113526941460-original.jpg%26imwidth%3D1280&q=75)
 
 Published 27 November 2026 8:00 am
 
 Updated 27 November 2026 11:22 am
-
-Share this with family and friends
 
 本地大型旅遊社 Flight Centre 正調查一宗，涉及第三方訂房供應商的資料外洩事件，表示事件可能導致客戶護照資料，遭未經授權人士獲取。
 
@@ -498,7 +504,10 @@ Flight Centre 表示，調查仍在進行，會聯絡受影響客戶。而已預
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[再有本地公司受網絡攻擊影響 客戶護照資料或外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/flight-centre-data-breach-passport-information-exposed/3r06dls6o)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -506,13 +515,11 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 ---
 ## [向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-national-pleads-guilty-to-trying-to-bribe-public-official-with-20-000/4a8welpbu)
 
-*2026-08-20｜https://www.facebook.com/sbslanguage*
+*2026-08-20*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F8461342%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1280x720%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F74%252Fd6%252F1a05218b497e921f1500b783a623%252Funtitled.jpg%26imwidth%3D1280&q=75)
 
 Published 20 August 2026 3:04 pm
-
-Share this with family and friends
 
 40 歲被告據報為中國太陽能企業古瑞瓦特 (Growatt) 澳洲國家經理朱國鑫，洋名 Allen。今日 (8 月 20 日) 在布里斯本裁判法院承認一項罪名，以不當提供或提出有價值的利益，影響他人處理公司事務或業務。
 
@@ -534,7 +541,10 @@ Share this with family and friends
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-national-pleads-guilty-to-trying-to-bribe-public-official-with-20-000/4a8welpbu)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -542,15 +552,13 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 ---
 ## [中國「國車」進軍澳洲 目標超越國際大品牌](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-auto-influx-hongqi-lands-in-australia-and-aim-to-surpass-tesla/8f5amrod7)
 
-*2026-08-18｜https://www.facebook.com/sbslanguage*
+*2026-08-18*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F218e5de%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F711x400%2B44%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fdrupal%252Fyourlanguage%252Fpublic%252Fbrand_new_cars.jpg%26imwidth%3D1280&q=75)
 
 Published 18 August 2026 2:31 pm
 
 Updated 18 August 2026 2:38 pm
-
-Share this with family and friends
 
 總部在雪梨的經銷商，綠色科技電動車公司 (Greentech) 證實，紅旗電動車將以「HQ」這簡稱進入澳洲市場。
 
@@ -570,7 +578,10 @@ Share this with family and friends
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[中國「國車」進軍澳洲 目標超越國際大品牌](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-auto-influx-hongqi-lands-in-australia-and-aim-to-surpass-tesla/8f5amrod7)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -578,13 +589,11 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 ---
 ## [澳洲前駐華大使：澳中世界觀分歧 難成真正夥伴](https://www.sbs.com.au/language/chinese/zh-hant/article/worldview-gulf-behind-strained-australia-and-china-ties/ml654pw6o)
 
-*2026-08-10｜https://www.facebook.com/sbslanguage*
+*2026-08-10*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F1c1360d%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4241x2386%2B483%2B1455%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F19%252Fc4%252F4a85d127441c843520f7d3d8e9a8%252F20250715113172153530-original.jpg%26imwidth%3D1280&q=75)
 
 Published 10 August 2026 10:54 am
-
-Share this with family and friends
 
 澳洲在時任總理莫理遜 (Scott Morrison) 領導下，與中國外交局勢的緊張程度於新冠疫情期間達至高峰，艾巴尼斯政府其後尋求穩定與中國的關係。
 
@@ -616,7 +625,10 @@ Share this with family and friends
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[澳洲前駐華大使：澳中世界觀分歧 難成真正夥伴](https://www.sbs.com.au/language/chinese/zh-hant/article/worldview-gulf-behind-strained-australia-and-china-ties/ml654pw6o)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -624,13 +636,11 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 ---
 ## [工黨大會邀台灣代表出席 中方抗議無果離席抗議](https://www.sbs.com.au/language/chinese/zh-hant/article/china-protest-to-taiwan-rep-at-labor-conference/2xifqhezr)
 
-*2026-07-27｜https://www.facebook.com/sbslanguage*
+*2026-07-27*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fa89ff3e%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F8256x4644%2B0%2B430%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fad%252F66%252F2a714b584b02adc0c2b50c6623b0%252F20260723141714409276-original.jpg%26imwidth%3D1280&q=75)
 
 Published 27 July 2026 3:44 pm
-
-Share this with family and friends
 
 澳洲工黨第 50 屆全國大會從上周四到周六一連三天在阿德雷德舉行。在揭幕當天上午，總理艾巴尼斯致詞，多國外交官受邀出席。
 
@@ -648,7 +658,10 @@ Share this with family and friends
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[工黨大會邀台灣代表出席 中方抗議無果離席抗議](https://www.sbs.com.au/language/chinese/zh-hant/article/china-protest-to-taiwan-rep-at-labor-conference/2xifqhezr)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -656,13 +669,11 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 ---
 ## [【工黨內部暗湧】維州慘敗引起聯邦關注 總理與部下存分歧](https://www.sbs.com.au/language/chinese/zh-hant/article/anthony-albanese-denies-labor-caucus-culture-of-fear-ed-husic/kcytnt42j)
 
-*2026-12-03｜https://www.facebook.com/sbslanguage*
+*2026-12-03*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fb9c6dee%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7422x4175%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fc4%252Feb%252F92cb382c4e668b29769b40cb3635%252F20261127175610339916-original.jpg%26imwidth%3D1280&q=75)
 
 Published 3 December 2026 2:34 pm
-
-Share this with family and friends
 
 工黨在維州選舉慘敗，議席從 51 個跌至個位數，引起聯邦層面的黨內討論。多位國會議員，包括總理艾巴尼斯 (Anthony Albanese) 將慘敗歸咎於州層面問題，涉及建築業貪污、道路坑洞、社會治安、政府龐大債務等。
 
@@ -688,7 +699,10 @@ Share this with family and friends
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
+Share this with family and friends
+
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
 
 > 原文出處：[【工黨內部暗湧】維州慘敗引起聯邦關注 總理與部下存分歧](https://www.sbs.com.au/language/chinese/zh-hant/article/anthony-albanese-denies-labor-caucus-culture-of-fear-ed-husic/kcytnt42j)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -696,7 +710,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 ---
 ## [我們的團隊 - Meet the Cantonese team](https://www.sbs.com.au/language/chinese/zh-hant/article/meet-the-cantonese-team/zyzswxw37)
 
-*2014-09-26｜https://www.facebook.com/sbslanguage*
+*2014-09-26*
 
 我們的團隊 - Meet the Cantonese team
 
@@ -710,11 +724,12 @@ SBS廣東話電台節目，每日上午9點透過SBS Radio 1收聽我們的廣�
 
 Skip to article content
 
-Share this with family and friends
-
 為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
 
 廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
+
+Share this with family and friends
+
 
 > 原文出處：[我們的團隊 - Meet the Cantonese team](https://www.sbs.com.au/language/chinese/zh-hant/article/meet-the-cantonese-team/zyzswxw37)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
@@ -722,13 +737,11 @@ Share this with family and friends
 ---
 ## [全澳多地本周末将持续出现高温天气](https://www.sbs.com.au/language/chinese/zh-hans/article/heat-wave-to-persist-across-many-parts-of-australia-this-weekend/73qrnvnv1)
 
-*2026-12-04｜https://www.facebook.com/sbslanguage*
+*2026-12-04*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fc323fca%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F704x396%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fdrupal%252Fyourlanguage%252Fpublic%252Fqueensland.jpg%26imwidth%3D1280&q=75)
 
 Published 5 December 2026 10:00 am
-
-Share this with family and friends
 
 悉尼受到的影响尤其严重。悉尼机场和悉尼西部 部分地区的气温接近42摄氏度。气象专家说，这是一场初夏热浪。
 
@@ -739,5 +752,8 @@ Share this with family and friends
 “预计内陆地区，尤其是西部郊区，气温仍将维持在较高水平。最高气温会稍微低一些，但仍在35摄氏度左右。到周日，气温又会回升至接近40摄氏度。直到周一，一股较强冷锋抵达后，才有望将这股笼罩悉尼地区的酷热空气团彻底带走。”
 
 欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话播客，在 YouTube , X , Instagram ， 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
+
+Share this with family and friends
+
 
 > 原文出處：[全澳多地本周末将持续出现高温天气](https://www.sbs.com.au/language/chinese/zh-hans/article/heat-wave-to-persist-across-many-parts-of-australia-this-weekend/73qrnvnv1)｜授權：版權屬澳洲特別廣播服務公司（SBS）
