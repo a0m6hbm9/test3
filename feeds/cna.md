@@ -4,7 +4,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA） and the public
 - 轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 01:32 UTC
+- 最新文章時間：2026-12-06 04:19 UTC
 
 ## 北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA
 
@@ -390,6 +390,116 @@ JTB的問卷調查顯示，不打算在年末年初出遊的民眾中，有27.6%
 
 
 ---
+## 密碼安全受威脅　Anthropic、OpenAI加速升級防護 | 科技 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社5日綜合外電報導）人工智慧（AI）巨頭Anthropic與OpenAI今天表示，正加速為旗下商用及內部使用的AI模型導入防護措施，以防模型被用來攻擊保護網路安全的密碼技術。這兩家公司先前在測試中，發現用於編碼、確保資料安全的密碼技術存在弱點。
+
+這兩家公司在聯合聲明中表示，依循美國政府指引，他們強力支持轉向稱為「後量子密碼學」（Post-Quantum Cryptography）的新密碼技術標準。這類標準採用不同的數學原理，並無上述弱點。他們表示，這些弱點目前不會立即對大眾構成威脅。
+
+Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，從原本的數年後提前至2027年上半年，其中關鍵系統將更早完成轉換」。
+
+美國國家安全局（National Security Agency，NSA）本週稍早警告，頂尖AI公司近期的發現，對保護各類數位服務敏感資訊的密碼系統構成「重大威脅」。
+
+由OpenAI、Anthropic、蘋果（Apple）、谷歌（Google）、甲骨文（Oracle）及Cloudflare等美國大型科技公司組成的聯盟先前已呼籲，加速採用用來抵禦未來量子電腦攻擊的先進加密技術。（編譯： 徐崇哲 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[密碼安全受威脅　Anthropic、OpenAI加速升級防護 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612060006.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社德州胡德堡5日綜合外電報導）前美國陸軍少校哈山今天在德州胡德堡（Fort Hood）遭行刑隊槍決。他曾是美軍精神科醫師，2009年為報復美國主導的伊拉克與阿富汗戰爭，在這座軍事基地開槍殺害13人，成為美國軍事基地史上最嚴重槍擊事件。
+
+美聯社報導，這是美軍自1961年以來首次執行死刑，也是第二次世界大戰以來唯一一次由行刑隊處決。現場約70人見證，包括罹難者親屬以及這起攻擊中約30名傷者的部分人士。槍決過程的細節並未對外公開。
+
+美國總統川普（Donald Trump）10月批准處決哈山（Nidal Malik Hasan）。戰爭部長赫格塞斯（Pete Hegseth）起初表示將進行網路直播，引發強烈反彈，川普隨後否決直播，但批准赫格塞斯提出以行刑隊槍決哈山的計畫。
+
+哈山的律師在他生前最後幾個小時接連提出上訴，其中一項遭美國最高法院駁回，當時距離預定行刑時間僅約10分鐘。
+
+2009年11月5日，曾任陸軍精神科醫師的哈山走進一棟建築，當時一群未攜帶武器的軍人正在裡面等候接受派駐前的醫療評估。他高喊阿拉伯語「Allahu akbar！」，意即「真主至大！」，隨即開槍。一名憲兵後來開槍擊中他，導致他癱瘓。
+
+哈山耗費數週策劃胡德堡槍擊案，包括買手槍及請教如何快速精準更換彈匣。目擊者作證表示，哈山換彈匣速度極快，讓人幾乎無法阻止這場屠殺。
+
+調查人員表示，他備有400發子彈；他們在醫療大樓內尋獲146枚彈殼，另在屋外發現數十枚。哈山曾在屋外朝逃跑軍人的背部開槍。
+
+哈山在審判中自我辯護，承認自己就是槍手，並形容自己在美國發動的「反伊斯蘭戰爭」中轉投敵方陣營。他說，他想阻止部隊派駐阿富汗，因為他們會在當地殺害他的穆斯林同胞。他表示，希望在這場他所稱的「非法戰爭」中保護塔利班（Taliban）戰士。
+
+哈山2013年8月被判有罪並處以死刑。他告訴法庭，即使伏法，他「仍會是殉道者」。（編譯： 徐崇哲 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060005.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社加州錫米谷5日綜合外電報導）美國總統川普昨天在雷根總統圖書館（Ronald Reagan Presidential Library）發表演說時重申，除非在美國設廠，否則他將課徵最高達300%的關稅。
+
+川普（Donald Trump）在加州錫米谷（Simi Valley）雷根總統圖書館舉行的雷根國防論壇（Reagan National Defense Forum）上表示，「全世界都用關稅欺負我們」。他並點名韓國、中國、日本、墨西哥及加拿大。
+
+韓國「朝鮮日報」英文版報導，川普指出：「如果你想在美國銷售產品，卻不雇用美國勞工、不透過美國企業，也不在這裡設廠，就會依產業別面臨100%、200%或300%的關稅。」
+
+儘管韓美自由貿易協定（FTA）已取消韓國與美國間大多數關稅，這番談話仍重申川普政府的關稅政策立場。
+
+川普也表示，他將以關稅作為安全與外交談判的工具。他說：「與外國政府就戰爭與和平等非貿易議題談判時，光是揚言加徵關稅，就能發揮決定性作用。」（編譯： 徐崇哲 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060004.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
 ## 英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線 | 國際 | 中央社 CNA
 
 *2026-12-06*
@@ -547,120 +657,6 @@ JTB的問卷調查顯示，不打算在年末年初出遊的民眾中，有27.6%
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[胡德堡13死槍擊案經過17年　美軍準備槍決凶手 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050225.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 台北車站清潔員落軌　台鐵：釐清原因、加強安全管理 | 生活 | 中央社 CNA
-
-*2026-12-05*
-
-台北車站清潔員落軌 台鐵：釐清原因、加強安全管理
-
-（中央社記者台北5日電）台北車站今晚發生人員跌落鐵軌意外，台鐵表示，1名清潔人員行走時不慎跌落，車站人員發現後已協助脫困送醫，將調查釐清事發原因，並加強人員作業安全管理與防護，避免再發生。
-
-台鐵公司透過文字說明，今晚約8時03分，台北站1名清潔人員行走時，不慎跌落在軌道上，車站人員發現後立即通報列車暫停行駛，並迅速協助該員脫困送醫，該名人員目前已無大礙，現場亦立即恢復正常行車。
-
-台鐵指出，將進一步調查釐清事發原因，並加強人員作業安全管理與防護，避免類似情形再次發生。（編輯：龍柏安）1151205
-
-台鐵新市至永康電車線脫落 凌晨4時30分首班車前恢復雙線行車
-
-台鐵新市至永康西正線恢復單線雙向行車 東正線估12/6首班車前搶通
-
-台鐵善化至永康雙線不通 估上午11時30分先搶通西正線
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台北車站清潔員落軌　台鐵：釐清原因、加強安全管理 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050224.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 福建高速公路隧道火燒車事故  生還者稱要求下車被司機拒絕 | 兩岸 | 中央社 CNA
-
-*2026-12-05*
-
-（中央社台北5日電）中國福建寧德一隧道內今天凌晨發生貨車起火事故，已導致26人死亡，死者主要是貨車後的大巴（大型客車）乘客。有客車生還者表示，事發時聽到第一聲巨響後，曾要求下車，但被司機拒絕。
-
-5日凌晨零時許，瀋海高速公路寧鼎段吉坑隧道內發生重型半掛貨車（半聯結車、曳引車＋半拖車）行駛至距隧道出口約600米處時輪胎起火，蔓延至車上的編織袋等塑料製品，造成大量煙霧。貨車司機隨即分離車頭與掛車，駕駛車頭先行撤離，起火掛車滯留隧道內，被困者和死者主要是起火貨車後大型客車的人。
-
-綜合陸媒報導，一名罹難者家屬何先生告訴新京報記者，事發時其母親在貨車後方約100米左右的大型客運上。該客運4日早上8至9時從山東威海出發，開往福建莆田，預計5日上午10時抵達。
-
-5日凌晨零時30分左右，何先生的父親接到母親來電，通話4分鐘後便失去聯絡。5日早上8時多，其姊夫來電指何母已經去世，被安置在殯儀館。
-
-報導表示，事發後，何先生聯絡了同車乘客及他們的親屬。一名成功逃生的乘客回憶說，當時聽到兩聲巨響，第一聲傳來時，客運上的乘客都以為是車胎爆了，後來大家感到呼吸困難，要求下車，但被司機拒絕。該乘客說，恰巧自己身旁有一瓶水，就用水弄濕衣服掩著口鼻。
-
-另有乘客回憶說，第二次巨響更大，煙霧彌漫得更厲害，當時客運司機開了前面的小門離開。
-
-前述成功逃生的乘客說，當他看到司機離開，自己就和另外2名同鄉跟著司機跑出去，外面都是濃煙，走了一段路遇到救護車獲救。
-
-據新京報今天報導，事發時隧道內有58輛車被困，其中一輛客車已證實有26人死亡，10人受傷，傷者目前情況穩定。其餘57輛車的司機及乘客都安全撤離。
-
-目前事故原因調查蒐證和責任認定工作正在進行，客車及貨車司機等5人已被公安機關控制。（編輯： 陳鎧妤 ）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[福建高速公路隧道火燒車事故  生還者稱要求下車被司機拒絕 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050223.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 射擊世界盃總決賽　楊昆弼男子不定向飛靶壓線晉級決賽 | 運動 | 中央社 CNA
-
-*2026-12-05*
-
-（中央社記者 黎建忠 台北5日電）在義大利羅馬登場的ISSF射擊世界盃總決賽，台灣男子不定向飛靶好手楊昆弼，今天在資格賽第2天的後3輪稍微回穩，最終以總分114分，壓線排名第8晉級決賽。
-
-2026年世界射擊總會（ISSF）世界盃總決賽參賽選手都是一流好手，參賽門票的取得包括在今年舉辦的4場世界盃單站冠軍，另外就是透過ISSF排名系統累積排名積分，以及去年總決賽的冠軍得主與主辦單位核發的外卡（最多2席）。
-
-今年台灣只有謝翔宸取得男子10公尺空氣手槍、楊昆弼取得男子不定向飛靶的參賽資格；謝翔宸在先前的資格賽以570分排名墊底無緣晉級決賽。
-
-今年在名古屋亞運獲得銀牌的楊昆弼，資格賽首日前2輪表現差強人意，分別射下23、22分，在所有11名參賽射手中排名暫居第9。
-
-休息1晚後，楊昆弼在資格賽第2天的後3輪賽事重振旗鼓，依序射下24、23、22分，最終總分114分，有驚無險以第8名吊車尾晉級決賽。
-
-根據世界射擊總會（ISSF）賽程安排，男子不定向飛靶決賽，將於台灣時間明晚10時登場。（編輯：龍柏安）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[射擊世界盃總決賽　楊昆弼男子不定向飛靶壓線晉級決賽 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612050221.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -1104,86 +1100,6 @@ JTB的問卷調查顯示，不打算在年末年初出遊的民眾中，有27.6%
 
 
 ---
-## 中國廚師紐約地鐵站遭痛毆喪命　12歲涉案少年預計被控謀殺 | 國際 | 中央社 CNA
-
-*2026-12-05*
-
-（中央社紐約5日綜合外電報導）在紐約當廚師的42歲中國移民梁傑財（Jie Cai Liang，音譯）感恩節前夕在布魯克林一個地鐵站遭兩名青少年痛毆，案發一週後傷重不治；其中一名攻擊者年僅12歲，預計面臨謀殺罪指控。
-
-「紐約郵報」（New York Post）報導，梁傑財遭到攻擊的駭人過程被拍下，他疑似遭12歲少年羅德里格斯（Christopher Rodriguez）猛踩，以致他癱瘓腦死。
-
-消息人士表示，紐約市法律部門預計下週把對羅德里格斯的指控升級為謀殺罪。若罪名成立，他最高可能被收容於少年拘留中心18個月，之後可能接受額外監管。
-
-梁傑財已婚，他於2022年移民紐約，並寄錢給留在中國的11歲兒子與75歲母親。
-
-11月25日晚間，他從餐廳下班後原本打算前往親戚家，最後卻倒在漢密爾頓堡公園大道站（Fort Hamilton Parkway）月台，陷入昏迷。
-
-消息人士指出，醫院昨天中午12時29分宣告他死亡。
-
-紐約郵報取得的影片令人怵目驚心，畫面據稱拍到羅德里格斯重擊梁傑財的氣管，消息人士指出，這導致他送醫後必須仰賴維生設備。
-
-根據消息人士說法及影片，梁傑財當晚約9時30分搭乘地鐵D線列車時，羅德里格斯、17歲的蓋迪斯特（Naizaya Gaddist）及他們其他同伴似乎開始嘲弄梁傑財，還打掉他的帽子，他們隨後疑似尾隨梁傑財下車並毆打他，即使他已一動不動倒在地上。
-
-與羅德里格斯、蓋迪斯特同行的還有一名15歲少女，消息人士稱她名為傑克森（Yana Jackson），她目前面臨結夥傷害罪及攻擊罪指控。
-
-蓋迪斯特已遭大陪審團正式起訴，罪名是謀殺未遂罪及傷害罪。（編譯： 洪培英 ）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[中國廚師紐約地鐵站遭痛毆喪命　12歲涉案少年預計被控謀殺 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050212.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 俄羅斯空襲烏克蘭　澤倫斯基證實4人喪命 | 國際 | 中央社 CNA
-
-*2026-12-05*
-
-（中央社基輔5日綜合外電報導）烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天表示，國內數個地方遭到俄羅斯無人機和飛彈的大規模襲擊，造成至少4人死亡。
-
-法新社報導，澤倫斯基在臉書（Facebook）發文寫道，這波空襲於昨天晚間開始，俄軍動用123架攻擊無人機與25枚飛彈。
-
-澤倫斯基指出：「重要的是，我們成功擊落所有巡弋飛彈，以及大部分無人機。」
-
-他還說道，彈道飛彈較難因應，再次呼籲盟邦提供更多愛國者（Patriot）防空飛彈。
-
-澤倫斯基提及：「不幸的是，仍有人傷亡，俄羅斯襲擊導致4人喪生。」
-
-俄烏戰爭已經打了4年9個月，雙方都加強長程攻擊，打擊目標也愈來愈集中在基礎設施和經濟設施。（編譯： 陳彥鈞 ）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[俄羅斯空襲烏克蘭　澤倫斯基證實4人喪命 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050202.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
 ## 邱垂正出席移民節活動：陸委會是大家最堅實後盾 | 兩岸 | 中央社 CNA
 
 *2026-12-05*
@@ -1223,6 +1139,48 @@ JTB的問卷調查顯示，不打算在年末年初出遊的民眾中，有27.6%
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[邱垂正出席移民節活動：陸委會是大家最堅實後盾 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050214.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 福建高速公路隧道火燒車事故  生還者稱要求下車被司機拒絕 | 兩岸 | 中央社 CNA
+
+*2026-12-05*
+
+（中央社台北5日電）中國福建寧德一隧道內今天凌晨發生貨車起火事故，已導致26人死亡，死者主要是貨車後的大巴（大型客車）乘客。有客車生還者表示，事發時聽到第一聲巨響後，曾要求下車，但被司機拒絕。
+
+5日凌晨零時許，瀋海高速公路寧鼎段吉坑隧道內發生重型半掛貨車（半聯結車、曳引車＋半拖車）行駛至距隧道出口約600米處時輪胎起火，蔓延至車上的編織袋等塑料製品，造成大量煙霧。貨車司機隨即分離車頭與掛車，駕駛車頭先行撤離，起火掛車滯留隧道內，被困者和死者主要是起火貨車後大型客車的人。
+
+綜合陸媒報導，一名罹難者家屬何先生告訴新京報記者，事發時其母親在貨車後方約100米左右的大型客運上。該客運4日早上8至9時從山東威海出發，開往福建莆田，預計5日上午10時抵達。
+
+5日凌晨零時30分左右，何先生的父親接到母親來電，通話4分鐘後便失去聯絡。5日早上8時多，其姊夫來電指何母已經去世，被安置在殯儀館。
+
+報導表示，事發後，何先生聯絡了同車乘客及他們的親屬。一名成功逃生的乘客回憶說，當時聽到兩聲巨響，第一聲傳來時，客運上的乘客都以為是車胎爆了，後來大家感到呼吸困難，要求下車，但被司機拒絕。該乘客說，恰巧自己身旁有一瓶水，就用水弄濕衣服掩著口鼻。
+
+另有乘客回憶說，第二次巨響更大，煙霧彌漫得更厲害，當時客運司機開了前面的小門離開。
+
+前述成功逃生的乘客說，當他看到司機離開，自己就和另外2名同鄉跟著司機跑出去，外面都是濃煙，走了一段路遇到救護車獲救。
+
+據新京報今天報導，事發時隧道內有58輛車被困，其中一輛客車已證實有26人死亡，10人受傷，傷者目前情況穩定。其餘57輛車的司機及乘客都安全撤離。
+
+目前事故原因調查蒐證和責任認定工作正在進行，客車及貨車司機等5人已被公安機關控制。（編輯： 陳鎧妤 ）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[福建高速公路隧道火燒車事故  生還者稱要求下車被司機拒絕 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050223.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -2065,3 +2023,39 @@ MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 科技股領跌美股　比特幣續挫10% | 證券 | 中央社 CNA
+
+*2026-12-05*
+
+（中央社紐約4日綜合外電報導）科技股歷經數週震盪交易後，不確定性進一步升高，今天帶領美股下挫。此外，由於市場憂心人工智慧（AI）威脅加密貨幣賴以運作的加密技術，比特幣（Bitcoin）今天續挫10%。
+
+全球最熱門的加密貨幣比特幣前一個交易日已下跌12%，在當局敦促企業緊急更新資安規範後，今天紐約市場最新報價下挫9.83%報48383.76美元，盤中一度跌至48234美元。
+
+道瓊工業指數終場下跌396.08點，或0.77%，收在50760.79點。
+
+標準普爾500指數下跌108.91點，或1.47%，收在7297.07點。
+
+以科技股為主的那斯達克指數下跌586.24點，或2.37%，收在24186.78點。
+
+費城半導體指數下跌639.810點，或6.40%，收在9362.484點。（編譯： 徐睿承 ）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[科技股領跌美股　比特幣續挫10% | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050011.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
