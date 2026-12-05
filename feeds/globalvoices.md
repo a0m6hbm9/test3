@@ -3,7 +3,7 @@
 - 官方網站：https://zht.globalvoices.org/
 - 授權條款：CC BY 3.0
 - 轉載條件：須署名作者並附原文連結；第三方多媒體除外，本轉載 只轉載文字。
-- 產生時間：2026-12-04 17:21 UTC
+- 產生時間：2026-12-05 00:03 UTC
 
 ## [尼泊爾：洪災之後的援助與重建](https://zht.globalvoices.org/2026/11/06/37348/)
 
@@ -80,8 +80,6 @@
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM-400x300.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01080-400x300.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
@@ -205,8 +203,6 @@ ASC： 以翻譯作品來說，小說受到的關注確實比非小說要多；�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01080-400x300.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
 > 原文出處：[前進倫敦書展：讓世界看見南亞](https://zht.globalvoices.org/2026/05/15/37282/)｜授權：CC BY 3.0
@@ -266,8 +262,6 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FSayun-Pihaw-400x300.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-17-112141-400x300.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
@@ -329,8 +323,6 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2018%2F10%2F99-series-part-three-by-aida-muluneh-400x300.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
 > 原文出處：[委內瑞拉：陌生而令人恐懼的聲響](https://zht.globalvoices.org/2026/01/19/37259/)｜授權：CC BY 3.0
@@ -368,8 +360,6 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F08%2F1024px-Colombo-skyline-400x300.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F04%2Fmissingmaps-400x300.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
@@ -459,8 +449,6 @@ JC：你對太極 拳的 初學者，有何建議？
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-17-112141-400x300.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
 > 原文出處：[別再誤會太極拳了：孫佩強大師揭祕「以柔克剛」的真正意涵](https://zht.globalvoices.org/2025/07/29/37175/)｜授權：CC BY 3.0
@@ -522,8 +510,6 @@ SP： 賽德克族維基百科借鑑了排灣族的 排灣經典 ， 採用短�
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FIMG_9986-400x300.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-12-124303-400x300.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
@@ -597,8 +583,6 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-12-124303-400x300.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
 > 原文出處：[泰雅族語數位工作者楊宬律／Tapas Katu──使用族語是很正常的事](https://zht.globalvoices.org/2025/06/23/37049/)｜授權：CC BY 3.0
@@ -659,8 +643,6 @@ PT： 我認為可以從「語言+興趣」的結合開始做起， 像是開設
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FScreenshot-2025-06-12-124303-400x300.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
 > 原文出處：[泰雅族語數位工作者呂仲安／Pasang Teru──小而持續的努力才會累積成改變](https://zht.globalvoices.org/2025/06/21/37063/)｜授權：CC BY 3.0
@@ -717,8 +699,6 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FIMG_9986-400x300.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
 > 原文出處：[阿美族語數位工作者 Omah Canglah──族語也可以很現代！](https://zht.globalvoices.org/2025/06/18/37031/)｜授權：CC BY 3.0
@@ -772,8 +752,6 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FAmbar-Sahil-Chatterjee-400x300.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FThapya-400x300.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
@@ -831,8 +809,6 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2F757170786_598c37d862_o-400x300.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F05%2Fcanadian-ned-flanders-400x300.png&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F6e7ec612bde637ff11da734b23834916%3Fs%3D144%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D144%26r%3DG&q=75)
@@ -840,3 +816,2953 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 很好的內文，但我在思考的是…以這種情況來看，在未來將會越來越可怕，因為從眾效應使得社會上的惡狼數量增長，甚至導致善狼受到惡狼群的霸凌，最後，善狼也變成惡狼。霸凌的習氣猶如病毒般擴散。
 
 > 原文出處：[防微杜漸談霸凌](https://zht.globalvoices.org/2025/04/19/36960/)｜授權：CC BY 3.0
+
+
+---
+## [值得在國際播客日上收聽的加勒比播客](https://zht.globalvoices.org/2025/03/30/36827/)
+
+*2025-03-30*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F09ba5627d6f56b98c1bcceaa5c5790fe%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F287.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FGV-5-800x600.jpg&q=75)
+
+9 月 30 日 星期一是 國際播客日（International Podcast Day） 。截至 2024 年 6 月，全球有 超過四百萬個已註冊的播客 ，這些播客在多個熱門平台上大量傳播資訊、個人觀點等內容，吸引了超過 5.46 億聽眾 。
+
+二十年前「播客之父」 Adam Curry 和軟體開發工程師 Dave Winer 共同發展出播客這個概念，而兩位至今仍從事廣播工作。 根據 播客元老級記者 Christopher Lydon 的說法，當時對於如何定義這一新現象有諸多討論，直到《衛報》記者 Ben Hammersley 提出了「播客」（ podcast ）一詞：「一切都是低成本，工具隨手可得。任何人都能出版、廣播 ⋯⋯ 我們拭目以待。」
+
+同年（ 2004 年），部落客 Justin Searls 認為 播客是廣播發展的自然演進。他解釋道：「傳統廣播的關鍵優勢在於即時性、可以現場即時播送；而播客這種新型態則是源自網路的便利性，關鍵是可隨時收聽、並和他人共享。」
+
+接著，他預測播客會改變每個人的收聽習慣。相較於原本得等待想收聽的節目播出的媒體模式，新興模式則是讓大家隨時隨地可以選擇自己想聽的內容，以及選擇想要呈現內容給聽眾的方式。
+
+加勒比地區雖較晚進入這股熱潮，隨著網路普及，意見領袖開始接受與過去十年不同的型態。許多人的節目已有穩定的觀眾群，隨著影片播客盛行， YouTube 上有大量來自加勒比的評論家，這些內容相當多元 —— 其中許多人聚焦於當地政治，有些則表達極端觀點，甚至散播錯誤資訊。
+
+儘管如此，仍有許多值得一聽的加勒比播客，節目涵蓋了各種主題，包括文化、 商業與財經 、氣候變遷等等。
+
+有許多年輕主持人，談話內容從輕鬆幽默到嚴肅深入，以下是一些你可能會喜歡且活躍於加勒比地區的播客，也有許多美國、加拿大和歐洲的加勒比僑民主持或共同主持的播客。
+
+由千里達環境專家 Derval Barzey 主持的《氣候意識播客》（ The Climate Conscious Podcast ），探討影響該地區的資源永續議題，話題涵蓋 深海採礦 與 可再生能源 等。
+
+《 CESaRE Voices 》則提供來自《加勒比環境科學與可再生能源期刊》（ Journal of Caribbean Environmental Sciences and Renewable Energy ，簡稱 CESaRE ）對資源永續發展議題的最新近況。
+
+另一個以永續發展為主題的播客是由千里達氣候運動推廣家 Khadija Stewart 主持的《生態氛圍播客》（ Ecovybz Podcast ），她是青年組織 —— 永續海洋聯盟（ Sustainable Ocean Alliance ）的加勒比代表。她曾參加過國際海底管理局（ International Seabed Authority ）的會議，領導永續海洋聯盟加勒比分會， 呼籲停止深海採礦 。
+
+一個針對 40 歲以上女性的勵志播客，《女性做得到》（ This Woman Can ）由安提瓜的職業與生活指導教練 Janice Sutherland 主持。
+
+每週日下午的 YouTube 直播裡，可以聽到牙買加資深記者 Franklin McKnight 的毒舌播客《坦白說》（ Frankly Speaking ）討論政治與社會議題，以及當地最新消息、加勒比新聞的內容。該節目內容始終緊貼時事，觀點犀利。
+
+發跡於巴哈馬的播客 《好禮加勒比》 （ Broughtupsy ）專注於「為巴哈馬人而講述，關於巴哈馬人的故事」。
+
+於 YouTube 上 播出的《修復》（ The Fix ）是一檔針對青年受眾，由三位牙買加人共同主持的每週播客，這個播客的特色在於「無濾鏡、無剪輯」，談話內容包括音樂、舞廳、人際關係等等。
+
+伯利茲記者 Kalilah Reynolds 憑藉她的 《洗錢》（ Money Moves JA ）和 《全面盤點》（ Taking Stock ），在該地區確立了作為權威商業新聞人物的地位，並通過強大的社交媒體進一步擴展其影響力。
+
+牙買加的氣候行動與溝通專家 Dainalyn Swaby 主持的長期播客 《全球牙買加人》（ Global Yaadie ），是在她倫敦留學期間創立的，內容涵蓋氣候正義的多個方面，並以加勒比地區和全球的青年與文化為重點。
+
+千里達數位行銷專家 Chike Farrell 主持了一個名為《永續與南半球》（ Sustainability and the Global South ）的優質播客，該播客致力於推廣南半球的永續生活。
+
+《更強大的加勒比共同體》（ Stronger Caribbean Together ）是一個由加勒比地區的社區組織、法律專家和學術合作夥伴組成的協作網路。他們不定期推出 播客 ，討論性別平等、氣候正義、災害資本主義等對地區發展至關重要的議題。
+
+最後是來自加勒比各地的年輕記者主持的《加勒比氣候卡拉巴什》（ Caribbean Climate Calabash ），這是一個充滿活力的節目，透過音檔和 YouTube 頻道，廣泛探討與氣候變遷和環境相關的主題。
+
+無論你對什麼有興趣，都能從這些加勒比播客中找到有趣的觀點。不妨試聽看看 —— 抑或者，開始自己的播客生涯！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F03%2FGV-1-2-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FMale-Xylocopa-mordax-Carpenter-Bee-Mandeville-4-Nov-19-087-1-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2F757170786_598c37d862_o-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[值得在國際播客日上收聽的加勒比播客](https://zht.globalvoices.org/2025/03/30/36827/)｜授權：CC BY 3.0
+
+
+---
+## [政治煤氣燈效應如何敗壞公共政策？剖析南非、巴西和美國先例](https://zht.globalvoices.org/2025/01/11/35729/)
+
+*2025-01-11*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F047a2b32df91a55442b36a35728c03c6%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F1797483547f95e153fc24bedc1102f25%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest.jpg&q=65)
+
+亞馬遜雨林的鳥瞰景色。2019年，巴西前總統波索納洛否認亞馬遜雨林正面臨存亡危機並即將釀成氣候災難的明顯事實，直接掐斷了國際欲投入巴西氣候政策來阻止浩劫的金援。影像來源： Neil Palmer/CIAT 。授權條款：需標示原作者姓名，禁止應用於商業用途，不可修改著作內容。（CC BY-NC-ND 2.0）
+
+煤氣燈效應，指的是一種長期的心理操縱。這種心智操縱的受害者會質疑自身思想、所感知現實，以及記憶的價值，並常導致受害者感覺到困惑、失去自信、自卑等情緒。2022年，「煤氣燈效應（gaslighting）」成為了美國權威字典《韋伯字典》（ Merriam-Webster ）的年度代表字。
+
+字典的發行者解釋，近年的選字多是來自單一事件，這個字則不然：它是在 2022 年全球政治圈的一種 普遍 現象。為什麼「煤氣燈效應」這個字比去年整年多了 1,740% 的搜尋率？ 答案 是： 政治酸民 、 陰謀論 和 假新聞 。
+
+因此，2022年的政局和「政治煤氣燈效應」 密不可分 。為了推動特定的政治理念，政治圈利用煤氣燈效應 削弱 公眾自主認知和自信心的操作，可說屢見不鮮。
+
+操作煤氣燈效應的政治家常運用的 手法 包含： 說謊 、對批評者 人身攻擊 、 誇大 自身成就、 否認 對自身不利的事實和指控、將失敗 歸咎於 他人等。尤其是在 討論政策 時， 目標 應該要是通過並立定對人民最好、最可行的法案，而如果有心人士操作煤氣燈效應並影響政策，是非常危險的事情。南非、美國和巴西就有許多例子，展示在政治家的語言中如何操作煤氣燈效應。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FANC-headquarters-400x300.jpg&q=75)
+
+ANC總部。影像來源： Babak Fakhamzadeh. 授權條款：需標示原作者姓名，禁止應用於商業用途，不可修改著作內容。（CC BY-NC-ND 2.0）
+
+在南非，可以發現在執政黨 非洲民族議會（ African National Congress ，簡稱 ANC ） 的演說和該黨提案之 國民健保法案（ National Health Insurance Bill，簡稱NHI法案 ） 政策辯論會中，他們都操作了政治煤氣燈效應。此法案的目標是確保全民皆可享有優質的醫療服務，和英國的國民醫療服務系統（NHS）相似，但遭到除一個黨之外所有在野黨的 反對 ，理由是 立法程序過於匆促 ，並且可能讓 已經不堪重負 的醫療系統 完全崩潰 。在過去的一年中，甚至到最近幾個月，相關的新聞完全 佔據 了南非的新聞頭版。
+
+儘管有來自在野黨的反對聲浪， 公民社會 依然持附議態度，目前正在 國民議會 審議中的法案也已經被執政黨視為既定事實。雖然法案在正式立法前還有三階段的流程，衛生部門已經在 2022 年 11 月爲 NHI 試驗分部 開了 44 個專員職缺。 4 天後，南非最大的在野黨民主聯盟（ Democratic Alliance ，簡稱 DA ）發出了聲明，有意採取 法律手段 ，控訴通過 NHI 法案的流程並不合法。
+
+共有四個反對黨 （ 從宗教傾向到激進社會主義傾向黨派 ） 批評指出 ，該法案 涉及 違反權利法案、侵犯省級自治權，並且在財政上不可行。然而， ANC 回應 這些建設性批評的方式是聲明這些評論者「不關心人民」，讓辯論的焦點轉為共通的衛福政策，而非單一法案。這就是在 操弄 事實。甚至可以說，這就是一種赤裸的人身攻擊，針對的是反對黨本身，而非就事論事的談論反對黨的論述。 ANC 的其他 修辭 ，則把法案視為 ANC 在南非種族隔離政策中扮演角色的一種延伸，誇大了 ANC 的成就。此外， ANC 的其他 聲明 則僅僅表達「沒有法案 100% 完美」，意圖逃避其維護法案品質的責任。
+
+這個現象並不只在南非發生。實際上，美國的政壇也和政治煤氣燈效應密不可分，尤其是在 2016 到 2020 期間，甚至還出現「 川普式煤氣燈效應 」這種詞彙。
+
+若聚焦討論川普式煤氣燈效應對新冠肺炎政策的影響，前總統川普就經常利用錯誤陳述——操弄煤氣燈效應的人 慣於使用的伎倆 ，使受害者質疑實際情況。具體例子如： 2020 年 2 月 宣稱 疫情是民主黨主導的騙局、 斷言 三個月可以讓全民得到快篩、 宣布 新冠肺炎在 2020 年 10 月就會消失無蹤、 2021 年 1 月 主張 死亡人數被誇大並暗指大量死亡並非事實。川普 否認 疫情， 拖慢 了美國針對新冠肺炎的立法。
+
+同樣的，川普也經常被指控 誇大不實 ，尤其是誇大他的疫情政策 有多成功 。例如， 他稱 川普政府的政策拯救兩百萬名美國人免於疫情之苦。後來發現此言為 假 ，這個數字的計算相當隨興（laissez-faire），並沒有通用的減緩模型在背後支持。川普再次讓眾人質疑自己 對現實的認知 ，鞏固自己的權勢，而代價則是疫情的快速升溫。事實上，國際權威醫學期刊 《刺胳針》（ The Lancet ）研究 發現，透過更好的公衛政策，美國可以減少 40% 新冠的死亡人數。
+
+另一個政治煤氣燈效應妨礙政策制定的例子，可以在南美看到： 巴西前總統雅伊爾˙波索納洛（ Jair Bolsonaro ）就是一例 。波索納洛有「 巴西川普 」之稱，因為他也使用和美國總統川普相似的煤氣燈效應手段來操縱政治，具體案例如他對 2019 年亞馬遜雨林大火 的回應。這場大火和有「 地球之肺 」名號的雨林被 嚴重濫伐 相關，許多外國領導人都 承諾 會提供支持和參與護林行動。然而，作為一名 堅定的民族主義者 ，波索納洛批評並 拒絕 了外國提供的援助，如鄰國智利總統塞巴斯蒂安•皮涅拉（ Sebastián Piñera ）和法國總理艾曼紐•馬克宏（ Emmanuel Macron ）。
+
+他甚至 主張 森林被砍伐的數據是假的，最終 拒絕 了 G7 提供的 2000 萬美元援助。在此例子中，巴西前總統波索納洛 否認 亞馬遜雨林正面臨存亡危機並即將釀成氣候災難的明顯事實，直接掐斷了國際欲投入巴西氣候政策來阻止浩劫的金援。話雖如此，波索納洛之後確實 接受 了 1200 萬美元來自英國的幫助——一個明顯更少的數字。
+
+即使巴西亞馬遜雨林的 濫墾 面積在 2022 年創下新高，在六個月內有 4000 平方公里 的林地被連根拔起，波索納洛的論述依然沒有改變。儘管政府鼓勵伐木商、牧場主和炒地皮， 環境部 仍堅稱他們有在「強烈打擊」環境犯罪，此舉是顯而易見的誇大自身成就—— 煤氣燈效應 的特徵。另一個可以在此案例中看到的煤氣燈效應特徵，則是政府 散播扭曲資訊的策略 。
+
+根據 Meta 公司 報告 ， 2022 年 4 月他們移除了 62 個發布伐林假訊息的 Facebook 和 Instagram 頁面及帳號，其中有些帳號和巴西軍方有關。這些訊息瞄準 本國閱聽人 ，使假訊息導致的 煤氣燈效應 影響巴西民眾，讓人民認為波索納洛政府 難以信賴 ，進一步成為制定氣候政策來預防亞馬遜雨林被 徹底破壞 的阻礙。
+
+煤氣燈效應不只在政治圈中廣為使用，從南非、美國到巴西可見其蹤，也很可能妨礙重要的公共政策制定。政治人物透過扭曲輿論和不參與政策辯論等手段，一般大眾並沒辦法真正讓他們負責。人身攻擊、誤導資訊、錯誤資訊、操縱數據、誇大成就及自我吹捧都會 破壞 民眾為質疑掌權者決策所做的努力。正因如此， 重要的公共政策 經常不是被忽視，就是在國會中沒有經過嚴謹立法就倉促通過。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F01%2FScreenshots-from-El-Comercio-Caracas-Jan-3-2026--400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2F150614-F-ES880-012-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2018%2F10%2F99-series-part-three-by-aida-muluneh-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[政治煤氣燈效應如何敗壞公共政策？剖析南非、巴西和美國先例](https://zht.globalvoices.org/2025/01/11/35729/)｜授權：CC BY 3.0
+
+
+---
+## [天眼巡航：港警欲使用AI無人機巡邏隊](https://zht.globalvoices.org/2024/12/22/36780/)
+
+*2024-12-22*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F19e17152ade4e6768d753a5a1d27f91d%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F287.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F12%2Fpexels-peepsbeirne-20339626-1200x683.jpg&q=75)
+
+飛行中的無人機。由Ryan Beirne上傳至 Pexels ，可免費使用。
+
+本文由Hans Tse撰寫，並於2024年12月12日 刊登 於 《香港自由新聞》（Hong Kong Free Press，簡稱HKFP）。全球之聲根據夥伴協議重新刊登於此。
+
+配合香港政府放寬飛行器限制的政策，香港保安局長鄧炳強（Chris Tang）表示，警方正在評估是否用無人機執行例行巡邏，並結合AI技術以分析無人機捕捉的影像。
+
+鄧炳強於12月11日表示，政府正研議開放無人機按照指定路線巡邏，並準備放寬《小型無人機令》中禁止「超視距飛行」活動的相關規定（譯註：有關beyond-line-of-sight的翻譯，此處採香港官方用語；臺灣官方用語一般稱 「視距外飛行」）。
+
+根據現行法律，操作人員必須在無人機飛行時全程保持對無人機的目視監控。鄧炳強在 立法會會議 上針對議員的提問做出以下答覆：
+
+To further enhance the regulation of the application of drones, the Transport and Logistics Bureau and the [Civil Aviation Department] have commenced reviewing the existing civil aviation… legislation.
+
+「為進一步完善規管無人機的應用，運輸及物流局和民航處已開展檢視現行民航及其他相關法例和規管制度。」
+
+他也表示，無人機已用於犯罪偵查、例行巡邏、搜救行動及消防任務中。
+
+搭載高解析度攝影機的無人機會出動到所謂的「犯罪死角」，例如偏遠地區或地形複雜的地帶，用以蒐集證據及偵測可疑活動。
+
+鄧炳強補充道，這些無人機可以在空中偵測溫度變化，從而協助消防任務，也可以在地形險峻的區域協尋失蹤人口。
+
+他指出，截至11月止，各紀律部隊已有共約800名獲民航處（Civil Aviation Department，簡稱CAD）認證的「進階等級」的無人機操控員，而警務處於今年10月成立了「警察無人機隊」，消防局更是早在2017年就成立「無人飛行器系統小隊」。
+
+根據香港現行規範，「進階等級」無人機操控員可操作之飛行器重量限制為7至25公斤。
+
+鄧炳強表示，當局將研究其他地區（如中國、澳洲及加拿大）的相關規範和標準，同時民航處也將逐漸放寬現有限制。
+
+政府將修訂《小型無人機令》，將重量大於25公斤、小於150公斤的飛行器納入規範，同時考慮針對重量為150公斤以上的飛行器制定新規範。
+
+今年10月時，香港發生無人機秀因機件故障致展示無法順利進行之情事，該活動 由於強大的電離層（一種會影響無人機訊號精確度的氣候現象）干擾而取消 。有鑑於此，在12月11日（週三）的立法會會議中，鄧飛議員請鄧炳強說明，主管機關可如何防範類似事件再次發生。
+
+鄧炳強表示，通常紀律部隊部署的無人機數量不多，且皆由人工操作—與仰賴精準協作設計的大規模無人機展演不同。
+
+鄧炳強說，當局會確保無人機作業往後將完全符合在地隱私權規範。
+
+香港正推廣一項當局稱作「低空經濟」的無人機使用模式—也就是在海拔一千公尺以下之空域進行的經濟活動。
+
+特區首長李家超已宣布政府會成立專門發展低空經濟的工作小組，預計將對無人機的法規進行更多研究和修正，以建立與中國的低空經濟聯合航道。
+
+在中國，無人機已廣泛應用於娛樂及物流配送等領域。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FThapya-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F07%2FScreenshot-2025-07-23-5.32.02-PM-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FSayun-Pihaw-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[天眼巡航：港警欲使用AI無人機巡邏隊](https://zht.globalvoices.org/2024/12/22/36780/)｜授權：CC BY 3.0
+
+
+---
+## [來自前蘇聯，一群沒有國家的人](https://zht.globalvoices.org/2024/11/21/36727/)
+
+*2024-11-21*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F2fe793fa4cce588363df5e1edbbcf9af%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fe36df8b63e6636c56d13afaec0380a76%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F10%2Fagus-dietrich-eUjufrdx_bM-unsplash-800x533.jpg&q=75)
+
+圖片 ： Agus Dietrich ／ Unsplash （依 Unsplash 授權 使用）
+
+本文 原由 Alina Mikhalkina 撰寫，並於 2024 年 9 月 28 日首次刊載於 NewsMaker；現 經全球之聲依內容共享協議，編譯、轉載於此。
+
+當前，許多 前蘇聯國家 的處境正倍受考驗；而眼前他們所經歷的種種危機，也讓越來越多的人失去了合法身分〔成了沒有國家的人〕。表面上看來，一個人住在某國境內，就應該都有國籍，但事實並非如此。截至 2023 年底，全世界就有 440 萬人是「沒有國家的人」──有的人是「沒有國籍」，有的人則是「國籍不明」。這樣的狀況，讓他們在生活的各個層面上都充滿了挑戰：要結婚，很難；要在銀行開戶或者進行財產登記，也很難。事實上，在官方的眼中，他們根本不存在；他們在失去身分的同時，也連帶失去了許多基本的權利。
+
+聯合國的資料顯示，一直到 2014 年、蘇聯解體超過二十年後，在前蘇聯國家之中仍有超過 60 萬人是「沒有國家的人」──住在（摩爾多瓦首都） 基希納烏 的 Elena Dergunov 就是其中之一。
+
+她回憶道：「我在 外聶斯特 這邊拿到了摩爾多瓦的護照。我能到以色列去工作，就是靠的這本護照。但過了幾年，在我回到摩爾多瓦的時候，海關卻把我的護照給收走了──他們說我的護照不是有效文件。」
+
+聯合國在 1954 年便已通過了《 無國籍人地位公約 》，其中將「無國籍者」定義為「不被任何國家承認為合法公民的人」。截至 2024 年，已有包括摩爾多瓦在內等 98 個國家簽署加入此一公約。
+
+I lived without documents for 12 years. All I had was a copy of that invalid Moldovan passport. I registered my middle son at the hospital using that copy. I was only able to obtain a birth certificate for my youngest son when he was five and a half years old.
+
+「我在沒有證件的情況下生活了 12 年，身邊就只剩那本舊護照的影本。我二兒子〔出生的時候〕就是用那份影本在醫院辦的登記；我們家小兒子是一直到五歲半才拿到他的出生證明。」
+
+沒有國籍，通常也意味著你沒有辦法在銀行開戶、無法進行財產登記，也不能找工作、結婚、讓孩子上學，更無法就醫。Elena 說，她的前夫經常威脅「要去報案讓〔當局〕把小孩帶走」；多年來，她不但無法正式就業，也不能領取任何社會福利。
+
+根據聯合國專家的說法 ，會讓一個人變成「無國籍者」的原因很多──比方因為種族、宗教、身為弱勢而遭受歧視；此外，因為性別歧視而淪為「無國籍者」也很常見。
+
+這樣的狀況還可能發生在國家解體、新國家成形這種政權交替〔一切混沌未明〕的時候。
+
+Elena 說：「我從 2005 年開始就一直嘗試給自己申請〔身分〕但卻四處碰壁。我既不是烏克蘭的公民，也不是摩爾多瓦的公民。後來，我拿到了「無國籍」的身分。有了身分證明和外國護照，我才終於能夠好好給自己找份工作。」
+
+根據摩爾多瓦法律中心負責人 Oleg Paliy 律師的說法，有沒有「無國籍」身分證明的差別在於，沒有這類身分證明的人在政府眼中幾乎是隱形的：「沒有身分證明的人在社會上就沒有權利，因為他們基本上並不存在──在政府部門眼中，他們就是隱形的。」
+
+2023 年 1 月 5 日，（白羅斯總統） 盧卡申科 簽署了一項法案：允許政府以「白羅斯的法律對其已無約束之力」為由，對因政治因素而外逃的白羅斯人祭出「撤銷國籍」的手段。此前一年，盧卡申科政府也啟用了一項「特殊訴訟程序」，好讓〔政府〕能夠對異議分子進行缺席審判；此一程序不但為「撤銷國籍」的做法提供了法律依據，甚至允許當局任意沒收這些人所留下的財產。
+
+由白羅斯反對派領袖 季哈諾夫斯卡婭 所組建的聯合過渡內閣已經承諾，將史無前例地著手發行「新白羅斯」護照。但在那之前，被迫滯留海外、卻在一夕之間發現自己失去了國籍的白羅斯人，只會越來越多。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2FScreen-Shot-2021-02-13-at-16.34.17-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2Fphoto-1485286162995-aa63d31c06cb-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2FScreenshot-2023-06-06-104417-e1686041733888-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[來自前蘇聯，一群沒有國家的人](https://zht.globalvoices.org/2024/11/21/36727/)｜授權：CC BY 3.0
+
+
+---
+## [非洲之角：社群媒體激化區域情勢](https://zht.globalvoices.org/2024/10/12/36637/)
+
+*2024-10-12*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F9b84a8c2e176e3de1df09c286550502b%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F435-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEthiopiavsEgypt-800x450.png&q=75)
+
+圖片截取自 TLDR News Global 的 YouTube 影片「 為什麼埃及和索馬利亞要聯合起來對付衣索比亞 」 （合理使用）
+
+在 非洲之角 ，脆弱的政治聯盟以及緊張的軍事局勢，都是大家早已司空見慣的；但如今社群媒體卻儼然成為了 衣索比亞 、 埃及 和 索馬利亞 之間的新戰場。在 TikTok（ 抖音海外版 ）、X（前推特）和臉書這些數位平台上，大量的錯誤資訊充斥其間，不但激發了民族主義者的情緒，也增加了現實暴力的風險。
+
+這場地緣政治資訊戰有兩個主要的引爆點：其一是 尼羅河 上游正在進行的 衣索比亞復興大壩 興建工程，其二則是衣索比亞近期與 索馬利蘭 之間的外交接觸──索馬利蘭〔於 1991 年自索馬利亞〕宣布獨立，目前尚未獲得廣泛的國際認可。對於依賴尼羅河水源的埃及，這座大壩被視為對於自身生命線的直接威脅；而衣索比亞與索馬利蘭之間的接觸，也在索馬利亞引起了 公憤 ──索馬利亞將此視為對於維護自家領土完整的公然挑釁。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FMafi-Screenshot_20240921_065447_TikTok-280x600.jpg&q=75)
+
+圖片截取自 Mafi Fasil 所發布的 TikTok 短片 （合理使用）
+
+透過社群軟體的推波助瀾，現在這些 由來已久 、因為歷史和地理因素所導致的 爭端 ，已經影響到了數百萬人。
+
+在這類社群平台之中，TikTok 又是特別容易讓複雜的地緣政治關係被簡化、被激化的一個；TikTok 上流通的訊息，也常常經過刻意曲解。在一支流量頗高的短片中，有位來自衣索比亞的用戶上傳了這樣的內容：片中的女性拿起貼有衣索比亞國旗的水罐，然後將水 倒入 貼有埃及和蘇丹國旗的小罐子裡，象徵衣索比亞對於尼羅河的掌控。伴隨著背景中的愛國音樂，這段影片毫無忌憚地展示了他們的民族自豪感，也在社群媒體上再次強調了衣索比亞方的論述。
+
+埃及的 TikTok 用戶也以 相同 的手法予以回敬。在一段 影片 中，有兩名男子將水從一個標有衣索比亞的大碗分別倒入標有埃及和蘇丹的杯子裡面，隨後又將水再倒回大碗。在這段影片的結尾，可以見到這個大碗被安上了一個爆炸裝置，間接表達了埃及的不滿、也暗示大壩有遭到蓄意破壞的可能。雖然這些都只是象徵性質的影片，但它們所反映出來的緊張情勢，卻是非常真實。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEgypt-Screenshot_20240923_094744_TikTok-280x600.jpg&q=75)
+
+圖片截取自 eslamyears22 所發布的 TikTok 短片 （合理使用）
+
+有報導指出，在簽下此一軍事協議之後，埃及已將武器和人員 派往 索馬利亞。
+
+兩國結盟的消息一經傳出，慶賀的影片隨即湧入了 TikTok 以及各大社群媒體的平台；這類影片之中，不乏 AI 生成的內容，也有許多經過操弄的訊息。
+
+其中最為挑釁的，要算是 TikTok 匿名用戶 user74220974543408 所製作的一系列短片了；而這些煽動意味濃厚的短片，也為他帶來許多流量。我們可以從他的影片中看到：衣索比亞的地圖被踩在腳下、四周還圍繞著埃及國旗；它所使用的背景音樂，也明顯讓人感受到威脅。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEgypt-vs-Ethiopia-Screenshot_20240922_074502_TikTok-280x600.jpg&q=75)
+
+圖片截取自 user74220974543408 所發布的 TikTok 短片 （合理使用）
+
+Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及的軍事實力，一邊歌頌埃及與索馬利亞之間的結盟。他的影片在索馬利亞得到極大的關注，力挺兩國結盟、抵制衣索比亞區域影響力的人們，都在他的影片底下留起言來；這些以阿拉伯語、 安哈拉語 、 奧羅莫語 和英語寫下的留言多達數百條，也凸顯了這場日益升溫的數位衝突，它的影響力是多麼地無遠弗屆。
+
+這些留言的內容裡，也充斥著民族主義言論和旗幟。支持衣索比亞的一方誇誇其談，說著「衣索比亞準備好了」、「我們是非洲之王」等等大話；標記索馬利蘭國旗的人則出言力挺，將衣索比亞人稱作已經為「反擊」做好準備的「兄弟」；而另一方面，來自索馬利亞的用戶也聲稱：願意和埃及站在一起，共同對抗衣索比亞。
+
+有些用戶甚至更進一步，慫恿他人對索馬利亞境內的特定群體使用暴力。像是 @anti_qabiil2023 等等用戶，就特別鼓吹大家針對 奧羅莫人 採取暴力行動──因為 衣索比亞總理 Abiy Ahmed 也有奧羅莫血統 。這類行為，正正觸動了當地人敏感的神經。
+
+在 TikTok 上，就連開放粉絲送禮的「 直播對戰 」，也都被捲入了這場較量之中，成了用戶之間的 競賽 。有些用戶甚至安排了即時「 對戰 」，有代表衣索比亞的一方、也有代表埃及的一方，然後呼籲他們各自的粉絲踴躍送禮、以示支持。這些以玩笑為名、為時不過短短五分鐘的比賽，卻反映出了深植當地的民族主義緊張情勢。禮物多的一方就贏；這表面輕鬆的互動，卻映照出了這片土地上政治分歧的現實。
+
+這些經過扭曲的訊息，並不僅僅是出現在爆紅的影片或者迷因裡面。在支持埃及、索馬利亞的人中，就曾有變造各國領袖過去的公開演說，藉以煽動區域緊張的前例──有段流傳甚廣的〔偽造〕影片，就標榜連美國前總統 川普 本人都曾在 2020 年提及：埃及也許會「 炸毀 」 衣索比亞復興大壩 。埃及、索馬利亞陣營的有心人士便是藉此大做文章，煽動大眾對於衝突在即的恐懼。
+
+與此同時，支持衣索比亞和索馬利蘭的一方，也引用了川普過去對於索（馬利亞）裔美籍眾議員 Ilhan Omar 的攻擊，指稱索馬利亞是個「 毫無法治 」的地方，意圖破壞索馬利亞政府的威信。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FTrump-Screenshot_20240923_101751_TikTok-187x400.jpg&q=75)
+
+圖片截取自 mona_christ1 所發布的 TikTok 短片 （合理使用）
+
+衣索比亞的內部分歧，也在這場資訊站中遭到利用：支持埃及、索馬利亞主張的一方會蓄意散布一些陰謀論，刻意挑起衣索比亞僑民之間──尤其是 安哈拉民族主義 者與其他群體之間──的矛盾，意圖從內部分化衣國社會。這些陰謀論聲稱：一旦埃及與索馬利亞對（衣索比亞 總理）Abiy Ahmed 所領導 的政府動手， 安哈拉人 將會和兩國裡應外合。這些將衣索比亞政府指為國安威脅的論述，在埃及、索馬利亞陣營中大受歡迎──他們都希望能藉衣索比亞的內部矛盾來謀求到自己的利益。
+
+支持衣索比亞政府的 TikTok 用戶，也並未在這場數位衝突之中保持沉默。他們援引了衣索比亞 對抗 外來勢力的悠長歷史──包括與埃及之間的歷史 衝突 ──來回應這些陰謀論述，將衣索比亞復興大壩比作國家主權的象徵；從爭取民族自決的 大脈絡 看來，大壩在他們的心目中，是衣索比亞的榮耀。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FAI-Images-2.png&q=75)
+
+圖片截取自 GMN TV Ethiopia 的 YouTube 影片 （合理使用）
+
+支持衣索比亞政府的一方還把阿爾及利亞、摩洛哥等等向來與埃及不睦的鄰國都拖下水，試圖藉此扭轉論述，在社群媒體上為衣索比亞爭取更多支持。此外，衣索比亞近期與摩洛哥 簽訂 軍事合作協議一事，也使得鄰近各國間原已錯綜複雜的敵我關係，越加令人霧裡看花。
+
+在 TikTok 上，更有 知名帳號 透過 AI 生成、定期發布內容宣揚衣索比亞的軍事力量；經常以雄獅搭配衣索比亞國旗的影像、輔以激勵人心的背景音樂，來表示衣索比亞的軍事實力足以碾壓敵軍。也有用戶利用（衣索比亞總理）Abiy Ahmed 的聲音 生成 以阿拉伯語演說的影片，引來了數千條留言，對他的語言天賦和外交手腕大加讚揚。
+
+隨著各種未經查核的內容相繼被轉發到臉書和 X 等其他平台之上，這場假訊息之戰也如野火燎原、難以遏止──各種迷因和模仿言論迅速地傳了開來，錯誤的訊息四處流竄，也讓本就岌岌可危的地區情勢更為緊張。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FAI-Images.png&q=75)
+
+圖片截取自 GMN TV Ethiopia 的 YouTube 影片 （合理使用）
+
+雖然 TikTok 已仿效 Meta 監督委員會的模式，針對南撒哈拉地區 成立 了安全諮詢委員會。不過，此舉能否有效遏止有害內容傳播，不讓這片土地更添動盪，仍有待觀察。
+
+隨著網路不實訊息和國際現實衝突之間的距離越來越小，非洲之角為這場數位戰爭可能付出的代價，只會有增無減。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-03-at-17.31.30-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FWikiGhanaIMG_2477-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[非洲之角：社群媒體激化區域情勢](https://zht.globalvoices.org/2024/10/12/36637/)｜授權：CC BY 3.0
+
+
+---
+## [尼泊爾：服務小眾的紀錄片工作者──Rajan Kathet 專訪](https://zht.globalvoices.org/2024/10/07/36602/)
+
+*2024-10-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff6d847b1d8bd5f436cff00a3408b2cb4%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F348.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM-800x420.png&q=75)
+
+來自 TIDF YouTube 頻道 的 Rajan Kathet 紀錄片《巡冬沒有假期》截圖
+
+以尼泊爾這個地處喜瑪拉雅山麓的國家來說，劇情片在當地的發展算是相當蓬勃，但紀錄片可就相對小眾、鮮為人知了。在尼泊爾，屬於紀錄片的影展屈指可數；而聚焦於山間生活和高山探險、也關心氣候變遷與偏鄉議題的加德滿都國際高山電影節（Kathmandu International Mountain Film Festival，簡稱 Kimff），就是其中一個。在 2024 年的影展期間 ，他們便放映了來自十幾個國家、超過 20 部的電影。
+
+但在一年一度的影展之外，這些尼泊爾紀錄片工作者平時的生活又是如何呢？為了深入了解這一小群電影人所面臨到的挑戰與喜悅，全球之聲對 Rajan Kathet 進行了採訪──這位加德滿電影工作者的作品橫跨劇情片與紀錄片，也曾經參與過歐洲的 DOCNOMADS 碩士學程、 柏林影展人才計畫 及 Global Media Makers 等交流計畫。
+
+本次的訪談是在加德滿都的面談過後，透過電子郵件完成的。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FRajan-Kathet_-BT-433x600.jpg&q=75)
+
+Rajan Khatet：本照片經授權使用
+
+Filip Noubel（FN）：在尼泊爾，紀錄片工作者會面臨到的挑戰主要會有哪些？
+
+Rajan Kathet (RK): The primary challenges for documentary filmmakers in Nepal are funding and market access. The overwhelming majority of films produced in Nepal are fiction, with nearly all financiers, distributors, and producers focused solely on this genre. State support is virtually nonexistent, and there are almost no venues to screen documentaries domestically, pushing filmmakers to seek opportunities abroad. While charity screenings or limited runs in theaters do occur, they rarely ensure financial returns and often serve more as symbolic gestures than viable income sources. Nepali television channels do not typically purchase documentaries, unlike their counterparts abroad. To have a documentary broadcast on Nepali TV, filmmakers often need to buy airtime or find commercial sponsors to cover the costs. Consequently, initiating and completing a documentary in Nepal is a formidable task, often requiring collaboration with international producers to access grants from Europe or America.
+
+Rajan Kathet (RK) ：對於我們這些紀錄片工作者來說，最大的挑戰就是如何取得資金、如何打入市場。因為尼泊爾絕大多數的電影都是劇情片，所以幾乎所有的金主、發行商和製片人也只會關注這個類型的電影。來自政府的支援基本上是沒有，你在尼泊爾也幾乎找不到願意放映這些紀錄片的地方，以致於紀錄片工作者也只好轉往國外去尋求發展。慈善放映會或者電影院的小規模放映偶爾還是會有，但不太能為我們帶來穩定的經濟回報；與其要說這些是穩定的收入來源，不如說還算有點象徵意義吧。和國外相比，這裡的電視台也不大會購買紀錄片；如果我們希望自己的紀錄片能在電視上播出，往往就得自掏腰包購買時段，或者去拉廣告來支應相關費用。所以說，在尼泊爾，要把一部紀錄片從無到有製作完成，真的是艱鉅的挑戰；要沒有歐美等國外資金的配合，通常是辦不到的。
+
+FN：那以亞洲來講，有什麼地方或者影展是可以讓你放映作品、和同行交流的嗎？
+
+RK: For the past two decades, South Korea has been a prime destination for Nepali filmmakers seeking grant support and prestigious premieres, whether Asian or World. The Busan International Film Festival stands out as a top priority, especially for fiction filmmakers, due to its rich array of market forums and workshops aimed at nurturing Asian talent. In recent years, however, Nepali filmmakers have expanded their reach to other Asian festivals in Japan, Hong Kong, Taiwan, India, Singapore, and beyond. My first feature documentary, “No Winter Holidays”, received financial support from DMZ Docs in South Korea, where it also had its Asian premiere. The film enjoyed a successful run across major Indian festivals like Dharamshala IFF , MIFF Mumbai, Kolkata IFF, and Kolkata People's Film Festival , and was recently showcased at the Taiwan International Documentary Film Festival  (TIDF) and the Golden Apricot International Film Festival in Armenia.
+
+RK ：在過去的二十年裡，南韓已經成了尼泊爾電影工作者找尋資金和放映機會的首選──不管是以亞洲或者全世界來講。以劇情片來說， 釜山國際電影節 是首選中的首選──它不但為電影人提供了許多曝光、交流的機會，也栽培了不少亞洲的後起之秀。不過近年來，尼泊爾的電影工作者也把觸角延伸到了亞洲的其他地方──你在日本、香港、台灣、印度、新加坡等地的影展，都可以看到他們的蹤影。我第一部紀錄長片《巡冬沒有假期 》的資金就是從南韓的 DMZ 國際影展 來的，也在那裡舉辦了亞洲首映；它在印度 達蘭薩拉 、孟買、 加爾各答 等地的幾個主要影展都得到不錯的迴響，最近也 獲選 在台灣的國際紀錄片影展及亞美尼亞的 金杏國際電影節 進行了放映。
+
+《巡冬沒有假期 》 曾在 2023 年 12 月的 尼泊爾國際人權影展 奪得了 最佳紀錄片 的獎項；它描繪出了尼泊爾兩名〔冬季〕留守的鄉下寡婦，因為自身的性別、種姓及社會地位，在傳統眼光之下所面臨到的各種歧視。以下是這部紀錄片的預告片段：
+
+想了解更多關於台灣國際紀錄片影展的故事嗎？延伸閱讀： 台灣國際紀錄片影展聚焦緬甸
+
+FN：你也和來自台灣的團隊合作拍攝過紀錄片。對你來說，那是怎樣的經驗？
+
+RK: After the COVID-19 pandemic, I coordinated the Nepal production of the Taiwanese feature documentary ‘After the Snowmelt’ ( 雪水消融的季節), directed by Lo Yishan ( 羅苡珊) . This personal documentary follows Yishan as she retraces the final journey of her friend, who tragically lost her life in a weather-related incident in Nepal. Due to travel restrictions, the director and her team could only manage the second of the two scheduled filming trips to Nepal. For the first schedule, immediately after the pandemic, my team at Salpa Films and I handled all the filming. During the second schedule, I primarily assisted Yishan's team with logistics, permits, and other essential support. The film premiered at Visions du Réel festival in April 2024 and is now traveling around the film festivals.
+
+RK： 疫情過後，我和來自台灣的 羅苡珊 導演合作，負責《雪水消融的季節》這部紀錄長片在尼泊爾的拍攝調度。苡珊導演有個朋友，因為氣候因素在尼泊爾不幸喪生；這部片子紀錄的就是苡珊導演踏上朋友的足跡、試圖還原朋友生命中最後時刻的心路歷程。因為疫情期間的旅遊限制，苡珊導演和他的團隊沒有辦法來到尼泊爾參與第一次的拍攝行程，所以這次的拍攝就由我和我在 Salpa 的製作團隊全權負責；在第二次的拍攝行程中，我擔任的就比較是協助的角色，幫忙苡珊導演的團隊處理一些後勤補給、登記許可之類的行政工作。 2024 年四月 的時候，這部紀錄片在瑞士的真實影展進行了首映；目前正在各大影展進行巡迴放映。
+
+FN：你目前手頭上有哪些拍攝計畫？你認為你個人的職業生涯又會往哪個方向發展？
+
+RK: I'm currently involved in several projects. I'm writing a short fiction film working-titled ‘Oxygen’, which explores the father-son relationship in the aftermath of the COVID-19 pandemic. Additionally, I'm researching and developing a feature documentary focused on caste-based social discrimination in Nepal, a project that was presented at the Doc Station of Berlinale Talents and Docedge Kolkata earlier this year. I'm also working on a concept for a TV documentary in collaboration with an Indian filmmaker, whom I supported as a Nepal producer for his TV docu-series ‘A Himalayan Endgame’, which is now in post-production.
+
+In the past, sustaining a career in filmmaking has been challenging, but in recent years, I've found a more stable path. Connecting with international filmmakers has led to various collaborations, which have helped me secure work and, in turn, allowed me to develop my projects with less financial strain. In the next few years, I see myself distributing my second feature-length documentary while seeking funding for my feature fiction film.
+
+RK： 我手上現在有幾個不同的計畫：我正在寫一部叫做《氧氣》（暫定）的短片，主要探討的是疫情後的父子關係；與此同時，我也在為一部紀錄長片進行籌備和研究──我今年稍早才在柏林影展人才計畫和加爾各答亞洲紀錄片論壇上分享過這個計畫，它要探討的是尼泊爾種性制度之下的社會歧視。另外，我也在協助一位來自印度的電影工作者，為一部叫做《A Himalayan Endgame》（決戰喜瑪拉雅）的電視紀錄片進行構思，擔任尼泊爾方面的製作人──現在這部紀錄片已經進入後製階段了。
+
+在過去，作為電影工作者要生存下來確實不大容易；但這幾年下來，我也找到了比較穩定的工作方式──多和國際電影工作者進行合作可以為我們帶來許多機會，這不但讓我的工作比較穩定，也讓我可以在資金壓力比較小的狀況之下，好好地去籌備拍攝計畫。往後幾年之內，我希望可以推出我的第二部紀錄長片，同時為我籌備中的劇情片尋求資金。
+
+RK： 《巡冬沒有假期 》首次在尼泊爾上映，是在 2023 年的尼泊爾國際人權影展──它在那次的影展得到了最佳紀錄片的獎項；影展之後，隨著這部電影逐漸得到國際的關注、也贏得了更多的獎項，我們決定在加德滿都的一家戲院讓它重新上映。我們本來只規劃了一週的檔期、一天一場，但觀眾的反響超乎了我們的預期──因為觀眾的大力支持以及媒體的廣泛報導，原先不過一週的檔期最後變成了一個月。這在尼泊爾的紀錄片來說，算是罕見的成功，因為觀眾在影展之外，並沒有觀看紀錄片的習慣；但話說回來，尼泊爾多數的紀錄片要不出自企業、國際非政府組織之手，要不就是一些宣導影片，所以我們的片子算是相當令人耳目一新。儘管我們並沒有做太多的宣傳，但靠著觀眾的口碑、正面的影評，我們的片子還是整整在戲院上映了一個月之久。
+
+RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國家還有許多你在一般的媒體和電影裡面看不到的地方。你在大部分電影裡面所看到的「鄉村」，描繪的不是加德滿都的鄰近地區，就是熱門的旅遊景點；但在尼泊爾，其實還有很多連政府、媒體、電影工作者都鮮少踏足的偏遠地區。到頭來，尼泊爾電影中所呈現出來的「鄉村」，多半都侷限在了一種關於「鄉村」的刻板印象裡；〔多數人〕只是不斷複製前人的套路，根本沒有好好去探索這片土地，好好去認識它的豐富多變以及細緻風貌。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FAmbar-Sahil-Chatterjee-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01080-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[尼泊爾：服務小眾的紀錄片工作者──Rajan Kathet 專訪](https://zht.globalvoices.org/2024/10/07/36602/)｜授權：CC BY 3.0
+
+
+---
+## [抵制新疆棉花，對中亞的環境和勞工權利影響有多大？](https://zht.globalvoices.org/2024/10/03/36657/)
+
+*2024-10-03*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F3216-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F3220-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F771b4c1016ca2d131c2c3dd86bf21f83%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FCotton_cultivation_in_Uzbekistan_01-800x450.jpg&q=70)
+
+烏茲別克的棉花採摘工人。圖片來自 Wikipedia 。 創用CC授權 CC0 1.0
+
+近年來，國際社會因人權侵害的擔憂而 抵制 產自 新疆 的棉花。在中國國家主席習近平的領導下，北京當局對新疆的穆斯林少數民族實施 任意拘留與強迫勞動 。對此，一些全球棉花買家選擇從其他地區採購棉花以滿足需求。
+
+這種抵制對全球其他棉花生產區域產生了連鎖效應，而這些地區的棉花種植也面臨 環境問題 和 人權侵犯問題 ，烏茲別克便是一個顯著例子。該國的棉花種植導致了 鹹海的乾涸 ，這是全球最嚴重的環境災難之一，而 強迫勞動也存在了數十年 之久。
+
+新疆位於中國西北部，與中亞接壤，是約1200萬 維吾爾人 的家園。維吾爾人主要信奉伊斯蘭教，使用突厥語。自1950年代以來，中國共產黨將新疆的經濟置於一個名為「生產建設兵團」（簡稱「兵團」）的準軍事組織的控制之下。此後，新疆開始大規模生產棉花。
+
+研究人員 和人權組織指出，兵團 強迫 當地居民和超過 50萬名 囚犯從事採礦、建築、製造及棉花收割，工作條件極為惡劣。如今，新疆在中國的棉花生產中佔據重要地位， 佔 全中國產量超過85%和全球供應量的20%。新疆棉花大約仍有 三分之一 是生產建設兵團生產的。
+
+新疆的棉花產業以往仰賴人工採摘。儘管中國官方 聲稱 在機械化採收上取得了重大進步，但據 中國官方媒體 和政府統計數據，新疆南部仍有60%的棉花依賴人工採收。近年來，人權組織和國際媒體揭露中國存在系統性的強迫勞動，當局迫使維吾爾族及其他穆斯林少數民族在 棉田 和 工廠 工作。
+
+對此，中國當局一再否認存在強迫勞動。據中國官方媒體報導，新疆的棉紡行業 雇用了近百萬工人 。國際組織則認為，這些勞動計畫是中國維持新疆政治穩定的 更廣泛戰略 的一部分。在國際上，美國政府率先禁止進口新疆棉花，並在2021年立法 禁止 幾乎所有產自新疆的商品。 Nike 、H&M和 Burberry 等品牌也公開切斷了與新疆棉供應商的合作，這些舉動引起了中國消費者的 譴責和抵制 。
+
+國際上的反對聲音不僅對新疆產生了影響，還引發了對全球棉花供應鏈的審查，另各國家和企業重新思考其對中國的依賴。
+
+近年來，為了規避中國不斷上升的勞工成本以及西方對中國產品日益嚴格的監管，許多產業，尤其是紡織與服裝業，將生產線從中國 轉移 至 越南 、 孟加拉 和土耳其等國家。然而，這種尋求更公平棉花供應鏈的需求，反而加劇了當地的環境問題和勞工權益狀況惡化。
+
+棉花是土地、水和勞動力最密集的農產品之一。在發展中國家和地區，棉花產業長期以來面臨勞工剝削和 環境污染問題 ，如水資源枯竭、土壤污染及農藥過度使用。
+
+烏茲別克作為中亞最大的棉花生產國，由於管理不善和陳舊技術，每年 約有 60%的農業用水被浪費。該國在棉花生產中也存在嚴重的 勞工剝削 。自2011年以來，由於使用 童工 和強迫勞動，烏茲別克的棉花產品面臨全球抵制， 超過330個國際品牌及零售商 支持了這一抵制。在烏茲別克政府在國際社會的壓力下承諾進行農業改革，並在棉花收穫期間消除強迫童工勞動後，國際社會在2022年 撤銷了相關抵制 。
+
+然而，專家認為，勞動風險依然非常高。烏茲別克人權論壇（Uzbek Forum for Human Rights）位於德國的非政府組織主任烏米達·尼亞佐娃（Umida Niyazova）在接受全球之聲採訪時表示：
+
+烏茲別克仍然不願改變其反市場的棉花產業監管規則。中央政府和地方當局仍在實施配額制度，每個地區都必須生產一定量的棉花，並專門分配土地給農民種植棉花。
+
+這種配額制度及其相關的行政壓力在一場 視訊會議 體現得淋漓盡致，烏茲別克總統副顧問舒克拉特·加涅夫（Shukhrat Ganiev）直接威脅農民說：「我不在乎你們怎麼做，但你們必須交出1.1萬噸棉花。不要開玩笑，不要開玩笑——否則你們和地方領導人會面臨非常嚴重的後果。」
+
+2022年，國際社會撤銷對烏茲別克棉花的抵制時，恰逢 對新疆棉花實施制裁制 。許多紡織品牌因烏茲別克的環境和人權問題而對與其合作持謹慎態度，但烏茲別克官員還是試圖利用這一機會。雖然品牌不願將其供應鏈從新疆轉移到烏茲別克，但烏茲別克總統還是宣佈了一項雄心勃勃的計畫，即到2027年將該國打造成 紡織業中心 ，並將紗線產量提高到100%。為了推動這一戰略，烏茲別克政府打算創建紡織生產區，並在2027年前免除該區的稅收。
+
+由於政治、地理和社會因素的綜合影響，烏茲別克特別容易收到氣候危機的影響，環保組織在2020年將其 在181個國家中氣候風險排名第96位 。為緩解這一情況，烏茲別克於2015年簽署了《 聯合國氣候變化框架公約 》（UNFCCC）和《巴黎協定》，以及《聯合國歐洲水與健康議定書》，該議定書旨在透過更好的水資源管理來保護人類健康與福祉。儘管烏茲別克政府作出了承諾，但農業改革缺乏進展，同時對農民的控制十分嚴格，這使專家對其政府的承諾 持懷疑態度 。
+
+中國長期以來都是烏茲別克的重要外國投資者之一。自2017年以來，中國在烏茲別克的投資規模 增加了五倍，達到111億美元 。烏茲別克貿易與投資部長拉齊茲·庫德拉托夫（Laziz Kudratov）表示，中國的投資 主要集中在紡織業和農業 。儘管烏茲別克政府對與中國的合作表示歡迎，但人權捍衛者對於勞工權利和環境保護的透明度表示擔憂。烏茲別克人權論壇的尼亞佐娃在接受全球之聲採訪時表示：
+
+當我們探討（烏茲別克的）中資紡織工廠或棉花產業時，我們需要明白任何倡議工作都沒有辦法進行。當我們進行抵制烏茲別克棉花的運動時，西方公司紛紛響應，但中國公司豪不在意。他們繼續購買烏茲別克棉花，並且對人權侵犯或環境正義毫不關心。如果西方公司來到烏茲別克會好得多，因為他們在勞動和環境方面遵循非常嚴格的規定。我們在中國公司身上看不到這種情況。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F1024px-Oil-well-donkeys-Balkan-province-Turkmenistan-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2FScreen-Shot-2021-02-13-at-16.34.17-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[抵制新疆棉花，對中亞的環境和勞工權利影響有多大？](https://zht.globalvoices.org/2024/10/03/36657/)｜授權：CC BY 3.0
+
+
+---
+## [巴西電動車蓬勃發展背後的中國影響力](https://zht.globalvoices.org/2024/09/30/36630/)
+
+*2024-09-30*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fac8ae4561446cfdaba97cfb624fd4f08%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F3218-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F771b4c1016ca2d131c2c3dd86bf21f83%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F07%2F1024px-BR_Nissan_Leaf_08_2013_Rio_6908-800x450.jpeg&q=75)
+
+里約熱內盧的計程車 Nissan leaf。圖片來自 Wikipedia license CC BY-SA 3.0
+
+巴西的溫室氣體排放量在全球排名第六，僅交通運輸一項就佔該國總排放量約 16%。其中一個主要原因是柴油和汽油的消消耗量龐大 。 研究 顯示，儘管電動車（EV）的製造需要消耗更多能源來生產電池，但在整個生命週期內，其 碳排放量卻顯著低於燃油車 。因為這顯著的碳排放差距，電動車在巴西的綠色能源轉型中將扮演關鍵角色。
+
+目前，巴西絕大多數的電動車都是從中國進口的。為了保護新興的國內產業，巴西對來自中國的電動車重新徵收進口稅，同時推出了一項名為「Mover」的 新政策 ，以支持國內企業在創新方面的投資。中國企業正調整策略以適應這項新政策，並試圖在巴西的鋰礦開採產業中取得一些控制權，鋰是製造電動車電池的關鍵原材料。
+
+在巴西的2.15億人口中，電動車在過去幾年裡穩步上升，逐漸流行。2023年， 電動車的銷量 與上一年相比增加了91%——這很大程度上歸功於中國電動車的進口和中國廠商日益增強的影響力。但儘管中國企業在巴西市場取得進展，它們也開始面臨重重障礙，例如價格高昂、巴西基礎設施不足，以及目前市場主要僅限於巴西的上層經濟階層。
+
+巴西立法者鼓勵本國汽車行業的綠色轉型已久。早在2018年，巴西聯邦政府就啟動了「 Rota 2030 」計劃，目標是在2030年使電動車銷量占巴西汽車總銷量的30%。去年12月，「 Mover 」新計劃取而代之，旨在為汽車製造商提供金融信貸，以換取廠商對永續交通的投資，包括電動車和油電混合車。該計劃希望擴大對能源效率的投資，設置汽車製造的回收最低標準，並通過稅收補貼來激勵汽車製造商減少污染。
+
+巴西副總統杰拉爾多·阿爾克明（Geraldo Alckmin）稱這一計劃為「史上最大的脫碳計劃」。到2029年1月，該計劃將發放約35億美元的金融信貸。據 全球顧問公司KPMG稱 ，「Mover」有潛力加速巴西汽車行業的脫碳進程。
+
+這些計劃似乎正在刺激電動車市場。巴西電動車協會（ABVE）的 數據 顯示，2023年，輕型電動車（LEV）的銷量在巴西達到近94,000輛。輕型電動車與傳統車型（如電動自行車、電動踏板車和微型電動車）相比，通常體積更小、重量更輕且更節能。儘管這僅占2023年巴西所有汽車銷量的4.3%，但電動車的銷量呈明顯上升趨勢。
+
+據Dialogue Earth報導，巴西汽車市場知名顧問公司 Bright Consulting 的Murilo Briganti表示：「中國意識到電動車技術有潛力解決一些重要問題，如減少空氣污染、過度依賴進口石油，及重建2008年金融危機後的經濟。」
+
+為了激勵本土產業發展，巴西從2022年7月起提高了新能源汽車的 進口稅。自2022年1月起 ，全電動車需繳納10%的進口稅，今年六月該數字將增至18%，到2026年7月將達到35%。為避免高額進口稅，一些中國汽車公司開始將部分產能轉移到巴西。中國電動車巨頭比亞迪已在巴西東北部巴伊亞州開始 建設 大型生產基地，新工廠預計將於2024年底或2025年初開始運作。中國民營電動車製造商長城汽車去年宣布，其位於聖保羅州伊拉塞馬波利斯的工廠計劃於 2024年下半年 開始運作。
+
+另一個使巴西成為電動車製造商理想基地的因素是該國 豐富的鋰礦儲量 ，因為鋰是用來製造電動車電池的主要礦物。位於巴西米納斯吉拉斯州的 熱基蒂尼奧尼亞山谷 ，橫跨數個市鎮，擁有該國最大的鋰儲量，共有45個礦床。同時，這片地區也是許多傳統巴西社群的家園，如 quilombolas 社區（quilombos是指逃亡以尋求自由的前奴隸後裔的社區）和一些原住民社區。
+
+根據巴西中國企業委員會 CEBC的報告 ，2015年巴西幾乎不生產鋰礦，但到2023年，巴西鋰產量將佔全球市場的2%。同年，巴西將該地區開採的第一批鋰出口到中國。然而，比亞迪等中國公司卻希望對當地鋰資源開採擁有更大的話語權。今年1月， 路透社報導 ，比亞迪正與米納斯吉拉斯州目前的鋰礦運營商Sigma Lithium談判，商討可能的供應協議、合資或收購事宜。儘管鋰是電動車轉型的關鍵要素，但其開採對 環境 和 生態 造成重大影響，破壞保護區附近的景觀、野生動物和當地人的居住。
+
+鋰礦開採的環保代價顯而易見，且影響深遠。例如，當地將大量的淡水——這些採礦區域內的珍貴資源—— 轉用於鋰礦開採 。
+
+電動車製造商對鋰的需求遠高於電子裝配線或手機製造商，平均每輛車需要50公斤（110磅）的鋰，公車則需要200公斤（441磅）。據 CEBC報告 估計，未來幾年全球對鋰的需求將迅速增長，到2030年可能達到180萬噸，是2020年的六倍。
+
+儘管電動車行業看起來前景大好，但電動車製造商在巴西仍面臨兩個重要挑戰：與燃油車相比，電動車價格高昂；在這個幅員遼闊的國家，缺乏可靠的充電站基礎設施。國際會計公司 安永（EY）在2023年底進行的一項調查 顯示，約57%的巴西人表示有意願購買電動車，主要動機是高油價。同一項調查顯示，約30%的受訪者目前由於充電基礎設施不足而猶豫不決。
+
+第三次《電動車年度指南》 顯示，2019年，巴西只有220個充電站。隨後幾年，充電站數量大幅增加，截至2023年12月，巴西已有3,800個運作中的充電站。國家電動車平台（PNME）估計，到2025年，巴西將有10,000個運作中的充電站。電動車公司也必須加倍努力來建設基礎設施。據路透社報導，今年2月，比亞迪宣布與殼牌和Cosan控股的糖和乙醇公司Raízen聯手，在巴西的8個城市建立共600個充電站 網絡 。
+
+另一個重要的討論點是，哪些巴西人能夠參與這場電動車的轉型？
+
+PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區占2023年電動車總銷量的一半。相比之下，北部地區的銷量卻低於3%。 數據顯示 ，購買電動車較多的州大多是經濟較富裕的州，這凸顯了需要制定全國性政策，以確保所有人能平等獲得電動車。由於電動車的生產成本比燃油車高出10%至30%，這可能導致電動車僅對巴西的上層社會經濟階層可及。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F01%2FScreenshots-from-El-Comercio-Caracas-Jan-3-2026--400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F16531213928_dcdd2b0e8a_b-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[巴西電動車蓬勃發展背後的中國影響力](https://zht.globalvoices.org/2024/09/30/36630/)｜授權：CC BY 3.0
+
+
+---
+## [非洲米翁波林地遭破壞，中國是否需要負責？](https://zht.globalvoices.org/2024/07/11/36480/)
+
+*2024-07-11*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FFlickr_-_ggallice_-_Miombo_woodland_1-800x450.jpeg&q=75)
+
+米歐波林地。圖片許可：Wikicommons license CC BY 2.0 DEED
+
+米翁波林地 涵蓋了剛果盆地和南部非洲的好幾個國家。 這些林地由熱帶和亞熱帶草原組成，每公頃每年可吸收 0.5 噸至 0.9 噸的碳 ，使它們成為抵消人類碳排放的重要組成部分。 布隆迪、坦尚尼亞、馬拉威、剛果民主共和國、安哥拉、莫三比克、南非、納米比亞、尚比亞和辛巴威等擁有米翁波林地的國家從森林中受益匪淺，因為這些森林能有效對抗全球暖化和侵蝕現象，並有助於 限制該地區的氣候災害 。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FNyika_miombo-800x450.jpg&q=75)
+
+馬拉維的米翁波森林。圖片許可： Wikicommons license CC BY-SA 3.0
+
+同樣地，林地及其生態系統在支持當地生計、經濟和文化方面也至關重要。例如，當季節交替，米翁波林地樹木開始落葉，使 紅蘑菇 得以生長，在基隆地語中，這種蘑菇被稱為 “Kabengera ”。每公斤紅蘑菇的價格在 5-7 美元之間，是利潤豐厚的經濟資源。這對布隆迪和坦尚尼亞尤其如此，因為這兩個國家的 人均收入 ，是米翁波森林覆蓋的地區最低的。
+
+據莫三比克 總統菲利佩-紐西（Filipe Nyusi） 稱，南部非洲、東非和中非至少有 3 億人受益於米翁波林地的產物。米翁波林地也是一些 特有動物 的家園，包括獅子、類人猿、大象、犀牛等。儘管這片林地如此重要，但外國投資者，特別是 中國貿易 公司，正在參與非法砍伐森林，用於採礦、伐木和貿易等目的。
+
+在米翁波森林和剛果盆地，許多伐木公司與中國的關係錯綜複雜。米翁波森林 四分之三 的木材出口到了中國。同時，中國也是最大的原木進口國，總共進口了全世界三分之二的熱帶原木。根據中國國家林業和草原局（NFGA）的 數據 ，2019 年中國的 木材消費量 為 4.31 億立方公尺原木量（RWE），其中 90% 用於建築、造紙和家具製造。
+
+當地中國​​公司在促進當地木材貿易和出口方面發揮了 關鍵作用 。然而，中國公司是否遵守當地的伐木法規仍有待檢視。
+
+這些中國伐木公司 大多是私人公司 ，少量是國營企業。表面上看，大多數公司都獲得了木材採伐權。例如，在加彭，中國公司擁有 25% 的木材採伐權，並且 仍在不斷上升 。然而，擁有這些採伐權並不意味著這些公司遵循了法律規定。 2022 年，西班牙報紙《國家報》的 一項調查 顯示，許多中國公司透過賄賂當地政府官員來非法取得伐木權。
+
+在剛果共和國北部的 亞里瓦薩 （Yaliwasa），數百年的熱帶雨林樹木迅速被砍伐，並非法運往中國等國家。 據調查 ，參與毀林的一家公司是來自中國的企業 Fodeco。儘管由於該公司缺乏工業伐木經驗，違反了剛果關於新工業伐木暫停 20 年的禁令，Fodeco 還是在連續幾任剛果部長的保護下從事這項業務。
+
+「在剛果民主共和國，任何文件、任何合法性的證明都可以買到；行政機構就是販賣合法性的機器，」一位在剛果民主共和國從事森林治理諮詢的國際顧問 告訴《國家報》 ，在訪談中，他要求匿名。
+
+Fodeco 公司不是孤例 。 Downstream 是一家在香港註冊的公司，它是 Booming 集團 的子公司，同樣 違反了剛果法律 而從事硬木採伐。這些公司也獲得了當地的伐木許可證，在地方政府官員的參與或默許下，從事非法伐木和運輸。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-05-at-6.54.32%E2%80%AFPM-652x600.png&q=75)
+
+在 Linkedin 上的一篇帖子中，Booming Green 公司董事長宣傳了該公司的瀕危樹種 Afrormosia。
+
+在許多非洲國家， 許可證濫用現象普遍 。在莫三比克，當地知情人士聲稱，出口一個貨櫃的不合規原木，賄賂價格約為 520 美元，通常需要向至少四名政府官員行賄。在喀麥隆，一些非法企業甚至僱用官員，來護送非法木材運輸。這些政府官員協助溝通，確保在檢查站通行無阻。這種私相授受是另一種違反伐木禁令的形式。
+
+根據 研究人員的說法 ，莫三比克在 2000 年至 2010 年間接受了多達 66 個由中國公私投資者擁有的計畫。
+
+近年來，莫三比克與坦尚尼亞邊境處 面臨叛亂 。從 2017 年到 2023 年， 約有370 萬 噸木材從莫三比克出口到中國——有時來自叛亂者控制的地區——使該國成為中國的主要木材供應商。美國非政府組織 環境調查署（EIA） 的一份報告顯示，超過 89% 的木材出口是非法的，其中大部分是稀有的瀕危紅木。
+
+儘管中國禁止從非洲國家進口瀕危樹種，但與米翁波林地相關的木材貿易仍在增加，每年估計有價值 2,300 萬美元的非法木材出口。根據 BBC 報道，這些非法木材交易的收入大部分被用於 資助恐怖組織 。調查記者追蹤了 2023 年 10 月至 2024 年 3 月間運往中國的 300 多個貨櫃，發現每個貨櫃的價值為 6 萬美元，總計 1800 萬美元。
+
+在非洲， 非洲聯盟等 當局意識到了這一問題，正在 嘗試尋找解決 非法採伐木材和礦產之道。大多數共享該森林的國家在 2022 年簽署了 《馬布多宣言》 ，旨在保護這一面積超過270萬平方公里的地區。
+
+此外，莫三比克總統菲利佩·紐西發出了警告，該國因故意損害、非法木材貿易和米翁波林地的非法採伐，而每年損失相當於 1000 個足球場 的森林。在美國的米翁波保護研討會上，紐西談到了與該地區國家元首合作以應對米翁波森林消失的必要性。 「要走得更遠，我們必須一起努力，」 他說 。
+
+近年來，非法木材不斷從非洲流入中國市場，但要界定非法採伐責任卻一直困難重重。 2023 年，國際環境監督組織 全球見證 （Global Witness）報告稱，剛果金的百盛林業發展公司，在六個月內向中國萬鵬木業有限公司出口了價值 500 萬美元的非法採伐木材。
+
+對此， 中國海關官員 回應媒體稱，由於採伐發生在剛果共和國，調查應由地方政府進行。如果剛果民主共和國提出請求，中國政府可以調查涉及非法採伐的中國公司和公民。整體而言，中國當局對跨國商業調查的態度是 基於自願整治 。因此，整個過程是否合法，全靠企業自我約束。
+
+這種立場常常自相矛盾。因為在剛果（金）等貪腐猖獗的國家，法律條文往往等同於賄賂的談判。根據 2023 年清廉印象指數 ，剛果（金）在180個國家中排名第158。
+
+全球見證調查員 查理·哈曼斯認為 ，遏制非法木材生意唯一真正有效的方法是中國在 《森林法》 中，明確禁止進口非法海外木材。近年來，中國採取了一些措施來實現這一目標。 2020 年 7 月，中國修訂了《森林法》，為追蹤非法木材來源建立了法律基礎。
+
+木材加工企業應建立原材料和產品進出賬簿。任何單位和個人不得購買、加工或運輸明知是非法來源的木材，如被盜木材或濫伐木材。
+
+Timber processing enterprises shall establish ledgers for the entry and exit of raw materials and products. No unit or individual may purchase, process, or transport timber known to be of illegal origin, such as stolen or indiscriminately logged timber.
+
+然而，這項規定尚未明確涵蓋進口木材，也不要求企業對其木材採購進行盡職調查。中國自然資源部已經將 修改這項規定 列入其修法議程，何時實施，仍未可知。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ffd2f43926014b3737c8d77ccb34a0eea%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F3144-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F433-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F771b4c1016ca2d131c2c3dd86bf21f83%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEthiopiavsEgypt-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FWikiGhanaIMG_2477-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[非洲米翁波林地遭破壞，中國是否需要負責？](https://zht.globalvoices.org/2024/07/11/36480/)｜授權：CC BY 3.0
+
+
+---
+## [歷史性公投之後，厄瓜多真的會停止在亞馬遜地區開採油田嗎？](https://zht.globalvoices.org/2024/07/11/36466/)
+
+*2024-07-11*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F16531213928_dcdd2b0e8a_b.jpg&q=75)
+
+厄瓜多的亞蘇尼公園 （Yasuní National Park） , 照片來源：Matt Hewit。拍攝於2015年。 CC BY 2.0 .
+
+去年八月，厄瓜多人 創造了歷史 ，人民投票決定永久將超過七億桶的原油留在地底下，這裡同時也是地球上最具生物多樣性的地區之一。厄瓜多成為世界上首個透過公投，停止石油開採的國家。
+
+Ayer Ecuador aprobó dejar bajo tierra para siempre un yacimiento de petróleo que se ubicaba justo en una de las áreas más biodiversas #Yusuní
+
+¿Por qué este resultado?
+
+Acá el Preámbulo de su constitución https://t.co/OqvDZlzRVZ pic.twitter.com/ozz2SRQi2R
+
+— Hernán Silva Bórquez 🇯🇴 (@silva_her) August 21, 2023
+
+[Post 1] 從明天開始，許多智利人將不得不向厄瓜多學習，學習它對自然和生物多樣性的嚴密保護。他們努力將石油留在地底。保護和保存石油，是為了生命。此外，他們還擁有更加生態友好的憲法，這一點也非比尋常。支持 #Yasuni
+
+[Post 2] 就在昨天，厄瓜多批准將位於生物多樣性最豐富地區之一的油田，永遠留在地下#Yusuní 為什麼會這樣？以下是它的憲法序言。
+
+儘管有環保人士和原住民團體的壓力，厄瓜多政府現在計劃 無視這次公投的結果 ，聲稱這一決定是為了將資金投注在 遏制毒品販運集團 近期激增的暴力。持有該保護區多項石油鑽探合約的中國石油集團，「中國石化集團」（以下簡稱中國石化）和「川慶鑽探工程有限公司」（以下簡稱川慶鑽探工程），對政府的決定保持沉默。
+
+希門尼斯 （Manuel Bayón Jiménez）是「亞蘇尼多斯」( YASunidos) 的成員，他 表示，中國很少表態。亞蘇尼多斯(YASunidos) 是一個位在厄瓜多的社運組織，十多年來一直反對在亞蘇尼國家公園 (Yasuní National Park) 中，佔地約675平方英里的原始亞馬遜雨林進行開採，這個油田叫做伊什平戈-蒂普蒂尼-坦博科查( Ishpingo-Tiputini- Tambococha ) ，簡稱叫ITT區塊（ITT Block）。
+
+Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con intenciones de presionar las decisiones del gobierno. Las empresas chinas, no lo hacen de manera pública, no es el mecanismo de China.
+
+與在厄瓜多的美國公司總是發布聲明影響政府決策的作法不同，這些中國企業一貫傾向於不在這些問題上公開發言。他們沒有發言人或公開聲明。
+
+希門尼斯表示，中國石化和川慶鑽探工程等中國石油集團通常將實地營運和社會責任交給厄瓜多國營石油公司（Petroecuador）。 「我在ITT沒有看到一個中國工人。」
+
+厄瓜多政府已將 ITT 區塊的 四份敏感石油鑽探合約 授予這兩家公司，價值數十億美元，這兩家公司是中國國營企業「中國石油天然氣集團公司」 (CNPC) 的子公司。厄國對中國的長期債務是推動ITT區塊石油擴張的關鍵原因之一，因為根據其債務重組計劃，該國已同意至少在2025年之前透過石油來 償還債務 。但根據目前公投的結果，無論他們的合約或營運狀況如何，他們都必須在一年內停止在ITT區塊的所有活動。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F32317210836_80b0a0cb0e_o-scaled-e1717494933286.jpeg&q=75)
+
+厄瓜多亞蘇尼公園的地圖，以及 伊什平戈-蒂普蒂尼-坦博科查區塊。 圖片來源： GRID-Arendal 。設計年份：2013年。 CC BY-NC-SA 2.0 .
+
+近年來，中國致力於推廣綠色能源，並承諾「 停止在國外建造新的燃煤發電計畫 」。遵守這次公投結果可能是中國展現承諾的好機會，但中國對這項決定的態度仍不確定。
+
+總部位於厄瓜多、致力於拉丁美洲環境保護的「拉丁美洲永續發展組織」(LAS) 在一份 2023 年的報告中 表示：「今天，中國正處於一個空前的十字路口：幫助厄瓜多保護亞蘇尼地區及其祖居地上的人民，抑或成為毀滅這一切的項目推手。」他們的研究特別專注來自中國的投資，報告中他們敦促中國思考其解決氣候問題的承諾。
+
+事實上，儘管中國雄心勃勃地應對全球暖化問題，但 中國政策性銀行 80% 以上的融資 ，和中國商業銀行 一半以上針對拉丁美洲能源產業的貸款 ，主要都集中在石油業。
+
+中國參與厄瓜多石油產業可以追溯到 1990 年代中期，當時幾家中國公司作為分包商進入該行業。 從2008年左右開始 ，時任總統拉斐爾・科雷亞（President Rafael Corea）與中國簽署了一系列貸款協議，同意用該國的石油換取中國的資金。截至目前， 厄瓜多已向中國借款超過150億美元 ，成為該地區第三大中國融資接受國，僅次於委內瑞拉和巴西。
+
+厄瓜多前領導人和厄瓜多石油公司經理都曾公開 承認 ，過去與中國簽訂的所有合約都與石油銷售或以原油作為抵押品有關，對厄瓜多是「有害」的。
+
+厄瓜多不僅因合約條件而失去了獨立管理石油的主權，而且還使其多樣化的生態系統和社會財富受到威脅。
+
+自 2016 年以來，「中國石化」和「川慶鑽探工程」已獲得 七份新石油合約 ，其中四份允許開採ITT區塊。 最近的一個協議 ，是在2022 年 2 月，由厄瓜多國家石油公司與「川慶鑽探工程」簽署，這是中國公司在伊什平戈北油田營運的第一個案例。該油田距離兩個原住民部落 — 塔加里 (Tagaeri) 和塔羅梅納尼 (Taromenane) — 的緩衝地帶僅有 300 公尺。這兩個部落都是自願與外界隔離，居住在那裡。
+
+公眾的憤怒導致超過 60% 的厄瓜多選民選擇停止 ITT 區塊的開發。 據厄瓜多國家石油公司稱 ，公投前該油田的產量約為 57,000 桶/日，預計未來 20 年內將帶來約 140 億美元的收入。
+
+但這個公投並非沒有經濟的合理性。首先，公投結果並非阻止亞蘇尼國家公園內所有石油區塊的開採，根據了解，該公園地下 儲有超過 10 億桶原油 的量。中國的石油公司也已經開採了厄瓜多境內其他五個油田。
+
+此外，厄瓜多政府曾開創先例，在 2010 年向富裕國家發起了一項 36 億美元的信託基金，相當於當時潛在石油銷售預期收益的一半，以停止對 ITT 區塊的開採。然而，該計劃在 2013 年宣告失敗。自此，政府開始與一家中國銀行 秘密談判 ，以 ITT 區塊的鑽探權換取中國的貸款。
+
+過去十年來，像「亞蘇尼多斯」 這樣的倡議團體一直在為保護該地區而奮鬥。他們的倡議獲得了壓倒性的支持。甚至最近當上厄瓜多新任總統的丹尼爾・諾波亞（Daniel Noboa），在去年十月的總統大選中，也將此項公投作為他的 競選承諾之一 。
+
+然而，一月份，在 武裝團體襲擊厄瓜多一家電視台後 ，諾波亞 宣布 支持「暫停」執行公投結果至少一年。其他官員和立法委員也試圖以 國內經濟不穩定 ，想辦法規避厄瓜多人民共同做出的決定。
+
+同時，中國對這場公投爭議保持沈默。 中國駐厄瓜多爾大使館 未對公投結果發表公開評論。「中國石化」則是在他們的 《2023 年永續發展報告 》中，完全沒有提及厄瓜多或亞蘇尼公園。
+
+也許唯一能從外界窺探中國對此的態度，來自於公投舉行前幾週，中華人民共和國商務部發表的 一篇文章 。文中刻意引用厄瓜多能源和礦業部長的話，說反對開採石油和礦產無異於「自殺」行為，亦會向投資者發出「負面信號」。
+
+厄瓜多公民透過民主投票使他們的國家成為世界上第一個透過民主投票來停止石油開採的國家。厄瓜多也是最早在憲法中承認自然作為權利主體的國家之一。它的人民不會輕易妥協。
+
+「亞蘇尼多斯」倡議組織重申，如果政府再次違背承諾，他們將採取進一步措施。如有必要，他們可能會提出罷免部長甚至是總統。
+
+「他們已經延遲拆除（油田）的建設了，」希門尼斯說。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F28ef465bbb3e860e7c686a70678014eb%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F3214-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F432-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F433-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F01%2FScreenshots-from-El-Comercio-Caracas-Jan-3-2026--400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F07%2F1024px-BR_Nissan_Leaf_08_2013_Rio_6908-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[歷史性公投之後，厄瓜多真的會停止在亞馬遜地區開採油田嗎？](https://zht.globalvoices.org/2024/07/11/36466/)｜授權：CC BY 3.0
+
+
+---
+## [中國增加土庫曼天然氣進口，綠色轉型與甲烷洩露矛盾突顯](https://zht.globalvoices.org/2024/07/11/36497/)
+
+*2024-07-11*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F1024px-Oil-well-donkeys-Balkan-province-Turkmenistan-800x450.jpg&q=75)
+
+土庫曼巴爾坎州的油井。 圖片來自 Wikicommons license (CC BY-SA 4.0)
+
+中國是世界上最大的 能源消費國 和 進口國 。進口石油、天然氣和煤炭分別佔中國國內能源消費約85％、40％和7％；而在 全球貿易 中，其比例分別約為18％、16％和18％。
+
+一直以來，中國的經濟和能源產業都依賴煤炭，替中國和其他國家帶來環境和健康風險。為了減少對煤炭的依賴，中國國務院在 2013 年公佈了一項 空氣污染防治行動計劃 ，並提出實施「煤改氣」和「煤改電」。儘管中國正在提升 國內的天然氣和石油生產 ，但目前仍依賴進口天然氣。2021 年，中國對 外國天然氣的依賴度 達到了44.37％。中國的主要天然氣 供應國 有澳洲、俄羅斯、卡達和土庫曼，其中土庫曼的天然氣佔中國管道天然氣進口的 一半以上 。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.35.17%E2%80%AFPM-800x450.png&q=75)
+
+中亞-中國天然氣管道系統的一部分。圖片來自中國新華電視TV  Youtube 頻道。
+
+2022 年，土庫曼向中國出口了 350 億立方公尺 的天然氣，超過了俄羅斯；俄羅斯目前是中國第二大天然氣進口夥伴，每年向中國出口 100 億立方公尺。而中國為土庫曼天然氣支付的價格比俄羅斯天然氣 高出 30％ 。路透社引述 業內人士的話 稱，由於土庫曼政府堅持「與全球定價慣例保持一致」，中國未能取得談判成功。
+
+中國天然氣進口包括管道天然氣和液化天然氣（LNG）兩種。二者區別在於，管道一旦建成，其位置就固定不變，而液化天然氣則通過運輸油輪運輸。2022 年，管道天然氣進口佔中國總天然氣進口的 42％ 。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.38.54%E2%80%AFPM-800x450.png&q=75)
+
+中國新疆的工人在檢查中亞天然氣管道的一部分，該管道始於土庫曼。圖片截圖來自於中國 China Global News Network's YouTube 頻道。
+
+土庫曼透過長達 1833 公里的「 中亞-中國」天然氣管道系統 向中國供應天然氣。這一系統由三條平行的管道組成，分別為A、B和C線，第四條管道D線目前正在建設中，這表明，相比俄羅斯天然氣而言，中國將繼續優先考慮來自中亞的天然氣。
+
+路透社引用一位中國國家 石油公司官員 的話稱：「中亞管道被視為中國能源和地緣政治領域的重要投資。這一供應通路的戰略考量比商業價值更高。」
+
+土庫曼在中國的中亞天然氣供應中扮演著重要角色，雙邊關係對兩國至關重要。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FW020230521654849736671.png&q=75)
+
+2023 年 5 月 18 日，中國國家主席習近平與土庫曼總統 謝爾達爾·別迪穆罕默多夫 握手。在這次會面中，他們討論了兩國的能源貿易協議等問題。圖片來自中華人民共和國外交部。免費使用。
+
+2009年，中國與土庫曼簽署了一項天然氣協議，土庫曼斯坦承諾 對華天然氣出口 每年增加30%。牛津能源研究所發佈的 報告 寫道：「中國現在已經超過俄羅斯， 成為土庫曼天然氣業務及其出口收入的主要支柱。」土庫曼政府對經濟實行全面控制，國家腐敗，監管法規薄弱，因此對於國際投資者而言，土庫曼被認為是高風險國家。而土庫曼政府似乎並不願意改變現狀，牛津能源的一份報告指出，「土庫曼超過四分之一的天然氣產出都依賴兩家外國公司，中國石油天然氣集團公司和馬來西亞國油公司。」
+
+土庫曼的出口收入及整體經濟顯著依賴對中國的天然氣出口。2022 年，土庫曼對外出口一共為 125 億美元，其中對華天然氣出口達 103 億美元，佔比達到驚人的 82％。
+
+從土庫曼購買天然氣不僅使中國的能源來源更加多元化，還 促進中國減少碳排放 。相比煤炭，使用天然氣產生的碳更少，從煤炭向天然氣過渡可以將發電廠和工廠的二氧化碳排放 減少近一半 。
+
+然而，這種轉變並非沒有風險。土庫曼發生過全球最嚴重的幾起甲烷洩漏事件。2021 年，總部位於巴黎的國際能源署 發現 ，在全球所有大型排放事件中，土庫曼對其中三分之一負有責任。據 能源專家 稱，2022 年，土庫曼兩個主要的化石燃料礦田的甲烷洩漏所造成的全球變暖效應，比整個英國的碳排放更嚴重。雖然使用天然氣對環境有益處，但由於土庫曼難以控制甲烷氣體洩漏，這種益處可能被抵消。
+
+專家認為，土庫曼的甲烷洩漏源於石油和天然氣管道老化、維護不善、及在煉油過程中向大氣排放的甲烷氣體。土庫曼是世界上 最封閉的國家之一 ，記者無法獨立查核該國是否已開始採取措施應對甲烷洩漏。
+
+近年來，人們對甲烷的溫室氣體效應有了更深入的理解。當前，甲烷排放大約佔溫室氣體排放總量的 25％ 。因此，甲烷洩漏 威脅了 對抗氣候變化的努力，並帶來重大自然災害。全世界越來越關注化石燃料生產地點及其管道的甲烷洩漏問題，因為減少甲烷洩漏，很可能是減少溫室氣體排放最快、最簡單、最便宜的方法。在 2021 年格拉斯哥舉行的 COP26 全球氣候會議 上，土庫曼總統 謝爾達爾·別迪穆罕默多夫 承諾 ，將引入現代技術來解決甲烷洩漏問題。他隨後制定了實施這些行動的 具體規劃 。
+
+但與此同時，中國作為世界第二大經濟體正在尋求新能源來促進發展，因此，北京對土庫曼的天然氣依賴日益增加。儘管中國 媒體 和 研究機構 承認土庫曼天然氣洩漏問題的嚴重性，但政府尚未在談判中公開提出這一問題。去年5月，中國領導人習近平 公佈 了一個協調中亞發展的宏大戰略。除了基礎設施和貿易之外，習近平表示，應加快中亞與中國之間第四條天然氣管道的建設，土庫曼的環保人士匿名向記者表示，對當局減少甲烷洩漏的承諾持懷疑態度。
+
+中國正從煤炭轉向更潔淨的能源來源，以實現其宏大的 氣候目標 。而土庫曼天然氣儲量豐富、供應穩定，因此，中國能源戰略轉型的關鍵一步，便是增加來自土庫曼的天然氣供應。
+
+2020 年，中國國家主席習近平 承諾 到 2060 年，中國實現「碳中和」。自此，中國擴大其太陽能和風能產能供給，以及核能和水力發電的產能。除了推動可再生能源之外，中國正在逐步停止建設火力發電廠，使用天然氣滿足國家能源需求——這種替代方案雖然是過渡性的，但是更直接地減少了碳排放。中國國家發展和改革委員會是負責國家宏觀經濟規劃的機構，該委員會承諾到 2030 年將天然氣使用量提高到初級能源總消費量的 7％ 。今年 8 月，中國領導人習近平 呼籲 加強中土全面戰略夥伴關係，這表明土庫曼在幫助中國實現環境目標方面起著關鍵作用。
+
+中國的能源轉型已經開始，並正在大力推動使用太陽能和風能，以及大量建設核電廠和水力發電廠。然而，中國的煤炭使用 仍在成長 。中國如果希望實現「碳中和」，就必須停止建設新的燃煤電廠，並大量使用天然氣和綠色能源方案，來取代燃煤。
+
+用天然氣替代煤炭是中國實現氣候承諾的途徑之一，但改道從土庫曼去進口天然氣，這對改善全球氣候到底有何好處，值得懷疑。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F3220-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F3216-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F433-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F771b4c1016ca2d131c2c3dd86bf21f83%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FCotton_cultivation_in_Uzbekistan_01-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2FScreen-Shot-2021-02-13-at-16.34.17-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[中國增加土庫曼天然氣進口，綠色轉型與甲烷洩露矛盾突顯](https://zht.globalvoices.org/2024/07/11/36497/)｜授權：CC BY 3.0
+
+
+---
+## [對中國太陽能板重新徵稅，巴西希望發展本土產業](https://zht.globalvoices.org/2024/07/11/36459/)
+
+*2024-07-11*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2Fsignal-2024-06-03-154109_002-800x450.jpeg&q=75)
+
+圖片由 Laís Martins 提供。
+
+多年來，中國的太陽能板在巴西佔據 主導地位 。2022年，巴西購買的太陽能板中約99%是從中國進口的。中國 是全球領先的太陽能設備製造商 ，這意味著只有1%是在巴西本地生產。現在，由於 政府決定 取消自2020年以來一直實施的、意在降低進口太陽能設備成本的稅收豁免，上述情況可能會開始改變。
+
+巴西廣泛採用中國產品的原因有許多方面。部分原因是稅收原因：從中國進口的太陽能板從2020年開始免徵進口稅，使其比巴西本土產品便宜 50% 。另一個原因是本地太陽能板產業不成熟，缺乏政府主導的獎勵計劃和支持政策，未能自主發展。
+
+中國太陽能板不僅僅是在巴西具有價格優勢。根據歐盟委員會的 估計 ，中國太陽能板製造成本比歐洲低35%，比美國低20%，比印度低10%。即使最近幾年，中國的製造價格也在持續下降。據 太陽能資訊機構Info Link 稱，2023年中國太陽能板平均價格約為每瓦0.25歐元。一年多後，2024年3月初，這一價格已降至每瓦0.1歐元以下。
+
+在全球範圍內，中國的顯著優勢得益於其成熟的工業鏈，這是15多年來的投資技術開發的結果。中國的太陽能產業發展最初遵循由下而上的模式，經歷了 三個不同階段 。首先，到2009年，在地方政府出口導向的製造業政策支持下，太陽能產業獲得發展；其次，中國中央政府透過開創國內太陽能市場來支持太陽能產業。第三，自2015年起，中央政府調整之前並不成功的政策，開始取消國內補貼，重新專注於技術效率、生產成本和太陽能產業和電網的整合。
+
+從中國進口低廉的太陽能板使得像巴西這樣的國家能夠啟動綠色能源轉型。目前， 巴西18.2%的能源 通過太陽能獲得。但現在，由於 巴西政府決定 對中國太陽能板徵收關稅，上述的能源布局可能受到威脅。這可能導致該產業的重組，且不一定是正面的。
+
+作為最潔淨的能源之一，太陽能處於環境正義的領導地位。確保設備成本保持低廉，意味著公眾可以負擔得起購買和安裝設備，進而使太陽能的使用民主化。這也減少了對其他非可再生能源的依賴。
+
+從2024年1月起， 巴西政府宣布 將對中國太陽能板重新徵收10.8%的進口稅。巴西副總統兼發展、工業、商業和服務業部長Geraldo Alckmin在政府發佈的一份聲明中表示：「太陽能設備的生產對國家來說是戰略性的，它有助於我們的能源安全，並與低碳經濟的生態轉型計劃一致。」
+
+巴西太陽能協會（Absolar） 反對任何新的進口稅。Absolar總裁Rodrigo Sauiaia表示：「提高當前使用的設備稅收只會使技術對消費者來說更加昂貴，阻礙技術的普及，還會破壞巴西現有的綠能就業崗位。」目前，巴西太陽能行業大約創造了120萬個工作崗位。
+
+Sauiaia補充說，增加進口稅的市場會發生技術發展減緩和綠色能源轉型延遲，因為這使得最終消費者更難獲取技術。
+
+巴西和中國的專家在電話和線上採訪中告訴全球之聲，有其他潛在措施可以支持國家產業，而不是實施稅收。北京清華大學能源轉型與社會發展研究中心副主任 何繼江 告訴全球之聲，巴西政府可以支持「下游產業」的本土化，例如生產支架和配件的工廠、培訓組裝人員以及建立大規模的本地太陽能發電站。這些措施也可以創造當地就業機會，何繼江補充道。
+
+Absolar的Sauiaia表示，巴西政府採取的第一步措施之一應該是建立國家工業政策，為本土製造商提供一系列獎勵措施，包括降低太陽能模組原材料的稅收。第二個措施是讓政府購買巴西製造的太陽能設備，以安裝在政府建築中，作為政府住房計劃的一部分，甚至在 極端氣候事件 （如巴西南部的里約格蘭德州）引發的緊急情況中使用。Sauiaia說：
+
+The government aims to decarbonize the Amazon, to replace the diesel-based generators that are expensive and polluting. These could be replaced with battery-powered renewable systems, like solar and eolic. Why not utilize Brazilian-made equipment in this program?
+
+「政府旨在實現亞馬遜地區的脫碳，取代昂貴且污染嚴重的柴油發電機。這些可以用電池驅動的可再生系統（如太陽能和風能）取代。為什麼不在這個計劃中使用巴西製造的設備？」
+
+但即使是這樣的措施也可能不足以對抗中國的價格。彭博新能源財經（BNEF）的太陽能分析師譚佑儒認為，太陽能供應鏈價格的持續下降可能會阻礙許多地區發展本土製造業的雄心。譚佑儒表示，儘管政府努力推動本土製造計劃，但太陽能板價格下降的 壓力 將挑戰本土工廠的獲利能力。
+
+何繼江認為，最佳路徑是全球化的分工協作，各國發展不同的產業，作為中國在太陽能核心產業優勢的補充。他說，如果巴西參與上游產業將需要多年時間和大量資本投資，這將不可避免地延遲綠色能源轉型並增加其成本。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fac8ae4561446cfdaba97cfb624fd4f08%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F3218-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F433-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F771b4c1016ca2d131c2c3dd86bf21f83%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F01%2FScreenshots-from-El-Comercio-Caracas-Jan-3-2026--400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F07%2F1024px-BR_Nissan_Leaf_08_2013_Rio_6908-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[對中國太陽能板重新徵稅，巴西希望發展本土產業](https://zht.globalvoices.org/2024/07/11/36459/)｜授權：CC BY 3.0
+
+
+---
+## [一宗謀殺案後，亞塞拜然女性聚集巴庫抗議](https://zht.globalvoices.org/2024/06/02/35028/)
+
+*2024-06-02*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F2364.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F285.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2FScreen-Shot-2021-02-13-at-16.34.17-800x450.png&q=75)
+
+一群婦女拿著「殺謬女性是具政治性的手段」的標語。照片取自古爾娜拉·邁赫迪耶娃（Gulnara Mehdiyeva）的臉書專頁，通過OC Media的使用許可。
+
+本文 原以英文刊登於開方高加索媒體（OC Media，Open Caucasus Media） ，後依內容合作協議經全球之聲重新編輯轉載於此 。
+
+亞塞拜然的女性主義者為了回應一名女性在巴庫遭殘忍殺害一事於2021年2月4日在政府大樓前舉行了集會。
+
+警方報告指出馬哈拉莫夫在殺害女子後肢解她的身體，將其裝進玻璃紙袋中，隨後便扔進附近地區的垃圾箱中。根據鄰居說法，巴努・馬哈拉莫娃與她兩個年幼的孩子及她的姻親生活在一起，而她的丈夫則在國外生活。
+
+事件發生後，伊德里斯・馬哈拉莫夫被警方拘留。他因涉嫌蓄意謀殺被羈押，全案仍在調查中。
+
+謀殺的新聞在網路上引起一陣軒然大波，並且出現了#banuüçünsusma的標籤（為巴努發聲）。
+
+[抗議者]阿加扎德（Aghazadeh）表示，她們最初計劃這次集會是為了回應在1月發生的兩起年輕女性自殺案件。她說，她們的死顯示「亞塞拜然女性面臨普遍的暴力行為與社會支持的欠缺」。
+
+「婦女覺得陷入困境了」，阿加札德說道，「家暴庇護所太少，她們不敢向警方或官員求救，因為他們通常試圖讓家庭和解，而實際上只是讓受害者重回施虐者的魔掌。」
+
+「我們在政府大樓前抗議的目的，是為了吸引在這棟建築物裡的監察員還有家庭事務婦幼委員會的關注，他們有直接的責任打擊國家內的這些問題。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F10%2Fagus-dietrich-eUjufrdx_bM-unsplash-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2Fphoto-1485286162995-aa63d31c06cb-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2FScreenshot-2023-06-06-104417-e1686041733888-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[一宗謀殺案後，亞塞拜然女性聚集巴庫抗議](https://zht.globalvoices.org/2024/06/02/35028/)｜授權：CC BY 3.0
+
+
+---
+## [巴西南部暴雨致災](https://zht.globalvoices.org/2024/05/15/36441/)
+
+*2024-05-15*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F1392.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F144-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53701360763_3cd384f042_c.jpg&q=65)
+
+巴西南大河州（Rio Grande do Sul，或譯南里約格朗德州）首府阿列格雷港（Porto Alegre）市中心在雨後遭瓜伊巴河（Guaíba River）暴漲的河水侵襲。照片來源： Gustavo Mansur/Palácio Piratini （ CC BY-NC 2.0） 。拍攝日期：2024年5月5日。
+
+2024年4月27日，巴西氣象研究所 MetSul 在 X 刊出警訊，提醒民眾巴西最南部的 南大河州 （Rio Grande do Sul，或譯南里約格朗德州）將迎來冷鋒、暴雨、強風、冰雹及惡劣天氣。南大河州在2023年曾遭遇三場氣候災難，導致 75人死亡 ，並有多個城市遭到災害波及。
+
+後續幾天， MetSul 又公告了另一則 警訊 ：「由於短時間的高強度降雨，巴西南部有高機率發生洪災。目前某些地區降雨量已達200毫米（8英吋），預估降雨量將持續增加。2023年城市被洪水侵襲的景象將會重演。」
+
+兩天後， MetSul 再度刊登 貼文 ，說明出現溪水溢出、河流水位上升、洪水等情況；巴西 國家氣象研究所（Inmet） 也將該州災害警戒顏色燈號調整為黃色和紅色，而嚴重等級較高的紅色所佔地區已經超越黃色。4月30日，當地政府 證實 已有8人死亡、21人失蹤。
+
+自5月7日本文初次於全球之聲刊登後，官方數據顯示南大河州史上最嚴重的自然災害 造成100人死亡 、128人失蹤、超過140萬人受影響*。然而，看到各界拍攝的畫面後，可推知上述人數恐怕比實際情形來得低估了。
+
+*譯按：依據 6月1日德國之聲報導 ，死亡人數達169人，超過58萬人必須離開家園。
+
+南大河州的497個城市中，已有 414 個受到影響，目前仍有許多民眾受困於洪水，在屋頂上等待救援；有些民眾則在尋找土石流的受害者。大多數人都無乾淨的水源和電力，加上道路與橋樑多被淹沒或是摧毀，交通更是受阻。降雨正在往南移動，預計將再次影響已經受災的城市。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53696561993_058e63c7bd_c.jpg&q=75)
+
+南里南大河州的錫寧布（Sinimbu）為第一波受暴雨摧殘的城市之一。照片來源：Gustavo Mansur/Palácio Piratini（ CC BY-NC 2.0 ）。
+
+2023年9月，當時在南大河州發生的氣候災害打破了有史以來的紀錄。連任的社會民主黨（Social Democracy Party，簡稱 PSDB ）籍州長愛德華多．萊特（Eduardo Leite）接受環球電視網（Globo News TV） 訪問 時稱：「數學模型無法預估降雨量」。但到了今年這次，這個說法已經不再成立。
+
+德國之聲5月4日的報導 引述一位專家的分析，表示因為近期的熱浪、聖嬰現象等諸多氣候問題的疊加影響，南大河州深受其害。儘管巴西 國家自然災害監測與警報中心 （National Center of Monitoring and Alert for Natural Disasters，簡稱Cemaden）協調員馬賽洛．瑟盧奇（Marcelo Seluchi）表示世界上沒有一個地方能夠抵抗這種事情，「但仍應該制定防災計畫和緊急應變方案」。瑟盧奇強調，「這種事情不可能這週開始做、下週就能完成。我們就是缺了這些〔計畫〕。」
+
+南大河州第一波受災的城市皆出現土石流、橋樑毀壞、高速公路和城市被洪水淹沒等情形，這使得救援行動倍加困難。
+
+Esse local é a divisa de Bento Gonçalves com Veranopolis, na ponte dos arcos, uma zona rural. As pessoas costumavam ir até ali, desfrutar dos bares e restaurantes no entorno, com muita comida típica. Tínhamos casas e restaurantes aí e uma rodovia importante. Não há mais nada! 😓 pic.twitter.com/AiUkkYp5NE
+
+— 🙌 .•. (@Boscardin) May 3, 2024
+
+這個村子原本在往來本圖貢薩爾維斯（Bento Gonçalves）和韋拉諾波利斯（Veranópolis）拱橋附近。大家通常會來這邊的酒吧和餐廳品嚐在地美食。以前本來有房子、餐廳、和一條重要的公路。現在卻什麼都沒了。
+
+AGORA | Capa histórica e uma das mais impactantes da história centenária do jornal @correio_dopovo em formato pôster na edição especial desta sexta-feira com a imagem do Vale do Taquari submerso e um raio ao fundo pela tempestade. pic.twitter.com/LY8MCIzTxG
+
+— MetSul Meteorologia (@metsul) May 3, 2024
+
+速報│ 本週五的特刊，刊登了塔夸里河谷鎮（Taquari Valley）在雷雨交織中被洪水淹沒的照片，已成為了《Correio do Povo》報百年來最具影響力的頭條。
+
+在南大河州首府阿列格雷港（Porto Alegre），瓜伊巴河（Guaíba River）的河水高度突破了83年來的 歷史紀錄 ，漲到4.77公尺，幾天後又漲到5.3公尺，而洪水警報系統的設計是在河水高度抵達3公尺時即會發出警報。周邊從未見過洪水的社區都被疏散，但許多民眾人仍被困在家中。超過85%的人口即使前往超商也無法獲得乾淨的水源；機場仍在水面以下， 班機預計也都暫停到月底 。全球之聲貢獻者 Nonada 也因此不得不暫停出版工作數日。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53701145896_c55a2e3f39_k-800x534.jpg&q=75)
+
+民眾從阿列格雷港周遭的小島上獲救並上岸。 照片 來源：Gustavo Mansur/ Palácio Piratini（ CC BY-NC 2.0 ）。
+
+〔5月4 日〕，當全世界、巴西其他地區、和活動現場的 160萬人 正在觀賞 瑪丹娜在里約熱內盧舉辦的免費演唱會 時，社群媒體上許多人正在疾呼救援阿列格雷港都會區的災民，分享志工協助災區現場的影片，並針對屍體和暴力行為的風聲進行闢謠。
+
+Imagem emocionante de Canoas, onde pessoas fazem um cordão humano para auxiliar as embarcações usadas nos resgate das pessoas ilhadas. pic.twitter.com/FjuDiWFOyw
+
+— Porto Alegre 24 Horas (@portoalegre24h) May 5, 2024
+
+卡諾雅斯（Canoas）感人的一幕：人們搭起人橋協助搜救艇救援受困民眾。
+
+基於高度的馳援需求，除了警察和武裝部隊外，許多志工也加入救援前線。
+
+阿列格雷港兩支足球隊格雷米奧（Grêmio）和國際體育會（Internacional）的 體育場也遭洪水侵襲 。在兩支球隊都呼籲全國聯賽中止的同時，球員們也投入捐贈中心和避難所的志工行列協助救援。
+
+Caíque está ajudando a resgatar as pessoas de barco.
+
+Rochet ajudando desde o primeiro dia a fazer e entregar marmitas.
+
+Diego Costa conseguiu jet-skis, abrigou pessoas na sua casa e está utilizando seu jipe.
+
+Thiago Maia ajudando também.
+
+NÃO TEM COMO O CAMPEONATO CONTINUAR! pic.twitter.com/cSjEVuIat3
+
+— Maurício A. 🇪🇪 (@alvesGFBPA_) May 7, 2024
+
+Caíque用船隻協助救援 Rochet從第一天起就在幫忙製作和分包餐盒 Diego Costa 安排了水上摩托車，提供人們庇護場所和開放使用他的吉普車 Thiago Maia也投入救災行列
+
+位在南大河州外的網紅們也在網路上發起捐款活動，一位巴西衝浪手 Pedro Scooby 便聚集好友，帶著水上摩托車由陸路進入災區；網紅 Felipe Neto 租了卡車，安排從水上樂園配送飲用水至受災城市；喜劇演員 Whinderson Nunes 則是租了飛機，安排食物捐贈。
+
+然而在另一方面，利用洪災進行金融詐騙、散布假新聞騙取關注或政治聲量、乃至趁火打劫的情況也依然層出不窮。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F06MAI2024_Alex-Rocha_GVP_Resgates_-27-800x534.jpeg&q=75)
+
+5月6日，阿列格雷港市北邊的居民獲救。 照片 來源：Alex Rocha/PMPA。 自由使用 。
+
+記者伊莎貝拉 ． 雷 斯（ Isabela Reis）在 X上發布了 貼文串，試圖整理洪災發生之前的時間軸，譴責州政府的「漠視和無能」。有許多人認為政治是這一切始作俑者──同時，也出現了有人在社群媒體上抱怨這起悲劇「被政治化」的聲音。
+
+巴西氣候觀察組織（Observatório do Clima）執行秘書瑪希歐 ． 阿斯特里尼（Marcio Astrini）接受 BBC巴西網 採訪時指出，「這起悲劇也是那些破壞環境立法的參議員和國會議員的責任」：
+
+Todo ano o governo do Rio Grande do Sul fica extremamente espantado que as chuvas são intensas. O governo do Rio de Janeiro fica super surpreso quando acontece em Petrópolis. É uma surpresa em São Sebastião (SP), no norte de Minas Gerais, em Recife (PE), no sul da Bahia. Só que acontece que já faz nove anos consecutivos que as médias de temperatura do planeta são as mais quentes já registradas. Não tem mais surpresa. A gente precisa se preparar para isso.
+
+南大河州的州政府每年都會對降雨量如此之大感到震驚。這類事情若是發生在彼德羅波利斯（Petrópolis），里約熱內盧州政府也會感到驚訝；要是發生在聖賽巴斯蒂昂（São Sebastião）、聖保羅（São Paulo）、米納斯吉拉斯（Minas Gerais）北部、勒西菲（Recife）、或是巴伊亞（Bahia），大家都會訝異。但已經連續九年了，而且今年還是有史以來均溫最高的一年。早就不會有什麼驚喜了。我們必須為此做好準備。
+
+州長 愛德華多．萊特，在面對批評時僅表示 「現在不是究責的時機」。各界質疑，南大河州是否做足了面對暴雨和洪災的相關準備，以及是否能在後續協助受災民眾。在萊特的兩屆任期當中，他 改變 了對於環境法案的看法， 鬆綁 了在環境保護地區建置水壩的法規，更將2024年的 民防預算刪減 到比前一年更低。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F20240505121422_IMG_8971-800x534.jpg&q=75)
+
+獲救的南大河州阿列格雷港市民眾。 照片 來源：Giulian Serafim/PMPA。 自由使用 。
+
+由魯拉總統（Luiz Inácio Lula da Silva）主導的 勞工黨 （Partido dos Trabalhadores，簡稱PT）政府在南大河州設立了一個危機內閣，在該州的幾個城市發布緊急狀態，讓這些城市在預算調整上更具自由度。
+
+其中一位曾抵達現場勘查災情的部長──環境部長 瑪麗娜．席爾瓦 ，在面對 CNN巴西網 訪問時，談到關於在巴西1,942個易受極端氣候事件影響之城市制定氣候緊急法令的想法：
+
+Ao decretar emergência climática, você pode ter ações que sejam continuadas, às vezes de remoção de população, de drenagem, de encosta, de uma infraestrutura que seja adequada, sistemas de alerta que sejam rápidos, combinando tecnologia com relação e em integração com a comunidade
+
+頒訂氣候緊急法令，讓我們可以採取一連串的行動，必要時進行人口疏散、洩洪、邊坡穩定、適當的基礎建設、快速的預警系統，結合科技與社區整合。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53699604977_16df95eca3_o_0-800x600.webp&q=75)
+
+泡在水中的阿列格雷港。 照片 來源：Ricardo Stuckert/Presidency of the Republic，經許可使用。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F01%2FScreenshots-from-El-Comercio-Caracas-Jan-3-2026--400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F07%2F1024px-BR_Nissan_Leaf_08_2013_Rio_6908-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[巴西南部暴雨致災](https://zht.globalvoices.org/2024/05/15/36441/)｜授權：CC BY 3.0
+
+
+---
+## [烏克蘭：房間裡的大象──役齡男性逃避動員](https://zht.globalvoices.org/2024/04/30/36424/)
+
+*2024-04-30*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F2fe793fa4cce588363df5e1edbbcf9af%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F1586.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fec4683b1fd24d4b92d0617bc55c3c88b%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2Fphoto-1485286162995-aa63d31c06cb-800x533.jpeg&q=75)
+
+（ 圖片 ： Tina Hartung / Unsplash / Unsplash license 授權）
+
+本文係於 2023 年底由 Alina Mikhalkina 首次發表於《 Newsmaker 》；全球之聲在取得授權之後，重新編輯並轉載 於此 。
+
+過去兩年來，「如何從烏克蘭逃往摩爾多瓦？」已經成了 Google 上最為熱門的搜尋主題之一。除了婦女、兒童和老人，許多不能或不願參戰的烏克蘭役齡男性，也都想逃離戰爭。他們所採取的逃離手段，通常都是非法的；但在不久的將來，他們的權益可能會受到進一步的限縮，迫使他們只有返回烏克蘭一途。
+
+Maxim（化名），26歲，是一名水手。如同許多其他的烏克蘭役齡男子，他「買到」了一個離開烏克蘭的機會。
+
+直到 2023 年 4 月，戰火波及 奧德薩 以前，Maxim 一直待在當地。近幾個月來，他對國防部的招募官避之唯恐不及，幾乎足不出戶。
+
+在俄羅斯〔對烏克蘭〕展開入侵之後， 澤倫斯基 總統隨即頒布了緊急命令，禁止（18 至 60 歲的）役齡男性離開烏克蘭。嚴格來說，這項命令其實並未明確禁止役齡男性出國旅遊；而烏克蘭廉政機關的副首長 Artem Sytnik 則是擔憂，這項決策可能會讓國內的貪腐之風更形惡化。
+
+這項禁令本身也考慮到了一些例外狀況──比方說，如果役齡男性本身是擁有合約的海員；育有三名以上的子女；或者隨行配偶、子女或父母患有身心障礙，那麼他們還是可以出國。但根據 Maxim 的說法，即便你符合上述條件，還是很難拿到離境的許可。
+
+於是各種非法手段便紛紛出籠。每一天，烏克蘭情報部門都會發現有人嘗試利用非法手段〔潛逃出國〕──例如在奧德薩，就有當地民眾會（以 4,500 美金的代價為役齡男性）「安排」與患有身心障礙的婦女進行假結婚。
+
+試圖利用其他方式離境的人也不在少數；其中，也有人採取了較為極端的手段──有些人選擇泳渡 聶斯特河 ，也有人選擇穿越森林、躲避野豬。然而，還有更多人選擇了仰賴仲介，來帶他們穿越烏克蘭邊境、逃往鄰國 摩爾多瓦 。
+
+摩爾多瓦邊境警察局的局長 Ruslan Galushka 表示，打從戰爭開始，已有約 15,000 名烏克蘭人非法入境。他說：「每一天的非法越境人數，平均都在 5 到 25 人之間。」
+
+Maxim 以「不菲的代價」，在仲介的幫助之下，已經來到（摩爾多瓦的首都） 基希訥烏 ，過起了海員的生活──對此 Maxim 聲稱「一切合法」。
+
+但無論這些烏克蘭的〔役齡〕男性是用什麼方式來到摩爾多瓦，他們接下來都得設法讓自己能夠合法地留下來；而最常見的方式，就是尋求庇護。根據《摩爾多瓦共和國庇護法》的第９條，尋求庇護者並不會因非法入境或非法停留而失去庇護資格。
+
+並且，除非他們對摩爾多瓦造成威脅，摩爾多瓦當局也不能將他們引渡到其他的國家；因此，在烏俄戰爭爆發之後，摩爾多瓦的庇護制度一度崩潰。在 2022 年 2 月 24 日以前，〔摩爾多瓦〕每年所收到的庇護申請，平均只在 100 份上下；但在 2022 年，卻有 11,218 名烏克蘭人提出了庇護申請──其中包括了 811 名兒童、1,424 名婦女和 8,983 名男子。
+
+在這一年之中，〔摩爾多瓦的移民當局〕共就這些烏克蘭公民的庇護申請做出了 6,682 項中止裁定──有些是因為當事人自行撤銷了申請，有些則是因為當事人已經離開了摩爾多瓦。在 2023 年 1 月至 10 月之間，中止庇護程序的裁定則降至了 5,738 件。
+
+《 Newsmaker》的消息人士解釋說，通常這些烏克蘭〔役齡〕男性會拋棄他們的庇護申請，選擇採取「下一步」的行動──前往歐盟國家，才是他們的最終目標。但也還是有烏克蘭人選擇留下，為自己申請暫時的保護身分──這是只有烏克蘭人能夠申請的保護計畫，而這樣的身分可以讓他們在一年的效期內，合法地在摩爾多瓦居住、工作，並享有社會和醫療福利。
+
+常與難民打交道的《NewsMaker》消息人士指出，大多數來自烏克蘭的男人，都不願公開談論他們是如何逃離烏克蘭的：「記者經常拜訪不同團體，詢問是否有非法越境的男子願意匿名分享他們的經驗。但通常他們都會遭到強硬的拒絕。」
+
+來自《NewsMaker》人道部門的消息人士另外又解釋道，這些烏克蘭的〔役齡〕男性也會擔心，如果烏克蘭頒布了新的動員命令，他們可能要失去摩爾多瓦的庇護、然後被引渡回國。他同時指出：「工程師和海員會選擇留在摩爾多瓦，顯然是因為這裡離家很近、方便親友探望。」
+
+根據他的描述，這些男子在摩爾多瓦的烏克蘭群體中，幾乎像是隱形的存在，和大家沒有往來、也無法融入。「每個人都處在一個打包停當，只要一有需要、隨時可以離開的狀態。」
+
+烏克蘭的動員需求和役齡男性的非法出走，是兩個難解的問題。在這些相關議題上，基於人身自由的人權考量和〔烏克蘭的〕動員需求，顯然是互相牴觸；但過去兩年之中，〔可上戰場的人〕越來越少，對軍隊來說也是個問題。
+
+根據《 Politico 》的報導，基輔當局目前正和〔歐盟〕就烏克蘭難民的遣返問題展開討論──歐盟針對烏克蘭難民所提出的「臨時保護指示」，即將在 2025 年到期。
+
+2023 年 12 月，愛沙尼亞的內政部長 Lauri Läänemets 就曾經表示，愛沙尼亞已準備好在必要時協助烏克蘭，就該國境內的烏克蘭公民進行動員。不過，他也澄清：「愛沙尼亞並不打算徵召定居於此的烏克蘭男子投入戰爭。」
+
+摩爾多瓦會不會採取類似的做法，目前尚不清楚；但摩爾多瓦確實已在針對非法入境的烏克蘭人進行引渡──引渡的條件之一是：自偷越邊界的 48 小時內，在邊境地區遭到拘留。值得注意的是，所有遭到引渡的烏克蘭人，都沒有提出任何形式的保護請求；但凡他們提出了類似的要求──即便只是以口頭的形式，隨口向邊防守衛這樣一提──他們都不會被引渡回國。
+
+烏克蘭政治學家 Vladimir Fesenko 告訴《NewsMaker》，烏克蘭當局已在考慮新的動員法案；而提出新法案的目的，主要是希望讓動員能夠確實地進行──因為舊的法規顯然已經收不到應有的效果。
+
+Fesenko 認為，戰爭期間，對於〔個人〕權利和自由的限縮，都是不得不為：「理想的戰爭並不存在。從字面意義上講，戰爭就是一個會帶來衝擊，既悲慘又齷齪的的過程；讓所有人的身心都倍受摧殘。但我還是想提醒大家，這是一場烏克蘭和烏克蘭人的生存之戰。」
+
+摩爾多瓦法律中心（CDA）的負責人 Oleg Paliy 律師解釋說，受到國際義務的約束，摩爾多瓦不能引渡任何已經〔向該國〕提出庇護請求的人：「根據 1951 年的《 日內瓦公約 》，在一名難民的生命和自由可能受到威脅的狀況下，〔締約國〕是不能將其遣送回國的。」
+
+他進一步指出，在烏克蘭國會針對該項動員法案進行審議之後，摩爾多瓦境內的烏克蘭男性並未見增加：「如果你看一下移民當局的每週例行報告，就會發現這一類申請遠比 2022 年少了十倍。」看來身在摩爾多瓦的烏克蘭難民，暫時可以安心了。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F10%2Fagus-dietrich-eUjufrdx_bM-unsplash-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ffr.globalvoicesonline.org%2Fwp-content%2Fuploads%2F2014%2F05%2FBulli_BTE_CreditBaptisteCogitore-200x200.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2013%2F04%2Ftr-120x120.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[烏克蘭：房間裡的大象──役齡男性逃避動員](https://zht.globalvoices.org/2024/04/30/36424/)｜授權：CC BY 3.0
+
+
+---
+## [世界蜜蜂日：牙買加農民讚毛茸茸小夥伴授粉有功](https://zht.globalvoices.org/2024/04/27/35811/)
+
+*2024-04-27*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F09ba5627d6f56b98c1bcceaa5c5790fe%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff77bf87f698d4d1f1cc91ad6eadd19b1%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FMale-Xylocopa-mordax-Carpenter-Bee-Mandeville-4-Nov-19-087-1-800x533.jpg&q=75)
+
+雄性木蜂（Caroebter Bee，學名為Xylocopa mordax）。作為獨居蜂，木蜂會在木材、竹子和類似的硬木結構上挖洞築巢。它們能夠為豆科植物、鼠尾草、西番蓮和辣木授粉。（照片：Vaughan Turland／經許可使用）
+
+2018年5月20日，聯合國首次慶祝世界蜜蜂日（World Bee Day），藉此向大眾介紹這些小巧卻舉足輕重的的授粉媒介物種，使人們認識牠們正在面臨的威脅以及對於永續發展可做出的貢獻。
+
+2023年的世界蜜蜂日 重點 強調蜜蜂在農作物授粉中扮演的重要角色。 根據 聯合國糧食與農業組織（UN's Food and Agriculture Organisation，以下簡稱FAO），四分之三的糧食作物至少都部分 依賴 於授粉媒介來授粉。
+
+為甚麼蜜蜂對農業 如此重要 ？授粉媒介的多樣性對確保糧食安全至關重要。此外，這跟氣候變遷也有很強的關聯性，而它正影響著農業和蜜蜂本身：
+
+Did you know our pollinators help minimize the impact of climate change on food security?
+
+Their diversity. #WorldBeeDay #SaveTheBees pic.twitter.com/xCYgf58EC4
+
+— Food and Agriculture Organization (@FAO) May 16, 2023
+
+你知道嗎授粉媒介有助於降低氣候變化對糧食安全的影響嗎？
+
+透過[維持授粉媒介的]多樣性。 #WorldBeeDay #SaveTheBees pic.twitter.com/xCYgf58EC4
+
+——聯合國糧食與農業組織（@FAO） May 16, 2023
+
+為了更好地了解蜜蜂的重要性和影響，本文作者以電郵的方式採訪了Dorienne Rowan-Campbell。她來自牙買加，曾是一名記者和發展專家。如今，她是一位種植有機咖啡的農民。由於 牙買加是69種蜜蜂的家園 ，她敏銳地意識到了授粉媒介、氣候變化和人類活動對其作物的影響。
+
+Rowan-Campbell的職業生涯大部分時間都在牙買加和加拿大從事新聞工作。她對國際發展的興趣促使她與安大略電視台（TV Ontario）共同製作了一個13期的系列節目「One World」。後來，她離開了加拿大廣播公司（Canadian Broadcasting Corporation，簡稱CBC），並在大英國協秘書處（Commonwealth Secretariat）負責婦女和發展計畫。她還是該計畫的首位女性負責人以大英國協秘書長（Commonwealth Secretary General）的顧問。
+
+1987年，Rowan-Campbell回到牙買加。她開始擔任顧問，處理與婦女、性別、政策、環境和變革管理有關的問題。五年後，由於她的父母都移居到加拿大，她繼承了她父親牙買加狹小且失修的咖啡種植園，開啟建立有機農場的漫長之路。如今，她是 牙買加咖啡種植者協會（Jamaica Coffee Growers Association） 的副主席。她不僅代表著小型生產者，還將其農場作為對咖啡種植有興趣的農民的培訓基地，特別培訓婦女和年輕人。她也是唯一一個通過美國農業部國家有機計畫（National Organic Program of USDA，簡稱NOP）法規、歐盟EC標準、加拿大有機認證標準（Canada Organic Regime，簡稱COR）和日本農林規格（Japanese Agricultural Standards，簡稱JAS）的牙買加藍山咖啡（Jamaica Blue Mountain coffee）有機生產商。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2Fdorienne-for-website-800x591.jpg&q=75)
+
+來自牙買加的有機農民——Dorienne Rowan-Campbell。（照片：Rowan Royale Farms／經許可使用）
+
+Emma Lewis（本文作者，以下简称「EL」）： 請介紹您的農場。請問您種植什麼作物？在哪裡種植它們呢？
+
+Dorienne Rowan-Campbell (DRC) : My farm is Rowan's Royale . This year will be our 21st year of international organic certification. We are a small, woman-owned, family-managed farm perched 4,000 feet up in the Blue Mountains of West Portland, Jamaica, close to Silver Hill Gap. Our main crop is coffee, but as an organic farm, we grow ginger, turmeric, greens, bananas, plantains, root crops, lemons, mulberries … and we ensure that native grasses and bushes are preserved and wildflowers encouraged. The farm is highly shaded, although we are continually replacing trees that have been downed in hurricanes and storms.
+
+Dorienne Rowan-Campbell（以下簡稱「DRC」）： 我的農場叫做 Rowan's Royale 。今年是我們拿到國際有機認證的第21年。我們是一家規模小、由女性擁有、並且採取家庭式管理的農場。農場位於牙買加藍山西波特蘭區海拔4000英尺處，靠近白銀山峽（Silver Hill Gap）。 我們主要種植咖啡，但作為一個有機農場，我們也種植姜、薑黃、青菜、香蕉、大蕉、塊根作物、檸檬、桑葚…… 此外，我們會確保原生草和灌木的生長不被干擾，並讓野花自由生長。儘管我們還在不斷重植在颶風和狂風暴雨中倒塌的樹木，這個農場依然綠樹成蔭。
+
+EL：蜜蜂在您的農場中扮演著什麼樣的角色？請問您是如何持續吸引蜜蜂為作物授粉的？
+
+DRC : We have so many flowering bushes and trees and wildflowers that bees visit the farm. A study initiated for the Jamaica Coffee Growers Association in 2018 found three types of bees on the farm, not just honey bees. Each year during the coffee flowering season I have hives on the farm from a neighbouring farmer, who is a bee farmer but uses no chemicals in his practice. He tells me the quality of the honey from the bees on the farm is high as the bees have lots of food and [are in] no danger from chemicals. While he reaps the honey, I have large numbers of bees on the farm to help with pollination, particularly of the coffee. My farm manger now has one hive and is learning about beekeeping so next year he will have bees on the farm.
+
+DRC： 我們的農場有許多開花的灌木叢和樹木以及野花，足以吸引蜜蜂停駐。2018年，一項為 牙買加咖啡種植者協會（Jamaica Coffee Growers Association） 發起的研究顯示，在我的農場中共發現了三種蜂，不單單只是蜜蜂（honey bees）。一到每年咖啡樹開花的季節，我都會從一位鄰近的農民那裡得到蜂箱。他是個養蜂人，但他從來不在養蜂時使用化學製品。他告訴我，蜂蜜的品質之所以能夠這麼高，是因為蜜蜂獲得了充足的食物，而且沒有接觸過化學製品。當他採收蜂蜜時，我的農場裡便會出現大量蜜蜂來為作物授粉，特別是咖啡。目前我的農場經理擁有一個蜂箱，並且正在學習養蜂知識。到了明年，他將會在農場裡養蜂。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FCentris-decolorata-Parottee-27-April-21_DSC9020-800x533.jpg&q=75)
+
+在加勒比地區，Centris decolorata相當於熊蜂（Bumblebee）。它們通常生活在具有北方氣候的地方。這種體型肥碩的蜜蜂會為大型的熱帶花卉授粉。（照片：Vaughan Turland／經許可使用）
+
+EL：根據您的經驗，蜜蜂授粉對於牙買加的農業，尤其是對您的農場而言具有甚麼意義呢？
+
+DRC : Bees are efficient pollinators. Although we have birds and other insects that do pollinate, bees are what we welcome most and for the most part, we have taken them for granted. Now that we see fewer bees around on our farms, our pollination is less effective. Without good pollination, you have less production [but] even without having a few hives on the farm, we get lots of bees coming in at flowering times. We see them and hear the hum in the air. We see them on pumpkin blossoms and varieties of squash and greens, as well as on the many trees we have that blossom and attract the bees.
+
+DRC ：蜜蜂是非常高效的授粉媒介。儘管鳥類和其他昆蟲也可以協助授粉，我們依然最歡迎蜜蜂的到來。在大部分情況下，我們對蜜蜂授粉已經見慣不慣了。現在，越來越少蜜蜂停駐在我們的農場，使得授粉的效果越來越差。沒了良好的授粉，作物的產量將會減少。但是，即使我們的農場沒有很多蜂箱，蜜蜂依然會在作物開花的季節前來授粉。我們能夠看見牠們且聽見牠們在空中發出嗡嗡的叫聲。蜜蜂還停駐在開花的南瓜花以及各種南瓜和青菜上。農場中許多開花的樹木也吸引了蜜蜂前來
+
+EL：該地區的蜜蜂授粉正在面臨著甚麼威脅呢？要如何才能夠解決這些問題？
+
+DRC : Major threats are the chemicals we apply on our farms, which kill bees. But our general farming practices also affect the bees: clear cutting, and drastic weeding involves much of the wildflowers, bushes and flowering trees, on which a wild bee population thrives. Increasing urbanisation is removing trees and bushes from our cities and towns and replacing grass-covered verges. ‘Upgraded’ highways take in swathes of land where bees used to be able to find pollen. Many of those trees and bushes are never replaced along the highways
+
+DRC ：我們在農場中使用的 化學製品 是蜜蜂面臨的主要威脅，這是會殺死蜜蜂的。而我們普遍採用的耕作方式也對蜜蜂造成很大的影響，例如皆伐與極端的野花、灌木和開花樹木清除計畫，都是在破壞野生蜜蜂種群的棲息地。都市化的加速移除了城鎮中的樹木和灌木叢，覆蓋地面的植被也逐漸被取代。「升級」的高速公路占據了大片從前蜜蜂能夠找到花粉的土地。更甚者，高速公路建成後，許多沿線被砍伐的樹木和灌木叢並沒有被重植。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FOrchid-Bee-Euglossa-jamaicensis-endemic-YS-Ipswich-12-Jul-22_DSC4165-267x400.jpg&q=75)
+
+牙買加蘭花蜂（Jamaican Orchid Bee，學名為Euglossa jamaicensis）是牙買加的特有品種。它們並不是「善於交際」的蜜蜂。雄性的牙買加蘭花蜂會從它們授粉的花卉中採集花蜜，作為製造香水的材料。（照片：Vaughan Turland／經許可使用）
+
+EL：甚麼品種的蜜蜂會為農作物授粉呢？雖然蜜蜂（honey bees）很常見，但許多野生蜜蜂和獨居蜂都瀕臨絕種。請問您見過哪些品種的蜜蜂？
+
+DRC : I know we get wild and solitary bees on the farm, but I have no expert knowledge of exactly what they are. We just welcome them and leave as much food for them as possible, which is why they come.
+
+DRC ：據我所知，我們的農場裡有野生蜜蜂和獨居蜂。但我沒有足夠的專業知識，因此我不確定牠們屬於甚麼品種。我們非常歡迎蜜蜂停駐在我們的農場為作物授粉，同時也準備了足夠的食物供它們食用。這也是為甚麼蜜蜂會前來我們的農場的原因吧。
+
+EL：氣候變化嚴重影響了您在2018年從事的咖啡種植項目，其具體表 現在無法預測的咖啡樹花期。長期的乾旱使得咖啡樹生長越發困難，比平時更長的雨季也造成各種問題。可以請您告訴我更多有關這個項目的詳情嗎？還有氣候危機是如何影響農業和蜜蜂呢？
+
+DRC : Yes, the flowering periods are far less predictable. The initial work on the project meant that it was nigh impossible for the researchers to map out when to be in certain areas and how to get there when flowering started. The roads are poor, four-wheel drives were needed, and the funds simply could not cover the increasing transport costs. However, they found some areas with very few bees. Climate change also affects the quality of the flowering. Research in other countries has indicated that a rise in temperature causes deformities in the blossoms themselves, as well as fewer blossoms.
+
+DRC ：是的，咖啡樹的花期變得越來越難以預測。當這個計畫剛開始進行且處於初始工作階段時，研究者幾乎無法確定甚麼時候應該進入咖啡種植園的特定區域，以及如何在花期時抵達那裡。因為那裡的道路建設很糟糕，只有四輪驅動車才能開進去，而且現有資金根本無法負擔日益增加的交通成本。然而，他們依舊找到了一些有著非常少蜜蜂的區域。話說回來，氣候變化確實影響了咖啡樹開花的質量。已經有其他國家的研究表明，氣溫上升會導致開出的花朵變形，或者說導致更少花朵開花。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FCentris-fasciata-Folichon-18-June-21_DSC9654-800x533.jpg&q=75)
+
+條紋油蜂（又稱Striped Oil-Digger，學名為Centris fasciata）是一種在牙買加發現的野生蜜蜂。它也可能在大安地列斯群島的其他地區生存。（照片：Vaughan Turland／經許可使用）
+
+EL：有機農業在加勒比地區貌似還屬於小眾活動。您如何看待它的作用和價值？您認為這項產業可以被擴大嗎？政府的干預對它來說是不是必要的？
+
+DRC : Agriculture in Jamaica is driven by the chemical companies. Note the offers of [webinar] training from two local companies almost every week. [One] even offered something on ‘organic production,’ but it was clear they were not knowledgeable about organic farming. They mostly read from the Jamaica Organic Agriculture Movement (JOAM) handbook and then promoted their ‘organic’ products.
+
+If we are going to survive in agriculture and manage climate crises, we need to move to sustainable practices; organic practices are the foundation of these. People don't need to get certified. They need to understand that — as the FAO points out — organically managed soils can adapt to flooding and drought. Several years ago, [after] extended drought and fires on coffee plantations, most farmers lost the seedlings they had planted out. My farm lost three — we are rain-fed and had no rain from the end of June into August.
+
+Successive governments have said they espouse organic production, but there has been no policy developed, although this ‘work’ has been in process since 2004! Any action has been from NGOs and private sector farmers … but this is not sustainable. A JOAM team developed the standard for the Bureau of Standards of Jamaica (BSJ) and for the Caribbean Community (CARICOM). However, instead of encouraging its use, a hefty fee for a copy of the standard (approximately JMD 9,277 or USD 60) is charged by the BSJ. Also, no action is taken when products are labelled ‘organic’ without requisite third party verification. So farmers ask why should they pay for certification when the certification is not protected? The National Certification Body of Jamaica (NCBJ) now offers certification, but no one is sure of their rates and the process is drawn out.
+
+The Jamaican government needs to establish a competent authority for organic agriculture, a policy and more training for the Rural Agricultural Development Authority (RADA).
+
+DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期都會有兩家本地公司以網路研討會的形式提供培訓。其中一家甚至提供了有關「有機生產、的培訓。但很顯然地，他們對有機農業並不了解，沒有專業知識。大部分的他們都通過閱讀 牙買加有機農業組織（Jamaica Organic Agriculture Movement ，以下簡稱JOAM）的手冊來推廣他們的「有機」產品。
+
+如果我們要靠農業生存下去，並且克服氣候危機，我們需要轉向永續的實踐；而有機實踐則是它的基礎。人們不需要獲得認證。正如FAO指出的那樣，他們需要明白有機管理的土地是能夠適應水患和乾旱的。多年前，在咖啡種植園面臨長期的旱災和大火肆虐後，許多農民失去了他們種下的幼苗。我的農場也遭受損失。因為我們的農作物是靠雨水灌溉的，而從6月底開始至8月都沒有下過雨。
+
+歷屆政府曾表明他們支持有機生產，然而卻遲遲沒有制定相關的政策，儘管這個計畫自2004年以來就一直在進行中！只有非政府組織（NGOs）和私人領域的農民對此採取過行動，但不是持續性的。一個JOAM小組曾制定標準，並將其計畫提交給 牙買加標準局（Bureau of Standards of Jamaica ，以下簡稱BSJ）和加勒比共同體（Caribbean Community，簡稱CARICOM）。然而，BSJ非但沒有鼓勵使用該標準，反而對該標準的副本收取高昂的費用（大約9,277牙買加元或60美元）。此外，對於缺乏第三方認證的有機產品，有關單位也沒有採取任何行動。所以，在該認證根本沒有受到保護的情況下，農民紛紛質疑他們需要為該認證付費的理由。目前， 牙買加國家認證機構（National Certification Body of Jamaica ，簡稱NCBJ）能夠為有機產品提供認證，但卻弊端重重。認證的手續十分漫長，而且沒有人能夠確保其收費合理。
+
+牙買加政府所需要的，是建立一個專業的有機農業機構，制定合理的政策，以及提供 農業部農村農業發展機構（Rural Agricultural Development Authority ，簡稱RADA）更多培訓。
+
+有機農業的實踐和世界蜜蜂日所要傳遞的訊息是一致的。不止是蜜蜂，所有授粉媒介都需要一個良好的農業環境，使牠們能夠在大自然中發揮其作用，為長期的永續發展做出貢獻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F03%2FGV-1-2-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FGV-5-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2F757170786_598c37d862_o-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[世界蜜蜂日：牙買加農民讚毛茸茸小夥伴授粉有功](https://zht.globalvoices.org/2024/04/27/35811/)｜授權：CC BY 3.0
+
+
+---
+## [東南亞十年回顧──數位威權與公民運動](https://zht.globalvoices.org/2024/04/14/36801/)
+
+*2024-04-14*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F3ccc84105aa3fee39acde48742b3befe%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F287.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fadfaf13c560537a70956060d9c4a92f6%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2FMyanmarFlashMob-800x450.jpg&q=75)
+
+不滿軍政府統治的年輕人發起快閃抗議（照片來自 Yangon Revolution Force ，經許可使用）
+
+在過去的十年之中，從 2014 年泰國 政變 、2016 年 杜特蒂 勝選到 2021 年緬甸 軍政府 重掌政權，我們都不難窺見東南亞地區專制政權的崛起。面對來自政府的壓迫，人們紛紛起而反抗；而其中最為激勵人心的，莫過於看到年輕的一代如何靈活運用線上、線下各種資源來對抗暴政體制和數位監控。
+
+我們可以說，泰國和緬甸的嚴密審查制度是軍政府治下的產物；但綜觀整個東南亞地區，各國的言論自由在政府強勢法規的打壓之下，也同樣遭到限縮。殖民時期的過時 法令 （如馬來西亞的 煽動法令 、印尼的誹謗罪）被 用來 打壓異見；政府也常在通過網路犯罪防治法案之後，以「網路協助散播不實訊息」為由，來為自己倉促進行假新聞相關 立法 （如新加坡 反假新聞法 ）的行徑加以辯護。
+
+疫情期間，多國政府都頒布了「禁止大規模集會」的 緊急命令 ，許多城市也受到了 軍事封鎖 。為了妥善分配〔醫療〕資源和疫苗，人們被要求安裝各種應用程式；這不但有侵犯隱私之虞，也讓政府監控 成為常態 。面對各方質疑，許多政府會 利用現行法規 來箝制媒體以強調這些作為的正當性；甚至會以維護公共衛生及社會安全的名義制定新的規範，試圖打壓合理的批評。泰國、柬埔寨的冒犯君主罪重又 死灰復燃 ，只要民眾持有不同的意見──就算只是抱怨政府面對疫情的處理方式──都有可能受到針對。
+
+疫情結束了，但這些來自政府的嚴厲控管卻並未隨之結束；許多政府反倒變本加厲地利用各種法規，來達到控制網路言論、壓制抗議活動的目的。以越南等集權國家來說，所謂的「緊急狀態」即便在疫情之後也仍然持續，警察的權力得到擴張，可以任意 針對 勇於批評的部落客、學者以及 非政府組織 採取行動。在柬埔寨， 洪森 政府也將處理疫情的 鐵腕手段 拿來對付政治對手，以「勾結外部勢力」為由，強行解散敵對政黨。
+
+面對重重挑戰，東南亞的人們還是願意站出來對抗暴政，希望能在政府的嚴密管控之下找回屬於自己的空間。像是在緬甸和泰國，軍事獨裁政權的暴虐統治便反而讓人們更加勇於對抗強權，抗爭的手段也越加靈活。
+
+在緬甸，軍政府所發動的政變迅速引爆了「春天革命」。人們紛紛走上街頭，以「公民抗命」的方式展現自己反抗軍政府的決心──都市裡，有人以 游擊的方式 進行示威抗議；少數族裔聚居的地方，也爆發了武裝衝突。為了要在當局的新聞審查之下維持正常運作，獨立媒體不得不紛紛轉移陣地，撤往偏鄉甚至海外等較為安全的地區，同時更 依賴公民記者 來為他們提供第一手的報導。有趣的是，社群媒體在「 無聲罷工 」的行動之中也發揮了作用──民眾被鼓勵待在家中進行罷工，讓軍政府沒有逮補他們的機會；參與行動的人們透過各種傳訊工具來互通聲息，而市區街道空無一人的照片也遍布社群平台。
+
+在泰國，青年學生也發起了民主運動，決心不讓軍方繼續干政。回顧 2023 年在野陣營所取得的 勝利 ，在很大程度上要歸功於年輕人願意挺身而出，持續呼籲政府恢復公開選舉、重回民主法治；他們不但透過網路組織街頭抗議，也透過網路來放大要求改革的聲量。泰國政府仗著有軍方撐腰，打壓起批評的聲音是 毫不手軟 ，但由年輕人所主導的反抗運動也並未因此停歇。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2FCambdia2-800x450.jpg&q=75)
+
+2022 年二月，作者在一場於柬埔寨所舉行的和平會議中發表演說（照片來自 Karlos Manlupig，經許可使用）
+
+疫情期間，網路在偏執而無能的當權者手中成了壓迫人民的工具；但與此同時，一般民眾卻透過網路傳遞善意，向迫切需要幫助的鄰里伸出了援手──比方說，透過網路的傳播，馬尼拉「 社區食品儲藏室 」的概念就讓其他地方的人們受到啟發，紛紛在自己的 社區 中仿效了這樣的做法。社群媒體也起到了「大聲公」的作用，讓民眾在沒完沒了的封城之下，還能夠找到供應免費食物及生活必需品的流動商店。這個現象所傳達出的訊息雖然簡單，卻帶有極大的政治意涵──這顯示：政府沒有能力為受到隔離的人們提供他們所需的物資。
+
+這樣的事情並 不僅僅發生在菲律賓 。在印尼，人們用了#wargabantuwarga（公民互助）這個主題標籤來強調：網路在緊急時刻可以發揮到很大的作用；馬來西亞的白旗運動也提倡社區互助，鼓勵大家看到有人將白旗或布條掛在門窗上時主動伸出援手。這些社區自發的行動，不但激起了民眾的服務精神，對於專制政權「散布特定網路內容恐將危害社會和諧及國家安全」等論調，也成了最好的反駁。
+
+而放眼亞洲，在這之中最能體現跨境合作的例子，也許要算是「奶茶聯盟」這個由追尋民主的年輕人所發起的非正式同盟了。從緬甸、泰國、台灣到香港，「奶茶聯盟」蔚為風潮，不但衍生出了許多迷因，也催生了實質的政治行動，宣示大家不分國界、共同抵禦數位威權的決心。
+
+過去十年以來，東南亞地區經歷了不少動盪。長期身處戰爭和衝突之下的人們，只能自己起來捍衛自己想要的自由、和平、正義和民主。隨著網路的普及，它已成了推動公民運動不可或缺的工具──人們利用網路來對抗強權、揭發不義，也透過網路來為自己發聲；而當權者對此的反制，則是加強網路控管。不過民意難違，封網越頻繁、民情便越激憤。雖然在東南亞，政府的壓迫仍然隨處可見，但人們的反抗也未曾停歇。
+
+譯者：Alex Wu, Jackson Wu, Rick Chen, Sam Wu
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Fspecial%2Fadvox-redblack-transparent-600.png&q=75)
+
+本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F06%2Fthe-bridge-600.png&q=75)
+
+本文來自「築橋」計畫，為出自全球之聲社群，擁有獨特觀點的原創文章、意見、評論、以及調查。 · 所有文章
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FThapya-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F07%2FScreenshot-2025-07-23-5.32.02-PM-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FSayun-Pihaw-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[東南亞十年回顧──數位威權與公民運動](https://zht.globalvoices.org/2024/04/14/36801/)｜授權：CC BY 3.0
+
+
+---
+## [苗博雅訪問：太陽花世代從政者如何看待台灣「第三勢力」的發展](https://zht.globalvoices.org/2024/03/28/36384/)
+
+*2024-03-28*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F14.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2Fmiao.jpg&q=75)
+
+Image from Miao Poya's Facebook . Used with permission.
+
+台灣舉行總統及國會選舉，於2024年1月13日順利落幕，雖然強調捍衛台灣主體的民主進步黨贏得總統大選，但在國會只取得 46% 的席次。相對來說，過去在台灣長久執政的中國國民黨獲得 47% 的國會席次，而新興的台灣民眾黨則取得高達 7% 的國會席次。
+
+在這次的大選當中，所謂第三勢力（亦即民進黨及國民黨兩大黨之外的政黨）的興衰為政治觀察家觀察的重點之一。 在 2014 年太陽花運動之後，奠基於此社會運動的動能而成立於 2015 年的時代力量黨 、社會民主黨、台灣基進黨等 在此次大選沒有取得任何國會席次 ，但另一名在太陽花運動後 受到 民進黨支持 參選台北市長 的柯文哲則在2019年獨立成立民眾黨，這個新興的 民眾黨 在本次大選中 取得 7% 的國會席次 ，成為足以左右國會決議的關鍵黨派。
+
+《全球之聲》 Ifan 和 Filip Noubel，以國語訪問了其中一個太陽花世代政治人物 苗博雅，談她對當前台灣政治發展的看法。苗議員隸屬於社會民主黨，現任台北市議員，這次競選台北市大安區立法委員，但是敗給國民黨籍的羅智強。在此次大選中，苗議員與其他所謂太陽花世代候選人加入了民進黨籌組的「民主大聯盟」，與在意識形態上與立場上較為傾中的國民黨與民眾黨形成區隔。
+
+GV ： 有許多人認為太陽花學運世代在此次選舉中已經全軍覆滅，請您針對此點告訴我們您的看法。
+
+苗：關於這個問題，必須看我們如何界定「太陽花世代」。比如說，時代力量在這次大選中推出的候選人可能與太陽花學運關連不大。
+
+我對太陽花世代的理解不是檯面上的政治人物，而是經歷 2014 年 318 學運（註：即太陽花學運的別稱）影響的這群人（ 2014 年時 20-39 歲， 2024 年時 30-49 歲），而這一群體的選民在此次選舉當中還是較為傾向支持本土政黨。（註：找不到確切資料支持這個說法）
+
+我想，目前的問題在於台灣目前沒有一個團結力量來代表當初太陽花運動所揭起的價值，所以當年經歷太陽花運動的這群人只能將選票投給民進黨以及後續新興的民眾黨。
+
+GV: 在這次大選 ，不屬於民進黨及國民黨兩大黨的柯哲文獲得的票數直迫侯友宜，他所帶領成立的民眾黨也順利取得八席立委，請問您認為是什麼因素？
+
+苗：在這次總統大選當中，柯文哲拿到 26% 的選票，我們認為這當中有一半是他的忠實粉絲，而另一半，一般觀察是對既有選項 ( 國民黨與民進黨 ) 感到不滿的人，比如不支持民進黨但意識形態傾向國民黨卻又不願支持國民黨的民眾 ) ，（本來柯文哲答應與國民黨候選人侯友宜合作競選正副總統，但後來破局）因為國民黨與民眾黨最後沒有整合，柯文哲成功保住了他的選票。
+
+GV ：請問您對台灣第三勢力發展的看法？比如比較受注目的民眾黨以及時代力量，以及您所屬的社會民主黨。（民眾黨在此次大選獲得 8 席立委，時代力量及社會民主黨則皆無贏得立委席次。）
+
+苗：在台灣若要有三足鼎立情形是挑戰政治學的嘗試 ( 因為 台灣 的 總統以及立委 選制會導致兩黨制 ) ，而台灣要修憲則相對困難。
+
+因此，所謂第三勢力並非有三大政黨同時存在，而是第三勢力將國民黨邊緣化 （所以成為民進黨與第三勢力為主的兩大政黨）。 我們的期望是兩大政黨皆是以台灣為主體，而兩大政黨的政見攻防能著重於民眾關心的議題。
+
+目前台灣所謂的第三勢力多半會與現有兩大勢力之一整合，比如在目前的國會，民眾黨的八席立委選票幾乎都是跟著國民黨一起投票，成為藍營的盟友，這是目前國會第三大黨所選擇的路線。
+
+GV ：目前的政治人物當中，您應該算是蠻會運用網路媒體，在這次選舉中，您不但實地踩腳踏車在選區與選民互動， 也發起網路24小時直播。 請問您認為政治人物使用網路媒體在與群眾溝通的優點及缺點。
+
+苗：在現在，使用社群媒體與群眾溝通已經不是應該分析優缺點的時候，而是我們必須要去做的事情。
+
+傳統上我們會說（人群聚集的）公園、廟口、菜市場是政治人物要常去踩踏的地方，但目前 50 以下的選民會花很多時間會聚集在社群媒體上，所以社群媒體是 政治人物 跟民眾接觸的重要場域。
+
+GV ： 不過在 社群媒體 當中常常為了搏 聲量 而有創造話題的需求。
+
+苗： 我認為網路上搏聲量並不是最重要的， 重點 是 要 能跟自己的目標族群溝通。所謂跟選民接觸是為了要讓選民知道自己是怎樣的人、要做什麼事。
+
+選擇直播是因為 以我 所能運用 的資源來說，真誠直接的方式是最簡單面對選民的方法 。 比起 來， 複雜的腳本、兩三機、後製的方式需要更多的資源，且選民可能未必喜歡。
+
+GV ： 請問您之後政治發展的藍圖為何？
+
+苗： 現在 我的工作 是台北市議員， 所以我 要先把這個工作做好 ，專心在台北市的市政上 。公共服務就是要給社會帶來正面價值，選民才會給予更多的託付。
+
+以這次選舉來說， 選舉之後如果沒有得到選民的託付 ( 也就是選輸 ) ，應該要回頭想有什麼不足。這次 我 在大安區雖然沒有勝選，但還是拉高了大安區 (非國民黨) 的得票 率 。這次選舉當中，我 認為我 提出的政見絕對比我的對手好，但對方 拒絕討論政策，因為對他來說，只要站穩自己的意識形態，就可以贏得選舉 ， 結果選舉結果 的確也 回到了基本盤。但我認為這樣 (國民黨候選人) 的選舉方式在將來的某一天一定會失效，因為選民結構會一直改變。
+
+GV: 請問您 如何看待台灣政府處理香港事務。
+
+苗： 台灣的現實是必須在美國和中國之間 想辦法 為香港朋友做最多的事情，另 一方面，台灣既有的文官體制對世界體系、人權規範了解不夠，是以最近幾年大家認為台灣政府的改變很緩慢。但我認為重點是究竟有沒有意願往這個方向走。
+
+在我十幾年的政治工作中，有許多相關的經驗，如西藏人在台灣要取得身分也很困難，最後是以個案的方式 ( 非官方正式管道 ) 一個一個審查通過身分審查且標準不明確，但終究是協助了一批藏人。經過這麼多年後，這些藏人 終於 在大家的協助之下在台灣安家立業。
+
+本來台灣對香港 事務 就有一套方法，但 目前 身分處理是一個問題，目前尚無制度化的管道 。不過 我不認為 現在的台灣 政府沒有意願去做， 只是台灣 政府必須考慮 若 給予香港人政治庇護是否 會在 與中國迴旋的有限空間中再增添變數。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FThapya-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F07%2FScreenshot-2025-07-23-5.32.02-PM-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FSayun-Pihaw-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[苗博雅訪問：太陽花世代從政者如何看待台灣「第三勢力」的發展](https://zht.globalvoices.org/2024/03/28/36384/)｜授權：CC BY 3.0
+
+
+---
+## [在斯里蘭卡，探索遷徙、歸屬與家的意義](https://zht.globalvoices.org/2024/02/24/36349/)
+
+*2024-02-24*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F2088.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fe36df8b63e6636c56d13afaec0380a76%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01080.jpg&q=75)
+
+Firi Rahman 的裝置藝術（照片來自 Groundviews ，由 Saskia Fernando 藝廊 提供／經授權使用）
+
+本文 最初發表於 Groundviews（曾獲獎項肯定的斯里蘭卡公民媒體網站）；此處所轉載的是全球之聲依內容共享協議，重新編輯過後的精簡版本。
+
+Firi Rahman 生於可倫坡（斯里蘭卡首都），是位跨領域的藝術家。他和鸚鵡一起長大，對於牠們的樣貌和習性都很熟悉；連造訪巴黎的時候他都有種錯覺，好像可倫坡的鸚鵡也隨他一起來到了巴黎──人在異鄉，一邊說著自己不熟悉的語言，一邊在這片土地上匆匆來去、為自己找尋一個新的家園。外來的鸚鵡最終適應了巴黎；但隨著牠們不斷繁衍，牠們又成了當地人眼中可能威脅到當地生態的外來物種。想想那些心繫故土，為求安身立命卻只得離開的人們；這些鸚鵡，同他們是何其相似。
+
+Firi 的作品現今正於可倫坡的 Saskia Fernando 藝廊 進行展出，展覽名稱為《 如葉飄零 》。他在這一系列的作品之中，刻意選用了灰色調來呈現原本斑斕多彩的鸚鵡──這些鸚鵡有的困居籠中，有的卻成群結隊自由飛翔；有些木籠之中不見了鸚鵡，有些鸚鵡則丟失了翅膀或雙腳。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01165-copy-2-284x400.jpeg&q=75)
+
+Firi Rahman 的作品（圖片來自 Groundviews ，由 Saskia Fernando 藝廊提供／經授權使用）
+
+Firi 的住所在可倫坡郊區，一個被稱為「 奴隸島 」的地方 ──英國殖民時期的人們之所以會這樣稱呼這個地方，是因為這裡在葡治時期，就是專門收容來自非洲的奴隸。Firi 的家園目前正面臨到 仕紳化 的威脅；在大企業進駐的過程之中，原有的房舍多半難逃被拆的命運，代之而起的則將會是 難看的大樓 。為了盡可能地保存當地風土、為還在這裡生活的居民留下一點回憶，Firi 和幾位藝術家聯手發起了 一個專案 ，借用〈 沒有郵局的國家 〉當中的詩句，將其命名為「我們來自這裡」。詩人 Agha Shahid Ali 透過這首詩，來表達失落的情緒、對於只剩記憶的所在之嚮往；而《如葉飄零》則試圖透過難民和移民的經驗，來探索「存在」與「歸屬」，看看失去了自己的根、不知此身何寄的他們，是如何在這樣的不確定感之中，嘗試捕捉「家」的意義。
+
+以下請隨我們來趟《如葉飄零》的 虛擬導覽 ：
+
+Groundviews：您想透過這次的展覽來表達些什麼？
+
+Firi Rahman： I am relaying my personal stories through my work. I was a temporary migrant. It was difficult to get a visa and leaving airport was depressing. Now everybody is forced to migrate because of the situation in the country. The birds in Paris are exiled from their country. They were seen as exotic but are now invasive just as plants introduced here from other places are considered invasive.
+
+I am a descendant of Malays from Indonesia and from Indians so I can’t say where I belong or where home is. My family is all abroad and they keep telling me to come and join them but this is where my home is now and where my work is so I don’t want to leave. Everything I love is here. I am not a writer so I can’t express my feelings through words but I do it through my art.
+
+Firi Rahman： 我想透過這次的作品，來講述我自己的故事。我也當過短期移民；取得簽證並不容易，往返機場也常令人神傷。現在大環境不好，每個人可能都有不得不離開的時候；就像巴黎的鳥兒，牠們也並非出於自願來到異鄉。人們本來還覺得這些鳥兒富於異國情調，現在卻將牠們視為外來威脅；就好像特意引進外來植物，到頭來又怪它們蔓延太過。
+
+我是印尼馬來人和印度人的後代，所以我到底是哪裡人、哪裡才算是家，我也說不明白。我的家人都在國外，也一直叫我搬去那裡和他們一起，但現在這裡不但是我的家、也是我工作的地方，所以我不想離開。我所愛的一切，都在這裡了。我不是作家，很難把我的感受說得清楚；但我可以透過我的藝術來表達。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FDSC01063-scaled-1-380x600.jpg&q=75)
+
+圖片來自 Groundviews ／經授權使用
+
+Groundviews：您作品中的鸚鵡，又代表了什麼呢？
+
+Firi Rahman： I grew up with parrots. I saw parrots when I went to Paris. The cages represent home. Some birds are missing because they have left. Some of the missing birds signify the passing of loved ones. There are groups of friends leaving the country and leaving their families behind.
+
+Each bird is slowly leaving, selling properties and leaving their roots and loved ones and cutting ties with home. Their lives are in suitcases. The journey is long; the parrots are flying together but some don’t make it to their destination. They are like people who have dreams but those dreams have been broken.
+
+Firi Rahman： 我是和鸚鵡一起長大的；在巴黎的時候，我也看到了鸚鵡。籠子呢，就代表了「家」；而失去了蹤影的鳥兒，便是離開了家。牠們有些象徵的是我已經離世的親人；另外的一些，則是我那許多離開家人身邊、前往了其他國家的朋友。
+
+這裡的每一隻鳥兒，都在慢慢地離開──變賣財產，離開了家鄉和親人；切斷聯繫，打包了自己的人生。長路漫漫，鸚鵡成群飛起，但不是每隻鸚鵡都到得了自己想去的地方；這些迷途的鳥兒，正像那些曾經懷抱著夢想、夢想卻已然破碎的人們。
+
+Groundviews：那麼奴隸島的專案，目前進展如何？
+
+Firi Rahman： I am still living in Slave Island [Editor's note: currently known as Kompagngna Veediya ]. The project stopped for a while but programmes and presentations are being done and it will be started again soon. They recently begun the highway project again so the community has broken up. Many people have rented their homes to construction workers and gone away.
+
+Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，不過相關的計畫和展出是一直都有，我們也很快會再投入到這個案子裡頭。最近他們重新啟動了高速公路的工程，很多人都把房子租給建築工人就離開了──整個社區，基本上已經是散了。
+
+〔編按：奴隸島已經更名為 Kompagngna Veediya ，是當地新興的 商業區 〕
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FAmbar-Sahil-Chatterjee-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[在斯里蘭卡，探索遷徙、歸屬與家的意義](https://zht.globalvoices.org/2024/02/24/36349/)｜授權：CC BY 3.0
+
+
+---
+## [喜歡塔可餅？那就感謝鄂圖曼帝國吧！](https://zht.globalvoices.org/2024/02/14/29803/)
+
+*2024-02-14*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F1465.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fadfaf13c560537a70956060d9c4a92f6%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F5682149811_68db0db2dc_o-800x471.jpg&q=75)
+
+德州 Carmela 墨西哥餐廳的醃豬肉塔可餅（圖片來自：Randy Edwards／CC BY-NC-ND 2.0）
+
+本文內容來自 Deena Prichep 和 Daniel Estrin ，原於 2015 年五月七日 發表於 PRI.org （國際公共電台，Public Radio International）；全球之聲係依內容共享協議轉載於此── 英文版本 發表於同年五月十一日。
+
+走趟 波特蘭 的墨西哥超市，你肯定能看到塗滿辣椒、洋蔥的豬肉掛在直立烤架上慢慢旋轉，肉汁四溢、香氣十足。切下一些碎肉、包進玉米餅，一份墨西哥經典小吃── 醃豬肉塔可餅 ──馬上到手。
+
+而在地球的另一端，幾乎一模一樣的場景，也是 耶路撒冷 的街頭日常──在名為 Al Waary 的小攤上，以香醋醃製的牛肉正在直立的烤架上慢慢旋轉、慢慢烤著；切下一些牛肉、包進 皮塔餅 ，這就成了中東的招牌小吃── 沙威瑪 。
+
+如果你覺得，這兩種廣受喜愛的小吃可能有點親戚關係，那你可真猜對了。現在，就讓我們跟著它的足跡，以耶路撒冷為起點、好好地來搞清楚其中的淵源吧！
+
+「沙威瑪是個非常、非常有趣的東西。」在這個名喚 Al Waary 的路邊小攤上，巴勒斯坦的人類學家 Ali Qleibo 這樣告訴我們。而說到「沙威瑪」這個詞呢，它原本是來自於土耳其語的 çevirme ，意思就是「轉動」。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F11-800x533.jpg&q=75)
+
+巴勒斯坦人類學家 Ali Qleibo（攝於耶路撒冷的 Al Waary 沙威瑪小攤）（照片來自：Daniel Estrin／經 PRI 授權使用）
+
+而在 鄂圖曼帝國 所曾統治過的中東地區，你不管走到哪裡，一定可以找到某種看起來像是沙威瑪的東西。
+
+「土耳其人把它叫做 döner kebab；到了希臘，人們則管它叫 gyro；而到了伊拉克，它又成了 kas。」人類學家 Ali Qleibo 接著說道：「這告訴我們，鄂圖曼帝國的影響是無所不在；只要你是帝國的子民，你一定吃過沙威瑪，不管你把它叫做什麼。」
+
+當然了，帝國的子民也是會搬家的──在十九世紀末到二十世紀初，這些帝國子民之中，大約就有 36,000 人遷往了墨西哥。
+
+對於從中東到墨西哥的人口外移， 索諾馬州立大學 的歷史教授 Theresa Alfaro-Velcamp 有點研究：「在這些移民之中，我們最遠可以追溯到埃及；也有一些人是從伊拉克移出的。但這些移民主要還是來自當時的 Levant 一帶 ，也就是現在的黎巴嫩和敘利亞。」
+
+人口外移之所以會發生，不外乎是出於幾個原因：工作機會、躲避徵召以及 宗派 暴力；而中東移民來到〔墨西哥〕，也帶來了他們的食物。《 塔可星球 》一書的作者──歷史學家 Jeffrey Pilcher──告訴我們：「早在三〇年代，就已經有供應沙威瑪的餐廳了。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma-800x450.jpg&q=75)
+
+這是耶路撒冷的沙威瑪三明治──只消將羊肉換成豬肉、將皮塔餅換成玉米餅，就成了墨西哥經典美食──醃豬肉塔可餅（圖片來自：Daniel Estrin／經 PRI 授權使用）
+
+而〔隨著時間過去〕這些食物也慢慢地開始變了。根據 Pilcher 的說法，在「六〇年代，這些在墨西哥出生的黎巴嫩孩子⋯⋯開始開設自己的餐館，也創造出了一種揉合兩地特色的新式美食。」
+
+「他們在黎巴嫩餐館長大，用了自己從小看到大的直立旋轉架來做烤肉，不過他們換掉了羊肉、改用豬肉。」Pilcher 細細說道：「因為他們用紅辣椒來做醃料，所以這個烤肉會有那種特別的顏色。他們把肉烤了、賣給客人，然後介紹說：這個是醃豬肉塔可餅。」
+
+「醃豬肉塔可餅」在西班牙文中叫做 taco al pastor，也就是「牧羊人式的塔可餅」──從這個名字看來，這多少也算是對它的原始版本（中東羊肉版）的一種致敬。
+
+二戰之後，隨著墨西哥的經濟起飛，這道醃豬肉塔可餅也從小鎮進入了大城、最終傳進美國。
+
+我們的塔可餅歷史學家 Pilcher 還補充說，雖然這道中東經典美食傳入墨西哥的時間確實較晚，但這一點也不影響它作為墨西哥經典小吃的地位。他強調：「不是只有能夠追溯到 阿茲提克 人或 馬雅 人身上的東西才叫做道地。一代一代的墨西哥人，都不斷地在為『墨西哥』賦予嶄新的意義。」
+
+但話說回來，無論裡頭包的是羊肉還是豬肉，外面用的是玉米餅或皮塔餅，你又是在耶路撒冷或波特蘭遇上這道美食，它的基本要素是不會變的：脂肪和火、一把香料、一頓快餐，還有──傳統的味道。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEthiopiavsEgypt-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FScreen-Shot-2024-01-14-at-22.04.34-1-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F03%2Fjames-tiono-KNQMq7_rG-c-unsplash-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[喜歡塔可餅？那就感謝鄂圖曼帝國吧！](https://zht.globalvoices.org/2024/02/14/29803/)｜授權：CC BY 3.0
+
+
+---
+## [黎巴嫩：戰爭在即？](https://zht.globalvoices.org/2024/01/31/36339/)
+
+*2024-01-31*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F2913.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fe36df8b63e6636c56d13afaec0380a76%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FScreen-Shot-2024-01-14-at-22.04.34-1.png&q=75)
+
+以軍空襲過後，硝煙在黎巴嫩南部冉冉升起（法新社 影片 截圖／合理使用）
+
+本文作者為  Hassan Sindyan，原於 2024 年 1 月 5 日 首度發表 在 Raseef22；全球之聲係依內容共享協議，將其重新編輯、轉載於此。
+
+「加薩戰爭開始的第二天，我們就加入了戰鬥的行列。本次的『阿克薩風暴』行動，百分之百是由巴勒斯坦人所策動、發起的。」
+
+去年 11 月 3 日，在針對以色列所展開的 阿克薩風暴行動 發生近一個月後，黎巴嫩的真主黨領袖 Hassan Nasrallah 做出了以上聲明，公開承認真主黨也在 10 月 8 日的行動中， 襲擊 了黎巴嫩南部的以軍據點。他們將此稱之為「（ 哈馬斯 ）支援行動」，有明確的襲擊目標、也有明確的交戰規則。
+
+Nasrallah 同時也宣稱：真主黨並未參與哈馬斯在 10 月 7 日對以色列所發動的攻擊事件。然而，真主黨和以色列之間的衝突仍在其後的一週中迅速升級；就連黎巴嫩南部的平民，也被以色列視為了攻擊的對象。
+
+〔同年〕10 月 13 日，路透社記者 Issam Abdallah 在黎巴嫩遭以軍砲火擊中， 當場不治 ；同行的幾位記者，也都在本次事件中負傷。
+
+隨後，Nasrallah 在一場 眾所矚目的談話 中公開強調：戰事會否擴大，取決於以色列是否打算對黎巴嫩採取行動。去年 10 月 8 日〔至今年一月間〕，屢有平民、 記者 遇害；真主黨方面的死亡人數已經來到 140 人 ，而被迫撤離的黎南平民更有 74,000 人 之多──相關事件所造成的人道損失，難以估量。
+
+隨著黎南地區情勢緊張、黎以邊境衝突加劇，黎國內部也展開了 各種政治運作 ，希望能夠讓黎巴嫩免於被捲入一場全面戰爭；但沒有人知道，這些努力是否真能讓黎巴嫩全身而退。
+
+以色列與真主黨之間的緊張情勢自〔去年〕 10 月 15 日 以來不斷升溫，雙方軍事衝突不斷。11 月初，真主黨更 引入 了（包括無人機在內的）新式武器，針對以色列村莊展開攻擊；導彈射向了（以色列北部的）西 加利利地區 ，使得雙方之間的情勢更為雪上加霜。
+
+12 月 4 日起，哈馬斯的武裝部隊「 阿克薩洪水先鋒 」更開始招兵買馬，為哈馬斯領袖及其追隨者在加薩走廊之外開闢了一個新的舞台。一般認為，哈馬斯此舉背後有來自真主黨領導階層的支持；而真主黨之所以支持哈馬斯，也是為自己往後能否左右黎巴嫩局勢在測試水溫。
+
+哈馬斯（在黎國境內）建立新分部一事，在黎巴嫩社會 引起了相當大的反彈 ──許多人認為，這是對於黎巴嫩主權的一種侵犯。
+
+部分人士擔憂，黎國可能重蹈歷史的覆轍──黎巴嫩從前就曾因與 巴勒斯坦解放組織 走得太近，而在 1982 年引來以色列入侵〔開啟了長達三個多月的 黎巴嫩戰爭 〕。這樣的擔憂並非空穴來風──以色列國安局長 Ronen Bar 早前就曾透過該國媒體 做出聲明 ，說無論需要花上多少時間，以國都將在黎巴嫩和土耳其境內，全力追捕哈馬斯領導人。
+
+雖然黎南地區的緊張情勢正在不斷升級，但各方尋求 和平解決 的努力也仍在持續。去年 12 月底，為了緩和雙方在黎以邊界的敵對行動，西方國家的外交官們更是 加大了力道 、希望能夠 推進 聯合國 1701 號決議 的落實；除了一些前置作業，他們也致力於解決 1701 號決議中所提及的部分爭議，以換取各方尊重 席巴農場 的存在，並確保真主黨「撤離至 利塔尼河 以北」。
+
+美國總統能源顧問 Amos Hochstein 預計會以調解人的身分 參與協商過程 。去年 12 月，美國駐黎巴嫩大使 Dorothy Shea 在進行告別訪問時便曾透露，Hochstein 會在〔今年初〕返回貝魯特，以便在黎巴嫩和以色列之間 進行調解 ，確定兩國之間的陸上邊界。
+
+與此同時，以色列也要求真主黨將其軍隊──至少是精銳部隊──撤離邊界，以便讓八萬名因為恐懼真主黨而 被迫撤離 、並且不願意在雙方達成政治協議之前返回家園的以北平民能夠安心回家。
+
+去年 12 月 7 日，以色列（國防）部長 Yoav Gallant 在接受陸軍電台訪問時便曾經說過，以方並不排除 透過軍事行動 來迫使真主黨撤離邊界的可能。
+
+同年 12 月 26 日，以色列在大馬士革郊區的一場空襲之中， 成功刺殺 了專責調度 伊朗革命衛隊 敘利亞代理部隊的資深顧問 Reza Mousavi──多年來，以色列在敘利亞境內針對「涉伊（朗）人士」進行暗殺，早已 不是新聞 。
+
+事隔兩日，以色列（戰時）內閣成員 Benny Gantz 更在 12 月 28 日的一場記者會上 揚言 ，要在黎南地區對真主黨採取大規模的軍事行動。
+
+而住在貝魯特南郊的哈馬斯領袖 Salah al-Arouri ，顯然是以色列的下一個暗殺目標──Al-Arouri 不但是哈馬斯的政治局副主席，也是哈馬斯在 約旦河西岸 的行動領袖。
+
+今年 1 月 2 日，Al-Arouri 在貝魯特南郊的一處哈馬斯據點 遇襲身亡 。這波無人機攻擊總共造成哈馬斯四名成員、兩名領袖死亡，另有多人受傷。
+
+一般認為，Al-Arouri 正是在約旦河西岸造成多起以色列士兵及平民遇襲事件的幕後黑手；以色列並且譴責 Al-Arouri 從加薩和黎巴嫩〔向以色列〕發動空襲。Al-Arouri 遇襲身亡之後，雙方對於人質交換的談判 就此陷入僵局 ；而佈署在黎以邊境的以軍，也隨即進入高度戒備的狀態。
+
+Al-Arouri 在貝魯特遭到暗殺，讓黎巴嫩上下人心惶惶。人們擔心這是一個警訊，代表當以色列 不再理會交戰規則 之後，地區衝突可能迅速升級；他們也害怕真主黨將對此事採取何種回應，以及黎巴嫩會否被捲入一場全面戰爭──專家相信，這正是納坦雅胡的 真正目的 。
+
+這樣的擔憂，讓黎巴嫩民眾對於（真主黨領袖）Hassan Nasrallah 在Al-Arouri 暗殺事件翌日所發表的 公開演說 特別關注。當天正逢伊朗革命衛隊前指揮官 Qassem Soleimani 遇刺四週年，而 Nasrallah 在演說中明白宣示：Al-Arouri 不會白白犧牲，有人將要為此付出代價。
+
+至於黎巴嫩會否被捲入全面戰爭，Nasrallah 則表示，這全要看以色列接下來將如何作為：「如果敵人對黎巴嫩發動戰爭，我們將會予以反擊，不惜一切代價。」
+
+黎巴嫩政治專家 Qassem Qassir 對此的看法則略有不同，他告訴（黎巴嫩阿語媒體） Raseef22 ， 暗殺 Al-Arouri 一事是為了轉移焦點，讓大家不再關注以方在軍事上的挫敗，也希望讓戰事轉移到加薩以外的地方。
+
+Qassir 認為：「Nasrallah 是有意要淡化這次的暗殺事件，好讓大家對於阿克薩風暴行動的成果和以軍的失敗更為關注。」他的結論是：
+
+The location and nature of the response cannot be determined because it is linked to the conditions on the arena. However, it is clear that Hezbollah will not slide into a major confrontation or war unless Israeli aggression advances.
+
+戰場上，牽一髮而動全身；下一步的發展，誰也無法預料。但顯然真主黨目前並沒有全力投入戰爭的打算──除非以色列採取了更進一步的侵略行動。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEthiopiavsEgypt-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F03%2Fjames-tiono-KNQMq7_rG-c-unsplash-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[黎巴嫩：戰爭在即？](https://zht.globalvoices.org/2024/01/31/36339/)｜授權：CC BY 3.0
+
+
+---
+## [Ignacio Tomichá Chuvé 的永恆遺產：Besɨro 語的網路復振](https://zht.globalvoices.org/2023/10/24/35976/)
+
+*2023-10-24*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F803969a8b031bd2062f21d19b65c935e%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fe36df8b63e6636c56d13afaec0380a76%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F09%2Fignaciotomicha-1200x873.png&q=75)
+
+Ignacio Tomichá Chuvé（照片提供：Anna Luisa Daigneault／瀕危語言振興協會／經授權使用）
+
+Ignacio Tomichá Chuve 已於今年 9 月 6 日與世長辭──謹以本文，聊表追思
+
+發聲計畫 曾在 2011 年的十二月，於〔玻利維亞的中部城市〕 Cochabamba 舉辦過一次名為 Conectándonos（意為「讓我們互相連結」）的聚會，希望能透過這樣的交流，來幫助大家化靈感為行動。在當時的座談會上，來自 Jaqi Aru 的成員便曾詳細分享過，他們是如何利用網路的力量，來確保年輕一代的 Aymara 人，能夠在數位世界裡享有充分的母語資源；透過社群媒體和各類影音內容，他們嘗試用自己的力量來推動他們的母語。
+
+那一天，來自玻利維亞東部、本身會說 Besɨro 語的 Ignacio Tomichá Chuvé 也出席了這場座談會。當時沒有人知道，Ignacio 一邊聽著與談人的分享、一邊思緒翻騰，拼命想著自己是不是也可以用什麼方式、好好地利用數位工具來分享自己的母語。於是他一回到 聖克魯斯市 的家中，就開始錄製各種音檔、然後用自己的帳號把它們都 上傳到 Soundcloud 上去 ；他所上傳的內容包括了傳統歌謠、問候語以及一些簡單的語言教學。多虧了這次經驗分享所帶來的啟發，如今即便 Ignacio 已不在人世，他的聲音仍然可以流傳下來、成為下一代的〔文化資產〕；你也可以在 臉書 、 YouTube 和 推特 等平台上，找到他所上傳的內容。
+
+Ignacio 出生在玻利維亞東部、 聖克魯斯省 境內的 Concepción 市之南、一個名叫 Naranjito 的小鎮；卻是在距當地 110 公里之遙的北邊、一個叫做 Monte Verde 的地方長大成人。後來，為了學業和工作，他又再度搬到了玻利維亞最大的城市聖克魯斯；在那裡，他發現自己成了大都會之中的少數民族。
+
+在為發聲計畫的 推特活動 @ActLengus 接受 採訪 時，他對 Netza López 談起了他的參與動機：
+
+Mi situación de estudio de secundaria y superior, en varias oportunidades se vio cargado de racismo y discriminación a los indígenas (colegio y universidad), y lo que había visto es la muy poca información real en el idioma Besɨro en el internet es por ello inicié utilizando herramientas digitales para dar a conocer el MONKOX (chiquitano), mi identidad.
+
+My secondary and higher education experience was often marred by racism and discrimination against Indigenous people (both in school and university). What I had noticed was that there was limited information available in the Besɨro language on the internet. That's why I began using digital tools to promote MONKOX (Chiquitano), my identity.
+
+在中學和大學時期，我經常因為原住民的身分而遭到種族歧視。我也注意到，網路上幾乎找不到什麼 Besɨro 語的資訊；所以我就開始利用數位工具來向大家介紹 MONKOX（ Chiquitano ），我的文化、我的認同。
+
+他和幾位住在聖克魯斯的原住民因為志同道合，便一起成立了「都原之聲」（ Voces Indígenas Urbanas ），希望透過社群媒體、部落格以及每週的廣播節目，來改變大眾對於「都市原住民」的看法。在和發聲計畫談起 Ignacio 的時候，「都原之聲」的共同發起人 José Chuvé 是這樣說的：
+
+Fue una de las primeras personas en utilizar las TICs para la difusión del idioma bésɨro , lo cual permitió llegar a más público, joven, sobre todo. Como comunicador indígena, en el programa radial Voces Indígenas Urbanas, espacio en el que conocí a mi amigo y hermano, transmitía cantos y cuentos en el idioma bésiro. Una persona muy querendona y comprometida con la nación Monkox chiquitana.
+
+He was one of the first people to use ICTs [Information and Communication Technologies] for the promotion of the Bésɨro language, which allowed reaching a wider audience, especially the youth. As an indigenous communicator on the radio program “Urban Indigenous Voices,” where I met my friend and brother, he would broadcast songs and stories in the Bésiro language. He was a very affectionate person and deeply committed to the Monkox Chiquitana nation.
+
+他是最早使用 ICT（ 資通技術 ）來推廣 Bésɨro 語的人之一；透過這樣的方式，可以讓更多人──特別是年輕人──接觸到〔這門語言〕。作為廣播節目「都原之聲」的原住民主持人，他會在節目上播放 Bésiro 語的歌曲、 Bésiro 語的故事──我也是因為這個節目才結識了我這位兄弟的啊。他是個非常親切的人，對於 Monkox Chiquitana〔的文化推廣〕，也是不遺餘力。
+
+在他過世的消息傳開以後，「都原之聲」也特別製作了一期節目來向他致敬。
+
+Programa radial Voces Indígenas Urbanas – VIU                                            Programa Especial  A la memoria del educador, investigador, hablante del idioma besiro y radialista IGNACIO TOMICHÁ CHUVÉ
+
+Programa Especial A la memoria del educador, investigador, hablante del idioma besiro y radialista IGNACIO TOMICHÁ CHUVÉ
+
+Posted by Voces Indigenas Urbanas on Saturday, September 9, 2023
+
+「都原之聲」的另一位共同發起人 Isapi Rúa 是位 瓜拉尼 主持人；對於 Ignacio 的成就，他做出了這樣的評價：
+
+Ignacio Tomichá expandió los caminos para la revalorización de las lenguas indígenas, desarrollando no solo investigación si no además difundiéndola en diversos espacios entre ellos, en la radio. Junto a Ignacio fundamos el programa Voces Indígenas Urbanas, durante 10 años, su participación fue clave en ampliar los conocimientos de los pueblos indígenas de tierras bajas para potencializar estas prácticas en las comunidades urbanas y rurales.
+
+Ignacio Tomichá paved the way for once again demonstrate the value of indigenous languages, not only conducting research but also disseminating it in various spaces, including on the radio. Together with Ignacio, we founded the Urban Indigenous Voices program, which ran for 10 years. His involvement was instrumental in expanding the knowledge of lowland indigenous peoples to enhance these practices in urban and rural communities.
+
+Ignacio Tomichá 是個開路先鋒，讓我們看到應該怎樣讓原住民語言再現它們的價值；在研究之外，他也會把成果透過廣播等等的方式分享出去。我們和 Ignacio 一起把「都原之聲」給做起來，已經十年了啊。因為有他在，我們才能夠很好地把關於低地原住民的一切介紹給大家，讓大家無論是在都市或偏遠地區，都能認識到這些原住民文化。
+
+（編按：安地斯山脈由南向北將玻利維亞分成兩個部分， 地勢較低的東側 正是 Ignacio 的故鄉）
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F09%2F374653313_705644704938877_3254453768275541442_n.jpg&q=75)
+
+正在進行「都原之聲」廣播節目的 Ignacio Tomichá Chuvé（照片提供：都原之聲／經授權使用）
+
+Ignacio 所做的事情，很快就開始得到國際上的認可：他參加了（ 瀕危語言振興協會 與 國家地理學會 的協力計畫）「 恆遠之聲 」 專為拉丁美洲瀕危語言工作者所舉辦的一個 數位媒體工作坊 ；在工作坊期間，Ignacio 開始〔在瀕危語言振興協會所提供的 架構 底下〕進行 Bésiro 詞典 的建構工作──這部詞典的條目中，也包含了聲音檔案。
+
+來自瀕危語言振興協會的 Anna Luisa Daigneault 透過臉書 發表了一篇 感人的悼詞 ，以下是部分節錄：
+
+Today, I mourn my Bolivian colleague, Ignacio Tomicha Chuve (1985–2023). A kind, inquisitive, helpful and driven person, he possessed all the qualities of a great leader. And indeed, as one of the first-ever Indigenous Bésɨro linguists, he invested himself into the documentation and revitalization of his native tongue with great dedication.
+
+This past year, I had the great honor of helping him edit and upload over 900 new words and phrases in his language into an online dictionary that he had authored, the Monkox Bésɨro (Chiquitano) Living Dictionary , which we had started back in 2013 at the Voces Duraderas workshop in Chile. We had plans for uploading hundreds more entries this year alone. His unexpected passing leaves a great sadness in me. I send my sincere condolences to his family and loved ones in Bolivia.
+
+今天，我要哀悼我的玻利維亞同事 Ignacio Tomicha Chuve（1985–2023）。他是一個親切、好奇、樂於助人且充滿動力的人，也擁有一個偉大領袖應該具備的所有特質；而作為率先開展 Bésɨro 語言工作的原住民先驅，他確實也全心全意地將自己投入到母語的紀錄及復振之中，表現出極大的奉獻精神。
+
+在過去的這一年裡，我有幸〔和 Ignacio 共事〕、協助他進行 Bésɨro 線上詞典 的編輯工作，並將他所編纂、超過 900 條的 Bésɨro 新詞一一上傳──這是我們從 2013 年在智利所舉辦的「恆遠之聲」工作坊以來，就一直在做的事情；我們原本還有幾百條的新詞，預計要在今年內上傳。我對於他的驟然離世，感到非常地難過；謹此向他在玻利維亞的親人，獻上我最誠摯的慰問。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F09%2Fsantiagoworkshop-800x450.jpeg&q=75)
+
+「恆遠之聲」工作坊的成員（照片提供：發聲計畫／經授權使用）
+
+牛津大學的博士生 Brittany Hause 曾在籌辦一場國際會議的時候和 Ignacio 共事過；那次會議圍繞著玻利維亞〔 Chiquitania 地區 〕 的原住民語言展開，許多專門研究當地語言的學者、會說當地語言的人，都參與了這次被 Ignacio 給命名為 Bobikíxh 的線上會議。〔談起 Ignacio 時〕Brittany 這樣說道：
+
+Ignacio/Ñasio was convinced that the language of his parents and grandparents was something to be valued, rejoiced in, and cultivated by its speakers now and for generations to come. He didn't view Bésɨro as an intriguing relic of the past, but as an integral, non-negotiable feature of his daily existence. The myriad ways he lived this conviction as father, son, researcher, writer, teacher, translator, and public speaker compelled his relations, neighbors, friends, and colleagues to share his view of Bésɨro as a communal asset to be nourished and cherished rather than as a dying force to be prematurely mourned. For those who knew him in life, that influence remains strong, and the books, recordings, and other materials Ignacio/Ñasio's years of dedicated work have left behind will continue to inspire and encourage the same perspective even in those, young or old, who never had the chance to meet him.
+
+Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好珍惜上一輩所留下來的語言，盡情地去使用它、去滋養它。對於他來說，Bésɨro 並不是什麼來自過去的有趣遺跡，而是他的日常生活裡不可或缺、理所當然的存在。無論是為人父、為人子，從事研究教學、翻譯寫作或者公開演講，他始終是這樣相信著；而他的信念也感染了他的親人、朋友、鄰居和同事，讓他們同樣相信：Bésɨro 是大家共有的〔文化〕資產，應該被滋養、被珍惜，而不是一股正在衰微、 急待悼念的力量。和他相處過的人，絕對不會忘記他所帶給他們的影響；相信就連那些和他素昧平生的人們──無論老幼──也都能持續透過 Ignacio 經年累月所留下的工作成果和各種書籍、音檔得到啟發，從而有同樣的信心〔去擁抱自己的語言〕。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Fspecial%2Frv-black-transparent-600.png&q=75)
+
+本文來自全球之聲發聲計畫 Rising Voices ，在世界弱勢地區致力推廣公民媒體。 · 所有文章
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F11%2Fevacopainstagram-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F07%2FScreen-Shot-2015-07-30-at-4.49.40-PM-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2013%2F11%2F1292046_1423028984585901_1861251115_o-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[Ignacio Tomichá Chuvé 的永恆遺產：Besɨro 語的網路復振](https://zht.globalvoices.org/2023/10/24/35976/)｜授權：CC BY 3.0
+
+
+---
+## [蒙古：恐龍能否提振觀光？](https://zht.globalvoices.org/2023/08/28/36241/)
+
+*2023-08-28*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fb0a9289389cea488ed168cae1d985205%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F285.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fadfaf13c560537a70956060d9c4a92f6%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324-scaled.jpg&q=75)
+
+櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
+
+蒙古在今年的七月 29 日和 30 日兩天，舉辦了當地第一屆的 恐龍節 ；主辦單位並計畫往後要每年舉辦這個活動，希望能藉此吸引外來遊客。本次的恐龍節辦在了 戈壁 地區 南戈壁省 的 巴彥扎格 考古現場；而主辦方蒙古古生物研究所承諾， 本次活動 除了燈光秀、文物展示、 全像投影 演示，也會特別安排有考古人員來進行導覽。
+
+〔蒙古 官方電視台 〕也透過自家的 YouTube 頻道，為大家介紹了這次的恐龍節。
+
+這次的活動對於整個古生物學界來說都是一大盛事，所以無論是舉辦的時間或地點，都是精心選定的──歷史上 首度出土的 恐龍蛋，正是在一百年前的這個時候，由 Roy Chapman Andrews 〔所帶領的美國自然史博物館探險隊〕在被他稱為 烈火危崖 的巴彥扎格所發現的。這在當時可是個破天荒的發現，因為它證明了恐龍──和今天的鳥類同樣──是卵生的；而「鳥類是由恐龍演化而來」的理論，也是這樣來的。
+
+以下這支〔自然史博物館的館藏〕影片，便記錄了二〇年代初期 Andrews 和他的團隊在蒙古南部的考古之旅。
+
+在接下來的幾年之中，隨著更多的化石陸續出土，蒙古也一躍成了遠古歷史與恐龍研究的重鎮──僅僅兩年之內，Andrews 和他的團隊就挖掘出了 一百多組 的恐龍化石，並將它們送回到美國的博物館進行展出。這樣的成績也讓 Andrews 在科學界成了傳奇一般的人物；乃至於圍繞著考古學家展開的冒險電影《 印第安那瓊斯 》在打造劇中主角的時候，也少不得要以他為 靈感來源 。然而，〔二〇年代〕的 政治動盪 ，終究讓 Andrews 難以重返蒙古、繼續他的探索之旅。
+
+不過，他的考古成果卻已讓蒙古成了整個古生物學界的熱門地點：像是四〇年代的蘇聯─蒙古聯合考古隊、六〇至七〇年代的波蘭─蒙古聯合考古隊，都曾〔在當地〕發掘到許多前人所不知道的恐龍。
+
+在已經出土的 400 種恐龍之中， 有 80 種 活躍於中生代 白堊紀 的恐龍，就是在蒙古的南部地區被挖掘出來的──比方說，除了曾在《 侏羅紀公園 》系列電影中亮相過的 迅猛龍 之外， 偷蛋龍 和原角龍 首度出土 的地點，也都是在蒙古的戈壁地區。此外，有一組完整地將迅猛龍與 原角龍 的 打鬥姿態 給保留了下來的化石，也是在 1971 年、由波蘭和蒙古的古生物學家〔在當地〕所發現的。
+
+這則推文的附圖中所呈現的，正是上面所提到的這組化石。
+
+Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops vs velociraptor was discovered in 1971. #ProtoceratopsWeek pic.twitter.com/yFnQUIpJPV
+
+— Institute for the Study of Mongolian Dinosaurs (@MongolianDinos) August 4, 2017
+
+#FossilFriday （化石星期五）! 我們最愛的化石：迅猛龍與原角龍的打鬥現場──這是 1971 年所出土的一組 #dinosaurs （恐龍）化石。 #ProtoceratopsWeek （原角龍週）
+
+在出土於蒙古的恐龍之中，最有名的要算是生活在七千萬年前的 勇士特暴龍 了；〔有些科學家〕 認為 ，牠是〔當時〕北美 頂級掠食者 ── 暴龍 ──的亞洲近親。這組勇士特暴龍的化石目前被收藏在烏蘭巴托的蒙古恐龍中央博物館；是這家首都博物館的主要館藏之一。
+
+而這組化石的故事背後所揭露的，正是蒙古古生物學界所面臨到的最大挑戰：恐龍化石的走私行為──這組勇士特暴龍化石當初差點在 2012 年一場紐約的拍賣會上被賣掉，後來才在 2013 年被 歸還 給蒙古。而在 2016 年，更有超過 30 組化石是在美國的拍賣會上被找回來的；現如今，這些化石都各自被陳列在蒙古恐龍中央博物館的 不同展廳 之中。 據說 ，在當初被尋回的恐龍化石之中，有一組正是由好萊塢演員 尼可拉斯凱吉 所買下的。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345-scaled.jpg&q=75)
+
+勇士特暴龍 化石／烏蘭巴托蒙古恐龍中央博物館（照片由作者提供／經授權使用）
+
+對於相關追討行動最為積極的，要算是蒙古的古生物學家 Bolortsetseg Minjin 了──Minjin 是 蒙古恐龍研究中心 的負責人；而她成立這個研究中心，便是 為了 保護當地的恐龍化石，也希望能為培育蒙古未來的古生物學家盡一份力量。多虧有 Minjin 這樣的人，如今的蒙古才能夠以擁有恐龍化石這樣的文化遺產為傲；而對於古生物學的推廣，也讓這份文化遺產成了蒙古國家認同的一部分。蒙古當局已經 宣布 ，2023、2024 將是他們的「觀光旅遊年」，也對恐龍化石所能帶來的觀光效益寄予厚望；而蒙古的恐龍，或許確能讓他們美夢成真。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FCotton_cultivation_in_Uzbekistan_01-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F1024px-Oil-well-donkeys-Balkan-province-Turkmenistan-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2FScreen-Shot-2021-02-13-at-16.34.17-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[蒙古：恐龍能否提振觀光？](https://zht.globalvoices.org/2023/08/28/36241/)｜授權：CC BY 3.0
+
+
+---
+## [我在烏克蘭，唾棄自己的母語](https://zht.globalvoices.org/2023/07/07/35925/)
+
+*2023-07-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F3083.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fe36df8b63e6636c56d13afaec0380a76%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2FScreenshot-2023-06-06-104417-e1686041733888.png&q=75)
+
+在 2022 年初，親克里姆林宮的國家電視台主播 Olga Skabeyeva 曾經試圖為俄國觀眾解釋在烏克蘭人之間流行的一種網路新梗：讓來自俄羅斯的俄語使用者試著讀出烏克蘭語的 palianytsia 這個字──它是一種烏克蘭的傳統麵包，也是一個俄語使用者不容易唸對的字。Skabeyeva 自己也挑戰了一下，卻因為發音不行、翻譯也不對而以失敗告終，還招來了一波相關迷因。（ YouTube 截圖）
+
+我小的時候，一些老人家曾經對我描述過納粹佔領蘇聯時的景象；那都是她們的親身經歷。她們告訴我，一直到了幾十年後，每當她們聽到德語，還是會感到無法忍受；但我從來沒真的把它當回事。可是，二十年後的今天，我發現自己居然對俄語感到難以忍受──而它還是我的母語。
+
+如今的俄語對我來說，比任何我所知道的語言都還要來得陌生；雖然我偶爾還是會說俄語，也沒有什麼外在因素讓我不要去使用它──我只是不想再使用這個語言而已，連用它來思考也不想。
+
+我現在還願意說俄語，都是為了我年過六十的雙親。他們因為戰爭的緣故，壓力已經夠大了，更別說要他們去理解俄語如今在烏克蘭的微妙處境──它帶有怎樣的政治意涵、大家對它的觀感又是如何；他們畢竟都已經說了一輩子的俄語了。至於其他說俄語、也知道烏克蘭人會說俄語的人，比較適當的做法是先問問是否可以切換到俄語；在這一點上，我對我的一些俄羅斯同事特別感激──他們要不會先問過我，要不就繼續用英語和我交流、假裝我們之間沒有其他的共同語言；他們有些人甚至還學起了烏克蘭語。
+
+人同此心，心同此理。雖然烏克蘭人多數都能說雙語，但慣說俄語的人，絕大多數在 2022 年俄羅斯全面入侵之後，都轉而說起了烏克蘭語──語言成了一種標誌，幫助我們認清敵友。
+
+我們不只在公共場合改說烏克蘭語：我們現在會用烏克蘭語傳訊息、講電話；無論居家、待客，說的也都是烏克蘭語。這為身處危城的我們帶來了一絲絲安全感──即便我們仍然處在「時時要被那些把我們的國家看作 歷史謬誤 、把我們的語言／文化視為 歪版俄語／文化 的人轟炸」的狀況底下；如今，使用烏克蘭語讓我們覺得可以相互理解。在 2022 年初，有不少烏克蘭人都曾經嘗試透過俄語來和俄羅斯的主戰派進行交涉，但我們的努力仍以失敗告終；事到如今，「說俄語」帶給我們的不過是傷痛而已。我們不會再這樣做了；對於烏克蘭人來說，現在俄語除了網路惡搞，已經沒有任何意義。
+
+相較之下，「改說烏克蘭語」不但凝聚了數百萬人的心，也在網路上帶起了一波迷因和笑話。比方說，網上從 2022 年初就流傳著一個以「俄羅斯軍隊開進 車諾比禁區 」為主題的段子──在當地所剩不多的居民之中有個老太太，她看到有士兵在滿是危險化學物質的林地上挖掘戰壕，以為他們是烏克蘭士兵，便用烏克蘭語對他們喊道：「孩子們，你們在做什麼啊？！這可是 紅色森林 哪！」一名士兵用顯然不帶烏克蘭口音的俄語回問：「什麼？你說什麼？」老太太這才意識到，自己遇上的是入侵烏克蘭的俄羅斯士兵，於是便改用俄語回他：「我是說：挖吧，孩子們，快挖！」
+
+要知道在烏克蘭，就算是不會說烏克蘭語的人，說起俄語也都不免會帶有烏克蘭口音；這透過烏克蘭語中的軟音「g」──用英語來拼寫便是「h」──就可以輕易地辨別出來。還有，在我生長的烏東城市頓涅茨克，有些東西我們就是不會用俄語來說；比方說，我們講到「甜菜根」的時候會說 buryak ，而不會說 svekla （俄語）──這也許是因為，它是傳統烏克蘭湯品 borshch 裡面會用到的主要食材。不過其實在我們那一帶，做這道湯的時候基本上是不太會放甜菜根的；總之，那邊的一切向來都有點複雜。
+
+我小的時候，頓涅茨克 絕大多數人 說的都是俄語；我只遇過一個說烏克蘭語的人，她是我同學的媽媽、不是本地人，我那時候只覺得她口音好怪。到了九〇年代、蘇聯解體之後，我們看電視也都還看俄語台；因為俄語台有比較多、比較好看的節目，電影也比較新，而烏克蘭的影視產業在當時卻是百廢待興。然而在 2000 年之後，那些節目卻漸漸變質，成了為俄羅斯民族主義狂熱分子宣傳的政治工具。
+
+一直到最近，幾乎所有烏克蘭語的東西──尤其是在電視上面──看起來都還是很邊緣、不怎麼入流；而新媒體要推出什麼產品，也都會選擇使用俄語以便盡可能地去觸及到整個前 共產集團 的俄語觀眾。即便是在 2014 年、俄羅斯已經開始 入侵烏東、烏南 之後，主流觀感也還是這樣。
+
+關於事情何以發展至此，實在是說來話長。其實住在這片土地上的烏克蘭人，從來都無法自外於歐洲的政治及文化進程：烏克蘭的文學傳統奠基於 18—19 世紀之交，正逢俄語文學在俄羅斯初初萌芽之際；而烏克蘭最偉大的詩人 謝甫琴科 和 普希金 、 密茨凱維奇 、 歌德 、 拜倫 都是一代人──只不過他們之間有個很大的根本性差異：他們所有人都是貴族；只有謝甫琴科，是貴族的奴隸。
+
+從 蒙古人佔領基輔 （1240）到 烏克蘭獨立 （1991），烏克蘭文化在幾個世紀的動盪之中（逐漸成形卻）從來不是哪個國家的專屬；一直到 1945 年、 二戰結束以前 ，這片土地都長期是處在一種四分五裂的狀態底下──而神奇的是，這片土地上的人們卻不曾停止相互交流。沙俄時期，當局對於烏克蘭語的重重打壓，導致印刷業者紛紛出走，轉往（對於多元文化相對寬容的） 哈布斯堡 領地；經歷過波蘭〔第二共和〕的 強力殖民 （ 1921-1939 ），烏西的知識分子對於 烏克蘭蘇維埃早期 所推行的文化（復興）運動也特別積極──只不過，這批知識分子並未得善終；他們多數都在三〇年代、於史達林所主導的〔 大清洗 〕之中，（因 政策逆轉 ）或自殺、或被殺；這就是（烏克蘭歷史上）所謂「 被處決的文藝復興 」。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2F2018-07-31-12.08.11-scaled-e1686048029161.jpg&q=75)
+
+這條 茲布魯奇河 的兩側，分別坐落著烏克蘭的 帖爾諾匹爾 和 赫梅利尼茨基 兩州；但在 18 世紀晚期一直到 1939 年之間，它也曾是哈布斯堡與沙俄、以及後來的波蘭共和國與蘇聯之間的國界。從地圖上看來，這條分界線確實還頗有點戲劇性：至今在河的兩岸，仍有不少同名的村鎮──像這張照片，便是從赫梅利尼茨基一個名為 Husiatyn 的村莊所拍攝的；而照片中的，即是位於帖爾諾匹爾的同名城鎮。（攝影：Yulia Abibok／合理使用）
+
+此後，一直到蘇聯解體之前，關於烏克蘭的一切都被視為難登大雅之堂的地方文化；相形之下，能夠被稱之為「高雅」的，大概也只有那些俄語作品了。
+
+蘇聯時期的孩子，如果上的是主要以俄語來授課的學校，就可以不必參加烏語課程；而在我烏東的家鄉，絕大多數的學校一直到了本世紀初，都還是以俄語來進行授課的。直至今天，還是有烏克蘭人認為烏克蘭語是比較粗陋的語言，用它是寫不出什麼文學大作或者科學文本的；其實正好相反：是提出這種主張的人不夠了解這門語言，才會無法將它運用自如。
+
+在 2014 年以後，我自己、和我身邊許多精通烏語的人都仍然繼續使用俄語，就為了表態──我們經常要承受來自同胞的攻擊、還要被貼上「親俄」的標籤，就因為我們來自「有分離主義傾向」的地區、說著「錯誤」的語言。然而，到了 2022 年，我們的種種不滿，都變得無關緊要了──在俄羅斯總統普丁對烏克蘭發動全面攻擊之後，我們都別無選擇地、成了一條船上的人。於是，在短短的時間裡，他就辦到了幾代烏克蘭愛國分子都沒能辦到的事：將烏克蘭給全面「烏克蘭化」。一度被視為「鄉下語言」、難登大雅之堂的烏克蘭語，這下成了年輕人的主流語言；他們受過良好的教育、富有創意、相對富裕，對於社會或政治議題也勇於投入。相較之下，還說俄語的多半只剩那些教育程度不高、較為年長且窮苦的人；現在的他們，處境就更顯邊緣了。
+
+而烏克蘭語也終於在 2022 這年受到烏克蘭人的認同，被看作是門「豐富、靈活而迷人的語言」。這門長久以來備受壓抑的語言，總算在它的發源地找到了歸宿。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F06%2Fthe-bridge-600.png&q=75)
+
+本文來自「築橋」計畫，為出自全球之聲社群，擁有獨特觀點的原創文章、意見、評論、以及調查。 · 所有文章
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F10%2Fagus-dietrich-eUjufrdx_bM-unsplash-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2FScreen-Shot-2021-02-13-at-16.34.17-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F03%2Fphoto-1485286162995-aa63d31c06cb-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[我在烏克蘭，唾棄自己的母語](https://zht.globalvoices.org/2023/07/07/35925/)｜授權：CC BY 3.0
+
+
+---
+## [《Undertones》想要津貼？那就學好荷文、當個男人](https://zht.globalvoices.org/2023/07/05/36329/)
+
+*2023-07-05*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F2945.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ffe31be815fbfb0206f5030ad19b85840%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2Fi-800x600.png&q=75)
+
+這是全球之聲「 公民媒體觀測站 」電子報《Undertones》最新一期的內容。不想錯過這類文章？你可以在 這裡 進行訂閱。
+
+這裡是《Undertones》電子報，解讀論述一把罩。在這一期的電子報中，我們很榮幸能夠邀請到資料科學家 Leon Ingelse，來和我們一起談談大家在荷蘭，是如何看待 人工智慧 （AI 技術）的（不當）使用。
+
+Ingelse 曾就荷蘭社會對於演算法的討論做過一番分析。在這個低地國家，「演算法」可是個重要議題：畢竟不過兩年多前，他們才因為「利用 AI 判別社福詐騙」的做法出了紕漏而導致 內閣總辭 。多年來，有上千個（多具移民背景的）家庭被錯誤指控「詐領育兒津貼」；而荷蘭這個向來以自身效率為傲、以公共服務之科技應用自豪的國家，這下成了 AI 運用的反面教材，讓大家看到 AI 的不當使用會怎樣對個人的生活產生危害、也讓大家對政府失去信任。
+
+然而時至今日，荷蘭各地市府卻仍持續沿用這類演算法，來協助他們處理這個以歐洲國家的角度來看，可說是長期無解的 難題 ：哪些人更有可能涉及社福詐騙。但與此同時，他們也以個人隱私與智財考量為由，讓記者、研究人員都難以接觸到這項技術的相關資訊──荷蘭第二大城鹿特丹，是這當中唯一的例外。 近日 鹿特丹當局終於同意，將他們所使用的演算法架構分享給來自 Lighthouse Reports 和 Follow The Money 兩家媒體的調查記者；但他們卻也在這個過程中，不小心將他們用來訓練這個模型的資料給分享了出來，從而讓我們有機會能夠深入地去了解，這套演算法到底是如何運作的。
+
+記者發現，這套演算法事實上相當於一份針對個人的綜合評量；評估的項目則是從年齡、性別、婚姻狀態、到行為和語言能力，不一而足。當初協助鹿特丹當局開發出這套演算法的，則是 Accenture 這家顧問公司。
+
+根據 Lighthouse 的報導：「他們餵給這套演算法的資訊，有些相當侵犯個人隱私（如當事人的上一段感情維繫了多久）、也很主觀（如當事人是否有能力說服或影響他人）；有些則像是例行公事（如當事人寄過多少電子郵件給市府）、或看似無關緊要的小事（如當事人是否有運動的習慣）。」
+
+確切來說，如果你（a）身為女性、（b）會說多種語言、（c）年齡在二、三十歲，且（d）有小孩，那麼不論你過去的紀錄為何，這套演算法都會將你貼上「可能詐領津貼」的標籤；如果你在社工面前表現得相對羞澀，你詐騙的嫌疑就會更大。你不會知道自己是否已被演算法列入了黑名單，也不會知道自己被列入黑名單的原因；就算覺得不安，你還是得接受主管機關的 調查 ，也不一定保得住你的社福津貼。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F06%2FAlgorithm-welfare-753x600.png&q=75)
+
+截圖：鹿特丹當局所採行之演算法背後的社福詐騙風險評估標準（資料重建：Lighthouse Reports）
+
+Ingelse 指出：「荷蘭人通常不覺得自己有結構性的種族歧視，但這套演算法卻明明白白地告訴我們，事實並非如此──因為荷語不好的人，確實〔在這個機制底下〕受到了差別對待。」與此同時，荷蘭政府所採用的其他演算法，也被發現帶有歧視性質──比方說， 基於申請人的國籍與種族來判定 是否給予簽證。
+
+這並不是第一次有記者指出，用以評估風險的演算法本身帶有偏見。早在 2016 年， ProPublica 的一項調查便曾經披露：在美國的刑事司法系統中，黑人受刑人被誤判為「再犯風險偏高」的機率是其他族裔的兩倍；而白人受刑人被誤判為「再犯風險偏低」的機率，卻是其他族裔的兩倍。來自 Lighthouse 的專家在針對鹿特丹進行調查報導時更發現：運用 AI 來進行輔助判別的結果，也不比隨機篩選個案來進行調查要高明多少。
+
+而演算法之所以會帶有偏見，可能是因為訓練資料不足、資料有所偏頗，也可能是開發人員自身的偏見所致。當然，現行體制當中所存在的偏見，也 並不都是 演算法的錯。
+
+在荷蘭，大眾很少透過推文或貼文來表達他們對於這類消息的看法；相對來說，他們更常在〔相關推文／貼文底下的〕 留言區 隔空交戰。發起這類論戰的，多是新聞從業人員；而這些留言，也意外地呈現出不少有趣的觀點。
+
+Ingelse 覺得：「這可能是因為荷蘭人對於這類社福詐騙的議題，已經感到疲乏了吧；現在他們對 ChatGPT 更感興趣。除此之外，牽涉到這些負面新聞的公眾人物，也都巧妙地迴避了相關問題，閉口不談自己在這中間都扮演了什麼樣的角色。」他補充說， 通常會被這類演算法波及的，都是社會上那些缺乏關注的弱勢族群：「有沒有留意過，這一類的演算法，都不會被拿去用在那些會影響到富人的地方──像是稅務詐騙的風險評估？」
+
+我們聯繫了鹿特丹當局，也試著聯繫了一些近來因這套演算法而受累的家庭，想聽聽他們的說法。但截至目前為止，還沒有收到任何回應。
+
+這個論述主張，即便這套演算法不能說是毫無瑕疵，但對於打擊社福詐騙，它依然是有成效的。其實，這也不是什麼新鮮的說法了──比方說，2019 年，當有關育兒津貼的詐騙事件正鬧得沸沸揚揚之際，別稱 Hannibal 的極右派部落客 Pim Beaart 便曾在一篇 社論 中說過，政客們只有在「演算法能夠為自己的政治觀點服務時，才會想要去用那些演算法」。
+
+而就在最近，荷蘭一份立場保守的主要雜誌《EW》──儘管知道簽證過程所使用的自動審查系統，會對來自（荷蘭前殖民地蘇利南等）特定國家的申請者施以差別待遇──仍然主張：自動審查應該成為常態。他們在 Facebook 上 質問 ：「政府不就該使用這樣鐵面無私的數位程式來過濾〔簽證申請人〕嗎？」無獨有偶，知名媒體部落格如 GeenStijl 也支持此一觀點， 認為 〔自動審查〕的確更有效率──「效率」是荷蘭人最愛掛在嘴邊的論調之一。
+
+Ingelse 說：「荷蘭人向來認為效率至上。」從推行數位身份證、推廣教育及醫療之科技應用，到推動政府部門的數位化，荷蘭都走在了各國的前面。所以，不管他們做了什麼──還有他們如何處理演算法帶有偏見的問題──都可能會對其他國家的 AI 發展〔政策〕帶來影響。然而，真正了解演算法如何運作的人，卻並不多。
+
+Ingelse 進一步指出：「仇外和歧視言論的存在，都是可以預見的；但除此之外，只要人們未能真正了解演算法背後的原理，無法明白『客觀資料』和『對於資料的詮釋』不是一回事，那麼這樣的論述大概就永遠不會消失。」兩者相關，並不意味因果關係必然存在。
+
+簡言之：「AI 技術帶有偏見，應該停用 」
+
+從各種推文、留言之中，不難看出有許多網友認為：荷蘭〔政府〕長期以來所使用的演算法帶有偏見，會對弱勢族群造成二度傷害。在許多人看來，過度看重荷語能力，就是在暗暗針對荷語能力普遍不佳的移民社群。
+
+有些人更進一步要求「 演算法應該公開透明，以確保它們不帶偏見。 」然而，當前我們所使用的演算法，絕大多數都還不夠公開透明。因此，即便人們對於鹿特丹所使用的演算法多有批評，但對於當局至少願意和記者們分享相關資訊，也有不少人 表示讚許 。
+
+這類留言和相關貼文，多數都不是來自因演算法而權益受損的當事人，而是來自關注人權議題的網友；而之所以會有這樣的狀況，或許是因為這些弱勢族群在網路上（的荷語空間之中）聲量不大、缺乏能見度。不過，他們在受訪的時候，都紛紛對〔政府〕使用帶有偏見的 AI 技術，表達了強烈的反對──荷蘭傳媒 Vers Beton 曾經 前往鹿特丹當地一處（經濟條件較差的人經常光顧的）市場 進行採訪，對於〔政府居然會〕採用這類演算法，購物民眾都有諸多批評。
+
+而荷蘭的民意代表也正在積極推動 AI 的相關立法，以期能對這項技術有更完善的規範。隸屬於綠黨／歐洲自由聯盟黨團的歐洲議會代表 Kim van Sparrentak，便曾在一個 推特討論串 中寫道：「AI 發展的核心問題在於，它完全是市場導向：上億的產業，卻無法可管。」
+
+歐盟目前正就一項 AI 法案進行商議，希望能對上述情形加以規範；就在六月中旬， 歐洲議會 已將該項草案送交 歐盟理事會 進行進一步討論。截至目前為止，該法案的要點之一，便是 禁止〔利用 AI 技術來進行〕「社會評分」 ，以期避免由此衍生的差別待遇。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FAmbar-Sahil-Chatterjee-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F11%2FPHOTO-METAILIE--400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F06%2FScreen-Shot-2021-06-17-at-1.10.27-PM-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[《Undertones》想要津貼？那就學好荷文、當個男人](https://zht.globalvoices.org/2023/07/05/36329/)｜授權：CC BY 3.0
+
+
+---
+## [「中亞文學仍是俄語的天下」──維吾爾作家 Ramil Niyazov-Adyldzhyan 專訪](https://zht.globalvoices.org/2023/07/04/35882/)
+
+*2023-07-04*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff6d847b1d8bd5f436cff00a3408b2cb4%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fe36df8b63e6636c56d13afaec0380a76%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2Fphoto_2023-04-30-15.17.22-800x456.jpeg&q=75)
+
+Ramil Niyazov-Adyldzhyan 於伊斯坦堡（經授權使用）
+
+雖然多數維吾爾人都身在中國，生活在 種族滅絕的陰影 之下，但也有為數不少的維吾爾人因為身處異地──比方中亞地區的哈薩克──而得以享有較多的言論自由。我們這次為大家訪問到的 Ramil Niyazov-Adyldzhyan，正是一位以哈薩克為家、使用俄語進行創作的維吾爾詩人。
+
+據 Niyazov-Adyldzhyan 說，他寫詩、做報導、也從事翻譯；但無論做些什麼，他是個「Рус тилдә йезиватқан ярлик уйғурларниң шаир」──也就是「來自後蘇聯時期的維吾爾俄語詩人」──這點，是毋庸置疑的。目前在哈薩克的維吾爾人 約有二十餘萬 ；而他們自 蘇聯 、後蘇聯時期以來，便在文壇和政府部門擁有舉足輕重的地位。
+
+Niyazov-Adyldzhyan 本人畢業於當地的 阿拉木圖開放文學學校 ，曾在 2018 年修習了 Pavel Bannikov 於該校所開設的詩歌研討課。除此之外，他也是 克里奧文化中心 的成員──克里奧文化中心經常在當地舉辦另類藝術的表演活動。
+
+Filip Noubel（FN）：作為哈薩克出身的維吾爾人，你會如何向別人解釋自己的族群認同和語言認同呢？
+
+Рамиль Ниязов-Атлыджян (РНА) : Моё любимое сравнение про “ ярлик уйғурлар ” (“местные уйгуры” – само-название постсоветских уйгуров) – это сравнение с евреями в Российской империи. У нас есть свой разговорный “идиш” – то есть, уйгурский кириллицей. Есть свой священный “иврит”, который мало кто знает – уйгурский арабской вязью. Есть язык т.н. “первого народа” – это русский, а есть язык как бы “второго народа” – это казахский. Как большинство городских ярлик уйғурлар, я говорю хорошо только по-русски (потому что меня отдали в русскоязычную школу, потому что моя семья училась в таких же русскоязычных школах), а остальные знаю на разговорном, “базарном”, уровне. Я учу языки медленно на какой-то более литературный уровень, конечно, но такая ситуация и таков я – часть этой ситуации, так что ничего удивительного. Подобных уйгуров десятки тысяч в Алматы, только мало кто из них занимается литературой.
+
+Ramil Niyazov-Adyldzhyan (RNA) : I like to compare our particular group among all Uyghurs, the “Yarlik Uyghurlar” [ Yarlik Uyghurs ], or “local Uyghurs” as we post-Soviet Uyghurs call ourselves, to Jews who lived in the Russian Empire [before 1917]. We have our own colloquial “ Yiddish ” — Uyghur written in the Cyrillic alphabet. Then there is the sacred “Hebrew language,” which few people know, and that is Uyghur written in its traditional Arab script. There is also the so-called language of the “the first people,” which is Russian, and the language, one could argue, of the “second people,” which is Kazakh. Like most urban Yarlik Uyghurlar, I only speak Russian well, because I was sent to a Russian-language school, as my family studied in similar Russian-language schools.
+
+I speak all other languages at a conversational level, or, as we say, at the “bazaar level.” It takes me a lot of time to master the literary level of languages, that's my reality and that is how I function, so it shouldn't be surprising at all. There are tens of thousands of similar Uyghurs having the same experience in Almaty, as only very few of them are engaged in literature.
+
+Ramil Niyazov-Adyldzhyan（RNA）： 我們這些從後蘇聯時期就在這裡的維吾爾人通常會說自己是「 Yarlik Uyghurlar 」或者「 本地的維吾爾人 」；我倒是喜歡把自己比作 沙俄 時期的猶太人。我們會用 西里爾字母 來書寫維吾爾語，那是我們的「 意第緒語 」（猶太人所使用的一種混合語言）；而用阿拉伯字母書寫的傳統維吾爾語，則像是帶有神聖意涵的希伯來語一樣，少有人懂。此外。我們也會使用被視為「一等公民」語言的俄語，以及（勉強可以說是）「二等公民」語言的哈薩克語。我和本地多數都市裡長大的維吾爾人一樣，只有俄語說得比較好，因為我上的是俄語學校，我家裡人上的也都是俄語學校。
+
+別的語言的話，我的程度大概就只是日常對話、或者說「逛街程度」的水準。要在文學的層次去掌握一門語言，對我來說要花上很長的時間──沒辦法，這就是我，應該也沒什麼好意外的吧。在阿拉木圖，有成千上萬的維吾爾人都是這樣，真正從事文學的也不多。
+
+F N：你既寫詩、也寫散文，你的靈感來源是什麼？
+
+РНА: Я бы сказал, что я пишу о степи, смерти и любви. Пишу по-русски как Маркес по-испански, как Йейтс по-британски, как Целан по-немецки. Как Дарвиш-палестинец пишет об Андалусии, так я пишу о Кашгаре. Абдурехим Откур поселится в моей спальне, как Лорка — у Дарвиша. Пишу о местах, в которых хочется умирать (таких немного). Конечно, ещё я пишу для того, чтобы обновить язык и он не застаивался и не превращался в болото.  В мире много смерти, и её не станет меньше, а поэзии мало. Ни от чего она не спасает, но и помирать без неё жаль. Исламские богословы говорят, что только знающий человечьи пределы языка, может понять слова на том уровне, на котором Господь говорил в откровении.
+
+RNA: I would say that I write about the steppe, death and love. I write in Russian like Marquez did in Spanish, Yeats in English, Paul Celan in German. The same way Palestinian poet Mahmoud Darwish wrote about Andalusia , I write about Kashgar [a center of Uyghur culture in today's Xinjiang province of China]. Abdurehim Ötkür [a famous Uyghur poet] lives in my bedroom, just like [Spanish poet] Lorca did in Darwish's room. I write about places where I want to die (there are a few of them). Of course, I also write in order to renew the language, so that it doesn't  stagnate or turn into a swamp. There is a lot of death in the world, and it won't diminish, but there is not enough poetry. Poetry does not provide any salvation, but it is a pity to die without her. Islamic theologians say that only those who know the human limits of language can understand the words at the same level as God did when he spoke in revelation. That's why I read poetry.
+
+RNA： 應該可以說，我所書寫的不外乎是草原、死亡和愛情。我用俄語寫作，就好像 馬奎斯 用西語、 葉慈 用英語、而 保羅・策蘭 用德語寫作一樣；我書寫 喀什 ，一如巴勒斯坦詩人 Mahmoud Darwish 書寫 安達盧西亞 ；我的房間裡住著（維吾爾詩人） Abdurehim Ötkür ，就像 Darwish 的房間裡也住著（西班牙詩人） 羅卡 。我會書寫心目中理想的葬身之地──倒還真有幾處；當然，我也會為了鍛鍊文筆、不讓文思枯竭而寫。世上有太多的死亡、永不稍減，可〔詠嘆死亡的〕詩歌卻遠遠不足；雖然詩歌無法提供救贖，但沒有詩歌陪葬卻令人遺憾。伊斯蘭的神學家說，只有那些了解人類語言極限的人，才能真正理解神的話語。這就是我讀詩的理由。
+
+如果有讀者想要一覽 Niyazov-Adyldzhyan 的俄文詩作，可以在 這裡 找到。以下且為大家節譯一段：
+
+чтобы твоя любовь прошлась по мне
+
+как голову Хаджи Мурат
+
+как татарина в мечети
+
+I wish / your love ran over me / like a tank runs over a Chechen / that your love tore off the tongue / like Hadji Murad did with the head / that it burnt the past / like a Tatar in a mosque / and gouged out the eyes
+
+你的愛能將我直直輾過 一如車臣的子民被坦克直直輾過
+
+你的愛能將那舌頭卸去 一如 哈吉穆拉德 的頭顱被人卸去
+
+你的愛似無明　讓過往轉瞬成空 一如清真寺中的韃靼　雙眼空空
+
+FN：我看到你也有將一些維吾爾詩歌譯成俄語。有特別喜歡的維吾爾作家嗎？
+
+РНА: Да, какое-то время назад я начал заниматься изучением уйгурского языка вместе с преподавательницей, и переводы – моя любимая часть наших занятий. К сожалению, как я сказал, на местном уйгурском хоть и опубликовано много, но в моей семье знает литературный уйгурский – старики только. Читают ли они на нём – нет. Поэтому мои любимые поэты – это те, чьи стихи пел Абдурейхим Хейит, а любимый писатель – Зия Самади (так как его романы переводили на русский, и на нём я их читал).
+
+RNA: Yes, some time ago I started studying Uyghur with a teacher, and translations are my favorite part of our classes. Unfortunately, as I said, although a lot has been published in local Uyghur, in my family only the elderly know literary Uyghur. Do they read in Uyghur? No. Therefore, my favorite poets are those whose poems were sung by Abdurehim Heyt [a cult poet and musician who probably died under Chinese torture]. My favorite writer is Ziya Samadi [a prominent Uyghur writer who lived in Soviet Kazakhstan] , since his novels were translated into Russian, so I can read them in that language.
+
+RNA： 沒錯，前陣子我開始跟一位老師學維吾爾語；翻譯是我在課堂上最喜歡的部分。不過遺憾的是，就像我剛剛說的，雖然本地確實出版有不少維吾爾語文學作品，但在我家裡，也只有老一輩才讀得懂了。但他們會去讀這些東西嗎？不會的。所以，我最喜歡的詩歌也只能是那些（可能已遭中共折磨致死的小眾詩人及音樂家） Abdurehim Heyt 所傳唱過的作品了。我最喜歡的作家則是（蘇聯時期哈薩克著名的維吾爾作家） Ziya Samadi ，因為他的小說有被譯成俄語，所以我可以用俄語來讀。
+
+FN：四月的時候，你在烏茲別克的塔什干出席了一場詩歌朗讀會。你個人的經驗如何？可以和我們談談中亞文學的現狀嗎？
+
+РНА: На своих языках – не уверен, ведь каждая страна сейчас слишком занята своим собственным контекстом и нациестроительством, а вот русскоязычная – да, вполне существует, но в контексте русофонной (как франкофонной) литературы. Хамдам Закиров , уехавший в Финляндию из Ферганы, читает в Риге стихи с Артуром Пунте на одном якобы языке. С Даніком Задорожним мы читали вместе стихи тоже на якобы одном языке в Петербурге в 2019-м году, а Ниджат Мамедов , очевидно, знает русский язык лучше, чем любой россиянин, а Тимур Муцураев – это, очевидно, главный бард русскоязычной литературы. Что будет с этим всем дальше – зависит от процессов скорее политических и военных, нежели литературных. Хочу ли я перестать писать стихи по-русски и начать писать только по-уйгурски? Не знаю.
+
+RNA: In Central Asian local languages, I don't think so, because each country is now too busy with its own context and nation-building process, but in Russian, yes, it does exist, but in the context of Russophone (as Francophone) literature. Hamdam Zakirov , who left his home town of Ferghana in Uzbekistan and moved to Finland, reads poetry in Riga with Artur Punte in the same language. Danik Zadorozhny [Ukrainian poet] and I read poems together in supposedly the same language in Saint Petersburg in 2019, and Nijat Mammadov [Russophone Azerbaijani poet] obviously knows Russian better than any Russian, while Timur Mutsuraev [Chechen poet] is obviously the main bard of Russian-language literature. What will happen to all this further depends on political and military processes rather than literary ones. Do I want to stop writing poetry in Russian and start writing only in Uyghur? I don't know.
+
+RNA： 如果要用「中亞語言」來定義的話，我認為所謂的「中亞文學」很難成立，因為現在每個國家都正在忙著打造自己的國族脈絡；但如果可以把俄語作品也算進來的話，那麼是的，中亞有自己的文學，但它只存在「俄語文學」的脈絡底下，就好像「 法語文學 」的概念一樣。雖然說 Hamdam Zakirov 是離開了自己的家鄉，從烏茲別克的費爾干納搬到了芬蘭，但在里加，他還是用同樣的語言和 Artur Punte 一起朗誦詩歌；2019 年、在聖彼得堡，烏克蘭詩人 Danik Zadorozhny 和我一起讀詩的時候，用的也是相同的語言；亞塞拜然詩人 Nijat Mammadov 對於俄語的掌握，顯然要比隨便哪個俄羅斯人更為高明；而要說到俄語文學中的吟遊詩人，來自車臣的 Timur Mutsuraev 更是當之無愧。至於中亞文學未來的發展，我想政治及軍事方面的影響，會遠比文學因素本身的影響要大得多。如果你問我會不會想要放棄俄語、改用維吾爾語來寫詩，那可是連我自己都不知道。
+
+FN：在如今的哈薩克，去殖民化是個相當熱門的話題；但是在俄羅斯，卻幾乎從來沒有關於殖民議題的公開討論。你認為這其中的原因是什麼？
+
+РНА: Кроме расистского исламофобного правительства, что устроило геноцид чеченцев в 90-е, а в нулевых на фоне т.н. “global war on terror” перебило всю кавказскую интеллигенцию – то есть только в рамках контр-террористических операций ?  Нет человека с большим эдиповым комплексом перед США, чем русские государственники и русские либералы. Одни говорят: “Почему им можно бомбить Ирак, а нам – нет?”, а вторые: “США тоже бомбили Ирак, и их же за это не отменяли в медиа?”.
+
+RNA: Besides the [Russian] racist Islamophobic government, which staged the genocide of Chechens in the 90s, and in the 2000s against the backdrop of the so-called “global war on terror” killed the entire Caucasian intelligentsia, this topic is mentioned only as part of anti-terrorist operations.  There is no person with a greater oedipal complex in relation to the US than Russian state officials and Russian liberals. Some of them say: “Why can they [the US] bomb Iraq, but we can't?”
+
+RNA： 除了談論歧視又恐伊的俄羅斯政府是如何在九〇年代屠戮車臣人民、又是如何在千禧年前後假「全球反恐」之名大舉清算高加索的知識分子，這樣的話題只有在討論反恐行動的時候才會有人提起。再沒有人比俄羅斯官員、還有俄羅斯的自由派對於美國懷有更深的伊底帕斯情結了；連「為什麼〔美國〕可以轟炸伊拉克，就我們不行」這樣的話，他們也說得出口。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FCotton_cultivation_in_Uzbekistan_01-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2F1024px-Oil-well-donkeys-Balkan-province-Turkmenistan-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2FScreen-Shot-2021-02-13-at-16.34.17-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[「中亞文學仍是俄語的天下」──維吾爾作家 Ramil Niyazov-Adyldzhyan 專訪](https://zht.globalvoices.org/2023/07/04/35882/)｜授權：CC BY 3.0
+
+
+---
+## [迦納：推廣本土語言之路，絕不讓任何人掉隊](https://zht.globalvoices.org/2023/06/30/35864/)
+
+*2023-06-30*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F1673.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff77bf87f698d4d1f1cc91ad6eadd19b1%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FWikiGhanaIMG_2477-800x450.jpg&q=75)
+
+Mohammed Kamal-Deen Fuseini／照片：由本人提供，經許可使用
+
+Mohammed Kamal-Deen Fuseini 是一名熱衷於語言推廣的倡議人士，他所追求的目標是：「不讓任何一個人因為語言障礙而掉隊」；而為了這個目標，他也一直致力於透過 維基媒體項目 來推廣迦納的本土語言。
+
+如今，他是 Gurene 維基社群 的聯合負責人，也是 Dagbani 維基媒體用戶小組 的成員之一。
+
+根據 Mohammed 的說法， Gurene 語 （也被稱為 Farefare 語）長期以來都未被列入學校教育之中，直到最近才有所改變。這情況導致老一輩的使用者沒辦法掌握該語言的讀寫，也因此 難以將這門語言的應用延伸到網路的世界。 然而，隨著 年輕一代不斷的嘗試，情況已經有所改變，這門語言也逐漸在網路世界找到自己的一片天地──Mohammed 之所以會協助籌辦上月的 迦納維基媒體語言小聚 ，這也是原因之一。除此之外，Mohammed 也會為我們擔任 @DigiAfricanLang 的客座主持，在推特分享相關訊息及活動實況。
+
+以下是 發聲計畫 對 Mohammed 所進行的採訪，請他談談他 的工作內容以及他對迦納本土語言的展望。
+
+發聲計畫（以下簡稱 RV）：您的語言在網路上和生活中現況如何？
+
+Mohammed Kamal-Deen Fuseini (MKF): In the offline space, the Gurene/Farefare language is currently spoken by over 800,000 people in towns and villages in the Upper East region of Ghana. It is a major program of tutelage at the University of Education, Winneba, at the Ajumako campus. It is also studied as a course in most of the colleges of education in Ghana and as a subject at the basic schools in the Upper East region.
+
+In the digital space, it is currently a language on Wikipedia. The language is currently being used to train AI algorithms to speak and translate between Gurene and English on the Khaya app .
+
+Mohammed Kamal-Deen Fuseini（以下簡稱 MKF） ：在迦納 上東部大區 的城鎮裡面，目前 共有超過 80 萬人 會在現實生活中 使用 Gurene／Farefare 語來進行溝通。它現在是 溫尼巴教育大學 Ajumako 校區 的主要科目之一；在 迦納多數教育學院 和上東部大區基礎學校 的課程裡面，也都會教授 Gurene／Farefare 語。
+
+以網路來說，維基百科現在已經有 Gurene／Farefare 語的條目了；它目前 也被使用在 Khaya 這個應用程式裡面，來訓練人工智能進行 Gurene 語和英語間的對話和翻譯。
+
+RV：是什麼讓您會想要把您的語言帶進到數位化的世界裡來呢
+
+MKF: I have a dream, and in the dream, I see a future where all educational content will be made accessible in my language for people to understand easily, faster, and better. Once we put the language online, we have given life to it till the end of time, so that even when the last speaker dies, the language will still live on.
+
+MKF： 我有一個夢想。 我夢想有一個這樣的未來：在那裡，所有和 教育 有關的 內容都可以用我的語言來 閱讀， 讓 〔和我使用相同語言的〕 人們能夠更容易、更快速、更好地去理解 那些內容。〔而且〕一旦 我們把這個語言搬上網路， 它就有了自己的生命，並且可以一直 延續到時間的盡頭；如此一來，就算 這世上再也沒有人會說這個語言，它 也依然可以被保留下來。
+
+RV：您認為我們可以採取哪些具體的方法，來鼓勵年輕人開始學習或繼續使用他們的語言？
+
+Celebrating the Gurene language and culture can be a powerful way to motivate young people to learn and use the language. This can be done through festivals, language camps, and other cultural events that promote the use and appreciation of the language.
+
+Parents and community leaders should encourage young people to use the Gurene language in their daily lives by speaking it at home, at community gatherings, and at cultural events. This helps to reinforce the importance of the language and encourages its continued use.
+
+Immersion programs can help young people learn and use the language in a natural and immersive setting. These programs can be organized during school holidays or as after-school activities.
+
+MKF ： 提升語言和文化的能見度，應該 可以算是鼓勵年輕人學習、使用 Gurene 語的好辦法。我們 可以通過舉辦 各種慶典、 語言營 或其他能夠鼓勵大家使用、欣賞 Gurene 語 的文化活動來 實現這個目的。
+
+家長和社群領袖也應該鼓勵年輕人 在家裡、社區聚會和文化活動上， 多多使用 Gurene 語來 進行日常 溝通，這有助於強化它的重要性， 也能 鼓勵 大家持續地去使用這個語言。
+
+〔此外〕 沉浸式課程 也能幫助 年輕人在自然的環境中學習 、使用 Gurene 語；這些沉浸式課程可以安排在不上課的日子，也可以當成是一種課後活動。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Fspecial%2Frv-black-transparent-600.png&q=75)
+
+本文來自全球之聲發聲計畫 Rising Voices ，在世界弱勢地區致力推廣公民媒體。 · 所有文章
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2018%2F01%2Fafrica-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2016%2F11%2FJake-Amo-Ghana-1-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2016%2F10%2Fchallenge-youtube-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[迦納：推廣本土語言之路，絕不讓任何人掉隊](https://zht.globalvoices.org/2023/06/30/35864/)｜授權：CC BY 3.0
+
+
+---
+## [流動的文學風景：Fiston Mwanza Mujila 談文化認同與離散文學](https://zht.globalvoices.org/2023/04/28/34482/)
+
+*2023-04-28*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff6d847b1d8bd5f436cff00a3408b2cb4%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fbefddc37a70864d42cdd05b5b7c0e428%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fadfaf13c560537a70956060d9c4a92f6%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F11%2FPHOTO-METAILIE--800x533.jpg&q=75)
+
+Fiston Mwanza Mujila（照片：Jürgen Fuchs／經許可使用）
+
+（原文發表於 2021 年十一月十二日）
+
+在 2021 年 ，坦尚尼亞作家 Abdulrazak Gurnah 獲頒諾貝爾文學獎之後，非洲文學似乎終於得到了應有的關注。然而，剛果裔的奧地利作家 Fiston Mwanza Mujila 卻認為，非裔作家──尤其是法語系的非裔作家──仍然不太受到重視，而這讓年輕一代的非裔作家紛紛轉向，持續探索以不同語言來進行創作的可能。
+
+2021 似乎是屬於非洲文學的一年。除了諾貝爾文學獎，另有多項文學大獎也頒給了非洲或非裔的歐洲作家：常被視為諾貝爾風向球的 紐斯塔特國際文學獎 在當年宣布，其 2022 年度的獎項得主為塞內加爾小說家 Boubacar Boris Diop ；2021 年度的 卡蒙斯文學獎 ，頒給了來自莫三比克的 Paulina Chiziane ；當年的 布克獎 及 布克國際獎 則分別頒給了南非作家 Damon Galgut 和擁有塞內加爾血統的法國作家 David Diop ；至於法國最負盛名的文學獎項 龔固爾獎 ，則花落塞內加爾作家 Mohamed Mbougar Sarr 。
+
+但就憑這些，要說〔非洲文學已經揚眉吐氣〕，是否又過於武斷了呢？
+
+要知道，上一次有非洲作家（ John Coetzee ）獲得諾貝爾獎是在 2003 年；而上一次有黑人或多族裔作家獲頒龔固爾獎，也都是 1992 年（ Patrick Chamoiseau ）和 2009 年（ Marie NDiaye ）的事了。
+
+全球之聲為此採訪了生在 剛果民主共和國 （又稱「剛果─金夏沙」或「民主剛果」）、長於南方大城 盧本巴希 的 Fiston Mwanza Mujila，想聽聽他身為法語系非裔作家的個人體會。Mujila 以史瓦希利語為母語，但接受的是法語教育；目前他住在奧地利的第二大城 格拉茲 ，並在當地創辦了國際級的文學慶典 Weltwortreisende（意為「世界文字旅行者」）。 他以德文進行劇本創作──其風格深受 Peter Handke 與 Elfriede Jelinek 的影響，成果曾被搬上維也納和柏林的舞台；寫小說的時候，他用的則是法文──首部作品《 Tram 83 》（83 路電車）出版於 2014 年，曾被翻譯為十餘種語言，並為他奪得包括德國（ 世界文化宮 頒發之） 國際文學獎 在內的多個獎項，而他的最新力作《 La Danse du Vilain 》（惡棍之舞）也已於 2020 年問世。除此之外，他還寫詩，並在 2013 年出版了《 Le Fleuve dans le Ventre 》（腹流河）；該詩集 已被譯為英文 。他說，自己就是個詩人，只不過碰巧也寫寫劇本和小說罷了。
+
+（譯註：以上作品似無中文版本，本段所列書名皆屬暫譯）
+
+根據 Mujila 的說法，相較於英語系的非裔作家，法語系非裔作家所要面臨的挑戰只多不少；而法語文壇的基本生態，便是其中最大的挑戰：
+
+Alors que le Nigéria qui est une grande nation littéraire a des portes d‘entrée dans les maisons de renom aux US ou en Grande-Bretagne, l’écosystème littéraire est plus complexe pour les littératures francophones: Paris reste le seul centre de gravité et, souvent, de légitimation. Bruxelles et Genève sont plus au moins à la traîne.
+
+While Nigeria, a large literary nation, has a door open into all major publishing houses in the US and the UK, for Francophone literature, the literary ecosystem is more complex: Paris remains the only center of gravity, and often, of legitimacy, while Brussels nor Geneva are more or less left in the back.
+
+在奈及利亞這樣的文學重鎮，一個人要想打入英美的主流出版社並不是什麼難事；但法語文壇的生態要複雜得多：巴黎才是一切的中心，一般來說也代表了正統；就連布魯塞爾或日內瓦，都只能靠邊站去。
+
+而在他看來，非洲法語文壇的狀況也好不到哪裡去：
+
+En Afrique anglophone, le Nigéria, le Kenya et l'Afrique du Sud sont les grands pôles littéraires avec leurs revues comme Kwani? et Chimurenga , des maisons d’édition comme Cassava Republic . Pour l’Afrique francophone, le Sénégal et le Cameroun jouaient jadis ce rôle, par l’entremise des Nouvelles Editions Africaines du Sénégal et les éditions Clé. Au Congo-Kinshasa, nous payons les pots cassés de nos turbulences politiques. La littérature demeure encore un objet rare et désirable même si des initiatives d’ordre privé essaient de palier à la carence d’une politique culturelle nationale. L’institution de prix littéraires, tout comme la création des bibliothèques et des maisons d’édition sont une nouvelle espérance. Mais seuls la décoration et les bâtiments ne suffisent pas. Je suis persuadé que la matrice littéraire d’un pays dépend pour beaucoup de la qualité de son enseignement et du niveau de vie.
+
+In Anglophone Africa, Nigeria, Kenya and South Africa are the main literary hubs with their own magazines such as Kwani? and Chimurenga , as well as publishing houses such as Cassava Republic . For Francophone Africa, Senegal and Cameroon played that role in the past, thanks to publishing houses such as Nouvelles Editions Africaines du Sénégal and éditions Clé. In Congo-Kinshasa, we pay the price for our political instability. Literature remains a rare and desirable object even if private initiatives try to compensate for the lack of a national cultural policy. The creation of literary prizes, libraries and publishing houses brings hope, but just having buildings and the decor is not enough. I am convinced that the literary matrix of a country depends largely on the quality of its educational system and of its living standards.
+
+以非洲的英語系國家來說，文風最為鼎盛的當數奈及利亞、肯亞和南非──他們不但擁有 Kwani? 和 Chimurenga 等雜誌，也有像 Cassava Republic 這樣的出版商；而過去塞內加爾和喀麥隆之所以能在非洲的法語文壇扮演要角，也是多虧了 Nouvelles Editions Africaines du Sénégal 、 éditions Clé 等出版社〔的耕耘〕。但在民主剛果，政局不穩卻讓我們付出了代價──我們沒有一套完整的文化政策；即便民間試圖補缺、做了許多〔推動文學的〕努力，卻仍是文風難振。雖然說，設立文學獎、圖書館及出版社確實為我們帶來了一線曙光，但空有這些卻是不夠的。我深信，唯有健全教育體系、提升生活水準，才能讓一個國家的文學好好地茁壯起來。
+
+對於許多在後殖民國家長大的作家來說，該透過何種語言來進行創作，往往都不是個容易的抉擇──社會氛圍使然，個人對於特定語言的選用有時〔很難被視為一個單純的選擇〕，也很難不為自己招來「 忘本 」的罵名。於是有些作家會另闢蹊徑，有意識地選用既非自己母語、也非殖民語言的第三種語言來進行寫作──比方說，孟加拉裔的美國作家 Jhumpa Lahiri 便選擇 使用義大利語來寫小說 。Mujila 也分享了自己對此的思考、以及將來可能嘗試的方向：
+
+Si j’ai réussi à vivre en Autriche, c’est aussi parce que je viens de Lubumbashi au Congo, donc un endroit où la capitale Kinshasa ne joue pas de rôle important, et où Lusaka ou Johannesburg jouent un rôle plus grand car plus proches. Les gens du sud du Congo ne vont pas forcément en France ou en Belgique quand ils quittent le pays, et ne s’associent pas forcément aux communautés congolaises de l’étranger qui sont majoritairement lingalophones. Au sud on parle d’autres langues, comme le swahili.
+
+J’ai parfois l’impression d’avoir trois ou quatre vies en même temps, car même si j’écris en français je ne le pratique pas au quotidien, j’écris en allemand qui est ma sixième langue, en dehors du swahili, du lingala et du tshiluba qui la langue de mes grands-parents. Quand j’écris en allemand, je dois me préparer, pareil en français, c’est le même rituel de préparation, c’est toute une expédition, je note des mots qui viennent à l’esprit, je recopie une page de Camus pour me replonger dans le bain linguistique. Mais depuis deux mois je me demande si je ne devrais pas changer catégoriquement de langue et ne plus écrire qu’en allemand. Je n’exclus pas d’abandonner le français.
+
+The reason I managed to survive in Austria is that I do come from Lubumbashi, a place where the capital Kinshasa does not play a key role; Lusaka or Johannesburg are more important because they are closer. People from southern Congo do not necessarily go to France or Belgium when they leave, and do not always get together with the Congolese diaspora who speak mainly Lingala. In the south we speak other languages, such as Swahili.
+
+Sometimes I have the feeling that I lead four lives at the same time, because even if I write in French, I do not practice that language daily. I write in German which is my sixth language, besides Swahili, Lingala, and Tshiluba, the language spoken by my grandparents. When I write in German, I need to prepare myself; the same with French, I have rituals to get prepared, it is like an expedition. I note down words that come to mind, I write down an entire page from Camus to reenter the linguistic environment. But for the past two months, I started asking myself if I should not switch categorically and write in German only. I do not exclude completely abandoning French.
+
+我之所以能在奧地利〔文壇〕生存下來，其實是因為我是盧本巴希人──比起我們的首都金夏沙，（尚比亞的） 路沙卡 、（南非的） 約翰尼斯堡 離我們都要近了許多，對我們的影響自然也大些。我們這些南部人要離開家鄉的話，通常都不太會選擇法國或比利時，也不太會和那些慣說 林格拉語 的剛果僑民混在一起；我們在南邊都講別的語言，比方像是史瓦希利語。
+
+（譯註：尚比亞和南非都是英語系國家；而英語不在比利時官方語言之列）
+
+有時候我會覺得，自己好像是遊走在四種生活之間，因為即便我用法語寫作，但我平常其實用不到它。我也用德語寫作；它是我的第六語言，排在史瓦希利、林格拉語和契盧巴語之後──我祖父母都說的是契盧巴語。用德語寫作的時候，我會需要事先做點準備；用法語寫作的時候也是一樣。我有一套自己的小流程，有點像是一種〔語言的〕探索之旅──我會把想到的詞句先寫下來，或者抄寫一頁 卡繆 ，好讓自己重新沉浸到那個語言裡去。但近兩個月，我開始在想，是不是應該不要一直這樣〔在語言之間〕切換來、切換去，乾脆只用德語來寫就好；我不排除完全放棄用法語來〔寫作〕的可能。
+
+Mujila 注意到，剛果的文學傳統正在慢慢改變，變得比較願意接受使用不同語言來進行創作的可能：有些作家──比方像是 Richard Ali ──就選擇了用林格拉語來進行寫作。在僑民作家之中，也不乏使用當地語言來寫作的例子：比方 Daniëlle Zawadi 用荷語寫詩， JJ Bola 的寫作語言是英語，而 Kayo Mpoyi 則選擇用瑞典語來進行創作。
+
+在這個創作語言的選擇歷程中，Mujila 最終得出了一個結論：一個人的身分可以是流動的。對此，他剖析道：
+
+Un écrivain a comme outil principal la langue. Quand je me suis installé dans la Mitteleuropa, je me devais pour survivre comme auteur non seulement d’apprendre la langue allemande mais d’échafauder une généalogie littéraire. J’écris en français et en allemand mais ce dernier prend souvent le dessus. Je suis habitué à parler de littérature dans cette langue.
+
+Quand je suis en France, on me définit comme écrivain autrichien. À Vienne on m’identifie comme écrivain de Graz, et en Allemagne comme écrivain autrichien. Au Congo on m’identifie comme écrivain congolais mais vivant en Autriche. Mon identité est polyphonique et mouvante. Mudimbe , philosophe congolais, parlait d’expérience ou de subjectivité africaine. J’ajouterais à cela une subjectivité autrichienne. Graz et Lubumbashi sont mes points de ralliement et d’observation, lieux à partir desquels j’élabore mon discours.
+
+For a writer, language is his or her main tool. When I settled in Mitteleuropa, as we call Central Europe in German, I had not only to learn the language but to establish a literary genealogy. I write in French and German but the latter is taking over. I am used to talking about my  writing in that language.
+
+In France, I am defined as an Austrian writer. In Vienna, I am identified as a writer from Graz, and in Germany as an Austrian author. In the Congo, as a Congolese writer living in Austria. My identity is polyphonic and on the move. Mudimbe , a Congolese philosopher, used to say talk about African subjectivity or experience. I would add to that the Austrian subjectivity: Graz and Lubumbashi are my points of connection and observation, places from where I build my discourse.
+
+對於一個作家來說，語言就是他／她的〔創作〕工具。住在 Mitteleuropa──就是德語的「中歐」──的時候， 我不只得學習 那裡的語言 ，還得〔重新〕建立起〔自己的〕一套文學系譜。我用法語寫作、也用德語寫作；但漸漸地，我用德語寫作的時候越來越多，也習慣了用德語來討論自己的作品。
+
+在法國，人家說我是奧地利作家；在維也納，我被歸類為格拉茲作家；到了德國，我又成了奧地利作家；而在剛果人眼中，我則是旅居奧地利的剛果作家──我的身分是什麼，取決於我身在何處。剛果哲學家 Mudimbe 曾經探討過非洲視角、非洲經驗這類議題；〔就我個人而言〕我想我會在自己的非洲經驗之上，再加上奧地利視角：我對事物的觀察和連結，都不免以我的格拉茲或盧本巴希經驗為出發；我的個人論述，也是奠基在我的兩地經驗之上。
+
+近年來，「非裔歐洲人」（ Afropean ）一詞頗為盛行──亦即，藉此把一個人的非洲背景和歐洲身分給連結起來。對於這個概念，Mujila 是這麼看的：
+
+En Autriche, je me considère comme congolais, africain ou encore écrivain black autrichien, parce qu’être écrivain noir en Autriche n’est pas la même chose qu’être noir en France ou en Belgique. Je respecte ceux qui utilisent le terme d’Afropéen, mais chacun peut se définir à sa manière. L’Europe est grande, je préfère donc me référer aux termes d’Afrofrançais, Afrobelge, Afroautrichien pour mieux contextualiser.
+
+In Austria, I consider myself as a Congolese, an African, or as a Black Austrian writer, because being black in Austria is not the same compared to France or Belgium. I respect those who embrace the term Afropean, but everyone can define themselves as they wish. Europe is large, I thus prefer to use the terms Afrofrench, Afrobelgian, Afroaustrian to provide more context.
+
+在奧地利，我認為自己可以是剛果人、非洲人，也可以是奧地利的黑人作家──因為身為黑人，在奧地利所經驗到的、和在法國或比利時所經驗到的，是不一樣的。我尊重那些對「非裔歐洲人」一詞持開放態度的人，但每個人都可以用自己喜歡的方式來定義自己。歐洲很大，所以我比較喜歡非裔法國人、非裔比利時人或者非裔奧地利人這樣的說法，感覺它們的意涵要豐富得多。
+
+但說到底，從 Mujila 自己的結論看來，最能讓他產生認同的，可能還是文學本身：「事實上，文學對我來說，便是那獨一無二的語言。」而這也在他最新的小說裡展現得淋漓盡致：
+
+Ce qui m’intéresse est le dynamisme interafricain, ainsi que la porosité des frontières héritées de la Colonisation. Mes deux romans sont des réflexions sur la gestion (post)coloniale et urbaine de l‘espace africain. “Tram 83″ met à nu la fragilité des états nés de la colonisation—c‘est-à-par par hasard— où le discours sécessionniste se décline comme premier et dernier recours contre un nationalisme doublé d‘autoritarisme. “La Danse du Vilain” poursuit la même réflexion en mettant en lumière le devenir de la ville blanche, occupée aujourd‘hui par les enfants de la rue et autres marginaux.
+
+What interests me are inter-African dynamics, and the porosity of borders inherited from the colonial period. My two novels reflect on the colonial and postcolonial urban management of the African space.  “Tram 83″ discloses the fragility of the states born out of colonisation — born by chance — where secessionist discourses develop as a form of resistance against nationalism and authoritarianism. “La Danse du Vilain” extends the same theme by showcasing the future of the city of white people, currently occupied by street kids and other marginal people.
+
+最讓我感到興趣的，是非洲人和非洲人之間的關係，還有那承襲自殖民時期、徒具形式的〔物理〕疆界。我在兩部小說中，都針對非洲場域中殖民時期與後殖民時期的都市管理進行了探討： 《83 路電車》讓大家看到了，在殖民勢力之下所誕生的國家── 一個缺乏脈絡的國家──能有多麼脆弱；而分離主義者反民族主義、反威權主義的論述，正是由此茁壯起來。而《惡棍之舞》，則是在這個主題上做了進一步延伸，帶著大家來到了白人的城市，看看如今滿是街頭遊童、邊緣人士的地方，將來又會是何光景。
+
+末了，在談到非洲文學未來的出路時，Mujila 忍不住酸了幾句：
+
+J’ai comme l’impression qu’on demande beaucoup à cette littérature. D’ailleurs, elle n'est même pas centenaire. Il faudrait peut-être la laisser en paix et revenir après 3 siècles. Je pense que notre regard sur l’Afrique et les littératures africaines va changer quand on s’attachera sûrement aux oeuvres.
+
+I have the impression a lot is required from African literature, which, by the way is not even a hundred years old. Perhaps we should leave it in peace and return in three centuries. I think our understanding of Africa and African literature will change once we focus on the literary works themselves.
+
+我自己是覺得，大家對非洲文學的要求還挺多，但別忘了，它可是連一百歲都還不到呢！也許我們應該靜靜地任它發展，過個三百年再回來看看。我認為，一旦我們能夠多多把注意力放在這些文學作品本身，我們對非洲及非洲文學的觀感，都將會大不相同。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEthiopiavsEgypt-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-03-at-17.31.30-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Ff6d847b1d8bd5f436cff00a3408b2cb4%3Fs%3D144%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D144%26r%3DG&q=75)
+
+> 原文出處：[流動的文學風景：Fiston Mwanza Mujila 談文化認同與離散文學](https://zht.globalvoices.org/2023/04/28/34482/)｜授權：CC BY 3.0
+
+
+---
+## [尼泊爾：米飯、扁豆有益健康](https://zht.globalvoices.org/2023/04/28/36102/)
+
+*2023-04-28*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F2808-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F287.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fadfaf13c560537a70956060d9c4a92f6%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv3-1200x675.jpg&q=75)
+
+以米飯和扁豆為主的「達八」富含碳水化合物、蛋白質、維生素、纖維和多種礦物質，是道營養均衡的料理（攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用）
+
+本文原由 Ashish Dhakal 撰寫並 發表於 尼泊爾時報；全球之聲係依內容共享協議，將其重新編輯、轉載於此。
+
+下午一點多，在 博卡拉 往 加德滿都 方向、 巴格馬蒂 省 齊萬 縣邊上的 Mugling 小鎮一帶，有輛白色的豐田廂型車正緩緩減速，最終在一片塵土之中，停在了一棟紅黃兩色的建築物前面。公路兩旁的房子，看上去都大同小異；而這些房子的外面，也早已停滿了各式巴士、汽車及摩托車。
+
+這個 Mugling 小鎮位在兩條公路的交會之處；當地交通繁忙，也讓供應（南亞傳統美食） 達八 的餐館生意興隆。來到這裡的人都是吃了就走：客人自己找位子坐下，服務生就會端著大大的餐盤來到他們的面前，直接把堆滿米飯的餐盤放下就走──連點餐都免了。
+
+48 歲的 Sharmila Paudel 偷偷告訴我們：「如果哪天沒吃到達八，我就會覺得自己好像什麼也沒吃。」她邊示意服務生再為她添上些花椰菜咖哩，邊笑著補充：「不管白天、晚上都是一樣哦。」
+
+而事實上，就像〔長途〕巴士需要停下來加油，途經 Mugling 的 旅客 也多半會在當地來點達八，先填飽肚子、再重新上路。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2FDV2-1200x675.jpg&q=75)
+
+攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用
+
+尼泊爾人每天至少要吃上兩次達八。這道由米飯、扁豆湯或者其他時令蔬菜所組成的當地料理，並不僅僅是尼泊爾的國民美食；它也是〔南亞地區〕的日常生活之中，不可或缺的〔傳統料理〕。
+
+達八是道富含碳水化合物、蛋白質，也有豐富維生素、纖維素及礦物質的料理。雖然大家通常想到米飯就會覺得「碳水化合物過多」；但只要搭配得當，達八依然可以是營養均衡的一餐。
+
+公衛專家 Aruna Uprety 告訴我們，達八事實上是很好的 餐點組合 ，因為它能夠為人們提供均衡的營養。她說：
+
+When we say dal bhat, it is only a short form that also includes tarkari (curry) and achar (pickles), and this makes it a complete, fresh and wholesome meal.
+
+達八（dal bhat）其實是個簡稱，因為〔人們在享用扁豆（dal）和米飯（bhat）的時候，通常〕還會配上 蔬菜咖哩 和南亞 漬菜 ；而這樣的搭配，就讓達八成了兼顧新鮮、營養，完整的一餐。
+
+達八料理起來，也是非常地簡便。從事美食寫作的 Kedar Sharma 說：「比起尼泊爾這裡其他的穀物，煮個飯不是什麼難事；你把它放在爐子上，就可以先去做其他的事了。」相較之下，另一道常見的尼泊爾料理 dhindo ，就需要你不斷地去注意它、攪拌它，才不會結塊、燒焦。
+
+Sharma 又說道：「而且我們吃的實際上不只是白飯──扁豆湯、蔬菜咖哩、還有其他的綠葉蔬菜，每樣配菜都讓米飯嘗起來更加地芳香可口，讓整道料理吃起來更加美味。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv4-1200x675.jpg&q=75)
+
+攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用
+
+在當地，達八無疑是道樣式多變的傳統美食；但出了尼泊爾和南亞，它也同樣廣受世人喜愛。
+
+挪威版《廚神當道》的參賽者 Harald Eikeland 也非常熱愛達八。根據他的經驗：「你在尼泊爾很難吃到難吃的達八；以前我常常在外面吃了達八，晚上回家還要吃上一頓。」他還說：「事實上，達八比一般的印度料理要健康多了；要說它不健康，除非你是在盤子裡堆滿了白飯。」
+
+這是初春時節，挪威一個名為 Kristiansand 的濱海城鎮。窗戶外面，有大片的雪花飄落；而廚房裡的 Eikeland，則正忙著把花椒、 葫蘆巴 和 丁香 等香辛料往 蕃茄酸辣醬 裡加 。 他的爐上滾著的，是扁豆湯；屋裡瀰漫著的，是 泰國香米 的味道；而由花椰菜和豌豆所煮成的菜餚，也已經準備好了。
+
+Eikeland 現在回到挪威，當起了老師。但他在世界彼端的尼泊爾、旅居 藍毗尼 省 Palpa 地區的時候，確實愛上了烹調達八、享用達八。
+
+教他烹調達八的是 Subhadra Bhusal；而 Subhadra 對於這個挪威學生，也可說是傾囊相授。 她先是帶著 Eikeland 來到 Tansen 鎮上的市集，就為了要買上好的石缽和研杵來磨細香料；對於哪道菜該搭配什麼佐料、該以什麼樣的順序來烹調各種食材，Subhadra 也都有她的堅持。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv5.jpg&q=45)
+
+攝影：Kunda Dixit／ 尼泊爾時報 ／經許可使用
+
+Subhadra 還教導他，在進行餐前禱告的時候，要為神明獻上米粒──這是個即使在尼泊爾，也已經沒有多少人在意的傳統了。後來 Eikeland 到了加德滿都，成了 Darbar Marg 區 Nanglo〔餐館〕的常客；那裡的廚子也傳授了他不少實用的達八烹飪技巧。
+
+最近，Eikeland 在五千多個參賽者中脫穎而出，成功打入了挪威版《廚神當道》的決賽，並在決賽中為大家準備了 扁米片 、 香辣肉 和 生醃肉末 ，來當作享用達八之前的開胃小點。雖然他最後並未勝出，但也為自己能夠走到這一步，感到相當開心。
+
+取了個尼泊爾名字（Maila Dai）的 Eikeland 一邊回憶、一邊告訴我們：「我所知道〔關於達八〕的一切，都是從 Subhadra 姊那裡學來的。她很嚴格，甚至會在我犯錯的時候輕輕地打我；她也是個追求完美的人，對於芥子油有她的堅持──要她用其他的油來做菜，絕對是免談。」
+
+〔我們〕問 Maila Dai，為什麼達八這道尼泊爾料理，在外國人之間也如此受到歡迎？他說，這可能是因為達八既簡單又富於變化，用的也都是新鮮食材，所以自然成了一道兼具美味的健康料理──也許這就是達八之所以能在喜馬拉雅山區，成為旅人必備食糧的原因吧。達八的香氣和味道，讓身處挪威南部的 Maila Dai 和〔在座的〕兩位尼泊爾學子，彷彿在瞬間就回到了尼泊爾；但美中不足的是，Maila Dai 在這道達八裡用的不是芥子油──他豎起一根食指做出了「噓」的手勢，調皮地說道：「千萬不要告訴 Subhadra 姊，我用的是葵花油喔。」
+
+譯者：Anna Hsieh, Enya Wang, Riley Hung, Yi-Shr Hung
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FAmbar-Sahil-Chatterjee-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[尼泊爾：米飯、扁豆有益健康](https://zht.globalvoices.org/2023/04/28/36102/)｜授權：CC BY 3.0
+
+
+---
+## [土耳其震災：伊斯蘭宗教領袖以童謠撫慰人心](https://zht.globalvoices.org/2023/03/14/36064/)
+
+*2023-03-14*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F7cdf2e6b06e1c276ea9f8b54224b7d23%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F287.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F03%2Fjames-tiono-KNQMq7_rG-c-unsplash-800x450.jpg&q=75)
+
+（照片來源： James Tiono ／ 依 Unsplash 授權 使用 ）
+
+一個月前，強震重創了土耳其的東南部地區──首先是震央位於 加濟安泰普 、規模 7.8 的主震；約莫九個小時之後， 卡赫拉曼馬拉什 也受到了餘震的襲擊， 規模僅次於主震 。一個月以來，媒體上滿是當地災情的 相關報導 。根據世界衛生組織的 說法 ，這場地震造成上萬人死亡、數百萬人流離失所，是歐洲（百年來）「最嚴重的天災」 ──官方資料顯示，目前的死亡人數已經來到 45,968 人之多；〔當地首長〕則 表示 ，實際的死亡數字可能還要更高；而受到震災影響的人，估計約在 1,400 萬 左右。
+
+一個月後的今天，許多沒有機會離開的民眾只好住在帳篷或者貨櫃屋裡；情勢相當嚴峻。根據 官方的統計 ，當地目前有超過 140 萬人住在帳篷裡頭；暫居貨櫃屋的，則在 三萬人 以上；而其餘的人，則被安置到了震災伊始便 遭到淨空 的飯店、旅館及宿舍之中。
+
+然而，在一片悲傷與憤怒之中，我們仍然能夠透過新聞報導窺見希望的微光。在卡赫拉曼馬拉什，有位伊斯蘭前任宗教領袖，以他充滿同理心的小小舉動，在大家的心中注入了一股暖流──為了撫慰當地的大小災民，Ömer Faruk Amca 透過清真寺的擴音器為大家唱了首土耳其童謠，好讓被現實給壓得喘不過氣的人們，能夠暫時忘掉自己的處境、重新振作起來。
+
+震災之後，Amine Şentürk 來到 了卡赫拉曼馬拉什；她是一名心理學家，希望能為當地受災的兒童提供一些社會及心理方面的支持。她和其他在第一線提供服務的心理學家一起拜訪了 Ömer Faruk Amca，向他說明：他們想要把孩子們給聚集起來、帶他們做點遊戲，好幫助他們盡快從震災的創傷中恢復過來；然而，這位前任宗教領袖卻另有主意。Amine Şentürk 在推文中這樣說道：
+
+Kahramanmaraş’tayız, Ömer Faruk amca Abdülhamid Han Camii’nin eski imamı. Derdimizi anlattık, bize dedi ki gençler siz yarın sabah şu saatte hazır olun ben mahalleye anons yaparım. Tamam dedik ama inanın bunu beklemiyorduk :) Sahada ne güzel insanlar var görün istedim. pic.twitter.com/AqgCJF4Jyh
+
+— Amine 🪐 (@kafadoktoru_) February 26, 2023
+
+We are in Kahramanmaras. Omer Faruk Amca is the former imam of Abdulhamid Han Mosque. We shared our troubles with him and he told us to get ready and that he will be making an announcement the next day at an agreed hour. We agreed, but honestly we did not expect this. I just wanted for you to see the good people on the ground.
+
+我們人在卡赫拉曼馬拉什；這是來自當地 Abdulhamid Han 清真寺的前任宗教領袖 Omer Faruk Amca。我們把我們遇上的難題和他說了，他只告訴我們做好準備：他明天會在約好的時間做出宣布。我們說「好」，卻實在沒料到他會這麼做。我真的希望你們都能看到：這裡的人們，心地有多麼善良。
+
+A post shared by Turkish Dictionary (@turkishdictionary)
+
+In Kahramanmaras, uncle Omer Faruk is the former imam. We have beautiful people in this country. He not only made the kids smile, but also the adults.
+
+Omer Faruk 叔叔曾經在卡赫拉曼馬拉什這裡擔任過宗教領袖。我們的同胞，真的都是很好的人；他不只讓小孩子破涕為笑，也讓大人露出了笑容。
+
+至於〔他為大家所唱的〕這首 土耳其童謠 ，說的是一個農夫和他的農場裡所發生的事情；這個農夫名叫阿里巴巴，而他的農場上除了貓狗和孩子們，還有牛、有羊又養雞。
+
+譯者：Frances Yang / Sylvia Liu / Jennifer Chiang / Belinda Kao
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEthiopiavsEgypt-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F01%2FScreen-Shot-2024-01-14-at-22.04.34-1-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[土耳其震災：伊斯蘭宗教領袖以童謠撫慰人心](https://zht.globalvoices.org/2023/03/14/36064/)｜授權：CC BY 3.0
+
+
+---
+## [香港故事：亡者之聲](https://zht.globalvoices.org/2023/01/05/28873/)
+
+*2023-01-05*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fab087b8f663488cda80d702161eec6b6%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fadfaf13c560537a70956060d9c4a92f6%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F01%2F2800345688_f802bee3e6_b-800x532.jpg&q=75)
+
+香港油麻地廟街（照片：David Yan／CC BY 2.0）
+
+警告：本文內含對於死亡和暴力的細節描述；最初 發表於 Medium，係於 2019 年二月十二日，由作者另行發表於全球之聲。
+
+如果你曾造訪香港，那麼你很可能到過 油麻地 ──那裡是頗受歡迎的夜市，許多人都喜歡去那裡逛街購物、品嘗小吃；而油麻地，也是香港人口最為稠密的地區之一。
+
+Melody Chan 和我都住在這邊很多年了；我們兩個從 2016 年起，就在這裡辦起了一個以「命案」為主題的導覽活動，叫做「 油麻地的兩萬種死法 」。我們希望透過這個導覽活動，探討生命的意義和香港的現狀。
+
+這全長 1.5 公里的導覽路線貫穿油麻地南北；遍訪 12 個命案現場則需要花上兩個小時。起初，這是一個為了當地組織而辦的萬聖節募款活動，可因為反應熱烈，所以到了天氣比較涼的冬天，我們又接著把這個夜間導覽給辦了下去。我們的導遊有社工、有老師，也有醫生和其他的專業人士；到目前為止，已有大約 500 人參加過這個導覽。
+
+我們所選擇的命案現場，多和發生在 2012 到 2016 年間的事件有關；相關的細節，則是從報章雜誌和法庭紀錄之中拼湊而來。
+
+這是我們 2017 年放在 YouTube 上的導覽預告片：
+
+https://youtu.be/UCYpjDC7jGQ
+
+以九龍半島的市區來說，人口密度約為 每平方公里 44,000 人 ；而油麻地的居民，則約在 20,000 人之譜。在這裡，許多公寓會被隔成更小的單位；裡頭的人們呢，雖然住得如此之近，但彼此之間實則相當疏離。
+
+在我們的導覽中，許多命案都和長者有關。比方說，有位輕生的老者，便是脖上繫著繩子，從四樓的窗戶一躍而下；他的屍體，就這麼整晚懸在牆邊，直到第二天早上、對街住戶打開窗子，才終於被人給發現。
+
+而在另一起案件之中，則是有兩位老人家被發現陳屍家中，其中一位還是餓死的。後來，大家才知道，這個丈夫一直照顧著患了失智症的妻子；當他不幸在客廳跌倒身亡之後，他的妻子〔因為無人照料〕便慢慢地餓死在了床上。很難想像，竟沒有一個人注意到，兩位老人家的處境是如此地孤立無援。
+
+根據 2016 年的人口普查 ，年過 65 的香港居民估計有 116 萬人之多，約占總人口的 15.9%；獨居的老人則約在 15 萬之譜。在當時，退休老人的月收入──包括養老金、也包括來自家人和政府的補貼──平均是 5,780 港元（720 美元）；現如今，個人收入的中位數則約在 16,800 港元（2,200 美元）左右。
+
+然而，與家人或他人同住，也無法保證就能互相扶持。這個城市不缺人倫悲劇；在工人階級之中，尤其如是。
+
+有樁命案的死者，是個愛玩 扮裝 的十五歲女孩；她的成績很好，卻因為個人愛好，和家人起了爭執。最終，她輟學了；她以擔任攝影模特兒來為自己賺取生活費，卻被一名以 500 港元（65 美元）為代價請她拍攝的客戶給殺害。
+
+另一起案件則是發生在油麻地的地鐵站──有名清潔人員在地鐵站發現了一個袋子，而袋子裡居然有個臍帶都還連在身上的死嬰。經過調查，警方發現：死去嬰兒的母親是名外傭；她有了身孕，又怕僱主叫她走路〔才出此下策〕。最終這名外傭，還是被捕入獄。
+
+每當導覽進行到這裡，導遊便會向大家提出一個問題：這名外傭的雇主，難道就一點責任也沒有嗎？很難想像，每天為自己服務的人肚子大了起來，他們居然都沒能發現。在香港，外傭的人數多於 37 萬；法律規定，他們必須住在雇主家中，但這種安排，卻讓他們 特別容易遭受不當的對待 ──有的人得超時工作，有的人連好好吃飯也不能，什麼狀況都有。
+
+在這個案件發生約莫一年之後，有個外傭因為懷孕而被解僱；她足足花了兩年的時間、不斷上訴，最終才成功地讓法庭判決：她的雇主片面終止合約，是不合法的。
+
+發生在油麻地的這些命案，多是普通人臨時起意、一時衝動所犯下的罪行；而正因並非預謀犯罪，他們的行事錯漏百出。
+
+比方說，有個弟弟在大街上當胸刺殺了他的哥哥；凶器是把九吋長的魚刀，本來是要送給哥哥的禮物。
+
+曾經有人犯案之後，還在命案現場逗留；也曾有人在犯案之後，還用自己的證件在酒店訂房、意圖藏匿屍體。
+
+還曾有持加拿大護照的遊客，因為在便利商店被質疑順手牽羊，於是將店主刺死；而整個犯案過程，都被閉路電視給記錄了下來。
+
+會來參加導覽的，多數都是大學生──有些人是出於好奇，有些人則是為了教育自己。曾經有位從業醫生，他在造訪某個命案現場後便有感而發：
+
+The protagonist of the case is very similar to the patients we often encounter in the accident and emergency wards – drug addicts, street sleepers, refugees. We all have to rescue them in the emergency room. But usually they are quite hostile in their attitudes. It’s very difficult to deal with them and we tend to lose patience over time.
+
+This guided tours remind us that we must be patient and should not become indifferent. And their lives are very miserable and they struggle hard to survive.
+
+本案的當事人和我們的病患何其相似──難民、街友、癮君子。每一個來到急診室的病患，我們都要盡力救治；但他們對我們，卻常常抱有敵意──這讓我們的工作難上加難；時間一長，我們也很容易失去耐性。
+
+這個導覽提醒了我們：必須保持耐心、不要無動於衷。大家的生活都不容易，誰又不是為了生存、拼命地在努力呢？
+
+油麻地有兩萬居民，他們最終都將以不同的方式死去；而我們相信，他們死後的靈魂，都將成為這個城市的一部分，繼續徘徊在大街小巷，時時提醒著人們「存在」的意義。我們希望藉著這樣的導覽，為這些幽魂提供一個舞台，讓他們能夠好好地說出自己的故事。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F06%2Fthe-bridge-600.png&q=75)
+
+本文來自「築橋」計畫，為出自全球之聲社群，擁有獨特觀點的原創文章、意見、評論、以及調查。 · 所有文章
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FThapya-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F07%2FScreenshot-2025-07-23-5.32.02-PM-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FSayun-Pihaw-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[香港故事：亡者之聲](https://zht.globalvoices.org/2023/01/05/28873/)｜授權：CC BY 3.0
+
+
+---
+## [台灣：賽德克簡史](https://zht.globalvoices.org/2022/12/28/30236/)
+
+*2022-12-28*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Feec5b525e076056d7fc9fdc927bdce99%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F287.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fadfaf13c560537a70956060d9c4a92f6%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House-800x450.png&q=75)
+
+賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
+
+（原文發表於 2019 年七月二十九日）
+
+在人類的歷史之中，原住民族在殖民政權底下奮力求存的例子，實在是屢見不鮮。台灣原住民中的 賽德克族 也曾有過這麼一段歷史──必須在 1895 到 1945 年間的 日據時期 ，為了自身的權益挺身而出。
+
+時至今日，賽德克族的人口僅有 8994 人，而 他們的語言 已被認定為「 極度瀕危 」。
+
+https://youtu.be/KbmxnsV2wa4
+
+「賽德克」是這個原住民族的 名字 ，也是他們所使用的 語言 。賽德克語屬於南島語系，有 三個主要的分支 ，分別是：德路固語方言（Truku）、都達方言（Toda）與德固達雅方言（Tgdaya）；其中的德路固語方言也〔被稱為「太魯閣語」〕是 太魯閣族 所使用的語言。
+
+Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq 賽德克族AboriginalTribeTaiwan.jpghttp://buff.ly/2mfk2qU pic.twitter.com/t1quoChoO5
+
+— Celia Xavier (@IndieInFilms) March 7, 2017
+
+你一定不知道，台灣有許多的原住民族。 賽德克族便是其一
+
+在 1895 年、日本殖民台灣之前，賽德克族原本是在霧社的深山裡頭，與世隔絕地過著自己的日子；他們也以獨特的 紋面 文化而聞名。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FToda-Village-800x450.png&q=75)
+
+霧社山上的村落（照片：Kaisanan Ahuan／經許可使用）
+
+原本台灣的原住民族，都是依循著部落的規範、不受外界干擾地過著自己的日子；但這一切，在 日本人來到台灣 之後就都變了。由於許多原住民不願意被殖民而 多有反抗 ，因此原住民族和殖民政府之間的衝突也是時有所聞；其中最為著名的抗日行動，當數 霧社事件 。
+
+1930 年，由 莫那．魯道 所率領的賽德克人，決定要趁日本人在霧社舉辦運動會之際對他們 展開攻擊 ──起事那天，族人們闖入了一處無人看守的軍械庫，連婦孺在內、共殺害了 134 人。對於他們的行動，日軍隨即回以強力鎮壓、試圖將事件給平息下來；於是賽德克人的這場抗爭行動，最終在該年十二月以失敗告終。不過，它還是成了原住民族「為權益而戰」的象徵。
+
+在這段 YouTube 訪談 中，賽德克族的 Takun Walis 為大家解釋了，他的族人在當時是如何挺身而出的：
+
+而霧社事件也以電影的形式被記錄了下來 ── 由 魏德聖 所導演的《 賽德克．巴萊 》（意即「真正的賽德克」或「真正的人」）便是以霧社事件為藍本改編而來的；其獨特之處在於，裡面的演員是真正以賽德克語來演出。這部電影在賽德克族人之間廣受歡迎，並且在 2012 年的威尼斯影展獲得 金獅獎 （最佳影片）的提名。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FWall-Painting-800x450.png&q=75)
+
+南投霧社事件紀念公園裡的壁畫（照片：Kaisanan Ahuan／經許可使用）
+
+自 1940 年代後期、 國民黨 來到台灣之後，為了方便管理，賽德克族被錯誤地歸類為 泰雅族 的一支，達七十年之久；一直要到 2008 年的四月，賽德克族才 終獲正名 ，成為台灣的第十四個原住民族。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FScreen-Shot-2019-07-25-at-10.44.59-am-800x450.png&q=75)
+
+描繪賽德克族的壁畫（照片：Kaisanan Ahuan／經許可使用）
+
+過去的幾年之中，在族人們 復振先人傳統 、宣傳部落工藝的努力之下，賽德克族又逐漸回到大眾的視野。
+
+然而，賽德克的族人們和他們的語言仍然面臨到許多的挑戰──許多台灣原住民為了追求更好的社經資源和教育機會， 不得不 學習 國語 和英文。
+
+而今，如何以影音等數位的方式，為下一代將語言給保存下來，就成了當務之急。 湯愛玉 〔副教授〕就曾在自己的 相關論文 中，針對賽德克語的保存提出了一些具體方向；〔文中所提到的〕現存文獻，計有 1994 年所出版的《太魯閣聖詩》（台灣基督長老教會太魯閣中會）、2000 年所出版的《 賽德克語參考語法 》（張氏）及 2006 年所出版的《 太魯閣族語簡易字典 》（花蓮縣秀林鄉公所）等。在賽德克語的保存方面，夏威夷大學語言學系與夏威夷語言學會的語言文獻培訓中心也多有協助；只不過，要好好地將語言給傳承下去，還有更多的工作要做。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Fspecial%2Frv-black-transparent-600.png&q=75)
+
+本文來自全球之聲發聲計畫 Rising Voices ，在世界弱勢地區致力推廣公民媒體。 · 所有文章
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FThapya-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F07%2FScreenshot-2025-07-23-5.32.02-PM-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FSayun-Pihaw-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[台灣：賽德克簡史](https://zht.globalvoices.org/2022/12/28/30236/)｜授權：CC BY 3.0
+
+
+---
+## [印度古吉拉特邦：男生、女生該怎樣？](https://zht.globalvoices.org/2022/12/25/29789/)
+
+*2022-12-25*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F2243.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fadfaf13c560537a70956060d9c4a92f6%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FSri_Ram_Ashram_Shyampur-800x450.jpg&q=75)
+
+印度 Shyampur 地區 Sri Ram 孤兒之家 ，排隊領取甜食的孩子們（照片：Will Humprey／維基共享資源／CC BY-SA 3.0）
+
+本文係由 Madhura Chakraborty 所撰，原於 2017 年七月六日發表於享譽國際的印度社群組織 Video Volunteers ；全球之聲係依內容共享協議，重新編輯、轉載於此。
+
+男生不哭；女生要有坐相。芭比是女生在玩的；男生就該玩樂高。這些看似無傷大雅的老話，一代又一代地伴著大家成長，但它們真的那般無害、立意良善嗎？
+
+女生不只應該穿粉紅色，還該玩玩具吸塵器、學會和毛茸茸又軟綿綿的動物做朋友；而男生，就應該穿藍色、不怕冒險。
+
+多數人都沒想過，這樣硬生生地把人分成兩類會有什麼問題，於是乎便在日常的生活之中，一再重複著這樣的分類。當女孩子拿到玩具吸塵器、男孩子拿到 NASA（美國航太總署）運動衫 ，背後的訊息便不言可喻：女生應該要會持家；而男生應該志在太空。
+
+https://www.instagram.com/p/BVFd2F7jGuy/
+
+https://www.instagram.com/p/BVfZKljBKBc/
+
+這不只是分工之差，也是地位之別──在大家心目中，要成為太空人，無疑要比當個在家吸地板的人困難許多。
+
+所以， 古吉拉特邦 的 社區特派員 Daxaben Punjabhai 想要試著探討：偏遠地區的孩子們，到底是如何去理解他們的家庭、還有周遭的人們所灌輸給他們的性別刻板印象。雖然說，古吉拉特邦的整體經濟狀況相對良好，但他們在社會平權方面可做得 不是那麼理想 。這位特派員讓孩子們演示，在不同的狀況底下，女生和男生分別該有怎樣的行為舉止：男生應該怎麼哭、怎麼笑、怎麼坐、怎麼站，又該怎麼走路、怎麼跳舞？女生呢？從以下影片中，我們可以看到，他們的答案似乎有些出人意表。
+
+有時候，性別的差異僅僅表現在服飾上的不同：男孩會披上 長巾 ，表示他們在扮演女生；而女孩在扮演男生時，則會戴上墨鏡和帽子。
+
+在演示男女生該怎麼哭、怎麼笑的時候，〔男孩、女孩的詮釋〕並沒有什麼不同；但讓他們演示男女生分別該怎麼坐、怎麼站，又該怎麼走路、怎麼跳舞的時候，差別可就大了──男孩、女孩都覺得，女生在「坐」的時候，會擺出特別「女性化」的姿態：一手撫上臉頰、規規矩矩地併攏雙腿；而男生在「坐」的時候，會滿不在乎地把雙手交叉在胸前、以示威嚴，又或者會雙腿開開、擺出一副大剌剌的樣子。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2Fboys-sitting.jpg&q=75)
+
+讓他們模仿男生的坐姿時，不論女孩或男孩都擺出一副頗具威嚴的樣子。
+
+走路的時候呢，女生應該輕搖款擺；男生則該把衣領立起、昂首闊步，還少不了要戴副眼鏡。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2Fgirls-sits.jpg&q=75)
+
+根據刻板印象，女生走路的時候應該要輕搖款擺。
+
+但最大的差別，還是要數「男生、女生跳起舞來會是什麼樣子」這一項了──他們都覺得，女生跳舞時多半會披上長巾，再搭配手部動作，以一種莊重的姿態輕輕擺動。
+
+而女孩們覺得，男生跳起舞來就和 旁遮普 的 邦哥拉舞蹈 沒有兩樣，會毫不保留地表現出興高采烈的樣子；可男孩們卻認為，跳舞嘛，就是要把自己有多麼身強力壯給好好地表現出來，所以會特意在跳舞時加入側手翻、或者一些複雜的 地板動作 。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FBoys-Do-the-Bhangra.gif&q=10)
+
+這個小女孩覺得，男生跳起舞來就是這個樣子。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FHow-do-Girls-Dance.gif&q=15)
+
+這個男孩認為，女生〔跳舞的時候〕會像這樣扭動屁股。
+
+雖然孩子們的熱情演出，多少讓人有些忍俊不禁；但我們從影片中卻不難看到，在父權的體系之下，性別的角色確實帶有地位之別。這些女孩在模仿男生跳舞的時候，也是一樣地無拘無束，可見他們並不是沒有能力、比較不會、或是比較不喜歡跳舞。那麼，是什麼把他們給束縛住了呢？正是他們所身處的這種父權的社會氛圍。
+
+有人可能會想反駁：對都市裡的女孩們來說，狀況肯定要好得多。但真的是這樣嗎？在 Video Volunteers 果阿邦 辦公室工作的 Radhika 就曾有段「得向別人證明自己是女生」的童年往事：
+
+I had short hair. So all the neighborhood kids would keep referring to me as a boy. I countered them by pointing out my painted nails: how could I be a boy if I was wearing nail polish?!
+
+我那時候頭髮短，所以鄰居的小孩都一直說我是男生；我就給他們看我的指甲──我的手上有指甲油，怎麼可能是男生？！
+
+但類似的事情並不總是如此無傷大雅：男孩子可能會因為哭、或是表現地比較陰柔而被大加斥責，進而產生 嚴重的心理問題 。在父權的體系之下、這個既定的性別角色之中，男生永遠不該表達出自己的情緒或者脆弱的一面──對一個幼小的孩子來說，要不挨罵，該有多難？
+
+相對地，女生會因為「可愛」或「漂亮」而受到獎賞；女生不必「勇敢」，他們是「公主」。有個研究指出，雖然父母們常會提點孩子要小心各種意外──許多意外雖不致命，但也會把他們給送進急診室──但對女孩的提點，竟是男孩的 四倍之多 。
+
+A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
+
+我兒子和他的新玩具──廚房組。感謝他老爸，願意和我一起 #BreakingStereotypes （打破刻板印象）。
+
+#livingfearlesslyauthentic （敢於真誠地活著） #indianstereotypes （印度的刻板印象） #jobroles （工作角色） #genderstereotypes （性別刻板印象） #kitchensettoys （玩具廚房組）
+
+如果孩子們不需要遵守既定的性別刻板印象，他們可以學會擺脫框架、用粉紅與藍色之外的濾鏡來看待這個世界。在玩家家酒的當兒，男孩子也許就能自然學會分擔家務，而不必讓一支洗衣精廣告來教育男人：偶爾也該用用洗衣機、 多少分擔分擔 。
+
+在全世界，有越來越多的年輕女性試圖藉著書寫、繪畫及梗圖創作，來挑戰、甚至推翻傳統性別角色所加諸他們的期待。他們在做這些事的時候，多少帶著點幽默感和同理心；但網路酸民為了「捍衛」自己的男性特權所進行的惡意攻擊，卻是變本加厲、有增無減。而我們有責任透過談論、書寫，去挑戰這些性別框架，只希望有一天，不管是對穿裙子的小男孩、或是玩玩具兵的小女孩，都不會再有人「另眼相待」。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FAmbar-Sahil-Chatterjee-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[印度古吉拉特邦：男生、女生該怎樣？](https://zht.globalvoices.org/2022/12/25/29789/)｜授權：CC BY 3.0
+
+
+---
+## [巴西：氣候變遷對亞馬遜原住民的生計和文化造成威脅](https://zht.globalvoices.org/2022/10/22/35390/)
+
+*2022-10-22*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F2012.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F3028.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fa4f91463a87938bac665998e83c377a0%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F08%2Fprodutos-oriundos-das-roc%CC%A7as-de-agricultures-indi%CC%81gena-Foto-Paulo-Desana-1-800x448.jpg&q=75)
+
+原住民在當地市場販售自己的農產品（照片來源：Paulo Desana/Agência Pública）
+
+本文原由 Ana Amélia Hamdan、Paulo Desana 與 Daniela Villegas 撰寫，於 2022 年 7 月 29 日發表於 Agência Pública ，後依內容合作協議，由 Liam Anderson 譯為英文，重新刊載 於此 。
+
+這是周日早上，巴西西北亞馬遜州， São Gabriel da Cachoeira 鎮 的周末市集；鎮上的 Tuyuka 族人，已經一切就緒、就等著開門做生意了。所有的東西都是早早就準備好了的──用的不外是他們在鎮外林中的農地上，自己種出來的木薯、香蕉、鳳梨、巴西莓、紫薯等等農作物。
+
+一些 Tuyuka 族的婦女邊等著客人、邊在這座同名市集上揉起麵團來，準備做成一種叫做 beiju 的木薯麵餅。
+
+市集上，還可以見到一些傳統菜餚──像是 quinhapira（用魚湯、辣椒和木薯汁煮成的辣魚湯）；有時也有以螞蟻入菜的當地美食；不可不提的還有為傳統舞蹈注入活力的 caxiri（一種發酵飲料）。凡此種種，全都要拜內格羅河所孕育出來的傳統農業所賜；這裡的農業自成體系，匯集了源於農地、園圃與森林的相關知識，同時仰賴著自然周期的平衡，也仰賴著互相交換、尊重儀式、珍惜恩賜的文化傳承。
+
+然而，非法採礦、沒有考慮到永續的經濟制度、如 PL 191 一類允許在原住民的土地上進行開採的法律提案，以及氣候變遷的威脅，在在都讓這個體系飽受衝擊。
+
+市集中，來自 Tuyuka 族的農婦 Florinda Lima Orjuela 就說了：「去年，就因為夏天在該來的時候沒有來，我們失去了兩塊田地。我們剛剛種了一些香蕉，但木薯就沒法種了。」她又補充了些細節：「如果你改變了一個環節，它就會把整個程序弄亂，像是種植啊、火耕這些。」
+
+在這個有 23 個原住民族 、散居在約莫 750 個社區／聚落的鎮上，同樣的故事是越來越常聽到。近年來，亞馬遜州屢屢發生創紀錄的水災，座落在內格羅河邊的 São Gabriel 鎮和鎮上居民是深受其害。
+
+除了洪水，無法預測的季節更替、日漸升高的氣溫、以及環境周期的改變，也都直接影響到當地原住民的糧食生產。許多人都開始改變耕種的地點、同時照料不止一塊田地，還得改變工作時間──因為陽光實在過於猛烈。但問題是：他們得這樣將就多久才是個頭？
+
+而這些原住民在日常生活中所觀察到的，正和聯合國 政府間氣候變化專門委員會 （IPCC）的最新報告大致相符；在這份報告中，委員會首次就「亞馬遜地區的原住民族可能將永久失去他們原有的生活方式」提出警告。
+
+在亞馬遜環境研究所（ IPAM ）擔任研究人員的生物學家 Patrícia Pinho 也參與了這份報告的撰寫。根據她的說法，氣候變遷對於原住民族影響尤甚。
+
+「在亞馬遜地區，生物多樣性在本質上便與地域、文化和生活方式密不可分。當土地受到侵蝕或者外來的干擾，傳統知識就變得毫無用武之地了──我們再也沒有辦法知道該去順應什麼周期、該在什麼時候種下什麼、或者花期會在何時。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F08%2F2-Peneirando-Massa-de-Mandioca-Foto-Paulo-Desana-800x448.jpg&q=75)
+
+原住民婦女揉製木薯麵團（照片來源：Paulo Desana/Agência Pública）
+
+早在 2010 年，內格羅河地區的這種 傳統農作方式 ，便已經國家歷史暨藝術遺產管理局（ IPHAN ）正式認定為巴西文化遺產的一部分。在採行這種農作方式的地區，人們會先將舊有農地上的林木砍下，讓它們乾枯之後再加以焚燒，然後在這片清出來的土地上種植作物；在約莫三年的耕作〔地力消耗殆盡〕之後，復又轉移陣地、另闢農地。
+
+一般來說，男人會負責砍伐林木，女人則在稍後加入、一起來進行焚燒，並接手之後的工作。她們會決定，該在這塊地上種些什麼──是木薯、香蕉、巴西莓、酒果椰、大花可可樹、還是辣椒──又該靠什麼養家活口；原住民視她們為「農地之母」。
+
+住在 São Gabriel 鎮對岸 Yamado 聚落的 Carine Viriato da Silva 也是一名農婦，來自 Baniwa 族；她用了兩個例子，來說明氣候變遷是如何影響到他們的日常生活。據她說，以往在採收木薯之後，婦女們通常會將這些塊根放到水中浸軟；但時至今日，要這樣做已不大可能，因為有越來越多的水湧入這些較小的林中水道，會把浸在水中的木薯給沖走。
+
+〔氣候變遷〕也同樣對辣椒造成影響。辣椒是 Baniwa 文化中不可或缺的一環；而它之所以不可或缺，是因為他們有一套和家庭、婚姻關係密不可分的苗種交換系統，而辣椒正是當中的主角。據 Carine 說：「一個女人嫁進夫家的時候，必須得帶著辣椒苗。這是我們的習俗，所以我們少不了辣椒。沒有辣椒，誰都沒法吃飯了。」
+
+另一位農婦 Diva de Souza 只會說 Baniwa 語，但她透過 Carine 告訴我們，這主要是過高的溫度，才讓辣椒沒法好好生長。
+
+「她看著祖母把已經長大的辣椒株給移了出來。本來呢，你把長大的辣椒整株移出來的話，因為它還帶根、所以能從底下吸收營養。但是現在呢，你一動它，它就受不了這個溫度、會開始萎掉。」
+
+女人負責打理農地，男人就負責捕魚；但就連水裡的魚兒，也逃不過氣候變遷的影響。Carine 的丈夫 Alcir Ricardo 也是 Baniwa 人，平日除了農活、也負責守望；根據他的說法，降雨型態的改變，讓魚兒很難長得肥美。
+
+「我們這裡一開始下雨、就是魚兒要開始繁殖的時候了。然後到了六月，魚就肥了。」但問題是，隨著降雨型態改變，本來在六月才會長出的苔蘚、現在五月就出現了，比大家預期的都要早；而一旦魚兒開始吃起這些苔蘚，就不長肉了。他的結論是：「所以，魚還沒肥、雨卻早早來了，魚就肥不起來了。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F08%2FAlcir-Ricardo-da-etnia-Baniwa-mostra-o-lixo-que-esta%CC%81-chegando-pelo-Rio-a-comundade-de-Yamado-fica-da-outro-lado-da-cidade-Foto-Paulo-Desana-2-800x448.jpg&q=75)
+
+Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內格羅河漂流至此的垃圾（照片來源：Paulo Desana/Agência Pública）
+
+住在內格羅河支流 沃佩斯河 下游、 上內格羅原住民領地 Açaí-Paraná 聚落的  Piratapuya 族人 Rosivaldo Miranda 則注意到了另一個重要的變化──就連住在鳳梨花裡的蠕蟲，也在慢慢地減少。
+
+這種蟲通常長在河邊，但當河水水位即將上漲的時候，它們就會躲進高掛樹上的鳳梨花裡。無法預測什麼時候會下雨、也不知道什麼時候洪水會來，似乎也打亂了蠕蟲的生態；而這些變化，也只有生活在森林裡的人才能夠察覺得到。
+
+對於環境周期的改變，亞馬遜原住民的觀察與當地所記錄到的極端〔氣候〕事件大致相符。當地對於內格羅河水位的監測始自 1902 年；紀錄顯示， 瑪瑙斯 （亞馬遜州首府）最大的洪災發生在 1953 年，而這個紀錄直到 2009 年才被打破。
+
+根據原本的估計，這種特大洪水大約每五十年可能會發生一次。然而， 巴西地質調查局 的資料顯示，這個紀錄在 2012 年和 2021 年兩度被打破。2022 年，所測得的水位更達 29.76 米，是有紀錄以來的第四高位。
+
+巴西地質調查局的研究人員 Luna Gripp 就曾指出，以亞馬遜州的情況看來，極端〔氣候〕事件正在變得越發常見、規模也更大。她呼籲，應該要依地域來採取不同的因應之道；在制定這些公共政策的時候，也應該向沿岸聚落及當地原住民請益，以期降低負面影響、找出最適方案。
+
+「原住民知道水位升高時該怎麼辦。」她繼續說道：「他們的看法應該受到重視。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F01%2FScreenshots-from-El-Comercio-Caracas-Jan-3-2026--400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F07%2F1024px-BR_Nissan_Leaf_08_2013_Rio_6908-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[巴西：氣候變遷對亞馬遜原住民的生計和文化造成威脅](https://zht.globalvoices.org/2022/10/22/35390/)｜授權：CC BY 3.0
+
+
+---
+## [孟加拉茶工：工資低微怎糊口？](https://zht.globalvoices.org/2022/10/05/35365/)
+
+*2022-10-05*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F11ebfb4ac5f683030ba3d5ca45afcec0%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fca9573094063f933793a327090c82ce4%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F490bc3faadeb0e7bc242e46018232682%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTufan-tea-workers.jpg&q=75)
+
+茶是孟加拉最受歡迎的飲品。年輕藝術家 Tufan Chakma 想透過這幅畫作讓大家看見低薪茶工的困境，也問問自己：你在啜飲的是茶、還是茶工的血汗？（圖片 取自臉書 ，經許可使用）
+
+孟加拉茶工在進行了為時約莫三週的罷工之後，終於爭取到將每日最低工資從原本的 120 塔卡 （1.26 美元） 調高到 170 塔卡（1.80 美元） 。話說，在殖民時期所留下來的各項產業之中，茶工的工資可是數一數二的低；在孟加拉，他們也常是最受剝削、 最被人瞧不起 的一群。 罷工之初 ，茶工方原本是想讓茶園主 把他們的工資拉高到 300 塔卡（3.16 美元）一天 ； 經過孟加拉總理 哈希納 居中斡旋，事件終於在八月二十七日、以每日最低工資〔微幅上調至 170 塔卡〕 收場 。
+
+代表茶園主的協會方 宣稱 ，茶園已經為茶工們提供了住宿以及退休福利，不但設有醫療基金、每週也有伙食津貼，還讓茶工的孩子們都有機會接受基本教育；林林總總加起來，他們的每日最低工資早就不只 400 塔卡（4.20 美元）。但孟加拉的勞權團體和公民組織都出面 聲援 、支持茶工的訴求。
+
+而儘管 170 塔卡（1.80 美元）一天的最低工資與最初 罷工 的訴求──300 塔卡（3.16 美元）一天──相去甚遠，但這個結果似乎也令茶工們相當滿意；他們為此歡慶的景象，在社群媒體上 隨處可見 。然而，許多人不禁要問：在通膨不斷推高物價的此時，茶工們微薄的工資，到底是要怎麼應付生活所需？
+
+BBC 孟加拉的記者做了如上提問，而名叫 Seema Mahali 的茶工對此的 回應 是：
+
+না হয় বাগানের জমিতে থাকি, কিন্তু ঘরের মেরামতের খরচ আমাদের। কাপড় কিনতে হয়, বাচ্চাদের পড়ালেখা করাতে হয়, চাল, ডাল সবজি কিনতে হয়। এই ১২০ টাকায় কি এতো কিছু হয়?
+
+They may say that we live in a home provided by the tea estate, but the cost of repairing the house is ours. We still have to buy clothes, have to provide for our children's education — rice, pulses and vegetables have to be purchased. Is this BDT 120 [USD 1.26] enough?
+
+他們會說茶園有房子給我們住；可修理房子的錢，還是我們自己要出。我們還要買衣服、給孩子上學；米啊、豆子、還有菜，通通要錢。你說這 120 塔卡（1.26 美元）夠不夠？
+
+在首都的高級茶館裡，一杯茶可能就不只 120 塔卡（1.26 美元），而茶工們的工資如此微薄，以至於在市場上，不管是雞或菜都負擔不起；出於無奈 以茶葉入菜 ，卻成了家常便飯。作家 Kasafaddauza Noman 的筆下，就曾有過 相關描述 ：
+
+এই অঞ্চলে চায়ের চেয়ে রোমাঞ্চকর জিনিস আর কী আছে? আমাদের প্রেম, আড্ডা, গল্প, গান, বিপ্লব, বিদ্রোহ কোনো কিছুই চা ছাড়া হয় না। বিজ্ঞাপন মারফত আমরা জানতে পারি কাপ শেষ হলেও রেশ রয়ে যায়, এক কাপ চায়ে তাজা হয়ে যাওয়া যায় নিমেষেই, এমনকি চায়ে চুমুক দিয়ে আমরা বদলে দিতে পারি পরিস্থিতি, প্রতিবাদ করতে পারি যেকোনো অন্যায়ের, পেয়ে যেতে পারি যুগান্তকারী আইডিয়া। কিন্তু বিজ্ঞাপনে চা শ্রমিকরা সারাজীবন ব্যাকগ্রাউন্ড প্রপস। দুটি পাতা একটি কুড়ি তোলার সুন্দর দৃশ্যটি আমাদের কাছে আরও সুন্দর হয়ে ওঠে দারুণ সিনেমাটোগ্রাফিতে। আর আজকাল তো নগরীর অভিজাত চায়ের দোকানে এক কাপ চা বিক্রি হয় ১২০টাকায়। সে চায়েরও হয় ফুড রিভিউ। অথচ শ্রমিকদের ১২০টাকার অসুন্দর জীবনের দৃশ্য সিনেমাটোগ্রাফিতেও আসে না, খবরেও খুব একটা পাওয়া যায় না। কারণ তারা চা পাতা ভর্তা খেয়েই কাটিয়ে দিচ্ছে বেহেশতি এই জীবন!
+
+What could be more romanticizing than talking about tea in this region? Our love, chats, stories, songs and revolutions often mention tea as references. Through advertising, we can know that even after drinking a cup full of tea, the thirst remains; you can be refreshed instantly with a cup of tea. Even by only sipping tea, we can change any situation, we can protest against any injustice, and get revolutionary ideas. But tea workers in these advertisements are real-life background props. The beautiful scene of tea-plucking looks more beautiful to us through great cinematography. Nowadays, one has to pay at least BDT 120 [USD 1.26] in an elite tea shop and even food reviewers cover these. But no video depicts the scenes of the workers’ life struggle with a meagerly BDT 120 [USD 1.26] daily pay, nor are these discussed in the mainstream media. Because they are sustaining their lives in this heaven by eating tea leaves !
+
+還有什麼能比在這裡談天論茶要更為浪漫的呢？我們的愛情、八卦、傳奇、歌謠，還有 各種突破與創新 ，大半都離不開茶。從廣告裡，我們知道了，即便飲下一整杯茶，也擺脫不了那種渴望。來上一杯，瞬時便能神清氣爽；小啜一口，也能立即改變一切──不公不義的事情，敢於挺身對抗；大膽新穎的想法，可以信手拈來。然而，廣告中的茶工們，不過是活生生的背景道具；在電影的運鏡底下，採茶的勝景更顯美不勝收。現如今在高級茶館裡，一個人隨隨便便就能花掉 120 塔卡（1.26 美元） ；美食評論家說起茶來，也是頭頭是道。但鏡頭下你看不到，茶工們是怎麼靠著每天 120 塔卡（1.26 美元）那 少得可憐的工資勉強度日的；主流媒體也不會去探討這些。因為，他們可是正在這樣的天堂裡 吃著茶葉 ！
+
+為了國家經濟的持續發展，目前孟加拉有許多 大型開發案 正在進行。針對相關議題，Tasmia Afrin Mou 在臉書上這樣 寫道 ：
+
+এত উন্নয়নকালে এই পোস্টার দেখতে হয় কেনো? ১৭০ টাকা রোজে মাসে ৩০ দিন কাজ করলেও চা শ্রমিক মাসে আয় করবেন ৫১০০ টাকা। কোনো আমিষ না, কোনো নিরামিষ না, কেবল ভাত আর রুটি হয় এই টাকায়?
+
+Why do we have to see this poster [Editor's note: the poster reads “we want bread and rice in our meals — we want BDT 300 as daily wage”] during this phase of development of the country? Tea workers will earn BDT 5100 [USD 54] per month considering this increased rate of BDT 170 [USD 1.80] per day. Not even meat and vegetables, can a family afford rice and bread with this money [for a month]!
+
+國家都已經發展到了如今這個階段，為什麼我們還會看到這樣的海報？（編按：海報上寫的是「每日工資三百塔卡，餐餐都有麵包米飯」）就算將 每日最低工資調漲到 170 塔卡（1.80 美元），茶工們每月也只能拿到 5100 塔卡（54 美元）。 一家子只有 這麼點錢，不要說肉和菜了， 只怕連米飯和麵包都不一定吃得上！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTea_Garden_in_Malini_chora_Sylhet_Bangladesh_3-800x450.jpg&q=75)
+
+孟加拉 錫爾赫特縣 的一處茶園（圖片： Shahnoor Habib Munmun ／維基百科／ CC BY 3.0 ）
+
+孟加拉的茶葉種植始於 英國殖民時期 ──首座茶園位在 吉大港 市， 建成 於 1840 年；而 錫爾赫特地區 的商業種植，則是到 1857 年才開始。時至今日，孟加拉的茶園已 逾 167 座；國內的茶業主要是分布在〔錫爾赫特地區的〕錫爾赫特、 霍比甘傑 及 毛爾維巴扎爾 三縣境內；所有的茶工加起來，約有 14 萬人之多，且多數人都是一代代從事著相同的工作。
+
+在 1860 到 1870 年間，〔印度〕阿薩姆邦和〔孟加拉〕錫爾赫特地區的茶園所帶來的商機， 吸引 了許多外資投入此間；這讓當地茶業的發展越發蓬勃，對於勞力的需求也越見增長。Riad Mahmud 與 Alida Binte Saqi 曾在 2014 年的〈 孟加拉茶園與茶工史 〉一文中指出，茶工移入的過程 幾乎和奴隸貿易沒有兩樣 ──最初來到錫爾赫特的茶工多數並非土生土長，而是來自印度一些飽受飢荒之苦的地方；這些被稱為「苦力」的茶工是被騙來茶園的，而當地人、茶園主及政府官員待他們如同奴隸。
+
+即便到了二十一世紀，這些茶工的處境也沒有改善多少。由於近來的罷工事件，他們的工資之微薄、生活之困苦，還有他們所遭遇的不平等對待，才再次受到大眾的關注。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F03%2FAmbar-Sahil-Chatterjee-400x300.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM-400x300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[孟加拉茶工：工資低微怎糊口？](https://zht.globalvoices.org/2022/10/05/35365/)｜授權：CC BY 3.0
+
+
+---
+## [波蘭：海鳥為何愛吃塑膠？你也想來追根究柢？](https://zht.globalvoices.org/2022/09/03/35711/)
+
+*2022-09-03*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fe23c5062b95550fd86ec938202ee7d2b%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2F1797483547f95e153fc24bedc1102f25%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-7-800x450.jpg&q=75)
+
+小孩子喜歡大自然，對於事情的前因後果也充滿好奇，所以潛力無窮（攝影：Michał Karmelita／經許可使用）
+
+我還小的時候，總是好奇：為什麼海鳥會去吃塑膠？很多人都看過那些照片，裡面的信天翁奄奄一息，因為牠們 吃了太多的塑膠 。但是，鳥類的視力明明就很好！為什麼還會去吃一些看起來就不像食物的東西呢？我決定要找出答案；那麼接下來，就讓我和你們聊聊我到底發現了什麼。
+
+還是個小女孩的我，自己做了一些實驗：我拿不同的東西去餵鴨子和天鵝〔想看看牠們是不是可以分辨得出來〕──如果我給了燕麥，牠們會很快地吃掉；如果我把葉子丟進水裡，牠們也會馬上知道那不是食物、不可以吃。對於牠們來說，要分辨我丟進水裡的到底是燕麥還是胡蘿蔔，根本不用一秒鐘。那為什麼到了要辨認魚蝦或塑膠的時候，牠們這樣完美的視力卻偏偏派不上用場呢？
+
+經過一番抽絲剝繭，大家才慢慢找到了答案。一開始，科學家發現海鳥〔在辨識不明物體的時候〕，不只會用到視覺、 也會用到嗅覺 ；嗅覺不只可以幫助牠們導航、覓食，還可以 讓牠們知道自己飛到了哪裡 。幾年前，又有研究發現，海鳥會吃塑膠，不全然是因為塑膠看起來像食物，而是因為它連聞起來都像──原來，塑膠在海上漂流了一段時間之後，會開始 釋放出一種特定的物質 ，叫做 二甲硫醚 ，簡稱 DMS。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita1-800x600.jpg&q=75)
+
+在潮間帶的滿潮線附近，經常可以見到塑膠廢棄物的蹤影（攝影：Michał Karmelita／經許可使用）
+
+在塑膠廢棄物漂流入海之後，很快就會開始有一些微生物和小型動植物在上面附生，迅速形成一個自己的生態系統；而製造出了 DMS 的，正是這其中的某些生物。對於 DMS 的味道，你可能並不陌生──像我們在煮甘藍菜或海鮮的時候，廚房裡飄散的就是這種味道。不幸的是，在海鳥的覓食範圍之內（例如 磷蝦 很多的地方）到處都是 DMS；所以，對海鳥來說，這種硫化物的氣味就代表了食物；也因此，在牠們跟隨自己的嗅覺飛了許久、飢腸轆轆地來到一個滿是 DMS 氣味的地方之後，自然就很容易上當──牠們認定，聞起來像食物的東西，應該就是食物。而且，有時候牠們為了覓食得飛上很久；所以，一旦找到〔牠們認為有食物的地方〕，牠們多半也都已餓昏了頭、無法再多餓一秒了。
+
+所以，我們已經知道塑膠對動物有害，也知道我們應該找出對應之道──除了限制塑膠的生產和使用，我們也該盡力地去移除自然環境裡的這些人為污染。但要找到可行的辦法，我們得先知道海裡、海邊到底有多少塑膠，而它們又是怎麼去到那裡的。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-5-800x600.jpg&q=75)
+
+波羅的海、格但斯克灣畔，格丁尼亞的海灘（攝影：Michał Karmelita／經許可使用）
+
+不幸的是，要把這些小小的 塑膠碎片 一一找出，不但牽涉到許多精細的工作、也得有人來處理大量的資料──想把這些（大小不過 5─25mm 的）塑膠碎片給找出來，只是待在岸邊用眼睛看看是不夠的，得要有人把沙子細細篩過、逐一計算才行。這樣龐大的工作量，要單憑研究團隊的人手來完成，是不可能的；也因此「公民科學」──或者說「社區科學」──便顯得越加重要。
+
+〔編按：我們平常所說的「 塑膠微粒 」，指的是直徑小於 5mm 的塑膠顆粒；而這裡所說的「塑膠碎片」，指的則是大於 5mm、而（ 依定義不同 ）直徑可達 10─25mm，稍稍大於「塑膠微粒」的塑膠顆粒〕
+
+「公民科學」的概念，就是鼓勵未經訓練的社會大眾〔一起投入科學活動〕，來協助專業團隊達成他們的研究目標；這些民眾可以參與的任務也是相當多元，比方說：在美國航太總署的「 特徵獵人 」計畫中，他們就在資料分析方面幫了大忙；在「 看見鬣蜥 」的計畫裡，他們也在瀕危物種的數量統計中起到了作用；有時候，他們也會協助收集樣本 ── 收集塑膠碎片的活動，便是這樣的例子。我總認為，如果可以從宏觀的角度去看事情、再搭配生活中的在地實踐，那麼便可以期待最好的結果 ── 因為你在拯救地球的同時，也可以造福鄉里。我在我任職的科學中心負責推動這項有關塑膠碎片的公民科學計畫時，也是這樣想的。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-4-800x600.jpg&q=75)
+
+公民科學的參與者是尋找塑膠碎片的重要助力（攝影：Michał Karmelita／經許可使用）
+
+這項研究計畫是由位於索波特、隸屬波蘭科學院的 海洋研究所 擬定，並由（同屬 三聯市 都會區的） 格丁尼亞科學實驗中心 協助辦理；前者負責的部分主要是研究方法、資料分析及結果彙整；由後者所主導的，則是意識宣導、志工調度、實地指導、行程安排，以及到校宣講、長者宣傳等等。無論哪個機構，都是站在公益的角度、無償參與這項計畫；透過這項計畫所收集到的資料，也是以開源的方式向公眾分享──也就是說，所有人都可以取得這些資料，並且自由地運用。
+
+這個「 到海邊尋找塑膠碎片 」的計畫，在當地民眾之中相當受到歡迎；僅在第一輪──始自 2021 年九月、終於今年七月，約莫一整個學年之久的時間裡──就有超過 500 名來自三聯市及鄰近地區的民眾報名參加，最小的不過兩歲、最年長的六十有餘。在 300 多次的行程之中，他們共計篩了超過 500 公升的沙子，就為了找出這些小小的塑膠顆粒；而正因為有了這些志工的貢獻，〔科學家們〕也才能夠對這些塑膠碎片的分布情形，有了更多的了解。
+
+至於研究成果如何呢？我認為，最寶貴的收穫，還是看到民眾的態度因為參與了這個計畫而有所改變。比方說，15 歲的 Ola 便分享道：
+
+I think that for me a turning point was finding artificial, acrylic… nail in the sand. A plastic nail, can you imagine that ?!–  It's hard to find a more useless invention, something we don't really need, something we use because we find our own nails… too natural or something. And then we go to the beach, such a plastic, artificial nail will fall into the sand, and then some seagull or tern will mistake it for food and die because of it. It made me think a lot.
+
+我覺得，對我來說，真正改變了我的，是我在沙子裡找到一片壓克力做的⋯⋯假指甲的時候。塑膠指甲欸！誰想得到？！真的很難找到比這更廢的發明了，我們沒有這個也不會怎樣，還是說我們想要用這個，只是因為覺得自己的指甲⋯⋯太天然了還是怎樣。然後我們去海邊玩，這片塑膠做的假指甲就掉進沙子裡；可能會有海鷗或燕鷗以為它是可以吃的東西，然後因為這樣就死掉了。這真的讓我想了很多。
+
+不過，這些志工也不全是波蘭人；也有許多來自西班牙、法國和土耳其等國家的年輕志工，是透過（歐盟執委會旗下的） 歐洲團結中心 ，參與了科學實驗中心的這項公民科學計畫。來自西班牙的 Eva 也分享了她的親身體驗：
+
+As a citizen science project it doesn’t require very complicated materials or methods, you can find everything you need to use at home and it’s accessible to anyone, even if you don’t like science! You can participate with your family, your friends or even alone. It just takes around an hour, in which you can also see the beach from another point of view than the usual one: observing the sand composition, the biodiversity present or just paying attention to the sound of the sea. For me it was a way to be more aware of the amount of mesoplastic we could find in the beach and to better understand the problems they can cause, making me to think twice when I buy or I’m going to throw away any plastic bag or packing.
+
+這是一個公民科學計畫，不需要特殊的器材、要做的事情也很簡單。你在家裡就可以找齊所有的東西；大家都可以參加，就算你對科學不感興趣也沒關係！你可以一個人來，也可以帶著家人、朋友一起。整個過程大概就一個小時；在這個小時裡，你可以從另一個角度來認識這片沙灘：觀察沙粒的組成，感受生態之美，或者就好好靜下心來、聽聽海浪的聲音。對我來說，參與這個計畫讓我意識到，沙灘上竟然有這麼多的塑膠碎片，也讓我對它們可能帶來的問題，有了更多的了解。以後我在購買塑膠袋或丟棄塑膠包裝的時候，真的會再多想一下。
+
+I would say that collecting mesoplastics is not only useful but also fun to do. It's like going on a treasure hunt, while helping science!
+
+我覺得尋找塑膠碎片的活動不但很有意義、過程也很好玩。就像在玩尋寶遊戲的同時，也為科學做了點貢獻！
+
+但這個計畫的收穫，還不只在環保意識的提升。根據分析，在這些志工所找到的塑膠碎片之中，並沒有拋棄式吸管、免洗餐具或者免洗杯的蹤影。這意味著什麼？這表示歐盟執委會在 2021 年所頒布的禁塑令，已經有了初步的成效。因為此前的研究發現，在日常垃圾之中，這類塑膠用品的佔比依然很高；但現在，卻一點也沒有它們的蹤影了。
+
+那麼，接下來呢？首先，我們可以把這個計畫繼續下去。如果你也想加入這個公民科學計畫，可以聯繫 格丁尼亞科學實驗中心 。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F06%2Fthe-bridge-600.png&q=75)
+
+本文來自「築橋」計畫，為出自全球之聲社群，擁有獨特觀點的原創文章、意見、評論、以及調查。 · 所有文章
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F12%2FB9818F9F-D162-466B-8A16-D98664471F9C-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2018%2F06%2Fstrike-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F04%2FPomyslowy-Dobromir-2-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[波蘭：海鳥為何愛吃塑膠？你也想來追根究柢？](https://zht.globalvoices.org/2022/09/03/35711/)｜授權：CC BY 3.0
+
+
+---
+## [巴西：兩起爭議事件，暴露了反墮胎人士的虛偽](https://zht.globalvoices.org/2022/08/26/35311/)
+
+*2022-08-26*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F1392.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F408.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsecure.gravatar.com%2Favatar%2Fadfaf13c560537a70956060d9c4a92f6%3Fs%3D128%26d%3Dhttps%253A%252F%252Fsecure.gravatar.com%252Favatar%252F8e260ee2e3f5cc5dc3afb6050463ead3%253Fs%253D128%26r%3DG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2F30276810068_0c6f4be4fc_c.jpg&q=65)
+
+2018 年，有民眾身著《 使女的故事 》戲服，在巴西最高法院前進行抗議｜照片：Midia Ninja／CC 2.0
+
+儘管巴西法律保障女性合法墮胎的權利，但最近仍然發生了 兩名孕婦 在尋求墮胎時處處碰壁的事件；這 兩起事件 ，也暴露了反墮胎人士所謂「 支持生命權 」的論述，實是自相矛盾。
+
+其中一名孕婦年僅十一歲，是因遭到性侵而懷孕。但卻有 女性法官 在聽證會上問她，能否「再多忍耐一段時間」、將胎兒多留幾週；她還問了一連串的問題，似乎想要說服這個女孩、讓她不要墮胎。新聞網站 The Intercept 在六月二十日， 披露 了這場聽證會的相關錄音。
+
+在聽證會上， 法官 詢問 帶女孩到醫院 進行墮胎的媽媽，是否知道被拿掉的嬰兒，只能活活地哭泣至死；承辦檢察官也曾對女孩說過類似的話，但這些全都 不是事實 。
+
+法官也讓 女孩的媽媽 考慮「收養」的選項 ，告訴她這個寶寶或許能為另一個家庭帶來喜悅；法官是這麼說的；「妳和妳女兒今日的不幸，會是另一對夫妻的幸福。」
+
+這個案子在巴西社會引發了眾怒，因為在這種狀況下進行墮胎，是 法律明文保障 的。在此案中，儘管法官越權干預，女孩最終還是得以在六月底合法地完成了 墮胎的手術 。
+
+但根據新聞網站 The Intercept 的報導，本案承辦檢察官在手術之後，還 要求警方 到醫院取回胎兒、以便「確認死因」；《 聖保羅頁報 》也報導，聯邦政府要求對醫療團隊 進行調查 。
+
+另一名孕婦的結局，則大不相同。六月二十五日，年方二十一的巴西女演員 Klara Castanho 在 Instagram 上貼出了 一封公開信 ，向數百萬名粉絲承認、自己曾經遭到性暴力的對待。
+
+A post shared by Klåra Cåstanho (@klarafgcastanho)
+
+公開信 這是我一生中，最難以啟齒的事。 我本想獨自一人、默默承受這傷痛。 我一直不愛分享自己的感情生活；所以， 它就這樣地被公諸於世，對我來說真的是很可怕， 感覺自己的瘡疤一下子就被狠狠地給揭了開來。 但看著人們你一言、我一語， 繪聲繪影地談論那噁心的暴力對待和我所承受的創傷， 我實在無法保持沉默。 我被性侵了。 要回想事情的經過，感覺像是又死了一遍； 因為確實有點什麼，在我的身體裡死去。 不是在我所居住的城市，也和我的家人、朋友無關。 謹此聲明 01/09
+
+迫於 外界壓力 ，Klara 不得不對她「生了孩子、又讓人收養」的傳聞做出回應。因為幾天前，身兼 YouTuber 的女演員 Antonia Fontenelle 才發布過一支罵聲載道的影片，說是圈內有個知名女演員曾懷孕生子、然後把孩子給人收養。雖然 Fontenelle 並沒有指名道姓，但根據她的描述、大家都不難猜出她說的到底是誰。事情 被公開 後，各方的批評與漫天的謠言都湧向了 Klara。
+
+Klara 在 聲明 中表示，事情發生的時候，她的家人或朋友都不在身邊；而自那時起，一部分的她已經死去。出於恐懼，她最後還是沒有報案，只是吃了一顆緊急避孕藥，希望將這樁暴行盡快拋諸腦後；過了一陣子，她開始覺得胃痛，卻在做斷層掃描的時候，發現自己懷孕了。
+
+醫生對她說，她「有義務去愛這個寶寶」，還強迫她聽胎兒的心跳。幾經考慮，Klara 最後決定通知有關單位，讓別人來收養這個孩子。
+
+從法律的層面來說，在這樣的狀況底下，孩子和母親的身分都 應該是要受到保護 的。但仍有護士出面恐嚇 Klara，讓她好好想想，這要被專寫八卦的記者給發現了會有什麼後果──其所屬醫院及專業委員會目前正針對此一事件 展開調查 。
+
+後來，Klara 的事情果然被洩漏給八卦記者，又輾轉傳進了 Fontenelle 耳裡。早在事情曝光之前，八卦記者 Leo Dias 就曾在一場脫口秀的訪談中，暗示他知道有這麼回事；Klara 發表聲明後，他又火速公開了關於這個孩子的消息。但僅僅在幾個小時之後， Leo Dias 所屬的新聞網站 Metropoles 就 刪除了 那 篇專文、並公開道歉。
+
+Metropoles 的新聞部主任 Lilian Tahan 透過推特表示：
+
+Estive fora do ar por algumas horas. Ao voltar, uma surpresa muito triste. Expusemos de forma inaceitável os dados de uma mulher vítima de violência brutal. A matéria foi retira do ar.
+
+— Lilian Tahan (@lilian_tahan) June 26, 2022
+
+I've been offline for a few hours. When I came back, a very sad surprise. We've exposed in an unacceptable manner information about a woman who is a victim of brutal violence. The article was withdrawn.
+
+我不過離線了幾個小時，回來卻看到這種讓人難過的文章。一個女孩子遭受暴力對待，又這樣被曝光在大眾的面前，這是萬萬令人無法接受的。我們已將這篇文章〔從網站〕撤下。
+
+Fontenelle 是 波索納洛 的 公開支持者 ，也有意在 2022 年參選、 角逐聯邦眾議員 的席次。Klara 貼出公開信之後，她趕忙拍了一支新的影片，聲稱她並不曉得性侵的事情。Fontenelle 說，她想「幫助 Klara」、要讓傷害了 Klara 的人付出代價；還說，性侵犯都應該被判死刑。
+
+儘管批評的聲浪紛至沓來，也有不少人力挺 Klara，認為媒體該為他們處理這條新聞的方式、還有違背本人意願公開這些事情而感到羞愧。比方說，曾和 Klara 共事的演員 Paolla Oliveira 就在 Instagram 上 發文 聲援：
+
+Klara é uma mulher e com isso está sofrendo a perseguição, acusação e julgamento que a sociedade destina a nós mulheres.
+
+Não é uma discussão sobre ter filhos ou sobre não ter filhos. É uma discussão sobre como se apropriam dos nossos corpos, mentes e espíritos. A ponto da empatia e sororidade não ser unanimidade entre nós. Mulheres que potencializam as vozes de nossos algozes.
+
+Klara is a woman and she is suffering the persecution, accusation and judgment that society destines to us women.
+
+It is not a discussion about to have or not have children. It's a discussion about how they control our bodies, minds and spirits. To the point that empathy and sorority are not unanimous among us. Women who potencialize the voices of our tormentors.
+
+身為女性，Klara 所承受的正是這個社會加諸於所有女性的迫害、指控與偏見。
+
+這問題並不在於她該不該留下孩子。這問題在於，〔這個社會〕是如何地掌控了我們的身心靈，以至於女人和女人間的同理心、姊妹情都蕩然無存。就是有那種女人，居然會去為折磨女性的人說話。
+
+在巴西刑法的規範底下，墮胎是有刑責的；但屬於以下三種狀況者 不在此限 ：孕婦有生命危險、性侵成孕，以及胎兒（因先天發育不全）被判定為 無腦畸形 。
+
+而巴西衛生部六月初所公布的 指南 則 點明 ，即便是在以上三種狀況之下，如果等到孕期過了二十二週才進行墮胎，也是會有刑責的；負責的醫生可能也得接受調查。
+
+專攻司法問題的巴西新聞網站 Jota 強調 ，目前的相關法律並沒有針對合法墮胎的時限做出規範；因此在法律所允許的特殊狀況下，公衛系統應該要保障這些孕婦合法墮胎的權利。 Jota 所引述的專家估計「這份文件會引起誤解，讓醫生承受更多壓力」。
+
+相關組織則發出了 聯合聲明 ，要求政府撤回這份指南：
+
+Dentre inúmeros retrocessos, o manual prevê a investigação criminal de meninas e mulheres violentadas que acessam o serviço de aborto legal, orienta que haja uma idade gestacional limite para o procedimento e cria uma confusão jurídica ao afirmar que “todo aborto é ilegal, salvo nos caos em que há excludente de ilicitude”. Você entendeu? Pois é, nem a gente, e é disso mesmo que se trata – querem criar uma confusão generalizada para tornar ainda mais penosa a saga de meninas que tentam acessar o serviço legal.
+
+Among innumerable setbacks, the manual foresees criminal investigation on abused girls and women who access the service for legal abortion, orienting a gestational age to the procedure and creating legal confusion when stating that “every abortion is illegal, except in cases which it has an illicit exclusion.” Did you get it? Well, neither did we, and it is really about this — they want to create a general confusion to make the saga of girls even more painful when try to access a legal service.
+
+在種種倒行逆施之中，這份指南竟然想讓蒙受暴力對待、尋求合法墮胎的婦女先接受刑事調查；同時想對胎齡幾何才符合手術資格指手畫腳；還說什麼「所有墮胎行為都是非法的，除非我們能排除它非法的可能」，讓大家對於相關法規更加摸不著頭腦。你們聽得懂它在說什麼嗎？嗯，我們也不懂。這才是他們真正的意圖──讓大家都搞不清狀況，讓這些想要行使合法權利的女孩落入更加悲慘的境地。
+
+六月二十八日，衛生部又舉辦了一場公聽會，以便聽取各方對於這份指南的意見。但它的幕後推手 Raphael Câmara 卻說，墮胎並不是什麼重大的公衛議題。
+
+根據 G1 新聞網站 的 報導 ，Câmara 在聽證會上表示：「我們需要針對什麼才是重大公衛議題進行討論。⋯⋯如果你要把所有可能致死的疾病都當作是重大公衛議題，也行。但我們得先把這個給搞清楚來。」
+
+巴西文化雜誌 Piauí 曾刊載過 一篇文章 ，指巴西公衛系統在 2019 年，共錄有 195,000 人次因墮胎／流產入院──也就是說，平均一天有 535 人；而這 195,000 人次中，每一百人裡、僅有一例是合法墮胎，其餘的九十九例皆為流產、或者不明原因的妊娠中止。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F01%2FScreenshots-from-El-Comercio-Caracas-Jan-3-2026--400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F07%2F1024px-BR_Nissan_Leaf_08_2013_Rio_6908-400x300.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[巴西：兩起爭議事件，暴露了反墮胎人士的虛偽](https://zht.globalvoices.org/2022/08/26/35311/)｜授權：CC BY 3.0
+
+
+---
+## [加勒比地區：糧食風暴迫在眉睫](https://zht.globalvoices.org/2022/07/29/35212/)
+
+*2022-07-29*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F306-small.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2Flocal-avatars%2F419.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2F757170786_598c37d862_o.jpg&q=75)
+
+2007 年，千里達及托巴哥待售的農地──地價飆漲可能也讓有意投入農業的人望而卻步（ 照片 來自 Flickr 用戶 Georgia Popplewell／ CC BY-NC-ND 2.0 ）
+
+在過去的七年之中，隨著大西洋颶風季節的影響 不斷加劇 ，加勒比地區的居民對於颶風可能──也 確實常常 ──帶來的 破壞 已經 太過習以為常 。但如今，有另一場風暴── 一場 世界銀行 從 COVID-19 疫情初期就開始密切關注的風暴──正在醞釀。在一份名為「 未來食事：拉丁美洲暨加勒比地區農業之重構 」的報告中，世界銀行便曾明白指出，加勒比地區的農業亟需改革，方能對當地的疫後重建──特別是經濟復甦──起到支持的作用。
+
+不只是在加勒比地區，各地糧食供應的風險都正 日益升高 。雖然疫情確實帶起了新一波的失業潮，也讓日常供應鏈穩定不再；但早在疫情之前，「苦於生計」對於許多當地居民來說，便 已是常態 。 公認隨著氣候變遷、影響逐年加劇 的颶風季節，無疑是令事態雪上加霜；而俄羅斯在對烏軍事行動中， 意圖以切斷供應鏈來取得優勢 的作為，更大大危及了全球的糧食安全。
+
+六月 15 日，針對世界銀行就區域糧食安全所提出的報告， 加勒比開發銀行 發了一則推文；這則推文提醒了當地的人們，關注糧食安全，實是刻不容緩：
+
+The World Bank estimates between 80-90% of all food consumed in the region is supplied externally, and only three Caribbean countries (Guyana, Belize and Haiti) produce more than 50% of their own food. – Dr Gene Leon #CDBBOG52 pic.twitter.com/Iqc4weYE8C
+
+— CDB (@Caribank) June 15, 2022
+
+根據世界銀行的估計，加勒比地區的糧食有八到九成都是依賴進口，只有三個國家（蓋亞那、貝里斯及海地）的糧食生產足以應付國內一半以上的需求。 ─ Dr Gene Leon #CDBBOG52
+
+有兩名當地記者──Wesley Gibbings 和 Soyini Grey──注意到了這則推文：
+
+The definition of a looming storm that is now upon us in the #Caribbean https://t.co/C0N1LTtzXD
+
+— Wesley Gibbings (@wgibbings) June 15, 2022
+
+對於身處 #Caribbean （加勒比地區）的我們來說，一場名符其實的風暴正迫在眉睫
+
+Deeply upsetting. https://t.co/9UQvC4DlCi
+
+— Soyini (@Soyinification) June 15, 2022
+
+六月上半，在加勒比開發銀行於（英屬） 土克凱可群島 所舉辦的第 52 屆年度會議上， 非洲開發銀行 總裁 Akinwumi Adesina 也曾指出，糧食安全對於加勒比地區的發展 至關重要 ：「糧食救助餵不飽非洲；糧食救助也餵不飽加勒比。非洲和加勒比需要的，是可以種到地裡的種子，是能大量採收本地農穫的收割機具。」
+
+“Agriculture is not for poverty reduction. Agriculture is for wealth creation. Agriculture is about food and agribusiness.”
+
+African Development Bank President @akin_adesina addressing private sector operatives on collaborating for capacity development. #CDBBOG52 pic.twitter.com/XtWoQolixs
+
+— African Development Bank Group (@AfDB_Group) June 14, 2022
+
+「農業之重，不在消除貧窮，而在創造財富。農業是糧食、是商機。」
+
+非洲開發銀行 總裁 @akin_adesina （Akinwumi Adesina）就協力發展之可能向私人企業代表發表講話。 #CDBBOG52
+
+迄今為止， 鼓勵人們投入農業 的 研討會 、 區域性的倡議 都已有許多，但加勒比地區 對於外來糧食的依賴 ，卻未曾稍減──即便是糧食自給率相當不錯的國家，也不例外。比方說海地，由於 政局不穩、社會動盪 而引致經濟困難，因此保障糧食安全，一直都是他們的當務之急；而在蓋亞那，更有人因為糧食價格難以負擔，而 選擇少吃幾餐 。
+
+同時，通貨膨脹也為加勒比地區的糧食安全，帶來了 負面影響 ──自去年三月起，有些地方的糧食價格每月上漲，漲幅甚至超過百分之五。但事實上，為了供應民眾所需、也為供應許多人賴以維生的觀光產業，當地許多島嶼的糧食都得仰賴進口。這意謂著，只要國際糧食價格上揚，他們就會連帶地受到衝擊；因此，健康飲食變得難以負擔，從而使得人們更易落入貧窮、缺糧、健康不良的惡性循環之中。
+
+（自 2020 年起） 加勒比共同體 和 世界糧食計劃署 便開始 攜手合作 ，持續就疫情對區域糧食安全和生計的影響進行調查；他們的第三輪報告顯示， 有 71% 的受訪者 對糧食價格高於往常頗有怨言 。此外據 估計 ，在加勒比地區的英語系國家之中，當前有缺糧之憂的人口高達 270 至 280 萬──也就是 將近四成 ；他們多數來自低收入家庭。
+
+進行這項調查的目的，最初是為了了解疫情在糧食安全方面，對於區域內英語系及荷語系國家所 造成的影響 ；這樣的調查〔一共有三次〕，分別是在 2020 年四月及六月、2021 年二月、以及 2022 年二月。而調查的結果，令人頗為憂心──較疫情之前，嚴重缺糧的狀況變得更為常見，升幅約達 72% 之多；且僅在 2021 至今的一年之內，升幅便達 44%。
+
+這樣的狀況不但令人憂慮，也和聯合國消除貧困、終結飢餓、促進健康等 永續發展目標 大大相悖；不過，加勒比各國已經意識到正視糧食安全問題之必要。五月中旬，包括千里達及托巴哥總理 Keith Rowley 在內， 幾位區域領袖都出席了 加勒比共同體所協辦的農業投資論壇暨博覽會，共同討論區域內一些相關的重要議題──比方說 高達六十億美元 的糧食進口總額 ，以及穩定糧食供應之迫切。會後，千里達總理 坦言 ，「是時候正視」加勒比的糧食自給率問題了。
+
+與此同時，蓋亞那和聯合國糧農組織也 開始合作 收集相關資料，以便透過數據分析及資訊彙整，進一步掌握國內糧食供應不足的情況。
+
+但要透過農業來保障糧食安全，還有賴 其他客觀條件的配合 ──除了留心農業耕作可能為氣候帶來的影響，從水、 種子和肥料 的取得；農業技術、 水土保持 ；到透過加工來 提升農特產品的附加價值 （而非僅將它們作為原物料直接出口），不一而足。
+
+千里達專欄作家 Jonathan Bhagan 曾經強調， 缺糧可能引致內亂 ，並建議「政府應該要有一套健全的農業政策；健全的農業政策不但能提供就業機會，還能〔讓我們〕透過出口可可、辣椒等經濟作物來賺取外匯。」他也認為，如果能有適當的配套措施，在外資的挹注之下、通過公私部門的合作來振興農業，也不失為可行之道：「這將能創造數以千計的工作機會，也能促進國內經濟的多元發展。」
+
+他的蓋亞那同行── 專欄作家 Earl Bousquet──的看法則是：雖然說理論上，單靠二十萬平方公里有餘的蓋亞那便能餵飽整個加勒比共同體，但「在積極為本地農產品爭取內外銷機會之餘，投入更多的時間與資源推動農業創新、餵飽自己的人民，各國政府都是責無旁貸。」曾在五月中報導過農業投資論壇暨博覽會的 Earl Bousquet 同時認為，當地農業的未來， 取決於加勒比的年輕一代 ；他進一步解釋道：「農業⋯⋯能夠為我們帶來數不盡的機會，可以幫助我們從根本上改變當前這片土地上人們不得溫飽、以致人才不斷流失的現況。」
+
+誠如 2020 年疫情伊始，世界銀行拉美暨加勒比區副總裁 Carlos Felipe Jaramillo 所言 ：「加勒比的農業要能跟得上當地不斷增長的糧食需求⋯⋯同時也要避免危害到我們的環境。有了政策與科技的支持，這片土地的農糧體系不但將有助於區域發展，也能幫助我們擺脫貧困、同時滿足糧食安全以及營養方面的需求。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75)
+
+This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fgv-static%2Fimg%2Ftmpl%2Fcc-by-icons-300.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F03%2FGV-1-2-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FGV-5-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F05%2FMale-Xylocopa-mordax-Carpenter-Bee-Mandeville-4-Nov-19-087-1-400x300.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F01%2FScreen-Shot-2017-02-01-at-13.17.53-400x300.jpg&q=75)
+
+> 原文出處：[加勒比地區：糧食風暴迫在眉睫](https://zht.globalvoices.org/2022/07/29/35212/)｜授權：CC BY 3.0
