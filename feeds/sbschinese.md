@@ -4,8 +4,134 @@
 - 授權條款：版權屬澳洲特別廣播服務公司（SBS）
 - 轉載條件：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。
 - 公帑資助聲明：SBS 由澳洲納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-05 01:15 UTC
+- 產生時間：2026-12-05 02:05 UTC
 
+## [【澳洲都有未知紅線？】新國防法允許『秘密法律』惹爭議](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-government-secret-laws-defence-legislation/iusw2fa6u)
+
+*2026-12-05｜https://www.facebook.com/sbslanguage*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F6c57394%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7396x4160%2B0%2B385%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F6b%252F9d%252Fae7ba75f4903a91d8e0af92ad90c%252F20261016134135067489-original.jpg%26imwidth%3D1280&q=75)
+
+Published 5 December 2026 12:56 pm
+
+Source : The Conversation
+
+Share this with family and friends
+
+聯邦政府在國會年度會期結束前通過的新國防法例，近日因被指容許制定「秘密法律」（secret laws）而備受批評。
+
+所謂的秘密法律，是指從未在任何地方公開發布的法例，意味著無論一般市民—甚至執業律師，都無從得知其具體條文。這些未經公布的法例依然具備法律約束力，過去甚至曾有民眾因觸犯此類法例，而面臨刑事檢控與懲處。
+
+這類規則的存在，意味著澳洲未能完全體現「法律必須為公眾所知及易於查閱」的基本法治理念。
+
+法律界通常將法例分為「主要法例」（primary legislation）與「附屬或授權法例」（secondary or delegated legislation）。
+
+一般而言，法案經國會參眾兩院通過、並獲總督御准（royal assent）後，即成為法律，這便是「主要法例」，亦稱為「成文法」（statutes）或「法案」（acts）。
+
+在互聯網尚未普及的年代，公眾要查閱主要法例並不容易。法案在國會通過後，往往需時由政府印務局印刷出版，市民才可付費購買或到圖書館翻閱。
+
+1979 年，澳洲高等法院大法官梅森（Sir Anthony Mason）曾指出：「在澳洲，法律並無規定成文法必須在公布後才能生效。」
+
+他當時亦直言，許多成文法在公眾根本不知悉其條文、亦無機會購買文本的情況下便已正式生效。
+
+時至今日，所有聯邦成文法在獲得御准後，均須「在切實可行的情況下盡快」上載至政府官方網站「聯邦法例登記冊」（Federal Register of Legislation）公開；各州及領地亦設有類似的網上法例資料庫。
+
+現代的秘密法律，主要以法律界所稱的「附屬或授權法例」形式出現。
+
+國會通過的成文法經常授權政府官員（例如內閣部長）制定授權法例，其名稱各有不同，包括規例（regulations）、附例（by-laws）、決定（determinations）、立法文書（legislative instruments）及規則（rules）。
+
+其基本理念是由國會訂立法律大綱，再授權行政機關填補執行細節。
+
+授權法例擁有完整的法律效力，有時甚至可以修改國會通過的主要法例。
+
+1903 年通過的聯邦法例曾規定，絕大部分（但非全部）聯邦授權法例，須由政府印務局印刷並公開發售。
+
+1992 年，行政覆核委員會（Administrative Review Council）就聯邦政府使用授權法例的情況進行檢討，並揭發多項損害公眾知情權的嚴重問題，包括部分已公布法例未有持續供公眾查閱、無須在生效前公布，以及大量授權法例完全處於公開規定之外。
+
+未公開或「秘密」授權法例的問題，同樣存在於各州及領地層面。2020 年，新州議會一個委員會曾建議由專家機構展開調查，研究如何確保所有授權法例均獲公開並讓公眾查閱， 但是 有關調查至今仍未落實。
+
+1979 年，澳洲高等法院曾審理一宗名為 Watson v Lee 的案件，正正涉及未公開法例的效力問題。
+
+該案為一宗刑事檢控，案中被告被指未經澳洲儲備銀行批准而將貨幣匯出澳洲，違反相關授權法例。問題在於，訂明該項禁令的授權法例在生效前並未公布及供公眾查閱。被告一方抗辯稱，在法例並未公開的情況下裁定市民有罪並不公平。
+
+高等法院雖然認同情況並不理想——時任首席大法官巴威克（Sir Garfield Barwick）更直言「以市民根本無從得知條款的法律來約束國民，無異於暴政的標誌」。
+
+但高等法院多數法官最終裁定這並不影響法例效力：即使公眾與律師完全無法得知法例內容，該法律依然具有約束力。
+
+現行法例訂立了一項基本原則：絕大多數聯邦授權法例必須在「聯邦法例登記冊」網上公布後，方能正式生效及對任何人執行。
+
+時任律政部長威廉斯（Daryl Williams）於 2003 年引入該法例時表示，制定授權法例的透明度與公開性對維護法制完整性至關重要。
+
+這項原則聽起來合理，直到人們發現法例中設有多項豁免條款，更諷刺的是，許多豁免規定本身正是由授權法例所訂立。
+
+此外，部分主要法例亦會加入特別條款，豁免特定新型授權法例遵守公布要求，新通過的國防法例正是如此。
+
+該法例容許國防部長發出「能力聲明」（capability declarations），豁免特定從事國防相關工作的人員在執行提升國防能力的任務時，無須遵守指定的聯邦、州及領地法律；而法例訂明，有效期少於一年的相關聲明均無須向公眾公布。
+
+在互聯網面世前，聯邦政府曾以授權法例數量過於龐大、全部公開過於困難及成本高昂為由作解釋；但在數碼科技發達的今天，將法例上載至互聯網已輕而易舉。
+
+新近重新設立的「行政覆核委員會」應獲委託就現代授權法例的運作模式進行全面檢討，並就如何確保所有授權法例均獲公開提出建議；參議院委員會亦可考慮展開類似調查。
+
+未經公布的法律是對法治的公然冒犯，澳洲絕對有能力、亦應該做得更好。
+
+作者為貝克（Luke Beck）為蒙納殊大學（Monash University）憲法學教授，亦是澳洲工黨成員。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[【澳洲都有未知紅線？】新國防法允許『秘密法律』惹爭議](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-government-secret-laws-defence-legislation/iusw2fa6u)｜授權：版權屬澳洲特別廣播服務公司（SBS）
+
+
+---
+## [【五年過千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-native-wildlife-licence-to-kill-permits-wombats-kangaroos-report/av0wawwrd)
+
+*2026-12-05｜https://www.facebook.com/sbslanguage*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fad2b500%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7008x3942%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fd1%252Fc5%252F0bb3f3d74265968232b66014bd30%252F20261123194071638449-original.jpg%26imwidth%3D1280&q=75)
+
+Published 5 December 2026 12:21 pm
+
+Updated 38 min ago, 12:26 pm
+
+Share this with family and friends
+
+澳洲動物福利組織「Humane World for Animals Australia」周六（12 月 5 日）發表最新報告指出，2021 年至 2025 年間，全澳各州合共發出近 1,150 萬個批准殺害本土動物的許可證。
+
+該組織發表第二份《射殺許可證》（Licence to Kill）報告，透過公開數據及《資訊自由法》取得的資料顯示，2024 年獲批殺死的本土動物超過 250 萬隻，2025 年更增至近 270 萬隻，兩年總數突破 510 萬隻。
+
+其中以新州、維州及南澳的升幅最為顯著，截至 2025 年的五年間相關批核數量翻倍。報告強調，有關數字反映的是獲批許可配額，實際死亡數量無法準確統計。
+
+目前全澳各州及領地均允許土地擁有人以野生動物破壞財產、爭奪牲畜飼料與水源，或構成安全威脅為由，申請許可證撲殺、誘捕或遷移本土動物。
+
+許可證涵蓋澳洲國徽上的袋鼠、鴯鶓，以及喜鵲、袋熊、葵花鳳頭鸚鵡、彩虹吸蜜鸚鵡、白䴉、狐蝠、蒼鷺、粉紅鳳頭鸚鵡、百靈鳥及負鼠等物種。
+
+2024 年底，一隻名為德克斯特（Dexter）的光鼻袋熊（bare-nosed wombat）在坎培拉被野生動物護理員送往動物急症室救治。獸醫原以為牠遭汽車撞擊，經 X 光檢查後，赫然發現其頭骨內嵌有多塊 0.22 口徑步槍子彈碎片，傷口嚴重感染潰爛。
+
+該組織野生動物政策經理查拉蘭布斯（Renae Charalambous）表示，目前只有新州及維州公開許可證登記冊，其他司法管轄區的數據均須透過繁複且昂貴的資訊申請程序方能獲取。
+
+她指出，單靠撲殺並不能從根源解決問題，例如殺死破壞圍欄的袋熊後，很快會有另一隻袋熊填補生態空缺；政府應支援農民採用果園防護網、隔離圍欄及馬瑞馬牧羊犬等非致命管理工具。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F88%2F60%2F8f2acb3642149bc85e547cfde064%2F20240201001896160713-original.jpg%3Fimwidth%3D1280&q=75)
+
+新州議會由動物正義黨議員赫斯特（Emma Hurst）主持的委員會於 2026 年全年就該發牌制度展開調查，農業團體當時拒絕出席作證。調查報告指制度缺乏透明度、無要求地主證明曾嘗試非致命方案，亦無訂立最低槍械技能標準。
+
+但澳洲野味業議會生物學家芬奇（Neal Finch）在聽證會上指出，不能期望農民具備與專業袋鼠獵人同等的射擊技術，強調在私人土地上管理數量過剩的野生動物，對維持農業生產及生計至關重要。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fc5%2Fb8%2F6b4c1f3c45759e1b35b5fe1af01f%2F20260806161255314535-original.jpg%3Fimwidth%3D1280&q=75)
+
+國家黨議員巴雷特（Scott Barrett）及自由黨議員麥當勞（Aileen MacDonald）亦發表反對聲明，批評調查報告立場偏頗，過度代表保育團體及忽視農民面對的實際困境，當中提及包括袋熊在民居地底掘洞引致河岸侵蝕、乾旱期間袋鼠搶食牧草，以及雀鳥一夜之間摧毀果樹收成等現象。
+
+新州政府於 10 月回應議會調查時表示，現行發牌制度已為野生動物提供有力保障，當局亦已成立「生物多樣性及遺產監管局」以加強合規與透明度，並要求申請人提交更詳細證據，優先鼓勵採用非致命措施。此外，西澳政府正檢討《生物多樣性保育法》，而前維州政府亦曾承諾改革《野生動物法》。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[【五年過千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-native-wildlife-licence-to-kill-permits-wombats-kangaroos-report/av0wawwrd)｜授權：版權屬澳洲特別廣播服務公司（SBS）
+
+
+---
 ## [Woolworths 遭黑客入侵 1,400 萬顧客私隱恐外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-my-rewards-hack-scam/e1psmuzk8)
 
 *2026-12-05｜https://www.facebook.com/sbslanguage*
