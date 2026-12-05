@@ -3,8 +3,44 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-05 02:35 UTC
+- 最新文章時間：2026-12-05 03:02 UTC
 
+## [公共電視](https://cofacts.tw/article/lzkmRKIBEY7yIwhpwlI4)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+公共電視
+
+Public Television Service
+
+f即時新聞club
+
+報導何欣純選上普發5萬
+
+公視新聞:內容已更正
+
+相關人員已受懲處
+
+選前的何欣純:
+
+普發現金是我的政見之一
+
+結果選後就跳票喔
+
+> 原文出處：[公共電視](https://cofacts.tw/article/lzkmRKIBEY7yIwhpwlI4)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## [有夠扯‼️花蓮2投開票所驗票，投票數比領票數多一張！](https://cofacts.tw/article/urom8wgut9xu)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+有夠扯‼️花蓮2投開票所驗票，投票數比領票數多一張！
+
+> 原文出處：[有夠扯‼️花蓮2投開票所驗票，投票數比領票數多一張！](https://cofacts.tw/article/urom8wgut9xu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## [我們是  權璟資產管理有限公司  (two hearts)(two hearts)(two hearts)](https://cofacts.tw/article/36fi1x0amf1p7)
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
@@ -856,29 +892,3 @@ PS:請所有外聯人員到現場後 務必先聯繫相關負責人 煩請準時
 https://www.facebook.com/share/v/1RXjNCcJ5Q/
 
 > 原文出處：[https://www.facebook.com/share/v/1RXjNCcJ5Q/](https://cofacts.tw/article/3i48ri088abjb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [inline 通知:inline 系統近期遭外部網路攻擊，您的姓名、電話及部分訂位紀錄遭未經授權存取，對此我們深感抱歉。異常存取途徑已阻斷，其餘個資未受影響，服…](https://cofacts.tw/article/f9o2vmmblek0)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-inline 通知:inline 系統近期遭外部網路攻擊，您的姓名、電話及部分訂位紀錄遭未經授權存取，對此我們深感抱歉。異常存取途徑已阻斷，其餘個資未受影響，服務正常運作。如有可疑來電或訊息請撥165查證。詳情：https://inline.app/privacy/incident-11-25
-
-這個是真的還是假
-
-的訊息呢？
-
-請幫忙查證。
-
-> 原文出處：[inline 通知:inline 系統近期遭外部網路攻擊，您的姓名、電話及部分訂位紀錄遭未經授權存取，對此我們深感抱歉。異常存取途徑已阻斷，其餘個資未受影響，服…](https://cofacts.tw/article/f9o2vmmblek0)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [https://www.threads.com/share/BAUvH-lukd](https://cofacts.tw/article/j1y37ihiks8t)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BAUvH-lukd
-
-> 原文出處：[https://www.threads.com/share/BAUvH-lukd](https://cofacts.tw/article/j1y37ihiks8t)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
