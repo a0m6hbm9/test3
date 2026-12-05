@@ -161,7 +161,7 @@ CTBBF中華民國健美健身協會
 
 
 ---
-## `https://claude.ai/artifact/4C9y94SviBMPvP48ifQZ7t`
+## https://claude.ai/artifact/4C9y94SviBMPvP48ifQZ7t
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -171,7 +171,7 @@ https://claude.ai/artifact/4C9y94SviBMPvP48ifQZ7t
 
 
 ---
-## `https://www.facebook.com/share/r/1cqkYMMJTN/?mibextid=wwXIfr`
+## https://www.facebook.com/share/r/1cqkYMMJTN/?mibextid=wwXIfr
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -197,7 +197,7 @@ https://www.facebook.com/share/r/1cqkYMMJTN/?mibextid=wwXIfr
 
 
 ---
-## `https://www.facebook.com/share/v/1FTcAReFWY/?mibextid=wwXIfr`
+## https://www.facebook.com/share/v/1FTcAReFWY/?mibextid=wwXIfr
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -327,7 +327,7 @@ AI 科技廊帶
 
 
 ---
-## `https://geiwobao.top/9498580581?fbclid=IwdGRjcAWAzw9jbGNrBYDPBGV4dG4DYWVtAjExAHB…`
+## https://geiwobao.top/9498580581?fbclid=IwdGRjcAWAzw9jbGNrBYDPBGV4dG4DYWVtAjExAHB…
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -389,7 +389,7 @@ LINE → 設定 → 相簿 → 關閉「同意提供相簿項目資訊」。
 
 
 ---
-## `https://vt.tiktok.com/ZSsnkVXoA/`
+## https://vt.tiktok.com/ZSsnkVXoA/
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -481,7 +481,7 @@ https://vt.tiktok.com/ZSsnkVXoA/
 
 
 ---
-## `https://www.facebook.com/share/v/1CSQBp1qDp/`
+## https://www.facebook.com/share/v/1CSQBp1qDp/
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -705,7 +705,7 @@ iMessage
 
 
 ---
-## `https://www.facebook.com/share/r/1AC9hEDvoK/`
+## https://www.facebook.com/share/r/1AC9hEDvoK/
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -715,7 +715,7 @@ https://www.facebook.com/share/r/1AC9hEDvoK/
 
 
 ---
-## `https://www.threads.com/share/BBuJe8blIl`
+## https://www.threads.com/share/BBuJe8blIl
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -807,7 +807,7 @@ https://youtu.be/Qznc4_NJZ5Q?si=BoD6UAbErnRlaA6u
 
 
 ---
-## `https://www.facebook.com/share/v/18bscyggnc/`
+## https://www.facebook.com/share/v/18bscyggnc/
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -973,7 +973,7 @@ https://tmnewa.com/hEp052
 
 
 ---
-## `https://www.facebook.com/share/1A7r22SWDp/`
+## https://www.facebook.com/share/1A7r22SWDp/
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -1047,7 +1047,7 @@ f即時新聞club
 
 
 ---
-## `https://www.threads.com/share/BAUs6ZNeQD`
+## https://www.threads.com/share/BAUs6ZNeQD
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -1057,7 +1057,7 @@ https://www.threads.com/share/BAUs6ZNeQD
 
 
 ---
-## `https://proga.tw/?gad_source=1&gad_campaignid=24530958657&gclid=Cj0KCQiA5snYBhDC…`
+## https://proga.tw/?gad_source=1&gad_campaignid=24530958657&gclid=Cj0KCQiA5snYBhDC…
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
 
@@ -1077,7 +1077,7 @@ https://proga.tw/?gad_source=1&gad_campaignid=24530958657&gclid=Cj0KCQiA5snYBhDC
 
 
 ---
-## `https://youtube.com/shorts/BOyDwE6aLzU?si=mJVszzn6ytch8H1l`
+## https://youtube.com/shorts/BOyDwE6aLzU?si=mJVszzn6ytch8H1l
 
 *2026-12-04｜Cofacts 真的假的（社群查核資料）*
 
@@ -1133,7 +1133,7 @@ https://youtu.be/FAVfTW2Kmo4?si=ToxUf29nHJgsnzJ4
 
 
 ---
-## `https://www.threads.com/share/BAWwchrnJV`
+## https://www.threads.com/share/BAWwchrnJV
 
 *2026-12-04｜Cofacts 真的假的（社群查核資料）*
 
@@ -1143,7 +1143,7 @@ https://www.threads.com/share/BAWwchrnJV
 
 
 ---
-## `https://www.threads.com/share/_oEKadBFx`
+## https://www.threads.com/share/_oEKadBFx
 
 *2026-12-04｜Cofacts 真的假的（社群查核資料）*
 
@@ -1165,7 +1165,7 @@ https://www.facebook.com/share/1FLMtjg4tq/
 
 
 ---
-## `https://www.facebook.com/share/r/193K7Err2h/`
+## https://www.facebook.com/share/r/193K7Err2h/
 
 *2026-12-04｜Cofacts 真的假的（社群查核資料）*
 
