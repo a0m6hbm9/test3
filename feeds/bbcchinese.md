@@ -28,7 +28,9 @@
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -126,7 +128,7 @@
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 
@@ -204,6 +206,8 @@
 
 法官以13年監禁作為量刑起點，但由於黃之鋒認罪答辯及求情，將量刑起點下調三年，判處監禁10年刑期。該刑期中有2個月2日與「47人案」尚餘刑期同期執行。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
+
 > 原文出處：[黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴](https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC） and the public
 
 
@@ -277,6 +281,8 @@ Nvidia（輝達；英偉達）執行長黃仁勳在美國國會聽證會上，�
 他在婚外情曝光後曾辭去執行長一職，但離任僅11天便恢復原職。
 
 黃仁勳承認婚外情，向議員表示他與她有過性關係，但否認向她透露敏感資訊，也否認知道她是中國間諜。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
 
 被問及是否相信與黃樂有關聯的公司Megaspeed曾向中國企業轉移晶片時，黃仁勳回答：「根據我們的調查，我們沒有發現證據顯示這些指控屬實。」
 
@@ -562,7 +568,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 他向調查人員表示，自己特意選擇了一個沒有月台幕門的車站，並鎖定一名身高比自己矮的女性作為目標，因為她較不可能反抗。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 據當地傳媒報道，他向調查人員表示：「換作任何一名女人都可以。」
 
@@ -613,6 +619,10 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 黃仁勳與其他人於1993年創立該公司，最初目標是為個人電腦與電玩遊戲製造3D圖形晶片。
 
 但隨著時間推移，其高端微晶片——稱為圖形處理單元（GPUs）——在更多產業找到用途，從機器人到自駕車，公司也因此擴張。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
 
 2011年11月底，輝達市值為90億美元，但到2018年已攀升至1000億美元，2021年達到8000億美元。
 
@@ -769,6 +779,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 中國為此次申報提交的名錄更詳細說明了何謂中國菜，列出了大量地域性的烹調技法和飲食傳統，反映出中國多元社群的特色。
 
 其中包括製作山西風味月餅、西安湯包和蘭州牛肉麵的技藝，以及泥鰍捕、冬季捕魚和「徐州伏羊食俗」等飲食實踐。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fb718%2Flive%2F6f0f6c20-ee1d-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
@@ -1165,6 +1177,10 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 這些因素令英偉達在AI生態系統的多個層面都佔據核心地位。
 
 首先，英偉達通過外包晶片生產，無需投入大量資金興建自己的工廠，從而得以迅速擴張。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 它的大部分晶片都交由台灣晶片製造巨頭台積電生產。
 
@@ -2040,6 +2056,8 @@ BBC中文訪問仍在營業的酒吧老闆時，一些店主提到「白紙」�
 
 2015年1月，他出任環境保護部黨組書記，次月接任部長，接替他的清華校長空缺由中央任命邱勇填補。 該次任命曾引起輿論爭議 。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
+
 官方中共《人民日報》旗下雜誌《人民文摘》曾介紹，陳吉寧是一位水處理專家，曾先後介入過一些重大環境事件，包括2005年北京圓明園湖底防滲項目環評和2010年的 松花江化工原料污染 治理等。
 
 陳吉寧上任部長後兩天， 獨立記者柴靜的環保紀錄片《穹頂之下》問世 ，引起廣泛議論。陳吉寧稱自己看畢整部影片，並對柴靜表示敬佩，又稱「如果守法都做不到，何談環境保護」。
@@ -2899,8 +2917,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 為了了解母親的大腦發生了甚麼變化，卡莫娜和其他科學家把研究重點放在大腦中由「灰質」（grey matter）構成的區域。許多高階思考、學習和記憶功能都在這些區域進行。
 
 研究顯示，大腦這個重要部分似乎會在懷孕期間萎縮。例如，卡莫娜及其同事分析了127名初為人母的女性的大腦掃描影像，發現與資訊處理、情緒及同理心有關的腦區，其灰質體積縮小了約5%。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
 資訊處理能力突然下降，或許可以解釋為甚麼現在每當我需要深入思考時，都感覺像是試圖重新啟動一部從閣樓翻出來的老舊筆記型電腦。
 
