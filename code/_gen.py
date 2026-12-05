@@ -329,14 +329,22 @@ def _is_junk_image_url(src):
     return any(marker in s for marker in JUNK_IMAGE_MARKERS)
 
 
+def _img_src(el):
+    src = (el.get("src") or el.get("data-src") or el.get("data-url") or el.get("data-original") or "").strip()
+    if src and "${" in src:
+        src = re.sub(r"\\$\\{[^}]*\\}", "605", src)
+    if src.startswith("//"):
+        src = "https:" + src
+    return src
+
+
 def _clean_soup_for_content(soup):
     for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "iframe", "noscript", "button"]):
         tag.decompose()
     for tag in soup.select("[class*='googlesitekit'], [id*='googlesitekit']"):
         tag.decompose()
     for el in list(soup.find_all("img")):
-        src = (el.get("src") or el.get("data-src") or "")
-        if _is_junk_image_url(src):
+        if _is_junk_image_url(_img_src(el)):
             el.decompose()
     for el in list(soup.find_all(string=True)):
         if re.match(r"^\\w[\\w ]{0,30}:\\s*https?://\\S+$", str(el).strip()):
@@ -365,11 +373,9 @@ def _extract_content_html(soup):
     seen_srcs = set()
     for el in node.find_all(["p", "img"]):
         if getattr(el, "name", "") == "img":
-            src = (el.get("src") or el.get("data-src") or "").strip()
+            src = _img_src(el)
             if not src or src.startswith("data:") or src in seen_srcs:
                 continue
-            if src.startswith("//"):
-                src = "https:" + src
             if not src.startswith("http"):
                 continue
             seen_srcs.add(src)
@@ -391,11 +397,9 @@ def _extract_content_html(soup):
         for el in node.find_all(True):
             name = getattr(el, "name", "")
             if name == "img":
-                src = (el.get("src") or el.get("data-src") or "").strip()
+                src = _img_src(el)
                 if not src or src.startswith("data:") or src in seen_srcs:
                     continue
-                if src.startswith("//"):
-                    src = "https:" + src
                 if not src.startswith("http"):
                     continue
                 seen_srcs.add(src)
@@ -1169,11 +1173,9 @@ async def fetch_items(client):
             if node:
                 for el in node.find_all(["p", "img"]):
                     if getattr(el, "name", "") == "img":
-                        src = (el.get("src") or el.get("data-src") or "").strip()
+                        src = _img_src(el)
                         if not src or src.startswith("data:") or src in seen_srcs:
                             continue
-                        if src.startswith("//"):
-                            src = "https:" + src
                         if src.startswith("http"):
                             seen_srcs.add(src)
                             alt_txt = re.sub(r"[\\[\\]]", "", (el.get("alt") or "").strip())
