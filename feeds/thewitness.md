@@ -25,7 +25,7 @@
 
 延伸閱讀： 法律101｜甚麼是舉證責任？無罪推定？ 法律101｜刑事與民事訴訟
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-02-819x1024.png&q=75)
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-02-819x1024.png&q=75)
 
 在各類侵權行為中，疏忽 (Negligence) 是最普遍、最廣泛應用的訴因。日常生活中的交通意外、醫療、工傷事故等申索，絕大多數都涉及對方疏忽 。
 
@@ -43,11 +43,11 @@
 
 因果關係與損害：僱員須證明因缺乏適當設備（手推車不足應付該重量），才導致扭傷或重物翻倒受傷，且該受傷在法律上並非過於遙遠或不可預見。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-03-819x1024.png&q=75)
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-03-819x1024.png&q=75)
 
 就上述第一點，怎樣才算有「謹慎責任」？在許多傳統關係中，法律早已確立存在謹慎責任（例如司機對道路使用者、醫生對病人、僱主對僱員）。然而，在未有明確先例的情況下，法庭會遵循源自英國上議院案例 Caparo Industries Plc v Dickman 的三部曲測試，全面審視以下 三個問題：
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-04-819x1024.png&q=75)
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-04-819x1024.png&q=75)
 
 在商場、酒樓或店舖等處所跌倒受傷，除了疏忽原則外，亦受 《佔用人法律責任條例》(第314章) 規管。該條例制定法例，以代替普通法舊有規則，專門規管處所佔用人 (Occupier) 因處所狀況，或在處所進行的活動，而對訪客 (Visitor) 所負的責任 ( 第2(1)條 )。
 
@@ -57,7 +57,7 @@
 
 案例指出，佔用人是否違反謹慎責任， 取決於意外風險程度、防範成本及整體合理性 。佔用人並不需要防範「不可思議或極其不可能發生的風險」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-05-819x1024.png&q=75)
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-05-819x1024.png&q=75)
 
 在不少索償案件中，直接造成損害的是職員（例如巴士司機、或酒店員工），但原告人往往會同時，甚至直接向其僱主索償。這在法律上稱為「轉承責任」（Vicarious Liability）。
 
@@ -65,7 +65,7 @@
 
 簡言之，該原則要求法庭 宏觀審視 僱主的整體業務運作，並考慮有關損害 是否屬於僱主業務內在或特徵性的固有風險 （inherent or characteristic risk）。若員工在執行職務期間的未獲授權行為， 與其職務存在極為密切的關聯 ，以致由僱主承擔法律責任屬 公平與公正 ，僱主便須負上轉承責任。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-06-819x1024.png&q=75)
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-06-819x1024.png&q=75)
 
 侵權法並非單方面保障受害人，而是在於分配生活中的各類風險。一方面，法律透過施加「謹慎責任」，要求商戶、僱主及處所佔用人做足合理安全預防措施；另一方面，法律亦就此類申索制定「合理可預見性」、「緊密關係」，「公正及合理」等門檻，以免對有關方面施加過於沉重的防範負擔。
 
@@ -237,9 +237,9 @@
 
 蔡天鳳遭殺害碎屍案周五（4 日）審結，歷時 52 天。8 人陪審團一致裁定蔡的前家翁鄺球與前大伯鄺港傑謀殺罪成，並以 7：1 大比數裁定前夫鄺港智罪成，法官當庭判處 3 人終身監禁，而鄺球就阻埋屍罪判囚 7 年達法例上限。 蔡丈夫譚方駿與繼父蔡楚生聞判拭淚。暫委法官祁彥輝指，3 人「不止謀殺蔡天鳳，而是殘殺」，指鄺球無疑推動整件事，向他稱「考慮到你的年齡，你很大機會死於監獄，但大部分人都會說你罪有應得」。休庭後，遺屬與主控郭莎樂擁抱感謝，她回應自己只是履行職責，應感謝警方。 譚方駿在法院外指，「佢哋一家鄺家罪有應得，相信今次裁決令正義伸張」，又指「人不在情還在」，會繼續照顧 4 名小孩。蔡母張燕花指女兒「沉冤得雪」，感謝警方調查及社會關心。參與過調查的前警司鍾雅倫指正義得到彰顯，相信為蔡尋回公道。 Day51｜8人陪審團第一天退庭商議未有結果　官指示周五早上繼續
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0323_01_sq_03-copy-1024x715.jpg&q=75)
+![鄺港智 鄺港傑 鄺球（繪圖：@wongyukkkshan）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0323_01_sq_03-copy-1024x715.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0269_01_content_02-copy-2-1024x683.jpg&q=75)
+![蔡天鳳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0269_01_content_02-copy-2-1024x683.jpg&q=75)
 
 陪審團周四開始退庭惟第一天商議約 9 小時未有結果，周五早上開庭，暫委法官祁彥輝指陪審團提出問題，問及要判斷被告是否有計劃殺蔡時，是否僅限於控方案情所指、3 名被告都有參與的計劃？該計劃可否是控方未提及，例如僅涉及兩名被告參與？
 
@@ -255,11 +255,11 @@
 
 官又指，懷疑鄺球殺蔡與她擬出售加多利山豪宅單位是否相關，當時蔡希望賣樓，而蔡身亡後鄺球簽署的授權書便不再有效。他指，鄺球其實不用殺蔡，只需撤銷授權書，而屆時蔡或會展開法律程序。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-15-1024x682.png&q=75)
+![蔡天鳳案 證物](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-15-1024x682.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-14-1024x682.png&q=75)
+![蔡天鳳案 證物](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-14-1024x682.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-13-1024x682.png&q=75)
+![蔡天鳳案 證物](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-13-1024x682.png&q=75)
 
 官又指，在因蔡長女發燒而引發的爭執事件之前，蔡與鄺球已曾就孫兒的事發生爭執，相信蔡天鳳禁止他踏入加多利山單位或與孫兒見面，令鄺球非常生氣。而鄺球私下與孫兒見面，蔡亦感到非常生氣，這事對鄺球而言，屬「壓死駱駝的最後一根稻草」。
 
@@ -291,9 +291,9 @@
 
 官表示，智知道父兄計劃肢解蔡的屍體，本身不構成犯罪，但他為落實肢解計劃亦有實際行動，包括曾經與屍體同車、車輛抵達龍尾村屋外面，蔡的屍體被搬入單位時，智協助遮擋、掩護。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-01-1024x682.png&q=75)
+![郭莎樂](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-01-1024x682.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-16-1024x682.png&q=75)
+![戴偉奧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-16-1024x682.png&q=75)
 
 官強調，第二項控罪是關於蔡天鳳在死後，其屍體遭受怎樣的對待，在華人傳統文化中，遺體應獲尊重，反映了儒家思想的「事死如事生」 。
 
@@ -309,9 +309,9 @@
 
 宣判後，官下令將 3 被告帶走。智、球全程保持直視前方、面無表情，傑經常低頭，不時皺眉或抿唇。旁聽席的譚方駿聞判刑結果，頻頻點頭，隨後注視 3 被告被帶走。3 人被帶走後，蔡楚生俯身向前，在譚的耳邊輕聲交談，譚點頭回應。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-04-1024x682.png&q=75)
+![譚方駿 張燕花](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-04-1024x682.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-06-1024x682.png&q=75)
+![譚方駿 張燕花](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-06-1024x682.png&q=75)
 
 官隨後表示，想對蔡天鳳的家屬說幾句話，指蔡，「死於前夫一家手中，對她的家人而言是一場毀滅性的悲劇，更不幸的是，被告指示辯方律師在審訊中抹黑她、她的母親及她現任伴侶的人格，這無疑加深了家屬的痛苦，希望本案的判決結果，能為這宗案件帶來一定程度的撫平及解脫，儘管我知道，失去 Abby 的傷痛將會影響他們的餘生。」
 
@@ -339,7 +339,7 @@
 
 鍾接受傳媒訪問時又提及，起初警方掌握的證據薄弱，幸好鑑證人員在涉案七人車找到一滴血，憑此小小的證據得以扣查 3 人，最後成功找到龍尾村屋，否則案件結果可能不一樣。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-08-1024x682.png&q=75)
+![鍾雅倫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-08-1024x682.png&q=75)
 
 被告依次為鄺港傑（31 歲，司機）、鄺球（65 歲，退休人士）及鄺港智（28 歲，無業）。鄺港傑由大狀 Trevor Beel、劉奕勤、李宣儀代表；鄺球由大狀戴偉奧（Oliver Davies）及羅天祺代表；鄺港智由大狀安華暉（Andrew J. Raffell）、劉皚淇及鄧樂齊代表。
 
@@ -393,7 +393,7 @@
 
 警方國安處周四（3 日）在深水埗拘捕一名 58 歲女子，指她在保釋期間違反法院發出的「行動限制令」，分別在周二（1 日）及周四兩度進入限制令指明不得進入的地方，正被警方扣查。 警方指，該名女子於今年 9 月 30 日一度被捕，涉嫌於 8 月 31 日晚在太子站外干犯煽動罪。翻查資料，國安處在 9 月 30 日，曾就 8 月 31 日在太子站外的事件，拘捕一男一女。多間傳媒當日引述消息指，被捕女子為李盈姿。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-21-01-1024x682.png&q=75)
+![李盈姿](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-21-01-1024x682.png&q=75)
 
 警方國安處周四發稿指，今年 9 月 30 日在九龍採取執法行動，拘捕一名 58 歲本地女子，涉嫌於 8 月 31 日晚在港鐵太子站外干犯「出於煽動意圖作出具煽動意圖的作為」。該名女子其後獲准保釋，但須遵守法院發出的「行動限制令」，包括不得進入若干指名地區或地方。
 
@@ -421,7 +421,7 @@
 
 兩人周四由事務律師代表出庭，辯方指相關新證供在審訊期間一直存在，舊法律團隊知悉這些文件但沒有按蔡的指示呈堂，辯方接手後審閱過相關材料，認為材料與案有關聯。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-11-01-1024x682.jpeg&q=75)
+![蔡淑梅（左）及白偉雄（右）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-11-01-1024x682.jpeg&q=75)
 
 辯方亦確認，他現時代表兩名被告作出申請。法官指出，若辯方現要作出相關申請，他需要提供涉及的新證供以及準備書面陳詞，讓控方回應，又強調在此階段再提新證供，「而家時間係非常、非常、非常嘅遲啦」，但為確保司法公義，法庭仍會考慮其申請。
 

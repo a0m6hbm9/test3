@@ -11,7 +11,7 @@
 
 The string of lit firecrackers seen in the viral video did not cause the reported fire in Delhi. The footage was filmed in Bengaluru.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-1.png&q=75)
+![delhi fire title image](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-1.png&q=75)
 
 On Nov. 9, an X account said a massive fire had broken out in Sangam Vihar, Delhi, with huge flames and thick smoke.
 
@@ -33,7 +33,7 @@ During Diwali, people light diyas, dress in new clothes, share sweets, and set o
 
 We identified the location through a road sign visible in the background of the video at 0:01. The sign names the area as Jakkasandra Ward in Bengaluru.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-2-e1796228561990-761x1024.png&q=75)
+![roadsign says Jakkasandra which is in Karnataka](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-2-e1796228561990-761x1024.png&q=75)
 
 We located and examined a higher-quality version of the video (archived here ), and it showed a billboard advertising a hair transplant clinic.
 
@@ -41,7 +41,7 @@ Searching for its name, Elite Clinic, in Jakkasandra, with the keyword “hair t
 
 In the video, the man holds up a full string of lit firecrackers and twirls with it performatively. When he is nearly finished, he throws the remaining firecrackers on the ground. It sparks and appears to burn out without igniting anything visible in the footage.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-3-e1796229258816-1024x464.png&q=75)
+![shows video filmed in karnataka](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-3-e1796229258816-1024x464.png&q=75)
 
 Around the time the firecracker video went viral, other videos showing a building on fire in Sangam Vihar were also circulating.
 
@@ -49,7 +49,7 @@ We could not find any news coverage of the fire but managed to verify the locati
 
 According to one X post (archived here ), the fire broke out at a factory at about 10 p.m. on Diwali, Nov. 8.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-4-e1796229334918-1024x532.png&q=75)
+![fire in sangam vihar, north delhi](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F12%2F20261111_Delhi-Fire-4-e1796229334918-1024x532.png&q=75)
 
 One Instagram video , posted around 10 p.m. local time, identified the location as Sangam Vihar Gali No. 5, near Wazirabad-Burari in North Delhi (postal code 110084).
 
@@ -93,7 +93,7 @@ The viral clip takes his speech out of context. It shows only the opening of his
 
 In that opening, Nepali recalls his own past controversial statements and reflects on how his earlier social media remarks stirred anger online. The viral video omits that context and shows only the part where he repeated his past argument although the entire speech implies he no longer stands by it.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261116_JapanSpeech-2-1024x576.jpg&q=75)
+![A screenshot from the full speech video of Bimal Nepali on stage](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261116_JapanSpeech-2-1024x576.jpg&q=75)
 
 Annie Lab found Nepali’s complete speech (archived here ) on the YouTube channel of the International Education Center, the contest’s co-organizer.
 
@@ -163,7 +163,7 @@ It outlined visa application requirements for retirees, and advised applicants t
 
 The agency, 桂林光大国际旅游公司 (Guilin Guangda International Travel Company), appears on the consulate’s list of accredited travel agencies for visa application (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fcomparison-e1795073305370-300x119.png&q=75)
+![Xiaohongshu travel agency validity](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fcomparison-e1795073305370-300x119.png&q=75)
 
 The agency’s Xiaohongshu profile also displayed business credentials. By scanning a QR code on one of the certificates, Annie Lab verified through China’s National Enterprise Credit Information Publicity System that the company was registered and active.
 
@@ -333,7 +333,7 @@ The post received more than 9,900 likes and 2,800 reposts. Similar claims using 
 
 However, the two images are manipulated, with pork and ham digitally added to authentic photographs. Annie Lab traced them to images in two different articles (archived here , and here ) published by the travel website Blonde Voyage Nashville before the claims began circulating.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_2-1024x653.png&q=75)
+![The altered image (left), with a red square highlighting an inconsistent reflection, compared with the original photo (right).](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_2-1024x653.png&q=75)
 
 Annie Lab found the original photograph of the first shop, Marin Montagut , in a travel blog article published on Nov. 18, 2024, according to the page’s HTML code. The shop is located at 48 Rue Madame, 75006 Paris, France.
 
@@ -341,7 +341,7 @@ The matching camera angle, storefront displays, and window reflections indicate 
 
 In the altered version, the shop’s nameplate also appears to reflect hanging ham, although none is visible directly in front of it.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_3-1-1024x381.png&q=75)
+![Screenshot of the SynthID Detector result for the altered image, where SynthID was detected.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_3-1-1024x381.png&q=75)
 
 Google Deepmind’s SynthID Detector indicated that the image had been edited using Google AI.
 
@@ -349,11 +349,11 @@ SynthID watermarks embedded in AI-processed audio-visual content are imperceptib
 
 The second image shows Maison Brémond 1830 at 8 Cr du Commerce Saint-André in Paris . We found the original storefront photograph in another article on the same travel blog website, published on Jan. 3 this year.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_4-e1793773957926-1024x678.png&q=75)
+![The second altered image (left) compared with its original photo (right)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_4-e1793773957926-1024x678.png&q=75)
 
 The items displayed inside the shop are identical in both images, and the sign outside is in the same position and at the same angle. The original photograph does not show ham hanging outside.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2FScreenshot-2569-11-04-at-15.18.31-1024x381.png&q=75)
+![Screenshot of SynthID Detector result for the version found on Instagram, where SynthID was detected.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2FScreenshot-2569-11-04-at-15.18.31-1024x381.png&q=75)
 
 SynthID Detector returned an uncertain result for the second image downloaded from X. However, it detected a SynthID watermark in a less-compressed version of the same image we found on Instagram .
 
@@ -393,7 +393,7 @@ However, this claim is misleading.
 
 Annie Lab traced the footage to an anti-NATO, pro-Palestinian protest in Montreal on Nov. 22, 2024. Canada’s national daily, The Globe and Mail, published the same vido the next day, showing protesters setting off what appears to be red smoke bombs and smashing windows.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F21102026_Montreal-Demonstration-2-850x1024.png&q=75)
+![2024 montreal protest video clips](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F21102026_Montreal-Demonstration-2-850x1024.png&q=75)
 
 The protest took place during the 70th annual session of the NATO Parliamentary Assembly, held in downtown Montreal from Nov. 22 to 25, 2024. According to the NATO website , delegates discussed the war in Ukraine and global challenges to Euro-Atlantic security, among other issues.
 
@@ -441,13 +441,13 @@ The account owner confirmed to Annie Lab that the immersion ritual took place at
 
 We then geolocated the beach using Google Maps Street View . A distinctive circular structure in the background of the footage matches one visible on the beach in Street View imagery.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_2-1024x446.jpg&q=75)
+![Comparison between the video posted on X and Google Maps Street View imagery of Silver Beach](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_2-1024x446.jpg&q=75)
 
 Indian news outlet TV9 Tamil reported on Facebook (archived here ) that a Grand Vinayagar idol immersion took place at Silver Beach on Sept. 16.
 
 The Instagram account @villupuramkingdom posted another video from the event the same day (archived here ). The same background structures appear in both videos, indicating they were recorded at the same ceremony.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_3-1024x433.jpg&q=75)
+![Comparison between TV9 Tamil's Facebook video and @villupuramkingdom’s Instagram reel](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_3-1024x433.jpg&q=75)
 
 No available evidence supports the claim that Lake Ontario’s salmon will soon become extinct because of the practice.
 
@@ -477,7 +477,7 @@ Hindu communities in Canada celebrate Ganesh Chaturthi, often with festivals tha
 
 Ganesh Visarjan, the immersion ceremony that concludes the festival, is held at home or at designated public locations, including sites near Lake Ontario such as Toronto and Mississauga.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_4-1024x460.jpg&q=75)
+![Scenes from the Hindu Sabha Temple's idol immersion during this year's Ganpati Festival](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_4-1024x460.jpg&q=75)
 
 For example, the Hindu Sabha Temple in Brampton, Ontario, held its annual Ganpati Mahotsav from Sept. 14 to 20. Ganpati is another name for Ganesha.
 
@@ -521,7 +521,7 @@ DOJHAM’s dataset breaks down visa decisions by nationality from 2017 to Aug. 3
 
 Of those grants, 29,830 were short-stay visas and 8,276 were long-stay visas.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIreland-visa-1-e1791776591863-1024x639.png&q=75)
+![Ireland visa trends for Indian nationals](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIreland-visa-1-e1791776591863-1024x639.png&q=75)
 
 In an email to Annie Lab, DOJHAM said its visa team and Freedom of Information Unit treat the dataset as their “single source of truth” for administrative visa statistics.
 
@@ -585,11 +585,11 @@ The first scene (0:00 – 0:03) shows a fireball exploding behind a stone wall i
 
 A keyword search for that day’s clashes led to an ABC News video that includes a clip showing the same explosion at the same location from another angle.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_2.png&q=75)
+![Riots in Athens in 2025 by an X user and ABC news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_2.png&q=75)
 
 Annie Lab also found a Getty Images photo (archived here ) taken during the protest that shows a man who appears in the video’s third scene, wearing dark pants, a heavy black jacket with white stripes on the sleeves, and a black ski mask.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_3-1024x479.png&q=75)
+![Comparing between the viral protest video on X and the Getty Images of 2025](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_3-1024x479.png&q=75)
 
 The most recent protests Annie Lab found in Athens before the video was posted on X took place on Sept. 16.
 
@@ -597,7 +597,7 @@ According to the Greek outlet Millet News (archived here ), students and civil s
 
 Reuters published photographs of public-sector workers protesting against the constitutional revisions that day.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_4-e1791785134841.png&q=75)
+![Screeshot of Reuters' reporting for 2026 September 16 protest](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_4-e1791785134841.png&q=75)
 
 We found no news coverage of clashes of a similar scale around the time of the post.
 
@@ -703,7 +703,7 @@ Another video taken by Russian news agency Sputnik on Sept. 1 and a photo publis
 
 Annie Lab reviewed Egyptian news reporting and formal communication material discussing the visit, and they all referred to Xi with the full official title, “رئيس جمهورية الصين الشعبية (president of the People’s Republic of China).”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1-180x180.png&q=75)
+![Annie Lab Team icon](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1-180x180.png&q=75)
 
 > 原文出處：[Verified: Cairo billboard to welcome Xi Jinping initially omitted ‘People’s’ from China’s name | annie lab](https://annielab.org/2026/09/07/verified-cairo-billboard-to-welcome-xi-jinping-initially-omitted-peoples-from-chinas-name/)｜授權：CC BY-ND 4.0
 
@@ -935,9 +935,7 @@ The Ben Gurion Airport website is accessible only from Israeli or U.S. IP addres
 
 *2026-08-17*
 
-The original educational video shows elemental mercury reacting with aluminum metal. Neither is present in vaccines.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260804_mercuryinvaccine_cover.png&q=75)
+![The original educational video shows elemental mercury reacting with aluminum metal. Neither is present in vaccines.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260804_mercuryinvaccine_cover.png&q=75)
 
 In late July, Lewis Herms, a California gubernatorial candidate who r an with no party preference in the state’s June 2026 primary, claimed in a video that a reaction between liquid mercury and metallic aluminum can occur inside people after vaccination.
 
@@ -1131,7 +1129,7 @@ The ministry issues a certificate that includes information such as the microchi
 
 (Note: The pet microchip registration website is not accessible with IP addresses outside of Japan; Annie Lab linked to an archived version of the site on Wayback Machine as a reference.)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_4-e1786596855402-1024x465.png&q=75)
+![Cat ID-photo image from the original Instagram post contains digital watermarks indicating it was generated using OpenAI tools.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_4-e1786596855402-1024x465.png&q=75)
 
 The viral image originated from an Instagram post on July 24 by the Japanese account @kurumarerunogasuki, which documents the daily life of a kitten named Kurumi (くるみ) (archived here ). Kurumi’s coat color and pattern resemble those in the purported ID photo instruction.
 
@@ -1149,7 +1147,7 @@ The first category features a serious, forward-facing photo resembling a passpor
 
 A local cat-identification initiative by five distinct local municipalities of Amami Oshima island (奄美大島) in Kagoshima prefecture (鹿児島県) may have contributed to confusion over the claim.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_2.png&q=75)
+![Pet owners can choose one of the five colors for the card issued by local municipalities (Source: Amami city official website)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_2.png&q=75)
 
 The Maninchi (archived here ) reported that in April 2023, local authorities on the island of Amami-Oshima began issuing photo-bearing cat cards.
 
@@ -1157,7 +1155,7 @@ The program covers five sparsely populated municipalities on the island: the cit
 
 Meanwhile, in Kanagawa prefecture (神奈川県), digital photo pet ID cards were once issued in 2020 to promote the microchip program, but those ID cards were for social media sharing and not part of official documentation.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_3.png&q=75)
+![Sample of the Dog Citizen Card and Cat Citizen Card once issued in the Kanagawa prefecture for promotion (Source: SoraNews24)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_3.png&q=75)
 
 > 原文出處：[Viral cat photo ID guide is a meme, not a Japanese pet license requirement | annie lab](https://annielab.org/2026/08/13/viral-cat-photo-id-guide-is-a-meme-not-a-japanese-pet-license-requirement/)｜授權：CC BY-ND 4.0
 
@@ -1399,7 +1397,7 @@ However, as of this writing, Annie Lab has found no reports of a retaliatory str
 
 The video in the post consists of four clips that are presented as proof of an Iranian retaliatory strike against Ukraine, but none of the clips shows that.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260728_Ukraine-Iran_2.png&q=75)
+![Comparison Image of the first clip](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260728_Ukraine-Iran_2.png&q=75)
 
 The first clip, from 0:01 to 0:02, matches footage used in NBC News coverage of Iranian missile strikes in Dimona, Israel, on March 21.
 
@@ -2491,7 +2489,7 @@ Note : Perplexity’s Deep Research tool was used during the initial phase of th
 
 The viral video in multiple languages depicts replica-making, vegan shrimp molds, legit industrial shrimp processing, and stock footage for ads
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_1.png&q=75)
+![Thumbnail of the story](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_1.png&q=75)
 
 A widely circulating video on multiple platforms in many languages falsely claims that the footage shows factories in China manufacturing “fake” shrimps for human consumption.
 
@@ -2513,11 +2511,11 @@ The clips appearing at 0:01 and from 0:19 to 0:26 in the TikTok video show conte
 
 These clips depict how shrimp molds are made, which can be used to produce vegan foods such as konjac- or surimi-based products, as well as novelty items like shrimp-shaped biscuits, according to a promotional video (archived here ) uploaded by the same Douyin user.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_2.png&q=75)
+![A Douyin video (middle) similar to the viral video (left), and the title of another similar video (right) states that the molds can be used to make vegan shrimp](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_2.png&q=75)
 
 A faint watermark is visible at the end of the misleading clip (0:26), which is identical to a mold manufacturer’s company logo seen in their corporate videos (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_3.png&q=75)
+![The watermark in the viral video (left) is consistent with the watermarks on the other video posted by the mold manufacturer (right), which is their company logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_3.png&q=75)
 
 Other segments from 0:02 to 0:05 and 0:37 to 0:43 come from a Douyin account (archived here ) owned by a store specializing in custom food replicas.
 
@@ -2525,13 +2523,13 @@ Their videos show the creation of lifelike but inedible shrimp models, typically
 
 In the original videos (at 0:20, corresponding to 0:42 in the viral version), signage clearly identifies the products as “[food display] replica” but these indicators were removed in the viral version.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_4.png&q=75)
+![A ‘food replica’ sign seen in Douyin clip (right) has been removed from the TikTok version (left)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_4.png&q=75)
 
 Two other segments, from 0:12 to 0:18 and 0:27 to 0:37, also come from a video (archived here ) posted by the same account.
 
 This one depicts molds being made from real shrimp and filled with casting materials.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_5.png&q=75)
+![Overlaid text found in the original Douyin video (right) appeared to have been digitally removed in the misleading viral clip (left)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_5.png&q=75)
 
 Original Chinese titles explicitly state the items are inedible replicas, but this context is omitted in the misleading compilation.
 
@@ -2539,31 +2537,31 @@ A scene in the viral clip (from 0:44 to 0:45) shows shelled shrimps on a conveyo
 
 While Annie Lab did not find an exact match, a reverse image search indicates that what it shows is likely industrial freezing equipment commonly used in the seafood industry (see similar machines found on Douyin and a supplier’s website ; archived here and here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_6.png&q=75)
+![The machine seen in the viral video (left) is similar to the freezing machine in Douyin video (right)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_6.png&q=75)
 
 The segment from 0:45 to 0:47 is a horizontally flipped version of a Douyin video (archived here ) posted by a processed seafood company.
 
 The subtitles in the original promotional video, which were cropped out in the viral video, state that shrimp meat is sorted by workers before being put into a nitrogen freezer.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_7.png&q=75)
+![The viral video (left) is a flipped version of a PR video (right)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_7.png&q=75)
 
 Similarly, clips showing machinery and workers handling shrimp (from 0:05 to 0:07 and 0:47 to 0:48) match another promotional footage on Douyin (archived here ) posted by a company that sells food processing equipment.
 
 The video’s description says it shows a “shrimp meat quick freezer (虾仁速冻机)”.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_8.jpg&q=75)
+![Overlaid text found in the original Douyin video (right), indicating that it is a “shrimp meat quick freezer”, has been removed in the misleading viral clip (left)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_8.jpg&q=75)
 
 Some portions of the video, including packaged frozen shrimp and cooking scenes, appear to be generic or widely reused footage.
 
 The segment from 0:07 to 0:11 is taken from a Douyin video (archived here ) posted by a commercial account selling seafood, criticizing the quality of ordinary frozen shrimp meat in the market and promoting their own products.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_9.png&q=75)
+![The viral video (left) is likely sourced from the Douyin video (right)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_9.png&q=75)
 
 The four scenes from 0:48 to 0:52 show bags of frozen shrimps in a carton box or on display.
 
 These clips appear to have been circulating across multiple platforms and used as stock footage to advertise frozen shrimp products; for example, this Douyin video or this one (archived here and here ).
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_10.png&q=75)
+![The footage of shrimps packed in carton boxes (left) has repeatedly appeared in different product promotional videos (right)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_10.png&q=75)
 
 The cooked shrimp dishes seen from 0:54 to 0:59 come from different platforms ( here , here , here , and here ; archived here , here , here , and here ), except for a less-than-half-a-second clip that we were unable to locate.
 
@@ -2571,13 +2569,13 @@ The segment consists of advertising videos for frozen shrimp or black pepper, an
 
 Reverse image searches indicate these clips are also likely generic footage recycled on the internet, with some returning more than 25 results on Baidu.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_11.png&q=75)
+![The misleading viral clip (left) appears to have cropped away the overlaid text found in the original videos (right)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_11.png&q=75)
 
 The final scene (from 1:01 to 1:03), showing a man eating shrimp skewers, comes from a 2023 Douyin video (archived here ) promoting seafood products from Qingdao.
 
 The viral version mirrors (flips horizontally) the original clip.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_12.png&q=75)
+![The viral video (left) is obtained by mirroring the original video (right)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_12.png&q=75)
 
 While past reporting has documented cases of food fraud in China (see Global Times , SCMP , China Daily and People’s Daily ; archived here , here , here , and here ), including vendors injecting gelatin into shrimp to increase weight and improve appearance (fresher and plumper), Annie Lab found no credible reports or evidence of artificially manufactured shrimp being sold as real seafood.
 
@@ -2739,7 +2737,7 @@ Last November, Annie Lab investigated a viral claim about a “new law” requir
 
 经查，郑丽文当日到访南京市中山陵祭堂，距离石碑约两公里远，且石碑置于高柱上，访客正常情況下难以跟字样以齐平高度合照。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_1-1.png&q=75)
+![cover image](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260409_Taiwan-visit_1-1.png&q=75)
 
 中国国民党主席郑丽文应中共中央和总书记习近平邀请， 于4月7日率访问团到访中国大陆 ，开展为期6天的参访行程。
 
@@ -2965,7 +2963,7 @@ The creator labeled the post as AI-generated but did not clarify whether the vid
 
 Annie Lab contacted the creator for confirmation but received no response.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_4-1024x673.png&q=75)
+![Other suspected AI-generated videos from the same page](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_4-1024x673.png&q=75)
 
 Other suspected AI-generated videos related to the recent Iran crisis also appear on the same Facebook page, most carrying an AI tag.
 
@@ -2999,13 +2997,13 @@ A close examination of the footage reveals several visual errors typical of AI-c
 
 In one frame, the security camera timestamp at the top left shows “2026-02-20 21:08:35” and counts forward until it abruptly loops back to “30” after reaching “39.”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1)
+![AI Video, Description](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1)
 
 The blue license plate is another clue. It contains completely illegible and distorted characters.
 
 Generative AI models are known to often fail to produce consistent text or numbers.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260327_Car-Ceremony-copy-5.png&q=75)
+![Car licensee plate comparison.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260327_Car-Ceremony-copy-5.png&q=75)
 
 Another clear inconsistency is that despite the apparent explosion, the red firecrackers on the ground remain intact and perfectly arranged in a neat circle throughout the clip, rather than being consumed or scattered by the blast.
 
@@ -3019,7 +3017,7 @@ That uploader explicitly labeled the post as “AI-generated,” in compliance w
 
 All of the same user’s other video clips appear to be AI-generated and include the disclaimer.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed-3.png&q=75)
+![AI video label on Douyin.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed-3.png&q=75)
 
 We reached out to the Douyin account and asked what specific AI tools were used to create the footage. We will update this story when we hear from the creator.
 
@@ -3075,7 +3073,7 @@ Versions of the clip circulating on social media omit the original location tag 
 
 Previously debunked AI-generated videos resurfaced amid Iran-Israel tensions; Israel’s alert records show no strikes on nuclear research centers in recent weeks.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_Israel-Nuclear_1.jpg&q=75)
+![Debunked AI-generated videos resurfaced amid Iran-Israel tensions; alert records show no strikes on nuclear research centers](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_Israel-Nuclear_1.jpg&q=75)
 
 On March 2, 2026, a video posted on Douyin falsely claimed to show “a nuclear power plant in Israel has been destroyed,” with two clips showing an explosion in the distance in what appears to be a city.
 
