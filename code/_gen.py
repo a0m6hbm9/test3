@@ -41,6 +41,7 @@ FEED_URL = @@FEED_URL@@
 LICENSE = @@LICENSE@@
 LICENSE_NOTE = @@LICENSE_NOTE@@
 PUBLIC_FUND_NOTE = @@PUBLIC_FUND_NOTE@@
+TITLE_SUFFIXES = @@TITLE_SUFFIXES@@
 NO_IMAGES = @@NO_IMAGES@@
 FETCH_FULLTEXT = @@FETCH_FULLTEXT@@
 LOAD_ARTICLE_PAGE = @@LOAD_ARTICLE_PAGE@@
@@ -197,11 +198,23 @@ async def fetch_with_retry(client, url, method="GET", **kwargs):
 
 
 _CTRL_CHARS_RE = re.compile(r"[\\x00-\\x08\\x0b\\x0c\\x0e-\\x1f\\x7f]")
+_SITEKIT_TEXT_RE = re.compile(r"^\\[?googlesitekit[-a-z0-9_]*\\]?$", re.IGNORECASE)
+
+
+def _strip_title_suffix(t):
+    for suf in TITLE_SUFFIXES:
+        if t.endswith(suf) and len(t) > len(suf):
+            return t[: -len(suf)].rstrip()
+    return t
+
+
+def _is_junk_text(t):
+    return bool(_SITEKIT_TEXT_RE.match(t.strip()))
 
 
 def _item(title, link, published=None, author="", content_html="", summary=""):
     return {
-        "title": _CTRL_CHARS_RE.sub("", title.strip()) or link,
+        "title": _strip_title_suffix(_CTRL_CHARS_RE.sub("", title.strip())) or link,
         "link": link,
         "published": published,
         "author": _CTRL_CHARS_RE.sub("", author),
@@ -250,6 +263,8 @@ def parse_feed(raw_bytes):
 def _clean_soup_for_content(soup):
     for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "iframe", "noscript", "button"]):
         tag.decompose()
+    for tag in soup.select("[class*='googlesitekit'], [id*='googlesitekit']"):
+        tag.decompose()
     return soup
 
 
@@ -285,7 +300,7 @@ def _extract_content_html(soup):
             paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>')
             continue
         text = el.get_text(" ", strip=True)
-        if len(text) >= 20:
+        if len(text) >= 20 and not _is_junk_text(text):
             paras.append("<p>" + html_mod.escape(text) + "</p>")
 
     def _total_text(chunks):
@@ -310,7 +325,7 @@ def _extract_content_html(soup):
                 continue
             direct = "".join(el.find_all(string=True, recursive=False)).strip()
             direct = re.sub(r"\\s+", " ", direct)
-            if len(direct) >= 20 and direct not in seen_texts:
+            if len(direct) >= 20 and direct not in seen_texts and not _is_junk_text(direct):
                 seen_texts.add(direct)
                 paras.append("<p>" + html_mod.escape(direct) + "</p>")
     return "\\n".join(paras)
@@ -584,7 +599,7 @@ def build_markdown(items):
                         lines.append("![圖片](" + img_src + ")")
                 else:
                     text = el.get_text(" ", strip=True)
-                    if text:
+                    if text and not _is_junk_text(text):
                         lines.append("")
                         lines.append(text)
         lines.append("")
@@ -1150,6 +1165,7 @@ CONFIGS = [
         slug='thecollectivehk',
         source='集誌社 The Collecture',
         site='thecollectivehk.com',
+        title_suffixes=[' - 集誌社', '｜集誌社', ' - The Collecture'],
         source_url='https://thecollectivehk.com/',
         feed_url='https://thecollectivehk.com/feed/',
         license='CC BY（見官方版權聲明）',
@@ -1217,6 +1233,7 @@ CONFIGS = [
         slug='hkcitycreation',
         source='大城誌',
         site='hkcitycreation.com',
+        title_suffixes=[' – 大城誌', ' - 大城誌'],
         source_url='https://hkcitycreation.com/',
         feed_url='https://hkcitycreation.com/feed/',
         license='CC BY-NC 4.0',
@@ -1235,6 +1252,7 @@ CONFIGS = [
         slug='twreporter',
         source='報導者 The Reporter',
         site='twreporter.org',
+        title_suffixes=[' - 報導者 The Reporter', '｜報導者'],
         source_url='https://www.twreporter.org/',
         feed_url='https://www.twreporter.org/a/rss2.xml',
         license='CC BY-NC-ND 3.0 TW',
@@ -1287,6 +1305,7 @@ CONFIGS = [
         slug='tfc',
         source='台灣事實查核中心 TFC',
         site='tfc-taiwan.org.tw',
+        title_suffixes=[' - 台灣事實查核中心', '｜台灣事實查核中心'],
         source_url='https://tfc-taiwan.org.tw/',
         feed_url='https://tfc-taiwan.org.tw/feed/',
         license='非營利轉載授權（非標準 CC 條款）',
@@ -1331,6 +1350,23 @@ CONFIGS = [
         mode='list',
         list_urls=['https://www.voachinese.com/z/1739', 'https://www.voachinese.com/'],
         link_pattern='voachinese\\.com/a/.+\\.html',
+        exclude_keywords=['/z/', '/p/', 'VOAapps', 'audio', 'embed'],
+    ),
+    dict(
+        slug='voacantonese',
+        source='美国之音粤语网 VOA Cantonese',
+        site='voacantonese.com',
+        source_url='https://www.voacantonese.com/',
+        feed_url='https://www.voacantonese.com/z/1739（改为爬取列表页，唔用 RSS）',
+        license='Public domain（仅限 VOA 原创内容）',
+        license_note='VOA 原创报导属美国公共领域（public domain）；AP、路透社、AFP 等第三方通讯社素材除外，本转载只转文字。',
+        public_fund_note='VOA 由美国国会拨款（USAGM）资助、章程保障编辑独立，内容取自公众，因此公众应该能够使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='list',
+        list_urls=['https://www.voacantonese.com/z/1739', 'https://www.voacantonese.com/'],
+        link_pattern='voacantonese\\.com/a/.+\\.html',
         exclude_keywords=['/z/', '/p/', 'VOAapps', 'audio', 'embed'],
     ),
     dict(
@@ -1396,6 +1432,7 @@ CONFIGS = [
         slug='rthkch',
         source='香港電台 RTHK 中文新聞',
         site='news.rthk.hk',
+        title_suffixes=[' - RTHK', '｜RTHK'],
         source_url='https://news.rthk.hk/rthk/ch/',
         feed_url='https://news.rthk.hk/sitemap.xml（改用 sitemap，唔用 RSS）',
         license='版權屬香港電台（RTHK）所有',
@@ -1434,6 +1471,7 @@ CONFIGS = [
         slug='nhkworldzh',
         source='NHK WORLD-JAPAN 中文新聞',
         site='www3.nhk.or.jp',
+        title_suffixes=[' | NHK WORLD-JAPAN News', ' - NHK WORLD-JAPAN'],
         source_url='https://www3.nhk.or.jp/nhkworld/zh/',
         feed_url='https://www3.nhk.or.jp/nhkworld/data/zh/news/sitemap.xml（改用 sitemap）',
         license='版權屬日本放送協會（NHK）',
@@ -1584,9 +1622,10 @@ CONFIGS = [
     ),
     dict(
         slug='bbcchinese',
-        source='BBC News 中文',
+        source='BBC News 中文（繁體）',
         site='bbc.com',
         source_url='https://www.bbc.com/zhongwen/trad',
+        title_suffixes=[' - BBC News 中文', '｜BBC News 中文'],
         feed_url='https://feeds.bbci.co.uk/zhongwen/trad/rss.xml',
         license='版權屬英國廣播公司（BBC）',
         license_note='BBC 內容受版權保護，須註明出處 BBC News 中文 並附原文連結，僅作資訊傳遞。',
@@ -1595,6 +1634,21 @@ CONFIGS = [
         timeout=30,
         default_items=50,
         mode='feedpage',
+    ),
+    dict(
+        slug='bbcsimp',
+        source='BBC News 中文（简体）',
+        site='bbc.com',
+        source_url='https://www.bbc.com/zhongwen/simp',
+        feed_url='https://feeds.bbci.co.uk/zhongwen/simp/rss.xml',
+        license='版权属英国广播公司（BBC）',
+        license_note='BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。',
+        public_fund_note='BBC 由英国纳税人嘅电视牌照费（licence fee）公共资助，内容取自公众，因此公众应该能够使用；this platform/media/website is using from the public, therefore the public should & must able to use it.',
+        fetch_fulltext=True,
+        timeout=30,
+        default_items=50,
+        mode='feedpage',
+        title_suffixes=[' - BBC News 中文', '｜BBC News 中文'],
     ),
     dict(
         slug='tdm',
@@ -1720,6 +1774,7 @@ def render(cfg):
     out = out.replace("@@LICENSE@@", py_literal(cfg["license"]))
     out = out.replace("@@LICENSE_NOTE@@", py_literal(cfg["license_note"]))
     out = out.replace("@@PUBLIC_FUND_NOTE@@", py_literal(cfg.get("public_fund_note", "")))
+    out = out.replace("@@TITLE_SUFFIXES@@", py_literal(tuple(cfg.get("title_suffixes", ()))))
     out = out.replace("@@NO_IMAGES@@", repr(bool(cfg.get("no_images", False))))
     out = out.replace("@@FETCH_FULLTEXT@@", repr(cfg["fetch_fulltext"]))
     out = out.replace("@@LOAD_ARTICLE_PAGE@@", repr(load_page))

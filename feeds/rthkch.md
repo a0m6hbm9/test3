@@ -6,7 +6,7 @@
 - 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
 - 最新文章時間：2026-12-05 03:13 UTC
 
-## [維園年宵市場攤位公開競投　快餐攤位檔主稱位置理想對銷情有信心 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872999-20261007.htm)
+## [維園年宵市場攤位公開競投　快餐攤位檔主稱位置理想對銷情有信心](https://news.rthk.hk/rthk/ch/component/k2/1872999-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -58,11 +58,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[維園年宵市場攤位公開競投　快餐攤位檔主稱位置理想對銷情有信心 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872999-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[維園年宵市場攤位公開競投　快餐攤位檔主稱位置理想對銷情有信心](https://news.rthk.hk/rthk/ch/component/k2/1872999-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [台股初段向下 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862999-20260721.htm)
+## [台股初段向下](https://news.rthk.hk/rthk/ch/component/k2/1862999-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -108,11 +108,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[台股初段向下 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862999-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[台股初段向下](https://news.rthk.hk/rthk/ch/component/k2/1862999-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [皇崗口岸開通在即　運輸署公布交通安排並制訂應變方案 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872998-20261007.htm)
+## [皇崗口岸開通在即　運輸署公布交通安排並制訂應變方案](https://news.rthk.hk/rthk/ch/component/k2/1872998-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -158,11 +158,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[皇崗口岸開通在即　運輸署公布交通安排並制訂應變方案 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872998-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[皇崗口岸開通在即　運輸署公布交通安排並制訂應變方案](https://news.rthk.hk/rthk/ch/component/k2/1872998-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [朝俄外長舉行第三次戰略對話　稱堅定不移加快推動各領域合作發展 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862998-20260721.htm)
+## [朝俄外長舉行第三次戰略對話　稱堅定不移加快推動各領域合作發展](https://news.rthk.hk/rthk/ch/component/k2/1862998-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -210,11 +210,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[朝俄外長舉行第三次戰略對話　稱堅定不移加快推動各領域合作發展 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862998-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[朝俄外長舉行第三次戰略對話　稱堅定不移加快推動各領域合作發展](https://news.rthk.hk/rthk/ch/component/k2/1862998-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [控煙酒辦就管有另類吸煙產品於金鐘執法　向違例者發定額罰款通知 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852998-20260430.htm)
+## [控煙酒辦就管有另類吸煙產品於金鐘執法　向違例者發定額罰款通知](https://news.rthk.hk/rthk/ch/component/k2/1852998-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -260,11 +260,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[控煙酒辦就管有另類吸煙產品於金鐘執法　向違例者發定額罰款通知 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852998-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[控煙酒辦就管有另類吸煙產品於金鐘執法　向違例者發定額罰款通知](https://news.rthk.hk/rthk/ch/component/k2/1852998-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [歐委會提出對俄羅斯新一輪制裁　擬對俄原油實施全面海上服務禁令 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842998-20260207.htm)
+## [歐委會提出對俄羅斯新一輪制裁　擬對俄原油實施全面海上服務禁令](https://news.rthk.hk/rthk/ch/component/k2/1842998-20260207.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -312,11 +312,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[歐委會提出對俄羅斯新一輪制裁　擬對俄原油實施全面海上服務禁令 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842998-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[歐委會提出對俄羅斯新一輪制裁　擬對俄原油實施全面海上服務禁令](https://news.rthk.hk/rthk/ch/component/k2/1842998-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [特朗普宣佈馬里蘭州建廠製造潛艇 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872997-20261007.htm)
+## [特朗普宣佈馬里蘭州建廠製造潛艇](https://news.rthk.hk/rthk/ch/component/k2/1872997-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -362,11 +362,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[特朗普宣佈馬里蘭州建廠製造潛艇 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872997-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[特朗普宣佈馬里蘭州建廠製造潛艇](https://news.rthk.hk/rthk/ch/component/k2/1872997-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [《環看天下》：貝安德接任英國首相    內政外交方針備受關注 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862997-20260721.htm)
+## [《環看天下》：貝安德接任英國首相    內政外交方針備受關注](https://news.rthk.hk/rthk/ch/component/k2/1862997-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -414,11 +414,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[《環看天下》：貝安德接任英國首相    內政外交方針備受關注 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862997-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[《環看天下》：貝安德接任英國首相    內政外交方針備受關注](https://news.rthk.hk/rthk/ch/component/k2/1862997-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [熱帶氣旋西望洋在菲律賓造成至少8人死亡 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842997-20260207.htm)
+## [熱帶氣旋西望洋在菲律賓造成至少8人死亡](https://news.rthk.hk/rthk/ch/component/k2/1842997-20260207.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -464,11 +464,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[熱帶氣旋西望洋在菲律賓造成至少8人死亡 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842997-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[熱帶氣旋西望洋在菲律賓造成至少8人死亡](https://news.rthk.hk/rthk/ch/component/k2/1842997-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [許正宇：政府正與倫敦金銀市場協會探討落實在合格交割標準上合作 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872996-20261007.htm)
+## [許正宇：政府正與倫敦金銀市場協會探討落實在合格交割標準上合作](https://news.rthk.hk/rthk/ch/component/k2/1872996-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -510,11 +510,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[許正宇：政府正與倫敦金銀市場協會探討落實在合格交割標準上合作 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872996-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[許正宇：政府正與倫敦金銀市場協會探討落實在合格交割標準上合作](https://news.rthk.hk/rthk/ch/component/k2/1872996-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [天文台︰料未來兩三小時本港部分地區雨勢較大及有狂風雷暴 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862996-20260721.htm)
+## [天文台︰料未來兩三小時本港部分地區雨勢較大及有狂風雷暴](https://news.rthk.hk/rthk/ch/component/k2/1862996-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -560,11 +560,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[天文台︰料未來兩三小時本港部分地區雨勢較大及有狂風雷暴 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862996-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[天文台︰料未來兩三小時本港部分地區雨勢較大及有狂風雷暴](https://news.rthk.hk/rthk/ch/component/k2/1862996-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [日股半日跌1% - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852996-20260430.htm)
+## [日股半日跌1%](https://news.rthk.hk/rthk/ch/component/k2/1852996-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -610,11 +610,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[日股半日跌1% - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852996-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[日股半日跌1%](https://news.rthk.hk/rthk/ch/component/k2/1852996-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [美國宣布對與伊朗石油貿易相關實體和運油輪實施制裁 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842996-20260207.htm)
+## [美國宣布對與伊朗石油貿易相關實體和運油輪實施制裁](https://news.rthk.hk/rthk/ch/component/k2/1842996-20260207.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -662,11 +662,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[美國宣布對與伊朗石油貿易相關實體和運油輪實施制裁 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842996-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[美國宣布對與伊朗石油貿易相關實體和運油輪實施制裁](https://news.rthk.hk/rthk/ch/component/k2/1842996-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [韓股初段變動不大 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862995-20260721.htm)
+## [韓股初段變動不大](https://news.rthk.hk/rthk/ch/component/k2/1862995-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -712,11 +712,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[韓股初段變動不大 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862995-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[韓股初段變動不大](https://news.rthk.hk/rthk/ch/component/k2/1862995-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [新一期居屋、綠置居及「白居二」今日起接受申請 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852995-20260430.htm)
+## [新一期居屋、綠置居及「白居二」今日起接受申請](https://news.rthk.hk/rthk/ch/component/k2/1852995-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -762,11 +762,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[新一期居屋、綠置居及「白居二」今日起接受申請 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852995-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[新一期居屋、綠置居及「白居二」今日起接受申請](https://news.rthk.hk/rthk/ch/component/k2/1852995-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [美卿稱新削減戰略武器條約到期後需全新條約　俄外長冀與美國對話 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842995-20260207.htm)
+## [美卿稱新削減戰略武器條約到期後需全新條約　俄外長冀與美國對話](https://news.rthk.hk/rthk/ch/component/k2/1842995-20260207.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -814,11 +814,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[美卿稱新削減戰略武器條約到期後需全新條約　俄外長冀與美國對話 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842995-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[美卿稱新削減戰略武器條約到期後需全新條約　俄外長冀與美國對話](https://news.rthk.hk/rthk/ch/component/k2/1842995-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [恒指下午初段跌逾100點 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872994-20261007.htm)
+## [恒指下午初段跌逾100點](https://news.rthk.hk/rthk/ch/component/k2/1872994-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -864,11 +864,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[恒指下午初段跌逾100點 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872994-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[恒指下午初段跌逾100點](https://news.rthk.hk/rthk/ch/component/k2/1872994-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [日股初段反彈逾200點 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862994-20260721.htm)
+## [日股初段反彈逾200點](https://news.rthk.hk/rthk/ch/component/k2/1862994-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -914,11 +914,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[日股初段反彈逾200點 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862994-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[日股初段反彈逾200點](https://news.rthk.hk/rthk/ch/component/k2/1862994-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [調查：內地4月新接訂單創近5年來第2高增速 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852994-20260430.htm)
+## [調查：內地4月新接訂單創近5年來第2高增速](https://news.rthk.hk/rthk/ch/component/k2/1852994-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -966,11 +966,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[調查：內地4月新接訂單創近5年來第2高增速 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852994-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[調查：內地4月新接訂單創近5年來第2高增速](https://news.rthk.hk/rthk/ch/component/k2/1852994-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [丘應樺召見巴拿馬駐港總領事　表達對港口裁決強烈不滿和反對 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842994-20260207.htm)
+## [丘應樺召見巴拿馬駐港總領事　表達對港口裁決強烈不滿和反對](https://news.rthk.hk/rthk/ch/component/k2/1842994-20260207.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1018,11 +1018,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[丘應樺召見巴拿馬駐港總領事　表達對港口裁決強烈不滿和反對 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842994-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[丘應樺召見巴拿馬駐港總領事　表達對港口裁決強烈不滿和反對](https://news.rthk.hk/rthk/ch/component/k2/1842994-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [議政四方｜姚銘冀政府增北都區內人均居住面積 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872993-20261007.htm)
+## [議政四方｜姚銘冀政府增北都區內人均居住面積](https://news.rthk.hk/rthk/ch/component/k2/1872993-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1068,11 +1068,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[議政四方｜姚銘冀政府增北都區內人均居住面積 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872993-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[議政四方｜姚銘冀政府增北都區內人均居住面積](https://news.rthk.hk/rthk/ch/component/k2/1872993-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [西班牙球員馬德里舉行勝利巡遊　民眾歡呼慶祝 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862993-20260721.htm)
+## [西班牙球員馬德里舉行勝利巡遊　民眾歡呼慶祝](https://news.rthk.hk/rthk/ch/component/k2/1862993-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1118,11 +1118,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[西班牙球員馬德里舉行勝利巡遊　民眾歡呼慶祝 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862993-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[西班牙球員馬德里舉行勝利巡遊　民眾歡呼慶祝](https://news.rthk.hk/rthk/ch/component/k2/1862993-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [石油分銷公司稱須向政府交報告確保客戶柴油只在本地使用 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852993-20260430.htm)
+## [石油分銷公司稱須向政府交報告確保客戶柴油只在本地使用](https://news.rthk.hk/rthk/ch/component/k2/1852993-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1168,11 +1168,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[石油分銷公司稱須向政府交報告確保客戶柴油只在本地使用 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852993-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[石油分銷公司稱須向政府交報告確保客戶柴油只在本地使用](https://news.rthk.hk/rthk/ch/component/k2/1852993-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [伊朗外長稱伊美談判開局良好　雙方就繼續談判達成共識 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842993-20260207.htm)
+## [伊朗外長稱伊美談判開局良好　雙方就繼續談判達成共識](https://news.rthk.hk/rthk/ch/component/k2/1842993-20260207.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1220,11 +1220,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[伊朗外長稱伊美談判開局良好　雙方就繼續談判達成共識 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842993-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[伊朗外長稱伊美談判開局良好　雙方就繼續談判達成共識](https://news.rthk.hk/rthk/ch/component/k2/1842993-20260207.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [4名男女涉偽造出糧紀錄及文件騙7000萬元按揭貸款被捕 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872992-20261007.htm)
+## [4名男女涉偽造出糧紀錄及文件騙7000萬元按揭貸款被捕](https://news.rthk.hk/rthk/ch/component/k2/1872992-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1270,11 +1270,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[4名男女涉偽造出糧紀錄及文件騙7000萬元按揭貸款被捕 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872992-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[4名男女涉偽造出糧紀錄及文件騙7000萬元按揭貸款被捕](https://news.rthk.hk/rthk/ch/component/k2/1872992-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [美軍對伊朗發動新一輪打擊　稱進一步削弱伊朗襲擊商船軍事能力 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862992-20260721.htm)
+## [美軍對伊朗發動新一輪打擊　稱進一步削弱伊朗襲擊商船軍事能力](https://news.rthk.hk/rthk/ch/component/k2/1862992-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1322,11 +1322,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[美軍對伊朗發動新一輪打擊　稱進一步削弱伊朗襲擊商船軍事能力 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862992-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[美軍對伊朗發動新一輪打擊　稱進一步削弱伊朗襲擊商船軍事能力](https://news.rthk.hk/rthk/ch/component/k2/1862992-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [美國國防部稱伊朗戰事支出達250億美元　赫格塞思接受國會質詢 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852992-20260430.htm)
+## [美國國防部稱伊朗戰事支出達250億美元　赫格塞思接受國會質詢](https://news.rthk.hk/rthk/ch/component/k2/1852992-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1374,11 +1374,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[美國國防部稱伊朗戰事支出達250億美元　赫格塞思接受國會質詢 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852992-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[美國國防部稱伊朗戰事支出達250億美元　赫格塞思接受國會質詢](https://news.rthk.hk/rthk/ch/component/k2/1852992-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [長沙灣火警疑涉非法燃油轉注活動　消防處將向有關人士提檢控 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842992-20260206.htm)
+## [長沙灣火警疑涉非法燃油轉注活動　消防處將向有關人士提檢控](https://news.rthk.hk/rthk/ch/component/k2/1842992-20260206.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1426,11 +1426,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[長沙灣火警疑涉非法燃油轉注活動　消防處將向有關人士提檢控 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842992-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[長沙灣火警疑涉非法燃油轉注活動　消防處將向有關人士提檢控](https://news.rthk.hk/rthk/ch/component/k2/1842992-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [港股ADR個別發展　滙控跌近2% - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862991-20260721.htm)
+## [港股ADR個別發展　滙控跌近2%](https://news.rthk.hk/rthk/ch/component/k2/1862991-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1476,11 +1476,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[港股ADR個別發展　滙控跌近2% - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862991-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[港股ADR個別發展　滙控跌近2%](https://news.rthk.hk/rthk/ch/component/k2/1862991-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [內地4月官方製造業PMI微跌至50.3　購進及出廠價徘徊高位 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852991-20260430.htm)
+## [內地4月官方製造業PMI微跌至50.3　購進及出廠價徘徊高位](https://news.rthk.hk/rthk/ch/component/k2/1852991-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1534,11 +1534,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[內地4月官方製造業PMI微跌至50.3　購進及出廠價徘徊高位 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852991-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[內地4月官方製造業PMI微跌至50.3　購進及出廠價徘徊高位](https://news.rthk.hk/rthk/ch/component/k2/1852991-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [美國密歇根大學2月消費者信心指數初值勝預期 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842991-20260206.htm)
+## [美國密歇根大學2月消費者信心指數初值勝預期](https://news.rthk.hk/rthk/ch/component/k2/1842991-20260206.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1586,11 +1586,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[美國密歇根大學2月消費者信心指數初值勝預期 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842991-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[美國密歇根大學2月消費者信心指數初值勝預期](https://news.rthk.hk/rthk/ch/component/k2/1842991-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [議政四方｜李浩然倡《五年規劃》下  財政配套需改變 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872990-20261007.htm)
+## [議政四方｜李浩然倡《五年規劃》下  財政配套需改變](https://news.rthk.hk/rthk/ch/component/k2/1872990-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1636,11 +1636,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[議政四方｜李浩然倡《五年規劃》下  財政配套需改變 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872990-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[議政四方｜李浩然倡《五年規劃》下  財政配套需改變](https://news.rthk.hk/rthk/ch/component/k2/1872990-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [美國將對加拿大特定商品加徵關稅　措施30日後生效 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862990-20260721.htm)
+## [美國將對加拿大特定商品加徵關稅　措施30日後生效](https://news.rthk.hk/rthk/ch/component/k2/1862990-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1688,11 +1688,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[美國將對加拿大特定商品加徵關稅　措施30日後生效 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862990-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[美國將對加拿大特定商品加徵關稅　措施30日後生效](https://news.rthk.hk/rthk/ch/component/k2/1862990-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [人行進行1262億元人民幣逆回購操作 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852990-20260430.htm)
+## [人行進行1262億元人民幣逆回購操作](https://news.rthk.hk/rthk/ch/component/k2/1852990-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1738,11 +1738,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[人行進行1262億元人民幣逆回購操作 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852990-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[人行進行1262億元人民幣逆回購操作](https://news.rthk.hk/rthk/ch/component/k2/1852990-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [瀾起科技超額認購逾706倍　一手中籤率5% - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842990-20260206.htm)
+## [瀾起科技超額認購逾706倍　一手中籤率5%](https://news.rthk.hk/rthk/ch/component/k2/1842990-20260206.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1790,11 +1790,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[瀾起科技超額認購逾706倍　一手中籤率5% - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842990-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[瀾起科技超額認購逾706倍　一手中籤率5%](https://news.rthk.hk/rthk/ch/component/k2/1842990-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [國慶長假期間內地多地樓市表現良好 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872989-20261007.htm)
+## [國慶長假期間內地多地樓市表現良好](https://news.rthk.hk/rthk/ch/component/k2/1872989-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1840,11 +1840,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[國慶長假期間內地多地樓市表現良好 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872989-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[國慶長假期間內地多地樓市表現良好](https://news.rthk.hk/rthk/ch/component/k2/1872989-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [英鎊先升後回　貝安德成為英國新首相 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862989-20260721.htm)
+## [英鎊先升後回　貝安德成為英國新首相](https://news.rthk.hk/rthk/ch/component/k2/1862989-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1890,11 +1890,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[英鎊先升後回　貝安德成為英國新首相 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862989-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[英鎊先升後回　貝安德成為英國新首相](https://news.rthk.hk/rthk/ch/component/k2/1862989-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [滬深股市初段個別發展　創業板指數升約0.6% - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852989-20260430.htm)
+## [滬深股市初段個別發展　創業板指數升約0.6%](https://news.rthk.hk/rthk/ch/component/k2/1852989-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1942,11 +1942,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[滬深股市初段個別發展　創業板指數升約0.6% - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852989-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[滬深股市初段個別發展　創業板指數升約0.6%](https://news.rthk.hk/rthk/ch/component/k2/1852989-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [食環署繼續跟進進食生蠔食物中毒個案及加強巡查食物業處所 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842989-20260206.htm)
+## [食環署繼續跟進進食生蠔食物中毒個案及加強巡查食物業處所](https://news.rthk.hk/rthk/ch/component/k2/1842989-20260206.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -1994,11 +1994,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[食環署繼續跟進進食生蠔食物中毒個案及加強巡查食物業處所 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842989-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[食環署繼續跟進進食生蠔食物中毒個案及加強巡查食物業處所](https://news.rthk.hk/rthk/ch/component/k2/1842989-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [美國會稱對伊戰事損失81架軍機　包括12架F-15戰機 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872988-20261007.htm)
+## [美國會稱對伊戰事損失81架軍機　包括12架F-15戰機](https://news.rthk.hk/rthk/ch/component/k2/1872988-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -2044,11 +2044,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[美國會稱對伊戰事損失81架軍機　包括12架F-15戰機 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872988-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[美國會稱對伊戰事損失81架軍機　包括12架F-15戰機](https://news.rthk.hk/rthk/ch/component/k2/1872988-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [金價偏軟　現貨金跌至4010美元以下 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862988-20260721.htm)
+## [金價偏軟　現貨金跌至4010美元以下](https://news.rthk.hk/rthk/ch/component/k2/1862988-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -2094,11 +2094,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[金價偏軟　現貨金跌至4010美元以下 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862988-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[金價偏軟　現貨金跌至4010美元以下](https://news.rthk.hk/rthk/ch/component/k2/1862988-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [恒指低開103點　友邦績後升近2% - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852988-20260430.htm)
+## [恒指低開103點　友邦績後升近2%](https://news.rthk.hk/rthk/ch/component/k2/1852988-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -2144,11 +2144,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[恒指低開103點　友邦績後升近2% - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852988-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[恒指低開103點　友邦績後升近2%](https://news.rthk.hk/rthk/ch/component/k2/1852988-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [美股三大指數初段升逾1%　道指升逾700點 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842988-20260206.htm)
+## [美股三大指數初段升逾1%　道指升逾700點](https://news.rthk.hk/rthk/ch/component/k2/1842988-20260206.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -2196,11 +2196,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[美股三大指數初段升逾1%　道指升逾700點 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842988-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[美股三大指數初段升逾1%　道指升逾700點](https://news.rthk.hk/rthk/ch/component/k2/1842988-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [蔡若蓮稱學生懷疑自殺個案背後原因不盡相同　政府會優化支援服務 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872987-20261007.htm)
+## [蔡若蓮稱學生懷疑自殺個案背後原因不盡相同　政府會優化支援服務](https://news.rthk.hk/rthk/ch/component/k2/1872987-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -2248,11 +2248,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[蔡若蓮稱學生懷疑自殺個案背後原因不盡相同　政府會優化支援服務 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872987-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[蔡若蓮稱學生懷疑自殺個案背後原因不盡相同　政府會優化支援服務](https://news.rthk.hk/rthk/ch/component/k2/1872987-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [油價收市升幅收窄至約1%或以上 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862987-20260721.htm)
+## [油價收市升幅收窄至約1%或以上](https://news.rthk.hk/rthk/ch/component/k2/1862987-20260721.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -2298,11 +2298,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[油價收市升幅收窄至約1%或以上 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1862987-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[油價收市升幅收窄至約1%或以上](https://news.rthk.hk/rthk/ch/component/k2/1862987-20260721.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [人民幣中間價下調20點子 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852987-20260430.htm)
+## [人民幣中間價下調20點子](https://news.rthk.hk/rthk/ch/component/k2/1852987-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -2348,11 +2348,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[人民幣中間價下調20點子 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852987-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[人民幣中間價下調20點子](https://news.rthk.hk/rthk/ch/component/k2/1852987-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [據報伊美核談判暫時結束　阿拉格齊指談判開局良好 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842987-20260206.htm)
+## [據報伊美核談判暫時結束　阿拉格齊指談判開局良好](https://news.rthk.hk/rthk/ch/component/k2/1842987-20260206.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -2400,11 +2400,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[據報伊美核談判暫時結束　阿拉格齊指談判開局良好 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842987-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[據報伊美核談判暫時結束　阿拉格齊指談判開局良好](https://news.rthk.hk/rthk/ch/component/k2/1842987-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [有測量師調高賣地表地皮估值 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872986-20261007.htm)
+## [有測量師調高賣地表地皮估值](https://news.rthk.hk/rthk/ch/component/k2/1872986-20261007.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -2444,11 +2444,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[有測量師調高賣地表地皮估值 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872986-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[有測量師調高賣地表地皮估值](https://news.rthk.hk/rthk/ch/component/k2/1872986-20261007.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [台股開市後上升 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852986-20260430.htm)
+## [台股開市後上升](https://news.rthk.hk/rthk/ch/component/k2/1852986-20260430.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -2494,11 +2494,11 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[台股開市後上升 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1852986-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[台股開市後上升](https://news.rthk.hk/rthk/ch/component/k2/1852986-20260430.htm)｜授權：版權屬香港電台（RTHK）所有
 
 
 ---
-## [食安中心指令下架回收390罐疑受污染Aptamil嬰幼兒奶粉 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842986-20260206.htm)
+## [食安中心指令下架回收390罐疑受污染Aptamil嬰幼兒奶粉](https://news.rthk.hk/rthk/ch/component/k2/1842986-20260206.htm)
 
 <a id="avatar-go-to-top" href="#top"> <span></span> </a> added by RTHK
 
@@ -2546,4 +2546,4 @@ START: Modules Anywhere END: Modules Anywhere
 
 script for Analysis:s Snowplow starts plowing Snowplow stops plowing
 
-> 原文出處：[食安中心指令下架回收390罐疑受污染Aptamil嬰幼兒奶粉 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1842986-20260206.htm)｜授權：版權屬香港電台（RTHK）所有
+> 原文出處：[食安中心指令下架回收390罐疑受污染Aptamil嬰幼兒奶粉](https://news.rthk.hk/rthk/ch/component/k2/1842986-20260206.htm)｜授權：版權屬香港電台（RTHK）所有

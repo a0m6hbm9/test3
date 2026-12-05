@@ -5,7 +5,7 @@
 - 轉載條件：限非商業用途；須標明出處《大城誌》。
 - 最新文章時間：2026-11-29 13:45 UTC
 
-## [倫敦港人冒雨悼宏福　宏昌閣前居民：世上無人記得，才是真正死亡 – 大城誌](https://hkcitycreation.com/2026/11/29/%e5%80%ab%e6%95%a6%e6%b8%af%e4%ba%ba%e5%86%92%e9%9b%a8%e6%82%bc%e5%ae%8f%e7%a6%8f%e3%80%80%e5%ae%8f%e6%98%8c%e9%96%a3%e5%89%8d%e5%b1%85%e6%b0%91%ef%bc%9a%e4%b8%96%e4%b8%8a%e7%84%a1%e4%ba%ba%e8%a8%98/)
+## [倫敦港人冒雨悼宏福　宏昌閣前居民：世上無人記得，才是真正死亡](https://hkcitycreation.com/2026/11/29/%e5%80%ab%e6%95%a6%e6%b8%af%e4%ba%ba%e5%86%92%e9%9b%a8%e6%82%bc%e5%ae%8f%e7%a6%8f%e3%80%80%e5%ae%8f%e6%98%8c%e9%96%a3%e5%89%8d%e5%b1%85%e6%b0%91%ef%bc%9a%e4%b8%96%e4%b8%8a%e7%84%a1%e4%ba%ba%e8%a8%98/)
 
 *2026-11-29*
 
@@ -37,11 +37,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2917.jpg&q=75)
 
-> 原文出處：[倫敦港人冒雨悼宏福　宏昌閣前居民：世上無人記得，才是真正死亡 – 大城誌](https://hkcitycreation.com/2026/11/29/%e5%80%ab%e6%95%a6%e6%b8%af%e4%ba%ba%e5%86%92%e9%9b%a8%e6%82%bc%e5%ae%8f%e7%a6%8f%e3%80%80%e5%ae%8f%e6%98%8c%e9%96%a3%e5%89%8d%e5%b1%85%e6%b0%91%ef%bc%9a%e4%b8%96%e4%b8%8a%e7%84%a1%e4%ba%ba%e8%a8%98/)｜授權：CC BY-NC 4.0
+> 原文出處：[倫敦港人冒雨悼宏福　宏昌閣前居民：世上無人記得，才是真正死亡](https://hkcitycreation.com/2026/11/29/%e5%80%ab%e6%95%a6%e6%b8%af%e4%ba%ba%e5%86%92%e9%9b%a8%e6%82%bc%e5%ae%8f%e7%a6%8f%e3%80%80%e5%ae%8f%e6%98%8c%e9%96%a3%e5%89%8d%e5%b1%85%e6%b0%91%ef%bc%9a%e4%b8%96%e4%b8%8a%e7%84%a1%e4%ba%ba%e8%a8%98/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [宏福苑大火一年｜災民重返現場：大家都一齊捱緊　市民落淚悼念：我們不會忘記 – 大城誌](https://hkcitycreation.com/2026/11/27/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e7%81%bd%e6%b0%91%e9%87%8d%e8%bf%94%e7%8f%be%e5%a0%b4%ef%bc%9a%e5%a4%a7%e5%ae%b6%e9%83%bd%e4%b8%80%e9%bd%8a%e6%8d%b1%e7%b7%8a/)
+## [宏福苑大火一年｜災民重返現場：大家都一齊捱緊　市民落淚悼念：我們不會忘記](https://hkcitycreation.com/2026/11/27/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e7%81%bd%e6%b0%91%e9%87%8d%e8%bf%94%e7%8f%be%e5%a0%b4%ef%bc%9a%e5%a4%a7%e5%ae%b6%e9%83%bd%e4%b8%80%e9%bd%8a%e6%8d%b1%e7%b7%8a/)
 
 *2026-11-27*
 
@@ -75,11 +75,11 @@
 
 他認為，可能有人以為可以淡化記憶，但每個人都會記得這件事，香港人會記得這宗悲劇由誰人造成。他同時希望災民好好生活、繼續平安、尋回公義。
 
-> 原文出處：[宏福苑大火一年｜災民重返現場：大家都一齊捱緊　市民落淚悼念：我們不會忘記 – 大城誌](https://hkcitycreation.com/2026/11/27/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e7%81%bd%e6%b0%91%e9%87%8d%e8%bf%94%e7%8f%be%e5%a0%b4%ef%bc%9a%e5%a4%a7%e5%ae%b6%e9%83%bd%e4%b8%80%e9%bd%8a%e6%8d%b1%e7%b7%8a/)｜授權：CC BY-NC 4.0
+> 原文出處：[宏福苑大火一年｜災民重返現場：大家都一齊捱緊　市民落淚悼念：我們不會忘記](https://hkcitycreation.com/2026/11/27/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e7%81%bd%e6%b0%91%e9%87%8d%e8%bf%94%e7%8f%be%e5%a0%b4%ef%bc%9a%e5%a4%a7%e5%ae%b6%e9%83%bd%e4%b8%80%e9%bd%8a%e6%8d%b1%e7%b7%8a/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [圖輯｜悼念宏福．每一物 – 大城誌](https://hkcitycreation.com/2026/11/27/%e5%9c%96%e8%bc%af%ef%bd%9c%e6%82%bc%e5%bf%b5%e5%ae%8f%e7%a6%8f%ef%bc%8e%e6%af%8f%e4%b8%80%e7%89%a9/)
+## [圖輯｜悼念宏福．每一物](https://hkcitycreation.com/2026/11/27/%e5%9c%96%e8%bc%af%ef%bd%9c%e6%82%bc%e5%bf%b5%e5%ae%8f%e7%a6%8f%ef%bc%8e%e6%af%8f%e4%b8%80%e7%89%a9/)
 
 *2026-11-27*
 
@@ -119,11 +119,11 @@
 
 以電子郵件將連結傳送給朋友(在新視窗中開啟)
 
-> 原文出處：[圖輯｜悼念宏福．每一物 – 大城誌](https://hkcitycreation.com/2026/11/27/%e5%9c%96%e8%bc%af%ef%bd%9c%e6%82%bc%e5%bf%b5%e5%ae%8f%e7%a6%8f%ef%bc%8e%e6%af%8f%e4%b8%80%e7%89%a9/)｜授權：CC BY-NC 4.0
+> 原文出處：[圖輯｜悼念宏福．每一物](https://hkcitycreation.com/2026/11/27/%e5%9c%96%e8%bc%af%ef%bd%9c%e6%82%bc%e5%bf%b5%e5%ae%8f%e7%a6%8f%ef%bc%8e%e6%af%8f%e4%b8%80%e7%89%a9/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [宏福苑大火一年｜在英港人倫敦聖堂悼念：根在香港，我們都很傷心 – 大城誌](https://hkcitycreation.com/2026/11/26/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%9c%a8%e8%8b%b1%e6%b8%af%e4%ba%ba%e5%80%ab%e6%95%a6%e8%81%96%e5%a0%82%e6%82%bc%e5%bf%b5%ef%bc%9a%e6%a0%b9%e5%9c%a8%e9%a6%99/)
+## [宏福苑大火一年｜在英港人倫敦聖堂悼念：根在香港，我們都很傷心](https://hkcitycreation.com/2026/11/26/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%9c%a8%e8%8b%b1%e6%b8%af%e4%ba%ba%e5%80%ab%e6%95%a6%e8%81%96%e5%a0%82%e6%82%bc%e5%bf%b5%ef%bc%9a%e6%a0%b9%e5%9c%a8%e9%a6%99/)
 
 *2026-11-26*
 
@@ -149,11 +149,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2860.jpg&q=75)
 
-> 原文出處：[宏福苑大火一年｜在英港人倫敦聖堂悼念：根在香港，我們都很傷心 – 大城誌](https://hkcitycreation.com/2026/11/26/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%9c%a8%e8%8b%b1%e6%b8%af%e4%ba%ba%e5%80%ab%e6%95%a6%e8%81%96%e5%a0%82%e6%82%bc%e5%bf%b5%ef%bc%9a%e6%a0%b9%e5%9c%a8%e9%a6%99/)｜授權：CC BY-NC 4.0
+> 原文出處：[宏福苑大火一年｜在英港人倫敦聖堂悼念：根在香港，我們都很傷心](https://hkcitycreation.com/2026/11/26/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e5%9c%a8%e8%8b%b1%e6%b8%af%e4%ba%ba%e5%80%ab%e6%95%a6%e8%81%96%e5%a0%82%e6%82%bc%e5%bf%b5%ef%bc%9a%e6%a0%b9%e5%9c%a8%e9%a6%99/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [消失的校園｜網絡遊戲重建宏福舊校舍　小五生：樂觀面對　現實就是這樣 – 大城誌](https://hkcitycreation.com/2026/11/24/%e6%b6%88%e5%a4%b1%e7%9a%84%e6%a0%a1%e5%9c%92%ef%bd%9c%e7%b6%b2%e7%b5%a1%e9%81%8a%e6%88%b2%e9%87%8d%e5%bb%ba%e5%ae%8f%e7%a6%8f%e8%88%8a%e6%a0%a1%e8%88%8d%e3%80%80%e5%b0%8f%e4%ba%94%e7%94%9f%ef%bc%9a/)
+## [消失的校園｜網絡遊戲重建宏福舊校舍　小五生：樂觀面對　現實就是這樣](https://hkcitycreation.com/2026/11/24/%e6%b6%88%e5%a4%b1%e7%9a%84%e6%a0%a1%e5%9c%92%ef%bd%9c%e7%b6%b2%e7%b5%a1%e9%81%8a%e6%88%b2%e9%87%8d%e5%bb%ba%e5%ae%8f%e7%a6%8f%e8%88%8a%e6%a0%a1%e8%88%8d%e3%80%80%e5%b0%8f%e4%ba%94%e7%94%9f%ef%bc%9a/)
 
 *2026-11-24*
 
@@ -181,11 +181,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FP1030643.jpg&q=75)
 
-> 原文出處：[消失的校園｜網絡遊戲重建宏福舊校舍　小五生：樂觀面對　現實就是這樣 – 大城誌](https://hkcitycreation.com/2026/11/24/%e6%b6%88%e5%a4%b1%e7%9a%84%e6%a0%a1%e5%9c%92%ef%bd%9c%e7%b6%b2%e7%b5%a1%e9%81%8a%e6%88%b2%e9%87%8d%e5%bb%ba%e5%ae%8f%e7%a6%8f%e8%88%8a%e6%a0%a1%e8%88%8d%e3%80%80%e5%b0%8f%e4%ba%94%e7%94%9f%ef%bc%9a/)｜授權：CC BY-NC 4.0
+> 原文出處：[消失的校園｜網絡遊戲重建宏福舊校舍　小五生：樂觀面對　現實就是這樣](https://hkcitycreation.com/2026/11/24/%e6%b6%88%e5%a4%b1%e7%9a%84%e6%a0%a1%e5%9c%92%ef%bd%9c%e7%b6%b2%e7%b5%a1%e9%81%8a%e6%88%b2%e9%87%8d%e5%bb%ba%e5%ae%8f%e7%a6%8f%e8%88%8a%e6%a0%a1%e8%88%8d%e3%80%80%e5%b0%8f%e4%ba%94%e7%94%9f%ef%bc%9a/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [宏福苑大火一年｜一家三口同住過渡房屋　兒子打鼓聲伴走過陌生環境 – 大城誌](https://hkcitycreation.com/2026/11/23/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e4%b8%80%e5%ae%b6%e4%b8%89%e5%8f%a3%e5%90%8c%e4%bd%8f%e9%81%8e%e6%b8%a1%e6%88%bf%e5%b1%8b%e3%80%80%e5%85%92%e5%ad%90%e6%89%93/)
+## [宏福苑大火一年｜一家三口同住過渡房屋　兒子打鼓聲伴走過陌生環境](https://hkcitycreation.com/2026/11/23/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e4%b8%80%e5%ae%b6%e4%b8%89%e5%8f%a3%e5%90%8c%e4%bd%8f%e9%81%8e%e6%b8%a1%e6%88%bf%e5%b1%8b%e3%80%80%e5%85%92%e5%ad%90%e6%89%93/)
 
 *2026-11-23*
 
@@ -215,11 +215,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FSolomon_%25E6%2589%2593%25E9%25BC%2593_IG.png&q=75)
 
-> 原文出處：[宏福苑大火一年｜一家三口同住過渡房屋　兒子打鼓聲伴走過陌生環境 – 大城誌](https://hkcitycreation.com/2026/11/23/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e4%b8%80%e5%ae%b6%e4%b8%89%e5%8f%a3%e5%90%8c%e4%bd%8f%e9%81%8e%e6%b8%a1%e6%88%bf%e5%b1%8b%e3%80%80%e5%85%92%e5%ad%90%e6%89%93/)｜授權：CC BY-NC 4.0
+> 原文出處：[宏福苑大火一年｜一家三口同住過渡房屋　兒子打鼓聲伴走過陌生環境](https://hkcitycreation.com/2026/11/23/%e5%ae%8f%e7%a6%8f%e8%8b%91%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%ef%bd%9c%e4%b8%80%e5%ae%b6%e4%b8%89%e5%8f%a3%e5%90%8c%e4%bd%8f%e9%81%8e%e6%b8%a1%e6%88%bf%e5%b1%8b%e3%80%80%e5%85%92%e5%ad%90%e6%89%93/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [侯孝賢舊作《童年往事》未獲電檢　M+取消放映　前金馬主席李屏賓：非常可惜 – 大城誌](https://hkcitycreation.com/2026/11/18/%e4%be%af%e5%ad%9d%e8%b3%a2%e8%88%8a%e4%bd%9c%e3%80%8a%e7%ab%a5%e5%b9%b4%e5%be%80%e4%ba%8b%e3%80%8b%e6%9c%aa%e7%8d%b2%e9%9b%bb%e6%aa%a2%e3%80%80m%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%80%e5%89%8d/)
+## [侯孝賢舊作《童年往事》未獲電檢　M+取消放映　前金馬主席李屏賓：非常可惜](https://hkcitycreation.com/2026/11/18/%e4%be%af%e5%ad%9d%e8%b3%a2%e8%88%8a%e4%bd%9c%e3%80%8a%e7%ab%a5%e5%b9%b4%e5%be%80%e4%ba%8b%e3%80%8b%e6%9c%aa%e7%8d%b2%e9%9b%bb%e6%aa%a2%e3%80%80m%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%80%e5%89%8d/)
 
 *2026-11-18*
 
@@ -241,11 +241,11 @@
 
 今年九月，原定在第37屆香港同志影展放映的台灣電影《樹冠羞避》，同被取消放映。自《電影檢查條例》修訂後，短短幾年，有多套台灣電影未能在香港放映，包括《美豬肉圓》、《同愛一家》、《赤島》、《唬爛三小》、《隔離丁尼》、《逃跑的人》、《我家的事》等。
 
-> 原文出處：[侯孝賢舊作《童年往事》未獲電檢　M+取消放映　前金馬主席李屏賓：非常可惜 – 大城誌](https://hkcitycreation.com/2026/11/18/%e4%be%af%e5%ad%9d%e8%b3%a2%e8%88%8a%e4%bd%9c%e3%80%8a%e7%ab%a5%e5%b9%b4%e5%be%80%e4%ba%8b%e3%80%8b%e6%9c%aa%e7%8d%b2%e9%9b%bb%e6%aa%a2%e3%80%80m%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%80%e5%89%8d/)｜授權：CC BY-NC 4.0
+> 原文出處：[侯孝賢舊作《童年往事》未獲電檢　M+取消放映　前金馬主席李屏賓：非常可惜](https://hkcitycreation.com/2026/11/18/%e4%be%af%e5%ad%9d%e8%b3%a2%e8%88%8a%e4%bd%9c%e3%80%8a%e7%ab%a5%e5%b9%b4%e5%be%80%e4%ba%8b%e3%80%8b%e6%9c%aa%e7%8d%b2%e9%9b%bb%e6%aa%a2%e3%80%80m%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%80%e5%89%8d/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [投稿｜遊牧與離散以外　在日本德島神山町和Marco談旅居人生｜趙文宗 – 大城誌](https://hkcitycreation.com/2026/11/15/%e6%8a%95%e7%a8%bf%ef%bd%9c%e9%81%8a%e7%89%a7%e8%88%87%e9%9b%a2%e6%95%a3%e4%bb%a5%e5%a4%96%e3%80%80%e5%9c%a8%e6%97%a5%e6%9c%ac%e5%be%b7%e5%b3%b6%e7%a5%9e%e5%b1%b1%e7%94%ba%e5%92%8cmarco%e8%ab%87/)
+## [投稿｜遊牧與離散以外　在日本德島神山町和Marco談旅居人生｜趙文宗](https://hkcitycreation.com/2026/11/15/%e6%8a%95%e7%a8%bf%ef%bd%9c%e9%81%8a%e7%89%a7%e8%88%87%e9%9b%a2%e6%95%a3%e4%bb%a5%e5%a4%96%e3%80%80%e5%9c%a8%e6%97%a5%e6%9c%ac%e5%be%b7%e5%b3%b6%e7%a5%9e%e5%b1%b1%e7%94%ba%e5%92%8cmarco%e8%ab%87/)
 
 *2026-11-15*
 
@@ -319,11 +319,11 @@ Gilles Deleuze & Félix Guattari, A Thousand Plateaus. New York: University of M
 
 Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Martin Press, 1986.
 
-> 原文出處：[投稿｜遊牧與離散以外　在日本德島神山町和Marco談旅居人生｜趙文宗 – 大城誌](https://hkcitycreation.com/2026/11/15/%e6%8a%95%e7%a8%bf%ef%bd%9c%e9%81%8a%e7%89%a7%e8%88%87%e9%9b%a2%e6%95%a3%e4%bb%a5%e5%a4%96%e3%80%80%e5%9c%a8%e6%97%a5%e6%9c%ac%e5%be%b7%e5%b3%b6%e7%a5%9e%e5%b1%b1%e7%94%ba%e5%92%8cmarco%e8%ab%87/)｜授權：CC BY-NC 4.0
+> 原文出處：[投稿｜遊牧與離散以外　在日本德島神山町和Marco談旅居人生｜趙文宗](https://hkcitycreation.com/2026/11/15/%e6%8a%95%e7%a8%bf%ef%bd%9c%e9%81%8a%e7%89%a7%e8%88%87%e9%9b%a2%e6%95%a3%e4%bb%a5%e5%a4%96%e3%80%80%e5%9c%a8%e6%97%a5%e6%9c%ac%e5%be%b7%e5%b3%b6%e7%a5%9e%e5%b1%b1%e7%94%ba%e5%92%8cmarco%e8%ab%87/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [大埔教堂悼宏福　警曾問有人大叫如何處理　夏志誠現身彌撒：過去一年很多難以接受真相 – 大城誌](https://hkcitycreation.com/2026/11/15/%e5%a4%a7%e5%9f%94%e6%95%99%e5%a0%82%e6%82%bc%e5%ae%8f%e7%a6%8f%e3%80%80%e8%ad%a6%e6%9b%be%e5%95%8f%e6%9c%89%e4%ba%ba%e5%a4%a7%e5%8f%ab%e5%a6%82%e4%bd%95%e8%99%95%e7%90%86%e3%80%80%e5%a4%8f%e5%bf%97/)
+## [大埔教堂悼宏福　警曾問有人大叫如何處理　夏志誠現身彌撒：過去一年很多難以接受真相](https://hkcitycreation.com/2026/11/15/%e5%a4%a7%e5%9f%94%e6%95%99%e5%a0%82%e6%82%bc%e5%ae%8f%e7%a6%8f%e3%80%80%e8%ad%a6%e6%9b%be%e5%95%8f%e6%9c%89%e4%ba%ba%e5%a4%a7%e5%8f%ab%e5%a6%82%e4%bd%95%e8%99%95%e7%90%86%e3%80%80%e5%a4%8f%e5%bf%97/)
 
 *2026-11-15*
 
@@ -357,11 +357,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FP1030464.jpg&q=75)
 
-> 原文出處：[大埔教堂悼宏福　警曾問有人大叫如何處理　夏志誠現身彌撒：過去一年很多難以接受真相 – 大城誌](https://hkcitycreation.com/2026/11/15/%e5%a4%a7%e5%9f%94%e6%95%99%e5%a0%82%e6%82%bc%e5%ae%8f%e7%a6%8f%e3%80%80%e8%ad%a6%e6%9b%be%e5%95%8f%e6%9c%89%e4%ba%ba%e5%a4%a7%e5%8f%ab%e5%a6%82%e4%bd%95%e8%99%95%e7%90%86%e3%80%80%e5%a4%8f%e5%bf%97/)｜授權：CC BY-NC 4.0
+> 原文出處：[大埔教堂悼宏福　警曾問有人大叫如何處理　夏志誠現身彌撒：過去一年很多難以接受真相](https://hkcitycreation.com/2026/11/15/%e5%a4%a7%e5%9f%94%e6%95%99%e5%a0%82%e6%82%bc%e5%ae%8f%e7%a6%8f%e3%80%80%e8%ad%a6%e6%9b%be%e5%95%8f%e6%9c%89%e4%ba%ba%e5%a4%a7%e5%8f%ab%e5%a6%82%e4%bd%95%e8%99%95%e7%90%86%e3%80%80%e5%a4%8f%e5%bf%97/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [《風馳電掣》放映觸礁未言棄　曾銘森邊踩邊拍「子彈仔」　尋覓天水圍成長回憶與快樂 – 大城誌](https://hkcitycreation.com/2026/10/25/%e3%80%8a%e9%a2%a8%e9%a6%b3%e9%9b%bb%e6%8e%a3%e3%80%8b%e6%94%be%e6%98%a0%e8%a7%b8%e7%a4%81%e6%9c%aa%e8%a8%80%e6%a3%84%e3%80%80%e6%9b%be%e9%8a%98%e6%a3%ae%e9%82%8a%e8%b8%a9%e9%82%8a%e6%8b%8d%e3%80%8c/)
+## [《風馳電掣》放映觸礁未言棄　曾銘森邊踩邊拍「子彈仔」　尋覓天水圍成長回憶與快樂](https://hkcitycreation.com/2026/10/25/%e3%80%8a%e9%a2%a8%e9%a6%b3%e9%9b%bb%e6%8e%a3%e3%80%8b%e6%94%be%e6%98%a0%e8%a7%b8%e7%a4%81%e6%9c%aa%e8%a8%80%e6%a3%84%e3%80%80%e6%9b%be%e9%8a%98%e6%a3%ae%e9%82%8a%e8%b8%a9%e9%82%8a%e6%8b%8d%e3%80%8c/)
 
 *2026-10-25*
 
@@ -401,11 +401,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FP1030064.jpg&q=75)
 
-> 原文出處：[《風馳電掣》放映觸礁未言棄　曾銘森邊踩邊拍「子彈仔」　尋覓天水圍成長回憶與快樂 – 大城誌](https://hkcitycreation.com/2026/10/25/%e3%80%8a%e9%a2%a8%e9%a6%b3%e9%9b%bb%e6%8e%a3%e3%80%8b%e6%94%be%e6%98%a0%e8%a7%b8%e7%a4%81%e6%9c%aa%e8%a8%80%e6%a3%84%e3%80%80%e6%9b%be%e9%8a%98%e6%a3%ae%e9%82%8a%e8%b8%a9%e9%82%8a%e6%8b%8d%e3%80%8c/)｜授權：CC BY-NC 4.0
+> 原文出處：[《風馳電掣》放映觸礁未言棄　曾銘森邊踩邊拍「子彈仔」　尋覓天水圍成長回憶與快樂](https://hkcitycreation.com/2026/10/25/%e3%80%8a%e9%a2%a8%e9%a6%b3%e9%9b%bb%e6%8e%a3%e3%80%8b%e6%94%be%e6%98%a0%e8%a7%b8%e7%a4%81%e6%9c%aa%e8%a8%80%e6%a3%84%e3%80%80%e6%9b%be%e9%8a%98%e6%a3%ae%e9%82%8a%e8%b8%a9%e9%82%8a%e6%8b%8d%e3%80%8c/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [紀錄片《風馳電掣》未獲電檢遭取消放映　ifva再DQ參賽　導演曾銘森：好嬲、好無奈、好攰 – 大城誌](https://hkcitycreation.com/2026/10/23/%e7%b4%80%e9%8c%84%e7%89%87%e3%80%8a%e9%a2%a8%e9%a6%b3%e9%9b%bb%e6%8e%a3%e3%80%8b%e6%9c%aa%e7%8d%b2%e9%9b%bb%e6%aa%a2%e9%81%ad%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%80ifva%e5%86%8ddq%e5%8f%83/)
+## [紀錄片《風馳電掣》未獲電檢遭取消放映　ifva再DQ參賽　導演曾銘森：好嬲、好無奈、好攰](https://hkcitycreation.com/2026/10/23/%e7%b4%80%e9%8c%84%e7%89%87%e3%80%8a%e9%a2%a8%e9%a6%b3%e9%9b%bb%e6%8e%a3%e3%80%8b%e6%9c%aa%e7%8d%b2%e9%9b%bb%e6%aa%a2%e9%81%ad%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%80ifva%e5%86%8ddq%e5%8f%83/)
 
 *2026-10-23*
 
@@ -435,11 +435,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 他不希望因為今次事件，令大眾對作品入面的人物產生誤解，仍希望有一日《風馳電掣》可以正式跟大家見面。「到時大家討論嘅，唔係電檢、唔係 ifva，亦唔係我究竟有無入圍，而係子彈仔依個香港獨特街頭文化。」
 
-> 原文出處：[紀錄片《風馳電掣》未獲電檢遭取消放映　ifva再DQ參賽　導演曾銘森：好嬲、好無奈、好攰 – 大城誌](https://hkcitycreation.com/2026/10/23/%e7%b4%80%e9%8c%84%e7%89%87%e3%80%8a%e9%a2%a8%e9%a6%b3%e9%9b%bb%e6%8e%a3%e3%80%8b%e6%9c%aa%e7%8d%b2%e9%9b%bb%e6%aa%a2%e9%81%ad%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%80ifva%e5%86%8ddq%e5%8f%83/)｜授權：CC BY-NC 4.0
+> 原文出處：[紀錄片《風馳電掣》未獲電檢遭取消放映　ifva再DQ參賽　導演曾銘森：好嬲、好無奈、好攰](https://hkcitycreation.com/2026/10/23/%e7%b4%80%e9%8c%84%e7%89%87%e3%80%8a%e9%a2%a8%e9%a6%b3%e9%9b%bb%e6%8e%a3%e3%80%8b%e6%9c%aa%e7%8d%b2%e9%9b%bb%e6%aa%a2%e9%81%ad%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%80ifva%e5%86%8ddq%e5%8f%83/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [落馬洲變天丨記在村長卸任前　下灣村遷出倒數　「無名牌樓」遺未圓承諾 – 大城誌](https://hkcitycreation.com/2026/10/18/%e8%90%bd%e9%a6%ac%e6%b4%b2%e8%ae%8a%e5%a4%a9%e4%b8%a8%e8%a8%98%e5%9c%a8%e6%9d%91%e9%95%b7%e5%8d%b8%e4%bb%bb%e5%89%8d%e3%80%80%e4%b8%8b%e7%81%a3%e6%9d%91%e9%81%b7%e5%87%ba%e5%80%92%e6%95%b8%e3%80%80/)
+## [落馬洲變天丨記在村長卸任前　下灣村遷出倒數　「無名牌樓」遺未圓承諾](https://hkcitycreation.com/2026/10/18/%e8%90%bd%e9%a6%ac%e6%b4%b2%e8%ae%8a%e5%a4%a9%e4%b8%a8%e8%a8%98%e5%9c%a8%e6%9d%91%e9%95%b7%e5%8d%b8%e4%bb%bb%e5%89%8d%e3%80%80%e4%b8%8b%e7%81%a3%e6%9d%91%e9%81%b7%e5%87%ba%e5%80%92%e6%95%b8%e3%80%80/)
 
 *2026-10-18*
 
@@ -495,11 +495,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 他盼政府在大規模清拆行動中，能夠彈性處理，顧及法、理、情。在村內餘下的日子，他希望協助村民安心離開這條村，找到棲身之所。
 
-> 原文出處：[落馬洲變天丨記在村長卸任前　下灣村遷出倒數　「無名牌樓」遺未圓承諾 – 大城誌](https://hkcitycreation.com/2026/10/18/%e8%90%bd%e9%a6%ac%e6%b4%b2%e8%ae%8a%e5%a4%a9%e4%b8%a8%e8%a8%98%e5%9c%a8%e6%9d%91%e9%95%b7%e5%8d%b8%e4%bb%bb%e5%89%8d%e3%80%80%e4%b8%8b%e7%81%a3%e6%9d%91%e9%81%b7%e5%87%ba%e5%80%92%e6%95%b8%e3%80%80/)｜授權：CC BY-NC 4.0
+> 原文出處：[落馬洲變天丨記在村長卸任前　下灣村遷出倒數　「無名牌樓」遺未圓承諾](https://hkcitycreation.com/2026/10/18/%e8%90%bd%e9%a6%ac%e6%b4%b2%e8%ae%8a%e5%a4%a9%e4%b8%a8%e8%a8%98%e5%9c%a8%e6%9d%91%e9%95%b7%e5%8d%b8%e4%bb%bb%e5%89%8d%e3%80%80%e4%b8%8b%e7%81%a3%e6%9d%91%e9%81%b7%e5%87%ba%e5%80%92%e6%95%b8%e3%80%80/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [採訪手記丨的士重遇村長：我活在陽光之下 – 大城誌](https://hkcitycreation.com/2026/10/18/%e6%8e%a1%e8%a8%aa%e6%89%8b%e8%a8%98%e4%b8%a8%e7%9a%84%e5%a3%ab%e9%87%8d%e9%81%87%e6%9d%91%e9%95%b7%ef%bc%9a%e6%88%91%e6%b4%bb%e5%9c%a8%e9%99%bd%e5%85%89%e4%b9%8b%e4%b8%8b/)
+## [採訪手記丨的士重遇村長：我活在陽光之下](https://hkcitycreation.com/2026/10/18/%e6%8e%a1%e8%a8%aa%e6%89%8b%e8%a8%98%e4%b8%a8%e7%9a%84%e5%a3%ab%e9%87%8d%e9%81%87%e6%9d%91%e9%95%b7%ef%bc%9a%e6%88%91%e6%b4%bb%e5%9c%a8%e9%99%bd%e5%85%89%e4%b9%8b%e4%b8%8b/)
 
 *2026-10-18*
 
@@ -525,11 +525,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 下集： 落馬洲變天丨記在村長卸任前　下灣村遷出倒數　「無名牌樓」遺未圓承諾
 
-> 原文出處：[採訪手記丨的士重遇村長：我活在陽光之下 – 大城誌](https://hkcitycreation.com/2026/10/18/%e6%8e%a1%e8%a8%aa%e6%89%8b%e8%a8%98%e4%b8%a8%e7%9a%84%e5%a3%ab%e9%87%8d%e9%81%87%e6%9d%91%e9%95%b7%ef%bc%9a%e6%88%91%e6%b4%bb%e5%9c%a8%e9%99%bd%e5%85%89%e4%b9%8b%e4%b8%8b/)｜授權：CC BY-NC 4.0
+> 原文出處：[採訪手記丨的士重遇村長：我活在陽光之下](https://hkcitycreation.com/2026/10/18/%e6%8e%a1%e8%a8%aa%e6%89%8b%e8%a8%98%e4%b8%a8%e7%9a%84%e5%a3%ab%e9%87%8d%e9%81%87%e6%9d%91%e9%95%b7%ef%bc%9a%e6%88%91%e6%b4%bb%e5%9c%a8%e9%99%bd%e5%85%89%e4%b9%8b%e4%b8%8b/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [窮風流餓快活　尋覓跨性別自尊　《超風》編劇：我要為自己而寫 – 大城誌](https://hkcitycreation.com/2026/10/04/%e7%aa%ae%e9%a2%a8%e6%b5%81%e9%a4%93%e5%bf%ab%e6%b4%bb%e3%80%80%e5%b0%8b%e8%a6%93%e8%b7%a8%e6%80%a7%e5%88%a5%e8%87%aa%e5%b0%8a%e3%80%80%e3%80%8a%e8%b6%85%e9%a2%a8%e3%80%8b%e7%b7%a8%e5%8a%87%ef%bc%9a/)
+## [窮風流餓快活　尋覓跨性別自尊　《超風》編劇：我要為自己而寫](https://hkcitycreation.com/2026/10/04/%e7%aa%ae%e9%a2%a8%e6%b5%81%e9%a4%93%e5%bf%ab%e6%b4%bb%e3%80%80%e5%b0%8b%e8%a6%93%e8%b7%a8%e6%80%a7%e5%88%a5%e8%87%aa%e5%b0%8a%e3%80%80%e3%80%8a%e8%b6%85%e9%a2%a8%e3%80%8b%e7%b7%a8%e5%8a%87%ef%bc%9a/)
 
 *2026-10-04*
 
@@ -579,11 +579,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FP1029392.jpg&q=75)
 
-> 原文出處：[窮風流餓快活　尋覓跨性別自尊　《超風》編劇：我要為自己而寫 – 大城誌](https://hkcitycreation.com/2026/10/04/%e7%aa%ae%e9%a2%a8%e6%b5%81%e9%a4%93%e5%bf%ab%e6%b4%bb%e3%80%80%e5%b0%8b%e8%a6%93%e8%b7%a8%e6%80%a7%e5%88%a5%e8%87%aa%e5%b0%8a%e3%80%80%e3%80%8a%e8%b6%85%e9%a2%a8%e3%80%8b%e7%b7%a8%e5%8a%87%ef%bc%9a/)｜授權：CC BY-NC 4.0
+> 原文出處：[窮風流餓快活　尋覓跨性別自尊　《超風》編劇：我要為自己而寫](https://hkcitycreation.com/2026/10/04/%e7%aa%ae%e9%a2%a8%e6%b5%81%e9%a4%93%e5%bf%ab%e6%b4%bb%e3%80%80%e5%b0%8b%e8%a6%93%e8%b7%a8%e6%80%a7%e5%88%a5%e8%87%aa%e5%b0%8a%e3%80%80%e3%80%8a%e8%b6%85%e9%a2%a8%e3%80%8b%e7%b7%a8%e5%8a%87%ef%bc%9a/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [陳輝旺遭警箍頸亡｜刑事調查未立案　涉事警員仍在職　家屬： 無言以對 – 大城誌](https://hkcitycreation.com/2026/09/30/%e9%99%b3%e8%bc%9d%e6%97%ba%e9%81%ad%e8%ad%a6%e7%ae%8d%e9%a0%b8%e4%ba%a1%ef%bd%9c%e5%88%91%e4%ba%8b%e8%aa%bf%e6%9f%a5%e6%9c%aa%e7%ab%8b%e6%a1%88%e3%80%80%e6%b6%89%e4%ba%8b%e8%ad%a6%e5%93%a1%e4%bb%8d/)
+## [陳輝旺遭警箍頸亡｜刑事調查未立案　涉事警員仍在職　家屬： 無言以對](https://hkcitycreation.com/2026/09/30/%e9%99%b3%e8%bc%9d%e6%97%ba%e9%81%ad%e8%ad%a6%e7%ae%8d%e9%a0%b8%e4%ba%a1%ef%bd%9c%e5%88%91%e4%ba%8b%e8%aa%bf%e6%9f%a5%e6%9c%aa%e7%ab%8b%e6%a1%88%e3%80%80%e6%b6%89%e4%ba%8b%e8%ad%a6%e5%93%a1%e4%bb%8d/)
 
 *2026-09-30*
 
@@ -607,11 +607,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 死者長女回覆《大城誌》指，該名警員現階段再次申請司法覆核，令他們「無言以對」，而法庭兩度建議警方，應在警車加裝閉路電視，以保障各方，她促請當局應該認真跟進。
 
-> 原文出處：[陳輝旺遭警箍頸亡｜刑事調查未立案　涉事警員仍在職　家屬： 無言以對 – 大城誌](https://hkcitycreation.com/2026/09/30/%e9%99%b3%e8%bc%9d%e6%97%ba%e9%81%ad%e8%ad%a6%e7%ae%8d%e9%a0%b8%e4%ba%a1%ef%bd%9c%e5%88%91%e4%ba%8b%e8%aa%bf%e6%9f%a5%e6%9c%aa%e7%ab%8b%e6%a1%88%e3%80%80%e6%b6%89%e4%ba%8b%e8%ad%a6%e5%93%a1%e4%bb%8d/)｜授權：CC BY-NC 4.0
+> 原文出處：[陳輝旺遭警箍頸亡｜刑事調查未立案　涉事警員仍在職　家屬： 無言以對](https://hkcitycreation.com/2026/09/30/%e9%99%b3%e8%bc%9d%e6%97%ba%e9%81%ad%e8%ad%a6%e7%ae%8d%e9%a0%b8%e4%ba%a1%ef%bd%9c%e5%88%91%e4%ba%8b%e8%aa%bf%e6%9f%a5%e6%9c%aa%e7%ab%8b%e6%a1%88%e3%80%80%e6%b6%89%e4%ba%8b%e8%ad%a6%e5%93%a1%e4%bb%8d/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [影片丨支聯會判刑日誌．家人心聲丨煽動顛覆罪成判囚逾5年至7年　鄒幸彤母親：女兒痛痛快快講真話 – 大城誌](https://hkcitycreation.com/2026/09/11/%e5%bd%b1%e7%89%87%e4%b8%a8%e6%94%af%e8%81%af%e6%9c%83%e5%88%a4%e5%88%91%e6%97%a5%e8%aa%8c%ef%bc%8e%e5%ae%b6%e4%ba%ba%e5%bf%83%e8%81%b2%e4%b8%a8%e7%85%bd%e5%8b%95%e9%a1%9b%e8%a6%86%e7%bd%aa%e6%88%90/)
+## [影片丨支聯會判刑日誌．家人心聲丨煽動顛覆罪成判囚逾5年至7年　鄒幸彤母親：女兒痛痛快快講真話](https://hkcitycreation.com/2026/09/11/%e5%bd%b1%e7%89%87%e4%b8%a8%e6%94%af%e8%81%af%e6%9c%83%e5%88%a4%e5%88%91%e6%97%a5%e8%aa%8c%ef%bc%8e%e5%ae%b6%e4%ba%ba%e5%bf%83%e8%81%b2%e4%b8%a8%e7%85%bd%e5%8b%95%e9%a1%9b%e8%a6%86%e7%bd%aa%e6%88%90/)
 
 *2026-09-11*
 
@@ -637,11 +637,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 被問這次裁判會否影響日後悼念六四，她指今次審訊是針對「結束一黨專政」口號，並無對悼念六四作出任何審訊，法官也沒有說過悼念六四是犯法，希望大家不要上綱上線。她代案中被告多謝曾經點起燭光的人。
 
-> 原文出處：[影片丨支聯會判刑日誌．家人心聲丨煽動顛覆罪成判囚逾5年至7年　鄒幸彤母親：女兒痛痛快快講真話 – 大城誌](https://hkcitycreation.com/2026/09/11/%e5%bd%b1%e7%89%87%e4%b8%a8%e6%94%af%e8%81%af%e6%9c%83%e5%88%a4%e5%88%91%e6%97%a5%e8%aa%8c%ef%bc%8e%e5%ae%b6%e4%ba%ba%e5%bf%83%e8%81%b2%e4%b8%a8%e7%85%bd%e5%8b%95%e9%a1%9b%e8%a6%86%e7%bd%aa%e6%88%90/)｜授權：CC BY-NC 4.0
+> 原文出處：[影片丨支聯會判刑日誌．家人心聲丨煽動顛覆罪成判囚逾5年至7年　鄒幸彤母親：女兒痛痛快快講真話](https://hkcitycreation.com/2026/09/11/%e5%bd%b1%e7%89%87%e4%b8%a8%e6%94%af%e8%81%af%e6%9c%83%e5%88%a4%e5%88%91%e6%97%a5%e8%aa%8c%ef%bc%8e%e5%ae%b6%e4%ba%ba%e5%bf%83%e8%81%b2%e4%b8%a8%e7%85%bd%e5%8b%95%e9%a1%9b%e8%a6%86%e7%bd%aa%e6%88%90/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [原定同志影展香港首映　台片《樹冠羞避》遭取消放映 – 大城誌](https://hkcitycreation.com/2026/09/01/%e5%8e%9f%e5%ae%9a%e5%90%8c%e5%bf%97%e5%bd%b1%e5%b1%95%e9%a6%99%e6%b8%af%e9%a6%96%e6%98%a0%e3%80%80%e5%8f%b0%e7%89%87%e3%80%8a%e6%a8%b9%e5%86%a0%e7%be%9e%e9%81%bf%e3%80%8b%e9%81%ad%e5%8f%96%e6%b6%88/)
+## [原定同志影展香港首映　台片《樹冠羞避》遭取消放映](https://hkcitycreation.com/2026/09/01/%e5%8e%9f%e5%ae%9a%e5%90%8c%e5%bf%97%e5%bd%b1%e5%b1%95%e9%a6%99%e6%b8%af%e9%a6%96%e6%98%a0%e3%80%80%e5%8f%b0%e7%89%87%e3%80%8a%e6%a8%b9%e5%86%a0%e7%be%9e%e9%81%bf%e3%80%8b%e9%81%ad%e5%8f%96%e6%b6%88/)
 
 *2026-09-01*
 
@@ -663,11 +663,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F09%2F20260901_HKLGFF_4.jpg&q=75)
 
-> 原文出處：[原定同志影展香港首映　台片《樹冠羞避》遭取消放映 – 大城誌](https://hkcitycreation.com/2026/09/01/%e5%8e%9f%e5%ae%9a%e5%90%8c%e5%bf%97%e5%bd%b1%e5%b1%95%e9%a6%99%e6%b8%af%e9%a6%96%e6%98%a0%e3%80%80%e5%8f%b0%e7%89%87%e3%80%8a%e6%a8%b9%e5%86%a0%e7%be%9e%e9%81%bf%e3%80%8b%e9%81%ad%e5%8f%96%e6%b6%88/)｜授權：CC BY-NC 4.0
+> 原文出處：[原定同志影展香港首映　台片《樹冠羞避》遭取消放映](https://hkcitycreation.com/2026/09/01/%e5%8e%9f%e5%ae%9a%e5%90%8c%e5%bf%97%e5%bd%b1%e5%b1%95%e9%a6%99%e6%b8%af%e9%a6%96%e6%98%a0%e3%80%80%e5%8f%b0%e7%89%87%e3%80%8a%e6%a8%b9%e5%86%a0%e7%be%9e%e9%81%bf%e3%80%8b%e9%81%ad%e5%8f%96%e6%b6%88/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [影片｜翁金驊掌摑學生不被檢控　前籃球隊長開腔：教練常灌輸「打你因在意你」　質疑無制度監管權力 – 大城誌](https://hkcitycreation.com/2026/08/09/%e5%bd%b1%e7%89%87%ef%bd%9c%e7%bf%81%e9%87%91%e9%a9%8a%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%e4%b8%8d%e8%a2%ab%e6%aa%a2%e6%8e%a7%e3%80%80%e5%89%8d%e7%b1%83%e7%90%83%e9%9a%8a%e9%95%b7%e9%96%8b%e8%85%94/)
+## [影片｜翁金驊掌摑學生不被檢控　前籃球隊長開腔：教練常灌輸「打你因在意你」　質疑無制度監管權力](https://hkcitycreation.com/2026/08/09/%e5%bd%b1%e7%89%87%ef%bd%9c%e7%bf%81%e9%87%91%e9%a9%8a%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%e4%b8%8d%e8%a2%ab%e6%aa%a2%e6%8e%a7%e3%80%80%e5%89%8d%e7%b1%83%e7%90%83%e9%9a%8a%e9%95%b7%e9%96%8b%e8%85%94/)
 
 *2026-08-09*
 
@@ -719,11 +719,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F08%2FP1028333.jpg&q=75)
 
-> 原文出處：[影片｜翁金驊掌摑學生不被檢控　前籃球隊長開腔：教練常灌輸「打你因在意你」　質疑無制度監管權力 – 大城誌](https://hkcitycreation.com/2026/08/09/%e5%bd%b1%e7%89%87%ef%bd%9c%e7%bf%81%e9%87%91%e9%a9%8a%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%e4%b8%8d%e8%a2%ab%e6%aa%a2%e6%8e%a7%e3%80%80%e5%89%8d%e7%b1%83%e7%90%83%e9%9a%8a%e9%95%b7%e9%96%8b%e8%85%94/)｜授權：CC BY-NC 4.0
+> 原文出處：[影片｜翁金驊掌摑學生不被檢控　前籃球隊長開腔：教練常灌輸「打你因在意你」　質疑無制度監管權力](https://hkcitycreation.com/2026/08/09/%e5%bd%b1%e7%89%87%ef%bd%9c%e7%bf%81%e9%87%91%e9%a9%8a%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%e4%b8%8d%e8%a2%ab%e6%aa%a2%e6%8e%a7%e3%80%80%e5%89%8d%e7%b1%83%e7%90%83%e9%9a%8a%e9%95%b7%e9%96%8b%e8%85%94/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [《候鳥》編劇林坤燿：這個地方還需不需要我的文字？ – 大城誌](https://hkcitycreation.com/2026/07/19/%e3%80%8a%e5%80%99%e9%b3%a5%e3%80%8b%e7%b7%a8%e5%8a%87%e6%9e%97%e5%9d%a4%e7%87%bf%ef%bc%9a%e9%80%99%e5%80%8b%e5%9c%b0%e6%96%b9%e9%82%84%e9%9c%80%e4%b8%8d%e9%9c%80%e8%a6%81%e6%88%91%e7%9a%84%e6%96%87/)
+## [《候鳥》編劇林坤燿：這個地方還需不需要我的文字？](https://hkcitycreation.com/2026/07/19/%e3%80%8a%e5%80%99%e9%b3%a5%e3%80%8b%e7%b7%a8%e5%8a%87%e6%9e%97%e5%9d%a4%e7%87%bf%ef%bc%9a%e9%80%99%e5%80%8b%e5%9c%b0%e6%96%b9%e9%82%84%e9%9c%80%e4%b8%8d%e9%9c%80%e8%a6%81%e6%88%91%e7%9a%84%e6%96%87/)
 
 *2026-07-19*
 
@@ -775,11 +775,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F07%2FP1028561.jpg&q=75)
 
-> 原文出處：[《候鳥》編劇林坤燿：這個地方還需不需要我的文字？ – 大城誌](https://hkcitycreation.com/2026/07/19/%e3%80%8a%e5%80%99%e9%b3%a5%e3%80%8b%e7%b7%a8%e5%8a%87%e6%9e%97%e5%9d%a4%e7%87%bf%ef%bc%9a%e9%80%99%e5%80%8b%e5%9c%b0%e6%96%b9%e9%82%84%e9%9c%80%e4%b8%8d%e9%9c%80%e8%a6%81%e6%88%91%e7%9a%84%e6%96%87/)｜授權：CC BY-NC 4.0
+> 原文出處：[《候鳥》編劇林坤燿：這個地方還需不需要我的文字？](https://hkcitycreation.com/2026/07/19/%e3%80%8a%e5%80%99%e9%b3%a5%e3%80%8b%e7%b7%a8%e5%8a%87%e6%9e%97%e5%9d%a4%e7%87%bf%ef%bc%9a%e9%80%99%e5%80%8b%e5%9c%b0%e6%96%b9%e9%82%84%e9%9c%80%e4%b8%8d%e9%9c%80%e8%a6%81%e6%88%91%e7%9a%84%e6%96%87/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [中學玩社際話劇比賽　跟《老表》編劇上堂　港人奪臺北戲劇最佳編劇：多謝家鄉香港 – 大城誌](https://hkcitycreation.com/2026/07/10/%e4%b8%ad%e5%ad%b8%e7%8e%a9%e7%a4%be%e9%9a%9b%e8%a9%b1%e5%8a%87%e6%af%94%e8%b3%bd%e3%80%80%e8%b7%9f%e3%80%8a%e8%80%81%e8%a1%a8%e3%80%8b%e7%b7%a8%e5%8a%87%e4%b8%8a%e5%a0%82%e3%80%80%e6%b8%af%e4%ba%ba/)
+## [中學玩社際話劇比賽　跟《老表》編劇上堂　港人奪臺北戲劇最佳編劇：多謝家鄉香港](https://hkcitycreation.com/2026/07/10/%e4%b8%ad%e5%ad%b8%e7%8e%a9%e7%a4%be%e9%9a%9b%e8%a9%b1%e5%8a%87%e6%af%94%e8%b3%bd%e3%80%80%e8%b7%9f%e3%80%8a%e8%80%81%e8%a1%a8%e3%80%8b%e7%b7%a8%e5%8a%87%e4%b8%8a%e5%a0%82%e3%80%80%e6%b8%af%e4%ba%ba/)
 
 *2026-07-10*
 
@@ -813,11 +813,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fkayan-Cheung_4.jpg&q=75)
 
-> 原文出處：[中學玩社際話劇比賽　跟《老表》編劇上堂　港人奪臺北戲劇最佳編劇：多謝家鄉香港 – 大城誌](https://hkcitycreation.com/2026/07/10/%e4%b8%ad%e5%ad%b8%e7%8e%a9%e7%a4%be%e9%9a%9b%e8%a9%b1%e5%8a%87%e6%af%94%e8%b3%bd%e3%80%80%e8%b7%9f%e3%80%8a%e8%80%81%e8%a1%a8%e3%80%8b%e7%b7%a8%e5%8a%87%e4%b8%8a%e5%a0%82%e3%80%80%e6%b8%af%e4%ba%ba/)｜授權：CC BY-NC 4.0
+> 原文出處：[中學玩社際話劇比賽　跟《老表》編劇上堂　港人奪臺北戲劇最佳編劇：多謝家鄉香港](https://hkcitycreation.com/2026/07/10/%e4%b8%ad%e5%ad%b8%e7%8e%a9%e7%a4%be%e9%9a%9b%e8%a9%b1%e5%8a%87%e6%af%94%e8%b3%bd%e3%80%80%e8%b7%9f%e3%80%8a%e8%80%81%e8%a1%a8%e3%80%8b%e7%b7%a8%e5%8a%87%e4%b8%8a%e5%a0%82%e3%80%80%e6%b8%af%e4%ba%ba/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [青春輓歌　解散抉擇　《喜劇開場》導演羅耀輝：失敗從不可恥 – 大城誌](https://hkcitycreation.com/2026/06/07/%e9%9d%92%e6%98%a5%e8%bc%93%e6%ad%8c%e3%80%80%e8%a7%a3%e6%95%a3%e6%8a%89%e6%93%87%e3%80%80%e3%80%8a%e5%96%9c%e5%8a%87%e9%96%8b%e5%a0%b4%e3%80%8b%e5%b0%8e%e6%bc%94%e7%be%85%e8%80%80%e8%bc%9d%ef%bc%9a/)
+## [青春輓歌　解散抉擇　《喜劇開場》導演羅耀輝：失敗從不可恥](https://hkcitycreation.com/2026/06/07/%e9%9d%92%e6%98%a5%e8%bc%93%e6%ad%8c%e3%80%80%e8%a7%a3%e6%95%a3%e6%8a%89%e6%93%87%e3%80%80%e3%80%8a%e5%96%9c%e5%8a%87%e9%96%8b%e5%a0%b4%e3%80%8b%e5%b0%8e%e6%bc%94%e7%be%85%e8%80%80%e8%bc%9d%ef%bc%9a/)
 
 *2026-06-07*
 
@@ -859,11 +859,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F06%2FP1017299.jpg&q=75)
 
-> 原文出處：[青春輓歌　解散抉擇　《喜劇開場》導演羅耀輝：失敗從不可恥 – 大城誌](https://hkcitycreation.com/2026/06/07/%e9%9d%92%e6%98%a5%e8%bc%93%e6%ad%8c%e3%80%80%e8%a7%a3%e6%95%a3%e6%8a%89%e6%93%87%e3%80%80%e3%80%8a%e5%96%9c%e5%8a%87%e9%96%8b%e5%a0%b4%e3%80%8b%e5%b0%8e%e6%bc%94%e7%be%85%e8%80%80%e8%bc%9d%ef%bc%9a/)｜授權：CC BY-NC 4.0
+> 原文出處：[青春輓歌　解散抉擇　《喜劇開場》導演羅耀輝：失敗從不可恥](https://hkcitycreation.com/2026/06/07/%e9%9d%92%e6%98%a5%e8%bc%93%e6%ad%8c%e3%80%80%e8%a7%a3%e6%95%a3%e6%8a%89%e6%93%87%e3%80%80%e3%80%8a%e5%96%9c%e5%8a%87%e9%96%8b%e5%a0%b4%e3%80%8b%e5%b0%8e%e6%bc%94%e7%be%85%e8%80%80%e8%bc%9d%ef%bc%9a/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [六四37｜市民乘電車舉「64」啤酒　大學生維園看書悼念：要從行動尋找未來 – 大城誌](https://hkcitycreation.com/2026/06/05/%e5%85%ad%e5%9b%9b37%ef%bd%9c%e5%b8%82%e6%b0%91%e4%b9%98%e9%9b%bb%e8%bb%8a%e8%88%89%e3%80%8c64%e3%80%8d%e5%95%a4%e9%85%92%e3%80%80%e5%a4%a7%e5%ad%b8%e7%94%9f%e7%b6%ad%e5%9c%92%e7%9c%8b%e6%9b%b8/)
+## [六四37｜市民乘電車舉「64」啤酒　大學生維園看書悼念：要從行動尋找未來](https://hkcitycreation.com/2026/06/05/%e5%85%ad%e5%9b%9b37%ef%bd%9c%e5%b8%82%e6%b0%91%e4%b9%98%e9%9b%bb%e8%bb%8a%e8%88%89%e3%80%8c64%e3%80%8d%e5%95%a4%e9%85%92%e3%80%80%e5%a4%a7%e5%ad%b8%e7%94%9f%e7%b6%ad%e5%9c%92%e7%9c%8b%e6%9b%b8/)
 
 *2026-06-05*
 
@@ -891,11 +891,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 她指，過份集中的權力，就是扭曲人性的「哈哈鏡」，制衡權力是無可退讓、無從迴避。她說，六四這一天，去記念、去記錄、去分擔、去同行、去做那個更好的、也更自然的自己，能站穩腳跟，鍛練出抵禦權力腐蝕的抗體，方是打破專政輪迴，終結權力崇拜最可靠的依仗。
 
-> 原文出處：[六四37｜市民乘電車舉「64」啤酒　大學生維園看書悼念：要從行動尋找未來 – 大城誌](https://hkcitycreation.com/2026/06/05/%e5%85%ad%e5%9b%9b37%ef%bd%9c%e5%b8%82%e6%b0%91%e4%b9%98%e9%9b%bb%e8%bb%8a%e8%88%89%e3%80%8c64%e3%80%8d%e5%95%a4%e9%85%92%e3%80%80%e5%a4%a7%e5%ad%b8%e7%94%9f%e7%b6%ad%e5%9c%92%e7%9c%8b%e6%9b%b8/)｜授權：CC BY-NC 4.0
+> 原文出處：[六四37｜市民乘電車舉「64」啤酒　大學生維園看書悼念：要從行動尋找未來](https://hkcitycreation.com/2026/06/05/%e5%85%ad%e5%9b%9b37%ef%bd%9c%e5%b8%82%e6%b0%91%e4%b9%98%e9%9b%bb%e8%bb%8a%e8%88%89%e3%80%8c64%e3%80%8d%e5%95%a4%e9%85%92%e3%80%80%e5%a4%a7%e5%ad%b8%e7%94%9f%e7%b6%ad%e5%9c%92%e7%9c%8b%e6%9b%b8/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [漢華中學籃球教練涉掌摑學生　廿秒連環摑八次　助教旁觀不作為 – 大城誌](https://hkcitycreation.com/2026/06/02/%e6%bc%a2%e8%8f%af%e4%b8%ad%e5%ad%b8%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%b6%89%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%e3%80%80%e5%bb%bf%e7%a7%92%e9%80%a3%e7%92%b0%e6%91%91%e5%85%ab%e6%ac%a1%e3%80%80/)
+## [漢華中學籃球教練涉掌摑學生　廿秒連環摑八次　助教旁觀不作為](https://hkcitycreation.com/2026/06/02/%e6%bc%a2%e8%8f%af%e4%b8%ad%e5%ad%b8%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%b6%89%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%e3%80%80%e5%bb%bf%e7%a7%92%e9%80%a3%e7%92%b0%e6%91%91%e5%85%ab%e6%ac%a1%e3%80%80/)
 
 *2026-06-02*
 
@@ -931,11 +931,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_%25E6%25BC%25A2%25E8%258F%25AF%25E4%25B8%25AD%25E5%25AD%25B8%25E7%25B1%2583%25E7%2590%2583%25E6%2595%2599%25E7%25B7%25B4%25E6%258E%258C%25E6%2591%2591%25E5%25AD%25B8%25E7%2594%259F_WEB.png&q=75)
 
-> 原文出處：[漢華中學籃球教練涉掌摑學生　廿秒連環摑八次　助教旁觀不作為 – 大城誌](https://hkcitycreation.com/2026/06/02/%e6%bc%a2%e8%8f%af%e4%b8%ad%e5%ad%b8%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%b6%89%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%e3%80%80%e5%bb%bf%e7%a7%92%e9%80%a3%e7%92%b0%e6%91%91%e5%85%ab%e6%ac%a1%e3%80%80/)｜授權：CC BY-NC 4.0
+> 原文出處：[漢華中學籃球教練涉掌摑學生　廿秒連環摑八次　助教旁觀不作為](https://hkcitycreation.com/2026/06/02/%e6%bc%a2%e8%8f%af%e4%b8%ad%e5%ad%b8%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%b6%89%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%e3%80%80%e5%bb%bf%e7%a7%92%e9%80%a3%e7%92%b0%e6%91%91%e5%85%ab%e6%ac%a1%e3%80%80/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [籃球教練掌摑學生｜救助兒童會：傷害不只肢體　包括當眾受辱創傷 – 大城誌](https://hkcitycreation.com/2026/06/02/%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%ef%bd%9c%e6%95%91%e5%8a%a9%e5%85%92%e7%ab%a5%e6%9c%83%ef%bc%9a%e5%82%b7%e5%ae%b3%e4%b8%8d%e5%8f%aa%e8%82%a2%e9%ab%94%e3%80%80/)
+## [籃球教練掌摑學生｜救助兒童會：傷害不只肢體　包括當眾受辱創傷](https://hkcitycreation.com/2026/06/02/%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%ef%bd%9c%e6%95%91%e5%8a%a9%e5%85%92%e7%ab%a5%e6%9c%83%ef%bc%9a%e5%82%b7%e5%ae%b3%e4%b8%8d%e5%8f%aa%e8%82%a2%e9%ab%94%e3%80%80/)
 
 *2026-06-02*
 
@@ -949,11 +949,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 她強調，保護兒童不是個別機構的責任，而是整個社會的共同責任，促請政府進一步完善兒童保護制度，包括檢視現行強制舉報機制的涵蓋範圍，積極考慮納入體育及活動教練等與兒童密切接觸的人員。她呼籲如任何人懷疑兒童正面對傷害，切勿沉默，應盡快向學校管理層、社會福利署、警方或其他相關主管部門求助及舉報。《強制舉報虐待兒童條例》已經生效，但制度要真正發揮作用，仍有賴社會各界共同建立預防文化。
 
-> 原文出處：[籃球教練掌摑學生｜救助兒童會：傷害不只肢體　包括當眾受辱創傷 – 大城誌](https://hkcitycreation.com/2026/06/02/%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%ef%bd%9c%e6%95%91%e5%8a%a9%e5%85%92%e7%ab%a5%e6%9c%83%ef%bc%9a%e5%82%b7%e5%ae%b3%e4%b8%8d%e5%8f%aa%e8%82%a2%e9%ab%94%e3%80%80/)｜授權：CC BY-NC 4.0
+> 原文出處：[籃球教練掌摑學生｜救助兒童會：傷害不只肢體　包括當眾受辱創傷](https://hkcitycreation.com/2026/06/02/%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%ef%bd%9c%e6%95%91%e5%8a%a9%e5%85%92%e7%ab%a5%e6%9c%83%ef%bc%9a%e5%82%b7%e5%ae%b3%e4%b8%8d%e5%8f%aa%e8%82%a2%e9%ab%94%e3%80%80/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [籃球教練掌摑學生｜學生：傷心恐怖、我哋驚佢　翁金驊：用了不當方式責罰、深表歉意 – 大城誌](https://hkcitycreation.com/2026/06/02/%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%ef%bd%9c%e5%ad%b8%e7%94%9f%ef%bc%9a%e5%82%b7%e5%bf%83%e6%81%90%e6%80%96%e3%80%81%e6%88%91%e5%93%8b%e9%a9%9a%e4%bd%a2%e3%80%80/)
+## [籃球教練掌摑學生｜學生：傷心恐怖、我哋驚佢　翁金驊：用了不當方式責罰、深表歉意](https://hkcitycreation.com/2026/06/02/%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%ef%bd%9c%e5%ad%b8%e7%94%9f%ef%bc%9a%e5%82%b7%e5%bf%83%e6%81%90%e6%80%96%e3%80%81%e6%88%91%e5%93%8b%e9%a9%9a%e4%bd%a2%e3%80%80/)
 
 *2026-06-02*
 
@@ -975,11 +975,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 至於教育局發言人近晚上七時回覆指，非常關注有關事件，知悉後即時聯絡學校跟進。學校已啓動危機處理小組跟進，即時暫停相關教練的職務，為有需要的學生及家長提供輔導和支援。當局已要求學校嚴肅跟進事件及盡快提交報告，詳細交代事件。發言人指，教師是學生的楷模，其言行、操守、價值觀對學生影響深遠。如教師被證實違反專業操守，當局必定會嚴肅跟進。
 
-> 原文出處：[籃球教練掌摑學生｜學生：傷心恐怖、我哋驚佢　翁金驊：用了不當方式責罰、深表歉意 – 大城誌](https://hkcitycreation.com/2026/06/02/%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%ef%bd%9c%e5%ad%b8%e7%94%9f%ef%bc%9a%e5%82%b7%e5%bf%83%e6%81%90%e6%80%96%e3%80%81%e6%88%91%e5%93%8b%e9%a9%9a%e4%bd%a2%e3%80%80/)｜授權：CC BY-NC 4.0
+> 原文出處：[籃球教練掌摑學生｜學生：傷心恐怖、我哋驚佢　翁金驊：用了不當方式責罰、深表歉意](https://hkcitycreation.com/2026/06/02/%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%ef%bd%9c%e5%ad%b8%e7%94%9f%ef%bc%9a%e5%82%b7%e5%bf%83%e6%81%90%e6%80%96%e3%80%81%e6%88%91%e5%93%8b%e9%a9%9a%e4%bd%a2%e3%80%80/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [宏福苑聾人災民展能節奪獎　勉勵街坊堅強發光不要放棄 – 大城誌](https://hkcitycreation.com/2026/05/29/%e5%ae%8f%e7%a6%8f%e8%8b%91%e8%81%be%e4%ba%ba%e7%81%bd%e6%b0%91%e5%b1%95%e8%83%bd%e7%af%80%e5%a5%aa%e7%8d%8e%e3%80%80%e5%8b%89%e5%8b%b5%e8%a1%97%e5%9d%8a%e5%a0%85%e5%bc%b7%e7%99%bc%e5%85%89%e4%b8%8d/)
+## [宏福苑聾人災民展能節奪獎　勉勵街坊堅強發光不要放棄](https://hkcitycreation.com/2026/05/29/%e5%ae%8f%e7%a6%8f%e8%8b%91%e8%81%be%e4%ba%ba%e7%81%bd%e6%b0%91%e5%b1%95%e8%83%bd%e7%af%80%e5%a5%aa%e7%8d%8e%e3%80%80%e5%8b%89%e5%8b%b5%e8%a1%97%e5%9d%8a%e5%a0%85%e5%bc%b7%e7%99%bc%e5%85%89%e4%b8%8d/)
 
 *2026-05-29*
 
@@ -1003,11 +1003,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F20260529_light_9.jpg&q=75)
 
-> 原文出處：[宏福苑聾人災民展能節奪獎　勉勵街坊堅強發光不要放棄 – 大城誌](https://hkcitycreation.com/2026/05/29/%e5%ae%8f%e7%a6%8f%e8%8b%91%e8%81%be%e4%ba%ba%e7%81%bd%e6%b0%91%e5%b1%95%e8%83%bd%e7%af%80%e5%a5%aa%e7%8d%8e%e3%80%80%e5%8b%89%e5%8b%b5%e8%a1%97%e5%9d%8a%e5%a0%85%e5%bc%b7%e7%99%bc%e5%85%89%e4%b8%8d/)｜授權：CC BY-NC 4.0
+> 原文出處：[宏福苑聾人災民展能節奪獎　勉勵街坊堅強發光不要放棄](https://hkcitycreation.com/2026/05/29/%e5%ae%8f%e7%a6%8f%e8%8b%91%e8%81%be%e4%ba%ba%e7%81%bd%e6%b0%91%e5%b1%95%e8%83%bd%e7%af%80%e5%a5%aa%e7%8d%8e%e3%80%80%e5%8b%89%e5%8b%b5%e8%a1%97%e5%9d%8a%e5%a0%85%e5%bc%b7%e7%99%bc%e5%85%89%e4%b8%8d/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [Comic Con開幕前夕DQ參展插畫師　來電曾提牽涉多部門看得很「deep」　K.Chung：堅持創作活得磊落 – 大城誌](https://hkcitycreation.com/2026/05/28/comic-con%e9%96%8b%e5%b9%95%e5%89%8d%e5%a4%95dq%e5%8f%83%e5%b1%95%e6%8f%92%e7%95%ab%e5%b8%ab%e3%80%80%e4%be%86%e9%9b%bb%e6%9b%be%e6%8f%90%e7%89%bd%e6%b6%89%e5%a4%9a%e9%83%a8%e9%96%80%e7%9c%8b%e5%be%97/)
+## [Comic Con開幕前夕DQ參展插畫師　來電曾提牽涉多部門看得很「deep」　K.Chung：堅持創作活得磊落](https://hkcitycreation.com/2026/05/28/comic-con%e9%96%8b%e5%b9%95%e5%89%8d%e5%a4%95dq%e5%8f%83%e5%b1%95%e6%8f%92%e7%95%ab%e5%b8%ab%e3%80%80%e4%be%86%e9%9b%bb%e6%9b%be%e6%8f%90%e7%89%bd%e6%b6%89%e5%a4%9a%e9%83%a8%e9%96%80%e7%9c%8b%e5%be%97/)
 
 *2026-05-28*
 
@@ -1029,11 +1029,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fcomic-con_8.jpg&q=75)
 
-> 原文出處：[Comic Con開幕前夕DQ參展插畫師　來電曾提牽涉多部門看得很「deep」　K.Chung：堅持創作活得磊落 – 大城誌](https://hkcitycreation.com/2026/05/28/comic-con%e9%96%8b%e5%b9%95%e5%89%8d%e5%a4%95dq%e5%8f%83%e5%b1%95%e6%8f%92%e7%95%ab%e5%b8%ab%e3%80%80%e4%be%86%e9%9b%bb%e6%9b%be%e6%8f%90%e7%89%bd%e6%b6%89%e5%a4%9a%e9%83%a8%e9%96%80%e7%9c%8b%e5%be%97/)｜授權：CC BY-NC 4.0
+> 原文出處：[Comic Con開幕前夕DQ參展插畫師　來電曾提牽涉多部門看得很「deep」　K.Chung：堅持創作活得磊落](https://hkcitycreation.com/2026/05/28/comic-con%e9%96%8b%e5%b9%95%e5%89%8d%e5%a4%95dq%e5%8f%83%e5%b1%95%e6%8f%92%e7%95%ab%e5%b8%ab%e3%80%80%e4%be%86%e9%9b%bb%e6%9b%be%e6%8f%90%e7%89%bd%e6%b6%89%e5%a4%9a%e9%83%a8%e9%96%80%e7%9c%8b%e5%be%97/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [繼Pink Dot HK被拒租場後　新城煞停下周開播《自己人》節目 – 大城誌](https://hkcitycreation.com/2026/05/20/%e7%b9%bcpink-dot-hk%e8%a2%ab%e6%8b%92%e7%a7%9f%e5%a0%b4%e5%be%8c%e3%80%80%e6%96%b0%e5%9f%8e%e7%85%9e%e5%81%9c%e4%b8%8b%e5%91%a8%e9%96%8b%e6%92%ad%e3%80%8a%e8%87%aa%e5%b7%b1%e4%ba%ba%e3%80%8b%e7%af%80/)
+## [繼Pink Dot HK被拒租場後　新城煞停下周開播《自己人》節目](https://hkcitycreation.com/2026/05/20/%e7%b9%bcpink-dot-hk%e8%a2%ab%e6%8b%92%e7%a7%9f%e5%a0%b4%e5%be%8c%e3%80%80%e6%96%b0%e5%9f%8e%e7%85%9e%e5%81%9c%e4%b8%8b%e5%91%a8%e9%96%8b%e6%92%ad%e3%80%8a%e8%87%aa%e5%b7%b1%e4%ba%ba%e3%80%8b%e7%af%80/)
 
 *2026-05-20*
 
@@ -1051,11 +1051,11 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F%25E8%2587%25AA%25E5%25B7%25B1%25E4%25BA%25BA.jpg&q=75)
 
-> 原文出處：[繼Pink Dot HK被拒租場後　新城煞停下周開播《自己人》節目 – 大城誌](https://hkcitycreation.com/2026/05/20/%e7%b9%bcpink-dot-hk%e8%a2%ab%e6%8b%92%e7%a7%9f%e5%a0%b4%e5%be%8c%e3%80%80%e6%96%b0%e5%9f%8e%e7%85%9e%e5%81%9c%e4%b8%8b%e5%91%a8%e9%96%8b%e6%92%ad%e3%80%8a%e8%87%aa%e5%b7%b1%e4%ba%ba%e3%80%8b%e7%af%80/)｜授權：CC BY-NC 4.0
+> 原文出處：[繼Pink Dot HK被拒租場後　新城煞停下周開播《自己人》節目](https://hkcitycreation.com/2026/05/20/%e7%b9%bcpink-dot-hk%e8%a2%ab%e6%8b%92%e7%a7%9f%e5%a0%b4%e5%be%8c%e3%80%80%e6%96%b0%e5%9f%8e%e7%85%9e%e5%81%9c%e4%b8%8b%e5%91%a8%e9%96%8b%e6%92%ad%e3%80%8a%e8%87%aa%e5%b7%b1%e4%ba%ba%e3%80%8b%e7%af%80/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [原定下月赤柱舉行　Pink Dot HK申請牌照無回音　被領展拒租場腰斬活動 – 大城誌](https://hkcitycreation.com/2026/05/18/%e5%8e%9f%e5%ae%9a%e4%b8%8b%e6%9c%88%e8%b5%a4%e6%9f%b1%e8%88%89%e8%a1%8c%e3%80%80pink-dot-hk%e7%94%b3%e8%ab%8b%e7%89%8c%e7%85%a7%e7%84%a1%e5%9b%9e%e9%9f%b3%e3%80%80%e8%a2%ab%e9%a0%98%e5%b1%95%e6%8b%92/)
+## [原定下月赤柱舉行　Pink Dot HK申請牌照無回音　被領展拒租場腰斬活動](https://hkcitycreation.com/2026/05/18/%e5%8e%9f%e5%ae%9a%e4%b8%8b%e6%9c%88%e8%b5%a4%e6%9f%b1%e8%88%89%e8%a1%8c%e3%80%80pink-dot-hk%e7%94%b3%e8%ab%8b%e7%89%8c%e7%85%a7%e7%84%a1%e5%9b%9e%e9%9f%b3%e3%80%80%e8%a2%ab%e9%a0%98%e5%b1%95%e6%8b%92/)
 
 *2026-05-18*
 
@@ -1073,11 +1073,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 翻查資料，Pink Dot HK去年10月曾打算在西九文化區舉行活動，但活動前約兩個月，大會收到西九通知，稱無法租用場地，但未有提供原因，最終在7月31日公告取消活動。總監梁兆輝當時受訪指，與西九已合作多年，對拒絕借場感到遺憾。他不猜測真實的理由，但事件惹來公眾揣測，或多或少會影響國際城市形象。
 
-> 原文出處：[原定下月赤柱舉行　Pink Dot HK申請牌照無回音　被領展拒租場腰斬活動 – 大城誌](https://hkcitycreation.com/2026/05/18/%e5%8e%9f%e5%ae%9a%e4%b8%8b%e6%9c%88%e8%b5%a4%e6%9f%b1%e8%88%89%e8%a1%8c%e3%80%80pink-dot-hk%e7%94%b3%e8%ab%8b%e7%89%8c%e7%85%a7%e7%84%a1%e5%9b%9e%e9%9f%b3%e3%80%80%e8%a2%ab%e9%a0%98%e5%b1%95%e6%8b%92/)｜授權：CC BY-NC 4.0
+> 原文出處：[原定下月赤柱舉行　Pink Dot HK申請牌照無回音　被領展拒租場腰斬活動](https://hkcitycreation.com/2026/05/18/%e5%8e%9f%e5%ae%9a%e4%b8%8b%e6%9c%88%e8%b5%a4%e6%9f%b1%e8%88%89%e8%a1%8c%e3%80%80pink-dot-hk%e7%94%b3%e8%ab%8b%e7%89%8c%e7%85%a7%e7%84%a1%e5%9b%9e%e9%9f%b3%e3%80%80%e8%a2%ab%e9%a0%98%e5%b1%95%e6%8b%92/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [廖子妤封后　梁家輝封帝　《再見UFO》奪最佳電影：一定要令下一代驕傲 – 大城誌](https://hkcitycreation.com/2026/04/19/%e5%bb%96%e5%ad%90%e5%a6%a4%e5%b0%81%e5%90%8e%e3%80%80%e6%a2%81%e5%ae%b6%e8%bc%9d%e5%b0%81%e5%b8%9d%e3%80%80%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%a5%aa%e6%9c%80%e4%bd%b3%e9%9b%bb%e5%bd%b1/)
+## [廖子妤封后　梁家輝封帝　《再見UFO》奪最佳電影：一定要令下一代驕傲](https://hkcitycreation.com/2026/04/19/%e5%bb%96%e5%ad%90%e5%a6%a4%e5%b0%81%e5%90%8e%e3%80%80%e6%a2%81%e5%ae%b6%e8%bc%9d%e5%b0%81%e5%b8%9d%e3%80%80%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%a5%aa%e6%9c%80%e4%bd%b3%e9%9b%bb%e5%bd%b1/)
 
 *2026-04-19*
 
@@ -1137,11 +1137,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 最佳視覺效果：伊諾、余日東、周劍鴻、黎子飛《風林火山》
 
-> 原文出處：[廖子妤封后　梁家輝封帝　《再見UFO》奪最佳電影：一定要令下一代驕傲 – 大城誌](https://hkcitycreation.com/2026/04/19/%e5%bb%96%e5%ad%90%e5%a6%a4%e5%b0%81%e5%90%8e%e3%80%80%e6%a2%81%e5%ae%b6%e8%bc%9d%e5%b0%81%e5%b8%9d%e3%80%80%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%a5%aa%e6%9c%80%e4%bd%b3%e9%9b%bb%e5%bd%b1/)｜授權：CC BY-NC 4.0
+> 原文出處：[廖子妤封后　梁家輝封帝　《再見UFO》奪最佳電影：一定要令下一代驕傲](https://hkcitycreation.com/2026/04/19/%e5%bb%96%e5%ad%90%e5%a6%a4%e5%b0%81%e5%90%8e%e3%80%80%e6%a2%81%e5%ae%b6%e8%bc%9d%e5%b0%81%e5%b8%9d%e3%80%80%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%a5%aa%e6%9c%80%e4%bd%b3%e9%9b%bb%e5%bd%b1/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [高先電影：不會安排《給十九歲的我》參展　深感遺憾 – 大城誌](https://hkcitycreation.com/2026/04/12/%e9%ab%98%e5%85%88%e9%9b%bb%e5%bd%b1%ef%bc%9a%e4%b8%8d%e6%9c%83%e5%ae%89%e6%8e%92%e3%80%8a%e7%b5%a6%e5%8d%81%e4%b9%9d%e6%ad%b2%e7%9a%84%e6%88%91%e3%80%8b%e5%8f%83%e5%b1%95%e3%80%80%e6%b7%b1%e6%84%9f/)
+## [高先電影：不會安排《給十九歲的我》參展　深感遺憾](https://hkcitycreation.com/2026/04/12/%e9%ab%98%e5%85%88%e9%9b%bb%e5%bd%b1%ef%bc%9a%e4%b8%8d%e6%9c%83%e5%ae%89%e6%8e%92%e3%80%8a%e7%b5%a6%e5%8d%81%e4%b9%9d%e6%ad%b2%e7%9a%84%e6%88%91%e3%80%8b%e5%8f%83%e5%b1%95%e3%80%80%e6%b7%b1%e6%84%9f/)
 
 *2026-04-12*
 
@@ -1153,11 +1153,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 相關報道： 英華女校稱未授權《給十九歲的我》參展　團隊：學校割蓆對社會講大話　高先：不會放映爭議部份
 
-> 原文出處：[高先電影：不會安排《給十九歲的我》參展　深感遺憾 – 大城誌](https://hkcitycreation.com/2026/04/12/%e9%ab%98%e5%85%88%e9%9b%bb%e5%bd%b1%ef%bc%9a%e4%b8%8d%e6%9c%83%e5%ae%89%e6%8e%92%e3%80%8a%e7%b5%a6%e5%8d%81%e4%b9%9d%e6%ad%b2%e7%9a%84%e6%88%91%e3%80%8b%e5%8f%83%e5%b1%95%e3%80%80%e6%b7%b1%e6%84%9f/)｜授權：CC BY-NC 4.0
+> 原文出處：[高先電影：不會安排《給十九歲的我》參展　深感遺憾](https://hkcitycreation.com/2026/04/12/%e9%ab%98%e5%85%88%e9%9b%bb%e5%bd%b1%ef%bc%9a%e4%b8%8d%e6%9c%83%e5%ae%89%e6%8e%92%e3%80%8a%e7%b5%a6%e5%8d%81%e4%b9%9d%e6%ad%b2%e7%9a%84%e6%88%91%e3%80%8b%e5%8f%83%e5%b1%95%e3%80%80%e6%b7%b1%e6%84%9f/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [英華女校稱未授權《給十九歲的我》參展　團隊：學校割蓆對社會講大話　高先：不會放映爭議部份 – 大城誌](https://hkcitycreation.com/2026/04/10/%e8%8b%b1%e8%8f%af%e5%a5%b3%e6%a0%a1%e7%a8%b1%e6%9c%aa%e6%8e%88%e6%ac%8a%e3%80%8a%e7%b5%a6%e5%8d%81%e4%b9%9d%e6%ad%b2%e7%9a%84%e6%88%91%e3%80%8b%e5%8f%83%e5%b1%95%e3%80%80%e5%9c%98%e9%9a%8a%ef%bc%9a/)
+## [英華女校稱未授權《給十九歲的我》參展　團隊：學校割蓆對社會講大話　高先：不會放映爭議部份](https://hkcitycreation.com/2026/04/10/%e8%8b%b1%e8%8f%af%e5%a5%b3%e6%a0%a1%e7%a8%b1%e6%9c%aa%e6%8e%88%e6%ac%8a%e3%80%8a%e7%b5%a6%e5%8d%81%e4%b9%9d%e6%ad%b2%e7%9a%84%e6%88%91%e3%80%8b%e5%8f%83%e5%b1%95%e3%80%80%e5%9c%98%e9%9a%8a%ef%bc%9a/)
 
 *2026-04-10*
 
@@ -1205,11 +1205,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2F%25E9%25AB%2598%25E5%2585%2588.jpg&q=75)
 
-> 原文出處：[英華女校稱未授權《給十九歲的我》參展　團隊：學校割蓆對社會講大話　高先：不會放映爭議部份 – 大城誌](https://hkcitycreation.com/2026/04/10/%e8%8b%b1%e8%8f%af%e5%a5%b3%e6%a0%a1%e7%a8%b1%e6%9c%aa%e6%8e%88%e6%ac%8a%e3%80%8a%e7%b5%a6%e5%8d%81%e4%b9%9d%e6%ad%b2%e7%9a%84%e6%88%91%e3%80%8b%e5%8f%83%e5%b1%95%e3%80%80%e5%9c%98%e9%9a%8a%ef%bc%9a/)｜授權：CC BY-NC 4.0
+> 原文出處：[英華女校稱未授權《給十九歲的我》參展　團隊：學校割蓆對社會講大話　高先：不會放映爭議部份](https://hkcitycreation.com/2026/04/10/%e8%8b%b1%e8%8f%af%e5%a5%b3%e6%a0%a1%e7%a8%b1%e6%9c%aa%e6%8e%88%e6%ac%8a%e3%80%8a%e7%b5%a6%e5%8d%81%e4%b9%9d%e6%ad%b2%e7%9a%84%e6%88%91%e3%80%8b%e5%8f%83%e5%b1%95%e3%80%80%e5%9c%98%e9%9a%8a%ef%bc%9a/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [誰是好人　誰是壞人？　維港兩岸　兩種論述歷史的方式 – 大城誌](https://hkcitycreation.com/2026/04/08/%e8%aa%b0%e6%98%af%e5%a5%bd%e4%ba%ba%e3%80%80%e8%aa%b0%e6%98%af%e5%a3%9e%e4%ba%ba%ef%bc%9f%e3%80%80%e7%b6%ad%e6%b8%af%e5%85%a9%e5%b2%b8%e3%80%80%e5%85%a9%e7%a8%ae%e8%ab%96%e8%bf%b0%e6%ad%b7%e5%8f%b2/)
+## [誰是好人　誰是壞人？　維港兩岸　兩種論述歷史的方式](https://hkcitycreation.com/2026/04/08/%e8%aa%b0%e6%98%af%e5%a5%bd%e4%ba%ba%e3%80%80%e8%aa%b0%e6%98%af%e5%a3%9e%e4%ba%ba%ef%bc%9f%e3%80%80%e7%b6%ad%e6%b8%af%e5%85%a9%e5%b2%b8%e3%80%80%e5%85%a9%e7%a8%ae%e8%ab%96%e8%bf%b0%e6%ad%b7%e5%8f%b2/)
 
 *2026-04-08*
 
@@ -1253,11 +1253,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 誰是好人、誰是壞人；誰是施壓者、誰是受壓者；誰是英雄、誰是侵略者；這些形象彷彿一目了然。如果歷史是這麼簡單就好了，歷史非童話故事，更非二元對立就能梳理得到，往往不能忽略當中的交叉性和複雜性。書中引用歷史上種族清洗等暴力事件來提醒大眾，論述歷史可以是危險的，通過排除他者、異質記憶和個體的經歷，有機會成為逼害他人的工具和民族主義的燃料，所以我們要警覺歷史敘事背後的權力，誰在論述、誰人被排除在外、這個敘事如何塑造未來想像，而非被這些話語牽著走。
 
-> 原文出處：[誰是好人　誰是壞人？　維港兩岸　兩種論述歷史的方式 – 大城誌](https://hkcitycreation.com/2026/04/08/%e8%aa%b0%e6%98%af%e5%a5%bd%e4%ba%ba%e3%80%80%e8%aa%b0%e6%98%af%e5%a3%9e%e4%ba%ba%ef%bc%9f%e3%80%80%e7%b6%ad%e6%b8%af%e5%85%a9%e5%b2%b8%e3%80%80%e5%85%a9%e7%a8%ae%e8%ab%96%e8%bf%b0%e6%ad%b7%e5%8f%b2/)｜授權：CC BY-NC 4.0
+> 原文出處：[誰是好人　誰是壞人？　維港兩岸　兩種論述歷史的方式](https://hkcitycreation.com/2026/04/08/%e8%aa%b0%e6%98%af%e5%a5%bd%e4%ba%ba%e3%80%80%e8%aa%b0%e6%98%af%e5%a3%9e%e4%ba%ba%ef%bc%9f%e3%80%80%e7%b6%ad%e6%b8%af%e5%85%a9%e5%b2%b8%e3%80%80%e5%85%a9%e7%a8%ae%e8%ab%96%e8%bf%b0%e6%ad%b7%e5%8f%b2/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [歷史博物館重開香港故事展　至少29次形容英國「強佔」　刪聲援八九遊行相、港督介紹 – 大城誌](https://hkcitycreation.com/2026/04/08/%e6%ad%b7%e5%8f%b2%e5%8d%9a%e7%89%a9%e9%a4%a8%e9%87%8d%e9%96%8b%e9%a6%99%e6%b8%af%e6%95%85%e4%ba%8b%e5%b1%95%e3%80%80%e8%87%b3%e5%b0%9129%e6%ac%a1%e5%bd%a2%e5%ae%b9%e8%8b%b1%e5%9c%8b%e3%80%8c%e5%bc%b7/)
+## [歷史博物館重開香港故事展　至少29次形容英國「強佔」　刪聲援八九遊行相、港督介紹](https://hkcitycreation.com/2026/04/08/%e6%ad%b7%e5%8f%b2%e5%8d%9a%e7%89%a9%e9%a4%a8%e9%87%8d%e9%96%8b%e9%a6%99%e6%b8%af%e6%95%85%e4%ba%8b%e5%b1%95%e3%80%80%e8%87%b3%e5%b0%9129%e6%ac%a1%e5%bd%a2%e5%ae%b9%e8%8b%b1%e5%9c%8b%e3%80%8c%e5%bc%b7/)
 
 *2026-04-08*
 
@@ -1293,11 +1293,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FP1005993.jpg&q=75)
 
-> 原文出處：[歷史博物館重開香港故事展　至少29次形容英國「強佔」　刪聲援八九遊行相、港督介紹 – 大城誌](https://hkcitycreation.com/2026/04/08/%e6%ad%b7%e5%8f%b2%e5%8d%9a%e7%89%a9%e9%a4%a8%e9%87%8d%e9%96%8b%e9%a6%99%e6%b8%af%e6%95%85%e4%ba%8b%e5%b1%95%e3%80%80%e8%87%b3%e5%b0%9129%e6%ac%a1%e5%bd%a2%e5%ae%b9%e8%8b%b1%e5%9c%8b%e3%80%8c%e5%bc%b7/)｜授權：CC BY-NC 4.0
+> 原文出處：[歷史博物館重開香港故事展　至少29次形容英國「強佔」　刪聲援八九遊行相、港督介紹](https://hkcitycreation.com/2026/04/08/%e6%ad%b7%e5%8f%b2%e5%8d%9a%e7%89%a9%e9%a4%a8%e9%87%8d%e9%96%8b%e9%a6%99%e6%b8%af%e6%95%85%e4%ba%8b%e5%b1%95%e3%80%80%e8%87%b3%e5%b0%9129%e6%ac%a1%e5%bd%a2%e5%ae%b9%e8%8b%b1%e5%9c%8b%e3%80%8c%e5%bc%b7/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [從街道照片寫到白色恐怖　余震宇翻歷史檔案舊報紙　寫小人物如何承受時代創傷 – 大城誌](https://hkcitycreation.com/2026/04/07/%e5%be%9e%e8%a1%97%e9%81%93%e7%85%a7%e7%89%87%e5%af%ab%e5%88%b0%e7%99%bd%e8%89%b2%e6%81%90%e6%80%96%e3%80%80%e4%bd%99%e9%9c%87%e5%ae%87%e7%bf%bb%e6%ad%b7%e5%8f%b2%e6%aa%94%e6%a1%88%e8%88%8a%e5%a0%b1/)
+## [從街道照片寫到白色恐怖　余震宇翻歷史檔案舊報紙　寫小人物如何承受時代創傷](https://hkcitycreation.com/2026/04/07/%e5%be%9e%e8%a1%97%e9%81%93%e7%85%a7%e7%89%87%e5%af%ab%e5%88%b0%e7%99%bd%e8%89%b2%e6%81%90%e6%80%96%e3%80%80%e4%bd%99%e9%9c%87%e5%ae%87%e7%bf%bb%e6%ad%b7%e5%8f%b2%e6%aa%94%e6%a1%88%e8%88%8a%e5%a0%b1/)
 
 *2026-04-07*
 
@@ -1359,11 +1359,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2F%25E4%25BD%2599%25E9%259C%2587%25E5%25AE%2587_.jpeg&q=75)
 
-> 原文出處：[從街道照片寫到白色恐怖　余震宇翻歷史檔案舊報紙　寫小人物如何承受時代創傷 – 大城誌](https://hkcitycreation.com/2026/04/07/%e5%be%9e%e8%a1%97%e9%81%93%e7%85%a7%e7%89%87%e5%af%ab%e5%88%b0%e7%99%bd%e8%89%b2%e6%81%90%e6%80%96%e3%80%80%e4%bd%99%e9%9c%87%e5%ae%87%e7%bf%bb%e6%ad%b7%e5%8f%b2%e6%aa%94%e6%a1%88%e8%88%8a%e5%a0%b1/)｜授權：CC BY-NC 4.0
+> 原文出處：[從街道照片寫到白色恐怖　余震宇翻歷史檔案舊報紙　寫小人物如何承受時代創傷](https://hkcitycreation.com/2026/04/07/%e5%be%9e%e8%a1%97%e9%81%93%e7%85%a7%e7%89%87%e5%af%ab%e5%88%b0%e7%99%bd%e8%89%b2%e6%81%90%e6%80%96%e3%80%80%e4%bd%99%e9%9c%87%e5%ae%87%e7%bf%bb%e6%ad%b7%e5%8f%b2%e6%aa%94%e6%a1%88%e8%88%8a%e5%a0%b1/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [香港國際電影節辦紀念展　勉年輕導演目光放遠、拍得誠懇 – 大城誌](https://hkcitycreation.com/2026/04/06/%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e8%be%a6%e7%b4%80%e5%bf%b5%e5%b1%95%e3%80%80%e5%8b%89%e5%b9%b4%e8%bc%95%e5%b0%8e%e6%bc%94%e7%9b%ae%e5%85%89%e6%94%be%e9%81%a0%e3%80%81/)
+## [香港國際電影節辦紀念展　勉年輕導演目光放遠、拍得誠懇](https://hkcitycreation.com/2026/04/06/%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e8%be%a6%e7%b4%80%e5%bf%b5%e5%b1%95%e3%80%80%e5%8b%89%e5%b9%b4%e8%bc%95%e5%b0%8e%e6%bc%94%e7%9b%ae%e5%85%89%e6%94%be%e9%81%a0%e3%80%81/)
 
 *2026-04-06*
 
@@ -1405,11 +1405,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FP1005808.jpg&q=75)
 
-> 原文出處：[香港國際電影節辦紀念展　勉年輕導演目光放遠、拍得誠懇 – 大城誌](https://hkcitycreation.com/2026/04/06/%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e8%be%a6%e7%b4%80%e5%bf%b5%e5%b1%95%e3%80%80%e5%8b%89%e5%b9%b4%e8%bc%95%e5%b0%8e%e6%bc%94%e7%9b%ae%e5%85%89%e6%94%be%e9%81%a0%e3%80%81/)｜授權：CC BY-NC 4.0
+> 原文出處：[香港國際電影節辦紀念展　勉年輕導演目光放遠、拍得誠懇](https://hkcitycreation.com/2026/04/06/%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e8%be%a6%e7%b4%80%e5%bf%b5%e5%b1%95%e3%80%80%e5%8b%89%e5%b9%b4%e8%bc%95%e5%b0%8e%e6%bc%94%e7%9b%ae%e5%85%89%e6%94%be%e9%81%a0%e3%80%81/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [《Yahoo新聞》停運　主管最後一番話：唔好灰心 – 大城誌](https://hkcitycreation.com/2026/04/01/%e3%80%8ayahoo%e6%96%b0%e8%81%9e%e3%80%8b%e5%81%9c%e9%81%8b%e3%80%80%e4%b8%bb%e7%ae%a1%e6%9c%80%e5%be%8c%e4%b8%80%e7%95%aa%e8%a9%b1%ef%bc%9a%e5%94%94%e5%a5%bd%e7%81%b0%e5%bf%83/)
+## [《Yahoo新聞》停運　主管最後一番話：唔好灰心](https://hkcitycreation.com/2026/04/01/%e3%80%8ayahoo%e6%96%b0%e8%81%9e%e3%80%8b%e5%81%9c%e9%81%8b%e3%80%80%e4%b8%bb%e7%ae%a1%e6%9c%80%e5%be%8c%e4%b8%80%e7%95%aa%e8%a9%b1%ef%bc%9a%e5%94%94%e5%a5%bd%e7%81%b0%e5%bf%83/)
 
 *2026-04-01*
 
@@ -1453,11 +1453,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 雖然我不完全是你們的一分子，但多謝你們在這趟旅程中，曾經招手、拖我上車，載過我一程，讓我在路程上走得更平坦、更暢順，沒有那麼孤單。
 
-> 原文出處：[《Yahoo新聞》停運　主管最後一番話：唔好灰心 – 大城誌](https://hkcitycreation.com/2026/04/01/%e3%80%8ayahoo%e6%96%b0%e8%81%9e%e3%80%8b%e5%81%9c%e9%81%8b%e3%80%80%e4%b8%bb%e7%ae%a1%e6%9c%80%e5%be%8c%e4%b8%80%e7%95%aa%e8%a9%b1%ef%bc%9a%e5%94%94%e5%a5%bd%e7%81%b0%e5%bf%83/)｜授權：CC BY-NC 4.0
+> 原文出處：[《Yahoo新聞》停運　主管最後一番話：唔好灰心](https://hkcitycreation.com/2026/04/01/%e3%80%8ayahoo%e6%96%b0%e8%81%9e%e3%80%8b%e5%81%9c%e9%81%8b%e3%80%80%e4%b8%bb%e7%ae%a1%e6%9c%80%e5%be%8c%e4%b8%80%e7%95%aa%e8%a9%b1%ef%bc%9a%e5%94%94%e5%a5%bd%e7%81%b0%e5%bf%83/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [尋覓初衷　爭取放映　香港國際電影節舵手破浪五十年 – 大城誌](https://hkcitycreation.com/2026/03/25/%e5%b0%8b%e8%a6%93%e5%88%9d%e8%a1%b7%e3%80%80%e7%88%ad%e5%8f%96%e6%94%be%e6%98%a0%e3%80%80%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e8%88%b5%e6%89%8b%e7%a0%b4%e6%b5%aa%e4%ba%94/)
+## [尋覓初衷　爭取放映　香港國際電影節舵手破浪五十年](https://hkcitycreation.com/2026/03/25/%e5%b0%8b%e8%a6%93%e5%88%9d%e8%a1%b7%e3%80%80%e7%88%ad%e5%8f%96%e6%94%be%e6%98%a0%e3%80%80%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e8%88%b5%e6%89%8b%e7%a0%b4%e6%b5%aa%e4%ba%94/)
 
 *2026-03-25*
 
@@ -1525,11 +1525,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 兜兜轉轉，幾年前筆者本來任職的新聞機構因為政治因素而停運，但想繼續寫，自設平台繼續以筆為耕，想不到的是，後來有機會在電影節訪問到伊朗康城影后、烏克蘭紀錄片導演，如今更坐在電影節的負責人面前，他們跟這個小子談及五十年的風雲幻變。原來只要繼續做、繼續寫，上天總不會待薄你，總會被看見的。
 
-> 原文出處：[尋覓初衷　爭取放映　香港國際電影節舵手破浪五十年 – 大城誌](https://hkcitycreation.com/2026/03/25/%e5%b0%8b%e8%a6%93%e5%88%9d%e8%a1%b7%e3%80%80%e7%88%ad%e5%8f%96%e6%94%be%e6%98%a0%e3%80%80%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e8%88%b5%e6%89%8b%e7%a0%b4%e6%b5%aa%e4%ba%94/)｜授權：CC BY-NC 4.0
+> 原文出處：[尋覓初衷　爭取放映　香港國際電影節舵手破浪五十年](https://hkcitycreation.com/2026/03/25/%e5%b0%8b%e8%a6%93%e5%88%9d%e8%a1%b7%e3%80%80%e7%88%ad%e5%8f%96%e6%94%be%e6%98%a0%e3%80%80%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e8%88%b5%e6%89%8b%e7%a0%b4%e6%b5%aa%e4%ba%94/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [白色恐怖《大濛》獲香港國際電影節首映　《我們不是什麼》控漠視公義變得習以為常 – 大城誌](https://hkcitycreation.com/2026/03/10/%e7%99%bd%e8%89%b2%e6%81%90%e6%80%96%e3%80%8a%e5%a4%a7%e6%bf%9b%e3%80%8b%e7%8d%b2%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e9%a6%96%e6%98%a0%e3%80%80%e3%80%8a%e6%88%91%e5%80%91/)
+## [白色恐怖《大濛》獲香港國際電影節首映　《我們不是什麼》控漠視公義變得習以為常](https://hkcitycreation.com/2026/03/10/%e7%99%bd%e8%89%b2%e6%81%90%e6%80%96%e3%80%8a%e5%a4%a7%e6%bf%9b%e3%80%8b%e7%8d%b2%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e9%a6%96%e6%98%a0%e3%80%80%e3%80%8a%e6%88%91%e5%80%91/)
 
 *2026-03-10*
 
@@ -1557,11 +1557,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 另外，金馬獎最佳紀錄片及最佳剪輯《隱蹟之書：重寫自我》，其導演、編劇及剪接雪美蓮，生於香港，十五歲隨家人移居加拿大，1976 年赴法定居，作品探討香港殖民歷史與身分認同的複雜課題，她將來港座談。
 
-> 原文出處：[白色恐怖《大濛》獲香港國際電影節首映　《我們不是什麼》控漠視公義變得習以為常 – 大城誌](https://hkcitycreation.com/2026/03/10/%e7%99%bd%e8%89%b2%e6%81%90%e6%80%96%e3%80%8a%e5%a4%a7%e6%bf%9b%e3%80%8b%e7%8d%b2%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e9%a6%96%e6%98%a0%e3%80%80%e3%80%8a%e6%88%91%e5%80%91/)｜授權：CC BY-NC 4.0
+> 原文出處：[白色恐怖《大濛》獲香港國際電影節首映　《我們不是什麼》控漠視公義變得習以為常](https://hkcitycreation.com/2026/03/10/%e7%99%bd%e8%89%b2%e6%81%90%e6%80%96%e3%80%8a%e5%a4%a7%e6%bf%9b%e3%80%8b%e7%8d%b2%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e9%9b%bb%e5%bd%b1%e7%af%80%e9%a6%96%e6%98%a0%e3%80%80%e3%80%8a%e6%88%91%e5%80%91/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [向上流、覓安穩、哭問命途　《再見UFO》再見香港黃金時代 – 大城誌](https://hkcitycreation.com/2026/02/07/%e5%90%91%e4%b8%8a%e6%b5%81%e3%80%81%e8%a6%93%e5%ae%89%e7%a9%a9%e3%80%81%e5%93%ad%e5%95%8f%e5%91%bd%e9%80%94%e3%80%80%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%86%8d%e8%a6%8b%e9%a6%99%e6%b8%af/)
+## [向上流、覓安穩、哭問命途　《再見UFO》再見香港黃金時代](https://hkcitycreation.com/2026/02/07/%e5%90%91%e4%b8%8a%e6%b5%81%e3%80%81%e8%a6%93%e5%ae%89%e7%a9%a9%e3%80%81%e5%93%ad%e5%95%8f%e5%91%bd%e9%80%94%e3%80%80%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%86%8d%e8%a6%8b%e9%a6%99%e6%b8%af/)
 
 *2026-02-07*
 
@@ -1587,11 +1587,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F02%2FUFO__.jpeg&q=75)
 
-> 原文出處：[向上流、覓安穩、哭問命途　《再見UFO》再見香港黃金時代 – 大城誌](https://hkcitycreation.com/2026/02/07/%e5%90%91%e4%b8%8a%e6%b5%81%e3%80%81%e8%a6%93%e5%ae%89%e7%a9%a9%e3%80%81%e5%93%ad%e5%95%8f%e5%91%bd%e9%80%94%e3%80%80%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%86%8d%e8%a6%8b%e9%a6%99%e6%b8%af/)｜授權：CC BY-NC 4.0
+> 原文出處：[向上流、覓安穩、哭問命途　《再見UFO》再見香港黃金時代](https://hkcitycreation.com/2026/02/07/%e5%90%91%e4%b8%8a%e6%b5%81%e3%80%81%e8%a6%93%e5%ae%89%e7%a9%a9%e3%80%81%e5%93%ad%e5%95%8f%e5%91%bd%e9%80%94%e3%80%80%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%86%8d%e8%a6%8b%e9%a6%99%e6%b8%af/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [《雨中的香港》奪獨立書店推薦大獎冠軍　吳靄儀：在艱難中互相慰問　創作新日常 – 大城誌](https://hkcitycreation.com/2026/01/27/%e3%80%8a%e9%9b%a8%e4%b8%ad%e7%9a%84%e9%a6%99%e6%b8%af%e3%80%8b%e5%a5%aa%e7%8d%a8%e7%ab%8b%e6%9b%b8%e5%ba%97%e6%8e%a8%e8%96%a6%e5%a4%a7%e7%8d%8e%e5%86%a0%e8%bb%8d%e3%80%80%e5%90%b3%e9%9d%84%e5%84%80/)
+## [《雨中的香港》奪獨立書店推薦大獎冠軍　吳靄儀：在艱難中互相慰問　創作新日常](https://hkcitycreation.com/2026/01/27/%e3%80%8a%e9%9b%a8%e4%b8%ad%e7%9a%84%e9%a6%99%e6%b8%af%e3%80%8b%e5%a5%aa%e7%8d%a8%e7%ab%8b%e6%9b%b8%e5%ba%97%e6%8e%a8%e8%96%a6%e5%a4%a7%e7%8d%8e%e5%86%a0%e8%bb%8d%e3%80%80%e5%90%b3%e9%9d%84%e5%84%80/)
 
 *2026-01-27*
 
@@ -1679,11 +1679,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FP1004233.jpg&q=75)
 
-> 原文出處：[《雨中的香港》奪獨立書店推薦大獎冠軍　吳靄儀：在艱難中互相慰問　創作新日常 – 大城誌](https://hkcitycreation.com/2026/01/27/%e3%80%8a%e9%9b%a8%e4%b8%ad%e7%9a%84%e9%a6%99%e6%b8%af%e3%80%8b%e5%a5%aa%e7%8d%a8%e7%ab%8b%e6%9b%b8%e5%ba%97%e6%8e%a8%e8%96%a6%e5%a4%a7%e7%8d%8e%e5%86%a0%e8%bb%8d%e3%80%80%e5%90%b3%e9%9d%84%e5%84%80/)｜授權：CC BY-NC 4.0
+> 原文出處：[《雨中的香港》奪獨立書店推薦大獎冠軍　吳靄儀：在艱難中互相慰問　創作新日常](https://hkcitycreation.com/2026/01/27/%e3%80%8a%e9%9b%a8%e4%b8%ad%e7%9a%84%e9%a6%99%e6%b8%af%e3%80%8b%e5%a5%aa%e7%8d%a8%e7%ab%8b%e6%9b%b8%e5%ba%97%e6%8e%a8%e8%96%a6%e5%a4%a7%e7%8d%8e%e5%86%a0%e8%bb%8d%e3%80%80%e5%90%b3%e9%9d%84%e5%84%80/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [金像風波後《不赦之罪》英國放映　譚善揚：人生不能盡如意　繼續創作發自內心電影 – 大城誌](https://hkcitycreation.com/2026/01/25/%e9%87%91%e5%83%8f%e9%a2%a8%e6%b3%a2%e5%be%8c%e3%80%8a%e4%b8%8d%e8%b5%a6%e4%b9%8b%e7%bd%aa%e3%80%8b%e8%8b%b1%e5%9c%8b%e6%94%be%e6%98%a0%e3%80%80%e8%ad%9a%e5%96%84%e6%8f%9a%ef%bc%9a%e4%ba%ba%e7%94%9f/)
+## [金像風波後《不赦之罪》英國放映　譚善揚：人生不能盡如意　繼續創作發自內心電影](https://hkcitycreation.com/2026/01/25/%e9%87%91%e5%83%8f%e9%a2%a8%e6%b3%a2%e5%be%8c%e3%80%8a%e4%b8%8d%e8%b5%a6%e4%b9%8b%e7%bd%aa%e3%80%8b%e8%8b%b1%e5%9c%8b%e6%94%be%e6%98%a0%e3%80%80%e8%ad%9a%e5%96%84%e6%8f%9a%ef%bc%9a%e4%ba%ba%e7%94%9f/)
 
 *2026-01-25*
 
@@ -1703,11 +1703,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FYR3_3021-scaled-1.webp&q=75)
 
-> 原文出處：[金像風波後《不赦之罪》英國放映　譚善揚：人生不能盡如意　繼續創作發自內心電影 – 大城誌](https://hkcitycreation.com/2026/01/25/%e9%87%91%e5%83%8f%e9%a2%a8%e6%b3%a2%e5%be%8c%e3%80%8a%e4%b8%8d%e8%b5%a6%e4%b9%8b%e7%bd%aa%e3%80%8b%e8%8b%b1%e5%9c%8b%e6%94%be%e6%98%a0%e3%80%80%e8%ad%9a%e5%96%84%e6%8f%9a%ef%bc%9a%e4%ba%ba%e7%94%9f/)｜授權：CC BY-NC 4.0
+> 原文出處：[金像風波後《不赦之罪》英國放映　譚善揚：人生不能盡如意　繼續創作發自內心電影](https://hkcitycreation.com/2026/01/25/%e9%87%91%e5%83%8f%e9%a2%a8%e6%b3%a2%e5%be%8c%e3%80%8a%e4%b8%8d%e8%b5%a6%e4%b9%8b%e7%bd%aa%e3%80%8b%e8%8b%b1%e5%9c%8b%e6%94%be%e6%98%a0%e3%80%80%e8%ad%9a%e5%96%84%e6%8f%9a%ef%bc%9a%e4%ba%ba%e7%94%9f/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [《再見UFO》奪評論學會最佳電影：充滿想像和預言　直面時代變幻 – 大城誌](https://hkcitycreation.com/2026/01/19/%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%a5%aa%e8%a9%95%e8%ab%96%e5%ad%b8%e6%9c%83%e6%9c%80%e4%bd%b3%e9%9b%bb%e5%bd%b1%ef%bc%9a%e5%85%85%e6%bb%bf%e6%83%b3%e5%83%8f%e5%92%8c%e9%a0%90%e8%a8%80/)
+## [《再見UFO》奪評論學會最佳電影：充滿想像和預言　直面時代變幻](https://hkcitycreation.com/2026/01/19/%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%a5%aa%e8%a9%95%e8%ab%96%e5%ad%b8%e6%9c%83%e6%9c%80%e4%bd%b3%e9%9b%bb%e5%bd%b1%ef%bc%9a%e5%85%85%e6%bb%bf%e6%83%b3%e5%83%8f%e5%92%8c%e9%a0%90%e8%a8%80/)
 
 *2026-01-19*
 
@@ -1731,11 +1731,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 推薦電影： 《UFO離奇命案》 《私家偵探》 《女孩》 《毛家》 《世外》 《捕風追影》
 
-> 原文出處：[《再見UFO》奪評論學會最佳電影：充滿想像和預言　直面時代變幻 – 大城誌](https://hkcitycreation.com/2026/01/19/%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%a5%aa%e8%a9%95%e8%ab%96%e5%ad%b8%e6%9c%83%e6%9c%80%e4%bd%b3%e9%9b%bb%e5%bd%b1%ef%bc%9a%e5%85%85%e6%bb%bf%e6%83%b3%e5%83%8f%e5%92%8c%e9%a0%90%e8%a8%80/)｜授權：CC BY-NC 4.0
+> 原文出處：[《再見UFO》奪評論學會最佳電影：充滿想像和預言　直面時代變幻](https://hkcitycreation.com/2026/01/19/%e3%80%8a%e5%86%8d%e8%a6%8bufo%e3%80%8b%e5%a5%aa%e8%a9%95%e8%ab%96%e5%ad%b8%e6%9c%83%e6%9c%80%e4%bd%b3%e9%9b%bb%e5%bd%b1%ef%bc%9a%e5%85%85%e6%bb%bf%e6%83%b3%e5%83%8f%e5%92%8c%e9%a0%90%e8%a8%80/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [藝穗會聲稱「電力故障」　取消放映《虎毒不》、《不赦之罪》 – 大城誌](https://hkcitycreation.com/2026/01/17/%e8%97%9d%e7%a9%97%e6%9c%83%e8%81%b2%e7%a8%b1%e3%80%8c%e9%9b%bb%e5%8a%9b%e6%95%85%e9%9a%9c%e3%80%8d%e3%80%80%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%8a%e8%99%8e%e6%af%92%e4%b8%8d%e3%80%8b%e3%80%81/)
+## [藝穗會聲稱「電力故障」　取消放映《虎毒不》、《不赦之罪》](https://hkcitycreation.com/2026/01/17/%e8%97%9d%e7%a9%97%e6%9c%83%e8%81%b2%e7%a8%b1%e3%80%8c%e9%9b%bb%e5%8a%9b%e6%95%85%e9%9a%9c%e3%80%8d%e3%80%80%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%8a%e8%99%8e%e6%af%92%e4%b8%8d%e3%80%8b%e3%80%81/)
 
 *2026-01-17*
 
@@ -1767,11 +1767,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 以電子郵件將連結傳送給朋友(在新視窗中開啟)
 
-> 原文出處：[藝穗會聲稱「電力故障」　取消放映《虎毒不》、《不赦之罪》 – 大城誌](https://hkcitycreation.com/2026/01/17/%e8%97%9d%e7%a9%97%e6%9c%83%e8%81%b2%e7%a8%b1%e3%80%8c%e9%9b%bb%e5%8a%9b%e6%95%85%e9%9a%9c%e3%80%8d%e3%80%80%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%8a%e8%99%8e%e6%af%92%e4%b8%8d%e3%80%8b%e3%80%81/)｜授權：CC BY-NC 4.0
+> 原文出處：[藝穗會聲稱「電力故障」　取消放映《虎毒不》、《不赦之罪》](https://hkcitycreation.com/2026/01/17/%e8%97%9d%e7%a9%97%e6%9c%83%e8%81%b2%e7%a8%b1%e3%80%8c%e9%9b%bb%e5%8a%9b%e6%95%85%e9%9a%9c%e3%80%8d%e3%80%80%e5%8f%96%e6%b6%88%e6%94%be%e6%98%a0%e3%80%8a%e8%99%8e%e6%af%92%e4%b8%8d%e3%80%8b%e3%80%81/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [手記：難熬的新一代 – 大城誌](https://hkcitycreation.com/2026/01/14/%e6%89%8b%e8%a8%98%ef%bc%9a%e9%9b%a3%e7%86%ac%e7%9a%84%e6%96%b0%e4%b8%80%e4%bb%a3/)
+## [手記：難熬的新一代](https://hkcitycreation.com/2026/01/14/%e6%89%8b%e8%a8%98%ef%bc%9a%e9%9b%a3%e7%86%ac%e7%9a%84%e6%96%b0%e4%b8%80%e4%bb%a3/)
 
 *2026-01-14*
 
@@ -1797,11 +1797,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 相關報道： 金像獎投票名單抽走《不赦之罪》等電影　導演譚善揚：好驚訝同難過
 
-> 原文出處：[手記：難熬的新一代 – 大城誌](https://hkcitycreation.com/2026/01/14/%e6%89%8b%e8%a8%98%ef%bc%9a%e9%9b%a3%e7%86%ac%e7%9a%84%e6%96%b0%e4%b8%80%e4%bb%a3/)｜授權：CC BY-NC 4.0
+> 原文出處：[手記：難熬的新一代](https://hkcitycreation.com/2026/01/14/%e6%89%8b%e8%a8%98%ef%bc%9a%e9%9b%a3%e7%86%ac%e7%9a%84%e6%96%b0%e4%b8%80%e4%bb%a3/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [金像獎投票名單抽走《不赦之罪》等電影　導演譚善揚：好驚訝同難過 – 大城誌](https://hkcitycreation.com/2026/01/13/%e9%87%91%e5%83%8f%e7%8d%8e%e6%8a%95%e7%a5%a8%e5%90%8d%e5%96%ae%e6%8a%bd%e8%b5%b0%e3%80%8a%e4%b8%8d%e8%b5%a6%e4%b9%8b%e7%bd%aa%e3%80%8b%e7%ad%89%e9%9b%bb%e5%bd%b1%e3%80%80%e5%b0%8e%e6%bc%94%e8%ad%9a/)
+## [金像獎投票名單抽走《不赦之罪》等電影　導演譚善揚：好驚訝同難過](https://hkcitycreation.com/2026/01/13/%e9%87%91%e5%83%8f%e7%8d%8e%e6%8a%95%e7%a5%a8%e5%90%8d%e5%96%ae%e6%8a%bd%e8%b5%b0%e3%80%8a%e4%b8%8d%e8%b5%a6%e4%b9%8b%e7%bd%aa%e3%80%8b%e7%ad%89%e9%9b%bb%e5%bd%b1%e3%80%80%e5%b0%8e%e6%bc%94%e8%ad%9a/)
 
 *2026-01-13*
 
@@ -1829,11 +1829,11 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 根據金像獎的參選資格及評選規則，連續七天內於常規放映電影場地，上映不少於五場的香港電影，影片長度六十分鐘或以上，並取得電影、報刊及物品管理辦事處簽發的有效「核准證明書」，均自動獲資格參選「第四十四屆香港電影金像獎」。業內人士指出，大會一直採取「寬容」原則，香港電影買少見少，寧可鼓勵更多電影入選，但金像獎頒獎禮主要靠政府資金營運，並沒有獨立營運的能力，近年受到很大壓力。
 
-> 原文出處：[金像獎投票名單抽走《不赦之罪》等電影　導演譚善揚：好驚訝同難過 – 大城誌](https://hkcitycreation.com/2026/01/13/%e9%87%91%e5%83%8f%e7%8d%8e%e6%8a%95%e7%a5%a8%e5%90%8d%e5%96%ae%e6%8a%bd%e8%b5%b0%e3%80%8a%e4%b8%8d%e8%b5%a6%e4%b9%8b%e7%bd%aa%e3%80%8b%e7%ad%89%e9%9b%bb%e5%bd%b1%e3%80%80%e5%b0%8e%e6%bc%94%e8%ad%9a/)｜授權：CC BY-NC 4.0
+> 原文出處：[金像獎投票名單抽走《不赦之罪》等電影　導演譚善揚：好驚訝同難過](https://hkcitycreation.com/2026/01/13/%e9%87%91%e5%83%8f%e7%8d%8e%e6%8a%95%e7%a5%a8%e5%90%8d%e5%96%ae%e6%8a%bd%e8%b5%b0%e3%80%8a%e4%b8%8d%e8%b5%a6%e4%b9%8b%e7%bd%aa%e3%80%8b%e7%ad%89%e9%9b%bb%e5%bd%b1%e3%80%80%e5%b0%8e%e6%bc%94%e8%ad%9a/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [獨立書店聯手辦「推薦賞」 　冀反映出版界關注議題　側看香港變化 – 大城誌](https://hkcitycreation.com/2026/01/05/%e7%8d%a8%e7%ab%8b%e6%9b%b8%e5%ba%97%e8%81%af%e6%89%8b%e8%be%a6%e3%80%8c%e6%8e%a8%e8%96%a6%e8%b3%9e%e3%80%8d-%e3%80%80%e5%86%80%e5%8f%8d%e6%98%a0%e5%87%ba%e7%89%88%e7%95%8c%e9%97%9c%e6%b3%a8%e8%ad%b0/)
+## [獨立書店聯手辦「推薦賞」 　冀反映出版界關注議題　側看香港變化](https://hkcitycreation.com/2026/01/05/%e7%8d%a8%e7%ab%8b%e6%9b%b8%e5%ba%97%e8%81%af%e6%89%8b%e8%be%a6%e3%80%8c%e6%8e%a8%e8%96%a6%e8%b3%9e%e3%80%8d-%e3%80%80%e5%86%80%e5%8f%8d%e6%98%a0%e5%87%ba%e7%89%88%e7%95%8c%e9%97%9c%e6%b3%a8%e8%ad%b0/)
 
 *2026-01-05*
 
@@ -1901,11 +1901,11 @@ The Surreal Times／PEN SO ARTLAB
 
 窄路前行不轉彎– 獨立編輯人的故事／藍藍的天
 
-> 原文出處：[獨立書店聯手辦「推薦賞」 　冀反映出版界關注議題　側看香港變化 – 大城誌](https://hkcitycreation.com/2026/01/05/%e7%8d%a8%e7%ab%8b%e6%9b%b8%e5%ba%97%e8%81%af%e6%89%8b%e8%be%a6%e3%80%8c%e6%8e%a8%e8%96%a6%e8%b3%9e%e3%80%8d-%e3%80%80%e5%86%80%e5%8f%8d%e6%98%a0%e5%87%ba%e7%89%88%e7%95%8c%e9%97%9c%e6%b3%a8%e8%ad%b0/)｜授權：CC BY-NC 4.0
+> 原文出處：[獨立書店聯手辦「推薦賞」 　冀反映出版界關注議題　側看香港變化](https://hkcitycreation.com/2026/01/05/%e7%8d%a8%e7%ab%8b%e6%9b%b8%e5%ba%97%e8%81%af%e6%89%8b%e8%be%a6%e3%80%8c%e6%8e%a8%e8%96%a6%e8%b3%9e%e3%80%8d-%e3%80%80%e5%86%80%e5%8f%8d%e6%98%a0%e5%87%ba%e7%89%88%e7%95%8c%e9%97%9c%e6%b3%a8%e8%ad%b0/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [康文署場地伙伴大縮水　香港芭蕾舞、風車草無得留低　春天戲曲發展已解散公司仍上榜 – 大城誌](https://hkcitycreation.com/2025/12/30/%e5%ba%b7%e6%96%87%e7%bd%b2%e5%a0%b4%e5%9c%b0%e4%bc%99%e4%bc%b4%e5%a4%a7%e7%b8%ae%e6%b0%b4%e3%80%80%e9%a6%99%e6%b8%af%e8%8a%ad%e8%95%be%e8%88%9e%e3%80%81%e9%a2%a8%e8%bb%8a%e8%8d%89%e7%84%a1%e5%be%97/)
+## [康文署場地伙伴大縮水　香港芭蕾舞、風車草無得留低　春天戲曲發展已解散公司仍上榜](https://hkcitycreation.com/2025/12/30/%e5%ba%b7%e6%96%87%e7%bd%b2%e5%a0%b4%e5%9c%b0%e4%bc%99%e4%bc%b4%e5%a4%a7%e7%b8%ae%e6%b0%b4%e3%80%80%e9%a6%99%e6%b8%af%e8%8a%ad%e8%95%be%e8%88%9e%e3%80%81%e9%a2%a8%e8%bb%8a%e8%8d%89%e7%84%a1%e5%be%97/)
 
 *2025-12-30*
 
@@ -1959,11 +1959,11 @@ The Surreal Times／PEN SO ARTLAB
 
 劇團表示，未來會繼續在不同地區的劇場裏，繼續演出，繼續「Think out of the frame」，繼續為香港的大朋友和小朋友帶來驚喜、感動、深刻、好玩、具啟發性的演出和活動。
 
-> 原文出處：[康文署場地伙伴大縮水　香港芭蕾舞、風車草無得留低　春天戲曲發展已解散公司仍上榜 – 大城誌](https://hkcitycreation.com/2025/12/30/%e5%ba%b7%e6%96%87%e7%bd%b2%e5%a0%b4%e5%9c%b0%e4%bc%99%e4%bc%b4%e5%a4%a7%e7%b8%ae%e6%b0%b4%e3%80%80%e9%a6%99%e6%b8%af%e8%8a%ad%e8%95%be%e8%88%9e%e3%80%81%e9%a2%a8%e8%bb%8a%e8%8d%89%e7%84%a1%e5%be%97/)｜授權：CC BY-NC 4.0
+> 原文出處：[康文署場地伙伴大縮水　香港芭蕾舞、風車草無得留低　春天戲曲發展已解散公司仍上榜](https://hkcitycreation.com/2025/12/30/%e5%ba%b7%e6%96%87%e7%bd%b2%e5%a0%b4%e5%9c%b0%e4%bc%99%e4%bc%b4%e5%a4%a7%e7%b8%ae%e6%b0%b4%e3%80%80%e9%a6%99%e6%b8%af%e8%8a%ad%e8%95%be%e8%88%9e%e3%80%81%e9%a2%a8%e8%bb%8a%e8%8d%89%e7%84%a1%e5%be%97/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [從口述影像憶初戀印記　視障者：原來看齣戲這麼難 – 大城誌](https://hkcitycreation.com/2025/12/21/%e5%be%9e%e5%8f%a3%e8%bf%b0%e5%bd%b1%e5%83%8f%e6%86%b6%e5%88%9d%e6%88%80%e5%8d%b0%e8%a8%98%e3%80%80%e8%a6%96%e9%9a%9c%e8%80%85%ef%bc%9a%e5%8e%9f%e4%be%86%e7%9c%8b%e9%bd%a3%e6%88%b2%e9%80%99%e9%ba%bc/)
+## [從口述影像憶初戀印記　視障者：原來看齣戲這麼難](https://hkcitycreation.com/2025/12/21/%e5%be%9e%e5%8f%a3%e8%bf%b0%e5%bd%b1%e5%83%8f%e6%86%b6%e5%88%9d%e6%88%80%e5%8d%b0%e8%a8%98%e3%80%80%e8%a6%96%e9%9a%9c%e8%80%85%ef%bc%9a%e5%8e%9f%e4%be%86%e7%9c%8b%e9%bd%a3%e6%88%b2%e9%80%99%e9%ba%bc/)
 
 *2025-12-21*
 
@@ -2001,11 +2001,11 @@ The Surreal Times／PEN SO ARTLAB
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_2.png&q=45)
 
-> 原文出處：[從口述影像憶初戀印記　視障者：原來看齣戲這麼難 – 大城誌](https://hkcitycreation.com/2025/12/21/%e5%be%9e%e5%8f%a3%e8%bf%b0%e5%bd%b1%e5%83%8f%e6%86%b6%e5%88%9d%e6%88%80%e5%8d%b0%e8%a8%98%e3%80%80%e8%a6%96%e9%9a%9c%e8%80%85%ef%bc%9a%e5%8e%9f%e4%be%86%e7%9c%8b%e9%bd%a3%e6%88%b2%e9%80%99%e9%ba%bc/)｜授權：CC BY-NC 4.0
+> 原文出處：[從口述影像憶初戀印記　視障者：原來看齣戲這麼難](https://hkcitycreation.com/2025/12/21/%e5%be%9e%e5%8f%a3%e8%bf%b0%e5%bd%b1%e5%83%8f%e6%86%b6%e5%88%9d%e6%88%80%e5%8d%b0%e8%a8%98%e3%80%80%e8%a6%96%e9%9a%9c%e8%80%85%ef%bc%9a%e5%8e%9f%e4%be%86%e7%9c%8b%e9%bd%a3%e6%88%b2%e9%80%99%e9%ba%bc/)｜授權：CC BY-NC 4.0
 
 
 ---
-## [影片｜記悼念區最後一夜　義工保存市民心聲：不會扔任何一張紙 – 大城誌](https://hkcitycreation.com/2025/12/08/%e5%bd%b1%e7%89%87%ef%bd%9c%e8%a8%98%e6%82%bc%e5%bf%b5%e5%8d%80%e6%9c%80%e5%be%8c%e4%b8%80%e5%a4%9c%e3%80%80%e7%be%a9%e5%b7%a5%e4%bf%9d%e5%ad%98%e5%b8%82%e6%b0%91%e5%bf%83%e8%81%b2%ef%bc%9a%e4%b8%8d/)
+## [影片｜記悼念區最後一夜　義工保存市民心聲：不會扔任何一張紙](https://hkcitycreation.com/2025/12/08/%e5%bd%b1%e7%89%87%ef%bd%9c%e8%a8%98%e6%82%bc%e5%bf%b5%e5%8d%80%e6%9c%80%e5%be%8c%e4%b8%80%e5%a4%9c%e3%80%80%e7%be%a9%e5%b7%a5%e4%bf%9d%e5%ad%98%e5%b8%82%e6%b0%91%e5%bf%83%e8%81%b2%ef%bc%9a%e4%b8%8d/)
 
 *2025-12-08*
 
@@ -2045,4 +2045,4 @@ The Surreal Times／PEN SO ARTLAB
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F24.jpg&q=70)
 
-> 原文出處：[影片｜記悼念區最後一夜　義工保存市民心聲：不會扔任何一張紙 – 大城誌](https://hkcitycreation.com/2025/12/08/%e5%bd%b1%e7%89%87%ef%bd%9c%e8%a8%98%e6%82%bc%e5%bf%b5%e5%8d%80%e6%9c%80%e5%be%8c%e4%b8%80%e5%a4%9c%e3%80%80%e7%be%a9%e5%b7%a5%e4%bf%9d%e5%ad%98%e5%b8%82%e6%b0%91%e5%bf%83%e8%81%b2%ef%bc%9a%e4%b8%8d/)｜授權：CC BY-NC 4.0
+> 原文出處：[影片｜記悼念區最後一夜　義工保存市民心聲：不會扔任何一張紙](https://hkcitycreation.com/2025/12/08/%e5%bd%b1%e7%89%87%ef%bd%9c%e8%a8%98%e6%82%bc%e5%bf%b5%e5%8d%80%e6%9c%80%e5%be%8c%e4%b8%80%e5%a4%9c%e3%80%80%e7%be%a9%e5%b7%a5%e4%bf%9d%e5%ad%98%e5%b8%82%e6%b0%91%e5%bf%83%e8%81%b2%ef%bc%9a%e4%b8%8d/)｜授權：CC BY-NC 4.0

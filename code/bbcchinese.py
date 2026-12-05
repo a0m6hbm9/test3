@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""BBC News 中文 轉載產生器
+"""BBC News 中文（繁體） 轉載產生器
 
 資料來源：feedpage 模式：官方 feed 只攞文章清單（feed 內文常係 summary），再逐篇抓文章頁取完整全文
 官方網站：https://www.bbc.com/zhongwen/trad
@@ -70,13 +70,14 @@ except Exception:
 
 from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, wsrv_base_url
 
-SOURCE = 'BBC News 中文'
+SOURCE = 'BBC News 中文（繁體）'
 SITE_NAME = 'bbc.com'
 SOURCE_URL = 'https://www.bbc.com/zhongwen/trad'
 FEED_URL = 'https://feeds.bbci.co.uk/zhongwen/trad/rss.xml'
 LICENSE = '版權屬英國廣播公司（BBC）'
 LICENSE_NOTE = 'BBC 內容受版權保護，須註明出處 BBC News 中文 並附原文連結，僅作資訊傳遞。'
 PUBLIC_FUND_NOTE = 'BBC 由英國納稅人嘅電視牌照費（licence fee）公幣資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.'
+TITLE_SUFFIXES = (' - BBC News 中文', '｜BBC News 中文')
 NO_IMAGES = False
 FETCH_FULLTEXT = True
 LOAD_ARTICLE_PAGE = True
@@ -233,11 +234,23 @@ async def fetch_with_retry(client, url, method="GET", **kwargs):
 
 
 _CTRL_CHARS_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
+_SITEKIT_TEXT_RE = re.compile(r"^\[?googlesitekit[-a-z0-9_]*\]?$", re.IGNORECASE)
+
+
+def _strip_title_suffix(t):
+    for suf in TITLE_SUFFIXES:
+        if t.endswith(suf) and len(t) > len(suf):
+            return t[: -len(suf)].rstrip()
+    return t
+
+
+def _is_junk_text(t):
+    return bool(_SITEKIT_TEXT_RE.match(t.strip()))
 
 
 def _item(title, link, published=None, author="", content_html="", summary=""):
     return {
-        "title": _CTRL_CHARS_RE.sub("", title.strip()) or link,
+        "title": _strip_title_suffix(_CTRL_CHARS_RE.sub("", title.strip())) or link,
         "link": link,
         "published": published,
         "author": _CTRL_CHARS_RE.sub("", author),
@@ -286,6 +299,8 @@ def parse_feed(raw_bytes):
 def _clean_soup_for_content(soup):
     for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "iframe", "noscript", "button"]):
         tag.decompose()
+    for tag in soup.select("[class*='googlesitekit'], [id*='googlesitekit']"):
+        tag.decompose()
     return soup
 
 
@@ -321,7 +336,7 @@ def _extract_content_html(soup):
             paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>')
             continue
         text = el.get_text(" ", strip=True)
-        if len(text) >= 20:
+        if len(text) >= 20 and not _is_junk_text(text):
             paras.append("<p>" + html_mod.escape(text) + "</p>")
 
     def _total_text(chunks):
@@ -346,7 +361,7 @@ def _extract_content_html(soup):
                 continue
             direct = "".join(el.find_all(string=True, recursive=False)).strip()
             direct = re.sub(r"\s+", " ", direct)
-            if len(direct) >= 20 and direct not in seen_texts:
+            if len(direct) >= 20 and direct not in seen_texts and not _is_junk_text(direct):
                 seen_texts.add(direct)
                 paras.append("<p>" + html_mod.escape(direct) + "</p>")
     return "\n".join(paras)
@@ -620,7 +635,7 @@ def build_markdown(items):
                         lines.append("![圖片](" + img_src + ")")
                 else:
                     text = el.get_text(" ", strip=True)
-                    if text:
+                    if text and not _is_junk_text(text):
                         lines.append("")
                         lines.append(text)
         lines.append("")

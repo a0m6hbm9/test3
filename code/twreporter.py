@@ -77,6 +77,7 @@ FEED_URL = 'https://www.twreporter.org/a/rss2.xml'
 LICENSE = 'CC BY-NC-ND 3.0 TW'
 LICENSE_NOTE = '限非商業＋禁改作；僅限正職記者文字及資料新聞，專欄、評論、攝影、圖表及影音除外；須標明《報導者》出處並附原文連結。'
 PUBLIC_FUND_NOTE = ''
+TITLE_SUFFIXES = (' - 報導者 The Reporter', '｜報導者')
 NO_IMAGES = False
 FETCH_FULLTEXT = False
 LOAD_ARTICLE_PAGE = True
@@ -233,11 +234,23 @@ async def fetch_with_retry(client, url, method="GET", **kwargs):
 
 
 _CTRL_CHARS_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
+_SITEKIT_TEXT_RE = re.compile(r"^\[?googlesitekit[-a-z0-9_]*\]?$", re.IGNORECASE)
+
+
+def _strip_title_suffix(t):
+    for suf in TITLE_SUFFIXES:
+        if t.endswith(suf) and len(t) > len(suf):
+            return t[: -len(suf)].rstrip()
+    return t
+
+
+def _is_junk_text(t):
+    return bool(_SITEKIT_TEXT_RE.match(t.strip()))
 
 
 def _item(title, link, published=None, author="", content_html="", summary=""):
     return {
-        "title": _CTRL_CHARS_RE.sub("", title.strip()) or link,
+        "title": _strip_title_suffix(_CTRL_CHARS_RE.sub("", title.strip())) or link,
         "link": link,
         "published": published,
         "author": _CTRL_CHARS_RE.sub("", author),
@@ -286,6 +299,8 @@ def parse_feed(raw_bytes):
 def _clean_soup_for_content(soup):
     for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "iframe", "noscript", "button"]):
         tag.decompose()
+    for tag in soup.select("[class*='googlesitekit'], [id*='googlesitekit']"):
+        tag.decompose()
     return soup
 
 
@@ -321,7 +336,7 @@ def _extract_content_html(soup):
             paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>')
             continue
         text = el.get_text(" ", strip=True)
-        if len(text) >= 20:
+        if len(text) >= 20 and not _is_junk_text(text):
             paras.append("<p>" + html_mod.escape(text) + "</p>")
 
     def _total_text(chunks):
@@ -346,7 +361,7 @@ def _extract_content_html(soup):
                 continue
             direct = "".join(el.find_all(string=True, recursive=False)).strip()
             direct = re.sub(r"\s+", " ", direct)
-            if len(direct) >= 20 and direct not in seen_texts:
+            if len(direct) >= 20 and direct not in seen_texts and not _is_junk_text(direct):
                 seen_texts.add(direct)
                 paras.append("<p>" + html_mod.escape(direct) + "</p>")
     return "\n".join(paras)
@@ -620,7 +635,7 @@ def build_markdown(items):
                         lines.append("![圖片](" + img_src + ")")
                 else:
                     text = el.get_text(" ", strip=True)
-                    if text:
+                    if text and not _is_junk_text(text):
                         lines.append("")
                         lines.append(text)
         lines.append("")

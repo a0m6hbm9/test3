@@ -77,6 +77,7 @@ FEED_URL = 'https://www.voachinese.com/z/1739（改為爬取列表頁，唔用 R
 LICENSE = 'Public domain（僅限 VOA 原創內容）'
 LICENSE_NOTE = 'VOA 原創報導屬美國公共領域（public domain）；AP、路透社、AFP 等第三方通訊社素材除外，本轉載只轉文字。'
 PUBLIC_FUND_NOTE = 'VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.'
+TITLE_SUFFIXES = ()
 NO_IMAGES = False
 FETCH_FULLTEXT = False
 LOAD_ARTICLE_PAGE = True
@@ -233,11 +234,23 @@ async def fetch_with_retry(client, url, method="GET", **kwargs):
 
 
 _CTRL_CHARS_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
+_SITEKIT_TEXT_RE = re.compile(r"^\[?googlesitekit[-a-z0-9_]*\]?$", re.IGNORECASE)
+
+
+def _strip_title_suffix(t):
+    for suf in TITLE_SUFFIXES:
+        if t.endswith(suf) and len(t) > len(suf):
+            return t[: -len(suf)].rstrip()
+    return t
+
+
+def _is_junk_text(t):
+    return bool(_SITEKIT_TEXT_RE.match(t.strip()))
 
 
 def _item(title, link, published=None, author="", content_html="", summary=""):
     return {
-        "title": _CTRL_CHARS_RE.sub("", title.strip()) or link,
+        "title": _strip_title_suffix(_CTRL_CHARS_RE.sub("", title.strip())) or link,
         "link": link,
         "published": published,
         "author": _CTRL_CHARS_RE.sub("", author),
@@ -286,6 +299,8 @@ def parse_feed(raw_bytes):
 def _clean_soup_for_content(soup):
     for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "iframe", "noscript", "button"]):
         tag.decompose()
+    for tag in soup.select("[class*='googlesitekit'], [id*='googlesitekit']"):
+        tag.decompose()
     return soup
 
 
@@ -321,7 +336,7 @@ def _extract_content_html(soup):
             paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>')
             continue
         text = el.get_text(" ", strip=True)
-        if len(text) >= 20:
+        if len(text) >= 20 and not _is_junk_text(text):
             paras.append("<p>" + html_mod.escape(text) + "</p>")
 
     def _total_text(chunks):
@@ -346,7 +361,7 @@ def _extract_content_html(soup):
                 continue
             direct = "".join(el.find_all(string=True, recursive=False)).strip()
             direct = re.sub(r"\s+", " ", direct)
-            if len(direct) >= 20 and direct not in seen_texts:
+            if len(direct) >= 20 and direct not in seen_texts and not _is_junk_text(direct):
                 seen_texts.add(direct)
                 paras.append("<p>" + html_mod.escape(direct) + "</p>")
     return "\n".join(paras)
@@ -620,7 +635,7 @@ def build_markdown(items):
                         lines.append("![圖片](" + img_src + ")")
                 else:
                     text = el.get_text(" ", strip=True)
-                    if text:
+                    if text and not _is_junk_text(text):
                         lines.append("")
                         lines.append(text)
         lines.append("")

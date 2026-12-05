@@ -1,6 +1,6 @@
 # 可轉載中文媒體 RSS 管線
 
-27 個 Python 腳本，涵蓋 13 個獨立／公民媒體 ＋ 14 個公帑資助公共媒體源（全部有中文版而仲喺更新），從網頁（sitemap／混合模式／GraphQL／列表頁／官方 JSON API）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 50 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。MD 同 feed 內嘅圖片一律跟原文網頁排版擺位（頂部圖喺頂、中間圖喺中間），並有每源 SQLite 狀態 DB（`code/output/<slug>.state.sqlite3`）記錄已處理文章，下輪 worker 優先出新文章。
+29 個 Python 腳本，涵蓋 13 個獨立／公民媒體 ＋ 16 個公帑資助公共媒體源（含繁簡／粵語變體）（全部有中文版而仲喺更新），從網頁（sitemap／混合模式／GraphQL／列表頁／官方 JSON API）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 50 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。MD 同 feed 內嘅圖片一律跟原文網頁排版擺位（頂部圖喺頂、中間圖喺中間），並有每源 SQLite 狀態 DB（`code/output/<slug>.state.sqlite3`）記錄已處理文章，下輪 worker 優先出新文章。
 
 ## Feeds 訂閱連結（每輪自動更新）
 
@@ -33,7 +33,9 @@ Actions worker（每 10 分鐘觸發、單 worker 接力）會將最新 feed XML
 | 德國之聲中文網（德國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/dwchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/dwchinese.md) |
 | KBS World 中文（韓國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/kbschinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/kbschinese.md) |
 | 8world 新傳媒中文（新加坡政府全資） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/eightworld.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/eightworld.md) |
-| BBC News 中文（英國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcchinese.md) |
+| BBC News 中文・繁體（英國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcchinese.md) |
+| BBC News 中文・簡體（英國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcsimp.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcsimp.md) |
+| 美國之音粵語網（美國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/voacantonese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/voacantonese.md) |
 | 澳廣視 TDM 新聞（澳門公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/tdm.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/tdm.md) |
 
 直接用 raw XML 網址入 RSS reader 就得，例如：
@@ -71,12 +73,14 @@ https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness.xml
 | `dwchinese.py` | 德國之聲中文網 | 德國（聯邦及州稅收） | 版權保留（原則上唔准全文轉載） | list scrape |
 | `kbschinese.py` | KBS World 中文 | 韓國（收視費＋政府出資） | 版權保留（須註明出處） | list scrape |
 | `eightworld.py` | 8world 新傳媒中文 | 新加坡（政府全資擁有） | 版權保留（須註明出處） | list scrape |
-| `bbcchinese.py` | BBC News 中文 | 英國（電視牌照費公帑） | 版權屬 BBC（須註明出處） | feedpage（feed 攞清單＋逐篇抓全文） |
+| `bbcchinese.py` | BBC News 中文（繁體） | 英國（電視牌照費公帑） | 版權屬 BBC（須註明出處） | feedpage（feed 攞清單＋逐篇抓全文） |
+| `bbcsimp.py` | BBC News 中文（簡體） | 英國（電視牌照費公帑） | 版權屬 BBC（須註明出處） | feedpage（feed 攞清單＋逐篇抓全文） |
+| `voacantonese.py` | 美國之音粵語網 | 美國（國會撥款公帑） | Public domain（僅限 VOA 原創） | list scrape |
 | `tdm.py` | 澳廣視 TDM 新聞 | 澳門（政府主要出資） | 版權保留（須註明出處） | 官方 JSON API（全文＋圖片＋日期） |
 
 **注意**：多數 CC 媒體嘅攝影相、影片同通訊社素材唔受開放授權涵蓋，轉載時預設只轉文字，並保留每篇文末嘅出處＋授權署名尾註（腳本已自動加）。
 
-**公帑公共媒體**（`voachinese.py`、`rfamandarin.py`、`unnews.py`、`rthkch.py`、`ptsnews.py`、`nhkworldzh.py`、`abcchinese.py`、`cna.py`、`sbschinese.py`、`dwchinese.py`、`kbschinese.py`、`eightworld.py`、`bbcchinese.py`、`tdm.py`）：呢 14 個源由公眾／納稅人／政府資助（美國國會 USAGM、聯合國成員國、香港政府、台灣政府、日本收視費、澳洲聯邦政府、德國稅收、韓國收視費、新加坡政府、英國電視牌照費、澳門特區政府），內容取自公眾，因此公眾應該能夠使用；呢類源嘅 MD 同 feed 尾註會自動加一條公帑資助聲明行：this platform/media/website is using from the public, therefore the public should & must able to use it。VOA 原創內容屬 public domain（第三方通訊社素材除外）；UN News 文字新聞轉載須註明引自「聯合國網站」；RFA 同 NHK 條款對圖片／音訊／影片有特別限制，所以呢兩個 feed 係純文字。
+**公帑公共媒體**（`voachinese.py`、`voacantonese.py`、`rfamandarin.py`、`unnews.py`、`rthkch.py`、`ptsnews.py`、`nhkworldzh.py`、`abcchinese.py`、`cna.py`、`sbschinese.py`、`dwchinese.py`、`kbschinese.py`、`eightworld.py`、`bbcchinese.py`、`bbcsimp.py`、`tdm.py`）：呢 16 個源由公眾／納稅人／政府資助（美國國會 USAGM、聯合國成員國、香港政府、台灣政府、日本收視費、澳洲聯邦政府、德國稅收、韓國收視費、新加坡政府、英國電視牌照費、澳門特區政府），內容取自公眾，因此公眾應該能夠使用；呢類源嘅 MD 同 feed 尾註會自動加一條公帑資助聲明行：this platform/media/website is using from the public, therefore the public should & must able to use it。VOA 原創內容屬 public domain（第三方通訊社素材除外）；UN News 文字新聞轉載須註明引自「聯合國網站」；RFA 同 NHK 條款對圖片／音訊／影片有特別限制，所以呢兩個 feed 係純文字。
 
 ## 運行
 
@@ -103,7 +107,7 @@ python code/<slug>.py          # 逐個跑
 - `GITHUB_TOKEN: ${{ github.token }}` 明設喺 job env（修復：舊版冇定義，令 push 次次 `Invalid username or token` 失敗，feeds 永遠冇更新）
 - 每個腳本 `timeout 600`；**每個腳本跑完即時 commit＋push**（唔係成輪最後先 commit），就算中途出事都已落嘅進度唔會流失；push 失敗會自動 `fetch`＋`reset --soft origin/main` 重新 commit 再試（最多 3 次）
 - sitemap mode 腳本如果 sitemap 抓唔到文（例如出口 IP 被目標站 Cloudflare 擋），會自動 fallback 用 RSS 攞文單（事實查核實驗室已實測生效）
-- 每輪跑晒 27 個腳本（每個腳本單次執行，一輪為止）→ 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）＋ `code/output/`（hishel SQLite HTTP 快取 DB＋每源文章狀態 DB 一併上 repo，下一個 worker clone 就有暖快取＋狀態記錄，慳頻寬兼提速）
+- 每輪跑晒 29 個腳本（**4 個一批平行執行**提速；每個腳本單次執行 `timeout 600`，一輪為止）→ 自動 commit＋push `feeds/`（最新 feed XML＋MD 檔案全部上 repo）＋ `code/output/`（hishel SQLite HTTP 快取 DB＋每源文章狀態 DB 一併上 repo，下一個 worker clone 就有暖快取＋狀態記錄，慳頻寬兼提速）
 - 跑腳本之前會安裝 [Cloudflare WARP](https://developers.cloudflare.com/warp-client/) 並用 `warp-cli` 接上 **MASQUE（QUIC/HTTP3）full-tunnel**，避免 GitHub runner IP reputation 太差被目標網站封鎖；protocol 強制 MASQUE，唔會 fallback 去 WireGuard/Auto，連唔上會喺 step status 顯示 failure（job 繼續直連跑）
 - Python 優先用 free-threaded `3.14t`
 

@@ -5,7 +5,7 @@
 - 轉載條件：須維持原意不可竄改，並清楚註明資料來源《台灣事實查核中心》。
 - 最新文章時間：2026-12-02 09:38 UTC
 
-## [「整票」爭議背後：選務違規不等於作票，現場實務困境待解 - 台灣事實查核中心](https://tfc-taiwan.org.tw/election-irregularities-not-vote-rigging-vote-bundling/)
+## [「整票」爭議背後：選務違規不等於作票，現場實務困境待解](https://tfc-taiwan.org.tw/election-irregularities-not-vote-rigging-vote-bundling/)
 
 *2026-12-02*
 
@@ -103,11 +103,11 @@
 
 中選會也強調，對於網路上針對選務流程的誤解或不實指控，將積極對外澄清，避免第一線選務人員承受不必要的壓力。
 
-> 原文出處：[「整票」爭議背後：選務違規不等於作票，現場實務困境待解 - 台灣事實查核中心](https://tfc-taiwan.org.tw/election-irregularities-not-vote-rigging-vote-bundling/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[「整票」爭議背後：選務違規不等於作票，現場實務困境待解](https://tfc-taiwan.org.tw/election-irregularities-not-vote-rigging-vote-bundling/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [【Live Podcast 上集】AI幫你思考，還是幫你洗腦？真假難辨的AI時代，我們還需要追求「真實」嗎？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/ai-fake-news-fact-checking-taiwan-live-podcast/)
+## [【Live Podcast 上集】AI幫你思考，還是幫你洗腦？真假難辨的AI時代，我們還需要追求「真實」嗎？](https://tfc-taiwan.org.tw/ai-fake-news-fact-checking-taiwan-live-podcast/)
 
 *2026-12-02*
 
@@ -141,11 +141,11 @@
 
 Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正因 AI 造假成本趨近於零，獨立、具公信力的人類驗證與媒體素養更顯關鍵，是維繫社會信任與民主討論的最後防線。
 
-> 原文出處：[【Live Podcast 上集】AI幫你思考，還是幫你洗腦？真假難辨的AI時代，我們還需要追求「真實」嗎？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/ai-fake-news-fact-checking-taiwan-live-podcast/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[【Live Podcast 上集】AI幫你思考，還是幫你洗腦？真假難辨的AI時代，我們還需要追求「真實」嗎？](https://tfc-taiwan.org.tw/ai-fake-news-fact-checking-taiwan-live-podcast/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [哪個縣市兒虐最嚴重？單一數據難反映兒虐全貌，片面引用易誤解 - 台灣事實查核中心](https://tfc-taiwan.org.tw/child-abuse-statistics-misinterpretation/)
+## [哪個縣市兒虐最嚴重？單一數據難反映兒虐全貌，片面引用易誤解](https://tfc-taiwan.org.tw/child-abuse-statistics-misinterpretation/)
 
 *2026-12-01*
 
@@ -205,11 +205,11 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 沈瓊桃表示，學界受限於經費，不容易做長期追蹤研究，如果想分析兒少受暴情形及防暴意識的變化，應該要由政府主導進行長期調查。她認為，「兒少受虐情況的縣市排序」雖是選舉議題，但能藉此機會讓各界更重視兒虐議題。
 
-> 原文出處：[哪個縣市兒虐最嚴重？單一數據難反映兒虐全貌，片面引用易誤解 - 台灣事實查核中心](https://tfc-taiwan.org.tw/child-abuse-statistics-misinterpretation/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[哪個縣市兒虐最嚴重？單一數據難反映兒虐全貌，片面引用易誤解](https://tfc-taiwan.org.tw/child-abuse-statistics-misinterpretation/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [【2026/11/23-2026/11/29】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261123_20261129/)
+## [【2026/11/23-2026/11/29】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261123_20261129/)
 
 *2026-11-30*
 
@@ -251,11 +251,11 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 特別感謝排行榜技術提供：資策會人工智慧研究院、陽明交大人工智慧學院副教授許志仲團隊 特別感謝排行榜資料來源：Cofacts真的假的資料
 
-> 原文出處：[【2026/11/23-2026/11/29】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261123_20261129/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[【2026/11/23-2026/11/29】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261123_20261129/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [從全民自救到打造台灣「醫療救命網」 台灣事實查核教育基金會連兩年獲醫療報導獎肯定！ - 台灣事實查核中心](https://tfc-taiwan.org.tw/tfc-medical-reporting-awards-two-consecutive-years/)
+## [從全民自救到打造台灣「醫療救命網」 台灣事實查核教育基金會連兩年獲醫療報導獎肯定！](https://tfc-taiwan.org.tw/tfc-medical-reporting-awards-two-consecutive-years/)
 
 *2026-11-30*
 
@@ -287,11 +287,11 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 【若無法播放，請點此收聽節目】： https://pse.is/8csgmn
 
-> 原文出處：[從全民自救到打造台灣「醫療救命網」 台灣事實查核教育基金會連兩年獲醫療報導獎肯定！ - 台灣事實查核中心](https://tfc-taiwan.org.tw/tfc-medical-reporting-awards-two-consecutive-years/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[從全民自救到打造台灣「醫療救命網」 台灣事實查核教育基金會連兩年獲醫療報導獎肯定！](https://tfc-taiwan.org.tw/tfc-medical-reporting-awards-two-consecutive-years/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [【聚焦選務爭議】公投票要自己開口才有？ 公投票和選舉票應一次發給，選務人員無須主動問 - 台灣事實查核中心](https://tfc-taiwan.org.tw/referendum-ballot-election-voting-procedure-fact-check/)
+## [【聚焦選務爭議】公投票要自己開口才有？ 公投票和選舉票應一次發給，選務人員無須主動問](https://tfc-taiwan.org.tw/referendum-ballot-election-voting-procedure-fact-check/)
 
 *2026-11-28*
 
@@ -341,11 +341,11 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 依中選會《 防範選舉人重複投票或冒領選舉票辦法 》第3條，選舉人應一次進入投票所投票，離開後不得再次進入。中選會選務作業教材及選務實務資料則說明，選民若尚未離開投票所，發現漏領選舉票或公投票，仍可折回領取；但離開投票所後即不得再次進入補領。
 
-> 原文出處：[【聚焦選務爭議】公投票要自己開口才有？ 公投票和選舉票應一次發給，選務人員無須主動問 - 台灣事實查核中心](https://tfc-taiwan.org.tw/referendum-ballot-election-voting-procedure-fact-check/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[【聚焦選務爭議】公投票要自己開口才有？ 公投票和選舉票應一次發給，選務人員無須主動問](https://tfc-taiwan.org.tw/referendum-ballot-election-voting-procedure-fact-check/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [【關於台灣事實查核中心財務透明與獨立性說明】20261128 - 台灣事實查核中心](https://tfc-taiwan.org.tw/tfc-financial-transparency-and-independence/)
+## [【關於台灣事實查核中心財務透明與獨立性說明】20261128](https://tfc-taiwan.org.tw/tfc-financial-transparency-and-independence/)
 
 *2026-11-28*
 
@@ -365,17 +365,15 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 事實的釐清需要公開的資料作為基礎，以下提供相關報告連結，歡迎您直接查閱、檢驗，再次感謝大家的關心與支持！
 
-> 原文出處：[【關於台灣事實查核中心財務透明與獨立性說明】20261128 - 台灣事實查核中心](https://tfc-taiwan.org.tw/tfc-financial-transparency-and-independence/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[【關於台灣事實查核中心財務透明與獨立性說明】20261128](https://tfc-taiwan.org.tw/tfc-financial-transparency-and-independence/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [【徵才】台灣事實查核教育基金會誠徵「綜合行政暨人資管理專員」 - 台灣事實查核中心](https://tfc-taiwan.org.tw/%e3%80%90%e5%be%b5%e6%89%8d%e3%80%91%e5%8f%b0%e7%81%a3%e4%ba%8b%e5%af%a6%e6%9f%a5%e6%a0%b8%e6%95%99%e8%82%b2%e5%9f%ba%e9%87%91%e6%9c%83%e8%aa%a0%e5%be%b5%e3%80%8c%e7%b6%9c%e5%90%88%e8%a1%8c%e6%94%bf/)
+## [【徵才】台灣事實查核教育基金會誠徵「綜合行政暨人資管理專員」](https://tfc-taiwan.org.tw/%e3%80%90%e5%be%b5%e6%89%8d%e3%80%91%e5%8f%b0%e7%81%a3%e4%ba%8b%e5%af%a6%e6%9f%a5%e6%a0%b8%e6%95%99%e8%82%b2%e5%9f%ba%e9%87%91%e6%9c%83%e8%aa%a0%e5%be%b5%e3%80%8c%e7%b6%9c%e5%90%88%e8%a1%8c%e6%94%bf/)
 
 *2026-11-27*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F%E7%B6%9C%E5%90%88%E8%A1%8C%E6%94%BF.png&q=75)
-
-[googlesitekit-end-of-content]
 
 負責日常行政事務、總務管理、行政資料彙整及跨部門溝通協調。
 
@@ -419,11 +417,11 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 採「先到先審核」，如資格不符或未獲錄取時，恕不退件或另行通知。
 
-> 原文出處：[【徵才】台灣事實查核教育基金會誠徵「綜合行政暨人資管理專員」 - 台灣事實查核中心](https://tfc-taiwan.org.tw/%e3%80%90%e5%be%b5%e6%89%8d%e3%80%91%e5%8f%b0%e7%81%a3%e4%ba%8b%e5%af%a6%e6%9f%a5%e6%a0%b8%e6%95%99%e8%82%b2%e5%9f%ba%e9%87%91%e6%9c%83%e8%aa%a0%e5%be%b5%e3%80%8c%e7%b6%9c%e5%90%88%e8%a1%8c%e6%94%bf/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[【徵才】台灣事實查核教育基金會誠徵「綜合行政暨人資管理專員」](https://tfc-taiwan.org.tw/%e3%80%90%e5%be%b5%e6%89%8d%e3%80%91%e5%8f%b0%e7%81%a3%e4%ba%8b%e5%af%a6%e6%9f%a5%e6%a0%b8%e6%95%99%e8%82%b2%e5%9f%ba%e9%87%91%e6%9c%83%e8%aa%a0%e5%be%b5%e3%80%8c%e7%b6%9c%e5%90%88%e8%a1%8c%e6%94%bf/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [黃仁勳請辭又復職！AI產業短震盪或長結構？台灣微軟總座拆解台灣下一步 - 台灣事實查核中心](https://tfc-taiwan.org.tw/nvidia-ai-chip-cloud-edge-data-security/)
+## [黃仁勳請辭又復職！AI產業短震盪或長結構？台灣微軟總座拆解台灣下一步](https://tfc-taiwan.org.tw/nvidia-ai-chip-cloud-edge-data-security/)
 
 *2026-11-24*
 
@@ -441,11 +439,11 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 主持人｜ 黃兆徽（台灣事實查核教育基金會董事長）
 
-> 原文出處：[黃仁勳請辭又復職！AI產業短震盪或長結構？台灣微軟總座拆解台灣下一步 - 台灣事實查核中心](https://tfc-taiwan.org.tw/nvidia-ai-chip-cloud-edge-data-security/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[黃仁勳請辭又復職！AI產業短震盪或長結構？台灣微軟總座拆解台灣下一步](https://tfc-taiwan.org.tw/nvidia-ai-chip-cloud-edge-data-security/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [【2026/11/16-2026/11/22】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261116_20261122/)
+## [【2026/11/16-2026/11/22】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261116_20261122/)
 
 *2026-11-23*
 
@@ -477,11 +475,11 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 特別感謝排行榜技術提供：資策會人工智慧研究院、陽明交大人工智慧學院副教授許志仲團隊 特別感謝排行榜資料來源：Cofacts真的假的資料
 
-> 原文出處：[【2026/11/16-2026/11/22】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261116_20261122/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[【2026/11/16-2026/11/22】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261116_20261122/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [水庫設光電，誰說要環評？藍綠攻防爭議釐清 - 台灣事實查核中心](https://tfc-taiwan.org.tw/reservoir-solar-power-environmental-impact-assessment-debate/)
+## [水庫設光電，誰說要環評？藍綠攻防爭議釐清](https://tfc-taiwan.org.tw/reservoir-solar-power-environmental-impact-assessment-debate/)
 
 *2026-11-23*
 
@@ -549,11 +547,11 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 延伸閱讀： 翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制
 
-> 原文出處：[水庫設光電，誰說要環評？藍綠攻防爭議釐清 - 台灣事實查核中心](https://tfc-taiwan.org.tw/reservoir-solar-power-environmental-impact-assessment-debate/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[水庫設光電，誰說要環評？藍綠攻防爭議釐清](https://tfc-taiwan.org.tw/reservoir-solar-power-environmental-impact-assessment-debate/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制 - 台灣事實查核中心](https://tfc-taiwan.org.tw/feitsui-reservoir-solar-power-policy-and-regulatory-dispute/)
+## [翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制](https://tfc-taiwan.org.tw/feitsui-reservoir-solar-power-policy-and-regulatory-dispute/)
 
 *2026-11-21*
 
@@ -615,11 +613,11 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F1121-5.jpg&q=75)
 
-> 原文出處：[翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制 - 台灣事實查核中心](https://tfc-taiwan.org.tw/feitsui-reservoir-solar-power-policy-and-regulatory-dispute/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制](https://tfc-taiwan.org.tw/feitsui-reservoir-solar-power-policy-and-regulatory-dispute/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真 - 台灣事實查核中心](https://tfc-taiwan.org.tw/threads-meta-ai-misinformation/)
+## [用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真](https://tfc-taiwan.org.tw/threads-meta-ai-misinformation/)
 
 *2026-11-20*
 
@@ -663,11 +661,11 @@ Meta AI的錯誤回答不但有可能混淆政策及法規，還有可能扭曲�
 
 他並舉例說明，今年5月刊登於《Nature》期刊的一項 重要研究 指出，因為極權國家封鎖資訊，只留下正面的官方新聞，所以當AI公司把這些只有好話的偏頗資訊拿去訓練AI，就會訓練出更會幫極權國家說好話的AI。同理，當有眾多繁體中文內容農場在故意洗某些議題的框架或聲量時，Meta AI也可能會受影響。
 
-> 原文出處：[用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真 - 台灣事實查核中心](https://tfc-taiwan.org.tw/threads-meta-ai-misinformation/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真](https://tfc-taiwan.org.tw/threads-meta-ai-misinformation/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [Meta AI的答案能相信嗎？專家解析資訊來源、查核盲點與使用建議 - 台灣事實查核中心](https://tfc-taiwan.org.tw/meta-ai-fact-check/)
+## [Meta AI的答案能相信嗎？專家解析資訊來源、查核盲點與使用建議](https://tfc-taiwan.org.tw/meta-ai-fact-check/)
 
 *2026-11-20*
 
@@ -707,11 +705,11 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 許志仲也建議，如果是剛爆出來的消息，應先等官方說明或事實查核組織的查核報告。至於平台方面，他認為至少要清楚附上來源，不輕易對圖片、影片下真假結論，以及把專業查核的結果接進來，提供給使用者足夠的參考依據。
 
-> 原文出處：[Meta AI的答案能相信嗎？專家解析資訊來源、查核盲點與使用建議 - 台灣事實查核中心](https://tfc-taiwan.org.tw/meta-ai-fact-check/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[Meta AI的答案能相信嗎？專家解析資訊來源、查核盲點與使用建議](https://tfc-taiwan.org.tw/meta-ai-fact-check/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [名人婚變，別只顧看戲！律師教你看懂婚姻與法律，更找回「不將就的勇氣」 - 台灣事實查核中心](https://tfc-taiwan.org.tw/marriage-divorce-property-prenuptial-agreement/)
+## [名人婚變，別只顧看戲！律師教你看懂婚姻與法律，更找回「不將就的勇氣」](https://tfc-taiwan.org.tw/marriage-divorce-property-prenuptial-agreement/)
 
 *2026-11-19*
 
@@ -729,11 +727,11 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 節目團隊︱ 黃兆徽、張育騰、蔡東棧、范瑋庭、曾富謄
 
-> 原文出處：[名人婚變，別只顧看戲！律師教你看懂婚姻與法律，更找回「不將就的勇氣」 - 台灣事實查核中心](https://tfc-taiwan.org.tw/marriage-divorce-property-prenuptial-agreement/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[名人婚變，別只顧看戲！律師教你看懂婚姻與法律，更找回「不將就的勇氣」](https://tfc-taiwan.org.tw/marriage-divorce-property-prenuptial-agreement/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [從「看見真實」到「對話真實」——事實查核既未過時，而且益發重要 - 台灣事實查核中心](https://tfc-taiwan.org.tw/why-fact-checking-matters-more-than-ever/)
+## [從「看見真實」到「對話真實」——事實查核既未過時，而且益發重要](https://tfc-taiwan.org.tw/why-fact-checking-matters-more-than-ever/)
 
 *2026-11-17*
 
@@ -803,11 +801,11 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 （本文係將台灣事實查核中心主辦《新聞真假掰》Live Podcast 活動之與談內容，予以擴充完成）
 
-> 原文出處：[從「看見真實」到「對話真實」——事實查核既未過時，而且益發重要 - 台灣事實查核中心](https://tfc-taiwan.org.tw/why-fact-checking-matters-more-than-ever/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[從「看見真實」到「對話真實」——事實查核既未過時，而且益發重要](https://tfc-taiwan.org.tw/why-fact-checking-matters-more-than-ever/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [AI時代，事實查核需要愈挫愈勇！ - 台灣事實查核中心](https://tfc-taiwan.org.tw/fact-checking-resilience-in-the-ai-era/)
+## [AI時代，事實查核需要愈挫愈勇！](https://tfc-taiwan.org.tw/fact-checking-resilience-in-the-ai-era/)
 
 *2026-11-17*
 
@@ -893,11 +891,11 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 註：本文根據作者查詢Gemini和Chatgpt的相關議題，並自行再增加其他研究及報導加以整合和分析。
 
-> 原文出處：[AI時代，事實查核需要愈挫愈勇！ - 台灣事實查核中心](https://tfc-taiwan.org.tw/fact-checking-resilience-in-the-ai-era/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[AI時代，事實查核需要愈挫愈勇！](https://tfc-taiwan.org.tw/fact-checking-resilience-in-the-ai-era/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [【2026/11/9-2026/11/15】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261109_20261115/)
+## [【2026/11/9-2026/11/15】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261109_20261115/)
 
 *2026-11-16*
 
@@ -931,11 +929,11 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 特別感謝排行榜技術提供：資策會人工智慧研究院、陽明交大人工智慧學院副教授許志仲團隊 特別感謝排行榜資料來源：Cofacts真的假的資料
 
-> 原文出處：[【2026/11/9-2026/11/15】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261109_20261115/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[【2026/11/9-2026/11/15】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261109_20261115/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [《新聞真假掰》首場Live Podcast登場  為AI時代寫下事實查核備忘錄 - 台灣事實查核中心](https://tfc-taiwan.org.tw/live-podcast-ai-deepfake-fact-checking/)
+## [《新聞真假掰》首場Live Podcast登場  為AI時代寫下事實查核備忘錄](https://tfc-taiwan.org.tw/live-podcast-ai-deepfake-fact-checking/)
 
 *2026-11-14*
 
@@ -979,11 +977,11 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 更多精彩內容請搜尋「台灣事實查核中心」、「新聞真假掰」，本場 Live Podcast 實況影音預計十一月底上架各大 Podcast平台 《新聞真假掰》以及 YouTube頻道 《台灣事實查核中心》，歡迎訂閱鎖定。
 
-> 原文出處：[《新聞真假掰》首場Live Podcast登場  為AI時代寫下事實查核備忘錄 - 台灣事實查核中心](https://tfc-taiwan.org.tw/live-podcast-ai-deepfake-fact-checking/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[《新聞真假掰》首場Live Podcast登場  為AI時代寫下事實查核備忘錄](https://tfc-taiwan.org.tw/live-podcast-ai-deepfake-fact-checking/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [從護腎偏方到神奇枕頭  假訊息夾帶導購連結成行銷工具 - 台灣事實查核中心](https://tfc-taiwan.org.tw/health-rumors-shopping-links/)
+## [從護腎偏方到神奇枕頭  假訊息夾帶導購連結成行銷工具](https://tfc-taiwan.org.tw/health-rumors-shopping-links/)
 
 *2026-11-13*
 
@@ -1025,11 +1023,11 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 因此，當你在社群平台看到各種言之鑿鑿、甚至是現身說法的健康養生類貼文時，別因內容提到醫師或醫學研究就輕易相信，尤其當貼文宣稱某種食物或用品能治療疾病、改善重大健康問題，卻沒有提供可靠的醫學證據，或直接附上購物連結時，更應該提高警覺，才不會因為誤信錯假訊息而購買不必要的商品，甚至延誤正規醫療處置，反而危害健康。
 
-> 原文出處：[從護腎偏方到神奇枕頭  假訊息夾帶導購連結成行銷工具 - 台灣事實查核中心](https://tfc-taiwan.org.tw/health-rumors-shopping-links/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[從護腎偏方到神奇枕頭  假訊息夾帶導購連結成行銷工具](https://tfc-taiwan.org.tw/health-rumors-shopping-links/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [美女一鍵生成，AI改變人類審美觀？AI修圖讓我們越來越不滿意自己？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/ai-beauty-filters-body-image-anxiety-cosmetic-surgery-safety/)
+## [美女一鍵生成，AI改變人類審美觀？AI修圖讓我們越來越不滿意自己？](https://tfc-taiwan.org.tw/ai-beauty-filters-body-image-anxiety-cosmetic-surgery-safety/)
 
 *2026-11-12*
 
@@ -1049,11 +1047,11 @@ AI修圖、濾鏡一鍵就能生成完美五官，卻讓越來越多人無法接
 
 節目團隊︱ 黃兆徽、張育騰、蔡東棧、范瑋庭、林欣妮
 
-> 原文出處：[美女一鍵生成，AI改變人類審美觀？AI修圖讓我們越來越不滿意自己？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/ai-beauty-filters-body-image-anxiety-cosmetic-surgery-safety/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[美女一鍵生成，AI改變人類審美觀？AI修圖讓我們越來越不滿意自己？](https://tfc-taiwan.org.tw/ai-beauty-filters-body-image-anxiety-cosmetic-surgery-safety/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [曾酒駕、再毒駕致死也可能判死刑？ 毒駕加重刑責修法爭議一次看 - 台灣事實查核中心](https://tfc-taiwan.org.tw/drug-driving-penalties-death-penalty-legal-reform/)
+## [曾酒駕、再毒駕致死也可能判死刑？ 毒駕加重刑責修法爭議一次看](https://tfc-taiwan.org.tw/drug-driving-penalties-death-penalty-legal-reform/)
 
 *2026-11-10*
 
@@ -1121,11 +1119,11 @@ AI修圖、濾鏡一鍵就能生成完美五官，卻讓越來越多人無法接
 
 蔡尚謙表示，法律處罰的是後次行為，後次毒駕與酒駕不同，原本就可能有不同刑度，但問題在於，兩種差異是否足以支持從最重無期徒刑跨到死刑？立法者須說明毒駕的危險性與罪責，為何足以支持如此大的差距，不能僅以毒品違法或社會憤怒作為理由。
 
-> 原文出處：[曾酒駕、再毒駕致死也可能判死刑？ 毒駕加重刑責修法爭議一次看 - 台灣事實查核中心](https://tfc-taiwan.org.tw/drug-driving-penalties-death-penalty-legal-reform/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[曾酒駕、再毒駕致死也可能判死刑？ 毒駕加重刑責修法爭議一次看](https://tfc-taiwan.org.tw/drug-driving-penalties-death-penalty-legal-reform/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/google-overview-ai-news-media/)
+## [Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰？](https://tfc-taiwan.org.tw/google-overview-ai-news-media/)
 
 *2026-11-10*
 
@@ -1147,11 +1145,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 節目團隊︱ 黃兆徽、張育騰、蔡東棧、范瑋庭、林欣妮
 
-> 原文出處：[Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/google-overview-ai-news-media/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰？](https://tfc-taiwan.org.tw/google-overview-ai-news-media/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [【2026/11/2-2026/11/8】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261102_20261108/)
+## [【2026/11/2-2026/11/8】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261102_20261108/)
 
 *2026-11-09*
 
@@ -1189,11 +1187,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 特別感謝排行榜技術提供：資策會人工智慧研究院、陽明交大人工智慧學院副教授許志仲團隊 特別感謝排行榜資料來源：Cofacts真的假的資料
 
-> 原文出處：[【2026/11/2-2026/11/8】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261102_20261108/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[【2026/11/2-2026/11/8】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261102_20261108/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [台灣學生每週上網61小時！如何避免演算法偷走你的人生？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/student-addiction-fomo-social-media-algorithm-digital-literacy/)
+## [台灣學生每週上網61小時！如何避免演算法偷走你的人生？](https://tfc-taiwan.org.tw/student-addiction-fomo-social-media-algorithm-digital-literacy/)
 
 *2026-11-03*
 
@@ -1213,11 +1211,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 節目團隊︱ 黃兆徽、張育騰、蔡東棧、范瑋庭、曾富謄
 
-> 原文出處：[台灣學生每週上網61小時！如何避免演算法偷走你的人生？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/student-addiction-fomo-social-media-algorithm-digital-literacy/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[台灣學生每週上網61小時！如何避免演算法偷走你的人生？](https://tfc-taiwan.org.tw/student-addiction-fomo-social-media-algorithm-digital-literacy/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [【2026/10/26-2026/11/1】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261026_20261101/)
+## [【2026/10/26-2026/11/1】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261026_20261101/)
 
 *2026-11-02*
 
@@ -1253,15 +1251,13 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 特別感謝排行榜技術提供：資策會人工智慧研究院、陽明交大人工智慧學院副教授許志仲團隊 特別感謝排行榜資料來源：Cofacts真的假的資料
 
-> 原文出處：[【2026/10/26-2026/11/1】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261026_20261101/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[【2026/10/26-2026/11/1】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261026_20261101/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [蔣萬安質疑：「中華民國是類殖民體制，需要制憲解決、希望以後台北有獨立公投...這些話是誰說的」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/chiang-questions-puma-shen-national-identity-claims/)
+## [蔣萬安質疑：「中華民國是類殖民體制，需要制憲解決、希望以後台北有獨立公投...這些話是誰說的」？](https://tfc-taiwan.org.tw/chiang-questions-puma-shen-national-identity-claims/)
 
 *2026-10-31*
-
-[googlesitekit-end-of-content]
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156167-1.jpg&q=75)
 
@@ -1283,11 +1279,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 連式幽默？ 連勝文：北市噴石油，我會做得比汶萊好 – 政治
 
-> 原文出處：[蔣萬安質疑：「中華民國是類殖民體制，需要制憲解決、希望以後台北有獨立公投...這些話是誰說的」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/chiang-questions-puma-shen-national-identity-claims/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[蔣萬安質疑：「中華民國是類殖民體制，需要制憲解決、希望以後台北有獨立公投...這些話是誰說的」？](https://tfc-taiwan.org.tw/chiang-questions-puma-shen-national-identity-claims/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [蔣萬安質疑：沈伯洋曾說「雙城論壇是統戰滲透的破口」；現在卻改口「願意保留既有的交流框架」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/shen-bo-yang-twin-city-forum-claim-check/)
+## [蔣萬安質疑：沈伯洋曾說「雙城論壇是統戰滲透的破口」；現在卻改口「願意保留既有的交流框架」？](https://tfc-taiwan.org.tw/shen-bo-yang-twin-city-forum-claim-check/)
 
 *2026-10-31*
 
@@ -1305,11 +1301,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 20260606 聯合報 專訪／沈伯洋不排斥到中國大陸交流 揭「最想去的城市」
 
-> 原文出處：[蔣萬安質疑：沈伯洋曾說「雙城論壇是統戰滲透的破口」；現在卻改口「願意保留既有的交流框架」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/shen-bo-yang-twin-city-forum-claim-check/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[蔣萬安質疑：沈伯洋曾說「雙城論壇是統戰滲透的破口」；現在卻改口「願意保留既有的交流框架」？](https://tfc-taiwan.org.tw/shen-bo-yang-twin-city-forum-claim-check/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [蔣萬安說：這四年當中，非常重視的施政原則，四年下來，臺北市總共減債超過了400億，是六都第一？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/chiang-taipei-debt-reduction-40-billion-facts/)
+## [蔣萬安說：這四年當中，非常重視的施政原則，四年下來，臺北市總共減債超過了400億，是六都第一？](https://tfc-taiwan.org.tw/chiang-taipei-debt-reduction-40-billion-facts/)
 
 *2026-10-31*
 
@@ -1331,11 +1327,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156153-3.jpg&q=75)
 
-> 原文出處：[蔣萬安說：這四年當中，非常重視的施政原則，四年下來，臺北市總共減債超過了400億，是六都第一？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/chiang-taipei-debt-reduction-40-billion-facts/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[蔣萬安說：這四年當中，非常重視的施政原則，四年下來，臺北市總共減債超過了400億，是六都第一？](https://tfc-taiwan.org.tw/chiang-taipei-debt-reduction-40-billion-facts/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [蔣萬安說：率先推動無菸城市政策，市民的正向評價接近9成？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/taipei-smoke-free-city-mayor-claim-check/)
+## [蔣萬安說：率先推動無菸城市政策，市民的正向評價接近9成？](https://tfc-taiwan.org.tw/taipei-smoke-free-city-mayor-claim-check/)
 
 *2026-10-31*
 
@@ -1359,11 +1355,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 中視 台北市議會5月22日定期大會 直播
 
-> 原文出處：[蔣萬安說：率先推動無菸城市政策，市民的正向評價接近9成？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/taipei-smoke-free-city-mayor-claim-check/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[蔣萬安說：率先推動無菸城市政策，市民的正向評價接近9成？](https://tfc-taiwan.org.tw/taipei-smoke-free-city-mayor-claim-check/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [蔣萬安說：「寶林茶室案發生第一時間，同仁非常機警採集了生物跡證，才讓寶林跑不了，......我們也增加33名稽查人力，成立食因性疾病檢驗組」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/polam-cuisine-case-evidence-collection-and-33-inspectors-claim/)
+## [蔣萬安說：「寶林茶室案發生第一時間，同仁非常機警採集了生物跡證，才讓寶林跑不了，......我們也增加33名稽查人力，成立食因性疾病檢驗組」？](https://tfc-taiwan.org.tw/polam-cuisine-case-evidence-collection-and-33-inspectors-claim/)
 
 *2026-10-31*
 
@@ -1389,11 +1385,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 更新說明：11月2日補充寶林茶室案後續賠償、醫療費用及行政罰鍰情況。
 
-> 原文出處：[蔣萬安說：「寶林茶室案發生第一時間，同仁非常機警採集了生物跡證，才讓寶林跑不了，......我們也增加33名稽查人力，成立食因性疾病檢驗組」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/polam-cuisine-case-evidence-collection-and-33-inspectors-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[蔣萬安說：「寶林茶室案發生第一時間，同仁非常機警採集了生物跡證，才讓寶林跑不了，......我們也增加33名稽查人力，成立食因性疾病檢驗組」？](https://tfc-taiwan.org.tw/polam-cuisine-case-evidence-collection-and-33-inspectors-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [蔣萬安質疑：沈伯洋過去曾說「大陸配偶取得台灣居留，他們的言論自由，與一般民眾不同」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/mainland-spouses-speech-rights-in-taiwan-claim/)
+## [蔣萬安質疑：沈伯洋過去曾說「大陸配偶取得台灣居留，他們的言論自由，與一般民眾不同」？](https://tfc-taiwan.org.tw/mainland-spouses-speech-rights-in-taiwan-claim/)
 
 *2026-10-31*
 
@@ -1417,11 +1413,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 沈伯洋強調，自己談論高、中、低風險，是在討論哪些人容易被接觸，並將可能遭到威脅的人視為被害者。他舉例，有些陸配的配偶在台灣，部分家人仍在中國大陸，因此可能受到威脅，當時提出的方案並非處罰，而是希望讓他們安心，不要感到被威脅。 不過，沈伯洋近期的說法，是回應趙少康等人對「反滲透法」的修法主張，目前還未查到沈伯洋有修改對陸配言論自由的說法。
 
-> 原文出處：[蔣萬安質疑：沈伯洋過去曾說「大陸配偶取得台灣居留，他們的言論自由，與一般民眾不同」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/mainland-spouses-speech-rights-in-taiwan-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[蔣萬安質疑：沈伯洋過去曾說「大陸配偶取得台灣居留，他們的言論自由，與一般民眾不同」？](https://tfc-taiwan.org.tw/mainland-spouses-speech-rights-in-taiwan-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [蔣萬安說：「樹冠減少不等於砍樹，......這整個分析的報告裡面，絕大部分都是屬於私人用地的開發」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/tree-canopy-loss-private-land-development-claim/)
+## [蔣萬安說：「樹冠減少不等於砍樹，......這整個分析的報告裡面，絕大部分都是屬於私人用地的開發」？](https://tfc-taiwan.org.tw/tree-canopy-loss-private-land-development-claim/)
 
 *2026-10-31*
 
@@ -1435,15 +1431,13 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 公園處說明，透過檢視歷史街景圖資也可發現，除了配合中央與地方公共工程的調整，樹冠面積減少的原因也包含天災因素（如颱風造成倒伏、病蟲害），以及為預防風災而進行樹木的全樹型修剪，修剪25 %樹枝，速生樹種則修剪35 ％。 不過，市府公布的資料主要列舉個別案例，沒有提供各類原因造成樹冠減少的面積與比例，因此目前尚無充分證據支持「絕大部分都是私人用地開發」的說法，還需要更多公開資料才能驗證。
 
-> 原文出處：[蔣萬安說：「樹冠減少不等於砍樹，......這整個分析的報告裡面，絕大部分都是屬於私人用地的開發」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/tree-canopy-loss-private-land-development-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[蔣萬安說：「樹冠減少不等於砍樹，......這整個分析的報告裡面，絕大部分都是屬於私人用地的開發」？](https://tfc-taiwan.org.tw/tree-canopy-loss-private-land-development-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [蔣萬安說：「你（沈伯洋）剛提到很多問題...其實我們推動營養午餐，免費不是等於品質打折...金華國中在內很多學校，是大規模的食物中毒，但是事實證明，事後的檢查都完全合格」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/taipei-school-lunch-food-poisoning-and-safety-inspection-claims/)
+## [蔣萬安說：「你（沈伯洋）剛提到很多問題...其實我們推動營養午餐，免費不是等於品質打折...金華國中在內很多學校，是大規模的食物中毒，但是事實證明，事後的檢查都完全合格」？](https://tfc-taiwan.org.tw/taipei-school-lunch-food-poisoning-and-safety-inspection-claims/)
 
 *2026-10-31*
-
-[googlesitekit-end-of-content]
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F10_%E8%94%A3%E8%90%AC%E5%AE%89_%E7%87%9F%E9%A4%8A%E5%8D%88%E9%A4%90-2.jpg&q=75)
 
@@ -1485,11 +1479,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 台北市政府市議會第14屆第13次臨時大會
 
-> 原文出處：[蔣萬安說：「你（沈伯洋）剛提到很多問題...其實我們推動營養午餐，免費不是等於品質打折...金華國中在內很多學校，是大規模的食物中毒，但是事實證明，事後的檢查都完全合格」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/taipei-school-lunch-food-poisoning-and-safety-inspection-claims/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[蔣萬安說：「你（沈伯洋）剛提到很多問題...其實我們推動營養午餐，免費不是等於品質打折...金華國中在內很多學校，是大規模的食物中毒，但是事實證明，事後的檢查都完全合格」？](https://tfc-taiwan.org.tw/taipei-school-lunch-food-poisoning-and-safety-inspection-claims/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [沈伯洋說：「免費的營養午餐喊了口號，開學前還頻頻流標，有些學校險些斷炊；生生有鮮乳的兌換率一直往下，弱勢的領取率還偏低」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/taipei-free-school-lunch-bidding-failures-and-fresh-milk-redemption-rates-claim/)
+## [沈伯洋說：「免費的營養午餐喊了口號，開學前還頻頻流標，有些學校險些斷炊；生生有鮮乳的兌換率一直往下，弱勢的領取率還偏低」？](https://tfc-taiwan.org.tw/taipei-free-school-lunch-bidding-failures-and-fresh-milk-redemption-rates-claim/)
 
 *2026-10-31*
 
@@ -1507,11 +1501,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 【更新說明 2026/11/04】讀者來信說明，正確政策名稱應為「生生喝鮮奶」，原稿件誤植為「生生有鮮乳」。
 
-> 原文出處：[沈伯洋說：「免費的營養午餐喊了口號，開學前還頻頻流標，有些學校險些斷炊；生生有鮮乳的兌換率一直往下，弱勢的領取率還偏低」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/taipei-free-school-lunch-bidding-failures-and-fresh-milk-redemption-rates-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[沈伯洋說：「免費的營養午餐喊了口號，開學前還頻頻流標，有些學校險些斷炊；生生有鮮乳的兌換率一直往下，弱勢的領取率還偏低」？](https://tfc-taiwan.org.tw/taipei-free-school-lunch-bidding-failures-and-fresh-milk-redemption-rates-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [蔣萬安說：「康樂街案是第一個7599專案......內湖、斯文里二期等案例，因為松山機場航高限制，讓都更困難重重」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/kang-le-street-7599-project-songshan-airport-height-restrictions-claim/)
+## [蔣萬安說：「康樂街案是第一個7599專案......內湖、斯文里二期等案例，因為松山機場航高限制，讓都更困難重重」？](https://tfc-taiwan.org.tw/kang-le-street-7599-project-songshan-airport-height-restrictions-claim/)
 
 *2026-10-31*
 
@@ -1533,11 +1527,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 更新說明：19時45分更正「內湖斯文里二期」，應為「大同斯文里二期」。
 
-> 原文出處：[蔣萬安說：「康樂街案是第一個7599專案......內湖、斯文里二期等案例，因為松山機場航高限制，讓都更困難重重」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/kang-le-street-7599-project-songshan-airport-height-restrictions-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[蔣萬安說：「康樂街案是第一個7599專案......內湖、斯文里二期等案例，因為松山機場航高限制，讓都更困難重重」？](https://tfc-taiwan.org.tw/kang-le-street-7599-project-songshan-airport-height-restrictions-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [沈伯洋說：「都更7599專案，現在動工的數量是零，沒有辦法動工」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/taipei-urban-renewal-7599-zero-construction-claim/)
+## [沈伯洋說：「都更7599專案，現在動工的數量是零，沒有辦法動工」？](https://tfc-taiwan.org.tw/taipei-urban-renewal-7599-zero-construction-claim/)
 
 *2026-10-31*
 
@@ -1555,11 +1549,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 這顯示主管機關在衡量都市更新成果時，不是只統計動工或完工件數，也記錄案件在不同程序的進度。
 
-> 原文出處：[沈伯洋說：「都更7599專案，現在動工的數量是零，沒有辦法動工」？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/taipei-urban-renewal-7599-zero-construction-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[沈伯洋說：「都更7599專案，現在動工的數量是零，沒有辦法動工」？](https://tfc-taiwan.org.tw/taipei-urban-renewal-7599-zero-construction-claim/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [2026台北市長首場辯論會查核結果說明 - 台灣事實查核中心](https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-results/)
+## [2026台北市長首場辯論會查核結果說明](https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-results/)
 
 *2026-10-30*
 
@@ -1609,11 +1603,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155869_1.jpg&q=75)
 
-> 原文出處：[2026台北市長首場辯論會查核結果說明 - 台灣事實查核中心](https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-results/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[2026台北市長首場辯論會查核結果說明](https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-results/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [2026台北市長首場選舉辯論查核 - 台灣事實查核中心](https://tfc-taiwan.org.tw/2026-taipei-mayoral-election-debate/)
+## [2026台北市長首場選舉辯論查核](https://tfc-taiwan.org.tw/2026-taipei-mayoral-election-debate/)
 
 *2026-10-30*
 
@@ -1661,11 +1655,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 蔣萬安說：這四年當中，非常重視的施政原則，四年下來，臺北市總共減債超過了400億，是六都第一？
 
-> 原文出處：[2026台北市長首場選舉辯論查核 - 台灣事實查核中心](https://tfc-taiwan.org.tw/2026-taipei-mayoral-election-debate/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[2026台北市長首場選舉辯論查核](https://tfc-taiwan.org.tw/2026-taipei-mayoral-election-debate/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [2026台北市長首場辯論會查核總說明 - 台灣事實查核中心](https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-summary/)
+## [2026台北市長首場辯論會查核總說明](https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-summary/)
 
 *2026-10-30*
 
@@ -1703,11 +1697,11 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155869_1.jpg&q=75)
 
-> 原文出處：[2026台北市長首場辯論會查核總說明 - 台灣事實查核中心](https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-summary/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[2026台北市長首場辯論會查核總說明](https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-summary/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [台灣事實查核中心、MyGoPen、Cofacts發起「拒絕AI深偽造假」自律公約 - 台灣事實查核中心](https://tfc-taiwan.org.tw/tfc-mygopen-cofacts-ai-deepfake-pledge/)
+## [台灣事實查核中心、MyGoPen、Cofacts發起「拒絕AI深偽造假」自律公約](https://tfc-taiwan.org.tw/tfc-mygopen-cofacts-ai-deepfake-pledge/)
 
 *2026-10-29*
 
@@ -1779,11 +1773,11 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155869_1.jpg&q=75)
 
-> 原文出處：[台灣事實查核中心、MyGoPen、Cofacts發起「拒絕AI深偽造假」自律公約 - 台灣事實查核中心](https://tfc-taiwan.org.tw/tfc-mygopen-cofacts-ai-deepfake-pledge/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[台灣事實查核中心、MyGoPen、Cofacts發起「拒絕AI深偽造假」自律公約](https://tfc-taiwan.org.tw/tfc-mygopen-cofacts-ai-deepfake-pledge/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [【2026/10/19-2026/10/25】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261019_20261025/)
+## [【2026/10/19-2026/10/25】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261019_20261025/)
 
 *2026-10-27*
 
@@ -1829,15 +1823,13 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 特別感謝排行榜技術提供：資策會人工智慧研究院、陽明交大人工智慧學院副教授許志仲團隊 特別感謝排行榜資料來源：Cofacts真的假的資料
 
-> 原文出處：[【2026/10/19-2026/10/25】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261019_20261025/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[【2026/10/19-2026/10/25】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261019_20261025/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [查證賽「se4rch.net」開放報名！誰是最強數位偵探？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/tfc-election-website-launch/)
+## [查證賽「se4rch.net」開放報名！誰是最強數位偵探？](https://tfc-taiwan.org.tw/tfc-election-website-launch/)
 
 *2026-10-27*
-
-[googlesitekit-end-of-content]
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155812-1.png&q=75)
 
@@ -1893,11 +1885,11 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 線上說明會屬於自由參加，但內容將對後續比賽關卡解題非常有幫助，建議您參加，以提升查證技術與答題效率。
 
-> 原文出處：[查證賽「se4rch.net」開放報名！誰是最強數位偵探？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/tfc-election-website-launch/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[查證賽「se4rch.net」開放報名！誰是最強數位偵探？](https://tfc-taiwan.org.tw/tfc-election-website-launch/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [2026 選舉工具箱｜地方選舉與公投查核專區 - 台灣事實查核中心](https://tfc-taiwan.org.tw/2026%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89%e5%b0%88%e5%8d%80/)
+## [2026 選舉工具箱｜地方選舉與公投查核專區](https://tfc-taiwan.org.tw/2026%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89%e5%b0%88%e5%8d%80/)
 
 在眾聲喧嘩之中，讓事實成為判斷的起點。從即時查核、資訊操弄解析到投票知識，陪你看懂訊息，做出知情的選擇。
 
@@ -2219,11 +2211,11 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 看到不明傳言，請傳給我們，並將正確澄清反饋給親友，讓可靠資訊回到日常對話！
 
-> 原文出處：[2026 選舉工具箱｜地方選舉與公投查核專區 - 台灣事實查核中心](https://tfc-taiwan.org.tw/2026%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89%e5%b0%88%e5%8d%80/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[2026 選舉工具箱｜地方選舉與公投查核專區](https://tfc-taiwan.org.tw/2026%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89%e5%b0%88%e5%8d%80/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [災後一年重返花蓮光復：當AI假訊息侵入校園，我們如何重建真實與信任？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/hualien-guangfu-ai-misinformation-media-literacy/)
+## [災後一年重返花蓮光復：當AI假訊息侵入校園，我們如何重建真實與信任？](https://tfc-taiwan.org.tw/hualien-guangfu-ai-misinformation-media-literacy/)
 
 *2026-10-27*
 
@@ -2247,11 +2239,11 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 完整簡報請參考： AI時代的媒體素養：看見真實，才能打造美好台灣 。
 
-> 原文出處：[災後一年重返花蓮光復：當AI假訊息侵入校園，我們如何重建真實與信任？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/hualien-guangfu-ai-misinformation-media-literacy/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[災後一年重返花蓮光復：當AI假訊息侵入校園，我們如何重建真實與信任？](https://tfc-taiwan.org.tw/hualien-guangfu-ai-misinformation-media-literacy/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [台灣事實查核中心選舉網站上線　查核選戰謠言、拒絕AI深偽 共同維護選舉公平 - 台灣事實查核中心](https://tfc-taiwan.org.tw/tfc-election-website-fight-rumors-and-ai-deepfakes/)
+## [台灣事實查核中心選舉網站上線　查核選戰謠言、拒絕AI深偽 共同維護選舉公平](https://tfc-taiwan.org.tw/tfc-election-website-fight-rumors-and-ai-deepfakes/)
 
 *2026-10-23*
 
@@ -2289,11 +2281,11 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 聯絡與提供查核線索： 可至選舉專區加入 查核中心 LINE ，傳送可疑訊息。
 
-> 原文出處：[台灣事實查核中心選舉網站上線　查核選戰謠言、拒絕AI深偽 共同維護選舉公平 - 台灣事實查核中心](https://tfc-taiwan.org.tw/tfc-election-website-fight-rumors-and-ai-deepfakes/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[台灣事實查核中心選舉網站上線　查核選戰謠言、拒絕AI深偽 共同維護選舉公平](https://tfc-taiwan.org.tw/tfc-election-website-fight-rumors-and-ai-deepfakes/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [讓真實更容易追溯！台灣事實查核教育基金會導入新技術，來源與改寫有跡可循 - 台灣事實查核中心](https://tfc-taiwan.org.tw/digital-trust-verification/)
+## [讓真實更容易追溯！台灣事實查核教育基金會導入新技術，來源與改寫有跡可循](https://tfc-taiwan.org.tw/digital-trust-verification/)
 
 *2026-10-22*
 
@@ -2325,11 +2317,11 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 事實查核教育基金會教育主任陳柏樺指出，數位信任技術不只是查核記者的輔助工具，更能成為民眾辨識資訊來源的幫手，此次計畫以查核報告為起點，未來可持續評估圖卡、教育素材及其他轉傳情境的應用之可能性。真核科技資訊長鄭富方也指出，未來此技術可延伸至政策澄清、政府公告、災防資訊及新聞媒體等公共資訊領域。
 
-> 原文出處：[讓真實更容易追溯！台灣事實查核教育基金會導入新技術，來源與改寫有跡可循 - 台灣事實查核中心](https://tfc-taiwan.org.tw/digital-trust-verification/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[讓真實更容易追溯！台灣事實查核教育基金會導入新技術，來源與改寫有跡可循](https://tfc-taiwan.org.tw/digital-trust-verification/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [從歧視、高額仲介費到黑戶寶寶，為什麼移工寧願「失聯」也不敢求救？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/migrant-workers-discrimination-brokerage-fees-undocumented-children/)
+## [從歧視、高額仲介費到黑戶寶寶，為什麼移工寧願「失聯」也不敢求救？](https://tfc-taiwan.org.tw/migrant-workers-discrimination-brokerage-fees-undocumented-children/)
 
 *2026-10-21*
 
@@ -2353,11 +2345,11 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 節目團隊︱ 黃兆徽、張育騰、蔡東棧、范瑋庭、曾富謄
 
-> 原文出處：[從歧視、高額仲介費到黑戶寶寶，為什麼移工寧願「失聯」也不敢求救？ - 台灣事實查核中心](https://tfc-taiwan.org.tw/migrant-workers-discrimination-brokerage-fees-undocumented-children/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[從歧視、高額仲介費到黑戶寶寶，為什麼移工寧願「失聯」也不敢求救？](https://tfc-taiwan.org.tw/migrant-workers-discrimination-brokerage-fees-undocumented-children/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [【2026/10/12-2026/10/18】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261012_20261018/)
+## [【2026/10/12-2026/10/18】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261012_20261018/)
 
 *2026-10-19*
 
@@ -2395,17 +2387,15 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 特別感謝排行榜技術提供：資策會人工智慧研究院、陽明交大人工智慧學院副教授許志仲團隊 特別感謝排行榜資料來源：Cofacts真的假的資料
 
-> 原文出處：[【2026/10/12-2026/10/18】闢謠TOP10 - 台灣事實查核中心](https://tfc-taiwan.org.tw/top10_20261012_20261018/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[【2026/10/12-2026/10/18】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261012_20261018/)｜授權：非營利轉載授權（非標準 CC 條款）
 
 
 ---
-## [「青年數位倡議大使」錄取公告 - 台灣事實查核中心](https://tfc-taiwan.org.tw/2026-youth-digital-ambassador-results/)
+## [「青年數位倡議大使」錄取公告](https://tfc-taiwan.org.tw/2026-youth-digital-ambassador-results/)
 
 *2026-10-15*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155650.jpg&q=75)
-
-[googlesitekit-end-of-content]
 
 感謝所有報名「青年數位倡議大使」的同學，謝謝大家對數位素養、資訊辨識與網路安全議題的關注與支持！
 
@@ -2417,4 +2407,4 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 再次感謝大家的報名與參與，期待與大家一起投入數位倡議行動，讓網路成為更安全、更值得信任的地方！
 
-> 原文出處：[「青年數位倡議大使」錄取公告 - 台灣事實查核中心](https://tfc-taiwan.org.tw/2026-youth-digital-ambassador-results/)｜授權：非營利轉載授權（非標準 CC 條款）
+> 原文出處：[「青年數位倡議大使」錄取公告](https://tfc-taiwan.org.tw/2026-youth-digital-ambassador-results/)｜授權：非營利轉載授權（非標準 CC 條款）
