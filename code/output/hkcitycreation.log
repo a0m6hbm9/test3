@@ -615,3 +615,47 @@
 🗂️ 12-05 00:21:54 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 00:21:54 │ HTTP 快取：條件式 revalidate 52 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 00:21:54 │ 完成：50 篇文章，共用 12.7 秒
+🚀 12-05 01:00:10 │ 大城誌 轉載器啟動（最多 50 篇，逾時 25 秒）
+📡 12-05 01:00:10 │ sitemap index 內有 1 個子 sitemap
+📡 12-05 01:00:11 │ sitemap 共搵到 419 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-05 01:00:11 │ 共取得 50 篇文章
+🧵 12-05 01:00:11 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 01:01:27 │ 圖片優化完成：共 246 張，246 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 01:01:27 │ 已寫入 /home/runner/work/test3/test3/feeds/hkcitycreation.xml（378668 bytes）
+💾 12-05 01:01:27 │ 已寫入 /home/runner/work/test3/test3/feeds/hkcitycreation.md（293034 bytes）
+📊 12-05 01:01:27 │ 圖片 246 張：原始 1586.41 MB → 最終 12.21 MB，總共慳咗 1574.19 MB（99.2%）
+📊 12-05 01:01:27 │ q=75 : 225 張（91.46%）
+📊 12-05 01:01:27 │ q=70 : 4 張（1.63%）
+📊 12-05 01:01:27 │ q=65 : 1 張（0.41%）
+📊 12-05 01:01:27 │ q=60 : 2 張（0.81%）
+📊 12-05 01:01:27 │ q=55 : 5 張（2.03%）
+📊 12-05 01:01:27 │ q=50 : 1 張（0.41%）
+📊 12-05 01:01:27 │ q=45 : 3 張（1.22%）
+📊 12-05 01:01:27 │ q=40 : 1 張（0.41%）
+📊 12-05 01:01:27 │ q=35 : 1 張（0.41%）
+📊 12-05 01:01:27 │ q=15 : 2 張（0.81%）
+📊 12-05 01:01:27 │ q=1  : 1 張（0.41%）
+ℹ️ 12-05 01:01:27 │ 非預設品質（非 q=75）圖片：共 21 張
+   12-05 01:01:27 │ #1 倫敦港人冒雨悼宏福　宏昌閣前居民：世上無人記得，才是真正死亡 – 大城誌 ─ q=55 ─ 98.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2730.jpg&q=55
+   12-05 01:01:27 │ #2 投稿｜遊牧與離散以外　在日本德島神山町和Marco談旅居人生｜趙文宗 – 大城誌 ─ q=60 ─ 99.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fnoma-marco-hongkong-3.jpg&q=60
+   12-05 01:01:27 │ #3 投稿｜遊牧與離散以外　在日本德島神山町和Marco談旅居人生｜趙文宗 – 大城誌 ─ q=35 ─ 94.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fnoma-marco-hongkong-4.jpg&q=35
+   12-05 01:01:27 │ #4 投稿｜遊牧與離散以外　在日本德島神山町和Marco談旅居人生｜趙文宗 – 大城誌 ─ q=15 ─ 90.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fnoma-marco-hongkong-2-rotated.jpg&q=15
+   12-05 01:01:27 │ #5 《風馳電掣》放映觸礁未言棄　曾銘森邊踩邊拍「子彈仔」　尋覓天水圍成長回憶與快樂  ─ q=55 ─ 99.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2F20261025_WIND_IG.png&q=55
+   12-05 01:01:27 │ #6 紀錄片《風馳電掣》未獲電檢遭取消放映　ifva再DQ參賽　導演曾銘森：好嬲、好無 ─ q=70 ─ 95.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2F20261023_WIND_FB.png&q=70
+   12-05 01:01:27 │ #7 落馬洲變天丨記在村長卸任前　下灣村遷出倒數　「無名牌樓」遺未圓承諾 – 大城誌 ─ q=70 ─ 99.1 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2F20261017_Ha-Wan-Village_01_.png&q=70
+   12-05 01:01:27 │ #8 落馬洲變天丨記在村長卸任前　下灣村遷出倒數　「無名牌樓」遺未圓承諾 – 大城誌 ─ q=70 ─ 97.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2FP1029049.00_09_54_22.Still001.jpg&q=70
+   12-05 01:01:27 │ #9 落馬洲變天丨記在村長卸任前　下灣村遷出倒數　「無名牌樓」遺未圓承諾 – 大城誌 ─ q=55 ─ 95.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F10%2F20261017_Ha-Wan-Village_02_.png&q=55
+   12-05 01:01:27 │ #10 陳輝旺遭警箍頸亡｜刑事調查未立案　涉事警員仍在職　家屬： 無言以對 – 大城誌 ─ q=45 ─ 94.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F09%2F20260930_%25E6%25AD%25BB%25E5%259B%25A0%25E7%25A0%2594%25E8%25A8%258A.png&q=45
+   12-05 01:01:27 │ #11 Comic Con開幕前夕DQ參展插畫師　來電曾提牽涉多部門看得很「deep」　 ─ q=50 ─ 96.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fcomic-con_IG_2.png&q=50
+   12-05 01:01:27 │ #12 歷史博物館重開香港故事展　至少29次形容英國「強佔」　刪聲援八九遊行相、港督介紹 ─ q=55 ─ 96.6 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FHist_2.png&q=55
+   12-05 01:01:27 │ #13 從街道照片寫到白色恐怖　余震宇翻歷史檔案舊報紙　寫小人物如何承受時代創傷 – 大 ─ q=55 ─ 97.7 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FHistory_02.png&q=55
+   12-05 01:01:27 │ #14 從街道照片寫到白色恐怖　余震宇翻歷史檔案舊報紙　寫小人物如何承受時代創傷 – 大 ─ q=45 ─ 95.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FHistory_01.png&q=45
+   12-05 01:01:27 │ #15 從街道照片寫到白色恐怖　余震宇翻歷史檔案舊報紙　寫小人物如何承受時代創傷 – 大 ─ q=15 ─ 98.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2F%25E4%25BD%2599%25E9%259C%2587%25E5%25AE%2587_%25E6%259D%258E%25E5%258D%2593%25E8%25A2%25AB%25E5%259C%258D%25E6%258D%2595%25EF%25BC%25881959.jpg&q=15
+   12-05 01:01:27 │ #16 從街道照片寫到白色恐怖　余震宇翻歷史檔案舊報紙　寫小人物如何承受時代創傷 – 大 ─ q=1 ─ 84.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2F%25E4%25BD%2599%25E9%259C%2587%25E5%25AE%2587_%25E7%259B%25A7%25E9%25BA%2592%25E6%25A1%2588%25EF%25BC%2588%25E5%25B7%25A5%25E5%2595%2586%25E6%2599%259A%25E5%25A0%25B1-1966-06-28%25EF%25BC%2589-.jpg&q=1
+   12-05 01:01:27 │ #17 白色恐怖《大濛》獲香港國際電影節首映　《我們不是什麼》控漠視公義變得習以為常 – ─ q=60 ─ 97.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2FHKIFF26_.png&q=60
+   12-05 01:01:27 │ #18 從口述影像憶初戀印記　視障者：原來看齣戲這麼難 – 大城誌 ─ q=65 ─ 95.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_4.png&q=65
+   12-05 01:01:27 │ #19 從口述影像憶初戀印記　視障者：原來看齣戲這麼難 – 大城誌 ─ q=45 ─ 98.6 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_2.png&q=45
+   12-05 01:01:27 │ #20 從口述影像憶初戀印記　視障者：原來看齣戲這麼難 – 大城誌 ─ q=40 ─ 94.1 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_1_.png&q=40
+🗂️ 12-05 01:01:27 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 01:01:27 │ HTTP 快取：條件式 revalidate 52 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 01:01:27 │ 完成：50 篇文章，共用 77.6 秒
