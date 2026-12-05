@@ -240,3 +240,51 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 🗂️ 12-05 01:18:17 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 01:18:17 │ HTTP 快取：條件式 revalidate 55 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 01:18:17 │ 完成：50 篇文章，共用 122.4 秒
+🚀 12-05 02:06:16 │ 8world 新傳媒中文新聞 轉載器啟動（最多 50 篇，逾時 40 秒）
+📄 12-05 02:06:18 │ https://www.8world.com/singapore → 12 條連結（累計 12）
+📄 12-05 02:06:18 │ https://www.8world.com/world → 12 條連結（累計 24）
+⚠️ 12-05 02:06:20 │ 列表頁抓取失敗 https://www.8world.com/malaysia（HTTPStatusError: Client error '404 Not Found' for url 'https://www.8world.com/malaysia'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+⚠️ 12-05 02:06:22 │ 列表頁抓取失敗 https://www.8world.com/asia（HTTPStatusError: Client error '404 Not Found' for url 'https://www.8world.com/asia'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+⚠️ 12-05 02:06:24 │ 列表頁抓取失敗 https://www.8world.com/china（HTTPStatusError: Client error '404 Not Found' for url 'https://www.8world.com/china'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+⚠️ 12-05 02:06:26 │ 列表頁抓取失敗 https://www.8world.com/business（HTTPStatusError: Client error '404 Not Found' for url 'https://www.8world.com/business'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+📄 12-05 02:06:28 │ https://www.8world.com/sports → 12 條連結（累計 36）
+📄 12-05 02:06:30 │ https://www.8world.com/lifestyle → 37 條連結（累計 73）
+📄 12-05 02:06:31 │ https://www.8world.com/entertainment → 0 條連結（累計 73）
+✅ 12-05 02:06:31 │ 共取得 50 篇文章
+🧵 12-05 02:06:31 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 02:07:55 │ 圖片優化完成：共 1121 張，1121 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 02:07:55 │ 已寫入 /home/runner/work/test3/test3/feeds/eightworld.xml（630214 bytes）
+💾 12-05 02:07:55 │ 已寫入 /home/runner/work/test3/test3/feeds/eightworld.md（420942 bytes）
+📊 12-05 02:07:55 │ 圖片 1121 張：原始 154.53 MB → 最終 29.79 MB，總共慳咗 124.74 MB（80.7%）
+📊 12-05 02:07:55 │ q=75 : 1083 張（96.61%）
+📊 12-05 02:07:55 │ q=65 : 1 張（0.09%）
+📊 12-05 02:07:55 │ q=35 : 1 張（0.09%）
+📊 12-05 02:07:55 │ q=1  : 36 張（3.21%）
+ℹ️ 12-05 02:07:55 │ 非預設品質（非 q=75）圖片：共 38 張
+   12-05 02:07:55 │ #1 总理：全球局势充满不确定性 新马更须探索新合作方式 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #2 疑心女佣女友被男雇主看上 醋男发性爱视频试探对方被判监 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #3 总统尚达曼明天起 对阿曼展开三天国事访问 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #4 擅将多层停车场变“杂物室” 加东购物中心接违规通知 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #5 The Assembly Place网站遭未经授权访问 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #6 苏西尔耐尔明年接任少数种族权利总统理事会主席 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #7 15岁少女失踪十天 警方吁公众提供线索 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #8 第一通与星和承诺合并后保留低价配套一年 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #9 脚踏车骑士接连命丧公路 当局探讨加强道路安全措施 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #10 本地一幼儿园因租约失效停业 人力部调查拖欠薪金事件 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #11 新能源服务中断事故 陆路交通管理局介入调查 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #12 新加坡国际马拉松今晚拉开序幕 赛事分三天举行 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #13 黄仁勋11个小时供证过程中 共有260次回答“不知道”或“不记得” ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #14 英伟达调查黄仁勋及晶片出口问题 延迟提交季报 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #15 博尔顿因非法保留机密资料 被判监禁六个月 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #16 路透社：中国10月曾尝试利用在轨卫星发射拦截弹 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #17 特朗普：普京预计不会出席20国集团峰会 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #18 巴黎今年有108名学童看护人员涉性侵被停职 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #19 黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+   12-05 02:07:55 │ #20 巴菲特已低调安葬 仅三名子女及妹妹出席 ─ q=1 ─ 85.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1
+🗂️ 12-05 02:07:55 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 02:07:55 │ HTTP 快取：條件式 revalidate 52 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 02:07:55 │ 完成：50 篇文章，共用 99.0 秒
