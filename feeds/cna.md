@@ -4,8 +4,86 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA） and the public
 - 轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 19:46 UTC
+- 最新文章時間：2026-12-05 20:43 UTC
 
+## [北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050209.aspx)
+
+*2026-12-05*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F688x795_wmkn_060022322349_0.jpg&q=75)
+
+（中央社記者黃旭昇、 葉蓁芸 新北5日電）民進黨新北市議員李宇翔今晚指出，民眾反映在林口區人行道發現台北市「里長選舉有效票袋」。北市選委會說，該票袋未註明票數、未在彌封處蓋章，應是備用票袋，已請大安區公所了解。
+
+李宇翔晚間在臉書貼文與照片表示，接獲民眾反映，在林口區人行道上發現1個紫色紙袋，上面印著「第15屆里長選舉」、「台北市大安區第1510投開票所」和「里長選舉有效票袋」，袋面甚至還印有兩枚主任管理員、主任監察員的印章，票數欄則是空白的。
+
+他表示，光憑照片，還無法確認這個袋子是否曾經裝過選票，也不知道為何台北市大安區的投開票所用袋，會出現在新北林口。
+
+李宇翔說，台北市選舉委員會應查明袋子是否為該投開票所配發的用袋、當天有沒有使用，及該投開票所實際封存的選票是否完整，並將查核結果向大家說清楚。
+
+李宇翔接受中央社記者電訪時表示，袋子被發現的地點位於新北市林口與桃園市龜山交界，今天有民眾經過發現，拍照後向他反映。他已經請助理前往現場將袋子拾回保存。
+
+北市選委會透過文字回應中央社記者，選前各投開票所均備有票袋，分類裝置各類選票，於封箱庫存時使用。此案票袋未註明票數，也沒有在彌封處蓋章，應是未使用的備用票袋，投票日後屬一般廢棄物，由區公所集中處理。
+
+選委會指出，目前各類選舉票、公投票均已確認清點完畢，封存於選委會。針對該票袋為何出現在新北林口，已請大安區公所進一步了解實際情形。（編輯：李亨山、龍柏安）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050209.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## [傳盧秀燕北中設辦公室　藍委籲黨內太陽及早表態勿失先機 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050208.aspx)
+
+*2026-12-05*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x746_wmky_40624747272_202609220107000000.jpg&q=75)
+
+（中央社記者 王承中 台北5日電）外傳台中市長盧秀燕在台北、台中兩地都設有總統競選辦公室，國民黨立委王鴻薇今天表示，希望黨內大老及太陽應更及早明確向黨團及大眾做清楚的表示，曖昧不明只是徒增大家焦慮，若國民黨還是拖拖拉拉，恐會失掉先機。
+
+國民黨在九合一選舉未拿下台中市長席次，黨內2028總統大選熱門人選、現任市長盧秀燕交棒失利，各界關注盧秀燕卸任後動向。前國民黨立委陳學聖4日說，盧秀燕在台北、台中兩地都已設有總統競選辦公室。對此，盧秀燕表示，做好市政工作到最後1分鐘，未來動向及下一步，以後再向大家報告。
+
+王鴻薇今天表示，國民黨在九合一選舉的結果並不如人意，黨內及外界都認為，國民黨的黨務是否應有所檢討，以及是否盡早敲定2028總統大選的人選，以免重蹈覆轍。
+
+王鴻薇指出，現傳出盧秀燕有成立台中、台北辦公室，她覺得黨內大老們或太陽們若要有些動作，恐怕都應更及早、更明確的向所有黨員及社會大眾來做清楚的表示，如果要承擔，是要承擔什麼樣大的責任。
+
+王鴻薇說，現在國民黨對於黨務或2028人選，若都存在曖昧不明或討論不出結果，恐徒增大家焦慮。就她了解，包含她在內的黨籍區域立委都希望國民黨在黨務檢討、甚至2028人選，都應該盡早有一個精確的方向。
+
+她說，民進黨現在早就已各就各位，總統賴清德尋求連任已經無庸置疑，如果國民黨在時間上還是拖拖拉拉的話，恐怕會失掉先機。（編輯：林克倫、楊凱翔）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[傳盧秀燕北中設辦公室　藍委籲黨內太陽及早表態勿失先機 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050208.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
 ## [婦團肯定女性議員當選比例首破4成  盼縮小城鄉差距 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050162.aspx)
 
 *2026-12-05*
@@ -242,31 +320,53 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 
 ---
-## [花蓮縣長選舉驗票　截至中午張峻、游淑貞都有增加票數 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612040145.aspx)
+## [今彩539第115294期開獎 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050210.aspx)
 
-*2026-12-04*
+*2026-12-05*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1600x1200_wmkn_306641016464_0.jpg&q=75)
+（中央社台北5日電）今彩539第115294期開獎，中獎號碼17、39、01、22、18。3星彩中獎號碼252，4星彩中獎號碼8388。
 
-（中央社記者 張祈 花蓮縣4日電）花蓮地方法院今天進行縣長選舉重新計票程序，截至中午已完成22個票匭。根據各陣營回報，無黨籍張峻增加6票、國民黨籍游淑貞增加2票，實際票數仍以法院公告為主。
+實際中獎獎號以台彩公布為準。1151205
 
-無黨籍花蓮縣長候選人張峻以357票之差敗選，聲請驗票，花蓮地方法院查封344個票匭，近17萬張選票採逐張認定，依法應於20天內完成。資深選務人員預估，最快10天內可完成。
+---
 
-無黨籍張峻競總表示，重新計票流程分成8個驗票小組，花蓮地方法院排定法官、書記官、選委會工作人員及候選人委任律師參與，時間為每天上午8時30分至中午12時30分、下午1時30分至5時30分，中午休息1小時，六、日休息。
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-無黨籍張峻競總中午說明，上午共查驗22個票箱，張峻多6票，待下午驗票進度回報後，會統一對外說明。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-游淑貞接受中央社記者電話採訪表示，依據律師回報進度，得知自己增加2票，有信心最終得票數與驗票前不會有太大落差，相信會給大眾公正的結果。
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
-游淑貞表示，從投票到重新計票程序，始終相信選委會的公正性及司法的專業守護，更相信選務人員是依法守法協助民主投票的工作任務，他們的努力跟付出不容質疑。
+下載中央社「一手新聞」APP，即時掌握最新消息
 
-實際增減票數，仍須以花蓮地方法院公告為主。媒體向花蓮地院詢問驗票進度，花蓮地院表示，待行政團隊討論是否對外發布新聞訊息。（編輯：龍柏安）1151204
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F900x1200_wmkn_0_C20261204000073.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1200x900_wmkn_0_C20261204000074.jpg&q=75)
+> 原文出處：[今彩539第115294期開獎 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050210.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F900x1200_wmkn_0_C20261204003004.jpg&q=75)
+
+---
+## [富邦慈善基金會辦公益棒球營  內容從球場延伸至運動防護 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612050207.aspx)
+
+*2026-12-05*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1462x900_wmky_0_C20261205000133.jpg&q=75)
+
+（中央社記者 蘇志畬 新北5日電）富邦慈善基金會於4日至5日舉辦悍動希望公益棒球營，攜手台灣原住民族棒球運動發展協會，由6名富邦悍將球星指導基層棒球小球員，內容延伸到棒球產業、運動防護等層面。
+
+今年營隊邀請悍將球員李力飛（原名李宗賢）、陳仕朋、葉子霆、池恩齊、劉俊豪及童堉誠擔任教練，指導來自埔里國小、崇義高中國中部以及新莊在地的國泰國小、民安國小及福營國中的選手。
+
+富邦慈善基金會執行長蔡明純表示：「基金會結合集團資源，多年來持續支持基層棒、籃球運動發展，培育棒球人才除了球技的精進，更需要健全的身心、正確的價值觀，希望透過今年的多元課程，讓孩子們學會照顧自己、勇敢面對挑戰。」
+
+今年營隊邀請富邦悍將球團的翻譯、應援團長、球場場務及媒體公關等專業職人分享工作歷程，並規劃運動心理學及運動傷害防護課程，建立正確觀念，由6名球星帶領球隊，挑戰投打不同關卡。
+
+原棒協副理事長王勝偉表示：「希望透過這次與富邦慈善基金會的合作，讓更多基層球員獲得學習與成長的機會，也鼓勵孩子們相信自己，持續朝著目標努力。」富邦慈善基金會自2017年首度舉辦公益棒球營，連同今年已累計協助841人次小球員逐夢。（編輯：龍柏安）1151205
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000135.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1229x900_wmky_0_C20261205000136.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1524x900_wmky_0_C20261205000132.jpg&q=75)
 
 ---
 
@@ -284,91 +384,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[花蓮縣長選舉驗票　截至中午張峻、游淑貞都有增加票數 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612040145.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [學者：九合一藍綠勢均力敵　人口大縣成2028選戰關鍵 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612040120.aspx)
-
-*2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F2000x2000_wmkn_92191351245231_0.jpg&q=75)
-
-（中央社記者 謝怡璇 台北4日電）九合一選舉落幕，藍綠版圖呈現五五波。政大選研中心主任蕭怡靖分析，人口大縣為2028總統選舉關鍵，藍綠執政縣市分別涵蓋約47%與51%選舉人口，顯示兩黨勢均力敵；至於外界關注的洋流效應，從催票率觀察，並未催出額外綠營支持者。
-
-台灣勵志協會今天舉辦「九合一大選與台美中關係」座談會，邀請專家學者剖析選舉結果及台美中關係發展。
-
-2026年九合一大選落幕，國民黨奪下11席地方首長，民進黨則拿下10席。政治大學選舉研究中心主任暨政大政治系教授蕭怡靖分析，2028年總統選舉的關鍵在於爭取人口較多的縣市，國民黨勝選的11個縣市人口占總選舉人口約47%，民進黨執政的10個縣市則占51%，反映出藍綠兩黨勢均力敵。
-
-針對洋流效應，蕭怡靖認為六都結果不一，且各縣市仍受地方議題與候選人個人因素影響，不能直接推論該效應催出全台選票。從催票率觀察，相較於2022年，國民黨維持在3成左右，民進黨則增加將近6個百分點，細看台北市，國民黨與民進黨的催票率則分別提升10、11個百分點，顯示雙邊選票皆被催出，洋流並未在當地催出額外的潛在綠營支持者。
-
-台灣大學政治系副教授廖小娟表示，美國關注此次選舉是否會影響兩黨在國會的互動，進而牽動國防、無人機等預算，這直接關係到川普想強化第一島鏈遏阻能力的重要政策；另外，在野黨能否整合出強力人選挑戰總統賴清德連任，也是美國關注焦點，美國高度在意未來總統參選人將採取何種兩岸路線。
-
-從中國角度分析，廖小娟指出，1979年「告台灣同胞書」曾提出「寄希望於1700萬台灣人民，也寄希望於台灣當局」的雙軌路線，但中國國家主席習近平在該書發表40週年紀念會上已拿掉「寄希望於當局」；中國近期連「寄希望於人民」也漸漸不談，甚至出現「台灣民意不可信」的論調，因為中國注意到天然獨世代人數增加。
-
-她認為，中國目前將統一台灣的關鍵鎖定在美國，已將更多重心轉向對美施壓與談判。
-
-台北醫學大學通識教育中心教授兼副主任張國城認為，此次選舉可說是3位主席的勝利，包括民進黨在席次、得票率表現上明顯成長，是民進黨主席賴清德的勝利；國民黨雖面臨席次下滑，但成功守住雙北，是國民黨主席鄭麗文的勝利；中國主導的境外介選及認知戰發揮作用，是習近平的勝利。（編輯：蘇志宗）1151204
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261129%2F2000x2000_wmkn_81152061241800_0.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261129%2F2000x2000_wmkn_71243467826212_0.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1200x900_wmky_0_C20261204000065.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[學者：九合一藍綠勢均力敵　人口大縣成2028選戰關鍵 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612040120.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [國防部：明年教召12/9開放上網查詢　無試行20天規劃 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050204.aspx)
-
-*2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1333_wmky_39466057495807_202512020015000000.jpg&q=75)
-
-（中央社記者 吳書緯 台北5日電）針對明年度後備軍人的教召資訊公布時間，國防部表示，因民國116年教召流路及人數增加，為使資訊周延、正確，目前正進行最終整合確認，預計於12月9日起可上網查詢，且無試行教召20天的規劃。
-
-國防部慣例在12月1日公布下年度的教召資訊讓民眾查詢，但今年迄今尚未公布明年度的教召資訊，引發外界討論，甚至傳出明年7月北部將從現行14天教召，延長至20天的規劃。
-
-國防部回覆中央社記者詢問指出，國防部於每年12月，公告次年度教育召集資訊，因116年教召流路及人數增加，為使公告資訊更臻周延、正確，並兼顧部隊訓練需求與後備軍人權益，目前正進行最終整合確認，預於12月9日起可上網查詢。
-
-國防部表示，依「兵役法施行法」第27條，後備軍人列管時間內（士兵8年，軍、士官12年），教育召集以4次為限、每次不超過20日，國防部均依法執行教育召集訓練。
-
-國防部說明，因應敵情威脅變化，國防部持恆精進教育召集訓練，但明年7月並無試行教召20天的規劃。（編輯：林克倫、楊凱翔）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[國防部：明年教召12/9開放上網查詢　無試行20天規劃 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050204.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[富邦慈善基金會辦公益棒球營  內容從球場延伸至運動防護 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612050207.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -440,6 +456,42 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 
 ---
+## [國防部：明年教召12/9開放上網查詢　無試行20天規劃 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050204.aspx)
+
+*2026-12-05*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1333_wmky_39466057495807_202512020015000000.jpg&q=75)
+
+（中央社記者 吳書緯 台北5日電）針對明年度後備軍人的教召資訊公布時間，國防部表示，因民國116年教召流路及人數增加，為使資訊周延、正確，目前正進行最終整合確認，預計於12月9日起可上網查詢，且無試行教召20天的規劃。
+
+國防部慣例在12月1日公布下年度的教召資訊讓民眾查詢，但今年迄今尚未公布明年度的教召資訊，引發外界討論，甚至傳出明年7月北部將從現行14天教召，延長至20天的規劃。
+
+國防部回覆中央社記者詢問指出，國防部於每年12月，公告次年度教育召集資訊，因116年教召流路及人數增加，為使公告資訊更臻周延、正確，並兼顧部隊訓練需求與後備軍人權益，目前正進行最終整合確認，預於12月9日起可上網查詢。
+
+國防部表示，依「兵役法施行法」第27條，後備軍人列管時間內（士兵8年，軍、士官12年），教育召集以4次為限、每次不超過20日，國防部均依法執行教育召集訓練。
+
+國防部說明，因應敵情威脅變化，國防部持恆精進教育召集訓練，但明年7月並無試行教召20天的規劃。（編輯：林克倫、楊凱翔）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[國防部：明年教召12/9開放上網查詢　無試行20天規劃 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050204.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
 ## [新竹市耶誕點燈　火車站、州廳推光雕展演 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050203.aspx)
 
 *2026-12-05*
@@ -475,160 +527,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[新竹市耶誕點燈　火車站、州廳推光雕展演 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050203.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [俄羅斯空襲烏克蘭　澤倫斯基證實4人喪命 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050202.aspx)
-
-*2026-12-05*
-
-（中央社基輔5日綜合外電報導）烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天表示，國內數個地方遭到俄羅斯無人機和飛彈的大規模襲擊，造成至少4人死亡。
-
-法新社報導，澤倫斯基在臉書（Facebook）發文寫道，這波空襲於昨天晚間開始，俄軍動用123架攻擊無人機與25枚飛彈。
-
-澤倫斯基指出：「重要的是，我們成功擊落所有巡弋飛彈，以及大部分無人機。」
-
-他還說道，彈道飛彈較難因應，再次呼籲盟邦提供更多愛國者（Patriot）防空飛彈。
-
-澤倫斯基提及：「不幸的是，仍有人傷亡，俄羅斯襲擊導致4人喪生。」
-
-俄烏戰爭已經打了4年9個月，雙方都加強長程攻擊，打擊目標也愈來愈集中在基礎設施和經濟設施。（編譯： 陳彥鈞 ）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[俄羅斯空襲烏克蘭　澤倫斯基證實4人喪命 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050202.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [福建高速公路隧道火燒車事故  中國國務院掛牌督辦 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050201.aspx)
-
-*2026-12-05*
-
-（中央社台北5日電）中國福建省寧德市境內的瀋海高速公路一處隧道今天凌晨發生貨車起火事故，迄今造成26人遇難。有一度受困的民眾形容，逃生時就像「百米衝刺」。中國國務院安委會決定對這起事故查處掛牌督辦。
-
-5日凌晨零時許，瀋海高速公路寧鼎段吉坑隧道內發生重型半掛貨車（半聯結車、曳引車＋半拖車）起火事故，迄今造成26人死亡。
-
-據新京報報導，事發時隧道內有58輛車被困，其中一輛客車已證實有26人死亡，10人受傷，傷者目前情況穩定。其餘57輛車的司機及乘客都安全撤離。
-
-根據網路上一些現場影片顯示，事發時隧道內佈滿濃煙，能見度極低，有親歷者稱，「隧道裡已經走了一半，百米衝刺差點沒衝出去」。另有位於對向車道的受困人員表示，濃煙通過疏散通道竄入隔壁隧道，「來得非常快，跑都跑不過」，當時在距離出口兩、三百米處險些窒息，最終滯留隧道8個多小時才能撤離。
-
-中國國務院安委會辦公室今天召開全國安全防範工作視訊會議。會議通報這起事故，要求全力救治傷者，做好善後處置工作，盡快查明事故原因，嚴肅追究事故責任。中國國務院安委會決定對這起事故查處掛牌督辦。
-
-掛牌督辦為一種行政監督手段。上級政府和行政主管部門對於一些具有重大影響、較為複雜、涉及公共利益的重點案件、重要事項或突出問題，以掛牌形式（包括對外公布相關訊息）明確要求限期完成處理或整改，同時對於整個過程進行重點監督和追蹤。
-
-此外，福建省政府也成立事故調查組，查明事故原因。目前事故原因調查蒐證和責任認定工作正在進行，客車及貨車司機等5人已被公安機關控制。（編輯： 陳鎧妤 /陳承功）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[福建高速公路隧道火燒車事故  中國國務院掛牌督辦 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050201.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [海事機構：阿聯外海兩艘油輪先後遇襲起火 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050200.aspx)
-
-*2026-12-05*
-
-（中央社杜拜5日綜合外電報導）海事安全機構表示，一艘油輪今天在阿拉伯聯合大公國外海遇襲後起火，而就在幾小時前，另一艘船也在相同海域遭到攻擊。
-
-法新社報導，伊朗經常攻擊這一帶海域的船隻，試圖封鎖商業航運；美軍則以持續封鎖伊朗港口作為回應。
-
-英國海事貿易行動辦公室（UKMTO）表示，一艘船今天稍早在阿曼灣遭「不明投射物」擊中並起火，火勢目前已撲滅。
-
-該機構指出：「所有船員平安無虞，目前未接獲環境受影響的通報。」
-
-根據海事安全公司Vanguard，這艘懸掛印度國旗的船隻當時停泊在阿聯城市富查伊哈（Fujairah）以東約33公里處。
-
-今天這起襲擊，已是富查伊哈外海於兩天內發生的第2起船舶遇襲事件。
-
-英國海事安全機構昨天指出，另一艘油輪在富查伊哈以東9浬處遇襲起火，導致數人受傷。（編譯： 洪培英 ）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[海事機構：阿聯外海兩艘油輪先後遇襲起火 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050200.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [時報文學獎頒獎　章魚法官張瑜鳳籲創作回歸人性 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612050199.aspx)
-
-*2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1147x900_wmkn_0_C20261205000137.jpg&q=75)
-
-（中央社記者 邱祖胤 台北5日電）第47屆「時報文學獎」頒獎典禮，今天在台北中國時報大樓舉行，法官、作家「章魚法官」張瑜鳳以「文學創作與AI」發表專題演講，提醒創作者回歸人性，文字才有意義。
-
-張瑜鳳向在場創作者拋出提問，「你願意讓AI滲入你的靈魂多少%？」張瑜鳳表示，AI好比浩瀚宇宙中的星塵，多到「你根本不知道它有多少」，創作者則像太空梭裡的太空人，從地球出發、沿路擷取各種星塵，「可是終究要回歸地球」。
-
-張瑜鳳強調，回歸人性，文字才有意義，這是每個人面對AI時，對自己應有的最大提醒。
-
-本屆首創「家族故事組」，由國小教師李寬宏以陸配母親的故事書寫「入境事由：家宅平安」一文，獲得首獎，文中提及母親從福建嫁到屏東後的生活，櫃子裡藏著的老菜脯就是母親的鄉愁。
-
-李寬宏致詞時笑稱「得獎之後要來裸辭專心寫作」，他表示雖然當前的教育環境不是很好，但是他會帶著這份鼓勵繼續前行。
-
-「短篇小說組」由賴俊儒以「水母之夢」獲首獎，文章以未來世界隱喻當前人類社會高齡化的長照議題。
-
-賴俊儒致詞表示，「從小滋養我最多的其實是漫畫」，他提到日本動漫「獵人」中的配角擁有寫俳句實現願望的能力，若效果不彰，原因是「這首詩寫得太爛」，但「誰來決定這首詩的好壞」，賴俊儒認為應把評斷作品好壞的標準「交給自己」，「而不是交給一個你不確定是什麼的東西」。
-
-新詩組由黃明祺以「多麼好的日子」獲得首獎，作品以反諷語氣輕鬆描寫環境生態問題。黃明祺致詞表示，他希望透過作品讓大家看見生活中容易被模糊、被忽略的事物。（編輯：李亨山）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[時報文學獎頒獎　章魚法官張瑜鳳籲創作回歸人性 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612050199.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -671,6 +569,8 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ## [關指部義務役營內違規直播　第六軍團將依規懲處 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050161.aspx)
 
 *2026-12-05*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x800_wmky_921815746459_202512300064000000.jpg&q=75)
 
 （中央社記者 吳書緯 台北5日電）網路社群平台近期流傳國軍士兵在營區內，使用社群軟體TikTok與營外人士直播連線。陸軍第六軍團指揮部表示，關指部義務役陳姓士兵等人，日前於營內違規進行直播，單位獲悉後，立即啟動調查，後續將依調查結果，依相關規定懲處。
 
@@ -906,42 +806,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 
 ---
-## [盧秀燕談路線檢討：眼前最大問題是要不要藍白合 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050090.aspx)
-
-*2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1350x900_wmkn_0_C20261205000052.jpg&q=75)
-
-（中央社記者 郝雪卿 台中5日電）台中市長盧秀燕今天接受媒體聯訪，談及中國國民黨內部出現檢討路線聲說，眼前最大路線問題是「要不要藍白合？」立法委員補選在即，黨內應討論決定方向，以免造成路線混亂。
-
-她說，眼前最大問題就是「要不要藍白合？在野黨要不要合作？」立委補選在即，接著還有2028年總統及立委選舉，藍白合、在野黨大合作是重要路線議題，應該討論，如果無法定下方向，很可能造成選舉時路線混亂。
-
-是否角逐總統選舉，盧秀燕表示，任期剩20天，一定做好市政工作到最後1分鐘，未來動向及下一步，以後再向大家報告。
-
-至於近日台中空氣品質議題，盧秀燕說，過去8年她一直奮鬥反空氣污染，雖將卸任，如果她還很關心的一些事就是希望大家要繼續關心、反空污，她會成為終身志工。
-
-盧秀燕上午出席台中豐原區豐田國民小學校慶運動會暨仁愛樓落成啟用典禮表示，豐田國小歷史悠久，很多校舍相對老舊甚至危險，台中市政府基於師生安全，斥資新台幣1.7億元拆除重建。（編輯：李明宗）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[盧秀燕談路線檢討：眼前最大問題是要不要藍白合 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050090.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
 ## [菲律賓海防隊：中國海警船發射水砲　阻撓菲方監控科研船 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050198.aspx)
 
 *2026-12-05*
@@ -987,6 +851,80 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[菲律賓海防隊：中國海警船發射水砲　阻撓菲方監控科研船 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050198.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## [俄羅斯空襲烏克蘭　澤倫斯基證實4人喪命 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050202.aspx)
+
+*2026-12-05*
+
+（中央社基輔5日綜合外電報導）烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天表示，國內數個地方遭到俄羅斯無人機和飛彈的大規模襲擊，造成至少4人死亡。
+
+法新社報導，澤倫斯基在臉書（Facebook）發文寫道，這波空襲於昨天晚間開始，俄軍動用123架攻擊無人機與25枚飛彈。
+
+澤倫斯基指出：「重要的是，我們成功擊落所有巡弋飛彈，以及大部分無人機。」
+
+他還說道，彈道飛彈較難因應，再次呼籲盟邦提供更多愛國者（Patriot）防空飛彈。
+
+澤倫斯基提及：「不幸的是，仍有人傷亡，俄羅斯襲擊導致4人喪生。」
+
+俄烏戰爭已經打了4年9個月，雙方都加強長程攻擊，打擊目標也愈來愈集中在基礎設施和經濟設施。（編譯： 陳彥鈞 ）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[俄羅斯空襲烏克蘭　澤倫斯基證實4人喪命 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050202.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## [海事機構：阿聯外海兩艘油輪先後遇襲起火 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050200.aspx)
+
+*2026-12-05*
+
+（中央社杜拜5日綜合外電報導）海事安全機構表示，一艘油輪今天在阿拉伯聯合大公國外海遇襲後起火，而就在幾小時前，另一艘船也在相同海域遭到攻擊。
+
+法新社報導，伊朗經常攻擊這一帶海域的船隻，試圖封鎖商業航運；美軍則以持續封鎖伊朗港口作為回應。
+
+英國海事貿易行動辦公室（UKMTO）表示，一艘船今天稍早在阿曼灣遭「不明投射物」擊中並起火，火勢目前已撲滅。
+
+該機構指出：「所有船員平安無虞，目前未接獲環境受影響的通報。」
+
+根據海事安全公司Vanguard，這艘懸掛印度國旗的船隻當時停泊在阿聯城市富查伊哈（Fujairah）以東約33公里處。
+
+今天這起襲擊，已是富查伊哈外海於兩天內發生的第2起船舶遇襲事件。
+
+英國海事安全機構昨天指出，另一艘油輪在富查伊哈以東9浬處遇襲起火，導致數人受傷。（編譯： 洪培英 ）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[海事機構：阿聯外海兩艘油輪先後遇襲起火 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050200.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -1277,6 +1215,44 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[攝氏25.2度　上海12月單日最高氣溫破百年紀錄 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050192.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## [福建高速公路隧道火燒車事故  中國國務院掛牌督辦 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050201.aspx)
+
+*2026-12-05*
+
+（中央社台北5日電）中國福建省寧德市境內的瀋海高速公路一處隧道今天凌晨發生貨車起火事故，迄今造成26人遇難。有一度受困的民眾形容，逃生時就像「百米衝刺」。中國國務院安委會決定對這起事故查處掛牌督辦。
+
+5日凌晨零時許，瀋海高速公路寧鼎段吉坑隧道內發生重型半掛貨車（半聯結車、曳引車＋半拖車）起火事故，迄今造成26人死亡。
+
+據新京報報導，事發時隧道內有58輛車被困，其中一輛客車已證實有26人死亡，10人受傷，傷者目前情況穩定。其餘57輛車的司機及乘客都安全撤離。
+
+根據網路上一些現場影片顯示，事發時隧道內佈滿濃煙，能見度極低，有親歷者稱，「隧道裡已經走了一半，百米衝刺差點沒衝出去」。另有位於對向車道的受困人員表示，濃煙通過疏散通道竄入隔壁隧道，「來得非常快，跑都跑不過」，當時在距離出口兩、三百米處險些窒息，最終滯留隧道8個多小時才能撤離。
+
+中國國務院安委會辦公室今天召開全國安全防範工作視訊會議。會議通報這起事故，要求全力救治傷者，做好善後處置工作，盡快查明事故原因，嚴肅追究事故責任。中國國務院安委會決定對這起事故查處掛牌督辦。
+
+掛牌督辦為一種行政監督手段。上級政府和行政主管部門對於一些具有重大影響、較為複雜、涉及公共利益的重點案件、重要事項或突出問題，以掛牌形式（包括對外公布相關訊息）明確要求限期完成處理或整改，同時對於整個過程進行重點監督和追蹤。
+
+此外，福建省政府也成立事故調查組，查明事故原因。目前事故原因調查蒐證和責任認定工作正在進行，客車及貨車司機等5人已被公安機關控制。（編輯： 陳鎧妤 /陳承功）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[福建高速公路隧道火燒車事故  中國國務院掛牌督辦 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050201.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
