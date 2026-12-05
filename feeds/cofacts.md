@@ -3,8 +3,50 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 產生時間：2026-12-05 01:04 UTC
+- 產生時間：2026-12-05 01:57 UTC
 
+## [市長您好請問2萬什麼時候發？偷蔡英文總統的專屬音樂到底偷什麼？原來您跟您的團的字典裡沒有版權意識四字，失敬失敬](https://cofacts.tw/article/xjed3u603vih)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+市長您好請問2萬什麼時候發？偷蔡英文總統的專屬音樂到底偷什麼？原來您跟您的團的字典裡沒有版權意識四字，失敬失敬
+
+什麼都要學民進黨那請學一下捐款，基泰大直住戶、受苦的小朋友跟家長、寶林茶室受害者還有一群一群受到不公正對待的民眾都在等您的捐款喔^^
+
+> 原文出處：[市長您好請問2萬什麼時候發？偷蔡英文總統的專屬音樂到底偷什麼？原來您跟您的團的字典裡沒有版權意識四字，失敬失敬](https://cofacts.tw/article/xjed3u603vih)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## [https://www.threads.com/share/BAUs6ZNeQD](https://cofacts.tw/article/3ustu9gnuydw7)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BAUs6ZNeQD
+
+> 原文出處：[https://www.threads.com/share/BAUs6ZNeQD](https://cofacts.tw/article/3ustu9gnuydw7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## [https://proga.tw/?gad_source=1&gad_campaignid=24530958657&gclid=Cj0KCQiA5snYBhDC…](https://cofacts.tw/article/3h6w5r5pppr61)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://proga.tw/?gad_source=1&gad_campaignid=24530958657&gclid=Cj0KCQiA5snYBhDCARIsAAfbTj5zOj5TG88UXKV457zwuecM8UT_-IS2KYEbsykgwQDn1ImRofFEiX8aAv6DEALw_wcB
+
+> 原文出處：[https://proga.tw/?gad_source=1&gad_campaignid=24530958657&gclid=Cj0KCQiA5snYBhDC…](https://cofacts.tw/article/3h6w5r5pppr61)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## [高公局自115年12月05日起封閉新生公園旁濱江街往建國高架入口匝道，車輛請多利用新生高架、建國北路平面車道等替代道路通行，造成不便敬請見諒](https://cofacts.tw/article/1c31zylerwwpa)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+高公局自115年12月05日起封閉新生公園旁濱江街往建國高架入口匝道，車輛請多利用新生高架、建國北路平面車道等替代道路通行，造成不便敬請見諒
+
+> 原文出處：[高公局自115年12月05日起封閉新生公園旁濱江街往建國高架入口匝道，車輛請多利用新生高架、建國北路平面車道等替代道路通行，造成不便敬請見諒](https://cofacts.tw/article/1c31zylerwwpa)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## [https://youtube.com/shorts/BOyDwE6aLzU?si=mJVszzn6ytch8H1l](https://cofacts.tw/article/16shd2i602dpj)
 
 *2026-12-04｜Cofacts 真的假的（社群查核資料）*
@@ -896,59 +938,3 @@ https://www.threads.com/share/BAUvH-lukd
 https://lin.ee/EJ9w1yh
 
 > 原文出處：[【一顆彩色軟糖，可能毀掉一個孩子的大腦】](https://cofacts.tw/article/2wtg54va6b2d5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [https://www.facebook.com/share/v/1QGAsXS4Bq/](https://cofacts.tw/article/23k217v7mygu)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1QGAsXS4Bq/
-
-> 原文出處：[https://www.facebook.com/share/v/1QGAsXS4Bq/](https://cofacts.tw/article/23k217v7mygu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [勞動部悄悄的進口了印度人來台](https://cofacts.tw/article/1c6hr033zvfvh)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-勞動部悄悄的進口了印度人來台
-
-> 原文出處：[勞動部悄悄的進口了印度人來台](https://cofacts.tw/article/1c6hr033zvfvh)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [https://www.facebook.com/share/v/1AMhXb4VWd/](https://cofacts.tw/article/3qqvy94x3zrpw)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1AMhXb4VWd/
-
-> 原文出處：[https://www.facebook.com/share/v/1AMhXb4VWd/](https://cofacts.tw/article/3qqvy94x3zrpw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [（受害救助瀨t09077）華生株式會社是詐騙收割集團 ！被騙後即時告知仍有機會把錢攔下！](https://cofacts.tw/article/3khqfushx16wb)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-（受害救助瀨t09077）華生株式會社是詐騙收割集團 ！被騙後即時告知仍有機會把錢攔下！
-
-被騙後不知道怎麼辦馬上聯絡追回援助 瀨： t09077 。幫助查證與資金追討方向建議，協助您了解可採取的後續追回措施。
-
-受害者自述：我因為輕信他人的投資安排，導致多年累積的資金一度陷入困境。事情發生後，我既焦急又自責，整個人陷入低潮，不知道該如何挽回。後來在朋友的關心下，他替我介紹了一位行事低調、經驗豐富的恩人。這位恩人先耐心聽我說明整個經過，再協助我重新整理細節，冷靜分析可行的處理方向，並一步一步陪我面對問題。過程雖然曲折，也曾感到無力，但在他的協助與堅持下，情況逐漸出現轉機，原本以為難以找回的資金，最終慢慢回到手中。這次經歷讓我深刻體會到，真正的貴人，往往是透過朋友牽線，在你最無助時默默伸出援手的人。恩人瀨：t09077
-
-近年來，台灣各類型詐騙案件層出不窮，手法也隨著科技發展不斷翻新。從社群平台、通訊軟體、購物網站到電話簡訊，都可能成為不法分子利用的管道。了解常見的詐騙手法，才能在面對可疑情況時保持冷靜，降低受害風險。
-
-這是近年最常見的手法之一。對方通常透過Facebook、Instagram、LINE或交友平台主動接觸，分享投資經驗，並聲稱有穩定獲利的機會，甚至展示高額獲利截圖與成功案例。
-
-當受害者投入資金後，平台帳面可能持續顯示獲利，但當想提領資金時，卻被要求支付保證金、稅金、手續費或其他名目費用，最終無法順利取回資金。
-
-投資平台詐騙手法全解析 技術專員如何助你追回被騙資產？
-
-隨著數位金融與虛擬資產的蓬勃發展，各類投資平台如雨後春筍般湧現，然而其中也潛藏著大量以「投資」為名的詐騙陷阱。詐騙集團利用民眾對財富增值的渴望，精心設計出極具說服力的假投資平台，從入金、操作到出金，每個環節都暗藏玄機。當受害者驚覺受騙時，往往已投入大筆資金，難以追回。
-
-然而，在這些案件中，有一群專業的技術專員，憑藉對平台架構、金流系統與區塊鏈技術的深入了解，能夠在事發後協助受害者追溯資金流向、找出平台漏洞，進而增加追回資產的機會。以下為您深入剖析投資平台的詐騙手法，以及技術專員如何發揮關鍵作用。
-
-> 原文出處：[（受害救助瀨t09077）華生株式會社是詐騙收割集團 ！被騙後即時告知仍有機會把錢攔下！](https://cofacts.tw/article/3khqfushx16wb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
