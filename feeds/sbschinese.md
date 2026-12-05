@@ -4,8 +4,58 @@
 - 授權條款：版權屬澳洲特別廣播服務公司（SBS）
 - 轉載條件：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。
 - 公帑資助聲明：SBS 由澳洲納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-05 00:32 UTC
+- 產生時間：2026-12-05 01:15 UTC
 
+## [Woolworths 遭黑客入侵 1,400 萬顧客私隱恐外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-my-rewards-hack-scam/e1psmuzk8)
+
+*2026-12-05｜https://www.facebook.com/sbslanguage*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F9f50e43%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F6167x3469%2B0%2B183%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F76%252F87%252Fbdd6e042472bb591cd70b99ceb57%252Fwoolworths-rewards-data-leak-hack-breach.jpg%26imwidth%3D1280&q=75)
+
+Published 5 December 2026 11:39 am
+
+Share this with family and friends
+
+剛被裁定在超市折扣宣傳上誤導消費者的超市巨頭Woolworths於周四晚間偵測到系統出現異常活動，並於周五上午確認顧客資料已遭洩露。
+
+Woolworths 行政總裁巴德韋爾 (Amanda Bardwell) 就事件向顧客致歉，並證實公司目前尚未收到任何勒索贖金要求，現正深入調查受影響的實際顧客人數。
+
+洩露的資料包括顧客的姓名、住址、電郵地址、電話號碼、出生日期以及 Everyday Rewards 獎賞計劃會員卡號碼。
+
+巴德韋爾指出，受影響資料庫儲存會員獎賞計劃成員及網購顧客的資料，但是並不包含信用卡資訊、銀行戶口詳情、密碼、購物交易紀錄或政府簽發的身分證明文件。
+
+「目前最主要的風險，是騙徒冒充 Woolworths 發出針對性的網絡釣魚電郵、短訊或詐騙電話。」
+
+麥覺理大學 (Macquarie University) 地緣政治風險研究中心網絡安全與情報講師斯科特 (Ben Scott) 表示，視乎最終確認的受影響人數，是次事故有可能成為澳洲歷來規模最大的數據外洩事件之一。
+
+澳洲過往發生的大型外洩事件：包括 Latitude 在澳紐兩地波及約 1,410 萬人、MediSecure 影響 1,290 萬人、Medibank 影響 970 萬人，以及 Optus 影響 950 萬人。
+
+斯科特博士向澳聯社 (AAP) 表示：「我最擔憂的是接連發生資料外洩所帶來的累積影響。」
+
+「從不同機構盜取的資訊可被用來拼湊出愈來愈詳細的澳洲居民個人檔案，從而助長身分盜竊，以及更具說服力、度身訂造的網絡犯罪。」
+
+斯科特指出，人工智能技術的進步可能會加速不法分子尋找系統安全漏洞及利用被盜資訊犯案的能力。
+
+他續稱：「這同時引發另一個值得深思的問題：零售商究竟需要收集多少個人資料，以及應該將這些資料保留多久。」
+
+Woolworths 已暫時將 Everyday Rewards 應用程式及網站下線，並聘請外部網絡安全專家協助調查，同時已通報相關政府及監管機構。
+
+顧客目前仍可如常在實體門市及網上購物，亦可繼續掃描獎賞卡累積積分。新西蘭顧客及商業客戶則未受今次事件影響。
+
+公布數據外洩的同一天，聯邦法院 (Federal Court) 裁定 Woolworths 在「Prices Dropped」減價推廣活動中誤導消費者，違反《消費者法》。
+
+法官奧布萊恩 (Michael O'Bryan) 在審理澳洲競爭及消費者公署 (ACCC) 提出的法律訴訟後，裁定該案審查的全部 12 項樣本商品均涉及誤導成分。
+
+Woolworths 表示正審視有關裁決並考慮下一步行動。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[Woolworths 遭黑客入侵 1,400 萬顧客私隱恐外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-my-rewards-hack-scam/e1psmuzk8)｜授權：版權屬澳洲特別廣播服務公司（SBS）
+
+
+---
 ## [維州新政府公布內閣名單 再有華裔議員任廳長](https://www.sbs.com.au/language/chinese/zh-hant/article/jess-wilson-victoria-ministry-opposition-greens-full-list/ma52jirre)
 
 *2026-12-03｜https://www.facebook.com/sbslanguage*
