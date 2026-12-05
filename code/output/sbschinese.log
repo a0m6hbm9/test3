@@ -27,3 +27,18 @@
 🗂️ 12-04 17:22:27 │ 狀態 DB 已更新：12 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-04 17:22:27 │ HTTP 快取：條件式 revalidate 16 次（304 用返快取 body），直接命中 0 次
 🏁 12-04 17:22:27 │ 完成：12 篇文章，共用 23.0 秒
+🚀 12-05 00:13:12 │ SBS 中文（澳洲特別廣播服務） 轉載器啟動（最多 50 篇，逾時 40 秒）
+📄 12-05 00:13:15 │ https://www.sbs.com.au/language/chinese/zh-hant/topic/news → 11 條連結（累計 11）
+📄 12-05 00:13:18 │ https://www.sbs.com.au/language/chinese/zh-hans/topic/news → 1 條連結（累計 12）
+📄 12-05 00:13:23 │ https://www.sbs.com.au/language/chinese/zh-hant → 1 條連結（累計 13）
+📄 12-05 00:13:23 │ https://www.sbs.com.au/language/chinese/zh-hans → 0 條連結（累計 13）
+✅ 12-05 00:13:23 │ 共取得 13 篇文章
+🧵 12-05 00:13:23 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 00:14:06 │ 圖片優化完成：共 19 張，19 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 00:14:06 │ 已寫入 /home/runner/work/test3/test3/feeds/sbschinese.xml（70095 bytes）
+💾 12-05 00:14:06 │ 已寫入 /home/runner/work/test3/test3/feeds/sbschinese.md（51798 bytes）
+📊 12-05 00:14:06 │ 圖片 19 張：原始 1.28 MB → 最終 0.64 MB，總共慳咗 0.64 MB（49.6%）
+📊 12-05 00:14:06 │ q=75 : 19 張（100.00%）
+🗂️ 12-05 00:14:06 │ 狀態 DB 已更新：13 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 00:14:06 │ HTTP 快取：條件式 revalidate 16 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 00:14:06 │ 完成：13 篇文章，共用 54.3 秒
