@@ -28,8 +28,6 @@
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-![螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
-
 ![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
@@ -128,8 +126,6 @@
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
 
-![螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
-
 ![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
@@ -208,8 +204,6 @@
 
 法官以13年監禁作為量刑起點，但由於黃之鋒認罪答辯及求情，將量刑起點下調三年，判處監禁10年刑期。該刑期中有2個月2日與「47人案」尚餘刑期同期執行。
 
-![螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
-
 > 原文出處：[黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴](https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC） and the public
 
 
@@ -237,8 +231,6 @@
 這款外貌年輕、與真人等身的人形機器人同時推出女性和男性版本，買家甚至可以自行訂製外觀。
 
 有人擔憂，這款人形機器人以及其他公司推出的類似產品，最終可能取代現實生活中的親密關係。然而，工信部提出的方案（將進行公眾諮詢），旨在規範用於日常及非親密互動的機器人。
-
-![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 工信部表示，人形機器人正「快速」進入中國家庭，在長者照護、醫療需求及兒童看護等方面提供協助。
 
@@ -286,7 +278,7 @@ Nvidia（輝達；英偉達）執行長黃仁勳在美國國會聽證會上，�
 
 黃仁勳承認婚外情，向議員表示他與她有過性關係，但否認向她透露敏感資訊，也否認知道她是中國間諜。
 
-![螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
+![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 被問及是否相信與黃樂有關聯的公司Megaspeed曾向中國企業轉移晶片時，黃仁勳回答：「根據我們的調查，我們沒有發現證據顯示這些指控屬實。」
 
@@ -375,10 +367,6 @@ Nvidia（輝達；英偉達）執行長黃仁勳在美國國會聽證會上，�
 這些數據中心運作時需要消耗大量電力，不僅推高碳排放，也可能對當地電網造成壓力。它們還需要大量用水來冷卻設備，引發外界擔憂，部分地區可能因此出現缺水問題。
 
 SpaceX等公司認為，在太空設置數據中心是兼具成本效益和能源效率的替代方案，因為它們可以直接利用陽光取得能源，而不必依賴電網，也無需與地球上的其他用途爭奪土地和水資源。
-
-![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
 
 然而，大多數專家表示，太空軌道數據中心是否具有環保效益，仍遠未得到證實。
 
@@ -495,10 +483,6 @@ SpaceX表示，希望在明年發射Starmind計劃的首顆衛星。根據美國
 她告訴BBC新聞：「這完全超出了以往的紀錄範圍。」
 
 在英國，厄爾尼諾現象的影響並不明確，但可能增加冬季中後期出現寒冷、乾燥天氣的機率。
-
-![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
 
 科學家衡量厄爾尼諾現象強度的主要方法之一，是監測熱帶太平洋中部和東部大片海域的海面溫度。
 
@@ -1183,8 +1167,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 這些因素令英偉達在AI生態系統的多個層面都佔據核心地位。
 
 首先，英偉達通過外包晶片生產，無需投入大量資金興建自己的工廠，從而得以迅速擴張。
-
-![螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
 
 它的大部分晶片都交由台灣晶片製造巨頭台積電生產。
 
@@ -1963,8 +1945,6 @@ Christy問女兒：「那你現在在哪裡？」
 多位接受BBC中文採訪的白紙親歷者、研究中國社會運動的學者不約而同地提到同一個變化：城市裡供年輕人聚集、交談的空間，以及陌生人之間建立安全連結的場所，正在一個個消失。
 
 通過親歷者們、酒吧經營者和研究社會運動的學者，BBC中文試圖記錄這些空間如何消失，以及那些連結流向了哪裡。
-
-![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 ![一些電瓶車經過烏魯木齊中路，附近有圍欄，一些青年準備過馬路。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F66ff%2Flive%2Fcb3e5730-e7c5-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
 
@@ -2922,8 +2902,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 研究顯示，大腦這個重要部分似乎會在懷孕期間萎縮。例如，卡莫娜及其同事分析了127名初為人母的女性的大腦掃描影像，發現與資訊處理、情緒及同理心有關的腦區，其灰質體積縮小了約5%。
 
-![螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
-
 資訊處理能力突然下降，或許可以解釋為甚麼現在每當我需要深入思考時，都感覺像是試圖重新啟動一部從閣樓翻出來的老舊筆記型電腦。
 
 不過，這項研究並非旨在直接探討由來已久的「孕傻」說法，因此無法真正解答我的疑問。
@@ -3208,8 +3186,6 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 
 24歲的麥迪森·米德爾頓（Maddison Middleton）去年停用了複合型避孕藥。她15歲時因痛經開始服用，雖然它讓經痛變得較可控制，但隨著時間推移，麥迪森開始質疑長期服用是否對身體安全。
 
-![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
 她說：「純粹只是覺得一直吃這種藥不自然。」她現在使用保險套，並搭配生育追蹤應用程式。
 
 ![一名身份不明的女子手持避孕藥](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F71cc%2Flive%2F943acbf0-ea5f-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
@@ -3335,10 +3311,6 @@ NHS指出，生育追蹤應用程式——利用體溫等測量來追蹤易孕�
 撞擊威力之大，使碎片形成一條長約1萬公里（6200英里）的尾跡，地面和太空中的望遠鏡都觀測到了這一景象。
 
 迪莫弗斯直徑約150米（500英尺）。它之所以被選為撞擊目標，部分原因是它屬於一個雙小行星系統，環繞着另一顆直徑約730米（2400英尺）、名為迪迪莫斯（Didymos）的較大小行星運行。
-
-![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
-![螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75)
 
 這次撞擊證明，人類有能力改變較小那顆小行星的運行軌道。
 
