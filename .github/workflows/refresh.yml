@@ -2,7 +2,14 @@ name: refresh
 
 on:
   schedule:
+    # github scheduler is unreliable: multiple independent cron lines
+    # (10/15/20/25/30 min) so at least one fires even if others are skipped;
+    # concurrency below keeps at most 1 worker at a time (extra runs queue).
     - cron: "*/10 * * * *"
+    - cron: "*/15 * * * *"
+    - cron: "*/20 * * * *"
+    - cron: "*/25 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
   push:
     paths:
