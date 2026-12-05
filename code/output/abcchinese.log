@@ -77,3 +77,15 @@
 🗂️ 12-05 01:13:53 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 01:13:53 │ HTTP 快取：條件式 revalidate 14 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 01:13:53 │ 完成：50 篇文章，共用 194.9 秒
+🚀 12-05 02:04:05 │ ABC 中文（澳洲廣播公司） 轉載器啟動（最多 50 篇，逾時 60 秒）
+🔁 12-05 02:04:05 │ 第 1/3 次重試 https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-05 02:04:07 │ 第 2/3 次重試 https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-05 02:04:11 │ 第 3/3 次重試 https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-05 02:04:17 │ sitemap 抓取失敗 https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（HTTPStatusError: HTTP 403）
+📡 12-05 02:04:17 │ sitemap 共搵到 0 篇文章（用咗 0 個 sitemap 檔）
+⚠️ 12-05 02:04:17 │ sitemap 抓唔到任何文章，改用 RSS 後備：https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（改用 sitemap）
+🔁 12-05 02:04:17 │ 第 1/3 次重試 https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（改用 sitemap）（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-05 02:04:19 │ 第 2/3 次重試 https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（改用 sitemap）（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-05 02:04:23 │ 第 3/3 次重試 https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（改用 sitemap）（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-05 02:04:29 │ RSS 後備都失敗（HTTPStatusError: HTTP 403）
+❌ 12-05 02:04:29 │ 完全抓唔到任何文章，不寫出檔案
