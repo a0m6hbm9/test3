@@ -101,3 +101,33 @@
 🔁 12-05 02:32:23 │ 第 3/3 次重試 https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（改用 sitemap）（HTTPStatusError: HTTP 403），6 秒後再試
 ⚠️ 12-05 02:32:29 │ RSS 後備都失敗（HTTPStatusError: HTTP 403）
 ❌ 12-05 02:32:29 │ 完全抓唔到任何文章，不寫出檔案
+🚀 12-05 02:49:14 │ ABC 中文（澳洲廣播公司） 轉載器啟動（最多 50 篇，逾時 60 秒）
+📡 12-05 02:49:14 │ sitemap index 內有 1 個子 sitemap
+📡 12-05 02:49:15 │ sitemap 共搵到 11560 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-05 02:49:15 │ 共取得 50 篇文章
+🧵 12-05 02:49:15 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 02:50:13 │ 圖片優化完成：共 267 張，267 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 02:50:13 │ 已寫入 /home/runner/work/test3/test3/feeds/abcchinese.xml（537440 bytes）
+💾 12-05 02:50:13 │ 已寫入 /home/runner/work/test3/test3/feeds/abcchinese.md（424491 bytes）
+📊 12-05 02:50:13 │ 圖片 267 張：原始 30.21 MB → 最終 10.11 MB，總共慳咗 20.10 MB（66.5%）
+📊 12-05 02:50:13 │ q=75 : 258 張（96.63%）
+📊 12-05 02:50:13 │ q=70 : 2 張（0.75%）
+📊 12-05 02:50:13 │ q=65 : 1 張（0.37%）
+📊 12-05 02:50:13 │ q=60 : 2 張（0.75%）
+📊 12-05 02:50:13 │ q=50 : 1 張（0.37%）
+📊 12-05 02:50:13 │ q=40 : 1 張（0.37%）
+📊 12-05 02:50:13 │ q=35 : 1 張（0.37%）
+📊 12-05 02:50:13 │ q=15 : 1 張（0.37%）
+ℹ️ 12-05 02:50:13 │ 非預設品質（非 q=75）圖片：共 9 張
+   12-05 02:50:13 │ #1 澳大利亚人不太信任AI 其他国家怎么看？ ─ q=40 ─ 86.6 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa644ee1aef3e0a851a7dfccccc3232a9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D452%26cropW%3D678%26xPos%3D10%26yPos%3D12%26width%3D862%26height%3D575&q=40
+   12-05 02:50:13 │ #2 澳大利亚人不太信任AI 其他国家怎么看？ ─ q=35 ─ 92.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6fd01039609e48028a64026d779ba10e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2688%26cropW%3D4032%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=35
+   12-05 02:50:13 │ #3 人工智能如何重塑全球力量平衡 ─ q=70 ─ 95.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F43f35e0d3d38d20b37c09fe8895edaac%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=70
+   12-05 02:50:13 │ #4 人工智能如何重塑全球力量平衡 ─ q=15 ─ 90.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd26b3190de58449e27e4d15268b8fa6f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D225%26cropW%3D338%26xPos%3D31%26yPos%3D0%26width%3D862%26height%3D575&q=15
+   12-05 02:50:13 │ #5 头条：泥石流灾难前尼泊尔曾请求中国提供早期预警 ─ q=70 ─ 94.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc7bfd3c2dc6d8ebfa7d61dcb01db440e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1424%26cropW%3D2136%26xPos%3D318%26yPos%3D0%26width%3D862%26height%3D575&q=70
+   12-05 02:50:13 │ #6 头条：泥石流灾难前尼泊尔曾请求中国提供早期预警 ─ q=60 ─ 97.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb4321b6dcc33cfbad0dea34b829fe25f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D51%26width%3D862%26height%3D575&q=60
+   12-05 02:50:13 │ #7 家乡山洪肆虐 澳洲尼泊尔和藏人社区牵挂亲友安危 ─ q=60 ─ 97.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb4321b6dcc33cfbad0dea34b829fe25f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D51%26width%3D862%26height%3D575&q=60
+   12-05 02:50:13 │ #8 头条：尼泊尔-西藏交界山洪暴发 34名澳洲人失联 ─ q=65 ─ 96.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbad7fe905735adf72d3d9a455ab8f103%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1926%26cropW%3D2888%26xPos%3D657%26yPos%3D501%26width%3D862%26height%3D575&q=65
+   12-05 02:50:13 │ #9 头条：中国长征七号甲运载火箭发射失败 ─ q=50 ─ 95.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F522271efd9dadf7edc7eed669adc9e9a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1350%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=50
+🗂️ 12-05 02:50:13 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 02:50:13 │ HTTP 快取：條件式 revalidate 52 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 02:50:13 │ 完成：50 篇文章，共用 59.1 秒

@@ -4,7 +4,7 @@
 - 授權條款：版權屬澳洲廣播公司（ABC）
 - 轉載條件：ABC 由澳洲聯邦政府撥款資助；須註明出處 ABC 中文並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-05 01:13 UTC
+- 最新文章時間：2026-12-03 04:59 UTC
 
 ## [金正恩盛赞习近平 北京对朝鲜核问题“避而不谈”](https://www.abc.net.au/chinese/2026-12-03/xi-jinping-kim-jong-un-meeting-key-takeaways/107452696)
 
