@@ -4,8 +4,206 @@
 - 授權條款：版權屬公共電視文化事業基金會（公視） and the public
 - 轉載條件：公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。
 - 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 15:01 UTC
+- 最新文章時間：2026-12-05 19:30 UTC
 
+## [規劃自駕巴士串聯桃機至淡水 交通部目標2027年提建置方案  ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838790)
+
+*2026-12-05*
+
+交通部規劃試辦自駕巴士，起點選定桃園機場，串聯台61線、淡江大橋以及淡水，全長大約32公里的智慧駕駛公共運輸示範路線，希望明（2027）年提出建置方案，將以2029年為階段性目標展現成果。
+
+科技進步，自動駕駛也越來越發達，交通部規劃試辦自駕巴士，選定桃園機場為起點，串聯台61線、淡江大橋及淡水，全長約32公里智慧駕駛公共運輸示範路線。希望明年提出建置方案，將以2029年為階段性目標展現成果。
+
+交通部交通科技及資訊司司長呂文玉指出，「推動智慧運輸，我們希望能夠有一些能夠落地的一些方案，未來能夠有在這樣一個路廊上能夠運行，那現在的話，我們法規調適的部分，我們也都有在積極在處理當中，那也希望能夠這個方案最後能夠應用。」
+
+由於這條路線串聯國際機場、快速公路與橋樑，相對複雜，並非一般通勤接駁路線，必須先確認基礎技術及行車安全，沒問題後才有機會進一步擴大；儘管淡江大橋已經有預留「獨立路權空間」，但是否適合供自駕巴士使用，仍須由顧問公司實地會勘，確認道路環境及相關條件後才能定案。
+
+台北市立大學前瞻運輸研究中心主任張學孔表示，「從技術層面來看，那自駕巴士在過去6、年的時間，全台灣已經有14個測試驗證的場域，而且都非常成功，那這樣的一個示範場域，特別是迎接2029年，我們要舉辦世界智慧運輸大會，它將會是一個非常好的示範場域。」
+
+專家也建議，該路廊串聯機場、桃園與新北眾多倉儲物流場域，可以同步思考「貨運物流自駕載具」，相較於載客運輸安全風險較低，還有助於降低物流成本、提升營運效率並推動低碳物流。
+
+> 原文出處：[規劃自駕巴士串聯桃機至淡水 交通部目標2027年提建置方案  ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838790)｜授權：版權屬公共電視文化事業基金會（公視） and the public
+
+
+---
+## [小飛機盤旋首都投傳單籲爭自由 古巴總統批侵犯主權 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838789)
+
+*2026-12-05*
+
+古巴首都哈瓦那當地4日，有小型飛機空投了大批包裹，跟寫著「古巴人民獨立宣言」的傳單，呼籲民眾爭取自由與權利。除了古巴軍機緊急升空巡邏，警察也迅速沒收撒下來的傳單。總統更強烈批評，這是公然侵犯主權的「反革命挑釁」。
+
+畫有愛心與和平符號的白色小型飛機，低空盤旋在古巴首都哈瓦那上空，還不斷往下撒出白色紙張與包裹。不少民眾抬頭仰望同時，還上前去撿飄下來的紙張。不到1小時，古巴軍機也跟著低空飛過。
+
+古巴居民伊維莉絲說：「我們當時在屋內，聽到一架小型飛機，飛得非常非常低，它繞著國會大廈盤旋2、3圈，在那邊丟下了一些包裹，還在另一個地方，也投下一個包裹，其中一個包裹掉在那裡，一大群人立刻衝上去圍住它。」
+
+當地居民撿起傳單後發現，上面用西班牙文印著「古巴人民獨立宣言」，內容仿照美國獨立宣言格式， 呼籲保障言論、宗教、新聞自由，和自由選舉、獨立法院，還強調「古巴不屬於任何政黨或意識形態，古巴屬於人民」。
+
+對此，古巴警察迅速趕到各地，沒收所有的傳單與包裹。古巴總統狄亞士卡奈，隨後在社群媒體發文，痛批這是「公然侵犯主權的反革命挑釁」，古巴的武裝力量部，也透過國營電視台，發表嚴正聲明。
+
+古巴國營電視台主播阿隆索表示，「這是一種挑釁、極度危險，也不負責任的行為，違反了國際法、古巴主權領空以及古巴國內法律。」
+
+根據飛航追蹤網站與加拿大註冊資料顯示，這架輕航機是在加拿大註冊，飛機駕駛是37歲的加拿大籍男子米爾雷亞，當時他帶著自己的寵物狗，從美國佛州起飛，還在臉書直播整個空投傳單、飛越海面的過程，最後在美國佛州的薩默蘭礁機場降落，差點發生墜機事故。
+
+在美國跟古巴關係，高度緊繃之際發生這種事，美國國務院官員也強調，美國政府並未涉入相關行動，已經對駕駛展開調查。
+
+> 原文出處：[小飛機盤旋首都投傳單籲爭自由 古巴總統批侵犯主權 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838789)｜授權：版權屬公共電視文化事業基金會（公視） and the public
+
+
+---
+## [含普發兩萬任內共11次不副署 卓揆：擋下逾1兆違憲支出 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838788)
+
+*2026-12-05*
+
+行政院長卓榮泰宣布不副署普發2萬的特別條例，更表示任內11次不副署，擋下他認為違憲的財政支出，累計超過1兆。而國民黨團主張修法，規範歲計賸餘的使用及監督機制；民眾黨團則主張優先還債、普發現金法制化。民進黨團則重申，不舉債發現金的立場，呼籲朝野儘速完成審議明（2027）年度總預算。
+
+行政院長卓榮泰說：「它不但違反權力分立，也破壞國家財政紀律，所以行政院今天我會做出不副署的決定。」
+
+對於立法院通過普發2萬的特別條例，行政院長卓榮泰表達強硬立場，宣布不副署，引發在野不滿，卓榮泰5日在臉書PO文，指他任內行使11次不副署，一共阻止了立法院違憲增加超過1兆元的國家財政支出，重申編列AI紅利普發1萬元的預算，只要立法院在明年1月5日前，完成明年度總預算的審查，春節前國人就能領到1萬元，藍營對此批評封殺人民的權益。
+
+國民黨立委賴士葆指出，「超收8000億或者1兆，有一半給地方政府，剩下4000多億拿出來普發現金2萬，是沒有問題，這個只是說明，民進黨政府完全的政治操作。」
+
+比較國民黨團及行政院的普發現金方案，發放對象都是全民，國民黨版普發2萬元，所需經費為4700多億，透過特別預算支應；政院版普發1萬元，所需經費2357億元，納入明年度總預算。是否需要舉債，成為朝野攻防焦點。
+
+民眾黨團雖然在表決時反對普發2萬元，但也不認同政院不副署，主張修正《預算法》，讓歲計賸餘優先還債、普發現金法制化，並同步檢討《公共債務法》。
+
+民眾黨立委洪毓祥認為，「不是由政治人物決定，今天發1萬、明天發2萬，對於國民黨團提出今年還債、明年舉債的疑慮，我們認為值得進一步的一個討論，財政紀律不能只看還了多少錢，更要看也又借了多少錢。」
+
+民進黨立委陳冠廷則表示，「如果還有歲計賸餘，我們還是希望說，包含在自來水的延管、在地方鄉村的基礎建設，特別是偏鄉的部分，我們能夠還可以補充。」
+
+藍白對於修法方向各有主張，民眾黨團希望讓歲計賸餘優先還債，並將普發現金法制化；國民黨團則認為，還須加強舉債控管，避免政府一邊還債、一邊舉債，盼雙方凝聚修法共識；民進黨團則呼籲朝野加速總預算審議，讓民眾早日領到1萬元，也強調稅收成果應兼顧國家建設及產業發展。
+
+> 原文出處：[含普發兩萬任內共11次不副署 卓揆：擋下逾1兆違憲支出 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838788)｜授權：版權屬公共電視文化事業基金會（公視） and the public
+
+
+---
+## [台鐵台南段電車線斷裂 拚明首班車前恢復雙線通車 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838787)
+
+*2026-12-05*
+
+台鐵今（5）日上午發生電車線斷裂事故，一列南下區間車行經台南新市至永康路段時，疑似車頂集電弓扯斷電車線，造成雙線交通中斷。適逢高雄舉辦亞洲明星盛典及動漫祭，不少南下旅客行程受到影響。經過緊急搶修，上午11時半已恢復單線雙向通車，預計明（6）日首班車發車前，恢復雙線通車。
+
+新市車站廣播：「目前南下、北上列車均開車未定，要退票旅客請至窗口退票。」
+
+車站廣播聲不斷，列車何時恢復通行仍是未知數，不少旅客行程被打亂，只能想辦法改搭其他交通工具。
+
+旅客說：「計程車還是租車，還是騎摩托車。」；也有旅客直呼：「很衰。」
+
+台鐵3005次南下區間車，突然傳出巨響，車窗外電車線彈飛、車身搖晃，嚇得有旅客立即蹲下，也有人連忙拿起手機拍攝，車廂隨後失去電力。
+
+事故一度造成善化至永康間雙線不通，台鐵緊急啟動公車接駁，共影響69班次列車、1萬7354人次旅客。由於5日高雄有「2026AAA亞洲明星盛典」，以及及開拓動漫祭登場，不少粉絲一早就專程搭車南下，卻碰上台鐵事故，原定行程被打亂。
+
+旅客陳女士表示，「本來是2點半要到，結果等到3點多，等到現在這樣，我們也是有點擔心啦，她們第一次來高雄。」
+
+事故發生在5日上午8時15分左右，區間車行經新市往永康路段時，疑似車頂集電弓扯斷電車線，還波及對向軌道，造成雙線不通。台鐵緊急搶修，上午11時半恢復單線雙向通車，預計6日首班車發車前恢復雙線通車。詳細事故原因仍待調查，受事故影響而中止行程的旅客，可在1年內持車票辦理退費。
+
+> 原文出處：[台鐵台南段電車線斷裂 拚明首班車前恢復雙線通車 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838787)｜授權：版權屬公共電視文化事業基金會（公視） and the public
+
+
+---
+## [我國未能參與國際刑警組織大會 刑事局長投書英媒籲挺台灣參與 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838786)
+
+*2026-12-05*
+
+為期4天的國際刑警組織大會在香港落幕，台灣仍未能參與。刑事局長邱紹洲投書英國媒體，直指排除台灣無異於助長犯罪，強調台灣具備偵辦跨境及數位犯罪的專業能力，不該因為政治因素而受到阻礙，也呼籲國際社會支持台灣以觀察員身分實質參與。
+
+各國的執法代表日前齊聚香港，參與國際刑警組織全體大會，可是台灣不在其中；不過，就在會議落幕之際，英國媒體《金融城早報》刊登了這篇投書。
+
+標題直接寫下「國際刑警組織排除台灣，是助長犯罪」，投書作者正是刑事局長邱紹洲。文中舉創意私房與太子集團案為例，強調台灣應對跨境和數位犯罪的能力和專業，卻受政治因素影響，超過40年來持續遭排除；反問國際社會，在犯罪無國界的現在，是否能承受國際警務網絡出現漏洞。
+
+刑事局長邱紹洲表示，「跨國性的、特別是在網路犯罪上面，各國一定要沒有國界的合作，不能用實體的藩籬，去限制國與國之間，甚至我們現在的政治立場，會刻意的被阻隔。」
+
+缺席國際刑警組織，對台灣的犯罪偵查同樣帶來衝擊，無法使用全球警察通訊系統，也無法與既有成員協調執法，讓查緝行動受阻，可能只差一步，就錯失抓捕嫌犯、攔截犯罪的黃金時機。
+
+邱紹洲說：「像嫌犯在出入境的一些通報，根本就沒有辦法交換，我們沒有辦法直接跟他們對接，會碰到這樣子的阻礙。」
+
+要是牽涉詐欺犯罪，不但要抓人，還要追贓款，一旦不法金流在跨境流竄，全靠即時情資串聯。學者分析，台灣透過強化與各國的雙邊合作，來彌補不足，但是無法完全補足。
+
+銘傳大學犯罪防治學系助理教授林書立指出，「現在的詐騙，它一定打『世界盃』、打『國際盃』，所以錢一定透過台灣或者是香港，再到這個美國等等各種不同的國家去，所以你只要中間有一個斷鏈，你這整個就會串不起來，犯罪的人他們現在也都有『國際觀』，他一定跑到你沒有辦法去合作的國家去。」
+
+儘管史瓦蒂尼的警察總長在大會開幕前，曾表態力挺台灣加入，也有部分義大利國會議員等人曾支持以觀察員身分參與，但目前依舊未能有實質進展。
+
+> 原文出處：[我國未能參與國際刑警組織大會 刑事局長投書英媒籲挺台灣參與 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838786)｜授權：版權屬公共電視文化事業基金會（公視） and the public
+
+
+---
+## [家屬指控護理之家不當對待長者 台中市衛生局：立案調查 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838773)
+
+*2026-12-05*
+
+台中東區一間護理之家，遭民眾投訴，腦傷和輕微失智的父親入住後，床位遭擅自挪動、緊靠防火門，後來他因為躁動將門框踢壞，被機構要求賠償。另外，還疑似遭不當對待、沒有按時服藥。護理之家透過聲明強調，調整床位以及用藥，都有專業評估、也依照規定。台中衛生局則表示已立案調查。
+
+護理之家的監視器拍下，老人家躺在床上，雙手被套上約束手套，身體不斷扭動，雙腳也不停亂踢，疑因躁動將門框踢壞，護理之家事後向家屬要求賠償。
+
+家屬詹小姐指出，「現在更動的這個床位，是距離這個門的軌道是非常近的，那原則上長輩的腳，如果稍微做一個伸出床旁邊的動作的話，那會不會在這個拖拉門的過程中，有觸碰的狀況，這個我們也會有一點疑慮。」
+
+家屬認為，護理之家違約擅自挪動床位在先，看了監視器還發現，護理人員第一時間，未關心父親的腳有沒有受傷，也不是安撫，而是動手拍打，更指控護理之家對父親的用藥、施打胰島素也不確實，因此向台中市衛生局陳情。
+
+台中市衛生局長期照護科科長劉心縵回應，「機構未經同意即更換床位，新床位緊臨防火門，本局將協助家屬調閱完整照護紀錄，釐清床位安排及安全、收費、給藥，與照顧人員是否有不當對待住民等情事。」
+
+護理之家則透過聲明表示，對於住民的照護及床位安排，都經專業評估，也有相關紀錄，而對用藥和藥物調整，也都依相關法規處理，會持續與家屬溝通，也會配合主管機關查核；台中市衛生局表示，已經立案調查，並派人無預警稽查，若違反《護理人員法》或不當對待住民，將依法裁處，維護住民安全與權益。
+
+> 原文出處：[家屬指控護理之家不當對待長者 台中市衛生局：立案調查 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838773)｜授權：版權屬公共電視文化事業基金會（公視） and the public
+
+
+---
+## [黃仁勳坦承存在晶片走私轉運 川普態度現鬆動跡象  ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838772)
+
+*2026-12-05*
+
+重掌兵符的輝達執行長黃仁勳，出席美國國會的聽證會，在被問及輝達先進晶片流入中國的問題時，他坦承有AI晶片走私與轉運的情況。除了川普對他的態度出現鬆動的跡象，外界也預估黃仁勳再離職的機率上升。專家就示警，台灣的半導體供應鏈，短期可能出現影響，台股下週一（7日）開盤，預料會再有波動。
+
+輝達執行長黃仁勳，先前在美國總統川普的力挺下，重掌兵符。不過，他到美國參議院作證後，面對晶片可能轉運中國、黃樂引發的公司治理等爭議，川普被問到是否可能改變對黃仁勳的看法，直言自己很容易就會改變心意，也強調對黃樂的下落不清楚。
+
+記者問美國現在是否知道黃樂在哪，美國總統川普回應，「不知道，我想應該不知道吧，也許他們知道，我的意思是我得問問情報部門，他們知道很多，不過我還是得問情報部門。」
+
+面對美國優先的前提下，如果黃仁勳的行為觸及國安底線，川普可能切割的假設下，市場也傳出黃仁勳再度離職的風險。專家示警，台灣的半導體供應鏈，短期可能出現影響。
+
+大同大學電機工程系助理教授張勤煜分析，「從整個的產業上來看的話，短期可能會有這樣的一個波動，但是長期來講，對台灣整個對應的這個供應鏈部分，應該都還是維持正向的這樣子樂觀一個需求。」
+
+分析師認為，黃仁勳的國會聽證風波恐再延燒1、2個月，在事件明朗前，全球股市恐持續震盪，預料下週一台股開盤，也難逃震盪格局。
+
+萬寶投顧執行長王榮旭表示，「其實在黃仁勳之前辭職的時候，那個時候其實已經下殺過一波，市場擔心輝達後續發展最大的賣盤，應該就已經消化過，現在是有點餘波盪漾的一個狀況，其實外資的一個操作，並沒有大家想像的那麼偏空。」
+
+專家提醒，台灣企業應正視地緣政治風險，隨著市場不確定性升高，全球股市恐持續震盪，企業股價本益比，也可能受到壓縮。
+
+> 原文出處：[黃仁勳坦承存在晶片走私轉運 川普態度現鬆動跡象  ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838772)｜授權：版權屬公共電視文化事業基金會（公視） and the public
+
+
+---
+## [台積電鳳凰城擴廠 漸形成半導體產業聚落 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838757)
+
+*2026-12-05*
+
+美國總統川普今日親赴亞利桑那州鳳凰城，出席台積電擴廠動土典禮，蘋果、超微等科技巨頭高層也到場，凸顯高階晶片需求強勁。隨著台積電持續擴廠，鳳凰城也逐漸形成半導體產業聚落。
+
+堆滿笑容鏟土，舞台上熱舞，川普掩不住好心情，更對台積電在鳳凰城建設投資滿是讚揚。
+
+美國總統川普說：「即使經過幾十年通膨調整，這項投資案是曼哈頓計畫、巴拿馬運河、胡佛水壩、五角大廈與帝國大廈總和的5倍，我會說這真的很棒，實在太驚人。」
+
+台積電董事長魏哲家也透露，北美客戶需求旺盛的實況。
+
+台積電董事長魏哲家表示，「我要告訴我客戶我沒有更多晶圓給你，我們邀請所有設備供應商來這裡，因為他們提供給我們的設備不夠，這就是為什麼我們無法產生足夠晶圓的原因。」
+
+輝達黃仁勳沒有出席，但台積電五大客戶中4家，蘋果、超微、高通與博通都由執行長或是前執行長出席盛會，並在會中直言對晶圓供應的渴求。
+
+公視國際記者張瀚指出，「除了科技巨頭雲集的熱鬧場面，台積電也在這個場合進一步傳達，鳳凰城廠區各晶圓廠投產的可能進度，以及未來的產業分工。」
+
+鳳凰城3奈米晶圓二廠明（2027）年第三季可投產，今日動土開工的第五期工程主要是開發新購的南區土地，將總腹地擴大到2000英畝。
+
+張瀚指出，「除了強大資金挹注，以及台灣技術之外，這項擴建案也受到地方政策的強力支持。」
+
+鳳凰城市長Kate Gallego說：「鳳凰城正大力強化基礎建設，我們正投入資源，擴充供電能力與水資源基礎設施，明年我們將尋求選民支持，爭取數億美元的額外經費，以持續推動城市成長並締造佳績。」
+
+10次造訪台灣的Christine Mackay，也說他們為此做好準備。
+
+大鳳凰城經濟發展促進會總裁、CEO Christine Mackay表示，「這裡最大優勢在擁有全美最大工學院，亞利桑那州大隨時都有3萬名工程師，還有天然資源、充足電力與極佳的人力。」
+
+台積電希望透過晶圓與封裝廠未來建設完成，逐漸滿足美國各大客戶對2奈米以下 AI 晶片的爆量需求。
+
+> 原文出處：[台積電鳳凰城擴廠 漸形成半導體產業聚落 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838757)｜授權：版權屬公共電視文化事業基金會（公視） and the public
+
+
+---
 ## [台鐵新市站電車線脫落 搶修3小時後恢復單線雙向通車 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838756)
 
 *2026-12-05*
@@ -961,187 +1159,3 @@ Seorang wanita 77 tahun bermarga Chou yang kerap mengenakan jaket bulu angsa mer
 Hasil investigasi mengungkapkan, korban adalah wanita 50-an tahun yang menjadi pengurus organisasi. Ia dicukur hingga botak, dipukul dalam karung, dikurung dalam kandang angsa dan dibiarkan mati kedinginan. Salah satu pelaku yang juga merupakan anggota keluarga korban membawa pulang jenazah untuk merekayasa skenario seolah-olah ia meninggal secara wajar. Total 19 oknum termasuk tersangka utama bermarga Chou telah dijaring dan dikenakan penahanan inkomunikado. Kasus akan diselidiki atas sejumlah tuduhan, mencakup penipuan uang dan penyekapan yang mengakibatkan kematian.
 
 > 原文出處：[Ketua organisasi keagamaan di Yangminshan dituduh siksa umat hingga tewas ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838646)｜授權：版權屬公共電視文化事業基金會（公視） and the public
-
-
----
-## [Cho ke-11 kalinya menolak menandatangani RUU distribusi uang tunai NT$20.000 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838645)
-
-*2026-12-04*
-
-Belum lama lalu, Yuan Legislatif mengesahkan RUU lewat pembacaan tiga kali, yang menetapkan Yuan Eksekutif untuk membagikan uang tunai NT$20.000 dolar kepada warga. Namun, hari ini Perdana Menteri 卓榮泰 menyatakan keputusan untuk tidak menandatangani RUU tersebut, menandakan ke-11 kalinya ia menolak menandatangani RUU terkait.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303862%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-PM Cho Jung-tai tiba di Yuan Legislatif untuk menjalani interogasi mengenai tanggapan terhadap pengesahan RUU yang diajukan fraksi KMT yang mewajibkan Yuan Eksekutif mendistribusikan uang tunai NT$20.000 per orang. Sebelum memasuki ruang sidang pun, ia telah menegaskan bahwa peran Yuan Eksekutif dan Yuan Legislatif tidak bisa saling diputar-balik. Dalam sesi interpelasi, ia menegaskan sikapnya dengan menolak menandatangani RUU, yang kini merupakan ke-11 kalinya.
-
-==Cho Jung-tai // PM Yuan Eksekutif== (Hal ini) melanggar hukum pemisahan kekuasaan Sekaligus merusak tatanan finansial nasional Maka, selaku PM Yuan Eksekutif, hari ini saya memutuskan Untuk menolak menandatangani RUU
-
-Menanggapi pernyataan Cho yang menolak menandatangani RUU, fraksi DPP menilai, alasan konstitusional di balik keputusan tersebut harus dijelaskan secara gamblang, sementara fraksi KMT mengecam Yuan Eksekutif yang dinilai tidak memihak warga.
-
-==Hsu Yu-chen // Sekjen fraksi KMT di Yuan Legislatif== Selalu berada di posisi yang bertentangan dengan warga Karena sebenarnya, kita pun tahu Bahwa sekitar 90% masyarakat Setuju dan mendukung program distribusi uang tunai NT$20.000
-
-==Chuang, Jui-Hsiung // Pengurus fraksi DPP di Yuan Legislatif== Jika menolak menandatangi, Anda harus menjelaskan Alasan konstitusionalnya secara gamblang Hal yang perlu dilakukan Taiwan Bukan cuma sekadar membagi-bagikan uang menjelang pemilu Atau membagikan angpao dengan cara memimjam uang dan terlilit utang
-
-Mengenai proposal distribusi uang tunai NT$10.000 yang diajukan Yuan Eksekutif dengan menggunakan anggaran pemerintah pusat tahun depan, Yuan Legislatif perlu menyelesaikan pembacaan ketiga paling lambat tanggal 5 Januari tahun depan agar dapat dicairkan sebelum Imlek. Namun, mengingat masih ada tahapan prosedural yang harus dilalui, seperti pengajuan usulan tambahan dan negosiasi antarpartai, dana ini belum tentu dapat dicairkan sesuai jadwal, yakni sebelum Imlek.
-
-> 原文出處：[Cho ke-11 kalinya menolak menandatangani RUU distribusi uang tunai NT$20.000 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838645)｜授權：版權屬公共電視文化事業基金會（公視） and the public
-
-
----
-## [Suhu pagi-malam berfluktuasi, pasien hipertensi+kolesterol+diabetes awas stroke! ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838644)
-
-*2026-12-04*
-
-Cuaca siang selama tiga hari ke depan akan terasa seperti musim panas, dengan perbedaan suhu malam dan subuh di atas belasan derajat Celcius. Dokter mengingatkan, perubahan suhu drastis dapat meningkatkan risiko infeksi saluran pernapasan. Penderita penyakit pernapasan kronis, hipertensi, kolesterol dan diabetes perlu mewaspadai risiko stroke.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303861%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Cuaca dingin dan panas datang silih berganti, pasien saluran pernapasan, asma dan alergi yang berobat pun bertambah. Pakar meteorologi menganalisis, cuaca tiga hari ke depan cerah berawan seiring pengaruh angin selatan yang berembus ke tenggara, suhu tertinggi siang hari di wilayah barat mencapai 30°C. Namun akibat efek pendinginan radiatif, suhu jelang malam dan subuh terasa jauh lebih rendah.
-
-Selain mewaspadai perbedaan suhu siang dan malam, wilayah tengah dan selatan juga berpotensi diselimuti kabut sporadis atau awan rendah pada subuh hari, dengan jarak pandang kurang dari 200 meter. Fron awan tiba Selasa depan, menurunkan hujan singkat di wilayah utara dan timur laut. Mulai Rabu, angin monsun timur laut menguat, suhu turun drastis.
-
-> 原文出處：[Suhu pagi-malam berfluktuasi, pasien hipertensi+kolesterol+diabetes awas stroke! ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838644)｜授權：版權屬公共電視文化事業基金會（公視） and the public
-
-
----
-## [8 korporasi teknologi bunyikan alarm: Teknologi kriptografi memiliki kelemahan ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838643)
-
-*2026-12-04*
-
-Delapan perusahaan teknologi raksasa mencakup Google dan Apple, merilis pernyataan bersama yang mendesak perusahaan dan lembaga global, untuk segera mengganti teknologi enkripsi lama. Riset terbaru menemukan, ternyata AI memiliki kemampuan analisis algoritma yang mengejutkan, sehingga pakar keamanan siber khawatir bahwa ancaman masa depan datang lebih cepat dari perkiraan awal, dan mengimbau agar semua pihak segera beralih ke standar enkripsi generasi baru, yang mampu menangkis serangan komputer kuantum dan AI.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303860%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Delapan korporasi teknologi, mencakup Amazon, Apple, Google, Microsoft dan OpenAI merilis pernyataan bersama tanggal 2, mendukung secara terbuka pedoman keamanan siber yang diumumkan pemerintah AS dan mendesak perusahaan dan lembaga pemerintah di seluruh dunia untuk mempercepat transisi menuju standar kriptografi pasca-kuantum. Hal ini dipicu oleh peringatan dari Badan Keamanan Nasional AS dan temuan dari perusahaan AI, Anthropic saat menguji model terbaru produknya belum lama ini. Mereka menemukan bahwa AI memiliki kemampuan dalam menganalisis potensi kelemahan algoritma kriptografi.
-
-==Pakar data dan teknologi AI Prancis== Kalau seluruh korporasi raksasa telah mengeluarkan peringatan terhadap hal ini Artinya kita sekarang berada di situasi yang tidak aman
-
-Bulan Juni lalu, Presiden Donald Trump menandatangani perintah eksekutif untuk mempercepat transisi menuju standar kriptografi pasca-kuantum, atau sejenis sistem enkripsi yang dirancang mampu menahan upaya dekripsi oleh komputer kuantum di masa depan. Jika teknologi enkripsi saat ini diibaratkan sebagai "gembok mekanis tradisional rumit" yang butuh waktu puluhan ribu tahun bagi peretas untuk membukanya, maka komputer kuantum dan teknologi AI di masa depan merupakan "kunci induknya" (master key).
-
-Namun, pakar menunjukkan, hal ini bukan berarti gembok pintu kita sudah berhasil dibobol, melainkan gembok lama yang semula diperkirakan dapat bertahan selama satu dekade kini harus diganti lebih awal dari perkiraan semula. Baik pemerintah maupun korporasi perlu segera memasang gembok baru yang lebih tangguh dan tahan terhadap teknologi kuantum.
-
-Di era serba teknologi AI dan komputasi kuantum, tidak ada gembok digital yang tak bisa dibuka. Bagi pemerintah atau perusahaan yang menyimpan data krusial, ke depannya, meningkatkan sistem enkripsi bukan lagi sekadar langkah opsional, melainkan suatu kebutuhan mendesak yang perlu dilakukan saat ini.
-
-> 原文出處：[8 korporasi teknologi bunyikan alarm: Teknologi kriptografi memiliki kelemahan ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838643)｜授權：版權屬公共電視文化事業基金會（公視） and the public
-
-
----
-## [美國會猛攻晶片外流、婚外情細節 黃仁勳聽證會應答重點一次看 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838614)
-
-*2026-12-04*
-
-輝達執行長黃仁勳3日赴參議院出席聽證會，會議聚焦輝達晶片是否流向中國、黃仁勳與黃樂婚外情細節，以及前述事件是否會危害美國國家安全等問題。黃仁勳如何回應輝達晶片流入中國問題？與會的參議員們還提出哪些質疑？
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303844%2Fconversions%2FlyDXx0rIClBdFaeZG7EjEOLqBTO0nEIDdn37z1Pc-cover_lg.webp&q=75)
-
-輝達執行長黃仁勳3日出席美國參議院聽證會，根據外媒報導，黃仁勳在長達3個多小時的聽證會中，除坦言自己確實認為有搭載輝達晶片的電腦流入中國外，同時回應與黃樂的婚外情細節，並與現場參議員出現多次言語交鋒。
-
-路透社報導 ，黃仁勳於聽證會中表示，輝達從未向任何可能將晶片轉運至中國的客戶，出售受到管制的產品，但他相信有搭載輝達晶片的電腦，正透過走私管道流入中國，與他1日在美國國會否認晶片遭轉運的說法大不相同。
-
-BBC報導 則提及 ，當被問及是否相信Megaspeed曾為中國企業轉運輝達晶片時，黃仁勳回答，「根據我們的調查，沒有發現證據顯示這些指控屬實。」
-
-黃仁勳指出，輝達員工曾到Megaspeed設於馬來西亞的數據中心實地考察，但沒有發現晶片被轉運的證據。不過黃仁勳也補充，在2025年的某一次實地考察中，「我們感覺他們不想讓我們查看某些箱子，原因不明。」輝達律師得知這件事後，就把Megaspeed列入禁止出貨名單。
-
-追問晶片議題的南卡羅來納州共和黨參議員史考特（Tim Scott）表示，他不在乎黃仁勳自認為有多重要，重點是國家安全已經受到威脅。麻州民主黨資深參議員沃倫（Elizabeth Warren）則認為，黃仁勳對大眾和投資者撒謊，本案是巨大的腐敗和國家安全醜聞。
-
-針對與中國籍女子黃樂的婚外情，黃仁勳在證詞中表示，自己從未向她提供敏感或機密資訊，且在與黃樂往來期間，從來沒有認為她是中國情報人員或間諜，也從未收到美國政府提供的相關情報。
-
-黃仁勳也在面對參議員追問時透露，自己與黃樂的性關係是從2024年底持續至2026年初。CNN報導指出，這段期間正值美國商務部對黃樂曾任職的Megaspeed展開調查，以及輝達將Megaspeed列入內部禁售名單之際，但2人仍持續保持密切聯繫。
-
-除了黃樂以外，黃仁勳也在聽證會中首次坦承，與輝達公司內部一名高層主管有性關係，並說自己違反了行為準則，而這就是他先前宣布請辭的原因 。
-
-根據 美聯社報導 ，在美國總統川普承認介入促成黃仁勳順利回歸輝達CEO職務後，兩人關係也成為民主黨議員在聽證會上重點攻擊目標。
-
-馬里蘭州民主黨議員范霍倫（Chris Van Hollen）表示，「我認為，此案的核心在於你（指黃仁勳）與總統之間親密的、互相吹捧的關係，已經損害了美國的安全。」
-
-黃仁勳對此則承認，輝達曾捐贈2500萬美元（約台幣8.26億元），用於建造川普的白宮宴會廳；且在正式復職前，他還曾與川普和副總統范斯進行交談。
-
-而在聽證會進行期間，川普也透過社群平台發文，表達對黃仁勳的支持，還形容他是「晶片業的貝比‧魯斯（Babe Ruth）」。川普並表示，對輝達的調查應該嚴格、徹底且迅速，但若未能發現重大問題，就應該讓黃仁勳繼續發揮所長，在他最擅長的領域持續發展。
-
-> 原文出處：[美國會猛攻晶片外流、婚外情細節 黃仁勳聽證會應答重點一次看 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838614)｜授權：版權屬公共電視文化事業基金會（公視） and the public
-
-
----
-## [立院普發2萬條例 卓揆任內第11度不副署 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838599)
-
-*2026-12-04*
-
-立法院日前三讀通過特別條例，要求行政院普發現金2萬元，行政院長今（4）日以侵害政院預算編製權等三大理由，決議不予副署，這也是行政院長卓榮泰任內第11度不副署法案。至於行政院規劃的明（2027）年普發現金一萬元，目前還有待立院完成明年總預算三讀。
-
-行政院長卓榮泰表示，「國家的預算經過行政院的編製，請立法院來審議，不能亂了這個角色或是對換這個角色。」
-
-到立法院備詢，被問到如何因應立法院三讀通過國民黨團提案的特別條例，要求行政院普發現金2萬，卓榮泰進議場前就先預告，行政院、立法院角色不能對換，立委質詢時，卓榮泰更直接表明立場。
-
-卓榮泰表示，「違反權力分立，也破壞了國家財政紀律，所以行政院今日我會做出不副署的決定。」
-
-行政院以侵害行政院預算編製權、違反權力分立、違反代際正義以及立法程序倉促，違反憲法民主原則等3理由，決議不予副署，這也是卓榮泰任內第11度不副署法案。
-
-立法院國民黨團書記長許宇甄批評，「都是站在人民的對立面，因為事實上我們都可以知道，全國大概有百分之九十幾的民眾是贊成支持普發現金2萬元。」
-
-立法院民眾黨團幹事長洪毓祥認為，「因為他如果用覆議，就是第一個行政程序的一個延宕，所以恭喜行政院院長，又累計一個不副署的法案紀錄。」
-
-立法院民進黨團幹事長莊瑞雄表示，「政府要做的事情很多，不是只有發紅包這件事情，結果你要去借錢、舉債3800億，我相信民眾也不要認同。」
-
-至於行政院提出的明年普發1萬，經費編列在明年總預算，卓榮泰強調不用舉債也不排擠其他預算，但如果民眾想要在春節前拿到，立院須在明年1月5日前完成總預算三讀。
-
-普發現金議題也讓詐騙集團有機可趁，假借普發現金的名義進行詐騙。財政部提醒，相關作業正在規劃，具體發放時程還有待完成法定程序後，要提高警覺、留意假訊息，避免受騙上當。
-
-> 原文出處：[立院普發2萬條例 卓揆任內第11度不副署 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838599)｜授權：版權屬公共電視文化事業基金會（公視） and the public
-
-
----
-## [台股盤中急殺逾千點 一度跌破4萬2千點 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838598)
-
-*2026-12-04*
-
-台股今（4）日早盤在台積電、聯發科等權值股領軍下，指數開盤即上漲305點，隨後電子股買氣湧現，一度來到4萬2466點。但盤中再陷震盪，自高點一度下跌超過1千點。
-
-盤中因為金融股和傳產股走弱，加上ABF載板、AI以及低軌衛星族群陸續出現賣壓，加上台積電也由紅翻黑，拖累指數急轉直下，從盤中最高點一度急殺超過1千點，一度跌破4萬2000點，4萬2000點大關保衛戰再起。
-
-> 原文出處：[台股盤中急殺逾千點 一度跌破4萬2千點 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838598)｜授權：版權屬公共電視文化事業基金會（公視） and the public
-
-
----
-## [新光人壽電子保單遭異常存取 金管會證實逾500保戶受影響 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838597)
-
-*2026-12-04*
-
-連手機驗證簡訊都沒收到，電子保單卻遭人下載。新光人壽爆發資安事件，金管會證實，超過500名保戶受影響，疑似是OTP驗證機制遭破解。新光人壽已緊急阻斷國外異常IP連線，並關閉電子保單下載專區。由於這是國內壽險業首起OTP驗證遭攻破的資安事件，金管會除了要求新光人壽8日提交調查報告，也將要求產壽險公會全面檢討身分驗證機制。
-
-繼先前國內金融業接連爆出資安事件，現在連壽險業也遭到攻擊。新光人壽11月29日收到客戶反映，在沒經過OTP保護授權下，電子保單卻遭到異常存取。金管會3日證實，新光人壽有超過500名保戶受到波及。
-
-金管會保險局副局長陳清源表示，「可能是在整個授權部分有遭整個攻破，因為它電子保單的下載需要保戶的身分證字號，它還會有一個隨機的驗證碼，另外會再傳他客戶留存的手機號碼，會發OTP去做驗證，但是顯然是客戶在這個OTP驗證中間出現了問題。」
-
-據了解，新光人壽保戶如果要下載電子保單，原先得輸入身分證字號，系統會發隨機驗證碼，系統再發送OTP一次性密碼，保戶手機就會收到簡訊進行雙重認證。不過，這次駭客卻疑似跳過OTP驗證，使得保戶在沒收到驗證簡訊下，保單遭到外部下載。
-
-據新光人壽調查，異常連線來源自國外IP，第一時間就已經切斷境外連線路徑，關閉電子保單下載專區，事後也有主動聯繫關懷保戶。
-
-台灣科技大學資通安全研究與教學中心主任查士朝指出，「API的設計有一些瑕疵的問題，也就是說今日駭客有方法直接去後台去呼叫API，在呼叫API的過程裡面，他就把認證資訊繞過去，他就可以直接去下載，然後之後就可以觸發下載的動作。」
-
-新光人壽將在8日向金管會提交調查報告，金管會也將要求產壽險公會全面檢討網路投保的身分驗證機制。面對新型態資安威脅，行政院也要求「以AI對抗AI」，強化金融、醫療及水電等關鍵領域的資安防護。
-
-> 原文出處：[新光人壽電子保單遭異常存取 金管會證實逾500保戶受影響 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838597)｜授權：版權屬公共電視文化事業基金會（公視） and the public
-
-
----
-## [選後贈競選小物成詐騙誘餌 民眾為索取免費提袋遭騙68萬 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838596)
-
-*2026-12-04*
-
-大選落幕，社群平台上仍出現不少慶祝當選、贈送競選小物的貼文，但要特別小心，因為台中市刑大選後已經受理5件因索取當選紀念品而遭詐騙的案件，總財損高達143萬元。警方及當選的候選人陣營表示，文宣小物絕不會向民眾收費，也千萬別點擊不明連結或開啟螢幕分享，以免遭詐騙。
-
-印有候選人標語的飄帶飾品、提袋和各式限量紀念品，讓不少支持者看了好想要；但有民眾在社群平台留言索取之後，卻落入詐騙集團圈套。
-
-台中市刑警大隊經濟組長林澤聰表示，「近期在Threads、臉書上出現許多慶祝當選、免費索取紀念品等貼文，誘騙民眾點擊。台中市警方在選後已經受理5件詐欺相關案件，財損高達143萬元。」
-
-台中市刑大表示，這類手法選前就已經出現，選後至目前，台中市警方就已經收到5件報案，其中一名34歲民眾僅為索取免費提袋，遭騙68萬元。這些詐騙貼文中也出現準台中市長何欣純的競選小物，時任競總發言人的台中市議員也呼籲民眾提高警覺。
-
-台中市議員、時任何欣純競總發言人陳淑華表示，「在競選期間所推出的文宣小物，是屬於文宣品，並不會向民眾來收費。」
-
-犯罪專家分析，嫌犯除了會以各種理由，將被害人轉由假的線上客服，進行驗證作業，還會誘騙被害人開啟LINE派對的通話分享畫面，藉此在遠端同步窺視手機螢幕，取得更多個資與驗證碼。
-
-反詐騙聯盟協會秘書長林書立指出，「現在LINE PARTY它其實是把你自己手機螢幕上操作的畫面，都傳給對方的一種方式，所以呢，對方就看到你輸入的帳號密碼，甚至他會看到你的傳過來的OTP。」
-
-反詐騙聯盟協會指出，選後詐騙集團看準民眾想要收藏小物來吸引被害者，但選後各陣營競選總部多已撤離，民眾不易透過電話查證真偽，要提高警覺，切勿輕信指示操作手機，或提供個資、帳號密碼與驗證碼，才能避免成為遭詐對象。
-
-> 原文出處：[選後贈競選小物成詐騙誘餌 民眾為索取免費提袋遭騙68萬 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838596)｜授權：版權屬公共電視文化事業基金會（公視） and the public
