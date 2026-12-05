@@ -138,7 +138,8 @@ jobs:
           flush_batch() {
             local i
             for i in "${!batch_pids[@]}"; do
-              wait "${batch_pids[$i]}"; local rc=$?
+              rc=0
+              wait "${batch_pids[$i]}" || rc=$?
               if [ "$rc" -ne 0 ]; then
                 echo "::warning::${batch_names[$i]} exited with status $rc"
               fi
@@ -156,5 +157,5 @@ jobs:
             if [ "${#batch_pids[@]}" -ge "$BATCH" ]; then flush_batch; fi
           done
           if [ "${#batch_pids[@]}" -gt 0 ]; then flush_batch; fi
-          commit_and_push "final"
+          commit_and_push "final" || true
           echo "=== single round done, worker ends ==="
