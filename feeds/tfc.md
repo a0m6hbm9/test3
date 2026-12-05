@@ -3,7 +3,7 @@
 - 官方網站：https://tfc-taiwan.org.tw/
 - 授權條款：非營利轉載授權（非標準 CC 條款）
 - 轉載條件：須維持原意不可竄改，並清楚註明資料來源《台灣事實查核中心》。
-- 產生時間：2026-12-05 01:54 UTC
+- 最新文章時間：2026-12-02 09:38 UTC
 
 ## [「整票」爭議背後：選務違規不等於作票，現場實務困境待解 - 台灣事實查核中心](https://tfc-taiwan.org.tw/election-irregularities-not-vote-rigging-vote-bundling/)
 
