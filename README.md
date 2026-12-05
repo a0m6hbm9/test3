@@ -107,6 +107,12 @@ python code/<slug>.py          # 逐個跑
 - 跑腳本之前會安裝 [Cloudflare WARP](https://developers.cloudflare.com/warp-client/) 並用 `warp-cli` 接上 **MASQUE（QUIC/HTTP3）full-tunnel**，避免 GitHub runner IP reputation 太差被目標網站封鎖；protocol 強制 MASQUE，唔會 fallback 去 WireGuard/Auto，連唔上會喺 step status 顯示 failure（job 繼續直連跑）
 - Python 優先用 free-threaded `3.14t`
 
+## 睇 feeds 變化（新文章／內容變更）
+
+- Worker 係**逐腳本 commit**：每一個 `refresh: <source>` commit 嘅 diff 就係嗰個源嗰一輪嘅變化 — 綠色 `+` 係新文章／新內容，紅色 `-` 係俾擠出 50 篇上限或者改咗內容嘅文章。喺 repo 嘅 [Commits 頁](https://github.com/a0m6hbm9/test3/commits/main/) 點任何一個 commit 就睇到，或者喺單一檔案度睇 [歷史](https://github.com/a0m6hbm9/test3/commits/main/feeds)。
+- 輸出係**確定性**嘅：XML `lastBuildDate` 同 MD「最新文章時間」用最新一篇文章嘅發布時間（唔係生成嗰刻），所以冇新文章又冇內容變更嘅話，檔案一個 byte 都唔會變 → **diff 只會顯示真正嘅變化**，唔會有時間戳噪音。
+- rebase 只係搬 commit 嘅歷史位置，唔會產生／消滅 diff；diff 一直都記錄喺每個 commit 入面。
+
 ## 已知可接受情況（唔係 bug）
 
 - 法庭線首頁間歇 403（hybrid 模式照樣出 10 篇）

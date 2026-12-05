@@ -507,6 +507,11 @@ def attribution_footer(link):
     return "".join(parts)
 
 
+def _latest_pub(items):
+    stamps = [it["published"] for it in items if it["published"] and it["published"].tzinfo is not None]
+    return max(stamps) if stamps else datetime.now(timezone.utc)
+
+
 def build_feed(items):
     fg = FeedGenerator()
     fg.id(SOURCE_URL)
@@ -515,7 +520,7 @@ def build_feed(items):
     fg.description(SOURCE + " 自動轉載 ─ 授權：" + LICENSE)
     fg.language("zh-Hant")
     fg.generator("rss_sources pipeline")
-    fg.lastBuildDate(datetime.now(timezone.utc))
+    fg.lastBuildDate(_latest_pub(items))
     for it in items:
         fe = fg.add_entry()
         fe.id(it["link"])
@@ -549,7 +554,7 @@ def build_markdown(items):
     if PUBLIC_FUND_NOTE:
         lines.append("- 公帑資助聲明：" + PUBLIC_FUND_NOTE)
     lines += [
-        "- 產生時間：" + datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "- 最新文章時間：" + _latest_pub(items).strftime("%Y-%m-%d %H:%M UTC"),
         "",
     ]
     for idx, it in enumerate(items):
