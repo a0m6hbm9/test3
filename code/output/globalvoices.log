@@ -630,3 +630,33 @@
 🗂️ 12-05 01:56:40 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 01:56:40 │ HTTP 快取：條件式 revalidate 85 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 01:56:40 │ 完成：50 篇文章，共用 58.1 秒
+🚀 12-05 02:23:09 │ Global Voices 全球之聲（繁體中文） 轉載器啟動（最多 50 篇，逾時 25 秒）
+📡 12-05 02:23:30 │ sitemap index 內有 225 個子 sitemap
+📡 12-05 02:23:35 │ sitemap 共搵到 55 篇文章（用咗 35 個 sitemap 檔）
+✅ 12-05 02:23:35 │ 共取得 50 篇文章
+🧵 12-05 02:23:35 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 02:24:33 │ 圖片優化完成：共 493 張，493 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 02:24:33 │ 已寫入 /home/runner/work/test3/test3/feeds/globalvoices.xml（583559 bytes）
+💾 12-05 02:24:33 │ 已寫入 /home/runner/work/test3/test3/feeds/globalvoices.md（481811 bytes）
+📊 12-05 02:24:33 │ 圖片 493 張：原始 48.34 MB → 最終 8.08 MB，總共慳咗 40.26 MB（83.3%）
+📊 12-05 02:24:33 │ q=75 : 484 張（98.17%）
+📊 12-05 02:24:33 │ q=70 : 1 張（0.20%）
+📊 12-05 02:24:33 │ q=65 : 3 張（0.61%）
+📊 12-05 02:24:33 │ q=60 : 1 張（0.20%）
+📊 12-05 02:24:33 │ q=45 : 1 張（0.20%）
+📊 12-05 02:24:33 │ q=40 : 1 張（0.20%）
+📊 12-05 02:24:33 │ q=15 : 1 張（0.20%）
+📊 12-05 02:24:33 │ q=10 : 1 張（0.20%）
+ℹ️ 12-05 02:24:33 │ 非預設品質（非 q=75）圖片：共 9 張
+   12-05 02:24:33 │ #1 尼泊爾：洪災之後的援助與重建 ─ q=60 ─ 98.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8586-1200x675.webp&q=60
+   12-05 02:24:33 │ #2 尼泊爾：洪災之後的援助與重建 ─ q=40 ─ 97.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses-675x900.webp&q=40
+   12-05 02:24:33 │ #3 政治煤氣燈效應如何敗壞公共政策？剖析南非、巴西和美國先例 ─ q=65 ─ 97.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F01%2FAn-aerial-view-of-the-Amazon-forest.jpg&q=65
+   12-05 02:24:33 │ #4 抵制新疆棉花，對中亞的環境和勞工權利影響有多大？ ─ q=70 ─ 96.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FCotton_cultivation_in_Uzbekistan_01-800x450.jpg&q=70
+   12-05 02:24:33 │ #5 巴西南部暴雨致災 ─ q=65 ─ 96.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F05%2F53701360763_3cd384f042_c.jpg&q=65
+   12-05 02:24:33 │ #6 尼泊爾：米飯、扁豆有益健康 ─ q=45 ─ 98.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv5.jpg&q=45
+   12-05 02:24:33 │ #7 印度古吉拉特邦：男生、女生該怎樣？ ─ q=15 ─ 97.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FHow-do-Girls-Dance.gif&q=15
+   12-05 02:24:33 │ #8 印度古吉拉特邦：男生、女生該怎樣？ ─ q=10 ─ 79.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FBoys-Do-the-Bhangra.gif&q=10
+   12-05 02:24:33 │ #9 巴西：兩起爭議事件，暴露了反墮胎人士的虛偽 ─ q=65 ─ 97.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2F30276810068_0c6f4be4fc_c.jpg&q=65
+🗂️ 12-05 02:24:33 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 02:24:33 │ HTTP 快取：條件式 revalidate 85 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 02:24:33 │ 完成：50 篇文章，共用 84.1 秒
