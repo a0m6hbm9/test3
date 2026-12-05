@@ -6,6 +6,126 @@
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-03 23:45 UTC
 
+## [在家打麻将赌钱合法吗？专家：收费或找陌生人凑脚恐触法](https://www.8world.com/singapore/cna-explains-when-does-mahjong-or-other-social-gambling-become-illegal-3361306)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Zsur6RdJ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_172907.png%3Fitok%3DQLbbekmk&q=75)
+
+社交赌博必须符合特定条件。（图：iStock)
+
+亲朋好友在家打麻将，即使涉及金钱输赢，一般也可能属于合法的社交赌博。不过，如果有人向玩家收费、招揽陌生人，或经常组织赌局，就可能触犯法律。
+
+本地一对夫妇早前因为在一年内，于组屋单位举办超过600场麻将局，并向每名玩家收取12元以补贴开销，最终被判监禁，引发公众关注，究竟什么情况下，亲友之间的赌博活动会变成非法赌博？
+
+亚洲新闻台CNA访问法律专家，了解我国法律对社交赌博的规定。
+
+根据我国《赌博管制法令》（Gambling Control Act），自2022年8月起，符合特定条件的亲友社交赌博活动可获得法律豁免。
+
+有关活动必须在个人住家内进行，参与者须是家人或彼此私下认识的人。公共场所和网络赌博则不在豁免范围内。
+
+此外，赌博活动不能作为商业活动经营，也不能让没有参与赌博的人从中牟利。参与者除了赌局中的赢款，也不能获得其他利益。
+
+不过，律师指出，活动是否符合社交赌博的定义，仍须视具体情况而定。
+
+当局可能考虑的因素包括赌局举办频率、是否有陌生人参与、有没有人从中获利、如何招揽玩家，以及整个安排是否类似有组织的赌博活动。
+
+对于主办人能否向玩家收取费用，受访法律专家指出，关键在于收费性质，以及主办人是否从中获利。
+
+Low Law律师事务所董事Low Chun Yee解释，如果收费是为了让玩家获得参与赌局或进入场地的机会，便可能被视为商业性质的赌博活动。
+
+不过，法令明确允许收取合理费用，以支付场地提供的食物和饮料开销。
+
+这不代表主办人可以每场麻将局都向玩家征收固定的餐饮费。
+
+他指出，朋友一起订餐并平分实际费用，同主办人向每名玩家收取固定金额，以支付零食、电费、冷气费和场地使用费，有明显区别。
+
+法律没有针对电费、冷气费或使用住家的费用，列出同样明确的豁免规定。
+
+即使主办人也参与赌局，也不代表相关收费就一定合法。
+
+Bishop Law律师事务所创办人Jaesh Balachandran则认为，如果主办人向玩家收钱，就必须清楚交代每笔款项的用途，并证明没有从中获利。
+
+不过，新加坡社科大学法学院高级讲师Paul Cheong建议，最安全的做法，是不要向参与赌博的人收取任何费用。
+
+《赌博管制法令》没有明确规定，亲友之间的社交赌博每星期可以举行多少次，也没有设定赌注金额上限。
+
+不过，专家强调，赌局的频率、规模和赌注大小，仍可能成为判断活动是否属于非法赌博的重要依据。
+
+例如，几名老朋友每星期聚在一起打麻将，同通过报名群组招揽玩家、安排数百场赌局，性质明显不同。
+
+如果活动涉及大量金钱、定期收费和招揽玩家，即使没有超过特定次数或金额，也可能被视为有组织的赌博活动。
+
+专家指出，法律并不存在一个单一的数字标准，可以直接决定赌局是否合法。
+
+对于参与者之间必须有多熟悉，受访专家的看法略有不同。
+
+Balachandran认为，所有玩家都应该同主办人有直接的私人交情，但玩家之间不一定需要彼此认识。
+
+不过，另外两名受访专家认为，参与者应该彼此私下认识，而不只是同主办人相识。
+
+Low指出，主办人不能单凭自己认识所有玩家，就把来自不同社交圈、彼此陌生的人聚在一起，并认定赌局符合社交赌博的条件。
+
+即使参与者属于同一个聊天群组，或通过朋友介绍认识，也不一定代表彼此存在真正的私人交情。
+
+专家也提醒，不能为了规避法律规定，让陌生人在赌局开始前短暂见面、互相介绍，就宣称他们已经成为朋友。
+
+至于通过网络群组结识，之后逐渐建立真正友谊的人，是否符合条件，则须根据实际情况判断。
+
+专家指出，如果主办人公开宣传赌局、从网络群组招揽陌生人，或定期收取入场费，就更难主张有关活动属于合法的社交赌博。
+
+在非法赌博案件中，我国法律根据涉案者的角色，设有三个层级的刑罚。
+
+其中，组织者面对最严厉的刑罚，其次是协助安排赌博活动的代理人，最后是参与赌博的玩家。
+
+受访律师指出，组织者和代理人即使是初犯，通常也可能面对监禁刑罚，玩家则一般面对罚款。
+
+如果屋主或住户允许有关场所被用来进行非法赌博，也可能面对高额罚款和监禁。
+
+如果玩家不知道主办人违法收费，或没有察觉赌局属于非法活动，是否仍须承担法律责任？
+
+专家指出，即使玩家声称不知情，仍可能被提控，但并不代表一定有罪。
+
+玩家可以根据实际情况提出抗辩，例如证明自己并不知道，也没有合理理由怀疑有关场所被用来进行非法赌博。
+
+如果玩家在发现违法情况后，尽快离开现场，也可能有助于支持其抗辩。
+
+不过，专家提醒，如果玩家每次都须支付固定费用、通过公开网络群组被招揽，或经常同陌生人一起赌博，就更难声称自己完全不知道活动可能违法。
+
+律师强调，玩家不能单凭一句“不知道”，就认定自己可以免于法律责任。最终仍须根据具体情况，判断玩家是否知道，或是否理应察觉有关活动涉及非法赌博。
+
+> 原文出處：[在家打麻将赌钱合法吗？专家：收费或找陌生人凑脚恐触法](https://www.8world.com/singapore/cna-explains-when-does-mahjong-or-other-social-gambling-become-illegal-3361306)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## [金文泰自然步道开放 陈圣辉：须发挥创意将大自然融入城市环境](https://www.8world.com/singapore/clementi-nature-trail-3361191)
+
+全长约两公里的金文泰自然步道今天（5日）正式开放。国家发展部兼外交部政务部长陈圣辉表示，在土地资源有限的情况下，我国必须发挥创意，设法将大自然融入城市环境。 连接金文泰路、铁道走廊和乌鲁班丹公园连道的金文泰自然步道，为公众提供一个能亲近大自然的新休闲去处。步道之前是由社区参与规划建设。 国家公园局自然保护处副处长林玮玲说：“居民和社区一直与我们携手提升这里的自然栖息地，沿途中也种植了本地原生的树木。” 国家发展部兼外交部政务部长陈圣辉出席金文泰自然步道的推介仪式时表示，在本地，保护绿地并非理所当然，而是经过深思熟虑后作出的抉择。 他说：“我们未必会对每一项发展计划或每一个决定都持有相同的看法，但我们可以相互聆听，体谅彼此所面对的限制，同时肯定大家持续携手取得的进展。因此让我们保持沟通渠道畅通，给予彼此一些信任。” 国家公园局今天（5日）也在Facebook发文表示，随着这条步道竣工，规划中全长18公里的休闲绿化网络，已有约14公里向公众开放。整个网络最终将连接铁道走廊和裕廊湖花园。
+
+> 原文出處：[金文泰自然步道开放 陈圣辉：须发挥创意将大自然融入城市环境](https://www.8world.com/singapore/clementi-nature-trail-3361191)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## [新加坡渣打银行 网上和手机银行服务暂无法使用](https://www.8world.com/singapore/stanchart-singapore-online-and-mobile-banking-services-temporarily-3361291)
+
+新加坡渣打银行的网上和手机银行服务暂时无法使用。银行今天（5日）下午2点11分在Facebook发贴文透露这一消息。银行表示，正努力恢复相关服务，并对所造成的不便，向客户道歉。贴文也写道，客户若需要协助，可致电客服中心、使用自助银行服务或前往银行分行寻求帮助。《8视界新闻网》已向渣打银行发出询问，以了解更多详情。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XR5Q5Q1k--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2F3846882-20171006-sg-stanchart-inquiry-2.jpg%3Fitok%3DwkojabVw&q=75)
+
+新加坡渣打银行的网上和手机银行服务暂时无法使用。
+
+银行今天（5日）下午2点11分在Facebook发贴文透露这一消息。
+
+银行表示，正努力恢复相关服务，并对所造成的不便，向客户道歉。
+
+贴文也写道，客户若需要协助，可致电客服中心、使用自助银行服务或前往银行分行寻求帮助。
+
+《8视界新闻网》已向渣打银行发出询问，以了解更多详情。
+
+standard chartered bank
+
+> 原文出處：[新加坡渣打银行 网上和手机银行服务暂无法使用](https://www.8world.com/singapore/stanchart-singapore-online-and-mobile-banking-services-temporarily-3361291)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
 ## [草根书室明年8月底结业 读者感惋惜](https://www.8world.com/singapore/readers-feel-saddened-that-grassroots-bookroom-is-going-to-close-down-3361076)
 
 本地华文书店草根书室宣布，由于位于武吉巴梳路的店址不获续租，加上资金即将耗尽，书店将在明年8月31日结束营业。 草根书室董事林韦地接受《8视界新闻网》访问时透露，书室大约三个月前接到业主通知，表示有其他租户开出更高的租金。考虑到搬迁所需的开销庞大，以及未来经营的不确定性，书店决定不续租并结束营业。 书店三名股东在2014年投入一笔资金，原本只做好经营三年的准备，却在读者的支持下走过了12个年头，期间只追加过一次资金。
@@ -311,104 +431,6 @@ The rider was pronounced dead at the scene by an SCDF paramedic, and police inve
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--91qW-2pJ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F03%2Fhero_image_38.jpg%3Fitok%3D6gOb_JMR&q=75)
 
 > 原文出處：[歇业后自驾逾两万公里 猪杂汤老板跨国追梦也行善](https://www.8world.com/singapore/former-mun-chee-khee-boss-travels-3357906)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## [美关税及晶片出口限制引关注 新马探讨联合应对策略](https://www.8world.com/singapore/sg-msia-retreat-presser-qna-3360941)
-
-针对美国关税措施及先进人工智能晶片出口限制，黄循财总理表示，新马两国对贸易壁垒增加和科技限制扩大表示关注，双方将继续各自与美国接触。他强调，两国应加强竞争力和韧性，深化经济合作。
-
-黄总理指出，柔佛—新加坡经济特区的设立，并非为了应对美国关税或晶片出口限制，而是希望结合两国的互补优势，打造更具吸引力的投资环境。他指出，当前国际环境更凸显经济特区的重要性。
-
-马来西亚首相安华表示，新马两国都是贸易国，支持自由贸易，不赞成单方面采取的贸易措施。他说，马来西亚正关注半导体和人工智能晶片领域的发展，并与相关企业保持接触。他也认同两国应加强信息交流，探讨制定联合应对策略，共同应对外部挑战。
-
-针对两国尚未解决的海事课题，黄总理在回答新马媒体提问时表示，海事边界划定工作复杂，无论是大士西部还是白礁周围海域的边界问题，都需要时间处理。他指出，单是更新现有领海边界的地理坐标就耗费数年时间。
-
-黄总理强调，两国将继续以建设性的方式处理双边课题。对于能够达成共识的事项，双方将继续推进，尚未达成共识的课题则继续通过磋商寻求解决方案，不让分歧影响整体双边关系。
-
-安华也表示，尽管部分海事课题仍有待解决，但两国已取得进展。
-
-> 原文出處：[美关税及晶片出口限制引关注 新马探讨联合应对策略](https://www.8world.com/singapore/sg-msia-retreat-presser-qna-3360941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## [黄循财：新马深化经济交通能源合作 继续以建设性方式解决白礁岛等双边课题](https://www.8world.com/singapore/pm-address-at-sg-msia-leaders-jpc-3360931)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fN1eobve--%2Fc_crop%2Ch_1152%2Cw_2048%2Cx_0%2Cy_196%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F933500548_1709187940566678_3152850094626307355_n.jpg%3Fitok%3DFX9-dqdV&q=75)
-
-新马领导人非正式峰会联合记者会。（图：Facebook/黄循财）
-
-新加坡和马来西亚过去一年在经济、跨境交通和能源韧性三大领域的双边合作取得显著进展，包括柔新经济特区持续吸引投资、新柔地铁系统朝启动载客服务迈进，以及多个跨境低碳电力进口项目获得有条件批准。
-
-黄循财总理今天（5日）在马来西亚怡保万雅岚温泉度假村举行的新马领导人非正式峰会联合记者会上表示，两国关系目前处于非常良好的状态。他指出，他同安华首相经常保持沟通，包括在亚细安及多边会议期间交换意见，共同探讨解决双边课题的方法及新的合作机遇，包括双方共同签署的核安全、青年和体育合作等合作协议。双方将继续深化合作，为两国人民创造更多就业和发展机会。
-
-黄总理指出，柔佛—新加坡经济特区取得良好进展，并持续吸引投资。两国正努力确保这些投资能够转化为优质就业机会，让两国人民受惠。
-
-为满足人力需求，双方也正在探讨如何促进符合资格的外籍专业人士跨境流动。
-
-在跨境交通方面，黄总理表示，两国正加紧推动新柔地铁系统启动载客服务，但安全仍是首要考量。正式通车日期将在营运公司完成测试后敲定。
-
-此外，两国也改进了跨境德士服务安排，为乘客和司机提供更多选择和便利。
-
-新加坡航空公司和马来西亚航空公司也计划在明年初推出更灵活的机票安排，让符合条件的乘客在行程有变时，可以改搭两家航空公司任何一方更早起飞的航班，为往返新加坡和吉隆坡的旅客提供更多便利。
-
-在能源合作方面，黄总理指出，中东近期局势的发展凸显加强能源韧性的重要性。
-
-我国能源市场管理局已向多个项目发出有条件批准，包括从柔佛进口900兆瓦低碳电力，以及经马来西亚半岛从越南进口1300兆瓦低碳电力。
-
-不过，跨境电力交易的商业条款仍有待敲定。黄总理表示，这些进展将为未来进一步合作奠定基础，包括与砂拉越开展电力交易，并推动实现亚细安电网的共同愿景。
-
-黄总理指出，新马作为近邻，虽然拥有许多共同利益，但难免会出现分歧。他和马来西亚首相安华同意，以建设性和相互尊重的态度处理尚未解决的双边课题，寻求双方都能接受的解决方案。
-
-在海事方面，两国外长签署了1995年领海边界协议的补充协议，更新柔佛海峡的边界坐标，但不改变现有边界。不过，白礁岛周围水域及大士附近海域仍有尚未解决的课题。黄总理表示，双方承诺继续以建设性态度展开谈判，寻求解决方案。
-
-在航空领域，两国民航当局已就联合研究的范围达成共识，研究将针对优化东马与西马之间的航空交通，以及我国为樟宜机场和实里达机场提出的仪表飞行程序提供建议。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--30Tsqwlj--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Ffdz_4166.jpg%3Fitok%3DJYa5IsbC&q=65)
-
-新马领导人非正式峰会联合记者会。（图：CNA）
-
-在区域合作方面，黄总理表示，他和安华也讨论了区域及国际局势，并一致认同亚细安及其中心地位的重要性。随着新加坡明年接任亚细安轮值主席国，我国将同马来西亚保持密切磋商与合作，进一步深化区域一体化，并加强亚细安与世界各国的伙伴关系。
-
-马来西亚首相安华表示，新马两国正积极处理多项悬而未决的双边课题，包括空域管理、水供及海事问题，并希望以友好及务实的方式，寻求符合两国利益的解决方案。
-
-安华在新马领导人非正式峰会后的联合记者会上表示，马来西亚对涉及新加坡飞行情报区（FIR）及航空安全的课题持积极态度，强调相关安排既不能影响新加坡机场的运作，也必须保障马来西亚的利益。
-
-“我们对此持非常积极的态度，并将确保这个课题不会影响新加坡机场的正常运作，同时也保障马来西亚的利益。”
-
-在水供方面，安华透露，两国也正在探讨柔佛州的水供需求及水处理相关问题，并交由技术委员会进一步研究和解决。
-
-> 原文出處：[黄循财：新马深化经济交通能源合作 继续以建设性方式解决白礁岛等双边课题](https://www.8world.com/singapore/pm-address-at-sg-msia-leaders-jpc-3360931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## [新马更新领海边界地理坐标 边界维持不变](https://www.8world.com/singapore/sg-msia-leaders-retreat-mous-3360921)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--mLlrBX5I--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_803%2Cy_255%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2FiStock-2188446302%2520%281%29.jpg%3Fitok%3De6pP58Pn&q=75)
-
-新马在第13届领导人非正式峰会期间交换多项协议与备忘录，深化领海边界、核安全、青年发展和体育合作。
-
-两国同意更新1995年领海边界协议的地理坐标系统，以更准确确定现有边界；边界不会改变。
-
-双方也将加强辐射监测、核安全与应急合作，并扩大青年交流和体育领域合作。
-
-Singapore and Malaysia update territorial sea boundary coordinates, with boundary unchanged
-
-Singapore and Malaysia exchanged several agreements and memorandums during the 13th Leaders’ Retreat, deepening cooperation on territorial sea boundaries, nuclear safety, youth development and sports.
-
-The two countries agreed to update the geographic coordinate system under the 1995 territorial sea boundary agreement to more accurately define the existing boundary, which will remain unchanged.
-
-Both sides will also strengthen cooperation on radiation monitoring, nuclear safety and emergency response, and expand youth exchanges and collaboration in sports.
-
-新加坡和马来西亚进一步深化双边合作，双方在领海边界、核安全、青年发展及体育等领域签署及交换多项协议与合作备忘录。其中，两国同意更新领海边界地理坐标系统，但不会改变现有边界。黄循财总理和马来西亚首相安华在马来西亚霹雳州怡保举行的第13届新马领导人非正式峰会期间，见证相关协议和合作备忘录的交换仪式。新马两国交换一份于12月4日签署的补充协议，更新1995年领海边界协议所采用的地理坐标系统，让双方能够更准确地确定现有边界的位置。根据原有协议，两国使用72个地理坐标划定柔佛海峡的领海边界。为配合现代地理测量技术，两国在2021年成立联合技术工作小组，并在今年7月完成坐标转换工作，将原有坐标转换为国际广泛使用的1984年世界大地测量系统（WGS84）。这意味着两国今后可使用现代地理参考系统，更准确地确定现有领海边界的位置，而无须重新划定边界。补充协议不会改变1995年协议所划定的领海边界，并将在签署后90天生效。协议由我国外交部长维文医生和马来西亚外交部长莫哈末哈山签署。
-
-新马加强核安全合作 提升辐射监测与应急能力
-
-两国也交换一项于11月26日签署的合作备忘录，加强辐射防护、核安全及核安保方面的合作。根据备忘录，我国国家环境局和马来西亚原子能执照局将加强技术信息交流，合作范围涵盖环境辐射监测、核安全、核安保与核保障，以及紧急事故的准备和应对工作。双方也将分享科学和技术知识、开展联合研究，并通过亚细安原子能监管机构网络等区域平台加强协调。备忘录由我国永续发展与环境部长傅海燕，以及马来西亚科学、工艺及革新部长郑立慷签署。
-
-双方也交换一项于12月1日签署、为期五年的合作备忘录，促进两国青年组织、政府官员及体育团体之间的交流。在青年发展方面，两国将通过会议、青年营、培训课程、工作坊、志愿服务及创业活动等，为两国青年创造更多交流和学习机会。在体育合作方面，双方将鼓励运动员、教练、裁判及体育专家交流，并探讨运动科学、运动员表现、反兴奋剂工作、体育管理、康复及体育旅游等领域的合作，同时探讨如何鼓励女性和残障人士更积极参与体育活动。合作备忘录由我国文化、社区及青年部长梁振伟，以及马来西亚青年及体育部长道菲克佐哈里签署。
-
-> 原文出處：[新马更新领海边界地理坐标 边界维持不变](https://www.8world.com/singapore/sg-msia-leaders-retreat-mous-3360921)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1334,6 +1356,130 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 
 ---
+## [BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://www.8world.com/travel/new-arts-space-bkk-3361286)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kn6SFoNE--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3DPQHi2SYO&q=75)
+
+去曼谷只懂逛街、按摩、跑咖啡馆？这次不妨换个玩法！从Lisa新歌“SaWaDiKa”MV取景地Dib Bangkok当代艺术馆，到规模直逼两个VivoCity的新晋创意园区Cloud 11，都值得加入你的旅行清单。跟着这张文青新地图，解锁不一样的曼谷！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Gjel5lc8--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib1.jpg%3Fitok%3DTv-MbKq5&q=75)
+
+谁能想到，一座1980年代的钢铁仓库，竟摇身一变成为曼谷最潮的艺术打卡地，连Lisa都来这里拍MV！
+
+去年12月开幕的当代艺术馆Dib Bangkok，由日本建筑大师安藤忠雄的弟子、泰裔建筑师Kulapat Yantrasast操刀设计，保留旧仓库的工业建筑元素，巧妙融入清水混凝土、玻璃与自然光。“Dib”在泰语里有原始真实之意，整个空间没有过多装饰，光影本身就是一道风景。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YkJPDOrl--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib2.jpg%3Fitok%3Dqy83o8y4&q=75)
+
+白色螺旋楼梯：从地下停车场盘旋而上，流畅的弧线搭配极简的纯白空间，随手一拍就是艺术大片。想复刻MV同款画面，记得从楼梯下方往上拍。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iWAjIfQg--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib3.jpg%3Fitok%3DrctwiCTc&q=75)
+
+通往“Straight Up”的楼梯：笔直的阶梯连接美国艺术家James Turrell创作的圆柱形艺术空间，利落的几何线条在蓝天衬托下格外抢眼。MV中，Lisa与舞群就在这里霸气登场。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hg7y_7VG--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib4.jpg%3Fitok%3DhFn1kORe&q=75)
+
+户外广场与“Pars pro Toto”：粗犷的工业风建筑、造型独特的锥形展厅，加上德国艺术家Alicja Kwade创作的石球装置“Pars pro Toto”，让整个广场宛如科幻电影场景，为Lisa与舞群的劲歌热舞增添几分神秘感。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xnqPusZz--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib5.jpg%3Fitok%3DDmqyesTB&q=75)
+
+难得来到这里，不妨买票好好逛展。正在举行的“Giving Life”特展汇集33名泰国及国际艺术家的逾160件作品，展期至2027年5月3日。泰国当代艺术先驱Montien Boonma将佛教思想融入创作，甚至运用草药香气，让观众不只用眼睛，也能用鼻子欣赏艺术。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3HAbilCF--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib7.jpg%3Fitok%3DC_rNQfDr&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SQcYXJ24--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib6.jpg%3Fitok%3DU_ZFKe9z&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--u6Creigw--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib9.jpg%3Fitok%3DX54NqWgV&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vmxRw0E6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib8.jpg%3Fitok%3DLCIBt7e5&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--tlnpRwS5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib10.jpg%3Fitok%3Dru7olXS3&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Xf29L_lb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib11.jpg%3Fitok%3DcKObBcU2&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Dei-Kmol--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib12.jpg%3Fitok%3Dw9yjrdV3&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HTqtbIlv--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib13.jpg%3Fitok%3DV7-3XjJH&q=75)
+
+另一名泰国艺术家Somboon Hormtientong的装置作品“The Unheard Voice”也颇有意思。他将旧佛寺的木柱视如逝去的亲人，还请来14名僧侣为它们举行丧葬仪式。馆方特地备有坐垫，据导览员透露，甚至有访客在这里静坐冥想。
+
+地址 ：111 Soi Sukhumvit 40, Bangkok 交通 ：搭乘BTS至Ekkamai站，步行约20分钟，或转搭德士前往。 门票 ：700泰铢（约S$28） 网站 ： https://dibbangkok.org
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3VYM5SzR--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud1.jpg%3Fitok%3DdCfQ3SdV&q=75)
+
+本地最大商场VivoCity已经够你逛到腿软了吧？曼谷新晋创意地标Cloud 11的总楼面面积达25.4万平方米，相当于近两个VivoCity！
+
+今年7月开幕的Cloud 11，由屡获国际大奖的挪威建筑事务所Snøhetta联手泰国A49设计。通透的玻璃建筑、抢眼的明黄色步道，加上错落有致的绿植，光是建筑本身就够你拍个不停。
+
+Cloud 11的野心可不小，目标是成为亚洲创意产业的大本营。从专业录音棚、内容制作空间，到独立电影院、艺术画廊及现场音乐表演空间Melt Livehouse，连时下流行的板式网球（Padel）球场都有。创意工作者在这里追梦，游客也能玩出新花样。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nwv8DrS3--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud2.jpg%3Fitok%3DjG1wxE0I&q=75)
+
+法国艺术家JR把Cloud 11变成巨型艺术画布！“Thailand Creative Archive”是JR的全球艺术计划“Inside Out Project”迄今在东南亚规模最大的展览。来自泰国11个创意领域的逾2500张黑白人物肖像，遍布Cloud 11建筑内外。平时负责制造精彩画面的人，这回自己成了主角。展览持续至2027年1月31日，免费参观。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1R0MEvZc--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud3.jpg%3Fitok%3DDSeciWKj&q=75)
+
+喜欢泰国潮玩艺术的朋友，不妨来Trendy Gallery寻宝。人气玩偶CRYBABY的创作者，以及擅长描绘梦幻海洋世界的Mackcha，都是这家画廊合作的艺术家。展品不定期更换，出发前记得查看最新展讯。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YVb7FXU5--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud4.jpg%3Fitok%3DitKt2JKi&q=75)
+
+继Thonglor及Saladaeng之后，theCOMMONS在Cloud 11开设第3家分店，也是迄今最大的一家，横跨4楼及5楼，占地5420平方米。
+
+除了逾40家特色餐饮店，还设有共享办公空间及宠物友善休闲区。想来场高空野餐？到theCOMMONS Clubhouse租张野餐垫，就能在草坪上悠闲度过一个下午。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DglSBoU6--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud5.jpg%3Fitok%3Dz-sYG8EF&q=75)
+
+Cloud 11 Park的空中花园是散步放空的好所在，还能俯瞰素坤逸南部一带的城市景观。园区不定期举办音乐节、户外电影放映等活动。我到访的那个周末，现场正筹备身心健康主题活动。下次再来，说不定又有新玩法。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fjddodVp--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud6.jpg%3Fitok%3Dsfq_UO9f&q=75)
+
+喜欢本地独立电影院Filmhouse的影迷，不妨到曼谷的Doc Club & Friends挖掘小众佳作。这里主打纪录片及艺术电影，观影前记得查询放映时间及字幕语言。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--t-ws749m--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud7.jpg%3Fitok%3D8Zrnkk84&q=75)
+
+额外彩蛋：连7-Eleven都不走寻常路线！这里的特色概念店设有专属茶饮吧、烘焙区和关东煮专柜，便利店控别错过。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SQXUMvBZ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud10.jpg%3Fitok%3DV__ecO8U&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nRSAKzDV--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud11.jpg%3Fitok%3Don6GVkoX&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VU55XWCO--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud12.jpg%3Fitok%3DfGfah0on&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WfA28fhb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud13.jpg%3Fitok%3Dk7Zn-KTn&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--J5xYAURG--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud14.jpg%3Fitok%3DrsDfe-R9&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--T8jDbtO2--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud8.jpg%3Fitok%3DaunJ3pJ3&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3IgV7ZI6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud9.jpg%3Fitok%3DSs0Om5LM&q=75)
+
+Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。园区对面就是科技及创业园区True Digital Park，再往Bang Na方向，还有正在建设中的大型商场Bangkok Mall。未来几年，这一带说不定会成为曼谷下一个旅游夯点。趁还没爆红，赶紧来踩点。
+
+地址 ：888 Sukhumvit Road, Bang Chak, Phra Khanong, Bangkok 交通 ：搭乘BTS至Punnawithi站，经空中步道前往。 网站 ： https://cloud11bangkok.com
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5ANBCzeD--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-yotel.jpg%3Fitok%3D3ohQI35M&q=75)
+
+白天探索创意园区，晚上入住科技感十足的酒店，连客房服务都有惊喜。
+
+与Cloud 11相连的YOTEL Bangkok Sukhumvit于今年10月开幕，是这个英国酒店品牌进军泰国的首家酒店，共设250间客房。入住手续可以自助搞定，SmartBed智能床按个键就能变成沙发，想多拿瓶水或毛巾，还有机器人员工送上门。
+
+酒店设有结合餐饮及共享办公的Komyuniti休闲空间，适合边度假边办公的数字游民。想探索曼谷其他潮流地带？酒店经空中步道连接BTS，前往Thong Lo、Ekkamai及Asok都很方便。
+
+机器人员工到底靠不靠谱？智能床又有多好睡？记得留意vibes接下来的酒店开箱实测！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://www.8world.com/travel/new-arts-space-bkk-3361286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
 ## [凭实力提前退休！日本两只山羊靠吃超额完成KPI](https://www.8world.com/omg/jr-goat-3361261)
 
 别人打工吃苦，它们打工吃草，竟然还吃到提前退休！JR东日本今年10月9日迎来两名萌系员工，分别是1岁的公羊Nagi和2岁的母羊Pokke。它们在东京四谷站上班，工作内容只有一个：吃！这项另类除草计划由车站员工提出，希望减少机器除草产生的噪音及环境负担。两只山羊从神奈川县租借而来，负责清理约900平方米的草地。原定年底完成的任务，这对吃货搭档只花了约一个半月，就把能吃的杂草几乎啃光了。眼看工作餐告罄，车站员工还得额外提供牧草。JR东日本因此安排它们于12月1日提前退休，返回牧场过冬。
@@ -1605,35 +1751,3 @@ Signal: Part 2悬疑神剧“Signal”正式推出第2季，李帝勋、金憓�
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[不满自媒体乱报道，章立衡强调：《念你》是我唱红的！](https://www.8world.com/e-news/jeremiah-zhang-3361016)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## [新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)
-
-在动作喜剧电影续集“Violent Night 2”中， David Harbour 再度饰演圣诞老人，在圣诞节火爆性十足的全新篇章中火力全开、大搞破坏。
-
-电影由Tommy Wirkola执导，演员阵容包括David Harbour、Kristen Bell、Jared Harris、Joe Pantoliano、Maxwell Friedman、Daniela Melchior及Andrew Bachelor。
-
-剧情叙述当圣诞老人逐渐遗忘圣诞节的真正意义，却意外走进一座急需帮助的购物中心社区，面对冷血黑帮老大威胁商家，失去魔法力量且时间紧迫的他，必须重新找回对人性善良的信念，并向连坏蛋都避之唯恐不及的神秘救兵“圣诞老人太太”求救。
-
-这回圣诞老人不仅失去魔法力量、受困购物中心迎战冷血黑帮，制作团队更将圣诞花环与拐杖糖全变成致命武器，甚至邀来Kristen Bell饰演连恶徒都避之唯恐不及的“圣诞老太太”。
-
-制作团队透露，圣诞节提供了极其丰富的暴力美学灵感，就连日常随处可见的圣诞花环都能用来勒住敌人、甜美的拐杖糖也能化身致命武器，在片中展现出人意料的打斗效果。
-
-导演Tommy Wirkola也表示，本集刻意将场景设定在拥有手扶梯、多层空间与各式店面的购物中心，让环境本身直接参与动作设计。
-
-制作团队甚至不避讳角色受伤、武器遗失或受困狭窄空间等限制，刻意营造出如同“手指被车门夹到”般人人都能感同身受的真实疼痛感，让每一场对决都更具视觉冲击。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OpBFz9uk--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_02.jpg%3Fitok%3DatDv-PmT&q=35)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
