@@ -4,37 +4,37 @@
 
 ## Feeds 訂閱連結（每輪自動更新）
 
-每 6 小時 Actions worker 會將最新 feed XML 同 Markdown 檔案 commit 上嚟呢個 repo。下面每個源都有 **raw**（直接入 RSS reader 訂閱用）連結；要去 GitHub 網頁睇（blob），就入 [feeds 目錄](https://github.com/a0m6hbm9/test3/blob/main/feeds/) 揀檔案。
+Actions worker（每 10 分鐘觸發、單 worker 接力）會將最新 feed XML 同 Markdown 檔案 commit 上嚟呢個 repo。下面每個源嘅 XML／MD 連結都係 **blob**（喺 GitHub 網頁直接瀏覽／睇）；想入 RSS reader 訂閱就用下面示範嘅 **raw** 網址格式。
 
 | 源 | Feed XML (raw) | Markdown (raw) |
 |---|---|---|
-| 法庭線 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness.md) |
-| 集誌社 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thecollectivehk.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thecollectivehk.md) |
-| 事實查核實驗室 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/factchecklab.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/factchecklab.md) |
-| Annie Lab | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/annielab.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/annielab.md) |
-| 大城誌 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/hkcitycreation.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/hkcitycreation.md) |
-| 莽莽 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/mangmang.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/mangmang.md) |
-| MyGoPen | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/mygopen.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/mygopen.md) |
-| 台灣事實查核中心 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/tfc.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/tfc.md) |
-| Global Voices 中文 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/globalvoices.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/globalvoices.md) |
-| 報導者 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/twreporter.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/twreporter.md) |
-| Cofacts 真的假的 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/cofacts.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/cofacts.md) |
-| 沃草 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/watchout.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/watchout.md) |
-| 香港獨立媒體網 | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/inmediahk.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/inmediahk.md) |
-| 美國之音中文網（公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/voachinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/voachinese.md) |
-| 自由亞洲電台普通話 RFA Mandarin（公帑，純文字） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/rfamandarin.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/rfamandarin.md) |
-| 聯合國新聞 UN News 中文（公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/unnews.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/unnews.md) |
-| 香港電台 RTHK 中文新聞（公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/rthkch.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/rthkch.md) |
-| 公視新聞網 PTS News（公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/ptsnews.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/ptsnews.md) |
-| NHK WORLD-JAPAN 中文新聞（公帑，純文字） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/nhkworldzh.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/nhkworldzh.md) |
-| ABC 中文（澳洲廣播公司，公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/abcchinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/abcchinese.md) |
-| 中央社 CNA（台灣公帑捐助） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/cna.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/cna.md) |
-| SBS 中文（澳洲公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/sbschinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/sbschinese.md) |
-| 德國之聲中文網（德國公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/dwchinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/dwchinese.md) |
-| KBS World 中文（韓國公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/kbschinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/kbschinese.md) |
-| 8world 新傳媒中文（新加坡政府全資） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/eightworld.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/eightworld.md) |
-| BBC News 中文（英國公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/bbcchinese.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/bbcchinese.md) |
-| 澳廣視 TDM 新聞（澳門公帑） | [XML](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/tdm.xml) | [MD](https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/tdm.md) |
+| 法庭線 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/thewitness.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/thewitness.md) |
+| 集誌社 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/thecollectivehk.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/thecollectivehk.md) |
+| 事實查核實驗室 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/factchecklab.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/factchecklab.md) |
+| Annie Lab | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/annielab.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/annielab.md) |
+| 大城誌 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/hkcitycreation.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/hkcitycreation.md) |
+| 莽莽 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/mangmang.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/mangmang.md) |
+| MyGoPen | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/mygopen.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/mygopen.md) |
+| 台灣事實查核中心 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/tfc.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/tfc.md) |
+| Global Voices 中文 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/globalvoices.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/globalvoices.md) |
+| 報導者 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/twreporter.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/twreporter.md) |
+| Cofacts 真的假的 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/cofacts.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/cofacts.md) |
+| 沃草 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/watchout.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/watchout.md) |
+| 香港獨立媒體網 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/inmediahk.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/inmediahk.md) |
+| 美國之音中文網（公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/voachinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/voachinese.md) |
+| 自由亞洲電台普通話 RFA Mandarin（公帑，純文字） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/rfamandarin.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/rfamandarin.md) |
+| 聯合國新聞 UN News 中文（公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/unnews.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/unnews.md) |
+| 香港電台 RTHK 中文新聞（公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/rthkch.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/rthkch.md) |
+| 公視新聞網 PTS News（公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/ptsnews.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/ptsnews.md) |
+| NHK WORLD-JAPAN 中文新聞（公帑，純文字） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/nhkworldzh.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/nhkworldzh.md) |
+| ABC 中文（澳洲廣播公司，公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/abcchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/abcchinese.md) |
+| 中央社 CNA（台灣公帑捐助） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/cna.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/cna.md) |
+| SBS 中文（澳洲公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/sbschinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/sbschinese.md) |
+| 德國之聲中文網（德國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/dwchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/dwchinese.md) |
+| KBS World 中文（韓國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/kbschinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/kbschinese.md) |
+| 8world 新傳媒中文（新加坡政府全資） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/eightworld.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/eightworld.md) |
+| BBC News 中文（英國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcchinese.md) |
+| 澳廣視 TDM 新聞（澳門公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/tdm.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/tdm.md) |
 
 直接用 raw XML 網址入 RSS reader 就得，例如：
 
