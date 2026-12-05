@@ -4,7 +4,7 @@
 - 授權條款：版權屬日本放送協會（NHK）
 - 轉載條件：NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。
 - 公帑資助聲明：NHK 由日本國民收視費（公帑性質）資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-05 01:10 UTC
+- 產生時間：2026-12-05 02:04 UTC
 
 ## [荷兰外交大臣透露ICC成员国计划与美国启动对话 | NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/zh/news/20261204_RS26/)
 
