@@ -165,3 +165,31 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 🗂️ 12-05 02:02:31 │ 狀態 DB 已更新：0 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 02:02:31 │ HTTP 快取：條件式 revalidate 1 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 02:02:31 │ 完成：3 篇文章，共用 111.8 秒
+🚀 12-05 02:28:44 │ 聯合國新聞 UN News（中文） 轉載器啟動（最多 50 篇，逾時 30 秒）
+⚠️ 12-05 02:29:01 │ 列表頁抓取失敗 https://news.un.org/zh/news（HTTPStatusError: Client error '404 Not Found' for url 'https://news.un.org/zh/news'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+⚠️ 12-05 02:29:17 │ 列表頁抓取失敗 https://news.un.org/zh/news?page=1（HTTPStatusError: Client error '404 Not Found' for url 'https://news.un.org/zh/news?page=1'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+⚠️ 12-05 02:29:33 │ 列表頁抓取失敗 https://news.un.org/zh/news?page=2（HTTPStatusError: Client error '404 Not Found' for url 'https://news.un.org/zh/news?page=2'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+⚠️ 12-05 02:29:49 │ 列表頁抓取失敗 https://news.un.org/zh/features（HTTPStatusError: Client error '404 Not Found' for url 'https://news.un.org/zh/features'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+📄 12-05 02:29:49 │ https://www.un.org/zh/ → 3 條連結（累計 3）
+✅ 12-05 02:29:49 │ 共取得 3 篇文章
+🧵 12-05 02:29:49 │ 單一 event loop 模式（GIL build 或文章量少）
+⚠️ 12-05 02:30:04 │ 抓取文章頁失敗 https://news.un.org/zh/story/2026/12/1143306（HTTPStatusError: Client error '404 Not Found' for url 'https://news.un.org/zh/story/2026/12/1143306'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+⚠️ 12-05 02:30:20 │ 抓取文章頁失敗 https://news.un.org/zh/story/2026/12/1143308（HTTPStatusError: Client error '404 Not Found' for url 'https://news.un.org/zh/story/2026/12/1143308'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+⚠️ 12-05 02:30:36 │ 抓取文章頁失敗 https://news.un.org/zh/story/2026/12/1143310（HTTPStatusError: Client error '404 Not Found' for url 'https://news.un.org/zh/story/2026/12/1143310'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404）
+🖼️ 12-05 02:30:36 │ 圖片優化完成：共 0 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 02:30:36 │ 已寫入 /home/runner/work/test3/test3/feeds/unnews.xml（3888 bytes）
+💾 12-05 02:30:36 │ 已寫入 /home/runner/work/test3/test3/feeds/unnews.md（1503 bytes）
+⚠️ 12-05 02:30:36 │ 圖片失敗：共 3 張
+⚠️ 12-05 02:30:36 │ #1 (未取得標題) ─ 文章頁抓取失敗（列表來源） ─  ─ https://news.un.org/zh/story/2026/12/1143306
+⚠️ 12-05 02:30:36 │ #2 (未取得標題) ─ 文章頁抓取失敗（列表來源） ─  ─ https://news.un.org/zh/story/2026/12/1143308
+⚠️ 12-05 02:30:36 │ #3 (未取得標題) ─ 文章頁抓取失敗（列表來源） ─  ─ https://news.un.org/zh/story/2026/12/1143310
+🗂️ 12-05 02:30:36 │ 狀態 DB 已更新：0 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 02:30:36 │ HTTP 快取：條件式 revalidate 1 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 02:30:36 │ 完成：3 篇文章，共用 111.8 秒
