@@ -4,7 +4,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA） and the public
 - 轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 21:42 UTC
+- 最新文章時間：2026-12-05 21:48 UTC
 
 ## [北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050209.aspx)
 
@@ -340,6 +340,8 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 除了舞台演出，「sanguaq好食展」帶領民眾認識原住民族飲食文化，「部落生活百樣」則規劃月桃葉編織、傳統飾品製作及手作工藝體驗，近百攤「收穫一條街」市集串聯部落風味、特色好物與生活美學，讓文化透過料理與手作，走進民眾日常。（編輯：李亨山）1151205
 
+![2026屏東南島文化節將縣民公園轉化為時尚伸展台，集結11組創作團隊與跨族群素人模特兒，演繹排灣族、魯凱族、撒奇萊雅族及阿美族等原民服飾美學。（屏東縣政府原住民處提供）中央社記者黃郁菁傳真 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1351x900_wmkn_0_C20261205000141.jpg&q=75)
+
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
@@ -357,6 +359,74 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[屏東南島文化節登場　族服時裝秀、全國樂舞大賽展創意 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050215.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## [俄羅斯頻打擊烏克蘭平民目標　歐盟：恐構成戰爭罪 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050217.aspx)
+
+*2026-12-05*
+
+（中央社布魯塞爾5日綜合外電報導）歐洲聯盟（EU）外交與安全政策高級代表卡拉斯今天表示，俄羅斯近期頻頻對烏克蘭的平民目標發動「無差別且蓄意」的攻擊，恐怕構成戰爭罪。
+
+法新社報導，卡拉斯（Kaja Kallas）在聲明中說：「過去幾天，俄羅斯的無人機和飛彈在烏克蘭各地打擊住宅區、購物中心、公共基礎設施及其他民用設施。」
+
+「俄羅斯現在無法在戰場上達成他們的目的，就轉而尋求恐嚇烏克蘭人民、破壞基本服務、製造人道危機情況。這些行動可能構成戰爭罪。」
+
+隨著冬季到來，俄羅斯已開始加強對烏克蘭的轟炸，一再對其能源網路、橋梁及其他基礎設施發動攻擊。
+
+根據歐盟統計，在打了4年多的俄烏戰爭期間，基輔已對莫斯科涉嫌犯下的20萬餘起國際刑事犯罪案展開調查，另有18個歐盟成員國也正在調查其類似犯行。（編譯： 張正芊 ）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[俄羅斯頻打擊烏克蘭平民目標　歐盟：恐構成戰爭罪 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050217.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## [劉若英重返小巨蛋開唱　感嘆職業婦女不易 | 娛樂 | 中央社 CNA](https://www.cna.com.tw/news/amov/202612050216.aspx)
+
+*2026-12-05*
+
+（中央社記者 洪素津 台北5日電）能歌能導能演的劉若英今晚再返小巨蛋開唱，她感嘆當職業婦女不容易，想要有夢想，也想對家事全力以赴，感謝親友支撐著她，更嗨唱執導影集主題曲「未來的昨天」。
+
+劉若英「飛行日」巡迴演唱會，今晚再度回到起點台北小巨蛋唱滿118場。演唱會中她穿上淡紫色的浪漫禮服給歌迷驚喜，並獻唱由她執導的影集「忘了我記得」主題曲「未來的昨天」，還透露霍建華和林心如夫妻倆都有到場。
+
+演唱會中，劉若英感嘆當職業婦女不容易，「我想要有夢想，但是家裡的事我也想全力以赴，我喜歡看我兒子踢足球，我又想要唱歌，謝謝我們親朋友好友，是你們支撐著我，當然還有那強大媽媽群組，這就是我的得獎感言。」一番話語也感動全場歌迷。
+
+劉若英透露，過去總覺得自己胖，後來才發現是膠原蛋白，如今隨著年紀漸長，「人只會越來越胖和越來越老，不過永遠記得當時我們用力生活過。」看著台下觀眾和支持她的親友們，劉若英也說，過去她的親密家人都會到現場來支持，「我家3名老人家，我今天尋找不到，但我知道他們都在。」
+
+雖然已經是第118場開唱，劉若英依舊興奮又緊張。從一週前的搭台開始，她就天天準時到小巨蛋報到，提著各式美食慰勞辛苦的工作人員，也讓大家笑稱：「主角親自嚴格監工，壓力很大啊！」演唱會後段，劉若英也再度唱名感謝所有跟她一起工作的夥伴。（編輯：龍柏安）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[劉若英重返小巨蛋開唱　感嘆職業婦女不易 | 娛樂 | 中央社 CNA](https://www.cna.com.tw/news/amov/202612050216.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -1123,46 +1193,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[諾魯要求來自斐濟旅客驗HIV　未持證明須入境後受檢 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050181.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [台積電美擴廠動土　魏哲家幽默要客戶向在場設備製造商要產能 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050180.aspx)
-
-*2026-12-05*
-
-![台積電董事長魏哲家4日出席亞利桑那州鳳凰城廠的第5期擴建工程動土典禮，並上台致詞。中央社記者林宏翰鳳凰城攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1125_wmky_74306192330202_202612050008000000.jpg&q=75)
-
-（中央社鳳凰城4日綜合外電報導）台積電今天在亞利桑那州舉行擴廠動土典禮，超微、博通等客戶齊聚。董事長暨總裁魏哲家幽默說，晶圓不夠要怪生產設備製造商，並點名在場的ASML等業者高層，要客戶去找對方。
-
-時隔4年，美國科技業巨頭再度齊聚台積電在鳳凰城（Phoenix）的工廠見證新一階段擴建工程啟動。包括iPhone製造商蘋果（Apple）執行董事長庫克（Tim Cook）、超微（AMD）董事長暨執行長蘇姿丰、博通（Broadcom）執行長陳福陽及高通（Qualcomm）執行長艾蒙（Cristiano Amon）同台，不約而同向魏哲家喊話：「我們要更多晶圓。」
-
-![台積電4日在美國亞利桑那州鳳凰城舉行第5期擴建工程動土典禮。高通執行長艾蒙（左起）、蘋果執行董事長庫克、鳳凰城市長蓋雷哥、台積電董事長魏哲家、博通執行長陳福陽、超微董事長暨執行長蘇姿丰在台上合影。中央社記者林宏翰鳳凰城攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1125_wmky_53881258916390_202612050009000000.jpg&q=75)
-
-不過，魏哲家在演講開場時幽默表示，「我已經沒有更多晶圓可以分給你們了」，因為生產設備製造商出貨不足。他並點名現場包括荷蘭的ASML（艾司摩爾）及美國的應用材料（Applied Materials）和科林研發（Lam Research）等設備供應商高層。
-
-魏哲家說：「在開始演講之前，我想澄清2件事。首先我要告訴客戶，我已經沒有任何多餘晶圓可以分給你們。第二件事是好消息，我們邀請了所有設備供應商來到這裡，他們沒有給我們足夠的設備，所以我們無法生產足夠的晶圓。」
-
-他接著說：「我知道現場有ASML的克里斯多夫（Christophe Fouquet，執行長福克名），請記住他的臉。我們還有應材的（半導體產品事業群總裁）帕布（Prabu Raja，拉加名），他現在不敢舉手了。提姆．阿契爾（Tim Archer，科林研發總裁暨執行長）也在嗎？好的，記住他的臉。現在我的客戶知道了，不必再逼台積電，去找他們談，...這是你們沒辦法有足夠晶圓的原因。」
-
-魏哲家表示：「我們不斷擴充產能，但實際上他們交付的設備持續不足。現在各位你們知道什麼叫『天下沒有白吃的午餐』了吧？」（編譯：張正芊）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台積電美擴廠動土　魏哲家幽默要客戶向在場設備製造商要產能 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050180.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -2001,43 +2031,3 @@ MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[大立光11月營收49.79億元年月雙減　估12月動能下滑 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050040.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)
-
-*2026-12-05*
-
-![圖為台灣證券交易所招牌。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1436_wmky_02815784827987_202509010141000000.jpg&q=75)
-
-（中央社記者 曾仁凱 台北5日電）台灣證券交易所持續優化盤中零股交易制度，首波調整將於7日開始實施。新制上路後，盤中零股交易委託開始時間將由現行上午9時提前至上午8時30分；開盤時間也由現行上午9時10分，提前至上午9時，與整股交易時間同步。
-
-證交所表示，台股自2020年10月開放盤中零股交易，日均量規模持續擴大。尤其近年台股大漲，千金股數量爆增，1張股票動輒新台幣上百萬元、甚至千萬元，零股交易有助降低介入門檻，已成為小資族參與台股的重要管道。
-
-證交所總經理李愛玲指出，零股交易占大盤的成交值比重，已由2025年全年平均2.08%，到今年10月單月已提升至4.6%，足足增加逾1倍。
-
-證交所也持續優化盤中零股交易制度，此次把交易委託開始時間提前到上午8時30分，與整股交易同步，希望藉此提升盤前資訊透明度，讓市場充分反映零股買賣供需。另外盤中零股交易同步實施開盤前資訊揭露及暫緩開盤等配套措施，以維持價格發現功能及市場交易秩序。
-
-同時，證交所11月中公布第2階段，盤中零股撮合間隔將從現行的5秒，再縮短至1秒，新制將從2027年7月5日起實施，進一步拉齊盤中零股交易與整股交易的遊戲規則。
-
-雖然盤中零股交易與整股交易的規則逐漸拉齊，但證交所強調，兩者分屬不同市場，兩市場各自依投資人買賣委託情形決定開盤價格，因此同1檔股票在整股與盤中零股市場的開盤價格可能有所差異。
-
-另外，證券營業員也特別提醒，盤中零股交易與整股交易有不同下單介面，投資人在介面轉換時需特別留意，零股交易的下單單位是「股」，一般整股交易的單位為「張」，投資人要避免下單1股變成1張，會造成價款放大千倍，甚至違約交割。（編輯：林淑媛）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
