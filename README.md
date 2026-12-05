@@ -96,7 +96,7 @@ python code/<slug>.py          # 逐個跑
 
 ## GitHub Actions worker（`.github/workflows/refresh.yml`）
 
-- cron 每 6 小時觸發＋手動 `workflow_dispatch`
+- cron 每 6 小時觸發＋手動 `workflow_dispatch`＋`push` 觸發（只當 `code/**` 或 `refresh.yml` 有變更；排除 `code/output/**`，免得 worker 自己推快取／狀態 DB 又觸發自己變無限 loop）
 - `concurrency: rss-refresh` 保證全 repo 同一時間只有一個 worker 活著（新一輪會取消舊一輪）
 - `timeout-minutes: 120`（明設；worker 跑一輪就完結，唔會無限 loop）
 - `GITHUB_TOKEN: ${{ github.token }}` 明設喺 job env（修復：舊版冇定義，令 push 次次 `Invalid username or token` 失敗，feeds 永遠冇更新）
