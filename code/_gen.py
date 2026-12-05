@@ -330,12 +330,15 @@ def _is_junk_image_url(src):
 
 
 def _img_src(el):
-    src = (el.get("src") or el.get("data-src") or el.get("data-url") or el.get("data-original") or "").strip()
-    if src and "${" in src:
-        src = re.sub(r"\\$\\{[^}]*\\}", "605", src)
-    if src.startswith("//"):
-        src = "https:" + src
-    return src
+    for attr in ("src", "data-src", "data-url", "data-original"):
+        src = (el.get(attr) or "").strip()
+        if src and not src.startswith("data:"):
+            if "${" in src:
+                src = re.sub(r"\\$\\{[^}]*\\}", "605", src)
+            if src.startswith("//"):
+                src = "https:" + src
+            return src
+    return ""
 
 
 def _clean_soup_for_content(soup):
