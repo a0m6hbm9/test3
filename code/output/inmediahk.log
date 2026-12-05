@@ -121,3 +121,7 @@
 🔁 12-05 02:30:39 │ 第 1/3 次重試 https://www.inmediahk.net/rss.xml（HTTPStatusError: HTTP 403），2 秒後再試
 🔁 12-05 02:30:41 │ 第 2/3 次重試 https://www.inmediahk.net/rss.xml（HTTPStatusError: HTTP 403），4 秒後再試
 🔁 12-05 02:30:45 │ 第 3/3 次重試 https://www.inmediahk.net/rss.xml（HTTPStatusError: HTTP 403），6 秒後再試
+🚀 12-05 02:47:47 │ 香港獨立媒體網 inmediahk.net 轉載器啟動（最多 50 篇，逾時 25 秒）
+🔁 12-05 02:47:47 │ 第 1/3 次重試 https://www.inmediahk.net/rss.xml（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-05 02:47:49 │ 第 2/3 次重試 https://www.inmediahk.net/rss.xml（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-05 02:47:53 │ 第 3/3 次重試 https://www.inmediahk.net/rss.xml（HTTPStatusError: HTTP 403），6 秒後再試
