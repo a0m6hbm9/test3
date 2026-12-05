@@ -136,7 +136,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fb2c1%2Flive%2Ff7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg.webp&q=75)
 
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 
@@ -216,9 +216,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
 > 原文出處：[黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴 - BBC News 中文](https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）
 
@@ -304,7 +304,7 @@ Nvidia（輝達；英偉達）執行長黃仁勳在美國國會聽證會上，�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fb2c1%2Flive%2Ff7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg.webp&q=75)
 
 被問及是否相信與黃樂有關聯的公司Megaspeed曾向中國企業轉移晶片時，黃仁勳回答：「根據我們的調查，我們沒有發現證據顯示這些指控屬實。」
 
@@ -518,9 +518,9 @@ SpaceX表示，希望在明年發射Starmind計劃的首顆衛星。根據美國
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
 科學家衡量厄爾尼諾現象強度的主要方法之一，是監測熱帶太平洋中部和東部大片海域的海面溫度。
 
@@ -606,7 +606,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fb2c1%2Flive%2Ff7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg.webp&q=75)
 
 據當地傳媒報道，他向調查人員表示：「換作任何一名女人都可以。」
 
@@ -832,7 +832,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fb2c1%2Flive%2Ff7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fb718%2Flive%2F6f0f6c20-ee1d-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
@@ -1248,7 +1248,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fb2c1%2Flive%2Ff7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg.webp&q=75)
 
 它的大部分晶片都交由台灣晶片製造巨頭台積電生產。
 
@@ -2404,7 +2404,7 @@ BBC中文解析台灣產業、政界與社會，如何重新審視這幾年來�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fb2c1%2Flive%2Ff7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg.webp&q=75)
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2844,9 +2844,9 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
 由於與民眾往來密切，里長長期以來被視為市長、議員等候選人的重要「樁腳」。
 
@@ -3084,7 +3084,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fb2c1%2Flive%2Ff7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
 
 資訊處理能力突然下降，或許可以解釋為甚麼現在每當我需要深入思考時，都感覺像是試圖重新啟動一部從閣樓翻出來的老舊筆記型電腦。
 
@@ -3386,9 +3386,9 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
 她說：「純粹只是覺得一直吃這種藥不自然。」她現在使用保險套，並搭配生育追蹤應用程式。
 
@@ -3522,7 +3522,7 @@ NHS指出，生育追蹤應用程式——利用體溫等測量來追蹤易孕�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fb2c1%2Flive%2Ff7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg.webp&q=75)
 
 這次撞擊證明，人類有能力改變較小那顆小行星的運行軌道。
 
