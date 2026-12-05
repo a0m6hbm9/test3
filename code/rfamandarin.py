@@ -409,7 +409,9 @@ def _extract_content_html(soup):
             if not src.startswith("http"):
                 continue
             seen_srcs.add(src)
-            paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>')
+            alt_txt = re.sub(r"[\[\]]", "", (el.get("alt") or "").strip())
+            alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
+            paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>')
             continue
         text = el.get_text(" ", strip=True)
         if len(text) >= 20 and not _is_junk_text(text):
@@ -433,7 +435,9 @@ def _extract_content_html(soup):
                 if not src.startswith("http"):
                     continue
                 seen_srcs.add(src)
-                paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>')
+                alt_txt = re.sub(r"[\[\]]", "", (el.get("alt") or "").strip())
+                alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
+                paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>')
                 continue
             direct = "".join(el.find_all(string=True, recursive=False)).strip()
             direct = re.sub(r"\s+", " ", direct)
@@ -491,6 +495,25 @@ async def fetch_fulltext_html(client, url):
     return full
 
 
+def _video_thumbnail_html(soup):
+    for iframe in soup.find_all("iframe"):
+        mm = re.search(r"(?:youtube(?:-nocookie)?\.com/embed/|youtu\.be/)([\w-]{6,20})", iframe.get("src") or "")
+        if mm:
+            return '<p><img src="https://i.ytimg.com/vi/' + mm.group(1) + '/hqdefault.jpg" /></p>'
+    for script in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json_mod.loads(script.string or "")
+        except Exception:
+            continue
+        for obj in (data if isinstance(data, list) else [data]):
+            if isinstance(obj, dict) and obj.get("thumbnailUrl"):
+                tu = obj["thumbnailUrl"]
+                tu = tu[0] if isinstance(tu, list) and tu else tu
+                if isinstance(tu, str) and tu.startswith("http"):
+                    return '<p><img src="' + html_mod.escape(tu, quote=True) + '" /></p>'
+    return ""
+
+
 async def fetch_article_page(client, url):
     try:
         resp = await fetch_with_retry(client, url)
@@ -503,11 +526,14 @@ async def fetch_article_page(client, url):
     description = _og_text(soup, "og:description")
     author = _og_text(soup, "article:author")
     published = _extract_published(soup, url)
+    vt_html = "" if NO_IMAGES else _video_thumbnail_html(soup)
     body = _extract_content_html(soup)
     if not NO_IMAGES and "<img" not in body:
         og_image = _og_text(soup, "og:image")
         if og_image:
             body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
+        elif vt_html:
+            body = vt_html + body
     summary = re.sub(r"\s+", " ", description or "").strip()
     if summary and len(summary) >= 20 and not _is_junk_text(summary):
         summary_probe = re.sub(r"\s+", "", summary)[:40]
@@ -715,8 +741,9 @@ def build_markdown(items):
                     if img_src.startswith("//"):
                         img_src = "https:" + img_src
                     if img_src.startswith("http"):
+                        alt_txt = " ".join(re.sub(r"[\[\]]", "", (el.get("alt") or "").strip()).split())
                         lines.append("")
-                        lines.append("![圖片](" + img_src + ")")
+                        lines.append("![" + (alt_txt or "圖片") + "](" + img_src + ")")
                 else:
                     text = el.get_text(" ", strip=True)
                     if text and not _is_junk_text(text):
