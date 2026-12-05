@@ -4,7 +4,7 @@
 - 授權條款：歡迎重用 RFA 原創文字內容
 - 轉載條件：RFA 條款：歡迎重用原創文字，但嚴禁音訊、影片及圖片，因此本轉載只含文字；須附 RFA 指定致謝字句、原文網址，並保留文中所有超連結。
 - 公帑資助聲明：RFA 由美國國會撥款（USAGM）資助嘅非營利私營媒體，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-05 01:06 UTC
+- 產生時間：2026-12-05 02:00 UTC
 
 ## [沈晓明退居二线未满月即被查 中国政坛再震动](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/02/china-shen-xiaoming-investigation/)
 
