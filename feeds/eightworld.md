@@ -4,7 +4,7 @@
 - 授權條款：版權屬新傳媒私人有限公司（Mediacorp）
 - 轉載條件：新傳媒係新加坡政府全資擁有（淡馬錫控股）嘅媒體集團；須註明出處 8world 並附原文連結。
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-05 00:17 UTC
+- 產生時間：2026-12-05 00:35 UTC
 
 ## [The Assembly Place网站遭未经授权访问](https://www.8world.com/singapore/assembly-place-data-breach-3360791)
 
@@ -66,9 +66,9 @@ The Assembly Place Holdings今天（4日）在公司官网发布公告说，集�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -140,9 +140,9 @@ The Assembly Place Holdings今天（4日）在公司官网发布公告说，集�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -224,13 +224,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -318,9 +318,9 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -404,9 +404,9 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -492,9 +492,9 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -586,13 +586,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -656,9 +656,9 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -740,13 +740,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -824,9 +824,9 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -924,9 +924,9 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -992,13 +992,169 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
 > 原文出處：[裕廊岛致命工伤事故 职总将协助受影响工人及家属](https://www.8world.com/singapore/melvin-yong-on-jurong-island-fire-3360556)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
+
+
+---
+## [特朗普：普京预计不会出席20国集团峰会](https://www.8world.com/world/trump-says-he-not-expect-putin-to-attend-g20-summit-3360851)
+
+*2026-12-05*
+
+Set 8world as your preferred source on Google
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GXglnCRm--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F21%2Fscreenshot_2026-11-21_222552.png%3Fitok%3D8jYTzd3A&q=75)
+
+美国总统特朗普与俄罗斯总统普京。（图：路透社/Pool）
+
+特朗普表示，普京预计不会出席本月14日至15日在美国佛州举行的20国集团峰会。
+
+特朗普早前曾邀请普京出席，预计俄方将委派一名高级官员代表出席。
+
+特朗普和普京上月在中国出席亚太经合组织峰会期间会晤，但未宣布再次会面安排。
+
+Donald Trump: Putin unlikely to attend G20 summit
+
+Donald Trump said Putin is expected not to attend the G20 summit to be held in Florida, the United States, on the 14th and 15th of this month. Trump had earlier invited Putin to attend, and Russia is expected to send a senior official in his place. Trump and Putin met last month during the APEC Summit in China, but no plans for another meeting were announced.
+
+美国总统特朗普表示，俄罗斯总统普京预计不会出席这个月在美国佛罗里达州举行的20国集团峰会。
+
+峰会定于这个月14日和15日，在特朗普位于迈阿密的多拉尔高尔夫球度假村举行。特朗普早前已邀请普京出席峰会。
+
+不过，特朗普昨天（4日）回答《法新社》记者的提问时说，他相信普京不会亲自到美国出席峰会，而是委派一名高级官员代表俄方出席。
+
+特朗普和普京上个月在中国出席亚太经济合作组织峰会期间举行会晤。当时，特朗普称普京为“我的朋友”，不过，双方并没有宣布再次会晤的安排。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WB3LnpQ9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EsOH-Y-i--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7dnyKg2f--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75)
+
+Vertical Video grid list items
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a79yrumY--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385950-image.jpg%3Fitok%3DP6AjndDG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_VbNgKd3--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796393449-image.jpg%3Fitok%3DcOzFramM&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--UEP3WAhw--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796389822-image.jpg%3Fitok%3DYSPxXpDT&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kg3PLSoE--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796381437-image.jpg%3Fitok%3D9I-QTsUT&q=75)
+
+start of custom page design - end of custom page design -
+
+台湾九合一选举 美国中期选举 亚洲近距离 我董你 空中访民情 看见主播 多懂点
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OAvTh1-L--%2Fv1%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RoywPirY--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1Y7vtAuA--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--AxMTj9o5--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WJxi-74E--%2Fv1%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2Vp5fgx5--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F24%2Funtitled_design.png%3Fitok%3DbDydlyZl&q=75)
+
+印尼绿色电力报价高昂 能源贸工部：不太可能按此价格进口
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---T-siMpO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fgrab_20261204_214520_2282.jpg%3Fitok%3DucqNk2hs&q=75)
+
+本地一幼儿园因租约失效停业 人力部调查拖欠薪金事件
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WBrBLQfa--%2Fc_crop%2Ch_378%2Cw_673%2Cx_1%2Cy_87%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fscreenshot_2026-12-04_205607.png%3Fitok%3DMvixIKOf&q=75)
+
+前线追踪 | 物流业削价战 本地派送员成牺牲品
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
+
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
+植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+
+狮城有约 | 应急包不是越多越好 哪些物品最重要？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
+
+> 原文出處：[特朗普：普京预计不会出席20国集团峰会](https://www.8world.com/world/trump-says-he-not-expect-putin-to-attend-g20-summit-3360851)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
+
+
+---
+## [巴黎今年有108名学童看护人员涉性侵被停职](https://www.8world.com/world/paris-has-suspended-108-school-aides-over-suspected-sex-abuse-3360846)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---Gwmx_1u--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_073011_0.png%3Fitok%3DIxmkC9__&q=75)
+
+法国巴黎今年来有108名负责在课余时间照看学童的工作人员涉嫌性侵学童被停职。（图：美联社）
+
+法国首都巴黎今年来有281名负责在课余时间照看学童的工作人员遭停职，其中108人涉嫌性侵学童。
+
+《法新社》报道，巴黎市长格雷瓜尔（Emmanuel Gregoire）今年3月上任后，承诺正视市政府聘用的学童看护人员涉嫌虐待和性侵学童的问题，并形容这是个系统性问题。
+
+主管学校事务的巴黎副市长表示，停职人数之所以这么多，是因为当局即使发现轻微的异常迹象，也会立即将涉事人员停职。除了涉嫌性侵的108人，其余173人则涉嫌在教育和管教过程中虐待学童。
+
+格雷瓜尔宣布，为避免学童和成人单独相处，市政府正探讨安排一男一女两名工作人员共同照看学童的可行性。
+
+法国一个独立委员会估计，全国每年约有16万名儿童遭到强奸或性侵，施害者绝大多数是男性。平均每个班级就有三名学童正在或曾经遭受性侵害。
+
+巴黎当局目前正针对当地学校和托儿所涉嫌发生的不当行为，展开超过230项调查。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WB3LnpQ9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EsOH-Y-i--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7dnyKg2f--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a79yrumY--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385950-image.jpg%3Fitok%3DP6AjndDG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_VbNgKd3--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796393449-image.jpg%3Fitok%3DcOzFramM&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--UEP3WAhw--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796389822-image.jpg%3Fitok%3DYSPxXpDT&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kg3PLSoE--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796381437-image.jpg%3Fitok%3D9I-QTsUT&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OAvTh1-L--%2Fv1%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RoywPirY--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1Y7vtAuA--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--AxMTj9o5--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WJxi-74E--%2Fv1%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2Vp5fgx5--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F24%2Funtitled_design.png%3Fitok%3DbDydlyZl&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---T-siMpO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fgrab_20261204_214520_2282.jpg%3Fitok%3DucqNk2hs&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WBrBLQfa--%2Fc_crop%2Ch_378%2Cw_673%2Cx_1%2Cy_87%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fscreenshot_2026-12-04_205607.png%3Fitok%3DMvixIKOf&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
+
+> 原文出處：[巴黎今年有108名学童看护人员涉性侵被停职](https://www.8world.com/world/paris-has-suspended-108-school-aides-over-suspected-sex-abuse-3360846)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
 
 
 ---
@@ -1096,10 +1252,6 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
-
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
@@ -1170,9 +1322,9 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -1254,13 +1406,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -1300,13 +1452,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7dnyKg2f--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cbngxqCf--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-03t151440z_432656535_rc27znawxfr7_rtrmadp_3_tech-ai-usa-china.jpg%3Fitok%3DeJy5Gytq&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0r3Q6f0e--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-03t171414z_1592937089_rc2h0paddkjv_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3DVu65vSNI&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2EQLOh4E--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796365860-image.jpg%3Fitok%3DkXjANXQy&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--I9301-Ee--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fjensen.jpg%3Fitok%3DOcZgX1KK&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a79yrumY--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385950-image.jpg%3Fitok%3DP6AjndDG&q=75)
 
@@ -1339,8 +1491,6 @@ start of custom page design - end of custom page design -
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -1412,9 +1562,9 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -1482,13 +1632,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7dnyKg2f--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cbngxqCf--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-03t151440z_432656535_rc27znawxfr7_rtrmadp_3_tech-ai-usa-china.jpg%3Fitok%3DeJy5Gytq&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0r3Q6f0e--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-03t171414z_1592937089_rc2h0paddkjv_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3DVu65vSNI&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2EQLOh4E--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796365860-image.jpg%3Fitok%3DkXjANXQy&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--I9301-Ee--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fjensen.jpg%3Fitok%3DOcZgX1KK&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rfrYKdwT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F72feb1a6-f378-4bba-a4d0-9143fdf58cb5.png%3Fitok%3DnBvdhfW6&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a79yrumY--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385950-image.jpg%3Fitok%3DP6AjndDG&q=75)
 
@@ -1521,8 +1671,6 @@ start of custom page design - end of custom page design -
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -1574,9 +1722,9 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -1628,9 +1776,9 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
@@ -1702,13 +1850,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -1780,163 +1928,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
 
 > 原文出處：[尼泊尔启动泥石流遇难者遗体移交 首批13名经DNA确认为当地人](https://www.8world.com/world/nepal-makes-first-dna-matches-of-flood-victims-3360446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
-
-
----
-## [美修订法案禁售中国车 德国马赛地与美汽车工人工会表态支持](https://www.8world.com/world/mercedes-benz-uaw-back-revised-legislation-to-ban-chinese-vehicles-in-us-3360421)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Xc_2rb-D--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F99b83050-dc99-4c56-8d57-0a207474540d.png%3Fitok%3DOv5T6uo8&q=75)
-
-德国马赛地与美汽车工人工会表态支持禁售中国车。（图：路透社）
-
-美国国会达成修订法案协议，拟中国汽车在美国销售至少到2042年，德国汽车制造商马赛地（Mercedes-Benz）和美国汽车工人联合会（UAW）均表态支持，该修订法案预计将于下周交由众议院表决。
-
-路透社报道，这项获得民主、共和两党议员支持的法案，也允许美国商务部以国家安全为由，无限期延长禁令。
-
-根据报道，该法案须获得美国众议院三分之二议员支持才能通过。该法案是多年来最重要的美国汽车立法，可能实际上，将中国车辆排除在全球最赚钱的市场外。
-
-美国参议院方面，是否会以一致同意方式通过该法案仍有待观察。民主党参议员埃莉萨·斯洛特金（Elissa Slotkin）表示，据信该法案已获得100名参议员中99人的支持。共和党参议员兰德·保罗（Rand Paul）曾提出担忧，他的票是唯一一张不确定的赞成票。
-
-据报道，修订后的法案，在2029年之前，适用于中资持股达到20%或以上的汽车制造商；自2030年起将适用于中方持股15%或以上的汽车制造商。不过，商务部可针对个别汽车制造商豁免有关规定。
-
-此前的版本规定，中资持股超过15%的企业，即使在其他国家生产汽车，也不得在美国销售。
-
-马赛地目前的中资持股略低于20%，中国国有车企北京汽车集团（BAIC Group）及吉利汽车董事长李书福（Li Shu Fu），各持有马赛地近一成股权。
-
-马赛地表示全力支持新提案，并承诺法案生效后遵守所有适用法律规定。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WB3LnpQ9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EsOH-Y-i--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7dnyKg2f--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a79yrumY--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385950-image.jpg%3Fitok%3DP6AjndDG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_VbNgKd3--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796393449-image.jpg%3Fitok%3DcOzFramM&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--UEP3WAhw--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796389822-image.jpg%3Fitok%3DYSPxXpDT&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kg3PLSoE--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796381437-image.jpg%3Fitok%3D9I-QTsUT&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OAvTh1-L--%2Fv1%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RoywPirY--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1Y7vtAuA--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--AxMTj9o5--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WJxi-74E--%2Fv1%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2Vp5fgx5--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F24%2Funtitled_design.png%3Fitok%3DbDydlyZl&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---T-siMpO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fgrab_20261204_214520_2282.jpg%3Fitok%3DucqNk2hs&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WBrBLQfa--%2Fc_crop%2Ch_378%2Cw_673%2Cx_1%2Cy_87%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fscreenshot_2026-12-04_205607.png%3Fitok%3DMvixIKOf&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
-
-> 原文出處：[美修订法案禁售中国车 德国马赛地与美汽车工人工会表态支持](https://www.8world.com/world/mercedes-benz-uaw-back-revised-legislation-to-ban-chinese-vehicles-in-us-3360421)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
-
-
----
-## [俄罗斯核研究中心发生事故引发火患 五人死亡](https://www.8world.com/world/five-dead-after-incident-at-russian-nuclear-research-centre-emergencies-3360416)
-
-Set 8world as your preferred source on Google
-
-俄罗斯联邦核中心一处工业设施发生事故并引发火患，造成5人死亡。
-
-核中心称事故不涉及核材料生产，已受控制；存放可裂变材料的设施未受威胁。
-
-核中心强调事故不会威胁民众或环境，善后已完成；事故原因仍在调查。
-
-Accident and fire at Russian nuclear research centre kill five
-
-An accident at an industrial facility at the Russian Federal Nuclear Center sparked a fire, killing five people. The centre said the incident did not involve the production of nuclear materials and has been brought under control, while facilities storing fissile materials were not threatened. It stressed that the accident poses no threat to the public or the environment, and that follow-up work has been completed. The cause of the accident is still under investigation.
-
-俄罗斯一座核研究中心发生事故并引发火患，造成五人死亡。《路透社》报道，当地紧急情况部门表示，发生事故的是位于莫斯科东南约480公里、萨罗夫市（Sarov）附近的俄罗斯联邦核中心（The Russian Federal Nuclear Centre）。核中心发表声明说，事故发生在一个不涉及核材料生产的工业设施，导致工作人员伤亡。目前，事故已受到控制，存放可裂变材料的设施没有受到威胁，也不存在事故再次发生的可能性。核中心也强调，事故不会对民众或环境构成威胁，善后工作已完成。萨罗夫市是一座对外封闭的保密城市，也是俄罗斯核武器研究和开发的主要中心。当地紧急情况部门表示，事故原因仍在调查中。
-
-nuclear research facility
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WB3LnpQ9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EsOH-Y-i--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7dnyKg2f--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75)
-
-Vertical Video grid list items
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a79yrumY--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385950-image.jpg%3Fitok%3DP6AjndDG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_VbNgKd3--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796393449-image.jpg%3Fitok%3DcOzFramM&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--UEP3WAhw--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796389822-image.jpg%3Fitok%3DYSPxXpDT&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kg3PLSoE--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796381437-image.jpg%3Fitok%3D9I-QTsUT&q=75)
-
-start of custom page design - end of custom page design -
-
-台湾九合一选举 美国中期选举 亚洲近距离 我董你 空中访民情 看见主播 多懂点
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OAvTh1-L--%2Fv1%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RoywPirY--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F29%2F261029-usme-us-midterms-election-800x275.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1Y7vtAuA--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--AxMTj9o5--%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WJxi-74E--%2Fv1%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i3DuUUe0--%2Fv1%2F8world%2Fimages%2F2026%2F09%2F01%2F260901-psti-banner-presenter-insights-v4.gif&q=1)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2Vp5fgx5--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F24%2Funtitled_design.png%3Fitok%3DbDydlyZl&q=75)
-
-印尼绿色电力报价高昂 能源贸工部：不太可能按此价格进口
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---T-siMpO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fgrab_20261204_214520_2282.jpg%3Fitok%3DucqNk2hs&q=75)
-
-本地一幼儿园因租约失效停业 人力部调查拖欠薪金事件
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WBrBLQfa--%2Fc_crop%2Ch_378%2Cw_673%2Cx_1%2Cy_87%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fscreenshot_2026-12-04_205607.png%3Fitok%3DMvixIKOf&q=75)
-
-前线追踪 | 物流业削价战 本地派送员成牺牲品
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
-
-植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
-
-狮城有约 | 应急包不是越多越好 哪些物品最重要？
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H5ZGPOIO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_HS_seg1_thumb.jpg%3Fitok%3DaETorQWj&q=75)
-
-> 原文出處：[俄罗斯核研究中心发生事故引发火患 五人死亡](https://www.8world.com/world/five-dead-after-incident-at-russian-nuclear-research-centre-emergencies-3360416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
 
 
 ---
@@ -2004,13 +2002,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2021,6 +2019,8 @@ start of custom page design - end of custom page design -
 
 ---
 ## [亚洲冠军杯二级足球联赛 狮城水手队晋级16强](https://www.8world.com/sports/afc-champions-3359876)
+
+*2026-12-03*
 
 Set 8world as your preferred source on Google
 
@@ -2090,13 +2090,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2182,13 +2182,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2262,13 +2262,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2350,13 +2350,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2432,13 +2432,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2518,13 +2518,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2590,13 +2590,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2668,13 +2668,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2742,13 +2742,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2822,13 +2822,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2902,13 +2902,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ufTz-zKT--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796388909-image.jpg%3Fitok%3D4gogiy_y&q=75)
 
+黄仁勋将再赴国会供证 出席众议院情报委员会闭门听证会
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kFPvrx6L--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_nvidia_jensen_huang.jpg%3Fitok%3DcqUKbAqY&q=75)
+
 植物园开启“夜游模式” 绚丽灯光秀及沉浸式夜间步道登场
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DBMBTmAR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fezgif.com-gif-maker_2.gif%3Fitok%3DZaQKdgf4&q=40)
-
-【一文看懂】美股将推23小时交易制 亚洲投资者白天也能买卖
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BK55osa9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fweb_6.png%3Fitok%3D_NMvvLj_&q=75)
 
 狮城有约 | 应急包不是越多越好 哪些物品最重要？
 
@@ -2918,33 +2918,47 @@ start of custom page design - end of custom page design -
 
 
 ---
-## [5566彭小刀夺“亚洲娱乐主持人大奖” 王仁甫狂贺：我的兄弟，我骄傲](https://www.8world.com/e-news/asian-academy-creative-awards-rio-peng-3359991)
+## [BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/jk-zone/bts-pop-up-arirang-3360856)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1uWSsL8j--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PYvxs91Z--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3D9pBP3cTQ&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Y7rzENNk--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
 
-（综合讯）5566出身的彭小刀，这回替台湾抱回一座亚洲大奖。昨天（3日）从本地传回好消息，他凭借客家电视台跨国实境节目《细细山路私密达》，在 2026亚洲影艺创意大奖（AACA）颁奖典礼 上，从各国入围者中脱颖而出，拿下“最佳娱乐节目主持人”总决赛大奖。昔日团员王仁甫得知喜讯后，第一时间在FB分享得奖画面，激动直呼：“开心到合不拢嘴！”
+韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
 
-王仁甫公开的照片里，彭小刀身穿黑色西装，手捧金色奖杯站在舞台上，另一张得奖卡片则清楚印有他的英文名字、节目名称及台湾代表字样，喜悦之情溢于言表。
+率先登场的是“BTS POP-UP: ARIRANG”旗舰快闪店，于今天（4日）起至12月31日，在国家美术馆的最高法院露台举行，每天10am至7pm开放。
 
-其实彭小刀今年10月就已获得该奖项台湾区优胜，取得代表台湾角逐亚洲区总决赛的资格，如今再下一城，成功拿下亚洲区最高荣誉，不只肯定了他的主持功力，也让台湾影视作品在国际舞台再添一笔。
+快闪店以BTS全新专辑“ARIRANG”为主题，除了设有沉浸式视觉展示及拍照打卡空间，也汇集多款官方演唱会周边、专辑及特色商品，让“ARMY”（粉丝昵称）尽情选购心仪的收藏品！
 
-得知昔日战友获得国际大奖，王仁甫难掩兴奋，在FB激动写下：“我的兄弟，我骄傲！小刀，你太强了！亚洲娱乐主持人！”还一连打出多个“哈”字，笑称自己：“开心到合不拢嘴啊！”字里行间满是对彭小刀的骄傲与祝福，也让5566昔日兄弟情再度引发关注。
+快闪店售卖的周边商品种类相当丰富，包括印有BTS成员肖像的T恤、海报、连帽卫衣、球衣、帽子、肩背包、手提袋、钥匙圈、卡套及发饰等，满足粉丝的日常穿搭需求。
 
-从男团舞台到实境节目主持，再到2026 亚洲影艺创意大奖 的颁奖台，彭小刀这一路走得不算快，但走得够远。
+除了服饰，现场也推出不少实用又具收藏价值的生活用品，包括马克杯、毛毯、拖鞋、抱枕、镜子、香薰蜡烛、台灯、折扇及筷子等，让粉丝将BTS元素融入日常生活。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lGastYoL--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_aaca_asian_academy_creative_awards.jpg%3Fitok%3Dc0OqGB6U&q=75)
+ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官方应援棒，还有应援棒造型钥匙圈、装饰配件和专用收纳袋等，让粉丝进一步丰富自己的应援装备。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--mmlXGhDS--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ent_jerryyan_xukai.jpg%3Fitok%3DztjvbkH9&q=75)
+专辑方面，现场也有BTS第5张专辑“ARIRANG”的多个版本，包括Weverse Albums版、Rooted in Music版、Rooted in Korea版、Living Legend版，以及标准黑胶唱片和豪华黑胶唱片版本，供粉丝选购收藏。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fVVAfzHK--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F01%2F20261001_ent_the_violinist_01.jpg%3Fitok%3DjFGt4PFh&q=75)
+从最新专辑、服饰配件到居家用品，各式周边应有尽有，绝对让ARMY逛得过瘾！
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--W6EbH3uE--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F30%2F20260930_ent_asian-academy-creative-awards-1.jpg%3Fitok%3DqJggpgQb&q=75)
+详情可浏览： weverse.io/bts/notice/41295
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GMBQV-XW--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02.jpeg%3Fitok%3DbRrkT0pl&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hLxdE50n--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--c20pkvXy--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_-1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2F20261112_ls_bts-the-city-arirang-singapore-sentosa_01.jpeg%3Fitok%3D0I_ML3Q9&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1ahF6atX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_q_RAsmr--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zB2lkZ-f--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
 
@@ -2952,13 +2966,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
 
@@ -2972,17 +2986,91 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BWD-MhLt--%2Fc_crop%2Ch_907%2Cw_1613%2Cx_1%2Cy_146%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-kam-heong-turkey.jpg%3Fitok%3DYMQgOMEo&q=75)
 
-> 原文出處：[5566彭小刀夺“亚洲娱乐主持人大奖” 王仁甫狂贺：我的兄弟，我骄傲](https://www.8world.com/e-news/asian-academy-creative-awards-rio-peng-3359991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
+> 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/jk-zone/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
+
+
+---
+## [周益如挑战动作戏从零开始 获导演赞“真正的武打明星”](https://www.8world.com/movies-shows/zhou-yiru-takes-on-action-scenes-from-scratch-in-upcoming-drama-3360101)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Ys5EuGdZ--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--giT5ozXu--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DpUqvK1X6&q=75)
+
+从未接受过系统的武打训练，到被导演称赞为“真正的武打明星”，演员周益如在新剧《烟雨神游记》中迎来演艺生涯的一大挑战。为了诠释剧中角色，她不仅要克服动作戏的难度，还经历了长达9个月的拍摄过程。虽然过程充满挑战，但导演和前辈演员的鼓励，也让她逐渐建立自信。
+
+周益如日前来新参与亚洲电视论坛与市场（Asia TV Forum & Market，简称ATF），并接受vibes的访问。她在新剧《烟》中饰演“令狐羽”和“小白”，谈及角色与自己的相似之处，她认为两者都有纯真、善良的一面，也同样富有正义感：“我总会对一些人很有共情心，包括很希望世界和平、世界变得更好。”她坦言，这份对他人的同理心，让自己更容易理解角色。
+
+由于该剧采用单元故事的形式，每个故事都有不同的主题和内核。周益如透露，阅读剧本时，每个单元都让她有耳目一新的感觉。
+
+该剧拍摄历时9个月，剧组经历严寒与酷暑。周益如坦言漫长的拍摄过程让每个季节都在她脑海中留下深刻印象。
+
+谈及拍摄过程中最大的困难，周益如毫不犹豫地提到动作戏。她坦言过去没有接受过系统性的武打或吊威亚训练，仅有一点舞蹈基础，因此几乎每天都在面对新的挑战。虽然自己并不特别恐高，第一次被吊上半空时甚至感到兴奋，但真正开始拍摄后，才发现动作戏远比想象中困难。
+
+她回忆：“真的在上面只靠两根绳子吊着，你还需要完成很多需要核心发力的动作时，才会觉得动作戏也是另外一个门道。”经过不断练习，她的努力终于获得肯定。周益如开心分享，导演后来对她说“现在你是真正的武打明星了”，这句话让她深受鼓舞，也觉得自己的付出终于得到了回报。
+
+除了动作戏，担纲重要角色也曾让周益如感到压力。最初拿到剧本时，她曾担心自己无法胜任。但她后来告诉自己，既然导演和制作团队选择了她，必然是看见了她身上的闪光点。
+
+而在拍摄期间，她也经常向杨志刚及导演巨兴茂寻求意见，反复确认自己的表演是否合适。所幸前辈们总是不吝给予鼓励，让她逐渐放下顾虑，“到后面慢慢地，我觉得真的是让我自己更敢去释放自己”。
+
+至于与年轻演员合作，她认为同龄人看待世界的角度相近，讨论角色时也容易达成共识，因此默契往往自然形成。
+
+这次来到新加坡，也是周益如第2次到访狮城。她回忆小时候曾为了参加舞蹈比赛来到新加坡，对鱼尾狮公园和环球影城仍有印象，但其他记忆已逐渐模糊。
+
+再次到访，她最期待的不是安排满满的观光行程，而是来一场不做攻略，单纯用双脚探索这座花园城市，感受新加坡的独特魅力的city walk，“我感觉走到路上，每一处都是景点”。
+
+《烟雨神游记》预计2027年，iQIYI播出。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--e-JPoEvI--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_zhang-ruonan-atf_01_0.jpg%3Fitok%3DU7t2W08o&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vbCYl1eq--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_157%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_atf-mediacorp-coproduction-pitch_01.jpg%3Fitok%3DizfZ2HxZ&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uCeICASr--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F1000104653.jpg%3Fitok%3DdbFNlwb6&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--jTWOESKG--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_274%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F1000104574.jpg%3Fitok%3Dzs5l9Hs7&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0ogKMUPd--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZaFQMhSC--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Qf5giz2O--%2Fc_crop%2Ch_1561%2Cw_2776%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_01.jpg%3Fitok%3DTJnk6quw&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--k-ixq3f6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-12.jpg%3Fitok%3DBnKlryKk&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BWD-MhLt--%2Fc_crop%2Ch_907%2Cw_1613%2Cx_1%2Cy_146%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-kam-heong-turkey.jpg%3Fitok%3DYMQgOMEo&q=75)
+
+> 原文出處：[周益如挑战动作戏从零开始 获导演赞“真正的武打明星”](https://www.8world.com/movies-shows/zhou-yiru-takes-on-action-scenes-from-scratch-in-upcoming-drama-3360101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
 
 
 ---
 ## [新加坡动漫展登场！漫画大师Frank Miller领衔助阵](https://www.8world.com/travel/singapore-comic-con-2026-3359831)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xnamAiGJ--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3DXKeDGzoK&q=75)
 
@@ -3012,13 +3100,13 @@ start of custom page design - end of custom page design -
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
 
@@ -3036,67 +3124,13 @@ start of custom page design - end of custom page design -
 
 
 ---
-## [“他有保镖护体，没吃过我受的苦” Coldplay偷情女主管谈黄仁勋风波：科技圈双重标准](https://www.8world.com/e-news/coldplay-kiss-cam-exec-kristin-cabot-says-jensen-huang-shouldve-done-the-3359926)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XCH3F9Ua--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DPAa1HxfB&q=75)
-
-（综合讯）在Coldplay演唱会上因为 “Kiss Cam”大银幕直播偷情 、丢掉饭碗的软体公司Astronomer前人资长Kristin Cabot，这回把炮口对准了NVIDIA执行长黄仁勋。前天（2日）她登上CNN节目“OutFront”，接受主持人Erin Burnett专访，针对黄仁勋在爆出多起婚外情传闻后仍重返辉达执行长一职，表达强烈不满，直言他早该知所进退、“比照办理”离开执行长职位。
-
-Kristin Cabot说得很直白，黄仁勋在丑闻延烧期间应该主动退位并彻底离开公司，“如果他当初能直接做出正确的决定，那该有多好。”她进一步点出职场上的性别与权力双重标准，推测卷入风波的NVIDIA高层绯闻对象Kimberly Powell，恐怕是被公司以“模糊焦点”为由劝说休假避风头；反观身为执行长的黄仁勋，回归公司时却受到热烈欢迎。Kristin Cabot感叹，这与她2025年和Astronomer时任执行长Andy Byron在Coldplay演唱会大银幕上亲密互动被抓包后的处境，如出一辙。
-
-回顾2025年引爆全球热议的 “Coldplay演唱会偷情事件” ，Kristin Cabot除了 丢掉人资长职务，私生活也备受冲击 。她在节目中忍不住大吐苦水，直言黄仁勋根本不需要经历她当年承受的痛苦，因为身价千亿的他身边随时有专业保镳护体；反观自己当时却得独自应付大批酸民与疑似跟踪狂的骚扰。
-
-不过，走过风波的Kristin Cabot也在访谈尾声展现过来人姿态，表示随着丑闻逐渐平息、新闻热度转移到下一个焦点，一切终究会慢慢好转。同一场风波，一边是保全护体、热烈欢迎，一边是独自挨骂、丢掉工作，她这番话，说的其实不只是黄仁勋。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KH-AytPj--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F12%2F19%2F20251219_ent_kristin-cabot-coldplay_01.jpg%3Fitok%3DZsd0gBRl&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EzvXpmfA--%2Fc_crop%2Ch_281%2Cw_500%2Cx_0%2Cy_39%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F09%2F10%2F20250910_ent_coldplay-ceo_01_0.gif%3Fitok%3D489Iw9jY&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xE1bBsu2--%2Fc_crop%2Ch_777%2Cw_1381%2Cx_9%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F30%2F20250730_ent_andy-byron-kristin-cabot_01.png%3Fitok%3DY4wNeqJ3&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0ogKMUPd--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZaFQMhSC--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Qf5giz2O--%2Fc_crop%2Ch_1561%2Cw_2776%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_01.jpg%3Fitok%3DTJnk6quw&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--k-ixq3f6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-12.jpg%3Fitok%3DBnKlryKk&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BWD-MhLt--%2Fc_crop%2Ch_907%2Cw_1613%2Cx_1%2Cy_146%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-kam-heong-turkey.jpg%3Fitok%3DYMQgOMEo&q=75)
-
-> 原文出處：[“他有保镖护体，没吃过我受的苦” Coldplay偷情女主管谈黄仁勋风波：科技圈双重标准](https://www.8world.com/e-news/coldplay-kiss-cam-exec-kristin-cabot-says-jensen-huang-shouldve-done-the-3359926)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
-
-
----
 ## [这颜色也太疗愈！Pantone 2027年度色出炉 “Aqua Splash”回应数位时代对平静的渴望](https://www.8world.com/beauty-fashion/aqua-splash-is-pantones-2027-colour-of-the-year-3359931)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GXTTE9yr--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_pantone-1.jpg%3Fitok%3DM30DClja&q=75)
 
@@ -3118,13 +3152,13 @@ Kristin Cabot说得很直白，黄仁勋在丑闻延烧期间应该主动退位�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
 
@@ -3144,17 +3178,17 @@ Kristin Cabot说得很直白，黄仁勋在丑闻延烧期间应该主动退位�
 ---
 ## [隔6年终于上映！吴孟达遗作《骗我一辈子》定档跨年](https://www.8world.com/e-news/richard-ng-3359971)
 
-5566彭小刀夺“亚洲娱乐主持人大奖” 王仁甫狂贺：我的兄弟，我骄傲
+BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+周益如挑战动作戏从零开始 获导演赞“真正的武打明星”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 新加坡动漫展登场！漫画大师Frank Miller领衔助阵
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-“他有保镖护体，没吃过我受的苦” Coldplay偷情女主管谈黄仁勋风波：科技圈双重标准
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
 
 Set 8world as your preferred source on Google
 
@@ -3208,13 +3242,13 @@ Ng died in Hong Kong on Feb 27, 2021 at the age of 70 after his liver cancer wor
 
 Vertical Video grid list items
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 start of custom page design - <div class="art-feat"> <div class="custom-banner-img" style="width: 100%; display: block;"> <a href="https://vibes.8world.com/why-so-serious-podcast" target="_blank" style="border: 0; text-decoration: none;"> <img src="https://dam.mediacorp.sg/image/upload/s--0ogKMUPd--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?itok=nA_UJXXs" style="width: 100%; height: auto;" alt=""/> </a> </div> </div>
 
@@ -3242,11 +3276,11 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 ---
 ## [男的能开后宫、女的不能？红果短剧下架“女尊题材”短剧 网炸锅：双重标准](https://www.8world.com/e-news/hongguo-short-drama-3359956)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RilKPFBh--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_hongguo-short-drama-2.jpg%3Fitok%3DohJ-00eg&q=75)
 
@@ -3272,13 +3306,13 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
 
@@ -3296,87 +3330,13 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 
 ---
-## [周益如挑战动作戏从零开始 获导演赞“真正的武打明星”](https://www.8world.com/movies-shows/zhou-yiru-takes-on-action-scenes-from-scratch-in-upcoming-drama-3360101)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Ys5EuGdZ--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--giT5ozXu--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DpUqvK1X6&q=75)
-
-从未接受过系统的武打训练，到被导演称赞为“真正的武打明星”，演员周益如在新剧《烟雨神游记》中迎来演艺生涯的一大挑战。为了诠释剧中角色，她不仅要克服动作戏的难度，还经历了长达9个月的拍摄过程。虽然过程充满挑战，但导演和前辈演员的鼓励，也让她逐渐建立自信。
-
-周益如日前来新参与亚洲电视论坛与市场（Asia TV Forum & Market，简称ATF），并接受vibes的访问。她在新剧《烟》中饰演“令狐羽”和“小白”，谈及角色与自己的相似之处，她认为两者都有纯真、善良的一面，也同样富有正义感：“我总会对一些人很有共情心，包括很希望世界和平、世界变得更好。”她坦言，这份对他人的同理心，让自己更容易理解角色。
-
-由于该剧采用单元故事的形式，每个故事都有不同的主题和内核。周益如透露，阅读剧本时，每个单元都让她有耳目一新的感觉。
-
-该剧拍摄历时9个月，剧组经历严寒与酷暑。周益如坦言漫长的拍摄过程让每个季节都在她脑海中留下深刻印象。
-
-谈及拍摄过程中最大的困难，周益如毫不犹豫地提到动作戏。她坦言过去没有接受过系统性的武打或吊威亚训练，仅有一点舞蹈基础，因此几乎每天都在面对新的挑战。虽然自己并不特别恐高，第一次被吊上半空时甚至感到兴奋，但真正开始拍摄后，才发现动作戏远比想象中困难。
-
-她回忆：“真的在上面只靠两根绳子吊着，你还需要完成很多需要核心发力的动作时，才会觉得动作戏也是另外一个门道。”经过不断练习，她的努力终于获得肯定。周益如开心分享，导演后来对她说“现在你是真正的武打明星了”，这句话让她深受鼓舞，也觉得自己的付出终于得到了回报。
-
-除了动作戏，担纲重要角色也曾让周益如感到压力。最初拿到剧本时，她曾担心自己无法胜任。但她后来告诉自己，既然导演和制作团队选择了她，必然是看见了她身上的闪光点。
-
-而在拍摄期间，她也经常向杨志刚及导演巨兴茂寻求意见，反复确认自己的表演是否合适。所幸前辈们总是不吝给予鼓励，让她逐渐放下顾虑，“到后面慢慢地，我觉得真的是让我自己更敢去释放自己”。
-
-至于与年轻演员合作，她认为同龄人看待世界的角度相近，讨论角色时也容易达成共识，因此默契往往自然形成。
-
-这次来到新加坡，也是周益如第2次到访狮城。她回忆小时候曾为了参加舞蹈比赛来到新加坡，对鱼尾狮公园和环球影城仍有印象，但其他记忆已逐渐模糊。
-
-再次到访，她最期待的不是安排满满的观光行程，而是来一场不做攻略，单纯用双脚探索这座花园城市，感受新加坡的独特魅力的city walk，“我感觉走到路上，每一处都是景点”。
-
-《烟雨神游记》预计2027年，iQIYI播出。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--e-JPoEvI--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_zhang-ruonan-atf_01_0.jpg%3Fitok%3DU7t2W08o&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vbCYl1eq--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_157%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_atf-mediacorp-coproduction-pitch_01.jpg%3Fitok%3DizfZ2HxZ&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uCeICASr--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F1000104653.jpg%3Fitok%3DdbFNlwb6&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--jTWOESKG--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_274%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F1000104574.jpg%3Fitok%3Dzs5l9Hs7&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0ogKMUPd--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZaFQMhSC--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Qf5giz2O--%2Fc_crop%2Ch_1561%2Cw_2776%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_01.jpg%3Fitok%3DTJnk6quw&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--k-ixq3f6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-12.jpg%3Fitok%3DBnKlryKk&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BWD-MhLt--%2Fc_crop%2Ch_907%2Cw_1613%2Cx_1%2Cy_146%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-kam-heong-turkey.jpg%3Fitok%3DYMQgOMEo&q=75)
-
-> 原文出處：[周益如挑战动作戏从零开始 获导演赞“真正的武打明星”](https://www.8world.com/movies-shows/zhou-yiru-takes-on-action-scenes-from-scratch-in-upcoming-drama-3360101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
-
-
----
 ## [一家人气新餐厅开张了，你会……](https://www.8world.com/life/quiz-will-you-queue-for-a-newly-open-restaurant-3360766)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xO80Vojx--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
@@ -3420,13 +3380,13 @@ B. 果断转身离开！才不会把宝贵的时间耗在排队上，等热潮�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
 
@@ -3446,17 +3406,17 @@ B. 果断转身离开！才不会把宝贵的时间耗在排队上，等热潮�
 ---
 ## [“微博文化交流之夜”再公布新一轮嘉宾！刘雨昕、孙政、尤长靖等人加盟](https://www.8world.com/e-news/weibo-cultural-communication-night-2026-3360511)
 
-5566彭小刀夺“亚洲娱乐主持人大奖” 王仁甫狂贺：我的兄弟，我骄傲
+BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+周益如挑战动作戏从零开始 获导演赞“真正的武打明星”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 新加坡动漫展登场！漫画大师Frank Miller领衔助阵
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-“他有保镖护体，没吃过我受的苦” Coldplay偷情女主管谈黄仁勋风波：科技圈双重标准
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EHgByqLS--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
 
@@ -3514,13 +3474,13 @@ Weibo Cultural Communication Night 2026
 
 Vertical Video grid list items
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 start of custom page design - <div class="art-feat"> <div class="custom-banner-img" style="width: 100%; display: block;"> <a href="https://vibes.8world.com/why-so-serious-podcast" target="_blank" style="border: 0; text-decoration: none;"> <img src="https://dam.mediacorp.sg/image/upload/s--0ogKMUPd--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?itok=nA_UJXXs" style="width: 100%; height: auto;" alt=""/> </a> </div> </div>
 
@@ -3548,11 +3508,11 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 ---
 ## [网红太嚣张？流量给的底气，分分钟可能被现实收回](https://www.8world.com/life/influencer-arrogance-fame-can-fade-overnight-3360501)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xO80Vojx--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
@@ -3594,13 +3554,13 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
 
@@ -3620,11 +3580,11 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 ---
 ## [每天5罐可乐、偏爱高糖高盐快餐 Warren Buffett的长寿秘诀是什么？](https://www.8world.com/bodysos/what-is-warren-buffetts-secret-to-longevity-3360481)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ePiOXUrH--%2Fc_crop%2Ch_708%2Cw_1260%2Cx_0%2Cy_11%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_bodysos_what-is-warren-buffetts-secret-to-longevity_01.jpeg%3Fitok%3DoVX2lIQQ&q=75)
 
@@ -3674,13 +3634,13 @@ Warren Buffett的故事告诉我们：他是“尽管这样吃依然长寿”，
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
 
@@ -3700,11 +3660,11 @@ Warren Buffett的故事告诉我们：他是“尽管这样吃依然长寿”，
 ---
 ## [海南宝剩余三间餐馆全关？樟宜机场过境区咖啡吐司店照常营业](https://www.8world.com/food/the-hainan-story-closes-remaining-restaurants-3360371)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EHgByqLS--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
 
@@ -3724,13 +3684,13 @@ Warren Buffett的故事告诉我们：他是“尽管这样吃依然长寿”，
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
 
@@ -3750,11 +3710,11 @@ Warren Buffett的故事告诉我们：他是“尽管这样吃依然长寿”，
 ---
 ## [草根书室2027年8月31日熄灯 12年独立书店旅程走到终点](https://www.8world.com/arts-culture/grassroots-book-room-3360341)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--973Bszq7--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2Fgrassroot.jpg%3Fitok%3DVLhcQMh3&q=75)
 
@@ -3776,13 +3736,13 @@ Warren Buffett的故事告诉我们：他是“尽管这样吃依然长寿”，
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
 
@@ -3802,11 +3762,11 @@ Warren Buffett的故事告诉我们：他是“尽管这样吃依然长寿”，
 ---
 ## [蔡天凤分尸案裁决！前夫、大伯、前家翁三父子谋杀罪成立 庭内家属与警员激动落泪](https://www.8world.com/e-news/abby-choi-3360201)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--q_inKfV9--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_asian-academy-creative-awards-rio-peng-1.jpg%3Fitok%3DrVQVnWZK&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fuNQ4ub1--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_coldplay-1.jpg%3Fitok%3DiCOCj7mi&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--m_HEH3mw--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_abby-choi-1.jpg%3Fitok%3DfG5WF-GB&q=75)
 
@@ -3836,13 +3796,13 @@ Warren Buffett的故事告诉我们：他是“尽管这样吃依然长寿”，
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yRSkzr8I--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796366124-image.jpg%3Fitok%3Dk73Jkspm&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
 
@@ -3857,3 +3817,57 @@ Warren Buffett的故事告诉我们：他是“尽管这样吃依然长寿”，
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BWD-MhLt--%2Fc_crop%2Ch_907%2Cw_1613%2Cx_1%2Cy_146%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-kam-heong-turkey.jpg%3Fitok%3DYMQgOMEo&q=75)
 
 > 原文出處：[蔡天凤分尸案裁决！前夫、大伯、前家翁三父子谋杀罪成立 庭内家属与警员激动落泪](https://www.8world.com/e-news/abby-choi-3360201)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
+
+
+---
+## [新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0qz1LlEz--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RzEMMMqw--%2Fc_crop%2Ch_1165%2Cw_2071%2Cx_6%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_sgcc_01.png%3Fitok%3D6Ef9TcPG&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Qf5giz2O--%2Fc_crop%2Ch_1561%2Cw_2776%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_01.jpg%3Fitok%3DTJnk6quw&q=75)
+
+在动作喜剧电影续集“Violent Night 2”中， David Harbour 再度饰演圣诞老人，在圣诞节火爆性十足的全新篇章中火力全开、大搞破坏。
+
+电影由Tommy Wirkola执导，演员阵容包括David Harbour、Kristen Bell、Jared Harris、Joe Pantoliano、Maxwell Friedman、Daniela Melchior及Andrew Bachelor。
+
+剧情叙述当圣诞老人逐渐遗忘圣诞节的真正意义，却意外走进一座急需帮助的购物中心社区，面对冷血黑帮老大威胁商家，失去魔法力量且时间紧迫的他，必须重新找回对人性善良的信念，并向连坏蛋都避之唯恐不及的神秘救兵“圣诞老人太太”求救。
+
+这回圣诞老人不仅失去魔法力量、受困购物中心迎战冷血黑帮，制作团队更将圣诞花环与拐杖糖全变成致命武器，甚至邀来Kristen Bell饰演连恶徒都避之唯恐不及的“圣诞老太太”。
+
+制作团队透露，圣诞节提供了极其丰富的暴力美学灵感，就连日常随处可见的圣诞花环都能用来勒住敌人、甜美的拐杖糖也能化身致命武器，在片中展现出人意料的打斗效果。
+
+导演Tommy Wirkola也表示，本集刻意将场景设定在拥有手扶梯、多层空间与各式店面的购物中心，让环境本身直接参与动作设计。
+
+制作团队甚至不避讳角色受伤、武器遗失或受困狭窄空间等限制，刻意营造出如同“手指被车门夹到”般人人都能感同身受的真实疼痛感，让每一场对决都更具视觉冲击。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OpBFz9uk--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_02.jpg%3Fitok%3DatDv-PmT&q=35)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rkRSdV8u--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796363120-image.jpg%3Fitok%3DiyA76CLO&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---0alRYkb--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796385018-image.jpg%3Fitok%3DAfDELZZh&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GFI32b6U--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796370323-image.jpg%3Fitok%3DdE3HuwX2&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0ogKMUPd--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZaFQMhSC--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--k-ixq3f6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-12.jpg%3Fitok%3DBnKlryKk&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BWD-MhLt--%2Fc_crop%2Ch_907%2Cw_1613%2Cx_1%2Cy_146%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-kam-heong-turkey.jpg%3Fitok%3DYMQgOMEo&q=75)
+
+> 原文出處：[新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）
