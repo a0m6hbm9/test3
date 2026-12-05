@@ -4,7 +4,7 @@
 - 授權條款：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
 - 轉載條件：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 13:38 UTC
+- 最新文章時間：2026-12-05 13:56 UTC
 
 ## [Evening News on TV32 - Dec 5](https://news.rthk.hk/rthk/en/component/k2/1880437-20261205.htm)
 
@@ -30,7 +30,7 @@ Senior Citizen Card era to end as JoyYou comes of age
 
 2026-12-05 HKT 18:59
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880432_1_L_20261205180149.jpg&q=75)
+![The JoyYou Card is gaining wider merchant participation with its numbers hitting 2.72 million. Photo courtesy of Octopus Hong Kong](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880432_1_L_20261205180149.jpg&q=75)
 
 The JoyYou Card is gaining wider merchant participation with its numbers hitting 2.72 million. Photo courtesy of Octopus Hong Kong
 
@@ -48,7 +48,7 @@ Tianwen-2 collects sample from Earth-circling asteroid
 
 2026-12-05 HKT 18:23
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880429_1_L_20261205173743.jpg&q=75)
+![The Tianwen-2 probe landed and collected samples from asteroid 2016HO3. Photo courtesy of Xinhua](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880429_1_L_20261205173743.jpg&q=75)
 
 The Tianwen-2 probe landed and collected samples from asteroid 2016HO3. Photo courtesy of Xinhua
 
@@ -64,7 +64,7 @@ China's Tianwen-2 probe carried out its first sampling operation on asteroid 201
 
 2026-12-05 HKT 17:26
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880421_1_L_20261205160818.jpg&q=75)
+![The Hong Kong Institute of Certified Public Accountants says it is investigating the full scope of the data breach. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880421_1_L_20261205160818.jpg&q=75)
 
 The Hong Kong Institute of Certified Public Accountants says it is investigating the full scope of the data breach. File photo: RTHK
 
@@ -80,7 +80,7 @@ Multiple killed in Pakistan mine hostage standoff
 
 2026-12-05 HKT 16:51
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880423_1_L_20261205163440.jpg&q=75)
+![Prime Minister Shehbaz Sharif says security forces have been directed 'to ensure the safety of all abductees'. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880423_1_L_20261205163440.jpg&q=75)
 
 Prime Minister Shehbaz Sharif says security forces have been directed 'to ensure the safety of all abductees'. File photo: Reuters
 
@@ -96,7 +96,7 @@ Niemann four clear at Aus Open as McIlroy slips behind
 
 2026-12-05 HKT 16:35
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880424_1_L_20261205163525.jpg&q=75)
+![Rory McIlroy hits out of a bunker during the third round of the Australian Open. Photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880424_1_L_20261205163525.jpg&q=75)
 
 Rory McIlroy hits out of a bunker during the third round of the Australian Open. Photo: AFP
 
@@ -112,7 +112,7 @@ Students get aid pledge as mainland uni options boom
 
 2026-12-05 HKT 16:17
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880410_1_L_20261205124226.jpg&q=75)
+![Christine Choi says the number of mainland participating institutions has grown from 60 to 169 in the coming academic year. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880410_1_L_20261205124226.jpg&q=75)
 
 Christine Choi says the number of mainland participating institutions has grown from 60 to 169 in the coming academic year. Photo: RTHK
 
@@ -130,7 +130,7 @@ Game on for sports dispute resolution pilot
 
 2026-12-05 HKT 15:26
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880417_1_L_20261205142833.jpg&q=75)
+![Horace Cheung says the Pilot Scheme on Sports Dispute Resolution has settled four cases already. Photo courtesy of Commercial Radio](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880417_1_L_20261205142833.jpg&q=75)
 
 Horace Cheung says the Pilot Scheme on Sports Dispute Resolution has settled four cases already. Photo courtesy of Commercial Radio
 
@@ -146,7 +146,7 @@ Trump picks UN envoy to be White House press secretary
 
 2026-12-05 HKT 15:03
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880411_1_L_20261205124619.jpg&q=75)
+![Mike Waltz and wife Julia Nesheiwat react during a keynote address by Donald Trump at the defence forum. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880411_1_L_20261205124619.jpg&q=75)
 
 Mike Waltz and wife Julia Nesheiwat react during a keynote address by Donald Trump at the defence forum. Photo: Reuters
 
@@ -162,7 +162,7 @@ Completion of bypass 'to bring momentum to economy'
 
 2026-12-05 HKT 12:57
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880400_1_L_20261205103507.jpg&q=75)
+![Paul Chan says Route 6 will divert traffic from other major trunk roads in Kowloon, easing road congestion. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880400_1_L_20261205103507.jpg&q=75)
 
 Paul Chan says Route 6 will divert traffic from other major trunk roads in Kowloon, easing road congestion. Photo: RTHK
 
@@ -180,7 +180,7 @@ US pilot rescued after F-16 jet crashes in Hormuz
 
 2026-12-05 HKT 12:11
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880404_1_L_20261205115241.jpg&q=75)
+![A Saronic Corsair drone boat, like the one used in the rescue of the F-16 pilot. Photo courtesy of Saronic Technologies website](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880404_1_L_20261205115241.jpg&q=75)
 
 A Saronic Corsair drone boat, like the one used in the rescue of the F-16 pilot. Photo courtesy of Saronic Technologies website
 
@@ -198,7 +198,7 @@ Top court clears way for execution of Fort Hood killer
 
 2026-12-05 HKT 11:25
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880398_1_L_20261205103243.jpg&q=75)
+![Anti-capital punishment protesters make their stance loud and clear at the entrance to Fort Hood in Texas as the execution nears. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880398_1_L_20261205103243.jpg&q=75)
 
 Anti-capital punishment protesters make their stance loud and clear at the entrance to Fort Hood in Texas as the execution nears. Photo: Reuters
 
@@ -216,7 +216,7 @@ Twenty-six killed in Fujian expressway tunnel fire
 
 2026-12-05 HKT 11:01
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880402_1_L_20261205105711.jpg&q=75)
+![Twenty-six killed in Fujian expressway tunnel fire](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880402_1_L_20261205105711.jpg&q=75)
 
 A blaze in a tunnel on an expressway in Fujian killed at least 26 people who were trapped after a truck caught fire, mainland media reported on Saturday. Around 11.50 pm on Friday, "a heavy duty semi-trailer truck caught fire, trapping vehicles and people" in the Jikeng tunnel on the Shenyang-Haikou expressway in Fujian province, broadcaster CCTV reported. It said that 26 people were found trapped on site, with 22 showing "no signs of life". Four people were taken to hospital for treatment, CCTV reported citing "relevant departments". Xinhua news agency later said the death toll in the tunnel incident had risen to 26. (AFP)
 
@@ -246,7 +246,7 @@ US markets end lower as AI concerns unsettle investors
 
 2026-12-05 HKT 07:09
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880383_1_L_20261205070411.jpg&q=75)
+![Weak US jobs data hit stock buying sentiment but boosted appetite for bonds. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880383_1_L_20261205070411.jpg&q=75)
 
 Weak US jobs data hit stock buying sentiment but boosted appetite for bonds. File photo: Reuters
 
@@ -266,7 +266,7 @@ John Bolton sentenced to six months in jail
 
 2026-12-05 HKT 06:59
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880382_1_L_20261205065252.jpg&q=75)
+![The former US national security advisor was ordered to report to prison on February 8. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880382_1_L_20261205065252.jpg&q=75)
 
 The former US national security advisor was ordered to report to prison on February 8. File photo: Reuters
 
@@ -284,7 +284,7 @@ US economy unexpectedly shed jobs in November
 
 2026-12-04 HKT 22:11
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880365_1_L_20261204221139.jpg&q=75)
+![Economists estimate that the US economy needs to create anywhere from zero to 40,000 jobs per month to keep up with growth in the working-age population. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880365_1_L_20261204221139.jpg&q=75)
 
 Economists estimate that the US economy needs to create anywhere from zero to 40,000 jobs per month to keep up with growth in the working-age population. File photo: AFP
 
@@ -300,7 +300,7 @@ Cathay extends Dubai, Riyadh flight suspension
 
 2026-12-04 HKT 21:50
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880362_1_L_20261204213220.jpg&q=75)
+![Cathay says it would continue to closely monitor the evolving situation in the Middle East. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880362_1_L_20261204213220.jpg&q=75)
 
 Cathay says it would continue to closely monitor the evolving situation in the Middle East. File photo: RTHK
 
@@ -316,7 +316,7 @@ HKMU says cyberattack affected 670,000
 
 2026-12-04 HKT 20:44
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880357_1_L_20261204202325.jpg&q=75)
+![HKMU says it attaches great importance to the incident, and offered deep apologies to those potentially affected by the cyberattack. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880357_1_L_20261204202325.jpg&q=75)
 
 HKMU says it attaches great importance to the incident, and offered deep apologies to those potentially affected by the cyberattack. File photo: RTHK
 
@@ -350,7 +350,7 @@ Five killed in fire at Russia's nuclear research hub
 
 2026-12-04 HKT 18:31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880340_2_L_20261204183110.jpg&q=75)
+![Kremlin spokesman Dmitry Peskov says the Russian government would offer assistance to the families of the victims. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880340_2_L_20261204183110.jpg&q=75)
 
 Kremlin spokesman Dmitry Peskov says the Russian government would offer assistance to the families of the victims. File photo: Reuters
 
@@ -368,7 +368,7 @@ Edited by Edmond Fong
 
 2026-12-04 HKT 18:09
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880344_1_L_20261204181004.jpg&q=75)
+![The Hong Kong Future Economy Institute says compared with low-income or wealthier families, middle-income households benefit the least from the government's pro-birth incentives. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880344_1_L_20261204181004.jpg&q=75)
 
 The Hong Kong Future Economy Institute says compared with low-income or wealthier families, middle-income households benefit the least from the government's pro-birth incentives. Photo: RTHK
 
@@ -388,7 +388,7 @@ Beverage makers to carry the can in recycling push
 
 2026-12-04 HKT 17:36
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880325_1_L_20261204163512.jpg&q=75)
+![Beverage suppliers will, under the producer responsibility scheme, have to collect used containers. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880325_1_L_20261204163512.jpg&q=75)
 
 Beverage suppliers will, under the producer responsibility scheme, have to collect used containers. File photo: RTHK
 
@@ -406,7 +406,7 @@ HK, regional markets retreat as OpenAI fuels AI fears
 
 2026-12-04 HKT 17:26
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880329_1_L_20261204165757.jpg&q=75)
+![The Shenzhen Component Index dived 334 points, or 3.03 percent, to 10,701. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880329_1_L_20261204165757.jpg&q=75)
 
 The Shenzhen Component Index dived 334 points, or 3.03 percent, to 10,701. File photo: Reuters
 
@@ -440,7 +440,7 @@ Constitution powers national planning: CE
 
 2026-12-04 HKT 16:19
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880328_1_L_20261204162708.jpg&q=75)
+![John Lee says the SAR must seize the important milestone of its 30th anniversary next year and enter a new stage of governance and prosperity. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880328_1_L_20261204162708.jpg&q=75)
 
 John Lee says the SAR must seize the important milestone of its 30th anniversary next year and enter a new stage of governance and prosperity. Photo: RTHK
 
@@ -458,7 +458,7 @@ Sara Duterte takes stand in impeachment trial
 
 2026-12-04 HKT 15:52
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880314_1_L_20261204142838.jpg&q=75)
+![Sara Duterte says lawmakers have lost their sense of direction because their work has been politicised. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880314_1_L_20261204142838.jpg&q=75)
 
 Sara Duterte says lawmakers have lost their sense of direction because their work has been politicised. Photo: Reuters
 
@@ -476,7 +476,7 @@ Woolworths hit as hackers access data on 14m customers
 
 2026-12-04 HKT 15:33
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880312_1_L_20261204141249.jpg&q=75)
+![Woolworths says hackers have been able to access personal data – names, dates of birth, addresses, emails, phone numbers. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880312_1_L_20261204141249.jpg&q=75)
 
 Woolworths says hackers have been able to access personal data – names, dates of birth, addresses, emails, phone numbers. File photo: Reuters
 
@@ -510,7 +510,7 @@ Nepal returns flood victims' bodies after DNA matches
 
 2026-12-04 HKT 15:04
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880321_1_L_20261204145425.jpg&q=75)
+![Children use a damaged suspension bridge to cross Trishuli River in Nuwakot district following deadly flash floods in August. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880321_1_L_20261204145425.jpg&q=75)
 
 Children use a damaged suspension bridge to cross Trishuli River in Nuwakot district following deadly flash floods in August. File photo: Reuters
 
@@ -528,7 +528,7 @@ Trio found guilty of murdering Abby Choi
 
 2026-12-04 HKT 12:31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880303_2_L_20261204133134.jpg&q=75)
+![Abby Choi's former father-in-law and his two sons are convicted of murder. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880303_2_L_20261204133134.jpg&q=75)
 
 Abby Choi's former father-in-law and his two sons are convicted of murder. File photo: RTHK
 
@@ -548,7 +548,7 @@ Hang Seng Index slips amid wait on US jobs data
 
 2026-12-04 HKT 10:48
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880290_1_L_20261204100400.jpg&q=75)
+![The Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685 on Friday. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880290_1_L_20261204100400.jpg&q=75)
 
 The Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685 on Friday. File photo: RTHK
 
@@ -566,7 +566,7 @@ HK marks Constitution Day with flag-raising ceremony
 
 2026-12-04 HKT 09:58
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880291_1_L_20261204095838.jpg&q=75)
+![Paul Lam says only when the Constitution is genuinely implemented can the rule of law be upheld.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880291_1_L_20261204095838.jpg&q=75)
 
 Paul Lam says only when the Constitution is genuinely implemented can the rule of law be upheld.
 
@@ -584,7 +584,7 @@ Absconders working to destabilise HK, govt warns
 
 2026-12-04 HKT 08:44
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880278_2_L_20261204110400.jpg&q=75)
+![A Security Bureau spokesman says some people and organisations have been exploiting social issues and disasters to incite the public. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880278_2_L_20261204110400.jpg&q=75)
 
 A Security Bureau spokesman says some people and organisations have been exploiting social issues and disasters to incite the public. File photo: RTHK
 
@@ -602,7 +602,7 @@ US unemployment claims tumble to lowest since 1969
 
 2026-12-04 HKT 08:19
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880246_1_L_20261204001642.jpg&q=75)
+![US companies are not laying off many workers, but they are not aggressively hiring either. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880246_1_L_20261204001642.jpg&q=75)
 
 US companies are not laying off many workers, but they are not aggressively hiring either. File photo: Reuters
 
@@ -620,7 +620,7 @@ Barca's Yamal out until new year with hamstring injury
 
 2026-12-04 HKT 08:16
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880248_1_L_20261204002451.jpg&q=75)
+![Lamine Yamal's goal on Wednesday helped the Catalans go six points clear in La Liga. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880248_1_L_20261204002451.jpg&q=75)
 
 Lamine Yamal's goal on Wednesday helped the Catalans go six points clear in La Liga. Photo: Reuters
 
@@ -638,7 +638,7 @@ Tiger struggles to 77 in return to competitive golf
 
 2026-12-04 HKT 08:15
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880266_1_L_20261204070827.jpg&q=75)
+![Woods, a 15-time major champion, entered Albany Golf Club having not played a top-level event in 867 days. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880266_1_L_20261204070827.jpg&q=75)
 
 Woods, a 15-time major champion, entered Albany Golf Club having not played a top-level event in 867 days. Photo: Reuters
 
@@ -656,7 +656,7 @@ Fulham, Tottenham play to 1-1 draw in Premier League
 
 2026-12-04 HKT 08:14
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880268_2_L_20261204071525.jpg&q=75)
+![Fulham held Tottenham Hotspur to a 1-1 draw to check the momentum of their London rivals. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880268_2_L_20261204071525.jpg&q=75)
 
 Fulham held Tottenham Hotspur to a 1-1 draw to check the momentum of their London rivals. Photo: Reuters
 
@@ -676,7 +676,7 @@ China visit advanced ties to new stage: Kim Jong Un
 
 2026-12-04 HKT 08:13
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880277_1_L_20261204081327.jpg&q=75)
+![DPRK leader Kim Jong Un waves to Wang Huning from his train as he departs Tianjin. Photo: KCNA via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880277_1_L_20261204081327.jpg&q=75)
 
 DPRK leader Kim Jong Un waves to Wang Huning from his train as he departs Tianjin. Photo: KCNA via Reuters
 
@@ -694,7 +694,7 @@ Record El Nino fuels extremes as global heat rises
 
 2026-12-04 HKT 08:06
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880254_1_L_20261204023025.jpg&q=75)
+![Boats remain stranded on the dry bed of the Puraquequara lake during a prolonged drought of the Amazon rivers caused by El Nino. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880254_1_L_20261204023025.jpg&q=75)
 
 Boats remain stranded on the dry bed of the Puraquequara lake during a prolonged drought of the Amazon rivers caused by El Nino. File photo: Reuters
 
@@ -712,7 +712,7 @@ Nvidia chief acknowledges chips being smuggled abroad
 
 2026-12-04 HKT 07:57
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880258_1_L_20261204045034.jpg&q=75)
+![Jensen Huang faced intense questioning by US lawmakers who want to know if the leak of highly restricted chips constitutes a threat to US national security. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880258_1_L_20261204045034.jpg&q=75)
 
 Jensen Huang faced intense questioning by US lawmakers who want to know if the leak of highly restricted chips constitutes a threat to US national security. Photo: Reuters
 
@@ -732,7 +732,7 @@ Bitcoin slides after encryption alert, Nvidia dips
 
 2026-12-04 HKT 07:39
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880272_1_L_20261204073918.jpg&q=75)
+![Cybersecurity shares rose on Wall Street due to worries about encryption, while Nvidia was down 0.8 percent after CEO Jensen Huang faced his first public congressional hearing. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880272_1_L_20261204073918.jpg&q=75)
 
 Cybersecurity shares rose on Wall Street due to worries about encryption, while Nvidia was down 0.8 percent after CEO Jensen Huang faced his first public congressional hearing. File photo: Reuters
 
@@ -750,7 +750,7 @@ Minibus driver warned over food delivery on shift
 
 2026-12-03 HKT 22:11
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880237_1_L_20261203220415.jpg&q=75)
+![The Transport Department says the operator has since issued a warning to the driver involved. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880237_1_L_20261203220415.jpg&q=75)
 
 The Transport Department says the operator has since issued a warning to the driver involved. File photo: RTHK
 
@@ -766,7 +766,7 @@ Jury in Abby Choi trial to resume deliberations on Fri
 
 2026-12-03 HKT 22:06
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880238_1_L_20261203220606.jpg&q=75)
+![The jury failed to reach a verdict after the first day of deliberations at the High Court. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880238_1_L_20261203220606.jpg&q=75)
 
 The jury failed to reach a verdict after the first day of deliberations at the High Court. File photo: RTHK
 
@@ -784,7 +784,7 @@ Interpol adopts measures to tackle evolving threats
 
 2026-12-03 HKT 21:20
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880224_1_L_20261203192423.jpg&q=75)
+![Interpol members adopted multiple resolutions to combat evolving global security challenges. Photo courtesy of the Information Services Department](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880224_1_L_20261203192423.jpg&q=75)
 
 Interpol members adopted multiple resolutions to combat evolving global security challenges. Photo courtesy of the Information Services Department
 
@@ -802,7 +802,7 @@ Hong Kong police eye stronger Africa ties
 
 2026-12-03 HKT 20:44
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880212_1_L_20261203191725.jpg&q=75)
+![Joe Chow says some bilateral meetings ended up with mutual agreements to maintain exchange. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880212_1_L_20261203191725.jpg&q=75)
 
 Joe Chow says some bilateral meetings ended up with mutual agreements to maintain exchange. Photo: RTHK
 
@@ -836,7 +836,7 @@ Study links sleep disorder with neurodegeneration
 
 2026-12-03 HKT 18:49
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880214_1_L_20261203184959.jpg&q=75)
+![A CU Medicine team showed that 80 percent of iRBD patients developed neurodegenerative diseases within 13 years of diagnosis. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880214_1_L_20261203184959.jpg&q=75)
 
 A CU Medicine team showed that 80 percent of iRBD patients developed neurodegenerative diseases within 13 years of diagnosis. Photo: RTHK
 
@@ -870,7 +870,7 @@ Probe ordered after concertgoers' shoes turn green
 
 2026-12-03 HKT 17:43
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880187_1_L_20261203145658.jpg&q=75)
+![The West Kowloon Cultural District Authority has urged AXA Wonderland's operator to follow up on complaints about the artificial turf. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880187_1_L_20261203145658.jpg&q=75)
 
 The West Kowloon Cultural District Authority has urged AXA Wonderland's operator to follow up on complaints about the artificial turf. Photo: RTHK
 

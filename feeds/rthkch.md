@@ -4,7 +4,7 @@
 - 授權條款：版權屬香港電台（RTHK）所有 and the public
 - 轉載條件：香港電台係香港特區政府全資資助嘅公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 13:38 UTC
+- 最新文章時間：2026-12-05 13:56 UTC
 
 ## [天問二號成功獲取小行星樣本並順利復飛](https://news.rthk.hk/rthk/ch/component/k2/1880444-20261205.htm)
 
@@ -46,7 +46,7 @@
 
 2026-12-05 HKT 21:02
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880441_1_L_20261205211330.jpg&q=75)
+![水務署說，初步調查顯示，黑客曾非法使用該電子申請系統的電郵帳戶。（港台圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880441_1_L_20261205211330.jpg&q=75)
 
 水務署說，初步調查顯示，黑客曾非法使用該電子申請系統的電郵帳戶。（港台圖片）
 
@@ -74,7 +74,7 @@
 
 2026-12-05 HKT 20:35
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880438_1_L_20261205203554.jpg&q=75)
+![事發在傍晚6時許，小巴當時沿邊寧頓街北行右轉至怡和街，當駛至交界位置時撞倒傷者。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880438_1_L_20261205203554.jpg&q=75)
 
 事發在傍晚6時許，小巴當時沿邊寧頓街北行右轉至怡和街，當駛至交界位置時撞倒傷者。
 
@@ -110,7 +110,7 @@
 
 2026-12-05 HKT 18:43
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880434_1_L_20261205184311.jpg&q=75)
+![警方展示與案件相關的證物。（警方提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880434_1_L_20261205184311.jpg&q=75)
 
 警方拘捕兩名女子，涉嫌與最少8宗專門針對留學生的「假租盤」詐騙案有關。 警方表示，有犯罪集團利用本地租樓網站及社交平台刊登租盤廣告，針對「港漂」學生行騙，油尖警區已接獲至少8宗案件，最少10人受騙，損失金額達15萬元。警方採取「放蛇」行動，拘捕兩名分別32及34歲的本地女子，她們假扮成地產經紀安排「睇樓」，又或在網上刊登廣告並負責操縱傀儡戶口，警方同時正追緝3名在逃人士。 油尖警區署理警司周欣嫺表示，騙徒會向受害人推介指定單位，並以低於市價的優惠租金作招徠，吸引他們答應租用，騙徒要求以現金或轉帳交付按金及租金。當受害人付款後，才發現單位並無放租，又或同一個單位同時被租予數人。 油尖警區刑事調查隊第八隊案件主管邱家豪表示，該犯罪集團由一名持牌地產經紀牽頭，與至少4名本地男女組成，所刊登的租盤集中在尖沙咀一帶。他說，集團會以假身份證搏取受害人信任，無論在網上發送電子租約或應要求在單位當面簽約，都會展示假證，訛稱資料與租約上的所謂業主及收款戶口吻合。 警方呼籲公眾，尤其「港漂」學生，網上尋找租盤時要提高警覺，要小心明顯低於市價的所謂「筍盤」。 編輯：陳樂謙
 
@@ -124,7 +124,7 @@
 
 2026-12-05 HKT 18:16
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880433_1_L_20261205182051.jpg&q=75)
+![蔡若蓮表示，特區政府致力於將香港發展成為國際專上教育樞紐。（施華駿攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880433_1_L_20261205182051.jpg&q=75)
 
 蔡若蓮表示，特區政府致力於將香港發展成為國際專上教育樞紐。（施華駿攝）
 
@@ -140,7 +140,7 @@
 
 2026-12-05 HKT 17:45
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880431_1_L_20261205182359.jpg&q=75)
+![中九龍繞道（油麻地段）星期日凌晨零時至上午7時將臨時封閉，以更新交通標誌和道路標記，以及進行「易通行」的最後準備工作。（港台圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880431_1_L_20261205182359.jpg&q=75)
 
 中九龍繞道（油麻地段）星期日凌晨零時至上午7時將臨時封閉，以更新交通標誌和道路標記，以及進行「易通行」的最後準備工作。（港台圖片）
 
@@ -168,7 +168,7 @@
 
 2026-12-05 HKT 17:33
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880428_1_L_20261205183315.jpg&q=75)
+![當局去年8月搜查博爾頓的住所和辦公室，查獲多份標示「機密」或「秘密」字樣的文件。（路透社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880428_1_L_20261205183315.jpg&q=75)
 
 當局去年8月搜查博爾頓的住所和辦公室，查獲多份標示「機密」或「秘密」字樣的文件。（路透社資料圖片）
 
@@ -184,7 +184,7 @@
 
 2026-12-05 HKT 17:19
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880427_1_L_20261205183752.jpg&q=75)
+![華爾茲曾任國會眾議員，是特朗普2025年1月第二次出任總統後的首名國家安全顧問。(路透社資料圖片)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880427_1_L_20261205183752.jpg&q=75)
 
 華爾茲曾任國會眾議員，是特朗普2025年1月第二次出任總統後的首名國家安全顧問。(路透社資料圖片)
 
@@ -198,7 +198,7 @@
 
 2026-12-05 HKT 16:58
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880426_1_L_20261205165808.jpg&q=75)
+![警方呼籲市民透過正規渠道購票，避免助長炒作行為或因購買無效門票而遭受損失。（港台圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880426_1_L_20261205165808.jpg&q=75)
 
 警方呼籲市民透過正規渠道購票，避免助長炒作行為或因購買無效門票而遭受損失。（港台圖片）
 
@@ -238,11 +238,11 @@
 
 2026-12-05 HKT 15:56
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880420_1_L_20261205160454.jpg&q=75)
+![澳門當局預計今年訪澳旅客有望突破去年4006萬訪客人次的歷史紀錄。（鄭月明攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880420_1_L_20261205160454.jpg&q=75)
 
 澳門當局預計今年訪澳旅客有望突破去年4006萬訪客人次的歷史紀錄。（鄭月明攝）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880420_2_L_20261205160454.jpg&q=75)
+![澳門截至目前日均入境旅客11.8萬人次。（鄭月明攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880420_2_L_20261205160454.jpg&q=75)
 
 澳門截至目前日均入境旅客11.8萬人次。（鄭月明攝）
 
@@ -270,7 +270,7 @@
 
 2026-12-05 HKT 14:56
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880418_1_L_20261205145626.jpg&q=75)
+![社署宣布，明年2月1日起停止接受長者咭申請。（港台圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880418_1_L_20261205145626.jpg&q=75)
 
 社署宣布，明年2月1日起停止接受長者咭申請。（港台圖片）
 
@@ -286,7 +286,7 @@
 
 2026-12-05 HKT 14:19
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880416_1_L_20261205141906.jpg&q=75)
+![國務院安委會對福建隧道貨車起火事故查處掛牌督辦。（微博圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880416_1_L_20261205141906.jpg&q=75)
 
 國務院安委會對福建隧道貨車起火事故查處掛牌督辦。（微博圖片）
 
@@ -300,7 +300,7 @@
 
 2026-12-05 HKT 13:56
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880414_1_L_20261205135608.jpg&q=75)
+![習近平致電泰王哇集拉隆功，祝賀泰國國慶。（法新社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880414_1_L_20261205135608.jpg&q=75)
 
 習近平致電泰王哇集拉隆功，祝賀泰國國慶。（法新社資料圖片）
 
@@ -316,9 +316,9 @@
 
 2026-12-05 HKT 13:27
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880413_2_L_20261205133347.jpg&q=75)
+![蔡若蓮：繼續支持赴內地升學學生 張晉：一如既往支持港教育事業](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880413_2_L_20261205133347.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880413_3_L_20261205133347.jpg&q=75)
+![蔡若蓮：繼續支持赴內地升學學生 張晉：一如既往支持港教育事業](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880413_3_L_20261205133347.jpg&q=75)
 
 內地高等教育展開幕禮一連兩日在會展舉行，教育局局長蔡若蓮在開幕典禮致辭表示，內地高校招收香港中學文憑試學生計劃，是國家支持香港青年成長的長遠舉措，亦是推動兩地教育交流的重要平台。 她表示，計劃由最初有60多間院校參與，擴展至27/28學年的169間院校，課程種類亦越來越多元，包括航天工程、人工智能、中醫藥、考古學等，為年輕一代提供更多元優質的升學選擇。她表示，教育局將繼續全力支持赴內地升學的學生，包括通過內地大學升學資助計劃，為指定內地院校修讀本科課程的合資格香港學生，提供經濟資助等。 國家教育部國際合作與交流司副司長、港澳台事務辦公室常務副主任張晉致辭時說，國家教育部高度重視內地與香港的教育交流與合作，指目前有約34000名香港學生在內地高校就讀，而去年選擇在外地升學的中六畢業生中，有約47%選擇到內地升學，內地高校已經連續多年成為香港學生到香港地區以外升學的首選。 她又表示，國家教育部將一如既往支持香港教育事業的發展，推動香港更好發揮獨特優勢，在大灣區的建設中發揮更大作用，為香港學生提供優質的高等教育資源和廣闊的發展空間。 編輯：黃佩珊
 
@@ -332,7 +332,7 @@
 
 2026-12-05 HKT 12:55
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880412_1_L_20261205125504.jpg&q=75)
+![重型貨櫃車在隧道內起火，造成26人死亡。涉事司機被控制。（央視新聞截圖）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880412_1_L_20261205125504.jpg&q=75)
 
 重型貨櫃車在隧道內起火，造成26人死亡。涉事司機被控制。（央視新聞截圖）
 
@@ -348,7 +348,7 @@
 
 2026-12-05 HKT 12:39
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880409_1_L_20261205123935.jpg&q=75)
+![特朗普宣布華爾茲將出任白宮發言人。（法新社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880409_1_L_20261205123935.jpg&q=75)
 
 特朗普宣布華爾茲將出任白宮發言人。（法新社資料圖片）
 
@@ -362,7 +362,7 @@
 
 2026-12-05 HKT 12:23
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880405_1_L_20261205115459.jpg&q=75)
+![博爾頓因不當處理機密資料，被判監6個月。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880405_1_L_20261205115459.jpg&q=75)
 
 博爾頓因不當處理機密資料，被判監6個月。（路透社）
 
@@ -378,11 +378,11 @@
 
 2026-12-05 HKT 12:22
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880407_1_L_20261205122204.jpg&q=75)
+![在六號幹線開通前一星期，陳美寶（右二）與司機走勻整條六號幹線，以第一身用家體驗回饋同事。（運輸及物流局網頁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880407_1_L_20261205122204.jpg&q=75)
 
 在六號幹線開通前一星期，陳美寶（右二）與司機走勻整條六號幹線，以第一身用家體驗回饋同事。（運輸及物流局網頁）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880407_2_L_20261205122204.jpg&q=75)
+![陳美寶（中）預期中九龍繞道（九龍灣段）開通將為觀塘繞道分流約一成車流。（運輸及物流局網頁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880407_2_L_20261205122204.jpg&q=75)
 
 陳美寶（中）預期中九龍繞道（九龍灣段）開通將為觀塘繞道分流約一成車流。（運輸及物流局網頁）
 
@@ -398,11 +398,11 @@
 
 2026-12-05 HKT 11:57
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880406_1_L_20261205115704.jpg&q=75)
+![醫務衞生局局長盧寵茂在海南省舉行的2026國際醫院認證與質量安全發展大會開幕式上致辭。（政府新聞處）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880406_1_L_20261205115704.jpg&q=75)
 
 醫務衞生局局長盧寵茂在海南省舉行的2026國際醫院認證與質量安全發展大會開幕式上致辭。（政府新聞處）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880406_2_L_20261205115704.jpg&q=75)
+![盧寵茂說，香港至今已有5間大型急症公立醫院獲得《國際標準》認證，明年會有多2所醫院進行認證。（政府新聞處）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880406_2_L_20261205115704.jpg&q=75)
 
 盧寵茂說，香港至今已有5間大型急症公立醫院獲得《國際標準》認證，明年會有多2所醫院進行認證。（政府新聞處）
 
@@ -418,7 +418,7 @@
 
 2026-12-05 HKT 11:08
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880403_2_L_20261205110846.jpg&q=75)
+![陳茂波指出，六號幹線將會加強九龍東、西和將軍澳之間的聯繫，促進人流、物流和商業活動，為經濟增添動力。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880403_2_L_20261205110846.jpg&q=75)
 
 陳茂波指出，六號幹線將會加強九龍東、西和將軍澳之間的聯繫，促進人流、物流和商業活動，為經濟增添動力。
 
@@ -434,7 +434,7 @@
 
 2026-12-05 HKT 10:41
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880401_1_L_20261205104709.jpg&q=75)
+![議員都關注強制外洩事故通報時限及何種網絡保安方式妥善保留資料。（郭志強攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880401_1_L_20261205104709.jpg&q=75)
 
 議員都關注強制外洩事故通報時限及何種網絡保安方式妥善保留資料。（郭志強攝）
 
@@ -450,7 +450,7 @@
 
 2026-12-05 HKT 10:33
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880399_1_L_20261205105441.jpg&q=75)
+![福建寧德有重型貨車隧道內起火 造成26人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880399_1_L_20261205105441.jpg&q=75)
 
 福建寧德市有重型貨車在隧道內起火，導致隧道內車輛滯留和人員被困，造成26人死亡。 當地應急管理局通報，星期六凌晨左右，一輛重型車輛瀋海高速福鼎市至霞浦縣方向的一段吉坑隧道起火並產生大量濃煙，導致途經隧道內的車輛人員被困。 多個部門人員接報後迅速趕到現場搜救、救治傷者和滅火，現場有26人被困。 大火已被撲滅，正展開調查等善後工作。事故路段暫未恢復通行。 編輯：方潤南
 
@@ -474,7 +474,7 @@
 
 2026-12-05 HKT 10:21
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880396_1_L_20261205102812.jpg&q=75)
+![張國鈞舉例指若爭議個案與比賽選拔運動員個案有關，倘處理時間長，比賽可能已經完結，又提到運動員的訓練時間密集，若花太多精力在爭議案件會影響訓練。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880396_1_L_20261205102812.jpg&q=75)
 
 張國鈞舉例指若爭議個案與比賽選拔運動員個案有關，倘處理時間長，比賽可能已經完結，又提到運動員的訓練時間密集，若花太多精力在爭議案件會影響訓練。
 
@@ -490,7 +490,7 @@
 
 2026-12-05 HKT 10:10
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880395_1_L_20261205185306.jpg&q=75)
+![六號幹線明日全線開通 陳茂波形容成為香港重要交通動脈。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880395_1_L_20261205185306.jpg&q=75)
 
 六號幹線明日全線開通 陳茂波形容成為香港重要交通動脈。
 
@@ -504,7 +504,7 @@
 
 2026-12-05 HKT 09:34
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880393_1_L_20261205093418.jpg&q=75)
+![福建有隧道發生車輛著火導致22人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880393_1_L_20261205093418.jpg&q=75)
 
 央視報道，瀋海高速有貨櫃車在一條隧道內起火，導致後方車輛和人員被困。央視報道，經搜救發現26人被困，其中22人確認已無生命體征，4人被送往醫院救治。 事發在昨晚11時許，地點在福建寧德福鼎市至霞浦縣方向的一段隧道。 編輯：方潤南
 
@@ -530,7 +530,7 @@
 
 2026-12-05 HKT 08:56
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880391_1_L_20261205085900.jpg&q=75)
+![多名議員出席電台節目，討論近期接連有公私營機構或公司發生黑客入侵網絡及個人資料外洩事故。（商台節目截圖）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880391_1_L_20261205085900.jpg&q=75)
 
 多名議員出席電台節目，討論近期接連有公私營機構或公司發生黑客入侵網絡及個人資料外洩事故。（商台節目截圖）
 
@@ -546,7 +546,7 @@
 
 2026-12-05 HKT 08:47
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880390_1_L_20261205084937.jpg&q=75)
+![一架F-16在伊朗附近海域墜毀，特朗普說，機師安全接回。（路透社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880390_1_L_20261205084937.jpg&q=75)
 
 一架F-16在伊朗附近海域墜毀，特朗普說，機師安全接回。（路透社資料圖片）
 
@@ -560,7 +560,7 @@
 
 2026-12-05 HKT 08:22
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880389_1_L_20261205082810.jpg&q=75)
+![黃仁勳將出席眾議院情報委員會閉門聽證會。（路透社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880389_1_L_20261205082810.jpg&q=75)
 
 黃仁勳將出席眾議院情報委員會閉門聽證會。（路透社資料圖片）
 
@@ -574,7 +574,7 @@
 
 2026-12-05 HKT 08:02
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880388_1_L_20261205080123.jpg&q=75)
+![將於明年2月提早離任歐洲央行總裁的拉加德，會擔任世界經濟論壇主席。（法新社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880388_1_L_20261205080123.jpg&q=75)
 
 將於明年2月提早離任歐洲央行總裁的拉加德，會擔任世界經濟論壇主席。（法新社資料圖片）
 
@@ -590,7 +590,7 @@
 
 2026-12-05 HKT 07:36
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880387_1_L_20261205073631.jpg&q=75)
+![美軍一架F-16戰機據報霍爾木茲海峽附近墜毀 機師獲救](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880387_1_L_20261205073631.jpg&q=75)
 
 《華爾街日報》引述知情人士報道，美軍一架 F-16 戰機，當地星期五在霍爾木茲海峽附近墜毀，機師隨後被一艘美軍無人艇救起。 報道指出，機師當時正於海域附近執行任務，戰機隨後墜毀；美方目前仍在調查失事原因。 編輯：方潤南
 
@@ -602,7 +602,7 @@
 
 2026-12-05 HKT 07:22
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880386_1_L_20261205072416.jpg&q=75)
+![奧拉斯替拜仁一箭定江山。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880386_1_L_20261205072416.jpg&q=75)
 
 德甲獨腳戲，拜仁慕尼黑主場1球僅勝柏達邦，奧拉斯早段一箭定江山。 全取3分的拜仁賽後12戰26分，升上榜首，比少打一場的多蒙特多兩分。 西甲方面，艾拉維斯主場同愛斯賓奴踢成2:2。 盧卡斯保耶11分鐘射入12碼，替主場先開紀錄，列度完半場前替愛斯賓奴扳平。 客隊換邊後由羅拔圖費蘭迪斯建功反超2:1，但東尼馬天尼斯補時階段射入球隊今場第二球12碼，驚險扳平2:2完場。 編輯：方潤南
 
@@ -614,7 +614,7 @@
 
 2026-12-05 HKT 07:15
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880385_1_L_20261205071210.jpg&q=75)
+![港股美國預託證券較本港昨日收市價個別發展。（法新社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880385_1_L_20261205071210.jpg&q=75)
 
 港股美國預託證券較本港昨日收市價個別發展。（法新社資料圖片）
 
@@ -630,7 +630,7 @@
 
 2026-12-05 HKT 07:14
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880384_1_L_20261205070445.jpg&q=75)
+![比特幣跌逾8%，至4.95萬美元以下。（法新社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880384_1_L_20261205070445.jpg&q=75)
 
 比特幣跌逾8%，至4.95萬美元以下。（法新社資料圖片）
 
@@ -644,7 +644,7 @@
 
 2026-12-05 HKT 06:21
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880381_1_L_20261205062022.jpg&q=75)
+![現貨金較早時報每盎司3781.4美元，升逾1.3%。（法新社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880381_1_L_20261205062022.jpg&q=75)
 
 現貨金較早時報每盎司3781.4美元，升逾1.3%。（法新社資料圖片）
 
@@ -660,7 +660,7 @@
 
 2026-12-05 HKT 06:11
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880380_1_L_20261205061005.jpg&q=75)
+![美股下跌，其中納指跌2.37%。（法新社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880380_1_L_20261205061005.jpg&q=75)
 
 美股下跌，其中納指跌2.37%。（法新社資料圖片）
 
@@ -676,7 +676,7 @@
 
 2026-12-05 HKT 06:08
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880377_1_L_20261205044650.jpg&q=75)
+![美國著名投資者、巴郡前董事長巴菲特本月1日離世，享年96歲。（路透社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880377_1_L_20261205044650.jpg&q=75)
 
 美國著名投資者、巴郡前董事長巴菲特本月1日離世，享年96歲。（路透社資料圖片）
 
@@ -690,7 +690,7 @@
 
 2026-12-05 HKT 05:53
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880379_1_L_20261205055240.jpg&q=75)
+![油價低收逾1%，美國11月非農就業職位減少6000個，而且美國原油庫存增加，都令油價受壓。（法新社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880379_1_L_20261205055240.jpg&q=75)
 
 油價低收逾1%，美國11月非農就業職位減少6000個，而且美國原油庫存增加，都令油價受壓。（法新社資料圖片）
 
@@ -704,7 +704,7 @@
 
 2026-12-05 HKT 05:40
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880378_1_L_20261205053950.jpg&q=75)
+![英國富時100指數收報10976點，升49點，升幅0.46%。（法新社資料圖片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880378_1_L_20261205053950.jpg&q=75)
 
 英國富時100指數收報10976點，升49點，升幅0.46%。（法新社資料圖片）
 
@@ -720,7 +720,7 @@
 
 2026-12-05 HKT 05:20
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880374_1_L_20261205014621.jpg&q=75)
+![瑞典新政府由溫和黨、中間黨、基督教民主黨和自由黨組成，但在議會349個席位中只佔136席。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880374_1_L_20261205014621.jpg&q=75)
 
 瑞典新政府由溫和黨、中間黨、基督教民主黨和自由黨組成，但在議會349個席位中只佔136席。（路透社）
 
