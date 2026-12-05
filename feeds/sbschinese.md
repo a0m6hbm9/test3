@@ -4,7 +4,7 @@
 - 授權條款：版權屬澳洲特別廣播服務公司（SBS）
 - 轉載條件：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。
 - 公帑資助聲明：SBS 由澳洲納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-05 02:05 UTC
+- 最新文章時間：2026-12-05 01:56 UTC
 
 ## [【澳洲都有未知紅線？】新國防法允許『秘密法律』惹爭議](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-government-secret-laws-defence-legislation/iusw2fa6u)
 
@@ -92,7 +92,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 5 December 2026 12:21 pm
 
-Updated 38 min ago, 12:26 pm
+Updated 59 min ago, 12:26 pm
 
 Share this with family and friends
 
