@@ -496,3 +496,15 @@
 🗂️ 12-05 00:19:04 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 00:19:04 │ HTTP 快取：條件式 revalidate 50 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 00:19:04 │ 完成：50 篇文章，共用 24.8 秒
+🚀 12-05 00:55:37 │ 集誌社 The Collecture 轉載器啟動（最多 50 篇，逾時 30 秒）
+🔁 12-05 00:56:08 │ 第 1/3 次重試 https://thecollectivehk.com/wp-sitemap.xml（ReadTimeout: ），2 秒後再試
+🔁 12-05 00:56:10 │ 第 2/3 次重試 https://thecollectivehk.com/wp-sitemap.xml（HTTPStatusError: HTTP 520），4 秒後再試
+🔁 12-05 00:56:44 │ 第 3/3 次重試 https://thecollectivehk.com/wp-sitemap.xml（ReadTimeout: ），6 秒後再試
+⚠️ 12-05 00:56:50 │ sitemap 抓取失敗 https://thecollectivehk.com/wp-sitemap.xml（ReadTimeout: ）
+📡 12-05 00:56:50 │ sitemap 共搵到 0 篇文章（用咗 0 個 sitemap 檔）
+⚠️ 12-05 00:56:50 │ sitemap 抓唔到任何文章，改用 RSS 後備：https://thecollectivehk.com/feed/
+🔁 12-05 00:57:20 │ 第 1/3 次重試 https://thecollectivehk.com/feed/（ReadTimeout: ），2 秒後再試
+🔁 12-05 00:57:22 │ 第 2/3 次重試 https://thecollectivehk.com/feed/（HTTPStatusError: HTTP 520），4 秒後再試
+🔁 12-05 00:57:27 │ 第 3/3 次重試 https://thecollectivehk.com/feed/（HTTPStatusError: HTTP 500），6 秒後再試
+⚠️ 12-05 00:57:33 │ RSS 後備都失敗（HTTPStatusError: HTTP 500）
+❌ 12-05 00:57:34 │ 完全抓唔到任何文章，不寫出檔案
