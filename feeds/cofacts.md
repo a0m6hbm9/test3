@@ -3,8 +3,34 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-05 11:09 UTC
+- 最新文章時間：2026-12-05 11:58 UTC
 
+## [沈伯洋口試碩士論文的台大教授劉靜怡看不下去，直接拿時間表出來算帳，#教大家媒體識讀：](https://cofacts.tw/article/1xug2steh7kmc)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+沈伯洋口試碩士論文的台大教授劉靜怡看不下去，直接拿時間表出來算帳，#教大家媒體識讀：
+
+1.沈伯洋根本還沒工作哪來高薪？ 他 2006 年去美國只是唸一年的碩士，2007 年畢業後就回台灣寫台大論文、準備口試了，從頭到尾都還是學生，根本沒在美國領過什麼穩定高薪。
+
+2.領公費本來就規定要回國！ 他當年拿的是國家公費留學，照法律規定，畢業後本來就必須回台灣服務（不然要賠錢），不是什麼「為了愛台灣才放棄美國高薪」。
+
+簡單講：就是把「學生拿公費出國唸書、畢業依規定回台灣」，包裝成「放棄美國高薪的悲壯故事」，結果連年份跟規定都沒對好，被口試老師劉大砲親自出來上了一堂媒體識讀課。
+
+> 原文出處：[沈伯洋口試碩士論文的台大教授劉靜怡看不下去，直接拿時間表出來算帳，#教大家媒體識讀：](https://cofacts.tw/article/1xug2steh7kmc)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## [https://www.facebook.com/share/v/1FTcAReFWY/?mibextid=wwXIfr](https://cofacts.tw/article/2hda5bsbfow64)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1FTcAReFWY/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/v/1FTcAReFWY/?mibextid=wwXIfr](https://cofacts.tw/article/2hda5bsbfow64)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## [李四川是這次 2026 新北市長選舉，國民黨推的人選，對手是民進黨蘇貞昌的女兒蘇巧慧。](https://cofacts.tw/article/1j5ku7sj2j1le)
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
@@ -1110,23 +1136,3 @@ https://www.threads.com/share/BAXiGhx5qO
 代表100% 他要騙你錢
 
 > 原文出處：[⚠️ 輔助軟件本來就違反遊戲規章](https://cofacts.tw/article/glo3iat42z6k)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [https://www.facebook.com/share/r/18dAMRG8wC/?mibextid=wwXIfr](https://cofacts.tw/article/xno1jxx7kqho)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/18dAMRG8wC/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/r/18dAMRG8wC/?mibextid=wwXIfr](https://cofacts.tw/article/xno1jxx7kqho)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [https://dramivo.dw-app9.com?c=3321](https://cofacts.tw/article/20gtsfco4plxo)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://dramivo.dw-app9.com?c=3321
-
-> 原文出處：[https://dramivo.dw-app9.com?c=3321](https://cofacts.tw/article/20gtsfco4plxo)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
