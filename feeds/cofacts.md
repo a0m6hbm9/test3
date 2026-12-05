@@ -3,8 +3,18 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-05 12:12 UTC
+- 最新文章時間：2026-12-05 13:10 UTC
 
+## [https://claude.ai/artifact/4C9y94SviBMPvP48ifQZ7t](https://cofacts.tw/article/2ysnc3k656q4v)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://claude.ai/artifact/4C9y94SviBMPvP48ifQZ7t
+
+> 原文出處：[https://claude.ai/artifact/4C9y94SviBMPvP48ifQZ7t](https://cofacts.tw/article/2ysnc3k656q4v)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## [https://www.facebook.com/share/r/1cqkYMMJTN/?mibextid=wwXIfr](https://cofacts.tw/article/po4dqi2f64ja)
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
@@ -1096,13 +1106,3 @@ https://www.threads.com/share/BAXiGhx5qO
 您轉帳幫我防三方後續會有教妳怎麼使用
 
 > 原文出處：[您轉帳幫我防三方後續會有教妳怎麼使用](https://cofacts.tw/article/1wcokupb9vywf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [銀行代號396](https://cofacts.tw/article/6b8gs4rpfun4)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-銀行代號396
-
-> 原文出處：[銀行代號396](https://cofacts.tw/article/6b8gs4rpfun4)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
