@@ -6,7 +6,7 @@
 - 公帑資助聲明：RFA 由美國國會撥款（USAGM）資助，屬非營利私營媒體；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-05 10:32 UTC
 
-## [AI假账号、政治迷因、广告投放 中国介入台湾地方选举多管齐下](https://www.rfa.org/mandarin/yataibaodao/2026/12/04/china-information-manipulation-in-taiwan-nine-in-one-local-election/)
+## AI假账号、政治迷因、广告投放 中国介入台湾地方选举多管齐下
 
 *2026-12-04*
 
@@ -52,7 +52,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 
 ---
-## [黄仁勋国会听证之际 研究报告指中企在东南亚数据中心投资暴增](https://www.rfa.org/mandarin/yataibaodao/2026/12/03/chinese-data-centers-surge-in-southeast-asia/)
+## 黄仁勋国会听证之际 研究报告指中企在东南亚数据中心投资暴增
 
 *2026-12-03*
 
@@ -86,7 +86,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 
 ---
-## [沈晓明退居二线未满月即被查 中国政坛再震动](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/02/china-shen-xiaoming-investigation/)
+## 沈晓明退居二线未满月即被查 中国政坛再震动
 
 *2026-12-02*
 
@@ -112,7 +112,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 
 ---
-## [黄仁勋众院听证12小时  挨批”天真”、”国安盲点”](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/nvidia-huang-congress-hearing/)
+## 黄仁勋众院听证12小时  挨批”天真”、”国安盲点”
 
 *2026-12-02*
 
@@ -186,7 +186,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 
 ---
-## [金正恩罕见对中国进行国事访问 为重启与特朗普对话增添契机](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/kim-xi-meeting-implication/)
+## 金正恩罕见对中国进行国事访问 为重启与特朗普对话增添契机
 
 *2026-12-02*
 
@@ -232,7 +232,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 
 ---
-## [周末读书 /  成蕾：7分钟，8个字的泄密犯](https://www.rfa.org/mandarin/yataibaodao/2026/12/05/chenglei-australia-prisoner/)
+## 周末读书 /  成蕾：7分钟，8个字的泄密犯
 
 *2026-12-05*
 
@@ -286,7 +286,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 
 ---
-## [福建宁德隧道货车起火酿26人死](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/05/truck-fire-in-chinas-fujian-highway-tunnel-26-dead/)
+## 福建宁德隧道货车起火酿26人死
 
 *2026-12-05*
 
@@ -310,7 +310,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 
 ---
-## [日本女大学生遭推落轨　中国留学生：理解日人愤怒，应严惩凶手](https://www.rfa.org/mandarin/yataibaodao/2026/12/03/chinese-killing-japan/)
+## 日本女大学生遭推落轨　中国留学生：理解日人愤怒，应严惩凶手
 
 *2026-12-03*
 
@@ -344,7 +344,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [选后覆盘：从大幅落后到人气旋风  “洋流”是如何兴起的？](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/taiwan-taipei-mayor-election-analysis-ocean-current-puma-shen/)
+## 选后覆盘：从大幅落后到人气旋风  “洋流”是如何兴起的？
 
 *2026-12-02*
 
@@ -398,7 +398,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [绯闻、国安与出口管制：黄仁勋接受美国会超8小时闭门质询，说了什么?](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/01/jensen-huang-congress-closed-door-hearing/)
+## 绯闻、国安与出口管制：黄仁勋接受美国会超8小时闭门质询，说了什么?
 
 *2026-12-01*
 
@@ -414,7 +414,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [(独家)接待加国观选团 台博馆传遭炸弹威胁 证据指向跨境恐吓惯犯](https://www.rfa.org/mandarin/yataibaodao/2026/12/01/bomb-threat-taiwan/)
+## (独家)接待加国观选团 台博馆传遭炸弹威胁 证据指向跨境恐吓惯犯
 
 *2026-12-01*
 
@@ -442,7 +442,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [金正恩访华与习近平会面  各方盘算与对美博弈前瞻](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/01/kim-jong-un-xi-jinping-meeting/)
+## 金正恩访华与习近平会面  各方盘算与对美博弈前瞻
 
 *2026-12-01*
 
@@ -464,7 +464,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [台湾地方选举：”洋流”虽止步北市却挹注各地](https://www.rfa.org/mandarin/yataibaodao/2026/11/28/taiwan-election-shenboyan/)
+## 台湾地方选举：”洋流”虽止步北市却挹注各地
 
 *2026-11-28*
 
@@ -494,7 +494,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [台湾地方选举：北蓝南绿，台中大翻转](https://www.rfa.org/mandarin/yataibaodao/2026/11/28/taiwan-election-two-party/)
+## 台湾地方选举：北蓝南绿，台中大翻转
 
 *2026-11-28*
 
@@ -530,7 +530,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [解放军测试以民船搭浮桥  台湾国防部评估影响](https://www.rfa.org/mandarin/yataibaodao/2026/11/27/pontoon-pla-taiwan/)
+## 解放军测试以民船搭浮桥  台湾国防部评估影响
 
 *2026-11-27*
 
@@ -552,7 +552,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [离开中国就安全了？维吾尔人面对“跨国镇压”](https://www.rfa.org/mandarin/guoji/2026/08/31/xinjiang-uyghurs-transnational-repression/)
+## 离开中国就安全了？维吾尔人面对“跨国镇压”
 
 *2026-08-31*
 
@@ -600,7 +600,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [美国司法系统是否成了北京镇压批评者的工具？](https://www.rfa.org/mandarin/zhengzhi/renquan/2025/04/16/special-reportschina-lawfare-transnational-repression/)
+## 美国司法系统是否成了北京镇压批评者的工具？
 
 *2025-04-16*
 
@@ -866,7 +866,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [金正恩将访中国与习近平会面](https://www.rfa.org/mandarin/yataibaodao/2026/11/30/kimjongun-china-xijinping/)
+## 金正恩将访中国与习近平会面
 
 *2026-11-30*
 
@@ -888,7 +888,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [中宣部原副部长蔡赴朝被开除党籍](https://www.rfa.org/mandarin/yataibaodao/2026/11/26/caifuchao-anticorruption-ccp/)
+## 中宣部原副部长蔡赴朝被开除党籍
 
 *2026-11-26*
 
@@ -906,7 +906,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [文革六十周年：从历史记忆到现实警示](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/24/cultural-revolution-60th-anniversary/)
+## 文革六十周年：从历史记忆到现实警示
 
 *2026-11-24*
 
@@ -920,7 +920,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [中共上海市委书记陈吉宁被查 上海市委召开扩大会议](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/24/china-shanghai-chen-jining-investigation/)
+## 中共上海市委书记陈吉宁被查 上海市委召开扩大会议
 
 *2026-11-24*
 
@@ -940,7 +940,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [黄仁勋重返英伟达掌舵 美官方确认无国安风险但国会问询照旧](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/23/nvidia-jensen-huang-reinstatement/)
+## 黄仁勋重返英伟达掌舵 美官方确认无国安风险但国会问询照旧
 
 *2026-11-23*
 
@@ -962,7 +962,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [路透：美国新规堵住芯片制造漏洞 台积电收紧对中国AI芯片限制](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/20/tsmc-tightens-china-ai-chip-curbs-bis/)
+## 路透：美国新规堵住芯片制造漏洞 台积电收紧对中国AI芯片限制
 
 *2026-11-20*
 
@@ -984,7 +984,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [秦城监狱扩建　知情人士称部分官员转关押异地](https://www.rfa.org/mandarin/zhengzhi/2026/11/23/china-qincheng-prison-imprisonment-prison-corrupt-officials/)
+## 秦城监狱扩建　知情人士称部分官员转关押异地
 
 *2026-11-23*
 
@@ -1018,7 +1018,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [美中元首会晤前夕 专家解读美AI管制新规及美中博弈](https://www.rfa.org/mandarin/zhengzhi/2026/11/18/us-bis-ai-computing-restrictions-china/)
+## 美中元首会晤前夕 专家解读美AI管制新规及美中博弈
 
 *2026-11-18*
 
@@ -1048,7 +1048,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [美中俄元首APEC会晤在即 深圳数百公里空域管制](https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/11/16/china-apec-trump-xi-jinping-putin-tariffs-and-trade/)
+## 美中俄元首APEC会晤在即 深圳数百公里空域管制
 
 *2026-11-16*
 
@@ -1088,7 +1088,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [西工大购芯片公告消失 两百亿项目生变](https://www.rfa.org/mandarin/shangye/jingji/2026/11/15/china-nvidia-jensen-huang-chips-large-scale-data-models/)
+## 西工大购芯片公告消失 两百亿项目生变
 
 *2026-11-15*
 
@@ -1148,7 +1148,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [美国国会推动三项法案收紧对华芯片出口管制](https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/11/12/us-china-trade-jensen-huang-chip-exports-espionage-case/)
+## 美国国会推动三项法案收紧对华芯片出口管制
 
 *2026-11-12*
 
@@ -1180,7 +1180,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [拆局黄乐芯片交易：钱哪里来？货交给谁？](https://www.rfa.org/mandarin/shangye/2026/11/11/chinese-female-spy-huang-le-jensen-huang-chips/)
+## 拆局黄乐芯片交易：钱哪里来？货交给谁？
 
 *2026-11-11*
 
@@ -1224,7 +1224,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [藏人学者：中共政权恐以操弄”观湖”程序，介入达赖喇嘛转世](https://www.rfa.org/mandarin/guoji/yatai/2026/11/22/dalailama-reincarnation-china/)
+## 藏人学者：中共政权恐以操弄”观湖”程序，介入达赖喇嘛转世
 
 *2026-11-22*
 
@@ -1256,7 +1256,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [美中俄元首三方会晤　将展开降低核风险对话](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/tri-party-summit-apec/)
+## 美中俄元首三方会晤　将展开降低核风险对话
 
 *2026-11-19*
 
@@ -1288,7 +1288,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [美中元首峰会，聚焦农产贸易及结束俄乌战争](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/apec-summit-us-china/)
+## 美中元首峰会，聚焦农产贸易及结束俄乌战争
 
 *2026-11-19*
 
@@ -1316,7 +1316,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [深圳APEC峰会 高市早苗接待规格明显较低](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/apec-takaichi-shenzhen/)
+## 深圳APEC峰会 高市早苗接待规格明显较低
 
 *2026-11-19*
 
@@ -1342,7 +1342,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [黄仁勋突辞英伟达CEO 全球AI产业迎“地震”](https://www.rfa.org/mandarin/guoji/2026/11/12/nvidia-jensen-huang-resign-alice-huang-national-security-ai/)
+## 黄仁勋突辞英伟达CEO 全球AI产业迎“地震”
 
 *2026-11-12*
 
@@ -1372,7 +1372,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [流亡海外中国媒体人程万军飞抵台湾桃园机场寻求人道保护](https://www.rfa.org/mandarin/guoji/yatai/gangtai/2026/11/03/chinese-exile-chengwanjun-taiwan-airport-seek-humanitarianprotection/)
+## 流亡海外中国媒体人程万军飞抵台湾桃园机场寻求人道保护
 
 *2026-11-03*
 
@@ -1394,7 +1394,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [“利剑27”前推西南诸岛 美日验证持续作战能力](https://www.rfa.org/mandarin/guoji/yatai/2026/10/29/keen-sword72-exercise/)
+## “利剑27”前推西南诸岛 美日验证持续作战能力
 
 *2026-10-29*
 
@@ -1446,7 +1446,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [人权工作者：以”有罪推定”原则对抗跨国镇压](https://www.rfa.org/mandarin/guoji/2026/10/12/transnational-repression-leeminzhe/)
+## 人权工作者：以”有罪推定”原则对抗跨国镇压
 
 *2026-10-12*
 
@@ -1476,7 +1476,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [多地查账从企业个人继续扩大  寺庙、道观也成对象](https://www.rfa.org/mandarin/shehui/2026/11/10/china-tax-audits-temples-income-tax-fines-economic-downturn/)
+## 多地查账从企业个人继续扩大  寺庙、道观也成对象
 
 *2026-11-10*
 
@@ -1510,7 +1510,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [美国中期选举国会易手　对华政策面临新博弈](https://www.rfa.org/mandarin/shehui/2026/11/05/zhongguo-meiguo-zhongqi-xuanju-guohui-zhong-mei-guanxi-dui-hua-zhengce-22-china-us-midterm-elections-congress-us-china-relations-policy-toward-china/)
+## 美国中期选举国会易手　对华政策面临新博弈
 
 *2026-11-05*
 
@@ -1554,7 +1554,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-## [深圳APEC加强安保　桑拿店须上传顾客身分](https://www.rfa.org/mandarin/shehui/2026/11/04/china-apec-heightened-security-shenzhen-restrictions-on-kitchen-knives/)
+## 深圳APEC加强安保　桑拿店须上传顾客身分
 
 *2026-11-04*
 
@@ -1592,7 +1592,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 
 ---
-## [北京佳全教会牧师被批捕　七同工取保候审](https://www.rfa.org/mandarin/shehui/2026/10/29/china-family-gathering-religion-jiaquan-church-zhou-zixun/)
+## 北京佳全教会牧师被批捕　七同工取保候审
 
 *2026-10-29*
 
@@ -1630,7 +1630,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 
 ---
-## [姆巴佩称毛泽东独裁者  中国举国声讨](https://www.rfa.org/mandarin/shehui/2026/10/28/china-mbappe-mao-zedong-football-patriotism/)
+## 姆巴佩称毛泽东独裁者  中国举国声讨
 
 *2026-10-28*
 
@@ -1676,7 +1676,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 
 ---
-## [官称养老先靠自己 民众追问政府责任](https://www.rfa.org/mandarin/shehui/2026/10/21/china-elderly-care-ministry-of-human-resources-and-social-security-older-adults-social-security-funds/)
+## 官称养老先靠自己 民众追问政府责任
 
 *2026-10-21*
 
@@ -1710,7 +1710,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 
 ---
-## [五中全会前北京戒备 民兵守桥武警巡街](https://www.rfa.org/mandarin/shehui/2026/10/20/china-fifth-plenary-session-of-the-cpc-central-committee-dissidents-being-placed-under-surveillancemonitored-petitioners/)
+## 五中全会前北京戒备 民兵守桥武警巡街
 
 *2026-10-20*
 
@@ -1742,7 +1742,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 
 ---
-## [广州广福教会遭警方取缔 被迫搬离聚会场所](https://www.rfa.org/mandarin/shehui/2026/10/19/china-guangfu-church-ma-chao-suppression-of-a-church-christian-house-church/)
+## 广州广福教会遭警方取缔 被迫搬离聚会场所
 
 *2026-10-19*
 
@@ -1774,7 +1774,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 
 ---
-## [周末读书 / 安田峰俊： “恐龙研究，是中国少数仍然’正常’的领域”](https://www.rfa.org/mandarin/wenhua/2026/11/15/dinosaur-china-yasudaminetoshi/)
+## 周末读书 / 安田峰俊： “恐龙研究，是中国少数仍然’正常’的领域”
 
 *2026-11-15*
 
@@ -1810,7 +1810,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 
 ---
-## [郭德纲改编红歌被查：相声“红线”越来越窄？](https://www.rfa.org/mandarin/wenhua/2026/08/21/guo-de-gang-red-song-investigation-comedy-red-lines/)
+## 郭德纲改编红歌被查：相声“红线”越来越窄？
 
 *2026-08-21*
 
@@ -1850,7 +1850,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 
 ---
-## [台北“备份苹果”展  为历史留下记录](https://www.rfa.org/mandarin/guoji/yatai/gangtai/2026/06/29/hongkong-appledaily-exhibition-censorship-backup/)
+## 台北“备份苹果”展  为历史留下记录
 
 *2026-06-29*
 
@@ -1870,7 +1870,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 
 ---
-## [雪藏清单流出 三十部纪录片限制传播](https://www.rfa.org/mandarin/wenhua/2026/04/06/china-independent-documentary-independent-producer-banned/)
+## 雪藏清单流出 三十部纪录片限制传播
 
 *2026-04-06*
 
@@ -1902,7 +1902,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 
 ---
-## [中国清明档电影集中上映  官方强化叙事推介结构](https://www.rfa.org/mandarin/wenhua/2026/04/03/china-movie-mainstream-theme-ideology-revolution-qingming-festival/)
+## 中国清明档电影集中上映  官方强化叙事推介结构
 
 *2026-04-03*
 

@@ -5,7 +5,7 @@
 - 轉載條件：限非商業＋禁改作；僅限正職記者文字及資料新聞，專欄、評論、攝影、圖表及影音除外；須標明《報導者》出處並附原文連結。
 - 最新文章時間：2026-12-05 16:00 UTC
 
-## [【Long Game】陳子軒／等待運動場上的公民力量──更超越勝負、更開放參與的「洋流」](https://www.twreporter.org/a/saturday-features-long-game-quest-for-civic-energy-in-taiwan-sports-culture)
+## 【Long Game】陳子軒／等待運動場上的公民力量──更超越勝負、更開放參與的「洋流」
 
 *2026-12-04*
 
@@ -121,7 +121,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 
 ---
-## [陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？](https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes)
+## 陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？
 
 *2026-12-03*
 
@@ -229,7 +229,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 
 ---
-## [徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪](https://www.twreporter.org/a/opinion-chen-po-liang-20-years-100-caps)
+## 徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪
 
 *2026-12-01*
 
@@ -403,7 +403,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 
 ---
-## [【選後觀察】張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳](https://www.twreporter.org/a/2026-local-elections-teng-chi-chang-view)
+## 【選後觀察】張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳
 
 *2026-11-28*
 
@@ -475,7 +475,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 
 ---
-## [【選後觀察】野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央](https://www.twreporter.org/a/2026-local-elections-nojima-tsuyoshi-view)
+## 【選後觀察】野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央
 
 *2026-11-28*
 
@@ -571,7 +571,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 
 ---
-## [【選後觀察】王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲](https://www.twreporter.org/a/2026-local-elections-yi-ting-wang-view)
+## 【選後觀察】王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲
 
 *2026-11-28*
 
@@ -643,7 +643,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 
 ---
-## [【選後觀察】卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察](https://www.twreporter.org/a/2026-local-elections-chung-pei-pien-view)
+## 【選後觀察】卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察
 
 *2026-11-28*
 
@@ -729,7 +729,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 
 ---
-## [18張圖表，帶你看2026九合一大選關鍵結果](https://www.twreporter.org/a/data-reporter-2026-local-elections-result-charts)
+## 18張圖表，帶你看2026九合一大選關鍵結果
 
 *2026-11-28*
 
@@ -877,7 +877,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 
 ---
-## [【選後觀察】小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view)
+## 【選後觀察】小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題
 
 *2026-11-28*
 
@@ -959,7 +959,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 
 ---
-## [連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身](https://www.twreporter.org/a/opinion-iwp-cate-dicharry)
+## 連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身
 
 *2026-11-26*
 
@@ -1117,7 +1117,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 
 ---
-## [劉千鈺、鄭宇辰／當影像成為有機的物質總和：2026巴塞隆納實驗攝影節](https://www.twreporter.org/a/photo-barcelona-experimental-photo-festival-2026)
+## 劉千鈺、鄭宇辰／當影像成為有機的物質總和：2026巴塞隆納實驗攝影節
 
 *2026-12-05*
 
@@ -1335,7 +1335,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 
 ---
-## [家人缺席之後：陪伴陌生人走完最後一程的有緣人](https://www.twreporter.org/a/age-of-disconnection-strangers-last-journey)
+## 家人缺席之後：陪伴陌生人走完最後一程的有緣人
 
 *2026-09-16*
 
@@ -1485,7 +1485,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 
 ---
-## [【總論篇】檢視六都市長候選人政見：擴大公共服務，誰能做到制度和效率改革？](https://www.twreporter.org/a/2026-local-elections-municipality-mayor-candidates-policies-introduction)
+## 【總論篇】檢視六都市長候選人政見：擴大公共服務，誰能做到制度和效率改革？
 
 *2026-11-24*
 
@@ -1619,7 +1619,7 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 
 ---
-## [【Hello World】當晶片的巨人在間諜醜聞中難堪倒下，黃仁勳下台風暴洗牌美中台晶片賽局？](https://www.twreporter.org/a/hello-world-2026-11-12)
+## 【Hello World】當晶片的巨人在間諜醜聞中難堪倒下，黃仁勳下台風暴洗牌美中台晶片賽局？
 
 *2026-11-11*
 
@@ -1821,7 +1821,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 
 ---
-## [吃盤乾炒牛河，找到善惡背後的理解──《善男信女》楊兩全的香港浮世繪](https://www.twreporter.org/a/2026-taipei-golden-horse-film-festival-we-are-born-good)
+## 吃盤乾炒牛河，找到善惡背後的理解──《善男信女》楊兩全的香港浮世繪
 
 *2026-11-20*
 
@@ -1965,7 +1965,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 
 ---
-## [【POV遊戲】通學路上：體驗孩童上學考驗](https://www.twreporter.org/a/school-zone-safety-pov-game)
+## 【POV遊戲】通學路上：體驗孩童上學考驗
 
 *2026-11-12*
 
@@ -2053,7 +2053,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 
 ---
-## [Bolt司機台64線丟包乘客案，國民法官一審「遺棄致死罪」判刑13年](https://www.twreporter.org/a/bolt-driver-gets-13-years-in-fatal-abandonment-case)
+## Bolt司機台64線丟包乘客案，國民法官一審「遺棄致死罪」判刑13年
 
 *2026-11-05*
 
@@ -2187,7 +2187,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 
 ---
-## [那一天來臨前，我該怎麼做──善終對話，持續進行](https://www.twreporter.org/a/controversy-over-vsed-in-taiwan-end-of-life-conversations)
+## 那一天來臨前，我該怎麼做──善終對話，持續進行
 
 *2026-10-27*
 
@@ -2297,7 +2297,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 
 ---
-## [台南廢棄物爆炸毀民宅：溯源失靈、難究責，居民災後3週仍求償無門](https://www.twreporter.org/a/tainan-magnesium-explosion)
+## 台南廢棄物爆炸毀民宅：溯源失靈、難究責，居民災後3週仍求償無門
 
 *2026-09-13*
 
@@ -2501,7 +2501,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 
 ---
-## [8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投](https://www.twreporter.org/a/2026-local-elections-referendum-to-abolish-the-nuclear-free-policy)
+## 8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投
 
 *2026-11-19*
 
@@ -2671,7 +2671,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 
 ---
-## [從保護學生到成為教師噩夢：校事會議三次修法，能否走出信任危機？](https://www.twreporter.org/a/amendment-of-the-campus-incident-resolution-council-regulations)
+## 從保護學生到成為教師噩夢：校事會議三次修法，能否走出信任危機？
 
 *2026-10-07*
 
@@ -2843,7 +2843,7 @@ A老師認為，問卷存在嚴重瑕疵，三題除了預設「老師有大吼�
 
 
 ---
-## [線上收聽：《報導者》Podcast節目The Real Story、路邊攤計畫列表](https://www.twreporter.org/a/podcast-list)
+## 線上收聽：《報導者》Podcast節目The Real Story、路邊攤計畫列表
 
 *2021-12-22*
 
@@ -2931,7 +2931,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 
 ---
-## [【圖輯】金馬63：把艱難化為永恆的光](https://www.twreporter.org/a/photo-2026-taipei-golden-horse-film-festival)
+## 【圖輯】金馬63：把艱難化為永恆的光
 
 *2026-11-22*
 
@@ -3043,7 +3043,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 
 ---
-## [詹育杰／在資本主義的無盡「後室」，尋找文化理論家馬克．費雪的藍色幽靈](https://www.twreporter.org/a/photo-backrooms-art-liminal-space-mark-fisher)
+## 詹育杰／在資本主義的無盡「後室」，尋找文化理論家馬克．費雪的藍色幽靈
 
 *2026-11-07*
 
@@ -3169,7 +3169,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 
 ---
-## [【Hello World】從天而降的「高山海嘯」：冰河退縮、救災矛盾和沉默的跨境預警，如何加劇尼泊爾世紀洪災？](https://www.twreporter.org/a/hello-world-2026-08-31)
+## 【Hello World】從天而降的「高山海嘯」：冰河退縮、救災矛盾和沉默的跨境預警，如何加劇尼泊爾世紀洪災？
 
 *2026-08-30*
 
@@ -3297,7 +3297,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 
 ---
-## [「高深」莫測，三度發布紅色警戒又解除：花蓮萬里溪堰塞湖穩定溢流，互動地圖看災防過程](https://www.twreporter.org/a/hualien-wanli-creek-barrier-lake)
+## 「高深」莫測，三度發布紅色警戒又解除：花蓮萬里溪堰塞湖穩定溢流，互動地圖看災防過程
 
 *2026-07-21*
 
@@ -3439,7 +3439,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 
 ---
-## [【Data Reporter】獨家圖解：橋梁機車道實體分隔島拆除後，交通事故降低多少？](https://www.twreporter.org/a/rethinking-motorcycle-lane-safety-on-the-danjiang-bridge-2)
+## 【Data Reporter】獨家圖解：橋梁機車道實體分隔島拆除後，交通事故降低多少？
 
 *2026-06-10*
 
@@ -3591,7 +3591,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 
 ---
-## [《報導者》常見問題 Q&A](https://www.twreporter.org/a/about-us-questions)
+## 《報導者》常見問題 Q&A
 
 *2018-07-31*
 
@@ -3725,7 +3725,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 
 ---
-## [《報導者》影響力報告：看見深度追蹤報導對社會的實質改變](https://www.twreporter.org/a/impact-and-annual-report)
+## 《報導者》影響力報告：看見深度追蹤報導對社會的實質改變
 
 *2021-02-08*
 
@@ -3801,7 +3801,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 
 ---
-## [《報導者》公益合作](https://www.twreporter.org/a/cooperation)
+## 《報導者》公益合作
 
 *2024-06-27*
 
@@ -3871,7 +3871,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 
 ---
-## [5個方法讓你第一時間掌握《報導者》最新消息](https://www.twreporter.org/a/how-to-follow-the-reporter)
+## 5個方法讓你第一時間掌握《報導者》最新消息
 
 *2020-02-08*
 
@@ -3937,7 +3937,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 
 ---
-## [授權許可](https://www.twreporter.org/a/license-footer)
+## 授權許可
 
 *2015-12-14*
 
@@ -3987,7 +3987,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 
 ---
-## [報導者－隱私權保護](https://www.twreporter.org/a/privacy-footer)
+## 報導者－隱私權保護
 
 *2015-12-14*
 

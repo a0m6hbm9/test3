@@ -6,7 +6,7 @@
 - 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-05 01:56 UTC
 
-## [【澳洲都有未知紅線？】新國防法允許『秘密法律』惹爭議](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-government-secret-laws-defence-legislation/iusw2fa6u)
+## 【澳洲都有未知紅線？】新國防法允許『秘密法律』惹爭議
 
 *2026-12-05*
 
@@ -90,7 +90,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## [【五年過千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-native-wildlife-licence-to-kill-permits-wombats-kangaroos-report/av0wawwrd)
+## 【五年過千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批
 
 *2026-12-05*
 
@@ -144,7 +144,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## [Woolworths 遭黑客入侵 1,400 萬顧客私隱恐外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-my-rewards-hack-scam/e1psmuzk8)
+## Woolworths 遭黑客入侵 1,400 萬顧客私隱恐外洩
 
 *2026-12-05*
 
@@ -200,7 +200,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## [維州新政府公布內閣名單 再有華裔議員任廳長](https://www.sbs.com.au/language/chinese/zh-hant/article/jess-wilson-victoria-ministry-opposition-greens-full-list/ma52jirre)
+## 維州新政府公布內閣名單 再有華裔議員任廳長
 
 *2026-12-03*
 
@@ -240,7 +240,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## [中國再延長對澳洲等49國免簽安排至2028年底](https://www.sbs.com.au/language/chinese/zh-hant/article/china-extends-visa-free-entry-for-australia-until-the-end-of-2028/vo4lkanu4)
+## 中國再延長對澳洲等49國免簽安排至2028年底
 
 *2026-12-02*
 
@@ -274,7 +274,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## [財長警告明年經濟恐更差 專家教路慳錢應對2027年挑戰](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-cost-of-living-economic-pain-jim-chalmers-household-finance-tips-2027/7jfsct1zy)
+## 財長警告明年經濟恐更差 專家教路慳錢應對2027年挑戰
 
 *2026-11-24*
 
@@ -370,7 +370,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 
 ---
-## [生活成本高企 三代同堂如何住得和諧？](https://www.sbs.com.au/language/chinese/zh-hant/article/three-generation-living-under-the-same-roof-amid-cost-of-living-crisis-in-australia/ab9myu0k8)
+## 生活成本高企 三代同堂如何住得和諧？
 
 *2026-11-13*
 
@@ -480,7 +480,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## [美國投資大師「股神」巴菲特逝世 終年96歲](https://www.sbs.com.au/language/chinese/zh-hant/article/us-billionaire-warren-buffett-dies-aged-96/b7l7j0q3p)
+## 美國投資大師「股神」巴菲特逝世 終年96歲
 
 *2026-12-02*
 
@@ -518,7 +518,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 
 ---
-## [再有本地公司受網絡攻擊影響 客戶護照資料或外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/flight-centre-data-breach-passport-information-exposed/3r06dls6o)
+## 再有本地公司受網絡攻擊影響 客戶護照資料或外洩
 
 *2026-11-26*
 
@@ -558,7 +558,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 
 ---
-## [向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-national-pleads-guilty-to-trying-to-bribe-public-official-with-20-000/4a8welpbu)
+## 向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋
 
 *2026-08-20*
 
@@ -600,7 +600,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## [中國「國車」進軍澳洲 目標超越國際大品牌](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-auto-influx-hongqi-lands-in-australia-and-aim-to-surpass-tesla/8f5amrod7)
+## 中國「國車」進軍澳洲 目標超越國際大品牌
 
 *2026-08-18*
 
@@ -642,7 +642,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 
 ---
-## [澳洲前駐華大使：澳中世界觀分歧 難成真正夥伴](https://www.sbs.com.au/language/chinese/zh-hant/article/worldview-gulf-behind-strained-australia-and-china-ties/ml654pw6o)
+## 澳洲前駐華大使：澳中世界觀分歧 難成真正夥伴
 
 *2026-08-10*
 
@@ -694,7 +694,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## [工黨大會邀台灣代表出席 中方抗議無果離席抗議](https://www.sbs.com.au/language/chinese/zh-hant/article/china-protest-to-taiwan-rep-at-labor-conference/2xifqhezr)
+## 工黨大會邀台灣代表出席 中方抗議無果離席抗議
 
 *2026-07-27*
 
@@ -732,7 +732,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## [全澳多地本周末将持续出现高温天气](https://www.sbs.com.au/language/chinese/zh-hans/article/heat-wave-to-persist-across-many-parts-of-australia-this-weekend/73qrnvnv1)
+## 全澳多地本周末将持续出现高温天气
 
 *2026-12-04*
 
@@ -762,7 +762,7 @@ Share this with family and friends
 
 
 ---
-## [我們的團隊 - Meet the Cantonese team](https://www.sbs.com.au/language/chinese/zh-hant/article/meet-the-cantonese-team/zyzswxw37)
+## 我們的團隊 - Meet the Cantonese team
 
 *2014-09-26*
 

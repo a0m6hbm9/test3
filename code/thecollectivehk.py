@@ -731,7 +731,7 @@ def build_markdown(items):
             meta.append(it["published"].strftime("%Y-%m-%d"))
         if it["author"]:
             meta.append(it["author"])
-        lines.append("## [" + it["title"] + "](" + it["link"] + ")")
+        lines.append("## " + it["title"])
         if meta:
             lines.append("")
             lines.append("*" + "｜".join(meta) + "*")

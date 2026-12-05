@@ -6,7 +6,7 @@
 - 公帑資助聲明：BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-05 00:14 UTC
 
-## [調查：越來越多非洲年輕人欲赴中國留學就業](https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss)
+## 調查：越來越多非洲年輕人欲赴中國留學就業
 
 *2026-12-05*
 
@@ -98,7 +98,7 @@
 
 
 ---
-## [香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生](https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss)
+## 香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生
 
 *2026-12-04*
 
@@ -178,7 +178,7 @@
 
 
 ---
-## [黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴](https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss)
+## 黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴
 
 *2026-12-04*
 
@@ -208,7 +208,7 @@
 
 
 ---
-## [中國提新規 擬限制人類與機器人建立情感關係](https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss)
+## 中國提新規 擬限制人類與機器人建立情感關係
 
 *2026-12-04*
 
@@ -254,7 +254,7 @@
 
 
 ---
-## [黃仁勳在聽證會承認「晶片被走私到中國」](https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss)
+## 黃仁勳在聽證會承認「晶片被走私到中國」
 
 *2026-12-04*
 
@@ -342,7 +342,7 @@ Nvidia（輝達；英偉達）執行長黃仁勳在美國國會聽證會上，�
 
 
 ---
-## [在太空建造AI數據中心：更環保的方案還是高風險的實驗？](https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss)
+## 在太空建造AI數據中心：更環保的方案還是高風險的實驗？
 
 *2026-12-04*
 
@@ -460,7 +460,7 @@ SpaceX表示，希望在明年發射Starmind計劃的首顆衛星。根據美國
 
 
 ---
-## [今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高](https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss)
+## 今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高
 
 *2026-12-04*
 
@@ -542,7 +542,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 
 ---
-## [中國男子將一位日本女子推落東京鐵軌，將被控謀殺](https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss)
+## 中國男子將一位日本女子推落東京鐵軌，將被控謀殺
 
 *2026-12-03*
 
@@ -590,7 +590,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 
 ---
-## [Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭](https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss)
+## Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭
 
 *2026-12-01*
 
@@ -664,7 +664,7 @@ BBC科技記者柔伊·克萊因曼（Zoe Kleinman）說：沒有人是不可取
 
 
 ---
-## [中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治](https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss)
+## 中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治
 
 *2026-12-03*
 
@@ -748,7 +748,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 
 ---
-## [中餐獲聯合國教科文組織非物質文化遺產地位](https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss)
+## 中餐獲聯合國教科文組織非物質文化遺產地位
 
 *2026-12-03*
 
@@ -792,7 +792,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 
 ---
-## [俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損](https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss)
+## 俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損
 
 *2026-12-03*
 
@@ -894,7 +894,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 
 ---
-## [股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富](https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss)
+## 股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富
 
 *2026-12-02*
 
@@ -1016,7 +1016,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 
 ---
-## [美國國會議員如何拷問黃仁勳？](https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss)
+## 美國國會議員如何拷問黃仁勳？
 
 *2026-12-04*
 
@@ -1028,7 +1028,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 
 ---
-## [BBC記者如何跟隨普京報導中美俄峰會](https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad?at_medium=RSS&at_campaign=rss)
+## BBC記者如何跟隨普京報導中美俄峰會
 
 *2026-12-02*
 
@@ -1044,7 +1044,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 
 ---
-## [台灣「九合一」選舉落幕 誰才是真贏家？](https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad?at_medium=RSS&at_campaign=rss)
+## 台灣「九合一」選舉落幕 誰才是真贏家？
 
 *2026-11-29*
 
@@ -1064,7 +1064,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 
 ---
-## [台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長](https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss)
+## 台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長
 
 *2026-11-28*
 
@@ -1082,7 +1082,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 
 ---
-## [香港宏福苑大火一週年：災後餘生，家在何方？](https://www.bbc.com/zhongwen/articles/cqvg261dkxp7o/trad?at_medium=RSS&at_campaign=rss)
+## 香港宏福苑大火一週年：災後餘生，家在何方？
 
 *2026-11-24*
 
@@ -1104,7 +1104,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 
 ---
-## [美國國防部稱中國測試新型太空武器，可擊中衛星](https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss)
+## 美國國防部稱中國測試新型太空武器，可擊中衛星
 
 *2026-12-02*
 
@@ -1144,7 +1144,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 
 ---
-## [黃仁勳復職：英偉達風波如何暴露亞洲押注AI的風險](https://www.bbc.com/zhongwen/articles/cq62p0n4er0wo/trad?at_medium=RSS&at_campaign=rss)
+## 黃仁勳復職：英偉達風波如何暴露亞洲押注AI的風險
 
 *2026-11-27*
 
@@ -1242,7 +1242,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 
 ---
-## [中美俄「三巨頭」坐在了一起，世界正滑向大國共管嗎？](https://www.bbc.com/zhongwen/articles/cvglr9r243x6o/trad?at_medium=RSS&at_campaign=rss)
+## 中美俄「三巨頭」坐在了一起，世界正滑向大國共管嗎？
 
 *2026-11-19*
 
@@ -1376,7 +1376,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 
 ---
-## [分析：APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利](https://www.bbc.com/zhongwen/articles/cq702kdw845ro/trad?at_medium=RSS&at_campaign=rss)
+## 分析：APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利
 
 *2026-11-22*
 
@@ -1428,7 +1428,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 
 ---
-## [中美能源大戰，如何影響你的帳單？](https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/trad?at_medium=RSS&at_campaign=rss)
+## 中美能源大戰，如何影響你的帳單？
 
 *2026-11-12*
 
@@ -1598,7 +1598,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 
 ---
-## [香港宏福苑大火一年後：居民受壓、媒體噤聲，為何悼念也變得小心翼翼？](https://www.bbc.com/zhongwen/articles/cw8dv46pv125o/trad?at_medium=RSS&at_campaign=rss)
+## 香港宏福苑大火一年後：居民受壓、媒體噤聲，為何悼念也變得小心翼翼？
 
 *2026-11-24*
 
@@ -1814,7 +1814,7 @@ BBC中文梳理大火發生至周年前夕的社會氛圍，遺屬與居民如�
 
 
 ---
-## [宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案](https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad?at_medium=RSS&at_campaign=rss)
+## 宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案
 
 *2026-11-25*
 
@@ -1922,7 +1922,7 @@ Christy問女兒：「那你現在在哪裡？」
 
 
 ---
-## [白紙運動四年之後，上海青年公共空間去哪兒了？](https://www.bbc.com/zhongwen/articles/cwe851kg1kj1o/trad?at_medium=RSS&at_campaign=rss)
+## 白紙運動四年之後，上海青年公共空間去哪兒了？
 
 *2026-11-26*
 
@@ -2020,7 +2020,7 @@ BBC中文訪問仍在營業的酒吧老闆時，一些店主提到「白紙」�
 
 
 ---
-## [陳吉寧被調查：「清華系」失勢、「上海跳板」失靈與政治局委員落馬創紀錄](https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss)
+## 陳吉寧被調查：「清華系」失勢、「上海跳板」失靈與政治局委員落馬創紀錄
 
 *2026-11-24*
 
@@ -2120,7 +2120,7 @@ BBC中文訪問仍在營業的酒吧老闆時，一些店主提到「白紙」�
 
 
 ---
-## [「台灣乾爹」光環崩塌：黃仁勳事件如何震動台灣產業、政治與社會？](https://www.bbc.com/zhongwen/articles/cmn80j39wq06o/trad?at_medium=RSS&at_campaign=rss)
+## 「台灣乾爹」光環崩塌：黃仁勳事件如何震動台灣產業、政治與社會？
 
 *2026-11-13*
 
@@ -2222,7 +2222,7 @@ BBC中文解析台灣產業、政界與社會，如何重新審視這幾年來�
 
 
 ---
-## [失去伊朗石油供應，中國小型煉油廠如何應對？](https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss)
+## 失去伊朗石油供應，中國小型煉油廠如何應對？
 
 *2026-11-27*
 
@@ -2356,7 +2356,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 
 ---
-## [朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾](https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS&at_campaign=rss)
+## 朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾
 
 *2026-12-01*
 
@@ -2476,7 +2476,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 
 ---
-## [從台灣的倉頡換成大陸的漢語拼音：電腦輸入法會影響下一代學習中文嗎？](https://www.bbc.com/zhongwen/articles/cxq6e216p7ylo/trad?at_medium=RSS&at_campaign=rss)
+## 從台灣的倉頡換成大陸的漢語拼音：電腦輸入法會影響下一代學習中文嗎？
 
 *2026-11-20*
 
@@ -2642,7 +2642,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 
 ---
-## [台灣地方選舉倒數：「里長」赴中接受旅遊招待為何受到關注？](https://www.bbc.com/zhongwen/articles/cm3elx8gxdn3o/trad?at_medium=RSS&at_campaign=rss)
+## 台灣地方選舉倒數：「里長」赴中接受旅遊招待為何受到關注？
 
 *2026-11-16*
 
@@ -2750,7 +2750,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 
 ---
-## [美國人如何背棄特朗普——2026中期大選結果覆盤](https://www.bbc.com/zhongwen/resources/idt-eb5702ee-a7ac-4445-8942-456df0e95f0f?at_medium=RSS&at_campaign=rss)
+## 美國人如何背棄特朗普——2026中期大選結果覆盤
 
 *2026-11-13*
 
@@ -2878,7 +2878,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 
 ---
-## [不只「一孕傻三年」：懷孕如何重塑母親的大腦？](https://www.bbc.com/zhongwen/articles/cm20vzqlg18yo/trad?at_medium=RSS&at_campaign=rss)
+## 不只「一孕傻三年」：懷孕如何重塑母親的大腦？
 
 *2026-12-04*
 
@@ -2984,7 +2984,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 
 ---
-## [「心流」為何是幸福的關鍵？要如何進入狀態？](https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad?at_medium=RSS&at_campaign=rss)
+## 「心流」為何是幸福的關鍵？要如何進入狀態？
 
 *2026-12-02*
 
@@ -3076,7 +3076,7 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 
 
 ---
-## [獨自上高級餐廳，為何成為「照顧自己」的新潮流？](https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad?at_medium=RSS&at_campaign=rss)
+## 獨自上高級餐廳，為何成為「照顧自己」的新潮流？
 
 *2026-11-30*
 
@@ -3164,7 +3164,7 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 
 
 ---
-## [避孕藥為何不再是女性的首選](https://www.bbc.com/zhongwen/articles/cjkgk463wyw0o/trad?at_medium=RSS&at_campaign=rss)
+## 避孕藥為何不再是女性的首選
 
 *2026-12-01*
 
@@ -3288,7 +3288,7 @@ NHS指出，生育追蹤應用程式——利用體溫等測量來追蹤易孕�
 
 
 ---
-## [小行星撞地球有解嗎？科學家揭示首次行星防禦實驗成果](https://www.bbc.com/zhongwen/articles/crvg238j0g47o/trad?at_medium=RSS&at_campaign=rss)
+## 小行星撞地球有解嗎？科學家揭示首次行星防禦實驗成果
 
 *2026-11-27*
 
