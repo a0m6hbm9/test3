@@ -3,7 +3,7 @@
 - 官方網站：https://annielab.org/
 - 授權條款：CC BY-ND 4.0
 - 轉載條件：禁改作：須署名並附原文及授權連結。
-- 產生時間：2026-12-05 01:53 UTC
+- 最新文章時間：2026-12-03 05:43 UTC
 
 ## [Video of man twirling with firecrackers filmed in south India, unrelated to Delhi fire | annie lab](https://annielab.org/2026/12/03/video-of-man-twirling-with-firecrackers-filmed-in-south-india-unrelated-to-delhi-fire/)
 
