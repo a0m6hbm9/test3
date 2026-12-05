@@ -149,3 +149,22 @@
 🗂️ 12-05 02:45:51 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 02:45:51 │ HTTP 快取：條件式 revalidate 60 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 02:45:51 │ 完成：50 篇文章，共用 74.4 秒
+🚀 12-05 03:09:15 │ 自由亞洲電台普通話 RFA Mandarin 轉載器啟動（最多 50 篇，逾時 30 秒）
+📄 12-05 03:09:16 │ https://www.rfa.org/mandarin/ → 18 條連結（累計 18）
+📄 12-05 03:09:16 │ https://www.rfa.org/mandarin/yataibaodao → 1 條連結（累計 19）
+📄 12-05 03:09:17 │ https://www.rfa.org/mandarin/xinwenkuaixun → 6 條連結（累計 25）
+📄 12-05 03:09:17 │ https://www.rfa.org/mandarin/zhengzhi → 6 條連結（累計 31）
+📄 12-05 03:09:17 │ https://www.rfa.org/mandarin/guoji → 8 條連結（累計 39）
+📄 12-05 03:09:18 │ https://www.rfa.org/mandarin/shehui → 8 條連結（累計 47）
+📄 12-05 03:09:19 │ https://www.rfa.org/mandarin/wenhua → 9 條連結（累計 56）
+📄 12-05 03:09:20 │ https://www.rfa.org/mandarin/shangye/jingji → 7 條連結（累計 63）
+📄 12-05 03:09:20 │ https://www.rfa.org/mandarin/shishi-hecha → 15 條連結（累計 78）
+📄 12-05 03:09:21 │ https://www.rfa.org/mandarin/guandian/pinglun → 8 條連結（累計 86）
+✅ 12-05 03:09:21 │ 共取得 50 篇文章
+🧵 12-05 03:09:21 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 03:10:47 │ 圖片優化完成：共 0 張，0 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 03:10:47 │ 已寫入 /home/runner/work/test3/test3/feeds/rfamandarin.xml（316325 bytes）
+💾 12-05 03:10:47 │ 已寫入 /home/runner/work/test3/test3/feeds/rfamandarin.md（242112 bytes）
+🗂️ 12-05 03:10:47 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 03:10:47 │ HTTP 快取：條件式 revalidate 60 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 03:10:47 │ 完成：50 篇文章，共用 91.4 秒
