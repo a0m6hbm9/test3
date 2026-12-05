@@ -333,3 +333,23 @@
 🧯 12-05 05:19:06 │    https://thewitnesshk.com/
 🧯 12-05 05:19:06 │    https://thewitnesshk.com/
 🏁 12-05 05:19:06 │ 完成：10 篇文章，共用 16.5 秒
+🚀 12-05 05:26:28 │ 法庭線 The Witness 轉載器啟動（最多 50 篇，逾時 25 秒）
+📡 12-05 05:26:28 │ feed 內有 10 篇文章
+🔁 12-05 05:26:28 │ 第 1/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），2 秒後再試
+🔁 12-05 05:26:30 │ 第 2/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），4 秒後再試
+🔁 12-05 05:26:34 │ 第 3/3 次重試 https://thewitnesshk.com/（HTTPStatusError: HTTP 403），6 秒後再試
+⚠️ 12-05 05:26:40 │ 列表頁抓取失敗 https://thewitnesshk.com/（HTTPStatusError: HTTP 403）
+✅ 12-05 05:26:40 │ 共取得 10 篇文章
+🧵 12-05 05:26:40 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 05:26:41 │ 圖片優化完成：共 17 張，17 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 05:26:41 │ 已寫入 /home/runner/work/test3/test3/feeds/thewitness.xml（127576 bytes）
+💾 12-05 05:26:41 │ 已寫入 /home/runner/work/test3/test3/feeds/thewitness.md（51702 bytes）
+📊 12-05 05:26:41 │ 圖片 17 張：原始 10.29 MB → 最終 0.68 MB，總共慳咗 9.61 MB（93.4%）
+📊 12-05 05:26:41 │ q=75 : 17 張（100.00%）
+🗂️ 12-05 05:26:41 │ 狀態 DB 已更新：10 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 05:26:41 │ HTTP 快取：條件式 revalidate 1 次（304 用返快取 body），直接命中 0 次
+🧯 12-05 05:26:41 │ Stale 兜底：3 次因 origin 掛咗／被拒／錯誤而用返過期快取：
+🧯 12-05 05:26:41 │    https://thewitnesshk.com/
+🧯 12-05 05:26:41 │    https://thewitnesshk.com/
+🧯 12-05 05:26:41 │    https://thewitnesshk.com/
+🏁 12-05 05:26:41 │ 完成：10 篇文章，共用 13.1 秒
