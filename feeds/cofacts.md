@@ -3,8 +3,56 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-05 05:21 UTC
+- 最新文章時間：2026-12-05 05:55 UTC
 
+## [https://www.facebook.com/share/r/1AC9hEDvoK/](https://cofacts.tw/article/2muvz0zz9gv2a)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1AC9hEDvoK/
+
+> 原文出處：[https://www.facebook.com/share/r/1AC9hEDvoK/](https://cofacts.tw/article/2muvz0zz9gv2a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## [https://www.threads.com/share/BBuJe8blIl](https://cofacts.tw/article/xtwq3kijb60o)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BBuJe8blIl
+
+> 原文出處：[https://www.threads.com/share/BBuJe8blIl](https://cofacts.tw/article/xtwq3kijb60o)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## [索羅斯到底有多邪惡？](https://cofacts.tw/article/2os57mxpwwjdh)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+索羅斯到底有多邪惡？
+
+不說不知：原來在二戰期間，索羅斯曾經有過跟納粹合作的黑歷史。
+
+當時，由於其猶太人身份，索羅斯曾假扮為一名匈牙利農業部官員的基督教教子，以作掩護。而該名官員的工作是什麼？就是負責清點遭沒收的猶太人宅邸財產。
+
+索羅斯後來親口承認，自己也有幫忙充公（confiscate）猶太人的財產。
+
+在 1998 年的一次訪問中，這位金融巨鱷就被問到這段往事。令人心寒的是，當主持人詢問他有沒有後悔的時候，他竟然嬉皮笑臉地說：「一點也不。」（"No feeling of guilt?" "No."）
+
+其實筆者之前也知道，索羅斯不是什麼好東西。但是由於最近他成為熱搜話題，YouTube 給我推了他 30 年前的訪問，這才讓筆者領教到：竟然有人可以邪惡到這個地步。
+
+而這位魔鬼的化身（筆者實在想不到其他表達），就是沈黑熊背後的金主。大家覺得有不有趣？
+
+參考影片
+
+https://youtu.be/Qznc4_NJZ5Q?si=BoD6UAbErnRlaA6u
+
+#政治 #歷史 #納粹 #索羅斯 #台灣 #時事 #猶太人 #沈伯洋
+
+> 原文出處：[索羅斯到底有多邪惡？](https://cofacts.tw/article/2os57mxpwwjdh)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## [世界上最奇特的17种水果，不仅长相怪异奇葩，口味更是颠覆想象。](https://cofacts.tw/article/jjmmRKIBEY7yIwhpVVMK)
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
@@ -764,95 +812,3 @@ https://liff.line.me/1454987169-1WAXAP3K/v3/article/LXo8jPa?utm_source=lineshare
 支援中心 Line ID：@528pronu
 
 > 原文出處：[為了保護您的 Apple ID 帳號安全並防止 ID 被鎖定，請立即處理異常購買行為。](https://cofacts.tw/article/3khwjvgy1i0yr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [(star)(star)優惠說明(star)(star)](https://cofacts.tw/article/3ozatixes1nau)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-(star)(star)優惠說明(star)(star)
-
-(Santa Claus)購買資格:
-
-1. 會員 :
-
-購買 B. C. 5000PV
-
-必選:  NP 6+1 或 S1-8+1 (2選1)
-
-2. 入會新人:
-
-購買 B. C. 5000PV
-
-必選:  入會NP 6+1
-
-(Santa Claus) 優惠一說明:
-
-(tree)買A方案 6+1 :
-
-適逢本次活動 【再送1 罐】
-
-(tree)買B方案 簡稱 18+3:
-
-常態贈品１套
-
-適逢本次活動 【再送3 罐】
-
-(soccer) 可自由配 :
-
-(sparkles)必須購6+1套組一套,  其他自由搭配。
-
-(sparkles)業績達1650 PV
-
-(tree)買C方案, 簡稱 36+6
-
-常態贈品：送3套+N4.N5各一罐
-
-適逢本次活動 【再送6 罐】
-
-(soccer) 可自由配 :
-
-(sparkles)使用2個經營權購買者: 每一經營權必須購買6+1  一套,其他自由配。
-
-(sparkles)使用1個經營權購買者: 只須購買6+1  一套, 其他自由配。
-
-(sparkles)合計業績達3300 PV
-
-(Santa Claus)優惠三說明:
-
-3 萬元【產品兌換劵】(cracker)
-
-* 兌換品項: 十全十美系列任選
-
-* 兌換日期: 2027.1/1~2027.3/31止。
-
-* 兌換之產品不計算PV。
-
-買罐裝送罐裝
-
-買旅組送旅組
-
-(earth)芙瑞納股份有限公司
-
-> 原文出處：[(star)(star)優惠說明(star)(star)](https://cofacts.tw/article/3ozatixes1nau)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [https://www.instagram.com/reel/DggnsNjgVxS/?avpt=MXF3bHlpdHY5bTJhdg==](https://cofacts.tw/article/34glv354tlaa3)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://www.instagram.com/reel/DggnsNjgVxS/?avpt=MXF3bHlpdHY5bTJhdg==
-
-> 原文出處：[https://www.instagram.com/reel/DggnsNjgVxS/?avpt=MXF3bHlpdHY5bTJhdg==](https://cofacts.tw/article/34glv354tlaa3)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [脆很多人無法私訊 那麻煩大家加入我LINE好友ID：](https://cofacts.tw/article/8ua6k5f2vgxt)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-脆很多人無法私訊 那麻煩大家加入我LINE好友ID：
-
-> 原文出處：[脆很多人無法私訊 那麻煩大家加入我LINE好友ID：](https://cofacts.tw/article/8ua6k5f2vgxt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
