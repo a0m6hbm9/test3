@@ -355,11 +355,29 @@ def parse_feed(raw_bytes):
     return items
 
 
+JUNK_IMAGE_MARKERS = (
+    "unslider", "/media/system/", "prev.png", "next.png",
+    "spacer.gif", "blank.gif", "pixel.gif", "/icons/", "tracking",
+)
+
+
+def _is_junk_image_url(src):
+    s = (src or "").lower()
+    return any(marker in s for marker in JUNK_IMAGE_MARKERS)
+
+
 def _clean_soup_for_content(soup):
     for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "iframe", "noscript", "button"]):
         tag.decompose()
     for tag in soup.select("[class*='googlesitekit'], [id*='googlesitekit']"):
         tag.decompose()
+    for el in list(soup.find_all("img")):
+        src = (el.get("src") or el.get("data-src") or "")
+        if _is_junk_image_url(src):
+            el.decompose()
+    for el in list(soup.find_all(string=True)):
+        if re.match(r"^\w[\w ]{0,30}:\s*https?://\S+$", str(el).strip()):
+            el.extract()
     return soup
 
 
@@ -828,7 +846,10 @@ async def fetch_items(client):
         m = re.search(r"(2\d{3})[-/](\d{1,2})[-/](\d{1,2})", url)
         if m:
             return m.group(1) + f"{int(m.group(2)):02d}" + f"{int(m.group(3)):02d}"
-        m = re.search(r"(2\d{3})[-/](\d{1,2})", url)
+        m = re.search(r"(?<!\d)(2\d{3})(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])(?!\d)", url)
+        if m:
+            return m.group(1) + m.group(2) + m.group(3)
+        m = re.search(r"(?<!\d)(2\d{3})[-/](\d{1,2})(?!\d)", url)
         if m:
             return m.group(1) + f"{int(m.group(2)):02d}" + "00"
         return re.sub(r"\D", "", lastmod)[:8]

@@ -354,11 +354,29 @@ def parse_feed(raw_bytes):
     return items
 
 
+JUNK_IMAGE_MARKERS = (
+    "unslider", "/media/system/", "prev.png", "next.png",
+    "spacer.gif", "blank.gif", "pixel.gif", "/icons/", "tracking",
+)
+
+
+def _is_junk_image_url(src):
+    s = (src or "").lower()
+    return any(marker in s for marker in JUNK_IMAGE_MARKERS)
+
+
 def _clean_soup_for_content(soup):
     for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "iframe", "noscript", "button"]):
         tag.decompose()
     for tag in soup.select("[class*='googlesitekit'], [id*='googlesitekit']"):
         tag.decompose()
+    for el in list(soup.find_all("img")):
+        src = (el.get("src") or el.get("data-src") or "")
+        if _is_junk_image_url(src):
+            el.decompose()
+    for el in list(soup.find_all(string=True)):
+        if re.match(r"^\w[\w ]{0,30}:\s*https?://\S+$", str(el).strip()):
+            el.extract()
     return soup
 
 
