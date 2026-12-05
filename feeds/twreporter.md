@@ -9,7 +9,7 @@
 
 *2026-12-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261202183947-f4d3bdf5a735f88d8a513cbe1b73abbc-mobile.jpg&q=75)
+![2026年地方選舉期間，「洋流」展現民眾自發參與、創作與組織的公民力量。從選舉現場回望台灣的運動文化，讓人思考如何讓這股公民參與的能量在運動場域中累積，建立超越競技勝負的社群認同。圖為10月15日晚間，民眾綁上飄帶，參與民進黨台北市長參選人沈伯洋在林森公園舉辦的肥皂箱活動。（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261202183947-f4d3bdf5a735f88d8a513cbe1b73abbc-mobile.jpg&q=75)
 
 如果台灣的運動場子，也能有這般熱鬧，那該有多好？
 
@@ -27,7 +27,7 @@
 
 從飄帶、花襯衫、船員證，到各式由支持者創作的圖像與歌曲，「洋流」所呈現的，其實是許多運動迷相當熟悉的文化實踐形式。人們透過共同的符號辨識彼此，透過社群媒體建立關係，再從虛擬空間走向街頭，確認自己是某個共同體的一分子。「 洋流祭 」有獨立樂團的演出、市民共同創作的競選歌曲、應援小物交換，也有與城市治理相關的互動活動；「 市民動起來，城市行動展 」就像一場迷群的嘉年華。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261202183521-111ed9cad738ab3248e5fd23780a1c48-mobile.jpg&q=75)
+![從飄帶、花襯衫、船員證，到各式由支持者創作的圖像與歌曲，「洋流」呈現許多運動迷相當熟悉的文化實踐形式。圖為2026年11月27號洋流大車掃，支持者帶著各式小物於龍山寺等候。（攝影／王崴漢）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261202183521-111ed9cad738ab3248e5fd23780a1c48-mobile.jpg&q=75)
 
 台灣職業運動近年在主場娛樂、主題日與周邊商品的經營上，確實有長足的進步。但當球團愈來愈擅長為球迷設計各式各樣的消費內容時，我們是否也給予了球迷足夠的空間，讓他們自己為支持的球隊形塑文化？
 
@@ -41,7 +41,7 @@
 
 我知道，我知道，講了那麼多，悍將終究還是蔡家的、兄弟還是辜家的、龍隊還是魏家的，但是它們可以不那麼富邦、不那麼中信、不那麼頂新。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204094046-975f234983ae446c84aa4d62d87f14d3-mobile.jpg&q=40)
+![2026年2月26日，台日棒球國際交流賽於台北大巨蛋舉行，場邊的球迷隨著啦啦隊唱起應援歌曲。近年台灣職業運動在主場娛樂與商品經營上有所進展，作者期待能有更多空間，讓球迷自主組織、參與決策，共同形塑球隊的文化。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204094046-975f234983ae446c84aa4d62d87f14d3-mobile.jpg&q=40)
 
 球隊所有權的提問，就跟政府究竟是全民的、還是行政官僚的一樣，不是嗎？精神上，我們都希望政府真正屬於全民，但實際執行公共政策、掌握行政權力的，仍是從總統到市長所領導的行政體系。運動場上也是，球隊究竟是誰的？當然，即便是歐洲許多奠基於社區的俱樂部，球迷也未必真正擁有球隊經濟上的所有權，但是價值面與文化面的所有權，卻可以有極大的協商空間。
 
@@ -65,27 +65,27 @@
 
 Long Game，《報導者》的運動專欄，由研究專長為運動社會學、流行文化與媒體觀察的國立體育大學體育研究所教授、美國職棒MLB球評陳子軒執筆。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260206155449-0fc5bef299f95ce855c58480557d0d31-w400.jpg&q=75)
+![陳子軒／I "Left" My Heart in St. Pauli：走進左派足球烏托邦](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260206155449-0fc5bef299f95ce855c58480557d0d31-w400.jpg&q=75)
 
 「球迷來拿票會聊天、吐露失業、求職等生活狀況，讓足球成為社工介入的契機。」1月親赴德國球場觀賽，陳子軒近距離感受聖保利這支以左派價值聞名的球隊，如何在票價、球迷經營與隊歌文化的爭辯之中，實踐另類思維。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220921120954-f998d8d2997081c968f01e193256c337-w400.jpg&q=75)
+![陳子軒／穿越時空「在一起」，二手球衣，最高！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220921120954-f998d8d2997081c968f01e193256c337-w400.jpg&q=75)
 
 一件球衣，能有多少故事，能有多少價值？與其他時尚產業不同，球衣的商品化，與球迷的認同是高度相關的。二手球衣的復興，賦予球迷擁有歷史的幻覺，而這正是運動英雄的魅力所在。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261030150752-c87d0eee41e74665231c04faf1a2bf81-w400.jpg&q=75)
+![陳子軒／飛呀！終於飛出去了──敬一杯逝去的，以及一直都在的釀酒人們](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261030150752-c87d0eee41e74665231c04faf1a2bf81-w400.jpg&q=75)
 
 這一次，釀酒人不再只是那支讓人拿來開玩笑的爛隊。我們，是世界冠軍了。這一杯勝利的美樂淡啤，威斯康辛人等了太久。敬尤克，也敬所有曾經相信、失望，卻始終沒有離開的人。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221110183957-52df026b79571584741d1b2e687f9f16-w400.jpg&q=75)
+![陳子軒／房子不等於家──台灣職業運動與城市的距離](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221110183957-52df026b79571584741d1b2e687f9f16-w400.jpg&q=75)
 
 台灣47支運動聯盟球隊裡，目前有31支冠上城巿之名，職業運動的屬地主義目標終於落實了嗎？還是，球隊依舊是企業主的，冠名只是一種行銷，球迷與居民建立都市認同的投射、進而深化運動底蘊，仍是夢一場？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260302052623-a99f7f2656c0bff099505fa8c7f56be1-w400.jpg&q=75)
+![台式應援文化如何煉成？從激情棒球迷的汽笛、喊聲，到專業音樂人的Team Taiwan](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260302052623-a99f7f2656c0bff099505fa8c7f56be1-w400.jpg&q=75)
 
 在〈台灣尚勇〉成為全民金曲的當下，我們採訪多位塑造球場聲響的關鍵人物，討論寶島如何在美日韓影響下，從「便當便當」吼唱出Team Taiwan的台式棒球應援之路⋯⋯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260306103218-63bb0cbfb6f9c114851f691352b05968-w400.png&q=75)
+![從Team Taiwan「聽台灣」：以世界音樂資料庫鑑定台灣棒球音樂DNA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260306103218-63bb0cbfb6f9c114851f691352b05968-w400.png&q=75)
 
 「來到棒球場上，我們總是希望自己支持的球隊和別人不同，逐漸發展出各隊特色，接著又希望自己的國家隊和別人不同，所以我們會引用台灣的既有元素，或者從零開始建立台灣的模樣。」
 
@@ -99,7 +99,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -111,11 +111,11 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【Long Game】陳子軒／等待運動場上的公民力量──更超越勝負、更開放參與的「洋流」](https://www.twreporter.org/a/saturday-features-long-game-quest-for-civic-energy-in-taiwan-sports-culture)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -127,7 +127,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 評鑑通過、年度考核無異常的精神護理之家，接連傳出住民死亡，死者的遺書更揭露機構超收與虐待問題。這件悲劇令人不安的是監督制度的死亡。我們需要機構工作者的吹哨者制度，讓他們敢說、說了有用，否則很難保證下一個悲劇不會發生。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261203172731-2f89ee3e8fde40f3d973dd49c5357d65-mobile.jpg&q=75)
+![（攝影／黃世澤）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261203172731-2f89ee3e8fde40f3d973dd49c5357d65-mobile.jpg&q=75)
 
 這件悲劇令人不安的，不只是事件本身揭露的虐待與住民死亡，而是監督制度的死亡。 這兩家機構分別在2024、2025年通過衛福部的評鑑，而地方政府衛生局的年度考核也從未回報異常。為何一個受虐精神疾患住民只能把求救訊息寫在鞋底的護理之家，在「制度」運作中卻是「合格」的機構？監督、考核的公信力何在？如果政府的評鑑並不反映真實，人民又該如何為家人選擇安心的住宿照顧處所？
 
@@ -157,7 +157,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 然而，仔細檢視法條，照顧機構的吹哨制度不能照抄《食安法》，既有的吹哨者保護制度也有缺口：
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261203173020-cb132c6385945cafb0507aadbf919d95-mobile.jpg&q=75)
+![新北市蘆洲區敏金精神護理之家涉超收、非法拘禁住民，現場空間擁擠，部分住民只能睡在沙發或打地舖就寢。（圖片提供／新北檢／中央社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261203173020-cb132c6385945cafb0507aadbf919d95-mobile.jpg&q=75)
 
 通報之後怎麼處理，決定了下一次還有沒有人願意通報。參考馮語婕論文，我主張把介入時間點往前移，並依嚴重程度分級處理：
 
@@ -173,27 +173,27 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 衛福部此刻啟動抽查、檢討申訴機制是必要的，但抽查看到的只是查核「當天」。每天都在現場的，是照顧工作者。如果我們讓他們敢說、說了有用、說了不會被犧牲，下一次，或許就不必等到有人把求救訊息寫在鞋底。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251122184028-ebe2da3a69b1dd314adbf9b3d12698df-w400.jpg&q=75)
+![評鑑及補助申請文件的產地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251122184028-ebe2da3a69b1dd314adbf9b3d12698df-w400.jpg&q=75)
 
 「老人家是人，不是商品，要有活著的尊嚴。」《報導者》獨家訪問一名「評鑑顧問」，他坦承，有些機構在他協助之下獲得品質優秀的獎勵補助，但照顧現場卻讓他「看了心好痛」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241212154755-392199df1a74496ca3310e15d8117a22-w400.jpg&q=75)
+![陳正芬／頻繁的長照悲歌不該是台灣老化的宿命​​──長照3.0應如何亡羊補牢？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241212154755-392199df1a74496ca3310e15d8117a22-w400.jpg&q=75)
 
 台灣又再度發生家庭照顧者殺人事件。讓已沒有照顧能力或意願的家庭照顧者能尋求專業人員協助，並讓「照顧安排」成為家庭公開討論的事項──這兩件事是台灣進入超高齡社會之際，必得改變的社會文化氛圍。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180128145404-a415f564a029fbfc88f30d9e6f56091d-mobile.jpg&q=75)
+![大家一起來演戲——看不見真相的長照機構評鑑。（攝影／吳逸驊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180128145404-a415f564a029fbfc88f30d9e6f56091d-mobile.jpg&q=75)
 
 究竟，長照機構評鑑為何會落到「看不到真相」、「看到了也無法打差評」、「打了差評也不能要他關門」的循環裡呢？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180213155823-34f8122390d7bfc14c2fae3f5188c216-mobile.jpg&q=75)
+![進入長照機構後，一個街友之死。（攝影／余志偉）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180213155823-34f8122390d7bfc14c2fae3f5188c216-mobile.jpg&q=75)
 
 一名街友，進入長照機構後失聯，再次見到已是冰冷的屍體。這中間出了什麼問題？為什麼街友安置成為無奈的結構循環？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20190608113045-7c6bbbc0f7563378631196d98b04757b-w400.jpg&q=75)
+![【投書】一場生命的障礙賽——精障者返家之路，難以跨越的醫療與社區斷層_(攝影/曾原信)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20190608113045-7c6bbbc0f7563378631196d98b04757b-w400.jpg&q=75)
 
 精神障礙服務的思維能否從「醫療」走向「人權」，從居住空間、健保制度給付等開始變革，讓患者能自立生活？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20190608111748-128c9de8c4300139fc2ed0fdd69622dd-w400.jpg&q=75)
+![台北洲美社區家園風波下，難以突破的恐懼與成見_(攝影/曾原信)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20190608111748-128c9de8c4300139fc2ed0fdd69622dd-w400.jpg&q=75)
 
 儘管台灣簽署多項國際人權公約，但近日洲美社區家園遭在地抵制，再次讓人看到成見從未改變，融入社區的理想難如登天？
 
@@ -207,7 +207,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -219,11 +219,11 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？](https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -235,7 +235,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 全球上億足球人口，至今完成國際賽100場的球員，也僅有703位。費時20年又8個月，「台灣隊長」陳柏良在2026年11月完成這項里程碑，多少血汗換來的榮譽背後，卻是台灣足球史的艱辛和殘破。我們還要繼續這樣對待下一位可能達成紀錄者嗎？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201144120-9e7f122c830967ba3403f50060c51e5e-mobile.jpg&q=75)
+![中華男足於2026年11月11日在越南南定「天長體育場」（Sân Vận Động Thiên Trường）出戰 Casper Cup 2026國際友誼賽、對陣越南國家隊，隊長陳柏良率隊進入球場。該場比賽最終由越南隊以2：0擊敗中華男足。（攝影／何詩敏）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201144120-9e7f122c830967ba3403f50060c51e5e-mobile.jpg&q=75)
 
 全球上億的足球人口，至今完成國際賽100場的球員，全世界也僅有703位。
 
@@ -247,7 +247,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 但這個數字的背後，是一段從2006年2月22日起的長征：17歲的陳柏良獲日籍教練今井敏明拔擢，在亞洲盃資格賽對伊朗上場，是陳柏良第一次代表國家隊出賽；2026年11月14日，在越南對吉爾吉斯完成第100場國際賽出賽，其間歷經11任理事長、21任總教練，整整7,570天、超過20年的汗水、眼淚、付出與堅持。陳柏良將成為FIFA百場俱樂部中，達標歷時第三久的球員，這場長征並非他個人的歷程，他同時也見證並親身經歷了台灣足球這20年來的國際賽場足跡。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201143943-59de41cdd36247d0affe7aba57387f9e-mobile.jpg&q=75)
+![教練團和隊職員為陳柏良（圖前排17號）打造了一座紀念獎盃和「百場里程碑」，在台越戰賽後為這位備受敬重的「台灣隊長」進行一場寂寥、但慎重的加冕儀式。（攝影／何詩敏）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201143943-59de41cdd36247d0affe7aba57387f9e-mobile.jpg&q=75)
 
 這場跨世代的耐力賽，陳柏良花了20年又265天，是 有紀錄以來第三位耗時超過20年才完成百場的球員 ，僅次於馬爾地夫阿里・阿什法克（Ali Ashfaq）的23年又68天、安道爾馬克・普約爾（Marc Pujol）的22年47天。三位選手的共同點，是所屬國家隊世界排名都在150名以外，也就是全球末段班。
 
@@ -265,7 +265,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 （以上圖表互動版，請至： 不同洲際、國家，達100場以上的球員在場次累積的速度差異 ）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201144135-f58e6ebcb20cfd2f522859fbea54c9d4-mobile.jpg&q=75)
+![陳柏良歷時20年8個月才完成百場出賽紀錄，部分原因也是因為男足國家隊常處於「無賽可踢」的窘境。（攝影／何詩敏）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201144135-f58e6ebcb20cfd2f522859fbea54c9d4-mobile.jpg&q=75)
 
 為什麼費時20年才能達陣百場出賽？除了陳柏良因COVID-19疫情、隔離政策，以及國家隊遭到淘汰未取得世界盃與亞洲盃資格賽的晉級資格、有連續4年未代表國家隊出賽外，更主要的原因是，台灣男足許多時候根本「無賽可踢」。
 
@@ -283,7 +283,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 （以上圖表互動版，請至： 從那些蒸發的場次，看到我國應有比賽日和實際出賽的落差 ）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201144145-d42044171d208707036bcecf6850c5d2-mobile.jpg&q=75)
+![要代表國家隊出征，有時選手還得面臨與俱樂部隊的協調或衝突。（攝影／何詩敏）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201144145-d42044171d208707036bcecf6850c5d2-mobile.jpg&q=75)
 
 能完成這項紀錄，能夠規律又穩定地進行國際比賽是一大重點。除了有比賽可去，也要「能」去──能被徵召，也要能被放行。
 
@@ -299,7 +299,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 這個決定對當時的俱樂部而言並不容易接受──窗口外的時間，原則上應以俱樂部優先。其中溝通與承擔的風險，外人難以知悉，但只要國家需要、教練召喚，陳柏良作為台灣隊長，總是有求必應，總無二話，才能累積至今。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201184809-5325370096de1ac0b1b5f9e7a356a463-mobile.jpg&q=75)
+![在2025年進行的「2027年亞足聯亞洲盃資格賽最終輪」D組賽事中，中華男足10月14日晚間於主場台北田徑場對戰泰國隊。隊長陳柏良（背號17）在後場面對泰國隊中場球員蒂迪潘（Thitiphan Puangchan，背號19）封阻下傳球。（攝影／陳曉威／資料照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201184809-5325370096de1ac0b1b5f9e7a356a463-mobile.jpg&q=75)
 
 20年間，陳柏良的位置從進攻中場、踢到後腰，甚至移到中後衛。國際足球的觀念、哲學與趨勢，與20年前相比已截然不同，柏良位置的轉變也是其中一環。
 
@@ -309,7 +309,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 與其檢討國家隊的頂尖選手該不該為世代交替退位，不如反問：為何將國家隊當成測試汰換的實驗場，而不是將國家隊視作此時擊敗對手的最佳組合？從健全國內聯賽金字塔體系出發，循序漸進，增加人才庫的容量與球隊數量，年輕選手才能在國際賽之前有準備好，而不是一句「世代交替」放上去就能夠有經驗累積，這是國家榮譽，應檢討為何沒有培育出更好的選手淘汰陳柏良，而不是要求陳柏良自己退出國家隊。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201144319-aa0be9c9b245c7809a4e35a2923c284d-mobile.jpg&q=75)
+![20年來，陳柏良從進攻中場，踢到後腰、甚至中後衛，都保持一定競爭實力，卻仍有「戀棧」的聲音傳出。（攝影／何詩敏）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201144319-aa0be9c9b245c7809a4e35a2923c284d-mobile.jpg&q=75)
 
 2026年10月的國際比賽週可排4場比賽，台灣既沒有安排，也沒有參與任何一場，對球員而言沒有比賽可踢，沒有累積場次的機會，這種放棄比賽的作為，讓球員宛如失去戰場的戰士們。
 
@@ -317,7 +317,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 從 2024年世界棒球12強台灣隊奪冠 的過程可以看出，完善的後勤團隊才能讓選手無後顧之憂。2025年10月對泰國（1–6）賽後， 陳柏良在記者會中感慨台灣人欺負台灣人 ，「這不是國家隊應該有的待遇，」國家隊無法獲得符合應有標準的支援，無論是比賽場地、訓練場地、住宿、教練團與隊職員，又該如何與他國競爭？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201184821-bf16d8b16ee25deab966d7b3387576ce-mobile.jpg&q=75)
+![2025年10月14日晚間，亞洲盃男子足球會內賽資格賽，台灣在台北市立田徑場以1比6敗給泰國，無緣晉級。賽後陳柏良（白色球衣前排右1）率隊向場邊球迷致意。記者會上總教練黃哲明當眾宣布辭職，直言中華民國足球協會支援不足，陳柏良也重批：「是台灣人欺負台灣人。」（攝影／陳曉威／資料照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201184821-bf16d8b16ee25deab966d7b3387576ce-mobile.jpg&q=75)
 
 台灣足球的環境往往未戰就先輸掉一大半，也直接影響選手的命運，正因如此，隊友們看見隊長能有機會完成這項里程碑，覺得與有榮焉，想一起和這位大哥完成這項紀錄。
 
@@ -333,7 +333,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 出賽數據是實實在在地擺在那裡，這就是這100場的意義。陳柏良選手自17歲起盡了一切努力，無論足協的選舉與財務風暴，從不影響為國家爭取榮譽的意志，到38歲仍始終如一。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201144102-61b0a50991b9841995090c506b84bbfa-mobile.jpg&q=75)
+![台灣足球欠缺紀錄保存，讓FIFA官網的「百場俱樂部」名單上尚未出現「陳柏良」的名字。（攝影／何詩敏）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201144102-61b0a50991b9841995090c506b84bbfa-mobile.jpg&q=75)
 
 本文截稿之前，FIFA Century Club最新數據仍未顯示陳柏良為百場俱樂部成員。FIFA進行資料對照時參考單位之一 「紀錄・體育・足球數據基金會」（Rec.Sport.Soccer Statistics Foundation, RSSSF） 與多數人採用的 德轉（Transfermarkt） 相比有4場出賽差異：其中一場為非A級賽事（關島），另3場為A級賽事（科威特、澳門、烏茲別克）。這3場RSSSF沒有台灣的出賽名單與比賽紀錄（match summary），經靠報紙與和陳柏良本人確認後這3場比賽都有出賽，但這些仍需足球協會提供官方紀錄，主動向FIFA與RSSSF提出申請與證明，否則加上最新至越南的兩場友誼賽，數字將停留在97場。
 
@@ -345,29 +345,29 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 「凡走過必留下痕跡」，可是對台灣足球來說卻是船過水無痕，沒有留下半點紀錄。這也是為什麼許多台灣選手都期盼，能藉陳柏良這位大哥的百場出賽，在世界能和C羅（Cristiano Ronaldo）、梅西（Lionel Messi）、席丹（Zinedine Zidane）等歷代球星列在同個版面，為台灣足球留下足跡。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201143956-8d51ff0acd61ac36d35afeaf9c001465-mobile.jpg&q=75)
+![男足的台灣隊長陳柏良，與戰友為他打造的國際賽百場紀念獎盃。（攝影／何詩敏）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201143956-8d51ff0acd61ac36d35afeaf9c001465-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250501182915-b10cabd4c2b57e19f09a6a6bd80dccf3-w400.jpg&q=75)
+![陳子軒／世界排名持續下探、簡陋場地遭外隊「拒賽」，但可以再給台灣足球一個機會嗎？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250501182915-b10cabd4c2b57e19f09a6a6bd80dccf3-w400.jpg&q=75)
 
 我也有「這樣的協會是否還值得公部門更多資源挹注」的掙扎。但看著一群群在公園開心踢足球的孩子，我們該如何許他們一個還說得過去的未來？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180604135136-5a39a16a1acef63c6761ff27167ae65b-w400.jpg&q=75)
+![台灣足球「奇蹟少年」長大了，然後呢。台電足球隊。（攝影／林佑恩）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180604135136-5a39a16a1acef63c6761ff27167ae65b-w400.jpg&q=75)
 
 2006年，記錄17名花蓮美崙國中足球少年故事的《奇蹟的夏天》曾風靡全台。如今，只剩4人還在場上馳騁⋯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221116201019-237915d768e9bda5cf0f90910c49bc05-w400.jpg&q=75)
+![曾一／在寂靜的世界中開出角球──從女足看見台灣足球行銷突破與困境](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221116201019-237915d768e9bda5cf0f90910c49bc05-w400.jpg&q=75)
 
 過往不被重視的足球行銷，在台灣女足與木蘭聯賽建立制度數據、精準掌握受眾等努力突圍下，逐漸跨出同溫層，更成為2020年疫情嚴峻期，全球少數能開踢的足球聯賽。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180608135538-8482b36da5849b5606587c3f03852a04-w400.jpg&q=75)
+![【中港台】「遠東足球王國」的前世今生_(攝影/AFP PHOTO/Wasawat Lukharang)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180608135538-8482b36da5849b5606587c3f03852a04-w400.jpg&q=75)
 
 台灣，曾經離世界盃那麼近，卻又那麼遠。「遠東足球王國」的興衰，正為政治影響體育運動留下紀錄。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191011205514-395879c2f80976b1b261881e18dd8585-w400.jpg&q=75)
+![79年前進軍甲子園、228事件失去隊友──98歲郭榮彬道出被遺忘的台灣足球史_(攝影/吳逸驊)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191011205514-395879c2f80976b1b261881e18dd8585-w400.jpg&q=75)
 
 電影《KANO》拍出了嘉農棒球隊前進甲子園的光榮一頁，但鮮為人知的是，一支全由台灣人組成的長榮中學足球隊也曾代表台灣踏上甲子園。《報導者》專訪當初的隊員郭榮彬，拼起這段台灣足球被遺忘的歷史遺緒。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191011212220-6cec25cb7926d7028dacc12c29d2219b-w400.jpg&q=75)
+![從港腳時代到18歲英超青年軍沈子貴，60年台灣國足變換的容顏_(攝影/蔡耀徵)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191011212220-6cec25cb7926d7028dacc12c29d2219b-w400.jpg&q=75)
 
 從港援到華裔、混血與歸化球員，台灣國足今日的「海外徵召」不只是求勝，更是與世界體制連結，產生新的族裔融和，更拉開運動員成就自我的空間。
 
@@ -381,7 +381,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -393,11 +393,11 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪](https://www.twreporter.org/a/opinion-chen-po-liang-20-years-100-caps)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -407,13 +407,13 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 *2026-11-28*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-mobile.jpg&q=75)
+![2026年11月27日，國民黨新北市長候選人李四川選前之夜，現場群眾展現支持熱情。（攝影／黃世澤）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-mobile.jpg&q=75)
 
 2026九合一大選結果底定，六都藍綠各拿一半，台中市由藍轉綠。台灣大學政治學系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但台北市的「洋流」確實有外溢到其他縣市，綠營拿下小勝；國民黨在去年（2025）大罷免全數過關後有點高估情勢，再加上洋流意外竄起，最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，加上原屬民眾黨籍的高虹安保住新竹市，成功讓民眾黨穩住腳步，避免泡沫化。
 
 選前民調跟洋流宣傳造勢相當令人震撼，本來預期民進黨有機會大勝，結果民進黨依舊沒有拿下台北市和新北市，但台中市卻成功逆轉。這次的選舉結果對執政黨來說算是「小勝」，對國民黨而言是「勉強過關」，民眾黨則是「穩住陣腳、保有一股氣」，並沒有泡沫化。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129004941-628adad4e097d710c3ddf6a72352473e-mobile.JPG&q=75)
+![2026年11月28日，台北市長蔣萬安於勝選後現身競選總部，感謝選民支持。（攝影／王崴漢）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129004941-628adad4e097d710c3ddf6a72352473e-mobile.JPG&q=75)
 
 去年大罷免沒有罷免掉任何一席國民黨立委，這是民進黨的大挫敗，氣勢直到今年年初以後才慢慢挽回。這次因為洋流成功外溢多拿下台中市，整體縣市長的總得票數也都比上屆增加，黨主席賴清德的「期中考」算是「前景穩定、審慎樂觀」；而國民黨雖只丟了一個直轄市，但謝龍介並沒有大敗，柯志恩也咬得很緊，藍營不算輸。不過，擁有現任優勢的盧秀燕無法成功交棒給江啟臣，這也讓原本是藍營參選總統呼聲最高的盧秀燕「前景不明」。
 
@@ -425,23 +425,23 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 不過，藍營可能高估了去年大罷免的結果。大罷免雖過關，但年初爆發馬英九總統基金會風波，暴露藍營高層路線紛爭，逐漸分散及削弱反罷免的氣勢。藍營立委們在國會的抵制跟杯葛氣勢雖然還很強，但仍無法化解黨內難以有效凝聚團結的問題。前面的危機沒解除，小事變成大事，最後才造成台北市從原本可以輕鬆取勝到最後贏得很辛苦。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129003743-1012a9716a64332f9b937b0c12fb902d-mobile.jpg&q=75)
+![2026年11月21日，民眾黨於選前舉辦「民眾相挺、台灣必贏」大型造勢，民眾黨創黨主席柯文哲、現任黨主席黃國昌與黨籍候選人一同造勢。（攝影／陳宇弘）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129003743-1012a9716a64332f9b937b0c12fb902d-mobile.jpg&q=75)
 
 民眾黨在2024年立委選舉拿到22％的政黨票，是國會第三大黨。原本以為在前黨主席柯文哲的司法案件一審判刑後民眾黨會人氣下滑，但新竹市長仍由原屬民眾黨的無黨籍高虹安拿下，嘉義市長選舉張啓楷雖敗選但也非不堪一擊，民眾黨全國議員席次這次更大幅進展，總共拿下34席。
 
 整體而言，民眾黨算是穩住腳步，民眾黨仍會變成政黨之間的樞紐，不會像過去新黨或是親民黨一樣泡沫化。但民眾黨現在的氣勢是否能維持到2028的立委大選？在單一選區兩票制的情況下，區域立委雖然還是很難跟藍綠抗衡，但不分區政黨票可能還是能通過5％門檻拿到席次，下一屆的立法院若民進黨無法單獨過半，民眾黨仍有可能維持這屆三黨都不過半的國會生態。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
+![小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
+![卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
+![王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
+![18張圖表，帶你看2026九合一大選關鍵結果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
+![野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
+![【總論篇】檢視六都市長候選人政見](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
 
 ---
 
@@ -453,7 +453,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -465,11 +465,11 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【選後觀察】張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳](https://www.twreporter.org/a/2026-local-elections-teng-chi-chang-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -479,13 +479,13 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 *2026-11-28*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-mobile.jpg&q=75)
+![2026年11月27日，民進黨台北市長參選人沈伯洋取消選前之夜，支持群眾於晚間聚集在競選總部前，在「洋流」旗上簽上自己的名字。（攝影／王崴漢）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-mobile.jpg&q=75)
 
 2026九合一選舉選情激烈，尤其是台北市選戰結果更成為國際媒體高度關注的焦點，包括美國《時代》雜誌（TIME）、英國《金融時報》（Financial Times）、《法新社》（AFP）、《德國之聲》（DW）和日本的《朝日新聞》都紛紛撰文報導台北市長候選人沈伯洋所帶動的「洋流現象」，以及將他的參選視為觀察台灣地方政治與兩岸關係互動的重要指標。
 
 最終，代表民進黨參選的沈伯洋以11萬票多的差距敗選。對於這個結果，《報導者》專訪日本資深媒體人、長期觀察兩岸三地政治情勢的野島剛，他指出，九合一表面上讓藍綠都留下遺憾，卻也同時留住希望。民進黨證明自己仍有重新動員的能力，國民黨則保住繼續競逐中央執政的資格。對外部世界而言，「洋流」代表著什麼，他如何解讀？而他認為這次選舉結果，台灣選民在熱情與節制之間形成的平衡感，對高度緊繃的台海局勢也提供了他獨特的觀點。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002445-e2dc6f2dc391a7959a7dedd03d3b3fc8-mobile.jpg&q=75)
+![11月15日傍晚，民進黨台北市長候選人沈伯洋士林北投車掃。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002445-e2dc6f2dc391a7959a7dedd03d3b3fc8-mobile.jpg&q=75)
 
 我覺得這次台灣選舉特別不一樣，因為之前日本研究台灣或研究中國的學者、記者，都出現在台北。之前大家是為了總統選舉4年才來一次，這次大家反而聚焦在地方選舉的趨勢，特別是「洋流」，大批外國記者都因為關注這個現象來了台灣。
 
@@ -495,7 +495,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 這種模式特別適合長期政治動員後感到疲勞的社會。因為相較於大型集會，「推」的參與門檻較低：轉發一支影片、購買一件商品、參加一次直播，就能維持政治參與感。台灣最早有這樣的文化來自柯文哲早期的網路動員；而這一次沈伯洋讓人感覺他坦率的一面，也同時把直播、動漫語言與支持者社群結合等，更是「推」的政治化的體現。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002534-d409b83ff42d4fd4c8adae23576efd3f-mobile.jpg&q=75)
+![沈伯洋於台北市林森公園舉行「市長你給我聽好了」肥皂箱活動。（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002534-d409b83ff42d4fd4c8adae23576efd3f-mobile.jpg&q=75)
 
 不過選舉結果還是讓我有點意外，因為就算有這樣新型態的選舉模式，沈伯洋的選票依舊不如我們外媒的預期，這也再度帶來一個提醒：「推」本身還是可能欠缺現實感的行動。
 
@@ -515,7 +515,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 那在下一場選舉到來之前，民進黨依舊要思考怎麼回應年輕世代與中間選民的不滿；國民黨也不能把執掌首都視為完全勝利。兩黨都得在2028年前重新說明要如何守住台灣安全，同時找回選民的認同。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002458-68adcd9698040f89e59563eed6c0081d-mobile.jpg&q=75)
+![11月28日台北市長選舉開票結果沈伯洋敗選，競選總部前的洋流支持者神情落寞。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002458-68adcd9698040f89e59563eed6c0081d-mobile.jpg&q=75)
 
 總而言之，我覺得九合一選舉的結果留下來的是一個更為複雜的局面，一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵，選民結構的現實約束仍在。民進黨從2022年地方選舉和2025年的大罷免中重新站穩，卻尚未完全恢復。
 
@@ -527,17 +527,17 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 A post shared by 報導者 The Reporter (@twreporter)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
+![小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
+![卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
+![王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
+![18張圖表，帶你看2026九合一大選關鍵結果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
+![張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
+![【總論篇】檢視六都市長候選人政見](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
 
 ---
 
@@ -549,7 +549,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -561,11 +561,11 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【選後觀察】野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央](https://www.twreporter.org/a/2026-local-elections-nojima-tsuyoshi-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -575,7 +575,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 *2026-11-28*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-mobile.jpg&q=75)
+![2026年11月20日，民進黨台中市長候選人何欣純與沈伯洋一同進行車掃，洋流效應被認為是台中市變天的原因之一。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-mobile.jpg&q=75)
 
 2026九合一大選結果揭曉，國民黨在22席縣市長中獲得11席、民進黨獲得10席、無黨籍1席，國民黨在全國矚目的「洋流」威脅下守住雙北，並拿下澎湖縣；民進黨則是拿下六都之一的台中市與新竹縣、彰化縣、宜蘭縣、嘉義市及雲林縣，國民黨執政縣市依舊最多，民進黨則是有所斬獲。
 
@@ -591,7 +591,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 反觀台北市，一直都是高齡化程度高的都市，不管是高房價留不住年輕選民，還是移居到其他縣市，即使這次洋流掀起全國關注，從結果來看，這次沈伯洋得票數與得票率都沒有突破1998年陳水扁連任台北市長失利時所創下的民進黨天花板，換言之，在地方選舉時，藍綠基本盤在台北市已經20多年沒有太大變化。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010454-cacd80047ed7897c8ac4082da4316345-mobile.jpg&q=75)
+![2026年11月27日，台北市長蔣萬安於舉辦選前之夜活動，主辦單位宣布人潮達15萬人。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010454-cacd80047ed7897c8ac4082da4316345-mobile.jpg&q=75)
 
 我會把這次選舉結果與2018年來比較，當年有10項公投，全國選民在性別、能源等議題的價值上選擇保守，當時我認為長期來說台灣會逐漸走向保守路線，但後來並沒有如此，反而通過同婚專法。
 
@@ -599,17 +599,17 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 最後則是這次地方大選結果會不會影響2028立委、總統大選？我認為，兩大政黨在論述上不會做出太明顯調整，國民黨如果在雙北其中一都輸掉，就有可能重新檢討，但結果是成功穩住雙北，即使掉了台中一都，看不出有被選民懲罰，依舊會持續強化保守議題，包括光電或普發現金，似乎都有收到成效；另一方面，民進黨也在此次選舉中有所斬獲，或許對於議題拿捏上會更謹慎，但應該不至於大幅度調整，仍會持續較進步議題的論述路線。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
+![小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
+![卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
+![18張圖表，帶你看2026九合一大選關鍵結果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
+![張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
+![野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
+![【總論篇】檢視六都市長候選人政見](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
 
 ---
 
@@ -621,7 +621,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -633,11 +633,11 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【選後觀察】王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲](https://www.twreporter.org/a/2026-local-elections-yi-ting-wang-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -647,7 +647,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 *2026-11-28*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-mobile.jpg&q=75)
+![2026年11月14日，台北市長蔣萬安舉辦「安心台北，有你有我」遊行，民眾黨6席台北市議員候選人一同造勢。兩週後的選舉結果，台上白營6人全數當選。（攝影／陳宇弘）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-mobile.jpg&q=75)
 
 在2026年九合一選舉中，當屬首都台北市長選舉最受全國矚目，最後由國民黨籍市長蔣萬安順利連任，民進黨不分區立委沈伯洋未能挑戰成功。
 
@@ -669,7 +669,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 但我想這個數字還有很重要的意義：一般來說大家在談地方政治，都會認為這是國民黨的天下，但民進黨此次在全國議員選舉的得票數、得票率（485萬票，38.9%）都超過國民黨（458萬票，36.8%），這是滿大的事件；上次唯一一次發生是2014年太陽花運動之後的地方選舉（2014年全國議員選票民進黨451萬、國民黨448萬），這次民進黨有執政包袱又在沒有內外部重大衝擊選情事件的情況下有這樣的選舉結果，值得繼續觀察，如果變成長期的現象，對地方政治的影響將比藍白合更深遠。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114405-7ebe7855e49fedb15ebd14228a743afa-mobile.jpg&q=50)
+![2026年11月15日民進黨台北市長參選人沈伯洋於士林北投區舉行「洋流大車掃」，大批支持者於路旁等待。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114405-7ebe7855e49fedb15ebd14228a743afa-mobile.jpg&q=50)
 
 這次沈伯洋的得票率是45.69%，還是沒能撼動台北市基本盤，但在所謂非「三跤㧣（三腳督）」的情況下，這次民進黨已經算是拿到很好的成績，所以另一個大家應該很好奇的事情是：他究竟拿了多少2022年黃珊珊的票？或者說，蔣萬安和沈伯洋各自拿了多少？
 
@@ -685,17 +685,17 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 A post shared by 報導者 The Reporter (@twreporter)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
+![小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
+![王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
+![18張圖表，帶你看2026九合一大選關鍵結果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
+![張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
+![野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
+![【總論篇】檢視六都市長候選人政見](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
 
 ---
 
@@ -707,7 +707,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -719,11 +719,11 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【選後觀察】卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察](https://www.twreporter.org/a/2026-local-elections-chung-pei-pien-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -733,7 +733,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 *2026-11-28*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-mobile.png&q=75)
+![18張圖表，帶你看2026九合一大選關鍵結果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-mobile.png&q=75)
 
 2026九合一選舉落幕，選前全國矚目的「洋流」雖讓民進黨士氣高昂，但最後國民黨仍穩住情勢，在22席縣市長中獲得11席、民進黨獲得10席、無黨籍1席。國民黨除了驚險守住雙北市，比上屆大選還增加了澎湖縣；民進黨則從上屆的5席大幅增至10席，新增台中市、彰化縣、新竹縣、雲林縣、嘉義市、宜蘭縣，尤其是台中市由藍轉綠後，六都藍綠各拿3席平分秋色。台中市何欣純擊敗立法院副院長江啟臣，讓現任市長盧秀燕無法順利交棒，也撼動2028總統選舉大局。
 
@@ -833,17 +833,17 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 ★延伸閱讀： 〈8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投〉
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
+![小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
+![卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
+![王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
+![張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
+![野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
+![【總論篇】檢視六都市長候選人政見](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75)
 
 ---
 
@@ -855,7 +855,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -867,11 +867,11 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[18張圖表，帶你看2026九合一大選關鍵結果](https://www.twreporter.org/a/data-reporter-2026-local-elections-result-charts)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -881,7 +881,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 *2026-11-28*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129162405-8a0d83311fe1e229296a25ec46a9dd0e-mobile.jpg&q=75)
+![國民黨雖然守下雙北首長，但這次縣市長總得票率國民黨已喪失大幅領先的優勢，且盧秀燕（中）輔選的江啟臣（右）意外輸掉台中選戰，都將牽動國民黨於2028的總統候選人提名、後續政黨路線等相關難題。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129162405-8a0d83311fe1e229296a25ec46a9dd0e-mobile.jpg&q=75)
 
 2026九合一大選結束，國民黨在「洋流效應」的強攻下，穩住雙北兩都，但意外輸掉台中市，縣市長總席次下降至11席，民進黨則不僅縣市長席次大增至10席，六都也呈現藍綠3比3的局面。
 
@@ -893,7 +893,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 但今年8月以後，總預算這個議題明確，對選民來說也容易懂（指國會亂象責任在藍白立委這一方），加上時間逐漸靠近九合一選舉，中間選民開始擔心台灣未來、對於朝野對抗模式看不下去，調查呈現總統賴清德的滿意度逐漸上升，在野黨支持度下滑的趨勢。進入9月更加明確，最後投票結果也顯示，民進黨的總得票率在這樣的大環境下有所提升。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129163340-a9c117a16113baef275e2efbdd8720a4-mobile.jpg&q=75)
+![11月15日，總統賴清德（左）於沈伯洋（右）的大洋流造勢場合現身力挺。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129163340-a9c117a16113baef275e2efbdd8720a4-mobile.jpg&q=75)
 
 另一個面向是「洋流效應」。沈伯洋從去年（2025）參與大罷免，自己研究中國認知作戰，又具備黑熊學院創辦人的身分，抗中保台路線很清晰，但接受民進黨提名為台北市長候選人後，發言內容轉而聚焦台北市政問題，包括內湖交通、萬華老街區等，言談中也很了解北市在地情況，選民透過網路慢慢認識沈伯洋，甚至認為是有趣的人，加上接受幾個偏藍媒體主持人採訪，形成「破圈效應」。
 
@@ -907,25 +907,25 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 但我認為這也是國民黨的矛盾與困境，因為這次藍白合的效果很明顯沒有2024總統大選藍白加總這麼大，雖然讓台北、新北、甚至基隆維持藍營執政，但如果放到全國視角，藍白合的影響力是否維持，在其他縣市可能未必加分，這是國民黨必須要思考的問題。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-mobile.jpg&q=75)
+![國民黨於台北、新北維持藍營執政，但如果放到全國視角，藍白合的影響力是否維持，在其他縣市可能未必加分，這是國民黨必須要思考的問題。圖為11月21日國民黨台北市長候選人蔣萬安前往民眾黨選前造勢活動。（攝影／陳宇弘）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-mobile.jpg&q=75)
 
 因此我總結對於這次選舉結果的觀察，國會亂象與洋流效應是帶動民進黨得票率上升的兩大關鍵因素。國民黨經歷這次選舉之後，接下來得面對美中台關係政黨路線、總統候選人提名與藍白合策略三大難題，這將會牽動2028年總統與立委選舉結果。
 
 尤其是多位2024年才剛當選的國民黨籍區域立委，經營選區時間較短，而且是依靠民眾黨選票才打敗民進黨候選人，也就是藍白合，看似2028年仍要依靠藍白合，但在非藍營優勢選區時，藍白合是不是也能發揮關鍵作用，甚至贏得連任，這些將充滿變數，也會影響下一屆國會各黨席次的變化 。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240408133146-4e1f6df81f7bcf503fc583143580a6a7-w400.jpg&q=75)
+![獨家專訪日本學者小笠原欣幸，「神預測」台灣選舉背後的科學與田野觀察](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240408133146-4e1f6df81f7bcf503fc583143580a6a7-w400.jpg&q=75)
 
 「要了解那個國家的政治，就需要了解地方政治。」年初曾以最大誤差值僅約3.5個百分點，神準預測台灣總統大選結果的日本學者小笠原欣幸，獨家接受專訪，談他如何透過細緻到鄰里等級的地方訪談，精準掌握台灣選情。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
+![卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
+![王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
+![18張圖表，帶你看2026九合一大選關鍵結果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-w400.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
+![張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
+![野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75)
 
 ---
 
@@ -937,7 +937,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -949,11 +949,11 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【選後觀察】小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -965,7 +965,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 「我們必須深刻地重新思考，『互相理解』的真正定義是什麼。」作家連明偉今年獲邀參與愛荷華國際寫作計畫（IWP），他訪談新任總監迪查里（Cate Dicharry），透過提問，看見國際寫作計畫在時空變換與經費縮減下，新的時代座標與可能性。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261125174109-0f47b7a020eb479a2b83c666f2f2606f-mobile.jpg&q=75)
+![來自世界各國，參與愛荷華作家工作坊（Iowa Writers' Workshop）2026年秋季駐村計畫的作家合照。（照片提供／連明偉）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261125174109-0f47b7a020eb479a2b83c666f2f2606f-mobile.jpg&q=75)
 
 已逝作家 聶華苓 曾經寫下：「我是一棵樹。根在大陸。幹在台灣。枝葉在愛荷華。」1967年，她與長年擔任 「愛荷華作家工作坊」（Iowa Writers' Workshop） 總監的夫婿保羅・安格爾（Paul Engle）創立愛荷華「國際寫作計畫」（International Writing Program, IWP），早年是台灣作家突破「冷戰」與「戒嚴」雙重約束，得以與世界作家的相互對談，多方吸取養分的窗口，深刻影響台灣文壇，參與駐村的各國作家亦不斷發揮其文化影響力。
 
@@ -985,7 +985,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 夏秋之際，轉機兩次，最終日夜顛倒抵達美國愛荷華，參與聲名遠播的國際寫作計畫。2026年8月19日至10月28日，為期10週。今年共有21位作家參與，來自香港、韓國、日本、西班牙、德國、法國、以色列、愛爾蘭、斯洛維尼亞、波札那、阿根廷等，亞洲歐洲非洲中南美洲，白人黑人黃種人以及混血，多身分多族裔多元文化，小小的文學共和國在此短暫成立。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261125180707-f9fd1b491a820315a9a587b58ddeb1ab-mobile.jpg&q=40)
+![在美國2026年11月期中選舉前一個月，民間組織發起的全國性行動，在各州呼籲選民了解投票權利、參與提前投票。（照片提供／連明偉）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261125180707-f9fd1b491a820315a9a587b58ddeb1ab-mobile.jpg&q=40)
 
 白人為主的農業大州，整體氛圍保守，膚色仍然容易成為指認彼此的標籤，即便身處相對自由的大學城，不同族裔的面孔依舊屈指可數，隱然充滿排他意識──看似平靜的美國中西部並不平靜。愛荷華大學校區4月再度爆發槍擊案。俄烏戰爭無解。中東戰火仍在燃燒。10月17日，愛荷華州議會大廈前舉行全國連線示威活動 「拒絕國王：提早投票」（No Kings: Vote Early） ，除了反對總統川普（Donald Trump）專權，更希望選民提前完成投票。同時， 法國的大規模示威 演變為暴動，逐漸擴及歐洲各國。
 
@@ -1055,33 +1055,33 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 從這個角度而言，我相信IWP的使命甚至比以往任何時候，都要來得更加重要。在這個艱困的時間點，我們擁有令人振奮的機會，嘗試創造全新的方式，為全球的文學社群進行更多服務。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261125183205-25b7dbef0a5a55ca03b36a3619e2d736-mobile.jpg&q=75)
+![愛荷華「國際寫作計畫」新任總監凱特・迪查里（Cate Dicharry，左）與連明偉（右）合影。（照片提供／連明偉）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261125183205-25b7dbef0a5a55ca03b36a3619e2d736-mobile.jpg&q=75)
 
 10月19日，愛荷華書展期間，曾經獲得美國國家書評人協會獎與普立茲小說獎的小說家 瑪莉蓮・羅賓遜（Marilynne Robinson） ，同資深記者 紀思道（Nicholas Kristof） 進行深度對談，主題是：「當一切看似絕望，我們該如何抱持希望？」座談中，小說家反覆追問：「我們必須思考自己能夠做些什麼？我們對於社會的期許是什麼？我們可以為社會做些什麼？」小說家並不單純談論文學美學，並不輕易給予答案，而是嘗試拋出更多提問，引領民眾思考。
 
 世界依舊混亂，然而，當每一個體開始聆聽各種聲音，認真思考必須面對的問題，那便可能成為改變與行動的開始。文學無法提供答案，國際寫作計畫也無法立即產生席捲性的力量，但在閱讀與創作之中，卻能增添理解的可能。至少，我們必須抱持這樣的信念。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260527163904-b4b98689164a0960257e9b32b712f7d4-w400.jpg&q=75)
+![《臺灣漫遊錄》的世界漫遊：一本台灣小說如何走向國際讀者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260527163904-b4b98689164a0960257e9b32b712f7d4-w400.jpg&q=75)
 
 一本結構與題材都不易歸類的台灣小說，如何穿越語言、市場與文化差異，抵達國際讀者？斬獲國際布克獎的《臺灣漫遊錄》，超出想像的世界漫遊背後，是一場以才華、機緣、出版勞動、以及對文學的熱情所交織而成的接力賽。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260514151813-93383be2e8248f52eb6dfbcc2d759e17-w400.jpg&q=75)
+![在小說中當翻譯者──專訪《臺灣漫遊錄》作者楊双子](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260514151813-93383be2e8248f52eb6dfbcc2d759e17-w400.jpg&q=75)
 
 以「虛構偽譯作」的文學形式，掀起文壇波瀾，又以譯本在國際發光發熱，《臺灣漫遊錄》今年更入圍英國國際布克獎決選，創下台灣文學的最佳紀錄。作家楊双子以百合歷史小說「翻譯」日治社會，探索台灣人的身世起源。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210309190116-591f6037818e81ee7268f5678598b590-w400.jpg&q=75)
+![廖淑芳／動搖國本或文學標竿──不為時代定義的七等生](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210309190116-591f6037818e81ee7268f5678598b590-w400.jpg&q=75)
 
 作家七等生於2020年10月離世，隨著紀錄片《削瘦的靈魂》將上映，讓他的「離經叛道」再度引起討論。駱以軍稱他為「台灣內向書寫的源頭」，七等生超越的不僅是他的時代，也會是我們的時代、未來的時代...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240325143816-232769b299a544581a4d6921375e05d2-w400.jpg&q=75)
+![如果不能做偉大詩人，願做偉大的朋友──楊牧、瘂弦六〇年代來往書簡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240325143816-232769b299a544581a4d6921375e05d2-w400.jpg&q=75)
 
 「有時覺得我最受罪的是讀今天台灣的現代詩」、「我仍堅持你多留此（美國）幾年，只有安定的生活才是文學事業的保障」⋯⋯不同於文學創作時的字斟句酌，詩人在私信中展露真性情，直言評詩論藝，也誠摯表達對友人的關懷。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260402102606-7f4969321e49cd0499832861b989a8eb-w400.jpg&q=75)
+![【楊牧手稿拍賣事件】想像的價值：交易作家手稿的商業、爭議與倫理](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260402102606-7f4969321e49cd0499832861b989a8eb-w400.jpg&q=75)
 
 擺盪在「侵權」和「有助文化流通」之間，已故作家楊牧手稿的拍賣爭議，家屬、拍賣方、編輯等圍繞在「手稿所有權」的人們有哪些認知差異？有律師建議，走法律程序易技術卡關，不如由文化界人士共同協商，針對相關議題約定規範與共識。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250211140311-3d13b828137fc5f383ed540e9770a92a-w400.jpg&q=75)
+![川普與馬斯克為何主張「USAID必須死」？獨裁國家聯盟將漁翁得利？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250211140311-3d13b828137fc5f383ed540e9770a92a-w400.jpg&q=75)
 
 甘迺迪設立至今已64年的USAID，曾拯救數千萬人性命，也曾幫助台灣和韓國的經濟起飛，更讓國際發展成為與軍事國防、政治外交並行的美國國安戰略三大骨幹之一。但這些援助成就，為何始終無法讓美國政壇信服？「砍掉重練」USAID恐將為中俄留下絕佳的國際真空？
 
@@ -1095,7 +1095,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1107,11 +1107,11 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身](https://www.twreporter.org/a/opinion-iwp-cate-dicharry)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1123,7 +1123,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 「每一案都有故事，『無人來拜』還是會『毋甘』。我是佛教徒，平常就順便幫往生者唸經；如果剛好有法會，我會去寫個牌位，多給往生者一道祝福。既然要做，就要做好一點，視為家中長輩過世，幫他入土為安。畢竟有緣碰到了嘛。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
+![The Reporter Logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
 
 5年來，「有名無主」案從2020年74件攀升至2025年730件。這些往生者可能經過3天、1個月才被發現，人生最後一哩路，即便有親屬，但卻無人認領遺體。
 
@@ -1211,27 +1211,27 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260909163902-7762dda657ff257cd4aba00448975e64-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914193637-44315304b996badf037906a315cdb2ad-w400.jpg&q=75)
+![消失以前：家人變少、關係變遠的「無緣時代」來臨，人生歸途終究孤獨？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914193637-44315304b996badf037906a315cdb2ad-w400.jpg&q=75)
 
 在孤獨死案件及政府的「有名無主」死亡公告裡，我們看見愈來愈多「無人知曉的死亡」。曾經大眾所熟悉、以家庭為核心的支持網絡，正在弱化。那些過去由家人承擔的照顧、陪伴與人生最後的安排，未來又會由誰承接？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914110740-93bb219801183e6b73a8e03ec99176b9-w400.jpg&q=75)
+![消失以後：當制度仍以血緣優先，5年3千位「有名無主」者留下的死亡圖譜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914110740-93bb219801183e6b73a8e03ec99176b9-w400.jpg&q=75)
 
 台灣5年有近3,000名已知身分卻無親屬認領的死者。里長、基層公務員說，在目前以血緣優先的法律制度下，亡者即便有朋友、鄰居、同事惦記並想送別最後一程，難上加難；他們遺留下的遺物、遺產，處置起來也充滿矛盾與困難。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915141541-c776d740245fe96f7f7230819d7830cf-w400.jpg&q=75)
+![他們從何時開始慢慢「消失」？一名女兒與友人看見的「孤立」與「無緣」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915141541-c776d740245fe96f7f7230819d7830cf-w400.jpg&q=75)
 
 一個人不是到了獨自死亡那一刻，才突然變得孤立。離家、失聯、失去住處，在疾病與貧窮中接連受挫，都可能讓他與親友的距離愈來愈遠。我們試著從遺族與友人的視角了解：兩個獨居猝逝的人，生前遇上哪些維繫關係的難？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914155615-c31478f5b687d5bf4ba9e4d58eecd1c9-w400.jpg&q=75)
+![高齡海嘯第一排：卸下照顧重擔後，他們如何預習自己的老？專訪郭強生、鄭秋豫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914155615-c31478f5b687d5bf4ba9e4d58eecd1c9-w400.jpg&q=75)
 
 人生壯年大把時間，他們傾盡全力照顧父母、子女；等到自己也走入六、七旬，身旁卻不一定有人能照顧自己。62歲的作家郭強生、76歲的語言學者鄭秋豫，從高齡「海嘯第一排」回頭向尚未走到這一步的人們「通風報信」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915145505-17c6b0d07a2a24ff11432196c028c7a0-w400.jpg&q=75)
+![敲開孤立的家門：台北、新北、嘉義3個社區，如何嘗試重新連結高齡鄰里？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915145505-17c6b0d07a2a24ff11432196c028c7a0-w400.jpg&q=75)
 
 超高齡與獨居人口的激增，是台灣社區裡的普遍情況。當孤獨生活已逐漸成為常態，但如何不讓孤獨變成孤立？當政府的名冊找不到所有需要幫助的孤立者，地方社區又如何找到他們、敲開他們的家門？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915161412-717d7c33d076ceb0e67d7c1076ab80aa-w400.jpg&q=75)
+![給「獨活者」的養老準備7問：如何立遺囑？我的遺物、遺產會怎麼處理？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915161412-717d7c33d076ceb0e67d7c1076ab80aa-w400.jpg&q=75)
 
 不只是高齡者，現在有許多年輕人也以獨居、單身、不生育且沒有朋友的方式生活。無論你已是獨活者，或預期未來可能一個人老去，走向終點前可能都得面對緊急救援、醫療決定，以及最後的身後事；這些事，可以提早做好哪些準備？
 
@@ -1245,7 +1245,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1257,11 +1257,11 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[家人缺席之後：陪伴陌生人走完最後一程的有緣人](https://www.twreporter.org/a/age-of-disconnection-strangers-last-journey)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1271,7 +1271,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 *2026-11-24*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-mobile.jpg&q=75)
+![2026年九合一大選的選舉公報上刊載候選人的政見。《報導者》針對六都市長主要候選人提出的政見，從生養住育、交通安全與綠運輸、社會安全網及都市韌性與產業政策四大面向，邀請長期關注相關議題的NGO組織與專業團體進行檢視與解讀。（攝影／黃世澤）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-mobile.jpg&q=75)
 
 九合一選舉即將在11月28日投票，《報導者》在4年前大選前夕曾與專業組織合作，針對六都市長主要候選人的社會住宅、幼托政策、長照政策、綠色運輸等四大面向政見進行檢視，今年（2026）《報導者》再度與相關領域專業組織合作，同樣在選前推出政見檢視系列報導。
 
@@ -1293,7 +1293,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 以下，則為11個NGO與專業團體對於四大面向政見的評析摘要。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123183424-3022ab40fa62002cc03bab752faa21f1-mobile.jpg&q=75)
+![家長帶著孩童，在新北市中和安邦青年社會住宅的公共空間玩耍。（攝影／黃世澤）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123183424-3022ab40fa62002cc03bab752faa21f1-mobile.jpg&q=75)
 
 在生養住育領域，《報導者》分別邀請台灣生育改革行動聯盟（簡稱生動盟）、台灣不會教小孩行動聯盟（簡稱不小盟）、OURs都市改革組織（簡稱OURs）及全國教師工會總聯合會（簡稱全教總），從孕產權益、公共照顧、居住正義及教育品質等面向，檢視六都市長候選人的政見。
 
@@ -1307,7 +1307,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 教育政策方面，全教總認為，降低每班學生人數及幼教師生比已成為候選人的普遍共識，但如何將少子化釋出的教育資源轉化為教學品質，以及兼顧教保人員勞動權益，仍缺乏完整規劃。尤其多數候選人提出延長托育時間，卻未同步思考專責人力配置、合理工時及企業應承擔的育兒責任；至於融合教育所需的月薪制特教助理員，也欠缺具體的人力配置目標。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123183342-8695e429cadf4c11ac859a83b2ed1618-mobile.jpg&q=75)
+![長者在公園使用運動設施。六都市長候選人多提出增加長照預算、擴充服務據點等政見，但對照顧人力不足、社區支持服務及資源分配等問題，具體規劃仍相對有限。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123183342-8695e429cadf4c11ac859a83b2ed1618-mobile.jpg&q=75)
 
 社會安全網牽涉的議題複雜。《報導者》與長期關心社福、族群議題的台灣社會心理復健協會（簡稱台社心）、中華民國家庭照顧者關懷總會（簡稱家總）、婦女新知基金會（簡稱婦女新知）合作，總結成毒品防治與社會復歸、長照支持、脆弱家庭、心理健康、公共衛生、性別平等與安全支持等六大方向進行政見評析。
 
@@ -1323,7 +1323,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 此外，由於社會安全網同時牽涉地方政府的社福、醫療、警政、司法等各級單位，多名候選人都提出「跨局處串接通報資料」，或使用AI輔助。不過台社心、家總、婦女新知都提醒，若將民眾的各項敏感個資串聯，卻未設計明確的使用規範、個資防護措施，未來恐衍生個資侵害風險。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123183525-1d072a025721d26303f637d25b66f3ec-mobile.jpg&q=75)
+![台北市內湖區夜間的交通景象，公車、汽機車與行人穿梭於道路之間。（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123183525-1d072a025721d26303f637d25b66f3ec-mobile.jpg&q=75)
 
 交通安全與綠運輸領域包括行人安全、自行車與新型小型運具、汽機車管理與電動化、軌道系統與大眾運輸、標線與道路​幾何設計等5類政策，由長期關心交通議題的下一代人本交通促進會、台灣交通安全協會和還路於民行人路權促進會（以下合稱交通民團）進行評析。
 
@@ -1335,7 +1335,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 行人安全跟標線與道路​幾何設計部分，交通民團認為，這幾年民間倡議相當多，候選人也都有提出對應政策，但除了沈伯洋部分政策會扣緊安全價值再提出，有較完整的脈絡外，其他候選人較少掌握到關鍵核心。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184753-dff37f4a29fab129c02c47a4298b4ace-mobile.jpg&q=75)
+![專業團體認為，六都在招商引進產業的同時，也應預先做好國土規劃。圖為台北市區。（攝影／黃世澤）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184753-dff37f4a29fab129c02c47a4298b4ace-mobile.jpg&q=75)
 
 針對都市韌性與產業政策，地球公民基金會（簡稱地公）重視能源議題及發展產業時的配套。地公副執行長黃靖庭指出，台北市蔣萬安、沈伯洋，新北市李四川、蘇巧慧，桃園市張善政、黃世杰與高雄市柯志恩、賴瑞隆都有明確提出到屋頂光電與儲能設備政見，甚至提到促進社區共識的雙向溝通模式，顯示候選人已經注意到推動上的關鍵問題。
 
@@ -1349,25 +1349,25 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 而針對產業政策及配套條件，地公特別詢問：「如何協助電網穩定布建、水資源供應、並在國土規劃上預作準備？」黃靖庭指出，即將擔任地方首長的候選人會談很多招商、引進產業等政策，但以專業團體的立場，更希望看到地方政府能在國土規劃上先做好準備，而確實有幾位候選人重視配套，包括柯志恩提到優先盤點工業區土地，以及黃世杰提到重新盤點全市國土功能分區等，都值得肯定。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122194416-b5d7da9aa7516ea60a3a927dda442404-w400.jpg&q=75)
+![【生養住育篇】婚育宅不夠創新、托育供需評估不足，孕產照顧公共化政見應更具體](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122194416-b5d7da9aa7516ea60a3a927dda442404-w400.jpg&q=75)
 
 NGO指出，公共化產前教育、產時自主與產後持續支持，雖已獲多位候選人正面回應，但部分政見仍停留在理念支持或宣傳口號，未具體說明由誰執行、投入多少資源，以及如何評估服務是否真正回應需求。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122144621-d2cd66d64960286858d64e67e56d77aa-w400.jpg&q=75)
+![【社安網篇】長照、諮商、公衛補助大開支票，毒品、脆家、心理健康等社區支持體系仍待補強](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122144621-d2cd66d64960286858d64e67e56d77aa-w400.jpg&q=75)
 
 NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊出補助加碼，容易忽略社區支持體系的不足；過度單薄的性別輪廓和需求想像，更會使政策打不中結構問題。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122233120-bb4321cace1d775ccb2eec31e1a65847-w400.jpg&q=75)
+![【交安與綠運輸篇】](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122233120-bb4321cace1d775ccb2eec31e1a65847-w400.jpg&q=75)
 
 經過多年行人地獄議題發酵，六都市長候選人的人本交通政策概念基礎完整，但放在未來4年藍圖便不夠深入。另外，蔣萬安競選團隊在回應《報導者》時，首次提出「北臺灣科技廊帶區域快線」構想⋯⋯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122215835-9690a9a6be9413ad9064e91af0dad869-w400.jpg&q=75)
+![【都市韌性與產業政策篇】屋頂光電成共識、災防調適政見空泛，應重視極端氣候下的治理風險與產業升級](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122215835-9690a9a6be9413ad9064e91af0dad869-w400.jpg&q=75)
 
 在能源韌性上，有4都候選人都提到屋頂光電，並注意到簡化流程與協調機制的重要性，但在強化城市面對極端氣候的韌性上，NGO指出多數候選人不具調適觀點，政見出乎意外的空泛。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
+![小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
+![卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75)
 
 ---
 
@@ -1379,7 +1379,7 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1391,11 +1391,11 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【總論篇】檢視六都市長候選人政見：擴大公共服務，誰能做到制度和效率改革？](https://www.twreporter.org/a/2026-local-elections-municipality-mayor-candidates-policies-introduction)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1405,7 +1405,7 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 *2026-11-11*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261112215546-141278d7f31f62a1c84b225d8c56ce93-mobile.jpg&q=75)
+![2026年9月15日，黃仁勳在美國加州舊金山參加2026年科技年會Dreamforce大會。（攝影／ David Paul Morris／Bloomberg via Getty Images）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261112215546-141278d7f31f62a1c84b225d8c56ce93-mobile.jpg&q=75)
 
 台灣時間11月12日晚間9點50分，因與中國間諜嫌疑人黃樂發生婚外情而深陷風暴的輝達（NVIDIA）創辦人，63歲的黃仁勳（Jensen Huang），正式辭去執行長、總裁，並退出董事會。一手打造晶片帝國的黃仁勳，在掌舵長達33年後，因私人情感、企業治理的疑慮、國安風暴，告別權力核心，黯然下台，他還將面對美國國會眾議院閉門聽證會的國安調查，甚至衍生更嚴峻的法律問題。NVIDIA官方表示，黃仁勳留下的執行長懸缺，將由財務長克瑞斯（Colette Kress）暫時代理。
 
@@ -1431,7 +1431,7 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 2023年，黃樂便開始以Megaspeed高層的身分與NVIDIA合作，並透過科技業中間人的介紹於2024年與黃仁勳發展親密關係。在這之後，Megaspeed開始大量向NVIDIA採購總價超過48億美元（約新台幣1,600億元）的先進晶片，檯面上是要在馬來西亞與印尼建設資料中心，但私底下卻是為黃樂背後的中資金主阿里巴巴集團提供雲端算力服務，甚至涉嫌違反美國禁令將這些晶片走私回中國本土。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261112222312-844e8914bff2d32672eacc7725b7cf19-mobile.jpg&q=75)
+![2025年5月20日，黃仁勳在台北國際電腦展（Computex）期間參觀富士康展位。（攝影／Annabelle Chih／Bloomberg via Getty Images）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261112222312-844e8914bff2d32672eacc7725b7cf19-mobile.jpg&q=75)
 
 早在這起間諜醜聞爆發的一年前，黃仁勳與黃樂涉法律與倫理爭議的合作關係，就曾引發國際關注。
 
@@ -1455,7 +1455,7 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 但美國商界已對黃仁勳的判斷力與作為頂尖AI產業領導人的適任性，產生了極為嚴重的疑慮。而在台灣時間11月12日晚上9點50分，黃仁勳確定辭去總裁兼執行長的職務，並退出董事會。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261112222830-2073c2e81d1cfa23ebdff8c59d6a8a60-mobile.jpg&q=75)
+![2026年10月8日，美國總統川普（Donald Trump）在華盛頓特區美國和平研究所舉行的「科學：新黃金時代」高峰會上，頒發國家科學獎章給黃仁勳。（攝影／Kent Nishimura／AFP）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261112222830-2073c2e81d1cfa23ebdff8c59d6a8a60-mobile.jpg&q=75)
 
 黃仁勳承認婚外情之後，美國輿論第一時間也陷入嚴重的意見分歧。
 
@@ -1483,7 +1483,7 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 不過黃仁勳辭職後，盧特尼克在白宮的地位更岌岌可危，除了國會參眾兩院都準備調查他在晶片走私與Megaspeed案裡的角色。華府也 盛傳 ，川普正在考慮是否開除這名爭議纏身、與內閣同僚屢傳衝突的商務部長。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261112224046-9ddc2badb9e045552615025245a2438e-mobile.jpg&q=75)
+![2026年9月24日，習近平訪美期間，在白宮的國宴上與美國總統川普、NVIDIA執行長黃仁勳舉杯祝酒。（攝影／Brendan Smialowski／AFP）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261112224046-9ddc2badb9e045552615025245a2438e-mobile.jpg&q=75)
 
 面對醜聞的延燒，中國政府不僅一口否認派人滲透黃仁勳，甚至譴責美國試圖「編造間諜敘事」，是為實施科技封鎖尋找藉口。此外部分意見也認為，黃樂在與黃仁勳發生婚外情的時候，經常刻意在科技圈內賣弄自己能「立刻召喚黃仁勳出現應酬」的內線實力，這種高調自揭親密關係的舉止並不像是國家級行為者所策動的間諜行動，而更像是中國商場常見的「關係掮客」在做買辦生意。
 
@@ -1497,7 +1497,7 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 另一方面，黃仁勳作為NVIDIA執行長的適任性與接班人選，也成為矽谷科技圈與整個美國高度爭辯的問題。在正常的大型企業裡，執行長麾下應該配有6～8名的高階領導主管分責各項主要業務，但NVIDIA素以組織扁平化聞名，黃仁勳本人就是研發、製造、品管、行銷等等關鍵業務的負責人，並由其領導一支60人規模的精英幹部。這種組織模式，讓NVIDIA變成了為黃仁勳量身打造的「一人球隊」，好處是所有人都是CEO的觸手，受其直接指揮並以最高效率回應公司的各種問題；但壞處就是，如果問題剛好出在黃仁勳身上，NVIDIA也幾乎沒有應變能力。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261112224803-8a7a9f0d63eec2cee65bbe638d9c22c7-mobile.jpg&q=75)
+![2026年6月2日，在台北國際電腦展（Computex）上，NVIDIA展示了專為AI與高效能運算打造的MGX系統。（攝影／Daniel Ceng／Anadolu via Getty Images）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261112224803-8a7a9f0d63eec2cee65bbe638d9c22c7-mobile.jpg&q=75)
 
 這幾年，黃仁勳多次訪台與供應商聚會、對外展示合作夥伴名單，凸顯台灣擁有完整的AI電子供應鏈。醜聞風波持續延燒，對於台灣的AI供應鏈又有何影響？
 
@@ -1547,27 +1547,27 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 此外，黃仁勳的閃電歸來，雖在美國政壇引發強烈爭議，但商業界的反應卻是普遍叫好。像是NVIDIA的重要股東之一、半導體與晶片類股的著名投資人貝克（Gavin Becker），就公開直持復職黃仁勳的決定，甚至引用奇幻文學經典《魔戒》（The Lord of the Rings）典故向黃仁勳喊話：「要記得，比起灰袍甘道夫（Gandalf the Grey），死地重生後的白袍甘道夫（Gandalf the White）在各方各面都更加強大。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261105131523-65aa63cc1ecac76c497232fa0fe6d8f2-w400.jpg&q=75)
+![當川普被期中選舉的「藍潮」沖垮，美國新一波政治對抗、2028競爭和國際戰略怎變化？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261105131523-65aa63cc1ecac76c497232fa0fe6d8f2-w400.jpg&q=75)
 
 在野的民主黨不僅成功贏得參眾兩院過半席次，更睽違38年攻破了共和黨最重要的票倉德州。選舉失利的川普強調自己仍手握總統否決權，輿論預測政治對抗張力將升高；美國國會裡的「台灣之友」，也因大洗牌出現變化⋯⋯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106121456-c7dcc67e3ed704e156d9f76fa23a3647-w400.jpg&q=75)
+![從美中科技競逐到台灣晶片籌碼，郝珂靈談《AI帝國》的擴張與抵抗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106121456-c7dcc67e3ed704e156d9f76fa23a3647-w400.jpg&q=75)
 
 美國期中選舉後，AI擴張浪潮面臨政治阻力。《報導者》專訪郝珂靈，談論美國在科技角力的競逐與盤算，以及對中國祭出的管制，為何反而帶來對方加速創新的反效果？她也認為台灣握有要求AI產業改變的籌碼，能為環境與勞動權益爭取更多保障。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250414162703-686151e28c967b1001b41a0d96f1d8a7-w400.jpg&q=75)
+![一個美中不再貿易的全球經濟新局？川普關稅戰迫切的背後邏輯、戰略轉機與中國困境](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250414162703-686151e28c967b1001b41a0d96f1d8a7-w400.jpg&q=75)
 
 極端的關稅壁壘，不僅讓全球前兩大經濟體之間的貿易往來瞬間陷入癱瘓，更使得過去仍屬政策辯論題目的「美中脫鉤」（decoupling），在一夜之間突變為迫在眉睫的國際新現實。正陷入「懦夫博弈」的川普與習近平，又將如何為這場失控的關稅大亂鬥，找到階段性降溫的下台階？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250801175110-e73f8e967ff757da686a1376f7c60556-w400.jpg&q=75)
+![與川普的談判還沒結束：美國更新對等關稅，台灣「20%暫時性稅率」的風險與機會？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250801175110-e73f8e967ff757da686a1376f7c60556-w400.jpg&q=75)
 
 川普新版關稅下週五中午生效，各國搶搭末班車談判，賴清德表示台灣拿到的20%關稅僅為「暫時性稅率」，在野黨和工商團體紛紛提出批評和建議。學者專家表示，接下來232條款的半導體關稅是關注重點。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230728121329-683e849e18930efb2a4aead4bc848b96-w400.jpg&q=75)
+![美中貿易戰就是「科技戰」，朱敬一：更是場「價值選擇」的戰爭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230728121329-683e849e18930efb2a4aead4bc848b96-w400.jpg&q=75)
 
 「我們不應把美中衝突當作一種修昔底德的陷阱、只是『兩強在爭』。季辛吉後，國際政治永遠在講現實利益、而不講價值；而我之所以講『價值戰爭』，就是想告訴大家，如果理念不同，利益終究也很難是相同的。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260420141304-ab44c9b7064ef6181b2f5e5fad8b5721-w400.jpg&q=75)
+![全球AI熱潮下，台灣資料中心的用電壓力與電網挑戰](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260420141304-ab44c9b7064ef6181b2f5e5fad8b5721-w400.jpg&q=75)
 
 儘管台灣的AI資料中心並非以超大型為主，直接用電需求不是目前電力供應最迫切壓力來源，但因台灣相關設置多集中於北部都會區，已對既有電網形成新的壓力。
 
@@ -1581,7 +1581,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1593,11 +1593,11 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【Hello World】當晶片的巨人在間諜醜聞中難堪倒下，黃仁勳下台風暴洗牌美中台晶片賽局？](https://www.twreporter.org/a/hello-world-2026-11-12)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1609,7 +1609,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 相信與理解，是楊兩全想透過《善男信女》傳遞給所有觀眾的核心意義：兩名主角從一開始彼此的無法理解，最終發現有些苦痛和困境是相通的，然後就會在某個意想不到的瞬間，接住彼此，成為黑暗中的一點微光。吃飽了最後那盤「乾炒牛河」，就有力氣往下走了。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121001005-5abb6d5c055f66cfa75eeabbaf88e3c2-mobile.jpg&q=75)
+![1992年生的香港電影導演楊兩全，以首部執導的劇情長片《善男信女》入圍第63屆金馬獎9項大獎。（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121001005-5abb6d5c055f66cfa75eeabbaf88e3c2-mobile.jpg&q=75)
 
 今年（2026）金馬獎最佳劇情片入圍的5部電影，其中2部出自新導演之手，由香港導演楊兩全執導的《善男信女》就是其一，總計入圍了9項大獎，儼然成為本屆金馬獎的香港代表。
 
@@ -1631,7 +1631,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 然而，傳播學院的訓練，大多仍圍繞在新聞短片的處理，真正讓楊兩全拍成第一部劇情短片的起源，是因為台灣。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121093517-6a970a673616456bf19a103614aa9ce1-mobile.jpg&q=75)
+![2014年，來到台灣交換的楊兩全參加「金甘蔗影展」，在屏東拍了人生第一支劇情短片；帶著「好玩」的體驗返回香港，畢業後進入影視產業。2026年，他帶著《善男信女》來台，個人也入圍了金馬獎最佳新導演、最佳編劇獎。（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121093517-6a970a673616456bf19a103614aa9ce1-mobile.jpg&q=75)
 
 大三那年，楊兩全來到台灣大學戲劇學系交換一年，偶然發現了以「現地拍攝、現地後製、現地影展」為核心，並鼓勵短片創作的 金甘蔗影展 。於是，楊兩全報名也入選，在屏東林邊拍成了人生第一支劇情短片。
 
@@ -1645,7 +1645,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 回顧探索階段，楊兩全其實沒有任何一個瞬間，突然覺得一定要拍電影，「其實都是很自然長出來的，真要說的話，我認為自己是文學、劇場、電影的綜合體，就和當時我的筆名『何其美』一樣吧，「兩全」「其美」嘛，」楊兩全笑著總結。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121000800-d60d4d57aca35c1b32313e60b3844a82-mobile.jpeg&q=75)
+![電影《善男信女》裡，楊偉倫飾演的茶餐廳老闆鮑榮吉（左），和鍾雪瑩飾演的逐夢打工仔洪若蕾（右），發生了「怒嗆人生」式的衝突與相互報復，隱隱呼應著社會的創傷。（劇照提供／台北金馬影展執行委員會）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121000800-d60d4d57aca35c1b32313e60b3844a82-mobile.jpeg&q=75)
 
 《善男信女》有句台詞，大致上是這麼說的：「一個劇本、故事，都是從一句話開始的。」至於楊兩全的這段旅程，則是從一個監視器畫面出發的。
 
@@ -1655,9 +1655,9 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 2023年，楊兩全開始了《善男信女》的劇本創作，並與自己非常信任的前輩監製莊麗真合作，共同報名「香港第八屆首部劇情電影計畫」，然後得獎了，於是開拍了。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121000815-d223c98c942eead7957cd585019020c0-mobile.jpeg&q=75)
+![雙雙入圍本屆金馬獎男女主角的楊偉倫（左後）、鍾雪瑩（右），是楊兩全心中的最佳人選，本質上都擁有一股喜感的演員魅力。（劇照提供／台北金馬影展執行委員會）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121000815-d223c98c942eead7957cd585019020c0-mobile.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121000905-fb7d67166cae85036f0c1d1c30facd02-mobile.jpeg&q=75)
+![香港資深舞台劇工作者彭秀慧（左），在《善男信女》中亦飾演舞台劇編導，別具神祕與混沌魅力，入圍本屆金馬獎女配角。（劇照提供／台北金馬影展執行委員會）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121000905-fb7d67166cae85036f0c1d1c30facd02-mobile.jpeg&q=75)
 
 對於楊兩全來說，在往下挖掘角色背後的多重壓力，又或是想要找到兩個人為什麼打起來、又該如何繼續面對生活的答案時，在那之前，需要先去擁抱人的複雜性，避免角色的工具化與刻板化，如此才能讓觀眾看見這些真正的人，才具備說服力。
 
@@ -1673,7 +1673,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 有趣的是，彭秀慧、盧鎮業兩個人都不覺得自己的角色是壞人。楊兩全認為，「他們是真正站在角色的立場去思考事情的，我的意思是，這世上沒有壞人會覺得自己是壞人，這樣才有複雜性，我們才能看見一些更深層的豐沛情感，而且從薄情演到深情，前後對比才會有立體度跟真實性，這種好壞參半的曖昧，真的是歸功於演員們，我覺得他們真的很好。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121093326-0b16c69b558e2be18a679a200ba17f66-mobile.JPG&q=75)
+![《善男信女》最終，兩個弱弱相殘、彼此相殺的主角，有了相互映照的可能──從相恨到彼此慰藉，是楊兩全對於香港人、香港社會的善意與溫暖。（劇照提供／台北金馬影展執行委員會）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121093326-0b16c69b558e2be18a679a200ba17f66-mobile.JPG&q=75)
 
 一部貼近現實生活的寫實電影，尤其又是有著相對深層且複雜的壓抑情緒，許多時候會看見的是一種苦情的「社會寫實電影」，而楊兩全卻是用一種「輕／黑色喜劇類型電影」去處理，這種無論是在上述的演員選擇，又或是劇本的編寫鋪陳以及剪輯混合類型片的方式，都是在一開始就定調了。
 
@@ -1685,33 +1685,33 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 楊兩全以片中的劇情解釋：「巴士過站不停的那場戲，來自我的自身經驗，表面上我是很生氣地打電話投訴，但內心深處是覺得，打電話有什麼用啊，這個世界又不會變。正當我這樣想，忽然發現有另一個陌生人也在打投訴電話，當時我們互看，然後笑了，應該就是被彼此療癒了吧。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121000952-b0f6039f4d166f4b055a25ac879a1630-mobile.jpg&q=75)
+![《善男信女》劇本創作到了中後段，楊兩全發現，同理、理解、相信，就是一股能支撐人在苦難裡活下去的力量。（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121000952-b0f6039f4d166f4b055a25ac879a1630-mobile.jpg&q=75)
 
 「這個世界又不會變」，讓人想到楊德昌 《牯嶺街少年殺人事件》 的台詞，以及最後刺入皮膚的那一刀；但是，如果這個世界不會變，或是這個世界很糟，那人們該如何活下去，又該相信什麼，才能在這個社會立足？對於楊兩全而言，除了「理解」之外，還有「相信」。
 
 這個相信與理解，是楊兩全想透過《善男信女》傳遞給所有觀眾的核心意義與答案，具體體現在片中的兩名主角──從一開始彼此的無法理解，最終發現有些苦痛和困境是相通的，然後就會在某個意想不到的瞬間，接住彼此，成為黑暗中的一點微光，就和結尾的那盤「乾炒牛河」一樣，吃飽了，就有力氣往下走了。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261119023559-900dd0e3347025cbdd6e71bd34a9a332-w400.jpg&q=75)
+![李屏賓交棒，張震接力──金馬主席的精神象徵與全新江湖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261119023559-900dd0e3347025cbdd6e71bd34a9a332-w400.jpg&q=75)
 
 「張震就是我的不二人選，」金馬執委會前任主席李屏賓斬釘截鐵地說。從台灣電影的舊時代走來，張震扛下了大旗朝著新世代前去，在那條承先啟後的路上，金馬的下一局江湖儼然成形。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122223200-08801184dec1a4de6b5bf0241ea21e29-w400.jpg&q=75)
+![女孩舒淇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122223200-08801184dec1a4de6b5bf0241ea21e29-w400.jpg&q=75)
 
 舒淇《女孩》裡貫穿全片的基隆中山陸橋，呼喚著侯孝賢《千禧曼波》；許承傑《雙囍》裡的圓山大飯店意象，令人聯想到楊德昌《一一》與李安《囍宴》。綜觀台灣新電影過去40餘年，是承先並同時啟後，無論其精神是反抗、冒險還是情義，仍在今年的金馬獎遍地開花。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261117202608-1edc676c0b85a03df91c2420796562ff-w400.jpeg&q=75)
+![幸福背後的烏雲──《雙囍》導演許承傑、編劇謝沛如拼湊笑淚悲喜劇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261117202608-1edc676c0b85a03df91c2420796562ff-w400.jpeg&q=75)
 
 「結一次婚、辦兩場婚禮，聽起來很荒唐，但我真的就辦了兩場婚禮。」許承傑的父母在他3歲的時候離婚，電影裡面童年的高庭生獨自一人搭飛機、往返在父母之間，時而掙扎、時而糾結的心境，很多就是導演自己的心路歷程。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122144522-e36067bdd4ff349321d514ba087b6ae3-w400.jpg&q=75)
+![痛苦而美麗，寫給新加坡的國族情書──《我們不是陌生人》陳哲藝、楊雁雁三部曲最終章](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122144522-e36067bdd4ff349321d514ba087b6ae3-w400.jpg&q=75)
 
 三部曲系列如同一場陳哲藝對新加坡和解的漫長旅程。從《爸媽不在家》、《熱帶雨》到《我們不是陌生人》，他與老班底演員楊雁雁、許家樂歷經長達14年的旅程；體驗的成長苦痛、回看的家鄉情感，那些變與不變竟是如此美麗的事。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261116125311-55f9bc212775759ad436c11c7cfbd844-w400.jpg&q=75)
+![在電影中長成大人──《女孩》白小櫻、林品彤的青春映像](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261116125311-55f9bc212775759ad436c11c7cfbd844-w400.jpg&q=75)
 
 《女孩》是舒淇導演半自傳處女作，片中兩位「女孩」一靜一動彷彿雙生火焰，用不同的方式面對複雜的世界；她們透過電影學習壓抑情緒、理解倔強、擁抱自己，提早懂得那些長大成人的難題⋯⋯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120115806-675a535996034d33feee5ad4b99559ab-w400.jpg&q=75)
+![記得自己、理解他人，清醒地走過時間──虞戡平的山屋、忠犬與晚年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120115806-675a535996034d33feee5ad4b99559ab-w400.jpg&q=75)
 
 《搭錯車》問世43年過去，「我真的很意外還有人記得我。」從拍電影到拍紀錄片、從紀錄消逝的傳統文化到傳承畢生所學的寶貴經驗，虞戡平始終記得自己所在的位置，只拍那些值得被挑戰、被記得、被看見的故事。
 
@@ -1725,7 +1725,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1737,11 +1737,11 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[吃盤乾炒牛河，找到善惡背後的理解──《善男信女》楊兩全的香港浮世繪](https://www.twreporter.org/a/2026-taipei-golden-horse-film-festival-we-are-born-good)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1753,7 +1753,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 《報導者》使用3D取景技術，重建小學通學區場景，希望讀者能透過小學生POV，體驗到全台各地通學路上潛藏哪些各種道路工程不足造成的車禍風險？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
+![The Reporter Logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg&q=75)
 
@@ -1779,27 +1779,27 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 礙於瀏覽器與行動裝置顯示限制，〈通學路上〉遊戲會自動根據效能顯示約100～1,800萬組降解析度後的高斯點，部分街道與場景細節可能有所缺失。《報導者》盡可能還原現場通學狀況與障礙物，然場景僅捕捉清晨現況，且模型訓練過程中經重建與後製處理，僅作為通學體驗現況參考。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204517-0b080f668021e4deef890fd7c7b53b26-w400.png&q=75)
+![你的孩子上學安全嗎？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204517-0b080f668021e4deef890fd7c7b53b26-w400.png&q=75)
 
 《報導者》以民團檢核的基礎安全項目，擴大分析至全台3,396筆國中小學校地周邊行路環境，發現在建議通學區範圍內，近7成道路兩側都沒有人行道，速限在30公里以下學校也僅5成多；即使設有人行道，也常因寬度不足或障礙物阻擋，無法讓學童安全通行。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png&q=75)
+![你的孩子上學安全嗎？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png&q=75)
 
 台北市外的學校，校園一周20公尺範圍內竟有超過65％的道路不是沒有人行道、就是人行道未符合寬度規定；行道樹、變電箱、停車格內的汽機車，這些在學童過馬路時容易擋住視線影響視距的障礙物，雙北的中小學附近路口有3成都被障礙物阻擋。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155854-635fecb758f113b17e8ac6d6d0a2f513-w400.jpg&q=75)
+![無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155854-635fecb758f113b17e8ac6d6d0a2f513-w400.jpg&q=75)
 
 趕工壓力、居民或里長反對、學校人員不懂交通專業怎麼提案⋯⋯要增加人行道、改變道路或號誌規劃，做出真正安全的通學區有多難？日韓都因重大學童車禍開啟通學區的改革，台灣社會要如何不再固步自封？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250523122744-2083726c5ce349b60913f8b5b4fc7a76-w400.jpg&q=75)
+![三峽重大車禍後](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250523122744-2083726c5ce349b60913f8b5b4fc7a76-w400.jpg&q=75)
 
 三峽車禍讓社會輿論沸騰，但需要評估回訓的高風險駕駛只有高齡者嗎？還有哪些改革也很重要？台灣的駕照監理制度到底有哪些最關鍵的問題？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104003957-a0c7c84e556b4fcf16b19839a2177ec2-w400.jpg&q=75)
+![行人地獄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104003957-a0c7c84e556b4fcf16b19839a2177ec2-w400.jpg&q=75)
 
 台灣的行人交通安全問題經國際媒體披露，以及如台中母子過馬路死亡等嚴重事故一再發生，從地方到中央，政府不得不正視，許多關注交通安全的民間團體提出，規劃合理明確的行人動線，改造馬路設計才是提升行人安全的關鍵。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75)
+![馬路醫生](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75)
 
 25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 
@@ -1813,7 +1813,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1825,11 +1825,11 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【POV遊戲】通學路上：體驗孩童上學考驗](https://www.twreporter.org/a/school-zone-safety-pov-game)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1841,7 +1841,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 輿論關注的Bolt司機丟包乘客致死案，今天一審宣判以「遺棄致死罪」判處林宇濬有期徒刑13年。案件最大爭點為何？林宇濬對於犯罪行為說法前後反覆？檢、辯與訴訟參與人依據哪些理由做出刑度天差地遠的主張？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106180203-7f424538ab9360e98496d4ef4fae2697-mobile.jpg&q=75)
+![2026年1月25日凌晨，温姓男子搭上Bolt合作司機林宇濬駕駛的多元計程車，行經台64線快速道路中和路段時，遭林男拖下車棄置路上，並遭後車輾斃。該案經審理，今日（11月6日）一審宣判以「遺棄致死罪」判處林宇濬有期徒刑13年。圖為板橋地區一處台64線入口匝道。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106180203-7f424538ab9360e98496d4ef4fae2697-mobile.jpg&q=75)
 
 2026年1月25日週日凌晨2點7分，25歲温姓男子使用叫車軟體Bolt，搭乘由林宇濬駕駛的多元計程車，行經台64線快速道路西向27.5公里中和路段，林宇濬稱因不滿温男腳踢椅背等行為，將酒後意識不清的他拖下車，旋即駕車離去；躺在快速道路上的温男隨後遭後方4輛車連續輾壓身亡。本案從11月2日起於新北地方法院由國民法官連續審理4天，今日（11月6日）經過3位職業法官與6位國民法官評議，於下午4點宣判，林宇濬犯《刑法》第294條遺棄致死罪，判處有期徒刑13年，比檢方建議的刑度11年更重。
 
@@ -1867,7 +1867,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 現場道路遺留一隻鞋與手機，另一隻鞋至今仍找不到。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106181519-7cbcc444c19e219cc21b68f5e2273db8-mobile.jpg&q=75)
+![多元計程車司機林宇濬將乘客温男拖下車丟包致死案，在新北地院由國民法官連續審理4天，期間檢、辯、訴訟參與人針對死者是否具自救能力、責任歸屬等問題看法不同，建議量刑區間也差距甚大。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106181519-7cbcc444c19e219cc21b68f5e2273db8-mobile.jpg&q=75)
 
 事故後隨著調查人員化驗死者血液，發現温男生前曾使用酒精及大麻，檢視其手機內資訊，於搭車期間除了曾上交友軟體聊天之外，也曾搜尋「大麻怎麼退Dcard」、「抽大麻為何好」等，而林宇濬車內行車記錄器於2點15分左右，也錄到温男撥打電話給友人的聲音，表示自己「好像抽東西有點醉」。
 
@@ -1899,7 +1899,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 輪到温男的母親陳述時，細數從小貼心、品學兼優，被所有師長、同學、朋友，人人稱讚的好孩子、好學生、好夥伴，從政大新聞與企管雙主修畢業，正等待替代役退伍，準備開啟24歲燦爛的人生時，接到警局告知孩子死去的那一刻：
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106182306-400a17f9415a5dba5f1ba2e6c9729ea9-mobile.jpg&q=65)
+![「你也同時把我給殺了，我們家人從那一天起，每天都像被4台車輾過⋯⋯，」被害人母親在辯論終結前，訴說這段時間的煎熬。圖為柏油路面上死亡的鳥類留下的羽毛。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106182306-400a17f9415a5dba5f1ba2e6c9729ea9-mobile.jpg&q=65)
 
 在被害人家屬的陳述前，訴訟參與代理人強調此案的意義不僅只是社會失去一位優秀青年、家屬失去深愛的至親，而是破壞了30年前 彭婉如案 後好不容易重新建立的制度，以及整體社會對現代生活不可或缺的計程車的信任。
 
@@ -1913,27 +1913,27 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 審理最後一天，當審判長問被告，最後還有什麼話要說時，林宇濬解釋自己理解力不好，之前被詢問「重回當時是否會有其他選擇」的時候，以為是問「那一天」，而他重新想了一下，「如果回到那一刻，或許我不要那麼膽小，待在車上或是下車在旁邊報警、等待警察，或許這所有的事情都不會發生。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250513171918-c9b852f031d9c697553675da254be309-w400.png&q=75)
+![長達3週國民法官公開審理，剴剴案宣判：保母姊妹無期徒刑、18年有期徒刑](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250513171918-c9b852f031d9c697553675da254be309-w400.png&q=75)
 
 剴剴案審理中後段發生戲劇性轉折，被告保母姊妹從堅不認罪，到鑑定醫師接續提出事證使整個法庭情緒潰堤，劉彩萱與辯護人改變策略，全部認罪。最終國民法官法庭在個人責任與制度缺失之間的拉鋸辯論之後，做出重判判決⋯⋯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250425220441-8dee5dfa1eb48dde4682a23848fb852c-w400.png&q=75)
+![剴剴案國民法官開庭第一週](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250425220441-8dee5dfa1eb48dde4682a23848fb852c-w400.png&q=75)
 
 引發全國高度注目的剴剴案，經逾一年的起訴與準備程序後，開始橫跨3週的國民法官法庭審理，第一週重點聚焦4位關鍵證人到庭接受交互詰問。在實際進入有一分證據說一分話的法庭內，能呈現什麼樣的事實真相與相應罪責？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240308163207-cc333bc30d91288c27c27a3c18b8918f-w400.jpg&q=75)
+![風化的罪惡真相：國民法官案首位喊冤的被告，考驗如何運行無罪推定原則](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240308163207-cc333bc30d91288c27c27a3c18b8918f-w400.jpg&q=75)
 
 台中水泥桶屍案，直接證據隨時間風化，被告蔡女堅持否認殺人，但說詞與人證物證完全矛盾⋯⋯重重考驗「無罪推定原則」，以及國民法官制度潛藏的可能漏洞。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231229150912-2a8852501b3e631bfdf74c17796f2ed6-w400.jpg&q=75)
+![亞斯伯格青年殺人事件──國民參審第一號案件重判無期徒刑](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231229150912-2a8852501b3e631bfdf74c17796f2ed6-w400.jpg&q=75)
 
 全台首號起訴的國民法官案件，經歷激辯不斷的10個月準備程序，成為今年最後一宗審理案件。被診斷為亞斯伯格症的被告在22歲人生中社交反覆受挫，屢以激烈手段挽回視為「浮木」的少數朋友，最後奪去友人生命⋯⋯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231215172133-f2727e4675be77e4cbf9db7de88e41c5-w400.jpg&q=75)
+![國民法官首件精神疾病患者殺人案——法庭之外，未解的衛教現場、旋轉門效應與真空的社區支持系統](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231215172133-f2727e4675be77e4cbf9db7de88e41c5-w400.jpg&q=75)
 
 今年初一起思覺失調症兒子殺死同病父親的案子，成為國民法官庭首次審理的精障者殺人案。《報導者》全程記錄審理過程，看見被告弒父前的人生，及整個家庭面臨的社會支持困境。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230901222115-cb676d4effc6bc909ce170bb7495714b-w400.jpg&q=75)
+![黃致豪／參加正義旅行團或思考人性的艱難？一位辯護人對國民法官制度的反思](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230901222115-cb676d4effc6bc909ce170bb7495714b-w400.jpg&q=75)
 
 國民法官制度是讓公民重新複習憲法基本權與刑事訴訟基本原則的可貴？還是讓大眾參加有職業法官帶隊的「正義旅行團」？作者從目前幾起國民法官案件，反思刑事司法體系多年來「佛系辯護」的積習。
 
@@ -1947,7 +1947,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1959,11 +1959,11 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[Bolt司機台64線丟包乘客案，國民法官一審「遺棄致死罪」判刑13年](https://www.twreporter.org/a/bolt-driver-gets-13-years-in-fatal-abandonment-case)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1975,7 +1975,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 善終不是簽署一份預立醫療決定，就能安排好所有事情。從健康時與家人討論醫療意願，到生病後尋求緩和醫療、安寧共照與居家安寧資源，本文整理生命不同階段可採取的行動，幫助病人與家屬在病況改變時，持續溝通照護選擇，不必獨自面對難題。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261028101348-591457f553ce1fda18c84a9c95f83d01-mobile.png&q=75)
+![那一天來臨前，我該怎麼做──善終對話，持續進行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261028101348-591457f553ce1fda18c84a9c95f83d01-mobile.png&q=75)
 
 沒有一個方法可以保證善終，也沒有人能在健康時，把未來可能遇到的每一種處境都決定好。可以做的，是先留下自己在乎的事。重大疾病真正發生後，隨著病況發展，持續討論醫療與照顧選擇，讓病人的意願持續被理解、得到需要的照顧，盡可能接近病人想要的生活。
 
@@ -2023,27 +2023,27 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 ※本文依據黃勝堅、黃曉峰醫師以及奇美與亞東安寧病房的訪談整理。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023092534-bb8f9cebd78d3000bf78d98cb12cabc1-w400.jpg&q=75)
+![當家屬以為找到出口──斷食只是一種方法，善終是另外一回事](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023092534-bb8f9cebd78d3000bf78d98cb12cabc1-w400.jpg&q=75)
 
 有人不願再反覆送醫，有人希望撤除鼻胃管，也有人想透過停止飲食飲水，讓生命提前結束。當不同的臨床處境都在台灣民間被稱為「斷食善終」，但，斷食就等於善終嗎？真正需要解決的問題是什麼？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023100257-66496875e014429cc732e5a9a4422118-w400.jpg&q=75)
+![斷食是選擇，還是沒有選擇？病人「自主」的真實意願如何分辨](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023100257-66496875e014429cc732e5a9a4422118-w400.jpg&q=75)
 
 當病人說「我不想再吃了」，如何確認這是充分理解後果、不受壓力影響的自主決定？如果病人已無法表達意願，家屬又能否代為決定？從高齡長者的斷食選擇，到失能者的餵食爭議，醫師與法學者探討自主意願如何辨識，以及尊重選擇的界線。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023110637-62d1ddfa7139299ed449db572fbcaf88-w400.jpg&q=75)
+![翻譯美國「自主斷食」專書的醫師，為何對台灣現行「斷食善終」有疑慮？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023110637-62d1ddfa7139299ed449db572fbcaf88-w400.jpg&q=75)
 
 翻譯美國《自主斷食》專書，卻不認同台灣現行部分「斷食善終」作法？神經內科醫師汪漢澄指出，承認病人希望提前結束生命的需求，不代表醫護就能直接參與。從決策能力的專業評估、醫療照護的必要條件，到醫護人員可能面臨的法律風險，他認為台灣仍缺乏完整的討論與保障。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023084837-76f9d4d4df61823aa714b86a27f783cd-w400.jpg&q=75)
+![「我想斷食」之後──走進三組家庭的疑惑、求助與送別](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023084837-76f9d4d4df61823aa714b86a27f783cd-w400.jpg&q=75)
 
 女兒替失能母親選好斷食日期；母親堅持停止飲食，卻在過程中不斷喊痛、喊餓；父親反覆拔除鼻胃管，家人才逐漸理解他的需求。記者走進三組家庭，記錄病人與照顧者在斷食抉擇中的疑惑、掙扎，以及醫療團隊介入後，生命最後一程出現的轉變。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023113330-0085ff17db4b02bab7a874bfbca044da-w400.jpg&q=75)
+![出版4本「斷食善終」相關書籍，畢柳鶯為什麼不認為自己在倡議斷食？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023113330-0085ff17db4b02bab7a874bfbca044da-w400.jpg&q=75)
 
 復健科醫師畢柳鶯被外界視為台灣「斷食善終」最積極的倡議者，也成為醫療倫理爭議焦點。專訪中，她不認為自己只倡議斷食，其實是倡議「善終」。但當病人無法表達意願、也未必處於生命末期，家屬能否代為決定停止餵食？《報導者》請她回應醫界與障礙團體的質疑。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240909090946-9c3180060faed28707abf319fa0f25e6-w400.jpg&q=75)
+![居家安寧醫療路上關卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240909090946-9c3180060faed28707abf319fa0f25e6-w400.jpg&q=75)
 
 安寧病房、在宅善終、《自主法》上路多年，國人使用安寧緩和醫療狀況卻不如預期；從醫院往社區、居家推廣安寧療護，障礙一關又一關，諸如人力銜接、照護觀念、拿麻管藥都是關卡⋯⋯
 
@@ -2057,7 +2057,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2069,11 +2069,11 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[那一天來臨前，我該怎麼做──善終對話，持續進行](https://www.twreporter.org/a/controversy-over-vsed-in-taiwan-end-of-life-conversations)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2085,7 +2085,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 台南一處公有停車場遭棄置廢棄物，連日大雨引發劇烈爆炸，上百民宅被炸、消防員與民眾受傷。經調查才知起火事廢竟含遇水則燃的鋁鎂廢料，主嫌也早已潛逃出境；災民懇求市府「代位求償」卻未得，得自掏腰包修繕房屋⋯⋯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260913231126-3c409a8dfc9d3eb0ea302d122ff8b73b-mobile.jpg&q=75)
+![台南市安南區海佃路二段一處空地因堆置含有鋁鎂合金的事業廢棄物，在8月22日發生爆炸波及上百戶民宅、數十輛車被炸毀，許多災民目前仍無家可歸。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260913231126-3c409a8dfc9d3eb0ea302d122ff8b73b-mobile.jpg&q=75)
 
 今年（2026）8月，台南市安南區一處社區停車場堆置的太空包，在連日大雨後發生劇烈爆炸，百餘房屋被炸得玻璃破碎、鐵門變形，甚至遭受祝融之災；現場消防員則與死神擦肩而過。直到案件進入調查，居民才得知，那些堆在停車場，看似尋常的太空包，竟包含了遇水則燃的鋁鎂廢料。
 
@@ -2095,7 +2095,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 鄭金菊的小女兒毛培亘、女婿陳俊傑，才剛把孩子送到母親家照顧，準備夫妻倆週末外出，不料才開走不到5公里，就發現天空亮得異常，趕緊折返娘家接走母親和孩子，那時消防隊已開始打火。凌晨2點45分，娘家方向傳來碰、碰幾聲巨響，一家人透過手機的監視器App，看到起火的廢棄物變成一團高達數層樓的火球，一旁他們住了30年的家被烈焰吞噬。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912201552-3fa3a3e03f925f27c4db7c139cf80007-mobile.jpg&q=75)
+![丈夫留給鄭金菊的車子平時都停在發生爆炸的空地上，整輛汽車被炸翻燒成廢鐵，爆炸威力相當驚人。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912201552-3fa3a3e03f925f27c4db7c139cf80007-mobile.jpg&q=75)
 
 大火後兩週，62歲的鄭金菊站在廚房流理台前，試著把變形的櫥櫃打開，她身後的牆壁已經被火燒得焦黑，櫃子上的鍋碗瓢盆全都燒成廢鐵，天花板的鐵架搖搖欲墜，地面上積的黑水，慢慢從門檻中間剛敲破的小洞流出去。後門的鐵門已經被炸到不知去向，只剩下變形門框還留在原處，空氣裡瀰漫著一股刺鼻燒焦味。
 
@@ -2111,9 +2111,9 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 檢調追查發現，此案恐牽涉幽靈人頭公司與非法廢棄物傾倒產業鏈，但涉詐欺案件被通緝的主嫌王逸凱，早在事發前數月就逃往境外。鄭順則供稱，廢料是楊男擅自堆放，他不知道內容物是什麼。為何禁水性的鋁鎂廢棄物會出現在社區停車場？恐怕不易在短時間內釐清。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912202348-a67b54c71991a6ff16ae95fc9f632c70-mobile.JPG&q=75)
+![8月22日的爆炸案，造成多戶鄰近民宅、十多輛汽車及消防車受損，財務損失高達上億元。（攝影／曹馥年）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912202348-a67b54c71991a6ff16ae95fc9f632c70-mobile.JPG&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912200526-720f438b51823cb0a98014560f72eee2-mobile.jpg&q=75)
+![台南市消防局專委邱淵明在現場遭爆炸飛濺的鎂塊燒傷。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912200526-720f438b51823cb0a98014560f72eee2-mobile.jpg&q=75)
 
 事發當時，台南市消防局最初接獲的報案內容，是空地雜草火警。由於起火點緊鄰民宅，指揮中心比照工廠火警規模，派出5個分隊前往灌救。到場後依照雜草起火方法處置，火勢一度受控。
 
@@ -2127,13 +2127,13 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 邱淵明說，爆炸後他第一時間先確認各小隊的消防員傷亡情況，所幸現場無人死亡，民眾與消防員僅是輕傷。他的西裝褲被燒破一個大洞，腿部也有二級燒燙傷，被救護車送往奇美醫院急診包紮後，他清晨4點又回到現場，現場的化學物質已幾乎反應完畢，消防員正在處理民宅的殘火。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912200609-fab334b297556a0c254a0805f8be4a58-mobile.JPG&q=75)
+![在爆炸一週後前往現場，仍可以看到爆炸的廢棄物仍在發熱冒煙，並散發刺鼻的異味。（攝影／曹馥年）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912200609-fab334b297556a0c254a0805f8be4a58-mobile.JPG&q=75)
 
 他指出，在許多火災現場，消防隊都是在資訊不明的情況下救火，即便是工廠火警，也難完全避免業者堆置違法物質，或刻意淡化風險，因此很多時候都需要現場判斷，若是禁水性物質，就要禁止出水，改以乾燥沙土覆蓋滅火，「但有沒有土可以調度運用、如何覆蓋，可能是目前各縣市消防隊較缺乏的操作方法。」以安南爆炸案為例，當天下大雨的開闊環境，即使調來土方，也都是潮濕的土，很難即時覆蓋，只得等化學物質反應完。
 
 他指出，因應化學災害，須具備專業與實務經驗，卻長期面臨人才培訓斷層，「好不容易培養出一位有經驗的指揮官，他可能就要退休了。」未來仍需要思考如何建立更完善的經驗傳承方式，讓各縣市的化學火災經驗能相互累積交流。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260913011237-ea18c6109801a55299365cfff3525348-mobile.jpg&q=65)
+![台南市社區大學環境小組研究員晁瑞光表示，目前許多廢棄物轉換成再利用材料後流向就難以管控。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260913011237-ea18c6109801a55299365cfff3525348-mobile.jpg&q=65)
 
 台南市社區大學環境小組研究員晁瑞光指出，這起爆炸案凸顯了我國廢棄物管理失控的情況，「過去大家以為偷倒廢土是在偏遠的郊區，其實就在我們住家的門口。」他擔心，如果這類廢棄物能夠這樣隨意棄置在住宅區，放好幾天都沒人注意，遇到下大雨就起火爆炸，那會是多嚴重的國安問題，「如果不正視目前廢棄物管理的亂象，那這可能不會是單一個案。」
 
@@ -2145,15 +2145,15 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 目前各縣市的空地、空屋，由地方訂定的自治條例管理。台南市議員李中岑在議會質詢時質疑，此案凸顯現行的 「台南市空地空屋管理自治條例」 有漏洞，不能只把管理責任推給里長，作為認養人的公所，也應定期、不定期稽查。南市府則表示，會加強空地管理強度。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912205354-c01045e6a1da917f1515e56e89816ee1-mobile.jpg&q=75)
+![大火發生當下，鄭金菊冒著大雨抱著3歲的孫女緊急離開屋子，才平安逃過一劫。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912205354-c01045e6a1da917f1515e56e89816ee1-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912201055-3cf0e0ebf61ebb060aff8152856a7d69-mobile.jpg&q=75)
+![鄭金菊的佛教書籍在爆炸後遺落在空地上被雨水淋濕。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912201055-3cf0e0ebf61ebb060aff8152856a7d69-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912201950-c8e9ba903f99314a85682aaaa5af4fa7-mobile.jpg&q=75)
+![2026年9月5日，毛培亘（右）與丈夫陳俊傑回到安南區的家中查看房屋受損情況。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912201950-c8e9ba903f99314a85682aaaa5af4fa7-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260913014433-a05b780087e7a349b0a10ccdc691a947-mobile.jpg&q=75)
+![老家頂樓的鐵皮屋在大火的高溫下嚴重變形，毛培亘面對未知的生活一籌莫展。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260913014433-a05b780087e7a349b0a10ccdc691a947-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912200835-a2aa3064268445b742bc10af0470ddf9-mobile.jpg&q=75)
+![鄭金菊的廚房牆面遍布大火燻黑的痕跡，由於房屋已燒成廢墟，她目前只能先借住在朋友家。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912200835-a2aa3064268445b742bc10af0470ddf9-mobile.jpg&q=75)
 
 這次爆炸受災最慘重的，是緊靠爆炸現場、海佃路288巷的老屋及342巷的新建案。家住288巷的鄭金菊家是離爆炸現場最近的房屋之一。1996年，她和先生貸款買下這棟巷弄內的中古透天厝，當年搬到這裡的時候大女兒4歲、二女兒3歲、小女兒才剛滿週歲，擔任司機的丈夫是全家唯一的經濟支柱，而她也一邊照顧孩子，一邊踩著縫紉機做家庭代工，省吃儉用、精打細算才把3個孩子拉拔長大。
 
@@ -2169,13 +2169,13 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 毛培亘說，父親生前是基層勞工，家裡收入不算太好，因為現在房價很高，他們只能守著這間老房子，一年多前才花了約150萬陸續整修了廁所、陽台和廚房，貸款都尚未繳清。原本她打算整修後搬回來跟母親一起住，如今房子被燒成這樣，別說要搬回來，還要另外找地方住。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912202805-aa5770278d6ce1849732f83e91559a40-mobile.jpg&q=75)
+![李武翰老家的浴室被大火熏黑，後續整修、重建所需的費用不貲。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912202805-aa5770278d6ce1849732f83e91559a40-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912203717-3d0f38b737f7345629135ec7bea256f9-mobile.jpg&q=75)
+![李武翰住家通往其中一間房的門板被大火燒至碳化。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912203717-3d0f38b737f7345629135ec7bea256f9-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912201238-9db195624887c63b829702f9bdee2621-mobile.jpg&q=75)
+![李武翰住家的白牆被大火熏黑，破損的屋子又遭雨水滲入。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912201238-9db195624887c63b829702f9bdee2621-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912203528-70489aad42638d0c5d24e7cd6237dc28-mobile.jpg&q=75)
+![李武翰在這間房子裡出生、長大、結婚、生子，他們夫妻的新房在大火之後裝潢與家具皆付之一炬。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912203528-70489aad42638d0c5d24e7cd6237dc28-mobile.jpg&q=75)
 
 她們隔壁鄰居李武翰的老家，也遭到爆炸燒毀，整個家滿目瘡痍。
 
@@ -2187,7 +2187,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 人沒事，家卻毀了。李家屋子宛如被砲彈轟炸，櫃子東倒西歪，4樓的鐵皮屋頂被掀起大半，後頭的神明廳卻逃過一劫。他父親在神明廳祀奉了媽祖跟五妃娘娘，說來也奇特，這些神像都是木頭做的卻沒有被大火給燒毀，他父親在爆炸後仍堅持回來燒香，但破洞的房子總是擋不住連日大雨，許多香都燒到一半就被淋濕了。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912221645-c464f0e4d3316986ea6e8d3b6d060076-mobile.jpg&q=75)
+![9月5日台南市政府於理想大安活動中心舉辦訴訟當事人選定說明會，許多災民希望台南市政府可以先替災民支付重建經費，再向業者求償，但台南市府未能正面回應，只說災民可以提出國賠。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912221645-c464f0e4d3316986ea6e8d3b6d060076-mobile.jpg&q=75)
 
 李武翰說，爆炸後市府只提供每戶最高12萬元的慰問金，對災民來說根本杯水車薪，「好像就這樣打發我們。」他質疑，即使爆炸案不是政府的錯，但政府應該也要負起照顧民眾的責任，「結果只告訴我們有低利貸款，要自己想辦法重建家園、留著收據求償。但我們哪來的錢？政府說要向業者求償，但官司要打多久？能賠多少錢？」
 
@@ -2207,9 +2207,9 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 「土地是區公所在管、廢棄物是里長同意放、火災是消防隊負責處理，全部流程都有公部門的參與，結果造成爆炸毀損數十戶的民宅、十幾輛車卻把責任全部推給業者。」他氣憤地說：「（市府）口口聲聲說他們也是受害者，這種話災民真的聽不下去，我們才是受害者。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912204715-f8a5f5cd78fb22babe057f3de7f1dee7-mobile.jpg&q=75)
+![住家位在海佃路288巷巷口的張大姐，二樓面對爆炸地點的臥房被大火燒成一間漆黑的空房。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912204715-f8a5f5cd78fb22babe057f3de7f1dee7-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912200544-ff0d9e9f8dd69b3d00757d939daa4f4b-mobile.jpg&q=75)
+![事發空地上的一輛貨車在爆炸過後擋風玻璃碎裂。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260912200544-ff0d9e9f8dd69b3d00757d939daa4f4b-mobile.jpg&q=75)
 
 記者在災後10天回到現場時，現場下著大雨，而爆炸的起火點仍在冒著煙，消防局及環保局的人員在現場進行翻土，讓剩餘的物質持續反應，空氣中也瀰漫著濃濃的刺鼻臭味。幾戶人家忙著把家裡的水掃出去，避免積水導致病媒蚊滋生。
 
@@ -2227,27 +2227,27 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 集體訴訟方面，南市府統計，目前已收到44戶的選定當事人書，損失總額初估約4,000多萬元，選定當事人同意書預計收件至中秋連假前截止。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260210001916-bcc1db1604b6390221e4a1e6442a295f-w400.jpg&q=75)
+![無論如何，生活還是要繼續──丹娜絲風災後，台南溪北居民的第一個年關](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260210001916-bcc1db1604b6390221e4a1e6442a295f-w400.jpg&q=75)
 
 丹娜絲重創嘉南，許多老屋毀損甚至塌陷。有人無力修復卻也只能「走一步算一步」；有人為重建祖厝二度就業當保全；有人想辦法為更弱勢的家戶找資源⋯⋯記者在年關前再次走訪災區，記下災民修復家園的艱難與互助。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260211142454-c9eb319f17420cdd22d9b7b1e69814e8-w400.jpg&q=75)
+![修補日常的中斷──百果之鄉震災一週年，在勞動中等待新春開花結果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260211142454-c9eb319f17420cdd22d9b7b1e69814e8-w400.jpg&q=75)
 
 「從前大家埋頭拚生計，經過這一場地震，才意識到彼此連結、互相扶持，社區才有未來。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250310154933-81aa6b94d8bc45a0ff0ba299820b73da-w400.jpg&q=75)
+![內傷沉重，「雙老」夾擊──台南楠西6.4強震後，百果之鄉的求生路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250310154933-81aa6b94d8bc45a0ff0ba299820b73da-w400.jpg&q=75)
 
 今年農曆年前一週，台南市楠西區發生規模6.4強震，逾半居民與建物受災，許多老宅外觀無礙，屋內卻土崩瓦解，亟待修繕；餘震不斷、重建措施訊息紊亂且難對應當地需求，使這座高齡、老屋「雙老夾擊」的山城，面臨與過往震災重建截然不同的挑戰。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250310164723-43945f42ebb097cc53f468ecafe89917-w400.jpg&q=75)
+![震後50天，她們的楠西故事](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250310164723-43945f42ebb097cc53f468ecafe89917-w400.jpg&q=75)
 
 追蹤台南楠西震災後續的過程，記者遇見3名或遊子返鄉，或外地移住的女性，因深愛這片人情味濃厚的土地，在震後發揮自助、共助精神，收拾家園之外，也協助即時傳播災區訊息、分送物資、為孩子撐起心靈避風港⋯⋯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251201123542-ee28027a1f0f7ee18f4d20dcdca6a743-w400.jpg&q=75)
+![丹娜絲吹翻的10萬片太陽能板流向何處？直擊廢棄光電板的善後與清理難題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251201123542-ee28027a1f0f7ee18f4d20dcdca6a743-w400.jpg&q=75)
 
 丹娜絲風災造成10萬餘片太陽能板損壞，堪稱全球最嚴重的光電災損案例，打亂政府原定的去化時程，其中又以水面型光電最慘重。宣稱90%能回收的光電板去了哪？如何再利用？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250805170513-3992a86653c3b17be7b744d9acd3cccc-w400.JPG&q=75)
+![丹娜絲風災大停電，為何只有他的魚塭有電？分散式小電網的電力韌性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250805170513-3992a86653c3b17be7b744d9acd3cccc-w400.JPG&q=75)
 
 丹娜絲颱風的停電災情，再次凸顯台灣「集中式電網」面對極端災害的脆弱性。不過，在停電期間部分「自發自用」的光電設備發揮電網韌性，不必等台電搶修，在放晴後即迅速供電。但此分散式電網的建置，為何難推動？
 
@@ -2261,7 +2261,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2273,11 +2273,11 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[台南廢棄物爆炸毀民宅：溯源失靈、難究責，居民災後3週仍求償無門](https://www.twreporter.org/a/tainan-magnesium-explosion)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2289,7 +2289,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 「核三重啟」公投才剛結束1年多，下週「廢除非核家園」公投即將登場，這是台灣8年來第4次核能公投。AI發展需要核電支持？核電能解決台電虧損、保障國安？核廢料處置怎解？正反方各有哪些立論？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120214321-e501de776413dbf96b5886fdcb117ed0-mobile.jpg&q=75)
+![2025年5月17日，核三廠2號機停機，台灣核能發電歸零。距去年（2025）「核三重啟」公投一年多，台灣再度迎來核能公投，討論是否使用核電振興經濟，以廢除「非核家園」能源政策。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120214321-e501de776413dbf96b5886fdcb117ed0-mobile.jpg&q=75)
 
 去年（2025）「核三重啟」公投 一年多後，由國民黨提案的「廢除非核家園」公投，將於11月28日與地方選舉同日投票。
 
@@ -2307,7 +2307,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 以下為《報導者》由公投說明會內容，整理6大爭點。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120214506-61f923c2c789d35f692885a74b99197e-mobile.jpg&q=75)
+![中選會於2026年11月12日至20日舉辦5場「廢除非核家園」公投電視意見發表會，正反方代表依序為牛煦庭、陳培瑜；陳中舜、賴建信；黃士修、沈佩玲；洪毓祥、王守誠；黃士修、鄧宇佑。圖為11月12日第一場意見發表會的牛煦庭（右）與陳培瑜。（照片提供／中選會）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120214506-61f923c2c789d35f692885a74b99197e-mobile.jpg&q=75)
 
 第一場反方代表陳培瑜開頭就質疑，「這根本是一場不該開啟的公投討論，根本是一場不該進行的公投票選。」她指出，「非核家園」寫在《環境基本法》第23條與《氣候變遷因應法》第5條，如果國民黨與民眾黨要刪除相關文字，只要在立法院內逐條討論、逐條審查，最後送到院會表決，就可以刪除「非核家園」4個字。
 
@@ -2325,7 +2325,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 陳中舜表示，這次的公投不是要推翻能源轉型，也不是要反對再生能源，「這場公投是希望能夠幫經濟部、幫台灣爭取更多能源的選項，支持核電不是要去打敗誰，而是要建立一條能夠通往永續低碳的橋，為再生能源爭取更多的時間來發展，為國家的財政跟電價穩定保留更多緩衝空間。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213322-8d3b27161e349c5822edca5bcf5b404c-mobile.jpg&q=75)
+![2024年10月10日，已停機的美國賓州三哩島核電廠。微軟與能源公司Constellation Energy簽訂20年購電協議，電廠預計於2028年重啟機組，供應微軟資料中心所需電力。（攝影／Chip Somodevilla／Getty Images）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213322-8d3b27161e349c5822edca5bcf5b404c-mobile.jpg&q=75)
 
 牛煦庭指出，「現在是AI算力大爆發時代，」包括輝達、Google等科技公司的投資，以及台積電發展先進製程，都需要龐大且穩定的基載電力，而「間歇性綠電無法當作工業基載，沒有核電作骨幹，高科技產業如何來台灣擴產？」他並主張，國際的趨勢已從使用100%再生能源（RE100）升級為使用全天候無碳電力（24/7 CFE），「全球都在走核綠共存的無碳電力」。
 
@@ -2337,7 +2337,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 第三場反方代表沈佩玲指出，即便科技公司採購核能，都不代表核能就是未來的主流，「他們同時壓了大把大把的資金在再生能源身上。」她表示，企業追求全天候無碳電力，不是只用核能才算數，也可以運用風電、光電、儲能、地熱。她並質疑，如果正方要用核電支應產業需求，但要蓋哪一種機組、何時完工、成本多少都還不清楚，「什麼時候半導體產業跟AI產業可以等到第一度電？而且哪一位縣市首長要來做這一個核能發電廠？」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213303-b689910882c4b7668e71cbce79446935-mobile.jpg&q=75)
+![2026年1月21日，日本新潟縣柏崎刈羽核電廠中央控制室，工作人員執行6號機反應爐啟動程序。這是該電廠自2011年福島核災後首次重啟機組。（攝影／Japan Pool／Jiji Press／AFP）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213303-b689910882c4b7668e71cbce79446935-mobile.jpg&q=75)
 
 公投理由書提出，在核四廠區興建新一代大型機組，或引進小型模組化反應爐（SMR），為AI與半導體產業供電，也提出以SMR進行海水淡化，以及利用核能產氫的構想。
 
@@ -2351,7 +2351,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 此外，鄧宇佑也指出，因為各種技術發展不順，導致SMR的興建成本比當年預估高出3到7倍，依照澳洲聯邦科學與工業研究組織（CSIRO）的報告，換算下來每度電要7到13元，比舊核電技術還要貴。「連Meta自己都說，跟太陽能、風電比起來，SMR更花錢、開發更久、法規更多。Amazon也說，先進核電還需要投資才可能會成功。對科技巨頭來說，核電是押注未來的實驗；他們現在真正靠的，還是再生能源。」此外SMR因為模組小型化，燃料棒的使用效率差，會產生2到30倍之多的核廢料。鄧宇佑質疑，台灣連現存核廢料的問題都還沒解決了，正方還主張要在科學園區、在人口密集區蓋SMR，「是希望每個縣市都來一個核廢料貯存場嗎？」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120214557-bdee4f868b362533ce5f20fb7ea3d323-mobile.jpg&q=75)
+![2025年5月17日晚間，環保團體在台電大樓前舉辦晚會，將「非核家園」字樣投影於大樓外牆，迎接台灣核能發電歸零的時刻。（攝影／黃世澤）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120214557-bdee4f868b362533ce5f20fb7ea3d323-mobile.jpg&q=75)
 
 牛煦庭表示，核能本身具備極強的抗通膨體質，今年來國際化石燃料價格暴漲，是造成台電與中油動輒幾千億虧損的最大元凶。他說，「燃氣發電在台灣占比大量增加，而原料價格就是燃氣發電成本的7成5到8成5，反觀核能發電原料成本只占10％到15％。」
 
@@ -2361,7 +2361,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 陳中舜表示，「政府一再強調說國營事業的虧損是來自於最近國際能源價格上漲，這個時候我們是不是應該調整我們對燃料的需求？」他說，假如用2025年的標準成本來算的話，「若核二、核三還在運轉，省下來的天然氣一年可能有辦法替國庫節省450億到1,350億成本，我們一年有360艘的天然氣船要進港，如果說今天有核能發電的話，至少可以減少60個天然氣船的航班，這對台灣的能源安全相當重要。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213415-8efa0c1420d6ddf1602e3a7fbdecdbbd-mobile.jpg&q=75)
+![位於桃園觀塘的第三天然氣接收站。台灣高度仰賴進口能源，天然氣的儲備與運輸安全，也是此次核能公投正反雙方交鋒的焦點。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213415-8efa0c1420d6ddf1602e3a7fbdecdbbd-mobile.jpg&q=75)
 
 洪毓祥表示，除了經濟以外，能源的政策更是直接關係到國家安全與能源韌性，「台灣是一座海島，我們的獨立電網沒有辦法像德國一樣，把核電廠關掉後，可以牽電線去跟鄰近的國家買核電。」更嚴峻的是，洪毓祥說，台灣有高達 94.6％ 的能源是仰賴進口，在非核家園的政策底下，為了彌補核電歸零的發電缺口、為了彌補再生能源沒辦法達到的目標，政府把全國50%的電力押注在燃氣發電上，這對國家安全造成極大的風險。
 
@@ -2375,7 +2375,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 第四場反方代表王守誠則認為，台灣沒有核電產業鏈，無論是核燃料或是要更換維修的零組件也都是依賴進口，因此比起重啟核電，更應該加速發展24小時穩定自產的地熱再生能源才是更安全的選項。他說，台灣位處在地震帶上，一旦核電廠所在位置的斷層發生錯動，那不光是造成能源問題，更可能造成核災危機，「與其回頭走一條讓台灣人承擔核安風險的老路，不如加速朝向一條更安全的新路。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213250-91fe393aaf002b77afab0b4b070323a2-mobile.jpg&q=75)
+![2024年10月23日，台電展開核一廠室外乾式貯存設施熱測試，將用過核燃料從燃料池移往乾式貯存設施。該設施在2024年取得水土保持設施完工證明。（照片提供／台電／中央社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213250-91fe393aaf002b77afab0b4b070323a2-mobile.jpg&q=75)
 
 陳培瑜以核一、核二廠的乾式貯存設施為例，指出台電過去推動乾式貯存時，「新北市不給蓋就是不給蓋，屢屢用各式各樣的為難，沒有辦法讓台電順利成立乾式貯存廠，最後是透過行政訴訟才得以解決。」
 
@@ -2387,7 +2387,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 沈佩玲則提到自己過去一年參訪芬蘭的經驗，「看到這個國家從決定地質到場址、建立法規、整個科學的研究、財務的安排、跟地方的溝通這期間花了40多年。」她表示關鍵在於，「芬蘭製造的核廢料要由芬蘭來處理」，以及「沒有核廢處置方案，我們（芬蘭）就不會設核電廠」。她說，「這廣大的溝通工程就是我們現在所缺乏的。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213313-4d70331c5183763a7382b2b869f64924-mobile.jpg&q=75)
+![2026年5月18日，工作人員走在芬蘭Onkalo核廢料最終處置場的地下坑道。這座位於地下400多公尺的設施，於同年10月成為全球首座取得運轉執照的高階核廢料深層地質處置場。（攝影／Alessandro Rampazzo／AFP）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213313-4d70331c5183763a7382b2b869f64924-mobile.jpg&q=75)
 
 鄧宇佑也舉其他國家如何針對核電廠或核廢料處置凝聚社會共識。例如，公投大國瑞士，全國性公投的提案必須歷經國會與社會2到3年的深度討論，確認主文客觀、具體、可執行。而曾經發生過311福島核災的日本，決定是否重啟核電廠的關鍵也不是全國性公投；日本政府與電力公司必須獲得核電廠所在縣市在地居民、地方議會以及知事（也就是縣市長）的實質同意，才有可能重啟核電廠。
 
@@ -2397,27 +2397,27 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 賴建信強調，核廢料的處理、核電是否重啟都是高度專業的問題，「不是靠政治或公投就能解決。」政府始終抱持著核安無虞、核廢有解、社會有共識3個前提在面對核電問題，「無論是既有的核電廠或是新式核電廠，面臨的地質條件、極端氣候風險是否可以管理，機組的老化與劣化如何更新？是否可以安全無虞地運轉？我們希望讓專業人員進行專業的評估與判斷，核電場的安全風險、專業的科學驗證，都無法透過一張公投票去取代。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250816150844-7573a4107c98d8a5ca5bb1a08f7c4073-w400.jpg&q=75)
+![核能發電成本最低？核廢處置有新解？7大爭點看「重啟核三公投」正反意見](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250816150844-7573a4107c98d8a5ca5bb1a08f7c4073-w400.jpg&q=75)
 
 重啟核三公投將在8月23日投票，此前正反方於5場意見發表會上，針對核電成本、老舊電廠重啟的核安疑慮、核廢料處置等議題進行攻防。《報導者》以7大爭點整理正反方意見，並進行資料補充，提供讀者參考。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250823223742-6ce9392837db894356700ea50923328c-w400.jpg&q=75)
+![重啟核三公投：434萬人同意但未達門檻；賴清德：迅速制定安全審查辦法；在野喊話扭轉錯誤能源政策](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250823223742-6ce9392837db894356700ea50923328c-w400.jpg&q=75)
 
 這次公投同意雖大幅超過不同意，但比例未達門檻。提案人黃國昌與在野黨魁朱立倫稱這次結果反映民意對核能的支持，環團則認為約3成投票率的結果並不具有民意代表性。相較前兩次核能公投，選民投票動向有哪些改變？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240809222025-e9bb421fad458ad6dab9d98f183d8dae-w400.jpg&q=75)
+![台灣核電延役可行嗎？ 美、法、日的老舊反應爐延命診斷](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240809222025-e9bb421fad458ad6dab9d98f183d8dae-w400.jpg&q=75)
 
 在台灣最後一部核三廠二號機將在2025年停機之際，延役議題重新引起各方論辯，其中核能大國美國、法國，以及經歷福島核災後，走上核電復興，卻無法忽略斷層問題的日本，如何面對核電延役的法規、成本與核安風險問題？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240812182838-d2005b45aa2eb527b2c47fd6bfea05bc-w400.jpg&q=75)
+![屏東恆春反核者的孤獨之路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240812182838-d2005b45aa2eb527b2c47fd6bfea05bc-w400.jpg&q=75)
 
 當立委、各方意見領袖爭執是否修法放寬老舊核電廠延役標準時，恆春半島四鄉鎮長也發聲力挺核三延役。但一般在地居民怎麼想？在當地緊密的社群網絡中，仍堅守反核立場的居民，有哪些擔憂？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250524213302-baaf8173c19284bae6b9ccf9231d4870-w400.png&q=75)
+![核電歸零後的能源新局，與再生能源進展落後的現實](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250524213302-baaf8173c19284bae6b9ccf9231d4870-w400.png&q=75)
 
 隨著核三最後一部核電機組停機，台灣正式「核電歸零」。然而，2016年訂出的2025年天然氣50%、燃煤30%、再生能源20%能源配比目標，卻未同步跟上。記者以圖表全面盤點目標缺口、關鍵項目，檢視政府的承諾與現實落差。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240808212156-715c16765f8ef3097b4f772bfa473957-w400.jpg&q=75)
+![【投書】續用核電可提升競爭力，不應輕言放棄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240808212156-715c16765f8ef3097b4f772bfa473957-w400.jpg&q=75)
 
 綠能開發進度不如預期，燃氣發電又有供氣不確定性，面對景氣強力復甦與產業不斷擴充的大量用電需求，政府應重新調整現行的能源轉型政策。唯有務實納入續用核電的選項，方可讓民眾與企業都放心。
 
@@ -2431,7 +2431,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2443,11 +2443,11 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投](https://www.twreporter.org/a/2026-local-elections-referendum-to-abolish-the-nuclear-free-policy)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2457,7 +2457,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 *2026-10-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008110614-38a8f209a6f7b2bace73053d7237048d-mobile.jpg&q=75)
+![校事會議原為保障學生權益、處理不適任教師而設，卻因調查品質與程序爭議，引發教師不滿。三度修法後，如何兼顧學生保障與教師程序正義，仍是重建校園信任的關鍵。圖為校園情境，非當事人。（攝影／黃世澤／資料照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008110614-38a8f209a6f7b2bace73053d7237048d-mobile.jpg&q=75)
 
 「校園事件處理會議」（簡稱校事會議）引爆親師衝突，立法院教育及文化委員會7月27日罕見決議 退回 校事會議相關行政命令後， 教育部10月7日公告三年內的第三度修法內容 ，賦予學校認定屬於「合理管教」案件即可結案，縣市教育局處認定依法不用處罰的也可逕行結案，大動作要終結目前校方動輒組成委員會調查老師的「小案大辦」現況。
 
@@ -2479,7 +2479,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 2023年4月發生 豐原高中一名學生遭到老師霸凌輕生案 ，引起社會高度關注，已實施近3年的「解聘辦法」在這起案件中出現重大缺漏。當時的校事會議僅以「不當管教」來處理師對生管教，最嚴重的懲處僅是記過，依 「校園霸凌防治準則」 才能對師對生霸凌祭出解聘的重懲。因調查所依據的法源不同，當時豐原高中案的學務主任與主任教官等4人在學生輕生後的調查報告只能以「涉及不當管教」懲處、記過，引起社會譁然：出了人命，卻無法淘汰不適任教師？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008110649-bf9c764924cbc8618593bb107039cbc9-mobile.jpg&q=75)
+![2023年，豐原高中學生疑遭師長霸凌後輕生，事件暴露制度缺漏，促使教育部修法，將師對生霸凌納入校事會議調查範圍。圖為豐原高中校園。（攝影／林彥廷／資料照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008110649-bf9c764924cbc8618593bb107039cbc9-mobile.jpg&q=75)
 
 教育部因此案通盤檢討「解聘辦法」，並在一年後的2024年4月17日修法，條文從24條增加至63條，將「師對生」校園霸凌事件納入校事會議調查範圍，並增訂校事會議人才庫，協助校事會議成立時遴選調查成員。
 
@@ -2487,7 +2487,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 教育部長鄭英耀接受訪問時強調，「廢除校事會議很容易，一紙行政命令就能做到，」但問題在於，如果廢除了，卻沒有其他替代機制時，每年被汰除的不適任教師要如何依法退場？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008110353-2cf8e7f47405b521443a62f0d2e1521f-mobile.jpg&q=65)
+![2026年1月25日，全國教師工會總聯合會發起「廢惡法、救教育」 行動，抗議教育部對「解聘辦法」與「考核辦法」的二修，仍難以改善基層教師長期反映的校事會議制度弊端。（攝影／ 張皓安／中央社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008110353-2cf8e7f47405b521443a62f0d2e1521f-mobile.jpg&q=65)
 
 校事會議主要是規範在「解聘辦法」及 「公立高級中等以下學校教師成績考核辦法」 （簡稱「考核辦法」）兩個相關辦法，今年（2026）年初受到外界、教師與家長團體的反彈，教育部二修兩辦法， 明定學校透過巡堂、觀課、親師生溝通及行政晤談方式，及早掌握教學與互動情形；簡言之，就是希望讓親師生之間發生摩擦時，先進行良好溝通，以降低投訴、檢舉案件數。
 
@@ -2511,7 +2511,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 《報導者》取得一位在北部國小任教20多年的A師（化名）接受校事會議調查的多份報告全文，可從中看出調查品質不佳的問題。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008110554-64baaf9830142f7c47a1807a9cb360c1-mobile.jpg&q=75)
+![校事會議調查品質參差不齊的問題，也是引發爭議的核心之一。圖為A師的調查報告全文，其懲處經申訴後撤銷。（攝影／黃世澤）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008110554-64baaf9830142f7c47a1807a9cb360c1-mobile.jpg&q=75)
 
 A師受訪時，娓娓道來他在2024年1月至2025年7月這一年多的期間，經歷兩次校事會議調查煎熬。
 
@@ -2547,7 +2547,7 @@ A老師認為，問卷存在嚴重瑕疵，三題除了預設「老師有大吼�
 
 國教署長彭富源強調，檢核表仍在諮詢階段，但一定會做 ，目前已經有初步版本，將會邀請國內兩大校長協會、縣市教育局副局長以下層級出席，聽取意見並進行微調後公布，時間不會拖過10月底。但葉青芪認為，重點在於檢核表能不能強制要求校長承擔起責任？如果沒有綁校長的考核，是否能達到效果，還有待觀察。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008114252-282b323f82972b0b3b3dbf0d2c7a0031-mobile.jpg&q=75)
+![面對校事會議爭議，部分家長團體與立委主張由獨立第三方機構負責調查，提升調查專業，讓校園回歸教學。（攝影／黃世澤／資料照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008114252-282b323f82972b0b3b3dbf0d2c7a0031-mobile.jpg&q=75)
 
 校事會議演變成校園風暴，多個教團站出來力挺教師，並多次發動陳情與國會遊說。立委范雲受訪時指出，如何提升對教師權益的保護，是三修版本中獲得教師支持的關鍵，除了現行修法減少小案大辦之外，她提出應比照勞工《職業安全衛生法》所訂定的 不法侵害指引 ， 將濫訴視為對於教師的「不法侵害」。彭富源說，目前已獲得勞動部協助，將於10月底公布「各級學校及教保服務機構職場不法侵害預防指引」。
 
@@ -2569,27 +2569,27 @@ A老師認為，問卷存在嚴重瑕疵，三題除了預設「老師有大吼�
 
 但不論採取任何補救措施，如何在保護學生與保障教師程序正義之間重新取得平衡，將決定「校事會議」這套制度能否重新贏回校園的信任。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg&q=75)
+![【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg&q=75)
 
 30年來，台灣校園走向開放，重視兒少主體權，對遊走法律邊緣的少年採「行政輔導先行，司法為後盾」處遇模式。立意雖好，配套卻尚未確實跟上。新北國中生殺人案，逼社會再次面對司法、教學和家庭功能的震盪和不足之處。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260724105534-a1ff00f7183c1e1d0a18d088c1a791f4-w400.jpg&q=75)
+![王子榮／《鐵拳教育》的「痛快」後，以制度回應緊張師生關係下的管教衝突](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260724105534-a1ff00f7183c1e1d0a18d088c1a791f4-w400.jpg&q=75)
 
 社會對《鐵拳教育》的渴望，反映教學現場緊張的師生關係，以及由此衍伸的、教師管教如走鋼索的壓抑與無助。法官王子榮從學生權利演進的歷史，談及教師能依循哪些法條，為管教劃定界線，並指出看劇之餘仍應反思權力的節制。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230424124519-e3eadfde8925fc38f0dbf5f6aeb5bd2b-w400.jpg&q=75)
+![專訪豐原高中高二生父親，控訴學校學務輔導制度全失能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230424124519-e3eadfde8925fc38f0dbf5f6aeb5bd2b-w400.jpg&q=75)
 
 「入學後都配合豐原高中的教學與管教，配合到孩子都死了⋯⋯現在我只希望有個公正調查結果，對霸凌孩子的老師教官給予嚴厲的處分。」但為何初份調查報告只能建議涉案人士記過？而從國中就持續有輔導紀錄的案主，為什麼仍被高壓的方式對待？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260107170321-b8be73d012c09ae230e1dc954b2c5ccf-w400.jpg&q=75)
+![無證上陣：國中小教師荒下，年輕人如何臨危接棒走進教室？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260107170321-b8be73d012c09ae230e1dc954b2c5ccf-w400.jpg&q=75)
 
 不只教師荒，連一年一聘「代課的」也缺！全台國中小無證代理教師已破萬人，他們多如一張白紙般倉促上場，而融合教育與特教現場的挑戰更大。有人願意留下，卻撞上制度困局⋯⋯教育體系能如何協助無證代理教師？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260224164741-cf54ad194076b11bc01c8daf8abb7f0b-w400.jpg&q=75)
+![終日磨耗的隱形齒輪：制度困境中的大專性平會承辦人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260224164741-cf54ad194076b11bc01c8daf8abb7f0b-w400.jpg&q=75)
 
 「沒有辦法好好自我照顧，要怎麼建議很受傷的人們學習自我修復？」大專性平會承辦人在龐大工作量壓頂之下，還得承擔難為外人道的創傷、騷擾等精神壓力，結果往往不是自我消耗就是黯然出走⋯⋯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260703152345-5b5239da9bf0302d2ae4427db256062d-w400.jpg&q=75)
+![做半套的「不適任教練資訊專區」： 狼教練仍頻繁接觸兒少，漏洞從何補起？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260703152345-5b5239da9bf0302d2ae4427db256062d-w400.jpg&q=75)
 
 涉犯性侵、猥褻兒少的教練，即使判刑、甚至假釋出獄後，雖已離開校園，卻能輕易流入坊間各種民間俱樂部、社團擔任教練。民間呼籲速修《國體法》、建立兒少工作證制度，可行度如何？
 
@@ -2603,7 +2603,7 @@ A老師認為，問卷存在嚴重瑕疵，三題除了預設「老師有大吼�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2615,11 +2615,11 @@ A老師認為，問卷存在嚴重瑕疵，三題除了預設「老師有大吼�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[從保護學生到成為教師噩夢：校事會議三次修法，能否走出信任危機？](https://www.twreporter.org/a/amendment-of-the-campus-incident-resolution-council-regulations)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2631,7 +2631,7 @@ A老師認為，問卷存在嚴重瑕疵，三題除了預設「老師有大吼�
 
 是真的，《報導者》可以用聽的了！我們的Podcast頻道正式開台，在各大平台搜尋「報導者」，就能聽到我們推出的節目。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200904151610-a67a5b009bdc4d85ea9fe993c2b59370-mobile.jpg&q=75)
+![podcast banner](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200904151610-a67a5b009bdc4d85ea9fe993c2b59370-mobile.jpg&q=75)
 
 2020年7月30日，台灣獨立媒體《報導者》開啟聲音新實驗，製播Podcast內容，讓聽眾用耳朵走進採訪現場，在這裡你將聽見記者發現的故事、採訪的幕後、遇見的人物等所見所聞，透過訪談、對話、第一人稱敘事帶到節目中。
 
@@ -2665,19 +2665,19 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 如果你支持我們、想要聽到Podcast做出更多好內容，歡迎 「點擊此處」 成為報導者贊助夥伴。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20201022160015-f5ea2955cbc5ea7c70d99d7dd5ef314d-w400.jpg&q=75)
+![《報導者》Podcast專區：如何訂閱我們？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20201022160015-f5ea2955cbc5ea7c70d99d7dd5ef314d-w400.jpg&q=75)
 
 在SoundOn、Spotify、Apple Podcast、Google Podcast、KKBOX各大平台上訂閱我們，可以更早接收到節目更新喔！
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75)
+![常見問題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75)
 
 《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75)
+![五個方法掌握報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75)
 
 想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191219171039-fc73619ec35625e291329bf349e93304-w400.jpg&q=75)
+![《報導者》影響力報告：看見深度追蹤報導，對社會的實質改變](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191219171039-fc73619ec35625e291329bf349e93304-w400.jpg&q=75)
 
 《報導者》影響力報告用「擴大能見度、主動發聲、產生回應、促成改變」 四大指標，追蹤調查報導的影響力視覺化，邀您在看見新聞促成的改變後，加入贊助《報導者》的行列。
 
@@ -2691,7 +2691,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2703,11 +2703,11 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[線上收聽：《報導者》Podcast節目The Real Story、路邊攤計畫列表](https://www.twreporter.org/a/podcast-list)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2719,17 +2719,17 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 資深演員、導演張艾嘉所帶領的評審團，選出一份分布平均的得獎名單。不過，無論星光大道、頒獎舞台，融匯華語、粵語、英語、韓語、日語，還有來自馬來西亞、新加坡的聲音，金馬獎匯集各方能量。來自多元背景的電影工作者，將「華語」電影拓展成海納百川的一方江湖。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
+![The Reporter Logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011031-ccde8fa367d4c0ef190404c53d287ba3-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011043-6c1fbc2d46db52a4a4a499766b1e1a19-mobile.jpg&q=75)
+![張震今年接任金馬執委會主席，被外界寄予厚望。（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011043-6c1fbc2d46db52a4a4a499766b1e1a19-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011056-8724d24e48c011150ecfdc5fb6f9590f-mobile.jpg&q=75)
+![香港電影《善男信女》入圍本屆9項金馬獎，團隊一同走上星光大道像影迷打招呼。右前為2024年拿下金馬影后的鍾雪瑩，右後為導演楊兩全。最終，當晚由同一團隊上台接受最佳劇情片的榮耀。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011056-8724d24e48c011150ecfdc5fb6f9590f-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123052028-ee516f1b5ba2f3111d72b0c09c6023f8-mobile.jpg&q=75)
+![新加坡電影《我們不是陌生人》入圍7項大獎，導演陳哲藝（前左）、演員楊雁雁（中）、林偉文（右）以及劇組人員，在星光大道上向影迷致意。後排左起為獲得最佳原創電影音樂的福多瑪、何堅良。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123052028-ee516f1b5ba2f3111d72b0c09c6023f8-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011109-b5d319e727c74aab56aefaea3e6de52a-mobile.jpg&q=75)
+![《第四幕》女主角袁澧林第二次入圍金馬獎，從香港來台參與盛會，驚喜拿下金馬影后的寶座。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011109-b5d319e727c74aab56aefaea3e6de52a-mobile.jpg&q=75)
 
 第63屆金馬獎頒獎典禮在2026年11月22號晚間落幕。去年影帝張震， 今年接下金馬獎執委會主席重擔 ；影后舒淇則以《女孩》，從奧斯卡最佳導演李安、 奉俊昊 手中拿下最佳新導演獎項， 台灣新電影世代實質完成世代接班 。
 
@@ -2739,57 +2739,57 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 資深演員、導演張艾嘉所帶領的評審團，選出一份分布平均的得獎名單，除了 《雙囍》 與《功夫》分獲3項獎，並未有獲獎數量特別突出的作品。不過頒獎台上，得獎者的感言發表，融匯華語、粵語、英語、韓語，突顯金馬獎匯集各方能量。來自多元背景的電影工作者，將「華語」電影拓展成海納百川的一方江湖。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011119-2f119e5ac4b70460bec1af3ec07c4896-mobile.jpg&q=75)
+![舒華穿著一席金色禮服現身，成為紅毯焦點。（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011119-2f119e5ac4b70460bec1af3ec07c4896-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011133-c0c8e8765fd186295d7e59bc98370488-mobile.jpg&q=75)
+![曾兩度獲得金馬獎最佳男配角的劉冠廷，今年以《雙囍》登上影帝寶座。圖為他在星光大道上調整拍照站位。（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011133-c0c8e8765fd186295d7e59bc98370488-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011141-417c803d647e8f06dd01e1c13e965b0a-mobile.jpg&q=75)
+![受邀擔任金馬獎頒獎嘉賓的台泰混血演員葉芷妤，在星光大道受到場邊影迷歡迎。（攝影／王崴漢）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011141-417c803d647e8f06dd01e1c13e965b0a-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011159-ba76501d961852b2d36eecc74f521cdf-mobile.jpg&q=75)
+![史上最年輕影后林品彤，今年以《女孩》入圍最佳女配角的，在星光大道拍照前，回頭望向後方。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011159-ba76501d961852b2d36eecc74f521cdf-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011209-89b5a157236b76712869de5bdf56dc1b-mobile.jpg&q=75)
+![第63屆金馬獎星光大道旁，影迷穿著支持明星的應援服飾。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011209-89b5a157236b76712869de5bdf56dc1b-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011220-90152037bb31dc62b0455a85e1865d2d-mobile.jpg&q=75)
+![以《陽光女子合唱團》獲得最佳女配角的翁倩玉，以及入圍最佳新演員的何曼希，盛裝出席第63屆金馬獎星光大道。（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011220-90152037bb31dc62b0455a85e1865d2d-mobile.jpg&q=75)
 
 首度擔任金馬獎頒獎人的韓國導演奉俊昊說，台灣導演楊德昌、侯孝賢、李安的電影，都對他有重大意義，他喊話台下電影人：「請盡情享受拍電影的每一刻！」張艾嘉也謝謝在座所有電影工作者，「在這麼困難的時刻，還是不捨棄電影，繼續這麼努力。」
 
 每年都返國力挺金馬獎的李安則說，今年看到張震挺身而出，（他們已經）交給年輕的一代，希望金馬獎更有朝氣：
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123053047-978d0fe5be6563b75b8a40602caf71f6-mobile.jpg&q=75)
+![26歲的南達古博爾（Nandagopall Mohan）是首位入圍金馬獎的馬來西亞印度裔演員，在電影《沙央》中飾演熱愛舞蹈、具聽障與肢體抽動狀況的少年角色，奪得2026年第63屆金馬獎最佳新演員。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123053047-978d0fe5be6563b75b8a40602caf71f6-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011232-e9b3a19d4eba75840ad86351d04030f5-mobile.jpg&q=75)
+![香港歌手、演員江𤒹生（AK）憑藉電影《我們不是什麼》首次入圍金馬獎，就奪得最佳男配角。歷經無法被看見的韓國練習生、香港演唱會dancer到男團MIRROR副隊長的他說：「從舞台最後方一步一步，我走上來了，謝謝金馬獎！」（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011232-e9b3a19d4eba75840ad86351d04030f5-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123060239-b8c78a5a524aaea4f43cd1fa115c0397-mobile.jpg&q=75)
+![第63屆金馬獎頒獎典禮後台，獲獎的電影工作者彼此道賀。（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123060239-b8c78a5a524aaea4f43cd1fa115c0397-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011251-8ca68dc47533a88c27fe81e5b005876a-mobile.jpg&q=75)
+![影后舒淇首次執導劇情長片《女孩》，獲得第63屆金馬獎最佳新導演獎。她含淚道出最大的感謝：「沒有侯孝賢導演，就沒有現在的我。」（攝影／鄭宇辰）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011251-8ca68dc47533a88c27fe81e5b005876a-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011300-2e6faf89b1e8005ad7a61c80960bd457-mobile.jpg&q=75)
+![曾獲金馬獎最佳女主角的桂綸鎂，今年受邀擔任第63屆金馬獎頒獎嘉賓。（攝影／王崴漢）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011300-2e6faf89b1e8005ad7a61c80960bd457-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011334-47a83eeaa7e8fc9e3d71886290471782-mobile.jpg&q=75)
+![香港資深女星劉嘉玲擔任第63屆金馬獎最佳女主角的頒獎嘉賓，壓軸走上星光大道。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011334-47a83eeaa7e8fc9e3d71886290471782-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011349-11c84c017cf31a96b0ad1090be8c046f-mobile.jpg&q=75)
+![第63屆金馬獎頒獎典禮會場外，以「再見江湖」為題的主視覺設計。（攝影／陳曉威）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011349-11c84c017cf31a96b0ad1090be8c046f-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261119023559-900dd0e3347025cbdd6e71bd34a9a332-w400.jpg&q=75)
+![李屏賓交棒，張震接力──金馬主席的精神象徵與全新江湖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261119023559-900dd0e3347025cbdd6e71bd34a9a332-w400.jpg&q=75)
 
 「張震就是我的不二人選，」金馬執委會前任主席李屏賓斬釘截鐵地說。從台灣電影的舊時代走來，張震扛下了大旗朝著新世代前去，在那條承先啟後的路上，金馬的下一局江湖儼然成形。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122223200-08801184dec1a4de6b5bf0241ea21e29-w400.jpg&q=75)
+![女孩舒淇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122223200-08801184dec1a4de6b5bf0241ea21e29-w400.jpg&q=75)
 
 舒淇《女孩》裡貫穿全片的基隆中山陸橋，呼喚著侯孝賢《千禧曼波》；許承傑《雙囍》裡的圓山大飯店意象，令人聯想到楊德昌《一一》與李安《囍宴》。綜觀台灣新電影過去40餘年，是承先並同時啟後，無論其精神是反抗、冒險還是情義，仍在今年的金馬獎遍地開花。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261117202608-1edc676c0b85a03df91c2420796562ff-w400.jpeg&q=75)
+![幸福背後的烏雲──《雙囍》導演許承傑、編劇謝沛如拼湊笑淚悲喜劇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261117202608-1edc676c0b85a03df91c2420796562ff-w400.jpeg&q=75)
 
 「結一次婚、辦兩場婚禮，聽起來很荒唐，但我真的就辦了兩場婚禮。」許承傑的父母在他3歲的時候離婚，電影裡面童年的高庭生獨自一人搭飛機、往返在父母之間，時而掙扎、時而糾結的心境，很多就是導演自己的心路歷程。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121000800-d60d4d57aca35c1b32313e60b3844a82-w400.jpeg&q=75)
+![吃盤乾炒牛河，找到善惡背後的理解──《善男信女》楊兩全的香港浮世繪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121000800-d60d4d57aca35c1b32313e60b3844a82-w400.jpeg&q=75)
 
 相信與理解，是楊兩全想透過《善男信女》傳遞給所有觀眾的核心意義：兩名主角從一開始彼此的無法理解，最終發現有些苦痛和困境是相通的，然後就會在某個意想不到的瞬間，接住彼此，成為黑暗中的一點微光。吃飽了最後那盤「乾炒牛河」，就有力氣往下走了。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122144522-e36067bdd4ff349321d514ba087b6ae3-w400.jpg&q=75)
+![痛苦而美麗，寫給新加坡的國族情書──《我們不是陌生人》陳哲藝、楊雁雁三部曲最終章](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122144522-e36067bdd4ff349321d514ba087b6ae3-w400.jpg&q=75)
 
 三部曲系列如同一場陳哲藝對新加坡和解的漫長旅程。從《爸媽不在家》、《熱帶雨》到《我們不是陌生人》，他與老班底演員楊雁雁、許家樂歷經長達14年的旅程；體驗的成長苦痛、回看的家鄉情感，那些變與不變竟是如此美麗的事。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261116125311-55f9bc212775759ad436c11c7cfbd844-w400.jpg&q=75)
+![在電影中長成大人──《女孩》白小櫻、林品彤的青春映像](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261116125311-55f9bc212775759ad436c11c7cfbd844-w400.jpg&q=75)
 
 《女孩》是舒淇導演半自傳處女作，片中兩位「女孩」一靜一動彷彿雙生火焰，用不同的方式面對複雜的世界；她們透過電影學習壓抑情緒、理解倔強、擁抱自己，提早懂得那些長大成人的難題⋯⋯
 
@@ -2803,7 +2803,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2815,11 +2815,11 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【圖輯】金馬63：把艱難化為永恆的光](https://www.twreporter.org/a/photo-2026-taipei-golden-horse-film-festival)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2831,9 +2831,9 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 無止盡且單調的「後室」為何令人不安與害怕？文化研究者詹育杰從英國文化理論家馬克・費雪，談起「後室」如何對應晚期資本主義的空間生產邏輯，以及身在其中的當代人如何陷入無盡的飄移、等待，且喪失對另類可能的想像。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
+![The Reporter Logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211029-cb39da08a55ce420d9db12b6d3eb8cbf-mobile.jpg&q=75)
+![2019年5月，一名匿名使用者在4chan的討論板張貼一張色調泛黃、日光燈與米色地毯的空蕩辦公室照片，後來演變成「後室」（The Backrooms）的都市傳說。（照片來源／Bob Mazza／Wiki Commons）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211029-cb39da08a55ce420d9db12b6d3eb8cbf-mobile.jpg&q=75)
 
 3D影像裡，辦公空間無盡而空蕩，壁紙發黃，頭頂的螢光燈發出單調而令人煩躁的嗡嗡聲。這裡沒有出口，只有令人窒息的重複感，卻精準擊中了當代人的集體焦慮，以及許多藝術家長期關注、卻始終難以命名的「閾限空間」（liminal space）。
 
@@ -2843,7 +2843,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 迷因般的「閾限空間」作為一種時代徵候，正體現了對異化本身反覆進行美學消費的惡性迴圈。然而，在這樣驚悚、憂鬱、無止盡的循環當中，除了成為文化工業中又一種可被消費的懷舊商品，我們還能想像、期待怎樣的出口與可能性，走出「閾限」的鬼魅迷宮？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211126-c6ea3dcf525e904eba5e548bb128b8af-mobile.jpg&q=75)
+![《No Passing》，Katherine Linn Sage，1954年。（圖片來源／WikiArt／Fair Use）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211126-c6ea3dcf525e904eba5e548bb128b8af-mobile.jpg&q=75)
 
 「閾限」（liminal，源自拉丁文limen，意為「門檻」）一詞最早由法國人類學家 阿諾德・范・傑內普（Arnold van Gennep） 於1909年的著作 《通過儀式》（The Rites of Passage） 中提出，用以描述個體在身分轉換儀式中，脫離原有社會位置、尚未進入新位置之間的「中介」階段。此後，人類學家 維克多・特納（Victor Turner） 進一步將「閾限性」（liminality）從單一儀式擴展為一種社會結構暫時懸置的狀態：階序模糊、範疇失效，原本穩固的秩序讓位給混雜、甚至帶有狂歡性質的暫時共同體。
 
@@ -2855,9 +2855,9 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 綜觀現代藝術，以現代化的城市景觀最成功描繪人物、集體情緒的，無非是美國畫家 愛德華．霍普（Edward Hopper） 。他不斷將個體冷漠、孤獨、異化的內在心境化為空間氛圍，即便是「週日清晨」也成為一種單調的重複，現代社會的病徵如同鬼魅般寄居。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211139-bd059e72ba46de5a01259041788c04e3-mobile.jpg&q=75)
+![《Early Sunday Morning》，Edward Hopper，1930年。（圖片來源／ Wiki Commons／Public Domain）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211139-bd059e72ba46de5a01259041788c04e3-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211153-c42d169a93b985424143731cba22fcdb-mobile.jpg&q=75)
+![《Nighthawks》，Edward Hopper，1942年。（圖片來源／ Wiki Commons／Public Domain）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211153-c42d169a93b985424143731cba22fcdb-mobile.jpg&q=75)
 
 而電影版《後室》看似平凡、日常卻讓人發狂的迷宮，讓人不禁想起德國藝術家 格雷戈爾・施耐德（Gregor Schneider） 從1985年起，在自家老宅內持續十餘年的改建計畫，透過在既有房間內部複製、錯置房門與偽造窗景，製造出看似熟悉卻令人迷失方向的居家空間，不安正來自那失序、無理性、失去功能、如同迷宮的壓迫感。
 
@@ -2877,7 +2877,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 同樣地，2000年代初在部落格、網路論壇與當代評論中逐漸流行的「廢墟色情」（ruin porn）影像，也大量呈現廢棄的軍事設施、生鏽的巨型機械、空蕩的大劇院與被遺棄的學校，無非提醒人那些如太空時代烏托邦、冷戰後歷史終結的承諾早已破滅。「過時」空間並非因為懷舊而吸引人，在資本主義的廢墟中，人們更是尋找那些被抹除的可能未來的痕跡。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211933-29669dd09279bf9f69d80f3916e62f8e-mobile.jpg&q=75)
+![2018年1月24日，英國倫敦海沃德美術館（Hayward Gallery），參觀者觀看德國攝影師安德烈亞斯・古爾斯基（Andreas Gursky）的作品《Amazon》（2016）。作品拍攝美國亞利桑那州鳳凰城的亞馬遜物流倉庫，畫面中密集排列著貨架與商品，卻不見工作人員的身影。（攝影／TF-Images／Getty Images）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261103211933-29669dd09279bf9f69d80f3916e62f8e-mobile.jpg&q=75)
 
 生前最後完成的《怪異與詭異》中，費雪進一步區分這兩種相近卻性質迥異的美感：
 
@@ -2895,27 +2895,27 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 巨大人造空間被大自然反噬的後末日景象，詭異令人不安，除了模糊虛實的界線，無疑展現出「生命」永遠會找到它的出口。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250220102845-1bcf6769a807e1488f9ffe1d6734a403-w400.jpg&q=75)
+![沈柏逸／紙間裂縫、控制之外：《托瑪斯．德曼：歷史的結舌》個展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250220102845-1bcf6769a807e1488f9ffe1d6734a403-w400.jpg&q=75)
 
 這些無人的「名場面」，既逼真地重現出簡潔、冷調的現代性氛圍，另方面又以充滿細節的紙模型吸引觀眾凝視，呈現出宏大歷史圖像中，如紙張一般脆弱、存在著裂隙與操縱斧鑿的現實。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240910154258-bb9acc39773706cdcea185e9a4f3a0ca-w400.jpg&q=75)
+![挖掘攝影史的礦脈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240910154258-bb9acc39773706cdcea185e9a4f3a0ca-w400.jpg&q=75)
 
 「攝影是光被畫在銀之上。」攝影與對光的讚揚緊密相連，但其實攝影還有一段物質的歷史。《資本主義與相機》追溯貴金屬銀的使用和提煉過程，及其在底片生產中的角色，照亮視覺文化背後隱蔽的勞動歷史。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260514182316-76355d1a112e699bcd2c0ed991069397-w400.jpg&q=75)
+![做一個遊戲，玩的人是我自己──專訪2026威尼斯雙年展台灣館藝術家李亦凡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260514182316-76355d1a112e699bcd2c0ed991069397-w400.jpg&q=75)
 
 37歲的李亦凡，是歷屆威尼斯雙年展台灣館代表藝術家裡最年輕的。在這個人人都可透過prompt指令讓AI產出圖片影音的時代，他2021年起嘗試「遊戲引擎」改變動畫製作的方式，具有前瞻性和高度技術掌握能力，更與時代開啟對話。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260318051425-c3fdb934849c2550773c60f3e19f35a2-w400.jpg&q=75)
+![詹育杰／穿西裝的馬杜洛：當AI假圖填補資訊真空，我們如何重建視覺信任？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260318051425-c3fdb934849c2550773c60f3e19f35a2-w400.jpg&q=75)
 
 AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再現真實」轉向「合成想像」。馬杜洛的西裝AI假照片騙過億萬人，恰如其分地展示了政治在AI合成的時代如何成為一場由演算法驅動的「現實建構」戰爭。面對此危機，我們又該如何見招拆招？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260612124647-34b3b23bfb72193ee179803034269aa5-w400.jpg&q=75)
+![詹育杰／從「地出」到「地落」，誰有權凝視太空？拆解大國航太敘事與資本奇觀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260612124647-34b3b23bfb72193ee179803034269aa5-w400.jpg&q=75)
 
 影像如何從科學證據轉變為太空商業私有化時代的終極募資工具？在這場巨大的全球奇觀中，當大國搶占未來、資本爭奪利益，影像是否還在扮演領土權力延伸的角色？而台灣的視角與位置，又在何處？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260210143818-dcdcf55e1066934294defc9540464c9e-w400.jpg&q=75)
+![詹育杰／當英雄學會「倒下」：藝術家如何拆解公共紀念碑的永恆神話](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260210143818-dcdcf55e1066934294defc9540464c9e-w400.jpg&q=75)
 
 面對價值觀已過時的紀念雕像，應保留還是移除？作者以前東德攝影師記錄紀念碑「解／建構」過程的作品、德國藝術家重複傾倒的馬背英雄雕像動態雕塑、哥倫比亞藝術家翻轉與移除紀念碑的錄像，嘗試提出思考方向。
 
@@ -2929,7 +2929,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2941,11 +2941,11 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[詹育杰／在資本主義的無盡「後室」，尋找文化理論家馬克．費雪的藍色幽靈](https://www.twreporter.org/a/photo-backrooms-art-liminal-space-mark-fisher)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2957,9 +2957,9 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 遊行主辦單位、台灣彩虹公民行動協會理事長戴佑勳表示，西門町同志酒吧搜索爭議讓同志社群感到非常憤怒與難過，也喚起過去同志空間及社群不斷遭國家公權力打壓的經驗，「受到這起事件的影響，相信今天會有更多人站出來表達他們的聲音。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
+![The Reporter Logo](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202544-57da4edbacf0bf7c8dd87b7ae8376f19-mobile.jpg&q=75)
+![2026年10月31日下午，第24屆台灣同志遊行的隊伍自台北市政府前出發。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202544-57da4edbacf0bf7c8dd87b7ae8376f19-mobile.jpg&q=75)
 
 第24屆台灣同志遊行今日（10月31日）在台北市政府前廣場登場，面對社會輿論極化與國際反DEI（多元、公平與共融）浪潮等挑戰，今年（2026）遊行主題為「聲做伙聽，路做伙行」（Our Voices, Our Journey），鼓勵大家從「看見」邁向真正的「傾聽」，理解即使在性多樣社群與社會當中，不同世代、性別、族群、身體經驗與成長背景的人，也可能產生相異的觀點與期待。
 
@@ -2967,21 +2967,21 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 主辦單位表示，此次遊行超過180個團體報名參加，包括​​各NGO、多家性別友善企業與各國團體及辦事處，預估至少17萬人到場參與。適逢年底九合一選舉，今年包括民進黨、國民黨青年團、台灣民眾黨、社會民主黨，以及由時代力量、小民參政歐巴桑聯盟、台灣基進、台灣綠黨所組成的「 台灣前進陣線 」皆有參與。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202630-b3176553935d8a7f23d555c0f3374030-mobile.jpg&q=75)
+![2026年10月31日，參與台灣同志遊行的群眾行經台北市信義路。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202630-b3176553935d8a7f23d555c0f3374030-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031203139-678577b050700ab3ad4333607b0ffb89-mobile.jpg&q=75)
+![2026年10月31日下午，台灣同志遊行南路線的隊伍。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031203139-678577b050700ab3ad4333607b0ffb89-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202705-f4a2b53026333b171a3ac9dad73c900e-mobile.jpg&q=75)
+![盛裝打扮參與同志遊行的民眾。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202705-f4a2b53026333b171a3ac9dad73c900e-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202731-2b8cc73806b31a342f349162a59444b4-mobile.jpg&q=75)
+![盛裝打扮參與同志遊行的民眾。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202731-2b8cc73806b31a342f349162a59444b4-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202746-5bc7f840615529e7f5ec777ee0c82eeb-mobile.jpg&q=75)
+![穿上校服參與同志遊行的民眾。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202746-5bc7f840615529e7f5ec777ee0c82eeb-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202813-d0cf6f1dab66baaa985d6db1ee9bc52a-mobile.jpg&q=75)
+![遊行隊伍中的民眾攙扶變裝皇后下車。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202813-d0cf6f1dab66baaa985d6db1ee9bc52a-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202829-d207b57358ad9c3da36cc9a0f3a1a517-mobile.jpg&q=75)
+![盛裝打扮參與同志遊行的民眾。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202829-d207b57358ad9c3da36cc9a0f3a1a517-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202839-6b76fca63f8e0db46b02146c5c6529e0-mobile.jpg&q=75)
+![2026年10月31日下午，台灣同志遊行南路線的隊伍即將抵達終點。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202839-6b76fca63f8e0db46b02146c5c6529e0-mobile.jpg&q=75)
 
 針對同志酒吧事件，台北市政府日前（10月29日）再次向受到影響的民眾與社群鄭重致歉，並已對相關員警懲處，完成行政調查報告送交內政部警政署。戴佑勳則回應，台北市政府應公開完整的調查結果，釐清執法過程及責任，並表示台北市政府預計研訂的警察人員執法指引，應具備強制力，才能確保民眾人權受到保障。
 
@@ -2989,9 +2989,9 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 先於下午3點半抵達現場的沈伯洋受訪表示，保障同志權益可分為被動與主動兩種方式，一方面應建立明確執法標準，避免侵害同志權益，但更要主動創造友善的環境。他主張，政策制定應納入性別相關的審計制度，讓政策執行能更積極創造友善空間，而非因為被動反而造成不平等。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202759-c752dd5c1776772af1d5aac6a371db37-mobile.jpg&q=75)
+![2026年10月31日下午，台北市長候選人沈伯洋（中）等人在台灣同志遊行的南路線上發放飄帶。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202759-c752dd5c1776772af1d5aac6a371db37-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202919-7c35ced8c32becbdeee8a6f4aafc7439-mobile.jpg&q=75)
+![台北市長蔣萬安在台灣同志遊行的攤位區遭遇民眾抗議。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031202919-7c35ced8c32becbdeee8a6f4aafc7439-mobile.jpg&q=75)
 
 蔣萬安則於下午4點半前往台北市性別平等辦公室攤位，他再次對酒吧搜索事件致歉，並表示已對員警於執法過程的不當言行，嚴正表達立場，要求即刻懲處。對於行政調查報告何時公開，蔣萬安則回應「在尊重司法調查前提之下，我們盡可能最大程度公開」，但未提具體時間。
 
@@ -2999,29 +2999,29 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 今天，台灣同志遊行在台北展現多元力量，台中、台南、高雄等各地遊行也將接續登場，不過相關活動訊息公布後，主辦單位便接獲大量惡意威脅。戴佑勳提到，社群媒體上仍有諸如「希望同志群體要潔身自愛」等言論，不過，「不論個人的性傾向與裝扮是什麼，人民都應該擁有權利展現自己自在真實的模樣。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031203522-b68f5db9c2221e0242df2e66522d5603-mobile.jpg&q=75)
+![參與台灣同志遊行的民眾在遊行終點留影。（攝影／楊子磊）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031203522-b68f5db9c2221e0242df2e66522d5603-mobile.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031164245-d06feef8e89489aa0965642f08fd912f-w400.jpg&q=75)
+![2026台北市長候選人電視辯論](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261031164245-d06feef8e89489aa0965642f08fd912f-w400.jpg&q=75)
 
 在各項全國性及市政議題上，蔣萬安、沈伯洋多次抨擊對方「對市政不熟」、「沒有回答問題」、「雙重標準」。學者評論認為，蔣「展現出現任市長應該有的樣子」，攻擊性強、表現穩健；沈相對較緊張、仍守住主打正面選戰的訴求。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221029200557-33e6e225d8e4b50f455d95bfbc93bc07-w400.JPG&q=75)
+![2022台灣同志大遊行20週年：從三大亮點，看見打破框架後的無限可能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221029200557-33e6e225d8e4b50f455d95bfbc93bc07-w400.JPG&q=75)
 
 從希望同志被看見到爭取婚姻平權，20年來台灣同志遊行隊伍、活動有什麼樣的變化？還有哪些未竟之事？《報導者》在現場記錄這場多元盛宴，不論國籍、性別、性向，在這裡努力被看見、被理解⋯⋯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20201031214003-52aca5bdc69d4b46d615a58ae83bd745-w400.jpg&q=75)
+![2020台灣同志大遊行──在彩虹旗幟下成人之美_(攝影/楊子磊)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20201031214003-52aca5bdc69d4b46d615a58ae83bd745-w400.jpg&q=75)
 
 第18屆台灣同志遊行主題為「成人之美」，在同性婚姻合法後，性別平權運動繼續向前，為性多樣社群發聲，讓每個人的美都被看見、被尊重。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191026181436-f2325a6921b9664cbd36c0c7866d6880-w400.jpg&q=75)
+![2019台灣同志大遊行──同志好厝邊，我______我驕傲_(攝影/余志偉)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191026181436-f2325a6921b9664cbd36c0c7866d6880-w400.jpg&q=75)
 
 第17屆台灣同志大遊行26日登場，以「同志好厝邊」為主題，希望在同性婚姻通過之後，社會上每個人都能包容彼此的不同。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20181027205551-23f1f0c599daa21ff5f95c99f66f840b-w400.jpg&q=75)
+![張家瑋／隊伍之外，我們仍是同志_(攝影/張家瑋)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20181027205551-23f1f0c599daa21ff5f95c99f66f840b-w400.jpg&q=75)
 
 在同志遊行的嘉年華繽紛街頭之外，仍存在著許多同志的不同樣貌。在平凡的日子裡，他們有著屬於自己「遊行」的方式。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20171028205408-07a82da970ea4cd190f7b5e8454b0cba-mobile.jpg&q=75)
+![當我們「同」在一起--2017同志大遊行_(攝影/蔡耀徵)_6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20171028205408-07a82da970ea4cd190f7b5e8454b0cba-mobile.jpg&q=75)
 
 遊行呼籲正視性平教育，瞭解生命基本需求的各種欲望，看見多元、進而尊重差異，減少因性別產生的歧視、霸凌及傷害。
 
@@ -3035,7 +3035,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3047,11 +3047,11 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【現場圖輯】2026台灣同志大遊行：西門町同志酒吧搜索爭議下，蔣萬安現身再致歉、沈伯洋提性別審計制度](https://www.twreporter.org/a/photo-2026-taiwan-lgbtq-pride-parade)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3063,7 +3063,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 日前尼泊爾與中國交界山區爆發大規模洪災，造成9百多人死亡、近5千人失蹤。不斷惡化的全球暖化，在多大程度上促成了這場悲劇？一向對上游洪水高度警戒的尼泊爾，為何未能有效發出洪災預警？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260831130412-08bd14ea459c4646e579a2884da141b7-mobile.jpg&q=75)
+![2026年8月26日，尼泊爾怒瓦闊特縣（Nuwakot District）的翠蘇里巴扎爾（Trishuli Bazar）被泥石流淹沒的房屋。（攝影／Prakash Mathema／AFP）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260831130412-08bd14ea459c4646e579a2884da141b7-mobile.jpg&q=75)
 
 2026年8月26日，尼泊爾與中國交界的山區爆發大規模洪災。在喜馬拉雅山脈中段的朗當利龍峰（Langtang Lirung）北坡，一片面積達1平方公里的冰河崩裂墜谷，引發猛烈洪水與土石流，短短8小時內便摧毀下游綿延200公里的數十座沿岸城鎮。
 
@@ -3087,7 +3087,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 直到 當天下午4點 ，洪水才終於在距離中尼邊境約170公里的德夫加特村（Devghat）開始消退。但短短8小時內，這波猶如海嘯般的「天降洪水」卻已沿著河道狂瀉超過200公里，所到之處只留下毀滅性的災情。甚至在數百公里外的印度北部，都發現了數十具從尼泊爾被洪水沖走的罹難者遺體。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260831131823-22f6d1377e03b8a3509ffdaa9bbd4103-mobile.jpg&q=75)
+![2026年8月29日，尼泊爾怒瓦闊特縣（Nuwakot District）德夫加特災後的空拍景象。（攝影／Rajesh Kumar Singh／AP Photo／達志影像）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260831131823-22f6d1377e03b8a3509ffdaa9bbd4103-mobile.jpg&q=75)
 
 英國《金融時報》（Financial Times）引述 專家估計 ，從朗當利龍峰崩落的冰河與砂石總量，可能多達1億立方公尺（約為石門水庫有效庫容量的一半）。更糟的是，從冰河墜谷、化為土石流洪水的朗當利龍峰北麓，到洪水逐漸趨緩的德夫加特村，沿途的海拔落差將近3,300公尺，這股從天而降的冰河泥流，才又因「地形加速」而破壞力倍增。
 
@@ -3101,7 +3101,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 此外，部分地質專家也 質疑 ：這波在尼泊爾下游造成數百公里破壞的洪水，其總計水量似乎遠遠超過崩落冰河本身所能帶來的規模。這是否代表冰河在崩落之前，朗當利龍峰山腳就已經有堰塞湖？或者周遭區域還存在著未被發現的洪水來源？這些致災成因背後的謎團，都需要長達數個月、甚至數年以上的現場探勘與研究。但在救災行動仍在持續、災區仍籠罩在第二波洪水與山崩威脅的現在，短期內恐怕都還沒有機會得到科學解答。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260831132743-5def2d641fd228ad3308e51b0159155f-mobile.jpg&q=75)
+![2026年8月26日，尼泊爾怒瓦闊特縣德夫加特，搜救人員自災區救出一名倖存者。（攝影／Prakash Mathema／AFP）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260831132743-5def2d641fd228ad3308e51b0159155f-mobile.jpg&q=75)
 
 在追問致災原因的同時，尼泊爾輿論也出現了對中國並未即時分享洪災情報的不滿聲音。而尖銳的質問聲浪，也迫使中國駐尼泊爾大使緊急出面駁斥「疑中謠言」，並強調中方也是承擔國民死傷的災難受害者，更表明「更多指責於事無補，合作才能拯救生命」。
 
@@ -3125,7 +3125,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 然而，支持者卻強調，布拉滕村奇蹟的重要性，不僅在於證明「冰河崩塌絕非無法預警」，更凸顯預警體制所能爭取到的時間，哪怕只有一分鐘，對於避免傷亡也至關重要。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260831135921-59004f90c0eb441e999093ffd73446f6-mobile.jpg&q=75)
+![2026年8月30日，在尼泊爾加德滿都特里布萬大學教學醫院（Tribhuvan University Teaching Hospital），一名女子正在查看山洪暴發後失蹤者的照片。（攝影／Manan Vatsyayana／AFP）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260831135921-59004f90c0eb441e999093ffd73446f6-mobile.jpg&q=75)
 
 洪災爆發之後，作為主要受災國的尼泊爾與中國政府，也在救災策略上各自陷入爭議。其中最引發關注的問題，即是災後新聞資訊的控管。
 
@@ -3163,7 +3163,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3175,11 +3175,11 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【Hello World】從天而降的「高山海嘯」：冰河退縮、救災矛盾和沉默的跨境預警，如何加劇尼泊爾世紀洪災？](https://www.twreporter.org/a/hello-world-2026-08-31)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3189,7 +3189,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 *2026-07-21*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722190022-5b031fd6c0fa6bbaa3882cdcc6b1cff8-mobile.jpg&q=45)
+![花蓮萬里溪堰塞湖。（照片提供／農業部林業保育署花蓮分署）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722190022-5b031fd6c0fa6bbaa3882cdcc6b1cff8-mobile.jpg&q=45)
 
 今年（2026）6月21日，農業部林業保育署（簡稱林保署）在監控馬太鞍溪堰塞湖時發現萬里溪堰塞湖形成，隨後受到兩個颱風影響，經歷長達一個月三度發布紅色警戒又解除，水位達壩頂卻又土石崩落墊高，讓溢流時間一延再延。終於，7月22日凌晨2點多，在天氣晴朗的情況下，萬里溪堰塞湖穩定自然溢流，目前無人員傷亡、安然度過這次堰塞湖溢流危機。
 
@@ -3305,7 +3305,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3317,11 +3317,11 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[「高深」莫測，三度發布紅色警戒又解除：花蓮萬里溪堰塞湖穩定溢流，互動地圖看災防過程](https://www.twreporter.org/a/hualien-wanli-creek-barrier-lake)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3333,7 +3333,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 《報導者》使用獨家開發的事故地圖分析新北市橋梁，發現曾拆除實體分隔的路段事故下降7、8成，而交通量相近、採汽機車混流的橋梁更比實體機車道分隔的橋梁，事故下降2到4倍。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260610101726-47d406946542be3eb940dadc6855e629-mobile.jpg&q=75)
+![橋梁上的傷亡事故中有9成以上來自機車，機車專用道是否真的能保障騎士安全，逐漸成為討論重點。圖為重新橋新莊往三重方向上橋處。（攝影／謝佩穎；設計／江世民）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260610101726-47d406946542be3eb940dadc6855e629-mobile.jpg&q=75)
 
 2026年5月甫正式通車的淡江大橋，因 實體機車道寬度過窄引發爭議 。不過，爭議並非只在淡江大橋，台灣其他橋梁機車道長期也都有實體分隔過窄與事故頻傳的問題，橋梁上的傷亡事故有9成以上都是機車事故。在民間開始注重交通安全與機車騎士權益後，新北市政府近年來開始陸續拆除橋梁的機車道實體分隔島、拓寬機車道，取得初步成效。《報導者》使用獨家開發的事故地圖進一步分析新北市橋梁，發現曾拆除實體分隔的路段事故下降7、8成，而交通量相近、採汽機車混流的橋梁更比實體機車道分隔的橋梁，事故下降2到4倍。
 
@@ -3347,7 +3347,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 凌晨，大漢橋的機車道標線終於完工。隔天午夜，這批工人又開始到隔壁連結板橋和樹林的浮洲橋，繼續拆除機車分隔島的工程。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260609165602-8e850c93909fa0372bd775daf57c35a3-mobile.jpg&q=75)
+![2026年5月7日晚間，浮洲橋進行拆除工程，總共拆除樹林往板橋方向約200公尺長的機車道實體分隔島。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260609165602-8e850c93909fa0372bd775daf57c35a3-mobile.jpg&q=75)
 
 2026年5月，連接板橋和新莊的大漢橋兩側機車道實體分隔島全部拆除，改以槽化帶跟汽車道區隔。機車道寬度由原本2.65公尺拓寬至3公尺。浮洲橋也拆除南側（樹林端往板橋方向）上橋約200公尺範圍的機車道實體分隔島。
 
@@ -3361,13 +3361,13 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 福和橋拆除分隔島後，車禍數據皆有減少，後兩年共有122起傷亡事故，其中機車涉入的事故為117起，追撞類事故86起為最大宗，自撞31起次之。記錄在地圖範圍內共有61起事故點位，在台北端上橋處卻僅有3起事故，同一處約減少8成事故。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260609170131-36b43bf8653c44d7077af312baf63a49-mobile.jpg&q=75)
+![福和橋拆除機車道實體分隔島改用標線區隔快車道後，根據《報導者》計算，台北端上橋處傷亡事故減少8成。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260609170131-36b43bf8653c44d7077af312baf63a49-mobile.jpg&q=75)
 
 拆除分隔島前兩年，重新橋共有317起傷亡事故，其中機車涉入的事故為312起，追撞類事故224起為最大宗，自撞66起其次。超過兩台機車以上的連環追撞車禍就有120起，其中有19起是5台機車以上的事故。記錄在地圖範圍內共有278事故點位，其中新莊端上橋起始點約50公尺範圍內有9起，也就是南側機車道實體分隔島的起點。
 
 拆除分隔島後兩年，重新橋共有188起傷亡事故，其中機車涉入的事故為185起，追撞類事故123起為最大宗，自撞52起其次。超過兩台機車上的連環追撞車禍就有68起，其中有10起是5台機車以上的事故。記錄在地圖範圍內共有164事故點位，在新莊端上橋處50公尺範圍內卻僅有3起事故，同一處約減少近7成事故。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260610154049-275459b1fd7e47f8e3c19083c8fca1e3-mobile.jpg&q=75)
+![重新橋拆除新莊往三重方向上橋處約250公尺長的實體分隔島後，《報導者》計算該路段傷亡事故相較之前減少7成。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260610154049-275459b1fd7e47f8e3c19083c8fca1e3-mobile.jpg&q=75)
 
 為何拆除實體分隔島可以減少機車事故？台灣機車路權促進會理事、企鵝交通手札創辦人吳祥瑀分析，當機車從較寬的平面汽機車混流車道匯入到橋梁上較窄的機車道時需要整理車流成一或二排，此時車與車之間容易產生擦碰。若把機車道入口的實體分隔島拆除，除了減少視覺壓力外，也能延長車流整理的緩衝跟容錯空間，因而減少自撞、追撞、擦撞事故。
 
@@ -3383,7 +3383,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 數據是否代表機車道實體分隔對機車騎士造成的安全風險高於汽機車混流設計？逢甲大學中區區域運輸發展研究中心副主任鍾慧諭說，若數據差異不大，需要更大量數據分析，但這兩組的數據差異相當明顯，機車道實體分隔橋梁的機車事故風險明顯大於汽機車混流的橋梁。她分析，當機車數量超過一定密度，又被實體分隔限制機車在較窄的車道，碰撞機率大，事故數自然增加。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260609170658-8d963bd393c6a4404f30804ab5cdf382-mobile.jpg&q=75)
+![汽機車混流的永福橋雖有較多汽機車碰撞事故，但機車傷亡事故率卻僅有為鄰近福和橋的4成左右。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260609170658-8d963bd393c6a4404f30804ab5cdf382-mobile.jpg&q=75)
 
 除了橋梁之外，平面道路也不乏有實體分隔機車道的設計。往來台北市區和新北淡水的 大度路 ，原本約有3.6公里筆直的實體分隔島，但在今年2月，台北市拆除全段的分隔島並取消機車專用道，將原本3線禁行機車的快車道和2線機車道配置，改為4線車道，內側2車道禁行機車，外側2車道供汽機車混流行駛。
 
@@ -3399,7 +3399,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 吳祥瑀跟鍾慧諭都建議，橋梁機車道也可以比照不強制待轉的邏輯，改為「不強制走機車道」，讓跟得上汽車車流速度的機車就走快車道，不敢騎很快的機車騎士就繼續騎機車道，用車速分流思維取代車種分流，可望大幅減少速差、降低事故。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260609182544-fc45752abfa94a6ed41e6861204b53ea-mobile.jpg&q=75)
+![福和橋台北端機車道從實體分隔改為標線分隔後事故下降，但內線仍為禁行機車。學者建議將來可考慮「不強制機車騎機車道」，以車速分流取代車種分流。（攝影／謝佩穎）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260609182544-fc45752abfa94a6ed41e6861204b53ea-mobile.jpg&q=75)
 
 只是，前提要件除了社會需要高度共識外，也需要有扎實的交通安全實證研究結論支持。從機車道實體分隔、維持機車道但改以標線分隔，到汽機車混流，哪種條件更安全更有效率？鍾慧諭說，「台灣幾乎沒有這樣的研究，是『零』，我們極度欠缺。」
 
@@ -3423,27 +3423,27 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 陽明交大運輸與物流管理學系教授吳昆峯表示，員警在處理橋梁事故時的最優先任務往往是恢復車流通行而不是處理事故，出現大量隨意填寫GPS點位的情形並不令人意外。但員警填寫的文字資訊相對可靠，可初步作為事故位置的依據。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260608154703-eb0bf017a3d881b1a9def7bb2284a910-w400.jpg&q=75)
+![從淡江大橋機車道過窄爭議，看長期被忽視的機車安全規範](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260608154703-eb0bf017a3d881b1a9def7bb2284a910-w400.jpg&q=75)
 
 從規劃到動工歷時數十年的淡江大橋，2026年5月終於正式通車，卻爆出實體分隔機車道「車道寬太窄」的爭議。到底車道寬怎麼計算？工程師的真心話是？機車在台灣交通法規裡的定位為何長期處於灰色地帶？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260512134832-2aa191e6631c1c44f8faa0f6c8b74c9e-w400.jpg&q=75)
+![淡江大橋測試](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260512134832-2aa191e6631c1c44f8faa0f6c8b74c9e-w400.jpg&q=75)
 
 橋是答案，還是下一個問題的開始？淡水河口的天際線、新市鎮的擴張極限、河口兩岸往後的生活樣貌，都還在大橋的影子裡，繼續被牽動。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220707014212-c5e89b96bb83954200650c23abcd9ca6-w400.jpg&q=75)
+![機車解嚴革命：年輕騎士爭路權，他們點燃哪些交通安全論爭？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220707014212-c5e89b96bb83954200650c23abcd9ca6-w400.jpg&q=75)
 
 你騎機車嗎？有感受到道路設計「奇怪」嗎？近年一群年輕白牌機車騎士上街爭路權，發動一場道路規劃的交通革命。在台灣實施長達40多年的現行規範後，終於敲開與公部門對話、改變的可能。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251223220806-267cc56d6b4e859805ff72eea7ef6f3e-w400.png&q=75)
+![全台圓環大體檢（上篇）首圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251223220806-267cc56d6b4e859805ff72eea7ef6f3e-w400.png&q=75)
 
 《報導者》根據警政署開放資料，盤點發生在全台119個圓環的4,696筆不重複傷亡事故數據，並依照圓環的大小、車道配置、常發生的事故類型分析，整理出台灣大車流量圓環設計的三大潛在安全問題。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251223213014-ea8a43ce6f6c0a33690e68ddb802f93e-w400.png&q=75)
+![2025圓環體檢_設計_新](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251223213014-ea8a43ce6f6c0a33690e68ddb802f93e-w400.png&q=75)
 
 翻開台灣圓環改造年表，從2022年台南歸仁圓環以來，全台共有11個新設置、或舊圓環大幅度更新標誌標線、或從正交改為圓環⋯⋯本文分析這些變革的成效，也作為其他路口改造的參考。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75)
+![馬路醫生](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75)
 
 25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 
@@ -3457,7 +3457,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3469,11 +3469,11 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[【Data Reporter】獨家圖解：橋梁機車道實體分隔島拆除後，交通事故降低多少？](https://www.twreporter.org/a/rethinking-motorcycle-lane-safety-on-the-danjiang-bridge-2)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3485,7 +3485,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-mobile.png&q=75)
+![常見問題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-mobile.png&q=75)
 
 《報導者》台灣第一家由公益基金會成立的非營利網路媒體，只接受捐款，沒有任何廣告（更不會有政府標案或置入行銷）。由基金會做為「保護傘」及「防火牆」，得以阻卻外力干預，確保媒體的獨立自主運作。
 
@@ -3591,7 +3591,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3603,11 +3603,11 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[《報導者》常見問題 Q&A](https://www.twreporter.org/a/about-us-questions)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3619,7 +3619,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 《報導者》影響力報告用「擴大能見度、主動發聲、產生回應、促成改變」 四大指標，追蹤調查報導的影響力視覺化，邀您在看見新聞促成的改變後，加入贊助《報導者》的行列。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191219171039-fc73619ec35625e291329bf349e93304-mobile.jpg&q=75)
+![《報導者》影響力報告：看見深度追蹤報導，對社會的實質改變](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191219171039-fc73619ec35625e291329bf349e93304-mobile.jpg&q=75)
 
 自2019年底報導者文化基金會推出首本「影響力報告」以來，透過整理過往報導與工作成果，提供給贊助者了解每一筆捐款促成了什麼樣的實質改變，並放上網站免費開放所有讀者線上閱讀。
 
@@ -3645,15 +3645,15 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 2025年是帶著感謝的一年。感謝讀者的支持與受訪者的信任，讓我們能堅守獨立精神走過10年。這一年，我們的多項報導在社會發揮關鍵影響力，在10歲之際，我們也舉辦一系列活動和讀者分享這項里程碑。這份影響力報告，記錄了我們與無數讀者、支持夥伴共同成就的旅程。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75)
+![五個方法掌握報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75)
 
 想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75)
+![常見問題](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75)
 
 《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20211021185119-71ab98202fe4ea4be3c3287df20c5b1f-w400.jpg&q=75)
+![報導者六週年大合照-6](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20211021185119-71ab98202fe4ea4be3c3287df20c5b1f-w400.jpg&q=75)
 
 成立6年的《報導者》，獲得卓越新聞獎「社會公器獎」殊榮，評審召集人、中正大學傳播系胡元輝肯定《報導者》追求公共社會價值的調查報導，在新聞業面臨信任危機與轉型挑戰的此刻，以非營利方式與獨立報導風格，在當代深具啟示價值。
 
@@ -3667,7 +3667,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3679,11 +3679,11 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[《報導者》影響力報告：看見深度追蹤報導對社會的實質改變](https://www.twreporter.org/a/impact-and-annual-report)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3693,7 +3693,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 *2024-06-27*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095751-763d48f4f3eabe52000cb183e04369ef-mobile.png&q=75)
+![cooperate](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095751-763d48f4f3eabe52000cb183e04369ef-mobile.png&q=75)
 
 《報導者》秉持打造共好環境的公益精神，期待與各方進行公益合作，健全台灣媒體環境，共同發揮社會影響力。
 
@@ -3737,7 +3737,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3749,11 +3749,11 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[《報導者》公益合作](https://www.twreporter.org/a/cooperation)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3765,7 +3765,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-mobile.jpg&q=75)
+![五個方法掌握報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-mobile.jpg&q=75)
 
 想知道《報導者》今天發布了什麼新聞報導嗎？總是因為各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們幫您整理了5個方法，讓你可以第一時間掌握《報導者》！
 
@@ -3779,9 +3779,9 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 邀您試試看，輕鬆一鍵點入《報導者》，閱讀每日最新報導。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220711142630-91413c040c31accad554fa7111bfd9f3-mobile.png&q=75)
+![iPhone版教學](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220711142630-91413c040c31accad554fa7111bfd9f3-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220711142647-8367dc2573e0e07c1a99c9c02412607e-mobile.png&q=75)
+![Android版教學](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220711142647-8367dc2573e0e07c1a99c9c02412607e-mobile.png&q=75)
 
 2015年12月，《報導者》網站上線的第一天，我們就收到了7份來自社群的無私貢獻，其中最大的成就是社群朋友貢獻了大家最想要的RSS功能。透過「pull request」的貢獻機制，我們的工程團隊一個晚上內接力完成， 讓所有使用RSS閱讀器的讀者可訂閱閱讀。現在起，您可以依照以下2步驟完成設定：
 
@@ -3803,7 +3803,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3815,11 +3815,11 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[5個方法讓你第一時間掌握《報導者》最新消息](https://www.twreporter.org/a/how-to-follow-the-reporter)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3853,7 +3853,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3865,11 +3865,11 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[授權許可](https://www.twreporter.org/a/license-footer)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3921,7 +3921,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
+![有你才有報導者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75)
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3933,10 +3933,10 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
+![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
 
 > 原文出處：[報導者－隱私權保護](https://www.twreporter.org/a/privacy-footer)｜授權：CC BY-NC-ND 3.0 TW
