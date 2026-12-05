@@ -168,7 +168,6 @@ jobs:
               echo "--- output: ${batch_names[$i]} (rc=$rc)"
               cat "/tmp/run_${batch_names[$i]}.log" 2>/dev/null || true
             done
-            commit_and_push "batch" || true
             batch_pids=(); batch_names=()
           }
           batch_pids=(); batch_names=()
@@ -179,5 +178,5 @@ jobs:
             if [ "${#batch_pids[@]}" -ge "$BATCH" ]; then flush_batch; fi
           done
           if [ "${#batch_pids[@]}" -gt 0 ]; then flush_batch; fi
-          commit_and_push "final" || true
+          commit_and_push "single upload (all feeds, one per run)" || true
           echo "=== single round done, worker ends ==="
