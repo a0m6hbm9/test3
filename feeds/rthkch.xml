@@ -4,10 +4,8 @@
     <title>香港電台 RTHK 中文新聞（轉載 feed）</title>
     <link>https://news.rthk.hk/rthk/ch/</link>
     <description>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有</description>
-    <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>rss_sources pipeline</generator>
     <language>zh-Hant</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:48:36 +0000</lastBuildDate>
     <item>
       <title>維園年宵市場攤位公開競投　快餐攤位檔主稱位置理想對銷情有信心 - RTHK</title>
       <link>https://news.rthk.hk/rthk/ch/component/k2/1872999-20261007.htm</link>
