@@ -4,7 +4,7 @@
 - 授權條款：版權屬香港電台（RTHK）所有
 - 轉載條件：香港電台係香港特區政府全資資助嘅公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-05 00:30 UTC
+- 產生時間：2026-12-05 01:09 UTC
 
 ## [維園年宵市場攤位公開競投　快餐攤位檔主稱位置理想對銷情有信心 - RTHK](https://news.rthk.hk/rthk/ch/component/k2/1872999-20261007.htm)
 
