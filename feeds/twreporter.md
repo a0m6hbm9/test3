@@ -3,7 +3,7 @@
 - 官方網站：https://www.twreporter.org/
 - 授權條款：CC BY-NC-ND 3.0 TW
 - 轉載條件：限非商業＋禁改作；僅限正職記者文字及資料新聞，專欄、評論、攝影、圖表及影音除外；須標明《報導者》出處並附原文連結。
-- 產生時間：2026-12-05 00:04 UTC
+- 產生時間：2026-12-05 00:23 UTC
 
 ## [陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？ - 報導者 The Reporter](https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes)
 
