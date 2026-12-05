@@ -4,7 +4,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA） and the public
 - 轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 21:48 UTC
+- 最新文章時間：2026-12-05 22:03 UTC
 
 ## [北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050209.aspx)
 
@@ -320,27 +320,53 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 
 ---
-## [屏東南島文化節登場　族服時裝秀、全國樂舞大賽展創意 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050215.aspx)
+## [比特幣續跌　重挫13.8%至4萬1399美元 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050218.aspx)
 
 *2026-12-05*
 
-![2026屏東南島文化節5日在屏東縣民公園熱鬧登場，今年首度舉辦族服時裝秀，巧妙融合原民傳統文化與當代潮流。（屏東縣政府原住民處提供）中央社記者黃郁菁傳真 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1350x900_wmkn_0_C20261205000140.jpg&q=75)
+![比特幣價格於美東時間5日上午8時5分重挫約13.8%，報4萬1399.77美元。（圖取自Pixabay圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1280x898_wmkn_797714112485_0.jpg&q=75)
 
-（中央社記者 黃郁菁 屏東縣5日電）屏東南島文化節今天起一連2天在屏東縣民公園熱鬧登場，首日重頭戲為全國樂舞大賽，集結8支隊伍競演，並首度舉辦族服時裝秀，融合原民傳統文化與當代潮流大展創意。
+（中央社紐約5日綜合外電報導）全球市值最大的加密貨幣比特幣（Bitcoin）於美東時間今天上午8時5分重挫約13.8%，報4萬1399.77美元。這顯示比特幣昨天跌破5萬美元關卡後，仍持續下挫。
 
-屏東縣長周春米出席活動表示，屏東南島文化節邁入第2年，今年活動以「拿麼潮」為主題，將「收穫那麼多」活動累積能量，轉型為一系列文化與藝術活動，讓大眾透過南島文化節，從歌舞、服飾、飲食與手作體驗中，更認識屏東9原鄉豐富文化。
+受市場擔憂人工智慧（AI）技術進步可能威脅加密貨幣所依賴的加密技術影響，比特幣近日遭劇烈拋售。
 
-屏東縣政府原住民處新聞稿表示，屏東南島文化節首度舉辦族服時裝秀，將縣民公園化身為時尚伸展台，集結11組創作團隊與跨族群素人模特兒，演繹排灣族、魯凱族、撒奇萊雅族及阿美族服飾美學，讓傳統文化走上當代舞台。周春米也穿上原民當代改良服飾走秀，呈現傳統工藝與當代設計交融的多元面貌。
+美國國家標準暨技術研究院（NIST）近日發布聲明，呼籲各機構加速向「後量子密碼技術」（Post Quantum Cryptography, PQC）轉型，包括OpenAI、Anthropic、微軟（Microsoft）及谷歌（Google）等多家大型科技公司亦罕見地聯合示警，敦促各組織採用PQC，這是一種專門設計來抵禦先進量子電腦攻擊的加密標準。
 
-原住民處表示，首日活動另一亮點為全國樂舞大賽決賽，集結8支隊伍同台競演，各隊透過歌聲、節奏與舞步展現族群文化特色，傳承傳統樂舞；金賞由南投縣喜裂克文化藝術團奪得，銀賞由屏東縣來義鄉望嘉部落青年會獲得，銅賞由基隆市岜溰文化原舞集拿下。
+比特幣去年10月創下超過12萬6000美元的歷史新高價後，即一路走跌。（編譯： 洪培英 ）1151205
 
-原住民處表示，2天活動皆有南島音樂舞台，首日以「南島原音」為主題，透過金曲原民歌手桑布伊、PUZANGALAN希望兒童合唱團等演出，帶領觀眾感受原住民族音樂多元樣貌。此外，還有馬來西亞PASAK Ansamung與布農族青年團隊東布青跨界共演。
+---
 
-原住民處提及，明天以「南島潮流」為主題，邀集Supaw青年會排灣樂舞團、變裝藝術家跩姬寶貝、排灣創作歌手Cemelesai徹摩、原民嘻哈歌手AZ李孝祖及金曲原民歌手戴曉君接力演出，從南排灣樂舞、劇場與變裝藝術，延伸至族語電音、嘻哈及世界音樂，展現原住民族文化在新世代中的多元創作。
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-除了舞台演出，「sanguaq好食展」帶領民眾認識原住民族飲食文化，「部落生活百樣」則規劃月桃葉編織、傳統飾品製作及手作工藝體驗，近百攤「收穫一條街」市集串聯部落風味、特色好物與生活美學，讓文化透過料理與手作，走進民眾日常。（編輯：李亨山）1151205
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![2026屏東南島文化節將縣民公園轉化為時尚伸展台，集結11組創作團隊與跨族群素人模特兒，演繹排灣族、魯凱族、撒奇萊雅族及阿美族等原民服飾美學。（屏東縣政府原住民處提供）中央社記者黃郁菁傳真 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1351x900_wmkn_0_C20261205000141.jpg&q=75)
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[比特幣續跌　重挫13.8%至4萬1399美元 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050218.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## [今彩539第115294期　頭獎1注中獎 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050219.aspx)
+
+*2026-12-05*
+
+今彩539第115294期 頭獎1注中獎
+
+（中央社台北5日電）今彩539第115294期開獎，中獎號碼17、39、01、22、18；派彩結果，頭獎1注中獎，可得獎金新台幣800萬元。
+
+3星彩中獎號碼252，壹獎116注中獎，每注獎金5000元。
+
+4星彩中獎號碼8388，壹獎16注中獎，每注獎金5萬元。
+
+實際中獎獎號及派彩內容，以台彩公司公布為準。1151205
 
 ---
 
@@ -358,7 +384,7 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[屏東南島文化節登場　族服時裝秀、全國樂舞大賽展創意 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050215.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[今彩539第115294期　頭獎1注中獎 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050219.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -430,6 +456,48 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 
 ---
+## [屏東南島文化節登場　族服時裝秀、全國樂舞大賽展創意 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050215.aspx)
+
+*2026-12-05*
+
+![2026屏東南島文化節5日在屏東縣民公園熱鬧登場，今年首度舉辦族服時裝秀，巧妙融合原民傳統文化與當代潮流。（屏東縣政府原住民處提供）中央社記者黃郁菁傳真 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1350x900_wmkn_0_C20261205000140.jpg&q=75)
+
+（中央社記者 黃郁菁 屏東縣5日電）屏東南島文化節今天起一連2天在屏東縣民公園熱鬧登場，首日重頭戲為全國樂舞大賽，集結8支隊伍競演，並首度舉辦族服時裝秀，融合原民傳統文化與當代潮流大展創意。
+
+屏東縣長周春米出席活動表示，屏東南島文化節邁入第2年，今年活動以「拿麼潮」為主題，將「收穫那麼多」活動累積能量，轉型為一系列文化與藝術活動，讓大眾透過南島文化節，從歌舞、服飾、飲食與手作體驗中，更認識屏東9原鄉豐富文化。
+
+屏東縣政府原住民處新聞稿表示，屏東南島文化節首度舉辦族服時裝秀，將縣民公園化身為時尚伸展台，集結11組創作團隊與跨族群素人模特兒，演繹排灣族、魯凱族、撒奇萊雅族及阿美族服飾美學，讓傳統文化走上當代舞台。周春米也穿上原民當代改良服飾走秀，呈現傳統工藝與當代設計交融的多元面貌。
+
+原住民處表示，首日活動另一亮點為全國樂舞大賽決賽，集結8支隊伍同台競演，各隊透過歌聲、節奏與舞步展現族群文化特色，傳承傳統樂舞；金賞由南投縣喜裂克文化藝術團奪得，銀賞由屏東縣來義鄉望嘉部落青年會獲得，銅賞由基隆市岜溰文化原舞集拿下。
+
+原住民處表示，2天活動皆有南島音樂舞台，首日以「南島原音」為主題，透過金曲原民歌手桑布伊、PUZANGALAN希望兒童合唱團等演出，帶領觀眾感受原住民族音樂多元樣貌。此外，還有馬來西亞PASAK Ansamung與布農族青年團隊東布青跨界共演。
+
+原住民處提及，明天以「南島潮流」為主題，邀集Supaw青年會排灣樂舞團、變裝藝術家跩姬寶貝、排灣創作歌手Cemelesai徹摩、原民嘻哈歌手AZ李孝祖及金曲原民歌手戴曉君接力演出，從南排灣樂舞、劇場與變裝藝術，延伸至族語電音、嘻哈及世界音樂，展現原住民族文化在新世代中的多元創作。
+
+除了舞台演出，「sanguaq好食展」帶領民眾認識原住民族飲食文化，「部落生活百樣」則規劃月桃葉編織、傳統飾品製作及手作工藝體驗，近百攤「收穫一條街」市集串聯部落風味、特色好物與生活美學，讓文化透過料理與手作，走進民眾日常。（編輯：李亨山）1151205
+
+![2026屏東南島文化節將縣民公園轉化為時尚伸展台，集結11組創作團隊與跨族群素人模特兒，演繹排灣族、魯凱族、撒奇萊雅族及阿美族等原民服飾美學。（屏東縣政府原住民處提供）中央社記者黃郁菁傳真 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1351x900_wmkn_0_C20261205000141.jpg&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[屏東南島文化節登場　族服時裝秀、全國樂舞大賽展創意 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050215.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
 ## [邱垂正出席移民節活動：陸委會是大家最堅實後盾 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050214.aspx)
 
 *2026-12-05*
@@ -476,6 +544,8 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 *2026-12-05*
 
+![日本東京JR馬喰町站11月30日發生19歲女大生遭推落月台身亡事件，20歲中國籍留學生張雨軒涉嫌殺人遭逮捕。民眾在車站外留下悼念花束。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000147.jpg&q=75)
+
 （中央社記者 戴雅真 東京5日專電）日本東京JR馬喰町站11月30日發生女大學生遭中國籍男子推落鐵軌身亡事件，留日中國人社群今晚在車站出口外舉行靜默悼念集會，以「一個人的墜落，和所有人都有關」為主題，希望讓受到事件影響的人有機會見面、相互支持。
 
 集會現場設有留言板，標題寫著「每個人都應有免於恐懼的自由」，邀請參加者寫下何時來到日本、在日本生活最辛苦的事，以及曾經獲得哪些幫助等。主辦方在聲明中表示，近日感受到華人社群的恐懼、不安與悲傷，希望大家能在這個時候見到彼此，互相取暖、獲得勇氣。
@@ -495,6 +565,20 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 集會現場更一度出現口角，一名日本民眾朝提供「免費擁抱」（Free Hug）的活動者怒斥：「你們現在是在幹什麼？幹出這種事情來的不就是你們嗎？」
 
 儘管日本社會也有人呼籲，對兇手的譴責不應延伸到所有中國人。然而，從獻花處要求判處死刑的留言，到現場一聲「不就是你們嗎？」的質問，可見這起事件已在日本社會留下難以抹去的裂痕。（編輯：陳慧萍）1151205
+
+![日本東京JR馬喰町站11月30日發生女大學生遭中國籍男子推落鐵軌身亡事件後，民眾在車站外留下悼念花束。一張日文手寫留言特別顯眼，上頭寫道「不能原諒那個男人。如果這樣都不判死刑，法律究竟是為誰而設的？」末尾還寫著「拜託，一定要判死刑」。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000145.jpg&q=75)
+
+![留日中國人社群發起的靜默悼念集會5日晚間在東京JR馬喰町車站出口外舉行，以「一個人的墜落，和所有人都有關」為主題，主辦方強調，理解日本民眾的憤怒，也理解華人社群的羞恥與不安，但「越是在這樣的時刻，越不能迴避、隱身」。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000144.jpg&q=75)
+
+![留日中國人社群發起的靜默悼念集會5日晚間在東京JR馬喰町車站出口外舉行，主辦方表示，近日感受到華人社群的恐懼、不安與悲傷，希望大家能在這個時候見到彼此，互相取暖、獲得勇氣。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000143.jpg&q=75)
+
+![留日中國人社群發起的靜默悼念集會5日晚間在東京JR馬喰町車站出口外舉行，以「一個人的墜落，和所有人都有關」為主題。主辦方強調，犯罪者必須為自己的行為負責，社會也應思考如何關照身邊陷入困境的人。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000142.jpg&q=75)
+
+![日本東京JR馬喰町站11月30日發生女大學生遭中國籍男子推落鐵軌身亡事件後，由留日中國人社群發起的靜默悼念集會5日晚間在車站出口外舉行，以「一個人的墜落，和所有人都有關」為主題，希望讓受到事件影響的人有機會見面、相互支持。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000146.jpg&q=75)
+
+![日本東京JR馬喰町站11月30日發生女大學生遭中國籍男子推落鐵軌身亡事件後，民眾自發在車站外留下悼念花束，留言哀悼的字條中文、日文都有。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000149.jpg&q=75)
+
+![日本東京JR馬喰町站11月30日發生19歲女大生遭推落月台身亡事件，20歲中國籍留學生張雨軒涉嫌殺人遭逮捕。案發月台沒有設置月台門，受害者當時正在排隊等車，突然被張雨軒推落鐵軌。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000148.jpg&q=75)
 
 ---
 
@@ -557,72 +641,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[中國廚師紐約地鐵站遭痛毆喪命　12歲涉案少年預計被控謀殺 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050212.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [職業撞球巡迴賽高雄站　柯秉中返台參賽挺進16強 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612050211.aspx)
-
-*2026-12-05*
-
-![2026 CTPBA職業撞球巡迴賽高雄站5日點燃戰火，大會頭號種子柯秉中（圖）趕回台參賽，接連兩站搶勝，順利挺進16強淘汰賽。（CTPBA提供）中央社記者黎建忠傳真 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1350x900_wmkn_0_C20261205003004.jpg&q=75)
-
-（中央社記者 黎建忠 台北5日電）2026 CTPBA職業撞球巡迴賽高雄站今起點燃戰火，大會頭號種子「天王殺手」柯秉中特意趕回台參賽，首戰以9比0完勝廖鴻雁，接著再以10比3力退業餘好手黃昭男，順利挺進16強淘汰賽。
-
-柯秉中剛在中國奪下中式9號球冠軍、抱回人民幣200萬元（約新台幣990萬元）獎金，隨即趕回高雄參賽，首戰碰上自家撞球學院的學生廖鴻雁。
-
-儘管比賽中，廖鴻雁獲得幾次上場出桿機會，但受限於現場觀眾眾多、比賽張力太強，廖鴻雁顯得相當緊張，最終遭到柯秉中壓制，以0比9慘敗；柯秉中表示，比賽中自己也沒辦法指導他，賽後簡單聊了幾句，提醒學員放輕鬆一點。
-
-談到球具與球台感覺，柯秉中指出，平時在大陸打中式9號球，雖然使用的是同一款球，但這次在台灣打起來感覺球比較重，另外球台布摩擦力不同，顆星反彈感也有差異，比賽中花了一點時間適應。
-
-第2戰柯秉中對上業餘好手黃昭男，雖然一度以2比3落後，但找回節奏的柯秉中一口氣連下7局，拉開成9比3領先，提前奠定勝基。
-
-柯秉中平時主要專注於中式9號球訓練與比賽，因此這次回台打職業巡迴賽，他抱持放輕鬆的心態，一切順其自然、盡力發揮，期盼在16強淘汰賽繼續向冠軍挺進。
-
-本屆2026 CTPBA職業撞球巡迴賽高雄站由Fullcan Sports主辦，今、明2天在高雄市「Monster概念撞球場」舉行，總獎金新台幣34萬8000元，冠軍獨得10萬元。（編輯：李亨山）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[職業撞球巡迴賽高雄站　柯秉中返台參賽挺進16強 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612050211.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [今彩539第115294期開獎 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050210.aspx)
-
-*2026-12-05*
-
-（中央社台北5日電）今彩539第115294期開獎，中獎號碼17、39、01、22、18。3星彩中獎號碼252，4星彩中獎號碼8388。
-
-實際中獎獎號以台彩公布為準。1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[今彩539第115294期開獎 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050210.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -1151,48 +1169,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[亞歷山大大帝埃及陵墓疑發現新線索　學界籲審慎以對 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050189.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## [諾魯要求來自斐濟旅客驗HIV　未持證明須入境後受檢 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050181.aspx)
-
-*2026-12-05*
-
-（中央社雪梨5日綜合外電報導）斐濟政府因愛滋病毒（HIV）擴散而宣布進入緊急狀態後，太平洋島國諾魯要求，所有來自斐濟的旅客都必須出示檢測結果，或在入境48小時內接受檢驗。
-
-法新社報導，按照新規定，任何從斐濟抵達諾魯的人士，皆需出示3個月內的HIV檢測結果。諾魯是位於澳洲東北方近3000公里處的一座島嶼。
-
-諾魯政府本週發布的公報指示，若旅客未持有相關證明，則需在入境後48小時內接受檢測。
-
-然而，公報並未詳細說明檢測結果呈陽性者將面臨何種處置。
-
-諾魯公共衛生官員傑瑞麥亞（Berilyn Jeremiah）說：「斐濟宣布進入全國HIV緊急狀態，對公衛構成嚴重風險。」
-
-諾魯人口僅略多於1萬人，當地HIV新發感染率向來偏低。
-
-斐濟政府表示，當地據估每60名成年人就有1人感染HIV，5年前則為每167人有1人感染。
-
-斐濟政府指出，每100名孕婦就有兩人帶有HIV；去年有59名嬰兒出生時就已感染HIV，其中18人在滿週歲前死亡。
-
-聯合國愛滋病規劃署（UNAIDS）駐斐濟主任芮姆（Renata Ram）今年表示，斐濟的HIV傳染率約從2019年開始攀升，當時出現一群感染風險「非常高」的注射毒品使用者，主要集中在性工作者族群。（編譯： 洪培英 ）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[諾魯要求來自斐濟旅客驗HIV　未持證明須入境後受檢 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050181.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -2031,3 +2007,43 @@ MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[大立光11月營收49.79億元年月雙減　估12月動能下滑 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050040.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## [盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)
+
+*2026-12-05*
+
+![圖為台灣證券交易所招牌。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1436_wmky_02815784827987_202509010141000000.jpg&q=75)
+
+（中央社記者 曾仁凱 台北5日電）台灣證券交易所持續優化盤中零股交易制度，首波調整將於7日開始實施。新制上路後，盤中零股交易委託開始時間將由現行上午9時提前至上午8時30分；開盤時間也由現行上午9時10分，提前至上午9時，與整股交易時間同步。
+
+證交所表示，台股自2020年10月開放盤中零股交易，日均量規模持續擴大。尤其近年台股大漲，千金股數量爆增，1張股票動輒新台幣上百萬元、甚至千萬元，零股交易有助降低介入門檻，已成為小資族參與台股的重要管道。
+
+證交所總經理李愛玲指出，零股交易占大盤的成交值比重，已由2025年全年平均2.08%，到今年10月單月已提升至4.6%，足足增加逾1倍。
+
+證交所也持續優化盤中零股交易制度，此次把交易委託開始時間提前到上午8時30分，與整股交易同步，希望藉此提升盤前資訊透明度，讓市場充分反映零股買賣供需。另外盤中零股交易同步實施開盤前資訊揭露及暫緩開盤等配套措施，以維持價格發現功能及市場交易秩序。
+
+同時，證交所11月中公布第2階段，盤中零股撮合間隔將從現行的5秒，再縮短至1秒，新制將從2027年7月5日起實施，進一步拉齊盤中零股交易與整股交易的遊戲規則。
+
+雖然盤中零股交易與整股交易的規則逐漸拉齊，但證交所強調，兩者分屬不同市場，兩市場各自依投資人買賣委託情形決定開盤價格，因此同1檔股票在整股與盤中零股市場的開盤價格可能有所差異。
+
+另外，證券營業員也特別提醒，盤中零股交易與整股交易有不同下單介面，投資人在介面轉換時需特別留意，零股交易的下單單位是「股」，一般整股交易的單位為「張」，投資人要避免下單1股變成1張，會造成價款放大千倍，甚至違約交割。（編輯：林淑媛）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
