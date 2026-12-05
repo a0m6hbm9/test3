@@ -4,7 +4,7 @@
 - 授權條款：版權屬公共電視文化事業基金會（公視）
 - 轉載條件：公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。
 - 公帑資助聲明：公視由台灣納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-05 01:10 UTC
+- 產生時間：2026-12-05 02:03 UTC
 
 ## [南韓戒嚴風波兩週年 尹錫悅涉內亂罪仍審理中 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838719)
 
