@@ -943,3 +943,37 @@
 🗂️ 12-05 06:06:25 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 06:06:25 │ HTTP 快取：條件式 revalidate 52 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 06:06:25 │ 完成：50 篇文章，共用 18.6 秒
+🚀 12-05 06:26:58 │ Annie Lab 轉載器啟動（最多 50 篇，逾時 25 秒）
+📡 12-05 06:26:59 │ sitemap index 內有 1 個子 sitemap
+📡 12-05 06:26:59 │ sitemap 共搵到 561 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-05 06:26:59 │ 共取得 50 篇文章
+🧵 12-05 06:26:59 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 06:27:18 │ 圖片優化完成：共 300 張，290 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 06:27:18 │ 已寫入 /home/runner/work/test3/test3/feeds/annielab.xml（388166 bytes）
+💾 12-05 06:27:18 │ 已寫入 /home/runner/work/test3/test3/feeds/annielab.md（307974 bytes）
+📊 12-05 06:27:18 │ 圖片 290 張：原始 253.26 MB → 最終 7.86 MB，總共慳咗 245.40 MB（96.9%）
+📊 12-05 06:27:18 │ q=75 : 286 張（98.62%）
+📊 12-05 06:27:18 │ q=1  : 4 張（1.38%）
+ℹ️ 12-05 06:27:18 │ 非預設品質（非 q=75）圖片：共 4 張
+   12-05 06:27:18 │ #1 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ q=1 ─ 304.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif&q=1
+   12-05 06:27:18 │ #2 False: Video of man taking a selfie with ─ q=1 ─ 310.7 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif&q=1
+   12-05 06:27:18 │ #3 False: Video of man taking a selfie with ─ q=1 ─ 192.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif&q=1
+   12-05 06:27:18 │ #4 False: Viral ‘new car on fire’ video dur ─ q=1 ─ 160.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif&q=1
+⚠️ 12-05 06:27:18 │ 圖片失敗：共 14 張
+⚠️ 12-05 06:27:18 │ #1 False: Video does not show a real plane  ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-3-1024x517.gif
+⚠️ 12-05 06:27:18 │ #2 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage3.gif
+⚠️ 12-05 06:27:18 │ #3 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage5.gif
+⚠️ 12-05 06:27:18 │ #4 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage7.gif
+⚠️ 12-05 06:27:18 │ #5 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab ─ 無法壓縮至 100 KB 以下（q=1 仍為 304.0 KB，代理上游 14073.5 KB） ─  ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage2.gif
+⚠️ 12-05 06:27:18 │ #6 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-4.gif
+⚠️ 12-05 06:27:18 │ #7 Dated AI video used to falsely claim Ira ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260811_Iran-airport-5.gif
+⚠️ 12-05 06:27:18 │ #8 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image2-1024x536.gif
+⚠️ 12-05 06:27:18 │ #9 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 310.7 KB，代理上游 18270.7 KB） ─  ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_3-963x1024.gif
+⚠️ 12-05 06:27:18 │ #10 False: Video of man taking a selfie with ─ 無法壓縮至 100 KB 以下（q=1 仍為 192.2 KB，代理上游 7911.8 KB） ─  ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_5-1024x534.gif
+⚠️ 12-05 06:27:18 │ #11 False: Video of man taking a selfie with ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_4-1024x654.gif
+⚠️ 12-05 06:27:18 │ #12 Misleading: Video does not show Suzhou d ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fcomparison-1.gif
+⚠️ 12-05 06:27:18 │ #13 Misleading: Video of PLA soldiers pushin ─ HTTP 404：伺服器拒絕回應 ─ HTTP 404 ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_macua-pla_2.1_gif.gif
+⚠️ 12-05 06:27:18 │ #14 False: Viral ‘new car on fire’ video dur ─ 無法壓縮至 100 KB 以下（q=1 仍為 160.0 KB，代理上游 5448.6 KB） ─  ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Funnamed.gif
+🗂️ 12-05 06:27:18 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 06:27:18 │ HTTP 快取：條件式 revalidate 52 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 06:27:18 │ 完成：50 篇文章，共用 20.2 秒
