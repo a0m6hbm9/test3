@@ -1,0 +1,433 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""每來源文章內容清理：剔除唔屬於文章本身嘅樣板／系統雜訊；廣告保留但一律搬到文章末尾。
+
+同一套規則用喺三個地方：
+  1. 生成腳本（<slug>.py）抓到內容之後（clean_article_html）
+  2. 組 feed／MD 之前跨文章剔走重複出現嘅站方圖片（dedup_items）
+  3. 郵票式清理已提交嘅 feeds/*.md 同 feeds/*.xml（clean_feeds.py）
+"""
+import html as html_mod
+import re
+from urllib.parse import parse_qs, unquote, urlparse
+
+_ATTR_RE = re.compile(r"src=[\"']([^\"']*)[\"']")
+_TAG_RE = re.compile(r"<[^>]+>")
+_BLOCK_RE = re.compile(r"<p\b[^>]*>.*?</p\s*>|<img\b[^>]*/?>", re.S)
+_WSRV_HOSTS = ("wsrv.nl", "images.weserv.nl")
+
+
+def _is_wsrv(src):
+    return any(host in src for host in _WSRV_HOSTS)
+
+
+def real_src(src):
+    """由 wsrv.nl 代理網址抽返真正原圖網址，方便做樣板比對。"""
+    src = html_mod.unescape(src or "").strip()
+    if _is_wsrv(src):
+        try:
+            qs = parse_qs(urlparse(src).query)
+            url = qs.get("url", [""])[0]
+            if url:
+                return unquote(url).strip()
+        except Exception:
+            pass
+    return src
+
+
+def _compile_all(patterns):
+    return tuple(re.compile(p) for p in patterns)
+
+
+# 樣板／系統雜訊文字（唔屬於文章，直接剔除）
+JUNK_TEXT = {
+    "cna": (
+        r"^本網站之文字、圖片及影音",
+        r"^請同意我們的隱私權規範",
+    ),
+    "bbcchinese": (
+        r"此文包含Google\s*YouTube提供",
+    ),
+    "bbcsimp": (
+        r"此文包含Google\s*YouTube提供",
+    ),
+    "dwchinese": (
+        r"^To view this video please enable JavaScript",
+        r"德國之聲版權聲明",
+        r"^Time schedule:",
+        r"^Measures: dw\.com is constantly being improved",
+    ),
+    "twreporter": (
+        r"^Copyright © The Reporter",
+    ),
+    "globalvoices": (
+        r"·\s*所有文章\s*$",
+        r"本文來自全球之聲發聲計畫",
+        r"本文來自「築橋」計畫",
+    ),
+    "tfc": (
+        r"特別感謝排行榜技術提供",
+        r"特別感謝排行榜資料來源",
+    ),
+    "abcchinese": (
+        r"^Topic: ",
+    ),
+    "8world": (
+        r"Set 8world as your preferred source on Google",
+        r"Vertical Video grid list items",
+        r"start of custom page design",
+    ),
+    "rthkch": (
+        r"googleoff",
+        r"Snowplow",
+        r"st-module-content",
+        r"K2 Plugins",
+        r"K2 Item Layout",
+        r"Modules Anywhere",
+        r"avatar-go-to-top",
+        r"JoomlaWorks",
+        r"Social sharing added by RTHK",
+        r"^width: \d+px",
+        r"gh_btn_share",
+        r"class=\"youtube\"",
+        r"class=\"instagram\"",
+    ),
+    "rthken": (
+        r"googleoff",
+        r"Snowplow",
+        r"st-module-content",
+        r"K2 Plugins",
+        r"K2 Item Layout",
+        r"Modules Anywhere",
+        r"avatar-go-to-top",
+        r"JoomlaWorks",
+        r"Social sharing added by RTHK",
+        r"^width: \d+px",
+        r"gh_btn_share",
+        r"class=\"youtube\"",
+        r"class=\"instagram\"",
+    ),
+}
+
+# 廣告／宣傳文字（屬於廣告，保留但搬到文章末尾）
+AD_TEXT = {
+    "cna": (
+        r"^選擇與事實站在一起",
+        r"^下載中央社「一手新聞」APP",
+    ),
+    "dwchinese": (
+        r"DW\s*中文\s*有\s*Instagram",
+    ),
+    "sbschinese": (
+        r"^Share this with family and friends\s*$",
+        r"瀏覽更多最新時事資訊，請登上的 SBS",
+        r"SBS\s*中文堅守",
+    ),
+    "twreporter": (
+        r"這篇文章的完成有賴讀者的贊助",
+        r"這篇文章有賴讀者的贊助完成",
+        r"邀請你加入 3 種支持方案",
+        r"衛部救字第",
+        r"獨立的精神，是自由思想的條件",
+        r"在艱困的媒體環境，《報導者》堅持",
+        r"台灣第一個由公益基金會成立的網路媒體",
+        r"你的支持能幫助《報導者》",
+    ),
+    "thewitness": (
+        r"訂閱／贊助／購物",
+    ),
+    "kbschinese": (
+        r"《漫話國樂》\s*水龍吟 / 御史登場 / 珍島喪輿遊戲歌",
+    ),
+}
+
+# 樣板／系統雜訊圖片（唔屬於文章，直接剔除）
+JUNK_IMG = {
+    "bbcchinese": (
+        r"static\.files\.bbci\.co\.uk",
+    ),
+    "bbcsimp": (
+        r"static\.files\.bbci\.co\.uk",
+    ),
+    "twreporter": (
+        r"logo-header\.release\.svg",
+        r"logo-footer-white\.release\.svg",
+    ),
+    "globalvoices": (
+        r"secure\.gravatar\.com",
+        r"cc-by-icons-300\.png",
+        r"gv-static/img/",
+        r"local-avatars/",
+        r"-400x300\.(?:jpe?g|png|webp)$",
+        r"the-bridge-600\.png$",
+    ),
+    "annielab": (
+        r"secure\.gravatar\.com",
+        r"-60x60\.",
+    ),
+    "ptsnews": (
+        r"news\.pts\.org\.tw/images/icon-",
+    ),
+    "rthkch": (
+        r"newsstatic\.rthk\.hk/frontend_images/",
+        r"waiting\.gif",
+    ),
+    "rthken": (
+        r"newsstatic\.rthk\.hk/frontend_images/",
+        r"waiting\.gif",
+    ),
+}
+
+# 廣告／宣傳圖片（屬於廣告，保留但搬到文章末尾）
+AD_IMG = {
+    "cna": (
+        r"imgcdn\.cna\.com\.tw/www/website/img/(?:support|appstore|googleplay)\.(?:svg|png)",
+        r"imgcdn\.cna\.com\.tw/www/website/img/google-news\.png",
+        r"imgcdn\.cna\.com\.tw/www/website/img/ad300x223\.jpg",
+    ),
+    "twreporter": (
+        r"membership-promo",
+    ),
+    "thecollectivehk": (
+        r"/Payme-",
+    ),
+    "kbschinese": (
+        r"worldimg\.kbs\.co\.kr/src/images/tmusic/",
+    ),
+    "8world": (
+        r"/vibes_(?:mailing|app|telegram)_graphic",
+    ),
+}
+
+# 同一張圖喺大量文章重複出現＝站方站飾（相關文章縮圖、橫額等），唔屬於文章，剔除
+CROSSDUP_SLUGS = frozenset({
+    "bbcchinese",
+    "bbcsimp",
+    "globalvoices",
+    "annielab",
+    "8world",
+})
+CROSSDUP_MIN_COUNT = 5
+CROSSDUP_MIN_RATIO = 0.3
+
+# 個別來源可以用返低啲門檻（例如 8world 唔多相關新聞圖只重複十幾次）
+CROSSDUP_THRESHOLDS = {
+    "8world": (10, 0.2),
+}
+
+# 跨文章重複出現嘅樣板文字行（例如 8world 嘅相關新聞標題、twreporter 嘅延伸閱讀摘要）都剔走
+TEXT_CROSSDUP_SLUGS = frozenset({"8world", "twreporter"})
+TEXT_CROSSDUP_MIN_COUNT = 6
+TEXT_CROSSDUP_MIN_RATIO = 0.2
+TEXT_CROSSDUP_MIN_LEN = 12
+
+# 文字去重個別來源可以用返低啲門檻
+TEXT_CROSSDUP_THRESHOLDS = {
+    "twreporter": (5, 0.12),
+}
+
+_JUNK_TEXT = {slug: _compile_all(pats) for slug, pats in JUNK_TEXT.items()}
+_AD_TEXT = {slug: _compile_all(pats) for slug, pats in AD_TEXT.items()}
+_JUNK_IMG = {slug: _compile_all(pats) for slug, pats in JUNK_IMG.items()}
+_AD_IMG = {slug: _compile_all(pats) for slug, pats in AD_IMG.items()}
+
+# 廣告搬文末時插入嘅分隔線＋說明（廣告由來源網站提供）
+AD_DIVIDER = (
+    '<hr/><p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。'
+    'Ads below are served by the source website.</p>'
+)
+
+
+def _match_any(patterns, value):
+    return any(p.search(value) for p in patterns)
+
+
+def _text_of(fragment):
+    text = _TAG_RE.sub(" ", fragment)
+    text = html_mod.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def classify(slug, kind, value):
+    """回傳 'junk'（剔除）／'ad'（搬到文末）／'keep'。kind: 'text' 或 'img'。"""
+    if _match_any(_JUNK_TEXT.get(slug, ()), value):
+        return "junk"
+    if _match_any(_AD_TEXT.get(slug, ()), value):
+        return "ad"
+    if kind == "img":
+        real = real_src(value)
+        if _match_any(_JUNK_IMG.get(slug, ()), real):
+            return "junk"
+        if _match_any(_AD_IMG.get(slug, ()), real):
+            return "ad"
+    return "keep"
+
+
+def _img_srcs(fragment):
+    return _ATTR_RE.findall(fragment)
+
+
+def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozenset()):
+    """清理單篇文章 HTML：<p>／<img> 逐塊分類；廣告搬文末；雜訊剔除。"""
+    if not html_text:
+        return html_text
+    footer = ""
+    idx = html_text.find("<hr/>")
+    if idx >= 0:
+        footer = html_text[idx:]
+        body = html_text[:idx]
+    else:
+        body = html_text
+    wrapper = re.match(r"\s*(<html><body>)(.*)(</body></html>)\s*$", body, re.S)
+    prefix = suffix = ""
+    if wrapper:
+        prefix, body, suffix = wrapper.group(1), wrapper.group(2), wrapper.group(3)
+    out = []
+    ads = []
+    pos = 0
+    for m in _BLOCK_RE.finditer(body):
+        out.append(body[pos:m.start()])
+        block = m.group(0)
+        if block.startswith("<p"):
+            text = _text_of(block)
+            srcs = _img_srcs(block)
+            if srcs and not text:
+                verdicts = [classify(slug, "img", s) for s in srcs]
+                if all(v == "junk" or real_src(s) in drop_srcs for v, s in zip(verdicts, srcs)):
+                    pos = m.end()
+                    continue
+                if any(v == "ad" for v in verdicts) and all(
+                    v == "ad" or real_src(s) in drop_srcs for v, s in zip(verdicts, srcs)
+                ):
+                    ads.append(block)
+                    pos = m.end()
+                    continue
+            verdict = classify(slug, "text", text) if text else "keep"
+            if verdict == "junk" or (drop_texts and text in drop_texts):
+                pos = m.end()
+                continue
+            if verdict == "ad":
+                ads.append(block)
+                pos = m.end()
+                continue
+        else:
+            src = _ATTR_RE.search(block)
+            src = src.group(1) if src else ""
+            verdict = classify(slug, "img", src) if src else "keep"
+            if verdict == "junk" or (src and real_src(src) in drop_srcs):
+                pos = m.end()
+                continue
+            if verdict == "ad":
+                ads.append("<p>" + block + "</p>")
+                pos = m.end()
+                continue
+        out.append(block)
+        pos = m.end()
+    out.append(body[pos:])
+    body = "".join(out)
+    if ads:
+        divider = "" if AD_DIVIDER in body else AD_DIVIDER + "\n"
+        body = body.rstrip() + "\n" + divider + "\n".join(ads) + "\n"
+    return prefix + body + suffix + footer
+
+
+def _iter_item_srcs(items):
+    for it in items:
+        seen = set()
+        for m in _BLOCK_RE.finditer(it.get("content_html") or ""):
+            if m.group(0).startswith("<img"):
+                src = _ATTR_RE.search(m.group(0))
+                src = real_src(src.group(1)) if src else ""
+            else:
+                srcs = [real_src(s) for s in _img_srcs(m.group(0))]
+                src = srcs[0] if srcs else ""
+            if src and src not in seen:
+                seen.add(src)
+                yield src
+
+
+def _iter_item_texts(items):
+    for it in items:
+        seen = set()
+        for m in _BLOCK_RE.finditer(it.get("content_html") or ""):
+            if not m.group(0).startswith("<p"):
+                continue
+            text = _text_of(m.group(0))
+            if len(text) >= TEXT_CROSSDUP_MIN_LEN and text not in seen:
+                seen.add(text)
+                yield text
+
+
+def _crossdup_threshold(slug, total, min_count, min_ratio, overrides=None):
+    c, r = (overrides or CROSSDUP_THRESHOLDS).get(slug, (min_count, min_ratio))
+    return max(c, int(total * r))
+
+
+def crossdup_srcs(slug, items):
+    """計算跨文章重複出現嘅站方圖片（只對 CROSSDUP_SLUGS 生效；廣告圖唔當站飾剔，依規則搬文末）。"""
+    if slug not in CROSSDUP_SLUGS or not items:
+        return frozenset()
+    counts = {}
+    for src in _iter_item_srcs(items):
+        counts[src] = counts.get(src, 0) + 1
+    threshold = _crossdup_threshold(slug, len(items), CROSSDUP_MIN_COUNT, CROSSDUP_MIN_RATIO)
+    return frozenset(
+        src for src, n in counts.items()
+        if n >= threshold and classify(slug, "img", src) != "ad"
+    )
+
+
+def crossdup_texts(slug, items):
+    """計算跨文章重複出現嘅樣板文字（只對 TEXT_CROSSDUP_SLUGS 生效；廣告文字唔當樣板剔，依規則搬文末）。"""
+    if slug not in TEXT_CROSSDUP_SLUGS or not items:
+        return frozenset()
+    counts = {}
+    for text in _iter_item_texts(items):
+        counts[text] = counts.get(text, 0) + 1
+    threshold = _crossdup_threshold(
+        slug, len(items), TEXT_CROSSDUP_MIN_COUNT, TEXT_CROSSDUP_MIN_RATIO,
+        TEXT_CROSSDUP_THRESHOLDS,
+    )
+    return frozenset(
+        text for text, n in counts.items()
+        if n >= threshold and classify(slug, "text", text) != "ad"
+    )
+
+
+def dedup_items(slug, items):
+    """組 feed 之前：剔走跨文章重複出現嘅站方圖片同樣板文字。"""
+    drop = crossdup_srcs(slug, items)
+    drop_t = crossdup_texts(slug, items)
+    if not drop and not drop_t:
+        return items
+    for it in items:
+        it["content_html"] = clean_article_html(
+            slug, it.get("content_html") or "", drop_srcs=drop, drop_texts=drop_t
+        )
+    return items
+
+
+_ENTITY_RE = re.compile(r"&(?:[a-zA-Z][a-zA-Z0-9]{1,31}|#\d{1,7}|#[xX][0-9a-fA-F]{1,6});")
+_CDATA_TARGETS_RE = re.compile(r"<(content:encoded|description|title)>(.*?)</\1>", re.S)
+
+
+def cdata_wrap(text):
+    return "<![CDATA[" + text.replace("]]>", "]]]]><![CDATA[>") + "]]>"
+
+
+def unescape_feed_xml(xml_text):
+    """
+    XML 輸出後處理：將 title / description / content:encoded 入面被實體轉義咗嘅
+    文字（&lt;p&gt;、&amp; 等）還原成可讀原文，仲有 & 或 < 嘅就用 CDATA 包住，
+    免得讀者／搜尋引擎見到一串轉義符。冇實體嘅元素原封不動。
+    """
+    def _conv(m):
+        tag, inner = m.group(1), m.group(2)
+        if "<![CDATA[" in inner or not _ENTITY_RE.search(inner):
+            return m.group(0)
+        unescaped = html_mod.unescape(inner)
+        if "&" in unescaped or "<" in unescaped:
+            return "<" + tag + ">" + cdata_wrap(unescaped) + "</" + tag + ">"
+        return "<" + tag + ">" + unescaped + "</" + tag + ">"
+
+    return _CDATA_TARGETS_RE.sub(_conv, xml_text)

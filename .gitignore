@@ -1,0 +1,4 @@
+__pycache__/
+code/output/*.log
+code/output/*.log.*
+code/output/*.httpcache*

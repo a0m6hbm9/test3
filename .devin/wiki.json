@@ -1,0 +1,33 @@
+{
+  "repo_notes": [
+    {
+      "content": "This repository is a Chinese-language media RSS pipeline. It contains 30 standalone Python scraper scripts in code/, one per media source, all generated from a single generator code/_gen.py (TEMPLATE string + CONFIGS list; run 'python3 code/_gen.py' to regenerate). Each script fetches articles from a sitemap/RSS/list page, extracts full-text content, then writes feeds/<slug>.xml (RSS 2.0) and feeds/<slug>.md (Markdown digest), max 50 items per feed. Every script imports shared helpers from code/feed_clean.py (content cleaning rules: junk/ad/keep classification, cross-article duplicate image and boilerplate-text removal, XML CDATA post-processing via unescape_feed_xml) using same-directory import. Images are proxied through wsrv.nl CDN (w=800, webp, q=75 start, decreasing to keep each image <=100 KB). Per-source SQLite state DBs live in code/output/<slug>.state.sqlite3 tracking processed articles. GitHub Actions workflow .github/workflows/refresh.yml runs every 10 minutes on a concurrency group, executes the 30 scripts in batches of 4 parallel workers (a single script's non-zero exit or timeout only logs a warning, it must not kill the whole round), and commits updated feeds/*.xml and feeds/*.md directly back to main. The feeds on main are regenerated outputs; do not hand-edit them. Content cleaning rules live only in code/feed_clean.py and must stay in sync across the generated scripts, code/clean_feeds.py (one-off migration tool that rewrites committed feeds) and the _gen.py TEMPLATE. XML output must NOT HTML-entity-escape article titles/descriptions/content: readable text wrapped in <![CDATA[...]]> instead (unescape_feed_xml)."
+    }
+  ],
+  "pages": [
+    {
+      "title": "Architecture Overview",
+      "purpose": "High-level architecture: generator (_gen.py TEMPLATE+CONFIGS) producing 30 per-source scripts, shared cleaning module feed_clean.py, feeds/ output artifacts, SQLite state, and the 10-minute GitHub Actions refresh loop that commits results back to main."
+    },
+    {
+      "title": "Source Script Generator",
+      "purpose": "Explain code/_gen.py: how the TEMPLATE string and CONFIGS list generate each code/<slug>.py, the @@SLUG@@ and other placeholder substitution, per-source fetch modes (sitemap, RSS feed, list page, hybrid, GraphQL, JSON API), and how to regenerate all scripts."
+    },
+    {
+      "title": "Content Cleaning Pipeline",
+      "purpose": "Document code/feed_clean.py in detail: junk/ad/keep classification rules (JUNK_TEXT, AD_TEXT, JUNK_IMG, AD_IMG per slug), clean_article_html, cross-article deduplication (crossdup_srcs, crossdup_texts, CROSSDUP_THRESHOLDS, TEXT_CROSSDUP_*), the ad-moved-to-end guarantee, and code/clean_feeds.py migration tool. Note the simplified/traditional Chinese character pitfall (内 vs 內) in BBC rules."
+    },
+    {
+      "title": "Feed Output Formats",
+      "purpose": "Explain the RSS 2.0 XML structure (CDATA-wrapped readable titles/descriptions/content:encoded via unescape_feed_xml, attribution footer before signature) and the Markdown digest format (feeds/<slug>.md), plus image CDN proxying through wsrv.nl with quality ladder and 100KB cap."
+    },
+    {
+      "title": "CI/CD Refresh Workflow",
+      "purpose": "Document .github/workflows/refresh.yml: 10-minute schedule, concurrency group rss-refresh, batch of 4 parallel scripts with timeout, the wait/rc handling that prevents one failed script from killing the round, and commit_and_push back to main including race handling."
+    },
+    {
+      "title": "State Management and Idempotency",
+      "purpose": "Explain per-source SQLite state DBs (code/output/<slug>.state.sqlite3), seen/processed article tracking, unseen-first prioritization, HTTP revalidation/caching, and why repeated runs produce identical feeds (idempotency) with no spurious commits."
+    }
+  ]
+}
