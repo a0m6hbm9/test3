@@ -4,8 +4,26 @@
 - 授權條款：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
 - 轉載條件：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 14:17 UTC
+- 最新文章時間：2026-12-05 15:52 UTC
 
+## [Man Utd v Coventry match delayed by fan protest](https://news.rthk.hk/rthk/en/component/k2/1880447-20261205.htm)
+
+Manchester United&#039;s Premier League match against Coventry on Saturday was delayed after United players and staff we...
+
+Man Utd v Coventry match delayed by fan protest
+
+2026-12-05 HKT 23:09
+
+![Coventry City fans wait outside the stadium before the match as kick off is delayed by protestors. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880447_1_L_20261205231000.jpg&q=75)
+
+Coventry City fans wait outside the stadium before the match as kick off is delayed by protestors. Photo: Reuters
+
+Manchester United's Premier League match against Coventry on Saturday was delayed after United players and staff were barricaded inside the club's training ground by angry supporters. United sit second bottom of the Premier League, having failed to win in their last 11 Premier League matches. Fan protests calling for a change of ownership at the 20-time English champions have escalated with the club at risk of being relegated for the first time since 1974. "Due to unforeseen circumstances, today's kick-off is delayed. Further updates will be provided as soon as possible," United said in a statement less than an hour ahead of the scheduled 1500GMT kick-off time (2300 Hong Kong time). New manager Mauricio Pochettino has lost all three of his league games in charge since replacing the sacked Michael Carrick last month. Pochettino was seen remonstrating with supporters at the gates of the club's Carrington training ground as twice his players and staff had to abort attempts to make their way to Old Trafford. United director of football Jason Wilcox and performance director Sam Erith left the club this week in the latest shake-up to try and turn around the club's fortunes. But it is more fundamental change at the top of the club that supporters are demanding. Despite fierce and persistent protests over two decades, the US-based Glazer family still hold a majority stake in the club, which Malcolm Glazer bought via a leveraged takeover in 2005, saddling United with huge debts. Any hopes that the arrival of British billionaire Jim Ratcliffe as a minority owner in 2024 would signal a new dawn have since faded. Ratcliffe, founder and chairman of industrial giant INEOS, has overseen cost-cutting measures, including widespread redundancies, and hiked up ticket prices, but the club's debt has still soared above £1.1 billion. United have not contended for the Premier League or Champions League since former manager Alex Ferguson retired in 2013. But their awful start to this season has hit a new low. Police and security personnel were in attendance at Carrington in a bid to end the impasse. "We are currently in attendance at #mufc training ground in Trafford, to assist security at the facility with an ongoing protest," Greater Manchester Police said in a statement. "Officers will be present to help facilitate the protection of the site, the right to peaceful protest, and the safety of those in the area." Coventry, who sit seven points ahead of United in the table, did arrive at Old Trafford as scheduled. (AFP)
+
+> 原文出處：[Man Utd v Coventry match delayed by fan protest](https://news.rthk.hk/rthk/en/component/k2/1880447-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+
+
+---
 ## [Marchand and Douglass shatter world records in Beijing](https://news.rthk.hk/rthk/en/component/k2/1880446-20261205.htm)
 
 French superstar L&eacute;on Marchand and US sensation Kate Douglass both set world records at the short-course world sw...
@@ -865,17 +883,3 @@ A Chinese University medical research team has found that a certain type of slee
 Edited by Tony Sabine
 
 > 原文出處：[Study links sleep disorder with neurodegeneration](https://news.rthk.hk/rthk/en/component/k2/1880214-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
-
-
----
-## [Interpol assembly closes in Hong Kong with action call](https://news.rthk.hk/rthk/en/component/k2/1880204-20261203.htm)
-
-Interpol assembly closes in Hong Kong with action call
-
-2026-12-03 HKT 17:44
-
-Chief Executive John Lee called for coordinated international action against cross-border crime as the 94th Interpol General Assembly closed on Thursday. Speaking as the four-day gathering ended, he said delegates had held intensive and productive dialogue on issues including digital threat strategies, global financial asset tracking, cyber syndicates, cross-border financial crime and the misuse of advanced technology. Lee said such threats transcend national borders and continued to harm societies. He argued that threats of such scale and sophistication cannot be tackled through isolated efforts alone, making Interpol’s networks and trusted channels of communication essential for coordinated global action. "Interpol's networks, its notices system and its trusted channels of communication allow law enforcement agencies across 196 member countries to act in concert," Lee said. "They enable members to share intelligence and coordinate cross-jurisdictional operations in real time, ensuring that a suspect pursued in one jurisdiction is not out of reach in another." Lee said the assembly had worked to turn shared challenges into coordinated plans, including reviewing measures to reinforce global security, advancing digital threat strategies, applying targeted tools such as the Silver Notice and welcoming new capacity-building avenues. He welcomed a training agreement for the Hong Kong International Academy of Policing to join the Interpol Global Academy Network. Under the "One Country, Two Systems" principle, Lee said Hong Kong took pride in its role as a "super-connector" and "super value-adder" in global law enforcement cooperation. He cited initiatives including the AI engine Rapid, the Frontier Plus anti-scam platform and the new Academy of Policing, saying Hong Kong was "fully committed to doing our part in the global fight against crime". He wished Qatar a successful general assembly in 2027.
-
-Edited by Tony Sabine
-
-> 原文出處：[Interpol assembly closes in Hong Kong with action call](https://news.rthk.hk/rthk/en/component/k2/1880204-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public

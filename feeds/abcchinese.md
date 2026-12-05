@@ -12,7 +12,7 @@
 
 本周，金正恩与习近平在中国举行会晤，这是这位朝鲜领导人首次对中国进行国事访问，两位领导人举行了约两个小时的会谈。这次会晤取得了什么成果？又将带来哪些变化？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fce379bb61ef1891f6ba31bfc05b0b0c2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2284%26cropW%3D4061%26xPos%3D0%26yPos%3D285%26width%3D862%26height%3D485&q=75)
+![两名身穿西装、打着领带的男子在仪仗队旁沿着红地毯行走。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fce379bb61ef1891f6ba31bfc05b0b0c2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2284%26cropW%3D4061%26xPos%3D0%26yPos%3D285%26width%3D862%26height%3D485&q=75)
 
 习近平在北京以高规格仪仗欢迎金正恩到访。 ( Reuters: Korean Central News Agency )
 
@@ -30,7 +30,7 @@
 
 专家表示，对于金正恩而言，本周为期两天的访华行程，部分目的在于平衡朝鲜与中俄之间的关系。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb5c44b481ed0b090ee2ed619e91ff869%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2070%26cropW%3D3105%26xPos%3D10%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Xi Jinping and Kim Jong Un walk together along a decorated red carpet.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb5c44b481ed0b090ee2ed619e91ff869%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2070%26cropW%3D3105%26xPos%3D10%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 习近平于2026年6月8日对朝鲜平壤进行国事访问，朝中社发布。 ( Reuters: Korean Central News Agency )
 
@@ -50,7 +50,7 @@
 
 近年来，平壤通过向俄罗斯提供士兵和武器支援俄乌战争，换取经济支持，因此与俄罗斯的关系愈发密切。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F531bc2f33a9c9700783e54d23af802e4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Four men walk down a pathway enclosed by a trellis with roses growing through the lattice](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F531bc2f33a9c9700783e54d23af802e4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 普京和金正恩在朝鲜平壤锦绣山迎宾馆。 ( Reuters: KCNA/File )
 
@@ -74,7 +74,7 @@
 
 “金正恩显然是在借此大力赞扬习近平主办习近平、特朗普和普京三方峰会这一举措，”黑斯廷斯教授说。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe33510f83015bab2a79683ad36b1f8a1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D916%26cropW%3D1374%26xPos%3D378%26yPos%3D114%26width%3D862%26height%3D575&q=75)
+![Two women and two men stand side by side on a red carpet in front of the Chinese and North Korean flags](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe33510f83015bab2a79683ad36b1f8a1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D916%26cropW%3D1374%26xPos%3D378%26yPos%3D114%26width%3D862%26height%3D575&q=75)
 
 中国国家主席习近平和夫人彭丽媛在国事访问期间欢迎朝鲜领导人金正恩及夫人李雪主。 ( CCTV via Reuters )
 
@@ -88,7 +88,7 @@
 
 他说，这反映出北京优先事项正在发生变化。当前，中国似乎将维持与平壤的密切政治关系置于推动朝鲜无核化之上。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F42f5e8327b7b711214ddb9e2bc1e8312%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2347%26cropW%3D3521%26xPos%3D12%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Military officials look at nuclear sub with red star on its front](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F42f5e8327b7b711214ddb9e2bc1e8312%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2347%26cropW%3D3521%26xPos%3D12%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 朝鲜领导人金正恩出席朝鲜一艘新型战术核攻击潜艇的下水仪式。 ( Reuters: KCNA news agency )
 
@@ -124,7 +124,7 @@
 
 黄仁勋重返英伟达，在中国大陆和台湾受到欢迎，而西方媒体则在继续调查美国芯片如何可能绕过出口管制，流入中国客户手中。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbc82f7c99e9ee685b0c004fae96816ff%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2801%26cropW%3D4979%26xPos%3D0%26yPos%3D259%26width%3D862%26height%3D485&q=75)
+![退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbc82f7c99e9ee685b0c004fae96816ff%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2801%26cropW%3D4979%26xPos%3D0%26yPos%3D259%26width%3D862%26height%3D485&q=75)
 
 退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。 ( Reuters: Chris Helgren )
 
@@ -146,7 +146,7 @@ Megaspeed是一家总部位于新加坡的云计算公司，也是英伟达丑�
 
 Megaspeed曾是英伟达的客户。英伟达是全球领先的美国科技公司，以设计和生产图形处理器（GPU）而闻名，其硬件和软件对人工智能发展至关重要。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d22ecce11fc1fdb6ce2477f335f7120%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
+![Two large silver cards inside a computer server with the brand Nvidia.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d22ecce11fc1fdb6ce2477f335f7120%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
 
 英伟达的芯片被广泛用于开发人工智能模型。 ( Reuters: Ann Wang )
 
@@ -162,7 +162,7 @@ Megaspeed曾是英伟达的客户。英伟达是全球领先的美国科技公�
 
 英国《金融时报》的 报道 指出，一个与黄乐有关联的复杂公司网络涉嫌协助走私英伟达芯片。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa807729c96957427c1e77cd254673d1b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Jensen Huang in a black leather jacket leaning over to speak with a man in a blue checked shirt, while sitting next to a woman.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa807729c96957427c1e77cd254673d1b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 据报道，黄乐在中国数据中心行业中被称为“黄仁勋的私人助理”。 ( Supplied: NetThunder/LinkedIn )
 
@@ -200,7 +200,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 尽管黄乐的名字在中国社交媒体上并未被屏蔽，但有关她涉嫌从事间谍活动的讨论却受到严格限制。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3e67ba83ed31d922b1c0ea4ef9911c54%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2024%26cropW%3D3036%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Jensen, white hair and glasses and Alice, in a yellow dress hold and look at each other in dark venue, surrounded by crowds.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3e67ba83ed31d922b1c0ea4ef9911c54%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2024%26cropW%3D3036%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 在中国受到严格审查的社交媒体上，讨论焦点集中在黄乐与黄仁勋的婚外情上。 ( Reuters: Ann Wang, file photo )
 
@@ -212,7 +212,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 截至周三一早，相关话题标签在微博上的阅读量超过三亿，讨论量超过10万。约300家新闻机构，包括官方媒体新华社和央视，都报道了此事。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffcbaf952a49fa0e14eb58b740294fddf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D540%26cropW%3D960%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![A composite image of screen grabs of social media posts.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffcbaf952a49fa0e14eb58b740294fddf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D540%26cropW%3D960%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 中国社交媒体上，关于黄仁勋与黄乐之间关系的讨论相当热烈。 ( RedNote and Douyin )
 
@@ -242,7 +242,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 习近平、特朗普与普京在深圳举行历史性峰会，随后发表了一份仅有五段话的《中俄美元首和平宣言》，提出国家官员享有豁免，国际刑事法院不得滥用管辖权。宣言没有提及俄乌战争，也没有提及美国与伊朗的冲突。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3606561ce952197a47a2115ff0b4df33%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2379%26cropW%3D4229%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![中美俄峰会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3606561ce952197a47a2115ff0b4df33%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2379%26cropW%3D4229%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 中国高度评价这次“和平峰会”，称其意义重大，影响深远，“是载入史册的标志性事件”。 ( Win McNamee/Pool via Reuters )
 
@@ -254,7 +254,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 会晤结束后，各方反应也迅速而分化。特朗普称会谈“大获成功”。普京一边炫耀外交收获，一边就克里米亚大桥再度遇袭发出强硬警告。欧洲盟友则忙于切割“雅尔塔”式的联想。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c3e074cc8db7355a022629e71f80cf2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Vladimir Putin, Xi Jinping and Donald Trump sit around a large table.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c3e074cc8db7355a022629e71f80cf2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 习近平主持三方峰会。 ( Sputnik: Vyacheslav Prokofyev via Reuters )
 
@@ -274,7 +274,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 他说习近平在“构想”上与他看法一致，“但与此同时，让一个人说‘我们有4000枚核武器，我们削减一半’，是很难做到的”。他表示会继续提这件事，“因为这件事应该做，但在心理上很难做到”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Facfe77eab015558f7c26716a40cec6fd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1799%26cropW%3D2698%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
+![习近平与特朗普](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Facfe77eab015558f7c26716a40cec6fd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1799%26cropW%3D2698%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
 
 特朗普在参加三方峰会之前与习近平举行了双边会晤。 ( Mark Schiefelbein/Pool via Reuters )
 
@@ -288,7 +288,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “美国根本不可能大规模的来降低点关税，”他说，“可能唯一能够达成一些协议的就是地区安全方面的。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2dd732581fb67bac1d5414d884aae7ae%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3328%26cropW%3D4992%26xPos%3D4%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![普京记者会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2dd732581fb67bac1d5414d884aae7ae%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3328%26cropW%3D4992%26xPos%3D4%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 普京称特朗普总统似乎真心致力于结束乌克兰战争。 ( Reuters: Maxim Shemetov/Pool )
 
@@ -316,7 +316,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 特朗普通过电话参加了会议。他对路透社说，自己传达的信息是：“普京总统想达成协议，他们想达成协议，每个人都想达成协议，那就达成协议吧。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9d8b0ec3d8b6f06dd65c813a01590695%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1889%26cropW%3D2834%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Donald Trump and Vladimir Putin shake hands.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9d8b0ec3d8b6f06dd65c813a01590695%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1889%26cropW%3D2834%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 特朗普称普京为他的“朋友”。 ( Reuters: Sputnik/Vyacheslav Prokofyev )
 
@@ -336,7 +336,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 不过他在会后对记者强调，欧洲必须被纳入和谈。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F110b42af1a018b233a7cccbcd15e512f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F110b42af1a018b233a7cccbcd15e512f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 习近平、特朗普和普京在举行三方会晤前合影。 ( Reuters: Win McNamee )
 
@@ -366,7 +366,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 阿尔巴尼斯警告，乌克兰和中东等地的冲突正在推高通胀，加重家庭预算压力，并表示欢迎三方会晤，希望取得“符合世界利益的积极成果”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9ac69164fceb37a8553c5614da8c4491%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D2%26width%3D862%26height%3D575&q=75)
+![澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9ac69164fceb37a8553c5614da8c4491%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D2%26width%3D862%26height%3D575&q=75)
 
 澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。 ( Lintao Zhang/Pool via Reuters )
 
@@ -400,7 +400,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 一名中国外卖骑手之死，在中文社交媒体上引发了一场争论：墨尔本是否配得上“全球最宜居城市之一”的美誉。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F347b245bfdc67ab5b45eeafcd443dfbc%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
+![一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F347b245bfdc67ab5b45eeafcd443dfbc%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
 
 一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。 ( ABC News: Jarrod Fankhauser )
 
@@ -418,7 +418,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 墨尔本并非第一次被称为“小哥谭”或“犯罪之都”。每当发生严重暴力袭击，这类说法常常会在社交媒体上再度浮现。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D683%26cropW%3D1024%26xPos%3D0%26yPos%3D43%26width%3D862%26height%3D575&q=75)
+![A memorial covered with bouquets of flowers, candles and handwritten messages.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D683%26cropW%3D1024%26xPos%3D0%26yPos%3D43%26width%3D862%26height%3D575&q=75)
 
 有的人将墨尔本称为“犯罪之都”。 ( ABC News: Jason Fang )
 
@@ -432,7 +432,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 他说，他把监控录像交给了警方，此后再无下文。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F997c7553923a285576093f9be23862bb%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D33%26width%3D862%26height%3D575&q=75)
+![A composite image showing damage to a fence and a broken copper pipe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F997c7553923a285576093f9be23862bb%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D33%26width%3D862%26height%3D575&q=75)
 
 杨先生位于Heidelberg West的投资房被人闯入，围栏遭到破坏，热水器的铜管零件被盗。 ( Supplied: Garrick Yang )
 
@@ -454,7 +454,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 他还说，这可能对人们是否选择在墨尔本居住、留学或投资产生相当大的影响，至少在未来一两年内如此。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2951c5a2db40db2d5136e4666b278f9e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1728%26cropW%3D2592%26xPos%3D0%26yPos%3D721%26width%3D862%26height%3D575&q=75)
+![A middle-aged man wearing glasses and a suit](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2951c5a2db40db2d5136e4666b278f9e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1728%26cropW%3D2592%26xPos%3D0%26yPos%3D721%26width%3D862%26height%3D575&q=75)
 
 黄松山教授表示，墨尔本的城市形象可能受损，影响有意前来求学、工作或移民的人士对这座城市的看法。 ( Supplied: Sam Huang )
 
@@ -482,7 +482,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 然而，墨尔本市政府2025–26年报显示，在接受调查的人中，夜间感到安全的女性只有34%、男性只有49%，上一年分别为35%和51%。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc903cb31b84a58a2d484033477704440%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2216%26cropW%3D3324%26xPos%3D0%26yPos%3D278%26width%3D862%26height%3D575&q=75)
+![A woman smiles as she stands on a city street.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc903cb31b84a58a2d484033477704440%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2216%26cropW%3D3324%26xPos%3D0%26yPos%3D278%26width%3D862%26height%3D575&q=75)
 
 郭绮雯博士表示，犯罪统计数据与民众实际感受到的安全感往往存在落差。 ( Supplied: Sharon Kwok )
 
@@ -508,7 +508,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 与许多中国零工经济从业者一样，自由摄影师阿梅未来可能无法依靠养老金退休。她经常四处奔波，收入并不稳定，负担不起每月一千多元人民币的费用买齐“社会保险”体系中的所有五项保险。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Faf878b1029cbb368396336a4dd40b9d0%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D231%26width%3D862%26height%3D485&q=75)
+![去年中国灵活就业人员数量已超过2亿人。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Faf878b1029cbb368396336a4dd40b9d0%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D231%26width%3D862%26height%3D485&q=75)
 
 去年中国灵活就业人员数量已超过2亿人。 ( AP:Andy Wong )
 
@@ -538,7 +538,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “除非有一些福利补贴的政策[缴纳完整保险费用]。”她说。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6f6aeee5a0e6eb044fe420878fba6db1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6f6aeee5a0e6eb044fe420878fba6db1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 不少人表示，自己承担不起全部社保费用。 ( AP: Mark Schiefelbein )
 
@@ -548,7 +548,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 官方媒体《中国青年报》今年早些时候发布的一项针对1400名平台劳动者的调查显示，在35岁以下受访者中，77%表示愿意自行缴费参加社会保险。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d8695434a6c4ff59e888031a6eb0b34%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![2026-10-19T024538Z_1010561471_RC2XMT9Z3E14_RTRMADP_3_CHINA-ECONOMY-HOUSEPRICES](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d8695434a6c4ff59e888031a6eb0b34%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 一些年轻人表示，退休年龄提高，使他们对缴纳养老保险是否划算产生了疑虑。 ( Reuters: Tingshu Wang )
 
@@ -590,7 +590,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 香港亲民主抗议运动中的部分参与者因身负刑事案底，在申请移居海外时遭遇签证困难，重建人生的道路困难重重。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fce6d6def17e0b77764402d613bcc5044%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1680%26cropW%3D2982%26xPos%3D0%26yPos%3D274%26width%3D862%26height%3D485&q=75)
+![许多因参与亲民主抗议活动而入狱的抗议者现已获释。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fce6d6def17e0b77764402d613bcc5044%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1680%26cropW%3D2982%26xPos%3D0%26yPos%3D274%26width%3D862%26height%3D485&q=75)
 
 许多因参与亲民主抗议活动而入狱的抗议者现已获释。 ( ABC News: Brant Cumming )
 
@@ -630,7 +630,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 如果申请人有着“重大刑事记录”，包括被判处12个月或以上监禁，就可能无法通过审查。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F727e2763c379bba98559b85f8a029dc7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2901%26cropW%3D4351%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![a protester wearing a gas mask running away from police](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F727e2763c379bba98559b85f8a029dc7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2901%26cropW%3D4351%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 香港警方表示，自2019年以来，已有超过一万人因与这些街头抗议活动有关而遭拘捕。 ( Reuters: Tyrone Siu )
 
@@ -644,7 +644,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 不过，该部门没有回应有关Kris个案的提问。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee67f3a80893ec3e9f07472e3b403eb7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D893%26cropW%3D1340%26xPos%3D15%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![a man in suit facing camera](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee67f3a80893ec3e9f07472e3b403eb7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D893%26cropW%3D1340%26xPos%3D15%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 沃德洛律师认为，大部分这类香港申请人不会对澳大利亚社会构成威胁。 ( Supplied )
 
@@ -660,7 +660,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 今年2月，澳大利亚国际人权事务特使马克·德赖弗斯（Mark Dreyfus）在联合国人权理事会上重申了这些关切。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F95e3904ad28711be44d4b19e09668d2e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
+![tourists facing HK skyline from a mountain top viewing deck](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F95e3904ad28711be44d4b19e09668d2e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
 
 2019年和2020年，香港爆发了多轮街头抗议活动；这些抗议最初源于对一项拟议引渡法案的反对。 ( Reuters: Tyrone Siu )
 
@@ -686,7 +686,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 法国球星基利安·姆巴佩就一段涉及“毛泽东梗图”的旧采访公开道歉，称自己的言论“不妥”，并承认伤害了中国及世界各地华人社区的许多人。此前中国多家企业宣布终止与他的合作，中国央视已暂停转播西甲赛事以及涉及姆巴佩的所有比赛和其代言广告的播出。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F012c9debc6f7e65dcee3d8ed564e2a23%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2029%26cropW%3D3044%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![这场风波恰逢金球奖颁奖典礼在伦敦举行。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F012c9debc6f7e65dcee3d8ed564e2a23%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2029%26cropW%3D3044%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 这场风波恰逢金球奖颁奖典礼在伦敦举行。 ( Reuters: Juan Medina )
 
@@ -698,7 +698,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 片段中出现一张图片显示，姆巴佩的头像被合成到似乎是中华人民共和国开国领袖毛泽东的身体上。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbd2f7752adb9ebe7b3bad835bea125a9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D468%26cropW%3D702%26xPos%3D0%26yPos%3D14%26width%3D862%26height%3D575&q=75)
+![姆巴佩在视频片段中说，他“经常和网上的朋友们用这个表情包”。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbd2f7752adb9ebe7b3bad835bea125a9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D468%26cropW%3D702%26xPos%3D0%26yPos%3D14%26width%3D862%26height%3D575&q=75)
 
 姆巴佩在视频片段中说，他“经常和网上的朋友们用这个表情包”。 ( Supplied: Reddit )
 
@@ -728,7 +728,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 一名网民写道：“[他]到底说啥了？热搜上全是解约，搜不到一个他说了什么。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F38e9e5c7446b3daac0c54f0f012ff7a3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D540%26cropW%3D810%26xPos%3D0%26yPos%3D188%26width%3D862%26height%3D575&q=75)
+![A white plastic bottle with a label featuring a portrait of a man.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F38e9e5c7446b3daac0c54f0f012ff7a3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D540%26cropW%3D810%26xPos%3D0%26yPos%3D188%26width%3D862%26height%3D575&q=75)
 
 东鹏饮料称，已终止与基利安·姆巴佩的合作。 ( Weibo: Yi Cheng Feng Xu )
 
@@ -738,7 +738,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 懂球帝在声明中说：“近日，效力于皇家马德里的法国球员姆巴佩在接受采访时发表涉中国的不当言论。由于他的发言涉及对中国和中国人民的伤害，我们不能进行翻译。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff3fe30ca6342a4085ccedd5847ed4897%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A portrait of Chairman Mao with masked people in the foreground](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff3fe30ca6342a4085ccedd5847ed4897%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 在中国，拿国家领导人开玩笑通常被视为禁忌。 ( Reuters: Tingshu Wang )
 
@@ -748,7 +748,7 @@ ABC查看了多个中国社交媒体平台，均找不到该采访的原始视�
 
 YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助VPN才能访问这些平台上的内容。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1311dced3ee3aa2bc6aaf8c7cd15e6e6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D960%26cropW%3D720%26xPos%3D0%26yPos%3D11%26width%3D862%26height%3D1149&q=75)
+![A poster with a portrait of a footballer](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1311dced3ee3aa2bc6aaf8c7cd15e6e6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D960%26cropW%3D720%26xPos%3D0%26yPos%3D11%26width%3D862%26height%3D1149&q=75)
 
 至少三家中国企业已终止与姆巴佩的合作。 ( Weibo: Mengniu )
 
@@ -776,7 +776,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 澳洲独立议员海伦·海恩斯在办公室外被汽车撞倒，目前已失去双腿，仍情况危急。一名43岁男子被控三项罪名，警方称这是一起有针对性的袭击，动机尚不明确。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F34001583035a380e5e9db4ce543ce645%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3004%26cropW%3D5340%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D485&q=75)
+![10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F34001583035a380e5e9db4ce543ce645%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3004%26cropW%3D5340%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D485&q=75)
 
 10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。 ( ABC News: Matt Roberts )
 
@@ -792,7 +792,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 这起袭击在全国引发广泛震惊。海恩斯在旺加拉塔的办公室外，不断有人前来献花，当地居民和外地访客都难掩悲痛。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F13809ebeeb07d134fa9be8372f25552c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D208%26width%3D862%26height%3D575&q=75)
+![Flowers outside Helen Haines's electorate office](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F13809ebeeb07d134fa9be8372f25552c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D208%26width%3D862%26height%3D575&q=75)
 
 海伦·海恩斯的选区办公室已成为社区民众表达声援的聚集地。 ( ABC News: Dallas Freedman )
 
@@ -812,7 +812,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 此案由维州警方牵头，联合反恐小组提供支援，成员包括维州警方、联邦警察和澳大利亚安全情报局（ASIO）。ASIO局长伯吉斯（Mike Burgess）当时说，维州警方正在查明袭击动机，包括是否出于政治动机。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa76edc00d36cfae6df3a2cfab2c96474%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1613%26cropW%3D2420%26xPos%3D0%26yPos%3D101%26width%3D862%26height%3D575&q=75)
+![围着警戒带的办公室](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa76edc00d36cfae6df3a2cfab2c96474%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1613%26cropW%3D2420%26xPos%3D0%26yPos%3D101%26width%3D862%26height%3D575&q=75)
 
 案发地点在海伦·海恩斯议员的办公室外。 ( ABC News: Annie Brown )
 
@@ -822,7 +822,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 纽金特的一名邻居对ABC说，附近居民此前多次报警，担心他的心理健康。有消息人士向ABC确认，纽金特在羁押期间已接受心理健康评估。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F901f96e9ee9024d18a844cdf7c52259e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D683%26cropW%3D1024%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![身穿跑步服的老年欧裔女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F901f96e9ee9024d18a844cdf7c52259e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D683%26cropW%3D1024%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 65岁的海伦·海恩斯热爱跑步等健身运动。 ( Supplied: Jaime Chubb )
 
@@ -836,7 +836,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 她在首次国会演讲中就主张设立强有力的联邦廉政机构。她提出的模式草案，被认为是2023年成立的国家反腐败委员会（NACC）的重要基础，她后来出任监督该机构的议会联合委员会副主席。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fef1461088a33ecd8cae849f294a6c547%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![年轻女子在摆放鲜花](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fef1461088a33ecd8cae849f294a6c547%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 海伦·海恩斯遇袭后，民众在事发现场摆上鲜花表示慰问和支持。
 
@@ -874,7 +874,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 澳大利亚贸易救济委员会发布初裁报告，认定中国进口铝制门窗存在倾销行为，宣布自10月15日起，对中国铝制门窗征收最高73.3%的临时保证金。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2675f33c694bfa27900093f17377c593%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3375%26cropW%3D6000%26xPos%3D0%26yPos%3D625%26width%3D862%26height%3D485&q=75)
+![一扇铝制门窗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2675f33c694bfa27900093f17377c593%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3375%26cropW%3D6000%26xPos%3D0%26yPos%3D625%26width%3D862%26height%3D485&q=75)
 
 委员会专员提出建议工业与创新部长对中国铝制门窗征收反倾销税。 ( ABC News: Will Hunter )
 
@@ -910,7 +910,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 这些保证金用于确保进口商能够支付未来可能需要缴纳的反倾销和反补贴税。是否最终征税，将由澳大利亚工业与创新部长作出决定。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa5d1999f8935c743bdb0a4ee444a8330%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D724%26cropW%3D1086%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Housing construction](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa5d1999f8935c743bdb0a4ee444a8330%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D724%26cropW%3D1086%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 专家表示，征收临时保证金可能推高铝制门窗价格。 ( ABC News: John Gunn )
 
@@ -956,7 +956,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 中国为AI数字人发放身份证，旨在追究相关企业的责任，确保国家监管延伸至虚拟世界。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F71a5f1adadca16fa45d9b395a3b04282%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![中国给AI数字人颁发了首批官方身份证。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F71a5f1adadca16fa45d9b395a3b04282%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 中国给AI数字人颁发了首批官方身份证。 ( Douyin: Yuri )
 
@@ -972,7 +972,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 在北京经济技术开发区的试点项目中，她也成为全国第一个拥有“数字艺人卡”的AI偶像。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9314ea168d921b7846c97649fd3310eb%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3180%26cropW%3D4770%26xPos%3D230%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9314ea168d921b7846c97649fd3310eb%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3180%26cropW%3D4770%26xPos%3D230%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 Yuri是中国第一个获得“数字艺人卡”的AI偶像。 ( AFP: CFoto )
 
@@ -984,7 +984,7 @@ Yuri是中国第一个获得“数字艺人卡”的AI偶像。 ( AFP: CFoto )
 
 支持者认为，这项举措有助于保护知识产权、遏制网络诈骗；但批评者认为，它加强了中国对于在虚拟空间开展的活动的监管。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F405ce1b7161fa31bc59b5380f2a3e76c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D409%26cropW%3D613%26xPos%3D201%26yPos%3D48%26width%3D862%26height%3D575&q=75)
+![A man poses for a photo with an AI-generated woman with pink hair](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F405ce1b7161fa31bc59b5380f2a3e76c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D409%26cropW%3D613%26xPos%3D201%26yPos%3D48%26width%3D862%26height%3D575&q=75)
 
 在中国，超过100万家公司和数字人紧密相关。 ( Supplied: Johnsmith.ai )
 
@@ -1002,7 +1002,7 @@ Yuri在中国社交媒体有10万左右粉丝，她是中国目前最受欢迎�
 
 根据《中国数字人影响力指数报告》，其他数字人网红的声音或面部形象大多取材于真人。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9860808511d573392602f419e704a4f6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Screenshots of an AI digital human's social media pages](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9860808511d573392602f419e704a4f6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 Yuri在中国社交媒体平台拥有超过10万名粉丝。 ( Supplied: Douyin, Bilibili )
 
@@ -1022,7 +1022,7 @@ AI数字人在中国蓬勃发展的直播行业迅速走红，因为他们能够
 
 此前，一位AI演员代言隐形眼镜的广告被下架，因为网友质疑她如何能在视频中声称隐形眼镜戴起来很“舒服”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5ef655524d2cb0ba59150ac369ccb7d4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D59%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Screenshots of advertisement featuring an AI digital human](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5ef655524d2cb0ba59150ac369ccb7d4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D59%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: Lan Jing Xin Wen )
 
@@ -1058,7 +1058,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 随着禁止持有和存放无人机的规定即将生效，北京市民正纷纷低价出售或把他们的无人机寄出或移出北京。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdf6b41e430791c1c3a9f2a464e4bdf37%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2785%26cropW%3D4951%26xPos%3D49%26yPos%3D450%26width%3D862%26height%3D485&q=75)
+![当局要求市民将无人机移出北京或处理掉。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdf6b41e430791c1c3a9f2a464e4bdf37%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2785%26cropW%3D4951%26xPos%3D49%26yPos%3D450%26width%3D862%26height%3D485&q=75)
 
 当局要求市民将无人机移出北京或处理掉。 ( AFP: Pedro Pardo )
 
@@ -1078,7 +1078,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 “如果他给了我，我也可以继续玩，或者给我孩子玩，还能继续发挥一些作用，但是卖掉了就彻底没有了。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c9ab0142d37dd3273ba980a593bed08%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D683%26cropW%3D1024%26xPos%3D0%26yPos%3D64%26width%3D862%26height%3D575&q=75)
+![A white DJI consumer drone.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c9ab0142d37dd3273ba980a593bed08%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D683%26cropW%3D1024%26xPos%3D0%26yPos%3D64%26width%3D862%26height%3D575&q=75)
 
 张先生已将自己的无人机送到天津父母家中。 ( Supplied: Matthew Zhang )
 
@@ -1094,7 +1094,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 北京市政府9月宣布持有禁令时表示，此举旨在“切实筑牢首都安全防线”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9509b46a4f24cee99b028e4ff88cf8ea%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D63%26width%3D862%26height%3D575&q=75)
+![A composite of three screenshots from Taobao showing a notice that the product category is restricted for sale in Beijing.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9509b46a4f24cee99b028e4ff88cf8ea%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D63%26width%3D862%26height%3D575&q=75)
 
 淘宝已禁止向收货地址在北京的用户销售电动飞行产品，包括电动纸飞机。 ( Supplied: Taobao )
 
@@ -1110,7 +1110,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 舒博士说，6月的小型飞机撞楼事件发生后，北京当局可能决定消除潜在风险，包括禁止持有无人机。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5d563eb587ff93ecb225d96329c66cd2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A woman walks past a drone store.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5d563eb587ff93ecb225d96329c66cd2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 大疆是全球最大的消费级无人机制造商。 ( Reuters: Carlos Garcia Rawlins )
 
@@ -1120,7 +1120,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 无人机也是中国低空经济的主力，用于快递、农业、旅游和应急救援等。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F675276519d4d6698f82023e7e9b476b9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A drone carries cargo overhead at a landslide-hit area.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F675276519d4d6698f82023e7e9b476b9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 无人机正越来越多地应用于救灾行动，包括今年8月西藏吉隆县发生泥石流后的救援工作。 ( Jiang Fan/Xinhua via AP )
 
@@ -1132,7 +1132,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 她特别提到，就在北京宣布无人机持有禁令的前几天，上海刚推出一条无人机专属配送航线，从一家快餐店向一个游客众多的滨江公园送餐。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2a15a9bd1f9cd14aeccc90e2321a4c12%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A drone delivers a parcel to a park.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2a15a9bd1f9cd14aeccc90e2321a4c12%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 在深圳，一架无人机将网购商品送到一个公园的投递点。 ( AP: Ng Han Guan )
 
@@ -1152,7 +1152,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 今年，中国为期三天的中秋节假期与10月1日至7日的“黄金周”加起来，意味着人们可以获得13天的连休。数据显示从中国飞往澳大利亚的机票预订量有所增加。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F26f0d1c5ca94306d1b5aba25e558e596%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D608%26cropW%3D1080%26xPos%3D0%26yPos%3D113%26width%3D862%26height%3D485&q=75)
+![两个人躺在沙滩上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F26f0d1c5ca94306d1b5aba25e558e596%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D608%26cropW%3D1080%26xPos%3D0%26yPos%3D113%26width%3D862%26height%3D485&q=75)
 
 常菲和丈夫在圣灵群岛。 ( Supplied by Fei Chang )
 
@@ -1164,7 +1164,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 今年，为期三天的中秋节假期与10月1日至7日的“黄金周”加起来，意味着人们可以获得13天的连休。这个假期于本周三结束
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2d601db66cc7f9fc06ea5fd43dc79d1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![couple on a beach](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2d601db66cc7f9fc06ea5fd43dc79d1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 常女士和丈夫在悉尼海滩度假。 ( Supplied: Fei Chang )
 
@@ -1178,7 +1178,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 墨尔本旅行社“长城旅行社”的老板张澄（音）告诉澳大利亚广播公司（ABC），过去一周她的预订量增长很多。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4add3bc8ab70a5c05fd0088a1ebf5e06%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1035%26cropW%3D1553%26xPos%3D94%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![circular bay view](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4add3bc8ab70a5c05fd0088a1ebf5e06%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1035%26cropW%3D1553%26xPos%3D94%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 赴澳中国游客人数尚未恢复到新冠疫情前的峰值水平。 ( Supplied: Fei Chang )
 
@@ -1188,7 +1188,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 本周，张女士带着一群说中文的游客前往堪培拉，参观南半球规模最大的花展之一。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2275777653e9518a2efeac5b63453692%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2893%26cropW%3D4339%26xPos%3D0%26yPos%3D63%26width%3D862%26height%3D575&q=75)
+![a Chinese tourist taking a self by using the Opera House as a background](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2275777653e9518a2efeac5b63453692%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2893%26cropW%3D4339%26xPos%3D0%26yPos%3D63%26width%3D862%26height%3D575&q=75)
 
 常女士说她很惊讶看到这么多华人游客。 ( Reuters: David Gray, file )
 
@@ -1220,7 +1220,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 时隔近30年，台湾终于再次迎来了西方制造的新锐战机F-16V Block 70。预计订购的战机全部交付使用后，台湾空军将拥有亚洲最庞大的F-16V战机部队。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9399d2c4cdfd8942ea39fae48f2a3047%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2531%26cropW%3D4500%26xPos%3D0%26yPos%3D234%26width%3D862%26height%3D485&q=75)
+![F-16V Block 70战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9399d2c4cdfd8942ea39fae48f2a3047%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2531%26cropW%3D4500%26xPos%3D0%26yPos%3D234%26width%3D862%26height%3D485&q=75)
 
 这次飞抵台湾的是F-16V Block 70战机，性能优于台湾此前装备的升级版F-16V Block 20。 ( REUTERS/Ann Wang )
 
@@ -1232,7 +1232,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 目前，台湾空军拥有139架由F-16 A/B升级改造的F-16V Block 20，待66架Block 70型号服役后，台湾将拥有总计205架F-16V战斗机。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff1ec8b9710a654c8dcbcb45e3d33d491%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3000%26cropW%3D4500%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![F-16V Block 70 战斗机机身上显眼的保形油箱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff1ec8b9710a654c8dcbcb45e3d33d491%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3000%26cropW%3D4500%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 机身上显眼的保形油箱是F-16V Block 70最显眼的外部特征。 ( REUTERS/Ann Wang )
 
@@ -1258,7 +1258,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 台湾空军目前还有一部分自主研发的经国号战机。陈国铭认为，大量装备F-16V后，本土研发的战机可以作为试验平台，用来投放台湾中科院研发的各种导弹。如果未来战争爆发，F-16会担任空防主力，经国号或许只担负对地投掷炸弹的任务。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F53ed59b9ea15932c416d37a7cb54e09b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1988%26cropW%3D2991%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![深灰色的J-20战斗机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F53ed59b9ea15932c416d37a7cb54e09b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1988%26cropW%3D2991%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 中国空军的“王海大队”多次利用歼-20“威龙”隐身战机去台海地区执行任务。 ( Reuters: via China Daily )
 
@@ -1278,7 +1278,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 他指出，这涉及座舱比问题，即战机的数量多于飞行员的数量。数年后，之前幻影战机和经国号战机的飞行员可能由于任务或职业生涯规划的关系改飞F-16。但是，要换飞F-16的飞行员并不是立即就可以上岗，有些人可能无法通过转换训练。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fac8a686f4cdb112738a829dfa6a6d791%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![taiwan pilot](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fac8a686f4cdb112738a829dfa6a6d791%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 陈国铭指出，接收新型战机后，最重要的是要拥有符合条件的足够数量飞行员。 ( REUTERS/Ann Wang )
 
@@ -1298,7 +1298,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 两国领导人及其夫人出席了国宴。除了美中两国政府官员，来自美国的科技、金融等企业首席执行官云集，包括扎克伯格、库克、马斯克、黄仁勋等，然而中方商界没有一个人出席。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F49bddd3b3f89cae9e4ceb12728f5d088%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3160%26cropW%3D4740%26xPos%3D130%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![two men in formal black suits, one with crossed arms chat at a dinner.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F49bddd3b3f89cae9e4ceb12728f5d088%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3160%26cropW%3D4740%26xPos%3D130%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 奥特曼与扎克伯格交谈。 ( Reuters: Evelyn Hockstein )
 
@@ -1306,7 +1306,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 支持和反对中国共产党的两派抗议者聚集在现场，但警方将双方隔离开来。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbd56e94a99d73ff7fbd1b72ea4519bd0%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![抗议与支持](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbd56e94a99d73ff7fbd1b72ea4519bd0%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 支持和反对中国共产党的示威者在华盛顿街道两侧集会，警方将两个阵营分隔开。 ( Reuters: Nathan Howard )
 
@@ -1318,7 +1318,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 他说：“中美两个大国肩负着促进人类发展进步的历史重任”，并呼吁“走出一条两个大国的正确相处之道”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F01340c839f55e3c328235ea7d51e4f67%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Donald Trump in a black tuxedo gestures to a statue of an eagle on a podium.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F01340c839f55e3c328235ea7d51e4f67%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 特朗普说，这座雕塑体现了“美国自由翱翔的精神”。 ( Reuters: Evelyn Hockstein )
 
@@ -1356,7 +1356,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 他还宣布，未来五年中方将邀请10万名美国青少年来华交流学习。他还表示，再过几天，大熊猫“平平”、“福双”就会落户亚特兰大动物园，同美国人民见面。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1e9d7071aafc4c618f38fb31f8506abd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D33%26width%3D862%26height%3D575&q=75)
+![两只大熊猫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1e9d7071aafc4c618f38fb31f8506abd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D33%26width%3D862%26height%3D575&q=75)
 
 大熊猫“福双”（左，雌性）和“平平”（右，雄性）。 ( 微博：新华社 )
 
@@ -1394,7 +1394,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 但在整个亚太地区，尽管心存疑虑，许多人仍在持续使用人工智能，而各国也在以各自的方式应对其带来的风险。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa644ee1aef3e0a851a7dfccccc3232a9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D452%26cropW%3D678%26xPos%3D10%26yPos%3D12%26width%3D862%26height%3D575&q=40)
+![A video loop of an email being written with typos in it.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa644ee1aef3e0a851a7dfccccc3232a9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D452%26cropW%3D678%26xPos%3D10%26yPos%3D12%26width%3D862%26height%3D575&q=40)
 
 如今，伊莎贝尔·奥尔（Isabel Oar）发现，当自己在邮件里发现语法错误时，竟会松一口气。
 
@@ -1406,7 +1406,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 伊莎贝尔曾是OpenAI旗下ChatGPT的积极用户，用它来编程和处理其他任务。但和她认识的许多“早期尝鲜者”一样，她最近开始减少使用。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F11bdaec1a41fe075e59e6adcb454ec06%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D960%26cropW%3D1440%26xPos%3D0%26yPos%3D526%26width%3D862%26height%3D575&q=75)
+![A woman in a blue and white check dress wearing a silver necklace.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F11bdaec1a41fe075e59e6adcb454ec06%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D960%26cropW%3D1440%26xPos%3D0%26yPos%3D526%26width%3D862%26height%3D575&q=75)
 
 首先，在看到AI在回答和编程中出错之后，她对AI的信任度有所下降。
 
@@ -1448,19 +1448,19 @@ ABC此次征集提问的是：AI如何改变了你的生活？以下是部分受
 
 吉莱斯皮教授表示，澳大利亚人对AI风险的担忧程度其实并不比其他国家的人更高，他们只是远没有那么容易看到AI带来的好处。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe7d22df681bf2fa3e98d736560c5db48%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A map of the world with the ocean in white and land in grey. Text says "I do not always trust AI tools, but I use them anyway".](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe7d22df681bf2fa3e98d736560c5db48%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 另一项调查显示，该地区的人们即便并不完全信任AI，也依然在使用它。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fad9e9ea5c4d8ef5c8d399275abb2c4f1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A world map highlighting China with 79 per cent, Indonesia 76 per cent and Malaysia 72 per cent.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fad9e9ea5c4d8ef5c8d399275abb2c4f1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 市场研究公司益普索（Ipsos）的一项在线调查显示，在这一指标上中国、印度尼西亚和马来西亚的比例最高。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8b4834d801bf84a5941bceeff2d4338c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A world map highlighting Japan on 55 per cent, New Zealand 59 per cent and Australia 52 per cent.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8b4834d801bf84a5941bceeff2d4338c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 在澳大利亚、新西兰和日本，超过半数的人也持相同看法。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F31de1093cf02d40eb414fd743007bee6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A map of the world with China, India and Indonesia in blue, Australia and New Zealand in red. Text says "Nervous or excited?".](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F31de1093cf02d40eb414fd743007bee6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 同一份报告的数据还显示，与澳大利亚和新西兰相比，中国、韩国和印度尼西亚的民众对AI产品和服务表现出更高的兴奋度，而澳新两国民众则更显紧张。
 
@@ -1474,7 +1474,7 @@ ABC此次征集提问的是：AI如何改变了你的生活？以下是部分受
 
 她认为，由于AI存在的错误、验证其回答的困难，以及AI公司背后的逐利动机，这项技术从根本上就是不可信的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc883215ad4ce9ea6b97fd14fd4a13164%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1824%26cropW%3D2736%26xPos%3D0%26yPos%3D945%26width%3D862%26height%3D575&q=75)
+![A woman with dark brown hair, glasses and a brown jacket in front a building with a classical-style pillar.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc883215ad4ce9ea6b97fd14fd4a13164%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1824%26cropW%3D2736%26xPos%3D0%26yPos%3D945%26width%3D862%26height%3D575&q=75)
 
 她说，虽然她相信AI在编程等任务上可能有用，但对于她自己的工作——包括写邮件——它并没有带来任何好处。
 
@@ -1488,7 +1488,7 @@ ABC此次征集提问的是：AI如何改变了你的生活？以下是部分受
 
 加布里埃尔希望，提供免费生成式AI程序的公司能事先清楚说明，他们将如何使用所收集到的信息。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe553a0667655224865394346f725c58b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A food rating-style label on a white and black coloured robot giving it two stars on a privacy rating.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe553a0667655224865394346f725c58b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 “就像我们对酒类、食品成分有标签要求一样……这些公司也需要在数据使用方式上做到非常、非常公开和透明。”
 
@@ -1504,7 +1504,7 @@ ABC此次征集提问的是：AI如何改变了你的生活？以下是部分受
 
 她说：“只有大约一半的人表示，他们对政府、大型科技公司或商业机构能以符合公共利益的方式开发和使用AI抱有信心。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff0b59e33ced2f7540e4bfb2c70c25af3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1667%26cropW%3D2500%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A man in a blue jacket and collared shirt sits at a table with a Go board and pieces of black and ivory white.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff0b59e33ced2f7540e4bfb2c70c25af3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1667%26cropW%3D2500%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 在澳大利亚等西方国家，2022年ChatGPT的发布被普遍视为引发公众广泛讨论AI潜在危害与益处的开端事件。
 
@@ -1518,13 +1518,13 @@ ABC此次征集提问的是：AI如何改变了你的生活？以下是部分受
 
 他说，中国并没有依赖单一、包罗万象的AI法律，而是构建了一套“分层监管框架”，将网络安全、数据安全和个人信息保护等一般性法律，与专门针对AI的法规结合起来。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9314ea168d921b7846c97649fd3310eb%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3180%26cropW%3D4770%26xPos%3D230%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9314ea168d921b7846c97649fd3310eb%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3180%26cropW%3D4770%26xPos%3D230%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d4006e978ad4148938398cc0229dcfd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D15%26width%3D862%26height%3D575&q=75)
+![A man in a dark suit and red tie walks past rows of clapping officials.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d4006e978ad4148938398cc0229dcfd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D15%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fac2b2c71a1b9d8522c506d7832290455%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2000%26cropW%3D3000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A phone with a purple logo on its screen saying "Qwen", in front of an orange background saying "Alibaba.com".](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fac2b2c71a1b9d8522c506d7832290455%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2000%26cropW%3D3000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd52624304233a547b72b0e633d7d7234%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2959%26cropW%3D4438%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A smartphone screen showing apps including for Kimi and Deepseek.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd52624304233a547b72b0e633d7d7234%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2959%26cropW%3D4438%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 其中包括将于7月生效的《人工智能拟人化互动服务管理暂行办法》，该办法针对的是AI智能体模拟人类互动与情感关系所带来的风险。
 
@@ -1538,7 +1538,7 @@ ABC此次征集提问的是：AI如何改变了你的生活？以下是部分受
 
 李教授说：“新加坡没有推出限制性强、包罗万象的立法……而是依靠自愿或自我监管框架，其重点是更新现有法律（而非推出全新立法），并提供技术测试工具与指南。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6fd01039609e48028a64026d779ba10e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2688%26cropW%3D4032%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=35)
+![A large building with grey and red cladding on a tree-lined street.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6fd01039609e48028a64026d779ba10e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2688%26cropW%3D4032%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=35)
 
 一位澳大利亚政府官员将“信任”称为决定该国AI产业能否蓬勃发展、还是陷入停滞的单一关键因素——其影响力甚至超过芯片、资本或能源。
 
@@ -1548,7 +1548,7 @@ ABC此次征集提问的是：AI如何改变了你的生活？以下是部分受
 
 “在我们能够令人信服地回答这个问题之前，怀疑并非不理性。这是人们的合理反应——他们怀疑，自己被要求承担风险，而收益却被别人尽数收入囊中。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F47771e355dd84ba74353b11ce1b557e5%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D4220%26xPos%3D670%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A man in glasses, a suit and tie in front of a painting of blossoming yellow wattle.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F47771e355dd84ba74353b11ce1b557e5%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D4220%26xPos%3D670%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 澳大利亚政府希望通过应对AI风险的改革来重建公众信任。
 
@@ -1562,9 +1562,9 @@ ABC此次征集提问的是：AI如何改变了你的生活？以下是部分受
 
 这是对当地社区日益强烈的反对数据中心情绪的回应，而这种情绪在ABC近期征集活动的受访反馈中也有所体现
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9d1872a63ef8ef0f033003dfbf69fccd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A building with a facade of black cladding and dark glass windows, and a sign saying "NextDC".](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9d1872a63ef8ef0f033003dfbf69fccd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fad0afb96c71bd91674866c26c0254856%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A sign outside a house saying "No Goodman Data Centre".](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fad0afb96c71bd91674866c26c0254856%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 西悉尼大学研究数字技术文化与社会影响的学者杰拉德·戈金（Gerard Goggin）教授说，公众对数据中心的关注，推动了澳大利亚在AI监管方式上的转变。
 
@@ -1604,7 +1604,7 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 在亚太地区，对不同层级生态元素的控制正重塑着权力平衡，并将盟友与对手绑定在错综复杂的相互依赖关系之中。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd26b3190de58449e27e4d15268b8fa6f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D225%26cropW%3D338%26xPos%3D31%26yPos%3D0%26width%3D862%26height%3D575&q=15)
+![A rotating image of an AI chip.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd26b3190de58449e27e4d15268b8fa6f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D225%26cropW%3D338%26xPos%3D31%26yPos%3D0%26width%3D862%26height%3D575&q=15)
 
 正是这样的芯片，为我们每天使用的设备和平台提供算力支撑：从 ChatGPT、谷歌的个性化推荐，到自动泊车辅助系统和智能手机摄像头。
 
@@ -1614,7 +1614,7 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 芯片的重要性在短时间内急剧上升，将原本小众的技术制造企业直接推上了外交政策与国家安全的前沿。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcfc3365da58a8c6863a65a69053db91b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3240%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A graphic image of ChatGPT's logo.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcfc3365da58a8c6863a65a69053db91b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3240%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 然而，芯片仅仅是庞大机器中的一个零部件；离开这台机器，芯片实际上毫无用处。
 
@@ -1626,7 +1626,7 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 事实上，关键能力散布于全球各地，却又高度集中在少数几个地方。这迫使盟友与对手不得不陷入相互依赖。专家表示，这种动态既限制了任何一个国家在AI竞赛中迅速起到主导作用的能力，同时也推高了发生冲突的代价。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6ec27967b037f99c30ccb7a5a9ba35c4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3240%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![亚太地区的图形，顶部列出了人工智能层芯片、数据、能源、模型和应用。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6ec27967b037f99c30ccb7a5a9ba35c4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3240%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 “用户界面——ChatGPT、Claude——其实只是冰山一角，”AI政治经济学专家罗宾·克林格勒-维德拉（Robyn Klingler-Vidra）说。她最近撰写了一份关于亚洲主要AI参与者的 报告 。
 
@@ -1640,11 +1640,11 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 物理技术栈的核心是芯片，其重要性无须赘述：当你向谷歌发出指令或询问AI问题时，正是背后的芯片在进行计算。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F27d0727f803f26de3cd546840fa48bab%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D150%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Close-up rendering of an NVIDIA Blackwell AI processor, a large chip surrounded by gold and black rectangular memory components.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F27d0727f803f26de3cd546840fa48bab%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D150%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5811b2baa40f33099bc2cfab890dd0bf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D150%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A computing board containing two Blackwell AI processors and a Grace CPU, surrounded by components and connectors.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5811b2baa40f33099bc2cfab890dd0bf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D150%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcefa4d0084b51952de83ee664724a494%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D680%26cropW%3D1020%26xPos%3D130%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A row of large black NVIDIA server racks connected by coloured cables.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcefa4d0084b51952de83ee664724a494%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D680%26cropW%3D1020%26xPos%3D130%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 “简单来说，如果没有人工智能芯片的指数级进步，我们就不会有现在这种人工智能能力，”《芯片战争》（Chip War）一书的作者克里斯·米勒（Chris Miller）表示。
 
@@ -1654,19 +1654,19 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 “先进芯片制造并非单一技术：台湾或许能制造出世界上最先进的AI芯片，但依赖荷兰的光刻机、日本的超高纯度材料与化学品，以及韩国的存储元件，” 决策树” （Decision Tree）创始人兼AI政策专家格雷戈里·C·艾伦（Gregory C Allen）指出。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F15e3244fa319151e22ff7b582b9e30f4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Exterior of a TSMC semiconductor factory with the company’s large red logo in front of the building.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F15e3244fa319151e22ff7b582b9e30f4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Febf022deb93a0b1f04fe9b13b0b8f62c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D482%26cropW%3D723%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
+![A cleanroom worker looks through a microscope while operating semiconductor manufacturing equipment.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Febf022deb93a0b1f04fe9b13b0b8f62c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D482%26cropW%3D723%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F51a565a300adecc7c15a8234987c0ed1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D480%26cropW%3D720%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![An image of a TSMC wafer that looks like a black and silver computer chip.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F51a565a300adecc7c15a8234987c0ed1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D480%26cropW%3D720%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 这些公司几十年来都不是关注的焦点，现在成为产业链中不同却专精的一环：这种合作关系需要巨大的信任。
 
 正是这种信任与分工，让这些企业中的一大部分能够在产业链的某个环节高度专精化，但也导致关键能力高度集中在少数几个地方。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa39deeedc6a6d570a6593b21cceb8756%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A technician in a cleanroom stands beside a large ASML EUV lithography machine used to manufacture advanced semiconductor chips.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa39deeedc6a6d570a6593b21cceb8756%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0a4d2783ca4bc17e54758832587ce8ce%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D857%26cropW%3D1286%26xPos%3D214%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Two SK hynix HBM4 memory components, one upright and one showing its gold contact side.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0a4d2783ca4bc17e54758832587ce8ce%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D857%26cropW%3D1286%26xPos%3D214%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 随着这些能力日益强大，供应链变得越来越政治化。各国政府开始对谁能购买最先进的芯片进行限制，要不就是对谁能接触到制造这些芯片所需的公司和技术进行限制。最为人所知的是美国 在2022年的做法 ——就在ChatGPT公开发布的前几个月，美国开始限制向中国出口最先进的芯片。
 
@@ -1678,7 +1678,7 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 但芯片只是AI技术栈的一部分，这意味着即使你获得了芯片，但单凭芯片自身的性能也发挥不了多少作用。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F43f35e0d3d38d20b37c09fe8895edaac%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=70)
+![Aerial view of xAI’s Colossus data centre, a large warehouse-like complex surrounded by roads and open land.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F43f35e0d3d38d20b37c09fe8895edaac%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=70)
 
 先进处理器的威力，只有当数以千计的芯片与高速内存及网络相 结合 ， 组成 服务器和机架，并连接在庞大的数据中心内部时才能完全释放。我们搜索查询、Netflix 推荐和地图导航背后的计算，正是在这些 数据中心 里完成的。
 
@@ -1688,9 +1688,9 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 这些设施从本质上说就是巨大的计算机：堆满了处理器、网络设备和冷却系统的库房，协同工作，以训练和运行日益强大的AI模型。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff14d6a60e02234378a978352eae4a1a0%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D150%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Close-up of NVIDIA AI server racks filled with computing equipment, cables and cooling systems.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff14d6a60e02234378a978352eae4a1a0%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1620%26xPos%3D150%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F402f408f83b90431a9453c69329242e9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A room with serves and supercomputers in a data centre.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F402f408f83b90431a9453c69329242e9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 然而，和芯片的情况差不多，大规模运行数据系统也引发了另一个瓶颈和依赖： 能源 。每一项任务都要消耗一点电能，因此数据中心需要海量的电力，以及电网接入、土地、冷却设施，且往往还需要大量的水资源。
 
@@ -1698,7 +1698,7 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 “中国在电力系统规模和可用电力容量方面遥遥领先，而计算需要消耗巨量电力，”清华大学人工智能研究负责人、微软中国前董事长张亚勤表示。他指出，中国的发电量已超过美国的两倍，并占全球总发电量的三分之一以上。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F819ef25432123b367325a23ff471005c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2277%26cropW%3D3416%26xPos%3D9%26yPos%3D328%26width%3D862%26height%3D575&q=75)
+![A large substation featuring numerous electricity towers and power lines in regional South Australia.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F819ef25432123b367325a23ff471005c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2277%26cropW%3D3416%26xPos%3D9%26yPos%3D328%26width%3D862%26height%3D575&q=75)
 
 在澳大利亚，类似的担忧才刚刚开始升温。随着数据中心建设的激增，专家警告称，该行业在十年内消耗的电力可能相当于目前 数百万 户家庭的用电总和。
 
@@ -1706,9 +1706,9 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 像 OpenAI（ChatGPT）和 Anthropic（Claude）这样的公司主要是在这个可见的层面上运营，因此我们屏幕上呈现的内容，仅仅是一个庞大国际化系统展现出来的最后面的部分。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feb0103a3cf32fd87d1193c9771fc7408%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
+![Anthropic's Claude chatbot](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feb0103a3cf32fd87d1193c9771fc7408%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7c6d07591e72c3ca757d6efa547bac21%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A smartphone says Open AI in front of a purple and green background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7c6d07591e72c3ca757d6efa547bac21%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 “合作伙伴和供应商对AI的进步至关重要，因为算力供应不仅稀缺，而且必须提前数年进行争取和管理，”OpenAI 的一位发言人告诉 ABC，并补充说该公司过去曾较多地依赖单一的算力提供商。
 
@@ -1716,9 +1716,9 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 从更宏观的角度看，强大的AI既离不开计算机科学家，也同样依赖特种化学品和能源。一旦这些依赖难以替代，技术就与经济筹码和地缘战略交织在一起，美国2025年发布的 《人工智能行动计划》（AI Action Plan） 正反映了这一现实。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3ffa826f33a6d0bdb33f36d500e11245%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1543%26cropW%3D2314%26xPos%3D0%26yPos%3D581%26width%3D862%26height%3D575&q=75)
+![Xi Jinping gives a little wave next to a Chinese flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3ffa826f33a6d0bdb33f36d500e11245%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1543%26cropW%3D2314%26xPos%3D0%26yPos%3D581%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffaaba55b158b70826757e9a143330b1c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Donald Trump dances in front of a large American flag display.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffaaba55b158b70826757e9a143330b1c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 仅从原始数据来看，AI 竞赛中的权力平衡似乎相当简单明确。
 
@@ -1726,11 +1726,11 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 表面上看，这好像是一场人们熟悉的两强争霸。在某些指标上，美中两国合计占全球总量的一半以上。但关键能力在整个技术栈中的分布集中度，却呈现出完全不同的景象。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F634ff0b02092e5bae92820725e256738%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A map showing the Asia Pacific region with Taiwan highlighted.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F634ff0b02092e5bae92820725e256738%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 我们已经看到，虽然 美国 或许在软件或芯片设计方面占主导地位，但在制造最先进芯片方面，主导全局的是 台湾 。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F846da433d73ddb25bf2f4f6cda07c656%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A map showing the Asia Pacific region with Taiwan, Japan, South Korea and the Netherlands highlighted.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F846da433d73ddb25bf2f4f6cda07c656%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 然而， 台湾 的角色高度依赖来自 荷兰 、 日本 和 韩国 的专用设备、材料和化学品。
 
@@ -1740,13 +1740,13 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 2019 年， 日本 与 韩国 之间的 争端 导致芯片制造材料供应受阻；2022 年， 俄罗斯入侵乌克兰 打断了 全球一半 的霓虹灯用氖气供应，导致氖气价格飙升。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F05b7598c6efebc9819ae8969c5c47630%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A map showing the Asia Pacific region with Australia and Singapore highlighted..](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F05b7598c6efebc9819ae8969c5c47630%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 更贴近现实的情况是， 新加坡 或 澳大利亚 可能会寻求成为区域数据中心枢纽，但这些抱负同样取决于软件、芯片和海量的能源。
 
 2019 年，由于需求加剧了有限的电力、土地和水资源的紧张， 新加坡 不得不 暂停 新修建新数据中心数年。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6d853e1636c8934002a7a6db70d304dd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Map 06 Singapore Australia Malaysia Laos Thailand](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6d853e1636c8934002a7a6db70d304dd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2161%26cropW%3D3242%26xPos%3D300%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 直至2022年，在更严格的效率规则下，数据中心的建设材得以恢复。同年， 新加坡 开始通过 泰国 和 马来西亚 从 老挝 输入电力 。
 
@@ -1768,9 +1768,9 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 克林格-维德拉（Klingler-Vidra）说："中国提炼了全球90%以上的稀土。在一个以稀土供应为前提的体系中，这代表着巨大的权力来源。"
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F78941c530764eb90ec31e38b74e7411b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2195%26cropW%3D3293%26xPos%3D104%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Samples of rare earth minerals in vials](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F78941c530764eb90ec31e38b74e7411b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2195%26cropW%3D3293%26xPos%3D104%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F90f41d429874222cb500db331801003f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3000%26cropW%3D4500%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Humanoid robots demonstrating their capabilities at a showing in Hong Kong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F90f41d429874222cb500db331801003f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3000%26cropW%3D4500%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 “没有哪个国家能够控制每一层级。因此，在技术栈的某一层做到极难被替代，可能比试图主导整个系统更为重要。”
 
@@ -1778,7 +1778,7 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 但战略重要性是一把双刃剑：成为技术栈中不可或缺的一环，也意味着要承担相应的风险与成本。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F01f0bb66d7f2bd40d747bf015204c50e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3328%26cropW%3D4992%26xPos%3D4%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![个人拿着一本由AI生成内容的《Il Foglio AI》。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F01f0bb66d7f2bd40d747bf015204c50e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3328%26cropW%3D4992%26xPos%3D4%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 在ChatGPT发布四年后的今天，公众对AI的讨论依然被前沿软件公司所主导， 从对存在性风险的警告，到对社会变革的预测 ，对驱动AI的底层系统的关注则少得多。
 
@@ -1788,9 +1788,9 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 “在政治上和经济上，这可以理解；但如果公众听不到坦诚的真相，他们如何知道选谁，或者该推动和支持哪些政策？”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3d38fd33144317417a7cc8eea12c5cec%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1486%26cropW%3D2229%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A man wearing glasses, suit and tie speaks at a microphone, with his right hand raised to gesture with finger and thumb.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3d38fd33144317417a7cc8eea12c5cec%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1486%26cropW%3D2229%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F315463980d15795ddd36775439fb832f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2268%26cropW%3D3402%26xPos%3D315%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A construction wall at the NEXTDC data centre that says "transforming tomorrow".](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F315463980d15795ddd36775439fb832f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2268%26cropW%3D3402%26xPos%3D315%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 今年七月，澳大利亚总理安东尼·阿尔巴尼斯宣布将AI列为国家战略重点。然而，理解了技术栈的 层级结构 ，就会明白为什么将这一雄心转化为政策比单纯吸引投资或建造更多数据中心要困难得多。
 
@@ -1798,15 +1798,15 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 一些专家和行业人士指出，当前的一种AI策略是通过在本地创造就业、培养技能和建设基础设施来支撑外国软件模型，从而捕获经济价值。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F09f74e114f19b8a7f7eedbd921a896df%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![An image of the construction site in 2025 of AirTrunk data centre in Western Sydney.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F09f74e114f19b8a7f7eedbd921a896df%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 但也有人告诫称，像数据中心这样的投资虽然对产业链很重要，但有可能沦为“基础设施飞地”——消耗土地和电力，却无法保证知识产权、经济杠杆或战略不可替代性。
 
 澳大利亚在能源、关键矿产以及采矿这样的行业具有优势，在这些领域，AI 可以充分利用现有的强项。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F70d94dfe8e5f2f74ad6770db607ab7e6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3323%26cropW%3D4984%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A close up photo showing Samsung memory components.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F70d94dfe8e5f2f74ad6770db607ab7e6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3323%26cropW%3D4984%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F058eeef0abeaed411cec467067c1da7f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2453%26cropW%3D3679%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A woman walks in front of a Google logo.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F058eeef0abeaed411cec467067c1da7f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2453%26cropW%3D3679%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 “澳大利亚拥有很多数据中心，但许多都是外资拥有或通过外部投资融资的。这可能使我们在这一层级变得强大，但并不一定会带来其他领域可能提供的价值或优势地位，”维卡斯·库马尔（Vikas Kumar） 表示，他曾编制一套 AI产业链竞争力指数及评估框架 。
 
@@ -1822,7 +1822,7 @@ ChatGPT 和Claude或许是人工智能（AI）从表面上看的样子，但在�
 
 他指出，中国稀土等其他供应链依赖也存在类似问题。一旦将“战略脆弱性”纳入考量，这些依赖的实际成本可能远高于此前的估算。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb12dac0336443ccbd43b0324fec2c6a7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2000%26cropW%3D3000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
+![A prompt on a screen with the DeepSeek whale logo asking for input.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb12dac0336443ccbd43b0324fec2c6a7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2000%26cropW%3D3000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
 
 因此，对技术栈关键部分的控制，不仅对那些构建强大AI系统的人重要，对那些拥有制约能力的人同样重要。
 
@@ -1856,7 +1856,7 @@ Information Technology Industry
 
 一些中国问题学者认为，特习峰会将为稳定中美关系提供契机；另一些人则认为，这场经过精心安排的会晤最终可能只是一场政治表演，难有更多实质成果。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F57b6fd8af78bce906b826a347241de44%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2365%26cropW%3D4205%26xPos%3D0%26yPos%3D141%26width%3D862%26height%3D485&q=75)
+![关税、稀土、科技和农产品贸易将成为本周华盛顿峰会的议题。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F57b6fd8af78bce906b826a347241de44%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2365%26cropW%3D4205%26xPos%3D0%26yPos%3D141%26width%3D862%26height%3D485&q=75)
 
 关税、稀土、科技和农产品贸易将成为本周华盛顿峰会的议题。 ( Reuters: Evan Vucci )
 
@@ -1876,7 +1876,7 @@ Information Technology Industry
 
 华盛顿战略与国际问题研究中心（CSIS）的甘思德（Scott Kennedy）表示，最有可能出现的结果，是延长双方于2025年10月釜山峰会达成、原定于11月10日到期的贸易休战协议。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F68d2c9aca866b7820a0c3d8c1b410e12%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![composite photo of two men entering a lobby](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F68d2c9aca866b7820a0c3d8c1b410e12%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 在美中领导人峰会举行前，美国财政部长斯科特·贝森特与中国国务院副总理何立峰在纽约举行会晤。 ( Reuters: Vincent Alban )
 
@@ -1886,7 +1886,7 @@ Information Technology Industry
 
 但他认为，这不会改变中美之间更广泛的“僵持”局面，而且目前这种局面对北京更为有利。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb864bd7b8cd582a2c82aeaf8a384ea4f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D375%26cropW%3D500%26xPos%3D0%26yPos%3D13%26width%3D862%26height%3D647&q=75)
+![a man in suit looking at the camera](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb864bd7b8cd582a2c82aeaf8a384ea4f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D375%26cropW%3D500%26xPos%3D0%26yPos%3D13%26width%3D862%26height%3D647&q=75)
 
 甘思德认为，此次访问很大程度上将是一场“政治表演”。 ( Supplied: CSIS )
 
@@ -1902,7 +1902,7 @@ Information Technology Industry
 
 然而，今年5月随特朗普访华的夏伟（Orville Schell）却注意到，两位领导人对对方显示出的热络程度明显不同。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7527dee17b407db77fdbcd256ab67c06%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D313%26cropW%3D470%26xPos%3D0%26yPos%3D3%26width%3D862%26height%3D575&q=75)
+![a man in suit looking at the camera](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7527dee17b407db77fdbcd256ab67c06%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D313%26cropW%3D470%26xPos%3D0%26yPos%3D3%26width%3D862%26height%3D575&q=75)
 
 夏伟教授认为，特朗普与习近平之间缺乏信任。 ( Supplied: Asia Society )
 
@@ -1916,7 +1916,7 @@ Information Technology Industry
 
 他还表示，习近平不太可能作出妥协，因为他“担心让步可能被视为一种软弱”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe9b0f13aa67ebed509312ee608da286f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2675%26cropW%3D4012%26xPos%3D159%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![composite photo of two men entering a lobby](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe9b0f13aa67ebed509312ee608da286f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2675%26cropW%3D4012%26xPos%3D159%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 特朗普今年5月在北京与习近平会面，这是特朗普第二个总统任期内首次访问中国。 ( Kenny Holston/Pool via Reuters, file )
 
@@ -1924,7 +1924,7 @@ Information Technology Industry
 
 上海复旦大学美国研究中心主任吴心伯教授表示，他预计两国领导人将重申北京今年5月提出的构建“建设性战略稳定关系”的愿景。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5e780c129e52801d87454886df22bba4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D319%26cropW%3D479%26xPos%3D68%26yPos%3D23%26width%3D862%26height%3D575&q=75)
+![a man in suit giving a talk on stage at a conference](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5e780c129e52801d87454886df22bba4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D319%26cropW%3D479%26xPos%3D68%26yPos%3D23%26width%3D862%26height%3D575&q=75)
 
 吴心伯教授表示，他对即将举行的峰会持谨慎乐观态度。 ( Supplied: Fudan University )
 
@@ -1946,7 +1946,7 @@ Information Technology Industry
 
 这是皮尤大约20年来进行的相关民调中，对中国的好感度首次超过美国。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F602b4d355bf8942e92401be129e97dfb%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2518%26cropW%3D3777%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![image of Trum-Xi's summit projected on an outdoor big screen in Beijing](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F602b4d355bf8942e92401be129e97dfb%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2518%26cropW%3D3777%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 许多专家认为，如果全球两大经济体能够继续贸易休战，将有助于稳定。 ( Reuters: Tingshu Wang, file )
 
@@ -1960,7 +1960,7 @@ Information Technology Industry
 
 “这向美方表明，中美两国都是大国，不可能说通过打压阻止中国的发展。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2b31b21982130cbecbb9b8aaba95c587%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D363%26cropW%3D545%26xPos%3D3%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![a man in suit giving a talk on stage at a conference](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2b31b21982130cbecbb9b8aaba95c587%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D363%26cropW%3D545%26xPos%3D3%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 韦宗友博士认为，中国目前对美战略正在发挥良好效果。 ( Supplied: Fudan Uni )
 
@@ -1980,7 +1980,7 @@ Information Technology Industry
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe1b06e049b8dbd38d167b39531b38d9a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3943%26cropW%3D3943%26xPos%3D548%26yPos%3D0%26width%3D160%26height%3D160&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F35ab144595bd1dd97a79ff8acc201128%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D743%26cropW%3D1320%26xPos%3D0%26yPos%3D300%26width%3D862%26height%3D485&q=75)
+![维特日克在比赛期间突发失禁状况。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F35ab144595bd1dd97a79ff8acc201128%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D743%26cropW%3D1320%26xPos%3D0%26yPos%3D300%26width%3D862%26height%3D485&q=75)
 
 维特日克在比赛期间突发失禁状况。 ( Weibo: Beijing Shier )
 
@@ -1994,7 +1994,7 @@ Information Technology Industry
 
 维特日克在声明中说，她决定追溯性退出这场比赛，并放弃参赛所得积分。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F844f2d3f032c5f29d8d7a8f1abed03e2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D464%26cropW%3D696%26xPos%3D104%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![a screenshot of a black and white photo of a girl running with an apology in the caption](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F844f2d3f032c5f29d8d7a8f1abed03e2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D464%26cropW%3D696%26xPos%3D104%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 维特日克在Instagram上发表道歉声明。 ( Instagram: @joannawietrzyk )
 
@@ -2012,7 +2012,7 @@ HYROX是一种健身赛事，2017年在德国创办，如今在世界各地颇�
 
 这起事件导致HYROX的卫生与安全标准受到批评，HYROX也就没有“立即作出反应”致歉。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F41b91d0160530ed4842284ee0b0910a7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D713%26cropW%3D1070%26xPos%3D2%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A woman in workout clothes stands listening amid a group of others.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F41b91d0160530ed4842284ee0b0910a7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D713%26cropW%3D1070%26xPos%3D2%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 维特日克（中间，身穿黑色上衣）已就事件致歉。 ( Instagram: joannawietrzyk )
 
@@ -2024,7 +2024,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 他说，赛事方正在制定新的赛事程序和规则，以“防止类似情况再次发生”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F613e47f66de69a4f9e2bfd8209300069%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![Screenshots of Chinese social media post about a indoor sport competition](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F613e47f66de69a4f9e2bfd8209300069%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 社交媒体上流传的关于这起事件的帖子。 ( Weibo, RedNote and Douyin )
 
@@ -2042,7 +2042,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 中国集装箱船“迪拜塔”号经北极航行25天后抵达英国蒂斯港，显示俄罗斯北方海路有望成为连接亚洲和欧洲的更快捷航线。此次航行是中欧北极集装箱航线首次周班运行，但专家认为北方海路航运期短、依赖俄罗斯支持，仍难取代传统的苏伊士运河航线。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc056281d101205ed5d91fe5448e0a2b4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1688%26cropW%3D3000%26xPos%3D0%26yPos%3D359%26width%3D862%26height%3D485&q=75)
+![“迪拜塔”号抵达英国蒂斯港。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc056281d101205ed5d91fe5448e0a2b4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1688%26cropW%3D3000%26xPos%3D0%26yPos%3D359%26width%3D862%26height%3D485&q=75)
 
 “迪拜塔”号抵达英国蒂斯港。 ( Reuters: Scott Heppell )
 
@@ -2052,7 +2052,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 北方海路沿俄罗斯北极海岸延伸，从喀拉海经西伯利亚一直通往白令海峡。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F990712a124a3748f6b0901cec1749ddf%3Fsrc&q=75)
+![A map showing Russia's Northern Sea Route and the existing primary trade route through the Suez Canal.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F990712a124a3748f6b0901cec1749ddf%3Fsrc&q=75)
 
 从亚洲出发，经北方海路（红色）与经马六甲海峡和苏伊士运河（蓝色）到欧洲的两条航线对比。 ( ABC News graphic by Jarrod Fankhauser )
 
@@ -2066,7 +2066,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 尽管北方海路已经证明具有实际通航可行性，但一些专家认为，它不太可能取代传统航线，因为其航运期仍主要集中在特定季节，而且需要依赖俄罗斯支持，同时还面临其他风险和担忧。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5b8609c402a71f1d90b18a09ff122da8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D787%26cropW%3D1180%26xPos%3D100%26yPos%3D6%26width%3D862%26height%3D575&q=75)
+![An orange shipping container branded "SEA LEGEND" with Chinese text](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5b8609c402a71f1d90b18a09ff122da8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D787%26cropW%3D1180%26xPos%3D100%26yPos%3D6%26width%3D862%26height%3D575&q=75)
 
 “迪拜塔”号此次航行是中欧北极航线上计划于8月至10月进行的八个航次之一。 ( Weibo: Ningbo Daily )
 
@@ -2078,7 +2078,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 “这条航线只能在北半球盛夏相对短暂的时间窗口内通航，”英国牛津大学研究人员爱德华·里斯·琼斯（Edward Rhys Jones）告诉澳大利亚广播公司（ABC）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F075a01fe02beafbf077270a92bf66268%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Ships move through the Suez Canal, in Ismalia, Egypt.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F075a01fe02beafbf077270a92bf66268%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 北极航线的航行时间比传统的苏伊士运河航线几乎缩短一半。 ( Reuters: Mohamed Abd El Ghany )
 
@@ -2098,7 +2098,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 自俄罗斯入侵乌克兰以来，随着西方制裁推动莫斯科和北京进一步靠近，中俄在北极的合作有所增加。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc717ff57a1f357f11e26f102c8048f2b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A shipping container is loading](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc717ff57a1f357f11e26f102c8048f2b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 韩国也在试航经北方海路到欧洲。 ( Yonhap via Reuters )
 
@@ -2122,7 +2122,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 琼斯先生警告说，即使有《北极海域搜救协定》（Arctic Search and Rescue Agreement）——北极理事会自1996年成立以来通过的首个具有法律约束力的正式协议——北极地区极端的地理环境仍会使船只在发生海难时尤其容易陷入困境。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5868a976f2f7333f5687c1ae87498c83%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2000%26cropW%3D3000%26xPos%3D4%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A red icebreaker ship sailing through sheet ice.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5868a976f2f7333f5687c1ae87498c83%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2000%26cropW%3D3000%26xPos%3D4%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 北方海路的船只可能需要俄罗斯破冰船的协助。 ( Wikimedia Commons: Pink floyd88 a , CC BY-SA 3.0 )
 
@@ -2134,7 +2134,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 2025年发表在学术期刊《自然·通讯》（Nature Communications）上的 一项中国研究 发现，如果整体航运量大幅增加，到本世纪末，北极可能成为全球前五大高排放通道之一。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5c5671d0f4bda565fe352c074ad0d45b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1688%26cropW%3D3000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![Arctic sea ice.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5c5671d0f4bda565fe352c074ad0d45b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1688%26cropW%3D3000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 环保组织警告，北极航运增加可能加速冰层融化，加剧气候变化。 ( Supplied: Alfred-Wegener-Institut/Mario Hoppmann )
 
@@ -2152,7 +2152,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 *2026-09-04*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F186aa11566197d56679b41c3414372fd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D84%26width%3D862%26height%3D485&q=75)
+![A man raises his hands in the air as he stands behind a lectern speaking](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F186aa11566197d56679b41c3414372fd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D84%26width%3D862%26height%3D485&q=75)
 
 帕劳总统惠普斯敦促太平洋岛国领导人支持一份针对中国洲际弹道导弹试验的联合声明。 ( ABC News: Saeed Khan )
 
@@ -2178,7 +2178,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 这份声明比太平洋岛国外长上个月发表的声明措辞更为强硬。但太平洋岛国领导人之间在这个问题上的共识究竟有多坚定，仍存在疑问。有明显迹象表明，此前阻止就这次导弹试验单独发表外交部长声明的两个太平洋岛国——瑙鲁和基里巴斯——目前仍未完全认同这一立场。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffd0a1650f6c920e0c2fe410b485942c1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A man wearing a blue shirt smiles at a man wearing the same blue shirt.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffd0a1650f6c920e0c2fe410b485942c1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 新西兰总理拉克森表示，各国领导人就中国导弹试验问题进行的讨论“有助于凝聚共识”。 ( AFP: Saeed Khan )
 
@@ -2196,7 +2196,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 “中国坚持走和平发展道路，坚定奉行防御性国防政策，从不搞军事扩张。我们愿同南太国家一道为维护南太地区和平稳定和发展繁荣贡献力量。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F62e8bb221d807e5131e59d7594a39865%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2986%26cropW%3D4479%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Two white middle aged men in suits standing next to each other smiling.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F62e8bb221d807e5131e59d7594a39865%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2986%26cropW%3D4479%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 美澳防长会晤正值太平洋岛国论坛峰会进入最后一天。 ( Reuters: Kylie Cooper )
 
@@ -2208,7 +2208,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 从明年起，约1000名美国海军人员将驻扎在斯特林海军基地，为在该基地执行任务的美国弗吉尼亚级潜艇提供支持。该基地从2027年起将部署四艘由美国指挥的弗吉尼亚级核动力潜艇。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe02e4208ec0f1e2b63568c8168f35277%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3260%26cropW%3D4890%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A crowd of people standing on a submarine.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe02e4208ec0f1e2b63568c8168f35277%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3260%26cropW%3D4890%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 西澳州的海军基地将从2027年起部署四艘由美国指挥的弗吉尼亚级核动力潜艇。 ( Reuters: Brian Snyder )
 
@@ -2240,7 +2240,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 *2026-09-03*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe76509f7260db4cf6c1b614c5bfc9e92%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D134%26width%3D862%26height%3D485&q=75)
+![Two men in suits shake hands. A car with a US flag on its bonnet sits in the foreground.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe76509f7260db4cf6c1b614c5bfc9e92%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D134%26width%3D862%26height%3D485&q=75)
 
 尽管澳大利亚人对特朗普总统领导下的美澳联盟的持久性感到担忧，但对这个联盟的支持依然强劲。 ( AAP: Lukas Coch )
 
@@ -2264,7 +2264,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 澳大利亚人对“奥库斯”项目的交付感到不确定，46%的人不确定澳大利亚是否会收到美国承诺的弗吉尼亚级潜艇。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F36caed00ff4b156915133e5da522dd04%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A drone view, looking down on damaged homes at the side of a swollen river.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F36caed00ff4b156915133e5da522dd04%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 无人机拍摄的尼泊尔特里苏里河沿岸山洪灾害过后的景象。 ( AP: Rajesh Kumar Singh )
 
@@ -2302,7 +2302,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 一份关于尼泊尔-西藏灾难的快速风险评估报告指出，此次冰川崩塌存在“事发前的征兆”，包括卫星图像显示坍塌冰川表面发生了变化。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F88bbacb74d0f995954b0d2df525b6384%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1600%26xPos%3D0%26yPos%3D83%26width%3D862%26height%3D485&q=75)
+![专家对卫星图像的分析显示，受影响冰川内的积水在冰川坍塌前曾加速流动。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F88bbacb74d0f995954b0d2df525b6384%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1600%26xPos%3D0%26yPos%3D83%26width%3D862%26height%3D485&q=75)
 
 专家对卫星图像的分析显示，受影响冰川内的积水在冰川坍塌前曾加速流动。 ( Supplied: ICIMOD )
 
@@ -2330,7 +2330,7 @@ HiRISK于8月28日发布的初步调查结果引发了人们的质疑：如果�
 
 与会者呼吁采取联合减灾措施，包括监测冰川湖和绘制灾害分布图。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe1d5beaff6ed14af5a3c86b4fba0b46d%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1066%26cropW%3D1600%26xPos%3D0%26yPos%3D67%26width%3D862%26height%3D575&q=75)
+![Jakob Steiner 1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe1d5beaff6ed14af5a3c86b4fba0b46d%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1066%26cropW%3D1600%26xPos%3D0%26yPos%3D67%26width%3D862%26height%3D575&q=75)
 
 格拉茨大学地质学家Jakob Steiner曾在冰崩发生的山谷进行过实地勘察。
 
@@ -2342,7 +2342,7 @@ HiRISK于8月28日发布的初步调查结果引发了人们的质疑：如果�
 
 这份HiRISK报告由亚洲山地学术联盟、斯蒂姆森中心（Stimson Center）以及中国山地灾害与环境研究所（China's Institute of Mountain Hazards and Environment）的专家共同撰写。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F78417aa6fcdb054436d896ef067ce3a7%3Fsrc&q=75)
+![A glacier detachment](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F78417aa6fcdb054436d896ef067ce3a7%3Fsrc&q=75)
 
 冰川断裂脱落前后对比照片。 ( Supplied: Planet, Landsat 9, HiRISK )
 
@@ -2364,7 +2364,7 @@ HiRISK于8月28日发布的初步调查结果引发了人们的质疑：如果�
 
 去年7月，一场冰川湖溃决洪水冲过中尼边境检查站——在中国被称为吉隆口岸——摧毁了连接两国的道路和一座桥梁。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F58ee81f02d0064c0ad6df1f8ecf24dc7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D735%26cropW%3D1102%26xPos%3D0%26yPos%3D45%26width%3D862%26height%3D575&q=75)
+![A photo of the Gyirong port taken just days before the avalanche triggered mudslide.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F58ee81f02d0064c0ad6df1f8ecf24dc7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D735%26cropW%3D1102%26xPos%3D0%26yPos%3D45%26width%3D862%26height%3D575&q=75)
 
 这是冰崩引发泥石流前几天吉隆口岸照片。 ( RedNote: Makaqiu )
 
@@ -2374,7 +2374,7 @@ HiRISK于8月28日发布的初步调查结果引发了人们的质疑：如果�
 
 “所有这些事件在同一地点接连发生，其规模之大令人担忧，这就是我们所说的多灾害事件，”曾对冰崩发生地山谷进行过勘测的施泰纳先生说道。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdc9376c090797df8c8ca9db69b1be365%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D409%26cropW%3D614%26xPos%3D0%26yPos%3D121%26width%3D862%26height%3D575&q=75)
+![imagery identifies the recent rock-ice avalanche and glacier lake outburst flood locations in the area](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdc9376c090797df8c8ca9db69b1be365%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D409%26cropW%3D614%26xPos%3D0%26yPos%3D121%26width%3D862%26height%3D575&q=75)
 
 卫星图像标出了该地区近期发生的冰崩和冰川湖溃决洪水的发生地点，以及部分被毁的水电站。 ( Planet, Landsat 9, HiRISK )
 
@@ -2418,7 +2418,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 “施工营地里有人，而10分钟的时间根本不足以让人从营地跑到隧道里去（隧道对洪水的抵御能力更强），”他说。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8c4281b8ea4f676fcc7a5e5326d75caf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1350%26xPos%3D125%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Rescue personnel work at a hydropower tunnel site in Rasuwa](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8c4281b8ea4f676fcc7a5e5326d75caf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1350%26xPos%3D125%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 救援人员在拉苏瓦县一处水电站隧道施工现场。 ( REUTERS/Naveen Srivastava )
 
@@ -2430,7 +2430,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 不过，他表示，上周发生的这场山洪“实际上就相当于一枚炸弹”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9c6b6b57285169174b26db578ec2f6c3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D853%26cropW%3D1280%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Lots of rescue workers searching through debris near the hydropower project tunnel](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9c6b6b57285169174b26db578ec2f6c3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D853%26cropW%3D1280%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 特里苏利3A水电项目隧道附近的救援人员。 ( Reuters: Nepal Prime Minister's Office )
 
@@ -2450,7 +2450,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 *2026-09-02*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F36b69ad2ce5fbe935fdee7546fbd86dc%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2786%26cropW%3D4953%26xPos%3D0%26yPos%3D201%26width%3D862%26height%3D485&q=75)
+![COSCO 集装箱船](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F36b69ad2ce5fbe935fdee7546fbd86dc%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2786%26cropW%3D4953%26xPos%3D0%26yPos%3D201%26width%3D862%26height%3D485&q=75)
 
 美国政府匿名官员称，船上配备的先进设备帮助中国收集“军事通信技术和加密技术发展”的信息。 ( Reuters: Rodrigo Garrido )
 
@@ -2486,7 +2486,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 然而，在特朗普去年10月与习近平达成为期一年的贸易战缓和协议后，该计划被搁置。该协议将于11月到期，预计两国领导人9月的会谈将讨论延长协议的可能性。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdb27cfca32c78fa1dd059c566bf86623%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D384%26width%3D862%26height%3D575&q=75)
+![A photo of a smiling young woman with dark hair and nose ring](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdb27cfca32c78fa1dd059c566bf86623%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D384%26width%3D862%26height%3D575&q=75)
 
 澳大利亚人卡拉·塞韦里诺周末在尼泊尔获救。 ( Supplied )
 
@@ -2502,7 +2502,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 她说，很难想象他们的家人在过去几天经历了怎样的煎熬。她同时表示搜救工作仍面临严峻挑战。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa3333a59dee2c57cae6439d58bdef259%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D2%26width%3D862%26height%3D575&q=75)
+![mud in a valley.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa3333a59dee2c57cae6439d58bdef259%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D2%26width%3D862%26height%3D575&q=75)
 
 救援队在许多难以抵达的地区展开艰难的搜救工作。 ( Reuters: Stringer )
 
@@ -2518,7 +2518,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 澳大利亚皇家空军一架搭载人道主义援助和灾害救援物资的飞机已于昨天启程，预计当地时间今天上午10点抵达尼泊尔。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9061fd58e2e93024c8e6f2cdf053a27f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2268%26cropW%3D3402%26xPos%3D315%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Piles of evidence bags full of drugs.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9061fd58e2e93024c8e6f2cdf053a27f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2268%26cropW%3D3402%26xPos%3D315%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 据澳大利亚联邦警察（AFP）称，今年以来澳大利亚已查获超过17吨可卡因和冰毒。 ( ABC News: Charlie McLean )
 
@@ -2528,7 +2528,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 澳大利亚总理阿尔巴尼斯将于今天在帕劳举行的太平洋岛国论坛上宣布这一投资计划。届时，各国领导人将批准“瓦卡·莫阿纳”（Waka Moana）倡议，旨在加强对广阔太平洋海域的监控，并协助当局拦截走私船只和“运毒潜艇”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe91636b9ca1be5b050f1542df7d24bff%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2827%26cropW%3D4240%26xPos%3D0%26yPos%3D3%26width%3D862%26height%3D575&q=75)
+![A narco-sub on the sand at low tide.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe91636b9ca1be5b050f1542df7d24bff%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2827%26cropW%3D4240%26xPos%3D0%26yPos%3D3%26width%3D862%26height%3D575&q=75)
 
 一艘运毒潜艇冲上了所罗门群岛的一处海滩。 ( Foreign Correspondent: Kyle Taylor )
 
@@ -2554,13 +2554,13 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 近日，台北方面派出了大型商业代表团访问正在举行太平洋岛国论坛领袖峰会的帕劳，引起北京方面的强烈不满。中国政府太平洋岛国事务特使钱波称，若台湾参与会议，会产生“后果”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2fe7885e5888406ea818715c0030ea56%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
+![Nine men and women, wearing traditional outfits, stand in rows on a stage.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2fe7885e5888406ea818715c0030ea56%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
 
 第55届太平洋岛国论坛领导人会议在帕劳召开。 ( AFP: Saeed Khan )
 
 每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是9月1日，星期二。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F159b4c5c36263c5d943a74f1434fa13a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2688%26cropW%3D4032%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![戴眼镜，穿蓝色衬衫的中年东亚男人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F159b4c5c36263c5d943a74f1434fa13a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2688%26cropW%3D4032%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 中国政府太平洋岛国事务特使钱波称台湾参与会议将导致“后果”，但坚称这么说并非威胁。 ( ABC News: Mark Moore )
 
@@ -2588,7 +2588,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 上周五，太平洋岛国论坛因中国特使的抗议而在当天发表的联合论坛公报中删除了有关台湾的内容。台北方面的外交部谴责称，这是中国“蛮横的介入”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdfa226a12c094e72a75ec04ebf237ee2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Clothing website Shein is shown on a computer screen, and online retailer Temu is shown on mobile phone screen.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdfa226a12c094e72a75ec04ebf237ee2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 希音以廉价服装而闻名世界，现在则面对着关税、审查等重重压力。 ( AP: Richard Drew )
 
@@ -2620,13 +2620,13 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 *2026-08-31*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7fe16327d7ea8d1b4fbfa59a217ae277%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D107%26width%3D862%26height%3D485&q=75)
+![中国与尼泊尔口岸](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7fe16327d7ea8d1b4fbfa59a217ae277%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D107%26width%3D862%26height%3D485&q=75)
 
 昔日熙熙攘攘的吉隆口岸在上周发生的泥石流灾难中彻底消失了。（资料图） ( Vantor/Handout via Reuters )
 
 每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是8月31日，星期一。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb4321b6dcc33cfbad0dea34b829fe25f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D51%26width%3D862%26height%3D575&q=60)
+![A drone view shows mud covering properties](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb4321b6dcc33cfbad0dea34b829fe25f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D51%26width%3D862%26height%3D575&q=60)
 
 尼泊尔专家表示，拥有足够的共享数据有助于提供防范重大灾害的早期预警。 ( Reuters: Navesh Chitrakar )
 
@@ -2654,7 +2654,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 他表示，其部门将建议与中国签署一项数据共享协议，类似于尼泊尔与邻国印度达成的安排，以获取更频繁降水和水位数据，而不仅仅是强降雨预报。尼泊尔希望每10分钟获取一次数据，以便对未来的任何灾害进行预警。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc7bfd3c2dc6d8ebfa7d61dcb01db440e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1424%26cropW%3D2136%26xPos%3D318%26yPos%3D0%26width%3D862%26height%3D575&q=70)
+![A conference room full of peoplel sitting in circles around a large central table.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc7bfd3c2dc6d8ebfa7d61dcb01db440e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1424%26cropW%3D2136%26xPos%3D318%26yPos%3D0%26width%3D862%26height%3D575&q=70)
 
 由于各种原因，七位领导人可能不出席今年的峰会。 ( Supplied )
 
@@ -2700,7 +2700,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 现居墨尔本的藏人塔希的侄子在吉隆县的边境警察站工作，也就是在社交媒体上广为流传的被洪水瞬间吞没的口岸大楼。由于事发当天他没上班，躲过一劫。但他的妻女仍下落不明。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7614831695463afc202203f9be874fde%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D576%26cropW%3D1024%26xPos%3D0%26yPos%3D96%26width%3D862%26height%3D485&q=75)
+![一名男子站在稻田前。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7614831695463afc202203f9be874fde%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D576%26cropW%3D1024%26xPos%3D0%26yPos%3D96%26width%3D862%26height%3D485&q=75)
 
 贡波的家被摧毁。 ( Supplied: Tulsi Ram Gompo )
 
@@ -2720,7 +2720,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 “他们试着给她打电话，但一直无法接通，”她说。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb4321b6dcc33cfbad0dea34b829fe25f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D51%26width%3D862%26height%3D575&q=60)
+![A drone view shows mud covering properties](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb4321b6dcc33cfbad0dea34b829fe25f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D51%26width%3D862%26height%3D575&q=60)
 
 泥石流和洪水所过之地，面目全非。村庄被厚厚的泥浆掩埋。 ( Reuters: Navesh Chitrakar )
 
@@ -2732,7 +2732,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 “我担心我们村附近的藏族同胞，也担心下游的人们。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F044c7c6bb252394b2fd5fea4c1335b20%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D705%26cropW%3D1057%26xPos%3D0%26yPos%3D154%26width%3D862%26height%3D575&q=75)
+![Close up of a man in a green parka](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F044c7c6bb252394b2fd5fea4c1335b20%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D705%26cropW%3D1057%26xPos%3D0%26yPos%3D154%26width%3D862%26height%3D575&q=75)
 
 丹增洛桑·康萨表示，这一消息让澳大利亚的藏人社区深感悲痛。 ( Supplied: Tenzin Khangsar )
 
@@ -2744,7 +2744,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 “幸好我父母逃了出来，但我家和我们所有的田地都被埋在泥里了，”他告诉澳大利亚广播公司（ABC）记者。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Febf9a81f4f8e3a0cd9d1016ebafe6fcf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D85%26width%3D862%26height%3D575&q=75)
+![villages covered by mud](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Febf9a81f4f8e3a0cd9d1016ebafe6fcf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D85%26width%3D862%26height%3D575&q=75)
 
 洪水过后，尼泊尔特里苏利（Trishuli）的房屋被泥浆覆盖。 ( Reuters: Navesh Chitrakar )
 
@@ -2756,7 +2756,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 “有家人联系我，想打听家乡几十名失踪者的情况，所以我试着在Facebook上找信息，”他补充道。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2544e1122c938cb2f9d650f9f5e5b164%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D37%26width%3D862%26height%3D575&q=75)
+![man in black shirt.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2544e1122c938cb2f9d650f9f5e5b164%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D37%26width%3D862%26height%3D575&q=75)
 
 塔芒在等待失踪家人的消息。 ( ABC News: Nabil Al-Nashar )
 
@@ -2768,7 +2768,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 “我们需要更多的帮助，他们还是失踪的状态。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F789b9dd7ebcc3d93bf72657860bdb46c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1066%26cropW%3D1599%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A young man wearing glasses](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F789b9dd7ebcc3d93bf72657860bdb46c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1066%26cropW%3D1599%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 东加纳表示，这场自然灾害是尼泊尔的“黑暗的一天”。 ( ABC News: Grace Atta )
 
@@ -2786,7 +2786,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 “我觉得这是尼泊尔有史以来遭遇的最大规模的一次洪灾，破坏非常严重。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F504e2e4d3882364deabdddb8abf05209%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2687%26cropW%3D4031%26xPos%3D0%26yPos%3D168%26width%3D862%26height%3D575&q=75)
+![woman in brown coat sadly stares at camera.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F504e2e4d3882364deabdddb8abf05209%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2687%26cropW%3D4031%26xPos%3D0%26yPos%3D168%26width%3D862%26height%3D575&q=75)
 
 施雷斯塔倍感悲痛。 ( ABC News: Andi Yu )
 
@@ -2806,7 +2806,7 @@ VIDEO: 视频：尼泊尔致命山洪，巨石顺流而下
 
 Fri 28 Aug 2026 at 11:43am
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F68996df7470011b78b6fd13dc7cbef55%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![Rock floats](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F68996df7470011b78b6fd13dc7cbef55%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 A huge boulder rolls down a river during the deadly Nepal flash floods.
 
@@ -2848,7 +2848,7 @@ Has Video Duration: 3 minutes 13 seconds .
 
 Wednesday Finance with David Chau
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 Has Video Duration: 1 minute 42 seconds .
 
@@ -2860,7 +2860,7 @@ Has Video Duration: 1 minute 42 seconds .
 
 *2026-08-28*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd18e012eb5487a92808fec900955ea10%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2391%26cropW%3D4250%26xPos%3D0%26yPos%3D171%26width%3D862%26height%3D485&q=75)
+![An elderly person sits in the scoop of a digger, covered in mud](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd18e012eb5487a92808fec900955ea10%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2391%26cropW%3D4250%26xPos%3D0%26yPos%3D171%26width%3D862%26height%3D485&q=75)
 
 2026年8月26日，尼泊尔发生山洪和泥石流后，一名幸存的老人被重型机械转移到更安全的地方。 ( Reuters: Navesh Chitrakar )
 
@@ -2914,7 +2914,7 @@ Has Video Duration: 1 minute 42 seconds .
 
 美国总统特朗普表示，美国已经与尼泊尔方面沟通，并愿意提供“他们需要的一切”援助。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7fe16327d7ea8d1b4fbfa59a217ae277%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3026%26cropW%3D4539%26xPos%3D230%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![中国与尼泊尔口岸](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7fe16327d7ea8d1b4fbfa59a217ae277%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3026%26cropW%3D4539%26xPos%3D230%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 据报中国援助尼泊尔沙拉公路修复改善项目有工人失踪。图为2024年拍摄的吉隆口岸中尼边境。（资料图） ( Vantor/Handout via Reuters )
 
@@ -2946,7 +2946,7 @@ Has Video Duration: 1 minute 42 seconds .
 
 与此同时，气温升高也可能导致原本长期冻结的永久冻土融化，使山体稳定性下降。当裂缝在融化的冻土中形成，雨水和融化的冰雪可以进一步渗入山体，增加滑坡和洪水风险。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff20b2a47495d6c311f1ac0f0ba58b1f5%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Mr Rudd is looking directly at the camera, wearing glasses and a blue tie.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff20b2a47495d6c311f1ac0f0ba58b1f5%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 陆克文说，习近平将AI视为提升各经济领域生产力的“涡轮增压器”。 ( ABC News: Adam Kennedy )
 
@@ -2980,7 +2980,7 @@ Has Video Duration: 1 minute 42 seconds .
 
 *2026-08-27*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0181dad5c673cce7ef01fba6740efdcb%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D740%26cropW%3D1316%26xPos%3D0%26yPos%3D136%26width%3D862%26height%3D485&q=75)
+![An aerial photo of houses sinking into mud.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0181dad5c673cce7ef01fba6740efdcb%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D740%26cropW%3D1316%26xPos%3D0%26yPos%3D136%26width%3D862%26height%3D485&q=75)
 
 尼泊尔有四百多名外国公民失联。 ( AP: Niranjan Shrestha )
 
@@ -3022,7 +3022,7 @@ DFAT提醒，需要紧急领事协助的澳大利亚人，可拨打领事紧急�
 
 专家同时警告，喜马拉雅地区的冰川正在因气候变化加速消融，可能增加冰川湖溃决、冰川坍塌和突发洪水的风险。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F15582d03f8c0ee5571d51c559ee94b35%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A man sits in the front of a digger as it drives through flood water.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F15582d03f8c0ee5571d51c559ee94b35%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 一名幸存者被转移出尼泊尔洪灾地区。 ( Reuters: Navesh Chitrakar )
 
@@ -3040,7 +3040,7 @@ DFAT提醒，需要紧急领事协助的澳大利亚人，可拨打领事紧急�
 
 目前，尼泊尔、中国以及多个国家仍在持续搜救，随着失联人员名单进一步核实，伤亡数字预计还可能变化。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F334d498f41d3eeb679f46ca738e3ee1b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1279%26cropW%3D1920%26xPos%3D0%26yPos%3D32%26width%3D862%26height%3D575&q=75)
+![A map of China is seen through a magnifying glass on a computer screen showing binary digits in Singapore](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F334d498f41d3eeb679f46ca738e3ee1b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1279%26cropW%3D1920%26xPos%3D0%26yPos%3D32%26width%3D862%26height%3D575&q=75)
 
 中国指责美国利用网络安全问题“诋毁或抹黑中国”。 ( Reuters: Edgar Su )
 
@@ -3062,13 +3062,13 @@ DFAT提醒，需要紧急领事协助的澳大利亚人，可拨打领事紧急�
 
 并非所有入侵企图都取得了成功。2019年8月，黑客曾试图利用虚拟专用网络（VPN）的漏洞入侵美国国家航空航天局（NASA）的网络，但未取得成功。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbad7fe905735adf72d3d9a455ab8f103%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1926%26cropW%3D2888%26xPos%3D657%26yPos%3D501%26width%3D862%26height%3D575&q=65)
+![墨尔本唐人街标志性牌坊迎来50周年生日庆。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbad7fe905735adf72d3d9a455ab8f103%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1926%26cropW%3D2888%26xPos%3D657%26yPos%3D501%26width%3D862%26height%3D575&q=65)
 
 墨尔本唐人街标志性牌坊迎来50周年生日庆。 ( Supplied: Paul Chiew/CYSM )
 
 50年前的今天，也就是1976年的8月27日，在墨尔本唐人街所在的小博街（Little Bourke Street）上，华人聚集，庆祝唐人街标志性建筑四个牌坊（Gateway Arches）的正式落成。当年建成的只是建在两个建筑物之间的“半吊子”牌坊，大约10年后，独立站立的牌坊才建成。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F21b6ca787601ff14b7796681ee8c7fd2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D597%26cropW%3D448%26xPos%3D12%26yPos%3D0%26width%3D862%26height%3D1149&q=75)
+![墨尔本唐人街牌坊启动仪式是在1976年8月27日举行的。这是当年刊登在《年代报》上的一则中英文双语广告。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F21b6ca787601ff14b7796681ee8c7fd2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D597%26cropW%3D448%26xPos%3D12%26yPos%3D0%26width%3D862%26height%3D1149&q=75)
 
 墨尔本唐人街牌坊启动仪式是在1976年8月27日举行的。这是当年刊登在《年代报》上的一则中英文双语广告。 ( Supplied )
 
@@ -3080,13 +3080,13 @@ DFAT提醒，需要紧急领事协助的澳大利亚人，可拨打领事紧急�
 
 据澳华历史博物馆馆长王兴乡先生的介绍，墨尔本唐人街是澳大利亚历史最为悠久的华人历史文化遗产地，这里还是世界上延续时间最长，从来没有间断的唐人街，这里的“千禧年大龙”也是世界上最大的龙，每年会被唤醒两次，一次是在农历新年，另一次则是在蒙巴节（Moomba）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F84606cc403cfe533312effec126c32a9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D600%26cropW%3D800%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D647&q=75)
+![墨尔本唐人街牌坊当年的设计大样和落成后的样子。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F84606cc403cfe533312effec126c32a9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D600%26cropW%3D800%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D647&q=75)
 
 墨尔本唐人街牌坊当年的设计大样和落成后的样子。 ( Supplied )
 
 他说，170多年来，墨尔本市中心的唐人街一直是华人生活、工作、社交和社团活动的枢纽。虽然经历了风风雨雨，例如疫情期间和后疫情时代的萧条，但是目前的唐人街已经成为集旅游、餐饮、教育与文化传承、社区组织和文化庆典大型活动为一体的地方。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9296504627ce4aac102d07ce95d209fc%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D840%26cropW%3D1260%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![上周六，墨尔本华社在唐人街举行了牌坊50周岁庆生仪式。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9296504627ce4aac102d07ce95d209fc%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D840%26cropW%3D1260%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 上周六，墨尔本华社在唐人街举行了牌坊50周岁庆生仪式。 ( Supplied: Zhen Lim/CMS )
 
@@ -3108,7 +3108,7 @@ DFAT提醒，需要紧急领事协助的澳大利亚人，可拨打领事紧急�
 
 澳大利亚警方近期针对犯罪网络的打击行动波及部分华人消费者，他们从中国集运的合法包裹和货物滞留在受影响的监管仓，迟迟无法清关取出。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F33eaf716ea62982a0db28a1f2ec8fe1a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D450%26cropW%3D800%26xPos%3D0%26yPos%3D75%26width%3D862%26height%3D485&q=75)
+![一套橱柜打包前和打包后](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F33eaf716ea62982a0db28a1f2ec8fe1a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D450%26cropW%3D800%26xPos%3D0%26yPos%3D75%26width%3D862%26height%3D485&q=75)
 
 张女士担心，她的橱柜可能被扣留在受影响的仓库。 ( Supplied: Amy Zhang )
 
@@ -3120,7 +3120,7 @@ DFAT提醒，需要紧急领事协助的澳大利亚人，可拨打领事紧急�
 
 张女士认为，负责运输她的橱柜的物流公司可能受到了澳大利亚警方近期打击涉嫌进口非法烟草和电子烟行动的影响。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb8ad3ff84d9ca95f0d7b99e61dac338f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1847%26cropW%3D2770%26xPos%3D0%26yPos%3D937%26width%3D862%26height%3D575&q=75)
+![A police officer checking some boxes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb8ad3ff84d9ca95f0d7b99e61dac338f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1847%26cropW%3D2770%26xPos%3D0%26yPos%3D937%26width%3D862%26height%3D575&q=75)
 
 多机构联合打击小组（MAST）表示，已捣毁两个犯罪网络。 ( Supplied: Australian Federal Police )
 
@@ -3140,7 +3140,7 @@ DFAT提醒，需要紧急领事协助的澳大利亚人，可拨打领事紧急�
 
 她表示，现在完全没有头绪，不知道什么时候能够送到。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c9bff8bf92a6347e82626ce965a13ac%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2500%26cropW%3D3750%26xPos%3D0%26yPos%3D821%26width%3D862%26height%3D575&q=75)
+![boxes of cigarettes](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c9bff8bf92a6347e82626ce965a13ac%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2500%26cropW%3D3750%26xPos%3D0%26yPos%3D821%26width%3D862%26height%3D575&q=75)
 
 警方在多次搜查行动中查获了价值超过250万澳元的非法烟草产品。 ( Supplied: Australian Federal Police )
 
@@ -3150,7 +3150,7 @@ ABF在回复ABC的声明中没有透露这家公司的名称。
 
 ABC还询问ABF，目前受影响的仓库中有多少合法包裹被扣留，以及这些货物最终将如何处理。ABF以案件已经进入司法程序为由，拒绝置评。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F68872df08931022bc583111cd41e5553%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D705%26cropW%3D1058%26xPos%3D99%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Dozens of boxes piled up in a yard](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F68872df08931022bc583111cd41e5553%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D705%26cropW%3D1058%26xPos%3D99%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 ABF暂停了一家物流公司的监管仓运营许可证。 ( Supplied: Australian Federal Police )
 
@@ -3162,7 +3162,7 @@ ABF暂停了一家物流公司的监管仓运营许可证。 ( Supplied: Austral
 
 游戏屋连同运费总共花费约四万元人民币（约合8300澳元）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdddaaa0fd00192fbca9e118dd8f3d9cc%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D33%26width%3D862%26height%3D575&q=75)
+![A cubby house before and after they were packed for shipping.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdddaaa0fd00192fbca9e118dd8f3d9cc%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D533%26cropW%3D800%26xPos%3D0%26yPos%3D33%26width%3D862%26height%3D575&q=75)
 
 赵女士说，她四岁的儿子一直盼着那座儿童游戏屋能早日送到。 ( Supplied: Mory Zhao )
 
@@ -3182,7 +3182,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 西悉尼大学（Western Sydney University）犯罪学讲师郭绮雯博士（Sharon Kwok）表示，“一站式”物流公司能够提高供应链效率，但如果供应链中的某个环节遭到犯罪活动渗透，也可能为有组织犯罪创造机会。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0e4dc179fb9bad68ec21b4bc4e078a1c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1000%26cropW%3D1500%26xPos%3D0%26yPos%3D500%26width%3D862%26height%3D575&q=75)
+![Police officer arrests a person in black top.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0e4dc179fb9bad68ec21b4bc4e078a1c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1000%26cropW%3D1500%26xPos%3D0%26yPos%3D500%26width%3D862%26height%3D575&q=75)
 
 此次打击行动中，共有七人被起诉。 ( Supplied: Australian Federal Police )
 
@@ -3196,7 +3196,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 他说，涉及非法活动的物流公司也可能对合法经营的企业造成影响。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5e9aeac2a0c57f34e1956f160fc4b0ca%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D345%26cropW%3D518%26xPos%3D0%26yPos%3D367%26width%3D862%26height%3D575&q=75)
+![A middle aged man](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5e9aeac2a0c57f34e1956f160fc4b0ca%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D345%26cropW%3D518%26xPos%3D0%26yPos%3D367%26width%3D862%26height%3D575&q=75)
 
 刘先生是拼乐物流的总经理，在中澳货运行业已有十多年经验。 ( Supplied: Kevin Liu )
 
@@ -3214,7 +3214,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 路透社报道，卫星图像显示，南中国海有争议海域西沙群岛中国所称的羚羊礁（越南称为海參岩）附近的一座岛屿鸭公岛（越南称为Đảo Ba Ba）发现了新的设施。分析人士认为，中国正在该岛建设其最大的军事基地。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feb0c466b3adf9eb0000d18eb7e6a7d1d%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D613%26cropW%3D1089%26xPos%3D0%26yPos%3D128%26width%3D862%26height%3D485&q=75)
+![最新卫星图像显示，中国似乎正在鸭公岛建设其最大的南中国海军事基地。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feb0c466b3adf9eb0000d18eb7e6a7d1d%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D613%26cropW%3D1089%26xPos%3D0%26yPos%3D128%26width%3D862%26height%3D485&q=75)
 
 最新卫星图像显示，中国似乎正在鸭公岛建设其最大的南中国海军事基地。 ( Vantor/Handout via Reuters )
 
@@ -3226,7 +3226,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 卫星图像供应商Vantor表示，其于8月17日拍摄了最新图像，并指出其他图像显示，该建筑的建设始于3月和4月。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F487f2a2f9039c44e75f21636c7f736da%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D739%26cropW%3D1109%26xPos%3D0%26yPos%3D65%26width%3D862%26height%3D575&q=75)
+![卫星图像证实，对该岛的建设始于今年3、4月间。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F487f2a2f9039c44e75f21636c7f736da%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D739%26cropW%3D1109%26xPos%3D0%26yPos%3D65%26width%3D862%26height%3D575&q=75)
 
 卫星图像证实，对该岛的建设始于今年3、4月间。 ( Vantor/Handout via Reuters )
 
@@ -3244,7 +3244,7 @@ Vantor发言人表示，虽然这些建筑的用途尚不明确，但“鸭公�
 
 越南外交部在发稿前未回复路透社的置评请求。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9d6e10b9a9a28a7e7feebfcc11caf6b8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D667%26cropW%3D1000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![在特朗普第二个任期内，美国收紧了对个签证类别的发放。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9d6e10b9a9a28a7e7feebfcc11caf6b8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D667%26cropW%3D1000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 在特朗普第二个任期内，美国收紧了对个签证类别的发放。 ( Supplied: US government )
 
@@ -3280,7 +3280,7 @@ H-1B是美国针对高技能外国劳工的工作签证项目，允许美国雇�
 
 在周二（8月25日）举行的中国外交部例行记者会上，发言人林剑就相关问题回应说：“对于美国的签证政策，我不作评论。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F23b182cf07a1626ce1899ee7dbf460d1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Image of a six year old boy drinking a sugary drink (cola) through a straw sitting at a table in a restaurant.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F23b182cf07a1626ce1899ee7dbf460d1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 研究人员表示，征税将改善澳大利亚的牙齿健康状况。 ( Getty Images: Steven Robinson Pictures )
 
@@ -3318,7 +3318,7 @@ H-1B是美国针对高技能外国劳工的工作签证项目，允许美国雇�
 
 *2026-08-25*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffc77f9369973222ec2045a4ad60b1f04%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
+![美国采访公布了针对伊朗的“史上最严厉”的经济制裁。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffc77f9369973222ec2045a4ad60b1f04%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
 
 美国采访公布了针对伊朗的“史上最严厉”的经济制裁。 ( AP: Julia Demaree Nikhinson )
 
@@ -3352,7 +3352,7 @@ H-1B是美国针对高技能外国劳工的工作签证项目，允许美国雇�
 
 美国和以色列对伊朗发动的空袭已过去近六个月。这场冲突导致地区航运瘫痪，石油供应受阻，并对美国和全球经济造成了冲击。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F600d8bbb273645a1cdeccc0330e0e8c6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1997%26cropW%3D3000%26xPos%3D0%26yPos%3D94%26width%3D862%26height%3D575&q=75)
+![Chinese President Xi Jinping shakes hands with Indian Prime Minister Narendra Modi.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F600d8bbb273645a1cdeccc0330e0e8c6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1997%26cropW%3D3000%26xPos%3D0%26yPos%3D94%26width%3D862%26height%3D575&q=75)
 
 消息人士透露，中国国家主席习近平或将率领庞大代表团出席下月在新德里举行的金砖国家峰会。这将是他七年来首次访问印度，也是印中两国关系缓和的又一迹象。 ( Reuters: Damir Sagolj, file )
 
@@ -3386,7 +3386,7 @@ H-1B是美国针对高技能外国劳工的工作签证项目，允许美国雇�
 
 尽管中印两国仍是竞争对手，但美国总统特朗普的贸易政策却为两国创造了一个共识领域，习近平的出席表明，双方都不希望外部压力破坏金砖国家合作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9e591909c9b638af0db63d3adecaa842%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1299%26cropW%3D1949%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A blue and purple circuit board.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9e591909c9b638af0db63d3adecaa842%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1299%26cropW%3D1949%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 台北已起诉九名涉嫌向中国非法出口高端AI服务器的人士。 ( Getty Images: Berkah )
 
@@ -3420,7 +3420,7 @@ Mon 24 Aug 2026 at 12:43pm
 
 Mon 24 Aug 2026 at 12:51pm
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdd428d9331f91fd661e59aee470ab8b8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D144%26cropW%3D256%26xPos%3D0%26yPos%3D56%26width%3D862%26height%3D485&q=75)
+![印度启动和海上搜寻与救助工作。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdd428d9331f91fd661e59aee470ab8b8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D144%26cropW%3D256%26xPos%3D0%26yPos%3D56%26width%3D862%26height%3D485&q=75)
 
 ( cc: stockcake.com )
 
@@ -3462,7 +3462,7 @@ Has Video Duration: 3 minutes 13 seconds .
 
 Wednesday Finance with David Chau
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 Has Video Duration: 1 minute 42 seconds .
 
@@ -3476,7 +3476,7 @@ Has Video Duration: 1 minute 42 seconds .
 
 印度海岸警卫队和海军周日继续在印度东海岸孟加拉湾海域展开搜救。上周五，一艘悬挂巴拿马国旗、载有24名船员的货轮沉没，目前已有两名中国籍船员获救，仍有22人下落不明。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feec2871c4a86c3afef2b5f7fd8266dec%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D281%26cropW%3D500%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![MV Ocean Winner是一艘注册在巴拿马的货轮。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feec2871c4a86c3afef2b5f7fd8266dec%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D281%26cropW%3D500%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker.com/ )
 
@@ -3500,7 +3500,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 印度海岸警卫队发言人说，海岸警卫队已从斯里维贾亚普拉姆（Sri Vijaya Puram，原名布莱尔港Port Blair）派出两艘船只，参与搜救行动。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9cbdc79e152e906c78ba89f7bda7c0bd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1123%26cropW%3D1685%26xPos%3D616%26yPos%3D703%26width%3D862%26height%3D575&q=75)
+![赖清德总统表示，他希望朝野能够共同支持国防预算，“和平只能通过实力 来保障，一寸领土都不能牺牲”。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9cbdc79e152e906c78ba89f7bda7c0bd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1123%26cropW%3D1685%26xPos%3D616%26yPos%3D703%26width%3D862%26height%3D575&q=75)
 
 赖清德总统表示，他希望朝野能够共同支持国防预算，“和平只能通过实力 来保障，一寸领土都不能牺牲”。 ( Reuters: Ann Wang, file )
 
@@ -3526,7 +3526,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 2024年初以来，中国海警在金门周边由台湾控制的海域开展了常态化“执法”巡查，这引发了台北方面的愤怒。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcf788740220402b3b568b3042b28f038%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Pauline Hanson at a press conference.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcf788740220402b3b568b3042b28f038%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 一国党党魁汉森澄清说该党的移民政策就是削减现政府移民总数的一半。 ( ABC News: Keane Bourke )
 
@@ -3568,7 +3568,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 然而，民调显示，澳大利亚选民更信任一国党在移民管理方面的表现，认为其优于两大政党。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdfc744c034bcb452079a31619a5156a9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D580%26cropW%3D870%26xPos%3D165%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![The dimly lit inside of a large warehouse looking down at rows of server racks.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdfc744c034bcb452079a31619a5156a9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D580%26cropW%3D870%26xPos%3D165%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 在澳大利亚，数据中心犹如雨后春笋一样蓬勃出现在各地，引发各界关注。 ( Supplied: Google )
 
@@ -3606,7 +3606,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 澳洲政府决定优先处理境内签证申请，此举引发了一些家庭的批评，他们呼吁对境外申请人给予公平对待。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F77ab0bd9dd1adb21a61ae896993df298%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D540%26cropW%3D960%26xPos%3D0%26yPos%3D405%26width%3D862%26height%3D485&q=75)
+![胡女士牵着女儿的手。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F77ab0bd9dd1adb21a61ae896993df298%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D540%26cropW%3D960%26xPos%3D0%26yPos%3D405%26width%3D862%26height%3D485&q=75)
 
 胡女士牵着女儿的手。 ( Supplied: Amy Hu )
 
@@ -3638,7 +3638,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 胡女士表示，她觉得决策者“并不关心下一代”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0ccbbdd4e38abed175abd4166bee9b89%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![An elderly man smiles widely as he squats to hug and play with three small children in front of an office building.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0ccbbdd4e38abed175abd4166bee9b89%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 旅居海外的父母在等待获得永久居留签证方面，已经面临漫长等待。 ( AP: Andy Wong )
 
@@ -3652,7 +3652,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 根据内政部网站的信息，在7月政策调整之前，今年提交的父母签证预计平均处理时间为15至33年。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7b6f1c00ecdec81b0acb63c71546ceaa%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D637%26cropW%3D956%26xPos%3D253%26yPos%3D263%26width%3D862%26height%3D575&q=75)
+![asia family](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7b6f1c00ecdec81b0acb63c71546ceaa%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D637%26cropW%3D956%26xPos%3D253%26yPos%3D263%26width%3D862%26height%3D575&q=75)
 
 余女士父母的签证已经等了七年。 ( Supplied: Evon Yu )
 
@@ -3702,7 +3702,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 辛格先生表示，他认为境外父母签证申请仍将与境内申请一并处理，但处理速度会比以前慢。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2ee5753d80da3d04f5a6be478bc308f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D800%26cropW%3D1200%26xPos%3D0%26yPos%3D200%26width%3D862%26height%3D575&q=75)
+![Migration Agent Rajwant Singh](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2ee5753d80da3d04f5a6be478bc308f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D800%26cropW%3D1200%26xPos%3D0%26yPos%3D200%26width%3D862%26height%3D575&q=75)
 
 移民代理拉杰万特·辛格表示，受影响的家庭需要了解新政策的具体内容。 ( Supplied )
 
@@ -3730,7 +3730,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 *2026-08-21*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F41baf56331396a326de3118007e7e573%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2812%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![A close-up of Donald Trump](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F41baf56331396a326de3118007e7e573%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2812%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 特朗普誓言要对伊朗发动“前所未有的”经济战。 ( Reuters: Kylie Cooper )
 
@@ -3742,7 +3742,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 美国财政部长贝森特在接受美国CNBC采访时表示：“这项行动将在伊朗奏效，我们将推翻这个政权。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F18f8c2e7927f68a0c677d10615b52a50%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![美国财长贝森特表示，下周一将公布针对德黑兰的“史上最强”经济制裁。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F18f8c2e7927f68a0c677d10615b52a50%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 美国财长贝森特表示，下周一将公布针对德黑兰的“史上最严厉”经济制裁。 ( AP: Jacquelyn Martin )
 
@@ -3770,7 +3770,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 上周，伊朗总统马苏德·佩泽希齐扬（Masoud Pezeshkian）在国家电视台发表讲话，承认了经济损失，并将高通胀归咎于美国封锁伊朗港口和制裁伊朗石油出口。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F72738660ff7fb114a6665258a1e83e3a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A close up of a charging plug in an electric car.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F72738660ff7fb114a6665258a1e83e3a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 2026年上半年，澳洲电动汽车市场份额几乎增长了两倍。 ( ABC News: Matt Roberts )
 
@@ -3802,7 +3802,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 业内人士认为，传统汽车维修技师也需要逐步掌握电池、电机和高压系统等新技术。随着电动车销量持续增长，澳大利亚汽车维修行业正在经历一场从“发动机时代”向“电动时代”的转型。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3eec1a5e035d253e01ea66b0c8852789%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D724%26cropW%3D1086%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Housing construction](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3eec1a5e035d253e01ea66b0c8852789%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D724%26cropW%3D1086%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 联邦政府何时能够履行建造120万套住房的协议的前景越发黯淡。 ( ABC News: John Gunn )
 
@@ -3836,7 +3836,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 *2026-08-20*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5527933bb947fc2e972f82cd0d326321%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D860%26cropW%3D1529%26xPos%3D7%26yPos%3D643%26width%3D862%26height%3D485&q=75)
+![Australian Border Force seize illegal cigarettes in Northern Territory](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5527933bb947fc2e972f82cd0d326321%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D860%26cropW%3D1529%26xPos%3D7%26yPos%3D643%26width%3D862%26height%3D485&q=75)
 
 澳大利亚和中国联合开展行动，打击非法烟草走私行为，已有超过60人被捕。 ( Australian Border Force )
 
@@ -3872,7 +3872,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 “最理想的情况这些非法烟草集装箱根本无法成功越过边境。来自外国合作伙伴的情报，对于打击这种跨国严重有组织犯罪至关重要。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9a14f6edd5cb0d4c3cf6405fd6d06521%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
+![South Korea's President Lee Jae Myung takes a selfie with China's President Xi Jinping](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9a14f6edd5cb0d4c3cf6405fd6d06521%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D575&q=75)
 
 今年年初，韩国总统李在明用中国领导人习近平赠送的智能手机与他自拍。 ( AFP: Yonhap )
 
@@ -3906,7 +3906,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 *2026-08-19*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb7410eb494fde8520e036909449af0a4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![A piece of land with the Australian flag and the Chinese flag next to each other with a big crack separating the two](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb7410eb494fde8520e036909449af0a4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 澳中关系近来出现大量裂痕。 ( ABC News: Jarrod Fankhauser )
 
@@ -3930,7 +3930,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 此次争端发生在澳中关系日益复杂的背景下，两国都力求在维护经济和人文联系的同时，管控安全和技术领域的担忧。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff3b29fa8696aef16532b087a70fdab22%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![由于台海关系紧张，金门对厦门的防守也在加强。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff3b29fa8696aef16532b087a70fdab22%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 由于台海关系紧张，金门对不远的厦门的防守也在加强。 ( Reuters: Ann Wang, file )
 
@@ -3988,7 +3988,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 *2026-08-18*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5f5ab2b9c46819e6517246771e5b81fd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2208%26cropW%3D3925%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![澳大利亚警方查出了非法走私的香烟等物品。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5f5ab2b9c46819e6517246771e5b81fd%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2208%26cropW%3D3925%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 澳大利亚警方查出了非法走私的香烟等物品。 ( Supplied )
 
@@ -4010,7 +4010,7 @@ MAST联合指挥官约翰·沃森（John Watson）表示，这些“内部人员
 
 警方搜查了新州和维州14处地点，查扣了与该犯罪集团有关的物流企业超过2500万澳元资产。澳大利亚边境执法局（Australian Border Force，ABF）也暂停了涉嫌违规的悉尼和布里斯班相关企业的仓库经营许可证。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fec062f0294093b828a0f58624db25085%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D534%26cropW%3D802%26xPos%3D198%26yPos%3D215%26width%3D862%26height%3D575&q=75)
+![大型跨境物流与仓储服务公司Top Logistics Australia是许多货代的清关行。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fec062f0294093b828a0f58624db25085%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D534%26cropW%3D802%26xPos%3D198%26yPos%3D215%26width%3D862%26height%3D575&q=75)
 
 大型跨境物流与仓储服务公司Top Logistics Australia是许多货代的清关行。 ( Supplied )
 
@@ -4020,13 +4020,13 @@ Peter Ping Xie是大型跨境物流与仓储服务公司Top Logistics Australia�
 
 他说，这些犯罪网络“组织严密、根基稳固”，警方此次调查不仅要打击相关犯罪活动，还希望全面厘清其运作方式，进一步提升未来针对有组织犯罪和边境走私活动的调查能力。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c168be4ebf72b2c55594b755fe00c57%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3260%26cropW%3D4890%26xPos%3D55%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![中国高端制造业正在蓬勃发展，但内需依旧疲软。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c168be4ebf72b2c55594b755fe00c57%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3260%26cropW%3D4890%26xPos%3D55%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 中国高端制造业正在蓬勃发展，但内需依旧疲软。 ( Reuters: Maxim Shemetov )
 
 中国国家统计局昨天（8月17日）公布的数据显示，中国的双速经济越发表现各异：
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8a442b1175d8c77f8f55c61b31cd93a6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![中国总理李强承诺将努力实现年度经济发展目标。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8a442b1175d8c77f8f55c61b31cd93a6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 中国总理李强承诺将努力实现年度经济发展目标。 ( Reuters: Go Nakamura/Pool/file )
 
@@ -4060,7 +4060,7 @@ Carol Kong认为，中国经济不会再经历高速增长。
 
 “澳大利亚企业在分析未来中国经济时，必须牢记这一点。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2f940eb07c148ab330049f32e50da9fa%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2000%26cropW%3D3000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![台湾总统赖清德在8月13日新北市视察了在地下停车场设立的临时医疗病房。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2f940eb07c148ab330049f32e50da9fa%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2000%26cropW%3D3000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 台湾总统赖清德在8月13日新北市视察了在地下停车场设立的临时医疗病房。此次演习是与一年一度的汉光军事演习同期举行的韧性训练的一部分。 ( Reuters: Ann Wang )
 
@@ -4084,7 +4084,7 @@ Carol Kong认为，中国经济不会再经历高速增长。
 
 上周，台湾的年度汉光军演结束，演习模拟了包括如何突破中国可能实施的海上封锁在内的多种作战场景。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdaafc2c63590a4495e5fcb4c2873c3e9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D924%26cropW%3D1386%26xPos%3D285%26yPos%3D90%26width%3D862%26height%3D575&q=75)
+![An elderly woman is seen from behind, using a walker inside her home.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdaafc2c63590a4495e5fcb4c2873c3e9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D924%26cropW%3D1386%26xPos%3D285%26yPos%3D90%26width%3D862%26height%3D575&q=75)
 
 超过15万澳大利亚人正在等待政府资助的部分或全部居家养老护理津贴。 ( Four Corners )
 
@@ -4120,7 +4120,7 @@ Carol Kong认为，中国经济不会再经历高速增长。
 
 *2026-08-17*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F54a5f13422a77ec4ab8f43a1476bb1ac%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3510%26cropW%3D6240%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D485&q=75)
+![Penny Wong](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F54a5f13422a77ec4ab8f43a1476bb1ac%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3510%26cropW%3D6240%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D485&q=75)
 
 《澳大利亚人报》获得的信函显示，黄英贤援引《对外关系法》宣布澳大利亚国立大学与山东大学的合作协议无效且无法执行。 ( ABC News: Ian Cutmore )
 
@@ -4142,7 +4142,7 @@ Carol Kong认为，中国经济不会再经历高速增长。
 
 外长黄英贤的发言人对《澳大利亚人报》表示：“澳大利亚政府仍然坚定致力于符合澳大利亚外交政策的国际教育和研究合作。与所有国家一样，澳大利亚采取措施保护敏感研究、主权能力和国家安全。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F22aeb6ef4e78fe4d8182ca72acf44b0d%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1817%26cropW%3D2725%26xPos%3D0%26yPos%3D171%26width%3D862%26height%3D575&q=75)
+![Firearms displayed, gun amnesty, weapons generic image.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F22aeb6ef4e78fe4d8182ca72acf44b0d%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1817%26cropW%3D2725%26xPos%3D0%26yPos%3D171%26width%3D862%26height%3D575&q=75)
 
 自11月2日起，新州民众上缴超额拥有的火器可得到最多1000澳元回购补偿金。 ( AAP: Joel Carrett )
 
@@ -4164,7 +4164,7 @@ Carol Kong认为，中国经济不会再经历高速增长。
 
 西澳工党部长约翰·凯里（John Carey）则表示，该州支持全国性的枪支回购计划。目前，政府已经回购了8.3万支火器，遥遥领先。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2369b6532f993df84f7dd3af7a2b9335%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2811%26cropW%3D4217%26xPos%3D195%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A man jogs past a brown brick house that has a large sign attached to the fence indicating it is for sale.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2369b6532f993df84f7dd3af7a2b9335%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2811%26cropW%3D4217%26xPos%3D195%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 艾伦·科勒表示，澳大利亚住房问题很大程度上源于2000年代初开始的住房监管与放开移民之间的碰撞。 ( ABC News: Danielle Bonica )
 
@@ -4198,7 +4198,7 @@ ABC财经节目主持人兼专栏作家艾伦·科勒（Alan Kohler）在一篇 
 
 维州大选一关键选区的自由党候选人接受党内“谈话”。此前外界质疑他与一个为未指明的政治竞选活动招募留学生志愿者的项目存在关联。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4f127f5c0c443eb916202e6bf75a5a34%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1600%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![周六学生活动现场展示的一张海报，同一展架下方可见自由党竞选口号。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4f127f5c0c443eb916202e6bf75a5a34%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1600%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 周六学生活动现场展示的一张海报，同一展架下方可见自由党竞选口号。 ( Supplied )
 
@@ -4208,7 +4208,7 @@ ABC财经节目主持人兼专栏作家艾伦·科勒（Alan Kohler）在一篇 
 
 此前，澳大利亚广播公司（ABC）就孙先生与上周末一场向国际学生推介的志愿者活动之间的关系提出问询，上述声明正是在此之后发布的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4dbcb8f0b1e93638ec7653fef1ddf4aa%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D788%26cropW%3D1182%26xPos%3D0%26yPos%3D292%26width%3D862%26height%3D575&q=75)
+![墨尔本东南部格伦韦弗利选区自由党候选人杰克·孙在辛德尔火车站（Syndal station）开展竞选活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4dbcb8f0b1e93638ec7653fef1ddf4aa%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D788%26cropW%3D1182%26xPos%3D0%26yPos%3D292%26width%3D862%26height%3D575&q=75)
 
 墨尔本东南部格伦韦弗利选区自由党候选人杰克·孙在辛德尔火车站（Syndal station）开展竞选活动 ( Facebook: Jacky Sun )
 
@@ -4228,7 +4228,7 @@ ABC财经节目主持人兼专栏作家艾伦·科勒（Alan Kohler）在一篇 
 
 “他们说，这基本上是为社区服务，因为政府想了解当地犯罪率以及民众对政府政策的满意度，” 她说。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc0fee2e1f98785d177ddce576982de2b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D929%26cropW%3D1393%26xPos%3D596%26yPos%3D1272%26width%3D862%26height%3D575&q=75)
+![a close up image of the poster asking for volunteers to participate in tasks like letter dropping](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc0fee2e1f98785d177ddce576982de2b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D929%26cropW%3D1393%26xPos%3D596%26yPos%3D1272%26width%3D862%26height%3D575&q=75)
 
 志愿者招募海报的英文版本显示，参与者可以通过基层竞选活动积累经验。 ( Supplied )
 
@@ -4242,7 +4242,7 @@ ABC财经节目主持人兼专栏作家艾伦·科勒（Alan Kohler）在一篇 
 
 “[图片]与他在社交媒体上发布的参选宣传海报完全一致，”艾登说。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3b2d6d01d8b448eeff51663686e03a8f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1319%26cropW%3D742%26xPos%3D89%26yPos%3D0%26width%3D862%26height%3D1533&q=75)
+![The underside of a sign advertising for volunteers, shows a Liberal slogan and a 'J',](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3b2d6d01d8b448eeff51663686e03a8f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1319%26cropW%3D742%26xPos%3D89%26yPos%3D0%26width%3D862%26height%3D1533&q=75)
 
 现场人士称，志愿者招募海报展架的背面，是自由党候选人杰克·孙的竞选宣传海报。 ( Supplied )
 
@@ -4260,7 +4260,7 @@ ABC财经节目主持人兼专栏作家艾伦·科勒（Alan Kohler）在一篇 
 
 传单上的报名链接目前已失效，ABC联系英文海报上注明的“Daisy Song Consulting”电子邮件地址，亦未获回应。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc9a6943c26da9af704cd004d7fe7e263%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2403%26cropW%3D3204%26xPos%3D51%26yPos%3D45%26width%3D862%26height%3D647&q=75)
+![a social media image labelled Chinese-Australian community leaders with a headshot of Daisy Song and Jacky Sun](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc9a6943c26da9af704cd004d7fe7e263%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2403%26cropW%3D3204%26xPos%3D51%26yPos%3D45%26width%3D862%26height%3D647&q=75)
 
 今年早些时候，杰克·孙及其妻子、科学家宋丹姿均获选参加在堪培拉举行的中澳社区领袖峰会。 ( LinkedIn )
 
@@ -4270,7 +4270,7 @@ ABC财经节目主持人兼专栏作家艾伦·科勒（Alan Kohler）在一篇 
 
 ABC将海报图片提供给维州自由党，并询问其是否被用于为杰克·孙在格伦韦弗利的竞选活动或更广泛的自由党竞选招募志愿者。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F989bac43cd051f4ad2e8034ee901a1cf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2945%26cropW%3D4417%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Two flyers pictured side by side, one in Mandarin and one in English, recruiting volunteers](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F989bac43cd051f4ad2e8034ee901a1cf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2945%26cropW%3D4417%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 一张展示志愿者招募项目宣传材料的照片，材料分别以英文和中文印制。 ( Supplied )
 
@@ -4292,7 +4292,7 @@ JR Academy发言人表示，这个团体自称“BestWay Community Network”，
 
 “他们来到活动现场是为了招募志愿者，在我们与他们的沟通中，从未提及任何政党背景，”发言人说。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fab3d7c5d4502a62b7bc962d616e48d6f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1350%26xPos%3D193%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A screenshot of a message in Mandarin and a partial translation in english side by side](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fab3d7c5d4502a62b7bc962d616e48d6f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1350%26xPos%3D193%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 BestWay Community Network发给活动组织方的一则信息的简译版。 ( ABC News )
 
@@ -4316,7 +4316,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 澳大利亚总理阿尔巴尼斯今天一早召开记者会表示，他与美国总统特朗普举行了一次“富有成效、建设性、长时间且内容充实”的电话会谈，特朗普同意考虑豁免对澳大利亚征收12.5%的新关税。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F66d71495109bd1e832238f804eb08a27%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D905%26cropW%3D1610%26xPos%3D341%26yPos%3D104%26width%3D862%26height%3D485&q=75)
+![Anthony Albanese gestures as he talks to reporters outside parliament house.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F66d71495109bd1e832238f804eb08a27%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D905%26cropW%3D1610%26xPos%3D341%26yPos%3D104%26width%3D862%26height%3D485&q=75)
 
 阿尔巴尼斯总理今天向媒体通报了他与美国总统特朗普的通电话的情况。 ( ABC News: Matt Roberts )
 
@@ -4350,7 +4350,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 阿尔巴尼斯说，政府将纠正移民体系审查中发现的问题，但不会采取破坏社会和谐的做法。他批评一些政治力量试图利用移民问题制造分裂，并强调政府希望澳大利亚“更加团结”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F54a5f13422a77ec4ab8f43a1476bb1ac%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3512%26cropW%3D5268%26xPos%3D486%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Penny Wong in front of an Australian flag.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F54a5f13422a77ec4ab8f43a1476bb1ac%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3512%26cropW%3D5268%26xPos%3D486%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 黄英贤将于周五在洛伊研究所发表演讲，就分裂问题发出警告。 ( ABC News: Ian Cutmore )
 
@@ -4398,7 +4398,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 *2026-08-12*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffd853de3264045c404723a2d46331034%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![A graphic of a research vessel sailing through a map of Micronesia](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffd853de3264045c404723a2d46331034%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 安全专家担心中国的民用科考船队正被用于在潜在冲突中收集情报。 ( ABC News: Graphics by Jarrod Fankhauser )
 
@@ -4438,7 +4438,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 中国则坚称其船只在太平洋的活动合法正当。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F64e5a3962d8478b286413a9fe1f06ba7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1244%26cropW%3D1866%26xPos%3D264%26yPos%3D265%26width%3D862%26height%3D575&q=75)
+![A rocket launches from the sea leaving smoke in its wake.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F64e5a3962d8478b286413a9fe1f06ba7%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1244%26cropW%3D1866%26xPos%3D264%26yPos%3D265%26width%3D862%26height%3D575&q=75)
 
 今年7月，中国一艘战略核潜艇成功发射了一枚可携带核弹头的洲际导弹。 ( CCTV. )
 
@@ -4494,7 +4494,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 中国前国务院总理朱镕基因病医治无效，于2026年8月12日上午11时06分在北京逝世，享年98岁。中国官媒新华社今天（8月12日）发布消息称，中共中央、全国人大常委会、国务院、全国政协联合发布讣告，宣布朱镕基逝世。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F37192463c7bb7a46577113eed8998ae6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1136%26cropW%3D2019%26xPos%3D0%26yPos%3D142%26width%3D862%26height%3D485&q=75)
+![朱镕基1928年10月出生于湖南长沙，1998年至2003年担任中国国务院总理。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F37192463c7bb7a46577113eed8998ae6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1136%26cropW%3D2019%26xPos%3D0%26yPos%3D142%26width%3D862%26height%3D485&q=75)
 
 朱镕基1928年10月出生于湖南长沙，1998年至2003年担任中国国务院总理。 ( REUTERS: Andy Mettler )
 
@@ -4504,7 +4504,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 朱镕基1928年10月出生于湖南长沙，1998年至2003年担任中国国务院总理。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F310a0d4f98bcbe8fdc41ca4b7efcbaf6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2400%26cropW%3D3600%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![朱镕基出席19大，旁边是吴邦国和张高丽。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F310a0d4f98bcbe8fdc41ca4b7efcbaf6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2400%26cropW%3D3600%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 朱镕基在2017年出席中共十九大相关活动，此后极少公开露面。 ( Supplied:REUTERS/Jason Lee )
 
@@ -4522,7 +4522,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 独立学者邓聿文表示，让中国加入WTO是朱镕基最大的功劳。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc951503b212d400db5535f0b0748a0e5%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D91%26width%3D862%26height%3D575&q=75)
+![WTO标语牌与驴车](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc951503b212d400db5535f0b0748a0e5%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D91%26width%3D862%26height%3D575&q=75)
 
 25年前，中国在时任总理朱镕基的努力下加入了世贸组织。 ( Supplied: REUTERS )
 
@@ -4576,7 +4576,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 澳大利亚前驻华大使傅关汉表示，两国关系依然脆弱，易受冲击，并称对堪培拉而言，稳定“仍是一个目标，而非理所当然”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7285a12baf671cf57366430829208855%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1374%26cropW%3D2443%26xPos%3D0%26yPos%3D242%26width%3D862%26height%3D485&q=75)
+![Chinese and Australian flags at an event in Shanghai](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7285a12baf671cf57366430829208855%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1374%26cropW%3D2443%26xPos%3D0%26yPos%3D242%26width%3D862%26height%3D485&q=75)
 
 前澳洲驻华大使表示，澳中关系仍处于微妙之中，不可掉以轻心。 ( Reuters: Aly Song )
 
@@ -4592,7 +4592,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 这位前大使表示，中澳两国永远不会走近，因为两国对该地区的未来发展方向有着截然不同的愿景。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F745871892e62fb6aa7f858bfb21e5ee3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D679%26cropW%3D1021%26xPos%3D0%26yPos%3D2%26width%3D862%26height%3D575&q=75)
+![A portrait of Graham Fletcher.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F745871892e62fb6aa7f858bfb21e5ee3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D679%26cropW%3D1021%26xPos%3D0%26yPos%3D2%26width%3D862%26height%3D575&q=75)
 
 傅关汉表示，稳定“并非理所当然”。 ( Twitter: Marise Payne )
 
@@ -4614,7 +4614,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 他还表示，“太平洋岛屿的动荡或政治危机可能会加剧双方在该地区争夺影响力的局面，堪培拉和北京将寻求不同的结果，并且双方都将派出军警人员在当地行动。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc275e9d545662d72026bf246bc620cb3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![takaichi sanae and anthony albanese with crown melon](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc275e9d545662d72026bf246bc620cb3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 日本首相高市早苗今年5月访澳时，将日本静冈县的蜜瓜交到总理阿尔巴尼斯手中。 ( X/@takaichi_sanae )
 
@@ -4644,7 +4644,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 他们指出，政府间通信可能属于机密材料，未经授权披露“可能构成刑事犯罪”，并警告，如果澳大利亚的外交伙伴认为其机密通信无法得到妥善保护，将对澳大利亚国家利益造成严重损害。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9562884149167d4f4a2929c3e67a9b77%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3072%26cropW%3D4608%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Closure signs in a Chinatown environment of a stalled up shopfront.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9562884149167d4f4a2929c3e67a9b77%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3072%26cropW%3D4608%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 法庭文件显示，皇冠面包饼店欠税务局大笔款项。 ( ABC News: Liam Patrick )
 
@@ -4678,7 +4678,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 *2026-08-11*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F738540fc6404a8e16d688167710c9805%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2803%26cropW%3D4983%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
+![Long March-7 Y7 rocket, carrying Tianzhou-6 cargo spacecraft](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F738540fc6404a8e16d688167710c9805%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2803%26cropW%3D4983%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
 
 此次发射失败，是长征七号甲自2020年3月首飞失败后，时隔六年再度遭遇任务挫折。 ( China Daily via REUTERS )
 
@@ -4702,7 +4702,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 目前，中国正在文昌航天中心备战嫦娥七号探月任务，计划探测月球南极，包括可能蕴含水冰的永久阴影区陨石坑。中国官方表示嫦娥七号将于2026年下半年发射，发射观察员指出本月下旬或存在发射窗口，任务所需的长征五号运载火箭及探测器已运抵文昌。长征五号是一款比长征七号甲更大的运载火箭。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa17265ec4f55eedeb5f0522b346112f5%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1079%26cropW%3D1619%26xPos%3D150%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Two round black cameras on a tripod behind a police van.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa17265ec4f55eedeb5f0522b346112f5%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1079%26cropW%3D1619%26xPos%3D150%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 今年6月，西澳州警方宣布，该警局将成为首个对公众使用实时人脸识别技术的警队。 ( Supplied )
 
@@ -4728,7 +4728,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 西澳州警方对此次试点的初步成果表示满意，该试点共触发33次警报并逮捕了18人。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F522271efd9dadf7edc7eed669adc9e9a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1350%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=50)
+![Residents and emergency personnel dig through debris of a collapsed building](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F522271efd9dadf7edc7eed669adc9e9a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1350%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=50)
 
 地震让哥伦比亚西部的多座城市受损严重，其中包括佩雷拉、基布多、卡利和马尼萨莱。 ( Reuters/Stringer )
 
@@ -4764,7 +4764,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 今年袭击中国的最强热带气旋“白海豚”于周日下午5点30分左右在浙江省东部沿海登陆，带来狂风暴雨，并引发了洪灾和山体滑坡预警。当局已将海上作业人员转移至安全地带，命令船只返港，并加强了对水库、山涧、山体滑坡易发区、建筑工地和旅游景点的检查。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbbbd9674090882efac1ccdb11e275c0c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2531%26cropW%3D4500%26xPos%3D0%26yPos%3D234%26width%3D862%26height%3D485&q=75)
+![昨天，台风“白海豚”到达上海，人们强撑着雨伞，以应对不断增强的风力。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbbbd9674090882efac1ccdb11e275c0c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2531%26cropW%3D4500%26xPos%3D0%26yPos%3D234%26width%3D862%26height%3D485&q=75)
 
 昨天，台风“白海豚”到达上海，人们强撑着雨伞，以应对不断增强的风力。 ( Reuters: Go Nakamura )
 
@@ -4780,7 +4780,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 中国中央气象台称，浙江中部和东部部分地区降雨量可能达到250-500毫米。台风“白海豚”登陆后将向西移动，之后在中国中部和西南部地区减速并逐渐减弱。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Facc99e4b6def6a9c10d2ef478ba74d25%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![台风“白海豚”过境上海，当地居民在暴雨过后，趟过住宅区的积水。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Facc99e4b6def6a9c10d2ef478ba74d25%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 台风“白海豚”过境上海，当地居民在暴雨过后，趟过住宅区的积水。 ( CNSPHOTO via Reuters )
 
@@ -4794,7 +4794,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 此外，“白海豚”还席卷了日本南部冲绳县，造成六人受伤，超过五万栋建筑断电。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5fa662788368b764ff0da81998b636d0%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3039%26cropW%3D4559%26xPos%3D5%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![8月7日的泰国校园枪击案造成9死23伤。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5fa662788368b764ff0da81998b636d0%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3039%26cropW%3D4559%26xPos%3D5%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 8月7日的泰国校园枪击案造成9死23伤。 ( Reuters: Tananchai Keawsowattana )
 
@@ -4814,7 +4814,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 在亚洲，泰国是枪支拥有率最高的国家。截至2023年，全国共有620万支注册枪支，可能还有400万支黑枪在流通。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1d0cb4f968c17806df0c2fdc130d0992%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3265%26cropW%3D4898%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Man running on a treadmill in a gym.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1d0cb4f968c17806df0c2fdc130d0992%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3265%26cropW%3D4898%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 维州警方表示，健身房会员在锻炼时应保管好钥匙和贵重物品，以防被盗。 ( Pexels: William Choquette )
 
@@ -4840,7 +4840,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 尽管经过多年的游说和政治动荡，香港祖籍人士仍然感到不满，因为在下周二即将到来的澳大利亚人口普查中，他们将会被认定为华人，而不是香港人。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbf8e859f6cb703f5916777a3b6dae073%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1680%26cropW%3D2983%26xPos%3D17%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+![2026年澳大利亚人口普查将于8月11日星期二举行。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbf8e859f6cb703f5916777a3b6dae073%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1680%26cropW%3D2983%26xPos%3D17%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 2026年澳大利亚人口普查将于8月11日星期二举行。
 
@@ -4856,7 +4856,7 @@ ABS告诉澳大利亚广播公司（ABC）：“香港祖源并不是澳大利�
 
 ABS补充，表格的其他问题可以帮助衡量澳大利亚的文化和种族多样性，包括出生国、父母的出生国和在家使用的语言。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F860d2cdb4c387b5550d3bdeec02f95a3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D742%26cropW%3D1113%26xPos%3D1%26yPos%3D63%26width%3D862%26height%3D575&q=75)
+![Kevin Yam standing in a park. He is Chinese and wearing spectacles](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F860d2cdb4c387b5550d3bdeec02f95a3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D742%26cropW%3D1113%26xPos%3D1%26yPos%3D63%26width%3D862%26height%3D575&q=75)
 
 任建峰表示，他将选择香港人的祖源身份。 ( Reuters )
 
@@ -4864,7 +4864,7 @@ ABS补充，表格的其他问题可以帮助衡量澳大利亚的文化和种�
 
 ABS的这一立场让澳洲香港人组织“澳港联”负责人之一主席简·潘（Jane Poon）等活跃人士感到不满，五年前上次人口普查时，她主张澳大利亚统计局祖源选项对此进行改革。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F840bbcf0684667e3ed863593c1539da9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D620%26cropW%3D930%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![a woman sitting down and facing the camera](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F840bbcf0684667e3ed863593c1539da9%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D620%26cropW%3D930%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 出生于香港的简·潘女士希望澳大利亚统计局在人口普查中将香港人作为一个单独的祖源类别予以认可。 ( Supplied )
 
@@ -4874,7 +4874,7 @@ ABS的这一立场让澳洲香港人组织“澳港联”负责人之一主席�
 
 香港在“一国两制”框架下是中国的一部分，但香港人表示，他们有着自己独特的身份认同，这是由150多年的英国统治所塑造的，他们在那里经历了与中国大陆截然不同的教育和政治制度。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F31496dacbd895334fd9af41f6c5c6179%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A close-up of a young man](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F31496dacbd895334fd9af41f6c5c6179%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 许智峯表示，香港不仅是他的出生地，更是一种文化认同。 ( ABC News: Marco Catalano )
 
@@ -4900,7 +4900,7 @@ ABS的这一立场让澳洲香港人组织“澳港联”负责人之一主席�
 
 “澳大利亚人口普查需要了解有多少维吾尔人生活在澳大利亚，以及我们如何受到保护，特别是在《民族团结促进法》生效的情况下，”她说。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa3eb336e76de168458fb20b05d39e0d1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D640%26cropW%3D960%26xPos%3D0%26yPos%3D320%26width%3D862%26height%3D575&q=75)
+![A woman with short dark curly hair stands wearing a green and black blazer next to a blue and white East Turkestan flag.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa3eb336e76de168458fb20b05d39e0d1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D640%26cropW%3D960%26xPos%3D0%26yPos%3D320%26width%3D862%26height%3D575&q=75)
 
 拉米拉·查尼舍夫表示，她希望在澳维吾尔族人口能够得到准确统计。 ( Supplied )
 
@@ -4912,7 +4912,7 @@ ABS的这一立场让澳洲香港人组织“澳港联”负责人之一主席�
 
 “我不认为这是故意为之的，但这可能无意中切合了中国的政治宣传，”他说。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe21fa5acc3285ad10a0d8a49a09d1915%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D415%26cropW%3D623%26xPos%3D0%26yPos%3D10%26width%3D862%26height%3D575&q=75)
+![a man in t-short facing camera](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe21fa5acc3285ad10a0d8a49a09d1915%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D415%26cropW%3D623%26xPos%3D0%26yPos%3D10%26width%3D862%26height%3D575&q=75)
 
 丹增洛桑·康萨敦促他所在社区的每个人在祖源类别中填写“藏族”。 ( Supplied )
 
@@ -4938,7 +4938,7 @@ ABS的这一立场让澳洲香港人组织“澳港联”负责人之一主席�
 
 该问题列出了七个国家供选择，并指出这些选项是上次人口普查中最常见的答案。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa5ce657b07debf3cb08b06931f8d86a8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1988%26cropW%3D2991%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A barcode scanner is lighting up as it scans a barcode on a Census form. The form is white and beige.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa5ce657b07debf3cb08b06931f8d86a8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1988%26cropW%3D2991%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 2026年人口普查包含纸质和网络两个版本。 ( ABC News: Toby Hunt )
 
@@ -4946,7 +4946,7 @@ ABS的这一立场让澳洲香港人组织“澳港联”负责人之一主席�
 
 ABS发言人表示：“中国是一个例外，不作为勾选选项。” 并说，自1991年以来就一直如此。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1e7fad16e327a00bb492696d75288161%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2027%26cropW%3D1140%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D1533&q=75)
+![A screenshot of the country of birth question, where China does not appear on the list.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1e7fad16e327a00bb492696d75288161%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2027%26cropW%3D1140%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D1533&q=75)
 
 尽管中国是2021年人口普查中出生人数第三多的国家，却没有出现在2026年人口普查名单上。 ( Supplied: ABS )
 
@@ -4974,7 +4974,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 中国广东揭阳流浪狗“旺旺”及其幼崽遭一群男童虐杀事件引发全球关注。世界多地的动物权益人士和抗议者纷纷发声，为“旺旺”伸张正义。上周，悉尼也有民众走上街头，呼吁中国尽快制定动物保护法。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F438f279725874375781bc7191162b5d3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D180%26width%3D862%26height%3D485&q=75)
+![悉尼市政厅外，抗议者声援中国流浪狗“旺旺”。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F438f279725874375781bc7191162b5d3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D180%26width%3D862%26height%3D485&q=75)
 
 悉尼市政厅外，抗议者声援中国流浪狗“旺旺”。 ( Supplied: Tomoko Horrell )
 
@@ -4992,7 +4992,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 但随着相关帖子开始遭到审查，许多人转而向海外寻求帮助。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5b56775c856db6ed1e6332b5af8a7d12%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D549%26cropW%3D824%26xPos%3D0%26yPos%3D68%26width%3D862%26height%3D575&q=75)
+![A man looks down at posters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5b56775c856db6ed1e6332b5af8a7d12%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D549%26cropW%3D824%26xPos%3D0%26yPos%3D68%26width%3D862%26height%3D575&q=75)
 
 路人在看悉尼抗议活动中“旺旺”的海报。 ( Supplied: Tomoko Horrell )
 
@@ -5016,7 +5016,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 一些社交媒体用户表示，在发布关于旺旺的帖子后，他们之前的所有帖子都消失了。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4eda6d316f4141fa8d23ec5e43d636b8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D833%26cropW%3D1250%26xPos%3D115%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![poster](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4eda6d316f4141fa8d23ec5e43d636b8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D833%26cropW%3D1250%26xPos%3D115%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 悉尼街头一张旺旺的海报。 ( Supplied: Tomoko Horrell )
 
@@ -5060,7 +5060,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 据《澳大利亚人报》报道，TikTok和阿里巴巴计划在澳大利亚建设大型数据中心，此举将考验堪培拉对中国投资关键基础设施的接受程度。该报引述消息人士的话说，这两家中国公司都考虑向澳大利亚外国投资审查委员会提交申请，以权衡进军澳大利亚蓬勃发展的数据中心行业的各种方案。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F328c7fa6cae0b16eb7ed891ce56b7eed%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2704%26cropW%3D4807%26xPos%3D0%26yPos%3D88%26width%3D862%26height%3D485&q=75)
+![A smartphone with the TikTok logo displayed on its screen sits on a glowing red computer motherboard.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F328c7fa6cae0b16eb7ed891ce56b7eed%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2704%26cropW%3D4807%26xPos%3D0%26yPos%3D88%26width%3D862%26height%3D485&q=75)
 
 据消息人士透露，这两家中国公司都考虑向澳大利亚外国投资审查委员会提交申请。 ( Reuters: Dado Ruvic )
 
@@ -5088,7 +5088,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 据悉尼科技大学澳大利亚-中国关系研究院（Australia-China Relations Institute）的 一份报告 显示，过去六年，由于监管延误和安全担忧，澳大利亚经历了前所未有的中国投资撤离，投资者已撤回110亿澳元，并将现有资产转移到更为友好的市场。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F52bdfbd48abfa1fb1025705f1f1ea84f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![Donald Trump speaks as he sits behind the Resolute Desk, while a smiling Stephen Miller stands with his arms crossed.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F52bdfbd48abfa1fb1025705f1f1ea84f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 特朗普签署限制出生公民权的行政命令，白宫副幕僚长米勒在一旁见证。 ( Reuters: Evelyn Hockstein )
 
@@ -5100,7 +5100,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 新行政命令还限制了部分在美国出生儿童的权利，包括父母为外国政府雇员的子女，以及父母被认定为“敌国外国人”（alien enemies）的子女。此外，如果国会未来通过取消美国海外属地自动授予公民身份的法案，新规定也可能适用于在美国属地出生的人。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F97495579895027633ecadce3e26a5d3a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2812%26cropW%3D4218%26xPos%3D391%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![A large crowd of protesters gather outside the Supreme Court, including those holding letter signs.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F97495579895027633ecadce3e26a5d3a%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2812%26cropW%3D4218%26xPos%3D391%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 今年4月，美国最高法院就出生公民权案举行口头辩论时，示威者在法院外抗议。 ( Reuters: Kylie Cooper )
 
@@ -5120,7 +5120,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 分析认为，由于美国宪法第十四修正案明确规定出生公民权，特朗普此次行政命令以及未来任何相关立法，预计都将继续面临法律诉讼，其最终能否实施仍有待法院进一步裁决。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc4231b01a05da7b142bc938da043df65%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2000%26cropW%3D3000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
+![汉光演习](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc4231b01a05da7b142bc938da043df65%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2000%26cropW%3D3000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
 演习在全岛各地展开。 ( Reuters: Ann Wang )
 
