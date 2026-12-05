@@ -3,7 +3,7 @@
 - 官方網站：https://mangmang.run/
 - 授權條款：CC BY-NC-ND 2.0
 - 轉載條件：限非商業＋禁改作；須署名作者及《莽莽》出處。
-- 產生時間：2026-12-05 00:22 UTC
+- 產生時間：2026-12-05 01:02 UTC
 
 ## [说中文的异乡：中国留学生在马来西亚的亲近与隔阂](https://read.mangmang.run/p/students-from-china-in-malaysia)
 
