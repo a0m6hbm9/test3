@@ -508,3 +508,27 @@
 🔁 12-05 00:57:27 │ 第 3/3 次重試 https://thecollectivehk.com/feed/（HTTPStatusError: HTTP 500），6 秒後再試
 ⚠️ 12-05 00:57:33 │ RSS 後備都失敗（HTTPStatusError: HTTP 500）
 ❌ 12-05 00:57:34 │ 完全抓唔到任何文章，不寫出檔案
+🚀 12-05 01:52:01 │ 集誌社 The Collecture 轉載器啟動（最多 50 篇，逾時 30 秒）
+📡 12-05 01:52:02 │ sitemap index 內有 24 個子 sitemap
+📡 12-05 01:52:03 │ sitemap 共搵到 200 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-05 01:52:03 │ 共取得 50 篇文章
+🧵 12-05 01:52:03 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 01:52:23 │ 圖片優化完成：共 454 張，454 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 01:52:23 │ 已寫入 /home/runner/work/test3/test3/feeds/thecollectivehk.xml（482555 bytes）
+💾 12-05 01:52:23 │ 已寫入 /home/runner/work/test3/test3/feeds/thecollectivehk.md（374638 bytes）
+📊 12-05 01:52:23 │ 圖片 454 張：原始 53.55 MB → 最終 18.40 MB，總共慳咗 35.15 MB（65.6%）
+📊 12-05 01:52:23 │ q=75 : 448 張（98.68%）
+📊 12-05 01:52:23 │ q=70 : 3 張（0.66%）
+📊 12-05 01:52:23 │ q=65 : 1 張（0.22%）
+📊 12-05 01:52:23 │ q=60 : 1 張（0.22%）
+📊 12-05 01:52:23 │ q=55 : 1 張（0.22%）
+ℹ️ 12-05 01:52:23 │ 非預設品質（非 q=75）圖片：共 6 張
+   12-05 01:52:23 │ #1 台灣九合一選舉｜選前之夜　逾 52 萬人次睇沈伯洋直播 VS 逾 15 萬人出席 ─ q=70 ─ 95.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0a64f7ea-35b5-4b3c-8dd4-9e5699e982fd-1024x768.jpeg&q=70
+   12-05 01:52:23 │ #2 宏福苑大火一年｜遺屬哭崩　市民獻花、寫悼詞　「大埔人，香港人永不忘記」 - 集誌 ─ q=60 ─ 96.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2FWhatsApp-Image-2026-11-26-at-17.11.34-1024x768.jpeg&q=60
+   12-05 01:52:23 │ #3 宏福苑大火一年｜八旬母命喪宏新閣　女兒窮追消防救援配調　「我阿媽係可以唔使死」  ─ q=55 ─ 99.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F04%2F4444-683x1024.jpeg&q=55
+   12-05 01:52:23 │ #4 宏福苑大火一年｜聾人藝術家以畫筆療癒心靈　盼房屋局局長親自向居民說「對不起」 - ─ q=65 ─ 99.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2FPHOTO-2026-11-23-10-27-53-1024x768.jpeg&q=65
+   12-05 01:52:23 │ #5 宏福苑大火一年｜好友葬火海　倖存外傭理大做話劇悼亡者　遇「不可預計因素」取消 - ─ q=70 ─ 98.6 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F20261122_WanFukCourt-8-1024x683.jpeg&q=70
+   12-05 01:52:23 │ #6 宏福苑大火一年｜拒賣業權成最後 13 戶　前管委患創傷後壓力症　與子拍宏福遇警阻 ─ q=70 ─ 98.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F08%2FDSC01567-1024x683.jpeg&q=70
+🗂️ 12-05 01:52:23 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 01:52:23 │ HTTP 快取：條件式 revalidate 50 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 01:52:23 │ 完成：50 篇文章，共用 22.6 秒
