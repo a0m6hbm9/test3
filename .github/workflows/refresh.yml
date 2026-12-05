@@ -132,7 +132,7 @@ jobs:
             return 1
           }
 
-          SCRIPTS="thewitness thecollectivehk factchecklab annielab tfc hkcitycreation mangmang mygopen globalvoices twreporter cofacts watchout voachinese voacantonese rfamandarin unnews inmediahk rthkch ptsnews nhkworldzh abcchinese cna sbschinese dwchinese kbschinese eightworld bbcchinese bbcsimp tdm"
+          SCRIPTS="thewitness thecollectivehk factchecklab annielab tfc hkcitycreation mangmang mygopen globalvoices twreporter cofacts watchout voachinese voacantonese rfamandarin unnews inmediahk rthkch rthken ptsnews nhkworldzh abcchinese cna sbschinese dwchinese kbschinese eightworld bbcchinese bbcsimp tdm"
           BATCH=4
           echo "=== single round start (parallel batches of $BATCH) $(date -u +%FT%TZ) ==="
           flush_batch() {
