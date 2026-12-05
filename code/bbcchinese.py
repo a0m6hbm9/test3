@@ -70,7 +70,7 @@ except Exception:
     HESHEL_AVAILABLE = False
 
 from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, wsrv_base_url
-from feed_clean import clean_article_html, dedup_items
+from feed_clean import clean_article_html, dedup_items, unescape_feed_xml
 
 SOURCE = 'BBC News 中文（繁體）'
 SITE_NAME = 'bbc.com'
@@ -809,6 +809,7 @@ def main():
         items = dedup_items('bbcchinese', items)
         fg = build_feed(list(reversed(items)))
         xml_text = fg.rss_str(pretty=True).decode("utf-8")
+        xml_text = unescape_feed_xml(xml_text)
         xml_text = chr(10).join(line for line in xml_text.splitlines() if "<lastBuildDate>" not in line and "<docs>" not in line)
         atomic_write(OUTPUT_FILE, xml_text)
         size = os.path.getsize(OUTPUT_FILE)

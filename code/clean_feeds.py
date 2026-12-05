@@ -29,6 +29,7 @@ from feed_clean import (  # noqa: E402
     crossdup_srcs,
     crossdup_texts,
     real_src,
+    unescape_feed_xml,
 )
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -194,7 +195,17 @@ def _clean_rss(slug, path):
     items_html = []
 
     def _grab(m):
-        items_html.append(html_mod.unescape(m.group(2)))
+        text = m.group(2)
+        was_cdata = False
+        while True:
+            cdata = re.match(r"^\s*<!\[CDATA\[(.*)\]\]>\s*$", text, re.S)
+            if not cdata:
+                break
+            text = cdata.group(1).replace("]]]]><![CDATA[>", "]]>")
+            was_cdata = True
+        if not was_cdata:
+            text = html_mod.unescape(text)
+        items_html.append(text)
         return m.group(1) + "\0CLEAN%d\0" % (len(items_html) - 1) + m.group(3)
 
     raw = CONTENT_RE.sub(_grab, raw)
@@ -210,6 +221,7 @@ def _clean_rss(slug, path):
         )
 
     raw = re.sub(r"\0CLEAN(\d+)\0", _put, raw)
+    raw = unescape_feed_xml(raw)
     ET.fromstring(raw)
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(raw)

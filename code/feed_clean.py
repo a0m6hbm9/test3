@@ -398,3 +398,29 @@ def dedup_items(slug, items):
             slug, it.get("content_html") or "", drop_srcs=drop, drop_texts=drop_t
         )
     return items
+
+
+_ENTITY_RE = re.compile(r"&(?:[a-zA-Z][a-zA-Z0-9]{1,31}|#\d{1,7}|#[xX][0-9a-fA-F]{1,6});")
+_CDATA_TARGETS_RE = re.compile(r"<(content:encoded|description|title)>(.*?)</\1>", re.S)
+
+
+def cdata_wrap(text):
+    return "<![CDATA[" + text.replace("]]>", "]]]]><![CDATA[>") + "]]>"
+
+
+def unescape_feed_xml(xml_text):
+    """
+    XML 輸出後處理：將 title / description / content:encoded 入面被實體轉義咗嘅
+    文字（&lt;p&gt;、&amp; 等）還原成可讀原文，仲有 & 或 < 嘅就用 CDATA 包住，
+    免得讀者／搜尋引擎見到一串轉義符。冇實體嘅元素原封不動。
+    """
+    def _conv(m):
+        tag, inner = m.group(1), m.group(2)
+        if "<![CDATA[" in inner or not _ENTITY_RE.search(inner):
+            return m.group(0)
+        unescaped = html_mod.unescape(inner)
+        if "&" in unescaped or "<" in unescaped:
+            return "<" + tag + ">" + cdata_wrap(unescaped) + "</" + tag + ">"
+        return "<" + tag + ">" + unescaped + "</" + tag + ">"
+
+    return _CDATA_TARGETS_RE.sub(_conv, xml_text)

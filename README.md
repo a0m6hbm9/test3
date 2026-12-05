@@ -124,6 +124,7 @@ python code/<slug>.py          # 逐個跑
 - 清理規則統一收喺 [`code/feed_clean.py`](code/feed_clean.py)，三個地方共用同一套：抓取腳本抓完每篇文（`clean_article_html`）、組 feed 之前跨文章剔重複站飾（`dedup_items`）、同一次性遷移工具 [`code/clean_feeds.py`](code/clean_feeds.py)（`python code/clean_feeds.py [slug ...]`，冇參數就清晒全部）。
 - 分三級：**junk**（唔屬於文章嘅樣板／系統雜訊，例如 CMS debug 文字、cookie consent、相關新聞縮圖、跨大量文章重複出現嘅站方圖片同標題）直接剔除；**ad**（贊助呼籲、APP 下載、宣傳橫額）**保留但一律搬到文章末尾**（出處署名尾註之前）；其餘照留。
 - 跨文章去重門檻可以按來源調（`CROSSDUP_THRESHOLDS`／`TEXT_CROSSDUP_THRESHOLDS`）；廣告圖片同廣告文字有豁免，唔會當站飾誤殺。
+- XML 輸出唔做實體轉義：`title`／`description`／`content:encoded` 內文還原成可讀原文，需要嘅地方用 `<![CDATA[...]]>` 包住（`unescape_feed_xml`），方便閱讀同索引；冇實體嘅元素原封不動。
 
 ## 已知可接受情況（唔係 bug）
 
