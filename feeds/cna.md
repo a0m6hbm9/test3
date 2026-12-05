@@ -4,7 +4,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA） and the public
 - 轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 23:44 UTC
+- 最新文章時間：2026-12-06 01:32 UTC
 
 ## 北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA
 
@@ -390,6 +390,88 @@ JTB的問卷調查顯示，不打算在年末年初出遊的民眾中，有27.6%
 
 
 ---
+## 英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社杜哈5日綜合外電報導）英國對外情報機構「軍情六處」（MI6）首長梅特維利呼籲西方與中國建立危機熱線，因應人工智慧（AI）快速發展帶來的威脅。她也評估俄羅斯對烏克蘭的戰爭將持續下去，但不會擴大為更廣泛的衝突。
+
+路透社報導，梅特維利（Blaise Metreweli）今天在卡達杜哈論壇（Doha Forum）發表演說時表示：「危險確實存在。」她呼籲各國政府與企業「做好準備，迎接即將到來的劇變」。
+
+梅特維利談及俄烏戰爭及涉及伊朗的戰事時表示，過去一年來，「威脅更加嚴峻」。「這些威脅更複雜、彼此牽連更深，也更加致命，而且還在不斷增加。」
+
+她警告：「再加上日益普及、自主性愈來愈高，且在這個緊張時期訓練出來的工具，我們可能面臨前所未有的危險。軍情六處正追蹤新興、恐將造成災難的風險，包括AI可能加速生化或自主武器的取得或研發，以及對國家關鍵基礎設施和支撐經濟運作的密碼系統發動攻擊。」
+
+梅特維利也呼籲與中國溝通，討論如何管理風險。她說：「中國政府的意見具有價值。我們可以，也必須彼此對話，討論如何因應。我們不必事事取得共識，但可以同意建立危機熱線、通報事件、進行測試與評估，並確立一項共同的基本認知：掌握控制權的必須始終是人類，而非演算法。」
+
+此外，她向美國到中國的全球AI開發業者提出3項要求：開放模型接受獨立測試、優先支援防範AI威脅以及「確保由人類把關決策」。
+
+梅特維利也表示，她評估俄羅斯對烏克蘭的戰爭將持續下去，但不會擴大為更廣泛的衝突。
+
+她說：「最可能的情境仍是代價極為慘重、曠日廢時的消耗戰。」「我聽到各方擔憂，認為我們正無可避免地走向重大衝突。事實並非如此。」
+
+她指出，俄羅斯目前傷亡人數已超過160萬，其中逾60萬喪生，卻在今年僅攻占烏克蘭0.3%的領土。彭博昨天報導，西方評估顯示，11月有7萬名俄軍陣亡或重傷。
+
+梅特維利表示，歐洲應準備因應俄羅斯「未來越來越多的認知作戰」，例如一份聲稱是英國首相柏南（Andy Burnham）與法國總統馬克宏（Emmanuel Macron）通話內容的偽造逐字稿，本週就在克里姆林宮推波助瀾下廣為流傳。（編譯： 徐崇哲 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060003.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 台鐵新市至永康電車線脫落　凌晨4時30分首班車前恢復雙線行車 | 生活 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社記者 黃巧雯 台北6日電）台鐵新市至永康間5日發生區間快車集電弓扯斷電車線，一度造成雙線不通，經搶修先恢復單線雙向行車。台鐵表示，該區間電車線脫落3處，預計今天凌晨4時30分首班車前，恢復雙線行車。
+
+台鐵3005次區間快車5日上午行經新市至永康間時，集電弓意外扯斷東正線電車線，一度造成區間雙線不通。
+
+台鐵公司發布新聞稿指出，經電力單位動員全力搶修，新市至永康間西正線5日上午11時30分搶通，即時起該區間恢復單線雙向行車，並透過列車運轉整理，減少延誤影響情形。
+
+台鐵表示，西正線搶通後隨即進行東正線搶修作業，持續增派動員3輛維修車及電力維修人員與廠商技術人員共30餘人進行搶修，已於5日晚間6時30分完成電力桿三角架及懸臂組安裝。
+
+台鐵指出，隨後再增派1輛維修車進行電車線及吊掛線安裝及調整，目前預估於今天凌晨3時30分搶修完成，後續進行路線電車線調整及巡檢，預計凌晨4時30分首班車前，恢復雙線通車運轉。
+
+台鐵表示，今天3122次區間車屏東站表定凌晨5時開車，因應列車編組及車輛調度運用，屏東至嘉義間停駛。
+
+另外，乘客出門前，若需詢問列車最新運行資訊，台鐵指出，請洽台鐵官方網站、24小時旅客服務電話（02）2191-0096、0800-765-888（免付費電話，行動電話無法撥打）或各就近車站。（編輯：徐崇哲）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台鐵新市至永康電車線脫落　凌晨4時30分首班車前恢復雙線行車 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612060002.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
 ## CBS：輝達核心夥伴偉仕佳杰有中國政府持股、與解放軍有關連 | 國際 | 中央社 CNA
 
 *2026-12-05*
@@ -479,6 +561,8 @@ JTB的問卷調查顯示，不打算在年末年初出遊的民眾中，有27.6%
 台鐵公司透過文字說明，今晚約8時03分，台北站1名清潔人員行走時，不慎跌落在軌道上，車站人員發現後立即通報列車暫停行駛，並迅速協助該員脫困送醫，該名人員目前已無大礙，現場亦立即恢復正常行車。
 
 台鐵指出，將進一步調查釐清事發原因，並加強人員作業安全管理與防護，避免類似情形再次發生。（編輯：龍柏安）1151205
+
+台鐵新市至永康電車線脫落 凌晨4時30分首班車前恢復雙線行車
 
 台鐵新市至永康西正線恢復單線雙向行車 東正線估12/6首班車前搶通
 
@@ -577,74 +661,6 @@ JTB的問卷調查顯示，不打算在年末年初出遊的民眾中，有27.6%
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[射擊世界盃總決賽　楊昆弼男子不定向飛靶壓線晉級決賽 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612050221.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 台中男涉酒駕肇事釀1死  檢方聲押獲准 | 社會 | 中央社 CNA
-
-*2026-12-05*
-
-（中央社記者 郝雪卿 台中5日電）台中市西屯區今天凌晨發生酒駕事故，造成1名機車騎士傷重不治，台中地檢署檢察官認為駕駛有逃亡、滅證及反覆實行同一犯行之虞，向台中地院聲請羈押獲准。
-
-台中市警察局第六分局說明，凌晨3時多獲報，西屯區大鵬路與長安路口發生交通事故，經查肇事自小客車駕駛酒測值超標，警方立即依法逮捕、查扣肇事車輛，全案移送台灣台中地方檢察署偵辦，並建請將肇事駕駛羈押，以防再犯。
-
-台中地檢署晚上透過新聞稿表示，今天凌晨3時許，李姓男子涉嫌酒後駕車，在台中市西屯區大鵬路逆向行駛，撞上對向的賴姓機車騎士。賴姓被害人送醫急救後不治。
-
-中檢指出，接獲警方報驗後，由檢察官於下午進行相驗，並製作家屬筆錄。犯罪被害人保護協會台中分會也派員到場，陪同家屬並提供關懷與協助。
-
-經檢察官訊問後，地檢署表示，檢方認為李姓被告涉嫌酒駕致死，犯罪嫌疑重大，且有逃亡、滅證及反覆實行同一犯罪之虞，向台中地院聲請羈押，晚間經台中地院裁定羈押。（編輯：李亨山）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台中男涉酒駕肇事釀1死  檢方聲押獲准 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612050220.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 今彩539第115294期　頭獎1注中獎 | 生活 | 中央社 CNA
-
-*2026-12-05*
-
-今彩539第115294期 頭獎1注中獎
-
-（中央社台北5日電）今彩539第115294期開獎，中獎號碼17、39、01、22、18；派彩結果，頭獎1注中獎，可得獎金新台幣800萬元。
-
-3星彩中獎號碼252，壹獎116注中獎，每注獎金5000元。
-
-4星彩中獎號碼8388，壹獎16注中獎，每注獎金5萬元。
-
-實際中獎獎號及派彩內容，以台彩公司公布為準。1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[今彩539第115294期　頭獎1注中獎 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050219.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -1165,44 +1181,6 @@ JTB的問卷調查顯示，不打算在年末年初出遊的民眾中，有27.6%
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[俄羅斯空襲烏克蘭　澤倫斯基證實4人喪命 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050202.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 海事機構：阿聯外海兩艘油輪先後遇襲起火 | 國際 | 中央社 CNA
-
-*2026-12-05*
-
-（中央社杜拜5日綜合外電報導）海事安全機構表示，一艘油輪今天在阿拉伯聯合大公國外海遇襲後起火，而就在幾小時前，另一艘船也在相同海域遭到攻擊。
-
-法新社報導，伊朗經常攻擊這一帶海域的船隻，試圖封鎖商業航運；美軍則以持續封鎖伊朗港口作為回應。
-
-英國海事貿易行動辦公室（UKMTO）表示，一艘船今天稍早在阿曼灣遭「不明投射物」擊中並起火，火勢目前已撲滅。
-
-該機構指出：「所有船員平安無虞，目前未接獲環境受影響的通報。」
-
-根據海事安全公司Vanguard，這艘懸掛印度國旗的船隻當時停泊在阿聯城市富查伊哈（Fujairah）以東約33公里處。
-
-今天這起襲擊，已是富查伊哈外海於兩天內發生的第2起船舶遇襲事件。
-
-英國海事安全機構昨天指出，另一艘油輪在富查伊哈以東9浬處遇襲起火，導致數人受傷。（編譯： 洪培英 ）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[海事機構：阿聯外海兩艘油輪先後遇襲起火 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050200.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -2047,3 +2025,43 @@ MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[大立光11月營收49.79億元年月雙減　估12月動能下滑 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050040.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA
+
+*2026-12-05*
+
+![圖為台灣證券交易所招牌。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1436_wmky_02815784827987_202509010141000000.jpg&q=75)
+
+（中央社記者 曾仁凱 台北5日電）台灣證券交易所持續優化盤中零股交易制度，首波調整將於7日開始實施。新制上路後，盤中零股交易委託開始時間將由現行上午9時提前至上午8時30分；開盤時間也由現行上午9時10分，提前至上午9時，與整股交易時間同步。
+
+證交所表示，台股自2020年10月開放盤中零股交易，日均量規模持續擴大。尤其近年台股大漲，千金股數量爆增，1張股票動輒新台幣上百萬元、甚至千萬元，零股交易有助降低介入門檻，已成為小資族參與台股的重要管道。
+
+證交所總經理李愛玲指出，零股交易占大盤的成交值比重，已由2025年全年平均2.08%，到今年10月單月已提升至4.6%，足足增加逾1倍。
+
+證交所也持續優化盤中零股交易制度，此次把交易委託開始時間提前到上午8時30分，與整股交易同步，希望藉此提升盤前資訊透明度，讓市場充分反映零股買賣供需。另外盤中零股交易同步實施開盤前資訊揭露及暫緩開盤等配套措施，以維持價格發現功能及市場交易秩序。
+
+同時，證交所11月中公布第2階段，盤中零股撮合間隔將從現行的5秒，再縮短至1秒，新制將從2027年7月5日起實施，進一步拉齊盤中零股交易與整股交易的遊戲規則。
+
+雖然盤中零股交易與整股交易的規則逐漸拉齊，但證交所強調，兩者分屬不同市場，兩市場各自依投資人買賣委託情形決定開盤價格，因此同1檔股票在整股與盤中零股市場的開盤價格可能有所差異。
+
+另外，證券營業員也特別提醒，盤中零股交易與整股交易有不同下單介面，投資人在介面轉換時需特別留意，零股交易的下單單位是「股」，一般整股交易的單位為「張」，投資人要避免下單1股變成1張，會造成價款放大千倍，甚至違約交割。（編輯：林淑媛）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
