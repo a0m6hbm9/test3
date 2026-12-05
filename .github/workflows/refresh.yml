@@ -2,13 +2,9 @@ name: refresh
 
 on:
   schedule:
-    # github scheduler is unreliable: staggered independent cron lines, all
-    # every 5 min since 00:00 daily but offset by 2/4 min, so a dropped slot on
-    # the crowded 0/5/10... minutes is covered by the next offset line;
-    # concurrency below keeps at most 1 worker at a time (extra runs queue).
+    # every 5 min since 00:00 daily; concurrency below keeps at most 1 worker
+    # at a time (extra runs queue).
     - cron: "0-59/5 * * * *"
-    - cron: "2-58/5 * * * *"
-    - cron: "4-58/5 * * * *"
   workflow_dispatch:
   push:
     paths:
