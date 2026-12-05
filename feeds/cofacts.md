@@ -3,8 +3,64 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-05 14:57 UTC
+- 最新文章時間：2026-12-05 16:20 UTC
 
+## [#72歲超級阿嬤同場較勁](https://cofacts.tw/article/118e1xwp1mi5c)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+#72歲超級阿嬤同場較勁
+
+你沒看錯！這是72歲資深比基尼組
+
+廖桂蘭、林穗慈兩位證明
+
+「運動，就是最好的醫美！」
+
+.
+
+72歲的廖桂蘭為家庭主婦
+
+從65歲開始接觸重訓、68歲開始參賽
+
+72歲的林穗慈則是擔任衛教師
+
+身體力行投入運動保健這一塊領域
+
+歲月不只在他們身上留下痕跡
+
+他們更用運動留下美麗！
+
+只要下定決心
+
+都能夠踏上健美健身這條路！
+
+-
+
+115年紅牛聰勁全國總統盃健美健身錦標賽
+
+暨2027年國家選手選拔賽
+
+12/5(六) 10:00 愛爾達體育2台
+
+-
+
+▍直播平台
+
+-中華電信MOD
+
+-HamiVideo
+
+-ELTA.tv
+
+-Youtube愛爾達體育家族、CTBBF中華民國健美健身協會、動滋網
+
+CTBBF中華民國健美健身協會
+
+> 原文出處：[#72歲超級阿嬤同場較勁](https://cofacts.tw/article/118e1xwp1mi5c)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## [快訊｜國防部長驚傳離世 各界震驚哀悼](https://cofacts.tw/article/3kpgjq8qa2bai)
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
@@ -1142,13 +1198,3 @@ https://www.facebook.com/share/r/193K7Err2h/
 願每位尋我的緣主，皆能破除迷茫，運勢回穩，心結盡散，萬事順途，歲歲安穩，福運綿長。
 
 > 原文出處：[你好，我是阿婆，如果你是從影片認識我的，可能看過我分享的一些故事也想了解自己，也可能是想結下一段善緣。](https://cofacts.tw/article/27kurn4mi64mt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [https://www.threads.com/share/BAXiGhx5qO](https://cofacts.tw/article/2m2h44c87u5b2)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BAXiGhx5qO
-
-> 原文出處：[https://www.threads.com/share/BAXiGhx5qO](https://cofacts.tw/article/2m2h44c87u5b2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
