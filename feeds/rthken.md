@@ -4,8 +4,26 @@
 - 授權條款：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
 - 轉載條件：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 18:01 UTC
+- 最新文章時間：2026-12-05 22:59 UTC
 
+## Man United notch up rare victory after player siege
+
+Man United notch up rare victory after player siege
+
+2026-12-06 HKT 06:43
+
+![A banner protesting against Manchester United's owners is displayed outside Old Trafford ahead of the game against Coventry City. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880456_1_L_20261206064332.jpg&q=75)
+
+A banner protesting against Manchester United's owners is displayed outside Old Trafford ahead of the game against Coventry City. Photo: Reuters
+
+Manchester United beat Coventry 3-1 to clinch Mauricio Pochettino's first win as manager after their Premier League game was delayed by more than 90 minutes when furious fans stopped the players leaving the club's training ground. United supporters clad all in black descended on the Carrington training base just before midday on Saturday to block the team coach's exit in protest at their miserable season. The fans called for United owners the Glazer family and minority shareholder Jim Ratcliffe to sell the club. Fan protests demanding a change of ownership at the 20-time English champions have escalated in recent months with United at risk of being relegated for the first time since 1974. United twice had to abort attempts to make their way to Old Trafford before Pochettino spent six minutes in animated conversation with a representative of the fans. United confirmed that the match would be delayed "due to unforeseen circumstances" just 51 minutes before the scheduled kick-off as doubts grew over whether the fixture could go ahead. The match started at 1635, with the players emerging to cheers from United fans inside as chants for the Glazers to sell up continued. Police said one man was arrested and at least two officers injured during the Carrington incident. "I want to say thank you to all the security people, the police and everything, because they were protecting us and they also deal so well with the fans," Pochettino said. Pochettino had lost all three of his Premier League games and drawn once in the Champions League since replacing the sacked Michael Carrick last month. The former United States boss was finally able to celebrate his maiden win thanks to a first-half goal spree following the surreal delay. Matheus Cunha struck in the eighth and 10th minutes with clinical finishes from a pair of Bruno Fernandes assists. Fernandes blasted United's third in the 30th minute before Jack Rudoni reduced the deficit with a 53rd-minute penalty after he was fouled by Cunha. United remain in the relegation zone despite winning in the league for the first time in 12 games dating back to their only other top-flight victory this season against Ipswich on August 30. "It's never nice to experience that type of situation but we were calm," Pochettino said. Chelsea dented Liverpool's title challenge and extended their own revival with a 3-0 win as Reds forward Bradley Barcola was sent off. Xabi Alonso's side took the lead through Moises Caicedo's first-half goal at Stamford Bridge. Barcola was dismissed for a second booking after the interval and late goals from Emmanuel Emegha and Estevao Willian killed off Liverpool to reward Chelsea for an enterprising display. After three wins in the previous four league games, third-placed Liverpool's momentum stalled as they failed to close the five-point gap on leaders Arsenal, who face north London rivals Tottenham on Sunday. The Blues are now just three points behind Liverpool, reviving their bid to qualify for the Champions League and buying under-fire Alonso some breathing space. "It was the most complete game we have played," Alonso said. Fourth-placed Brighton are without a win in four league games after missing a chance to go second in a 0-0 draw at Nottingham Forest. Crystal Palace are rooted to the bottom of the table after blowing a three-goal lead in their 3-3 draw at Aston Villa. Villa struck three times in the last 11 minutes through Alysson, Brian Madjo and Ibrahim Mbaye, who netted in the fifth minute of stoppage-time. Hull maintained their superb return to the top flight, winning 2-0 at Bournemouth to end the Cherries' 12-game unbeaten run. Dominic Calvert-Lewin's last-minute header sealed Leeds' 2-1 win against Ipswich at Elland Road. In the late game, Manchester City and Brentford drew 1-1 at Brentford.
+
+Edited by Robert Kemp
+
+> 原文出處：[Man United notch up rare victory after player siege](https://news.rthk.hk/rthk/en/component/k2/1880456-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+
+
+---
 ## Man Utd v Coventry match delayed by fan protest
 
 Manchester United&#039;s Premier League match against Coventry on Saturday was delayed after United players and staff we...
@@ -863,23 +881,3 @@ Evening News on TV32 - Dec 3
 Top stories for Thursday, Dec 3, 2026
 
 > 原文出處：[Evening News on TV32 - Dec 3](https://news.rthk.hk/rthk/en/component/k2/1880229-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
-
-
----
-## Study links sleep disorder with neurodegeneration
-
-Study links sleep disorder with neurodegeneration
-
-2026-12-03 HKT 18:49
-
-![A CU Medicine team showed that 80 percent of iRBD patients developed neurodegenerative diseases within 13 years of diagnosis. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880214_1_L_20261203184959.jpg&q=75)
-
-A CU Medicine team showed that 80 percent of iRBD patients developed neurodegenerative diseases within 13 years of diagnosis. Photo: RTHK
-
-CUHK's Professor Wing Yun-kwok speaks to Bobo Ho
-
-A Chinese University medical research team has found that a certain type of sleep disorder could be an early warning of neurodegenerative diseases such as Parkinson's and dementia. Patients with iRBD, or isolated rapid eye movement sleep behaviour disorder, physically act out their dreams while sleeping. According to the team's study, their risk of developing neurological disorders is nearly 10 times higher than those who don't suffer from the affliction. The team followed 133 iRBD patients and 101 control subjects for an average of nearly seven years. Around 80 percent iRBD patients developed a neurodegenerative disease 13 years after being initially diagnosed with iRBD. "I think the most important thing is to live with the problem, accept the problem and do something to prevent future neurodegeneration problems," said Professor Wing Yun-kwok, chairman of the Department of Psychiatry at CU Medicine. "The iRBD is the best way, because at that time when you diagnose iRBD, you have minimal neurodegenerate symptoms, so you can do a lot of prevent future neurodegenerations." Professor Wing and his team also found that gut microbiome imbalance was more pronounced in patients who had severe brain atrophy. iRBD patients were generally found to have had a lower adherence to a healthy plant-based diet, and significantly consumed more unhealthy food such as refined grains and sweets. It was also found that iRBD patients who consumed coffee regularly had a lower risk of developing serious disorders such as Parkinson's or dementia.
-
-Edited by Tony Sabine
-
-> 原文出處：[Study links sleep disorder with neurodegeneration](https://news.rthk.hk/rthk/en/component/k2/1880214-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public

@@ -3,8 +3,132 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-05 19:44 UTC
+- 最新文章時間：2026-12-05 22:45 UTC
 
+## 【全集】驚！
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+【全集】驚！
+
+吃對「肥肉」
+
+可以防癌？
+
+https://youtu.be/LpQIo2z_HHE?si=cEyZoi5UgTei7sKE
+
+(LINE messenger)
+
+甚至比花椰菜還健康？！
+
+【57健康同學會】20261114｜曾嶔元、夏子雯、江中博、徐俊
+
+> 原文出處：[【全集】驚！](https://cofacts.tw/article/2h6n0da49xz90)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 6:35
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+6:35
+
++216 99 340 607 >
+
+川
+
+iMessage
+
+£ 已加密
+
+昨天晚上9:45
+
+Apple重要提醒!
+
+您的 Apple ID帳戶有一筆未完成的
+
+購買嘗試
+
+我們系統偵測到您的 Apple ID 賬
+
+號出現異常的購買行為。一筆於
+
+2026/12/05 提交的 Apple 禮品卡
+
+的訂單*數量:30張,金額:NT$
+
+90,000*由於付款失敗而未能成功完
+
+成交易。
+
+因這筆交易與您過往的消費習慣不符,
+
+且登入裝置存在異常,為了保護您的
+
+帳號ID安全,以防鎖定ID。
+
+請您於2026/12/05 23:59 前聯絡
+
+Apple支援中心客服
+
+項目:Apple Store 禮品卡 3000元
+
+(30張)
+
+總計金額:NT$90,000
+
+狀態:等待付款
+
+若您本人正常購買,請勿繼續手動嘗
+
+試付款,系統將依綁定「信用卡 / 簽帳
+
+金融卡」自動扣款並寄出
+
+若您本人並未授權此筆交易,您的ID
+
+帳號密碼可能已經外洩。請立即聯絡
+
+Apple 支援中心 取消該筆自動扣款訂
+
+單 支援中心客服 Line
+
+https://line.me/ti/p/~@206xrkux
+
+支援中心 Line ID:@206xrkux
+
+若未預期收到來自未知寄件人的此訊息,其可能為垃圾訊息。
+
+¡Message
+
+回報垃圾訊息
+
++
+
+> 原文出處：[6:35](https://cofacts.tw/article/tjldSKIBEY7yIwhpZlgj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 顧立雄所屬國防部涉嫌違法公務人員服務法貪凟罪給你幾億且向美國買東西幾千億。
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+顧立雄所屬國防部涉嫌違法公務人員服務法貪凟罪給你幾億且向美國買東西幾千億。
+
+> 原文出處：[顧立雄所屬國防部涉嫌違法公務人員服務法貪凟罪給你幾億且向美國買東西幾千億。](https://cofacts.tw/article/12io31oo99249)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 顧立雄所屬國防部涉嫌違法公務人員服務法貪凟罪壹瓶人比市價多很多倍。
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+顧立雄所屬國防部涉嫌違法公務人員服務法貪凟罪壹瓶人比市價多很多倍。
+
+> 原文出處：[顧立雄所屬國防部涉嫌違法公務人員服務法貪凟罪壹瓶人比市價多很多倍。](https://cofacts.tw/article/3usiy47tlcvhk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 衛福部宣傳費預算之前遭刪減
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
@@ -1148,45 +1272,3 @@ https://www.threads.com/share/_8JrrHs6f
 https://youtu.be/FAVfTW2Kmo4?si=ToxUf29nHJgsnzJ4
 
 > 原文出處：[被美國公開了，沈伯洋嚴重違反「國安法」！](https://cofacts.tw/article/dhdur89al0me)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.threads.com/share/BAWwchrnJV
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BAWwchrnJV
-
-> 原文出處：[https://www.threads.com/share/BAWwchrnJV](https://cofacts.tw/article/1xnekcid0twow)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.threads.com/share/_oEKadBFx
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/_oEKadBFx
-
-> 原文出處：[https://www.threads.com/share/_oEKadBFx](https://cofacts.tw/article/25291la2ss7ty)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 不只5萬何欣純版沒了,立法院通過的[還稅於民]2萬也沒了,行政院已經聲明[不副署]...唉呦,民進黨市長.民代選舉贏了,還甩你們這些憨百姓幹啥?不給又怎樣?敢革…
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-不只5萬何欣純版沒了,立法院通過的[還稅於民]2萬也沒了,行政院已經聲明[不副署]...唉呦,民進黨市長.民代選舉贏了,還甩你們這些憨百姓幹啥?不給又怎樣?敢革命推翻執政黨嗎?
-
-https://www.facebook.com/share/1FLMtjg4tq/
-
-> 原文出處：[不只5萬何欣純版沒了,立法院通過的[還稅於民]2萬也沒了,行政院已經聲明[不副署]...唉呦,民進黨市長.民代選舉贏了,還甩你們這些憨百姓幹啥?不給又怎樣?敢革…](https://cofacts.tw/article/295noov4wv5xx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/193K7Err2h/
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/193K7Err2h/
-
-> 原文出處：[https://www.facebook.com/share/r/193K7Err2h/](https://cofacts.tw/article/1a522vzrsqg8e)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
