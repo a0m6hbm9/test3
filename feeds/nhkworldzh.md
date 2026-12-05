@@ -4,7 +4,7 @@
 - 授權條款：版權屬日本放送協會（NHK）
 - 轉載條件：NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。
 - 公帑資助聲明：NHK 由日本國民收視費（公帑性質）資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 最新文章時間：2026-12-05 05:32 UTC
+- 最新文章時間：2026-12-05 06:12 UTC
 
 ## [《禁止核武器条约》审议会议通过政治宣言表示将加强条约实效性后闭幕](https://www3.nhk.or.jp/nhkworld/zh/news/20261205_RS03/)
 
