@@ -92,7 +92,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 5 December 2026 12:21 pm
 
-Updated 2 hrs ago, 12:26 pm
+Updated 4 hrs ago, 12:26 pm
 
 Share this with family and friends
 
@@ -213,46 +213,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[維州新政府公布內閣名單 再有華裔議員任廳長](https://www.sbs.com.au/language/chinese/zh-hant/article/jess-wilson-victoria-ministry-opposition-greens-full-list/ma52jirre)｜授權：版權屬澳洲特別廣播服務公司（SBS）
-
-
----
-## [【工黨內部暗湧】維州慘敗引起聯邦關注 總理與部下存分歧](https://www.sbs.com.au/language/chinese/zh-hant/article/anthony-albanese-denies-labor-caucus-culture-of-fear-ed-husic/kcytnt42j)
-
-*2026-12-03｜https://www.facebook.com/sbslanguage*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fb9c6dee%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7422x4175%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fc4%252Feb%252F92cb382c4e668b29769b40cb3635%252F20261127175610339916-original.jpg%26imwidth%3D1280&q=75)
-
-Published 3 December 2026 2:34 pm
-
-Share this with family and friends
-
-工黨在維州選舉慘敗，議席從 51 個跌至個位數，引起聯邦層面的黨內討論。多位國會議員，包括總理艾巴尼斯 (Anthony Albanese) 將慘敗歸咎於州層面問題，涉及建築業貪污、道路坑洞、社會治安、政府龐大債務等。
-
-也有聲音認為黨內應該更為重視，工黨元老 Bill Kelty 提出需要調整聯邦領導層。
-
-財長查默斯 (Jim Chalmers) 周三 (12 月 2 日) 回應時，否認艾巴尼斯辭職的任何猜測。他承認維州選民已發出警告，告誡聯邦政府不要自滿，並向聯邦工黨發出明確訊號。
-
-《雪梨晨鋒報》(SMH) 引述數位匿名的內閣部長稱，選民「反工黨」情緒的強烈程度，令黨內感到震驚。
-
-其中一人表示，自工黨 3 月南澳選舉取得壓倒性勝利後，受中東局勢造成的經濟轉差及聯邦政府稅務改革影響，工黨民望急轉直下。他表示稅改原本是好主意，但在比預期更艱難的經濟形勢下，引發企業不滿。
-
-查默斯被問到會否調整資本增值稅和信託改革時，他表示：「我們做出一些艱難決定，打算繼續推進這些決定。」
-
-來自維州、屬於黨內右派的聯邦參議員阿南達-拉賈 (Michelle Ananda-Rajah) 公開呼籲查默斯，本月即將公布的年中經濟及財政展望 (MYEFO) 進行重大政策調整，以應對通脹，警告聯邦黨團對艾巴尼斯有一種「危險的順從」。
-
-2025 年大選後，被逐出內閣的國會議員胡錫克 (Ed Husic) 亦向傳媒表示，黨內強調「紀律和團結」，被同僚解讀為不要發表自己意見。「大家應該有權在不同平台表達自己觀點，有權代表所在社區的觀點，而且不應該因為這樣做，害怕有任何後果或遭到某種形式的報復。」
-
-上述言論被多位部長駁斥後，艾巴尼斯周三回應時表示，這些議員能夠公開發表這些意見，恰好說明他們可以自由發聲。「我在正確領導政府內閣。大家可以在黨團會議上發表意見。我們有正規程序。」
-
-「任何黨團會議成員致電給我，都會得到回電，或者說整個國會任何人打給我，都會得到回覆。整個國會中任何人想要見我，都會得到會面的機會。」
-
-他說，124 名議員不可能總是意見一致，但過去四年半，工黨一直保持團結。「我領導著一個高效、團結、有凝聚力的政黨，這是我們取得成功的原因。」
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[【工黨內部暗湧】維州慘敗引起聯邦關注 總理與部下存分歧](https://www.sbs.com.au/language/chinese/zh-hant/article/anthony-albanese-denies-labor-caucus-culture-of-fear-ed-husic/kcytnt42j)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
 
 ---
@@ -715,6 +675,46 @@ Share this with family and friends
 欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话播客，在 YouTube , X , Instagram ， 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
 
 > 原文出處：[全澳多地本周末将持续出现高温天气](https://www.sbs.com.au/language/chinese/zh-hans/article/heat-wave-to-persist-across-many-parts-of-australia-this-weekend/73qrnvnv1)｜授權：版權屬澳洲特別廣播服務公司（SBS）
+
+
+---
+## [【工黨內部暗湧】維州慘敗引起聯邦關注 總理與部下存分歧](https://www.sbs.com.au/language/chinese/zh-hant/article/anthony-albanese-denies-labor-caucus-culture-of-fear-ed-husic/kcytnt42j)
+
+*2026-12-03｜https://www.facebook.com/sbslanguage*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fb9c6dee%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7422x4175%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fc4%252Feb%252F92cb382c4e668b29769b40cb3635%252F20261127175610339916-original.jpg%26imwidth%3D1280&q=75)
+
+Published 3 December 2026 2:34 pm
+
+Share this with family and friends
+
+工黨在維州選舉慘敗，議席從 51 個跌至個位數，引起聯邦層面的黨內討論。多位國會議員，包括總理艾巴尼斯 (Anthony Albanese) 將慘敗歸咎於州層面問題，涉及建築業貪污、道路坑洞、社會治安、政府龐大債務等。
+
+也有聲音認為黨內應該更為重視，工黨元老 Bill Kelty 提出需要調整聯邦領導層。
+
+財長查默斯 (Jim Chalmers) 周三 (12 月 2 日) 回應時，否認艾巴尼斯辭職的任何猜測。他承認維州選民已發出警告，告誡聯邦政府不要自滿，並向聯邦工黨發出明確訊號。
+
+《雪梨晨鋒報》(SMH) 引述數位匿名的內閣部長稱，選民「反工黨」情緒的強烈程度，令黨內感到震驚。
+
+其中一人表示，自工黨 3 月南澳選舉取得壓倒性勝利後，受中東局勢造成的經濟轉差及聯邦政府稅務改革影響，工黨民望急轉直下。他表示稅改原本是好主意，但在比預期更艱難的經濟形勢下，引發企業不滿。
+
+查默斯被問到會否調整資本增值稅和信託改革時，他表示：「我們做出一些艱難決定，打算繼續推進這些決定。」
+
+來自維州、屬於黨內右派的聯邦參議員阿南達-拉賈 (Michelle Ananda-Rajah) 公開呼籲查默斯，本月即將公布的年中經濟及財政展望 (MYEFO) 進行重大政策調整，以應對通脹，警告聯邦黨團對艾巴尼斯有一種「危險的順從」。
+
+2025 年大選後，被逐出內閣的國會議員胡錫克 (Ed Husic) 亦向傳媒表示，黨內強調「紀律和團結」，被同僚解讀為不要發表自己意見。「大家應該有權在不同平台表達自己觀點，有權代表所在社區的觀點，而且不應該因為這樣做，害怕有任何後果或遭到某種形式的報復。」
+
+上述言論被多位部長駁斥後，艾巴尼斯周三回應時表示，這些議員能夠公開發表這些意見，恰好說明他們可以自由發聲。「我在正確領導政府內閣。大家可以在黨團會議上發表意見。我們有正規程序。」
+
+「任何黨團會議成員致電給我，都會得到回電，或者說整個國會任何人打給我，都會得到回覆。整個國會中任何人想要見我，都會得到會面的機會。」
+
+他說，124 名議員不可能總是意見一致，但過去四年半，工黨一直保持團結。「我領導著一個高效、團結、有凝聚力的政黨，這是我們取得成功的原因。」
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[【工黨內部暗湧】維州慘敗引起聯邦關注 總理與部下存分歧](https://www.sbs.com.au/language/chinese/zh-hant/article/anthony-albanese-denies-labor-caucus-culture-of-fear-ed-husic/kcytnt42j)｜授權：版權屬澳洲特別廣播服務公司（SBS）
 
 
 ---
