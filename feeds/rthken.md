@@ -4,7 +4,7 @@
 - 授權條款：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
 - 轉載條件：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 13:01 UTC
+- 最新文章時間：2026-12-05 13:09 UTC
 
 ## [Factory output defies Gulf shocks to expand in China](https://news.rthk.hk/rthk/en/component/k2/1852999-20260430.htm)
 
