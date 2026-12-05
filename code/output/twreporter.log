@@ -497,3 +497,36 @@
 🗂️ 12-05 01:57:13 │ 狀態 DB 已更新：34 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 01:57:13 │ HTTP 快取：條件式 revalidate 36 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 01:57:13 │ 完成：34 篇文章，共用 28.9 秒
+🚀 12-05 02:24:38 │ 報導者 The Reporter 轉載器啟動（最多 50 篇，逾時 25 秒）
+📡 12-05 02:24:38 │ feed 內有 10 篇文章
+📄 12-05 02:24:38 │ https://www.twreporter.org/ → 30 條連結（新 24）
+✅ 12-05 02:24:38 │ 共取得 34 篇文章
+🧵 12-05 02:24:38 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 02:25:29 │ 圖片優化完成：共 518 張，518 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 02:25:29 │ 已寫入 /home/runner/work/test3/test3/feeds/twreporter.xml（621401 bytes）
+💾 12-05 02:25:29 │ 已寫入 /home/runner/work/test3/test3/feeds/twreporter.md（520989 bytes）
+📊 12-05 02:25:29 │ 圖片 518 張：原始 68.96 MB → 最終 11.20 MB，總共慳咗 57.76 MB（83.8%）
+📊 12-05 02:25:29 │ q=75 : 507 張（97.88%）
+📊 12-05 02:25:29 │ q=65 : 4 張（0.77%）
+📊 12-05 02:25:29 │ q=50 : 2 張（0.39%）
+📊 12-05 02:25:29 │ q=45 : 1 張（0.19%）
+📊 12-05 02:25:29 │ q=40 : 2 張（0.39%）
+📊 12-05 02:25:29 │ q=1  : 2 張（0.39%）
+ℹ️ 12-05 02:25:29 │ 非預設品質（非 q=75）圖片：共 11 張
+   12-05 02:25:29 │ #1 【選後觀察】卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察 ─ q=50 ─ 99.7 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114405-7ebe7855e49fedb15ebd14228a743afa-mobile.jpg&q=50
+   12-05 02:25:29 │ #2 連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身 - 報導者 The R ─ q=40 ─ 97.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261125180707-f9fd1b491a820315a9a587b58ddeb1ab-mobile.jpg&q=40
+   12-05 02:25:29 │ #3 【Long Game】陳子軒／等待運動場上的公民力量──更超越勝負、更開放參與的 ─ q=40 ─ 93.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204094046-975f234983ae446c84aa4d62d87f14d3-mobile.jpg&q=40
+   12-05 02:25:29 │ #4 Bolt司機台64線丟包乘客案，國民法官一審「遺棄致死罪」判刑13年 - 報導者 ─ q=65 ─ 94.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106182306-400a17f9415a5dba5f1ba2e6c9729ea9-mobile.jpg&q=65
+   12-05 02:25:29 │ #5 台南廢棄物爆炸毀民宅：溯源失靈、難究責，居民災後3週仍求償無門 - 報導者 Th ─ q=65 ─ 98.6 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260913011237-ea18c6109801a55299365cfff3525348-mobile.jpg&q=65
+   12-05 02:25:29 │ #6 從保護學生到成為教師噩夢：校事會議三次修法，能否走出信任危機？ - 報導者 Th ─ q=65 ─ 99.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008110353-2cf8e7f47405b521443a62f0d2e1521f-mobile.jpg&q=65
+   12-05 02:25:29 │ #7 「高深」莫測，三度發布紅色警戒又解除：花蓮萬里溪堰塞湖穩定溢流，互動地圖看災防過 ─ q=65 ─ 94.3 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260723122249-cc6266bd189b1226f341f408929d6394-mobile.png&q=65
+   12-05 02:25:29 │ #8 「高深」莫測，三度發布紅色警戒又解除：花蓮萬里溪堰塞湖穩定溢流，互動地圖看災防過 ─ q=45 ─ 93.6 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722190022-5b031fd6c0fa6bbaa3882cdcc6b1cff8-mobile.jpg&q=45
+   12-05 02:25:29 │ #9 《報導者》影響力報告：看見深度追蹤報導對社會的實質改變 - 報導者 The Re ─ q=50 ─ 96.1 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210208145233-fcf73a95c56d6ec43939c0408bbaf27c-mobile.JPG&q=50
+   12-05 02:25:29 │ #10 《報導者》公益合作 - 報導者 The Reporter ─ q=1 ─ 143.1 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095555-12289ec7bb6200bbc6f3176bd82552d9-mobile.png&q=1
+   12-05 02:25:29 │ #11 《報導者》公益合作 - 報導者 The Reporter ─ q=1 ─ 113.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095640-60e4653f4475aa042302c200572e64f9-mobile.png&q=1
+⚠️ 12-05 02:25:29 │ 圖片失敗：共 2 張
+⚠️ 12-05 02:25:29 │ #1 《報導者》公益合作 - 報導者 The Reporter ─ 無法壓縮至 100 KB 以下（q=1 仍為 143.1 KB，代理上游 449.4 KB） ─  ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095555-12289ec7bb6200bbc6f3176bd82552d9-mobile.png
+⚠️ 12-05 02:25:29 │ #2 《報導者》公益合作 - 報導者 The Reporter ─ 無法壓縮至 100 KB 以下（q=1 仍為 113.0 KB，代理上游 305.9 KB） ─  ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095640-60e4653f4475aa042302c200572e64f9-mobile.png
+🗂️ 12-05 02:25:29 │ 狀態 DB 已更新：34 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 02:25:29 │ HTTP 快取：條件式 revalidate 36 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 02:25:29 │ 完成：34 篇文章，共用 51.6 秒
