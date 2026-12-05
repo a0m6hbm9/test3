@@ -4,7 +4,7 @@
 - 授權條款：版權屬德國之聲（Deutsche Welle）
 - 轉載條件：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上唔准全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：DW 由德國納稅人公帑資助，內容取自公眾，因此公眾應該能夠使用；this platform/media/website is using from the public, therefore the public should & must able to use it.
-- 產生時間：2026-12-04 17:22 UTC
+- 產生時間：2026-12-05 00:14 UTC
 
 ## [一項民調顯示 青睞中國作為移民目的地的非洲年輕人與想要移民歐洲的比例接近](https://www.dw.com/zh-hant/非洲年輕人調查中國幾乎與歐洲一樣有吸引力/a-80143835)
 
@@ -517,3 +517,657 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 © 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
 
 > 原文出處：[巴菲特去世 成為股市傳奇人物 始終生活相對儉樸並樂於捐贈](https://www.dw.com/zh-hant/巴菲特96歲去世-有奧馬哈先知之稱/a-80116972)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [黃仁勳稱不認為黃樂是間諜 議員批對國安風險「刻意視而不見」](https://www.dw.com/zh-hant/黃仁勳赴國會閉門訊問-美議員質疑不夠坦白/a-80112985)
+
+*2026-12-02*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80109407_605.jpg&q=75)
+
+（德國之聲中文網） 輝達（NVIDIA，又稱英偉達） 執行長黃仁勳週二（12月1日）赴美國國會參加了閉門訊問，說明他跟被美國情報機構認定為「中國間諜」的女子 黃樂之間的關係 ，以及由此衍伸的國家安全疑慮。
+
+這天，黃仁勳捨棄黑色皮衣，改穿西裝抵達國會，在媒體鏡頭前不發一語。在這場長達約12小時的「馬拉松式」訊問結束後，他快步離去，同樣未回應任何記者提問。
+
+根據黃仁勳事前對外釋出的聲明，他聲稱他並不覺得黃樂是間諜，而且據他所知，黃樂曾任職的Megaspeed公司並沒有轉運 人工智慧（AI） 晶片到中國。黃仁勳也不認為自己曾向黃樂提供敏感或機密資訊，並堅稱輝達一直遵守美國的 出口管制 規定，不曾出售受管制晶片給可能會轉運給中企的客戶。
+
+黃仁勳的說詞並未讓美國國會滿意，許多議員認為他躲避提問，面對許多關鍵議題都表現出不知情、不瞭解的態度，因此對於他是否足夠坦白，打上問號。
+
+眾院外交委員會主席、共和黨議員馬斯特（Brian Mast）說，黃仁勳對於科技帶來的國安風險「刻意視而不見」；眾院「美國與中共戰略競爭特設委員會」主席、共和黨的穆勒納爾（John Moolenaar）也表示，黃仁勳「在國安議題的公信力遭受了嚴重打擊」。
+
+然而，美國總統 川普 再度替黃仁勳說話，認為他「很誠實」。
+
+「他說他不知道，他不覺得她（黃樂）是間諜，肯定是不知情的，我覺得這是很重大的宣示……我一直覺得他很好，我覺得他是很棒的人，」川普說。他還把黃仁勳比作棒球界傳奇人物貝比魯斯（Babe Ruth），「他是才華洋溢的人，這就好比把貝比魯斯從洋基隊帶走……我們希望貝比魯斯站在我們這一邊。」
+
+黃仁勳赴美國國會前夕，輝達公司發聲明宣佈要加強遵守國安與出口管制規範，將僱用一位新主管來確保企業合規。這位新主管將會直接受黃仁勳管轄。
+
+週四（4日），黃仁勳還會出席一場公開的國會聽證會。白宮1日表示，商務部長盧特尼克（Howard Lutnick）之後也將赴國會作證。此前，據共和黨參議員甘迺迪（John Kennedy）的說法，盧特尼克原先並不願意；參院銀行委員會主席史考特（Tim Scott）則發表聲明稱，將發傳票迫使他出席；美媒Semafor更引述消息稱，白宮曾指示盧特尼克不要參加聽證會。白宮對此已經否認。
+
+民主黨人則對由共和黨主導的國會調查抱持疑慮。本週稍早，眾院情報委員會主席、共和黨的克勞福德（Rick Crawford）突然宣佈該委員會不參加1日對黃仁勳的訊問，希望先透過保密的方式從輝達和黃仁勳身上取得資訊。不過，該委員會的資深民主黨人、明年即將接任主席的海姆斯（Jim Himes）批評，這會「延誤我們查明真相」，但不會阻擋委員會在明年釐清這些關鍵國安議題。
+
+DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
+
+© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
+
+> 原文出處：[黃仁勳稱不認為黃樂是間諜 議員批對國安風險「刻意視而不見」](https://www.dw.com/zh-hant/黃仁勳赴國會閉門訊問-美議員質疑不夠坦白/a-80112985)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [金正恩執政15年首次以國事訪問規格訪華，與普丁川普同級待遇](https://www.dw.com/zh-hant/金正恩首次國事訪華-與普丁川普同級待遇/a-80108164)
+
+*2026-12-01*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80107888_605.jpg&q=75)
+
+（德國之聲中文網）據中國官媒新華社報導，中國國家主席習近平周二（12月1日）下午在北京人民大會堂， 同來華進行國事訪問的北韓領導人金正恩舉行會談 。習近平表示，中方「對金正恩總書記同志領導北韓社會主義事業的堅定支持不會改變」。
+
+金正恩乘坐裝甲專列抵達北京站。這是他2011年12月執政以來第七次訪華，卻是首次獲得國事訪問規格。上一次北韓領導人對華國事訪問，要追溯到1982年金正恩的祖父金日成訪華。
+
+國事訪問是中國最高規格的外交禮遇。據新華社報導，習近平和夫人彭麗媛在人民大會堂北大廳為金正恩和夫人李雪主舉行歡迎儀式，天安門廣場鳴放禮炮21響，金正恩在習近平陪同下檢閱了中國人民解放軍儀仗隊。當晚，習近平夫婦舉行歡迎宴會。
+
+路透社指出，這讓金正恩與俄羅斯總統普丁、美國總統川普处於同一級別，兩人今年5月先後對中國進行了國事訪問。金正恩此前幾次訪華，中方都沒有冠以「國事訪問」的名義：2018年3月他首次訪華，中國外交部網站稱之為「非正式訪問」；2018年6月和2019年1月是「正式訪問」；2025年9月則是來北京出席閱兵。今年10月，他還經由新開通的新鴨綠江大橋，到邊境城市丹東作了一次象徵性訪問，由全國政協主席王滬寧陪同。
+
+據新華社報導，習近平說，今年是中朝關係史上具有特殊重要意義的標誌性年份。他提到自己6月對北韓的國事訪問，並表示要推進跨境基礎設施建設，便利兩國人員和物資往來，推動中朝經貿關係健康穩定發展。路透社認為，金正恩此訪是對習近平6月訪朝的外交回禮；兩人今年兩度會面，恢復了2019年的交往頻率。
+
+金正恩 則說：「今年是朝中交往史上的重要一年。」他表示，朝方把發展朝中關係作為第一戰略事業，願推進經貿、基礎設施和旅遊等領域的合作。
+
+中國是 北韓 的重要盟友和貿易夥伴。中國外交部發言人郭嘉昆周一（11月30日）介紹此訪安排時說，「中朝關係邁入新的歷史時期」。
+
+金正恩此行之前，沒有出席11月在深圳舉行的亞太經合組織（APEC）峰會。川普出席了那次峰會， 並曾暗示可能在峰會期間與金正恩會談 。峰會期間，川普同習近平和普丁舉行了三方會晤。
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
+© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
+
+> 原文出處：[金正恩執政15年首次以國事訪問規格訪華，與普丁川普同級待遇](https://www.dw.com/zh-hant/金正恩首次國事訪華-與普丁川普同級待遇/a-80108164)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [台灣通過廢除非核家園公投案 同意逾743萬票 AI用電與核廢處置成焦點](https://www.dw.com/zh-hant/台灣通過廢除非核家園公投-重啟核電路徑仍未明/a-80096045)
+
+*2026-11-30*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80083910_605.jpg&q=75)
+
+（德國之聲中文網）台灣週六（11月28日）舉行 「九合一」地方選舉 ，也同時辦理公民投票。其中，「廢除非核家園」公民投票案通過。
+
+此次公投主文為「是否支持政府使用『 核電 』振興經濟，以廢除『非核家園』的能源政策？」該公投提案8月經立法院表決後，交由中選會辦理，11月28日與「九合一」選舉合併舉行投開票。
+
+公投結果為同意票超過743萬票，多於不同意票455萬票，並跨越投票權人總數四分之一、約500萬票的通過門檻。
+
+依照《公民投票法》，重大政策經公投通過後，總統或權責單位應採取「必要處置」實現公投內容。然而，《環境基本法》第23條及《氣候變遷因應法》第5條皆已明定政府應逐步達成「非核家園」目標，因此如果要廢除「非核家園」這項目標，仍須先修正法律。
+
+台灣核工專家、新竹清華大學原子科學院院長葉宗洸指出，台灣半導體與電子產業正持續擴充產能，因此訂定計劃加速研發新式核能技術、建立安全管制機制是當務之急；「核能流言終結者」創辦人黃士修也認為，有必要廢除「非核」，稱因政府持續推行綠能，導致「台電、中油被搞到破產」。
+
+對於核能公投，倡議團體「全國廢核行動平台」認為，此次公投主文沒有提出具體能源政策，也未直接要求廢止特定法律，難以形成明確可執行的政策方向，如同「大型誘導性民意調查」。
+
+環境資訊基金會經營的媒體「環境資訊中心」引述前環保署副署長、律師詹順貴指出，國民黨及民眾黨目前在立法院佔多數，可以直接提案修法移除「非核家園」目標，質疑這項公投的用意。
+
+行政院發言人李慧芝28日則在開票結果出爐後表示，尊重公投結果，重申政府會在「核安無虞」、「核廢有解」及「社會共識」3個原則下，由專業部門執行作業。
+
+這項公投案並未明確說明若重返核電，政府可能採取什麼方案，例如重啟哪座核電廠，或是否興建新發電機組。
+
+在此次公投的理由書中，國民黨提議於未完工的核四發電廠原址，興建新的核能機組或小型模組化機組（SMR），主張這能提供台灣北部AI資料中心和半導體產業專屬的基載電力。
+
+支持方認為， 人工智慧（AI） 與先進半導體已成為全球產業競爭重要戰場，帶動台灣未來10年用電需求，因此需要核電穩定供電；核能發電成本低於風力與太陽能，若重啟將能節省發電成本並穩定電價。
+
+但反對聲音認為，將經濟成長寄託於還未解決安全問題的核能，可能將發展核電的成本與風險轉嫁給全民，且阻礙能源轉型；台灣2025年5月核電歸零後，經濟仍持續成長、也維持穩定供電，顯示核電並非台灣經濟發展不可或缺的條件。
+
+部分網友在社群平台針對公投結果是否擴大授權立法院推動「重啟核電」表達疑慮，亦有人針對未來核廢料存放地點展開論戰。
+
+To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
+
+台灣老舊核電機組陸續除役，去年5月核三廠2號機組執照到期、停止運轉後，台灣核電正式歸零，進入「非核」時代。
+
+但一年多以來，台灣內部持續有「重返核能」聲音。在野的國民黨及民眾黨立委去年8月發起「重啟核三廠」公投，最終投票率過低而未通過。
+
+台灣總統賴清德則是在今年初宣佈 展開評估「重啟核電」 的審查程序。賴清德當時表示，重啟核電的可能原因包含經濟發展所需電力攀升、歐盟新規要求進口產品符合低碳要求，以及因應地緣政治情勢所需的能源韌性。
+
+立法院去年5月通過修正《核子反應器設施管製法》，允許執照到期的核電機組申請換照；經濟部在同年11月依照台電的評估認定，核二、核三有再運轉可行性。
+
+核能安全委員會9月24日已核定核三的「再運轉計畫」，目前台電公司正進行自主安全檢查，後續將再提交核安會審查。
+
+DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
+
+© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
+
+> 原文出處：[台灣通過廢除非核家園公投案 同意逾743萬票 AI用電與核廢處置成焦點](https://www.dw.com/zh-hant/台灣通過廢除非核家園公投-重啟核電路徑仍未明/a-80096045)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [德語媒體：中國模式不值得西方效仿](https://www.dw.com/zh-hant/德語媒體習近平讓高層人人自危/a-80143868)
+
+*2026-12-04*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70905002_6.jpg&q=75)
+
+（德國之聲中文網）《時代報》評論寫道，深圳峰會的畫面很容易給人營造一種假象：中國是一個制度優越、政局穩定的超級大國。但事實上，中國的實際情況卻會讓很多西方仰慕者感到失望。這篇題為《人人自危是習近平的治國之道》的評論寫道：
+
+「即便是最強大的政治強人也需要相應的政治根基。而在中國，中共中央和中央政治局就是這樣的政治根基。但從2022年黨代會以來，這兩個機構的人員卻在不斷減少。政治局原本有24名委員，但 陳吉寧 已是第四位出局者。而中央委員會的人數更是從376人降至目前的315人，前不久的五中全會上，會場上竟出現了大批空座。
+
+而中央大量減員的原因就是 習近平 接連不斷的殘酷清洗。從2012年上台以來，習近平一直在以嚴厲手段打擊黨內和軍委的腐敗現象。不過，迄今為止，以權謀私的問題似乎並沒有得到解決。當官就能發財，家人也跟著沾光：習近平上台之前如此，現在也依然如此。通過數據，或許可以對習近平反腐任務的艱巨程度有所瞭解：中共擁有1.01億黨員，而因違規違紀和貪腐接受調查的個案就有數十萬之多。
+
+要想讓如此龐大的政治和軍事體系保持清廉，顯然不切實際。今年一月，習近平在對中央紀委發表的內部講話中，怒斥了那些表面對黨忠誠、實際無視黨紀的『兩面人』。習近平發出警告稱：『無論是誰，無論職位多高，無論貢獻多大，只要搞腐敗，就決不饒恕。』」
+
+《時代報》的評論指出，由於沒有獨立的司法、敢於揭露真相的媒體以及自由的選舉制度，獨裁政體一向缺乏民主國家的糾錯機制。當年鄧小平曾吸取毛澤東個人獨裁的教訓，引入了集體領導機制，但習近平卻不甘於只當集體領導中的一員：
+
+「同普丁一樣， 習近平 的統治也看不到盡頭。兩人的統治手法也如出一轍：要讓所有人都感受到恐懼。於是乎，在中國，幾乎天天都有部長、省委書記、市長或軍隊高級將領突然消失，他們的名字被抹去，照片被刪除，總之要讓人們忘記他們。
+
+這樣的統治方式能夠穩固嗎？中共當然不是泥腿巨人，畢竟過去45年該黨也確實取得了令人矚目的成就。但中共的模式真的值得那些精疲力竭的民主國家效仿嗎？絕對不值得。」
+
+《經濟周刊》記者走訪了位於法蘭克福銀行區的一家比亞迪專賣店後發表報導寫道：
+
+「德國汽車市場上從未有過如此之快的挺進速度，而這還僅僅是比亞迪的階段性勝利。這一切都同傳統車企眼下的處境形成了鮮明對比。比亞迪宣佈創紀錄銷量的同一天， 福特 宣佈了關閉科隆百年老廠的消息。關廠理由是，在德國造車的高昂成本已經無法同新車企競爭，而首當其沖的就是比亞迪。
+
+短短三年之內，比亞迪就已一躍成為中檔車型最強勁的競爭對手。比亞迪德國總裁畢爾科夫斯基（ Lars Bialkowski）表示，比亞迪在德國的實際銷量其實要比統計數據更高，因為部分車輛要到2027年初才正式交付。他表示，儘管歐盟在想方設法限制來自中國的進口車，但預計明年比亞迪的銷量仍將『明顯超過』今年的銷量。歐盟已經對 電動車 進口做出了明確的限制，12月開始，混動車進口也將面臨更嚴格的規定。
+
+面對限制性規定，這家年輕企業的應對方式也一如既往：加快前進步伐。比亞迪設在匈牙利的工廠幾個月之內就將投產，而這裡出廠的車輛將不受歐盟限制性規定的影響。除此之外， 比亞迪 還計畫接手位於法國洛林地區的一座賓士工廠，這裡距離德國薩爾蘭州僅有數公里之遙。
+
+德國汽車保險公司HUK-Coburg最新數據顯示，比亞迪搶走的客戶主要是德國車企的老主顧。2026年，在該公司為比亞迪新車投保的私人車主中，13%此前開大眾，8%開賓士。」
+
+摘編自其他媒體的內容，不代表德國之聲的立場或觀點。
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
+© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究
+
+> 原文出處：[德語媒體：中國模式不值得西方效仿](https://www.dw.com/zh-hant/德語媒體習近平讓高層人人自危/a-80143868)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [長平觀察：警方啟用AI人臉識別，「老大哥」睜開一萬隻眼睛，香港進一步新疆化](https://www.dw.com/zh-hant/長平觀察-老大哥在香港睜開一萬隻眼睛/a-80138728)
+
+*2026-12-04*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F64651047_6.jpg&q=75)
+
+（德國之聲中文網）世界太過喧囂，很多罪惡都被忽略。當AI新聞被 黃仁勳醜聞 搶佔版面的時候，少有人留意到香港「新疆化」的又一大步：最近，香港警方在「銳眼計畫」（SmartView）監控網路上啟用AI人臉識別。
+
+「銳眼計畫」2024年啟動。按官方公佈的數字，到2025年底，警方自行安裝了約5,000個鏡頭，另接入其他政府部門和機構的約6,000個；據報導，到今年11月初，兩者合計已超過一萬個，四家商場也已同意接入。按規劃，2028年鏡頭將增加到約6萬個。人臉數據保存約180天，是一般錄像保存期的六倍。
+
+警方說，截至10月底，這套系統協助偵破2,192宗案件、拘捕2,831人；「人臉識別須經審批才能使用，不會被濫用」。警務處處長周一鳴說，這「對良好市民來說是一個保障」。
+
+To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
+
+「良好市民」四個字，讓人想起另一個詞：「良民」。這個詞在中國輿論中比較敏感，因為日本侵華期間，日軍和汪精衛政權曾在佔領區向居民發放「良民證」，用來管控人口、防範抗日人士。在今天的中國網路上，「良民證」成了諷刺官方評級制度的現成說法：2014年江蘇睢寧給居民 信用評級 ，2020年蘇州推出「文明碼」，都被網民譏為「良民證」，《中國青年報》還曾刊文反駁這種說法。也許香港的警務處處長對這段歷史一無所知，但這並不妨礙警方採用類似的手段。
+
+通常，人們認為香港正在一步步「內地化」。有批評者認為，事實更加嚴峻。法律學者戴大為（Michael C. Davis）2020年就說，中國正在把香港變成「西藏或新疆」；研究香港教育的學者維克斯（Edward Vickers）和莫禮時（Paul Morris），則用「內部殖民主義」來分析北京對香港的治理。
+
+AI人臉識別在多大程度上用於防範刑事案件，多大程度上用於監控異議人士？警方說，系統主要用於偵查刑事案件和尋找失蹤者。但在今天的香港，國安案件也是刑事案件，而這些保證沒有獨立機構可以核實，民眾心知肚明。有記者問：戴著口罩的人臉，系統能否識別？周一鳴不肯透露系統的能力，只說：「不論你用何方法，若犯案，我們有能力將你拘捕。」
+
+To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
+
+關於口罩的提問背後，是香港人的沉痛記憶。2019年，香港爆發大規模 「反送中」抗爭 。示威者擔心，警方用錄像監控他們，以便秋後算賬。同年8月，示威者在觀塘鋸倒「智慧燈柱」，懷疑裡面藏著監控設備。10月， 港府援引《緊急情況規例條例》頒布「禁蒙面法」。
+
+2018年初，人權觀察（Human Rights Watch）拿到了新疆警方使用的一款手機應用，花了一年時間做逆向工程。這款應用連接的是「一體化聯合作戰平台」，研究人員發現，它把36類人列為數據採集對象，把使用51種網路工具（包括VPN和WhatsApp）視為可疑，出國時間「過長」的人會被自動提示給警方。
+
+人權觀察的研究員指出， 新疆警方 在用非法收集的、關於人們完全合法行為的訊息，來對付這些人。
+
+同一年，華為與曠視（Megvii）兩家公司測試了一套系統，測試報告列出的「基本功能」裡有一項：「維吾爾人告警」。兩家公司事後辯稱，那只是測試，沒有投入實際應用。
+
+海康威視（Hikvision）曾在中文網站上推銷一款能識別維吾爾人的攝影頭，行業研究機構IPVM提出詢問後，產品頁面隨即被刪除。總部設在香港科學園的商湯科技，2017年11月與新疆監控設備的主要供應商立昂技術合辦了一家「智慧警務」公司。
+
+據估計，當時有多達一百萬人被關進 「再教育」營 。2022年，聯合國人權高專辦發表評估，認為新疆的任意拘押等行為 「可能構成國際罪行，特別是反人類罪」 。
+
+香港警方屢次以西方、尤其是香港人熟悉的英國為例，說明人臉監控的正當性。倫敦警察廳確實在用AI人臉識別，也因此遭到批評。伯明翰大學法學教授楊凱倫（Karen Yeung）把政府不經充分授權使用這類工具稱為「無法無天的AI」。
+
+但在英國，媒體是自由的，司法是獨立的。2020年，英格蘭及威爾斯上訴法院裁定南威爾斯警方使用即時人臉識別違法。歐盟2024年通過的《人工智慧法》，原則上禁止執法部門在公共場所使用「即時」遠程生物識別系統。
+
+香港沒有這樣的制衡與剎車。美國喬治城大學亞洲法律中心高級研究員黎恩灝（Eric Lai）曾指出，香港警方不受獨立機構的有效監督，香港也沒有規範執法部門使用AI的明確規則。
+
+在一個國安法之下社會組織解散、媒體關停、議會改制的城市，一萬個鏡頭就是「老大哥」的一萬隻眼睛。
+
+我曾經在文章中講述過一幅漫畫：那個叫林鄭月娥的人說："根據新的法律，每個人都應該摘下自己的面具。"於是他摘下了自己的面具，露出了真相——人們早就猜到了，他就是習近平。
+
+現在，香港也摘下了自己的面具，露出了真相————人們早就猜到了，它就是 新疆 。
+
+長平 是資深媒體人、時事評論作家。他目前是德國之聲專欄作家、中國數字時代執行主編以及六四記憶 ‧ 人權博物館總策展人。
+
+德國之聲致力於為您提供客觀中立的新聞報導，以及展現多種角度的評論分析。文中評論及分析僅代表作者或專家個人立場。
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
+© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
+
+> 原文出處：[長平觀察：警方啟用AI人臉識別，「老大哥」睜開一萬隻眼睛，香港進一步新疆化](https://www.dw.com/zh-hant/長平觀察-老大哥在香港睜開一萬隻眼睛/a-80138728)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [德語媒體：北京為何不再提朝鮮半島無核化](https://www.dw.com/zh-hant/德語媒體大國相爭-北韓獲益/a-80132830)
+
+*2026-12-03*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80113320_6.jpg&q=75)
+
+（德國之聲中文網）《法蘭克福匯報》分析文章指出，在平壤不斷加強同莫斯科的軍事合作之際，北京以最高禮遇歡迎北韓領導人金正恩來訪。此舉向俄羅斯和美國發出了一個訊號：在朝鮮半島，發揮主導作用的仍然是中國。這篇題為《習近平為金正恩鋪上了紅地毯》的文章寫道：
+
+「表面上看，此次金正恩在北京受到崇高禮遇，也是中方對今年六月習近平出訪平壤所受款待的正式回應。這是習近平時隔七年之後，首次訪問北韓。不過，此次北京之行也可能包含對金正恩的安撫之意。兩周前，金正恩沒有獲邀出席深圳的亞太經合組織峰會，儘管當時川普希望金能出席，而 金正恩 本人似乎也開始為與會進行了准備。十月底，金正恩還曾為此前往中國丹東進行磋商。中國媒體報導稱，金正恩對深圳舉行的習特普三方峰會表示高度贊賞，並稱此次峰會『提升了中國的國際威望和全球影響力』。但值得注意的是，北韓官方媒體卻對深圳峰會隻字未提。
+
+中方希望進一步擴大對 北韓 的影響力。此前的數年間，由於北京支持聯合國對朝制裁，並在2025年前一直公開主張朝鮮半島無核化，中國對平壤的影響力也隨之下降。而現如今，中國顯然已經將北韓擁核視為既成事實，雖然北京並沒有正式承認北韓的核武器國家地位，但本周的官方說辭中卻顯然迴避了北韓核計畫，也沒有提及核裁軍問題。」
+
+《法蘭克福匯報》的分析指出，將美國擠出亞洲是北京的核心目標。而為了實現這一目的，北京就必須同平壤保持密切關係： 「從中國的長遠利益來看，美國構成的威脅遠比北韓大得多，畢竟北韓是介於中國和親西方的韓國之間的緩沖地帶，也是牽制美國現有盟友架構的重要一環。甚至有人認為，對北京來說，北韓的核彈頭本來就是利大於弊的。
+
+在此背景下，習近平也在一直強調：『中朝關係經受住了國際形勢風雲變幻的考驗，始終建立在團結互助與合作的基礎之上。』但與此同時，平壤擴充軍備的每一個步驟，也會讓北京付出更高的代價：韓國、日本、台灣和菲律賓正在加強彼此之間以及同美國在安全政治領域的合作。東京和首爾甚至也在考慮擁核的可能性。中國希望阻止這一局面的出現。天津外國語大學學者鄭繼永認為，中國正面臨『多重壓力和戰略考驗』。不過，有一點毋庸置疑，對北京來說，中美博弈才是頭等大事。
+
+至少從表面上看，習近平已經成了東亞安全秩序的核心。今年年內，他已兩度接待來訪的俄羅斯和美國總統，現在又迎來了金正恩。稍後他將再度前往美國會晤川普。「
+
+To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
+
+《商報》評論寫道，同祖父金日成一樣，北韓領導人 金正恩 也非常善於利用大國之間的矛盾，將國力較弱的北韓置於左右逢源的有利地位：
+
+」曾幾何時，中國和俄羅斯也曾在聯合國安理會對金正恩的核武政策表示反對，並參與了對北韓的國際制裁。但這一切顯然已經成為過去。現在，中國黨和國家領導人習近平也對金正恩的魅力外交做出了回應，並給予了這位鄰國當權者最高的外交禮遇。
+
+此前，北韓支持俄羅斯的侵烏戰爭，並同中國漸行漸遠。現在，北韓又開始重新向真正的保護國中國靠攏，但卻並未停止對俄羅斯的支持。習近平在北京給予金正恩的隆重接待，想必會在北韓電視上連續播放。
+
+傳統上，北京一直需要北韓作為同韓國以及駐韓美軍的緩沖區。金正恩宣佈北韓為擁核國家後，中國也只好咬著牙接受了這一事實。只要擁核有利於保持北韓政權的穩定，也就符合中方的利益。 習近平 很可能還會借金正恩繼續向川普施壓：川普如果想見金正恩，就同以往一樣離不開中方的牽線搭橋。
+
+扮演牽線搭橋的角色，也符合中方的一貫戰略。剛剛結束的深圳亞太經合組織峰會上，習近平就以東道主身份組織了同川普和普丁的三方會談。現在， 金正恩 希望在中國的幫助下放寬國際制裁，讓貧窮的北韓也能通過正常渠道參與國際貿易。
+
+華盛頓則不應掉以輕心。畢竟核武計畫就是金正恩的護身符，對此他絕不會輕言放棄。他的姊姊金與正前不久已經公然宣佈，『北韓的核國家地位已經成為不容逆轉的事實』。今年夏季，習近平到訪平壤前夕，金正恩還曾再度下令擴展北韓的核武力量。北韓政權仍非常穩固，現階段任何談判都難以取得成效。」
+
+摘編自其他媒體的內容，不代表德國之聲的立場或觀點。
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
+© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究
+
+> 原文出處：[德語媒體：北京為何不再提朝鮮半島無核化](https://www.dw.com/zh-hant/德語媒體大國相爭-北韓獲益/a-80132830)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [德語媒體：中國」入世「25周年 西方的期望落空了](https://www.dw.com/zh-hant/德語媒體加入世貿反而鞏固了共產黨的一黨專政/a-80119112)
+
+*2026-12-02*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F55401277_6.jpg&q=75)
+
+（德國之聲中文網）中國加入世界貿易組織25周年之際，《新蘇黎世報》發表評論寫道，西方曾希望，經濟自由化會削弱共產黨的權力，甚至可以讓中國民眾獲得更多的政治權利。然而，這一期待徹底落空了。加入世界貿易組織25年之後，今日中國已成為世界第二大經濟體，而經濟實力的提升也鞏固了中國的一黨體制。這篇題為《西方的嚴重誤判》的評論寫道：
+
+「向民眾提供致富的機會，成了黨獲取執政合法性的源泉。國家掌握的資源越多，它用來監控和壓制民眾的能力也就越強。通過貿易關係，北京擴大了全球影響力。在推動經濟自由化的過程中，黨從未放棄過自身的領導地位。習近平加強了黨對經濟領域的控制，並進一步擴展了戰略性產業政策的適用範圍。很多企業、包括私營企業都紛紛建立了黨支部。一部新出台的法律，就可以在轉瞬之間讓一個行業獲得新生，或遭到毀滅。國家的補貼和提振措施更決定著私營經濟的發展走向。
+
+當然，作為世貿組織的成員，中國也必須根據全球體系進行相應的調整。中國甚至還曾被要求遵守一些特殊條款，需要承擔更多的義務，卻享有更少的權利。世貿組織還曾經設定一個有效期12年的過渡性機制，以便讓其他成員國免受中國進口狂潮的衝擊。
+
+西方的誤判在於，他們以為需要做出改變的只有中國一方。而事實上，中國已經一躍發展成為經濟和 世界強國 ，西方同中國打交道的框架條件已經發生了根本性的變化。中國的工業實力為其擴充軍備奠定了基礎，也給西方的安全帶來了新的挑戰。根據斯德哥爾摩和平研究所的估測，中國目前擁有規模僅次於美俄兩國的核武庫。更有甚者，中國政府隨時都會將其他國家對中國的經濟依賴當作解決爭端的施壓武器，稀土就是一個明顯的例證。
+
+北京有針對性地推動核心技術的研發，希望培育出佔據全球主導地位的企業。在一些領域，政府的扶持和巨額投資造成了嚴重的產能過剩：企業的生產量遠遠超出了國內外的市場需求。中國製造商以價格低廉的光伏產品、電動車和電池衝擊國際市場，令歐洲競爭對手根本無法招架。即便是那些歐美企業長期佔據主導地位的行業，例如機械製造或製藥行業，來自中國的競爭壓力也越來越大。」
+
+《新蘇黎世報》評論最後寫道，共產黨的一黨專制與經濟的自由發展看似相互矛盾，但中共卻以讓自身獲益的方式成功化解了這一矛盾。加入世界貿易組織25年以來，中國不僅發展成為世界經濟強國，同時還鞏固了共產黨的一黨專政體制：
+
+「對美國來說，局面已經明了： 美國 的霸主地位正在受到中國的挑戰。而對於經濟區塊化、行動又難以統一的歐盟來說，被競爭對手直接壓垮的風險則正在與日俱增。因此，歐盟的當務之急是要搞清楚，在哪些領域可以面向競爭，在哪些領域應當制定規則，在哪些領域又必須減少自身的軟肋。在部分領域接受來自中國的競爭，其實未必不是一件好事。因循守舊的 歐洲工業 要想重振旗鼓，的確需要來自外部的刺激。
+
+中國入世25周年之際，西方也確實應該總結經驗教訓了。首先要認清對手：一個穩定、適應性極強的、又推崇社會主義市場經濟的馬列主義政府。將中國納入世界經濟體系，確實帶給了中國諸多改善和變化。但西方眼中的『政治問題』，卻並沒有得到解決，即中國的黨國體制得以延續了下來。
+
+有鑑於此，西方現在要做的是：放棄對 中國 一廂情願的幻想，並對中國的制度進行深入瞭解。西方需要一套即便共產黨再執政25年也同樣行之有效的對華戰略。」
+
+對於北韓當權者金正恩對北京開展的國事訪問，《法蘭克福匯報》評論寫道，如果有人將金正恩乘坐火車出訪北京的行為視作落後或古怪，那就大錯而特錯了。要知道，在準確把握時代脈搏的問題上，幾乎沒有人能比得上這位北韓獨裁者：
+
+「長期以來，高度重視發展軍事力量的金家王朝已經使這個極端落後的國家在國際政治舞台上獲得了特殊地位。現如今，中美俄三大國出於各自的需要，都在爭相拉攏 金正恩 ：普丁需要金正恩提供武器和兵員，習近平則需要金正恩充當阻擋美國的堡壘，而川普也同其歷屆前任一樣，不得不屈服於北韓的核現實。值得一提的是，在強權主導一切的當今世界，手裡擁有核武器，就能躋身更高一級的聯賽，而這也正是德國降級的原因。
+
+金正恩 此次國事訪問說明了兩個問題：一方面，中國並不希望將這個具有重大戰略意義的鄰國拱手讓給俄羅斯，並重申習近平才是中朝俄三角關係裡的老大。另一方面，西方遏制北韓的政策已經基本失敗。在相當長的時間裡，中俄兩國曾共同參與對 平壤 的制裁。而現如今，平壤已經成為北京德黑蘭軸心的重要組成部分。說起美國強大的實力，川普总是滔滔不絕，但他對中俄朝三角關係的默認，卻更能說明當今世界的力量對比。」
+
+摘編自其他媒體的內容，不代表德國之聲的立場或觀點。
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
+© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究
+
+> 原文出處：[德語媒體：中國」入世「25周年 西方的期望落空了](https://www.dw.com/zh-hant/德語媒體加入世貿反而鞏固了共產黨的一黨專政/a-80119112)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [德語媒體：台灣地方選舉 - 北京的恐嚇適得其反](https://www.dw.com/zh-hant/德語媒體台灣選民不怕北京的恐嚇/a-80099287)
+
+*2026-11-30*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80083934_6.jpg&q=75)
+
+（德國之聲中文網）《日報》分析文章指出，此次台灣地方選舉中，民進黨和國民黨可謂各有得失：對北京友好的國民黨守住了首都台北，也保住了全台人口最多的新北市。不過，執政的民進黨則從國民黨手中奪下四個縣和台中市，創下該黨十年來在地方選舉中的最佳成績。這篇題為《台灣- 民意依舊分裂》的文章寫道：
+
+「台灣的民主充滿了活力，這一點毋庸置疑。過去幾天來，成千上萬的海外台灣人返鄉投票，就是一個h很有說服力的例證。投票前一晚，桃園機場以及島內鐵路交通一度人滿為患，以至於有關機構午夜時分還不得不臨時增派車輛。
+
+但同樣毋庸置疑的是，台灣的民主隨時都處在危險之中。至少在台灣民眾的潛意識裡，北京的恐嚇總是揮之不去的陰影。在北京領導人看來，台灣是其領土的一部分，並在不斷對台灣發出武力威脅。
+
+周日， 北京 首次就台灣地方選舉做出的回應稱，已『注意到』選舉結果。國台辦一名女發言人強調，島內政局發展『改變不了祖國必須統一、也必然統一的歷史趨勢』。她還表示，政府將繼續堅決打擊『台獨』勢力。」
+
+《日報》的分析文章指出，北京對台灣的政治陣營進行了明確的劃分：賴清德領導下的民進黨屬於分裂勢力，需要予以嚴厲的制裁和武力威脅。北京對國民黨則承諾開放市場，並以民族感情進行拉攏。而在現任國民黨主席鄭麗紋身上，北京的策略顯然已經產生了效果：現年57歲的鄭麗文已經從自稱的「台獨人士」轉變成台灣政壇最親北京的政治人物。
+
+「同鄭麗文相比，台灣民眾對北京的態度則更具批判性。根據今年十一月的一份民調，超過83%的受訪者拒絕北京所宣傳的『一國兩制』。按照這一構想，台灣將可以保持高度自治，但名義上須隸屬中華人民共和國。對中國的不信任，也同香港的命運密切相關。北京當年也曾對香港做出『一國兩制』的承諾，但現如今，北京已經取消了香港的大部分政治自由和公民自由。」
+
+《法蘭克福匯報》就台灣地方選舉發表評論寫道：
+
+「此次地方選舉再度證明：台灣的民主政治既充滿活力，又運作良好。在多個縣市，民眾用選票決定了政權更替。過去三十年來，台灣一直在定期舉行選舉，政權一直進行著和平交接，國家也一直都在正常運作，但北京卻宣稱對台灣擁有主權。那些到訪台灣的人，都不禁要問，習近平怎麼居然會認為，這座島嶼也屬於他的統治範圍。
+
+但是，北京無休無止的文攻武嚇，卻絲毫動搖不了台灣民眾自己決定自己未來的意志。台灣選舉之後，北京又一如既往地發出了打擊『分裂勢力』的恐嚇。中國方面會定期舉行武力攻台的 軍事演練 。投票當天以及選舉前後，中國向台灣周邊派出了大量軍艦和戰機。這已經成了台灣海峽的常態。
+
+不過，雖然北京加強了文攻武嚇的力度，但效果卻適得其反。主張台灣自主路線的執政黨民進黨在此次選舉中表現出色，將執政的縣市數量翻了一番。而親北京的國民黨本來一向在地方選舉中佔據優勢，但此次卻蒙受了損失。此次 選舉 顯示出，北京的恐嚇嚇不倒台灣選民。」
+
+摘編自其他媒體的內容，不代表德國之聲的立場或觀點。
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
+© 2026年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究
+
+> 原文出處：[德語媒體：台灣地方選舉 - 北京的恐嚇適得其反](https://www.dw.com/zh-hant/德語媒體台灣選民不怕北京的恐嚇/a-80099287)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [牆外文摘：接班資格為什麼成了政治風險？習近平該負什麼責任？](https://www.dw.com/zh-hant/牆外文摘接班資格為什麼成了政治風險/a-80090272)
+
+*2026-11-29*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80034136_6.jpg&q=75)
+
+（德國之聲中文網）中共中央紀委國家監委11月24日宣佈， 上海市委書記陳吉寧涉嫌嚴重違紀違法 ，正接受審查調查。台灣網路媒體《新頭殼》本周刊出評論《當接班資格成為政治風險》，作者洪浦釗是台北市立大學全球戰略與民主韌性研究中心主任。
+
+中共二十大選出的24名政治局委員中已有4人被查，約佔六分之一。陳吉寧曾任清華大學校長、環保部長與北京市長，外界一度視他為下一代領導人人選，出事距二十一大只有一年。文章說：「具備接班條件的人相繼出局，在習近平主導的中共高層，接班資格已經成為政治風險。」
+
+作者認為，無論哪一種解釋，責任都指向同一處：「如果這些官員在獲得重用前就涉及貪腐，問題出在習近平的識人與用人」；「如果升任高層後才涉及貪腐，代表十四年來建立的監督機制沒有發揮作用。」
+
+文章進一步指出反腐權力本身的問題：「反腐權力高度集中於最高領導層，當掌握反腐權力的人缺乏有效的制度約束，反腐機制便具備了服務權力鬥爭的條件。」作者說，有違紀違法事證的官員應受到追究，「但誰決定調查對象、何時啟動調查，以及人事處分如何改變黨內權力分佈，同樣具有政治意義」。
+
+在作者看來，這套邏輯會反噬治理本身：「政治歷練、治理能力、黨內支持與社會聲望，都是接班所需的政治資本，在權力高度集中的體制下，卻成為政治負擔」；「當政治安全凌駕治理績效，官員自然傾向揣摩上意、迴避責任，政治忠誠也將壓縮專業判斷的空間，削弱國家的治理與糾錯能力。」文章結尾說：「習近平不交棒， 接班問題 不會因此消失。」
+
+台灣網路媒體《鏡報》論壇本周刊出旅美作家殷惠敏的《經濟下行與社會動蕩──一個社會學家對中國的考察》，追蹤哈佛大學社會學者懷默霆（Martin Whyte）二十年來的三次調查。
+
+文章說，2004年那次全國調查裡，40.1%的人認為全國範圍的收入差距過大，但只有12.5%認為自己工作單位內差距過大、5.2%認為自己社區內差距過大；多數人把貧窮歸因於個人，視市場帶來的不平等為公平。2014年懷默霆重做調查，結果翻轉：經濟不平等成為最常見的解釋，其次是缺少關係，教育與能力落到末位。文章說：「但2014年後，人們的態度卻變得消極、負面，表現出愈來愈多的批判性。」
+
+2023年，史丹佛大學的羅斯高（Scott Rozelle）與懷默霆合作做了一次線上調查，參與者32000人，是此前3000人的十倍以上。文章列出幾項變化：「認為經濟體制不公平的人從以往的百分之二十一上升到百分之三十六」；關係從第三位升到第一位；把成功歸因於能力與努力的人從約七成降到不足四成；2004與2014年幾乎沒人說家庭經濟狀況變差，2023年有27%這樣說；低收入者中自認比五年前過得好的，從近八成降到28%。
+
+To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
+
+殷惠敏把問題接到結構選擇上。文章說，2013年後轉向「國進民退」，「國企多半是營運效能差的，有些還是所謂僵屍企業」，而「銀行貸款的大部分仍流向基建工程、公用事業和建築等國有企業」；「在私企與外資合資企業內，還規定要建黨支部」。
+
+作者引述媒體與學界估算，2026年與安全相關的預算約2.1兆元人民幣，高於前一年1.78兆元的國防預算，「比例不斷升高，甚至超過了國防預算的增長率」。
+
+至於會不會出現大規模動亂，文章判斷不會：「中國的社會動亂早已發生，而且從未停過。只是政府有了應付的經驗，所以動亂只限於小規模。」作者說，習近平上台後雖有許多倒行逆施的決策，「但鋪天蓋地的維穩措施已確保政權的穩定無虞」。文章結尾說：「然而，當前的中國是個巨型的鐵達尼號，要改弦易轍，要轉個彎，都是知易行難的。」
+
+摘編自其他媒體的內容，不代表德國之聲的立場或觀點。
+
+DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
+
+© 2026 年德國之聲版權聲明：本文所有內容受到著作權法保護，如無德國之聲特別授權，不得擅自使用。任何不當行為都將導致追償，並受到刑事追究。
+
+> 原文出處：[牆外文摘：接班資格為什麼成了政治風險？習近平該負什麼責任？](https://www.dw.com/zh-hant/牆外文摘接班資格為什麼成了政治風險/a-80090272)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [時事通訊登記](https://www.dw.com/zh-hant/時事通訊登記/a-15718269)
+
+*2012-02-04*
+
+歡迎進入德國之聲時事通訊服務。您可以在此登記訂閱所有的時事通訊。
+
+> 原文出處：[時事通訊登記](https://www.dw.com/zh-hant/時事通訊登記/a-15718269)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [Data Privacy Policy](https://www.dw.com/zh-hant/european-union-general-data-protection-regulation-gdpr-valid-may-25-2018/a-66186039)
+
+*2023-07-11*
+
+Data collection and logging
+
+Each time one of the websites of DW.COM and the data on it is accessed, a log file is created and saved with the following information:
+
+We log the traffic on DW.COM for data security reasons and to ensure the stability and reliability of our system while also protecting DW.COM against possible external attacks. In addition to this, we evaluate the data using statistical analysis. The data kept in the log file are not directly linked to users and their identities, and are for internal purposes only. They are not passed on to third parties. The data is not be used to personally identify visitors to our websites. The data is not collated or merged with any other data. The administration of our websites using information technology as well as anonymous statistical surveys based on data usage allow for a better overall evaluation of the data accessed on DW.COM in order to optimize our online offerings (see below).
+
+You can obviously use the content on DW.COM without disclosing any personal data. Personally data means information that could be used to disclose your identity such as your name, your email address and country.
+
+In certain individual cases (for example competitions, newsletters, blogs or communities), we do, however, need to use personal data. In such cases we will expressly draw your attention to this and will, on principle, kindly ask for your consent to collect and process your personal data. See also our terms of use https://www.dw.com/en/conditions-of-participation/a-16372765
+
+for further information. When we collect, process and use such personal data, we always do so only for the stated purpose. The data will be treated confidentially, stored on secure servers and will not be forwarded to third parties or used for other purposes.
+
+You have the right to withdraw your consent at any time with immediate effect. If you have any questions, please contact the Data Protection Officer of Deutsche Welle (see below for contact).
+
+Your rights (relating to revocation, correction and deletion of information)
+
+Your data will only be used for the stated purposes and will not be sold to anyone. You have the right to revoke your consent at any time. You can direct such requests to us using the contact details on this website. Please note that if you should choose to revoke you consent to access your data, personalized services on DW.COM may, however, no longer be available.
+
+You have the right, as stipulated in EU legislation, to demand information about what personal data (such as your name and address) is stored on DW.COM. Please submit such requests in writing to the Data Protection Officer at Deutsche Welle and state what subject your data disclosure request is in reference to.
+
+In accordance with the statutory provisions, you also have the right to have your personal data corrected and deleted. Please submit such requests to us using the contact details on this website.
+
+Contact forms and confidentiality of emails
+
+We offer contact forms in many places on DW.COM. We will use your data shared on such contact forms for the specified purposes. Should other purposes also be applicable we would explicitly point this out and ask for your consent in such cases. Please also note the following if you send us any emails: we cannot guarantee the confidential treatment of your correspondence on its way to us if you choose to use an unencrypted email service provider.
+
+Cookies are small text files that are temporarily stored on the hard disk of your device. DW.COM uses cookies for technical reasons without pointing this out in detail on each occasion. We save your IP address during the use of cookies.
+
+Cookies do not store any personal data, and are used to collect anonymous data and statistics on the use of the website by visitors. Cookies help us measure how well our websites are performing. This data helps us to improve and customize our content so you get more out of your visit to DW.COM.
+
+Which cookies does DW use?
+
+These cookies only last for the duration of a session. They will disappear from your computer when you close the browser or turn your computer off. If you have chosen to identify yourself on DW.COM, we will also use session cookies that contain encrypted information to identify you.
+
+These cookies remain on your computer even after you close the browser or turn off the device. They are activated each time a user visits the website that created that particular cookie. To this end, you are assigned a unique identifier. This unique identifier is part of a persistent cookie that we leave on your browser. This serves various purposes such as, for example, saving your preferred DW language.
+
+If you do not want us to remember your computer, you can disable the storage of cookies in the browser that you are using or turn on notification for when cookies are sent.
+
+DW.COM can also be used without cookies.
+
+Cookies remain active for 365 days. Post-click cookies (which are necessary to track data after the initial click) is set to 20 days by default.
+
+Measurement and analysis tools (in development)
+
+We employ usage data for statistical purposes and analyses to help us to constantly improve and develop our online content. We do not aggregate the collected data with other data sources. The data is used for internal purposes only and not disclosed to third parties.
+
+The apps that are currently distributed by Deutsche Welle are designed to serve the purpose of data economy. For statistical evaluation purposes, we collect information on when and how often the apps are started, used, closed and updated. This information is analyzed as individual pieces of data and not linked to any other data. No personal data is used during the data analysis process. For evaluation purposes, the IP addresses of devices that use DW-Apps will be logged; however, this happens anonymously.
+
+This anonymization process is outsourced to a specialized service provider. On principle, DW does not collect any data on location or device identification number (UDID). If personal data is to be collected and used within the framework of an app by Deutsche Welle, this app will contain a separate declaration and information on data protection.
+
+Deutsche Welle, however, has no influence on which data is collected and stored by network providers and operating system manufacturers when using its apps and how such data used.
+
+Which tools we use and how they work:
+
+We use the analysis tool provided by Adjust GmbH (Saarbrücker Str. 37a, 10405 Berlin, Germany) to measure whether our advertisements actually result in our app being downloaded and to optimize campaigns.
+
+Adjust does not store IP addresses indefinitely as they only remain in temporary storage for less than 30 days (GDPR compliant).
+
+Adjust's Privacy Policy can be found at https://www.adjust.com/privacy-policy/ .
+
+User data is collected by means of cookies in cooperation with Chartbeat Inc. (826 Broadway, 6th Floor, New York, NY 10003, USA) for real-time evaluation and optimization of our content. This service evaluates and processes data and IP addresses only on an anonymous basis.
+
+Anonymized IP addresses are used solely for the purpose of geolocation (at city level) and for detecting when a session is in progress. After data is processed by Chartbeat, DW only receives statistical, aggregated data.
+
+You can learn more about Chartbeat at https://chartbeat.com/about/ . Chartbeat's Privacy Policy can be found at https://www.chartbeat.com/privacy/ .
+
+Cookies sent by Chartbeat can be stopped at any time by changing the settings in your browser.
+
+We use Fabric as an analysis tool to improve our online content. Using Fabric, we collect data on the number of page views, visits, user behavior, and user retention time.
+
+In order to collect this information, Firebase stores certain personal data. We do not aggregate the collected data with other data sources.
+
+This excludes the Crashlytics service provided by Fabric, which we use to locate and fix errors, as this service does not store full IP addresses.
+
+For more information, please read the privacy policy of Fabric here: https://fabric.io/terms
+
+We use Facebook pixel to target people who visit DW's website more directly. As is common in this industry, we use Facebook Pixel to improve our advertisements and to provide people with more relevant ads.
+
+Facebook pixel is a short piece of JavaScript code that is inserted into the HTML code of a web page. When a web page is loaded, Facebook pixel sends general information about the browser session to Facebook. If possible, a secure HTTP connection is used here. No personal data about the visitor to the website is transmitted.
+
+Google Analytics, Firebase Analytics and Google DFP
+
+DW uses the web analytics service provider Google Analytics as well as the app analytics service Firebase Analytics to improve and further develop its content and services in addition to Google DFP which embeds relevant advertising.
+
+These are services provided by Google Inc. (Google). Google uses cookies and text files that are stored on your computer to analyze your usage of this website. The information generated by cookies about your usage of this website (including your IP address) is transmitted to and stored on Google servers in the United States.
+
+Your IP address is anonymized while you use this website. Google normally truncates IP addresses within member states of the European Union as well as the European Economic Area before they are communicated to their servers. Only in exceptional cases will your full IP address be sent to a Google server in the US and shortened there.
+
+Google uses this information to evaluate your use of the website, to compile reports on website activity for the operators of the site and to provide other services related to website activity and internet usage. Google will also transfer this information to third parties if this is required by law or if third parties are used to process this data on behalf of Google. Third parties, including Google, place ads on websites on the Internet, using stored cookies to provide relevant ads based on previous visits by a user to this site.
+
+Google won't associate your IP address with other any data. You can prevent the storage of cookies by a changing the settings on your browser. We would like to point out, however, that in this case you may not be able to fully use all features of this website. You can also prevent Google from collecting and processing data generated by cookies related to your use of the website (including your IP address) by downloading and installing a browser plug-in available using the following link: https://tools.google.com/dlpage/gaoptout?hl=en . For more information about disabling Google ads, please visit the Disable Google Ads page or refer to the Disable Network Ad Initiative page.
+
+You can withdraw your consent to data collection and retention at any time with future effect. For more information about Google's terms, see below.
+
+Google Analytics Opt-Out:
+
+https://tools.google.com/dlpage/gaoptout?hl=de
+
+Basic description of how Google uses cookies to deliver personalized ads and how users can disable this on mobile devices:
+
+https://policies.google.com/technologies/ads?hl=de
+
+General external tool for users to disable personalized ads based on online tracking:
+
+https://optout.networkadvertising.org/?c=1#!/
+
+Personalized ads can also be disabled via the following Google link:
+
+https://www.google.com/settings/ads/anonymous?hl=en
+
+This service is used on all DW products as an analysis tool to improve our online content. Using AT Internet, we collect data on the number of page views and visits, on user behavior and the length of time users spend on our online content. This data is gathered anonymously so no personal data is collected. We do not aggregate the collected data with other data sources.
+
+For further information, please read the privacy policy of the service provider AT Internet: https://www.atinternet.com/en/company/data-protection/
+
+If you do not agree to the tracking of your visit and want to prevent the collection of data by AT Internet, you can switch this off by referring to the opt-out procedure of the service provider: https://www.xiti.com/en/optout.aspx
+
+Internet services and social media integration (currently in development)
+
+Deutsche Welle continues to constantly test new services to support internet-friendly ways of content distribution, including curating services such as ScribbleLive and Storify. We embed our content within social networks such as Facebook, Google Plus, Soundcloud, Twitter and YouTube.
+
+For example, we embed content from providers such as YouTube, which is stored on their servers, on our websites. If you open a link to such a website that features outside content, this provider will receive the IP address of the device you use to go online. This external provider cannot draw any conclusions about your personal data from this IP address alone, but can infer, for example, where you are located geographically. Furthermore, this provider can program cookies on your device, with which they can log your online behavior.
+
+Other examples are the embedded social network recommendation buttons (also called "social plugins") in our content.
+
+Deutsche Welle uses the Disqus commentary function. This service is provided by DISQUS, Inc., 301 Howard St, Floor 3 San Francisco, California-94105, USA. You can find Disqus' data protection information here: https://help.disqus.com/customer/portal/articles/466259-privacy-policy
+
+Disqus offers various login options. You can either access Disqus using your own Disqus account or via existing social media accounts on Facebook, Twitter or Google+.
+
+If you log in to Disqus using a social media account, the applicable social media service providers will also be able collect and process information about your use of Disqus' features. For more information, please see the privacy policy of the respective service provider.
+
+It is possible to comment on DW.COM as a guest without logging on to Disqus. However, this means that some features may not be available. By signing up with Disqus, you can comment on any website that also offers the Disqus comment feature.
+
+For any commentary made using Disqus, Deutsche Welle will receive the following information about the user: the email address you provided and the IP address assigned to you by your provider at the time of your comment. Deutsche Welle only uses these email addresses when it needs to contact you in case of queries regarding your comments. There is no other use of the email addresses, nor will they be publicized of shared with third parties in any way. The IP addresses are only transmitted to prevent any misuse of the comment function. Users that misuse the comment function can be blocked using the IP-address.
+
+For content featuring live blogs or a live ticker (for example, Life Links, football tickers and so on) DW.COM uses the ScribbleLive service provided by Scribble Inc. (Canada), 200-488 Wellington St., West Toronto, Ontario, Canada, M5V 1E3.
+
+We embed ScribbleLive, which uses Scribble Inc. servers, on our websites and blogs.
+
+When you visit a page with a live blog or live ticker, your browser establishes a direct connection to the server of this service provider. Your IP address and other device-related information will be transmitted to Scribble Inc. This service provider and its potential subcontractors are expressly committed to comply with European data protection laws . https://www.scribblelive.com/legal/privacy-policy/
+
+The live blog / live ticker page uses temporary cookies stored on your hard drive to allow you to access the interactive features of the live blog / live ticker.
+
+DW.COM does not employ any tracking cookies when embedding ScribbleLive content.
+
+promio.net Deutsche Welle uses promio.net to send newsletters. promio.net has his own tracking system. By adding some parameters to the URLs of the links used in messages, we know when a member clicks. And by placing a 1x1 pixel at the end of each message, we know if a member opened the message.
+
+The information in this guide is intended to contribute to a better understanding of EU data protection rules. The guidelines will be updated regularly, content may be subject to modifications without notice.
+
+You can contact DW's data protection officer and data protection supervision at
+
+Deutsche Welle Kurt-Schumacher-Strasse 3 53113 Bonn T. +49.228.429-0
+
+> 原文出處：[Data Privacy Policy](https://www.dw.com/zh-hant/european-union-general-data-protection-regulation-gdpr-valid-may-25-2018/a-66186039)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [Legal notice](https://www.dw.com/zh-hant/legal-notice/a-66186090)
+
+*2023-07-11*
+
+https://p.dw.com/p/4Ti1a
+
+Kurt-Schumacher-Str. 3 53113 Bonn
+
+Post address: Deutsche Welle D-53110 Bonn Germany Tel. +49.228-429.0 Fax. +49.228-429-3000
+
+Value Added Tax identification number: DE123052407
+
+Legally represented by the .
+
+This legal notice extends to the social media profiles of Deutsche Welle.
+
+> 原文出處：[Legal notice](https://www.dw.com/zh-hant/legal-notice/a-66186090)｜授權：版權屬德國之聲（Deutsche Welle）
+
+
+---
+## [Accessibility statement](https://www.dw.com/zh-hant/accessibility-statement/a-66186627)
+
+*2023-07-11*
+
+DW (Deutsche Welle) strives to make its website accessible to everyone. The web presence should be designed in such a way that it is in accordance with the national legislation on implementing the Directive (EU) 2016/2102 of the European Parliament.
+
+This declaration on accessibility applies to the version of this website currently accessible on the Internet: www.dw.com.
+
+When was the declaration on accessibility created?
+
+This declaration was created or respectively revised on July 24, 2024 .
+
+How accessible is the website?
+
+The website dw.com is generally accessible without barriers. For example, the colors used have sufficiently strong contrasts, the text size can be changed, images are provided with a descriptive text (alt tag) and the offer is optimized for the use of reading aloud applications (screen reader). Subtitles are increasingly offered for audiovisual content.
+
+Which areas are not yet barrier-free?
+
+Some functions and sections are not yet fully accessible. These include:
+
+Barrier: ARIA Landmarks
+
+Description: The awarding of dw.com has not yet been fully completed. As a result the ARIA Landmark for the main content of a website has not yet been awarded
+
+Measures: dw.com is constantly being improved. Fixing this issue is a work in progress.
+
+Time schedule: Expected resolution in 2025.
+
+Barrier: Labeling of form fields
+
+Description: Currently, the user data fields in our forms do not use autocomplete attributes, which are necessary to make the fields easier to fill out. Additionally, some fields lack clear labels, making it difficult to understand what the selections refer to. This can cause screen readers to produce confusing outputs.
+
+Measures: dw.com is constantly being improved. Fixing this issue is a work in progress.
+
+Time schedule: Expected resolution in 2025.
+
+Description: dw.com uses some individually designed buttons. The design and labeling of these buttons does not yet meet the latest WCAG 2.1 requirements. This applies to various buttons on article pages, structure pages and personal pages.
+
+Measures: dw.com is constantly being improved. Fixing this issue is a work in progress.
+
+Time schedule: Expected resolution in 2025.
+
+Barrier: Error messages in form fields
+
+Description: Error messages are not positioned in the label or directly next to the form field, making them hard to identify and associate correctly.
+
+Measures: dw.com is constantly being improved. Fixing this issue is a work in progress.
+
+Time schedule: Expected resolution in 2025.
+
+Description: Currently a mouseover or hover box effect is not available for all elements. This applies to the logo, the rich text links and the main navigation.
+
+Measures: dw.com will be continuously developed. The barrier was recognized and is in the development stage.
+
+Time schedule: Expected resolution in 2025.
+
+Barrier: Non-Text Content Lacks Descriptive Alternative Text
+
+Description: Some images either lack alternative text or have alternative text that is not descriptive enough. This makes it difficult for blind users and screen readers to interpret these graphics.
+
+Measures: dw.com is constantly being improved. Fixing this issue is a work in progress.
+
+Time schedule: Expected resolution in 2025.
+
+Barrier: Contrast Mode
+
+Description: When using the contrast mode of the Windows operating system, the display of some elements of the website is currently not WCAG compliant. This applies to the main navigation and overlays.
+
+Description: Due to technical reasons, there is no breadcrumb navigation for additional orientation.
+
+Description: The search mechanism as an additional access path is not yet implemented in the current development on dw.com .
+
+Barrier: Marking of words
+
+Description: Due to technical limitations, it is currently not possible to highlight individual words in a different language.
+
+Barrier: Adjustable Text Spacing
+
+Description: Due to technical limitations, embedded external iFrames cannot adapt to personalized text size and spacing settings.
+
+Description: The videos provided on dw.com are currently not WCAG compliant. This applies to the specification of a subtitle as well as the presentation of a media alternative.
+
+If you have any questions or comments about digital accessibility on dw.com , please contact us by e-mail: info@dw.com
+
+You can also contact us by mail or telephone:
+
+Kurt-Schumacher-Str. 3 53113 Bonn Germany T +49.228.429 - 0
+
+> 原文出處：[Accessibility statement](https://www.dw.com/zh-hant/accessibility-statement/a-66186627)｜授權：版權屬德國之聲（Deutsche Welle）
