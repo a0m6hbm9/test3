@@ -3,7 +3,7 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 產生時間：2026-12-05 00:04 UTC
+- 產生時間：2026-12-05 00:23 UTC
 
 ## [https://youtube.com/shorts/BOyDwE6aLzU?si=mJVszzn6ytch8H1l](https://cofacts.tw/article/16shd2i602dpj)
 
