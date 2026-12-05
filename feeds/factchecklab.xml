@@ -4,10 +4,8 @@
     <title>Factcheck Lab 事實查核實驗室（轉載 feed）</title>
     <link>https://www.factchecklab.org/</link>
     <description>Factcheck Lab 事實查核實驗室 自動轉載 ─ 授權：CC BY-ND 4.0</description>
-    <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>rss_sources pipeline</generator>
     <language>zh-Hant</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:27:11 +0000</lastBuildDate>
     <item>
       <title>氣候、健康與科學新聞報導入門新手包</title>
       <link>https://www.factchecklab.org/reporting-toolkit/</link>
