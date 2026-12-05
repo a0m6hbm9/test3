@@ -3,8 +3,28 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-05 03:02 UTC
+- 最新文章時間：2026-12-05 03:25 UTC
 
+## [【立院僅核14.8萬！陸軍竟付美方8675萬 顧立雄認了：有行政疏失】](https://cofacts.tw/article/1fujbh9cjnnu2)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+【立院僅核14.8萬！陸軍竟付美方8675萬 顧立雄認了：有行政疏失】
+
+> 原文出處：[【立院僅核14.8萬！陸軍竟付美方8675萬 顧立雄認了：有行政疏失】](https://cofacts.tw/article/1fujbh9cjnnu2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## [https://www.facebook.com/share/1A7r22SWDp/](https://cofacts.tw/article/1623gdp3nwdom)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/1A7r22SWDp/
+
+> 原文出處：[https://www.facebook.com/share/1A7r22SWDp/](https://cofacts.tw/article/1623gdp3nwdom)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## [公共電視](https://cofacts.tw/article/lzkmRKIBEY7yIwhpwlI4)
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
@@ -870,25 +890,3 @@ https://www.facebook.com/share/r/1FgRC4fyqg/?mibextid=wwXIfr
 PS:請所有外聯人員到現場後 務必先聯繫相關負責人 煩請準時到場！！（以上皆會記入轉正相關考核）
 
 > 原文出處：[外聯人員12/4排程](https://cofacts.tw/article/1wz714mc2qpam)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [哈囉～這次在台北花博公園流行館的《最強台灣媽——媽祖文化展》，我們這邊有提供免費票券回饋，只要願意配合完成活動指定的簡單登記調查，就可以依照活動規則申請免費票券…](https://cofacts.tw/article/1vxyarpg0mlvq)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-哈囉～這次在台北花博公園流行館的《最強台灣媽——媽祖文化展》，我們這邊有提供免費票券回饋，只要願意配合完成活動指定的簡單登記調查，就可以依照活動規則申請免費票券唷😊
-
-請問妳這邊預計幾位大人跟小朋友要參加呢？
-
-> 原文出處：[哈囉～這次在台北花博公園流行館的《最強台灣媽——媽祖文化展》，我們這邊有提供免費票券回饋，只要願意配合完成活動指定的簡單登記調查，就可以依照活動規則申請免費票券…](https://cofacts.tw/article/1vxyarpg0mlvq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [https://www.facebook.com/share/v/1RXjNCcJ5Q/](https://cofacts.tw/article/3i48ri088abjb)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1RXjNCcJ5Q/
-
-> 原文出處：[https://www.facebook.com/share/v/1RXjNCcJ5Q/](https://cofacts.tw/article/3i48ri088abjb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
