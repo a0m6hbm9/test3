@@ -836,3 +836,55 @@
 🗂️ 12-05 03:42:59 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 03:42:59 │ HTTP 快取：條件式 revalidate 51 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 03:42:59 │ 完成：50 篇文章，共用 10.7 秒
+🚀 12-05 04:02:20 │ 莽莽 Mangmang 轉載器啟動（最多 50 篇，逾時 25 秒）
+📡 12-05 04:02:20 │ sitemap 共搵到 82 篇文章（用咗 1 個 sitemap 檔）
+✅ 12-05 04:02:20 │ 共取得 50 篇文章
+🧵 12-05 04:02:20 │ 單一 event loop 模式（GIL build 或文章量少）
+🔁 12-05 04:02:36 │ 第 1/3 次重試 https://read.mangmang.run/p/57a（HTTPStatusError: HTTP 429），2 秒後再試
+🔁 12-05 04:02:38 │ 第 2/3 次重試 https://read.mangmang.run/p/57a（HTTPStatusError: HTTP 429），4 秒後再試
+🔁 12-05 04:02:42 │ 第 3/3 次重試 https://read.mangmang.run/p/57a（HTTPStatusError: HTTP 429），6 秒後再試
+⚠️ 12-05 04:02:48 │ 抓取文章頁失敗 https://read.mangmang.run/p/57a（HTTPStatusError: HTTP 429）
+🖼️ 12-05 04:02:48 │ 圖片優化完成：共 211 張，211 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 04:02:48 │ 已寫入 /home/runner/work/test3/test3/feeds/mangmang.xml（1133729 bytes）
+💾 12-05 04:02:48 │ 已寫入 /home/runner/work/test3/test3/feeds/mangmang.md（1033440 bytes）
+📊 12-05 04:02:48 │ 圖片 211 張：原始 42.07 MB → 最終 11.06 MB，總共慳咗 31.00 MB（73.7%）
+📊 12-05 04:02:48 │ q=75 : 166 張（78.67%）
+📊 12-05 04:02:48 │ q=70 : 4 張（1.90%）
+📊 12-05 04:02:48 │ q=65 : 2 張（0.95%）
+📊 12-05 04:02:48 │ q=60 : 3 張（1.42%）
+📊 12-05 04:02:48 │ q=55 : 3 張（1.42%）
+📊 12-05 04:02:48 │ q=50 : 5 張（2.37%）
+📊 12-05 04:02:48 │ q=45 : 5 張（2.37%）
+📊 12-05 04:02:48 │ q=40 : 2 張（0.95%）
+📊 12-05 04:02:48 │ q=35 : 7 張（3.32%）
+📊 12-05 04:02:48 │ q=30 : 6 張（2.84%）
+📊 12-05 04:02:48 │ q=25 : 4 張（1.90%）
+📊 12-05 04:02:48 │ q=20 : 1 張（0.47%）
+📊 12-05 04:02:48 │ q=15 : 1 張（0.47%）
+📊 12-05 04:02:48 │ q=10 : 2 張（0.95%）
+ℹ️ 12-05 04:02:48 │ 非預設品質（非 q=75）圖片：共 45 張
+   12-05 04:02:48 │ #1 一开始我以为，这是“他们的事情”：当华语青年选择走进欧洲社运现场 ─ q=65 ─ 98.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21peJL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd2024552-fc2f-49dc-9451-bc70978c53c6_1536x2048.jpeg&q=65
+   12-05 04:02:48 │ #2 一开始我以为，这是“他们的事情”：当华语青年选择走进欧洲社运现场 ─ q=25 ─ 97.5 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YuQX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fbe20f698-17b7-40ab-bc75-b7ff4040d31b_1536x2048.jpeg&q=25
+   12-05 04:02:48 │ #3 从“同志”说起：华语世界性少数群体的命名之旅 ─ q=30 ─ 97.7 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21RpiM%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F16bbc022-9fb4-4c46-abde-b98bcff4e28c_2048x1847.png&q=30
+   12-05 04:02:48 │ #4 “你好，我是獵人！”：开书店的人和读书的人 ─ q=45 ─ 99.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Bedn%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe79d3617-ceed-4933-9466-7b64250aad0a_1918x1438.png&q=45
+   12-05 04:02:48 │ #5 追踪ICE的人：美国草根大众的移民保卫战 ─ q=70 ─ 99.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21k96L%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4e39a90a-9603-4411-bd0e-65be9d9fef0a_1600x1067.png&q=70
+   12-05 04:02:48 │ #6 夹在两地的人：当大陆青年走进大埔火灾现场 ─ q=50 ─ 96.6 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p4vf%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff6112d24-128d-4d66-9fb2-fc555d607a66_4032x3024.heic&q=50
+   12-05 04:02:48 │ #7 夹在两地的人：当大陆青年走进大埔火灾现场 ─ q=40 ─ 96.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Z4NV%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb789cb71-110e-497c-8a3c-116ceb662745_3024x4032.heic&q=40
+   12-05 04:02:48 │ #8 夹在两地的人：当大陆青年走进大埔火灾现场 ─ q=10 ─ 87.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21aq2h%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8f400171-622d-4192-9c5c-c9d46eb4a5ba_3024x4032.heic&q=10
+   12-05 04:02:48 │ #9 夹在两地的人：当大陆青年走进大埔火灾现场 ─ q=25 ─ 94.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21LMy0%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2efa1df8-34fd-4d59-b196-8d4c98d63870_1080x810.webp&q=25
+   12-05 04:02:48 │ #10 香港的竹棚，是中国制度优越的证据吗？ ─ q=60 ─ 97.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21uyuY%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9ab89bd1-8c13-4614-a711-d0780373bdb1_1752x1160.avif&q=60
+   12-05 04:02:48 │ #11 逆向行驶或混声合唱：台湾排跨争议中的两场性别运动游行 ─ q=70 ─ 97.7 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p8Pg%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9db655a7-8326-453a-96b2-1166b516e8e4_3213x5712.jpeg&q=70
+   12-05 04:02:48 │ #12 逆向行驶或混声合唱：台湾排跨争议中的两场性别运动游行 ─ q=70 ─ 97.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dyla%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F490cf2ae-6c7e-42da-b27e-0038dd7acd17_3213x5712.jpeg&q=70
+   12-05 04:02:48 │ #13 逆向行驶或混声合唱：台湾排跨争议中的两场性别运动游行 ─ q=50 ─ 99.8 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bz0Y%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7666d464-edc9-4e6c-928e-b13a1ceafb72_3213x5712.jpeg&q=50
+   12-05 04:02:48 │ #14 逆向行驶或混声合唱：台湾排跨争议中的两场性别运动游行 ─ q=25 ─ 90.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=25
+   12-05 04:02:48 │ #15 逆向行驶或混声合唱：台湾排跨争议中的两场性别运动游行 ─ q=10 ─ 85.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=10
+   12-05 04:02:48 │ #16 中泰国家的威权同谋，和民间的艺术团结行动 ─ q=50 ─ 96.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21v7sx%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F37d17ae3-095b-4cdf-ae34-8c3d38f491e6_1810x2560.webp&q=50
+   12-05 04:02:48 │ #17 杨斌的柏林：做一个孤独而自由的异乡人 ─ q=60 ─ 99.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212aGy%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb0269cec-835a-4ba2-88fc-d6001b4bbe38_2048x1536.jpeg&q=60
+   12-05 04:02:48 │ #18 乐迷和乐队在行动：想象一个女权精神的音乐现场 ─ q=70 ─ 99.2 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215wQR%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1dd5ec4e-f3f9-4f06-a527-f6f79202bccf_1200x1600.jpeg&q=70
+   12-05 04:02:48 │ #19 乐迷和乐队在行动：想象一个女权精神的音乐现场 ─ q=65 ─ 97.6 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21h_g6%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F277bc749-aa09-4d40-a50a-0f7506a1e75f_1080x1501.png&q=65
+   12-05 04:02:48 │ #20 漫画 | “点儿”里的喜糖：一位男同志的八十年代回忆 ─ q=45 ─ 97.6 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Woen%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffd758d6f-c3a2-4189-8804-b08f5ffdb892_3150x3937.jpeg&q=45
+⚠️ 12-05 04:02:48 │ 圖片失敗：共 1 張
+⚠️ 12-05 04:02:48 │ #1 (未取得標題) ─ 文章頁抓取失敗（列表來源） ─  ─ https://read.mangmang.run/p/57a
+🗂️ 12-05 04:02:48 │ 狀態 DB 已更新：49 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 04:02:48 │ HTTP 快取：條件式 revalidate 50 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 04:02:48 │ 完成：50 篇文章，共用 28.3 秒
