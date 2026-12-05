@@ -5,7 +5,7 @@
 - 轉載條件：禁改作：須署名並附原文及授權連結。
 - 最新文章時間：2026-12-03 05:43 UTC
 
-## [Video of man twirling with firecrackers filmed in south India, unrelated to Delhi fire | annie lab](https://annielab.org/2026/12/03/video-of-man-twirling-with-firecrackers-filmed-in-south-india-unrelated-to-delhi-fire/)
+## Video of man twirling with firecrackers filmed in south India, unrelated to Delhi fire | annie lab
 
 *2026-12-03*
 
@@ -71,7 +71,7 @@ The Independent also reported firework-related incidents in other Indian states,
 
 
 ---
-## [Japanese speech contest winner’s remarks taken out of context, portrayed as provocative | annie lab](https://annielab.org/2026/11/27/japanese-speech-contest-winners-remarks-taken-out-of-context-portrayed-as-provocative/)
+## Japanese speech contest winner’s remarks taken out of context, portrayed as provocative | annie lab
 
 *2026-11-27*
 
@@ -123,7 +123,7 @@ Nepali himself also posted on his TikTok page an excerpt from the contest and la
 
 
 ---
-## [Japan did not introduce visa-free entry for Chinese citizens 65 and older | annie lab](https://annielab.org/2026/11/19/japan-did-not-introduce-visa-free-entry-for-chinese-citizens-65-and-older/)
+## Japan did not introduce visa-free entry for Chinese citizens 65 and older | annie lab
 
 *2026-11-19*
 
@@ -175,7 +175,7 @@ Meanwhile, the embassy’s guidance lists pension certificates and other financi
 
 
 ---
-## [False: Video of Sara Duterte’s Hong Kong event altered with unrelated chanting | annie lab](https://annielab.org/2026/11/17/false-video-of-sara-dutertes-hong-kong-event-altered-with-unrelated-chanting/)
+## False: Video of Sara Duterte’s Hong Kong event altered with unrelated chanting | annie lab
 
 *2026-11-17*
 
@@ -235,7 +235,7 @@ Philippine media outlet Rappler also fact-checked the same claim and concluded t
 
 
 ---
-## [No evidence suggests French police joined Oct. 24 protest march | annie lab](https://annielab.org/2026/11/14/no-evidence-suggests-french-police-joined-oct-24-protest-march/)
+## No evidence suggests French police joined Oct. 24 protest march | annie lab
 
 *2026-11-13*
 
@@ -319,7 +319,7 @@ Alliance Police Nationale posted a compilation of photographs on Facebook on Sep
 
 
 ---
-## [False: Images of Paris shops hanging ham outside are manipulated using AI | annie lab](https://annielab.org/2026/11/04/false-images-of-paris-shops-hanging-ham-outside-are-manipulated-using-ai/)
+## False: Images of Paris shops hanging ham outside are manipulated using AI | annie lab
 
 *2026-11-04*
 
@@ -377,7 +377,7 @@ Full Fact examined several viral claims about the protests involving AI-generate
 
 
 ---
-## [2024 Montreal demonstration clip misleadingly shown as recent unrest linked to France riots | annie lab](https://annielab.org/2026/11/03/2024-montreal-demonstration-clip-misleadingly-shown-as-recent-unrest-linked-to-france-riots/)
+## 2024 Montreal demonstration clip misleadingly shown as recent unrest linked to France riots | annie lab
 
 *2026-11-03*
 
@@ -415,7 +415,7 @@ AFP Canada recently fact-checked the same claim and added further information re
 
 
 ---
-## [Misleading: Idol immersion clip was filmed in India, not Lake Ontario; no threat to salmon | annie lab](https://annielab.org/2026/10/22/misleading-idol-immersion-video-was-filmed-in-india-not-lake-ontario-no-threat-to-salmon/)
+## Misleading: Idol immersion clip was filmed in India, not Lake Ontario; no threat to salmon | annie lab
 
 *2026-10-22*
 
@@ -489,7 +489,7 @@ Such immersions generally require permission from authorities. A member of a Hin
 
 
 ---
-## [Misleading: Most Irish visas granted to Indians are for short-term stays, not migration | annie lab](https://annielab.org/2026/10/12/misleading-most-irish-visas-granted-to-indians-are-for-short-stays/)
+## Misleading: Most Irish visas granted to Indians are for short-term stays, not migration | annie lab
 
 *2026-10-12*
 
@@ -561,7 +561,7 @@ In February 2025, The Irish Times reported that Musk had engaged with and amplif
 
 
 ---
-## [Misleading: Dated protest video from Athens falsely shared as recent unrest | annie lab](https://annielab.org/2026/10/12/misleading-dated-protest-video-from-athens-falsely-shared-as-recent-unrest/)
+## Misleading: Dated protest video from Athens falsely shared as recent unrest | annie lab
 
 *2026-10-12*
 
@@ -607,7 +607,7 @@ Other clips from February 2025 protests have also been shared misleadingly as re
 
 
 ---
-## [Misleading: Old pro-Palestinian march video in Scotland presented as recent | annie lab](https://annielab.org/2026/09/23/misleading-old-pro-palestinian-protest-video-in-scotland-presented-as-recent/)
+## Misleading: Old pro-Palestinian march video in Scotland presented as recent | annie lab
 
 *2026-09-23*
 
@@ -665,7 +665,7 @@ The STUC cited CAF’s role in expanding the Jerusalem Light Rail system into il
 
 
 ---
-## [Verified: Cairo billboard to welcome Xi Jinping initially omitted ‘People’s’ from China’s name | annie lab](https://annielab.org/2026/09/07/verified-cairo-billboard-to-welcome-xi-jinping-initially-omitted-peoples-from-chinas-name/)
+## Verified: Cairo billboard to welcome Xi Jinping initially omitted ‘People’s’ from China’s name | annie lab
 
 *2026-09-07*
 
@@ -709,7 +709,7 @@ Annie Lab reviewed Egyptian news reporting and formal communication material dis
 
 
 ---
-## [False: Video does not show a real plane crash in the US state of Georgia | annie lab](https://annielab.org/2026/09/03/false-video-does-not-show-a-real-plane-crash-in-the-us-state-of-georgia/)
+## False: Video does not show a real plane crash in the US state of Georgia | annie lab
 
 *2026-09-03*
 
@@ -785,7 +785,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 
 ---
-## [虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab](https://annielab.org/2026/08/25/%e8%99%9a%e5%81%87%ef%bc%9a%e7%bd%91%e4%bc%a0%e5%86%9b%e6%9c%8d%e7%94%b7%e5%ad%90%e4%b8%8e%e6%9d%8e%e9%9b%aa%e4%b8%bb%e8%87%aa%e6%8b%8d%e8%a7%86%e9%a2%91%e7%96%91%e4%bc%bcai%e7%94%9f%e6%88%90/)
+## 虚假：网传军服男子与李雪主自拍视频疑似AI生成 | annie lab
 
 *2026-08-25*
 
@@ -843,7 +843,7 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 
 ---
-## [Dated AI video used to falsely claim Iran struck Israeli airport | annie lab](https://annielab.org/2026/08/24/dated-ai-video-used-to-falsely-claim-iran-struck-israeli-airport/)
+## Dated AI video used to falsely claim Iran struck Israeli airport | annie lab
 
 *2026-08-24*
 
@@ -931,7 +931,7 @@ The Ben Gurion Airport website is accessible only from Israeli or U.S. IP addres
 
 
 ---
-## [Analysis: Video falsely links metal experiment to vaccine ingredients | annie lab](https://annielab.org/2026/08/17/analysis-video-falsely-links-metal-experiment-to-vaccine-ingredients/)
+## Analysis: Video falsely links metal experiment to vaccine ingredients | annie lab
 
 *2026-08-17*
 
@@ -1027,7 +1027,7 @@ In October 2022, MyGoPen published a fact-check addressing claims about thimeros
 
 
 ---
-## [False: Video of man taking a selfie with Ri Sol Ju is manipulated, likely AI-generated | annie lab](https://annielab.org/2026/08/14/false-video-of-man-taking-a-selfie-with-ri-sol-ju-is-manipulated-likely-ai-generated/)
+## False: Video of man taking a selfie with Ri Sol Ju is manipulated, likely AI-generated | annie lab
 
 *2026-08-14*
 
@@ -1101,7 +1101,7 @@ The same man appeared in news photographs from each visit, although he was not i
 
 
 ---
-## [Viral cat photo ID guide is a meme, not a Japanese pet license requirement | annie lab](https://annielab.org/2026/08/13/viral-cat-photo-id-guide-is-a-meme-not-a-japanese-pet-license-requirement/)
+## Viral cat photo ID guide is a meme, not a Japanese pet license requirement | annie lab
 
 *2026-08-13*
 
@@ -1161,7 +1161,7 @@ Meanwhile, in Kanagawa prefecture (神奈川県), digital photo pet ID cards wer
 
 
 ---
-## [誤導：網傳三峽大壩衛星圖現裂痕 實為樓梯 | annie lab](https://annielab.org/2026/08/07/%e8%aa%a4%e5%b0%8e%ef%bc%9a%e7%b6%b2%e5%82%b3%e4%b8%89%e5%b3%bd%e5%a4%a7%e5%a3%a9%e8%a1%9b%e6%98%9f%e5%9c%96%e7%8f%be%e8%a3%82%e7%97%95-%e5%af%a6%e7%82%ba%e6%a8%93%e6%a2%af/)
+## 誤導：網傳三峽大壩衛星圖現裂痕 實為樓梯 | annie lab
 
 *2026-08-07*
 
@@ -1221,7 +1221,7 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 
 
 ---
-## [没有证据表明杭州警方就“旺旺”大屏事件发布警情通报 | annie lab](https://annielab.org/2026/08/06/%e6%b2%a1%e6%9c%89%e8%af%81%e6%8d%ae%e8%a1%a8%e6%98%8e%e6%9d%ad%e5%b7%9e%e8%ad%a6%e6%96%b9%e5%b0%b1%e6%97%ba%e6%97%ba%e5%a4%a7%e5%b1%8f%e5%8f%91%e8%ad%a6%e6%83%85%e9%80%9a%e6%8a%a5/)
+## 没有证据表明杭州警方就“旺旺”大屏事件发布警情通报 | annie lab
 
 *2026-08-06*
 
@@ -1259,7 +1259,7 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 
 
 ---
-## [Misleading: Satellite image does not show crack in Three Gorges Dam | annie lab](https://annielab.org/2026/08/05/misleading-satellite-image-does-not-show-crack-in-three-gorges-dam/)
+## Misleading: Satellite image does not show crack in Three Gorges Dam | annie lab
 
 *2026-08-05*
 
@@ -1335,7 +1335,7 @@ Annie Lab previously debunked similar misleading claims in March and June 2020.
 
 
 ---
-## [虛假：網傳陳穎欣立會蹲坐發言圖片實經AI篡改 | annie lab](https://annielab.org/2026/08/05/%e8%99%9b%e5%81%87%ef%bc%9a%e7%b6%b2%e5%82%b3%e9%99%b3%e7%a9%8e%e6%ac%a3%e7%ab%8b%e6%9c%83%e8%b9%b2%e5%9d%90%e7%99%bc%e8%a8%80%e5%9c%96%e7%89%87%e5%af%a6%e7%b6%93ai%e7%af%a1%e6%94%b9/)
+## 虛假：網傳陳穎欣立會蹲坐發言圖片實經AI篡改 | annie lab
 
 *2026-08-05*
 
@@ -1371,7 +1371,7 @@ SynthID是由Google DeepMind研發的AI生成內容標識技術。它能將肉�
 
 
 ---
-## [Old footage and CGI clips used to spread false claim of Iranian retaliation against Ukraine | annie lab](https://annielab.org/2026/08/04/old-footage-and-cgi-clips-used-to-spread-false-claim-of-iranian-retaliation-against-ukraine/)
+## Old footage and CGI clips used to spread false claim of Iranian retaliation against Ukraine | annie lab
 
 *2026-08-04*
 
@@ -1417,7 +1417,7 @@ The footage was described as a digitally rendered hypothetical scenario showing 
 
 
 ---
-## [AI-generated image falsely shows Hong Kong lawmaker Joephy Chan crouching on desk | annie lab](https://annielab.org/2026/08/03/ai-generated-image-falsely-shows-hong-kong-lawmaker-joephy-chan-crouching-on-desk/)
+## AI-generated image falsely shows Hong Kong lawmaker Joephy Chan crouching on desk | annie lab
 
 *2026-08-03*
 
@@ -1463,7 +1463,7 @@ In a statement, Chan denied the previously circulated fabricated quote and conde
 
 
 ---
-## [No evidence of Hangzhou police issuing notice linking Wang Wang billboard to ‘subversion’ | annie lab](https://annielab.org/2026/08/01/no-evidence-of-hangzhou-police-issuing-notice-linking-wang-wang-billboard-to-subversion/)
+## No evidence of Hangzhou police issuing notice linking Wang Wang billboard to ‘subversion’ | annie lab
 
 *2026-08-01*
 
@@ -1523,7 +1523,7 @@ Chinese platforms have since censored relevant keywords including “Jieyang Wan
 
 
 ---
-## [False: US Supreme Court did not strip Trump of immunity in Epstein-related case | annie lab](https://annielab.org/2026/07/29/false-us-supreme-court-did-not-strip-trump-of-immunity-in-epstein-related-case/)
+## False: US Supreme Court did not strip Trump of immunity in Epstein-related case | annie lab
 
 *2026-07-29*
 
@@ -1581,7 +1581,7 @@ Its posts often use expressions like “BREAKING” or “JUST IN” in all capi
 
 
 ---
-## [Misleading: Viral Tehran strike video shows old footage and misidentifies man in image | annie lab](https://annielab.org/2026/07/28/misleading-viral-tehran-strike-video-shows-old-footage-and-misidentifies-man-in-image/)
+## Misleading: Viral Tehran strike video shows old footage and misidentifies man in image | annie lab
 
 *2026-07-28*
 
@@ -1647,7 +1647,7 @@ Taiwanese media outlet NewTalk also used the image of the video in its report, m
 
 
 ---
-## [Misleading claim misuses US heat wave index to downplay worsening heat waves | annie lab](https://annielab.org/2026/07/21/misleading-claim-misuses-us-heat-wave-index-to-downplay-worsening-heat-waves/)
+## Misleading claim misuses US heat wave index to downplay worsening heat waves | annie lab
 
 *2026-07-21*
 
@@ -1741,7 +1741,7 @@ Climate change denier Justin Haskins is affiliated with the Heartland Institute,
 
 
 ---
-## [Misleading: Egypt’s football team did not curse ‘infidels’ in viral locker-room video | annie lab](https://annielab.org/2026/07/17/misleading-egypts-football-team-did-not-curse-infidels-in-viral-locker-room-video/)
+## Misleading: Egypt’s football team did not curse ‘infidels’ in viral locker-room video | annie lab
 
 *2026-07-17*
 
@@ -1821,7 +1821,7 @@ The news outlet found that they were based on a misrepresentation of a video sho
 
 
 ---
-## [Analysis: Viral post misleadingly links sunscreen use to higher cancer risk | annie lab](https://annielab.org/2026/07/08/analysis-viral-post-misleadingly-links-sunscreen-use-to-higher-cancer-risk/)
+## Analysis: Viral post misleadingly links sunscreen use to higher cancer risk | annie lab
 
 *2026-07-08*
 
@@ -1915,7 +1915,7 @@ Some online posts recommended homemade or “natural” sunscreen. In a July 202
 
 
 ---
-## [Just in case: No, Harry Kane did not compare Mexico fans to UK closing-time pub crowds | annie lab](https://annielab.org/2026/07/08/just-in-case-no-harry-kane-did-not-compare-mexico-fans-to-uk-closing-time-pub-crowds/)
+## Just in case: No, Harry Kane did not compare Mexico fans to UK closing-time pub crowds | annie lab
 
 *2026-07-08*
 
@@ -1973,7 +1973,7 @@ Since May of this year, OpenAI has incorporated Google DeepMind’s SynthID invi
 
 
 ---
-## [Misleading: Video does not show Suzhou dragon boat event blocking views to sell tickets | annie lab](https://annielab.org/2026/07/02/misleading-video-does-not-show-suzhou-dragon-boat-event-blocking-views-to-sell-tickets/)
+## Misleading: Video does not show Suzhou dragon boat event blocking views to sell tickets | annie lab
 
 *2026-07-02*
 
@@ -2055,7 +2055,7 @@ Annie Lab found no evidence that authorities blocked views to force visitors to 
 
 
 ---
-## [Misleading: Sand sculpture vandalism video falsely linked to Israeli tourists in Hawaii | annie lab](https://annielab.org/2026/06/26/misleading-sand-sculpture-vandalism-video-falsely-linked-to-israeli-tourists-in-hawaii/)
+## Misleading: Sand sculpture vandalism video falsely linked to Israeli tourists in Hawaii | annie lab
 
 *2026-06-26*
 
@@ -2101,7 +2101,7 @@ Another incident was reported in Siargao, Philippines, in May 2026. Several medi
 
 
 ---
-## [Misleading: Viral WEF clip does not show proposal to ‘monetize’ air or breathing | annie lab](https://annielab.org/2026/06/25/misleading-viral-wef-clip-does-not-show-proposal-to-monetize-air-or-breathing/)
+## Misleading: Viral WEF clip does not show proposal to ‘monetize’ air or breathing | annie lab
 
 *2026-06-25*
 
@@ -2177,7 +2177,7 @@ If they take action and bear the costs of transition that their competitors aren
 
 
 ---
-## [Misleading: Viral video compilation largely unrelated to recent extreme weather in Harbin | annie lab](https://annielab.org/2026/06/11/misleading-viral-video-compilation-largely-unrelated-to-recent-extreme-weather-in-harbin/)
+## Misleading: Viral video compilation largely unrelated to recent extreme weather in Harbin | annie lab
 
 *2026-06-11*
 
@@ -2269,7 +2269,7 @@ The advertisement is accessible only via WeChat. We obtained and reviewed a scre
 
 
 ---
-## [Misleading: Video of PLA soldiers pushing armored vehicles shows drill, not malfunction | annie lab](https://annielab.org/2026/06/09/misleading-video-of-pla-soldiers-pushing-armored-vehicles-shows-drill-not-malfunction/)
+## Misleading: Video of PLA soldiers pushing armored vehicles shows drill, not malfunction | annie lab
 
 *2026-06-09*
 
@@ -2317,7 +2317,7 @@ This original report can only be viewed on WeChat, but Annie Lab obtained and re
 
 
 ---
-## [Analysis: Overlapping EU regulations fueled confusion over smartphone batteries | annie lab](https://annielab.org/2026/06/08/analysis-overlapping-eu-regulations-fueled-confusion-over-smartphone-batteries/)
+## Analysis: Overlapping EU regulations fueled confusion over smartphone batteries | annie lab
 
 *2026-06-08*
 
@@ -2375,7 +2375,7 @@ In its written response, Europe Direct said it cannot interpret EU law or assess
 
 
 ---
-## [Explainer: Viral posts misrepresent decades‑long hantavirus vaccine research | annie lab](https://annielab.org/2026/05/27/explainer-viral-posts-misrepresent-decades-long-hantavirus-vaccine-research/)
+## Explainer: Viral posts misrepresent decades‑long hantavirus vaccine research | annie lab
 
 *2026-05-27*
 
@@ -2483,7 +2483,7 @@ Note : Perplexity’s Deep Research tool was used during the initial phase of th
 
 
 ---
-## [Misleading: Video of ‘fake shrimp’ in China shows food replicas, seafood processing | annie lab](https://annielab.org/2026/04/28/misleading-video-of-fake-shrimp-production-in-china-shows-food-replicas-seafood-processing/)
+## Misleading: Video of ‘fake shrimp’ in China shows food replicas, seafood processing | annie lab
 
 *2026-04-28*
 
@@ -2585,7 +2585,7 @@ We also debunked another video compilation falsely claiming that counterfeit sea
 
 
 ---
-## [Misleading: Viral video does not show scenes from recent earthquake in Japan | annie lab](https://annielab.org/2026/04/27/misleading-viral-video-does-not-show-scenes-from-recent-earthquake-in-japan/)
+## Misleading: Viral video does not show scenes from recent earthquake in Japan | annie lab
 
 *2026-04-27*
 
@@ -2623,7 +2623,7 @@ The final segment (from 1:06 to 2:05) shows prolonged shaking inside an office. 
 
 
 ---
-## [False: Old UK drink-spiking case resurfaces with misleading claims about suspect and injury | annie lab](https://annielab.org/2026/04/24/false-old-u-k-drink-spiking-case-resurfaces-with-misleading-claims-about-suspect-and-injury/)
+## False: Old UK drink-spiking case resurfaces with misleading claims about suspect and injury | annie lab
 
 *2026-04-24*
 
@@ -2657,7 +2657,7 @@ The segment of This Morning show in which she recounts the incident and confirms
 
 
 ---
-## [Explainer: China requires real-name registration online, but not public ‘face reveals’ for VTubers | annie lab](https://annielab.org/2026/04/23/explainer-china-requires-real-name-registration-online-but-not-public-face-reveals-for-vtubers/)
+## Explainer: China requires real-name registration online, but not public ‘face reveals’ for VTubers | annie lab
 
 *2026-04-23*
 
@@ -2731,7 +2731,7 @@ Last November, Annie Lab investigated a viral claim about a “new law” requir
 
 
 ---
-## [虚假：郑丽文在“中华民国”石碑前大笑合照为AI生成 | annie lab](https://annielab.org/2026/04/16/%e8%99%9a%e5%81%87%ef%bc%9a%e9%83%91%e4%b8%bd%e6%96%87%e5%9c%a8%e4%b8%ad%e5%8d%8e%e6%b0%91%e5%9b%bd%e7%9f%b3%e7%a2%91%e5%89%8d%e5%a4%a7%e7%ac%91%e5%90%88%e7%85%a7%e4%b8%baai%e7%94%9f/)
+## 虚假：郑丽文在“中华民国”石碑前大笑合照为AI生成 | annie lab
 
 *2026-04-16*
 
@@ -2775,7 +2775,7 @@ AI图中郑丽文旁边的 石碑 虽然的确存在，但它距离郑丽文已�
 
 
 ---
-## [虛假：網傳香港永久性居民申請設「加分制」說法不實 | annie lab](https://annielab.org/2026/04/14/%e8%99%9b%e5%81%87%ef%bc%9a%e7%b6%b2%e5%82%b3%e9%a6%99%e6%b8%af%e6%b0%b8%e5%b1%85%e7%94%b3%e8%ab%8b%e8%a8%ad%e3%80%8c%e5%8a%a0%e5%88%86%e5%88%b6%e3%80%8d%e8%aa%aa%e6%b3%95%e4%b8%8d%e5%af%a6/)
+## 虛假：網傳香港永久性居民申請設「加分制」說法不實 | annie lab
 
 *2026-04-14*
 
@@ -2817,7 +2817,7 @@ Annie Lab曾就上述傳聞向入境處查詢。處方僅引用公開資訊，�
 
 
 ---
-## [False: Image of Taiwan KMT leader at ‘1949’ monument in Nanjing is AI-made | annie lab](https://annielab.org/2026/04/13/false-image-of-taiwan-kmt-leader-at-1949-monument-in-nanjing-is-ai-made/)
+## False: Image of Taiwan KMT leader at ‘1949’ monument in Nanjing is AI-made | annie lab
 
 *2026-04-13*
 
@@ -2869,7 +2869,7 @@ MyGoPen and Taiwan FactCheck Center , two Taiwanese fact-checking outlets, also 
 
 
 ---
-## [False: No recent data shows ‘half of Chinese men die before 68’ | annie lab](https://annielab.org/2026/04/10/false-no-recent-data-shows-half-of-chinese-men-die-before-68/)
+## False: No recent data shows ‘half of Chinese men die before 68’ | annie lab
 
 *2026-04-10*
 
@@ -2923,7 +2923,7 @@ But this is a misuse of the term. In fact, “ excess mortality ” refers to de
 
 
 ---
-## [False: Video showing Iran’s capture of US and Israeli soldiers is AI-generated | annie lab](https://annielab.org/2026/04/09/false-video-showing-irans-capture-of-us-and-israeli-soldiers-is-ai-generated/)
+## False: Video showing Iran’s capture of US and Israeli soldiers is AI-generated | annie lab
 
 *2026-04-09*
 
@@ -2975,7 +2975,7 @@ In early March , a senior Iranian security official claimed several U.S. soldier
 
 
 ---
-## [False: Viral ‘new car on fire’ video during firecrackers celebration is made by AI | annie lab](https://annielab.org/2026/03/31/false-viral-new-car-on-fire-video-during-firecrackers-celebration-is-made-by-ai/)
+## False: Viral ‘new car on fire’ video during firecrackers celebration is made by AI | annie lab
 
 *2026-03-31*
 
@@ -3027,7 +3027,7 @@ Newsmobile , an Indian fact-checking organization, also concluded that the same 
 
 
 ---
-## [Misleading: Viral video does not show US troops awaiting evacuation in UAE | annie lab](https://annielab.org/2026/03/30/misleading-viral-video-does-not-show-us-troops-awaiting-evacuation-in-uae/)
+## Misleading: Viral video does not show US troops awaiting evacuation in UAE | annie lab
 
 *2026-03-30*
 
@@ -3067,7 +3067,7 @@ Versions of the clip circulating on social media omit the original location tag 
 
 
 ---
-## [False: Viral videos falsely claim Israeli nuclear facility attacked | annie lab](https://annielab.org/2026/03/27/false-viral-videos-falsely-claim-israeli-nuclear-facility-attacked/)
+## False: Viral videos falsely claim Israeli nuclear facility attacked | annie lab
 
 *2026-03-27*
 

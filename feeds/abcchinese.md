@@ -6,7 +6,7 @@
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-03 04:59 UTC
 
-## [金正恩盛赞习近平 北京对朝鲜核问题“避而不谈”](https://www.abc.net.au/chinese/2026-12-03/xi-jinping-kim-jong-un-meeting-key-takeaways/107452696)
+## 金正恩盛赞习近平 北京对朝鲜核问题“避而不谈”
 
 *2026-12-03*
 
@@ -118,7 +118,7 @@
 
 
 ---
-## [黄仁勋“王者”归来 芯片流入中国的“地下网络”浮出水面](https://www.abc.net.au/chinese/2026-11-26/nvidia-megaspeed-jensen-huang-alice-huang-scandal-explained/107428642)
+## 黄仁勋“王者”归来 芯片流入中国的“地下网络”浮出水面
 
 *2026-11-26*
 
@@ -236,7 +236,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 
 ---
-## [90分钟、五段话：中美俄历史性峰会结束 各方反应迥异](https://www.abc.net.au/chinese/2026-11-20/trump-xi-and-putin-release-peace-declaration-from-summit/107407930)
+## 90分钟、五段话：中美俄历史性峰会结束 各方反应迥异
 
 *2026-11-20*
 
@@ -394,7 +394,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 
 ---
-## [外卖骑手街头遇害 墨尔本“宜居城市”美誉遭质疑](https://www.abc.net.au/chinese/2026-11-16/melbourne-crime-fears-challenge-liveability-reputation/107389722)
+## 外卖骑手街头遇害 墨尔本“宜居城市”美誉遭质疑
 
 *2026-11-16*
 
@@ -502,7 +502,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 
 ---
-## [中国希望更多人加入社保 但一些人表示负担不起](https://www.abc.net.au/chinese/2026-11-06/china-to-fine-employers-not-paying-social-insurance/107351150)
+## 中国希望更多人加入社保 但一些人表示负担不起
 
 *2026-11-06*
 
@@ -584,7 +584,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 
 ---
-## [香港“反送中”入狱者获释后 新生活之路举步维艰](https://www.abc.net.au/chinese/2026-11-05/hongkongers-struggle-to-start-new-life-after-protests/107348900)
+## 香港“反送中”入狱者获释后 新生活之路举步维艰
 
 *2026-11-05*
 
@@ -680,7 +680,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 
 ---
-## [姆巴佩就“毛泽东梗图”争议道歉 多家中国品牌与其切割](https://www.abc.net.au/chinese/2026-10-28/kylian-mbappe-mao-meme-backlash-china/107317472)
+## 姆巴佩就“毛泽东梗图”争议道歉 多家中国品牌与其切割
 
 *2026-10-27*
 
@@ -770,7 +770,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 
 ---
-## [澳洲独立议员海恩斯遭汽车撞倒 伤势危重](https://www.abc.net.au/chinese/2026-10-20/mp-helen-haines-attacked-in-the-street/107286926)
+## 澳洲独立议员海恩斯遭汽车撞倒 伤势危重
 
 *2026-10-20*
 
@@ -868,7 +868,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 
 ---
-## [澳洲初步裁定中国进口铝制门窗存在倾销 立即开征临时保证金](https://www.abc.net.au/chinese/2026-10-16/chinese-aluminium-windows-doors-imports-trade-remedies-report/107270076)
+## 澳洲初步裁定中国进口铝制门窗存在倾销 立即开征临时保证金
 
 *2026-10-16*
 
@@ -950,7 +950,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 
 ---
-## [中国推动AI数字人登记管理 相关企业已超过130万](https://www.abc.net.au/chinese/2026-10-13/china-trials-identity-card-for-ai-digital-humans/107241918)
+## 中国推动AI数字人登记管理 相关企业已超过130万
 
 *2026-10-13*
 
@@ -1052,7 +1052,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 
 ---
-## [北京禁止持有无人机 机主纷纷转移或低价出售](https://www.abc.net.au/chinese/2026-10-12/beijing-residents-dispose-drones-ahead-of-ban-on-ownership/107255342)
+## 北京禁止持有无人机 机主纷纷转移或低价出售
 
 *2026-10-12*
 
@@ -1146,7 +1146,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 
 ---
-## [澳大利亚成为中国游客“黄金周”假期的热门目的地之一](https://www.abc.net.au/chinese/2026-10-08/chinese-tourist-visit-australia-in-golden-week/107241992)
+## 澳大利亚成为中国游客“黄金周”假期的热门目的地之一
 
 *2026-10-08*
 
@@ -1214,7 +1214,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 
 ---
-## [从“战隼”到“蝰蛇”：新型F16战机将给台湾带来什么？](https://www.abc.net.au/chinese/2026-10-07/taiwan-receives-first-two-f-16v-fighters-after-xi-trump-summit/107236188)
+## 从“战隼”到“蝰蛇”：新型F16战机将给台湾带来什么？
 
 *2026-10-07*
 
@@ -1290,7 +1290,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 
 ---
-## [习近平访美：一场象征意义浓厚的特习会](https://www.abc.net.au/chinese/2026-09-25/trump-welcomes-china-s-xi-with-fanfare-but-no-breakthroughs/107196682)
+## 习近平访美：一场象征意义浓厚的特习会
 
 *2026-09-25*
 
@@ -1384,7 +1384,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 
 ---
-## [澳大利亚人不太信任AI 其他国家怎么看？](https://www.abc.net.au/chinese/2026-09-25/trust-in-ai-across-australia-and-asia-pacific/107182222)
+## 澳大利亚人不太信任AI 其他国家怎么看？
 
 *2026-09-24*
 
@@ -1594,7 +1594,7 @@ Information Technology Industry
 
 
 ---
-## [人工智能如何重塑全球力量平衡](https://www.abc.net.au/chinese/2026-09-24/ai-race-chips-data-energy-cake-stack-us-china-asia-pacific/107178886)
+## 人工智能如何重塑全球力量平衡
 
 *2026-09-23*
 
@@ -1850,7 +1850,7 @@ Information Technology Industry
 
 
 ---
-## [“特习会”能带来什么？中国问题专家看法不一](https://www.abc.net.au/chinese/2026-09-23/donald-trump-xi-jinping-meeting-washington-trade-ai/107184036)
+## “特习会”能带来什么？中国问题专家看法不一
 
 *2026-09-23*
 
@@ -1972,7 +1972,7 @@ Information Technology Industry
 
 
 ---
-## [“后悔没有退赛” 失禁后仍继续比赛的澳洲HYROX运动员致歉](https://www.abc.net.au/chinese/2026-09-18/soiled-hyrox-athlete-gives-back-points/107167828)
+## “后悔没有退赛” 失禁后仍继续比赛的澳洲HYROX运动员致歉
 
 *2026-09-18*
 
@@ -2036,7 +2036,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 
 ---
-## [中国货轮经北极抵达英国 “冰上丝绸之路”启动常态化航行](https://www.abc.net.au/chinese/2026-09-10/chinese-cargo-ship-completes-arctic-voyage-to-uk/107138856)
+## 中国货轮经北极抵达英国 “冰上丝绸之路”启动常态化航行
 
 *2026-09-10*
 
@@ -2148,7 +2148,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 
 ---
-## [头条：太平洋岛国就中国试射导弹发出“团结一致”的批评](https://www.abc.net.au/chinese/2026-09-04/pacific-leaders-criticise-china-missile-test/107115396)
+## 头条：太平洋岛国就中国试射导弹发出“团结一致”的批评
 
 *2026-09-04*
 
@@ -2236,7 +2236,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 
 ---
-## [头条：三分之一澳洲人不确定美国会否在中国攻击时保护澳洲](https://www.abc.net.au/chinese/2026-09-03/one-in-three-australians-unsure-us-would-defend-them/107110446)
+## 头条：三分之一澳洲人不确定美国会否在中国攻击时保护澳洲
 
 *2026-09-03*
 
@@ -2296,7 +2296,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 
 ---
-## [报告显示尼泊尔冰川坍塌前数日出现预警迹象](https://www.abc.net.au/chinese/2026-09-02/warning-signs-visible-before-glacier-collapse-in-nepal/107106402)
+## 报告显示尼泊尔冰川坍塌前数日出现预警迹象
 
 *2026-09-02*
 
@@ -2446,7 +2446,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 
 ---
-## [头条：路透社报道中国航运巨头中远集团利用隐蔽设备为北京收集情报](https://www.abc.net.au/chinese/2026-09-02/chinese-shipper-cosco-allegedly-collects-intel-for-beijing/107105852)
+## 头条：路透社报道中国航运巨头中远集团利用隐蔽设备为北京收集情报
 
 *2026-09-02*
 
@@ -2548,7 +2548,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 
 ---
-## [中国警告台湾 出席太平洋岛国论坛领袖峰会将产生“后果”](https://www.abc.net.au/chinese/2026-09-01/china-warns-of-consequences-over-taiwan-attendance/107101200)
+## 中国警告台湾 出席太平洋岛国论坛领袖峰会将产生“后果”
 
 *2026-09-01*
 
@@ -2616,7 +2616,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 
 ---
-## [头条：泥石流灾难前尼泊尔曾请求中国提供早期预警](https://www.abc.net.au/chinese/2026-08-31/nepal-asked-china-for-early-warnings-before-flood-catastrophe/107096952)
+## 头条：泥石流灾难前尼泊尔曾请求中国提供早期预警
 
 *2026-08-31*
 
@@ -2694,7 +2694,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 
 ---
-## [家乡山洪肆虐 澳洲尼泊尔和藏人社区牵挂亲友安危](https://www.abc.net.au/chinese/2026-08-28/nepali-australian-community-anxiously-await-news-flash-flood/107090044)
+## 家乡山洪肆虐 澳洲尼泊尔和藏人社区牵挂亲友安危
 
 *2026-08-28*
 
@@ -2798,7 +2798,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 
 ---
-## [视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)
+## 视频：尼泊尔致命山洪，巨石顺流而下
 
 *2026-08-28*
 
@@ -2856,7 +2856,7 @@ Has Video Duration: 1 minute 42 seconds .
 
 
 ---
-## [头条：尼泊尔西藏两个堰塞湖形成 恐引发第二轮泥石流和洪水](https://www.abc.net.au/chinese/2026-08-28/new-flood-warnings-issued-in-nepal-tibet-as-death-toll-rises/107088352)
+## 头条：尼泊尔西藏两个堰塞湖形成 恐引发第二轮泥石流和洪水
 
 *2026-08-28*
 
@@ -2976,7 +2976,7 @@ Has Video Duration: 1 minute 42 seconds .
 
 
 ---
-## [头条：尼泊尔-西藏交界山洪暴发 34名澳洲人失联](https://www.abc.net.au/chinese/2026-08-27/australian-missing-in-nepal-flood/107081340)
+## 头条：尼泊尔-西藏交界山洪暴发 34名澳洲人失联
 
 *2026-08-27*
 
@@ -3102,7 +3102,7 @@ DFAT提醒，需要紧急领事协助的澳大利亚人，可拨打领事紧急�
 
 
 ---
-## [“不要波及无辜”：澳洲警方打击走私 华人消费者包裹清关受阻](https://www.abc.net.au/chinese/2026-08-26/tobacco-crackdown-puts-legitimate-parcels-in-limbo/107079718)
+## “不要波及无辜”：澳洲警方打击走私 华人消费者包裹清关受阻
 
 *2026-08-26*
 
@@ -3208,7 +3208,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 
 ---
-## [头条：卫星图像显示中国在南中国海加速军事部署](https://www.abc.net.au/chinese/2026-08-26/new-installations-emerge-islet-china-accelerates-build-up/107078720)
+## 头条：卫星图像显示中国在南中国海加速军事部署
 
 *2026-08-25*
 
@@ -3314,7 +3314,7 @@ H-1B是美国针对高技能外国劳工的工作签证项目，允许美国雇�
 
 
 ---
-## [头条：美国公布制裁伊朗的“经济决战日”措施](https://www.abc.net.au/chinese/2026-08-25/us-unveils-economic-d-day-of-sanctions/107074324)
+## 头条：美国公布制裁伊朗的“经济决战日”措施
 
 *2026-08-25*
 
@@ -3410,7 +3410,7 @@ H-1B是美国针对高技能外国劳工的工作签证项目，允许美国雇�
 
 
 ---
-## [动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)
+## 动画视频：“海洋赢家号”货船路径
 
 *2026-08-24*
 
@@ -3470,7 +3470,7 @@ Has Video Duration: 1 minute 42 seconds .
 
 
 ---
-## [头条：印度外海货轮沉没 22名船员失踪包括18名中国籍](https://www.abc.net.au/chinese/2026-08-24/japan-election-sanae-takaichi-landslide-victory/107070444)
+## 头条：印度外海货轮沉没 22名船员失踪包括18名中国籍
 
 *2026-08-24*
 
@@ -3600,7 +3600,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 
 ---
-## [家庭签证新政生效 海外父母移民等待期恐再延长](https://www.abc.net.au/chinese/2026-08-21/families-frustrated-as-government-changes-offshore-visas-policy/107062658)
+## 家庭签证新政生效 海外父母移民等待期恐再延长
 
 *2026-08-21*
 
@@ -3726,7 +3726,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 
 ---
-## [头条：美国敦促盟友和中国加入最新“摧毁”伊朗的经济攻势](https://www.abc.net.au/chinese/2026-08-21/us-economic-warfare-iran-allies-china/107062150)
+## 头条：美国敦促盟友和中国加入最新“摧毁”伊朗的经济攻势
 
 *2026-08-21*
 
@@ -3832,7 +3832,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 
 ---
-## [头条：中澳联手捣毁跨国走私烟草团伙  逾6000万支香烟被查获](https://www.abc.net.au/chinese/2026-08-20/china-and-australia-work-together-on-tobacco-syndicate/107056840)
+## 头条：中澳联手捣毁跨国走私烟草团伙  逾6000万支香烟被查获
 
 *2026-08-20*
 
@@ -3902,7 +3902,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 
 ---
-## [头条：中国敦促澳洲不要以国家安全为由限制教育和科研合作](https://www.abc.net.au/chinese/2026-08-19/china-urges-australia-stop-restrict-education-research-ties/107053048)
+## 头条：中国敦促澳洲不要以国家安全为由限制教育和科研合作
 
 *2026-08-19*
 
@@ -3984,7 +3984,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 
 ---
-## [头条：澳洲警方捣毁走私烟草犯罪网络 涉案跨境物流清关公司大批包裹被查扣](https://www.abc.net.au/chinese/2026-08-18/alleged-illegal-tobacco-trade-sees-two-men-arrested/107048946)
+## 头条：澳洲警方捣毁走私烟草犯罪网络 涉案跨境物流清关公司大批包裹被查扣
 
 *2026-08-18*
 
@@ -4116,7 +4116,7 @@ Carol Kong认为，中国经济不会再经历高速增长。
 
 
 ---
-## [头条：澳洲据报以国家安全为由终止两所知名大学与中国的合作项目](https://www.abc.net.au/chinese/2026-08-17/penny-wong-shuts-down-anu-joint-venture-with-shandong-university/107045494)
+## 头条：澳洲据报以国家安全为由终止两所知名大学与中国的合作项目
 
 *2026-08-17*
 
@@ -4192,7 +4192,7 @@ ABC财经节目主持人兼专栏作家艾伦·科勒（Alan Kohler）在一篇 
 
 
 ---
-## [志愿者实习项目遭质疑 维州自由党候选人接受党内“谈话”](https://www.abc.net.au/chinese/2026-08-14/liberal-party-jacky-sun-international-student-volunteers/107036994)
+## 志愿者实习项目遭质疑 维州自由党候选人接受党内“谈话”
 
 *2026-08-14*
 
@@ -4310,7 +4310,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 
 ---
-## [头条：澳洲总理与特朗普“长时间”通话 美国考虑对澳洲豁免关税](https://www.abc.net.au/chinese/2026-08-14/albanese-trump-call/107036712)
+## 头条：澳洲总理与特朗普“长时间”通话 美国考虑对澳洲豁免关税
 
 *2026-08-13*
 
@@ -4394,7 +4394,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 
 ---
-## [头条：中国科考船“割草机”式频闯南太海域 被质疑收集军事情报](https://www.abc.net.au/chinese/2026-08-13/chinese-research-vessels-spark-alarm-in-palau/107031604)
+## 头条：中国科考船“割草机”式频闯南太海域 被质疑收集军事情报
 
 *2026-08-12*
 
@@ -4488,7 +4488,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 
 ---
-## [中国前国务院总理朱镕基逝世 享年98岁](https://www.abc.net.au/chinese/2026-08-12/chinese-former-pm-zhu-rongji-dies/106295440)
+## 中国前国务院总理朱镕基逝世 享年98岁
 
 *2026-08-12*
 
@@ -4570,7 +4570,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 
 ---
-## [头条：澳洲前驻华大使警告澳中关系依然脆弱](https://www.abc.net.au/chinese/2026-08-12/former-ambassador-warns-china-relationship-vulnerable/107027064)
+## 头条：澳洲前驻华大使警告澳中关系依然脆弱
 
 *2026-08-12*
 
@@ -4674,7 +4674,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 
 ---
-## [头条：中国长征七号甲运载火箭发射失败](https://www.abc.net.au/chinese/2026-08-11/china-says-long-march-7a-rocket-launch-failed/107022834)
+## 头条：中国长征七号甲运载火箭发射失败
 
 *2026-08-11*
 
@@ -4758,7 +4758,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 
 ---
-## [头条：台风“白海豚”袭击中国东部沿海 超百万人被疏散](https://www.abc.net.au/chinese/2026-08-10/typhoon-dolphin-hits-china-s-east-coast/107016086)
+## 头条：台风“白海豚”袭击中国东部沿海 超百万人被疏散
 
 *2026-08-10*
 
@@ -4834,7 +4834,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 
 ---
-## [“编码为华人祖源”：在澳港人2026年人口普查仍无法填写香港祖先来源](https://www.abc.net.au/chinese/2026-08-07/census-2026-hong-kong-ancestry-chinese-community/107008428)
+## “编码为华人祖源”：在澳港人2026年人口普查仍无法填写香港祖先来源
 
 *2026-08-07*
 
@@ -4968,7 +4968,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 
 ---
-## [“旺旺”事件引发全球关注 悉尼民众呼吁中国制定动物保护法](https://www.abc.net.au/chinese/2026-08-07/sydney-protest-stray-dog-wang-wang-animal-cruelty-laws-china/107008532)
+## “旺旺”事件引发全球关注 悉尼民众呼吁中国制定动物保护法
 
 *2026-08-07*
 
@@ -5054,7 +5054,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 
 ---
-## [头条：据报TikTok和阿里巴巴计划在澳洲设立数据中心](https://www.abc.net.au/chinese/2026-08-07/tiktok-and-alibaba-want-to-build-data-centre-in-australia/107007942)
+## 头条：据报TikTok和阿里巴巴计划在澳洲设立数据中心
 
 *2026-08-07*
 

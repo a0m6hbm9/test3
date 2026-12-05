@@ -5,7 +5,7 @@
 - 轉載條件：須署名作者並附原文連結；第三方多媒體除外，本轉載 只轉載文字。
 - 最新文章時間：2026-11-06 15:50 UTC
 
-## [尼泊爾：洪災之後的援助與重建](https://zht.globalvoices.org/2026/11/06/37348/)
+## 尼泊爾：洪災之後的援助與重建
 
 *2026-11-06*
 
@@ -75,7 +75,7 @@
 
 
 ---
-## [前進倫敦書展：讓世界看見南亞](https://zht.globalvoices.org/2026/05/15/37282/)
+## 前進倫敦書展：讓世界看見南亞
 
 *2026-05-15*
 
@@ -185,7 +185,7 @@ ASC： 以翻譯作品來說，小說受到的關注確實比非小說要多；�
 
 
 ---
-## [泰緬邊境：Thapyay 的重生之路](https://zht.globalvoices.org/2026/04/14/37270/)
+## 泰緬邊境：Thapyay 的重生之路
 
 *2026-04-14*
 
@@ -231,7 +231,7 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 
 ---
-## [委內瑞拉：陌生而令人恐懼的聲響](https://zht.globalvoices.org/2026/01/19/37259/)
+## 委內瑞拉：陌生而令人恐懼的聲響
 
 *2026-01-19*
 
@@ -275,7 +275,7 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 
 ---
-## [請多多支持全球之聲的募款活動！](https://zht.globalvoices.org/2025/08/04/37161/)
+## 請多多支持全球之聲的募款活動！
 
 *2025-08-04*
 
@@ -299,7 +299,7 @@ Thapyay 知道，有許多流亡中的女性也正面臨到相似的挑戰。她
 
 
 ---
-## [別再誤會太極拳了：孫佩強大師揭祕「以柔克剛」的真正意涵](https://zht.globalvoices.org/2025/07/29/37175/)
+## 別再誤會太極拳了：孫佩強大師揭祕「以柔克剛」的真正意涵
 
 *2025-07-29*
 
@@ -377,7 +377,7 @@ JC：你對太極 拳的 初學者，有何建議？
 
 
 ---
-## [賽德克族語數位工作者藍若水／Sayun Pihaw──要探討如何打開視角、擴大理解](https://zht.globalvoices.org/2025/06/25/37110/)
+## 賽德克族語數位工作者藍若水／Sayun Pihaw──要探討如何打開視角、擴大理解
 
 *2025-06-25*
 
@@ -425,7 +425,7 @@ SP： 賽德克族維基百科借鑑了排灣族的 排灣經典 ， 採用短�
 
 
 ---
-## [泰雅族語數位工作者楊宬律／Tapas Katu──使用族語是很正常的事](https://zht.globalvoices.org/2025/06/23/37049/)
+## 泰雅族語數位工作者楊宬律／Tapas Katu──使用族語是很正常的事
 
 *2025-06-23*
 
@@ -483,7 +483,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 
 ---
-## [泰雅族語數位工作者呂仲安／Pasang Teru──小而持續的努力才會累積成改變](https://zht.globalvoices.org/2025/06/21/37063/)
+## 泰雅族語數位工作者呂仲安／Pasang Teru──小而持續的努力才會累積成改變
 
 *2025-06-21*
 
@@ -529,7 +529,7 @@ PT： 我認為可以從「語言+興趣」的結合開始做起， 像是開設
 
 
 ---
-## [阿美族語數位工作者 Omah Canglah──族語也可以很現代！](https://zht.globalvoices.org/2025/06/18/37031/)
+## 阿美族語數位工作者 Omah Canglah──族語也可以很現代！
 
 *2025-06-18*
 
@@ -569,7 +569,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 
 ---
-## [歡迎參加「臺灣原住民語言的數位推動」](https://zht.globalvoices.org/2025/05/13/36998/)
+## 歡迎參加「臺灣原住民語言的數位推動」
 
 *2025-05-13*
 
@@ -609,7 +609,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 
 ---
-## [防微杜漸談霸凌](https://zht.globalvoices.org/2025/04/19/36960/)
+## 防微杜漸談霸凌
 
 *2025-04-19*
 
@@ -651,7 +651,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 
 ---
-## [值得在國際播客日上收聽的加勒比播客](https://zht.globalvoices.org/2025/03/30/36827/)
+## 值得在國際播客日上收聽的加勒比播客
 
 *2025-03-30*
 
@@ -703,7 +703,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 
 ---
-## [政治煤氣燈效應如何敗壞公共政策？剖析南非、巴西和美國先例](https://zht.globalvoices.org/2025/01/11/35729/)
+## 政治煤氣燈效應如何敗壞公共政策？剖析南非、巴西和美國先例
 
 *2025-01-11*
 
@@ -747,7 +747,7 @@ ANC總部。影像來源： Babak Fakhamzadeh. 授權條款：需標示原作者
 
 
 ---
-## [天眼巡航：港警欲使用AI無人機巡邏隊](https://zht.globalvoices.org/2024/12/22/36780/)
+## 天眼巡航：港警欲使用AI無人機巡邏隊
 
 *2024-12-22*
 
@@ -799,7 +799,7 @@ To further enhance the regulation of the application of drones, the Transport an
 
 
 ---
-## [來自前蘇聯，一群沒有國家的人](https://zht.globalvoices.org/2024/11/21/36727/)
+## 來自前蘇聯，一群沒有國家的人
 
 *2024-11-21*
 
@@ -841,7 +841,7 @@ Elena 說：「我從 2005 年開始就一直嘗試給自己申請〔身分〕�
 
 
 ---
-## [非洲之角：社群媒體激化區域情勢](https://zht.globalvoices.org/2024/10/12/36637/)
+## 非洲之角：社群媒體激化區域情勢
 
 *2024-10-12*
 
@@ -921,7 +921,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 
 ---
-## [尼泊爾：服務小眾的紀錄片工作者──Rajan Kathet 專訪](https://zht.globalvoices.org/2024/10/07/36602/)
+## 尼泊爾：服務小眾的紀錄片工作者──Rajan Kathet 專訪
 
 *2024-10-07*
 
@@ -981,7 +981,7 @@ RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國�
 
 
 ---
-## [抵制新疆棉花，對中亞的環境和勞工權利影響有多大？](https://zht.globalvoices.org/2024/10/03/36657/)
+## 抵制新疆棉花，對中亞的環境和勞工權利影響有多大？
 
 *2024-10-03*
 
@@ -1029,7 +1029,7 @@ RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國�
 
 
 ---
-## [巴西電動車蓬勃發展背後的中國影響力](https://zht.globalvoices.org/2024/09/30/36630/)
+## 巴西電動車蓬勃發展背後的中國影響力
 
 *2024-09-30*
 
@@ -1075,7 +1075,7 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 
 ---
-## [非洲米翁波林地遭破壞，中國是否需要負責？](https://zht.globalvoices.org/2024/07/11/36480/)
+## 非洲米翁波林地遭破壞，中國是否需要負責？
 
 *2024-07-11*
 
@@ -1141,7 +1141,7 @@ Timber processing enterprises shall establish ledgers for the entry and exit of 
 
 
 ---
-## [歷史性公投之後，厄瓜多真的會停止在亞馬遜地區開採油田嗎？](https://zht.globalvoices.org/2024/07/11/36466/)
+## 歷史性公投之後，厄瓜多真的會停止在亞馬遜地區開採油田嗎？
 
 *2024-07-11*
 
@@ -1219,7 +1219,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 
 ---
-## [中國增加土庫曼天然氣進口，綠色轉型與甲烷洩露矛盾突顯](https://zht.globalvoices.org/2024/07/11/36497/)
+## 中國增加土庫曼天然氣進口，綠色轉型與甲烷洩露矛盾突顯
 
 *2024-07-11*
 
@@ -1281,7 +1281,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 
 ---
-## [對中國太陽能板重新徵稅，巴西希望發展本土產業](https://zht.globalvoices.org/2024/07/11/36459/)
+## 對中國太陽能板重新徵稅，巴西希望發展本土產業
 
 *2024-07-11*
 
@@ -1325,7 +1325,7 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 
 
 ---
-## [一宗謀殺案後，亞塞拜然女性聚集巴庫抗議](https://zht.globalvoices.org/2024/06/02/35028/)
+## 一宗謀殺案後，亞塞拜然女性聚集巴庫抗議
 
 *2024-06-02*
 
@@ -1355,7 +1355,7 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 
 
 ---
-## [巴西南部暴雨致災](https://zht.globalvoices.org/2024/05/15/36441/)
+## 巴西南部暴雨致災
 
 *2024-05-15*
 
@@ -1469,7 +1469,7 @@ Ao decretar emergência climática, você pode ter ações que sejam continuadas
 
 
 ---
-## [烏克蘭：房間裡的大象──役齡男性逃避動員](https://zht.globalvoices.org/2024/04/30/36424/)
+## 烏克蘭：房間裡的大象──役齡男性逃避動員
 
 *2024-04-30*
 
@@ -1537,7 +1537,7 @@ Fesenko 認為，戰爭期間，對於〔個人〕權利和自由的限縮，都
 
 
 ---
-## [世界蜜蜂日：牙買加農民讚毛茸茸小夥伴授粉有功](https://zht.globalvoices.org/2024/04/27/35811/)
+## 世界蜜蜂日：牙買加農民讚毛茸茸小夥伴授粉有功
 
 *2024-04-27*
 
@@ -1647,7 +1647,7 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 
 ---
-## [東南亞十年回顧──數位威權與公民運動](https://zht.globalvoices.org/2024/04/14/36801/)
+## 東南亞十年回顧──數位威權與公民運動
 
 *2024-04-14*
 
@@ -1691,7 +1691,7 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 
 ---
-## [苗博雅訪問：太陽花世代從政者如何看待台灣「第三勢力」的發展](https://zht.globalvoices.org/2024/03/28/36384/)
+## 苗博雅訪問：太陽花世代從政者如何看待台灣「第三勢力」的發展
 
 *2024-03-28*
 
@@ -1757,7 +1757,7 @@ GV: 請問您 如何看待台灣政府處理香港事務。
 
 
 ---
-## [在斯里蘭卡，探索遷徙、歸屬與家的意義](https://zht.globalvoices.org/2024/02/24/36349/)
+## 在斯里蘭卡，探索遷徙、歸屬與家的意義
 
 *2024-02-24*
 
@@ -1817,7 +1817,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 
 ---
-## [喜歡塔可餅？那就感謝鄂圖曼帝國吧！](https://zht.globalvoices.org/2024/02/14/29803/)
+## 喜歡塔可餅？那就感謝鄂圖曼帝國吧！
 
 *2024-02-14*
 
@@ -1871,7 +1871,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 
 ---
-## [黎巴嫩：戰爭在即？](https://zht.globalvoices.org/2024/01/31/36339/)
+## 黎巴嫩：戰爭在即？
 
 *2024-01-31*
 
@@ -1939,7 +1939,7 @@ The location and nature of the response cannot be determined because it is linke
 
 
 ---
-## [Ignacio Tomichá Chuvé 的永恆遺產：Besɨro 語的網路復振](https://zht.globalvoices.org/2023/10/24/35976/)
+## Ignacio Tomichá Chuvé 的永恆遺產：Besɨro 語的網路復振
 
 *2023-10-24*
 
@@ -2021,7 +2021,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 
 ---
-## [蒙古：恐龍能否提振觀光？](https://zht.globalvoices.org/2023/08/28/36241/)
+## 蒙古：恐龍能否提振觀光？
 
 *2023-08-28*
 
@@ -2065,7 +2065,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 
 ---
-## [我在烏克蘭，唾棄自己的母語](https://zht.globalvoices.org/2023/07/07/35925/)
+## 我在烏克蘭，唾棄自己的母語
 
 *2023-07-07*
 
@@ -2113,7 +2113,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 
 ---
-## [《Undertones》想要津貼？那就學好荷文、當個男人](https://zht.globalvoices.org/2023/07/05/36329/)
+## 《Undertones》想要津貼？那就學好荷文、當個男人
 
 *2023-07-05*
 
@@ -2175,7 +2175,7 @@ Ingelse 進一步指出：「仇外和歧視言論的存在，都是可以預見
 
 
 ---
-## [「中亞文學仍是俄語的天下」──維吾爾作家 Ramil Niyazov-Adyldzhyan 專訪](https://zht.globalvoices.org/2023/07/04/35882/)
+## 「中亞文學仍是俄語的天下」──維吾爾作家 Ramil Niyazov-Adyldzhyan 專訪
 
 *2023-07-04*
 
@@ -2255,7 +2255,7 @@ RNA： 除了談論歧視又恐伊的俄羅斯政府是如何在九〇年代屠�
 
 
 ---
-## [迦納：推廣本土語言之路，絕不讓任何人掉隊](https://zht.globalvoices.org/2023/06/30/35864/)
+## 迦納：推廣本土語言之路，絕不讓任何人掉隊
 
 *2023-06-30*
 
@@ -2307,7 +2307,7 @@ MKF ： 提升語言和文化的能見度，應該 可以算是鼓勵年輕人�
 
 
 ---
-## [流動的文學風景：Fiston Mwanza Mujila 談文化認同與離散文學](https://zht.globalvoices.org/2023/04/28/34482/)
+## 流動的文學風景：Fiston Mwanza Mujila 談文化認同與離散文學
 
 *2023-04-28*
 
@@ -2407,7 +2407,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 
 ---
-## [尼泊爾：米飯、扁豆有益健康](https://zht.globalvoices.org/2023/04/28/36102/)
+## 尼泊爾：米飯、扁豆有益健康
 
 *2023-04-28*
 
@@ -2477,7 +2477,7 @@ Subhadra 還教導他，在進行餐前禱告的時候，要為神明獻上米�
 
 
 ---
-## [土耳其震災：伊斯蘭宗教領袖以童謠撫慰人心](https://zht.globalvoices.org/2023/03/14/36064/)
+## 土耳其震災：伊斯蘭宗教領袖以童謠撫慰人心
 
 *2023-03-14*
 
@@ -2517,7 +2517,7 @@ Omer Faruk 叔叔曾經在卡赫拉曼馬拉什這裡擔任過宗教領袖。我
 
 
 ---
-## [香港故事：亡者之聲](https://zht.globalvoices.org/2023/01/05/28873/)
+## 香港故事：亡者之聲
 
 *2023-01-05*
 
@@ -2583,7 +2583,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 
 ---
-## [台灣：賽德克簡史](https://zht.globalvoices.org/2022/12/28/30236/)
+## 台灣：賽德克簡史
 
 *2022-12-28*
 
@@ -2643,7 +2643,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 
 ---
-## [印度古吉拉特邦：男生、女生該怎樣？](https://zht.globalvoices.org/2022/12/25/29789/)
+## 印度古吉拉特邦：男生、女生該怎樣？
 
 *2022-12-25*
 
@@ -2721,7 +2721,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 
 ---
-## [巴西：氣候變遷對亞馬遜原住民的生計和文化造成威脅](https://zht.globalvoices.org/2022/10/22/35390/)
+## 巴西：氣候變遷對亞馬遜原住民的生計和文化造成威脅
 
 *2022-10-22*
 
@@ -2793,7 +2793,7 @@ Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內�
 
 
 ---
-## [孟加拉茶工：工資低微怎糊口？](https://zht.globalvoices.org/2022/10/05/35365/)
+## 孟加拉茶工：工資低微怎糊口？
 
 *2022-10-05*
 
@@ -2847,7 +2847,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 
 ---
-## [波蘭：海鳥為何愛吃塑膠？你也想來追根究柢？](https://zht.globalvoices.org/2022/09/03/35711/)
+## 波蘭：海鳥為何愛吃塑膠？你也想來追根究柢？
 
 *2022-09-03*
 
@@ -2913,7 +2913,7 @@ I would say that collecting mesoplastics is not only useful but also fun to do. 
 
 
 ---
-## [巴西：兩起爭議事件，暴露了反墮胎人士的虛偽](https://zht.globalvoices.org/2022/08/26/35311/)
+## 巴西：兩起爭議事件，暴露了反墮胎人士的虛偽
 
 *2022-08-26*
 
@@ -3001,7 +3001,7 @@ Among innumerable setbacks, the manual foresees criminal investigation on abused
 
 
 ---
-## [加勒比地區：糧食風暴迫在眉睫](https://zht.globalvoices.org/2022/07/29/35212/)
+## 加勒比地區：糧食風暴迫在眉睫
 
 *2022-07-29*
 

@@ -5,7 +5,7 @@
 - 轉載條件：須維持原意不可竄改，並清楚註明資料來源《台灣事實查核中心》。
 - 最新文章時間：2026-12-02 09:38 UTC
 
-## [「整票」爭議背後：選務違規不等於作票，現場實務困境待解](https://tfc-taiwan.org.tw/election-irregularities-not-vote-rigging-vote-bundling/)
+## 「整票」爭議背後：選務違規不等於作票，現場實務困境待解
 
 *2026-12-02*
 
@@ -107,7 +107,7 @@
 
 
 ---
-## [【Live Podcast 上集】AI幫你思考，還是幫你洗腦？真假難辨的AI時代，我們還需要追求「真實」嗎？](https://tfc-taiwan.org.tw/ai-fake-news-fact-checking-taiwan-live-podcast/)
+## 【Live Podcast 上集】AI幫你思考，還是幫你洗腦？真假難辨的AI時代，我們還需要追求「真實」嗎？
 
 *2026-12-02*
 
@@ -147,7 +147,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 
 ---
-## [哪個縣市兒虐最嚴重？單一數據難反映兒虐全貌，片面引用易誤解](https://tfc-taiwan.org.tw/child-abuse-statistics-misinterpretation/)
+## 哪個縣市兒虐最嚴重？單一數據難反映兒虐全貌，片面引用易誤解
 
 *2026-12-01*
 
@@ -211,7 +211,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 
 ---
-## [【2026/11/23-2026/11/29】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261123_20261129/)
+## 【2026/11/23-2026/11/29】闢謠TOP10
 
 *2026-11-30*
 
@@ -255,7 +255,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 
 ---
-## [從全民自救到打造台灣「醫療救命網」 台灣事實查核教育基金會連兩年獲醫療報導獎肯定！](https://tfc-taiwan.org.tw/tfc-medical-reporting-awards-two-consecutive-years/)
+## 從全民自救到打造台灣「醫療救命網」 台灣事實查核教育基金會連兩年獲醫療報導獎肯定！
 
 *2026-11-30*
 
@@ -293,7 +293,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 
 ---
-## [【聚焦選務爭議】公投票要自己開口才有？ 公投票和選舉票應一次發給，選務人員無須主動問](https://tfc-taiwan.org.tw/referendum-ballot-election-voting-procedure-fact-check/)
+## 【聚焦選務爭議】公投票要自己開口才有？ 公投票和選舉票應一次發給，選務人員無須主動問
 
 *2026-11-28*
 
@@ -347,7 +347,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 
 ---
-## [【關於台灣事實查核中心財務透明與獨立性說明】20261128](https://tfc-taiwan.org.tw/tfc-financial-transparency-and-independence/)
+## 【關於台灣事實查核中心財務透明與獨立性說明】20261128
 
 *2026-11-28*
 
@@ -371,7 +371,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 
 ---
-## [【徵才】台灣事實查核教育基金會誠徵「綜合行政暨人資管理專員」](https://tfc-taiwan.org.tw/%e3%80%90%e5%be%b5%e6%89%8d%e3%80%91%e5%8f%b0%e7%81%a3%e4%ba%8b%e5%af%a6%e6%9f%a5%e6%a0%b8%e6%95%99%e8%82%b2%e5%9f%ba%e9%87%91%e6%9c%83%e8%aa%a0%e5%be%b5%e3%80%8c%e7%b6%9c%e5%90%88%e8%a1%8c%e6%94%bf/)
+## 【徵才】台灣事實查核教育基金會誠徵「綜合行政暨人資管理專員」
 
 *2026-11-27*
 
@@ -425,7 +425,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 
 ---
-## [黃仁勳請辭又復職！AI產業短震盪或長結構？台灣微軟總座拆解台灣下一步](https://tfc-taiwan.org.tw/nvidia-ai-chip-cloud-edge-data-security/)
+## 黃仁勳請辭又復職！AI產業短震盪或長結構？台灣微軟總座拆解台灣下一步
 
 *2026-11-24*
 
@@ -449,7 +449,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 
 ---
-## [【2026/11/16-2026/11/22】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261116_20261122/)
+## 【2026/11/16-2026/11/22】闢謠TOP10
 
 *2026-11-23*
 
@@ -483,7 +483,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 
 ---
-## [水庫設光電，誰說要環評？藍綠攻防爭議釐清](https://tfc-taiwan.org.tw/reservoir-solar-power-environmental-impact-assessment-debate/)
+## 水庫設光電，誰說要環評？藍綠攻防爭議釐清
 
 *2026-11-23*
 
@@ -555,7 +555,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 
 ---
-## [翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制](https://tfc-taiwan.org.tw/feitsui-reservoir-solar-power-policy-and-regulatory-dispute/)
+## 翡翠水庫光電爭議：中央連3年發函要求設置？回顧政策脈絡、釐清法規限制
 
 *2026-11-21*
 
@@ -621,7 +621,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 
 ---
-## [用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真](https://tfc-taiwan.org.tw/threads-meta-ai-misinformation/)
+## 用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真
 
 *2026-11-20*
 
@@ -669,7 +669,7 @@ Meta AI的錯誤回答不但有可能混淆政策及法規，還有可能扭曲�
 
 
 ---
-## [Meta AI的答案能相信嗎？專家解析資訊來源、查核盲點與使用建議](https://tfc-taiwan.org.tw/meta-ai-fact-check/)
+## Meta AI的答案能相信嗎？專家解析資訊來源、查核盲點與使用建議
 
 *2026-11-20*
 
@@ -715,7 +715,7 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 
 ---
-## [名人婚變，別只顧看戲！律師教你看懂婚姻與法律，更找回「不將就的勇氣」](https://tfc-taiwan.org.tw/marriage-divorce-property-prenuptial-agreement/)
+## 名人婚變，別只顧看戲！律師教你看懂婚姻與法律，更找回「不將就的勇氣」
 
 *2026-11-19*
 
@@ -739,7 +739,7 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 
 ---
-## [從「看見真實」到「對話真實」——事實查核既未過時，而且益發重要](https://tfc-taiwan.org.tw/why-fact-checking-matters-more-than-ever/)
+## 從「看見真實」到「對話真實」——事實查核既未過時，而且益發重要
 
 *2026-11-17*
 
@@ -813,7 +813,7 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 
 ---
-## [AI時代，事實查核需要愈挫愈勇！](https://tfc-taiwan.org.tw/fact-checking-resilience-in-the-ai-era/)
+## AI時代，事實查核需要愈挫愈勇！
 
 *2026-11-17*
 
@@ -903,7 +903,7 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 
 ---
-## [【2026/11/9-2026/11/15】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261109_20261115/)
+## 【2026/11/9-2026/11/15】闢謠TOP10
 
 *2026-11-16*
 
@@ -939,7 +939,7 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 
 ---
-## [《新聞真假掰》首場Live Podcast登場  為AI時代寫下事實查核備忘錄](https://tfc-taiwan.org.tw/live-podcast-ai-deepfake-fact-checking/)
+## 《新聞真假掰》首場Live Podcast登場  為AI時代寫下事實查核備忘錄
 
 *2026-11-14*
 
@@ -989,7 +989,7 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 
 ---
-## [從護腎偏方到神奇枕頭  假訊息夾帶導購連結成行銷工具](https://tfc-taiwan.org.tw/health-rumors-shopping-links/)
+## 從護腎偏方到神奇枕頭  假訊息夾帶導購連結成行銷工具
 
 *2026-11-13*
 
@@ -1035,7 +1035,7 @@ C、 推廣民眾親身的「生成體驗」與「遊戲化教育」
 
 
 ---
-## [美女一鍵生成，AI改變人類審美觀？AI修圖讓我們越來越不滿意自己？](https://tfc-taiwan.org.tw/ai-beauty-filters-body-image-anxiety-cosmetic-surgery-safety/)
+## 美女一鍵生成，AI改變人類審美觀？AI修圖讓我們越來越不滿意自己？
 
 *2026-11-12*
 
@@ -1061,7 +1061,7 @@ AI修圖、濾鏡一鍵就能生成完美五官，卻讓越來越多人無法接
 
 
 ---
-## [曾酒駕、再毒駕致死也可能判死刑？ 毒駕加重刑責修法爭議一次看](https://tfc-taiwan.org.tw/drug-driving-penalties-death-penalty-legal-reform/)
+## 曾酒駕、再毒駕致死也可能判死刑？ 毒駕加重刑責修法爭議一次看
 
 *2026-11-10*
 
@@ -1133,7 +1133,7 @@ AI修圖、濾鏡一鍵就能生成完美五官，卻讓越來越多人無法接
 
 
 ---
-## [Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰？](https://tfc-taiwan.org.tw/google-overview-ai-news-media/)
+## Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰？
 
 *2026-11-10*
 
@@ -1161,7 +1161,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [【2026/11/2-2026/11/8】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261102_20261108/)
+## 【2026/11/2-2026/11/8】闢謠TOP10
 
 *2026-11-09*
 
@@ -1201,7 +1201,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [台灣學生每週上網61小時！如何避免演算法偷走你的人生？](https://tfc-taiwan.org.tw/student-addiction-fomo-social-media-algorithm-digital-literacy/)
+## 台灣學生每週上網61小時！如何避免演算法偷走你的人生？
 
 *2026-11-03*
 
@@ -1225,7 +1225,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [【2026/10/26-2026/11/1】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261026_20261101/)
+## 【2026/10/26-2026/11/1】闢謠TOP10
 
 *2026-11-02*
 
@@ -1263,7 +1263,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [蔣萬安質疑：「中華民國是類殖民體制，需要制憲解決、希望以後台北有獨立公投...這些話是誰說的」？](https://tfc-taiwan.org.tw/chiang-questions-puma-shen-national-identity-claims/)
+## 蔣萬安質疑：「中華民國是類殖民體制，需要制憲解決、希望以後台北有獨立公投...這些話是誰說的」？
 
 *2026-10-31*
 
@@ -1291,7 +1291,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [蔣萬安質疑：沈伯洋曾說「雙城論壇是統戰滲透的破口」；現在卻改口「願意保留既有的交流框架」？](https://tfc-taiwan.org.tw/shen-bo-yang-twin-city-forum-claim-check/)
+## 蔣萬安質疑：沈伯洋曾說「雙城論壇是統戰滲透的破口」；現在卻改口「願意保留既有的交流框架」？
 
 *2026-10-31*
 
@@ -1315,7 +1315,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [蔣萬安說：這四年當中，非常重視的施政原則，四年下來，臺北市總共減債超過了400億，是六都第一？](https://tfc-taiwan.org.tw/chiang-taipei-debt-reduction-40-billion-facts/)
+## 蔣萬安說：這四年當中，非常重視的施政原則，四年下來，臺北市總共減債超過了400億，是六都第一？
 
 *2026-10-31*
 
@@ -1343,7 +1343,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [蔣萬安說：率先推動無菸城市政策，市民的正向評價接近9成？](https://tfc-taiwan.org.tw/taipei-smoke-free-city-mayor-claim-check/)
+## 蔣萬安說：率先推動無菸城市政策，市民的正向評價接近9成？
 
 *2026-10-31*
 
@@ -1373,7 +1373,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [蔣萬安說：「寶林茶室案發生第一時間，同仁非常機警採集了生物跡證，才讓寶林跑不了，......我們也增加33名稽查人力，成立食因性疾病檢驗組」？](https://tfc-taiwan.org.tw/polam-cuisine-case-evidence-collection-and-33-inspectors-claim/)
+## 蔣萬安說：「寶林茶室案發生第一時間，同仁非常機警採集了生物跡證，才讓寶林跑不了，......我們也增加33名稽查人力，成立食因性疾病檢驗組」？
 
 *2026-10-31*
 
@@ -1405,7 +1405,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [蔣萬安質疑：沈伯洋過去曾說「大陸配偶取得台灣居留，他們的言論自由，與一般民眾不同」？](https://tfc-taiwan.org.tw/mainland-spouses-speech-rights-in-taiwan-claim/)
+## 蔣萬安質疑：沈伯洋過去曾說「大陸配偶取得台灣居留，他們的言論自由，與一般民眾不同」？
 
 *2026-10-31*
 
@@ -1435,7 +1435,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [蔣萬安說：「樹冠減少不等於砍樹，......這整個分析的報告裡面，絕大部分都是屬於私人用地的開發」？](https://tfc-taiwan.org.tw/tree-canopy-loss-private-land-development-claim/)
+## 蔣萬安說：「樹冠減少不等於砍樹，......這整個分析的報告裡面，絕大部分都是屬於私人用地的開發」？
 
 *2026-10-31*
 
@@ -1455,7 +1455,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [蔣萬安說：「你（沈伯洋）剛提到很多問題...其實我們推動營養午餐，免費不是等於品質打折...金華國中在內很多學校，是大規模的食物中毒，但是事實證明，事後的檢查都完全合格」？](https://tfc-taiwan.org.tw/taipei-school-lunch-food-poisoning-and-safety-inspection-claims/)
+## 蔣萬安說：「你（沈伯洋）剛提到很多問題...其實我們推動營養午餐，免費不是等於品質打折...金華國中在內很多學校，是大規模的食物中毒，但是事實證明，事後的檢查都完全合格」？
 
 *2026-10-31*
 
@@ -1503,7 +1503,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [沈伯洋說：「免費的營養午餐喊了口號，開學前還頻頻流標，有些學校險些斷炊；生生有鮮乳的兌換率一直往下，弱勢的領取率還偏低」？](https://tfc-taiwan.org.tw/taipei-free-school-lunch-bidding-failures-and-fresh-milk-redemption-rates-claim/)
+## 沈伯洋說：「免費的營養午餐喊了口號，開學前還頻頻流標，有些學校險些斷炊；生生有鮮乳的兌換率一直往下，弱勢的領取率還偏低」？
 
 *2026-10-31*
 
@@ -1527,7 +1527,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [蔣萬安說：「康樂街案是第一個7599專案......內湖、斯文里二期等案例，因為松山機場航高限制，讓都更困難重重」？](https://tfc-taiwan.org.tw/kang-le-street-7599-project-songshan-airport-height-restrictions-claim/)
+## 蔣萬安說：「康樂街案是第一個7599專案......內湖、斯文里二期等案例，因為松山機場航高限制，讓都更困難重重」？
 
 *2026-10-31*
 
@@ -1555,7 +1555,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [沈伯洋說：「都更7599專案，現在動工的數量是零，沒有辦法動工」？](https://tfc-taiwan.org.tw/taipei-urban-renewal-7599-zero-construction-claim/)
+## 沈伯洋說：「都更7599專案，現在動工的數量是零，沒有辦法動工」？
 
 *2026-10-31*
 
@@ -1579,7 +1579,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [2026台北市長首場辯論會查核結果說明](https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-results/)
+## 2026台北市長首場辯論會查核結果說明
 
 *2026-10-30*
 
@@ -1633,7 +1633,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [2026台北市長首場選舉辯論查核](https://tfc-taiwan.org.tw/2026-taipei-mayoral-election-debate/)
+## 2026台北市長首場選舉辯論查核
 
 *2026-10-30*
 
@@ -1685,7 +1685,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [2026台北市長首場辯論會查核總說明](https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-summary/)
+## 2026台北市長首場辯論會查核總說明
 
 *2026-10-30*
 
@@ -1727,7 +1727,7 @@ Google搜尋框即將消失？當AI假影音塞爆螢幕，我們還能相信誰
 
 
 ---
-## [台灣事實查核中心、MyGoPen、Cofacts發起「拒絕AI深偽造假」自律公約](https://tfc-taiwan.org.tw/tfc-mygopen-cofacts-ai-deepfake-pledge/)
+## 台灣事實查核中心、MyGoPen、Cofacts發起「拒絕AI深偽造假」自律公約
 
 *2026-10-29*
 
@@ -1803,7 +1803,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 
 ---
-## [【2026/10/19-2026/10/25】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261019_20261025/)
+## 【2026/10/19-2026/10/25】闢謠TOP10
 
 *2026-10-27*
 
@@ -1851,7 +1851,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 
 ---
-## [查證賽「se4rch.net」開放報名！誰是最強數位偵探？](https://tfc-taiwan.org.tw/tfc-election-website-launch/)
+## 查證賽「se4rch.net」開放報名！誰是最強數位偵探？
 
 *2026-10-27*
 
@@ -1915,7 +1915,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 
 ---
-## [2026 選舉工具箱｜地方選舉與公投查核專區](https://tfc-taiwan.org.tw/2026%e4%b9%9d%e5%90%88%e4%b8%80%e9%81%b8%e8%88%89%e5%b0%88%e5%8d%80/)
+## 2026 選舉工具箱｜地方選舉與公投查核專區
 
 台灣事實查核中心「2026選舉工具箱」，掌握九合一選舉與公投的即時查核報告、破解常見謠言，以及查核中心發起的「拒絕深偽造假自律倡議」。拒絕資訊操弄！看懂訊息，做出知情的選擇。
 
@@ -2255,7 +2255,7 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 
 ---
-## [災後一年重返花蓮光復：當AI假訊息侵入校園，我們如何重建真實與信任？](https://tfc-taiwan.org.tw/hualien-guangfu-ai-misinformation-media-literacy/)
+## 災後一年重返花蓮光復：當AI假訊息侵入校園，我們如何重建真實與信任？
 
 *2026-10-27*
 
@@ -2285,7 +2285,7 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 
 ---
-## [台灣事實查核中心選舉網站上線　查核選戰謠言、拒絕AI深偽 共同維護選舉公平](https://tfc-taiwan.org.tw/tfc-election-website-fight-rumors-and-ai-deepfakes/)
+## 台灣事實查核中心選舉網站上線　查核選戰謠言、拒絕AI深偽 共同維護選舉公平
 
 *2026-10-23*
 
@@ -2327,7 +2327,7 @@ TFC 官網與社群平台，每週一將定期公布最新整理結果。
 
 
 ---
-## [讓真實更容易追溯！台灣事實查核教育基金會導入新技術，來源與改寫有跡可循](https://tfc-taiwan.org.tw/digital-trust-verification/)
+## 讓真實更容易追溯！台灣事實查核教育基金會導入新技術，來源與改寫有跡可循
 
 *2026-10-22*
 
@@ -2365,7 +2365,7 @@ TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否�
 
 
 ---
-## [從歧視、高額仲介費到黑戶寶寶，為什麼移工寧願「失聯」也不敢求救？](https://tfc-taiwan.org.tw/migrant-workers-discrimination-brokerage-fees-undocumented-children/)
+## 從歧視、高額仲介費到黑戶寶寶，為什麼移工寧願「失聯」也不敢求救？
 
 *2026-10-21*
 
@@ -2395,7 +2395,7 @@ TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否�
 
 
 ---
-## [【2026/10/12-2026/10/18】闢謠TOP10](https://tfc-taiwan.org.tw/top10_20261012_20261018/)
+## 【2026/10/12-2026/10/18】闢謠TOP10
 
 *2026-10-19*
 
@@ -2435,7 +2435,7 @@ TFC攜手真核科技打造內容溯源工具，讓資訊從哪裡來、是否�
 
 
 ---
-## [「青年數位倡議大使」錄取公告](https://tfc-taiwan.org.tw/2026-youth-digital-ambassador-results/)
+## 「青年數位倡議大使」錄取公告
 
 *2026-10-15*
 
