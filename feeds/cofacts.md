@@ -3,8 +3,18 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-05 11:58 UTC
+- 最新文章時間：2026-12-05 12:12 UTC
 
+## [https://www.facebook.com/share/r/1cqkYMMJTN/?mibextid=wwXIfr](https://cofacts.tw/article/po4dqi2f64ja)
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1cqkYMMJTN/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1cqkYMMJTN/?mibextid=wwXIfr](https://cofacts.tw/article/po4dqi2f64ja)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## [沈伯洋口試碩士論文的台大教授劉靜怡看不下去，直接拿時間表出來算帳，#教大家媒體識讀：](https://cofacts.tw/article/1xug2steh7kmc)
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
@@ -1096,43 +1106,3 @@ https://www.threads.com/share/BAXiGhx5qO
 銀行代號396
 
 > 原文出處：[銀行代號396](https://cofacts.tw/article/6b8gs4rpfun4)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## [⚠️ 輔助軟件本來就違反遊戲規章](https://cofacts.tw/article/glo3iat42z6k)
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-⚠️ 輔助軟件本來就違反遊戲規章
-
-官方本來就有權 封禁賬號
-
-若可能造成帳號損失 及任何法律爭議
-
-請自行負擔 無法給予任何賠償
-
-下單視同接受聲明 無法接受請勿下單
-
-沒有100%不被鎖的輔助軟體
-
-我們只能盡力做到最好
-
-防檢舉 防檢測的功能
-
-目前基本上能儘量躲避系統檢測
-
-但不代表能躲避人工審核
-
-人工審核是無解的
-
-人工審核是官方判斷
-
-官方認為你有異常
-
-就可能直接鎖你帳號
-
-假如有人跟你說100%不會被鎖
-
-代表100% 他要騙你錢
-
-> 原文出處：[⚠️ 輔助軟件本來就違反遊戲規章](https://cofacts.tw/article/glo3iat42z6k)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
