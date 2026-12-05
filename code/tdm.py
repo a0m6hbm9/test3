@@ -55,6 +55,7 @@ import threading
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
+import hashlib
 
 import httpx
 from bs4 import BeautifulSoup
@@ -153,6 +154,57 @@ class _AlwaysRevalidateTransport(httpx.AsyncBaseTransport):
         return response
 
 
+_STALE_FALLBACK_STATUS = (403, 429, 500, 502, 503, 504)
+
+
+class _StaleOnFailTransport(httpx.AsyncBaseTransport):
+    """Serve the newest cached entry when the origin is down, refused, or erroring."""
+
+    def __init__(self, next_transport, storage):
+        self.next_transport = next_transport
+        self.storage = storage
+
+    async def _serve_stale(self, request):
+        try:
+            key = hashlib.sha256(("RFC " + str(request.url)).encode()).hexdigest()
+            entries = [e for e in await self.storage.get_entries(key) if e.request.method == request.method]
+            if not entries:
+                return None
+            entry = max(entries, key=lambda e: str(e.response.headers.get("date", "")))
+            chunks = []
+            async for chunk in entry.response.stream:
+                chunks.append(chunk)
+            body = b"".join(chunks)
+            headers = [(k.encode(), v.encode()) for k in entry.response.headers for v in entry.response.headers.get_list(k) or []]
+            resp = httpx.Response(status_code=entry.response.status_code, headers=headers, content=body)
+            resp.extensions["served_stale"] = True
+            return resp
+        except Exception:
+            return None
+
+    def _note_stale(self, request):
+        with stats_lock:
+            COUNTERS["stale_served"] += 1
+            STALE_URLS.append(str(request.url))
+
+    async def handle_async_request(self, request):
+        try:
+            response = await self.next_transport.handle_async_request(request)
+        except httpx.HTTPError:
+            stale = await self._serve_stale(request)
+            if stale is not None:
+                self._note_stale(request)
+                return stale
+            raise
+        if response.status_code in _STALE_FALLBACK_STATUS:
+            stale = await self._serve_stale(request)
+            if stale is not None:
+                await response.aclose()
+                self._note_stale(request)
+                return stale
+        return response
+
+
 def _build_client(db_suffix=""):
     if not HESHEL_AVAILABLE:
         return httpx.AsyncClient(http2=True, follow_redirects=True, timeout=TIMEOUT)
@@ -168,7 +220,7 @@ def _build_client(db_suffix=""):
             storage=storage,
             rfc=hishel.CacheOptions(allow_stale=True, shared=False),
         )
-        return AsyncCacheClient(transport=cache_transport, timeout=TIMEOUT, follow_redirects=True)
+        return AsyncCacheClient(transport=_StaleOnFailTransport(cache_transport, storage), timeout=TIMEOUT, follow_redirects=True)
     except Exception:
         return httpx.AsyncClient(http2=True, follow_redirects=True, timeout=TIMEOUT)
 
@@ -176,7 +228,8 @@ def _build_client(db_suffix=""):
 stats_lock = threading.Lock()
 IMAGE_RECORDS = []
 IMAGE_FAILURES = []
-COUNTERS = {"total": 0, "changed": 0, "http_revalidated": 0, "http_from_cache": 0}
+STALE_URLS = []
+COUNTERS = {"total": 0, "changed": 0, "http_revalidated": 0, "http_from_cache": 0, "stale_served": 0}
 
 
 def _parse_date(raw):
@@ -821,6 +874,10 @@ def main():
         state_mark_processed([(it["link"], it["title"]) for it in done_items])
         log("🗂️", f"狀態 DB 已更新：{len(done_items)} 篇標記為已處理（失敗嘅留返下輪重試）")
         log("♻️", f"HTTP 快取：條件式 revalidate {COUNTERS['http_revalidated']} 次（304 用返快取 body），直接命中 {COUNTERS['http_from_cache']} 次")
+        if COUNTERS["stale_served"]:
+            log("🧯", f"Stale 兜底：{COUNTERS['stale_served']} 次因 origin 掛咗／被拒／錯誤而用返過期快取：")
+            for su in STALE_URLS[:10]:
+                log("🧯", "   " + su)
         log("🏁", f"完成：{len(items)} 篇文章，共用 {elapsed:.1f} 秒")
         return 0
     except KeyboardInterrupt:
