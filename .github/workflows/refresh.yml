@@ -1,0 +1,161 @@
+name: refresh
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "code/**"
+      - "!code/output/**"
+      - ".github/workflows/refresh.yml"
+
+concurrency:
+  group: rss-refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout (SHA-256 aware)
+        run: git clone --depth 1 "https://x-access-token:${GITHUB_TOKEN}@github.com/a0m6hbm9/test3.git" .
+
+      - name: Set up Python (free-threaded first)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14t"
+        id: py
+
+      - name: Fallback to 3.13t if 3.14t unavailable
+        if: failure()
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13t"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r code/requirements.txt
+
+      - name: Install Cloudflare WARP
+        run: |
+          curl -fsSL https://pkg.cloudflareclient.com/pubkey.gpg | sudo gpg --yes --dearmor --output /usr/share/keyrings/cloudflare-warp-archive-keyring.gpg
+          echo "deb [signed-by=/usr/share/keyrings/cloudflare-warp-archive-keyring.gpg] https://pkg.cloudflareclient.com/ $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/cloudflare-client.list
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq cloudflare-warp
+
+      - name: Connect WARP (MASQUE, default full-tunnel mode)
+        continue-on-error: true
+        run: |
+          set -x
+          sudo modprobe tun || true
+          sudo mkdir -p /dev/net
+          [ -e /dev/net/tun ] || sudo mknod /dev/net/tun c 10 200
+          sudo chmod 600 /dev/net/tun
+          sudo systemctl enable --now warp-svc >/dev/null 2>&1 || true
+          for i in $(seq 1 20); do
+            warp-cli --accept-tos status >/dev/null 2>&1 && break
+            sleep 2
+          done
+          warp-cli --accept-tos registration new || warp-cli --accept-tos register || true
+          warp-cli --accept-tos mode warp || warp-cli --accept-tos set-mode warp || true
+          warp-cli --accept-tos tunnel protocol set MASQUE || warp-cli --accept-tos set-tunnel-protocol MASQUE || true
+          warp-cli --accept-tos connect || warp-cli --accept-tos connect
+          CONNECTED=0
+          for i in $(seq 1 30); do
+            if warp-cli --accept-tos status 2>/dev/null | grep -q Connected; then
+              CONNECTED=1
+              break
+            fi
+            sleep 3
+          done
+          warp-cli --accept-tos status || true
+          SETTINGS=$(warp-cli --accept-tos settings || true)
+          echo "$SETTINGS" | grep -i protocol || true
+          TRACE=$(curl -fsS --max-time 20 https://www.cloudflare.com/cdn-cgi/trace || true)
+          echo "$TRACE" | grep -E '^(warp|ip|loc)=' || true
+          if ! echo "$SETTINGS" | grep -i 'protocol' | grep -qi 'masque'; then
+            echo "::error::tunnel protocol is not MASQUE (QUIC/HTTP3) — no fallback allowed"
+            exit 1
+          fi
+          if [ "$CONNECTED" = "1" ] && echo "$TRACE" | grep -q 'warp=on'; then
+            echo "WARP tunnel active over MASQUE (QUIC/HTTP3)"
+          else
+            echo "::error::WARP tunnel not active after retries (status Connected=$CONNECTED, trace: $(echo "$TRACE" | grep '^warp=' || echo none))"
+            exit 1
+          fi
+
+      - name: Refresh (single round)
+        timeout-minutes: 60
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          set -u
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main 2>/dev/null || true
+
+          commit_and_push() {
+            label="$1"
+            git reset origin/main 2>/dev/null || true
+            git add -A feeds code/output || true
+            if git diff --cached --quiet; then
+              echo "[git] no output changes: $label"
+              return 0
+            fi
+            git commit -m "refresh: $label ($(date -u +%FT%TZ))" || return 0
+            local attempt
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                echo "[git] pushed: $label (attempt $attempt)"
+                return 0
+              fi
+              echo "::warning::push failed (attempt $attempt) for $label; re-syncing with origin/main"
+              git rebase --abort 2>/dev/null || true
+              git fetch --depth 1 origin main || true
+              git reset origin/main || true
+              git add -A feeds code/output || true
+              git commit -m "refresh: $label ($(date -u +%FT%TZ))" || true
+              sleep 10
+            done
+            echo "::warning::push failed after 3 attempts for $label; changes kept locally for next batch"
+            return 1
+          }
+
+          SCRIPTS="thewitness thecollectivehk factchecklab annielab tfc hkcitycreation mangmang mygopen globalvoices twreporter cofacts watchout voachinese voacantonese rfamandarin unnews inmediahk rthkch rthken ptsnews nhkworldzh abcchinese cna sbschinese dwchinese kbschinese 8world bbcchinese bbcsimp tdm"
+          BATCH=4
+          echo "=== single round start (parallel batches of $BATCH) $(date -u +%FT%TZ) ==="
+          flush_batch() {
+            local i
+            for i in "${!batch_pids[@]}"; do
+              rc=0
+              wait "${batch_pids[$i]}" || rc=$?
+              if [ "$rc" -ne 0 ]; then
+                echo "::warning::${batch_names[$i]} exited with status $rc"
+              fi
+              echo "--- output: ${batch_names[$i]} (rc=$rc)"
+              cat "/tmp/run_${batch_names[$i]}.log" 2>/dev/null || true
+            done
+            commit_and_push "batch" || true
+            batch_pids=(); batch_names=()
+          }
+          batch_pids=(); batch_names=()
+          for f in $SCRIPTS; do
+            echo "--- launching $f"
+            timeout 600 python "code/$f.py" > "/tmp/run_$f.log" 2>&1 &
+            batch_pids+=("$!"); batch_names+=("$f")
+            if [ "${#batch_pids[@]}" -ge "$BATCH" ]; then flush_batch; fi
+          done
+          if [ "${#batch_pids[@]}" -gt 0 ]; then flush_batch; fi
+          commit_and_push "final" || true
+          echo "=== single round done, worker ends ==="

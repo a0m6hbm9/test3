@@ -1,0 +1,1890 @@
+#!/usr/bin/env python3
+"""內部產生器：由統一模板 + 每來源設定，寫出 13 個自足 .py 腳本。"""
+import os
+
+TEMPLATE = '''#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""@@DOCSTRING@@"""
+import asyncio
+import html as html_mod
+import json as json_mod
+import os
+import random
+import re
+import signal
+import sqlite3
+import sys
+import sysconfig
+import threading
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import hashlib
+
+import httpx
+from bs4 import BeautifulSoup
+from feedgen.feed import FeedGenerator
+from urllib.parse import urljoin
+
+try:
+    import hishel
+    from hishel.httpx import AsyncCacheClient, AsyncCacheTransport
+    HESHEL_AVAILABLE = True
+except Exception:
+    HESHEL_AVAILABLE = False
+
+from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, wsrv_base_url
+from feed_clean import clean_article_html, dedup_items, unescape_feed_xml
+
+SOURCE = @@SOURCE@@
+SITE_NAME = @@SITE_NAME@@
+SOURCE_URL = @@SOURCE_URL@@
+FEED_URL = @@FEED_URL@@
+LICENSE = @@LICENSE@@
+LICENSE_NOTE = @@LICENSE_NOTE@@
+PUBLIC_FUND_NOTE = @@PUBLIC_FUND_NOTE@@
+TITLE_SUFFIXES = @@TITLE_SUFFIXES@@
+NO_IMAGES = @@NO_IMAGES@@
+FETCH_FULLTEXT = @@FETCH_FULLTEXT@@
+LOAD_ARTICLE_PAGE = @@LOAD_ARTICLE_PAGE@@
+OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", @@SLUG@@ + ".xml")
+OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", @@SLUG@@ + ".md")
+LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", @@SLUG@@ + ".log"))
+HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", @@SLUG@@ + ".httpcache")
+STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", @@SLUG@@ + ".state.sqlite3")
+
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS", @@DEFAULT_ITEMS@@))
+TIMEOUT = float(os.environ.get("TIMEOUT", @@TIMEOUT@@))
+MAX_RETRIES = int(os.environ.get("MAX_RETRIES", "3"))
+RETRY_BACKOFF = float(os.environ.get("RETRY_BACKOFF", "2"))
+
+USER_AGENTS = [
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:137.0) Gecko/20100101 Firefox/137.0",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 Edg/130.0.0.0",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15",
+    "Mozilla/5.0 (X11; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0",
+]
+
+
+def _now_str():
+    return datetime.now().strftime("%m-%d %H:%M:%S")
+
+
+_log_lock = threading.Lock()
+
+
+def log(icon, message):
+    line = f"{icon} {_now_str()} │ {message}"
+    print(line, flush=True)
+    try:
+        os.makedirs(os.path.dirname(LOG_FILE), exist_ok=True)
+        with _log_lock:
+            with open(LOG_FILE, "a", encoding="utf-8") as handle:
+                handle.write(line + "\\n")
+    except OSError:
+        pass
+
+
+def detect_free_threading():
+    # 同 rthk.py 一致嘅官方 free-threaded 偵測（PEP 703／PEP 779，python3.14t）
+    try:
+        return sysconfig.get_config_var("Py_GIL_DISABLED") == 1 and not sys._is_gil_enabled()
+    except Exception:
+        return False
+
+
+def worker_count(total):
+    override = os.environ.get("RSS_WORKERS", "").strip()
+    if override.isdigit() and int(override) >= 1:
+        return max(1, min(int(override), max(total, 1)))
+    if total <= 1 or not detect_free_threading():
+        return 1
+    return min(8, max(2, total // 10))
+
+
+def _handle_sigterm(signum, frame):
+    raise KeyboardInterrupt
+
+
+class _AlwaysRevalidateTransport(httpx.AsyncBaseTransport):
+    def __init__(self, next_transport):
+        self.next_transport = next_transport
+
+    async def handle_async_request(self, request):
+        response = await self.next_transport.handle_async_request(request)
+        cache_control = response.headers.get("Cache-Control", "")
+        if "no-store" not in cache_control:
+            response.headers["Cache-Control"] = "max-age=0, must-revalidate"
+        return response
+
+
+_STALE_FALLBACK_STATUS = (403, 429, 500, 502, 503, 504)
+
+
+class _StaleOnFailTransport(httpx.AsyncBaseTransport):
+    """Serve the newest cached entry when the origin is down, refused, or erroring."""
+
+    def __init__(self, next_transport, storage):
+        self.next_transport = next_transport
+        self.storage = storage
+
+    async def _serve_stale(self, request):
+        try:
+            key = hashlib.sha256(("RFC " + str(request.url)).encode()).hexdigest()
+            entries = [e for e in await self.storage.get_entries(key) if e.request.method == request.method]
+            if not entries:
+                return None
+            entry = max(entries, key=lambda e: str(e.response.headers.get("date", "")))
+            chunks = []
+            async for chunk in entry.response.stream:
+                chunks.append(chunk)
+            body = b"".join(chunks)
+            headers = [(k.encode(), v.encode()) for k in entry.response.headers for v in entry.response.headers.get_list(k) or []]
+            resp = httpx.Response(status_code=entry.response.status_code, headers=headers, content=body)
+            resp.extensions["served_stale"] = True
+            return resp
+        except Exception:
+            return None
+
+    def _note_stale(self, request):
+        with stats_lock:
+            COUNTERS["stale_served"] += 1
+            STALE_URLS.append(str(request.url))
+
+    async def handle_async_request(self, request):
+        try:
+            response = await self.next_transport.handle_async_request(request)
+        except httpx.HTTPError:
+            stale = await self._serve_stale(request)
+            if stale is not None:
+                self._note_stale(request)
+                return stale
+            raise
+        if response.status_code in _STALE_FALLBACK_STATUS:
+            stale = await self._serve_stale(request)
+            if stale is not None:
+                await response.aclose()
+                self._note_stale(request)
+                return stale
+        return response
+
+
+def _build_client(db_suffix=""):
+    if not HESHEL_AVAILABLE:
+        return httpx.AsyncClient(http2=True, follow_redirects=True, timeout=TIMEOUT)
+    try:
+        storage = hishel.AsyncSqliteStorage(database_path=HTTP_CACHE_DB + db_suffix + ".sqlite3", default_ttl=86400)
+        cache_transport = AsyncCacheTransport(
+            next_transport=_AlwaysRevalidateTransport(
+                httpx.AsyncHTTPTransport(
+                    http2=True,
+                    limits=httpx.Limits(max_connections=100, max_keepalive_connections=50),
+                )
+            ),
+            storage=storage,
+            rfc=hishel.CacheOptions(allow_stale=True, shared=False),
+        )
+        return AsyncCacheClient(transport=_StaleOnFailTransport(cache_transport, storage), timeout=TIMEOUT, follow_redirects=True)
+    except Exception:
+        return httpx.AsyncClient(http2=True, follow_redirects=True, timeout=TIMEOUT)
+
+
+stats_lock = threading.Lock()
+IMAGE_RECORDS = []
+IMAGE_FAILURES = []
+STALE_URLS = []
+COUNTERS = {"total": 0, "changed": 0, "http_revalidated": 0, "http_from_cache": 0, "stale_served": 0}
+
+
+def _parse_date(raw):
+    if not raw:
+        return None
+    raw = raw.strip()
+    try:
+        return parsedate_to_datetime(raw)
+    except Exception:
+        pass
+    try:
+        return datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+
+async def fetch_with_retry(client, url, method="GET", **kwargs):
+    last_err = None
+    for attempt in range(1, MAX_RETRIES + 1):
+        headers = {
+            "User-Agent": USER_AGENTS[(attempt - 1) % len(USER_AGENTS)],
+            "Accept-Language": "zh-Hant,zh-HK;q=0.9,zh-TW;q=0.8,en;q=0.7",
+        }
+        try:
+            if method == "GET":
+                resp = await client.get(url, headers=headers, **kwargs)
+            else:
+                resp = await client.post(url, headers=headers, **kwargs)
+            if resp.status_code in (403, 429, 500, 502, 503, 504, 520, 521, 522, 523, 525):
+                raise httpx.HTTPStatusError(f"HTTP {resp.status_code}", request=resp.request, response=resp)
+            try:
+                status = resp.extensions.get("caching")
+                if status:
+                    if isinstance(status, dict):
+                        revalidated = bool(status.get("revalidated"))
+                        from_cache = bool(status.get("from_cache"))
+                    else:
+                        revalidated = bool(getattr(status, "revalidated", False))
+                        from_cache = bool(getattr(status, "from_cache", False))
+                    if revalidated:
+                        with stats_lock:
+                            COUNTERS["http_revalidated"] += 1
+                    elif from_cache:
+                        with stats_lock:
+                            COUNTERS["http_from_cache"] += 1
+            except Exception:
+                pass
+            return resp
+        except Exception as exc:
+            last_err = exc
+            wait = RETRY_BACKOFF * attempt
+            log("🔁", f"第 {attempt}/{MAX_RETRIES} 次重試 {url}（{type(exc).__name__}: {exc}），{wait:.0f} 秒後再試")
+            await asyncio.sleep(wait)
+    raise last_err
+
+
+_CTRL_CHARS_RE = re.compile(r"[\\x00-\\x08\\x0b\\x0c\\x0e-\\x1f\\x7f]")
+_SITEKIT_TEXT_RE = re.compile(r"^\\[?googlesitekit[-a-z0-9_]*\\]?$", re.IGNORECASE)
+
+
+def _strip_title_suffix(t):
+    for suf in TITLE_SUFFIXES:
+        if t.endswith(suf) and len(t) > len(suf):
+            return t[: -len(suf)].rstrip()
+    return t
+
+
+def _is_junk_text(t):
+    return bool(_SITEKIT_TEXT_RE.match(t.strip()))
+
+
+def _item(title, link, published=None, author="", content_html="", summary=""):
+    author = _CTRL_CHARS_RE.sub("", author).strip()
+    if author.startswith("http"):
+        author = ""
+    content_html = clean_article_html(@@SLUG@@, _CTRL_CHARS_RE.sub("", content_html or ""))
+    return {
+        "title": _strip_title_suffix(_CTRL_CHARS_RE.sub("", title.strip())) or link,
+        "link": link,
+        "published": published,
+        "author": author,
+        "content_html": content_html,
+        "summary": _CTRL_CHARS_RE.sub("", summary or ""),
+    }
+
+
+def parse_feed(raw_bytes):
+    root = ET.fromstring(raw_bytes)
+    items = []
+    if root.tag.rstrip().endswith("feed"):
+        ns = {"atom": "http://www.w3.org/2005/Atom"}
+        for entry in root.findall("atom:entry", ns):
+            title = (entry.findtext("atom:title", "", ns) or "").strip()
+            link = ""
+            for lnk in entry.findall("atom:link", ns):
+                if lnk.get("rel") in (None, "alternate"):
+                    link = lnk.get("href", "")
+                    break
+            content = entry.findtext("atom:content", "", ns)
+            summary = entry.findtext("atom:summary", "", ns)
+            published = _parse_date(entry.findtext("atom:published", "", ns) or entry.findtext("atom:updated", "", ns))
+            author_el = entry.find("atom:author/atom:name", ns)
+            author = author_el.text.strip() if author_el is not None and author_el.text else ""
+            items.append(_item(title, link, published, author, content.strip(), summary.strip()))
+        return items
+    channel = root.find("channel")
+    if channel is None:
+        raise ValueError("搵唔到 channel／entry，唔係有效嘅 RSS/ATOM feed")
+    for entry in channel.findall("item"):
+        title = entry.findtext("title", "") or ""
+        link = (entry.findtext("link", "") or "").strip()
+        if not link:
+            guid = (entry.findtext("guid", "") or "").strip()
+            if guid.startswith("http"):
+                link = guid
+        published = _parse_date(entry.findtext("pubDate", "") or entry.findtext("{http://purl.org/dc/elements/1.1/}date", ""))
+        author = (entry.findtext("{http://purl.org/dc/elements/1.1/}creator", "") or entry.findtext("author", "") or "").strip()
+        content = (entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "") or "").strip()
+        summary = (entry.findtext("description", "") or "").strip()
+        items.append(_item(title, link, published, author, content, summary))
+    return items
+
+
+def _clean_soup_for_content(soup):
+    for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "iframe", "noscript", "button"]):
+        tag.decompose()
+    for tag in soup.select("[class*='googlesitekit'], [id*='googlesitekit']"):
+        tag.decompose()
+    return soup
+
+
+def _pick_content_node(soup):
+    candidates = []
+    for selector in ("div[class*='post-content']", "div[class*='entry-content']", "div[class*='theme-post-content']", "article", "main"):
+        try:
+            candidates.extend(soup.select(selector))
+        except Exception:
+            continue
+    if not candidates:
+        return soup.body or soup
+    return max(candidates, key=lambda el: len(el.get_text(" ", strip=True)))
+
+
+def _extract_content_html(soup):
+    if NO_IMAGES:
+        for img_tag in soup.find_all("img"):
+            img_tag.decompose()
+    node = _pick_content_node(_clean_soup_for_content(soup))
+    paras = []
+    seen_srcs = set()
+    for el in node.find_all(["p", "img"]):
+        if getattr(el, "name", "") == "img":
+            src = (el.get("src") or el.get("data-src") or "").strip()
+            if not src or src.startswith("data:") or src in seen_srcs:
+                continue
+            if src.startswith("//"):
+                src = "https:" + src
+            if not src.startswith("http"):
+                continue
+            seen_srcs.add(src)
+            paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>')
+            continue
+        text = el.get_text(" ", strip=True)
+        if len(text) >= 20 and not _is_junk_text(text):
+            paras.append("<p>" + html_mod.escape(text) + "</p>")
+
+    def _total_text(chunks):
+        return sum(len(re.sub(r"<[^>]+>", "", chunk)) for chunk in chunks)
+
+    if _total_text(paras) < 400:
+        paras = []
+        seen_srcs = set()
+        seen_texts = set()
+        for el in node.find_all(True):
+            name = getattr(el, "name", "")
+            if name == "img":
+                src = (el.get("src") or el.get("data-src") or "").strip()
+                if not src or src.startswith("data:") or src in seen_srcs:
+                    continue
+                if src.startswith("//"):
+                    src = "https:" + src
+                if not src.startswith("http"):
+                    continue
+                seen_srcs.add(src)
+                paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>')
+                continue
+            direct = "".join(el.find_all(string=True, recursive=False)).strip()
+            direct = re.sub(r"\\s+", " ", direct)
+            if len(direct) >= 20 and direct not in seen_texts and not _is_junk_text(direct):
+                seen_texts.add(direct)
+                paras.append("<p>" + html_mod.escape(direct) + "</p>")
+    return "\\n".join(paras)
+
+
+def _og_text(soup, prop):
+    tag = soup.find("meta", attrs={"property": prop})
+    if tag is None:
+        tag = soup.find("meta", attrs={"name": prop})
+    return (tag.get("content") or "").strip() if tag else ""
+
+
+def _extract_published(soup, url):
+    parsed = _parse_date(_og_text(soup, "article:published_time"))
+    if parsed:
+        return parsed
+    time_tag = soup.find("time")
+    if time_tag:
+        parsed = _parse_date(time_tag.get("datetime") or time_tag.get_text(strip=True))
+        if parsed:
+            return parsed
+    for script in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json_mod.loads(script.string or "")
+        except Exception:
+            continue
+        if isinstance(data, dict):
+            parsed = _parse_date(data.get("datePublished") or "")
+            if parsed:
+                return parsed
+    url_date = re.search(r"/(2\\d{3})/(\\d{1,2})/", url)
+    if url_date:
+        try:
+            return datetime(int(url_date.group(1)), int(url_date.group(2)), 1, tzinfo=timezone.utc)
+        except ValueError:
+            return None
+    return None
+
+
+async def fetch_fulltext_html(client, url):
+    try:
+        resp = await fetch_with_retry(client, url)
+        resp.raise_for_status()
+    except Exception as exc:
+        log("⚠️", f"抓取全文失敗 {url}（{type(exc).__name__}: {exc}），改用 feed 內容")
+        return ""
+    soup = BeautifulSoup(resp.text, "lxml")
+    full = _extract_content_html(soup)
+    if len(full) < 400:
+        return ""
+    return full
+
+
+async def fetch_article_page(client, url):
+    try:
+        resp = await fetch_with_retry(client, url)
+        resp.raise_for_status()
+    except Exception as exc:
+        log("⚠️", f"抓取文章頁失敗 {url}（{type(exc).__name__}: {exc}）")
+        return None
+    soup = BeautifulSoup(resp.text, "lxml")
+    title = _og_text(soup, "og:title") or url
+    description = _og_text(soup, "og:description")
+    author = _og_text(soup, "article:author")
+    published = _extract_published(soup, url)
+    body = _extract_content_html(soup)
+    if not NO_IMAGES and "<img" not in body:
+        og_image = _og_text(soup, "og:image")
+        if og_image:
+            body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
+    summary = re.sub(r"\\s+", " ", description or "").strip()
+    if summary and len(summary) >= 20 and not _is_junk_text(summary):
+        summary_probe = re.sub(r"\\s+", "", summary)[:40]
+        if summary_probe and summary_probe not in re.sub(r"\\s+", "", body):
+            body = "<p>" + html_mod.escape(summary) + "</p>" + body
+    return _item(title, url, published, author, body, description)
+
+
+async def process_item(client, item):
+    if LOAD_ARTICLE_PAGE and len(item["content_html"]) < 400:
+        page = await fetch_article_page(client, item["link"])
+        if page:
+            item.update(page)
+        else:
+            with stats_lock:
+                IMAGE_FAILURES.append({
+                    "url": item["link"],
+                    "article": item["title"][:60] if item["title"] != item["link"] else "(未取得標題)",
+                    "category": "",
+                    "reason": "文章頁抓取失敗（列表來源）",
+                    "error": "",
+                })
+    if FETCH_FULLTEXT and len(item["content_html"]) < 400:
+        full = await fetch_fulltext_html(client, item["link"])
+        if full:
+            item["content_html"] = full
+    await optimize_item_images(client, item)
+
+
+async def optimize_item_images(client, item):
+    body = item["content_html"]
+    if not body:
+        return
+    if NO_IMAGES:
+        soup = BeautifulSoup(body, "lxml")
+        for img_tag in soup.find_all("img"):
+            img_tag.decompose()
+        item["content_html"] = str(soup)
+        return
+    soup = BeautifulSoup(body, "lxml")
+    semaphore = asyncio.Semaphore(4)
+    tasks = []
+
+    async def process_img(img, src):
+        async with semaphore:
+            base = wsrv_base_url(normalize_original_url(src))
+            chosen = await optimize_image_quality(
+                client,
+                base,
+                article=item["title"][:60],
+                records=IMAGE_RECORDS,
+                failures=IMAGE_FAILURES,
+                lock=stats_lock,
+            )
+        with stats_lock:
+            if chosen:
+                img["src"] = chosen
+                img["loading"] = "lazy"
+                COUNTERS["changed"] += 1
+            COUNTERS["total"] += 1
+
+    for img in soup.find_all("img"):
+        src = (img.get("src") or img.get("data-src") or "").strip()
+        if src.startswith("//"):
+            src = "https:" + src
+        if src.startswith("data:") or not src.startswith("http"):
+            continue
+        tasks.append(process_img(img, src))
+    if tasks:
+        await asyncio.gather(*tasks)
+        item["content_html"] = str(soup)
+
+
+async def _worker_main(worker_index, chunk):
+    async with _build_client(f"_t{worker_index}") as client:
+        for item in chunk:
+            try:
+                await process_item(client, item)
+            except Exception as exc:
+                with stats_lock:
+                    IMAGE_FAILURES.append({
+                        "url": item["link"],
+                        "article": item["title"][:60] or "(未知標題)",
+                        "category": "",
+                        "reason": "文章處理失敗（全文／圖片階段）",
+                        "error": f"{type(exc).__name__}: {exc}",
+                    })
+                log("⚠️", f"文章處理失敗 {item['link']}（{type(exc).__name__}: {exc}）")
+
+
+def _thread_worker(worker_index, chunk):
+    asyncio.run(_worker_main(worker_index, chunk))
+
+
+def print_image_stats(records, failures):
+    if records:
+        total_original = sum(r["original_size"] for r in records)
+        total_final = sum(r["final_size"] for r in records)
+        saved = total_original - total_final
+        if total_original:
+            log("📊", f"圖片 {len(records)} 張：原始 {total_original / 1048576:.2f} MB → 最終 {total_final / 1048576:.2f} MB，總共慳咗 {saved / 1048576:.2f} MB（{saved / total_original * 100:.1f}%）")
+        q_counts = {}
+        for r in records:
+            q_counts[r["final_q"]] = q_counts.get(r["final_q"], 0) + 1
+        for q in sorted(q_counts, reverse=True):
+            n = q_counts[q]
+            log("📊", f"q={q:<3}: {n} 張（{n / len(records) * 100:.2f}%）")
+        not_default = [r for r in records if r["final_q"] != 75]
+        if not_default:
+            log("ℹ️", f"非預設品質（非 q=75）圖片：共 {len(not_default)} 張")
+            for i, r in enumerate(not_default[:20], 1):
+                log("  ", f"#{i} {r['article'][:40]} ─ q={r['final_q']} ─ {r['final_size'] / 1024:.1f} KB ─ {r['url']}")
+    if failures:
+        log("⚠️", f"圖片失敗：共 {len(failures)} 張")
+        for i, f in enumerate(failures[:20], 1):
+            log("⚠️", f"#{i} {f['article'][:40]} ─ {f['reason']} ─ {f['error'] or ''} ─ {f['url']}")
+
+
+def attribution_footer(link):
+    parts = [
+        '<hr/><p>📄 原文出處：<a href="' + html_mod.escape(link, quote=True) + '">' + SOURCE + "</a><br/>",
+        "⚖️ 授權條款：" + html_mod.escape(LICENSE),
+    ]
+    if LICENSE_NOTE:
+        parts.append("<br/>" + LICENSE_NOTE)
+    if PUBLIC_FUND_NOTE:
+        parts.append("<br/>🏛️ 公帑資助聲明：" + html_mod.escape(PUBLIC_FUND_NOTE))
+    parts.append("<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>")
+    return "".join(parts)
+
+
+def _latest_pub(items):
+    stamps = [it["published"] for it in items if it["published"] and it["published"].tzinfo is not None]
+    return max(stamps) if stamps else datetime.now(timezone.utc)
+
+
+def build_feed(items):
+    fg = FeedGenerator()
+    fg.id(SOURCE_URL)
+    fg.title(SOURCE + "（轉載 feed）")
+    fg.link(href=SOURCE_URL)
+    fg.description(SOURCE + " 自動轉載 ─ 授權：" + LICENSE)
+    fg.language("zh-Hant")
+    fg.generator("rss_sources pipeline")
+    for it in items:
+        fe = fg.add_entry()
+        fe.id(it["link"])
+        fe.title(it["title"])
+        fe.link(href=it["link"])
+        if it["published"] and it["published"].tzinfo is not None:
+            fe.published(it["published"])
+            fe.updated(it["published"])
+        if it["author"]:
+            fe.author({"name": it["author"]})
+        body = it["content_html"]
+        if len(body) < 100 and it["summary"]:
+            body = "<p>" + it["summary"] + "</p>"
+        if not body:
+            body = "<p>請到原文閱讀全文。</p>"
+        fe.content(body + attribution_footer(it["link"]), type="CDATA")
+        if it["summary"]:
+            fe.summary(it["summary"])
+    return fg
+
+
+def build_markdown(items):
+    lines = [
+        "# " + SOURCE + "（轉載彙整）",
+        "",
+        "- 官方網站：" + SOURCE_URL,
+        "- 授權條款：" + LICENSE,
+    ]
+    if LICENSE_NOTE:
+        lines.append("- 轉載條件：" + LICENSE_NOTE)
+    if PUBLIC_FUND_NOTE:
+        lines.append("- 公帑資助聲明：" + PUBLIC_FUND_NOTE)
+    lines += [
+        "- 最新文章時間：" + _latest_pub(items).strftime("%Y-%m-%d %H:%M UTC"),
+        "",
+    ]
+    for idx, it in enumerate(items):
+        if idx:
+            lines.append("")
+            lines.append("---")
+        meta = []
+        if it["published"] and it["published"].tzinfo is not None:
+            meta.append(it["published"].strftime("%Y-%m-%d"))
+        if it["author"]:
+            meta.append(it["author"])
+        lines.append("## [" + it["title"] + "](" + it["link"] + ")")
+        if meta:
+            lines.append("")
+            lines.append("*" + "｜".join(meta) + "*")
+        body = it["content_html"]
+        if len(body) < 100 and it["summary"]:
+            body = "<p>" + it["summary"] + "</p>"
+        if body:
+            soup = BeautifulSoup(body, "lxml")
+            for el in soup.find_all(["p", "img", "hr"]):
+                if getattr(el, "name", "") == "hr":
+                    lines.append("")
+                    lines.append("---")
+                elif getattr(el, "name", "") == "img":
+                    img_src = (el.get("src") or el.get("data-src") or "").strip()
+                    if img_src.startswith("//"):
+                        img_src = "https:" + img_src
+                    if img_src.startswith("http"):
+                        lines.append("")
+                        lines.append("![圖片](" + img_src + ")")
+                else:
+                    text = el.get_text(" ", strip=True)
+                    if text and not _is_junk_text(text):
+                        lines.append("")
+                        lines.append(text)
+        lines.append("")
+        lines.append("> 原文出處：[" + it["title"] + "](" + it["link"] + ")｜授權：" + LICENSE)
+        lines.append("")
+    return "\\n".join(lines)
+
+
+def atomic_write(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as handle:
+        handle.write(text)
+    os.replace(tmp, path)
+
+
+STATE_SCHEMA = "CREATE TABLE IF NOT EXISTS processed (url TEXT PRIMARY KEY, title TEXT, first_seen TEXT)"
+
+
+def state_load_seen():
+    try:
+        os.makedirs(os.path.dirname(STATE_DB), exist_ok=True)
+        conn = sqlite3.connect(STATE_DB)
+        try:
+            conn.execute(STATE_SCHEMA)
+            rows = conn.execute("SELECT url FROM processed").fetchall()
+        finally:
+            conn.close()
+        return {row[0] for row in rows}
+    except Exception:
+        return set()
+
+
+def state_mark_processed(pairs):
+    if not pairs:
+        return
+    try:
+        os.makedirs(os.path.dirname(STATE_DB), exist_ok=True)
+        conn = sqlite3.connect(STATE_DB)
+        try:
+            with conn:
+                conn.execute(STATE_SCHEMA)
+                conn.executemany(
+                    "INSERT OR IGNORE INTO processed (url, title, first_seen) VALUES (?, ?, ?)",
+                    [
+                        (url, title[:200], datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
+                        for url, title in pairs
+                    ],
+                )
+        finally:
+            conn.close()
+    except Exception as exc:
+        log("⚠️", f"狀態 DB 寫入失敗（照樣繼續）：{type(exc).__name__}: {exc}")
+
+
+@@FETCH_ITEMS@@
+
+
+def _fetch_all_items():
+    async def _run():
+        async with _build_client() as client:
+            return await fetch_items(client)
+
+    return asyncio.run(_run())
+
+
+def _spawn_and_join(chunks):
+    threads = [
+        threading.Thread(target=_thread_worker, args=(index, chunk), name=f"rss-worker-{index}")
+        for index, chunk in enumerate(chunks)
+    ]
+    for thread in threads:
+        thread.start()
+    for thread in threads:
+        thread.join()
+
+
+def main():
+    started = datetime.now()
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
+    signal.signal(signal.SIGTERM, _handle_sigterm)
+    try:
+        log("🚀", f"{SOURCE} 轉載器啟動（最多 {MAX_ITEMS} 篇，逾時 {TIMEOUT:.0f} 秒）")
+        items = _fetch_all_items()
+        if not items:
+            log("❌", "完全抓唔到任何文章，不寫出檔案")
+            return 2
+        seen_urls = state_load_seen()
+        if len(items) > MAX_ITEMS and seen_urls:
+            unseen = [it for it in items if it["link"] not in seen_urls]
+            known = [it for it in items if it["link"] in seen_urls]
+            log("🗂️", f"狀態 DB：{len(unseen)} 篇未處理過優先，{len(known)} 篇已見過補位")
+            items = (unseen + known)[:MAX_ITEMS]
+        else:
+            items = items[:MAX_ITEMS]
+        log("✅", f"共取得 {len(items)} 篇文章")
+        workers = worker_count(len(items))
+        if workers > 1:
+            log("🧵", f"自由執行緒模式：{workers} 條 worker threads，每條獨立 event loop＋httpx client")
+        else:
+            log("🧵", "單一 event loop 模式（GIL build 或文章量少）")
+        _spawn_and_join([items[i::workers] for i in range(workers)])
+        log("🖼️", f"圖片優化完成：共 {COUNTERS['total']} 張，{COUNTERS['changed']} 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）")
+        items = dedup_items(@@SLUG@@, items)
+        fg = build_feed(list(reversed(items)))
+        xml_text = fg.rss_str(pretty=True).decode("utf-8")
+        xml_text = unescape_feed_xml(xml_text)
+        xml_text = chr(10).join(line for line in xml_text.splitlines() if "<lastBuildDate>" not in line and "<docs>" not in line)
+        atomic_write(OUTPUT_FILE, xml_text)
+        size = os.path.getsize(OUTPUT_FILE)
+        atomic_write(OUTPUT_MD, build_markdown(items))
+        elapsed = (datetime.now() - started).total_seconds()
+        log("💾", f"已寫入 {OUTPUT_FILE}（{size} bytes）")
+        log("💾", f"已寫入 {OUTPUT_MD}（{os.path.getsize(OUTPUT_MD)} bytes）")
+        print_image_stats(IMAGE_RECORDS, IMAGE_FAILURES)
+        failed_links = {f.get("url") for f in IMAGE_FAILURES}
+        done_items = [it for it in items if it["link"] not in failed_links]
+        state_mark_processed([(it["link"], it["title"]) for it in done_items])
+        log("🗂️", f"狀態 DB 已更新：{len(done_items)} 篇標記為已處理（失敗嘅留返下輪重試）")
+        log("♻️", f"HTTP 快取：條件式 revalidate {COUNTERS['http_revalidated']} 次（304 用返快取 body），直接命中 {COUNTERS['http_from_cache']} 次")
+        if COUNTERS["stale_served"]:
+            log("🧯", f"Stale 兜底：{COUNTERS['stale_served']} 次因 origin 掛咗／被拒／錯誤而用返過期快取：")
+            for su in STALE_URLS[:10]:
+                log("🧯", "   " + su)
+        log("🏁", f"完成：{len(items)} 篇文章，共用 {elapsed:.1f} 秒")
+        return 0
+    except KeyboardInterrupt:
+        log("🛑", "收到中斷訊號，結束")
+        sys.stdout.flush()
+        os._exit(130)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+'''
+
+FEED_FETCH_ITEMS = '''async def fetch_items(client):
+    resp = await fetch_with_retry(client, FEED_URL)
+    resp.raise_for_status()
+    items = parse_feed(resp.content)
+    log("📡", f"feed 內有 {len(items)} 篇文章")
+    items = [it for it in items if it["link"]]
+    return items
+'''
+
+COFACTS_FETCH_ITEMS = '''GRAPHQL_URL = "https://api.cofacts.tw/graphql"
+GRAPHQL_QUERY = (
+    "query { ListArticles(orderBy: [{ createdAt: DESC }], first: @@DEFAULT_ITEMS@@) "
+    "{ edges { node { id text createdAt } } } }"
+)
+
+
+async def fetch_items(client):
+    resp = await fetch_with_retry(
+        client,
+        GRAPHQL_URL,
+        method="POST",
+        json={"query": GRAPHQL_QUERY},
+    )
+    resp.raise_for_status()
+    data = resp.json()
+    edges = (data.get("data", {}).get("ListArticles", {}) or {}).get("edges", []) or []
+    log("📡", f"GraphQL 回傳 {len(edges)} 篇紀錄")
+    items = []
+    for edge in edges:
+        node = edge.get("node", {}) or {}
+        article_id = node.get("id", "")
+        text = (node.get("text") or "").strip()
+        if not article_id or not text:
+            continue
+        link = "https://cofacts.tw/article/" + article_id
+        first_line = text.splitlines()[0].strip()
+        title = first_line[:80] + ("…" if len(first_line) > 80 else "")
+        paragraphs = "\\n".join(
+            "<p>" + html_mod.escape(line.strip()) + "</p>"
+            for line in text.splitlines()
+            if line.strip()
+        )
+        published = _parse_date(node.get("createdAt") or "")
+        items.append(_item(title, link, published, "Cofacts 真的假的（社群查核資料）", paragraphs, first_line[:200]))
+    return items
+'''
+
+TDM_FETCH_ITEMS = '''TDM_API = "https://www.tdm.com.mo/api/v1.0/news"
+TDM_BASE_PARAMS = {"IsShowSevenDay": "true", "Slug": "news_list", "Type": "immediately_all", "PreRecordAd": "5"}
+TDM_PAGE_SIZE = 25
+
+
+def _parse_tdm_date(raw):
+    try:
+        return datetime.strptime((raw or "").strip(), "%m/%d/%Y %H:%M:%S").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return _parse_date(raw)
+
+
+async def fetch_items(client):
+    items = []
+    seen_links = set()
+    page = 1
+    while page <= 8 and len(items) < MAX_ITEMS:
+        params = dict(TDM_BASE_PARAMS)
+        params["Page"] = str(page)
+        params["PageSize"] = str(TDM_PAGE_SIZE)
+        resp = await fetch_with_retry(client, TDM_API, params=params)
+        resp.raise_for_status()
+        payload = resp.json()
+        news_list = (payload.get("data") or {}).get("newsList") or []
+        got = 0
+        for group in news_list:
+            for node in (group.get("data") or []):
+                node_id = node.get("id")
+                title = (node.get("title") or "").strip()
+                body = (node.get("content") or "").strip()
+                if not node_id or not title or not body:
+                    continue
+                link = "https://www.tdm.com.mo/zh-hant/news/" + str(node_id)
+                if link in seen_links:
+                    continue
+                seen_links.add(link)
+                imgs = []
+                seen_src = set()
+                for im in (node.get("images") or []):
+                    src = (im.get("file") or "").strip()
+                    if src.startswith("http") and src not in seen_src:
+                        seen_src.add(src)
+                        imgs.append(src)
+                cover = (node.get("cover") or "").strip()
+                if cover.startswith("http") and cover not in seen_src:
+                    imgs.insert(0, cover)
+                img_html = "".join(
+                    '<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>' for src in imgs
+                )
+                body_html = (img_html + "<p>" + body + "</p>") if img_html else "<p>" + body + "</p>"
+                body_html = body_html.replace(chr(13) + chr(10), chr(10))
+                items.append(_item(
+                    title,
+                    link,
+                    _parse_tdm_date(node.get("date")),
+                    "澳廣視 TDM（澳門廣播電視）",
+                    body_html,
+                    "",
+                ))
+                got += 1
+        if got == 0:
+            break
+        page += 1
+    log("📡", f"TDM API 共取得 {len(items)} 篇文章（{page - 1} 頁）")
+    return items[:MAX_ITEMS]
+'''
+
+SITEMAP_FETCH_ITEMS = '''SITEMAP_URLS = @@SITEMAP_URLS@@
+SITEMAP_CHILD_PATTERN = @@SITEMAP_CHILD_PATTERN@@
+LINK_PATTERN = @@LINK_PATTERN@@
+EXCLUDE_KEYWORDS = @@EXCLUDE_KEYWORDS@@
+MAX_SITEMAP_FILES = int(os.environ.get("MAX_SITEMAP_FILES", "@@MAX_SITEMAP_FILES@@"))
+SORT_POSTS = @@SORT_POSTS@@
+REVERSE_SITEMAP = @@REVERSE_SITEMAP@@
+
+
+def _extract_sitemap_entries(text):
+    pairs = []
+    for match in re.finditer(r"<loc>\\s*([^<]+?)\\s*</loc>\\s*(?:<lastmod>\\s*([^<]+?)\\s*</lastmod>)?", text):
+        pairs.append((match.group(1).strip(), (match.group(2) or "").strip()))
+    return pairs
+
+
+def _is_post_url(url):
+    if LINK_PATTERN and not re.search(LINK_PATTERN, url):
+        return False
+    return not any(keyword in url for keyword in EXCLUDE_KEYWORDS)
+
+
+async def _load_sitemap(client, url):
+    resp = await fetch_with_retry(client, url)
+    resp.raise_for_status()
+    return _extract_sitemap_entries(resp.text)
+
+
+async def fetch_items(client):
+    posts = {}
+    files_used = 0
+    for seed in SITEMAP_URLS:
+        if files_used >= MAX_SITEMAP_FILES or len(posts) >= MAX_ITEMS:
+            break
+        try:
+            entries = await _load_sitemap(client, seed)
+        except Exception as exc:
+            log("⚠️", f"sitemap 抓取失敗 {seed}（{type(exc).__name__}: {exc}）")
+            continue
+        files_used += 1
+        children = []
+        if SITEMAP_CHILD_PATTERN:
+            children = [loc for loc, _ in entries if re.search(SITEMAP_CHILD_PATTERN, loc)]
+        if REVERSE_SITEMAP:
+            children = list(reversed(children))
+        if children:
+            log("📡", f"sitemap index 內有 {len(children)} 個子 sitemap")
+            for child in children:
+                if files_used >= MAX_SITEMAP_FILES or len(posts) >= MAX_ITEMS:
+                    break
+                try:
+                    child_entries = await _load_sitemap(client, child)
+                except Exception as exc:
+                    log("⚠️", f"子 sitemap 抓取失敗 {child}（{type(exc).__name__}: {exc}）")
+                    continue
+                files_used += 1
+                if REVERSE_SITEMAP:
+                    child_entries = list(reversed(child_entries))
+                for loc, lastmod in child_entries:
+                    if _is_post_url(loc):
+                        posts[loc] = lastmod
+        else:
+            for loc, lastmod in entries:
+                if _is_post_url(loc):
+                    posts[loc] = lastmod
+    def _date_key(pair):
+        url, lastmod = pair
+        m = re.search(r"(2\\d{3})[-/](\\d{1,2})[-/](\\d{1,2})", url)
+        if m:
+            return m.group(1) + f"{int(m.group(2)):02d}" + f"{int(m.group(3)):02d}"
+        m = re.search(r"(2\\d{3})[-/](\\d{1,2})", url)
+        if m:
+            return m.group(1) + f"{int(m.group(2)):02d}" + "00"
+        return re.sub(r"\\D", "", lastmod)[:8]
+
+    if SORT_POSTS:
+        ranked = sorted(posts.items(), key=_date_key, reverse=True)
+    else:
+        ranked = list(posts.items())
+    links = [url for url, _ in ranked]
+    log("📡", f"sitemap 共搵到 {len(links)} 篇文章（用咗 {files_used} 個 sitemap 檔）")
+    if not links and FEED_URL:
+        log("⚠️", f"sitemap 抓唔到任何文章，改用 RSS 後備：{FEED_URL}")
+        try:
+            resp = await fetch_with_retry(client, FEED_URL)
+            resp.raise_for_status()
+            for match in re.finditer(r"<item\\b[^>]*>(.*?)</item>", resp.text, re.S | re.I):
+                block = match.group(1)
+                m = re.search(r"<link>\\s*([^<]+?)\\s*</link>", block, re.I)
+                if not m:
+                    m = re.search(r"<guid[^>]*>\\s*([^<]+?)\\s*</guid>", block, re.I)
+                if not m:
+                    continue
+                url = m.group(1).strip().replace("<![CDATA[", "").replace("]]>", "").strip()
+                if _is_post_url(url) and url not in links:
+                    links.append(url)
+            log("ℹ️", f"RSS 後備搵到 {len(links)} 篇文章")
+        except Exception as exc:
+            log("⚠️", f"RSS 後備都失敗（{type(exc).__name__}: {exc}）")
+    return [_item("", url, None) for url in links[:MAX_ITEMS]]
+'''
+
+HYBRID_FETCH_ITEMS = '''HYBRID_LIST_URLS = @@HYBRID_LIST_URLS@@
+HYBRID_LINK_PATTERN = @@HYBRID_LINK_PATTERN@@
+EXCLUDE_KEYWORDS = @@EXCLUDE_KEYWORDS@@
+
+
+def _absolutize(href, page_url):
+    if href.startswith("//"):
+        return "https:" + href
+    return urljoin(page_url, href)
+
+
+def _collect_list_links(soup, page_url):
+    anchors = soup.select("article a[href], main a[href]")
+    if len(anchors) < 3:
+        anchors = soup.find_all("a", href=True)
+    links = []
+    for anchor in anchors:
+        href = _absolutize(anchor["href"].strip(), page_url).split("#")[0]
+        if not href.startswith("http"):
+            continue
+        if not re.search(HYBRID_LINK_PATTERN, href):
+            continue
+        if any(keyword in href for keyword in EXCLUDE_KEYWORDS):
+            continue
+        if href not in links:
+            links.append(href)
+    return links
+
+
+async def fetch_items(client):
+    items = []
+    seen = set()
+    try:
+        resp = await fetch_with_retry(client, FEED_URL)
+        resp.raise_for_status()
+        feed_items = [it for it in parse_feed(resp.content) if it["link"]]
+        for it in feed_items:
+            if it["link"] not in seen:
+                seen.add(it["link"])
+                items.append(it)
+        log("📡", f"feed 內有 {len(feed_items)} 篇文章")
+    except Exception as exc:
+        log("⚠️", f"feed 抓取失敗（{type(exc).__name__}: {exc}），改用列表頁連結")
+    for page_url in HYBRID_LIST_URLS:
+        try:
+            resp = await fetch_with_retry(client, page_url)
+            resp.raise_for_status()
+        except Exception as exc:
+            log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
+            continue
+        links = _collect_list_links(BeautifulSoup(resp.text, "lxml"), page_url)
+        fresh = [link for link in links if link not in seen]
+        for link in fresh:
+            seen.add(link)
+            items.append(_item("", link, None))
+        log("📄", f"{page_url} → {len(links)} 條連結（新 {len(fresh)}）")
+    return items[:MAX_ITEMS]
+'''
+
+WATCHOUT_FETCH_ITEMS = '''NEWS_URL = "https://watchout.tw/news"
+
+
+def _og_text(soup, prop):
+    tag = soup.find("meta", attrs={"property": prop})
+    if tag is None:
+        tag = soup.find("meta", attrs={"name": prop})
+    return (tag.get("content") or "").strip() if tag else ""
+
+
+async def fetch_items(client):
+    resp = await fetch_with_retry(client, NEWS_URL)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "lxml")
+    links = []
+    seen = set()
+    for anchor in soup.find_all("a", href=True):
+        match = re.match(r"^/news/(\\d+)$", anchor["href"])
+        if match and match.group(1) not in seen:
+            seen.add(match.group(1))
+            links.append("https://watchout.tw/news/" + match.group(1))
+    log("📡", f"列表頁搵到 {len(links)} 篇文章連結")
+    links = links[:MAX_ITEMS]
+    semaphore = asyncio.Semaphore(4)
+
+    async def detail(url):
+        async with semaphore:
+            try:
+                resp = await fetch_with_retry(client, url)
+                resp.raise_for_status()
+            except Exception as exc:
+                log("⚠️", f"抓取文章失敗 {url}（{type(exc).__name__}: {exc}）")
+                return None
+            soup = BeautifulSoup(resp.text, "lxml")
+            title = _og_text(soup, "og:title") or url
+            description = _og_text(soup, "og:description")
+            node = soup.find("article") or soup.find("main") or soup.body
+            paras = []
+            seen_srcs = set()
+            if node:
+                for el in node.find_all(["p", "img"]):
+                    if getattr(el, "name", "") == "img":
+                        src = (el.get("src") or el.get("data-src") or "").strip()
+                        if not src or src.startswith("data:") or src in seen_srcs:
+                            continue
+                        if src.startswith("//"):
+                            src = "https:" + src
+                        if src.startswith("http"):
+                            seen_srcs.add(src)
+                            paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '" /></p>')
+                        continue
+                    text = el.get_text(" ", strip=True)
+                    if len(text) >= 20:
+                        paras.append("<p>" + html_mod.escape(text) + "</p>")
+            body = "\\n".join(paras)
+            if "<img" not in body:
+                og_image = _og_text(soup, "og:image")
+                if og_image:
+                    body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
+            published = None
+            time_tag = soup.find("time")
+            if time_tag:
+                published = _parse_date(time_tag.get("datetime") or time_tag.get_text(strip=True))
+            return _item(title, url, published, "沃草 Watchout", body, description)
+
+    results = await asyncio.gather(*[detail(url) for url in links])
+    return [item for item in results if item]
+'''
+
+LIST_FETCH_ITEMS = '''LIST_URLS = @@LIST_URLS@@
+LIST_LINK_PATTERN = @@LIST_LINK_PATTERN@@
+EXCLUDE_KEYWORDS = @@EXCLUDE_KEYWORDS@@
+
+
+def _og_text(soup, prop):
+    tag = soup.find("meta", attrs={"property": prop})
+    if tag is None:
+        tag = soup.find("meta", attrs={"name": prop})
+    return (tag.get("content") or "").strip() if tag else ""
+
+
+def _absolutize(href, page_url):
+    if href.startswith("//"):
+        return "https:" + href
+    return urljoin(page_url, href)
+
+
+async def fetch_items(client):
+    items = []
+    seen = set()
+    for page_url in LIST_URLS:
+        try:
+            resp = await fetch_with_retry(client, page_url)
+            resp.raise_for_status()
+        except Exception as exc:
+            log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
+            continue
+        links = []
+        for anchor in BeautifulSoup(resp.text, "lxml").find_all("a", href=True):
+            href = _absolutize(anchor["href"].strip(), page_url).split("#")[0]
+            if not href.startswith("http"):
+                continue
+            if not re.search(LIST_LINK_PATTERN, href):
+                continue
+            if any(keyword in href for keyword in EXCLUDE_KEYWORDS):
+                continue
+            if href not in seen:
+                seen.add(href)
+                links.append(href)
+        items.extend(_item("", link, None) for link in links)
+        log("📄", f"{page_url} → {len(links)} 條連結（累計 {len(seen)}）")
+    return items[:MAX_ITEMS]
+'''
+
+
+def py_literal(value):
+    return repr(value)
+
+
+CONFIGS = [
+    dict(
+        slug='globalvoices',
+        source='Global Voices 全球之聲（繁體中文）',
+        site='zht.globalvoices.org',
+        source_url='https://zht.globalvoices.org/',
+        feed_url='https://zht.globalvoices.org/feed/',
+        license='CC BY 3.0',
+        license_note='須署名作者並附原文連結；第三方多媒體除外，本轉載 只轉載文字。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://zht.globalvoices.org/wp-sitemap.xml'],
+        sitemap_child_pattern='posttype-post',
+        link_pattern='zht\\.globalvoices\\.org/2\\d{3}/\\d\\d/\\d\\d/',
+        exclude_keywords=[],
+        max_sitemap_files=60,
+    ),
+    dict(
+        slug='thewitness',
+        source='法庭線 The Witness',
+        site='thewitnesshk.com',
+        source_url='https://thewitnesshk.com/',
+        feed_url='https://thewitnesshk.com/feed/',
+        license='CC BY 4.0',
+        license_note='須標明出處《法庭線》；相片及影片版權保留，本轉載 只轉載文字。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='hybrid',
+        list_urls=['https://thewitnesshk.com/'],
+        link_pattern='thewitnesshk\\.com/.+/$',
+        exclude_keywords=['feed', 'category', 'tag', 'page/', 'author', 'comments', 'license', 'xmlrpc', 'wp-', 'about', 'contact', 'elementor'],
+    ),
+    dict(
+        slug='thecollectivehk',
+        source='集誌社 The Collecture',
+        site='thecollectivehk.com',
+        title_suffixes=[' - 集誌社', '｜集誌社', ' - The Collecture'],
+        source_url='https://thecollectivehk.com/',
+        feed_url='https://thecollectivehk.com/feed/',
+        license='CC BY（見官方版權聲明）',
+        license_note='須標明出處《集誌社》；相片及影片版權可能屬第三方，本轉載 只轉載文字。',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://thecollectivehk.com/wp-sitemap.xml'],
+        sitemap_child_pattern='post-sitemap',
+        link_pattern='thecollectivehk\\.com/.+',
+        exclude_keywords=['elementor'],
+        max_sitemap_files=5,
+    ),
+    dict(
+        slug='factchecklab',
+        source='Factcheck Lab 事實查核實驗室',
+        site='factchecklab.org',
+        source_url='https://www.factchecklab.org/',
+        feed_url='https://www.factchecklab.org/rss/',
+        license='CC BY-ND 4.0',
+        license_note='禁改作：轉載須一字不改、加上官方指定聲明句、附原文網址並保留所有參考資料。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://www.factchecklab.org/sitemap.xml'],
+        sitemap_child_pattern='sitemap-posts',
+        link_pattern='factchecklab\\.org/.+',
+        exclude_keywords=[],
+        max_sitemap_files=3,
+    ),
+    dict(
+        slug='annielab',
+        source='Annie Lab',
+        site='annielab.org',
+        source_url='https://annielab.org/',
+        feed_url='https://annielab.org/feed/',
+        license='CC BY-ND 4.0',
+        license_note='禁改作：須署名並附原文及授權連結。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://annielab.org/wp-sitemap.xml'],
+        sitemap_child_pattern='annielab\\.org/sitemap-1\\.xml',
+        link_pattern='annielab\\.org/2\\d{3}/',
+        exclude_keywords=[],
+        max_sitemap_files=3,
+    ),
+    dict(
+        slug='cofacts',
+        source='Cofacts 真的假的',
+        site='cofacts.tw',
+        source_url='https://cofacts.tw/',
+        feed_url='https://api.cofacts.tw/graphql',
+        license='CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）',
+        license_note='須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='graphql',
+    ),
+    dict(
+        slug='hkcitycreation',
+        source='大城誌',
+        site='hkcitycreation.com',
+        title_suffixes=[' – 大城誌', ' - 大城誌'],
+        source_url='https://hkcitycreation.com/',
+        feed_url='https://hkcitycreation.com/feed/',
+        license='CC BY-NC 4.0',
+        license_note='限非商業用途；須標明出處《大城誌》。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://hkcitycreation.com/sitemap.xml'],
+        sitemap_child_pattern='hkcitycreation\\.com/sitemap-1\\.xml',
+        link_pattern='hkcitycreation\\.com/.+',
+        exclude_keywords=['elementor'],
+        max_sitemap_files=3,
+    ),
+    dict(
+        slug='twreporter',
+        source='報導者 The Reporter',
+        site='twreporter.org',
+        title_suffixes=[' - 報導者 The Reporter', '｜報導者'],
+        source_url='https://www.twreporter.org/',
+        feed_url='https://www.twreporter.org/a/rss2.xml',
+        license='CC BY-NC-ND 3.0 TW',
+        license_note='限非商業＋禁改作；僅限正職記者文字及資料新聞，專欄、評論、攝影、圖表及影音除外；須標明《報導者》出處並附原文連結。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='hybrid',
+        list_urls=['https://www.twreporter.org/'],
+        link_pattern='twreporter\\.org/a/[A-Za-z0-9\\-]+',
+        exclude_keywords=['rss2', 'contact-footer', 'hiring', 'photography', 'donate', 'newsletter', 'topics'],
+    ),
+    dict(
+        slug='mangmang',
+        source='莽莽 Mangmang',
+        site='read.mangmang.run（Substack）',
+        source_url='https://mangmang.run/',
+        feed_url='https://read.mangmang.run/feed',
+        license='CC BY-NC-ND 2.0',
+        license_note='限非商業＋禁改作；須署名作者及《莽莽》出處。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://read.mangmang.run/sitemap.xml'],
+        sitemap_child_pattern=None,
+        link_pattern='read\\.mangmang\\.run/p/',
+        exclude_keywords=['comments'],
+        max_sitemap_files=2,
+    ),
+    dict(
+        slug='mygopen',
+        source='MyGoPen 麥擱騙',
+        site='mygopen.com（Blogger）',
+        source_url='https://www.mygopen.com/',
+        feed_url='https://www.mygopen.com/feeds/posts/default',
+        license='公益目的無償授權（非標準 CC 條款）',
+        license_note='須載明出處及日期；商業用途及語料分析（包括非營利）均須事先向 MyGoPen 申請。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://www.mygopen.com/sitemap.xml'],
+        sitemap_child_pattern='sitemap\\.xml\\?page=',
+        link_pattern='mygopen\\.com/2\\d{3}/\\d\\d/.+\\.html',
+        exclude_keywords=[],
+        max_sitemap_files=3,
+    ),
+    dict(
+        slug='tfc',
+        source='台灣事實查核中心 TFC',
+        site='tfc-taiwan.org.tw',
+        title_suffixes=[' - 台灣事實查核中心', '｜台灣事實查核中心'],
+        source_url='https://tfc-taiwan.org.tw/',
+        feed_url='https://tfc-taiwan.org.tw/feed/',
+        license='非營利轉載授權（非標準 CC 條款）',
+        license_note='須維持原意不可竄改，並清楚註明資料來源《台灣事實查核中心》。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://tfc-taiwan.org.tw/sitemap.xml'],
+        sitemap_child_pattern='post-sitemap',
+        link_pattern='tfc-taiwan\\.org\\.tw/.+',
+        exclude_keywords=[],
+        max_sitemap_files=4,
+        sort_posts=False,
+        reverse_sitemap=True,
+    ),
+    dict(
+        slug='watchout',
+        source='沃草 Watchout',
+        site='watchout.tw',
+        source_url='https://watchout.tw/',
+        feed_url='https://watchout.tw/news（無 RSS feed，改為爬取列表頁）',
+        license='CC BY-NC-SA 4.0',
+        license_note='限非商業＋相同方式分享；須署名《沃草》並附原文連結。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='watchout',
+    ),
+    dict(
+        slug='voachinese',
+        source='美國之音中文網 VOA Chinese',
+        site='voachinese.com',
+        source_url='https://www.voachinese.com/',
+        feed_url='https://www.voachinese.com/z/1739（改為爬取列表頁，唔用 RSS）',
+        license='Public domain（僅限 VOA 原創內容） and the public',
+        license_note='VOA 原創報導屬美國公共領域（public domain）；AP、路透社、AFP 等第三方通訊社素材除外，本轉載只轉文字。',
+        public_fund_note='VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='list',
+        list_urls=['https://www.voachinese.com/z/1739', 'https://www.voachinese.com/'],
+        link_pattern='voachinese\\.com/a/.+\\.html',
+        exclude_keywords=['/z/', '/p/', 'VOAapps', 'audio', 'embed'],
+    ),
+    dict(
+        slug='voacantonese',
+        source='美国之音粤语网 VOA Cantonese',
+        site='voacantonese.com',
+        source_url='https://www.voacantonese.com/',
+        feed_url='https://www.voacantonese.com/z/1739（改为爬取列表页，唔用 RSS）',
+        license='Public domain（仅限 VOA 原创内容） and the public',
+        license_note='VOA 原创报导属美国公共领域（public domain）；AP、路透社、AFP 等第三方通讯社素材除外，本转载只转文字。',
+        public_fund_note='VOA 由美国国会拨款（USAGM）资助、章程保障编辑独立；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='list',
+        list_urls=['https://www.voacantonese.com/z/1739', 'https://www.voacantonese.com/'],
+        link_pattern='voacantonese\\.com/a/.+\\.html',
+        exclude_keywords=['/z/', '/p/', 'VOAapps', 'audio', 'embed'],
+    ),
+    dict(
+        slug='rfamandarin',
+        source='自由亞洲電台普通話 RFA Mandarin',
+        site='rfa.org',
+        source_url='https://www.rfa.org/mandarin/',
+        feed_url='https://www.rfa.org/mandarin/（改為爬取列表頁，唔用 RSS）',
+        license='歡迎重用 RFA 原創文字內容 and the public',
+        license_note='RFA 條款：歡迎重用原創文字，但嚴禁音訊、影片及圖片，因此本轉載只含文字；須附 RFA 指定致謝字句、原文網址，並保留文中所有超連結。',
+        public_fund_note='RFA 由美國國會撥款（USAGM）資助，屬非營利私營媒體；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        no_images=True,
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='list',
+        list_urls=[
+            'https://www.rfa.org/mandarin/',
+            'https://www.rfa.org/mandarin/yataibaodao',
+            'https://www.rfa.org/mandarin/xinwenkuaixun',
+            'https://www.rfa.org/mandarin/zhengzhi',
+            'https://www.rfa.org/mandarin/guoji',
+            'https://www.rfa.org/mandarin/shehui',
+            'https://www.rfa.org/mandarin/wenhua',
+            'https://www.rfa.org/mandarin/shangye/jingji',
+            'https://www.rfa.org/mandarin/shishi-hecha',
+            'https://www.rfa.org/mandarin/guandian/pinglun',
+        ],
+        link_pattern='rfa\\.org/mandarin/.+?/2\\d{3}/\\d{2}/\\d{2}/[^/?#]+/?$',
+        exclude_keywords=['/video/', '/podcasts', '/audio', '/duomeiti/', '/manhua/'],
+    ),
+    dict(
+        slug='unnews',
+        source='聯合國新聞 UN News（中文）',
+        site='news.un.org',
+        source_url='https://news.un.org/zh/',
+        feed_url='https://news.un.org/zh/news（改為爬取列表頁，唔用 RSS）',
+        license='UN 新聞資料轉載豁免（須註明引自「聯合國網站」） and the public',
+        license_note='文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。',
+        public_fund_note='UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='list',
+        list_urls=['https://news.un.org/zh/news', 'https://news.un.org/zh/news?page=1', 'https://news.un.org/zh/news?page=2', 'https://news.un.org/zh/features', 'https://www.un.org/zh/'],
+        link_pattern='news\\.un\\.org/zh/story/2\\d{3}/\\d{2}/\\d+',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='inmediahk',
+        source='香港獨立媒體網 inmediahk.net',
+        site='inmediahk.net',
+        source_url='https://www.inmediahk.net/',
+        feed_url='https://www.inmediahk.net/rss.xml',
+        license='未見公開授權條款（預設版權保留）',
+        license_note='香港獨立媒體網無公開轉載政策；本 feed 僅供個人追蹤閱讀，公開轉載前須先聯絡該網取得授權；已附最完整署名。',
+        fetch_fulltext=False,
+        timeout=25,
+        default_items=50,
+        mode='feed',
+    ),
+    dict(
+        slug='rthkch',
+        source='香港電台 RTHK 中文新聞',
+        site='news.rthk.hk',
+        title_suffixes=[' - RTHK', '｜RTHK'],
+        source_url='https://news.rthk.hk/rthk/ch/',
+        feed_url='https://news.rthk.hk/sitemap.xml（改用 sitemap，唔用 RSS）',
+        license='版權屬香港電台（RTHK）所有 and the public',
+        license_note='香港電台係香港特區政府全資資助嘅公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=90,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://news.rthk.hk/sitemap.xml'],
+        sitemap_child_pattern='',
+        link_pattern='news\\.rthk\\.hk/rthk/ch/component/k2/\\d+-2\\d{7}\\.htm',
+        exclude_keywords=[],
+        max_sitemap_files=2,
+    ),
+    dict(
+        slug='rthken',
+        source='RTHK English News (Hong Kong public broadcaster)',
+        site='news.rthk.hk',
+        title_suffixes=[' - RTHK', '｜RTHK'],
+        source_url='https://news.rthk.hk/rthk/en/',
+        feed_url='https://news.rthk.hk/sitemap.xml（using sitemap, not RSS）',
+        license='Copyright belongs to RTHK (Radio Television Hong Kong) and the public',
+        license_note='RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.',
+        public_fund_note='RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=90,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://news.rthk.hk/sitemap.xml'],
+        sitemap_child_pattern='',
+        link_pattern='news\\.rthk\\.hk/rthk/en/component/k2/\\d+-2\\d{7}\\.htm',
+        exclude_keywords=[],
+        max_sitemap_files=2,
+    ),
+    dict(
+        slug='ptsnews',
+        source='公視新聞網 PTS News',
+        site='news.pts.org.tw',
+        source_url='https://news.pts.org.tw/',
+        feed_url='https://news.pts.org.tw/xml/sitemap.xml（改用 Google News sitemap）',
+        license='版權屬公共電視文化事業基金會（公視） and the public',
+        license_note='公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。',
+        public_fund_note='公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://news.pts.org.tw/xml/sitemap.xml'],
+        sitemap_child_pattern='',
+        link_pattern='news\\.pts\\.org\\.tw/article/\\d+',
+        exclude_keywords=[],
+        max_sitemap_files=2,
+    ),
+    dict(
+        slug='nhkworldzh',
+        source='NHK WORLD-JAPAN 中文新聞',
+        site='www3.nhk.or.jp',
+        title_suffixes=[' | NHK WORLD-JAPAN News', ' - NHK WORLD-JAPAN'],
+        source_url='https://www3.nhk.or.jp/nhkworld/zh/',
+        feed_url='https://www3.nhk.or.jp/nhkworld/data/zh/news/sitemap.xml（改用 sitemap）',
+        license='版權屬日本放送協會（NHK） and the public',
+        license_note='NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。',
+        public_fund_note='NHK 由日本國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        no_images=True,
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=[
+            'https://www3.nhk.or.jp/nhkworld/data/zh/news/sitemap.xml',
+            'https://www3.nhk.or.jp/nhkworld/data/zt/news/sitemap.xml',
+        ],
+        sitemap_child_pattern='',
+        link_pattern='nhk\\.or\\.jp/nhkworld/(zh|zt)/news/\\d{8}',
+        exclude_keywords=[],
+        max_sitemap_files=4,
+    ),
+    dict(
+        slug='abcchinese',
+        source='ABC 中文（澳洲廣播公司）',
+        site='abc.net.au',
+        source_url='https://www.abc.net.au/news/chinese',
+        feed_url='https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（改用 sitemap）',
+        license='版權屬澳洲廣播公司（ABC） and the public',
+        license_note='ABC 由澳洲聯邦政府撥款資助；須註明出處 ABC 中文並附原文連結。',
+        public_fund_note='ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=60,
+        default_items=50,
+        mode='sitemap',
+        sitemap_urls=['https://www.abc.net.au/sitemaps/sitemap-index.xml.gz'],
+        sitemap_child_pattern='chinese',
+        link_pattern='abc\\.net\\.au/chinese/2\\d{3}-\\d{2}-\\d{2}/',
+        exclude_keywords=[],
+        max_sitemap_files=3,
+    ),
+    dict(
+        slug='cna',
+        source='中央社 CNA 全球書面語新聞',
+        site='cna.com.tw',
+        source_url='https://www.cna.com.tw/',
+        feed_url='https://www.cna.com.tw/list/aall.aspx（改為爬取列表頁）',
+        license='版權屬中央通訊社（中央社 CNA） and the public',
+        license_note='中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。',
+        public_fund_note='中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='list',
+        list_urls=['https://www.cna.com.tw/list/aall.aspx'],
+        link_pattern='cna\\.com\\.tw/news/[a-z]+/2\\d{10,}\\.aspx',
+        exclude_keywords=['/list/', '/topic/', 'newsletter'],
+    ),
+    dict(
+        slug='sbschinese',
+        source='SBS 中文（澳洲特別廣播服務）',
+        site='sbs.com.au',
+        source_url='https://www.sbs.com.au/language/chinese/zh-hant',
+        feed_url='https://www.sbs.com.au/language/chinese/zh-hant/topic/news（改為爬取列表頁）',
+        license='版權屬澳洲特別廣播服務公司（SBS） and the public',
+        license_note='SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。',
+        public_fund_note='SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=40,
+        default_items=50,
+        mode='list',
+        list_urls=[
+            'https://www.sbs.com.au/language/chinese/zh-hant/topic/news',
+            'https://www.sbs.com.au/language/chinese/zh-hans/topic/news',
+            'https://www.sbs.com.au/language/chinese/zh-hant',
+            'https://www.sbs.com.au/language/chinese/zh-hans',
+        ],
+        link_pattern='sbs\\.com\\.au/language/chinese/(zh-hant|zh-hans)/article/',
+        exclude_keywords=['podcast-episode', '/listen', '/watch', 'collection'],
+    ),
+    dict(
+        slug='dwchinese',
+        source='德國之聲中文網 Deutsche Welle 中文',
+        site='dw.com',
+        source_url='https://www.dw.com/zh-hant/',
+        feed_url='https://www.dw.com/zh-hant/（改為爬取列表頁）',
+        license='版權屬德國之聲（Deutsche Welle） and the public',
+        license_note='DW 由德國聯邦政府及各州稅收資助；DW 條款原則上唔准全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。',
+        public_fund_note='DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='list',
+        list_urls=['https://www.dw.com/zh-hant/'],
+        link_pattern='dw\\.com/zh-hant/.+/a-\\d+',
+        exclude_keywords=['/suche', '/mediathek', '/av-'],
+    ),
+    dict(
+        slug='kbschinese',
+        source='KBS World 韓國廣播公司中文新聞',
+        site='world.kbs.co.kr',
+        source_url='https://world.kbs.co.kr/chinese/index.htm',
+        feed_url='https://world.kbs.co.kr/service/news_list.htm?lang=c（改為爬取列表頁）',
+        license='版權屬韓國廣播公司（KBS） and the public',
+        license_note='KBS 依韓國《廣播法》由收視費及政府出資資助；須註明出處 KBS World 並附原文連結。',
+        public_fund_note='KBS 由韓國國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='list',
+        list_urls=[
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=latestnews',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=issues',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=northkorea',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=business',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=culture',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=lifestyle',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=history',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=people',
+            'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=travel',
+        ],
+        link_pattern='kbs\\.co\\.kr/service/news_view\\.htm\\?lang=c&Seq_Code=\\d+',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='8world',
+        source='8world 新傳媒中文新聞',
+        site='8world.com',
+        source_url='https://www.8world.com/',
+        feed_url='https://www.8world.com/singapore（改為爬取列表頁）',
+        license='版權屬新傳媒私人有限公司（Mediacorp）and the public',
+        license_note='新傳媒係新加坡政府全資擁有（淡馬錫控股）嘅媒體集團；須註明出處 8world 並附原文連結。',
+        public_fund_note='新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=40,
+        default_items=50,
+        mode='list',
+        list_urls=[
+            'https://www.8world.com/singapore',
+            'https://www.8world.com/world',
+            'https://www.8world.com/malaysia',
+            'https://www.8world.com/asia',
+            'https://www.8world.com/china',
+            'https://www.8world.com/business',
+            'https://www.8world.com/sports',
+            'https://www.8world.com/lifestyle',
+            'https://www.8world.com/entertainment',
+        ],
+        link_pattern='8world\\.com/[a-z-]+/[^/"\\s]+-\\d+$',
+        exclude_keywords=['/watch/', '/topic/', '/in-depth/', 'vibes', 'soyoung'],
+    ),
+    dict(
+        slug='bbcchinese',
+        source='BBC News 中文（繁體）',
+        site='bbc.com',
+        source_url='https://www.bbc.com/zhongwen/trad',
+        title_suffixes=[' - BBC News 中文', '｜BBC News 中文'],
+        feed_url='https://feeds.bbci.co.uk/zhongwen/trad/rss.xml',
+        license='版權屬英國廣播公司（BBC） and the public',
+        license_note='BBC 內容受版權保護，須註明出處 BBC News 中文 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='BBC 由英國納稅人電視牌照費（licence fee）公幣資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=True,
+        timeout=30,
+        default_items=50,
+        mode='feedpage',
+    ),
+    dict(
+        slug='bbcsimp',
+        source='BBC News 中文（简体）',
+        site='bbc.com',
+        source_url='https://www.bbc.com/zhongwen/simp',
+        feed_url='https://feeds.bbci.co.uk/zhongwen/simp/rss.xml',
+        license='版权属英国广播公司（BBC） and the public',
+        license_note='BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。',
+        public_fund_note='BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=True,
+        timeout=30,
+        default_items=50,
+        mode='feedpage',
+        title_suffixes=[' - BBC News 中文', '｜BBC News 中文'],
+    ),
+    dict(
+        slug='tdm',
+        source='澳廣視 TDM 新聞（澳門廣播電視股份有限公司）',
+        site='tdm.com.mo',
+        source_url='https://www.tdm.com.mo/zh-hant/news',
+        feed_url='https://www.tdm.com.mo/api/v1.0/news（官方 JSON API）',
+        license='版權屬澳門廣播電視股份有限公司（TDM） and the public',
+        license_note='TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='tdm',
+    ),
+]
+
+
+def make_docstring(cfg):
+    mode = cfg["mode"]
+    if mode == "graphql":
+        how = "經 https://api.cofacts.tw/graphql API 取得最新查核紀錄"
+    elif mode == "watchout":
+        how = "網站無 RSS feed，抓取 https://watchout.tw/news 列表頁再逐篇取 og 資料"
+    elif mode == "list":
+        how = "純列表頁爬取（唔用 RSS）：抓取設定嘅列表頁抽文章連結，再逐篇抓文章頁取 og 資料＋內文"
+    elif mode == "sitemap":
+        how = "抓取網站 sitemap（非 feed）取得文章連結＋lastmod 排序，再逐篇抓文章頁（og:title／og:description／發布日期／作者＋完整全文）"
+    elif mode == "hybrid":
+        how = "混合模式：RSS feed＋網站列表頁攞文章連結，再逐篇抓文章頁（og:title／og:description／發布日期／作者＋完整全文）"
+    elif mode == "feedpage":
+        how = "feedpage 模式：官方 feed 只攞文章清單（feed 內文常係 summary），再逐篇抓文章頁取完整全文"
+    elif mode == "tdm":
+        how = "澳廣視 TDM 官方 JSON API（/api/v1.0/news）：直接取標題＋完整 HTML 內文＋圖片＋日期，免抓 SPA 頁面"
+    else:
+        how = f"抓取 RSS/ATOM feed：{cfg['feed_url']}"
+    fulltext = "完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB"
+    doc = (
+        f"{cfg['source']} 轉載產生器\n\n"
+        f"資料來源：{how}\n"
+        f"官方網站：{cfg['source_url']}\n"
+        f"授權條款：{cfg['license']}\n"
+        f"轉載條件：{cfg['license_note']}\n"
+        f"內容深度：{fulltext}\n\n"
+        "用法：\n"
+        f"    python3 {cfg['slug']}.py\n\n"
+        "環境變數：\n"
+        "    MAX_ITEMS    最多輸出幾多篇（預設 " + str(cfg["default_items"]) + "）\n"
+        "    TIMEOUT      單一 HTTP 請求逾時秒數（預設 " + str(cfg["timeout"]) + "）\n"
+        "    MAX_RETRIES  每個請求最多重試幾多次（預設 3）\n"
+        "    RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）\n"
+        "    LOG_FILE     檔案日誌路徑（預設 code/output/" + cfg["slug"] + ".log）\n"
+    )
+    if mode == "sitemap":
+        doc += "    MAX_SITEMAP_FILES  最多抓幾多個 sitemap 檔（預設 " + str(cfg.get("max_sitemap_files", 6)) + "）\n"
+    doc += (
+        "\n輸出：<repo>/feeds/" + cfg["slug"] + ".xml（RSS 2.0）＋ <repo>/feeds/" + cfg["slug"] + ".md（Markdown 匯總），\n"
+        "      每篇附出處＋授權署名尾註，全部原子寫入；另產 code/output/" + cfg["slug"] + ".log 檔案日誌\n\n"
+        "HTTP 快取（平價 revalidation，同 rthk.py 一套設計）：\n"
+        "    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（code/output/" + cfg["slug"] + ".httpcache*.sqlite3，\n"
+        "      每條 worker thread 獨立一個 DB，免鎖競爭）\n"
+        "    · 所有回應一律改寫成 Cache-Control: max-age=0, must-revalidate（保留 no-store）→ 強制每次重用\n"
+        "      前都要向 origin 做條件式 revalidate（If-None-Match／If-Modified-Since），server 回 304 就直接用返\n"
+        "      快取 body——即係 always_revalidate=True 嘅語義，平＋快＋輕\n"
+        "    · CacheOptions(allow_stale=True, shared=False)：用戶指定嘅 allow_stale 已開啟；RFC 規定 must-revalidate\n"
+        "      回應不得用 stale，所以呢個選項喺呢個組合下係保底性質，唔會反而跳過驗證\n"
+        "    · response.extensions['caching'] 統計 revalidated／from_cache 次數，執行完會印出嚟\n\n"
+        "執行模式（同 rthk.py 一套設計）：\n"
+        "    · 完全異步：httpx AsyncClient（HTTP/2）＋ asyncio，每個 worker 一條獨立 event loop\n"
+        "    · 自由執行緒：喺 free-threaded build（python3.14t，PEP 703／779）會自動用多條 worker\n"
+        "      threads（每條獨立 client），所有共享統計以 threading.Lock 保護；一般 build 用單一 loop\n"
+        "    · 圖片：全部經 wsrv.nl CDN（w=800、webp），q=75 起步每輪 -5 至 q=1，\n"
+        "      HEAD 檢查確保每張 ≤100 KB，失敗逐張記錄原因\n\n"
+        "生產級配置：SIGTERM 優雅關機、UTF-8 輸出重設、指數退避重試、UA 輪換、原子寫入、檔案日誌\n\n"
+        "離開代碼：0 成功；2 無任何文章；130 使用者中斷（SIGINT／SIGTERM）"
+    )
+    return doc
+def render(cfg):
+    mode = cfg["mode"]
+    if mode == "graphql":
+        fetch = COFACTS_FETCH_ITEMS.replace("@@DEFAULT_ITEMS@@", str(cfg["default_items"]))
+        load_page = False
+    elif mode == "watchout":
+        fetch = WATCHOUT_FETCH_ITEMS
+        load_page = False
+    elif mode == "list":
+        fetch = LIST_FETCH_ITEMS
+        fetch = fetch.replace("@@LIST_URLS@@", py_literal(cfg["list_urls"]))
+        fetch = fetch.replace("@@LIST_LINK_PATTERN@@", py_literal(cfg["link_pattern"]))
+        fetch = fetch.replace("@@EXCLUDE_KEYWORDS@@", py_literal(cfg["exclude_keywords"]))
+        load_page = True
+    elif mode == "sitemap":
+        fetch = SITEMAP_FETCH_ITEMS
+        fetch = fetch.replace("@@SITEMAP_URLS@@", py_literal(cfg["sitemap_urls"]))
+        fetch = fetch.replace("@@SITEMAP_CHILD_PATTERN@@", py_literal(cfg["sitemap_child_pattern"]))
+        fetch = fetch.replace("@@LINK_PATTERN@@", py_literal(cfg["link_pattern"]))
+        fetch = fetch.replace("@@EXCLUDE_KEYWORDS@@", py_literal(cfg["exclude_keywords"]))
+        fetch = fetch.replace("@@MAX_SITEMAP_FILES@@", str(cfg["max_sitemap_files"]))
+        fetch = fetch.replace("@@SORT_POSTS@@", repr(cfg.get("sort_posts", True)))
+        fetch = fetch.replace("@@REVERSE_SITEMAP@@", repr(cfg.get("reverse_sitemap", False)))
+        load_page = True
+    elif mode == "hybrid":
+        fetch = HYBRID_FETCH_ITEMS
+        fetch = fetch.replace("@@HYBRID_LIST_URLS@@", py_literal(cfg["list_urls"]))
+        fetch = fetch.replace("@@HYBRID_LINK_PATTERN@@", py_literal(cfg["link_pattern"]))
+        fetch = fetch.replace("@@EXCLUDE_KEYWORDS@@", py_literal(cfg["exclude_keywords"]))
+        load_page = True
+    elif mode == "feedpage":
+        fetch = FEED_FETCH_ITEMS
+        load_page = True
+    elif mode == "tdm":
+        fetch = TDM_FETCH_ITEMS
+        load_page = False
+    else:
+        fetch = FEED_FETCH_ITEMS
+        load_page = False
+    out = TEMPLATE
+    out = out.replace("@@DOCSTRING@@", make_docstring(cfg))
+    out = out.replace("@@SOURCE@@", py_literal(cfg["source"]))
+    out = out.replace("@@SITE_NAME@@", py_literal(cfg["site"]))
+    out = out.replace("@@SOURCE_URL@@", py_literal(cfg["source_url"]))
+    out = out.replace("@@FEED_URL@@", py_literal(cfg["feed_url"]))
+    out = out.replace("@@LICENSE@@", py_literal(cfg["license"]))
+    out = out.replace("@@LICENSE_NOTE@@", py_literal(cfg["license_note"]))
+    out = out.replace("@@PUBLIC_FUND_NOTE@@", py_literal(cfg.get("public_fund_note", "")))
+    out = out.replace("@@TITLE_SUFFIXES@@", py_literal(tuple(cfg.get("title_suffixes", ()))))
+    out = out.replace("@@NO_IMAGES@@", repr(bool(cfg.get("no_images", False))))
+    out = out.replace("@@FETCH_FULLTEXT@@", repr(cfg["fetch_fulltext"]))
+    out = out.replace("@@LOAD_ARTICLE_PAGE@@", repr(load_page))
+    out = out.replace("@@SLUG@@", py_literal(cfg["slug"]))
+    out = out.replace("@@DEFAULT_ITEMS@@", py_literal(str(cfg["default_items"])))
+    out = out.replace("@@TIMEOUT@@", py_literal(str(cfg["timeout"])))
+    out = out.replace("@@FETCH_ITEMS@@", fetch)
+    return out
+
+
+
+def main():
+    for cfg in CONFIGS:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), cfg["slug"] + ".py")
+        with open(path, "w", encoding="utf-8") as handle:
+            handle.write(render(cfg))
+        print("written:", path)
+
+
+if __name__ == "__main__":
+    main()

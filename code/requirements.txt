@@ -1,0 +1,6 @@
+httpx[http2]>=0.28
+hishel[httpx]>=2.0
+anysqlite>=0.0.5
+feedgen>=1.0
+beautifulsoup4>=4.12
+lxml>=5.0
