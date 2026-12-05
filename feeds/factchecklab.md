@@ -3,7 +3,7 @@
 - 官方網站：https://www.factchecklab.org/
 - 授權條款：CC BY-ND 4.0
 - 轉載條件：禁改作：轉載須一字不改、加上官方指定聲明句、附原文網址並保留所有參考資料。
-- 產生時間：2026-12-05 00:19 UTC
+- 產生時間：2026-12-05 00:57 UTC
 
 ## [氣候、健康與科學新聞報導入門新手包](https://www.factchecklab.org/reporting-toolkit/)
 
