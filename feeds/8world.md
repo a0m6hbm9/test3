@@ -346,6 +346,32 @@ standard chartered bank
 
 
 ---
+## 二战以来首次 美军枪决胡德堡枪击案凶手
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--e4MHmLTH--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-04t175749z_839316556_rc241pap8b9c_rtrmadp_3_usa-military-execution.jpg%3Fitok%3DQMdv7Lzg&q=75)
+
+美国得克萨斯州胡德堡（Fort Hood）陆军基地。（图：路透社）
+
+2009年在美国胡德堡军事基地开枪造成13人丧命的凶手被美国陆军行刑队执行枪决。
+
+这是美国军方65年来首次处决一名军人，也是二战以来美军首次使用枪决方式执行死刑。
+
+凶手尼达尔·哈桑（Nidal Hasan）犯案时担任美国陆军精神科医生。枪击事件也导致31人受伤。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YcnFVNUY--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-11-29t210623z_610329559_rc2xxoay4mog_rtrmadp_3_usa-military-execution.jpg%3Fitok%3DpSZ8vW2g&q=75)
+
+尼达尔·哈桑（Nidal Hasan）2009年11月在美国胡德堡（Fort Hood）军事基地开枪，造成13人死亡。（图：路透社）
+
+美国陆军在声明中说，哈桑在美国中部时间昨天（5日）下午1点17分宣告死亡。
+
+声明说，行刑队由14名自愿执行任务的军人组成，其中四人使用实弹，九人使用空包弹，另有一名军官负责指挥。约55名枪击案幸存者及受害者家属到场见证行刑。
+
+美国总统特朗普在自家社交平台发文，形容哈桑是恐怖分子，并表示，哈桑被枪决是为被他杀害的13名无辜者伸张正义的行动。他的残暴行径给无数家庭带来悲痛，导致许多家庭支离破碎。
+
+> 原文出處：[二战以来首次 美军枪决胡德堡枪击案凶手](https://www.8world.com/world/usa-3361496)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
 ## 枪杀美国医保巨头总裁 枪手道歉求刑不超过25年
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4hMIC65P--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F2026-12-04t200420z_566893421_rc2gymad4x70_rtrmadp_5_unitedhealth-ceo-mangione.jpg%3Fitok%3DL4a-Vh3r&q=75)
@@ -675,44 +701,6 @@ Authorities evacuated people from a nearby five-storey building and the shops be
 韩国国会行政安全委员会定于12月10日就韩俊镐的提名举行听证会。
 
 > 原文出處：[曾称新加坡人“最肮脏” 韩部长提名人惹议](https://www.8world.com/world/south-koreas-interior-minister-nominee-under-fire-3360951)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 美军战机在霍尔木兹海峡附近坠毁 飞行员获救
-
-一架美军F-16战斗机昨天（4日）在霍尔木兹海峡附近坠毁，飞行员获救。美国有线电视新闻网（CNN）引述两名知情人士报道，初步迹象显示，战机可能是被击落的，但坠毁原因仍有待查明。其中一名消息人士透露，飞行员落入海峡后，先由一艘无人艇救起，再由美国空军搜救特遣队接走。美国总统特朗普接受福克斯新闻访问时称，飞行员目前状况良好。他随后在加利福尼亚州出席里根国防论坛时指出，也可能是飞机本身出现故障，目前尚无法确定坠毁原因。霍尔木兹海峡多艘油轮遇袭英国海上贸易行动办公室通报，霍尔木兹海峡在本星期一、星期三和星期五均有油轮遇袭。美国中央司令部也发布视频，显示美军星期四攻击一艘据称试图布设水雷的伊朗无人艇。今年4月，一架美军F-15战机在伊朗上空被击落，美军随后展开大规模搜救行动。战争初期，也有三架美军F-15战机遭科威特防空部队误击坠毁。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FR-SuDMe--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjet.jpg%3Fitok%3Dh_r8maf0&q=75)
-
-美军一架F-16战斗机昨天（4日）在霍尔木兹海峡附近坠毁，飞行员随后获救。（图：CNN)
-
-一架美军F-16战斗机4日在霍尔木兹海峡附近坠毁，飞行员获救且状况良好。
-
-CNN引述消息人士称，初步迹象显示战机可能被击落；特朗普说也可能是机械故障，原因仍待查。
-
-霍尔木兹海峡本周多艘油轮遇袭，美军也发布攻击一艘据称布设水雷的伊朗无人艇的视频。
-
-US fighter jet crashes near Strait of Hormuz, pilot rescued
-
-A US military F-16 fighter jet crashed near the Strait of Hormuz on the 4th, and the pilot was rescued and is in good condition. CNN, citing sources, said initial signs suggest the aircraft may have been shot down; Donald Trump said it could also have been a mechanical failure, and the cause remains under investigation. Several oil tankers were attacked in the Strait of Hormuz this week, and the US military also released video of what it said was an Iranian drone boat laying mines.
-
-一架美军F-16战斗机昨天（4日）在霍尔木兹海峡附近坠毁，飞行员获救。
-
-美国有线电视新闻网（CNN）引述两名知情人士报道，初步迹象显示，战机可能是被击落的，但坠毁原因仍有待查明。
-
-其中一名消息人士透露，飞行员落入海峡后，先由一艘无人艇救起，再由美国空军搜救特遣队接走。
-
-美国总统特朗普接受福克斯新闻访问时称，飞行员目前状况良好。
-
-他随后在加利福尼亚州出席里根国防论坛时指出，也可能是飞机本身出现故障，目前尚无法确定坠毁原因。
-
-英国海上贸易行动办公室通报，霍尔木兹海峡在本星期一、星期三和星期五均有油轮遇袭。
-
-美国中央司令部也发布视频，显示美军星期四攻击一艘据称试图布设水雷的伊朗无人艇。
-
-今年4月，一架美军F-15战机在伊朗上空被击落，美军随后展开大规模搜救行动。战争初期，也有三架美军F-15战机遭科威特防空部队误击坠毁。
-
-> 原文出處：[美军战机在霍尔木兹海峡附近坠毁 飞行员获救](https://www.8world.com/world/pilot-rescued-after-us-fighter-jet-went-down-near-strait-of-hormuz-3360916)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
