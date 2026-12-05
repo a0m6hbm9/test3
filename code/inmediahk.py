@@ -735,7 +735,7 @@ def main():
         log("🖼️", f"圖片優化完成：共 {COUNTERS['total']} 張，{COUNTERS['changed']} 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）")
         fg = build_feed(list(reversed(items)))
         xml_text = fg.rss_str(pretty=True).decode("utf-8")
-        xml_text = chr(10).join(line for line in xml_text.splitlines() if "<lastBuildDate>" not in line)
+        xml_text = chr(10).join(line for line in xml_text.splitlines() if "<lastBuildDate>" not in line and "<docs>" not in line)
         atomic_write(OUTPUT_FILE, xml_text)
         size = os.path.getsize(OUTPUT_FILE)
         atomic_write(OUTPUT_MD, build_markdown(items))
