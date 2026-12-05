@@ -1066,6 +1066,54 @@ Neither side was able to score throughout the match, with both taking a point.
 
 
 ---
+## [搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲](https://www.8world.com/e-news/tay-yin-yin-3361336)
+
+Chris Hemsworth险遭男子飞扑，对方是在狮城突袭Ariana Grande的惯犯！
+
+升格二宝爸后准备结扎？高尔宣自曝太幸福反而写不出歌！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JHPEuaHF--%2Fc_crop%2Ch_850%2Cw_1512%2Cx_0%2Cy_149%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tayyinyin.jpg%3Fitok%3DZRpFQWLq&q=75)
+
+Comedian Tay Yin Yin, loses father
+
+Local getai performer Tay Yin Yin confirmed in a post that her father, Zheng Jiahe, also known as Dafa, died peacefully yesterday (Dec 4) at Kuantan Central Hospital in Malaysia at the age of over 70. Mourning “my dearest dad” on social media, Tay also thanked relatives and friends for their concern and condolences to the family over the past few days. The obituary stated that the wake will be held at Kuantan Jishan Hall, and the family will send off the coffin at 1pm on Dec 7 before the body is taken to the Gambang Fu Lu Shou crematorium for cremation.
+
+本地歌台艺人郑盈盈发文证实，父亲郑家和（大发）于昨天（4日）在马来西亚关丹中央医院安详离世，享寿70有余岁。
+
+郑盈盈在社媒悼念“我最爱的爸爸”，并感谢亲友这几天对家属的关心与慰问。
+
+讣告显示，灵堂设于关丹积善堂，家属定于12月7日1pm扶柩举殡，随后移送至甘孟福禄寿火化场火化。
+
+有“狮城沈殿霞”之称的本地歌台艺人郑盈盈痛失父亲，她通过社媒公布父亲离世的噩耗，并感谢亲友连日来的关心与慰问。
+
+郑盈盈透露，父亲郑家和（大发）于昨天（4日）在马来西亚关丹中央医院安详离世，积闰享寿70有余岁。
+
+郑盈盈在帖文中以“我最爱的爸爸”称呼亡父，字里行间流露出对父亲的不舍与思念。她也向关心家属的亲友表达谢意：“谢谢大家这几天的关心和慰问，我们都收到了。”
+
+根据郑盈盈公布的讣告，父亲的灵堂设于关丹积善堂，家属择定于12月7日，1pm扶柩举殡，灵柩随后将移送至甘孟福禄寿火化场火化。
+
+郑盈盈也体谅无法亲临送别父亲的亲友，写道：“如有不便亲临的朋友，我们心领了，谢谢你们的祝福。”
+
+新片上映：Violent Night 2
+
+Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
+
+最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲](https://www.8world.com/e-news/tay-yin-yin-3361336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
 ## [Chris Hemsworth险遭男子飞扑，对方是在狮城突袭Ariana Grande的惯犯！](https://www.8world.com/e-news/chris-hemsworth-3360996)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SfskDudR--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_chrishemsworth_01.jpg%3Fitok%3DWYEYfzTU&q=75)
@@ -1304,58 +1352,6 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 
 ---
-## [周益如挑战动作戏从零开始 获导演赞“真正的武打明星”](https://www.8world.com/movies-shows/zhou-yiru-takes-on-action-scenes-from-scratch-in-upcoming-drama-3360101)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Ys5EuGdZ--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--giT5ozXu--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DpUqvK1X6&q=75)
-
-从未接受过系统的武打训练，到被导演称赞为“真正的武打明星”，演员周益如在新剧《烟雨神游记》中迎来演艺生涯的一大挑战。为了诠释剧中角色，她不仅要克服动作戏的难度，还经历了长达9个月的拍摄过程。虽然过程充满挑战，但导演和前辈演员的鼓励，也让她逐渐建立自信。
-
-周益如日前来新参与亚洲电视论坛与市场（Asia TV Forum & Market，简称ATF），并接受vibes的访问。她在新剧《烟》中饰演“令狐羽”和“小白”，谈及角色与自己的相似之处，她认为两者都有纯真、善良的一面，也同样富有正义感：“我总会对一些人很有共情心，包括很希望世界和平、世界变得更好。”她坦言，这份对他人的同理心，让自己更容易理解角色。
-
-由于该剧采用单元故事的形式，每个故事都有不同的主题和内核。周益如透露，阅读剧本时，每个单元都让她有耳目一新的感觉。
-
-该剧拍摄历时9个月，剧组经历严寒与酷暑。周益如坦言漫长的拍摄过程让每个季节都在她脑海中留下深刻印象。
-
-谈及拍摄过程中最大的困难，周益如毫不犹豫地提到动作戏。她坦言过去没有接受过系统性的武打或吊威亚训练，仅有一点舞蹈基础，因此几乎每天都在面对新的挑战。虽然自己并不特别恐高，第一次被吊上半空时甚至感到兴奋，但真正开始拍摄后，才发现动作戏远比想象中困难。
-
-她回忆：“真的在上面只靠两根绳子吊着，你还需要完成很多需要核心发力的动作时，才会觉得动作戏也是另外一个门道。”经过不断练习，她的努力终于获得肯定。周益如开心分享，导演后来对她说“现在你是真正的武打明星了”，这句话让她深受鼓舞，也觉得自己的付出终于得到了回报。
-
-除了动作戏，担纲重要角色也曾让周益如感到压力。最初拿到剧本时，她曾担心自己无法胜任。但她后来告诉自己，既然导演和制作团队选择了她，必然是看见了她身上的闪光点。
-
-而在拍摄期间，她也经常向杨志刚及导演巨兴茂寻求意见，反复确认自己的表演是否合适。所幸前辈们总是不吝给予鼓励，让她逐渐放下顾虑，“到后面慢慢地，我觉得真的是让我自己更敢去释放自己”。
-
-至于与年轻演员合作，她认为同龄人看待世界的角度相近，讨论角色时也容易达成共识，因此默契往往自然形成。
-
-这次来到新加坡，也是周益如第2次到访狮城。她回忆小时候曾为了参加舞蹈比赛来到新加坡，对鱼尾狮公园和环球影城仍有印象，但其他记忆已逐渐模糊。
-
-再次到访，她最期待的不是安排满满的观光行程，而是来一场不做攻略，单纯用双脚探索这座花园城市，感受新加坡的独特魅力的city walk，“我感觉走到路上，每一处都是景点”。
-
-《烟雨神游记》预计2027年，iQIYI播出。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--e-JPoEvI--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_zhang-ruonan-atf_01_0.jpg%3Fitok%3DU7t2W08o&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vbCYl1eq--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_157%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_atf-mediacorp-coproduction-pitch_01.jpg%3Fitok%3DizfZ2HxZ&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uCeICASr--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F1000104653.jpg%3Fitok%3DdbFNlwb6&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--jTWOESKG--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_274%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F1000104574.jpg%3Fitok%3Dzs5l9Hs7&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[周益如挑战动作戏从零开始 获导演赞“真正的武打明星”](https://www.8world.com/movies-shows/zhou-yiru-takes-on-action-scenes-from-scratch-in-upcoming-drama-3360101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
 ## [BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://www.8world.com/travel/new-arts-space-bkk-3361286)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kn6SFoNE--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3DPQHi2SYO&q=75)
@@ -1519,6 +1515,8 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 ## [连AI都不想上班了？机器人便利店员工竟然跑路！](https://www.8world.com/omg/ai-work-strike-3361256)
 
 还在担心饭碗被AI抢走？人家连试用期都未必过得了！中国机器人公司智元机器人（AGIBOT）早前在上海一家便利店展开24小时打工挑战，派出6台精灵G2人形机器人担任试用期员工，负责迎宾、取货、补货、冲咖啡、收银、准备熟食及清洁等工作，吸引超过200万人在线观看直播，当起线上监工。为了测试机器人的应变能力，考官故意弄乱货架，甚至亲自充当人形路障。一番花式刁难竟惹来机器人吐槽“工作好难”，还回怼考官：“你胆子真是肥嘟嘟的！”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--v80Do2xR--%2Fc_crop%2Ch_720%2Cw_1280%2Cx_0%2Cy_75%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20260512_ent_tigerhuang.jpg%3Fitok%3DMzvObmHa&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--73lpL70d--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_ai-work-strike_01.jpg%3Fitok%3D8XJJ4I8v&q=75)
 
