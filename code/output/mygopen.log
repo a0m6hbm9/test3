@@ -515,3 +515,25 @@
 🗂️ 12-05 05:20:46 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
 ♻️ 12-05 05:20:46 │ HTTP 快取：條件式 revalidate 52 次（304 用返快取 body），直接命中 0 次
 🏁 12-05 05:20:46 │ 完成：50 篇文章，共用 20.6 秒
+🚀 12-05 05:26:57 │ MyGoPen 麥擱騙 轉載器啟動（最多 50 篇，逾時 25 秒）
+📡 12-05 05:26:57 │ sitemap index 內有 7 個子 sitemap
+📡 12-05 05:26:57 │ sitemap 共搵到 800 篇文章（用咗 2 個 sitemap 檔）
+✅ 12-05 05:26:57 │ 共取得 50 篇文章
+🧵 12-05 05:26:57 │ 單一 event loop 模式（GIL build 或文章量少）
+🖼️ 12-05 05:27:07 │ 圖片優化完成：共 156 張，156 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）
+💾 12-05 05:27:07 │ 已寫入 /home/runner/work/test3/test3/feeds/mygopen.xml（427012 bytes）
+💾 12-05 05:27:07 │ 已寫入 /home/runner/work/test3/test3/feeds/mygopen.md（358427 bytes）
+📊 12-05 05:27:07 │ 圖片 156 張：原始 64.07 MB → 最終 5.99 MB，總共慳咗 58.08 MB（90.7%）
+📊 12-05 05:27:07 │ q=75 : 152 張（97.44%）
+📊 12-05 05:27:07 │ q=70 : 1 張（0.64%）
+📊 12-05 05:27:07 │ q=65 : 1 張（0.64%）
+📊 12-05 05:27:07 │ q=55 : 1 張（0.64%）
+📊 12-05 05:27:07 │ q=15 : 1 張（0.64%）
+ℹ️ 12-05 05:27:07 │ 非預設品質（非 q=75）圖片：共 4 張
+   12-05 05:27:07 │ #1 【誤導】網傳移工在台產假補助5.4萬？台灣人一項都沒有？加總誤解描述！本國人補助 ─ q=65 ─ 98.4 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgcbsDMsZSSl-DyzqLknvVkkQUULId_RtmbR7bJaE8P-iRT77s5oPbRWUv0VuDWJwB3uUSQZH1pQIK4OeCrPBfRPZhJXN0WcijUeVMgnvUowa44VelLKiflg8YhThGN7roFmhyphenhyphentFaEXVw6ZqwmjksK8VEsfgpNbVhXvVay6jMa2kPl2fkEklM-GTSUE5uo%2Fs1600%2F%25E9%2599%2584%25E5%259C%2596_%25E6%2594%25BF%25E5%25BA%259C%25E5%2585%25A8%25E9%25A1%258D%25E6%2592%25A5%25E4%25BB%2598%25E8%25A3%259C%25E5%258A%25A9%25E7%259A%2584%25E5%25B0%258D%25E8%25B1%25A1%25E6%2598%25AF%25E9%259B%2587%25E4%25B8%25BB%25E4%25B8%25A6%25E4%25B8%258D%25E6%2598%25AF%25E7%25B5%25A6%25E5%258B%259E%25E5%25B7%25A5.png&q=65
+   12-05 05:27:07 │ #2 【錯誤】網傳外籍人士來台福利數不完？台灣人變次等公民？不實圖卡！多數福利有資格或 ─ q=55 ─ 97.0 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjLXDyglZUpN6qdPs1JRiHcpO93F7FRB5EPuwKKJd5_Us1uBSWiOUxi75q-5gWE-S5dd3SSFrWt3PETrzScf1hKRiWKA0OR54lAZ60jygHO9hb_M-Dr_FRzDQygDljJZUKv1QFHoiXr-7BMrg_p9OKnd0kknOJtKKBLsqLsGNbVuLIFn_WKDGAM1C6onD8%2Fs1600%2Fimage.jpeg&q=55
+   12-05 05:27:07 │ #3 【詐騙】收到Email自動續訂、定期購的電商平台通知？假客服騙加LINE！別急著 ─ q=70 ─ 96.7 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh_t9mm_6qKEoz03d7DhpXHpPy-pUNTo_NU1o7eYoDbDNuEZJp1drLWy96jKAcKbwrqMWySvASHT3Xai5yFv6iOKjz_FzRsCI1tjI3CBhq_boWlbbaKICAhwVa1Nk-2GriRqUq5JNA2dYwd144d9YUnPX_s-3tzHFAPTAFWdRmoVjSEYBWNPKQ0OWXaP64%2Fs1600%2FmessageImage_1794380689150-stamped.png&q=70
+   12-05 05:27:07 │ #4 【查證】沈伯洋學歷簡報自稱2006年律師高考榜首？誤植資訊！實為2004年台大法 ─ q=15 ─ 91.9 KB ─ https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjdIcHSs1pS2CsPsaYieiqgIomN6F7V8a2QaO_Y2MbLF0WOjThJA8682-VNG8n2V5P1qDof9Yw0p1LqIX5mnm71jN8kD8GPnhkaxdkaoz87QCzAh8ZzM9SSYdmIMz1A5gSZU2aS5lhxy3aqxsErUovXSOLtAZ9ELDYotkn2qOaT3ZMNMb3HsRBBLRc8nnM%2Fs1600%2Fimage.jpeg&q=15
+🗂️ 12-05 05:27:07 │ 狀態 DB 已更新：50 篇標記為已處理（失敗嘅留返下輪重試）
+♻️ 12-05 05:27:07 │ HTTP 快取：條件式 revalidate 51 次（304 用返快取 body），直接命中 0 次
+🏁 12-05 05:27:07 │ 完成：50 篇文章，共用 10.1 秒
