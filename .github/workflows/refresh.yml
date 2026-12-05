@@ -2,7 +2,7 @@ name: refresh
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "*/10 * * * *"
   workflow_dispatch:
   push:
     paths:
@@ -12,7 +12,7 @@ on:
 
 concurrency:
   group: rss-refresh
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -20,7 +20,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 70
     env:
       GITHUB_TOKEN: ${{ github.token }}
     steps:
@@ -93,6 +93,7 @@ jobs:
           fi
 
       - name: Refresh (single round)
+        timeout-minutes: 60
         env:
           GIT_AUTHOR_NAME: github-actions[bot]
           GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com

@@ -96,9 +96,10 @@ python code/<slug>.py          # 逐個跑
 
 ## GitHub Actions worker（`.github/workflows/refresh.yml`）
 
-- cron 每 6 小時觸發＋手動 `workflow_dispatch`＋`push` 觸發（只當 `code/**` 或 `refresh.yml` 有變更；排除 `code/output/**`，免得 worker 自己推快取／狀態 DB 又觸發自己變無限 loop）
-- `concurrency: rss-refresh` 保證全 repo 同一時間只有一個 worker 活著（新一輪會取消舊一輪）
-- `timeout-minutes: 120`（明設；worker 跑一輪就完結，唔會無限 loop）
+- cron 每 10 分鐘觸發＋手動 `workflow_dispatch`＋`push` 觸發（只當 `code/**` 或 `refresh.yml` 有變更；排除 `code/output/**`，免得 worker 自己推快取／狀態 DB 又觸發自己變無限 loop）
+- `concurrency: rss-refresh`（`cancel-in-progress: false`）保證全 repo 同一時間只有一個 worker 行緊；新觸發嘅會排隊（GitHub 最多留一個候補，再多會自動略過），所以唔會斬斷行到一半嗰輪
+- 三層 timeout 層層包住：worker 層 `timeout-minutes: 70`（wide）→ 成輪 step `timeout-minutes: 60`（中）→ 每個腳本 `timeout 600`（窄），邊層卡死都 kill 得返，一定唔會無限 loop
+
 - `GITHUB_TOKEN: ${{ github.token }}` 明設喺 job env（修復：舊版冇定義，令 push 次次 `Invalid username or token` 失敗，feeds 永遠冇更新）
 - 每個腳本 `timeout 600`；**每個腳本跑完即時 commit＋push**（唔係成輪最後先 commit），就算中途出事都已落嘅進度唔會流失；push 失敗會自動 `fetch`＋`reset --soft origin/main` 重新 commit 再試（最多 3 次）
 - sitemap mode 腳本如果 sitemap 抓唔到文（例如出口 IP 被目標站 Cloudflare 擋），會自動 fallback 用 RSS 攞文單（事實查核實驗室已實測生效）
