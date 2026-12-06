@@ -1,3 +1,19 @@
+## US Senate Democratic leader Schumer to retire in &#039;28
+
+US Senate Democratic leader Schumer to retire in '28
+
+2026-12-06 HKT 22:17
+
+![Chuck Schumer oversaw midterm election wins that delivered Democrats a 56-44 seat majority in the Senate. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880512_1_L_20261206221715.jpg&q=75)
+
+Chuck Schumer oversaw midterm election wins that delivered Democrats a 56-44 seat majority in the Senate. File photo: Reuters
+
+US Senate Democratic leader Chuck Schumer will not seek reelection in 2028, he told the New York Times in an interview published on Sunday. “It’s time to pass the torch,” Schumer said. Schumer has faced questions about whether he could win another term in New York, with some Democrats demanding a change at the top. Still, despite a push from some progressives to oust him from leadership, the US Senate Democrats chose him on Tuesday to be their majority leader beginning in January, as he fought off a challenge from the more progressive Democratic Senator Chris Van Hollen of Maryland. “I wanted to do it on my own terms,” he said in the interview. “I wanted to show that my colleagues supported me, period – and they did, overwhelmingly.” Schumer, a 76-year-old New York Democrat, oversaw midterm election wins that delivered Democrats a 56-44 seat majority in the Senate, but also raised party calls for a leadership change. While supporters pointed to Schumer's fundraising prowess, legislative experience and winning election strategy, backers of Van Hollen said they expected him to be more aggressive on legislation and to push progressive policies on healthcare costs and wages. After the US Senate Democrats' midterm election win, progressives responded to Schumer with a collective "thank you, next," arguing that he should now make way for a successor. Critics said Schumer's decades in Washington, his age, and his close ties to the party establishment make him ill-suited to lead a Senate Democratic caucus increasingly shaped by younger, anti-establishment lawmakers. "We write first to thank you," leaders of the Working Families Party, which backs like-minded Democratic candidates in elections, said in a November 13 letter to Schumer that called for a generational leadership change. In his interview with the New York Times, Schumer pointed to two numbers, the 38 votes he received to return as majority leader and the 56-seat majority Senate Democrats will hold next year, as providing an opportune moment to step aside from a position of strength. Schumer said he intended to use his remaining months to push his party’s economic initiatives. “America really needs lots of change,” he said. “And when I push it, I don’t want anyone to think I’m doing it for my reelection, whether as leader here or in New York.”
+
+> 原文出處：[US Senate Democratic leader Schumer to retire in &#039;28](https://news.rthk.hk/rthk/en/component/k2/1880512-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## HK rejects US joint statement on human rights
 
 HK rejects US joint statement on human rights
@@ -819,25 +835,3 @@ Children use a damaged suspension bridge to cross Trishuli River in Nuwakot dist
 Nepal has started handing over the remains of victims killed in an August flood disaster to their families following the first confirmed DNA matches, officials said on Friday. The August 26 flood, caused by the collapse of a mountain glacier on the China-Nepal border which experts say was fuelled by climate change, killed more than 4,000 people and left nearly 2,000 missing. "We have sent 13 body identification reports to relevant districts for handover to their relatives," said Dharam Raj Uprety, chief of Nepal's disaster authority. "The districts will take the process forward for handover." Hundreds of foreigners are among the dead and missing, but all 13 people identified through DNA testing so far are Nepalis. The Himalayan nation faces a huge task identifying victims of one of its worst natural disasters. Authorities recovered more than 1,400 bodies, but only 112 were initially identified and returned to their families, with DNA testing now helping identify the rest. At Nepal's two forensic laboratories in the capital Kathmandu, experts are analysing more than 3,300 DNA samples, taken from recovered bodies and their relatives. "It is a challenging process," said Mukul Pradhan, spokesman at the National Forensic Science Laboratory. "The pool of samples we are dealing with is very large, and the task of finding the match is not straightforward." Nepal has buried more than 1,200 bodies, carefully numbering and tagging them so they can be retrieved once a DNA match is made. Several countries sent forensic teams to help with the identification process. On Thursday Nepal declared as dead some 3,915 people previously listed as missing, taking the official death toll in the country to 4,027, with 1,370 unaccounted for. In China, the toll is 43 dead and 519 missing, according to state media. Among those declared dead in Nepal are 213 people from India, 85 from China, 69 from the United States, 54 each from Ukraine and Malaysia. There are also 33 dead from Australia, 32 from Britain, 27 from Canada and 11 from Russia, as well as nine citizens each from Singapore and South Korea – and several other nations. (Reuters)
 
 > 原文出處：[Nepal returns flood victims&#039; bodies after DNA matches](https://news.rthk.hk/rthk/en/component/k2/1880321-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Trio found guilty of murdering Abby Choi
-
-Abby Choi&#039;s ex-husband, his father and brother were on Friday found guilty of murdering the 28-year-old celebrity m...
-
-Trio found guilty of murdering Abby Choi
-
-2026-12-04 HKT 12:31
-
-![Abby Choi's former father-in-law and his two sons are convicted of murder. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880303_2_L_20261204133134.jpg&q=75)
-
-Abby Choi's former father-in-law and his two sons are convicted of murder. File photo: RTHK
-
-Abby Choi's ex-husband, his father and brother were on Friday found guilty of murdering the 28-year-old celebrity more than three years ago. The eight-member High Court jury, which had been deliberating since Thursday, found Choi's ex-husband Alex Kwong guilty in a 7-1 majority verdict. In the case of his father Kwong Kau and brother Anthony Kwong, the verdict was unanimous. Deputy High Court Judge Brian Keith sentenced the trio to life imprisonment. He said “this wasn't just murder, it was butchery,” stressing that Choi’s life was taken by at least two people she'd trusted. Keith pointed out parts of her body remain missing to this day. The judge also said the case has left four young children without a mother and shocked the entire city. Keith said the guilty verdicts established that Choi died as the result of a premeditated murder plot. He identified Kwong Kau as the mastermind, adding that he believed Alex Kwong was the one who carried out the killing and Anthony Kwong followed his father’s instructions and helped prepare to dismember Choi's body. The three defendants were also sentenced to prison terms ranging from three years and nine months to seven years each for preventing the lawful burial of Choi's body, to run concurrently with their life sentences. The trio had denied murdering Choi on February 21, 2023, at Lung Mei Village in Tai Po, though they earlier admitted preventing the lawful burial of her body. The judge extended his condolences to Choi’s family. He also thanked the jurors for their service and granted them a lifetime exemption from jury duty. _____________________________
-
-Last updated: 2026-12-04 HKT 15:41
-
-Edited by Edmond Fong
-
-> 原文出處：[Trio found guilty of murdering Abby Choi](https://news.rthk.hk/rthk/en/component/k2/1880303-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

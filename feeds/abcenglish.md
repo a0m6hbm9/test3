@@ -1,3 +1,13 @@
+## Top Democratic senator Chuck Schumer announces 2028 retirement
+
+*2026-12-06*
+
+The long-time senator says it's "time to pass the torch", less than a week after winning the majority leadership in the US Senate.
+
+> 原文出處：[Top Democratic senator Chuck Schumer announces 2028 retirement](https://www.abc.net.au/news/2026-12-07/us-senate-chuck-schumer-announces-2028-retirement/107468156)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Teenager rescued after losing jet ski key in waters off Rottnest Island
 
 *2026-12-06｜Briana Shepherd*
@@ -8,13 +18,13 @@ A 19-year-old stranded on a jet ski off Rottnest Island for about eight hours ye
 
 
 ---
-## Live: Piastri loses lead to teammate as McLaren make curious pit call
+## Live: Piastri loses lead on penultimate lap as Verstappen win season finale
 
 *2026-12-06｜Michael Doyle*
 
-Oscar Piastri has one last chance to end the year on a high at the season-finale Abu Dhabi Grand Prix. Follow live.
+Oscar Piastri has finished second in the Abu Dhabi Grand Prix, losing the lead to race-winner Max Verstappen on the penultimate lap. Follow live.
 
-> 原文出處：[Live: Piastri loses lead to teammate as McLaren make curious pit call](https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Piastri loses lead on penultimate lap as Verstappen win season finale](https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ An outback adventurer has rescued a young dingo trapped in a collapsed den in th
 After completing 37 of some of the toughest triathlons in the world, this 60-year-old is calling it a day
 
 > 原文出處：[Triathlete Mick Bray set to retire after 37 Ironman events](https://www.abc.net.au/news/2026-12-06/busselton-triathlete-mick-bray-retire-ironman/107463682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## WBBL final a thriller but sides declare pitch a fizzer
-
-*2026-12-05*
-
-Neither WBBL champions the Sydney Sixers nor the beaten Perth Scorchers are happy with the pitch after a low-scoring final at North Sydney Oval.
-
-> 原文出處：[WBBL final a thriller but sides declare pitch a fizzer](https://www.abc.net.au/news/2026-12-06/wbbl-final-a-thriller-but-sides-declare-pitch-a-fizzer/107467084)｜授權：版權屬澳洲廣播公司（ABC）及公眾

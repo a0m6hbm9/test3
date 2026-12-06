@@ -22,7 +22,7 @@
 
 網絡流傳的畫面顯示，梁傑財在車廂內受到多名青少年的滋擾，隨後發生肢體衝突。他逃離地鐵車廂後，被追到月台上毆打。
 
-![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
+![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 《紐約郵報》獲得的一段影片顯示，一名男子躺在月台的地上，而一名身穿紅衣的青少年跳起來猛踩他的頭部，後者已似乎沒有意識。
 
@@ -69,6 +69,8 @@
 政府並稱，一名士兵在槍戰中陣亡。巴基斯坦也指控長期對手印度資助攻擊背後的網絡；德里（Delhi）否認，稱此指控「毫無根據」。
 
 與巴基斯坦政府共同擁有該礦場的巴里克礦業公司（Barrick Mining Corporation）表示，四名員工與四名承包商遇害，已通知家屬。
+
+![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 該公司總裁馬克·希爾（Mark Hill）稱，公司正與巴基斯坦「不懈合作」，以確保所有剩餘人員的安全，雷科迪克所有作業已暫停。
 
@@ -123,8 +125,6 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 「一人樣指選擇獨自享受活動與體驗的人，包括用餐，」東京建築師岩佐宏明（Hiroaki Iwasa 音譯）向BBC解釋道。
 
 他設計了多家餐廳，平衡不同食客的需求，包括獨食者。
-
-![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 「這個詞反映了對個人生活方式與獨自消費受到廣泛的社會接納。」他說。
 
@@ -208,6 +208,8 @@ OpenAI與Anthropic表示，這些弱點存在於底層數學原理中，且一�
 
 這些機器將能比現有電腦更快、更複雜地運算，意味著它們有能力破解保護這些資訊的複雜數學。
 
+![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
+
 因此，NSA多年來一直建議組織轉用後量子密碼學（post-quantum cryptography）——專為抵禦量子電腦攻擊而設計的新加密方法。
 
 OpenAI與Anthropic表示，他們強烈支持該機構加速這一轉移的呼籲，並指出這些新標準並不具備他們所發現的弱點。
@@ -246,7 +248,7 @@ OpenAI與Anthropic表示，他們強烈支持該機構加速這一轉移的呼�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
+![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -340,7 +342,7 @@ OpenAI與Anthropic表示，他們強烈支持該機構加速這一轉移的呼�
 
 它在2000年被選為克萊數學研究所的千禧年獎問題（Millennium Prize Problems）之一，共七個該學科最棘手的問題——解決其中一個的人都有資格獲得100萬美元獎金。
 
-![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
+![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 在Anthropic工作的阿爾珀格對Claude在其突破中的角色一直很公開，他表示AI系統在研究過程中經常「超越」他，讓他「感到敬畏」。
 
@@ -401,6 +403,8 @@ OpenAI宣布，它可能已解決該問題，但這項宣布所引起的反應�
 ![BBC製圖：蔡天鳳案人物關係圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fc47d%2Flive%2F70195000-efa7-11f1-99b6-a35a62fa4264.png.webp&q=75)
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
+
+![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 
@@ -551,6 +555,8 @@ Nvidia（輝達；英偉達）執行長黃仁勳在美國國會聽證會上，�
 他在婚外情曝光後曾辭去執行長一職，但離任僅11天便恢復原職。
 
 黃仁勳承認婚外情，向議員表示他與她有過性關係，但否認向她透露敏感資訊，也否認知道她是中國間諜。
+
+![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 被問及是否相信與黃樂有關聯的公司Megaspeed曾向中國企業轉移晶片時，黃仁勳回答：「根據我們的調查，我們沒有發現證據顯示這些指控屬實。」
 
@@ -717,8 +723,6 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 根據當地傳媒報道，張雨軒向調查人員表示，他「想死，但……不想感受痛苦」，因此決定犯下一宗嚴重罪行。
 
 他向調查人員表示，自己特意選擇了一個沒有月台幕門的車站，並鎖定一名身高比自己矮的女性作為目標，因為她較不可能反抗。
-
-![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 據當地傳媒報道，他向調查人員表示：「換作任何一名女人都可以。」
 
@@ -937,8 +941,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 週二被問及中國這次太空武器測試時，美國總統特朗普表示，美方正在「關注」此事，並補充稱：「我們也在太空測試很多東西。」
 
 今年9月，美國首次公開承認曾測試太空武器。美國空軍部長（Secretary of the Air Force）特洛伊·梅因克（Troy Meink）當時表示，這種「軌道武器」（on-orbit weapon）是保護美軍部隊免受敵對行動威脅所必需的。
-
-![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 中國當時回應稱，應警惕在太空展開「軍備競賽」。
 
@@ -1434,7 +1436,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 遺屬的聲音能否被聽見？市民可否集體悼念？對於會否舉行官方悼念活動，政府一直未有明確表態。
 
-![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
+![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 至周年兩日前（周二），政務司司長陳國基表示，坊間已有悼念活動，政府不會舉辦官方活動，亦不會妨礙巿民參與合法悼念，又指留意網上有人呼籲藉機破壞，提醒市民小心選擇活動；若有破壞，政府會執法。
 
@@ -1858,8 +1860,6 @@ BBC中文訪問仍在營業的酒吧老闆時，一些店主提到「白紙」�
 
 2015年1月，他出任環境保護部黨組書記，次月接任部長，接替他的清華校長空缺由中央任命邱勇填補。 該次任命曾引起輿論爭議 。
 
-![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
-
 官方中共《人民日報》旗下雜誌《人民文摘》曾介紹，陳吉寧是一位水處理專家，曾先後介入過一些重大環境事件，包括2005年北京圓明園湖底防滲項目環評和2010年的 松花江化工原料污染 治理等。
 
 陳吉寧上任部長後兩天， 獨立記者柴靜的環保紀錄片《穹頂之下》問世 ，引起廣泛議論。陳吉寧稱自己看畢整部影片，並對柴靜表示敬佩，又稱「如果守法都做不到，何談環境保護」。
@@ -2069,8 +2069,6 @@ BBC中文解析台灣產業、政界與社會，如何重新審視這幾年來�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
-
-![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -3131,8 +3129,6 @@ NHS指出，生育追蹤應用程式——利用體溫等測量來追蹤易孕�
 撞擊威力之大，使碎片形成一條長約1萬公里（6200英里）的尾跡，地面和太空中的望遠鏡都觀測到了這一景象。
 
 迪莫弗斯直徑約150米（500英尺）。它之所以被選為撞擊目標，部分原因是它屬於一個雙小行星系統，環繞着另一顆直徑約730米（2400英尺）、名為迪迪莫斯（Didymos）的較大小行星運行。
-
-![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 這次撞擊證明，人類有能力改變較小那顆小行星的運行軌道。
 

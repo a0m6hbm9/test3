@@ -1,14 +1,62 @@
+## 国际动漫展角色扮演者各显创意 花数月打造喜爱角色
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zjNWFjTF--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_9.51.14_pm.jpeg%3Fitok%3DxZQuLMEG&q=75)
+
+由九人组成的团队也选择以漫威角色为主题进行角色扮演。（图：黄韵霓）
+
+新加坡国际动漫展今天（6日）来到最后一天，不少角色扮演爱好者精心打扮，化身自己喜爱的动漫、漫画和游戏角色现身。
+
+对他们来说，角色扮演不只是穿上服装，更是表达对角色的喜爱，以及与其他同好交流的机会。
+
+漫威角色也吸引不少角色扮演爱好者。其中，一名父亲和两名儿子分别扮演美国队长（猎鹰）、金刚狼和奇异博士，三套服装总共花费约800元。
+
+父亲表示，他们也自行改装部分配件，包括调整面具，让孩子更容易眨眼睛，并运用3D打印技术制作配件。两名孩子也非常开心，能够和其他角色扮演爱好者聚在一起，感受现场的热闹气氛。
+
+另一组由九人组成的团队也选择以漫威角色为主题。他们分享，服装制作所需的时间因复杂程度而异。
+
+其中，扮演毁灭博士（Doctor Doom）的成员，从头到尾亲自制作服装，并运用3D打印技术打造部分配件，整个过程耗时将近两年。至于其他队员的小型道具，则可能需要几天到几个月不等的时间才能完成。
+
+除了电影人物，一些角色扮演爱好者也选择扮演漫画人物，包括漫画《烙印勇士》（Berserk）中的格斯（Guts）和卡思嘉（Casca）。
+
+他们说，漫画中角色面对困难时坚持不放弃的精神，让他们产生共鸣，也教会他们如何面对生活中的挑战。
+
+为了还原角色造型，角色扮演者早在一年前就开始构思，前后花了六个多月亲手制作服装。由于现成服装不符合自己的身形，他们决定自行量尺寸和制作，过程中也不断修改和调整。
+
+此外，另一名扮演者则选择扮演游戏《崩坏：星穹铁道》中的飞霄将军。她说，自己因为喜欢角色的造型，也喜欢狐狸，因此决定扮演这个人物。她一年半前购买这套服装，花费约150元。
+
+![一名父亲和两名儿子分别扮演美国队长（猎鹰）、金刚狼和奇异博士。（图：黄韵霓）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--94A9hqY---%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_9.51.13_pm.jpeg%3Fitok%3DarmCvNgl&q=75)
+
+![一组年轻人分别扮演《鬼灭之刃》中的炼狱杏寿郎、锖兔和富冈义勇。（图：黄韵霓）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--QW7iwQCh--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_9.51.15_pm.jpeg%3Fitok%3DCV0JGLtO&q=75)
+
+![两人扮演漫画《烙印勇士》（Berserk）中的格斯（Guts）和卡思嘉（Casca）。（图：黄韵霓）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Z0ca_RB1--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_9.51.15_pm_1.jpeg%3Fitok%3DiYPod0-J&q=75)
+
+![另一名扮演者则选择扮演游戏《崩坏：星穹铁道》中的飞霄将军。（图：黄韵霓）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--N5xDBHDJ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_9.51.16_pm.jpeg%3Fitok%3Di-ImxTa2&q=75)
+
+![角色扮演爱好者精心打扮，化身自己喜爱的动漫、漫画和游戏角色现身。（图：黄韵霓）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yiU3TTt0--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_9.51.14_pm_1.jpeg%3Fitok%3DVHmw8AGa&q=75)
+
+![角色扮演爱好者精心打扮，化身自己喜爱的动漫、漫画和游戏角色现身。（图：黄韵霓）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--TQLYxbor--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_9.51.12_pm.jpeg%3Fitok%3DIn92-reg&q=75)
+
+准备整套造型需要投入不少时间。一组年轻人分别扮演《鬼灭之刃》中的炼狱杏寿郎、锖兔和富冈义勇。其中一人说，光是化妆就需要两到三个小时，而从挑选假发、隐形眼镜到搭配服装，也需要花上几个月时间规划和测试。他们透露，其中一套造型就花了约150元。
+
+另一组角色扮演者则说，亲手制作服装的材料费估计约300到400元。他们表示，虽然单项材料的费用不高，但累积起来也是一笔开销。
+
+无论是花费数月制作服装，还是精心挑选配件，角色扮演者都通过不同方式呈现喜爱的角色，也让动漫展增添更多看点。
+
+> 原文出處：[国际动漫展角色扮演者各显创意 花数月打造喜爱角色](https://www.8world.com/singapore/comic-con-cosplay-3362191)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 我国与南方共同市场贸易额五年翻倍 盼深化区域经贸关系
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Vx9-uT0G--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fdesign_untitled_10.png%3Fitok%3DYoT8JStd&q=75)
 
 人力部兼能源及贸工部政务部长符策翔前天（4日）在乌拉圭首都蒙得维的亚（Montevideo）出席南方共同市场峰会。（图：Facebook/符策翔）
 
-我国与南方共同市场（MERCOSUR）的贸易额过去五年增长超过一倍，去年达119亿元。随着我国明年出任亚细安轮值主席国，南方共同市场与东南亚有望进一步深化贸易和投资关系。 能源、贸易及工业部今天（6日）发文告说，人力部兼能源及贸工部政务部长符策翔前天（4日）在乌拉圭首都蒙得维的亚（Montevideo)出席南方共同市场峰会。 符策翔在峰会上强调，在全球不确定性加剧之际，南方共同市场—新加坡自由贸易协定（MCSFTA）对加强我国与南方共同市场的贸易关系尤为重要。 符策翔也指出，随着我国明年担任亚细安轮值主席国，南方共同市场与东南亚有机会进一步加强经济联系，尤其是在贸易和投资方面。
+我国与南方共同市场（MERCOSUR）的贸易额过去五年增长超过一倍，去年达119亿元。随着我国明年出任亚细安轮值主席国，南方共同市场与东南亚有望进一步深化贸易和投资关系。 能源、贸易及工业部今天（6日）发文告说，人力部兼能源及贸工部政务部长符策翔前天（4日）在乌拉圭首都蒙得维的亚（Montevideo）出席南方共同市场峰会。 符策翔在峰会上强调，在全球不确定性加剧之际，南方共同市场—新加坡自由贸易协定（MCSFTA）对加强我国与南方共同市场的贸易关系尤为重要。 符策翔也指出，随着我国明年担任亚细安轮值主席国，南方共同市场与东南亚有机会进一步加强经济联系，尤其是在贸易和投资方面。
 
 符策翔说，这份自由贸易协定是我国与南方共同市场乃至整个拉丁美洲地区建立经济伙伴关系的重要里程碑。 他说：“我们希望在这个基础上，鼓励企业充分利用这份协定、建立新的伙伴关系，并在彼此的市场开拓商机。” 符策翔是本月2日至5日到巴西和乌拉圭进行正式访问。 他在峰会期间会见南方共同市场成员国、其他拉丁美洲国家及与会经济体的政府代表，探讨加强双边经济关系，以及深化区域合作的机会。 他也在巴西圣保罗（São Paulo）和乌拉圭蒙得维的亚同商界代表交流，探讨我国与当地企业之间的商机，并鼓励更多企业善用自由贸易协定。
 
-南方共同市场是由阿根廷、巴西、巴拉圭和乌拉圭发起成立的区域经济组织，旨在促进区域贸易与经济一体化。我国在2023年12月与这四个创始成员国签署自由贸易协定，这也是南方共同市场首次与东南亚国家签署自贸协定。 根据协定，南方共同市场将在15年内逐步取消约96%产品的进口关税，其中约25%的产品可立即享有免关税待遇。协定也有助提高投资环境的透明度，并促进粮食安全、数码化及中小企业发展等领域的合作。
+南方共同市场是由阿根廷、巴西、巴拉圭和乌拉圭发起成立的区域经济组织，旨在促进区域贸易与经济一体化。 我国在2023年12月与这四个创始成员国签署自由贸易协定 ，这也是南方共同市场首次与东南亚国家签署自贸协定。 根据协定，南方共同市场将在15年内逐步取消约96%产品的进口关税，其中约25%的产品可立即享有免关税待遇。协定也有助提高投资环境的透明度，并促进粮食安全、数码化及中小企业发展等领域的合作。
 
 ![黄循财总理会晤巴西总统 盼深化双边合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Y6bOFnHw--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F15%2F20261115_pm_wong_brazil.jpg%3Fitok%3DqmBQFMoX&q=75)
 
@@ -18,7 +66,7 @@
 
 ![傅海燕结束巴拉圭访问 两国加强政府与企业合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ExVoGt9R--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F04%2F20%2F20260420_grace_fu_paraguay_2.jpg%3Fitok%3DhHimEy_0&q=75)
 
-> 原文出處：[我国与南方共同市场贸易额五年翻倍 盼深化区域经贸关系](https://www.8world.com/singapore/sg-mercosur-trade-grew-five-times-over-last-five-years-latin-america-3362146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[我国与南方共同市场贸易额五年翻倍 盼深化区域经贸关系](https://www.8world.com/singapore/sg-mercosur-trade-doubles-over-last-five-years-latin-america-3362146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -77,10 +125,6 @@
 
 ---
 ## 钟点家政服务需求持续增加 参与计划公司五年增近三倍
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9zeYbOrV--%2Fc_crop%2Ch_899%2Cw_1599%2Cx_1%2Cy_247%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_18.49.23.jpeg%3Fitok%3DMprZmFkF&q=75)
-
-清洁公司J & S Management在2023年8月加入家政服务计划。（图：洪宝玲）
 
 人力部的家政服务计划（Household Services Scheme）成为永久性计划五年来，参与公司从2021年的约80家，增加到今年10月的309家，增幅近三倍。人力部指出，这些公司所服务的家庭数量也有所增加。
 
@@ -142,10 +186,6 @@ The police said the accident involved a car and was believed to have been caused
 ---
 ## 华助会明年财政赤字料扩大至900万元 每月捐款额将调高
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Mlts2VtO--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_cdac_event.jpg%3Fitok%3DP_9knsYa&q=75)
-
-华助会一年一度的“准备上学咯！”活动今年迈入第23个年头，并回到华助会总部举行，约1000户受惠家庭到场参加活动。
-
 华社自助理事会明年将拨出5283万元，加强对低收入家庭和孩童童的援助，也会降低申请补习计划和助学金的家庭收入门槛。 随着援助工作不断扩大，华助会明年的财政赤字预料增加两倍至900万元。华助会董事会主席王乙康透露，理事会计划调高华族社群对华助会的每月捐款额，但最低收入群体的捐款额预计维持不变。 华助会今天（6日）举行一年一度的“准备上学咯！”活动。迈入第23个年头的这项活动今年回到华助会总部举行，约1000户受惠家庭到场参与活动。 社会政策统筹部长兼保健卫生部长、华助会董事会主席王乙康也到场同受惠家庭交流。
 
 王乙康接受媒体访问时指出，华助会今年的财政预算为4400万元，明年预计将增至近5300万元，财政赤字也预计将从今年的300万元扩大到明年的900万元。 他说，随着援助工作和需要帮助的人越来越多，华助会面临的财政压力也越来越大，相信其他自助团体也面对同样的挑战。 华助会已向慈善机构寻求资助，虽然取得一些进展，但仍不足以填补赤字。此外，不少慈善机构只对指定课程或项目拨款，因此华助会在动用这些资金时也受到一定限制。 王乙康指出，调高华族社群对华助会的每月捐款额在所难免，但华助会将谨慎制定调整方案。 “最低收入的家庭，我们希望不要有任何调整。现在他们每个月捐五角钱，不要去改变它，继续五角钱。收入比较高的可能增加五角或一块钱，收入最高的可能就每个月多出几块钱吧。” 王乙康也呼吁华社继续支持华助会，不要退出每月自动扣款的捐款计划，让华助会能够帮助更多弱势群体。
@@ -162,47 +202,7 @@ The police said the accident involved a car and was believed to have been caused
 
 
 ---
-## 新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军
-
-新加坡国际马拉松赛今天（6日）落下帷幕。我国长跑名将苏睿勇拿下男子组冠军，勇夺七连冠，并赢得3万元冠军奖金。
-
-女子组的桂冠则被卫冕冠军施文丽收入囊中。这也是她连续第四次赢得这个项目的冠军。
-
-专业组方面，埃塞俄比亚选手阿莱穆和白罗斯选手马祖罗纳克分别获得男女组冠军。
-
-Singapore Marathon ends with Soh Rui Yong and Shi Wenli winning men's and women's titles
-
-The Singapore Marathon concluded today (Dec 6). Singapore distance-running star Soh Rui Yong won the men's title, claimed a seventh straight victory and took home the S$30,000 winner's prize.
-
-Defending champion Rachel See retained the women's crown, making it her fourth consecutive title in the event.
-
-In the open category, Ethiopia's Dechasa Alemu and Belarus' Volha Mazuronak won the men's and women's titles respectively.
-
-新加坡国际马拉松赛（Singapore International Marathon）今天（6日）落下帷幕。
-
-我国长跑名将苏睿勇拿下男子组冠军，勇夺七连冠。
-
-苏睿勇的夺冠成绩是2小时3分33秒。他赢得了3万元的冠军奖金。这个金额也是上一届赛事冠军奖金的三倍。
-
-女子组的桂冠，则被卫冕冠军施文丽收入囊中。她以3小时1分58秒的成绩第一个冲过重点线。
-
-这不但是她连续第四次赢得这个项目的冠军，也是她职业生涯第六次赢得这个项目的冠军。
-
-专业组方面，埃塞俄比亚选手阿莱穆（Dechasa Alemu）和白罗斯选手马祖罗纳克（Volha Mazuronak）则分别获得男女组的冠军。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Mebiffb---%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Frachel_see_byd_singapore_intl_marathon_day_3.jpg%3Fitok%3DmxP7fzcA&q=75)
-
-女子组的桂冠被卫冕冠军施文丽收入囊中，连续第四次赢得这个项目的冠军，也是职业生涯第六次赢得这个项目的冠军。（图：比亚迪新加坡国际马拉松）
-
-Singapore International Marathon
-
-> 原文出處：[新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军](https://www.8world.com/singapore/singapore-international-marathon-soh-rui-yong-rachel-see-national-champions-3361931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 我国与阿曼互派常驻大使 提升两国外交代表层级
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--72wTU7kf--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Ftharman_in_oman.jpg%3Fitok%3DearBSa0P&q=75)
 
 我国和阿曼将互派常驻大使，进一步提升双边外交代表层级。正在阿曼进行国事访问的尚达曼总统表示，首次在阿曼委任常驻大使，体现了我国致力于加强双边伙伴关系，以及深化在海湾地区立足点的决心。 首次对阿曼展开国事访问的尚达曼总统抵达马斯喀特后，受到了阿曼苏丹海赛姆的热烈欢迎。 两位领导人重申，两国之间长久以来的友好关系，并就包括中东局势在内的区域和国际课题交换意见。 他们还见证了双方交换《数码经济合作路线图》以及多项合作备忘录的签署，涉及的领域涵盖海运与港口、贸易发展以及经济特区等。 新加坡公共事务对外合作局长官维文说：“我认为最大的机遇无疑是在经济特区领域。新加坡企业将有很多机会参与其中，包括经济特区的管理，协助实现相关运作流程数码化，甚至加快进出口业务的办理速度。” 两位领导人还强调，维护国际水域航行自由的重要性。他们对亚细安与海湾合作委员会，日益密切的关系表示欢迎，并希望双方能在贸易、投资和互联互通等领域进一步深化合作。 尚达曼总统也感谢阿曼在今年早些时候，中东地区航空交通受阻时，为我国公民返回新加坡提供协助，同时肯定阿曼在促进区域对话，缓和紧张局势方面所发挥的作用。
 
@@ -211,10 +211,6 @@ Singapore International Marathon
 
 ---
 ## 男子将行动电源投入瓶罐回收机致损坏 警方介入调查
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9No9q8Mr--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fdesign_untitled_6.png%3Fitok%3D33duoEEX&q=75)
-
-男子疑似将行动电源投入饮料瓶罐回收机，卡坏瓶罐压缩机。（图：SGrecycle）
 
 一名男子将一个行动电源投入饮料瓶罐回收机，导致机器内的压缩机卡住并损坏。回收机业者已报警，警方也已确认男子身份，调查仍在进行。 国家环境局（NEA）和饮料瓶罐退费制有限公司（BCRS Ltd）今天（6日）发布联合文告指出，事件发生在本月1日，地点是武吉巴督中第228座组屋底层的一台饮料瓶罐回收机。 闭路电视画面显示，一名男子在投入一个符合回收条件的饮料瓶罐后，再将一个行动电源投入回收机，导致机器内的压缩机卡住并损坏。 回收机营运商SGRecycle已在事发隔天（2日）向警方报案。 根据刑事法典，蓄意破坏罪一旦成立，可被判监最长两年、罚款，或两者兼施。
 
@@ -225,10 +221,6 @@ Singapore International Marathon
 
 ---
 ## 主人出国宠物不必“住酒店” 上门照护需求火热
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--F2nGD9s7--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fgrab_20261206_155307_1634.jpg%3Fitok%3DCROIm5OK&q=75)
-
-宠物保姆黎慧颂的职责包括为狗狗烹煮餐食。（视频截图）
 
 主人出国度假，宠物未必也要“住酒店”。受访业者观察到，越来越多宠物主人选择让毛孩留在熟悉的家中，聘请宠物保姆上门照顾。有业者估计，今年的上门照护需求同比增加约五成，另有业者的预约已排满至明年3月，部分顾客甚至提前一年预订。
 
@@ -393,8 +385,6 @@ Photos circulating online showed a large hole smashed through the flat unit's br
 ## 以军击毙哈马斯军事部门负责人 哈马斯发言人证实死讯
 
 以色列军方表示，在夜间对卡萨地带发动的袭击中，击毙巴勒斯坦武装组织哈马斯军事部门负责人斯贝赫。《路透社》报道，以色列总理内坦亚胡和国防部长发表联合声明说，斯贝赫（Nafez Sbeih）曾参与针对以色列平民和士兵的袭击。以色列将继续向哈马斯所有领导人追究责任。哈马斯发言人随后在社交媒体平台X发文，证实这名领导人的死讯。当地居民和医护人员表示，袭击共造成六人死亡，其中包括两名儿童。针对包括两名儿童在内的其他人员在袭击中丧命的报道，以色列军方发言人通过简讯回应说，以军已采取措施，尽可能减少对平民造成的伤害。自去年10月在美国斡旋下达成停火协议以来，以色列几乎每天都对卡萨地带发动袭击。以色列称，袭击目标是曾参与袭击以色列平民和士兵，或对驻扎在卡萨地带的士兵构成威胁的哈马斯武装人员。卡萨卫生部门官员说，自去年10月停火协议生效以来，卡萨已有超过1700名巴勒斯坦人丧命。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Hwuqs-_G--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_202329.png%3Fitok%3D7BhPC91H&q=75)
 
 以色列军方称，夜间空袭卡萨地带，击毙哈马斯军事部门负责人斯贝赫。
 
@@ -623,6 +613,44 @@ Cindy事后在社交媒体发文，质疑航空公司究竟依据什么标准挑
 研究人员建议，韩国善用越南现有制造业基础，扩大在晶片设计、材料、零部件、设备及成熟制程生产等领域的合作，同时分散生产、采购和出口市场，降低对少数市场的依赖。
 
 > 原文出處：[越南成韩国第三大晶片出口市场 占逾14%](https://www.8world.com/world/vietnam-takes-over-14-of-south-koreas-chip-exports-3361886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军
+
+新加坡国际马拉松赛今天（6日）落下帷幕。我国长跑名将苏睿勇拿下男子组冠军，勇夺七连冠，并赢得3万元冠军奖金。
+
+女子组的桂冠则被卫冕冠军施文丽收入囊中。这也是她连续第四次赢得这个项目的冠军。
+
+专业组方面，埃塞俄比亚选手阿莱穆和白罗斯选手马祖罗纳克分别获得男女组冠军。
+
+Singapore Marathon ends with Soh Rui Yong and Shi Wenli winning men's and women's titles
+
+The Singapore Marathon concluded today (Dec 6). Singapore distance-running star Soh Rui Yong won the men's title, claimed a seventh straight victory and took home the S$30,000 winner's prize.
+
+Defending champion Rachel See retained the women's crown, making it her fourth consecutive title in the event.
+
+In the open category, Ethiopia's Dechasa Alemu and Belarus' Volha Mazuronak won the men's and women's titles respectively.
+
+新加坡国际马拉松赛（Singapore International Marathon）今天（6日）落下帷幕。
+
+我国长跑名将苏睿勇拿下男子组冠军，勇夺七连冠。
+
+苏睿勇的夺冠成绩是2小时3分33秒。他赢得了3万元的冠军奖金。这个金额也是上一届赛事冠军奖金的三倍。
+
+女子组的桂冠，则被卫冕冠军施文丽收入囊中。她以3小时1分58秒的成绩第一个冲过重点线。
+
+这不但是她连续第四次赢得这个项目的冠军，也是她职业生涯第六次赢得这个项目的冠军。
+
+专业组方面，埃塞俄比亚选手阿莱穆（Dechasa Alemu）和白罗斯选手马祖罗纳克（Volha Mazuronak）则分别获得男女组的冠军。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Mebiffb---%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Frachel_see_byd_singapore_intl_marathon_day_3.jpg%3Fitok%3DmxP7fzcA&q=75)
+
+女子组的桂冠被卫冕冠军施文丽收入囊中，连续第四次赢得这个项目的冠军，也是职业生涯第六次赢得这个项目的冠军。（图：比亚迪新加坡国际马拉松）
+
+Singapore International Marathon
+
+> 原文出處：[新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军](https://www.8world.com/sports/singapore-international-marathon-soh-rui-yong-rachel-see-national-champions-3361931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -871,24 +899,6 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 国际米兰在16强赛中，以1比0小胜热那亚，成功打进复赛。
 
 > 原文出處：[意杯：国际米兰1比0胜热那亚](https://www.8world.com/sports/coppa-italia-3357166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 德国杯：霍尔斯坦基尔5比2力挫科隆
-
-德国杯足球赛消息：霍尔斯坦基尔在16强赛中，以5比2力挫科隆，成功打进复赛。斯图加特以2比1，淘汰德累斯顿迪纳摩。拜仁慕尼黑以6比1，轻取柏林赫塔，轻松过关。门兴格拉德巴赫以1比2，输给达姆施塔特，无缘八强。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kJaqoh0T--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F2026-12-01t185505z_1874973946_up1emc11gjs2q_rtrmadp_3_soccer-germany-ksv-koe.jpg%3Fitok%3DOx1X_GKL&q=75)
-
-霍尔斯坦基尔队在主场迎战科隆队，球员卡斯珀·戴维森（Kasper Davidsen）主罚点球，攻入球队第五球。（图：路透社）
-
-霍尔斯坦基尔在16强赛中，以5比2力挫科隆，成功打进复赛。
-
-拜仁慕尼黑以6比1，轻取柏林赫塔，轻松过关。
-
-门兴格拉德巴赫以1比2，输给达姆施塔特，无缘八强。
-
-> 原文出處：[德国杯：霍尔斯坦基尔5比2力挫科隆](https://www.8world.com/sports/dfb-pokal-3357136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
