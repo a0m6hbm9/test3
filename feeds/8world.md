@@ -6,6 +6,32 @@
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-03 23:45 UTC
 
+## 陈振声玩GTA梗 带网民探访我国空军驻美分遣队
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--pbSwfG44--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_08.52.47.jpeg%3Fitok%3DZ1ZO9ZKy&q=75)
+
+国防部长陈振声以近期大热电玩游戏《侠盗猎车手》（Grand Theft Auto，简称GTA）为灵感，带网民走访我国空军人员驻扎的美国空军基地。（视频截图：Instagram/陈振声）
+
+此GTA非彼GTA！国防部长陈振声以近期大热电玩游戏《侠盗猎车手》（Grand Theft Auto，简称GTA）为灵感，带网民走访我国空军人员驻扎的美国空军基地，别出心裁的视频获网民好评。
+
+陈振声日前在社交媒体发布视频，将这趟行程称为“Grand Tour – Airbase”，带网民一同走访美国亚利桑那州卢克空军基地，与我国空军“和平卡文”第二阶段分遣队（Peace Carvin II）会面。
+
+陈振声在视频中化身游戏角色完成多个任务，包括与空军部队人员交谈，参观F-16战斗机以及同“和平卡文”第二阶段分遣队成员合影。
+
+部长在帖文中幽默提到，虽然没有见到电玩游戏《侠盗猎车手6》中的角色杰森（Jason）和露西娅（Lucia），但更令他高兴的是，能够同驻扎海外的我国空军人员及其家属叙旧。
+
+他说，得知他们即使身处地球另一端，依然秉持着新加坡精神，令他感到欣慰。
+
+“除了飞行和训练，真正让我国海外分遣队与众不同的，是在那里服役的人员。”
+
+部长在帖文中感谢分遣队成员及其家属，也感谢美方给予的支持。
+
+以电玩游戏为灵感制作的视频受到不少网民喜爱，大赞视频极具创意，有网民同样玩起“GTA”梗，期待部长在下一集视频中展示如何获得游戏中的“爱心恋爱等级”。
+
+> 原文出處：[陈振声玩GTA梗 带网民探访我国空军驻美分遣队](https://www.8world.com/singapore/chan-chun-sing-grand-theft-auto-spin-grand-tour-airbase-peace-carvin-ii-3361536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
 ## 海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6vM9A_Xd--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_news_roastgoosetakeoff.png%3Fitok%3DFFqWlYUG&q=75)
@@ -325,14 +351,6 @@ Low指出，主办人不能单凭自己认识所有玩家，就把来自不同�
 律师强调，玩家不能单凭一句“不知道”，就认定自己可以免于法律责任。最终仍须根据具体情况，判断玩家是否知道，或是否理应察觉有关活动涉及非法赌博。
 
 > 原文出處：[在家打麻将赌钱合法吗？专家：收费或找陌生人凑脚恐触法](https://www.8world.com/singapore/cna-explains-when-does-mahjong-or-other-social-gambling-become-illegal-3361306)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 金文泰自然步道开放 陈圣辉：须发挥创意将大自然融入城市环境
-
-全长约两公里的金文泰自然步道今天（5日）正式开放。国家发展部兼外交部政务部长陈圣辉表示，在土地资源有限的情况下，我国必须发挥创意，设法将大自然融入城市环境。 连接金文泰路、铁道走廊和乌鲁班丹公园连道的金文泰自然步道，为公众提供一个能亲近大自然的新休闲去处。步道之前是由社区参与规划建设。 国家公园局自然保护处副处长林玮玲说：“居民和社区一直与我们携手提升这里的自然栖息地，沿途中也种植了本地原生的树木。” 国家发展部兼外交部政务部长陈圣辉出席金文泰自然步道的推介仪式时表示，在本地，保护绿地并非理所当然，而是经过深思熟虑后作出的抉择。 他说：“我们未必会对每一项发展计划或每一个决定都持有相同的看法，但我们可以相互聆听，体谅彼此所面对的限制，同时肯定大家持续携手取得的进展。因此让我们保持沟通渠道畅通，给予彼此一些信任。” 国家公园局今天（5日）也在Facebook发文表示，随着这条步道竣工，规划中全长18公里的休闲绿化网络，已有约14公里向公众开放。整个网络最终将连接铁道走廊和裕廊湖花园。
-
-> 原文出處：[金文泰自然步道开放 陈圣辉：须发挥创意将大自然融入城市环境](https://www.8world.com/singapore/clementi-nature-trail-3361191)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1206,6 +1224,100 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 
 ---
+## 喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bsYEpuO--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
+
+![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H60YxtOX--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_01.jpg%3Fitok%3DGNqehOH9&q=75)
+
+![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HYkj0bVG--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_08.jpg%3Fitok%3DUZxcgmwt&q=75)
+
+![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wtkRZpuN--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_09.jpg%3Fitok%3DNuPo21IV&q=75)
+
+抹茶控又有新去处！主打沉浸式抹茶体验的全新咖啡馆Watcha Matcha，在新加坡市中心Stanley Street开业。从过滤水质、现场研磨茶叶，到闻香、筛粉、打茶，每一个制作步骤都在你的眼前完成，喝抹茶也变得很有仪式感。
+
+店内采用茶道级（Ceremonial Grade）抹茶，你可以通过闻香，认识来自日本、韩国和中国3个不同产地的抹茶，探索自己喜欢的风味。
+
+![玻璃过滤水柱。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--mKnLJPwv--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_05.jpg%3Fitok%3DMosPmcG-&q=75)
+
+![石磨实验室。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1-OGgC2T--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_06.jpg%3Fitok%3DEK2EKaHS&q=75)
+
+![闻香区。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--feu-BENq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_07.jpg%3Fitok%3DBNY8BJg3&q=75)
+
+店内设有玻璃过滤水柱，让水经过3层过滤介质，带出抹茶的清甜与鲜味。
+
+另一大看点是Stone Mill Lab（石磨实验室），店家自行研磨茶叶，顾客可以亲眼看着石磨缓缓转动，茶叶变成鲜绿色的细腻粉末。
+
+这里提供来自日本（宇治、鹿儿岛、静冈县）、韩国（宝城郡、济州岛、河东）和中国（贵州、河北、浙江）的抹茶，单从闻香就能感受到细微差别。个人觉得中国抹茶的香气最浓重，日本抹茶偏清香，韩国抹茶则介于两者之间。
+
+当天试喝纯抹茶（Core Matcha，$7）时选了产地韩国的，原以为不加奶的纯抹茶会带有明显苦涩味，没想到喝起来非常顺口，苦味不明显，即使不是资深抹茶控，接受度应该也很高。
+
+Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典抹茶，还有坚果、水果等创意风味，也会搭配适合的抹茶产地制作。
+
+![纯抹茶（左）、黑芝麻抹茶。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aegRoMEL--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_02.jpg%3Fitok%3D6mnFg3TO&q=75)
+
+![草莓抹茶云朵（左）、芒果抹茶拿铁。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--qfi6qQls--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_03.jpg%3Fitok%3D9pp6Dr3J&q=75)
+
+最惊喜的是黑芝麻抹茶（Black Sesame，$9）。黑芝麻香气明显，却完全不抢韩国抹茶的风头，两者融合得恰到好处，谁也没有盖过谁，是这次试喝的私心第一名！
+
+芒果抹茶拿铁（Mango Latte，$12）表现也不错，芒果果香自然，配上中国抹茶带来不一样的风味。
+
+最上镜的则是草莓抹茶云朵（Strawberry Cloud，$12），粉嫩草莓色配上抹茶绿，光看就很讨喜，顶部的抹茶奶油也相当浓郁。
+
+当然也有抹茶风味甜品，Crackissant（$9）可以理解为外皮更加酥脆的可颂，里面挤满浓郁的抹茶奶油，酥脆外皮与绵滑内馅形成鲜明对比，一口咬下去大满足。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--QYQ-KOoA--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_04.jpg%3Fitok%3DkSL121Kb&q=75)
+
+店内装潢以抹茶绿、拉丝金属和混凝土为设计主调，开放式吧台让筛粉、打茶、倒茶的过程一览无遗，光是看着一杯抹茶慢慢完成，就颇为疗愈。
+
+地点： 15 & 16 Stanley Street, Singapore 068734 营业时间： 10am-6pm
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验](https://www.8world.com/food/watcha-matcha-3359481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 2个细节引发粉丝猜测，Taylor Swift要当妈妈了？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9HgCQCd9--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_taylor-swift-travis-kelce_01.jpg%3Fitok%3DsQ4K99N3&q=75)
+
+（综合讯）美国流行天后Taylor Swift近日现身球场，为老公Travis Kelce所属的堪萨斯城酋长队（Kansas City Chiefs）加油，没想到2个小细节竟意外掀起怀孕传闻！不少粉丝发现，她近期的穿搭与以往有所不同，纷纷猜测她是否即将迎来人生新阶段。
+
+Taylor Swift早前现身加州SoFi体育场，观看堪萨斯城酋长队对垒洛杉矶公羊队的赛事，并与女星Dakota Johnson及饶舌歌手MGK一同观赛。
+
+当天她身穿宽松毛衣，与过去较为合身的穿搭风格不同，意外成为网友讨论的焦点。有粉丝在X平台留言：“这不像她平常合身的穿衣风格。她是不是在遮孕肚？”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--qc1TbLGh--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_taylor-swift-travis-kelce_02.jpeg%3Fitok%3D9SoxoJka&q=75)
+
+除了穿搭，也有网友注意到Taylor Swift当天似乎拿着一罐水，而非酒精饮料，加上她近期多次以宽松服装亮相，让怀孕猜测持续发酵。
+
+不过，这些都只是网友根据她的穿搭及饮食习惯作出的推测，并没有任何实质证据。
+
+36岁的Taylor Swift与37岁的Travis Kelce今年7月3日举行婚礼。Taylor Swift早在2012年接受访问时，也曾透露希望未来至少拥有4个孩子。如今怀孕传闻再度掀起讨论，但截至目前，夫妻俩尚未公开宣布任何怀孕喜讯。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[2个细节引发粉丝猜测，Taylor Swift要当妈妈了？](https://www.8world.com/e-news/taylor-swift-travis-kelce-3361526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
 ## 晒超声波照分享喜悦，关楚耀要当爸爸了！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9zGFU83x--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_kelvinkwan.jpg%3Fitok%3D0jg9oLQ8&q=75)
@@ -1507,93 +1619,3 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[停工8年传来好消息，张宇正在规划个人巡演](https://www.8world.com/music/phil-chang-3361181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 屡遭追问爱子被淋奶油一事，郑嘉颖当场黑脸拒绝回应！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--dQIzUUeJ--%2Fc_crop%2Ch_1305%2Cw_2320%2Cx_339%2Cy_101%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_kevincheng_01.png%3Fitok%3DFbyl4GFn&q=75)
-
-（综合讯）陈凯琳早前带着3名儿子到戏院看电影，期间6岁次子突然遭一名女观众以奶油淋头，她事后也报警处理。郑嘉颖日前出席公开活动时，接受媒体访问，被问及警方调查进展及儿子的近况，原本面带笑容的他随即收起笑容，神情转为严肃，期间更数度打断记者提问，显得不耐烦。
-
-面对记者关心警方的调查进度，他表示：“没错，警方目前正在处理，所以我也不方便透露太多，暂时就是这样。”
-
-被问及案件至今仍未有人被捕，会否感到无奈时，郑嘉颖回应：“你不知道而已，你不知道的。不过，我们只是不方便透露太多，总之就是不方便说太多。”
-
-其后，记者再关心他得知儿子遭淋奶油时是否感到心痛，以及事件有没有令孩子留下阴影，他的神情逐渐转为不耐烦，多次打断提问，并反复强调：“不方便说太多。”
-
-当记者追问小朋友有没有因此不开心，以及事件是否已告一段落时，他仍回应：“已经说了3次，不方便说太多。”、“真的不方便说太多。”
-
-当另一家媒体再度尝试追问看电影一事时，郑嘉颖反问：“为什么还在问？我已经说了不知道多少次了！是的，这件事不方便透露太多。”
-
-至于日后若案件有进一步消息，会否向外界交代，郑嘉颖表示一切交由太太陈凯琳决定，“这要看我太太，由她决定，这件事不是我作主。”
-
-至于夫妻私下会否商讨事件的处理方式，他则表示两人自然会沟通，只是相关内容不会对外公开，“我们当然会商量，只不过不会公开跟大家谈这些事……有些家事就是家事。”
-
-面对记者转换提问方式，询问他会否采取较强硬的处理手段，或选择花更多时间陪伴家人时，郑嘉颖仍不愿多谈，直接表明：“这件事我不会再回应了，无论你换甚么方式提问，我的答案都一样。”
-
-当记者进一步问及他日后会否抽时间陪儿子看电影时，郑嘉颖冷笑一声嘲讽道“你还来啊？你也真有趣。” 记者随即解释，只是想了解一家人会否借此享受亲子时光，他则回应：“总之看电影我们自有安排，心中有数。”
-
-至于两人近期被发现没有佩戴婚戒，引起外界揣测，郑嘉颖则看得相当淡然，直言自己平日也没有戴婚戒，戒指一直妥善收好。
-
-“其实我觉得这并不重要，我自己也没有戴婚戒，戒指都放在安全的地方。大家知道我们已经结婚就足够了，这些并不重要。”
-
-![27岁嫁郑嘉颖太早了？陈凯琳笑劝女生迟婚享受拍拖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--IpFAuf7s--%2Fc_crop%2Ch_810%2Cw_1440%2Cx_0%2Cy_462%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F05%2F20261105_ent_gracechan.jpg%3Fitok%3DTPhaEGyI&q=75)
-
-![黄智贤迎59岁生日，郑嘉颖如约替好友庆生](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WJDp5gZ2--%2Fc_crop%2Ch_606%2Cw_1079%2Cx_1%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F21%2F20261021_ent_ben-wong-kevin-cheng_01_0.jpg%3Fitok%3DcP2uY0WJ&q=75)
-
-![“铁马家族”提早庆中秋，郑嘉颖仍缺席聚会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WYQmCMCH--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F15%2F20260915_ent_kevincheng.jpg%3Fitok%3DgSF_6_r1&q=75)
-
-![为父亲王羽平反，王馨平亲揭和旧爱郑嘉颖分手真相](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Qi_SXTWW--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F08%2F23%2F20260823_ent_linda_wong_kevin_cheng_01.jpg%3Fitok%3DlEdzJ0jW&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[屡遭追问爱子被淋奶油一事，郑嘉颖当场黑脸拒绝回应！](https://www.8world.com/e-news/kevin-cheng-3361171)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 节目表（12月7日至12月13日）
-
-Signal: Part 2悬疑神剧“Signal”正式推出第2季，李帝勋、金憓秀、赵震雄3大主演原班回归，金牌编剧金银姬也再度操刀。故事延续首季留下的悬念，过去与现在的刑警再次透过神秘无线电联手查案，这回更将深挖政商勾结与公权力腐败的黑幕。12月7日，星期一，HBO Max上线。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ecwDi7TE--%2Fc_crop%2Ch_1151%2Cw_2046%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tvhighlights_01.jpeg%3Fitok%3DxT7Exd7v&q=75)
-
-悬疑神剧“Signal”正式推出第2季，李帝勋、金憓秀、赵震雄3大主演原班回归，金牌编剧金银姬也再度操刀。故事延续首季留下的悬念，过去与现在的刑警再次透过神秘无线电联手查案，这回更将深挖政商勾结与公权力腐败的黑幕。
-
-12月7日，星期一，HBO Max上线。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--d7oeQcyF--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tvhighlights_03.jpg%3Fitok%3DglDjB-8v&q=75)
-
-韩国年代剧“Tantara”由宋慧乔与孔刘首度合作演出，以细腻的笔触记录了现代商业娱乐产业跨越数十年的崛起与变迁。该剧名源自韩语词汇“ddanddara”，这一词汇在历史上曾带有轻蔑意味，常被用于指代艺人、音乐人或巡回表演者，但在当今流行文化中已演变得更为随性。作为探讨“奢华腕表”般精致演艺圈生态的作品，它通过独特的视角引发观众共鸣。
-
-剧情跟随一群在战后工业化进程中，于首尔社会环境中寻找生存与发展契机的角色。随着拍摄工作于2026年初圆满落幕，这部历史叙事剧深入剖析了人才管理、唱片制作、舞台表演及独立创业如何构建起韩国20世纪娱乐文化的基石。这部剧如同精准的奢华腕表，巧妙地将时代变迁与个人命运融合在一起。
-
-12月11日，星期五，Netflix上线。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hSV9NZ9y--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tvhighlights_02.jpg%3Fitok%3D09b7xnt_&q=75)
-
-微短剧“The Inheritance”由Rurusama、黄豪 、陈锦宏、 郑斌辉 及许美珍登主演。剧情讲述21岁的Han Ji-eun（Rurusama饰）在韩国生活了10年，应祖父的要求返回新加坡，没想到迎接她的竟是祖父的葬礼。她更意外继承了自己一直抗拒的林氏家族商业帝国的控股权。
-
-当祖父的鬼魂现身，恳求她挽救家族声誉，Ji-eun与青梅竹马 Ziming（黄豪饰）逐渐卷入一场错综复杂的家族谜团。随着尘封多年的秘密逐一浮出水面，她对家族的一切认知也面临颠覆。
-
-“The Inheritance”融合家族恩怨、悬疑及超自然元素，探讨财富背后的代价、家族传承的重担，以及那些终究无法被掩埋的秘密。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[节目表（12月7日至12月13日）](https://www.8world.com/movies-shows/tv-highlights-3361101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public

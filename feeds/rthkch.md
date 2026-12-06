@@ -4,7 +4,7 @@
 - 授權條款：版權屬香港電台（RTHK）所有 and the public
 - 轉載條件：香港電台係香港特區政府全資資助嘅公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 00:56 UTC
+- 最新文章時間：2026-12-06 01:04 UTC
 
 ## 市民乘開篷巴士特別班次率先體驗6號幹線
 
