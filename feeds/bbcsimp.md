@@ -1,11 +1,67 @@
-# BBC News 中文（简体）
+# BBC News 中文（简体）（轉載彙整）
 
 - 官方網站：https://www.bbc.com/zhongwen/simp
-- 授權條款：版权属英国广播公司（BBC）及公眾
+- 授權條款：版权属英国广播公司（BBC） and the public
 - 轉載條件：BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。
 - 公帑資助聲明：BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 02:18 UTC
+- 最新文章時間：2026-12-06 04:21 UTC
 
+## 巴基斯坦攻擊：8人死亡，其中3人為外國人
+
+*2026-12-06*
+
+位於巴基斯坦俾路支省（Balochistan）的礦區遭到攻擊，死者包含外國人，另有數十人被劫持為人質。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F512xn%2Fp0prqhbk.jpg.webp&q=75)
+
+巴基斯坦政府表示，在該國俾路支省（Balochistan）一處礦場發生的武裝分子攻擊中，三名外籍人士與五名巴基斯坦人遇害。
+
+巴基斯坦外交部指出，死者包括一名澳洲人與兩名南非人，但尚未公布完整身份。官員並稱，另有多人被挾持為人質，14人在攻擊中受傷。
+
+政府表示，在人質營救行動中，七名攻擊者被擊斃。
+
+俾路支解放陣線（Balochistan Liberation Front, BLF）宣稱對這起攻擊負責，目標是雷科迪克（Reko Diq）銅礦項目，並稱已挾持46名人質，其中兩名為南非人、兩名為澳洲人。
+
+巴基斯坦西部地區長期面臨分離主義暴力，俾路支解放陣線等武裝團體尋求獨立。政府補充，攻擊者在拍攝「宣傳影片」後，「冷血且倉促地」殺害了這些人。
+
+巴基斯坦政府表示，在營救行動中，已疏散該礦場超過1000名員工。這處礦場位於全球最大未開發銅金礦之一。
+
+政府並稱，一名士兵在槍戰中陣亡。巴基斯坦也指控長期對手印度資助攻擊背後的網絡；德里（Delhi）否認，稱此指控「毫無根據」。
+
+與巴基斯坦政府共同擁有該礦場的巴里克礦業公司（Barrick Mining Corporation）表示，四名員工與四名承包商遇害，已通知家屬。
+
+該公司總裁馬克·希爾（Mark Hill）稱，公司正與巴基斯坦「不懈合作」，以確保所有剩餘人員的安全，雷科迪克所有作業已暫停。
+
+![在沙山前的建築工地旁，可以看到兩輛大型工程車輛。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F76ff%2Flive%2Fe20020f0-f082-11f1-9b2c-21ae2dafa001.png.webp&q=75)
+
+圖像來源， Barrick Mining Corporation
+
+稍早澳洲確認，該項目約30名被挾持礦工中，「至少兩名」為澳洲公民。
+
+澳洲外長黃英賢（Penny Wong）表示，巴基斯坦政府已確認，「另有若干受攻擊影響的澳洲人現已安全」。南非駐伊斯蘭堡（Islamabad）高級專員公署也告訴BBC，相信至少兩名南非人被帶走。
+
+澳洲總理安東尼·阿爾巴尼斯（Anthony Albanese）週日發表聲明譴責攻擊。他在X上發文：「我們的心與在巴基斯坦雷科迪克礦場遇害的澳洲人的家人與朋友同在。」
+
+雷科迪克位於省會奎達（Quetta）以西約310英里（500公里），靠近巴基斯坦與伊朗、阿富汗邊界。地方官員最初稱，該地區最大武裝分離團體俾路支解放軍（Balochistan Liberation Army, BLA）為幕後主使。
+
+該團體在巴基斯坦及包括英國、美國在內的西方國家被列為恐怖組織。俾路支解放軍與其他叛亂團體已進行數十年叛亂，多次發動致命攻擊，常以警察局、鐵路線與高速公路為目標。
+
+根據「武裝分子圖譜項目」（Mapping Militants Project），俾路支解放軍與俾路支解放陣線常協調攻擊，但目前尚無跡象顯示此次雷科迪克攻擊有此協調。
+
+此文包含X提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。  您可能在給予許可前希望閲讀X 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
+
+俾路支解放陣線發布影片，看似顯示一群人質被關押。俾路支解放陣線發言人稱，該團體戰士在使用炸藥炸毀入口大門後進入礦場。
+
+事實上，俾路支長期面臨資源被大規模開採的問題，這成為叛亂與動盪的主要催化劑。當地人（特別是俾路支人）指責中央政府允許開採並從俾路支資源中獲利，卻忽視該地區自身發展。
+
+對此，巴基斯坦政府表示，像雷科迪克礦場這樣的攻擊，「直接違背俾路支人民尋求和平、機會、投資與發展的願望」。
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+> 原文出處：[巴基斯坦攻擊：8人死亡，其中3人為外國人](https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
+
+
+---
 ## 調查：越來越多非洲年輕人欲赴中國留學就業
 
 *2026-12-05*
@@ -94,7 +150,7 @@
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[調查：越來越多非洲年輕人欲赴中國留學就業](https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[調查：越來越多非洲年輕人欲赴中國留學就業](https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -150,7 +206,7 @@ OpenAI宣布，它可能已解決該問題，但這項宣布所引起的反應�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？](https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？](https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -230,37 +286,7 @@ OpenAI宣布，它可能已解決該問題，但這項宣布所引起的反應�
 
 法官指，只要在考慮環境證供後，如肯定各被告有合謀，即使沒有直接證據，亦可裁定三人謀殺罪成；如信納鄺球或鄺港智其中一人因受到挑釁，因而失控殺人，則可裁定誤殺罪成。
 
-> 原文出處：[香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生](https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
-
-
----
-## 黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴
-
-*2026-12-04*
-
-黃之鋒上月因「勾結外國勢力危害國家安全」罪被判囚10年，現已就刑期提出上訴。
-
-![香港民主派活動人士黃之鋒2019年9月11日在德國柏林出席記者會。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F406d%2Flive%2F55a619e0-efa4-11f1-b120-bf9a001014d4.jpg.webp&q=75)
-
-圖像來源， Carsten Koall/Getty Images
-
-香港民主派活動人士黃之鋒早前承認一項《香港國安法》下的「串謀勾結外國勢力危害國家安全」罪，11月於香港高等法院被判囚10年。該法院網站顯示，黃之鋒已就刑期提出上訴，目前暫未排期聆訊。
-
-這是繼壹傳媒創辦人黎智英後，第二宗在香港被起訴「勾結外國勢力」罪的案件，也是黃之鋒第二宗涉及《香港國安法》的案件。
-
-黃之鋒自2020年起已就包括47人案在內的不同案件入獄，至今已超過六年，原本有望在2027年1月刑滿出獄。
-
-現年30歲的黃之鋒，預料須服刑到2036年，出獄時或已年屆40歲。
-
-控罪稱，黃之鋒被控在2020年7月1日至11月23日期間，在香港與羅冠聰及其他身份不詳的人一同串謀，請求外國或者境外機構、組織、人員，制裁、封鎖香港特區或中國，或者採取其他敵對行動。
-
-根據《香港國安法》，量刑分為兩級，「勾結」罪可囚3年以上至10年以下，「罪行重大」者可判囚10年以上至無期徒刑。
-
-主審法官譚耀豪上月判刑時指，黃之鋒當時所犯的罪行屬「罪行重大」，認為黃之鋒與羅冠聰在本案與黎智英相似，均站在最前線、屬於主謀，情節嚴重。
-
-法官以13年監禁作為量刑起點，但由於黃之鋒認罪答辯及求情，將量刑起點下調三年，判處監禁10年刑期。該刑期中有2個月2日與「47人案」尚餘刑期同期執行。
-
-> 原文出處：[黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴](https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生](https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -306,7 +332,37 @@ OpenAI宣布，它可能已解決該問題，但這項宣布所引起的反應�
 
 我們使用了人工智慧協助翻譯這篇文章，它的原文是英文。在發佈之前，BBC記者檢查了翻譯的內容。
 
-> 原文出處：[中國提新規 擬限制人類與機器人建立情感關係](https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[中國提新規 擬限制人類與機器人建立情感關係](https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
+
+
+---
+## 黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴
+
+*2026-12-04*
+
+黃之鋒上月因「勾結外國勢力危害國家安全」罪被判囚10年，現已就刑期提出上訴。
+
+![香港民主派活動人士黃之鋒2019年9月11日在德國柏林出席記者會。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F406d%2Flive%2F55a619e0-efa4-11f1-b120-bf9a001014d4.jpg.webp&q=75)
+
+圖像來源， Carsten Koall/Getty Images
+
+香港民主派活動人士黃之鋒早前承認一項《香港國安法》下的「串謀勾結外國勢力危害國家安全」罪，11月於香港高等法院被判囚10年。該法院網站顯示，黃之鋒已就刑期提出上訴，目前暫未排期聆訊。
+
+這是繼壹傳媒創辦人黎智英後，第二宗在香港被起訴「勾結外國勢力」罪的案件，也是黃之鋒第二宗涉及《香港國安法》的案件。
+
+黃之鋒自2020年起已就包括47人案在內的不同案件入獄，至今已超過六年，原本有望在2027年1月刑滿出獄。
+
+現年30歲的黃之鋒，預料須服刑到2036年，出獄時或已年屆40歲。
+
+控罪稱，黃之鋒被控在2020年7月1日至11月23日期間，在香港與羅冠聰及其他身份不詳的人一同串謀，請求外國或者境外機構、組織、人員，制裁、封鎖香港特區或中國，或者採取其他敵對行動。
+
+根據《香港國安法》，量刑分為兩級，「勾結」罪可囚3年以上至10年以下，「罪行重大」者可判囚10年以上至無期徒刑。
+
+主審法官譚耀豪上月判刑時指，黃之鋒當時所犯的罪行屬「罪行重大」，認為黃之鋒與羅冠聰在本案與黎智英相似，均站在最前線、屬於主謀，情節嚴重。
+
+法官以13年監禁作為量刑起點，但由於黃之鋒認罪答辯及求情，將量刑起點下調三年，判處監禁10年刑期。該刑期中有2個月2日與「47人案」尚餘刑期同期執行。
+
+> 原文出處：[黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴](https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -392,7 +448,7 @@ Nvidia（輝達；英偉達）執行長黃仁勳在美國國會聽證會上，�
 
 他們同意，如果盧特尼克不在原定的12月17日出席，將對他發出傳票。
 
-> 原文出處：[黃仁勳在聽證會承認「晶片被走私到中國」](https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[黃仁勳在聽證會承認「晶片被走私到中國」](https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -510,7 +566,7 @@ SpaceX表示，希望在明年發射Starmind計劃的首顆衛星。根據美國
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[在太空建造AI數據中心：更環保的方案還是高風險的實驗？](https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[在太空建造AI數據中心：更環保的方案還是高風險的實驗？](https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -592,7 +648,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高](https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高](https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -640,7 +696,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。
 
-> 原文出處：[中國男子將一位日本女子推落東京鐵軌，將被控謀殺](https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[中國男子將一位日本女子推落東京鐵軌，將被控謀殺](https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -714,7 +770,7 @@ BBC科技記者柔伊·克萊因曼（Zoe Kleinman）說：沒有人是不可取
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭](https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭](https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -798,7 +854,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治](https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治](https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -842,129 +898,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 此前獲聯合國教科文組織認可的飲食文化還包括地中海飲食和日本和食（Washoku）。
 
-> 原文出處：[中餐獲聯合國教科文組織非物質文化遺產地位](https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
-
-
----
-## 股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富
-
-*2026-12-02*
-
-這位被譽為「奧馬哈聖賢」的美國慈善家敦促其他億萬富翁捐出他們的大部分財富。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F512xn%2Fp0pqylbd.jpg.webp&q=75)
-
-美國億萬富翁、商業巨頭與慈善家華倫·巴菲特（Warren Buffett）去世，享壽96歲。他常被形容為全球最偉大的賺錢高手。
-
-他確實是有史以來最成功的投資人之一，也是世界上最富有的人之一。
-
-他出生於1930年，很早就開始投資，11歲就買下第一張股票，13歲提交第一份稅表。此後他從未回頭。
-
-根據《富比士》的數據，他在2026年退休時身價達1446億美元（1080億英鎊）。
-
-巴菲特以家鄉內布拉斯加州奧馬哈（Omaha）為基地，圍繞其公司伯克希爾·哈撒韋（Berkshire Hathaway）建立了龐大的商業帝國。
-
-該公司於12月2日表示，巴菲特「今天以96歲高齡安詳離世」。
-
-「我們代表伯克希爾董事會及其領導團隊，向整個巴菲特家族、以及世界各地華倫的許多朋友與同事，以及他啟發與接觸過的數百萬人，致上最深切的同情，」公司在聲明中寫道。
-
-![美國總統歐巴馬（左）將總統自由勳章戴在華倫巴菲特的脖子上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F2056%2Flive%2Fa85d3de0-ede6-11f1-8f7f-9f802976b4bc.jpg.webp&q=75)
-
-巴菲特發展出自己的經營方式，專注於長期投資、「價值投資」，並避開快速買賣股票——他稱之為「投機」。
-
-「他人處理事務越不謹慎，我們自己就越必須更加謹慎，」他在2017年致伯克希爾·哈撒韋股東的年度信中寫道。他挑選長期市場贏家的能力傳奇般聞名，為他贏得「奧馬哈先知」（the Sage of Omaha）的綽號，其投資選擇始終受到密切關注。
-
-與金融界其他較激進的玩家不同，他不相信敵意收購，即公司試圖在未經目標公司董事會支持的情況下直接買下股東。
-
-他也對有時給予華爾街過度關注持懷疑態度。「認為那些搬動資金的人是受偏愛的階級，在我看來離我們應該所在的地方相當遙遠，」他在2009年告訴BBC。
-
-2006年，他承諾逐步捐出99%的財富，四年後與朋友比爾·蓋茲（Bill Gates）共同發起「捐贈誓言」（Giving Pledge），要求其他億萬富翁同意將一半財富捐給慈善事業。
-
-![華倫巴菲特穿著深色夾克，繫著領帶，坐在麥克風前彈奏尤克里裡，周圍還有其他樂手。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F7540%2Flive%2F7f3a3500-ede9-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
-
-巴菲特每年出售部分股票以履行承諾。例如2019年，他捐出36億美元給慈善事業，其中大部分給了比爾與梅琳達·蓋茲基金會。
-
-在「捐贈誓言」網站的聲明中，巴菲特解釋了他的理由。
-
-「以美元衡量，這項承諾很大。但從比較意義上來說，許多人每天都給予他人更多。數百萬人定期向教堂、學校和其他組織捐款，從而放棄了原本會惠及自己家庭的資金使用。
-
-「然而，我能做的是，拿出一堆伯克希爾·哈撒韋股票……當轉換成現金時，可以支配廣泛的資源——並承諾將它們用來惠及那些因抽籤運氣而在人生中拿到短籤的人。」
-
-2026年7月，巴菲特停止向蓋茲基金會捐贈股票，並開始將捐款分配給由他家族經營的慈善組織。
-
-早在1960年代初，巴菲特接管了一家失敗的紡織公司伯克希爾·哈撒韋，並在多年間將其轉變為全球最大的企業集團與控股公司之一。
-
-在他退休時，該公司市值約為1.07兆（萬億）美元（約7990億英鎊）。
-
-退休時，它在貨運鐵路、主要保險公司、房地產、報紙與公用事業方面持有重要持股——投資包括蘋果、美國銀行、飲料製造商可口可樂、金融服務公司富國銀行以及食品巨頭卡夫亨氏（Kraft Heinz）等公司。
-
-在投資生涯的最後幾年，巴菲特改變了投資策略，開始直接收購一些公司。
-
-伯克希爾·哈撒韋收購了美國汽車保險公司蓋可（Geico）、服裝製造商水果織機（Fruit of the Loom）、電池製造商金霸王（Duracell），以及北方電網（Northern Powergrid）的子公司，這些子公司在英國服務約390萬客戶。
-
-![華倫·巴菲特與阿諾德·史瓦辛格、珍妮佛·洛佩茲和瑪麗亞·施萊弗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fedff%2Flive%2F6757e620-edea-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
-
-該公司及其子公司在全球僱用超過36.7萬人。巴菲特領導它超過六十年，積累了龐大財富，使他成為《財富》500強公司中最年長的執行長。
-
-這位商人並非沒有批評者，他們指責伯克希爾·哈撒韋有時扮演金融掠食者角色，並大量投資於經濟中的污染產業。
-
-但早期投資人的平均年回報率約為每年20%，相比之下，美國最大公司的基準指數標準普爾500（S&P 500）為10%。
-
-儘管擁有龐大財富，巴菲特生活節儉。他一直住在1958年以3.1萬美元（約合今日36萬美元）買下的奧馬哈同一棟房子裡。與全球許多超級富豪不同，他對在世界各地擁有住宅沒有興趣。他說：「如果我想成為住房主管或類似的人，我可以把它當作職業來做，但我不想管理10棟房子，我真的也不想讓別人為我做這件事，我不知道為什麼我會更快樂。」
-
-在汽車方面，他也同樣謹慎。他的女兒蘇珊（Susan）告訴BBC，他經常購買被冰雹損壞的車輛，從而以較便宜的價格取得，並盡可能長期駕駛。
-
-巴菲特常常似乎違反投資的基本規則之一：分散投資，確保不要把所有錢都放在單一公司。
-
-但早在1980年代，伯克希爾·哈撒韋就是這樣做的。在判斷可口可樂股票是便宜貨後，巴菲特與他的公司買下了大量可口可樂股票，將伯克希爾·哈撒韋三分之一的資產投入這家飲料製造商。
-
-解釋他的理由時，他後來稱：「我堅持我所了解的。如果有人擁有50檔股票，他們能像喜歡排名第一的那檔一樣喜歡排名第50的嗎？他們能同樣了解它嗎？我不認為如此。」
-
-![2015 年 9 月 27 日，伯克希爾哈撒韋公司董事長兼首席執行官沃倫·巴菲特在佛羅裡達州邁阿密花園市的太陽生活體育場觀看邁阿密海豚隊與布法羅比爾隊之間的 NFL 比賽前的熱身。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F999c%2Flive%2Fcc49dad0-1dd0-11ef-80aa-699d54c46324.jpg.webp&q=75)
-
-巴菲特也能在其他領域的企業家身上認出商業頭腦，例如現在嘻哈界第一位億萬富翁的Jay-Z。
-
-他在2010年告訴《富比士》：「Jay在比我永遠能教的更大的教室裡教學。對一個成長中的年輕人來說，他是值得學習的人。」
-
-2025年4月，當時94歲的他在奧馬哈的年度股東大會上表示，他將把伯克希爾·哈撒韋執行長的職位交給格雷格·阿貝爾（Greg Abel）。
-
-一年後，他把公司董事長職位交給兒子霍華德（Howard），人稱「Howie」。巴菲特仍擔任榮譽董事長並保留董事會席位，但這標誌著美國資本主義偉大故事之一的結束。
-
-在六十年間，他轉變了一家麻薩諸塞州的紡織公司，並創造了一家規模足以與股市科技巨頭匹敵的控股公司。
-
-「買股票就像買房子一樣，了解並喜歡它，以至於即使沒有任何市場，你也願意擁有它。」他曾這樣建議。
-
-巴菲特將被銘記為一個拒絕炫耀財富、儘管取得巨大成功仍保持謙遜的人。
-
-「很多人唱歌比我好得多，」他總是說，「我只是比大多數人更會賺錢。」
-
-傑弗里·羅戈（Geoffrey Rogow）BBC Studios執行編輯
-
-巴菲特（Warren Buffett）曾打電話給我，請求幫忙。
-
-那是2020年底，他希望我當時的雇主《華爾街日報》寫一篇報導。
-
-因為他的公司伯克希爾·哈撒韋（Berkshire Hathaway）即將任命美國主要鐵路公司的第一位女性執行長，他希望我報導這件事。
-
-他的請求顯而易見，這是一篇值得報導的新聞。即使是有史以來最著名的投資人要求我們做這件事，也沒有差別。
-
-這就是新聞。但我還是順著他的請求，問他為什麼這件事重要？
-
-接下來的20分鐘，他說明經營鐵路的複雜細節：州立法、老男孩網絡、遠程信息處理、技術、監管，以及其他數十個因素。
-
-他把這些枯燥的主題講得引人入勝。我我記得那次，當他正在解釋鐵路道岔（switches）如何運作時，我女兒正跟我要更多花生醬吐司。我立刻回了她一句「對不起喔孩子，但世界上最富有的人正在向我解釋鐵路系統。」
-
-因此，當巴菲特去世的在週二消息傳出時，我立即回想起這次談話。
-
-我的思緒沒有回到他在奧馬哈伯克希爾年度會議上的年度聚會，那是資本家的伍德斯托克。也沒有想到他對蓋可（Geico）等保險公司，以及蘋果（Apple）等公司的驚人押注。
-
-因為，儘管他作為投資人的本事非凡——而他在這方面確實出色——但作為「解釋者」的能力才是無與倫比的。
-
-這位投資者理解並處理一切。然後以一種方式翻譯這些資訊，讓你不僅聽懂，還比你想像中更在意。
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-> 原文出處：[股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富](https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[中餐獲聯合國教科文組織非物質文化遺產地位](https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -976,7 +910,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 輝達（英偉達）執行長黃仁勳因與涉嫌為中國間諜的黃樂交往一事後，首次出席美國參議院公開聽證會。他向國會表示，自己不認為黃樂是間諜，也「從未向她提供任何敏感或機密資訊」。
 
-> 原文出處：[美國國會議員如何拷問黃仁勳？](https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[美國國會議員如何拷問黃仁勳？](https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -992,7 +926,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 這場峰會究竟只是一次象徵性的合照機會，還是三人正計劃重新塑造當今的世界秩序？BBC俄羅斯編輯史蒂夫·羅森伯格跟隨普京來到深圳，向普京提出了這個問題，並記錄下這段旅程。
 
-> 原文出處：[BBC記者如何跟隨普京報導中美俄峰會](https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[BBC記者如何跟隨普京報導中美俄峰會](https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -1012,7 +946,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 國台辦在11月29日表示，「無論島內政治格局怎麼變化」，都阻擋不了祖國「必然統一的歷史大勢」，並稱兩岸同胞對維護台海和平穩定有共同期盼。台灣陸委會則呼籲中共務實面對選舉結果，尊重台灣民主體制及人民選擇。
 
-> 原文出處：[台灣「九合一」選舉落幕 誰才是真贏家？](https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[台灣「九合一」選舉落幕 誰才是真贏家？](https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -1030,7 +964,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 六都之中，以台中的開票結果最令外界意外，國民黨的江啟臣未能成功從現任市長盧秀燕手中接棒，由民進黨的何欣純當選。這次選舉重塑了藍綠執政版圖，更牽動2028年總統大選與兩岸關係的政治走向。
 
-> 原文出處：[台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長](https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長](https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -1052,7 +986,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 過去一年，遺屬在等一份調查報告，在排期申請法律援助，在學習如何向年幼的孩子解釋死亡。大火後11個月，香港政府公布獨立委員會調查報告點名四個部門有缺失，特首率官員鞠躬道歉，局長引咎辭職，數十人被捕或起訴。但對許多家庭來說，他們仍在傷痛中等待漫長的司法程序，部分人正申請法援計劃追討傷亡賠償。
 
-> 原文出處：[香港宏福苑大火一週年：災後餘生，家在何方？](https://www.bbc.com/zhongwen/articles/cqvg261dkxp7o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[香港宏福苑大火一週年：災後餘生，家在何方？](https://www.bbc.com/zhongwen/articles/cqvg261dkxp7o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -1092,7 +1026,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 2024年6月，中國的「嫦娥六號」返回地球，帶回了人類首次取得的月球背面樣本。
 
-> 原文出處：[美國國防部稱中國測試新型太空武器，可擊中衛星](https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[美國國防部稱中國測試新型太空武器，可擊中衛星](https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -1190,7 +1124,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[黃仁勳復職：英偉達風波如何暴露亞洲押注AI的風險](https://www.bbc.com/zhongwen/articles/cq62p0n4er0wo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[黃仁勳復職：英偉達風波如何暴露亞洲押注AI的風險](https://www.bbc.com/zhongwen/articles/cq62p0n4er0wo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -1324,7 +1258,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 「現在發生在深圳的這一切最大的意義是，全球仍脫離不了國際合作。」丁學良說。「現在並不是八十年前。」
 
-> 原文出處：[中美俄「三巨頭」坐在了一起，世界正滑向大國共管嗎？](https://www.bbc.com/zhongwen/articles/cvglr9r243x6o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[中美俄「三巨頭」坐在了一起，世界正滑向大國共管嗎？](https://www.bbc.com/zhongwen/articles/cvglr9r243x6o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -1376,7 +1310,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[分析：APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利](https://www.bbc.com/zhongwen/articles/cq702kdw845ro/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[分析：APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利](https://www.bbc.com/zhongwen/articles/cq702kdw845ro/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -1546,7 +1480,7 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 封面圖片來源：Getty Images/Reuters
 
-> 原文出處：[中美能源大戰，如何影響你的帳單？](https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[中美能源大戰，如何影響你的帳單？](https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -1762,7 +1696,7 @@ BBC中文梳理大火發生至周年前夕的社會氛圍，遺屬與居民如�
 
 「這一天，我回去是天經地義。不讓我回去，不是吧？」
 
-> 原文出處：[香港宏福苑大火一年後：居民受壓、媒體噤聲，為何悼念也變得小心翼翼？](https://www.bbc.com/zhongwen/articles/cw8dv46pv125o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[香港宏福苑大火一年後：居民受壓、媒體噤聲，為何悼念也變得小心翼翼？](https://www.bbc.com/zhongwen/articles/cw8dv46pv125o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -1870,7 +1804,7 @@ Christy也加入和唱：「仍然在呼吸，都應該要慶賀；如果想哭�
 
 Christy問女兒：「那你現在在哪裡？」
 
-> 原文出處：[宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案](https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案](https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -1968,7 +1902,7 @@ BBC中文訪問仍在營業的酒吧老闆時，一些店主提到「白紙」�
 
 「人們依然可以通過一個梗、一句陰陽怪氣的話，甚至單純一張白紙這樣的符號，識別出自己人。」陶逸駿這樣說。
 
-> 原文出處：[白紙運動四年之後，上海青年公共空間去哪兒了？](https://www.bbc.com/zhongwen/articles/cwe851kg1kj1o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[白紙運動四年之後，上海青年公共空間去哪兒了？](https://www.bbc.com/zhongwen/articles/cwe851kg1kj1o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -2068,7 +2002,7 @@ BBC中文訪問仍在營業的酒吧老闆時，一些店主提到「白紙」�
 
 相比之下，陳吉寧2015年才由學轉仕出任環保部部長，此後的快速晉升全部在習近平執政時期完成，他的落馬因此格外令外界意外。
 
-> 原文出處：[陳吉寧被調查：「清華系」失勢、「上海跳板」失靈與政治局委員落馬創紀錄](https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[陳吉寧被調查：「清華系」失勢、「上海跳板」失靈與政治局委員落馬創紀錄](https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -2170,7 +2104,7 @@ BBC中文解析台灣產業、政界與社會，如何重新審視這幾年來�
 
 ![黃仁勳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F6ebe%2Flive%2F9015efd0-df3a-11f1-b441-2b33b063138f.jpg.webp&q=75)
 
-> 原文出處：[「台灣乾爹」光環崩塌：黃仁勳事件如何震動台灣產業、政治與社會？](https://www.bbc.com/zhongwen/articles/cmn80j39wq06o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[「台灣乾爹」光環崩塌：黃仁勳事件如何震動台灣產業、政治與社會？](https://www.bbc.com/zhongwen/articles/cmn80j39wq06o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -2304,7 +2238,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[失去伊朗石油供應，中國小型煉油廠如何應對？](https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[失去伊朗石油供應，中國小型煉油廠如何應對？](https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -2424,7 +2358,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾](https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾](https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -2590,7 +2524,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 蕭欣浩也認同。在現在的環境下，大眾很易把對政治意見、對粵語和繁體字的情感，甚至言語間的隔閡混為一談。但說到底，輸入法本質是工具，它在不同的時代流行，也會有被淘汰的一日。
 
-> 原文出處：[從台灣的倉頡換成大陸的漢語拼音：電腦輸入法會影響下一代學習中文嗎？](https://www.bbc.com/zhongwen/articles/cxq6e216p7ylo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[從台灣的倉頡換成大陸的漢語拼音：電腦輸入法會影響下一代學習中文嗎？](https://www.bbc.com/zhongwen/articles/cxq6e216p7ylo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -2698,7 +2632,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 郭書成表示，由於自身背景與政治立場，他曾拒絕赴中的交流活動，也未曾參與過落地招待旅遊。不過，他在學生時期曾參加過性質相近的交流團。以自身經驗來看，他認為這類免費或低價行程往往帶有特定目的，「不會有天上掉下來的好處」。
 
-> 原文出處：[台灣地方選舉倒數：「里長」赴中接受旅遊招待為何受到關注？](https://www.bbc.com/zhongwen/articles/cm3elx8gxdn3o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[台灣地方選舉倒數：「里長」赴中接受旅遊招待為何受到關注？](https://www.bbc.com/zhongwen/articles/cm3elx8gxdn3o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -2826,7 +2760,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 ![設計圖片：一張灰階和藍度圖像，顯示了特朗普總統、一些100美元鈔票和白宮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2Fraw%2Fcpsprodpb%2F711c%2Flive%2F8e797e10-cbd7-11f1-a64c-550be9e3c66b.jpg%3Fv%3D5%26desktop-current&q=75)
 
-> 原文出處：[美國人如何背棄特朗普——2026中期大選結果覆盤](https://www.bbc.com/zhongwen/resources/idt-eb5702ee-a7ac-4445-8942-456df0e95f0f?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[美國人如何背棄特朗普——2026中期大選結果覆盤](https://www.bbc.com/zhongwen/resources/idt-eb5702ee-a7ac-4445-8942-456df0e95f0f?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -2934,7 +2868,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[不只「一孕傻三年」：懷孕如何重塑母親的大腦？](https://www.bbc.com/zhongwen/articles/cm20vzqlg18yo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[不只「一孕傻三年」：懷孕如何重塑母親的大腦？](https://www.bbc.com/zhongwen/articles/cm20vzqlg18yo/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -3026,7 +2960,7 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[「心流」為何是幸福的關鍵？要如何進入狀態？](https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[「心流」為何是幸福的關鍵？要如何進入狀態？](https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -3114,7 +3048,7 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[獨自上高級餐廳，為何成為「照顧自己」的新潮流？](https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[獨自上高級餐廳，為何成為「照顧自己」的新潮流？](https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -3238,7 +3172,7 @@ NHS指出，生育追蹤應用程式——利用體溫等測量來追蹤易孕�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[避孕藥為何不再是女性的首選](https://www.bbc.com/zhongwen/articles/cjkgk463wyw0o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[避孕藥為何不再是女性的首選](https://www.bbc.com/zhongwen/articles/cjkgk463wyw0o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public
 
 
 ---
@@ -3344,4 +3278,4 @@ NHS指出，生育追蹤應用程式——利用體溫等測量來追蹤易孕�
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-> 原文出處：[小行星撞地球有解嗎？科學家揭示首次行星防禦實驗成果](https://www.bbc.com/zhongwen/articles/crvg238j0g47o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC）及公眾
+> 原文出處：[小行星撞地球有解嗎？科學家揭示首次行星防禦實驗成果](https://www.bbc.com/zhongwen/articles/crvg238j0g47o/trad?at_medium=RSS&at_campaign=rss)｜授權：版权属英国广播公司（BBC） and the public

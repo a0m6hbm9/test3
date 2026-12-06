@@ -1,11 +1,89 @@
-# 8world 新傳媒中文新聞
+# 8world 新傳媒中文新聞（轉載彙整）
 
 - 官方網站：https://www.8world.com/
-- 授權條款：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-- 轉載條件：新傳媒為新加坡政府全資擁有（淡馬錫控股）的媒體集團；須註明出處 8world 並附原文連結。
+- 授權條款：版權屬新傳媒私人有限公司（Mediacorp）and the public
+- 轉載條件：新傳媒係新加坡政府全資擁有（淡馬錫控股）嘅媒體集團；須註明出處 8world 並附原文連結。
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-03 23:45 UTC
 
+## 后港男子见警员就逃 被捕后遭搜出电子烟
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--UYK3nk5m--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F05%2F19%2F20260519_arrested_istock.jpg%3Fitok%3D3OQKritB&q=75)
+
+一名34岁男子在后港见到警员后拔腿就跑，被追捕时还推搡警员、爆粗口，最终遭逮捕。
+
+警方昨天（5日）下午约1点40分接获来自后港1道第105座组屋的求助电话。警员到场后，发现男子正在接受民防部队医护人员的救护，男子见到警员后随即逃跑。
+
+警方也从男子身上搜出电子烟和烟弹，并将涉及电子烟的案件交由卫生科学局处理。案件仍在调查中。
+
+Hougang man runs at sight of police, arrested with e-vaporiser
+
+A 34-year-old man in Hougang fled on foot upon seeing police officers. During the pursuit, he shoved the officers and hurled vulgarities, before eventually being arrested.
+
+Police said they received a call for assistance at about 1.40pm yesterday (Dec 5) from Block 105 Hougang Avenue 1. When officers arrived, they found the man receiving treatment from SCDF paramedics. He immediately fled upon seeing the officers.
+
+Police also found a vaporiser and a pod on him, and referred the vaporiser related case to the Health Sciences Authority. Investigations are ongoing.
+
+一名34岁男子见到警员后拔腿就跑，被追捕时还推搡警员、爆粗口，最终遭逮捕。警方也从他的身上搜出电子烟和烟弹。
+
+新加坡警察部队今天（6日）答复《8视界新闻网》询问时证实，昨天（5日）下午约1点40分接获来自后港1道第105座组屋的求助电话。
+
+警员到场后，发现一名男子正在接受民防部队医护人员的救护。
+
+“男子见到警员后拔腿就跑，警员随即追赶并将他扣留。过程中，男子推搡一名警员，还对他爆粗口。”
+
+这名男子因涉嫌暴力阻碍公务员执行职务，以及辱骂公务员而被捕。
+
+警方也从男子的身上搜出一个电子烟和一个烟弹，有关电子烟的案件已交由卫生科学局处理。
+
+> 原文出處：[后港男子见警员就逃 被捕后遭搜出电子烟](https://www.8world.com/singapore/man-arrest-criminal-force-against-police-vape-and-pod-found-3361676)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 新柔地铁通车商机挑战并存 本地企业家：借鉴深港创新吸客
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4QkJkx7o--%2Fc_crop%2Ch_1152%2Cw_2048%2Cx_0%2Cy_341%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F339a9722-71e0-4319-9911-1a6f16e60530.jpg%3Fitok%3DHoKrXanc&q=75)
+
+新加坡企业代表团走访无人机企业大疆，并在现场合影留念。（图：零售管理学院）
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F4e5dee1b-7352-4925-8f98-b51700d9150d%2Fimage.jpg%3Ft%3D1796476422%26size%3DMedium&q=75)
+
+受访企业家指出，随着新柔地铁系统明年投入服务，我国可借鉴中国深圳和香港互通的经验，以创新经营模式留住本地顾客，并吸引柔佛居民来新加坡消费。30名本地企业家到深圳考察，了解深港两地的交通和商业往来。
+
+连接新加坡和柔佛的地铁，预计将明年2月通车，随着地铁线通车，新加坡本地的商家，可能面对更激烈的跨境消费竞争与挑战，但也有望迎来新的商机。
+
+近日赴中国深圳参访的本地企业家指出，从深圳和邻近的香港两地互通中，本地企业可以从中得到借鉴，商家需要寻找更有创意的经营模式，留住本地顾客，同时吸引柔佛居民来新加坡消费。
+
+赴深圳参访学习交流 的本地企业家有30位，这趟学习之旅由南洋理工学院属下的新加坡零售管理学院主办、老板联谊会协办，并由老板联谊会会长洪启强率领，他也是金山岭饮食集团主席兼总裁。参访日期是本月15日至21日。
+
+据了解，这些企业家除走访当地多家中国顶尖大企业外，也了解深港两地的交通连接与商业往来情况，希望从中汲取经验，为新柔地铁通车后可能出现的商机与挑战寻找答案。
+
+洪启强接受《8视界新闻网》访问时表示，从这次的参访、交流和走动中，他观察到许多香港居民，会踊跃热络前往深圳消费，两地的价格差异是其中一个原因。
+
+他表示，新加坡与柔佛新山同样存在消费价格差异，因此新柔地铁通车后，部分本地商家可能面对新的竞争，尤其是靠近兀兰一带的商家。
+
+361度咨询有限公司总裁梁志浩（50岁）则认为，通车可能对不同行业带来不同影响。靠近车站的餐饮业者可能受惠于人流增加；但本地按摩、美甲等服务业，可能因为新山或柔佛其他地方的相关服务价格较低，而面对更激烈的竞争。
+
+守护者设施服务有限公司总裁周荣耀（46岁）指出，本地零售商面对租金及人力成本等经营压力，随着跨境交通更加便利，商家需要寻找更有创意的方式留住顾客，并吸引柔佛居民前来新加坡消费。
+
+他举例说，部分深圳居民会前往香港购买奢侈品，其中一个原因是香港没有一般进口的关税，部分商品因此对中国内陆的消费者具有吸引力。
+
+他认为，新加坡商家也需要思考，有哪些商品或服务是柔佛市场没有、又足以吸引当地消费者前来消费的。
+
+不过，梁志浩和周荣耀也指出，深港与新柔的情况并不完全相同。深圳和香港同属中国，在部分政策方面可以共同研究和协调；新加坡与马来西亚则是两个独立国家，跨境政策协调可能面对不同的挑战。
+
+除了跨境消费可能带来的竞争，本地企业或商家也可以思考，如何利用新马两地不同的资源优势。
+
+洪启强提出，柔佛在人力、租金及土地成本方面具有优势，新加坡企业或可考虑将部分制造及后勤业务安排在马来西亚，以降低经营成本。
+
+此外，他表示，新柔地铁通车也可能带来新的旅游商机。例如，外国游客原本在新加坡可能只安排三天两夜行程，未来可以结合柔佛的旅游资源，将行程延长至四天三夜或五天四夜，其中一两天就跨境前往柔佛游玩。
+
+![30本地企业家深圳参访大企业 了解创新科技探索合作商机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--88GHMiTT--%2Fc_crop%2Ch_1125%2Cw_2000%2Cx_0%2Cy_376%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F26%2Fwhatsapp_image_2026-11-26_at_9.33.47_am.jpeg%3Fitok%3DWfnPFpjY&q=75)
+
+> 原文出處：[新柔地铁通车商机挑战并存 本地企业家：借鉴深港创新吸客](https://www.8world.com/singapore/singapore-business-owners-share-views-on-rts-link-3361651)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
 ## 全岛17个小贩中心 明天起陆续关闭清洗
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--B9mbh0fM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fciyuan.png%3Fitok%3DWvISshq9&q=75)
@@ -32,7 +110,7 @@ Meanwhile, Block 726 Clementi West Street 2 Market and hawker centre, Kim Keat P
 
 另外，目前因维修和重新粉刷工程而关闭的金文泰西2街第726座巴刹与小贩中心、金吉坊巴刹与熟食中心和直落布兰雅坡巴刹，工程预计分别于这个月27日、13日和31日完成。
 
-> 原文出處：[全岛17个小贩中心 明天起陆续关闭清洗](https://www.8world.com/singapore/hawker-centre-closed-for-cleaning-3361631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[全岛17个小贩中心 明天起陆续关闭清洗](https://www.8world.com/singapore/hawker-centre-closed-for-cleaning-3361631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -56,7 +134,7 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 一辆轿车疑似打滑撞上马路分界堤，41岁男司机涉毒被捕。网民在社交媒体发布的照片显示，一辆白色轿车撞上马路分界堤，整辆车停在分界堤上，围栏被撞坏，车头损毁。警方答复《8视界新闻网》询问时证实，在星期五（4日）清晨4点40分左右接到通报，指史蒂尔路（Still Road）发生一起交通事故，汽车相信是自行打滑。警方随后在男子车上搜出电子烟烟弹和吸毒用具。“41岁男司机因涉嫌触犯毒品相关罪行，以及在毒品影响下驾驶而被捕。”当局表示，涉及电子烟的违例行为已交由卫生科学局处理，涉及毒品的相关罪行则由中央肃毒局调查。
 
-> 原文出處：[轿车撞上马路分界堤 41岁男司机涉毒驾被捕](https://www.8world.com/singapore/car-skids-and-crashes-in-still-road-3361606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[轿车撞上马路分界堤 41岁男司机涉毒驾被捕](https://www.8world.com/singapore/car-skids-and-crashes-in-still-road-3361606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -68,7 +146,7 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 ![渣打网上和手机银行服务暂无法使用 银行：正努力恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iXh0ti9Y--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2F3846882-20171006-sg-stanchart-inquiry-2.jpg%3Fitok%3D7lrERnbH&q=75)
 
-> 原文出處：[渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://www.8world.com/singapore/standard-chartered-services-down-3361571)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://www.8world.com/singapore/standard-chartered-services-down-3361571)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -98,7 +176,7 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 居民在星期六（5日）晚上创下的最长篝火舞蹈纪录，已列入新加坡纪录大全。（图：人民协会）
 
-> 原文出處：[288人围篝火共舞 正华居民创全国纪录](https://www.8world.com/singapore/zhenghua-longest-campfire-dance-3361551)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[288人围篝火共舞 正华居民创全国纪录](https://www.8world.com/singapore/zhenghua-longest-campfire-dance-3361551)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -124,15 +202,13 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 以电玩游戏为灵感制作的视频受到不少网民喜爱，大赞视频极具创意，有网民同样玩起“GTA”梗，期待部长在下一集视频中展示如何获得游戏中的“爱心恋爱等级”。
 
-> 原文出處：[陈振声玩GTA梗 带网民探访我国空军驻美分遣队](https://www.8world.com/singapore/chan-chun-sing-grand-theft-auto-spin-grand-tour-airbase-peace-carvin-ii-3361536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[陈振声玩GTA梗 带网民探访我国空军驻美分遣队](https://www.8world.com/singapore/chan-chun-sing-grand-theft-auto-spin-grand-tour-airbase-peace-carvin-ii-3361536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
 ## 海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6vM9A_Xd--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_news_roastgoosetakeoff.png%3Fitok%3DFFqWlYUG&q=75)
-
-香港餐厅售卖的烧鹅。（图：Richard Allaway）
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EPTaLYVm--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_11.55.17_am.jpeg%3Fitok%3D3XXSddEH&q=75)
 
 中国海南获准向我国出口禽肉、猪肉及禽蛋 ，多家受访本地餐饮业者表示，正考虑将烧鹅纳入菜单。其中，香港烧鹅名店甘牌烧味希望能在明年农历新年前推出烧鹅，但鹅肉的品质和价格是主要考量。 88香港烧腊店创办人Martin Ong接受亚洲新闻台CNA访问时说，餐厅会考虑售卖烧鹅，因为本地多年来都没有优质鹅肉，市面上现有鹅肉大多是冷冻肉，用来制作烧鹅不太理想。 他指出，海南的禽肉将以冷藏或冷冻方式出口，冷冻技术和冷链运输将直接影响肉质，餐厅会先测试肉质，如果肉质欠佳就不会将烧鹅纳入菜单中。 我国自2000年代初期以来，因禽流感防控规定，对鹅肉进口实施严格限制，中国鹅肉近20年来无法进口我国。 香港烧鹅名店甘牌烧味新加坡总监Victor Ng表示，他们正研究海南鹅肉是否符合餐厅的要求。由于香港门店使用的是广州出产的鹅，海南鹅的饲养环境和饲料等因素都必须纳入考量。 食品局表示，目前我国允许从波兰、匈牙利和法国等国家进口鹅肉。 不过甘牌烧味认为，这些国家的鹅体型太大，脂肪含量和肉质都不符合餐厅的要求。接下来海南鹅肉抵新后，就会展开试吃和品质测试。如果符合标准，业者希望在明年农历新年前推出烧鹅，售价预计会比烧鸭高。 以药材烧鸭闻名的店小二也有意推出鹅肉菜肴，执行总监Soh Kim Yau表示，鹅肉是否适合用来制作菜肴，取决于多个因素，包括鹅的大小、肉质、风味和品质是否稳定，以及采用的烹调方式。 他认为，鹅肉菜肴在本地餐馆的菜单上较为少见，因此推出鹅肉菜肴或能吸引一些顾客。
 
@@ -142,7 +218,7 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 ![海南获准向我国出口禽肉猪肉及禽蛋 新中扩大医疗产品监管合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MIW2Ftlp--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F09%2F05%2F2025-09-05_18h33_21.png%3Fitok%3DzgsfRhpI&q=75)
 
-> 原文出處：[海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://www.8world.com/singapore/will-roast-goose-take-off-in-singapore-3361521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://www.8world.com/singapore/will-roast-goose-take-off-in-singapore-3361521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -154,7 +230,7 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 一名参加新加坡国际马拉松半程马拉松比赛的女选手，因涉嫌拿走其他选手的水瓶而被取消比赛资格，引起热议。新加坡田径总会（Singapore Athletics）发文强调，裁决是依据竞赛规则和既定程序作出的。 新加坡国际马拉松于昨天（5日）清晨举行半程马拉松锦标赛。在女子组中以第三名冲线的选手Cloey Wong，因涉嫌在选手专用补给站拿走其他选手的水瓶而被取消资格。她事后对结果提出上诉无果，事件在网上引发热议。 我国长跑好手苏睿勇昨天在社媒发布视频，质疑赛事工作人员未按照世界田径总会的规则，即在选手首次违规时出示黄卡给予警告；再次违规时才出示红卡，取消资格。 新加坡田径总会昨天在社交媒体发布声明说，赛事技术人员在事发后审查相关视频画面，并在评估事发情况后，认为选手违反竞赛规则，因此取消其比赛资格。 “根据赛事的上诉程序，选手有机会就裁决提出上诉。上诉由指定的上诉委员会审理，委员会由赛事主办方新加坡国际马拉松（SGIM）的三名代表组成。委员会在审议后，决定维持原判。” 田总也在声明中写道，已在赛前的技术说明会上向选手讲解竞赛规则，包括指定的选手专用补给站的使用规定，以及违规所须承担的后果，并特别强调了这项规定。 田总表示，理解这类决定对投入大量时间和精力备赛的选手而言，可能难以接受。不过，竞赛规则及其一致执行，对于确保赛事的公平性和公正性至关重要。 “重要的是，所有运动员都应受到平等对待，而有关裁决必须以适用的规则和证据为依据，通过既定的技术裁决和上诉程序作出。” 田总并未在声明中点名涉事选手，也没有解释为何选手未先受到警告，就被取消比赛资格。 《8视界新闻网》早前 报道 ，我国长跑健儿吴文熙和刘穗宣在日前举行的新加坡国际马拉松半程马拉松比赛中分别夺下男子组和女子组冠军。 刘穗宣以1小时24分42秒的成绩夺冠，领先亚军超过一分钟。
 
-> 原文出處：[半马女选手涉拿他人水瓶被取消资格 田总：裁决依据竞赛规则](https://www.8world.com/singapore/women-half-marathon-disqualified-athlete-bottle-singapore-athletics-3361511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[半马女选手涉拿他人水瓶被取消资格 田总：裁决依据竞赛规则](https://www.8world.com/singapore/women-half-marathon-disqualified-athlete-bottle-singapore-athletics-3361511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -180,7 +256,7 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 ![淡滨尼组屋凌晨失火 五人送院约80人疏散](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9DLkxgAQ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F933672796_1579278660913130_1685433043595437055_n.jpg%3Fitok%3DESJ7Dv-D&q=75)
 
-> 原文出處：[淡滨尼组屋火患 基层义工将发起募捐助居民度难关](https://www.8world.com/singapore/tampines-fire-followup-3361461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[淡滨尼组屋火患 基层义工将发起募捐助居民度难关](https://www.8world.com/singapore/tampines-fire-followup-3361461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -204,7 +280,7 @@ The man was arrested for allegedly using criminal force to deter a public servan
 
 一名男子在接受民防部队救护人员救治时，看到警员到场后突然逃跑，并涉嫌推搡和辱骂警员，最终被逮捕。警方表示，今天（5日）下午约1点40分接获求助电话后，前往后港1道第105座组屋。警员抵达现场时，发现一名男子正在接受民防部队救护人员的救治。男子看到警员后立即徒步逃跑，警员随即展开追捕，并将他截停。过程中，男子涉嫌推搡一名警员，并对警员口出秽言。这名34岁男子因涉嫌使用暴力妨碍公务员执行职务，以及辱骂公务员而被捕。警方也在男子身上发现一支电子烟和一个烟弹，并将它们扣押。涉及电子烟的违法行为已交由卫生科学局处理。警方仍在调查这起案件。
 
-> 原文出處：[男子见警员到场后逃跑 涉推搡辱骂警员被捕](https://www.8world.com/singapore/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang-3361486)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[男子见警员到场后逃跑 涉推搡辱骂警员被捕](https://www.8world.com/singapore/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang-3361486)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -230,53 +306,7 @@ The man was arrested for allegedly using criminal force to deter a public servan
 
 樟宜机场集团希望通过这个新项目，为樟宜机场的餐饮及休闲体验增添新元素。
 
-> 原文出處：[樟宜机场将迎来三层楼玻璃屋 设餐厅酒吧及活动空间](https://www.8world.com/singapore/new-3-storey-glasshouse-in-changi-3361471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 私召车冲上路缘再撞组屋墙壁 50岁司机助查
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2qmnwHW0--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fdesign_untitled_24.png%3Fitok%3DUCfrjqRK&q=75)
-
-汽车撞上组屋底层的一面墙后造成损坏，留下碎石与破损汽车零件。（图：Facebook/PROFESSIONAL PHV DRIVERS SINGAPORE:Grab, Gojek,Tada n Ryde）
-
-一辆私召车冲上淡滨尼组屋区露天停车场的路缘，之后还撞上组屋底层墙壁。50岁男司机正在协助警方调查。 目击者今天（5日）在一个私召车司机Facebook群组发布的画面显示，一辆黑色电动越野车（SUV）在一座组屋底层的墙壁旁停下。白色墙壁被撞掉一角，地面上还有不少砖瓦碎片。 另一段影像则显示，轿车右侧前门敞开，看似被灯柱卡住。 贴文写道，事件发生在淡滨尼21街，车子是在倒退时撞上组屋外墙。 警方向《8视界新闻网》证实，今天（5日）下午4点15分接获事故通报。一辆汽车在淡滨尼21街第206座组屋旁的停车场发生交通事故，相信是自行打滑所致。 警方透露，没有接获人员受伤的报告。一名50岁的男司机正在协助调查，调查仍在进行中。 根据陆路交通管理局的资料，涉事的是一辆私召车。 《8视界新闻网》已联系淡滨尼市镇理事会，了解事发后的情况。
-
-![私召车冲上路缘再撞组屋墙壁 50岁司机助查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VepSRiDv--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fdesign_untitled_24.png%3Fitok%3DWTZEHFyg&q=75)
-
-![撞倒三岁童并拖行致永久残障 酒后驾车女司机判监禁及禁驾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--THQMl3rs--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_080423_0.png%3Fitok%3DF3_PUM6d&q=75)
-
-![马赛地轿车清晨撞入实龙岗鱼店 店主梦中惊醒蒙高额损失](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KGhkBDaz--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_blue_crystal_aquarium_car_accident.jpg%3Fitok%3DXSmoFkbl&q=75)
-
-![埃及运载燃料卡车翻覆起火 至少31死21伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EX55Jo2y--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F26%2Faccident.jpg%3Fitok%3DauAxEPpS&q=75)
-
-> 原文出處：[私召车冲上路缘再撞组屋墙壁 50岁司机助查](https://www.8world.com/singapore/electric-suv-car-gostan-into-hdb-block-3361436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作
-
-尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作
-
-尚达曼总统说，新加坡武装部队未来实力取决于指挥官和军事专才能否有效协作。
-
-他强调，指挥官须善用军事专才意见，军事专才也要理解其专业如何支撑作战决策。
-
-新加坡武装部队首次为军官和高级军事专才举行联合结业典礼；575人完成38周训练并获颁新军衔。
-
-Tharman: SAF's future strength depends on effective collaboration between Commandants and military experts
-
-President Tharman said the SAF's future strength depends on whether Commandants and military experts can work together effectively. He stressed that Commandants must make good use of military experts' input, while military experts must also understand how their expertise supports operational decision-making. The SAF held its first joint commissioning parade for officers and senior military experts, with 575 people completing 38 weeks of training and receiving their new ranks.
-
-尚达曼总统表示，新加坡武装部队未来的实力，将取决于指挥官和军事专才能否有效协作。
-
-尚达曼总统今天出席了新加坡武装部队首次为军官和高级军事专才举行的联合结业典礼。
-
-他说：“指挥官必须懂得如何借助军事专才的专业意见，即使这些意见与最初的判断有所出入。同样,军事专才也必须了解自身专业知识所支持的作战决策。在复杂的情况下，关键在于双方通过共同训练和协作所建立的相互理解和默契。”
-
-这场结业典礼标志着见习军官和军事专才完成了为期38周的严格训练。共有575人在典礼上获颁新军衔。
-
-> 原文出處：[尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作](https://www.8world.com/singapore/cadet-commission-3361466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[樟宜机场将迎来三层楼玻璃屋 设餐厅酒吧及活动空间](https://www.8world.com/singapore/new-3-storey-glasshouse-in-changi-3361471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -308,7 +338,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 提出反对的议员说，平等尊重所有人，是负责促进多元文化社会凝聚力的行政安全部长必须具备的基本条件，并指撤回提名，是以此表明韩国坚持绝不容忍这类种族主义行为的原则。
 
-> 原文出處：[曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://www.8world.com/world/han-jun-ho-3361671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://www.8world.com/world/han-jun-ho-3361671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -334,7 +364,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 美国陆军表示，共有约55名枪击案幸存者及受害者家属出席处决仪式。
 
-> 原文出處：[美军以枪决执行死刑 现场记者：行刑过程非常迅速](https://www.8world.com/world/reuters-eyewitness-fort-hood-shooter-hasans-execution-was-very-quick-3361656)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[美军以枪决执行死刑 现场记者：行刑过程非常迅速](https://www.8world.com/world/reuters-eyewitness-fort-hood-shooter-hasans-execution-was-very-quick-3361656)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -364,7 +394,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 报道也指出，随着人工智能需求持续增加，台积电正考虑在德克萨斯州设立新厂，投资额可能达到数百亿美元。
 
-> 原文出處：[特朗普称台积电美国投资增至3650亿美元 公司否认金额增加](https://www.8world.com/world/trump-touts-tsmc-investment-in-us-chip-plant-to-support-ai-boom-3361531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[特朗普称台积电美国投资增至3650亿美元 公司否认金额增加](https://www.8world.com/world/trump-touts-tsmc-investment-in-us-chip-plant-to-support-ai-boom-3361531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -394,7 +424,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 ![胡塞武装袭击驻沙特也门政府军 致60死逾150伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9CYlQl3S--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t152526z_133069325_rc2dyoaa4fcj_rtrmadp_3_iran-crisis-yemen-houthis.jpg%3Fitok%3DttHDe45S&q=75)
 
-> 原文出處：[伊朗寻求永久结束对美战争](https://www.8world.com/world/iran-3361516)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[伊朗寻求永久结束对美战争](https://www.8world.com/world/iran-3361516)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -414,7 +444,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 巴基斯坦总理谢里夫强烈谴责这起令人发指的恐怖袭击，并向遇害者家属表示慰问。
 
-> 原文出處：[巴基斯坦矿区挟持人质事件 武装分子全被击毙](https://www.8world.com/world/pakistan-mine-3361501)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[巴基斯坦矿区挟持人质事件 武装分子全被击毙](https://www.8world.com/world/pakistan-mine-3361501)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -440,7 +470,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 美国总统特朗普在自家社交平台发文，形容哈桑是恐怖分子，并表示，哈桑被枪决是为被他杀害的13名无辜者伸张正义的行动。他的残暴行径给无数家庭带来悲痛，导致许多家庭支离破碎。
 
-> 原文出處：[二战以来首次 美军枪决胡德堡枪击案凶手](https://www.8world.com/world/usa-3361496)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[二战以来首次 美军枪决胡德堡枪击案凶手](https://www.8world.com/world/usa-3361496)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -470,7 +500,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 另一方面，他在曼哈顿州法院还面对另一项谋 杀案指控。鉴于他已在联邦法院认罪，州法院法官预计将在来临星期四（10 日）裁定这项指控是否还能继续审理。
 
-> 原文出處：[枪杀美国医保巨头总裁 枪手道歉求刑不超过25年](https://www.8world.com/world/mangione-asks-us-judge-for-no-more-than-25-year-sentence-3361426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[枪杀美国医保巨头总裁 枪手道歉求刑不超过25年](https://www.8world.com/world/mangione-asks-us-judge-for-no-more-than-25-year-sentence-3361426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -498,7 +528,7 @@ An oil tanker caught fire after being hit by an unknown object 18 nautical miles
 
 另外，一艘位于富查伊拉以东九海里处的油轮昨天（4日）也发生机房火患，导致部分船员受伤。
 
-> 原文出處：[一艘油轮在阿联酋附近海域遭不明物体击中引发火患](https://www.8world.com/world/uae-oil-tanker-3361346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[一艘油轮在阿联酋附近海域遭不明物体击中引发火患](https://www.8world.com/world/uae-oil-tanker-3361346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -526,7 +556,7 @@ An oil tanker caught fire after being hit by an unknown object 18 nautical miles
 
 根据美国疾病控制与预防中心的数据，在 2011 年至 2021 年间，美国共有 468 人因遭犬只咬伤或撞击而死亡，平均每年有 43 人。
 
-> 原文出處：[美国母子遭自养三只大型犬袭击身亡](https://www.8world.com/world/man-81-year-mother-fatally-mauled-3-large-dog-3361196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[美国母子遭自养三只大型犬袭击身亡](https://www.8world.com/world/man-81-year-mother-fatally-mauled-3-large-dog-3361196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -552,7 +582,7 @@ A separatist militant attack on the camp for the Reko Diq copper-gold mining pro
 
 布格蒂说，安全部队已确保超过950人的安全，其中包括外国人。目前，安全部队仍在展开行动，营救其余人质。
 
-> 原文出處：[巴基斯坦西南部采矿营地遭袭击 至少五人死亡](https://www.8world.com/world/pakistan-mine-attack-3361126)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[巴基斯坦西南部采矿营地遭袭击 至少五人死亡](https://www.8world.com/world/pakistan-mine-attack-3361126)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -586,7 +616,7 @@ The US Parliament released the transcript of Jensen Huang's closed-door question
 
 黄仁勋说，两人简单庆祝了他所形容的黄乐“人生的新阶段”。黄乐也向他提出建议，谈及英伟达如何在就业市场上更好地推介公司。英伟达早在去年6月就已将超速国际列入禁售名单，但黄仁勋与黄乐仍保持联系。黄仁勋表示，两人的关系于今年年中结束，当时英伟达总法律顾问泰特（Tim Teter）建议他停止与黄乐的一切往来。英伟达早在去年6月就已将超速国际列入禁售名单。
 
-> 原文出處：[黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情](https://www.8world.com/world/jensen-huang-testimony-transcript-3361086)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情](https://www.8world.com/world/jensen-huang-testimony-transcript-3361086)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -618,7 +648,7 @@ Donald Trump announced the appointment of US ambassador to the United Nations Ti
 
 white house press secretary
 
-> 原文出處：[特朗普任命美国驻联合国大使沃尔兹为白宫新闻秘书](https://www.8world.com/world/mike-waltz-appointed-as-white-house-press-secretary-3361081)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[特朗普任命美国驻联合国大使沃尔兹为白宫新闻秘书](https://www.8world.com/world/mike-waltz-appointed-as-white-house-press-secretary-3361081)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -648,7 +678,7 @@ Singapore rower Fu Xuehua won the women's lightweight 500m title at the World Ro
 
 View this post on Instagram
 
-> 原文出處：[傅雪鏵成为新加坡首位赛艇世界冠军](https://www.8world.com/sports/joan-poh-3361566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[傅雪鏵成为新加坡首位赛艇世界冠军](https://www.8world.com/sports/joan-poh-3361566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -672,7 +702,7 @@ View this post on Instagram
 
 English Premier League
 
-> 原文出處：[英超：曼联3比1击败考文垂](https://www.8world.com/sports/english-premier-league-3361541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[英超：曼联3比1击败考文垂](https://www.8world.com/sports/english-premier-league-3361541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -690,7 +720,7 @@ Singapore runners swept the men's and women's half marathon titles at the Singap
 
 而在女子组赛事中，我国长跑女将刘穗宣以1小时24分42秒的成绩夺冠，领先紧随其后的对手超过一分钟。
 
-> 原文出處：[新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军](https://www.8world.com/sports/international-marathon-3361451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军](https://www.8world.com/sports/international-marathon-3361451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -710,7 +740,7 @@ Italian Cup round of 16: Juventus beat Sassuolo 2-1 to advance to the quarter-fi
 
 尤文图斯在16强赛中，以2比1击退萨索洛，成功打进复赛。
 
-> 原文出處：[足坛消息：托特纳姆在英超 以1比1踢和富勒姆](https://www.8world.com/sports/epl-itacup-3359941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[足坛消息：托特纳姆在英超 以1比1踢和富勒姆](https://www.8world.com/sports/epl-itacup-3359941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -738,7 +768,7 @@ F组的我国狮城水手队在惹兰勿刹体育场举行的最后一场小组�
 
 Lion City Sailors Football Club
 
-> 原文出處：[亚洲冠军杯二级足球联赛 狮城水手队晋级16强](https://www.8world.com/sports/afc-champions-3359876)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[亚洲冠军杯二级足球联赛 狮城水手队晋级16强](https://www.8world.com/sports/afc-champions-3359876)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -770,7 +800,7 @@ China and Japan both booked their places in the semi-finals early after winning 
 
 本届混合团体世界杯采取15局8胜制，每场团体赛由混合双打、男子单打、女子单打、男子双打或混合双打、女子双打或混合双打等盘数组成。每盘原则上打满3局，先累计赢得8局的队伍获胜。
 
-> 原文出處：[国际乒联混合团体世界杯：中国和日本队提前晋级半决赛](https://www.8world.com/sports/ttf-mixed-team-world-cup-3359686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[国际乒联混合团体世界杯：中国和日本队提前晋级半决赛](https://www.8world.com/sports/ttf-mixed-team-world-cup-3359686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -788,7 +818,7 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 
 西班牙甲组足球联赛消息：皇家社会以0比4，惨败给皇家马德里队。巴塞罗那以2比1，战胜马德里竞技队。
 
-> 原文出處：[西甲：皇家社会0比4惨败给皇马](https://www.8world.com/sports/la-liga-real-sociedad-real-madrid-3357991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[西甲：皇家社会0比4惨败给皇马](https://www.8world.com/sports/la-liga-real-sociedad-real-madrid-3357991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -814,7 +844,7 @@ Several Premier League matches have concluded, with Chelsea scoring twice in sto
 
 English Premier League
 
-> 原文出處：[英超：切尔西补时连进两球 2比1险胜水晶宫](https://www.8world.com/sports/epl-chelsea-crystal-palace-3357976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[英超：切尔西补时连进两球 2比1险胜水晶宫](https://www.8world.com/sports/epl-chelsea-crystal-palace-3357976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -834,7 +864,7 @@ In the Italian Cup round of 16, Cremonese beat Como 2-0 away from home. Cremones
 
 意大利杯足球赛消息：客场作战的克雷莫内塞在16强赛中，以2比0战胜科莫，成功打进复赛。
 
-> 原文出處：[意大利杯：克雷莫内塞2比0战胜科莫 打进复赛](https://www.8world.com/sports/coppa-italia-us-cremonese-3357966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[意大利杯：克雷莫内塞2比0战胜科莫 打进复赛](https://www.8world.com/sports/coppa-italia-us-cremonese-3357966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -858,7 +888,7 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 
 德国杯足球赛消息：客场作战的莱比锡在16强赛中，同莱沃库森陷入苦战。正赛结束时，两队以3比3打成平手。加时再战，两队又各进一球，难分胜负，直到加时赛结束前一分钟，法国籍边锋恩昆库为莱比锡攻入致胜一球，助球队以5比4胜出，打进复赛。完场前，两队各有一名球员接到红卡。其他赛事方面：凯撒斯劳滕以1比2，输给弗赖堡，止步16强。法兰克福以5比2，狂胜多特蒙德，晋级八强。波鸿先盛后衰，最终以1比2不敌奥格斯堡，无缘晋级。
 
-> 原文出處：[德国杯：莱比锡加时赛5比4险胜莱沃库森 晋级复赛](https://www.8world.com/sports/dfb-pokal-leipzig-3357961)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[德国杯：莱比锡加时赛5比4险胜莱沃库森 晋级复赛](https://www.8world.com/sports/dfb-pokal-leipzig-3357961)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -870,7 +900,7 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 
 国际米兰在16强赛中，以1比0小胜热那亚，成功打进复赛。
 
-> 原文出處：[意杯：国际米兰1比0胜热那亚](https://www.8world.com/sports/coppa-italia-3357166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[意杯：国际米兰1比0胜热那亚](https://www.8world.com/sports/coppa-italia-3357166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -888,7 +918,7 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 
 门兴格拉德巴赫以1比2，输给达姆施塔特，无缘八强。
 
-> 原文出處：[德国杯：霍尔斯坦基尔5比2力挫科隆](https://www.8world.com/sports/dfb-pokal-3357136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[德国杯：霍尔斯坦基尔5比2力挫科隆](https://www.8world.com/sports/dfb-pokal-3357136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -920,7 +950,7 @@ Taylor Swift早前现身加州SoFi体育场，观看堪萨斯城酋长队对垒�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[2个细节引发粉丝猜测，Taylor Swift要当妈妈了？](https://www.8world.com/e-news/taylor-swift-travis-kelce-3361526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[2个细节引发粉丝猜测，Taylor Swift要当妈妈了？](https://www.8world.com/e-news/taylor-swift-travis-kelce-3361526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -972,7 +1002,7 @@ Taylor Swift早前现身加州SoFi体育场，观看堪萨斯城酋长队对垒�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[洪金宝自曝年轻时沉迷赌博，连船费都输没了！](https://www.8world.com/e-news/sammo-hung-3361561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[洪金宝自曝年轻时沉迷赌博，连船费都输没了！](https://www.8world.com/e-news/sammo-hung-3361561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1020,7 +1050,7 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲](https://www.8world.com/e-news/tay-yin-yin-3361336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲](https://www.8world.com/e-news/tay-yin-yin-3361336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1082,7 +1112,7 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验](https://www.8world.com/food/watcha-matcha-3359481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验](https://www.8world.com/food/watcha-matcha-3359481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1132,7 +1162,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1172,7 +1202,89 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[言承旭、张钧甯狮城患急性肠胃炎缺席活动，曹瑞原导演代为致歉](https://www.8world.com/e-news/jerry-yan-ning-chang-3360881)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[言承旭、张钧甯狮城患急性肠胃炎缺席活动，曹瑞原导演代为致歉](https://www.8world.com/e-news/jerry-yan-ning-chang-3360881)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 浮罗交怡：海岛假期的另一面
+
+![Kilim Geoforest Park（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NF6I9Per--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_01.jpg%3Fitok%3DIMvpMgwQ&q=75)
+
+![天空中盘旋着不少猛禽（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KluuW1Xa--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_06.jpg%3Fitok%3DvEgvDBQW&q=75)
+
+![弹涂鱼（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--QqVTyaas--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_05.jpg%3Fitok%3De__0T0k2&q=75)
+
+![猴子跳上船头（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NghphK75--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_07.jpg%3Fitok%3DU6QNFqB0&q=75)
+
+![穿过石灰岩洞（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--sHZFx49b--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_08.jpg%3Fitok%3DSmg6nLrO&q=75)
+
+![古老岩壁（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nV_93TMx--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_02.jpg%3Fitok%3D2ONE1FN5&q=75)
+
+![红树林种子（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nHgXZ_7y--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_04.jpg%3Fitok%3D-IFHzApo&q=75)
+
+![浮罗交怡是观赏红树林的最佳地点之一（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--LGLoqvO8--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_03.jpg%3Fitok%3DoPifYsvC&q=65)
+
+提起浮罗交怡（Langkawi），大多数人想到的，或许是海滩、度假酒店和海上活动。这趟旧地重游没有选择海边，而是住进乡村风情的 Temple Tree Resort体验南洋老宅 。除了不一样的住宿体验，也探索阳光沙滩之外的浮罗交怡，从乘船深入红树林，认识岛上的自然生态，到亲手陶艺制作，了解当地的传统工艺。换个角度，感受海岛假期的另一面。
+
+乘船探索红树林是浮罗交怡旅游的一大亮点，多家旅行业者都推出红树林游船（Mangrove River Cruise），带你来到岛屿东北部基利姆森林公园（Kilim Geoforest Park），沿着基利姆河参观石灰岩洞、游览红树林保护区，观赏老鹰猎食，呈献非常“国家地理”式的旅游趣味，很受游客的欢迎。
+
+我们参加的是由生态旅游专家JungleWalla（https://junglewalla.com/）安排的私人包船行程，导游对生态和自然环境有更深入的讲解。游船时间长达三个小时，原本担心会有点沉闷，没想到一路惊喜不断，从地质、植物到野生动物都有新的认识，原来红树林比想象中精彩得多。
+
+浮罗交怡是观赏红树林的最佳地点之一。马来西亚拥有丰富的红树林生态，全球114种专属红树林植物中，马来西亚就有104种，占约91%，浮罗交怡记录了85种红树林植物，占马来西亚相关物种总数的70%以上。
+
+浮罗交怡是联合国教科文组织世界地质公园，拥有东南亚最古老的岩层，岛上不同地区的岩石形成于不同地质时期，最古老的岩层已有超过5亿5000万年历史。基利姆一带的石灰岩地貌经过漫长岁月的侵蚀，形成峭壁、峡谷和洞穴。大片红树林就生长在这些古老的石灰岩地貌之间，雨林与远古岩层交织，构成独特的自然景观。船只从开阔水域驶入红树林水道，也让人有机会近距离观察沿岸植物和湿地生态。
+
+滩涂上看到弹涂鱼和招潮蟹，水边可见水獭、翠鸟和蜥蜴。来到老鹰聚集的区域，天空中盘旋着不少猛禽，JungleWalla主张无喂食的环保导览，不使用食物诱导动物，坐在船上安静观察，同样可以捕捉道精彩画面。
+
+进入猴子出没的区域，更加有趣。其他船只靠近时，猴子往往会向游客伸手讨食，甚至跳上船来。不过，看到JungleWalla的船只靠近，居然分辨得出，知道这家的导游不会提供食物，对船上的我们不理不睬。
+
+![自己捏制的珊瑚饰纹作品（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ssvIr_1m--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_11.jpg%3Fitok%3DYA2FsY5H&q=75)
+
+![陶艺家Radzi Ismail（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7uwMvx04--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_10.jpg%3Fitok%3DLQpKeNHh&q=75)
+
+![拉坯示范（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--pmYr_0_3--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_13.jpg%3Fitok%3DAtXK8kxa&q=75)
+
+![压纹示范（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JRYWp78L--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_12.jpg%3Fitok%3DZwITDTCq&q=75)
+
+![岛上的第一家陶艺工作坊。（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PQqpRIIC--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_09.jpg%3Fitok%3DlVXsbWZ4&q=75)
+
+![工作室的礼品部门（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WzQ0mn9T--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_14.jpg%3Fitok%3DQrNRhHKo&q=75)
+
+从自然生态转到亲手制作陶艺，是另一种认识浮罗交怡的方式。位于瓜镇的Ilham Ceramic Studio，是当地陶艺家Radzi Ismail创办的工作室。他是第四代浮罗交怡岛民，2015年回到家乡后，在这里发展陶艺创作与教学，也把岛上的自然景观和海洋生物融入作品设计。
+
+工作室也为游客设计陶艺体验活动，不需要任何陶艺基础，也能动手创作。看过老师的陶艺示范之后，轮到我们自己动手制作珊瑚饰纹陶盘。先将陶土压在碗形模具上，塑出盘子的基本形状，再慢慢修整边缘，接着用小块陶土黏上海星和贝壳等装饰，做出海洋主题的纹理。
+
+完成初步塑形后，陶盘必须先晾干，再以玻璃球在陶土表面制作色彩，之后放入窑炉烧制，整个过程还需要好一段时日才能取回或安排寄送。成品可以寄送到马来西亚境内，来自新加坡的游客，通常会安排寄到马来西亚朋友家中，再带回新加坡。亲手制作的陶盘虽然不算精致，却是每件独一无二，成为海岛假期很有纪念意义的作品。
+
+![传统文化博物馆（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GNFdY257--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_16.jpg%3Fitok%3DbbSLOzVx&q=75)
+
+![浮罗交怡手工艺品文化中心（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--v1u_EGS5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_15.jpg%3Fitok%3Dk6ui2F1m&q=75)
+
+![婚俗博物馆（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--eg2k02TE--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_17.jpg%3Fitok%3DLinUKsGq&q=75)
+
+![认识马来西亚传统手工艺（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HlWnc0_w--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_18.jpg%3Fitok%3DD2mcgEfL&q=75)
+
+![销售区（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JwtJ-Wh---%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_19.jpg%3Fitok%3DsnVRhhL3&q=75)
+
+浮罗交怡是免税岛屿，岛上有很多免税商店，随意看了几间，都是巧克力、糕饼、免税酒等等。团友想找一些更有地方特色的手工艺品作为纪念，于是来到了浮罗交怡手工艺品文化中心（Langkawi Craft Complex）。
+
+司机推荐这里是什么都有的手工艺品大卖场，实际来到才发现这其实也是一处文化展厅，除了销售区，还有传统文化博物馆和婚俗博物馆，通过实物藏品和图文展板，介绍马来西亚的传统工艺、历史文物和婚俗文化，而且免费开放参观。
+
+中心也安排传统工艺示范和互动体验活动，包括蜡染绘画、木雕、编织等，游客有机会近距离了解工匠的制作过程，也可以报名参加手工艺工作坊，部分活动需要提前预约。可惜我们到访时现场相当安静，游客不多，未能看到太多活动进行。
+
+销售区则汇集了来自马来西亚各地的手工艺品，包括木雕、藤编、织物、陶瓷、手工染色纺织品等，选择相当丰富。团友们在这里慢慢挑选，一次过把圣诞礼物都买好！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[浮罗交怡：海岛假期的另一面](https://www.8world.com/travel/langkawi-3361686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1210,7 +1322,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[曾创作反诈歌曲！女歌手险被骗，被精神控制长达2周](https://www.8world.com/e-news/misi-ke-3361646)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[曾创作反诈歌曲！女歌手险被骗，被精神控制长达2周](https://www.8world.com/e-news/misi-ke-3361646)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1260,7 +1372,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[郭富城新片化身讨债人，拍重头戏整晚哭不停！](https://www.8world.com/movies-shows/aaron-kwok-iou-3361616)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[郭富城新片化身讨债人，拍重头戏整晚哭不停！](https://www.8world.com/movies-shows/aaron-kwok-iou-3361616)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1312,7 +1424,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[与型男十指紧扣被拍！叶子楣急澄清，笑曝真命天子2028年才会出现](https://www.8world.com/e-news/amy-yip-3361576)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[与型男十指紧扣被拍！叶子楣急澄清，笑曝真命天子2028年才会出现](https://www.8world.com/e-news/amy-yip-3361576)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1344,7 +1456,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[24岁选美网红遭遇车祸，送医抢救2天伤重不治！](https://www.8world.com/e-news/influencer-selena-grande-dies-after-new-york-car-crash-3361556)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[24岁选美网红遭遇车祸，送医抢救2天伤重不治！](https://www.8world.com/e-news/influencer-selena-grande-dies-after-new-york-car-crash-3361556)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1376,7 +1488,7 @@ Joann也罕有分享怀孕初期的辛酸，透露当时孕吐相当严重，加
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[晒超声波照分享喜悦，关楚耀要当爸爸了！](https://www.8world.com/e-news/kelvin-kwan-3361356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[晒超声波照分享喜悦，关楚耀要当爸爸了！](https://www.8world.com/e-news/kelvin-kwan-3361356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1408,7 +1520,7 @@ Joann也罕有分享怀孕初期的辛酸，透露当时孕吐相当严重，加
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -1476,106 +1588,4 @@ Merry Gathering（$298，原价$348） 适合4至6人，主打烤卡真鸡和烤
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
-
-一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。煮炒风味遇上圣诞经典Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cQeMyGKw--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
-
-（图：Fullerton Hotels）
-
-一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！
-
-新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。
-
-Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。
-
-咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fc2AG8TI--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeway2.jpg%3Fitok%3Dh3x074CT&q=75)
-
-佳节外带烤肉与甜点（图：Fullerton Hotels）
-
-肉食爱好者还可选择两款新登场的烤肉，包括香草香料烤肋眼牛排（$308）以及以柠檬百里香、夏威夷果仁和野生李子盐提味的8小时慢烤羊腿（$188）。另有经典香槟火腿（$278起）、传统烤火鸡（$288）及红烧牛后腿肉（$208），均搭配传统配菜。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gi1qqT6c--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-yule-logs.jpg%3Fitok%3DYvS4i_VM&q=75)
-
-（图：Fullerton Hotels）
-
-今年新登场的香草杏仁黄梨树桐蛋糕（$88），以蜂蜜海绵蛋糕搭配黄梨果酱、烤杏仁奶油及本地香草，让经典圣诞甜点散发热带水果香气。
-
-喜欢茶香的食客，可选择同样新推出的伯爵茶佛手柑树桐蛋糕（$88），结合柑橘、伯爵茶奶油及黑巧克力，呈现茶香与果香的层次。
-
-想挑战更特别的组合？限量版草莓椰子莳萝蛋糕（$128净价）大胆结合草莓、椰子、莳萝香草与白巧克力，颠覆一般人对圣诞蛋糕的想象。
-
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--llR4eSCZ--%2Fc_crop%2Ch_877%2Cw_1560%2Cx_0%2Cy_163%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeaway-brunch.jpg%3Fitok%3DT4BtT0Mh&q=75)
-
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Dr_CgRE0--%2Fc_crop%2Ch_1311%2Cw_2331%2Cx_1%2Cy_122%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-earl-grey-bergamot.jpg%3Fitok%3Doqbm_Nqf&q=75)
-
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aMeuKDAp--%2Fc_crop%2Ch_1499%2Cw_2665%2Cx_1%2Cy_140%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-fruitcake.jpg%3Fitok%3DU_XATBDm&q=75)
-
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--h23Sbqpd--%2Fc_crop%2Ch_1407%2Cw_2503%2Cx_1%2Cy_80%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-panettone.jpg%3Fitok%3DeFKEqnH5&q=75)
-
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lLAb_gRc--%2Fc_crop%2Ch_1509%2Cw_2684%2Cx_0%2Cy_141%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-strawberry-coconut-dill.jpg%3Fitok%3DOSRhbnpS&q=75)
-
-居家节庆早午餐套餐（Festive Brunch at Home，$558）徇众要求下回归，从海鲜鸡尾酒拼盘、香料芥末烤牛肉、慢烤火鸡胸肉到全新香草杏仁黄梨树桐蛋糕一应俱全，适合4至6人享用，让一家大小在家也能轻松享用丰盛圣诞大餐。
-
-圣诞大餐不只有火鸡和火腿，到酒店用餐选择更丰盛。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1GruRu8Y--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-buffet.jpg%3Fitok%3DhVV6e4JP&q=75)
-
-Town佳节自助餐美味（图：Fullerton Hotels）
-
-富丽敦酒店Town Restaurant于12月24日及25日推出圣诞晚餐自助餐，除了阿拉斯加帝王蟹、波士顿龙虾、雪蟹脚及烤牛肋排，也能吃到新加坡辣椒螃蟹配馒头、虾酱鸡和烧腊。
-
-喜欢叻沙的食客，还能自行搭配龙虾、螯虾等海鲜，为熟悉的本地美食增添节日气派。晚餐成人每位$198++，6至11岁儿童$118++。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZzfwbD9N--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-jade-xmas-big-brunch.jpg%3Fitok%3DyHouh_jT&q=75)
-
-Christmas Day Big Brunch（图：Fullerton Hotels）
-
-一家大小口味不同？圣诞节当天的Christmas Day Big Brunch集合Town Restaurant、中餐馆Jade及The North Courtyard的美食，除了烤火鸡、海鲜和牛肋排，还有北京烤鸭、蜜汁伊比利亚猪肉叉烧，以及以海胆、蟹肉和鱼子酱点缀的印度脆球。
-
-甜品区则化身圣诞甜点天地，除了树桐蛋糕、意大利圣诞面包，也有娘惹糕和榴梿甜品。
-
-现场将有音乐表演、儿童游戏室，以及圣诞老人和圣诞女郎现身，让小朋友也能感受节日气氛。成人每位$288++，儿童$138++。
-
-想换个环境过节，能欣赏滨海湾美景的富丽敦海湾酒店La Brasserie今年新增圣诞晚餐自助餐。
-
-丰盛美味包括波士顿龙虾、扇贝、传统烤火鸡及慢烤澳洲安格斯牛肋排，甜点也藏着惊喜。现场制作的Snow Kiss，以酸奶蛋白霜搭配芒果凝胶、覆盆子奶油及柠檬巧克力雪花，在炎热的新加坡，也能用味蕾感受一场“白色圣诞”。
-
-12月24日及25日晚餐供应，成人每位$138++，儿童$69++。
-
-节庆外带美食可通过富丽敦酒店的 线上商店 订购，或亲临新加坡富丽敦酒店大堂的The Fullerton Cake Boutique选购。
-
-外带美食须在12月22日前订购，并预留至少三个工作日处理订单。取货及送货日期为11月20日至12月27日。本地外送为每个地点$50（净价），单笔消费满$500可享一次免费外送服务。
-
-若想在酒店享用圣诞自助餐、早午餐或节庆套餐，可通过富丽敦酒店的 餐饮网站 提前订位。询问详情可拨(65) 6877 8943或电邮fullertonshop@fullertonhotels.com。
-
-![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PTF_0XDG--%2Fc_crop%2Ch_962%2Cw_1711%2Cx_1%2Cy_195%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
-
-![谁舍得吃下去？Cedric Grolet圣诞限定甜点美得像艺术品！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--__6DszPc--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_cedric-grolet-5.jpg%3Fitok%3DCjmjdp43&q=75)
-
-![福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WXPSrWTe--%2Fc_crop%2Ch_1125%2Cw_1999%2Cx_1%2Cy_75%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75)
-
-![圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--G6s2zm8f--%2Fc_crop%2Ch_898%2Cw_1597%2Cx_1%2Cy_76%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_tablescape-festive-celebration-set.jpg%3Fitok%3DHGS5R_k_&q=75)
-
-![Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oXY4jHLv--%2Fc_crop%2Ch_866%2Cw_1541%2Cx_1%2Cy_348%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75)
-
-![圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gJPZcaGA--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://www.8world.com/food/christmas-dining-and-takeaway-delights-at-the-fullerton-hotels-3356776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public

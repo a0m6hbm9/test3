@@ -1,4 +1,4 @@
-# 集誌社 The Collecture
+# 集誌社 The Collecture（轉載彙整）
 
 - 官方網站：https://thecollectivehk.com/
 - 授權條款：CC BY（見官方版權聲明）
