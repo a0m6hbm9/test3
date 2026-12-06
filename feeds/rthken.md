@@ -1,3 +1,19 @@
+## Evening News on TV32 - Dec 6
+
+&lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Sunday, Dec 6, 2026&lt;/b&gt;&lt...
+
+Evening News on TV32 - Dec 6
+
+2026-12-06 HKT 20:26
+
+- The final section of the Central Kowloon Bypass opens to traffic amid much fanfare. - Insurance firm Manulife reports a data breach potentially involving 75,000 clients and agents. - Severe flooding hits Peru and Ecuador.
+
+Top stories for Sunday, Dec 6, 2026
+
+> 原文出處：[Evening News on TV32 - Dec 6](https://news.rthk.hk/rthk/en/component/k2/1880505-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Manulife data breach may hit 75,000 individuals
 
 Manulife data breach may hit 75,000 individuals
@@ -116,10 +132,6 @@ Route 6 hailed for its speed upon full commissioning
 
 2026-12-06 HKT 14:56
 
-![Passengers boarded a special open-topped bus run by Citybus to experience Route 6. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880472_1_L_20261206112053.jpg&q=75)
-
-Passengers boarded a special open-topped bus run by Citybus to experience Route 6. Photo: RTHK
-
 The first passengers who boarded a special open-topped bus that travelled along Route 6 on Sunday morning have praised the route for its speed. Route 6, connecting Yau Ma Tei with Tseung Kwan O, was completed after the final section of the Central Kowloon Bypass (Kowloon Bay Section) opened to traffic at 7am. Passengers who took the special bus operated by Citybus were the first to try out the route and said the travelling time was very quick. A man said it only took 15 minutes for the journey from Mong Kok to Tseung Kwan O. "I think I will prioritise using Route 6 from now on, as it’s definitely the most reliable option," he said. "Taking Route 5, Route 7 or Argyle Street, you can sometimes get heavy traffic and it can take more than an hour. "But I don’t have to spend that much time on travelling with this route, since it won’t get that congested." Another passenger also said the route was faster than the MTR, and that he would consider taking it again in the future. The driver of the special bus said the completion of the Central Kowloon Bypass and Route 6 could cut the travel time needed by 10 minutes. He added that road signs were clear and traffic conditions were smooth.
 
 > 原文出處：[Route 6 hailed for its speed upon full commissioning](https://news.rthk.hk/rthk/en/component/k2/1880472-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
@@ -131,10 +143,6 @@ The first passengers who boarded a special open-topped bus that travelled along 
 Hundreds of SMEs sign up for free AI security scans
 
 2026-12-06 HKT 12:11
-
-![As of Saturday noon, nearly 300 applications have been received for the one-off AI-security scan service. Photo: Hong Kong Computer Emergency Response Team Coordination Centre's website](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880471_1_L_20261206111926.jpg&q=75)
-
-As of Saturday noon, nearly 300 applications have been received for the one-off AI-security scan service. Photo: Hong Kong Computer Emergency Response Team Coordination Centre's website
 
 Nearly 300 small and medium-sized enterprises have signed up for free, one-off artificial intelligence security scans due to begin Monday, authorities said, amid a recent wave of cyberattacks in Hong Kong. The Digital Policy Office and the Hong Kong Computer Emergency Response Team Coordination Centre are offering the service to help SMEs and non-governmental organisations identify vulnerabilities in high-risk systems early. Speaking on a Commercial Radio programme on Sunday, Daniel Cheung, Acting Commissioner for Digital Policy, said applications opened on December 1 and, as of Saturday noon, his office had received nearly 300 applications for the one-off service. "In this one-time scan, beyond the scanning itself, we need enterprises to commit to patching the vulnerabilities. After patching, we will help them rescan to confirm whether the vulnerabilities have been fixed. We hope this will help SMEs, especially as they face this wave of AI-enabled attacks," he said. "They may be at a loss and may not know who can help them immediately. They are somewhat different from large enterprises. Large enterprises may be aware of the risk and arrange for companies to help them. SMEs facing this new type of attack may indeed feel anxious." Cheung added that the Digital Policy Office had already spearheaded AI security scans for high-risk, internet-facing government systems, with no major issues detected so far. Hong Kong has seen numerous cyberattacks, from hospitals and universities to insurance companies, with the most recent reported case being an attack on the Water Supplies Department’s electronic application system. Speaking on the same programme, Privacy Commissioner Ada Chung said her office had investigated as quickly as possible and identified some common points. "In some of the large organisations, their own systems were actually fine and were not attacked; the problem lay with the third-party service provider," she said. "We have also seen cases involving smaller organisations whose systems had not been updated in time — for example, their firewalls were already outdated, leaving vulnerabilities that hackers exploited to launch attacks.” Chung urged organisations to review their systems and carry out any patching work.
 
@@ -835,21 +843,3 @@ Asian shares were set for a second week of gains as an AI rout calmed, ahead of 
 Edited by Edmond Fong
 
 > 原文出處：[Hang Seng Index slips amid wait on US jobs data](https://news.rthk.hk/rthk/en/component/k2/1880290-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## HK marks Constitution Day with flag-raising ceremony
-
-HK marks Constitution Day with flag-raising ceremony
-
-2026-12-04 HKT 09:58
-
-![Paul Lam says only when the Constitution is genuinely implemented can the rule of law be upheld.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880291_1_L_20261204095838.jpg&q=75)
-
-Paul Lam says only when the Constitution is genuinely implemented can the rule of law be upheld.
-
-The Security Bureau led the disciplined services in a flag-raising ceremony on Friday to mark Constitution Day. The ceremony was officiated by Secretary for Justice Paul Lam. A disciplined services honour guard and flag-raising contingent of more than 100 personnel marched in with a Chinese-style foot drill, the national anthem was played and the national and SAR flags were raised, with a Government Flying Service helicopter performing a flypast salute. In his address, Lam said the SAR published its first five-year plan in September this year – the first development plan drawn up since the handover – and that it aligns proactively with the national 15th Five-Year Plan, describing the move as a milestone. He said the plan is an important demonstration of Hong Kong exercising a high degree of autonomy and planning its own development, under the constitutional framework of "one country, two systems" established by the Constitution and the Basic Law. Lam said watching the national and regional flags rise was a profound reminder that the spirit and authority of the Constitution lie in its implementation. Only when the Constitution is genuinely implemented can the rule of law be upheld, citizens' rights be protected, and national stability and development be ensured, he said. He added that Hong Kong is an inalienable part of the country and shares its fate, and that every resident should deepen their constitutional awareness and act in accordance with the constitutional order formed by the Constitution and the Basic Law. He urged the public to uphold the dignity and authority of the Constitution and to abide by the principle of the supremacy of the Constitution. Lam said the Constitution is the root, and when the root is deep the leaves flourish, expressing the hope that every resident, under the Constitution's solid protection, will walk in step with the country towards a better future.
-
-Edited by Cecil Wong
-
-> 原文出處：[HK marks Constitution Day with flag-raising ceremony](https://news.rthk.hk/rthk/en/component/k2/1880291-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

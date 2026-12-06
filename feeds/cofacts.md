@@ -1,3 +1,13 @@
+## https://www.facebook.com/share/r/1ADMK9unrM/?mibextid=wwXIfr
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1ADMK9unrM/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1ADMK9unrM/?mibextid=wwXIfr](https://cofacts.tw/article/pw04x42f9fcd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.facebook.com/reel/1705558620532722/?referral_source=external_link&su…
 
 *2026-12-06｜Cofacts 真的假的（社群查核資料）*
@@ -1599,13 +1609,3 @@ https://line.me/ti/p/~@206xrkux
 +
 
 > 原文出處：[6:35](https://cofacts.tw/article/tjldSKIBEY7yIwhpZlgj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 顧立雄所屬國防部涉嫌違法公務人員服務法貪凟罪給你幾億且向美國買東西幾千億。
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-顧立雄所屬國防部涉嫌違法公務人員服務法貪凟罪給你幾億且向美國買東西幾千億。
-
-> 原文出處：[顧立雄所屬國防部涉嫌違法公務人員服務法貪凟罪給你幾億且向美國買東西幾千億。](https://cofacts.tw/article/12io31oo99249)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

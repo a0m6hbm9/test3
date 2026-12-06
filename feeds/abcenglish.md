@@ -1,3 +1,13 @@
+## Teenager rescued after losing jet ski key in waters off Rottnest Island
+
+*2026-12-06｜Briana Shepherd*
+
+A 19-year-old stranded on a jet ski off Rottnest Island for about eight hours yesterday has thanked his rescuers.
+
+> 原文出處：[Teenager rescued after losing jet ski key in waters off Rottnest Island](https://www.abc.net.au/news/2026-12-06/teenager-stranded-on-jetski-near-rottnest-thanks-rescuers/107467752)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Live: Piastri starts fifth as F1 finale has maiden pole sitter
 
 *2026-12-06｜Michael Doyle*
@@ -235,13 +245,3 @@ After completing 36 of some of the toughest triathlons in the world, this 60-yea
 Neither WBBL champions the Sydney Sixers nor the beaten Perth Scorchers are happy with the pitch after a low-scoring final at North Sydney Oval.
 
 > 原文出處：[WBBL final a thriller but sides declare pitch a fizzer](https://www.abc.net.au/news/2026-12-06/wbbl-final-a-thriller-but-sides-declare-pitch-a-fizzer/107467084)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Fire fighting on Tasmania's East Coast, Flinders Island disrupted by high winds
-
-*2026-12-05*
-
-Work on strengthening containment lines around an uncontrolled vegetation fire on Tasmania's east coast has been hampered by forecast damaging winds.
-
-> 原文出處：[Fire fighting on Tasmania's East Coast, Flinders Island disrupted by high winds](https://www.abc.net.au/news/2026-12-06/fire-crews-conduct-back-burning-tasmania-east-coast-sunday/107466994)｜授權：版權屬澳洲廣播公司（ABC）及公眾

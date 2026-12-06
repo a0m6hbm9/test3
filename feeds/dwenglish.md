@@ -1,3 +1,13 @@
+## German car industry lags in international comparison
+
+*2026-12-06*
+
+Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is facing a multitude of challenges, particularly from China.
+
+> 原文出處：[German car industry lags in international comparison](https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Search resumes for missing MH370 plane, families say
 
 *2026-12-06*
@@ -185,16 +195,6 @@ Mike Waltz, the former national security adviser, has been named as new White Ho
 The man was hospitalized and is undergoing surgery, according to police officials in San Antonio. It is the latest such incident amid the Trump administration's immigration crackdown.
 
 > 原文出處：[US immigration agent shoots, critically injures man in Texas](https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## US F-16 fighter jet goes down near Strait of Hormuz
-
-*2026-12-05*
-
-It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.
-
-> 原文出處：[US F-16 fighter jet goes down near Strait of Hormuz](https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
