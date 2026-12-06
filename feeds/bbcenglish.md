@@ -78,6 +78,16 @@ BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow
 
 
 ---
+## Meet the teenager balancing Disney fame with a pop breakthrough
+
+*2026-12-06*
+
+The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.
+
+> 原文出處：[Meet the teenager balancing Disney fame with a pop breakthrough](https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## The games that made 2026 and the ones you might have missed
 
 *2026-12-06*
@@ -118,13 +128,33 @@ The government says oracy should be the foundation of every lesson in English sc
 
 
 ---
-## BBC speaks to journalist who witnessed Fort Hood firing squad execution
+## Mild start to the week ahead of cooler weather later
 
 *2026-12-06*
 
-Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.
+This week's weather is forecast to be less disruptive and remain fairly mild for early December.
 
-> 原文出處：[BBC speaks to journalist who witnessed Fort Hood firing squad execution](https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Mild start to the week ahead of cooler weather later](https://www.bbc.co.uk/weather/articles/c64gn5j7jq1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Hamas military chief killed in overnight Gaza strike
+
+*2026-12-06*
+
+The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".
+
+> 原文出處：[Hamas military chief killed in overnight Gaza strike](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Chicago Med star Marlyne Barrett dies aged 48
+
+*2026-12-06*
+
+The TV actress, who also appeared in The Wire, died after a "brief illness", a representative told People magazine.
+
+> 原文出處：[Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,16 +168,6 @@ The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one 
 
 
 ---
-## Hamas military chief killed in overnight Gaza strike, says IDF
-
-*2026-12-06*
-
-The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".
-
-> 原文出處：[Hamas military chief killed in overnight Gaza strike, says IDF](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Surfer dies in shark attack in eastern Australia
 
 *2026-12-06*
@@ -158,33 +178,23 @@ Police said the remains of a man in his 20s were found during a search and rescu
 
 
 ---
-## The Disney star who turned Eurovision setback into pop success
+## Woman injured after pipe bomb posted through letterbox
 
 *2026-12-06*
 
-The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.
+Police say the device exploded in the hallway of the house, causing minor injuries to the woman.
 
-> 原文出處：[The Disney star who turned Eurovision setback into pop success](https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Woman injured after pipe bomb posted through letterbox](https://www.bbc.co.uk/news/articles/cmglr5r95002o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Do you need a back-up bank account? Why millions of people already have one
+## The Christmas couple spreading joy to others as they remember their own loss
 
-*2026-12-06*
+*2026-12-05*
 
-From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.
+A semi-detached home in Bradford is a local landmark for children excited for the big day.
 
-> 原文出處：[Do you need a back-up bank account? Why millions of people already have one](https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Five celestial events to look out for this winter
-
-*2026-12-06*
-
-Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.
-
-> 原文出處：[Five celestial events to look out for this winter](https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The Christmas couple spreading joy to others as they remember their own loss](https://www.bbc.co.uk/news/articles/cqp837k2n85xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -205,16 +215,6 @@ Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advi
 The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.
 
 > 原文出處：[Watch: World's largest wildlife crossing opens in California](https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Got the winter itch? Here's why - and how to treat it
-
-*2026-12-03*
-
-Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.
-
-> 原文出處：[Got the winter itch? Here's why - and how to treat it](https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -258,6 +258,16 @@ A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winn
 
 
 ---
+## Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?
+
+*2026-12-06*
+
+Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.
+
+> 原文出處：[Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?](https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Why Euro 2028 draw is so complicated - and what it means for the co-hosts
 
 *2026-12-06*
@@ -288,16 +298,6 @@ England pace bowler Josh Tongue will miss the Test and one-day series in South A
 
 
 ---
-## Australia prepared for boos and Bancroft misses out
-
-*2026-12-06*
-
-Travis Head says the Australia team are "prepared" for a hostile reception from their own fans in the Test series against New Zealand as fellow batter Cameron Bancroft misses out on a place in the squad.
-
-> 原文出處：[Australia prepared for boos and Bancroft misses out](https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Who has qualified for 2027 Women's World Cup?
 
 *2026-12-06*
@@ -305,13 +305,3 @@ Travis Head says the Australia team are "prepared" for a hostile reception from 
 BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.
 
 > 原文出處：[Who has qualified for 2027 Women's World Cup?](https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## What does missing World Cup mean for women's football in Scotland?
-
-*2026-12-06*
-
-Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.
-
-> 原文出處：[What does missing World Cup mean for women's football in Scotland?](https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

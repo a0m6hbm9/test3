@@ -1,3 +1,25 @@
+## 从一顿饭到一段情谊 人力部推新书分享客工故事
+
+一顿饭、一份家乡的味道，也能成为人与人之间建立情谊的桥梁。为配合每年12月18日的国际客工日，人力部推出一本新书，展现客工与本地社区如何通过美食建立情谊。
+
+名为《Our Migrants’Circle》的新书是三年前出版的一本食谱集《Our Migrants' Kitchen》的续篇，共收录12个故事，讲述九种不同国籍人士的生活经历。
+
+其中一个故事讲述三名印度籍客工，每天在宿舍一起下厨、分享美食，在远离家乡的日子里互相扶持。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VxD5jjJ2--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fgrab_20261206_185823_2272.jpg%3Fitok%3DZJYpG0_g&q=75)
+
+名为“Our Migrants’Circle”的新书。
+
+人力部政务部长迪内希今天（6日）在淡滨尼天地主持新书推介仪式时说，美食能拉近国人与客工之间的距离，增进彼此的了解。
+
+迪内希说：“我们的客工和外籍女佣为维持新加坡的运作做出巨大的贡献，让国人能够从事其他工作。因此，我们是互补的。表达感激的最好方式，就是向他们说声谢谢，并增进彼此的了解。”
+
+公众明年起可到公共图书馆借阅这本书，多种语言的电子书译本也将在本月底前推出。
+
+> 原文出處：[从一顿饭到一段情谊 人力部推新书分享客工故事](https://www.8world.com/singapore/mom-our-migrants-circle-book-launch-3361956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 钟点家政服务需求持续增加 参与计划公司五年增近三倍
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9zeYbOrV--%2Fc_crop%2Ch_899%2Cw_1599%2Cx_1%2Cy_247%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_18.49.23.jpeg%3Fitok%3DMprZmFkF&q=75)
@@ -86,10 +108,6 @@ The police said the accident involved a car and was believed to have been caused
 ---
 ## 新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hnxDGuGi--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fsoh_rui_yong_byd_singapore_intl_marathon_day_3.jpg%3Fitok%3DGHbFM9Dt&q=75)
-
-我国长跑名将苏睿勇拿下新加坡国际马拉松男子组冠军，勇夺七连冠。（图：比亚迪新加坡国际马拉松）
-
 新加坡国际马拉松赛今天（6日）落下帷幕。我国长跑名将苏睿勇拿下男子组冠军，勇夺七连冠，并赢得3万元冠军奖金。
 
 女子组的桂冠则被卫冕冠军施文丽收入囊中。这也是她连续第四次赢得这个项目的冠军。
@@ -127,8 +145,6 @@ Singapore International Marathon
 
 ---
 ## 我国计划首次委任常驻阿曼大使 加强两国外交关系
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--72wTU7kf--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Ftharman_in_oman.jpg%3Fitok%3DearBSa0P&q=75)
 
 我国计划首次委任常驻阿曼大使，进一步加强在当地的外交联系。正在阿曼进行国事访问的尚达曼总统表示，这体现了我国致力于深化同阿曼的双边伙伴关系，以及加强在海湾地区外交联系的决心。
 
@@ -294,8 +310,6 @@ Photos circulating online showed a large hole smashed through the flat unit's br
 ---
 ## 渣打银行网上和手机银行服务陆续恢复 金管局正跟进原因
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--AhVYJXq7--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F05%2F19%2F2026-05-19_15h56_55.png%3Fitok%3DIFRupH4U&q=75)
-
 新加坡渣打银行的网上和手机银行服务中断一天后逐渐恢复正常，用户在今天（6日）中午开始可使用相关服务进行转账。渣打银行官网有关服务中断的告示也已经撤下。
 
 渣打银行今天下午发文证实，在进行旨在加强安全性的预防性维修工作后，银行正从手机银行应用程序开始，陆续恢复在本地的服务。 金融管理局发言人今天向《8视界新闻网》证实，渣打银行集团决定在多个市场实施额外的网络安全管控措施后，新加坡渣打银行昨天（5日）通知金管局，已暂时停止网上和手机银行服务。 金管局正密切跟进服务中断的情况和根本原因。银行已向金管局保证，将致力于在确保安全的情况下，尽快恢复网上和手机银行服务。 当局也要求银行确保客户在服务暂时中断期间，仍可通过其他渠道使用银行服务。 新加坡渣打银行是在昨天下午2点左右在Facebook发文说，网上和手机银行服务暂时无法使用，并对所造成的不便致歉。银行昨天答复《8视界新闻网》询问时证实消息，但没有透露服务中断的原因。 有用户在网上留言表示，服务早在昨天早上7点就已中断，无法登录系统。
@@ -320,37 +334,101 @@ Photos circulating online showed a large hole smashed through the flat unit's br
 
 
 ---
-## 后港男子见警员就逃 被捕后遭搜出电子烟
+## 以军击毙哈马斯军事部门负责人 哈马斯发言人证实死讯
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--UYK3nk5m--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F05%2F19%2F20260519_arrested_istock.jpg%3Fitok%3D3OQKritB&q=75)
+以色列军方表示，在夜间对卡萨地带发动的袭击中，击毙巴勒斯坦武装组织哈马斯军事部门负责人斯贝赫。《路透社》报道，以色列总理内坦亚胡和国防部长发表联合声明说，斯贝赫（Nafez Sbeih）曾参与针对以色列平民和士兵的袭击。以色列将继续向哈马斯所有领导人追究责任。哈马斯发言人随后在社交媒体平台X发文，证实这名领导人的死讯。当地居民和医护人员表示，袭击共造成六人死亡，其中包括两名儿童。针对包括两名儿童在内的其他人员在袭击中丧命的报道，以色列军方发言人通过简讯回应说，以军已采取措施，尽可能减少对平民造成的伤害。自去年10月在美国斡旋下达成停火协议以来，以色列几乎每天都对卡萨地带发动袭击。以色列称，袭击目标是曾参与袭击以色列平民和士兵，或对驻扎在卡萨地带的士兵构成威胁的哈马斯武装人员。卡萨卫生部门官员说，自去年10月停火协议生效以来，卡萨已有超过1700名巴勒斯坦人丧命。
 
-一名34岁男子在后港见到警员后拔腿就跑，被追捕时还推搡警员、爆粗口，最终遭逮捕。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Hwuqs-_G--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_202329.png%3Fitok%3D7BhPC91H&q=75)
 
-警方昨天（5日）下午约1点40分接获来自后港1道第105座组屋的求助电话。警员到场后，发现男子正在接受民防部队医护人员的救护，男子见到警员后随即逃跑。
+以色列军方称，夜间空袭卡萨地带，击毙哈马斯军事部门负责人斯贝赫。
 
-警方也从男子身上搜出电子烟和烟弹，并将涉及电子烟的案件交由卫生科学局处理。案件仍在调查中。
+哈马斯证实斯贝赫死亡；当地居民和医护人员称，袭击共造成6人死亡，包括2名儿童。
 
-Hougang man runs at sight of police, arrested with e-vaporiser
+以色列称将继续追究哈马斯领导人责任；卡萨卫生部门称，去年10月停火以来逾1700名巴勒斯坦人丧命。
 
-A 34-year-old man in Hougang fled on foot upon seeing police officers. During the pursuit, he shoved the officers and hurled vulgarities, before eventually being arrested.
+Israeli military kills Hamas military department chief, spokesperson confirms death
 
-Police said they received a call for assistance at about 1.40pm yesterday (Dec 5) from Block 105 Hougang Avenue 1. When officers arrived, they found the man receiving treatment from SCDF paramedics. He immediately fled upon seeing the officers.
+The Israeli military said an overnight air strike in the Gaza Strip killed Sbeih, the head of Hamas' military department. Hamas confirmed Sbeih's death. Local residents and medical workers said the attack killed six people in total, including two children. Israel said it will continue to hold Hamas leaders accountable, while Gaza health authorities said more than 1,700 Palestinians have been killed since the ceasefire in October last year.
 
-Police also found a vaporiser and a pod on him, and referred the vaporiser related case to the Health Sciences Authority. Investigations are ongoing.
+以色列军方表示，，击毙巴勒斯坦武装组织哈马斯军事部门负责人斯贝赫。
 
-一名34岁男子见到警员后拔腿就跑，被追捕时还推搡警员、爆粗口，最终遭逮捕。警方也从他的身上搜出电子烟和烟弹。
+《路透社》报道，以色列总理内坦亚胡和国防部长发表联合声明说，斯贝赫（Nafez Sbeih）曾参与针对以色列平民和士兵的袭击。以色列将继续向哈马斯所有领导人追究责任。
 
-新加坡警察部队今天（6日）答复《8视界新闻网》询问时证实，昨天（5日）下午约1点40分接获来自后港1道第105座组屋的求助电话。
+哈马斯发言人随后在社交媒体平台X发文，证实这名领导人的死讯。
 
-警员到场后，发现一名男子正在接受民防部队医护人员的救护。
+当地居民和医护人员表示，袭击共造成六人死亡，其中包括两名儿童。
 
-“男子见到警员后拔腿就跑，警员随即追赶并将他扣留。过程中，男子推搡一名警员，还对他爆粗口。”
+针对包括两名儿童在内的其他人员在袭击中丧命的报道，以色列军方发言人通过简讯回应说，以军已采取措施，尽可能减少对平民造成的伤害。
 
-这名男子因涉嫌暴力阻碍公务员执行职务，以及辱骂公务员而被捕。
+自去年10月在美国斡旋下达成停火协议以来，以色列几乎每天都对卡萨地带发动袭击。
 
-警方也从男子的身上搜出一个电子烟和一个烟弹，有关电子烟的案件已交由卫生科学局处理。
+以色列称，袭击目标是曾参与袭击以色列平民和士兵，或对驻扎在卡萨地带的士兵构成威胁的哈马斯武装人员。
 
-> 原文出處：[后港男子见警员就逃 被捕后遭搜出电子烟](https://www.8world.com/singapore/man-arrest-criminal-force-against-police-vape-and-pod-found-3361676)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+卡萨卫生部门官员说，自去年10月停火协议生效以来，卡萨已有超过1700名巴勒斯坦人丧命。
+
+> 原文出處：[以军击毙哈马斯军事部门负责人 哈马斯发言人证实死讯](https://www.8world.com/world/israeli-military-says-chief-of-hamas-armed-wing-killed-in-gaza-strike-3362116)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 防护服着火仍奋力灭火 哈萨克斯坦消防员获表彰
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--jI5UIVOm--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_202059.png%3Fitok%3DT67Cj64h&q=75)
+
+通加托夫不顾防护服着火，仍坚持奋力灭火，与队友成功救出及疏散11人。（图：Tengrinews.kz）
+
+哈萨克斯坦一名28岁消防员不顾防护服着火，仍坚持奋力灭火，与队友成功救出及疏散11人。他的英勇表现获网民纷纷点赞。哈萨克斯坦总统托卡耶夫随后向他授勋，表彰他英勇无私、尽忠职守的精神。 哈萨克斯坦媒体Tengrinews.kz报道，这名消防员是28岁的通加托夫（Dauren Tungatov），在首都阿斯塔纳第十消防站担任高级消防救援人员。 阿斯塔纳科什卡尔巴耶夫街（Koshkarbayev Street）一处住宅区的三楼单位星期五（4日）发生火患，通加托夫参与灭火救援行动。
+
+社交媒体流传的视频显示，通加托夫在灭火过程中，身上的防护服已燃起火焰，但他仍坚持奋力灭火。 哈萨克斯坦紧急情况部随后证实，通加托夫在灭火过程中手部受伤，所幸没有生命危险。他身穿的专业防护装备有效抵挡了高温。 消防人员从浓烟弥漫的楼梯间救出一人，并成功疏散另外十人。火势于当天早上8点43分完全扑灭。
+
+相关视频在网上广泛流传，不少网民纷纷赞扬通加托夫的英勇表现，并关心他的伤势。 也有网民关注消防员的薪资待遇，认为他们冒着生命危险拯救他人，理应获得更高的薪酬。 有网民留言说：“这些人应该获得很高的薪水。他们冒着生命危险，离开家人去拯救他人。” 哈萨克斯坦总统托卡耶夫随后签署总统令，向通加托夫颁发三级艾宾勋章（Aibyn Order），表彰他在危急关头尽忠职守，展现非凡勇气及无私奉献的精神。
+
+> 原文出處：[防护服着火仍奋力灭火 哈萨克斯坦消防员获表彰](https://www.8world.com/world/kazakh-firefighter-honoured-for-bravery-after-astana-blaze-3362111)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 英情报官员警告AI或酿灾难性风险 伦敦爆发大规模反AI示威
+
+英国军情六处处长警告，AI可能带来灾难性风险，全球须准备应对大范围复杂网络动荡。
+
+他指出，AI可能被用于研发武器，甚至攻击国家关键基础设施。
+
+伦敦数百人游行反AI，呼吁加强监管和提高透明度、问责。
+
+UK intelligence chief warns AI could pose catastrophic risks as large anti-AI protest breaks out in London
+
+The head of Britain's MI6 warned that AI could pose catastrophic risks and that the world must prepare for widespread, complex cyber disruptions. He said AI could be used to develop weapons and even attack countries' critical infrastructure. Hundreds of people marched in London to protest against AI, calling for tighter regulation and greater transparency and accountability.
+
+英国首席情报官员警告，人工智能可能带来灾难性风险，全球应做好准备，应对未来一段时期大范围且复杂的网络动荡。在这同时,伦敦街头爆发大规模的反人工智能示威活动。
+
+数百名示威者从英国广播公司总部外一路朝唐宁街游行，抗议人工智能带来的潜在危害，并呼吁加强监管。这场示威活动由30多个倡议团体和非营利组织联合发起。
+
+倡议组织副主任文森特说：“早就应该提高人工智能的透明度和问责，是时候从硅谷手中收回权力交还给民众。”
+
+英国军情六处处长梅特雷韦利在多哈论坛上警告，人工智能可能被用来研发武器，甚至攻击国家关键基础设施。
+
+梅特雷韦利强调，各国必须携手合作，防止人工智能的发展超出人类的控制。
+
+Artificial Intelligence
+
+> 原文出處：[英情报官员警告AI或酿灾难性风险 伦敦爆发大规模反AI示威](https://www.8world.com/world/uk-ai-protest-3362071)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 胡塞武装恫言袭击利雅得地标与沙特阿美 沙特联军果断反击
+
+中东局势持续紧张，也门胡塞武装恫言将袭击沙特阿拉伯首都利雅得的地标性摩天大楼法沙利塔以及石油巨头沙特阿美的总部。沙特领导的联军随后表示对胡塞武装发动了果断的军事回应。
+
+也门胡塞武装星期六通报，沙特领导的联军对也门首都在内的多个省份发动了空袭，造成至少八人丧命,十人受伤，并称过去24小时内遭遇沙特超过90次的空袭和导弹袭击，遇袭目标包括民用设施。
+
+而在伊朗方面，伊朗革命卫队海军表示，有五艘违例的油槽船在霍尔木兹海峡东部水域爆炸起火，并指这些船只关掉了导航系统，试图通过未经批准的航道非法运输石油。
+
+伊朗外长阿拉格齐出席多哈论坛时强调，美伊局势依然十分危险。
+
+伊朗外长阿拉格齐说：“当前的区域局势谁都不乐见。没有和平也没有战争比打仗更糟。当然我们对于开战或是和平都做好了准备。针对下一场战役,我们的准备比之前更充分。同时我们愿意以和平和外交应对。一切看美国如何决定。”
+
+他也表示如果美国接受伊朗的要求，德黑兰愿意通过外交途径解决这场纷争。
+
+> 原文出處：[胡塞武装恫言袭击利雅得地标与沙特阿美 沙特联军果断反击](https://www.8world.com/world/mideast-crisis-3362056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -440,10 +518,6 @@ Cindy事后在社交媒体发文，质疑航空公司究竟依据什么标准挑
 ---
 ## 纽约华裔厨师遭围殴身亡 万人游行示威伸张正义
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Z_c5ug6M--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F0612subway.jpg%3Fitok%3DhoQabkV2&q=75)
-
-示威民众穿过布鲁克林大桥（Brooklyn Bridge），游行至市政厅公园（City Hall Park）。（图：Fox News）
-
 美国纽约一名华裔厨师在地铁车厢内遭人围殴， 最终伤重不治 ，引发民众对公共交通安全及社会治安问题的不满。约1万名民众日前走上街头，要求市政府采取行动改善治安。
 
 美国福克斯新闻（Fox News）报道，当地时间星期六（5日），示威者从布鲁克林的卡德曼广场（Cadman Plaza）出发，穿过布鲁克林大桥（Brooklyn Bridge），游行至市政厅公园（City Hall Park）。
@@ -530,147 +604,7 @@ Cindy事后在社交媒体发文，质疑航空公司究竟依据什么标准挑
 
 
 ---
-## 韩国总统李在明夫妇正式入住青瓦台 总统府时隔四年多全面恢复功能
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3PLIBfLD--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_163113.png%3Fitok%3DmMkuf6Uj&q=75)
-
-韩国总统李在明夫妇正式入住位于总统府青瓦台的总统官邸。（图：韩联社）
-
-韩国总统李在明夫妇已迁入青瓦台总统官邸，青瓦台时隔1672天全面恢复原有功能。
-
-李在明上任后决定把总统办公室和官邸从首尔龙山区迁回青瓦台；总统办公室已于去年12月先行迁回。
-
-前总统尹锡悦2022年上任后曾将总统办公室和官邸迁离青瓦台至龙山区。
-
-South Korean President Lee Jae Myung and wife officially move into Blue House, Istana fully resumes functions after more than 4 years
-
-South Korean President Lee Jae Myung and his wife have moved into the Blue House presidential residence, with the Blue House fully resuming its original functions 1,672 days later. After taking office, Lee decided to move the presidential office and residence back to the Blue House from Seoul's Yongsan District; the presidential office had already moved back last December. Former president Yoon Suk Yeol had moved the presidential office and residence from the Blue House to Yongsan District after taking office in 2022.
-
-韩国总统李在明夫妇正式入住位于总统府青瓦台的总统官邸，青瓦台时隔四年多全面恢复原有功能。
-
-《韩联社》报道，随着青瓦台总统官邸的翻修工程竣工，李在明已经迁入官邸。
-
-李在明自去年6月上任以来，一直同夫人金惠景住在首尔龙山区的总统官邸。
-
-韩国前总统尹锡悦在2022年上任后，将总统办公室和官邸从青瓦台迁移到龙山区。
-
-李在明上任后决定将两者迁回青瓦台，但由于官邸仍在翻修，总统办公室在去年12月率先迁回。
-
-青瓦台发表声明说，随着总统官邸迁回原址，青瓦台时隔1672天，全面恢复原有功能。
-
-> 原文出處：[韩国总统李在明夫妇正式入住青瓦台 总统府时隔四年多全面恢复功能](https://www.8world.com/world/south-korean-president-lee-and-wife-complete-cheong-wa-dae-return-after-1-3361876)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 澳洲一名男子海边冲浪 遭鲨鱼袭击身亡
-
-澳大利亚新南威尔士州一名男子在海边冲浪时遭鲨鱼袭击身亡。综合《路透社》和《法新社》报道，事件发生在今天（6日）清晨，地点是悉尼以南的纳鲁马镇（Narooma）汉德克奇夫海滩（Handkerchief Beach）。警方接获通报，指一名20多岁的男子遭鲨鱼咬伤后没有再浮出水面，随即展开搜救行动，并发现人体遗骸和部分冲浪板。事发地点周边的海滩已关闭，直到另行通知。当地市长哈彻（Mathew Hatcher）向死者家属和朋友表达慰问，并呼吁民众遵守海滩关闭规定，切勿下水，以及听从紧急救援部门的指示。澳洲今年已发生多起致命鲨鱼袭击事件。今年9月，一名男子在珀斯附近一处热门海滩游泳时遭鲨鱼袭击身亡，成为澳洲今年第五名死于鲨鱼袭击的人。数据显示，自1791年以来，澳洲共发生约1300起鲨鱼相关事件，其中超过260起为致命袭击。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Pj0ojxNN--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_154243.png%3Fitok%3DMxir4DUd&q=75)
-
-澳洲悉尼以南的纳鲁马镇。（图：iStock）
-
-澳大利亚新南威尔士州一名20多岁男子6日清晨在纳鲁马镇海边冲浪时遭鲨鱼袭击身亡。
-
-警方搜救后发现人体遗骸和部分冲浪板；事发周边海滩已关闭，直到另行通知。
-
-当地市长慰问死者亲友，并呼吁民众遵守海滩关闭规定、听从救援部门指示。
-
-Man killed in shark attack while surfing off Australian beach
-
-A man in his 20s was killed in a shark attack while surfing off Narooma in New South Wales, Australia, early on the morning of the 6th. After a search, police found human remains and part of a surfboard. Beaches around the area have been closed until further notice. The local Mayor expressed condolences to the victim's family and friends, and urged the public to comply with the beach closures and follow the instructions of rescue authorities.
-
-澳大利亚新南威尔士州一名男子在海边冲浪时遭鲨鱼袭击身亡。
-
-综合《路透社》和《法新社》报道，事件发生在今天（6日）清晨，地点是悉尼以南的纳鲁马镇（Narooma）汉德克奇夫海滩（Handkerchief Beach）。
-
-警方接获通报，指一名20多岁的男子遭鲨鱼咬伤后没有再浮出水面，随即展开搜救行动，并发现人体遗骸和部分冲浪板。
-
-事发地点周边的海滩已关闭，直到另行通知。
-
-当地市长哈彻（Mathew Hatcher）向死者家属和朋友表达慰问，并呼吁民众遵守海滩关闭规定，切勿下水，以及听从紧急救援部门的指示。
-
-澳洲今年已发生多起致命鲨鱼袭击事件。今年9月，一名男子在珀斯附近一处热门海滩游泳时遭鲨鱼袭击身亡，成为澳洲今年第五名死于鲨鱼袭击的人。
-
-数据显示，自1791年以来，澳洲共发生约1300起鲨鱼相关事件，其中超过260起为致命袭击。
-
-> 原文出處：[澳洲一名男子海边冲浪 遭鲨鱼袭击身亡](https://www.8world.com/world/shark-attacks-surfer-in-eastern-australia-remains-found-3361836)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美国中央情报局局长大致证实 黄乐与中国情报机构有关联
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--p3VB8kGM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2Fscreenshot_2026-11-12_100555.png%3Fitok%3DgU7oPFu1&q=75)
-
-女商人黄乐和英伟达首席执行官黄仁勋。（图：X / @vivilinsv）
-
-美国中央情报局局长拉特克利夫大致证实，涉嫌窃取英伟达机密的中国女商人黄乐同中国情报机构存在联系。
-
-《纽约时报》报道，拉特克利夫（John Ratcliffe）在加利福尼亚州出席里根国防论坛（Reagan National Defense Forum），接受福克斯新闻主持人访问时，首次公开谈论围绕英伟达的风波。
-
-为避免泄露机密情报，他措辞谨慎，但透露多个情报机构曾展开行动，追踪中国女商人黄乐的活动，以及中国获取晶片的相关行动。
-
-他也指出，英伟达首席执行官黄仁勋持有美国安全许可，理应按规定申报两人的关系。不过，他没有进一步透露有关黄仁勋安全许可的详情，指涉及美国公民的事务应由其他情报机构处理。
-
-《纽约时报》今年10月底首次披露，黄仁勋同黄乐关系密切，而女方曾同中国国家安全部接触，并向有关部门提供信息。
-
-黄仁勋上个月一度卸下英伟达首席执行官职务，之后在美国总统特朗普政府的游说下，获董事会恢复职务。
-
-黄仁勋日前出席美国国会听证会时承认，没有向联邦政府申报两人的婚外情，但否认曾向女方透露敏感信息。
-
-拉特克利夫说，庆幸有关问题在美国仍在人工智能竞赛中占据领先地位之际曝光。
-
-他也将人工智能的发展和核武器的发展相提并论，强调美国必须继续保持技术领先优势。
-
-![美国中央情报局局长大致证实 黄乐与中国情报机构有关联](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5O6xnyIU--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2Fscreenshot_2026-11-12_100555.png%3Fitok%3DmJBEDD7x&q=75)
-
-![黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FJQIFppB--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-03T171626Z_1145189916_RC2F0PAONC2X_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG%3Fitok%3DOyWiufyS&q=75)
-
-![黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--o3cIPJK4--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjensen.jpg%3Fitok%3Dc_XoB2TQ&q=75)
-
-![黄仁勋11个小时供证过程中 共有260次回答“不知道”或“不记得”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4Zquqy4r--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F11%2F1111jensen.jpeg%3Fitok%3D1dNjtb1L&q=75)
-
-> 原文出處：[美国中央情报局局长大致证实 黄乐与中国情报机构有关联](https://www.8world.com/world/stealing-secrets-from-nvidia-3361826)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 斯里兰卡捣毁网络诈骗中心 逮捕120名外籍人士
-
-斯里兰卡警方捣毁一个网络诈骗中心，并逮捕120名外籍人士。《法新社》报道，斯里兰卡警方根据中国当局提供的情报，突击搜查一个涉嫌从事网络诈骗的中心，并逮捕了39名中国人、79名越南人和两名柬埔寨人。所有嫌疑人将被还押到这个月16日。斯里兰卡警方上个月和中国达成协议，加强网络诈骗案件的调查工作，同时也向美国联邦调查局寻求协助，以提升技术能力。当局指出，由于斯里兰卡的签证规定相对宽松，加上拥有稳定的高速互联网基础设施，越来越多国际诈骗集团将犯罪活动转移到当地。这些犯罪集团和东南亚各地大量涌现的诈骗园区有关，通过虚假恋爱关系、虚假加密货币投资项目和欺诈性博彩平台等手段，诱骗受害者。今年以来，斯里兰卡警方已逮捕超过1200名涉嫌参与网络犯罪的外籍人士，其中大多数来自中国、越南和印度。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GcK_--gk--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F08%2F28%2Fscam_0.jpg%3Fitok%3DbB4WJoAM&q=75)
-
-斯里兰卡警方捣毁一个网络诈骗中心，逮捕120名外籍嫌疑人。
-
-警方根据中国情报展开突击；嫌疑人包括39名中国人、79名越南人和2名柬埔寨人，将还押至本月16日。
-
-斯里兰卡今年已逮捕逾1200名涉网络犯罪外籍人士；当局指宽松签证和高速网络吸引国际诈骗集团转移活动。
-
-Sri Lanka busts scam centre, arrests 120 foreigners
-
-Sri Lankan police busted an online scam centre and arrested 120 foreign suspects. The raid was carried out based on intelligence from China; the suspects include 39 Chinese nationals, 79 Vietnamese and two Cambodians, and will be remanded until the 16th of this month. Sri Lanka has arrested more than 1,200 foreigners linked to cybercrime this year; authorities said lax visa rules and high-speed internet had attracted international scam syndicates to shift their operations there.
-
-斯里兰卡警方捣毁一个网络诈骗中心，并逮捕120名外籍人士。
-
-《法新社》报道，斯里兰卡警方根据中国当局提供的情报，突击搜查一个涉嫌从事网络诈骗的中心，并逮捕了39名中国人、79名越南人和两名柬埔寨人。所有嫌疑人将被还押到这个月16日。
-
-斯里兰卡警方上个月和中国达成协议，加强网络诈骗案件的调查工作，同时也向美国联邦调查局寻求协助，以提升技术能力。
-
-当局指出，由于斯里兰卡的签证规定相对宽松，加上拥有稳定的高速互联网基础设施，越来越多国际诈骗集团将犯罪活动转移到当地。
-
-这些犯罪集团和东南亚各地大量涌现的诈骗园区有关，通过虚假恋爱关系、虚假加密货币投资项目和欺诈性博彩平台等手段，诱骗受害者。
-
-今年以来，斯里兰卡警方已逮捕超过1200名涉嫌参与网络犯罪的外籍人士，其中大多数来自中国、越南和印度。
-
-> 原文出處：[斯里兰卡捣毁网络诈骗中心 逮捕120名外籍人士](https://www.8world.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3361821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 傅雪鏵成为新加坡首位赛艇世界冠军
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lp2nsrxM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fcopy_of_w.e.f_24_oct_2024_yt_template_7.jpg%3Fitok%3DR8-95kcb&q=75)
-
-新加坡赛艇好手傅雪鏵。（图：Instagram/@joanpohxuehua）
 
 新加坡赛艇选手傅雪鏵在英国伯明翰室内赛艇世界锦标赛夺得女子轻量级500米冠军，成为新加坡首位赛艇世界冠军。
 
