@@ -4,7 +4,7 @@
 - 授權條款：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
 - 轉載條件：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 03:43 UTC
+- 最新文章時間：2026-12-06 03:51 UTC
 
 ## Fed expected to raise rates this week
 
@@ -42,9 +42,9 @@ Edited by Robert Kemp
 
 
 ---
-## WSD says hackers gain access to e-Application system
+## Water Supplies Department suffers data leak
 
-WSD says hackers gain access to e-Application system
+Water Supplies Department suffers data leak
 
 2026-12-06 HKT 09:18
 
@@ -56,7 +56,7 @@ The Water Supplies Department says hackers accessed its e-Application System via
 
 Edited by Robert Kemp
 
-> 原文出處：[WSD says hackers gain access to e-Application system](https://news.rthk.hk/rthk/en/component/k2/1880464-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Water Supplies Department suffers data leak](https://news.rthk.hk/rthk/en/component/k2/1880464-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
 
 
 ---
