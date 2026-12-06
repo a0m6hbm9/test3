@@ -4,7 +4,7 @@
 - 授權條款：版權屬韓國廣播公司（KBS）及公眾
 - 轉載條件：KBS 依韓國《廣播法》由收視費及政府出資資助；須註明出處 KBS World 並附原文連結。
 - 公帑資助聲明：KBS 由韓國國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 06:39 UTC
+- 最新文章時間：2026-12-06 06:49 UTC
 
 ## 12月4日主要外汇牌价和韩国综合股价指数
 
