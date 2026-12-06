@@ -311,3 +311,228 @@
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-06 12:33 UTC
 - 訂閱：[XML](abcenglish.xml)｜[MD](abcenglish.md)
+
+## 韓聯社中文網 Yonhap News（韓國國家通訊社）
+
+- 官方網站：https://cn.yna.co.kr/news
+- 授權條款：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+- 轉載條件：韓聯社內容受版權保護，須註明出處 韓聯社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：韓聯社為韓國法定國家通訊社，接受政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-07 00:00 UTC
+- 訂閱：[XML](yna.xml)｜[MD](yna.md)
+
+## 原視新聞網 TITV News（財團法人原住民族文化事業基金會）
+
+- 官方網站：https://news.ipcf.org.tw/
+- 授權條款：版權屬原住民族文化事業基金會（財團法人原住民族文化事業基金會）及公眾
+- 轉載條件：TITV 由台灣原住民族文化事業基金會營運（文化部及原民會公帑資助）；須註明出處 原視新聞網並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：原視新聞網（TITV）由台灣政府公帑資助之原住民族文化事業基金會營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-06 11:21 UTC
+- 訂閱：[XML](titv.xml)｜[MD](titv.md)
+
+## 客新聞 HakkaNews（客家公共傳播基金會）
+
+- 官方網站：https://hakkanews.tw/
+- 授權條款：版權屬客家公共傳播基金會及公眾
+- 轉載條件：客新聞由客家委員會公帑設立之客家公共傳播基金會營運；須註明出處 客新聞並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：客新聞（HakkaNews）由台灣客家委員會公帑設立之客家公共傳播基金會營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-06 16:14 UTC
+- 訂閱：[XML](hakkanews.xml)｜[MD](hakkanews.md)
+
+## 聯合早報（新報業媒體信託 SPH Media）
+
+- 官方網站：https://www.zaobao.com.sg/
+- 授權條款：版權屬新報業媒體信託（SPH Media Trust）所有
+- 轉載條件：聯合早報由新加坡政府資助之新報業媒體信託出版；須註明出處 聯合早報並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：聯合早報所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-06 23:06 UTC
+- 訂閱：[XML](zaobao.xml)｜[MD](zaobao.md)
+
+## 紅螞蟻 RedAnts（新報業媒體信託 SPH Media）
+
+- 官方網站：https://www.redants.sg/
+- 授權條款：版權屬新報業媒體信託（SPH Media Trust）所有
+- 轉載條件：紅螞蟻由新加坡政府資助之新報業媒體信託出版；須註明出處 紅螞蟻並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：紅螞蟻所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-03-27 12:07 UTC
+- 訂閱：[XML](redants.xml)｜[MD](redants.md)
+
+## 馬新社中文網 BERNAMA（馬來西亞國家新聞社）
+
+- 官方網站：https://bernama.com/man/
+- 授權條款：版權屬馬來西亞國家新聞社（BERNAMA）所有
+- 轉載條件：馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：未知（尚未生成）
+- 訂閱：[XML](bernama.xml)｜[MD](bernama.md)
+
+## 砂拉越電視台 TVS 華語（Sarawak Media Group）
+
+- 官方網站：https://www.tvsarawak.my/category/mandarin-2/
+- 授權條款：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+- 轉載條件：TVS 由砂拉越州政府全資擁有之 Sarawak Media Group 營運；須註明出處 TVS 華語並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：砂拉越電視台（TVS）由砂拉越州政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-06 14:01 UTC
+- 訂閱：[XML](tvsarawak.xml)｜[MD](tvsarawak.md)
+
+## VietnamPlus 中文（越南通訊社 VNA）
+
+- 官方網站：https://zh.vietnamplus.vn/
+- 授權條款：版權屬越南通訊社（Vietnam News Agency）所有
+- 轉載條件：VietnamPlus 屬越南國家通訊社（國家財政撥款）；須註明出處 VietnamPlus 並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：VietnamPlus 由越南國家通訊社（國家財政撥款）營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-06 21:07 UTC
+- 訂閱：[XML](vietnamplus.xml)｜[MD](vietnamplus.md)
+
+## 越南人民報網中文 Nhan Dan（越共中央機關報）
+
+- 官方網站：https://cn.nhandan.vn/
+- 授權條款：版權屬越南人民報（Nhan Dan）所有
+- 轉載條件：越南人民報為越共中央機關報（國家與黨政財政支持）；須註明出處 越南人民報網並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：越南人民報網由越南共產黨及國家財政支持；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-06 20:50 UTC
+- 訂閱：[XML](nhandan.xml)｜[MD](nhandan.md)
+
+## 華文《西貢解放日報》Sai Gon Giai Phong（胡志明市市委機關報）
+
+- 官方網站：https://cn.sggp.org.vn/
+- 授權條款：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+- 轉載條件：西貢解放日報為胡志明市市委機關報（越南唯一華文日報）；須註明出處 西貢解放日報並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：西貢解放日報為胡志明市市委機關報（國有黨政媒體）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-06 22:15 UTC
+- 訂閱：[XML](sggp.xml)｜[MD](sggp.md)
+
+## 柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）
+
+- 官方網站：https://cn.akp.gov.kh/post/category/36
+- 授權條款：版權屬柬埔寨新聞社（AKP）所有
+- 轉載條件：AKP 為柬埔寨新聞部轄下國家通訊社；須註明出處 柬埔寨新聞社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：柬埔寨新聞社（AKP）由柬埔寨新聞部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：未知（尚未生成）
+- 訂閱：[XML](akp.xml)｜[MD](akp.md)
+
+## 巴基斯坦聯合通訊社中文 APP（Associated Press of Pakistan）
+
+- 官方網站：https://chinese.app.com.pk/
+- 授權條款：版權屬巴基斯坦聯合通訊社（APP）所有
+- 轉載條件：APP 為巴基斯坦國家通訊社（政府公帑營運）；須註明出處 巴基斯坦聯合通訊社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：巴基斯坦聯合通訊社（APP）由巴基斯坦政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-01 00:00 UTC
+- 訂閱：[XML](appchinese.xml)｜[MD](appchinese.md)
+
+## RNZ 中文（紐西蘭公共廣播電台 Radio New Zealand）
+
+- 官方網站：https://www.rnz.co.nz/news/chinese
+- 授權條款：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+- 轉載條件：RNZ 為紐西蘭 Crown Entity（公帑撥款公共廣播）；須註明出處 RNZ 並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：RNZ 由紐西蘭政府公帑撥款（Crown Entity）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-04 17:34 UTC
+- 訂閱：[XML](rnzchinese.xml)｜[MD](rnzchinese.md)
+
+## 蒙通社中文 MONTSAME（蒙古國家通訊社）
+
+- 官方網站：https://montsame.mn/cn
+- 授權條款：版權屬蒙古國家通訊社（MONTSAME）所有
+- 轉載條件：蒙通社為蒙古國家通訊社（政府公帑）；須註明出處 蒙通社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：蒙通社（MONTSAME）由蒙古國政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-06 10:10 UTC
+- 訂閱：[XML](montsame.xml)｜[MD](montsame.md)
+
+## 卡巴爾國家通訊社中文 Kabar（吉爾吉斯）
+
+- 官方網站：https://cn.kabar.kg/
+- 授權條款：版權屬卡巴爾國家通訊社（Kabar）所有
+- 轉載條件：Kabar 為吉爾吉斯官方國家通訊社；須註明出處 卡巴爾通訊社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：卡巴爾通訊社（Kabar）為吉爾吉斯官方國家通訊社（公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-04 15:58 UTC
+- 訂閱：[XML](kabar.xml)｜[MD](kabar.md)
+
+## 烏茲別克國家通訊社中文 UzA
+
+- 官方網站：https://uza.uz/cn
+- 授權條款：版權屬烏茲別克國家通訊社（UzA）所有
+- 轉載條件：UzA 為烏茲別克官方國家通訊社；須註明出處 烏茲別克國家通訊社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：烏茲別克國家通訊社（UzA）由烏茲別克政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-04 19:52 UTC
+- 訂閱：[XML](uza.xml)｜[MD](uza.md)
+
+## 亞美尼亞通訊社中文 ARMENPRESS
+
+- 官方網站：https://armenpress.am/zh
+- 授權條款：版權屬亞美尼亞通訊社（ARMENPRESS）所有
+- 轉載條件：ARMENPRESS 為亞美尼亞國有國家通訊社；須註明出處 ARMENPRESS 並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：亞美尼亞通訊社（ARMENPRESS）為亞美尼亞國家通訊社（國有公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：未知（尚未生成）
+- 訂閱：[XML](armenpress.xml)｜[MD](armenpress.md)
+
+## 白通社中文 BelTA（白俄羅斯國家通訊社）
+
+- 官方網站：https://chn.belta.by/
+- 授權條款：版權屬白俄羅斯國家通訊社（BelTA）所有
+- 轉載條件：BelTA 為白俄羅斯國家通訊社（國有）；須註明出處 白通社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：白通社（BelTA）為白俄羅斯國家通訊社（國有公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：未知（尚未生成）
+- 訂閱：[XML](belta.xml)｜[MD](belta.md)
+
+## TRT 中文（土耳其國家公共廣播電視公司）
+
+- 官方網站：https://www.trtzhongwen.com/
+- 授權條款：版權屬土耳其廣播電視公司（TRT）所有
+- 轉載條件：TRT 為土耳其國家公共廣播電視公司（公帑營運）；須註明出處 TRT 中文並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：TRT 由土耳其政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-06 13:49 UTC
+- 訂閱：[XML](trtchinese.xml)｜[MD](trtchinese.md)
+
+## 阿爾及利亞新聞社中文 APS（Algérie Presse Service）
+
+- 官方網站：https://www.aps.dz/cn
+- 授權條款：版權屬阿爾及利亞新聞社（APS）所有
+- 轉載條件：APS 為阿爾及利亞國家通訊社（公帑營運）；須註明出處 阿爾及利亞新聞社並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：阿爾及利亞新聞社（APS）由阿爾及利亞政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：未知（尚未生成）
+- 訂閱：[XML](apsdz.xml)｜[MD](apsdz.md)
+
+## 世界銀行中文 World Bank（國際復興開發銀行）
+
+- 官方網站：https://www.shihang.org/zh/news
+- 授權條款：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載
+- 轉載條件：世界銀行內容受版權保護，須註明出處 世界銀行並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：世界銀行由成員國政府出資（跨國政府組織）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-11-05 14:30 UTC
+- 訂閱：[XML](shihang.xml)｜[MD](shihang.md)
+
+## 羅馬尼亞國際廣播電台中文 RRI（Radio România Internațional）
+
+- 官方網站：https://www.rri.ro/zh-hans
+- 授權條款：版權屬羅馬尼亞國際廣播電台（RRI）所有
+- 轉載條件：RRI 為羅馬尼亞國營廣播電台對外頻道（國會公帑撥款）；須註明出處 RRI 並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：羅馬尼亞國際廣播電台（RRI）由羅馬尼亞國會公帑撥款；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-05 12:52 UTC
+- 訂閱：[XML](rri.xml)｜[MD](rri.md)
+
+## 越南之聲 VOV5 中文（越南國家廣播電台對外部）
+
+- 官方網站：https://vovworld.vn/zh-CN
+- 授權條款：版權屬越南之聲（Voice of Vietnam）所有
+- 轉載條件：VOV 為越南國家廣播電台（公帑撥款）；須註明出處 越南之聲並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：越南之聲（VOV）由越南政府公帑撥款；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：未知（尚未生成）
+- 訂閱：[XML](vovworld.xml)｜[MD](vovworld.md)
+
+## 瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）
+
+- 官方網站：https://www.swissinfo.ch/chi
+- 授權條款：版權屬瑞士廣播電視集團（SRG SSR）所有
+- 轉載條件：swissinfo.ch 屬 SRG SSR（收視費及聯邦政府撥款）；須註明出處 swissinfo.ch 並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：瑞士資訊（swissinfo.ch）由瑞士公帑（收視費＋聯邦撥款）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-12-06 13:35 UTC
+- 訂閱：[XML](swissinfo.xml)｜[MD](swissinfo.md)
+
+## deutschland.de 中文版（德國聯邦外交部資助）
+
+- 官方網站：https://www.deutschland.de/zh-hans
+- 授權條款：版權屬德國聯邦政府（deutschland.de 編輯部）所有
+- 轉載條件：deutschland.de 由德國聯邦外交部公帑資助；須註明出處 deutschland.de 並附原文連結，僅作資訊傳遞。
+- 公帑資助聲明：deutschland.de 由德國聯邦外交部公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
+- 最新文章時間：2026-11-17 13:41 UTC
+- 訂閱：[XML](deutschland.xml)｜[MD](deutschland.md)

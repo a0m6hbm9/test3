@@ -12,7 +12,7 @@
     python3 abcenglish.py
 
 環境變數：
-    MAX_ITEMS    最多輸出幾多篇（預設 50）
+    MAX_ITEMS    最多輸出幾多篇（預設 100）
     TIMEOUT      單一 HTTP 請求逾時秒數（預設 30）
     MAX_RETRIES  每個請求最多重試幾多次（預設 3）
     RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
@@ -92,7 +92,8 @@ LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspa
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'abcenglish' + ".httpcache")
 STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'abcenglish' + ".state.sqlite3")
 
-MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '50'))
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '100'))
+HTTP2 = True
 TIMEOUT = float(os.environ.get("TIMEOUT", '30'))
 MAX_RETRIES = int(os.environ.get("MAX_RETRIES", "3"))
 RETRY_BACKOFF = float(os.environ.get("RETRY_BACKOFF", "2"))
@@ -211,13 +212,13 @@ class _StaleOnFailTransport(httpx.AsyncBaseTransport):
 
 def _build_client(db_suffix=""):
     if not HESHEL_AVAILABLE:
-        return httpx.AsyncClient(http2=True, follow_redirects=True, timeout=TIMEOUT)
+        return httpx.AsyncClient(http2=HTTP2, follow_redirects=True, timeout=TIMEOUT)
     try:
         storage = hishel.AsyncSqliteStorage(database_path=HTTP_CACHE_DB + db_suffix + ".sqlite3", default_ttl=86400)
         cache_transport = AsyncCacheTransport(
             next_transport=_AlwaysRevalidateTransport(
                 httpx.AsyncHTTPTransport(
-                    http2=True,
+                    http2=HTTP2,
                     limits=httpx.Limits(max_connections=100, max_keepalive_connections=50),
                 )
             ),
@@ -226,7 +227,7 @@ def _build_client(db_suffix=""):
         )
         return AsyncCacheClient(transport=_StaleOnFailTransport(cache_transport, storage), timeout=TIMEOUT, follow_redirects=True)
     except Exception:
-        return httpx.AsyncClient(http2=True, follow_redirects=True, timeout=TIMEOUT)
+        return httpx.AsyncClient(http2=HTTP2, follow_redirects=True, timeout=TIMEOUT)
 
 
 stats_lock = threading.Lock()
@@ -492,6 +493,15 @@ def _extract_published(soup, url):
             parsed = _parse_date(data.get("datePublished") or "")
             if parsed:
                 return parsed
+    for script in soup.find_all("script"):
+        text = script.string or ""
+        if "datePublished" not in text:
+            continue
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', text)
+        if m:
+            parsed = _parse_date(m.group(1))
+            if parsed:
+                return parsed
     url_date = re.search(r"/(2\d{3})/(\d{1,2})/", url)
     if url_date:
         try:
@@ -542,7 +552,14 @@ async def fetch_article_page(client, url):
         log("⚠️", f"抓取文章頁失敗 {url}（{type(exc).__name__}: {exc}）")
         return None
     soup = BeautifulSoup(resp.text, "lxml")
-    title = _og_text(soup, "og:title") or url
+    title = _og_text(soup, "og:title")
+    if not title:
+        h1_tag = soup.find("h1")
+        if h1_tag:
+            title = h1_tag.get_text(" ", strip=True)
+    if not title and soup.title is not None:
+        title = _strip_title_suffix(soup.title.get_text(strip=True))
+    title = title or url
     description = _og_text(soup, "og:description")
     author = _og_text(soup, "article:author")
     published = _extract_published(soup, url)
