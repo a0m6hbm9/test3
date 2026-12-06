@@ -28,6 +28,8 @@
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
+![黃仁勳在參議院銀行委員會聽證會上作證，神情嚴肅。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -123,6 +125,8 @@
 ![BBC製圖：蔡天鳳案人物關係圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fc47d%2Flive%2F70195000-efa7-11f1-99b6-a35a62fa4264.png.webp&q=75)
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
+
+![黃仁勳在參議院銀行委員會聽證會上作證，神情嚴肅。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 
@@ -557,6 +561,8 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 根據當地傳媒報道，張雨軒向調查人員表示，他「想死，但……不想感受痛苦」，因此決定犯下一宗嚴重罪行。
 
 他向調查人員表示，自己特意選擇了一個沒有月台幕門的車站，並鎖定一名身高比自己矮的女性作為目標，因為她較不可能反抗。
+
+![黃仁勳在參議院銀行委員會聽證會上作證，神情嚴肅。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
 據當地傳媒報道，他向調查人員表示：「換作任何一名女人都可以。」
 
@@ -2893,6 +2899,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 為了了解母親的大腦發生了甚麼變化，卡莫娜和其他科學家把研究重點放在大腦中由「灰質」（grey matter）構成的區域。許多高階思考、學習和記憶功能都在這些區域進行。
 
 研究顯示，大腦這個重要部分似乎會在懷孕期間萎縮。例如，卡莫娜及其同事分析了127名初為人母的女性的大腦掃描影像，發現與資訊處理、情緒及同理心有關的腦區，其灰質體積縮小了約5%。
+
+![黃仁勳在參議院銀行委員會聽證會上作證，神情嚴肅。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F91a8%2Flive%2Ffa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
 資訊處理能力突然下降，或許可以解釋為甚麼現在每當我需要深入思考時，都感覺像是試圖重新啟動一部從閣樓翻出來的老舊筆記型電腦。
 

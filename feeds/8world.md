@@ -6,6 +6,34 @@
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-03 23:45 UTC
 
+## 海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6vM9A_Xd--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_news_roastgoosetakeoff.png%3Fitok%3DFFqWlYUG&q=75)
+
+香港餐厅售卖的烧鹅。（图：Richard Allaway）
+
+中国海南获准向我国出口禽肉、猪肉及禽蛋，多家受访本地餐饮业者表示，正考虑将烧鹅纳入菜单。其中，香港烧鹅名店甘牌烧味希望能在明年农历新年前推出烧鹅，但鹅肉的品质和价格是主要考量。 88香港烧腊店创办人Martin Ong接受亚洲新闻台CNA访问时说，餐厅会考虑售卖烧鹅，因为本地多年来都没有优质鹅肉，市面上现有鹅肉大多是冷冻肉，用来制作烧鹅不太理想。 他指出，海南的禽肉将以冷藏或冷冻方式出口，冷冻技术和冷链运输将直接影响肉质，餐厅会先测试肉质，如果肉质欠佳就不会将烧鹅纳入菜单中。 我国自2000年代初期以来，因禽流感防控规定，对鹅肉进口实施严格限制，中国鹅肉近20年来无法进口我国。 香港烧鹅名店甘牌烧味新加坡总监Victor Ng表示，他们正研究海南鹅肉是否符合餐厅的要求。由于香港门店使用的是广州出产的鹅，海南鹅的饲养环境和饲料等因素都必须纳入考量。 食品局表示，目前我国允许从波兰、匈牙利和法国等国家进口鹅肉。 不过甘牌烧味认为，这些国家的鹅体型太大，脂肪含量和肉质都不符合餐厅的要求。接下来海南鹅肉抵新后，就会展开试吃和品质测试。如果符合标准，业者希望在明年农历新年前推出烧鹅，售价预计会比烧鸭高。 以药材烧鸭闻名的店小二也有意推出鹅肉菜肴，执行总监Soh Kim Yau表示，鹅肉是否适合用来制作菜肴，取决于多个因素，包括鹅的大小、肉质、风味和品质是否稳定，以及采用的烹调方式。 他认为，鹅肉菜肴在本地餐馆的菜单上较为少见，因此推出鹅肉菜肴或能吸引一些顾客。
+
+相比餐馆，受访的小贩对采用海南家禽肉持较谨慎态度。宏茂桥美华巴刹162海南鸡饭摊主认为，新鲜鸡肉和冷冻鸡肉的口感有明显差异，顾客能够分辨。即使中国禽肉价格可能较低，但他们不太可能贸然更换食材来源，因为熟客已经习惯目前的口味。 丹戎巴葛广场巴刹与熟食中心一名鸡饭摊主Chen Mun Wah则表示，如果鹅肉的成本合理，有利润空间，他愿意尝试推出烧鹅。他说，目前市面上的鹅肉价格偏高，因此迟迟没有推出这道菜肴。
+
+受访美食博主Daniel Ang认为，曾在香港品尝烧鹅的国人，以及过去在本地吃过鹅肉的年长食客，可能会对重新推出的鹅肉菜肴感兴趣。不过，鸡肉仍是本地消费者较常食用的家禽肉，年轻一代也可能需要时间适应鹅肉较为浓郁的风味和较高的脂肪含量。 对于小贩而言，除了食材成本和消费需求，现有烤炉能否容纳体型较大的鹅，以及当天卖不完所造成的食物浪费，也是他们面对的实际挑战。 另一名美食博主Veronica Phua表示，期待本地潮州餐馆重新推出传统卤鹅。过去由于鹅肉供应受限，不少餐馆改用鸭肉制作传统卤味。她认为，餐馆接下来将有机会重新推出这道菜肴，但厨师必须进行研发和试验，确保菜肴达到食客期待的水准。 海南是中国首个获准向我国出口冷冻和冷藏禽肉及带壳禽蛋的省份，获准进口的禽肉包括鹅肉和海南鸡饭常用的文昌鸡。 早前，新加坡食品局同海南食品安全及动物卫生部门联合展开实地审查，走访当地养殖场、屠宰场和政府实验室，评估动物卫生、食品安全管理和卫生标准。 食品局目前正同中国海关总署敲定行政程序，之后会公布符合出口资格的海南企业名单。当局表示，商业出口必须等到有关名单公布后才能展开。
+
+> 原文出處：[海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://www.8world.com/singapore/will-roast-goose-take-off-in-singapore-3361521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 半马女选手涉拿他人水瓶被取消资格 田总：裁决依据竞赛规则
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ruOHrc8s--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2FDSC_3905_0.jpg%3Fitok%3Dxns_hTDH&q=75)
+
+新加坡国际马拉松赛从12月4日至6日举行。（图：CNA/Syamil Sapari）
+
+一名参加新加坡国际马拉松半程马拉松比赛的女选手，因涉嫌拿走其他选手的水瓶而被取消比赛资格，引起热议。新加坡田径总会（Singapore Athletics）发文强调，裁决是依据竞赛规则和既定程序作出的。 新加坡国际马拉松于昨天（5日）清晨举行半程马拉松锦标赛。在女子组中以第三名冲线的选手Cloey Wong，因涉嫌在选手专用补给站拿走其他选手的水瓶而被取消资格。她事后对结果提出上诉无果，事件在网上引发热议。 我国长跑好手苏睿勇昨天在社媒发布视频，质疑赛事工作人员未按照世界田径总会的规则，即在选手首次违规时出示黄卡给予警告；再次违规时才出示红卡，取消资格。 新加坡田径总会昨天在社交媒体发布声明说，赛事技术人员在事发后审查相关视频画面，并在评估事发情况后，认为选手违反竞赛规则，因此取消其比赛资格。 “根据赛事的上诉程序，选手有机会就裁决提出上诉。上诉由指定的上诉委员会审理，委员会由赛事主办方新加坡国际马拉松（SGIM）的三名代表组成。委员会在审议后，决定维持原判。” 田总也在声明中写道，已在赛前的技术说明会上向选手讲解竞赛规则，包括指定的选手专用补给站的使用规定，以及违规所须承担的后果，并特别强调了这项规定。 田总表示，理解这类决定对投入大量时间和精力备赛的选手而言，可能难以接受。不过，竞赛规则及其一致执行，对于确保赛事的公平性和公正性至关重要。 “重要的是，所有运动员都应受到平等对待，而有关裁决必须以适用的规则和证据为依据，通过既定的技术裁决和上诉程序作出。” 田总并未在声明中点名涉事选手，也没有解释为何选手未先受到警告，就被取消比赛资格。 《8视界新闻网》早前 报道 ，我国长跑健儿吴文熙和刘穗宣在日前举行的新加坡国际马拉松半程马拉松比赛中分别夺下男子组和女子组冠军。 刘穗宣以1小时24分42秒的成绩夺冠，领先亚军超过一分钟。
+
+> 原文出處：[半马女选手涉拿他人水瓶被取消资格 田总：裁决依据竞赛规则](https://www.8world.com/singapore/women-half-marathon-disqualified-athlete-bottle-singapore-athletics-3361511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
 ## 淡滨尼组屋火患 基层义工将发起募捐助居民度难关
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--B6AO3awP--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F936169124_1999323580791664_1137018350020050497_n.jpg%3Fitok%3Dc7SCow_v&q=75)
@@ -308,41 +336,33 @@ Low指出，主办人不能单凭自己认识所有玩家，就把来自不同�
 
 
 ---
-## 渣打网上和手机银行服务暂无法使用 银行：正努力恢复
+## 伊朗寻求永久结束对美战争
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XR5Q5Q1k--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2F3846882-20171006-sg-stanchart-inquiry-2.jpg%3Fitok%3DwkojabVw&q=75)
+伊朗表示，拒绝长期处于非战非和的不确定状态，寻求永久结束同美国的战争。《德黑兰时报》报道，伊朗外交部长阿拉格齐昨天（5日）在卡塔尔多哈出席论坛时表示，以外交途径解决问题仍然是伊朗的首要选择，但要如何推进下一步谈判取决于美方。他也强调，伊朗有权自我防卫，并重申伊朗只针对区内的美国军事基地发动攻击，而不是攻击邻国。此外，阿拉格齐提到，伊朗和波斯湾国家已开始展开某种形式的对话，并指出，以美国军事存在为核心建立的区域安全机制，未能为当地带来稳定，呼吁建立新的区域安全机制。更多相关报道，请浏览《美以空袭伊朗》专页。
 
-新加坡渣打银行的网上和手机银行服务暂时无法使用。银行今天（5日）下午2点11分在Facebook发文证实服务中断，并表示正努力尽快恢复。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--X_vSw8kr--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-04t080412z_133570863_rc2r0pavmchq_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3DUknGvcD0&q=75)
 
-有网民留言称，相关服务从今天早上7点起就无法使用。银行回复时表示，正在对数码银行服务进行维修，但未透露故障原因及预计恢复时间。
+伊朗表示，拒绝长期处于非战非和的不确定状态，寻求永久结束同美国的战争。
 
-渣打银行回复《8视界新闻网》询问时表示，客户目前仍可致电客服中心、使用自助银行服务，或前往分行寻求协助。银行也对造成的不便表示歉意。
+《德黑兰时报》报道，伊朗外交部长阿拉格齐昨天（5日）在卡塔尔多哈出席论坛时表示，以外交途径解决问题仍然是伊朗的首要选择，但要如何推进下一步谈判取决于美方。
 
-Standard Chartered Singapore's online and mobile banking services are temporarily unavailable. The bank confirmed the disruption in a Facebook post at 2.11pm on Saturday (Dec 5), saying it was working to restore the services as soon as possible.
+他也强调，伊朗有权自我防卫，并重申伊朗只针对区内的美国军事基地发动攻击，而不是攻击邻国。
 
-One netizen claimed the services had been unavailable since 7am. In response to an online comment, the bank said it was carrying out maintenance on its digital banking services, but did not disclose the cause of the disruption or an estimated restoration time.
+此外，阿拉格齐提到，伊朗和波斯湾国家已开始展开某种形式的对话，并指出，以美国军事存在为核心建立的区域安全机制，未能为当地带来稳定，呼吁建立新的区域安全机制。
 
-Responding to 8world News, Standard Chartered said customers could continue contacting its call centres, using automated banking services or visiting branches for assistance. The bank apologised for the inconvenience.
+![伊朗寻求永久结束对美战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--sdZkb6bO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-04t080412z_133570863_rc2r0pavmchq_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3Dyf1mN_JK&q=75)
 
-新加坡渣打银行的网上和手机银行服务暂时无法使用，银行表示，正努力尽快恢复相关服务。银行今天（5日）下午2点11分在Facebook发贴文透露这一消息，并对所造成的不便向客户道歉。渣打银行回复《8视界新闻网》询问时证实，网上和手机银行服务目前仍无法使用，银行正设法尽快恢复服务。银行表示，客户如果需要协助，可致电客服中心、使用自助银行服务，或前往银行分行寻求帮助。银行没有透露服务中断的原因，以及服务预计何时能够恢复。有网民在渣打银行贴文下方留言说，相关服务自今早7点起就无法使用。银行在回复网民留言时则说，正在对数码网络服务进行维修。
+美军战机在霍尔木兹海峡附近坠毁 飞行员获救
 
-standard chartered bank
+![美军战机在霍尔木兹海峡附近坠毁 飞行员获救](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2_JhOmii--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjet.jpg%3Fitok%3DaPeI7OMP&q=75)
 
-> 原文出處：[渣打网上和手机银行服务暂无法使用 银行：正努力恢复](https://www.8world.com/singapore/stanchart-singapore-online-and-mobile-banking-services-temporarily-3361291)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+![特朗普：美国不再寻求与伊朗达成停战协议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ydcbetI0--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F2026-12-01t181749z_1840271519_rc25zoafuixq_rtrmadp_3_usa-trump.jpg%3Fitok%3DGQRBFL2R&q=75)
 
+胡塞武装袭击驻沙特也门政府军 致60死逾150伤
 
----
-## 草根书室明年8月底结业 读者感惋惜
+![胡塞武装袭击驻沙特也门政府军 致60死逾150伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9CYlQl3S--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t152526z_133069325_rc2dyoaa4fcj_rtrmadp_3_iran-crisis-yemen-houthis.jpg%3Fitok%3DttHDe45S&q=75)
 
-本地华文书店草根书室宣布，由于位于武吉巴梳路的店址不获续租，加上资金即将耗尽，书店将在明年8月31日结束营业。 草根书室董事林韦地接受《8视界新闻网》访问时透露，书室大约三个月前接到业主通知，表示有其他租户开出更高的租金。考虑到搬迁所需的开销庞大，以及未来经营的不确定性，书店决定不续租并结束营业。 书店三名股东在2014年投入一笔资金，原本只做好经营三年的准备，却在读者的支持下走过了12个年头，期间只追加过一次资金。
-
-林韦地指出，除了租金，人力、水电和书籍运输等费用也给书店带来财务压力。 “主要面临的挑战在什么都涨，就是书价没有涨，跟书的毛利没有涨。” 他说，书店近一两年的生意下滑一到两成，这相信同人工智能、社交媒体和影音串流平台的冲击有关。前来逛书店的人依然不少，但不一定会消费。 为了维持经营，书店多年来积极举办作家分享会、展览和亲子活动，近两年也加大出版方面的投入。 目前，三名股东没有搬迁或另觅地点开店的计划，但不排除有人愿意接手或投资的可能性。
-
-林韦地说，草根书室承载着不少读者的回忆，提早公布结业消息，是希望读者能在书店结束营业前回来走走，再次相聚。 不少受访读者对书店即将结业感到惋惜。 王女士表示，自己喜欢阅读纸本书，也享受逛图书馆和书店的感觉，因此得知草根书室即将结业，感到十分难过。
-
-另一家本地独立华文书店海风书屋也面对营运成本高涨的挑战。 海风书屋负责人汪来昇透露，书店在冠病疫情期间曾面对店址租金上涨四成的压力，后来基于租金和扩充业务等考量，迁往工业区。 书店目前主要通过网络销售书籍，主要读者群介于25岁到45岁。 汪来昇观察到，年轻一代对沉浸式和参与性较强的阅读体验更感兴趣。 为了吸引读者，书店除了每月举办读书会，也尝试将文学与文化导览、美食体验相结合，让读者亲身体验书中描述的内容。 他认为，业者有必要反思传统的卖书模式，以及如何吸引更多读者。 他也指出，租金援助是最直接的帮助。如何在控制营运成本的同时，吸引更多读者，是本地独立华文书店面对的一大挑战。
-
-> 原文出處：[草根书室明年8月底结业 读者感惋惜](https://www.8world.com/singapore/readers-feel-saddened-that-grassroots-bookroom-is-going-to-close-down-3361076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[伊朗寻求永久结束对美战争](https://www.8world.com/world/iran-3361516)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -649,46 +669,6 @@ Japan's Meteorological Agency warned that western and eastern Japan could see he
 美国中央情报局拒绝置评，联邦调查局和农业部则没有回应媒体的置评请求。
 
 > 原文出處：[美国官员：政府系统网络入侵事件 黑客或同中国有关联](https://www.8world.com/world/chinese-linked-hackers-us-breach-3361031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 脚下地面突塌陷 土耳其三路人坠五米深坑
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--UrkdZuoM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_073011_3.png%3Fitok%3DTePPWfYQ&q=75)
-
-土耳其三名路人在人行道上行走时，脚下的地面突然塌陷。（图：NBC News）
-
-土耳其科贾埃利省代林杰区4日下午发生人行道塌陷，三名路人坠入约5米深坑。
-
-三人获救后送院治疗，均仅受轻伤，没有生命危险。
-
-当局疏散附近一栋5层楼建筑及楼下商铺人员，并检查周边是否有进一步塌陷风险。
-
-Ground suddenly gives way underfoot, 3 pedestrians fall into 5m sinkhole in Turkiye
-
-A pavement collapse occurred in Derince district in Turkiye's Kocaeli province on the afternoon of the 4th, sending three passers-by plunging into a sinkhole about 5m deep.
-
-All three were rescued and taken to hospital for treatment, suffering only minor injuries and with no danger to their lives.
-
-Authorities evacuated people from a nearby five-storey building and the shops below, and checked the surrounding area for any further risk of collapse.
-
-土耳其三名路人在人行道上行走时，脚下的地面突然塌陷，三人瞬间坠入五米深的大坑，所幸仅受轻伤。
-
-综合土耳其阿纳多卢通讯社和当地媒体《科贾埃利报》（Kocaeli Gazetesi）报道，事件昨天（4日）下午约1点30分，发生在科贾埃利省代林杰区（Derince）的一条街道。
-
-闭路电视画面显示，两女一男当时正在人行道上行走，地面突然塌陷，三人来不及闪避便坠入坑内。
-
-据报道，地面塌陷形成一个深约五米、宽约四米的大坑。
-
-消防人员、医护人员、警方及市政部门人员接获通报后，赶往现场展开救援。
-
-三人随后获救，并由救护车送往附近医院接受治疗，所幸伤势轻微，没有生命危险。
-
-据土耳其媒体《自由报》（Hürriyet）报道，事发后，当局疏散了附近一栋五层楼建筑及楼下商铺内的人员。
-
-相关人员已展开检查，评估周边区域是否存在进一步塌陷的风险。
-
-> 原文出處：[脚下地面突塌陷 土耳其三路人坠五米深坑](https://www.8world.com/world/turkey-sinkhole-3361001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
