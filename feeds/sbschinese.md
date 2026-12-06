@@ -4,8 +4,124 @@
 - 授權條款：版權屬澳洲特別廣播服務公司（SBS） and the public
 - 轉載條件：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。
 - 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 01:56 UTC
+- 最新文章時間：2026-12-05 23:45 UTC
 
+## 澳洲多地氣溫突破40度 維州主要農業產區實施全面禁火令
+
+*2026-12-05*
+
+維州鄉郊消防局局長庫克 (Garry Cook) 表示，熱浪伴隨強風亦威脅農作物收成，呼籲外出人士做好應對火災的緊急計劃。
+
+![A sign indicating an extreme fire risk in front of a fire engine.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fde2440a%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F5898x3318%2B0%2B307%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F09%252F9d%252F07504dde4fccb85f890aac8ef6df%252F20260112184576206099-original.jpg%26imwidth%3D1280&q=75)
+
+Published 6 December 2026 10:45 am
+
+隨著熱浪持續席捲澳洲南部各州，當局已在全國其中一個主要農業產區頒布全面禁火令。
+
+維州約六成小麥產自 Mallee 及 Wimmera 地區，兩個地區均已實施全面禁火令。
+
+維州西北部目前正值農作物收割季節，但近期的降雨及風暴亦一度令收割工作受阻。
+
+星期日的天氣情況預料將達極端水平，氣溫將升至攝氏 40 度，風速超過每小時 30 公里，風向亦變化不定。
+
+全面禁火令意味著，由星期六午夜至星期日午夜期間，任何人不得在露天地方生火，亦不得讓已燃點的火種繼續燃燒。
+
+維州鄉郊消防局局長庫克表示，當局作出今次決定前，上星期已兩度在 Mallee 地區頒布禁火令。
+
+這亦是 Wimmera 地區今年夏季首次實施全面禁火令。
+
+庫克表示：「一旦發生火災，這些天氣條件將令消防人員更難控制火勢。」
+
+「我們呼籲民眾嚴格遵守全面禁火令的相關規定，並重新考慮任何農務活動或休閒外出安排。」
+
+「了解火災風險上升將如何影響自己，透過 VicEmergency 應用程式掌握最新消息，並確保你的火災應變計劃涵蓋所有可能出現的情況。」
+
+維州居民可透過鄉郊消防局網站，查閱所處地區是否實施禁火令。相關消息通常會於前一天下午 5 時 (澳洲東部夏令時間) 前公布。
+
+過去一星期，澳洲大部分地區均受到酷熱天氣影響。截至星期六前，除維州及塔州外，其餘各州均曾發布熱浪警告。
+
+西澳 Marble Bar 星期三錄得攝氏 47 度高溫。
+
+雖然雪梨的情況未及西澳嚴重，但雪梨機場星期五亦錄得攝氏 41.7 度的酷熱天氣，令旅客備受煎熬。
+
+維州 Gabo Island 星期四錄得攝氏 37.5 度的最高氣溫，是當地半個世紀以來最炎熱的一天。
+
+這股在初夏持續出現的熱浪，是由一個幾乎停滯不動的澳洲內陸天氣系統所引發，預料至少會持續至下星期中段。
+
+新州的天氣尤其炎熱，雪梨西部、Illawarra 及南岸地區均受到酷熱天氣影響。
+
+根據歐洲氣候監測服務機構哥白尼 (Copernicus) 的數據，11 月全球平均氣溫較工業化前水平高出超過攝氏 2.05度。
+
+這不但對生態系統構成壓力，亦增加風暴、洪水、熱浪及長期乾旱等極端天氣事件發生的可能性及嚴重程度。
+
+全球科學機構持續警告，隨著燃燒化石燃料所產生的溫室氣體在地球大氣層中不斷累積，極端天氣事件可能變得愈來愈嚴重。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[澳洲多地氣溫突破40度 維州主要農業產區實施全面禁火令](https://www.sbs.com.au/language/chinese/zh-hant/article/victoria-total-fire-bans-mallee-wimmera-heatwave-cfa-warnings-sunday/j465m5oji)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
+
+
+---
+## 【從黑暗走向光明】邦迪恐襲近一周年萬人聚首悼念遇難者
+
+*2026-12-05*
+
+雪梨邦迪恐襲震驚全澳，事件發生近一年後，有 15,000 人將聚首邦迪海灘，共同走上療癒之路。
+
+![A Rabbi lights a Hannukah candle outside with pine trees in the background and a cloudy but clear sky.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F160868a%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F2999x1687%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F30%252F8c%252F39c4f08d4898935716d6f14e5593%252F20261204160207999720-original.jpg%26imwidth%3D1280&q=75)
+
+Published 6 December 2026 10:15 am
+
+去年 12 月 14 日恐襲事件的倖存者、前線救援人員及遇難者家屬，將於星期日晚上聚首一堂，悼念 15 名遇難者，並慶祝猶太光明節 (Hanukkah) 的第三個晚上。
+
+預計約 15,000 人將出席名為「我們同心—從黑暗走向光明」(We Are One – from Darkness to Light) 的紀念音樂會。主辦單位預料，這將成為澳洲歷史上最大規模的猶太社區集會。
+
+活動將以宣讀遇難者姓名及點燃猶太燭台 (Menorah) 揭開序幕，其後由國際知名猶太歌手弗里德曼 (Benny Friedman) 及夏皮羅 (Mordechai Shapiro)，聯同澳洲本地藝術家帶來音樂表演。
+
+一卷為紀念遇難者而特別委託製作的《妥拉》(Torah) 經卷，亦將於儀式期間完成。
+
+2025 年，邦迪海灘一場猶太光明節慶祝活動遭遇反猶太主義襲擊，造成 15人 死亡，另有一名 90 歲女子於今年 11 月傷重不治。
+
+音樂會由邦迪哈巴德猶太宗教組織 (Chabad of Bondi) 聯同猶太社區籌辦，並獲聯邦政府及新州政府支持。
+
+新州州長柯民思 (Chris Minns) 表示，對遇難者家屬、倖存者，以及仍在努力走出襲擊創傷的人士而言，事件一周年將是一段特別艱難的時期。
+
+他說：「這是一宗針對猶太社區的反猶太主義恐怖襲擊，我們絕不能忘記這一點。」
+
+柯民思表示，希望一系列紀念活動能為受影響人士帶來慰藉。
+
+星期日的音樂會是一周年系列紀念活動之一。其他活動包括一項由超過 6,000 個亮燈的手工陶器組成的公共藝術裝置，該裝置已於星期五在邦迪的 Archer Park 揭幕。
+
+12 月 14 日當天，海灘救生員將於黎明時分在海灘聚集，向遇難者致哀，當晚亦將在邦迪展館 (Bondi Pavilion)附近舉行紀念儀式。
+
+當局亦鼓勵新州各地社區在事件一周年當天默哀一分鐘。
+
+星期日的音樂會免費入場，但參加者須預先領取門票，活動將於晚上7時開始。
+
+活動亦將透過電視在全國播出，並提供網上直播，讓澳洲各地及海外民眾共同參與紀念活動。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[【從黑暗走向光明】邦迪恐襲近一周年萬人聚首悼念遇難者](https://www.sbs.com.au/language/chinese/zh-hant/article/bondi-beach-hanukkah-concert-we-are-one-anniversary-terror-attack/1g2xb5pxm)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
+
+
+---
 ## 【澳洲都有未知紅線？】新國防法允許『秘密法律』惹爭議
 
 *2026-12-05*
@@ -100,7 +216,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 5 December 2026 12:21 pm
 
-Updated 22 hrs ago, 12:26 pm
+Updated 23 hrs ago, 12:26 pm
 
 澳洲動物福利組織「Humane World for Animals Australia」周六（12 月 5 日）發表最新報告指出，2021 年至 2025 年間，全澳各州合共發出近 1,150 萬個批准殺害本土動物的許可證。
 

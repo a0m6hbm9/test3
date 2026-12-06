@@ -346,6 +346,26 @@ standard chartered bank
 
 
 ---
+## 巴基斯坦矿区挟持人质事件 武装分子全被击毙
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9Ihl_6rT--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-05t181510z_1500591549_rc2t1pa33eeg_rtrmadp_3_pakistan-security-mine-hostages.jpg%3Fitok%3DUB_fFjUu&q=75)
+
+巴基斯坦西南部的雷科迪克（Reko Diq）铜金矿项目遭武装分子袭击。一段在袭击后发布的视频截图显示，多人坐在一处地点不明的场所，一些人身穿疑似雷科迪克矿业公司的制服。（图：路透社）
+
+巴基斯坦当局表示，已击毙在西南部采矿项目营地袭击并挟持人质的所有武装分子，并确认共有三名外国人和五名巴国平民在事件中丧命。
+
+巴国外交部表示，遇害外国人包括一名澳大利亚人和两名南非人。当地分离主义组织俾路支解放阵线已宣称对袭击负责。遇袭的是加拿大巴里克矿业公司（Barrick Mining）旗下的 雷科迪克铜金矿项目 （Reko Diq Mining Company）。
+
+巴基斯坦政府在声明中指出，武装分子袭击矿区营地后，军方展开营救人质行动，七名袭击者全部被击毙，一名巴国军人也在行动中丧生。声明说，双方对峙约24小时后，营救行动宣告结束。
+
+巴里克矿业公司则表示，已暂停雷科迪克铜金矿项目的所有运作。公司正努力确保人员安全，受伤员工也正在接受治疗。
+
+巴基斯坦总理谢里夫强烈谴责这起令人发指的恐怖袭击，并向遇害者家属表示慰问。
+
+> 原文出處：[巴基斯坦矿区挟持人质事件 武装分子全被击毙](https://www.8world.com/world/pakistan-mine-3361501)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
 ## 二战以来首次 美军枪决胡德堡枪击案凶手
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--e4MHmLTH--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-04t175749z_839316556_rc241pap8b9c_rtrmadp_3_usa-military-execution.jpg%3Fitok%3DQMdv7Lzg&q=75)
@@ -669,38 +689,6 @@ Authorities evacuated people from a nearby five-storey building and the shops be
 相关人员已展开检查，评估周边区域是否存在进一步塌陷的风险。
 
 > 原文出處：[脚下地面突塌陷 土耳其三路人坠五米深坑](https://www.8world.com/world/turkey-sinkhole-3361001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 曾称新加坡人“最肮脏” 韩部长提名人惹议
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Th-FPIc5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fkorea.jpg%3Fitok%3DDn1CR4kd&q=75)
-
-韩国内政部长提名人韩俊镐（Han Jun-ho）继被指不实申报学历后，又因早年受访时的言论引发争议。（图：韩国中央日报）
-
-韩国行政安全部长提名人韩俊镐（Han Jun-ho）继学历申报有误引发争议后，又被揭发曾在一段访谈中发表贬低新加坡人的言论，将我国华族、马来族和印度族居民形容为“全世界最肮脏的人”。
-
-据《韩国中央日报》报道，韩俊镐2011年担任韩国文化广播公司（MBC）播音员期间，出版旅游书《走吧，新加坡》，并接受该公司公关部门运营的博客访问。
-
-韩俊镐当时透露，新加坡是他到访的第一个外国国家。
-
-他在访问中谈到新加坡的种族构成时说：“这些全世界最肮脏的人共同生活的国家，却很干净。”
-
-韩俊镐在谈及新加坡的“绿色与清洁”（Green & Clean）政策时指出，让民众生活在干净、绿意盎然的环境中，是新加坡制定国家政策的理念之一。
-
-不过，他在谈到新加坡的经济发展时，也发表贬低新加坡人的言论，称新加坡人“没那么聪明”，在当地留学的韩国学生更聪明。
-
-他说，自己当时想了解，为何新加坡国土面积小，在他看来人才又不多，却能取得这样的经济增长，因此开始研究新加坡的住房政策。
-
-韩俊镐早前也因学历申报有误而引发争议。他原本申报于1996年进入延世大学，实际上是在1997年从圆光保健大学转入延世大学原州校区。
-
-他随后更正资料，说明自己于1992年进入圆光保健大学，1997年2月毕业，同年3月转入延世大学原州校区，之后再转往首尔主校区就读。
-
-韩俊镐办公室解释，当时以为只须填写最终学历，并为未仔细核对资料致歉。
-
-韩国国会行政安全委员会定于12月10日就韩俊镐的提名举行听证会。
-
-> 原文出處：[曾称新加坡人“最肮脏” 韩部长提名人惹议](https://www.8world.com/world/south-koreas-interior-minister-nominee-under-fire-3360951)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---

@@ -3,8 +3,72 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-05 22:56 UTC
+- 最新文章時間：2026-12-05 23:53 UTC
 
+## https://udn.com/news/story/7321/9920125?fbclid=IwZnRzaAWBgzhleHRuA2FlbQIxMQBwZG9…
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://udn.com/news/story/7321/9920125?fbclid=IwZnRzaAWBgzhleHRuA2FlbQIxMQBwZG9mBWZkaWQWUTj5Hz216DeRZDuY5Afpyvi7IHSWcHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9bhhzHer1j7gJnNaM_N7qsYj952FnV1Pawoq-k7lcyT7PwZ6ldGE7BlBW3XA_aem_Jf-QcWJdRJyqEgefAuYCIg
+
+> 原文出處：[https://udn.com/news/story/7321/9920125?fbclid=IwZnRzaAWBgzhleHRuA2FlbQIxMQBwZG9…](https://cofacts.tw/article/3vs42mqb1csju)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/v/19yNrEGdHo/
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/19yNrEGdHo/
+
+> 原文出處：[https://www.facebook.com/share/v/19yNrEGdHo/](https://cofacts.tw/article/e8s36vrwh58b)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 連續吃兩週「蒸蘋果」，我的身體發生了神奇轉變！​
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+連續吃兩週「蒸蘋果」，我的身體發生了神奇轉變！​
+
+皮膚變亮、消化順暢、睡得安穩——這顆平凡無奇的水果，蒸過之後竟比生吃強10倍？​
+
+如果你也經常消化不良、睡不好、壓力大，試試這個簡單到不可思議的養生法，讓身心一起被溫柔療癒......
+
+> 原文出處：[連續吃兩週「蒸蘋果」，我的身體發生了神奇轉變！​](https://cofacts.tw/article/3ugu6lvct0k8r)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/v/1CUYwbDreF/
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1CUYwbDreF/
+
+> 原文出處：[https://www.facebook.com/share/v/1CUYwbDreF/](https://cofacts.tw/article/t0imtnpopeks)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/v/1EKHHAg78q/
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1EKHHAg78q/
+
+> 原文出處：[https://www.facebook.com/share/v/1EKHHAg78q/](https://cofacts.tw/article/1h2x8p7343o3b)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/v/1CnYTToRfB/
+
+*2026-12-05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1CnYTToRfB/
+
+> 原文出處：[https://www.facebook.com/share/v/1CnYTToRfB/](https://cofacts.tw/article/gev4ef4eljdk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.facebook.com/share/v/154nRHiQCu9/
 
 *2026-12-05｜Cofacts 真的假的（社群查核資料）*
@@ -1184,79 +1248,3 @@ f即時新聞club
 方便貸款專員協助您辦理流程喔(diam)(diam)(diam)
 
 > 原文出處：[我們是  權璟資產管理有限公司  (two hearts)(two hearts)(two hearts)](https://cofacts.tw/article/36fi1x0amf1p7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 市長您好請問2萬什麼時候發？偷蔡英文總統的專屬音樂到底偷什麼？原來您跟您的團的字典裡沒有版權意識四字，失敬失敬
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-市長您好請問2萬什麼時候發？偷蔡英文總統的專屬音樂到底偷什麼？原來您跟您的團的字典裡沒有版權意識四字，失敬失敬
-
-什麼都要學民進黨那請學一下捐款，基泰大直住戶、受苦的小朋友跟家長、寶林茶室受害者還有一群一群受到不公正對待的民眾都在等您的捐款喔^^
-
-> 原文出處：[市長您好請問2萬什麼時候發？偷蔡英文總統的專屬音樂到底偷什麼？原來您跟您的團的字典裡沒有版權意識四字，失敬失敬](https://cofacts.tw/article/xjed3u603vih)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.threads.com/share/BAUs6ZNeQD
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BAUs6ZNeQD
-
-> 原文出處：[https://www.threads.com/share/BAUs6ZNeQD](https://cofacts.tw/article/3ustu9gnuydw7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://proga.tw/?gad_source=1&gad_campaignid=24530958657&gclid=Cj0KCQiA5snYBhDC…
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-https://proga.tw/?gad_source=1&gad_campaignid=24530958657&gclid=Cj0KCQiA5snYBhDCARIsAAfbTj5zOj5TG88UXKV457zwuecM8UT_-IS2KYEbsykgwQDn1ImRofFEiX8aAv6DEALw_wcB
-
-> 原文出處：[https://proga.tw/?gad_source=1&gad_campaignid=24530958657&gclid=Cj0KCQiA5snYBhDC…](https://cofacts.tw/article/3h6w5r5pppr61)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 高公局自115年12月05日起封閉新生公園旁濱江街往建國高架入口匝道，車輛請多利用新生高架、建國北路平面車道等替代道路通行，造成不便敬請見諒
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-高公局自115年12月05日起封閉新生公園旁濱江街往建國高架入口匝道，車輛請多利用新生高架、建國北路平面車道等替代道路通行，造成不便敬請見諒
-
-> 原文出處：[高公局自115年12月05日起封閉新生公園旁濱江街往建國高架入口匝道，車輛請多利用新生高架、建國北路平面車道等替代道路通行，造成不便敬請見諒](https://cofacts.tw/article/1c31zylerwwpa)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/BOyDwE6aLzU?si=mJVszzn6ytch8H1l
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/BOyDwE6aLzU?si=mJVszzn6ytch8H1l
-
-APEC峰會之美國阿伯的回答
-
-「他是誰？是我的朋友」
-
-問題見留言 （或照片截圖） 🔎 https://www.instagram.com/p/DfzlWffo9zv/?evlk=Mnd6YzBzY2c5Zm15
-
-去唸國際政治方面學系，我也是前五名榮譽畢業。 @tsai_ingWen 教授，妳說是吧❓ 我的高分由全球各國領導人已回答。
-
-前情提要之問小英總統「我去唸政治學系或法律系應該成績不會太差吧？」
-
-https://www.threads.com/share/BAXs70eDuR
-
-https://www.threads.com/share/_8JrrHs6f
-
-> 原文出處：[https://youtube.com/shorts/BOyDwE6aLzU?si=mJVszzn6ytch8H1l](https://cofacts.tw/article/16shd2i602dpj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 合庫卡友您好，卡號末4碼4115於12月04日 21:58交易NT4500元。歡迎申辦分6期享利率6%~8%謹慎理財信用至上。
-
-*2026-12-04｜Cofacts 真的假的（社群查核資料）*
-
-合庫卡友您好，卡號末4碼4115於12月04日 21:58交易NT4500元。歡迎申辦分6期享利率6%~8%謹慎理財信用至上。
-
-> 原文出處：[合庫卡友您好，卡號末4碼4115於12月04日 21:58交易NT4500元。歡迎申辦分6期享利率6%~8%謹慎理財信用至上。](https://cofacts.tw/article/mu83h5nkdxjc)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
