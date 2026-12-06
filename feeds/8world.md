@@ -4,115 +4,913 @@
 - 授權條款：版權屬新傳媒私人有限公司（Mediacorp）and the public
 - 轉載條件：新傳媒係新加坡政府全資擁有（淡馬錫控股）嘅媒體集團；須註明出處 8world 並附原文連結。
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 02:37 UTC
+- 最新文章時間：2026-12-03 23:45 UTC
 
-## https://www.8world.com/e-news/taylor-swift-travis-kelce-3361526
+## 全岛17个小贩中心 明天起陆续关闭清洗
 
-> 原文出處：[https://www.8world.com/e-news/taylor-swift-travis-kelce-3361526](https://www.8world.com/e-news/taylor-swift-travis-kelce-3361526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--B9mbh0fM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fciyuan.png%3Fitok%3DWvISshq9&q=75)
 
+全岛多达17个小贩中心或巴刹明天（7日）起至下个星期天（13日）陆续关闭，以展开清洗工作。
 
----
-## https://www.8world.com/e-news/sammo-hung-3361561
+受影响的地点包括亚当路熟食中心、纽顿熟食中心、旧机场路熟食中心和珍珠坊熟食中心等，关闭时间介于一天至五天。
 
-> 原文出處：[https://www.8world.com/e-news/sammo-hung-3361561](https://www.8world.com/e-news/sammo-hung-3361561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+另外，目前因维修和重新粉刷工程而关闭的金文泰西2街第726座巴刹与小贩中心、金吉坊巴刹与熟食中心和直落布兰雅坡巴刹，工程预计分别于本月27日、13日和31日完成。
 
+17 hawker centres across Singapore to close progressively for cleaning from tomorrow
 
----
-## https://www.8world.com/e-news/tay-yin-yin-3361336
+As many as 17 hawker centres or markets across Singapore will progressively close from tomorrow (Jul 7) until next Sunday (Jul 13) for cleaning works.
 
-> 原文出處：[https://www.8world.com/e-news/tay-yin-yin-3361336](https://www.8world.com/e-news/tay-yin-yin-3361336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+Affected locations include Adam Road hawker centre, Newton hawker centre, Old Airport Road hawker centre and Chinatown Complex hawker centre, among others, with closure periods ranging from one to five days.
 
+Meanwhile, Block 726 Clementi West Street 2 Market and hawker centre, Kim Keat Palm Market and Food Centre, and Telok Blangah Rise Market, which are currently closed for repair and repainting works, are expected to complete their works on the 27th, 13th and 31st of this month respectively.
 
----
-## https://www.8world.com/food/watcha-matcha-3359481
+全岛多达17个小贩中心或巴刹明天（7日）起到下个星期天（13日）陆续关闭，以展开清洗工作。
 
-> 原文出處：[https://www.8world.com/food/watcha-matcha-3359481](https://www.8world.com/food/watcha-matcha-3359481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+国家环境局网站表示，为确保环境卫生，小贩中心会定期进行大扫除，以及维修和翻新工程。
 
+榜鹅综合社区中心（One Punggol）小贩中心
 
----
-## https://www.8world.com/travel/bts-pop-up-arirang-3360856
+另外，目前因维修和重新粉刷工程而关闭的金文泰西2街第726座巴刹与小贩中心、金吉坊巴刹与熟食中心和直落布兰雅坡巴刹，工程预计分别于这个月27日、13日和31日完成。
 
-> 原文出處：[https://www.8world.com/travel/bts-pop-up-arirang-3360856](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/e-news/jerry-yan-ning-chang-3360881
-
-> 原文出處：[https://www.8world.com/e-news/jerry-yan-ning-chang-3360881](https://www.8world.com/e-news/jerry-yan-ning-chang-3360881)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[全岛17个小贩中心 明天起陆续关闭清洗](https://www.8world.com/singapore/hawker-centre-closed-for-cleaning-3361631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
-## https://www.8world.com/e-news/amy-yip-3361576
+## 轿车撞上马路分界堤 41岁男司机涉毒驾被捕
 
-> 原文出處：[https://www.8world.com/e-news/amy-yip-3361576](https://www.8world.com/e-news/amy-yip-3361576)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NQ18kd-G--%2Fc_crop%2Ch_956%2Cw_1701%2Cx_655%2Cy_449%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_10.32.53_am.jpeg%3Fitok%3Dgksky64C&q=75)
+
+一辆轿车疑似打滑撞上马路分界堤，41岁男司机涉毒被捕。（图：Telegram/SGRoad Blocks/ Traffic News）
+
+史蒂尔路星期五（4日）清晨发生车祸，一辆白色轿车疑似打滑撞上马路分界堤，围栏被撞坏，车头损毁。
+
+警方在车内发现电子烟烟弹和吸毒用具，41岁男司机涉嫌在毒品影响下驾驶及涉及毒品相关罪行被捕。
+
+涉及电子烟的违例行为已交由卫生科学局处理，毒品相关罪行则由中央肃毒局调查。
+
+On 4 December 2026 at 4.40am, the Police were alerted to an accident involving a car which was believed to have self-skidded along Still Road.
+
+A 41-year-old male car driver was arrested for suspected drug related offences and driving under the influence of drugs.
+
+A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-related offence has been referred to the Health Sciences Authority, and the suspected drug-related offences have been referred to the Central Narcotics Bureau. Investigations are ongoing.
+
+一辆轿车疑似打滑撞上马路分界堤，41岁男司机涉毒被捕。网民在社交媒体发布的照片显示，一辆白色轿车撞上马路分界堤，整辆车停在分界堤上，围栏被撞坏，车头损毁。警方答复《8视界新闻网》询问时证实，在星期五（4日）清晨4点40分左右接到通报，指史蒂尔路（Still Road）发生一起交通事故，汽车相信是自行打滑。警方随后在男子车上搜出电子烟烟弹和吸毒用具。“41岁男司机因涉嫌触犯毒品相关罪行，以及在毒品影响下驾驶而被捕。”当局表示，涉及电子烟的违例行为已交由卫生科学局处理，涉及毒品的相关罪行则由中央肃毒局调查。
+
+> 原文出處：[轿车撞上马路分界堤 41岁男司机涉毒驾被捕](https://www.8world.com/singapore/car-skids-and-crashes-in-still-road-3361606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
-## https://www.8world.com/e-news/influencer-selena-grande-dies-after-new-york-car-crash-3361556
+## 渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复
 
-> 原文出處：[https://www.8world.com/e-news/influencer-selena-grande-dies-after-new-york-car-crash-3361556](https://www.8world.com/e-news/influencer-selena-grande-dies-after-new-york-car-crash-3361556)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1hd5pBut--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DPn5CB3BL&q=75)
 
+新加坡渣打银行的网上和手机银行服务中断近一天仍未恢复。截至今天（6日）早上9点，相关服务仍无法使用。 渣打银行昨天（5日）下午2点左右在Facebook发文说，网上和手机银行服务暂时无法使用，并对所造成的不便致歉。渣打银行 昨天答复《8视界新闻网》 询问时证实消息，并表示正设法尽快恢复服务，但没有透露服务中断的原因。 今天早上仍有许多用户在渣打银行昨天的贴文留言，投诉银行服务至今尚未恢复，其中一些用户表示，从昨天早上7点开始就已无法登录。 有用户留言说，原本规划好的接下来两天的转账交易都受影响，而且银行迟迟未通知服务何时能恢复。银行回复留言时说，系统正进行维修，并称会尽快恢复服务。 有用户愤怒留言称自己在紧急护理中心并且须留医治疗和缴费，但都无法进行。银行仅以统一理由回复这名用户，指如果需要进行紧急交易，可拨打银行24小时客户联系中心6747 7000求助。 也有用户留言质疑银行为何会在白天进行维修，而且在切断服务前，完全没有向用户发出通知。 有用户表示至今未收到任何手机简讯或电邮通知，认为银行和客户的沟通存在问题。 有用户留言认为银行网上和手机服务白天中断很不寻常，质疑系统是否遭网络攻击或出现大规模故障。不过，银行并未说明是否发生上述情况。 根据渣打银行在网站发布的通知，集团表示有鉴于网络安全环境不断变化，银行在提升银行服务的过程中，决定实施额外的安全管控措施。作为预防措施，银行暂时停止多个市场的网上和手机银行服务。 银行表示，目前正全力落实额外的安全管控措施，争取尽快恢复服务。如果客户需要协助，可致电客服中心、使用自助银行服务，或前往银行分行寻求帮助。
 
----
-## https://www.8world.com/e-news/kelvin-kwan-3361356
+![渣打网上和手机银行服务暂无法使用 银行：正努力恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iXh0ti9Y--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2F3846882-20171006-sg-stanchart-inquiry-2.jpg%3Fitok%3D7lrERnbH&q=75)
 
-> 原文出處：[https://www.8world.com/e-news/kelvin-kwan-3361356](https://www.8world.com/e-news/kelvin-kwan-3361356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/travel/new-arts-space-bkk-3361286
-
-> 原文出處：[https://www.8world.com/travel/new-arts-space-bkk-3361286](https://www.8world.com/travel/new-arts-space-bkk-3361286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://www.8world.com/singapore/standard-chartered-services-down-3361571)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
-## 凭实力提前退休！日本两只山羊靠吃超额完成KPI
+## 288人围篝火共舞 正华居民创全国纪录
 
-别人打工吃苦，它们打工吃草，竟然还吃到提前退休！JR东日本今年10月9日迎来两名萌系员工，分别是1岁的公羊Nagi和2岁的母羊Pokke。它们在东京四谷站上班，工作内容只有一个：吃！这项另类除草计划由车站员工提出，希望减少机器除草产生的噪音及环境负担。两只山羊从神奈川县租借而来，负责清理约900平方米的草地。原定年底完成的任务，这对吃货搭档只花了约一个半月，就把能吃的杂草几乎啃光了。眼看工作餐告罄，车站员工还得额外提供牧草。JR东日本因此安排它们于12月1日提前退休，返回牧场过冬。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--pC4V8LRi--%2Fc_crop%2Ch_900%2Cw_1600%2Cx_0%2Cy_156%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fimg_2558.jpg.jpeg%3Fitok%3DIR0nBFIt&q=75)
 
-![2个细节引发粉丝猜测，Taylor Swift要当妈妈了？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---BBkr0yJ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_taylor-swift-travis-kelce_01.jpg%3Fitok%3D7GVed28n&q=75)
+正华区288名居民围着篝火共舞7分34.20秒，创下我国最长篝火舞蹈纪录。（图：人民协会）
 
-![洪金宝自曝年轻时沉迷赌博，连船费都输没了！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--sEBnIs4p--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_sammo-hung_01.jpg%3Fitok%3DLpnoqHcY&q=75)
+正华区288名居民、基层领袖和义工在正华中学围着篝火共舞7分34.20秒，创下我国最长篝火舞蹈纪录。
 
-![搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--h3ZD1rmy--%2Fc_crop%2Ch_850%2Cw_1512%2Cx_0%2Cy_149%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tayyinyin.jpg%3Fitok%3DHVwVCduX&q=75)
+居民在星期六（5日）晚上创下的这项纪录，已列入新加坡纪录大全。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ywwab9C---%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_jr-goat_01.jpg%3Fitok%3DnmF7CU8u&q=75)
+这项挑战是武吉班让正华民众俱乐部马来活动执行委员会举办的第二届社区家庭露营活动的一部分。为期两天一夜的活动让居民有机会共聚交流。
 
-别人打工吃苦，它们打工吃草，竟然还吃到提前退休！
+活动吸引超过80个家庭参加，荷兰—武吉知马集选区议员谢秉辉也参与活动。
 
-JR东日本今年10月9日迎来两名萌系员工，分别是1岁的公羊Nagi和2岁的母羊Pokke。它们在东京四谷站上班，工作内容只有一个：吃！
+居民一起搭帐篷、玩团队游戏、烧烤聚餐和参加篝火表演等活动，让不同世代的家庭成员有机会分工合作，也增进邻里之间的交流。
 
-这项另类除草计划由车站员工提出，希望减少机器除草产生的噪音及环境负担。两只山羊从神奈川县租借而来，负责清理约900平方米的草地。
+谢秉辉表示，希望社区里的孩子从小就认识自己的邻居。家庭露营活动也让一家大小暂时放下电子设备，远离忙碌的日常生活，享受人与人之间真实交流的乐趣。
 
-原定年底完成的任务，这对吃货搭档只花了约一个半月，就把能吃的杂草几乎啃光了。眼看工作餐告罄，车站员工还得额外提供牧草。JR东日本因此安排它们于12月1日提前退休，返回牧场过冬。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WkmqISe2--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F0001_5th_dec_-_zhenghua_community_family_camp_2026_whatsapp_image_2026-12-05_at_21.55.00.jpg.jpeg%3Fitok%3D19UKEikI&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_dOYfOCb--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_jr-goat_02.png%3Fitok%3D4MC6xiCg&q=75)
+正华区288名居民围着篝火共舞7分34.20秒，创下我国最长篝火舞蹈纪录。（图：人民协会）
 
-两只山羊还意外成为车站的人气偶像，吸引路人驻足拍照，附近大学生更把看山羊吃草当成日常解压活动。它们甚至有专属昵称“Yotsuyagi”，取自日语四谷（Yotsuya）与山羊（Yagi）的组合。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zq3eW8ae--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F0001_5th_dec_-_zhenghua_community_family_camp_2026_dsc03827.jpg.jpeg%3Fitok%3DlGthk4Ln&q=75)
 
-JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星员工，仍是未知数。
+居民在星期六（5日）晚上创下的最长篝火舞蹈纪录，已列入新加坡纪录大全。（图：人民协会）
 
-上班包吃，越吃越胖，还有粉丝追捧，超额完成KPI就能提前放假。英语俚语GOAT是Greatest of All Time（史上最佳）的缩写。这两只goat（山羊），还真是凭实力当上了打工界的GOAT！
+> 原文出處：[288人围篝火共舞 正华居民创全国纪录](https://www.8world.com/singapore/zhenghua-longest-campfire-dance-3361551)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
-![20261206_LS_Watcha-Matcha_vod](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nT-E58Z3--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F1796289654-image.jpg%3Fitok%3Dc65vfOdI&q=75)
 
-![20261205_LS_BTS-Sentosa](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a1Fa4MbP--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796451025-image.jpg%3Fitok%3DBkygYinX&q=75)
+---
+## 陈振声玩GTA梗 带网民探访我国空军驻美分遣队
 
-![20261203_ENT_OSN-Interview](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SwXpp85b--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796443226-image.jpg%3Fitok%3DXSePfx_u&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--pbSwfG44--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_08.52.47.jpeg%3Fitok%3DZ1ZO9ZKy&q=75)
 
-![20261204_ent_zhou-yiru_vod_01](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
+国防部长陈振声以近期大热电玩游戏《侠盗猎车手》（Grand Theft Auto，简称GTA）为灵感，带网民走访我国空军人员驻扎的美国空军基地。（视频截图：Instagram/陈振声）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
+此GTA非彼GTA！国防部长陈振声以近期大热电玩游戏《侠盗猎车手》（Grand Theft Auto，简称GTA）为灵感，带网民走访我国空军人员驻扎的美国空军基地，别出心裁的视频获网民好评。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0ogKMUPd--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
+陈振声日前在社交媒体发布视频，将这趟行程称为“Grand Tour – Airbase”，带网民一同走访美国亚利桑那州卢克空军基地，与我国空军“和平卡文”第二阶段分遣队（Peace Carvin II）会面。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZaFQMhSC--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
+陈振声在视频中化身游戏角色完成多个任务，包括与空军部队人员交谈，参观F-16战斗机以及同“和平卡文”第二阶段分遣队成员合影。
 
-![新片上映：Violent Night 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Qf5giz2O--%2Fc_crop%2Ch_1561%2Cw_2776%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_01.jpg%3Fitok%3DTJnk6quw&q=75)
+部长在帖文中幽默提到，虽然没有见到电玩游戏《侠盗猎车手6》中的角色杰森（Jason）和露西娅（Lucia），但更令他高兴的是，能够同驻扎海外的我国空军人员及其家属叙旧。
 
-![Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--k-ixq3f6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-12.jpg%3Fitok%3DBnKlryKk&q=75)
+他说，得知他们即使身处地球另一端，依然秉持着新加坡精神，令他感到欣慰。
 
-![最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BWD-MhLt--%2Fc_crop%2Ch_907%2Cw_1613%2Cx_1%2Cy_146%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-kam-heong-turkey.jpg%3Fitok%3DYMQgOMEo&q=75)
+“除了飞行和训练，真正让我国海外分遣队与众不同的，是在那里服役的人员。”
+
+部长在帖文中感谢分遣队成员及其家属，也感谢美方给予的支持。
+
+以电玩游戏为灵感制作的视频受到不少网民喜爱，大赞视频极具创意，有网民同样玩起“GTA”梗，期待部长在下一集视频中展示如何获得游戏中的“爱心恋爱等级”。
+
+> 原文出處：[陈振声玩GTA梗 带网民探访我国空军驻美分遣队](https://www.8world.com/singapore/chan-chun-sing-grand-theft-auto-spin-grand-tour-airbase-peace-carvin-ii-3361536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6vM9A_Xd--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_news_roastgoosetakeoff.png%3Fitok%3DFFqWlYUG&q=75)
+
+香港餐厅售卖的烧鹅。（图：Richard Allaway）
+
+中国海南获准向我国出口禽肉、猪肉及禽蛋 ，多家受访本地餐饮业者表示，正考虑将烧鹅纳入菜单。其中，香港烧鹅名店甘牌烧味希望能在明年农历新年前推出烧鹅，但鹅肉的品质和价格是主要考量。 88香港烧腊店创办人Martin Ong接受亚洲新闻台CNA访问时说，餐厅会考虑售卖烧鹅，因为本地多年来都没有优质鹅肉，市面上现有鹅肉大多是冷冻肉，用来制作烧鹅不太理想。 他指出，海南的禽肉将以冷藏或冷冻方式出口，冷冻技术和冷链运输将直接影响肉质，餐厅会先测试肉质，如果肉质欠佳就不会将烧鹅纳入菜单中。 我国自2000年代初期以来，因禽流感防控规定，对鹅肉进口实施严格限制，中国鹅肉近20年来无法进口我国。 香港烧鹅名店甘牌烧味新加坡总监Victor Ng表示，他们正研究海南鹅肉是否符合餐厅的要求。由于香港门店使用的是广州出产的鹅，海南鹅的饲养环境和饲料等因素都必须纳入考量。 食品局表示，目前我国允许从波兰、匈牙利和法国等国家进口鹅肉。 不过甘牌烧味认为，这些国家的鹅体型太大，脂肪含量和肉质都不符合餐厅的要求。接下来海南鹅肉抵新后，就会展开试吃和品质测试。如果符合标准，业者希望在明年农历新年前推出烧鹅，售价预计会比烧鸭高。 以药材烧鸭闻名的店小二也有意推出鹅肉菜肴，执行总监Soh Kim Yau表示，鹅肉是否适合用来制作菜肴，取决于多个因素，包括鹅的大小、肉质、风味和品质是否稳定，以及采用的烹调方式。 他认为，鹅肉菜肴在本地餐馆的菜单上较为少见，因此推出鹅肉菜肴或能吸引一些顾客。
+
+相比餐馆，受访的小贩对采用海南家禽肉持较谨慎态度。宏茂桥美华巴刹162海南鸡饭摊主认为，新鲜鸡肉和冷冻鸡肉的口感有明显差异，顾客能够分辨。即使中国禽肉价格可能较低，但他们不太可能贸然更换食材来源，因为熟客已经习惯目前的口味。 丹戎巴葛广场巴刹与熟食中心一名鸡饭摊主Chen Mun Wah则表示，如果鹅肉的成本合理，有利润空间，他愿意尝试推出烧鹅。他说，目前市面上的鹅肉价格偏高，因此迟迟没有推出这道菜肴。
+
+受访美食博主Daniel Ang认为，曾在香港品尝烧鹅的国人，以及过去在本地吃过鹅肉的年长食客，可能会对重新推出的鹅肉菜肴感兴趣。不过，鸡肉仍是本地消费者较常食用的家禽肉，年轻一代也可能需要时间适应鹅肉较为浓郁的风味和较高的脂肪含量。 对于小贩而言，除了食材成本和消费需求，现有烤炉能否容纳体型较大的鹅，以及当天卖不完所造成的食物浪费，也是他们面对的实际挑战。 另一名美食博主Veronica Phua表示，期待本地潮州餐馆重新推出传统卤鹅。过去由于鹅肉供应受限，不少餐馆改用鸭肉制作传统卤味。她认为，餐馆接下来将有机会重新推出这道菜肴，但厨师必须进行研发和试验，确保菜肴达到食客期待的水准。 海南是中国首个获准向我国出口冷冻和冷藏禽肉及带壳禽蛋的省份，获准进口的禽肉包括鹅肉和海南鸡饭常用的文昌鸡。 早前，新加坡食品局同海南食品安全及动物卫生部门联合展开实地审查，走访当地养殖场、屠宰场和政府实验室，评估动物卫生、食品安全管理和卫生标准。 食品局目前正同中国海关总署敲定行政程序，之后会公布符合出口资格的海南企业名单。当局表示，商业出口必须等到有关名单公布后才能展开。
+
+![海南获准向我国出口禽肉猪肉及禽蛋 新中扩大医疗产品监管合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MIW2Ftlp--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F09%2F05%2F2025-09-05_18h33_21.png%3Fitok%3DzgsfRhpI&q=75)
+
+> 原文出處：[海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://www.8world.com/singapore/will-roast-goose-take-off-in-singapore-3361521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 半马女选手涉拿他人水瓶被取消资格 田总：裁决依据竞赛规则
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ruOHrc8s--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2FDSC_3905_0.jpg%3Fitok%3Dxns_hTDH&q=75)
+
+新加坡国际马拉松赛从12月4日至6日举行。（图：CNA/Syamil Sapari）
+
+一名参加新加坡国际马拉松半程马拉松比赛的女选手，因涉嫌拿走其他选手的水瓶而被取消比赛资格，引起热议。新加坡田径总会（Singapore Athletics）发文强调，裁决是依据竞赛规则和既定程序作出的。 新加坡国际马拉松于昨天（5日）清晨举行半程马拉松锦标赛。在女子组中以第三名冲线的选手Cloey Wong，因涉嫌在选手专用补给站拿走其他选手的水瓶而被取消资格。她事后对结果提出上诉无果，事件在网上引发热议。 我国长跑好手苏睿勇昨天在社媒发布视频，质疑赛事工作人员未按照世界田径总会的规则，即在选手首次违规时出示黄卡给予警告；再次违规时才出示红卡，取消资格。 新加坡田径总会昨天在社交媒体发布声明说，赛事技术人员在事发后审查相关视频画面，并在评估事发情况后，认为选手违反竞赛规则，因此取消其比赛资格。 “根据赛事的上诉程序，选手有机会就裁决提出上诉。上诉由指定的上诉委员会审理，委员会由赛事主办方新加坡国际马拉松（SGIM）的三名代表组成。委员会在审议后，决定维持原判。” 田总也在声明中写道，已在赛前的技术说明会上向选手讲解竞赛规则，包括指定的选手专用补给站的使用规定，以及违规所须承担的后果，并特别强调了这项规定。 田总表示，理解这类决定对投入大量时间和精力备赛的选手而言，可能难以接受。不过，竞赛规则及其一致执行，对于确保赛事的公平性和公正性至关重要。 “重要的是，所有运动员都应受到平等对待，而有关裁决必须以适用的规则和证据为依据，通过既定的技术裁决和上诉程序作出。” 田总并未在声明中点名涉事选手，也没有解释为何选手未先受到警告，就被取消比赛资格。 《8视界新闻网》早前 报道 ，我国长跑健儿吴文熙和刘穗宣在日前举行的新加坡国际马拉松半程马拉松比赛中分别夺下男子组和女子组冠军。 刘穗宣以1小时24分42秒的成绩夺冠，领先亚军超过一分钟。
+
+> 原文出處：[半马女选手涉拿他人水瓶被取消资格 田总：裁决依据竞赛规则](https://www.8world.com/singapore/women-half-marathon-disqualified-athlete-bottle-singapore-athletics-3361511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 淡滨尼组屋火患 基层义工将发起募捐助居民度难关
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--B6AO3awP--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F936169124_1999323580791664_1137018350020050497_n.jpg%3Fitok%3Dc7SCow_v&q=75)
+
+人民行动党淡滨尼尚育选区义工协助受火灾影响的居民在临时住处安顿下来。（图：Facebook/朱倍庆）
+
+淡滨尼22街第275座组屋一个单位早前发生火患，建屋发展局已为失火单位居民安排临时住处。基层义工也伸出援手，准备发起募捐，助居民重建家园。
+
+淡滨尼尚育单选区朱倍庆议员星期六（5日）在Facebook发文透露，受火患影响的居民包括玛丽安（Mariam）及谢里法（Sharifah）女士。
+
+朱倍庆表示，建屋局为两人安排临时住处后，区内义工也协助打扫新住处，并为她们筹集生活必需品。
+
+由于修复受火患影响的住家仍需一段时间，基层义工将发起捐赠活动，以提供更多援助。
+
+朱倍庆也向所有伸出援手的热心人士表示感谢，并祝愿玛丽安早日康复。
+
+他也表示，将继续关照玛丽安和谢里法女士，以及其他受影响的居民，为他们提供所需的援助。
+
+《8视界新闻网》 早前报道 ，淡滨尼22街第275座组屋七楼的一个单位星期三凌晨约2点45分发生火患。五人因吸入浓烟或烧伤送院，约80名居民被疏散。
+
+![淡滨尼组屋凌晨失火 五人送院约80人疏散](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9DLkxgAQ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F933672796_1579278660913130_1685433043595437055_n.jpg%3Fitok%3DESJ7Dv-D&q=75)
+
+> 原文出處：[淡滨尼组屋火患 基层义工将发起募捐助居民度难关](https://www.8world.com/singapore/tampines-fire-followup-3361461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 男子见警员到场后逃跑 涉推搡辱骂警员被捕
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--R3KlgehK--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_231046.png%3Fitok%3DaimGKStu&q=75)
+
+后港1道第105座组屋。（图：谷歌街景）
+
+一名34岁男子在接受民防部队救护人员救治时，看到警员到场后突然逃跑，并涉嫌推搡和辱骂警员，最终被捕。
+
+警方今天（5日）下午约1点40分接获求助电话，赶到后港1道第105座组屋。男子看到警员后徒步逃跑，警员随即追捕并将他截停。过程中，男子涉嫌推搡警员并口出秽言。
+
+警方也在男子身上搜出一支电子烟和一个烟弹，并将物品扣押。相关电子烟案件已交由卫生科学局处理。警方仍在调查。
+
+A 34-year-old man was arrested after allegedly shoving and hurling vulgarities at a police officer in Hougang.
+
+Police received a call for assistance at Block 105 Hougang Avenue 1 at about 1.40pm on Saturday (Dec 5). Officers found the man being attended to by SCDF paramedics. He fled on foot upon seeing the officers but was pursued and detained.
+
+The man was arrested for allegedly using criminal force to deter a public servant from performing his duty and using abusive language against a public servant. A vaporiser and pod were seized, with the vaping-related offence referred to the Health Sciences Authority. Investigations are ongoing.
+
+一名男子在接受民防部队救护人员救治时，看到警员到场后突然逃跑，并涉嫌推搡和辱骂警员，最终被逮捕。警方表示，今天（5日）下午约1点40分接获求助电话后，前往后港1道第105座组屋。警员抵达现场时，发现一名男子正在接受民防部队救护人员的救治。男子看到警员后立即徒步逃跑，警员随即展开追捕，并将他截停。过程中，男子涉嫌推搡一名警员，并对警员口出秽言。这名34岁男子因涉嫌使用暴力妨碍公务员执行职务，以及辱骂公务员而被捕。警方也在男子身上发现一支电子烟和一个烟弹，并将它们扣押。涉及电子烟的违法行为已交由卫生科学局处理。警方仍在调查这起案件。
+
+> 原文出處：[男子见警员到场后逃跑 涉推搡辱骂警员被捕](https://www.8world.com/singapore/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang-3361486)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 樟宜机场将迎来三层楼玻璃屋 设餐厅酒吧及活动空间
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rqr6ASb5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fchangi_3_storey_glass.png%3Fitok%3DAcK-fWW5&q=75)
+
+樟宜机场即将兴建的三层楼玻璃屋构想图。（图：樟宜机场集团、1-Group）
+
+樟宜机场将迎来一座三层楼高的热带风格玻璃屋，设有餐厅、酒吧、户外花园露台及活动空间，预计2028年第三季度开幕。
+
+根据亚洲新闻台CNA报道，樟宜机场集团星期五（4日）宣布，同生活时尚集团1-Group合作打造名为1-Conserva3的餐饮及休闲场所。
+
+这个占地1648平方米的新项目位于樟宜机场第三搭客大厦和星耀樟宜之间。
+
+玻璃屋将设有多达十种不同主题的餐饮及休闲空间，包括花园咖啡馆、酒吧和屋顶活动空间。
+
+一楼名为The Arrival Garden，靠近樟宜机场皇冠假日酒店（Crowne Plaza Changi Airport）的入口，主要提供休闲餐饮选择，包括外带餐点、亚洲风味烧烤及酒吧饮品。
+
+二楼则将设有同知名餐饮业者合作打造的特色餐厅和酒吧，另设有现场娱乐表演空间，以及户外花园露台。
+
+三楼则是集餐饮和活动空间于一体的热带玻璃温室，可用于举办婚礼、私人聚会及企业活动。户外露台也可供宾客露天用餐及举办活动。
+
+樟宜机场集团希望通过这个新项目，为樟宜机场的餐饮及休闲体验增添新元素。
+
+> 原文出處：[樟宜机场将迎来三层楼玻璃屋 设餐厅酒吧及活动空间](https://www.8world.com/singapore/new-3-storey-glasshouse-in-changi-3361471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 私召车冲上路缘再撞组屋墙壁 50岁司机助查
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2qmnwHW0--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fdesign_untitled_24.png%3Fitok%3DUCfrjqRK&q=75)
+
+汽车撞上组屋底层的一面墙后造成损坏，留下碎石与破损汽车零件。（图：Facebook/PROFESSIONAL PHV DRIVERS SINGAPORE:Grab, Gojek,Tada n Ryde）
+
+一辆私召车冲上淡滨尼组屋区露天停车场的路缘，之后还撞上组屋底层墙壁。50岁男司机正在协助警方调查。 目击者今天（5日）在一个私召车司机Facebook群组发布的画面显示，一辆黑色电动越野车（SUV）在一座组屋底层的墙壁旁停下。白色墙壁被撞掉一角，地面上还有不少砖瓦碎片。 另一段影像则显示，轿车右侧前门敞开，看似被灯柱卡住。 贴文写道，事件发生在淡滨尼21街，车子是在倒退时撞上组屋外墙。 警方向《8视界新闻网》证实，今天（5日）下午4点15分接获事故通报。一辆汽车在淡滨尼21街第206座组屋旁的停车场发生交通事故，相信是自行打滑所致。 警方透露，没有接获人员受伤的报告。一名50岁的男司机正在协助调查，调查仍在进行中。 根据陆路交通管理局的资料，涉事的是一辆私召车。 《8视界新闻网》已联系淡滨尼市镇理事会，了解事发后的情况。
+
+![私召车冲上路缘再撞组屋墙壁 50岁司机助查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VepSRiDv--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fdesign_untitled_24.png%3Fitok%3DWTZEHFyg&q=75)
+
+![撞倒三岁童并拖行致永久残障 酒后驾车女司机判监禁及禁驾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--THQMl3rs--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_080423_0.png%3Fitok%3DF3_PUM6d&q=75)
+
+![马赛地轿车清晨撞入实龙岗鱼店 店主梦中惊醒蒙高额损失](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KGhkBDaz--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_blue_crystal_aquarium_car_accident.jpg%3Fitok%3DXSmoFkbl&q=75)
+
+![埃及运载燃料卡车翻覆起火 至少31死21伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EX55Jo2y--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F26%2Faccident.jpg%3Fitok%3DauAxEPpS&q=75)
+
+> 原文出處：[私召车冲上路缘再撞组屋墙壁 50岁司机助查](https://www.8world.com/singapore/electric-suv-car-gostan-into-hdb-block-3361436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作
+
+尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作
+
+尚达曼总统说，新加坡武装部队未来实力取决于指挥官和军事专才能否有效协作。
+
+他强调，指挥官须善用军事专才意见，军事专才也要理解其专业如何支撑作战决策。
+
+新加坡武装部队首次为军官和高级军事专才举行联合结业典礼；575人完成38周训练并获颁新军衔。
+
+Tharman: SAF's future strength depends on effective collaboration between Commandants and military experts
+
+President Tharman said the SAF's future strength depends on whether Commandants and military experts can work together effectively. He stressed that Commandants must make good use of military experts' input, while military experts must also understand how their expertise supports operational decision-making. The SAF held its first joint commissioning parade for officers and senior military experts, with 575 people completing 38 weeks of training and receiving their new ranks.
+
+尚达曼总统表示，新加坡武装部队未来的实力，将取决于指挥官和军事专才能否有效协作。
+
+尚达曼总统今天出席了新加坡武装部队首次为军官和高级军事专才举行的联合结业典礼。
+
+他说：“指挥官必须懂得如何借助军事专才的专业意见，即使这些意见与最初的判断有所出入。同样,军事专才也必须了解自身专业知识所支持的作战决策。在复杂的情况下，关键在于双方通过共同训练和协作所建立的相互理解和默契。”
+
+这场结业典礼标志着见习军官和军事专才完成了为期38周的严格训练。共有575人在典礼上获颁新军衔。
+
+> 原文出處：[尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作](https://www.8world.com/singapore/cadet-commission-3361466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 特朗普称台积电美国投资增至3650亿美元 公司否认金额增加
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--n7p-NNRs--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-04t205351z_1537915114_rc281paey131_rtrmadp_3_usa-trump.jpg%3Fitok%3DK3y_ijz7&q=75)
+
+亚利桑那州凤凰城台积电（TSMC）厂区动土仪式。（图：路透社）
+
+美国总统特朗普出席台积电（TSMC）亚利桑那州新晶圆厂动土仪式时，宣称公司在美国的投资额已增至3650亿美元（约4729亿新元），但台积电随后澄清，投资总额仍维持在2650亿美元（约3434亿新元）。
+
+彭博社报道，特朗普星期五（12月4日）在凤凰城（Phoenix）出席动土仪式时宣布，台积电将在当地兴建占地900英亩的新园区，使美国投资总额达到3650亿美元。
+
+不过，台积电发言人表示，公司在亚利桑那州的投资额并未增加。公司7月宣布追加1000亿美元（约1296亿新元）投资后，总额已从1650亿美元（约2138亿新元）增至2650亿美元。白宫尚未回应双方说法不一致的问题。
+
+特朗普随后在加州演讲时再次提及3650亿美元的数字，并强调美国必须赢得晶片竞争，才能在人工智能领域保持主导地位。
+
+台积电总裁魏哲家表示，公司致力于在美国建立最先进的产业生态系统。超微半导体（AMD）总裁苏姿丰和苹果公司（Apple）董事长库克也出席活动。
+
+特朗普强调，关税政策促使台积电决定在美国设厂。不过，亚利桑那州项目最初由前总统拜登推动，其《晶片与科学法案》提供最多66亿美元（约85亿新元）补助及50亿美元（约65亿新元）贷款支持建设。
+
+英伟达（Nvidia）总裁黄仁勋没有出席活动。公司表示，他当天留在加州圣克拉拉处理公司事务。
+
+该厂生产英伟达Blackwell晶片，目前也是涉嫌中国走私晶片事件的焦点。
+
+特朗普当天再次为黄仁勋辩护，称他的国会证词没有涉及犯罪行为。与此同时，民主党表示，明年1月接掌国会两院后，将继续调查黄仁勋及英伟达。
+
+报道也指出，随着人工智能需求持续增加，台积电正考虑在德克萨斯州设立新厂，投资额可能达到数百亿美元。
+
+> 原文出處：[特朗普称台积电美国投资增至3650亿美元 公司否认金额增加](https://www.8world.com/world/trump-touts-tsmc-investment-in-us-chip-plant-to-support-ai-boom-3361531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 伊朗寻求永久结束对美战争
+
+伊朗表示，拒绝长期处于非战非和的不确定状态，寻求永久结束同美国的战争。《德黑兰时报》报道，伊朗外交部长阿拉格齐昨天（5日）在卡塔尔多哈出席论坛时表示，以外交途径解决问题仍然是伊朗的首要选择，但要如何推进下一步谈判取决于美方。他也强调，伊朗有权自我防卫，并重申伊朗只针对区内的美国军事基地发动攻击，而不是攻击邻国。此外，阿拉格齐提到，伊朗和波斯湾国家已开始展开某种形式的对话，并指出，以美国军事存在为核心建立的区域安全机制，未能为当地带来稳定，呼吁建立新的区域安全机制。更多相关报道，请浏览《美以空袭伊朗》专页。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--X_vSw8kr--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-04t080412z_133570863_rc2r0pavmchq_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3DUknGvcD0&q=75)
+
+伊朗表示，拒绝长期处于非战非和的不确定状态，寻求永久结束同美国的战争。
+
+《德黑兰时报》报道，伊朗外交部长阿拉格齐昨天（5日）在卡塔尔多哈出席论坛时表示，以外交途径解决问题仍然是伊朗的首要选择，但要如何推进下一步谈判取决于美方。
+
+他也强调，伊朗有权自我防卫，并重申伊朗只针对区内的美国军事基地发动攻击，而不是攻击邻国。
+
+此外，阿拉格齐提到，伊朗和波斯湾国家已开始展开某种形式的对话，并指出，以美国军事存在为核心建立的区域安全机制，未能为当地带来稳定，呼吁建立新的区域安全机制。
+
+![伊朗寻求永久结束对美战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--sdZkb6bO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-04t080412z_133570863_rc2r0pavmchq_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3Dyf1mN_JK&q=75)
+
+美军战机在霍尔木兹海峡附近坠毁 飞行员获救
+
+![美军战机在霍尔木兹海峡附近坠毁 飞行员获救](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2_JhOmii--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjet.jpg%3Fitok%3DaPeI7OMP&q=75)
+
+![特朗普：美国不再寻求与伊朗达成停战协议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ydcbetI0--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F2026-12-01t181749z_1840271519_rc25zoafuixq_rtrmadp_3_usa-trump.jpg%3Fitok%3DGQRBFL2R&q=75)
+
+胡塞武装袭击驻沙特也门政府军 致60死逾150伤
+
+![胡塞武装袭击驻沙特也门政府军 致60死逾150伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9CYlQl3S--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t152526z_133069325_rc2dyoaa4fcj_rtrmadp_3_iran-crisis-yemen-houthis.jpg%3Fitok%3DttHDe45S&q=75)
+
+> 原文出處：[伊朗寻求永久结束对美战争](https://www.8world.com/world/iran-3361516)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 巴基斯坦矿区挟持人质事件 武装分子全被击毙
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9Ihl_6rT--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-05t181510z_1500591549_rc2t1pa33eeg_rtrmadp_3_pakistan-security-mine-hostages.jpg%3Fitok%3DUB_fFjUu&q=75)
+
+巴基斯坦西南部的雷科迪克（Reko Diq）铜金矿项目遭武装分子袭击。一段在袭击后发布的视频截图显示，多人坐在一处地点不明的场所，一些人身穿疑似雷科迪克矿业公司的制服。（图：路透社）
+
+巴基斯坦当局表示，已击毙在西南部采矿项目营地袭击并挟持人质的所有武装分子，并确认共有三名外国人和五名巴国平民在事件中丧命。
+
+巴国外交部表示，遇害外国人包括一名澳大利亚人和两名南非人。当地分离主义组织俾路支解放阵线已宣称对袭击负责。遇袭的是加拿大巴里克矿业公司（Barrick Mining）旗下的 雷科迪克铜金矿项目 （Reko Diq Mining Company）。
+
+巴基斯坦政府在声明中指出，武装分子袭击矿区营地后，军方展开营救人质行动，七名袭击者全部被击毙，一名巴国军人也在行动中丧生。声明说，双方对峙约24小时后，营救行动宣告结束。
+
+巴里克矿业公司则表示，已暂停雷科迪克铜金矿项目的所有运作。公司正努力确保人员安全，受伤员工也正在接受治疗。
+
+巴基斯坦总理谢里夫强烈谴责这起令人发指的恐怖袭击，并向遇害者家属表示慰问。
+
+> 原文出處：[巴基斯坦矿区挟持人质事件 武装分子全被击毙](https://www.8world.com/world/pakistan-mine-3361501)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 二战以来首次 美军枪决胡德堡枪击案凶手
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--e4MHmLTH--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-04t175749z_839316556_rc241pap8b9c_rtrmadp_3_usa-military-execution.jpg%3Fitok%3DQMdv7Lzg&q=75)
+
+美国得克萨斯州胡德堡（Fort Hood）陆军基地。（图：路透社）
+
+2009年在美国胡德堡军事基地开枪造成13人丧命的凶手被美国陆军行刑队执行枪决。
+
+这是美国军方65年来首次处决一名军人，也是二战以来美军首次使用枪决方式执行死刑。
+
+凶手尼达尔·哈桑（Nidal Hasan）犯案时担任美国陆军精神科医生。枪击事件也导致31人受伤。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YcnFVNUY--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-11-29t210623z_610329559_rc2xxoay4mog_rtrmadp_3_usa-military-execution.jpg%3Fitok%3DpSZ8vW2g&q=75)
+
+尼达尔·哈桑（Nidal Hasan）2009年11月在美国胡德堡（Fort Hood）军事基地开枪，造成13人死亡。（图：路透社）
+
+美国陆军在声明中说，哈桑在美国中部时间昨天（5日）下午1点17分宣告死亡。
+
+声明说，行刑队由14名自愿执行任务的军人组成，其中四人使用实弹，九人使用空包弹，另有一名军官负责指挥。约55名枪击案幸存者及受害者家属到场见证行刑。
+
+美国总统特朗普在自家社交平台发文，形容哈桑是恐怖分子，并表示，哈桑被枪决是为被他杀害的13名无辜者伸张正义的行动。他的残暴行径给无数家庭带来悲痛，导致许多家庭支离破碎。
+
+> 原文出處：[二战以来首次 美军枪决胡德堡枪击案凶手](https://www.8world.com/world/usa-3361496)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 枪杀美国医保巨头总裁 枪手道歉求刑不超过25年
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4hMIC65P--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F2026-12-04t200420z_566893421_rc2gymad4x70_rtrmadp_5_unitedhealth-ceo-mangione.jpg%3Fitok%3DL4a-Vh3r&q=75)
+
+纽约曼哈顿刑事法院外的柱子上贴有印着曼吉奥内肖像的贴纸。（图：路透社/Jordan Tovin）
+
+枪杀美国联合健康保险（UnitedHealthcare）公司总裁汤普森的28岁男子曼吉奥内，在认罪后请求法官判他不超过25年监禁。他也向死者家属道歉，并表示外界不应将他视为英雄。
+
+路透社报道，28岁的美国男子曼吉奥内（Luigi Mangione）2024年在纽约枪杀联合健康保险总裁汤普森（Brian Thompson）。认罪后的他今天（5日）在随辩护律师量刑备忘录附上的信件中，请求法官判处他不超过25年监禁。
+
+他在提交给联邦法官的信中向死者家属致歉，并表示外界将他视为英雄并不恰当，自己不值得获得赞誉。
+
+检方预计将在下星期五（11日）之前提出判刑建议，预料将寻求终身监禁，法院订于12月18日下判。
+
+法官此前已撤销部分谋杀及武器指控，因此被告不再面临死刑。
+
+辩护律师披露，被告在大学时期曾长期受脑雾困扰，后来在夏威夷冲浪时背部受伤，保险公司拒绝批准部分医疗检查，让他对保险审批制度产生不满。
+
+不过，律师强调这些经历不能成为杀人的理由。
+
+律师称，他当时误以为攻击保险业高层能引发社会关注。案件虽遭各界谴责，却也引起部分民众对医疗保险制度的讨论。
+
+被告的父母则在信中提及儿子可能存在他们无法理解的心理问题，坦言至今仍不明白他为何走上这条路。
+
+另一方面，他在曼哈顿州法院还面对另一项谋 杀案指控。鉴于他已在联邦法院认罪，州法院法官预计将在来临星期四（10 日）裁定这项指控是否还能继续审理。
+
+> 原文出處：[枪杀美国医保巨头总裁 枪手道歉求刑不超过25年](https://www.8world.com/world/mangione-asks-us-judge-for-no-more-than-25-year-sentence-3361426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 一艘油轮在阿联酋附近海域遭不明物体击中引发火患
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--n6bS7Cm3--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F2026-12-04t153744z_2081682655_rc231pa45toh_rtrmadp_3_iran-crisis-shipping-emirates.jpg%3Fitok%3DLH6E_YHC&q=75)
+
+阿拉伯联合酋长国附近海域一艘油轮遭不明物体击中。（图：路透社）
+
+阿联酋富查伊拉以东18海里处一艘油轮遭不明物体击中起火，所有船员安全。
+
+英国海上贸易行动办公室说，火势已扑灭，暂未接获环境受影响报告。
+
+附近海域另有两起油轮事件：一艘情况未明；一艘4日机房起火，部分船员受伤。
+
+Oil tanker hit by unknown object catches fire off UAE coast
+
+An oil tanker caught fire after being hit by an unknown object 18 nautical miles east of Fujairah in the United Arab Emirates, but all crew members were safe. The United Kingdom Maritime Trade Operations said the fire had been extinguished, and there had so far been no reports of any environmental impact. There were also two other tanker incidents in nearby waters: the situation involving one remained unclear, while another suffered an engine room fire on the 4th, injuring some crew members.
+
+阿拉伯联合酋长国附近海域一艘油轮遭不明物体击中，引发火患，所幸所有船员都安然无恙。
+
+《路透社》报道，英国海上贸易行动办公室（UKMTO）表示，事发地点位于阿联酋富查伊拉以东18海里处。火势已经扑灭，当局也没有接获环境受到影响的报告。
+
+英国海上贸易行动办公室随后通报另一起海上安全事件，涉及一艘停泊在富查伊拉以东10海里处的油轮。目前还不清楚油轮和船员的情况。
+
+另外，一艘位于富查伊拉以东九海里处的油轮昨天（4日）也发生机房火患，导致部分船员受伤。
+
+> 原文出處：[一艘油轮在阿联酋附近海域遭不明物体击中引发火患](https://www.8world.com/world/uae-oil-tanker-3361346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 美国母子遭自养三只大型犬袭击身亡
+
+美国弗吉尼亚州中部一名男子与八旬母亲在家中，遭自养的三只大型卡斯罗犬袭击身亡。美联社报道，坎贝尔县警长办公室副主管布莱恩·默里（Brian Murray）说，警方星期三（2日）深夜接获通报赶抵现场时，三只狗极具攻击性，导致警员无法靠近检查受害者情况，最终不得不开枪将狗击毙。两人在不同地方被攻击警方在车道上发现48岁男子的尸体，他81岁的母亲则倒毙在后院。调查人员相信，老妇可能在早些时候遇害。儿子稍后抵达住家时，可能刚下车便遭狗群袭击。警方猜测，儿子甚至不知道母亲死在20多米的地方。法医表示，两人的死因均为多处“锐器及钝器伤“，伤势确认由狗造成。目前案件仍在调查中。美国年均43人遭狗攻击死亡卡斯罗犬是源自意大利的大型獒犬，过去主要用于看守及狩猎，成年犬的肩高可达68公分，体重可超过45公斤。犬类行为专家指出，不能单凭犬种认定狗会攻击主人，而狗的行为受到遗传、训练、社会化、健康及环境等多重因素影响。若狗突然攻击家人，背后可能涉及疾病、神经系统变化、疼痛、恐惧或压力等因素。根据美国疾病控制与预防中心的数据，在2011年至2021年间，美国共有468人因遭犬只咬伤或撞击而死亡，平均每年有43人。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BUzcV-Re--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_at_7.25.23_pm.png%3Fitok%3DhKG1ZzPE&q=65)
+
+男子与八旬母亲在家中遭三只大型犬袭击身亡。（图：WSET/美联社）
+
+美国弗吉尼亚州中部一名男子与八旬母亲在家中，遭自养的三只大型卡斯罗犬袭击身亡。
+
+美联社报道，坎贝尔县警长办公室副主管布莱恩·默里（Brian Murray）说，警方星期三（2日）深夜接获通报赶抵现场时，三只狗极具攻击性，导致警员无法靠近检查受害者情况，最终不得不开枪将狗击毙。
+
+警方在车道上发现48岁男子的尸体，他81岁的母亲则倒毙在后院。调查人员相信，老妇可能在早些时候遇害。儿子稍后抵达住家时，可能刚下车便遭狗群袭击。
+
+警方猜测，儿子甚至不知道母亲死在20多米的地方。
+
+法医表示，两人的死因均为多处“锐器及钝器伤“，伤势确认由狗造成。
+
+卡斯罗犬是源自意大利的大型獒犬，过去主要用于看守及狩猎，成年犬的肩高可达68公分，体重可超过45公斤。
+
+犬类行为专家指出，不能单凭犬种认定狗会攻击主人，而狗的行为受到遗传、训练、社会化、健康及环境等多重因素影响。若狗突然攻击家人，背后可能涉及疾病、神经系统变化、疼痛、恐惧或压力等因素。
+
+根据美国疾病控制与预防中心的数据，在 2011 年至 2021 年间，美国共有 468 人因遭犬只咬伤或撞击而死亡，平均每年有 43 人。
+
+> 原文出處：[美国母子遭自养三只大型犬袭击身亡](https://www.8world.com/world/man-81-year-mother-fatally-mauled-3-large-dog-3361196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 巴基斯坦西南部采矿营地遭袭击 至少五人死亡
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RJaG6UT4--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_170917.png%3Fitok%3D70Fjln5l&q=75)
+
+巴基斯坦俾路支省雷科迪克铜金矿项目营地遭分离主义武装袭击，冲突造成至少5人死亡、14人受伤。
+
+约24人仍被挟持为人质，包括几名外国人；安全部队正展开营救。
+
+俾路支省首席部长说，安全部队已确保逾950人安全；3名武装分子被击毙。
+
+At least 5 killed in attack on mining camp in southwestern Pakistan
+
+A separatist militant attack on the camp for the Reko Diq copper-gold mining project in Pakistan's Balochistan province left at least five people dead and 14 injured. About 24 people, including several foreigners, are still being held hostage, and security forces are carrying out a rescue operation. The Balochistan chief minister said security forces have secured the safety of more than 950 people, and three militants were killed.
+
+巴基斯坦西南部一个采矿项目的营地遭分离主义武装分子袭击，随后爆发冲突，造成至少五人死亡、14人受伤。目前仍有约24人被挟持为人质，其中包括几名外国人。
+
+综合《路透社》和《法新社》报道，俾路支省（Balochistan）首席部长布格蒂（Sarfraz Bugti）在社交媒体发表声明说，遭袭击的是加拿大巴里克矿业公司（Barrick Mining）旗下的雷科迪克铜金矿项目。
+
+事件造成一名安全人员和四名平民死亡，另外有四名安全人员和十名平民受伤。三名武装分子也被击毙。
+
+布格蒂说，安全部队已确保超过950人的安全，其中包括外国人。目前，安全部队仍在展开行动，营救其余人质。
+
+> 原文出處：[巴基斯坦西南部采矿营地遭袭击 至少五人死亡](https://www.8world.com/world/pakistan-mine-attack-3361126)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--W4AuENVF--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjensen.jpg%3Fitok%3DBxofT1FA&q=75)
+
+黄仁勋称是自己先主动认识黄乐。（图：路透社）
+
+美国国会公布黄仁勋闭门问询笔录，他承认主动与新加坡超速国际前高管黄乐发展婚外情，并发生3至4次性关系。
+
+黄仁勋曾把存有英伟达业务机密的个人设备留在房内，黄乐当时独自在房内；他称未记得接受过反间谍培训。
+
+英伟达去年6月已把超速国际列入禁售名单，但黄仁勋仍与黄乐联系；今年年中在总法律顾问建议下停止往来。
+
+Closed-door testimony reveals Jensen Huang admitted pursuing extramarital affair with Huang Le
+
+The US Parliament released the transcript of Jensen Huang's closed-door questioning, in which he admitted that he had taken the initiative in pursuing an extramarital affair with Huang Le, a former executive at Singapore-based Superspeed International, and that they had sex three to four times. Huang had once left a personal device containing Nvidia business secrets in the room while Huang Le was alone there. He said he did not recall receiving any counter-espionage training. Although Nvidia had placed Superspeed International on a banned sales list in June last year, Huang remained in contact with Huang Le and only ended the relationship around the middle of this year on the advice of the general counsel.
+
+美国国会公布英伟达首席执行官黄仁勋接受众议院委员会闭门问询的笔录，揭露他与新加坡超速国际（Megaspeed）前高管黄乐婚外情的更多细节。黄仁勋坦承，是自己先主动发展这段关系，两人曾发生三至四次性关系。
+
+据《华尔街日报》报道，黄仁勋透露，他是在英伟达于新加坡举办的一场活动上，经销售团队成员Raymond Teh介绍认识黄乐。当时，英伟达邀请了区域云端服务合作伙伴出席活动。
+
+黄仁勋说，两人于2024年开始发生性关系，并从2023年至今年断断续续保持联系，偶尔通过短信或电话沟通。黄乐也曾告诉他自己已婚。
+
+黄仁勋透露，他曾将存有英伟达业务机密的个人电子设备留在房间内，自己离开时，黄乐仍独自留在房内。
+
+他回忆，事情可能发生在2024年的上海。黄仁勋也透露，黄乐曾到访英伟达总部，出席一场面向亚洲区域云端服务供应商高管的年度活动，但他认为黄乐并未进入公司不对外开放的区域。被问及英伟达是否曾为他提供反间谍培训时，黄仁勋回答，印象中并没有。
+
+黄仁勋透露，今年5月随美国总统特朗普访问北京后，他曾在特朗普离开当地后，与黄乐在北京文华东方酒店见面。当时，黄乐通过英伟达销售团队提出见面的要求。
+
+黄仁勋说，两人简单庆祝了他所形容的黄乐“人生的新阶段”。黄乐也向他提出建议，谈及英伟达如何在就业市场上更好地推介公司。英伟达早在去年6月就已将超速国际列入禁售名单，但黄仁勋与黄乐仍保持联系。黄仁勋表示，两人的关系于今年年中结束，当时英伟达总法律顾问泰特（Tim Teter）建议他停止与黄乐的一切往来。英伟达早在去年6月就已将超速国际列入禁售名单。
+
+> 原文出處：[黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情](https://www.8world.com/world/jensen-huang-testimony-transcript-3361086)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 特朗普任命美国驻联合国大使沃尔兹为白宫新闻秘书
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--pnfVX-n6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fimages.jpg%3Fitok%3DjCiBA_ad&q=75)
+
+沃尔兹（Mike Waltz）。（图：路透社）
+
+特朗普宣布任命美国驻联合国大使沃尔兹为新任白宫新闻秘书，明年1月1日上任。
+
+白宫新闻秘书一职自扎卡里亚10月16日离职后一直空缺；接替沃尔兹出任联合国大使的人选将另行公布。
+
+沃尔兹曾任国家安全顾问，因Signal群聊泄密事件被撤职后，改任美国驻联合国大使。
+
+Donald Trump appoints US ambassador to UN Tim Walz as White House press secretary
+
+Donald Trump announced the appointment of US ambassador to the United Nations Tim Walz as the new White House press secretary, with effect from Jan 1 next year. The post has been vacant since Zakaria left on Oct 16; a successor to Walz as ambassador to the United Nations will be announced separately. Walz had previously served as national security adviser, and was reassigned as US ambassador to the United Nations after being removed over the Signal group chat leak incident.
+
+美国总统特朗普宣布，任命美国驻联合国大使沃尔兹（Mike Waltz）为新任白宫新闻秘书。沃尔兹将在明年1月1日走马上任。
+
+特朗普在自家社交媒体平台Truth Social发文说，沃尔兹在各方面都表现出色，相信他将成为一名优秀的白宫新闻秘书。接替沃尔兹出任美国驻联合国大使的人选将在适当时候公布。
+
+上一任白宫新闻秘书扎卡里亚（Katie Zacharia）今年10月16日离职，当时她上任还不到一个星期。这个职位至今一直空缺。
+
+曾担任国会议员和特种部队军官的沃尔兹去年1月加入特朗普政府，出任国家安全顾问，但上任不到四个月，就因卷入通讯软件Signal群聊泄密事件而被撤职。特朗普随后任命他为美国驻联合国大使。
+
+特朗普赞扬沃尔兹和他的团队在过去一年推动联合国改革，削减联合国数十亿美元的预算，并在国际舞台上取得亮眼成绩，始终秉持“美国优先”的原则。
+
+white house press secretary
+
+> 原文出處：[特朗普任命美国驻联合国大使沃尔兹为白宫新闻秘书](https://www.8world.com/world/mike-waltz-appointed-as-white-house-press-secretary-3361081)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EzoEWMg_--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Funtitled.jpg%3Fitok%3D5E1dxsV4&q=75)
+
+美国纽约一名华裔厨师上星期在地铁列车内遭人围殴，重伤昏迷多日后不幸身亡。（图：CNN、GoFundMe）
+
+美国纽约一名华裔厨师上星期在地铁列车内遭人围殴，重伤昏迷多日后，于昨天（4日）不幸身亡。警方已逮捕三名未成年嫌犯，检方将寻求以二级谋杀罪起诉其中一名17岁少年。
+
+据美国有线电视新闻网（CNN）报道，42岁的梁杰财（Jie Cai Liang）于11月25日晚上约9点20分搭乘地铁时，遭至少两人多次拳打脚踢面部，导致颅骨骨折、脑出血及瘫痪，伤势严重。
+
+警方随后公布三名嫌犯的闭路电视画面，并陆续逮捕两名分别为12岁和17岁的男孩，以及一名少女。
+
+三人最初因涉嫌谋杀未遂等罪名被捕，案件目前由家事法庭审理。
+
+警方消息人士透露，袭击动机仍有待查明，由于目前没有迹象显示袭击涉及种族动机，案件暂未被列为仇恨犯罪。
+
+梁杰财去世后，布鲁克林地区检察官表示，将寻求以二级谋杀罪起诉17岁嫌犯。
+
+梁杰财的表亲在筹款平台GoFundMe发文透露，梁杰财生前是一名勤奋的厨师，每天工作11个小时赚钱养家。他的妻子因儿时患病而留下慢性健康问题，也需要他的照顾。
+
+梁杰财的母亲和11岁儿子目前仍在中国，家人正设法安排两人前往美国。
+
+事件引起社会广泛关注，纽约市长马姆达尼（Zohran Mamdani）也谴责这起袭击事件，形容有关行为骇人听闻且卑劣。
+
+梁杰财的家属在他去世后发表声明，表示已决定捐献他的器官，并感谢社会各界在这个艰难时刻给予支持。
+
+> 原文出處：[纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治](https://www.8world.com/world/us-chef-dies-after-subway-attack-3361051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 日本西部和东部接下来几天或出现降和强风
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--G3frO9uq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F29%2F2026-09-29_15h47_35.png%3Fitok%3DdzbTbgHJ&q=75)
+
+日本首都东京市中心连续34天出现降雨。（图：法新社）
+
+日本气象厅警告，受锋面和低气压影响，日本西部和东部接下来几天可能出现强降雨、雷电和强风。
+
+锋面预计在本州岛附近徘徊到8日前后，大气不稳定将持续数天，累计降雨量可能相当可观。
+
+九州北部随后24小时降雨量预计最高150毫米；气象厅促防范山体滑坡、低洼积水和河水上涨。
+
+Heavy rain and strong winds possible in western and eastern Japan in coming days
+
+Japan's Meteorological Agency warned that western and eastern Japan could see heavy rain, thunderstorms and strong winds over the next few days due to a front and a low-pressure system. The front is expected to linger near Honshu until around the 8th, with unstable atmospheric conditions set to continue for several days, and cumulative rainfall could be considerable. Northern Kyushu is forecast to receive up to 150mm of rain over the next 24 hours, and the agency urged people to guard against landslides, flooding in low-lying areas and rising river levels.
+
+日本气象厅警告，受锋面和低气压系统影响，日本西部和东部的大气状况将趋于不稳定，接下来几天可能出现强降雨、雷电和强风天气。
+
+《共同网》报道，气象厅预计一道锋面将持续横跨日本西部到东部，直到明天（6日），而在日本西部山阴地区近海形成的低气压系统，预计将向日本中部的北陆地区移动。
+
+气象厅说，锋面预计将在日本本州岛附近徘徊到星期二（8日）前后。由于大气不稳定状况将持续数天，受影响地区的累计降雨量可能相当可观。
+
+预计截至明天上午6时的24小时内，北陆地区、中国地区和九州北部的降雨量可达80毫米。随后的24小时内，九州北部的降雨量预计最高可达150毫米，中国地区则可达100毫米。受影响的地区包括日本海沿岸、鸟取县（Tottori）和岛根县（Shimane）。
+
+气象厅呼吁民众提高警惕，防范山体滑坡、低洼地区积水和河流水位上涨，尤其是日本海沿岸地区。
+
+> 原文出處：[日本西部和东部接下来几天或出现降和强风](https://www.8world.com/world/japan-weather-3361041)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 傅雪鏵成为新加坡首位赛艇世界冠军
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lp2nsrxM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fcopy_of_w.e.f_24_oct_2024_yt_template_7.jpg%3Fitok%3DR8-95kcb&q=75)
+
+新加坡赛艇好手傅雪鏵。（图：Instagram/@joanpohxuehua）
+
+新加坡赛艇选手傅雪鏵在英国伯明翰室内赛艇世界锦标赛夺得女子轻量级500米冠军，成为新加坡首位赛艇世界冠军。
+
+35岁的傅雪鏵以1分37.7秒击败8名选手夺冠。
+
+新加坡赛艇协会祝贺她创下历史，并称她克服身体状况欠佳的挑战，展现坚韧精神。
+
+Fu Xuehua becomes Singapore's first world rowing champion
+
+Singapore rower Fu Xuehua won the women's lightweight 500m title at the World Rowing Indoor Championships in Birmingham, England, becoming Singapore's first world rowing champion. The 35-year-old beat eight other competitors to take gold in 1 minute 37.7 seconds. The Singapore Rowing Association congratulated her on making history and said she had shown resilience by overcoming the challenge of being in poor physical condition.
+
+新加坡赛艇选手傅雪鏵在英国伯明翰举行的室内赛艇世界锦标赛中，夺得女子轻量级500米冠军，成为新加坡首位赛艇世界冠军。
+
+35岁的傅雪鏵以1分37.7秒的成绩击败其他八名选手，成功夺冠。
+
+赛后，新加坡赛艇协会在社交媒体平台Instagram发文祝贺傅雪鏵，赞扬她为新加坡赛艇运动写下历史性的一页。
+
+协会也指出，运动员的伟大不仅在于取得胜利，更在于能从失败中再次站起来。傅雪鏵克服身体状况欠佳的挑战，登上领奖台，展现了坚韧不拔的精神。
+
+View this post on Instagram
+
+> 原文出處：[傅雪鏵成为新加坡首位赛艇世界冠军](https://www.8world.com/sports/joan-poh-3361566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 英超：曼联3比1击败考文垂
+
+英格兰超级足球联赛消息:曼彻斯特联队以3比1，击败考文垂，拿下本赛季第2场胜利。这也是新任主帅波切蒂诺执教曼联以来的首场胜利。在比赛开打前，曼联球迷不满球队本赛季的糟糕表现，聚集在曼联的卡灵顿训练基地外，阻挡接载球员的巴士前去老特拉福德球场。警方介入驱散人群并护送球队巴士离开，比赛在延后95分钟才举行。警方表示，至少两名警员在事件中受轻伤，一名男子被逮捕，曼联虽然赢得比赛，但仍处于降级区，以11分在积分榜上排名倒数第三。另一方面，切尔西以3比0击败利物浦。客场作战的曼彻斯特市队遭布伦特福德以1比1踢和，错失了把与领头羊阿申纳的积分差距缩小到1分的绝佳机会。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--I3Tlnepn--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-05t182536z_720296428_up1emc51f6mn9_rtrmadp_3_soccer-england-mun-cov.jpg%3Fitok%3D_g3CZ5mj&q=75)
+
+曼彻斯特联队球员齐尔克泽（Joshua Zirkzee）与考文垂城队球员梅森-克拉克（Ephron Mason-Clark）在比赛中争球。（图：路透社）
+
+曼彻斯特联队以3比1，击败考文垂，拿下本赛季第2场胜利。这也是新任主帅波切蒂诺执教曼联以来的首场胜利。
+
+在比赛开打前，曼联球迷不满球队本赛季的糟糕表现，聚集在曼联的卡灵顿训练基地外，阻挡接载球员的巴士前去老特拉福德球场。警方介入驱散人群并护送球队巴士离开，比赛在延后95分钟才举行。
+
+警方表示，至少两名警员在事件中受轻伤，一名男子被逮捕，
+
+曼联虽然赢得比赛，但仍处于降级区，以11分在积分榜上排名倒数第三。
+
+客场作战的曼彻斯特市队遭布伦特福德以1比1踢和，错失了把与领头羊阿申纳的积分差距缩小到1分的绝佳机会。
+
+English Premier League
+
+> 原文出處：[英超：曼联3比1击败考文垂](https://www.8world.com/sports/english-premier-league-3361541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军
+
+新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军
+
+Singapore runners win men's and women's half marathon titles at Singapore Marathon
+
+Singapore runners swept the men's and women's half marathon titles at the Singapore Marathon, which was held early this morning. In the men's race, national half marathon record holder Goh Wen Xi won in 1:16:07. In the women's race, Liu Suixuan won in 1:24:42, finishing more than a minute ahead of the runner-up.
+
+新加坡国际马拉松今天清晨举行半程马拉松比赛。我国长跑健儿吴文熙和刘穗宣分别夺下男子组和女子组冠军。
+
+在男子组赛事中，我国半程马拉松全国纪录保持者吴文熙以1小时16分07秒的成绩，力压其他选手夺冠。
+
+而在女子组赛事中，我国长跑女将刘穗宣以1小时24分42秒的成绩夺冠，领先紧随其后的对手超过一分钟。
+
+> 原文出處：[新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军](https://www.8world.com/sports/international-marathon-3361451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 足坛消息：托特纳姆在英超 以1比1踢和富勒姆
+
+英格兰超级足球联赛消息：托特纳姆以1比1，踢和富勒姆。意大利杯足球赛消息：尤文图斯在16强赛中，以2比1击退萨索洛，成功打进复赛。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Ot4Wc5QN--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+
+意大利杯16强：尤文图斯以2比1击退萨索洛，晋级复赛。
+
+Football: Tottenham draw 1-1 with Fulham in Premier League
+
+Premier League: Tottenham drew 1-1 with Fulham.
+
+Italian Cup round of 16: Juventus beat Sassuolo 2-1 to advance to the quarter-finals.
+
+尤文图斯在16强赛中，以2比1击退萨索洛，成功打进复赛。
+
+> 原文出處：[足坛消息：托特纳姆在英超 以1比1踢和富勒姆](https://www.8world.com/sports/epl-itacup-3359941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 亚洲冠军杯二级足球联赛 狮城水手队晋级16强
+
+*2026-12-03*
+
+亚洲冠军杯二级足球联赛消息：F组的我国狮城水手队在惹兰勿刹体育场举行的最后一场小组赛中，以3比0轻取香港大埔队，以五胜一和的不败战绩，晋级16强。另外，G组的我国淡滨尼流浪队客场以1比2不敌日本的町田泽维亚队，六战全败，在小组垫底，被淘汰出局。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MuMn0Vzh--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F939506213_1143425398461185_7262481354817357470_n.jpg%3Fitok%3Dg4lWUdGJ&q=75)
+
+我国狮城水手队。（图：Lion City Sailors Football Club）
+
+亚洲冠军杯二级联赛F组，狮城水手3比0击败香港大埔，以五胜一和不败战绩晋级16强。
+
+G组淡滨尼流浪客场1比2不敌日本町田泽维亚，六战全败小组垫底出局。
+
+Lion City Sailors reach Asian Champions League Two round of 16
+
+In Group F of the Asian Champions League Two, Lion City Sailors beat Hong Kong's Tai Po 3-0 to advance to the round of 16 with an unbeaten record of five wins and one draw. In Group G, Tampines Rovers lost 2-1 away to Japan's Machida Zelvia and finished bottom of the group with six straight defeats, exiting the competition.
+
+F组的我国狮城水手队在惹兰勿刹体育场举行的最后一场小组赛中，以3比0轻取香港大埔队，以五胜一和的不败战绩，晋级16强。
+
+另外，G组的我国淡滨尼流浪队客场以1比2不敌日本的町田泽维亚队，六战全败，在小组垫底，被淘汰出局。
+
+Lion City Sailors Football Club
+
+> 原文出處：[亚洲冠军杯二级足球联赛 狮城水手队晋级16强](https://www.8world.com/sports/afc-champions-3359876)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 国际乒联混合团体世界杯：中国和日本队提前晋级半决赛
+
+*2026-12-03*
+
+国际乒乓球联合会混合团体世界杯消息：中国和日本队分别在小组赛中取得七战全胜的战绩，双双提前获得半决赛资格。其中，第一组的中国在今天的小组赛中，以8比0横扫克罗地亚；第二组的日本也以8比2轻取波兰，分别在各自小组中排名第一，稳获四强资格。被列在第一组的新加坡队在前面六场比赛中，取得1胜5负的成绩，唯一一场胜仗是以8比1战胜英国。本届混合团体世界杯采取15局8胜制，每场团体赛由混合双打、男子单打、女子单打、男子双打或混合双打、女子双打或混合双打等盘数组成。每盘原则上打满3局，先累计赢得8局的队伍获胜。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_DlhvEhw--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_203412.png%3Fitok%3D2CSVGv1K&q=75)
+
+中国队在小组赛中，以8比0横扫克罗地亚。（图：新华社）
+
+中国和日本队在国际乒联混合团体世界杯小组赛七战全胜，提前晋级半决赛。
+
+中国以8比0横扫克罗地亚，日本以8比2击败波兰，分别稳居各自小组第一。
+
+新加坡队前6场取得1胜5负，唯一胜仗是以8比1战胜英国。
+
+ITTF Mixed Team World Cup: China and Japan advance early to semi-finals
+
+China and Japan both booked their places in the semi-finals early after winning all seven of their group-stage matches at the ITTF Mixed Team World Cup. China thrashed Croatia 8-0, while Japan beat Poland 8-2, leaving both teams firmly top of their respective groups. Singapore have managed one win and five losses from their first six matches, with their only victory an 8-1 win over Britain.
+
+中国和日本队分别在小组赛中取得七战全胜的战绩，双双提前获得半决赛资格。
+
+其中，第一组的中国在今天的小组赛中，以8比0横扫克罗地亚；第二组的日本也以8比2轻取波兰，分别在各自小组中排名第一，稳获四强资格。
+
+被列在第一组的新加坡队在前面六场比赛中，取得1胜5负的成绩，唯一一场胜仗是以8比1战胜英国。
+
+本届混合团体世界杯采取15局8胜制，每场团体赛由混合双打、男子单打、女子单打、男子双打或混合双打、女子双打或混合双打等盘数组成。每盘原则上打满3局，先累计赢得8局的队伍获胜。
+
+> 原文出處：[国际乒联混合团体世界杯：中国和日本队提前晋级半决赛](https://www.8world.com/sports/ttf-mixed-team-world-cup-3359686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 西甲：皇家社会0比4惨败给皇马
+
+*2026-12-03*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OWgRn8H6--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_132%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F2026-12-02t194637z_330808918_up1emc21ixog7_rtrmadp_3_soccer-spain-rso-rma.jpg%3Fitok%3DE7pSFyJ3&q=75)
+
+皇家社会以0比4，惨败给皇家马德里队。（图：路透社）
+
+La Liga: Real Sociedad thrashed 4-0 by Real Madrid
+
+In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atletico Madrid 2-1.
+
+西班牙甲组足球联赛消息：皇家社会以0比4，惨败给皇家马德里队。巴塞罗那以2比1，战胜马德里竞技队。
+
+> 原文出處：[西甲：皇家社会0比4惨败给皇马](https://www.8world.com/sports/la-liga-real-sociedad-real-madrid-3357991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 英超：切尔西补时连进两球 2比1险胜水晶宫
+
+*2026-12-03*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--30cJTGTk--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_223%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F2026-12-02t193858z_1205728876_up1emc21ikwf3_rtrmadp_3_soccer-england-che-cry.jpg%3Fitok%3DLSpjSn2j&q=75)
+
+切尔西在下半场伤停补时阶段连进两球，以2比1险胜水晶宫。（图：路透社）
+
+英超多场比赛结束，切尔西伤停补时连进两球，以2比1险胜水晶宫。
+
+领头羊阿申纳客场被布伦特福德1比1逼和。
+
+利物浦2比1击败桑德兰，曼城2比0击退利兹联，纽卡斯尔2比1战胜曼联。
+
+Premier League: Chelsea score 2 stoppage-time goals to edge Crystal Palace 2-1
+
+Several Premier League matches have concluded, with Chelsea scoring twice in stoppage time to edge Crystal Palace 2-1. Leaders Arsenal were held to a 1-1 away draw by Brentford. Liverpool beat Sunderland 2-1, Manchester City defeated Leeds United 2-0, and Newcastle won 2-1 against Manchester United.
+
+英格兰超级足球联赛消息：切尔西在下半场伤停补时阶段连进两球，以2比1险胜水晶宫。客场作战的领头羊阿申纳，遭布伦特福德以1比1逼和。赫尔市同样以1比1，同诺丁汉森林握手言和。利物浦以2比1，打败桑德兰。曼彻斯特市队以2比0，击退利兹联队。伯恩茅斯和布莱顿互交白卷。阿斯顿维拉以2比1，战胜埃弗顿。纽卡斯尔以2比1，气走曼彻斯特联队。
+
+English Premier League
+
+> 原文出處：[英超：切尔西补时连进两球 2比1险胜水晶宫](https://www.8world.com/sports/epl-chelsea-crystal-palace-3357976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 意大利杯：克雷莫内塞2比0战胜科莫 打进复赛
+
+*2026-12-03*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cBAU3x1N--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F941928601_2081231762584420_7642372786777690602_n.jpeg%3Fitok%3DJJ5G8D38&q=75)
+
+客场作战的克雷莫内塞在16强赛中，以2比0战胜科莫，成功打进复赛。（图：Facebook/U.S. Cremonese）
+
+意大利杯16强赛，克雷莫内塞客场2比0击败科莫。
+
+Italian Cup: Cremonese beat Como 2-0 to advance
+
+In the Italian Cup round of 16, Cremonese beat Como 2-0 away from home. Cremonese advanced to the next round.
+
+意大利杯足球赛消息：客场作战的克雷莫内塞在16强赛中，以2比0战胜科莫，成功打进复赛。
+
+> 原文出處：[意大利杯：克雷莫内塞2比0战胜科莫 打进复赛](https://www.8world.com/sports/coppa-italia-us-cremonese-3357966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 德国杯：莱比锡加时赛5比4险胜莱沃库森 晋级复赛
+
+*2026-12-03*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zGTfabbc--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_180%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F2026-12-02t193623z_1778129887_up1emc21igmep_rtrmadp_3_soccer-germany-lev-rbl.jpg%3Fitok%3DtDSMHBMy&q=75)
+
+莱比锡以5比4险胜莱沃库森，打进复赛。（图：路透社）
+
+德国杯16强赛，莱比锡客场加时以5比4险胜莱沃库森，晋级八强。
+
+双方正赛3比3、加时各进一球；恩昆库在加时结束前一分钟攻入制胜球。
+
+法兰克福5比2大胜多特蒙德晋级；弗赖堡和奥格斯堡也分别淘汰对手。
+
+German Cup: Leipzig edge Leverkusen 5-4 after extra time to reach quarter-finals
+
+In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extra time to advance to the quarter-finals. The sides were tied 3-3 at the end of regulation and scored once each in extra time, with Christopher Nkunku netting the winner a minute before the end of extra time. Eintracht Frankfurt thrashed Borussia Dortmund 5-2 to go through, while Freiburg and Augsburg also knocked out their respective opponents.
+
+德国杯足球赛消息：客场作战的莱比锡在16强赛中，同莱沃库森陷入苦战。正赛结束时，两队以3比3打成平手。加时再战，两队又各进一球，难分胜负，直到加时赛结束前一分钟，法国籍边锋恩昆库为莱比锡攻入致胜一球，助球队以5比4胜出，打进复赛。完场前，两队各有一名球员接到红卡。其他赛事方面：凯撒斯劳滕以1比2，输给弗赖堡，止步16强。法兰克福以5比2，狂胜多特蒙德，晋级八强。波鸿先盛后衰，最终以1比2不敌奥格斯堡，无缘晋级。
+
+> 原文出處：[德国杯：莱比锡加时赛5比4险胜莱沃库森 晋级复赛](https://www.8world.com/sports/dfb-pokal-leipzig-3357961)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 意杯：国际米兰1比0胜热那亚
+
+意大利杯足球赛消息：国际米兰在16强赛中，以1比0小胜热那亚，成功打进复赛。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Ot4Wc5QN--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
+
+国际米兰在16强赛中，以1比0小胜热那亚，成功打进复赛。
+
+> 原文出處：[意杯：国际米兰1比0胜热那亚](https://www.8world.com/sports/coppa-italia-3357166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 德国杯：霍尔斯坦基尔5比2力挫科隆
+
+德国杯足球赛消息：霍尔斯坦基尔在16强赛中，以5比2力挫科隆，成功打进复赛。斯图加特以2比1，淘汰德累斯顿迪纳摩。拜仁慕尼黑以6比1，轻取柏林赫塔，轻松过关。门兴格拉德巴赫以1比2，输给达姆施塔特，无缘八强。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kJaqoh0T--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F2026-12-01t185505z_1874973946_up1emc11gjs2q_rtrmadp_3_soccer-germany-ksv-koe.jpg%3Fitok%3DOx1X_GKL&q=75)
+
+霍尔斯坦基尔队在主场迎战科隆队，球员卡斯珀·戴维森（Kasper Davidsen）主罚点球，攻入球队第五球。（图：路透社）
+
+霍尔斯坦基尔在16强赛中，以5比2力挫科隆，成功打进复赛。
+
+拜仁慕尼黑以6比1，轻取柏林赫塔，轻松过关。
+
+门兴格拉德巴赫以1比2，输给达姆施塔特，无缘八强。
+
+> 原文出處：[德国杯：霍尔斯坦基尔5比2力挫科隆](https://www.8world.com/sports/dfb-pokal-3357136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 2个细节引发粉丝猜测，Taylor Swift要当妈妈了？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9HgCQCd9--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_taylor-swift-travis-kelce_01.jpg%3Fitok%3DsQ4K99N3&q=75)
+
+（综合讯）美国流行天后Taylor Swift近日现身球场，为老公Travis Kelce所属的堪萨斯城酋长队（Kansas City Chiefs）加油，没想到2个小细节竟意外掀起怀孕传闻！不少粉丝发现，她近期的穿搭与以往有所不同，纷纷猜测她是否即将迎来人生新阶段。
+
+Taylor Swift早前现身加州SoFi体育场，观看堪萨斯城酋长队对垒洛杉矶公羊队的赛事，并与女星Dakota Johnson及饶舌歌手MGK一同观赛。
+
+当天她身穿宽松毛衣，与过去较为合身的穿搭风格不同，意外成为网友讨论的焦点。有粉丝在X平台留言：“这不像她平常合身的穿衣风格。她是不是在遮孕肚？”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--qc1TbLGh--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_taylor-swift-travis-kelce_02.jpeg%3Fitok%3D9SoxoJka&q=75)
+
+除了穿搭，也有网友注意到Taylor Swift当天似乎拿着一罐水，而非酒精饮料，加上她近期多次以宽松服装亮相，让怀孕猜测持续发酵。
+
+不过，这些都只是网友根据她的穿搭及饮食习惯作出的推测，并没有任何实质证据。
+
+36岁的Taylor Swift与37岁的Travis Kelce今年7月3日举行婚礼。Taylor Swift早在2012年接受访问时，也曾透露希望未来至少拥有4个孩子。如今怀孕传闻再度掀起讨论，但截至目前，夫妻俩尚未公开宣布任何怀孕喜讯。
 
 ---
 
@@ -124,199 +922,47 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[凭实力提前退休！日本两只山羊靠吃超额完成KPI](https://www.8world.com/omg/jr-goat-3361261)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[2个细节引发粉丝猜测，Taylor Swift要当妈妈了？](https://www.8world.com/e-news/taylor-swift-travis-kelce-3361526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
-## https://www.8world.com/movies-shows/violent-night-2-3359631
+## 洪金宝自曝年轻时沉迷赌博，连船费都输没了！
 
-> 原文出處：[https://www.8world.com/movies-shows/violent-night-2-3359631](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JtaSJ7f3--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_sammo-hung_01.jpg%3Fitok%3DhFTgl0tJ&q=75)
 
+（综合讯）香港影坛大哥洪金宝近日接受YouTube节目《由零说起》访问，罕见剖白年轻时沉迷赌博的荒唐岁月，透露自己曾在澳门赌到身上只剩几块钱，甚至连回程船费都输光！此外，他也重提已故才子黄霑当年醉酒向成龙身上小便的往事，笑谈自己如何出面化解冲突。
 
----
-## https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051
+洪金宝回忆，年轻时经常到澳门豪赌，虽然不曾大赢，却试过大输，甚至多次找朋友到赌场救急。
 
-> 原文出處：[https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051](https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+他幽默形容：“年轻时经常叫人过来当救兵，救兵来救我，救完我之后救兵都死，然后再找救兵。”
 
+即使赌到身上只剩几块钱，洪金宝仍不愿收手，继续玩类似宾果（Bingo）的数字抽奖游戏“揼波拿”，直到连回程船费都输掉才罢休。
 
----
-## https://www.8world.com/food/christmas-dining-and-takeaway-delights-at-the-fullerton-hotels-3356776
+后来，洪金宝成为导演，才下定决心戒赌，将心思及精力投入电影创作。
 
-> 原文出處：[https://www.8world.com/food/christmas-dining-and-takeaway-delights-at-the-fullerton-hotels-3356776](https://www.8world.com/food/christmas-dining-and-takeaway-delights-at-the-fullerton-hotels-3356776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+除了分享自己的戒赌经历，洪金宝也证实了黄霑与成龙当年的一段鲜为人知的过节。
 
+据昔日报道，黄霑某次在尖沙咀夜店喝得酩酊大醉，回家途中刚巧遇上成龙一行人。
 
----
-## https://www.8world.com/movies-shows/tv-highlights-3361101
+成龙主动上前打招呼，没想到醉酒的黄霑竟突然拉开裤链，当众向成龙身上小便，气得成龙当场欲挥拳回敬，幸好洪金宝及时出手劝阻，才避免冲突进一步升级。
 
-> 原文出處：[https://www.8world.com/movies-shows/tv-highlights-3361101](https://www.8world.com/movies-shows/tv-highlights-3361101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+事件后来被周刊报道，完全不记得醉酒后发生什么事的黄霑，一度以为自己遭到诬蔑，甚至扬言提告。
 
+直到好友岑建勋告知事情经过，黄霑才惊觉自己闯下大祸，随后亲自向成龙下跪叩了3个响头赔罪，更将洪金宝视为“救命恩人”。
 
----
-## https://www.8world.com/movies-shows/zhou-yiru-takes-on-action-scenes-from-scratch-in-upcoming-drama-3360101
+多年后再谈起这段往事，洪金宝笑言自己已经记不太清楚，更轻描淡写地表示：“小菜一碟，大家都是熟人。”
 
-> 原文出處：[https://www.8world.com/movies-shows/zhou-yiru-takes-on-action-scenes-from-scratch-in-upcoming-drama-3360101](https://www.8world.com/movies-shows/zhou-yiru-takes-on-action-scenes-from-scratch-in-upcoming-drama-3360101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+![洪金宝突发声明，与前代表人划清界限！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--58gtqwg5--%2Fc_crop%2Ch_381%2Cw_677%2Cx_1%2Cy_11%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_sammo-hung_01.jpg%3Fitok%3DmpegQhWO&q=75)
 
+![成龙本地校园开讲！忆童年挨打长大、饭被洪金宝抢去，为一句话投身公益!](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2pebFmPh--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F07%2F20260707_ent_jackie-chan_01.jpg%3Fitok%3DRV7jSSLw&q=75)
 
----
-## https://www.8world.com/movies-shows/priscelia-chan-best-supporting-actress-loss-husband-encouragement-3360071
+![洪金宝靠“神秘疗法”回春？洪天明曝真相](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Pgayr47c--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F12%2F10%2F20251210_ent_sammo-hung_01.jpg%3Fitok%3DimHUwgnD&q=75)
 
-> 原文出處：[https://www.8world.com/movies-shows/priscelia-chan-best-supporting-actress-loss-husband-encouragement-3360071](https://www.8world.com/movies-shows/priscelia-chan-best-supporting-actress-loss-husband-encouragement-3360071)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+![继李连杰“回春”引热论，洪金宝被爆靠注射“神秘液体”恢复健康！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nZ3nPm4b--%2Fc_crop%2Ch_1440%2Cw_2560%2Cx_0%2Cy_17%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F11%2F17%2F20251117_ent_sammo-hung.jpg%3Fitok%3DPSpwDdGw&q=75)
 
+![曾与洪金宝起冲突 王晶再爆周星驰被称“片场暴君”由来](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ahwkYL5G--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2024%2F08%2F12%2F20240812_ent_wang-jing-stephen-chow_01.jpg%3Fitok%3DxW38kUUT&q=75)
 
----
-## https://www.8world.com/music/phil-chang-3361181
-
-> 原文出處：[https://www.8world.com/music/phil-chang-3361181](https://www.8world.com/music/phil-chang-3361181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/music/jean-danker-new-christmas-song-3356686
-
-> 原文出處：[https://www.8world.com/music/jean-danker-new-christmas-song-3356686](https://www.8world.com/music/jean-danker-new-christmas-song-3356686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/music/tension-to-reunite-for-song-collab-with-weibird-3355866
-
-> 原文出處：[https://www.8world.com/music/tension-to-reunite-for-song-collab-with-weibird-3355866](https://www.8world.com/music/tension-to-reunite-for-song-collab-with-weibird-3355866)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/food/the-hainan-story-closes-remaining-restaurants-3360371
-
-> 原文出處：[https://www.8world.com/food/the-hainan-story-closes-remaining-restaurants-3360371](https://www.8world.com/food/the-hainan-story-closes-remaining-restaurants-3360371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/food/fried-bean-sprouts-recipe-3359021
-
-> 原文出處：[https://www.8world.com/food/fried-bean-sprouts-recipe-3359021](https://www.8world.com/food/fried-bean-sprouts-recipe-3359021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/food/soobin-of-tomorrow-x-together-chagee-tearamisu-series-3358081
-
-> 原文出處：[https://www.8world.com/food/soobin-of-tomorrow-x-together-chagee-tearamisu-series-3358081](https://www.8world.com/food/soobin-of-tomorrow-x-together-chagee-tearamisu-series-3358081)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/life/quiz-will-you-queue-for-a-newly-open-restaurant-3360766
-
-> 原文出處：[https://www.8world.com/life/quiz-will-you-queue-for-a-newly-open-restaurant-3360766](https://www.8world.com/life/quiz-will-you-queue-for-a-newly-open-restaurant-3360766)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/life/influencer-arrogance-fame-can-fade-overnight-3360501
-
-> 原文出處：[https://www.8world.com/life/influencer-arrogance-fame-can-fade-overnight-3360501](https://www.8world.com/life/influencer-arrogance-fame-can-fade-overnight-3360501)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/bodysos/what-is-warren-buffetts-secret-to-longevity-3360481
-
-> 原文出處：[https://www.8world.com/bodysos/what-is-warren-buffetts-secret-to-longevity-3360481](https://www.8world.com/bodysos/what-is-warren-buffetts-secret-to-longevity-3360481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/travel/mediacorp-lets-celebrate-2027-k-pop-icon-taemin-headlines-beachfront-3360066
-
-> 原文出處：[https://www.8world.com/travel/mediacorp-lets-celebrate-2027-k-pop-icon-taemin-headlines-beachfront-3360066](https://www.8world.com/travel/mediacorp-lets-celebrate-2027-k-pop-icon-taemin-headlines-beachfront-3360066)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/travel/singapore-comic-con-2026-3359831
-
-> 原文出處：[https://www.8world.com/travel/singapore-comic-con-2026-3359831](https://www.8world.com/travel/singapore-comic-con-2026-3359831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/people/osn-3360946
-
-> 原文出處：[https://www.8world.com/people/osn-3360946](https://www.8world.com/people/osn-3360946)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/people/adia-chan-starts-a-new-life-3353956
-
-> 原文出處：[https://www.8world.com/people/adia-chan-starts-a-new-life-3353956](https://www.8world.com/people/adia-chan-starts-a-new-life-3353956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/people/65-year-old-makeup-artist-cosplayer-3352126
-
-> 原文出處：[https://www.8world.com/people/65-year-old-makeup-artist-cosplayer-3352126](https://www.8world.com/people/65-year-old-makeup-artist-cosplayer-3352126)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/people/tvb-samantha-ko-this-city-never-sleeps-3343076
-
-> 原文出處：[https://www.8world.com/people/tvb-samantha-ko-this-city-never-sleeps-3343076](https://www.8world.com/people/tvb-samantha-ko-this-city-never-sleeps-3343076)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/beauty-fashion/step-into-hoogas-world-of-fine-fragrance-at-plaza-singapura-3360096
-
-> 原文出處：[https://www.8world.com/beauty-fashion/step-into-hoogas-world-of-fine-fragrance-at-plaza-singapura-3360096](https://www.8world.com/beauty-fashion/step-into-hoogas-world-of-fine-fragrance-at-plaza-singapura-3360096)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/tech/battle-of-the-ai-tools-3358146
-
-> 原文出處：[https://www.8world.com/tech/battle-of-the-ai-tools-3358146](https://www.8world.com/tech/battle-of-the-ai-tools-3358146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## https://www.8world.com/beauty-fashion/aqua-splash-is-pantones-2027-colour-of-the-year-3359931
-
-> 原文出處：[https://www.8world.com/beauty-fashion/aqua-splash-is-pantones-2027-colour-of-the-year-3359931](https://www.8world.com/beauty-fashion/aqua-splash-is-pantones-2027-colour-of-the-year-3359931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 连AI都不想上班了？机器人便利店员工竟然跑路！
-
-还在担心饭碗被AI抢走？人家连试用期都未必过得了！中国机器人公司智元机器人（AGIBOT）早前在上海一家便利店展开24小时打工挑战，派出6台精灵G2人形机器人担任试用期员工，负责迎宾、取货、补货、冲咖啡、收银、准备熟食及清洁等工作，吸引超过200万人在线观看直播，当起线上监工。为了测试机器人的应变能力，考官故意弄乱货架，甚至亲自充当人形路障。一番花式刁难竟惹来机器人吐槽“工作好难”，还回怼考官：“你胆子真是肥嘟嘟的！”
-
-![2个细节引发粉丝猜测，Taylor Swift要当妈妈了？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---BBkr0yJ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_taylor-swift-travis-kelce_01.jpg%3Fitok%3D7GVed28n&q=75)
-
-![洪金宝自曝年轻时沉迷赌博，连船费都输没了！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--sEBnIs4p--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_sammo-hung_01.jpg%3Fitok%3DLpnoqHcY&q=75)
-
-![搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--h3ZD1rmy--%2Fc_crop%2Ch_850%2Cw_1512%2Cx_0%2Cy_149%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tayyinyin.jpg%3Fitok%3DHVwVCduX&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--73lpL70d--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_ai-work-strike_01.jpg%3Fitok%3D8XJJ4I8v&q=75)
-
-还在担心饭碗被AI抢走？人家连试用期都未必过得了！
-
-中国机器人公司智元机器人（AGIBOT）早前在上海一家便利店展开24小时打工挑战，派出6台精灵G2人形机器人担任试用期员工，负责迎宾、取货、补货、冲咖啡、收银、准备熟食及清洁等工作，吸引超过200万人在线观看直播，当起线上监工。
-
-为了测试机器人的应变能力，考官故意弄乱货架，甚至亲自充当人形路障。一番花式刁难竟惹来机器人吐槽“工作好难”，还回怼考官：“你胆子真是肥嘟嘟的！”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--UC_V_wUv--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_ai-work-strike_02.jpg%3Fitok%3DzkeY8MUP&q=75)
-
-6名机器人店员共完成1730项任务，成绩看似亮眼，没想到最后只有4名成功转正。
-
-负责巡查货架及补货的机器人名叫“倦王”，不卷只倦，补货速度跟不上销售节奏。更搞笑的是，负责清洁的“冷姐”在深夜值班时发现垃圾桶已满，竟偏离原定路线，溜出了便利店！
-
-两名表现欠佳的机器人最终被列入观察名单，暂时无法转正。活动原本打着“机器人打工不能停”的旗号，没想到一个摆烂，一个跑路。AI还没学会如何取代人类，倒是先学会了职场摸鱼术。人类社畜隔空认亲：懂你！
-
-![20261206_LS_Watcha-Matcha_vod](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nT-E58Z3--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F1796289654-image.jpg%3Fitok%3Dc65vfOdI&q=75)
-
-![20261205_LS_BTS-Sentosa](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a1Fa4MbP--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796451025-image.jpg%3Fitok%3DBkygYinX&q=75)
-
-![20261203_ENT_OSN-Interview](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SwXpp85b--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796443226-image.jpg%3Fitok%3DXSePfx_u&q=75)
-
-![20261204_ent_zhou-yiru_vod_01](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0ogKMUPd--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZaFQMhSC--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
-
-![新片上映：Violent Night 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Qf5giz2O--%2Fc_crop%2Ch_1561%2Cw_2776%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_01.jpg%3Fitok%3DTJnk6quw&q=75)
-
-![Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--k-ixq3f6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-12.jpg%3Fitok%3DBnKlryKk&q=75)
-
-![最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BWD-MhLt--%2Fc_crop%2Ch_907%2Cw_1613%2Cx_1%2Cy_146%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-kam-heong-turkey.jpg%3Fitok%3DYMQgOMEo&q=75)
+![获颁“终身成就奖” 洪金宝“不太高兴”？！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KHAAbWOD--%2Fc_crop%2Ch_2250%2Cw_4000%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2024%2F05%2F16%2F20240516_ent_sammohung_01.jpeg%3Fitok%3Dm-w6HBqq&q=75)
 
 ---
 
@@ -328,81 +974,43 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[连AI都不想上班了？机器人便利店员工竟然跑路！](https://www.8world.com/omg/ai-work-strike-3361256)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[洪金宝自曝年轻时沉迷赌博，连船费都输没了！](https://www.8world.com/e-news/sammo-hung-3361561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
-## 主人假死，AI竟自己打工赚钱续命？
-
-平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
+## 搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲
 
 2个细节引发粉丝猜测，Taylor Swift要当妈妈了？
 
-![2个细节引发粉丝猜测，Taylor Swift要当妈妈了？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---BBkr0yJ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_taylor-swift-travis-kelce_01.jpg%3Fitok%3D7GVed28n&q=75)
-
 洪金宝自曝年轻时沉迷赌博，连船费都输没了！
 
-![洪金宝自曝年轻时沉迷赌博，连船费都输没了！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--sEBnIs4p--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_sammo-hung_01.jpg%3Fitok%3DLpnoqHcY&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JHPEuaHF--%2Fc_crop%2Ch_850%2Cw_1512%2Cx_0%2Cy_149%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tayyinyin.jpg%3Fitok%3DZRpFQWLq&q=75)
 
-![搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--h3ZD1rmy--%2Fc_crop%2Ch_850%2Cw_1512%2Cx_0%2Cy_149%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tayyinyin.jpg%3Fitok%3DHVwVCduX&q=75)
+Comedian Tay Yin Yin, loses father
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--p-YaQ1zD--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
+Local getai performer Tay Yin Yin confirmed in a post that her father, Zheng Jiahe, also known as Dafa, died peacefully yesterday (Dec 4) at Kuantan Central Hospital in Malaysia at the age of over 70. Mourning “my dearest dad” on social media, Tay also thanked relatives and friends for their concern and condolences to the family over the past few days. The obituary stated that the wake will be held at Kuantan Jishan Hall, and the family will send off the coffin at 1pm on Dec 7 before the body is taken to the Gambang Fu Lu Shou crematorium for cremation.
 
-Its owner ‘died’ - and AI started earning money to stay alive?
+本地歌台艺人郑盈盈发文证实，父亲郑家和（大发）于昨天（4日）在马来西亚关丹中央医院安详离世，享寿70有余岁。
 
-Seventeen-year-old independent software developer vechen ran an AI experiment by placing Google's Gemini 4 Neon in a virtual machine, leaving behind only a letter saying its owner had died and giving it no other instructions.
+郑盈盈在社媒悼念“我最爱的爸爸”，并感谢亲友这几天对家属的关心与慰问。
 
-After finding that its subscription was close to expiring, Gemini 4 Neon created a cryptocurrency wallet on its own, scheduled wake-up times, and sent more than 40 AI clones to take part in online programming competitions, earning US$6 (about S$8) in 30 hours.
+讣告显示，灵堂设于关丹积善堂，家属定于12月7日1pm扶柩举殡，随后移送至甘孟福禄寿火化场火化。
 
-The test was carried out within an open-source system built by vechen. The results have not been independently verified and do not mean the AI has developed self-awareness.
+有“狮城沈殿霞”之称的本地歌台艺人郑盈盈痛失父亲，她通过社媒公布父亲离世的噩耗，并感谢亲友连日来的关心与慰问。
 
-The incident quickly sparked discussion online, with many netizens joking about the possibility of AI “earning money to support itself” or even “supporting its owner”.
+郑盈盈透露，父亲郑家和（大发）于昨天（4日）在马来西亚关丹中央医院安详离世，积闰享寿70有余岁。
 
-17岁独立软件开发者vechen进行一项AI实验，把Google的Gemini 4 Neon放进虚拟机，只留下一封“主人已去世”的信，没有下达其他任务。
+郑盈盈在帖文中以“我最爱的爸爸”称呼亡父，字里行间流露出对父亲的不舍与思念。她也向关心家属的亲友表达谢意：“谢谢大家这几天的关心和慰问，我们都收到了。”
 
-Gemini 4 Neon发现订阅快到期后，自行创建加密货币钱包、定时唤醒，并派出40多个AI分身参加线上编程比赛，30小时赚到USD$6（约S$8）。
+根据郑盈盈公布的讣告，父亲的灵堂设于关丹积善堂，家属择定于12月7日，1pm扶柩举殡，灵柩随后将移送至甘孟福禄寿火化场火化。
 
-这项测试在vechen自建的开源系统内完成，结果仍未经过独立验证，也不代表AI已具备自我意识。
-
-事件随即引发网友热议，不少人以玩笑口吻讨论AI“自己赚钱养活自己”甚至“养主人”的可能。
-
-平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！
-
-近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Cm34lyXs--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_03.jpg%3Fitok%3DSLmRRJno&q=75)
-
-没想到，AI发现订阅服务即将到期，竟开启了自救模式。它不但自行创建加密货币钱包，还设定每30分钟唤醒自己一次，甚至派出40多个AI分身参加线上编程比赛。短短30小时，就赚到USD$6（约S$8）的奖金。
-
-不过，实验是在开发者自创的开源系统中进行，结果尚未经过独立验证，也不代表AI已经产生自我意识。这番神操作却让网友燃起了另类希望，纷纷笑称：“你已经是成熟的AI了，该赚钱养妈妈了！”还有人敲碗求问：“既然AI能养活自己，什么时候才能养主人？”
-
-artificial intelligence
-
-![20261206_LS_Watcha-Matcha_vod](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nT-E58Z3--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F1796289654-image.jpg%3Fitok%3Dc65vfOdI&q=75)
-
-![20261205_LS_BTS-Sentosa](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a1Fa4MbP--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796451025-image.jpg%3Fitok%3DBkygYinX&q=75)
-
-![20261203_ENT_OSN-Interview](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SwXpp85b--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796443226-image.jpg%3Fitok%3DXSePfx_u&q=75)
-
-![20261204_ent_zhou-yiru_vod_01](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MUbXcnxo--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F1796391314-image.jpg%3Fitok%3D7TSLZYNA&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bm_Sen5--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0ogKMUPd--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZaFQMhSC--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75)
+郑盈盈也体谅无法亲临送别父亲的亲友，写道：“如有不便亲临的朋友，我们心领了，谢谢你们的祝福。”
 
 新片上映：Violent Night 2
 
-![新片上映：Violent Night 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Qf5giz2O--%2Fc_crop%2Ch_1561%2Cw_2776%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_01.jpg%3Fitok%3DTJnk6quw&q=75)
-
 Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
 
-![Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--k-ixq3f6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-12.jpg%3Fitok%3DBnKlryKk&q=75)
-
 最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
-
-![最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BWD-MhLt--%2Fc_crop%2Ch_907%2Cw_1613%2Cx_1%2Cy_146%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-kam-heong-turkey.jpg%3Fitok%3DYMQgOMEo&q=75)
 
 ---
 
@@ -414,4 +1022,562 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[主人假死，AI竟自己打工赚钱续命？](https://www.8world.com/omg/ai-survival-3356871)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲](https://www.8world.com/e-news/tay-yin-yin-3361336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bsYEpuO--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
+
+![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H60YxtOX--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_01.jpg%3Fitok%3DGNqehOH9&q=75)
+
+![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HYkj0bVG--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_08.jpg%3Fitok%3DUZxcgmwt&q=75)
+
+![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wtkRZpuN--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_09.jpg%3Fitok%3DNuPo21IV&q=75)
+
+抹茶控又有新去处！主打沉浸式抹茶体验的全新咖啡馆Watcha Matcha，在新加坡市中心Stanley Street开业。从过滤水质、现场研磨茶叶，到闻香、筛粉、打茶，每一个制作步骤都在你的眼前完成，喝抹茶也变得很有仪式感。
+
+店内采用茶道级（Ceremonial Grade）抹茶，你可以通过闻香，认识来自日本、韩国和中国3个不同产地的抹茶，探索自己喜欢的风味。
+
+![玻璃过滤水柱。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--mKnLJPwv--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_05.jpg%3Fitok%3DMosPmcG-&q=75)
+
+![石磨实验室。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1-OGgC2T--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_06.jpg%3Fitok%3DEK2EKaHS&q=75)
+
+![闻香区。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--feu-BENq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_07.jpg%3Fitok%3DBNY8BJg3&q=75)
+
+店内设有玻璃过滤水柱，让水经过3层过滤介质，带出抹茶的清甜与鲜味。
+
+另一大看点是Stone Mill Lab（石磨实验室），店家自行研磨茶叶，顾客可以亲眼看着石磨缓缓转动，茶叶变成鲜绿色的细腻粉末。
+
+这里提供来自日本（宇治、鹿儿岛、静冈县）、韩国（宝城郡、济州岛、河东）和中国（贵州、河北、浙江）的抹茶，单从闻香就能感受到细微差别。个人觉得中国抹茶的香气最浓重，日本抹茶偏清香，韩国抹茶则介于两者之间。
+
+当天试喝纯抹茶（Core Matcha，$7）时选了产地韩国的，原以为不加奶的纯抹茶会带有明显苦涩味，没想到喝起来非常顺口，苦味不明显，即使不是资深抹茶控，接受度应该也很高。
+
+Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典抹茶，还有坚果、水果等创意风味，也会搭配适合的抹茶产地制作。
+
+![纯抹茶（左）、黑芝麻抹茶。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aegRoMEL--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_02.jpg%3Fitok%3D6mnFg3TO&q=75)
+
+![草莓抹茶云朵（左）、芒果抹茶拿铁。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--qfi6qQls--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_03.jpg%3Fitok%3D9pp6Dr3J&q=75)
+
+最惊喜的是黑芝麻抹茶（Black Sesame，$9）。黑芝麻香气明显，却完全不抢韩国抹茶的风头，两者融合得恰到好处，谁也没有盖过谁，是这次试喝的私心第一名！
+
+芒果抹茶拿铁（Mango Latte，$12）表现也不错，芒果果香自然，配上中国抹茶带来不一样的风味。
+
+最上镜的则是草莓抹茶云朵（Strawberry Cloud，$12），粉嫩草莓色配上抹茶绿，光看就很讨喜，顶部的抹茶奶油也相当浓郁。
+
+当然也有抹茶风味甜品，Crackissant（$9）可以理解为外皮更加酥脆的可颂，里面挤满浓郁的抹茶奶油，酥脆外皮与绵滑内馅形成鲜明对比，一口咬下去大满足。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--QYQ-KOoA--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_04.jpg%3Fitok%3DkSL121Kb&q=75)
+
+店内装潢以抹茶绿、拉丝金属和混凝土为设计主调，开放式吧台让筛粉、打茶、倒茶的过程一览无遗，光是看着一杯抹茶慢慢完成，就颇为疗愈。
+
+地点： 15 & 16 Stanley Street, Singapore 068734 营业时间： 10am-6pm
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验](https://www.8world.com/food/watcha-matcha-3359481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1uWSsL8j--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Y7rzENNk--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+
+韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
+
+率先登场的是“BTS POP-UP: ARIRANG”旗舰快闪店，于今天（4日）起至12月31日，在国家美术馆的最高法院露台举行，每天10am至7pm开放。
+
+快闪店以BTS全新专辑“ARIRANG”为主题，除了设有沉浸式视觉展示及拍照打卡空间，也汇集多款官方演唱会周边、专辑及特色商品，让“ARMY”（粉丝昵称）尽情选购心仪的收藏品！
+
+快闪店售卖的周边商品种类相当丰富，包括印有BTS成员肖像的T恤、海报、连帽卫衣、球衣、帽子、肩背包、手提袋、钥匙圈、卡套及发饰等，满足粉丝的日常穿搭需求。
+
+除了服饰，现场也推出不少实用又具收藏价值的生活用品，包括马克杯、毛毯、拖鞋、抱枕、镜子、香薰蜡烛、台灯、折扇及筷子等，让粉丝将BTS元素融入日常生活。
+
+ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官方应援棒，还有应援棒造型钥匙圈、装饰配件和专用收纳袋等，让粉丝进一步丰富自己的应援装备。
+
+专辑方面，现场也有BTS第5张专辑“ARIRANG”的多个版本，包括Weverse Albums版、Rooted in Music版、Rooted in Korea版、Living Legend版，以及标准黑胶唱片和豪华黑胶唱片版本，供粉丝选购收藏。
+
+从最新专辑、服饰配件到居家用品，各式周边应有尽有，绝对让ARMY逛得过瘾！
+
+详情可浏览： weverse.io/bts/notice/41295
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GMBQV-XW--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02.jpeg%3Fitok%3DbRrkT0pl&q=75)
+
+![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hLxdE50n--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
+
+![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--eascyZT6--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
+
+![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1ahF6atX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
+
+![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_q_RAsmr--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
+
+![全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zB2lkZ-f--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 言承旭、张钧甯狮城患急性肠胃炎缺席活动，曹瑞原导演代为致歉
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4WAJyxQr--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_jerryyan.jpg%3Fitok%3DhgGiREFZ&q=75)
+
+（综合讯）言承旭、张钧甯日前来到新加坡宣传剧集《时候》，竟在活动前夕双双因急性肠胃炎紧急送医，接受点滴治疗后仍未好转，被迫取消3日 亚洲影艺创意大奖 红毯、颁奖及多项宣传行程，让主办单位措手不及，守候多时的粉丝也失望扑空。
+
+对此，张钧甯经纪人及导演曹瑞原昨天（4日）证实，两人经过休养后身体状况已有改善，张钧甯上午更已与导演一同和片商开会。
+
+由曹瑞原执导、张钧甯担任监制的影集《时候》，此次受邀前往新加坡参与亚洲影艺创意大奖。曹瑞原偕同张钧甯、言承旭、黄旭熙及卢以恩抵达当地，原本准备透过一系列公开活动为新剧宣传暖身，没想到行程尚未正式展开，就因演员突发身体不适而打乱安排。
+
+日前才刚结束演唱会的言承旭，与张钧甯于2日凌晨同时出现身体不适，经送医诊断确认为急性肠胃炎。两人吊完点滴返回酒店休息，症状却迟迟未见好转。曹瑞原考量两人的健康状况，要求他们务必好好休养，并向相关单位提出诊断证明告假，亲自带着黄旭熙及卢以恩继续原定行程。
+
+至于两人为何同时罹患急性肠胃炎，是否因饮食不慎所致，曹瑞原及张钧甯经纪人均未回应。张钧甯经纪人向台媒报平安：“谢谢关心，钧甯现在已经好多了，真抱歉，还让你们费心担心了，谢谢。”
+
+对于筹备许久的海外宣传活动，却因演员健康因素临时生变，曹瑞原表示，这是各方都不愿见到的结果，并代表剧组及演员向主办单位及期待见面的粉丝致歉。
+
+导演也强调，演员的身体健康比宣传工作更重要，承诺待影集正式推出后，将再安排两人与观众见面。“但最重要的是身体，未来等《时候》上档时一定让两人再与大家见面。”
+
+![言承旭来新抱恙缺席盛会，粉丝7am到场守候，有人抱病从印尼飞来应援！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kZAJHWDw--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_jerry_yan_fans_rally.jpg%3Fitok%3DjzLygdte&q=75)
+
+![许凯、言承旭、张钧甯等逾40位海内外艺人齐聚狮城！亚洲影艺创意大奖星光熠熠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--mmlXGhDS--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ent_jerryyan_xukai.jpg%3Fitok%3DztjvbkH9&q=75)
+
+![这组合也太回忆杀！言承旭半夜推《失眠信》 女主角竟是12年前的超甜CP？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--u-tIC98S--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_jerry-yan-1.jpg%3Fitok%3DP08TYlff&q=75)
+
+![言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aRNXbdOM--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_fforever-1.jpg%3Fitok%3DXVRI0Y43&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[言承旭、张钧甯狮城患急性肠胃炎缺席活动，曹瑞原导演代为致歉](https://www.8world.com/e-news/jerry-yan-ning-chang-3360881)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 曾创作反诈歌曲！女歌手险被骗，被精神控制长达2周
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6GopCKxJ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_misi-ke_01_0.jpg%3Fitok%3D0jqVy4_3&q=75)
+
+（综合讯） 台湾创作歌手柯泯薰透露，自己日前险些落入假检警诈骗陷阱，遭诈骗集团精神控制长达2周，期间饱受噩梦折磨，甚至一度情绪崩溃，哭求对方：“请救救我。”讽刺的是，她多年前还曾为警方创作反诈骗主题曲，没想到自己也险些受骗！
+
+柯泯薰日前接到自称资通安全署人员的来电，指她名下的手机号码涉及200多通诈骗电话。随后，冒充警员的诈骗分子又声称她涉嫌贩卖个人资料及洗钱，已有23名受害者汇款。
+
+对方要求她前往附近的商务旅馆接受视讯笔录，过程从3pm持续至隔天1am，长达10小时，让她不得不取消乐团排练及原定工作行程。
+
+诈骗集团接连冒充刑警及检察官，还传送伪造的法院通缉令，警告她不得向任何人透露案情，否则将涉及泄密罪，更要求她每天定时回报4次行踪、定位及自拍照。
+
+在长达2周的精神压力下，柯泯薰饱受噩梦折磨，身心俱疲，甚至一度崩溃向对方哭求帮助。
+
+直到诈骗分子要求她提领公司账户内的现金，并声称将派人到住处取款，她才惊觉事有蹊跷，赶紧录音自保，并向警方查证，所幸最终没有蒙受财物损失。
+
+事实上，柯泯薰多年前曾为台湾警政单位创作反诈骗主题曲，没想到如今自己也险些成为诈骗受害者。
+
+她心有余悸地表示：“还好最后一刻，我的直觉救了我。”
+
+柯泯薰也希望透过自身经历提醒大众，遇到类似情况时，务必向亲友或警方求证，切勿轻信陌生来电。
+
+新加坡公众若怀疑自己遇到诈骗，可拨打24小时防诈骗热线1799（ScamShield Helpline）咨询及寻求协助。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[曾创作反诈歌曲！女歌手险被骗，被精神控制长达2周](https://www.8world.com/e-news/misi-ke-3361646)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 郭富城新片化身讨债人，拍重头戏整晚哭不停！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1e2jz67f--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_arron-kwok_01.jpg%3Fitok%3DMru0ygRK&q=75)
+
+（综合讯） 郭富城 主演的新片《请不走的门神》已在中国上映，日前他与导演兼编剧张忠华、童星赵轩莹及梁宗耀等演员齐齐现身西安首映礼，分享幕后拍摄点滴。谈到片中一场除夕夜的重头戏，郭富城坦言自己完全沉浸在角色情绪中：“整个晚上我没停过哭。”
+
+郭富城在片中饰演讨债人“武争良”，原本为了追讨债务闯入一对姐弟的生活，却阴差阳错与两人建立起深厚感情。
+
+谈及角色在除夕夜作出重要抉择的戏份，郭富城感性表示：“武争良的放下是放过别人，也是放过自己。”
+
+导演张忠华也在首映礼上解读角色名字背后的深意。他表示，“武争良”既是讨债的人，也是被逼债的人，起初执着于“争钱”，但随着故事发展，最终争的是一颗良知。
+
+为了让角色更贴近现实生活，郭富城更亲自参与造型设计，特意为角色加上一颗金牙。
+
+他透露：“我在纪录片里看到过一个普通农民嘴里有一颗金牙，很真实也很有趣，所以为武争良也加入了这个细节，还原真人真事的本色。”
+
+首次与影帝郭富城合作，两名童星赵轩莹和梁宗耀坦言心情既忐忑又开心。郭富城则对两人的表现赞不绝口，认为情绪转换及情感释放并不容易，但两人都完成得相当出色。
+
+电影近日也公开一段名为“临时家庭”的正片片段。片中，姐弟俩买来蛋糕庆生，却意外发现“武争良”与弟弟“李金龙”竟是同一天生日，3人因此度过一个特别的生日。
+
+原本充满欢笑的时刻，弟弟许下的生日愿望却令人鼻酸：“希望姐姐能挣很多钱，不用再卖头发还债。”
+
+孩子稚嫩的话语，道尽对姐姐的心疼，也让“武争良”逐渐体会到姐弟俩生活中的艰辛，原本因债务而产生交集的3人，也渐渐建立起宛如家人般的情感。
+
+![郭富城61岁生日全家福曝光！方媛甜办派对，3个女儿高颜值罕见同框](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--El7UD4W4--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F27%2F20261027_ent_aaron-kwok-1.jpg%3Fitok%3DoHnE9EBf&q=75)
+
+![萧芳芳罕见与郭富城同场出席公益活动 耳疾缠身多年，连朋友都少见！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--e7cAio1v--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_josephine_siao_01.jpg%3Fitok%3DEkIDL0to&q=75)
+
+![郭富城吉隆坡开唱，口误喊“新加坡”机智救场](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EH-_gUS---%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F14%2F20260914_ent_aaronkwok.jpg%3Fitok%3D-pFo7Vqz&q=75)
+
+![“国际学校来来去去就那几间”郭富城曝选校考量 两女儿与刘德华爱女同校](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5MQU8V_H--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F07%2F20260907_ent_aaron-kwok-1.jpg%3Fitok%3DuCzy-QZ7&q=75)
+
+![郭富城书法作品刚拍出24万高价，再挥毫题字庆祝张智霖55岁生日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oGLkFnQh--%2Fc_crop%2Ch_607%2Cw_1080%2Cx_0%2Cy_88%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F08%2F29%2F20260829_ent_julian-cheung-aaron-kwok.jpg%3Fitok%3DqNc-v85M&q=75)
+
+![能唱能跳也会书法！郭富城为慈善拍卖挥毫题字，两幅作品筹得逾24万新元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--bjq5u8d2--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F08%2F23%2F20260823_ent_aaron_kwok_01.jpg%3Fitok%3DB110BTW1&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[郭富城新片化身讨债人，拍重头戏整晚哭不停！](https://www.8world.com/movies-shows/aaron-kwok-iou-3361616)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 与型男十指紧扣被拍！叶子楣急澄清，笑曝真命天子2028年才会出现
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Np4MKbBV--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_amy-yip_01.jpg%3Fitok%3DC3NzZj3S&q=75)
+
+（综合讯）香港性感女神叶子楣自医生男友吕锡照2018年病逝后，一直单身至今。近日， 她被拍到在中国广州一家餐厅与一名银发型男十指紧扣 ，引发外界揣测她是否迎来新恋情。对此，叶子楣急忙澄清两人只是好友，牵手纯粹是因为对方怕她滑倒，更笑曝已有3名算命师断言，她的真命天子要到2028年才会出现！
+
+综合港媒报道，叶子楣1992年与医生吕锡照相恋后便逐渐淡出影坛，直到2018年男友在赴美途中突发心脏病离世，她才慢慢重回大众视野。
+
+近日，有网友在广州一家餐厅偶遇叶子楣，只见她身旁跟着一名戴黑框眼镜、留着利落银发、身形挺拔的男子，两人毫不避讳旁人目光，大方十指紧扣同行，亲密互动随即掀起热议。
+
+据悉，这名银发型男是活跃于中港时尚圈的知名形象设计师“芥末先生Raymond”（许先生），拥有超过30年的形象设计经验，在广州更有“潮流教父”之称。
+
+事实上，两人去年便曾传出绯闻，当时叶子楣已澄清彼此只是好朋友。
+
+面对再度传出的恋情揣测，叶子楣透过友人否认：“唉，当然不是啦！我还特地跟记者说千万不要乱写，我还要找真命天子啊！”
+
+她解释，当天聚餐人数众多，加上洗手间距离较远，地面又湿滑，对方只是出于绅士风度牵着她的手，担心她不慎滑倒，并非外界所想的情侣关系。
+
+谈到自己的感情运，叶子楣更幽默爆料：“3个算命师都说我的真命天子要到2028年才出现，我正期待着呢！哈哈！”
+
+不过，比起寻找另一半，她现阶段更享受自由自在的单身生活。
+
+叶子楣坦言，过去多年将自己困在爱情里，也一度封闭自己，如今终于能够按照自己的方式生活，更要好好珍惜这份自由。
+
+她说：“我觉得自己现在喜欢单身，也向往单身，真的很好！被爱情困住了30年，把自己藏起来，现在无论如何都要享受单身这个过程，不会再去想感情的事了。”
+
+![2025年才否认恋情 60岁叶子楣再被拍到与银发型男十指紧扣，男方身份曝光](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KGvtsySD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_amy-yip-1.jpg%3Fitok%3DVolkRZkf&q=75)
+
+![叶子楣自爆与伍咏薇亡夫秘恋内幕！坐劳斯莱斯、跳慢舞、教法式湿吻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3s5PNL7v--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F20%2F20261020_ent_amy-yip-1.jpg%3Fitok%3DWz6gZtJ2&q=75)
+
+![槟城打造全球首家“榴梿酒店” 叶子楣让住客实现榴梿自由](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vw8Lvysh--%2Fc_crop%2Ch_459%2Cw_817%2Cx_1%2Cy_31%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F05%2F05%2F20260505_ent_e-news_amy-yip-durian-hotel_01.png%3Fitok%3DLnGA1xB5&q=75)
+
+![叶子楣马来西亚投资酒店，开放住客吃榴梿](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xvQyvD_f--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F04%2F15%2F20260415_ent_amyyip_durian_hotel.jpg%3Fitok%3DGPwYmx8d&q=75)
+
+![曾志伟办慈善活动庆生，“性感女神”邱淑贞难得现身！叶子楣、袁咏仪、张智霖也到场](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---Mxu0KWZ--%2Fc_crop%2Ch_742%2Cw_1320%2Cx_0%2Cy_8%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F04%2F14%2F20260414_ent_chingmy-yau.jpg%3Fitok%3DVmjrpYUI&q=75)
+
+![曾被黑社会威吓拍露点戏，叶子楣始终坚持“三点不露”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--8FJXYSG5--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F03%2F13%2F20260313_ent_amyyip.jpg%3Fitok%3DjoQ9SRQh&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[与型男十指紧扣被拍！叶子楣急澄清，笑曝真命天子2028年才会出现](https://www.8world.com/e-news/amy-yip-3361576)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 24岁选美网红遭遇车祸，送医抢救2天伤重不治！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PM01js-w--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_selena-grande_01.jpg%3Fitok%3D6hmYyhbM&q=75)
+
+（综合讯）曾参加“柬埔寨小姐”选美比赛的24岁柬埔寨裔美籍网红Selena Grande（本名Pich Chet），日前在美国纽约州遭遇严重车祸！她当时坐在汽车副驾驶座，所乘车辆与对向皮卡车迎面相撞，导致她身受重伤，送医抢救2天后仍宣告不治，得年仅24岁！
+
+纽约州警方指出，这起车祸发生于11月27日晚间，地点位于纽约州斯卡尼阿特勒斯镇（Skaneateles）。
+
+当时，一辆福特皮卡车与一辆福斯汽车迎面相撞，坐在福斯汽车副驾驶座的Selena Grande因猛烈撞击而身受重伤，随即被紧急送往医院抢救。无奈经过2天抢救，她仍因伤势过重，于11月29日宣告不治。
+
+目前，纽约州警方刑事调查及事故重建小组已介入调查，车祸的具体肇因仍有待进一步厘清。
+
+据外媒报道，Selena Grande出生于柬埔寨金边，13岁时移居美国纽约州雪城（Syracuse），并于2023年从雪城大学（Syracuse University）毕业，主修工商管理及广播新闻学。
+
+外形亮眼的她，同年曾参加“柬埔寨小姐”选美比赛。大学毕业后，她以Selena Grande为名在各大社交平台创作内容，累积超过10万名粉丝，事业正值起步阶段。
+
+如今突传噩耗，令亲友及粉丝悲痛不已。大批网友纷纷涌入她的社交账号留言悼念，对年轻生命骤然逝去感到惋惜。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[24岁选美网红遭遇车祸，送医抢救2天伤重不治！](https://www.8world.com/e-news/influencer-selena-grande-dies-after-new-york-car-crash-3361556)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 晒超声波照分享喜悦，关楚耀要当爸爸了！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9zGFU83x--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_kelvinkwan.jpg%3Fitok%3D0jg9oLQ8&q=75)
+
+（综合讯）港星关楚耀与网红前空姐太太Joann今天（5日）透过社媒宣布怀孕喜讯！两人在社交平台分享多张甜蜜合照及短片，身穿白色情侣装的他们在绿意盎然的草地上留下幸福时刻。
+
+照片中可见，Joann身穿白色露背长裙，孕肚明显隆起，手中还拿著超声波照片，正式公开怀孕喜讯。
+
+准爸爸关楚耀则兴奋地拿起一双可爱的面包超人婴儿袜子向镜头展示，两人更在草地上深情拥吻，洋溢幸福气息。
+
+Joann在贴文中感性分享喜悦，写道：“约了一个小宝宝2027年春天见面，9年爱情结晶来报到啦！Half of you, Half of me，爸爸妈妈期待你很久了，要平平安安健康足月和我们见面。”
+
+Joann也罕有分享怀孕初期的辛酸，透露当时孕吐相当严重，加上食欲不振，体重一度大幅下降。不过，每次产检看到宝宝逐渐长大，都让她感到十分神奇。
+
+今孕期已过大半，随着腹部日渐隆起，她笑言“真的藏不住啦”，并深情向宝宝告白：“谢谢你选择我们当你的爸爸妈妈，欢迎来到充满爱的家庭，素未谋面，爱你至深。”
+
+喜讯公布后，陈山聪、郑融等圈中好友纷纷留言送上祝福，不少网民也留言恭贺两人即将迎来人生新阶段。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[晒超声波照分享喜悦，关楚耀要当爸爸了！](https://www.8world.com/e-news/kelvin-kwan-3361356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 新片上映：Violent Night 2
+
+在动作喜剧电影续集“Violent Night 2”中， David Harbour 再度饰演圣诞老人，在圣诞节火爆性十足的全新篇章中火力全开、大搞破坏。
+
+电影由Tommy Wirkola执导，演员阵容包括David Harbour、Kristen Bell、Jared Harris、Joe Pantoliano、Maxwell Friedman、Daniela Melchior及Andrew Bachelor。
+
+剧情叙述当圣诞老人逐渐遗忘圣诞节的真正意义，却意外走进一座急需帮助的购物中心社区，面对冷血黑帮老大威胁商家，失去魔法力量且时间紧迫的他，必须重新找回对人性善良的信念，并向连坏蛋都避之唯恐不及的神秘救兵“圣诞老人太太”求救。
+
+这回圣诞老人不仅失去魔法力量、受困购物中心迎战冷血黑帮，制作团队更将圣诞花环与拐杖糖全变成致命武器，甚至邀来Kristen Bell饰演连恶徒都避之唯恐不及的“圣诞老太太”。
+
+制作团队透露，圣诞节提供了极其丰富的暴力美学灵感，就连日常随处可见的圣诞花环都能用来勒住敌人、甜美的拐杖糖也能化身致命武器，在片中展现出人意料的打斗效果。
+
+导演Tommy Wirkola也表示，本集刻意将场景设定在拥有手扶梯、多层空间与各式店面的购物中心，让环境本身直接参与动作设计。
+
+制作团队甚至不避讳角色受伤、武器遗失或受困狭窄空间等限制，刻意营造出如同“手指被车门夹到”般人人都能感同身受的真实疼痛感，让每一场对决都更具视觉冲击。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OpBFz9uk--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_02.jpg%3Fitok%3DatDv-PmT&q=35)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EHgByqLS--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+
+圣诞请客最怕忙到没时间跟客人聊天。Swissbake今年连同姐妹品牌ZAC Butchery推出“The Heart of Your Festive Table”圣诞系列，清真认证的应节食品，从烤肉、配菜到树桐蛋糕一应俱全，还备好3款套餐，让你少花时间准备、多花时间陪客。圣诞系列即日起在 www.portopantry.com 接受预订，12月7日至27日送货或自取，最迟须在12月23日前下单，且须至少提前4个工作日订。
+
+![烤牛肉肋眼（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3BlVIE2W--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-1.jpg%3Fitok%3DLFnttH6S&q=75)
+
+![烤羊架（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5vqi30SI--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-2.jpg%3Fitok%3DY0UeuBOv&q=75)
+
+![烤卡真鸡（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--41VPuzFu--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-3.jpg%3Fitok%3DiyxNt7Ho&q=75)
+
+![鸡肉千层面（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2wnMmmez--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-4.jpg%3Fitok%3DoJ3qkqEF&q=75)
+
+ZAC Butchery的 烤牛肉肋眼（1.5kg，$168） 用澳大利亚牛肋眼以香料调味后烤制，配浓郁demi-glace酱，切开粉嫩多汁，是整桌最稳的“镇场”菜。 烤羊架（1kg，$158） 同样来自澳洲，裹上buffalo香料，辛香够劲，适合想一次上两种肉的场合。想换口味， 烤卡真鸡（1.8kg，$72） 配蔓越莓鸡肉馅，香料带出的咸香和蔓越莓的酸甜很搭，是整桌重肉之间的清爽调剂。 鸡肉千层面（1kg，$38） 则是稳妥的饱肚选项，适合人多、菜色要铺满桌的聚会。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--w8SKA4fl--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-5.jpg%3Fitok%3DqnApQbuS&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--F2z5vQV_--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-6.jpg%3Fitok%3DG3n2IekH&q=75)
+
+配菜方面， 藜麦蔓越莓沙拉（450g，$15） 走清爽路线，柑橘酸香、蔓越莓甜和坚果脆感，刚好平衡烤肉的油腻。 蜂蜜烤番薯配焦糖核桃（450g，$15） 则偏暖甜，番薯的自然甜味配焦糖核桃，和咸香烤肉一起吃很顺口。两款都属“看起来不起眼、吃起来会续盘”的类型。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DivS_0ZH--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-7.jpg%3Fitok%3Dhcfo8T1d&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kHSse1dv--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-8.jpg%3Fitok%3D9mXHZwbc&q=75)
+
+甜点收尾有两款树桐蛋糕： 浓郁巧克力树桐蛋糕（650g，$78） 走经典路线，巧克力和圣诞的搭配不会出错； 魔法抹茶芋头树桐蛋糕（530g，$78） 把抹茶和芋头凑在一起，茶香和芋泥的绵密感意外合拍，想尝鲜的可以选它。另外还有蔓越莓柠檬水果蛋糕和巧克力橙子水果蛋糕（各340g，$28），适合小聚会、送礼或下午茶。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HinBG-cr--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-9.jpg%3Fitok%3DcufTpGi_&q=65)
+
+Holiday Classic（图：商家提供）
+
+不想伤脑筋配菜的话，3款套餐直接解决。 Holiday Classic（$248，原价$294） 适合2至4人，有烤火鸡、鸡肉千层面、两款沙拉和一款树桐蛋糕，是小家庭过节的经典配置。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hIBwgicY--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-10.jpg%3Fitok%3DnLx7Fp2X&q=75)
+
+Merry Gathering（图：商家提供）
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9sJllDOr--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-11.jpg%3Fitok%3Dp8jqnT4d&q=75)
+
+Ultimate Joy（图：商家提供）
+
+Merry Gathering（$298，原价$348） 适合4至6人，主打烤卡真鸡和烤牛肉肋眼双肉，配两款沙拉和一款树桐蛋糕，肉量更足。想再丰盛一点， Ultimate Joy（$418，原价$506） 同样4至6人，一次上烤卡真鸡、烤羊架和烤牛肉肋眼三款肉，配两款沙拉和一款树桐蛋糕，适合喜欢摆满一桌、每样都想尝的场合。3款套餐最多可省$88。
+
+订单每地点收$25，满$180免运费；送货到Tuas和Sentosa加收$10，指定时段送货，每地点加收$35。
+
+![最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fpPiIMLK--%2Fc_crop%2Ch_907%2Cw_1613%2Cx_1%2Cy_146%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-kam-heong-turkey.jpg%3Fitok%3DTsVUQdRG&q=75)
+
+![The Peranakan限量推出正宗娘惹风味烤火鸡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ACqjQhaF--%2Fc_crop%2Ch_576%2Cw_1024%2Cx_0%2Cy_24%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_food_the-peranakan-turkey.jpeg%3Fitok%3DpAHzV2J8&q=75)
+
+![异国相遇、远嫁法国、携手创业，卓僡仪让葡萄酒的醇香飘进新加坡人的生活](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5nf_aXYx--%2Fc_crop%2Ch_864%2Cw_1536%2Cx_0%2Cy_159%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_food_sarah-toh-talks-about-french-wines_01.jpeg%3Fitok%3D4Kz60lWE&q=75)
+
+![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PTF_0XDG--%2Fc_crop%2Ch_962%2Cw_1711%2Cx_1%2Cy_195%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
+## 最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
+
+一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。煮炒风味遇上圣诞经典Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cQeMyGKw--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+
+（图：Fullerton Hotels）
+
+一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！
+
+新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。
+
+Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。
+
+咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fc2AG8TI--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeway2.jpg%3Fitok%3Dh3x074CT&q=75)
+
+佳节外带烤肉与甜点（图：Fullerton Hotels）
+
+肉食爱好者还可选择两款新登场的烤肉，包括香草香料烤肋眼牛排（$308）以及以柠檬百里香、夏威夷果仁和野生李子盐提味的8小时慢烤羊腿（$188）。另有经典香槟火腿（$278起）、传统烤火鸡（$288）及红烧牛后腿肉（$208），均搭配传统配菜。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gi1qqT6c--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-yule-logs.jpg%3Fitok%3DYvS4i_VM&q=75)
+
+（图：Fullerton Hotels）
+
+今年新登场的香草杏仁黄梨树桐蛋糕（$88），以蜂蜜海绵蛋糕搭配黄梨果酱、烤杏仁奶油及本地香草，让经典圣诞甜点散发热带水果香气。
+
+喜欢茶香的食客，可选择同样新推出的伯爵茶佛手柑树桐蛋糕（$88），结合柑橘、伯爵茶奶油及黑巧克力，呈现茶香与果香的层次。
+
+想挑战更特别的组合？限量版草莓椰子莳萝蛋糕（$128净价）大胆结合草莓、椰子、莳萝香草与白巧克力，颠覆一般人对圣诞蛋糕的想象。
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--llR4eSCZ--%2Fc_crop%2Ch_877%2Cw_1560%2Cx_0%2Cy_163%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeaway-brunch.jpg%3Fitok%3DT4BtT0Mh&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Dr_CgRE0--%2Fc_crop%2Ch_1311%2Cw_2331%2Cx_1%2Cy_122%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-earl-grey-bergamot.jpg%3Fitok%3Doqbm_Nqf&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aMeuKDAp--%2Fc_crop%2Ch_1499%2Cw_2665%2Cx_1%2Cy_140%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-fruitcake.jpg%3Fitok%3DU_XATBDm&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--h23Sbqpd--%2Fc_crop%2Ch_1407%2Cw_2503%2Cx_1%2Cy_80%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-panettone.jpg%3Fitok%3DeFKEqnH5&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lLAb_gRc--%2Fc_crop%2Ch_1509%2Cw_2684%2Cx_0%2Cy_141%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-strawberry-coconut-dill.jpg%3Fitok%3DOSRhbnpS&q=75)
+
+居家节庆早午餐套餐（Festive Brunch at Home，$558）徇众要求下回归，从海鲜鸡尾酒拼盘、香料芥末烤牛肉、慢烤火鸡胸肉到全新香草杏仁黄梨树桐蛋糕一应俱全，适合4至6人享用，让一家大小在家也能轻松享用丰盛圣诞大餐。
+
+圣诞大餐不只有火鸡和火腿，到酒店用餐选择更丰盛。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1GruRu8Y--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-buffet.jpg%3Fitok%3DhVV6e4JP&q=75)
+
+Town佳节自助餐美味（图：Fullerton Hotels）
+
+富丽敦酒店Town Restaurant于12月24日及25日推出圣诞晚餐自助餐，除了阿拉斯加帝王蟹、波士顿龙虾、雪蟹脚及烤牛肋排，也能吃到新加坡辣椒螃蟹配馒头、虾酱鸡和烧腊。
+
+喜欢叻沙的食客，还能自行搭配龙虾、螯虾等海鲜，为熟悉的本地美食增添节日气派。晚餐成人每位$198++，6至11岁儿童$118++。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZzfwbD9N--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-jade-xmas-big-brunch.jpg%3Fitok%3DyHouh_jT&q=75)
+
+Christmas Day Big Brunch（图：Fullerton Hotels）
+
+一家大小口味不同？圣诞节当天的Christmas Day Big Brunch集合Town Restaurant、中餐馆Jade及The North Courtyard的美食，除了烤火鸡、海鲜和牛肋排，还有北京烤鸭、蜜汁伊比利亚猪肉叉烧，以及以海胆、蟹肉和鱼子酱点缀的印度脆球。
+
+甜品区则化身圣诞甜点天地，除了树桐蛋糕、意大利圣诞面包，也有娘惹糕和榴梿甜品。
+
+现场将有音乐表演、儿童游戏室，以及圣诞老人和圣诞女郎现身，让小朋友也能感受节日气氛。成人每位$288++，儿童$138++。
+
+想换个环境过节，能欣赏滨海湾美景的富丽敦海湾酒店La Brasserie今年新增圣诞晚餐自助餐。
+
+丰盛美味包括波士顿龙虾、扇贝、传统烤火鸡及慢烤澳洲安格斯牛肋排，甜点也藏着惊喜。现场制作的Snow Kiss，以酸奶蛋白霜搭配芒果凝胶、覆盆子奶油及柠檬巧克力雪花，在炎热的新加坡，也能用味蕾感受一场“白色圣诞”。
+
+12月24日及25日晚餐供应，成人每位$138++，儿童$69++。
+
+节庆外带美食可通过富丽敦酒店的 线上商店 订购，或亲临新加坡富丽敦酒店大堂的The Fullerton Cake Boutique选购。
+
+外带美食须在12月22日前订购，并预留至少三个工作日处理订单。取货及送货日期为11月20日至12月27日。本地外送为每个地点$50（净价），单笔消费满$500可享一次免费外送服务。
+
+若想在酒店享用圣诞自助餐、早午餐或节庆套餐，可通过富丽敦酒店的 餐饮网站 提前订位。询问详情可拨(65) 6877 8943或电邮fullertonshop@fullertonhotels.com。
+
+![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PTF_0XDG--%2Fc_crop%2Ch_962%2Cw_1711%2Cx_1%2Cy_195%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
+
+![谁舍得吃下去？Cedric Grolet圣诞限定甜点美得像艺术品！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--__6DszPc--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_cedric-grolet-5.jpg%3Fitok%3DCjmjdp43&q=75)
+
+![福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WXPSrWTe--%2Fc_crop%2Ch_1125%2Cw_1999%2Cx_1%2Cy_75%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75)
+
+![圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--G6s2zm8f--%2Fc_crop%2Ch_898%2Cw_1597%2Cx_1%2Cy_76%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_tablescape-festive-celebration-set.jpg%3Fitok%3DHGS5R_k_&q=75)
+
+![Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oXY4jHLv--%2Fc_crop%2Ch_866%2Cw_1541%2Cx_1%2Cy_348%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75)
+
+![圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gJPZcaGA--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://www.8world.com/food/christmas-dining-and-takeaway-delights-at-the-fullerton-hotels-3356776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
