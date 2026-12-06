@@ -22,6 +22,8 @@
 
 網絡流傳的畫面顯示，梁傑財在車廂內受到多名青少年的滋擾，隨後發生肢體衝突。他逃離地鐵車廂後，被追到月台上毆打。
 
+![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
+
 《紐約郵報》獲得的一段影片顯示，一名男子躺在月台的地上，而一名身穿紅衣的青少年跳起來猛踩他的頭部，後者已似乎沒有意識。
 
 ![數千民眾遊行悼念梁傑財。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F5a34%2Flive%2F4e384b80-f13c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
@@ -108,7 +110,7 @@
 
 ![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
-從獨立的拉麵隔間、壽司吧台到獨自享用的自助餐，日本已擁抱獨自用餐的樂趣。為什麼獨自下館子可以是一件值得慶祝的事？
+從獨立的拉麵隔間、壽司吧台到獨自享用的自助餐，日本已擁抱獨自用餐的樂趣。為什麼去餐廳獨自用餐可以是一件值得慶祝的事？
 
 週一剛過中午，在東京澀谷的「魚河岸日本第一」（Uogashi Nihon-Ichi）餐廳，最響亮的聲音是廚師噴槍的嘶嘶聲，他正用噴槍炙燒淡水鰻魚，製作炙燒鰻魚握壽司（aburi unagi）
 
@@ -168,7 +170,7 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 
 ![日本小餐館](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F1e21%2Flive%2F7b645880-f144-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
-美國詹姆斯麥迪遜大學（James Madison University）社會學教授田中君子（Kimiko Tanaka 音譯）將下館子獨自用餐比作在圖書館獨自讀書，或在博物館欣賞展覽：「雖然我們稱之為獨食，但他們其實並不孤單，因為餐廳裡還有其他人，」她告訴BBC。
+美國詹姆斯麥迪遜大學（James Madison University）社會學教授田中君子（Kimiko Tanaka 音譯）將去餐廳獨自用餐比作在圖書館獨自讀書，或在博物館欣賞展覽：「雖然我們稱之為獨食，但他們其實並不孤單，因為餐廳裡還有其他人，」她告訴BBC。
 
 回到澀谷的壽司吧台，廚師將炙烤過的鰻魚放在飯上，把兩貫炙燒鰻魚握壽司放在一位食客面前。
 
@@ -241,6 +243,8 @@ OpenAI與Anthropic表示，他們強烈支持該機構加速這一轉移的呼�
 「這有力地反映出全球機遇的版圖正在如何改變。」《非洲青年調查》的創辦人及委託人伊沃·伊奇科維茨（Ivor Ichikowitz）說。
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
+
+![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -334,6 +338,8 @@ OpenAI與Anthropic表示，他們強烈支持該機構加速這一轉移的呼�
 
 它在2000年被選為克萊數學研究所的千禧年獎問題（Millennium Prize Problems）之一，共七個該學科最棘手的問題——解決其中一個的人都有資格獲得100萬美元獎金。
 
+![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
+
 在Anthropic工作的阿爾珀格對Claude在其突破中的角色一直很公開，他表示AI系統在研究過程中經常「超越」他，讓他「感到敬畏」。
 
 事實上，除了黎曼猜想，另一個千禧年問題——納維-斯托克斯方程（Navier-Stokes Equation）——也可能在9月使用AI被破解。
@@ -393,6 +399,8 @@ OpenAI宣布，它可能已解決該問題，但這項宣布所引起的反應�
 ![BBC製圖：蔡天鳳案人物關係圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fc47d%2Flive%2F70195000-efa7-11f1-99b6-a35a62fa4264.png.webp&q=75)
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
+
+![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 

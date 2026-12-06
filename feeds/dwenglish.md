@@ -1,3 +1,13 @@
+## Search resumes for missing MH370 plane, families say
+
+*2026-12-06*
+
+An undersea search effort to locate missing flight MH370 is set to resume on Sunday. The passenger jet disappeared from radar screens twelve years ago.
+
+> 原文出處：[Search resumes for missing MH370 plane, families say](https://www.dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Less sex, fewer children: How technology is changing our sexuality
 
 *2026-12-06*
@@ -128,13 +138,13 @@ Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be
 
 
 ---
-## Germany news: German carmakers fall further behind rivals
+## Germany news: Steinmeier calls for Middle East dialogue on final trip
 
 *2026-12-05*
 
-German car manufacturers are recording a decline as international competitors flourish, an analysis shows. And there has been a renewed rise in the number of children treated for overconsumption of alcohol. Follow DW.
+German President Frank-Walter Steinmeier has called for regional dialogue in a speech at the Doha Forum. German car manufacturers are seeing a decline as international competitors flourish, an analysis shows. Follow DW.
 
-> 原文出處：[Germany news: German carmakers fall further behind rivals](https://www.dw.com/en/germany-news-german-carmakers-fall-further-behind-rivals/live-80147897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Germany news: Steinmeier calls for Middle East dialogue on final trip](https://www.dw.com/en/germany-news-steinmeier-calls-for-middle-east-dialogue-on-final-trip/live-80147897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -485,13 +495,3 @@ Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, 
 Two small political parties, the BSW and the FDP, have decided to consider cooperating with the far-right Alternative for Germany (AfD). What will this shift mean for German politics?
 
 > 原文出處：[Germany's small parties BSW, FDP open door to far-right AfD](https://www.dw.com/en/germany-s-small-parties-bsw-fdp-open-door-to-far-right-afd/a-80099605?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany charges 2 with spying on drone executive for Russia, preparing for assassination
-
-*2026-12-01*
-
-Germany's Federal Prosecutor's Office has announced a case against two people arrested earlier this year, accused of spying on a businessman and laying the groundwork for an assassination attempt by Russian intelligence.
-
-> 原文出處：[Germany charges 2 with spying on drone executive for Russia, preparing for assassination](https://www.dw.com/en/germany-charges-2-with-spying-on-drone-executive-for-russia-preparing-for-assassination/a-80107788?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

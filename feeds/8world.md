@@ -1,5 +1,7 @@
 ## 男子将行动电源投入瓶罐回收机致损坏 警方介入调查
 
+*2026-12-06*
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9No9q8Mr--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fdesign_untitled_6.png%3Fitok%3D33duoEEX&q=75)
 
 男子疑似将行动电源投入饮料瓶罐回收机，卡坏瓶罐压缩机。（图：SGrecycle）
@@ -334,9 +336,173 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 
 ---
+## 澳洲青少年社媒禁令近一年 Meta封锁逾150万个违规账户
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ojUq0lpw--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F22%2F2026-10-22_13h29_50.png%3Fitok%3D3uGC5WGl&q=75)
+
+澳大利亚实施16岁以下青少年社交媒体禁令近一年，社交媒体平台Facebook和Instagram的母公司Meta表示，至今已经封锁超过150万个违规账户。
+
+《路透社》报道，Meta发布的报告显示，自禁令生效以来，公司已封锁153万6000个16岁以下用户的Facebook和Instagram账户。
+
+公司也加大力度打击违规行为，包括利用人工智能技术主动识别违规账户、简化家长举报违规账户的程序，以及加强防止青少年重新注册账户的措施。
+
+澳洲政府出于对社交媒体影响青少年身心健康的担忧，在去年12月实施禁令，成为全球首个禁止16岁以下青少年使用社交媒体的国家。
+
+不过，澳洲互联网监管机构发现，大多数青少年仍在使用社交媒体，当局因此批评科技巨头没有采取足够措施落实禁令。
+
+这项禁令受到其他国家和地区政府的密切关注，也引起多家社交媒体公司的不满。
+
+网络论坛平台Reddit已针对禁令提出法律挑战。澳洲政府代表律师上个月在最高法院表示，禁令对政治言论的限制程度有限，不涉及党派立场，而且具有正当理由。
+
+> 原文出處：[澳洲青少年社媒禁令近一年 Meta封锁逾150万个违规账户](https://www.8world.com/world/meta-says-australia-social-media-ban-3361916)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 日本冲绳再传美军酒驾案 24岁海军陆战队士兵被捕
+
+日本冲绳县再发生美军士兵涉嫌酒后驾驶事件，一名24岁的美国海军陆战队士兵被捕。日本《共同网》报道，冲绳警方今天（6日）在北谷町逮捕这名士兵。他涉嫌在昨晚（5日）11点40分左右，在北谷町美滨一带酒后驾驶汽车，违反《道路交通法》。据悉，嫌疑人声称自己以为体内已没有残留酒精才开车，并否认部分指控。冲绳县那霸市今年10月发生涉及美军士兵的抢劫杀人案后，驻冲绳美军加强了外出和饮酒限制，但仍接连有美军士兵被捕。驻日美军早前宣布进一步收紧非执勤期间的外出和饮酒规定。根据新规定，所有驻日美军人员不得在午夜12点到清晨5点之间在基地外饮酒，低阶军人也不得在同一时段外出。新规定将从明天（7日）中午起生效。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vWCl2kvC--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_173630.png%3Fitok%3D3vweHYrh&q=75)
+
+冲绳警方6日逮捕一名24岁美国海军陆战队士兵，涉嫌5日晚在北谷町酒后驾驶。
+
+嫌疑人称以为体内已无残留酒精才开车，并否认部分指控。
+
+驻日美军将从7日中午起进一步收紧非执勤外出和饮酒规定，午夜至清晨5点禁在基地外饮酒。
+
+US Marine, 24, arrested over suspected drink-driving in Okinawa
+
+Okinawa police on Sunday arrested a 24-year-old US Marine on suspicion of drink-driving in Chatan on Saturday night. The suspect said he believed there was no alcohol left in his system before he drove, and denied part of the allegations. The US military in Japan will further tighten rules on off-duty outings and drinking from noon on Monday, with drinking outside bases banned from midnight to 5am.
+
+日本冲绳县再发生美军士兵涉嫌酒后驾驶事件，一名24岁的美国海军陆战队士兵被捕。
+
+日本《共同网》报道，冲绳警方今天（6日）在北谷町逮捕这名士兵。他涉嫌在昨晚（5日）11点40分左右，在北谷町美滨一带酒后驾驶汽车，违反《道路交通法》。
+
+据悉，嫌疑人声称自己以为体内已没有残留酒精才开车，并否认部分指控。
+
+冲绳县那霸市今年10月发生涉及美军士兵的抢劫杀人案后，驻冲绳美军加强了外出和饮酒限制，但仍接连有美军士兵被捕。
+
+驻日美军早前宣布进一步收紧非执勤期间的外出和饮酒规定。根据新规定，所有驻日美军人员不得在午夜12点到清晨5点之间在基地外饮酒，低阶军人也不得在同一时段外出。
+
+> 原文出處：[日本冲绳再传美军酒驾案 24岁海军陆战队士兵被捕](https://www.8world.com/world/us-marine-held-in-japans-okinawa-for-alleged-drunk-driving-3361906)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 搭乘头等舱被要求让座给洋人 华裔女子质疑遭种族歧视
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JGzRnbdY--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fcanva_57.png%3Fitok%3D39tt9kkd&q=75)
+
+一名搭乘美国航空班机的华裔女子申诉，航空公司要求她和一名印度裔男子让出座位给两名洋人乘客，工作人员甚至扬言报警，并要求她若不配合就下机。（图：Instagram/@itsc1ndyy_）
+
+一名搭乘美国航空班机的华裔女子申诉，航空公司要求她和一名印度裔男子让出座位给两名洋人乘客，工作人员甚至扬言报警，并要求她若不配合就下机。她质疑航空公司这一决定是否涉及种族歧视。 这名叫Cindy的女子在Instagram发布记录双方交涉过程的视频，引发网民热议，观看次数已突破550万。 根据帖文，Cindy于11月27日搭乘美国航空（American Airlines）从纽约肯尼迪国际机场飞往芝加哥奥黑尔国际机场的班机。由于携带宠物猫同行，她特地购买了头等舱机票。 她透露，当时自己已在头等舱入座，航空公司人员却突然要求她移往经济舱，理由是其他头等舱座位发生故障，需要她让出原本可以正常使用的座位。
+
+《世界日报》报道，Cindy说，当时有两名洋人男性乘客的头等舱座位发生故障，航空公司随后要求她和另一名印度裔男乘客降舱让座。 当她询问为何两人被选中时，航空公司人员仅回应说：“是系统决定的。” Cindy发布的视频显示，双方交涉期间，航空公司人员多次询问乘客是否愿意配合，甚至提出是否需要报警处理。 Cindy表示，自己愿意换座，但希望航空公司先确认退款事宜。 一名机组人员告诉她，降舱退款须通过客服部门办理。当她进一步询问如何确保自己能够获得退款，以及能否提供相关凭证时，对方未能给予明确答复，并要求她立即换座，否则就得下机。 她声称，自己甚至被告知，如果拒绝让座，整个航班可能因此取消。
+
+Cindy事后在社交媒体发文，质疑航空公司究竟依据什么标准挑选降舱乘客。 她质疑，自己是否因为种族、性别、年龄或携带宠物猫搭机而受到区别对待，也怀疑航空公司人员是否认为她比较容易受到威吓。 她不解，为何已经付费购买机票的乘客，却要因为航空公司自身的设备故障而受到威胁和恐吓。 她要求美国航空作出完整解释、正式道歉，并给予合理赔偿。 Cindy透露，航空公司事后仅向她提供300美元（约390新元）的旅行抵用金作为补偿，并未主动退还机票差价。 直到她主动联系航空公司的客户关系部门后，才获得差额退款，但至今仍未收到航空公司的道歉。 Cindy发布的视频在网上迅速传播，观看次数突破550万，获得超过10万2000个赞，并累积超过1万5000则留言。 不少网民批评航空公司的处理方式，认为航空公司应该先征询是否有乘客愿意自愿降舱，并提供合理补偿，而非以报警或要求下机的方式迫使乘客让座。
+
+《8视界新闻网》就这起事件联系Cindy时，她透露，目前已委托律师处理此事。 “由于我目前已有律师代表，因此现阶段不会就此事提供任何进一步的详情或评论。”
+
+> 原文出處：[搭乘头等舱被要求让座给洋人 华裔女子质疑遭种族歧视](https://www.8world.com/world/american-airlines-first-class-passenger-forced-downgrade-economy-3361901)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 纽约华裔厨师遭围殴身亡 万人游行示威伸张正义
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Z_c5ug6M--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F0612subway.jpg%3Fitok%3DhoQabkV2&q=75)
+
+示威民众穿过布鲁克林大桥（Brooklyn Bridge），游行至市政厅公园（City Hall Park）。（图：Fox News）
+
+美国纽约一名华裔厨师在地铁车厢内遭人围殴， 最终伤重不治 ，引发民众对公共交通安全及社会治安问题的不满。约1万名民众日前走上街头，要求市政府采取行动改善治安。
+
+美国福克斯新闻（Fox News）报道，当地时间星期六（5日），示威者从布鲁克林的卡德曼广场（Cadman Plaza）出发，穿过布鲁克林大桥（Brooklyn Bridge），游行至市政厅公园（City Hall Park）。
+
+这场示威活动由纽约市布鲁克林区市议员庄文怡（Susan Zhuang）发起。
+
+示威者抵达市政厅外后，将矛头指向民主党籍纽约市长马姆达尼（Zohran Mamdani），对他未出席集会表达不满，并高喊“马姆达尼在哪里“及”市长在哪里“等口号。
+
+庄文怡在集会上说，这起悲剧让纽约乃至全美各地的移民家庭深感悲痛。
+
+她也批评市政府与死者家属沟通不足，并要求马姆达尼出席将于星期三（9日）在日落公园（Sunset Park）举行的社区会议。
+
+同为民主党籍的纽约市议员黄友兴（Phil Wong）则质疑市政府有关治安改善的说法。
+
+他说，尽管市长一再强调犯罪率下降、治安有所改善，民众却依然缺乏安全感。
+
+“如果真的安全，这名厨师现在应该已经回家，与妻儿团聚了。”
+
+纽约州总检察长莱蒂西亚·詹姆斯（Letitia James）及民间治安组织“守护天使“（Guardian Angels）创办人柯蒂斯·斯利瓦（Curtis Sliwa）也出席了集会。
+
+早前报道，42岁的梁杰财在感恩节前夕下班后搭乘地铁回家途中，遭三名年龄介于12岁至17岁的未成年人围殴，送院抢救但在昏迷九天后伤重不治。
+
+布鲁克林检方计划在验尸报告出炉后，以二级谋杀罪在成人法庭起诉涉案的17岁少年，另外两名未成年人也已受到司法处理。
+
+另一方面，为死者家属发起的网上筹款活动，迄今已筹得超过250万美元（约323万新元）。
+
+> 原文出處：[纽约华裔厨师遭围殴身亡 万人游行示威伸张正义](https://www.8world.com/world/new-york-city-chef-killed-subway-attack-protest-3361896)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 越南成韩国第三大晶片出口市场 占逾14%
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--REUTCwTR--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F33b5bbba-0834-4e16-8792-03dbb43aecec.png%3Fitok%3DwE_tuanS&q=75)
+
+越南去年占韩国晶片出口总额逾14%。（图：韩国先驱报）
+
+越南已成为韩国第三大半导体出口市场，去年占韩国晶片出口总额逾14%，反映韩国企业正扩大在东南亚的生产网络。
+
+韩国《韩国先驱报》（The Korea Herald）报道，韩国工业研究院的报告指出，韩国去年出口价值246亿美元（约新元318.6亿元）的半导体到越南，仅次于中国的478亿美元（约新元619亿元）和台湾的363亿美元（约新元470亿元）。
+
+报告指出，越南接收的韩国晶片出口额接近马来西亚的五倍。韩国企业在越南出口的半导体总值达143亿美元（约新元185亿元），比2019年增加近九倍，其中记忆体晶片占90.8%。
+
+越南去年也出口价值437亿美元（约新元566亿元）的无线通讯设备、97亿美元（约新元126亿元）的电脑，以及43亿美元（约新元56亿元）的家电，美国是这三类产品最大的海外市场。
+
+研究人员建议，韩国善用越南现有制造业基础，扩大在晶片设计、材料、零部件、设备及成熟制程生产等领域的合作，同时分散生产、采购和出口市场，降低对少数市场的依赖。
+
+> 原文出處：[越南成韩国第三大晶片出口市场 占逾14%](https://www.8world.com/world/vietnam-takes-over-14-of-south-koreas-chip-exports-3361886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 以军：夜间空袭卡萨地带 击毙哈马斯军事部门负责人
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XNRcJ0DF--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_170825.png%3Fitok%3DhxejYikv&q=75)
+
+以色列军方表示，以军在夜间对卡萨地带发动的袭击中，击毙巴勒斯坦武装组织哈马斯军事部门负责人斯贝赫。
+
+以色列总理内坦亚胡和国防部长发表联合声明说，斯贝赫（Nafez Sbeih）曾参与针对以色列平民和士兵的袭击。以色列将继续向哈马斯所有领导人追究责任。
+
+哈马斯尚未公开证实斯贝赫的死讯，《路透社》也暂时无法同哈马斯取得联系。
+
+自去年10月在美国斡旋下达成停火协议以来，以色列几乎每天都对卡萨地带发动袭击。
+
+以色列称，袭击目标是曾参与袭击以色列平民和士兵，或对驻扎在卡萨地带的士兵构成威胁的哈马斯武装人员。
+
+卡萨卫生部门官员说，自去年10月停火协议生效以来，卡萨已有超过1700名巴勒斯坦人丧命。
+
+> 原文出處：[以军：夜间空袭卡萨地带 击毙哈马斯军事部门负责人](https://www.8world.com/world/israeli-military-says-chief-hamas-armed-wing-killed-in-gaza-strike-3361891)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 日本拟提高高技术人才门槛 年收入须达约12万新元
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zq89DAIX--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F35355039-d4d8-4dca-8084-9b1d66a0b392.png%3Fitok%3De9Lz03XH&q=75)
+
+日本政府计划提高外国高技术人才申请居留资格收入门槛。（图：日本时事通信社）
+
+日本政府计划提高高技术外国人才申请居留资格的收入门槛，其中经营管理领域申请第二类高技术专业人才身份者，年收入须达到1500万日元（约新元12万）。 日本时事通信社（Jiji）报道，日本出入国在留管理厅正检讨高技术外国人才的申请条件，除了经营管理领域，也计划为学术研究领域设定新的收入要求。 目前，经营管理和工程领域的最低年收入要求为300万日元（约新元2万4000元），学术研究领域则没有相关规定。
+
+根据计划，经营管理领域申请第一类身份者，年收入须达到900万日元（约新元7万2000元）；申请第二类者则须达到1500万日元。 工程及学术研究领域的门槛，则分别为400万日元（约新元3万2000元）和700万日元（约新元5万6000元）。
+
+日本采用积分制审核申请，申请者须根据年收入、年龄、学历及工作经验等条件取得至少70分，才能获得第一类身份，并获准居留五年。 符合额外条件，包括从事专业活动至少三年者，可转为第二类身份，获准无限期居留。 当局计划明年3月底前正式敲定新规定，并于4月实施。截至今年6月底，共有3万4474名外国居民持有高技术专业人才居留身份。
+
+> 原文出處：[日本拟提高高技术人才门槛 年收入须达约12万新元](https://www.8world.com/world/japan-to-set-y15-million-income-requirement-for-highly-skilled-3361881)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 韩国总统李在明夫妇正式入住青瓦台 总统府时隔四年多全面恢复功能
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3PLIBfLD--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_163113.png%3Fitok%3DmMkuf6Uj&q=75)
+
+韩国总统李在明夫妇正式入住位于总统府青瓦台的总统官邸。（图：韩联社）
 
 韩国总统李在明夫妇已迁入青瓦台总统官邸，青瓦台时隔1672天全面恢复原有功能。
 
@@ -424,6 +590,8 @@ A man in his 20s was killed in a shark attack while surfing off Narooma in New S
 
 他也将人工智能的发展和核武器的发展相提并论，强调美国必须继续保持技术领先优势。
 
+![美国中央情报局局长大致证实 黄乐与中国情报机构有关联](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5O6xnyIU--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2Fscreenshot_2026-11-12_100555.png%3Fitok%3DmJBEDD7x&q=75)
+
 ![黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FJQIFppB--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-03T171626Z_1145189916_RC2F0PAONC2X_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG%3Fitok%3DOyWiufyS&q=75)
 
 ![黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--o3cIPJK4--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjensen.jpg%3Fitok%3Dc_XoB2TQ&q=75)
@@ -491,206 +659,6 @@ American photographer Charles O'Rear, who shot the classic Windows XP desktop wa
 随着视窗XP操作系统在全球数亿台个人电脑上使用了超过十年，这张照片成为极具代表性、几乎无处不在的经典桌面壁纸，并被誉为有史以来观看次数最多的照片。
 
 > 原文出處：[经典桌面壁纸摄影师病逝 享年84岁](https://www.8world.com/world/windows-charles-orear-3361796)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美军F-16战机坠霍峡 疑美军误击己方
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--F5NLCOlm--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_141247.png%3Fitok%3DHfACHcLo&q=75)
-
-美国空军F-16战斗机。（图：美国空军）
-
-多家美国媒体援引知情人士报道，在霍尔木兹海峡坠毁的美军F-16战机初步迹象显示疑遭己方误击，目前事故原因仍在调查中，伊朗方面则持不同说法。
-
-美国广播公司在星期六（5日）援引知情人士报道，这起事件的调查正聚焦于这架F-16战机是否可能被另一架美军战机击落。
-
-美国有线电视新闻网（CNN）、《纽约时报》和《华尔街日报》也引述匿名消息人士称，美军调查人员正研究失事战机遭友军误击的可能性。
-
-一名美国官员告诉CNN，美国情报人员并未侦测到地面出现任何可能与伊朗向这架战机开火有关的闪光。
-
-美方截获的通信内容显示，伊朗官员对战机被击落感到意外，并相互询问是谁击落了这架战机。
-
-伊朗军方称，这架美军战机遭另一架美军F-16战机误击，但伊朗迈赫尔通讯社则称，战机是遭伊朗方面击落的。
-
-美国军方表示，一名F-16战斗机飞行员在阿曼沿岸海域紧急弹射逃生后获救，目前状况良好。
-
-更多相关报道，请浏览 《美以空袭伊朗》专页 。
-
-![美军F-16战机坠霍峡 疑美军误击己方](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ldhE4aPQ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_141247.png%3Fitok%3DtMV6uTQS&q=75)
-
-![伊朗寻求永久结束对美战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--sdZkb6bO--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-04t080412z_133570863_rc2r0pavmchq_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3Dyf1mN_JK&q=75)
-
-![美军战机在霍尔木兹海峡附近坠毁 飞行员获救](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2_JhOmii--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjet.jpg%3Fitok%3DaPeI7OMP&q=75)
-
-![特朗普：美国不再寻求与伊朗达成停战协议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ydcbetI0--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F2026-12-01t181749z_1840271519_rc25zoafuixq_rtrmadp_3_usa-trump.jpg%3Fitok%3DGQRBFL2R&q=75)
-
-> 原文出處：[美军F-16战机坠霍峡 疑美军误击己方](https://www.8world.com/world/attack-on-iran-3361771)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 赫格塞斯促国会批准1.5万亿美元军费预算
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--c2lXa0W6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-05t205501z_481409474_rc2w1pao5h69_rtrmadp_3_usa-defense.jpg%3Fitok%3DRc2EmUm9&q=75)
-
-美国战争部长赫格塞斯敦促国会通过特朗普提出的1万5000亿美元军费预算。
-
-预算旨在增加弹药库存，并提升无人机、造船和人工智能能力。
-
-联邦政府拨款11日到期，两党正寻求协议避免停摆；协议可能限制美国对伊朗战争行动。
-
-Hegseth urges Parliament to approve US$1.5 trillion military Budget
-
-US War Minister Hegseth urged Parliament to pass Donald Trump's US$1.5 trillion military Budget. The Budget aims to boost ammunition stockpiles and enhance capabilities in drones, shipbuilding and artificial intelligence. Federal government funding expires on the 11th, and both parties are seeking an agreement to avoid a shutdown; the deal may limit US military action against Iran.
-
-美国战争部长赫格塞斯敦促国会通过总统特朗普提出的1万5000亿美元（约1万9500亿新元）的军费预算，以增加美国的弹药库存，并提升无人机、造船及人工智能方面的能力。
-
-赫格塞斯昨天（5日）在加利福尼亚州举行的里根国防论坛上表示，在伊朗战争及其他冲突持续之际，特朗普政府需要这笔预算，确保美国拥有必要的工业能力，进行创新、生产、并提供美国作战人员赢得战争所需的装备和能力。
-
-他表示，增加五角大楼的预算，将吸引更多企业进入国防工业领域。
-
-另一方面，美国联邦政府部门现有拨款将在下星期五（11日）到期。两党议员正考虑达成协议，以避免联邦政府下星期停摆。协议可能包含民主党要求的条款，以限制美国对伊朗的战争行动。
-
-> 原文出處：[赫格塞斯促国会批准1.5万亿美元军费预算](https://www.8world.com/world/pete-hegseth-3361706)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美军印太司令：中国试射太空武器带来新军事挑战
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--R2cJKIX4--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-05t191303z_709017904_rc2v1padin2h_rtrmadp_3_usa-defense.jpg%3Fitok%3De68mb4lS&q=75)
-
-美军印太司令部司令帕帕罗。（图：路透社）
-
-美军印太司令部司令帕帕罗（Samuel Paparo）警告，中国首次测试从在轨卫星发射武器，将带来新的军事挑战。
-
-帕帕罗昨天（5日）在加利福尼亚州举行的里根国防论坛上表示，中国如此公然在太空使用武器，令他感到惊讶，并指此举揭开了太空战的面纱。
-
-较早前，《路透社》引述三名知情人士的话说，中国今年10月尝试利用 在轨卫星发射拦截弹 ，击落一枚从地面发射的导弹。
-
-帕帕罗是首位公开评论这项试验的美国官员。
-
-这项试验标志着中国从太空打击目标的能力可能取得重大进展，也引发人们对美国军事资产面临威胁的关注，以及战争可能扩展到地球大气层之外的担忧。
-
-美国空军部长梅因克（Troy Meink）在论坛场边接受《路透社》访问时说，美方正在开发太空拦截器的能力，在这方面仍领先北京，但没有提供进一步细节。
-
-梅因克说，这项试验显示中国正在迅速取得进展，美国必须保持紧迫感，才能继续领先。
-
-他也指出，美国在三个月内就发射了超过200枚卫星，数量是此前十年发射总数的大约一半，凸显美国太空行动正在加速推进。
-
-> 原文出處：[美军印太司令：中国试射太空武器带来新军事挑战](https://www.8world.com/world/samuel-paparo-3361701)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 胡德堡枪击案凶手伏法 受害者家属：正义终于得到伸张
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--u-r40Xit--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fe61ab4a0-ac55-4b1c-adda-1ce5a5cc07c7.png%3Fitok%3D2LXW6Kk6&q=75)
-
-胡德堡军事基地入口。（图：美国有限电视新闻网）
-
-美国胡德堡枪击案凶手尼达尔·哈桑（Nidal Hasan）伏法后，受害者家属表示，等待多年的正义终于得到伸张，但失去亲人的伤痛并未因此结束。
-
-路透社报道，哈桑星期六（12月5日）被执行死刑后，受害者家属及军人召开记者会，谈及这一天的感受。
-
-美国陆军上士阿隆佐·伦斯福德（Alonzo Lunsford）说，行刑时，他听见家属啜泣，也听到有人说“谢天谢地”，让他深刻感受到死者亲人的悲痛。
-
-退役军士金伯莉·丹妮丝·芒利（Kimberley Denise Munley）表示，她庆祝的是正义得到伸张，而不是一个人的死亡。她认为，这份正义来得太迟，司法过程也一波三折。
-
-受害者弗兰切斯卡·贝莱斯（Francheska Velez）的表亲戴安娜·罗伯逊（Diana Robertson）说，这不是值得庆祝的事，家属的悲痛不会就此结束，但希望能够因此获得释怀，重新过上平静的生活。
-
-受害者的嫂子亚琳·贝莱斯（Yarine Velez）则呼吁美国总统特朗普承认，事件共造成14名遇难，包括弗兰切斯卡当时腹中尚未出生的胎儿，并把事件认定为发生在美国本土的恐怖主义行为。
-
-> 原文出處：[胡德堡枪击案凶手伏法 受害者家属：正义终于得到伸张](https://www.8world.com/world/fort-hood-shooting-victims-killer-executed-families-say-justice-has-3361696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 黄仁勋指甲发黑脱皮引关注 医生：或同感染有关
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JfX_3SYT--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-03T171626Z_1145189916_RC2F0PAONC2X_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG%3Fitok%3DOzp_sVaF&q=75)
-
-黄仁勋近日被发现多根手指的指甲发黑，周围皮肤疑似脱皮。（图：路透社）
-
-美国晶片巨头英伟达（Nvidia）总裁黄仁勋近日被发现多根手指的指甲发黑，周围皮肤疑似脱皮，引发外界对他健康状况的关注。有医生指出，这可能与色素沉淀或感染有关。
-
-台湾《联合报》报道，黄仁勋星期四（3日）出席美国参议院银行委员会听证会，接受议员质询时，有媒体拍下他的手部特写。眼尖网民发现，他几乎每根手指的指甲都呈紫黑色，部分还出现黑色条纹，指甲周围也疑似有脱皮及分离的情况。
-
-![黄仁勋近日被发现多根手指的指甲发黑，周围皮肤疑似脱皮。（图：法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6sbEtdDd--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fimage-a3a9d201.jpg%3Fitok%3Dn7Xd0bSq&q=75)
-
-![黄仁勋近日被发现多根手指的指甲发黑，周围皮肤疑似脱皮。（图：法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6muVBNHB--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fimage-555f7f01.jpg%3Fitok%3DimUiuNKb&q=75)
-
-台湾皮肤科医生赵昭明表示，指甲出现黑色或棕色条纹，可能是黑甲症的表现，常见原因包括色素沉淀、真菌感染，甚至黑色素瘤。
-
-不过，他认为，从黄仁勋的指甲外观来看，可能只是长期接触某些物质或受到感染，未必是病变。
-
-赵昭明解释，长期接触水、清洁剂或化学物质，都可能导致指甲变色。例如厨师及清洁工人，就较容易出现类似情况。此外，细菌或真菌感染也可能影响指甲颜色。
-
-至于指甲周围疑似脱皮的情况，他指出，这可能与甲沟炎有关。当指甲根部组织受到化学物质刺激或感染时，可能导致指甲表面凹凸不平、周围皮肤脱皮，甚至出现指甲与皮肤分离的情况。
-
-不过，赵昭明强调，黄仁勋的实际情况仍须由医生亲自检查，才能作出诊断。
-
-![黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FJQIFppB--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-03T171626Z_1145189916_RC2F0PAONC2X_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG%3Fitok%3DOyWiufyS&q=75)
-
-![黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--o3cIPJK4--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjensen.jpg%3Fitok%3Dc_XoB2TQ&q=75)
-
-![黄仁勋11个小时供证过程中 共有260次回答“不知道”或“不记得”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4Zquqy4r--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F11%2F1111jensen.jpeg%3Fitok%3D1dNjtb1L&q=75)
-
-> 原文出處：[黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://www.8world.com/world/jensen-huang-black-nails-3361691)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 曾称新加坡人“最肮脏” 韩国部长提名人道歉
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--baG2zzXH--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_114957.png%3Fitok%3DzUY6_dHm&q=75)
-
-韩国行政安全部长提名人韩俊镐（Han Jun-ho）。（图：News1）
-
-韩国行政安全部长提名人韩俊镐为2011年贬低新加坡人的言论致歉。
-
-他曾称我国华族、马来族和印度族居民为“全世界最肮脏的人”，并贬低新加坡学生。
-
-韩国反对党议员呼吁总统李在明撤回提名，称他不适合领导负责社会凝聚力的部门。
-
-South Korean Minister nominee apologises for calling Singaporeans 'the dirtiest'
-
-South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apologised for remarks he made in 2011 belittling Singaporeans. He had described Chinese, Malay and Indian residents in Singapore as “the dirtiest people in the world”, and also disparaged Singaporean students. Opposition lawmakers in South Korea called on President Lee Jae-myung to withdraw the nomination, saying he was unfit to lead a ministry responsible for social cohesion.
-
-获提名出任韩国行政安全部长的执政党共同民主党议员韩俊镐为早年发表贬低新加坡人的言论致歉。
-
-当地媒体日前报道，韩俊镐继学历申报有误引发争议后，又被揭发曾在2011年一段访谈中，将我国华族、马来族和印度族居民形容为。
-
-他还说，新加坡人其实没有那么聪明，在那里求学的韩国学生更聪明。
-
-《韩国时报》（Korea Times）报道，韩俊镐今天（6日）在发给《法新社》的简短声明中表示，为当年受访时使用欠缺考虑的措辞道歉。
-
-另一方面，当地反对党议员呼吁总统李在明撤回韩俊镐的提名，认为他并不适合领导行政安全部。
-
-提出反对的议员说，平等尊重所有人，是负责促进多元文化社会凝聚力的行政安全部长必须具备的基本条件，并指撤回提名，是以此表明韩国坚持绝不容忍这类种族主义行为的原则。
-
-> 原文出處：[曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://www.8world.com/world/han-jun-ho-3361671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美军以枪决执行死刑 现场记者：行刑过程非常迅速
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--jC9pAluu--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F0099060e-7ba0-4b6c-8b6b-f2d4cc3cf7a2.png%3Fitok%3DmjLBUryq&q=75)
-
-美国陆军处决2009年胡德堡枪击案凶手尼达尔·哈桑。（图：路透社）
-
-美国陆军12月5日处决2009年胡德堡枪击案凶手尼达尔·哈桑（Nidal Hasan），亲眼见证行刑的路透社记者形容，整个枪决过程“非常迅速”。
-
-路透社报道，路透社国家安全首席记者菲尔·斯图尔特（Phil Stewart）在现场见证美军执行枪决，并形容行刑过程“非常迅速”。
-
-这是美国军方65年来首次处决军人，也是二战以来美军首次以枪决方式执行死刑。
-
-斯图尔特说，媒体代表获准进入现场时，哈桑已经坐在椅子上，身穿紫红色服装，胸前贴着标靶，嘴部被遮住。他没有发表最后遗言。
-
-哈桑在得克萨斯州胡德堡军事基地发动2009年枪击事件，造成13人死亡，是美国军事设施发生过最严重的枪击案。
-
-这次处决是在哈桑向美国最高法院提出的最后上诉失败后执行。
-
-斯图尔特形容，亲眼见证处决是一次非常不真实的经历，但媒体无法看到哈桑被带入现场后的过程，也不清楚行刑后发生的情况。
-
-美国陆军表示，共有约55名枪击案幸存者及受害者家属出席处决仪式。
-
-> 原文出處：[美军以枪决执行死刑 现场记者：行刑过程非常迅速](https://www.8world.com/world/reuters-eyewitness-fort-hood-shooter-hasans-execution-was-very-quick-3361656)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1012,6 +980,54 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 
 
 ---
+## 红足半世纪，明星御用发型师David Gan宣布关闭发廊
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--G1PUEN1d--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_david-gan_01.jpg%3Fitok%3DIf8p8sPo&q=75)
+
+新加坡知名发型师颜天发（David Gan）宣布将结束经营多年的高级发廊Passion Hair Salon，暂时放下工作，好好休息！
+
+曾为郑惠玉、范文芳、欧萱、章子怡及刘嘉玲等大牌女星打理发型的颜天发，今天（6日）在IG限时动态发长文宣布这项决定，透露过去几个月一直在考虑休息，甚至将发廊收起来。
+
+他强调，这并非一时冲动，而是经过长时间思考后作出的决定。
+
+颜天发坦言，大环境不景气、市场持续低迷，是促使他作出决定的原因之一，但更重要的是，自己逐渐失去了创作的灵感与动力。
+
+他写道：“日复一日，做来做去，好像总是在重复看同样的东西。对于一个创作者来说，这其实是一件很不健康的事。”
+
+回顾数十年的事业，来自马来西亚的颜天发坦言自己没有受过正规教育，因此一路走来并不容易，必须付出比别人多几倍的努力，才能走到今天。
+
+他感恩一路上遇到许多帮助过自己的人，并表示随着事业发展，自己也一直尽力扶持和鼓励他人。“如果说我曾经在这个圈子里做出过一些成绩，那从来都不是我一个人的功劳，而是许多人一路扶持、成就我的结果。”
+
+不过，他坦言如今已没有过去那样的精力：“我不再年轻，从踏入这个行业至今，几十年来几乎没有真正停下脚步，好像一直都在赶路、一直都在努力，是时候让自己喘一口气，好好休息一下了。”
+
+他也特别澄清：“这不是因为走投无路，不是因为欠债，也不是因为到了退休的年纪，而是单纯地想给自己一段休息的时间，重新整理生活，也重新找回自己。”
+
+至于未来是否会重返发型界，颜天发并未把话说死。
+
+他表示，休息只是为了走更长远的路，暂时停下脚步不代表结束，“等我养精蓄锐，重新吸收养分，找回热情与创作的动力，我会以更好的状态再次出发”。
+
+他最后写道：“这一回，想先好好照顾自己。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uidePQwb--%2Fc_crop%2Ch_1077%2Cw_610%2Cx_0%2Cy_82%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_david-gan_02.jpeg%3Fitok%3DwjZsgRpq&q=75)
+
+![颜天发感慨社会生病，李荣达矛头转向谢韵仪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fLtFX2Iw--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F05%2F15%2F20250515_ent_davingan_addylee.jpg%3Fitok%3D9pKBoFc7&q=75)
+
+![李凯馨卷辱华风波！明星发型师颜天发力挺：以实力征服观众](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wl1WTRM1--%2Fc_crop%2Ch_607%2Cw_1080%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F05%2F10%2F20250510_ent_eleanor-lee-david-gan.jpg%3Fitok%3DV_0MpIGm&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[红足半世纪，明星御用发型师David Gan宣布关闭发廊](https://www.8world.com/e-news/david-gan-3361911)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## “Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yhV_p6Qt--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_vogue_01.jpg%3Fitok%3DlIc0hFEH&q=75)
@@ -1061,38 +1077,6 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[“Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！](https://www.8world.com/e-news/vogue-china-under-fire-over-internship-request-mishandling-3361811)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 2个细节引发粉丝猜测，Taylor Swift要当妈妈了？
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9HgCQCd9--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_taylor-swift-travis-kelce_01.jpg%3Fitok%3DsQ4K99N3&q=75)
-
-（综合讯）美国流行天后Taylor Swift近日现身球场，为老公Travis Kelce所属的堪萨斯城酋长队（Kansas City Chiefs）加油，没想到2个小细节竟意外掀起怀孕传闻！不少粉丝发现，她近期的穿搭与以往有所不同，纷纷猜测她是否即将迎来人生新阶段。
-
-Taylor Swift早前现身加州SoFi体育场，观看堪萨斯城酋长队对垒洛杉矶公羊队的赛事，并与女星Dakota Johnson及饶舌歌手MGK一同观赛。
-
-当天她身穿宽松毛衣，与过去较为合身的穿搭风格不同，意外成为网友讨论的焦点。有粉丝在X平台留言：“这不像她平常合身的穿衣风格。她是不是在遮孕肚？”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--qc1TbLGh--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_taylor-swift-travis-kelce_02.jpeg%3Fitok%3D9SoxoJka&q=75)
-
-除了穿搭，也有网友注意到Taylor Swift当天似乎拿着一罐水，而非酒精饮料，加上她近期多次以宽松服装亮相，让怀孕猜测持续发酵。
-
-不过，这些都只是网友根据她的穿搭及饮食习惯作出的推测，并没有任何实质证据。
-
-36岁的Taylor Swift与37岁的Travis Kelce今年7月3日举行婚礼。Taylor Swift早在2012年接受访问时，也曾透露希望未来至少拥有4个孩子。如今怀孕传闻再度掀起讨论，但截至目前，夫妻俩尚未公开宣布任何怀孕喜讯。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[2个细节引发粉丝猜测，Taylor Swift要当妈妈了？](https://www.8world.com/e-news/taylor-swift-travis-kelce-3361526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1372,9 +1356,9 @@ Selina也大方让媒体拍摄母子互动，举手投足间流露出对儿子�
 
 《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
 
-“Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！
+红足半世纪，明星御用发型师David Gan宣布关闭发廊
 
-2个细节引发粉丝猜测，Taylor Swift要当妈妈了？
+“Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1aUWv_bM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_en_01.jpg%3Fitok%3D5PcicjIR&q=75)
 
@@ -1596,44 +1580,6 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 
 ---
-## 曾创作反诈歌曲！女歌手险被骗，被精神控制长达2周
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6GopCKxJ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_misi-ke_01_0.jpg%3Fitok%3D0jqVy4_3&q=75)
-
-（综合讯） 台湾创作歌手柯泯薰透露，自己日前险些落入假检警诈骗陷阱，遭诈骗集团精神控制长达2周，期间饱受噩梦折磨，甚至一度情绪崩溃，哭求对方：“请救救我。”讽刺的是，她多年前还曾为警方创作反诈骗主题曲，没想到自己也险些受骗！
-
-柯泯薰日前接到自称资通安全署人员的来电，指她名下的手机号码涉及200多通诈骗电话。随后，冒充警员的诈骗分子又声称她涉嫌贩卖个人资料及洗钱，已有23名受害者汇款。
-
-对方要求她前往附近的商务旅馆接受视讯笔录，过程从3pm持续至隔天1am，长达10小时，让她不得不取消乐团排练及原定工作行程。
-
-诈骗集团接连冒充刑警及检察官，还传送伪造的法院通缉令，警告她不得向任何人透露案情，否则将涉及泄密罪，更要求她每天定时回报4次行踪、定位及自拍照。
-
-在长达2周的精神压力下，柯泯薰饱受噩梦折磨，身心俱疲，甚至一度崩溃向对方哭求帮助。
-
-直到诈骗分子要求她提领公司账户内的现金，并声称将派人到住处取款，她才惊觉事有蹊跷，赶紧录音自保，并向警方查证，所幸最终没有蒙受财物损失。
-
-事实上，柯泯薰多年前曾为台湾警政单位创作反诈骗主题曲，没想到如今自己也险些成为诈骗受害者。
-
-她心有余悸地表示：“还好最后一刻，我的直觉救了我。”
-
-柯泯薰也希望透过自身经历提醒大众，遇到类似情况时，务必向亲友或警方求证，切勿轻信陌生来电。
-
-新加坡公众若怀疑自己遇到诈骗，可拨打24小时防诈骗热线1799（ScamShield Helpline）咨询及寻求协助。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[曾创作反诈歌曲！女歌手险被骗，被精神控制长达2周](https://www.8world.com/e-news/misi-ke-3361646)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 新片上映：Violent Night 2
 
 在动作喜剧电影续集“Violent Night 2”中， David Harbour 再度饰演圣诞老人，在圣诞节火爆性十足的全新篇章中火力全开、大搞破坏。
@@ -1731,3 +1677,105 @@ Merry Gathering（$298，原价$348） 适合4至6人，主打烤卡真鸡和烤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
+
+一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。煮炒风味遇上圣诞经典Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cQeMyGKw--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+
+（图：Fullerton Hotels）
+
+一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！
+
+新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。
+
+Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。
+
+咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fc2AG8TI--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeway2.jpg%3Fitok%3Dh3x074CT&q=75)
+
+佳节外带烤肉与甜点（图：Fullerton Hotels）
+
+肉食爱好者还可选择两款新登场的烤肉，包括香草香料烤肋眼牛排（$308）以及以柠檬百里香、夏威夷果仁和野生李子盐提味的8小时慢烤羊腿（$188）。另有经典香槟火腿（$278起）、传统烤火鸡（$288）及红烧牛后腿肉（$208），均搭配传统配菜。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gi1qqT6c--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-yule-logs.jpg%3Fitok%3DYvS4i_VM&q=75)
+
+（图：Fullerton Hotels）
+
+今年新登场的香草杏仁黄梨树桐蛋糕（$88），以蜂蜜海绵蛋糕搭配黄梨果酱、烤杏仁奶油及本地香草，让经典圣诞甜点散发热带水果香气。
+
+喜欢茶香的食客，可选择同样新推出的伯爵茶佛手柑树桐蛋糕（$88），结合柑橘、伯爵茶奶油及黑巧克力，呈现茶香与果香的层次。
+
+想挑战更特别的组合？限量版草莓椰子莳萝蛋糕（$128净价）大胆结合草莓、椰子、莳萝香草与白巧克力，颠覆一般人对圣诞蛋糕的想象。
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--llR4eSCZ--%2Fc_crop%2Ch_877%2Cw_1560%2Cx_0%2Cy_163%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeaway-brunch.jpg%3Fitok%3DT4BtT0Mh&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Dr_CgRE0--%2Fc_crop%2Ch_1311%2Cw_2331%2Cx_1%2Cy_122%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-earl-grey-bergamot.jpg%3Fitok%3Doqbm_Nqf&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aMeuKDAp--%2Fc_crop%2Ch_1499%2Cw_2665%2Cx_1%2Cy_140%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-fruitcake.jpg%3Fitok%3DU_XATBDm&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--h23Sbqpd--%2Fc_crop%2Ch_1407%2Cw_2503%2Cx_1%2Cy_80%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-panettone.jpg%3Fitok%3DeFKEqnH5&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lLAb_gRc--%2Fc_crop%2Ch_1509%2Cw_2684%2Cx_0%2Cy_141%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-strawberry-coconut-dill.jpg%3Fitok%3DOSRhbnpS&q=75)
+
+居家节庆早午餐套餐（Festive Brunch at Home，$558）徇众要求下回归，从海鲜鸡尾酒拼盘、香料芥末烤牛肉、慢烤火鸡胸肉到全新香草杏仁黄梨树桐蛋糕一应俱全，适合4至6人享用，让一家大小在家也能轻松享用丰盛圣诞大餐。
+
+圣诞大餐不只有火鸡和火腿，到酒店用餐选择更丰盛。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1GruRu8Y--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-buffet.jpg%3Fitok%3DhVV6e4JP&q=75)
+
+Town佳节自助餐美味（图：Fullerton Hotels）
+
+富丽敦酒店Town Restaurant于12月24日及25日推出圣诞晚餐自助餐，除了阿拉斯加帝王蟹、波士顿龙虾、雪蟹脚及烤牛肋排，也能吃到新加坡辣椒螃蟹配馒头、虾酱鸡和烧腊。
+
+喜欢叻沙的食客，还能自行搭配龙虾、螯虾等海鲜，为熟悉的本地美食增添节日气派。晚餐成人每位$198++，6至11岁儿童$118++。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZzfwbD9N--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-jade-xmas-big-brunch.jpg%3Fitok%3DyHouh_jT&q=75)
+
+Christmas Day Big Brunch（图：Fullerton Hotels）
+
+一家大小口味不同？圣诞节当天的Christmas Day Big Brunch集合Town Restaurant、中餐馆Jade及The North Courtyard的美食，除了烤火鸡、海鲜和牛肋排，还有北京烤鸭、蜜汁伊比利亚猪肉叉烧，以及以海胆、蟹肉和鱼子酱点缀的印度脆球。
+
+甜品区则化身圣诞甜点天地，除了树桐蛋糕、意大利圣诞面包，也有娘惹糕和榴梿甜品。
+
+现场将有音乐表演、儿童游戏室，以及圣诞老人和圣诞女郎现身，让小朋友也能感受节日气氛。成人每位$288++，儿童$138++。
+
+想换个环境过节，能欣赏滨海湾美景的富丽敦海湾酒店La Brasserie今年新增圣诞晚餐自助餐。
+
+丰盛美味包括波士顿龙虾、扇贝、传统烤火鸡及慢烤澳洲安格斯牛肋排，甜点也藏着惊喜。现场制作的Snow Kiss，以酸奶蛋白霜搭配芒果凝胶、覆盆子奶油及柠檬巧克力雪花，在炎热的新加坡，也能用味蕾感受一场“白色圣诞”。
+
+12月24日及25日晚餐供应，成人每位$138++，儿童$69++。
+
+节庆外带美食可通过富丽敦酒店的 线上商店 订购，或亲临新加坡富丽敦酒店大堂的The Fullerton Cake Boutique选购。
+
+外带美食须在12月22日前订购，并预留至少三个工作日处理订单。取货及送货日期为11月20日至12月27日。本地外送为每个地点$50（净价），单笔消费满$500可享一次免费外送服务。
+
+若想在酒店享用圣诞自助餐、早午餐或节庆套餐，可通过富丽敦酒店的 餐饮网站 提前订位。询问详情可拨(65) 6877 8943或电邮fullertonshop@fullertonhotels.com。
+
+![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PTF_0XDG--%2Fc_crop%2Ch_962%2Cw_1711%2Cx_1%2Cy_195%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
+
+![谁舍得吃下去？Cedric Grolet圣诞限定甜点美得像艺术品！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--__6DszPc--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_cedric-grolet-5.jpg%3Fitok%3DCjmjdp43&q=75)
+
+![福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WXPSrWTe--%2Fc_crop%2Ch_1125%2Cw_1999%2Cx_1%2Cy_75%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75)
+
+![圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--G6s2zm8f--%2Fc_crop%2Ch_898%2Cw_1597%2Cx_1%2Cy_76%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_tablescape-festive-celebration-set.jpg%3Fitok%3DHGS5R_k_&q=75)
+
+![Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oXY4jHLv--%2Fc_crop%2Ch_866%2Cw_1541%2Cx_1%2Cy_348%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75)
+
+![圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gJPZcaGA--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://www.8world.com/food/christmas-dining-and-takeaway-delights-at-the-fullerton-hotels-3356776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾

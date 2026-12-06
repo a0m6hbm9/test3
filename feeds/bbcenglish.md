@@ -8,16 +8,6 @@ The execution, the first carried out by the US military since 1961, had been the
 
 
 ---
-## BBC speaks to journalist who witnessed Fort Hood firing squad execution
-
-*2026-12-06*
-
-Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.
-
-> 原文出處：[BBC speaks to journalist who witnessed Fort Hood firing squad execution](https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch
 
 *2026-12-06*
@@ -28,13 +18,13 @@ The Conservative leader is calling for ministers to "go back to the drawing boar
 
 
 ---
-## Chaos and confusion at the Man United game that almost didn't happen
+## Crowds gather on Bondi Beach to mark anniversary of mass shooting
 
-*2026-12-05*
+*2026-12-06*
 
-Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.
+Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.
 
-> 原文出處：[Chaos and confusion at the Man United game that almost didn't happen](https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Crowds gather on Bondi Beach to mark anniversary of mass shooting](https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -45,6 +35,16 @@ Manchester United's players were stuck on buses for three-and-a-half hours durin
 Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention
 
 > 原文出處：[Two British men freed after 18 years in Dubai prison](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## I let an AI agent organise my life and it became weirdly protective of me
+
+*2026-12-06*
+
+Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.
+
+> 原文出處：[I let an AI agent organise my life and it became weirdly protective of me](https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -68,13 +68,13 @@ They have chosen a photograph taken during Trooping the Colour, with Charles and
 
 
 ---
-## I let an AI agent organise my life and it became weirdly protective of me
+## Why 'housefishing' is making it harder for renters in New York to find a home
 
 *2026-12-06*
 
-Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.
+BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.
 
-> 原文出處：[I let an AI agent organise my life and it became weirdly protective of me](https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why 'housefishing' is making it harder for renters in New York to find a home](https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,6 +98,16 @@ Big Tech allied itself with Trump's Republicans. Soon, the Democrats will contro
 
 
 ---
+## Reading between the lines - how the words of 2026 were picked and what they tell us
+
+*2026-12-06*
+
+Choosing the word of the year is "something you’re always thinking about", says an editor from Oxford English Dictionary.
+
+> 原文出處：[Reading between the lines - how the words of 2026 were picked and what they tell us](https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## The battle to boost children's speaking skills in the age of screens
 
 *2026-12-06*
@@ -108,33 +118,13 @@ The government says oracy should be the foundation of every lesson in English sc
 
 
 ---
-## Why 'housefishing' is making it harder for renters in New York to find a home
+## BBC speaks to journalist who witnessed Fort Hood firing squad execution
 
 *2026-12-06*
 
-BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.
+Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.
 
-> 原文出處：[Why 'housefishing' is making it harder for renters in New York to find a home](https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: What we know about attack on Pakistan mine
-
-*2026-12-05*
-
-Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
-
-> 原文出處：[Watch: What we know about attack on Pakistan mine](https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## After the Burnham bounce, is this week the government's first wobble?
-
-*2026-12-05*
-
-After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg
-
-> 原文出處：[After the Burnham bounce, is this week the government's first wobble?](https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[BBC speaks to journalist who witnessed Fort Hood firing squad execution](https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -148,6 +138,16 @@ Several of the papers look at a police investigation into “apparent inconsiste
 
 
 ---
+## Chaos and confusion at the Man United game that almost didn't happen
+
+*2026-12-05*
+
+Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.
+
+> 原文出處：[Chaos and confusion at the Man United game that almost didn't happen](https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Surfer dies in shark attack in eastern Australia
 
 *2026-12-06*
@@ -155,16 +155,6 @@ Several of the papers look at a police investigation into “apparent inconsiste
 Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.
 
 > 原文出處：[Surfer dies in shark attack in eastern Australia](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## The Disney star who turned Eurovision setback into pop success
-
-*2026-12-06*
-
-The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.
-
-> 原文出處：[The Disney star who turned Eurovision setback into pop success](https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,6 +168,16 @@ From putting money aside to making budgeting easier, there are plenty of reasons
 
 
 ---
+## The Disney star who turned Eurovision setback into pop success
+
+*2026-12-06*
+
+The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.
+
+> 原文出處：[The Disney star who turned Eurovision setback into pop success](https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Five celestial events to look out for this winter
 
 *2026-12-06*
@@ -188,33 +188,23 @@ Meteor showers, supermoons and a comet are amongst the celestial events to look 
 
 
 ---
-## Couple must remove extensions they added to stone cottage in national park
+## What you eat could be making your hangovers worse - four meal swaps to try instead
 
-*2026-11-30*
+*2026-12-04*
 
-Ian and Nia Baylis built multiple extensions, plus a balcony and terrace, at their Snowdonia cottage.
+Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night
 
-> 原文出處：[Couple must remove extensions they added to stone cottage in national park](https://www.bbc.co.uk/news/articles/c9zr56dnm2rjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Chinese cuisine gains Unesco cultural heritage status
-
-*2026-12-02*
-
-Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.
-
-> 原文出處：[Chinese cuisine gains Unesco cultural heritage status](https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[What you eat could be making your hangovers worse - four meal swaps to try instead](https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## 'Extraordinary' bond between girl and pony inspires book
+## Watch: World's largest wildlife crossing opens in California
 
-*2026-12-02*
+*2026-12-03*
 
-The bond between Jessica, who has Down's Syndrome, and her pony Raven is celebrated in an illustrated book.
+The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.
 
-> 原文出處：['Extraordinary' bond between girl and pony inspires book](https://www.bbc.co.uk/news/articles/ck3rgpg0de7zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: World's largest wildlife crossing opens in California](https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -225,6 +215,16 @@ The bond between Jessica, who has Down's Syndrome, and her pony Raven is celebra
 Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.
 
 > 原文出處：[Got the winter itch? Here's why - and how to treat it](https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Chinese cuisine gains Unesco cultural heritage status
+
+*2026-12-02*
+
+Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.
+
+> 原文出處：[Chinese cuisine gains Unesco cultural heritage status](https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -258,13 +258,23 @@ A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winn
 
 
 ---
-## Chaos, confusion and a game that nearly didn't happen
+## Why Euro 2028 draw is so complicated - and what it means for the co-hosts
 
-*2026-12-05*
+*2026-12-06*
 
-Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.
+The Euro 2028 qualifying draw takes place on Sunday - and it promises to one of the most complicated there has ever been.
 
-> 原文出處：[Chaos, confusion and a game that nearly didn't happen](https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why Euro 2028 draw is so complicated - and what it means for the co-hosts](https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Tongue ruled out of South Africa tour
+
+*2026-12-06*
+
+England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.
+
+> 原文出處：[Tongue ruled out of South Africa tour](https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -278,16 +288,6 @@ England's spot at the 2027 Women's World Cup is secure but how has manager Sarin
 
 
 ---
-## The lowest-quality title race in years? Man City and Co stumble again
-
-*2026-12-05*
-
-Brentford 1-1 Man City: Premier League title chasing pack continue to falter
-
-> 原文出處：[The lowest-quality title race in years? Man City and Co stumble again](https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole
 
 *2026-12-05*
@@ -298,20 +298,20 @@ Lewis Hamilton says he is "ecstatic" to see Isack Hadjar take his first pole pos
 
 
 ---
-## Niemann wins Australian Open as McIlroy struggles
+## Australia prepared for boos and Bancroft misses out
 
 *2026-12-06*
 
-Joaquin Niemann wins a play-off to claim his second Australian Open title as Rory McIlroy's unlikely challenge fades with a 73.
+Travis Head says the Australia team are "prepared" for a hostile reception from their own fans in the Test series against New Zealand as fellow batter Cameron Bancroft misses out on a place in the squad.
 
-> 原文出處：[Niemann wins Australian Open as McIlroy struggles](https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Australia prepared for boos and Bancroft misses out](https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## How Republic of Ireland went from 'getting it wrong' to World Cup
+## Chaos, confusion and a game that nearly didn't happen
 
-*2026-12-06*
+*2026-12-05*
 
-Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.
+Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.
 
-> 原文出處：[How Republic of Ireland went from 'getting it wrong' to World Cup](https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Chaos, confusion and a game that nearly didn't happen](https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
