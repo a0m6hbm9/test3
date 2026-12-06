@@ -1,11 +1,3 @@
-# SBS Cantonese（澳洲特別廣播服務粵語頻道）
-
-- 官方網站：https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese
-- 授權條款：版權屬澳洲特別廣播服務公司（SBS）及公眾
-- 轉載條件：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS Cantonese 並附原文連結。
-- 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 16:20 UTC
-
 ## 芝士控必試！香濃素菜焗通心粉
 
 *2026-12-06*

@@ -1,11 +1,3 @@
-# SBS 中文（澳洲特別廣播服務）
-
-- 官方網站：https://www.sbs.com.au/language/chinese/zh-hant
-- 授權條款：版權屬澳洲特別廣播服務公司（SBS）及公眾
-- 轉載條件：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。
-- 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 01:00 UTC
-
 ## 巴基斯坦銅金礦遇襲 兩澳洲人質一死一生還
 
 *2026-12-06*

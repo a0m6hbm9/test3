@@ -1,11 +1,3 @@
-# 自由亞洲電台普通話 RFA Mandarin
-
-- 官方網站：https://www.rfa.org/mandarin/
-- 授權條款：歡迎重用 RFA 原創文字內容及公眾
-- 轉載條件：RFA 條款：歡迎重用原創文字，但嚴禁音訊、影片及圖片，因此本轉載只含文字；須附 RFA 指定致謝字句、原文網址，並保留文中所有超連結。
-- 公帑資助聲明：RFA 由美國國會撥款（USAGM）資助，屬非營利私營媒體；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 05:50 UTC
-
 ## 日本女大学生遭推落轨　中国留学生：理解日人愤怒，应严惩凶手
 
 *2026-12-03*
