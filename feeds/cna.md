@@ -4,8 +4,42 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA） and the public
 - 轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 09:56 UTC
+- 最新文章時間：2026-12-06 10:15 UTC
 
+## 有效票袋掉新北市街頭　大安區公所：未裝過任何選舉票備用袋 | 地方 | 中央社 CNA
+
+*2026-12-06*
+
+![民進黨新北市議員李宇翔5日在臉書發文指出，民眾反映在林口區人行道發現台北市「里長選舉有效票袋」。（圖取自facebook.com/eliotyliii）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F688x795_wmkn_060022322349_0.jpg&q=75)
+
+（中央社記者 楊淑閔 台北6日電）民進黨新北市議員李宇翔指接獲民眾反映北市大安區投票所的有效票袋掉在新北市林口區街頭。大安區公所今天表示，此為備用袋，未實際使用，應統一收回區公所銷毀，將釐清原因。
+
+台北市大安區公所今天透過新聞稿指出，有關大安區備用有效票袋出現於人行道，此票袋是這次九合一選舉預先準備的備用票袋，「並未實際使用，亦未曾裝存任何選舉票，與投開票作業完成後依規定包封之有效票袋有別」。
+
+大安區公所說，投票所為因應各投開票所實際作業需求，於選前備妥相關選務物資及備用品，以利各項選務工作順利進行。未使用之票袋應於選務工作結束後統一收回區公所，並予以銷毀。至於此次備用有效票袋出現於人行道，將進一步釐清原因。
+
+大安區公所並說，其投票所將全面檢視選務物資自配發、使用、回收至銷毀等各階段作業流程，強化物資清點、回收及管理機制，並於日後辦理選務工作人員講習時，加強相關作業規範的宣導及教育訓練，督促工作人員確實依規定辦理，避免類似情形再次發生，同時重視並感謝民眾對選務工作的關心與監督。（編輯：張銘坤）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[有效票袋掉新北市街頭　大安區公所：未裝過任何選舉票備用袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060022.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
 ## 北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA
 
 *2026-12-05*
@@ -276,29 +310,21 @@
 
 
 ---
-## 民團揭九合一選戰境外資訊操作　AI政治短影音引關注 | 政治 | 中央社 CNA
+## 旅遊補助經費使用率達73％　花蓮宜蘭台東最熱門 | 生活 | 中央社 CNA
 
-*2026-12-04*
+*2026-12-06*
 
-![數位素養實驗室調查主任馬麗昕（右）4日指出，AI影片在2026年的影響規模擴大，且從線上轉入實際政治場域。中央社記者吳書緯攝 115年12月4日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1350x900_wmky_0_C20261204000061.jpg&q=75)
+（中央社記者 余曉涵 台北6日電）根據觀光署統計，截至11月底，國旅補助平日住房部分的經費使用率達73％，又以花蓮縣、宜蘭縣、台東縣、台中市、屏東縣等地區使用情形較為踴躍。
 
-（中央社記者 吳書緯 台北4日電）台灣民主實驗室等組織今天召開記者會，揭露2026年九合一選舉的境外資訊操作情況。FactLink數位素養實驗室指出，AI影片已經重塑政治傳播的生態，混淆真實與虛構，當AI影片扭曲政治現實時，社會應思考AI政治短影音可能造成的危害。
+交通部觀光署推出「觀光雙輪驅動方案」，其中「平日住宿獎助」部分，鼓勵民眾平日出遊，住宿折抵最高新台幣2000元，時間延長至今年底。
 
-台灣民主實驗室、FactLink數位素養實驗室、沃草等組織今天召開「2026台灣選舉境外資訊操作影響分析初步成果」記者會，說明九合一選舉期間，從Threads假帳號、AI短影音與政治粉專的一系列境外資訊操作手法分析。
+根據交通部觀光署最新統計，截至11月30日，已有超過348萬人登錄參與，全台累計折抵房間數達117.4萬間，使用經費執行率達73％，全國第2晚使用率達54％，顯示活動已逐步發揮引導旅客平日出遊、安排3天2夜深度旅遊的政策效益。
 
-針對社群平台觀測重點，台灣民主實驗室執行長吳銘軒表示，研究調查範圍為境外帳號的政治宣傳、陰謀論，境外協同性造假，跟境外有關的操作者。至於國內政黨的網軍和攻防、國內團體替候選人宣傳、個人帳號的支持和轉發等，都不在觀測範圍內；觀測期間為8月31日至12月12日。
+若以各縣市的使用狀況來看，觀光署表示，目前以花蓮縣、宜蘭縣、台東縣、台中市、屏東縣等地區使用情形較為踴躍。
 
-台灣民主實驗室情資分析組長Jerry表示，AI假帳號湧入社群平台Threads，例如243個假冒台灣民眾的不實帳號以AI大量發文，可取得數據的100個帳號累積逾2520萬次觀看，所發布的內容大部分是反對民進黨與支持國民黨的訊息。
+觀光署指出，民眾使用國旅補助情形持續成長，依照目前經費執行情形，預估至年底相關獎助經費可望全數用罄。
 
-台灣民主實驗室指出，另外也發現假新聞網站，以14位真實台灣教授之名，刊登促統專欄，聯繫上的3位教授的否認撰寫，而其姊妹網站與假新聞網站同天註冊，共用會員系統，多數文章從北京的IP位置發出。
-
-台灣民主實驗室認為，AI讓操作者能大量產出每則都不一樣的內容，取代過去容易辨識的複製貼上，部分內容更打入主流媒體與政治人物的實際內容。
-
-FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾宣傳）是牛津大學選出的今年度代表詞彙，現在AI影片已經重塑政治傳播的生態，混淆虛構與真實，分析8月1日至11月28日，158個創作與傳播AI政治短影音的臉書Reels帳號分析，發現高度內容協同，累積6.75億次觀看，部分帳號甚至有境外管理者，且部分帳號甚至在中國十一長假期間停止更新。
-
-馬麗昕提及，AI影片的傳播規模、影響範圍均較2025年大罷免期間擴大，也進入實際的政治場域，也有政治人物仿效AI影片的服飾或造型，顯示AI迷因已從線上社群走入實際政治場域，政治人物也清楚選民會觀看哪些AI影片。（編輯：翟思嘉）1151204
-
-![台灣民主實驗室執行長吳銘軒4日於「2026台灣選舉境外資訊操作影響分析初步成果」記者會發言。中央社記者吳書緯攝 115年12月4日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1350x900_wmky_0_C20261204000060.jpg&q=75)
+觀光署表示，後續將持續掌握民眾使用及經費執行情形，並提醒旅客訂房前務必向旅宿業者或合作訂房平台確認是否適用獎助及適用條件。（編輯：張國政）1151206
 
 ---
 
@@ -316,7 +342,85 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[民團揭九合一選戰境外資訊操作　AI政治短影音引關注 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612040156.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[旅遊補助經費使用率達73％　花蓮宜蘭台東最熱門 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612060024.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 中市府優化號誌 降低台74線松竹交流道回堵風險 | 地方 | 中央社 CNA
+
+*2026-12-06*
+
+![台中市交通局優化台74線松竹交流道周邊號誌運作，提升匝道及平面道路通行效率。（中市府提供）中央社記者趙麗妍傳真 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x900_wmkn_0_C20261206000005.jpg&q=75)
+
+（中央社記者 趙麗妍 台中6日電）台中市交通局針對環中東路與松竹路、軍福十六路兩處路口，分別採取號誌輪放及尖峰時段禁止左轉，其中出口匝道方向綠燈增加5秒，有效區分環中東路平面車流，降低回堵至台74線風險。
+
+台中市交通局今天發布新聞稿，交通局長葉昭甫表示，為改善台74線松竹交流道車流，近期取消環中東路與松竹路口原有的環中東路左轉保護時相，改採「輪放運作」模式，並同步取消環中東路往北方向左轉專用車道，使兩車道均可供直行車輛使用。
+
+因應上午尖峰時段各方向往台74線入口匝道的車流需求，透過號誌與車道配置調整，有效區分準備上台74線及直行環中東路的車流。
+
+葉昭甫指出，環中東路與松竹路口上、下午尖峰時段車流方向差異大，改採輪放運作後，交通局可依不同時段上、下匝道的實際流量，彈性調整綠燈秒數，使號誌運作更貼合車流轉向需求。此外，考量環中東路與軍福十六路口尖峰時段下匝道車流龐大，易造成回堵，在該路口實施「尖峰時段出口匝道禁止左轉」管制。
+
+交通局透過車流數據分析，實施禁止左轉管制，使匝道車流與環中東路往南方向的平面車流可同時通行，減少路口車流交織衝突，並增加匝道方向綠燈秒數5秒，提升出口匝道疏解效率，防止車流回堵至台74線主線。（編輯：張銘坤）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中市府優化號誌 降低台74線松竹交流道回堵風險 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060023.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 數發部訂定網路爬蟲治理參考原則　拚明年上半年公布 | 產經 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社記者 趙敏雅 台北6日電）人工智慧（AI）模型訓練需要大量資料，部分透過網路爬蟲取得，衍生侵權爭議。數發部研擬「網路爬蟲治理參考文件」，規劃以3層檢核法協助內容業者釐清資料類型、是否開放爬取，以及是否同意被用於訓練AI，目前已有2家電子書業者試用。數發部將持續蒐集意見，目標明年上半年公布。
+
+數發部表示，用爬蟲抓網路資料相當普遍，近期引發討論，主因為資料被抓取用於AI訓練後，AI產出的內容可能取代原本作品，影響原創內容的市場及流量。因此，數發部推動「網路爬蟲治理參考文件」，希望解決網站「技術上讓人抓、條款上卻不准用」的落差，避免發生侵權爭議。
+
+數發部數位策略司司長蔡壽洤指出，robots.txt就像網站貼在門口的公告，告訴爬蟲哪裡可以進、哪裡不能進，但不具上鎖功能；網站即使沒有阻擋爬蟲，也不代表同意資料用於AI訓練；是否可用於AI訓練，仍須視服務條款而定。
+
+蔡壽洤舉例，AI業者大量抓取網站資料，通常只查看robots.txt，未必詳閱服務條款；若robots.txt寫得較寬鬆，服務條款則寫得較嚴，便可能產生爭議。數發部協助內容業者讓技術設定與條款內容一致，也使AI業者有明確規則可循。
+
+蔡壽洤表示，內容業者可透過「網路爬蟲治理參考文件」，掌握網站設定及管理網路爬蟲的方式，AI業者可了解從抓取資料到使用資料，各階段應遵循的原則。文件也將提供服務條款範例、robots.txt設定方法、常見網路爬蟲清單及實際情境案例，供業者參考。
+
+蔡壽洤說明，在內容業者端，規劃以3層檢核法協助業者釐清網站內容的管理。第1層是確認資料類型，如有著作權的內容，未經授權就拿去訓練AI，侵權風險較高；個人資料原則上不開放有系統、大量抓取，且不能只靠robots.txt保護，須搭配其他防護措施。第2層為決定是否開放爬取，第3層是確認是否同意被用於訓練AI。
+
+蔡壽洤指出，9月起有2家電子書業者試用參考文件，發現原有服務條款只管已註冊或登入的會員，對未登入的訪客或網路爬蟲幾乎沒有約束力，且多數條款僅禁止傳統的複製與改作，未明確規範AI模型訓練、微調等用途。此外，條款內容與robots.txt設定也有不一致的情況。
+
+他說，在3層檢核法下，電子書業者已修改服務條款，只要使用網站就適用條款，讓未註冊者也受到規範；同時條款網址也寫在robots.txt的註記及網站頁尾，讓爬蟲與使用者都能找到。業者也載明網站保留內容的權利，若要將內容用於商業用途，須洽談授權；並明確列出禁止事項，如禁止將內容用於訓練AI模型、微調模型，或讓AI回答問題時即時抓取使用等。
+
+至於AI業者的態度，蔡壽洤表示，包括國際大型業者在內，都認為有明確規範可依循是好事。數發部已舉行網路爬蟲治理利害關係人政策溝通會議，並陸續與台灣電子書協會、台北市雜誌商業同業公會等討論，除電子書業者外，也希望新聞業等不同類型的內容業者參與試行，持續蒐集意見，預計明年上半年公布「網路爬蟲治理參考文件」。（編輯：張良知）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[數發部訂定網路爬蟲治理參考原則　拚明年上半年公布 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060021.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -373,48 +477,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[英情報首長：俄軍陣亡逾60萬人　AI助長假訊息 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060020.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 數發部訂定網路爬蟲治理參考原則　拚明年上半年公布 | 產經 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社記者 趙敏雅 台北6日電）人工智慧（AI）模型訓練需要大量資料，部分透過網路爬蟲取得，衍生侵權爭議。數發部研擬「網路爬蟲治理參考文件」，規劃以3層檢核法協助內容業者釐清資料類型、是否開放爬取，以及是否同意被用於訓練AI，目前已有2家電子書業者試用。數發部將持續蒐集意見，目標明年上半年公布。
-
-數發部表示，用爬蟲抓網路資料相當普遍，近期引發討論，主因為資料被抓取用於AI訓練後，AI產出的內容可能取代原本作品，影響原創內容的市場及流量。因此，數發部推動「網路爬蟲治理參考文件」，希望解決網站「技術上讓人抓、條款上卻不准用」的落差，避免發生侵權爭議。
-
-數發部數位策略司司長蔡壽洤指出，robots.txt就像網站貼在門口的公告，告訴爬蟲哪裡可以進、哪裡不能進，但不具上鎖功能；網站即使沒有阻擋爬蟲，也不代表同意資料用於AI訓練；是否可用於AI訓練，仍須視服務條款而定。
-
-蔡壽洤舉例，AI業者大量抓取網站資料，通常只查看robots.txt，未必詳閱服務條款；若robots.txt寫得較寬鬆，服務條款則寫得較嚴，便可能產生爭議。數發部協助內容業者讓技術設定與條款內容一致，也使AI業者有明確規則可循。
-
-蔡壽洤表示，內容業者可透過「網路爬蟲治理參考文件」，掌握網站設定及管理網路爬蟲的方式，AI業者可了解從抓取資料到使用資料，各階段應遵循的原則。文件也將提供服務條款範例、robots.txt設定方法、常見網路爬蟲清單及實際情境案例，供業者參考。
-
-蔡壽洤說明，在內容業者端，規劃以3層檢核法協助業者釐清網站內容的管理。第1層是確認資料類型，如有著作權的內容，未經授權就拿去訓練AI，侵權風險較高；個人資料原則上不開放有系統、大量抓取，且不能只靠robots.txt保護，須搭配其他防護措施。第2層為決定是否開放爬取，第3層是確認是否同意被用於訓練AI。
-
-蔡壽洤指出，9月起有2家電子書業者試用參考文件，發現原有服務條款只管已註冊或登入的會員，對未登入的訪客或網路爬蟲幾乎沒有約束力，且多數條款僅禁止傳統的複製與改作，未明確規範AI模型訓練、微調等用途。此外，條款內容與robots.txt設定也有不一致的情況。
-
-他說，在3層檢核法下，電子書業者已修改服務條款，只要使用網站就適用條款，讓未註冊者也受到規範；同時條款網址也寫在robots.txt的註記及網站頁尾，讓爬蟲與使用者都能找到。業者也載明網站保留內容的權利，若要將內容用於商業用途，須洽談授權；並明確列出禁止事項，如禁止將內容用於訓練AI模型、微調模型，或讓AI回答問題時即時抓取使用等。
-
-至於AI業者的態度，蔡壽洤表示，包括國際大型業者在內，都認為有明確規範可依循是好事。數發部已舉行網路爬蟲治理利害關係人政策溝通會議，並陸續與台灣電子書協會、台北市雜誌商業同業公會等討論，除電子書業者外，也希望新聞業等不同類型的內容業者參與試行，持續蒐集意見，預計明年上半年公布「網路爬蟲治理參考文件」。（編輯：張良知）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[數發部訂定網路爬蟲治理參考原則　拚明年上半年公布 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060021.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -576,48 +638,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 
 ---
-## 結束流亡返委內瑞拉朝聖　馬查多車隊遭親政府抗議者擲石攻擊 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-![委內瑞拉反對派領袖馬查多（前中）5日出席活動。（路透社)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x800_wmkn_441364204788_0.jpg&q=75)
-
-（中央社瓜納雷5日綜合外電報導）工會表示，委內瑞拉反對派領袖馬查多（Maria Corina Machado）今天率領數百人參加一場帶有濃厚政治意味的宗教朝聖活動時，車隊遭到支持政府人士投擲石塊攻擊。
-
-法新社報導，委內瑞拉全國新聞工作者工會在社群平台X發文表示，當地稱為「查維斯派人士」（Chavista）的親政府抗議群眾，鎖定車隊中的國內外記者攻擊，並破壞他們的車輛，所幸無人受傷。
-
-諾貝爾和平獎得主馬查多在流亡10個月後返回委內瑞拉，當時正前往位於首都卡拉卡斯（Caracas）西南方約400公里處瓜納雷（Guanare）的科羅莫托聖母國家朝聖大教堂（Basilica of the National Shrine of Our Lady of Coromoto），該聖母是委內瑞拉的主保聖人。
-
-約400名抗議群眾聚集在朝聖大教堂旁的公園。彌撒期間，數十名查維斯派人士背對祭壇站立，以挑釁姿態面對擠滿會場的反對派支持者。
-
-曾代表反對派參選總統的龔薩雷茲（Edmundo Gonzalez Urrutia）也在人群中。他流亡兩年後，於3日返回委內瑞拉。
-
-馬查多支持者許多人身穿白衣，在教堂外與一群抗議者對峙，高喊：「我是自願來的，沒有人付錢給我。」
-
-他們也高喊：「這個政府已經垮台，注定要垮台！打倒貪腐！」
-
-馬查多今天稍晚在X發文表示，瓜納雷發生的事件展現出「一個正在消逝的犯罪政權，以及一個正在崛起的新共和國」。（編譯： 陳昱婷 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[結束流亡返委內瑞拉朝聖　馬查多車隊遭親政府抗議者擲石攻擊 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060016.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
 ## 7艘共艦1艘公務船擾台　國軍嚴密監控 | 政治 | 中央社 CNA
 
 *2026-12-06*
@@ -643,52 +663,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[7艘共艦1艘公務船擾台　國軍嚴密監控 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060015.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 玉山塔塔加台灣獼猴成群　偷襲搶遊客食物、垃圾 | 生活 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社記者 蕭博陽 南投縣6日電）玉山塔塔加地區台灣獼猴成群，看見人類或車輛便慢慢靠近，伺機搶奪遊客食物或整包垃圾，玉管處提醒小心猴群搶食、緊閉車門窗、垃圾帶下山，若被猴子行搶請以自身安全為主。
-
-![玉山塔塔加地區台灣獼猴成群，看見人類或車輛便慢慢靠近，伺機搶奪遊客食物或整包垃圾（圖）。中央社記者蕭博陽南投縣攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1344x900_wmky_0_C20261206000001.jpg&q=55)
-
-海拔約2610公尺玉山國家公園塔塔加地區有豐富野生動植物生態，玉山國家公園管理處長期宣導勿餵食野生動物，不過當地台灣獼猴疑由等待餵食「進化」為主動搶奪，猴群看見山友或車輛接近，便在旁伺機而動，等待強搶遊客食物，甚至搶整包塑膠袋想翻找食物。
-
-中央社記者現場觀察，有遊客打開後車廂，猴子立即從後「偷襲」鑽入，搶奪一包牠認為裝有食物的塑膠袋，得手後便在附近翻找，發現都是垃圾後，叼著泡麵碗爬上樹舔幾口便丟下山坡；這名遊客想取回整袋垃圾，猴子還作勢威嚇，只能等待留下滿地垃圾才能收拾。
-
-還有山友一下車，瓶裝水、一條餅乾棒暫放石墩，猝不及防就遭猴子咬走餅乾棒，他無奈向同伴說「我被猴子搶了，要去報案」；這名山友開後車廂整理登山背包時，另有猴子慢慢靠近，甚至立起上半身，彷彿探看「有什麼好東西」，山友只好頻頻回頭，提防再被搶。
-
-搭載登山者的遊覽車司機熄火、關起車門在車內吃便當，他表示，知道此處猴群很凶、會搶食物，所以關著車門吃便當，畢竟猴子是野生動物，若讓猴群養成吃人類食物的習慣也不好，會使猴群失去原始進食習性，且他曾在別處遇過猴子闖入車內，整車翻得亂七八糟。
-
-玉管處除設旗幟提醒遊客禁止餵食野生動物、垃圾廚餘帶下山等，也廣播提醒在停車場務必關好車窗、車門，垃圾袋勿放車外，以免被獼猴搶奪，除影響獼猴自然習性，也造成環境髒亂，甚至有動物疾病傳染風險。
-
-玉管處今天接受中央社記者訪問表示，園區野生動物習慣人類活動，對某些聲音較敏感，如車輛靠近、塑膠袋摩擦、打開背包等，猴子會覺得「裡面有食物」，遊客出現時，就坐在護欄等處，查看有無食物，遊客一開車門或車窗沒關，猴子就會想辦法進入。
-
-至於猴群是否由等待遊客餵食「進化」為主動出擊搶食，玉管處表示，應該也有可能，但未經正式調查研究，不過猴子模仿能力本來就非常厲害，猴子可能幼時看到父母「獲得食物來源的方式」，就可能慢慢模仿，因此，管理處也有宣導小心猴群可能搶食。
-
-塔塔加地區廁所有垃圾桶方便遊客丟棄衛生紙，但卻有遊客丟棄香蕉皮、飲料利樂包、便利商店飯糰塑膠包裝等垃圾，吸引猴子翻找後丟滿地。玉管處表示，目前還是會在廁所放垃圾桶，但請遊客將垃圾帶下山。
-
-遊客想取回被猴子搶走的食物或垃圾，可能面臨猴子威嚇。玉管處表示，請遊客以自身安全為主，等猴子離開再做下一步動作，不要用登山杖之類物品趕走猴子，若遇上4、5隻猴子成群，民眾恐難以對抗。（編輯：張銘坤）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[玉山塔塔加台灣獼猴成群　偷襲搶遊客食物、垃圾 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612060014.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -959,6 +933,48 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[國際玩具槍展台北登場　民眾體驗T112步槍射擊模擬器 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050146.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 結束流亡返委內瑞拉朝聖　馬查多車隊遭親政府抗議者擲石攻擊 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+![委內瑞拉反對派領袖馬查多（前中）5日出席活動。（路透社)](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x800_wmkn_441364204788_0.jpg&q=75)
+
+（中央社瓜納雷5日綜合外電報導）工會表示，委內瑞拉反對派領袖馬查多（Maria Corina Machado）今天率領數百人參加一場帶有濃厚政治意味的宗教朝聖活動時，車隊遭到支持政府人士投擲石塊攻擊。
+
+法新社報導，委內瑞拉全國新聞工作者工會在社群平台X發文表示，當地稱為「查維斯派人士」（Chavista）的親政府抗議群眾，鎖定車隊中的國內外記者攻擊，並破壞他們的車輛，所幸無人受傷。
+
+諾貝爾和平獎得主馬查多在流亡10個月後返回委內瑞拉，當時正前往位於首都卡拉卡斯（Caracas）西南方約400公里處瓜納雷（Guanare）的科羅莫托聖母國家朝聖大教堂（Basilica of the National Shrine of Our Lady of Coromoto），該聖母是委內瑞拉的主保聖人。
+
+約400名抗議群眾聚集在朝聖大教堂旁的公園。彌撒期間，數十名查維斯派人士背對祭壇站立，以挑釁姿態面對擠滿會場的反對派支持者。
+
+曾代表反對派參選總統的龔薩雷茲（Edmundo Gonzalez Urrutia）也在人群中。他流亡兩年後，於3日返回委內瑞拉。
+
+馬查多支持者許多人身穿白衣，在教堂外與一群抗議者對峙，高喊：「我是自願來的，沒有人付錢給我。」
+
+他們也高喊：「這個政府已經垮台，注定要垮台！打倒貪腐！」
+
+馬查多今天稍晚在X發文表示，瓜納雷發生的事件展現出「一個正在消逝的犯罪政權，以及一個正在崛起的新共和國」。（編譯： 陳昱婷 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[結束流亡返委內瑞拉朝聖　馬查多車隊遭親政府抗議者擲石攻擊 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060016.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -2011,39 +2027,3 @@ MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 科技股領跌美股　比特幣續挫10% | 證券 | 中央社 CNA
-
-*2026-12-05*
-
-（中央社紐約4日綜合外電報導）科技股歷經數週震盪交易後，不確定性進一步升高，今天帶領美股下挫。此外，由於市場憂心人工智慧（AI）威脅加密貨幣賴以運作的加密技術，比特幣（Bitcoin）今天續挫10%。
-
-全球最熱門的加密貨幣比特幣前一個交易日已下跌12%，在當局敦促企業緊急更新資安規範後，今天紐約市場最新報價下挫9.83%報48383.76美元，盤中一度跌至48234美元。
-
-道瓊工業指數終場下跌396.08點，或0.77%，收在50760.79點。
-
-標準普爾500指數下跌108.91點，或1.47%，收在7297.07點。
-
-以科技股為主的那斯達克指數下跌586.24點，或2.37%，收在24186.78點。
-
-費城半導體指數下跌639.810點，或6.40%，收在9362.484點。（編譯： 徐睿承 ）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[科技股領跌美股　比特幣續挫10% | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050011.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
