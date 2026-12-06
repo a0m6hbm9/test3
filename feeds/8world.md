@@ -280,6 +280,30 @@ President Tharman said the SAF's future strength depends on whether Commandants 
 
 
 ---
+## 美军以枪决执行死刑 现场记者：行刑过程非常迅速
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--jC9pAluu--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F0099060e-7ba0-4b6c-8b6b-f2d4cc3cf7a2.png%3Fitok%3DmjLBUryq&q=75)
+
+美国陆军处决2009年胡德堡枪击案凶手尼达尔·哈桑。（图：路透社）
+
+美国陆军12月5日处决2009年胡德堡枪击案凶手尼达尔·哈桑（Nidal Hasan），这是美国军方65年来首次处决军人，也是二战以来美军首次使用枪决方式执行死刑。
+
+路透社报道，亲眼见证美军执行枪决的路透社国家安全首席记者菲尔·斯图尔特（Phil Stewart）形容，整个行刑过程“非常迅速”。
+
+斯图尔特说，媒体代表获准进入现场时，哈桑已经坐在椅子上，身穿紫红色服装，胸前贴着标靶，嘴部被遮住。他没有发表最后遗言。
+
+哈桑在得克萨斯州胡德堡军事基地发动2009年枪击事件，造成13人死亡，是美国军事设施发生过最严重的枪击案。
+
+这次处决是在哈桑向美国最高法院提出的最后上诉失败后执行。
+
+斯图尔特形容，亲眼见证处决是一次非常不真实的经历，但媒体无法看到哈桑被带入现场后的过程，也不清楚行刑后发生的情况。
+
+美国陆军表示，共有约55名枪击案幸存者及受害者家属出席处决仪式。
+
+> 原文出處：[美军以枪决执行死刑 现场记者：行刑过程非常迅速](https://www.8world.com/world/reuters-eyewitness-fort-hood-shooter-hasans-execution-was-very-quick-3361656)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
 ## 特朗普称台积电美国投资增至3650亿美元 公司否认金额增加
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--n7p-NNRs--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-04t205351z_1537915114_rc281paey131_rtrmadp_3_usa-trump.jpg%3Fitok%3DK3y_ijz7&q=75)
@@ -591,36 +615,6 @@ white house press secretary
 梁杰财的家属在他去世后发表声明，表示已决定捐献他的器官，并感谢社会各界在这个艰难时刻给予支持。
 
 > 原文出處：[纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治](https://www.8world.com/world/us-chef-dies-after-subway-attack-3361051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 日本西部和东部接下来几天或出现降和强风
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--G3frO9uq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F29%2F2026-09-29_15h47_35.png%3Fitok%3DdzbTbgHJ&q=75)
-
-日本首都东京市中心连续34天出现降雨。（图：法新社）
-
-日本气象厅警告，受锋面和低气压影响，日本西部和东部接下来几天可能出现强降雨、雷电和强风。
-
-锋面预计在本州岛附近徘徊到8日前后，大气不稳定将持续数天，累计降雨量可能相当可观。
-
-九州北部随后24小时降雨量预计最高150毫米；气象厅促防范山体滑坡、低洼积水和河水上涨。
-
-Heavy rain and strong winds possible in western and eastern Japan in coming days
-
-Japan's Meteorological Agency warned that western and eastern Japan could see heavy rain, thunderstorms and strong winds over the next few days due to a front and a low-pressure system. The front is expected to linger near Honshu until around the 8th, with unstable atmospheric conditions set to continue for several days, and cumulative rainfall could be considerable. Northern Kyushu is forecast to receive up to 150mm of rain over the next 24 hours, and the agency urged people to guard against landslides, flooding in low-lying areas and rising river levels.
-
-日本气象厅警告，受锋面和低气压系统影响，日本西部和东部的大气状况将趋于不稳定，接下来几天可能出现强降雨、雷电和强风天气。
-
-《共同网》报道，气象厅预计一道锋面将持续横跨日本西部到东部，直到明天（6日），而在日本西部山阴地区近海形成的低气压系统，预计将向日本中部的北陆地区移动。
-
-气象厅说，锋面预计将在日本本州岛附近徘徊到星期二（8日）前后。由于大气不稳定状况将持续数天，受影响地区的累计降雨量可能相当可观。
-
-预计截至明天上午6时的24小时内，北陆地区、中国地区和九州北部的降雨量可达80毫米。随后的24小时内，九州北部的降雨量预计最高可达150毫米，中国地区则可达100毫米。受影响的地区包括日本海沿岸、鸟取县（Tottori）和岛根县（Shimane）。
-
-气象厅呼吁民众提高警惕，防范山体滑坡、低洼地区积水和河流水位上涨，尤其是日本海沿岸地区。
-
-> 原文出處：[日本西部和东部接下来几天或出现降和强风](https://www.8world.com/world/japan-weather-3361041)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
