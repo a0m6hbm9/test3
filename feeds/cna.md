@@ -4,7 +4,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA） and the public
 - 轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 08:35 UTC
+- 最新文章時間：2026-12-06 09:12 UTC
 
 ## 北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA
 
@@ -320,6 +320,86 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 
 ---
+## 玉山塔塔加台灣獼猴成群　偷襲搶遊客食物、垃圾 | 生活 | 中央社 CNA
+
+*2026-12-06*
+
+![玉山塔塔加地區台灣獼猴成群，看見人類或車輛便慢慢靠近，伺機搶奪遊客食物或整包垃圾（圖）。中央社記者蕭博陽南投縣攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1344x900_wmky_0_C20261206000001.jpg&q=55)
+
+（中央社記者 蕭博陽 南投縣6日電）玉山塔塔加地區台灣獼猴成群，看見人類或車輛便慢慢靠近，伺機搶奪遊客食物或整包垃圾，玉管處提醒小心猴群搶食、緊閉車門窗、垃圾帶下山，若被猴子行搶請以自身安全為主。
+
+海拔約2610公尺玉山國家公園塔塔加地區有豐富野生動植物生態，玉山國家公園管理處長期宣導勿餵食野生動物，不過當地台灣獼猴疑由等待餵食「進化」為主動搶奪，猴群看見山友或車輛接近，便在旁伺機而動，等待強搶遊客食物，甚至搶整包塑膠袋想翻找食物。
+
+中央社記者現場觀察，有遊客打開後車廂，猴子立即從後「偷襲」鑽入，搶奪一包牠認為裝有食物的塑膠袋，得手後便在附近翻找，發現都是垃圾後，叼著泡麵碗爬上樹舔幾口便丟下山坡；這名遊客想取回整袋垃圾，猴子還作勢威嚇，只能等待留下滿地垃圾才能收拾。
+
+還有山友一下車，瓶裝水、一條餅乾棒暫放石墩，猝不及防就遭猴子咬走餅乾棒，他無奈向同伴說「我被猴子搶了，要去報案」；這名山友開後車廂整理登山背包時，另有猴子慢慢靠近，甚至立起上半身，彷彿探看「有什麼好東西」，山友只好頻頻回頭，提防再被搶。
+
+搭載登山者的遊覽車司機熄火、關起車門在車內吃便當，他表示，知道此處猴群很凶、會搶食物，所以關著車門吃便當，畢竟猴子是野生動物，若讓猴群養成吃人類食物的習慣也不好，會使猴群失去原始進食習性，且他曾在別處遇過猴子闖入車內，整車翻得亂七八糟。
+
+玉管處除設旗幟提醒遊客禁止餵食野生動物、垃圾廚餘帶下山等，也廣播提醒在停車場務必關好車窗、車門，垃圾袋勿放車外，以免被獼猴搶奪，除影響獼猴自然習性，也造成環境髒亂，甚至有動物疾病傳染風險。
+
+玉管處今天接受中央社記者訪問表示，園區野生動物習慣人類活動，對某些聲音較敏感，如車輛靠近、塑膠袋摩擦、打開背包等，猴子會覺得「裡面有食物」，遊客出現時，就坐在護欄等處，查看有無食物，遊客一開車門或車窗沒關，猴子就會想辦法進入。
+
+至於猴群是否由等待遊客餵食「進化」為主動出擊搶食，玉管處表示，應該也有可能，但未經正式調查研究，不過猴子模仿能力本來就非常厲害，猴子可能幼時看到父母「獲得食物來源的方式」，就可能慢慢模仿，因此，管理處也有宣導小心猴群可能搶食。
+
+塔塔加地區廁所有垃圾桶方便遊客丟棄衛生紙，但卻有遊客丟棄香蕉皮、飲料利樂包、便利商店飯糰塑膠包裝等垃圾，吸引猴子翻找後丟滿地。玉管處表示，目前還是會在廁所放垃圾桶，但請遊客將垃圾帶下山。
+
+遊客想取回被猴子搶走的食物或垃圾，可能面臨猴子威嚇。玉管處表示，請遊客以自身安全為主，等猴子離開再做下一步動作，不要用登山杖之類物品趕走猴子，若遇上4、5隻猴子成群，民眾恐難以對抗。（編輯：張銘坤）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[玉山塔塔加台灣獼猴成群　偷襲搶遊客食物、垃圾 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612060014.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 澳洲東部再傳鯊魚咬死人　人體遺骸被尋獲 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社雪梨6日綜合外電報導）澳洲東部一處海灘附近今天發生鯊魚攻擊衝浪客的事件，警方表示，搜救失蹤男子期間，已經發現人體遺骸。澳洲今年已經發生多起鯊魚咬死人的案件。
+
+法新社報導，這名失蹤男子年約20幾歲，他今天上午在納魯瑪（Narooma）的手帕海灘（Handkerchief Beach）下落不明，使當局隨即啟動搜救行動。他失蹤的地點位在雪梨（Sydney）以南約400公里處。
+
+新南威爾斯州（New South Wales）警方透過聲明表示，「搜救期間尋獲人體遺骸以及部分衝浪板，而這塊衝浪板據信是屬於這名失蹤的20幾歲男性衝浪客」。
+
+澳洲今年發生多起鯊魚襲人致死案。今年9月，一名男子在澳洲西部城市伯斯（Perth）的知名海灘游泳時，被鯊魚咬死，成為澳洲今年第5起鯊魚襲人致死案。
+
+根據記錄鯊魚與人類接觸事件的資料庫，自1791年以來，澳洲境內約發生1300起鯊魚攻擊事件，其中逾260起事件造成人員死亡。（編譯： 楊惟敬 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[澳洲東部再傳鯊魚咬死人　人體遺骸被尋獲 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060013.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
 ## 吳德榮：7日前暖如春高溫逾32度　9日北部、東部有雨降溫 | 生活 | 中央社 CNA
 
 *2026-12-06*
@@ -625,42 +705,6 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[義大利郵報專訪　林佳龍：與台灣合作製造將成未來趨勢 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060007.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 密碼安全受威脅　Anthropic、OpenAI加速升級防護 | 科技 | 中央社 CNA
-
-*2026-12-06*
-
-![OpenAI企業標誌。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x733_wmkn_536417951609_0.jpg&q=75)
-
-（中央社5日綜合外電報導）人工智慧（AI）巨頭Anthropic與OpenAI今天表示，正加速為旗下商用及內部使用的AI模型導入防護措施，以防模型被用來攻擊保護網路安全的密碼技術。這兩家公司先前在測試中，發現用於編碼、確保資料安全的密碼技術存在弱點。
-
-這兩家公司在聯合聲明中表示，依循美國政府指引，他們強力支持轉向稱為「後量子密碼學」（Post-Quantum Cryptography）的新密碼技術標準。這類標準採用不同的數學原理，並無上述弱點。他們表示，這些弱點目前不會立即對大眾構成威脅。
-
-Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，從原本的數年後提前至2027年上半年，其中關鍵系統將更早完成轉換」。
-
-美國國家安全局（National Security Agency，NSA）本週稍早警告，頂尖AI公司近期的發現，對保護各類數位服務敏感資訊的密碼系統構成「重大威脅」。
-
-由OpenAI、Anthropic、蘋果（Apple）、谷歌（Google）、甲骨文（Oracle）及Cloudflare等美國大型科技公司組成的聯盟先前已呼籲，加速採用用來抵禦未來量子電腦攻擊的先進加密技術。（編譯： 徐崇哲 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[密碼安全受威脅　Anthropic、OpenAI加速升級防護 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612060006.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -1093,40 +1137,6 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[CBS：輝達核心夥伴偉仕佳杰有中國政府持股、與解放軍有關連 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050226.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 胡德堡13死槍擊案經過17年　美軍準備槍決凶手 | 國際 | 中央社 CNA
-
-*2026-12-05*
-
-（中央社胡德堡5日綜合外電報導）美國軍方今天準備以行刑隊槍決哈山（Nidal Hasan），他曾是美軍精神科醫師，17年前在德州胡德堡（Fort Hood）基地殺害13人，為美國軍事基地史上最嚴重槍擊事件。
-
-這會是美國軍隊65年來首次執行軍事死刑，且為美軍從第二次世界大戰以來首度以行刑隊執行槍決。
-
-路透社報導，哈山的處決預定於美國中部時間5日下午1時（台灣時間6日凌晨3時）在德州胡德堡基地執行，他於2009年就在此地向軍中同袍開槍，導致13死、31傷慘劇。
-
-美國聯邦最高法院昨天駁回哈山要求暫緩處決的聲請，他原本希望爭取時間想對定罪與判刑提出異議。
-
-哈山的律師團隊之後又向堪薩斯州一位聯邦法官提交人身保護令聲請書，作為尋求暫緩處決之最後努力，但這名法官今天稍早已經駁回聲請。（編譯： 陳彥鈞 ）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[胡德堡13死槍擊案經過17年　美軍準備槍決凶手 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050225.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---

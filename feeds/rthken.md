@@ -4,23 +4,41 @@
 - 授權條款：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
 - 轉載條件：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 01:04 UTC
+- 最新文章時間：2026-12-06 01:34 UTC
 
-## Central Kowloon bypass opens to traffic
+## WSD says hackers gain access to e-Application system
 
-Central Kowloon bypass opens to traffic
+WSD says hackers gain access to e-Application system
 
-2026-12-06 HKT 08:57
+2026-12-06 HKT 09:18
 
-![The new Kowloon Bay section completes the bypass and Route 6. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880461_1_L_20261206085721.jpg&q=75)
+![The Water Supplies Department said affected users are corporate or organisation accounts, and not individuals.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880464_2_L_20261206092230.jpg&q=75)
 
-The new Kowloon Bay section completes the bypass and Route 6. File photo: RTHK
+The Water Supplies Department said affected users are corporate or organisation accounts, and not individuals.
 
-The final section of the Central Kowloon bypass opened to traffic at 7 o'clock this morning. The Kowloon Bay section completes the bypass and Route 6, which connects Yau Ma Tei with Tseung Kwan O. It also links up the West Kowloon High-Speed ​​Rail Station, Kai Tak, and Kowloon East. The toll is a flat HK$8 for all vehicles. From Sunday, three franchised bus routes will operate along Route 6. The government has said at least 20 bus services will use at least part of the route by the end of the year.
+The Water Supplies Department says hackers accessed its e-Application System via email. It said affected users are corporate or organisation accounts, and not individuals. In a statement late on Saturday, it said hackers had accessed five applications: Water Efficiency Labelling, Drinking Devices Labelling (Drinking Water Dispensers and Filters), General Acceptance of Pipes and Fittings, Quality Water Supply for Buildings (Fresh water and Flushing Water), and conducting activities in waterworks areas/buildings. All have now been suspended. The e-Application System contains data on about 1,400 users. This includes company names, contact persons' names, contact telephone numbers, correspondence addresses, fax numbers, and email addresses.
 
 Edited by Robert Kemp
 
-> 原文出處：[Central Kowloon bypass opens to traffic](https://news.rthk.hk/rthk/en/component/k2/1880461-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[WSD says hackers gain access to e-Application system](https://news.rthk.hk/rthk/en/component/k2/1880464-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+
+
+---
+## Central Kowloon Bypass opens to traffic
+
+Central Kowloon Bypass opens to traffic
+
+2026-12-06 HKT 08:57
+
+![The new Kowloon Bay section completes the bypass and Route 6. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880461_1_L_20261206091702.jpg&q=75)
+
+The new Kowloon Bay section completes the bypass and Route 6. File photo: RTHK
+
+The final section of the Central Kowloon Bypass opened to traffic at 7 o'clock this morning. The Kowloon Bay section completes the bypass and Route 6, which connects Yau Ma Tei with Tseung Kwan O. It also links up the West Kowloon High-Speed ​​Rail Station, Kai Tak, and Kowloon East. The toll is a flat HK$8 for all vehicles. From Sunday, three franchised bus routes will operate along Route 6. The government has said at least 20 bus services will use at least part of the route by the end of the year.
+
+Edited by Robert Kemp
+
+> 原文出處：[Central Kowloon Bypass opens to traffic](https://news.rthk.hk/rthk/en/component/k2/1880461-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
 
 
 ---
@@ -865,21 +883,3 @@ An eight-member jury presiding over the murder trial of celebrity Abby Choi reti
 Edited by Raymond Yeung
 
 > 原文出處：[Jury in Abby Choi trial to resume deliberations on Fri](https://news.rthk.hk/rthk/en/component/k2/1880238-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
-
-
----
-## Interpol adopts measures to tackle evolving threats
-
-Interpol adopts measures to tackle evolving threats
-
-2026-12-03 HKT 21:20
-
-![Interpol members adopted multiple resolutions to combat evolving global security challenges. Photo courtesy of the Information Services Department](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880224_1_L_20261203192423.jpg&q=75)
-
-Interpol members adopted multiple resolutions to combat evolving global security challenges. Photo courtesy of the Information Services Department
-
-The Interpol General Assembly concluded on Thursday as delegates adopted a series of resolutions to strengthen cooperation in combating security challenges. The four-day meeting brought together police chiefs, ministers and senior officials from some 160 countries. In his closing speech on Thursday, Interpol president Lucas Philippe framed the end of the event not as a conclusion, but as a new starting point that generates collective energy. "The increasingly interactive formats — resolutely operational and designed to let the policing spirit express itself freely — are further proof," he said. "It is also this same spirit that makes possible the co-construction of our tools." He noted that during the four-day event, the assembly voted unanimously to make the Silver Notice a permanent police alert, allowing member countries to track and identify criminal assets across borders. Philippe said the policing profession is undergoing a full transformation as criminal threats constantly change, but stressed that the common objective remains guaranteeing citizens public tranquility and a sense of security in their daily lives. Also at the closing ceremony, State Councillor and Minister of Public Security Wang Xiaohong said that during the conference, all parties focused on Interpol's five-year strategic framework. He added that in-depth exchanges were held on innovating the supply of security products, building collective cooperation resilience, enhancing crime-fighting effectiveness and responding to new types of criminal threats, and that these discussions reached a positive consensus. Wang stressed that China's stance on true multilateralism and upholding international fairness and justice will not change. "China is willing to work with Interpol and all member states, standing together through difficulties and taking pragmatic and steadfast action, upholding cooperation as the path, innovation as the driving force, the rule of law as the safeguard, and mutual benefit as the direction, earnestly implementing the many consensuses reached at this general assembly, turning consensus into action," he said.
-
-Edited by Raymond Yeung
-
-> 原文出處：[Interpol adopts measures to tackle evolving threats](https://news.rthk.hk/rthk/en/component/k2/1880224-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
