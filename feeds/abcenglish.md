@@ -1,3 +1,23 @@
+## Live: Piastri starts fifth as F1 finale has maiden pole sitter
+
+*2026-12-06｜Michael Doyle*
+
+Oscar Piastri has one last chance to end the year on a high at the season-finale Abu Dhabi Grand Prix. Follow live.
+
+> 原文出處：[Live: Piastri starts fifth as F1 finale has maiden pole sitter](https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Remembrance turns to celebration as Hanukkah returns to Bondi Beach
+
+*2026-12-06｜Phoebe Pin*
+
+Bondi Beach fell silent as thousands paused to remember those who died while celebrating Hanukkah almost one year earlier before the crowd celebrated with music and dancing.
+
+> 原文出處：[Remembrance turns to celebration as Hanukkah returns to Bondi Beach](https://www.abc.net.au/news/2026-12-06/nsw-we-are-one-hanukkah-event-honour-bondi-terror-attack-victims/107467442)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Weatherald beats out Konstas and Bancroft to join Test squad
 
 *2026-12-06｜Henry Hanson*
@@ -58,13 +78,13 @@ Australia's newest national team has carved out a slice of wheelchair rugby hist
 
 
 ---
-## Live: Bondi rabbi gives 'permission to feel joy' on Hanukkah attack anniversary
+## Bondi rabbi gives 'permission to feel joy' on Hanukkah attack anniversary — as it happened
 
 *2026-12-06｜Georgie Hewson, Luke Royes, Rex Siu, and Jeremy Cook*
 
-A heavy police presence is in place at a Hanukkah event on Bondi beach which will honour the victims of last year's terror attack that killed 16 people. Follow live.
+A heavy police presence was in place at the Hanukkah event on Bondi Beach which honoured the victims of last year's terror attack that killed 16 people. Look back at our live blog.
 
-> 原文出處：[Live: Bondi rabbi gives 'permission to feel joy' on Hanukkah attack anniversary](https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Bondi rabbi gives 'permission to feel joy' on Hanukkah attack anniversary — as it happened](https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ Neither WBBL champions the Sydney Sixers nor the beaten Perth Scorchers are happ
 Work on strengthening containment lines around an uncontrolled vegetation fire on Tasmania's east coast has been hampered by forecast damaging winds.
 
 > 原文出處：[Fire fighting on Tasmania's East Coast, Flinders Island disrupted by high winds](https://www.abc.net.au/news/2026-12-06/fire-crews-conduct-back-burning-tasmania-east-coast-sunday/107466994)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## PM says it is 'in the country's interests' for him to remain as leader
-
-*2026-12-05｜Tom Crowley*
-
-The prime minister defends his government's performance after a difficult year that saw its popularity slide in published opinion polls, saying he took "lessons" from state Labor's heavy defeat in Victoria.
-
-> 原文出處：[PM says it is 'in the country's interests' for him to remain as leader](https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Woman dies after alleged assault in Brisbane CBD before suspect crashes car
-
-*2026-12-05*
-
-Witnesses attempted to help the woman as her partner allegedly crashed into another vehicle in his rush to escape.
-
-> 原文出處：[Woman dies after alleged assault in Brisbane CBD before suspect crashes car](https://www.abc.net.au/news/2026-12-06/man-accused-of-assaulting-woman-critical-after-brisbane-crash/107467020)｜授權：版權屬澳洲廣播公司（ABC）及公眾
