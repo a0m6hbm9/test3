@@ -724,20 +724,7 @@ def build_feed(items):
 
 
 def build_markdown(items):
-    lines = [
-        "# " + SOURCE,
-        "",
-        "- 官方網站：" + SOURCE_URL,
-        "- 授權條款：" + LICENSE,
-    ]
-    if LICENSE_NOTE:
-        lines.append("- 轉載條件：" + LICENSE_NOTE)
-    if PUBLIC_FUND_NOTE:
-        lines.append("- 公帑資助聲明：" + PUBLIC_FUND_NOTE)
-    lines += [
-        "- 最新文章時間：" + _latest_pub(items).strftime("%Y-%m-%d %H:%M UTC"),
-        "",
-    ]
+    lines = []
     for idx, it in enumerate(items):
         if idx:
             lines.append("")

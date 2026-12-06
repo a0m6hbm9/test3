@@ -2,7 +2,7 @@
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/a0m6hbm9/test3)
 
-36 個 Python 腳本，涵蓋 13 個獨立／公民媒體 ＋ 23 個公帑資助公共媒體源（含繁簡／粵語／英文 i18n 變體）（中文版源全部仲喺更新），從網頁（sitemap／混合模式／GraphQL／列表頁／官方 JSON API）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 50 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。MD 同 feed 內嘅圖片一律跟原文網頁排版擺位（頂部圖喺頂、中間圖喺中間），並有每源 SQLite 狀態 DB（`code/output/<slug>.state.sqlite3`）記錄已處理文章，下輪 worker 優先出新文章。
+36 個 Python 腳本，涵蓋 13 個獨立／公民媒體 ＋ 23 個公帑資助公共媒體源（含繁簡／粵語／英文 i18n 變體）（中文版源全部仲喺更新），從網頁（sitemap／混合模式／GraphQL／列表頁／官方 JSON API）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 50 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。MD 同 feed 內嘅圖片一律跟原文網頁排版擺位（頂部圖喺頂、中間圖喺中間），並有每源 SQLite 狀態 DB（`code/output/<slug>.state.sqlite3`）記錄已處理文章，下輪 worker 優先出新文章。每個 MD 淨係收文章內容；各源嘅來源資訊（官方網站、授權條款、轉載條件、公帑聲明、最新文章時間）集中喺 `feeds/README.md` 索引，由 `code/build_index.py` 喺每輪 refresh 結束時生成。
 
 ## Feeds 訂閱連結（每輪自動更新）
 

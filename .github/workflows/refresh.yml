@@ -200,5 +200,6 @@ jobs:
             if [ "${#batch_pids[@]}" -ge "$BATCH" ]; then flush_batch; fi
           done
           if [ "${#batch_pids[@]}" -gt 0 ]; then flush_batch; fi
+          python code/build_index.py || true
           commit_and_push "single upload (all feeds, one per run)" || true
           echo "=== single round done, worker ends ==="
