@@ -1,3 +1,23 @@
+## Historic garden may be home to world's oldest cultivated macadamia tree
+
+*2026-12-06｜Jennifer Nichols*
+
+In an incredible colonial garden, south-west of Sydney, a survivor of Brisbane's "lost" wild trees could be the world's oldest cultivated macadamia.
+
+> 原文出處：[Historic garden may be home to world's oldest cultivated macadamia tree](https://www.abc.net.au/news/rural/2026-12-07/lost-brisbane-macadamias-wild-conservation-camden-park/107458590)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Volunteer dies in northern NSW fire truck crash
+
+*2026-12-06｜Cath Adams*
+
+A volunteer firefighter has died in a Rural Fire Service truck crash in far north New South Wales.
+
+> 原文出處：[Breaking: Volunteer dies in northern NSW fire truck crash](https://www.abc.net.au/news/2026-12-07/nsw-rfs-volunteer-dies-truck-crash-tyalgum/107468992)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Live: Experts answer your questions about summer ahead
 
 *2026-12-06｜Brianna Morris-Grant and Ahmed Yussuf*
@@ -28,13 +48,13 @@ A major partner of a planned rubbish incinerator in Victoria's east has pulled o
 
 
 ---
-## Senator to learn outcome of land council boss defamation case
+## Court to deliver judgment after Jacinta Nampijinpa Price defamation trial
 
 *2026-12-06｜Olivana Lathouris*
 
 The Federal Court will today deliver its judgement in a defamation lawsuit brought against Senator Jacinta Nampijinpa Price by the boss of the Central Land Council over a press release claiming he was unfit to lead the organisation.
 
-> 原文出處：[Senator to learn outcome of land council boss defamation case](https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Court to deliver judgment after Jacinta Nampijinpa Price defamation trial](https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -128,13 +148,13 @@ Palestinian officials say six people including two children are dead after the s
 
 
 ---
-## Family of teen who survived fatal horror crash 'praying for a miracle'
+## Family of young woman who survived fatal horror crash 'praying for a miracle'
 
 *2026-12-06｜Cindy Wockner*
 
-The 18-year-old is the sole survivor of a shocking crash that killed four other teenagers.
+The 18-year-old is the sole survivor of a shocking crash that killed four of her friends.
 
-> 原文出處：[Family of teen who survived fatal horror crash 'praying for a miracle'](https://www.abc.net.au/news/2026-12-07/chelsea-wiggins-lockyer-valley-crash-prayers-for-recovery/107467806)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Family of young woman who survived fatal horror crash 'praying for a miracle'](https://www.abc.net.au/news/2026-12-07/chelsea-wiggins-lockyer-valley-crash-prayers-for-recovery/107467806)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -158,13 +178,13 @@ The death of a baby in a homeless camp at Wagga Wagga sparked an urgent governme
 
 
 ---
-## Traveller from Congo tested for Ebola poses 'negligible' risk
+## Traveller from Congo tested for Ebola in NSW poses 'negligible' risk
 
-*2026-12-06*
+*2026-12-06｜Tim Fernandez*
 
 A person is being tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo, with the state's chief health officer describing the risk to the public as negligible.
 
-> 原文出處：[Traveller from Congo tested for Ebola poses 'negligible' risk](https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Traveller from Congo tested for Ebola in NSW poses 'negligible' risk](https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ A man will face court after the incident, which triggered a police operation dur
 Chronic pain affects about one in five children in Australia but advocates say it is not consistently identified or reported in national health datasets, something they say must change.
 
 > 原文出處：[Chronic pain shatters teen's football dreams, as experts call for data collection](https://www.abc.net.au/news/2026-12-07/australia-yet-to-recognise-chronic-pain-in-line-with-who/107417320)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Police investigating death of motorcyclist south-east of Hobart
-
-*2026-12-06*
-
-Police are investigating the circumstances of the crash near an intersection at Sandford, where a motorcycle rider was found just off the road.
-
-> 原文出處：[Police investigating death of motorcyclist south-east of Hobart](https://www.abc.net.au/news/2026-12-07/tas-motorcyclist-dies-in-crash-at-sandford/107468488)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Pakistani government 'profoundly sad' after Australian man killed in terror attack
-
-*2026-12-06｜Rachel Clayton*
-
-Army veteran Shane Hudson was killed by militants in a terror attack over the weekend, with the Pakistani prime minister's office vowing a full investigation into the incident.
-
-> 原文出處：[Pakistani government 'profoundly sad' after Australian man killed in terror attack](https://www.abc.net.au/news/2026-12-07/pakistan-government-shane-hudson-terror-attack-apology/107467832)｜授權：版權屬澳洲廣播公司（ABC）及公眾

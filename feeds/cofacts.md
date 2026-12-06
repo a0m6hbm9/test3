@@ -1,3 +1,23 @@
+## https://www.businesstoday.com.tw/article/category/183029/post/202209080010/?utm_…
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+https://www.businesstoday.com.tw/article/category/183029/post/202209080010/?utm_source=FB&utm_medium=article&utm_campaign=261205&fbclid=IwRlRTSAWCv8hleHRuA2FlbQIxMQBwZG9mBWZkaWQWUTnWbPj5nneFf0bUC4CPIScN4RAE2nNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR87Gt-1DrcgcKwHMP3g_cGeR0cr1DEXsyNZNE3cLEY346U3I8wEyPsOLQlGdQ_aem_EjUjFc6kbo9ASMZZ5IiOBg
+
+> 原文出處：[https://www.businesstoday.com.tw/article/category/183029/post/202209080010/?utm_…](https://cofacts.tw/article/1m09jj8t73xd8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/r/1FEZspY4Aj/?mibextid=wwXIfr
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1FEZspY4Aj/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1FEZspY4Aj/?mibextid=wwXIfr](https://cofacts.tw/article/2ljq4cr3xd6cj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 你妈从小教你冷水煮鸡蛋，第一步就错了。冷水煮蛋，正在把每一颗鸡蛋煮成垃圾。
 
 *2026-12-06｜Cofacts 真的假的（社群查核資料）*
@@ -2837,75 +2857,3 @@ https://www.facebook.com/share/r/1AC9hEDvoK/
 https://www.threads.com/share/BBuJe8blIl
 
 > 原文出處：[https://www.threads.com/share/BBuJe8blIl](https://cofacts.tw/article/xtwq3kijb60o)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 索羅斯到底有多邪惡？
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-索羅斯到底有多邪惡？
-
-不說不知：原來在二戰期間，索羅斯曾經有過跟納粹合作的黑歷史。
-
-當時，由於其猶太人身份，索羅斯曾假扮為一名匈牙利農業部官員的基督教教子，以作掩護。而該名官員的工作是什麼？就是負責清點遭沒收的猶太人宅邸財產。
-
-索羅斯後來親口承認，自己也有幫忙充公（confiscate）猶太人的財產。
-
-在 1998 年的一次訪問中，這位金融巨鱷就被問到這段往事。令人心寒的是，當主持人詢問他有沒有後悔的時候，他竟然嬉皮笑臉地說：「一點也不。」（"No feeling of guilt?" "No."）
-
-其實筆者之前也知道，索羅斯不是什麼好東西。但是由於最近他成為熱搜話題，YouTube 給我推了他 30 年前的訪問，這才讓筆者領教到：竟然有人可以邪惡到這個地步。
-
-而這位魔鬼的化身（筆者實在想不到其他表達），就是沈黑熊背後的金主。大家覺得有不有趣？
-
-參考影片
-
-https://youtu.be/Qznc4_NJZ5Q?si=BoD6UAbErnRlaA6u
-
-#政治 #歷史 #納粹 #索羅斯 #台灣 #時事 #猶太人 #沈伯洋
-
-> 原文出處：[索羅斯到底有多邪惡？](https://cofacts.tw/article/2os57mxpwwjdh)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 世界上最奇特的17种水果，不仅长相怪异奇葩，口味更是颠覆想象。
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-世界上最奇特的17种水果，不仅长相怪异奇葩，口味更是颠覆想象。
-
-一、水椰子，外观酷似流星锤，有着类似椰子的清香，内部果肉晶莹剔透，像果冻一样Q弹爽滑。
-
-二、铁西瓜，果壳硬度堪比椰子，牛顿当年在树下能被它活活砸死，味道更是让人一言难尽，最好别吃。
-
-三、非洲杨桃瓜，外形类似放大了100倍的巨型杨桃，一个就够一家人吃一星期，具有类似花生和核桃的坚果香味。
-
-四、面包果，和菠萝蜜是近亲，果肉松软像绵密的蛋糕，自带淡淡的蜂蜜清甜，吃起来清爽开胃。
-
-五、榴莲可可，外观酷似大号的核桃，果壳坚硬，却有着榴莲的香甜和可可果的绵密丝滑。
-
-六、黑老虎果，又叫恶魔的果实，外形酷似松果，看着不能吃，实际嚼起来是玫瑰味的冰激凌口感。
-
-七、蚁巢玉，是植物块茎，专门为蚂蚁长出的巢穴，含有蚂蚁毒素不能随便吃，当地人常拿来药用。
-
-八、软糖蠕虫果，外形细长如蠕虫，你敢相信它却是一种水果，口感类似猕猴桃味的果冻。
-
-九、古布阿苏，酷似大号猕猴桃，果实绵密香甜，有着香蕉和凤梨的混合口感，存放的越久越好吃。
-
-十、指橙，别看它小，果肉却非常饱满，酸甜多汁，堪称果中鱼子酱，口口爆浆。
-
-十一、鸡蛋果，果肉就像蛋黄一样粉粉糯糯，有着板栗加压缩饼干的味道，吃它要小心别被噎到。
-
-十二、妈咪果，是热带地区的珍稀水果，一个就要上千块，口感香甜类似烤红薯。
-
-十三、牛心果，又称人心果，果肉柔软香甜，口感如奶油蛋糕般细腻，是长在树上的草莓蛋糕。
-
-十四、狗屎瓜，果肉长成这模样，重口味选手应该也不会吃，但是洗出来的瓜子却是难得的美味。
-
-十五、树花生，树上是真能结出花生的，不过炒熟后才能吃，有着类似板栗的坚果香味。
-
-十六、巧克力布丁果，也叫黑柿，别看它黑乎乎的，味道却香甜浓郁，有着柿子味巧克力的顺滑口感。
-
-十七、柿果茜，看着像番茄，实际上却是树上结出的水果，果肉酸甜多汁，有着草莓加无花果的丰富口感。
-
-> 原文出處：[世界上最奇特的17种水果，不仅长相怪异奇葩，口味更是颠覆想象。](https://cofacts.tw/article/jjmmRKIBEY7yIwhpVVMK)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

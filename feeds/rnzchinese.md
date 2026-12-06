@@ -1,3 +1,73 @@
+## 2027年拼假指南及公共假期提醒
+
+*2026-12-07*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3062377%2F2027
+
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6Sek4RuL--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
+通过一些合理规划，你可以在最小化消耗年假的情况下把自己的实际假期最大化。
+
+由于圣诞节、节礼日以及新年法定公假都赶上周五和周六，因此节礼日公假将延休至12月28日周一，而1月2日的假期将延休至2027年1月4日。
+
+如果想获得一个长达12天的连休，可以在上述公假前请12月23日、24日，以及29日至31日的年假进行拼假，这样节后复工时间为1月5日。
+
+![A person with cupped hands full of foil-wrapped Easter eggs.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Exr2do5D--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4K8TCKT_cybele_and_bevan_heSw4bqjgCk_unsplash_jpg&q=75)
+
+Cybèle and Bevan / Unsplash
+
+复活节公共假期是3月26日和29日，如果从3月30日至4月2日请4天年假，就可以获得总计10天的连休长假。
+
+2027年全国公共假期和地方纪念日假期都有哪些？
+
+新年翌日：1月2日周六（顺延至1月4日周一）；
+
+怀唐伊日：2月6日周六（延休至2月8日周一）；
+
+Taranaki 纪念日：3月8日周一；
+
+澳新军团日：4月25日（延休至4月26日周一）；
+
+Marlborough 纪念日：11月1日周一；
+
+Westland 纪念日：11月29日周一；
+
+圣诞节：12月25日周六（延休至12月27日周一）；
+
+节礼日：12月26日周日（延休至12月28日周二）；
+
+虽然各学校的具体开学日期有所不同，但第一学期最迟将于1月28日周四至2月3日周三之间开学。
+
+第二学期于4月27日周二开始，到7月2日周五结束。这期间包括两个公共假期--澳新军团日（延休至4月27日）和6月7日的国王生日。
+
+第三学期于7月19日周一开始，到9月24日周五结束，在此期间没有全国性公假。
+
+第四学期于10月11日周一开始，最晚不得晚于12月17日周五结束，其中包括10月25日的劳动节假期。
+
+第一学期假期（秋假）为4月10日至26日；
+
+第二学期假期（寒假）为7月3日至18日；
+
+第三学期假期（春假）为9月25日至10月10日；
+
+第四学期假期（暑假）最迟不晚于10月18日开始，从学校放假日开始算起直至2027年开学，总时长5周到6周不等。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
+
+![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4Y0IZrdr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
+
+![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--qLAj8VSi--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
+
+![Collage of airplane, resident visa and Immigration NZ sign](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xbTC2pC2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KONW15_immigration06_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3062377%2F2027
+
+> 原文出處：[2027年拼假指南及公共假期提醒](https://www.rnz.co.nz/news/chinese/3062377/2027)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
 ## 下届国会中华裔议员数量减少引发代表性不足担忧
 
 *2026-12-04*
@@ -124,13 +194,13 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 
 "在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
 
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
 ![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4Y0IZrdr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
 
 ![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--qLAj8VSi--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
 
 ![Collage of airplane, resident visa and Immigration NZ sign](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xbTC2pC2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KONW15_immigration06_jpg&q=75)
-
-![NZ First leader Winston Peters toured Auckland shopping district of Commercial Bay during his 2026 election campaign.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1Pi68gBB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JGGQ5U_Image_16_jfif&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3006322
 
@@ -281,94 +351,6 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
 > 原文出處：[RNZ财务审计结果推迟至明年3月公布，新任财务主管招聘工作已启动](https://www.rnz.co.nz/news/chinese/3005283/rnz-3)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的
-
-*2026-12-03*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ATe7aase--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
-
-在Shirley Serban的教师生涯中，她收到过的最贴心、也最另类的礼物之一就是自己一个学生送的礼品篮子，里面装着一罐雪碧、一些狗粮，还有一支香蕉。
-
-"她非常自豪地把礼物送给我，并告诉我她妈妈说，每一样礼物都是经过深思熟虑才选出来的。"
-
-"我确实养狗，但我并不清楚雪碧和香蕉的用意是什么--因为我不喝碳酸饮料，也不爱吃香蕉。"
-
-![Author Shirley Serban.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Q5pbY186--%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4KC79FC_shirleyserban_jpg&q=75)
-
-随着圣诞临近，又到了老师们的抽屉里会塞满来自孩子们各种各样有用、千奇百怪，以及喜欢或不喜欢的礼物的时候。而很多家长也会为准备什么礼物而感到纠结。
-
-大多数老师认为，认可自己的学生们亲手画的卡片或亲手写的感谢信要比巧克力、葡萄酒和马克杯更受欢迎（千万别买马克杯！）。
-
-"我想对那些既想对老师表达感情同时又要精打细算过日子的家长们说，画张卡片或任何手工品就好了，这对老师来说更有意义。"Serban说。
-
-Serban自1990年以来大部分时间都在教育行业，她主要教三年级和四年级的孩子，但也带过其他年级的学生，还曾经在一所小型私校担任校长。
-
-"在某些文化中，送礼物是一种习俗。" Manukau理工学院初等教育专业高级讲师Pennie Togiatama说。她说，她自己的孩子上学时，她也会利用这个机会让孩子们去感受给他人送礼物的快乐。
-
-![Reverend Dr Vaione Pennie Togiatama.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OloFa80T--%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4KCRRD0_Penz_profile_pic_jpg&q=75)
-
-Reverend Dr Vaione Pennie Togiatama。
-
-Togiatama的教职生涯长达30年。她收到的礼物通常都不大，是一些表达感谢的物品，比如自己烤的饼干、巧克力、护手霜和感谢卡等。
-
-"我一直对收到礼物心存感激，但我不认为这是应得的。"
-
-"（给老师送礼物）不是比赛，（孩子们）不应该觉得自己的礼物一定要比其他同学送得更好才行。"
-
-中学老师Bridget说，学生们的手写卡片是老师的无价之宝。
-
-"我25年教书生涯中收到的所有卡片都依然保留着。"
-
-Bridget表示，有个女生感谢自己对她的信任；还有个当年学习很差的学生在卡片中写道，是自己改变了她的人生，并称Bridget是"被派到人间教书育人的使者"。
-
-"不要觉得（当老师）很容易。今年我把所有精力都投入在一个班级上了，班里其中一个孩子说'谢谢你'。"
-
-"你永远不会知道自己将对这些孩子有怎样的影响。"
-
-Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要跟100多个学生打交道。但小学和初中则不同，学生们一年只有一两位老师，所以更容易与家长和学生建立关系。
-
-贴吧论坛Reddit上一个征集新西兰老师晒礼物的帖子中，卡片是被提到最多的礼物。此外，购物卡也很常见（不过仅限于经济条件允许的家庭）。另外，帮老师们提前囤一些下学年使用的马克笔或其他教学用品也比较常见。
-
-我们认识的一位老师说，她收到过的最好的礼物是伊丽莎白雅顿品牌的面霜，但与之相反的是，另一位老师收到的是一块粘着头发丝的香皂。
-
-不过根据教育部中小学财务规定手册，直接给老师送现金红包是不合适的。
-
-手册中解释："这种礼物可能会让收礼者对送礼者产生一种潜在义务，甚至可能导致受贿指控。"
-
-不过，更为详细的礼物规范则被教育部下放到各校自行决定。比如有些学校会允许老师保留额度在50纽元以内的购物卡，Epsom Normal Primary School的校规中就有这样的规定。
-
-与很多商家一样，Warehouse也精心挑选了一系列教师礼品供客户选择。这家大型连锁的线上购物体验主管Hannah Russell表示，2024年，浏览这一分类的人数比2023年增长了255%。
-
-惠灵顿家长Sarah有两个分别为7岁、10岁的孩子，她今年还没想好要给老师送什么礼物。
-
-前几年她选择买巧克力（她的孩子说老师经常会提到巧克力）或者一些坚果类零食，今年她考虑买些袜子。
-
-不过Sarah重申，本文中采访到的老师和Reddit的帖子中都说明了一个观点：给老师送礼物不是必须的。
-
-"我想很多人会觉得这是一个强制性的事情，但其实并不是。"
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aeOlyrO_--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
-
-![Election 2026: Composite of NZ First leaders](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--e7YOtoXM--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHSYZB_election_2026_nz_first_leaders_jpg&q=75)
-
-![Wellington Beehive](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--p8jLsi3C--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJPARX_IMG_6241_jpeg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
-
-> 原文出處：[你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的](https://www.rnz.co.nz/news/chinese-featured/2979416/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -910,6 +892,94 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 
 ---
+## 你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的
+
+*2026-12-03*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
+
+![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ATe7aase--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
+
+在Shirley Serban的教师生涯中，她收到过的最贴心、也最另类的礼物之一就是自己一个学生送的礼品篮子，里面装着一罐雪碧、一些狗粮，还有一支香蕉。
+
+"她非常自豪地把礼物送给我，并告诉我她妈妈说，每一样礼物都是经过深思熟虑才选出来的。"
+
+"我确实养狗，但我并不清楚雪碧和香蕉的用意是什么--因为我不喝碳酸饮料，也不爱吃香蕉。"
+
+![Author Shirley Serban.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Q5pbY186--%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4KC79FC_shirleyserban_jpg&q=75)
+
+随着圣诞临近，又到了老师们的抽屉里会塞满来自孩子们各种各样有用、千奇百怪，以及喜欢或不喜欢的礼物的时候。而很多家长也会为准备什么礼物而感到纠结。
+
+大多数老师认为，认可自己的学生们亲手画的卡片或亲手写的感谢信要比巧克力、葡萄酒和马克杯更受欢迎（千万别买马克杯！）。
+
+"我想对那些既想对老师表达感情同时又要精打细算过日子的家长们说，画张卡片或任何手工品就好了，这对老师来说更有意义。"Serban说。
+
+Serban自1990年以来大部分时间都在教育行业，她主要教三年级和四年级的孩子，但也带过其他年级的学生，还曾经在一所小型私校担任校长。
+
+"在某些文化中，送礼物是一种习俗。" Manukau理工学院初等教育专业高级讲师Pennie Togiatama说。她说，她自己的孩子上学时，她也会利用这个机会让孩子们去感受给他人送礼物的快乐。
+
+![Reverend Dr Vaione Pennie Togiatama.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OloFa80T--%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4KCRRD0_Penz_profile_pic_jpg&q=75)
+
+Reverend Dr Vaione Pennie Togiatama。
+
+Togiatama的教职生涯长达30年。她收到的礼物通常都不大，是一些表达感谢的物品，比如自己烤的饼干、巧克力、护手霜和感谢卡等。
+
+"我一直对收到礼物心存感激，但我不认为这是应得的。"
+
+"（给老师送礼物）不是比赛，（孩子们）不应该觉得自己的礼物一定要比其他同学送得更好才行。"
+
+中学老师Bridget说，学生们的手写卡片是老师的无价之宝。
+
+"我25年教书生涯中收到的所有卡片都依然保留着。"
+
+Bridget表示，有个女生感谢自己对她的信任；还有个当年学习很差的学生在卡片中写道，是自己改变了她的人生，并称Bridget是"被派到人间教书育人的使者"。
+
+"不要觉得（当老师）很容易。今年我把所有精力都投入在一个班级上了，班里其中一个孩子说'谢谢你'。"
+
+"你永远不会知道自己将对这些孩子有怎样的影响。"
+
+Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要跟100多个学生打交道。但小学和初中则不同，学生们一年只有一两位老师，所以更容易与家长和学生建立关系。
+
+贴吧论坛Reddit上一个征集新西兰老师晒礼物的帖子中，卡片是被提到最多的礼物。此外，购物卡也很常见（不过仅限于经济条件允许的家庭）。另外，帮老师们提前囤一些下学年使用的马克笔或其他教学用品也比较常见。
+
+我们认识的一位老师说，她收到过的最好的礼物是伊丽莎白雅顿品牌的面霜，但与之相反的是，另一位老师收到的是一块粘着头发丝的香皂。
+
+不过根据教育部中小学财务规定手册，直接给老师送现金红包是不合适的。
+
+手册中解释："这种礼物可能会让收礼者对送礼者产生一种潜在义务，甚至可能导致受贿指控。"
+
+不过，更为详细的礼物规范则被教育部下放到各校自行决定。比如有些学校会允许老师保留额度在50纽元以内的购物卡，Epsom Normal Primary School的校规中就有这样的规定。
+
+与很多商家一样，Warehouse也精心挑选了一系列教师礼品供客户选择。这家大型连锁的线上购物体验主管Hannah Russell表示，2024年，浏览这一分类的人数比2023年增长了255%。
+
+惠灵顿家长Sarah有两个分别为7岁、10岁的孩子，她今年还没想好要给老师送什么礼物。
+
+前几年她选择买巧克力（她的孩子说老师经常会提到巧克力）或者一些坚果类零食，今年她考虑买些袜子。
+
+不过Sarah重申，本文中采访到的老师和Reddit的帖子中都说明了一个观点：给老师送礼物不是必须的。
+
+"我想很多人会觉得这是一个强制性的事情，但其实并不是。"
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+
+![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aeOlyrO_--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
+
+![Election 2026: Composite of NZ First leaders](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--e7YOtoXM--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHSYZB_election_2026_nz_first_leaders_jpg&q=75)
+
+![Wellington Beehive](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--p8jLsi3C--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJPARX_IMG_6241_jpeg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
+
+> 原文出處：[你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的](https://www.rnz.co.nz/news/chinese/2979416/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
 ## Peters的沉默无声胜有声，优先党与工党合作本身就是幻想
 
 *2026-12-02*
@@ -998,13 +1068,13 @@ Marama Davidson对现实阻碍的态度则更加坦率，她说她自己无法�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4Y0IZrdr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
 
 ![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--qLAj8VSi--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
-
-![Collage of airplane, resident visa and Immigration NZ sign](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xbTC2pC2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KONW15_immigration06_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2953352%2Fpeters
 
@@ -1210,13 +1280,13 @@ Downs法官最终给出的量刑起点分别为Xiuyun Li三年半起步，Jingui
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4Y0IZrdr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
 
 ![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--qLAj8VSi--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
-
-![Collage of airplane, resident visa and Immigration NZ sign](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xbTC2pC2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KONW15_immigration06_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2926408
 
@@ -1258,13 +1328,13 @@ Supplied / NZ Police
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4Y0IZrdr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
 
 ![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--qLAj8VSi--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
-
-![Collage of airplane, resident visa and Immigration NZ sign](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xbTC2pC2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KONW15_immigration06_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2929440%2F14
 
@@ -1340,13 +1410,13 @@ Luxon在上周日与机遇党党魁Qiulae Wong进行了会面，其办公室称�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4Y0IZrdr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
 
 ![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--qLAj8VSi--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
-
-![Collage of airplane, resident visa and Immigration NZ sign](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xbTC2pC2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KONW15_immigration06_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2901435%2Fluxon
 
@@ -1798,13 +1868,13 @@ RNZ获悉，目前四个党派的成员之间已经进行了非常初步的探�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4Y0IZrdr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
 
 ![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--qLAj8VSi--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
-
-![Collage of airplane, resident visa and Immigration NZ sign](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xbTC2pC2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KONW15_immigration06_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2821551
 
@@ -2658,132 +2728,6 @@ Walsh说："教师委员会及其纪律机构审理的所有案件，都会根�
 
 
 ---
-## Explainer: The boundaries governing physical contact that keeps schools in check
-
-*2026-11-25*
-
-RNZ / News / 中文 / 英语新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2738084%2Fexplainer-the-boundaries-governing-physical-contact-that-keeps-schools-in-check
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75)
-
-![An empty primary school classroom.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--92A6iRp0--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NGCMQB_image_crop_75112&q=75)
-
-A complaint over an alleged slap at an Auckland school has raised questions about when teachers are legally allowed to make physical contact with students.
-
-Corporal punishment is banned in New Zealand schools under the Education and Training Act 2020.
-
-However, teachers and other authorised school staff may use physical restraint in limited circumstances to prevent imminent harm to a student or another person.
-
-So where does the law draw the line, and what can parents do if they believe a teacher has gone too far?
-
-A mother is calling for the immediate suspension of a teacher who allegedly slapped her 7-year-old daughter's hand during a school rehearsal.
-
-The alleged incident occurred on 5 November at Tōtara Point School, a state-funded charter school in Epsom, Auckland.
-
-The mother, Amanda Chang, claimed a teacher slapped her daughter's hand while she was holding another student's hand during the rehearsal.
-
-Chang said her daughter had been afraid to attend the teacher's classes since the alleged incident. She contacted the school immediately and requested an investigation.
-
-According to the school's findings shared with RNZ by Chang, the school concluded the teacher had made physical contact with the two students to separate them while they were holding hands.
-
-However, it described the contact as brief and said it was not intended as discipline or punishment.
-
-The teacher would receive a verbal warning, a record of the incident would be kept on the teacher's file, and the school board had been informed, according to the findings.
-
-The school's leadership team would also work closely with the teacher, who had been asked to complete refresher training on classroom management and physical restraint policies, it said.
-
-Chang disputed the school's findings and had since lodged complaints with the school board, the Teaching Council, New Zealand Police, the Ministry of Education and the Charter School Agency.
-
-She has also called for the teacher's immediate suspension.
-
-"There is a significant difference between gently separating two children's hands and slapping a child's hand with an open palm while visibly angry," Chang said.
-
-The school declined to comment publicly to RNZ, citing the interests of the children involved.
-
-The dispute highlights a broader question about the boundaries of physical contact between teachers and students, and when such contact may cross the line.
-
-The short answer is no.
-
-Section 98 of the Education and Training Act 2020 explicitly prohibits corporal punishment and seclusion in registered schools.
-
-Helen Hurst, group general manager of operational standards and support at the Ministry of Education, said all teachers were expected to maintain professional boundaries and follow the Teaching Council's Code of Professional Responsibility and Standards for the Teaching Profession.
-
-Hurst said teachers and other school staff sometimes needed to make physical contact with students as part of ordinary school life, such as careful contact to guide a younger child, helping with an activity, providing comfort to a distressed student or administering first aid.
-
-The ministry considered physical contact appropriate when it was for the student's benefit, the student was willing to be touched and the contact was limited to appropriate areas of the body, generally the shoulders, arms, hands and upper back.
-
-The Education and Training Act 2020 sets strict conditions on the use of physical restraint .
-
-Under Part 3, Subpart 3 of the Act, teachers and authorised staff members may use physical restraint only when necessary to prevent imminent harm to a student's or another person's health, safety or wellbeing, and when they reasonably believe there is no other option available.
-
-Any restraint used must also be reasonable and proportionate to the circumstances.
-
-These provisions apply to schools, including charter schools, while early childhood education services are subject to a separate regulatory framework.
-
-The act also maintains the ban on seclusion.
-
-![Sean Teddy, chief executive of Charter School Agency.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1uccT0h---%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4M3L2M9_SeanTedd_jpg&q=75)
-
-Sean Teddy, chief executive of Charter School Agency
-
-Sean Teddy, chief executive of the Charter School Agency, which oversees charter school contracts, funding and performance monitoring, said any parent who has a concern about their child should complain to the school in the first instance.
-
-"If they are unhappy with the response, they can get in touch with us," Teddy said.
-
-"We will support them to refer their concerns to the appropriate regulator, for example the Teaching Council or the police."
-
-Teddy said charter school sponsors were required to sign legally binding contracts that included a complaints policy with a process for independent review.
-
-Sponsors were also required to comply with all relevant legislation, including the Education Act, which required schools to provide a safe physical and emotional environment for students and staff, he said.
-
-"We regularly monitor charter school sponsors against the requirements of their contract," Teddy said.
-
-"If a sponsor fails to comply, [the] Charter School Authorisation Board will step in."
-
-He said possible actions included requiring a corrective action plan, conducting a special review, replacing the sponsor or terminating its contract to operate the school.
-
-Hurst said schools were responsible for responding to concerns about staff conduct and could refer matters to police, Oranga Tamariki or the Teaching Council where appropriate.
-
-![Patrick Walsh, chair of the Teaching Council](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Z3dIbeis--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEX7VI_Patrick_Walsh_photo_png&q=75)
-
-Patrick Walsh, chair of the Teaching Council
-
-Patrick Walsh, chair of the Teaching Council, said the regulatory body could not comment on individual cases that might be subject to disciplinary proceedings.
-
-He said employers were required to report cases where there was reason to believe a teacher had engaged in serious misconduct.
-
-Parents, families and members of the public could also raise concerns directly with the council, he said.
-
-"Each matter is assessed on the available information and its individual circumstances," Walsh said.
-
-"We work with complainants to ensure that they are kept informed of the process and outcome."
-
-Walsh said the safety and wellbeing of children and young people was paramount, and any allegation that a student had been harmed or made to feel unsafe would be carefully considered.
-
-He said expectations for teachers' behaviour were laid out in the Code of Professional Responsibility and included promoting students' wellbeing and protecting them from harm.
-
-Serious misconduct was also defined under the Education and Training Act and the Teaching Council Rules.
-
-"All matters considered by the Teaching Council and its disciplinary bodies are assessed against both the code and the test for serious misconduct," Walsh said.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--bqFt0Ewk--%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4MAX985_copyright_image_262909&q=75)
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Terracotta warriors in Xi'an, China](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--i5g2QYd8--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE9CHE_terracotta_warriors_in_Xi_an_4_jpg&q=75)
-
-![Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--StaVOWmp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEM1U6_Ben_Yang_and_his_logos_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2738084%2Fexplainer-the-boundaries-governing-physical-contact-that-keeps-schools-in-check
-
-> 原文出處：[Explainer: The boundaries governing physical contact that keeps schools in check](https://www.rnz.co.nz/news/chinese/2738084/explainer-the-boundaries-governing-physical-contact-that-keeps-schools-in-check)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
 ## 天气预报分级：新西兰的气象预警体系是如何运作的？
 
 *2025-05-01*
@@ -2866,17 +2810,105 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4Y0IZrdr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
 
 ![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--qLAj8VSi--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_8_jfif&q=75)
 
-![Collage of airplane, resident visa and Immigration NZ sign](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xbTC2pC2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KONW15_immigration06_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
 > 原文出處：[天气预报分级：新西兰的气象预警体系是如何运作的？](https://www.rnz.co.nz/news/chinese-featured/559615/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的
+
+*2026-12-03*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75)
+
+![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ATe7aase--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
+
+在Shirley Serban的教师生涯中，她收到过的最贴心、也最另类的礼物之一就是自己一个学生送的礼品篮子，里面装着一罐雪碧、一些狗粮，还有一支香蕉。
+
+"她非常自豪地把礼物送给我，并告诉我她妈妈说，每一样礼物都是经过深思熟虑才选出来的。"
+
+"我确实养狗，但我并不清楚雪碧和香蕉的用意是什么--因为我不喝碳酸饮料，也不爱吃香蕉。"
+
+![Author Shirley Serban.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Q5pbY186--%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4KC79FC_shirleyserban_jpg&q=75)
+
+随着圣诞临近，又到了老师们的抽屉里会塞满来自孩子们各种各样有用、千奇百怪，以及喜欢或不喜欢的礼物的时候。而很多家长也会为准备什么礼物而感到纠结。
+
+大多数老师认为，认可自己的学生们亲手画的卡片或亲手写的感谢信要比巧克力、葡萄酒和马克杯更受欢迎（千万别买马克杯！）。
+
+"我想对那些既想对老师表达感情同时又要精打细算过日子的家长们说，画张卡片或任何手工品就好了，这对老师来说更有意义。"Serban说。
+
+Serban自1990年以来大部分时间都在教育行业，她主要教三年级和四年级的孩子，但也带过其他年级的学生，还曾经在一所小型私校担任校长。
+
+"在某些文化中，送礼物是一种习俗。" Manukau理工学院初等教育专业高级讲师Pennie Togiatama说。她说，她自己的孩子上学时，她也会利用这个机会让孩子们去感受给他人送礼物的快乐。
+
+![Reverend Dr Vaione Pennie Togiatama.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OloFa80T--%2Fw_292%2Ff_auto%2Fq_auto%3Aeco%2F4KCRRD0_Penz_profile_pic_jpg&q=75)
+
+Reverend Dr Vaione Pennie Togiatama。
+
+Togiatama的教职生涯长达30年。她收到的礼物通常都不大，是一些表达感谢的物品，比如自己烤的饼干、巧克力、护手霜和感谢卡等。
+
+"我一直对收到礼物心存感激，但我不认为这是应得的。"
+
+"（给老师送礼物）不是比赛，（孩子们）不应该觉得自己的礼物一定要比其他同学送得更好才行。"
+
+中学老师Bridget说，学生们的手写卡片是老师的无价之宝。
+
+"我25年教书生涯中收到的所有卡片都依然保留着。"
+
+Bridget表示，有个女生感谢自己对她的信任；还有个当年学习很差的学生在卡片中写道，是自己改变了她的人生，并称Bridget是"被派到人间教书育人的使者"。
+
+"不要觉得（当老师）很容易。今年我把所有精力都投入在一个班级上了，班里其中一个孩子说'谢谢你'。"
+
+"你永远不会知道自己将对这些孩子有怎样的影响。"
+
+Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要跟100多个学生打交道。但小学和初中则不同，学生们一年只有一两位老师，所以更容易与家长和学生建立关系。
+
+贴吧论坛Reddit上一个征集新西兰老师晒礼物的帖子中，卡片是被提到最多的礼物。此外，购物卡也很常见（不过仅限于经济条件允许的家庭）。另外，帮老师们提前囤一些下学年使用的马克笔或其他教学用品也比较常见。
+
+我们认识的一位老师说，她收到过的最好的礼物是伊丽莎白雅顿品牌的面霜，但与之相反的是，另一位老师收到的是一块粘着头发丝的香皂。
+
+不过根据教育部中小学财务规定手册，直接给老师送现金红包是不合适的。
+
+手册中解释："这种礼物可能会让收礼者对送礼者产生一种潜在义务，甚至可能导致受贿指控。"
+
+不过，更为详细的礼物规范则被教育部下放到各校自行决定。比如有些学校会允许老师保留额度在50纽元以内的购物卡，Epsom Normal Primary School的校规中就有这样的规定。
+
+与很多商家一样，Warehouse也精心挑选了一系列教师礼品供客户选择。这家大型连锁的线上购物体验主管Hannah Russell表示，2024年，浏览这一分类的人数比2023年增长了255%。
+
+惠灵顿家长Sarah有两个分别为7岁、10岁的孩子，她今年还没想好要给老师送什么礼物。
+
+前几年她选择买巧克力（她的孩子说老师经常会提到巧克力）或者一些坚果类零食，今年她考虑买些袜子。
+
+不过Sarah重申，本文中采访到的老师和Reddit的帖子中都说明了一个观点：给老师送礼物不是必须的。
+
+"我想很多人会觉得这是一个强制性的事情，但其实并不是。"
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+
+![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aeOlyrO_--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
+
+![Election 2026: Composite of NZ First leaders](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--e7YOtoXM--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHSYZB_election_2026_nz_first_leaders_jpg&q=75)
+
+![Wellington Beehive](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--p8jLsi3C--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJPARX_IMG_6241_jpeg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
+
+> 原文出處：[你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的](https://www.rnz.co.nz/news/chinese-featured/2979416/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---

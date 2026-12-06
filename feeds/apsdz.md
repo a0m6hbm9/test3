@@ -82,7 +82,7 @@
 ---
 ## 代表共和国总统，阿塔夫抵达安曼出席“战时维护人道”国际会议
 
-![圖片](https://www.aps.dz/cn/assets/article/c61ef2f133fea20e55c15123be8b2234.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc61ef2f133fea20e55c15123be8b2234.webp&q=75)
 
 代表共和国总统，阿塔夫抵达安曼出席“战时维护人道”国际会议
 
