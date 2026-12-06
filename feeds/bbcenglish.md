@@ -4,7 +4,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 05:26 UTC
+- 最新文章時間：2026-12-06 06:08 UTC
 
 ## US military executes Fort Hood attacker by firing squad
 
@@ -66,13 +66,13 @@ Police said the remains of a man in his 20s were found during a search and rescu
 
 
 ---
-## Watch: What we know about attack on Pakistan mine
+## Why 'housefishing' is making it harder for renters in New York to find a home
 
-*2026-12-05*
+*2026-12-06*
 
-Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
+BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.
 
-> 原文出處：[Watch: What we know about attack on Pakistan mine](https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why 'housefishing' is making it harder for renters in New York to find a home](https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -126,6 +126,16 @@ These are the games that caught our attention, and what they told us about the w
 
 
 ---
+## Watch: What we know about attack on Pakistan mine
+
+*2026-12-05*
+
+Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
+
+> 原文出處：[Watch: What we know about attack on Pakistan mine](https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## The Disney star who turned Eurovision setback into pop success
 
 *2026-12-06*
@@ -143,16 +153,6 @@ The singer's had a meteoric rise since almost pulling out of Junior Eurovision w
 From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.
 
 > 原文出處：[Do you need a back-up bank account? Why millions of people already have one](https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## OpenAI and Anthropic say their discovery prompted US encryption warning
-
-*2026-12-05*
-
-The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.
-
-> 原文出處：[OpenAI and Anthropic say their discovery prompted US encryption warning](https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -306,13 +306,13 @@ Former world number one Judd Trump will play China's reigning world champion Wu 
 
 
 ---
-## Frank stunned as Palace suffer late heartbreak twice in four days
+## Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole
 
 *2026-12-05*
 
-Bottom-placed Crystal Palace have twice led in stoppage time in the past few days only to not see out a win.
+Lewis Hamilton says he is "ecstatic" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.
 
-> 原文出處：[Frank stunned as Palace suffer late heartbreak twice in four days](https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole](https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

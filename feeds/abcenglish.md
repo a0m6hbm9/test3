@@ -4,15 +4,35 @@
 - 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 05:21 UTC
+- 最新文章時間：2026-12-06 06:34 UTC
 
-## Live: Jewish community gathers at Bondi for Chanukah and night of remembrance
+## Breaking: Chile's Niemann wins Australian Open in dramatic play-off
+
+*2026-12-06｜Luke Pentony*
+
+After surrendering a one-stroke lead on the final hole, Joaquin Niemann rebounds to defeat Ryo Hisatsune in a play-off at Kingston Heath.
+
+> 原文出處：[Breaking: Chile's Niemann wins Australian Open in dramatic play-off](https://www.abc.net.au/news/2026-12-06/australian-open-golf-joaquin-niemann-ryo-hisatsune-play-off/107466952)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Aussies claim bronze at first Women's Wheelchair Rugby World Championship
+
+*2026-12-06｜Henry Hanson*
+
+Australia's newest national team has carved out a slice of wheelchair rugby history, snaring a podium finish at the inaugural Women's World Championship in Paris.
+
+> 原文出處：[Aussies claim bronze at first Women's Wheelchair Rugby World Championship](https://www.abc.net.au/news/2026-12-06/australia-bronze-first-wheelchair-rugby-womens-world-champs/107467462)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Jewish community gathers at Bondi for Hanukkah and night of remembrance
 
 *2026-12-06｜Georgie Hewson, Luke Royes, Rex Siu, and Jeremy Cook*
 
-A heavy police presence is in place at a Chanukah event on Bondi beach which will honour the victims of last year's terror attack that killed 16 people. Follow live.
+A heavy police presence is in place at a Hanukkah event on Bondi beach which will honour the victims of last year's terror attack that killed 16 people. Follow live.
 
-> 原文出處：[Live: Jewish community gathers at Bondi for Chanukah and night of remembrance](https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Jewish community gathers at Bondi for Hanukkah and night of remembrance](https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -233,23 +253,3 @@ Koalas relocated to Cape Otway have been great for tourism, but amid a populatio
 The only thing bigger than Grace Cummings's theatrical, orchestral sound is the Australian artist's commanding voice and wild ideas.
 
 > 原文出處：[Botox and The Beatles inspire Grace Cummings's intense new album](https://www.abc.net.au/news/2026-12-06/grace-cummings-bloodhorse-beatles-botox-album-tour-dates/107395174)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 11 die in horror week on Queensland roads, with fears toll will rise
-
-*2026-12-05｜Owen Jacques*
-
-It has been a horror week on Queensland's roads, with 11 people dead after traffic accidents.
-
-> 原文出處：[11 die in horror week on Queensland roads, with fears toll will rise](https://www.abc.net.au/news/2026-12-06/horror-week-on-queensland-roads/107465790)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Transport infrastructure expert to lead review of Suburban Rail Loop
-
-*2026-12-05｜Larissa Ham*
-
-New Victorian Premier Jess Wilson announces a review of the first stage of the controversial Suburban Rail Loop, to be led by transport infrastructure expert Sir Rod Eddington.
-
-> 原文出處：[Transport infrastructure expert to lead review of Suburban Rail Loop](https://www.abc.net.au/news/2026-12-06/suburban-rail-loop-review-jess-wilson/107466924)｜授權：版權屬澳洲廣播公司（ABC）及公眾
