@@ -348,6 +348,116 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 
 ---
+## 13處投開票所票數相同　江啟臣、何欣純都要求說明 | 政治 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社記者 趙麗妍 台中6日電）國民黨立委江啟臣與民進黨台中市長當選人何欣純在選舉中有13處投開票所票數相同，中市選委會今天說，藍綠都有監票員，票開出來就是如此。江啟臣晚間要求中選會說明，何欣純則呼籲中市選委會回應。
+
+九合一選舉甫落幕，江啟臣與何欣純在13處投開票所都是同票。江啟臣今天在臉書（Facebook）發文提到，全國各地陸續出現選務疏失，台北市有「里長選舉有效票袋」丟失，台中市也有民眾反映「13處投開票所相同票數」及「開票唱票瑕疵」。
+
+江啟臣認為，中選會身為國家選舉的主辦機關，有義務逐一調查並說明，給所有候選人及全國人民一個交代，以彌平人民對於真相的疑慮與情緒。選舉勢必有輸贏，若選務爭議四起，影響選舉公平公正，將動搖國家民主基石，毀敗民主運作的正當性。
+
+何欣純也透過臉書發文表示，民主選舉是台灣作為一個民主國家的基石，任何人都不應該憑臆測否定民主選舉的結果，辦理此次市長選舉的台中市選舉委員會，主任委員是盧市府的黃崇典秘書長。
+
+何欣純呼籲市長盧秀燕及台中市選舉委員會，針對江啟臣的疑問盡速回應，並說明本次選舉辦理的情形。不要讓未經證實的謠言，抹煞選務人員辛苦的付出及台灣民主選舉的結果。
+
+台中市選委會則回應，投開票所開票公開透明，每一個投開票所都有藍、綠政黨監票員，以及民眾現場監票，票開出來就是如此，證明2人的支持者相當。（編輯：蕭博文）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[13處投開票所票數相同　江啟臣、何欣純都要求說明 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060191.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 中國461個氣象站刷新12月高溫紀錄　上海杭州破30度 | 兩岸 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社台北6日電）聖嬰現象導致氣候反常，中國華東、華中地區這2天熱如春夏，昨天461個國家級氣象站刷新同期最高氣溫紀錄。杭州往年在12月上旬平均最高溫攝氏13度，今天杭州、上海部分區域突破30度高溫。
+
+綜合澎湃新聞、中新網報導，中國5日有461個國家級氣象站刷新同期最高溫紀錄，上海、杭州等地在12月冬季卻熱得能穿短袖。
+
+北京、天津等地今天迎降雪天氣，最低氣溫跌至零度以下；而華東、華中多個城市今晨最低氣溫就打破當地12月最低氣溫的最高紀錄，南昌20.9度、上海徐家匯18.9度。
+
+上海今天早晨全市氣溫普遍在17度至20度之間，創下12月早晨的最暖紀錄。隨後氣溫迅速攀升，百年紀錄接連被改寫，上海市金山區和松江區氣溫在中午過後都突破30度。
+
+不只上海，杭州、南昌部分區域今天也出現30度高溫。杭州往年在12月上旬平均最高溫只有13度。（編輯： 馮昭 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中國461個氣象站刷新12月高溫紀錄　上海杭州破30度 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060190.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 伊朗首度准許女性考機車駕照　但上路仍得戴頭巾 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社德黑蘭6日綜合外電報導）伊朗警方首長今天表示，該國女性如今可以申請機車駕照，這是首度開放女性申請，但必須遵守當地服裝規定佩戴頭巾。
+
+法新社報導，伊朗法律並未明文禁止女性騎乘機車或速克達，但直到現在，駕照都只核發給男性。這使女性處於法律灰色地帶，即使事故並非她們的過失，她們也經常被追究責任。
+
+官媒伊朗通訊社（IRNA）報導，伊朗警察首長拉丹（Ahmad-Reza Radan）今天指出，在法律中的矛盾之處解決後，「如今已不再有任何法律上的禁令」。
+
+他表示，女性只要遵守4項規定即可申請駕照，其中包括佩戴頭巾。頭巾是伊朗法律規定女性必須佩戴的服飾。
+
+拉丹說：「我們期待女性取得駕照後，遵守安全規範及佩戴頭巾的規定，並在騎機車方面成為男性騎士的榜樣。」
+
+伊朗國營電視台今天播出的畫面顯示，有女性在德黑蘭一處考試場地，頭盔下戴著頭巾，蛇行繞過場地內的三角錐。
+
+自1979年伊斯蘭革命後不久，伊朗法律便規定女性在公共場合必須遵守嚴格的服裝規範，包括遮蓋頭部及頸部。
+
+2022年伊朗庫德族女子艾米尼（Mahsa Amini）因涉嫌違反服裝規定遭到逮捕，在拘留期間喪命，引發大規模抗議。自此之後，許多女性便不戴頭巾公開露面。（編譯： 陳正健 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[伊朗首度准許女性考機車駕照　但上路仍得戴頭巾 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060189.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視 | 國際 | 中央社 CNA
 
 *2026-12-06*
@@ -472,6 +582,8 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 *2026-12-06*
 
+![2026 CTPBA職業撞球巡迴賽高雄站6日落幕，名列頭號種子的台灣名將「天王殺手」柯秉中（圖）在冠軍戰連拿9局，奠定勝基，最終以11比3奪得冠軍。（CTPBA提供）中央社記者黎建忠傳真 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1350x900_wmkn_0_C20261206003008.jpg&q=75)
+
 （中央社記者 黎建忠 台北6日電）2026 CTPBA職業撞球巡迴賽高雄站今天落幕，名列頭號種子的台灣名將「天王殺手」柯秉中，在冠軍戰強勢出擊連拿9局，以11比3擊敗「科學怪人」許睿安，生涯第2度在賽事奪冠。
 
 柯秉中從今天登場的16強就陷入苦戰，對上劉正雄纏鬥126分鐘，才靠著搶尾局以10比9過關，他說：「很多衝球都沒球進，打到搶尾局，我的9號球沒進，想說要輸了，沒想到對手也發生失誤，才讓我幸運過關。」
@@ -501,90 +613,6 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[CTPBA職業撞球巡迴賽高雄站　柯秉中連拿9局賽史2度奪冠 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612060184.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 法國青少年提議政府修法　年滿16歲享有投票權 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社巴黎6日綜合外電報導）法國高中生長達數月上街抗議，要求政府改善學習環境後，部分學生呼籲當局修法讓年滿16歲青少年享有投票權，以便參與明年總統大選投票。
-
-17歲學生布魯恩（Brune）在一場示威活動中告訴法新社她感到無奈，因為自己無法在明年登場的兩輪制總統大選投票，選出現任總統馬克宏（Emmanuel Macron）的繼任者。
-
-布魯恩認為「這同樣影響到我的未來」，並表示民調顯示極右派將在第一輪投票中領先，指出「做決定的人終究是享有龐大特權的年長者」。
-
-部分高中生協會領袖上週在社運人士和學者支持下，於「世界報」（Le Monde）撰文要求政府將投票年齡從18歲下修至16歲。
-
-他們在投書中表示：「為什麼我們滿16歲就可以工作、繳稅、撫養孩子、創立公司或協會、甚至入獄服刑…卻依然沒有投票權？開放另外170萬名年輕人投票，將使我們的訴求更具份量，還有助於重新平衡選民結構。」
-
-不過，同樣在抗議現場受訪的16歲青少年瑪格達（Magda）認為，在她這個年紀的一些人仍需透過高中教育探索和形塑人格，「我看到很多人還沒準備好投票，這也包括年滿18歲的人」。
-
-17歲青少年瑪格（Margot）說，她非常贊成下修法定投票年齡，前提是政府須先提供適當的公民教育。
-
-瑪格指出：「許多人甚至沒有機會對政治產生興趣。他們覺得自己完全被排除在整個體制外，因為從來沒有人與他們對話。」
-
-分析師貝多克（Camille Bedock）表示，其他國家的研究顯示下修投票年齡有助於抑制棄投率，因為它能鞏固「一個能維持一輩子的習慣」。
-
-貝多克強調，年滿16歲投票「對選舉參與度的正面影響，較18歲投票更為顯著」。（編譯： 洪啓原 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[法國青少年提議政府修法　年滿16歲享有投票權 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060183.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 台灣紀錄片登新加坡影展　呈現民間信仰與人情 | 娛樂 | 中央社 CNA
-
-*2026-12-06*
-
-![描繪台灣民間信仰的紀錄片「三清：有祢我不怕」6日在新加坡放映。駐新加坡副代表吳文齡（右）、導演陳毅（中）等人合影。中央社記者吳昇鴻新加坡攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x900_wmky_0_C20261206000150.jpg&q=75)
-
-（中央社記者 吳昇鴻 新加坡6日專電）描繪台灣民間信仰的紀錄片「三清：有祢我不怕」等作品，本週在新加坡放映，台灣導演與新加坡觀眾互動交流，分享民間信仰與文化習俗的敬仰精神。
-
-新加坡天視國際電影節於12月4日至6日舉行，今天放映台灣紀錄片「地方臉譜」及「三清：有祢我不怕」，電影節總監林國清等人出席活動。
-
-2025年台星貨品貿易總額達新幣1703億元（約新台幣4.24兆元），年增46%，台灣首度超越中國及馬來西亞，成為新加坡全球最大貿易夥伴。
-
-駐新加坡副代表吳文齡今天出席電影節活動表示，今年雙邊貿易額同樣亮眼；然而，兩地在文化上的連結更是深厚，信仰展現民間凝聚力，不僅跨越地理距離，也是維繫人民情誼溫暖的管道。
-
-「三清：有祢我不怕」導演陳毅也到新加坡交流，他向新加坡觀眾分享拍攝紀錄片的心路歷程。
-
-他表示，台灣人民對宗教文化的敬仰精神深厚，透過鏡頭能將每個值得被傳承與敘述的故事傳遞出來，非常有意義。
-
-「三清：有祢我不怕」以台灣民間信仰文化為核心，透過導演自身視角，帶領觀眾走入宮廟世界。電影記錄多間宮廟，也呈現信徒在人生低潮等不同階段時，透過信仰重新獲得力量的故事。（編輯：張芷瑄）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台灣紀錄片登新加坡影展　呈現民間信仰與人情 | 娛樂 | 中央社 CNA](https://www.cna.com.tw/news/amov/202612060182.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -826,21 +854,37 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 
 ---
-## 7艘共艦1艘公務船擾台　國軍嚴密監控 | 政治 | 中央社 CNA
+## 法國青少年提議政府修法　年滿16歲享有投票權 | 國際 | 中央社 CNA
 
 *2026-12-06*
 
-（中央社記者台北6日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、1艘公務船，以及1架共機越中線侵擾北部空域，國軍運用任務機艦及岸置飛彈系統嚴密監控與應處。
+（中央社巴黎6日綜合外電報導）法國高中生長達數月上街抗議，要求政府改善學習環境後，部分學生呼籲當局修法讓年滿16歲青少年享有投票權，以便參與明年總統大選投票。
 
-國防部上午公布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、1艘公務船及2架次共機，其中1架共機侵擾北部空域。
+17歲學生布魯恩（Brune）在一場示威活動中告訴法新社她感到無奈，因為自己無法在明年登場的兩輪制總統大選投票，選出現任總統馬克宏（Emmanuel Macron）的繼任者。
 
-國防部強調，國軍運用任務機艦及岸置飛彈系統嚴密監控與應處。（編輯：蘇志宗）1151206
+布魯恩認為「這同樣影響到我的未來」，並表示民調顯示極右派將在第一輪投票中領先，指出「做決定的人終究是享有龐大特權的年長者」。
+
+部分高中生協會領袖上週在社運人士和學者支持下，於「世界報」（Le Monde）撰文要求政府將投票年齡從18歲下修至16歲。
+
+他們在投書中表示：「為什麼我們滿16歲就可以工作、繳稅、撫養孩子、創立公司或協會、甚至入獄服刑…卻依然沒有投票權？開放另外170萬名年輕人投票，將使我們的訴求更具份量，還有助於重新平衡選民結構。」
+
+不過，同樣在抗議現場受訪的16歲青少年瑪格達（Magda）認為，在她這個年紀的一些人仍需透過高中教育探索和形塑人格，「我看到很多人還沒準備好投票，這也包括年滿18歲的人」。
+
+17歲青少年瑪格（Margot）說，她非常贊成下修法定投票年齡，前提是政府須先提供適當的公民教育。
+
+瑪格指出：「許多人甚至沒有機會對政治產生興趣。他們覺得自己完全被排除在整個體制外，因為從來沒有人與他們對話。」
+
+分析師貝多克（Camille Bedock）表示，其他國家的研究顯示下修投票年齡有助於抑制棄投率，因為它能鞏固「一個能維持一輩子的習慣」。
+
+貝多克強調，年滿16歲投票「對選舉參與度的正面影響，較18歲投票更為顯著」。（編譯： 洪啓原 ）1151206
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -850,7 +894,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[7艘共艦1艘公務船擾台　國軍嚴密監控 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060015.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[法國青少年提議政府修法　年滿16歲享有投票權 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060183.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1075,52 +1119,6 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[立陶宛傳統賽跑慶佳節　數千名耶誕老人參賽添歡樂 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060174.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## Windows XP藍天綠地經典桌布拍攝者癌逝　享壽84歲 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社舊金山5日綜合外電報導）Windows XP系統的使用者對藍天白雲配上綠草地的預設桌布一定不陌生，它普遍被視為史上觀看次數最多的照片，其拍攝者歐里爾已於上月去世，享壽84歲。
-
-「舊金山紀事報」（San Francisco Chronicle）報導，灣區（Bay Area）攝影師歐里爾（Chuck O'Rear）的妻子表示，歐里爾與癌症短暫搏鬥後，11月17日在北卡羅來納州漢德森維爾（Hendersonville）與世長辭。
-
-歐里爾在加州索諾瑪郡（Sonoma County）拍攝到的翠綠色起伏山坡，後來成為微軟（Microsoft）Windows XP預設桌布。
-
-這張名為Bliss的照片幾乎是在偶然間於1996年1月拍成。歐里爾2021年告訴「時人雜誌」（People），當時他開車行經納帕郡（Napa County）與索諾瑪郡交界附近的121號公路，途中停車拍下冬雨過後綠草鮮亮的山坡。
-
-微軟後來選中這張照片，用於2001年推出的Windows XP。這套作業系統後來在全球數以億計的電腦上運作，讓歐里爾的照片成為攝影史上最多人看過的影像之一。
-
-歐里爾2010年告訴「聖赫勒拿星報」（St. Helena Star）：「攝影師都希望因為自己創作的照片而成名。但這不是我『創作』的。我只是恰巧在對的時間出現在那裡，把它記錄下來。」
-
-根據舊金山紀事報，歐里爾1978年共同創立的Westlight是美國早期的圖庫公司之一。公司後來被總部位於西雅圖（Seattle）的影像公司Corbis收購，而後者是由微軟共同創辦人比爾蓋茲（Bill Gates）擁有。這起收購案最終讓微軟看見歐里爾的照片。
-
-歐里爾原本將Bliss命名為「田園綠丘」（Bucolic Green Hills），其飽和的色彩來自富士Velvia底片。
-
-他說，微軟工程師起初懷疑照片經過數位修圖，因為其中的綠色與藍色實在太過鮮明，其實並沒修圖。
-
-據報Windows XP版本確實移除原始照片中一隻幾乎看不見的老鷹。
-
-由於保密協議，微軟購買這張照片的金額始終不曾公開。歐里爾曾說，這筆款項「非比尋常」。（編譯： 楊昭彥 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[Windows XP藍天綠地經典桌布拍攝者癌逝　享壽84歲 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060172.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1431,60 +1429,6 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[財新：Megaspeed崛起　源於中國對於高階算力需求 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060092.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 政府因應跨國鎮壓  檢察官林達：有修法補強必要 | 兩岸 | 中央社 CNA
-
-*2026-12-06*
-
-![由國防政策與戰略研究學會、台灣社區關懷協會、台灣教授協會共同舉辦的「2026國安論壇」6日在台北濟南教會舉行。檢察官林達接受媒體訪問。中央社記者呂佳蓉攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x900_wmky_0_C20261206000050.jpg&q=75)
-
-（中央社記者 呂佳蓉 台北6日電）對於政府如何因應跨國鎮壓，檢察官林達今天表示，目前法律顯然仍是以傳統刑法處理這類案件，這部分有修法補強的必要，應該參考美國的制度，設立獨立的「跨國迫害罪」，讓整體法治規範更加完備。
-
-由國防政策與戰略研究學會、台灣社區關懷協會、台灣教授協會共同舉辦的「2026國安論壇」今天在台北濟南教會舉行。林達在2025年被國台辦列為「台獨打手、幫凶」名單，他在論壇前接受媒體採訪時做上述表示。
-
-林達說，目前台灣的國安法治防線，在因應跨國迫害部分似乎法律較為不備。如果境外敵對勢力或外國政府透過代理人，在台灣對國人進行傷害罪、恐嚇罪、毀損罪，現行法律只能以傳統的普通傷害罪處理，刑度相對較輕，而且屬於告訴乃論。
-
-他說，如果這些行為背後是受到外國勢力操控，應該進一步往上溯源，相關罪刑也應更重。目前法律顯然仍是以傳統刑法處理這類案件，因此認為這部分有修法補強的必要。
-
-林達指出，可以從幾個方面著手。第一，加重刑罰；第二，將相關犯罪改為非告訴乃論，讓檢警有可能往上追源，否則被害人不提告，相關案件就可能無法調查；第三，針對跟蹤騷擾，或是在集會現場對特定人士進行威脅等行為，可能無法達到現行刑法傷害罪的概念，可是用傳統的「跟蹤騷擾防制法」又須與性與性別有關，所以就變成逸脫了法律的制裁。
-
-林達強調，應該考慮參考美國的制度，設立獨立的「跨國迫害罪」，讓整體法治規範更加完備。最主要的目的，是保障台灣人民的言論自由，以及集會結社自由上充分獲得保障。
-
-對於記者進一步詢問，是否要進行「反滲透法」修法，或是另外制定一部新的法律？林達表示，可在「反滲透法」這一法典下，加設條文就夠了。
-
-此前國台辦將林達列入「台獨打手、幫兇」名單，林達說，目前生活上沒有感受到特別的影響，「當然，外國政府有自己政府的作為，我們無法干涉外國政府。但至少我們可以在台灣、我們國家內對我們法治進行完善的保護」。
-
-林達強調，一般民眾有可能只是參加集會、結社活動，或發表某些言論，就因此受到威脅或迫害，甚至只是單純參加集會、結社活動，就被蒐證、拍照回傳。
-
-林達表示，這些行為可能在台灣本就是在言論自由的範圍下，希望至少在自己的國境內，人民能夠享有充分的自由，這才是憲法應該保障的環境。
-
-對於現今有不少跨國鎮壓案件涉及在地協力者，林達表示，目前的情況是，可能涉及黑道組織，也可能涉及徵信業者，或是其他在台灣受到收買的人。如果只是處理表面上執行行為的人，就無法真正遏止這類行為。
-
-林達提到，政府應該進一步向上溯源。首先不能只把這類案件視為單純的傷害罪，而應該意識到這些行為背後可能涉及有組織、有計畫的犯罪行為。
-
-他認為，在法律制度上，應該提高相關犯罪的刑責，並考慮將其改為非告訴乃論，讓檢警有權責往上溯源，只有抓得到他，才有可能有效遏止未來類似事件再次發生。如果法律界線更加明確，在台的協力者就會有所顧忌，甚至可能因此放棄相關行為。
-
-林達說，如此一來會提高境外勢力收買在地協力者的成本，讓他們更難找到願意配合的人。（編輯：邱國強）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[政府因應跨國鎮壓  檢察官林達：有修法補強必要 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060090.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2063,3 +2007,37 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[輝達內控風波　投顧：台股短線震盪長線看多 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050106.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 大立光11月營收49.79億元年月雙減　估12月動能下滑 | 證券 | 中央社 CNA
+
+*2026-12-05*
+
+（中央社記者趙敏雅台北5日電）光學鏡頭廠大立光自結11月合併營收新台幣49.79億元，月減15%、年減6%，大立光表示，市場進入淡季，預估12月出貨動能將較11月下滑。
+
+大立光今年前11月累計合併營收557.07億元，年增0.32%。
+
+以11月出貨鏡頭規格來看，大立光2000萬畫素以上的高階鏡頭占比約10%以內，千萬畫素等級鏡頭占比約70%至80%，800萬畫素等級占10%以內，其他產品占比約10%至20%。
+
+大立光近期公告，斥資新台幣逾5億元取得廠務工程及設備，交易對象為中瑞工程股份有限公司，目的為供生產及營運用。法人認為，大立光加快共同封裝光學（CPO）布局腳步。
+
+大立光董事長林恩平先前表示，光纖陣列（FA）已通過客戶認證，預計2027年第2季底建置產能；因應客戶要求，大立光也將業務延伸至光纖陣列單元（FAU），已向客戶展示產線，預計2027年下半年量產。（編輯：林淑媛）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[大立光11月營收49.79億元年月雙減　估12月動能下滑 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050040.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

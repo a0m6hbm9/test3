@@ -18,16 +18,6 @@ Jonathan Reynolds says blocking progress in the sector would see the UK lose acc
 
 
 ---
-## Two men arrested after girl dies crossing Channel
-
-*2026-12-06*
-
-Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.
-
-> 原文出處：[Two men arrested after girl dies crossing Channel](https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Police probe part of Lucy Letby investigation
 
 *2026-12-06*
@@ -35,6 +25,16 @@ Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Polic
 The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
 
 > 原文出處：[Police probe part of Lucy Letby investigation](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Two men arrested after girl dies crossing Channel
+
+*2026-12-06*
+
+Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.
+
+> 原文出處：[Two men arrested after girl dies crossing Channel](https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,16 +228,6 @@ A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winn
 
 
 ---
-## Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?
-
-*2026-12-06*
-
-Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.
-
-> 原文出處：[Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?](https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Why Euro 2028 draw is so complicated - and what it means for the co-hosts
 
 *2026-12-06*
@@ -245,3 +235,13 @@ Manchester United co-chair Avi Glazer speaks about the protests that caused Satu
 The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.
 
 > 原文出處：[Why Euro 2028 draw is so complicated - and what it means for the co-hosts](https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?
+
+*2026-12-06*
+
+Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.
+
+> 原文出處：[Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?](https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
