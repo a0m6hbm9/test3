@@ -1,3 +1,23 @@
+## Iran allows women to get motorcycle licenses, with hijab mandatory
+
+*2026-12-06*
+
+Iran has opened the way for women to obtain motorcycle licenses for the first time, ending years of legal uncertainty. But applicants must still follow strict safety rules and wear the mandatory hijab.
+
+> 原文出處：[Iran allows women to get motorcycle licenses, with hijab mandatory](https://www.dw.com/en/iran-allows-women-to-get-motorcycle-licenses-with-hijab-mandatory/a-80153641?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Gambia: President Adama Barrow wins re-election
+
+*2026-12-06*
+
+Gambia's electoral commission says incumbent Adama Barrow, who came to power a decade ago, has secured a third term.
+
+> 原文出處：[Gambia: President Adama Barrow wins re-election](https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation
 
 *2026-12-06*
@@ -975,23 +995,3 @@ Every three days in Germany, a man kills his wife or ex-partner. Every 10 minute
 The Court of Arbitration for Sport has reinstated Senegal as 2025 AFCON champions, overturning a CAF decision that stripped them of the title. Morocco, previously declared winners, are confirmed runners-up.
 
 > 原文出處：[CAS reinstates Senegal as 2025 AFCON champions](https://www.dw.com/en/cas-reinstates-senegal-as-2025-afcon-champions/a-80021027?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Bombed factories, billion-dollar opportunity: Why German companies are staying in Ukraine
-
-*2026-11-24*
-
-German companies remain committed to Ukraine despite million-dollar losses, an unreliable energy supply and a shortage of skilled workers. They are betting on new markets and long-term growth.
-
-> 原文出處：[Bombed factories, billion-dollar opportunity: Why German companies are staying in Ukraine](https://www.dw.com/en/bombed-factories-billion-dollar-opportunity-why-german-companies-are-staying-in-ukraine/a-80030201?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## How cautious investors are struggling to avoid the AI bubble
-
-*2026-11-24*
-
-From Nvidia to Coreweave, AI and tech stocks have swung sharply in recent months. Some investors still see plenty of room to run, while others are trying to diversify — and finding it harder than expected.
-
-> 原文出處：[How cautious investors are struggling to avoid the AI bubble](https://www.dw.com/en/how-cautious-investors-are-struggling-to-avoid-the-ai-bubble/a-80016412?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

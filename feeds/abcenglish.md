@@ -1,3 +1,93 @@
+## The 'sick, anxious' feeling of losing a lifetime of superannuation
+
+*2026-12-06｜Nassim Khadem*
+
+About 600 Australian retail investors who lost $160 million in the collapse of the Australian Fiduciaries fund are fighting to recover their money.
+
+> 原文出處：[The 'sick, anxious' feeling of losing a lifetime of superannuation](https://www.abc.net.au/news/2026-12-07/600-australians-lost-super-after-australian-fiduciaries-collapse/107457524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## With no set recession definition, knowing when we're in one can be hazy
+
+*2026-12-06｜Margaret Burin, Jessica Riga, Joshua Byrd, Jarrod Fankhauser, and Matt Liddy*
+
+Between rate hikes, inflation and rising unemployment, it can be hard to avoid talk of a possible recession. But if it happens, how and when will we know? And as the cost of living bites, does it even matter?
+
+> 原文出處：[With no set recession definition, knowing when we're in one can be hazy](https://www.abc.net.au/news/2026-12-07/is-australia-heading-for-recession-how-to-know/107424732)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## What's it like to be unemployed right now?
+
+*2026-12-06*
+
+The ABC wants to speak to people who have lost their job or are trying to find a job.
+
+> 原文出處：[What's it like to be unemployed right now?](https://www.abc.net.au/news/2026-12-07/unemployment-call-out/107452976)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## With Treaty on the line, two artists explore an uncomfortable history
+
+*2026-12-06｜Katherine Smyrk*
+
+A First Nations artist and her friend who descends from generations of settler colonialists bring their unique art practices together in an unflinching and remarkable look at Australia's frontier history.
+
+> 原文出處：[With Treaty on the line, two artists explore an uncomfortable history](https://www.abc.net.au/news/2026-12-07/arts-uncomfortable-truth-exhibition-maree-clarke-megan-evans/107445736)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Test your buzzers, it's time for the history quiz
+
+*2026-12-06*
+
+This week we will grill you on James Bond characters, 80s films and Aussie cricketers.
+
+> 原文出處：[Test your buzzers, it's time for the history quiz](https://www.abc.net.au/news/2026-12-07/this-week-in-history-quiz-december-7/107462876)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Do we really need to drink two litres of water a day?
+
+*2026-12-06*
+
+We've all heard the advice to drink two litres of water a day to stay properly hydrated. But how much do you really need?
+
+> 原文出處：[Do we really need to drink two litres of water a day?](https://www.abc.net.au/news/2026-12-07/do-we-really-need-to-drink-two-litres-of-water-a-day/107457720)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Victorian Labor secretly deferred promised mental health funding
+
+*2026-12-06｜Jesse Thompson*
+
+Internal documents reveal a decision to defer promised funding for mental health support was hidden in the 2024 Victorian budget.
+
+> 原文出處：[Victorian Labor secretly deferred promised mental health funding](https://www.abc.net.au/news/2026-12-07/victorian-mental-health-housing-support-funding-deferred/107463970)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Albanese wants to hold the centre, but the biggest threat is on his left
+
+*2026-12-06｜Patricia Karvelas*
+
+The results of the Victorian election have suddenly shown Labor hardheads that polarisation is coming for them.
+
+> 原文出處：[Albanese wants to hold the centre, but the biggest threat is on his left](https://www.abc.net.au/news/2026-12-07/greens-election-result-labor/107467814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Will the rate of inflation ever again lead with a two?
+
+*2026-12-06｜Jessica Irvine*
+
+The Reserve Bank is meeting on Monday and Tuesday to discuss inflation. But opinions are divided on the best way forward for Australia’s economy.
+
+> 原文出處：[Will the rate of inflation ever again lead with a two?](https://www.abc.net.au/news/2026-12-07/will-inflation-rate-ever-again-lead-with-two/107463932)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Top Democratic senator Chuck Schumer announces 2028 retirement
 
 *2026-12-06*
@@ -155,93 +245,3 @@ A popular Christmas attraction in Adelaide's inner west will close as works are 
 Inaugural Perth Bears coach Mal Meninga is charged with drink driving after blowing 0.081 in a roadside breath test on Saturday.
 
 > 原文出處：[Bears board to meet after coach Mal Meninga charged with drink driving](https://www.abc.net.au/news/2026-12-06/mal-meninga-perth-bears-coach-drink-driving/107467398)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Two people die after charter boat capsizes off Bellarine Peninsula
-
-*2026-12-06*
-
-Two people have died after a charter boat carrying eight people capsized off the Bellarine Peninsula this morning.
-
-> 原文出處：[Two people die after charter boat capsizes off Bellarine Peninsula](https://www.abc.net.au/news/2026-12-06/charter-boat-barwon-heads-deaths-victoria-police/107467296)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Amputation or experimental surgery? A tough decision for this boy's parents
-
-*2026-12-06｜Lauren Roberts*
-
-Lifesaving cancer surgery left Haider Bilal with a 14cm difference between his left and right leg. Here's how doctors helped it partially regrow.
-
-> 原文出處：[Amputation or experimental surgery? A tough decision for this boy's parents](https://www.abc.net.au/news/health/2026-12-06/sarcoma-cancer-treatment-leg-grow/107442816)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## British spy chief warns AI could have 'catastrophic risks'
-
-*2026-12-06*
-
-The chief of MI6 says the world must prepare for a period of "broad, complex cyber disruption", warning AI threatens to undermine global defences if development is left unchecked.
-
-> 原文出處：[British spy chief warns AI could have 'catastrophic risks'](https://www.abc.net.au/news/2026-12-06/british-spy-chief-blaise-metreweli-warns-of-ai-risks/107467186)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## What fans and critics are saying about the cosy new Pride and Prejudice
-
-*2026-12-06｜Vyshnavee Wijekumar*
-
-Jane Austen's immortal Regency-era classic stars 30-year-old breakout actor from The Crown, Emma Corrin, and has found a new audience.
-
-> 原文出處：[What fans and critics are saying about the cosy new Pride and Prejudice](https://www.abc.net.au/news/2026-12-06/pride-and-prejudice-2026-emma-corrin-jack-lowden/107463064)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Poems capture devastation and beauty of life and death in paediatric ICU
-
-*2026-12-06｜Sharnie Kim and Adam Stephen*
-
-Melanie Jansen regularly sees people's utter devastation while working in paediatric intensive care. The Brisbane doctor has turned to writing poetry to help cope with the emotional toll of her job.
-
-> 原文出處：[Poems capture devastation and beauty of life and death in paediatric ICU](https://www.abc.net.au/news/2026-12-06/doctor-poetry-captures-life-and-death-in-paediatric-icu/107457662)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## AI smoke camera won't replace existing fire detection in new trial
-
-*2026-12-06｜Kate Forrester*
-
-Authorities say four AI-cameras will help WA battle bushfires in the state's southern forests.
-
-> 原文出處：[AI smoke camera won't replace existing fire detection in new trial](https://www.abc.net.au/news/2026-12-06/artificial-intelligence-cameras-bushfire-smoke-western-australia/107458174)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Union says blaze at fire station a 'damning' indictment of former Vic govt
-
-*2026-12-06*
-
-Firefighters have sprung into action after a truck fire at Clayton fire station, in Melbourne's south-east.
-
-> 原文出處：[Union says blaze at fire station a 'damning' indictment of former Vic govt](https://www.abc.net.au/news/2026-12-06/fire-truck-catches-alight-clayton-station-melbourne/107467106)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Dingo pup's lucky rescue from collapsed den in Simpson Desert
-
-*2026-12-06｜Leah MacLennan*
-
-An outback adventurer has rescued a young dingo trapped in a collapsed den in the Simpson Desert after the pup's mother helped to raise the alarm.
-
-> 原文出處：[Dingo pup's lucky rescue from collapsed den in Simpson Desert](https://www.abc.net.au/news/2026-12-06/outback-adventurers-rescue-dingo-stuck-in-simpson-desert/107462574)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Triathlete Mick Bray set to retire after 37 Ironman events
-
-*2026-12-06｜Georgia Loney and Neve Brissenden*
-
-After completing 37 of some of the toughest triathlons in the world, this 60-year-old is calling it a day
-
-> 原文出處：[Triathlete Mick Bray set to retire after 37 Ironman events](https://www.abc.net.au/news/2026-12-06/busselton-triathlete-mick-bray-retire-ironman/107463682)｜授權：版權屬澳洲廣播公司（ABC）及公眾

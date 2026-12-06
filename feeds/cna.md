@@ -336,6 +336,56 @@
 
 
 ---
+## 法國瑪琳．雷朋會晤梅洛尼　盼攜手義大利、西班牙重塑歐洲 | 國際 | 中央社 CNA
+
+*2026-12-07*
+
+（中央社羅馬6日綜合外電報導）義大利總理梅洛尼與法國總統大選聲勢高漲的參選人瑪琳．雷朋今天在羅馬會面。歐洲保守派與極右派政黨氣勢正盛，尋求擴大影響力並且探索結盟的可能性。
+
+美聯社報導，瑪琳．雷朋（Marine Le Pen）在社群平台X發布一段會面短片，表示獲梅洛尼（Giorgia Meloni）接見讓她「深感榮幸」。
+
+瑪琳．雷朋今天稍晚在羅馬一場保守派集會中向數千人發表演說。梅洛尼昨天也在這項活動中致詞。
+
+瑪琳．雷朋在演說中駁斥歐洲正「不可避免地走向衰落」的觀點，並表示：「眼前發生的事有著不同的本質：我們正在見證一場重大轉型。」梅洛尼坐在台下第一排聆聽著。
+
+法新社報導，瑪琳．雷朋於演說後告訴記者，法國、義大利和西班牙「可以在一系列議題、甚至一系列計畫上抱持相同願景，例如重新啟動地中海聯盟（Union for the Mediterranean）」。
+
+她在古羅馬競技場馬克西穆斯競技場（Circus Maximus）發表演說，多次引述義大利文藝復興歷史，呼籲歐洲迎來類似的復興。
+
+梅洛尼領導著義大利共和時期任期最長的單屆政府。近年來，她已躋身歐洲右派最具影響力人物之列。
+
+她憑藉義大利兄弟黨（Brothers of Italy）的強硬右派政綱上台，但執政風格大致上採取務實保守派路線，與歐洲聯盟夥伴維持緊密關係，並且透過北大西洋公約組織（NATO）支持西方在烏克蘭和歐洲安全議題上的關鍵政策。她也敦促中間偏右和極右派政黨在移民和氣候變遷等議題上尋求共識。
+
+明年春季的選舉將是瑪琳．雷朋第4度角逐法國總統大位，可能是她所屬主張民族主義和反移民的國民聯盟（National Rally）迄今最有希望掌權的機會。她多年以來一直努力擴大這個政黨的支持度。
+
+瑪琳．雷朋也在羅馬會晤長期盟友義大利副總理薩爾維尼（Matteo Salvini）。薩爾維尼所屬的聯盟黨（Lega）與國民聯盟在歐洲議會同屬一個黨團。
+
+法國是歐盟最重要國家之一，若瑪琳．雷朋明年勝選，將成為歐洲政治的分水嶺。她長期對這個27國聯盟抱持敵意，而法國傳統上在其中扮演領導角色。她可能嘗試在施政上與義大利及西班牙的保守派或極右派政府保持一致。
+
+西班牙保守派人民黨（Popular Party）在上個月的全國大選中贏得最多席次，極右派的民聲黨（Vox）預料將於下個月加入聯合政府。這將是馬德里政壇一個重要轉折，因為自從獨裁者佛朗哥（Francisco Franco）1975年去世以來，極右派政黨就未曾參與執政。
+
+民聲黨黨魁阿巴斯卡爾（Santiago Abascal）也預定未來幾天前往羅馬，與梅洛尼和薩爾維尼會面。（編譯： 何宏儒 ）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[法國瑪琳．雷朋會晤梅洛尼　盼攜手義大利、西班牙重塑歐洲 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷 | 國際 | 中央社 CNA
 
 *2026-12-07*
@@ -551,58 +601,6 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[伊朗首度准許女性考機車駕照　但上路仍得戴頭巾 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060189.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## CNN：中企名列美國黑名單　疑仍靠輝達晶片訓練AI模型 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-![示意圖。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F960x640_wmkn_547161400818_0.jpg&q=75)
-
-（中央社紐約6日綜合外電報導）美國有線電視新聞網（CNN）獨家取得的最新研究指出，名列美國商務部黑名單的中國人工智慧（AI）業者「智譜」用於訓練自家AI模型的算力，似乎高度仰賴輝達晶片。
-
-輝達（Nvidia）執行長黃仁勳在國會山莊（Capitol Hill）度過備受煎熬的一週後，情報公司Tesari這項最新發現，讓外界對於輝達落實出口管制的做法產生更多質疑。
-
-Tesari的最新研究根據中國企業登記等資料，查出智譜（Zhipu）與中國雲端運算業者「首都在線」（Capital Online）往來密切，而首都在線將輝達列為其多數運算晶片的供應商。
-
-首都在線還與另一家中國運算業者「安聯通」（AN-Link）的母公司共同建置一座資料中心，輝達官網則將安聯通列為合作夥伴。
-
-CNN自行查閱中國企業資料與媒體報導後，證實了Tesari的研究發現。
-
-CNN已向這3家中國企業徵詢回應。而智譜曾在2025年12月於香港首次公開募股（IPO）的公開說明書中表示，自2023年8月起，就未曾購買任何受美國出口管制的輝達晶片。
-
-根據CNN，智譜在中國AI熱潮中扮演關鍵角色，但也因涉嫌助長中國駭客能力，日益受到美國官員檢視。商務部去年將智譜及其子公司列入所謂「實體清單」，禁止這家公司在未取得美國政府核發許可的情況下，購買美國先進晶片或其他技術。
-
-今年9月，美國聯邦機關指控數家中國AI業者，以「工業規模」竊取美國AI公司的營業秘密，智譜也是其中之一。Anthropic則指控智譜抄襲旗下Claude模型。
-
-美國聯邦眾議院美中戰略競爭特別委員會上月公布的調查更指出，與共軍駭客部隊有關的人員，曾多次造訪位於北京的智譜總部。
-
-智譜AI模型是開源駭客工具Artex採用的多種模型之一，而美國官員懷疑，這款工具涉及近期多起針對美國聯邦機構的網路攻擊，受害機構包括中央情報局（CIA）。
-
-Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這樣的業者，有什麼合法途徑可以使用或持有輝達晶片等美國技術。
-
-美中戰略競爭特別委員會主席穆勒納爾（John Moolenaar）告訴CNN，這項研究「凸顯國會為何必須緊急通過出口管制措施，以維護國家安全，並擴大我們在AI競賽中對中國的領先優勢」。
-
-他說：「絕對不能讓中國共產黨取得我國最先進的技術，再用來對付我們。」（編譯： 楊昭彥 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[CNN：中企名列美國黑名單　疑仍靠輝達晶片訓練AI模型 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060188.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -844,6 +842,58 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 
 ---
+## CNN：中企名列美國黑名單　疑仍靠輝達晶片訓練AI模型 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+![示意圖。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F960x640_wmkn_547161400818_0.jpg&q=75)
+
+（中央社紐約6日綜合外電報導）美國有線電視新聞網（CNN）獨家取得的最新研究指出，名列美國商務部黑名單的中國人工智慧（AI）業者「智譜」用於訓練自家AI模型的算力，似乎高度仰賴輝達晶片。
+
+輝達（Nvidia）執行長黃仁勳在國會山莊（Capitol Hill）度過備受煎熬的一週後，情報公司Tesari這項最新發現，讓外界對於輝達落實出口管制的做法產生更多質疑。
+
+Tesari的最新研究根據中國企業登記等資料，查出智譜（Zhipu）與中國雲端運算業者「首都在線」（Capital Online）往來密切，而首都在線將輝達列為其多數運算晶片的供應商。
+
+首都在線還與另一家中國運算業者「安聯通」（AN-Link）的母公司共同建置一座資料中心，輝達官網則將安聯通列為合作夥伴。
+
+CNN自行查閱中國企業資料與媒體報導後，證實了Tesari的研究發現。
+
+CNN已向這3家中國企業徵詢回應。而智譜曾在2025年12月於香港首次公開募股（IPO）的公開說明書中表示，自2023年8月起，就未曾購買任何受美國出口管制的輝達晶片。
+
+根據CNN，智譜在中國AI熱潮中扮演關鍵角色，但也因涉嫌助長中國駭客能力，日益受到美國官員檢視。商務部去年將智譜及其子公司列入所謂「實體清單」，禁止這家公司在未取得美國政府核發許可的情況下，購買美國先進晶片或其他技術。
+
+今年9月，美國聯邦機關指控數家中國AI業者，以「工業規模」竊取美國AI公司的營業秘密，智譜也是其中之一。Anthropic則指控智譜抄襲旗下Claude模型。
+
+美國聯邦眾議院美中戰略競爭特別委員會上月公布的調查更指出，與共軍駭客部隊有關的人員，曾多次造訪位於北京的智譜總部。
+
+智譜AI模型是開源駭客工具Artex採用的多種模型之一，而美國官員懷疑，這款工具涉及近期多起針對美國聯邦機構的網路攻擊，受害機構包括中央情報局（CIA）。
+
+Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這樣的業者，有什麼合法途徑可以使用或持有輝達晶片等美國技術。
+
+美中戰略競爭特別委員會主席穆勒納爾（John Moolenaar）告訴CNN，這項研究「凸顯國會為何必須緊急通過出口管制措施，以維護國家安全，並擴大我們在AI競賽中對中國的領先優勢」。
+
+他說：「絕對不能讓中國共產黨取得我國最先進的技術，再用來對付我們。」（編譯： 楊昭彥 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[CNN：中企名列美國黑名單　疑仍靠輝達晶片訓練AI模型 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060188.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視 | 國際 | 中央社 CNA
 
 *2026-12-06*
@@ -1007,58 +1057,6 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[中國海警船發射水砲阻撓執法　菲律賓提出外交抗議 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060180.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 德國賓士勞資達初步協議　員工每週增工時不加薪解關廠危機 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社記者 林尚縈 柏林6日專電）歷時逾5個月的賓士勞資談判暫時告一段落，雙方昨天達成初步協議，員工每週工時將從35小時增至37.5小時，薪資不變，部分獎金也將削減，換取賓士承諾保留德國所有生產基地，加碼投入70億歐元（約新台幣2500億元）發展在地工廠。
-
-德國汽車大廠賓士（Mercedes-Benz）、企業總勞工委員會、德國金屬工會（IG Metall）及西南金屬工業雇主協會（Südwestmetall）昨天就「德國生產力提升計畫」達成共識。
-
-根據賓士新聞稿，這項協議的核心是由員工在工時及薪資待遇上讓步，換取企業具約束力的投資承諾，藉此降低德國工廠的生產成本、提升競爭力，長期維持本土工業生產及就業。
-
-除每週無償增加2.5小時工時外，賓士員工自2027年起也須接受部分額外獎金削減或取消，相關措施最長實施至2031年底；賓士則承諾保留德國所有生產基地，並投資逾70億歐元於德國整車及零組件工廠，引進新產品與技術。協議仍待勞資雙方相關決策機構批准。
-
-商報（Handelsblatt）指出，賓士近年銷量、營收及獲利大幅下滑，除受到中國市場萎縮、美國關稅影響，管理層決策失誤也是原因之一。
-
-今年前9個月，賓士在中國市場銷量大減29%，全年乘用車業務營業利潤率預估僅剩2%至3%，相當於每100歐元營收僅能獲得2至3歐元營業利潤。為改善獲利，據商報掌握的資訊，賓士管理層希望透過提升生產力節省約8億歐元。
-
-賓士監事會主席布魯德穆勒（Martin Brudermüller）今年6月即公開呼籲恢復每週40小時工作制。企業削減勞動成本的計畫引發數萬名員工抗議，甚至有員工要求執行長康林松（Ola Källenius）下台。
-
-勞資衝突11月中旬升高，賓士管理層宣布將停止對德國工廠的進一步投資，並重新評估哪些生產基地值得保留。賓士生產主管此前更揚言，若德國生產成本無法降至具競爭力的水準，將關閉一座整車工廠及一座零組件工廠。
-
-勞資雙方12月5日達成初步協議後，賓士企業總勞工委員會主席盧馬利（Ergun Lümali）透過新聞稿表示，經過艱苦談判，終於達成最重要的目標，即德國工廠不關閉。
-
-賓士人事董事施格（Britta Seeger）則直言，賓士面臨的經濟挑戰依然嚴峻，這項協議只是讓企業得以投資德國工廠的「最低必要條件」。
-
-商報分析，此次賓士勞資雙方得以達成協議，關鍵在於德國金屬工會與雇主方新訂立的「投資與就業」（TV-Invest）團體協約。
-
-新協約允許面臨經營壓力的企業與勞方個別談判，讓員工在一定期限內放棄最高8%的團體協約待遇，例如無償延長工時、削減獎金或休假津貼，換取企業承諾保留工廠及維持就業。
-
-西南金屬工業雇主協會主席克勞斯（Peter Sebastian Krause）表示，新協約協助賓士避免做出不利於德國工廠的決策，預期短期內將有更多企業採取類似做法。
-
-然而，保住工廠並不代表保住所有工作職位。報導指出，賓士12月初已啟動新一輪自願離職補償計畫，鼓勵更多員工領取補償金後離職。上一輪計畫有約5500名員工離開賓士。（編輯：張芷瑄）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[德國賓士勞資達初步協議　員工每週增工時不加薪解關廠危機 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060179.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
