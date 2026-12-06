@@ -54,6 +54,7 @@ HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output
 STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", @@SLUG@@ + ".state.sqlite3")
 
 MAX_ITEMS = int(os.environ.get("MAX_ITEMS", @@DEFAULT_ITEMS@@))
+HTTP2 = @@HTTP2@@
 TIMEOUT = float(os.environ.get("TIMEOUT", @@TIMEOUT@@))
 MAX_RETRIES = int(os.environ.get("MAX_RETRIES", "3"))
 RETRY_BACKOFF = float(os.environ.get("RETRY_BACKOFF", "2"))
@@ -172,13 +173,13 @@ class _StaleOnFailTransport(httpx.AsyncBaseTransport):
 
 def _build_client(db_suffix=""):
     if not HESHEL_AVAILABLE:
-        return httpx.AsyncClient(http2=True, follow_redirects=True, timeout=TIMEOUT)
+        return httpx.AsyncClient(http2=HTTP2, follow_redirects=True, timeout=TIMEOUT)
     try:
         storage = hishel.AsyncSqliteStorage(database_path=HTTP_CACHE_DB + db_suffix + ".sqlite3", default_ttl=86400)
         cache_transport = AsyncCacheTransport(
             next_transport=_AlwaysRevalidateTransport(
                 httpx.AsyncHTTPTransport(
-                    http2=True,
+                    http2=HTTP2,
                     limits=httpx.Limits(max_connections=100, max_keepalive_connections=50),
                 )
             ),
@@ -187,7 +188,7 @@ def _build_client(db_suffix=""):
         )
         return AsyncCacheClient(transport=_StaleOnFailTransport(cache_transport, storage), timeout=TIMEOUT, follow_redirects=True)
     except Exception:
-        return httpx.AsyncClient(http2=True, follow_redirects=True, timeout=TIMEOUT)
+        return httpx.AsyncClient(http2=HTTP2, follow_redirects=True, timeout=TIMEOUT)
 
 
 stats_lock = threading.Lock()
@@ -453,6 +454,15 @@ def _extract_published(soup, url):
             parsed = _parse_date(data.get("datePublished") or "")
             if parsed:
                 return parsed
+    for script in soup.find_all("script"):
+        text = script.string or ""
+        if "datePublished" not in text:
+            continue
+        m = re.search(r'"datePublished"\\s*:\\s*"([^"]+)"', text)
+        if m:
+            parsed = _parse_date(m.group(1))
+            if parsed:
+                return parsed
     url_date = re.search(r"/(2\\d{3})/(\\d{1,2})/", url)
     if url_date:
         try:
@@ -503,7 +513,14 @@ async def fetch_article_page(client, url):
         log("⚠️", f"抓取文章頁失敗 {url}（{type(exc).__name__}: {exc}）")
         return None
     soup = BeautifulSoup(resp.text, "lxml")
-    title = _og_text(soup, "og:title") or url
+    title = _og_text(soup, "og:title")
+    if not title:
+        h1_tag = soup.find("h1")
+        if h1_tag:
+            title = h1_tag.get_text(" ", strip=True)
+    if not title and soup.title is not None:
+        title = _strip_title_suffix(soup.title.get_text(strip=True))
+    title = title or url
     description = _og_text(soup, "og:description")
     author = _og_text(soup, "article:author")
     published = _extract_published(soup, url)
@@ -863,6 +880,24 @@ FEED_FETCH_ITEMS = '''async def fetch_items(client):
     log("📡", f"feed 內有 {len(items)} 篇文章")
     items = [it for it in items if it["link"]]
     return items
+'''
+
+WPJSON_FETCH_ITEMS = '''async def fetch_items(client):
+    resp = await fetch_with_retry(client, FEED_URL)
+    resp.raise_for_status()
+    data = resp.json()
+    posts = data if isinstance(data, list) else (data.get("posts") or [])
+    items = []
+    seen = set()
+    for node in posts:
+        link = (node.get("link") or "").strip()
+        if not link or link in seen:
+            continue
+        seen.add(link)
+        published = _parse_date(node.get("date_gmt") or node.get("date") or "")
+        items.append(_item("", link, published))
+    log("📡", f"WP JSON API 共取得 {len(items)} 篇文章連結")
+    return items[:MAX_ITEMS]
 '''
 
 COFACTS_FETCH_ITEMS = '''GRAPHQL_URL = "https://api.cofacts.tw/graphql"
@@ -1268,7 +1303,7 @@ CONFIGS = [
         license_note='須署名作者並附原文連結；第三方多媒體除外，本轉載 只轉載文字。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://zht.globalvoices.org/wp-sitemap.xml'],
         sitemap_child_pattern='posttype-post',
@@ -1286,7 +1321,7 @@ CONFIGS = [
         license_note='須標明出處《法庭線》；相片及影片版權保留，本轉載 只轉載文字。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='hybrid',
         list_urls=['https://thewitnesshk.com/'],
         link_pattern='thewitnesshk\\.com/.+/$',
@@ -1303,7 +1338,7 @@ CONFIGS = [
         license_note='須標明出處《集誌社》；相片及影片版權可能屬第三方，本轉載 只轉載文字。',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://thecollectivehk.com/wp-sitemap.xml'],
         sitemap_child_pattern='post-sitemap',
@@ -1321,7 +1356,7 @@ CONFIGS = [
         license_note='禁改作：轉載須一字不改、加上官方指定聲明句、附原文網址並保留所有參考資料。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://www.factchecklab.org/sitemap.xml'],
         sitemap_child_pattern='sitemap-posts',
@@ -1339,7 +1374,7 @@ CONFIGS = [
         license_note='禁改作：須署名並附原文及授權連結。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://annielab.org/wp-sitemap.xml'],
         sitemap_child_pattern='annielab\\.org/sitemap-1\\.xml',
@@ -1357,7 +1392,7 @@ CONFIGS = [
         license_note='須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='graphql',
     ),
     dict(
@@ -1371,7 +1406,7 @@ CONFIGS = [
         license_note='限非商業用途；須標明出處《大城誌》。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://hkcitycreation.com/sitemap.xml'],
         sitemap_child_pattern='hkcitycreation\\.com/sitemap-1\\.xml',
@@ -1390,7 +1425,7 @@ CONFIGS = [
         license_note='限非商業＋禁改作；僅限正職記者文字及資料新聞，專欄、評論、攝影、圖表及影音除外；須標明《報導者》出處並附原文連結。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='hybrid',
         list_urls=['https://www.twreporter.org/'],
         link_pattern='twreporter\\.org/a/[A-Za-z0-9\\-]+',
@@ -1406,7 +1441,7 @@ CONFIGS = [
         license_note='限非商業＋禁改作；須署名作者及《莽莽》出處。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://read.mangmang.run/sitemap.xml'],
         sitemap_child_pattern=None,
@@ -1424,7 +1459,7 @@ CONFIGS = [
         license_note='須載明出處及日期；商業用途及語料分析（包括非營利）均須事先向 MyGoPen 申請。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://www.mygopen.com/sitemap.xml'],
         sitemap_child_pattern='sitemap\\.xml\\?page=',
@@ -1443,7 +1478,7 @@ CONFIGS = [
         license_note='須維持原意不可竄改，並清楚註明資料來源《台灣事實查核中心》。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://tfc-taiwan.org.tw/sitemap.xml'],
         sitemap_child_pattern='post-sitemap',
@@ -1463,7 +1498,7 @@ CONFIGS = [
         license_note='限非商業＋相同方式分享；須署名《沃草》並附原文連結。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='watchout',
     ),
     dict(
@@ -1477,7 +1512,7 @@ CONFIGS = [
         public_fund_note='VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='list',
         list_urls=['https://www.voachinese.com/z/1739', 'https://www.voachinese.com/'],
         link_pattern='voachinese\\.com/a/.+\\.html',
@@ -1494,7 +1529,7 @@ CONFIGS = [
         public_fund_note='VOA 由美国国会拨款（USAGM）资助、章程保障编辑独立；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='list',
         list_urls=['https://www.voacantonese.com/z/1739', 'https://www.voacantonese.com/'],
         link_pattern='voacantonese\\.com/a/.+\\.html',
@@ -1512,7 +1547,7 @@ CONFIGS = [
         no_images=True,
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='list',
         list_urls=[
             'https://www.rfa.org/mandarin/',
@@ -1540,7 +1575,7 @@ CONFIGS = [
         public_fund_note='UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='list',
         list_urls=['https://news.un.org/zh/news', 'https://news.un.org/zh/news?page=1', 'https://news.un.org/zh/news?page=2', 'https://news.un.org/zh/features', 'https://www.un.org/zh/'],
         link_pattern='news\\.un\\.org/zh/story/2\\d{3}/\\d{2}/\\d+',
@@ -1556,7 +1591,7 @@ CONFIGS = [
         license_note='香港獨立媒體網無公開轉載政策；本 feed 僅供個人追蹤閱讀，公開轉載前須先聯絡該網取得授權；已附最完整署名。',
         fetch_fulltext=False,
         timeout=25,
-        default_items=50,
+        default_items=100,
         mode='feed',
     ),
     dict(
@@ -1571,7 +1606,7 @@ CONFIGS = [
         public_fund_note='香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=90,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://news.rthk.hk/sitemap.xml'],
         sitemap_child_pattern='',
@@ -1591,7 +1626,7 @@ CONFIGS = [
         public_fund_note='RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=90,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://news.rthk.hk/sitemap.xml'],
         sitemap_child_pattern='',
@@ -1610,7 +1645,7 @@ CONFIGS = [
         public_fund_note='公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://news.pts.org.tw/xml/sitemap.xml'],
         sitemap_child_pattern='',
@@ -1631,7 +1666,7 @@ CONFIGS = [
         no_images=True,
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=[
             'https://www3.nhk.or.jp/nhkworld/data/zh/news/sitemap.xml',
@@ -1653,7 +1688,7 @@ CONFIGS = [
         public_fund_note='ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=60,
-        default_items=50,
+        default_items=100,
         mode='sitemap',
         sitemap_urls=['https://www.abc.net.au/sitemaps/sitemap-index.xml.gz'],
         sitemap_child_pattern='chinese',
@@ -1672,7 +1707,7 @@ CONFIGS = [
         public_fund_note='中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='list',
         list_urls=['https://www.cna.com.tw/list/aall.aspx'],
         link_pattern='cna\\.com\\.tw/news/[a-z]+/2\\d{10,}\\.aspx',
@@ -1689,7 +1724,7 @@ CONFIGS = [
         public_fund_note='SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=40,
-        default_items=50,
+        default_items=100,
         mode='list',
         list_urls=[
             'https://www.sbs.com.au/language/chinese/zh-hant/topic/news',
@@ -1711,7 +1746,7 @@ CONFIGS = [
         public_fund_note='DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='list',
         list_urls=['https://www.dw.com/zh-hant/'],
         link_pattern='dw\\.com/zh-hant/.+/a-\\d+',
@@ -1728,7 +1763,7 @@ CONFIGS = [
         public_fund_note='KBS 由韓國國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='list',
         list_urls=[
             'https://world.kbs.co.kr/service/news_list.htm?lang=c&menu_cate=latestnews',
@@ -1755,7 +1790,7 @@ CONFIGS = [
         public_fund_note='新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=40,
-        default_items=50,
+        default_items=100,
         mode='list',
         list_urls=[
             'https://www.8world.com/singapore',
@@ -1783,7 +1818,7 @@ CONFIGS = [
         public_fund_note='BBC 由英國納稅人電視牌照費（licence fee）公幣資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=True,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='feedpage',
     ),
     dict(
@@ -1797,7 +1832,7 @@ CONFIGS = [
         public_fund_note='BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=True,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='feedpage',
         title_suffixes=[' - BBC News 中文', '｜BBC News 中文'],
     ),
@@ -1812,7 +1847,7 @@ CONFIGS = [
         public_fund_note='TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='tdm',
     ),
     dict(
@@ -1827,7 +1862,7 @@ CONFIGS = [
         no_images=True,
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='feed',
     ),
     dict(
@@ -1841,7 +1876,7 @@ CONFIGS = [
         public_fund_note='SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='feed',
     ),
     dict(
@@ -1855,7 +1890,7 @@ CONFIGS = [
         public_fund_note='NHK 由日本國民收視費（公共性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='feed',
     ),
     dict(
@@ -1869,7 +1904,7 @@ CONFIGS = [
         public_fund_note='DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='feed',
     ),
     dict(
@@ -1883,7 +1918,7 @@ CONFIGS = [
         public_fund_note='BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='feed',
     ),
     dict(
@@ -1897,8 +1932,460 @@ CONFIGS = [
         public_fund_note='ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
-        default_items=50,
+        default_items=100,
         mode='feed',
+    ),
+    dict(
+        slug='yna',
+        source='韓聯社中文網 Yonhap News（韓國國家通訊社）',
+        site='cn.yna.co.kr',
+        source_url='https://cn.yna.co.kr/news',
+        feed_url='https://cn.yna.co.kr/RSS/news.xml（僅備用，改為爬取列表頁）',
+        license='版權屬韓國聯合通訊社（Yonhap News Agency）所有',
+        license_note='韓聯社內容受版權保護，須註明出處 韓聯社並附原文連結，僅作資訊傳遞。',
+        public_fund_note='韓聯社為韓國法定國家通訊社，接受政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://cn.yna.co.kr/news'],
+        link_pattern='yna\\.co\\.kr/view/ACK[0-9]+',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='titv',
+        source='原視新聞網 TITV News（財團法人原住民族文化事業基金會）',
+        site='news.ipcf.org.tw',
+        source_url='https://news.ipcf.org.tw/',
+        feed_url='https://news.ipcf.org.tw/wp-json/wp/v2/posts?per_page=100&_fields=link,date_gmt（WordPress REST API）',
+        license='版權屬原住民族文化事業基金會（財團法人原住民族文化事業基金會）及公眾',
+        license_note='TITV 由台灣原住民族文化事業基金會營運（文化部及原民會公帑資助）；須註明出處 原視新聞網並附原文連結，僅作資訊傳遞。',
+        public_fund_note='原視新聞網（TITV）由台灣政府公帑資助之原住民族文化事業基金會營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='wpjson',
+        title_suffixes=[' — TITV News 原視新聞網', ' | TITV News 原視新聞網'],
+    ),
+    dict(
+        slug='hakkanews',
+        source='客新聞 HakkaNews（客家公共傳播基金會）',
+        site='hakkanews.tw',
+        source_url='https://hakkanews.tw/',
+        feed_url='https://hakkanews.tw/feed/（僅備用，改為爬取列表頁）',
+        license='版權屬客家公共傳播基金會及公眾',
+        license_note='客新聞由客家委員會公帑設立之客家公共傳播基金會營運；須註明出處 客新聞並附原文連結，僅作資訊傳遞。',
+        public_fund_note='客新聞（HakkaNews）由台灣客家委員會公帑設立之客家公共傳播基金會營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://hakkanews.tw/', 'https://hakkanews.tw/category/hakkaradio/'],
+        link_pattern='hakkanews\\.tw/2\\d{3}/\\d{2}/\\d{2}/\\d+/',
+        exclude_keywords=['page/'],
+    ),
+    dict(
+        slug='zaobao',
+        source='聯合早報（新報業媒體信託 SPH Media）',
+        site='zaobao.com.sg',
+        source_url='https://www.zaobao.com.sg/',
+        feed_url='https://www.zaobao.com.sg/rss.xml（僅備用，改為爬取列表頁）',
+        license='版權屬新報業媒體信託（SPH Media Trust）所有',
+        license_note='聯合早報由新加坡政府資助之新報業媒體信託出版；須註明出處 聯合早報並附原文連結，僅作資訊傳遞。',
+        public_fund_note='聯合早報所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=35,
+        default_items=100,
+        mode='list',
+        list_urls=[
+            'https://www.zaobao.com.sg/realtime',
+            'https://www.zaobao.com.sg/news/singapore',
+            'https://www.zaobao.com.sg/news/china',
+            'https://www.zaobao.com.sg/news/world',
+            'https://www.zaobao.com.sg/news/sea',
+        ],
+        link_pattern='zaobao\\.com\\.sg/.+/story\\d+-\\d+',
+        exclude_keywords=['/videos', '/multimedia'],
+    ),
+    dict(
+        slug='redants',
+        source='紅螞蟻 RedAnts（新報業媒體信託 SPH Media）',
+        site='redants.sg',
+        source_url='https://www.redants.sg/',
+        feed_url='https://www.redants.sg/feed（僅備用，改為爬取列表頁）',
+        license='版權屬新報業媒體信託（SPH Media Trust）所有',
+        license_note='紅螞蟻由新加坡政府資助之新報業媒體信託出版；須註明出處 紅螞蟻並附原文連結，僅作資訊傳遞。',
+        public_fund_note='紅螞蟻所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://www.redants.sg/'],
+        link_pattern='redants\\.sg/.+/story-\\d+',
+        exclude_keywords=['/videos/'],
+    ),
+    dict(
+        slug='bernama',
+        source='馬新社中文網 BERNAMA（馬來西亞國家新聞社）',
+        site='bernama.com',
+        source_url='https://bernama.com/man/',
+        feed_url='https://bernama.com/man/feed/（僅備用，改為爬取列表頁）',
+        license='版權屬馬來西亞國家新聞社（BERNAMA）所有',
+        license_note='馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。',
+        public_fund_note='馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://bernama.com/man/'],
+        link_pattern='bernama\\.com/man/news\\.php\\?id=\\d+',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='tvsarawak',
+        source='砂拉越電視台 TVS 華語（Sarawak Media Group）',
+        site='tvsarawak.my',
+        source_url='https://www.tvsarawak.my/category/mandarin-2/',
+        feed_url='https://www.tvsarawak.my/feed/（僅備用，改為爬取列表頁）',
+        license='版權屬砂拉越州政府 Sarawak Media Group 及公眾',
+        license_note='TVS 由砂拉越州政府全資擁有之 Sarawak Media Group 營運；須註明出處 TVS 華語並附原文連結，僅作資訊傳遞。',
+        public_fund_note='砂拉越電視台（TVS）由砂拉越州政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://www.tvsarawak.my/category/mandarin-2/'],
+        link_pattern='tvsarawak\\.my/2\\d{3}/\\d{2}/\\d{2}/',
+        exclude_keywords=['page/'],
+    ),
+    dict(
+        slug='vietnamplus',
+        source='VietnamPlus 中文（越南通訊社 VNA）',
+        site='zh.vietnamplus.vn',
+        source_url='https://zh.vietnamplus.vn/',
+        feed_url='https://zh.vietnamplus.vn/rss（僅備用，改為爬取列表頁）',
+        license='版權屬越南通訊社（Vietnam News Agency）所有',
+        license_note='VietnamPlus 屬越南國家通訊社（國家財政撥款）；須註明出處 VietnamPlus 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='VietnamPlus 由越南國家通訊社（國家財政撥款）營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=35,
+        default_items=100,
+        mode='list',
+        list_urls=['https://zh.vietnamplus.vn/'],
+        link_pattern='vietnamplus\\.vn/article-post\\d+\\.vnp',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='nhandan',
+        source='越南人民報網中文 Nhan Dan（越共中央機關報）',
+        site='cn.nhandan.vn',
+        source_url='https://cn.nhandan.vn/',
+        feed_url='https://cn.nhandan.vn/rss（僅備用，改為爬取列表頁）',
+        license='版權屬越南人民報（Nhan Dan）所有',
+        license_note='越南人民報為越共中央機關報（國家與黨政財政支持）；須註明出處 越南人民報網並附原文連結，僅作資訊傳遞。',
+        public_fund_note='越南人民報網由越南共產黨及國家財政支持；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=35,
+        default_items=100,
+        mode='list',
+        list_urls=['https://cn.nhandan.vn/'],
+        link_pattern='nhandan\\.vn/article-post\\d+\\.html',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='sggp',
+        source='華文《西貢解放日報》Sai Gon Giai Phong（胡志明市市委機關報）',
+        site='cn.sggp.org.vn',
+        source_url='https://cn.sggp.org.vn/',
+        feed_url='https://cn.sggp.org.vn/rss（僅備用，改為爬取列表頁）',
+        license='版權屬西貢解放日報（Sai Gon Giai Phong）所有',
+        license_note='西貢解放日報為胡志明市市委機關報（越南唯一華文日報）；須註明出處 西貢解放日報並附原文連結，僅作資訊傳遞。',
+        public_fund_note='西貢解放日報為胡志明市市委機關報（國有黨政媒體）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=35,
+        default_items=100,
+        mode='list',
+        list_urls=['https://cn.sggp.org.vn/'],
+        link_pattern='sggp\\.org\\.vn/.+post\\d+\\.html',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='akp',
+        source='柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）',
+        site='cn.akp.gov.kh',
+        source_url='https://cn.akp.gov.kh/post/category/36',
+        feed_url='https://cn.akp.gov.kh/post/category/36（僅備用，改為爬取分類頁）',
+        license='版權屬柬埔寨新聞社（AKP）所有',
+        license_note='AKP 為柬埔寨新聞部轄下國家通訊社；須註明出處 柬埔寨新聞社並附原文連結，僅作資訊傳遞。',
+        public_fund_note='柬埔寨新聞社（AKP）由柬埔寨新聞部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=[
+            'https://cn.akp.gov.kh/post/category/36',
+            'https://cn.akp.gov.kh/post/category/37',
+            'https://cn.akp.gov.kh/post/category/38',
+            'https://cn.akp.gov.kh/post/category/39',
+            'https://cn.akp.gov.kh/post/category/40',
+        ],
+        link_pattern='akp\\.gov\\.kh/post/detail/\\d+',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='appchinese',
+        source='巴基斯坦聯合通訊社中文 APP（Associated Press of Pakistan）',
+        site='chinese.app.com.pk',
+        source_url='https://chinese.app.com.pk/',
+        feed_url='https://chinese.app.com.pk/feed/（僅備用，改為爬取列表頁）',
+        license='版權屬巴基斯坦聯合通訊社（APP）所有',
+        license_note='APP 為巴基斯坦國家通訊社（政府公帑營運）；須註明出處 巴基斯坦聯合通訊社並附原文連結，僅作資訊傳遞。',
+        public_fund_note='巴基斯坦聯合通訊社（APP）由巴基斯坦政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://chinese.app.com.pk/'],
+        link_pattern='app\\.com\\.pk/2\\d{3}/\\d{2}/\\d{2}/\\d+/',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='rnzchinese',
+        source='RNZ 中文（紐西蘭公共廣播電台 Radio New Zealand）',
+        site='rnz.co.nz',
+        source_url='https://www.rnz.co.nz/news/chinese',
+        feed_url='https://www.rnz.co.nz/rss（僅備用，改為爬取列表頁）',
+        license='版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用',
+        license_note='RNZ 為紐西蘭 Crown Entity（公帑撥款公共廣播）；須註明出處 RNZ 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='RNZ 由紐西蘭政府公帑撥款（Crown Entity）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://www.rnz.co.nz/news/chinese', 'https://www.rnz.co.nz/news/chinese-featured'],
+        link_pattern='rnz\\.co\\.nz/news/(chinese|chinese-featured)/\\d+',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='montsame',
+        source='蒙通社中文 MONTSAME（蒙古國家通訊社）',
+        site='montsame.mn',
+        source_url='https://montsame.mn/cn',
+        feed_url='https://montsame.mn/cn（僅備用，改為爬取列表頁）',
+        license='版權屬蒙古國家通訊社（MONTSAME）所有',
+        license_note='蒙通社為蒙古國家通訊社（政府公帑）；須註明出處 蒙通社並附原文連結，僅作資訊傳遞。',
+        public_fund_note='蒙通社（MONTSAME）由蒙古國政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=35,
+        default_items=100,
+        mode='list',
+        list_urls=['https://montsame.mn/cn'],
+        link_pattern='montsame\\.mn/cn/article/[A-Za-z0-9_-]+',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='kabar',
+        source='卡巴爾國家通訊社中文 Kabar（吉爾吉斯）',
+        site='cn.kabar.kg',
+        source_url='https://cn.kabar.kg/',
+        feed_url='https://cn.kabar.kg/feed/（僅備用，改為爬取列表頁）',
+        license='版權屬卡巴爾國家通訊社（Kabar）所有',
+        license_note='Kabar 為吉爾吉斯官方國家通訊社；須註明出處 卡巴爾通訊社並附原文連結，僅作資訊傳遞。',
+        public_fund_note='卡巴爾通訊社（Kabar）為吉爾吉斯官方國家通訊社（公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://cn.kabar.kg/'],
+        link_pattern='kabar\\.kg/news/\\d+/?',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='uza',
+        source='烏茲別克國家通訊社中文 UzA',
+        site='uza.uz',
+        source_url='https://uza.uz/cn',
+        feed_url='https://uza.uz/cn（僅備用，改為爬取列表頁）',
+        license='版權屬烏茲別克國家通訊社（UzA）所有',
+        license_note='UzA 為烏茲別克官方國家通訊社；須註明出處 烏茲別克國家通訊社並附原文連結，僅作資訊傳遞。',
+        public_fund_note='烏茲別克國家通訊社（UzA）由烏茲別克政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://uza.uz/cn'],
+        link_pattern='uza\\.uz/cn/posts/\\w+',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='armenpress',
+        source='亞美尼亞通訊社中文 ARMENPRESS',
+        site='armenpress.am',
+        source_url='https://armenpress.am/zh',
+        feed_url='https://armenpress.am/zh/rss（僅備用，改為爬取列表頁）',
+        license='版權屬亞美尼亞通訊社（ARMENPRESS）所有',
+        license_note='ARMENPRESS 為亞美尼亞國有國家通訊社；須註明出處 ARMENPRESS 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='亞美尼亞通訊社（ARMENPRESS）為亞美尼亞國家通訊社（國有公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        http2=False,
+        default_items=100,
+        mode='list',
+        list_urls=['https://armenpress.am/zh/articles', 'https://armenpress.am/zh'],
+        link_pattern='armenpress\\.am/zh/article/\\d+',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='belta',
+        source='白通社中文 BelTA（白俄羅斯國家通訊社）',
+        site='chn.belta.by',
+        source_url='https://chn.belta.by/',
+        feed_url='https://chn.belta.by/rss（僅備用，改為爬取列表頁）',
+        license='版權屬白俄羅斯國家通訊社（BelTA）所有',
+        license_note='BelTA 為白俄羅斯國家通訊社（國有）；須註明出處 白通社並附原文連結，僅作資訊傳遞。',
+        public_fund_note='白通社（BelTA）為白俄羅斯國家通訊社（國有公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://chn.belta.by/all_news'],
+        link_pattern='belta\\.by/(president|politics|society|economics)/view/[0-9a-zA-Z-]+/',
+        exclude_keywords=['all-rubric'],
+    ),
+    dict(
+        slug='trtchinese',
+        source='TRT 中文（土耳其國家公共廣播電視公司）',
+        site='trtzhongwen.com',
+        source_url='https://www.trtzhongwen.com/',
+        feed_url='https://www.trtzhongwen.com/feed（僅備用，改為爬取列表頁）',
+        license='版權屬土耳其廣播電視公司（TRT）所有',
+        license_note='TRT 為土耳其國家公共廣播電視公司（公帑營運）；須註明出處 TRT 中文並附原文連結，僅作資訊傳遞。',
+        public_fund_note='TRT 由土耳其政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=40,
+        default_items=100,
+        mode='list',
+        list_urls=['https://www.trtzhongwen.com/', 'https://www.trtzhongwen.com/zheng-zhi'],
+        link_pattern='trtzhongwen\\.com/article/[0-9a-f]{8,}',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='apsdz',
+        source='阿爾及利亞新聞社中文 APS（Algérie Presse Service）',
+        site='aps.dz',
+        source_url='https://www.aps.dz/cn',
+        feed_url='https://www.aps.dz/cn?format=feed（僅備用，改為爬取列表頁）',
+        license='版權屬阿爾及利亞新聞社（APS）所有',
+        license_note='APS 為阿爾及利亞國家通訊社（公帑營運）；須註明出處 阿爾及利亞新聞社並附原文連結，僅作資訊傳遞。',
+        public_fund_note='阿爾及利亞新聞社（APS）由阿爾及利亞政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://www.aps.dz/cn'],
+        link_pattern='aps\\.dz/cn/.*mx[0-9a-z]{6,10}-',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='shihang',
+        source='世界銀行中文 World Bank（國際復興開發銀行）',
+        site='shihang.org',
+        source_url='https://www.shihang.org/zh/news',
+        feed_url='https://www.shihang.org/zh/news（僅備用，改為爬取列表頁）',
+        license='版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載',
+        license_note='世界銀行內容受版權保護，須註明出處 世界銀行並附原文連結，僅作資訊傳遞。',
+        public_fund_note='世界銀行由成員國政府出資（跨國政府組織）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=['https://www.shihang.org/zh/news'],
+        link_pattern='shihang\\.org/zh/news/[a-z-]+/2\\d{3}/',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='rri',
+        source='羅馬尼亞國際廣播電台中文 RRI（Radio România Internațional）',
+        site='rri.ro',
+        source_url='https://www.rri.ro/zh-hans',
+        feed_url='https://www.rri.ro/zh-hans/feed（僅備用，改為爬取分類歸檔頁）',
+        license='版權屬羅馬尼亞國際廣播電台（RRI）所有',
+        license_note='RRI 為羅馬尼亞國營廣播電台對外頻道（國會公帑撥款）；須註明出處 RRI 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='羅馬尼亞國際廣播電台（RRI）由羅馬尼亞國會公帑撥款；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=100,
+        mode='list',
+        list_urls=[
+            'https://www.rri.ro/zh-hans/%e7%8e%b0%e5%ae%9e%e6%97%b6%e4%ba%8b/%e7%bd%97%e4%b8%ad%e5%85%b3%e7%b3%bb',
+            'https://www.rri.ro/zh-hans/%e7%8e%b0%e5%ae%9e%e6%97%b6%e4%ba%8b/%e6%96%b0%e9%97%bb%e6%97%b6%e4%ba%8b',
+            'https://www.rri.ro/zh-hans/%e7%8e%b0%e5%ae%9e%e6%97%b6%e4%ba%8b/%e6%96%b0%e9%97%bb%e6%97%b6%e4%ba%8b/page/2/',
+            'https://www.rri.ro/zh-hans/%e7%8e%b0%e5%ae%9e%e6%97%b6%e4%ba%8b/%e6%97%b6%e4%ba%8b%e8%bf%b0%e8%af%84',
+            'https://www.rri.ro/zh-hans/%e7%8e%b0%e5%ae%9e%e6%97%b6%e4%ba%8b/%e4%b8%80%e5%91%a8%e8%a6%81%e9%97%bb%e5%9b%9e%e9%a1%be',
+        ],
+        link_pattern='-id\\d+\\.html',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='vovworld',
+        source='越南之聲 VOV5 中文（越南國家廣播電台對外部）',
+        site='vovworld.vn',
+        source_url='https://vovworld.vn/zh-CN',
+        feed_url='https://vovworld.vn/zh-CN/rss（僅備用，改為爬取列表頁）',
+        license='版權屬越南之聲（Voice of Vietnam）所有',
+        license_note='VOV 為越南國家廣播電台（公帑撥款）；須註明出處 越南之聲並附原文連結，僅作資訊傳遞。',
+        public_fund_note='越南之聲（VOV）由越南政府公帑撥款；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=35,
+        default_items=100,
+        mode='list',
+        list_urls=['https://vovworld.vn/zh-CN'],
+        link_pattern='vovworld\\.vn/zh-CN/[a-z0-9/-]+-\\d{6,}\\.vov5',
+        exclude_keywords=[],
+    ),
+    dict(
+        slug='swissinfo',
+        source='瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）',
+        site='swissinfo.ch',
+        source_url='https://www.swissinfo.ch/chi',
+        feed_url='https://www.swissinfo.ch/chi/rss（僅備用，改用 Google News sitemap）',
+        license='版權屬瑞士廣播電視集團（SRG SSR）所有',
+        license_note='swissinfo.ch 屬 SRG SSR（收視費及聯邦政府撥款）；須註明出處 swissinfo.ch 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='瑞士資訊（swissinfo.ch）由瑞士公帑（收視費＋聯邦撥款）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=35,
+        default_items=100,
+        mode='sitemap',
+        sitemap_urls=['https://www.swissinfo.ch/chi/news-sitemap.xml'],
+        sitemap_child_pattern='',
+        link_pattern='swissinfo\\.ch/chi/.+',
+        exclude_keywords=['news-sitemap', '/asset', '/service'],
+        max_sitemap_files=2,
+        sort_posts=True,
+    ),
+    dict(
+        slug='deutschland',
+        source='deutschland.de 中文版（德國聯邦外交部資助）',
+        site='deutschland.de',
+        source_url='https://www.deutschland.de/zh-hans',
+        feed_url='https://www.deutschland.de/sitemap.xml（改用 sitemap）',
+        license='版權屬德國聯邦政府（deutschland.de 編輯部）所有',
+        license_note='deutschland.de 由德國聯邦外交部公帑資助；須註明出處 deutschland.de 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='deutschland.de 由德國聯邦外交部公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=35,
+        default_items=100,
+        mode='sitemap',
+        sitemap_urls=[
+            'https://www.deutschland.de/sitemap.xml?page=1',
+            'https://www.deutschland.de/sitemap.xml?page=2',
+            'https://www.deutschland.de/sitemap.xml?page=3',
+        ],
+        sitemap_child_pattern='',
+        link_pattern='deutschland\\.de/zh-hans/[a-z0-9-]{3,}',
+        exclude_keywords=['newsletter', '/app', 'rss'],
+        max_sitemap_files=3,
+        sort_posts=True,
     ),
 ]
 
@@ -1919,6 +2406,8 @@ def make_docstring(cfg):
         how = "feedpage 模式：官方 feed 只攞文章清單（feed 內文常係 summary），再逐篇抓文章頁取完整全文"
     elif mode == "tdm":
         how = "澳廣視 TDM 官方 JSON API（/api/v1.0/news）：直接取標題＋完整 HTML 內文＋圖片＋日期，免抓 SPA 頁面"
+    elif mode == "wpjson":
+        how = "經 WordPress REST API（wp-json wp/v2/posts）取得最新文章連結＋日期，再逐篇抓文章頁（og:title／h1／完整內文）"
     else:
         how = f"抓取 RSS/ATOM feed：{cfg['feed_url']}"
     fulltext = "完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB；wsrv 失敗時自動改試 wsrv+DDG（external-content.duckduckgo.com/iu）組合，再不行改試 wsrv+i3.wp.com 組合（wp.com 只收無參數圖片）"
@@ -2001,6 +2490,9 @@ def render(cfg):
     elif mode == "tdm":
         fetch = TDM_FETCH_ITEMS
         load_page = False
+    elif mode == "wpjson":
+        fetch = WPJSON_FETCH_ITEMS
+        load_page = True
     else:
         fetch = FEED_FETCH_ITEMS
         load_page = False
@@ -2020,6 +2512,7 @@ def render(cfg):
     out = out.replace("@@SLUG@@", py_literal(cfg["slug"]))
     out = out.replace("@@DEFAULT_ITEMS@@", py_literal(str(cfg["default_items"])))
     out = out.replace("@@TIMEOUT@@", py_literal(str(cfg["timeout"])))
+    out = out.replace("@@HTTP2@@", repr(bool(cfg.get("http2", True))))
     out = out.replace("@@FETCH_ITEMS@@", fetch)
     return out
 
