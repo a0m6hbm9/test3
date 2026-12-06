@@ -2,7 +2,7 @@
 
 *2026-12-06*
 
-An undersea search effort to locate missing flight MH370 is set to resume on Sunday. The passenger jet disappeared from radar screens twelve years ago.
+An undersea search effort to locate missing flight MH370 is set to resume on Sunday. The passenger jet disappeared from radar screens 12 years ago.
 
 > 原文出處：[Search resumes for missing MH370 plane, families say](https://www.dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 

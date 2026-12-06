@@ -1,3 +1,13 @@
+## https://www.facebook.com/share/r/1FQqgqkf5D/
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1FQqgqkf5D/
+
+> 原文出處：[https://www.facebook.com/share/r/1FQqgqkf5D/](https://cofacts.tw/article/34cbsmgtmmsv2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 【PChome｜訂單異常與重複下單核對通知】
 
 *2026-12-06｜Cofacts 真的假的（社群查核資料）*
@@ -1613,13 +1623,3 @@ https://line.me/ti/p/~@206xrkux
 CTBBF中華民國健美健身協會
 
 > 原文出處：[#72歲超級阿嬤同場較勁](https://cofacts.tw/article/118e1xwp1mi5c)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 快訊｜國防部長驚傳離世 各界震驚哀悼
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-快訊｜國防部長驚傳離世 各界震驚哀悼
-
-> 原文出處：[快訊｜國防部長驚傳離世 各界震驚哀悼](https://cofacts.tw/article/3kpgjq8qa2bai)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

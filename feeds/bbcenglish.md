@@ -8,13 +8,13 @@ The execution, the first carried out by the US military since 1961, had been the
 
 
 ---
-## Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch
+## Criticism grows of BBC licence fee idea as decision due within weeks
 
 *2026-12-06*
 
-The Conservative leader is calling for ministers to "go back to the drawing board" about how to fund the corporation.
+Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.
 
-> 原文出處：[Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Criticism grows of BBC licence fee idea as decision due within weeks](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -262,7 +262,7 @@ A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winn
 
 *2026-12-06*
 
-The Euro 2028 qualifying draw takes place on Sunday - and it promises to one of the most complicated there has ever been.
+The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.
 
 > 原文出處：[Why Euro 2028 draw is so complicated - and what it means for the co-hosts](https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -288,16 +288,6 @@ England's spot at the 2027 Women's World Cup is secure but how has manager Sarin
 
 
 ---
-## Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole
-
-*2026-12-05*
-
-Lewis Hamilton says he is "ecstatic" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.
-
-> 原文出處：[Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole](https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Australia prepared for boos and Bancroft misses out
 
 *2026-12-06*
@@ -308,10 +298,20 @@ Travis Head says the Australia team are "prepared" for a hostile reception from 
 
 
 ---
-## Chaos, confusion and a game that nearly didn't happen
+## The lowest-quality title race in years? Man City and Co stumble again
 
 *2026-12-05*
 
-Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.
+Brentford 1-1 Man City: Premier League title chasing pack continue to falter
 
-> 原文出處：[Chaos, confusion and a game that nearly didn't happen](https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The lowest-quality title race in years? Man City and Co stumble again](https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole
+
+*2026-12-05*
+
+Lewis Hamilton says he is "ecstatic" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.
+
+> 原文出處：[Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole](https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
