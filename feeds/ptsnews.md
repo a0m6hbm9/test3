@@ -1,3 +1,71 @@
+## 台灣人壽、新光人壽爆資安異常 金管會要求檢討身分驗證機制 ｜ 公視新聞 PNN
+
+*2026-12-06*
+
+台灣人壽、新光人壽爆資安異常 金管會要求檢討身分驗證機制
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304000%2Fconversions%2FAZPty7ov3bBOuaDuMA1ZoIrZm66BRsOxLKT7lQ3b-cover_lg.webp&q=75)
+
+中信金控子公司台灣人壽發生資安事件，而且部分客戶的個資還遭到外洩。今（6）日下午，中信金代台壽發出重訊，指出在12月4日，台壽使用的投保建議書系統，遭未經授權查詢，目前已經啟動相關防禦措施。
+
+這次的異常存取狀況，台壽在官網發聲明致歉，指出部分客戶的姓名、身分證、地址跟電話等個資，已遭到外流，如果接到可疑訊息，要透過官方管道查證。而日前，新光人壽也爆出，電子保單下載系統遭到異常存取，金管會除了要求新光人壽8日提交調查報告，也將要求產壽險公會全面檢討身分驗證機制。
+
+> 原文出處：[台灣人壽、新光人壽爆資安異常 金管會要求檢討身分驗證機制 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838826)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 選後立委補選是否藍白合成焦點 綠委內閣改組將隨情勢討論中 ｜ 公視新聞 PNN
+
+*2026-12-06*
+
+九合一大選落幕，藍綠白三黨都面臨布局立委補選跟2028大選的課題。選後內閣是否改組，同樣牽動民進黨的選戰規劃，綠委郭國文強調，高層一直針對情勢變化有所討論。而藍白合作也成焦點，民眾黨主席黃國昌強調，如果要合作，藍營說到做到是重點。國民黨文傳會主委陳以信回應，健全合作機制是共同課題，檢討合作模式也不等於否定合作方向。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303998%2Fconversions%2FTcVmsNbxqMhuMzoXV8pSEn3FQdmDxFo19qYZsZm7-cover_lg.webp&q=75)
+
+九合一大選結果牽動地方執政跟國會版圖變化，藍綠白面臨立委補選跟2028大選的課題。民眾黨主席黃國昌直言，立委補選黨內有人表達意願，而國民黨還沒有跟民眾黨展開聯繫，至於國民黨主席鄭麗文選前喊出選後將重新檢討跟友黨的合作模式，黃國昌強調，還沒等到藍營的答案。
+
+民眾黨主席黃國昌說，「我題目已經丟出去了，但我沒有得到中國國民黨黨中央任何的回應跟答案，如果要合作的話，怎麼樣讓大家相信會說到做到，這才是重點。」
+
+國民黨立委李彥秀表示，「2028年的總統立委在野黨合作的大方向，是非常明確的，面對民進黨早就已經定位，藍白兩黨的溝通程序也應該要盡早來啟動，凝聚在野的戰力，下架民進黨。」
+
+國民黨文傳會主委陳以信回應，選舉檢討需要時間，檢討合作模式不等於否定合作方向，深化互信、健全合作機制，是藍白兩黨共同面對的課題。而民進黨則面臨選後內閣是否改組，先前行政院長卓榮泰就表態，沒有做深入討論，而為了國家長遠發展，政府會回應社會看法。
+
+民進黨立委郭國文指出，「我覺得內閣改不改組，這個其實沒有太多討論的空間，因為這個畢竟是情勢的變化，其實高層也不斷在討論當中，是否改組。」
+
+包含高雄市長陳其邁、總統府秘書長潘孟安都被點名是可能接任閣揆的人選，而台南市長黃偉哲則證實，已跟總統賴清德談過未來安排，但還沒做出決定。內閣如何變動、藍白合會有什麼改變，都將牽動藍綠白未來的選戰布局。
+
+> 原文出處：[選後立委補選是否藍白合成焦點 綠委內閣改組將隨情勢討論中 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838825)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 12月氣溫多處飆破30度如盛夏 屏東三地門34度全台最高 ｜ 公視新聞 PNN
+
+*2026-12-06*
+
+時序已經進入12月，但台灣近日多處高溫都飆破30度，屏東三地門測到34度，成為全台最高溫。馬祖跟金門，今（6）日測到25.8度以及28.4度，都創下設站以來12月最高溫紀錄。而到下午3時，台北天母測到31度以上高溫。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303997%2Fconversions%2FanfW1VBuv3dk90LvdU9g06ltw8aEz3dOJf7vCc4w-cover_lg.webp&q=75)
+
+6日下午，來到內湖的大湖公園，不少民眾選擇在樹蔭下的涼爽處，舖著墊子野餐、乘涼休息，十分舒服 。即使進入12月，台灣這兩日，全台多處都飆破30度，台北更是豔陽高照，私毫沒有冬天的味道。
+
+新北市民陳先生說，「（下午）一點左右就過來了，太陽很大呀，就是非常熱，就是有遮蔭，現在有比較涼一些。」
+
+台北市民陳先生則表示，「今天的感覺好像有比上禮拜還要熱一點點，就很不像冬天會有的天氣，已經來蠻多個禮拜的，大湖公園蠻舒服的。」
+
+全台宛如盛夏，像是宜蘭和馬祖的氣象站，5日都刷新設站以來，12月的最高溫紀錄， 氣象署觀測，屏東三地門在6日更測到34度高溫，是全台最高溫；馬祖測到25.8度，刷新5日的紀錄；金門測到28.4度，同樣寫上新紀錄；台中則是測到31.7度，打平2018年紀錄。
+
+中央氣象署預報員王品翔說，「馬祖跟金門這兩個站尤其比較特別，他們昨天剛創了紀錄，像馬祖站今天他又變成了25.8度，今天又翻新了一輪，金門的話也是在12月3日的時候，有出現28.0，今天也來到28.4度。」
+
+由於台北天母6日，有測到30度以上的高溫，外界好奇，如果再來持續高溫，台北是否有機會，創下12月高溫紀錄？
+
+中央大學大氣科學系兼任教授吳德榮表示，「最近的天氣型態是因為北方的冷空氣呢，有北邊活動，沒有南下到台灣附近來，你要連3日以上才有破紀錄，今天來講就有點言之過早。」
+
+氣象署預報，6日和7日，各地持續高溫，不過9日開始，鋒面及東北風帶著弱冷空氣南下，北部和東半部將轉為有雨，氣溫下降，10日到12日，北台灣將明顯轉涼。
+
+> 原文出處：[12月氣溫多處飆破30度如盛夏 屏東三地門34度全台最高 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838824)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
 ## 一週大事／普發2萬元政院不副署 黃仁勳出席聽證會2026.11.30-12.06） ｜ 公視新聞 PNN
 
 *2026-12-06*
@@ -1163,69 +1231,3 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 學者鼓勵民眾開口說母語，也希望民眾藉由觀看電影的機會，學習母語、開口說母語，不要再讓母語消失死亡。
 
 > 原文出處：[首屆「語言復振影展」登場 精選台、客、原民語言電影 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838690)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 全台家戶年均浪費106個便當 放過期、買太多成剩食主因 ｜ 公視新聞 PNN
-
-*2026-12-04*
-
-環境部昨（3） 日公布《2026台灣家庭剩食行為研究》報告，調查結果顯示，全台家戶年平均丟棄約53公斤食物，相當於浪費106個便當、損失超過萬元。至於造成家庭剩食的三大主因，則分別為「放到過期」和「買太多」和「未妥善保存」。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303875%2Fconversions%2FzADSQD49H01xzUzdBci408kucXdrpP7l9koxJZoW-cover_lg.webp&q=75)
-
-環境部3日公布《2026年台灣家庭剩食行為研究》，發現全台家戶1年平均丟棄約53公斤食物，相當於一年浪費106個便當、損失超過萬元。
-
-調查結果發現，造成家庭剩食的三大主因為「放到過期」、「買太多」與「未妥善保存」，其中「放到忘記」造成最大量的剩食產生，「促銷折扣」則是誘發過量採購主因，是造成剩食的兩大核心破口。
-
-若進一步分析三⼤飲⾷族群主要產生剩食⾏為，「⾼度⾃煮者」常⾯臨⾷材份量調控挑戰；「外⾷家⽤者」則容易因湊滿外送平台免運⾨檻或折扣，被迫加點不需要的附餐與飲料，或因外食分量多或不合胃口而浪費至於飲食型態頻繁於前兩者之間切換的「複合飲⾷者」，則容易因長期堆積食物導致浪費，也是剩⾷發⽣率最⾼的族群。
-
-台灣重新思考環境教育協會（RE-THINK）執行長黃之揚指出，有高達97.7%受訪民眾認同惜食概念，卻有72.4%民眾也坦言，「即使被提醒也不一定會改變剩食行為」，顯見剩食破口在於「買回家後」到「吃掉之前」這段期間，必須從貨架與菜單設計進行改善，而非單靠口頭呼籲。
-
-調查報告中舉例，零售通路可針對⼩份量包裝與「量販價分批取貨」促銷設計調整、改善即期品與醜蔬果陳列；餐飲外送平台可將訂餐介⾯預設為「少飯/半飯」、「不要配料/醬料」，並將「剩⾷減量配合度」納⼊餐飲業環保標章或評等機制；社區設施則可推動提升廚餘回收設施覆蓋率、輔導⾥鄰建⽴「在地化⾷材互助轉贈機制」等。
-
-此次研究是由環境部攜手RE-THINK、台師大永續研究所共同進行，共回收1384份有效問卷，並導入COM-B行為科學架構分析，受訪者中有近8成為女性，超過5成為居住在北部且年齡介於26至45歲者，職業則以家管占15%最多。
-
-> 原文出處：[全台家戶年均浪費106個便當 放過期、買太多成剩食主因 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838659)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## Điều lệ phát 20.000 Đài tệ trước nguy cơ bị thủ tướng từ chối ký  ｜ 公視新聞 PNN
-
-*2026-12-04*
-
-Liên quan đến Điều lệ đặc biệt về phát 20.000 tiền mặt cho toàn dân vừa được Viện Lập pháp thông qua vòng ba, hôm nay, Thủ tướng Trác Vinh Thái tuyên bố sẽ không ký sắc lệnh ban hành, căn cứ vào quyền hạn dựa trên hiến pháp của Viện Hành chính, nguyên tắc phân quyền và các quy định về tài chính quốc gia. Nếu giữ nguyên quyết định này, đây sẽ là lần thứ 11 ông từ chối ký sắc lệnh liên quan đến các đạo luật trong nhiệm kỳ của mình.
-
-Trong phiên trả lời chất vấn tại Viện Lập pháp, khi được hỏi về điều lệ đặc biệt do đảng Quốc Dân đề xuất, vừa được Viện Lập pháp thông qua vòng 3, yêu cầu Viện Hành chính phát tiền mặt 20.000 Đài tệ cho toàn dân, ông Trác Vinh Thái đã nhấn mạnh ngay trước khi vào nghị trường rằng vai trò của Viện Hành chính và Viện Lập pháp không thể hoán đổi. Trước chất vấn của các ủy viên lập pháp, ông càng thẳng thắn khẳng định lập trường từ chối ký sắc lệnh; nếu làm đúng như tuyên bố, đây sẽ là lần thứ 11 ông từ chối ký sắc lệnh đối với các đạo luật trong nhiệm kỳ của mình.
-
-==Thủ tướng Trác Vinh Thái== Vi phạm nguyên tắc phân quyền và phá vỡ quy tắc tài chính quốc gia. Vì vậy Viện Hành chính hôm nay tôi sẽ đưa ra quyết định từ chối ký sắc lệnh.
-
-Trước tuyên bố từ chối ký sắc lệnh của ông Trác Vinh Thái, phản ứng từ các chính đảng nhanh chóng chia rẽ, trong khi phía đảng Dân Tiến cho rằng cần phải nêu rõ căn cứ theo Hiến pháp, thì phía đảng Quốc dân chỉ trích Viện Hành chính đang đứng về phía đối lập với người dân.
-
-==Tổng Thư ký Hứa Vũ Chân // Nhóm Ủy viên đảng Quốc Dân tại Viện Lập pháp== Đang đứng ở phía đối lập với nhân dân. Bởi vì trên thực tế tất cả chúng ta đều có thể biết rằng khoảng 90% người dân trên toàn quốc đang tán thành và ủng hộ chính sách phát tiền mặt 20.000 Đài tệ cho toàn dân.
-
-==Trưởng ban thư ký Trang Thụy Hùng // Nhóm Ủy viên đảng Dân tiến tại Viện Lập pháp== Từ chối ký sắc lệnh thì cần phải nêu rõ căn cứ trong Hiến pháp; Cần phải nói rõ ràng, những việc nhà nước cần làm không chỉ là trước bầu cử thì tung ra phát ồ ạt vay nợ chồng chất để phát tiền như phát lì xì vậy.
-
-Về phương án phát 10.000 Đài tệ do Viện Hành chính đề xuất, nguồn kinh phí đã được đưa vào dự toán tổng ngân sách năm tới. Để kịp chi trả trước Tết Nguyên đán năm sau, Viện Lập pháp cần biểu quyết thông qua vòng 3 tổng ngân sách trước ngày 5/1 năm sau. Tuy nhiên, tiếp theo vẫn còn hàng loạt các thủ tục như vòng đề xuất thứ hai hay hiệp thương giữa các đảng phái. Vì vậy, khả năng người dân nhận được khoản tiền này trước thềm năm mới vẫn còn chưa chắc chắn.
-
-> 原文出處：[Điều lệ phát 20.000 Đài tệ trước nguy cơ bị thủ tướng từ chối ký  ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838658)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## Giáo chủ một tổ chức tôn giáo bị cáo buộc bạo hành tín đồ tử vong ｜ 公視新聞 PNN
-
-*2026-12-04*
-
-Một vụ án bạo hành dẫn đến cái chết của một nữ tín đồ tại tổ chức tôn giáo ở khu vực núi Dương Minh, Đài Bắc vừa bị phanh phui, gây rúng động dư luận. Một phụ nữ họ Chu, tự xưng là "Cửu Thiên Huyền Nữ" chuyển thế, bị cáo buộc lợi dụng danh nghĩa tôn giáo để trục lợi và xúi giục tín đồ hành hạ một nữ tín đồ đến chết. Vụ việc chỉ bị phanh phui sau khi một tín đồ vì day dứt lương tâm đã đến cơ quan chức năng tố giác.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303873%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Lực lượng cảnh sát hình sự đã trèo qua cửa phụ, đột kích vào cơ sở của tổ chức tôn giáo và chia thành nhiều mũi tiến vào khám xét. Trước đó, cảnh sát tiếp nhận đơn trình báo của một tín đồ, khai báo rằng 5 năm trước đã nghe theo chỉ thị của "Thượng nhân họ Chu" và gây ra cái chết cho một tín đồ khác; do lương tâm bất an nên đã quyết định đứng ra tố giác sự việc.
-
-Người phụ nữ họ Chu (77 tuổi) trong chiếc áo phao màu hồng đào chính là vị "Thượng nhân" được các tín đồ tôn sùng. Lập ra một Hiệp hội Quan Âm tại núi Dương Minh (Đài Bắc), bà ta tự xưng là "Cửu Thiên Huyền Nữ chuyển thế" để lôi kéo tín đồ. Không chỉ bị cáo buộc lợi dụng vỏ bọc tôn giáo để vơ vét tiền bạc và huy động trái phép hàng trăm triệu Đài tệ, bà Chu còn bị tình nghi dựng lên những lý do vô lý như làm vỡ ngọc thạch để vu khống nạn nhân gánh khoản nợ hàng chục triệu Đài tệ, sau đó xúi giục các tín đồ dùng nhục hình hành hạ dã man.
-
-==Đội trưởng Diệp Tuyên Sầm // Đội Điều tra, Chi cục Cảnh sát Shi-lin, Thành phố Đài Bắc== Có đối tượng bất hợp pháp mượn danh nghĩa tôn giáo để trục lợi và có liên quan đến vụ án khiến 1 nạn nhân tử vong vào năm 2021. Sau khi đối chiếu và xâu chuỗi dữ liệu, xác nhận nghi phạm chính họ Chu có tình nghi rất lớn.
-
-Kết quả điều tra hé lộ những tình tiết rúng động về cái chết của một nữ cán bộ nòng cốt ngoài 50 tuổi của hiệp hội này. Lúc sinh thời, nạn nhân từng bị cạo trọc đầu, trùm bao bố đánh đập và bị nhốt vào chuồng ngỗng trong điều kiện thời tiết giá rét, dẫn đến tử vong vì không chịu nổi sự hành hạ. Trong số những người trực tiếp ra tay có cả người thân của nạn nhân vốn cũng là tín đồ; nhóm này không chỉ bị tình nghi thực hiện hành vi hành hạ theo chỉ thị, mà còn đưa thi thể nạn nhân về nhà để dựng hiện trường giả là chết tự nhiên. Hiện đã triệu tập 19 người lấy lời khai, nghi phạm chính họ Chu bị tạm giam cấm tiếp xúc; vụ án đang được điều tra theo hướng tội danh bắt giữ người trái pháp luật gây chết người và lừa đảo chiếm đoạt tài sản.
-
-> 原文出處：[Giáo chủ một tổ chức tôn giáo bị cáo buộc bạo hành tín đồ tử vong ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838657)｜授權：版權屬公共電視文化事業基金會（公視）及公眾

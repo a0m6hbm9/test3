@@ -1,3 +1,67 @@
+## 钟点家政服务需求持续增加 参与计划公司五年增近三倍
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9zeYbOrV--%2Fc_crop%2Ch_899%2Cw_1599%2Cx_1%2Cy_247%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_18.49.23.jpeg%3Fitok%3DMprZmFkF&q=75)
+
+清洁公司J & S Management在2023年8月加入家政服务计划。（图：洪宝玲）
+
+人力部的家政服务计划（Household Services Scheme）成为永久性计划五年来，参与公司从2021年的约80家，增加到今年10月的309家，增幅近三倍。人力部指出，这些公司所服务的家庭数量也有所增加。
+
+王家今年9月开始通过家政服务计划聘请钟点帮佣上门打扫，每两个星期一次，每次三小时，费用约70元。
+
+屋主王炎斌说：“平时我们是在家里自己做打扫，那些简单的我们就会自己做。然后像抹窗口、洗厕所、洗风扇这些，我们就会要求她们帮我们做这些比较难做的东西。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5jlh5nfS--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_18.11.50_1.jpeg%3Fitok%3DUya-UjRl&q=75)
+
+王家今年9月开始通过家政服务计划聘请钟点帮佣上门打扫。（图：洪宝玲）
+
+清洁公司J & S Management在2023年8月加入家政服务计划，至今已为约200户家庭提供服务。业者坦言，由于营运成本上涨，公司已调高价格约一成，目前每小时收费介于20元到25元。
+
+负责人沈维杰指出，人手不足仍是公司面对的最大挑战。
+
+“尤其是佳节期间好像过年，农历新年需求增加的时候，有出现过情况就是人手不足，我们需要推掉一些预约。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FJ2GiOAX--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_18.11.50_0.jpeg%3Fitok%3DwBhfgKhg&q=75)
+
+八达乐在2020年2月已参与家政服务计划，当时计划还处于试行阶段。（图：洪宝玲）
+
+另一家业者八达乐（BUTLER）在2020年2月已参与家政服务计划，当时计划还处于试行阶段。公司目前每月服务约300户家庭，其中95%要求住家打扫服务，其余的则要求她们采购日用品、照顾年长者和宠物。服务每小时收费介于20元到30元。
+
+总裁潘大仟说：“大多数新加坡家庭每周用的都是差不多两个小时到四个小时之间。甚至有些就是一个星期上门两次，也是两个小时到四个小时之间。”
+
+针对收费，人力部受询时表示，参与计划的公司根据市场需求和所提供的服务类型自行制定费用，不同公司和服务项目的收费可能因此不一样。
+
+为支持参与计划的公司达到钟点家政服务的需求，人力部在服务业现有的外籍客工比率顶限（Dependency Ratio Ceiling）之外，提供额外的工作准证配额，同时给予业者更大的灵活性，允许他们能从获批准的来源国以外，招聘外籍员工。
+
+人力部指出，家政服务计划已扩大服务范围，提供家庭更多选择和灵活性，以满足不同的需求。当局将继续关注家政服务的需求，并评估是否有必要进一步调整计划，以更好地支持参与计划的公司和不断变化的住户需求。
+
+> 原文出處：[钟点家政服务需求持续增加 参与计划公司五年增近三倍](https://www.8world.com/singapore/household-services-scheme-update-3361951)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 涉嫌酒驾导致翻车受困 轻伤男司机被捕
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--8c6Kiezu--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2F2018_handcuff_reuters_5.jpg%3Fitok%3DQ5OwNXTw&q=75)
+
+一名男子涉嫌酒后驾车，星期五（4日）凌晨在广东民路（Cantonment Road）一带发生交通事故。
+
+民防部队答复《8视界新闻网》询问时表示，赶到现场后，发现一人受困于汽车驾驶座，于是动用救援设备将人救出。
+
+警方受询时则指出，事故涉及一辆汽车，相信是因为自行打滑导致。32岁的男性司机受轻伤但拒绝送医，已因涉嫌酒驾被警方逮捕。警方调查仍在进行中。
+
+Driver arrested on suspicion of drink driving after car overturns and traps him
+
+A man who was allegedly drink driving was involved in a traffic accident along Cantonment Road in the early hours of Friday (Jul 4).
+
+Responding to queries from 8World News, the SCDF said it found a person trapped in the driver's seat on arrival and used rescue equipment to free him.
+
+The police said the accident involved a car and was believed to have been caused by the vehicle self-skidding. The 32-year-old male driver suffered minor injuries but refused to be taken to hospital. He was arrested on suspicion of drink driving. Police investigations are ongoing.
+
+一名男子涉嫌酒后驾车，在广东民路（Cantonment Road）一带发生交通事故。男子还一度受困车内，最终被民防部队人员救出。警方已经逮捕涉事司机，并对事件展开调查。民防部队答复《8视界新闻网》询问时表示，星期五（4日）凌晨2点左右接到通报，指广东民路发生交通事故。民防部队人员赶到现场后，发现一人受困于汽车驾驶座，于是动用救援设备将人救出。经评估后，获救人员受轻伤，但拒绝被送往医院。警方受询时也证实接到通报，并指出事故发生在广东民路往岌巴路（Keppel Road）方向的路段。警方表示，这起事故涉及一辆汽车，相信是因为自行打滑导致。一名32岁的男性司机受轻伤，但拒绝送医，已因涉嫌酒驾被警方逮捕。警方调查仍在进行中。
+
+> 原文出處：[涉嫌酒驾导致翻车受困 轻伤男司机被捕](https://www.8world.com/singapore/male-driver-arrested-drink-driving-cantonment-road-3361921)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 华助会明年财政赤字料扩大至900万元 每月捐款额将调高
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Mlts2VtO--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_cdac_event.jpg%3Fitok%3DP_9knsYa&q=75)
@@ -290,77 +354,17 @@ Police also found a vaporiser and a pod on him, and referred the vaporiser relat
 
 
 ---
-## 新柔地铁通车商机挑战并存 本地企业家：借鉴深港创新吸客
+## 印度五岁女童遭奸杀 18岁嫌犯与警方交火中枪落网
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4QkJkx7o--%2Fc_crop%2Ch_1152%2Cw_2048%2Cx_0%2Cy_341%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F339a9722-71e0-4319-9911-1a6f16e60530.jpg%3Fitok%3DHoKrXanc&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iCHn_wcc--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_182203.png%3Fitok%3DYxfQJSsf&q=75)
 
-新加坡企业代表团走访无人机企业大疆，并在现场合影留念。（图：零售管理学院）
+案件发生在印度北方邦贡达（Gonda）一家酒店附近，嫌犯是酒店业主的18岁儿子米什拉（Lavkush Mishra）。（图：印度时报）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F4e5dee1b-7352-4925-8f98-b51700d9150d%2Fimage.jpg%3Ft%3D1796476422%26size%3DMedium&q=75)
+印度发生一起女童遭奸杀案。一名五岁女童被发现时身受重伤，送院不治。警方在案发后四小时内逮捕一名18岁男子，嫌犯在与警方交火过程中左腿中枪。 《印度时报》报道，案件发生在印度北方邦贡达（Gonda）一家酒店附近，嫌犯是酒店业主的18岁儿子米什拉（Lavkush Mishra）。 事发时，女童一家回家途中，途经纳瓦布甘杰（Nawabganj）时，决定在酒店附近的路旁过夜。 警方指出，嫌犯涉嫌趁机将女童从母亲身边带走。不久后，女童家属接获消息，得知女童发生意外。 家属赶到现场后，发现女童伤势严重，立即将她送院抢救，但最终不治。 家属随后向警方报案，指控女童遭人强奸及杀害。 当地警方援引强奸罪及《保护儿童免受性侵害法令》的相关条文展开调查，并在女童身亡后追加谋杀罪名。
 
-受访企业家指出，随着新柔地铁系统明年投入服务，我国可借鉴中国深圳和香港互通的经验，以创新经营模式留住本地顾客，并吸引柔佛居民来新加坡消费。30名本地企业家到深圳考察，了解深港两地的交通和商业往来。
+警方通过闭路电视画面锁定嫌犯身份，并将他带往接受问话。 警方指出，嫌犯途中涉嫌以如厕为由要求下车，趁机夺走一名警员的手枪，企图逃跑，并在遭警方包围后向警员开枪。 警方随即开枪还击，击中嫌犯左腿，将他逮捕后送院治疗。 警方表示，嫌犯在案发后短短四小时内落网，案件仍在进一步调查中。
 
-连接新加坡和柔佛的地铁，预计将明年2月通车，随着地铁线通车，新加坡本地的商家，可能面对更激烈的跨境消费竞争与挑战，但也有望迎来新的商机。
-
-近日赴中国深圳参访的本地企业家指出，从深圳和邻近的香港两地互通中，本地企业可以从中得到借鉴，商家需要寻找更有创意的经营模式，留住本地顾客，同时吸引柔佛居民来新加坡消费。
-
-赴深圳参访学习交流 的本地企业家有30位，这趟学习之旅由南洋理工学院属下的新加坡零售管理学院主办、老板联谊会协办，并由老板联谊会会长洪启强率领，他也是金山岭饮食集团主席兼总裁。参访日期是上个月15日至21日。
-
-据了解，这些企业家除走访当地多家中国顶尖大企业外，也了解深港两地的交通连接与商业往来情况，希望从中汲取经验，为新柔地铁通车后可能出现的商机与挑战寻找答案。
-
-洪启强接受《8视界新闻网》访问时表示，从这次的参访、交流和走动中，他观察到许多香港居民，会踊跃热络前往深圳消费，两地的价格差异是其中一个原因。
-
-他表示，新加坡与柔佛新山同样存在消费价格差异，因此新柔地铁通车后，部分本地商家可能面对新的竞争，尤其是靠近兀兰一带的商家。
-
-361度咨询有限公司总裁梁志浩（50岁）则认为，通车可能对不同行业带来不同影响。靠近车站的餐饮业者可能受惠于人流增加；但本地按摩、美甲等服务业，可能因为新山或柔佛其他地方的相关服务价格较低，而面对更激烈的竞争。
-
-守护者设施服务有限公司总裁周荣耀（46岁）指出，本地零售商面对租金及人力成本等经营压力，随着跨境交通更加便利，商家需要寻找更有创意的方式留住顾客，并吸引柔佛居民前来新加坡消费。
-
-他举例说，部分深圳居民会前往香港购买奢侈品，其中一个原因是香港没有一般进口的关税，部分商品因此对中国内陆的消费者具有吸引力。
-
-他认为，新加坡商家也需要思考，有哪些商品或服务是柔佛市场没有、又足以吸引当地消费者前来消费的。
-
-不过，梁志浩和周荣耀也指出，深港与新柔的情况并不完全相同。深圳和香港同属中国，在部分政策方面可以共同研究和协调；新加坡与马来西亚则是两个独立国家，跨境政策协调可能面对不同的挑战。
-
-除了跨境消费可能带来的竞争，本地企业或商家也可以思考，如何利用新马两地不同的资源优势。
-
-洪启强提出，柔佛在人力、租金及土地成本方面具有优势，新加坡企业或可考虑将部分制造及后勤业务安排在马来西亚，以降低经营成本。
-
-此外，他表示，新柔地铁通车也可能带来新的旅游商机。例如，外国游客原本在新加坡可能只安排三天两夜行程，未来可以结合柔佛的旅游资源，将行程延长至四天三夜或五天四夜，其中一两天就跨境前往柔佛游玩。
-
-![30本地企业家深圳参访大企业 了解创新科技探索合作商机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--88GHMiTT--%2Fc_crop%2Ch_1125%2Cw_2000%2Cx_0%2Cy_376%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F26%2Fwhatsapp_image_2026-11-26_at_9.33.47_am.jpeg%3Fitok%3DWfnPFpjY&q=75)
-
-> 原文出處：[新柔地铁通车商机挑战并存 本地企业家：借鉴深港创新吸客](https://www.8world.com/singapore/singapore-business-owners-share-views-on-rts-link-3361651)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 全岛17个小贩中心 明天起陆续关闭清洗
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--B9mbh0fM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fciyuan.png%3Fitok%3DWvISshq9&q=75)
-
-全岛多达17个小贩中心或巴刹明天（7日）起至下个星期天（13日）陆续关闭，以展开清洗工作。
-
-受影响的地点包括亚当路熟食中心、纽顿熟食中心、旧机场路熟食中心和珍珠坊熟食中心等，关闭时间介于一天至五天。
-
-另外，目前因维修和重新粉刷工程而关闭的金文泰西2街第726座巴刹与小贩中心、金吉坊巴刹与熟食中心和直落布兰雅坡巴刹，工程预计分别于本月27日、13日和31日完成。
-
-17 hawker centres across Singapore to close progressively for cleaning from tomorrow
-
-As many as 17 hawker centres or markets across Singapore will progressively close from tomorrow (Jul 7) until next Sunday (Jul 13) for cleaning works.
-
-Affected locations include Adam Road hawker centre, Newton hawker centre, Old Airport Road hawker centre and Chinatown Complex hawker centre, among others, with closure periods ranging from one to five days.
-
-Meanwhile, Block 726 Clementi West Street 2 Market and hawker centre, Kim Keat Palm Market and Food Centre, and Telok Blangah Rise Market, which are currently closed for repair and repainting works, are expected to complete their works on the 27th, 13th and 31st of this month respectively.
-
-全岛多达17个小贩中心或巴刹明天（7日）起到下个星期天（13日）陆续关闭，以展开清洗工作。
-
-国家环境局网站表示，为确保环境卫生，小贩中心会定期进行大扫除，以及维修和翻新工程。
-
-榜鹅综合社区中心（One Punggol）小贩中心
-
-另外，目前因维修和重新粉刷工程而关闭的金文泰西2街第726座巴刹与小贩中心、金吉坊巴刹与熟食中心和直落布兰雅坡巴刹，工程预计分别于这个月27日、13日和31日完成。
-
-> 原文出處：[全岛17个小贩中心 明天起陆续关闭清洗](https://www.8world.com/singapore/hawker-centre-closed-for-cleaning-3361631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[印度五岁女童遭奸杀 18岁嫌犯与警方交火中枪落网](https://www.8world.com/world/india-5-year-old-girl-raped-murdered-3361941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -659,34 +663,6 @@ Sri Lankan police busted an online scam centre and arrested 120 foreign suspects
 今年以来，斯里兰卡警方已逮捕超过1200名涉嫌参与网络犯罪的外籍人士，其中大多数来自中国、越南和印度。
 
 > 原文出處：[斯里兰卡捣毁网络诈骗中心 逮捕120名外籍人士](https://www.8world.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3361821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 经典桌面壁纸摄影师病逝 享年84岁
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZrM_Nf2X--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fcopy_of_w.e.f_24_oct_2024_yt_template_9.jpg%3Fitok%3DjwdSLBm6&q=75)
-
-拍下这张蓝天白云、绿草如茵山丘照片的美国知名摄影师奥里尔（Charles O'Rear）因癌症病逝。（图：每日邮报）
-
-Windows XP经典桌面壁纸拍摄者、美国摄影师奥里尔因癌症病逝，享年84岁。
-
-他拍下的蓝天白云与绿色山丘照片，2001年被微软设为Windows XP默认桌面壁纸。
-
-随着Windows XP长期在全球数亿台电脑使用，这张照片成为经典，并被誉为观看次数最多的照片。
-
-Photographer behind iconic desktop wallpaper dies at 84
-
-American photographer Charles O'Rear, who shot the classic Windows XP desktop wallpaper, has died of cancer at the age of 84. His photograph of blue skies, white clouds and green hills was made the default desktop wallpaper for Windows XP by Microsoft in 2001. As Windows XP was used on hundreds of millions of computers worldwide over many years, the image became a classic and was hailed as the most viewed photograph.
-
-美国微软视窗（Windows）XP操作系统经典桌面壁纸的拍摄者病逝，享年84岁。
-
-英国《每日邮报》（Daily Mail）报道，拍下这张蓝天白云和绿色山丘照片的美国知名摄影师奥里尔（Charles O'Rear），已在上个月17日在北卡罗来纳州亨德森维尔（Hendersonville）因癌症病逝。
-
-微软向奥里尔买下照片后，在2001年将它设置为视窗XP操作系统的默认桌面壁纸。
-
-随着视窗XP操作系统在全球数亿台个人电脑上使用了超过十年，这张照片成为极具代表性、几乎无处不在的经典桌面壁纸，并被誉为有史以来观看次数最多的照片。
-
-> 原文出處：[经典桌面壁纸摄影师病逝 享年84岁](https://www.8world.com/world/windows-charles-orear-3361796)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

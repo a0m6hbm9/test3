@@ -1,3 +1,43 @@
+## Criticism grows of potential BBC funding proposal as licence fee decision looms
+
+*2026-12-06*
+
+Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.
+
+> 原文出處：[Criticism grows of potential BBC funding proposal as licence fee decision looms](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Business secretary warns against laws to slow AI development
+
+*2026-12-06*
+
+Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.
+
+> 原文出處：[Business secretary warns against laws to slow AI development](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Two British men freed after 18 years in Dubai prison
+
+*2026-12-06*
+
+Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.
+
+> 原文出處：[Two British men freed after 18 years in Dubai prison](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Crowds gather on Bondi Beach to mark anniversary of mass shooting
+
+*2026-12-06*
+
+Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.
+
+> 原文出處：[Crowds gather on Bondi Beach to mark anniversary of mass shooting](https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## US military executes Fort Hood attacker by firing squad
 
 *2026-12-05*
@@ -8,36 +48,6 @@ The execution, the first carried out by the US military since 1961, had been the
 
 
 ---
-## Criticism grows of BBC licence fee idea as decision due within weeks
-
-*2026-12-06*
-
-Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.
-
-> 原文出處：[Criticism grows of BBC licence fee idea as decision due within weeks](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Crowds gather on Bondi Beach to mark anniversary of mass shooting
-
-*2026-12-06*
-
-Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.
-
-> 原文出處：[Crowds gather on Bondi Beach to mark anniversary of mass shooting](https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Two British men freed after 18 years in Dubai prison
-
-*2026-12-06*
-
-Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention
-
-> 原文出處：[Two British men freed after 18 years in Dubai prison](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## I let an AI agent organise my life and it became weirdly protective of me
 
 *2026-12-06*
@@ -45,16 +55,6 @@ Ryan Cornelius and Charles Ridley completed their original 10-year prison senten
 Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.
 
 > 原文出處：[I let an AI agent organise my life and it became weirdly protective of me](https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Hamas military chief killed in overnight Gaza strike, says IDF
-
-*2026-12-06*
-
-The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".
-
-> 原文出處：[Hamas military chief killed in overnight Gaza strike, says IDF](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,13 +78,13 @@ BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow
 
 
 ---
-## Hits, misses and hidden gems - the games that made 2026
+## The games that made 2026 and the ones you might have missed
 
 *2026-12-06*
 
 These are the games that caught our attention, and what they told us about the wider video game industry.
 
-> 原文出處：[Hits, misses and hidden gems - the games that made 2026](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The games that made 2026 and the ones you might have missed](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,13 +98,13 @@ Big Tech allied itself with Trump's Republicans. Soon, the Democrats will contro
 
 
 ---
-## Reading between the lines - how the words of 2026 were picked and what they tell us
+## Slopaganda, human and mogging - what we can read into the words of the year
 
 *2026-12-06*
 
 Choosing the word of the year is "something you’re always thinking about", says an editor from Oxford English Dictionary.
 
-> 原文出處：[Reading between the lines - how the words of 2026 were picked and what they tell us](https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Slopaganda, human and mogging - what we can read into the words of the year](https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -128,23 +128,23 @@ Nidal Hasan has been executed by a US military firing squad, 17 years after he k
 
 
 ---
-## 'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings
+## Why Euro 2028 draw is so complicated and what it means for the co-hosts
 
 *2026-12-06*
 
-Several of the papers look at a police investigation into “apparent inconsistencies" in evidence given at Lucy Letby’s trial.
+The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.
 
-> 原文出處：['Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings](https://www.bbc.co.uk/news/articles/cmrlg44gd28do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why Euro 2028 draw is so complicated and what it means for the co-hosts](https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Chaos and confusion at the Man United game that almost didn't happen
+## Hamas military chief killed in overnight Gaza strike, says IDF
 
-*2026-12-05*
+*2026-12-06*
 
-Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.
+The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".
 
-> 原文出處：[Chaos and confusion at the Man United game that almost didn't happen](https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hamas military chief killed in overnight Gaza strike, says IDF](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,16 +158,6 @@ Police said the remains of a man in his 20s were found during a search and rescu
 
 
 ---
-## Do you need a back-up bank account? Why millions of people already have one
-
-*2026-12-06*
-
-From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.
-
-> 原文出處：[Do you need a back-up bank account? Why millions of people already have one](https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## The Disney star who turned Eurovision setback into pop success
 
 *2026-12-06*
@@ -175,6 +165,16 @@ From putting money aside to making budgeting easier, there are plenty of reasons
 The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.
 
 > 原文出處：[The Disney star who turned Eurovision setback into pop success](https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Do you need a back-up bank account? Why millions of people already have one
+
+*2026-12-06*
+
+From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.
+
+> 原文出處：[Do you need a back-up bank account? Why millions of people already have one](https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,13 +188,13 @@ Meteor showers, supermoons and a comet are amongst the celestial events to look 
 
 
 ---
-## What you eat could be making your hangovers worse - four meal swaps to try instead
+## Your go-to hangover food could be making you feel worse - four swaps to try instead
 
 *2026-12-04*
 
 Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night
 
-> 原文出處：[What you eat could be making your hangovers worse - four meal swaps to try instead](https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Your go-to hangover food could be making you feel worse - four swaps to try instead](https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,6 +268,16 @@ The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one 
 
 
 ---
+## McIlroy considers taking break after 2027 Ryder Cup
+
+*2026-12-06*
+
+Rory McIlroy says "disappearing for a few months sounds like a nice thing to do" after the Ryder Cup next September, if the year goes well.
+
+> 原文出處：[McIlroy considers taking break after 2027 Ryder Cup](https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Tongue ruled out of South Africa tour
 
 *2026-12-06*
@@ -275,16 +285,6 @@ The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one 
 England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.
 
 > 原文出處：[Tongue ruled out of South Africa tour](https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Wiegman building England 2.0 as World Cup beckons
-
-*2026-12-05*
-
-England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?
-
-> 原文出處：[Wiegman building England 2.0 as World Cup beckons](https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -298,20 +298,20 @@ Travis Head says the Australia team are "prepared" for a hostile reception from 
 
 
 ---
-## The lowest-quality title race in years? Man City and Co stumble again
+## Who has qualified for 2027 Women's World Cup?
 
-*2026-12-05*
+*2026-12-06*
 
-Brentford 1-1 Man City: Premier League title chasing pack continue to falter
+BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.
 
-> 原文出處：[The lowest-quality title race in years? Man City and Co stumble again](https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Who has qualified for 2027 Women's World Cup?](https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole
+## What does missing World Cup mean for women's football in Scotland?
 
-*2026-12-05*
+*2026-12-06*
 
-Lewis Hamilton says he is "ecstatic" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.
+Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.
 
-> 原文出處：[Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole](https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[What does missing World Cup mean for women's football in Scotland?](https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

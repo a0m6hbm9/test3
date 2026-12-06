@@ -1,11 +1,3 @@
-# ABC 中文（澳洲廣播公司）
-
-- 官方網站：https://www.abc.net.au/news/chinese
-- 授權條款：版權屬澳洲廣播公司（ABC）及公眾
-- 轉載條件：ABC 由澳洲聯邦政府撥款資助；須註明出處 ABC 中文並附原文連結。
-- 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-03 04:59 UTC
-
 ## 金正恩盛赞习近平 北京对朝鲜核问题“避而不谈”
 
 *2026-12-03*
@@ -2814,6 +2806,12 @@ X (formerly Twitter)
 
 Stories from ABC News
 
+Senator Kennedy's spat with Jensen Huang over affairs
+
+![US Senator John Kennedy raises hand in frustration](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F155cede928e9707022367510501a8e5e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Video Duration: 1 minute 8 seconds .
+
 Thursday Finance with David Chau
 
 Business, Economics and Finance
@@ -2845,12 +2843,6 @@ The world won't see another Warren Buffett for a long time, says fund manager
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcf3d12157e2f80c2bb5073b875ea9597%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 Has Video Duration: 8 minutes 49 seconds .
-
-Australians cut back as cost-of-living pressures bite
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc6d0a3fb6180e7f1a02c9d8544638de6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Video Duration: 3 minutes 13 seconds .
 
 > 原文出處：[视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -3428,6 +3420,12 @@ X (formerly Twitter)
 
 Stories from ABC News
 
+Senator Kennedy's spat with Jensen Huang over affairs
+
+![US Senator John Kennedy raises hand in frustration](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F155cede928e9707022367510501a8e5e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Video Duration: 1 minute 8 seconds .
+
 Thursday Finance with David Chau
 
 Business, Economics and Finance
@@ -3459,12 +3457,6 @@ The world won't see another Warren Buffett for a long time, says fund manager
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcf3d12157e2f80c2bb5073b875ea9597%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 Has Video Duration: 8 minutes 49 seconds .
-
-Australians cut back as cost-of-living pressures bite
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc6d0a3fb6180e7f1a02c9d8544638de6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Video Duration: 3 minutes 13 seconds .
 
 > 原文出處：[动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
