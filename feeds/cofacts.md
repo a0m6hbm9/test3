@@ -3,8 +3,28 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-06 02:10 UTC
+- 最新文章時間：2026-12-06 03:01 UTC
 
+## https://vt.tiktok.com/ZSs7rVYbN/
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+https://vt.tiktok.com/ZSs7rVYbN/
+
+> 原文出處：[https://vt.tiktok.com/ZSs7rVYbN/](https://cofacts.tw/article/20f45909clhir)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://share.google/cUfn5QPvkryR6Lusk
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+https://share.google/cUfn5QPvkryR6Lusk
+
+> 原文出處：[https://share.google/cUfn5QPvkryR6Lusk](https://cofacts.tw/article/3q7pji4168e72)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 【「你沒辦法禁止數學。」】
 
 *2026-12-06｜Cofacts 真的假的（社群查核資料）*
@@ -1774,65 +1794,3 @@ https://youtu.be/Qznc4_NJZ5Q?si=BoD6UAbErnRlaA6u
 https://www.facebook.com/share/v/18bscyggnc/
 
 > 原文出處：[https://www.facebook.com/share/v/18bscyggnc/](https://cofacts.tw/article/3t9ydx5deyfjx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 各位親愛的家長大家好：
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-各位親愛的家長大家好：
-
-跟大家分享一個好消息！我們雲林國小合唱團受邀將於 2027 年 7 月前往日本東京參加國際合唱大賽！🎶
-
-為了幫孩子們籌措圓夢經費，學校申請了安麗希望工場慈善基金會「小夢想・大志氣」追夢計畫，目前已榮幸入圍全國決選前 10 名（第一名最高可獲得 150 萬元補助，其餘入圍隊伍約 30 萬元補助）！
-
-決選評分分為兩部分，其中網路人氣投票佔總成績 30%（另外 70% 為 12/8 校長簡報答詢）。目前正值衝刺關鍵期，誠摯邀請全校家長一起動動手指，幫雲林國小的孩子們用歌聲追夢、站上國際舞台！
-
-🗳️ 投票期間：即日起至 12 月 8 日（二）中午 12:00 止
-
-📱 投票小撇步：建議使用電腦或平板開啟連結投票。
-
-若使用手機投票，請先複製網址，再貼到 Chrome 瀏覽器開啟（直接從 LINE 點開容易遇到驗證失敗或畫面卡住）。
-
-👉 投票連結：https://amway.bhuntr.com/tw/dreammaker2026/vote/185643/185972/13206/374062/
-
-感謝各位家長的支持與分享，讓我們一起集氣把第一名留在雲林國小！🙌
-
-> 原文出處：[各位親愛的家長大家好：](https://cofacts.tw/article/2923zyr75x6sm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## ★13款檢測出含有「游離甲醛」，
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-★13款檢測出含有「游離甲醛」，
-
-Hybolar雪積草B5舒緩修護精粹面膜
-
-babaria橄欖草本保濕乳液
-
-St.Clare聖克萊爾粉刺速淨MP3
-
-Manetti Roberts義大利經典古老玫瑰化粧水
-
-上山採藥竹炭深層佛手柑洗顏乳
-
-炫艷蘆薈露潔面霜
-
-美琪抗菌沐浴乳（白麝香）
-
-雪芙蘭在地小農沐浴乳-積雪草清爽
-
-水平衡RELAX紓壓香氛沐浴乳靜謐森林
-
-Dr.Hsieh達特醫　20％杏仁酸深層煥膚精華15 ml
-
-娜奧美　咖啡因胺基酸清爽洗髮精
-
-貝恩嬰兒沐浴精
-
-屈臣氏玫瑰紫蘭花清香潔手液
-
-> 原文出處：[★13款檢測出含有「游離甲醛」，](https://cofacts.tw/article/3aldigr6n7zrq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
