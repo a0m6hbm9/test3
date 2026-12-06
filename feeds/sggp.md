@@ -68,6 +68,20 @@
 
 
 ---
+## 越南老街推动与中国云南之间的跨境经济和物流合作
+
+*2026-12-07*
+
+老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。
+
+![政府副总理胡国勇参观平阳陶瓷产品。图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fpho-thu-tuong-ho-quoc-dung-tim-hieu-cac-san-pham-gom-su-binh-duong-2912-2400.jpg&q=75)
+
+2026年越南“一乡一品”盛会隆重开幕：弘扬本土特色 拓展国内外供应链
+
+> 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://cn.sggp.org.vn/越南老街推动与中国云南之间的跨境经济和物流合作-post147324.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 捷克总理安德烈·巴比什参观河内古街
 
 *2026-12-06*
@@ -121,20 +135,6 @@
 越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
 
 > 原文出處：[夯实越新全面战略伙伴关系的政治和法律基础](https://cn.sggp.org.vn/夯实越新全面战略伙伴关系的政治和法律基础-post147322.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 捷克总理安德烈·巴比什抵达河内，开始对越南进行正式访问
-
-*2026-12-06*
-
-12月6日下午，捷克共和国总理安德烈·巴比什抵达河内，应越南政府总理黎明兴邀请，于12月6日至9日对越南进行正式访问。
-
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
-
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
-
-> 原文出處：[捷克总理安德烈·巴比什抵达河内，开始对越南进行正式访问](https://cn.sggp.org.vn/捷克总理安德烈巴比什抵达河内开始对越南进行正式访问-post147321.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -348,6 +348,20 @@
 
 
 ---
+## 捷克总理安德烈·巴比什抵达河内，开始对越南进行正式访问
+
+*2026-12-06*
+
+12月6日下午，捷克共和国总理安德烈·巴比什抵达河内，应越南政府总理黎明兴邀请，于12月6日至9日对越南进行正式访问。
+
+![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+
+越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+
+> 原文出處：[捷克总理安德烈·巴比什抵达河内，开始对越南进行正式访问](https://cn.sggp.org.vn/捷克总理安德烈巴比什抵达河内开始对越南进行正式访问-post147321.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 同奈市隆重举行230具烈士遗骸追悼安葬仪式
 
 *2026-12-06*
@@ -427,20 +441,6 @@
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
 > 原文出處：[公安传召14名涉及茉莉园坊群殴案人员调查](https://cn.sggp.org.vn/公安传召14名涉及茉莉园坊群殴案人员调查-post147127.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 2026年12月4日越南经济要闻
-
-*2026-12-05*
-
-2026年12月4日，越南经济有许多值得关注的消息。
-
-![政府副总理胡国勇参观平阳陶瓷产品。图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fpho-thu-tuong-ho-quoc-dung-tim-hieu-cac-san-pham-gom-su-binh-duong-2912-2400.jpg&q=75)
-
-2026年越南“一乡一品”盛会隆重开幕：弘扬本土特色 拓展国内外供应链
-
-> 原文出處：[2026年12月4日越南经济要闻](https://cn.sggp.org.vn/2026年12月4日越南经济要闻-post147280.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

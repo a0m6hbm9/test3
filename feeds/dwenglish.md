@@ -1,3 +1,13 @@
+## US says American aircraft mistakenly targeted F-16 downed near Iran
+
+*2026-12-06*
+
+The US military says a preliminary assessment points to "incorrect targeting" by another American aircraft. Meanwhile, the Pentagon says it will no longer refer to such incidents as "friendly fire."
+
+> 原文出處：[US says American aircraft mistakenly targeted F-16 downed near Iran](https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Gadi Eisenkot: A former IDF general and Israel's next prime minister
 
 *2026-12-06*
@@ -78,13 +88,13 @@ Scores were killed in attacks on communities attributed to bandits in the Barkin
 
 
 ---
-## Huge car bomb explodes near Pakistani copper mine, officials say
+## Car bomb used in militant attack on Pakistani mine, officials say
 
 *2026-12-06*
 
 Officials have given details of Saturday's militant attack on a mine in Balochistan that killed at least nine people, including an Australian and two South Africans.
 
-> 原文出處：[Huge car bomb explodes near Pakistani copper mine, officials say](https://www.dw.com/en/huge-car-bomb-explodes-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Car bomb used in militant attack on Pakistani mine, officials say](https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -845,16 +855,6 @@ It once struggled to get simple sums right. But AI is now tackling tough mathema
 In a landmark ruling, judges in Cologne found the Catholic Church responsible for abuse committed by clergy members. Victims could now be entitled to more compensation.
 
 > 原文出處：[German Catholic Church abuse victims may receive higher compensation](https://www.dw.com/en/german-catholic-church-abuse-victims-may-receive-higher-compensation/a-80071917?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Albania's youth are protesting, no longer leaving the country
-
-*2026-11-26*
-
-Youth protests against a rigid political system and corruption have shaken the government of Albanian Prime Minister Edi Rama. They also show that fewer young people are willing to emigrate in search of a better future.
-
-> 原文出處：[Albania's youth are protesting, no longer leaving the country](https://www.dw.com/en/albania-s-youth-are-protesting-no-longer-leaving-the-country/a-80068939?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

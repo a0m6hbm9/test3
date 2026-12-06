@@ -1,3 +1,23 @@
+## SBS九點半新聞 (2026 年 12 月 7 日)
+
+*2026-12-07*
+
+2026 年 12 月 7 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS九點半新聞 (2026 年 12 月 7 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-07122026/5nopvrmdq)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【潮玩科技】免費AI時代步入尾聲 拆解分級收費與私隱代價
+
+*2026-12-07*
+
+近年不少人習慣透過手機免費使用 AI 撰寫電郵、搜尋資料及處理日常工作，各大 AI 平台紛紛收緊免費使用額度，推出不同級別收費方案。為甚麼科技公司不約而同由免費轉向收費？免費版與收費版在功能、使用次數及效能方面有甚麼實際分別？今集探討 AI 工具走向收費背後的商業策略與營運成本、免費版功能及用量限制、用戶對話數據的私隱保障，以及廣告商業化可能帶來的影響。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【潮玩科技】免費AI時代步入尾聲 拆解分級收費與私隱代價](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/techworld-ai-fees-07122026/jamx4jmu8)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 昆州官員因救護車延誤致病人死亡宣布辭職
 
 *2026-12-07*
@@ -975,23 +995,3 @@ Practise speaking the dialogue from episode #123 Talking about a big night. - �
 中醫師陳曙儀在今集【醫家等你Call】談及中醫忌口，回應聽眾來電提問關於皮膚搔癢、消化不良、失眠、月經問題及糖尿病飲食等疑問。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【醫家等你call】服中藥的忌囗](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/tcm-dietary-restrictions/mucyjv1um)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【財長預警經濟更艱難】增長放緩 經濟學家憂衰退風險升溫
-
-*2026-11-24*
-
-經濟學家警告，澳洲陷入經濟衰退的風險正在上升。聯邦政府預計，未來兩年經濟增長將低於 2%，失業率會進一步攀升，家庭開支可能持續收縮。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【財長預警經濟更艱難】增長放緩 經濟學家憂衰退風險升溫](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/myefo-warns-bleak-economic-outlook/cylo7t9na)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS廣東話新聞（2026年11月24日）
-
-*2026-11-24*
-
-2026 年 11 月 24 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞（2026年11月24日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261124/e35zw837j)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

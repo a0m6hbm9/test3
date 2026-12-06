@@ -400,7 +400,7 @@ OpenAI宣布，它可能已解決該問題，但這項宣布所引起的反應�
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
 
-![一部智慧型手機，上面顯示著 OpenAI 和 Anthropologie 的標誌。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F645a%2Flive%2Ff52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg.webp&q=75)
+![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 
