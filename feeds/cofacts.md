@@ -3,8 +3,20 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-06 04:44 UTC
+- 最新文章時間：2026-12-06 05:31 UTC
 
+## @All ↓如果有用Line視訊，對方叫你要用「派對模式」的話請不要使用。
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+@All ↓如果有用Line視訊，對方叫你要用「派對模式」的話請不要使用。
+
+https://www.facebook.com/share/r/1mbDN7Ynni/?mibextid=wwXIfr
+
+> 原文出處：[@All ↓如果有用Line視訊，對方叫你要用「派對模式」的話請不要使用。](https://cofacts.tw/article/3pyyddp13qzxr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.facebook.com/share/r/1J2i5awDf5/
 
 *2026-12-06｜Cofacts 真的假的（社群查核資料）*
@@ -1732,13 +1744,3 @@ iMessage
 https://www.facebook.com/share/r/1AC9hEDvoK/
 
 > 原文出處：[https://www.facebook.com/share/r/1AC9hEDvoK/](https://cofacts.tw/article/2muvz0zz9gv2a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.threads.com/share/BBuJe8blIl
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BBuJe8blIl
-
-> 原文出處：[https://www.threads.com/share/BBuJe8blIl](https://cofacts.tw/article/xtwq3kijb60o)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
