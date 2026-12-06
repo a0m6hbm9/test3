@@ -296,37 +296,25 @@
 
 
 ---
-## CNN：中企名列美國黑名單　疑仍靠輝達晶片訓練AI模型 | 國際 | 中央社 CNA
+## 射擊世界盃總決賽　楊昆弼表現倒吃甘蔗奪不定向飛靶銀牌 | 運動 | 中央社 CNA
 
 *2026-12-06*
 
-![示意圖。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F960x640_wmkn_547161400818_0.jpg&q=75)
+![在義大利羅馬登場的ISSF射擊世界盃總決賽，壓線晉級決賽的台灣男子不定向飛靶好手楊昆弼（左）6日表現倒吃甘蔗，一路闖進最終輪才以26比27惜敗進帳銀牌。圖為世錦賽資料照。（中華民國射擊協會提供）中央社記者黎建忠傳真115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x900_wmkn_0_C20261206000152.jpg&q=75)
 
-（中央社紐約6日綜合外電報導）美國有線電視新聞網（CNN）獨家取得的最新研究指出，名列美國商務部黑名單的中國人工智慧（AI）業者「智譜」用於訓練自家AI模型的算力，似乎高度仰賴輝達晶片。
+（中央社記者 黎建忠 台北6日電）在義大利羅馬登場的ISSF射擊世界盃總決賽，壓線晉級決賽的台灣男子不定向飛靶好手楊昆弼今天表現倒吃甘蔗，一路闖進最終輪才以26比27惜敗進帳銀牌，這是他5度叩關年終賽首度拿牌。
 
-輝達（Nvidia）執行長黃仁勳在國會山莊（Capitol Hill）度過備受煎熬的一週後，情報公司Tesari這項最新發現，讓外界對於輝達落實出口管制的做法產生更多質疑。
+台灣男子不定向飛靶好手楊昆弼，2026年有著豐收的一年，他先是在5月世界盃哈薩克站，和隊友劉宛渝合力拿下不定向飛靶混雙金牌還打破世界紀錄，接著9月的名古屋亞運又獲得男子不定向飛靶銀牌。
 
-Tesari的最新研究根據中國企業登記等資料，查出智譜（Zhipu）與中國雲端運算業者「首都在線」（Capital Online）往來密切，而首都在線將輝達列為其多數運算晶片的供應商。
+生涯第5度取得世界盃總決賽資格的楊昆弼，資格賽表現並不理想，首日賽事在11人中僅排在第9，第2天資格賽稍微回穩，才勉強以壓線的114分，成為晉級決賽8人中的最後1人。
 
-首都在線還與另一家中國運算業者「安聯通」（AN-Link）的母公司共同建置一座資料中心，輝達官網則將安聯通列為合作夥伴。
+到了今天的決賽場，楊昆弼下場後第一發又出現失誤，不過接下來他表現有如神助，連續命中20發泥盤，也順利一路晉級到最後一輪的金牌戰。
 
-CNN自行查閱中國企業資料與媒體報導後，證實了Tesari的研究發現。
+在打完前25發，楊昆弼與義大利的史卡洛尼（Angelo Scalzone）同為22分，金牌戰的最後5發楊昆弼發生一次失誤，而對手全部命中，最終只得以1分差屈居銀牌。
 
-CNN已向這3家中國企業徵詢回應。而智譜曾在2025年12月於香港首次公開募股（IPO）的公開說明書中表示，自2023年8月起，就未曾購買任何受美國出口管制的輝達晶片。
+賽後楊昆弼接受轉播單位訪問時表示，「剛來到義大利時有些困難，因為這邊天氣很冷，但我的家鄉非常熱，所以資格賽有點掙扎，但我知道只要堅持下去，一定會有好的結果。」
 
-根據CNN，智譜在中國AI熱潮中扮演關鍵角色，但也因涉嫌助長中國駭客能力，日益受到美國官員檢視。商務部去年將智譜及其子公司列入所謂「實體清單」，禁止這家公司在未取得美國政府核發許可的情況下，購買美國先進晶片或其他技術。
-
-今年9月，美國聯邦機關指控數家中國AI業者，以「工業規模」竊取美國AI公司的營業秘密，智譜也是其中之一。Anthropic則指控智譜抄襲旗下Claude模型。
-
-美國聯邦眾議院美中戰略競爭特別委員會上月公布的調查更指出，與共軍駭客部隊有關的人員，曾多次造訪位於北京的智譜總部。
-
-智譜AI模型是開源駭客工具Artex採用的多種模型之一，而美國官員懷疑，這款工具涉及近期多起針對美國聯邦機構的網路攻擊，受害機構包括中央情報局（CIA）。
-
-Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這樣的業者，有什麼合法途徑可以使用或持有輝達晶片等美國技術。
-
-美中戰略競爭特別委員會主席穆勒納爾（John Moolenaar）告訴CNN，這項研究「凸顯國會為何必須緊急通過出口管制措施，以維護國家安全，並擴大我們在AI競賽中對中國的領先優勢」。
-
-他說：「絕對不能讓中國共產黨取得我國最先進的技術，再用來對付我們。」（編譯： 楊昭彥 ）1151206
+楊昆弼強調，「今年參加了很多高強度的比賽，這次我老婆也來當我的教練，我們彼此的生活做了很多調整，很開心有年終賽的銀牌當作結尾，接下來也會為了2028洛杉磯奧運資格繼續打拚。」（編輯：陳正健）1151206
 
 ---
 
@@ -344,7 +332,75 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[CNN：中企名列美國黑名單　疑仍靠輝達晶片訓練AI模型 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060188.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[射擊世界盃總決賽　楊昆弼表現倒吃甘蔗奪不定向飛靶銀牌 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612060194.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 陸股公司大股東占用資金近千億元　中國官方令歸還 | 兩岸 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社台北6日電）中國證監會今天公布「有關部門負責人就公司治理專項行動進展情況答記者問」，其中揭露公司大股東違規占用資金問題，僅這半年多被要求追回金額就超過人民幣196億元（新台幣972億元）。
+
+中國證券監督管理委員會表示，11月27日中國國務院常務會議指出，要依法強化資本市場全鏈條監管。中國證監會2026年4月展開新一輪上市公司治理專項行動，證監會有關部門負責人就專項行動半年來階段性進展回答記者提問。
+
+關於督促追回控股股東、實際控制人違規占用資金的進展，中國證監會表示堅持「追回+追責」，今年累計督促37家公司大股東歸還占用資金超過196億元，累計化解8家公司違規擔保金額約67億元，支持投服中心提起代位訴訟1起。
+
+同時，中國證監會懲處15家涉及資金占用、違規擔保的上市公司及有關責任人，並向公安機關移送38起刑事犯罪線索。明確傳遞「占用不還必退市」訊號，「以剛性約束倒逼償還占款」。
+
+中國證監會表示，截至目前，違規占用資金已較峰值減少98%，相關公司正通過各種方式積極追償或主張權利，獨立董事、審計委員會主動參加維權。
+
+中國證監會表示，下一步將保持整治違規占用擔保高壓態勢，並且配合有關部門推動背信損害上市公司利益罪相關司法解釋公布實施，切實保護上市公司和中小投資者合法權益。（編輯： 馮昭 /陳正健）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[陸股公司大股東占用資金近千億元　中國官方令歸還 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060193.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 美司法部長：無證據顯示輝達或黃仁勳涉及犯罪 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社華盛頓6日綜合外電報導）美國司法部長布蘭希（Todd Blanche）今天表示，司法部沒有任何證據顯示晶片大廠輝達（Nvidia）或其執行長黃仁勳涉及犯罪。
+
+布蘭希告訴美國廣播公司新聞網（ABC News）節目「本週」（This Week）主持人史蒂法諾普洛（George Stephanopoulos）司法部「正在進行多項調查」，對象是「各種可能違反我國出口法規的企業」，而輝達已協助司法部進行這些調查。
+
+11月23日，輝達董事會恢復黃仁勳的職務後，美國總統川普在一次專訪中指出，司法部「進行了相當完善的調查，他們認為黃仁勳本人已獲得平反」。
+
+布蘭希表示：「川普總統回答的問題，我非常同意，那就是司法部是否掌握證據，證明黃仁勳或輝達犯了罪？誠如川普總統所言，答案絕對是否定的。我們沒有證據。」（編譯： 陳正健 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美司法部長：無證據顯示輝達或黃仁勳涉及犯罪 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060192.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -458,6 +514,58 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 
 ---
+## CNN：中企名列美國黑名單　疑仍靠輝達晶片訓練AI模型 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+![示意圖。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F960x640_wmkn_547161400818_0.jpg&q=75)
+
+（中央社紐約6日綜合外電報導）美國有線電視新聞網（CNN）獨家取得的最新研究指出，名列美國商務部黑名單的中國人工智慧（AI）業者「智譜」用於訓練自家AI模型的算力，似乎高度仰賴輝達晶片。
+
+輝達（Nvidia）執行長黃仁勳在國會山莊（Capitol Hill）度過備受煎熬的一週後，情報公司Tesari這項最新發現，讓外界對於輝達落實出口管制的做法產生更多質疑。
+
+Tesari的最新研究根據中國企業登記等資料，查出智譜（Zhipu）與中國雲端運算業者「首都在線」（Capital Online）往來密切，而首都在線將輝達列為其多數運算晶片的供應商。
+
+首都在線還與另一家中國運算業者「安聯通」（AN-Link）的母公司共同建置一座資料中心，輝達官網則將安聯通列為合作夥伴。
+
+CNN自行查閱中國企業資料與媒體報導後，證實了Tesari的研究發現。
+
+CNN已向這3家中國企業徵詢回應。而智譜曾在2025年12月於香港首次公開募股（IPO）的公開說明書中表示，自2023年8月起，就未曾購買任何受美國出口管制的輝達晶片。
+
+根據CNN，智譜在中國AI熱潮中扮演關鍵角色，但也因涉嫌助長中國駭客能力，日益受到美國官員檢視。商務部去年將智譜及其子公司列入所謂「實體清單」，禁止這家公司在未取得美國政府核發許可的情況下，購買美國先進晶片或其他技術。
+
+今年9月，美國聯邦機關指控數家中國AI業者，以「工業規模」竊取美國AI公司的營業秘密，智譜也是其中之一。Anthropic則指控智譜抄襲旗下Claude模型。
+
+美國聯邦眾議院美中戰略競爭特別委員會上月公布的調查更指出，與共軍駭客部隊有關的人員，曾多次造訪位於北京的智譜總部。
+
+智譜AI模型是開源駭客工具Artex採用的多種模型之一，而美國官員懷疑，這款工具涉及近期多起針對美國聯邦機構的網路攻擊，受害機構包括中央情報局（CIA）。
+
+Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這樣的業者，有什麼合法途徑可以使用或持有輝達晶片等美國技術。
+
+美中戰略競爭特別委員會主席穆勒納爾（John Moolenaar）告訴CNN，這項研究「凸顯國會為何必須緊急通過出口管制措施，以維護國家安全，並擴大我們在AI競賽中對中國的領先優勢」。
+
+他說：「絕對不能讓中國共產黨取得我國最先進的技術，再用來對付我們。」（編譯： 楊昭彥 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[CNN：中企名列美國黑名單　疑仍靠輝達晶片訓練AI模型 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060188.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視 | 國際 | 中央社 CNA
 
 *2026-12-06*
@@ -501,118 +609,6 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060187.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 曾負責中國獵狐行動　公安部退休副部長孟慶豐被調查 | 兩岸 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社台北6日電）中共中央紀委國家監委網站今天公布，中國公安部前副部長孟慶豐涉嫌嚴重違紀違法，正接受紀律審查和監察調查。孟慶豐曾任中國逮捕外逃貪官及國際追贓的「獵狐行動」專案小組組長。
-
-1957年出生的孟慶豐曾任中國公安部經濟犯罪偵查局局長、部長助理，2015年6月升任副部長，於2020年6月離任。公開資料上，他在離任公安部副部長後未再擔任其他公職，也就是已退休6年多。
-
-據南方都市報2015年1月的報導，時任公安部部長助理的孟慶豐代表公安部公布「獵狐2014」專案行動半年成績。從2014年7月開始，中國公安機關向境外派出逾70個工作小組，從69個國家和地區抓獲外逃經濟犯罪人員680名。
-
-孟慶豐曾是中國官方媒體力捧的公安部副部長。
-
-2015年，中國大陸當局7部門參與，連續幾週推出諸多措施拯救崩跌的陸股未果。2015年7月9日再下重手，由時任公安部副部長孟慶豐率隊赴中國證監會，與證監會一起排查惡意放空股票和股指的線索。當天上海、深圳股市1000多家漲停，被陸媒形容為成功救市。
-
-據新京報2015年7月的報導，帶隊查放空當時，孟慶豐履新才13天，在公安部領導架構中，是排名第7的副部長。這篇報導詳細描述孟慶豐成長和歷練過程，形容他是刑事偵查與經濟犯罪偵查經驗尤為豐富的老公安。
-
-報導說，孟慶豐2009年離開浙江進入北京擔任公安部經濟犯罪偵查局局長、黨委書記；孟慶豐還是抓捕外逃貪官及國際追贓的「獵狐2015」專項行動領導小組組長。（編輯： 馮昭 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[曾負責中國獵狐行動　公安部退休副部長孟慶豐被調查 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060186.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 台灣海洋奪中職聯軍冬盟首冠　高國輝成台灣教頭第3人 | 運動 | 中央社 CNA
-
-*2026-12-06*
-
-![亞洲冬季棒球聯盟6日進行冠軍戰，台灣海洋隊先發投手黃子豪（左）投5局無失分，幫助球隊擊敗日職聯隊。（中華職棒聯盟提供）中央社記者蘇志畬傳真 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1350x900_wmkn_0_C20261206000151.jpg&q=75)
-
-（中央社記者 蘇志畬 台北6日電）亞洲冬季棒球聯盟今天舉行冠軍戰，台灣海洋隊以3比2險勝日職聯隊，這是中華職棒聯軍首次在冬盟奪冠，高國輝則成為冬盟第3位率隊奪冠的台灣總教練。
-
-冬盟舉辦至今第11屆，中職球隊固定派出選手以不同名稱組隊參賽，2012年中職白隊、2018年中職聯隊都在冠軍戰落敗；台灣球隊過去則有2015年郭李建夫率領的國家培訓隊抱回金盃，以及2023年台鋼雄鷹隊獨自成軍、在總教練洪一中帶領下奪冠。
-
-台灣海洋隊今天先發投手黃子豪投5局被敲3支安打、邱立璿中繼3局僅被敲1支安打，2人皆無失分；第9局雖出現亂流，但吳紹遠投0.1局、失2分，伍祐城投0.2局無失分，仍守住領先。
-
-台灣海洋隊打線在2局上就由宋柏翰、林威漢陸續敲安，加上余羿賢靠不死三振上壘，2出局滿壘情況下，高聖恩敲出適時安打攻下2分；8局上則是劉承佑敲出三壘安打後，靠黃靖哲的安打跑回第3分。
-
-中華職棒今年在冬盟派出台灣海洋、台灣山林2支隊伍，台灣山林隊在午場季軍戰以0比9不敵日本社會人隊，但晚場台灣海洋隊成功守成，將冠軍留在台灣。（編輯：張雅淨）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台灣海洋奪中職聯軍冬盟首冠　高國輝成台灣教頭第3人 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612060185.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## CTPBA職業撞球巡迴賽高雄站　柯秉中連拿9局賽史2度奪冠 | 運動 | 中央社 CNA
-
-*2026-12-06*
-
-![2026 CTPBA職業撞球巡迴賽高雄站6日落幕，名列頭號種子的台灣名將「天王殺手」柯秉中（圖）在冠軍戰連拿9局，奠定勝基，最終以11比3奪得冠軍。（CTPBA提供）中央社記者黎建忠傳真 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1350x900_wmkn_0_C20261206003008.jpg&q=75)
-
-（中央社記者 黎建忠 台北6日電）2026 CTPBA職業撞球巡迴賽高雄站今天落幕，名列頭號種子的台灣名將「天王殺手」柯秉中，在冠軍戰強勢出擊連拿9局，以11比3擊敗「科學怪人」許睿安，生涯第2度在賽事奪冠。
-
-柯秉中從今天登場的16強就陷入苦戰，對上劉正雄纏鬥126分鐘，才靠著搶尾局以10比9過關，他說：「很多衝球都沒球進，打到搶尾局，我的9號球沒進，想說要輸了，沒想到對手也發生失誤，才讓我幸運過關。」
-
-8強賽柯秉中同樣狀況百出，與劉建弘大戰超過2小時又5分鐘，才以10比6擺脫糾纏；柯秉中從4強回穩，先以10比3輕取對手，接著冠軍戰又在1比2落後時，連拿9局搶先聽牌，也奠定勝基。
-
-賽後柯秉中受訪時表示：「改練中式9號球後，因為袋口較小，回到美式9號球，覺得袋口變大，所以對自己的準度有信心，也比較敢拼球，但是母球控制就變得不夠細膩，其實參加比賽，一下打美式，一下打中式，也不知道狀況會怎樣。」
-
-上週柯秉中獲得中式9球的冠軍獎金200萬人民幣（約新台幣991萬元），加上今天的新台幣10萬元冠軍獎金，1週內收2冠，總獎金剛好破千萬。
-
-今年國內職業賽落幕，但從明年1月起，將有2場大賽在台灣舉辦，先是1月6日至10日的「台北公開賽」，接著1月12日到14日「世界花式撞球大師賽」（World Pool Masters）在台北松山文創園區舉行。（編輯：管中維）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[CTPBA職業撞球巡迴賽高雄站　柯秉中連拿9局賽史2度奪冠 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612060184.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1070,58 +1066,6 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 
 ---
-## 立陶宛傳統賽跑慶佳節　數千名耶誕老人參賽添歡樂 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-![立陶宛首都維爾紐斯傳統年度「耶誕賽跑」5日登場，數千跑者穿上耶誕老人、麋鹿、小精靈等創意裝扮參賽，為冬日城市增添歡樂氣氛。中央社記者游堯茹維爾紐斯攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x900_wmky_0_C20261206000148.jpg&q=75)
-
-（中央社記者 游堯茹 維爾紐斯6日專電）立陶宛首都維爾紐斯傳統年度「耶誕賽跑」5日登場，數千跑者穿上耶誕老人、麋鹿、小精靈等創意裝扮參賽；幼童專屬300公尺「小矮人賽跑」吸引民眾攜家帶眷共襄盛舉，為冬日城市增添歡樂氣氛。
-
-根據主辦單位，維爾紐斯「耶誕賽跑」歷史可追溯至1975年，當時名為「新年賽跑」，初衷是讓跑步愛好者在年底與朋友及同好相聚，一起迎接新年。
-
-立陶宛恢復獨立後，賽事舉辦時間經常與耶誕節重疊，名稱也逐漸改為「耶誕賽跑」。多年來，賽事初衷沒有改變，既能與朋友相聚，也讓喜歡競賽的人一較高下，每年年底吸引數千名跑步愛好者參加。
-
-主辦單位指出，跑者穿著耶誕老人服裝參加「耶誕賽跑」，如今已成為賽事特色，但這項傳統其實是在10多年前意外形成。
-
-當時主辦單位注意到，部分速度較慢的跑者在寒冷天氣中沿街跑步，會因路人指指點點而感到不自在，於是建議他們穿上耶誕老人服裝「躲起來」。沒想到，路人看到這些跑者後，反而開始向他們打招呼、祝福好運，並以各種方式給予鼓勵，這個原本為了化解尷尬的點子，逐漸成為賽事傳統。
-
-今年，活動吸引超過7000人報名參賽，跑者除了打扮成耶誕老人、小精靈、麋鹿，還有耶誕樹及電影角色「鬼靈精」等各式創意裝扮。
-
-「耶誕賽跑」過去賽事主要距離為12公里，象徵一年12個月，近年賽事還有較短的6公里或3公里賽程，兒童則有專屬的300公尺「小矮人賽跑」。
-
-「小矮人賽跑」依年齡分組，最小組別為2至4歲，最大組別為9至12歲。孩子們戴上耶誕帽、穿戴各式節慶裝飾，在起跑後奮力向前奔跑，模樣可愛，場邊群眾也熱烈加油，讓賽事不只是成年跑者的活動，更成為親子共享的耶誕節慶。
-
-此外，今年主辦單位調整「耶誕賽跑」活動時程，從下午開始，讓跑者在夜幕低垂後，邊跑邊欣賞街頭耶誕燈飾，享受年末節慶氛圍。（編輯：張芷瑄）1151206
-
-![維爾紐斯「耶誕賽跑」有不同賽事，成人與小孩都可以參加。圖為裝扮成小精靈的母女檔參賽者。中央社記者游堯茹維爾紐斯攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F900x1200_wmky_0_C20261206000145.jpg&q=75)
-
-![立陶宛首都維爾紐斯5日舉行傳統年度「耶誕賽跑」，12、6、3公里等距離賽事吸引共超過7000名跑者報名參賽。中央社記者游堯茹維爾紐斯攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1249x900_wmky_0_C20261206000144.jpg&q=75)
-
-![兒童專屬的「小矮人賽跑」依年齡分組，最小組別為2至4歲。家長們帶著小孩一起跑步，讓立陶宛傳統「耶誕賽跑」成為親子共享的耶誕節慶。中央社記者游堯茹維爾紐斯攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x900_wmky_0_C20261206000146.jpg&q=75)
-
-![維爾紐斯舉行的「耶誕賽跑」設立兒童專屬的300公尺「小矮人賽跑」，孩童們戴上耶誕帽與裝飾，在起跑線前蓄勢待發。中央社記者游堯茹維爾紐斯攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x900_wmky_0_C20261206000149.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[立陶宛傳統賽跑慶佳節　數千名耶誕老人參賽添歡樂 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060174.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 上海12月單日氣溫再刷紀錄　衝上攝氏26.6度 | 兩岸 | 中央社 CNA
 
 *2026-12-06*
@@ -1153,6 +1097,44 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[上海12月單日氣溫再刷紀錄　衝上攝氏26.6度 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060166.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 曾負責中國獵狐行動　公安部退休副部長孟慶豐被調查 | 兩岸 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社台北6日電）中共中央紀委國家監委網站今天公布，中國公安部前副部長孟慶豐涉嫌嚴重違紀違法，正接受紀律審查和監察調查。孟慶豐曾任中國逮捕外逃貪官及國際追贓的「獵狐行動」專案小組組長。
+
+1957年出生的孟慶豐曾任中國公安部經濟犯罪偵查局局長、部長助理，2015年6月升任副部長，於2020年6月離任。公開資料上，他在離任公安部副部長後未再擔任其他公職，也就是已退休6年多。
+
+據南方都市報2015年1月的報導，時任公安部部長助理的孟慶豐代表公安部公布「獵狐2014」專案行動半年成績。從2014年7月開始，中國公安機關向境外派出逾70個工作小組，從69個國家和地區抓獲外逃經濟犯罪人員680名。
+
+孟慶豐曾是中國官方媒體力捧的公安部副部長。
+
+2015年，中國大陸當局7部門參與，連續幾週推出諸多措施拯救崩跌的陸股未果。2015年7月9日再下重手，由時任公安部副部長孟慶豐率隊赴中國證監會，與證監會一起排查惡意放空股票和股指的線索。當天上海、深圳股市1000多家漲停，被陸媒形容為成功救市。
+
+據新京報2015年7月的報導，帶隊查放空當時，孟慶豐履新才13天，在公安部領導架構中，是排名第7的副部長。這篇報導詳細描述孟慶豐成長和歷練過程，形容他是刑事偵查與經濟犯罪偵查經驗尤為豐富的老公安。
+
+報導說，孟慶豐2009年離開浙江進入北京擔任公安部經濟犯罪偵查局局長、黨委書記；孟慶豐還是抓捕外逃貪官及國際追贓的「獵狐2015」專項行動領導小組組長。（編輯： 馮昭 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[曾負責中國獵狐行動　公安部退休副部長孟慶豐被調查 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060186.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1367,68 +1349,6 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[談陸配亞亞案　檢察官林達：應嚴格審查 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060103.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 財新：Megaspeed崛起　源於中國對於高階算力需求 | 兩岸 | 中央社 CNA
-
-*2026-12-06*
-
-![Megaspeed新加坡辦公室。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1304x890_wmky_187024270527_202611100072000000.jpg&q=75)
-
-（中央社記者 李雅雯 上海6日電）輝達（Nvidia）執行長黃仁勳捲入國安爭議，也讓新加坡公司Megaspeed走入大眾視野。Megaspeed透過在東南亞建置資料中心為中國企業提供運算資源，反映中國對於AI高階算力的需求。
-
-中國媒體財新網透過深度報導In Depth: The Rise and Unraveling of Megaspeed's AI Computing Business（Megaspeed AI運算業務的崛起與瓦解）解析Megaspeed如何迅速崛起，後來因為出口管制收緊和內部權力鬥爭陷入營運困境。
-
-Megaspeed的起步源自一項海外遊戲業務的轉讓。在香港上市的遊戲公司第七大道（7Road Holding Ltd.）於2023年3月將旗下新加坡子公司7Road International Pte. Ltd.轉讓給黃樂（Alice Huang）旗下公司Huang Le Ltd.。
-
-這家子公司隨後更名為Megaspeed International Pte. Ltd.，由黃樂出任董事總經理。約8個月後，Megaspeed全部股權轉至一家新成立的新加坡公司Swiftdata名下，Swiftdata的登記資本額為新加坡幣5萬元（約3萬8607美元）。
-
-據知情人士透露，Megaspeed實際由一支位於中國的團隊營運，由投資業界人士康偉掌控，康偉於2010年創立私募基金管理公司上海合熙投資有限公司，黃樂約在2015年加入合熙投資，兩人在商界對外以伴侶關係示人。
-
-財新報導提到，經過諸多文件檢視，Megaspeed、旗下東南亞子公司及中國關係企業之間存在大量關係人交易，包括內部借貸、擔保安排及商業交易。
-
-有前員工形容，Megaspeed管理體系分散、交易彼此重疊，大筆資金迅速在公司帳戶間流動，截至2026年，Megaspeed甚至難以找到願意接受其委託的新加坡會計師事務所。
-
-數名熟悉該公司的人士表示，Megaspeed一開始將業務定位為滿足中國對運算能力的需求，由於美國實施出口限制，中國企業取得運算資源管道受限，於是轉向海外尋求運算能力。
-
-Megaspeed在2023年11月14日取得輝達雲端合作夥伴（Nvidia Cloud Partner）資格，這成為公司擴張業務重要資產。
-
-根據這項商業模式，中國雲端服務業者先與輝達敲定GPU（圖形處理器）規格、價格及數量，再與Megaspeed簽訂合約，承諾至少租用一定數量運算資源。Megaspeed負責採購設備、將設備安裝在資料中心，為客戶營運相關設施。
-
-Megaspeed當時預估，2024年營收將可達3億2000萬美元、2025年將可達7億8000萬美元。
-
-Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗下新加坡子公司Apex Enterprise Solutions；Megaspeed也與多家中國企業簽訂服務協議。
-
-業務擴張也使Megaspeed現金流承受壓力。合約顯示，融資及加快客戶付款速度成為公司反覆面臨的問題。
-
-2025年3月，新加坡警方開始調查涉嫌透過新加坡轉運搭載輝達先進晶片伺服器的公司及個人。
-
-知情人士表示，上海經濟犯罪調查人員於2026年1月底將康偉帶走調查，康偉對於Megaspeed業務的掌控也開始崩解，公司內部陷入權力鬥爭，衝突在5月達到高峰，黃樂失去對於Megaspeed及其中國關係企業的控制權。
-
-2025年下半年起，美國、新加坡及馬來西亞的調查拖慢Megaspeed成長速度，不過公司持續營運；2026年11月爆發的爭議，進一步衝擊Megaspeed業務。
-
-美國政府進一步收緊對整個產業的限制。11月16日生效的法案限制先進AI晶片及伺服器出口至包括馬來西亞在內的5個國家，限制資料中心向中國及其他地區的客戶提供大量雲端服務。
-
-美國商務部工業暨安全局（BIS）11月24日宣布，將分別位於新加坡、馬來西亞及泰國的7個實體列入實體清單（Entity List）。遭列入清單的企業包括Apex、Megaspeed、Swiftdata以及Megaspeed旗下4家關係企業。（編輯：周慧盈）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[財新：Megaspeed崛起　源於中國對於高階算力需求 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060092.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2041,3 +1961,43 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[大立光11月營收49.79億元年月雙減　估12月動能下滑 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050040.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA
+
+*2026-12-05*
+
+![圖為台灣證券交易所招牌。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1436_wmky_02815784827987_202509010141000000.jpg&q=75)
+
+（中央社記者 曾仁凱 台北5日電）台灣證券交易所持續優化盤中零股交易制度，首波調整將於7日開始實施。新制上路後，盤中零股交易委託開始時間將由現行上午9時提前至上午8時30分；開盤時間也由現行上午9時10分，提前至上午9時，與整股交易時間同步。
+
+證交所表示，台股自2020年10月開放盤中零股交易，日均量規模持續擴大。尤其近年台股大漲，千金股數量爆增，1張股票動輒新台幣上百萬元、甚至千萬元，零股交易有助降低介入門檻，已成為小資族參與台股的重要管道。
+
+證交所總經理李愛玲指出，零股交易占大盤的成交值比重，已由2025年全年平均2.08%，到今年10月單月已提升至4.6%，足足增加逾1倍。
+
+證交所也持續優化盤中零股交易制度，此次把交易委託開始時間提前到上午8時30分，與整股交易同步，希望藉此提升盤前資訊透明度，讓市場充分反映零股買賣供需。另外盤中零股交易同步實施開盤前資訊揭露及暫緩開盤等配套措施，以維持價格發現功能及市場交易秩序。
+
+同時，證交所11月中公布第2階段，盤中零股撮合間隔將從現行的5秒，再縮短至1秒，新制將從2027年7月5日起實施，進一步拉齊盤中零股交易與整股交易的遊戲規則。
+
+雖然盤中零股交易與整股交易的規則逐漸拉齊，但證交所強調，兩者分屬不同市場，兩市場各自依投資人買賣委託情形決定開盤價格，因此同1檔股票在整股與盤中零股市場的開盤價格可能有所差異。
+
+另外，證券營業員也特別提醒，盤中零股交易與整股交易有不同下單介面，投資人在介面轉換時需特別留意，零股交易的下單單位是「股」，一般整股交易的單位為「張」，投資人要避免下單1股變成1張，會造成價款放大千倍，甚至違約交割。（編輯：林淑媛）1151205
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

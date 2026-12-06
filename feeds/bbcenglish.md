@@ -228,20 +228,10 @@ A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winn
 
 
 ---
-## Why Euro 2028 draw is so complicated - and what it means for the co-hosts
+## Emotional Verstappen passes Piastri for thrilling win
 
 *2026-12-06*
 
-The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.
+Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.
 
-> 原文出處：[Why Euro 2028 draw is so complicated - and what it means for the co-hosts](https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?
-
-*2026-12-06*
-
-Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.
-
-> 原文出處：[Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?](https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Emotional Verstappen passes Piastri for thrilling win](https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
