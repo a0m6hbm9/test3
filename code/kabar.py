@@ -1,0 +1,955 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""卡巴爾國家通訊社中文 Kabar（吉爾吉斯） 轉載產生器
+
+資料來源：純列表頁爬取（唔用 RSS）：抓取設定嘅列表頁抽文章連結，再逐篇抓文章頁取 og 資料＋內文
+官方網站：https://cn.kabar.kg/
+授權條款：版權屬卡巴爾國家通訊社（Kabar）所有
+轉載條件：Kabar 為吉爾吉斯官方國家通訊社；須註明出處 卡巴爾通訊社並附原文連結，僅作資訊傳遞。
+內容深度：完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB；wsrv 失敗時自動改試 wsrv+DDG（external-content.duckduckgo.com/iu）組合，再不行改試 wsrv+i3.wp.com 組合（wp.com 只收無參數圖片）
+
+用法：
+    python3 kabar.py
+
+環境變數：
+    MAX_ITEMS    最多輸出幾多篇（預設 100）
+    TIMEOUT      單一 HTTP 請求逾時秒數（預設 30）
+    MAX_RETRIES  每個請求最多重試幾多次（預設 3）
+    RSS_WORKERS  worker threads 數目覆蓋（預設自動：free-threaded build 用最多 8 條）
+    LOG_FILE     檔案日誌路徑（預設 code/output/kabar.log）
+
+輸出：<repo>/feeds/kabar.xml（RSS 2.0）＋ <repo>/feeds/kabar.md（Markdown 匯總），
+      每篇附出處＋授權署名尾註，全部原子寫入；另產 code/output/kabar.log 檔案日誌
+
+HTTP 快取（平價 revalidation，同 rthk.py 一套設計）：
+    · hishel（RFC 9111 模式）＋ AsyncSqliteStorage 內嵌 SQLite 快取（code/output/kabar.httpcache*.sqlite3，
+      每條 worker thread 獨立一個 DB，免鎖競爭）
+    · 所有回應一律改寫成 Cache-Control: max-age=0, must-revalidate（保留 no-store）→ 強制每次重用
+      前都要向 origin 做條件式 revalidate（If-None-Match／If-Modified-Since），server 回 304 就直接用返
+      快取 body——即係 always_revalidate=True 嘅語義，平＋快＋輕
+    · CacheOptions(allow_stale=True, shared=False)：用戶指定嘅 allow_stale 已開啟；RFC 規定 must-revalidate
+      回應不得用 stale，所以呢個選項喺呢個組合下係保底性質，唔會反而跳過驗證
+    · response.extensions['caching'] 統計 revalidated／from_cache 次數，執行完會印出嚟
+
+執行模式（同 rthk.py 一套設計）：
+    · 完全異步：httpx AsyncClient（HTTP/2）＋ asyncio，每個 worker 一條獨立 event loop
+    · 自由執行緒：喺 free-threaded build（python3.14t，PEP 703／779）會自動用多條 worker
+      threads（每條獨立 client），所有共享統計以 threading.Lock 保護；一般 build 用單一 loop
+    · 圖片：全部經 wsrv.nl CDN（w=800、webp），q=75 起步每輪 -5 至 q=1，
+      HEAD 檢查確保每張 ≤100 KB，失敗逐張記錄原因；
+      wsrv 直連失敗（failed／timed out／refused／denied）時，自動改試
+      wsrv+DDG（external-content.duckduckgo.com/iu/?u=）組合，再不行改試
+      wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，query 自動剝走）
+
+生產級配置：SIGTERM 優雅關機、UTF-8 輸出重設、指數退避重試、UA 輪換、原子寫入、檔案日誌
+
+離開代碼：0 成功；2 無任何文章；130 使用者中斷（SIGINT／SIGTERM）"""
+import asyncio
+import html as html_mod
+import json as json_mod
+import os
+import random
+import re
+import signal
+import sqlite3
+import sys
+import sysconfig
+import threading
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import hashlib
+
+import httpx
+from bs4 import BeautifulSoup
+from feedgen.feed import FeedGenerator
+from urllib.parse import urljoin
+
+try:
+    import hishel
+    from hishel.httpx import AsyncCacheClient, AsyncCacheTransport
+    HESHEL_AVAILABLE = True
+except Exception:
+    HESHEL_AVAILABLE = False
+
+from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, wsrv_base_url
+from feed_clean import clean_article_html, dedup_items, unescape_feed_xml
+
+SOURCE = '卡巴爾國家通訊社中文 Kabar（吉爾吉斯）'
+SITE_NAME = 'cn.kabar.kg'
+SOURCE_URL = 'https://cn.kabar.kg/'
+FEED_URL = 'https://cn.kabar.kg/feed/（僅備用，改為爬取列表頁）'
+LICENSE = '版權屬卡巴爾國家通訊社（Kabar）所有'
+LICENSE_NOTE = 'Kabar 為吉爾吉斯官方國家通訊社；須註明出處 卡巴爾通訊社並附原文連結，僅作資訊傳遞。'
+PUBLIC_FUND_NOTE = "卡巴爾通訊社（Kabar）為吉爾吉斯官方國家通訊社（公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases."
+TITLE_SUFFIXES = ()
+NO_IMAGES = False
+FETCH_FULLTEXT = False
+LOAD_ARTICLE_PAGE = True
+OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'kabar' + ".xml")
+OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'kabar' + ".md")
+LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'kabar' + ".log"))
+HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'kabar' + ".httpcache")
+STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'kabar' + ".state.sqlite3")
+
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS", '100'))
+HTTP2 = True
+TIMEOUT = float(os.environ.get("TIMEOUT", '30'))
+MAX_RETRIES = int(os.environ.get("MAX_RETRIES", "3"))
+RETRY_BACKOFF = float(os.environ.get("RETRY_BACKOFF", "2"))
+
+USER_AGENTS = [
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:137.0) Gecko/20100101 Firefox/137.0",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 Edg/130.0.0.0",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15",
+    "Mozilla/5.0 (X11; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0",
+]
+
+
+def _now_str():
+    return datetime.now().strftime("%m-%d %H:%M:%S")
+
+
+_log_lock = threading.Lock()
+
+
+def log(icon, message):
+    line = f"{icon} {_now_str()} │ {message}"
+    print(line, flush=True)
+    try:
+        os.makedirs(os.path.dirname(LOG_FILE), exist_ok=True)
+        with _log_lock:
+            with open(LOG_FILE, "a", encoding="utf-8") as handle:
+                handle.write(line + "\n")
+    except OSError:
+        pass
+
+
+def detect_free_threading():
+    # 同 rthk.py 一致嘅官方 free-threaded 偵測（PEP 703／PEP 779，python3.14t）
+    try:
+        return sysconfig.get_config_var("Py_GIL_DISABLED") == 1 and not sys._is_gil_enabled()
+    except Exception:
+        return False
+
+
+def worker_count(total):
+    override = os.environ.get("RSS_WORKERS", "").strip()
+    if override.isdigit() and int(override) >= 1:
+        return max(1, min(int(override), max(total, 1)))
+    if total <= 1 or not detect_free_threading():
+        return 1
+    return min(8, max(2, total // 10))
+
+
+def _handle_sigterm(signum, frame):
+    raise KeyboardInterrupt
+
+
+class _AlwaysRevalidateTransport(httpx.AsyncBaseTransport):
+    def __init__(self, next_transport):
+        self.next_transport = next_transport
+
+    async def handle_async_request(self, request):
+        response = await self.next_transport.handle_async_request(request)
+        cache_control = response.headers.get("Cache-Control", "")
+        if "no-store" not in cache_control:
+            response.headers["Cache-Control"] = "max-age=0, must-revalidate"
+        return response
+
+
+_STALE_FALLBACK_STATUS = (403, 429, 500, 502, 503, 504)
+
+
+class _StaleOnFailTransport(httpx.AsyncBaseTransport):
+    """Serve the newest cached entry when the origin is down, refused, or erroring."""
+
+    def __init__(self, next_transport, storage):
+        self.next_transport = next_transport
+        self.storage = storage
+
+    async def _serve_stale(self, request):
+        try:
+            key = hashlib.sha256(("RFC " + str(request.url)).encode()).hexdigest()
+            entries = [e for e in await self.storage.get_entries(key) if e.request.method == request.method]
+            if not entries:
+                return None
+            entry = max(entries, key=lambda e: str(e.response.headers.get("date", "")))
+            chunks = []
+            async for chunk in entry.response.stream:
+                chunks.append(chunk)
+            body = b"".join(chunks)
+            headers = [(k.encode(), v.encode()) for k in entry.response.headers for v in entry.response.headers.get_list(k) or []]
+            resp = httpx.Response(status_code=entry.response.status_code, headers=headers, content=body)
+            resp.extensions["served_stale"] = True
+            return resp
+        except Exception:
+            return None
+
+    def _note_stale(self, request):
+        with stats_lock:
+            COUNTERS["stale_served"] += 1
+            STALE_URLS.append(str(request.url))
+
+    async def handle_async_request(self, request):
+        try:
+            response = await self.next_transport.handle_async_request(request)
+        except httpx.HTTPError:
+            stale = await self._serve_stale(request)
+            if stale is not None:
+                self._note_stale(request)
+                return stale
+            raise
+        if response.status_code in _STALE_FALLBACK_STATUS:
+            stale = await self._serve_stale(request)
+            if stale is not None:
+                await response.aclose()
+                self._note_stale(request)
+                return stale
+        return response
+
+
+def _build_client(db_suffix=""):
+    if not HESHEL_AVAILABLE:
+        return httpx.AsyncClient(http2=HTTP2, follow_redirects=True, timeout=TIMEOUT)
+    try:
+        storage = hishel.AsyncSqliteStorage(database_path=HTTP_CACHE_DB + db_suffix + ".sqlite3", default_ttl=86400)
+        cache_transport = AsyncCacheTransport(
+            next_transport=_AlwaysRevalidateTransport(
+                httpx.AsyncHTTPTransport(
+                    http2=HTTP2,
+                    limits=httpx.Limits(max_connections=100, max_keepalive_connections=50),
+                )
+            ),
+            storage=storage,
+            rfc=hishel.CacheOptions(allow_stale=True, shared=False),
+        )
+        return AsyncCacheClient(transport=_StaleOnFailTransport(cache_transport, storage), timeout=TIMEOUT, follow_redirects=True)
+    except Exception:
+        return httpx.AsyncClient(http2=HTTP2, follow_redirects=True, timeout=TIMEOUT)
+
+
+stats_lock = threading.Lock()
+IMAGE_RECORDS = []
+IMAGE_FAILURES = []
+STALE_URLS = []
+COUNTERS = {"total": 0, "changed": 0, "http_revalidated": 0, "http_from_cache": 0, "stale_served": 0}
+
+
+def _parse_date(raw):
+    if not raw:
+        return None
+    raw = raw.strip()
+    try:
+        return parsedate_to_datetime(raw)
+    except Exception:
+        pass
+    try:
+        return datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+
+async def fetch_with_retry(client, url, method="GET", **kwargs):
+    last_err = None
+    for attempt in range(1, MAX_RETRIES + 1):
+        headers = {
+            "User-Agent": USER_AGENTS[(attempt - 1) % len(USER_AGENTS)],
+            "Accept-Language": "zh-Hant,zh-HK;q=0.9,zh-TW;q=0.8,en;q=0.7",
+        }
+        try:
+            if method == "GET":
+                resp = await client.get(url, headers=headers, **kwargs)
+            else:
+                resp = await client.post(url, headers=headers, **kwargs)
+            if resp.status_code in (403, 429, 500, 502, 503, 504, 520, 521, 522, 523, 525):
+                raise httpx.HTTPStatusError(f"HTTP {resp.status_code}", request=resp.request, response=resp)
+            try:
+                status = resp.extensions.get("caching")
+                if status:
+                    if isinstance(status, dict):
+                        revalidated = bool(status.get("revalidated"))
+                        from_cache = bool(status.get("from_cache"))
+                    else:
+                        revalidated = bool(getattr(status, "revalidated", False))
+                        from_cache = bool(getattr(status, "from_cache", False))
+                    if revalidated:
+                        with stats_lock:
+                            COUNTERS["http_revalidated"] += 1
+                    elif from_cache:
+                        with stats_lock:
+                            COUNTERS["http_from_cache"] += 1
+            except Exception:
+                pass
+            return resp
+        except Exception as exc:
+            last_err = exc
+            wait = RETRY_BACKOFF * attempt
+            log("🔁", f"第 {attempt}/{MAX_RETRIES} 次重試 {url}（{type(exc).__name__}: {exc}），{wait:.0f} 秒後再試")
+            await asyncio.sleep(wait)
+    raise last_err
+
+
+_CTRL_CHARS_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
+_SITEKIT_TEXT_RE = re.compile(r"^\[?googlesitekit[-a-z0-9_]*\]?$", re.IGNORECASE)
+
+
+def _strip_title_suffix(t):
+    for suf in TITLE_SUFFIXES:
+        if t.endswith(suf) and len(t) > len(suf):
+            return t[: -len(suf)].rstrip()
+    return t
+
+
+def _is_junk_text(t):
+    return bool(_SITEKIT_TEXT_RE.match(t.strip()))
+
+
+def _item(title, link, published=None, author="", content_html="", summary=""):
+    author = _CTRL_CHARS_RE.sub("", author).strip()
+    if author.startswith("http"):
+        author = ""
+    content_html = clean_article_html('kabar', _CTRL_CHARS_RE.sub("", content_html or ""))
+    return {
+        "title": _strip_title_suffix(_CTRL_CHARS_RE.sub("", title.strip())) or link,
+        "link": link,
+        "published": published,
+        "author": author,
+        "content_html": content_html,
+        "summary": _CTRL_CHARS_RE.sub("", summary or ""),
+    }
+
+
+def parse_feed(raw_bytes):
+    root = ET.fromstring(raw_bytes)
+    items = []
+    if root.tag.rstrip().endswith("RDF"):
+        rss_ns = "{http://purl.org/rss/1.0/}"
+        for entry in root.findall(rss_ns + "item"):
+            title = (entry.findtext(rss_ns + "title", "") or "").strip()
+            link = (entry.findtext(rss_ns + "link", "") or "").strip()
+            published = _parse_date(entry.findtext("{http://purl.org/dc/elements/1.1/}date", "") or "")
+            content = (entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "") or "").strip()
+            summary = (entry.findtext(rss_ns + "description", "") or "").strip()
+            items.append(_item(title, link, published, "", content, summary))
+        return items
+    if root.tag.rstrip().endswith("feed"):
+        ns = {"atom": "http://www.w3.org/2005/Atom"}
+        for entry in root.findall("atom:entry", ns):
+            title = (entry.findtext("atom:title", "", ns) or "").strip()
+            link = ""
+            for lnk in entry.findall("atom:link", ns):
+                if lnk.get("rel") in (None, "alternate"):
+                    link = lnk.get("href", "")
+                    break
+            content = entry.findtext("atom:content", "", ns)
+            summary = entry.findtext("atom:summary", "", ns)
+            published = _parse_date(entry.findtext("atom:published", "", ns) or entry.findtext("atom:updated", "", ns))
+            author_el = entry.find("atom:author/atom:name", ns)
+            author = author_el.text.strip() if author_el is not None and author_el.text else ""
+            items.append(_item(title, link, published, author, content.strip(), summary.strip()))
+        return items
+    channel = root.find("channel")
+    if channel is None:
+        raise ValueError("找不到 channel／entry，不是有效的 RSS/ATOM feed")
+    for entry in channel.findall("item"):
+        title = entry.findtext("title", "") or ""
+        link = (entry.findtext("link", "") or "").strip()
+        if not link:
+            guid = (entry.findtext("guid", "") or "").strip()
+            if guid.startswith("http"):
+                link = guid
+        published = _parse_date(entry.findtext("pubDate", "") or entry.findtext("{http://purl.org/dc/elements/1.1/}date", ""))
+        author = (entry.findtext("{http://purl.org/dc/elements/1.1/}creator", "") or entry.findtext("author", "") or "").strip()
+        content = (entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "") or "").strip()
+        summary = (entry.findtext("description", "") or "").strip()
+        items.append(_item(title, link, published, author, content, summary))
+    return items
+
+
+JUNK_IMAGE_MARKERS = (
+    "unslider", "/media/system/", "prev.png", "next.png",
+    "spacer.gif", "blank.gif", "pixel.gif", "/icons/", "tracking",
+)
+
+
+def _is_junk_image_url(src):
+    s = (src or "").lower()
+    return any(marker in s for marker in JUNK_IMAGE_MARKERS)
+
+
+def _img_src(el):
+    for attr in ("src", "data-src", "data-url", "data-original"):
+        src = (el.get(attr) or "").strip()
+        if src and not src.startswith("data:"):
+            if "${" in src:
+                src = re.sub(r"\$\{[^}]*\}", "605", src)
+            if src.startswith("//"):
+                src = "https:" + src
+            return src
+    return ""
+
+
+def _clean_soup_for_content(soup):
+    for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "iframe", "noscript", "button"]):
+        tag.decompose()
+    for tag in soup.select("[class*='googlesitekit'], [id*='googlesitekit']"):
+        tag.decompose()
+    for el in list(soup.find_all("img")):
+        if _is_junk_image_url(_img_src(el)):
+            el.decompose()
+    for el in list(soup.find_all(string=True)):
+        if re.match(r"^\w[\w ]{0,30}:\s*https?://\S+$", str(el).strip()):
+            el.extract()
+    return soup
+
+
+def _pick_content_node(soup):
+    candidates = []
+    for selector in ("div[class*='post-content']", "div[class*='entry-content']", "div[class*='theme-post-content']", "article", "main"):
+        try:
+            candidates.extend(soup.select(selector))
+        except Exception:
+            continue
+    if not candidates:
+        return soup.body or soup
+    return max(candidates, key=lambda el: len(el.get_text(" ", strip=True)))
+
+
+def _extract_content_html(soup):
+    if NO_IMAGES:
+        for img_tag in soup.find_all("img"):
+            img_tag.decompose()
+    node = _pick_content_node(_clean_soup_for_content(soup))
+    paras = []
+    seen_srcs = set()
+    for el in node.find_all(["p", "img"]):
+        if getattr(el, "name", "") == "img":
+            src = _img_src(el)
+            if not src or src.startswith("data:") or src in seen_srcs:
+                continue
+            if not src.startswith("http"):
+                continue
+            seen_srcs.add(src)
+            alt_txt = re.sub(r"[\[\]]", "", (el.get("alt") or "").strip())
+            alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
+            paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>')
+            continue
+        text = el.get_text(" ", strip=True)
+        if len(text) >= 20 and not _is_junk_text(text):
+            paras.append("<p>" + html_mod.escape(text) + "</p>")
+
+    def _total_text(chunks):
+        return sum(len(re.sub(r"<[^>]+>", "", chunk)) for chunk in chunks)
+
+    if _total_text(paras) < 400:
+        paras = []
+        seen_srcs = set()
+        seen_texts = set()
+        for el in node.find_all(True):
+            name = getattr(el, "name", "")
+            if name == "img":
+                src = _img_src(el)
+                if not src or src.startswith("data:") or src in seen_srcs:
+                    continue
+                if not src.startswith("http"):
+                    continue
+                seen_srcs.add(src)
+                alt_txt = re.sub(r"[\[\]]", "", (el.get("alt") or "").strip())
+                alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
+                paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>')
+                continue
+            direct = "".join(el.find_all(string=True, recursive=False)).strip()
+            direct = re.sub(r"\s+", " ", direct)
+            if len(direct) >= 20 and direct not in seen_texts and not _is_junk_text(direct):
+                seen_texts.add(direct)
+                paras.append("<p>" + html_mod.escape(direct) + "</p>")
+    return "\n".join(paras)
+
+
+def _og_text(soup, prop):
+    tag = soup.find("meta", attrs={"property": prop})
+    if tag is None:
+        tag = soup.find("meta", attrs={"name": prop})
+    return (tag.get("content") or "").strip() if tag else ""
+
+
+def _extract_published(soup, url):
+    parsed = _parse_date(_og_text(soup, "article:published_time"))
+    if parsed:
+        return parsed
+    time_tag = soup.find("time")
+    if time_tag:
+        parsed = _parse_date(time_tag.get("datetime") or time_tag.get_text(strip=True))
+        if parsed:
+            return parsed
+    for script in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json_mod.loads(script.string or "")
+        except Exception:
+            continue
+        if isinstance(data, dict):
+            parsed = _parse_date(data.get("datePublished") or "")
+            if parsed:
+                return parsed
+    for script in soup.find_all("script"):
+        text = script.string or ""
+        if "datePublished" not in text:
+            continue
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', text)
+        if m:
+            parsed = _parse_date(m.group(1))
+            if parsed:
+                return parsed
+    url_date = re.search(r"/(2\d{3})/(\d{1,2})/", url)
+    if url_date:
+        try:
+            return datetime(int(url_date.group(1)), int(url_date.group(2)), 1, tzinfo=timezone.utc)
+        except ValueError:
+            return None
+    return None
+
+
+async def fetch_fulltext_html(client, url):
+    try:
+        resp = await fetch_with_retry(client, url)
+        resp.raise_for_status()
+    except Exception as exc:
+        log("⚠️", f"抓取全文失敗 {url}（{type(exc).__name__}: {exc}），改用 feed 內容")
+        return ""
+    soup = BeautifulSoup(resp.text, "lxml")
+    full = _extract_content_html(soup)
+    if len(full) < 400:
+        return ""
+    return full
+
+
+def _video_thumbnail_html(soup):
+    for iframe in soup.find_all("iframe"):
+        mm = re.search(r"(?:youtube(?:-nocookie)?\.com/embed/|youtu\.be/)([\w-]{6,20})", iframe.get("src") or "")
+        if mm:
+            return '<p><img src="https://i.ytimg.com/vi/' + mm.group(1) + '/hqdefault.jpg" /></p>'
+    for script in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json_mod.loads(script.string or "")
+        except Exception:
+            continue
+        for obj in (data if isinstance(data, list) else [data]):
+            if isinstance(obj, dict) and obj.get("thumbnailUrl"):
+                tu = obj["thumbnailUrl"]
+                tu = tu[0] if isinstance(tu, list) and tu else tu
+                if isinstance(tu, str) and tu.startswith("http"):
+                    return '<p><img src="' + html_mod.escape(tu, quote=True) + '" /></p>'
+    return ""
+
+
+async def fetch_article_page(client, url):
+    try:
+        resp = await fetch_with_retry(client, url)
+        resp.raise_for_status()
+    except Exception as exc:
+        log("⚠️", f"抓取文章頁失敗 {url}（{type(exc).__name__}: {exc}）")
+        return None
+    soup = BeautifulSoup(resp.text, "lxml")
+    title = _og_text(soup, "og:title")
+    if not title:
+        h1_tag = soup.find("h1")
+        if h1_tag:
+            title = h1_tag.get_text(" ", strip=True)
+    if not title and soup.title is not None:
+        title = _strip_title_suffix(soup.title.get_text(strip=True))
+    title = title or url
+    description = _og_text(soup, "og:description")
+    author = _og_text(soup, "article:author")
+    published = _extract_published(soup, url)
+    vt_html = "" if NO_IMAGES else _video_thumbnail_html(soup)
+    body = _extract_content_html(soup)
+    if not NO_IMAGES and "<img" not in body:
+        og_image = _og_text(soup, "og:image")
+        if og_image:
+            body = '<p><img src="' + html_mod.escape(og_image, quote=True) + '" /></p>' + body
+        elif vt_html:
+            body = vt_html + body
+    summary = re.sub(r"\s+", " ", description or "").strip()
+    if summary and len(summary) >= 20 and not _is_junk_text(summary):
+        summary_probe = re.sub(r"\s+", "", summary)[:40]
+        if summary_probe and summary_probe not in re.sub(r"\s+", "", body):
+            body = "<p>" + html_mod.escape(summary) + "</p>" + body
+    return _item(title, url, published, author, body, description)
+
+
+async def process_item(client, item):
+    if LOAD_ARTICLE_PAGE and len(item["content_html"]) < 400:
+        page = await fetch_article_page(client, item["link"])
+        if page:
+            item.update(page)
+        else:
+            with stats_lock:
+                IMAGE_FAILURES.append({
+                    "url": item["link"],
+                    "article": item["title"][:60] if item["title"] != item["link"] else "(未取得標題)",
+                    "category": "",
+                    "reason": "文章頁抓取失敗（列表來源）",
+                    "error": "",
+                })
+    if FETCH_FULLTEXT and len(item["content_html"]) < 400:
+        full = await fetch_fulltext_html(client, item["link"])
+        if full:
+            item["content_html"] = full
+    await optimize_item_images(client, item)
+
+
+async def optimize_item_images(client, item):
+    body = item["content_html"]
+    if not body:
+        return
+    if NO_IMAGES:
+        soup = BeautifulSoup(body, "lxml")
+        for img_tag in soup.find_all("img"):
+            img_tag.decompose()
+        item["content_html"] = str(soup)
+        return
+    soup = BeautifulSoup(body, "lxml")
+    semaphore = asyncio.Semaphore(4)
+    tasks = []
+
+    async def process_img(img, src):
+        async with semaphore:
+            base = wsrv_base_url(normalize_original_url(src))
+            chosen = await optimize_image_quality(
+                client,
+                base,
+                article=item["title"][:60],
+                records=IMAGE_RECORDS,
+                failures=IMAGE_FAILURES,
+                lock=stats_lock,
+            )
+        with stats_lock:
+            if chosen:
+                img["src"] = chosen
+                img["loading"] = "lazy"
+                COUNTERS["changed"] += 1
+            for attr in ("srcset", "sizes"):
+                if attr in img.attrs:
+                    del img.attrs[attr]
+            COUNTERS["total"] += 1
+
+    for img in soup.find_all("img"):
+        src = (img.get("src") or img.get("data-src") or "").strip()
+        if src.startswith("//"):
+            src = "https:" + src
+        if src.startswith("data:") or not src.startswith("http"):
+            continue
+        tasks.append(process_img(img, src))
+    if tasks:
+        await asyncio.gather(*tasks)
+        item["content_html"] = str(soup)
+
+
+async def _worker_main(worker_index, chunk):
+    async with _build_client(f"_t{worker_index}") as client:
+        for item in chunk:
+            try:
+                await process_item(client, item)
+            except Exception as exc:
+                with stats_lock:
+                    IMAGE_FAILURES.append({
+                        "url": item["link"],
+                        "article": item["title"][:60] or "(未知標題)",
+                        "category": "",
+                        "reason": "文章處理失敗（全文／圖片階段）",
+                        "error": f"{type(exc).__name__}: {exc}",
+                    })
+                log("⚠️", f"文章處理失敗 {item['link']}（{type(exc).__name__}: {exc}）")
+
+
+def _thread_worker(worker_index, chunk):
+    asyncio.run(_worker_main(worker_index, chunk))
+
+
+def print_image_stats(records, failures):
+    if records:
+        total_original = sum(r["original_size"] for r in records)
+        total_final = sum(r["final_size"] for r in records)
+        saved = total_original - total_final
+        if total_original:
+            log("📊", f"圖片 {len(records)} 張：原始 {total_original / 1048576:.2f} MB → 最終 {total_final / 1048576:.2f} MB，總共慳咗 {saved / 1048576:.2f} MB（{saved / total_original * 100:.1f}%）")
+        q_counts = {}
+        for r in records:
+            q_counts[r["final_q"]] = q_counts.get(r["final_q"], 0) + 1
+        for q in sorted(q_counts, reverse=True):
+            n = q_counts[q]
+            log("📊", f"q={q:<3}: {n} 張（{n / len(records) * 100:.2f}%）")
+        not_default = [r for r in records if r["final_q"] != 75]
+        if not_default:
+            log("ℹ️", f"非預設品質（非 q=75）圖片：共 {len(not_default)} 張")
+            for i, r in enumerate(not_default[:20], 1):
+                log("  ", f"#{i} {r['article'][:40]} ─ q={r['final_q']} ─ {r['final_size'] / 1024:.1f} KB ─ {r['url']}")
+    if failures:
+        log("⚠️", f"圖片失敗：共 {len(failures)} 張")
+        for i, f in enumerate(failures[:20], 1):
+            log("⚠️", f"#{i} {f['article'][:40]} ─ {f['reason']} ─ {f['error'] or ''} ─ {f['url']}")
+
+
+def attribution_footer(link):
+    parts = [
+        '<hr/><p>📄 原文出處：<a href="' + html_mod.escape(link, quote=True) + '">' + SOURCE + "</a><br/>",
+        "⚖️ 授權條款：" + html_mod.escape(LICENSE),
+    ]
+    if LICENSE_NOTE:
+        parts.append("<br/>" + LICENSE_NOTE)
+    if PUBLIC_FUND_NOTE:
+        parts.append("<br/>🏛️ 公帑資助聲明：" + html_mod.escape(PUBLIC_FUND_NOTE))
+    parts.append("<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>")
+    return "".join(parts)
+
+
+def _latest_pub(items):
+    stamps = [it["published"] for it in items if it["published"] and it["published"].tzinfo is not None]
+    return max(stamps) if stamps else datetime.now(timezone.utc)
+
+
+def build_feed(items):
+    fg = FeedGenerator()
+    fg.id(SOURCE_URL)
+    fg.title(SOURCE)
+    fg.link(href=SOURCE_URL)
+    fg.description(SOURCE + " 自動轉載 ─ 授權：" + LICENSE)
+    fg.language("zh-Hant")
+    fg.generator("rss_sources pipeline")
+    for it in items:
+        fe = fg.add_entry()
+        fe.id(it["link"])
+        fe.title(it["title"])
+        fe.link(href=it["link"])
+        if it["published"] and it["published"].tzinfo is not None:
+            fe.published(it["published"])
+            fe.updated(it["published"])
+        if it["author"]:
+            fe.author({"name": it["author"]})
+        body = it["content_html"]
+        if len(body) < 100 and it["summary"]:
+            body = "<p>" + it["summary"] + "</p>"
+        if not body:
+            body = "<p>請到原文閱讀全文。</p>"
+        fe.content(body + attribution_footer(it["link"]), type="CDATA")
+        if it["summary"]:
+            fe.summary(it["summary"])
+    return fg
+
+
+def build_markdown(items):
+    lines = []
+    for idx, it in enumerate(items):
+        if idx:
+            lines.append("")
+            lines.append("---")
+        meta = []
+        if it["published"] and it["published"].tzinfo is not None:
+            meta.append(it["published"].strftime("%Y-%m-%d"))
+        if it["author"]:
+            meta.append(it["author"])
+        lines.append("## " + it["title"])
+        if meta:
+            lines.append("")
+            lines.append("*" + "｜".join(meta) + "*")
+        body = it["content_html"]
+        if len(body) < 100 and it["summary"]:
+            body = "<p>" + it["summary"] + "</p>"
+        if body:
+            soup = BeautifulSoup(body, "lxml")
+            for el in soup.find_all(["p", "img", "hr"]):
+                if getattr(el, "name", "") == "hr":
+                    lines.append("")
+                    lines.append("---")
+                elif getattr(el, "name", "") == "img":
+                    img_src = (el.get("src") or el.get("data-src") or "").strip()
+                    if img_src.startswith("//"):
+                        img_src = "https:" + img_src
+                    if img_src.startswith("http"):
+                        alt_txt = " ".join(re.sub(r"[\[\]]", "", (el.get("alt") or "").strip()).split())
+                        lines.append("")
+                        lines.append("![" + (alt_txt or "圖片") + "](" + img_src + ")")
+                else:
+                    text = el.get_text(" ", strip=True)
+                    if text and not _is_junk_text(text):
+                        lines.append("")
+                        lines.append(text)
+        lines.append("")
+        lines.append("> 原文出處：[" + it["title"] + "](" + it["link"] + ")｜授權：" + LICENSE)
+        lines.append("")
+    return "\n".join(lines)
+
+
+def atomic_write(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as handle:
+        handle.write(text)
+    os.replace(tmp, path)
+
+
+STATE_SCHEMA = "CREATE TABLE IF NOT EXISTS processed (url TEXT PRIMARY KEY, title TEXT, first_seen TEXT)"
+
+
+def state_load_seen():
+    try:
+        os.makedirs(os.path.dirname(STATE_DB), exist_ok=True)
+        conn = sqlite3.connect(STATE_DB)
+        try:
+            conn.execute(STATE_SCHEMA)
+            rows = conn.execute("SELECT url FROM processed").fetchall()
+        finally:
+            conn.close()
+        return {row[0] for row in rows}
+    except Exception:
+        return set()
+
+
+def state_mark_processed(pairs):
+    if not pairs:
+        return
+    try:
+        os.makedirs(os.path.dirname(STATE_DB), exist_ok=True)
+        conn = sqlite3.connect(STATE_DB)
+        try:
+            with conn:
+                conn.execute(STATE_SCHEMA)
+                conn.executemany(
+                    "INSERT OR IGNORE INTO processed (url, title, first_seen) VALUES (?, ?, ?)",
+                    [
+                        (url, title[:200], datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
+                        for url, title in pairs
+                    ],
+                )
+        finally:
+            conn.close()
+    except Exception as exc:
+        log("⚠️", f"狀態 DB 寫入失敗（照樣繼續）：{type(exc).__name__}: {exc}")
+
+
+LIST_URLS = ['https://cn.kabar.kg/']
+LIST_LINK_PATTERN = 'kabar\\.kg/news/\\d+/?'
+EXCLUDE_KEYWORDS = []
+
+
+def _og_text(soup, prop):
+    tag = soup.find("meta", attrs={"property": prop})
+    if tag is None:
+        tag = soup.find("meta", attrs={"name": prop})
+    return (tag.get("content") or "").strip() if tag else ""
+
+
+def _absolutize(href, page_url):
+    if href.startswith("//"):
+        return "https:" + href
+    return urljoin(page_url, href)
+
+
+async def fetch_items(client):
+    items = []
+    seen = set()
+    for page_url in LIST_URLS:
+        try:
+            resp = await fetch_with_retry(client, page_url)
+            resp.raise_for_status()
+        except Exception as exc:
+            log("⚠️", f"列表頁抓取失敗 {page_url}（{type(exc).__name__}: {exc}）")
+            continue
+        links = []
+        for anchor in BeautifulSoup(resp.text, "lxml").find_all("a", href=True):
+            href = _absolutize(anchor["href"].strip(), page_url).split("#")[0]
+            if not href.startswith("http"):
+                continue
+            if not re.search(LIST_LINK_PATTERN, href):
+                continue
+            if any(keyword in href for keyword in EXCLUDE_KEYWORDS):
+                continue
+            if href not in seen:
+                seen.add(href)
+                links.append(href)
+        items.extend(_item("", link, None) for link in links)
+        log("📄", f"{page_url} → {len(links)} 條連結（累計 {len(seen)}）")
+    return items[:MAX_ITEMS]
+
+
+
+def _fetch_all_items():
+    async def _run():
+        async with _build_client() as client:
+            return await fetch_items(client)
+
+    return asyncio.run(_run())
+
+
+def _spawn_and_join(chunks):
+    threads = [
+        threading.Thread(target=_thread_worker, args=(index, chunk), name=f"rss-worker-{index}")
+        for index, chunk in enumerate(chunks)
+    ]
+    for thread in threads:
+        thread.start()
+    for thread in threads:
+        thread.join()
+
+
+def main():
+    started = datetime.now()
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
+    signal.signal(signal.SIGTERM, _handle_sigterm)
+    try:
+        log("🚀", f"{SOURCE} 轉載器啟動（最多 {MAX_ITEMS} 篇，逾時 {TIMEOUT:.0f} 秒）")
+        items = _fetch_all_items()
+        if not items:
+            log("❌", "完全抓唔到任何文章，不寫出檔案")
+            return 2
+        seen_urls = state_load_seen()
+        if len(items) > MAX_ITEMS and seen_urls:
+            unseen = [it for it in items if it["link"] not in seen_urls]
+            known = [it for it in items if it["link"] in seen_urls]
+            log("🗂️", f"狀態 DB：{len(unseen)} 篇未處理過優先，{len(known)} 篇已見過補位")
+            items = (unseen + known)[:MAX_ITEMS]
+        else:
+            items = items[:MAX_ITEMS]
+        log("✅", f"共取得 {len(items)} 篇文章")
+        workers = worker_count(len(items))
+        if workers > 1:
+            log("🧵", f"自由執行緒模式：{workers} 條 worker threads，每條獨立 event loop＋httpx client")
+        else:
+            log("🧵", "單一 event loop 模式（GIL build 或文章量少）")
+        _spawn_and_join([items[i::workers] for i in range(workers)])
+        log("🖼️", f"圖片優化完成：共 {COUNTERS['total']} 張，{COUNTERS['changed']} 張經 wsrv.nl 壓縮至 ≤100 KB（q=75 起步，每輪 -5 至 q=1）")
+        items = dedup_items('kabar', items)
+        fg = build_feed(list(reversed(items)))
+        xml_text = fg.rss_str(pretty=True).decode("utf-8")
+        xml_text = unescape_feed_xml(xml_text)
+        xml_text = chr(10).join(line for line in xml_text.splitlines() if "<lastBuildDate>" not in line and "<docs>" not in line)
+        atomic_write(OUTPUT_FILE, xml_text)
+        size = os.path.getsize(OUTPUT_FILE)
+        atomic_write(OUTPUT_MD, build_markdown(items))
+        elapsed = (datetime.now() - started).total_seconds()
+        log("💾", f"已寫入 {OUTPUT_FILE}（{size} bytes）")
+        log("💾", f"已寫入 {OUTPUT_MD}（{os.path.getsize(OUTPUT_MD)} bytes）")
+        print_image_stats(IMAGE_RECORDS, IMAGE_FAILURES)
+        failed_links = {f.get("url") for f in IMAGE_FAILURES}
+        done_items = [it for it in items if it["link"] not in failed_links]
+        state_mark_processed([(it["link"], it["title"]) for it in done_items])
+        log("🗂️", f"狀態 DB 已更新：{len(done_items)} 篇標記為已處理（失敗嘅留返下輪重試）")
+        log("♻️", f"HTTP 快取：條件式 revalidate {COUNTERS['http_revalidated']} 次（304 用返快取 body），直接命中 {COUNTERS['http_from_cache']} 次")
+        if COUNTERS["stale_served"]:
+            log("🧯", f"Stale 兜底：{COUNTERS['stale_served']} 次因 origin 掛咗／被拒／錯誤而用返過期快取：")
+            for su in STALE_URLS[:10]:
+                log("🧯", "   " + su)
+        log("🏁", f"完成：{len(items)} 篇文章，共用 {elapsed:.1f} 秒")
+        return 0
+    except KeyboardInterrupt:
+        log("🛑", "收到中斷訊號，結束")
+        sys.stdout.flush()
+        os._exit(130)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

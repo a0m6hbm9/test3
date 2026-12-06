@@ -2,7 +2,7 @@
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/a0m6hbm9/test3)
 
-36 個 Python 腳本，涵蓋 13 個獨立／公民媒體 ＋ 23 個公帑資助公共媒體源（含繁簡／粵語／英文 i18n 變體）（中文版源全部仲喺更新），從網頁（sitemap／混合模式／GraphQL／列表頁／官方 JSON API）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 50 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。MD 同 feed 內嘅圖片一律跟原文網頁排版擺位（頂部圖喺頂、中間圖喺中間），並有每源 SQLite 狀態 DB（`code/output/<slug>.state.sqlite3`）記錄已處理文章，下輪 worker 優先出新文章。每個 MD 淨係收文章內容；各源嘅來源資訊（官方網站、授權條款、轉載條件、公帑聲明、最新文章時間）集中喺 `feeds/README.md` 索引，由 `code/build_index.py` 喺每輪 refresh 結束時生成。
+61 個 Python 腳本，涵蓋 13 個獨立／公民媒體 ＋ 48 個公帑資助公共媒體源（含繁簡／粵語／英文 i18n 變體）（中文版源全部仲喺更新），從網頁（sitemap／混合模式／GraphQL／列表頁／官方 JSON API／WordPress REST API）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 100 篇（部分站每輪只提供少量最新文章，以實際抓到為準）、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。MD 同 feed 內嘅圖片一律跟原文網頁排版擺位（頂部圖喺頂、中間圖喺中間），並有每源 SQLite 狀態 DB（`code/output/<slug>.state.sqlite3`）記錄已處理文章，下輪 worker 優先出新文章。每個 MD 淨係收文章內容；各源嘅來源資訊（官方網站、授權條款、轉載條件、公帑聲明、最新文章時間）集中喺 `feeds/README.md` 索引，由 `code/build_index.py` 喺每輪 refresh 結束時生成。
 
 ## Feeds 訂閱連結（每輪自動更新）
 
@@ -46,6 +46,31 @@ Actions worker（每 10 分鐘觸發、單 worker 接力）會將最新 feed XML
 | BBC News 英文（英國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcenglish.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcenglish.md) |
 | 美國之音粵語網（美國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/voacantonese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/voacantonese.md) |
 | 澳廣視 TDM 新聞（澳門公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/tdm.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/tdm.md) |
+| 韓聯社中文網（韓國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/yna.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/yna.md) |
+| 原視新聞網 TITV（台灣公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/titv.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/titv.md) |
+| 客新聞 HakkaNews（台灣公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/hakkanews.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/hakkanews.md) |
+| 聯合早報（新加坡公帑資助信託） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/zaobao.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/zaobao.md) |
+| 紅螞蟻 RedAnts（新加坡公帑資助信託） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/redants.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/redants.md) |
+| 馬新社中文 BERNAMA（馬來西亞公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/bernama.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/bernama.md) |
+| 砂拉越 TVS 華語（砂拉越州政府） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/tvsarawak.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/tvsarawak.md) |
+| VietnamPlus 中文（越通社） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/vietnamplus.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/vietnamplus.md) |
+| 越南人民報網中文（越共中央機關報） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/nhandan.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/nhandan.md) |
+| 華文西貢解放日報（胡志明市市委機關報） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/sggp.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/sggp.md) |
+| 越南之聲 VOV5 中文（越南公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/vovworld.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/vovworld.md) |
+| 柬埔寨新聞社 AKP 中文（柬埔寨新聞部） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/akp.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/akp.md) |
+| 巴基斯坦聯合通訊社中文 APP（巴基斯坦公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/appchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/appchinese.md) |
+| RNZ 中文（紐西蘭公共廣播） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/rnzchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/rnzchinese.md) |
+| 蒙通社 MONTSAME 中文（蒙古國家通訊社） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/montsame.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/montsame.md) |
+| 卡巴爾 Kabar 中文（吉爾吉斯國家通訊社） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/kabar.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/kabar.md) |
+| 烏通社 UzA 中文（烏茲別克國家通訊社） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/uza.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/uza.md) |
+| 亞美尼亞通訊社 ARMENPRESS 中文 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/armenpress.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/armenpress.md) |
+| 白通社 BelTA 中文（白俄羅斯國家通訊社） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/belta.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/belta.md) |
+| TRT 中文（土耳其國家公共廣播） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/trtchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/trtchinese.md) |
+| 阿爾及利亞新聞社 APS 中文（阿爾及利亞公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/apsdz.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/apsdz.md) |
+| 世界銀行中文（跨國政府組織） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/shihang.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/shihang.md) |
+| 羅馬尼亞國際廣播 RRI 中文（羅馬尼亞國會公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/rri.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/rri.md) |
+| 瑞士資訊 swissinfo.ch 中文（SRG SSR 公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/swissinfo.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/swissinfo.md) |
+| deutschland.de 中文版（德國聯邦外交部資助） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/deutschland.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/deutschland.md) |
 
 直接用 raw XML 網址入 RSS reader 就得，例如：
 
@@ -93,10 +118,35 @@ https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness.xml
 | `bbcenglish.py` | BBC News English | 英國（電視牌照費公帑） | 版權屬 BBC（須註明出處） | feed |
 | `voacantonese.py` | 美國之音粵語網 | 美國（國會撥款公帑） | Public domain（僅限 VOA 原創） | list scrape |
 | `tdm.py` | 澳廣視 TDM 新聞 | 澳門（政府主要出資） | 版權保留（須註明出處） | 官方 JSON API（全文＋圖片＋日期） |
+| `yna.py` | 韓聯社中文網 | 韓國（法定國家通訊社，公帑） | 版權保留（須註明出處） | list scrape |
+| `titv.py` | 原視新聞網 TITV | 台灣（原民會／文化部公帑） | 版權保留（須註明出處） | WordPress REST API ＋ 逐篇抓全文 |
+| `hakkanews.py` | 客新聞 HakkaNews | 台灣（客委會公帑基金會） | 版權保留（須註明出處） | list scrape |
+| `zaobao.py` | 聯合早報 | 新加坡（SPH Media 信託，公帑資助） | 版權保留（須註明出處） | list scrape |
+| `redants.py` | 紅螞蟻 RedAnts | 新加坡（SPH Media 信託，公帑資助） | 版權保留（須註明出處） | list scrape |
+| `bernama.py` | 馬新社中文 BERNAMA | 馬來西亞（通訊部公帑） | 版權保留（須註明出處） | list scrape |
+| `tvsarawak.py` | 砂拉越 TVS 華語 | 馬來西亞砂拉越（州政府全資） | 版權保留（須註明出處） | list scrape |
+| `vietnamplus.py` | VietnamPlus 中文 | 越南（越通社，國家財政） | 版權保留（須註明出處） | list scrape |
+| `nhandan.py` | 越南人民報網中文 | 越南（越共中央機關報） | 版權保留（須註明出處） | list scrape |
+| `sggp.py` | 華文西貢解放日報 | 越南（胡志明市市委機關報） | 版權保留（須註明出處） | list scrape |
+| `vovworld.py` | 越南之聲 VOV5 中文 | 越南（國家廣播電台，公帑） | 版權保留（須註明出處） | list scrape |
+| `akp.py` | 柬埔寨新聞社 AKP 中文 | 柬埔寨（新聞部公帑） | 版權保留（須註明出處） | list scrape |
+| `appchinese.py` | 巴基斯坦聯合通訊社中文 APP | 巴基斯坦（政府公帑） | 版權保留（須註明出處） | list scrape |
+| `rnzchinese.py` | RNZ 中文 | 紐西蘭（Crown Entity 公帑） | 版權保留（RNZ 以 CC BY-NC 授權重用） | list scrape |
+| `montsame.py` | 蒙通社 MONTSAME 中文 | 蒙古國（國家通訊社，公帑） | 版權保留（須註明出處） | list scrape |
+| `kabar.py` | 卡巴爾 Kabar 中文 | 吉爾吉斯（國家通訊社） | 版權保留（須註明出處） | list scrape |
+| `uza.py` | 烏通社 UzA 中文 | 烏茲別克（國家通訊社） | 版權保留（須註明出處） | list scrape |
+| `armenpress.py` | 亞美尼亞通訊社 ARMENPRESS 中文 | 亞美尼亞（國有通訊社） | 版權保留（須註明出處） | list scrape |
+| `belta.py` | 白通社 BelTA 中文 | 白俄羅斯（國家通訊社，國有） | 版權保留（須註明出處） | list scrape |
+| `trtchinese.py` | TRT 中文 | 土耳其（國家公共廣播，公帑） | 版權保留（須註明出處） | list scrape |
+| `apsdz.py` | 阿爾及利亞新聞社 APS 中文 | 阿爾及利亞（國家通訊社，公帑） | 版權保留（須註明出處） | list scrape |
+| `shihang.py` | 世界銀行中文 | 跨國政府組織（成員國出資） | 版權保留（須註明出處） | list scrape |
+| `rri.py` | 羅馬尼亞國際廣播 RRI 中文 | 羅馬尼亞（國會公帑） | 版權保留（須註明出處） | list scrape |
+| `swissinfo.py` | 瑞士資訊 swissinfo.ch 中文 | 瑞士（SRG SSR，收視費＋聯邦撥款） | 版權保留（須註明出處） | sitemap（Google News sitemap） |
+| `deutschland.py` | deutschland.de 中文版 | 德國（聯邦外交部資助） | 版權保留（須註明出處） | sitemap |
 
 **注意**：多數 CC 媒體嘅攝影相、影片同通訊社素材唔受開放授權涵蓋，轉載時預設只轉文字，並保留每篇文末嘅出處＋授權署名尾註（腳本已自動加）。
 
-**公帑公共媒體**（`voachinese.py`、`voacantonese.py`、`rfamandarin.py`、`rfacantonese.py`、`unnews.py`、`rthkch.py`、`rthken.py`、`ptsnews.py`、`nhkworldzh.py`、`nhkenglish.py`、`abcchinese.py`、`abcenglish.py`、`cna.py`、`sbschinese.py`、`sbscantonese.py`、`dwchinese.py`、`dwenglish.py`、`kbschinese.py`、`8world.py`、`bbcchinese.py`、`bbcsimp.py`、`bbcenglish.py`、`tdm.py`）：呢 23 個源由公眾／納稅人／政府資助（美國國會 USAGM、聯合國成員國、香港政府、台灣政府、日本收視費、澳洲聯邦政府、德國稅收、韓國收視費、新加坡政府、英國電視牌照費、澳門特區政府），因此公眾可以將其內容用於非營利用途；呢類源嘅授權行會加「及公眾」，MD 同 feed 尾註會自動加一條公帑資助聲明行：this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.VOA 原創內容屬 public domain（第三方通訊社素材除外）；UN News 文字新聞轉載須註明引自「聯合國網站」；RFA 同 NHK 條款對圖片／音訊／影片有特別限制，所以呢兩個 feed 係純文字。
+**公帑公共媒體**（`voachinese.py`、`voacantonese.py`、`rfamandarin.py`、`rfacantonese.py`、`unnews.py`、`rthkch.py`、`rthken.py`、`ptsnews.py`、`nhkworldzh.py`、`nhkenglish.py`、`abcchinese.py`、`abcenglish.py`、`cna.py`、`sbschinese.py`、`sbscantonese.py`、`dwchinese.py`、`dwenglish.py`、`kbschinese.py`、`8world.py`、`bbcchinese.py`、`bbcsimp.py`、`bbcenglish.py`、`tdm.py`、`yna.py`、`titv.py`、`hakkanews.py`、`zaobao.py`、`redants.py`、`bernama.py`、`tvsarawak.py`、`vietnamplus.py`、`nhandan.py`、`sggp.py`、`vovworld.py`、`akp.py`、`appchinese.py`、`rnzchinese.py`、`montsame.py`、`kabar.py`、`uza.py`、`armenpress.py`、`belta.py`、`trtchinese.py`、`apsdz.py`、`shihang.py`、`rri.py`、`swissinfo.py`、`deutschland.py`）：呢 48 個源由公眾／納稅人／政府資助（美國國會 USAGM、聯合國成員國、香港政府、台灣政府、日本收視費、澳洲聯邦政府、德國稅收、韓國收視費、新加坡政府、英國電視牌照費、澳門特區政府、韓國政府、台灣原民會／客委會、新加坡 SPH Media 信託、馬來西亞通訊部、砂拉越州政府、越南國家財政、柬埔寨新聞部、巴基斯坦政府、紐西蘭政府、蒙古國政府、吉爾吉斯／烏茲別克／亞美尼亞／白俄羅斯／阿爾及利亞國家通訊社、土耳其政府、羅馬尼亞國會、瑞士公帑、德國聯邦外交部、世界銀行成員國），因此公眾可以將其內容用於非營利用途；呢類源嘅授權行會加「及公眾」，MD 同 feed 尾註會自動加一條公帑資助聲明行：this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.VOA 原創內容屬 public domain（第三方通訊社素材除外）；UN News 文字新聞轉載須註明引自「聯合國網站」；RFA 同 NHK 條款對圖片／音訊／影片有特別限制，所以呢兩個 feed 係純文字。
 
 ## 運行
 
@@ -151,3 +201,6 @@ python code/<slug>.py          # 逐個跑
 - 澳廣視 TDM 已改用官方 JSON API 接入（`/api/v1.0/news`，全文＋圖片＋日期齊）；RCI 加拿大國際廣播電台中文（React SPA 無 SSR 內容，需 headless browser）、VOA 粵語（403）、RFI／RTI／法國 24 中文（403 WAF）暫時未能接入
 - RFA 粵語組已於 2025-06-30 停播（官方告別文），冇得接入
 - Cofacts 用 GraphQL POST，RFC 9111 規定 POST 唔 cacheable，所以無 revalidation 統計
+- 第十九階段擴展（2026-12）：新增 25 個公帑源（yna、titv、hakkanews、zaobao、redants、bernama、tvsarawak、vietnamplus、nhandan、sggp、vovworld、akp、appchinese、rnzchinese、montsame、kabar、uza、armenpress、belta、trtchinese、apsdz、shihang、rri、swissinfo、deutschland），全部改為**抓網站實際文章頁／站方 API 取全文**，每源上限 100 篇；各列表頁／sitemap 每輪只提供少量最新文章嘅源（yna 20、zaobao／vietnamplus／sggp 依列表存量、redants 約 3、akp 19、bernama 18、appchinese 8、tvsarawak 10、apsdz 10、shihang 7、swissinfo 27）就取該站每輪提供嘅最新文章
+- BelTA 白通社：沙盒內首次大量抓取後 chn.belta.by 對出口 IP 暫時全站 503（限流），state DB 已記錄進度，worker 下輪會自動補返
+- 未接入嘅公帑源及原因：客家電視台 hakkaTV（Vue SPA 無 SSR，config.js 嘅 apibase 為空、挖唔到可用 JSON API）、哈通社 Kazinform 中文（SPA，bundle 內搵唔到 REST 端點）、CTS 華視（403 CloudFront）、RTI 央廣（403 CloudFront）、UNDP（403 Akamai）、AZERTAC 阿新社（403 Cloudflare）、UNESCO（SPA＋API 404）、早報校園 ZBSchools（SPA shell 無 SSR）、RCI 加拿大國際廣播（React SPA 無 SSR）

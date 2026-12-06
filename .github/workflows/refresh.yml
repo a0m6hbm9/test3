@@ -176,7 +176,7 @@ jobs:
             return 1
           }
 
-          SCRIPTS="thewitness thecollectivehk factchecklab annielab tfc hkcitycreation mangmang mygopen globalvoices twreporter cofacts watchout voachinese voacantonese rfamandarin rfacantonese unnews inmediahk rthkch rthken ptsnews nhkworldzh nhkenglish abcchinese cna sbschinese sbscantonese dwchinese dwenglish kbschinese 8world bbcchinese bbcsimp bbcenglish abcenglish tdm"
+          SCRIPTS="thewitness thecollectivehk factchecklab annielab tfc hkcitycreation mangmang mygopen globalvoices twreporter cofacts watchout voachinese voacantonese rfamandarin rfacantonese unnews inmediahk rthkch rthken ptsnews nhkworldzh nhkenglish abcchinese cna sbschinese sbscantonese dwchinese dwenglish kbschinese 8world bbcchinese bbcsimp bbcenglish abcenglish tdm yna titv hakkanews zaobao redants bernama tvsarawak vietnamplus nhandan sggp akp appchinese rnzchinese montsame kabar uza armenpress belta trtchinese apsdz shihang rri vovworld swissinfo deutschland"
           BATCH=4
           echo "=== single round start (parallel batches of $BATCH) $(date -u +%FT%TZ) ==="
           flush_batch() {
