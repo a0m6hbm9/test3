@@ -1,3 +1,37 @@
+## 伊朗首度准许女性申请机车驾照　但上路仍得戴头巾
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92496310.jpg%3Fver%3D89c44f8f&q=75)
+
+（法新社德黑兰6日电）    伊朗警方首长今天表示，该国女性如今可以申请机车驾照，这是首度开放女性申请，但必须遵守当地服装规定佩戴头巾。
+
+法新社报导，伊朗法律并未明文禁止女性骑乘机车或速克达，但直到现在，驾照都只核发给男性。这使女性处于法律灰色地带，即使事故并非她们的过失，她们也经常被追究责任。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+官媒伊朗通讯社（IRNA）报导，伊朗警察首长拉丹（Ahmad-Reza Radan）今天指出，在法律中的矛盾之处解决后，「如今已不再有任何法律上的禁令」。
+
+他表示，女性只要遵守4项规定即可申请驾照，其中包括佩戴头巾。头巾是伊朗法律规定女性必须佩戴的服饰。
+
+拉丹说：「我们期待女性取得驾照后，遵守安全规范及佩戴头巾的规定，并在骑机车方面成为男性骑士的榜样。」
+
+伊朗国营电视台今天播出的画面显示，有女性在德黑兰一处考试场地，头盔下戴着头巾，蛇行绕过场地内的三角锥。
+
+自1979年伊斯兰革命后不久，伊朗法律便规定女性在公共场合必须遵守严格的服装规范，包括遮盖头部及颈部。
+
+2022年伊朗库德族女子艾米尼（Mahsa Amini）因涉嫌违反服装规定遭到逮捕，在拘留期间丧命，引发大规模抗议。自此之后，许多女性便不戴头巾公开露面。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[伊朗首度准许女性申请机车驾照　但上路仍得戴头巾](https://www.swissinfo.ch/chi/%e4%bc%8a%e6%9c%97%e9%a6%96%e5%ba%a6%e5%87%86%e8%ae%b8%e5%a5%b3%e6%80%a7%e7%94%b3%e8%af%b7%e6%9c%ba%e8%bd%a6%e9%a9%be%e7%85%a7%e3%80%80%e4%bd%86%e4%b8%8a%e8%b7%af%e4%bb%8d%e5%be%97%e6%88%b4%e5%a4%b4%e5%b7%be/92496323)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 法国青少年吁政府修法　年满16岁即享投票权
 
 *2026-12-06*
@@ -134,6 +168,8 @@
 
 警方指出，一支协助当地调查人员打击跨国犯罪的中国团队提供情资后，警方于4日展开行动，「结果共有120名犯嫌因涉及电脑相关犯罪而遭逮捕」。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 警方透过声明表示，「斯里兰卡不是网路诈骗分子或国际网路犯罪网络的避风港」，当局将持续行动，保护民众免受网路诈骗及数位犯罪危害。
 
 斯里兰卡正加强与外国执法机关合作打击网路犯罪。该国警方上月与中方达成协议，以强化对网路诈骗行为的调查，同时亦向美国联邦调查局（FBI）寻求协助，以提升技术能力。
@@ -162,6 +198,8 @@
 
 中共福建省委机关报福建日报报导，赵龙当天在福州主持福建省「安全生产工作部署会」时说，全省各地、各部门须对照中央考核巡查组回馈的问题，全面系统清查、逐项整改，不放过任何漏洞隐患。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 赵龙表示，全省每个地方、部门、领域都要认真组织开展清查、精准整治，紧盯重点领域、重点地区、重点时段，突出对道路交通安全等领域重点问题查处力度。
 
 他还要求，全省各级党委政府要确实负起属地责任，坚决避免「看天吃饭、躺平摆烂」的消极心态和「头痛医头、脚痛医脚」的短视行为，各有关部门严格落实监管责任，「多检查勤督促、严追责严问责」，做到「守土有责、守土负责、守土尽责」。
@@ -189,6 +227,8 @@
 （法新社首尔6日电）    南韩内政部长提名人韩俊镐（Han Jun-ho）今天为过去形容新加坡是全球「最肮脏种族居住地」的言论道歉。
 
 法新社报导，现年52岁、曾任电视主播的国会议员韩俊镐获总统李在明（Lee Jae Myung）提名，将掌管负责公共安全及外籍居民支持政策的部会。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 南韩媒体4日报导，韩俊镐2011年接受韩国文化广播公司（MBC）旗下部落格访问时，曾发表涉及新加坡的争议言论。
 
@@ -230,6 +270,8 @@
 
 不过，伊朗军方指挥部表示，根据该国防空系统接获的资料，这架美军战机是遭另一架F-16友军误击而坠毁。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 伊朗伊斯兰革命卫队（Islamic Revolutionary Guard Corps）也宣称，已掳获一艘经其辨识为「海盗」（Corsair）的无人水面艇，并将其带回伊朗岸上，声称这艘艇是美军派来救援飞行员的。
 
 伊朗国营电视台在社群平台X发布影片，画面中一艘符合上述描述的船艇停在海滩上。
@@ -255,6 +297,8 @@
 （法新社胡德堡5日电）    美国陆军行刑队今天处决2009年德州胡德堡（Fort Hood）军事基地枪击案凶嫌哈山（Nidal Hasan），这是美军睽违60余年来首度执行死刑。
 
 法新社报导，哈山曾是陆军精神科医师，受到盖达组织（Al-Qaeda）启发，在胡德堡基地开枪扫射，造成13人死亡。胡德堡当时是美军部署至海外战区前的集结地点。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 美国陆军发布声明表示，56岁的哈山于美中部标准时间下午1时17分（格林威治时间19时17分）被宣告死亡。
 
@@ -292,6 +336,8 @@
 
 这名失踪男子年约20几岁，他今天上午在纳鲁玛（Narooma）的手帕海滩（Handkerchief Beach）下落不明，使当局随即启动搜救行动。他失踪的地点位在雪梨（Sydney）以南约400公里处。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 新南威尔斯州（New South Wales）警方透过声明表示，「搜救期间寻获人体遗骸以及部分冲浪板，而这块冲浪板据信是属于这名失踪的20几岁男性冲浪客」。
 
 澳洲今年发生多起鲨鱼袭人致死案。今年9月，一名男子在澳洲西部城市伯斯（Perth）的知名海滩游泳时，被鲨鱼咬死，成为澳洲今年第5起鲨鱼袭人致死案。
@@ -318,6 +364,8 @@
 
 新南威尔斯州救护服务局一名发言人告诉法新社，紧急救援单位于上午7时45分左右，接获通报，指澳洲东部纳鲁马（Narooma）的手帕海滩（Handkerchief Beach）可能发生鲨鱼攻击事件。该地位于雪梨以南约400公里处。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 警方表示，已展开「陆地及水域资源共同参与的协调搜索行动」。
 
 鲨鱼监测应用程式（SharkSmart）显示，这起「鲨鱼事件」发生后，事发地区周边所有海滩均已关闭，直到另行通知为止。
@@ -343,6 +391,8 @@
 （法新社伦敦5日电）    英国警方表示，有2名男子搭乘小船横渡英吉利海峡前往英国途中丧命。就在前一天，另有1名女童在同样危险的偷渡航程中死亡。
 
 英格兰东南部肯特郡（Kent）警方发布声明指出，中午接获通报，得知有2名男子搭乘小型船只横渡海峡时情况令人担忧。警消人员随后赶赴多佛港（Dover）西码头（Western Docks），确认两人皆已死亡，目前正与相关单位合作调查事发经过。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 根据法新社依据官方资料所作的统计，最新这起事故使今年因横渡英吉利海峡而丧命的人数增至至少32人。
 

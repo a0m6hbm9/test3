@@ -835,3 +835,907 @@ Children use a damaged suspension bridge to cross Trishuli River in Nuwakot dist
 Nepal has started handing over the remains of victims killed in an August flood disaster to their families following the first confirmed DNA matches, officials said on Friday. The August 26 flood, caused by the collapse of a mountain glacier on the China-Nepal border which experts say was fuelled by climate change, killed more than 4,000 people and left nearly 2,000 missing. "We have sent 13 body identification reports to relevant districts for handover to their relatives," said Dharam Raj Uprety, chief of Nepal's disaster authority. "The districts will take the process forward for handover." Hundreds of foreigners are among the dead and missing, but all 13 people identified through DNA testing so far are Nepalis. The Himalayan nation faces a huge task identifying victims of one of its worst natural disasters. Authorities recovered more than 1,400 bodies, but only 112 were initially identified and returned to their families, with DNA testing now helping identify the rest. At Nepal's two forensic laboratories in the capital Kathmandu, experts are analysing more than 3,300 DNA samples, taken from recovered bodies and their relatives. "It is a challenging process," said Mukul Pradhan, spokesman at the National Forensic Science Laboratory. "The pool of samples we are dealing with is very large, and the task of finding the match is not straightforward." Nepal has buried more than 1,200 bodies, carefully numbering and tagging them so they can be retrieved once a DNA match is made. Several countries sent forensic teams to help with the identification process. On Thursday Nepal declared as dead some 3,915 people previously listed as missing, taking the official death toll in the country to 4,027, with 1,370 unaccounted for. In China, the toll is 43 dead and 519 missing, according to state media. Among those declared dead in Nepal are 213 people from India, 85 from China, 69 from the United States, 54 each from Ukraine and Malaysia. There are also 33 dead from Australia, 32 from Britain, 27 from Canada and 11 from Russia, as well as nine citizens each from Singapore and South Korea – and several other nations. (Reuters)
 
 > 原文出處：[Nepal returns flood victims&#039; bodies after DNA matches](https://news.rthk.hk/rthk/en/component/k2/1880321-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Trio found guilty of murdering Abby Choi
+
+Abby Choi&#039;s ex-husband, his father and brother were on Friday found guilty of murdering the 28-year-old celebrity m...
+
+Trio found guilty of murdering Abby Choi
+
+2026-12-04 HKT 12:31
+
+![Abby Choi's former father-in-law and his two sons are convicted of murder. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880303_2_L_20261204133134.jpg&q=75)
+
+Abby Choi's former father-in-law and his two sons are convicted of murder. File photo: RTHK
+
+Abby Choi's ex-husband, his father and brother were on Friday found guilty of murdering the 28-year-old celebrity more than three years ago. The eight-member High Court jury, which had been deliberating since Thursday, found Choi's ex-husband Alex Kwong guilty in a 7-1 majority verdict. In the case of his father Kwong Kau and brother Anthony Kwong, the verdict was unanimous. Deputy High Court Judge Brian Keith sentenced the trio to life imprisonment. He said “this wasn't just murder, it was butchery,” stressing that Choi’s life was taken by at least two people she'd trusted. Keith pointed out parts of her body remain missing to this day. The judge also said the case has left four young children without a mother and shocked the entire city. Keith said the guilty verdicts established that Choi died as the result of a premeditated murder plot. He identified Kwong Kau as the mastermind, adding that he believed Alex Kwong was the one who carried out the killing and Anthony Kwong followed his father’s instructions and helped prepare to dismember Choi's body. The three defendants were also sentenced to prison terms ranging from three years and nine months to seven years each for preventing the lawful burial of Choi's body, to run concurrently with their life sentences. The trio had denied murdering Choi on February 21, 2023, at Lung Mei Village in Tai Po, though they earlier admitted preventing the lawful burial of her body. The judge extended his condolences to Choi’s family. He also thanked the jurors for their service and granted them a lifetime exemption from jury duty. _____________________________
+
+Last updated: 2026-12-04 HKT 15:41
+
+Edited by Edmond Fong
+
+> 原文出處：[Trio found guilty of murdering Abby Choi](https://news.rthk.hk/rthk/en/component/k2/1880303-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Hang Seng Index slips amid wait on US jobs data
+
+Hang Seng Index slips amid wait on US jobs data
+
+2026-12-04 HKT 10:48
+
+![The Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685 on Friday. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880290_1_L_20261204100400.jpg&q=75)
+
+The Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685 on Friday. File photo: RTHK
+
+Asian shares were set for a second week of gains as an AI rout calmed, ahead of US jobs data later in the day where a strong result will likely fuel wagers for more aggressive interest rate hikes while lifting the US dollar and pressuring bonds. In Hong Kong, the benchmark Hang Seng Index opened down 75 points, or 0.34 percent, at 22,461. The tech index slipped four points, or 0.13 percent, to 3,513 while the China enterprises index fell 23 points, or 0.32 percent, to 7,508. On the mainland, the Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685. The Shenzhen Component Index was 55 points, or 0.5 percent, higher at 11,090 while the ChiNext Index was 19 points, or 0.79 percent, up at 2,483. In Tokyo, the benchmark Nikkei opened up 52 points, or 0.09 percent, at 61,662, broke through the 62,000 level and was 411 points higher at one stage before lunch. In Seoul, the Kospi opened 88 points, or 1.59 percent, higher at 5,606 and wandered up to be 133 points up at one stage before noon. Overnight in US stocks, Nvidia dipped 0.8 percent as US lawmakers excoriated its chief executive Jensen Huang over his affair with a Chinese businesswoman. Its rival AMD jumped 7 percent. There was "momentous" dip-buying in stocks on Thursday after initial concern about big tech flagging AI risk to cybersecurity but that became old news by the end of the day, said senior economist Jose Torres at Interactive Brokers. "Participants realised that the renewed anxiety regarding AI was likely overdone and that growth prospects remained alive and well," said Torres. In Asia, Nasdaq futures were steady and S&P 500 futures slipped 0.1 percent. A run of strong data underscored US economic strength. Weekly jobless claims fell to the lowest since 1969, and a private survey showed service-sector activity picked up strongly in November, with new orders jumping to a near five-year high. Nonfarm payrolls figures are due later in the global day. The median market estimate is an increase of 90,000 jobs in November, with an unemployment rate steady at 4.1 percent. "If anything, the risks are probably skewed towards a lower [unemployment] number than a high number," said Ray Attrill, head of FX strategy at National Australia Bank. "If we see signs of wages growth picking up from here, I think that could be a cause of at least mild consternation when the Fed comes to meet next week about whether the labour market is potentially adding to rather than subtracting from underlying inflation pressures." Futures imply a quarter-point interest hike is essentially locked in at the US Federal Reserve's policy meeting on December 8-9, with a 10 percent chance of a 50-basis-point move. The market has priced in 90 bps of tightening. In currency markets, the US dollar edged up 0.1 percent against major peers to 105.11, the highest since March 2025. For the week, it is up 1.1 percent. Bonds took a kicking as Fed rate-hike expectations built. The two-year US Treasury yield rose two basis points on Friday to 4.8832 percent, adding to a weekly increase of 18 bps. The benchmark 10-year Treasury yield also added two bps to 5.0987 percent, and was up nearly 17 bps for the week. (Agencies)
+
+Edited by Edmond Fong
+
+> 原文出處：[Hang Seng Index slips amid wait on US jobs data](https://news.rthk.hk/rthk/en/component/k2/1880290-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## HK marks Constitution Day with flag-raising ceremony
+
+HK marks Constitution Day with flag-raising ceremony
+
+2026-12-04 HKT 09:58
+
+![Paul Lam says only when the Constitution is genuinely implemented can the rule of law be upheld.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880291_1_L_20261204095838.jpg&q=75)
+
+Paul Lam says only when the Constitution is genuinely implemented can the rule of law be upheld.
+
+The Security Bureau led the disciplined services in a flag-raising ceremony on Friday to mark Constitution Day. The ceremony was officiated by Secretary for Justice Paul Lam. A disciplined services honour guard and flag-raising contingent of more than 100 personnel marched in with a Chinese-style foot drill, the national anthem was played and the national and SAR flags were raised, with a Government Flying Service helicopter performing a flypast salute. In his address, Lam said the SAR published its first five-year plan in September this year – the first development plan drawn up since the handover – and that it aligns proactively with the national 15th Five-Year Plan, describing the move as a milestone. He said the plan is an important demonstration of Hong Kong exercising a high degree of autonomy and planning its own development, under the constitutional framework of "one country, two systems" established by the Constitution and the Basic Law. Lam said watching the national and regional flags rise was a profound reminder that the spirit and authority of the Constitution lie in its implementation. Only when the Constitution is genuinely implemented can the rule of law be upheld, citizens' rights be protected, and national stability and development be ensured, he said. He added that Hong Kong is an inalienable part of the country and shares its fate, and that every resident should deepen their constitutional awareness and act in accordance with the constitutional order formed by the Constitution and the Basic Law. He urged the public to uphold the dignity and authority of the Constitution and to abide by the principle of the supremacy of the Constitution. Lam said the Constitution is the root, and when the root is deep the leaves flourish, expressing the hope that every resident, under the Constitution's solid protection, will walk in step with the country towards a better future.
+
+Edited by Cecil Wong
+
+> 原文出處：[HK marks Constitution Day with flag-raising ceremony](https://news.rthk.hk/rthk/en/component/k2/1880291-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Absconders working to destabilise HK, govt warns
+
+Absconders working to destabilise HK, govt warns
+
+2026-12-04 HKT 08:44
+
+![A Security Bureau spokesman says some people and organisations have been exploiting social issues and disasters to incite the public. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880278_2_L_20261204110400.jpg&q=75)
+
+A Security Bureau spokesman says some people and organisations have been exploiting social issues and disasters to incite the public. File photo: RTHK
+
+The Security Bureau warned on Thursday that some people and organisations who had absconded overseas have been seeking to destabilise Hong Kong. A spokesman said some have been reaching out to local networks through foreign media or online, exploiting social issues and disasters to incite the public. The spokesman urged the community to stay on guard against anyone engaging in acts that endanger national security under the guise of freedom of the press or freedom of speech. In a statement, he said tactics of soft resistance "remain commonplace to this day, smearing the Central Authorities and the HKSAR Government by taking things out of context or even distorting the facts, exploiting individual social issues, disasters and other topics to incite sentiment and create division, and attempting to destabilise Hong Kong through disasters and undermine social stability and security." The SAR Government will continue to resolutely uphold the constitutional order and safeguard national security in all respects, the spokesman said.
+
+Edited by Cecil Wong
+
+> 原文出處：[Absconders working to destabilise HK, govt warns](https://news.rthk.hk/rthk/en/component/k2/1880278-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## US unemployment claims tumble to lowest since 1969
+
+US unemployment claims tumble to lowest since 1969
+
+2026-12-04 HKT 08:19
+
+![US companies are not laying off many workers, but they are not aggressively hiring either. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880246_1_L_20261204001642.jpg&q=75)
+
+US companies are not laying off many workers, but they are not aggressively hiring either. File photo: Reuters
+
+The number of Americans filing for unemployment benefits tumbled last week to the lowest level since May 1969, another sign that lay-offs remain scarce and most Americans enjoy job security. The US Labour Department reported on Thursday that US jobless claims tumbled to 181,000 last week from a revised 189,000 the week before. The four-week average of claims, which smooths out week-to-week volatility, fell to 194,000. Applications for jobless benefits are a proxy for lay-offs, and economists watch them closely because they can provide signs of where the job market is headed. Claims have remained at historically low levels so far this year, never topping 230,000 in a single week. They've hovered around 200,000 a week since mid-September. Still, Thomas Simons, chief US economist at the financial firm Jefferies, cautioned that last week's reading might not be reliable because "there is always some seasonal adjustment noise around Thanksgiving... The number is good, but difficult to trust.'' So far this year, employers – companies, government agencies and non-profits – have been adding an average of 86,000 jobs a month, including a surprisingly strong 165,000 in October. That is modest by historic standards but an improvement on a lacklustre 2025 when monthly job creation averaged 9,700 as high interest rates and US President Donald Trump’s unpredictable trade policies discouraged hiring. When the Labour Department releases November jobs figures on Friday, they are expected to show that the economy generated a solid 90,000 net new jobs last month and that the unemployment rate stayed at a low 4.1 percent, according to a survey of forecasters by the data firm FactSet. Companies aren't laying off many workers. But they aren't aggressively hiring either. On Tuesday, the Labour Department reported that gross hiring – before subtracting those who lost or quit their jobs – fell slightly in October. Economists refer to this as a low-hire, low-fire job market in which the unemployed and young people seeking to break into the job market can struggle to find work. (AP)
+
+Edited by Cecil Wong
+
+> 原文出處：[US unemployment claims tumble to lowest since 1969](https://news.rthk.hk/rthk/en/component/k2/1880246-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Barca&#039;s Yamal out until new year with hamstring injury
+
+Barca's Yamal out until new year with hamstring injury
+
+2026-12-04 HKT 08:16
+
+![Lamine Yamal's goal on Wednesday helped the Catalans go six points clear in La Liga. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880248_1_L_20261204002451.jpg&q=75)
+
+Lamine Yamal's goal on Wednesday helped the Catalans go six points clear in La Liga. Photo: Reuters
+
+Lamine Yamal will be out of action until after La Liga's Christmas break after picking up a hamstring injury, Barcelona said on Thursday. Barca said in a short statement: "Lamine Yamal has a mild right hamstring injury. He is expected to rejoin first team training after the break for the festive season." Star attacker Yamal played and scored in Wednesday's 2-1 win over Atletico Madrid which sent Barca six points clear at the top of the Spanish top flight. His injury means he will miss four domestic fixtures and Barca's Champions League match against Manchester City on Tuesday. The 19-year-old, who has scored 15 times in 19 appearances so far this season, could be back for Barca's local derby with Espanyol on January 3. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Barca&#039;s Yamal out until new year with hamstring injury](https://news.rthk.hk/rthk/en/component/k2/1880248-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Tiger struggles to 77 in return to competitive golf
+
+Tiger struggles to 77 in return to competitive golf
+
+2026-12-04 HKT 08:15
+
+![Woods, a 15-time major champion, entered Albany Golf Club having not played a top-level event in 867 days. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880266_1_L_20261204070827.jpg&q=75)
+
+Woods, a 15-time major champion, entered Albany Golf Club having not played a top-level event in 867 days. Photo: Reuters
+
+Tiger Woods struggled on Thursday in his long-awaited return to competitive golf, firing a five-over-par 77 in the first round of the Hero World Challenge. The 15-time major winner, who had not played a top-level event since missing the cut at the 2024 British Open, showed flashes of his once-mighty form with birdies on two of the last four holes. "I haven't played in over two years so it was nice to actually get out there and do that again," Woods said. "You forget certain things and I've been away from it for a long time. But it's good to be out there. Shooting a couple of hockey sticks (77) is not very good but I did some really good things too." Woods, who hosted the 20-player invitational event at Albany Golf Club in the Bahamas, fired six bogeys, three birdies and a closing double bogey to stand last and 12 strokes adrift of leader Matt Fitzpatrick of England. "I felt like I was racing all day. But that's just part of the deal. The more I play, the better I'll get," Woods said. "It's testing the limits physically and also I need to hit shots better. "It's a lot easier walk when you are shooting 66s and 65s instead of doing what I did today. "If I can do the right things like I did for a little bit here and there, I need to do that a little more consistently. I'm feeling off. I know what the fixes are. I need to go with those and trust that's what the fix is. I certainly did not do that." Woods, who turns 51 later this month, has made multiple comebacks from back and leg injuries in his career, the latest after a break from golf to focus on his personal health. In 2024 and 2025, Woods underwent his sixth and seventh back surgeries as well as another operation to repair a torn Achilles tendon. He had been planning to play in this year's Masters but crashed his vehicle in Florida last March and was arrested on suspicion of driving under the influence. Shortly after, Woods announced he was stepping away from golf to seek treatment. While his stride was improved from his 2024 difficulties, Woods still displayed an awkward gait at times as he strolled the island layout. Woods, whose 82 PGA Tour triumphs share the all-time record with Sam Snead, opened with a bogey after finding a left bunker off the first tee. He bounced back with a tap-in birdie at the par-five third hole but stumbled again with a bogey at the par-five sixth after sending his tee shot left into a sandy native area. Woods then reeled off three bogeys in a row. He missed a par putt from just inside 10 feet to take a bogey at the par-three eighth, found a greenside bunker on the way to bogey at the par-five ninth and found the native area with his first two shots to begin the back nine on the way to his fifth bogey in 10 holes. At 14, Woods missed the green with his approach on the way to another bogey but answered at the par-five 15th with a birdie. At the par-three 17th, Woods drained a 47-foot birdie putt to excite the crowd and deliver a flash of the skills that once dominated the sport. Woods, however, missed the green with his approach at the 18th and missed a three-foot putt to make double bogey at the last. Woods played alongside two-time major winner Justin Thomas. "I had forgotten how fast twosomes are. It's quick," Woods said. "JT and I, we didn't talk all day because he was hitting it one way and I was hitting it the other." (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Tiger struggles to 77 in return to competitive golf](https://news.rthk.hk/rthk/en/component/k2/1880266-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Fulham, Tottenham play to 1-1 draw in Premier League
+
+Fulham, Tottenham play to 1-1 draw in Premier League
+
+2026-12-04 HKT 08:14
+
+![Fulham held Tottenham Hotspur to a 1-1 draw to check the momentum of their London rivals. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880268_2_L_20261204071525.jpg&q=75)
+
+Fulham held Tottenham Hotspur to a 1-1 draw to check the momentum of their London rivals. Photo: Reuters
+
+Fulham held Tottenham to a 1-1 draw on Thursday, checking the momentum of their London rivals, who have recovered strongly after a poor start to the Premier League season. Brazilian forward Rodrigo Muniz put the visitors ahead in the first half at a rain-swept Tottenham Hotspur Stadium with his fourth goal in four matches. Substitute Lucas Bergvall levelled for Spurs just before the hour mark but neither side was able to find a winner. The point lifted Tottenham to eighth in the table on 19 points, four behind fourth-placed Brighton, while Fulham edged three points clear of the relegation zone. Spurs boss Roberto De Zerbi said he was proud of his players as he turns his attention to Sunday's north London derby against Premier League leaders Arsenal. "In the second half we played much better," he told Sky Sports. "Not a fantastic game, but I'm proud for the reaction in the second half, because we are building a new mentality, a new style of play. "It's not easy, but I'm proud for the performance, for the reaction and this point is very important." The Italian called on his players to think big. "We have many, many good players, but I think we can increase the ambition, because we are working in Tottenham and Tottenham needs players, coaches, every one of us with courage, with personality, with ambition," he added. Spurs, who narrowly escaped relegation last season, had a rocky start to the current campaign and had to wait until their seventh game for their first league win. But they came into the clash against Fulham on the back of five wins in their past six matches. De Zerbi made five changes to his team, choosing to rest key creative force James Maddison, who scored both goals in a 2-0 win over Sunderland at the weekend. Tottenham bossed possession in the early stages but Fulham grew into the game and took the lead in the 21st minute. Antonee Robinson surged down the left before picking out Muniz in the middle and the Brazilian steered a first-time effort into the bottom corner. Spurs goalkeeper Antonin Kinsky breathed a huge sigh of relief minutes later after he scuffed a pass straight to the feet of Sander Berge but the Norwegian fired wide of the open goal. Moments later Fulham goalkeeper Bernd Leno was fortunate after Pedro Porro's innocuous shot went straight through his hands, only for the goal to be ruled out by referee Paul Tierney for a slight push on Robinson. The visitors had the ball in the net again shortly before half-time but Berge's header was ruled out for offside. De Zerbi made a triple change at the break, bringing on Mohammed Kudus, Marcos Senesi and Lucas Bergvall for Porro, Conor Gallagher and Jan Paul van Hecke, but Tottenham made a lacklustre start to the second half. But they were level in the 60th minute when Bergvall's shot took a wicked deflection off Fulham defender Calvin Bassey and wrong-footed Leno. Spurs pushed for a winner but could not find a way past hard-working Fulham, who themselves remained a threat, and the teams had to settle for a point apiece. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Fulham, Tottenham play to 1-1 draw in Premier League](https://news.rthk.hk/rthk/en/component/k2/1880268-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## China visit advanced ties to new stage: Kim Jong Un
+
+Democratic People&#039;s Republic of Korea leader Kim Jong Un returned home on Friday after concluding his first state v...
+
+China visit advanced ties to new stage: Kim Jong Un
+
+2026-12-04 HKT 08:13
+
+![DPRK leader Kim Jong Un waves to Wang Huning from his train as he departs Tianjin. Photo: KCNA via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880277_1_L_20261204081327.jpg&q=75)
+
+DPRK leader Kim Jong Un waves to Wang Huning from his train as he departs Tianjin. Photo: KCNA via Reuters
+
+Democratic People's Republic of Korea leader Kim Jong Un returned home on Friday after concluding his first state visit to China and said the trip had advanced relations between the two countries to a "new higher stage," state media KCNA reported. Kim crossed the border into the DPRK at dawn aboard his private train after leaving the port city of Tianjin on Thursday, KCNA said. The visit was the first state visit to China by a DPRK leader in more than four decades. During talks in Beijing on Tuesday, Kim and President Xi Jinping pledged to deepen ties, while Xi called for greater practical cooperation, cross-border infrastructure development and trade. Kim was seen off at Tianjin Railway Station by senior Chinese officials, including Wang Huning, a member of the Standing Committee of the Political Bureau of the Communist Party of China Central Committee, the report said. Kim said the visit had succeeded under the “special care and sincere hospitality” of Xi and the Chinese government. Before departing, Kim toured Tianjin’s Haihe Dairy Smart Factory and Tianjin Port, where he was briefed on automated production and port operations, KCNA said. The agency described the visit as a historic event that would strengthen a relationship centred on socialism and further develop longstanding friendship. Kim also praised China's development under Xi and wished Beijing further success in pursuing Chinese-style modernisation. (Reuters)
+
+Edited by Cecil Wong
+
+> 原文出處：[China visit advanced ties to new stage: Kim Jong Un](https://news.rthk.hk/rthk/en/component/k2/1880277-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Record El Nino fuels extremes as global heat rises
+
+Record El Nino fuels extremes as global heat rises
+
+2026-12-04 HKT 08:06
+
+![Boats remain stranded on the dry bed of the Puraquequara lake during a prolonged drought of the Amazon rivers caused by El Nino. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880254_1_L_20261204023025.jpg&q=75)
+
+Boats remain stranded on the dry bed of the Puraquequara lake during a prolonged drought of the Amazon rivers caused by El Nino. File photo: Reuters
+
+Deserts turned green. Forests turned to ash. Livestock dying in the dust. Across the globe, an unprecedented El Nino event is reshaping weather patterns – and its peak is yet to come. El Nino is a naturally recurring climate phenomenon but this latest episode is the strongest since modern records began in 1950, the UN's World Meteorological Organization (WMO) said on Thursday. This cyclical warming of the tropical Pacific Ocean can alter atmospheric circulation and shift rainfall patterns, cloud and winds thousands of miles away. El Nino does not account for every disaster but these events can tip the balance, bringing terrible drought to one region and devastating floods in another. And it is unfolding against an increasingly dangerous backdrop. The planet is far hotter than it was long ago when Peruvian fishermen first named the unusual arrival of warm waters off their shores around Christmas "El Nino de Navidad" – or the Christmas child. The event is not forecast to peak until December or January but its effects are already being felt, from downpours across Chile's bone-dry deserts to crop failures in central America and forest fires in Indonesia. In May, scientists were already seeing signs of something extraordinary brewing in the Pacific and warning of a potentially unprecedented event. Sea surface temperatures climbed sharply above normal, and satellite images showed a vast tongue of red and orange spreading across the blue expanse of the Pacific ocean. In another hallmark, trade winds that normally blow east to west along the equator, gradually weakened, allowing warm surface waters to spread eastward, reinforcing El Nino conditions. By early June, the WMO had declared El Nino underway. But ocean temperatures – one measure of the phenomenon's strength – climbed higher as forecasts increasingly pointed to a record-breaking event by year's end. Monthly sea surface temperatures in a key zone of the Pacific smashed all-time records in September and October, according to the EU's Copernicus Climate Change Service. By early December, the El Nino episode had "broken away from the rest of the pack" to become the strongest since modern datasets began, said WMO chief Celeste Saulo. "There is nothing higher in WMO classifications than 'very strong' but it is quite clear that we are running out of superlatives for this event," Saulo said. Scientists caution that every El Nino is different and while stronger events increase the likelihood of severe impacts, they do not guarantee them. Yet major episodes often follow familiar patterns, from drought across parts of the Amazon, Indonesia and Australia to weaker monsoons in India and shifts in rainfall in the tropics. Chile's Atacama – one of Earth's driest places – experienced a rare "flowering desert" phenomenon after heavy rain linked to El Nino, Nasa said. Across the Central American Dry Corridor, which includes parts of Honduras, Guatemala, El Salvador, Nicaragua and Costa Rica, animals have dropped dead and crops withered from the worst drought in living memory. "Sometimes I break down in tears. Sometimes you eat, sometimes you don't," said Lidia Ochoa, 76, a resident of San Lorenzo, southern Honduras. From Panama to Bolivia to Peru, governments have declared states of emergency. The World Food Programme, meanwhile, warned that 49 million more people could go hungry by the end of 2027 as El Nino-driven floods, droughts and crop losses threaten food security. El Nino has hit maize production in central America, cocoa in Ivory Coast, sugar and rice in Southeast Asia and fishing catch in Peru. In Indonesia, forest fires have burned nearly 2.9 million hectares – an area 18 times the size of London – so far in 2026, satellite imagery monitor Nusantara Atlas said in November. The World Weather Attribution scientific network said that climate change and El Nino were contributing factors in the blazes, which have blanketed the wider region in thick smoke for months. "It reaches inside the house too. There's no place to breathe freely," said 30-year-old Dea Otavia in Palangkaraya, a city in Indonesian Borneo which has suffered from wildfire smoke. Even El Nino's peak is unlikely to bring quick relief. The phenomenon usually delivers a temporary boost to global temperatures, with the effects felt months after the Pacific reaches its warmest point. In November, Copernicus said El Nino was "adding further heat to a climate already warmed by human activities." Global temperatures exceeded pre-industrial levels by more than 2C in November for the first time on record, according to data from Copernicus. El Nino is expected to help drive temperatures higher still, with scientists saying that 2027 could become the hottest year on record. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Record El Nino fuels extremes as global heat rises](https://news.rthk.hk/rthk/en/component/k2/1880254-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Nvidia chief acknowledges chips being smuggled abroad
+
+Nvidia chief acknowledges chips being smuggled abroad
+
+2026-12-04 HKT 07:57
+
+![Jensen Huang faced intense questioning by US lawmakers who want to know if the leak of highly restricted chips constitutes a threat to US national security. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880258_1_L_20261204045034.jpg&q=75)
+
+Jensen Huang faced intense questioning by US lawmakers who want to know if the leak of highly restricted chips constitutes a threat to US national security. Photo: Reuters
+
+Jamie Clarke reports
+
+Nvidia boss Jensen Huang faced a bruising Senate grilling on Thursday, admitting that the company's powerful chips were being smuggled abroad. The admission came before the Senate Banking Committee, in Huang's first public testimony since the sex and security scandal – which has also ensnared the White House – erupted last month. "Regretfully, I do believe that computers are being smuggled with our chips in it," Huang told the lawmakers, two days after he was questioned behind closed doors for nearly 12 hours by members of the US House of Representatives. He blamed a "very complicated" supply chain, saying Nvidia sells chips to computer makers who assemble them with other companies' components before selling the machines to data centres or cloud providers. Huang had resigned following revelations of an affair with Alice Huang, a former executive of Singaporean cloud firm Megaspeed, whom US officials have accused of having links to Chinese intelligence, an allegation Beijing denies. He was later reinstated as CEO at US President Donald Trump’s insistence. Megaspeed, which bought billions of dollars' worth of Nvidia chips, is under investigation by US and Singaporean authorities for potentially smuggling some of those chips into China. Megaspeed has said that it conducted "lawful business." Publicly acknowledging his affair with Alice Huang for the first time, the Nvidia CEO told lawmakers that he had sex with her but did not believe he had provided sensitive information to her and that he did not believe her to be a Chinese spy, echoing statements he made to House lawmakers in a closed-door session on Tuesday. He said only after the relationship ended did she seek a job with Nvidia. "She asked my team to host a meeting where she could talk about the type of things she's interested in," he said. "She thought that Nvidia's position in China really needed to be enhanced... She had some good ideas." He also reiterated his belief that Nvidia itself "has not sold restricted chips to any customer it believed was diverting or would divert chips to China." But lawmakers are probing whether the leak of highly restricted chips constitutes a serious threat to US national security – and whether Huang has been telling the truth. "You can be part of the clean-up crew or the cover-up crew," the committee's chairman, Republican Senator Tim Scott, told Huang in his opening statement. "We are going to find out who knew what and when. We are going to find out if national security was jeopardised wittingly or unwittingly," Scott said. He warned Huang to "think carefully" before answering. In his own opening statement, Huang said he "did not see clearly enough, until recently, Nvidia's place in geopolitics." "America must win the global AI competition. This is imperative for our national security and our economic prosperity," he said. Democratic Senator Ruben Gallego accused Huang of putting profits before his country. "I think you sold out your country," Gallego said. "You sold us out just to keep that stock market high." Democratic Senator Elizabeth Warren described the situation at the hearing as a "huge national security scandal and a huge corruption scandal." Trump holds millions of US dollars of Nvidia stock through his investment accounts, according to his financial disclosures. The White House says Trump's investments are managed independently by outside financial institutions and denies any conflict of interest. But Huang confirmed to senators that Nvidia donated US$25 million for Trump's controversial ballroom project, which has drawn suspicions of corruption. The donation came a couple of months before the administration allowed sales of Nvidia's H200 chips to China. Huang resigned on November 12 only to be reinstated 11 days later by the board under pressure from Trump, as AI-linked shares plummeted on Wall Street. (Agencies)
+
+Edited by Cecil Wong
+
+> 原文出處：[Nvidia chief acknowledges chips being smuggled abroad](https://news.rthk.hk/rthk/en/component/k2/1880258-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Bitcoin slides after encryption alert, Nvidia dips
+
+Bitcoin slides after encryption alert, Nvidia dips
+
+2026-12-04 HKT 07:39
+
+![Cybersecurity shares rose on Wall Street due to worries about encryption, while Nvidia was down 0.8 percent after CEO Jensen Huang faced his first public congressional hearing. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880272_1_L_20261204073918.jpg&q=75)
+
+Cybersecurity shares rose on Wall Street due to worries about encryption, while Nvidia was down 0.8 percent after CEO Jensen Huang faced his first public congressional hearing. File photo: Reuters
+
+Bitcoin slumped more than 12 percent on Thursday after US security agencies urged upgrades to encryption systems, while Wall Street stocks finished mixed after digesting a Senate grilling of Nvidia CEO Jensen Huang. Bitcoin prices tumbled to just over US$52,000 – its lowest level since February 2024 – after a warning from the US National Security Agency (NSA) about threats posed by AI to widely used cryptographic systems. The announcement however proved a boon for cybersecurity equities like Crowdstrike and Palo Alto Networks, which finished up 13.5 percent and 14 percent, respectively. "Bitcoin is suffering another brutal sell-off as fears over the long-term security of its cryptography collide with an already fragile risk appetite," said analyst Axel Rudolph at trading and investing platform IG. The caution seeped into Wall Street, where the main indices dropped at the start of trading before picking up momentum later in the day. The S&P 500 climbed 0.1 percent to end the session at 7,405.98 points. The Nasdaq gained 0.3 percent to 24,773.02 points, while the Dow Jones Industrial Average declined 0.2 percent to 51,156.87 points. Briefing.com analyst Patrick O'Hare called the session "a surprisingly good show of resilience despite these worrisome headlines." On the economic data front, weekly jobless claims fell to their lowest level in more than 57 years last week and a survey showed US services sector activity picked up in November. Markets expect the Federal Reserve to raise interest rates by one-quarter of a point next week. O'Hare said whether the Fed's messaging about the likelihood of another rate hike in January could influence whether there is a year-end equity rally this year. (Agencies)
+
+Edited by Cecil Wong
+
+> 原文出處：[Bitcoin slides after encryption alert, Nvidia dips](https://news.rthk.hk/rthk/en/component/k2/1880272-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Minibus driver warned over food delivery on shift
+
+Minibus driver warned over food delivery on shift
+
+2026-12-03 HKT 22:11
+
+![The Transport Department says the operator has since issued a warning to the driver involved. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880237_1_L_20261203220415.jpg&q=75)
+
+The Transport Department says the operator has since issued a warning to the driver involved. File photo: RTHK
+
+The Transport Department has told a minibus operator to ensure its drivers focus on driving after a viral video raised concerns about a driver allegedly delivering food while carrying passengers. The video circulating online showed a minibus driver being questioned by passengers who suspected he was making a food delivery during his shift, which he denied. The driver was operating Kowloon green minibus route 44S, a circular route running between Hoi Lai Estate and Castle Peak Road. In response, the Transport Department said it attaches great importance to the service performance and efficiency of minibuses. It has asked the operator to urge its drivers to focus on driving, provide service according to the prescribed routes and frequencies, refrain from engaging in other activities while driving that could delay passengers’ journeys, and treat passengers politely. The operator has since issued a warning to the driver involved, the department added.
+
+> 原文出處：[Minibus driver warned over food delivery on shift](https://news.rthk.hk/rthk/en/component/k2/1880237-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Jury in Abby Choi trial to resume deliberations on Fri
+
+Jury in Abby Choi trial to resume deliberations on Fri
+
+2026-12-03 HKT 22:06
+
+![The jury failed to reach a verdict after the first day of deliberations at the High Court. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880238_1_L_20261203220606.jpg&q=75)
+
+The jury failed to reach a verdict after the first day of deliberations at the High Court. File photo: RTHK
+
+An eight-member jury presiding over the murder trial of celebrity Abby Choi retired on Thursday night without reaching a verdict, after nearly nine hours of deliberations. Deputy High Court Judge Brian Keith instructed the jurors, comprising seven men and one woman, to stay overnight at the court, and resume deliberations in their best condition on Friday. The panel was reminded not to discuss the case until then. Choi's mother and husband were among those present at the court on Thursday. Giving guidance to the jurors on Thursday morning, Keith said he hoped they would reach a unanimous verdict as far as practicable. Otherwise, a 7-1 or 6-2 majority would be required for a valid verdict. The jury retired to deliberate behind closed doors shortly after 10am. All three defendants – Choi's ex-husband Alex Kwong Kong-chi, former brother-in-law Anthony Kwong and former father-in-law Kwong Kau – had denied murdering Choi on February 21, 2023 at Lung Mei Village in Tai Po. But they admitted preventing the lawful burial of her body. The prosecution had told the court earlier that Choi's murder was carefully planned, with the three defendants each playing a role in the case.
+
+Edited by Raymond Yeung
+
+> 原文出處：[Jury in Abby Choi trial to resume deliberations on Fri](https://news.rthk.hk/rthk/en/component/k2/1880238-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Interpol adopts measures to tackle evolving threats
+
+Interpol adopts measures to tackle evolving threats
+
+2026-12-03 HKT 21:20
+
+![Interpol members adopted multiple resolutions to combat evolving global security challenges. Photo courtesy of the Information Services Department](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880224_1_L_20261203192423.jpg&q=75)
+
+Interpol members adopted multiple resolutions to combat evolving global security challenges. Photo courtesy of the Information Services Department
+
+The Interpol General Assembly concluded on Thursday as delegates adopted a series of resolutions to strengthen cooperation in combating security challenges. The four-day meeting brought together police chiefs, ministers and senior officials from some 160 countries. In his closing speech on Thursday, Interpol president Lucas Philippe framed the end of the event not as a conclusion, but as a new starting point that generates collective energy. "The increasingly interactive formats — resolutely operational and designed to let the policing spirit express itself freely — are further proof," he said. "It is also this same spirit that makes possible the co-construction of our tools." He noted that during the four-day event, the assembly voted unanimously to make the Silver Notice a permanent police alert, allowing member countries to track and identify criminal assets across borders. Philippe said the policing profession is undergoing a full transformation as criminal threats constantly change, but stressed that the common objective remains guaranteeing citizens public tranquility and a sense of security in their daily lives. Also at the closing ceremony, State Councillor and Minister of Public Security Wang Xiaohong said that during the conference, all parties focused on Interpol's five-year strategic framework. He added that in-depth exchanges were held on innovating the supply of security products, building collective cooperation resilience, enhancing crime-fighting effectiveness and responding to new types of criminal threats, and that these discussions reached a positive consensus. Wang stressed that China's stance on true multilateralism and upholding international fairness and justice will not change. "China is willing to work with Interpol and all member states, standing together through difficulties and taking pragmatic and steadfast action, upholding cooperation as the path, innovation as the driving force, the rule of law as the safeguard, and mutual benefit as the direction, earnestly implementing the many consensuses reached at this general assembly, turning consensus into action," he said.
+
+Edited by Raymond Yeung
+
+> 原文出處：[Interpol adopts measures to tackle evolving threats](https://news.rthk.hk/rthk/en/component/k2/1880224-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Hong Kong police eye stronger Africa ties
+
+Hong Kong police eye stronger Africa ties
+
+2026-12-03 HKT 20:44
+
+![Joe Chow says some bilateral meetings ended up with mutual agreements to maintain exchange. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880212_1_L_20261203191725.jpg&q=75)
+
+Joe Chow says some bilateral meetings ended up with mutual agreements to maintain exchange. Photo: RTHK
+
+Police Commissioner Joe Chow said the Hong Kong police force is seeking to strengthen collaboration with its African counterparts following a series of bilateral meetings at the Interpol General Assembly. Speaking to reporters at the end of the four-day event on Thursday, Chow said the force held 38 bilateral meetings with countries worldwide. He noted that Hong Kong's engagement with African countries had previously been limited by geographical distance, but stressed the importance of deepening cooperation now that transnational crime is borderless. "We touched on how either our partners or the Hong Kong police tackle cybercrimes and financial crimes, money laundering, [these kinds] of transnational crimes and also how to combat the criminal networks," he said. "At the same time, we also touch on the capacity building and professional training because we see the importance of sharing our experience, expertise or knowledge amongst each other." Chow said a number of participants agreed to maintain exchange, and possibly sign memoranda of understanding in the future. On the signing of a training agreement for the Hong Kong International Academy of Policing to join the Interpol Global Academy Network, Chow said he hopes to invite member countries to the academy for training. He said the academy will host more than 20 training programmes and several leadership forums. The police chief believes the training agreement will allow police leaders from around the world to come to the SAR to share and learn from one another.
+
+Edited by Raymond Yeung
+
+> 原文出處：[Hong Kong police eye stronger Africa ties](https://news.rthk.hk/rthk/en/component/k2/1880212-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Evening News on TV32 - Dec 3
+
+&lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Thursday, Dec 3, 2026&lt;/b&gt;&...
+
+Evening News on TV32 - Dec 3
+
+2026-12-03 HKT 20:33
+
+- Police make seven arrests over a $12 million watch robbery. - The Interpol general assembly comes to a close in Wan Chai. - The government vows to root out any abuse of staff leave following a scandal involving hawker control officers.
+
+Top stories for Thursday, Dec 3, 2026
+
+> 原文出處：[Evening News on TV32 - Dec 3](https://news.rthk.hk/rthk/en/component/k2/1880229-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Study links sleep disorder with neurodegeneration
+
+Study links sleep disorder with neurodegeneration
+
+2026-12-03 HKT 18:49
+
+![A CU Medicine team showed that 80 percent of iRBD patients developed neurodegenerative diseases within 13 years of diagnosis. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880214_1_L_20261203184959.jpg&q=75)
+
+A CU Medicine team showed that 80 percent of iRBD patients developed neurodegenerative diseases within 13 years of diagnosis. Photo: RTHK
+
+CUHK's Professor Wing Yun-kwok speaks to Bobo Ho
+
+A Chinese University medical research team has found that a certain type of sleep disorder could be an early warning of neurodegenerative diseases such as Parkinson's and dementia. Patients with iRBD, or isolated rapid eye movement sleep behaviour disorder, physically act out their dreams while sleeping. According to the team's study, their risk of developing neurological disorders is nearly 10 times higher than those who don't suffer from the affliction. The team followed 133 iRBD patients and 101 control subjects for an average of nearly seven years. Around 80 percent iRBD patients developed a neurodegenerative disease 13 years after being initially diagnosed with iRBD. "I think the most important thing is to live with the problem, accept the problem and do something to prevent future neurodegeneration problems," said Professor Wing Yun-kwok, chairman of the Department of Psychiatry at CU Medicine. "The iRBD is the best way, because at that time when you diagnose iRBD, you have minimal neurodegenerate symptoms, so you can do a lot of prevent future neurodegenerations." Professor Wing and his team also found that gut microbiome imbalance was more pronounced in patients who had severe brain atrophy. iRBD patients were generally found to have had a lower adherence to a healthy plant-based diet, and significantly consumed more unhealthy food such as refined grains and sweets. It was also found that iRBD patients who consumed coffee regularly had a lower risk of developing serious disorders such as Parkinson's or dementia.
+
+Edited by Tony Sabine
+
+> 原文出處：[Study links sleep disorder with neurodegeneration](https://news.rthk.hk/rthk/en/component/k2/1880214-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Interpol assembly closes in Hong Kong with action call
+
+Interpol assembly closes in Hong Kong with action call
+
+2026-12-03 HKT 17:44
+
+Chief Executive John Lee called for coordinated international action against cross-border crime as the 94th Interpol General Assembly closed on Thursday. Speaking as the four-day gathering ended, he said delegates had held intensive and productive dialogue on issues including digital threat strategies, global financial asset tracking, cyber syndicates, cross-border financial crime and the misuse of advanced technology. Lee said such threats transcend national borders and continued to harm societies. He argued that threats of such scale and sophistication cannot be tackled through isolated efforts alone, making Interpol’s networks and trusted channels of communication essential for coordinated global action. "Interpol's networks, its notices system and its trusted channels of communication allow law enforcement agencies across 196 member countries to act in concert," Lee said. "They enable members to share intelligence and coordinate cross-jurisdictional operations in real time, ensuring that a suspect pursued in one jurisdiction is not out of reach in another." Lee said the assembly had worked to turn shared challenges into coordinated plans, including reviewing measures to reinforce global security, advancing digital threat strategies, applying targeted tools such as the Silver Notice and welcoming new capacity-building avenues. He welcomed a training agreement for the Hong Kong International Academy of Policing to join the Interpol Global Academy Network. Under the "One Country, Two Systems" principle, Lee said Hong Kong took pride in its role as a "super-connector" and "super value-adder" in global law enforcement cooperation. He cited initiatives including the AI engine Rapid, the Frontier Plus anti-scam platform and the new Academy of Policing, saying Hong Kong was "fully committed to doing our part in the global fight against crime". He wished Qatar a successful general assembly in 2027.
+
+Edited by Tony Sabine
+
+> 原文出處：[Interpol assembly closes in Hong Kong with action call](https://news.rthk.hk/rthk/en/component/k2/1880204-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Probe ordered after concertgoers&#039; shoes turn green
+
+Probe ordered after concertgoers' shoes turn green
+
+2026-12-03 HKT 17:43
+
+![The West Kowloon Cultural District Authority has urged AXA Wonderland's operator to follow up on complaints about the artificial turf. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880187_1_L_20261203145658.jpg&q=75)
+
+The West Kowloon Cultural District Authority has urged AXA Wonderland's operator to follow up on complaints about the artificial turf. Photo: RTHK
+
+The West Kowloon Cultural District Authority has ordered an investigation after fans complained that artificial turf at a concert venue stained their footwear green. The complaints followed Canadian rock band Simple Plan’s concert on Tuesday at AXA Wonderland, which lies within the cultural district. Many fans shared photographs online showing their shoes, clothing and bags stained green after the event, while one attendee said green dust came out when she blew her nose. According to the authority, the concert was an event organised by a private company that had rented the commercial venue. The site is leased to a venue operator under a short-term arrangement, with the operator responsible for its day-to-day running. In response to enquiries, the authority said it had received complaints about the artificial turf and had urged the venue operator to follow up seriously while it monitored the situation closely. It added that it has always placed a high priority on visitor safety and, through its venue rental terms and conditions, requires all event organisers to ensure events are run safely. The authority said it has asked the operator to carry out a full investigation, thoroughly inspect the venue, adopt improvement measures, submit a report and respond properly to participants’ concerns. In a social media post, AXA Wonderland said it would immediately arrange for professional staff to examine and address the turf problems, including replacing the affected section and strengthening site maintenance.
+
+Edited by Edmond Fong
+
+> 原文出處：[Probe ordered after concertgoers&#039; shoes turn green](https://news.rthk.hk/rthk/en/component/k2/1880187-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## HK stocks retreat as interest rate hike looms large
+
+HK stocks retreat as interest rate hike looms large
+
+2026-12-03 HKT 17:33
+
+![The Shenzhen Component Index fell 27 points, or 0.25 percent, to 11,035 on Thursday. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880197_1_L_20261203164213.jpg&q=75)
+
+The Shenzhen Component Index fell 27 points, or 0.25 percent, to 11,035 on Thursday. File photo: Reuters
+
+Mainland share benchmarks edged lower on Thursday as optimism from a sharp rally triggered by Beijing's call for "national team" state investors to buy stocks faded. In Hong Kong, the benchmark Hang Seng Index ended 126 points, or 0.6 percent, in the red at 22,536 on turnover of HK$174.25 billion. The tech index fell 22 points, or 0.6 percent, to 3,517 while the China enterprises index lost 73 points, or one percent, to end at 7,532. On the mainland, the Shanghai Composite Index edged down three points, or 0.1 percent, to close at 3,664, on turnover of 728.72 billion yuan. The Shenzhen Component Index fell 27 points, or 0.25 percent, to 11,035 on turnover of 899.55 billion yuan while the ChiNext Index lost 19 points, or 0.8 percent, to end at 2,464 on turnover of 421.72 billion yuan. The losses came as investors instead cast their eyes on the prospect of slower domestic growth next year, and the impact of higher US interest rates on Chinese assets. They also came after the gauges surged the most in two years on Friday after Beijing pledged a bigger role for state-backed investors, and jumped further on Monday. "Beijing's firmer pledges to rescue its stock market through the newly formalised 'national team' look more like a market safety net than the start of significant stimulus," Louise Loo, economist at Oxford Economics, wrote in a note. "Over time, onshore equities may come to resemble the managed renminbi from a macro perspective, with the state leaning against one-way bets in either direction." Goldman Sachs said, in a report, that "China should slow from 4.6 percent in 2026 to 4.2 percent in 2027 as weak domestic demand and excess capacity persist, keeping China a source of goods deflation." "The US should continue growing slightly above potential and outpacing other developed economies," Goldman said, expecting two more US rate hikes. On Thursday, stocks of Chinese chip-making equipment and material makers rose on news that tighter US scrutiny of Nvidia's business in China is boosting demand for local chips. But shares of Chinese AI companies fell on concerns restricted access to advanced chips may slow their AI model development and business expansion. In Tokyo, the Nikkei ended trading up 977 points, or 1.61 percent, at 61,609 in a winning streak that has lasted sixth consecutive days, with gains of 6.53 percent for Advantest, 4.48 percent for Tokyo Electron and 8.74 percent for technology investor SoftBank Group. The broader Topix climbed 68 points, or 1.74 percent, to 3,985. In Seoul, the Kospi closed up 169 points, or 3.17 percent, at 5,518, with gains of 2.81 percent for Samsung Electronics and 3.56 percent for SK Hynix as the two chipmakers shrugged off overnight Wall Street losses in AI-related stocks. (Agencies)
+
+Edited by Tony Sabine
+
+> 原文出處：[HK stocks retreat as interest rate hike looms large](https://news.rthk.hk/rthk/en/component/k2/1880197-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## 3,915 missing in floods declared dead by Nepal
+
+3,915 missing in floods declared dead by Nepal
+
+2026-12-03 HKT 17:31
+
+![Declaring dead people missing from the floods that hit in August would allow families to seek compensation and death benefits, as well as closure. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880207_1_L_20261203173155.jpg&q=65)
+
+Declaring dead people missing from the floods that hit in August would allow families to seek compensation and death benefits, as well as closure. File photo: Reuters
+
+Nepal has declared dead thousands of people missing since August's devastating floods, the head of the country's disaster authority said on Thursday, raising the toll in the country's worst disaster since the 2015 earthquake. The National Disaster Risk Reduction and Management Authority said 3,915 of the missing, including 623 foreigners from 19 countries, had now been declared dead after completing due legal processes. "This will enable victims' families to get the death certificates required to get the financial assistance," said the authority's chief Dharam Raj Uprety. Thousands of people near the border with China were caught up in the floods after a glacial collapse on August 26 unleashed a torrent of mud and water onto the communities below, with many thought buried beneath the debris. After the Himalayan nation ended its search-and-rescue mission in October, the government changed the law to allow those missing in the disaster to be declared dead after verification with families, local authorities and diplomatic missions. The law previously required a person to have been missing for 12 years before a declaration of death could be made, leaving families in limbo. The authorities said more of the missing would be declared dead after further verification. Authorities recovered 1,464 bodies after the initial collapse and have been using DNA testing to identify recovered bodies, with 112 formally identified and handed over to their families, the authority's spokesperson Ram Bahadur KC said. Authorities have yet to match DNA samples with hundreds of bodies buried at marked sites. The locations of the graves have been recorded so families can claim their relatives’ remains if they are identified later. The floods also destroyed 12 hydroelectric projects, roads, bridges, farms and settlements. Authorities estimate reconstruction could cost about US$5 billion, nearly a tenth of Nepal's economy. (Reuters)
+
+Edited by Edmond Fong
+
+> 原文出處：[3,915 missing in floods declared dead by Nepal](https://news.rthk.hk/rthk/en/component/k2/1880207-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## AI lowers entry barrier for cybercrime: Interpol
+
+AI lowers entry barrier for cybercrime: Interpol
+
+2026-12-03 HKT 17:27
+
+![Neal Jetton, director of cybercrime at Interpol, says the Hong Kong police force has been a vital partner in combating international cybercrime. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880205_1_L_20261203172800.jpg&q=75)
+
+Neal Jetton, director of cybercrime at Interpol, says the Hong Kong police force has been a vital partner in combating international cybercrime. Photo: RTHK
+
+An Interpol official on Thursday cautioned against rapid technological advancements, saying artificial intelligence had made it easier to commit cybercrime. Neal Jetton, director of cybercrime at Interpol, described AI as a force multiplier for criminals to increase the scale, efficiency and scope of their activities, lowering the barrier to entry into cybercrime. He stressed that collaborating with private partners to leverage expertise and tools that law enforcement may not possess is crucial. On collaboration with the Hong Kong police force, Jetton said the SAR had been playing a vital role in its cybercrime expert group, known as CyberEX. "In there, we have roughly 200 law enforcement officers from about 100 countries and we also have private partners. With that group, we want to bring them exposure to companies and tools that they may not have," he said. "And about CyberEX and why it's connected to the Hong Kong police force: the chair is actually from the Hong Kong police force; their leadership comes from the very top there." Interpol, he said, also leveraged the Hong Kong police force's expertise and knowledge in combating AI-related crimes during its year-long cybercrime operation "Rapid Strike", which took down or blocked over 50,000 phishing links worldwide. He added that Interpol welcomed more Hong Kong police officers to be seconded to the organisation to further strengthen cooperation. María Carmen Muñoz González, director of counter-terrorism at Interpol, meanwhile, said AI, if used properly, could also be a major asset for law enforcement officers. She said that in an operation involving 11 countries, the use of AI helped officers process more than 100,000 images, leading to the identification of 126 suspected terrorists.
+
+Edited by Tony Sabine
+
+> 原文出處：[AI lowers entry barrier for cybercrime: Interpol](https://news.rthk.hk/rthk/en/component/k2/1880205-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Ukraine hits back at Russia after deadly Kyiv attack
+
+Ukraine hits back at Russia after deadly Kyiv attack
+
+2026-12-03 HKT 14:50
+
+![A police officer inspects a compound of the Ukrainian National Scientific Medical Library amid the latest Russian attack on Kyiv. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880186_1_L_20261203145056.jpg&q=75)
+
+A police officer inspects a compound of the Ukrainian National Scientific Medical Library amid the latest Russian attack on Kyiv. Photo: Reuters
+
+Kyiv launched hundreds of drones towards Russia overnight, a day after Moscow's strikes across Ukraine killed at least two dozen people. Both Ukraine and Russia have stepped up air attacks in recent months as the conflict between the two nations grinds through its fifth year. Russia shot down 918 Ukrainian drones overnight into Thursday across more than 20 of its regions and annexed Crimea, the defence ministry said in a statement. Moscow's mayor Sergei Sobyanin said 66 drones were destroyed near the capital. In the Rostov region bordering Ukraine more than 70 drones were shot down and suburban train services were disrupted, according to the regional governor, Yuri Slyusar. On Wednesday Russia carried out daytime strikes in Ukraine that killed at least 24 people, including 10 in Kyiv and six in Kharkiv, and damaged the German embassy, as well as a more than century-old theatre in Kyiv. Germany's Foreign Minister Johann Wadephul confirmed the damage to the German embassy in Kyiv, accusing Russia's President Vladimir Putin of "duplicity". Moscow has intensified its aerial bombardment of Ukraine as winter sets in, launching repeated strikes on the country's energy network and critical road infrastructure. US-led efforts to broker a peace deal remain deadlocked, nearly five years after fighting began in February 2022. Ukraine's National Opera suspended operations on Wednesday after the Russian strikes on the capital damaged the troupe's theatre and killed a member of the orchestra. The more than 150-year-old establishment has largely continued performing throughout the war. The company's artistic director Anatoly Solovyanenko said Oleksandr Yosypovych Melnyk, 80, who had played the double bass in the orchestra since 1980, was killed and several others injured in the attack. Interior Minister Ivan Vyhivskyi said "Russia hit busy streets and intersections, as well as pedestrian areas located near parks and hypermarkets". Several diplomatic properties have suffered light damage in Russian strikes, including the residence of the British ambassador this week. US Secretary of State Marco Rubio warned that there was a growing risk the conflict would spread, highlighting how missiles and drones had already landed in Poland and other countries. "When you add to that irregular activity, such as sabotage or potential assassinations or things of that nature, this is very, very dangerous," Rubio said. (AFP)
+
+Edited by Tony Sabine
+
+> 原文出處：[Ukraine hits back at Russia after deadly Kyiv attack](https://news.rthk.hk/rthk/en/component/k2/1880186-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Tech giants push for urgent advanced encryption takeup
+
+Tech giants push for urgent advanced encryption takeup
+
+2026-12-03 HKT 14:45
+
+![The call for organisations to adopt post-quantum cryptography follows a wave of cyberattacks. Illustration: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880179_1_L_20261203135029.jpg&q=75)
+
+The call for organisations to adopt post-quantum cryptography follows a wave of cyberattacks. Illustration: Reuters
+
+Jamie Clarke reports
+
+A coalition of US tech companies has issued an extraordinary late-night call for organisations to "accelerate the migration" to advanced encryption "as soon as possible," with one executive saying online: "Do not ignore this. Do not underestimate it." In messages posted online, OpenAI, Anthropic, and Cloudflare said they were among a group of big tech firms that were "urging organisations" to adopt post-quantum cryptography – a standard meant to resist potential efforts to decode data by advanced quantum computers – "and to accelerate the migration as soon as possible." Other signatories include Microsoft, Alphabet's Google, Oracle and Apple, according to the statements. Microsoft confirmed that it was among the signatories. Google, Oracle and Apple did not immediately return messages. The unusual joint statement follows a statement from the National Security Agency saying that unspecified discoveries by leading AI companies pose "a significant threat to ⁠cryptographic systems protecting sensitive information". On X, Cloudflare chief executive Matthew Prince said, "Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards." (Reuters)
+
+Edited by Tony Sabine
+
+> 原文出處：[Tech giants push for urgent advanced encryption takeup](https://news.rthk.hk/rthk/en/component/k2/1880179-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Seven nabbed over HK$12m robbery of 221 Rolex watches
+
+Seven nabbed over HK$12m robbery of 221 Rolex watches
+
+2026-12-03 HKT 14:37
+
+Seven men have been arrested over a robbery of 221 Rolex watches worth about HK$12 million in Hung Hom two days ago. Superintendent Ching Chi-yan on Thursday said the victim, a 39-year-old Italian, was waiting for a car outside his residence in Hung Hom when the incident happened on Tuesday afternoon. He said the victim was threatened by two men with what appeared to be a sharp object. They then snatched his two suitcases before fleeing the scene in a getaway car. Officers, Ching said, arrested four men in Cheung Sha Wan and Tung Chung while another three were apprehended in Shenzhen with the assistance of mainland law enforcers. Five Rolex watches were recovered from the residence of one of the suspects, he added. The seven male suspects, aged 16 to 45, were arrested on suspicion of robbery and assisting offenders and were being detained for investigation as of Thursday. “Following an investigation, we found that this gang had a detailed division of labour, including providing a vehicle and driver, carrying out the robbery, acting as lookouts, providing clothes to change into, and selling the stolen goods. Their aim was to evade detection by police,” Ching said. Investigations, he added, showed the victim did not know the suspects. Police officers are still in the process of trying to recover other stolen items and hunt down those at large. Ching also appealed to the public to be extra careful when buying luxury watches or other expensive items and avoid buying goods of unknown sources or those priced significantly below market values.
+
+Edited by Tony Sabine
+
+> 原文出處：[Seven nabbed over HK$12m robbery of 221 Rolex watches](https://news.rthk.hk/rthk/en/component/k2/1880174-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Jakarta to start building &#039;smart&#039; cities like Shenzhen
+
+Jakarta to start building 'smart' cities like Shenzhen
+
+2026-12-03 HKT 12:50
+
+![Prabowo Subianto meets President Xi Jinping in late November on the sidelines of the Apec summit in Shenzhen. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880173_1_L_20261203123917.jpg&q=75)
+
+Prabowo Subianto meets President Xi Jinping in late November on the sidelines of the Apec summit in Shenzhen. File photo: Reuters
+
+Indonesia will start construction of three new "smart" cities in collaboration with China in March 2027, President Prabowo Subianto said on Thursday. Prabowo said he hoped the cities, on Java island, would be like China's innovation hub Shenzhen. Indonesia, he added, is considering setting up an international financial centre on Batam or Bintan, which are islands that are close to Singapore. The country had started building financial hubs on its resort island of Bali and the capital Jakarta. That came as Prabowo said Indonesia has discovered new rare earth deposits worth more than US$200 billion. (Reuters)
+
+Edited by Tony Sabine
+
+> 原文出處：[Jakarta to start building &#039;smart&#039; cities like Shenzhen](https://news.rthk.hk/rthk/en/component/k2/1880173-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## HK to attract promising sectors with incentives: CE
+
+HK to attract promising sectors with incentives: CE
+
+2026-12-03 HKT 11:21
+
+Chief Executive John Lee on Thursday said Hong Kong would offer preferential policy packages to attract high potential industries with financial incentives. Speaking at an international business summit hosted by the Hong Kong General Chamber of Commerce, Lee said the government is focused on attracting businesses and investments. "That includes expediting the development of the Northern Metropolis, providing some 900 hectares of spade-ready sites over the next five years," he said. "It will take on the mission of becoming home to university towns and I&T and industry development, becoming the ideal space for living, working, and also travelling." Lee said the government was putting together preferential policy packages that offer financial incentives to draw industries with high potential to the SAR, particularly the Northern Metropolis. He added that the number of enterprises in Hong Kong with mainland or overseas parent companies rose to more than 11,000 last year, breaking previous records. Lee expressed confidence that the city's status as an investment destination and hub for business expansion would continue to grow. Lee also said the task force on supporting mainland enterprises in going global had helped more than 360 companies set up or expand their business in Hong Kong and was preparing them for further expansion to global markets. "In today's supercharged and geopolitically fraught global economy, Hong Kong's role as a two-way gateway connecting the Chinese mainland and the world has never been more vital," he noted. Lee stressed that regional cooperation is the city's policy priority, and the SAR is expanding the circle of business partners. The government was also encouraging local businesses to embrace the digital economy and was promoting the adoption of artificial intelligence across sectors, he added.
+
+Edited by Tony Sabine
+
+> 原文出處：[HK to attract promising sectors with incentives: CE](https://news.rthk.hk/rthk/en/component/k2/1880164-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## English campuses find themselves in overseas money pit
+
+England&#039;s higher education sector is facing a &pound;1.4 billion drop in expected income because the number of over...
+
+English campuses find themselves in overseas money pit
+
+2026-12-03 HKT 11:10
+
+![International recruitment has fallen 15.3 percent for undergraduates and 18.9 percent for postgrads. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880162_1_L_20261203105822.jpg&q=75)
+
+International recruitment has fallen 15.3 percent for undergraduates and 18.9 percent for postgrads. File photo: Reuters
+
+England's higher education sector is facing a £1.4 billion drop in expected income because the number of overseas student recruitment has fallen "sharply below expectations", an independent regulator warned on Thursday. The Office for Students watchdog said in its latest report the sector was facing "significant financial pressure" after provisional data showed year-on-year international recruitment had fallen 15.3 percent for undergraduates and 18.9 percent for postgraduates. The sector had previously predicted global recruitment would rise annually by 3.5 percent for undergraduates and 2.5 percent for postgraduates. More broadly, overall immigration into the UK has plummeted to its lowest annual level in decades – excluding the Covid years – as successive governments have tightened the rules. The decline in overseas arrivals could pose various challenges to the UK economy, with the office cautioning that higher education remains particularly vulnerable financially to international student recruitment "volatility". It said interim financial returns for the sector suggested "an overall reduction in income of £1.4 billion in 2026-27 since the last annual financial return" owing to the unexpected recruitment falls. "Many higher education providers are taking action in response, but continued overoptimistic forecasting has increased the scale and pace of the changes now required and needs to be urgently addressed," it said. The regulator urged English universities to take a more "conservative" approach to financial planning, noting a tendency towards "persistent optimism". Libby Hackett, chief executive of the Russell Group of 24 leading British universities, called the findings "deeply concerning". "Universities have been under sustained pressures for several years now, and although awareness has increased, little has changed in reality," she said. "Russell Group universities are working hard to mitigate pressures and maintain world-leading standards of excellence, but the whole sector is feeling the impact of financial strain." (AFP)
+
+Edited by Tony Sabine
+
+> 原文出處：[English campuses find themselves in overseas money pit](https://news.rthk.hk/rthk/en/component/k2/1880162-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## HK and regional markets mixed amid rates concern
+
+HK and regional markets mixed amid rates concern
+
+2026-12-03 HKT 11:05
+
+![The Hang Seng Index opened up 29 points, or 0.13 percent, at 22,692 in Hong Kong on Thursday. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880157_1_L_20261203103410.jpg&q=75)
+
+The Hang Seng Index opened up 29 points, or 0.13 percent, at 22,692 in Hong Kong on Thursday. File photo: RTHK
+
+Stocks made tentative gains at the start of Asian trading on Thursday although a six-day rally in equities looked to be losing some steam as expectations of higher US interest rates and Nvidia's drama in Washington, DC, weighed on investor confidence. In Hong Kong, the Hang Seng Index opened up 29 points, or 0.13 percent, at 22,692 before a fairly steep plunge to put the benchmark down 155 points at one stage in early trading. The tech index edged up five points, or 0.16 percent, to 3,546 while the China Enterprises Index fell four points, or 0.05 percent, to 7,601. Across the border, the Shanghai Composite Index opened down nine points, or 0.27 percent, at 3,657. The Shenzhen Component Index was down 52 points, or 0.47 percent, at 11,010 while the ChiNext Index fell 19 points, or 0.8 percent, to 2,464. In Tokyo, the Nikkei opened 200 points, or 0.33 percent, higher at 60,832 before clambering up 739 points at one stage before lunch. In Seoul, the Kospi inched up six points, or 0.12 percent, to 5,355 before working its way higher to be 119 points higher at one stage before noon. But S&P 500 e-mini futures were down 0.5 percent, with semiconductor shares weighing on returns. "As we enter December, several of the forces that amplified November's selloff are beginning to reverse," said Scott Rubner, head of equity and equity derivatives strategy at Citadel Securities in New York. "Yet systematic exposure remains depressed, volatility is still elevated, and much of the damage has yet to be repaired." Overnight, stocks on Wall Street were mixed as investors weighed the prospect of higher interest rates against decent private-sector jobs numbers for November from ADP Research, ahead of Friday's more closely watched jobs report from the Bureau of Labor Statistics. Nvidia shares slid percent in after-hours trading, extending losses after chief executive Jensen Huang returned to Capitol Hill on Wednesday after a nearly 12-hour grilling a day earlier. US lawmakers said the chipmaker's top lawyer, Tim Teter, was forthright in answering their questions in a closed-door hearing on Wednesday about how its coveted AI chips ended up in China. "Jensen Huang’s big day in Congress watered down bullish sentiment, with the headline risk alone enough to keep the so-called dip buyers on the sidelines for the time being," said Kyle Rodda, senior market analyst at Capital.com in Melbourne. "Even if Huang himself is safe, there could be policy implications for the business and the entire tech industry from what US lawmakers discover." In rates, traders are ramping up expectations that the US Federal Reserve will accelerate the pace of interest rate hikes. Citigroup said on Wednesday it expects the Fed to raise interest rates by 25 basis points at its review this month and then again in January. (Agencies)
+
+> 原文出處：[HK and regional markets mixed amid rates concern](https://news.rthk.hk/rthk/en/component/k2/1880157-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## FEHD head vows action to root out leave abuse
+
+FEHD head vows action to root out leave abuse
+
+2026-12-03 HKT 10:58
+
+The director of Food and Environmental Hygiene, Albert Yuen, on Thursday vowed to get to the bottom of allegations that some hawker control officers had shirked their duties and skived off work. Yuen said the case was serious because it involved not one or two people, but more than 10, and because similar situations had occurred more than once. The department approved the officers' absence so they could handle union business, not so they could take time off, he said. Preliminary information suggested some officers had not attended meetings as arranged but had gone about their own private affairs, neither returning to their posts nor reporting truthfully to the department – conduct that went beyond dereliction of duty and might involve deliberately deceiving the department, he said. Yuen said the officers all come from hawker management grade, with the most senior individual being a principal hawker control officer. The degree of involvement and participation may differ from person to person, and each case will be followed up individually, he added. "I will definitely get to the bottom of it, and will not tolerate any substantiated misconduct," Yuen told an RTHK programme. Yuen said the department had not received any internal report or tip-off beforehand. It learnt of the matter in mid-November, after an officer was approached by the media and reported it to the department, and further information came to light through media enquiries. He considered that the matter might involve criminal elements, and therefore decided to refer it directly to the police. The director said his reaction to the reports was one of deep disappointment. "One of the things that pains me most about this incident is that it may affect other colleagues who have always taken their jobs seriously. "Over the past few months, I've met many frontline colleagues – whether in street cleaning, pest control or other public services, and I've seen firsthand the difficulties they face every day. "So, I really don't want the public to get a negative impression of the whole department just because of a few individuals suspected of wrongdoing," he said. He said the department is conducting its own disciplinary investigation alongside the police probe, and that administrative measures against those involved were being assessed. In an open letter to all staff issued on Wednesday, Yuen reiterated the strict requirements on discipline and integrity, urged personnel at all levels to faithfully discharge their management and supervisory duties, and encouraged colleagues to report suspected misconduct or irregularities through existing internal channels. He said the department would review relevant management and supervisory responsibilities as well as the conduct of those involved, so that accountability is applied at every level. The department has also rolled out immediate short-term measures for staff granted temporary absence to attend approved union activities. If such activities finish early, staff must return to their posts as soon as possible rather than use up the approved hours, and they must declare the actual time spent on union business afterwards for future verification. Yuen said the department would further review application, vetting and post-event verification arrangements, with the aim of detecting anomalies earlier and preventing abuse of the system, while stressing that the government respects the normal operation of staff unions and is not seeking to restrict their legitimate activities.
+
+> 原文出處：[FEHD head vows action to root out leave abuse](https://news.rthk.hk/rthk/en/component/k2/1880163-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Eisenkot ally throws doubt on new Israeli government
+
+Eisenkot ally throws doubt on new Israeli government
+
+2026-12-03 HKT 08:22
+
+![Gadi Eisenkot's path to power is facing new hurdles after Naftali Bennett ruled out joining a coalition that relies on support from major Arab factions. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880142_1_L_20261203082239.jpg&q=75)
+
+Gadi Eisenkot's path to power is facing new hurdles after Naftali Bennett ruled out joining a coalition that relies on support from major Arab factions. File photo: Reuters
+
+A key ally of Israeli prime ministerial hopeful Gadi Eisenkot on Wednesday threw last-minute doubt on his bid to unseat Benjamin Netanyahu by ruling out a minority government reliant on the largest Israeli-Arab party. Eisenkot, a former military chief attempting to unite a broad left-to-right bloc, called for "patience and composure" and vowed that he would still form a government to end Netanyahu's divisive tenure. But Eisenkot now faces an even more complicated path to a government, which he had promised to present before a Sunday deadline, with Netanyahu looking for opportunities to pull away lawmakers and stay in power. Naftali Bennett, a right-wing former prime minister who controls a critical seven seats, said he would not back an Eisenkot government if its only way to top Netanyahu's bloc was through outside support of the largest of the two parties of Israel's Arab minority. Arab-Israeli parties surged to a record performance in the October 27 election on the back of anger over Netanyahu's hard-right government, which has pursued a relentless war in Gaza, rapidly expanded settlements in the West Bank and questioned the rights inside Israel of the community descended from Palestinians who stayed after the state's creation in 1948. The larger of the two Israeli-Arab parties, the Joint List, has declined to clearly denounce Hamas as a terrorist group although it condemned the Palestinian group's killing of civilians in its October 7, 2023 attack, the deadliest day in Israel's history, which triggered the retaliatory war in Gaza. "I have been accused of supposedly trying to torpedo a government. This is a lie. I am in favour of a government, just not a government that rests on haters of Israel," Bennett told reporters. "A government that rests on the Joint List will fall within a short time," he said. Bennett's public ultimatum makes Eisenkot's task even harder. The prospective premier hinted that he could initially present a minority government to unseat Netanyahu, Israel's longest-serving prime minister who has been in and out of power for three decades. Eisenkot is seeking to partner not with Israeli-Arabs but with the ultra-Orthodox United Torah Judaism (UTJ) – but Bennett also made clear his hard line on a coalition with the religious party. Eisenkot's bloc has held marathon talks to reach a compromise on the UTJ's main demand – preserving an exemption from Israel's mandatory military service for students at religious seminaries. Bennett has been outspoken in demanding an end to the exemption, which has faced mounting criticism at a time that Israeli reservists are serving multiple tours due to the multi-front war. "How disappointed we were that in the days after the massacre of October 7 our ultra-Orthodox brothers did not run to us and say, 'We are joining you,'" Bennett said. Without UTJ, Eisenkot's bloc would need external support from both the Joint List and the other major Arab party, Raam, to survive as a minority government. Bennett did not rule out an alliance with Raam, whose leader Mansour Abbas has publicly called Hamas a terrorist organisation. Bennett himself teamed up with Raam during a short-lived 2021-22 government in which a motley group of parties removed Netanyahu. Yair Lapid, a centrist former prime minister who campaigned alongside Bennett, brushed aside his partner's threat and said in turn that his own red line was getting rid of Netanyahu. "I believe we will soon be able to form a government of change and reform led by Gadi Eisenkot," Lapid said. Yair Golan, head of the centre-left Democrats, urged Bennett's lawmakers to desert him and join to "put an end to Netanyahu's rule and begin to repair the country". President Isaac Herzog has given Eisenkot until Sunday to form a government. He could offer an extension, although Eisenkot has vowed to meet the deadline. If Eisenkot fails, Herzog can give the mandate to Netanyahu, who has been in and out of power for three decades. Failing a coalition, Israel would head to new elections. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Eisenkot ally throws doubt on new Israeli government](https://news.rthk.hk/rthk/en/component/k2/1880142-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Appeals court allows execution of Fort Hood shooter
+
+Appeals court allows execution of Fort Hood shooter
+
+2026-12-03 HKT 08:12
+
+![Nidal Hasan's legal team is expected to appeal the decision to the US Supreme Court. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880139_1_L_20261203081241.jpg&q=75)
+
+Nidal Hasan's legal team is expected to appeal the decision to the US Supreme Court. File photo: Reuters
+
+A federal appeals court allowed the US military on Wednesday to move forward with plans to execute Nidal Hasan, the former US Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal of a lower court decision from earlier in the week. The legal team for Hasan, whose execution at Fort Hood has been scheduled for Thursday, will appeal the appeals court's decision to the US Supreme Court, said Anna Arceneaux, deputy director of the American Civil Liberties Union’s Capital Punishment Project. The ACLU has assisted Hasan in the appeal proceedings. In a written order, a three-judge panel of the 10th US Circuit Court of Appeals said a federal judge "committed legal error" in a ruling that indefinitely paused Hasan's execution. "Hasan has not made a strong showing that he is likely to succeed on the merits of his two intended claims," the appeals court said, adding that "delaying his scheduled execution would frustrate the death penalty by undermining its retributive and deterrent functions." The execution would be the first carried out by the US military after a court-martial conviction since 1961. US Attorney General Todd Blanche said on X, "Hasan’s arguments lack any merit, and he will now face his long overdue punishment." Hasan, a former Army psychiatrist, used a laser-sighted handgun to kill 13 people in a medical facility at the sprawling Fort Hood base before he was shot by military police, ending his attack and leaving him paralysed from the chest down. Hasan, born in the US to Palestinian parents, admitted at the outset of his military trial that he was the killer. The judge did not allow him to pursue his planned defence that the killings were justified because he was defending the Taliban in Afghanistan from the US military. He was convicted of 13 counts of premeditated murder by a jury in a military court-martial in 2013. Hasan, imprisoned at the Fort Leavenworth military base in Kansas, represented himself at his military trial, but is now being assisted by federal defenders and ACLU lawyers. US President Donald Trump in October approved the execution of Hasan by a military firing squad at Fort Hood, calling him "a very bad and evil man." US Defence Secretary Pete Hegseth later promised to livestream Hasan's death, which would have been a first. Trump cancelled Hegseth's livestream plans after a widespread outcry. In his petition, Hasan said he intended to argue that being barred from advancing his defence at his trial was a violation of his constitutional rights to due process, and that Trump and Hegseth violated military rules when approving the date and method of Hasan's execution, including the Pentagon chief's now-cancelled livestreaming plans. US District Judge Anthony Mattivi had ruled on Monday after Hasan requested additional time to pursue a legal challenge to his execution. Mattivi said Hasan had shown a "significant possibility of success" in his claim against Trump and Hegseth and said he would be "irreparably harmed" without a chance to press the argument in court. The three-judge 10th Circuit panel disagreed, saying "President Trump and Secretary Hegseth’s extrinsic statements and Hasan’s depictions of both officials are insufficient to plausibly establish unconstitutional animus or unlawful command influence." (Reuters)
+
+Edited by Cecil Wong
+
+> 原文出處：[Appeals court allows execution of Fort Hood shooter](https://news.rthk.hk/rthk/en/component/k2/1880139-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## DPRK&#039;s Kim Jong Un visits Tianjin: KCNA
+
+The leader of the Democratic People&#039;s Republic of Korea, Kim Jong Un, visited Tianjin on Wednesday after arriving i...
+
+DPRK's Kim Jong Un visits Tianjin: KCNA
+
+2026-12-03 HKT 07:55
+
+![DPRK leader Kim Jong Un visited Tianjin after meeting President Xi Jinping in Beijing on Wednesday. Photo: KCNA via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880138_1_L_20261203075545.jpg&q=75)
+
+DPRK leader Kim Jong Un visited Tianjin after meeting President Xi Jinping in Beijing on Wednesday. Photo: KCNA via Reuters
+
+The leader of the Democratic People's Republic of Korea, Kim Jong Un, visited Tianjin on Wednesday after arriving in his private train, Pyongyang's state media KCNA reported. Kim was greeted at the railway station by Wang Huning, a member of the Standing Committee of the Political Bureau of the Communist Party of China, KCNA said. He visited the Tianjin City Plan Exhibition, where he was briefed about the city's layout and long-term development projects, the report said. The visit helped him understand China's success in urban development and infrastructure construction, KCNA quoted Kim as saying. Then he toured Tianjin Zhang's Nut Shop and the Tianjin Clay Figurine Zhang Shop in the city's Ancient Culture Street, KCNA said. That was followed by a reception that Wang hosted for Kim and then a night city tour on a cruise ship. Before his visit to Tianjin, Kim met with President Xi Jinping on Wednesday at the Zhongnanhai compound in Beijing. At the meeting, the leaders "reached a unanimous common understanding on the new important tasks," KCNA said, without disclosing details. They "expressed their firm will" to implement the agreements and then exchanged farewells, the report said. Kim departed Tianjin by private train on Wednesday to return to Pyongyang, South Korea's Yonhap news agency reported, citing sources. Tianjin is seen as a model for regional development, with a high-speed railway system enabling commuters to reach Beijing in an hour. China has invested heavily over the years to develop the port city into a manufacturing and high-tech hub, attracting major companies including Airbus and Toyota, which have large operations there. Kim is pushing his so-called "regional development 20 x 10 policy," which he unveiled in 2024 with the aim of developing 20 smaller cities in the DPRK over the next decade by opening modernised factories every year. (Reuters)
+
+Edited by Cecil Wong
+
+> 原文出處：[DPRK&#039;s Kim Jong Un visits Tianjin: KCNA](https://news.rthk.hk/rthk/en/component/k2/1880138-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Yamal shines as Barcelona beat rivals Atletico
+
+Yamal shines as Barcelona beat rivals Atletico
+
+2026-12-03 HKT 07:35
+
+![Yamal curled in Barcelona's second goal to lift the reigning champions six points clear at the top of Spain's La Liga. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880137_1_L_20261203072011.jpg&q=75)
+
+Yamal curled in Barcelona's second goal to lift the reigning champions six points clear at the top of Spain's La Liga. Photo: Reuters
+
+Teenage winger Lamine Yamal shone as Barcelona beat Atletico Madrid 2-1 on Wednesday to move six points clear at the top of La Liga. Raphinha converted a first-half penalty won by Yamal after a brilliant dribble, and then the Spain international scored the second himself soon after the break. Jonathan David pulled one back late on for Atletico, who are third, and trail Barca by eight points after Real Madrid moved second with a 4-0 win at Real Sociedad earlier on. Yamal was substituted in the second half with an injury problem which could be damaging for Hansi Flick's side in the weeks ahead. However the Catalan giants' victory ensured they have a comfortable cushion at the top of the table as they bid for a third straight Spanish title. "We have a lot of players up front who make the difference and are hard to stop, and they support us when the team is tired," Pedri told DAZN. "(Yamal) is very smart in the games we need it, he presses and runs the whole game, he's a difference maker." Atletico have now lost twice to Barcelona this season, after the teams met in the Spanish capital in November. "It was a very difficult game against maybe the most in-form team in Europe, they've scored so many goals in this league," Oblak told DAZN. "It was tough, it was not a comfortable game for us but we tried to go for the three points, and we couldn't do it – right now Barca are better than everyone. "There's a long way to go in the league... we have to fight until the end, it's not over today." Barca fans applauded Atletico striker Julian Alvarez before the game, after the Argentine tried to force a switch in the summer, which was ultimately frustrated. The hosts were in the ascendancy from the start at Camp Nou, with wingers Yamal and Anthony Gordon looking to run at the defence. Atletico defended staunchly until one sensational dribble from teenage winger Yamal proved too much for them to handle. The 19-year-old jinked around David Hanko, popped the ball through Alejandro Grimaldo's legs and was brought down in the area by Koke sticking a desperate leg out. Raphinha dispatched the penalty, sending Atletico goalkeeper Jan Oblak the wrong way for his 19th league goal of the season – thriving as the team's central striker after the Alvarez deal was thwarted. Slovenian goalkeeper Oblak made an excellent save from Dani Olmo after good work by Gordon to stop Barcelona adding a second soon afterwards. Atletico might have levelled before the interval but Robin Le Normand hit the crossbar with a header from Grimaldo's corner. Raphinha had a golden chance to extend Barca's lead before the break but Oblak did just enough to disrupt the Brazilian as he tried to round the goalkeeper at high speed. Yamal netted Barcelona's second five minutes after the interval, cutting inside Grimaldo and bending a low effort beyond Oblak and into the bottom left corner. The winger was denied another by Grimaldo's last-ditch slide tackle as he ran in on goal, and a few minutes later was replaced with an apparent hamstring problem. Oblak saved from Raphinha and Gordon's follow-up as Barca spurned a golden opportunity for a third goal, before Atletico substitute David had one ruled out for offside at the other end. Barca pushed and pulled Atletico around, dominating the ball, although the Rojiblancos hit the woodwork again as Arnau Ortiz tried from the edge of the box but Joan Garcia got his fingertips to the ball. David lashed home for Atletico with two minutes remaining and Barca held on with gritted teeth through six more added on to claim an important victory. Karim Adeyemi should have sealed Barca's win but was denied by Oblak, and Atletico's David missed a huge chance with the final kick of the game, but was flagged offside to spare his blushes. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Yamal shines as Barcelona beat rivals Atletico](https://news.rthk.hk/rthk/en/component/k2/1880137-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Man Utd beaten again; Chelsea late rally sinks Palace
+
+Manchester United&#039;s Premier League nightmare deepened on Wednesday as they slumped to defeat at Newcastle, but Crys...
+
+Man Utd beaten again; Chelsea late rally sinks Palace
+
+2026-12-03 HKT 07:22
+
+![A 2-1 loss to Newcastle keeps United second bottom of the Premier League table after just one win in 13 games. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880135_1_L_20261203071347.jpg&q=75)
+
+A 2-1 loss to Newcastle keeps United second bottom of the Premier League table after just one win in 13 games. Photo: Reuters
+
+![Chelsea scored twice in stoppage time to beat Crystal Palace 2-1 at Stamford Bridge. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880135_2_L_20261203071347.jpg&q=75)
+
+Chelsea scored twice in stoppage time to beat Crystal Palace 2-1 at Stamford Bridge. Photo: Reuters
+
+Manchester United's Premier League nightmare deepened on Wednesday as they slumped to defeat at Newcastle, but Crystal Palace's stoppage-time collapse at Chelsea kept the Red Devils off the bottom of the table. United's team of misfits went down 2-1 at St James' Park – their seventh loss of a terrible campaign in which the threat of relegation looms ever larger. At the top of the table, Arsenal conceded a late equaliser at in-form Brentford to draw 1-1, leaving them four points clear of Manchester City, who beat Leeds 2-0. Former Paris Saint-Germain winger Bradley Barcola kept Liverpool on the fringes of the title race with his first Premier League goal deep into stoppage time to earn a 2-1 win against Sunderland. Mauricio Pochettino replaced Michael Carrick as United boss two weeks ago but the Argentine has lost his first three Premier League matches by an aggregate score of 10-1. Only Roy Hodgson at Crystal Palace in 2017 has had a poorer first three games in charge of a Premier League side. The 20-time English champions face the real threat of the drop for the first time in more than 50 years – an astonishing decline for a club of their stature. The Red Devils have just one win in the Premier League this season and have mustered a meagre eight points. Harvey Barnes put Newcastle ahead in the 30th minute, racing onto a through ball from Malick Thiaw and beating Senne Lammens with ease. Pochettino made multiple changes in the desperate search for an equaliser but Barnes made it 2-0 and Newcastle held on despite a late Luke Shaw consolation. "It is hard, I can't really apologise, words don't really (mean) much," Shaw told Sky Sports. "We are all hurting a lot but we have to turn it around. With the quality we have and the coach we have, I am sure we will. "You can't blame individuals, it is the whole team. Manchester United should not be second bottom of the Premier League." Xabi Alonso's Chelsea came back from the dead to beat Crystal Palace 2-1, avoiding a fourth straight Premier League defeat. French striker Jean-Philippe Mateta gave Palace the lead after Yeremy Pino's shot from the edge of the box was fumbled by Emiliano Martinez. But Levi Colwill swept home a 94th-minute equaliser and there was still time for an Estevao winner two minutes later, spelling heartbreak for Thomas Frank's men. The Brazilian teenager attacked down Chelsea's right and thundered a shot past Palace goalkeeper Dean Henderson from a tight angle, prompting a charge down the touchline from the Chelsea boss. "Until the final whistle sounds you need to keep fighting," Alonso told the BBC. "The players showed great spirit. "For sure it was tough but we have dominated and created chances. Even conceding they kept believing and it's been a very important win." Arsenal faced a tricky challenge against Brentford, who smashed United 4-0 last week. Eberechi Eze gave Mikel Arteta's team the lead in the 29th minute, producing a thunderous left-footed shot after his initial effort was blocked. But Brentford earned a point when Dango Ouattara fired across David Raya and into the bottom corner in the closing minutes. City's win against Leeds, courtesy of goals from Enzo Fernandez and Erling Haaland, was their first in the Premier League since mid-October. Florian Wirtz put Liverpool in front at Anfield, but a howler from goalkeeper Alisson Becker allowed Wilson Isidor to score Sunderland's first goal from open play since September. However, Barcola was in the right place when Alexis Mac Allister's shot was deflected into his path and he coolly slotted home in the 95th minute. Aston Villa came from behind to beat Everton 2-1 while Brighton and Bournemouth played out a 0-0 draw and Hull drew 1-1 with Nottingham Forest. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Man Utd beaten again; Chelsea late rally sinks Palace](https://news.rthk.hk/rthk/en/component/k2/1880135-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## More than 100 feared dead on migrant boat from Senegal
+
+More than 100 feared dead on migrant boat from Senegal
+
+2026-12-03 HKT 07:11
+
+![The boat reportedly set off from Bargny, Senegal (pictured) with 395 people on board, and arrived in Mauritania with only 176. Photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880118_2_L_20261203071128.jpg&q=75)
+
+The boat reportedly set off from Bargny, Senegal (pictured) with 395 people on board, and arrived in Mauritania with only 176. Photo: AFP
+
+Jamie Clarke reports
+
+More than 100 people are feared dead on a migrant boat off the coast of Mauritania whose passengers said they ran out of food and water, the UN migration agency and local officials said on Wednesday. The details of the "tragic" incident and the number of dead and missing are still being verified, said the International Organisation for Migration (IOM), which reported the boat had reached Mauritania with 176 people on board. The death toll could rise sharply, according to a local official from the Senegalese town of Bargny, who said the boat had set off from Senegal on November 19 with 395 people on board, 224 of whom are missing. Those figures have not been confirmed by other authorities. "Some of the bodies were thrown overboard," said the official, speaking on condition of anonymity. "Three days after departing, they ran out of water and food. They went eight days with no food," the official said. The boat arrived on Friday in Nouadhibou, in north-western Mauritania, "in distress, with people who were sick, dehydrated and in hypothermia," the source added. The IOM also said survivors have spoken of running out of food and water. "A two-year-old child passed away upon arrival, while another survivor later died in hospital," it said in a statement. It gave no details on the bodies of those who had died during the crossing, nor from where the vessel had departed. Saliou Diouf, from a Senegalese association advocating for migrants' rights, urged caution over the figures due to the clandestine nature of departures by sea. "What is certain is that there were people who died in the pirogue (boat) and were thrown overboard during the journey," he said. "It is not known how many people were on board." Thousands of mostly young people from west Africa have for years been attempting the perilous Atlantic crossing in overloaded and often dilapidated boats to reach Europe via Spain's Canary Islands. Many have died or gone missing in the bid to escape conflict, repression and harsh economic realities in their own countries. The Bargny mayor is currently in Mauritania to provide assistance to survivors and organise their repatriation, according to sources at the town hall. European authorities have sharply cut the number of visas they issue and stepped up border security in recent years as the topic of migration has turned politically explosive. As migrants try to get in anyway, the Canaries route has become one of the most-used – even though the long distances involved, strong currents and unsteady boats make it one of the world's deadliest migration crossings. Spain's interior ministry said on Wednesday a record number of migrants – 15,754 – had reached the Canary Islands by boat from west Africa in November. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[More than 100 feared dead on migrant boat from Senegal](https://news.rthk.hk/rthk/en/component/k2/1880118-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Rain floods 20,000 tents for displaced Gazans: Hamas
+
+Rain floods 20,000 tents for displaced Gazans: Hamas
+
+2026-12-03 HKT 07:01
+
+![According to the United Nations, about 1.4 million displaced Palestinians are living in tents or makeshift shelters offering only minimal protection. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880121_1_L_20261203015403.jpg&q=75)
+
+According to the United Nations, about 1.4 million displaced Palestinians are living in tents or makeshift shelters offering only minimal protection. Photo: Reuters
+
+Heavy rains flooded 20,000 tents housing displaced Gazans, Hamas said on Wednesday, while video footage showed Palestinians attempting to protect their makeshift shelters from water. Residents of Gaza are facing their fourth season of heavy rain since the start of the war that ravaged the Palestinian territory, most of them still living in displacement, in tents or makeshift shelters. After heavy downpours began in the Gaza Strip on Tuesday evening, Palestinian Islamist movement Hamas, which rules the territory, reported "the flooding of more than 20,000 tents this morning, accompanied by the suffering of families, children and the elderly." Footage filmed in a refugee camp in Gaza City showed families standing in water up to their calves, digging trenches to protect their shelters, just metres from torrents of water gushing out of sewers. One man tried to plug holes in his tent, while a woman was wringing out a mattress and a pillow. "People are suffering, the children are soaked, the food supplies we were saving are spoiled now, and the clothes and mattresses are all drenched," said Mohammed Jneid, a displaced Palestinian in the camp. Hamas accuses Israel, which controls border crossings to the territory, of obstructing "the entry of necessary relief supplies and the immediate steps to shelter the displaced." A military official from Cogat, the Israeli body responsible for civilian affairs in the Palestinian territories, on Sunday acknowledged that "tents are not the best for winter." He nonetheless blamed Hamas's refusal to disarm for obstacles to reconstruction, citing the risk that materials could be used for military purposes. He also said that more than 103,000 tents and 9,400 truckloads of winter supplies had entered the territory in recent months. According to the United Nations, around 1.4 million displaced Palestinians, out of a population of 2.1 million, are living in tents or makeshift shelters offering only minimal protection. During severe weather in early November, a nine-month-old baby died of hypothermia in a tent in Khan Younis, in southern Gaza, and five Palestinians, including three children, were killed in torrential rains. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Rain floods 20,000 tents for displaced Gazans: Hamas](https://news.rthk.hk/rthk/en/component/k2/1880121-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## US Senate unanimously passes Epstein bill
+
+US Senate unanimously passes Epstein bill
+
+2026-12-03 HKT 06:46
+
+![Jeffrey Epstein died in custody in 2019, but the scandal he left behind rumbles on. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880125_2_L_20261203064612.jpg&q=75)
+
+Jeffrey Epstein died in custody in 2019, but the scandal he left behind rumbles on. File photo: Reuters
+
+The US Senate unanimously approved a proposal on Wednesday to force the release of more files related to the late convicted sex offender Jeffrey Epstein, leaving US President Donald Trump to decide whether to sign it and reigniting a controversy that has dogged his second term. The swift action, a day after the Republican-controlled House of Representatives passed the measure 419-4, presents Trump with a political dilemma after his Republican Party suffered sweeping midterm election losses that will give Democrats control of Congress in January. Some Trump supporters have grown frustrated over the continued withholding of Epstein files, while further disclosures could renew scrutiny of his past association with Epstein. Trump was photographed with the disgraced financier, but he has said that he cut all ties to him years ago. In a June Reuters/Ipsos poll, only one in five Americans approved of Trump's handling of the Epstein files. Among Republicans, just half approved, a stark contrast with the four out of five Republicans who at the time gave his presidency an overall thumbs-up. Trump's Justice Department opposes the bill, arguing that it could violate court orders and expose victims' identities. "From every end of the political spectrum, right, left, centre, the American people are crying out for justice. They are crying out for transparency," US Senator Jeff Merkley of Oregon, who with fellow Democrat Ben Ray Lujan of New Mexico had urged the move, told the chamber ahead of the vote. "This bill goes right to the heart of the ways the Trump administration is breaking the law," he said. A White House spokeswoman did not say whether Trump intends to sign the new Epstein bill. “By releasing thousands of pages of documents, cooperating with the House Oversight Committee’s subpoena request, signing the Epstein Files Transparency Act which released millions of documents, and calling for more investigations into Epstein’s Democrat friends, President Trump has done more for Epstein’s victims than anyone before him," White House spokeswoman Lauren Bis said in a statement to Reuters. The US Constitution gives the president 10 days, not including Sundays, to either sign or veto a bill. If the president does not act in that period, it automatically becomes law. Congress last November passed a law requiring the release of all unclassified Epstein records. But Republican Representative Thomas Massie of Kentucky, a champion of the new legislation, says the Justice Department unlawfully withheld some 3 million files and heavily redacted many it released. The DOJ says it has complied fully and released all records required by law. The new bill would allow state attorneys general, Epstein victims and members of Congress to challenge DOJ decisions to withhold records Massie says violate the law that Trump himself signed late last year. It would also give Epstein victims the right to obtain full, unredacted records concerning themselves or the harm they suffered, including certain FBI reports. "I'm not going to object to this measure at all," said US Senator Bernie Moreno, an Ohio Republican. "If you're serious about this, let's go to all the co-conspirators, where there's lots of information. Get them in here and find out what they knew, when they knew it and who are the politically-connected people that received these hundreds of thousands of dollars of donations that turned a blind eye for decades," he said. A 2019 lawsuit filed by accusers said that Epstein began sexual abuse of girls and young women as early as 1985. New York City's head medical examiner found that Epstein died by suicide in a Manhattan jail cell in August 2019 while awaiting trial on sex trafficking charges. (Reuters)
+
+Edited by Cecil Wong
+
+> 原文出處：[US Senate unanimously passes Epstein bill](https://news.rthk.hk/rthk/en/component/k2/1880125-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Wall Street mixed as Nvidia weighs on Nasdaq
+
+Wall Street mixed as Nvidia weighs on Nasdaq
+
+2026-12-03 HKT 06:36
+
+![Nvidia shares fell 3 percent, while other leading AI-related companies were mixed. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880128_1_L_20261203055647.jpg&q=75)
+
+Nvidia shares fell 3 percent, while other leading AI-related companies were mixed. File photo: Reuters
+
+Wall Street ended mixed on Wednesday as Nvidia and other AI-related stocks retreated, while Amgen fueled gains in the healthcare sector. The Dow Jones Industrial Average rose, while the S&P 500 and Nasdaq ended lower, as chip designer Nvidia declined 3 percent ahead of CEO Jensen Huang's testimony before the Senate Banking Committee on Thursday. "Investors have basically decided to give Jensen a pass, but lawmakers and regulators have not," said Jed Ellerbroek, portfolio manager at Argent Capital in St Louis. "The market is struggling to price the importance of congressional anger at Nvidia and Jensen." The S&P 500 healthcare sector index rose 1.7 percent, with Amgen up 3.4 percent after Wells Fargo upgraded the drugmaker to "overweight" from "equal weight." The S&P 500 declined 0.04 percent to 7,401.26 points. The Nasdaq declined 0.5 percent to 24,689.01 points, while the Dow Jones Industrial Average rose 0.6 percent to 51,257.32 points. Other AI-linked stocks were mostly weaker. Storage component seller Sandisk dropped over 4 percent while server maker Hewlett Packard Enterprise lost 1.2 percent. Data on Wednesday showed US private payrolls increased moderately in November, leading up to the November jobs report due on Friday. Traders are nearly fully pricing in the US central bank raising interest rates by 25 basis points next week, according to the CME FedWatch Tool. Yields on US government bonds rose across the curve, with the yield on the 10-year note sitting above 5 percent for the second straight session, further signalling expectations of an aggressive Federal Reserve. Rocket Companies gained 3.4 percent after S&P Dow Jones Indices said the mortgage lender will join the S&P 500, effective before market open on Friday. (Reuters)
+
+Edited by Cecil Wong
+
+> 原文出處：[Wall Street mixed as Nvidia weighs on Nasdaq](https://news.rthk.hk/rthk/en/component/k2/1880128-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## China confident of meeting development targets: Li
+
+China confident of meeting development targets: Li
+
+2026-12-02 HKT 22:36
+
+![Premier Li Qiang says China's economy has withstood pressure and maintained steady growth. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880111_1_L_20261202223611.jpg&q=75)
+
+Premier Li Qiang says China's economy has withstood pressure and maintained steady growth. Photo: Reuters
+
+Premier Li Qiang on Wednesday expressed confidence that China would achieve its economic and social development targets for the year. The premier also said Beijing remains committed to integrating its economy with the world economy and pursuing common development with the rest of the world at the "1+10" Dialogue with heads of major international economic organisations in Xiamen. Li said the world's second-largest economy has withstood pressure and maintained steady growth, playing an important role in strengthening global innovation momentum and maintaining the stability of international industrial and supply chains. China will maintain supportive macroeconomic policies, step up countercyclical adjustments as needed and place greater emphasis on improving policy effectiveness to support economic growth, he said. The premier added Beijing will remain committed to its strategy of expanding domestic demand, closely integrating efforts to improve people's well-being and boost consumption with investment in both physical assets and people. Li also said China stands ready to work with all parties to uphold the right direction of openness and cooperation. "China will continue to be an active promoter and contributor to common development, firmly uphold the multilateral trading system, properly handle differences and deepen cooperation with its trading partners, and advance high-standard opening up," he said. New Development Bank president Dilma Rousseff, World Bank president Ajay Banga and World Trade Organization director-general Ngozi Okonjo-Iweala were among those attending the dialogue. (Xinhua and agencies)
+
+Edited by Edmond Fong
+
+> 原文出處：[China confident of meeting development targets: Li](https://news.rthk.hk/rthk/en/component/k2/1880111-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Octopus says breach involved 600,000 FPS records
+
+Octopus says breach involved 600,000 FPS records
+
+2026-12-02 HKT 21:13
+
+![Octopus says the incident did not involve any bank account numbers, credit card information or any transfer of funds. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880094_1_L_20261202210150.jpg&q=75)
+
+Octopus says the incident did not involve any bank account numbers, credit card information or any transfer of funds. File photo: RTHK
+
+The Octopus company on Wednesday said a third party had accessed some 600,000 payee records via Octopus’ connection to the Faster Payment System (FPS) in a cyberattack last week. In an update on the investigation of the November 27 incident, Octopus said the compromised data included the payees’ names, mobile phone numbers, and operator names of the banks or stored value facilities they used. The company said around 100 partial records relating to the Public Transport Fare Subsidy Scheme, as well as 700 copies of identity documents submitted by customers applying for a personalised Octopus, were also accessed without authorisation. It also said the leaked information did not involve any bank account numbers, credit card information, account login details or passwords, or any transfer of funds. “To date, Octopus has not identified any customer financial loss,” the company stressed. “Balances on Octopus cards and in Octopus Wallets continue to be securely protected.” The company said it had provided further details of the incident to the Office of the Privacy Commissioner for Personal Data and regulators, and would reach out to affected customers. Immediate measures had been taken to enhance security, it added. While the function of transferring funds from Octopus Wallet to bank accounts using mobile phone numbers may be temporarily affected for some customers, they can continue to make transfers using bank account numbers, it said, adding other services were not affected. Octopus said last week the leak affected 7,500 users. Meanwhile, another insurer, Sun Life Hong Kong, has reported a case of data breach. In a notice on its website, the firm said it identified unauthorised access to one of its systems on Monday, leading to possible disclosure of some client information. Sun Life said the breach was limited to its life and health business, with no impact on MPF accounts or MPF clients. It said it had taken immediate action to contain the incident and prevent further unauthorised access, and reported the case to relevant authorities. The insurer added that it was notifying affected clients and called on them to stay vigilant against suspicious calls, emails and messages. The Office of the Privacy Commissioner for Personal Data said it has been notified by Sun Life of the breach. Preliminary information showed it involved the personal data of some 110,000 customers. _____________________________
+
+Last updated: 2026-10-02 HKT 22:29
+
+Edited by Edmond Fong
+
+> 原文出處：[Octopus says breach involved 600,000 FPS records](https://news.rthk.hk/rthk/en/component/k2/1880094-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Evening News on TV32 - Dec 2
+
+&lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Wednesday, Dec 2, 2026&lt;/b&gt;...
+
+Evening News on TV32 - Dec 2
+
+2026-12-02 HKT 20:37
+
+- Insurers are hit as Hong Kong's wave of cyberattacks continues. - Authorities vow action after claims some hawker control officers have been skiving off work. - Tributes are paid to Warren Buffett who died at the age of 96.
+
+Top stories for Wednesday, Dec 2, 2026
+
+> 原文出處：[Evening News on TV32 - Dec 2](https://news.rthk.hk/rthk/en/component/k2/1880100-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Shooting star lights up night sky
+
+A shooting star that lit up Hong Kong&#039;s night sky in the early hours of Wednesday was a very bright meteor known as...
+
+Shooting star lights up night sky
+
+2026-12-02 HKT 18:38
+
+![A fireball can be seen in a video posted on social media.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880087_1_L_20261202183816.jpg&q=75)
+
+A fireball can be seen in a video posted on social media.
+
+Huey Pang speaks to Bobo Ho
+
+A shooting star that lit up Hong Kong's night sky in the early hours of Wednesday was a very bright meteor known as a fireball – according to an astronomy enthusiast. Dashcam video from a taxi heading towards the airport captured a bright white light with a long white tail, which briefly burst into bluish-green light before fading away. Huey Pang from Astrolink, a local group of astronomy enthusiasts, said it's rare to observe a fireball near the airport's heavy light pollution. "So theoretically, every night you can see meteors. Usually on average, it's about six meteors every hour," Pang told RTHK. "But when we talk about fireball, the chance is much much much smaller. So it may be once every week, or even a month. Again it's a random event, so it's hard to say. But I have to say, it's quite rare." He said the colour of the fireball reflects its composition, which may contain different kinds of metal or substances. Pang also suggested that the meteor might either be a sporadic fireball – which means it's a completely random event – or is associated with the annual Northern Taurid meteor shower.
+
+Edited by Edmond Fong
+
+> 原文出處：[Shooting star lights up night sky](https://news.rthk.hk/rthk/en/component/k2/1880087-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Xi, Kim &#039;hold fruitful talks, reach new consensus&#039;
+
+Xi, Kim 'hold fruitful talks, reach new consensus'
+
+2026-12-02 HKT 17:39
+
+![President Xi Jinping, First Lady Peng Liyuan, DPRK leader Kim Jong Un and his wife Ri Sol Ju meet for tea. Photo: Xinhua](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880078_1_L_20261202173515.jpg&q=75)
+
+President Xi Jinping, First Lady Peng Liyuan, DPRK leader Kim Jong Un and his wife Ri Sol Ju meet for tea. Photo: Xinhua
+
+Jamie Clarke reports
+
+President Xi Jinping said he held fruitful talks with Kim Jong Un during the Democratic People's Republic of Korea (DPRK) leader's state visit to China. Xi said the two leaders reached "new and important common understandings on continuing to maintain high-level exchanges, deepening and expanding practical cooperation, and strengthening people-to-people exchanges to enhance mutual understanding between the two peoples" in their talks on Tuesday, according to Xinhua News Agency. The president made the comments as he and First Lady Peng Liyuan had a tea chat with Kim and his wife, Ri Sol Ju, in Beijing on Wednesday. Xi stressed that both sides attach great importance to the exchanges and cooperation between the Communist Party of China and the Workers' Party of Korea. Kim said he engaged in in-depth exchanges with Xi and expressed his hope that ties between Beijing and Pyongyang would reach "a new historical height". Analysts said Kim's first state visit to China at the invitation of Xi placed him in the same tier as the leaders of superpowers such as Russia and the United States. (Xinhua and agencies)
+
+> 原文出處：[Xi, Kim &#039;hold fruitful talks, reach new consensus&#039;](https://news.rthk.hk/rthk/en/component/k2/1880078-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## DAB urges closer collaboration to weed out blackspots
+
+DAB urges closer collaboration to weed out blackspots
+
+2026-12-02 HKT 17:27
+
+![DAB lawmakers and district councillors presented the first-phase results of their campaign at the Legislative Council on Wednesday. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880071_1_L_20261202170057.jpg&q=75)
+
+DAB lawmakers and district councillors presented the first-phase results of their campaign at the Legislative Council on Wednesday. Photo: RTHK
+
+The DAB on Wednesday called for more joint collaboration between government departments to tackle what it called "blackspots" in Southern District, after residents logged 109 complaints in three months. The party launched the campaign in September — saying routine government patrols could not cover all corners of the district and some problems were left unattended. It set up a hotline for residents to report issues, then checked each case and passed it on to the departments responsible. These included the Food and Environmental Hygiene Department, the Highways Department, the Leisure and Cultural Services Department and the Housing Department. Speaking to RTHK, district councillor Li Ka-ying, who chairs the DAB's Southern District branch, said the approach made it easier for residents to raise concerns with government departments. "We are familiar with the government [departments] and we know what they want, and [what] evidence is useful," Li said. The party said 43 of the complaints involved uneven road surfaces and 35 were about environmental hygiene. The rest concerned weeds and debris, tree care, drains and blocked passageways. The party said the various departments had responded positively, and fixed the problems in just a few days. The party has put forward three proposals, including periodic meetings between various departments, more responsibility for owners of private land as well as and an electronic database to keep track of recurring problems. DAB vice-chairman Chan Hok-fung said the campaign could help the government improve how districts are run. "This is the start of a new way of working together, which we hope can help the SAR government improve district governance," he said. "We hope to gradually extend it to other districts… so together we can improve our community and give our residents a better place to live."
+
+Edited by Tony Sabine
+
+> 原文出處：[DAB urges closer collaboration to weed out blackspots](https://news.rthk.hk/rthk/en/component/k2/1880071-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## HK shares close 0.6pc lower
+
+HK shares close 0.6pc lower
+
+2026-12-02 HKT 17:17
+
+![Local shares fell while stocks on the mainland held steady. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880075_1_L_20261202171757.jpg&q=75)
+
+Local shares fell while stocks on the mainland held steady. File photo: RTHK
+
+The Hang Seng Index fell 0.6 percent to close at 22,663 on Wednesday while the Hang Seng China Enterprises Index dropped 0.92 percent, and the Hang Seng Tech Index finished 1.3 percent lower. Meanwhile, mainland stocks consolidated on Wednesday, holding steady after several volatile sessions in the wake of Beijing's pledge last week to support the capital market, while tech shares outperformed, buoyed by gains in domestic chipmakers. By the close, the Shanghai Composite index had inched up 0.4 percent, while the blue-chip CSI300 index lost 0.2 percent. The Shenzhen index rose 0.8 percent, the startup board ChiNext Composite index gained 0.6 percent and Shanghai's tech-focused STAR50 index was up 1.9 percent. Over in Japan, the Nikkei ended fractionally higher, as investors tempered their early enthusiasm for AI and chip stocks and took profits. The Nikkei rose 0.46 percent to close at 60,632, extending its rally to five straight sessions after paring gains of as much as 2.33 percent earlier in the session. The broader Topix climbed 0.31 percent to 3,917. (Xinhua/Reuters)
+
+Edited by Tony Sabine
+
+> 原文出處：[HK shares close 0.6pc lower](https://news.rthk.hk/rthk/en/component/k2/1880075-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Two arrested &#039;for illegally flying drones&#039;
+
+Two arrested 'for illegally flying drones'
+
+2026-12-02 HKT 15:48
+
+![Police say the two suspects are arrested in Central and Whampoa. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880058_1_L_20261202154813.jpg&q=75)
+
+Police say the two suspects are arrested in Central and Whampoa. File photo: RTHK
+
+Police said two people were arrested in separate incidents on Wednesday on suspicion of illegally flying drones as the government enforced a territory-wide temporary restricted flying zone while the Interpol General Assembly is being held at the Convention and Exhibition Centre in Wan Chai. Officers said they arrested a 32-year-old man in Central on Wednesday morning for flying a small unmanned aircraft without permission inside a restricted flying zone, and seized a small drone. A 66-year-old man was arrested in Whampoa at 3pm, also accused of flying a drone in a restricted flying zone. Police said a small drone was seized in the operation. The government said the temporary restrictions apply across Hong Kong until 5pm on Thursday. Within the restricted zone, all flights by helicopters and light aircraft are banned except for those of the Government Flying Service. Activities including drone flying, paragliding, airship flights, kite flying, tethered balloon operations and the mass release of balloons are also prohibited. The restrictions do not affect civil aviation services. Police and the Civil Aviation Department reminded the public that anyone who flies a small unmanned aircraft without authorisation commits an offence, and faces a maximum fine of HK$100,000 and two years' imprisonment. _____________________________
+
+Last updated: 2026-12-02 HKT 21:51
+
+Edited by Tony Sabine
+
+> 原文出處：[Two arrested &#039;for illegally flying drones&#039;](https://news.rthk.hk/rthk/en/component/k2/1880058-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Interpol fugitive hunt leads to 21 arrests
+
+Interpol fugitive hunt leads to 21 arrests
+
+2026-12-02 HKT 15:29
+
+![Branislava Stojchevski says Interpol is working on a unified framework of fugitive apprehension during the General Assembly. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880055_1_L_20261202151725.jpg&q=75)
+
+Branislava Stojchevski says Interpol is working on a unified framework of fugitive apprehension during the General Assembly. Photo: RTHK
+
+An Interpol official on Wednesday said a global operation targeting high-profile fugitives coordinated by the organisation in September had led to 21 arrests and the location of another 24 wanted persons. The operation, INFRA PRIME, targeted individuals wanted internationally under Interpol Red Notices for serious offences, including murder, child sexual abuse, rape, kidnapping, organised crime, drug trafficking and large-scale financial fraud. Speaking to reporters, director of missing and wanted persons at Interpol Branislava Stojchevski said the operation was the latest one under an INFRA model, which stands for International Fugitive Round-Up and Arrest. She said more than 50 operations had been organised under the INFRA initiative, describing the operations as “very successful”. Stojchevski went on to say that Interpol was bringing forward a resolution focused on a unified framework of fugitive apprehension during the General Assembly held in Hong Kong. “We are bringing together all global policing capabilities Interpol is offering to our member countries in order to support their efforts for the location and arrest of international fugitives,” she said. “Speaking about policing capabilities, we are talking about the channel of communication and our global police communication system I-24/7 – that is available to our national central bureaus in each of our 196 member countries, biometric capabilities intelligence, intelligence sharing and collection, financial intelligence as well.” She said all available policing capabilities would be brought to fugitive investigators, adding that every piece of information is valuable and could bring police officers closer to the arrest of fugitives.
+
+Edited by Tony Sabine
+
+> 原文出處：[Interpol fugitive hunt leads to 21 arrests](https://news.rthk.hk/rthk/en/component/k2/1880055-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Tougher civil service discipline rules to take effect
+
+Tougher civil service discipline rules to take effect
+
+2026-12-02 HKT 14:58
+
+![The government says it attaches great importance to the conduct and integrity of civil servants. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880053_1_L_20261202145817.jpg&q=75)
+
+The government says it attaches great importance to the conduct and integrity of civil servants. File photo: RTHK
+
+New measures to streamline the civil service disciplinary mechanism will take effect on Friday, in a bid to improve the efficiency and effectiveness of handling disciplinary cases. A spokesman for the Civil Service Bureau said the amendments will help establish a rigorous and comprehensive disciplinary mechanism and enhance the effectiveness of governance. "The main purpose of the amendments is to enhance the civil service disciplinary mechanism through streamlining disciplinary proceedings and enhancing interdiction arrangements, thereby improving the efficiency of handling disciplinary cases," the spokesman said. The changes will simplify disciplinary procedures and cut out duplicate hearings, including allowing a hearing to continue if the officer concerned is absent without good reason or leaves partway through. The amendments will also improve suspension arrangements, widening the scope of cases in which an officer may be suspended to cover those set to be retired on grounds of persistently unsatisfactory performance, and expand the arrangements for withholding emoluments during interdiction and for forfeiting such withheld emoluments. The spokesman stressed that the government attaches great importance to the conduct and integrity of civil servants and will deal decisively with those who break the law or discipline, imposing disciplinary action promptly. The amended orders and regulations will be gazetted on Friday and take effect the same day.
+
+> 原文出處：[Tougher civil service discipline rules to take effect](https://news.rthk.hk/rthk/en/component/k2/1880053-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

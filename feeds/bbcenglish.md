@@ -48,6 +48,56 @@ Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival
 
 
 ---
+## French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival
+
+*2026-12-06*
+
+French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.
+
+> 原文出處：[French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival](https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Democratic Senate leader Chuck Schumer will not seek re-election in 2028
+
+*2026-12-06*
+
+Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.
+
+> 原文出處：[Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## New Yorkers march to honour immigrant chef killed in subway attack
+
+*2026-12-06*
+
+Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.
+
+> 原文出處：[New Yorkers march to honour immigrant chef killed in subway attack](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Chicago Med star Marlyne Barrett dies aged 48
+
+*2026-12-06*
+
+The TV actress, who also appeared in The Wire, died after a "brief illness", a representative told People magazine.
+
+> 原文出處：[Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Dozens killed in attacks in Nigerian plateau, local group says
+
+*2026-12-06*
+
+Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.
+
+> 原文出處：[Dozens killed in attacks in Nigerian plateau, local group says](https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## I let an AI agent organise my life and it became weirdly protective of me
 
 *2026-12-06*
@@ -58,16 +108,6 @@ Could an AI agent make me feel like a Zen master of life admin? For one month, I
 
 
 ---
-## Meet the teenager balancing Disney fame with a pop breakthrough
-
-*2026-12-06*
-
-The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.
-
-> 原文出處：[Meet the teenager balancing Disney fame with a pop breakthrough](https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## The games that made 2026 and the ones you might have missed
 
 *2026-12-06*
@@ -75,6 +115,16 @@ The singer's had a meteoric rise since almost pulling out of Junior Eurovision w
 These are the games that caught our attention, and what they told us about the wider video game industry.
 
 > 原文出處：[The games that made 2026 and the ones you might have missed](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Meet the teenager balancing Disney fame with a pop breakthrough
+
+*2026-12-06*
+
+The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.
+
+> 原文出處：[Meet the teenager balancing Disney fame with a pop breakthrough](https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,16 +148,6 @@ Choosing the word of the year is "something you’re always thinking about", say
 
 
 ---
-## Why 'housefishing' is making it harder for renters in New York to find a home
-
-*2026-12-06*
-
-BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.
-
-> 原文出處：[Why 'housefishing' is making it harder for renters in New York to find a home](https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Burnham's meetings with Man City to be published 'shortly', minister says
 
 *2026-12-06*
@@ -118,13 +158,13 @@ Burnham has faced pressure over his meetings with the club, since it was charged
 
 
 ---
-## Democratic Senate leader Chuck Schumer will not seek re-election in 2028
+## Iran says women can ride motorcycles - but only if they wear a hijab
 
 *2026-12-06*
 
-Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.
+Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.
 
-> 原文出處：[Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Iran says women can ride motorcycles - but only if they wear a hijab](https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,63 +178,33 @@ Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 20
 
 
 ---
-## Chicago Med star Marlyne Barrett dies aged 48
+## Hamas military chief killed in overnight Gaza strike
 
 *2026-12-06*
 
-The TV actress, who also appeared in The Wire, died after a "brief illness", a representative told People magazine.
+The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".
 
-> 原文出處：[Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hamas military chief killed in overnight Gaza strike](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Man Utd co-chair Glazer says he doesn't blame fans for frustration after protests
+## Why 'housefishing' is making it harder for renters in New York to find a home
 
 *2026-12-06*
 
-Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.
+BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.
 
-> 原文出處：[Man Utd co-chair Glazer says he doesn't blame fans for frustration after protests](https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## The Christmas couple spreading joy to others as they remember their own loss
-
-*2026-12-05*
-
-A semi-detached home in Bradford is a local landmark for children excited for the big day.
-
-> 原文出處：[The Christmas couple spreading joy to others as they remember their own loss](https://www.bbc.co.uk/news/articles/cqp837k2n85xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why 'housefishing' is making it harder for renters in New York to find a home](https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Your go-to hangover food could be making you feel worse - four swaps to try instead
+## Violence in DR Congo is worsening Ebola outbreak, warns WHO chief
 
-*2026-12-04*
+*2026-12-06*
 
-Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night
+The Director-General of the World Health Organization has said armed conflict is "derailing" the Ebola response in the outbreak's epicentre.
 
-> 原文出處：[Your go-to hangover food could be making you feel worse - four swaps to try instead](https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: World's largest wildlife crossing opens in California
-
-*2026-12-03*
-
-The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.
-
-> 原文出處：[Watch: World's largest wildlife crossing opens in California](https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Chinese cuisine gains Unesco cultural heritage status
-
-*2026-12-02*
-
-Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.
-
-> 原文出處：[Chinese cuisine gains Unesco cultural heritage status](https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Violence in DR Congo is worsening Ebola outbreak, warns WHO chief](https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -225,6 +235,16 @@ The BBC investigates a water company which left tens of thousands of homes witho
 A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winning epic
 
 > 原文出處：[Russell Crowe stars as betrayed Roman general in the historical epic](https://www.bbc.co.uk/iplayer/episode/m0026dmm/gladiator?at_mid=h97xnymUGq&at_campaign=Gladiator&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0026dmm&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Trump takes control of UK Championship final against Wu
+
+*2026-12-06*
+
+Judd Trump produces a dominant display to establish a 6-2 lead over world champion Wu Yize in the opening session of the UK Championship final in York.
+
+> 原文出處：[Trump takes control of UK Championship final against Wu](https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

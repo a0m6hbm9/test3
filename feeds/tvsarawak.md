@@ -1,3 +1,65 @@
+## 刘可杰吁凝聚各界力量 加快峇旺阿山发展步伐 - TVS
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-11.07.59-PM.jpeg&q=75)
+
+（诗巫6日讯）砂盟峇旺阿山区候选人刘可杰表示，未来5年是峇旺阿山发展关键时期，他希望传承前辈服务精神，凝聚各界力量，持续推动基础设施建设及经济发展，让峇旺阿山更好地融入诗巫整体发展格局。
+
+刘可杰今日出席峇旺阿山区乡区发展与安全委员会（JKKK）联谊晚会上致词时指出，未来5年，峇旺阿山的发展不能停滞不前，而是必须加快步伐，为地方创造更多发展机遇。
+
+他以汽车作比喻指出，一辆车不能一直踩着煞车，必须拥有良好引擎及明确前进方向，才能持续向前迈进。
+
+“我希望在场各位领袖及整个团队，都能成为推动发展的引擎，大家齐心协力，把这辆车开得更远，让人民看到更多希望，也让峇旺阿山持续发展，为居民带来更多福祉。”
+
+他也呼吁砂人民继续凝聚力量，共同维护砂自主发展方向，并强调团结是推动砂持续进步的重要基础。
+
+刘可杰指出，人民代议士除了推动地方建设，也必须扮演人民与政府部门之间的沟通桥梁，及时反映基层面对的问题，并通过相关渠道积极争取解决方案。
+
+他强调，无论是整个社会还是华社，都需要进一步加强团结。只要大家愿意携手合作，即使面对各种挑战，也能凝聚力量，为社区争取更多发展机会。
+
+“我希望大家不要各走各路，而是团结一致，为峇旺阿山未来共同努力。只要大家给予支持，并与我们携手合作，我们就有更大力量争取发展，让下一代拥有更好生活与更多机会。”
+
+> 原文出處：[刘可杰吁凝聚各界力量 加快峇旺阿山发展步伐 - TVS](https://www.tvsarawak.my/2026/12/06/%e5%88%98%e5%8f%af%e6%9d%b0%e5%90%81%e5%87%9d%e8%81%9a%e5%90%84%e7%95%8c%e5%8a%9b%e9%87%8f-%e5%8a%a0%e5%bf%ab%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1%e5%8f%91%e5%b1%95%e6%ad%a5%e4%bc%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 黄顺舸盼刘可杰接棒 专心服务峇旺阿山 - TVS
+
+*2026-12-06*
+
+（诗巫6日讯）原任峇旺阿山区议员拿督斯里黄顺舸呼吁选民支持砂盟候选人刘可杰，让年轻一代接过服务接力棒，为峇旺阿山注入新思维与活力，推动地方发展。
+
+他说，刘可杰过去3年积极参与地方社区活动，深入基层了解民情，对当地居民需求已有一定认识，是一名重视基层、贴近人民的年轻候选人。
+
+他指出，峇旺阿山幅员广阔，拥有超过百间伊班长屋，以及华裔、马来裔和马兰诺裔乡村社区，需要一名愿意投入时间与精力，经常走访各地、聆听民声的人民代议士。
+
+“峇旺阿山需要一名能全心投入、随时随地为居民服务的代表。”
+
+黄顺舸今日出席峇旺阿山区乡区发展与安全委员会（JKKK）联谊晚会上致词时表示，自己在峇旺阿山服务近40年，对当地各族群及社区发展有深厚感情，也希望将多年来累积经验与服务精神传承给年轻一代。
+
+他说，刘可杰作为砂盟候选人，也有机会通过与砂政府合作，争取更多发展资源，推动道路、桥梁、水供、电力及通讯等基本设施建设。
+
+“我支持刘可杰，不单纯因为他是砂盟候选人，而是希望峇旺阿山能迎来一名有干劲、有毅力、愿意付出，并能与砂政府合作的年轻领袖。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-11.07.59-PM-1-1024x770.jpeg&q=75)
+
+另一方面，黄顺舸也针对另一名候选人、诗巫南兰区国会议员刘强燕若当选峇旺阿山区议员后，能否兼顾不同选区服务工作提出疑问。
+
+他说，刘强燕目前除了担任国会议员，也肩负国会下议院副议长职务，因此选民有必要考虑她是否有足够时间兼顾南兰及峇旺阿山两个选区的服务需求。
+
+他认为，峇旺阿山需要一名能长期扎根当地、持续关注居民需求的代表。
+
+“国会议员与国会下议院副议长都有各自重要职责，但峇旺阿山同样需要长期投入。选民应该思考，谁能真正把足够时间和精力放在当地，为人民解决问题。”
+
+黄顺舸强调，选举不应只看候选人的政治资历，更重要的是谁愿意把人民利益放在首位。
+
+他希望选民给予刘可杰机会，让年轻一代接过服务接力棒，通过实际行动赢得人民信任，延续服务精神，为峇旺阿山争取更多发展机会。
+
+> 原文出處：[黄顺舸盼刘可杰接棒 专心服务峇旺阿山 - TVS](https://www.tvsarawak.my/2026/12/06/%e9%bb%84%e9%a1%ba%e8%88%b8%e7%9b%bc%e5%88%98%e5%8f%af%e6%9d%b0%e6%8e%a5%e6%a3%92-%e4%b8%93%e5%bf%83%e6%9c%8d%e5%8a%a1%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 沈桂贤：亲子拼图增进互动 减少儿童沉迷荧幕 - TVS
 
 *2026-12-06*
@@ -100,64 +162,6 @@ C组（10-12岁） 冠军：何睿思 亚军：陈宁怡 季军：Agnes Bong Jin
 
 
 ---
-## 卑尔骚北区获拨款210万 5年落实多项发展工程 - TVS
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fspeech_1.57.1.jpg.jpeg&q=75)
-
-（美里6日讯）过去5年来，卑尔骚北区共获得约210万令吉拨款，用于落实多项发展工程，进一步改善当地基础设施及居民的生活环境。
-
-砂盟埔奕区候选人俞小珊表示，有关工程是改善当地设施及生活环境的其中一环，而居民过去所给予的支持，也让多项符合社区需求的发展计划得以落实。
-
-“我要感谢卑尔骚北区居民在上届选举中给予的支持。过去5年来，我们已在当地落实多项发展工程，总额约达210万令吉。”
-
-俞小珊今日在卑尔骚北区民众会堂出席由非政府组织APY俱乐部主办的双淘汰制迷你游戏竞赛，并在致词时如是表示。
-
-他希望，当地居民能够在本届选举中继续给予支持，以延续双方合作，共同推动地方发展。
-
-“我希望继续与社区携手合作，改善当地生活环境，并满足卑尔骚北区居民的需求。”
-
-有关活动共吸引约120名参赛者参与，同时也为居民提供参与社区活动及加强彼此交流的平台。－
-
-> 原文出處：[卑尔骚北区获拨款210万 5年落实多项发展工程 - TVS](https://www.tvsarawak.my/2026/12/06/%e5%8d%91%e5%b0%94%e9%aa%9a%e5%8c%97%e5%8c%ba%e8%8e%b7%e6%8b%a8%e6%ac%be210%e4%b8%87-5%e5%b9%b4%e8%90%bd%e5%ae%9e%e5%a4%9a%e9%a1%b9%e5%8f%91%e5%b1%95%e5%b7%a5%e7%a8%8b/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 【SPM泄题】安华：严惩涉案者 维护考生权益 - TVS
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F02%2FPIXX-20232002-KUALA-LUMPUR-BERNAMA-FADLINA-NASIHAT-PELAJAR-SPM-TENAG.jpg&q=75)
-
-（吉隆坡6日讯）首相拿督斯里安华强调，政府将对涉及大马教育文凭（SPM）考试试题泄漏事件的人士采取严厉行动，绝不姑息。
-
-他说，政府已在上周五的内阁会议上明确表明有关立场，并强调此类事件不容轻视，因为不仅影响考生的权益，也对他们的情绪造成冲击。
-
-“我们必须通过严厉打击这类犯罪行为，传达明确的讯息，包括对背弃职责与信任的教师采取行动，因为他们的行为导致数十万名学生感到焦虑，甚至落泪。”
-
-安华今日在吉隆坡为2026年全国昌明信心计划（Yakin MADANI）主持闭幕礼时，如是表示。
-
-出席者包括首相署（联邦直辖区）部长杨巧双及通讯部长拿督斯里法米。
-
-安华透露，他日前与数名学生交流时，有学生对有关事件表达忧虑，尤其是在试题泄漏后，他们被迫重新参加考试。
-
-他指出，这起事件不仅打乱考生的备考安排，也给为这项重要考试付出努力的学生带来沉重的心理压力。
-
-“这起事件严重伤害了孩子们的心灵，因此我们必须采取严厉行动。”
-
-警方于12月2日逮捕3名年龄介于47岁至59岁的男子，包括一名教师及两名SPM考试区域监督员，以协助调查有关案件。
-
-另一方面，安华也强调，教育部必须确保在教师休产假期间安排代课教师，以免影响学校的教学与学习进度。
-
-他说，若教师长时间缺席，而校方未能及时安排代课教师，可能影响学生的学业表现。
-
-“如果教师仅缺席一至两天，临时过渡安排或许尚可接受，但若持续两至三个星期，则不能接受，因为这可能影响学生的学业表现。”
-
-> 原文出處：[【SPM泄题】安华：严惩涉案者 维护考生权益 - TVS](https://www.tvsarawak.my/2026/12/06/%e3%80%90spm%e8%af%95%e9%a2%98%e6%b3%84%e6%bc%8f%e3%80%91%e5%ae%89%e5%8d%8e%ef%bc%9a%e4%b8%a5%e6%83%a9%e6%b6%89%e6%a1%88%e8%80%85-%e7%bb%b4%e6%8a%a4%e8%80%83%e7%94%9f%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## 【成邦江区】政坛新人寻求支持 聚焦地方民生建设 - TVS
 
 *2026-12-06*
@@ -240,32 +244,6 @@ Hamzah menyifatkan peluang berkenaan sebagai sebahagian daripada pengiktirafan t
 
 
 ---
-## Biro Wanita Balai Ringin bebas guna peruntukan ikut keperluan - TVS
-
-*2026-12-06*
-
-SRI AMAN, 6 Dis: Peruntukan tahunan yang disediakan kepada Biro Wanita di kawasan Dewan Undangan Negeri (DUN) Balai Ringin boleh dimanfaatkan bagi melaksanakan pelbagai aktiviti termasuk pembelian pakaian seragam untuk kegunaan musim perayaan. Calon Gabungan Parti Sarawak (GPS) bagi kerusi DUN Balai Ringin, Datuk Snowdan Lawan berkata, peruntukan berkenaan disediakan setiap tahun bagi membantu Biro Wanita melaksanakan aktiviti berdasarkan keperluan masing-masing.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-1.jpg&q=75)
-
-Calon Gabungan Parti Sarawak (GPS) bagi kerusi DUN Balai Ringin, Datuk Snowdan Lawan berkata, peruntukan berkenaan disediakan setiap tahun bagi membantu Biro Wanita melaksanakan aktiviti berdasarkan keperluan masing-masing.
-
-“Setiap tahun kita menyediakan peruntukan kepada Biro Wanita dan mereka boleh menggunakan wang itu untuk pelbagai aktiviti termasuk membeli pakaian seragam,” katanya.
-
-Beliau berkata demikian ketika ditemui TVS selepas mengadakan siri lawatan dari kampung ke kampung di sini, semalam.
-
-Menurutnya, penggunaan peruntukan itu tidak terhad kepada aktiviti tertentu sahaja, sebaliknya terpulang kepada perancangan dan keperluan setiap Biro Wanita di kawasan berkenaan.
-
-“Tidak ada masalah kerana peruntukan itu memang disediakan untuk kegunaan mereka. Terpulang kepada Biro Wanita untuk memanfaatkannya bagi aktiviti yang bersesuaian dengan keperluan masing-masing,” ujarnya.
-
-Dalam pada itu, Snowdan memaklumkan kawasan DUN Balai Ringin mempunyai sebanyak 240 kampung, dengan setiap kampung mempunyai kumpulan Biro Wanita masing-masing.
-
-Katanya, penyediaan peruntukan berkenaan merupakan antara usaha berterusan untuk menyokong penglibatan wanita dalam pelbagai aktiviti kemasyarakatan di peringkat kampung.-TVS
-
-> 原文出處：[Biro Wanita Balai Ringin bebas guna peruntukan ikut keperluan - TVS](https://www.tvsarawak.my/2026/12/06/biro-wanita-balai-ringin-bebas-guna-peruntukan-ikut-keperluan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## 罗克强：教育成就青年未来 人才推动砂发展 - TVS
 
 *2026-12-06*
@@ -293,3 +271,33 @@ Katanya, penyediaan peruntukan berkenaan merupakan antara usaha berterusan untuk
 “单单在巴雅美比地区，我就已通过乡区转型计划拨出380万令吉。近期竣工的第2A巷排水沟不仅美观，更重要的是能够有效疏导来自后方山丘的水流。”
 
 > 原文出處：[罗克强：教育成就青年未来 人才推动砂发展 - TVS](https://www.tvsarawak.my/2026/12/06/%e7%bd%97%e5%85%8b%e5%bc%ba%ef%bc%9a%e6%95%99%e8%82%b2%e6%88%90%e5%b0%b1%e9%9d%92%e5%b9%b4%e6%9c%aa%e6%9d%a5-%e4%ba%ba%e6%89%8d%e6%8e%a8%e5%8a%a8%e7%a0%82%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 法兹鲁丁：砂盟若赢得选举大胜 有助增强MA63谈判筹码 - TVS
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-06T074905.249.png&q=75)
+
+（古晋6日讯）砂总理首席政治秘书拿督法兹鲁丁表示，砂盟若能在选举中取得重大胜利，将有助于强化砂在联邦层面的发言权，尤其是在争取1963年大马建国契约所赋予的权益方面。
+
+他说，砂的政治实力有赖于人民的坚定支持，以确保砂的利益与权益继续受到维护。
+
+他指出，人民给予的强大委托，将增强砂领导层在布城与联邦政府展开谈判时的底气。
+
+“要争取砂权益，我们必须展现自身的政治实力。当我们掌握自身的政治主导权，并拥有更强大的声音，就能在布城的谈判桌上表达我们的诉求。”
+
+“我们希望继续争取砂权益，为砂人民争取更多利益。”
+
+法兹鲁丁于周六在古晋出席峇都吉当选区青年团动员活动，并在致词时如是表示。
+
+他指出，争取砂权益不仅需要人民持续给予支持，也有赖于砂盟各成员党之间的团结与紧密合作。
+
+与此同时，他也提醒砂盟竞选团队，切勿因有关选区被视为传统堡垒而过于自信，反之应积极加强基层工作，深入接触选民，并鼓励选民在投票日履行公民责任。
+
+他说，砂盟争取在选举中取得重大胜利，不仅是为了维持执政地位，也是为了确保砂人民的声音与期望，能够在争取权益及推动砂发展的过程中获得充分体现。
+
+法兹鲁丁也呼吁砂盟竞选团队及支持者继续保持团结，加强基层竞选工作，并在12月12日投票日争取选民支持，以期在本届选举中获得强大的人民委托。
+
+> 原文出處：[法兹鲁丁：砂盟若赢得选举大胜 有助增强MA63谈判筹码 - TVS](https://www.tvsarawak.my/2026/12/06/%e6%b3%95%e5%85%b9%e9%b2%81%e4%b8%81%ef%bc%9a%e7%a0%82%e7%9b%9f%e8%8b%a5%e8%b5%a2%e5%be%97%e9%80%89%e4%b8%be%e5%a4%a7%e8%83%9c-%e6%9c%89%e5%8a%a9%e5%a2%9e%e5%bc%bama63%e8%b0%88%e5%88%a4%e7%ad%b9/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

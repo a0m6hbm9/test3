@@ -22,6 +22,8 @@
 
 網絡流傳的畫面顯示，梁傑財在車廂內受到多名青少年的滋擾，隨後發生肢體衝突。他逃離地鐵車廂後，被追到月台上毆打。
 
+![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
+
 《紐約郵報》獲得的一段影片顯示，一名男子躺在月台的地上，而一名身穿紅衣的青少年跳起來猛踩他的頭部，後者已似乎沒有意識。
 
 ![數千民眾遊行悼念梁傑財。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F5a34%2Flive%2F4e384b80-f13c-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
@@ -121,6 +123,8 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 「一人樣指選擇獨自享受活動與體驗的人，包括用餐，」東京建築師岩佐宏明（Hiroaki Iwasa 音譯）向BBC解釋道。
 
 他設計了多家餐廳，平衡不同食客的需求，包括獨食者。
+
+![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 「這個詞反映了對個人生活方式與獨自消費受到廣泛的社會接納。」他說。
 
@@ -241,6 +245,8 @@ OpenAI與Anthropic表示，他們強烈支持該機構加速這一轉移的呼�
 「這有力地反映出全球機遇的版圖正在如何改變。」《非洲青年調查》的創辦人及委託人伊沃·伊奇科維茨（Ivor Ichikowitz）說。
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
+
+![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -709,6 +715,8 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 根據當地傳媒報道，張雨軒向調查人員表示，他「想死，但……不想感受痛苦」，因此決定犯下一宗嚴重罪行。
 
 他向調查人員表示，自己特意選擇了一個沒有月台幕門的車站，並鎖定一名身高比自己矮的女性作為目標，因為她較不可能反抗。
+
+![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 據當地傳媒報道，他向調查人員表示：「換作任何一名女人都可以。」
 
