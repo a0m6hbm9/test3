@@ -192,7 +192,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-07 02:02 UTC
+- 最新文章時間：2026-12-07 03:02 UTC
 - 訂閱：[XML](cna.xml)｜[MD](cna.md)
 
 ## SBS 中文（澳洲特別廣播服務）
@@ -300,7 +300,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 19:01 UTC
+- 最新文章時間：2026-12-06 18:56 UTC
 - 訂閱：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)
 
 ## ABC News English（澳洲廣播公司英文）
@@ -309,7 +309,7 @@
 - 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 18:38 UTC
+- 最新文章時間：2026-12-06 19:20 UTC
 - 訂閱：[XML](abcenglish.xml)｜[MD](abcenglish.md)
 
 ## 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -453,7 +453,7 @@
 - 授權條款：版權屬烏茲別克國家通訊社（UzA）所有
 - 轉載條件：UzA 為烏茲別克官方國家通訊社；須註明出處 烏茲別克國家通訊社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：烏茲別克國家通訊社（UzA）由烏茲別克政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 15:40 UTC
+- 最新文章時間：2026-12-06 23:58 UTC
 - 訂閱：[XML](uza.xml)｜[MD](uza.md)
 
 ## 亞美尼亞通訊社中文 ARMENPRESS

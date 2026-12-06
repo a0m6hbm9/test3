@@ -1,3 +1,63 @@
+## Axe, box cutter and rope found in fridge at Bondi park
+
+*2026-12-06*
+
+A man will face court after the incident, which triggered a police operation during celebrations for the third night of Hanukkah at Bondi Beach.
+
+> 原文出處：[Axe, box cutter and rope found in fridge at Bondi park](https://www.abc.net.au/news/2026-12-07/nsw-bondi-man-to-face-court-over-fridge-park-incident/107468498)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Chronic pain shatters teen's football dreams, as experts call for data collection
+
+*2026-12-06*
+
+Chronic pain affects about one in five children in Australia but advocates say it is not consistently identified or reported in national health datasets, something they say must change.
+
+> 原文出處：[Chronic pain shatters teen's football dreams, as experts call for data collection](https://www.abc.net.au/news/2026-12-07/australia-yet-to-recognise-chronic-pain-in-line-with-who/107417320)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Police investigating death of motorcyclist south-east of Hobart
+
+*2026-12-06*
+
+Police are investigating the circumstances of the crash near an intersection at Sandford, where a motorcycle rider was found just off the road.
+
+> 原文出處：[Police investigating death of motorcyclist south-east of Hobart](https://www.abc.net.au/news/2026-12-07/tas-motorcyclist-dies-in-crash-at-sandford/107468488)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Pakistani government 'profoundly sad' after Australian man killed in terror attack
+
+*2026-12-06｜Rachel Clayton*
+
+Army veteran Shane Hudson was killed by militants in a terror attack over the weekend, with the Pakistani prime minister's office vowing a full investigation into the incident.
+
+> 原文出處：[Pakistani government 'profoundly sad' after Australian man killed in terror attack](https://www.abc.net.au/news/2026-12-07/pakistan-government-shane-hudson-terror-attack-apology/107467832)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Leak reveals digital air traffic control tower plagued with faults
+
+*2026-12-06｜Pat McGrath, Kirsten Robb, and Jasper Wells*
+
+Australia's first digital air traffic control tower has been plagued by technical problems, including aircraft-monitoring cameras dropping out and going blank for up to five minutes during its opening months of operation.
+
+> 原文出處：[Leak reveals digital air traffic control tower plagued with faults](https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Concerns that mining is behind rare rhinos' proposed relocation
+
+*2026-12-06｜Tri Ardhya*
+
+Only an estimated 50 Javan rhinos remain in the world, all living in a single national park in Indonesia. A proposal to relocate some of them has sparked a political controversy.
+
+> 原文出處：[Concerns that mining is behind rare rhinos' proposed relocation](https://www.abc.net.au/news/2026-12-07/rare-rhino-became-a-political-controversy-in-indonesia/107455426)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## The 'sick, anxious' feeling of losing a lifetime of superannuation
 
 *2026-12-06｜Nassim Khadem*
@@ -185,63 +245,3 @@ After surrendering a one-stroke lead on the final hole, Joaquin Niemann rebounds
 Australia's newest national team has carved out a slice of wheelchair rugby history, snaring a podium finish at the inaugural Women's World Championship in Paris.
 
 > 原文出處：[Aussies claim bronze at first Women's Wheelchair Rugby World Championship](https://www.abc.net.au/news/2026-12-06/australia-bronze-first-wheelchair-rugby-womens-world-champs/107467462)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Bondi rabbi gives 'permission to feel joy' on Hanukkah attack anniversary — as it happened
-
-*2026-12-06｜Georgie Hewson, Luke Royes, Rex Siu, and Jeremy Cook*
-
-A heavy police presence was in place at the Hanukkah event on Bondi Beach which honoured the victims of last year's terror attack that killed 16 people. Look back at our live blog.
-
-> 原文出處：[Bondi rabbi gives 'permission to feel joy' on Hanukkah attack anniversary — as it happened](https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Police investigating suspected hit-and-run death on Stuart Highway
-
-*2026-12-06*
-
-A crime scene has been established outside Tennant Creek, where police say a man was killed in a suspected hit-and-run this morning.
-
-> 原文出處：[Police investigating suspected hit-and-run death on Stuart Highway](https://www.abc.net.au/news/2026-12-06/suspected-hit-and-run-death-stuart-highway-tennant-creek/107467446)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Nikita Tszyu shakes off headbutt allegation to win US boxing debut
-
-*2026-12-06*
-
-Nikita Tszyu beats Roberto Valenzuela Jr by unanimous decision after a brutal contest in the Australian's first fight on US soil.
-
-> 原文出處：[Nikita Tszyu shakes off headbutt allegation to win US boxing debut](https://www.abc.net.au/news/2026-12-06/nikita-tszyu-beats-roberto-valenzuela-by-unanimous-decision/107467358)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Authorities try to locate missing man in WA's north
-
-*2026-12-06｜Giulia Bertoglio*
-
-Michael Polyakov was last seen at a remote rest area on the Great Northern Highway, 110km north of Halls Creek.
-
-> 原文出處：[Authorities try to locate missing man in WA's north](https://www.abc.net.au/news/2026-12-06/police-search-missing-man-wa-michael-polyakov/107467268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Christmas tradition to close for SA brewery site redevelopment work
-
-*2026-12-06｜Daniel Keane*
-
-A popular Christmas attraction in Adelaide's inner west will close as works are carried out as part of a major housing development.
-
-> 原文出處：[Christmas tradition to close for SA brewery site redevelopment work](https://www.abc.net.au/news/2026-12-06/river-torrens-christmas-lights-display-to-close-for-two-years/107467180)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Bears board to meet after coach Mal Meninga charged with drink driving
-
-*2026-12-06*
-
-Inaugural Perth Bears coach Mal Meninga is charged with drink driving after blowing 0.081 in a roadside breath test on Saturday.
-
-> 原文出處：[Bears board to meet after coach Mal Meninga charged with drink driving](https://www.abc.net.au/news/2026-12-06/mal-meninga-perth-bears-coach-drink-driving/107467398)｜授權：版權屬澳洲廣播公司（ABC）及公眾

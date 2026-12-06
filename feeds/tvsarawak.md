@@ -274,30 +274,34 @@ Hamzah menyifatkan peluang berkenaan sebagai sebahagian daripada pengiktirafan t
 
 
 ---
-## 法兹鲁丁：砂盟若赢得选举大胜 有助增强MA63谈判筹码 - TVS
+## Pelan induk Matu disemak semula susulan perubahan pembangunan - Awang Tengah - TVS
 
 *2026-12-06*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-06T074905.249.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-15.55.35.jpeg&q=75)
 
-（古晋6日讯）砂总理首席政治秘书拿督法兹鲁丁表示，砂盟若能在选举中取得重大胜利，将有助于强化砂在联邦层面的发言权，尤其是在争取1963年大马建国契约所赋予的权益方面。
+MATU, 6 Dis: Pelan induk pembangunan Matu akan disemak semula bagi mengambil kira perubahan demografi serta perkembangan rangkaian jalan raya dan pembangunan kawasan itu.
 
-他说，砂的政治实力有赖于人民的坚定支持，以确保砂的利益与权益继续受到维护。
+Timbalan Premier Sarawak,Datuk Amar Awang Tengah Ali Hasan berkata, pelan induk berkenaan telah disediakan sejak sekian lama dan beliau sendiri pernah terlibat dalam proses perancangannya.
 
-他指出，人民给予的强大委托，将增强砂领导层在布城与联邦政府展开谈判时的底气。
+“Ini termasuk usaha membangunkan sebuah pusat komersial (commercial centre) yang akan dimajukan oleh pihak Lembaga Pembangunan dan Lindungan Tanah (LCDA). Kerja-kerja pembangunan tanah telah pun dimulakan, termasuk kerja-kerja penambakan di kawasan berkenaan.
 
-“要争取砂权益，我们必须展现自身的政治实力。当我们掌握自身的政治主导权，并拥有更强大的声音，就能在布城的谈判桌上表达我们的诉求。”
+“Kita merancang untuk membangunkan deretan kedai dalam tempoh beberapa tahun akan datang sebagai sebahagian daripada pembangunan pusat komersial tersebut,” katanya.
 
-“我们希望继续争取砂权益，为砂人民争取更多利益。”
+Beliau berkata demikian ketika berucap pada Majlis Penyerahan Warta Rizab Komunal Bumiputera (Pertanian) Seksyen 6 Kanun Tanah Sarawak di Dewan MDMD Tian, di sini, hari ini.
 
-法兹鲁丁于周六在古晋出席峇都吉当选区青年团动员活动，并在致词时如是表示。
+Majlis itu menyaksikan penyerahan warta yang melibatkan kawasan seluas 18.42 hektar di Igan, Sarawak, bagi komuniti Melanau di kawasan DUN Jemoreng di bawah Parlimen Igan.
 
-他指出，争取砂权益不仅需要人民持续给予支持，也有赖于砂盟各成员党之间的团结与紧密合作。
+Dalam perkembangan berkaitan, beliau menegaskan kepentingan pengurusan tanah berdasarkan peruntukan undang-undang bagi memastikan proses pengukuran dan pemberian hak milik tanah dilaksanakan secara teratur.
 
-与此同时，他也提醒砂盟竞选团队，切勿因有关选区被视为传统堡垒而过于自信，反之应积极加强基层工作，深入接触选民，并鼓励选民在投票日履行公民责任。
+Katanya, kerja-kerja pengukuran tanah telah dilaksanakan sejak 1960-an, namun sehingga 2010, keluasan tanah yang berjaya diukur bagi tujuan pertanian dan kegunaan lain hanya sekitar 260,000 hektar atau 641,000 ekar.
 
-他说，砂盟争取在选举中取得重大胜利，不仅是为了维持执政地位，也是为了确保砂人民的声音与期望，能够在争取权益及推动砂发展的过程中获得充分体现。
+“Lebih 50 tahun kita menjalankan kerja-kerja pengukuran, tetapi kita tahu tanah NCR ini berselerak, ada di kawasan pesisir pantai, tanah pergunungan dan kawasan pedalaman.
 
-法兹鲁丁也呼吁砂盟竞选团队及支持者继续保持团结，加强基层竞选工作，并在12月12日投票日争取选民支持，以期在本届选举中获得强大的人民委托。
+“Jadi, kita perlu mencari jalan bagaimana untuk mempercepatkan proses pengukuran tanah,” katanya.
 
-> 原文出處：[法兹鲁丁：砂盟若赢得选举大胜 有助增强MA63谈判筹码 - TVS](https://www.tvsarawak.my/2026/12/06/%e6%b3%95%e5%85%b9%e9%b2%81%e4%b8%81%ef%bc%9a%e7%a0%82%e7%9b%9f%e8%8b%a5%e8%b5%a2%e5%be%97%e9%80%89%e4%b8%be%e5%a4%a7%e8%83%9c-%e6%9c%89%e5%8a%a9%e5%a2%9e%e5%bc%bama63%e8%b0%88%e5%88%a4%e7%ad%b9/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Sehubungan itu, kerajaan Sarawak memperkenalkan inisiatif baharu pengukuran tanah NCR bagi tujuan pertanian pada 2010 menerusi dua peringkat, iaitu pengukuran secara perimeter dan pengukuran secara individu.
+
+Katanya, pendekatan berasaskan permohonan itu penting bagi mengelakkan salah faham dalam kalangan masyarakat, khususnya dakwaan bahawa kerajaan cuba mengambil alih tanah milik penduduk. -TVS
+
+> 原文出處：[Pelan induk Matu disemak semula susulan perubahan pembangunan - Awang Tengah - TVS](https://www.tvsarawak.my/2026/12/06/pelan-induk-matu-disemak-semula-susulan-perubahan-pembangunan-awang-tengah/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
