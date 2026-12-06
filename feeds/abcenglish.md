@@ -58,13 +58,13 @@ Australia's newest national team has carved out a slice of wheelchair rugby hist
 
 
 ---
-## Live: Bondi attack anniversary marked with Australia's 'biggest Hanukkah celebration'
+## Live: Bondi rabbi gives 'permission to feel joy' on Hanukkah attack anniversary
 
 *2026-12-06｜Georgie Hewson, Luke Royes, Rex Siu, and Jeremy Cook*
 
 A heavy police presence is in place at a Hanukkah event on Bondi beach which will honour the victims of last year's terror attack that killed 16 people. Follow live.
 
-> 原文出處：[Live: Bondi attack anniversary marked with Australia's 'biggest Hanukkah celebration'](https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Bondi rabbi gives 'permission to feel joy' on Hanukkah attack anniversary](https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---

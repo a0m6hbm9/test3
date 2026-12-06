@@ -476,8 +476,6 @@ OpenAI宣布，它可能已解決該問題，但這項宣布所引起的反應�
 
 有人擔憂，這款人形機器人以及其他公司推出的類似產品，最終可能取代現實生活中的親密關係。然而，工信部提出的方案（將進行公眾諮詢），旨在規範用於日常及非親密互動的機器人。
 
-![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
-
 工信部表示，人形機器人正「快速」進入中國家庭，在長者照護、醫療需求及兒童看護等方面提供協助。
 
 該部門指出，現行標準未能充分考慮人形機器人的獨特特徵，例如類人互動、情感模擬，以及其在長者照護等高風險場景中的應用。
@@ -938,10 +936,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 今年9月，美國首次公開承認曾測試太空武器。美國空軍部長（Secretary of the Air Force）特洛伊·梅因克（Troy Meink）當時表示，這種「軌道武器」（on-orbit weapon）是保護美軍部隊免受敵對行動威脅所必需的。
 
-![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
-
-![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
 中國當時回應稱，應警惕在太空展開「軍備競賽」。
 
 特朗普政府表示，太空能力以及攔截飛彈，都是其規劃中的「金穹」（Golden Dome）防禦系統的重要組成部分，旨在保護美國免受空中威脅。
@@ -983,8 +977,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 這些因素令英偉達在AI生態系統的多個層面都佔據核心地位。
 
 首先，英偉達通過外包晶片生產，無需投入大量資金興建自己的工廠，從而得以迅速擴張。
-
-![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 它的大部分晶片都交由台灣晶片製造巨頭台積電生產。
 
@@ -2198,10 +2190,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
-
-![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 ![餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75)
@@ -3008,10 +2996,6 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 
 24歲的麥迪森·米德爾頓（Maddison Middleton）去年停用了複合型避孕藥。她15歲時因痛經開始服用，雖然它讓經痛變得較可控制，但隨著時間推移，麥迪森開始質疑長期服用是否對身體安全。
 
-![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
-
-![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
-
 她說：「純粹只是覺得一直吃這種藥不自然。」她現在使用保險套，並搭配生育追蹤應用程式。
 
 ![一名身份不明的女子手持避孕藥](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F71cc%2Flive%2F943acbf0-ea5f-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
@@ -3137,10 +3121,6 @@ NHS指出，生育追蹤應用程式——利用體溫等測量來追蹤易孕�
 撞擊威力之大，使碎片形成一條長約1萬公里（6200英里）的尾跡，地面和太空中的望遠鏡都觀測到了這一景象。
 
 迪莫弗斯直徑約150米（500英尺）。它之所以被選為撞擊目標，部分原因是它屬於一個雙小行星系統，環繞着另一顆直徑約730米（2400英尺）、名為迪迪莫斯（Didymos）的較大小行星運行。
-
-![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
-
-![一名女子抱著年幼的孩子，兩人面對面，女子俏皮地噘起嘴唇。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0cf7%2Flive%2Fff292330-ef0f-11f1-bd44-5519a705eaf5.jpg.webp&q=75)
 
 這次撞擊證明，人類有能力改變較小那顆小行星的運行軌道。
 

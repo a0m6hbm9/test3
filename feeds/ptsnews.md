@@ -1,3 +1,45 @@
+## 一週大事／普發2萬元政院不副署 黃仁勳出席聽證會2026.11.30-12.06） ｜ 公視新聞 PNN
+
+*2026-12-06*
+
+《公視新聞網》為您精選一週國內外大事，關注焦點包括：普發2萬行政院不副署、雲林花蓮啟動驗票、田曉雯亞帕運藥檢未過獎牌沒收、2027報稅新制出爐、黃仁勳出席聽證會、「股神」巴菲特過世。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303983%2Fconversions%2FlMNPLb7IE40ZzkSEVjaOwc0OwvdUozv2GpPoUUms-cover_lg.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303990%2Fconversions%2F01M95962K2J95DC43E4S4YHDWY-webp.webp&q=75)
+
+政院宣布2027年普發現金1萬後，國民黨提案的普喊話2026年先發2萬特別，相關條例於11月20日三讀通過後，行政院長卓榮泰12月4日赴立院備質詢時明確表示，將不會副署該條例法案，是任內第11度不副署立院三讀法案。
+
+立院通過2027年普發2萬元，藍綠白怎麼說？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303991%2Fconversions%2F01M959635AFQKF3DNSMYV2S58F-webp.webp&q=75)
+
+2026年九合一大選結束， 花蓮縣長 與 雲林縣長勝負差距均不到400票， 2縣市均已啟動驗票程序。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303992%2Fconversions%2F01M959639R5HDF6XMTKZEKBXGF-webp.webp&q=75)
+
+亞洲帕拉林匹克委員會1日宣布，在2026年名古屋亞帕運拿下1金1銀的台灣桌球好手田曉雯，因藥檢未過關，因此取消其亞帕運、2面獎牌也全數追回。田曉雯教練對此回應，是在不知情下誤服含禁藥成分的營養品。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303993%2Fconversions%2F01M95963E253EP8KZ0V49N8S31-webp.webp&q=75)
+
+財政部公布2027年5月報稅新制，除每人基本生活費調高至22萬元外，包含綜所稅免稅額及扣除額，以及遺贈稅免稅額等均同步調高。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303994%2Fconversions%2F01M95963J90TC91BGPK5M1YA8D-webp.webp&q=75)
+
+輝達執行長黃仁勳因婚外情捲入國安危機，他4日出席美國參議院聽證會時坦言，自己確實認為有搭載輝達晶片的電腦流入中國，同時也回應更多與黃樂婚外情細節。
+
+黃仁勳對輝達晶片是否外流中國的說法，與先前有何不同？
+
+黃仁勳如何回應提供敏感資訊給黃樂的質疑？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303995%2Fconversions%2F01M95963PDDHMS8REPF1VNS2TA-webp.webp&q=75)
+
+美國傳奇投資人「股神」巴菲特1日辭世，享耆壽96歲。波克夏海瑟威現任執行長阿貝爾表示，歷史將銘記這位史上最偉大投資人。
+
+> 原文出處：[一週大事／普發2萬元政院不副署 黃仁勳出席聽證會2026.11.30-12.06） ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838823)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
 ## 高雄本土登革熱累計27例 防疫員執勤遭叮咬感染 ｜ 公視新聞 PNN
 
 *2026-12-06*
@@ -1187,17 +1229,3 @@ Người phụ nữ họ Chu (77 tuổi) trong chiếc áo phao màu hồng đà
 Kết quả điều tra hé lộ những tình tiết rúng động về cái chết của một nữ cán bộ nòng cốt ngoài 50 tuổi của hiệp hội này. Lúc sinh thời, nạn nhân từng bị cạo trọc đầu, trùm bao bố đánh đập và bị nhốt vào chuồng ngỗng trong điều kiện thời tiết giá rét, dẫn đến tử vong vì không chịu nổi sự hành hạ. Trong số những người trực tiếp ra tay có cả người thân của nạn nhân vốn cũng là tín đồ; nhóm này không chỉ bị tình nghi thực hiện hành vi hành hạ theo chỉ thị, mà còn đưa thi thể nạn nhân về nhà để dựng hiện trường giả là chết tự nhiên. Hiện đã triệu tập 19 người lấy lời khai, nghi phạm chính họ Chu bị tạm giam cấm tiếp xúc; vụ án đang được điều tra theo hướng tội danh bắt giữ người trái pháp luật gây chết người và lừa đảo chiếm đoạt tài sản.
 
 > 原文出處：[Giáo chủ một tổ chức tôn giáo bị cáo buộc bạo hành tín đồ tử vong ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838657)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## Bi kịch chăm sóc dài hạn, 2 mẹ con chết trong nhà đã nhiều ngày ｜ 公視新聞 PNN
-
-*2026-12-04*
-
-Tại Đài Trung vừa phát hiện vụ việc người mẹ già 67 tuổi và người con trai 41 tuổi bị chết trong nhà đã nhiều ngày. Theo phán đoán sơ bộ của cơ quan cảnh sát, thời gian tử vong của người con sớm hơn, và có để lại thư tuyệt mệnh, còn người mẹ nằm liệt giường lâu ngày có khả năng vì không có người chăm sóc nên cũng đã qua đời sau đó.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303872%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Một vụ án khiến hai mẹ con tử vong tại khu dân cư ở Đài Trung vừa được phát hiện. Do căn hộ bốc mùi bất thường, đồng thời suốt gần một tuần không thấy hai mẹ con ra ngoài, nhân viên quản lý đã phối hợp với cảnh sát và trưởng khu phố phá cửa kiểm tra, phát hiện cả hai đã tử vong, trong khi cửa ra vào và cửa sổ đều đóng kín, bước đầu loại trừ khả năng có người bên ngoài đột nhập. Dựa trên tình trạng thi thể, người con trai 41 tuổi được xác định đã tử vong trước đó khá lâu, bên cạnh có thư tuyệt mệnh. Người mẹ 67 tuổi vốn nằm liệt giường, không loại trừ khả năng tử vong do thiếu người chăm sóc. Cảnh sát đã đề nghị Sở Kiểm sát Đài Trung tiến hành khám nghiệm tử thi để làm rõ nguyên nhân vụ việc.
-
-> 原文出處：[Bi kịch chăm sóc dài hạn, 2 mẹ con chết trong nhà đã nhiều ngày ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838656)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
