@@ -869,29 +869,3 @@
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
 > 原文出處：[美众院情委会主席：黄仁勋10日将出席闭门听证会](https://www.swissinfo.ch/chi/%e7%be%8e%e4%bc%97%e9%99%a2%e6%83%85%e5%a7%94%e4%bc%9a%e4%b8%bb%e5%b8%ad%ef%bc%9a%e9%bb%84%e4%bb%81%e5%8b%8b10%e6%97%a5%e5%b0%86%e5%87%ba%e5%b8%ad%e9%97%ad%e9%97%a8%e5%90%ac%e8%af%81%e4%bc%9a/92490199)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 川普前国安顾问波顿遭判6个月徒刑　川普称罪有应得
-
-*2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92489812.jpg%3Fver%3Dada066a6&q=75)
-
-（法新社美国格林贝4日电）    曾在美国总统川普第一任期担任国家安全顾问、后来成为川普批评者的波顿因不当处理机密资讯，今天遭判处6个月有期徒刑。川普对判决表示欢迎，还发文痛批波顿是「彻头彻尾的卑鄙小人」，并称他没有好好为美国服务，应当承担后果。
-
-美国有线电视新闻网（CNN）及其他媒体指出，检方原本要求对78岁的波顿（John Bolton）判处5年徒刑，波顿的辩护律师则向法官西奥多．庄（Theodore Chuang）请求判处缓刑。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-川普在自家社群媒体平台「真实社群」（Truth Social）发文指出：「约翰?波顿是个彻头彻尾的卑鄙小人，因为多项不当行为，已被判处6个月有期徒刑，并被要求支付225万美元罚款，此外还将被剥夺所有退休福利。」
-
-川普说：「他没有好好为我们的国家服务，而当你没有尽到职责时，就应该承受这样的结果。」（编译：徐睿承）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[川普前国安顾问波顿遭判6个月徒刑　川普称罪有应得](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e5%89%8d%e5%9b%bd%e5%ae%89%e9%a1%be%e9%97%ae%e6%b3%a2%e9%a1%bf%e9%81%ad%e5%88%a46%e4%b8%aa%e6%9c%88%e5%be%92%e5%88%91%e3%80%80%e5%b7%9d%e6%99%ae%e7%a7%b0%e7%bd%aa%e6%9c%89%e5%ba%94%e5%be%97/92489825)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

@@ -1,3 +1,53 @@
+## From zero koalas to a thriving population
+
+*2026-12-06｜Ellen-Maree Elliot*
+
+In an environment of "negative news" about koalas, a team of researchers quietly manages a small miracle, re-establishing the marsupials in capital city bushland they abandoned decades ago.
+
+> 原文出處：[From zero koalas to a thriving population](https://www.abc.net.au/news/2026-12-07/koala-resurgence-in-brisbane-bushland/107461098)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## No credit, no power: The families losing electricity in 40-degree heat
+
+*2026-12-06｜James Elton*
+
+Many residents required to prepay for their electricity are struggling to keep their air conditioners on as temperatures rise, and advocates want a "do-not-disconnect" policy on 40 degree days.
+
+> 原文出處：[No credit, no power: The families losing electricity in 40-degree heat](https://www.abc.net.au/news/2026-12-07/nt-remote-residents-prepaid-power-disconnections-40-degree-ban/107459322)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Programs helping boys young as 12 at risk of becoming DV offenders
+
+*2026-12-06｜Jordan Bissell*
+
+Domestic violence services say they're seeing an "exponential" increase in demand, both from victims and offenders seeking support.
+
+> 原文出處：[Programs helping boys young as 12 at risk of becoming DV offenders](https://www.abc.net.au/news/2026-12-07/qld-domestic-violence-programs-young-offenders/107452820)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## The Sydney students who attend school with private guards
+
+*2026-12-06｜Victoria Pengilley*
+
+Moriah College students in Sydney's east are accompanied by security when they play sport. It should not be normal, but its principal says it is necessary.
+
+> 原文出處：[The Sydney students who attend school with private guards](https://www.abc.net.au/news/2026-12-07/moriah-college-sydney-on-school-security-after-bondi-shooting/107420450)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Regional patients forced to rely on urgent care clinics amid GP shortage
+
+*2026-12-06｜Violette Storm*
+
+Medicare Urgent Care Clinics were never designed for ongoing care, but in a GP shortage, regional patients say they have nowhere else to go.
+
+> 原文出處：[Regional patients forced to rely on urgent care clinics amid GP shortage](https://www.abc.net.au/news/2026-12-07/regional-gp-shortage-leads-patients-to-urgent-care/107451502)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Abandoned jetski sparks search for man on Queensland lake
 
 *2026-12-06｜Owen Jacques*
@@ -58,13 +108,13 @@ The death of a baby in a homeless camp at Wagga Wagga sparked an urgent governme
 
 
 ---
-## Breaking: Returned traveller from Congo tested for Ebola in NSW
+## Returned traveller from Congo tested for Ebola in NSW
 
 *2026-12-06*
 
-A person has been tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo (DRC) which is in the midst of an outbreak.
+A person is being tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo, with the state's chief health officer describing the risk to the public as negligible.
 
-> 原文出處：[Breaking: Returned traveller from Congo tested for Ebola in NSW](https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Returned traveller from Congo tested for Ebola in NSW](https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -88,13 +138,13 @@ Lani Pallister makes swimming history, adding the 200m freestyle title to the 40
 
 
 ---
-## Breaking: Eisenkot says he can form new Israeli government
+## Eisenkot says he can form new Israeli government
 
 *2026-12-06｜Matthew Doran*
 
 Benjamin Netanyahu's main rival for the Israeli prime ministership, Gadi Eisenkot, declares that he has succeeded in forming a new government.
 
-> 原文出處：[Breaking: Eisenkot says he can form new Israeli government](https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Eisenkot says he can form new Israeli government](https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -168,13 +218,13 @@ Only an estimated 50 Javan rhinos remain in the world, all living in a single na
 
 
 ---
-## The 'sick, anxious' feeling of losing a lifetime of superannuation
+## About 600 investors who switched into self-managed super funds may lose it
 
 *2026-12-06｜Nassim Khadem*
 
 About 600 Australian retail investors who lost $160 million in the collapse of the Australian Fiduciaries fund are fighting to recover their money.
 
-> 原文出處：[The 'sick, anxious' feeling of losing a lifetime of superannuation](https://www.abc.net.au/news/2026-12-07/600-australians-lost-super-after-australian-fiduciaries-collapse/107457524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[About 600 investors who switched into self-managed super funds may lose it](https://www.abc.net.au/news/2026-12-07/600-australians-lost-super-after-australian-fiduciaries-collapse/107457524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -195,53 +245,3 @@ Between rate hikes, inflation and rising unemployment, it can be hard to avoid t
 The ABC wants to speak to people who have lost their job or are trying to find a job.
 
 > 原文出處：[What's it like to be unemployed right now?](https://www.abc.net.au/news/2026-12-07/unemployment-call-out/107452976)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## With Treaty on the line, two artists explore an uncomfortable history
-
-*2026-12-06｜Katherine Smyrk*
-
-A First Nations artist and her friend who descends from generations of settler colonialists bring their unique art practices together in an unflinching and remarkable look at Australia's frontier history.
-
-> 原文出處：[With Treaty on the line, two artists explore an uncomfortable history](https://www.abc.net.au/news/2026-12-07/arts-uncomfortable-truth-exhibition-maree-clarke-megan-evans/107445736)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Test your buzzers, it's time for the history quiz
-
-*2026-12-06*
-
-This week we will grill you on James Bond characters, 80s films and Aussie cricketers.
-
-> 原文出處：[Test your buzzers, it's time for the history quiz](https://www.abc.net.au/news/2026-12-07/this-week-in-history-quiz-december-7/107462876)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Do we really need to drink two litres of water a day?
-
-*2026-12-06*
-
-We've all heard the advice to drink two litres of water a day to stay properly hydrated. But how much do you really need?
-
-> 原文出處：[Do we really need to drink two litres of water a day?](https://www.abc.net.au/news/2026-12-07/do-we-really-need-to-drink-two-litres-of-water-a-day/107457720)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Victorian Labor secretly deferred promised mental health funding
-
-*2026-12-06｜Jesse Thompson*
-
-Internal documents reveal a decision to defer promised funding for mental health support was hidden in the 2024 Victorian budget.
-
-> 原文出處：[Victorian Labor secretly deferred promised mental health funding](https://www.abc.net.au/news/2026-12-07/victorian-mental-health-housing-support-funding-deferred/107463970)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Labor feared One Nation, but the bigger worry is on its left
-
-*2026-12-06｜Patricia Karvelas*
-
-The results of the Victorian election have suddenly shown Labor hardheads that polarisation is coming for them.
-
-> 原文出處：[Labor feared One Nation, but the bigger worry is on its left](https://www.abc.net.au/news/2026-12-07/greens-election-result-labor-threat-from-left/107467814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
