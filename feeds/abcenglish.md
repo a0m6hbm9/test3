@@ -68,7 +68,7 @@ Michael Polyakov was last seen at a remote rest area on the Great Northern Highw
 ---
 ## Christmas tradition to close for SA brewery site redevelopment work
 
-*2026-12-06*
+*2026-12-06｜Daniel Keane*
 
 A popular Christmas attraction in Adelaide's inner west will close as works are carried out as part of a major housing development.
 
