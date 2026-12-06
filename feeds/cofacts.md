@@ -1,3 +1,13 @@
+## https://news.tvbs.com.tw/life/4061548?utm_source=LineNewsPush&utm_medium=push&sc…
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+https://news.tvbs.com.tw/life/4061548?utm_source=LineNewsPush&utm_medium=push&sci=Uffb8fad06d4406ba64f78c26b2974d17&soi=jAvVuvtTHX
+
+> 原文出處：[https://news.tvbs.com.tw/life/4061548?utm_source=LineNewsPush&utm_medium=push&sc…](https://cofacts.tw/article/1itd99yxduzgp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://share.google/ENw2tSMAgJXPWHdXX
 
 *2026-12-06｜Cofacts 真的假的（社群查核資料）*
@@ -2881,13 +2891,3 @@ https://youtu.be/Qznc4_NJZ5Q?si=BoD6UAbErnRlaA6u
 不得不说，这个非洲小男孩也太厉害了。家里条件不好，父母根本买不起玩具，他就自己动手拿竹条编织各种玩具。他先是用竹子搭出汽车骨架，再用细竹条一点点绕编出整车轮廓，连车座椅、车内内饰都做到1:1还原，短短一天时间，硬是徒手编出一辆竹编版兰博基尼，村里小伙伴看了全都羡慕不已。这小孩哥之所以这么牛，主要还是他外公传下来的手艺。而这个白发苍苍满脸胡须的老人，就是小孩哥的外公，他拿着椰叶先精心编出猴子的五官和头部轮廓，再顺着身形一点点编出身体和四肢，纹路编的整整齐齐，神态特别灵动，紧接着又巧手编织出专属的金箍棒，细节拿捏的十分到位，最后在编好飘逸的披风，搭配上一个栩栩如生的手工齐天大圣，就完整成型了。不光如此，他的外婆也是一位竹编高手，手艺同样精湛了得，一家人代代传承竹编老手艺，心灵手巧让人佩服，这种纯天然的传统手艺实在是太让人惊叹了。
 
 > 原文出處：[不得不说，这个非洲小男孩也太厉害了。家里条件不好，父母根本买不起玩具，他就自己动手拿竹条编织各种玩具。他先是用竹子搭出汽车骨架，再用细竹条一点点绕编出整车轮廓，…](https://cofacts.tw/article/jDmmRKIBEY7yIwhpU1NT)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/18bscyggnc/
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/18bscyggnc/
-
-> 原文出處：[https://www.facebook.com/share/v/18bscyggnc/](https://cofacts.tw/article/3t9ydx5deyfjx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

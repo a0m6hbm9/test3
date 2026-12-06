@@ -88,13 +88,13 @@ Adama Barrow narrowly beats his main rival and former vice-president Ousainu Dar
 
 
 ---
-## Body of missing child found in water, say police
+## Body of missing child found in pond, say police
 
 *2026-12-06*
 
 The child's death is being treated as unexplained but not suspicious, says Surrey Police.
 
-> 原文出處：[Body of missing child found in water, say police](https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Body of missing child found in pond, say police](https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

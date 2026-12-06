@@ -820,6 +820,36 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
+## 全澳多地本周末将持续出现高温天气
+
+*2026-12-04*
+
+澳大利亚多地遭遇酷热天气，本周末高温仍将持续，短期内难见明显缓解。
+
+![Bathers take refuge at Surfers Paradise beach on the Gold Coast during hotter than average conditions in South East Queensland, Monday, December 5, 2005.The state government today issued a heatwave alert for the greater Brisbane area predicted temperature](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fc323fca%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F704x396%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fdrupal%252Fyourlanguage%252Fpublic%252Fqueensland.jpg%26imwidth%3D1280&q=75)
+
+Published 5 December 2026 10:00 am
+
+悉尼受到的影响尤其严重。悉尼机场和悉尼西部 部分地区的气温接近42摄氏度。气象专家说，这是一场初夏热浪。
+
+随着气温攀升，悉尼市议会 公布了一处临时避暑点，为无家可归者提供纳凉场所。悉尼西部的 帕拉马塔 市议会表示，将向有需要的居民发放300份防暑用品包，里面有风扇和冰袋。
+
+澳大利亚气象局的斯卡利（Sarah Scully）说，天气即将出现变化，但一些地区还要再等几天才能降温。
+
+“预计内陆地区，尤其是西部郊区，气温仍将维持在较高水平。最高气温会稍微低一些，但仍在35摄氏度左右。到周日，气温又会回升至接近40摄氏度。直到周一，一股较强冷锋抵达后，才有望将这股笼罩悉尼地区的酷热空气团彻底带走。”
+
+欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话播客，在 YouTube , X , Instagram ， 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+> 原文出處：[全澳多地本周末将持续出现高温天气](https://www.sbs.com.au/language/chinese/zh-hans/article/heat-wave-to-persist-across-many-parts-of-australia-this-weekend/73qrnvnv1)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 維州新政府公布內閣名單 再有華裔議員任廳長
 
 *2026-12-03*
@@ -887,33 +917,3 @@ Skip to article content
 Share this with family and friends
 
 > 原文出處：[我們的團隊 - Meet the Cantonese team](https://www.sbs.com.au/language/chinese/zh-hant/article/meet-the-cantonese-team/zyzswxw37)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 全澳多地本周末将持续出现高温天气
-
-*2026-12-04*
-
-澳大利亚多地遭遇酷热天气，本周末高温仍将持续，短期内难见明显缓解。
-
-![Bathers take refuge at Surfers Paradise beach on the Gold Coast during hotter than average conditions in South East Queensland, Monday, December 5, 2005.The state government today issued a heatwave alert for the greater Brisbane area predicted temperature](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fc323fca%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F704x396%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fdrupal%252Fyourlanguage%252Fpublic%252Fqueensland.jpg%26imwidth%3D1280&q=75)
-
-Published 5 December 2026 10:00 am
-
-悉尼受到的影响尤其严重。悉尼机场和悉尼西部 部分地区的气温接近42摄氏度。气象专家说，这是一场初夏热浪。
-
-随着气温攀升，悉尼市议会 公布了一处临时避暑点，为无家可归者提供纳凉场所。悉尼西部的 帕拉马塔 市议会表示，将向有需要的居民发放300份防暑用品包，里面有风扇和冰袋。
-
-澳大利亚气象局的斯卡利（Sarah Scully）说，天气即将出现变化，但一些地区还要再等几天才能降温。
-
-“预计内陆地区，尤其是西部郊区，气温仍将维持在较高水平。最高气温会稍微低一些，但仍在35摄氏度左右。到周日，气温又会回升至接近40摄氏度。直到周一，一股较强冷锋抵达后，才有望将这股笼罩悉尼地区的酷热空气团彻底带走。”
-
-欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话播客，在 YouTube , X , Instagram ， 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-> 原文出處：[全澳多地本周末将持续出现高温天气](https://www.sbs.com.au/language/chinese/zh-hans/article/heat-wave-to-persist-across-many-parts-of-australia-this-weekend/73qrnvnv1)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

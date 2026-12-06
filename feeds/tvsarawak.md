@@ -244,36 +244,6 @@ Hamzah menyifatkan peluang berkenaan sebagai sebahagian daripada pengiktirafan t
 
 
 ---
-## 罗克强：教育成就青年未来 人才推动砂发展 - TVS
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-06T074354.774.png&q=75)
-
-（古晋6日讯）教育应成为青年群体的首要关注，以塑造更美好的未来，同时为砂拉越的发展与进步作出贡献。
-
-砂盟峇都吉当区候选人拿督罗克强表示，教育是改变个人命运的重要基础，也是提升家庭及社会生活水平的关键。
-
-他说，年轻一代应善用现有的教育资源与机会，通过知识拓展发展空间，创造更美好的生活。
-
-“对我而言，教育是最重要的。砂总理拿督巴丁宜丹斯里阿邦佐哈里为砂子民提供免费教育，以鼓励更多青年继续深造。”
-
-“通过教育，我们不仅能够改变自己和家人的生活，更能进一步推动砂拉越的发展。”
-
-他于周六在古晋出席峇都吉当选区青年动员活动，并在致词时如是表示。
-
-与此同时，峇都吉当选区的基础设施发展持续受到重视。自2016年以来，巴雅美比（Paya Mebi）地区累计获得380万令吉拨款，用于落实各项发展项目。
-
-罗克强表示，有关拨款是通过乡区转型计划（RTP）发放，旨在满足当地居民的实际需求，尤其是完善基本设施、改善生活环境及提升居民的生活品质。
-
-他指出，巴雅美比第2A巷的排水沟工程已顺利竣工，有助于改善当地排水系统，解决周边住家的水患问题。
-
-“单单在巴雅美比地区，我就已通过乡区转型计划拨出380万令吉。近期竣工的第2A巷排水沟不仅美观，更重要的是能够有效疏导来自后方山丘的水流。”
-
-> 原文出處：[罗克强：教育成就青年未来 人才推动砂发展 - TVS](https://www.tvsarawak.my/2026/12/06/%e7%bd%97%e5%85%8b%e5%bc%ba%ef%bc%9a%e6%95%99%e8%82%b2%e6%88%90%e5%b0%b1%e9%9d%92%e5%b9%b4%e6%9c%aa%e6%9d%a5-%e4%ba%ba%e6%89%8d%e6%8e%a8%e5%8a%a8%e7%a0%82%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Pelan induk Matu disemak semula susulan perubahan pembangunan - Awang Tengah - TVS
 
 *2026-12-06*
@@ -305,3 +275,33 @@ Sehubungan itu, kerajaan Sarawak memperkenalkan inisiatif baharu pengukuran tana
 Katanya, pendekatan berasaskan permohonan itu penting bagi mengelakkan salah faham dalam kalangan masyarakat, khususnya dakwaan bahawa kerajaan cuba mengambil alih tanah milik penduduk. -TVS
 
 > 原文出處：[Pelan induk Matu disemak semula susulan perubahan pembangunan - Awang Tengah - TVS](https://www.tvsarawak.my/2026/12/06/pelan-induk-matu-disemak-semula-susulan-perubahan-pembangunan-awang-tengah/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 罗克强：教育成就青年未来 人才推动砂发展 - TVS
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-06T074354.774.png&q=75)
+
+（古晋6日讯）教育应成为青年群体的首要关注，以塑造更美好的未来，同时为砂拉越的发展与进步作出贡献。
+
+砂盟峇都吉当区候选人拿督罗克强表示，教育是改变个人命运的重要基础，也是提升家庭及社会生活水平的关键。
+
+他说，年轻一代应善用现有的教育资源与机会，通过知识拓展发展空间，创造更美好的生活。
+
+“对我而言，教育是最重要的。砂总理拿督巴丁宜丹斯里阿邦佐哈里为砂子民提供免费教育，以鼓励更多青年继续深造。”
+
+“通过教育，我们不仅能够改变自己和家人的生活，更能进一步推动砂拉越的发展。”
+
+他于周六在古晋出席峇都吉当选区青年动员活动，并在致词时如是表示。
+
+与此同时，峇都吉当选区的基础设施发展持续受到重视。自2016年以来，巴雅美比（Paya Mebi）地区累计获得380万令吉拨款，用于落实各项发展项目。
+
+罗克强表示，有关拨款是通过乡区转型计划（RTP）发放，旨在满足当地居民的实际需求，尤其是完善基本设施、改善生活环境及提升居民的生活品质。
+
+他指出，巴雅美比第2A巷的排水沟工程已顺利竣工，有助于改善当地排水系统，解决周边住家的水患问题。
+
+“单单在巴雅美比地区，我就已通过乡区转型计划拨出380万令吉。近期竣工的第2A巷排水沟不仅美观，更重要的是能够有效疏导来自后方山丘的水流。”
+
+> 原文出處：[罗克强：教育成就青年未来 人才推动砂发展 - TVS](https://www.tvsarawak.my/2026/12/06/%e7%bd%97%e5%85%8b%e5%bc%ba%ef%bc%9a%e6%95%99%e8%82%b2%e6%88%90%e5%b0%b1%e9%9d%92%e5%b9%b4%e6%9c%aa%e6%9d%a5-%e4%ba%ba%e6%89%8d%e6%8e%a8%e5%8a%a8%e7%a0%82%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
