@@ -1,3 +1,13 @@
+## https://share.google/ENw2tSMAgJXPWHdXX
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+https://share.google/ENw2tSMAgJXPWHdXX
+
+> 原文出處：[https://share.google/ENw2tSMAgJXPWHdXX](https://cofacts.tw/article/ybrsoq4s3zt1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 如果家裡剛好有一些不穿的衣服、鞋子或其他物品想整理，可以先加入我們的社群裡面有回收登記資訊，想預約到府收件也能直接了解流程，先加入不代表一定要預約，當作多了解一…
 
 *2026-12-06｜Cofacts 真的假的（社群查核資料）*
@@ -2881,29 +2891,3 @@ https://youtu.be/Qznc4_NJZ5Q?si=BoD6UAbErnRlaA6u
 https://www.facebook.com/share/v/18bscyggnc/
 
 > 原文出處：[https://www.facebook.com/share/v/18bscyggnc/](https://cofacts.tw/article/3t9ydx5deyfjx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 各位親愛的家長大家好：
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-各位親愛的家長大家好：
-
-跟大家分享一個好消息！我們雲林國小合唱團受邀將於 2027 年 7 月前往日本東京參加國際合唱大賽！🎶
-
-為了幫孩子們籌措圓夢經費，學校申請了安麗希望工場慈善基金會「小夢想・大志氣」追夢計畫，目前已榮幸入圍全國決選前 10 名（第一名最高可獲得 150 萬元補助，其餘入圍隊伍約 30 萬元補助）！
-
-決選評分分為兩部分，其中網路人氣投票佔總成績 30%（另外 70% 為 12/8 校長簡報答詢）。目前正值衝刺關鍵期，誠摯邀請全校家長一起動動手指，幫雲林國小的孩子們用歌聲追夢、站上國際舞台！
-
-🗳️ 投票期間：即日起至 12 月 8 日（二）中午 12:00 止
-
-📱 投票小撇步：建議使用電腦或平板開啟連結投票。
-
-若使用手機投票，請先複製網址，再貼到 Chrome 瀏覽器開啟（直接從 LINE 點開容易遇到驗證失敗或畫面卡住）。
-
-👉 投票連結：https://amway.bhuntr.com/tw/dreammaker2026/vote/185643/185972/13206/374062/
-
-感謝各位家長的支持與分享，讓我們一起集氣把第一名留在雲林國小！🙌
-
-> 原文出處：[各位親愛的家長大家好：](https://cofacts.tw/article/2923zyr75x6sm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

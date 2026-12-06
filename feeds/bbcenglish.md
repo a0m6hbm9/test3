@@ -58,16 +58,6 @@ French hard-right leader Marine Le Pen is a one-time ally of the Italian preside
 
 
 ---
-## Democratic Senate leader Chuck Schumer will not seek re-election in 2028
-
-*2026-12-06*
-
-Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.
-
-> 原文出處：[Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## New Yorkers march to honour immigrant chef killed in subway attack
 
 *2026-12-06*
@@ -78,13 +68,13 @@ Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train ho
 
 
 ---
-## Chicago Med star Marlyne Barrett dies aged 48
+## Body of missing child found in water, say police
 
 *2026-12-06*
 
-The TV actress, who also appeared in The Wire, died after a "brief illness", a representative told People magazine.
+The child's death is being treated as unexplained but not suspicious, says Surrey Police.
 
-> 原文出處：[Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Body of missing child found in water, say police](https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -95,6 +85,16 @@ The TV actress, who also appeared in The Wire, died after a "brief illness", a r
 Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.
 
 > 原文出處：[Dozens killed in attacks in Nigerian plateau, local group says](https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## £70m spend on scrapped rail project should be investigated, says ex-Welsh Secretary
+
+*2026-12-06*
+
+It was claimed GCRE would create 1,000 jobs - but the rail project failed to secure required funds.
+
+> 原文出處：[£70m spend on scrapped rail project should be investigated, says ex-Welsh Secretary](https://www.bbc.co.uk/news/articles/c3y0x9ely540o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,13 +188,23 @@ The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remo
 
 
 ---
-## Why 'housefishing' is making it harder for renters in New York to find a home
+## Democratic Senate leader Chuck Schumer will not seek re-election in 2028
 
 *2026-12-06*
 
-BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.
+Schumer, who first won election to public office in 1974,  said on Sunday that "this is where I pass the baton".
 
-> 原文出處：[Why 'housefishing' is making it harder for renters in New York to find a home](https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Chicago Med star Marlyne Barrett dies aged 48
+
+*2026-12-06*
+
+The TV actress, who also appeared in The Wire, died after a "brief illness", a representative told People magazine.
+
+> 原文出處：[Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -238,6 +248,16 @@ A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winn
 
 
 ---
+## Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings
+
+*2026-12-06*
+
+How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.
+
+> 原文出處：[Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings](https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Trump takes control of UK Championship final against Wu
 
 *2026-12-06*
@@ -255,3 +275,13 @@ Judd Trump produces a dominant display to establish a 6-2 lead over world champi
 Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.
 
 > 原文出處：[Emotional Verstappen passes Piastri for thrilling win](https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Watch: FA Cup second round highlights
+
+*2026-12-06*
+
+Jason Mohammad presents highlights from the second round of the FA Cup.
+
+> 原文出處：[Watch: FA Cup second round highlights](https://www.bbc.co.uk/iplayer/episode/m0035b8l?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

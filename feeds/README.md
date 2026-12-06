@@ -48,7 +48,7 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-06 17:36 UTC
+- 最新文章時間：2026-12-06 18:07 UTC
 - 訂閱：[XML](cofacts.xml)｜[MD](cofacts.md)
 
 ## 大城誌
@@ -192,7 +192,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-07 00:56 UTC
+- 最新文章時間：2026-12-07 02:02 UTC
 - 訂閱：[XML](cna.xml)｜[MD](cna.md)
 
 ## SBS 中文（澳洲特別廣播服務）
@@ -282,7 +282,7 @@
 - 授權條款：版權屬日本放送協會（NHK）及公眾
 - 轉載條件：NHK 條款對圖片／音訊／影片有特別限制，本轉載只含文字；須註明出處 NHK 並附原文連結。
 - 公帑資助聲明：NHK 由日本國民收視費（公共性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 23:11 UTC
+- 最新文章時間：2026-12-07 03:11 UTC
 - 訂閱：[XML](nhkenglish.xml)｜[MD](nhkenglish.md)
 
 ## Deutsche Welle English（德國之聲英文）
@@ -291,7 +291,7 @@
 - 授權條款：版權屬德國之聲（Deutsche Welle）及公眾
 - 轉載條件：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 16:28 UTC
+- 最新文章時間：2026-12-06 18:17 UTC
 - 訂閱：[XML](dwenglish.xml)｜[MD](dwenglish.md)
 
 ## BBC News English（英國廣播公司英文）
@@ -300,7 +300,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 17:18 UTC
+- 最新文章時間：2026-12-06 19:01 UTC
 - 訂閱：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)
 
 ## ABC News English（澳洲廣播公司英文）
@@ -309,7 +309,7 @@
 - 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 14:51 UTC
+- 最新文章時間：2026-12-06 18:38 UTC
 - 訂閱：[XML](abcenglish.xml)｜[MD](abcenglish.md)
 
 ## 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -453,7 +453,7 @@
 - 授權條款：版權屬烏茲別克國家通訊社（UzA）所有
 - 轉載條件：UzA 為烏茲別克官方國家通訊社；須註明出處 烏茲別克國家通訊社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：烏茲別克國家通訊社（UzA）由烏茲別克政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-04 19:52 UTC
+- 最新文章時間：2026-12-06 15:40 UTC
 - 訂閱：[XML](uza.xml)｜[MD](uza.md)
 
 ## 亞美尼亞通訊社中文 ARMENPRESS

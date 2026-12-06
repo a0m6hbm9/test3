@@ -18,7 +18,7 @@
 
 ![2025年12月8日，德國外長瓦德富爾訪華](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75072365_605.jpg&q=75)
 
-貝塔斯曼基金會（Bertelsmann Stiftung）資深中國問題專家、德國聯邦議院安全相關對華經濟關係專家委員會聯合主席容愷樺（Cora Jungbluth）對德國之聲表示，就整個歐盟而言，中歐貿易關係正處於關鍵節點。
+貝塔斯曼基金會（Bertelsmann Stiftung）資深中國問題專家容愷樺（Cora Jungbluth）對德國之聲表示，就整個歐盟而言，中歐貿易關係正處於關鍵節點。
 
 她指出，中歐貿易逆差居高不下，中國的補貼和產能過剩給歐洲製造商帶來壓力，歐洲企業進入中國市場仍面臨各種壁壘。
 
