@@ -1,3 +1,13 @@
+## 'No doubt' Man City chairman knew of disguised funding, says new 958-page document
+
+*2026-12-06*
+
+A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.
+
+> 原文出處：['No doubt' Man City chairman knew of disguised funding, says new 958-page document](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Criticism grows of potential BBC funding proposal as licence fee decision looms
 
 *2026-12-06*
@@ -48,16 +58,6 @@ Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival
 
 
 ---
-## French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival
-
-*2026-12-06*
-
-French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.
-
-> 原文出處：[French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival](https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## New Yorkers march to honour immigrant chef killed in subway attack
 
 *2026-12-06*
@@ -68,6 +68,26 @@ Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train ho
 
 
 ---
+## French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival
+
+*2026-12-06*
+
+French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.
+
+> 原文出處：[French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival](https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Gambian president wins third term in tight election
+
+*2026-12-06*
+
+Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.
+
+> 原文出處：[Gambian president wins third term in tight election](https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Body of missing child found in water, say police
 
 *2026-12-06*
@@ -75,16 +95,6 @@ Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train ho
 The child's death is being treated as unexplained but not suspicious, says Surrey Police.
 
 > 原文出處：[Body of missing child found in water, say police](https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Dozens killed in attacks in Nigerian plateau, local group says
-
-*2026-12-06*
-
-Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.
-
-> 原文出處：[Dozens killed in attacks in Nigerian plateau, local group says](https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,23 +198,23 @@ The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remo
 
 
 ---
+## Dozens killed in attacks in Nigerian plateau, local group says
+
+*2026-12-06*
+
+Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.
+
+> 原文出處：[Dozens killed in attacks in Nigerian plateau, local group says](https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Democratic Senate leader Chuck Schumer will not seek re-election in 2028
 
 *2026-12-06*
 
-Schumer, who first won election to public office in 1974,  said on Sunday that "this is where I pass the baton".
+The incoming Senate majority leader, who first won office in 1974, says that "this is where I pass the baton".
 
 > 原文出處：[Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Chicago Med star Marlyne Barrett dies aged 48
-
-*2026-12-06*
-
-The TV actress, who also appeared in The Wire, died after a "brief illness", a representative told People magazine.
-
-> 原文出處：[Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -248,23 +258,23 @@ A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winn
 
 
 ---
-## Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings
+## The detail behind the deception in Man City 'sham' deals - over 958 pages
 
 *2026-12-06*
 
-How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.
+BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.
 
-> 原文出處：[Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings](https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The detail behind the deception in Man City 'sham' deals - over 958 pages](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Trump takes control of UK Championship final against Wu
+## Sweden or Serbia? England learn Euro 2028 qualifying opponents
 
 *2026-12-06*
 
-Judd Trump produces a dominant display to establish a 6-2 lead over world champion Wu Yize in the opening session of the UK Championship final in York.
+England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.
 
-> 原文出處：[Trump takes control of UK Championship final against Wu](https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Sweden or Serbia? England learn Euro 2028 qualifying opponents](https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -275,13 +285,3 @@ Judd Trump produces a dominant display to establish a 6-2 lead over world champi
 Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.
 
 > 原文出處：[Emotional Verstappen passes Piastri for thrilling win](https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: FA Cup second round highlights
-
-*2026-12-06*
-
-Jason Mohammad presents highlights from the second round of the FA Cup.
-
-> 原文出處：[Watch: FA Cup second round highlights](https://www.bbc.co.uk/iplayer/episode/m0035b8l?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

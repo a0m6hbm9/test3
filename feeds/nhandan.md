@@ -284,6 +284,22 @@
 
 
 ---
+## 越南已建成10个AI数据中心
+
+*2026-12-04*
+
+目前，越南全国共有42个数据中心，设计总容量约为373兆瓦。这些数据中心全部由越南企业拥有。值得关注的是，越南已建成10个AI数据中心，隶属于Viettel、VNPT以及公安部国家数据中心等大型机构。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGdW37Y8UJ8rkdHgans--XX8J-EiPuD2kk4_qeYTS7rkw%2Faisua.jpg.webp&q=75)
+
+2026年12月06日星期日 11:27
+
+越共中央政治局颁布的关于推进国家科技、创新和数字化转型突破性发展的第57-NQ/TW号决议实施近两年来，提高科技投资效益，将科研与实际需求相结合并增强科研成果商业化能力的要求日益迫切。各地方正通过创新科技任务遴选方式，规划战略技术研究和应用空间，将这一发展方向具体化。
+
+> 原文出處：[越南已建成10个AI数据中心](https://cn.nhandan.vn/article-post163768.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ## 越南政府总理黎明兴出席三大国家数据平台启动仪式【组图】
 
 *2026-12-05*
@@ -313,22 +329,6 @@
 12月1日晚，白俄罗斯共和国总统亚历山大·卢卡申科抵达河内，开始应越共中央总书记、国家主席苏林邀请，于12月1日至3日对越南进行正式访问。
 
 > 原文出處：[越共中央政治局、中央书记处与芹苴市委常委会举行工作会议【组图】](https://cn.nhandan.vn/article-post163803.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南已建成10个AI数据中心
-
-*2026-12-04*
-
-目前，越南全国共有42个数据中心，设计总容量约为373兆瓦。这些数据中心全部由越南企业拥有。值得关注的是，越南已建成10个AI数据中心，隶属于Viettel、VNPT以及公安部国家数据中心等大型机构。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGdW37Y8UJ8rkdHgans--XX8J-EiPuD2kk4_qeYTS7rkw%2Faisua.jpg.webp&q=75)
-
-2026年12月06日星期日 11:27
-
-越共中央政治局颁布的关于推进国家科技、创新和数字化转型突破性发展的第57-NQ/TW号决议实施近两年来，提高科技投资效益，将科研与实际需求相结合并增强科研成果商业化能力的要求日益迫切。各地方正通过创新科技任务遴选方式，规划战略技术研究和应用空间，将这一发展方向具体化。
-
-> 原文出處：[越南已建成10个AI数据中心](https://cn.nhandan.vn/article-post163768.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -410,9 +410,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqgNRA2vsbDe1_DYRk6EgpzULN-6HCp6H4RnLfJPxUT7WZ43RC_X2qp5hbNJ7SKHPJH8Jxd4XoRWxH3inKfSi_z%2F2aoborh8iz18g9xqrsbopmdwphzwsagq1iihl41a.jpg.webp&q=75)
 
-2026年12月03日星期四 15:18
+2026年12月06日星期日 19:22
 
-为满足2026—2030年持续增长的用电需求，河内市正大力推动屋顶太阳能发电，鼓励居民和企业自发自用，以增加本地电力供应、缓解电网压力、保障能源安全。
+越南国家主席向冲入铁轨救人的男子授予勇敢勋章
+
+12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
 
 > 原文出處：[胡志明市黎氏莲公园已发现并收迁1203具烈士遗骸](https://cn.nhandan.vn/article-post163812.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -426,11 +428,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqC5zByvsps7lE_o7kOhjKpuNssbd_GVJv9bIvMsb02U5VOuP9hYbSH0o4bC78B1mnhv2nmimv8ooXIobQt8klDSyzpu4U_1SGrIe6odjy_3nInDonFZUFkaWZ_J1VM48fwn4SI-4PaSTj-p5hNLuuT%2Fttxvn-viet-nam-hoan-thanh-xuat-sac-vai-tro-chu-tich-hoi-dong-ke-hoach-colombo-nam.jpg.webp&q=75)
 
-2026年12月06日星期日 19:21
+2026年12月03日星期四 15:20
 
-乌拉圭媒体重点报道越乌关系提升为全面伙伴关系的重要里程碑
+越南与匈牙利加强企业对接，拓展经贸投资合作
 
-乌拉圭媒体大篇幅报道越南国家副主席武氏映春对乌拉圭进行的正式访问，强调此访在推动两国友好合作方面取得的重要成果，尤其是双边关系提升为全面伙伴关系这一重要事件。
+近日，越南驻匈牙利大使馆与匈牙利豪伊杜-比豪尔州工商会、匈牙利-越南企业理事会在德布勒森市联合举办越南-匈牙利贸易与投资促进研讨会。
 
 > 原文出處：[越南出色完成2026年科伦坡计划理事会轮值主席国职责](https://cn.nhandan.vn/article-post163809.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -558,9 +560,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月03日星期四 12:18
+2026年12月06日星期日 19:22
 
-据越通社驻俄罗斯记者报道，12月2日，越南与俄罗斯联邦教育、科学与技术合作委员会第七次会议在俄罗斯圣彼得堡叶卡捷琳娜二世矿业大学举行。会议由越南科学与技术部副部长黎春定和俄罗斯科学与高等教育部副部长康斯坦丁·莫吉列夫斯基共同主持，双方有关部门、高校及科研机构代表出席。
+越南国家主席向冲入铁轨救人的男子授予勇敢勋章
+
+12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -574,11 +578,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75)
 
-2026年12月06日星期日 19:22
+2026年12月03日星期四 15:18
 
-越南国家主席向冲入铁轨救人的男子授予勇敢勋章
-
-12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
+为满足2026—2030年持续增长的用电需求，河内市正大力推动屋顶太阳能发电，鼓励居民和企业自发自用，以增加本地电力供应、缓解电网压力、保障能源安全。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -652,11 +654,15 @@
 
 *2026-11-17*
 
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH06o48YBrptvJdgyX5GzpfuHPbjSd4WyWrkXxK7GA3Yw%2Fvideoframe-1201.png.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -670,9 +676,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGrIWCR_0GCtoyzxT9_vGt3jpkHBZ4u9oDwd38aizhwgA%2Fvideoframe-11453.png.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -686,9 +694,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年05月11日星期一 13:10
+2026年11月17日星期二 22:30
 
-据越南财政部统计局数据，2026年4月，越南工业生产指数环比增长3%，同比增长近10%。累计今年前四个月，工业全行业增长9.2%，显示出生产领域的稳步复苏与扩张态势。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -702,9 +710,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGyC5o4UuGcPDP1mJgGffPb45v8mTRNo4kf2WHw_Z0t-Q%2Fvideoframe-48606.png.webp&q=75)
 
-2026年12月06日星期日 16:43
+2026年11月09日星期一 18:09
 
-胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
+捷克民众在2026—2027年圣诞节和新年假期期间前往远途目的地旅游的需求持续增长，其中，越南、泰国和桑给巴尔日益受到关注。值得注意的是，前往河内的航班受到的关注度同比增长47%。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -852,13 +860,15 @@
 
 *2026-11-28*
 
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w%2Fu17.png.webp&q=75)
 
-2026年11月28日星期六 18:35
+2026年10月18日星期日 20:48
 
-2026年U17男足世界杯：越南U17男足队赛后回国【组图】
+1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1054,11 +1064,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTprXPGEGVVqQE2GjCP42YgjnJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75)
 
-2026年11月23日星期一 16:33
+2026年11月25日星期三 10:00
 
-每年13天法定节假日全额带薪休假【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-越南国会日前表决通过了《〈劳动法〉若干条款修改补充法》。据此，自2027年起，劳动者每年的带薪法定节假日总天数将由11天增至13天。
+2026年11月25日上午，越南国家银行所公布的越盾对美元的中心汇率为25679。
 
 > 原文出處：[12月4日越南证券市场数据一览 【图表新闻】](https://cn.nhandan.vn/article-post163777.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1104,11 +1114,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0-Xf3PQa3wvSspn3RknvYq%2F01.jpg.webp&q=75)
 
-2026年12月03日星期四 15:22
+2026年12月06日星期日 19:22
 
-第四届奥越科技论坛在维也纳举行 聚焦新兴纳米量子技术生态系统
+越南国家主席向冲入铁轨救人的男子授予勇敢勋章
 
-越南驻奥地利大使馆与越南科学技术翰林院、FPT公司、奥地利联邦经济商会、维也纳工业大学和奥地利技术研究院在首都维也纳联合举办题为“新兴纳米量子技术生态系统：对奥地利和越南的科学与经济影响”的第四届奥越科技论坛。
+12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
 
 > 原文出處：[宣光省加强保障游客交通安全](https://cn.nhandan.vn/article-post163843.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
