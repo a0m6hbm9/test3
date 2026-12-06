@@ -320,6 +320,16 @@ def _item(title, link, published=None, author="", content_html="", summary=""):
 def parse_feed(raw_bytes):
     root = ET.fromstring(raw_bytes)
     items = []
+    if root.tag.rstrip().endswith("RDF"):
+        rss_ns = "{http://purl.org/rss/1.0/}"
+        for entry in root.findall(rss_ns + "item"):
+            title = (entry.findtext(rss_ns + "title", "") or "").strip()
+            link = (entry.findtext(rss_ns + "link", "") or "").strip()
+            published = _parse_date(entry.findtext("{http://purl.org/dc/elements/1.1/}date", "") or "")
+            content = (entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "") or "").strip()
+            summary = (entry.findtext(rss_ns + "description", "") or "").strip()
+            items.append(_item(title, link, published, "", content, summary))
+        return items
     if root.tag.rstrip().endswith("feed"):
         ns = {"atom": "http://www.w3.org/2005/Atom"}
         for entry in root.findall("atom:entry", ns):
@@ -338,7 +348,7 @@ def parse_feed(raw_bytes):
         return items
     channel = root.find("channel")
     if channel is None:
-        raise ValueError("搵唔到 channel／entry，唔係有效嘅 RSS/ATOM feed")
+        raise ValueError("找不到 channel／entry，不是有效的 RSS/ATOM feed")
     for entry in channel.findall("item"):
         title = entry.findtext("title", "") or ""
         link = (entry.findtext("link", "") or "").strip()

@@ -2,7 +2,7 @@
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/a0m6hbm9/test3)
 
-30 個 Python 腳本，涵蓋 13 個獨立／公民媒體 ＋ 17 個公帑資助公共媒體源（含繁簡／粵語／英文 i18n 變體）（全部有中文版而仲喺更新），從網頁（sitemap／混合模式／GraphQL／列表頁／官方 JSON API）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 50 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。MD 同 feed 內嘅圖片一律跟原文網頁排版擺位（頂部圖喺頂、中間圖喺中間），並有每源 SQLite 狀態 DB（`code/output/<slug>.state.sqlite3`）記錄已處理文章，下輪 worker 優先出新文章。
+36 個 Python 腳本，涵蓋 13 個獨立／公民媒體 ＋ 23 個公帑資助公共媒體源（含繁簡／粵語／英文 i18n 變體）（中文版源全部仲喺更新），從網頁（sitemap／混合模式／GraphQL／列表頁／官方 JSON API）抓取可全文轉載嘅中文媒體文章，生成 RSS 2.0（`feeds/<slug>.xml`）＋ Markdown 匯總（`feeds/<slug>.md`），每個 feed 上限 50 篇、完整全文、圖片全部經 wsrv.nl CDN 化（w=800、webp、q=75 起步每輪 -5 至 q=1，確保每張 ≤100 KB）。MD 同 feed 內嘅圖片一律跟原文網頁排版擺位（頂部圖喺頂、中間圖喺中間），並有每源 SQLite 狀態 DB（`code/output/<slug>.state.sqlite3`）記錄已處理文章，下輪 worker 優先出新文章。
 
 ## Feeds 訂閱連結（每輪自動更新）
 
@@ -25,19 +25,25 @@ Actions worker（每 10 分鐘觸發、單 worker 接力）會將最新 feed XML
 | 香港獨立媒體網 | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/inmediahk.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/inmediahk.md) |
 | 美國之音中文網（公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/voachinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/voachinese.md) |
 | 自由亞洲電台普通話 RFA Mandarin（公帑，純文字） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/rfamandarin.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/rfamandarin.md) |
+| 自由亞洲電台粵語 RFA Cantonese（公帑，純文字） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/rfacantonese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/rfacantonese.md) |
 | 聯合國新聞 UN News 中文（公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/unnews.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/unnews.md) |
 | 香港電台 RTHK 中文新聞（公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/rthkch.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/rthkch.md) |
 | RTHK English News（公帑・i18n 英文版） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/rthken.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/rthken.md) |
 | 公視新聞網 PTS News（公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/ptsnews.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/ptsnews.md) |
 | NHK WORLD-JAPAN 中文新聞（公帑，純文字） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/nhkworldzh.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/nhkworldzh.md) |
+| NHK World Radio Japan News 英文（公帑，純文字） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/nhkenglish.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/nhkenglish.md) |
 | ABC 中文（澳洲廣播公司，公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/abcchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/abcchinese.md) |
+| ABC News 英文（澳洲公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/abcenglish.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/abcenglish.md) |
 | 中央社 CNA（台灣公帑捐助） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/cna.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/cna.md) |
 | SBS 中文（澳洲公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/sbschinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/sbschinese.md) |
+| SBS Cantonese（澳洲公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/sbscantonese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/sbscantonese.md) |
 | 德國之聲中文網（德國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/dwchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/dwchinese.md) |
+| 德國之聲英文 DW English（德國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/dwenglish.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/dwenglish.md) |
 | KBS World 中文（韓國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/kbschinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/kbschinese.md) |
 | 8world 新傳媒中文（新加坡政府全資） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/8world.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/8world.md) |
 | BBC News 中文・繁體（英國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcchinese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcchinese.md) |
 | BBC News 中文・簡體（英國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcsimp.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcsimp.md) |
+| BBC News 英文（英國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcenglish.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/bbcenglish.md) |
 | 美國之音粵語網（美國公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/voacantonese.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/voacantonese.md) |
 | 澳廣視 TDM 新聞（澳門公帑） | [XML](https://github.com/a0m6hbm9/test3/blob/main/feeds/tdm.xml) | [MD](https://github.com/a0m6hbm9/test3/blob/main/feeds/tdm.md) |
 
@@ -66,25 +72,31 @@ https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness.xml
 | `globalvoices.py` | Global Voices 中文 | 國際 | CC BY 3.0 | sitemap |
 | `voachinese.py` | 美國之音中文網 | 美國（公帑） | Public domain（僅限 VOA 原創） | list scrape |
 | `rfamandarin.py` | 自由亞洲電台普通話 RFA Mandarin | 美國（公帑，USAGM） | 歡迎重用原創文字（嚴禁圖片／音訊／影片，本 feed 純文字） | list scrape |
+| `rfacantonese.py` | 自由亞洲電台粵語 RFA Cantonese | 美國（公帑，USAGM） | 歡迎重用原創文字（嚴禁圖片／音訊／影片，本 feed 純文字） | feed |
 | `unnews.py` | 聯合國新聞 UN News 中文 | 聯合國（公帑） | 轉載豁免（須註明引自聯合國網站） | list scrape |
 | `rthkch.py` | 香港電台 RTHK 中文新聞 | 香港（政府全資部門） | 版權屬 RTHK（MD 附公帑聲明） | sitemap |
 | `rthken.py` | RTHK English News（i18n） | 香港（政府全資部門） | 版權屬 RTHK（MD 附公帑聲明） | sitemap |
 | `ptsnews.py` | 公視新聞網 PTS News | 台灣（公帑，《公共電視法》） | 版權保留（須註明出處） | sitemap |
 | `nhkworldzh.py` | NHK WORLD-JAPAN 中文新聞 | 日本（收視費） | 版權屬 NHK（本 feed 純文字） | sitemap |
+| `nhkenglish.py` | NHK World Radio Japan News（English） | 日本（收視費） | 版權屬 NHK（本 feed 純文字） | feed |
 | `abcchinese.py` | ABC 中文 | 澳洲（聯邦政府撥款） | 版權保留（須註明出處） | sitemap |
+| `abcenglish.py` | ABC News English | 澳洲（聯邦政府撥款） | 版權保留（須註明出處） | feed |
 | `cna.py` | 中央社 CNA | 台灣（政府捐助財團法人） | 版權保留（須註明出處） | list scrape |
 | `sbschinese.py` | SBS 中文 | 澳洲（聯邦政府依法資助） | 版權保留（須註明出處） | list scrape |
+| `sbscantonese.py` | SBS Cantonese | 澳洲（聯邦政府依法資助） | 版權保留（須註明出處） | feed |
 | `dwchinese.py` | 德國之聲中文網 | 德國（聯邦及州稅收） | 版權保留（原則上唔准全文轉載） | list scrape |
+| `dwenglish.py` | 德國之聲英文 DW English | 德國（聯邦及州稅收） | 版權保留（原則上唔准全文轉載） | feed |
 | `kbschinese.py` | KBS World 中文 | 韓國（收視費＋政府出資） | 版權保留（須註明出處） | list scrape |
 | `8world.py` | 8world 新傳媒中文 | 新加坡（政府全資擁有） | 版權保留（須註明出處） | list scrape |
 | `bbcchinese.py` | BBC News 中文（繁體） | 英國（電視牌照費公帑） | 版權屬 BBC（須註明出處） | feedpage（feed 攞清單＋逐篇抓全文） |
 | `bbcsimp.py` | BBC News 中文（簡體） | 英國（電視牌照費公帑） | 版權屬 BBC（須註明出處） | feedpage（feed 攞清單＋逐篇抓全文） |
+| `bbcenglish.py` | BBC News English | 英國（電視牌照費公帑） | 版權屬 BBC（須註明出處） | feed |
 | `voacantonese.py` | 美國之音粵語網 | 美國（國會撥款公帑） | Public domain（僅限 VOA 原創） | list scrape |
 | `tdm.py` | 澳廣視 TDM 新聞 | 澳門（政府主要出資） | 版權保留（須註明出處） | 官方 JSON API（全文＋圖片＋日期） |
 
 **注意**：多數 CC 媒體嘅攝影相、影片同通訊社素材唔受開放授權涵蓋，轉載時預設只轉文字，並保留每篇文末嘅出處＋授權署名尾註（腳本已自動加）。
 
-**公帑公共媒體**（`voachinese.py`、`voacantonese.py`、`rfamandarin.py`、`unnews.py`、`rthkch.py`、`rthken.py`、`ptsnews.py`、`nhkworldzh.py`、`abcchinese.py`、`cna.py`、`sbschinese.py`、`dwchinese.py`、`kbschinese.py`、`8world.py`、`bbcchinese.py`、`bbcsimp.py`、`tdm.py`）：呢 17 個源由公眾／納稅人／政府資助（美國國會 USAGM、聯合國成員國、香港政府、台灣政府、日本收視費、澳洲聯邦政府、德國稅收、韓國收視費、新加坡政府、英國電視牌照費、澳門特區政府），因此公眾可以將其內容用於非營利用途；呢類源嘅授權行會加 `and the public`，MD 同 feed 尾註會自動加一條公帑資助聲明行：this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.VOA 原創內容屬 public domain（第三方通訊社素材除外）；UN News 文字新聞轉載須註明引自「聯合國網站」；RFA 同 NHK 條款對圖片／音訊／影片有特別限制，所以呢兩個 feed 係純文字。
+**公帑公共媒體**（`voachinese.py`、`voacantonese.py`、`rfamandarin.py`、`rfacantonese.py`、`unnews.py`、`rthkch.py`、`rthken.py`、`ptsnews.py`、`nhkworldzh.py`、`nhkenglish.py`、`abcchinese.py`、`abcenglish.py`、`cna.py`、`sbschinese.py`、`sbscantonese.py`、`dwchinese.py`、`dwenglish.py`、`kbschinese.py`、`8world.py`、`bbcchinese.py`、`bbcsimp.py`、`bbcenglish.py`、`tdm.py`）：呢 23 個源由公眾／納稅人／政府資助（美國國會 USAGM、聯合國成員國、香港政府、台灣政府、日本收視費、澳洲聯邦政府、德國稅收、韓國收視費、新加坡政府、英國電視牌照費、澳門特區政府），因此公眾可以將其內容用於非營利用途；呢類源嘅授權行會加「及公眾」，MD 同 feed 尾註會自動加一條公帑資助聲明行：this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.VOA 原創內容屬 public domain（第三方通訊社素材除外）；UN News 文字新聞轉載須註明引自「聯合國網站」；RFA 同 NHK 條款對圖片／音訊／影片有特別限制，所以呢兩個 feed 係純文字。
 
 ## 運行
 

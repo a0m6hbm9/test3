@@ -4,8 +4,8 @@
 
 資料來源：純列表頁爬取（唔用 RSS）：抓取設定嘅列表頁抽文章連結，再逐篇抓文章頁取 og 資料＋內文
 官方網站：https://www.cna.com.tw/
-授權條款：版權屬中央通訊社（中央社 CNA） and the public
-轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
+授權條款：版權屬中央通訊社（中央社 CNA）及公眾
+轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 內容深度：完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB
 
 用法：
@@ -76,8 +76,8 @@ SOURCE = '中央社 CNA 全球書面語新聞'
 SITE_NAME = 'cna.com.tw'
 SOURCE_URL = 'https://www.cna.com.tw/'
 FEED_URL = 'https://www.cna.com.tw/list/aall.aspx（改為爬取列表頁）'
-LICENSE = '版權屬中央通訊社（中央社 CNA） and the public'
-LICENSE_NOTE = '中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。'
+LICENSE = '版權屬中央通訊社（中央社 CNA）及公眾'
+LICENSE_NOTE = '中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。'
 PUBLIC_FUND_NOTE = "中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases."
 TITLE_SUFFIXES = ()
 NO_IMAGES = False
@@ -320,6 +320,16 @@ def _item(title, link, published=None, author="", content_html="", summary=""):
 def parse_feed(raw_bytes):
     root = ET.fromstring(raw_bytes)
     items = []
+    if root.tag.rstrip().endswith("RDF"):
+        rss_ns = "{http://purl.org/rss/1.0/}"
+        for entry in root.findall(rss_ns + "item"):
+            title = (entry.findtext(rss_ns + "title", "") or "").strip()
+            link = (entry.findtext(rss_ns + "link", "") or "").strip()
+            published = _parse_date(entry.findtext("{http://purl.org/dc/elements/1.1/}date", "") or "")
+            content = (entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "") or "").strip()
+            summary = (entry.findtext(rss_ns + "description", "") or "").strip()
+            items.append(_item(title, link, published, "", content, summary))
+        return items
     if root.tag.rstrip().endswith("feed"):
         ns = {"atom": "http://www.w3.org/2005/Atom"}
         for entry in root.findall("atom:entry", ns):
@@ -338,7 +348,7 @@ def parse_feed(raw_bytes):
         return items
     channel = root.find("channel")
     if channel is None:
-        raise ValueError("搵唔到 channel／entry，唔係有效嘅 RSS/ATOM feed")
+        raise ValueError("找不到 channel／entry，不是有效的 RSS/ATOM feed")
     for entry in channel.findall("item"):
         title = entry.findtext("title", "") or ""
         link = (entry.findtext("link", "") or "").strip()
