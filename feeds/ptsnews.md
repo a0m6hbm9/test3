@@ -4,8 +4,28 @@
 - 授權條款：版權屬公共電視文化事業基金會（公視） and the public
 - 轉載條件：公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。
 - 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 19:30 UTC
+- 最新文章時間：2026-12-06 10:48 UTC
 
+## 台鐵清潔員掉落軌道送醫 未影響列車班次 ｜ 公視新聞 PNN
+
+*2026-12-06*
+
+台鐵台北車站昨（5）日晚間發生意外，一名清潔人員推著垃圾車在月台作業時，疑似沒注意到月台邊緣，連人帶車摔落軌道區，好在當時沒有列車進站，站務人員也趕緊協助他脫困並且送醫治療，沒有影響到列車班次。
+
+監視器畫面拍下，穿著反光背心的清潔人員，推著裝有垃圾的推車沿著月台邊緣往前走，下一秒疑似沒有注意月台邊緣，連人帶車重心不穩直接掉落進軌道區，一旁候車旅客見狀嚇了一跳，趕緊上前查看並通報。
+
+鐵路警察局台北分駐所所長洪金德說明，「115年12月5日20時2分許，鐵路警察局台北所獲報，台北車站第3月台11車處，有清潔人員因推垃圾車，未注意月台邊緣，不慎掉落軌道。」
+
+車站人員發現後立即通報列車暫停行駛，也趕緊協助這名清潔人員脫困回到月台，並迅速清出軌道上的掉落物和推車，現場隨即恢復正常通車，隨後消防救護人員也趕到現場，把受傷的清潔人員送往馬偕醫院檢查和治療，所幸意識清楚、沒有大礙。
+
+洪金德表示，「員警到場，該男子已由站務人員攙扶回月台，並由消防隊救護人員送往馬偕醫院就醫，經警方調閱監視器，未有外力介入 未影響列車通行。」
+
+這起意外究竟怎麼發生的，台鐵表示將進一步調查釐清，並加強作業人員的安全管理與防護，至於清潔人員落軌的行為，也違反了鐵路法第57條第2項規定，警方完成調查後，也將依法函移鐵道局裁處。
+
+> 原文出處：[台鐵清潔員掉落軌道送醫 未影響列車班次 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838804)｜授權：版權屬公共電視文化事業基金會（公視） and the public
+
+
+---
 ## 規劃自駕巴士串聯桃機至淡水 交通部目標2027年提建置方案  ｜ 公視新聞 PNN
 
 *2026-12-05*
@@ -1139,23 +1159,3 @@ Sepasang ibu dan anak ditemukan meninggal di kediaman mereka di Taichung. Polisi
 Tragedi yang terjadi di sebuah komunitas di Taichung ini terkuak saat pengelola komunitas mencium bau tak sedap, setelah tidak menjumpai kedua korban selama hampir sepekan. Curiga, ia pun mendobrak pintu bersama polisi dan lurah dan menemukan keduanya sudah meninggal dunia. Polisi memeriksa dan menemukan, pintu dan jendela tertutup rapat, kunci pintu tidak rusak, sehingga dugaan keterlibatan faktor ekternal dikesampingkan untuk sementara. Berdasarkan kondisi jenazah, pria 41 tahun diduga meninggal lebih lama dan meninggalkan surat wasiat, sementara sang ibu yang berusia 67 tahun yang sudah lama terbaring mungkin meninggal akibat kurangnya perawatan. Polisi telah meminta Kejaksaan Distrik Taichung untuk melakukan autopsi guna memastikan penyebab kematian.
 
 > 原文出處：[Tragedi PJP di Taichung, ibu+anak ditemukan tewas di rumah setelah berhari-hari ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838647)｜授權：版權屬公共電視文化事業基金會（公視） and the public
-
-
----
-## Ketua organisasi keagamaan di Yangminshan dituduh siksa umat hingga tewas ｜ 公視新聞 PNN
-
-*2026-12-04*
-
-Kasus penyiksaan yang menewaskan seorang umat organisasi keagamaan terjadi di Yangmingshan, Taipei. Ketua organisasi bermarga Chou yang mengaku sebagai titisan Dewi, dituduh mengeruk dana dengan kedok agama, dan diduga menghasut umat lain untuk memukul dan menyiksa seorang umat wanita hingga tewas. Kasus ini terungkap setelah salah satu umat lainnya merasa tidak tenang dan melaporkan kejadian.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303863%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Petugas memanjat gerbang samping, menyergap dan menggeledah sebuah organisasi keagamaan, setelah seorang umat meninggal karena mengikuti petunjuk “Yang Mulia Chou” lima tahun lalu. Tak tega, umat lainnya memutuskan untuk melapor polisi.
-
-Seorang wanita 77 tahun bermarga Chou yang kerap mengenakan jaket bulu angsa merah muda cerah dan dijuluki sebagai "Yang Mulia" oleh umatnya mendirikan organisasi keagamaan di kawasan Yangmingshan, Kota Taipei dan menggalang umat dengan mengaku sebagai titisan Dewi "Jiutian Xuannu". Kini, selain mengeksploitasi agama untuk meraup NT$100 juta, ia juga dituding meminta kompensasi puluhan juta dolar pada umat yang dituduh memecahkan batu giok serta menghasut para umat untuk main hakim sendiri.
-
-==Yeh Hsuan-tsen // Ketua tim investigasi Departemen Kepolisian Kota Taipei, Cabang Shilin== Ada oknum tak bertanggung jawab yang meraup uang dengan kedok agama Dan terlibat kasus kematian seorang umat pada tahun 2021 Usai verifikasi, dugaan keterlibatan tersangka bermarga Chou sangat besar
-
-Hasil investigasi mengungkapkan, korban adalah wanita 50-an tahun yang menjadi pengurus organisasi. Ia dicukur hingga botak, dipukul dalam karung, dikurung dalam kandang angsa dan dibiarkan mati kedinginan. Salah satu pelaku yang juga merupakan anggota keluarga korban membawa pulang jenazah untuk merekayasa skenario seolah-olah ia meninggal secara wajar. Total 19 oknum termasuk tersangka utama bermarga Chou telah dijaring dan dikenakan penahanan inkomunikado. Kasus akan diselidiki atas sejumlah tuduhan, mencakup penipuan uang dan penyekapan yang mengakibatkan kematian.
-
-> 原文出處：[Ketua organisasi keagamaan di Yangminshan dituduh siksa umat hingga tewas ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838646)｜授權：版權屬公共電視文化事業基金會（公視） and the public
