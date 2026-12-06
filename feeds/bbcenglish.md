@@ -1,11 +1,3 @@
-# BBC News English（英國廣播公司英文）
-
-- 官方網站：https://www.bbc.com/news
-- 授權條款：版權屬英國廣播公司（BBC）及公眾
-- 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
-- 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 06:08 UTC
-
 ## US military executes Fort Hood attacker by firing squad
 
 *2026-12-05*
@@ -20,19 +12,19 @@ The execution, the first carried out by the US military since 1961, had been the
 
 *2026-12-06*
 
-Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.
+Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.
 
 > 原文出處：[BBC speaks to journalist who witnessed Fort Hood firing squad execution](https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## BBC licence fee Netflix tax idea wrong and unfair, says Badenoch
+## Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch
 
 *2026-12-06*
 
 The Conservative leader is calling for ministers to "go back to the drawing board" about how to fund the corporation.
 
-> 原文出處：[BBC licence fee Netflix tax idea wrong and unfair, says Badenoch](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -46,33 +38,33 @@ Manchester United's players were stuck on buses for three-and-a-half hours durin
 
 
 ---
-## Jensen Huang's Senate grilling may be just a preview for what big tech has coming
+## Two British men freed after 18 years in Dubai prison
 
 *2026-12-06*
 
-Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
+Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention
 
-> 原文出處：[Jensen Huang's Senate grilling may be just a preview for what big tech has coming](https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Two British men freed after 18 years in Dubai prison](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Surfer dies in shark attack in eastern Australia
+## Hamas military chief killed in overnight Gaza strike, says IDF
 
 *2026-12-06*
 
-Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.
+The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".
 
-> 原文出處：[Surfer dies in shark attack in eastern Australia](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hamas military chief killed in overnight Gaza strike, says IDF](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Why 'housefishing' is making it harder for renters in New York to find a home
+## King and Queen reveal 2026 Christmas card
 
-*2026-12-06*
+*2026-12-05*
 
-BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.
+They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.
 
-> 原文出處：[Why 'housefishing' is making it harder for renters in New York to find a home](https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[King and Queen reveal 2026 Christmas card](https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -86,23 +78,23 @@ Could an AI agent make me feel like a Zen master of life admin? For one month, I
 
 
 ---
-## 'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings
+## Hits, misses and hidden gems - the games that made 2026
 
 *2026-12-06*
 
-Several of the papers look at a police investigation into “apparent inconsistencies" in evidence given at Lucy Letby’s trial.
+These are the games that caught our attention, and what they told us about the wider video game industry.
 
-> 原文出處：['Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings](https://www.bbc.co.uk/news/articles/cmrlg44gd28do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hits, misses and hidden gems - the games that made 2026](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## After the Burnham bounce, is this week the government's first wobble?
+## Jensen Huang's Senate grilling may be just a preview for what big tech has coming
 
-*2026-12-05*
+*2026-12-06*
 
-After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg
+Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
 
-> 原文出處：[After the Burnham bounce, is this week the government's first wobble?](https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Jensen Huang's Senate grilling may be just a preview for what big tech has coming](https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -116,13 +108,13 @@ The government says oracy should be the foundation of every lesson in English sc
 
 
 ---
-## Hits, misses and hidden gems - the games that made 2026
+## Why 'housefishing' is making it harder for renters in New York to find a home
 
 *2026-12-06*
 
-These are the games that caught our attention, and what they told us about the wider video game industry.
+BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.
 
-> 原文出處：[Hits, misses and hidden gems - the games that made 2026](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why 'housefishing' is making it harder for renters in New York to find a home](https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -133,6 +125,36 @@ These are the games that caught our attention, and what they told us about the w
 Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
 
 > 原文出處：[Watch: What we know about attack on Pakistan mine](https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## After the Burnham bounce, is this week the government's first wobble?
+
+*2026-12-05*
+
+After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg
+
+> 原文出處：[After the Burnham bounce, is this week the government's first wobble?](https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## 'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings
+
+*2026-12-06*
+
+Several of the papers look at a police investigation into “apparent inconsistencies" in evidence given at Lucy Letby’s trial.
+
+> 原文出處：['Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings](https://www.bbc.co.uk/news/articles/cmrlg44gd28do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Surfer dies in shark attack in eastern Australia
+
+*2026-12-06*
+
+Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.
+
+> 原文出處：[Surfer dies in shark attack in eastern Australia](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -156,36 +178,6 @@ From putting money aside to making budgeting easier, there are plenty of reasons
 
 
 ---
-## Two men die in Channel crossing after girl's death
-
-*2026-12-05*
-
-Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.
-
-> 原文出處：[Two men die in Channel crossing after girl's death](https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Luigi Mangione's lawyers ask for 25-year maximum prison sentence
-
-*2026-12-05*
-
-Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.
-
-> 原文出處：[Luigi Mangione's lawyers ask for 25-year maximum prison sentence](https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## King and Queen reveal 2026 Christmas card
-
-*2026-12-05*
-
-They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.
-
-> 原文出處：[King and Queen reveal 2026 Christmas card](https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Five celestial events to look out for this winter
 
 *2026-12-06*
@@ -196,43 +188,43 @@ Meteor showers, supermoons and a comet are amongst the celestial events to look 
 
 
 ---
-## Trump given ‘magnificent’ rug with his face on it
+## Couple must remove extensions they added to stone cottage in national park
 
-*2026-12-01*
+*2026-11-30*
 
-Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a "magnificent masterpiece".
+Ian and Nia Baylis built multiple extensions, plus a balcony and terrace, at their Snowdonia cottage.
 
-> 原文出處：[Trump given ‘magnificent’ rug with his face on it](https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Postcard finally arrives 37 years after being sent
-
-*2026-11-28*
-
-Cornwall family wants to know where a postcard sent 37 years ago has been.
-
-> 原文出處：[Postcard finally arrives 37 years after being sent](https://www.bbc.co.uk/news/articles/c6n4kz72wnz0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Couple must remove extensions they added to stone cottage in national park](https://www.bbc.co.uk/news/articles/c9zr56dnm2rjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Sober man's mince pie bite sparks label appeal
+## Chinese cuisine gains Unesco cultural heritage status
 
-*2026-11-29*
+*2026-12-02*
 
-Sam Phillips says he did not realise the festive treat from Morrisons contained alcohol.
+Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.
 
-> 原文出處：[Sober man's mince pie bite sparks label appeal](https://www.bbc.co.uk/news/articles/ckn90j9j0prjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Chinese cuisine gains Unesco cultural heritage status](https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Squishies seized as parents warned about safety fears
+## 'Extraordinary' bond between girl and pony inspires book
+
+*2026-12-02*
+
+The bond between Jessica, who has Down's Syndrome, and her pony Raven is celebrated in an illustrated book.
+
+> 原文出處：['Extraordinary' bond between girl and pony inspires book](https://www.bbc.co.uk/news/articles/ck3rgpg0de7zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Got the winter itch? Here's why - and how to treat it
 
 *2026-12-03*
 
-The impounded toys failed to meet basic safety standards, Irish officials have said.
+Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.
 
-> 原文出處：[Squishies seized as parents warned about safety fears](https://www.bbc.co.uk/news/articles/c9zr5432ry3lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Got the winter itch? Here's why - and how to treat it](https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -296,16 +288,6 @@ Brentford 1-1 Man City: Premier League title chasing pack continue to falter
 
 
 ---
-## Trump to face world champion Wu in UK final
-
-*2026-12-05*
-
-Former world number one Judd Trump will play China's reigning world champion Wu Yize in an exciting UK Championship final at York Barbican on Sunday.
-
-> 原文出處：[Trump to face world champion Wu in UK final](https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole
 
 *2026-12-05*
@@ -316,10 +298,20 @@ Lewis Hamilton says he is "ecstatic" to see Isack Hadjar take his first pole pos
 
 
 ---
-## My senses are starting to come back - Woods
+## Niemann wins Australian Open as McIlroy struggles
 
-*2026-12-05*
+*2026-12-06*
 
-He may still be propping up the leaderboard after the third day of the Hero World Challenge in the Bahamas but Tiger Woods sees the positives.
+Joaquin Niemann wins a play-off to claim his second Australian Open title as Rory McIlroy's unlikely challenge fades with a 73.
 
-> 原文出處：[My senses are starting to come back - Woods](https://www.bbc.co.uk/sport/golf/articles/cmge388p13ngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Niemann wins Australian Open as McIlroy struggles](https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## How Republic of Ireland went from 'getting it wrong' to World Cup
+
+*2026-12-06*
+
+Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.
+
+> 原文出處：[How Republic of Ireland went from 'getting it wrong' to World Cup](https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

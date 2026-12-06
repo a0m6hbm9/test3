@@ -1,10 +1,85 @@
-# 法庭線 The Witness
+## 《法庭線》本周焦點報道　2026.11.29-12.5
 
-- 官方網站：https://thewitnesshk.com/
-- 授權條款：CC BY 4.0
-- 轉載條件：須標明出處《法庭線》；相片及影片版權保留，本轉載 只轉載文字。
-- 最新文章時間：2026-12-06 06:23 UTC
+*2026-12-06｜The Witness*
 
+一周法庭線報
+
+宏福苑大火一年｜讀彼此的愛
+
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101l-1024x538.png&q=75)
+
+蔡天鳳案
+
+![譚方駿 張燕花](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-04-1024x682.png&q=75)
+
+特寫｜留低的與重生的，也在這邊
+
+![宏福大火一年特寫｜留低的與重生的，也在這邊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Flll-1024x538.png&q=75)
+
+專訪｜上樓拾亡父指骨、遺物憶童年　朱氏姊弟盼勿被遺忘：每個災民都好努力
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fchul-1024x538.png&q=75)
+
+專訪｜父親七十大壽變死忌　獨子痛失雙親盼討公義：「難先要你做」
+
+![宏福大火一年｜父親七十大壽變死忌 獨子痛失雙親盼討公義：「難先要你做」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F70-1024x538.png&q=75)
+
+宏福苑前物業經理指遭置邦解僱　索償勝訴
+
+![黎永利](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0348_03_link_02-copy-1024x538.jpg&q=75)
+
+47人案　3常任法官下周處理終極上訴許可
+
+![47人案 終院下周四處理 11被告終極上訴許可申請](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0352_01_link_01-copy-1024x538.jpg&q=75)
+
+政府申充公逾億財產　黎智英質疑雙重懲罰
+
+![黎智英 AP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2023%2F12%2FAP23224559953360-1024x683.jpg&q=75)
+
+黃之鋒認串謀勾結判囚10年　提刑罰上訴
+
+![黃之鋒 LINK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-01-15-1024x538.png&q=75)
+
+逃出理大案　6人妨礙司法公正罪上訴得直
+
+![逃出理大 理工大學](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-02-02-1024x538.png&q=75)
+
+李盈姿被捕　警指涉違「行動限制令」
+
+![李盈姿](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03-01-1-1024x538.png&q=75)
+
+梁國雄集結案囚18個月　申上訴刑罰被拒
+
+![梁國雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0348_04_link_01-copy-1024x538.jpg&q=75)
+
+朱江瑋認有牌照前推銷MPF整合　同罪首案
+
+![朱江瑋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0350_01_link_01-copy-1024x538.jpg&q=75)
+
+父認屢姦未成年親女　判囚10年4個月
+
+![48歲父認屢姦未成年親女 判囚10年4個月 心理報告：被告認為社會應接納亂倫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0346_02_link_01-copy-1-1024x538.jpg&q=75)
+
+免針紙案醫生蔡淑梅換律師　申請呈新證供
+
+![被指濫發免針紙 醫生蔡淑梅換律師 申請呈新證供 押後明年1.29處理](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0350_03_link_01-copy-1024x538.jpg&q=75)
+
+中學校長涉爆粗被炒　入稟追逾90萬遣散費
+
+![申索人李卓興](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0346_03_link_01-copy-1024x538.jpg&q=75)
+
+的士司機認危駕致死　上訴庭促規管駕駛水平
+
+![的士 LINK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-02-01-1024x538.png&q=75)
+
+羈留者遭木棍捅肛案　事主入稟向懲教署索償
+
+![壁屋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0273_06_link_01-copy-1024x538.jpg&q=75)
+
+> 原文出處：[《法庭線》本周焦點報道　2026.11.29-12.5](https://thewitnesshk.com/%e6%b3%95%e5%ba%ad%e7%b7%9a%e6%9c%ac%e5%91%a8%e7%84%a6%e9%bb%9e%e5%a0%b1%e9%81%93-2026-1129-125/)｜授權：CC BY 4.0
+
+
+---
 ## 宏福大火一年：哀傷的模樣　專訪港大行為健康教研中心名譽講師田芳
 
 *2026-12-06｜The Witness*
@@ -158,6 +233,12 @@
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-06-06-1024x682.png&q=75)
 
 ![記宏福 回不去的家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fthumbnail_1200x630-1024x538.png&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+訂閱／贊助／購物 ，支持《法庭線》 報道香港，記錄香港。
 
 > 原文出處：[宏福大火一年：哀傷的模樣　專訪港大行為健康教研中心名譽講師田芳](https://thewitnesshk.com/%e5%ae%8f%e7%a6%8f%e5%a4%a7%e7%81%ab%e4%b8%80%e5%b9%b4%e5%93%80%e5%82%b7%e7%9a%84%e6%a8%a1%e6%a8%a3-%e5%b0%88%e8%a8%aa%e6%b8%af%e5%a4%a7%e8%a1%8c%e7%82%ba%e5%81%a5%e5%ba%b7%e6%95%99%e7%a0%94%e4%b8%ad/)｜授權：CC BY 4.0
 
@@ -524,33 +605,3 @@ Password:
 訂閱／贊助／購物 ，支持《法庭線》 報道香港，記錄香港。
 
 > 原文出處：[蔡天鳳案Day52　鄺球3父子謀殺罪成　官指不止謀殺是殘殺　遺屬：沉冤得雪](https://thewitnesshk.com/%e8%94%a1%e5%a4%a9%e9%b3%b3%e6%a1%88day52-8%e4%ba%ba%e9%99%aa%e5%af%a9%e5%9c%98%e9%96%8b%e5%a7%8b%e7%ac%ac%e4%ba%8c%e5%a4%a9%e9%80%80%e5%ba%ad%e5%95%86%e8%ad%b0/)｜授權：CC BY 4.0
-
-
----
-## 黃之鋒認串謀勾結判囚10年　不服刑罰提上訴
-
-*2026-12-04｜The Witness*
-
-前香港眾志秘書長黃之鋒，上月就串謀勾結案 判囚 10 年 ，當中僅 2 個月零 2 日、即 47 人案尚餘刑期同期執行，變相黃被加監 9 年 10 個月。案件的 28 天上訴期限於周四（3 日）屆滿。高等法院資料顯示，黃之鋒已提出刑罰上訴。 《國安法》指定法官譚耀豪判刑時指，黃最大求情理由是及早認罪，會按《國安法》量刑框架給予最大扣減，由囚 13 年的起點，減至囚 10 年，已屬「罪行重大」等級的最低刑期。換言之，黃之鋒認罪只獲 23% 扣減，不足三分一。
-
-今年 10 月踏入 30 歲的黃之鋒，自 2020 年 11 月因承認「621 包圍警總案」而還押，及後再因六四集結、47 人等案認罪判監繼續服刑。在本案之前，他原定會在 2027 年 1 月出獄。
-
-黃之鋒中三投身社運　12年間涉8宗刑事案　曾被指控甚麼控罪？
-
-今年 11 月，他再因承認串謀勾結案被判監 10 年，當中僅 2 個月零 2 日、即 47 人案餘下刑期同期執行，變相黃被加監 9 年 10 個月，成為首位同涉兩宗國安案被判囚的被告，預料須服刑至 2036 年 11 月，屆時 40 歲。
-
-黃之鋒案｜首人因兩宗國安案判囚　總刑期14年半為歷來第二高
-
-法官：黃之鋒與羅冠聰同屬主腦
-
-《國安法》指定法官譚耀豪判刑指，香港案發時面對由反修例運動引致的社會動蕩和示威，為香港國安和法治帶來風險，而黃之鋒、羅冠聰及其同伙，涉共同勾結外國勢力，公然呼籲外國制裁和實施敵對措施，令中央和特區陷入困境和困難。
-
-法官裁定 黃之鋒「罪行重大」 ，與羅冠聰同屬主腦，以 13 年為量刑起點，最大的減刑理由是及早認罪，會按《國安法》量刑框架給予最大扣減，減刑至判囚 10 年，已屬「罪行重大」等級的最低刑期，變相認罪只獲 23% 扣減，不足三分一。
-
-就量刑整體性，譚耀豪認為雖然 47 人案和本案控罪及犯罪行為不同，但量刑整體性仍適用。不過，黃之鋒原定於 2027 年 1 月 7 日服畢 47 人案刑期，判刑時僅餘兩個月零兩日。法官指，法律容許他最多可以做的，就是將這段餘下刑期與勾結案同期執行。
-
-官又說，雖然刑期對被告而言屬重判，但刑罰須與罪行嚴重程度相稱，亦須表達社會對危害國安行為的憎惡，達致判刑須具阻嚇性的目的。
-
-黃之鋒案特寫｜20歲首次入獄、30歲判囚十年　這些年仍在庭內的人：我會等到他出來
-
-> 原文出處：[黃之鋒認串謀勾結判囚10年　不服刑罰提上訴](https://thewitnesshk.com/%e9%bb%83%e4%b9%8b%e9%8b%92%e8%aa%8d%e4%b8%b2%e8%ac%80%e5%8b%be%e7%b5%90%e5%88%a4%e5%9b%9a10%e5%b9%b4-%e4%b8%8d%e6%9c%8d%e5%88%91%e7%bd%b0%e6%8f%90%e4%b8%8a%e8%a8%b4/)｜授權：CC BY 4.0

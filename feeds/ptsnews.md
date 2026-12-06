@@ -1,11 +1,3 @@
-# 公視新聞網 PTS News
-
-- 官方網站：https://news.pts.org.tw/
-- 授權條款：版權屬公共電視文化事業基金會（公視）及公眾
-- 轉載條件：公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。
-- 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 12:45 UTC
-
 ## 高雄本土登革熱累計27例 防疫員執勤遭叮咬感染 ｜ 公視新聞 PNN
 
 *2026-12-06*

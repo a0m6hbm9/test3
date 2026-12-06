@@ -1,11 +1,3 @@
-# Deutsche Welle English（德國之聲英文）
-
-- 官方網站：https://www.dw.com/en/
-- 授權條款：版權屬德國之聲（Deutsche Welle）及公眾
-- 轉載條件：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
-- 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 06:19 UTC
-
 ## Less sex, fewer children: How technology is changing our sexuality
 
 *2026-12-06*
@@ -136,13 +128,13 @@ Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be
 
 
 ---
-## Germany news: Wadephul urges Pakistan, China to help end Ukraine war
+## Germany news: German carmakers fall further behind rivals
 
 *2026-12-05*
 
-Ahead of an Asia trip, Foreign Minister Wadephul has called on Pakistan and China to help end Russia's war on Ukraine. Canadian Premier Mark Carney is the winner of the 2027 Charlemagne Prize. Follow DW.
+German car manufacturers are recording a decline as international competitors flourish, an analysis shows. And there has been a renewed rise in the number of children treated for overconsumption of alcohol. Follow DW.
 
-> 原文出處：[Germany news: Wadephul urges Pakistan, China to help end Ukraine war](https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Germany news: German carmakers fall further behind rivals](https://www.dw.com/en/germany-news-german-carmakers-fall-further-behind-rivals/live-80147897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

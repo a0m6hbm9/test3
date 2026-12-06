@@ -1,18 +1,50 @@
-# ABC News English（澳洲廣播公司英文）
+## Weatherald beats out Konstas and Bancroft to join Test squad
 
-- 官方網站：https://www.abc.net.au/news
-- 授權條款：版權屬澳洲廣播公司（ABC）及公眾
-- 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
-- 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 06:34 UTC
+*2026-12-06｜Henry Hanson*
 
-## Breaking: Chile's Niemann wins Australian Open in dramatic play-off
+Jake Weatherald has been rewarded for his sensational Sheffield Shield form with a recall to the Australian squad ahead of the first Test against New Zealand in Perth.
+
+> 原文出處：[Weatherald beats out Konstas and Bancroft to join Test squad](https://www.abc.net.au/news/2026-12-06/jake-weatherald-beats-sam-konstas-cam-bancroft-to-test-squad/107467704)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 1.5m underage Meta accounts removed under ban, but government says more to do
+
+*2026-12-06｜Ange Lavoipierre*
+
+Meta announces it has removed a further 750,000 accounts from its platforms since July as part of its efforts to comply with Australia's teen social media ban.
+
+> 原文出處：[1.5m underage Meta accounts removed under ban, but government says more to do](https://www.abc.net.au/news/2026-12-06/meta-removes-750-000-more-under-16s-accounts/107467630)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Mercury hits 45C in SA centres as CFS responds to Tungkillo fire
+
+*2026-12-06｜Daniel Keane and Clem Stanley*
+
+Firefighters have been kept busy across SA on a day of extreme heat, with the temperature climbing above 45C in several regional centres.
+
+> 原文出處：[Mercury hits 45C in SA centres as CFS responds to Tungkillo fire](https://www.abc.net.au/news/2026-12-06/extreme-heat-hits-sa-as-cfs-responds-to-tungkillo-fire/107467426)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## New water watch campaign launched as WA has driest year on record
+
+*2026-12-06｜Briana Shepherd*
+
+The WA government has launched Water Watch Gauge, a new education campaign that aims to help preserve water supplies amid dry winters and rising demand.
+
+> 原文出處：[New water watch campaign launched as WA has driest year on record](https://www.abc.net.au/news/2026-12-06/wa-government-water-watch-gauge-as-water-supply-under-pressure/107467414)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Chile's Niemann wins Australian Open in dramatic play-off
 
 *2026-12-06｜Luke Pentony*
 
 After surrendering a one-stroke lead on the final hole, Joaquin Niemann rebounds to defeat Ryo Hisatsune in a play-off at Kingston Heath.
 
-> 原文出處：[Breaking: Chile's Niemann wins Australian Open in dramatic play-off](https://www.abc.net.au/news/2026-12-06/australian-open-golf-joaquin-niemann-ryo-hisatsune-play-off/107466952)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Chile's Niemann wins Australian Open in dramatic play-off](https://www.abc.net.au/news/2026-12-06/australian-open-golf-joaquin-niemann-ryo-hisatsune-play-off/107466952)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -26,13 +58,13 @@ Australia's newest national team has carved out a slice of wheelchair rugby hist
 
 
 ---
-## Live: Jewish community gathers at Bondi for Hanukkah and night of remembrance
+## Live: Bondi attack anniversary marked with Australia's 'biggest Hanukkah celebration'
 
 *2026-12-06｜Georgie Hewson, Luke Royes, Rex Siu, and Jeremy Cook*
 
 A heavy police presence is in place at a Hanukkah event on Bondi beach which will honour the victims of last year's terror attack that killed 16 people. Follow live.
 
-> 原文出處：[Live: Jewish community gathers at Bondi for Hanukkah and night of remembrance](https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Bondi attack anniversary marked with Australia's 'biggest Hanukkah celebration'](https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -206,50 +238,10 @@ The prime minister defends his government's performance after a difficult year t
 
 
 ---
-## Woman critical after alleged attack, two seriously injured in Brisbane CBD crash
+## Woman dies after alleged assault in Brisbane CBD before suspect crashes car
 
 *2026-12-05*
 
-Police were called to Margaret Street after reports a woman had been seriously assaulted by a man she knew.
+Witnesses attempted to help the woman as her partner allegedly crashed into another vehicle in his rush to escape.
 
-> 原文出處：[Woman critical after alleged attack, two seriously injured in Brisbane CBD crash](https://www.abc.net.au/news/2026-12-06/man-accused-of-assaulting-woman-critical-after-brisbane-crash/107467020)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mangione pens apology letter to CEO's family, asks judge for 25-year sentence
-
-*2026-12-05*
-
-Luigi Mangione said he was "certainly not a hero" in a court filing as his lawyers argued against a life sentence for the fatal shooting of UnitedHealthcare CEO Brian Thompson in 2024.
-
-> 原文出處：[Mangione pens apology letter to CEO's family, asks judge for 25-year sentence](https://www.abc.net.au/news/2026-12-06/mangione-asks-for-no-more-than-25-year-sentence-for-ceo-killing/107467000)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Human remains found after suspected shark attack on NSW south coast
-
-*2026-12-05｜Brooke Chandler and Isla Evans*
-
-Emergency services were called to Handkerchief Beach at Narooma, south of Batemans Bay, this morning after reports a surfer had been attacked by a shark and had not resurfaced.
-
-> 原文出處：[Human remains found after suspected shark attack on NSW south coast](https://www.abc.net.au/news/2026-12-06/surfer-missing-after-shark-sighting/107466990)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Koala cull fears as Cape Otway colony booms, stripping manna gumtrees bare
-
-*2026-12-05｜Jonathon Kendall*
-
-Koalas relocated to Cape Otway have been great for tourism, but amid a population boom, the colony is eating itself towards starvation.
-
-> 原文出處：[Koala cull fears as Cape Otway colony booms, stripping manna gumtrees bare](https://www.abc.net.au/news/2026-12-06/cape-otway-koala-population-boom-raises-cull-fears/107383920)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Botox and The Beatles inspire Grace Cummings's intense new album
-
-*2026-12-05｜Al Newstead*
-
-The only thing bigger than Grace Cummings's theatrical, orchestral sound is the Australian artist's commanding voice and wild ideas.
-
-> 原文出處：[Botox and The Beatles inspire Grace Cummings's intense new album](https://www.abc.net.au/news/2026-12-06/grace-cummings-bloodhorse-beatles-botox-album-tour-dates/107395174)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Woman dies after alleged assault in Brisbane CBD before suspect crashes car](https://www.abc.net.au/news/2026-12-06/man-accused-of-assaulting-woman-critical-after-brisbane-crash/107467020)｜授權：版權屬澳洲廣播公司（ABC）及公眾
