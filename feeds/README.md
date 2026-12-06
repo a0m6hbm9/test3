@@ -24,7 +24,7 @@
 - 官方網站：https://thecollectivehk.com/
 - 授權條款：CC BY（見官方版權聲明）
 - 轉載條件：須標明出處《集誌社》；相片及影片版權可能屬第三方，本轉載 只轉載文字。
-- 最新文章時間：2026-11-28 07:00 UTC
+- 最新文章時間：2026-12-06 12:56 UTC
 - 訂閱：[XML](thecollectivehk.xml)｜[MD](thecollectivehk.md)
 
 ## Factcheck Lab 事實查核實驗室
@@ -48,7 +48,7 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-06 12:39 UTC
+- 最新文章時間：2026-12-06 13:05 UTC
 - 訂閱：[XML](cofacts.xml)｜[MD](cofacts.md)
 
 ## 大城誌
@@ -138,7 +138,7 @@
 - 官方網站：https://www.inmediahk.net/
 - 授權條款：未見公開授權條款（預設版權保留）
 - 轉載條件：香港獨立媒體網無公開轉載政策；本 feed 僅供個人追蹤閱讀，公開轉載前須先聯絡該網取得授權；已附最完整署名。
-- 最新文章時間：2026-12-04 05:54 UTC
+- 最新文章時間：2026-12-06 08:09 UTC
 - 訂閱：[XML](inmediahk.xml)｜[MD](inmediahk.md)
 
 ## 香港電台 RTHK 中文新聞
@@ -192,7 +192,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 20:30 UTC
+- 最新文章時間：2026-12-06 20:51 UTC
 - 訂閱：[XML](cna.xml)｜[MD](cna.md)
 
 ## SBS 中文（澳洲特別廣播服務）
@@ -300,7 +300,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 12:20 UTC
+- 最新文章時間：2026-12-06 13:17 UTC
 - 訂閱：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)
 
 ## ABC News English（澳洲廣播公司英文）

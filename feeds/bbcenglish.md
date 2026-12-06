@@ -28,23 +28,23 @@ Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 20
 
 
 ---
-## Crowds gather on Bondi Beach to mark anniversary of mass shooting
+## One year on from Bondi Beach shooting, Australia remembers
 
 *2026-12-06*
 
-Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.
+Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.
 
-> 原文出處：[Crowds gather on Bondi Beach to mark anniversary of mass shooting](https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[One year on from Bondi Beach shooting, Australia remembers](https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## US military executes Fort Hood attacker by firing squad
+## Burnham's meetings with Man City to be published 'shortly', minister says
 
-*2026-12-05*
+*2026-12-06*
 
-The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.
+Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.
 
-> 原文出處：[US military executes Fort Hood attacker by firing squad](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham's meetings with Man City to be published 'shortly', minister says](https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,13 +118,23 @@ Choosing the word of the year is "something you’re always thinking about", say
 
 
 ---
-## Chicago Med star Marlyne Barrett dies aged 48
+## Democratic Senator Chuck Schumer will not seek re-election in 2028
 
 *2026-12-06*
 
-The TV actress, who also appeared in The Wire, died after a "brief illness", a representative told People magazine.
+Schumer will serve as the Senate's majority leader for his final two years in Congress.
 
-> 原文出處：[Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Democratic Senator Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## US military executes Fort Hood attacker by firing squad
+
+*2026-12-05*
+
+The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.
+
+> 原文出處：[US military executes Fort Hood attacker by firing squad](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -135,6 +145,16 @@ The TV actress, who also appeared in The Wire, died after a "brief illness", a r
 The government says oracy should be the foundation of every lesson in English schools.
 
 > 原文出處：[The battle to boost children's speaking skills in the age of screens](https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Chicago Med star Marlyne Barrett dies aged 48
+
+*2026-12-06*
+
+The TV actress, who also appeared in The Wire, died after a "brief illness", a representative told People magazine.
+
+> 原文出處：[Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -165,26 +185,6 @@ The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remo
 The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.
 
 > 原文出處：[Why Euro 2028 draw is so complicated and what it means for the co-hosts](https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Surfer dies in shark attack in eastern Australia
-
-*2026-12-06*
-
-Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.
-
-> 原文出處：[Surfer dies in shark attack in eastern Australia](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Woman injured after pipe bomb posted through letterbox
-
-*2026-12-06*
-
-Police say the device exploded in the hallway of the house, causing minor injuries to the woman.
-
-> 原文出處：[Woman injured after pipe bomb posted through letterbox](https://www.bbc.co.uk/news/articles/cmglr5r95002o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -285,13 +285,3 @@ The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one 
 Rory McIlroy says "disappearing for a few months sounds like a nice thing to do" after the Ryder Cup next September, if the year goes well.
 
 > 原文出處：[McIlroy considers taking break after 2027 Ryder Cup](https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Tongue ruled out of South Africa tour
-
-*2026-12-06*
-
-England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.
-
-> 原文出處：[Tongue ruled out of South Africa tour](https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
