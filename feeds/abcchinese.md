@@ -2814,9 +2814,15 @@ X (formerly Twitter)
 
 Stories from ABC News
 
-Industry frustration at 'utterly insane' regulations making housing more expensive
+Thursday Finance with David Chau
 
 Business, Economics and Finance
+
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Video Duration: 1 minute 48 seconds .
+
+Industry frustration at 'utterly insane' regulations making housing more expensive
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0637cc34777a69e06ace30f9328309f6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
@@ -2845,12 +2851,6 @@ Australians cut back as cost-of-living pressures bite
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc6d0a3fb6180e7f1a02c9d8544638de6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 Has Video Duration: 3 minutes 13 seconds .
-
-Wednesday Finance with David Chau
-
-![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Video Duration: 1 minute 42 seconds .
 
 > 原文出處：[视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)｜授權：版權屬澳洲廣播公司（ABC） and the public
 
@@ -3428,9 +3428,15 @@ X (formerly Twitter)
 
 Stories from ABC News
 
-Industry frustration at 'utterly insane' regulations making housing more expensive
+Thursday Finance with David Chau
 
 Business, Economics and Finance
+
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Video Duration: 1 minute 48 seconds .
+
+Industry frustration at 'utterly insane' regulations making housing more expensive
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0637cc34777a69e06ace30f9328309f6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
@@ -3459,12 +3465,6 @@ Australians cut back as cost-of-living pressures bite
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc6d0a3fb6180e7f1a02c9d8544638de6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 Has Video Duration: 3 minutes 13 seconds .
-
-Wednesday Finance with David Chau
-
-![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Video Duration: 1 minute 42 seconds .
 
 > 原文出處：[动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)｜授權：版權屬澳洲廣播公司（ABC） and the public
 
