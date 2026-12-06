@@ -1,11 +1,87 @@
-# SBS 中文（澳洲特別廣播服務）（轉載彙整）
+# SBS 中文（澳洲特別廣播服務）
 
 - 官方網站：https://www.sbs.com.au/language/chinese/zh-hant
 - 授權條款：版權屬澳洲特別廣播服務公司（SBS）及公眾
 - 轉載條件：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。
 - 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 23:45 UTC
+- 最新文章時間：2026-12-06 01:00 UTC
 
+## 巴基斯坦銅金礦遇襲 兩澳洲人質一死一生還
+
+*2026-12-06*
+
+巴基斯坦精銳部隊救出逾 1,000 名工人，但一名澳洲人質與另外七人在襲擊中遇害。
+
+![A view of the Pakistan desert where the Reko Diq mine is situated.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F58afb98%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1600x900%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fb7%252F85%252F1651f15245a79019e444f2fa99fa%252Freko-diq-041222.jpg%26imwidth%3D1280&q=75)
+
+Published 6 December 2026 noon
+
+巴基斯坦外交部證實，武裝分子襲擊加拿大礦業公司巴里克 (Barrick) 位於巴基斯坦的雷科迪克 (Reko Diq) 銅金礦項目，一名澳洲人質在事件中遇害。
+
+據信另一名澳洲人質已經生還，而另外兩名南非公民及五名巴基斯坦公民亦在事件中死亡。
+
+澳洲外長黃英賢 (Penny Wong) 星期日在聲明中表示：「澳洲政府向在雷科迪克礦場遭恐怖分子挾持後遇害的澳洲公民之家屬及朋友，致以最深切的慰問。我們以最強烈的措辭譴責這宗駭人聽聞的恐怖襲擊。」
+
+「在這個極其艱難的時刻，我的心與這名澳洲公民的親友同在。」
+
+「我們將繼續竭盡所能為他們提供支援，並呼籲各界尊重他們要求保障私隱的意願。」
+
+巴基斯坦外交部表示，兩名南非公民及五名巴基斯坦公民在襲擊中死亡，當中包括一名安全部隊成員。
+
+巴基斯坦政府在聲明中表示，軍方在礦場項目營地遭武裝分子襲擊後展開救援行動，七名施襲者全部被擊斃，另有一名士兵殉職。當局表示，救援行動已經結束。
+
+巴基斯坦政府已證實，多名受襲擊事件影響的其他澳洲公民目前安全。澳洲領事官員亦正向他們的家屬提供支援。
+
+澳洲外交貿易部表示，巴里克礦業公司位於巴基斯坦西南部的銅金礦項目遇襲後，當局一直與當地政府及該公司保持聯絡。
+
+黃英賢補充說：「對這些澳洲家庭而言，這將是一段極其令人憂慮的時期。」
+
+官員表示，事件涉及約 24 名人質，事發地點位於查蓋 (Chagai) 地區的礦場營地。
+
+俾路支省首席部長布格蒂 (Sarfraz Bugti) 在社交平台發表聲明，指巴基斯坦安全部隊已展開營救人質的行動。
+
+巴基斯坦軍方精銳部隊在歷時數小時的救援行動中，疏散超過 1,000 名工人。
+
+布格蒂表示，襲擊由與俾路支解放軍 (Baloch Liberation Army) 有關聯的武裝分子發動。該組織是一個尋求俾路支省獨立的分離主義組織。
+
+巴基斯坦政府表示，武裝分子曾拍攝宣傳影片，並在其要求未獲滿足後殺害八人。
+
+巴基斯坦外交部強烈譴責今次襲擊，並將事件歸咎於被稱為「Fitna-ul-Hindustan」的組織。這是巴基斯坦當局用以指稱其懷疑獲印度支持的俾路支解放軍的用語。印度政府否認相關指控，亦反對使用這一稱呼。
+
+俾路支解放軍已被包括澳洲在內的多個國家正式列為恐怖組織。不過，另一個與其對立、未被列為恐怖組織的俾路支解放陣線（Balochistan Liberation Front，BLF），則宣稱對今次襲擊負責。
+
+俾路支解放陣線少校瓜赫拉姆・俾路支（Gwahram Baloch）向當地傳媒發送聲明及人質影片，聲稱旗下的薩多行動營（Sado Operational Battalion）主導了今次針對礦場設施的襲擊。
+
+加拿大礦業公司巴里克證實發生襲擊，並表示正與當地政府密切合作，應對事態發展。
+
+該礦業公司在一份簡短聲明中表示：「員工的安全是我們的首要考慮，我們正與當地政府部門密切合作，應對今次事件。」
+
+礦產資源豐富的俾路支省，數十年來一直受到分離主義叛亂活動困擾，武裝分子指責巴基斯坦中央政府掠奪當地的天然資源。
+
+尚未正式投產的雷科迪克礦場項目，擁有全球其中一個最大規模的未開發銅金礦藏。該項目原定於 2028 年投入營運，但由於涉及氣候、環境及公民權利等問題，長期備受爭議。
+
+巴里克持有該項目 50% 的股權，其餘股權由巴基斯坦國營企業及俾路支省政府持有。
+
+鑑於俾路支省的安全局勢不穩，以及恐怖主義和綁架威脅加劇，澳洲政府呼籲國民切勿前往當地。
+
+澳洲政府目前對該省發出最高級別的旅遊警示，並警告外國公民可能成為特定襲擊目標。
+
+澳洲政府亦建議國民重新考慮前往巴基斯坦的必要性。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[巴基斯坦銅金礦遇襲 兩澳洲人質一死一生還](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-hostage-killed-pakistan-mine-attack-reko-diq-barrick/um2bswhof)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 澳洲多地氣溫突破40度 維州主要農業產區實施全面禁火令
 
 *2026-12-05*
@@ -216,7 +292,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 5 December 2026 12:21 pm
 
-Updated 23 hrs ago, 12:26 pm
+Updated 1 day ago, 12:26 pm
 
 澳洲動物福利組織「Humane World for Animals Australia」周六（12 月 5 日）發表最新報告指出，2021 年至 2025 年間，全澳各州合共發出近 1,150 萬個批准殺害本土動物的許可證。
 
@@ -257,62 +333,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[【五年過千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-native-wildlife-licence-to-kill-permits-wombats-kangaroos-report/av0wawwrd)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## Woolworths 遭黑客入侵 1,400 萬顧客私隱恐外洩
-
-*2026-12-05*
-
-超市巨頭 Woolworths 警告，由於有網絡罪犯成功入侵其資料庫，約 1,400 萬名顧客可能成為詐騙的攻擊目標，有專家指今次可能成為澳洲歷來最大規模資料外洩事件之一。
-
-![Woolworths Everyday Rewards app displayed on a phone](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F9f50e43%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F6167x3469%2B0%2B183%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F76%252F87%252Fbdd6e042472bb591cd70b99ceb57%252Fwoolworths-rewards-data-leak-hack-breach.jpg%26imwidth%3D1280&q=75)
-
-Published 5 December 2026 11:39 am
-
-剛被裁定在超市折扣宣傳上誤導消費者的超市巨頭Woolworths於周四晚間偵測到系統出現異常活動，並於周五上午確認顧客資料已遭洩露。
-
-Woolworths 行政總裁巴德韋爾 (Amanda Bardwell) 就事件向顧客致歉，並證實公司目前尚未收到任何勒索贖金要求，現正深入調查受影響的實際顧客人數。
-
-洩露的資料包括顧客的姓名、住址、電郵地址、電話號碼、出生日期以及 Everyday Rewards 獎賞計劃會員卡號碼。
-
-巴德韋爾指出，受影響資料庫儲存會員獎賞計劃成員及網購顧客的資料，但是並不包含信用卡資訊、銀行戶口詳情、密碼、購物交易紀錄或政府簽發的身分證明文件。
-
-「目前最主要的風險，是騙徒冒充 Woolworths 發出針對性的網絡釣魚電郵、短訊或詐騙電話。」
-
-麥覺理大學 (Macquarie University) 地緣政治風險研究中心網絡安全與情報講師斯科特 (Ben Scott) 表示，視乎最終確認的受影響人數，是次事故有可能成為澳洲歷來規模最大的數據外洩事件之一。
-
-澳洲過往發生的大型外洩事件：包括 Latitude 在澳紐兩地波及約 1,410 萬人、MediSecure 影響 1,290 萬人、Medibank 影響 970 萬人，以及 Optus 影響 950 萬人。
-
-斯科特博士向澳聯社 (AAP) 表示：「我最擔憂的是接連發生資料外洩所帶來的累積影響。」
-
-「從不同機構盜取的資訊可被用來拼湊出愈來愈詳細的澳洲居民個人檔案，從而助長身分盜竊，以及更具說服力、度身訂造的網絡犯罪。」
-
-斯科特指出，人工智能技術的進步可能會加速不法分子尋找系統安全漏洞及利用被盜資訊犯案的能力。
-
-他續稱：「這同時引發另一個值得深思的問題：零售商究竟需要收集多少個人資料，以及應該將這些資料保留多久。」
-
-Woolworths 已暫時將 Everyday Rewards 應用程式及網站下線，並聘請外部網絡安全專家協助調查，同時已通報相關政府及監管機構。
-
-顧客目前仍可如常在實體門市及網上購物，亦可繼續掃描獎賞卡累積積分。新西蘭顧客及商業客戶則未受今次事件影響。
-
-公布數據外洩的同一天，聯邦法院 (Federal Court) 裁定 Woolworths 在「Prices Dropped」減價推廣活動中誤導消費者，違反《消費者法》。
-
-法官奧布萊恩 (Michael O'Bryan) 在審理澳洲競爭及消費者公署 (ACCC) 提出的法律訴訟後，裁定該案審查的全部 12 項樣本商品均涉及誤導成分。
-
-Woolworths 表示正審視有關裁決並考慮下一步行動。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[Woolworths 遭黑客入侵 1,400 萬顧客私隱恐外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-my-rewards-hack-scam/e1psmuzk8)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

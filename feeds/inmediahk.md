@@ -1,4 +1,4 @@
-# 香港獨立媒體網 inmediahk.net（轉載彙整）
+# 香港獨立媒體網 inmediahk.net
 
 - 官方網站：https://www.inmediahk.net/
 - 授權條款：未見公開授權條款（預設版權保留）

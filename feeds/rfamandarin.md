@@ -1,4 +1,4 @@
-# 自由亞洲電台普通話 RFA Mandarin（轉載彙整）
+# 自由亞洲電台普通話 RFA Mandarin
 
 - 官方網站：https://www.rfa.org/mandarin/
 - 授權條款：歡迎重用 RFA 原創文字內容及公眾

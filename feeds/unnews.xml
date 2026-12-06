@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>聯合國新聞 UN News（中文）（轉載 feed）</title>
+    <title>聯合國新聞 UN News（中文）</title>
     <link>https://news.un.org/zh/</link>
     <description>聯合國新聞 UN News（中文） 自動轉載 ─ 授權：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾</description>
     <generator>rss_sources pipeline</generator>
