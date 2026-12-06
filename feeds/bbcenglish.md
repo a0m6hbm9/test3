@@ -4,7 +4,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 03:04 UTC
+- 最新文章時間：2026-12-06 05:26 UTC
 
 ## US military executes Fort Hood attacker by firing squad
 
@@ -23,6 +23,16 @@ The execution, the first carried out by the US military since 1961, had been the
 Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.
 
 > 原文出處：[BBC speaks to journalist who witnessed Fort Hood firing squad execution](https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## BBC licence fee Netflix tax idea wrong and unfair, says Badenoch
+
+*2026-12-06*
+
+The Conservative leader is calling for ministers to "go back to the drawing board" about how to fund the corporation.
+
+> 原文出處：[BBC licence fee Netflix tax idea wrong and unfair, says Badenoch](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -63,16 +73,6 @@ Police said the remains of a man in his 20s were found during a search and rescu
 Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
 
 > 原文出處：[Watch: What we know about attack on Pakistan mine](https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Two men die in Channel crossing after girl's death
-
-*2026-12-05*
-
-Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.
-
-> 原文出處：[Two men die in Channel crossing after girl's death](https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -136,13 +136,13 @@ The singer's had a meteoric rise since almost pulling out of Junior Eurovision w
 
 
 ---
-## MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+## Do you need a back-up bank account? Why millions of people already have one
 
-*2026-12-05*
+*2026-12-06*
 
-In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "world of unpeace" that is "complex, contested" and "on an escalatory path".
+From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.
 
-> 原文出處：[MI6 chief accuses Russia of sabotage, assassinations and cyber attacks](https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Do you need a back-up bank account? Why millions of people already have one](https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -156,13 +156,13 @@ The two firms say they identified weaknesses in security systems and disclosed t
 
 
 ---
-## Do you need a back-up bank account? Why millions of people already have one
+## Two men die in Channel crossing after girl's death
 
-*2026-12-06*
+*2026-12-05*
 
-From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.
+Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.
 
-> 原文出處：[Do you need a back-up bank account? Why millions of people already have one](https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Two men die in Channel crossing after girl's death](https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
