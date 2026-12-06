@@ -116,9 +116,15 @@
 
 （中央社記者 黃麗芸 台北6日電）九合一選舉落幕，「洋流」效應未歇，民進黨台北市長候選人沈伯洋表示，今天過後就要和競總道別，最後一個開放日仍湧進許多小水滴們領取文宣品，目前排隊入場約需等4小時。
 
+![民進黨立委沈伯洋參選台北市長落敗，競選總部6日最後對外開放，排隊人龍繞了將近一圈，蔓延到忠孝東路星巴克外。中央社記者吳家昇攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1350x900_wmky_0_C20261206000100.jpg&q=75)
+
 沈伯洋上午透過臉書發文表示，今天是競選總部最後一個開放日，非常感謝大家一早就來排隊，要和這個陪伴達2個多月的總部道別。他說，目前排隊人數已超出預期，入場約需等候4小時，請還未前來的大家，務必評估自身身體狀況及時間安排再繼續前往，也請已經在排隊者一定要防曬、補充水分。
 
 沈伯洋表示，目前僅飄帶及部分期數「順報」足夠現場排隊人數領取，「透卡」及「關東旗」已不足排隊人數領取，請大家斟酌排隊入場；其他文宣品即將發放完畢時，也會及早透過社群通知。（編輯：李淑華）1151206
+
+![民進黨立委沈伯洋結束台北市長選戰，6日為競選總部最後一個開放日，「小水滴」支持者排隊等候入場，志工在旁維持秩序。中央社記者吳家昇攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1350x900_wmky_0_C20261206000101.jpg&q=75)
+
+![民進黨立委沈伯洋參選台北市長落敗，6日競選總部對外開放日最後一天，小水滴們在競選總部與沈伯洋的大幅看板前拍照留念。中央社記者吳家昇攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1350x900_wmky_0_C20261206000111.jpg&q=75)
 
 ---
 
@@ -334,6 +340,84 @@
 
 
 ---
+## 桌球混合團體世界盃　台灣扳倒香港獲第7名 | 運動 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社記者 黎建忠 台北6日電）在中國成都舉行的ITTF桌球混合團體世界盃，台灣代表隊與香港隊進行7、8名爭奪賽，靠著男單郭冠宏3局全勝帶動反撲氣勢，最終以8比5擊敗香港，順利收下本屆第7名。
+
+2026年世界桌球總會（ITTF）桌球混合團體世界盃擴增成20隊，預賽分為2組，每組10隊；台灣在經過預賽9場激戰後，取得分組第4的成績，只能進入5到8名的排名賽；昨天首戰不敵法國，今天和香港爭奪第7名。
+
+台灣代表隊今年派出男子隊馮翊新、郭冠宏、徐絃家及遞補的洪敬愷；女子隊有葉伊恬、吳映萱、彭郁涵與遞補的黃愉偼，共計8名球員參賽。
+
+今天對上香港，首點混雙馮翊新、彭郁涵以8比11、11比8、8比11落敗；第2點男單由郭冠宏出征，強勢出擊以11比7、11比4、11比5輕取關文皓，也幫助台灣將總局數以4比2超前。
+
+第3點女單，台灣由葉伊恬參戰，順利以11比7、11比7、9比11擊敗吳詠琳，再度將局數擴大為6比3；第4點男雙，由郭冠宏、徐絃家搭檔，意外以12比14、11比6、2比11落敗，幸好總局數仍以7比5領先。
+
+最後的女雙，台灣推出葉伊恬配黃愉偼，幸好首局以11比6順利過關，也如願結束比賽，獲得本屆第7名。
+
+今年的桌球混合團體世界盃，台灣一哥林昀儒、一姐鄭怡靜都因為備戰世界桌球職業大聯盟（WTT）年終總決賽而缺席，不過這批年輕小將展現出潛力，依舊挺進8強獲得第7名。（編輯：管中維）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[桌球混合團體世界盃　台灣扳倒香港獲第7名 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612060177.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 竹市擬打通高峰路30巷　家長憂切割校園連署反對 | 地方 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社記者 魯鋼駿 新竹市6日電）新竹市政府規劃打通高峰路30巷，因涉及聖經學院校地，幼兒園家長擔憂影響學童安全，發起連署反對。市府表示，明天將舉辦公聽會，蒐集意見後研議。
+
+新竹市政府規劃辦理高峰路30巷6公尺道路打通工程，預定明天下午2時在新竹市稅務大樓舉辦首次公聽會，說明工程計畫概況，並聽取土地所有權人及利害關係人意見。
+
+新竹市仁光幼兒園家長王有禎、吳佳真發起網路連署指出，市府擬以協議價購方式取得聖經學院校內4筆、面積約524.77平方公尺土地，校方已明確表示不同意。
+
+連署書指出，高峰路30巷打通後，聖經學院校園將被切割成3個區域，若未來其餘2條計畫道路陸續開闢，校園恐被切割成5個區域，影響幼兒園學童就學安全、戶外課程、教會聚會及校園生態環境等，盼市府撤回此案。連署將於明天中午截止，公聽會時提交市府，截至今晚連署網頁顯示已有2800多人連署。
+
+新竹市政府透過文字向中央社表示，該路段原即為都市計畫劃設的道路，開闢後不僅能增加通往高峰路的替代路線、完善地區交通路網，更能大幅提升緊急救災與救護車輛的通行便利性，同時也可作為「汀甫圳H幹線雨水下水道工程」施工期間的交維與排水防洪需求。
+
+針對校園遭切割疑慮，市府指出，此次工程僅針對臨道路側局部區域辦理開闢，其餘尚未開闢的計畫道路均非此次工程範圍，不會將整體校園切割為5個區域，受影響部分也將了解學校意見後納入整體評估。
+
+市府表示，有民眾建議打通明湖路221巷作為替代道路，但該路線仍須銜接高峰路2巷，無法有效解決通行問題，且涉及橋梁興建及防洪安全等，須另行評估；至於此次工程道路末端的橫向計畫道路尚未開闢問題，也將納入整體評估。
+
+有關土地取得程序，市府指出，現階段將優先針對無地上物、權屬單純且具出售意願的土地，以市場正常交易價格為基礎進行協議價購，並非不同意價購即辦理強制徵收，後續持續與地方溝通協商，兼顧地方發展與民眾權益。（編輯：張雅淨）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[竹市擬打通高峰路30巷　家長憂切割校園連署反對 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060176.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 立陶宛傳統賽跑慶佳節　數千名耶誕老人參賽添歡樂 | 國際 | 中央社 CNA
 
 *2026-12-06*
@@ -531,84 +615,6 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[屏東王船文化館「千秋同慶」　百年神轎重返東港展出 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060170.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 白沙屯媽祖贊境三鶯湧人潮　3童走失警幫尋回 | 社會 | 中央社 CNA
-
-*2026-12-06*
-
-![白沙屯媽祖到三峽、鶯歌地區贊境3天，6日為最後一天，吸引大批香燈腳隨行。（市府提供）中央社記者王鴻國傳真 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1352x900_wmkn_0_C20261206000140.jpg&q=75)
-
-（中央社記者 王鴻國 新北6日電）白沙屯媽祖到新北市三峽、鶯歌地區贊境3天，吸引大批香燈腳隨行，但是也發生3名孩童走失事件。三峽警分局今天表示，所幸在員警熱心協助下，孩童們都平安回到家人身邊。
-
-新北市三峽廣行宮12月4日至6日舉辦「白沙屯拱天宮天上聖母贊境」活動，遶境隊伍行經三峽、鶯歌多條主要幹道與巷弄，今天是最後一天，仍吸引許多香燈腳隨行。
-
-為確保活動期間治安及交通順暢，三峽警分局特別申請警察局其他單位支援，總計動員783名警力及民力投入交通管制、疏導及安全維護工作。隨行民眾人數眾多，但也發生3起孩童走失事件。
-
-三峽分局表示，遶境第2天發生一名5歲男童與家人走散，員警把男童帶返三峽派出所安置，並透過廣播協尋，順利找到同行家屬，讓家人安心接回。
-
-三峽分局表示，今天中午接連發生兩起孩童走失事件。一名8歲男童在遶境隊伍行經安溪國小時，不慎與家人走散，員警發現後，先將男童帶往鄰近便利商店安置。所幸男童記得家人電話，經員警電話聯繫後，男童父親迅速前來接回男童。
-
-三峽分局表示，另一名5歲女童在介壽國小廁所附近與家人走散，員警執勤如廁時恰巧發現，隨即將女童帶回介壽國小穿堂，交由女警照料安撫，再請廣行宮人員協助廣播尋人。女童的奶奶聽見廣播後，終於順利找到孫女，這場虛驚平安落幕。
-
-三峽警分局表示，大型宗教活動往往伴隨大量人潮，孩童容易因一時疏忽與家人走散，呼籲家長及陪同親友，務必隨時留意孩童動向，避免讓孩子獨自離開視線，也可事先讓孩童記住家長聯絡電話，或放置聯絡資訊卡，以利走失時能迅速聯繫。（編輯：管中維）1151206
-
-![新北市三峽廣行宮4日至6日舉辦「白沙屯拱天宮天上聖母贊境」活動，遶境隊伍行經三峽、鶯歌多條主要幹道與巷弄，沿途有許多民眾鑽轎底祈福。（市府提供）中央社記者王鴻國傳真 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1343x900_wmkn_0_C20261206000141.jpg&q=75)
-
-![白沙屯媽祖三峽、鶯歌贊境活動4日起一連3天舉行，期間有3名孩童走失，幸好在員警熱心協助下，孩童都平安回到家人身邊。（翻攝照片）中央社記者王鴻國傳真 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1343x900_wmky_0_C20261206000142.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[白沙屯媽祖贊境三鶯湧人潮　3童走失警幫尋回 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612060169.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 澳洲邦代海灘槍擊案週年　數以千人齊聚悼念 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社雪梨6日綜合外電報導）澳洲雪梨知名景點邦代海灘（Bondi Beach）近一年前發生槍擊，造成15人喪生，是澳洲30年來最嚴重的大規模槍擊案，數以千人今天聚集在邦代海灘，紀念這起攻擊事件。
-
-路透社報導，邦代海灘去年12月14日舉行猶太光明節（Hanukkah）慶祝活動期間驚傳槍擊，震驚澳洲全國。警方表示，兩名攻擊者受到伊斯蘭國（IS）啟發。這起事件促使澳洲改革槍枝法規，政府下令調查反猶太主義。
-
-澳洲總理艾班尼斯（Anthony Albanese）告訴現場群眾：「邦代海灘攻擊事件發生後，你們承受了無法估量的失去與悲痛，但你們仍以某種方式，向澳洲這個偉大國家的其他民眾展現了堅強之意義。」
-
-活動主辦方查巴德邦代（Chabad Bondi）稍早時曾估計，約有1萬5000人將出席紀念邦代海灘攻擊事件一週年活動。查巴德邦代是由邦代猶太社群成員經營的中心。這次週年紀念是依猶太曆計算。
-
-今日有大批警力在場維安，當局表示，將派遣總計1700名警員，維護一系列週年紀念活動的安全。（編譯： 陳正健 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[澳洲邦代海灘槍擊案週年　數以千人齊聚悼念 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060168.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -875,6 +881,40 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[7艘共艦1艘公務船擾台　國軍嚴密監控 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060015.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 澳洲邦代海灘槍擊案週年　數以千人齊聚悼念 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社雪梨6日綜合外電報導）澳洲雪梨知名景點邦代海灘（Bondi Beach）近一年前發生槍擊，造成15人喪生，是澳洲30年來最嚴重的大規模槍擊案，數以千人今天聚集在邦代海灘，紀念這起攻擊事件。
+
+路透社報導，邦代海灘去年12月14日舉行猶太光明節（Hanukkah）慶祝活動期間驚傳槍擊，震驚澳洲全國。警方表示，兩名攻擊者受到伊斯蘭國（IS）啟發。這起事件促使澳洲改革槍枝法規，政府下令調查反猶太主義。
+
+澳洲總理艾班尼斯（Anthony Albanese）告訴現場群眾：「邦代海灘攻擊事件發生後，你們承受了無法估量的失去與悲痛，但你們仍以某種方式，向澳洲這個偉大國家的其他民眾展現了堅強之意義。」
+
+活動主辦方查巴德邦代（Chabad Bondi）稍早時曾估計，約有1萬5000人將出席紀念邦代海灘攻擊事件一週年活動。查巴德邦代是由邦代猶太社群成員經營的中心。這次週年紀念是依猶太曆計算。
+
+今日有大批警力在場維安，當局表示，將派遣總計1700名警員，維護一系列週年紀念活動的安全。（編譯： 陳正健 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[澳洲邦代海灘槍擊案週年　數以千人齊聚悼念 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060168.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2035,43 +2075,3 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[鴻海前11月營收創高突破10兆　第4季估強勁成長 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050152.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 輝達內控風波　投顧：台股短線震盪長線看多 | 證券 | 中央社 CNA
-
-*2026-12-05*
-
-![圖為輝達台灣分公司外觀。 （中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x800_wmky_04971006288_202611300052000000.jpg&q=75)
-
-（中央社記者 何秀玲 台北5日電）輝達因內控重大缺失延後提交季度財報，股價4日挫逾7%。富邦投顧董事長陳奕光接受中央社記者訪問表示，預期下週一台股開盤將面臨考驗，12月16日台指期結算前，不排除跌破4萬點，不過台股基本面良好，維持明年底挑戰5萬5000點的看法，只是「過程將較為顛簸」。
-
-輝達4日向美國證券交易委員會（SEC）提交延遲申報通知，指出公司財務與內控存在重大缺失，雖未造成先前公布的財務報表出現錯誤，但未來恐有重大錯誤未能及時防止或發現的風險。此外，輝達正重新檢視在台灣的部分受管制產品出貨是否符合美國法規。
-
-輝達風波延燒，市場關注科技股賣壓是否波及台股，4日美股全面收黑，其中費城半導體指數重挫6.4%，輝達股價下跌逾7%，台積電ADR下跌4.69%，不過台指期夜盤小漲16點。
-
-陳奕光今天接受中央社記者採訪表示，目前輝達在台灣的相關產品出貨情況受到檢視，後續發展有待觀察。儘管輝達股價重挫，台指期夜盤反而微幅上漲，但考量台積電ADR下跌，他認為「下週一台股開盤將面臨考驗」。
-
-他預期，12月16日台指期結算前，市場面臨期貨及現貨賣壓，台股可能在4萬點附近震盪，不排除跌破4萬點；16日之後，隨著法人及集團作帳行情展開，台股有機會回升至4萬2000點至4萬3000點。
-
-富邦投顧日前於2027富邦財經趨勢論壇預估，台股有機會挑戰5萬5000點。對於輝達風波，陳奕光表示，對明年第1季台股持續向上的看法不變，而明年1月台積電法人說明會將是農曆年前的重要觀察指標，預期明年台積電獲利可望維持年成長。
-
-他認為，台股基本面良好，即使短線受到利空消息衝擊，市場將評估股價修正後的投資價值，因此維持明年底台股挑戰5萬5000點的目標。（編輯：翟思嘉）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[輝達內控風波　投顧：台股短線震盪長線看多 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050106.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

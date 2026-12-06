@@ -118,6 +118,16 @@ Choosing the word of the year is "something you’re always thinking about", say
 
 
 ---
+## Chicago Med star Marlyne Barrett dies aged 48
+
+*2026-12-06*
+
+The TV actress, who also appeared in The Wire, died after a "brief illness", a representative told People magazine.
+
+> 原文出處：[Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## The battle to boost children's speaking skills in the age of screens
 
 *2026-12-06*
@@ -145,16 +155,6 @@ This week's weather is forecast to be less disruptive and remain fairly mild for
 The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".
 
 > 原文出處：[Hamas military chief killed in overnight Gaza strike](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Chicago Med star Marlyne Barrett dies aged 48
-
-*2026-12-06*
-
-The TV actress, who also appeared in The Wire, died after a "brief illness", a representative told People magazine.
-
-> 原文出處：[Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -295,13 +295,3 @@ Rory McIlroy says "disappearing for a few months sounds like a nice thing to do"
 England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.
 
 > 原文出處：[Tongue ruled out of South Africa tour](https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Who has qualified for 2027 Women's World Cup?
-
-*2026-12-06*
-
-BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.
-
-> 原文出處：[Who has qualified for 2027 Women's World Cup?](https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
