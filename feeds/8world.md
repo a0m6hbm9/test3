@@ -1,6 +1,100 @@
-## 男子将行动电源投入瓶罐回收机致损坏 警方介入调查
+## 华助会明年财政赤字料扩大至900万元 每月捐款额将调高
 
-*2026-12-06*
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Mlts2VtO--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_cdac_event.jpg%3Fitok%3DP_9knsYa&q=75)
+
+华助会一年一度的“准备上学咯！”活动今年迈入第23个年头，并回到华助会总部举行，约1000户受惠家庭到场参加活动。
+
+华社自助理事会明年将拨出5283万元，加强对低收入家庭和孩童童的援助，也会降低申请补习计划和助学金的家庭收入门槛。 随着援助工作不断扩大，华助会明年的财政赤字预料增加两倍至900万元。华助会董事会主席王乙康透露，理事会计划调高华族社群对华助会的每月捐款额，但最低收入群体的捐款额预计维持不变。 华助会今天（6日）举行一年一度的“准备上学咯！”活动。迈入第23个年头的这项活动今年回到华助会总部举行，约1000户受惠家庭到场参与活动。 社会政策统筹部长兼保健卫生部长、华助会董事会主席王乙康也到场同受惠家庭交流。
+
+王乙康接受媒体访问时指出，华助会今年的财政预算为4400万元，明年预计将增至近5300万元，财政赤字也预计将从今年的300万元扩大到明年的900万元。 他说，随着援助工作和需要帮助的人越来越多，华助会面临的财政压力也越来越大，相信其他自助团体也面对同样的挑战。 华助会已向慈善机构寻求资助，虽然取得一些进展，但仍不足以填补赤字。此外，不少慈善机构只对指定课程或项目拨款，因此华助会在动用这些资金时也受到一定限制。 王乙康指出，调高华族社群对华助会的每月捐款额在所难免，但华助会将谨慎制定调整方案。 “最低收入的家庭，我们希望不要有任何调整。现在他们每个月捐五角钱，不要去改变它，继续五角钱。收入比较高的可能增加五角或一块钱，收入最高的可能就每个月多出几块钱吧。” 王乙康也呼吁华社继续支持华助会，不要退出每月自动扣款的捐款计划，让华助会能够帮助更多弱势群体。
+
+为了让更多家庭获得教育援助，华助会明年将降低申请补习和助学金计划的门槛，把家庭总月入顶限从4800元调高到5300元，家庭人均月入顶限则从1400元调高到2000元。 华助会预计，随着收入条件放宽，明年补习计划的学生名额将增加16%，助学金受惠人数则增加9%。
+
+华助会明年也将进一步加强“种草植树”策略，在扩大援助范围的同时，为有需要的群体提供更深入和持续的支持。 华助会将聚焦玩乐、兴趣、导师指导和家庭四大领域，帮助孩子建立自信、发掘自身长处和兴趣，以及同值得信赖的成年人建立良好关系，同时加强家庭对孩子的支持。 王乙康指出，过去几年，华助会已推出多项新课程，并同多所学校合作，通过游戏帮助孩子更好地学习，以及发掘他们在学业以外的才华。 他也希望华助会的工作人员能够成为孩子的榜样，在成长的关键阶段给予他们引导。
+
+华助会今年也通过“准备上学咯！”计划，协助约8500户低收入家庭为新学年做好准备。 每户符合资格的家庭将获得400元家庭电子礼券，可通过SimplyGo支付交通费，也可在参与计划的商家使用，以减轻家庭日常和孩子上学的相关开销。
+
+华助会也将扩大社区服务网络，方便更多家庭参与各项计划和使用相关服务。 王乙康透露，华助会计划在2030年之前增设五间服务中心。 首间位于榜鹅北岸的“华助会@榜鹅”新中心预计将在明年第三季末启用，适逢华助会成立35周年。 华助会此前已同当地居民举行两场交流会，以进一步了解居民的需求。
+
+> 原文出處：[华助会明年财政赤字料扩大至900万元 每月捐款额将调高](https://www.8world.com/singapore/cdac-ready-for-school-3361936)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hnxDGuGi--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fsoh_rui_yong_byd_singapore_intl_marathon_day_3.jpg%3Fitok%3DGHbFM9Dt&q=75)
+
+我国长跑名将苏睿勇拿下新加坡国际马拉松男子组冠军，勇夺七连冠。（图：比亚迪新加坡国际马拉松）
+
+新加坡国际马拉松赛今天（6日）落下帷幕。我国长跑名将苏睿勇拿下男子组冠军，勇夺七连冠，并赢得3万元冠军奖金。
+
+女子组的桂冠则被卫冕冠军施文丽收入囊中。这也是她连续第四次赢得这个项目的冠军。
+
+专业组方面，埃塞俄比亚选手阿莱穆和白罗斯选手马祖罗纳克分别获得男女组冠军。
+
+Singapore Marathon ends with Soh Rui Yong and Shi Wenli winning men's and women's titles
+
+The Singapore Marathon concluded today (Dec 6). Singapore distance-running star Soh Rui Yong won the men's title, claimed a seventh straight victory and took home the S$30,000 winner's prize.
+
+Defending champion Rachel See retained the women's crown, making it her fourth consecutive title in the event.
+
+In the open category, Ethiopia's Dechasa Alemu and Belarus' Volha Mazuronak won the men's and women's titles respectively.
+
+新加坡国际马拉松赛（Singapore International Marathon）今天（6日）落下帷幕。
+
+我国长跑名将苏睿勇拿下男子组冠军，勇夺七连冠。
+
+苏睿勇的夺冠成绩是2小时3分33秒。他赢得了3万元的冠军奖金。这个金额也是上一届赛事冠军奖金的三倍。
+
+女子组的桂冠，则被卫冕冠军施文丽收入囊中。她以3小时1分58秒的成绩第一个冲过重点线。
+
+这不但是她连续第四次赢得这个项目的冠军，也是她职业生涯第六次赢得这个项目的冠军。
+
+专业组方面，埃塞俄比亚选手阿莱穆（Dechasa Alemu）和白罗斯选手马祖罗纳克（Volha Mazuronak）则分别获得男女组的冠军。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Mebiffb---%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Frachel_see_byd_singapore_intl_marathon_day_3.jpg%3Fitok%3DmxP7fzcA&q=75)
+
+女子组的桂冠被卫冕冠军施文丽收入囊中，连续第四次赢得这个项目的冠军，也是职业生涯第六次赢得这个项目的冠军。（图：比亚迪新加坡国际马拉松）
+
+Singapore International Marathon
+
+> 原文出處：[新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军](https://www.8world.com/singapore/singapore-international-marathon-soh-rui-yong-rachel-see-national-champions-3361931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 我国计划首次委任常驻阿曼大使 加强两国外交关系
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--72wTU7kf--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Ftharman_in_oman.jpg%3Fitok%3DearBSa0P&q=75)
+
+我国计划首次委任常驻阿曼大使，进一步加强在当地的外交联系。正在阿曼进行国事访问的尚达曼总统表示，这体现了我国致力于深化同阿曼的双边伙伴关系，以及加强在海湾地区外交联系的决心。
+
+尚达曼总统在阿曼首都马斯喀特受到阿曼苏丹海赛姆的欢迎。两国领导人重申两国长久以来的友好关系，并就区域和国际课题交换意见。
+
+两国领导人也强调维护国际水域航行自由的重要性，并欢迎亚细安与海湾阿拉伯国家合作委员会日益密切的关系，希望双方在贸易、投资和互联互通等领域进一步深化合作。
+
+Singapore plans to appoint its first resident ambassador to Oman to strengthen bilateral ties
+
+Singapore plans to appoint its first resident ambassador to Oman to further strengthen its diplomatic presence there. President Tharman, who is on a state visit to Oman, said this reflected Singapore's commitment to deepening its bilateral partnership with Oman and strengthening its diplomatic links in the Gulf region.
+
+In Muscat, President Tharman received a ceremonial welcome from Oman's Sultan Haitham Bin Tarik. The two leaders reaffirmed the longstanding friendship between their countries. They also exchanged views on regional and global developments, including the situation in the Middle East.
+
+Both leaders stressed the importance of upholding freedom of navigation in international waters. They also welcomed growing ties between ASEAN and the Gulf Cooperation Council and expressed hopes for deeper cooperation between both sides, in areas like trade, investment and connectivity.
+
+我国计划首次在阿曼委任常驻大使，以提升新加坡在当地的外交影响力。正在阿曼进行国事访问的尚达曼总统表示，这体现了我国致力于加强与阿曼的双边伙伴关系，以及深化在海湾地区立足点的决心。
+
+尚达曼总统抵达马斯喀特后，受到了阿曼苏丹海赛姆的热烈欢迎。两位领导人重申两国之间长久以来的友好关系，并就包括中东局势在内的区域和国际课题交换意见。
+
+总统也感谢阿曼在今年早些时候，中东地区航空交通受阻时，为我国公民返回新加坡提供协助，同时肯定阿曼在促进区域对话，缓和紧张局势方面所发挥的作用。
+
+两位领导人还强调，维护国际水域航行自由的重要性。他们对亚细安与海湾合作委员会，日益密切的关系表示欢迎，并希望双方能在贸易、投资和互联互通等领域进一步深化合作。
+
+Tharman Shanmugaratnam
+
+> 原文出處：[我国计划首次委任常驻阿曼大使 加强两国外交关系](https://www.8world.com/singapore/tharman-in-oman-3361926)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 男子将行动电源投入瓶罐回收机致损坏 警方介入调查
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9No9q8Mr--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fdesign_untitled_6.png%3Fitok%3D33duoEEX&q=75)
 
@@ -267,72 +361,6 @@ Meanwhile, Block 726 Clementi West Street 2 Market and hawker centre, Kim Keat P
 另外，目前因维修和重新粉刷工程而关闭的金文泰西2街第726座巴刹与小贩中心、金吉坊巴刹与熟食中心和直落布兰雅坡巴刹，工程预计分别于这个月27日、13日和31日完成。
 
 > 原文出處：[全岛17个小贩中心 明天起陆续关闭清洗](https://www.8world.com/singapore/hawker-centre-closed-for-cleaning-3361631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 轿车撞上马路分界堤 41岁男司机涉毒驾被捕
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NQ18kd-G--%2Fc_crop%2Ch_956%2Cw_1701%2Cx_655%2Cy_449%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_10.32.53_am.jpeg%3Fitok%3Dgksky64C&q=75)
-
-一辆轿车疑似打滑撞上马路分界堤，41岁男司机涉毒被捕。（图：Telegram/SGRoad Blocks/ Traffic News）
-
-史蒂尔路星期五（4日）清晨发生车祸，一辆白色轿车疑似打滑撞上马路分界堤，围栏被撞坏，车头损毁。
-
-警方在车内发现电子烟烟弹和吸毒用具，41岁男司机涉嫌在毒品影响下驾驶及涉及毒品相关罪行被捕。
-
-涉及电子烟的违例行为已交由卫生科学局处理，毒品相关罪行则由中央肃毒局调查。
-
-On 4 December 2026 at 4.40am, the Police were alerted to an accident involving a car which was believed to have self-skidded along Still Road.
-
-A 41-year-old male car driver was arrested for suspected drug related offences and driving under the influence of drugs.
-
-A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-related offence has been referred to the Health Sciences Authority, and the suspected drug-related offences have been referred to the Central Narcotics Bureau. Investigations are ongoing.
-
-一辆轿车疑似打滑撞上马路分界堤，41岁男司机涉毒被捕。网民在社交媒体发布的照片显示，一辆白色轿车撞上马路分界堤，整辆车停在分界堤上，围栏被撞坏，车头损毁。警方答复《8视界新闻网》询问时证实，在星期五（4日）清晨4点40分左右接到通报，指史蒂尔路（Still Road）发生一起交通事故，汽车相信是自行打滑。警方随后在男子车上搜出电子烟烟弹和吸毒用具。“41岁男司机因涉嫌触犯毒品相关罪行，以及在毒品影响下驾驶而被捕。”当局表示，涉及电子烟的违例行为已交由卫生科学局处理，涉及毒品的相关罪行则由中央肃毒局调查。
-
-> 原文出處：[轿车撞上马路分界堤 41岁男司机涉毒驾被捕](https://www.8world.com/singapore/car-skids-and-crashes-in-still-road-3361606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1hd5pBut--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DPn5CB3BL&q=75)
-
-新加坡渣打银行的网上和手机银行服务中断近一天仍未恢复。截至今天（6日）早上9点，相关服务仍无法使用。 渣打银行昨天（5日）下午2点左右在Facebook发文说，网上和手机银行服务暂时无法使用，并对所造成的不便致歉。渣打银行 昨天答复《8视界新闻网》 询问时证实消息，并表示正设法尽快恢复服务，但没有透露服务中断的原因。 今天早上仍有许多用户在渣打银行昨天的贴文留言，投诉银行服务至今尚未恢复，其中一些用户表示，从昨天早上7点开始就已无法登录。 有用户留言说，原本规划好的接下来两天的转账交易都受影响，而且银行迟迟未通知服务何时能恢复。银行回复留言时说，系统正进行维修，并称会尽快恢复服务。 有用户愤怒留言称自己在紧急护理中心并且须留医治疗和缴费，但都无法进行。银行仅以统一理由回复这名用户，指如果需要进行紧急交易，可拨打银行24小时客户联系中心6747 7000求助。 也有用户留言质疑银行为何会在白天进行维修，而且在切断服务前，完全没有向用户发出通知。 有用户表示至今未收到任何手机简讯或电邮通知，认为银行和客户的沟通存在问题。 有用户留言认为银行网上和手机服务白天中断很不寻常，质疑系统是否遭网络攻击或出现大规模故障。不过，银行并未说明是否发生上述情况。 根据渣打银行在网站发布的通知，集团表示有鉴于网络安全环境不断变化，银行在提升银行服务的过程中，决定实施额外的安全管控措施。作为预防措施，银行暂时停止多个市场的网上和手机银行服务。 银行表示，目前正全力落实额外的安全管控措施，争取尽快恢复服务。如果客户需要协助，可致电客服中心、使用自助银行服务，或前往银行分行寻求帮助。
-
-![渣打网上和手机银行服务暂无法使用 银行：正努力恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iXh0ti9Y--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2F3846882-20171006-sg-stanchart-inquiry-2.jpg%3Fitok%3D7lrERnbH&q=75)
-
-> 原文出處：[渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://www.8world.com/singapore/standard-chartered-services-down-3361571)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 288人围篝火共舞 正华居民创全国纪录
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--pC4V8LRi--%2Fc_crop%2Ch_900%2Cw_1600%2Cx_0%2Cy_156%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fimg_2558.jpg.jpeg%3Fitok%3DIR0nBFIt&q=75)
-
-正华区288名居民围着篝火共舞7分34.20秒，创下我国最长篝火舞蹈纪录。（图：人民协会）
-
-正华区288名居民、基层领袖和义工在正华中学围着篝火共舞7分34.20秒，创下我国最长篝火舞蹈纪录。
-
-居民在星期六（5日）晚上创下的这项纪录，已列入新加坡纪录大全。
-
-这项挑战是武吉班让正华民众俱乐部马来活动执行委员会举办的第二届社区家庭露营活动的一部分。为期两天一夜的活动让居民有机会共聚交流。
-
-活动吸引超过80个家庭参加，荷兰—武吉知马集选区议员谢秉辉也参与活动。
-
-居民一起搭帐篷、玩团队游戏、烧烤聚餐和参加篝火表演等活动，让不同世代的家庭成员有机会分工合作，也增进邻里之间的交流。
-
-谢秉辉表示，希望社区里的孩子从小就认识自己的邻居。家庭露营活动也让一家大小暂时放下电子设备，远离忙碌的日常生活，享受人与人之间真实交流的乐趣。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WkmqISe2--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F0001_5th_dec_-_zhenghua_community_family_camp_2026_whatsapp_image_2026-12-05_at_21.55.00.jpg.jpeg%3Fitok%3D19UKEikI&q=75)
-
-正华区288名居民围着篝火共舞7分34.20秒，创下我国最长篝火舞蹈纪录。（图：人民协会）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zq3eW8ae--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F0001_5th_dec_-_zhenghua_community_family_camp_2026_dsc03827.jpg.jpeg%3Fitok%3DlGthk4Ln&q=75)
-
-居民在星期六（5日）晚上创下的最长篝火舞蹈纪录，已列入新加坡纪录大全。（图：人民协会）
-
-> 原文出處：[288人围篝火共舞 正华居民创全国纪录](https://www.8world.com/singapore/zhenghua-longest-campfire-dance-3361551)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
