@@ -6,7 +6,7 @@
 官方網站：https://cofacts.tw/
 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-內容深度：完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB
+內容深度：完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB；wsrv 失敗時自動改試 wsrv+DDG（external-content.duckduckgo.com/iu）組合，再不行改試 wsrv+i3.wp.com 組合（wp.com 只收無參數圖片）
 
 用法：
     python3 cofacts.py
@@ -36,7 +36,10 @@ HTTP 快取（平價 revalidation，同 rthk.py 一套設計）：
     · 自由執行緒：喺 free-threaded build（python3.14t，PEP 703／779）會自動用多條 worker
       threads（每條獨立 client），所有共享統計以 threading.Lock 保護；一般 build 用單一 loop
     · 圖片：全部經 wsrv.nl CDN（w=800、webp），q=75 起步每輪 -5 至 q=1，
-      HEAD 檢查確保每張 ≤100 KB，失敗逐張記錄原因
+      HEAD 檢查確保每張 ≤100 KB，失敗逐張記錄原因；
+      wsrv 直連失敗（failed／timed out／refused／denied）時，自動改試
+      wsrv+DDG（external-content.duckduckgo.com/iu/?u=）組合，再不行改試
+      wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，query 自動剝走）
 
 生產級配置：SIGTERM 優雅關機、UTF-8 輸出重設、指數退避重試、UA 輪換、原子寫入、檔案日誌
 
@@ -610,6 +613,9 @@ async def optimize_item_images(client, item):
                 img["src"] = chosen
                 img["loading"] = "lazy"
                 COUNTERS["changed"] += 1
+            for attr in ("srcset", "sizes"):
+                if attr in img.attrs:
+                    del img.attrs[attr]
             COUNTERS["total"] += 1
 
     for img in soup.find_all("img"):
