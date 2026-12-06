@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>Global Voices 全球之聲（繁體中文）（轉載 feed）</title>
+    <title>Global Voices 全球之聲（繁體中文）</title>
     <link>https://zht.globalvoices.org/</link>
     <description>Global Voices 全球之聲（繁體中文） 自動轉載 ─ 授權：CC BY 3.0</description>
     <generator>rss_sources pipeline</generator>

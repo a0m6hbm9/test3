@@ -1,10 +1,10 @@
-# 中央社 CNA 全球書面語新聞（轉載彙整）
+# 中央社 CNA 全球書面語新聞
 
 - 官方網站：https://www.cna.com.tw/
-- 授權條款：版權屬中央通訊社（中央社 CNA） and the public
-- 轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
+- 授權條款：版權屬中央通訊社（中央社 CNA）及公眾
+- 轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 12:11 UTC
+- 最新文章時間：2026-12-06 12:37 UTC
 
 ## 沈伯洋競總最後開放日  小水滴一早湧入排領文宣品 | 政治 | 中央社 CNA
 
@@ -30,7 +30,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[沈伯洋競總最後開放日  小水滴一早湧入排領文宣品 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060031.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[沈伯洋競總最後開放日  小水滴一早湧入排領文宣品 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060031.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -64,7 +64,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[有效票袋掉新北市街頭　大安區公所：未裝過任何選舉票備用袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060022.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[有效票袋掉新北市街頭　大安區公所：未裝過任何選舉票備用袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060022.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -104,7 +104,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050209.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050209.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -142,7 +142,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[傳盧秀燕北中設辦公室　藍委籲黨內太陽及早表態勿失先機 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050208.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[傳盧秀燕北中設辦公室　藍委籲黨內太陽及早表態勿失先機 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050208.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -182,7 +182,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[婦團肯定女性議員當選比例首破4成  盼縮小城鄉差距 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050162.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[婦團肯定女性議員當選比例首破4成  盼縮小城鄉差距 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050162.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -218,7 +218,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[雲林斗南阿丹里長選舉差1票當選　驗票出爐未翻盤 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050101.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[雲林斗南阿丹里長選舉差1票當選　驗票出爐未翻盤 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050101.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -256,7 +256,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[賴總統選後整軍　策勵營助新科首長兌現政見 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050048.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[賴總統選後整軍　策勵營助新科首長兌現政見 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050048.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -296,27 +296,23 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[張峻陣營指2票所投票比領票多　選委會：以法院說法為主 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612040306.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[張峻陣營指2票所投票比領票多　選委會：以法院說法為主 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612040306.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
-## 澎湖家扶歲末送暖  陪伴弱勢抗貧過冬 | 地方 | 中央社 CNA
+## 毒駕拒檢加速逃逸自撞　屏東警圍捕送辦 | 社會 | 中央社 CNA
 
 *2026-12-06*
 
-![澎湖家扶中心「寒冬暖暖 幸福滿滿」歲末送暖親子園遊會，6日在文澳市場廣場登場，澎湖縣政府、澎湖防衛部等人一起以行動力挺「陪伴抗貧．守護未來」。中央社 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1832x900_wmky_0_C20261206000020.jpg&q=75)
+![屏東縣警察局潮州分局員警6日凌晨1時許執行勤務時，險與黑色車輛發生擦撞，鳴笛示意停車受檢，林姓駕駛卻逃逸最後自撞遭逮，驗出毒品反應遭送辦。（潮州警分局提供）中央社記者李卉婷傳真 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x900_wmkn_0_C20261206000029.jpg&q=75)
 
-（中央社澎湖縣6日電）澎湖家扶中心歲末送暖親子園遊會今天登場，湧入逾千人參與，澎湖府會代表以行動力挺陪伴抗貧過冬，陪伴孩子培養迎向未來的能力。
+（中央社記者 李卉婷 屏東縣6日電）林姓男子今天凌晨開車行經屏東縣潮州鎮路段時，險些與員警發生擦撞，警方示意停車，林男拒檢逃逸最後自撞，警方查獲依托咪酯煙彈、安非他命，也驗出毒品反應，將他依法送辦。
 
-澎湖家扶中心「寒冬暖暖 幸福滿滿」歲末送暖親子園遊會，今天在文澳市場廣場登場，澎湖縣政府參議洪棟霖、議會秘書長鄭嘉薇、澎湖防衛指揮部政戰主任莊霈霖、扶幼主委蕭文碩等人一起以行動力挺「陪伴抗貧．守護未來」。
+屏東縣警局潮州分局四林派出所副所長何泓駒今天接受媒體聯訪表示，今天凌晨1時許，員警執行巡邏勤務時，於潮州鎮光明路段發現一部黑色自小客車轉彎車速過快，還險與員警發生擦撞，遂鳴笛示意停車受檢，但41歲駕駛林姓男子竟不服稽查而加速逃逸，車上另有一名38歲黃姓女子。
 
-澎湖家扶歲末送暖親子園遊會，現場有各界贊助的110個愛心園遊攤位，提供給縣內300戶受扶助家庭歲末最溫暖的祝福，澎湖防衛部與澎湖科大更是出動官兵與學生擔任志工，讓扶助的弱勢家庭感受到滿滿關懷與溫暖。
+警方說明，為防止林男造成其他用路人生命危害，調派優勢警力攔截圍捕，林男逃逸行經潮州鎮台一線南下車道時，為規避前方巡邏汽車查緝，失控自撞一旁修車廠的盆栽。
 
-澎湖家扶歲末送暖親子園遊會，現場除了澎防部鎮疆舞獅隊、幼兒園鼓聲、氣球達人等輪番演出外，家扶中心成立國樂才藝班也首度相，現場還有摸彩大獎等，讓活動熱鬧不已。
-
-澎湖家扶主任黃俊駥表示，家扶中心在澎湖深耕55年，感謝地方響應並全力支持歲末送暖親子園遊會，挹注生活民生物資、愛心園遊券與1200元禮券等，為弱勢家庭補充生活資源、增添生活溫暖。（編輯：李淑華）1151206
-
-![澎湖家扶中心「寒冬暖暖 幸福滿滿」歲末送暖親子園遊會，6日在文澳市場廣場登場，現場提供地方各界贊助的110個愛心園遊攤位，吸引滿場的人潮。中央社 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1403x900_wmky_0_C20261206000019.jpg&q=75)
+經強制駕駛及乘客離車後，警方當場查獲第一級毒品依托咪酯煙桿、煙彈、粉末及第二級毒品甲基安非他命，經對林男實施唾液快篩呈現二級毒品反應，全案依涉嫌毒品案、公共危險罪案移送偵辦。（編輯：張銘坤）1151206
 
 ---
 
@@ -334,7 +330,165 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[澎湖家扶歲末送暖  陪伴弱勢抗貧過冬 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060053.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[毒駕拒檢加速逃逸自撞　屏東警圍捕送辦 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612060061.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 2男子酒後搭車遭拒持電擊棒威嚇　桃園警逮2人送辦 | 社會 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社記者 吳睿騏 桃園6日電）桃園市2名男子今天凌晨酒後欲搭乘計程車，但因酒醉行為脫序遭拒，2人竟持電擊棒並以言語威嚇駕駛。警方獲報立即趕赴現場，將2名男子當場制伏依現行犯逮捕，全案依法移請偵辦。
+
+桃園市警局桃園分局武陵派出所巡佐姜之維接受媒體聯訪表示，今天凌晨0時39分許，李男（53歲）及許男（56歲）酒後於桃園區中正路欲搭乘計程車，但計程車司機見2人酒醉行為脫序不願搭載。不料李男竟出口辱罵並出言恐嚇，許男更拿出隨身攜帶的電擊棒追逐司機。
+
+姜之維指出，武陵派出所員警獲報後，立即趕赴現場，迅速控制2人並進行盤查，當場起獲許男持有的電擊器。過程中，2人因酒醉情緒激動不願配合盤查，員警隨即合力將2人制伏並依現行犯逮捕，調查後依恐嚇等罪嫌依法移請偵辦。
+
+桃園分局聲明，不容許任何人以暴力、恐嚇等方式危害他人安全，任何人以暴力滋擾社會秩序，警方必定嚴正執法，絕不寬貸。（編輯：張銘坤）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[2男子酒後搭車遭拒持電擊棒威嚇　桃園警逮2人送辦 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612060062.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 新北男見女子未鎖門闖入持刀性侵　還搶走現金遭起訴 | 社會 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社記者 曹亞沿 新北6日電）新北市1名洪姓男子8月間凌晨，見有女子住處房門未上鎖，闖入屋內持刀威脅性侵得逞，事後還拿走女子逾9000元現金。新北地檢署近日依強盜強制性交等罪起訴。
+
+根據起訴書，洪男與被害女子素不相識，今年8月3日凌晨3時許，洪男在新北市三重區看到女子住處僅拉上房門、未上鎖，便闖入屋內，見女子獨自就寢，在現場抓取約30公分的水果刀，高舉刀具恫嚇女子「我手上有刀，不要亂喊亂叫，不然殺了你」，使女子心生畏懼。
+
+洪男性侵得逞後，還拿走女子皮夾內的現金新台幣9000元，及放在桌上的200元才離去。經女子報警偵辦後，新北地檢署認洪男涉犯刑法強盜強制性交、侵入住居等罪起訴，全案適用國民法官法審理。（編輯：張銘坤）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[新北男見女子未鎖門闖入持刀性侵　還搶走現金遭起訴 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612060060.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 台南北門洋香瓜產季到　鹽分地帶孕育獨特口感 | 地方 | 中央社 CNA
+
+*2026-12-06*
+
+![台南市政府農業局與北門區農會6日在北門水晶教堂舉辦洋香瓜產業文化活動，推廣在地生產優質洋香瓜。（台南市農業局提供）中央社記者楊思瑞台南傳真 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1350x900_wmkn_0_C20261206000026.jpg&q=75)
+
+（中央社記者 楊思瑞 台南6日電）台南市北門區一帶栽種的洋香瓜，憑藉沿海鹽分地帶土壤，並透過隧道式棚架栽培、單株留果方式孕育獨特口感，目前正值採收期，自11月中旬進入產季，預計持續至明年1月中旬。
+
+北門區農會與台南市政府農業局今天在北門水晶教堂舉辦洋香瓜產業文化活動，規劃洋香瓜食農教育體驗，帶領民眾認識洋香瓜從栽培、生產到餐桌的歷程，並親手製作「洋香瓜牛奶布丁豆花帕妃杯」及「洋香瓜珠寶盒」，將在地農產融入創意料理。
+
+活動現場除安排在地農民販售新鮮洋香瓜，並邀集台南市青農展售多樣化特色農特產品，另規劃洋香瓜中西式料理PK趣味賽、DIY體驗等項目。
+
+台南市政府副秘書長葉澤山出席開幕儀式致詞表示，台南市洋香瓜種植面積約780公頃，居全國之冠，其中北門區憑藉沿海鹽分地帶特殊土壤環境，孕育外觀亮麗、果肉厚實、甜度高，兼具香氣與口感洋香瓜，品質深受市場肯定，市府持續透過產業文化活動及品牌行銷，協助農民拓展市場。
+
+台南市政府農業局提供資料指出，北門洋香瓜以「卡蜜拉」品種為主，種植面積約62公頃，主要採隧道式棚架栽培，並透過單株留果方式，讓果實養分集中，素有「果中珍品」美譽，果重約1.2至3公斤，自11月中旬起進入產期，預計供應至明年1月中旬，正值品嚐當季鮮果好時節。（編輯：張銘坤）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台南北門洋香瓜產季到　鹽分地帶孕育獨特口感 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060059.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 日本八幡市長休完產假　以寓言形容制度缺陷 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社八幡6日綜合外電報導）日本京都府八幡市長川田翔子成為日本第一個請產假的市長，她前陣子返回工作崗位後直言，請產假面臨的反彈凸顯日本社會以男性為中心所形成的「制度缺陷」。
+
+法新社報導，川田目前36歲，今年7月下旬開始請產假16週，並於9月誕下一名女嬰，成為日本第一個休產假的現任女性地方首長。
+
+她今年稍早宣布請產假後，隨即面臨網路上批評她「不負責任」的聲浪。
+
+川田前陣子重回工作崗位後受訪時表示，她正在敦促議員改革制度，因為現行制度並未明確規定市長請產假的程序。
+
+川田期許，「我的例子能證明，擔任領導職務與生育、養育子女並不衝突。」川田的丈夫是一名國小教師，將請假照顧女兒直到明年3月底。
+
+儘管日相高市早苗去年寫下歷史，成為日本首位女首相，但根據世界經濟論壇（WEF）2026年性別平等排名，日本在145個國家中名列第117。
+
+而日本政壇仍由男性高度主導，女性市長僅占全體市長的4%。部分原因在於日本社會對性別角色的觀念僵化，即使女性出外工作，通常仍被期待負責照顧家庭與家務。
+
+八幡市一名官員表示，大多數民眾支持川田的決定；而針對她的批評主要出現在網路上，有人質疑她無法每天持續在辦公桌前處理公務。
+
+川田這次在辦公室接受法新社訪問，辦公室內一處小型梳妝區還放著吸乳器。
+
+她表示：「普遍存在一種觀念，認為領導者一年365天都必須待在辦公室，至於所有與家庭有關的事情，則交由家人或伴侶處理。」
+
+她表示，而外界幾乎沒關注「我已經推動哪些政策，以及未來計劃推動的事務」。她已擴大學校營養午餐補助、尿布及醫療費用補助，並承諾加碼投資基礎建設，讓八幡市對觀光客及居民更具吸引力。
+
+她直言，另一個問題在於，日本法律並未明文規定市長及部分公職人員產假與陪產假的制度，因此她只能自行摸索出一條路。
+
+其中，她決定休假期間仍領取全額薪水。相較之下，一般員工休假期間通常只能領取原薪資的2/3。她擔心，如果請假就必須減薪，可能會讓女性不願擔任主管職。然而，自行解釋法律「難免會引發質疑，讓人認為你可能以對自己有利的方式運用法律」。
+
+在川田請產假一年多前，川田任命的第二位副市長成為她休假期間填補職務空缺的關鍵。
+
+她也表示，請假期間仍透過會議及線上工具與團隊保持聯繫。
+
+儘管如此，川田推測，有些民眾之所以不認同她請假，在於他們認為請假「會把工作負擔轉嫁給留下來的人」。
+
+她表示，有員工請產假時，其他同事往往得不到額外人力支援，這就是「制度缺陷」，也是以男性為中心所建立的制度所造成的結果。
+
+川田表示，日本社會的情況就像伊索寓言「狐狸與鶴」中的情景：狐狸邀請鶴到家中吃飯，卻故意將湯盛在淺盤裡，讓鶴無法進食。
+
+她形容，「女性就像加入一群狐狸的鶴，被迫遵守狐狸的規則。」（編譯： 楊惟敬 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[日本八幡市長休完產假　以寓言形容制度缺陷 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060058.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -366,13 +520,15 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[曾拒檢逃逸遭鎖定　桃園警車前後包抄通緝犯落網 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612060057.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[曾拒檢逃逸遭鎖定　桃園警車前後包抄通緝犯落網 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612060057.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
 ## 韓國導入AI管理水壩　因應設施老化兼顧檢修安全效率 | 國際 | 中央社 CNA
 
 *2026-12-06*
+
+![韓國水資源公社（K-water）從115年起全面利用智慧系統管理水壩，以往進行高空作業時經常發生危險事故，改為運用無人機就能帶回清晰畫面進行設施檢查。圖為位於大田廣域市與忠清北道清州市交界處的大清水壩。中央社記者楊啟芳大田攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1600x900_wmky_0_C20261206000024.jpg&q=75)
 
 （中央社記者 楊啟芳 大田6日專電）當AI應用已成為潮流，韓國水資源公社（K-water）也利用AI管理水壩，因應極端氣候及設施老化問題，透過即時監測、無人機檢測等技術，讓檢修人員更安全、更有效率，也能預先察覺危險訊號。
 
@@ -394,6 +550,8 @@ K-water從今年開始全面投入系統營運，權星學表示，現在監測�
 
 不過李相益也強調，這套系統主要是負責分析，透過數據預先察覺危險訊號，「最終判斷還是由人來完成」。（編輯：田瑞華）1151206
 
+![當AI應用已成潮流，韓國水資源公社（K-water）也利用AI管理水壩，因應極端氣候及設施老化問題，透過即時監測、無人機檢測等技術，讓檢修人員更安全、更有效率。中央社記者楊啟芳大田攝 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1600x900_wmky_0_C20261206000025.jpg&q=75)
+
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
@@ -410,7 +568,7 @@ K-water從今年開始全面投入系統營運，權星學表示，現在監測�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[韓國導入AI管理水壩　因應設施老化兼顧檢修安全效率 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060056.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[韓國導入AI管理水壩　因應設施老化兼顧檢修安全效率 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060056.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -450,169 +608,7 @@ K-water從今年開始全面投入系統營運，權星學表示，現在監測�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[政院不副署普發2萬元特別條例　蔣萬安：凌駕立法權 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060055.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## CIA局長：烏克蘭軍若守住冬季　普丁明春恐被迫上談判桌 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社華盛頓5日綜合外電報導）美國中央情報局（CIA）局長雷克里夫（John Ratcliffe）今天表示，俄羅斯總統普丁（Vladimir Putin）至少要到明年春季才可能考慮透過外交途徑結束俄烏戰爭。
-
-路透社報導，雷克里夫在加州錫米谷（Simi Valley）雷根總統圖書館（Ronald Reagan Presidential Library）向聽眾表示，克里姆林宮正準備在冬季持續作戰，而烏克蘭則堅守陣地。
-
-不過雷克里夫指出，隨著越來越多俄羅斯民眾目睹烏克蘭以遠程武器攻擊莫斯科與聖彼得堡的目標，普丁可能會被迫重返談判桌。
-
-雷克里夫在雷根國防論壇（Reagan National Defense Forum）發表演說時表示：「普丁基本上已經做出承諾，今年冬天就是烏克蘭人…潰敗的時候。如果這件事沒有發生，我認為就連他也將不得不考慮一些他現在不願接受的外交選項。」
-
-俄羅斯駐美大使館未立即回應媒體就雷克里夫上述談話提出的置評請求。
-
-雷克里夫表示，他曾前往俄羅斯，向俄羅斯領導人更清楚地說明戰爭的情勢。
-
-雷克里夫說：「普丁收到的烏克蘭戰況評估，比我們的情報所反映的情況還要樂觀。目前戰場局勢幾乎陷入戰略僵局…坦白說，如果把投入與產出等因素納入考量，俄羅斯的表現並不好。」
-
-美國情報指出，烏克蘭人「將能夠在未來幾個月內守住陣地」。
-
-美國總統川普和烏克蘭和平談判代表庫許納（Jared Kushner）和魏科夫（Steve Witkoff）一再表示，莫斯科當局希望達成協議，結束普丁於2022年2月發動的戰爭，但俄羅斯仍持續攻擊烏克蘭境內目標。上一輪重要談判於上個月舉行。（編譯： 陳昱婷 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[CIA局長：烏克蘭軍若守住冬季　普丁明春恐被迫上談判桌 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060054.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 林廷翰婉拒任兒少處長　謝國樑尊重：續推大膽啟用年輕人 | 地方 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社記者 王朝鈺 基隆6日電）曾代表台灣民眾黨參選基隆市議員的林廷翰今天婉拒出任基隆市政府兒童及少年事務處長，市長謝國樑隨後在臉書表示，有些不捨也完全尊重，未來仍會朝「大膽啟用年輕人」方向前進。
-
-連任成功的謝國樑4日受訪表示，邀請林廷翰擔任兒少處長，持續強化藍白合作，引起外界質疑謝國樑酬庸，且24歲的林廷翰太年輕經歷不足等，不過，也有人認為林廷翰具備公衛專業，且曾任行政院與基隆市兒少代表及基隆市政府副發言人，熟悉兒少權益及市府運作。
-
-林廷翰上午在臉書（Facebook）發文指出，經過深思熟慮後，決定婉拒謝國樑的邀請，現階段先回歸學業，完成碩士論文。為基隆付出的初衷不會改變，會繼續充實自己，帶著善良與勇氣，踏實走好未來的每一步。
-
-謝國樑隨後也在臉書發文表示，「基隆有愛，為了下一代」一直是他從事公共事務、擔任市長最核心的初衷，因為心裡想著下一代，他一向的風格就是多給年輕人機會去嘗試、歷練，讓有熱忱的新生代有機會為家鄉貢獻所長。
-
-謝國樑指出，得知林廷翰因為需要先完成學業、持續精進專業能力，而婉拒擔任兒少處長，心裡確實有些不捨，但他非常理解也完全尊重，在人生現階段先充實自己、把專業打得更深更穩，對未來發展絕對是件好事。
-
-謝國樑說，未來他還是會朝「大膽啟用年輕人」的方向前進，就像運動部長李洋，在擔任部長之前同樣沒有政治經歷，但憑藉自身的專業實力與拚勁，在任內展現亮眼表現，這證明只要願意給年輕人舞台，他們就能發揮無限潛力，持續給年輕人機會將是市府不會停止的市政方針，未來會繼續秉持這份信念，為基隆廣納更多優秀的青年人才，陪伴大家一起成長。（編輯：張銘坤）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[林廷翰婉拒任兒少處長　謝國樑尊重：續推大膽啟用年輕人 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060052.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 中日關係惡化日企派駐減少　北京日校學生人數逐年下降 | 兩岸 | 中央社 CNA
-
-*2026-12-06*
-
-![圖為日本與中國國旗。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261005%2F960x659_wmkn_535716163836_0.jpg&q=75)
-
-（中央社台北6日電）中日關係惡化背景下，日本企業減少派駐人員，加上中國近年發生數起日童遭襲擊事件，北京日人學校在學人數逐年下降，目前僅186名學生，而最多時曾有688人。
-
-共同社中文網報導，北京日本人學校今年適逢建校50週年，5日在北京市內的飯店舉行紀念活動。學校目前共有186名學生，人數呈下降趨勢，背後原因在於日中關係惡化，日資企業派駐人員減少以及對孩子安全的擔憂。
-
-報導引述北京日本人學校說，在中國經濟增長顯著的2000年代後半期，在校生最多時曾達到688人。
-
-對此，日本駐中國大使金杉憲治致詞時表示，「願努力加強學校安全，同時為進一步完善教育內容和環境提供支持」。
-
-曾在北京日人學校就讀小學四、五年級的前花樣滑冰運動員高橋成美透過視訊表示，「那兩年過得非常開心。希望大家儘量珍惜當下的每一分每一秒，努力學習和運動，讓這些經歷在將來發揮作用」。
-
-報導提到，中國境內日本人學校近年接連發生讓人痛心的事件，2024年6月在江蘇省蘇州市，一對日本母子在等待日本人學校的校車時遭一名男子持刀襲擊，而試圖制止行兇的中國女性喪生；同年9月在廣東省深圳市則有日本男童遇襲而身亡。（編輯： 周慧盈 /邱國強）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[中日關係惡化日企派駐減少　北京日校學生人數逐年下降 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060051.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 南韓內政部長提名人失言惹議　在野黨籲總統撤回提名 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社首爾6日綜合外電報導）南韓內政部長提名人韓俊鎬（Han Jun-ho）今天為過去形容新加坡是全球「最骯髒種族居住地」的言論道歉。
-
-法新社報導，現年52歲、曾任電視主播的國會議員韓俊鎬獲總統李在明（Lee Jae Myung）提名，將掌管負責公共安全及外籍居民支持政策的部會。
-
-南韓媒體4日報導，韓俊鎬2011年接受韓國文化廣播公司（MBC）旗下部落格訪問時，曾發表涉及新加坡的爭議言論。
-
-韓俊鎬當時說，「新加坡住著華裔、馬來裔和印度裔人士，是世界上最骯髒種族共同生活的國家，但那裡卻很乾淨，不是嗎？」
-
-他還說，「其實新加坡人並沒有那麼聰明，在那裡留學的韓國學生比較聰明」。他並表示，儘管自己認為新加坡面臨一些發展障礙，他仍對這個島國的經濟成長狀況感到好奇。
-
-韓俊鎬今天向法新社發布簡短聲明稱，「我為自己在那次訪談中欠缺思慮的言論道歉。」
-
-南韓在野黨議員則呼籲李在明撤回提名，認為韓俊鎬不適合出任內政部長。
-
-議員李俊錫（Lee Jun-seok）5日在臉書發文表示，內政部長要負責促進多元文化社會的凝聚力，「平等尊重所有人，是這項職務的基本要求」。
-
-他呼籲對撤回韓俊鎬的提名，以「展現韓國堅守不容忍種族歧視的原則」。
-
-此外，韓俊鎬的學經歷也遭質疑，被指與相關資料有出入。
-
-韓俊鎬將接受國會人事聽證會審查，但無須國會批准，總統仍可任命他出任部長。（編譯： 施施 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[南韓內政部長提名人失言惹議　在野黨籲總統撤回提名 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060050.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[政院不副署普發2萬元特別條例　蔣萬安：凌駕立法權 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060055.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -654,7 +650,7 @@ K-water從今年開始全面投入系統營運，權星學表示，現在監測�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[黃國昌：國民黨2028若要繼續合作　說到做到才是重點 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060028.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[黃國昌：國民黨2028若要繼續合作　說到做到才是重點 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060028.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -682,7 +678,7 @@ K-water從今年開始全面投入系統營運，權星學表示，現在監測�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[7艘共艦1艘公務船擾台　國軍嚴密監控 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060015.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[7艘共艦1艘公務船擾台　國軍嚴密監控 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060015.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -732,7 +728,7 @@ K-water從今年開始全面投入系統營運，權星學表示，現在監測�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[義大利郵報專訪　林佳龍：與台灣合作製造將成未來趨勢 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060007.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[義大利郵報專訪　林佳龍：與台灣合作製造將成未來趨勢 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -768,7 +764,7 @@ K-water從今年開始全面投入系統營運，權星學表示，現在監測�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[國防部：明年教召12/9開放上網查詢　無試行20天規劃 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050204.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[國防部：明年教召12/9開放上網查詢　無試行20天規劃 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050204.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -804,7 +800,7 @@ K-water從今年開始全面投入系統營運，權星學表示，現在監測�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[國中生拿大聲公邀逛攤　賴總統欣然參與笑回「換我考你」 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050174.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[國中生拿大聲公邀逛攤　賴總統欣然參與笑回「換我考你」 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050174.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -838,7 +834,95 @@ K-water從今年開始全面投入系統營運，權星學表示，現在監測�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[關指部義務役營內違規直播　第六軍團將依規懲處 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050161.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[關指部義務役營內違規直播　第六軍團將依規懲處 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050161.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## CIA局長：烏克蘭軍若守住冬季　普丁明春恐被迫上談判桌 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社華盛頓5日綜合外電報導）美國中央情報局（CIA）局長雷克里夫（John Ratcliffe）今天表示，俄羅斯總統普丁（Vladimir Putin）至少要到明年春季才可能考慮透過外交途徑結束俄烏戰爭。
+
+路透社報導，雷克里夫在加州錫米谷（Simi Valley）雷根總統圖書館（Ronald Reagan Presidential Library）向聽眾表示，克里姆林宮正準備在冬季持續作戰，而烏克蘭則堅守陣地。
+
+不過雷克里夫指出，隨著越來越多俄羅斯民眾目睹烏克蘭以遠程武器攻擊莫斯科與聖彼得堡的目標，普丁可能會被迫重返談判桌。
+
+雷克里夫在雷根國防論壇（Reagan National Defense Forum）發表演說時表示：「普丁基本上已經做出承諾，今年冬天就是烏克蘭人…潰敗的時候。如果這件事沒有發生，我認為就連他也將不得不考慮一些他現在不願接受的外交選項。」
+
+俄羅斯駐美大使館未立即回應媒體就雷克里夫上述談話提出的置評請求。
+
+雷克里夫表示，他曾前往俄羅斯，向俄羅斯領導人更清楚地說明戰爭的情勢。
+
+雷克里夫說：「普丁收到的烏克蘭戰況評估，比我們的情報所反映的情況還要樂觀。目前戰場局勢幾乎陷入戰略僵局…坦白說，如果把投入與產出等因素納入考量，俄羅斯的表現並不好。」
+
+美國情報指出，烏克蘭人「將能夠在未來幾個月內守住陣地」。
+
+美國總統川普和烏克蘭和平談判代表庫許納（Jared Kushner）和魏科夫（Steve Witkoff）一再表示，莫斯科當局希望達成協議，結束普丁於2022年2月發動的戰爭，但俄羅斯仍持續攻擊烏克蘭境內目標。上一輪重要談判於上個月舉行。（編譯： 陳昱婷 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[CIA局長：烏克蘭軍若守住冬季　普丁明春恐被迫上談判桌 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060054.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 南韓內政部長提名人失言惹議　在野黨籲總統撤回提名 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社首爾6日綜合外電報導）南韓內政部長提名人韓俊鎬（Han Jun-ho）今天為過去形容新加坡是全球「最骯髒種族居住地」的言論道歉。
+
+法新社報導，現年52歲、曾任電視主播的國會議員韓俊鎬獲總統李在明（Lee Jae Myung）提名，將掌管負責公共安全及外籍居民支持政策的部會。
+
+南韓媒體4日報導，韓俊鎬2011年接受韓國文化廣播公司（MBC）旗下部落格訪問時，曾發表涉及新加坡的爭議言論。
+
+韓俊鎬當時說，「新加坡住著華裔、馬來裔和印度裔人士，是世界上最骯髒種族共同生活的國家，但那裡卻很乾淨，不是嗎？」
+
+他還說，「其實新加坡人並沒有那麼聰明，在那裡留學的韓國學生比較聰明」。他並表示，儘管自己認為新加坡面臨一些發展障礙，他仍對這個島國的經濟成長狀況感到好奇。
+
+韓俊鎬今天向法新社發布簡短聲明稱，「我為自己在那次訪談中欠缺思慮的言論道歉。」
+
+南韓在野黨議員則呼籲李在明撤回提名，認為韓俊鎬不適合出任內政部長。
+
+議員李俊錫（Lee Jun-seok）5日在臉書發文表示，內政部長要負責促進多元文化社會的凝聚力，「平等尊重所有人，是這項職務的基本要求」。
+
+他呼籲對撤回韓俊鎬的提名，以「展現韓國堅守不容忍種族歧視的原則」。
+
+此外，韓俊鎬的學經歷也遭質疑，被指與相關資料有出入。
+
+韓俊鎬將接受國會人事聽證會審查，但無須國會批准，總統仍可任命他出任部長。（編譯： 施施 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[南韓內政部長提名人失言惹議　在野黨籲總統撤回提名 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060050.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -888,7 +972,7 @@ F-16墜毀後，飛行員由美國薩羅尼克科技（Saronic Technologies）�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[美軍F16墜毀飛官獲救　中央司令部否認伊朗奪艇 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060049.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[美軍F16墜毀飛官獲救　中央司令部否認伊朗奪艇 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060049.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -938,11 +1022,11 @@ F-16墜毀後，飛行員由美國薩羅尼克科技（Saronic Technologies）�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[加拿大中國警察站增至18處4年來增逾4倍　議員專家批反干預漏洞多 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060048.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[加拿大中國警察站增至18處4年來增逾4倍　議員專家批反干預漏洞多 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060048.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
-## 中國移民廚師遇襲身亡　紐約萬人遊行聲援、反仇恨亞裔犯罪 | 國際 | 中央社 CNA
+## 中國移民廚師遇襲身亡　紐約萬人遊行聲援、反仇恨亞裔犯罪[影] | 國際 | 中央社 CNA
 
 *2026-12-06*
 
@@ -980,7 +1064,7 @@ F-16墜毀後，飛行員由美國薩羅尼克科技（Saronic Technologies）�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[中國移民廚師遇襲身亡　紐約萬人遊行聲援、反仇恨亞裔犯罪 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060047.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[中國移民廚師遇襲身亡　紐約萬人遊行聲援、反仇恨亞裔犯罪[影] | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060047.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1024,7 +1108,7 @@ F-16墜毀後，飛行員由美國薩羅尼克科技（Saronic Technologies）�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[美軍行刑隊處決胡德堡槍擊案凶嫌　受害者家屬到場見證 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060033.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[美軍行刑隊處決胡德堡槍擊案凶嫌　受害者家屬到場見證 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060033.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1070,35 +1154,27 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[美10月通膨創3年新高　市場預期聯準會下週將重啟升息 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060032.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[美10月通膨創3年新高　市場預期聯準會下週將重啟升息 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060032.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
-## 川普力推1.5兆國防預算　赫格塞斯籲國會支持 | 國際 | 中央社 CNA
+## 中日關係惡化日企派駐減少　北京日校學生人數逐年下降 | 兩岸 | 中央社 CNA
 
 *2026-12-06*
 
-（中央社錫米谷5日綜合外電報導）美國戰爭部長赫格塞斯今天敦促美國國會支持美國總統川普提出的1.5兆美元國防預算案。國會議員正在評估一項協議以避免聯邦政府下週停擺，並可能納入限制對伊朗戰爭的條款。
+![圖為日本與中國國旗。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261005%2F960x659_wmkn_535716163836_0.jpg&q=75)
 
-路透社報導，川普要求明年編列1.5兆美元預算給五角大廈，這個金額遠遠多於國會今年批准的9010億美元。儘管預算專家警告，這項預算將增加美國國債。
+（中央社台北6日電）中日關係惡化背景下，日本企業減少派駐人員，加上中國近年發生數起日童遭襲擊事件，北京日人學校在學人數逐年下降，目前僅186名學生，而最多時曾有688人。
 
-赫格塞斯（Pete Hegseth）今天在加州錫米谷（Simi Valley）出席雷根國防論壇（Reagan National Defense Forum）發表演說時稱，川普政府面對伊朗戰爭與其他衝突之際，「至少」需要1.5兆美元預算來補充軍火庫存，以及投資無人機、造船、人工智慧（AI）。
+共同社中文網報導，北京日本人學校今年適逢建校50週年，5日在北京市內的飯店舉行紀念活動。學校目前共有186名學生，人數呈下降趨勢，背後原因在於日中關係惡化，日資企業派駐人員減少以及對孩子安全的擔憂。
 
-他同時也提到美國正在執行打擊毒品的行動，以及過去在委內瑞拉的軍事行動，還有俄羅斯向烏克蘭發動的戰爭。
+報導引述北京日本人學校說，在中國經濟增長顯著的2000年代後半期，在校生最多時曾達到688人。
 
-美國攻打伊朗已經使美國部分關鍵彈藥庫存減少。一名不具名的知情人士告訴路透社，美軍在防守駐波斯灣地區的美軍基地時，消耗大量的攔截飛彈與其他飛彈。
+對此，日本駐中國大使金杉憲治致詞時表示，「願努力加強學校安全，同時為進一步完善教育內容和環境提供支持」。
 
-烏克蘭從今年8月以來一直在等待赫格塞斯批准出售60枚愛國者防空飛彈。「金融時報」（Financial Times）上月披露，赫格塞斯尚未同意這筆軍售案。
+曾在北京日人學校就讀小學四、五年級的前花樣滑冰運動員高橋成美透過視訊表示，「那兩年過得非常開心。希望大家儘量珍惜當下的每一分每一秒，努力學習和運動，讓這些經歷在將來發揮作用」。
 
-赫格塞斯今天在雷根總統圖書館（Ronald Reagan Presidential Library）向齊聚一堂的軍事專家與政策制定者發表演說的前一天，川普才在這場論壇現身並發表談話。
-
-赫格塞斯如同川普一般，把軍事力量與工業力量連結，並主張更大規模的國防預算會吸引更多企業投入國防產業。
-
-他說：「這筆預算確保美國具備工業產能，能夠創新、生產並交付美軍作戰人員贏得戰爭所需的能力…若我們沒有這些資源，這些公司將無法投資，也就無法實現當前局勢所要求的快速擴張。」
-
-民主黨與川普隸屬的共和黨均對達成協議表達樂觀，希望在12月11日之前避免聯邦政府陷入停擺。聯邦政府各機關的現有經費將於12月11日到期。民主黨可能在協議之中要求加入限制美國對伊朗戰爭的條款。
-
-相關措施可能包括表決是否終止在伊朗的軍事行動，以及限制彈藥經費只能用於攔截飛彈、反無人機系統等防禦性武器。（編譯： 楊惟敬 ）1151206
+報導提到，中國境內日本人學校近年接連發生讓人痛心的事件，2024年6月在江蘇省蘇州市，一對日本母子在等待日本人學校的校車時遭一名男子持刀襲擊，而試圖制止行兇的中國女性喪生；同年9月在廣東省深圳市則有日本男童遇襲而身亡。（編輯： 周慧盈 /邱國強）1151206
 
 ---
 
@@ -1106,7 +1182,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1116,7 +1192,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[川普力推1.5兆國防預算　赫格塞斯籲國會支持 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060026.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[中日關係惡化日企派駐減少　北京日校學生人數逐年下降 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060051.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1152,7 +1228,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[中國央行：進一步擴大內需  大力提振消費 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060030.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[中國央行：進一步擴大內需  大力提振消費 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060030.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1194,7 +1270,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[福建高速公路隧道火燒車事故  生還者稱要求下車被司機拒絕 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050223.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[福建高速公路隧道火燒車事故  生還者稱要求下車被司機拒絕 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050223.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1236,7 +1312,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[邱垂正出席移民節活動：陸委會是大家最堅實後盾 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050214.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[邱垂正出席移民節活動：陸委會是大家最堅實後盾 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050214.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1274,7 +1350,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[福建高速公路隧道火燒車事故  中國國務院掛牌督辦 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050201.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[福建高速公路隧道火燒車事故  中國國務院掛牌督辦 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050201.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1314,7 +1390,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[攝氏25.2度　上海12月單日最高氣溫破百年紀錄 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050192.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[攝氏25.2度　上海12月單日最高氣溫破百年紀錄 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050192.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1362,7 +1438,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[專家：2027年中共首要重建軍隊幹部　台海軍事衝突風險低 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050187.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[專家：2027年中共首要重建軍隊幹部　台海軍事衝突風險低 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050187.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1410,7 +1486,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[專家：美中科技競爭預期持續升高　台商面臨雙重法遵風險 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050138.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[專家：美中科技競爭預期持續升高　台商面臨雙重法遵風險 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050138.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1450,7 +1526,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[取得監管突破　特斯拉中國推出升級版輔助駕駛功能 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050120.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[取得監管突破　特斯拉中國推出升級版輔助駕駛功能 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050120.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1496,7 +1572,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[AI量測步態免穿戴　助攻精準醫療掌握復健進度 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060025.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[AI量測步態免穿戴　助攻精準醫療掌握復健進度 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1538,7 +1614,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[數發部訂定網路爬蟲治理參考原則　拚明年上半年公布 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060021.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[數發部訂定網路爬蟲治理參考原則　拚明年上半年公布 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060021.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1582,7 +1658,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[輝達重查出貨　專家：台積電影響小、組裝廠防庫存 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050183.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[輝達重查出貨　專家：台積電影響小、組裝廠防庫存 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050183.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1616,7 +1692,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[中火燃煤機組4日全開？台電澄清：全天減發3091萬度約3成 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050133.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[中火燃煤機組4日全開？台電澄清：全天減發3091萬度約3成 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050133.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1650,7 +1726,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[輸銀3大核心業務成長　明年完成100億元增資計畫 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050121.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[輸銀3大核心業務成長　明年完成100億元增資計畫 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050121.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1698,7 +1774,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[金融業看央行12月升息機率高　專家點出3大底氣與挑戰 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050112.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[金融業看央行12月升息機率高　專家點出3大底氣與挑戰 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050112.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1740,7 +1816,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[台積電亞利桑那州廠擴建　專家：台灣研發、美國擴產互補模式成形 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050105.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[台積電亞利桑那州廠擴建　專家：台灣研發、美國擴產互補模式成形 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050105.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1778,7 +1854,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[泰國聯手輝達培育AI開發人才　5萬組免費API金鑰開放申請 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050100.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[泰國聯手輝達培育AI開發人才　5萬組免費API金鑰開放申請 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050100.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1820,7 +1896,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[公股銀衝刺信用卡收益　聚焦高端商務、旅遊族群 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050091.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[公股銀衝刺信用卡收益　聚焦高端商務、旅遊族群 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050091.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1862,7 +1938,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[輝達延遲季報及升息預期　法人：台股恐回測4萬點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060045.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[輝達延遲季報及升息預期　法人：台股恐回測4萬點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060045.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1920,7 +1996,7 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[美股延長交易7日上路　對台股、台灣投資人影響為何？重點一次看 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060018.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[美股延長交易7日上路　對台股、台灣投資人影響為何？重點一次看 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060018.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1956,78 +2032,4 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[鴻海前11月營收創高突破10兆　第4季估強勁成長 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050152.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 輝達內控風波　投顧：台股短線震盪長線看多 | 證券 | 中央社 CNA
-
-*2026-12-05*
-
-![圖為輝達台灣分公司外觀。 （中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x800_wmky_04971006288_202611300052000000.jpg&q=75)
-
-（中央社記者 何秀玲 台北5日電）輝達因內控重大缺失延後提交季度財報，股價4日挫逾7%。富邦投顧董事長陳奕光接受中央社記者訪問表示，預期下週一台股開盤將面臨考驗，12月16日台指期結算前，不排除跌破4萬點，不過台股基本面良好，維持明年底挑戰5萬5000點的看法，只是「過程將較為顛簸」。
-
-輝達4日向美國證券交易委員會（SEC）提交延遲申報通知，指出公司財務與內控存在重大缺失，雖未造成先前公布的財務報表出現錯誤，但未來恐有重大錯誤未能及時防止或發現的風險。此外，輝達正重新檢視在台灣的部分受管制產品出貨是否符合美國法規。
-
-輝達風波延燒，市場關注科技股賣壓是否波及台股，4日美股全面收黑，其中費城半導體指數重挫6.4%，輝達股價下跌逾7%，台積電ADR下跌4.69%，不過台指期夜盤小漲16點。
-
-陳奕光今天接受中央社記者採訪表示，目前輝達在台灣的相關產品出貨情況受到檢視，後續發展有待觀察。儘管輝達股價重挫，台指期夜盤反而微幅上漲，但考量台積電ADR下跌，他認為「下週一台股開盤將面臨考驗」。
-
-他預期，12月16日台指期結算前，市場面臨期貨及現貨賣壓，台股可能在4萬點附近震盪，不排除跌破4萬點；16日之後，隨著法人及集團作帳行情展開，台股有機會回升至4萬2000點至4萬3000點。
-
-富邦投顧日前於2027富邦財經趨勢論壇預估，台股有機會挑戰5萬5000點。對於輝達風波，陳奕光表示，對明年第1季台股持續向上的看法不變，而明年1月台積電法人說明會將是農曆年前的重要觀察指標，預期明年台積電獲利可望維持年成長。
-
-他認為，台股基本面良好，即使短線受到利空消息衝擊，市場將評估股價修正後的投資價值，因此維持明年底台股挑戰5萬5000點的目標。（編輯：翟思嘉）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[輝達內控風波　投顧：台股短線震盪長線看多 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050106.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 大立光11月營收49.79億元年月雙減　估12月動能下滑 | 證券 | 中央社 CNA
-
-*2026-12-05*
-
-（中央社記者趙敏雅台北5日電）光學鏡頭廠大立光自結11月合併營收新台幣49.79億元，月減15%、年減6%，大立光表示，市場進入淡季，預估12月出貨動能將較11月下滑。
-
-大立光今年前11月累計合併營收557.07億元，年增0.32%。
-
-以11月出貨鏡頭規格來看，大立光2000萬畫素以上的高階鏡頭占比約10%以內，千萬畫素等級鏡頭占比約70%至80%，800萬畫素等級占10%以內，其他產品占比約10%至20%。
-
-大立光近期公告，斥資新台幣逾5億元取得廠務工程及設備，交易對象為中瑞工程股份有限公司，目的為供生產及營運用。法人認為，大立光加快共同封裝光學（CPO）布局腳步。
-
-大立光董事長林恩平先前表示，光纖陣列（FA）已通過客戶認證，預計2027年第2季底建置產能；因應客戶要求，大立光也將業務延伸至光纖陣列單元（FAU），已向客戶展示產線，預計2027年下半年量產。（編輯：林淑媛）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[大立光11月營收49.79億元年月雙減　估12月動能下滑 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050040.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+> 原文出處：[鴻海前11月營收創高突破10兆　第4季估強勁成長 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050152.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

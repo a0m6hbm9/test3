@@ -1,4 +1,4 @@
-# 莽莽 Mangmang（轉載彙整）
+# 莽莽 Mangmang
 
 - 官方網站：https://mangmang.run/
 - 授權條款：CC BY-NC-ND 2.0

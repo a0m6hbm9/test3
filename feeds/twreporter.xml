@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>報導者 The Reporter（轉載 feed）</title>
+    <title>報導者 The Reporter</title>
     <link>https://www.twreporter.org/</link>
     <description>報導者 The Reporter 自動轉載 ─ 授權：CC BY-NC-ND 3.0 TW</description>
     <generator>rss_sources pipeline</generator>
