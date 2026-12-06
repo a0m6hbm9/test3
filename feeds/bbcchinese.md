@@ -22,7 +22,7 @@
 
 網絡流傳的畫面顯示，梁傑財在車廂內受到多名青少年的滋擾，隨後發生肢體衝突。他逃離地鐵車廂後，被追到月台上毆打。
 
-![一個男人在黑板上寫數學公式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Ffde7%2Flive%2F8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg.webp&q=75)
+![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 《紐約郵報》獲得的一段影片顯示，一名男子躺在月台的地上，而一名身穿紅衣的青少年跳起來猛踩他的頭部，後者已似乎沒有意識。
 
@@ -69,8 +69,6 @@
 政府並稱，一名士兵在槍戰中陣亡。巴基斯坦也指控長期對手印度資助攻擊背後的網絡；德里（Delhi）否認，稱此指控「毫無根據」。
 
 與巴基斯坦政府共同擁有該礦場的巴里克礦業公司（Barrick Mining Corporation）表示，四名員工與四名承包商遇害，已通知家屬。
-
-![一個男人在黑板上寫數學公式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Ffde7%2Flive%2F8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg.webp&q=75)
 
 該公司總裁馬克·希爾（Mark Hill）稱，公司正與巴基斯坦「不懈合作」，以確保所有剩餘人員的安全，雷科迪克所有作業已暫停。
 
@@ -126,7 +124,7 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 
 他設計了多家餐廳，平衡不同食客的需求，包括獨食者。
 
-![一個男人在黑板上寫數學公式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Ffde7%2Flive%2F8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg.webp&q=75)
+![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 「這個詞反映了對個人生活方式與獨自消費受到廣泛的社會接納。」他說。
 
@@ -248,7 +246,7 @@ OpenAI與Anthropic表示，他們強烈支持該機構加速這一轉移的呼�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-![一個男人在黑板上寫數學公式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Ffde7%2Flive%2F8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg.webp&q=75)
+![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -475,8 +473,6 @@ OpenAI宣布，它可能已解決該問題，但這項宣布所引起的反應�
 這款外貌年輕、與真人等身的人形機器人同時推出女性和男性版本，買家甚至可以自行訂製外觀。
 
 有人擔憂，這款人形機器人以及其他公司推出的類似產品，最終可能取代現實生活中的親密關係。然而，工信部提出的方案（將進行公眾諮詢），旨在規範用於日常及非親密互動的機器人。
-
-![一個男人在黑板上寫數學公式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Ffde7%2Flive%2F8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg.webp&q=75)
 
 工信部表示，人形機器人正「快速」進入中國家庭，在長者照護、醫療需求及兒童看護等方面提供協助。
 
@@ -720,7 +716,7 @@ BBC分析歐洲哥白尼氣候變化服務（Copernicus Climate Change Service�
 
 他向調查人員表示，自己特意選擇了一個沒有月台幕門的車站，並鎖定一名身高比自己矮的女性作為目標，因為她較不可能反抗。
 
-![一個男人在黑板上寫數學公式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Ffde7%2Flive%2F8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg.webp&q=75)
+![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 據當地傳媒報道，他向調查人員表示：「換作任何一名女人都可以。」
 
@@ -1760,8 +1756,6 @@ Christy問女兒：「那你現在在哪裡？」
 
 通過親歷者們、酒吧經營者和研究社會運動的學者，BBC中文試圖記錄這些空間如何消失，以及那些連結流向了哪裡。
 
-![一個男人在黑板上寫數學公式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Ffde7%2Flive%2F8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg.webp&q=75)
-
 ![一些電瓶車經過烏魯木齊中路，附近有圍欄，一些青年準備過馬路。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F66ff%2Flive%2Fcb3e5730-e7c5-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
 
 曾在上海生活六年的趙璇（化名）告訴BBC中文，她今年10月重返梧桐區時，「從未見過這麼安靜的上海」。在上海度過前半生的沈光明（化名）則記得，自2022年深秋後，一輛「屏蔽車」長期停放在烏魯木齊中路與五原路路口，這是此前數十年間他從未在出生地見過的景象。
@@ -1857,8 +1851,6 @@ BBC中文訪問仍在營業的酒吧老闆時，一些店主提到「白紙」�
 陳吉寧在清華大學取得學士學位，1988年公派留英，其後在倫敦帝國理工學院取得博士學位。留英近十年後，他於1998年返回清華環境系任教，一路升至清華大學校長。
 
 2015年1月，他出任環境保護部黨組書記，次月接任部長，接替他的清華校長空缺由中央任命邱勇填補。 該次任命曾引起輿論爭議 。
-
-![一個男人在黑板上寫數學公式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Ffde7%2Flive%2F8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg.webp&q=75)
 
 官方中共《人民日報》旗下雜誌《人民文摘》曾介紹，陳吉寧是一位水處理專家，曾先後介入過一些重大環境事件，包括2005年北京圓明園湖底防滲項目環評和2010年的 松花江化工原料污染 治理等。
 
@@ -2827,8 +2819,6 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 作為BBC的資深健康記者，當我對某個主題有足夠了解時，寫文章就變得容易。
 
 我可以完全沉浸在尋找正確的結構、敘事與引言中。這就像拼湊拼圖的碎片。我能想到的最好描述是，我太興奮想分享所學到的東西，以至於文字從我的手指傾瀉而出。
-
-![一個男人在黑板上寫數學公式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Ffde7%2Flive%2F8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg.webp&q=75)
 
 這感覺極具回報，也讓我充滿能量。我的經驗與研究相呼應。達到心流的人更可能擁有更強的幸福感並減少憂鬱。他們也被證明更有創意，對心理健康問題更具韌性。
 

@@ -1,6 +1,6 @@
 ## 共和国总统主持召开部长会议
 
-![圖片](https://www.aps.dz/cn/assets/article/81b35d0783be923129f8928b4abdd584.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F81b35d0783be923129f8928b4abdd584.webp&q=75)
 
 阿尔及尔——据阿尔及利亚总统府发布的公报，共和国总统、武装部队最高统帅兼国防部长阿卜杜勒-马吉德·特本于本周日主持召开部长会议，专门听取并审议关于选举与改革、电子支付手段现代化路线图执行进展以及向私人投资开放航空和海运领域远景规划的专题汇报。
 
@@ -80,13 +80,15 @@
 
 
 ---
-## 阿塔夫会见美国国会众议院议员
+## 代表共和国总统，阿塔夫抵达安曼出席“战时维护人道”国际会议
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F8b8415b622fc95987e7aa783720b4b00.webp&q=75)
+![圖片](https://www.aps.dz/cn/assets/article/c61ef2f133fea20e55c15123be8b2234.webp)
 
-阿尔及尔——据阿尔及利亚外交部发布的一份公报称，阿尔及利亚国务部长兼外交、海外侨民和非洲事务部长艾哈迈德·阿塔夫（Ahmed Attaf）先生周六会见了正在阿尔及利亚访问的美国国会众议院议员达林·拉胡德（Darin LaHood）先生。
+代表共和国总统，阿塔夫抵达安曼出席“战时维护人道”国际会议
 
-> 原文出處：[阿塔夫会见美国国会众议院议员](https://www.aps.dz/cn/algerie/actualite-nationale/mxak2gch-阿塔夫会见美国国会众议院议员)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+阿尔及尔——据阿尔及利亚外交部发布的公报显示，国务部长、外交、海外侨民和非洲事务部长艾哈迈德·阿塔夫于本周日代表共和国总统阿卜杜勒-马吉德·特本抵达约旦首都安曼，将出席定于明日（周一）举行的“战时维护人道”高级别国际会议。
+
+> 原文出處：[代表共和国总统，阿塔夫抵达安曼出席“战时维护人道”国际会议](https://www.aps.dz/cn/algerie/actualite-nationale/mxc4twpg-代表共和国总统-阿塔夫抵达安曼出席-战时维护人道-国际会议)｜授權：版權屬阿爾及利亞新聞社（APS）所有
 
 
 ---

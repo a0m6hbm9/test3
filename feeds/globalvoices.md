@@ -3065,3 +3065,3631 @@ African Development Bank President @akin_adesina addressing private sector opera
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
 > 原文出處：[加勒比地區：糧食風暴迫在眉睫](https://zht.globalvoices.org/2022/07/29/35212/)｜授權：CC BY 3.0
+
+
+---
+## 何謂「專業」？──後疫情時代的職場服儀
+
+*2022-07-19*
+
+倘若能秉持「性別中立」與「多元共融」的精神、放寬衣著標準，職場中的少數族群──如身心障礙者、LGBTQ+ 群體──便可望迎來更多機會。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2Fimage1-1-800x450.png&q=75)
+
+插畫／© Galina Hasanova（經許可使用）
+
+承蒙 Megan Smith, Thalia Trinidad 與 Rigoberto Melgar-Melgar 三位，於本文構思及寫作階段予以協助，特此銘謝。
+
+兩年來，由於 COVID-19 的來襲，大家都紛紛轉為在家工作。多數時間裡，人們需要面對的只有電腦螢幕；而這樣的轉變，也帶動了時尚潮流的變化──比方說，寬鬆的運動長褲開始得到青睞。從前，西方職場是容不下藍色牛仔褲、健身短褲和 T 恤的；但如今，這樣的衣著標準已然 放寬 、甚至不復存在。看看 Gap 旗下兩個品牌的 銷售差異 ：〔在 2020 年五至七月間，〕販售緊身褲、慢跑褲、運動服和運動上衣的 Athleta，業績上升了 6%；而款式比較講究的 Banana Republic（香蕉共和國），同期業績卻下滑了 52%。
+
+人力資源管理學會（Society for Human Resource Management）曾經〔在 2020 年〕做過一項調查，結果發現：有 17% 的遠距工作者，把睡衣 當作他們的日常工作服。大家可能沒意識到，這場疫情讓販賣正裝的店家吃了多少苦頭──就連布克兄弟（Brooks Brothers）這樣的老牌店家，也在 2020 年申請了 破產保護 。疫情確實大大改變了職場的衣著標準，而新規中獨獨不可或缺的，就只有一件「 Zoom 衫 」了──只要椅背上有件乾淨的襯衫，保證你在視訊會議時能夠一秒得體。
+
+那麼，女性的職業套裝、或者男性的公司制服，是不是從此在「新常態」的職場裡，再也沒有立足之地了？有些時尚達人認為，人們對於衣著舒適的追求，將會 延續到疫情之後 ；但像 Riia O’Donnell 這樣的人力資源專家則認為，許多人在家工作時，無論是在衣著或儀表上，都「 大大地寫著『不專業』 」，值得憂心。無獨有偶，CBS 串流媒體（CBS Interactive）的財經記者 Megan Serullo 也 曾經指出 ：「多數人在家工作的衣著，根本不適合穿出家門、更不要說穿著它們出席專業場合了」。隨著企業開始催促員工重返辦公室，職場的衣著標準是否也將迎來改變？又或者這些「專業」規範會被完全拋棄？
+
+兩年過去了，「結束遠距工作、讓員工回到辦公室」的聲音開始浮現；如此一來，我們輕裝工作的日子可能便將就此完結──重返辦公室，或許意味著我們得重拾職場服儀，也意味著重新回到以性別規範眾人、以外表論斷他人（是否足夠專業）的日子。人力資源管理學會的顧問 Robyn Hopper 表示 ，已有僱主在提醒員工「不要把瑜伽褲和人字拖穿進辦公室」；同樣來自人力資源管理學會的 Allen Smith 也 寫道 ：「就如一般人回到職場時需要遵守服儀規範，大家也應該配合相關指引、隨時注意自己的衣著是否符合調整後的規範，以維專業。」然而，這類重拾職場服儀的敦促，卻可能給身心障礙者帶來重重阻礙。
+
+2006 年，聯合國正式通過了《 身心障礙者權利公約 》，對於全球身心障礙者權益保障的推動多有助益；可是在就業方面，進展實在有限：相較於一般人的就業比率（77.6％），身心障礙者的 就業比率 僅有 34.6％。雖然說，就業歧視在其中扮演了重要的角色，但衣著歧視也同樣是「功不可沒」。
+
+密蘇里大學在近年的研究中 發現 ，市面上的專業衣著普遍 缺乏「適應性設計」的考量 ，而這讓身心障礙者越加難以融入職場。隸屬於聯合國兒童基金會共融小組的兒童保護專員 Lucy Richardson 就曾經提到過：
+
+Professional clothes do not take into account wheelchair users who are seated throughout their workday. It is especially difficult to find skirts or dresses that are long enough once seated and jackets that don't bunch up and become uncomfortable.
+
+專業衣著並沒有顧及到輪椅使用者的需求 ──在工作時，他們整天都得坐著；但要找到坐下來都還夠長的裙裝，或者不會因為坐下來而擠成一團、搞得人很不舒服的上裝，真的是非常困難。
+
+找不到合適的專業衣著，服儀標準又不容妥協，在在都讓身心障礙者的求職路平添阻礙。密蘇里大學哥倫比亞分校的 一項研究 顯示，許多身心障礙者不願求職，就是因為他們自認無法滿足職場的服儀要求。如果輕率地拍板定案、要求員工重拾疫情前的服儀標準，便可能會在無意中對身心障礙者造成歧視，從而使得他們無法在開放的勞動市場中，享有 同等的就業機會 。
+
+如若要重拾職場服儀，也就意味著我們將回復到疫情前，大家對於工作方式的貧乏想像。因為我們太過渴望「回歸正常」，以致於看不見：在過去兩年之中，我們的工作方式多半比以往都要來得更為共融、更有效率。好些本就 合情合理的調整措施 ──比方說，身心障礙者長年來積極在爭取的「 遠距工作 」──在疫情期間突然就變得可行，不但大家都開始在家工作，並且「在家工作」還被認為對於整個職場是大大有益。相較於大家在疫情的動盪之中，還能發揮創意、在〔多元〕工作方式上 取得進展 ，想要回到限制重重的職場標準文化（包括制式的服儀標準），實是大開倒車之舉。
+
+〔專攻企業盈利與殘障議題的市調公司〕Return On Disability 曾在 一份報告 中指出：儘管有九成的公司都宣稱自己以「多元共融」為首務，但 只有 4% 針對殘障議題提出了相關的行動方針；而要回歸疫情前的職場服儀標準，則難免會讓身心障礙者自尊受損、信心低落。
+
+這就是為什麼，僱主不應該再度端出疫情前的「專業」規範，勉強身心障礙者去配合 帶有歧視意味的衣著標準 。透過放寬衣著標準、尊重對待患有身心障礙的員工，僱主可以打造出一個更加共融、更為公平的工作環境，讓他們能更有效率、更加安全、也更為舒適地完成分內的工作。在這「新常態」時代，僱主們應當謹記「身心障礙 並非個別經驗 」，故此應該努力推動共融，並在擬定多元、公平、共融（ DEI ）的相關方針時，讓身心障礙者也能平等參與、一同來打造一個更為友善的工作環境。當前，身心障礙者在全球人口之中，不分種族、性別、性向、國籍、宗教、收入、社會地位，約占 15% ──也就是說，相當有十億人之多。
+
+同時，因為這些「專業」規範而感到困擾的，並不只有身心障礙者。在美國，即使是在疫情之前，LGBTQ+ 群體的貧窮率，便 遠較非 LGBTQ+ 群體為高 ；而疫情的到來，更讓這樣的狀況雪上加霜──在全國的 LGBTQ+ 家庭 之中，就有 近三分之二 面臨到工作調整或薪資變動。 〔致力於 LGBTQ+ 權益的美國非盈利組織〕National LGBTQ+ Taskforce 曾經指出 ，〔美國〕跨性別者的失業率是全國標準的兩倍之多；此外，非二元性別人士在職場中也經常受到歧視──有 近三分之一 的非二元性別人士說，他們在求職的過程中，便已感受到歧視。「 人權觀察 」的 報告 更顯示，LGBTQ+ 中的非白人、跨性別者、或非二元性別人士所得到的薪資，普遍較符合性別框架的異性戀者為低。
+
+事實上，職場中的二元性別框架，經常讓 LGBTQ+ 人士陷入苦惱、焦慮不安、甚至自我懷疑。「 人權戰線 」就曾在報告中 指出 ，〔美國的〕LGBTQ+ 人士中，每五個就有一個曾被同事明示／暗示，說他們應該穿得更女性化、或者更男性化，好符合「傳統」意義上的性別規範──而這著實讓 LGBTQ+ 人士對於職場生不出什麼歸屬感。「放寬衣著標準」可以營造出一個更為包容的工作環境，讓 LGBTQ+ 人士、乃至於所有員工都能安心展示真實自我、自身興趣與個人風格；因此僱主在修訂相關規範時，應當維持 性別中立 的原則──以阿拉斯加航空為例：2021 年五月， 美國公民自由聯盟 曾就相關問題致函航空公司；2022 年三月底，航空公司便 宣布 〔將採行〕經過修訂、更為符合性別中立與共融原則的服儀準則。
+
+紐約州立大學 Dutchess 校區的心理學講師 Cara Levine-Brenner 曾經分享道：
+
+As a gender-nonconforming academic, I have been struggling with what constitutes professional attire all my career. Wearing a button-down top and slacks is not a neutral look for female faculty. But my students, who have even less power in the workplace, experience far more tangible consequences. Many wait tables and are encouraged to appear as cis-gendered as possible. Uniform options are limited to high-cut skirts and shorts for those presenting as women, while workers presenting as cis-men can wear Bermuda shorts or pants. The discomfort and vulnerability, as well as the expectations for additional grooming, unfairly disadvantage those who identify — or are identified — as women.
+
+身為 非常規性別 的一分子，「怎樣穿才算專業」讓我在整個學術生涯中傷透了腦筋──對於女性教職員工來說，「排扣襯衫加西褲」並不能算是中性的穿著。至於我的學生，他們在職場中更為弱勢，在這方面也有更切身的體會：做服務生的，被鼓勵盡可能做 順性別 的打扮──外表看來是女性的，制服通常不是開衩的裙子、就是短褲；而外表是男性的，卻可以在百慕達短褲或長褲之中去做選擇。這種不安全、不自在的感受，還有他人對於儀表的期待，在在都讓那些自我認同為女性──或者被認為是女性的人──處於不公平的劣勢之中。
+
+這場疫情打亂了許多人的生活，卻也給了企業主一個機會， 重新審視 自己的定位、思考未來的方向。企業主應抓緊良機、好好釐清該如何創造一個「大家都能依照性別認同、自由選擇衣著」的環境。採納性別中立的服儀標準，不但能夠讓職場更為公平、也能營造出一個更為安全、更為共融的工作環境，讓大家都得以展現出自己最真實的一面、在工作上盡情發揮。
+
+「重返辦公室」讓我們看見了職場中因為「能見度」而衍生的種種不公平之處、權力與影響力在這中間所扮演的角色，以及職場中首當其衝的少數族群。如果真心想要落實多元、公平、共融，想要好好處理這牽涉到性別／認同、身心障礙、以及種種不成文偏見的議題，則企業主務必要有意識地採取相關措施、消弭不當的常規做法，以避免在無意之中造成外表歧視、助長白人至上的頑固之風。倘若能秉持性別中立與多元共融的精神、放寬衣著標準，職場中的少數族群便可望迎來更多機會。
+
+> 原文出處：[何謂「專業」？──後疫情時代的職場服儀](https://zht.globalvoices.org/2022/07/19/35118/)｜授權：CC BY 3.0
+
+
+---
+## 瓜地馬拉：馬雅精神導師因「使用巫術」遭到綁架
+
+*2022-07-15*
+
+曾參與埃爾埃斯托爾反採礦抗爭的馬雅長老 Adela Choc Cuz 因「使用巫術」遭人綁架
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FIMG_20220528_100245_342-800x427.jpg&q=75)
+
+攝影／Juan Bautista Xol／經授權使用
+
+本文原由 Elías Oxom 發表於瓜地馬拉的社區新聞網站《 Prensa Comunitaria 》；後依媒體合作協議，經全球之聲重新編輯、轉載於此。
+
+稍早，在瓜地馬拉東部的 埃爾埃斯托爾市 ，凱克其族的馬雅長老 Adela Choc Cuz 和她的女兒 Sandra Tec Choc 遭人綁架，理由是她們利用巫術、致使一名當地婦女生了重病；（警方）一直到 5 月 17 日早上，才將兩人救出。
+
+根據 Choc Cuz 的說法，她們被關在（綁匪）家裡，超過 18 個小時沒有食物、也沒有飲水，還遭到（綁匪）一家的毆打。他們也把她的衣服、家具及廚房用品──包括製作玉米餅所需要的工具、一台冰箱、一台縫紉機和三輛腳踏車──都〔付之一炬〕。
+
+Choc Cuz 是當地的一名精神導師，也曾參與埃爾埃斯托爾的反採礦抗爭；而指控她施行巫術的則是 Mario Caal Pec ──福音派電台（La Voz de Chichipate）老闆 Selvin Pec 的兄弟。瓜地馬拉總統 賈麥岱 一向與該國作風保守的福音派教會 關係不錯 ，對於婦女生育健康相關法律等社會看法兩極的議題，立場尤為一致。
+
+在瓜地馬拉，絕大多數的人都認為自己是基督徒：根據 2015 的 統計數字 ，瓜地馬拉有 45% 的人表示自己是天主教徒，而有 42% 表示自己是新教徒──基督新教正一步步在瓜地馬拉扎根。
+
+在原住民之中，不乏新教徒和天主教徒；有時候他們也會將基督教義和馬雅信仰互相融合，形成一種特殊的 信仰型態 。原住民事務國際工作團隊的 報告 顯示，瓜地馬拉的原住民來自 24 族、約占總人口的 45─60%；他們也說：「眾所皆知，原住民在就業、收入、健康和教育等各方面，一直都受到差別對待；從數據也可以看出，大眾對於原住民族持續抱有種族歧視。」
+
+Choc Cuz 在聲明中說：「他們說我是女巫，但我只是個精神導師。我希望當局能夠出來主持公道。這個 Simón Tun Sacul 先生不但攻擊我、威脅要砍下我的頭，還說他自己是 特種部隊 、把我摔在地上。我沒有犯罪。我有七個孩子，全都是好人。這些攻擊我的人把汽油潑了我一身。我要譴責社區發展委員會，居然默許這些行為。」
+
+凱克其族的馬雅長老 Humberto Cuc 也對這起事件提出譴責；他說，該族長老 Choc Cuz 確實是個精神導師：「我們和她一起舉行過許多的馬雅儀式；這些事肯定讓她吃了不少苦頭。許多人都有一些錯誤的想法，認為我們這些文化習俗都是巫術；我們尊重新教信仰，但他們如果看到我們在種植作物的時候用上蠟燭，就會說我們是在使用巫術。」
+
+Humberto Cuc 補充說，雖然大家已經不再將長老們視為山丘與河流的守護者，但很長時間以來，長老們依然在默默守護著〔這片土地〕。他說：「他們討厭她，是因為她也參與了反採礦的抗爭運動；他們從十月，她開始揭露採礦的事情、並且提出譴責的時候，就開始討厭她了。」
+
+在埃爾埃斯托爾當地，目前由於（ 瑞士索威集團 旗下）瓜地馬拉鎳礦公司的採礦活動遭到居民抵制，情勢 相當緊張 。當地的居民多是凱克其族的馬雅人；據他們所說，當地的 Fenix 礦區已對 伊薩瓦爾湖 造成污染，使得湖裡的魚越來越少。2021 年底，兩造之間的長期衝突終於引發居民群起抗議；政府於是派兵進駐，宣布當地戒嚴。
+
+〔至於本事件中〕被扣留在〔綁匪〕家中的兩人，則是一直到了凌晨三點、人群散去之際，才被人給救了出來；現場只餘下參與綁架的 15 名社區發展委員。
+
+獲救後，在警方和人權申訴專員的陪伴之下，Choc Cuz 告訴《 Prensa Comunitaria 》：「以 José Ich 為首的 社區發展委員會 一直對我騷擾不斷。他們抓了我、還放火燒屋，害我無家可歸；我的家當都被他們給燒了──我的地契、還有五千格查爾〔瓜地馬拉流通貨幣〕的現金，都被他們給燒了。」
+
+Choc Cuz 被人救出的時候，可以看到她的額上有傷；而對她動手的人不但不讓她回家，還說要在 5 月 18 日開會、打算將她逐出這個地方。這名精神導師已向公部門提出投訴。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.prensacomunitaria.org%2Fwp-content%2Fuploads%2F2022%2F05%2Fphoto_2022-05-17_16-25-39.jpg&q=75)
+
+原民律師事務所 的律師 Juan Castro 評論道，政府對於情節重大的類似案件，多數都是輕輕放過；他還說，所謂的「巫術犯罪」這種事情並不存在。
+
+來自精神導師組織 Oxlaju Q'anil 的 German Choc 也解釋說，在一個群體之中，「精神導師」是為了幫助人們、振興馬雅文化、協助解決問題而存在的；他們也是「 時間的守護者 」。
+
+在聲明中，German Choc 這樣說道：「我要嚴正要求當局採取行動、讓這樣的事情不要再發生。我也希望教會各級領袖，可以不要再把精神導師當成罪人，大家和平共處；也讓原住民可以自由依循他們的文化傳統去進行那些精神儀式──這是瓜地馬拉憲法第 66 條明文保障的權利；〔這樣的法條〕也是政府承認、尊重不同文化，希望境內各原住民族的生活方式、習俗傳統、社會組織，乃至於服飾、語言和方言都得以振興的體現。」
+
+> 原文出處：[瓜地馬拉：馬雅精神導師因「使用巫術」遭到綁架](https://zht.globalvoices.org/2022/07/15/35148/)｜授權：CC BY 3.0
+
+
+---
+## 斯里蘭卡：群眾湧入官邸，總統同意辭職
+
+*2022-07-13*
+
+七月九日，斯里蘭卡迎來了一場人民起義的勝利；民眾要求總統為物價飆升、加之以燃油／食物／藥品的嚴重短缺辭職下台。
+
+![People taking back power. At the Presidential Secretariat in Colombo, Sri Lanka. Image by Amalini. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2Famaliniphoto1-1-800x450.jpg&q=75)
+
+群眾齊集總統官邸外，要為自己討回公道（照片係由 Amalini 於 2022 年 7 月 9 日攝於斯里蘭卡首都可倫坡；經許可使用）
+
+七月九日，物價持續上漲，加之以燃油、食物、藥品嚴重短缺等諸多問題，終於讓斯里蘭卡人再也忍無可忍。來自全國各地的民眾紛紛奔赴首都、 前進 位於可倫坡的總統 官邸 ；示威群眾數以千計，一致要求總統拉賈帕克薩（ Gotabaya Rajapaksa ）為此下台。群眾蜂擁而至、 衝進 官邸的畫面，迅速佔領了社群媒體，讓人不禁想起了去年一月六日、發生在美國國會山莊的 暴力事件 。拉賈帕克薩隨即潛逃、下落不明；但有消息指出，他將會在幾日之內 宣布辭職 。
+
+早在五月九日，拉賈帕克薩的兄長馬欣達（ Mahinda Rajapaksa ）便已因為 示威四起 而辭去總理一職；但當時拉賈帕克薩本人不顧民怨、仍舊不肯辭職。
+
+七月五日，新任總理 維克勒馬辛哈 宣布斯里蘭卡 已然破產 ，需要與 國際貨幣基金組織 進行協商，以期度過難關、重振經濟。由於外匯短缺，無法進口燃料、糧食、藥品等必要物資，斯里蘭卡正面臨到史上最糟的 經濟危機 ；這場危機起自一連串經濟政策上的 重大錯誤 ，並最終讓斯里蘭卡於今年五月陷入 債務違約 。
+
+截至七月四日，斯里蘭卡的 燃油儲備僅餘一日 ，所有的公共運輸都被迫停擺；加油站前滿是大排長龍、試圖購買家用天然氣或車用燃油的民眾。而儘管自三月起，政府便已令軍方在全國的加油站點 派駐士兵 ，但加油站外仍有零星的衝突事件傳出；六月十九日，軍方終於不得不 向民眾 開火 、以平息爭搶燃油的暴亂。
+
+身兼部落客的社運人士 Amalini 在推特上以 討論串 的方式為大家說明，燃油危機對這島國的人民造成了何等影響。
+
+Thread of scenes and stories of #EconomicCrisisLK , from queues and homes around the island.
+
+Photos where individuals are close and identifiable were taken with consent. #lka #srilanka pic.twitter.com/8cuS1UhwOt
+
+— Amalini (@Amaliniii) June 13, 2022
+
+這個討論串裡，都是 #EconomicCrisisLK （斯里蘭卡的經濟危機）之下，從島上各處的排隊人群與尋常人家之中所拍攝到的景象、所收集到的故事。
+
+所有面孔清晰的照片，都是徵得當事人的同意之後才拍攝的。 #lka （斯里蘭卡） #srilanka （斯里蘭卡）
+
+根據推特帳號「斯里蘭卡推聞」（Sri Lanka Tweet）的報導，至今已有 14 人在等待燃油的長隊之中不幸離世。
+
+So far 14 people have died while waiting in long queues. 60-year old person reported dead after hospitalization following a sudden illness while waiting in line at a fuel station in Payagala. https://t.co/dCbUOnV394 #LKA #SriLanka #FuelCrisisLK #SriLankaCrisis
+
+— Sri Lanka Tweet 🇱🇰 💉 (@SriLankaTweet) July 7, 2022
+
+截至目前，已有 14 位民眾在長時間的排隊等待中死亡。在 Payagala 這個地方，便有位六旬老人在排隊等待燃油時突感不適，經人送醫仍宣告不治。 #LKA （斯里蘭卡） #SriLanka （斯里蘭卡） #FuelCrisisLK （斯里蘭卡燃油危機） #SriLankaCrisis （斯里蘭卡的危機）
+
+然而， 下一批燃油 要到七月二十二日才會運抵斯里蘭卡。
+
+隨著糧食價格不斷飆升，斯里蘭卡的通膨指數已於今年六月份來到 80.1%、再創 歷史新高 。 聯合國兒童基金會 的調查則指出 ，有超過七成的斯里蘭卡家庭是 勒緊了褲帶 在過日子。許多企業和學校都已 關閉 ；失業人口越來越多，很多在都市打拼的人也選擇回到鄉下，靠著種田來養活自己。
+
+致力於和平演進的社運人士 Nabeela 則分享了另一個題為「 還活著嗎？#lka（斯里蘭卡） 」的推特討論串，你可以在裡頭看到本就處於經濟弱勢的人們，是如何在這場經濟危機底下掙扎求生的。
+
+🧵 How are you surviving? #lka
+
+My husband cannot speak and without batteries on this hearing aid, he cannot hear. We depend on his job and my oldest son (18 yrs) who is not in school anymore, for our family of 9. pic.twitter.com/vvz21WcnpC
+
+— Nabeela (@nabeelaxiqbal) July 1, 2022
+
+我丈夫沒法說話，這個助聽器要沒了電池，他也聽不見。我們一家九口，都指望著他的那份工、還有我那（已經十八歲）出了社會的大兒子。
+
+自三月中旬以來，經濟危機、嚴重通膨、日常斷電、燃油及其他民生必需品的短缺問題，已將斯里蘭卡人逼得紛紛走上街頭、投入〔民間〕自主發起的和平 示威 。名為「佔領加勒菲斯綠地」的靜坐抗議活動，也於四月九日起、在可倫坡金融區的 加勒菲斯綠地 大公園展開──自此，這個公園也以「 Gota Gogama 」（見譯註）廣為人知。這些抗議活動並沒有實質領袖，而是由許多熟悉社群平台運作的年輕人所發起的；這些年輕人裡面有學生、有老師，也有醫生和其他專業人士。他們在綠地上搭起帳篷、靜坐抗議；而支持抗議的民眾則以捐助食物、飲水、藥品的方式來加以聲援。對於政客──無論是來自執政黨或是在野黨──他們都已不再信任。
+
+譯註：拉賈帕克薩總統的全名是 Gotabaya Rajapaksa；而「 Gota Gogama 」這個口號，便是要「拉賈帕克薩總統回家（下台）」之意。
+
+和平的示威活動就這樣持續了三十天；但在五月九日，拉賈帕克薩的支持者卻對總理官邸外的群眾 展開攻擊 ，並動手破壞加勒菲斯綠地上的帳篷。這讓示威活動逐漸 升級 、而最終引致拉賈帕克薩的兄長馬欣達 辭去總理一職 ；而他本人，卻仍然不肯放棄總統之位。
+
+但無論是賈帕克薩總統、或是新任總理維克勒馬辛哈，對於已然升高的事態都是無能為力──由於燃油告罄，公眾運輸系統停擺、私人交通工具也無法上路，整個國家正逐漸陷入一種 近似封城的狀態 。民怨沸騰之下，加勒菲斯綠地上的的示威群眾宣布，將於七月九日發動「大規模的人民抗爭」；並事先在七月五日， 公開 了他們的訴求，內容包括要求總理和總統雙雙去職、讓過渡政府接管國家事務──該訴求已在國會得到反對派議員的支持。此外。他們也希望成立「人民議會」，好讓群眾代表能有一個直接的管道、來和過渡政府保持合作。
+
+七月九日當天，斯里蘭卡首都可倫坡湧入了數以千計的抗爭群眾。記者 Azzam Ameen 在推文中說：
+
+Aragalaya 2.0 : Thousands of protesters are currently heading to Colombo in various modest of transport, braving fuel crisis, demanding President Gotabaya Rajapaksa's resignation. A container on the road bringing a group of protesters pic.twitter.com/aIJ3K9CJYp
+
+— Azzam Ameen (@AzzamAmeen) July 9, 2022
+
+示威活動 2.0： 數以千計的民眾不顧當前的燃油 危機，也要 設法 前往 可倫坡，要讓賈帕克薩總統辭職 下台。路上這輛貨櫃車便搭載了許多要前往首都參與抗爭的民眾。
+
+社運人士 Amalini 也分享了一些照片；照片中可以見到，開往可倫坡的公車和火車上滿是抗爭群眾。
+
+Small jump back in the timeline – the Kandy and Gampaha trains arriving at Fort Railway. Protestors on top of and in between carriages. #lka #SriLanka #GoHomeGota pic.twitter.com/59sxWdlYV1
+
+— Amalini (@Amaliniii) July 9, 2022
+
+〔讓我們把〕時間倒回一陣子之前──從 康提 和 加姆珀哈 抵達可倫坡 主要車站 的火車，連車頂和車廂之間都擠滿了前來響應抗爭的民眾。 #lka （斯里蘭卡） #SriLanka （斯里蘭卡） #GoHomeGota （拉賈帕克薩下台）
+
+Wow.. Look at this Crowd.. July 9 is Most Unforgettable day of Sri Lanka.. #SriLanka #GoHomeGota #අරගලයටජය #SriLankaProtests #ProtestLK #SriLanka #SriLankaCrisis pic.twitter.com/CUYCPDAEo7
+
+— GlobeSL News (@GlobeSLnews) July 9, 2022
+
+哇⋯⋯看看這陣仗⋯⋯七月九日這一天，肯定會讓斯里蘭卡人永難忘懷⋯⋯
+
+推特用戶 Kithmina Hewage 想提醒大家，這場抗爭是所為何來：
+
+In case anyone needed a reminder about why we are here today: pic.twitter.com/TUrhd4RiGK
+
+— Kithmina Hewage (@kvh0117) July 9, 2022
+
+要是有誰忘了我們今天為何在此，請看看這個：
+
+另一位推特用戶 Sachin Unamboowe 則對群眾所展現出來的力量大為讚嘆：
+
+No matter the outcome from here, may July 9th 2022 be the day #SriLanka realizes that it’s the power of the people, and not the people in power, that truly matters.
+
+Millions of ordinary folks from all walks of life, united only by the love they share for our beautiful country! pic.twitter.com/oFIT4pogfa
+
+— Sachin Unamboowe (@sachinunambs) July 9, 2022
+
+不管今天結果如何，都要把 斯里蘭卡 人 （#SriLanka） 在 2022 年 7 月 9 日的這一天全都喚醒，讓大家明白，真正重要的是人民的力量、不是掌權的少數。
+
+來自各行各業的幾百萬人，都因為熱愛這個美麗的國家而齊聚在此！
+
+在七月九日的抗爭中，群眾一度 闖入 總統官邸，社群媒體上也滿是人們湧入臥室、 泳池 和官邸辦公室的照片。一名上了年紀的婦人坐在總統寶座上 拍照 ；總理的私宅稍後也遭人 縱火 、難逃祝融。
+
+Quick trip into a small room opened inside the Presidential Secretariat. Every batch of the crowd that entered, hooted at the top of their lungs while they stood inside. #lka #SriLanka #GoHomeGota pic.twitter.com/fnTJdSlq2h
+
+— Amalini (@Amaliniii) July 10, 2022
+
+快速走過總統官邸中一處被群眾闖入的小房間；進到這裡的人，無一不在嘶聲怒吼。 #lka （斯里蘭卡） #SriLanka （斯里蘭卡） #GoHomeGota （拉賈帕克薩下台）
+
+當日晚間，國會議長 阿貝瓦迪那 在電視上發表了一份公開聲明， 告知 大眾〔賈帕克薩〕總統已經同意在七月十三日辭職下台的消息。維克勒馬辛哈總理也 答應 辭去職務，但在新政府成立之前會暫時留任。
+
+在〔當地〕公民新聞網站 Groundviews 一篇題為〈這一天終於到來！〉的文章中，Devika Brendon 表達了自己的心情：
+
+We are drained. At last, after a ninety-day struggle, we have a lot to celebrate but nothing left to celebrate with. No fuel, no kerosene, no petrol. No energy.
+
+And once we clear the last vestiges of the former regime from the seats of power, we have work to do.
+
+我們已是精疲力竭。在長達九十天的奮鬥之後，我們的努力終於有了回報、值得慶賀；但我們也已經沒有什麼可供慶祝──沒有燃油、沒有煤油、也沒有汽油，全都空空如也。
+
+而在將前任政府的最後一絲痕跡也從權位之上抹去之後，我們還有很多工作要做。
+
+![A scene of a living, breathing 'monument' of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FAmaliniPhoto2-1-800x450.jpg&q=75)
+
+抗爭群眾以肉身搭成一座「紀念碑」（照片係由 Amalini 於 2022 年 7 月 9 日攝於可倫坡，並分享於推特；經許可使用）
+
+在 卡內基國際和平基金會 擔任研究員的記者 Bhavani Fonseka 特別 讚揚 ，是〔斯里蘭卡〕人民的動員能力、才促成了近期這些抗爭行動：
+
+The changes brought about in the last few weeks give hope that sustained, innovative, and inclusive citizen mobilization has a chance to transform Sri Lanka.
+
+過去幾週內所發生的改變，讓人有了一絲希望。也許憑藉著〔該國人民〕不懈的努力、創新而兼容並蓄的動員能力，斯里蘭卡的現況將能翻轉有望。
+
+> 原文出處：[斯里蘭卡：群眾湧入官邸，總統同意辭職](https://zht.globalvoices.org/2022/07/13/35259/)｜授權：CC BY 3.0
+
+
+---
+## 緬甸：政府軍不該被稱為「緬甸國防軍」
+
+*2022-07-13*
+
+「我懇請全球各地的讀者諸君，試著去理解我們的處境。就從為緬甸政府軍「正名」開始吧？」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2FMyanmar-military-800x534.jpg&q=75)
+
+緬甸閱兵儀式（ 照片來源 ：Mil.ru／維基共享資源／ CC BY 4.0 ）
+
+本文由 Desmond 撰寫，最初 刊載於 緬甸獨立新聞網站 The Irrawaddy；全球之聲係 依內容共享協議，重新編輯、轉載於此。
+
+我不是什麼軍事專家，只是一個對緬甸軍方相當感冒的人。所以，我費盡心思也想弄明白，該怎樣稱呼如今的政府軍才算恰當，也沒什麼好奇怪的吧。
+
+在工作上，我得撰寫報告、進行分析，還要為來自各國的捐款人和讀者們準備簡報；熟習軍事用語，也是工作所需。我上司的母語是英語，在這方面是幫了大忙； 但對於去年發起 政變 那位 敏昂萊 將軍的軍隊該如何稱呼，我們仍有歧見。
+
+在提到政府軍的時候，有兩個說法讓我覺得特別地不舒服；頭一個就是 Tatmadaw。在緬甸語，Tatmadaw 的意思是「皇家軍隊」，指的是殖民時期之前、隸屬王朝的緬甸軍隊；而「皇家」在緬甸文化中，是帶有光榮意涵的。
+
+許多分析師或者所謂的緬甸專家在報導、談論那場政變的時候，常常愛用「緬甸軍方，也就是 Tatmadaw（緬甸國防軍）」這個說法來介紹政府軍；但這樣罔顧事實地把兩者相提並論，實在是大錯特錯又令人反感。敏昂萊的軍隊不過是一群殘害同胞的武裝分子，才配不上「緬甸國防軍」這個稱號；現如今他們的所作所為，又哪裡有半點「光榮」可言。
+
+另一個讓人不舒服的說法，就是以「Myanmar／Burmese（緬甸）軍隊」來稱呼政府軍。如果對緬甸有點了解，就會知道不管是 Myanmar 或 Burma，指的都是緬甸人數最多的族群──緬族（Bamar）。軍政府在 1988 年後，刻意推動以「Myanmar」來作為緬甸所有族群的代稱；而這純然是捏造出來的謊言。先別說，緬甸的少數族裔從來就沒接受過這樣「被代表」；再者，對於那些擁有自己的武力、還和軍政府對抗多年的族群來說，「緬甸軍隊」指的可是為緬族而戰的軍隊。
+
+但我向來覺得，軍方既不能代表緬族人、也不能代表這個國家；他們只在乎自己的利益，而只有他們自己的宣傳機器，才說得出「軍方即國家」這種鬼話。與此同時，軍政府掌控緬甸已經六十年了；不可否認的是，政府軍裡緬族者眾，緬甸佛學也連帶成了一時顯學。
+
+身為緬族人，聽著同族朋友說起「緬甸軍隊」時總覺得羞愧，彷彿那些針對少數族裔的暴行，是由「我的」軍隊所犯下的；可我也不能讓他們換個說法，因為許多緬族人根本弄不清這其中的差別，只是跟著大家這樣說罷了。但在去年的政變之後，許多緬族人即便再不情願、也沒有辦法裝作不知道政府軍那邪惡的真面目了；因此，反抗政府軍的的緬族人也多了起來。
+
+如今，我們緬族人已不再用 Tatmadaw（緬甸國防軍）來稱呼政府軍了；我們就叫他們 Sit-tat（軍方），與光榮無涉。有些人還叫他們 Sit-kwe（狗兵），說他們像狗一樣、只聽主人的話──這樣說是很難聽，但和他們再相配也沒有了。現在許多緬族人都說，我們有自己的軍隊了── 全國團結政府 （或稱 民族團結政府 ）的 人民防衛軍 才是我們的軍隊。
+
+但讀者遍布全球的國際媒體，也許是對敏昂萊的軍隊之殘暴所知有限吧，時常會在報導中使用「緬甸國防軍」 來稱呼他們。雖是無心之舉，但這等於是承認了軍政府的正當性、接受他們來代表緬甸，為他們的宣傳加油添火；對於軍政府來說，實是正中下懷。如果記者們能用「軍方」來稱呼他們，會好得多。
+
+不過，最適合軍方、最能捕捉到敏昂萊麾下之本質的，還是「殺人不眨眼的軍隊」；好好為讀者解釋，軍方是如何 發動政變把民選政府給推翻 、還有他們對人民所犯下的種種戰爭罪行，也是記者們應盡的責任。
+
+我懇請全球各地的讀者諸君，試著去理解我們的處境。就從為緬甸政府軍「正名」開始吧？
+
+Desmond 主修國際發展，長期關注和平進程及轉型正義。
+
+> 原文出處：[緬甸：政府軍不該被稱為「緬甸國防軍」](https://zht.globalvoices.org/2022/07/13/35132/)｜授權：CC BY 3.0
+
+
+---
+## 印度：太陽能技術為農村帶來可負擔的潔淨能源
+
+*2022-07-03*
+
+這個專為印度農村家庭設計的潔淨能源方案，不但價格低廉、保養也容易
+
+![A beneficiary is being trained on the installation and use of MSD in Tripura’s Bikrampur village. Image credit: NBIRT. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-6-1-800x450.jpg&q=75)
+
+在特里普拉邦的 Bikrampur 村，一名婦女正在學習如何安裝及使用 MSD 裝置（照片：NB 農村技術研究所／經許可使用）
+
+現年 98 歲的 Usha Rani Das 住在印度東北部的 特里普拉邦 ；活了大半輩子，「家裡有電可用」對她而言仍是奢侈的渴望。她的家在 西特里普拉縣 、一處名為 Bikrampur 的偏遠村莊；雖然也接了電，但不時陷入黑暗、又不知何時復電，實是家常便飯。
+
+![98 year old Usha Rani Das from the remote Bikrampur village of Tripura flaunts a micro solar dome that brought a sea of change to her life. Image credit: NBIRT. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-2-1.jpg&q=75)
+
+特里普拉邦、Bikrampur 村，98 歲的 Usha Rani Das 秀出這個為她帶來光明的 MSD 裝置（照片：NB 農村技術研究所／經許可使用）
+
+不過，這位九旬老人現在可以安坐家中、盡情享受明亮的燈光了；而讓這一切得以實現的，正是一個微型太陽能圓頂裝置（ micro solar dome ，MSD），還有當地充沛的陽光。
+
+在一次電話訪問中，Usha 對全球之聲這樣說道：「活了大半輩子我只知道，太陽下山以後想要有光、就只能自己把煤油燈給點上。不過現在，我家可亮了。」
+
+這些裝置是印度科技部補助計畫的一部分，目的是要為偏遠地區的家庭帶來電力與光明。每個裝置的成本是 2,000 盧比（約當 26 美元），不過科技部會補助 1,500 盧比（約當 19 美元），所以每個家庭只需要自行負擔剩下的 500 盧比（約當 6 美元）就可以擁有這樣一個裝置。
+
+而各地村民代表，則會依據每家的經濟及用電情況來擬定名單，讓有需求的家庭能夠因此受惠。
+
+這個特殊的照明裝置，是印度「太陽能達人」 Santipada Gon Chaudhuri 的創意之作；只有 350 克重，卻能日夜為人帶來光明。只要把這個裝置安在房頂上，側邊兩片三瓦特的太陽能板就會將日光轉換為電力，供人使用。
+
+![A Micro Solar Dome (MSD) typically installed on the roof of a beneficiary home. Image credit: NB Institute of Rural Technology (NBIRT). Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-1-1-792x450.jpg&q=60)
+
+村民通常會把 MSD 裝置安裝在自家屋頂（照片：NB 農村技術研究所／經許可使用）
+
+在印度，雖然所有村莊都已經或多或少 接上了電 ，但並不是每家每戶都能真正有電可用──由於供電不穩，現在仍有兩成以上的人經常處於限電狀態、或者根本 無電可用 。
+
+在一次訪談中，Chaudhuri 對全球之聲這樣說了：「有些人家是因為付不起帳單，所以選擇不要接電；還有些人是因為村莊太過偏僻，要把線路拉過去的話，不要說成本很高、要維修也不容易啊。」
+
+但現在有了這個 MSD 裝置，這些過去負擔不起電力的家庭，也能輕易擁抱光明了。這項耗資 1.1 億盧比（約當 140 萬美元）的補助計畫，是由 Chaudhuri 領軍、專攻潔淨能源的 NB 農村技術研究所 和 （克勒格布爾）印度理工學院 共同負責。
+
+![Beneficiaries in West Bengal’s Surgidanga village photographed working under MSD light. Image credit: NBIRT. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-4-1.jpg&q=75)
+
+多虧了有了這個 MSD 裝置，西孟加拉邦 Surgidanga 村的人們才得以在燈下工作（照片：NB 農村技術研究所／經許可使用）
+
+自 2019 年至今，已有遍布印度十二邦、共約 44,000 戶 人家安裝了這個 MSD 裝置。
+
+每個 MSD 裝置，都是由兩個透明的壓克力半球所構成。上面的圓頂，負責捕捉日光：在白天，當日光通過一個叫做「太陽管」的中空管狀結構之後、再藉助圓頂內壁塗料的反射，就可以照亮一個黑暗的房間。
+
+下邊的半球則配有一個活動遮板，好讓人們在不需要燈光的時候，可以把它給關起來。
+
+而夜間的照明，仰賴的就是這下邊的半球裡所配備的 LED 燈了。這個裝置裡頭，有一個電壓 7.4 伏特、電量 4.4 安培小時的 鋰離子電池 ；靠著房頂上、裝置側邊兩片太陽能板所提供的電力，就能為人提供長達六個小時左右、約當 40 瓦白熾燈泡的照明。
+
+這個裝置還附有一個 USB 接口，可以用來為手機充電；也可以連接到一般電路，以為夜間照明之用。
+
+在一封電郵裡，印度理工學院 MSD 研究團隊的負責人──人文社科教授 Priyadarshi Patnaik──為全球之聲〔說明了他們的分工〕：NB 農村技術研究所負責裝置開發；印度理工學院則負責「推廣並教導民眾使用這個裝置」。
+
+![A child from West Bengal’s Kharujhor village pictured studying under MSD light. Image credit: NBIRT. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-5-1.jpg&q=65)
+
+在西孟加拉邦的Kharujhor村，一名兒童在MSD的燈光下學習。圖片經 NBIRT 授權使用。
+
+他們的團隊會教導民眾，該如何利用這個 MSD 裝置來滿足自己的需求。Patnaik 教授解釋說：「我們是希望多聽聽大家的意見，看看怎樣可以讓身處不同文化情境的民眾，都比較能夠接受這樣一個裝置。」
+
+而他們的努力確實也改變了許多人的生活──就拿住在西孟加拉邦 班庫拉縣 偏遠林中的 Surgidanga 村民 Bahamuni Murmu 來說，現在她日落後也還可以工作、為自己多賺點錢。 在電話中，她告訴全球之聲：「我白天到林子裡收集材料；晚上，就在燈光下把它們做成掃帚或墊子，第二天好拿去賣。」
+
+同縣的 Kharujhor 村民 Sukumoni Tudu 最感欣慰的，則是孩子們晚上也能在 MSD 的燈光下用功。她分享道：「我們還可以用這個 USB 接口來給手電筒充電、甚至再裝個一瓦的 LED 燈，家裡人做點什麼都方便。」
+
+而技術團隊也會依民眾的需求來進行設計上的修改──比方說，在裝置裡附上 FM 收音機。Patnaik 教授告訴我們，這個收音機對 奧迪沙邦 沿海容易受災的村莊來說非常有用，可以讓他們及早收到天氣警報，幫助他們為緊急狀況做好準備。
+
+![Micro Solar Dome (MSD) lighting up faces with smiles. Image credit: NBIRT. Used with permission. Image credit: NBIRT. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FPIC-7-1.jpg&q=75)
+
+MSD 裝置讓民眾展露歡顏（照片：NB 農村技術研究所／經許可使用）
+
+這個 MSD 裝置，是全世界第一個混合型太陽能照明裝置，它不但能妥善利用直接日光〔來照亮陽光到不了的內室〕，更可〔透過太陽能板〕將太陽能轉化為電能供人使用。根據〔NB 農村技術研究所〕Chaudhuri 的說法，每一個裝置，都可以將每月溫室氣體的排放量降低 27 公斤有餘。
+
+而NB 農村技術研究所也提供了相關訓練，教導民眾該如何進行裝置的保養與維護。負責培訓的 Tanmay Singha Mahapatra 說，在當地非盈利組織的協助之下，他們已經把  MSD 裝置的安裝以及簡易故障排除的方法，都教給了村裡的年輕人。
+
+Mahapatra 進一步說道：「相較之下，MSD 裝置其實不太需要保養。只要不時把壓克力半球和太陽能板清潔一下，這樣就可以了。」雖然裡頭的電池大概每 18 個月就需要更換，這兩片太陽能板的使用壽命卻可以達到 25 年之久。
+
+與此同時，也有像 國際太陽能創新委員會 這樣的組織，試圖在 MSD 裝置的基礎上推動其他的應用──比方說，被稱為「太陽能廚師」（Shaurya Radhuni）的這個計畫，便是改用電量更高（7 安培小時）的電池、再把 MSD 裝置連到鼓風機上〔的延伸應用〕。
+
+〔而我們還可以〕把這個「太陽能廚師」和無煙節能爐臺進行整合──國際太陽能創新委員會的理事 Richik Ghosh Thakur 曾在一次電話訪談中這樣說道：「除了提供照明之外，MSD 裝置所產生的電能也可以驅動鼓風機來提昇烹調速度、同時降低污染。」
+
+> 原文出處：[印度：太陽能技術為農村帶來可負擔的潔淨能源](https://zht.globalvoices.org/2022/07/03/35137/)｜授權：CC BY 3.0
+
+
+---
+## 能源危機：非洲葡語系國家能否為歐洲解危？
+
+*2022-06-30*
+
+西方國家正在嘗試擺脫對於俄羅斯天然氣的依賴。分析師認為，向非洲葡語系供應國購買天然氣，是可行的替代方案。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FFor-Stories-800x450.png&q=75)
+
+由於俄烏戰爭的緣故，西方國家正在尋找替代方案，以期降低對於俄羅斯天然氣的依賴；轉向非洲天然氣供應國，似乎成了可行的新選項（圖片：Giovana Fleck／全球之聲）
+
+剛開始的時候，許多人並不認為俄烏戰爭會對全球經濟造成多少影響── 尤其是在 能源方面。但 分析師預期 ，糧食（如小麥）的價格將會上漲，同時一些歐洲國家將可能面臨到天然氣短缺的狀況。 有鑑於此 ，西方國家正在尋找替代方案，以便擺脫對於俄羅斯天然氣的〔高度〕依賴；而非洲的天然氣供應國，則似乎成了眼下可行的新選項。
+
+五月十二日， 化險集團 負責葡語系經濟體分析的 Marisa Lourenço 告訴 （ 葡語 通訊社 ） Lusa ， 安哥拉是最有潛力滿足歐洲能源需求的非洲國家：
+
+Angola tem o maior potencial para satisfazer as necessidades energéticas da União Europeia a curto prazo; é um dos poucos países da região que já exporta gás para mercados internacionais, incluindo Brasil, Japão, China e Coreia do Sul.
+
+A capacidade de aumentar a produção de gás, juntamente com a bem estabelecida cadeia de abastecimento, faz deste país [Angola] o vencedor imediato da mudança geopolítica provocada pela guerra na Ucrânia, com a Guiné Equatorial, República Democrática do Congo, Mauritânia e Senegal bem posicionados para beneficiar nos próximos dois a três anos.
+
+Angola não só tem uma infra-estrutura de exportação que lhe confere uma vantagem sobre os seus pares regionais, permitindo à União Europeia aceder às cadeias de abastecimento, como as grandes companhias petrolíferas não têm de investir tanto capital para aceder às reservas e são capazes de aumentar a produção.
+
+Angola has the greatest potential to meet the European Union's energy needs in the short term; it is one of the few countries in the region that already exports gas to international markets, including Brazil, Japan, China and South Korea.
+
+The capacity to increase gas production, together with the well-established supply chain, makes this country [Angola] the immediate winner of the geopolitical shift brought about by the war in Ukraine, with Equatorial Guinea, the Democratic Republic of Congo, Mauritania and Senegal well positioned to benefit in the next two to three years.
+
+Not only does Angola have an export infrastructure that gives it an advantage over its regional peers, enabling the European Union to access supply chains, but the big oil companies do not have to invest as much capital to access reserves and are able to increase production.
+
+安哥拉是最有潛力在短期內滿足歐盟能源需求的國家；在非洲，已有天然氣出口的國家並不多，安哥拉便是其中之一，供應範圍包括巴西、日本、中國及南韓。
+
+由於安哥拉的天然氣產能尚有成長空間、供應鏈也相對完善，所以在此番俄烏戰爭所引起的政治角力中，才能撿了這個現成的便宜；未來兩到三年內，赤道幾內亞、民主剛果、茅利塔尼亞和塞內加爾，也都將同樣受惠。
+
+不過，安哥拉之所以能脫穎而出，其優勢不只在於擁有現成的出口設施、便利歐盟採購；大型石油公司無須投入過多資金就能獲取儲備、提升產量，也是一大誘因。
+
+而安哥拉的另一個賣點是：他們 擁有自己的資源管理公司── Sonangol 。分析師認為，這點能幫助該國吸引外來人才；許多歐洲國家確也已將安哥拉 視為合作夥伴 。
+
+值得注意的是， 安哥拉與葡萄牙的歷史淵源，也可能為該國迎來更多機會 。安哥拉總統 洛倫索 自 2017 年上台以來，便著意 加強 與德法兩國的關係；更在過去幾個月中，數度 造訪 歐洲國家。
+
+今年四月就有報導 指出 ，義大利為了 降低 對於俄羅斯的依賴，有意向 安哥拉購買更多的天然氣。 為此，兩國 簽署 了一項能源合作協議，旨在 增加 安哥拉的天然氣出口、降低歐洲國家對於俄羅斯 的能源依賴。
+
+五月十八日，非洲石油巨擘及主要出口商在 安哥拉首都魯安達進行 會商 ，以期共同尋找爭取資金挹注及推動能源轉型之道。
+
+一般 預期 ，同為葡語系非洲國家的赤道幾內亞和莫三比克，有望在 2030 年前躋身全球最大的天然氣供應國之列。但也有官員認為，莫三比克自身的政治動盪恐將為此一進程橫添變數。
+
+Moçambique, tal como a Nigéria, não poderá agarrar a oportunidade, a primeira devido à situação de segurança volátil e a segunda devido ao desenvolvimento limitado do sector do gás e a um quadro regulamentar confuso.
+
+A insurreição militar na província de Cabo Delgado em Moçambique está a atrasar o progresso do país, de um pequeno produtor que vende a maior parte da sua produção para a África do Sul a um exportador global, com exportações que deverão começar em 2026, “mas esta data ainda está sujeita ao ambiente volátil de segurança.”
+
+Mozambique, like Nigeria, will not be able to seize the opportunity, the former because of the volatile security situation and the latter because of limited development of the gas sector and a confusing regulatory framework.
+
+The military insurgency in Mozambique's Cabo Delgado province is slowing the country's progress from a small producer selling most of its output to South Africa to a global exporter, with exports due to start in 2026, “but this date is still subject to the volatile security environment.”
+
+莫三比克和奈及利亞都將錯失良機 ──前者是因為內部情勢動盪不安，後者則是因為天然氣產業發展尚不成熟、監管混亂。
+
+莫三比克的天然氣產量有限，多半銷往南非；現在他們希望能夠在 2026 年前將市場擴及全球。但盤踞在 德爾加杜角省 的武裝勢力，卻讓國內情勢動盪不安、拖慢了此一進程；能不能按期實現目標，仍未可知。
+
+今年三月，義大利外長 Luigi Di Maio 曾 造訪 莫三比克，證實（義大利石油公司） Eni 將會持續投入德爾加杜角省〔近海〕的天然氣開發作業；他相信，這對兩國的經濟都將有所助益。據了解，Eni 計畫在今年展開 Rovuma 盆地 四號區塊 的探勘工作，內容包括深海氣井的鑽探及 浮式平台 的建置；〔預估在完成之後〕天然氣年產量將上看 340 萬噸。
+
+而分析師也 認為 ，赤道幾內亞與 西班牙的貿易往來之密切，將使該國受惠 ：
+
+O que significa que terá a oportunidade de reanimar campos de gás adormecidos para servir outros mercados na União Europeia nos próximos dois a três anos.
+
+A Guiné Equatorial, tal como Angola, tem a infra-estrutura de exportação pronta, com carregamentos não só para Espanha mas também para o Chile e os Estados Unidos, mas uma burocracia ineficiente dificulta a atractividade do mercado, embora o aumento da procura e a oportunidade para as grandes companhias petrolíferas se afastarem da Rússia possa motivar melhorias no ambiente empresarial.
+
+This means that [the country] will have the opportunity to revive dormant gas fields to serve other markets in the European Union in the next two to three years.
+
+Equatorial Guinea, like Angola, has an export infrastructure ready, with shipments not only to Spain but also to Chile and the United States, but an inefficient bureaucracy hampers the attractiveness of the market, although the increase in demand and the opportunity for the big oil companies to move away from Russia could drive improvements in the business environment.
+
+這代表〔赤道幾內亞〕有機會在閒置的氣田重新進行開採，以便在接下來的兩、三年內，為歐盟中的其他市場供應天然氣。
+
+赤道幾內亞和安哥拉一樣擁有現成的出口設施，並且與西班牙、智利和美國之間都有航運往來。但儘管各方需求孔急、大型石油公司亟欲擺脫俄羅斯，這兩項對於商業發展應該都有所助益；但官僚成習這點，卻大大降低了該國對於市場的吸引力。
+
+在非洲的葡語系國家之外，當然也有其他選項──比方說，今年四月，歐盟第三大經濟體義大利便簽署了一項協議，打算從阿爾及利亞進口更多的天然氣；這個北非國家目前已有三條輸歐天然氣管線，一條遠達義大利，兩條通往西班牙。
+
+> 原文出處：[能源危機：非洲葡語系國家能否為歐洲解危？](https://zht.globalvoices.org/2022/06/30/35341/)｜授權：CC BY 3.0
+
+
+---
+## 巴西：原民團體要求徹查兩人遇害真相
+
+*2022-06-28*
+
+Dom Phillips 與 Bruno Pereira 失蹤當時，正在亞馬遜地區位處偏遠的野豬谷進行調查報導；十天之後，巴西聯邦警察證實了他們的死訊。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2Fdombruno2-600x600.jpeg&q=75)
+
+英國記者 Dom Phillips 與巴西原民專家 Bruno Pereira 是在六月初、於亞馬遜偏遠地區進行調查工作時遇害身亡（圖： Cris Vector ／經授權使用）
+
+據傳英國記者 Dom Phillips 與巴西原民專家 Bruno Pereira 是在六月 5 日、於亞馬遜偏遠地區失蹤；當時兩人正在當地的野豬谷進行調查報導。十天之後，巴西聯邦警察 證實 了兩人的死訊──警方所逮補的一名男子坦承犯案；警方也在他所說的地點尋獲兩人遺體。
+
+因涉及本案而遭到警方逮補的，是小名 Pelado（葡語「裸體」之意）的當地漁夫 Amarildo Oliveira da Costa 和他的兄弟 Oseney da Costa Oliveira（又名 Dos Santos ）；Pelado 向警方坦承：自己確實協助埋屍，但殺害兩人的是另有其人。
+
+（巴西獨立媒體） Agência Pública 的 報導 指 稱：當地警方發現兩人之所以遇害，很可能是因為 Pereira 打算揭露原住民領地的非法捕魚活動；而此事一經報導，則必然擋人（Pelado）財路。
+
+雖然聯邦警察 不認為 本案背後有組織犯罪的可能，但當地主要原民團體 Univaja 仍然堅持警方應該徹查此案，以便釐清所有相關疑點。
+
+Univaja 並且在 聲明 中指出：〔警方似乎〕在調查本案的過程之中，並沒有將他們在 2021 年所做出的投訴納入考量。
+
+The cruelty employed in the practice of the crime shows that both Pereira and Phillips were in the tracks of a powerful criminal organization that tried to hide their trails at every cost during the investigation (…) We demand the continuation and deepening of the investigations.
+
+從兩起命案的手段之凶殘，可以想見 Pereira 與 Phillips 應該是在他們的調查之中，發現了一些大型犯罪組織無論如何也不想讓它曝光的事情（⋯⋯）我們要求〔當局〕對此進行徹查。
+
+根據 Univaja 的說法，他們當初所呈交的資料便已顯示「這些入侵野豬谷領地的非法活動，是有組織的犯罪行為」；參與其中的獵人和漁夫，不但是專業的、也和毒梟有關。並且，因為涉及本案而被逮補的三名當地人中，便 至少有兩名 已 在他們先前所提出的資料中被指為與上述犯罪組織「關係密切」。
+
+在這些資料中，他們也提供了與非法活動有關的詳細資訊，包括：共犯的名字、犯罪組織運作的方式，以及他們所使用的運輸工具。
+
+截至六月 19 日，已有三人因為涉及本案遭到逮補；同時聯邦警察也告訴《 聖保羅頁報 》：另有 五名嫌疑人 正在接受調查。
+
+在 早前一份聲明 中，Univaja 也表示「本案尚未結束」，並且可以稱得上是場政治犯罪。
+
+而巴西記者 André Trigueiro 質疑：
+
+Confiaram nos indígenas p/orientar as buscas de Bruno e Dom, mas desprezaram as denúncias dos mesmos indígenas quando encerraram subitamente as investigações sobre eventuais mandantes ou participação de organizações criminosas. Como assim, @policiafederal ? #JusticaParaDomEBruno
+
+— André Trigueiro (@andretrig) June 18, 2022
+
+They trusted the Indigenous people to guide the searches for Dom and Bruno, but undermine the complaints made by the same Indigenous people when suddenly closing the investigations on eventual intellectual authors or criminal organizations involvement. How is that, Federal Police?
+
+先是相信原住民能帶他們找到 Phillips 和 Pereira，然後又匆匆結束調查，不再追查幕後主使或是涉案組織，把這些原住民的投訴置若罔聞。你們是什麼意思，聯邦警察？
+
+Phillips 和 Pereira 結為好友 ，是因為他們同樣熱愛雨林；從 Phillips 為《衛報》所撰寫的 一篇報導 也可以看出，兩人並非初次造訪此地。這一次，Phillips 是為了撰寫新書來到這裡；而他這回的嚮導，仍然是 Pereira。
+
+六月 5 日，兩人依計畫完成訪談之後，便準備沿著 伊塔瓜伊河 〔 返回〕 北阿塔拉亞 ，卻在 最後兩個小時 的船程中 行蹤成謎 ；六月 15 日，當局便證實兩人已經遇害。
+
+野豬谷 位於巴西西部、地處邊陲，鄰近該國與秘魯、哥倫比亞 接壤 之處；其幅員遼闊、廣達 85,445 平方公里──大過一個奧地利──是巴西最大的原住民領地之一。紀錄也顯示，居住此間、 與世隔絕的原住民 ，其數量為世界之最。
+
+針對各種入侵事件與環境犯罪，當地原住民在不堪其擾下 成立了 Univaja 這個組織，想用自己的力量來保護雨林和這片土地、並且蒐集相關事證以便向當局提出檢舉。這片他們想要保護的雨林，範圍在 850 萬公頃以上──約莫是 850 萬個足球場的大小。
+
+最早開始尋找 Phillips 和 Pereira 的，就是這些原住民。但當局在召開記者會、宣布尋獲遺體之時，卻對此 隻字未提 ──直到有記者主動問起。
+
+Univaja 也透過聲明表示：儘管公設辯護人辦公室在搜尋開始的頭幾天，便已透過 法律程序 請求各方合作、擴大搜尋；但在整個過程之中，只有亞馬遜州的 國家憲兵 把他們視為行動夥伴、與他們密切合作。
+
+The Indigenous people Dom and Bruno so admired are doing such incredible work in trying to track down their friends. No words to express my respect for them. https://t.co/KGOir5sIko
+
+— Tom Phillips (@tomphillipsin) June 12, 2022
+
+Dom（Phillips）和 Bruno（Pereira）兩人所敬重的原住民朋友們，在找尋兩人的過程中真的是盡心盡力、幫了大忙。我對他們的敬意，實在是言語也無法表達於萬一。
+
+在本次行動中帶頭尋找兩人的 Univaja 相信，他們先前所呈交的資料應是相當關鍵，才會讓 Pereira 被盯上、還因此收到各種 死亡威脅 。如果〔當局〕不採取行動、循線追查下去，那麼他們仍在當地的夥伴，只怕也是安危堪憂。
+
+現年 41 歲的 Pereira 是巴西國家原住民基金會（ FUNAI ）的一員；對於野豬谷及與世隔絕的當地居民相當熟悉，被認為是當代最了解這些原住民的人。他能說 四種原住民語言 ，還曾被拍下以 Kanamari 語演唱原住民歌曲的畫面──從這支爆紅影片當中可以看出，他與這些原住民相當親近。
+
+Lembrar deles cantando, lutando e mantendo a floresta viva e de pé, lado a lado com os povos indígenas e populações tradicionais. #JustiçaParaDomEBruno pic.twitter.com/7r0TdpKhY6
+
+— Sinal de Fumaça l Monitor Socioambiental (@FumacaSinal) June 15, 2022
+
+Remember them singing, fighting and keeping the forest alive and standing, side by side with the indigenous people and traditional people. #JusticeForDomAndBruno
+
+讓我們不要忘記，他們和這些守護傳統的原住民並肩作戰，一同唱著歌、守護森林的樣子。#JusticeForDomAndBruno（為 Dom Phillips 和 Bruno Pereira 主持公道）
+
+Pereira 原本在野豬谷負責當地的行動調度，卻在 波索納洛 上臺的頭一年（2019）被迫去職──那時 Pereira 剛剛協助策劃了一次打擊非法盜採的行動。根據（巴西入口網站） UOL 的 報導 ， Pereira 在 2020 年一月轉而向 FUNAI 尋求認證，以顧問的身分繼續為當地原住民提供協助。
+
+Esse é o meu irmão de mato. Tomando rapé na minha família, depois de intensos trabalhos de proteger esse território que é o segundo maior do país e com a maior quantidade de índios isolados no mundo. Meu amigo agora é eterno. pic.twitter.com/EgzCy1KfAU
+
+— Beto Marubo (@BetoMarubo) June 18, 2022
+
+This is my forest brother. Sniffing snuff in my family, after intense work for protecting this territory that is the second largest one in the country and has the largest number of isolated Indigenous people in the world. My friend is now eternal.
+
+這是我的森林兄弟。他在辛勤工作保護這片全國第二大、 住有最多與世隔絕原住民的 領地之餘，在我家裡 嗅了點鼻煙 。我的朋友，如今已成永恆。
+
+現年 57 歲的 Phillips，也曾在 另一支影片 當中留下了他的身影──這位英國記者在那支爆紅影片中詢問當時初任總統的波索納洛，如果政府的種種作為看來都是反其道而行，他打算如何讓全世界相信，他是真心在乎亞馬遜森林覆蓋率不斷下降的問題。波索納洛是這樣回覆他的：「首先，你們這些人必須得了解，亞馬遜是巴西的，不是你們的。」
+
+而當全世界都在追問兩人下落的時候，波索納洛也仍然試圖要把責任推給 Phillips 和 Pereira，說都是他們自己要跑到當局不建議前往的地方去「來場探險」。
+
+Reportar não é uma aventura. É um serviço público que só é perigoso em lugares onde o governo é omisso no combate ao crime, ou, pior, incentivador do crime.
+
+— Sônia Bridi (@SoniaBridi) June 7, 2022
+
+Reporting is not an adventure. It is a public service that is only dangerous in places where the government is omissive in fighting crime or, worse, encourages such crimes.
+
+新聞報導是公眾服務，不是什麼探險活動；只有在政府無能打擊犯罪、或甚至鼓勵不法行為的地方，那才會是以身犯險。
+
+巴西聯邦警察曾在〔六月 13 日〕對外澄清，說他們並沒有透過使館人員向 Phillips 在倫敦的家人告知「兩人遺體已被尋獲」；可就在同一天，波索納洛又在廣播節目上向大家透露：跡象顯示有「 不好的事情 」發生，兩人恐怕很難生還。
+
+在 另一場專訪 中，波索納洛也曾經評論道：Phillips 在當地所進行的報導，已經讓自己成了不受歡迎的人物；所以他本來就該更加小心才是。
+
+許多支持波索納洛的民眾也 抬出 了 2005 年發生在巴西北部的 Dorothy Stang 命案，說當初這位來自美國的修女為維護小農權益而遭到殺害的時候，也沒有人要 魯拉 總統為此負責。
+
+在兩人仍舊下落不明的時候， 和 Phillips 共事 過的巴西記者 Daniel Camargos 就曾在為（巴西新聞網站） Repórter Brasil 撰文時坦言：
+
+O fato é que a região do Vale do Javari é uma área conflagrada pela violência. Episódios de ataques a tiros aos postos de vigilância da Funai se repetem desde que Bolsonaro chegou ao poder. O discurso anti-indígena, antiambiental, anti-imprensa e anti-ONG do presidente serve como combustível para inflamar contraventores, que se sentem avalizados pela principal autoridade do Brasil.
+
+The fact is that Javari Valley’s region is an area fraught with violence. Episodes of shooting attacks to Funai’s surveillance posts have been repeated since Bolsonaro came to power. The president’s anti-Indigenous, anti-environmental, anti-press and NGOs speech serves as fuel to inflame offenders, who feel guaranteed by Brazil’s main authority.
+
+野豬谷就是個充滿暴力的地方。打從波索納洛上臺以來，FUNAI 視察人員在此間遭到槍擊的事件便層出不窮。波索納洛總統那些反原住民、反環保、反媒體以及反 NGO 的談話，更無異於是火上加油，讓那些不法之徒覺得：〔不管他們做了什麼都〕有最高當局來給他們撐腰。
+
+另一名記者 Jamil Chade 則認為，這起命案的發生，可能會讓波索納洛扭轉自身國際形象的努力 付諸流水 ，同時也讓巴西陷入更深的外交危機。根據 Chade 的報導，聯合國已經表態， 要求 〔巴西當局〕公正調查此案；原住民團體並〔發表了共同聲明〕，試圖透過聯合國向巴西政府 施壓 。
+
+與此同時，〔積極為 FUNAI 原住民工作者爭取權益的〕 INA 組織 也和巴西非盈利的社經研究機構 INESC 聯手 發表了 一份報告── 《反原住民的基金會：波索納洛治下的 FUNAI》──詳盡剖析了現任政府的相關政策。
+
+> 原文出處：[巴西：原民團體要求徹查兩人遇害真相](https://zht.globalvoices.org/2022/06/28/35135/)｜授權：CC BY 3.0
+
+
+---
+## 哈薩克斯坦議員表示：Netflix影集《魷魚游戲》反映了該國日常
+
+*2022-06-19*
+
+哈薩克一位議員表示，該國日常生活堪比Netflix原創影集《魷魚游戲》中在極端貧困中掙扎求生的描繪。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F10%2FScreen-Shot-2021-10-14-at-6.54.16-PM-800x389.png&q=75)
+
+《魷魚遊戲》參賽者得到一張不祥的卡片。圖片取自Netflix的 YouTube宣傳影片
+
+譯註：原文發表於2021年10月17日。
+
+知名影音串流平台Netflix宣布，由韓國導演黃東赫所執導的原創影集 《魷魚游戲》 已成為平台 收視率最高的節目 。這部影集描寫的是由南韓貧困且負債累累的居民所參加的生存遊戲，這也引發了對於經濟體系不公平如何觸發一場致命的生存之戰的探討。
+
+哈薩克斯坦人民黨（People’s Party，以下簡稱人民黨）領袖兼國會議員艾金‧科努羅夫（Aikyn Konurov）指出，在日益加劇的債務和貧困中度過的哈薩克斯坦人民，彷彿上演現實版的《魷魚遊戲》
+
+「全球處處可見這些社會問題，而哈薩克在其中生活已久。」科努羅夫在一場 記者會 中說道。
+
+人民黨立於2004年，透過合併小部分的哈薩克斯坦共產黨（Communist Party）和哈薩克斯坦共產主義人民黨（Communist People's Party）所產生，並取後者之名為合併後的政黨名稱－－直到2020年11月，由該黨黨員決議將政黨名稱裡面「共產主義」四個字去掉。
+
+在2021年1月的選舉中，人民黨在 107個成員的議會中創紀錄地獲得了10個席位；而毫無意外地，長期執政的祖國光明黨（Nur-Otan Party）贏得了 大部分的選票 。
+
+科努羅夫接著將人民的憤怒與暴力衝突歸咎於掠奪性貸款，像是9月徵收房屋時針對法警的 槍擊事件 。他對此表示，「我們的金融體系病了，它引起不滿情緒、造成社會緊張。」
+
+根據哈薩克中央銀行數據統計，每個哈國國民平均負債金額在2021年的前7個月就 提高了17% 。行業遊說團體哈薩克斯坦金融協會（Financial Association of Kazakhstan）在一份 報告 中表示，該國商業銀行提供的放款組合在過去3年之間顯著增長。
+
+在與工會組織勞工聯合會的共同聲明中，人民黨呼籲哈薩克政府批准訂定最低工資的國際勞工組織 第131號公約 。
+
+在對新聞網站 Orda.kz 的後續採訪中，科努羅夫表示，其政黨將要求政府將最低工資從目前的每月42,500堅戈（約100美元）提高到90,000堅戈（約210美元）。今年初，托卡葉夫（Kassym-Jomart Tokayev）總統 承諾 從2022年1月起將基本工資增加40%至60,000堅戈。
+
+然而，張貼在全球請願網站 Avaaz.org 的請願活動「為了有尊嚴的工資！」目前僅累積300個連署簽名，與政黨在記者會所提出的10,000個簽名的門檻相差甚遠。
+
+人民黨在2021年9月向議會提出了一項法律草案，該草案將確立個人破產原則，並改變收債約定的準則。該條法律還在審查中，但其支持者表示，在這條法律的保護下，個人的住家就不會被剝奪。自該國最大的城市－阿拉木圖市（Almaty）發生 重大槍擊案 後，哈薩克議員們紛紛指稱現行法律允許地「 駭人聽聞的 」收債行為，就是槍手的犯案動機。
+
+2019年，作為對托卡葉夫總統 「 傾聽國家 」政策的嘲弄－－也就是新總統啟動的透明開放政策－－人民黨於 6月發送了 助聽器和處方眼鏡 給政府成員。據該黨的國會議員們表示，此舉目的是為了挑起爭端，也是為了推動政府去實現承諾、傾聽並深入研究民眾的問題。
+
+雖然《魷魚游戲》中所描寫的悲慘屠殺肯定不是哈薩克斯坦日常生活的方式，但不得不承認，不平等和貧困在全國已經變得越來越普遍。哈薩克人民鮮少批評政治和反對政府的理由，很可能是緣自過去幾百年對於政治參與的膽怯。
+
+另一方面，哈薩克的鄰國烏茲別克一個熱門的Telegram頻道「 Troll.uz 」分享了《魷魚游戲》中的一個遊戲的改圖，並強調了要在烏茲別克想出一個解決方案將是多麼困難和複雜。
+
+在《魷魚游戲》中，有些遊戲玩家發現，要解決複雜謎題的方法，就是舔椪糖的背面。劇中的這一幕被用來暗諷烏茲別克卡夫卡式（Kafkaesque）的情況：「要贏，你必須舔得好」。
+
+A post shared by TROLL.UZ (@troll.uz)
+
+中亞國家人民對於 Netflix 這齣反烏托邦影集的真實回應，反映了各國近年來社會經濟狀況越加惡化、人民也負債累累的情形。
+
+> 原文出處：[哈薩克斯坦議員表示：Netflix影集《魷魚游戲》反映了該國日常](https://zht.globalvoices.org/2022/06/19/34934/)｜授權：CC BY 3.0
+
+
+---
+## 蒙特內哥羅：年輕歌手獻聲反戰，唱出孩子們的心聲
+
+*2022-06-07*
+
+這首反戰歌曲和相關影片，是由 Vijesti 傳媒所發布，旨在鼓勵各界投入援助烏克蘭的人道行動。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2Fvratite_nam_snove-800x450.jpg&q=75)
+
+Komnen Vuković 和 Milica Radan（擷取自 Vijesti 所發布的 YouTube 影片 ；合理使用）
+
+這篇文章最初係 刊載於 Meta.mk〔Metamorphosis（蛻變）基金會旗下的獨立新聞平台〕；全球之聲是依內容共享協議，將其重新編輯、轉載於此。
+
+3 月 17 日，蒙特內哥羅的年輕歌手 Milica Radan、Komnen Vuković 和美聲團體 D-mol 共同攜手，推出了反戰歌曲〈Vratite nam snove〉（喚回我們的夢想），要獻給烏克蘭的孩子們。
+
+這首歌的主要訴求有二：要求俄羅斯結束其自 2 月 24 日起、針對烏克蘭所發起的 侵略戰爭 ；以及喚起大眾對於烏克蘭的孩子們、突逢戰亂的同理。影片附有英文字幕。
+
+…Zaustavite bombe, vratite nam snove, suncokrete naše što se mraka plaše. Mi smo vojska sunca, armija smo sreće zbog nas planeta mirno nek se okreće.
+
+Stop the bombs, bring back our dreams, Our sunflowers, that are scared of the dark. We are the army of the Sun, we are the army of happiness, It's because of us that the planet of peace revolves.
+
+停止轟炸，喚回我們的夢想 我們的向日葵、害怕黑暗 我們是太陽之師、幸福之師 和平的星球，為我們而轉
+
+這段影片是由蒙特內哥羅頗具影響力的 Vijesti 傳媒所 發布 ──Vijesti 不但發行有自己的報紙，也經營電視台和新聞網站。
+
+而這首歌曲是由 Marijana Kadić Bojanić 作詞、Danijel Alibabić 譜曲。
+
+在一段訪談中，作詞者 Kadić Bojanić 告訴 巴爾幹傳媒（Balkansmedia.org），烏克蘭今日的種種──失依的孩童、破敗的家園、成群結隊的難民、乃至於因戰爭而引致的顛沛流離──都讓他打從心底感到難過，渴望能略盡棉薄之力，鼓勵善心人士去了解他們的境況、進而為他們做點什麼。
+
+Slike stradanja vratile su mi i potisnuta sjećanja na ono što smo mi sa područja ex Yu preživljavali devedesetih godina kada je i moje spokojno i bajkovito djetinjstvo bilo prekinuto užasima rata.
+
+Sa druge strane –   u samom korijenu nastanka medija u kojima radim je anti-ratni aktivizam – od Monitora, preko novine, televizije, portala Vijesti i Centra za istraživačko novinarstvo – osnivači su uvijek dizali glas protiv nepravde i agresije moćnih. Sve to je uticalo da pjesmu napišem, skoro pa u jednom dahu, dok sam sa koleginicama i kolegama pripremala akciju pomoći djeci Ukrajine…
+
+Images of suffering brought back to me the suppressed memories of what all of us residents of the area of former Yugoslavia suffered during the 1990s when my own quiet and fairytale childhood ended due to horrors of war .
+
+On the other hand, the media I work at have antiwar activism at their root, from the  weekly Monitor, as well as the newspaper, TV and internet portal Vijesti and the Center for Investigative Journalism. Their founders have always raised their voices against injustice and the aggression of the mighty. This all influenced me to write the song almost in one breath, at the time when I was preparing a humanitarian action to help the children of Ukraine with my colleagues…
+
+他們所經受的一切，讓我不禁回想起那些埋藏在記憶深處、前南斯拉夫時期人們苦難的過往──我那平靜無波、童話般的童年，就這樣在 1990 年代、 戰爭所帶來的恐怖 之中劃下句點。
+
+再說，我待過的媒體──從每週發行的《Monitor》到 Vijesti 旗下的報紙、電視、網站，再到調查報導中心──本質上也都是積極反戰的。這些媒體的創辦人，向來都是不畏強權、敢於對不公義的事情發聲。這些歷練讓我幾乎是一氣呵成地寫完了這首歌；而當時，我也正和同事一起、籌備烏克蘭孩童的人道援助事宜⋯⋯
+
+這首〈Vratite nam snove〉的 初次發表 ，是在 羅扎耶 的 Zlatna Pahulja（金色雪花）國際童謠節。
+
+這個活動已經舉辦了 28 年，今年則是 辦在 了 3 月 4 日和 5 日兩天──第一個晚上所安排的是當地團體的表演；第二個晚上則是由鄰近國家的團體擔綱演出。
+
+Vijesti 想藉著這首反戰歌曲、鼓勵各界投入援助烏克蘭的人道行動；他們也在 3 月 10 日、於波德戈里察所舉辦的 首場義演晚會 中，成功募集到 10,000 歐元的捐款。
+
+應大眾要求， 比耶洛波列 的民間組織也在 3 月 23 日舉辦了 類似的活動 ，以幫助因為俄羅斯入侵烏克蘭、而來到當地落腳的難民。該鎮一家收容了 14 個家庭 、36 名難民的旅館，對鎮民與企業發起這樣的捐助表示感謝。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F02%2FRussia-invades-Ukraine-small-400x225.png&q=75)
+
+> 原文出處：[蒙特內哥羅：年輕歌手獻聲反戰，唱出孩子們的心聲](https://zht.globalvoices.org/2022/06/07/34634/)｜授權：CC BY 3.0
+
+
+---
+## 香港：新聞環境急劇惡化
+
+*2022-06-05*
+
+《國安法》壓港、記者遭法辦，是讓香港新聞自由指數大幅滑落的主因
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2Frsf-map-800x450.jpg&q=75)
+
+2022 年度的 新聞自由地圖 ／無國界記者
+
+在過去的一年之中，香港的新聞環境急劇惡化──新近發布的 新聞自由指數 顯示，在 180 個國家／地區之中，香港的排名已自去年的第 80 名跌落至第 148 名，下降了 68 個名次之多，跌幅可謂全球之最。
+
+過去二十年來，長期關注新聞自由的 無國界記者 組織每年都會透過相關指數，來追蹤全球範圍內的新聞自由狀況。今年，他們也在五月 3 日──世界新聞自由日當天──公布了他們的年度報告。
+
+從前的香港，曾在 2002 年、以第 18 名的排名，被視為亞洲、乃至於全世界新聞自由的標竿；但如今，香港的新聞自由已然崩壞──自《 國安法 》施行以來，香港的排名已在去年大幅下跌至第 80 名；未幾，大型獨立傳媒《 蘋果日報 》及《 立場新聞 》在當局的打壓之下相繼停刊，更使得香港本年度的排名再度滑落，來到第 148 名。
+
+#HongKong has plummeted down an international press freedom chart as authorities have wielded a draconian new security law to silence critical news outlets and jail journalists, a new @RSF_inter report said on Tuesday. In full: https://t.co/JZNmkgKhIk #pressfreedomday #WPFD pic.twitter.com/P8M8gZWRaK
+
+— Hong Kong Free Press HKFP (@hkfp) May 3, 2022
+
+@RSF_inter （無國界記者）本週二的最新報告顯示：自當局頒布國安新法、意圖以嚴刑峻法箝制傳媒與記者以來， #HongKong （香港）在國際間的新聞自由指數已然大幅滑落。全文請見： https://t.co/JZNmkgKhIk #pressfreedomday （新聞自由日） #WPFD （世界新聞自由日）
+
+僅僅二十年內，香港的新聞自由程度便已大幅滑落：先是從次佳的「尚可」評級落至「堪憂」，又在今年被評為倒數第二的「受限」──這也是香港的排名頭一遭落在菲律賓（第 147 名）和新加坡（第 139 名）之後。
+
+今年，無國界記者組織在對照各地新聞自由指數的時候，採取了一種 新的評比方法 ，重新將「新聞自由」定義如下：
+
+The effective possibility for journalists, as individuals and as groups, to select, produce and disseminate news and information in public interest, independent from political, economic, legal and social interference, and without threats to their physical and mental safety.
+
+無論是作為個人或者群體的一員，身處該地的記者對於關乎公眾利益的新聞或資訊，享有選擇、製作及報導的充分自由，不受政治、經濟、法律或社會勢力的干預，也無有人身安全或精神威脅之憂。
+
+而自今年起，他們也會採用五個新的指標〔來衡量一地的新聞自由狀況〕；它們分別反映了來自政治環境、法律框架、經濟資源、社會文化及人身安全等五個面向的影響。
+
+根據無國界記者的區域報告，香港新聞自由排名的滑落，主要是受到「法律框架」及「人身安全」等兩項指標的 拖累 ；在他們看來，這部《國安法》根本是在：
+
+A pretext to gag independent voices in the name of the fight against “terrorism”, “secession”, “subversion”, and “collusion with foreign forces.”
+
+假「打擊恐怖主義」、「反對分裂國家」、「嚴防煽動顛覆」及「杜絕境外勾結」之名，行箝制言論自由之實。
+
+而當局在《國安法》之外，亦援引了港英時期的《刑事罪行條例》，意圖以煽動罪嫌來 迫使《立場新聞》關門停運 。
+
+至於「人身安全」的部分，無國界記者指出：
+
+During the 2019 protests, hundreds of journalists were victims of police violence and were also detained and indicted. A new wave of arrests started in 2021, when a dozen journalists were detained for national security crimes.
+
+早前在 2019 年的時候，便有數百名記者因參與抗議活動而遭到警察的暴力對待，甚至被拘捕、被起訴。時至 2021 年，當局更以涉嫌違反《國安法》為由，逮補了十二名記者；新一波的拘捕行動，由是開啟。
+
+無國界記者的 實時數據 顯示，當前（全世界）約有 480 名媒體工作者身陷囹圄，其中來自香港的記者便有 18 名之多。《蘋果日報》有 八名記者、高層 被補，其中（連創辦人黎智英在內）共有七名被控以「勾結境外勢力」；此外，亦有兩位 曾就職於《立場新聞》的資深編輯 ，以「串謀發布煽動刊物」遭到起訴。
+
+無國界記者的最新年度報告也指出，在總人口超過全球半數的 亞太地區 ，其新聞自由已然急劇惡化；究其主因，除了軍事衝突之外，不外乎是獨裁政權意圖以其絕對的權力、對其境內資訊實施全面的掌控所致。
+
+這次在 32 個亞太國家之中，有八個被評為新聞環境「惡劣」：北韓以第 180 名在全球敬陪末座，緊隨其後的便是自去年的軍事政變以來、對記者的打壓無所不用其極的緬甸（第 176 名）；同時，中國（第 175 名）、越南（第 174 名）、孟加拉（第 162 名）、寮國（第 161 名）及巴基斯坦（第 157 名）對於境內媒體和資訊流通的箝制也是毫不放鬆；此外，阿富汗也在 去年八月、塔利班掌權 之後，因記者及傳媒相繼成為威嚇的目標，從而排名大幅跌落（來到第 156 名）。
+
+在這份年度報告中，無國界記者組織也特別強調，假新聞和政治宣傳所造成的資訊混亂，已經使得 兩極分化所帶來的挑戰 變得更加嚴峻；這樣的分化不但讓民主社會分歧日深，也在全球範圍內削弱了民主的力量：
+
+At the international level, democracies are being weakened by the asymmetry between open societies and despotic regimes that control their media and online platforms while waging propaganda wars against democracies.
+
+⋯⋯「相對多元的 開放社會 」和「意圖以傳媒及網路平台為武器、針對民主發動宣傳戰爭的專制政權」之間已然失去平衡；而這樣的失衡，正在削弱世界各地的民主。
+
+本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
+
+> 原文出處：[香港：新聞環境急劇惡化](https://zht.globalvoices.org/2022/06/05/34905/)｜授權：CC BY 3.0
+
+
+---
+## 世界可以沒有普丁，但我們能不能沒有俄羅斯？
+
+*2022-04-28*
+
+眼下看來，對普丁和他的親信展開制裁，似乎是正確的選擇。但我們要如何才能和俄羅斯的下任總統保持對話，盡力避免戰爭的可能？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FKremlin-Flickr-Larry-Koester-CC-BY-2.0-800x499.jpg&q=75)
+
+克里姆林宮，俄羅斯政府所在地（ 照片 來自 Flickr 用戶 Larry Koester／ CC BY 2.0 ）
+
+對於俄羅斯迄今所受到的制裁，各界反應不一；俄羅斯政府及寡頭聲稱，西方根本是 搞錯了方向 。有跡象顯示，俄羅斯的經濟已經受到一定程度的打擊；但亦有分析師認為，西方制裁的力道，尚不足以讓戰爭結束，他們肯定還能多做點什麼來打擊俄羅斯的菁英們。可是，加重制裁力道能否讓這些菁英改變態度，或者促成 普丁 及其親信的倒臺，也頗令人懷疑。
+
+吉恩夏普曾在《 從獨裁到民主 》一書中寫到：要想「毀掉」一個獨裁者，就得先奪去民眾對他的支持。但就俄羅斯而言，這個選項似乎遙不可及；因為──不論是真心支持、或是被動跟隨──普丁在群眾之中，都擁有極高的支持度。
+
+但群眾起義並不是迫使高層進行權力轉移的唯一途徑。正如《 獨裁者手冊 》一書所言，掌握權勢的菁英們，一旦厭倦了原本支持的獨裁領袖，便可以叫他下臺走人、換人做做看。普丁的失勢，倒不必然會在俄羅斯社會引發劇變，但也許能讓俄烏之間的衝突緩和下來。
+
+關於克里姆林宮正在進行權力改組的傳言甚囂塵上。然而，如果各方決意要將普丁所有的親信都納入制裁範圍，那麼這個選項就仍是遙不可及。想像一下：你和普丁關係密切，有機會策劃某種形式的政變；但你得負責收拾這場戰爭所留下的殘局，還得編出一套說辭、好安撫你拉下國內最孚眾望的政治人物所引發的不滿情緒。你大概無法指望外援──因為你很可能已經受到了嚴厲的制裁；你在倫敦的財產、遊艇，隨時可能會被沒收；甚至只要你踏上歐盟或者美國的土地，就可能被抓。你能確定，將普丁淘汰出局，就是你的救贖之道？
+
+在這樣的代價底下，你只有兩種選擇──「與沉船共存亡」或「不穿救生衣就跳進大海」。在今日的俄羅斯，發牢騷的是大有人在，但願意冒險一試的人，即便有、也是少之又少。
+
+想要在幾週之內，動搖三十年來、培育出這批菁英的社會結構，可能嗎？有沒有可能以外力達成？俄羅斯在可見的未來，不會有另一次革命；普丁終有一日會下臺，但取代他的人，在本質上也不會有太大的區別。
+
+普丁絕不會承認失敗，但或許在俄羅斯的社會菁英之中，會有人願意出來緩解當前情勢、把這場戰爭和其他的一切歸咎於現任總統。來自各方的制裁、以及外交上的壓力，也許能有效地促使俄羅斯改弦易轍，而不致讓全世界都捲入戰爭。但如果我們一概而論、將俄羅斯的菁英全都視為罪犯，誰還會願意承擔成為下任總統的重任？而他又會願意和西方對話嗎？
+
+我不敢奢望俄羅斯的下一位領導人會是個親歐派，會尊重個人自由、甚至在乎自己的人民，但他應該要是個比普丁更願意與鄰國進行建設性對話的人。
+
+我們無法將民主引進俄羅斯，這是俄羅斯人自己──在他們準備好了的時候──才能做的事。但我們至少可以盡量降低未來發生戰爭的風險，並且在重要議題上保持對話──不是和普丁、而是和俄羅斯的下任總統對話。比起斷絕往來、憑臆測行事，通過對話來尋求共識，應該會容易許多。 Obtain glory casino software containing all gaming modules. Glory casino packages everything together.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FUkraine-SC-1-400x225.png&q=75)
+
+這篇文章屬於俄語網路回聲計畫的一部分，此計劃的目的是全球之聲為了解讀俄語網際網路所進行 所有文章 ·
+
+> 原文出處：[世界可以沒有普丁，但我們能不能沒有俄羅斯？](https://zht.globalvoices.org/2022/04/28/34606/)｜授權：CC BY 3.0
+
+
+---
+## 俄羅斯：反戰人士逃離鐵腕
+
+*2022-04-01*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1652.png&q=75)
+
+伊斯坦堡：「俄人反戰」慈善音樂會（照片由作者提供）
+
+在伊斯坦堡的某間會議室裡，有群來自俄羅斯的記者正共聚一堂、商討該要如何應對當前局勢；他們看似沉著、卻也憂心忡忡。在場的記者，多數來自 TV Rain （俄羅斯獨立電視頻道，又名 Dozhd ）；其餘的記者，則分屬 The Village 和 Semnasem 兩個網路平台。
+
+他們擔心著自己的 未來 、關閉的國門、往後的生計；但多半還是為留在家鄉的親朋好友感到憂心──對於迫害的恐懼，仍在眾人的心頭縈繞不去。
+
+根據三月四日生效的俄羅斯 新法 ，任何人、只要是散布有關俄軍的「假」新聞，除了必須繳交高額罰款，還可能面臨高達十五年的牢獄之災。此外，克里姆林宮 禁止 媒體將其 對烏克蘭的入侵 稱為「戰爭」；俄羅斯總統普丁更在三月十六日的談話之中，將避往海外、計畫離俄、或者膽敢發聲反戰的俄羅斯人，都 指為 意圖叛國的社會敗類。
+
+「如果譴責這場戰爭得要付出那樣的代價，就隨他的便吧。」數週前剛剛逃往土耳其的某位俄羅斯獨立記者，在訪談中這樣告訴全球之聲。
+
+但〔因為這場戰爭而〕背井離鄉的，不僅僅是記者；隨著俄羅斯在經濟、政治的雙重制裁下日漸陷入孤立，出走的有學生、 老師 、帶著孩子的家庭，也有社運人士和 芭蕾名伶 ──「他們不只奪走了我們的未來，也奪走了我們的過去。」三月初就來到伊斯坦堡的莫斯科劇作家 Polina Borodina 這樣 告訴 《紐約時報》。這些俄羅斯人多數選擇前往 土耳其 、 喬治亞 、 亞美尼亞 、 哈薩克、吉爾吉斯 等國家，因為他們不需要簽證就可以入境；據芝加哥大學的經濟學家 Konstantin Sonin 估計，截至三月十日，已有二十多萬人自俄羅斯出走。
+
+I do not compare Russians’ hardship with that of Ukrainians who are being shelled by the Russian army, but more than 200,000 people fled Russia during the last 10 days. The tragic exodus not seen for a century.
+
+— Konstantin Sonin (@k_sonin) March 8, 2022
+
+我無意將俄羅斯人所面臨的困境、和俄軍砲火下的烏克蘭人相提並論；但僅僅十天裡，就有逾二十萬俄羅斯人選擇離開，確是我們一世紀來、未曾見過的大規模出走潮。
+
+— Konstantin Sonin (@k_sonin) March 8, 2022
+
+據 喬治亞觀光部 統計，僅在今年二月，便有 20,876 名俄羅斯人入境；土耳其的最新數據 尚未出爐 ，但以今年一月的到訪人數來說，來自俄羅斯的遊客仍屬大宗（共有 134,215 名）；亞美尼亞也 還未公布 近期數據，但 Sonin 在後續推文中為大家做了個 推算 ：「之前的官方數字大約是 80,000 人； 提比里西 給出的數字則在 20,000 到 25,000 之間。雖然每天飛往 葉里溫 的航班比飛往伊斯坦堡的航班要少、機型也較小，但加上從 特拉維夫 、 阿拉木圖 、 比斯凱克 ，途經愛沙尼亞、拉脫維亞、芬蘭過來的固定航班⋯⋯這樣算下來，起碼有二十萬。」
+
+近來幾週，可以明顯感覺到伊斯坦堡街頭說俄語的遊客多了起來。有位來自莫斯科的瑜伽老師告訴我，她在三月五日來到伊斯坦堡，現在正計畫要到峇里去投靠朋友；她面帶微笑、和我聊起她的攝影愛好，說她喜歡人像攝影，而肩上的類比式攝影機「雖很舊了，但還是很棒」──說話的當兒，她人在 法提赫 一間藥房外頭，想看看能不能買些藥物和糧食送去烏克蘭。等在那裡的俄羅斯人，並不只有她一個；某人向我解釋，〔他們來到這邊是因為〕Telegram 上面有個清單，會告訴大家烏克蘭現在最需要哪些物資。
+
+也有人選擇透過音樂對烏克蘭加以聲援──為了抗議俄羅斯入侵烏克蘭、並為難民籌募資金，俄羅斯饒舌歌手 Oxxxymiron（又名 Miron Fyodorov）展開了一系列的「俄人反戰」音樂會。首場音樂會，就辦在了伊斯坦堡的鬧區 卡德柯伊 ；到場支持的，多半都是新近出走的俄羅斯人。
+
+Russian rapper @norimyxxxo is fighting back against the Kremlin's war. His weapon of choice? A series of charity concerts titled “Russians Against War” @JomanaCNN has the story: pic.twitter.com/HMha0QdLdW
+
+— Connect the World (@CNNConnect) March 17, 2022
+
+俄羅斯饒舌歌手 @norimyxxxo 對上由克里姆林宮所發起的戰爭。他所選擇的武器是？ 名為「俄人反戰」的系列慈善音樂會 @JomanaCNN 為您報導： pic.twitter.com/HMha0QdLdW
+
+— Connect the World (@CNNConnect) March 17, 2022
+
+會場外，等待入場的人潮自發地喊起了「反戰爭」的口號； 同樣的口號，也在整場音樂會中不斷響起。
+
+Crowd chants “no to war” pic.twitter.com/c88nVroJ5L
+
+— Arzu Geybulla (@arzugeybulla) March 15, 2022
+
+群眾喊起「反戰爭」的口號 pic.twitter.com/c88nVroJ5L
+
+— Arzu Geybulla (@arzugeybulla) March 15, 2022
+
+Oxxxymiron 已經把原本排定要在俄羅斯舉辦的六場音樂會全部取消。這位饒舌歌手在 Instagram 透過 影片 告訴大家：「〔這場發生在烏克蘭的戰爭〕是人禍、是犯罪。這就是為什麼，我要無限期推遲全部六場音樂會。在烏克蘭正受俄軍空襲、基輔平民得要躲躲藏藏、而人們正在死去的時候，我實在無法和大家同樂。」
+
+這位饒舌歌手 接著 告訴堅決反對這場戰爭的俄羅斯歌迷們，他正在籌劃一系列名為「俄人反戰」的慈善音樂會。「眼下要在俄羅斯舉辦反戰音樂會是不可能的，因為（雖然聽上去很荒唐但）所有和「反戰」扯得上邊的事情，現在都是違法的。在嚴密的審查之下，任何人只要發表一丁點反戰的言論，就可能會讓自己面臨到刑事責任。」
+
+而音樂會的所有收益，都會用來捐助烏克蘭難民。
+
+三月三日、〔打擊「假」新聞的〕新法生效前夕，莫斯科獨立記者 Nigina Beroeva 來到了伊斯坦堡。遭受迫害的可能，確實讓她心生恐懼；可被迫離開家鄉、拋下親人和舊時的一切，也是「令人揪心的決定」──「新法規定，俄羅斯人不能把這場戰爭稱為「戰爭」；除了國防部公布出來的的資料，你也不可以引述其他的消息來源。⋯⋯大環境如此，要善盡記者的職責，是不可能的；如果違反新法，你就會面臨十五年的監禁。這實在是個非常令人揪心的決定。沒錯，我們害怕他們會開始鎖國、害怕記者都會被抓。」她這樣告訴全球之聲。
+
+Nigina 目前正在對同樣逃離家鄉、來到伊斯坦堡的俄羅斯人進行訪談、記錄他們的經歷；但每個人的故事，聽來都像是她自己的故事。「我拍人、拍下他們的故事；而我漸漸明白，那些也是我自己的故事。做完這個專題，我也回不去了；沒有可以回去的地方了。」
+
+而在卡德柯伊、反戰音樂會的現場──三月上旬才到伊斯坦堡的 Evgeniy 一個人站在場外，呼籲大家團結反戰；他手中的告示這樣寫道：「我們自顧不暇，竟讓戰爭發生。」Evgeniy 受訪時說，在 2014 年、俄羅斯 併吞了克里米亞 的時候，俄羅斯人都忙著自己的事、無暇他顧。「沒有人預見得到，居然會發生今天這樣的事情。而在我看來，即便是現在、在伊斯坦堡這裡，俄羅斯人多還是各有各忙──忙著 到銀行開戶 、忙著申請居留許可；可是在烏克蘭，戰火正在蔓延。雖然我也理解，大家都有自己的問題要面對，但再怎麼說，現在沒有什麼比烏克蘭正在經歷的一切來得更為迫切、更需要大家關注了。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1625-scaled.jpeg&q=75)
+
+音樂會場外，舉著告示的 Evgeniy（照片由作者提供）
+
+Nigina 也有同感。在和幾名記者同鄉暫時棲身的公寓裡，她對我說：「比起為無法使用的信用卡傷神，〔我們這些逃了出來的俄羅斯人〕更應好好思索、該如何面對當前的道德困境。我們該怎樣和烏克蘭人對話？該如何回應這些指控？」
+
+隨著各界相繼展開制裁，Visa 和萬事達的持卡人自 三月十日 起，便無法再使用由俄羅斯銀行所發出的卡片。Nigina 和其他試圖在他鄉展開新生活的俄羅斯人一樣，也還不知道自己終將落腳何處、還有沒有回家的一天：「我不知道什麼時候才可以回家、或者還有沒有可能回家──或許可以吧。」不過她知道，自己是反對這場戰爭的；並且在俄羅斯內外，有無數人也和她一樣反戰──但因為一個人、他的黨羽和他的宣傳機器，他們只能噤聲不語。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FUkraine-SC-1-400x225.png&q=75)
+
+> 原文出處：[俄羅斯：反戰人士逃離鐵腕](https://zht.globalvoices.org/2022/04/01/34526/)｜授權：CC BY 3.0
+
+
+---
+## 烏克蘭：身處圍城馬立波
+
+*2022-03-23*
+
+烏克蘭東南部的馬立波遭俄軍包圍已逾一週；一起聽聽、來自城內的聲音。
+
+![A residential building in Mariupol, south-eastern Ukraine, hit by Russian artillery fire. Screenshot from video, SkyNews, March 11, 2022.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2Fmariupol_11032022-800x372.png&q=75)
+
+俄羅斯砲火擊中（烏克蘭東南部）馬立波的一處民宅（ 天空新聞台影片 截圖，2022/03/11）
+
+本文原由 Valeria Costa-Kostritsky 於 2022 年三月十一日發表於 開放民主網 ；後依內容合作協議，重新編輯、轉載於此。
+
+馬立波是烏克蘭的一座港口城市，有五十萬人以此為家。它曾在 2014 年短暫落入俄羅斯支持的分離主義者之手；雖說烏國軍方在同年便旋即將它奪回，但它也自此成了烏克蘭政府與分離主義勢力間的兵家必爭之地。
+
+隨著俄羅斯在二月二十四日對烏克蘭展開侵略，馬立波再次成為攻擊的目標。俄方一旦攻下馬立波，就可以在親俄分離主義者所掌握的烏東地區、與早前所併吞的克里米亞半島之間，建立起一條陸路通道，確保俄羅斯到亞速海之間能夠暢通無阻。當前馬立波已成圍城，平民受困城中；死亡人數據信已 逾 1200 人 。
+
+三月十日，身處圍城的心理學家 Angela Timchenko 在臉書上寫道：「外頭還是冷得要命，屋裡也是一樣。我們的食物所剩無幾，只能省著點吃〔好多留些給孩子〕。昨天只剩一家店還開著；家裡人排了六個小時的隊，只買到一些麵包抹醬（不過家裡是沒有麵包）和糖果。」
+
+I have a question, and I’m not being sarcastic here. What [is the point of] protect[ing] Mariupol… if the city is strewn with corpses, if people die either in explosions, from hunger or buried in the rubble? A bit of ruined earth matters more than people’s lives, than the future of our children?
+
+我很想問、真心想要知道：守住馬立波到底還有什麼意義⋯⋯如果這裡落得屍橫遍野；如果人們不是被炸死、餓死、就是被埋在瓦礫堆下？一小片飽受摧殘的土地，會比人命、比孩子們的未來，還來得重要嗎？
+
+市議員 Petro Andriushchenko 則寫到，該城「已被圍困七日，基礎設施也受到破壞──這意味著城內沒有電力、沒有供暖，也沒有飲水和瓦斯；九天來，該城砲火連綿、空襲不斷。」
+
+三月一日，在馬立波東郊的柏當斯克受到空襲之後，當地學者 Olha Yatchuk 一家試著駕車逃往馬立波；成功抵達未久，他們便又離開當地、轉往北方。
+
+「路上一個人都沒有，」他說。「我們知道馬立波被包圍了，整個城市都會遭受攻擊。有烏克蘭士兵告訴我們，要出城可能有危險，但我們還是選擇離開；不過，我們可能是最後一批出來的了──當時爆炸四起、砲聲隆隆；出來的路上，我們看到有重兵在城外集結。」
+
+基礎設施受損，就意味著城內電話不通、沒有網路，城中的人也沒有辦法向親友通報平安；他們在城外的親友便只好守著 Telegram 頻道，反覆確認持續更新的照片和名單，看看有哪些建築物被擊中、又有哪些人存活了下來。原由兩個新納粹組織所創建（現已併入 烏克蘭國民衛隊 ）的準軍事團體 亞速營 ，也經常為大家提供城內的最新狀況。
+
+三月十日，人在 札波羅熱 的馬立波電影人 Sashko Protyah，終於和家鄉的朋友取得了聯繫。
+
+「現在城內只有一個地方收得到訊號了。」他告訴開放民主網。
+
+You have to walk there, through the mud—there’s no transport, obviously—through a city that is being bombed constantly. It’s near Freedom Square. While we were talking, I could hear explosions. People in Mariupol are so exhausted. He said he knew of several residential buildings where people have had to bury victims in the yard.
+
+First the western part of the city was destroyed. Yesterday [March 9], a maternity hospital was bombed , as well as the central market. They’ve been shelling the city’s residential area indiscriminately. In the past several days I’ve seen several photos and I can’t recognise the city where I lived.
+
+要仰賴交通工具，是不可能了──你得穿越空襲不斷的城市，在泥濘中、步行到自由廣場那一帶；和他通話的時候，我都能聽見爆炸的聲音。城裡的人都累了；我朋友說，還有人不得不在院子裡、將死者就地埋葬。
+
+首先被破壞的，是城市的西邊；昨天（三月九日），除了中央市場，還有一家婦幼醫院也 遭到空襲 ；他們根本是在無差別地進行轟炸，也不管砲彈是不是會落在人口稠密的地方。這幾天，我看到過不少照片；馬立波已經面目全非、再也不是我認識的樣子了。
+
+失去聯繫管道不只讓城外的人無法得知城內的狀況，城內的人也對城外的情勢一無所悉。在非政府組織工作的 Uliana Tokarieva 就告訴我，他城內的親友、同事「什麼也不知道──會不會有撤離行動，誰、會怎樣通知他們，要到哪裡集合、安不安全；馬立波是否已經落入敵手、城外如今又是什麼光景。」
+
+接連幾日，不斷有消息傳來，說要設置人道走廊，好讓援助可以進來、平民可以離開。
+
+但就如烏克蘭總統 澤倫斯基 在三月十日 告訴 CNN 的那樣：
+
+The invaders started a tank attack exactly in the area where this corridor was supposed to be. […]
+
+Today they destroyed the building of the main department of the State Emergency Service in the Donetsk region. Right next to this building was the place where Mariupol residents were to gather for evacuation.
+
+入侵者動用坦克、在原定的人道走廊，對平民發動攻擊。〔⋯⋯〕
+
+今天，他們摧毀了 頓內次克州 緊急應變中心在馬立波的辦公室；這棟建物的旁邊，正是讓平民聚集、等待撤離的地方。
+
+在三月十日、與烏克蘭外長進行面對面會談的時候，俄羅斯外長 Sergei Lavrov 曾試圖為（俄軍）針對馬立波 婦幼醫院 的攻擊 辯護 ──他說，俄方幾天之前就已在聯合國提出警告，說這家醫院「久為亞速營和其他激進分子所把持，他們還把臨盆婦女、護理人員及一般職員通通趕走。」他更宣稱：「這已經不是第一次，我們遭受無端指控，說我軍犯下所謂的暴行。」
+
+但烏克蘭記者 Ivan Sinepalov 告訴我：「俄羅斯老愛拿亞速營做文章；很多俄羅斯人還真的相信官方宣傳，說亞速營控制了馬立波。」
+
+他又說：「（俄羅斯外長）Lavrov 已經聲明，除非烏克蘭能夠滿足〔俄方的〕要求，否則俄軍將會持續轟炸馬立波；基本上，他們就是把整個城市當作人質。在他們的心目中，馬立波是個親俄的城市；人們應該帶著鮮花、迎接俄軍的到來才是。這根本就是報復。」
+
+> 原文出處：[烏克蘭：身處圍城馬立波](https://zht.globalvoices.org/2022/03/23/34512/)｜授權：CC BY 3.0
+
+
+---
+## 亞美尼亞家庭因疫情陷入貧困
+
+*2022-02-22*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FScreen-Shot-2021-09-20-at-8.37.00-AM.png&q=75)
+
+（攝影：Artem Mikryukov；經 Chaikhana Media 授權使用）
+
+本文由Narek Kirak osyan 首先發表 於Chaikhana Media；後依內容合作協議，重新編輯、 轉載於此 。
+
+來自亞美尼亞 久姆里 的 Artyom Avetisyan 育有兩子；因為疫情，他失去了工作。在過去的十九個月裡，他們一家四口雖還不至於無家可歸，但仍為籌措七歲兒子 Felix 的醫療費用苦苦掙扎。
+
+疫情爆發之前，Avetisyan 靠著各種工地活和臨時工，就足以養家活口。
+
+「在疫情之前，我有接不完的活；可疫情一來，就再沒工作上門了。」他還說：「我以前一個月大概可以賺個 150,000 德拉姆（略多於 300 美元），現在可沒指望了。」
+
+雖說在疫情之前，Avetisyan 的收入本來就低於亞美尼亞的薪資中位數（每月 400 美元）；但突如其來的失業，仍然對於孩子們的生活造成很大的影響。Avetisyan 和他的妻子 Anna Davtyan 現在擔心，他們可能會因為負擔不起每個月 35,000 德拉姆（約 75 美元）的租金，被迫搬離現在居住的公寓。
+
+房租之外，他們也得想辦法生出 Felix 的醫療費用──三年級的 Felix 患有腦性麻痺；疫情前，有來自地方團體的幫忙和各方的慈善捐助，他們還算應付得來每個月高達 152,000 德拉姆（約略相當於 307 美元）的醫療支出。
+
+可隨著疫情到來，Felix 的醫療費用便成了個難題；如今他們也只能靠著政府每月發給的殘障補貼（約 50 美元）來 多少幫補一些 。
+
+除了為錢苦惱，他們也擔心 Felix 和他九歲的姊姊 Donara 會跟不上進度──因為家裡沒有電腦、也沒有智慧型手機，幾個月來，他們都沒有辦法參加學校的線上課程。
+
+當然了，因為疫情而變得捉襟見肘的，不僅僅是 Avetisyan 一家── 估計在亞美尼亞，2011年約有 720,000 人 因疫情陷入貧困（ 以2011年購買力平價計算，中上收入階層貧窮線為5.5美元 ）。世界銀行指出，新冠疫情本身、以及政府為了避免疫情擴大所實施的各項封城措施，使得亞美尼亞在 2020 一年中，經濟大幅衰退、達 八個百分點 。
+
+在 2021 年二月的一份報告中， 世界銀行 便明確指出：「新冠疫情對於家戶勞動所得與非勞動所得所造成的衝擊，可能在短期內使亞美尼亞的貧窮率大幅上升。」
+
+報告中說，在疫情的影響之下，該國的貧窮率可能會從 33.6% 上升至 46.6%；而該國的赤貧人口，也可能會由總人口數的百分之一增至百分之七。這份報告並進一步指出：「來自疫情的衝擊，可能會使 370,000 人陷入貧困；於此同時，超過 720,000 人──亦即四人中便有一人──可能會在 2020 年中經歷向下流動、落入較低的社經階層。」
+
+在 2020 年封城期間，亞美尼亞政府曾經提出過多種一次性的紓困方案，來幫助民眾渡過難關。
+
+這些方案的適用對象包括：有孩子的家庭，每名發給一次性的補助金 26,500 德拉姆（53 美元）；有正職、卻因為封城一個月而無法工作的人，可以領到 68,000 德拉姆（136 美元）作為補償。對於受到疫情嚴重波及的行業類別（如零售業及旅遊業），撥給業主一筆相當於 2019 年第四季一成營收的款項作為紓困補助；他們的員工，也可以領到相當於半月薪資的補貼。
+
+由於 Avetisyan 一向是靠打零工維持家計，所以並不符合失業補助金的請領資格；不過，他們還是領到了發給孩子們的一次性補助。
+
+幾個月過去、補助金用完了，Avetisyan 還是處於失業狀態；但在經濟復甦、有工可打之前，他也是無計可施了。
+
+以久姆里所在的 席哈克地區 來說，Avetisyan 並非個案。世界銀行的資料顯示，該地區在疫情之前，便已有 48.4% 的人口生活在貧窮線下，是亞美尼亞最為貧困的地區之一。 孩子們的處境尤為糟糕──據估計，當地的孩子， 每兩個就有一個生活在貧窮之中 。
+
+而疫情所衍生的種種禁令，更令這一切雪上加霜──因為人們再也不能跨過邊境、到俄羅斯去尋求工作機會了。
+
+亞塞拜然媒體Report News Agency在2022年五月份的 報導 指出，過去四年來，亞美尼亞因為疫情及戰爭（2020年七月再燃至今與亞塞拜然的 領土爭端 、2022年烏俄戰爭），國家負債攀升37.6%，達到25.8億美元，光是2022年第一季就已暴增2.22億美元。多數舉債都是用於穩定該國物價，緩解通膨衝擊。
+
+![COVID-19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75)
+
+This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
+
+> 原文出處：[亞美尼亞家庭因疫情陷入貧困](https://zht.globalvoices.org/2022/02/22/34359/)｜授權：CC BY 3.0
+
+
+---
+## 金馬獎：香港禁片在台大放異彩
+
+*2021-12-16*
+
+北京抵制金馬獎，反為香港獨立電影打入國際市場起到助攻之效
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F12%2Fgolden-horse-800x421.png&q=75)
+
+由左至右分別為：導演羅卓瑤、李駿碩、周冠威。圖像來自 立場新聞（Stand News） ，經授權使用。
+
+素有「華語界奧斯卡」之稱的金馬獎，在台北時間 11 月 27 日舉行了 第 58 屆 的頒獎典禮。但由於中國國家電影局早在 2019 年就下達指示，要求國內導演和演員 抵制金馬獎 ，所以連續三年來，入圍名單中都不見中國主流電影的蹤影。
+
+北京當局的政治施壓， 同樣波及了 香港電影圈。因為擔心失去中國市場，一些地位較高的商業片導演及演員， 不得不 婉拒提名 。令人意想不到的是，這緊繃的態勢反而為香港（不那麼商業的）獨立電影爭取到了一片天地。
+
+今年， 周冠威 導演的 《時代革命》 ── 一部以 2019 年香港 反送中運動 為主題、因而被禁的電影──奪下了本屆的最佳紀錄片；羅卓瑤以《花果飄零》一片榮獲最佳導演獎；而李駿碩編導的《濁水漂流》則為他贏得了最佳改編劇本獎。這三部電影都描繪出了這樣的時代背景下，香港人民為了爭取自由所付出的努力。
+
+「時代革命」本來是 2019 年反送中運動的一個口號，本片即是以此為名。今年 7 月，針對 唐英傑一案 ，香港高等法院認定：該口號有煽動獨立之嫌。而周冠威導演的作品──以及其他描繪香港民主運動、與中國緊張關係的電影──在香港都同樣遭到禁播。
+
+根據香港新近修訂的 《電影檢查條例》 ，如果電影內容被認定為「不利國家安全」，政府有權要求禁止播映；如有違禁，當事人可能被判處三年的刑期以及一百萬港幣的罰款。推特用戶 @MenSuen 就列出了一張清單，單子上的電影不是被禁播、就是遭到大量刪改：
+
+You may remember that a while ago we did a Q&A about what films #CCP hates, well here are a fresh batch of films made about #HongKong ‘s fight for freedom. Many were censored in #HK but that cannot stop the world from watching them. PLEASE REQUEST THEM FROM @netflix ! pic.twitter.com/6gROEYNYIv
+
+— IFC (@MenSuen) October 21, 2021
+
+你們可能還記得，我們前陣子做了一個問答集，討論「 #CCP （中共）討厭的電影」。以下是最新出爐的名單，上面的電影都和 #HongKong （香港）的民主運動有關，很多在 #HK （香港）都已經被禁播了，但他們禁不到全世界。大家快拜託 @netflix （Netflix）把它們上架！
+
+在 2021 年坎城影展的首映之後，周冠威導演的紀錄片被親北京的媒體 抨擊 為「鼓吹港獨」。
+
+而香港活動人士江松澗也發布了相關推文，提到觀眾的反應、並附上導演透過影片所分享的得獎感言：
+
+. @RoOT_film wins Best Doc at Golden Horse Awards. After screening, the audience shouted, “Liberate Hong Kong, revolution of our times!” Director Kiwi Chow: “This film belong to every HongKonger with a conscience & righteousness who sheds tears for HK.” https://t.co/IRmRKwSWEe pic.twitter.com/poZ2iEBkU7
+
+— Kong Tsung-gan / 江松澗 (@KongTsungGan) November 27, 2021
+
+. @RoOT_film （時代革命）榮獲金馬獎最佳紀錄片。觀眾在影片播畢後大喊：「光復香港，時代革命！」而導演周冠威則表示：「我好希望這個作品是屬於每一個有良知、有公義、為香港流過眼淚的香港人。」
+
+導演羅卓瑤生在澳門、長於香港，後來移居澳洲。她在《花果飄零》中，從僑民的角度，為我們講述了 2019 年反送中期間，在香港和澳門這兩個相互依存的城市中所發生的故事。
+
+對於中國大陸來說，香港和澳門都是位處邊緣的前殖民城市，一直到 1990 年代後期，才在 「一國兩制」 的原則下回歸了中國。透過旅人在途中與抗爭者和昔日亡靈的相遇，導演將今日香港的民主運動、1966 年澳門民眾與澳葡政府間所爆發的 衝突事件 、和 1895 年的 （第一次）廣州起義 給聯繫了起來。
+
+雖然這部電影並未直接涉及 2019 年的反送中運動，但正如本片女演員黎卓玲代表領獎時所言，它能在香港上映的機會不大。
+
+李駿碩的《濁水漂流》 是 三部得獎作品中，唯一一部獲准在香港上映的。這部電影係改編自 2012 年，發生在 深水埗 一群 遊民身上 的真 實案件──當時的深水埗，正由低收入地區逐漸 中產階級化 ； 警察和清潔隊員 為了將遊民趕出這裡，未經知會便將他們的家當全數丟棄；而這些遊民便訴諸法律，要求政府道歉、賠償。
+
+這群遊民的訴求，讓親身經歷了 2019 年反送中運動的香港人，都深有共鳴。
+
+現居英國的香港僑民巫堃泰觀察到，本片導演在領獎時，說出了在政治上有點敏感的「 Hong Kong Add Oil ／香港加油」：
+
+#HongKong based film #Drifting have just won the best adapted script at the 58th @Golden_Horse Awards. At the end, the director gave his speech in Cantonese, ending with #香港加油 (Cheer up Hong Kong), a slogan which is deemed seditious now. Thank you #Taiwan . pic.twitter.com/0JcYdPCGFR
+
+— Michael Mo (@michaelmohk) November 27, 2021
+
+#HongKong （香港）電影 #Drifting （濁水漂流）剛剛贏得 58 屆 @Golden_Horse （金馬獎）最佳改編劇本。導演用廣東話發表感言，並以 #香港加油 作結──這句口號現在已被視為具有煽動性質。 謝謝 #Taiwan （台灣）。
+
+除了上述獲獎者之外，還有兩部入圍港片也同樣得到了影展評審的 好評 。
+
+由任俠和林森執導，製作成本不到 60 萬港幣（約 7.7 萬美金）的《少年》，入圍了最佳新導演以及最佳剪輯兩個獎項。
+
+這部電影同樣涉及 2019 年的反送中運動，因此在香港也難逃 被禁 的命運；它講述的是，有年輕示威者因為家人間的世代衝突試圖自殺，而搜救小隊竭力尋找〔企圖攔阻〕的故事。
+
+本片片名的由來，是因為片中 15 歲的抗爭者說了這樣的話：「是不是人長大了就一定會變？如果是這樣，我不想長大。」
+
+〔校按：導演任俠曾在專訪中 這樣說道 ：「『少年』做的選擇往往最純粹。」而將本片取名為《少年》，就是希望能描寫出這樣一種精神〕
+
+資深電影人陳果所執導的《鬼你同住》也入圍了多個獎項。這部 2021 年 8 月於香港上映的驚悚喜劇，描述在香港連當鬼也得跟其他鬼和活人爭奪生活空間，對香港社會資本主義的剝削現象，作出了狠狠的批判。 яндекс
+
+本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
+
+> 原文出處：[金馬獎：香港禁片在台大放異彩](https://zht.globalvoices.org/2021/12/16/34784/)｜授權：CC BY 3.0
+
+
+---
+## 希臘航運巨頭是中國地中海「一帶一路」大型項目的始作俑者？
+
+*2021-10-12*
+
+希臘船運業通過中希兩國關係而獲取的支持與它們對希臘社會的貢獻之間的差距，令許多希臘人反感，亦引造就矛盾與磨擦。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F06%2FScreen-Shot-2021-06-17-at-1.10.27-PM-800x382.png&q=75)
+
+圖片拮取自 New China TV Youtube channel video .
+
+在希臘主流媒體的表述裡，中國通過在希臘投資主導了希臘和中國的關係，當中比雷埃夫斯的 旗艦項目 發揮的影響力最大。但人們往往忽略了更複雜背景，這筆交易其實是由希臘船東促成，他們同時從中國一方，獲得相當回報。當我們檢視一下過去幾十年，希臘航運巨頭諸多爭議性做法，就能看到當中的關聯。
+
+過去幾年，輿論對中希關係最普遍的看法是，在希臘急需支持的時候，中國對希臘港口基礎設施的投資給兩國都帶來了好處。2008年，從收購一個集裝箱碼頭開始，中國國家航運巨頭 中遠集團 開始投資這個位處雅典西南面、全希臘最大的比雷埃夫斯港，到2016年，這中資企業收購了碼頭經營公司51%股份，而且股權可能很快 增加到67% 。 這令到中國企業在歐洲建立起 海上絲綢之路的重要 落腳點。
+
+這段新華社視頻巧妙地總結了中國和希臘官方的「雙贏」說法，即中遠集團可以增加進入歐洲的集裝箱吞吐量，而希臘則成為一個「物流中心」。
+
+民粹主義者幻想把堅固的合作關係，說成了歷史承傳。希臘外交部說：「希臘和中國代表了人類歷史上最遠古的兩個文明。」但與此同時，另一個並不怎麼浪漫的分析闡明了危機時期中國企業的作用。希臘總理Kyriakos Mitsotakis在 2016年 上海舉行的中希商業論壇上說：「當其他國家發出缺席光芒時，中國在希臘投資。」
+
+2020年11月，中國駐希臘大使章啟月在一篇言論版文章， 紀念 冷戰時期的歷史：
+
+In the early days of the founding of the People's Republic of China Greek shipowners were the first to break the blockade and deliver much-needed supplies and equipment to China.
+
+中華人民共和國成立之初，是希臘船東率先打破封鎖，向中國運送急需的物資和設備。
+
+她的表述方法，有利略過希臘政府（當時堅定地與美國結盟）和不法私營商之間的區別。但這也提醒我們，希臘於中國的存在，由來已久。
+
+中遠集團接管比雷埃夫斯后，左派總理齊普拉斯（2015-2019）在北京舉行的「一帶一路」高層論壇上，發表 演講 ：
+
+An increasing number of Greek shipowners build their ships in China, while our biggest port – is becoming a global gateway to Europe for products coming from Chinese and other Asian ports
+
+越來越多的希臘船東在中國造船，而我們最大的港口正在成為中國和亞洲各港口貨物進入歐洲的世界通道。
+
+2019年，齊普拉斯的保守派繼任者Kyriakos Mitsotakis與習近平在上海的 會晤中 ，也表達了同樣觀點：
+
+In ships’ supply chain, it is important to look at Greek businesses which have a great know-how in ship supply and may cooperate with Chinese shipyards, so that this market can open up also in this respect. This will be a win-win solution for Greek producers, for Chinese shipyards and, naturally, for Greek ship-owners, who will continue to build their ships in China.
+
+在船舶供應鏈中，重點在於希臘那些在船舶供應層面擁有專業知識的企業，可以與中國船廠合作，使整個市場可以在這層面更開放。這對希臘生產商、中國船廠以及希臘船東來說都是雙贏的解決方案， 而自然地希臘船東可以繼續在中國生產他們的船隻。
+
+儘管不是刻意隱瞞，一個鮮為人知的說法是：早在希臘 國家債務危機 前好幾年，中遠就通過建立中國利益與希臘航運界之間的協同關係，而在比雷埃夫斯落地。
+
+倫敦大學國王學院中國社會學講師Konstantinos Tsimonis 向我們表示，希臘船東控制的船運實力， 佔 全球總吞吐量五分之一和歐盟吞吐量五成以上，他們有可能成為中國企業在希臘的政治中介或媒人：
+
+Δεν μπορείς απλά να πας και να επενδύσεις έτσι: Έχει σημασία ποιός σε φέρει και πόσο embedded είσαι: τοπικοί παράγοντες βοήθησαν τους κινέζους να διαπλεύσουν τα αχαρτογράφητα–για τους ίδιους–νερά της ελληνικής οικονομίας και πολιτικής. Η COSCO μπορεί να φέρει ένα θέμα στο Ελληνικό Κοινοβούλιο σε 24 ώρες, αν νιώθει ότι κινδυνεύουν οι επενδύσεις της. Δεν μπορείς να το κάνεις αυτό χωρίς ισχυρούς τοπικούς εταίρους.
+
+You don’t just go and invest like that: it matters who brings you and how embedded you are: local agents helped the Chinese navigate through the uncharted–for them–waters of Greek economy and politics. COSCO can bring an issue to the Greek parliament in 24 hours, if it feels its investments are at risk. You can’t do that without strong local partners.
+
+你也不可能隨便去希臘，無的放矢地投資：重要的是誰帶你進入，你是否拑入當中的利益紐帶。在這方面，當地的代理機構曾幫助中國人在希臘政經圈裡試水和摸底。如果覺得投資有風險，中遠可以在24小時內將問題提交給希臘議會。若沒有強大的當地合作夥伴，這是無法做到的。
+
+但他也對中國投資與「一帶一路」計劃的整體相關性提出質疑：
+
+Η εταιρική σχέση υπήρχε, και θα υπήρχε ανεξαρτήτως από το BRI ή όχι. Το BRI έρχεται να δώσει μία συνολική πλατφόρμα, ένα όραμα σε όλες αυτές τις επιχειρηματικές δραστηριότητες των κινεζικών εταιριών, κρατικών και μη. Επίσης, τους προσφέρει κάποια χρηματοδοτικά εργαλεία.
+
+The partnership existed, and would exist whether or not the BRI existed at all. The BRI provides a holistic platform, a vision for all the business activities of both state and non-state Chinese companies. And it also provides them with some basic financing tools.
+
+無論「一帶一路」計劃是否存在，夥伴關係早已存在。「一帶一路」只是提供了一個整體的平台，是中國國有和非國有企業對其商業活動的願景。 也為他們造就了一些融資渠道。
+
+希臘船東不僅是「一帶一路」故事的一部分，而且是中國發展國際貿易要依賴的主角，伯羅奔尼撒大學政治學和國際關係助理教授Sotiris Petropoulos向GV解釋說：
+
+Εδώ και αρκετές δεκαετίες η ελληνόκτητη ναυτιλία έχει αποτελέσει έναν σημαντικό παράγοντα της οικονομικής μεγένθυνσης της Κίνας, εξυπηρετώντας εν πρώτοις τις ανάγκες της τελευταίας σε εισαγωγές προϊόντων και πρωτίστως πρώτων υλών. Υπάρχουν για παράδειγμα αναφορές ότι ο ελληνόκτητος στόλος ευθύνεται για το 50% των εισαγωγών ενεργειακών πόρων στην Κίνα καθώς και του 20% περίπου άλλων προϊόντων/αγαθών.
+
+For decades Greek shipping has played an important role in the economic growth of China, primarily serving the latter's need for imports and chiefly raw materials: there are for instance reports that Greek-owned shipping is behind 50 percent of imports of energy resources and 20 percent of imports of other products/goods in China.
+
+幾十年來，希臘航運在中國經濟增長中發揮了重要作用，主要滿足了中國進口，尤其是原材料的需求。有報道稱，中國50%的能源進口和20%的其它商品進口運輸業務，均由希臘航運提供。
+
+2014年，中國駐希臘大使鄒小莉就曾回顧，當年成立一個價值50億歐元（59億美元）基金的目的就是為了支持希臘投資中國船廠：
+
+The Greek shipowners’ support of Chinese manufacturers has contributed significantly to the growth of the Chinese shipbuilding industry. At the crucial moment of international financial crisis in the year 2010, China Development Bank established a US$5 billion fund to help Greek shipowners buy Chinese-made vessels, injecting confidence and strength into our two countries’ long-lasting maritime cooperation.
+
+希臘船東對中國製造商的支持大大促進了中國造船業的發展。2010年，國際金融危機的關鍵時刻，中國國家開發銀行設立了一個50億美元的基金，幫助希臘船東購買中國製造的船舶，為兩國的長期海事合作注入信心和力量。
+
+中國目前是造船業的領軍者之一，2020年收到的訂單相當於 補償總噸位的41% ，僅次於韓國的43%；雖然2021年第一季度， 希臘在韓國下的訂單稍多 ，但目前，希臘對中韓兩國來說，均是最好的客戶。
+
+比雷埃夫斯 碼頭工會 總書記Yiorgos Gogos向Global Voices表示，早在「一帶一路」計劃開始之前，有一個人在把中國帶進希臘方面發揮了關鍵作用：
+
+Πιστεύουμε ότι ήταν ο Κωνσταντακόπουλος, της Costa Mare, ο οποίος έφερε σε επαφή τον Καραμανλή και τον επικεφαλής της COSCO στα πλαίσια της επίσκεψης του πρώτου στην Κίνα το 2006 . Οι Έλληνες εφοπλιστές έφεραν την COSCO  στον Πειραιά, και μέσα από συμφωνίες με διαδοχικές ελληνικές κυβερνήσεις πήραν τα τρία πράγματα που οι εφοπλιστές χρειάζονται περισσότερο: φορτία, παραγγελίες σε κινέζικα ναυπηγεία, και χρηματοδότηση από κινέζικες τράπεζες. Η Ελλάδα είναι το Ελ Ντοράντο της ελληνικής ναυτηλίας.
+
+We believe that it was Constantacopoulos, of the Costa Mare shipping group, who brought together [Greek prime minister] Karamanlis and the head of COSCO, during the former’s visit to China in 2006 . Greek shipowners brought COSCO to Piraeus, and through deals with consecutive Greek governments got the three things that shipowners need most: cargo, orders in Chinese shipyards, and finance from Chinese banks. China is the El Dorado of Greek Shipping.
+
+我們相信是是Costa Mare航運集團的Constantacopoulos，在2006年[希臘總理]卡拉曼利斯訪問中國的時候，將卡拉曼利斯和中遠集團的負責人撮合在一起的。希臘船東將中遠帶到比雷埃夫斯，並通過與歷屆希臘政府的關係獲得了船東最需要的三樣東西：運貨單、中國船廠的訂單和中國銀行的融資。中國是希臘航運業的黃金之鄉。
+
+Tsimonis警告說，中國在希臘開出的，並非空頭支票：
+
+Η COSCO μπορεί να αντιμετωπίσει προβλήματα αν υπερβάλλει με τακτικές μονοπωλιακού χαρακτήρα στον Πειραιά, εις βάρος των επιχειρήσεων που νιώθουν ότι επίσης έχουν δικαίωμα να λειτουργούν εκεί.
+
+COSCO may encounter problems if it goes too far with monopoly tactics in Piraeus, at the expense of businesses who feel they are also entitled to operate there.
+
+如果中遠在比雷埃夫斯的壟斷策略走得太遠，犧牲其他自命有權在那裡經營的企業為代價，可能會遇到問題。
+
+在這裡他所指的是近年來，當地針對中遠集團準備在比雷埃夫斯現有修船區建造船廠而出現的 反彈 。
+
+希臘船東是否能持續地受益，或者能受益多久，這些均有待觀察。Virginia Marantidou在為美國智庫詹姆斯基金會所做的 分析報告 中指出，中國航運金融機構的租賃條款，最終可能導致一些希臘船東陷入債務陷阱。
+
+最後Tsimonis警告說，儘管有中國政府層面的支持，但造船業的形勢仍有可能發生變化：
+
+Η αύξηση του κόστους εργασίας στην Κίνα μπορεί να οδηγήσει στη μεταφορά ορισμένων ελληνικών κατασκευαστικών δραστηριοτήτων σε μέρη όπως η Ινδονησία.
+
+The rising cost of labour in China may lead to the transfer of some Greek shipbuilding work to places like Indonesia.
+
+中國勞動力成本的上升可能會導致一些希臘造船訂單轉移到印度尼西亞等地。
+
+為什麼希臘人對希臘船東在海外的活動毫不知情，或者漠不關心？原因並不完全清晰，但因希臘國庫財政從船東那裡獲得的稅收很少，這個商業社群的所作所為，多年來在國內對 備受爭議 。
+
+儘管 現任希臘政府 承諾要改變這種情況，但希臘人擁有的船舶只有 14% 在希臘註冊；其餘的都在利比里亞、馬紹爾群島和馬耳他等地註冊掛牌，這種做法被稱為「掛方便旗」。希臘擁有的200家主要航運公司中，其中156家 沒有一艘船隻 是懸挂希臘的國旗。故此，這些企業通過中希兩國關係而獲取的支持與它們對希臘社會的貢獻之間的差距，令許多希臘人反感，亦引造就矛盾與磨擦。
+
+本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
+
+> 原文出處：[希臘航運巨頭是中國地中海「一帶一路」大型項目的始作俑者？](https://zht.globalvoices.org/2021/10/12/34400/)｜授權：CC BY 3.0
+
+
+---
+## 博爾索納羅的反華言論有否助長巴西反亞裔仇恨？
+
+*2021-10-12*
+
+全球之聲訪問了五名華裔巴西人，他們均表示在新冠疫情下，敵意加劇。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2F1.png&q=75)
+
+約瑟夫叫不到Uber，因為他個人資料上寫有漢字。支持總統博爾索納羅的Telegram群組，則幫助散播反華言論及圖片。| 圖片: Giovana Fleck/Global Voices.
+
+在2020年裡，至少有兩個月，約瑟夫在聖保羅市找不到肯接載他的司機。
+
+約瑟夫（不是真名）是一位中國移民和一名巴西女子的兒子，Uber資料與Facebook相連，他的名字以漢字顯示。
+
+在向Uber 公司投訴之前，約瑟夫的一個華裔朋友建議他把應用程序上的名字改掉。果然當他使用了母親的葡萄牙語姓氏之後，他叫出租車時，司機均願意接單。
+
+鑒於巴西歷史上對黑人和原住民的不公與暴行，一般而言，只佔巴西總 人口不到1% 的亞洲人並未被認為是種族主義的目標。
+
+全球之聲採訪了另外四位巴西華裔，他們都表示在聖保羅、里約熱內盧和南里奧格蘭德州農村的凱巴特等城市，均存在仇外和種族主義情緒，並都說不友善的情況隨着COVID-19的疫情擴大而惡化。
+
+此現象的背後是總統雅伊爾·博索納羅（Jair Bolsonaro）多次將疫情大流行歸咎於北京，他的兒子Eduardo Bolsonaro（國會議員）和外交部長Ernesto Araújo也在輪流攻擊中國。
+
+2020年10月，博索納羅總統宣布聯邦政府不會購買中國科興（Sinova）藥廠生產的克爾來福（Coronavac）疫苗，甚至暫時中止了該疫苗在國家藥品監管機構的註冊程序；總統 說 科興疫苗「因其產地來源」而不安全。有不少巴西人同意他的觀點。
+
+「從我的採訪的巴西人中可見，他們在2018年的總統選舉中投票給博索納羅，並表示同意總統團隊通過社交網絡散播的言論。」曾在聖保羅和里約熱內盧做過民族學研究，並專門研究華裔巴西移民的人類學、社會學家埃迪萬-科斯塔說。
+
+19世紀初，流亡巴西的葡萄牙國王為繞過英國反奴隸制政策，首度把華裔移民帶到了巴西。
+
+許多華人來自澳門—-一個曾被 葡萄牙控制 了400多年的華人城市—-然後他們開始在里約熱內盧植物園和聖克魯斯帝國農場，試驗種植茶葉。
+
+科斯塔說，首批移民往往過著非人的生活：「在首波移民潮後的20年左右，米格爾親王（Prince Dom Miguel） 被指參與了獵殺 那些被拋棄在里約熱內盧郊區的中國移民，以作取樂。」
+
+此後，至少還有三波來自中國大陸的移民潮，最大的一次是20世紀50年代，時值中國發生政治巨變（內戰、日本佔領、第二次世界大戰和文化大革命），迫令許多人離開。2018年起，8月15日成為巴西的 華裔移民日 。
+
+根據巴西華人協會 2012年的數據 ，目前在巴西的華裔人口，估計有25萬。他們通常從事農業和商業。許多華裔住在聖保羅市，那裡很多社區因有中國人、日本人和韓國人的聚居而聞名。
+
+科斯塔研究的核心地域，是被視為聖保羅東亞文化中心的「自由社區」。進行實地調查時，他目睹了當地人對華裔勞工的敵意。「2020年，我正在該社區採訪，忽聞一陣尖叫。我跑過去看發生了什麼，就發現是兩個男孩對華裔商販大喊：『滾回中國！』、『小心病毒！』和『華人滾回去！』」。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2FGo-back-to-your-country-800x568.png&q=75)
+
+廸青在里約熱內盧診所等待血液透析結果時，拿下口罩喝水，一名男子用種族主義的語言羞辱他。| 圖片: Giovana Fleck/Global Voices
+
+「把他媽的口罩戴上，你這垃圾。你們這些害蟲到我們國家來殺我們。滾回你們國家去吧，畜生。」陳迪青說，以上是他在2020年底在里約熱內盧的一家診所摘下口罩喝水時聽到的侮辱。
+
+迪青在巴西生活了十多年，會聽懂但不會說葡萄牙語。通過Facebook接受全球之聲採訪時， 他的前妻斯托菲爾（Rosana Stofel）為迪青充當了翻譯。由於健康不佳，他經常要去醫院和診所做血液透析，隨着冠狀肺炎的流行，在這些環境里，他開始遇上敵意。
+
+他說：「我常常是那裡唯一戴口罩的病人，而且我注意到最多目光落到我身上。」迪青在巴西從事食品業，以此供養他在廣東的家人。他說由於感受到周圍環境充滿仇恨，他想儘快回到中國。
+
+目前，博索納羅似乎正在淡化對中國的敵意。今年1月，藥品監管部門緊急批准了科興疫苗，巴西聯邦政府最終 購買 了1億劑。3月23日，這一天巴西錄得3000多個新冠死亡病例，而博索納羅總統在這天的 公開演說 中，嘗試表現支持疫苗，他卻扭曲了疫苗接種數據，亦沒有提及當初自己對科興疫苗的鄙視。
+
+這轉變背後有多個因素，包括總統民望下降，國民對他對 支持率 從2020年10月的39%下降到2021年2月的30%。此外，巴西北部地區 氧氣和醫院床位供應 危機。巴西亦 依賴 中國提供技術，才能在巴西國內自主生產科興疫苗。
+
+「目前巴西和中國在經濟上相互依賴，而中國是個不能被輕視的世界大國。」科斯塔說。
+
+「我們還需要考慮到，中國政府並不只從短期角度考慮問題。例如，巴西是推廣5G網絡的關鍵國家。接下來這個故事中的發展將圍繞巴西如何防止新冠病毒的傳播。與此同時，普通老百姓都感受到破壞性言論所造成的惡果。」科斯塔分析道。
+
+本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
+
+> 原文出處：[博爾索納羅的反華言論有否助長巴西反亞裔仇恨？](https://zht.globalvoices.org/2021/10/12/34397/)｜授權：CC BY 3.0
+
+
+---
+## 希臘和中國對於「一帶一路」倡議的表述大相徑庭
+
+*2021-10-11*
+
+有關中資多年來於比雷埃夫斯港投資的新聞資訊，在中國和希臘的媒體裡所呈現的圖像，有頗大差異。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FFor-Stories-1-2.png&q=75)
+
+圖像由 Giovana Fleck繪制。已獲許可使用。
+
+希臘是中國的 「一帶一路」 倡議在地中海地區的一個關鍵落腳點。目前，地中海地區最大的港口之一的希臘的比雷埃夫斯港，由中國國有航運集團中遠所控制。在過去20年，希臘和中國的商貿，在能源和電信產業，均有重要的合作，但其中也存在衝突和挫折。而兩國媒體對這些事件的描述往往大相徑庭。
+
+2021年3月，希臘一家智庫發表一份報告，分析當中的差異。 國際經濟關係研究所 （IIER）發布的 《 2020年希臘和中國媒體中的兩國關係 》報告，分析了約600篇於2020年到2021年初出版的媒體報道，比較希臘和中國媒體的表述和取態。這些報導來自一系列知名的希臘媒體（英語和希臘語），以及中國的英語媒體，如新華社、《中國日報》和《環球時報》英文版。報告也分析了少量於社交媒體上流傳的內容。
+
+意料之中，2020年希臘媒體對中國的提及大多與新冠病毒有關，涉及中希關係的很少。然而，涉及中希關係的新聞內容裡，90%都在討論中遠公司與比雷埃夫斯港的關係。這部分內容占希臘與中國有關新聞總量約三分之一左右。這也是合理的。中遠投資可以說是「一帶一路」倡議在希臘的最關鍵部分。雖然希臘政府支持保持這種投資關係，但該項目也成為中希關係偶爾緊張的一個誘因。
+
+這家中國海運巨頭擁有管理希臘港口的比雷埃夫斯港務局 51%的股份 。2010年代，希臘債務危機期間，連續幾屆希臘政府均熱衷展示其成功吸引外資的能力，紛紛向中遠示好。另一方面，中國官員當時（可能現在也是）渴望向國際顯示，中國在歐盟的國家中（希臘），有一個可靠的商業夥伴。
+
+概括地說，中遠涉及希臘的投資，存在兩個緊張因素。首先是它尚未履行合同上的列明投資的義務。這些義務本應在2021年8月前履行，同時會允許中遠集團額外收購該港口16%的股份。然而，因為中遠已經與 希臘私有化基金 達成協議，通過提供某種形式的抵押擔保，不論這中資集團是否履行投資義務，這16%的額外股份已成為其囊中之物。估計這公司或許在今年就可以 獲得這些股份 ，目前只待希臘議會的批准。第二個有關中遠在希臘所帶來的問題是 很多聲音 ，包括工會、反對派議員、地方上的政治家、環保組織和一些企業，都不同意政府關於比雷埃夫斯港的政策。
+
+IIER的報告認為，希臘媒體，無論其對政府的態度是友善或批評，都準確描述上述緊張局面。雖然在希臘的反對派媒體中，反中遠的言論可能更加明顯，但親政府的媒體亦有公開批評該公司。例如， liberal.gr 上的一篇文章稱，中遠即使收購了港口管理公司的100%股份，它與「比雷埃夫斯以外更廣泛的商業界」（Global Voices譯）的矛盾仍將持續存在。
+
+關於比雷埃夫斯港的發展，希臘媒體也有正面報道，並刊載了中遠一方的觀點。 中遠認為希臘的官僚主義是造成延誤的根源。但IIER的報告指，「在中國媒體上，從來不提及這些矛盾」，以避免「刺激」，破壞過去十多年裡被精心打造出來的比雷埃夫斯港「成功故事」。
+
+實際上，中國的華文媒體也有 提及 比雷埃夫斯港所面對的一些困難，但非常罕見。IIER研究報告的撰寫人湯切夫（Plamen Tonchev）告訴全球之聲，他們沒有足夠時間深入研究華文媒體，但他堅持說，英文媒體與中國全球傳播戰略更相關。他說：「通過這些[出版物]，中國可以宣傳一種荒謬的印象，即希臘和中國是失散多年的嫡親表兄弟，幾千年後享受着幸福的重逢，從而掩蓋兩國關係中一些棘手的問題。」
+
+2021年4月初，中國駐希臘大使章啟月 宣布 返國。這一事件似乎沒有進入希臘媒體或主流傳播媒體，除了在不太知名的網站上有幾處提到，包括 湯切夫本人的一篇文章 。
+
+大使離職通常有多種多樣的原因，而章啟月為何離開希臘並無任何解釋，但湯切夫認為她是被召回的。他告訴全球之聲，中遠集團在比雷埃夫斯的計劃性投資實施缺乏進展，使關係明顯緊張起來，而且兩國在其他層面的關係，亦有惡化跡象。「像比雷埃夫斯這樣的事件可能是導火線。」湯切夫說：「還有另外幾個問題，包括希臘將中國公司排除在能源投資招標之外，以及希臘拒絕了中國提出的在2022年主辦 17+1峰會 的要求。」 他補充說。在刻意宣傳與希臘和諧合作形象的中國官方媒體上，這些問題都沒有被提及。
+
+另一個從未出現在中國媒體上的議題是希臘 黃金簽證計劃 ，此計將向已購買超過25萬歐元房地產的非歐盟國家國民提供居留許可，其受益者 絕大部分 是中國人。希臘媒體一般載有中國申請人被中間人詐騙，或在完成購買後 因官僚程序阻 礙完成交易等的負面報道。雖然IIER的報告中沒有提及，Vice傳媒的一個 調查報道 曾詳細討論了這個問題。根據IIER報告，中國媒體根本沒有關於這個問題的任何報道。對此，作者詳細做出了說明：
+
+A possible explanation for this obvious discrepancy would be that a growing number of Chinese applicants for Golden Visas in Greece and other EU member states are effectively abandoning their country, and this points to an emerging trend in Chinese society that national authorities may not be comfortable to discuss in public.
+
+中希兩國媒體就這議題的報導存在如此明顯差異，可能的解釋是，越來越多的中國人在希臘和其他歐盟成員國申請黃金簽證，實際上是放棄了自己的國家，中國當局不希望中國社會的這個趨勢被公開討論。
+
+IIER的報告指出，希臘媒體在中國沒有駐派記者。與此同時，中國媒體只報導中希關係的積極面向。當全球之聲問及這是否會導致希臘的政策制定者出現盲點時，湯切夫說，希臘和中國的決策者並不會只參考媒體報導內容：
+
+「但不能排除希臘決策者可能在一定程度上受到 《希臘日報》 每周不止一次轉載的新華社正面報道的影響。」他說。「希臘英文媒體的這些報道在雅典的外國使團中會引起了許多人的注意。」
+
+湯切夫估計，如果希臘議會在未來幾天批准與中遠集團的新協議，中國可能會立即任命其新大使，以趕上「希中文化旅遊年」的啟動。這項活動原定於2021年5月開始，但被推到了9月。順便說一句，IIER的報告還發現，希臘關於中希關係的報道中只有1.39%涉及文化關係。
+
+「兩國之間的貿易正在增長，但在航運和能源以外的領域的合作前景較少。」湯切夫說。「從現在開始，中國國有企業不太可能獲得比雷埃夫斯規模級別的大合同。」他補充說：「在這種情況下，文化活動，作為一種簡單和便宜的關係培養形式，在未來幾年將變得更為重要。」
+
+本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
+
+> 原文出處：[希臘和中國對於「一帶一路」倡議的表述大相徑庭](https://zht.globalvoices.org/2021/10/11/34393/)｜授權：CC BY 3.0
+
+
+---
+## 「恐華症」如何成為哈薩克斯坦反對派的政治工具？
+
+*2021-10-11*
+
+在哈薩克斯坦，恐華症成為示威組織者動員群眾反對政府政策的工具。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F05%2F165708529_4028385803870911_1812946262154946046_n-800x587.jpeg&q=75)
+
+2021年3月27日，阿拉木圖的反華示威。照片取自Zhanbolat Mamay的Facebook頁面，經許可使用。
+
+儘管公開示威的權利受到嚴格限制，哈薩克斯坦抗議者在過去幾年裡仍動員了多次集會，抗議日益增長的中國影響。仔細分析后發現，抗議組織者可能利用了恐華症作為工具去動員民眾反對政府，同時以此避開鎮壓。
+
+恐華的態度在哈薩克斯坦已醞釀了幾十年，大都是基於陰謀論而不是實實在在的理由。2013年，中國宣布跨國基礎設施投資項目「一帶一路」倡議（BRI），化成了新一輪反華情緒的催化劑。
+
+從彼時起，中國企業和政府貸款同時湧入哈薩克斯坦。現在中國是哈薩克斯坦的 五大 債權國之一。2020年，中哈貿易額達到154億美元，與2019年相比增長了4%。
+
+然而，對一些哈薩克人來說，與他們的東部鄰國中國加強合作，帶來的威脅多於新的經濟機會。哈薩克社會中，一部分人擔心這不僅會造成哈薩克斯坦在經濟上對中國的依賴，而且對方會很快會侵犯哈國領土主權。
+
+過去五年裡，「中國擴張」這個詞匯經常出現在反對派集會和示威標語，公共和政治活動家常把它掛在口邊，媒體上也反複討論。例如，2020年，哈薩克斯坦 官媒發表 了一篇文章，突出該國外交使團如何 反擊 中國外交官的指控，因為他們此前曾稱哈薩克斯坦可能變成中國的一部分。
+
+哈薩克人經常抗議，反對將農業用地租賃給中國、反對在哈國建造中國工廠、反對中國h移民工、反對中國商品進口增長、反對向這個東部鄰國增加借債。在新疆的哈薩克族人 受到的迫害 ，更加劇了反華情緒。
+
+最新一波的反華集會於 3月27日 在阿拉木圖、努爾蘇丹、希姆肯特、阿克托比和烏拉爾斯克等幾個大城市舉行。這些示威由哈薩克斯坦民主黨領導人馬邁（Zhanbolat Mamay）和旅居法國的前銀行家和反對派人物阿布利亞佐夫（Mukhtar Ablyazov）組織。阿拉木圖的集會聚集了約300人，並得到政府的許可。哈薩克斯坦的權力機構對公眾表達不滿的行為控制甚嚴，聚會獲政府批准是非常罕見的事情。
+
+抗議者要求廢除一項「建設56家工廠」的工程，這計劃會把中國工廠轉移到哈薩克斯坦，並禁止向外國人出租和出售土地。
+
+馬邁在臉書 直播 中說：「參加集會的人數很多，這反映哈薩克人民已經做好了戰鬥準備。」 馬邁相信，如果中國的影響力繼續增長，會有更多的人走上街頭。
+
+「大家反對中國擴張，支持獨立。他們已經準備好捍衛國家，捍衛國家主權獨立和國土完整。」他總結道。
+
+儘管抗議者心情激蕩並且有愛國情操，他們所宣揚的一些趨勢和數字扭曲了現實。
+
+以對華外債為例，它不能被視為影響當地經濟的「關鍵」。2020年，中國是哈薩克斯坦 第五大 的債權人；而在2013年，中國排行 第三位 。總體上，哈薩克斯坦對華債務實際減少了64億美元，剛剛超過100億美元。
+
+再說55家（而不是56家）中國工廠的建設。2019年9月，幾十名政治活躍者在數個城市 抗議 將55家中國舊工廠轉移到哈薩克斯坦。
+
+抗議之火從西部的石油小鎮扎瑙津開始點燃，這場抗議在哈薩克斯坦總統托卡耶夫（Kassym-Jomart Tokayev）首次正式訪問中國之前就開始組織起來。
+
+抗議活動在扎瑙津開始，具有象徵意義。石油和天然氣行業約佔哈薩克斯坦國家預算的44%。2011年，這個冷風吹襲的小鎮成為長達六個月的石油工人罷工的舞台。 2011年12 月，當局以暴力手段結束了罷工，向抗議者開槍，造成至少16名石油工人死亡。
+
+哈薩克斯坦和中國加入上海合作組織（SCO）已有二十年之久。2014年，上海合作組織政府首腦理事會試圖將兩項倡議結合起來：中國領導的「一帶一路」，以及一項名為諾力昭（Nurly Zhol）的哈薩克斯坦新經濟政策，該政策被翻譯為「光明之路」。按雙方共識，兩國外交官協議將55家工廠從中國轉移到哈薩克斯坦。
+
+然而正如中國研究中心主任、政治學家考肯諾夫（Adil Kaukenov）在接受《福布斯》哈薩克斯坦版 訪問中 說，這些計劃大多沒有落實：
+
+At the time, the talks were about real business exchange projects, as a result of which 55 new production lines would appear on the territory of Kazakhstan, which, in turn, would have contributed to an increase in jobs, tax revenues, and so on. To date, of these 55 announced enterprises, only a handful have actually been implemented.
+
+當時會談的內容涉及真正的商業交流項目，其結果是55條新生產線將出現在哈薩克斯坦，這將有助哈國增加就業和稅收等。然而迄今為止， 55個宣布會參與的企業中，只有幾個真的落實計劃。
+
+儘管「光明之路」計劃在2019年結束，而大部分工廠根本沒有落實轉移，但示威者仍然以此為由，警告公眾要慎防中國的影響。
+
+抗議者所關心的議題中，最棘手的一個是要求禁止將哈薩克斯坦的可耕地出租給外國人。2021年2月，在最近一次抗議活動發生前的一個月，托卡耶夫總統就指示政府草擬一個法案去回應這要求。
+
+「土地是哈薩克斯坦國家的基石和神聖象徵。我曾多次說過，哈薩克斯坦的土地不能賣給外國人。關於這一點的謠言需要停止。」托卡耶夫在2月 說 。5月，他 簽署 了法案，從法律層面明確禁止向外國人出售或出租土地。
+
+五年前，反對草擬中《土地法》修正案的集會浪潮震撼全國，該修正案將放寬向外國人出租土地的程序。最大規模的集會於2016年4月24日在哈薩克斯坦西部的阿特勞舉行，約有4,000人參加。
+
+草擬中的修正案最終被撤回。與此同時，抗議活動的領導人，博卡耶夫（Maks Bokaev）和阿揚（Talgat Ayan）因「煽動社會混亂」而被判處監禁。博卡耶夫在監獄服刑四年零九個月後於2021年1月獲釋。他否認自己的行動在托卡耶夫提出的法案中起到了作用，但認為這是試圖消除抗議的動機。他向全球之聲說：
+
+This law appeared as a preventive move to reassure the citizens of Kazakhstan that the land issue is resolved once and for all. I will not exaggerate my role — my personal factor played a microscopic role. Apparently, Tokayev and the people around him believe that this issue is a political slippery slope.
+
+這法律來看是一個預防措施，讓哈薩克斯坦公民放心，土地問題已經徹底解決。我不會誇大我個人的作用，我的個人因素微不足道。顯然，托卡耶夫和他身邊的人相信這是一個棘手的政治問題。
+
+博卡耶夫說，「中國問題」大概會成為日後反政府抗議行動的催化劑。他認為，2016年土地抗議的真正原因不是中國，而源自國內的經濟問題、民主機制缺乏和貪污腐敗。
+
+「人們意識到連他們腳下的土地也可能被奪走。」他說。
+
+在他看來，外國企業目前經營所依賴的經濟和法律框架，為掠奪性農業創造了條件。向中國或任何其他國家租賃農業用地時，企業只追求短期最大利潤，無視其行為可能會造成諸如化學品泄漏等污染土壤環境的後果。
+
+卡內基莫斯科中心的分析員 烏馬諾夫 （Temur Umarov）認為，總的來說，在哈薩克斯坦反華情緒保障了對公眾輿論的動員能力：
+
+Without these fears, there would be no violent reaction to fake news or rumours. And, as recent rallies have shown, Sinophobic sentiments can be used by various forces in the internal political struggle.
+
+沒有這些恐懼，假新聞或謠言根本不會產加如此激烈的反應。而且，正如最近的集會所顯示的，恐中情緒有可能被哈國內部政治鬥爭中的各種勢力所利用。
+
+本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
+
+> 原文出處：[「恐華症」如何成為哈薩克斯坦反對派的政治工具？](https://zht.globalvoices.org/2021/10/11/34380/)｜授權：CC BY 3.0
+
+
+---
+## 土耳其的中部走廊：伊斯坦布爾運河和「一帶一路」
+
+*2021-10-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F08%2FOil-Tanker.jpeg&q=75)
+
+“ 博斯普魯斯海峽的油輪 ”由MrHicks46在 CC BY-SA 2.0 下授權。
+
+儘管政治團體和公民社會反對具爭議的「 伊斯坦布爾運河 」工程的聲音越來越大，但總統埃爾多安（Recep Tayyip Erdoğan）還是決定繼續修建這條連接馬爾馬拉海和黑海、長達45公里的人工運河。6月26日，埃爾多安出席了他自稱之為「 瘋狂工程 」的奠基儀式。同時，卻有許多人，包括伊斯坦布爾 市長 、 科學家 、 退休的海軍將領 、大使以及 一般市民 ，因考慮到工程對環境、經濟和國家安全等影響，而反對是項工程。
+
+迄今為止，此項目 預計成本 為150億美元。然而，加上運營和融資成本，數額可能會高達 210.6億 美元。
+
+埃爾多安 卻堅持「伊斯坦布爾運河」將為土耳其的經濟做出貢獻，並有助於減少博斯普魯斯海峽的交通。
+
+據交通和基礎設施部長卡拉斯梅洛盧（ Adil Karaismailoğlu ）的說法，運河建造成本，可透過經營所得，約12年內收回。
+
+然而，執政的正義與發展黨（AKP）似乎高估了國家的融資能力，它正努力地爭取外國投資者支持項目。潛在投資者來自荷蘭、比利時和俄羅斯等。儘管中國是融資 最可行的選擇 ，但中國的參與可能會進一步加深土耳其國內對中國 既有的負面觀感 。
+
+「 中部走廊 」，正式名稱為「跨裏海東西中部走廊倡議」，反映了土耳其希望於高加索和中亞與中國之間建立聯繫的夢想。中部走廊 貿易路線項目 是通過土耳其的鐵路和高速公路將中國與歐洲連接起來。土耳其認為「中部走廊」將與中國「一帶一路」倡議相輔相乘，而非競爭。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F08%2FMiddle-Corridor-Map.jpg&q=75)
+
+從土耳其 外交部網站 的這張地圖上可以看出，藍線代表土耳其的中部走廊，紅線代表中國「一帶一路」倡議的北部走廊。
+
+在2017年完工的 巴庫-第比利斯-卡爾斯 （BTK）鐵路，是該倡議的主要項目之一。據估計，到2034年，巴庫-第比利斯-卡爾斯鐵路每年將 運送 300萬乘客和1700萬噸貨物。
+
+2019年11月，從中國到歐洲的 第一列載貨列車 通過中部走廊抵達土耳其，而從 土耳其出發 使用相同路線的第一列載貨列車則於2020年12月抵達中國。
+
+為了推進「中部走廊」和中國「一帶一路」倡議，土耳其已經開展了許多實質性的 基礎設施投資項目 。最突出的包括馬爾馬雷海底鐵路、歐亞隧道，以及通過伊斯坦布爾和伊斯坦布爾機場連接歐洲和亞洲的第三座伊斯坦布爾大橋。其他幾個 基礎設施項目 ，如恰納卡萊海峽大橋、埃迪爾內-卡爾斯高速鐵路和三層管道隧道也正在施工中。
+
+中國和土耳其都 渴望 將中國「一帶一路」倡議（BRI）和「中部走廊」結合起來。 埃爾多安總統曾說 ，「中部走廊……是BRI的核心」，土耳其「將繼續與我們的中國朋友合作，將『中部走廊』融入BRI」。中國國家主席 習近平 則「呼籲雙方促進『一帶一路』倡議的共同建設和土耳其的『中部走廊』項目之間的協調作用。」同時，土耳其交通和基礎設施部長 卡拉斯梅洛奧盧 也表示，伊斯坦布爾運河是「中部走廊」的一個組成部分，他指出：「有了伊斯坦布爾運河，我們的『中部走廊』目標將變得更加宏大」。
+
+2001年12月11日，中國加入世界貿易組織后，與土耳其的貿易大幅增長。當時，雙邊貿易額還不到20億美元。在接下來的20年裡，貿易額達到 260億 美元。然而，這是一個 不平衡 的關係。中國對土耳其的出口總額為230.41億美元，而土耳其對中國的出口總額僅有28.65億美元。
+
+改變不平衡的貿易格局的一個方法是通過像「一帶一路 」般的倡 議增加中國 在土耳其的投資。雖然中國不是土耳其的頭十大投資者之一，但有 1000多家中資公司 在金融、能源、生產和基礎設施等領域投放了資本。2019年，前中國駐土耳其大使 鄧力 預計，到2021年底，中國投資將達到60億美元。如果加上旅遊收入，中國在土耳其的投資可以在減少土耳其的外匯流出層面，發揮重要作用。
+
+中國也在土耳其注入大量的基礎設施投資。2015年，一個中資財團以9.4億美元收購了土耳其第三大集裝箱 港坎波特港 （Kumport） 65%的股份。2020年1月，另一中國財團試圖以6.88億美元收購 伊斯坦布爾第三號橋 51%的股份，然而最新報道顯示，該交易 尚未 完全落實。這發展可能會破壞中國在土耳其與「一帶一路」倡議相關的基礎設施投資，特別是土耳其政府越來越多地將該橋視為其「中間走廊」倡議的 主要部分 。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F08%2FScreen-Shot-2021-08-21-at-17.21.02.png&q=75)
+
+Vox報告的截圖，「中國主導全球貿易的萬億美元計劃」。
+
+在土耳其境內的所有中國投資中，中國可能為「伊斯坦布爾運河」工程提供資金一事，引發了最激烈的辯論。
+
+土耳其政府 估計 該項目成本將達到150億美元。但隨着 經濟問題 日益嚴重，在 新冠病毒疫情 下，執政政府需要 注入現金 。此外，據 路透社報道 ，由於對該項目潛在的環境破壞、金融風險以及政治和社會層面的廣泛反對等因素，土耳其的銀行在很大程度上與該項目保持距離。
+
+一些報道稱，中國 渴望為 這個昂貴的項目提供資金，並在外交訪問期間與土耳其官員作相關 討論 。2021年4月30日，土耳其部長卡萊斯梅奧盧 證實 了中方的興趣，並補充說荷蘭、比利時和俄羅斯也有興趣參與融資。
+
+共和人民黨主席克勒克達羅格魯（ Kemal Kılıçdaroğlu） 已經警告投資者和外國政府不要為該項目提供資金。5月9日，他 表示 ，如果反對黨聯盟在下一次選舉中獲勝，新政府將不會償還投資資金，甚至會拉開土耳其與投資國的距離。好黨（İYİ Parti）領導人阿信訥爾（ Meral Akşener ）也發表過類似的警告。
+
+根據MetroPOLL的調查，土耳其社會上多數人反對「伊斯坦布爾運河」工程。雖然 51% 的受訪者認為此項目的主要目的是為了贏利，但只有 29.1% 的人相信埃爾多安指運河將改善博斯普魯斯海峽的海上交通。
+
+馬爾馬拉大學的教授亞新科亞（ Alaeddin Yalçınkaya ）認為中國的投資將導致中國對運河地區的殖民化。未來黨（Gelecek Partisi）領導人達武特奧盧（ Ahmet Davutoğlu ）也稱，AKP政府期望中國為運河提供資金，以換取運河地區周邊的土地，這將損害土耳其的國家主權。也有 其他人 警告，中資將使土耳其陷入外交上的「 債務陷阱 」，即中國會以未償還貸款為由，沒收土地。
+
+土耳其政府對這些批評完全卻充耳不聞，仍然專注推動「伊斯坦布爾運河」工程。
+
+本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
+
+> 原文出處：[土耳其的中部走廊：伊斯坦布爾運河和「一帶一路」](https://zht.globalvoices.org/2021/10/07/34372/)｜授權：CC BY 3.0
+
+
+---
+## 吉爾吉斯斯坦的反華情緒是否足以阻止「一帶一路」關鍵建設？
+
+*2021-10-07*
+
+中國的「一帶一路」計劃，包括於吉爾吉斯坦興建一個物流中心，它將成為歐亞商業輸紐，但這項目卻停濟不前。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2F20210112_144146-800x450.jpg&q=75)
+
+計劃在阿貝什附近建立的物流中心的地點。圖片來源：Aizat Shailoobek kyzy，經許可使用。
+
+外國投資和基礎設施建設雖然為吉爾吉斯坦會帶來物質利益，但為了工作而移居國外的吉爾吉斯坦人卻由於「恐華症」扺制中國投資項目。這種偏執從何而來？它是否真的足以阻止「一帶一路」的關鍵工程順利？
+
+2018年，當吉爾吉斯坦前總統傑恩別科夫（Sooronbay Jeenbekov）訪問中國期間，簽署了一個在吉爾吉斯坦興建大型中國商品物流中心的協議，當時兩位商人，一位中國人，另一位吉爾吉斯人，看到了機會。
+
+劉英在中國 擁有 12家企業，他因為在1991年蘇聯解體后將煙花引入中亞，而成為當地著名的商人。劉英的商業夥伴阿布迪卡迪羅夫（Emilbek Abdykadyrov），則 擁有 一家位於首都比什凱克的建築公司（Nur Stroi Montazh）。
+
+2019年8月，兩人成立了「阿貝什中國商貿區有限公司」（Kyrgyz Chinese Free Trade Zone LLC 下簡稱AFTZ ）。這間公司的初創資金，是劉英透過在香港註冊的投資機構「一帶一路（香港）貿易有限公司」投資 50萬美 元而來。
+
+公司的成立是為了建設和管理物流中心，整個項目預算為2.8億美元。物流中心將建設在海拔2000米的荒蕪高原上，與中國邊境的主要公路接連，距離吉爾吉斯斯坦東北部的 阿貝什村 約40公里。
+
+迄今為止，除了最初的50萬美元以外，這項目看來沒取得更多注資，但AFTZ卻已承租了這塊200公頃的土地49年。「一帶一路（香港）貿易有限公司」已於2020年11月關閉。
+
+阿貝什村擁有人口1.5萬，主要從事小型貿易、旅遊、養牛和農業，他們對該項目的態度分歧很大。其中反對的呼聲最高，也許這就是導致項目停滯的原因。
+
+反對聲音最主要的動力似乎來自民族主義情緒和對中國「入侵」和「土地掠奪」的恐懼導致。
+
+在阿貝什經營銷售「中國製造」服裝小店的艾特巴耶娃（Guljan Aitbaeva）告訴全球之聲，這個物流中心的工程沒有知會普通居民，她是自己在社交網絡上得知相關訊息，也很擔心，因為她覺得事件與鄰國塔吉克斯坦所發生的事情一樣：「塔吉克斯坦把一塊土地給了中國，這也會發生在吉爾吉斯斯坦身上。」
+
+2011年1月，塔吉克斯坦同意將其 部分土地讓給 中國，以解決一個世紀以來的邊界爭端。2001年，吉爾吉斯斯坦也 重新檢視 中吉邊界，過程中也失去了一些土地。
+
+以此事為主要論據，2020年2月17日， 上千居民集會 反對該項目。抗議活動是由當地電視修理工朱索里耶夫（Mederbek Junusaliev）組織的，他收集了居民簽名，並多次向當地政府呼籲。
+
+朱索里耶夫儘管受到警方要求停止活動的壓力，並因壓力過大而住院，他仍繼續領導抗議活動，甚至創作了一些抗議詩句。他的靈感取自18世紀吉爾吉斯詩人白烏魯（ Kalygul Bai uulu ）：
+
+Кылтылдап кирер койнуңа,
+
+Кылтагын илер мойнуңа.
+
+Кызыкпа, журтум, кызыкпа,
+
+Кытайдын кытмыр ойнуна.
+
+The Chinese will occupy slowly
+
+Put the rope around your neck
+
+Don't get interested, my country, don't get interested
+
+In China's secret Game
+
+這與歷史上的反華情緒有明顯的關聯，並延伸至其他恐懼範疇，包括吉爾吉斯斯坦 恐華言論 中常見的中吉通婚議題。
+
+當地的牙醫慕沙耶夫（Alybek Musaev）告訴全球之聲：
+
+To lease land to the Chinese side for 49 years means transferring land forever. Then the Chinese migrants will marry Kyrgyz girls and this will naturally lead to Chinese expansion. Only the Chinese and the Kyrgyz corrupt officials benefit from this logistics center.
+
+將土地租給中方49年，意味着永遠轉讓土地。然後中國移民就會同吉爾吉斯女孩結婚，這自然會導致中國的擴張。只有中國人和吉爾吉斯的腐敗官員會從這個物流中心中獲益。
+
+慕沙耶夫還在臉書上發布 視頻 ，展示2020年2月的抗議活動，帖子下面有500多條表示同情的評論。
+
+雖然偏執性的恐懼可能來自過去的歷史，但越來越多的吉爾吉斯人開始意識到在中國新疆省發生的事情：在這個與吉國接壤的地城，維吾爾族文化和身份的消滅，恰恰是通過發展經濟和鼓勵或強迫通婚的方式進行。
+
+擔心中國投資的影響並不是阿貝什人反對該項目的唯一原因。另一個擔憂可能來自利益分配不公和自由而上的腐敗，導致比什凱克的中央政府和各種中國項目都遭到反對。
+
+比什凱克官員用老調的「雙贏」來描繪這個項目，與中國政府系統性的宣傳一致，指在一個深受經濟移民和失業影響的國家，這建設是創造就業的 大好良機 。
+
+不論是阿貝什還是比什凱克的大多數官員，他們都大力支持物流中心的建設。在2019年的動工典禮上，前總理阿比勒加齊耶夫（Muhammedkalyi Abylgaziev） 表示 ：
+
+The logistics center will become one of the most modern and largest in the Central Asian region. The construction will create at least 10,000 jobs, 90% of which will be given to our citizens.
+
+該物流中心將成為中亞地區最現代化和最大的物流中心之一。工程將創造至少10,000個就業機會，其中90%將由吉爾吉斯公民獲得。
+
+2020年1月，吉爾吉斯一方其中一個主要投資者阿布迪卡德羅夫也告訴德洛瓦（ Delovoy Kyrgyzstan ）：「我們應該把希望寄托在[項目]好的一面，而不是無謂恐慌或相信謠言。」
+
+官員們非常清楚吉爾吉斯坦在經濟上對中國的依賴。中國向吉爾吉斯斯坦和其他中亞國家提供大量廉價消費品，食品、藥品、機械和紡織品。中亞國家與中國的貿易額在五年內 增長了 49%，從2015年的176億美元增長到2019年的260億美元。根據聯合國 COMTRADE數據庫 統計，2020年，吉爾吉斯坦從中國進口29億美元商品，幾乎是同期從俄羅斯進口額的三倍。吉爾吉斯斯坦的外國投資中，中國占絕大部份。根據 經合組織的數據 ，吉爾吉斯斯坦外國直接投資（FDI）幾乎50%來自中國，而整個FDI的80%左右都用於黃金開採業和其他金屬業。
+
+針對建制的支持，朱諾薩利耶夫在一次公眾集會上指責地方行政部門缺乏透明度，「受中央政府的控制，而中央政府是腐敗的。」
+
+對中國來說，中亞國家是「一帶一路 」計劃的關鍵，這地區是通往歐洲的陸路運輸走廊的一部分。北京對暫停建設感到失望，認為這窒礙了吉爾吉斯斯坦融入中國出口中亞和其他地區的計劃。2017年，中國已經在哈薩克斯坦邊境建造了霍爾果斯，一個大型的，雖然 不是最大 的 陸港 。
+
+新浪財經金融網上的一篇博客 文章 反映此等失望之情：
+
+不难看出，由于距离上的优势（东邻中国），吉尔吉斯斯坦近年来在中资的助力下尝到了不少甜头。而此次取消合作的决定，无疑将会令这个中亚国家在中国投资者心中的形象大打折扣.
+
+不難看出，由於距離上的優勢（東鄰中國），吉爾吉斯斯坦近年來在中資的助力下嘗到了不少甜頭。而此次取消合作的決定，無疑將會令這個中亞國家在中國投資者心中的形象大打折扣。
+
+在吉爾吉斯斯坦，政府對該項目的態度似乎很爭紮：一方面，2020年10月，曾被監禁的政治家伽帕羅夫（ Sadyr Japarov ）取得政權后，吉爾吉斯斯坦官員對項目繼續表示支持。 2021年1月成為總統后，伽帕羅夫於6月訪問了阿貝什，也 表明 支持該項目。
+
+然而，伽帕羅夫也明白反對物流中心建設一方，提出了一個關鍵問題。吉爾吉斯斯坦約41%的外債由中國進出口銀行持有，大部分貸款都與中國公司開展的建設項目和道路維修 有關 。他也曾 公開表示 ：
+
+We borrowed money for these projects and we signed contracts by which the management of the facilities would be transferred to the other party in case of non-payment.
+
+為這些項目我們借了錢，簽了合同。根據合同，在不付款的情況下，這些設施的管理權將移交給對方。
+
+本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
+
+> 原文出處：[吉爾吉斯斯坦的反華情緒是否足以阻止「一帶一路」關鍵建設？](https://zht.globalvoices.org/2021/10/07/34368/)｜授權：CC BY 3.0
+
+
+---
+## 尼日利亞中資企業被指廣泛虐待勞工 玷污雙邊關係
+
+*2021-10-06*
+
+一名吹哨人寫道，這企業中的尼日利亞員工被要求稱呼他們的中國雇主為主人或夫人。男性的尼日利亞工人被打，女的被性侵犯。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FBuhari-and-Chinese-Foriegn-Minister-in-Abuja-800x533.jpg&q=75)
+
+總統布哈里（Muhammadu Buhari）與中國外交部長王毅在尼日利亞阿布賈。圖片來源：阿蘇岩[尼日利亞總統]別墅的 Facebook 頁面，2021年1月5日。
+
+然而，這些中國公司經常虐待、剝削和壓榨尼日利亞員工。據尼日利亞議員Ndudi Elumelu描述，這些公司裡的員工面對如「 奴隸般的待遇 」。多年來，有關中國企業 種族主義 、人身 虐待 、性侵犯、 工傷 甚或死亡的指控，經常出現在本地新聞頭條，這些事故的原因多是中國老闆的疏於管理、甚至 縱容 這些行為。然而，相關指控卻甚少受到正視。
+
+全球之聲公民媒體觀察研究計劃 就中國 「一帶一路」 倡議的研究發現，駐尼的中企有兩大類違規行為：因缺乏安全標準導致的工業事故，以及強迫勞動。尼日利亞的中資工廠主和商人虐待和漠視員工健康和及權利的印象，源於眾多記者、證人和各方人士在尼日利亞報紙和社交媒體上分享的各種此類事件的敘述和指控。雖不是每項指控都被證實，但它們一起削弱了中國在尼日利亞作為公平僱主和仁厚夥伴的形象。
+
+德國吉森大學（Justus-Liebig-Universität Gießen）和英國倫敦布魯內爾大學（Brunel University London）的學者George Ofosu和David Sarpong 在回顧有關非洲的中國勞工議題的學術文獻後，於其質性分析裡 指出 ：「中國企業在勞工權益領域的做法足以構成虐待，主要方式是非正規雇傭關係、低報酬和普遍不遵守職業安全規範。」
+
+尼日利亞聯邦政府對中國企業主涉嫌違反該國勞動法和國際勞工公約的行為保持沉默，這說明兩國的關係並不對稱。
+
+Onyinye in an ambulance after the fire incident ( graphic content, viewer discretion advised ).
+
+火災事件發生后，奧尼耶在救護車上（圖片或引致不安 謹慎觀看）。
+
+#justiceforonyi #justiceforonyiand4others The media is our voice since we don't have who will fight for us we are using the media to call on our government to come to our aid we can't be losing our colleague's (AFLAN)to the hands of careless Chinese pic.twitter.com/85xDbsKOoD
+
+— Maurice Monday (@MauriceMonday) July 20, 2021
+
+媒體是我們的聲音，因為沒有人會為我們而戰。我們透過媒體要求政府伸出援手，我們不能把我們同事交與疏忽的中國人
+
+奧尼耶是維胡有限公司 (Wihu Limited) 的翻譯，這家 中國工廠 位於奧貢州Isheri的Lagos-Ibadan高速公路沿線。2021年7月9日，由於中國僱主涉嫌玩忽職守，奧尼耶被燒死。大火還同時奪走了另外三名尼日利亞員工的生命。
+
+Chinese companies in Nigeria care less of their staff, treat workers like animals and don't take safety precautions in the field of work. Their carelessness led to death of 4 innocent Nigerian citizens who worked to make a living. #justiceforonyi #chinesecompaniesaredeathtraps
+
+— David Sweet? (@Davidsw28401109) July 19, 2021
+
+駐尼的中國公司亳不關心其員工，他們如動物般看待工人，在工作時毫無安全措施。他們的疏忽造成4名尼日利亞公民的死亡。
+
+尼日利亞外語翻譯協會（AFLAN）董事會成員阿金塞欣瓦（Sola Akinsehinwa）通過WhatsApp和電子郵件接受了全球之聲的採訪，他指「女工們曾聞到煤氣的味道」，並說她們發現這家中國公司安裝了一條貫穿遇害者宿舍廚房的煤氣管，而捕蠅器上的火花引發了煤氣爆炸。
+
+據一位推特用戶稱，維希工廠既 沒有滅火器 ，也沒有救護車。由於尼日利亞的醫生當時正 進行罷工 ，受害者沒有得到及時醫療照顧。最終奧尼耶和其他三人均告死亡。
+
+奧尼耶是AFLAN的成員，這組織的代表無法與中國工廠管理層接觸，並因事件受到威脅。阿金塞欣瓦對全球之聲說：「據購買滅火器的工人說，這次事件發生后，他們才（維胡公司）去買了滅火器。他們這樣做是想掩蓋事件責任。」
+
+2021年9月10日，全球之聲通過電話聯繫了維胡的一位未提供姓氏的經理馬庫斯（Markus）了解情況。該經理同意通過WhatsApp回答問題，但截至本文發布時還未回復。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FGas-cylinder-in-Wihu-180x400.jpg&q=75)
+
+位於拉各斯的中國維胡公司的大型煤氣罐。圖片由阿金塞欣瓦（Sola Akinsehinwa）提供，並授權使用。
+
+還有另一個類似案例。在2018年2月，尼日利亞的經濟首都拉各斯州政府要求中資宏興鋼鐵有限公司的管理層對導致合同工阿比奧頓（Chris Abiodiun）致殘事件 負責 。2017年10月1日，金屬熔液噴濺到阿比奧頓身上，導致他面部和上肢大面積燒傷，但該公司拒絕為事故造成的傷害，作出充份賠償。
+
+拉各斯州政府、尼日利亞 眾議院 和奧貢州 議會 各方就中資企業的勞務違規行為作出的高調反應，與聯邦政府的沉默形成鮮明對比。究其原因，或許是因為這些層級的政府並沒有參與制訂尼日利亞與中國之間的外交政策。實現外交目標是聯邦政府的專屬權力。
+
+2020年3月，在新冠病毒流行的高峰期，推特用戶 @PslamB在 一系列推文 中宣稱，華富塑料工業有限公司 (Huafu Plastics Industry Company Limited) 公然藐視尼日利亞政府的新冠病毒隔離指令。該推特用戶寫道，華富塑料公司在奧貢州伊巴福的工廠內強行扣留了300多名尼日利亞員工。
+
+They weren’t satisfied, now they are forcing workers to work(either you come to work or get sacked) saying government hasn’t contacted them personally cause they are private organization, these people ain’t even concern about the fact the whole issue originated from them…
+
+— PsalmB??? (@Psalm_B) March 26, 2020
+
+他們並不滿足，現在他們強迫工人工作（要麼回來工作，要麼被炒）說政府沒有接觸他們，因為他們是私人組織。這些人根本不在乎，事實是整個狀況是他們造成的…
+
+據稱，該公司威脅解僱抵制強迫勞動的員工，要求他們住在工廠裡以便工作。公司沒有遵守工廠的新冠病毒防疫規範，危害尼日利亞員工的健康。
+
+2020年4月，尼西南部奧貢廣東自由貿易區伊格貝薩的中資Goodwill陶瓷公司的尼日利亞員工，也經歷了類似的不人道待遇。據網絡媒體《撒哈拉記者》 報道 ，工人「在缺乏食物下，被關在公司14天。」到他們被要求離開時，卻並沒有足夠的補償。
+
+2020年7月，尼日利亞警方在首都阿布賈 逮捕 了一對中國夫婦，據稱他們在新冠病毒封鎖期間將8名尼日利亞家庭僱員鎖在公寓里長達4個月。據尼日利亞《衝鋒報》 報道 ，這對中國夫婦是在鄰居向警方提供線索后被捕的。但他們跟很多類似的案件一樣，沒有被定罪。
+
+一個月後， 在2020年8月，尼東南部阿比亞州的內銀河鋼鐵公司( Inner Galaxy Steel Co) 被 形容為 「中國在尼境內建立的一個現代奴隸營。」一個自稱是目擊證人的推特用戶@Truthfully83發布了一系列推文，並稱此家公司的中國管理人員對尼籍工人有種族歧視行為和性侵犯。「該公司的 每個尼日利亞人 都被要求稱呼中國僱主為主人或夫人」，「 男性尼日利亞工人 被人身襲擊，女性同事則遭受性侵。……中國主人們會炫耀說殺了你也不會有事 。」
+
+此案最後不了了之。@Truthfully83 聲稱 ，此公司或許已經通過談判和「賄賂」得以 「軟着陸」，要麼就是「某些人遵循了來自一些部門的指示，以避免引發中國政府反擊。」內銀河鋼鐵公司的律師 駁斥 了這些指控，認為是對該公司的「虛假的、未經證實的、破壞性的和不可信的」攻擊。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FChinese_shop_Lagos_Island-800x389.jpg&q=75)
+
+尼日利亞拉各斯島的一家中國商店。圖片來源： Kaizen photography via Wikimedia Commons ，2016年3月27日。
+
+尼日利亞《勞動法》和2010年 《僱員補償法》 均規定須保障工資，保證合理補償，並將強迫勞動和任何形式的歧視定為罪行。經法院裁決後，相關違規行為會受到懲罰。
+
+尼日利亞記者巴馬魯（Socrates Mbamalu） 寫道 ，當地法律未能約制在尼日利亞做生意的中國移民，「雖然很多非洲國家均有制訂勞動法，但卻因為執行不力，形同虛設。」故此，中國非洲項目（The China Africa Project) 執行編輯奧蘭多（Eric Olander）對《非洲報道》 說 ：「保護工人權利的最終責任落在聯邦政府和州政府身上，勞工法需要靠他們執行。」
+
+中國企業在該國的勞動法違規行為可能會繼續下去，除了其他因素，他們 賄賂 尼日利亞執法官員的情況很普遍。此外，儘管媒體對這些問題的關注度很高，但尼政府似乎更願意 保持沉默 ，以避免損害中國在該國的利益。
+
+「中國是尼日利亞大型項目的主要融資來源。據估計，目前中方項目的成本共計470億美元，其中許多由中國貸款資助。對於一個如此依賴中國的國家來說，要對北京採取行動是很困難的。」尼日利亞拉各斯大學的政治學家奧修地（Abdul-Gafar Tobi Oshodi） 認為 。
+
+「這也是為什麼儘管中國外交部長王毅告誡中企要 遵守尼日利亞的勞動法 ，卻沒有任何作用。」奧修地說。
+
+瑞爾森大學加拿大移民與融合卓越研究中心（CERC）的研究員歐拉貝（Oreva Olakpe） 直言 ：「中國外交誇大了互利、平等和尊重這些理念……對中國的高度依賴意味着在中尼關係雙邊關係中，尼日利亞一方能採取主動權的空間會受到限制。」他認為，中國公司在尼日利亞的侵權行為將持續存在，直到兩國之間的權力制衡在實際上趨於平衡。
+
+> 原文出處：[尼日利亞中資企業被指廣泛虐待勞工 玷污雙邊關係](https://zht.globalvoices.org/2021/10/06/34356/)｜授權：CC BY 3.0
+
+
+---
+## 從飲食到文化挪用：中國對埃塞俄比亞的文化威脅
+
+*2021-10-06*
+
+公眾對中國飲食習慣和挪用當地傳統文化的關注，反映更深層的中埃關係和碰撞。
+
+!["Donkey Power, Ethiopia" by Rod Waddington is licensed under CC BY-SA 2.0](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FDonkey-Power-Ethiopia.jpg&q=75)
+
+在埃塞俄比亞，驢子只用於運輸，與狗和貓等家畜相似，不用於食用。圖片來源：Rod Waddington，經 CC BY-SA 2.0 授權。
+
+中國和埃塞俄比亞在官方層面建立了穩固的夥伴關係。埃塞俄比亞已經吸引了近 七百家 中國企業，是中國在非洲的 第二大貸款 接收國。埃塞俄比亞經濟增長飛速，採用由中國建造並仿效中國自建的製造業和工業園區，以致一些新聞機構將埃塞俄比亞 稱作 「非洲的中國」。埃塞俄比亞的主要政黨繁榮黨以及之前的埃塞俄比亞人民國防軍，均與中國共產黨保持着密切的關係。埃塞俄比亞也是中國在非洲主要的「 一帶一路 」夥伴。
+
+然而，在埃塞俄比亞的流行文化中，中國往往被視為一個多重的文化威脅。在社交媒體上，很多人表達對華人社區作為異國文化習俗存在的關注，尤其是在飲食習慣層面。另一方面，也有一些人對中國挪用埃塞俄比亞的傳統文化，感到焦慮。舉例說，當他們看到當地商店和市場上出現中國造的廉價埃塞俄比亞工藝品和服飾時，會感到不安。
+
+與其他簽署了中國「一帶一路」倡議的國家一樣，中國移民和商業群體進駐埃塞俄比亞造成了一些摩擦。要確切計算在埃塞俄比亞的華裔居民人數很困難，但一些 估算指 數字至少有6萬。
+
+埃塞俄比亞人往往透過評論華裔居民飲食習慣去表達這種緊張關係。具體說，他們會指責華裔居民違反了埃塞俄比亞的飲食習慣。埃塞俄比亞的飲食主要包括煮熟的蔬菜和扁豆，以及辛辣的肉食和燉菜，然後放在一種以畫眉草籽製成的酸麵餅（稱因傑拉）上食用。食用的肉類只限於羊肉、牛肉和雞肉，而很少有海鮮（除了常見的魚類）。而華裔居民往往被描繪成貪婪的消費者，食用被禁止的動物，如驢肉，和奇珍異獸，甚至是違反習俗和非法的物種，如蛇、昆蟲和老鼠。
+
+埃塞俄比亞的社交媒體批評中國人願意吃驢肉。一些評論指控，中國人正在大量地食用驢肉。一篇文章 稱 ，多達100萬頭驢被非法從埃塞俄比亞農民手中奪走，賣給中國的驢屠宰場，用來生產傳統藥物阿膠。這種由驢皮製成的藥，在中國被用於改善血液循環。該社交媒體帖子表示，如果不停止這大規模的銷售和屠宰，恐怕在10-15年內，驢子將在埃塞俄比亞消失。一些埃塞俄比亞媒體，如私營報紙《埃塞俄比亞記者》，也報道了對驢子消失的擔憂。一篇文章引用了「埃塞俄比亞布魯克」的一項研究 指 ，「中國的阿膠產業正在嚴重危及數百萬貧窮的埃塞俄比亞人的生活和生計」。
+
+在埃塞俄比亞，與狗和貓等家畜類似，驢子只用於運輸而不用於食用。在農村地區，驢子特別受人尊敬，它們用於運輸貨物，亦乘載婦女和年輕女孩的運輸工具。
+
+根據英國非營利組織「驢子避難所」的說法，埃塞俄比亞 近80% 的人口依賴驢生活。埃塞俄比亞的評論員指出，屠宰和出口驢子，不單對埃塞俄比亞的農村發展構成威脅，也挑戰當地道德。例如，有一個 帖子說 ，開放驢屠宰場是違反埃塞俄比亞的神聖和宗教傳統的。諷刺地，這位評論員認為，只要中國人開設自己的養驢場，不搶走埃塞俄比亞人的驢子，也許是可以接受的。
+
+其他與飲食有關的評論也經常恥笑並誇大中國人的飲食習俗。一個臉書帖子 講述 了以下笑話：「如果亞當和夏娃是中國人……我們可能還在天堂。因為中國的亞當和夏娃會吃蛇而不是禁果。」另一個搞笑帖子， 呼籲 埃塞俄比亞政府尋求華人社區來解決蝗蟲危機，但不是通過提供技術，而是請他們把蝗蟲都吃了。
+
+必須承認，這些與飲食有關的評論，把妖魔化和種族化的言論變得模糊。通過飲食話題，埃塞俄比亞的社交媒體評論似乎也在質疑華裔的人文特性，將他們描繪成令人厭惡和遙遠的「他者」。在一個視頻裡，這信息被更直接地表達出來。 視頻中 ，一群著名的埃塞俄比亞演員在一家中餐館嘲笑中國食品。當華裔女服務員為一道火鍋提供不同的食材，包括海鮮時，兩位演員開始嘲笑這些食材，尤其是海鮮。然而這些飲食評論很快就放大成對於華裔的討論。一個演員走進衛生間，發現他朋友仍然坐在桌子旁，他說：「如果你和她結婚，啥事都解決了。把她放到院子里，她找到什麼都能吃下去。」這笑話與關於華裔房客吃老鼠的傳言類似，它把華裔女服務員描繪成邪惡，甚至危險的人。
+
+冠狀病毒疫情下，這些將中國人與異國飲食習慣聯繫起來的做法更帶有新的地緣政治意義。一些在線評論員 指 武漢最初爆發疫情，就是食用違禁的食物，並暗示上帝很生氣，因此懲罰中國人。另一些人則更直接地將全球面對的疫情衝擊，與中國人的飲食選擇 聯繫起來 ：「中國人吃了這些食物……而全世界的人都在洗手。」
+
+在埃塞俄比亞，涉及中國的流行話語，除了華人社區的文化習俗差異外，文化挪用的話題也開始出現。其中一個例子是關於中國生產埃塞俄比亞傳統咖啡壺的討論。埃塞俄比亞對於自己作為世界上最大的咖啡生產國之一，並被稱咖啡發源地，倍感自豪。傳統的咖啡沖泡技術，會使用優雅的細長黑土壺，稱為傑貝納（jebena），一直由埃塞俄比亞工匠手制。但最近中國造傑貝納，卻出現在埃塞俄比亞的市場和陶瓷商店。
+
+公眾對此的 反應不一 ，有的對中國效率表示欽佩，甚至希望埃塞俄比亞的傑貝納生產現代化，有的則擔心一些中國人把傑貝納說成是自己的發明，也有批評中國產品不正宗，如使用白色而不是傳統的黑色。一些網民 聲稱 ，購買中國制傑貝納是對傳統的不尊重，並損害了埃塞俄比亞手工藝人的收入。
+
+中國制埃塞俄比亞傳統服飾是另一個激辯的話題。傳統服裝由精緻的薄棉布製成，通常用於宗教儀式，一般 手工製作 ，價格昂貴。這種情況隨着中國製造的出現而改變，中國造的服裝通常由合成物料製成，價格便宜得多。雖然這些廉價的商品在埃塞俄比亞市場上暢銷，但中國製造卻受到廣泛譴責，一些批評者甚至把矛頭指向消費者本身。臉書上有一個帖子說：「我們不希望那些穿着中國造的傳統服裝的人有節日快樂！！！」
+
+其他批評則 羞辱當地官員 ，這事件發生在阿姆哈拉地區，當地官員因接受了中國製造的埃塞俄比亞傳統服裝，並在阿申達慶典上穿出這些服裝而受譴責。一些評論則 呼籲公眾關注 埃塞俄比亞無法把自己的手工編織業發展成出口商品的問題，結果埃塞俄比亞的傳統服裝設計，都被中國人挪用作謀利商品。
+
+公眾對中國飲食習慣和對埃塞俄比亞傳統文化被挪用的關注，說明了中埃交往中更深層的裂痕。在官方層面，中埃關係似乎在繼續朝向夥伴關係。最近，30萬劑中國製疫苗被 運送到 埃塞俄比亞。儘管中國做出了慷慨的姿態，但在埃塞俄比亞，人們普遍擔心中國日益增長的影響力，並被描繪成異域和危險。此外，當中國經濟力量把埃塞俄比亞文化「現代化」時，它會被視為具有侵略性並不受歡迎。
+
+埃塞俄比亞官員將繼續慶祝中國的貸款、投資和疫苗，但資本的流動可能不會轉化為更深入的文化交流。看來，兩國的經濟交往將繼續與埃塞俄比亞社會中的文化恐懼和微細抵抗共存。
+
+本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
+
+> 原文出處：[從飲食到文化挪用：中國對埃塞俄比亞的文化威脅](https://zht.globalvoices.org/2021/10/06/34353/)｜授權：CC BY 3.0
+
+
+---
+## 巴西駐中國記者的匱乏如何影響兩國的相互印象？
+
+*2021-10-05*
+
+記者尼尼奧和馮清和討論巴西人對中國的看法。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F05%2FNewspaper.png&q=75)
+
+記者們警告，有關中國的論述觀點既「單一」又「奇異化」。圖像出處：Giovana Fleck/Global Voices
+
+記者尼尼奧（Marcelo Ninio）說：「不去中國就沒法了解中國」。他是 唯一 被派駐中國的巴西記者。事實上，也是唯一的南美記者。
+
+「還有一位駐中國古巴記者，整個拉丁美洲只有我們兩個。」
+
+但為什麼駐華記者這麼少？中國是巴西 最大的貿易夥伴 ，而這個國家是如此龐大和多元，向巴西人多報道這個國家的情況，理應合情合理吧？
+
+「你想要簡短答案還是長盡的答案呢？」，尼尼奧在與全球之聲的通話中問道。
+
+簡短的答案完全不出預料：就是錢。他強調，派駐外國記者的成本很高，而許多新聞媒體缺乏資源，這意味着國際新聞總是最先被 削減預算 的部門。
+
+關於這個問題還有更多更複雜的因素。對尼尼奧來說，這包括文化，還有在中國這個對記者諸多 限制 的國家裡工作所面對困難。「我們需要更多關於中國的信息和良好的分析，否則，虛假信息和恐華症會繼續在巴西增長，這將令巴西人沒法了解世界。」他說。
+
+「巴西看到的關於亞洲的信息往往千篇一律；在巴西經常聽到中國人、日本人和韓國人都是一樣的之類的說話。」記者馮清和（費爾南德斯 Talita Fernandes）與全球之聲的訪問中說。
+
+擔任巴西主流報紙《聖保羅報》記者三年多后，馮清和決定搬到北京，學習中文。她說：「在新聞圈子裡，中國的形象也非常刻板；比如媒體會常用『惡龍』的比喻去形容中國。」
+
+《聖保羅頁報》的專欄作家普拉澤斯（Tatiana Prazeres）也 注意到 這些陳詞濫調，她是北京對外經貿大學的高級研究員。普拉澤斯在2021年2月發表專欄說，在巴西存在「對中國有熱情、有立場和有確定的觀點」，但卻缺乏信息和分析。
+
+普拉澤斯的專欄刊登後，馮清和也在Twitter上 貼出 了自己的看法，她認為目前關於中國的報導非常短缺：
+
+4) Daqui e agora vejo como somos ignorantes no Brasil sobre a diversidade que é a China: culturalmente, socialmente, economicamente. A gente vê a China como um bloco monolítico e não foi nada disso que eu vi aqui até agora.
+
+— Talita Fernandes 冯清和 (@talitafernandes) February 19, 2021
+
+From here and now I see how ignorant we are in Brazil about the diversity that is China: culturally, socially, economically. We see China as a monolithic block and that’s not what I’ve seen here so far.
+
+- Talita Fernandes 冯清和 (@talitafernandes) February 19, 2021
+
+此時此刻，我們看到巴西人對中國在文化上、社會或經濟方面的多元性是多麼無知。我們把中國看成是鐵板一塊，而這並不是我在這裡所看到的。
+
+為了不那麼遠離新聞實踐，她決定擔起編輯 《書面通訊》 的工作，這份電子報由志願者協作經營，旨在建立中國和拉美國家之間相互溝通和理解的橋樑。志願者組織，也是一種保護措施，馮清和解釋說：「如果我們有報酬，那我們的報道會屬非法活動，因為自由撰稿人在中國是不存在的。」
+
+馮清和說，她在執行編輯工作時會試圖擺脫巴西媒體的慣常敘述方式。
+
+「新聞機構非常依賴通訊社稿或全球新聞稿，這意味着報道失去了神髓，有時會變得膚淺或無法吸引巴西讀者。或者，即使記者想深入一些，最後他總是跟讀者重複一些既有的論調，這些論調要麼太批判性，要麼太天真。」
+
+尼尼奧說，駐中國的國際記者團體是團結的：「我們都經歷過同樣的困難，我們也創建了一個相互支持的網絡，儘可能地互相幫助。」
+
+對他來說，同行們的報導反映西方民主國家的價值，但缺失一些對巴西人來說核心的想法：「我在這裡面臨的挑戰是如何使報道跳脫出西方和中國這種對抗的關係。有些衝突與巴中的關係，並不相關，反之亦然。」
+
+尼尼奧還說，對他而言，最主要的是分析具體的環境，了解中國人自己的觀點，而不居高臨下地認為他們應該如何如何。
+
+中國人如何看待人權就是一個例子。對巴西人來說，人權的概念通常與言論自由有關，而中國人所談論的人權更多是關於發展：「兩者是相輔相成的，我知道，但我需要為巴西的觀眾去解釋。」
+
+尼尼奧已第二次擔任派駐中國記者。第一次是2013年至2015年，也是為《聖保羅頁報》撰稿。作為一名曾在美國、歐洲和衝突地區報導經驗的國際記者，尼尼奧決定向《巴西環球報》建議開設針對巴西讀者的 專欄 ，重點介紹中國觀點。
+
+「2020年10月，我抵達中國，除了面對新冠疫情，很明顯地，獲取信息的難度更大了。」 尼尼奧說。
+
+他把這種困難歸因於去年中國與特朗普政府日益加劇 的衝突 。尼尼奧解釋說，從政府獲取官方消息來源幾乎不可能，而現在的中國公民也更不願意表達意見。除此之外，語言也是一個障礙，在採訪中他不得不依靠翻譯來幫忙。他說：「這些障礙迫使我們建立起一套機制來應對。」
+
+因為獲得消息來源和官方數據的途徑非常有限，尼尼奧採用研究和現場報導相結合的方式去報導中國。「直到今天，我還聽到巴西人說，中國應該為新冠疫情負責，中國想要控制經濟……巴西需要更多記者去報導中國以對應信息上的空缺。」
+
+在中國，採訪報導的限制不止阻礙巴西記者。馮清和說，在派駐中國的國際媒體中擔任 新聞助理 的中國公民們，才是「無名英雄」。他們擁有在地的知識和消息來源，但被僱用時卻沒有「記者」頭銜，因為中國不允許中國公民在中國境內為外國媒體機構擔任記者，他們自己的報道也不能署名。
+
+即使這樣，也未能阻止彭博新聞社的新聞助理范若伊(Haze Fan)在2020年 被逮捕 。她被指涉嫌危害國家安全，目前仍被拘留，但北京國家安全局並 沒有明確解釋 被捕的原因。
+
+2021年3月，英國廣播公司（BBC）因為報導新疆 維吾爾族 的狀況而受到威脅，決定將他們駐北京記者 調到台北 。在中國的外國記者俱樂部（FCC） 稱 ，自2020年以來，至少有20名外國派中國記者被迫離開中國。
+
+1/Statement on Journalist Departures:
+
+The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s award-winning China correspondent for the last nine years, left mainland China at short notice on March 23rd amid concerns for his safety and that of his family.
+
+— Foreign Correspondents’ Club of China (@fccchina) March 31, 2021
+
+1/有關記者離開的聲明：中國外國記者俱樂部就英國廣播公司駐華記者沙磊 (John Sudworth)的離開表達關注和遺憾。沙磊駐華九年，並屢獲新聞獎，他因自己和家人安全的考慮下，於在三月廿三日傖促離開中國。
+
+專家們認為，這種敵意破壞中國的全球形象。為了填補信息鴻溝，除了《 書面通訊 》外，一些獨立的新聞項目和機構，比如 中參館 、 財新國際 和 對話中國 （或其英文版本 China Dialogue ）等，都在試圖搭建有助中國和西方彼此了解的橋樑。
+
+馮清和說：「要避如在巴西非常流行的『中國病毒』的說法，我們需要更多元的報導和更多競爭。」
+
+本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
+
+> 原文出處：[巴西駐中國記者的匱乏如何影響兩國的相互印象？](https://zht.globalvoices.org/2021/10/05/34347/)｜授權：CC BY 3.0
+
+
+---
+## 原住民譴責中國在秘魯亞馬遜森林開採石油
+
+*2021-10-05*
+
+非政官和原住民組織走在一起，組成聯盟，要求企業和政府問責。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2Fjungle-702425_1280-800x533.jpg&q=75)
+
+秘魯原住民團體和非政府組織使用創新的宣傳手段，以確保當地中國投資及各項決策，不用以環境破壞作為代價。
+
+58號區塊是位於秘魯南部庫斯科省的一個石油和天然氣區域，有近 4萬億 立方英尺的天然氣儲量，過去幾十年以來，它一直是個重要的投資中心，特別是對 中國石油天然氣公司 （CNPC）而言。 58號區塊所在的位置，正好處於亞馬遜雨林的自然保護區以及唐古斯里（Tangoshiari）、基里蓋蒂（Kirigueti）和科奇里（Kochiri）等多個傳統原住民社區之中。
+
+原住民社區和非政府組織要求開採公司在當地的經營更加透明，尊重環境和原住民的權利。
+
+原住民社區權利維護者利納雷斯（Denisse Linares），以非政府組織「權利、環境和自然資源」（西班牙文縮寫為DAR）名義指，58號區塊有關項目的修訂缺乏公民的參與。
+
+因應這種情況，非政府組織和原住民組織 組成 聯盟，要求秘魯政府確保原住民能有 參與諮詢的權利 ，向相關企業問責。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR-800x600.jpeg&q=75)
+
+柲魯亞馬遜森林，靠近58號區塊。照片來自DAR。授權使用。
+
+納雷斯通過WhatsApp告訴「全球之聲」：「事先諮詢是關鍵，要讓社區了解情況，了解工程對他們生活可能帶來的影響。」儘管該地區自然資源豐富，外國投資湧入，但原住民群體權利狀況沒有改善，生活水平亦無提高，據一些 報導指 ，目前23%至26%的原住民仍然生活在貧困之中。
+
+58號區塊的發展中，最主要參與者是中國最大的石油和天然氣公司， 中國石油天然氣集團公司 （CNPC）。這家自稱是世界第三大的巨型石油公司，於2017年獲得了秘魯政府勘探和開採58號區的許可。據稱，截至2023年，這企業的 投資 將高達44億美元。
+
+過去三年，作為其「一帶一路 」計劃的一部分，中國開始在拉丁美洲收購能源作為戰略資產。據 《天然氣情報》指 ，2017年至2019年，「一帶一路」計劃中的能源投資，56%用於石油和天然氣，39%用於可再生能源。目前，中國是世界上 最大 的溫室氣體排放國。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FMap1-455x600.png&q=75)
+
+左起：乾旱森林（3.2%）、安第斯森林（0.2%）和亚马逊的热带森林（53.9%）；58號區塊位處亞馬遜森林。地圖來自秘鲁環境部。
+
+中國承諾在2030年之前 實現 二氧化碳排放到達頂峰，這增加了中國對天然氣的需求，因為天然氣發電比煤炭的溫室氣體排放量 少約50% 。然而，這需求使亞馬遜河區域有限的資源供應變得更緊張。
+
+亞馬遜森林，覆蓋巴西、秘魯和哥倫比亞部分地區，是地球上一半的熱帶雨林面積，其生物多樣性的豐富程度眾所周知。由於森林的地下儲有大量的石油和天然氣，該地區受到前所未有的天然氣開採和密集道路建設的 影響 ，這是亞馬遜森林遭到砍伐的最重要原因之一。然而，保持亞馬遜的森林覆蓋率是減少全球氣候變化的關鍵。
+
+一些研究 指出 ，原住民在環境保護方面發揮着至關重要的作用。據DAR稱，自從20世紀80年代，硯殼石油公司在烏卡亞利地區發現第一批油礦以來，秘魯的碳氫化合物開採業已經影響了他們的生活好幾十年。 現在，秘魯原住民又要面類似的狀況，但這次對自中石油。
+
+根據亞馬遜環境保育組織「亞馬遜前線」的 報告 ：亞馬遜原住民從數千年的觀察中，累積了大量關於森林的知識，包括如何維護本地生態系統的再生。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR-800x600.jpg&q=75)
+
+Photo from DAR activists showing maps of Block 58, used with permission
+
+國際學者也開始參加討論。在2021年的一項研究中，拉蒂根（Kerry Ratigan）博士 指出 ，因這些項目而受害的「往往是貧窮原住民的農村社區，他們承受着環境破壞的後果，卻幾乎沒有經濟收益，而秘魯政府繼續支持開採天然資源。」
+
+此外，在2018年，當地團體組織向聯合國理事會 提交 了「58號區塊案檔」，指控中石油在當地的項目沒有進行諮詢，侵犯了他們的權利。
+
+一年後，中國在聯合國的建議下， 採納 了這些團體的一些要求。例如，中國同意鼓勵其各項工程尊重人權和保護環境。中國也 同意 考慮建立法律框架和其他方法，確保其產業在海外的活動不損害當地的人權。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2Fmarco_duarte-800x600.jpg&q=75)
+
+Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with permission.
+
+然而，據原住民說，相關的工程不斷在推進，他們卻仍未被諮詢。
+
+2020年10月，原住民維權團體寫信給中國駐秘魯大使，要求兩國政府在「 秘中自由貿易協定 」中加入環境章節，「以確認考慮到秘魯複雜的環境和社會現實，需要加強可持續發展和投資治理的框架。」
+
+由於該項目涉及重大利益，中國政府為秘魯非政府組織提供了與政府機構和的政府支持的非政府組織舉行 會談的機會 ，如綠駝鈴、中國民間氣候行動網、重慶可再生能源協會、重慶國際文化交流中心和中國責任制項目的張兢兢等都有參與。2020年，DAR與這些中國組織舉行了在線會談，以幫助中國更好地了解秘魯的政經背景、自然環境和社會法規。
+
+不幸的是，這些交流並沒有轉化為更深的理解，亦沒有滿足當地社區的要求。
+
+儘管中國和秘魯官員做出了承諾，目前還不清楚的是，這些大型項目是否真的能減少環境破壞、改善原住民生活，並讓這些生活在貧困地區的人能受惠於這些巨大投資。
+
+本文是「 公民媒體觀察 」項目就中國「一帶一路」計劃的論述調查的成果。是項調查主要探討各社會和社區對中國主導發展的潛在利益和害處的不同觀點。若希望了解更多關於此項目及其方法，請 點擊 。
+
+> 原文出處：[原住民譴責中國在秘魯亞馬遜森林開採石油](https://zht.globalvoices.org/2021/10/05/34342/)｜授權：CC BY 3.0
+
+
+---
+## 博卡拉：又見禿鷹
+
+*2021-08-23*
+
+儘管南亞的禿鷹數量有所下降，但隨著法規日趨周延、加之以當地社群的努力，在尼泊爾境內，這瀕危的食腐動物似是復育有望。
+
+![Image by Krishna Mani Baral via Nepali Times. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-Vulture-800x450.jpg&q=75)
+
+照片： Krishna Mani Baral ／ 尼泊爾時報 ／ 經許可使用
+
+本文 原由記者 Krishna Mani Baral 發表於 尼泊爾時報 ；全球之聲係依內容共享協議，將其重新編輯、轉載於此。
+
+對於尼泊爾人來說，雨季的洪水通常意味著 死亡與毀滅 ；但對於棲息在尼泊爾西部 博卡拉山谷 的禿鷹來說，它卻不盡然是件壞事──因為隨著洪水，會有更多的動物屍體自喜馬拉雅山上被沖刷而下，為牠們帶來更多的食物。
+
+這些季節性的暴雨來勢洶洶，不僅為尼泊爾中部帶來 水患 ，也常常引發土石流、導致交通癱瘓。因此，對於人類來說，暴雨就是麻煩的預告；但對這些猛禽來說，它卻預示了一場盛宴。
+
+![A dog chases away a flock of Himalayan griffon and White-rumped vultures on the bank of Pokhara’s Fhusre River.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-Vulture-river-800x450.jpg&q=55)
+
+博卡拉，忽歇爾河畔，追逐 高山兀鷲 和 白背兀鷲 的狗兒（ 照片： Krishna Mani Baral ／ 尼泊爾時報 ／ 經許可使用）
+
+博卡拉 山谷鄰近 安納布爾納峰 （海拔逾八千公尺），但本身海拔不高、氣候溫和，故此九種南亞禿鷹全都以此為家。
+
+這裡對禿鷹來說，是理想的覓食之地──山谷的地形，方便牠們乘風而上、盤旋而下，尋找地面上的可食之物。滑翔翼的玩家們也愛仿效禿鷹的翱翔、常常和牠們一起徜徉在 薩朗科 的天空之中；這也讓博卡拉成了深受全球玩家喜愛的 滑翔翼勝地 。
+
+![Vulture and paragliders on one frame in Pokhara’s Sarangkot.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-paragliding-800x450.jpg&q=75)
+
+博卡拉，薩朗科，禿鷹和滑翔翼玩家一同翱翔天際（ 照片： Krishna Mani Baral ／ 尼泊爾時報 ／ 經許可使用）
+
+雖說禿鷹因其食腐的特性而臭名昭著，但牠們卻是尼泊爾生態系統中不可或缺的一環──很多時候，正因為有牠們來吃掉這些死去的動物，人類和其他的動物才能倖免於病。目前尼泊爾山區的 禿鷹數量 尚稱穩定；但在平原或其他南亞地區，牠們的數量卻仍在減少之中。
+
+近來由於食物短缺、棲地減少，禿鷹〔的生存已然受到威脅〕；死於誤觸高壓電的禿鷹，也是越來越多。除此之外，由於人們對於致命毒劑的濫用，吃下被毒殺了的流浪動物而送命的禿鷹，更是不在少數。
+
+今年四月，在 納瓦爾帕拉西 一所大學的校園內，就曾發現過 69 具禿鷹的屍體──裡面包括了（有白背兀鷲、高山兀鷲、禿鷲及細嘴兀鷲等）四種禿鷹，其中兩種還曾被 國際自然保護聯盟 列作 極度瀕危 。
+
+![Image by Krishna Mani Baral via Nepali Times. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-vulture-tree-800x450.jpg&q=75)
+
+照片： Krishna Mani Baral ／ 尼泊爾時報 ／ 經許可使用
+
+初步調查發現，這些禿鷹會〔集體〕死亡，是因為吃下被毒殺了的狗兒──吃掉死去的狗兒，對於禿鷹來說，是很平常的事。這次的事件是自九〇年代、禿鷹常因不明原因死亡而瀕臨絕種以來， 尼泊爾禿鷹保育工作 的最大挫敗。
+
+〔當時的研究表明〕一種被用於家畜、叫做 雙氯芬酸 的止痛劑，正是造成禿鷹神秘死亡的 最大元凶 ──只要 30 毫升，就足以殺死近 800 隻禿鷹。於是，自 2006 年起，尼泊爾和其他南亞國家紛紛 禁止了 〔將這種藥物用於動物醫療〕。
+
+也是從那時起，無論是當地社群或尼泊爾的自然保育團體，都不遺餘力地投入了禿鷹的復育工作，其中便包括了 禿鷹食堂 的設置──這類「食堂」的設置主要是為了提供安全無毒的肉類供禿鷹食用，此外他們也會協助照料獲救的禿鷹雛鳥。
+
+如今卡斯基縣 甘卓村 的禿鷹食堂，每天總有五至六種禿鷹在此出沒。這家設置於 2006 年的禿鷹食堂是由當地社群自行運作，除了為禿鷹準備安全無虞的食物之外，他們也會針對 禿鷹保護區 的概念進行宣導。近年來，從 Nirmal Pokhari 到 Bharat Pokhari ，都可以發現到（本已 極度瀕危的 ）細嘴兀鷲和白背兀鷲在此築巢、哺育幼鳥的跡象。
+
+![Vultures feeding on a carcass of an ox by the Fhusre River.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F07%2FNepal-vulture-river-2-800x450.jpg&q=60)
+
+忽歇爾河畔，正在啄食牛屍的的禿鷹（ 照片： Krishna Mani Baral ／ 尼泊爾時報 ／ 經許可使用）
+
+截至目前為止，喜馬拉雅山南麓的 平原帶 上共設有 超過六處 的禿鷹食堂，分別座落在納瓦爾帕拉西、 魯潘德希 、 當縣 、 凱拉利 、卡斯基與 桑薩里 等地。多虧有他們的努力，尼泊爾境內一度從 160 萬驟降到僅剩兩萬隻的禿鷹，數量已有顯著的增加。 Discover rewards on more glory casino . Glory casino runs daily promos.
+
+> 原文出處：[博卡拉：又見禿鷹](https://zht.globalvoices.org/2021/08/23/34588/)｜授權：CC BY 3.0
+
+
+---
+## 藝界人士以「三指禮」對緬甸反政變抗爭進行聲援
+
+*2021-05-03*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2F3-RTF_Collage-800x580.jpg&q=75)
+
+以「三指為民主」為主意象的拼貼畫；取材自「三指禮」（Raise Three Fingers）網站。
+
+近來有人發起了一個名為「 三指禮 」的活動，成功動員了來自全世界的藝術家，一起來聲援緬甸的反政變抗爭。
+
+今年 2 月 1 日，緬甸軍方發起政變、 奪得政權 ；但人心思變、渴求民主；所以軍方此舉，引發了強烈的反抗。人們紛紛走上街頭、展現反抗的決心；許多漫畫家、詩人及藝界人士，也都參與其中。
+
+抗爭群眾多使用「三指禮」來作為反抗的象徵──這個手勢源自於好萊塢電影《 飢餓遊戲 》，也曾出現在泰國爭取民主的示威運動之中 。
+
+緬甸的「用藝術喚自由」 可以算是這個聲援活動的濫觴──他們 整理出了 來自 6,000 位創作者的海報或其他平面素材，放在網頁上供抗爭群眾自由取用、散布；許多創作者都將「三指」這個象徵反抗的元素，融入到了自己的作品之中。
+
+這也促成了「用藝術喚自由」、藝術家 Latt Thone Chaung 和（英國） 職業漫畫家組織 之間的合作，這才有了「三指禮」聲援活動。
+
+想參與這個活動的藝術家，需要上傳以「三指」為主題的作品，再分享到社群媒體上；這個活動的目的，就是要讓大眾更多地認識到緬甸的民主運動、並予以支持。
+
+Our collective influece will create mass awareness and drive urgently needed support and funding for the democracy movement in Myanmar.
+
+結合大家的力量，我們可以發揮更大的影響、贏得更多的關注，並為緬甸民主運動爭取到必要的支持與資源。
+
+截至 3 月 29 日，這個活動已經 收集到 來自二十三個國家的 954 件作品。
+
+A collective artwork of over 100 painters with the same heartbeat.. I’m very proud to be part of it!
+
+Please feel free to copy & share ❤️ ❤️ ❤️ #collective #CollectiveArtwork #acrylic #painting #art #artist #PeacefulProtestContinues #whatishappeninginMyanmar #militarycoup pic.twitter.com/bM3KrKGYAO
+
+— Emily Htun (@tmyatnoe) February 8, 2021
+
+是超過一百位、情懷相同的畫家，共同成就了這幅作品。能成為其中的一份子，我引以為榮！
+
+❤️ ❤️ ❤️ #collective #CollectiveArtwork #acrylic #painting #art #artist #PeacefulProtestContinues #whatishappeninginMyanmar #militarycoup pic.twitter.com/bM3KrKGYAO
+
+— Emily Htun (@tmyatnoe) February 8, 2021
+
+緬甸藝術家 Nyi Maw 是「三指禮」的 發起人之一 ；他在一篇公開聲明中，向大家解釋了這個符號的象徵意義：
+
+When we see somebody, and we raise three fingers, we know the movement is still alive. There is still hope.
+
+Given the incredible unity of the people, the outpouring of art, and support that’s coming to us without anybody asking, I think we’re already winning this revolution.
+
+當我們相遇、舉起三指，便知道抗爭未息、希望仍在。
+
+看看這驚人的凝聚力、踴躍的投稿量，和人們自發的支持；我覺得，在這場革命中，我們已經贏了。
+
+聲明中，Nyi Maw 還引述了緬甸藝術家 Raven 的一段話，來說明人們為什麼願意投身於這場抗爭：
+
+There are a lot of things that have been robbed from us, for over 60 years. I don’t want to go back there. I don’t want my children to be a victim of that. So I did it for myself, and for the children I haven’t even had yet.
+
+六十多年了，我們被奪去了許多、許多。我不想再回到那樣的處境；更不想要我的小孩同受其害。所以，我做這件事不但是為了我自己，也是為了我將來的下一代。
+
+緬甸藝術家 Nobel Aung 則寫道，為何緬甸人民的反抗運動，需要全世界的力挺：
+
+We need our people to know that the world is with us and to know we are on the right side and to know we are not alone.
+
+我們得讓大家知道，世界與我們同在；知道我們是正義的一方；也知道我們並不孤單。
+
+Incredibly strong & creative campaign on #WhatsHappeningInMyanmar
+
+@Raise3Fingers #ThreeFingers : a campaign hub by artists & creatives in #Myanmar to bring global art community together & highlight unfolding human rights & humanitarian crises.
+
+See/submit: https://t.co/VoRCA7ghfF pic.twitter.com/2V0mtX6bW7
+
+— Pierre Peron (@pierre_peron) March 29, 2021
+
+來自 #WhatsHappeningInMyanmar （緬甸現場），強韌而富創造力的聲援活動
+
+@Raise3Fingers （三指禮） #ThreeFingers （三指）：由 #Myanmar （緬甸）藝術家和創作者所發起的聲援，讓全球藝界人士共聚一堂，一起來關注這場人權與人道的危機，將會如何發展。
+
+觀看／上傳： threefingers.org/archive pic.twitter.com/2V0mtX6bW7
+
+— Pierre Peron (@pierre_peron) March 29, 2021
+
+國際筆會 緬甸分會稍早也曾向全球同行 發出呼籲 ：
+
+We know that the situation must ultimately be solved by the people of Myanmar. But we call on the international community to do what they can to support us in our fight for democracy. As creative professionals from Myanmar, we call on our creative brothers and sisters across the world, and from all artistic communities, to stand up and show solidarity with us in our struggle and support those in need!
+
+我們知道，緬甸的事、還得緬甸人自己來解決。但我們仍要呼籲國際社會，盡其所能提供支持、幫助我們贏得自己的民主。我們這些來自緬甸的創作者，要呼籲全世界同為創作者的兄弟姊妹們、以及所有的藝界人士，站出來聲援我們、以及其他需要幫助的人！
+
+in response to @Raise3Fingers call. I intended to post yesterday but was stunned into silence. How could you shoot children and set people on fire? Inhuman!
+
+It's hard not to lose hope. But if you do, they win.
+
+#MilkTeaAlliance #WhatsHappeningInMyanmar pic.twitter.com/tn3Oq9a9od
+
+— Tams Lu (@tamyumkung) March 28, 2021
+
+回應 @Raise3Fingers （三指禮）的號召：我昨天原本要發文的，但是被震驚到說不出話來。怎麼能夠對小孩開槍、放火燒人？簡直是毫無人性！
+
+要保持希望，真是太難了；但如果你失去希望，他們就贏了。
+
+#MilkTeaAlliance （奶茶聯盟） #WhatsHappeningInMyanmar （緬甸現場） pic.twitter.com/tn3Oq9a9od
+
+— Tams Lu (@tamyumkung) March 28, 2021
+
+在緬甸，確實有很多的藝術家都甘願冒著生命危險、挺身與軍方相抗；除了以創作分享來展現反抗意志，許多人更是不惜走上街頭、投身群眾。而像「三指禮」這樣的聲援活動，則是持續提醒著人們：不要忘記緬甸人民對於民主的追求，也不要忘記他們需要全世界來做他們堅定的後盾。
+
+> 原文出處：[藝界人士以「三指禮」對緬甸反政變抗爭進行聲援](https://zht.globalvoices.org/2021/05/03/34332/)｜授權：CC BY 3.0
+
+
+---
+## 白俄羅斯政府：劍指部落客、記者、文創工作者
+
+*2021-03-24*
+
+隨著白俄羅斯言論自由的空間不斷縮小，許多記者和藝術工作者都因為報導了示威活動，正在候審之中。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2Fbarysevic_andreeva_chulcova-800x401.jpg&q=75)
+
+遭到政府施壓的白俄羅斯記者（由左至右：Katsiaryna Andreyeva、Darya Chultsova 以及 Katsiaryna Barysevich）／ 照片來源 ： 春天人權中心
+
+白俄羅斯當局持續對 2020 年涉及反對 盧卡申柯 總統長期執政的示威者進行打壓；而如今，他們將矛頭對準了部落客、記者以及文創工作者。
+
+自去年八月以來， 已有上千名示威者遭到逮補 。他們多數以「破壞公共秩序」被 處以罰鍰、甚至獲罪入獄 ，但當中仍以在網路發布相關貼文、進行示威報導的人所受到的懲罰 最為嚴厲 。
+
+去年八月，盧卡申柯試圖在大選中爭取連任、鞏固他的第六個任期，民怨由此引爆、一發不可收拾。大眾普遍認為，贏得這次大選的是反對派候選人 季哈諾夫斯卡婭 ；她雖已流亡海外，仍 堅持 盧卡申柯應該辭職下台、重辦選舉。但盧卡申柯本人不為所動，只端出了 憲法改革 及一眾折衷措施。
+
+與此同時，政府持續對街頭的示威活動進行鎮壓；民憤的展現、都成了入罪的理由。根據自由歐洲電台的 報導 ，有多個 Telegram 頻道 都在二月 18 日流出了一份文件， 據稱是政府意圖擴張解釋「極端主義」之法律定義的草案。
+
+草案中提議，當局應對被認為是「極端份子」的個人或組織進行列管；一旦進入黑名單，便可能面臨失業、未經許可不得進行大筆交易，或者不得從事醫療、教育、出版等等處分。
+
+二月 5 日，白俄羅斯部落客 Pavel Spirin 因為兩支批評盧卡申柯政權的影片── 一支報導了白俄羅斯的毒品販運狀況，另一支則探討了去年八月的示威活動、並就警察在活動期間對群眾使用暴力做出評論──被明斯克的法庭判處了四年半的刑期。
+
+承辦此案的檢察官（依據白俄羅斯共和國刑法第一編、第 130 條）以「蓄意煽動種族、國家或其他形式的仇恨」對這位 36 歲的部落客 求處相關刑責 。
+
+自去年九月起算，Spirin 在受審前已被羈押逾五月之久，期間禁止家屬探視、本人還宣稱遭受到「極大的侮辱」。在二月 5 日的法庭上，Spirin 抗辯 道，他的影片「再怎麼嚴厲，也不過是批評而已」：
+
+Например, газета администрации Александра Лукашенко тиражом 300 тысяч экземпляров критикует гораздо более жестко, чем я, призывая отбирать детей у протестующих, сравнивая их с фашистами. И никто не обвиняет этих журналистов и редакторов в разжигании ненависти, это просто резкая критика.
+
+For instance, the [state-owned–ed.] newspaper of Alyaksandr Lukashenka's administration publishes 300,000 copies and criticizes much more harshly then I do, by calling for taking children away from protesters and comparing them to fascists. And no one is accusing these journalists and editors of inciting hatred, it's just harsh criticism.
+
+就拿盧卡申柯政府發行量達三十萬的〔國有〕報紙來說，他們的批評力道比起我是有過之而無不及── 一下說該把 示威人士的孩子從他們身邊帶走、一下又把這些人比作法西斯主義者 ──但就沒有人說這些記者、編輯是在煽動仇恨 ，他們只不過是提出了嚴厲的批評而已。
+
+二月 18 日，Daria Chultsova 和 Katsiaryna Andreyeva 在明斯克被法庭判處至流放地服刑兩年。兩位記者都來自獨立電視台 Belsat，他們是在去年十一月 15 日、直播報導當局對於示威群眾的 暴力驅散 時遭到逮補；並以白俄羅斯共和國刑法第一編、第 342 條，被 控以 「組織／參與嚴重擾亂公共秩序之行動」的罪名。
+
+同為記者的 Hanna Liubakova 推文 道，她預期新聞從業人員將會受到更嚴重的打壓。
+
+#Belarus Brilliant professionals and talented journalists Daria Chultsova and Kaciaryna Andreeva have been sentenced to 2 years of imprisonment. In November,they were detained for live streaming from a rally in #Minsk . If no response from the West follows, there will be more pic.twitter.com/dFtH4ugAYt
+
+— Hanna Liubakova (@HannaLiubakova) February 18, 2021
+
+#Belarus （白俄羅斯）才華橫溢的兩位專業記者 Daria Chultsova 和 Kaciaryna Andreeva 被判處兩年監禁。〔去年〕十一月，她們因為在 #Minsk （明斯克）的一場集會中進行直播報導而被逮補。如果西方世界對此保持沉默，只怕這樣的事情還要層出不窮。
+
+無國界記者 柏林辦事處的負責人 Christian Mihr 將這項判決 稱之為 「駭人聽聞」；他告訴德國之聲，此一判決預示了（對於新聞自由的）「壓制正在愈演愈烈」：
+
+В прошедшие недели и месяцы с начала протестов после президентских выборов в августе мы наблюдали многочисленные аресты журналистов, однако во всех случаях речь шла о кратковременном заключении под стражу, например, на 14 дней. Сегодня же, впервые с момента августовских выборов, речь идет о приговоре, срок которого исчисляется годами.
+
+During the weeks and months since the start of the protests after the August presidential elections we saw multiple journalists arrested, but in all cases these were short-term detentions of up to 14 days, for instance. But today for the first time since August, we're talking about a sentence whose length is measured in years.
+
+在針對八月大選的示威活動爆發後幾週、乃至於幾個月內，我們看到許多記者被逮補，但他們的下場至多是短期拘留、還沒有被關押超過 14天的。但今天，是八月以來第一次，有記者被判處超過一年的刑期。
+
+日前，以監督新聞自由為宗旨的 白俄羅斯記者協會 就有 報導 指出，共有十名媒體工作者因為盡忠職守，或在押候審、或正在服刑── 獨立新聞網站 Tut.by 的記者 Katsiaryna Barysevich 就是其中之一。Barysevich 的案子已於二月 19 日 開審 ，目前仍在審理之中；她和涉及此案的 Artyom Sorokin 醫生都（依白俄羅斯共和國刑法第三編、第 178 條）被控以「揭露醫療祕密」，可能面臨三年監禁。
+
+根據檢方的說法，Sorokin 曾在示威活動期間，為名喚 Raman Bandarenka 的示威者提供醫療協助；該示威者稍後被捕，並 於拘留期間死亡 。執法當局宣稱他那時是喝醉了；但 Barysevich 卻在 報導 中 秀出 （據稱是由 Sorokin 所提供）的醫療紀錄，顯示在他死亡之時，血液中並 沒有發現到酒精殘留 。因此，有人權工作者 懷疑 ，Bandarenka 是遭鎮暴警察毆打致死。
+
+國際特赦組織一份新近的 簡報 顯示，除了記者和網紅，曾經聲援示威的藝術工作者及各類創作者，對於來自當局的壓力也是越發有感。
+
+有些人和 Yanka Kupala 國家劇院 前總監 Pavel Latushka 一樣，遭到片面解約；有些人的處境則更為糟糕──來自 Mahilyov 的民謠歌手暨舞者 Vola Semchanka 就 告訴 國際特赦組織，自去年十月起，她已多次因參加「未經許可的」集會遭到逮補、罰鍰，在工作上也受到各種刁難。第一次被捕時，Semchanka 正騎著腳踏車，隨後被拘留了七日；而她第二次被捕，則是因為參與和平示威、在路邊唱起一首白俄羅斯民謠，於是以「唱歌抗議」的罪名、被拘留了三日。
+
+Semchaka 告訴國際特赦組織：「第一次被捕之後，我不敢回家，只好四處到朋友家借宿。現在，我已經習慣了這種朝不保夕的生活。我們每一個人、隨時都可能遭到政府迫害、成為下一個犧牲者。」
+
+國際特赦組織的白俄羅斯資深專員 Aisha Jung 表示 ，白俄羅斯當局「為了剷除異己、打壓言論自由，不惜毀掉最富創意的文化工作者、扼殺生氣勃勃的白俄羅斯文化」。
+
+儘管白俄羅斯政府持續施壓，許多記者、藝術／音樂工作者和網紅都面臨到罰鍰、拘留、甚至放逐的處分，他們仍然不改對於示威活動及反對運動的支持、持續挑戰盧卡申柯的統治。
+
+想要深入了解白俄羅斯示威活動的來龍去脈，請看我們的相關 特別報導 。
+
+本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
+
+> 原文出處：[白俄羅斯政府：劍指部落客、記者、文創工作者](https://zht.globalvoices.org/2021/03/24/34256/)｜授權：CC BY 3.0
+
+
+---
+## 中國下架著名盜版網站：只因侵權，抑或另有意圖？
+
+*2021-03-06*
+
+網友臆測本次關站事件與習近平抵制「西方文化價值」的意識形態戰有關
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F02%2Frr-screen-800x381.jpg&q=75)
+
+人人影視網站截圖（yyets.com）。
+
+中國著名字幕組「人人影視」提供群眾外包字幕與免費串流服務，供8億會員觀看外國影劇。2021年2月3日，上海公安局 突襲 「人人影視」辦公室，共計14人遭逮捕。
+
+公安局將該網站稱作「盜版集團」，聲稱該集團從廣告及訂閱費中獲利將近1,600萬人民幣（約250萬美金）。
+
+即便「人人影視」侵犯國外作品版權是不爭的事實，部份中國網友仍不斷臆測本次關站事件是否與國家領導人習近平抵制「西方文化價值」（Western values）的意識形態戰有關。
+
+「人人影視」自2004年開始營運， 喜愛美國影劇的中國粉絲在此建立線上社群，會員可 自行將盜版影片添加字幕並互相分享。
+
+2006年，網站對外公開，供社會大眾上傳或下載字幕與影片。2010年，人民日報 表揚 「人人影視」字幕組在網路世代中扮演知識傳播者的角色。三年後，也就是2014年，領導人習近平的領導地位正式確立，網站跟著被迫關閉。
+
+2016年，「人人影視」捲土重來，不過這次只開放給註冊使用者，近幾年更接著推出直播串流應用程式。
+
+2020年1月，上海公安局開始調查「人人影視」是否有「違反使用者權利」之嫌，管理員不得不全面暫停網站營運，並在主頁 公告 要進行全面檢查，確保所有內容均符合當局規範。經過三個月的審查，網站重新對外開放。
+
+2021年1月，「人人影視」的管理員再度審查了網站內容，但這次卻沒逃過警方追查。
+
+由於本次上海公安局的取締行動與中國的國家版權局、公安部、全國「掃黃打非」工作小組辦公室合作，令網友特別關注此次「關站事件」。
+
+許多網友在社群媒體上為了捍衛「人人影視」而跳出來發聲。有些人指出，所謂平台利潤根本不足以維持網站伺服器的運作，也無法負擔翻譯員的微薄報酬（一部影片的價格約為400人民幣）。另外，有些人民會為了繞過「防火長城」瀏覽外部網站，而選擇使用虛擬私人網路（Virtual Private Network, VPN），因此也有人擔心少了「人人影視」，負擔不起VPN的民眾便會無法觀看外國影劇，更不用提自2019年起，已有數名網友因透過VPN瀏覽外國網站而 受懲處 。
+
+中國只有少數合法管道可觀看外國的影視娛樂節目，因此「人人影視」並不是唯一的盜版網站。外國影劇輸入中國前，必須先通過審查機關的許可，才得以正式播映。除了政治敏感內容容易被禁止外，性愛或暴力場景也常在正式播出前被刪減。
+
+一篇標題為「 悼人人字幕組：我們不以盜版為榮，但以看不到正版為恥 」的網路文章將中國網友的不滿情緒表露無遺，在微信和微博聲名大噪，而後雙平台均將之下架刪除。
+
+原文作者楊時暘在文章中解釋了數百萬「人人影視」使用者是這麼看待該平台的：
+
+在美剧迷心中，人人字幕组是个神一般的存在，是符号、是偶像、是icon，某种程度上说，这家字幕组是一代美剧迷的启蒙，是他们让美剧真正进入了一代年轻人的生活，且从此变得不可分割，即便后来各种字幕组遍地开花，分工愈细，风格各异，但人人依旧以其快速优质的翻译被奉若神明。 所以，它每一次“遇难”都会在剧迷群体里引发巨大震动。
+
+在美劇迷心中，人人字幕組是個神一般的存在，是符號、是偶像、是icon，某種程度上說，這家字幕組是一代美劇迷的啟蒙，是他們讓美劇真正進入了一代年輕人的生活，且從此變得不可分割，即便後來各種字幕組遍地開花，分工愈細，風格各異，但人人依舊以其快速優質的翻譯被奉若神明。 所以，它每一次「遇難」都會在劇迷群體裡引發巨大震動。
+
+雖然楊時暘在文中承認盜版侵權本身就不對，但同時也解釋中國網友是被環境所逼，不得不觀看盜版：
+
+明确地讲，盗版是错误的，为创作者和出品方付费天经地义，因为影视也是一种商品，但我们这里的问题在于这付费的正途不通。 如果说二十年前，中国的消费者还尚且没有足够的版权意识，那么现在，看看那些国内网站付费会员制的情况就会明白，无论意识层面还是消费能力层面，我们都已经没有问题，我们愿意给那些优质的娱乐内容付费，但我们举着钱无处可付。 谁能告诉我，我想看HBO、Netflix、Showtime、Hulu、amazon、AMC 、Apple+等等一系列最大众的流媒体内容，我该怎么办？墙伫立在我们面前，它巍峨坚固得让人绝望，但人类寻求精神满足的欲望与寻求肉身满足的欲望一样强烈且不可抵挡，所以，饥饿的人只能另寻门路，那些歪门邪道都是被逼无奈的选择。
+
+明確地講，盜版是錯誤的，為創作者和出品方付費天經地義，因為影視也是一種商品，但我們這裡的問題在於這付費的正途不通。 如果說二十年前，中國的消費者還尚且沒有足夠的版權意識，那麼現在，看看那些國內網站付費會員制的情況就會明白，無論意識層面還是消費能力層面，我們都已經沒有問題，我們願意給那些優質的娛樂內容付費，但我們舉著錢無處可付。 誰能告訴我，我想看HBO、Netflix、Showtime、Hulu、amazon、AMC 、Apple+等等一系列最大眾的串流媒體內容，我該怎麼辦？牆佇立在我們面前，它巍峨堅固得讓人絕望，但人類尋求精神滿足的欲望與尋求肉身滿足的慾望一樣強烈且不可抵擋，所以，饑餓的人只能另尋門路，那些歪門邪道都是被逼無奈的選擇。
+
+本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
+
+> 原文出處：[中國下架著名盜版網站：只因侵權，抑或另有意圖？](https://zht.globalvoices.org/2021/03/06/34382/)｜授權：CC BY 3.0
+
+
+---
+## 泰國數位藝術家筆下的常民處境與民主追求
+
+*2021-02-10*
+
+現在該是我們起來反抗，為自己、也為以後的世代，爭取一個光明未來的時候了。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F01%2FBangkokian-800x450.jpg&q=75)
+
+在〈曼谷人日常 01〉這幅畫作中，可以看到有位年輕人匆匆比出《 飢餓遊戲 》中的「三指禮」──追求民主改革的泰國年輕人，經常在相關示威活動中使用這個手勢（pssyppl 的數位作品，經許可使用）
+
+2020 年，在泰國年輕人發起 示威 、尋求民主改革的時候，許多藝術家都表達了支持之意──Pssyppl 便是其中的一位。（當地的）BK 雜誌 將他描述為 「新銳藝術家及設計師，長於數位創作；其畫風黑暗、反映現實，並常帶諷刺。」
+
+在那篇專文中，BK 雜誌為讀者介紹了包括 Pssyppl 在內的幾位（抗爭藝術）創作者；而 Pssyppl 本人的藝術願景，正符合雜誌對他的描述：
+
+My digital artwork focuses on events that are happening around me—events that leave me with a certain feeling inside my head, and then that feeling is molded and visualized in a sarcastic way through digital paintings. The reason I did these pieces is because of anger—anger that I cannot say anything or do anything to resist this corrupt system [that rules Thailand]. Art is my only way to express this smoldering emotion inside my mind.
+
+我的數位作品呢，多半都是從身邊的事情來取材；這些事情讓我心裡有些感觸，那我就透過創作、用一個諷刺的手法，把心裡的感受用具象的方式表現出來。我創作，是因為我憤怒──對於泰國現在這個腐敗的政權，什麼也說不得、什麼也做不得的那種憤怒。我心裡那個怒火實在是難以壓抑，就只好透過藝術來表達了。
+
+從 Pssyppl 在 Instagram 上所發布的數位作品，不難看出他創作的原動力確實有很大一部分是源於「憤怒」。像以下的這幅作品，就描繪了泰國人是如何挺身而出，反抗政府動輒利用刑法 112 條（即 lèse-majesté ， 冒犯君主罪 ）進行逮捕，壓制民眾批評王室的聲音。
+
+A post shared by Pssyppl (@pssyppl)
+
+新聞網站 New Naratif 曾經 特別介紹過 這幅作品，同時附上了 Pssyppl 的創作理念作為說明：
+
+We the people have been oppressed, manipulated and controlled by higher powers for as long as I remember. Now that their ivory tower has started to tremble, it’s time for us to rise up for a better future not just for ourselves, but also for the generations to come.
+
+在我的記憶裡，我們泰國人一直都是活在當權者的壓迫、擺布和控制之下。現在他們的象牙塔已經不比從前牢靠，應該是我們起來反抗，為自己、也為以後的世代，爭取一個光明未來的時候了。
+
+在另一幅作品中，他批評的對象則是軍方──泰國軍方曾在 2014 年發動 政變 ；即便在 2019 年的大選過後，主導「民選」政府的，也依舊是軍方勢力。
+
+A post shared by Pssyppl (@pssyppl)
+
+I symbolised this rotten system of Thailand into the character of a general. The system that barks order at you and you will follow. The system that tells you from the other side of the poster that you already have a good life, don’t ask questions, don’t try to change the way things are. The system that hides all those bodies of the people that try to fight for their life, distorting history and turns people against each other. In the end, this is just a poster. You either choose to believe in the ‘system’ that is trying to control you through the artwork, or together, we can fight the system and tear it down to the ground.
+
+在這張海報裡頭，我用了一個「將軍」的形象，來象徵泰國這個腐敗的體制──它會對你呼來喝去，你就只能乖乖遵命；它會宣傳歲月靜好，不須質疑、無需改變；它會藏起屍體，假裝從沒有人為求生存、放手一搏；它會歪曲歷史、挑撥離間，讓人反目成仇、針鋒相對。到頭來，這也不過是張海報。你要不選擇去相信這個老想控制你的「體制」；要不，我們可以一起對抗這個體制，把「這張海報」給徹底地撕下來。
+
+A post shared by Pssyppl (@pssyppl)
+
+我透過 推特 採訪了 Pssyppl，談到藝術在泰國民主示威運動中所扮演的角色：
+
+In my opinion, in the country where people cannot speak out the fact and spread out the truth, art, music, performance and any other form of expression other than words are quite important. They are the alternative ways for people to express their feelings, to make people listen.
+
+在我看來呢，在這個大家都沒有辦法說出事實、傳遞真相的國家，不管是藝術、音樂、表演，還是言語之外任何的表達形式，都非常地重要。因為人們只能透過這樣的方式，來傳達自己的感受、希望有人會聽見。
+
+A post shared by Pssyppl (@pssyppl)
+
+（靈感來自德拉克洛瓦的畫作〈 自由領導人民 〉）
+
+我也問了他，對於 2021 年這場民運的前景有何看法：
+
+We have come a long way since the coup seven years ago. The fight is going to be long and it might last longer than 2021 in my opinion. I can’t really tell what the future would hold, but changes are coming and the glimpse of hope is starting to surface. Now that there’s covid-19 around, we have more responsibility than before. It is going to be a slow process but I believe that we surely are progressing.
+
+從七年前的政變到現在，我們已經走了很長的一段路。我認為，抗爭會持續很長一段時間，也許要持續到 2021 年以後。我也說不準將來到底會怎樣，但改變就要到來、希望就在眼前了。現在到處都是疫情，我們的責任也比以往要來得更重。這會是一個緩慢的過程，但我相信，我們已經有了一定的進展。
+
+A post shared by Pssyppl (@pssyppl)
+
+To me, it’s of utmost importance that you never doubt yourself. There’s gonna be the work you hate, you are gonna feel tired and confused whether you’ve chosen the right part. But if it’s what you love, never stop do art. If you fail, try and fail again until you fall in love with your failure.
+
+對我來說，最最重要的是：永遠不要懷疑自己。一定會有些作品讓你不怎麼滿意，你會倦怠、搞不清楚自己是不是做錯了什麼。但如果你是真心喜歡，就絕對不要停止創作。如果搞砸了，那就捲土重來、屢敗屢戰，在你也能愛上這些挫折以前、都不要放棄。
+
+A post shared by Pssyppl (@pssyppl)
+
+> 原文出處：[泰國數位藝術家筆下的常民處境與民主追求](https://zht.globalvoices.org/2021/02/10/34214/)｜授權：CC BY 3.0
+
+
+---
+## 孟加拉獨立影人鏡頭下的疫情
+
+*2020-12-30*
+
+全球之聲訪問了孟加拉電影公司Tong-Ghor Talkies共同創辦人Zuairijah Mou，該公司於2020年11月釋出了一系列以Covid-19疫情為脈絡的短片。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbn.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F11%2Fisolation-dairy-1-1.jpg&q=75)
+
+Tong Isolation Diary系列短片捕捉了疫情期間人們的生活。圖片截圖自 Tong-Ghor Talkies 網站。
+
+對於孟加拉的電影人來說，情況相當艱困。COVID-19帶來的相關禁令 擾亂了 整個電影製造產業，雖然孟加拉的影院在關閉7個月之後於2020年10月 重開 ，然而因為疫情仍舊延燒，影廳裡門可羅雀。
+
+許多電影人被關在家中，開始創作如何於適應疫情新生活的 電影 。
+
+製片公司 Tong-Ghor Talkies 所製作的 Tong Isolation Diary 就是其一。這是由9支短片集合而成的影片，描繪COVID-19疫情期間不同角色及他們的生活。
+
+Tong-Ghors 是孟加拉各城鎮街頭巷尾都有的小茶鋪，一般老百姓以及創意人都會聚在那裡和朋友聚會、討論最新時事，或是單純放鬆。
+
+全球之聲與Tong-Ghor Talkies共同創辦人 Zuairijah Mou 對談了關於Tong Isolation Diary這部系列短片以及孟加拉獨立影人在這段期間所面臨的種種挑戰。
+
+全球之聲(GV)：你可以談談Tong Isolation Diary這系列短片的靈感來源為何嗎？
+
+Zuairijah Mou (ZM): 自從疫情剛發生不久，Tong-Ghor團隊就有想要透過電影來捕捉受COVID-19影響人們的生活。所以我們選擇了孤立日記這個詞彙，開始進行這一系列的計畫。在2020年4月，我們釋出了這系列的第一支影片。接下來我們開始一支支釋出該系列中的其他影片。到目前為止，我們Tong Isolation Diary系列共發佈了來自孟加拉以及印度西孟加拉邦地區的9支影片。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbn.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F11%2F%E0%A6%AE%E0%A6%89.jpg&q=75)
+
+圖為Tong Ghor Talkies 共同創辦人、導演暨製片人Zuairijah Mou。圖片由Nishita Hossain Zenin拍攝，經授權使用。
+
+GV：其中一支由你們團隊製作的影片叫作Landscape of Soul(暫譯：靈魂風景)，在這支影片當中主角在孤絕中獨舞。你們想表達的意思為何？
+
+ZM： 在這系列當中，我們自己的團隊製作2支影片。Landscape of Soul(暫譯：靈魂風景)以及On the Porch of the Unwell Earth(暫譯：在染病地球的門廊上)。第二支影片由Tong-Ghor Talkies的創始成員、導演暨製作人Mitul Ahmed所完成。
+
+Landscape of Soul(暫譯：靈魂風景)基本上是一支舞蹈電影(這個類別在國際影展及網站上很常出現，但我們在孟加拉並沒有太多這樣的作品。)
+
+這部電影在國際舞蹈日釋出。我們想要透過音樂和舞蹈描繪一個獨特人物的心理狀態，特別是在疫情期間。至少，我想要看看這個創意是否能在觀者的心中激起一些回響。
+
+GV：你們同時強調了孟加拉以及印度製作的電影。這樣做是否有想要突出整個世界超越國界限制全都受到疫情影響這樣的意圖？
+
+ZM：我們之前就在我們的YouTube頻道及網站上發佈過來自不同國家的短片。在2020年1月，我們做了一次 線上影展 ，播出來自伊朗、阿富汗、塔吉克、土耳其、英國、摩洛哥、義大利、斯里蘭卡、埃及以及其他國家、城市及地區的短片。我們在2020年3月為了慶祝國際婦女節，播放了 4支國際短片 。
+
+而在Tong Isolation Diary系列當中，我們主要著重在孟加拉語電影上。我們想要看看來自孟加拉以及印度 西孟加拉邦 的電影人想要如何呈現COVID-19是如何影響人們的生活。
+
+Asma Beethe 和 Debashish Majumder 這兩名孟加拉製作人也在Tong Isolation Diary系列中釋出了他們的第一部電影，這也是我們引以為傲的成就。
+
+GV：你們為何選擇YouTube做為線上播出的平台呢？雖然這樣提供了跨越地理界線觸及更多觀眾的機會，然而這些影片的觀賞次數並不多。你認為這背後的原因為何？
+
+ZM：我們在 YouTube 以及 我們的網站 上同時進行這些短片的線上播放。這樣做的其中一個目標當然是要觸及更多範圍的觀眾。然而，於此同時，我們知道獨立短片的觀眾是有限的，特別是我們在製作的這類影片更是如此。我們已播放過來自不同國家不同類型的影片，包括那些在國際頂尖影展中播放過的片。我們著重在各種不同類型的非紀事電影上，然而，看起來全球各地對這類影片感興趣的人並沒有很多。有另一件要注意的事是：雖然Tong-Ghor Talkies從2017年就開始製作影片，我們是在2020年1月才開始發行影片。截至目前為止我們從觀眾那裡得到的回響一直是我們的靈感來源。
+
+GV：你認為孟加拉獨立電影人當下面對的挑戰為何？
+
+ZM：我認為要說挑戰的話，著重在個人層面比起專注於整體產業來說要公平的多。一個好故事或想法/題材的呈現方式為何？拍攝的風格要如何選擇？這些都是每個電影人獨有的課題。我想我們需要更深入的檢視我們需要報導些什麼，又想要如何描繪這些內容，這些是非常重要的。另外，資金問題一直在那；這也仍舊是一大挑戰。關於這點我也不用說些甚麼。
+
+![COVID-19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75)
+
+This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
+
+> 原文出處：[孟加拉獨立影人鏡頭下的疫情](https://zht.globalvoices.org/2020/12/30/34161/)｜授權：CC BY 3.0
+
+
+---
+## 奈及利亞總統蔑視青年發起的#EndSARS運動
+
+*2020-11-24*
+
+布哈里總統強調國家權力勝於青年的人權要求。「對他而言，在萊基喪命的青年根本無足輕重。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F10%2FProtesters_at_the_endSARS_protest_in_Lagos_Nigeria_88-800x532.jpg&q=75)
+
+奈及利亞拉哥斯（Lagos）的#EndSARS示威運動。圖片取自 Wikimedia Commons (CC BY-SA 4.0) ，由 Kaizenify 攝於2020年10月13日。
+
+2020年10月22日，奈及利亞總統穆罕默杜．布哈里（Muhammadu Buhari）向全國人民發表致詞，卻對當時在拉哥斯州（Lagos）萊基（Lekki）的#EndSARS示威運動中，至少有12位抗議者喪生一事避而不談。
+
+西非時間10月20日晚上7點，奈及利亞保安部隊在拉哥斯州的「萊基快速道路收費站」（Lekki Toll Gate）向手無寸鐵的青年示威者 開火 。
+
+奈國青年自10月9日起在全國進行和平示威，反對警方「特別反搶劫行動隊」（Special Anti-Robbery Squad, SARS）的暴力行為。［編按：SARS為該國負責處理強盜、槍案、綁架案等的警察特種部隊，因被控腐敗、侵害人權等不當言行而備受爭議。］
+
+布哈里總統強調，比起國民要求人權、反對警察暴力，國家權力的重要性更高一層。
+
+他在致詞中 警告 ，當時迅速解散SARS的行為不該「被誤認為懦弱的象徵」，並告誡示威者應「拒絕跟隨危險份子製造混亂」，不遵守此警惕「相當於損害國家及社會治安，不論在任何情況下都不可容忍」。
+
+他也指控 國際社會 未尋求官方說法便「急於批評、草率提出聲明」。
+
+聯合國、 美國 、 歐盟 、 英國 、 澳洲 、 加拿大 、 瑞典 均譴責奈國政府對未持武器的示威者不當使用武力。美國前總統 柯林頓 （Bill Clinton）、前副總統 拜登 （Joe Biden）、前國務卿 希拉蕊 （Hillary Clinton）、 黑人國會議員連線 （US Congressional Black Caucus）也紛紛對萊基事件表達強烈不滿。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F10%2F800px-Muhammadu_Buhari_President_of_the_Federal_Republic_of_Nigeria_cropped3-450x600.jpg&q=75)
+
+奈及利亞聯邦共和國總統布哈里（Muhammadu Buhari） 。圖片取自 Wikimedia Commons 提供（ CC BY-SA 4.0 ），由 Bayo Omoboriowo 攝於2015年5月29日。
+
+人民原先期望這場致詞能讓社會重歸平靜、緩和民眾的緊張情緒，抑或同情受害者、安撫這個瀕臨險境的國家，但在國內經歷了兩週大型示威 後，致詞並無法讓民眾信服，徒留滿地失望。
+
+官方不僅迴避重要議題，大眾也只得到語帶威脅的回應，更受到強勢警告。
+
+伊巴丹大學（University of Ibadan）非洲研究所（Institute of African Studies）的研究員Feyisitan Ijimakinwa撰文表示，布哈里的致詞原先受到高度期待是因為發生萊基大屠殺後，總統「 態度冷漠 、無動於衷、三緘其口」，而該場發言最後淪為「歷屆奈國領袖中最糟糕、最偏頗的致詞之一」。 Ijimakinwa表示，總統在該場致詞中「對於國家青年的藐視態度表露無疑；對他而言，在萊基喪命的青年根本無足輕重」。
+
+另一方面，奈及利亞作家阿迪契（Chimamanda Ngozi Adichie）的文章似乎成為預言：紐約時報（New York Times）在致詞前一天刊登其 專稿 ，文中她正好總結布哈里總統對人民何其鄙視：「就算奈及利亞燒成焦土，總統大概還是會坐視不管。他經常流露出傲慢、自以為是的姿態，似乎不屑與人民站在一起。」
+
+總統致詞結束後，身為#EndSARS一員的 女權聯盟 （Feminist Coalition）提出 聲明 ，呼籲奈國「全體青年注意安全、盡量不要出門、留意（各州）宵禁。」
+
+暴徒介入 這場 反警虐待示威後，暴力行動四起，因此拉哥斯州、埃多州（Edo）、埃努古州（Enugu）皆實施宵禁，藉此 平息暴行 。
+
+女權聯盟 宣布 「今後將不再接受#EndSARS和平示威的相關捐款」，並表示旗下所剩捐款將會用來「供應緊急醫療、為被不正當拘留之人民提供法律協助，以及為受警方虐待的受害者及死者家屬提供紓困金」。［編按：女權聯盟在聲明中解釋，決定停止接受#EndSARS捐款是為了回歸其幫助婦女的宗旨。］
+
+誠如 阿迪契所說 ，不論此後事態如何發展，組織此次社運的奈及利亞青年將永傳不朽，他們是「 有勇氣做出行動、對社會不滿的世代，為了希望、為了奈及利亞的潛力而發聲， 其英勇行為使人敬佩」。
+
+> 原文出處：[奈及利亞總統蔑視青年發起的#EndSARS運動](https://zht.globalvoices.org/2020/11/24/33825/)｜授權：CC BY 3.0
+
+
+---
+## 《瑪法達》之父與世長辭
+
+*2020-11-02*
+
+經典漫畫人物瑪法達成為「反抗現實、但也對未來保持信念」的共同象徵
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F10%2F15292505375_86eb3b2e46_c-1.jpg&q=75)
+
+2014年9月，季諾參觀瑪法達50週年展（照片：阿根廷文化部／ Flickr ／CC BY-SA 2.0）
+
+9月30日， 獲獎無數 的阿根廷 漫畫家 華金．薩爾瓦多．拉瓦多（ Joaquín Salvador Lavado Tejón ）以88歲高齡與世長辭。〔相較於本名，〕大家對他的另一個身分──「 季諾 」，即知名漫畫人物「 瑪法達 」的創造者──可能更為熟悉；而他所創造出的這個小女孩，不但富有革命意識，也關心女權、環保，還是個人道主義者，深深擄獲了幾代人的心。
+
+季諾離世之日，正是瑪法達初次面世的 56週年 隔日。他離世的消息，迅速傳遍了全世界、各個角落；而 媒體 、藝術家和公眾人物聞訊，都紛紛向他致意。
+
+時至今日，《瑪法達》可說是最廣為人知的西語漫畫之一，已經被翻譯為 30種 以上的語言，也包括原住民語言 瓜拉尼語 的版本。《瑪法達》所關心的政治、社會、環境及女權議題，相當具有普世性；而其中的 觀點 在今日看來，也是毫不過時。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F09%2FDemocracia.jpg&q=75)
+
+經典連環漫畫《瑪法達》展現了鋒利的政治幽默（圖片來源：¡¡¡!!!／ Flickr ／CC BY-NC-SA 2.0）這則連環漫畫描述，瑪法達在書上讀到：「『民主』一詞來自希臘文，是由 demos（人民）和 kratos（統治）兩個字所組成，政府便是人民行使主權的地方」，因而笑不可抑。
+
+如同季諾的多數作品，《瑪法達》在當年，也是相當富有爭議的一例。但憑藉其巧妙詼諧，《瑪法達》雖然沒能避過 智利獨裁者皮諾契 的禁令，卻在阿根廷獨裁政權的審查之下 成功逃過一劫 。
+
+除了活躍在紙本的世界裡（如漫畫、雜誌與書籍），瑪法達和她的朋友們也主演過自己的 電視影集 。在僅僅9年的時間裡（1964─1973），瑪法達就征服了全世界、成為「 『反抗現實、但也對未來保持信念』的共同象徵 」。
+
+季諾離世的消息傳開之後，許多人都在社群媒體上分享了他的漫畫；來自阿根廷以及全世界的平面藝術家，也紛紛向他致意。
+
+現居美國的阿根廷漫畫家 Liniers，在推特上表示自己「心都碎了」：
+
+💔💔💔 pic.twitter.com/9wImYi6vPR
+
+— Liniers (@porliniers) September 30, 2020
+
+來自 布宜諾斯艾利斯 的插畫家 Luly，也向季諾表達了她的感謝與 不捨 ：
+
+A post shared by Luciana Ruiz (@lulydibuja)
+
+來自 科爾多瓦 的藝術家 Horacio Altuna 很是傷心：
+
+pic.twitter.com/UPUlMFP7o5
+
+— Horacio Altuna (@HoracioAltuna) September 30, 2020
+
+而對於 lluviadibuja 這位網路上的平面藝術家來說，用湯來紀念季諾是再合適不過：
+
+A post shared by Lluvia Celeste Geretto (@lluviadibuja)
+
+圖左：媽媽，我們要吃什麼啊？ 圖中：湯，我們今天的晚餐是湯。 圖右：（討厭！）
+
+毫無疑問地，我很感謝季諾。我並不算是一個愛讀書的人，但我反覆翻看《瑪法達》應該看了有兩萬遍。我喜歡把它們照顏色或集數排好；我覺得我很能理解菲力普和自由⋯⋯今天，就讓我代替瑪法達的爸爸來照顧那些植物吧。十歲的時候，我想要一個地球儀，只因為瑪法達也有一個；我會討厭湯，也是跟她學的。我帶著妹妹和我的朋友 Aldo 一起玩──她那時候長得很像蘇珊娜，還說我就和馬諾林一樣笨。長大以後，我愛上了 Quinoterapia （季諾診療室），那裡面真的就沒有什麼是我不愛的。當了媽媽以後，看到我九歲的女兒翻遍《瑪法達》，我就覺得心裡漲得滿滿的，好像紅色的氣球一樣。謝謝你，季諾，帶給了我這麼多〔美好的回憶〕。可惡，知道你不在了，真的好讓人難過。
+
+〔譯註：這裡所提到的菲力普、自由、蘇珊娜和馬諾林都是瑪法達的朋友；而瑪法達的爸爸熱愛園藝〕
+
+頗負盛名的圖文幽默大師 Tute （知名漫畫家 Caloi 的兒子），特別以這幅漫畫來向季諾道別：
+
+Hoy se nos fue Quino, a quien tanto quería. Maestro de maestros, inolvidable. Gracias por tanto, Quinito ♥️ (Ahora estoy haciendo un dibujo para despedirlo). pic.twitter.com/4B351C4thE
+
+— Tute (@Tutehumor) September 30, 2020
+
+Today, Quino, whom I loved so much, left us. A master of masters, unforgettable. Thank you so much, Quinito ♥ ️ (I'm making a drawing to say farewell to him).
+
+今天，親愛的季諾離開我們了。大師中的大師，令人難忘。非常謝謝你，季諾 ♥️（謹以此作，向他道別）。
+
+來自其他地方的創作者，也紛紛向季諾致敬──這幅插畫是希臘漫畫家 Panos Zacharis 的作品：
+
+A post shared by Panos Zacharis (@panos.zacharis)
+
+曾經見過季諾本人的哥倫比亞創作者 Nani，帶著遺憾向季諾道別：
+
+A post shared by @naniopina | Colombia (@naniopina)
+
+I had the honor of meeting Quino, he was an exceptional, straightforward, approachable and affectionate human being. That is why his great work (Magola is inspired by Mafalda) was always my teacher, but I admit that I am not at his level; now, the two of us, the three of us, mourn his absence.
+
+我很榮幸，曾經見到過季諾本人；他是個很特別的人，待人直率、和藹可親。這就是為什麼，我一直以他為師──我畫 Magola，就是受到《瑪法達》的啟發；但我承認，我還遠不如他。現在，我們兩個──或者說，我們三個──都為他的離去感到難過。
+
+〔譯註：「我們三個」應是指瑪法達、Magola 和 Nani 自己〕
+
+一位西班牙的女性主義插畫家〔也透過筆下人物〕 Lola Vendetta 表達了自己對於瑪法達和季諾的深厚情感：
+
+A post shared by Lola Vendetta (@lola.vendetta)
+
+好好休息吧，大師。我們會照顧她的。❤️ #Quino（季諾）
+
+而來自巴西的 Carlos Ruas 則是這樣說道：
+
+Quino vai fazer falta para o mundo. Agora, ele está no panteão dos deuses dos quadrinhos, e seu legado é simplesmente inegualável. Se eu sou crítico em meu trabalho hoje, é porque ele me ensinou isso em seus livros. pic.twitter.com/RtBffCquvf
+
+— Carlos Ruas (@sabadoqualquer) September 30, 2020
+
+The world will miss Quino. Now he's in the pantheon of the comic strip gods, and his legacy is simply unmatched. If I am so critical of my work today, it is because I learned from him.
+
+這世界會想念季諾的。他在連環漫畫的領域，可是神級的人物；他的成就，無人可及。如果說，我對自己的作品過分講究，那都是跟他學的。
+
+智利漫畫家 Nagú 謝謝季諾，把瑪法達帶給了大家：
+
+A post shared by NAGÚ (@nagu_cl)
+
+Thank you so much, Quino.
+
+法國人 Fred Sochard 則是對小女孩瑪法達敢於反抗的精神相當讚許，並以此回應近期〔法國各界對於女生〕該／不該穿什麼上學的 討論 ：
+
+En guise d'hommage à Quino… avec Mafalda, une jeune fille qui n'a pas sa langue dans sa poche ! pic.twitter.com/rNYHQowuCh
+
+— Fred Sochard (@FredSochard) September 30, 2020
+
+Honoring Quino … with a drawing of Mafalda, a young woman who does not remain silent. In the image: “We, girls, dress how we want.”
+
+僅以此畫，獻給季諾──瑪法達，一個有什麼說什麼的年輕女孩。 圖文：「我們女孩子，想穿什麼、就穿什麼。」
+
+在委內瑞拉漫畫家 EDO Ilustrado 看來，瑪法達影響了幾個世代的孩子：
+
+Chau Quino. Mafalda y todos los niños vivimos en un mundo mejor, gracias a ti. #Quino #joaquinsalvadorlavado #mafalda pic.twitter.com/1dHG84D3VQ
+
+— EDO (@edoilustrado) September 30, 2020
+
+Good bye, Quino. Mafalda and all the children live in a better world thanks to you.
+
+再見了，季諾。多虧有你，瑪法達和孩子們所在的世界，才更加美好。
+
+宏都拉斯的插畫家 Allan McDonald 透過瑪法達來訴說心中的難過：
+
+pic.twitter.com/lhcYpk2C1Z
+
+— mcaricatura@gmail.com (@ALLANMCDONALD) September 30, 2020
+
+Do not go! I promise to eat the soup.
+
+而義大利漫畫家 Mauro Biani 則把這張圖獻給了季諾：
+
+Per #Quino pic.twitter.com/zLIpwc5aku
+
+— Mauro Biani (@maurobiani) September 30, 2020
+
+En la imagen: “Dice el mundo que ya te extraña. Vuelve”.
+
+In the image: “The world says it already misses you. Come back!”.
+
+無疑地，季諾的遺風及他的教導，將永遠留在大家心中；而他的作品，也會繼續為往後的人們帶來歡笑。
+
+> 原文出處：[《瑪法達》之父與世長辭](https://zht.globalvoices.org/2020/11/02/33813/)｜授權：CC BY 3.0
+
+
+---
+## 白俄羅斯詩人反思故鄉發生的動盪：「這是一個分裂國家中的游擊行動」
+
+*2020-09-11*
+
+詩人Valzhyna Mort表示：過去幾個月來我們看到最大的弱點是，政府對其人民所知甚少。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2FValzhynaMort2019Kapitonava-800x533.jpg&q=75)
+
+圖為白俄羅斯詩人Valzhyna Mort。照片由Tanya Kapitonova提供，經授權使用。
+
+隨著反對陣營以及許多民眾質疑日前出爐的白俄羅斯總統大選結果所引發的抗議行動，許多白俄羅斯藝術家紛紛發聲譴責國家暴力，表達與示威者團結一心的支持。現居美國、以白俄羅斯語以及英語創作的知名白俄羅斯詩人Valzhyna Mort向全球之聲表達了她的反應、她的感想，以及她要用以喚醒大眾認知的行動。
+
+Valzhyna Mort著有Factory of Tears(暫譯：眼淚工廠)和Collected Body(暫譯：收集而成的身體)兩本詩集。她曾獲得蘭南基金會獎金(Lannan foundation fellowship)、 艾美克蘭皮特獎金(Amy Clampitt fellowship foundation fellowship)以及《詩歌》雜誌(Poetry magazine)的貝絲霍金絲獎(Bess Hokins prize)。她也在康乃爾大學任教。她的第二本白俄羅斯語著作Эпідэмія Ружаў (The Rose Epidemic，暫譯：玫瑰瘟疫)於2017年問世。她的下一本著作Music for the Dead and Resurrected(暫譯：獻給死者與復活者的音樂)將於2020年出版。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2F117430524_10220335074301426_2026704710088837776_o-600x600.jpg&q=50)
+
+圖為白俄羅斯藝術家Rufina Bazlova描繪白俄羅斯人支持反對派候選人Sviatlana Tsihanouskaya的刺繡作品。圖片經授權使用。
+
+Filip Noubel (FN)：白俄羅斯總統魯卡申柯已掌權26年，幾乎從未有人挑戰過他，而這次他面臨了掌權已來最大的挑戰，包括了示威及罷工。為什麼發生在現在呢？
+
+Valzhyna Mort (VM)： 這次我的國家原本要發生的是一次和平的權力轉移。這個時刻會花這麼久才到來是因為人們不想要暴力。我們白俄羅斯人已承受了許多戰爭，我們會對我們自己說：「讓我們在忍更久一些吧。沒有任何革命值得花一條人命去換。」
+
+今年，當總統候選人一夜之間鋃鐺入獄被宣判有罪，人們因為清晰看見我們政府實則上有多麼耗弱悲慘，因而被深深撼動。白俄羅斯人不用做任何事來讓政府害怕他們，光是存在就已足夠。鎮暴警察以及內政部隊施加暴力於毫無抵抗能力的民眾身上。一切從人民因為在上班途中做出勝利手勢而被毆打逮捕開始。現在，鎮暴警察更隨機將人們從雜貨店及私家車中拖出，毆打並逮捕他們。
+
+當選舉委員會的組成以及不被信賴的獨立觀察員存在紛紛顯示出選舉做假的跡象時，很明顯地似乎需要遵循最基本的法律步驟來反抗。就算被國家控制的法院不同意，光是能舉辦關於此議題的聽證會就能讓國家的貪腐現形。在COVID-19流行期間由於政府無法提供系統性的支持，已讓白俄民間形成一股強烈的草根團結意識，而進一步發展成非常熟練的公民參與。當投票站出現作票，儘管我身處海洋另一邊，我都感覺到我能夠看穿牆壁，讀出那些膽小官員的想法。
+
+於此同時，政府不知道該期待人民會如何反應。或許它預期暴力？這難道是何以鎮暴警察以及部隊的行為一直像是被民眾攻擊一般？就在此刻，我看到一張照片，照片上一名15歲的男孩一動也不動地躺在地上被3名警察甌打。過去這幾個月來大家看見的最大弱點可能是這個國家對其百姓了解怎麼如此之少。
+
+FN：白俄羅斯人通常被描述為對政治漠不關心的一群。我們卻看到他們連續4夜走上街頭，勇敢面對警察暴力、逮捕以及威脅。這次有什麼不同？
+
+VM： 在白俄羅斯發生的事是獨一無二的。我們並不想要犧牲任何一條生命：在白俄羅斯，我們腳下除了我們人民的鮮血之外什麼也沒有。這種鮮血無名、無骨亦無聲。出生於白俄羅斯代表著同時繼承著恐懼與無懼、恥辱與無恥、喧囂與無聲。但有一件事是確定的：出生於白俄羅斯代表著繼承了很大程度的隱身性以及自立自強。種植蔬菜、為冬天做準備制作醃菜、縫紉、修理東西、閱讀、出席教育及文化性活動，這些都是自立自強的人們自我餵養、自我覆蓋、自我教育的政治活動。這是何以我們在過去三日夜中見證到的並不像是我們在其他地方所看見的示威。這是一個多個世紀以來一直靠自立自強生存的分裂國家中的游擊運動。
+
+白俄羅斯的網路目前斷線，然而，我剛看到一段訪問，裡頭一名地鐵站守衛展現一段手機錄影，畫面上是她必須要清理乾淨的血跡。在白俄羅斯Telegram頻道的協助下，我觀看的白俄羅斯電視節目比我還待在白俄羅斯時要多。這些由獨立個人透過他們個人手機所錄下的警察暴力影片被分享到了全世界。這種模式，以及自行組織、無中心化的街頭游擊示威，正是複調的一種版本，剛好是我們國家作家Ales Adamovich和Svetlana Alexievich最愛的文學技法。這是我們的傳統。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2F117644721_10220333909792314_7100298259725050696_o-400x400.jpg&q=75)
+
+圖為白俄羅斯藝術家Rufina Bazlova的刺繡作品，展現出警方武力正在裝置他們的保護設備及武器。插圖經授權使用。
+
+FN：許多白俄羅斯人，包括你在內，都因為政治及經濟因素決定居住在海外。在今日這個移居族群是否扮演著某種角色？它能夠，甚至應該扮演某種角色嗎？
+
+VM： 這是全球各地白俄羅斯人團結的時刻。我們全都是對我們根源少有所知的人，我們的家族樹只記載著有幸倖存的人，我們擁有的就只有彼此。我們在世界在太過孤獨又隱形，不得不團結在一起。沒錯，我們移居海外的這個族群正在盡我們所能吸引國際目光關注於為尊嚴而奮鬥的白俄羅斯人。目前已有訴求具體的示威、請願以及募款活動。我們也盡力在保持聯繫，像是透過斷斷續續的電話來確保家人及朋友的安全，並讓他們知道他們並不孤單。
+
+在白俄羅斯，人們被困住了，無法憑藉任何媒介與外頭世界溝通，無法清楚了解他們自身處境在外頭世界是如何被觀看、理解。外國記者被遣返回國。許多記者被警方射擊、毆打。部分記者，特別是在俄羅斯，對於白俄羅斯人的處境所知甚少，以至於他們可能會想要採用將白俄羅斯以及烏克蘭進行無憑無據的相對照以及毫無疑問的殖民主義框架來試圖幫助我們，卻可能造成更多傷害。
+
+所以我們所有不在國內的白俄羅斯人有責任讓白俄羅斯被外人看見並得到支持。我必須重申，這並不是要有人大聲宣布後才去做的事，相反地，這是我們立即的感受，不用言說。我相信，大多數的移居海外的人並不是永遠拋下家鄉。我們與故鄉有所連結，我們定期返鄉，我們教育我們的孩子他們來自何處，我們為身處白俄羅斯的同胞以及在任何地方的白俄羅斯人提供支援系統。
+
+FN：你是一名同時以白俄羅斯語以及英語創作的詩人。白俄羅斯在你的寫作中以怎樣的方式呈現？目前在白俄羅斯發生的事件對你正在書寫或可能會書寫的作品是否有所影響？
+
+VM： 我的新詩集Music for the Dead and Resurrected是一本極度具有白俄羅斯色彩的作品。如果有機會，我會在白俄羅斯以白俄羅斯語出版這部作品。
+
+在過去幾天中，我一直停留在網路上，在一個虛擬的白俄羅斯當中。我的生理時鐘已經改變，我說不出在這幾天當中我到底做了些什麼。我可能有輕微的創傷後症候群，看著人們討論美國政治或是進行生活日常，好像白俄羅斯什麼事都沒發生，這感覺很荒謬，甚至讓我有點憤怒。在我居住海外的多年當中，有許多次我覺得自己對所處環境感到不自在，但這次這種感受提高到了新程度。我現在不希望任何沒有關注白俄羅斯相關消息的人靠近我。當然，這全都是感受而以。美國人在他們南方疆界上有孩童死在籠子裡時都不會示威了。但我可以這樣說：我受夠了無知的好奇心。我想要看見國際性的同理。
+
+今天，我寫了一份與白俄羅斯人團結同在的聲明，送到了好幾個編輯手上。我希望能立刻出版這份聲明，這樣每個人才能拋下手上做的事，好好看看我的家鄉發生了什麼。當我點下「傳送」鍵時，這份信息從我手中傳出，但一股巨大的恐懼剎時籠罩我。我猜想我是否幻想出了我在聲明中所描述的那些事。我幻想著有人讀了它―有人邊吃午餐邊讀，然後說：「喔，她太過火了，這麼憤怒，這麼情緒化，」，而我害怕每件事都是我自己瘋狂的腦袋欺騙著我。
+
+接著我的手機響了。我親愛的朋友從明斯克透過Telegram和我連絡：「我們聽見了槍響和爆炸聲。外面世界有人看到我們嗎？」
+
+> 原文出處：[白俄羅斯詩人反思故鄉發生的動盪：「這是一個分裂國家中的游擊行動」](https://zht.globalvoices.org/2020/09/11/33730/)｜授權：CC BY 3.0
+
+
+---
+## 以刺繡紀錄白俄羅斯示威的藝術家
+
+*2020-09-04*
+
+白俄羅斯藝術家Rufina Bazlova以傳統白俄羅斯刺繡描繪抗議場景，從遙遠的布拉格向故鄉的示威活動致敬。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2FBazlova_Embroidery1-800x485.png&q=60)
+
+圖為Rufina Bazlova的傳統白俄羅斯風格刺繡花作品，紀錄了鎮暴警察和示威者之間的一場衝突。圖片由Rufina Bazlova提供，經授權使用。
+
+乍看之下，示威和刺繡這兩個詞彙似乎天差地遠。但是在白俄羅斯，抗議總統魯卡申柯在2020年8月9日大選中再度連任的示威行動如火如荼展開，革命並不只在社交媒體上呈現，也被刺繡紀錄。
+
+8月10日出爐的總統大選官方結果顯示魯卡申柯贏得了 超過八成的選票 ，而反對派候選人 Sviatlana Tsikhanouskaya 取得的選票不到一成。 Tsikhanouskaya並不接受這個結果 ，譴責選舉不公，引用行動人士組成的獨立監督組織觀察結果，要求與魯卡申柯進行官方對談。但對於明斯克政府當局而言，選舉結果大勢已定，並不會有進一步的討論。更甚者，自2020年8月9日晚間，白俄羅斯全境的網路通訊都中斷了。這表示絕大多數白俄羅斯人民很難了解全國各地在發生的示威，而在這些示威活動中，警方動用暴力鎮壓示威者。超過5千人因此被逮捕，據報導已有 至少1人因此過世 。
+
+延伸閱讀: Belarus shuts down internet as thousands protest election results
+
+自魯卡申柯1994年上台以來，這個擁有近千萬人口的東歐國家就未曾舉辦過一場自由公平的選舉。雖然2020年的示威是近年來最大規模的一次，白俄羅斯之前的多次選舉都引發類似的反應，並伴隨著封鎖以及大規模逮捕。在公眾平台上更是進一步抹滅掉任何一絲關於示威的歷史記憶。
+
+這是何以有名白俄羅斯藝術家決定透過刺繡來讓2020年8月的示威活動進入不朽。居住於布拉格並在捷克學習藝術的Rufina Bazlova選擇了一句貼近許多白俄羅斯人民內心的諺語：白色背景下的紅色繡線。在白俄羅斯獨立後的許多年，這種刺繡一直是白俄羅斯民俗傳統中的一個關鍵部分，被用於向外國觀光客推廣這個國家。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2FBazlova_Embroidery2-400x400.jpg&q=75)
+
+圖為Rufina Bazlova描繪警方卡車以及一群示威者的刺繡作品。圖片來源：Rufina Bazlova，經授權使用。
+
+然而這個形式也有其政治意涵。在白俄羅斯於蘇聯解體之際獨立時，這個國家使用了白紅白的三色旗作為代表。這可以追溯到白俄羅斯當地曾隸屬的波蘭立陶宛聯邦，但當時這塊土地的獨立性很短暫，在1919年又被重新吸收進了蘇聯。所以當蘇聯於1991年瓦解之後，白紅白三色旗立刻成為獨立白俄羅斯的象徵旗幟，宣告了這個國家獨立於俄國的白俄羅斯認同。然而在1995年，魯卡申柯重新恢復了蘇聯時期白俄羅斯所使用的綠紅旗幟(除去了原版本上頭的鐮刀及鎚子)，也因此讓紅白紅旗幟成為抵抗其統治的象徵。
+
+目前居住於捷克首都布拉格的白俄羅斯語作家暨行動人士Max Ščur解釋，這種象徵主義延續到了今日。在當前的示威中常看到這種旗幟的出現，做為對於當前政權的抵抗象徵：
+
+我們現在於明斯克以及整個白俄羅斯所見證到的是一個民主革命，公民社會已然誕生於此。白俄羅斯的文化認同很複雜，但現在大眾在意的全然與民主價值以及一個主動的反政權定位。這並非一個「種族」的社會範本，而是一個「公民」的社會範本。
+
+同樣居住於布拉格的歌手暨民權行動人士Ales Plotka同意這樣的說法。然而，他表示這個旗幟的地位某種程度上有些模糊不清：
+
+這個白紅白三色旗是一個對抗當前不公政府的抵抗象徵。它與過去的傳統反抗有所聯結，也被魯卡申柯意識形態倡導者妖魔化，但現在全國各地各種人群都在使用。官方並未禁止使用這種旗幟，因為這實際上是有其歷史意義的旗幟，已使用了7百年。有時攜帶這種旗幟的人會被攻擊，通常是被警察攻擊。但在慶祝白俄羅斯民主共和國(1918-1919年)獨立日的活動上，這種旗幟被大量使用，離開慶祝區域的人會因攜帶這種旗幟而被暫時逮捕。但今日，隨著它的使用頻率及辨認度越來越高，較少發生因攜帶這類旗幟而被攻擊的事件。
+
+因此，Bazlova的刺繡作品有強大的政治象徵意涵。這可以從她選擇做為刺繡主題的事件中看出。她有一則作品紀錄了兩名DJ駭入支持魯卡申柯的活動，播出已故蘇聯搖滾樂手 Viktor Tsoi 一首關於現狀需要改變的歌曲，該歌曲已成為反對黨用來組織反魯卡申科陣營人士的示威國歌。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2F116820507_10220313996334490_8243200695303413178_o-1-400x400.jpg&q=75)
+
+圖為紀念Kirill Halanov和Vladislav Sokolovsky這兩名在支持魯卡申柯的公開活動中播放Viktor Tsoi抗議曲Peremen的DJ。圖片來源：Rufina Bazlova，經授權使用。
+
+Bazlova是自2008年就移居捷克共和國的白俄羅斯人，她向全球之聲指出她創作的動機：
+
+V České republice žiji již 12 let. Přestěhovala jsem se za studiem v roce 2008. Studovala jsem ilustraci na ZČU v Plzni a pak scénografii na KALD DAMU v Praze. Je to jednoduché – reaguji na to, co se děje v Bělorusku. Vycházím přímo z toho, co vidím ve správach a síti telegram. Běloruský ornament je v nějakém smyslu zakódovaná historie národa. Navíc červená barva na bílém lnu je symbolem života. Jak možná víte, původní vlajka Běloruské Lidové republiky vzniklé v r. 1918 měla červený pruh na bílém pozadí. Lukašenko z nějakého důvodu se nevrátil ke kořenům a rozhodl se pro novou variantu – současnou oficiální červeno-zelenou vlajku, která však taky má na sobě tradiční běloruský ornament.
+
+我已經在捷克住了12年，我在2008年搬到這裡讀書，曾在比爾森Plzeň學習插畫，並在布拉格學習透視畫法。一切都很簡單：我在對當前白俄羅斯所發生的事進行回應。我從我新聞以及Telegram頻道上所看到的消息中尋找靈感。白俄羅斯裝飾對我們國家歷史來說在某種方式上是一個密碼。傳統上，繡線上的紅色是一種生命的象徵。你們可能知道，1918年白俄羅斯民主共和國的原始旗幟上就是在白色背景上有條紅條紋。基於某些原因魯卡申柯並沒有採用原始的旗幟，決定採用新的版本：同樣吸收了傳統裝飾風格的紅綠旗。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2F117259810_10220317636905502_5041699081232891242_o-400x400.jpg&q=75)
+
+圖為Rufina Bazlova描繪2020年8月9日於布拉格舉辦的聲援白俄羅斯抗議的示威活動。圖片來源：Rufina Bazlova，經授權使用。
+
+她也解釋了她是如何結合漫畫元素以及刺繡成為一種表現藝術形式：
+
+To není moje první práce s vyprávěním příběhu prostřednictvím výšivek. Již před několika lety jsem vyšívala komiks Ženokol. Přestože taky pracuji v jiných technikách letošní národní probuzení si naprosto vyžádalo techniku lidové výšivky. Události posledních měsíců je naše velká historie, Bělorusko se změnilo, probudilo se, přicházejí velké změny které musí být zapsané do vyšívkového kódu! Mám v plánu vytvořit rozsáhlejší komiks o letošních volbach. Ale není to nejrzchlejší technika, takže to ještě nějakou dobu potrvá.
+
+這並不是我第一次透過刺繡的媒介專注於講述一個敘事想法的作品。幾年前，我刺了一個名為Ženokol的漫畫系列。儘管我使用不同的藝術技巧，今年發生的全國覺醒單純就需要使用代表這個國家的刺繡技法。過去幾個月的事件代表了我們偉大歷史中的一部份；白俄羅斯改變了，覺醒了，而巨大的改變必須要以刺繡的符碼書寫！我計畫要以今年的總統大選為主題創作一個長篇漫畫。但是這不是一個能最快完成的技法，所以會需要一些時間。
+
+Rufina Bazlova的刺繡作品可以在 Instagram 上看見。
+
+> 原文出處：[以刺繡紀錄白俄羅斯示威的藝術家](https://zht.globalvoices.org/2020/09/04/33727/)｜授權：CC BY 3.0
+
+
+---
+## 哥斯大黎加：同婚合法，網友同慶
+
+*2020-06-30*
+
+哥斯大黎加成為中美洲 LGBT 權益倡議者心中的明燈
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F05%2FCR-7-1-800x588.jpg&q=75)
+
+Bryan Vargas Leon 和他的伴侶 Wagner Quiros Quiros（照片取自 Leon 的 推特 頁面，經本人同意使用）
+
+繼阿根廷、巴西、哥倫比亞、厄瓜多、烏拉圭和墨西哥部分地區之後，哥斯大黎加也在五月二十六日承認同婚合法，成為拉丁美洲第六個同性之間可以合法結婚的國家。同婚合法前夕，網友聚在推特上一起 倒數計時 ；午夜一過，社群媒體旋即被大量慶祝推文和愛侶合影給淹沒。
+
+在民風保守、宗教至上的哥斯大黎加，同性婚姻的合法之路，走來並不順遂。不過在 2018 年，美洲人權法院應哥國之請，就該國同性伴侶的性別平權狀況 做出一份裁定 之後，事情有了轉機──首先是在同年稍晚，哥斯大黎加憲法法庭跟進了這份裁定，限期國會在 十八個月 內完成相關立法；如若不然，被哥國家庭法奉為圭臬的同婚禁令，也會在（今年）五月二十六日自動失效。另一方面， 立場極度保守 的 Fabricio Alvarado 也在同年大選中落敗，而由支持同性婚姻的 Carlos Alvaro Alvarado Quesada 當選 為總統；2020 年五月，國會保守派成員曾經 試圖 將修法時限推遲十八個月之久，但終究未能如願。
+
+同婚合法，在中美洲可是首例；以周遭國家來說，LGBTQ+ 族群因為不堪暴力、歧視而 出逃 ，則實屬常態── 根據官方資料 ，薩爾瓦多在 1993 至 2017 年間，有 600 位 LGBTQ+ 人士遭到殺害；針對該族群的仇恨犯罪，在 瓜地馬拉 、 尼加拉瓜 和 宏都拉斯 也是時有所聞。雖說哥斯大黎加的治安相對良好，但基於個人性向的攻擊事件，近來卻有 激增之勢 、乃至 傷人性命 。這就是為何「哥國同婚合法」會讓鄰近國家──雖然有點 羨慕 ──也紛紛推文 祝福、慶賀 哥國在性別平權的立法上，又邁進了一大步。
+
+在保持社交距離的前提之下，Alexandra Quirūs 和 Dunia Araya 成了第一對合法完婚的同性新人。五月二十六日午夜，有將近 兩萬人 透過臉書直播、見證他們在律師面前完成儀式；還有更多人則是透過電視轉播，參與了他們的婚禮。於此同時，還有五十多對同性伴侶的結婚申請在民事登記處躺了幾週、 等待排期 。
+
+“Con la entrada en vigencia de la ley, ojalá que quienes siguen luchando en la región centroamericana, e inclusive a nivel mundial, tomen la inspiración y el ejemplo no de nuestro matrimonio, sino de Costa Rica, que ha dado ese paso importante.”
+
+“With the entry into force of the law, hopefully, those who continue to struggle in Central America, and even globally, will be inspired and take the example not from our marriage, but from Costa Rica, which has taken that important step.”
+
+隨著同婚的合法化，希望其他中美洲、甚至全世界還未能如願的同性伴侶們，也能受到鼓舞──不是因為我們終於結婚了，而是因為哥斯大黎加邁出了重要的一步。
+
+A las 00:01 del 26 de mayo se ha celebrado la primera boda LGBT en Costa Rica, ha sido retransmitida en directo por la televisión del pais 🇨🇷♥️🏳️‍🌈 pic.twitter.com/Ylj5cG6HxQ
+
+— Igualdad LGBT 🏳️‍🌈 (@IgualdadLGBT) May 26, 2020
+
+At 00:01 on May 26, the first LGBT wedding in Costa Rica was held, and was broadcast live on the country's television 🇨🇷♥️🏳️‍🌈
+
+五月二十六日零時一分，哥斯大黎加第一場 LGBT 婚禮，全國同步轉播中 🇨🇷♥️🏳️‍🌈
+
+隔天早上，資深社運人士 Marco Castillo 也和他的伴侶 Rodrigo Campos，在直播中完成了哥國 第二場同性婚禮 。兩天後，有位法官 Francis Porras León 試圖提出 「婚姻無效」，但他的聲請終被駁回。
+
+Ayer. Primer matrimonio de personas del mismo sexo realizado en un juzgado de familia. Un acto simple pero con un enorme peso simbólico. Agradecido de haber sido testigo del principio del cambio. #diversidad #MatrimonioIgualitarioCR pic.twitter.com/uZriGCKqdK
+
+— JP Monge (@jpmonge_photo) May 27, 2020
+
+Yesterday. The first wedding of people of the same sex before a family court. A simple act but with a huge symbolic weight. I am grateful of being a witness of the start of change. #diversity #marriageequalityCR
+
+昨天，第一次有同性伴侶在法院公證結婚；過程簡單，但意義重大。能夠見證這一刻、這樣的改變，真是令人開心。 #diversity（多元） #marriageequalityCR（婚姻平權．哥斯大黎加）
+
+考量到疫情、必須保持社交距離，所以網友只能透過 #SiAceptoCR （是的我接受．哥斯大黎加） 這個主題標籤來分享喜悅；愛侶們也在推特上分享了自己的照片。
+
+Hoy 26 de mayo es un paso enorme para Costa Rica.
+
+Hoy 26 de mayo es un día menos para nuestra meta.
+
+❤🧡💛💚💙💜 #lovewins #MatrimonioIgualitarioCR #siaceptocr pic.twitter.com/vMD3iSYDKX
+
+— Dani Garita Rovira❤🧡💛💚💙💜 (@96Garita) May 26, 2020
+
+Today May 26 is a huge step for Costa Rica. Today May 26 is a day less for our goal. ❤🧡💛💚💙💜 #lovewins #marriageequalityCR #yesIacceptCR
+
+五月二十六日的今天，哥斯大黎加邁出一大步。 五月二十六日的今天，我們離目標又近了一些。 ❤🧡💛💚💙💜 #lovewins（真愛無敵） #marriageequalityCR（婚姻平權．哥斯大黎加） #yesIacceptCR（是的我接受．哥斯大黎加）
+
+有位推特用戶說，之前 LGBTQ+ 族群的權益在哥國不受重視，所以他想過要離開。
+
+Hace años pensaba en que si llegaba el día, jamás sería algo que podría hacer en mi país. Que tendría que irme a hacer mi vida en otro lugar con más opciones. Hoy agradezco que es una posibilidad en Costa Rica. 🏳️‍🌈 #SiAceptoCR @LeChikitico pic.twitter.com/srs1I2q6kV
+
+— Gian Ca Restani (@GianCaRestani) May 26, 2020
+
+For years that I thought that if the day arrived, I could never be able to do it in my country. That I would have to leave and build my life in a place with more options. Today I am grateful that it's a possibility in Costa Rica. 🏳️‍🌈 #YesIAcceptCR
+
+多年來，我一直以為，如果時候到了，我也絕不可能在自己的國家達成心願；以為我除了離開、到別的地方重新開始之外，別無選擇。今天哥斯大黎加讓這一切成為可能，我滿懷感激。 🏳️‍🌈 #YesIAcceptCR（是的我接受．哥斯大黎加）
+
+🏳️‍🌈 Hoy celebramos la igualdad y el amor! @kingdobleq 💕 Costa Rica dijo “Si, acepto” al matrimonio igualitario! 🇨🇷 #SiAceptoCR #MatrimonioIgualitarioCR #Equality #LoveIsLove #MatrimonioIgualitario #LoveWins 💖 pic.twitter.com/2bAFOe4H82
+
+— Bryan (@Bryanshortstuff) May 26, 2020
+
+🏳️‍🌈 Today we celebrate equality and love! @kingdobleq 💕 Costa Rica said “Yes, I accept” marriage equality! 🇨🇷 #YesIAcceptCR #MarriageEqualityCR #Equality #LoveIsLove #MarriageEquality #LoveWins💖
+
+🏳️‍🌈 今天我們為愛與平等喝采！@kingdobleq 💕 哥斯大黎加說「是的，我接受」婚姻平權！🇨🇷 #YesIAcceptCR（是的我接受．哥斯大黎加） #MarriageEqualityCR（婚姻平權．哥斯大黎加） #Equality（平等） #LoveIsLove（愛就是愛） #MarriageEquality（婚姻平權） #LoveWins（真愛無敵）💖
+
+Even if we are not physically together, we celebrate because finally the “secret” love can legally be screamed from the hilltops because love is love. #YesIAcceptCR ❤️
+
+雖然我們身處兩地， 還是要好好慶祝一番 ，因為我們終於可以不再躲藏、大聲示愛，因為愛就是愛。#YesIAcceptCR（是的我接受．哥斯大黎加） ❤️
+
+Dieguito, Oliver y yo súper listos para el #MatrimonioIgualitario #MatrimonioIgualitarioCR #lovewins pic.twitter.com/sB7cNGPri7
+
+— Fabián Solano (@FabianSolanoCR) May 26, 2020
+
+Dieguito, Oliver and I are super ready for the #MarriageEquality #MarriageEqualityCR #lovewins
+
+Dieguito、Oliver 和我都早就準備好了！ #MarriageEquality（婚姻平權） #MarriageEqualityCR（婚姻平權．哥斯大黎加） #lovewins（真愛無敵）
+
+> 原文出處：[哥斯大黎加：同婚合法，網友同慶](https://zht.globalvoices.org/2020/06/30/33510/)｜授權：CC BY 3.0
+
+
+---
+## 在推特上講述黑人歷史的巴西作家
+
+*2020-06-16*
+
+Ale Santos因為在推特上紀錄了鮮為人知的歷史人物及事件成為網路紅人。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F11%2FPHOTO-2019-11-21-14-08-13-800x450.jpg&q=75)
+
+圖為研究者暨作家Ale Santos。照片由Paulinho提供，經授權使用。
+
+在非洲、中東及澳洲有一種被稱為 baobab (猢猻木)的樹木。有些非洲人曾相信，如果你繞著猢猻木行走，你會忘記生命中的某些事情。在強迫被捕捉來的人們上船之前，奴隸主會強迫他們繞著這種遺忘之樹行走，這樣他們就能拋下原本的文化生活下去。
+
+巴西作家Ale Santos在他的著作《抵抗之徑》(葡語為 Rastros da Resistência )的前言中提到了這個故事。這本書中收錄了20名真實非裔英雄的故事，於2019年10月於巴西出版。
+
+儘管歐洲人企圖想要抹去這群被奴役者的身份認同及根基，Santos在這本書中表示，一種口述傳統一直保存著非洲歷史以及其流散；猢猻樹這類的故事現在對於重新想像這個曾被視為已流失的文化領域來說至關重要。他寫道：
+
+Na África Ocidental, haviam os griots (ou djéli, na ortografia francesa), guardiões das tradições orais. Eles tinham uma posição de destaque e por vezes também excerciam outras funções, como as de mensageiros, arautos, conselheiros de guerra, artífices. Mas, mais importante, eram registros vivos dos principais acontecimentos de seu povo.
+
+在西非地區，存在著史官歌者(法語稱之為djéli)，他們是口傳文化的保衛者。他們在社群當中的地位顯赫，有時也進行著信使、傳令官、戰爭協調者以及藝術家等工作。但是，最重要的是，他們是他們所在群體主要事件的活紀錄。
+
+這本書是歷時一年半研究的成果，從Santos的推特帳號 @savagefiction 中而生；他在推特上的非洲以及其離散歷史評論在巴西很出名。
+
+Santos一開始是在WhatsApp上跟一小群朋友講述那些歷史事件。2018年6月，他決定要轉用推特來講故事。Santos第一則爆紅的推文講的是比利時的李奧波德二世在19世紀晚期到20世紀早期之間於今日剛果民主共和國所在地所犯下的種族滅絕，有8百到1千萬人因此而死亡：
+
+Existe muita injustiça Histórica contra o povo africano, considerar o Holocausto Judeu como o maior crime da humanidade é um grande erro. Leopoldo II foi um monstro muito mais sanguinário. Essa thread é triste, mas e necessária pra quem ainda não conhece o Holocausto no Congo pic.twitter.com/QciMABy7fO
+
+— Ale Santos (@Savagefiction) June 7, 2018
+
+認為猶太人大屠殺這起人性所犯下最大的罪行是個錯誤，這對於非洲人民來說是多大的歷史不正義呀。李奧波德二世是個更嗜血的怪物。這個一則悲傷的評論，但對於那些對於剛果大屠殺一無所知的人來說是必要的。
+
+後來，Santos理解到故事是強大的知識武器。在李奧波德二世國王的推文之後，他寫了人類動物園的故事，講述歐洲殖民地區原住民被當成動物展示的故事：
+
+Europeus devem se entusiasmar com a falta de memória histórica dos países colonizados. É fácil esquecer o passado cruel e devastador quando ninguém conta. Essa thread é para quem não conhece os desumanos zoológicos racistas que existiram pelo mundo. pic.twitter.com/DbAMOckhbC
+
+— Ale Santos (@Savagefiction) July 12, 2018
+
+歐洲人應該要對缺乏被殖民國家歷史記憶一事更積極一些。當沒有人在談論之時，很容易就忘記殘忍具毀滅性的過去。這則推特貼文是為那些不知道世界各地曾存在著不人道、種族歧視動物園的人而寫的。
+
+Santos主要著重於少為人知的巴西歷史人物，像是Dragão do Mar(「海中之龍」，)他是一名終止東北部塞阿拉州Ceará奴隸販賣的木筏工人領袖；逃脫黑奴營地圭羅布(quilombo)女王 Tereza de Benguela ，所謂圭羅布是殖民時期逃脫黑奴的營地）；有一次，他寫了20世紀早期巴西的 人口白化 政策相關政治議題，或是諸如1992年聖保羅監獄 111名囚犯遭屠殺 等事件。
+
+Muita gente não sabe, mas o Brasil tem histórias de abolicionistas que fariam qualquer negro estremecer e acender uma chama ancestral de orgulho com nossa luta. Uma delas eu vou contar nessa thread, um guerreiro destemido conhecido como uma fera mitológica: Dragão do Mar pic.twitter.com/oe5ZsIumtX
+
+— Ale Santos (@Savagefiction) August 8, 2018
+
+許多人不知道，但巴西也有廢奴者的故事，能讓任何一個黑人顫抖並為我們的戰鬥點燃一股因先人而感到驕傲的火燄。我會在這篇推文上講述其中一則故事，這是有關一名被稱為神秘野獸Dragão do Mar海中之龍的無懼戰士。
+
+2003年，一條 法律 讓非裔巴西人的歷史文化成為巴西國家課綱的必修科目。16年過去了，這項法律還沒有在所有學校實施，通常僅能仰賴孤立的 個人倡議 活動。
+
+1888年，巴西成為西半球最後一個廢奴的國家，同時也是接受最多非洲奴隸的地方；資料庫 Slave Voyages 表示，從1500年代直到1875年，有5,099,816人做為奴隸被運到巴西。
+
+如同Santos透過WhatsApp對全球之聲所說，此前存在著一個由殖民者觀點來重述歷史的不幸傳統。他說，歐洲中心主義在每個經歷過殖民、多樣性以及文化被偷走的國家留下深刻傷痕。
+
+Contar as narrativas que vivem à margem da historiografia é dar uma nova dignidade para esses povos, recolocar eles dentro da importância, em um movimento democrático, um ambiente onde todos se sintam valorizados.
+
+Realmente, isso impacta no indivíduo. Vai impactar como a sociedade enxerga esse indivíduo, isento de estereótipos, reconhecendo a sua ancestralidade, reconhecendo seu valor cultural dentro da sociedade, de qualquer democracia.
+
+要講述存在於歷史傳記邊緣的故事是要給予那些人一個新的尊嚴，在一種民主運動、一個每個人都覺得被珍視的環境中重新建立他們的重要性。
+
+真的，這會對個人造成影響。這會影響社會看待那個個人的看法，擺脫刻板印象，承認他們的血統，他們在社會中、任何一種民主中的文化價值。
+
+Santos也得到了巴西饒舌歌手Emicida的稱讚。這名饒舌歌手在這本書的護封上將奴隸系統對於黑人認同及傳統的抹煞比較成行走時只看得見自己的陰影，卻看不到任何鏡子上的倒影。
+
+O racismo estrutural mira corpos não brancos, o cultural tem como alvo nosso imaginário. É ali onde ele tenta te derrubar antes que você suba no ringue. Num esforço conjunto, ambos tentam fazer com que a frase de René Descartes – “Penso, logo existo” – não faça sentido algum para você. Os seres humanos inventaram quem eles são graças à habilidade de moldar o imaginário de nossos iguais através de histórias.
+
+結構性的種族歧視瞄準了非白人群體，這個文化以我們的幻想為目標。它在那兒，試圖要在你能企圖踏上拳擊台之前就將你擊倒。在團體合作下，它們試著要確保笛卡兒所說的「我思，故我在」對你來說一點意義也沒有。基於透過故事形塑我們對等存在的能力，人類發明了他們自己是誰。
+
+> 原文出處：[在推特上講述黑人歷史的巴西作家](https://zht.globalvoices.org/2020/06/16/31242/)｜授權：CC BY 3.0
+
+
+---
+## 為何香港未死
+
+*2020-05-31*
+
+「今天是北京決定於香港強推《國安法》的日子。這條法例會賦予他們大量空間去搜捕他們不喜歡的人，包括批評他們的人、不認同他們或不服從他們的人，還有任何傷害他們感情的人。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F05%2F29344943388_c4587ec03b_c.jpg&q=75)
+
+「 2018年7月1日 」一場發生於2018年的示威遊行。 圖片來源： doctorho ( CC BY-NC-ND 2.0 )
+
+本則故事為作者針對北京近期公佈的 港版國安法草案 ，及該草案推翻1984年 《中英聯合聲明》 中所承諾、以維護香港的政治自主權的「 一國兩制 」原則可能引發的問題，所進行的反思。重編自作者5月22日於臉書上的貼文。
+
+5月22日，香港。沒錯，這天很糟糕。我們最近在香港有很多難過的日子，壞消息接二連三。
+
+我們在一月遇上疫情。去年十一月，警察 進攻 了我大學的校園。為了反對 逃犯條例 ，我們已經抗議了近一年。
+
+但今天是北京決定於香港強推《國安法》的日子。這條法例會賦予他們大量空間去搜捕他們不喜歡的人，包括批評他們的人、不認同他們或不服從他們的人，還有任何傷害他們感情的人。官方說法是針對「分裂國家、顛覆國家政權、恐怖活動和外部勢力干預」；但他們也說未來可能有新增的類別。
+
+我昨晚難以入睡。今早一覺醒來，卻好像身處惡夢之中。
+
+我們一直為自由和自主而戰。我們奮鬥，就是為了有權利去選擇自己的管治者。
+
+可是，現時要管束香港的政府，卻會查禁佩佩豬（Peppa Pig）和 小熊維尼 （Winnie the Pooh）。這個政府經常拘捕女權主義者、律師和知識分子，也會把少數族群送進再教育營。
+
+這些都是我們正在努力對抗的事情。這也是為何我們近來感到氣餒和絕望。看到最近的新聞，我們每人都非常累了。
+
+但要搞清楚：北京知道他們正在付出高昂的代價，而且是最高的代價。是我們這些身在香港的人，使他們不得不如此。
+
+我頗肯定，北京並不想啟動這核彈選項。如果有選擇，他們希望看到親北京的政黨和一個受控的 立法會 可以完成所有任務。但我們迫使北京付出了最高的代價。
+
+阿倫特 （Hannah Arendt）教導我們，所謂力量（power）是指同心協力地行動（act in concert）。但此刻的北京卻是獨自行動，代表他雖有蠻力（forceful）卻非強大（powerful）。這不叫政治力量，而是政治暴力。
+
+我不是說我們贏了，不是說要去慶祝。但我們已經完成了份內事。我們令他們十分狼狽。所有在香港的人都在看。恆生指數在今早已經下跌了一千點。台灣在看，美國在看。北京做了甚麼，全世界也看到。
+
+我跟自己說，這一刻，我要好好照顧自己和身邊的人。因為我們要穩住自己，重新振作，好好活著去準備未來的戰鬥。
+
+雖然是陳腔濫調，但洛奇（Rocky）有一名句：
+
+「［生命的］重點不在它有多困難，而在於你迎難以上的能力。重點是你能夠承受多少打擊而同時保持進步。」
+
+北京不想看到的，就是你振作，你戰鬥下去，你還有希望。此刻，任何身在香港、且仍然理性冷靜的人仍然抱有希望，為甚麼？
+
+還有另一句來自瑞貝卡（Rebecca Solnit）的 哲言 ：
+
+「不是說我們有希望才去行動，而是我們有行動，才會有希望」
+
+但行動是甚麼意思？根據阿倫特，「去行動」（to act）即是去創造一個起點（to make a beginning）。那是指做些令人驚訝的、意料之外的事，然後那件事便會有自己的生命。別人會受啟發，會接力，因為我們是同心協力地行動的。
+
+可能我們應該提提自己，香港從來都善於抗爭，善於生產行動、創意和驚喜。
+
+2003年，我們有五十萬人走出來反對本來的國安法，嚇了政府一跳。
+
+去年夏天，我們以一場過百萬人的遊行嚇了全世界一跳。然後，我們又發動了一場二百萬人的壯麗遊行，再次嚇倒世界，也使政府撤回法案。
+
+這是個世界上最資本主義的城市之一，但我們令人驚訝地建立了許多新工會，在抗衡政府時組織自己和保護自己。
+
+這是成功的，我們今年初使政府嚇了一驚。有很多醫護人員持續罷工去迫使政府封閉口岸，使我們免受病毒的侵襲。
+
+我們使幾百道 連儂牆 在香港和世界各地盛放。我們發展了 黃色經濟圈 去尋找持續示威的方法。我們早前也橫掃了 區議會選舉 。
+
+我們拒絕被馴服。自由不是沒有代價的，但我們得到的是靈魂。
+
+請各位好好照顧自己。我們之所以有希望，就是因為我們會行動。我們要穩住自己，重新振作，好好活著去準備未來的戰鬥。
+
+> 原文出處：[為何香港未死](https://zht.globalvoices.org/2020/05/31/33412/)｜授權：CC BY 3.0
+
+
+---
+## 趕走居家隔離憂鬱 俄羅斯人瘋臉書社團重新創作名畫
+
+*2020-05-14*
+
+Izoizolyatsiya臉書社團發起名畫再創作的挑戰，變成一股舉國狂熱. 數以千計的俄國人利用日常生活中常見的物件，以滑稽和古怪的方式，重新創作知名的藝術作品。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2FIzolyatsiya_Kahlo-800x450.png&q=75)
+
+芙烈達·卡蘿的自畫像 (1940), 由RuNet的使用者瑪麗亞.莫羅佐娃重新創作 (2020年4月25日)， 取自臉書社團 Izoizolyacia的截圖。
+
+看更多全球之聲針對 新冠肺炎對全球所帶來影響 的專題報導。
+
+在1861年，俄國作家杜斯托耶夫斯基曾寫下：「美麗可以拯救世界。」一百五十年後的今天，這句話看來還有待商榷，但有一件事情可以確定，美麗的事物的確可以在全球流行新冠肺炎期間，把我們從外面的世界抽離出來。
+
+當世界各地的人民被命令待在家中，他們正在尋找創意的出口，好不受無聊和憂鬱的侵擾。改造一張特定照片的挑戰正如野火一般在社群媒體燃燒：利用日常生活的家庭用品，重新創造有名的藝術畫作。
+
+在這股浪潮中，口罩和溫度計這兩樣新冠肺炎的象徵物，成為重新創作名畫最主要的道具。一個戴著上頭用麥克筆畫出嘴巴的口罩的男人，出現在孟克的名畫〈吶喊〉中，賦予這幅畫家庭生活的風格，捲筒衛生紙（不亞於這時代的象徵）被用來作為一名正端坐在鋼琴面前男子的假髮，則是擬仿主角為莫札特的一副名畫。這些只是俄羅斯的臉書團體 “ IZOIZOLIZACIA ”【1】展現不受拘束的創意的少數例子。該團體的臉書頁面已在俄羅斯變成一股舉國狂熱，這麼說絲毫不誇張。
+
+#изоизоляция pic.twitter.com/3G7tzFTj9r
+
+— Vogel (@Artwings31) April 21, 2020
+
+這個團體的名字是俄語「隔離」和「視覺藝術」兩詞彙的混合物。迄今有五十萬名成員加入，每天發布的貼文超過一百則。雖然這個充滿趣味性的社團的成員大多是俄羅斯人，但它卻在這個不確定性高漲的時代，連結了來自世界各地的人們。Izoizolyatsiya的口號說明了一切，一個行動受限制、創意卻沒有界線的群眾所成立的社團。團體的成立者是三十八歲的卡特琳娜.切亞迪諾娃，對於社團只設下幾項規則，創作時使用的物件，必須是家中可以找得到的任何東西、不可以使用修圖軟體，也不許以俄羅斯藝術家馬列維奇的畫作〈黑色方塊〉為藍本，除非創作的方法 真的很有趣 。
+
+舉例來說，在俄羅斯數位巨頭Mail.Ru上班的切亞迪諾娃之所以會發起這項挑戰，起自於在臉書上分享了一張她丈夫的照片，裏頭他成了戴著一頂草帽的文生.梵谷自畫像的主角。當她向朋友要求以自己的方式演繹知名畫作，許多人都起而嘗試。為了將數量龐大的創作整合起來，她3月30日創設了臉書專頁。僅在一天的時間內，加入該網頁的成員就超過了兩萬五千人。
+
+在一場上月17日接受俄羅斯 RBK 新聞台的 訪問中 ，切亞迪諾娃強調，不單單只是她一個人在經營社團，「我們有十一名後台管理員，讓社團從美國到紐西蘭，每天的每個時刻都能持續運作。」她說：「這是來自世界各地的朋友們共創的巨大成果。」
+
+成員的國際化反映了一個事實， Izoizolyatsiya只是諸多如病毒般散播的藝術挑戰的化身之一。自從新冠肺炎開始流行，世界各地許多畫廊紛紛用其在社群媒體上的帳號，發起相似的倡議。
+
+不令人訝異，Izoizolyatsiya的成員特別喜愛俄羅斯和前蘇聯時期的畫作。「似乎我們在這個團體裡，多了一點自我嘲諷的精神。」切亞蒂諾娃在一場接受RuNet Echo的訪談時坦承。
+
+事實上，許多被分享、受到再創作的俄羅斯名畫中，有著狂野的創意和自我批判的意味。瓦西里·韋列夏金的名作 〈戰爭的巔峰〉 ，那一個個推疊成山丘般的骷髏頭，透過創意的改造，被散落的樂高玩偶人頭所取代。另一幅畫則出現了一隻貓，假冒前蘇聯領導人列寧和大家打招呼的模樣。伊凡.希施金所繪的 〈松林的早晨〉 中在松林內攀爬的熊群們，則被小熊餅乾和生菜鋪成的背景來表現。
+
+接受再創作的也有一些不出自俄國畫家筆下的畫作， 〈最後的晚餐〉 中的使徒們，被再創作為對抗疫情的醫護人員；李奧納多.達文西的名畫 〈救世主〉 ，畫中穿著文藝復興時期衣衫、手中捧著水晶球的耶穌基督，則由一名身穿相似衣衫的女模特、手握的水晶球被替換成一瓶酸黃瓜所構成。有些臉書使用者則穿上芭蕾舞短裙，重新演繹竇加描繪 芭蕾舞者的知名畫作 。其他人則戴上蘇聯毛帽，描繪梵谷 割耳自殘後的自畫像。
+
+這場名畫再創作的挑戰，促使許多參加者對家中日日隨手可得的物件更具有實驗精神。一名來自以色列的臉書使用者在再創作的作品中濃妝豔抹、擺出 薩爾瓦多.達利 的神態，搭配紙做的時鐘，模擬達利畫作中溶解變形的時鐘。另一名女性使用者重新創作了但丁·加百列·羅塞蒂的 〈潘朵拉〉 ，畫中女子手持的金色盒子被替換成麥當勞的外帶盒。 一幅美國抽象表現主義畫家傑克森.波拉克的畫作 ，則改由一堆枯樹枝重新詮釋。
+
+在這個社團中最受歡迎的貼文 ，其中之一來自娜塔莉亞.謝夫成科，她以放在塑膠袋上的蝦子和胡桃，重新創作亨利.馬諦斯1910年所繪製的名畫〈舞蹈〉，獲得三萬九千人按讚。
+
+許多被重新賦予想像的藝術作品，也變成那些因隔離政策被關在家中的業餘模特兒【2】的自拍照。入鏡的大都為配偶、伴侶、寵物、祖父母以及嬰兒。 Izoizolyatsiya的臉書頁面充滿了一張張在尋覓連結的寂寞臉孔，很顯然地，他們透過這個社團找到了連結。
+
+一如社群媒體上所有掀起熱潮的活動，這項挑戰提出了屬於自己的疑問：名畫的再創作只是一股轉瞬即逝的狂熱，還是當中存在著想與藝術和其他人產生連結、更為深刻的需求？切亞迪諾娃認為是後者。「一方面，這場藝術挑戰確實是一場遊戲」她斷言：「但它同時也是與不受時間侷限的藝術創作，產生連結及建立關係的一種不同的方式，並在這個社群中尋得慰藉。」
+
+1、 IZOIZOLIZACIA，來自俄文的изоляция，意為隔離。
+
+2、原文為 Amateur Models ，指被隔離在家的俄國民眾，由於他們出現於再創作的藝術作品中，因此以業餘模特兒比喻。
+
+![COVID-19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75)
+
+This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
+
+這篇文章屬於俄語網路回聲計畫的一部分，此計劃的目的是全球之聲為了解讀俄語網際網路所進行 所有文章 ·
+
+> 原文出處：[趕走居家隔離憂鬱 俄羅斯人瘋臉書社團重新創作名畫](https://zht.globalvoices.org/2020/05/14/33162/)｜授權：CC BY 3.0
+
+
+---
+## 從巴西、科索沃到菲律賓　居家隔離民眾如何透過窗口抗議
+
+*2020-05-02*
+
+在新冠肺炎的疫情中，世界各地的民眾利用敲擊鍋碗瓢盆的方式，吸引政治人物和決測者的注意力......
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2FBolsonaro_%C3%A9_alvo_de_panela%C3%A7o_durante_pronunciamento_sobre_coronav%C3%ADrus_-_YouTube_-_2020-04-13_19.22.34-800x450.png&q=75)
+
+3月24日，巴西總統在電視上舉行全國性演說時，巴西民眾在自家陽台上抗議的畫面。 圖片:德國之聲(Deutsche Welle)在Youtube頻道上的新聞截圖。
+
+看更多全球之聲針對 新冠肺炎對全世界所帶來影響 的專題報導。
+
+當你在閱讀這篇文章的此刻，極有可能，你同時也正在進行居家隔離。當世界各國政府爭相搶著欲使新冠肺炎蔓延的速度放緩，全球有 三分之一人口 正身處於一種與社會隔絕的狀態。從2019年12月第一起 新冠肺炎病例 在中國確診後，迄今，此疾病已奪去數十萬人的性命。
+
+人權團體以十分警惕的態度看待居家隔離，他們呼籲政府在這限制民眾人身自由的特別時期，應更小心警慎。但就這件事情來說，卻是一個矛盾的問題。當公眾示威恐帶來染上新冠肺炎的危險，民眾要怎樣才能確保，政府官員不會以緊急事態為名濫用職權？
+
+幸運的是，人民已經發現了其他表達己見的替代方案。從科索沃到西班牙，巴西到菲律賓，在陽台上或窗口前敲打鍋子，興起成為新冠肺炎流行肆虐期間，攫取政府注意力的安全方法。
+
+當然，這樣的抗議方式早已不是什麼新鮮事了。根據歷史學家埃瑪奴耶.弗雷克斯紀載，早在1830年，這樣的抗爭形式即首度在法國被目睹。當時法國共和黨人士就以敲擊廚房用具所發出的噪音，作為反抗國王路易-菲利普一世篡位登基的訊號。在法國這種抗議方式被稱作 charivari .
+
+這種反抗方式很快流傳到世界其他地區。1961年，阿爾及利亞爆發脫離法國殖民的獨立戰爭，當中一場抗爭行動即以 「鍋子之夜（the night of the pots）」 之稱，獲眾人得知。其他這類的抗爭行動曾發生在1971年，由阿言德統治下的智利；2012年在加拿大魁北克的 一場學生示威 ，以及2013年期間，土耳其的 占領蓋其公園運動 。今日這樣的抗爭手段在拉丁美洲特別受到歡迎，在當地被稱為 Cacelorazo 【1】 ， 巴西則為 Panelaço 【2】 。
+
+在科索沃，當地民眾 每晚在自家陽台敲擊鍋碗瓢盆已持續了一個星期 ，藉此表示對當前政局的不滿，在發布緊急命令的同時，執政聯盟還忙著爭權奪利。
+
+民眾的抗爭無法使總理避免輸掉不信任案投票，讓科索沃成為新冠肺炎危機下 第一個垮台的政府 。
+
+NEWS – #Kosovo television broadcast live protest of people from balconies, as the voting starts to bring the government down. pic.twitter.com/8tnAuDtJry
+
+— Stefan in Kosovo (@StefanInKosovo) March 25, 2020
+
+新聞快報-#科索沃電視台現場直播人民在自家陽台抗議，因為不信任投票開始令政府垮台。
+
+伴隨政府垮台， 不論是重組新政府還是解散國會，提早舉行大選 ，都得由總統 哈希姆·薩奇（Hashim Thaçi）決定，他是總理被拔離職位最主要的受益者。然而，要在疫病流行期間舉行選舉似乎不可行，也讓許多議題懸而未決。
+
+Motion passed, government collapsed, exposed to extreme uncertainty, quarantined, battling covid19, bracing for an agreement between Kosovo & Serbia. A long list of issues tormenting an average citizen of #Kosovo.
+
+— Donika Emini (@donikaemini) March 25, 2020
+
+不信任案通過，政府垮台，國家曝露在極度的不穩定之中。人民透過居家隔離對抗新冠肺炎，同時接受塞爾維亞和克索沃政府達成的協議。許多議題使人民被痛苦所折磨。
+
+3月19日西班牙國王菲利浦一世對全國人民發表演說，要求人民團結一心對抗新冠肺炎， 西班牙人民來到家中的窗前和陽台上 ，要求前任國王胡安.卡洛斯一世，捐出一億歐元給西班牙公共健康系統， 他被指控 將這筆鉅款存在瑞士的一個銀行戶頭裡，是由沙烏地阿拉伯國王捐贈。
+
+Spain: massive banging of pots and pans protest as the King starts a TV address to the nation. People in lockdown come out to their balconies to reject the Crown's corruption Solo puedo decir #NiVirusNiCorona . #Cacerolada pic.twitter.com/f4hTbz8a2Z #CoronaCiao
+
+— Jorge Martin (@marxistJorge) March 18, 2020
+
+西班牙:當國王在電視上發表演說時，大批民眾敲擊鍋碗以示抗議，處於居家隔離狀態的人民來到自家陽台上，反抗王室貪汙。我只能說#不再有冠狀病毒、 #Cacerolada、 #冠狀病毒掰掰。
+
+數天之後，也舉行了 一場類似的抗議活動 ，反對西班牙總理佩德羅.桑切斯和他所領軍的政府，批評其對新冠肺炎大流行的處理方式。
+
+Cacerolada de hace un rato. Pedro Sánchez DIMISIÓN, en Capitán Haya, Madrid. pic.twitter.com/FqD80On5sJ
+
+— Alfredo Martínez (@alfmartinx) March 21, 2020
+
+敲擊鍋碗瓢盆的聲響持續了一陣。佩德羅.桑切斯下台，在馬德里的 Capitán Haya。
+
+上月首日， 右翼和極右派人士再次於社群媒體上以標籤 #cacerolada21h ，號召民眾在自家陽台上 抗議 政府對新冠肺炎危機的處理方式。然而，此號召只在西班牙的某些地區取得少數的成功，不然就是不了了之。
+
+從3月17日開始，大約每天晚上八點都可以聽見鍋碗瓢盆的敲擊聲從民眾的居所發出不絕於耳的迴響，這是為了 抗議 總統波索納洛在這座擁有兩億人口的國家，所提出處理新冠肺炎疫情的政策：
+
+“Bolsonaro out!” says downtown São Paulo.. pic.twitter.com/KTS2SoYO71
+
+— Euan Marshall (@euanmarshall) March 18, 2020
+
+抗議發生的第一個晚上，其實比社群媒體上預訂的原始日期還要提前一天。在這座腹地廣大的國家，從北橫跨到南的各城市，就連四年前曾以敲擊廚房用具的方式， 要求彈劾 前左派總統迪爾瑪·羅賽芙的鄰近地區，也聽得到人民的怒吼：「滾下台，波索納洛！」
+
+隔天18日晚間，抗議才進行了半個小時，波索納洛竟試著將這種反抗行動顛倒過來解釋，指民眾敲擊鍋碗瓢盆是在表達對政府的支持。
+
+- O jornal Hoje (TV Globo) e Veja on line, divulgam, de forma ostensiva, PANELAÇO hoje às 20h30 contra o Presidente Jair Bolsonaro. – Mas a mesma imprensa, que se diz imparcial, NÃO DIVULGA outro PANELAÇO, às 21h A FAVOR DO GOVERNO JAIR BOLSONARO.
+
+— Jair M. Bolsonaro (@jairbolsonaro) March 18, 2020
+
+- 今日新聞 (全球電視台) 和 Veja雜誌也實事求是的報導了當天晚上八點半反抗雅伊爾·波索納諾抗爭。- 但同一份報刊，聲稱自己沒有立場偏頗，並沒有報導當晚九點鐘另一場敲擊鍋碗瓢盆，表達對雅伊爾·波索納諾政府支持的抗爭。
+
+巴西總統完全 輕視這個流行病的威力 ，稱新冠肺炎只是小感冒一場，並對報導疫情的媒體和社會隔離措施貼上「歇斯底里」的標籤。巴西數州的道路已被封鎖，橫跨州際的巴士則暫停行駛，活動被取消學校也被關閉。
+
+自從WHO在3月11日宣布新冠肺炎為流行病後，波索納諾已對全國發表了三場電視演說。他所傳遞的訊息被描述為令人感到 困惑不解 和 反覆無常 。有時他直接批評各州州長，有時又呼籲大家要團結一心。
+
+過去兩星期，波索納諾改而呼籲各學校和商家重新開張，並捍衛垂直隔離 — 只針對染病的高危險群採用的一種方法 — 並同美國總統川普一樣， 提倡使用大量的氯喹【3】來對抗新冠肺炎， 儘管缺乏足夠的科學證據 證實其有效性。
+
+在支持者和相機的圍繞下，波索納諾數度巡行首都巴西利亞，和支持者交談及握手。在最近一次於四月十日的出訪，他則 聲稱 ：「沒有人可以限制我來去的權利。」
+
+國會的盟友和領導則抨擊波索納諾對世界衛生組織的建議充耳不聞。
+
+一個由城市窮人組成的團體Kadamay，組織起噪音接二連三響起的抗爭行動，藉此強調政府 運送補給食物的速度過慢 。國家處於封鎖令之下，雖然目的是為了對抗新冠肺炎，但也擾亂了街頭攤販以及黑市工人的營收生計
+
+由於欠缺如何更進一步幫助窮苦人家的明確方法，促使Kadamay組織該場抗爭行動，當中包含了在家敲擊空鍋子。在這場抗爭獲得網路的支持後，3月22日， #ProtestFromHome 的標籤開始在推特上瘋傳。警方則 指控 Kadamay的作為是在對抗菲律賓。
+
+抗議活動也要求對新冠肺炎進行大規模的檢測，並優先運送救濟物資給受疫情影響的地區。
+
+在阿根廷，也可以聽到廚房用具被敲擊的聲音，抗議對抗新冠肺炎、進行居家隔離期間， 攻擊女性的暴力案件增加 。有數千名女性 參加抗爭 ，並要求在此危急時刻，降低政府官員的薪水。
+
+Este lunes por la noche, se escuchó un cacerolazo en diferentes barrios de Buenos Aires. Bajo la consigna #Ruidazo , se pidió la reducción de los salarios del sector político en medio de la pandemia del coronavirus pic.twitter.com/RpQQ24oyYp
+
+— CNN Argentina (@CNNArgentina) March 31, 2020
+
+週一晚上，在布宜諾斯艾利斯不同地區都可以聽到 cacerolazo 的聲音 。在 #Ruidazo 的標簽下，出現了應該在抗疫期間刪減政府部門薪資的呼聲。
+
+敲擊鍋碗瓢盆，也是許多烏拉圭人用來要求政府提供新冠肺炎災情之中最弱勢民眾， 社會保護措施 的方法，雖然有其他民眾 以播放國歌和大聲鼓掌 來抵制 ：
+
+Con himno y tutti #SuenaUru guay #uruguay #montevideo #cacerolazo pic.twitter.com/tLcMhbcytC
+
+— Hernis (@hernisuy) March 26, 2020
+
+帶著讚美的心祝福所有人 #願烏拉圭好運 #烏拉圭 #蒙特維多 #cacerolazo
+
+正當全球民眾為了對抗新冠肺炎的這場戰役而聯合，現在要發動街頭抗爭幾乎是不可能的事情，但透過敲擊鍋碗瓢盆的抗議手段，也讓他們得以團結在一起。
+
+![COVID-19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75)
+
+This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
+
+> 原文出處：[從巴西、科索沃到菲律賓　居家隔離民眾如何透過窗口抗議](https://zht.globalvoices.org/2020/05/02/32963/)｜授權：CC BY 3.0
+
+
+---
+## 獅子山共和國廢除長達10年的禁止懷孕女孩上學禁令
+
+*2020-04-29*
+
+獅子山共和國終於廢除禁止懷孕少女上學的歧視性政策，以此做為建立更具包容性國家的起點，處理了針對年輕女性的不正義行為。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2F1600px-Sierra_Leonean_School_Girl.jpg&q=75)
+
+圖為在獅子山共和國鄉下，一名年輕有抱負的女學生排隊準備上課。照片由 Geraint Hill 提供， CC BY-SA 4.0. 。
+
+2020年3月30日，獅子山共和國總統Julius Maada Bio連同該國教育部長David Moinina Sengeh一同 宣布 ，立即終止一項針對視覺可辨懷孕少女以及青少年母親的入學禁令；此前，該禁令已施行10年。
+
+自2018年4月開始執政的獅子山總統Bio表示，他所領導的政府正在計畫創造更為包容的國家。
+
+人權觀察(Human Rights Watch)的資深兒福權益研究員Elin Martinez是這樣 評論 獅子山政府這次改變：
+
+透過終止這項10年來讓懷孕少女及青少年母親無法上學的禁令，獅子山政府終於處理了長久以來的不正義。這項新措施讓每一個女孩都有機會去達到自己完全的潛力，成功得到教育。
+
+2018年5月17日，Equality Now、Women Against Violence Exploitation in Society (WAVES)、Child Welfare Society和Institute for Human Rights and Development in Africa等非政府組織共同向西非國家經濟共同體(ECOWAS)法院申訴獅子山共和國針對懷孕女孩的上學禁令，終致這次 決定 的誕生。
+
+2019年12月，ECOWAS法院認定獅子山共和國因禁止懷孕女學生上學， 違反了懷孕女孩的受教權 。
+
+非政府組織 Equality Now 評論 了法院的裁決：
+
+在法院這次簡潔但強大的裁決中認定，政府不止實施了一項歧視性的政策，阻止懷孕女孩上學，同時也未成功根據內戰後所實施的降低青少年懷孕全國策略(National Strategy for the Reduction of Teen Pregnancies)來採取措施降低青少年懷孕的情況。
+
+更甚者，法院認定了獅子山政府歧視女孩，竟以設置女孩專屬的學校，提供次優的課程，並限制女孩僅能修學4門科目，每週也只能上3天課。
+
+媒體The East African在2019年5月7日 報導 ，ECOWAS法庭以過遲提出辨護對獅子山政府罰款1萬美元。
+
+在1991年到2002年的 漫長內戰 之後，獅子山又在2014到2015年間遭受伊波拉病毒的襲擊。在病毒流行期間，有許多年輕女性遭受到 性暴力及性侵 ，並產下這些暴力行為帶來的孩子。根據聯合國發展計畫的一項 研究 ，在伊波拉危機期間，該國的青少年懷孕率增加了65%。
+
+未婚青少女也會與已婚男性進行性交易以取得財務上的安全。
+
+在獅子山醫學暨聯合健康科學學院(College of Medicine and Allied Health Sciences)微生物學系任教的公衛專家Mohamed Hashim Rogers曾 為文討論 這個危機以及是何原因驅使年輕女性尋找已婚男性：
+
+她們選擇與那些有能力在財務上資助她們的男人發生關係，因為這樣能讓部分年輕女孩在不同工作環境的訓練上取得優勢。我在2019年5月於首都自由城(Freetown)亞伯丁(Aberdeen)社區與該地年輕女孩進行的討論便揭示了這些判斷。
+
+網友Yanoh Jalloh 評價 了Rogers的洞見，指出那些選擇以年長已婚男性交往的年輕女孩，父母的角色其實在她們生命中也推波助瀾：
+
+我可能要補充說明，父母並不總是會「不祝福」這些關係。通常的情況是，父母會睜一隻眼閉一隻眼，或是鼓勵這種關係，因為這樣能夠減輕他們的財務負擔。這就是爭議所在，因為有時年輕女性/女孩遭到剝削，這樣一來才能夠照顧她們的家庭。我們不該忘了伊波拉危機，有許多女孩因此成為孤兒，生命中缺乏父母親般的角色，因此被其他親戚推向甜心爹地的手中。
+
+2015年7到8月間，獅子山共和國政府以及聯合國人口基金共同在獅子山共和國14個行政區 進行的研究 驗明了在這2個月中懷孕及生產的青少年。在14,386名女孩當中，最年輕的只有11歲。
+
+在2019年12月西非經濟共同體法庭首次宣布該禁令違反了女孩及婦女權益之後，許多網友認為這項判決是一項勝利，紛紛做出回應：
+
+Victory for #girls in #sierraleone . #overwhelmed that #ECOWAS court has ruled the ban on #pregnantgirls from #school is a violation of rights and must be revoked. Proud of the effort of this movement that’s stayed consistent and principled in fighting this ban. #SaloneTwitter
+
+— Chernor Bah (@Cee_Bah) December 12, 2019
+
+獅子山共和國女孩的勝利。開心聽到ECOWAS判決認為禁止懷孕女孩上學的禁令是違反權益之舉，必須要被廢除。很驕傲這項持續專注於對抗這項禁令的運動達到了這樣的成果。
+
+而AND在回應其留言時，則質疑了懷孕女孩去上學一事是否合宜：
+
+Do you think it's a cultured thing to see teenage pregnant girls going to school with their peers? Can you take you girl child to a school where lot of girls are going to school with pregnancy?
+
+— ADN (@PrezoChi) December 13, 2019
+
+你認為看到懷孕的青少女和同學一起上學是一件有教養的事嗎？你會讓你的女兒進入一所有許多懷孕女同學的學校讀書嗎？
+
+但在2020年3月時，David Moinina Sengeh在推特上推文支持「基進包容」：
+
+@PresidentBio & @MOBSSE_SL has overturned policy implemented by the previous govt in 2010 that prevented pregnant girls from attending school. We'll replace w/ policies of #RadicalInclusion + #ComprehensiveSafety . #Data4DecisionMaking #SDG4 #SDG5 We'll transform education in SL pic.twitter.com/9lAHorGG8R
+
+— David Moinina Sengeh (@dsengeh) March 30, 2020
+
+BIO總統以及獅子山共和國教育部廢除了前政府於2010年實施的懷孕青少女不得上學的禁令。我們將會以基進包容以及全面安全的政策來取代。我們將會改變獅子山共和國的教育。
+
+而慈善工作者Miriam Mason-Sesay 也貼出了應該要保障所有女孩安全的訊息：
+
+So many collaborators to bring this off!! Congratulations to us all. Let’s keep them safe during this new closure so they can benefit ?????
+
+— Miriam Mason-Sesay (@MiriamMasonSesa) March 30, 2020
+
+有這麼多人合作讓這件事發生！！恭喜我們所有人。在這個新開始，讓我們保障所有女孩的安全，這樣她們才能從中得益
+
+雖然獅子山共和國的民眾都在慶祝ECOWAS這次的決定，人權觀察提醒全世界，在非洲地區仍有部分國家的懷孕或已為人父母的青少年 被剝奪 了人權，求學的權益就是其中一項：
+
+在全非洲，學生因為懷孕或是身為母親就被拒於學校大門之外…2018年11月，世界銀行因為對坦尚尼亞排除懷孕少女以及青少年母親求學現象的擔憂，扣押了坦尚尼亞政府申請的3億美金中等教育領域貸款。
+
+然而，在女權團體近3年來持續對於坦尚尼亞類似上學禁令的抗議之下，2020年4月7日，坦尚尼亞 政府決定允許懷孕女學生繼續上學 ，以此做為接受世界銀行5億美元貸款的條件。
+
+> 原文出處：[獅子山共和國廢除長達10年的禁止懷孕女孩上學禁令](https://zht.globalvoices.org/2020/04/29/33038/)｜授權：CC BY 3.0
+
+
+---
+## 數位行動、繪畫以及全國性抗議：墨西哥女性如何抗議性別暴力
+
+*2020-04-27*
+
+針對女性的暴力行為持續提高是墨西哥女性運動最重要的挑戰。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2FZocalo8MFrase-2-800x450.jpg&q=75)
+
+照片拍攝於2020年3月8日墨西哥城舉辦的一場國際婦女節遊行上。文字寫著：「我們代表著那些不再存在於此的人的聲音。」
+
+查看全球之聲對於 拉丁美洲女性如何對抗性別暴力 的特別報導。
+
+在墨西哥，每天至少有 10名女性 被謀殺。有超過27%的墨西哥女性是 性暴力受害者或是遭到於公開場合的性騷擾 。在那裡，對女性的暴力行為 不斷增加 ，相關行為大多 未受懲罰 。
+
+面對這樣的情況，墨西哥女性決定要罷工抗議：2020年3月9日，她們消失在公共場所中、消失於他們的工作崗位、學校、生意場、社交網絡以及她們的日常勞務中，後者大多是被忽視、未獲報酬的必要且具生產力事務，像是 照護或是家務工作 。
+
+這次行動目標是要展示出女性於經濟及社會上的重要性，透過模擬她們的缺席，強迫大眾思考墨西哥的 女性失蹤 議題。
+
+這次示威活動是由來自海邊行政區維拉克魯斯(Veracruz)的女性主義團體 Brujas del Mar (海上女巫)於社交媒體上所發起的，其參與標籤是# UnDíaSinNosotras (#AdayWithoutUs/沒有我們的一天)；該州是墨西哥2019年通報 最多起殺害女性事件 的一州。
+
+A post shared by Las brujas del mar (@brujasdelmarver)
+
+[傳單上的文字寫著：「在第9日，沒有女性會動作。#沒有我們的一天/#ADayWithoutUs。全國罷工。街上一個女人都不會有。沒有一個女人會去工作。沒有一個女孩會去上學。沒有一個女孩會在大學裡。沒有一個女人會去購物。2020年3月9日。」]
+
+如果我們停止了，這個世界就會停止轉動。讓我們一起加入這起具有象徵意義的示威活動，讓我們在這麼一天停下我們的活動，這樣他們就能理解他們忽略了這近52%的人口。
+
+以 Animal MX digital media 的 Sorora collective 的話來說，這起示威的目的是：
+
+hacer visible la violencia estructural que vivimos las niñas y mujeres en el país. Para enfatizar el impacto de nuestra ‘ausencia’ en un sistema patriarcal-capitalista que cosifica y comercializa nuestros cuerpos y que se sostiene por el trabajo de cuidados no pagados y la precarización laboral de las mujeres.
+
+要讓這個國家中女孩及女性所經驗到的結構性暴力讓人看見；要強調出我們「缺席」會對這個父權-資本主義系統所帶來的影響，這個系統一直將我們的身體物化、商品化，同時也被女性的無償照護工作以及就業不穩定所支撐著。
+
+薩帕塔民族解放軍( Zapatista Army of National Liberation ，EZLN)的原住民女性也響應了這次號召，在3月1日發表了一份聲明，文中解釋了這類女性主義行動的意義：「如果我們多辦幾次、辦得更好，那會有怎樣的結果呢？因為有時，痛苦及憤怒並不總是跟隨著絕望或放棄而來。跟隨而來的可能是行動的組織。」
+
+#EZLN #NuevoComunidado
+
+NO NECESITAMOS PERMISO PARA LUCHAR POR LA VIDA.
+
+Las mujeres zapatistas se unen al Paro Nacional del 9 de marzo.
+
+Comandantas y Coordinadoras de Mujeres Zapatistas del EZLN
+
+https://t.co/ICffxDdJyT pic.twitter.com/5FDDxaADT1
+
+— Enlace Zapatista (@notienlacezap) March 1, 2020
+
+薩帕塔民族解放軍薩帕塔女性分隊的指揮官及協調員。
+
+各地的女性主義行動在2020年2月接連不久先後發生的 兩起駭人聽聞殺害女性事件 之後 重新得到了動能 ：25歲的Ingrid Escamilla遭伴侶殘忍殺害，而其遺體的高清照片遭流出刊登於小報之上；而另一起事件是年僅7歲大的Fátima Cecilia Aldrighett在所就讀的小學門口被綁架，其遺體在某條公共道路旁的塑膠袋中被尋獲，其上有性虐待及折磨的痕跡。
+
+在Ingrid Escamilla受侵犯的遺體遭媒體公布之後，推特上出現了一個 倡議活動 企圖將尊嚴帶回她的生命中：
+
+Amigas, una vez vi un caso de un feminicidio a una chica de EEUU en el que filtraron las imágenes de su cuerpo y sus familiares y amigos compartían fotos de cosas bonitas para que cuando buscaran su nombre no aparecieran las desafortunadas fotos. Así que aquí les va un spam.
+
+— Cit (@citcitcitcit_) February 12, 2020
+
+朋友們，我曾聽過一起美國發生的謀殺婦女事件，當受害者遺體的照片被外流到媒體手上時，她的親友在網路上分享美好事物的照片，這樣一來，當人們在網路上搜尋她的姓名時，那些不幸的照片就不會出現，而是被標記為垃圾資訊。
+
+#IngridEscamilla #IngridEscamila #ingridescamillacuerpo pic.twitter.com/9yAQyDsbNM
+
+— rebeca🌸 (@rebcap_) March 1, 2020
+
+因此這起倡議活動便成形了，數百名推特用戶開始以#IngridEscamilla的標籤來分享美麗的照片；這樣一來，就避免相關搜尋會找到她被殘忍傷害遺體的可能性。
+
+就如同 Signa Lab 這個專門於網路分析的 大學計畫 所言：
+
+Ingrid fue brutalmente asesinada. Entre el coraje y dolor, las redes se convirtieron en espacios de propagación del horror. La inteligencia y los afectos colectivos irrumpieron para apagar el horror y exigir justicia.
+
+Ingrid遭到殘忍謀殺。在勇氣及痛苦當中，社交網絡成為散布恐懼的空間。而智慧以及集體情感於此處介入，終止了恐怖，尋求正義。
+
+Estoy llorando por culpa de @citcitcitcit_ y su hermosísima idea #IngridEscamilla pic.twitter.com/OLeRV8aboP
+
+— Mala Madre (@malamadremx) February 12, 2020
+
+我因為 @citcitcitcit_這個美麗的想法而落淚
+
+其他相關行動包括將墨西哥城的黛安娜女獵手噴泉( Diana Cazadora )及哈利斯科州Jalisco瓜達拉哈拉城Guadalajara的密涅瓦噴泉( La Minerva )等標誌性雕塑染成紅色的象徵行動：
+
+La Diana se pintó de rojo. Los feminicidas nos han arrebatado a miles de mujeres, pero su memoria sigue viva.
+
+No vamos a parar hasta que dejen de matarnos. No vamos a parar hasta que dejen de violentarnos.
+
+No vamos a parar hasta ser LIBRES.
+
+pic.twitter.com/24uLLvn8g6
+
+— Mariana Limón (@marianaliru) March 7, 2020
+
+黛安娜被漆成了紅色。殺害女性的犯行將數以千計的婦女從我們身邊帶走，但她們的記憶會持續下去。
+
+除非他們停止殺害我們，我們不會停止。除非他們停止強暴我們，我們不會停止。
+
+#ZONALocal | Este sábado la fuente de la glorieta de La Minerva amaneció teñida de color rojo junto con una lona que dice “México Feminicida”, frente a la avenida Vallarta ⚠⬇⬇ pic.twitter.com/rLX4KeTriL
+
+— ZONA 3 (@zona3noticias) March 7, 2020
+
+2020年3月的一個週六，在巴亞爾塔大道(Vallarta Avenue)的的密涅瓦溫泉被漆成了紅色，並張貼起了一條橫幅，上面寫著「墨西哥殺害女性」(México Feminicida)。
+
+除此之外，在墨西哥城舉辦的 國際婦女日大遊行 之前，一群女性倡議人士在首都中心廣場，也就是遊行通常的終點，塗畫上部分被謀殺婦女的姓名：
+
+Hoy #8M nombramos a todas las que nos faltan, a las que hoy no pueden marchar con nosotras, a las que nos arrebató la violencia patriarcal. Todas ellas tienen un nombre, una cara, una historia. Hoy sus nombres son el grito de justicia. #NiUnaMenos pic.twitter.com/JAv9koE8nn
+
+— Ixchel Cisneros Soltero (@Chelawuera) March 8, 2020
+
+今天，3月8日，我們列出所有我們想念的人的名字，她們無法和我們一起參加今天的遊行，她們因為父權暴力而被帶離了我們身邊。她們全都有自己的名字、臉孔及故事。 今天，她們的名字是對正義的呼喚。
+
+此處列出的幾個例子說明了墨西哥女性在面臨逆境時，如何決定利用網絡及集體力量來陳述她們的憤怒，並組織起來對抗性別暴力。
+
+> 原文出處：[數位行動、繪畫以及全國性抗議：墨西哥女性如何抗議性別暴力](https://zht.globalvoices.org/2020/04/27/32709/)｜授權：CC BY 3.0
+
+
+---
+## 巴爾幹媒體跨域合作　共同發起反假訊息運動
+
+*2020-04-23*
+
+該聯盟的成員來自北馬其頓、希臘、塞爾維亞、科索沃與阿爾巴尼亞，並致力於與鄰近國家的相似組織共同合作。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2FBalkans.A2003225.0945.500m-764x600.jpg&q=75)
+
+巴爾幹地區衛星影像；來源： NASA Visible Earth
+
+國際事實查核聯盟（International Fact-Checking Network）將4月2日訂定為「 國際事實查核日 」 （International Fact-Checking Day），而就在今年國際事實查核日，包含馬其頓倡議組織「 蛻變基金會 」（Metamorphosis Foundation）在內，共有9個來自巴爾幹半島國家的組織，共同發起巴爾幹地區第一個跨域反假訊息倡議「巴爾幹反假資訊聯盟」（Anti-Disinformation Network for the Balkans，簡稱ADN-Balkans）。
+
+該聯盟的成員來自北馬其頓、希臘、塞爾維亞、科索沃與阿爾巴尼亞等，並致力於與鄰近國家的相似組織共同合作。
+
+雖然部分創始成員同時為國際事實查核聯盟的成員，並簽署過《 事實查核守則 》（Code of Principles），但 ADN-Balkans的成員資格其實不限於事實查核機構，他們也樂於與公民社會團體、媒體與學校等機構合作。
+
+在歷史背景複雜的巴爾幹地區，整合民族與語言上的隔閡很不簡單。創始組織們因而共同發表 宣言 ，強調在假訊息不斷變形與造成跨域影響之時，巴爾幹地區應該採取更開放的跨域觀點來應對，進而符合各國不同的文化與政治背景。
+
+在過去兩年中，全球之聲與共同發起ADN-Balkans的蛻變基金會及來自塞爾維亞的「 真相儀表板 」（Istinomer）等兩個組織一同報導過數起虛假資訊事件，包含匈牙利是如何資助希臘、北馬其頓與斯洛維尼亞所發生的 假訊息活動 ，以及 俄羅斯是如何影響塞爾維亞媒體 ，藉此滲透這些前南斯拉夫國家（post-Yugoslav countries），讓俄羅斯得以透過 健康雜誌 與其他方式擴張其軟實力。為此，全球之聲「 公民媒體瞭望台 」（Civic Media Observatory）計畫正以巴爾幹半島做為試驗調查地區。
+
+ADN-Balkans在過去兩年中，持續增強與其他組織進行雙邊與多邊合作的力道，部分創始成員也加入了這樣的合作網路之中。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fmreza-thumb-web-1-800x255.jpg&q=75)
+
+ADN-Balkans的創始成員包含來自北馬其頓的 Metamorphosis 、 Truthmeter.mk 、 Portalb.mk 及 Meta.mk ；來自阿爾巴尼亞的 Faktoje.al ；兩個來自科索沃的組織與其新聞媒體： Crno beli svet （CBS）與 KALLXO 入口網站及其創辦者 Internews Kosova ；來自希臘的成員則有新聞素養中心（News Literacy Center）支持的 JAJ.gr 、 Thessalonian Ellinika Hoaxes 、 和平新聞研究室 （ Peace Journalism Lab）以及 南歐數位通訊實驗室 （Digital Communication Network SouthEast Europe Hub）。
+
+ADN-Balkans的創始成員包含兩個全球之聲的內容夥伴，分別是來自北馬其頓的「蛻變基金會」（Metamorphosis Foundation）與來自賽爾維亞的「 真相儀表板 」（Istinomer）。
+
+聯盟成員也有來自族群多元的科索沃，如科索沃事實查核組織「 Internews Kosova 」、以阿爾巴尼亞語製作新聞的「 KALLXO 」以及使用賽爾維亞語的入口網站「 Crno beli svet」 （簡稱CBS）。
+
+來自阿爾巴尼亞的權威事實查核機構「 Faktoje.al 」也是ADN-Balkans的創始成員，而ADN-Balkans也有四個來自希臘的成員：位於雅典聚焦新聞素養工作的「 JAJ.gr 」、希臘頂尖事實查核服務機構「 Thessalonian Ellinika Hoaxes 」、賽薩洛尼基亞里士多德大學（ Aristotle University of Thessaloniki）大眾傳播與新聞學院的 和平新聞研究室 （ Peace Journalism Lab）以及 南歐數位通訊實驗室 （Digital Communication Network SouthEast Europe Hub）。
+
+> 原文出處：[巴爾幹媒體跨域合作　共同發起反假訊息運動](https://zht.globalvoices.org/2020/04/23/32991/)｜授權：CC BY 3.0
+
+
+---
+## 居家隔離中的阿根廷女性 齊聚窗口抗議性暴力案件增加
+
+*2020-04-22*
+
+阿根廷自上月三十日進入強制居家隔離後，因遭受性暴力而撥打求助專線的女性增加了六成之多。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2Fruidazo-800x450.png&q=75)
+
+阿根廷公共新聞電視台(Televisión Pública Noticias)在 Youtube 頻道上的截圖。
+
+閱讀更多全球之聲關於 拉丁美洲女性如何反抗性暴力 的專題報導。
+
+阿根廷人進入 居家強制隔離 已有十多天，以此作為防範新冠肺炎的方法。這段期間阿根廷女性集結力量，抗議隔離期間， 性暴力案件發生件數增加 。上個月三十日，當天晚上六點鐘，阿國全國多座城市被一場名為 ruidazo【1】 的抗議聲浪所包圍。女性利用哨子、鍋碗瓢盆以及其他用來做家事的工具製造出噪音，來到自家窗口前、門廊及陽台上，表達關注。
+
+根據布宜諾斯艾利斯省女性、性別政策及性別多元部部長 艾斯特拉.狄亞茲(Estela Díaz) ，當首都布宜諾斯艾利斯進入封城首日，針對性暴力所設置的求助電話，撥打人數即增加六成。 非政府組織聚會之家( La Casa del Encuentro) 則表示，阿根廷從三月二十日到四月二日這段期間，至少發生了 十二起女性謀殺案 。三月二十五日，在布宜諾斯艾利斯南部城鎮拉奴斯，一名女性受害者和她七歲大的女兒的 遺體被發現 ，引發社會群情憤怒。
+
+在 FiloNews新聞網站所刊登的這篇文章裡 ，對於所有在隔離期間前十天發生的女性謀殺案，有更詳細的描述。
+
+A post shared by FEB Echeverría (@febecheverria)
+
+#Ruidazo 反對所有女性遭謀殺和因仇視女性所引發的暴力
+
+https://www.instagram.com/p/B-X1vSQAD8f/
+
+和我的女兒在一起 #Ruidazo #防疫隔離( #curentena ) #我待在家中(#YoMeQuedoEnCasa) #性別暴力(#ViolenciaDeGénero) 是一種 #流行病( #Pandemia )。 #你們的男性沙文主義正在奪人性命(#TuMachismoMata)
+
+面對尋求幫忙的呼聲以令人恐慌的速度激增，以及受害者因加害者就在身邊而無法報案的困難，阿根廷國家、女性及多元化事務部提供透過Whats App和電子郵件建立通報的 另類管道 。 紅色口罩 (barbijo rojo) 則變成一種密語，讓女性在全國藥局都能透過此密語傳遞自身需要幫助的訊息。
+
+女性主義者 疾呼 更多的支持，並要求政府針對性別暴力採取行動。同時，其他聯盟 也讓飯店成為 處於極端案件女性的避難所，但這類空房並 不充足 。
+
+https://twitter.com/ArganarazNoel/status/1244745395105927174
+
+暫時關閉且空無一人的飯店應該變成女性的避難所, 孩童和非二元性別群體【2】正被強迫與施暴者一起隔離。 #左派呼求( # LaIzquierdaReclama) 、 #一個都不能少(#NiUnaMenos) 、 #Ruidazo
+
+社群媒體上充滿了支持的訊息，直稱厭惡女性所引發的暴行和謀殺是一種流行病。
+
+https://twitter.com/ferdecarolis1/status/1244741334331805698
+
+多數的女性謀殺案就發生在我們家中。數以千計的女性和孩童和毆打他們、以及以各種各樣方式虐待他們的人住在同一個屋簷下。你們並不寂寞！！ #Ruidazo、 #一個都不能少(#NiUnaMenos)
+
+A post shared by Maca Torres – ilustración (@macattorres)
+
+在居家隔離十多天的日子裡，就發生了十二起女性遭謀殺案。今天（指上月三十日）晚上六點，讓#ruidazo 從我們家中的窗口前、陽台上和社群媒體發出怒吼之聲。如果你是名女性且深陷暴力的處境，請打0-800-888-9898 這支二十四小時的免付費電話。讓我們攜手向前，讓所有人安全的進行居家隔離。 #防疫隔離也要捍衛女權(#CuarentenaConDerechos) 、 #一個都不能少(#NiUnaMenos) 、 #女性主義者注意(#AlertaFeminista) 、 #暴力事件進入緊急狀態(#EmergenciaEnViolencia)
+
+https://twitter.com/Paulaguala1/status/1244686608210722817
+
+今天讓我們從窗口、門廊和陽台上嘶吼出我們的憤怒。 #一個都不能少(#NiUnaMenos) #Ruidazo
+
+https://twitter.com/floor_lagos/status/1244736028252004352
+
+你對我們有所虧欠。 #在沒有性暴力的陰影下進行防疫隔離( #CuarentenaSinViolenciaDeGénero ) 、 #Ruidazo 、 #一個都不能少(#NiUnaMenos)
+
+https://twitter.com/tatyanaale/status/1244684034195836937
+
+在進行居家隔離過去的十幾天裡，有十一名女性遭到殺害. 參加今天晚上六點的 #Ruidazo , 讓我們的聲音被聽見，在你們家中的陽台、窗戶或是露臺，懸掛反對仇視女性所引發之暴力行為的海報。 #一個都不能少(#NiUnaMenos) 、 #紅色口罩 (#BarbijoRojo)、 #待在家中( #QuedateEnTuCasa )
+
+https://twitter.com/FundHuesped/status/1244732085098733568
+
+我們雖在隔離，但我們並不非孤單無助。我們以加入 #RUIDAZO 的行動，訴求 #一個都不能少(#NiUnaMenos)、 #建立居家隔離的安全聯絡網路( #AislamientoEnRed ) 、 #緊密的團結在一起( #EstamosCerca )。
+
+![COVID-19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75)
+
+This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
+
+> 原文出處：[居家隔離中的阿根廷女性 齊聚窗口抗議性暴力案件增加](https://zht.globalvoices.org/2020/04/22/32879/)｜授權：CC BY 3.0
+
+
+---
+## 生活在邊緣的烏茲別克羅里人
+
+*2020-04-22*
+
+羅里人這個少數民族居住在烏茲別克社會的邊緣，經常單純因為其種族就受到歧視。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F01%2FIMG_1504.jpeg&q=75)
+
+圖為來自烏茲別克南部省份蘇爾漢河州( Surxondaryo )羅里人社群的一名年輕男子。照片版權屬於Aleksandr Barkovsky，經授權使用。
+
+烏茲別克是中亞地區數個帝國及國家的搖籃，這個特色反映在該國超過3千萬的 多種族人口 當中。雖然該國人口大多數為烏茲別克族，國內仍有近50個其他民族居住，羅里人( Luli 或 Lyuli)就是其中一個民族。這個少數民族居住在烏茲別克社會的邊緣，經常單純因為其種族就受到歧視。
+
+據信羅里人與分布於歐洲及中東地區的羅姆人(Roma)及辛提人(Sinti)是血緣分支，但羅里人的起源較模糊。也因此，目前該社群的英語命名仍少有共識。在俄文當中，最常使用的詞彙是цыгане，這個字通常翻譯成英語中的Gypsies；但因為大眾認為吉普賽是帶有貶義的稱呼，大多已改用羅姆人(Roma)來代替這個詞彙。
+
+根據烏茲別克研究者Kamilla Zakirova一項於2019年所進行的 研究 ：
+
+中亞的(羅姆人)通常被稱為羅里人。羅里人則以Mughat(拜火教信徒，意指祆教徒)來自稱。他們居住在中亞地區已有數百年，先祖遷徙自今日巴基斯坦龐遮普(Punjab)地區。目前並不存在有任何關於羅里人人口的當代數據，因為該民族並未參與政府人口普查，也有為數不少的羅里人從未取得合法身份證明文件。
+
+我訪問了俄羅斯裔的概念藝術家暨行動人士Aleksandr Barkovsky；他對羅里人相當好奇，以該社群為主題拍攝了一系列短片。以下為刪減後的訪談內容。
+
+Filip Noubel：羅里人社群現今面對的主要社會議題為何？
+
+Александр Барковский: Проблема образования – негласное решение с обеих сторон о недостижимости образования и отчасти его ненадобности. причины этого происходят по вине обеих сторон, как цыган, в основном из-за их патриархальных принципов, когда глава клана авторитарный мужчина имеет единственное право голоса и принимает решение не в пользу получения образования, а чаще всего в пользу сложившихся правил диаспоры. В обществе доминирует идея того, что цыгане «люли» сами сделали свой выбор не в пользу получения образования и давать им возможность учится и получать различные профессии не имеет никакого смысла. Хотя при опросе самих цыган «люли» можно узнать, что среди них есть большой процент желающих изменить свою судьбу. Взрослые цыгане говорят, что хотят для своих детей «лучшей судьбы» и понимают, что этого можно добиться при получении хорошего образования.
+
+Aleksandr Barkovsky： 教育的問題。該社群中存在一種未言明的共識，認為教育本就是不可及，某種程度上也是不被需要的。有兩方面的原因造成這樣的想法，由於羅姆人維持著父權制的傳統，因此男性做為宗族領袖會掌握所有權威，做出不尊重教育而是偏好遵循已建立於社群中規則的決定。大多數人認為因為羅里人自己選擇不接受教育，所以給他們機會去求學、學習不同技術是毫無意義的。但如果進一步對其社群進行調查，就能發現其實有許多羅里人渴望改變生活。成年人會說他們想要「為他們的孩子創造更好的生活」，並理解到要達到這個目標的唯一方式就是接受品質優良的教育。
+
+FN：這是否表示羅里人兒童真的無法接受教育？
+
+AБ: Большая проблема цыган «люли» это дети лишенные детства. В семьях цыган «люли» детей рожают много, но выживают из них только половина иногда меньше. Уже с первых недель жизни мать берет ребёнка с собой в город где она ходит целый день летом под палящем солнцем зимой под снегом, в одной руке держа ребёнка, а другой прося милостыню. Таким образом ребёнок можно сказать что с молоком матери уже впитывает в себя картину мира попрошайничества, лишений, унижений и бесконечных побоев.
+
+AB： 其中一個最大的問題在於，羅里兒童的童年被剝奪了。羅里人家庭會生很多孩子，當中只有一半或更少數的孩子能活下來。從孩子剛出生幾週起，羅里母親會帶著孩子上街，可能是頂著熾熱日頭或是冒著雪天嚴寒，一手抱著孩子，另一隻手向人乞討。因此，羅里兒童從乳汁中就吸收到印象是一個由乞討、匱乏、羞恥以及不斷挨打的世界。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F01%2Funnamed-25.jpg&q=75)
+
+圖為在烏茲別克南部省份 蘇爾漢河州 ，到社區學校上學的羅里男孩。照片由Aleksandr Barkovsky提供，經授權使用。
+
+AБ: Статус женщины в цыганском обществе не равноправен статусу мужчины. Женщина не имеет те же права, но имеет много различных обязанностей. Цыганские женщины вынуждены рожать много детей хотят они этого или нет, и только так они могут получить уважение в цыганском обществе, когда первый вопрос, который задают цыганской женщине это сколько у неё детей? Единственный шанс на образование, которое она может получить это получить его до замужества, что бывает крайне редко. Так же существует огромная проблема ранних браков среди цыган, когда девушку уже в 14-15 лет отдают замуж.
+
+AB： 在羅姆人社會中，女性無法獲得和男性一樣的地位。她們沒有享受同樣的權利，但她們有許多義務要遵守。她們必須要罔顧個人意願，盡己所能多生養子女，因為在羅姆社群中，大家庭能夠得到尊重，另外他人看待女性的第一個問題就是她們生了多少孩子。女性只有在結婚前有接受教育的機會，而這樣的機會實則稀少。這特別是因為她們通常很年輕就結婚了；女孩大概在14或15歲時就進入婚姻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F01%2FIMG_2995-800x533.jpeg&q=75)
+
+圖為一對羅里夫婦在烏茲別克首都塔什干郊外的一處帳篷營區。照片由Aleksandr Barkovsky提供，經授權使用。
+
+FN ：在羅里人的生活當中，宗教扮演著重要角色嗎？
+
+AБ: Цыгане «Люли» позиционируют себя как мусульмане сунниты, читают намаз и отмечают все религиозные исламские предписания и праздники. В светском же исламском обществе узбеки так и таджики дискриминируют их как единоверцев, считая их «не истинными» мусульманами из-за их языческого прошлого, кастовой системы, огнепоклонничества. Понимание ислама цыганами «Люли» носит скорее контекст народного ислама с элементами языческого прошлого которые и по сей день имеют место в жизни цыган.
+
+AB： 羅里人被認為是遜尼派的穆斯林。他們奉行祈禱，以及其他的宗教要求及慶典。在世俗穆斯林社群中，羅里人因為宗教儀式中的異教元素、種姓制度以及對火的崇拜，被烏茲別克人及塔吉克人歧視，不被認為是「真正的」穆斯林。羅里人社群對伊斯蘭教義的理解是偏向於通俗的伊斯蘭精神主義，並結合了信奉伊斯蘭教之前的元素，這在今日羅里人的生活中仍可看見。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F01%2FIMG_3002-800x535.jpeg&q=70)
+
+圖為一個羅里人家庭在復活節時於塔什干的一個俄羅斯東正教墓地裡；在傳統中，這一日要在墓碑附近進食。照片由Aleksandr Barkovsky提供，經授權使用。
+
+FN：政府對於該社群所面臨的社會議題採取了什麼處理方式？
+
+AБ: Проблема социальной незащищенности цыган «Люли», от части в том, что о них никому ничего не известно в обществе. Где они проживают и в каком количестве? От суда следует что власти могут вести любую политику по отношению к цыганской диаспоре и это всегда будет оставаться незамеченным. Поэтому для соблюдения их конституционных прав, необходима прозрачность ситуации и максимально возможная её информативность.
+
+AB： 羅里人缺乏社會保護的主要原因相當簡單，那就是幾乎沒有人了解他們。他們住在那裡？他們有多少人？無論政府採取怎樣的政策，都不會有效的。這就是何以要保護這群人的憲法保障權益，就需要先從透明度以及更多資訊的了解做起。
+
+> 原文出處：[生活在邊緣的烏茲別克羅里人](https://zht.globalvoices.org/2020/04/22/32487/)｜授權：CC BY 3.0
+
+
+---
+## 反制錯誤報導武漢肺炎資訊的媒體　馬來西亞政府下令採取「強硬措施」
+
+*2020-04-22*
+
+「實行極其嚴厲的審查制度，顯示出了政府在這個危機時刻的不安」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fkkmm-800x389.png&q=75)
+
+畫面擷自馬來西亞通訊及多媒體部（Ministry of Communications and Multimedia ，簡稱為KKMM）網站。
+
+閱讀更多全球之聲關於 武漢肺炎衝擊全球 的專題報導。
+
+馬來西亞國家安全法庭指示警方與該國通訊及多媒體部（Ministry of Communications and Multimedia ，簡稱為KKMM），要採取「強硬的措施」，來打擊發佈關於「嚴重特殊傳染性肺炎」（COVID-19，本處使用台灣衛生福利部疾病管制局翻譯，多數華語地區簡稱「武漢肺炎」，中國稱「新冠病毒」）的失真報導的新聞網站。馬來西亞公民社會團體對這項聲明表達了擔憂。數家媒體也批評了政府發佈的一個圖表，這個圖表詳細羅列了所謂「假新聞」的類型，其中包括批評政府的貼文。
+
+2020年4月1日，馬來西亞國防部長依斯邁沙比利（Datuk Seri Ismail Sabri Yaakob）宣佈，KKMM和警方接到指示，要 採取強硬措施 來打擊發佈「混淆視聽和失真新聞內容」的新聞網站。他解釋道，向公眾提供關於武漢肺炎的準確訊息非常重要。
+
+多個公民社會團體批評了這項政策， 警告 此舉直接地打壓了言論自由。
+
+A disproportionate response by directing punitive actions against media institutions can be counter-productive as it could shut down the flow of information and related public discourse that is crucial in dealing with public health issues.
+
+[馬來西亞政府]下令使用不合比例原則的懲罰性措施來對付媒體，最終可能會弄巧成拙。這種小題大做的方法，可能會切斷資訊與相關輿論等有助於解決公共衛生問題的關鍵訊息的傳播。
+
+他們也質問為何部長的聲明中僅針對新聞網站，並且補充說道，讓政府來決定媒體報導的內容是否失真，是件很危險的事。
+
+Governments cannot be the sole arbiters of truth by having the power to arbitrarily decide what information can and cannot be in the public domain and what has been “misquoted” or “misreported.”
+
+政府不應該專斷地決定哪些訊息可以讓公眾知曉，哪些信息又是被錯誤地引用或者是假新聞，從而成為訊息真實性的唯一裁判者。
+
+國際人權組織「 第十九條 」（Article 19）馬來西亞分部即敦促政府，當國家在對抗武漢肺炎時，要保護媒體的工作。
+
+The gov will lose their credibility when they start attacking media& journalists.The gov must make efforts to protect the work of journalists. Journalists&media are front liners that work hard to provide info to the public and their work must be protected instead of undermined.
+
+— ARTICLE 19 Malaysia (@Article19Msia) April 12, 2020
+
+在公共衛生危機期間，一個獨立、自由、安全的媒體是不可或缺的。媒體和記者在向民眾傳遞資訊方面有非常重要的作用，有助於提升向公眾傳播政府的政策和公共衛生建議時的效率和訊息準確性。
+
+當政府開始攻擊媒體和記者時，這個政府就會失去公信力。政府必須採取措施來保障記者的工作。記者和媒體處在前線為民眾提供消息，他們的工作必須得到保護，而不是受到打壓。
+
+4月10日，馬來西亞新聞局（Jabatan Penerangan Malaysia）發佈了一張 資訊圖表 ，告知大眾哪些訊息是假新聞。下列幾種內容會被認定為假新聞（ 由獨立新聞中心〈Centre for Independent Journalism，簡稱CIJ〉翻譯）：
+
+[content that] brings down the dignity and image of an individual, the reputation of an organisation and the country; instills hate towards the ruling government and leaders; relates to the infrastructure of critical information about the country; involves teachings of extremist beliefs; touches on the sensitivity of religion and race; and contains elements of pornography, gambling and lies.
+
+抹黑個人的尊嚴、形象、組織和國家名譽；煽動對政府和領導者的不滿；和國家重要資訊相關的基礎設施；教唆極端信仰；觸及關於地區和宗教的敏感問題；包含色情、賭博和詐騙等元素。
+
+獨立新聞中心指出，這份由該國新聞局發佈的內容明細，可能會導致對於言論自由的 迫害 。
+
+The dangers of generalising and listing the alleged ‘types’ of ‘fake news’ alludes to tactical attempts by the government at cracking down legitimate speech aimed at crushing dissent or differences of opinion or disproportionately restricting various forms of expression.
+
+這件事的危險性在於：歸納和列出所謂「假新聞」的「類型」，暗示著政府正在進行打擊合法言論的策略性嘗試，以期摧毀異議和歧見，或過當地限縮不同形式的表意自由。
+
+馬來西亞老牌人權組織「國民警醒運動」（Aliran）表示，這件事 反映 了政府的不安全感：
+
+We take issue especially with the government’s attempt to punish those whose criticisms are deemed to have caused ‘distrust in the ruling government’.
+
+Resorting to censorship, especially in its extreme form, in a time of crisis reflects the insecurity of the government of the day.
+
+我們尤其關注政府在懲罰批評意見的企圖，因為他們認為這些批評造成了「對當局的不信任」。
+
+實行極其嚴厲的審查制度，顯示出了政府在這個危機時刻的不安。
+
+馬來西亞國會議員法米‧法德濟（Fahmi Fadzil）也對政府部門提出了質問。他在 臉書 上寫道：
+
+Is the government saying we can no longer comment or be enraged when a minister says warm water can help kill the Covid-19 virus?
+
+Or if when there are graphics released by the government that invites wives to address their husbands while mimicking the voice of Doraemon?
+
+When it’s right, it’s right. When it’s wrong, it needs to be corrected.
+
+政府的意思是不是，當一名部長說溫水能夠殺死病毒時，我們不能評論或表示不滿？
+
+或者當政府發佈了一份圖解，建議妻子們透過模仿哆啦A夢的聲音來教育他們的丈夫？
+
+這名議員 指涉 的，是最近一位部長宣稱喝溫水可以殺死這個病毒，還有一則建議家庭主婦們模仿哆啦A夢的聲音來防止家庭暴力的政府資訊。
+
+獨立新聞中心已經 起草 了一篇詳盡的宣言，說明如何在武漢肺炎大流行時，保障言論自由，對抗誤導視聽的內容：
+
+6. “Fake news” – education over prosecution. Dissenting voices must be heard; promote democracy.
+
+Have efficient/broad channels of information from the govt and media for the public to verify info and report misinformation
+
+Repeal/amend laws that arbitrarily stifle speech!
+
+— CIJ Malaysia (@CIJ_Malaysia) April 9, 2020
+
+6.「假新聞」－識讀教育的成果往往剩餘直接法律制裁。異議是必須被傾聽的；如此才有辦法促進民主。
+
+政府和媒體應該設計多種訊息渠道，用來驗證和回報假訊息。
+
+本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
+
+![COVID-19](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75)
+
+This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
+
+> 原文出處：[反制錯誤報導武漢肺炎資訊的媒體　馬來西亞政府下令採取「強硬措施」](https://zht.globalvoices.org/2020/04/22/33009/)｜授權：CC BY 3.0
+
+
+---
+## 防堵新冠疫情居家隔離  俄女性主義者憂家暴案激增
+
+*2020-04-16*
+
+俄羅斯正壟罩在新冠肺炎肆虐的恐懼之中， 但對許多進行居家隔離的俄國女性來說，她們首要的任務是在家庭暴力如地方病蔓延的這座國家裡，奮力求存。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2FSPB_DomesticViolence_Protest2020.png&q=75)
+
+今年一月，俄羅斯女性聚集在聖彼得堡反對家庭暴力。圖片©： 聖彼得堡女性主義陣線聯盟 / Instagram . 經授權而使用。
+
+閱讀更多全球之聲關於 新冠肺炎衝擊全球 的專題報導。
+
+隨著新型冠狀病毒的感染病例在俄羅斯日漸增多, 該國的許多城市都下達了封鎖令。在寫這篇文章的此時此刻，在Yandex所發表的 自我隔離地圖 上，所有俄羅斯的大城市都獲得四到五分的成績，意味著街道上幾乎看不見任何人跡。
+
+在疫情大流行的時刻，家應該是躲避期的避風港，但對許多的女性和女孩來說，這意謂著和連續施暴者鎖在同一個屋簷下。
+
+對許多女性和孩童來說，家可以是一個代表恐懼和凌辱的場所。聯合國針對女性暴力的特別調查員杜布拉夫柯娃.西蒙諾維奇(Dubravka Šimonović)表示。近來她則相信，新型冠狀病毒的流行將導致針對女性的暴力犯行上升。放眼全世界，這樣的情況似乎正在發生，在巴西、中國、賽普勒斯、義大利和西班牙，行動分子和地方當局 近日表示，伴隨緊縮和限制公共活動，飽受驚嚇的女性迫切求助的案例呈現爆炸性成長。
+
+俄羅斯將會步上後塵嗎？上個月底，俄羅斯政府負責女性、兒少暨家庭事務委員會的副主席歐科桑娜.普希 金娜(Oksana Pushkina) 指出 ，在俄羅斯全國有十五處處理家暴事務的危機中心，其中多數都因為檢疫隔離的命令而沒有營業。本月2日，九個和家暴受害者合作的公益團體 請求政府 ，儘速保護並支持在防疫隔離期間的弱勢族群。他們要求為家暴受害者成立調解中心，讓避難所繼續運作、發起反家暴的群眾運動、教導執法人員如何處理相關問題，以及讓家暴受害者於防疫隔離期間免於因離開家門而遭罰款或面臨任何形式的逞罰。
+
+近幾年來，俄羅斯在處理這類問題的前景黯淡。人權捍衛者和女性主義者不斷努力，卻無法獲得政府對此議題的認可並提供家暴受者保護。從上世紀九零年代開始，約有四十條相關草案被提議。 2016年一項法案遭否決 ，隔年，在保守派陣營一片捍衛「家庭價值」的聲浪中，俄羅斯下議院 還減輕針對某些形式家暴的懲處 。去年12月，普希金娜和數名行動分子 遞交了一項反對家庭暴力的草案 ，至今仍舊未被採納，還面臨激烈的反彈。
+
+這正是為什麼許多女性主義者 感到 ，俄國根本不以嚴肅的眼光看待家庭暴力。現在，身處弱勢的女性還可能因為違反居家隔離措施，賠上一大筆錢。
+
+在俄羅斯，令人震驚的家暴案件通常會成為新聞頭條，我們可以，而且應當記得 哈帢圖良(Хачатурян )姊妹的案子 ，她們刺殺多年來使兩人飽受性侵害及肢體暴力的父親。2017年12月， 瑪格麗特.格拉切娃 的丈夫剁斷她的雙手；二十四歲的學生 安娜史塔西亞.耶許琴科 ，則慘遭她六十三歲的教授同時也是伴侶的奧列格.索柯洛夫剁下頭部。
+
+這幾起案件自然吸引大眾的關注。但除了這些案例，比較不那麼驚悚的犯行則天天上演，卻很少被討論，因此在俄國家暴案件的確切數字是個未知數。
+
+某些案件可能或是致命的。透過採用新聞報導提及的數據，獨立網站 femicid.net 試圖以它們自己的方式去計算。根據其2019年針對俄羅斯殺女案（女性遭謀殺）的 報告 （這份報告也分享在 自由之聲 新聞網上），參考去年1月到1月25日公開的資料顯示，共有1461起家暴案件以謀殺收場。當中有593件是由受害女性的枕邊人所犯下，73件出自前任親密伴侶的毒手，266起的加害者為家庭成員，另外332起則是熟人所為。這些數字比政府預估的還要高出許多。
+
+這些數據無法從俄國內政部取得。俄國刑法中對於以性別為基礎引發的暴力案或殺女案件，沒有任何明確的定義，因此要理出這類問題的全貌相當困難。這類案件會消融在其他類的案件中。例如，一名被丈夫毆打後死於醫院的女性，不會被認為是在家暴過程中慘遭謀殺的受害者。
+
+Femicid.net去年的報告引用了「2018年俄羅斯男性及女性統計(Men and Women of Russia-2018)」——由俄羅斯聯邦國家統計局( Federal State Statistic Service )所提出的一份摘要。當中表示，當年有36200名女性死於外部事故，包括中毒、意外摔落、遭人勒斃、溺水、受傷、觸電、被火紋身以及遭受槍擊等等。報告作者指出，這些案子背後，可能是好幾件被掩蓋起來的殺女案。
+
+儘管在俄羅斯有人會以「女人也會殺人並且以殘忍的手段」作為反駁，然而這份統計報告呈現出來的卻是另一回事。報告中引用了俄羅斯內政部官方資料，顯示女性犯罪率遠遠低於男性（總共相差16%），且由女性犯下極端嚴重的犯罪行為，當中有79%是出於自我防衛（雖然在法庭上，這樣的事實根本不被納入考量）。此外，性暴力的受害者大都由女性組成。
+
+其中最重要的數據在於，一提及謀殺，對俄羅斯女性來說， 犯行最危險的發生地竟是自家屋簷下 。去年發生的1461起案件中，有446件發生在受害女性與其伴侶同居的住所，其他302件則發生在受害者自家。
+
+時至今日，許多捍衛女權的行動分子表示，儘管國家還有其他規定（像是打擊性暴力的方案、安置受害女性的避難所，以及針對施暴者的限制令），俄羅斯在殺女案和家暴案中表現不佳的紀錄，問題不是將不會有所改變，就是變得更為嚴重，除非俄羅斯政府通過一條直接了當禁止家暴的法令。
+
+這場抗爭既關乎俄羅斯的社會規範，也關乎俄國高層政府的統治。就像來自莫斯科女性博物館【1】的 魯芭娃.瑪伊雪娃(Lubava Malysheva)，今年2月8日在自由之聲新聞網發表的一篇 文章 所寫的：
+
+В обществе культивируется представление о том, что повышенная мужская агрессивность и социальная безответственность – следствие мужской природы и неизбежность, с которой ничего невозможно поделать. Но такие идеи противоречат реальности развитых стран.
+
+一套信念正在社會中醞釀，根據這套信念，男性過出界線的攻擊和欠缺責任感是他們與生俱來的天性，是不可避免的特質，沒有方法可以改變。但更為開發國家的真實情況卻駁斥了這樣的信念。
+
+要理解俄羅斯社會把家庭暴力廣泛正常化的行為，只需看看大眾媒體對相關案件的描述。就在今年國際婦女節的前幾日，俄羅斯知名脫口秀「喜劇俱樂部( Comedy Club) 」在節目上演出了一齣搞笑短劇，內容是有關一對夫妻討論該如何度過即將來臨的週末時光。雖然妻子舉出各式各樣的提議，像是購物，丈夫卻對觀眾提出另一種建議：該如何毆打妻子或是幹脆把她殺死。
+
+─ Может заехать в “Ля Моду”? ─ Может заехать в Ля морду? ─ А лучше поедем в IKEA ─ А хочешь, сломаю тебе шею? ─ Заскочим на рынок, тут за углом? ─ А может пырнуть тебя ножом? ─ Только сначала дойдем до банкомата ─ Может расстрелять тебя из автомата? ─ Поехали на Горбушку! ─ Хочешь, ушатаю тебя с вертушки? ─ А может просто пройдемся по магазинам? ─ А может просто облить тебя бензином?
+
+─ 也許我們可以去些時髦一點的地方？ ─ 或許我會一拳揍到妳的臉上？ ─ 或者更好的話，我們可以去IKEA ─把妳的脖子扭斷是個不錯的點子 ─ 我們去逛逛市場吧 ─ 讓我一刀刺死妳 ─ 首先我們去 找個ATM ─ 或許一開始我將把妳射死 ─ 我們可以去買些食物嗎？ ─ 用我的腳踹妳的臉會更好 ─ 也許我們就外出購物 ─ 或者我該用汽油澆滿妳全身，讓妳燃燒
+
+根據前述數據, 這齣短劇變得不再那麼好笑。一個關注女性議題的網誌 9oemarta.ru 讓臉書的女性主義社團注意到這段駭人聽聞的 影片 。這齣短劇遭受了一番嘲諷，卻沒人留下令人驚訝的意見。整體而言，這類厭惡女性的言詞，在俄羅斯的電視台和媒體上相當普遍。
+
+女性主義者對這則影片最普遍的回應多為令人厭惡到難以目賭。這樣的反應是可以理解的，在這座至今仍舊沒有法律保護遭家暴女的國家，電視上涉及家庭暴力的玩笑不只代表了糟透的品味，也哀傷地提醒著人們，這座國家為家暴受害者所做的少之又少。
+
+當女性遭到殺害，發生在其身上的慘案又被當做開玩笑的笑料，宛如身處在另一場現實之中。女性主義者對這種感受再清楚不過。
+
+在這座當前處於防疫隔離期間的國家，首波受到家暴威脅的受害者正逐一浮現。 根據俄國首屈一指、有關家庭暴力資源的線上網站之一nasiliu.net ，本月3日。俄國衛兵扣留了一名殺害其前妻的男子，兩人一起在俄羅斯西北部卡雷利阿共和國(the Karelia region)的首都彼得羅札沃茨克(Petrozavodsk)，進行居家自我隔離。
+
+這有可能不是第一起個案，也將不會是最後一起。非政府組織 Zona Prava中針對女性及兒童權利的協調者瓦倫提娜.佛洛洛娃 告訴俄羅斯的《生意人日報》 ，來自家暴受害者尋求協助的求救電話不會在引入防疫隔離措施的當下立刻激增，但當一個月過去後，卻有可能發生。
+
+Zona Prava是數個最近 增設家暴受害者求助專線 的人權組織之一，很不幸的，這樣的專線日後將被需要。俄國可能需要以封鎖政策來度過新冠肺炎肆虐的危險時期，但對一些俄國女性來說，她們的首要任務，卻是從有如地方病般蔓延俄國的家庭暴力中，奮力求存。
+
+1．莫斯科女性博物館，全名應為 Women’s Museum in Moscow ，是臉書上的一個女性主義粉絲專頁。
+
+這篇文章屬於俄語網路回聲計畫的一部分，此計劃的目的是全球之聲為了解讀俄語網際網路所進行 所有文章 ·
+
+> 原文出處：[防堵新冠疫情居家隔離  俄女性主義者憂家暴案激增](https://zht.globalvoices.org/2020/04/16/32815/)｜授權：CC BY 3.0
+
+
+---
+## 從印尼流亡者到捷克斯洛伐克流行明星：Rony Marton訪談
+
+*2020-04-11*
+
+印尼留學生(Jaroni Surjomartono)在1963年抵達布拉格。在蘇哈托掌權之後，他與其他數百名學者被禁止回國。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fid.globalvoices.org%2Fwp-content%2Fuploads%2F2019%2F12%2FRM_IMG_20191222_154656-2-800x450.jpg&q=75)
+
+圖為Rony Marton在其中一場面對捷克斯洛伐克群眾的表演當中。照片來自Marton的個人收藏，經授權使用。
+
+在印尼，Rony Marton可能不是一個家譽戶曉的名字，但在1970年代的捷克斯洛伐克，Marton吸引了很多觀眾。
+
+1965年，當蘇哈托將軍從蘇卡諾總統手中奪權之時，Rony Marton還只是個在歐洲讀書的印尼留學生。印尼新政府禁止數以百計像Rony這樣的親蘇卡諾學生回到祖國。這造成了印尼史上最嚴重的人才流失。蘇哈托統治的新秩序( New Order )政權執政了32年；後來該政府被指控進行大規模的貪腐以及違反人權行動。
+
+Rony在結束於捷克斯洛伐克的學業之後，在1970年代成了一名流行歌手。
+
+Rony要在蘇哈托政府於1998年垮台之後才有機會 重返 印尼。
+
+印尼全球之聲的Juke Carolina訪問了Rony，聽他分享了他從亞洲到歐洲的旅程，還有他在捷克斯洛伐克這個他後來入籍的國家聲名大噪的過程。
+
+全球之聲(GV)：哈囉，Rony。謝謝你撥出時間接受全球之聲的訪問。請說說你是如何在捷克斯洛伐克成為一名留學生的。
+
+Rony Marton (RM) : Nama saya Jaroni Surjomartono, lahir di Kudus tahun 1943 tapi dari sejak balita hidup di Solo, Jawa Tengah. Setelah lulus SMA sempat kuliah di Universitas Gajah Mada (UGM) jurusan ekonomi perusahaan. Setelah kuliah di kampus UGM di Bulak Sumur Jogja, saya menulis permohonan ke PTIP (kementerian Perguruan Tinggi dan Ilmu Pengetahuan). Awalnya sebagai mahasiswa ke Jepang, namun ternyata program beasiswa ke sana sudah ditutup. Saya kemudian ikut ujian dan pelatihan selama dua bulan sebelum akhirnya menerima telegram bahwa saya memperoleh beasiswa ke Cekoslowakia.
+
+Rony Marton (RM)： 我的名字是Jaroni Surjomartono，1943年出生在古突士(Kudus)，但從幼兒時期我就在中爪哇的索羅(Solo)長大。從高中畢業後，我進入日惹大學(Gajah Mada University，UGM)主修企業經濟。在日惹的布拉克蘇穆爾(Bulak Sumur)校區完成學業後，我寫了一封申請信給高等教育暨科學部(PTIP)，本來是要申請到日本留學的，但該項獎學金計畫終止了。後來我參加考試，接受了2個月的訓練，然後收到了一封電報，告訴我獲得了1963年赴捷克斯洛伐克留學的獎學金。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fid.globalvoices.org%2Fwp-content%2Fuploads%2F2019%2F12%2FRM-with-alumni-PPI-anggota-PPI-Ceko-dan-Yenny-Wahid-800x450.jpg&q=75)
+
+圖為Rony Marton(第一排左邊數來第二位)與多名印尼學生協會(PPI)校友暨捷克共和國分部活躍成員，以及故總統阿卜杜拉赫曼·瓦希德(Abdurrahman Wahid)的女兒同時也是政治人物的Yenny Wahid合影。照片來自Marton的私人收藏，經授權使用。
+
+RM： 我與大概35名印尼學生一起參加了近10個月的捷克語課程。在課程結束後，我們分別進入自己選擇的大學。我進入的是位於布拉格的經濟大學(University of Economics，Vysoká Škola Ekonomická VŠE)。在1965年，我被選為印尼學生協會PPI捷克斯洛伐克分部的主席。1965年9月30日發生了蘇哈托上校及其隨扈推翻蘇卡諾總統的政變，那之後所有PPI成員的護照在1966年中左右都被撤銷。位於布拉格的印尼大使館並未幫我們展延失效的護照。在200名PPI成員中，有近100名決定脫離我們的學生協會，轉而加入布拉格印尼大使館所成立的同名組織。那些決定與大使館站在同一邊的同學的護照都被恢復了效用。
+
+RM： 我們面臨的挑戰包括了為那些不再持有護照的同學要求居住許可、安排讓我們能夠完成學業的許可，以及安排學生住宿。這些是我們對捷克斯洛伐克政府所提出的三項要求。在幾週後，我們得到了令我們相當滿意的回覆，坦白說，甚至還比我們的期望要好。首先：我們的居住許可得到了展延(在沒有有效印尼護照的情況下)，直至我們完成學業。我們在學生宿舍的居住許可也同樣獲得展延。第二：在我們完成學業之後，我們可以選擇留在捷克斯洛伐克，或是搬到另一個國家(捷克斯洛伐克政府會依據聯合國法律，為那些想要搬到其他國家的人安排旅行證件。在捷克斯洛伐克，我們以難民的身份接受國際紅十字會捷克分會的援助，受到保護。) 而那些想要留在捷克斯洛伐克的人，能保證擁有永久居留許可。這些條件相當正面，讓我們的思緒平靜下來，能專心完成學業，並讓我們的人生繼續下去。我個人對當時的捷克斯洛伐克政府非常感激，這個政府並未遺忘它自1930年代以來的歷史傳統，當時捷克斯洛伐克共和國庇護了猶太人以及所有挺身反對德國希特勒納粹的人。
+
+RM： 1966年年底，就緊接在我們的護照被撤銷後，我們與印尼大使館的合約也到期了，居住在捷克斯洛伐克的其他印尼人開始對我們避之唯恐不及。支持蘇哈托的學生也不和我們這個反蘇哈托小團體往來了。我在印尼的父母要到了2或3年後才得知我1965年9月之後所遭遇的困境。他們既悲傷又心歲，但在得知我們能夠留下來並繼續學業後稍稍寬慰了一些(他們原本猜想蘇哈托會在5到10年內被推翻，印尼會迎來民主政府)。我母親在前往麥加朝聖時，中途停留在布拉格看我，並告訴我，鑑於蘇哈托家族在我家鄉索羅的所做所為，我在這段期間內還是不要回印尼。她(聲稱)已接受了我以及她的孫子不在她身邊的事實，只要我們安全活到新秩序政府垮台。我的母親是一個不關心政治的人，但她也能感受到新秩序政權有多殘忍及貪婪。
+
+RM: Sejak dari Indonesia saya berkecimpung di seni musik, main gitar dan menyanyi. Di SMAC 4 Solo saya memimpin band sekolah dengan kelompok koor berjumlah 8 orang pemudi. Di rumah, saya memimpin band gambusan (yang sepopuler dangdut zaman sekarang) dan band lagu hiburan. Waktu saya masuk UGM, saya diplonco ikut kontes nyanyi, saya ikut dan menjadi juara satu. Setelah itu saya direkrut jadi penyanyi Band Gama yang waktu itu sangat populer diantara mahasiswa.
+
+RM： .我從還在印尼求學時就已經開始接觸音樂了，彈吉他和唱歌。在索羅讀高中(SMAC)時，我是學校樂隊隊長，帶領一個由8個女孩的合唱團。在家裡，我帶領一個甘布斯琴(gambus)樂團(現在大家比較熟知的名稱是當杜特琴)，還有一個混合樂團。當我還是UGM的學生時，在一場學生活動中有一場歌唱比賽。我參加了這場比賽，並獲得勝利。我被召募進入一個名為GAMA的樂團擔任歌手，這個樂團很受當時的學生歡迎。雖然在20世紀早期，於捷克斯洛伐克有一些名人居住過印尼島嶼或是從中得到啟發，像是詩人暨作家康士坦丁．比布爾( Konstantin Biebl )，一般捷克斯洛伐克大眾對印尼的認識相對受限。所以只要我有演出，我都會花時間向捷克斯洛伐克觀眾介紹印尼以及它的歷史。我歌手生涯中最難忘的一件事發生在我1975年夏天的演唱會上；當時我在露天場地表演了印尼巴塔克民歌 Sing Sing So ，結果全場4千名學生都跟我一起唱。我也和捷克斯洛伐克知名歌手合作錄製黑膠單曲。從1986年起，我在演唱會上演出的次數變少了。現在，我只在慈善活動上演出，或純粹為了開心而唱歌。
+
+GV：你算是屬於因為新秩序政權而造成的「人才流失世代」。對於這件事有什麼看法嗎？你對印尼未來的期待又是什麼呢？
+
+RM: Brain drain adalah hal positif untuk pihak yang memanfaatkan dan negatif untuk negara asal. Berkaitan dengan situasi yang kami alami tahun 1965, situasi dan kondisi serta sebab dan akibatnya sangat berbeda. Orba melarang kami pulang karena alasan politik dan seandainya kami pulang tentu setidaknya kami akan dipenjara atau dipetruskan (catatan redaksi: penembak misterius , sebuah operasi rahasia binaan Orde Baru) dan kami diluar negeri relatif jauh dari bahaya penghilangan ekstrajudisial. Saya melihat brain drain ini dari kaca mata positif bagi. Bagi saya luka itu masa lalu sudah terbalut oleh waktu dan harapan masa depan. Bagi generasi muda Indonesia, saya harap agar generasi muda berpandangan kritis terhadap apa saja yang terjadi di Indonesia, supaya giat merangkum informasi dan terbuka untuk berdialog sebelum memutuskan pendapat. Jauhkan diri dari fanatisme dan radikalisme apapun bentuknya. Belajarlah dari sejarah bangsa, agar tidak mengulangi kesalahan-kesalahan generasi tua. Sensitiflah terhadap fenomena-fenomena yang ingin memberangus dan merevisi demokrasi dan humanisme.
+
+RM： 以我們1965年的經歷來看，有各種原因造成了多個後果。新秩序政權禁止我們回家，如果我們真的這樣做了(回家)，我們要不是被送進監獄，就是被狙擊手暗殺(作者註：在蘇哈托的新秩序政權下，有一群被稱為 Petrus 的頂尖狙擊手。當局以「保衛公共安全之名」，用這些狙擊手來讓批評者噤聲)；待在海外就表示我們能夠保持人身安全，不受那些法外行動及強迫被失蹤的恐懼所威脅。我是以一種正面的態度來看這種人才外移。對我來說，過去的傷口已隨著時間過去而被癒合，開始寄望未來。對那些印尼年輕世代來說，我希望他們在下評斷之前，能夠對印尼所揭露出來的面向保持批判心態，並能夠搜集資訊，進行開放對話。遠離任何形式的狂熱及極端主義。從我們國家的歷史中學習，這樣一來你們就不會重覆之前世代所犯下的錯誤。對於任何企圖摧毀、修改民主的現象都要保持警戒敏感。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ffr.globalvoicesonline.org%2Fwp-content%2Fuploads%2F2014%2F05%2FBulli_BTE_CreditBaptisteCogitore-200x200.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2012%2F09%2F7850623222_c24a17b2fb_z-120x120.jpg&q=75)
+
+> 原文出處：[從印尼流亡者到捷克斯洛伐克流行明星：Rony Marton訪談](https://zht.globalvoices.org/2020/04/11/32354/)｜授權：CC BY 3.0
+
+
+---
+## 文學做為探索印度-尼泊爾混雜性的入口：作家Prajwal Parajuly訪問
+
+*2020-04-06*
+
+「他們正是書中所寫到的那一群人，說著書中角色所說的語言，而他們成了這本書的讀者。這很感人。這本書觸及到了尼泊爾最偏遠的角落。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F02%2FIMG_3066-800x533.jpeg&q=75)
+
+圖為尼泊爾裔印度籍作家Prajwal Parajuly。照片經授權使用。
+
+印度及尼泊爾兩國間的 邊界達1,750公里 長，對雙邊人民均開放。兩國的鄰近創造出了一種文化及經濟交換上的 複雜關係 ，此外還有關於人民國籍歸屬議題、邊境劃定，以及與中國和巴基斯坦之間的政治平衡。
+
+為了要對這樣的關係有更多了解，我訪問了尼泊爾裔印度籍作家 Prajwal Parajuly ，請他分享他對這個議題的看法；Prajwal Parajuly書寫了關於尼泊爾人以及尼泊爾裔印度認同是如何在全球各地被經驗的相關內容。下面訪問因篇幅緣故而經過刪減。
+
+Filip Noubel：你是一名尼泊爾裔印度籍作家，成長於錫金，以英語書寫；2020年3月，你以代表印度文學的身份被邀請參加巴黎 書展 。你如何看待這種文化及語言聯繫的混合？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F02%2FEC_PARAJULY_FUIR_300RVB-395x600.jpg&q=75)
+
+圖為Parajuly小說《我所逃離的土地》(暫譯，Land Where I Flee)的法語版本書封。圖片經授權使用。
+
+Prajwal Parajuly (PP)： 我是個有尼泊爾血統的印度人，雙親來自不同的國家。另外，我成長在錫金這個1975年才被印度併吞的前喜馬拉雅山小國。我想，要是有人聽見印度國歌《人民的意志》(Jana Gana Mana)時會起雞皮疙瘩，但身處尼泊爾首都加德滿都時比在任何印度大城都還自在，這樣也是能夠被人接受的。對一個國家宣誓效忠，但也與另一個國家有許多共同性，這樣也是可能的。
+
+我認為我的第一語言是英語以及尼泊爾語。我會以英語思考及做夢，但我在祈禱時經常使用的是尼泊爾語。尼泊爾語是一種美麗的語言：我可以無止盡地說出尼泊爾語中豐富的悅耳擬聲詞。我們以galala的聲音大笑。我們用 pyachcha的聲響吐痰。我們坐下時是thyaachakka。我曾經不只一次把我的小說《我所逃離的土地》(暫譯， Land Where I Flee )稱為「一封寫給尼泊爾語的情書」。
+
+能夠做為印度文學的代表出席巴黎書展是很大的殊榮。我喜歡這個展覽中有一個主題國的概念。這能夠將聚光燈帶到人們一般不會拿起來閱讀的書上，這也彰顯了翻譯的重要性。翻譯能夠讓世界保持理智。
+
+FN：你第一本出版的作品《廓爾喀人的女兒》(暫譯， The Gurkha’s Daughter )是一本描繪尼泊爾人生活的短篇小說集，書中人物包括那些移居海外，散居從不丹到紐約等地的社群。你的第二本書《我所逃離的土地》則發生在錫金，但講述的也是關於流亡和回家的故事，更碰觸到了性別定義的相關議題。為何混雜或轉變的身份認同會成為你靈感的重要來源？
+
+PP： 讓我說個故事給你聽。在2011年時，我們一群人造訪了孟買及果亞。那時我們玩得很開心，但我們常遭遇到印度心臟地區居民狐疑的眼光。錫金的首府甘托克(Gangtok)讀音與曼谷(Bangkok)可能有點像，但同樣做為印度人沒理由不知道那裡是哪裡。我們被認為是來自泰國或不丹。許多印度人甚至不知道錫金是印度的一部分。成長於印度東北部的人都會比一般的印度人遭遇到更多關於認同方面的問題。做為一個尼泊爾裔的印度人無可避免地需要在每次談論到自己的種族時，特別強調出自己的國籍。這是為什麼我在《廓爾喀人的女兒》書中每個故事之前都放了一張地圖，也是何以《我所逃離的土地》的每個版本中都含有地圖。這不但是要提醒我那些位在密蘇里州的讀者，也是要讓我那些一般印度讀者看的。印度東北地區在普通印度人的認知當中幾乎只是一個註腳。
+
+我一直對性別認同，還有性取向認同等議題相當著迷。《我所逃離的土地》中有個閹人角色。光是在近幾年出版的作品當中，我就能夠想出至少有其他2本中裡也有出眾的閹人角色。我想每個南亞人都想要寫關於閹人的主題。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F02%2Funnamed-29-800x600.jpg&q=75)
+
+圖為加德滿都知名的博拿佛塔( Boudhanath )，它是尼泊爾最大的佛塔之一。圖片由Filip Noubel提供，經授權使用。
+
+FN：根據你的看法，有那些尼泊爾及印度作家值得更多全球性的關注及翻譯的？
+
+PP：我該從誰開始呢？ Narayan Wagle ，他可能是全世界最暢銷的尼泊爾語作家，絕對值得將他的作品廣泛翻譯。我也會把尼泊爾語作家 Indra Bahadur Rai 列出來。而Tashi Choppel，他最新的作品《如何搜集民間故事》(暫譯， How to Collect a Folktale )剛由Rachna Publications出版，他的作品也值得被全球讀者閱讀。他無疑是尼泊爾最棒的其中一個詩人。其他我推薦的作家有Chetan Raj Shrestha、Sandip Roy 和Sumana Roy。如果是想要透過非小說作品來了解尼泊爾，Sujeev Shakya的《釋放金剛杵》(暫譯，Unleashing the Vajra)是必讀之作。我也很期待Amish Raj Mulmi新書的尼泊爾語版以及中文版。Sanu Lama和來自錫金以及大吉嶺地區的Bir Bikram Gurung，這兩人也值得全球讀者閱讀。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F02%2Funnamed-28-800x600.jpg&q=75)
+
+圖為加德滿都街景。照片由Filip Noubel提供，經授權使用。
+
+FN：你有多部作品被翻譯成其他語言。你與你的譯者合作的緊密程度如何？
+
+PP： 我和我的譯者合作得相當緊密。我很享受有譯者在詮釋我的作品這樣一個過程。我作品法語版的譯者Benoîte Dauvergne和我之前一起在一本名為Jentayu的傑出法語刊物工作。與她一起進行翻譯工作就像是與老友重聚一般。我的父母將我的作品翻成尼泊爾語。我書中的角色常常以尼泊爾語發聲，所以要將這些角色的對話翻成英語對我來說就意味著一種翻譯的過程。從很多角度來看，我的譯者正在翻譯已經翻譯過的對話。譯者是很棒的一群人。翻譯是一種無私的行為。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F02%2Funnamed-30-800x600.jpg&q=75)
+
+圖為加德滿都附近，位於帕坦市的一間書店。照片由Filip Noubel提供，經授權使用。
+
+FN：現在印度及尼泊爾的閱讀文化如何？在西方我們一直聽到獨立書店掙扎著想要生存下去的消息。在南亞情況有所不同嗎？
+
+PP： 你剛好在一個頗為特殊的時期問了我這個問題。我不久前才發現，我作品的盜版版本充斥於市面上。我想我應該還是要感到榮幸，因為這件事突顯出的底線是人們還是有在閱讀。做為一個作家我要面對上百個挑戰，我不認為處理盜版該是其中一項挑戰。過去幾天，我與我的出版社以及經銷商透過電子郵件往來，討論了他們會採取的行動。如果從文學嘉年華不斷增生的情況來看，這是一個身為印度作家會感到興奮的時代。我在我家鄉的書店Rachna Books所看到的場面讓我感到很驚喜。那間書店已經變成的一個觀光景點。想像一下書店出現在必遊景點清單上的情況！人們真的在閱讀，而書本也賣得出去。不久前我到加德滿都，我造訪了我尼泊爾語作品的出版社Nepalaya，看到《廓爾喀人的女兒》的尼泊爾語版本賣出了超過1萬本。這不是很棒嗎？他們正是書中所寫到的那一群人，說著書中角色所說的語言，而他們成了這本書的讀者。這很感人。這本書觸及到了尼泊爾最偏遠的角落。
+
+> 原文出處：[文學做為探索印度-尼泊爾混雜性的入口：作家Prajwal Parajuly訪問](https://zht.globalvoices.org/2020/04/06/32483/)｜授權：CC BY 3.0
+
+
+---
+## 從瑞典到墨西哥：原住民族的語言正在消失
+
+*2020-04-05*
+
+北歐和墨西哥、秘魯相距何止千里，但原住民認同的衰微，卻是兩地皆同。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2Flapland-3959345_1920-800x450-800x450.jpg&q=75)
+
+斯堪地那維亞半島上的原住民（照片來自 Pixabay ／依許可使用）
+
+有多少種語言，就有多少種世界觀；正是透過語言這樣的媒介，一個族群的思想、傳統、習俗、典故，以及這其中所蘊含的種種情感，才得以鮮活起來。因此，語言的存續，對於一個族群的認同來說，至關重要。
+
+然而，根據聯合國教科文組織的 估計 ，目前全世界瀕臨滅絕的語言約有 3,000 種之多。
+
+比方說，目前在阿根廷和智利南端的巴塔哥尼亞地區，能說 Yagán 語 （當地遊牧民族語言）的人便 僅剩一位 ；墨西哥 國家原住民族語研究中心 的資料顯示，可能失傳的本土語言至少有 64 種 ；瀕臨滅絕的歐洲語言，也在 20 種 以上。
+
+而全世界的語言〔事實上〕都面臨到同樣的威脅，在歐美國家也是一樣。
+
+墨西哥的 Yásnaya Elena Aguilar 、 瑞典的 Sofia Jannok 等語言學家和族語工作者認為，一個族群的語言之所以會面臨消亡，是因為：他們的生活環境已經不再能為他們的文化提供養分。
+
+本身便是薩米原住民的 Jannok，就曾經在一場 TEDx 的演說中，向大家揭露過今日原住民所要面對的種種欺壓：
+
+This is how things are in my community, and in every indigenous community around the world. A handful of big corporations, run by people whose main interest is money, are invading our homes and forcing us to move, or simply trying to get rid of us.
+
+這是發生在我們身上、以及全世界所有原住民身上的真實故事：唯利是圖的大型企業入侵我們的家園、逼迫我們離開，或者乾脆就想辦法把我們給除掉。
+
+在世界各地，都曾有原住民站出來譴責這類罔顧人權、奪取土地的行為──包括墨西哥 Rarámuri 族 的生態學家 Julián Carrillo，因為守護 馬德雷山脈 的森林不被盜伐、並且公開反對政府發出的採礦許可，而在 2018 年十月 遭人殺害 ；以及宏都拉斯的 Lenca 族原住民 Berta Cáceres ，因為反對興建可供發電的水壩，而於 2016 年三月遇刺身亡；都曾佔據了全球新聞的頭條。
+
+這樣的例子層出不窮，而〔兇手〕卻往往得以逍遙法外：今年二月 24 日在哥斯大黎加，又有一位 Brörán 族 的原住民社運人士死於武裝暴徒之手；社運人士批評，這都 是政府無能所致。
+
+去年三月，Yásnaya Aguilar 在 眾議院 發表聲明時便曾經 這樣說道 ：
+
+Indigenous languages aren't dying. They're being killed by the Mexican state.
+
+原住民的語言不是自己死掉的；他們是被墨西哥政府給殺掉的。
+
+同年四月，Aguilar 也將該聲明的 Mixe 語逐字稿譯成西文，發表在 全球之聲 。透過這篇聲明，他讓我們看見，原住民語言的消亡「和土地的失去實是休戚相關」。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F02%2Fgirl-891452_1920-267x400.jpg&q=75)
+
+墨西哥 Chatino 族的女孩（照片來自 Pxfuel ／依網站許可使用）
+
+無獨有偶，非政府組織「 全球見證 」以及許多原民權益工作者──比方來自挪威的薩米族人 Eva M. Fjellheim ──也認為， 農業經濟與礦業活動 經常是原住民環保人士遭到殺害的主因；而這些攻擊事件發生的頻率，又 以拉丁美洲為最 。Fjellheim 自己就曾對 Pikara 雜誌 這樣說道 ：
+
+In the last ten or fifteen years, the pressure on our land has grown considerably, and in particular the focus on exploiting energy resources. We've come to realise that we don't have any real rights that protect us in any way.
+
+在過去的 10 到 15 年之中，我們這片土地已經承受了相當大的壓力，其中尤以能源開發為最。我們已經漸漸明白，實際上我們沒有任何權利、也沒有任何保障。
+
+也有一些人認為，對於原住民的歧視在這中間也扮演了關鍵的角色。本身說 Quechua 語的秘魯作家 Pablo Landeo 就曾在 2017 年的利馬國際書展上說過：
+
+Social structures dictate the state of indigenous languages, and this is where discrimination comes in, the feeling of shame that is attached to these languages because they are seen as old-fashioned and backward.
+
+社會結構決定了原住民語言在這中間的位置，而歧視就是這樣來的──當這些語言被看作是過時、落後的，你就很難讓人〔在使用這些語言的時候〕不感到羞恥。
+
+缺乏推廣、難以普及，也是造成歧視的原因。在許多國家──比方說墨西哥──政府通常只會撥出 很少的資金 給原住民的藝文活動；在瑞典，英語、芬蘭語及德語也比本土語言更常成為第二語言的授課選項。
+
+儘管瑞典、挪威和芬蘭等北歐國家與墨西哥和秘魯相隔千里，但原住民語言所受到的排擠、原住民認同和集體記憶所受到的打擊，卻似乎並沒有什麼不同。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F02%2F2368044101_327499e4d8_c-800x450.jpg&q=75)
+
+芬蘭的薩米族人（照片來自 Flickr 用戶 youngrobv ／ CC BY-NC 2.0 ）
+
+值此之際，隨著原住民族語國際年（2019）劃下了句點，聯合國也已宣布：將於 2022 年展開 原住民族語國際十年 的相關活動，以便持續進行原住民語言的推廣、復振。
+
+#Today , following the conclusion of #IYIL2019 , #UNGA adopted the resolution on the rights of #IndigenousPeoples 👉 https://t.co/6cQ1S5vWah which includes, inter alia, proclamation of 2022-2032 as International Decade of #IndigenousLanguages The work continues! #WeAreIndigenous pic.twitter.com/0sid5PAH3a
+
+— UNPFII (@UN4Indigenous) December 18, 2019
+
+#Today （今天），在 #IYIL2019 （原住民族語國際年）劃下句點之後， #UNGA （聯合國大會）通過了有關 #IndigenousPeoples （原住民）權利的一項決議 案 👉 https://bit.ly/38PJo6I ；在各項相關事務之外，聯合國也宣布了：2022─2032 年為 #IndigenousLanguages （原住民族語）國際十年。 我們還有很多事要做！ #WeAreIndigenous （我們都是原住民）
+
+> 原文出處：[從瑞典到墨西哥：原住民族的語言正在消失](https://zht.globalvoices.org/2020/04/05/33592/)｜授權：CC BY 3.0

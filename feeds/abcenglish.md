@@ -18,13 +18,13 @@ A 19-year-old stranded on a jet ski off Rottnest Island for about eight hours ye
 
 
 ---
-## Piastri loses lead on penultimate lap as Verstappen win season finale
+## Piastri loses lead on penultimate lap as Verstappen wins season finale
 
 *2026-12-06｜Michael Doyle*
 
 Oscar Piastri has finished second in the Abu Dhabi Grand Prix, losing the lead to race-winner Max Verstappen on the penultimate lap. Follow live.
 
-> 原文出處：[Piastri loses lead on penultimate lap as Verstappen win season finale](https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Piastri loses lead on penultimate lap as Verstappen wins season finale](https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
