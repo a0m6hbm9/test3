@@ -1,3 +1,33 @@
+## Paul Simon announces final tour of Australia
+
+*2026-12-06｜Al Newstead*
+
+For his "final ever" Australian tour, the revered singer/songwriter will perform his latest album and a selection of hits in capital cities next March and April.
+
+> 原文出處：[Paul Simon announces final tour of Australia](https://www.abc.net.au/news/2026-12-07/paul-simon-quiet-celebration-2027-final-australian-tour-dates/107469090)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Country town 'knocks off New York' to claim gingerbread village record
+
+*2026-12-06｜Andrew Chounding*
+
+A small town in WA has unseated a professional gingerbread builder from New York City to claim the world record for the largest gingerbread village ever made. But it almost did not happen.
+
+> 原文出處：[Country town 'knocks off New York' to claim gingerbread village record](https://www.abc.net.au/news/2026-12-07/pingelly-sets-world-record-for-largest-gingerbread-village/107466796)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Wind change switches focus for Tasmanian east coast fire
+
+*2026-12-06｜Meg Whitfield*
+
+A bushfire burning in "really challenging country" north of Triabunna on Tasmania's east coast is not yet fully contained, while fire crews on Flinders Island hope thermal-imaging aircraft could help identify lingering hotspots.
+
+> 原文出處：[Wind change switches focus for Tasmanian east coast fire](https://www.abc.net.au/news/2026-12-07/tas-triabunna-and-flinders-island-bushfires-monday/107468640)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Historic garden may be home to world's oldest cultivated macadamia tree
 
 *2026-12-06｜Jennifer Nichols*
@@ -8,13 +38,13 @@ In an incredible colonial garden, south-west of Sydney, a survivor of Brisbane's
 
 
 ---
-## Breaking: Volunteer dies in northern NSW fire truck crash
+## Volunteer dies in northern NSW fire truck crash
 
 *2026-12-06｜Cath Adams*
 
 A volunteer firefighter has died in a Rural Fire Service truck crash in far north New South Wales.
 
-> 原文出處：[Breaking: Volunteer dies in northern NSW fire truck crash](https://www.abc.net.au/news/2026-12-07/nsw-rfs-volunteer-dies-truck-crash-tyalgum/107468992)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Volunteer dies in northern NSW fire truck crash](https://www.abc.net.au/news/2026-12-07/nsw-rfs-volunteer-dies-truck-crash-tyalgum/107468992)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -28,13 +58,13 @@ Just days into summer, temperatures are already soaring around the country. We'r
 
 
 ---
-## Days without water, while 'millions' of litres wasted
+## Taps run dry in WA town as 'millions' of litres wasted from leaking pipeline
 
 *2026-12-06｜Chloe Henville and Chris Lewis*
 
 Midwest residents are not sure if they will have water on any given day due to leaking pipes and recurring faults on aging state government pipelines.
 
-> 原文出處：[Days without water, while 'millions' of litres wasted](https://www.abc.net.au/news/2026-12-07/water-outages-wa-midwest-millions-litres-wasted/107456332)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Taps run dry in WA town as 'millions' of litres wasted from leaking pipeline](https://www.abc.net.au/news/2026-12-07/water-outages-wa-midwest-millions-litres-wasted/107456332)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -88,13 +118,13 @@ Many residents required to prepay for their electricity are struggling to keep t
 
 
 ---
-## Programs helping boys young as 12 at risk of becoming DV offenders
+## Programs helping boys as young as 12 at risk of becoming DV offenders
 
 *2026-12-06｜Jordan Bissell*
 
 Domestic violence services say they are seeing an "exponential" increase in demand, both from victims and offenders seeking support.
 
-> 原文出處：[Programs helping boys young as 12 at risk of becoming DV offenders](https://www.abc.net.au/news/2026-12-07/qld-domestic-violence-programs-young-offenders/107452820)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Programs helping boys as young as 12 at risk of becoming DV offenders](https://www.abc.net.au/news/2026-12-07/qld-domestic-violence-programs-young-offenders/107452820)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -158,13 +188,13 @@ The 18-year-old is the sole survivor of a shocking crash that killed four of her
 
 
 ---
-## Live: ASX set to gain ahead of RBA call as Wall Street falls on AI rout, US job losses
+## Live: ASX set to gain ahead of RBA call as Wall Street falls
 
 *2026-12-06｜Stephen Letts*
 
 The ASX is priced for a gain ahead of tomorrow's RBA meeting  while Wall Street stocks were again sold off sharply. Follow the day's events and insights on the ABC News live markets blog.
 
-> 原文出處：[Live: ASX set to gain ahead of RBA call as Wall Street falls on AI rout, US job losses](https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: ASX set to gain ahead of RBA call as Wall Street falls](https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -178,13 +208,13 @@ The death of a baby in a homeless camp at Wagga Wagga sparked an urgent governme
 
 
 ---
-## Traveller from Congo tested for Ebola in NSW poses 'negligible' risk
+## Man being tested for Ebola in NSW alerted public health, authorities say
 
 *2026-12-06｜Tim Fernandez*
 
-A person is being tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo, with the state's chief health officer describing the risk to the public as negligible.
+A man is being tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo, with the state's chief health officer describing the risk to the public as negligible.
 
-> 原文出處：[Traveller from Congo tested for Ebola in NSW poses 'negligible' risk](https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Man being tested for Ebola in NSW alerted public health, authorities say](https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -215,33 +245,3 @@ Lani Pallister makes swimming history, adding the 200m freestyle title to the 40
 Benjamin Netanyahu's main rival for the Israeli prime ministership, Gadi Eisenkot, declares that he has succeeded in forming a new government.
 
 > 原文出處：[Eisenkot says he can form new Israeli government](https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## One man critical, another injured in Melbourne car park double stabbing
-
-*2026-12-06*
-
-Police are looking for up to six offenders after two men were stabbed in a car park in Deer Park on Sunday night.
-
-> 原文出處：[One man critical, another injured in Melbourne car park double stabbing](https://www.abc.net.au/news/2026-12-07/two-men-stabbed-in-deer-park-carpark-confrontation/107468502)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man facing court after axe, box cutter and rope found in fridge at Bondi
-
-*2026-12-06*
-
-A man will face court after the incident, which triggered a police operation during celebrations for the third night of Hanukkah at Bondi Beach.
-
-> 原文出處：[Man facing court after axe, box cutter and rope found in fridge at Bondi](https://www.abc.net.au/news/2026-12-07/nsw-bondi-man-to-face-court-over-fridge-park-incident/107468498)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Chronic pain shatters teen's football dreams, as experts call for data collection
-
-*2026-12-06*
-
-Chronic pain affects about one in five children in Australia but advocates say it is not consistently identified or reported in national health datasets, something they say must change.
-
-> 原文出處：[Chronic pain shatters teen's football dreams, as experts call for data collection](https://www.abc.net.au/news/2026-12-07/australia-yet-to-recognise-chronic-pain-in-line-with-who/107417320)｜授權：版權屬澳洲廣播公司（ABC）及公眾
