@@ -3,8 +3,18 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-06 04:27 UTC
+- 最新文章時間：2026-12-06 04:44 UTC
 
+## https://www.facebook.com/share/r/1J2i5awDf5/
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1J2i5awDf5/
+
+> 原文出處：[https://www.facebook.com/share/r/1J2i5awDf5/](https://cofacts.tw/article/31ati8iaq5l7g)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.facebook.com/share/v/1DvBBRFiNN/?mibextid=wwXIfr
 
 *2026-12-06｜Cofacts 真的假的（社群查核資料）*
@@ -1732,31 +1742,3 @@ https://www.facebook.com/share/r/1AC9hEDvoK/
 https://www.threads.com/share/BBuJe8blIl
 
 > 原文出處：[https://www.threads.com/share/BBuJe8blIl](https://cofacts.tw/article/xtwq3kijb60o)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 索羅斯到底有多邪惡？
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-索羅斯到底有多邪惡？
-
-不說不知：原來在二戰期間，索羅斯曾經有過跟納粹合作的黑歷史。
-
-當時，由於其猶太人身份，索羅斯曾假扮為一名匈牙利農業部官員的基督教教子，以作掩護。而該名官員的工作是什麼？就是負責清點遭沒收的猶太人宅邸財產。
-
-索羅斯後來親口承認，自己也有幫忙充公（confiscate）猶太人的財產。
-
-在 1998 年的一次訪問中，這位金融巨鱷就被問到這段往事。令人心寒的是，當主持人詢問他有沒有後悔的時候，他竟然嬉皮笑臉地說：「一點也不。」（"No feeling of guilt?" "No."）
-
-其實筆者之前也知道，索羅斯不是什麼好東西。但是由於最近他成為熱搜話題，YouTube 給我推了他 30 年前的訪問，這才讓筆者領教到：竟然有人可以邪惡到這個地步。
-
-而這位魔鬼的化身（筆者實在想不到其他表達），就是沈黑熊背後的金主。大家覺得有不有趣？
-
-參考影片
-
-https://youtu.be/Qznc4_NJZ5Q?si=BoD6UAbErnRlaA6u
-
-#政治 #歷史 #納粹 #索羅斯 #台灣 #時事 #猶太人 #沈伯洋
-
-> 原文出處：[索羅斯到底有多邪惡？](https://cofacts.tw/article/2os57mxpwwjdh)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
