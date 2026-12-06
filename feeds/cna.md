@@ -336,6 +336,46 @@
 
 
 ---
+## 川普要求聯準會大幅降息　與市場升息預期背道而馳 | 國際 | 中央社 CNA
+
+*2026-12-07*
+
+（中央社華盛頓6日綜合外電報導）在外界普遍預期美國聯邦準備理事會將在本週政策會議中升息之際，總統川普進一步升高對聯準會的施壓力道，要求大幅降低借貸成本。
+
+彭博（Bloomberg News）報導，川普在社群媒體發布一篇全大寫貼文中表示：「我們需要的不是小幅降息，而是以巨大幅度降息！這樣賺到的錢才能用來還債，而不是讓利息越滾越多。聯邦準備理事會（Fed）必須迅速行動。」
+
+市場普遍預期，聯邦公開市場委員會（Federal Open Market Committee）本週將上調基準利率，這將是今年第2次升息，旨在遏制高於2%目標的頑強通膨。
+
+儘管決策者在10月維持利率不變，但此後他們已暗示，包括與伊朗戰爭和人工智慧（AI）熱潮相關的能源成本上漲等因素在內，持續的物價壓力將使進一步升息成為必要。
+
+這只是川普施壓聯準會，要求降低借貸成本的最新之舉。他認為，高借貸成本正在拖累美國經濟。他今天表示：「因為聯準會，房地產市場已經『死了』，其他行業也將步其後塵。」
+
+川普的表態也凸顯出，11月期中選舉後，美國經濟和通膨問題仍持續引發憂心。由於選民對能源、住房、食品、醫療保健及其他商品和服務成本上漲深感憂慮，民主黨在選舉中大獲全勝，奪得聯邦眾議院和參議院的控制權。
+
+川普3日表示，他曾與聯準會主席華許（Kevin Warsh）討論美國經濟狀況。川普轉述華許說，「就業數據預測將創下過去未曾出現的水準，工廠興建的規模也可能是未來再也看不到的」。兩人是否就即將舉行的聯邦公開市場委員會會議進行討論暫不得而知。
+
+川普此前曾表示，聯準會9月投票決定升息時，他並沒有責怪華許。但他同時堅稱，由他親自挑選的這位聯準會主席本應投票反對升息。（編輯：何宏儒）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[川普要求聯準會大幅降息　與市場升息預期背道而馳 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612073001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 以色列政局重大轉折　艾森科特成功組閣尋求信任投票取代尼坦雅胡 | 國際 | 中央社 CNA
 
 *2026-12-07*
@@ -587,42 +627,6 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 陸股公司大股東占用資金近千億元　中國官方令歸還 | 兩岸 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社台北6日電）中國證監會今天公布「有關部門負責人就公司治理專項行動進展情況答記者問」，其中揭露公司大股東違規占用資金問題，僅這半年多被要求追回金額就超過人民幣196億元（新台幣972億元）。
-
-中國證券監督管理委員會表示，11月27日中國國務院常務會議指出，要依法強化資本市場全鏈條監管。中國證監會2026年4月展開新一輪上市公司治理專項行動，證監會有關部門負責人就專項行動半年來階段性進展回答記者提問。
-
-關於督促追回控股股東、實際控制人違規占用資金的進展，中國證監會表示堅持「追回+追責」，今年累計督促37家公司大股東歸還占用資金超過196億元，累計化解8家公司違規擔保金額約67億元，支持投服中心提起代位訴訟1起。
-
-同時，中國證監會懲處15家涉及資金占用、違規擔保的上市公司及有關責任人，並向公安機關移送38起刑事犯罪線索。明確傳遞「占用不還必退市」訊號，「以剛性約束倒逼償還占款」。
-
-中國證監會表示，截至目前，違規占用資金已較峰值減少98%，相關公司正通過各種方式積極追償或主張權利，獨立董事、審計委員會主動參加維權。
-
-中國證監會表示，下一步將保持整治違規占用擔保高壓態勢，並且配合有關部門推動背信損害上市公司利益罪相關司法解釋公布實施，切實保護上市公司和中小投資者合法權益。（編輯： 馮昭 /陳正健）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[陸股公司大股東占用資金近千億元　中國官方令歸還 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060193.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -984,46 +988,6 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 
 ---
-## 伊朗首度准許女性考機車駕照　但上路仍得戴頭巾 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社德黑蘭6日綜合外電報導）伊朗警方首長今天表示，該國女性如今可以申請機車駕照，這是首度開放女性申請，但必須遵守當地服裝規定佩戴頭巾。
-
-法新社報導，伊朗法律並未明文禁止女性騎乘機車或速克達，但直到現在，駕照都只核發給男性。這使女性處於法律灰色地帶，即使事故並非她們的過失，她們也經常被追究責任。
-
-官媒伊朗通訊社（IRNA）報導，伊朗警察首長拉丹（Ahmad-Reza Radan）今天指出，在法律中的矛盾之處解決後，「如今已不再有任何法律上的禁令」。
-
-他表示，女性只要遵守4項規定即可申請駕照，其中包括佩戴頭巾。頭巾是伊朗法律規定女性必須佩戴的服飾。
-
-拉丹說：「我們期待女性取得駕照後，遵守安全規範及佩戴頭巾的規定，並在騎機車方面成為男性騎士的榜樣。」
-
-伊朗國營電視台今天播出的畫面顯示，有女性在德黑蘭一處考試場地，頭盔下戴著頭巾，蛇行繞過場地內的三角錐。
-
-自1979年伊斯蘭革命後不久，伊朗法律便規定女性在公共場合必須遵守嚴格的服裝規範，包括遮蓋頭部及頸部。
-
-2022年伊朗庫德族女子艾米尼（Mahsa Amini）因涉嫌違反服裝規定遭到逮捕，在拘留期間喪命，引發大規模抗議。自此之後，許多女性便不戴頭巾公開露面。（編譯： 陳正健 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[伊朗首度准許女性考機車駕照　但上路仍得戴頭巾 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060189.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 上海12月單日氣溫再刷紀錄　衝上攝氏26.6度 | 兩岸 | 中央社 CNA
 
 *2026-12-06*
@@ -1055,6 +1019,42 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[上海12月單日氣溫再刷紀錄　衝上攝氏26.6度 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060166.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 陸股公司大股東占用資金近千億元　中國官方令歸還 | 兩岸 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社台北6日電）中國證監會今天公布「有關部門負責人就公司治理專項行動進展情況答記者問」，其中揭露公司大股東違規占用資金問題，僅這半年多被要求追回金額就超過人民幣196億元（新台幣972億元）。
+
+中國證券監督管理委員會表示，11月27日中國國務院常務會議指出，要依法強化資本市場全鏈條監管。中國證監會2026年4月展開新一輪上市公司治理專項行動，證監會有關部門負責人就專項行動半年來階段性進展回答記者提問。
+
+關於督促追回控股股東、實際控制人違規占用資金的進展，中國證監會表示堅持「追回+追責」，今年累計督促37家公司大股東歸還占用資金超過196億元，累計化解8家公司違規擔保金額約67億元，支持投服中心提起代位訴訟1起。
+
+同時，中國證監會懲處15家涉及資金占用、違規擔保的上市公司及有關責任人，並向公安機關移送38起刑事犯罪線索。明確傳遞「占用不還必退市」訊號，「以剛性約束倒逼償還占款」。
+
+中國證監會表示，截至目前，違規占用資金已較峰值減少98%，相關公司正通過各種方式積極追償或主張權利，獨立董事、審計委員會主動參加維權。
+
+中國證監會表示，下一步將保持整治違規占用擔保高壓態勢，並且配合有關部門推動背信損害上市公司利益罪相關司法解釋公布實施，切實保護上市公司和中小投資者合法權益。（編輯： 馮昭 /陳正健）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[陸股公司大股東占用資金近千億元　中國官方令歸還 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060193.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

@@ -78,13 +78,13 @@ Scores were killed in attacks on communities attributed to bandits in the Barkin
 
 
 ---
-## Huge car bomb exploded near Pakistani copper mine, officials say
+## Huge car bomb explodes near Pakistani copper mine, officials say
 
 *2026-12-06*
 
 Officials have given details of Saturday's militant attack on a mine in Balochistan that killed at least nine people, including an Australian and two South Africans.
 
-> 原文出處：[Huge car bomb exploded near Pakistani copper mine, officials say](https://www.dw.com/en/huge-car-bomb-exploded-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Huge car bomb explodes near Pakistani copper mine, officials say](https://www.dw.com/en/huge-car-bomb-explodes-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
