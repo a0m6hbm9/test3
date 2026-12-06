@@ -8,13 +8,13 @@ A 19-year-old stranded on a jet ski off Rottnest Island for about eight hours ye
 
 
 ---
-## Live: Piastri starts fifth as F1 finale has maiden pole sitter
+## Live: Piastri survives early drama as safety car called for first lap retirement
 
 *2026-12-06｜Michael Doyle*
 
 Oscar Piastri has one last chance to end the year on a high at the season-finale Abu Dhabi Grand Prix. Follow live.
 
-> 原文出處：[Live: Piastri starts fifth as F1 finale has maiden pole sitter](https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Piastri survives early drama as safety car called for first lap retirement](https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -232,7 +232,7 @@ An outback adventurer has rescued a young dingo trapped in a collapsed den in th
 
 *2026-12-06｜Georgia Loney and Neve Brissenden*
 
-After completing 36 of some of the toughest triathlons in the world, this 60-year-old is set to attempt one more.
+After completing 37 of some of the toughest triathlons in the world, this 60-year-old is calling it a day
 
 > 原文出處：[Triathlete Mick Bray set to retire after 37 Ironman events](https://www.abc.net.au/news/2026-12-06/busselton-triathlete-mick-bray-retire-ironman/107463682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

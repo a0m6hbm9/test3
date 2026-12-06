@@ -1,3 +1,13 @@
+## https://www.threads.com/share/_ozoqRH_7
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/_ozoqRH_7
+
+> 原文出處：[https://www.threads.com/share/_ozoqRH_7](https://cofacts.tw/article/3meycnfz834sg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 你妈从小教你冷水煮鸡蛋，第一步就错了。冷水煮蛋，正在把每一颗鸡蛋煮成垃圾。冷水下锅，升温慢，加热时间长，硫化氢大量产生，穿透蛋白，往蛋黄里钻，遇到铁就变成硫化亚…
 
 *2026-12-06｜Cofacts 真的假的（社群查核資料）*
@@ -1541,25 +1551,3 @@ https://www.facebook.com/share/v/1CnYTToRfB/
 https://www.facebook.com/share/v/154nRHiQCu9/
 
 > 原文出處：[https://www.facebook.com/share/v/154nRHiQCu9/](https://cofacts.tw/article/3bnrurfqzorew)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 【全集】驚！
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-【全集】驚！
-
-吃對「肥肉」
-
-可以防癌？
-
-https://youtu.be/LpQIo2z_HHE?si=cEyZoi5UgTei7sKE
-
-(LINE messenger)
-
-甚至比花椰菜還健康？！
-
-【57健康同學會】20261114｜曾嶔元、夏子雯、江中博、徐俊
-
-> 原文出處：[【全集】驚！](https://cofacts.tw/article/2h6n0da49xz90)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
