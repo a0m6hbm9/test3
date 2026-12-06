@@ -4,8 +4,18 @@
 - 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 04:12 UTC
+- 最新文章時間：2026-12-06 05:21 UTC
 
+## Live: Jewish community gathers at Bondi for Chanukah and night of remembrance
+
+*2026-12-06｜Georgie Hewson, Luke Royes, Rex Siu, and Jeremy Cook*
+
+A heavy police presence is in place at a Chanukah event on Bondi beach which will honour the victims of last year's terror attack that killed 16 people. Follow live.
+
+> 原文出處：[Live: Jewish community gathers at Bondi for Chanukah and night of remembrance](https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Police investigating suspected hit-and-run death on Stuart Highway
 
 *2026-12-06*
@@ -243,13 +253,3 @@ It has been a horror week on Queensland's roads, with 11 people dead after traff
 New Victorian Premier Jess Wilson announces a review of the first stage of the controversial Suburban Rail Loop, to be led by transport infrastructure expert Sir Rod Eddington.
 
 > 原文出處：[Transport infrastructure expert to lead review of Suburban Rail Loop](https://www.abc.net.au/news/2026-12-06/suburban-rail-loop-review-jess-wilson/107466924)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Hadjar's first pole gives Red Bull edge over McLaren as Piastri fifth
-
-*2026-12-05*
-
-French F1 driver Isack Hadjar breaks through for the first pole position of his career in Abu Dhabi, while Australia's Oscar Piastri will start from fifth.
-
-> 原文出處：[Hadjar's first pole gives Red Bull edge over McLaren as Piastri fifth](https://www.abc.net.au/news/2026-12-06/hadjar-s-first-pole-gives-red-bull-edge-mclaren-piastri-fifth/107466930)｜授權：版權屬澳洲廣播公司（ABC）及公眾

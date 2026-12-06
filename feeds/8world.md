@@ -6,6 +6,34 @@
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-03 23:45 UTC
 
+## 渣打银行网上和手机银行服务陆续恢复 金管局正跟进原因
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--AhVYJXq7--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F05%2F19%2F2026-05-19_15h56_55.png%3Fitok%3DIFRupH4U&q=75)
+
+新加坡渣打银行的网上和手机银行服务中断一天后逐渐恢复正常，用户今天中午开始可正常进行转账交易。
+
+金管局表示，渣打银行集团因决定在多个市场实施额外网络安全管控措施后，新加坡渣打银行星期六通知金管局暂时停止相关服务。
+
+金管局正密切跟进服务中断的情况和根本原因。
+
+Standard Chartered Bank's internet and mobile banking services have resumed on Sunday.
+
+A spokesperson of the Monetary Authority of Singapore says, MAS is following up closely with the bank on the disruption and the root causes.
+
+新加坡渣打银行的网上和手机银行服务中断一天后逐渐恢复正常，用户在今天（6日）中午开始可使用相关服务进行转账。渣打银行官网有关服务中断的告示也已经撤下。金融管理局发言人今天向《8视界新闻网》证实，渣打银行集团决定在多个市场实施额外的网络安全管控措施后，新加坡渣打银行昨天（5日）通知金管局，已暂时停止网上和手机银行服务。金管局正密切跟进服务中断的情况和根本原因。银行已向金管局保证，将致力于在确保安全的情况下，尽快恢复网上和手机银行服务。当局也要求银行确保客户在服务暂时中断期间，仍可通过其他渠道使用银行服务。新加坡渣打银行是在昨天下午2点左右在Facebook发文说，网上和手机银行服务暂时无法使用，并对所造成的不便致歉。银行昨天答复《8视界新闻网》询问时证实消息，但没有透露服务中断的原因。有用户在网上留言表示，服务早在昨天早上7点就已中断，无法登录系统。
+
+渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复
+
+![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
+
+渣打网上和手机银行服务暂无法使用 银行：正努力恢复
+
+![渣打网上和手机银行服务暂无法使用 银行：正努力恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iXh0ti9Y--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2F3846882-20171006-sg-stanchart-inquiry-2.jpg%3Fitok%3D7lrERnbH&q=75)
+
+> 原文出處：[渣打银行网上和手机银行服务陆续恢复 金管局正跟进原因](https://www.8world.com/singapore/standard-chartered-services-resume-3361741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 谢健平率国会代表团访问越南和老挝
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1b4hieGo--%2Fc_crop%2Ch_1440%2Cw_2560%2Cx_0%2Cy_202%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F09%2F05%2Fwhatsapp_image_2025-09-05_at_18.38.14.jpeg%3Fitok%3DOYF0Z1-m&q=75)
@@ -269,30 +297,6 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 ![淡滨尼组屋凌晨失火 五人送院约80人疏散](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9DLkxgAQ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F933672796_1579278660913130_1685433043595437055_n.jpg%3Fitok%3DESJ7Dv-D&q=75)
 
 > 原文出處：[淡滨尼组屋火患 基层义工将发起募捐助居民度难关](https://www.8world.com/singapore/tampines-fire-followup-3361461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 男子见警员到场后逃跑 涉推搡辱骂警员被捕
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--R3KlgehK--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_231046.png%3Fitok%3DaimGKStu&q=75)
-
-后港1道第105座组屋。（图：谷歌街景）
-
-一名34岁男子在接受民防部队救护人员救治时，看到警员到场后突然逃跑，并涉嫌推搡和辱骂警员，最终被捕。
-
-警方今天（5日）下午约1点40分接获求助电话，赶到后港1道第105座组屋。男子看到警员后徒步逃跑，警员随即追捕并将他截停。过程中，男子涉嫌推搡警员并口出秽言。
-
-警方也在男子身上搜出一支电子烟和一个烟弹，并将物品扣押。相关电子烟案件已交由卫生科学局处理。警方仍在调查。
-
-A 34-year-old man was arrested after allegedly shoving and hurling vulgarities at a police officer in Hougang.
-
-Police received a call for assistance at Block 105 Hougang Avenue 1 at about 1.40pm on Saturday (Dec 5). Officers found the man being attended to by SCDF paramedics. He fled on foot upon seeing the officers but was pursued and detained.
-
-The man was arrested for allegedly using criminal force to deter a public servant from performing his duty and using abusive language against a public servant. A vaporiser and pod were seized, with the vaping-related offence referred to the Health Sciences Authority. Investigations are ongoing.
-
-一名男子在接受民防部队救护人员救治时，看到警员到场后突然逃跑，并涉嫌推搡和辱骂警员，最终被逮捕。警方表示，今天（5日）下午约1点40分接获求助电话后，前往后港1道第105座组屋。警员抵达现场时，发现一名男子正在接受民防部队救护人员的救治。男子看到警员后立即徒步逃跑，警员随即展开追捕，并将他截停。过程中，男子涉嫌推搡一名警员，并对警员口出秽言。这名34岁男子因涉嫌使用暴力妨碍公务员执行职务，以及辱骂公务员而被捕。警方也在男子身上发现一支电子烟和一个烟弹，并将它们扣押。涉及电子烟的违法行为已交由卫生科学局处理。警方仍在调查这起案件。
-
-> 原文出處：[男子见警员到场后逃跑 涉推搡辱骂警员被捕](https://www.8world.com/singapore/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang-3361486)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1258,6 +1262,54 @@ Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。
 
 
 ---
+## 《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MAUszr1Y--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3Dp0uB0C5p&q=75)
+
+（综合讯）“2026爱奇艺尖叫之夜”昨天（5日）在澳门举行，人气古装剧《逐玉》一举拿下“年度剧王”殊荣，两位主角张凌赫及田曦薇也分别抱走“尖叫男演员”及“尖叫女演员”，成为当晚大赢家！有趣的是，张凌赫发表得奖感言时，提到田曦薇竟突然语塞，害羞模样引来台下粉丝阵阵尖叫。
+
+张凌赫上台领奖时，逐一感谢观众、导演及剧组工作人员。当提到这部戏“也离不开小田”时，他突然语塞，害羞笑称自己不太会说话，逗乐现场粉丝。
+
+他随后谦虚表示：“希望我可以承载得起大家对我的这份信任，也希望2027年、再往后的每一年，我可以给大家带来更多更好的作品。”
+
+田曦薇则一开口便以剧中角色自我介绍：“我是《逐玉》里的樊长玉。”
+
+她随后感谢剧组所有工作人员，携手创造出这个美好、向上且美妙的故事。
+
+《逐玉》跳脱一般古装甜宠剧的套路，不以感情线作为唯一卖点，而是融合市井生活、家国情怀及权谋斗争等元素。
+
+该剧自今年3月上线以来，热度居高不下。据“云合数据”统计，每集平均有效播放量高达8068万，成为年度播放量冠军的热门作品。
+
+此外，《逐玉》也创下爱奇艺及腾讯视频双平台热度破万的佳绩，并连续4周跻身Netflix全球非英语剧集排行榜前10名，展现强劲的海外影响力。
+
+如今《逐玉》夺下“年度剧王”，张凌赫与田曦薇也双双获得个人演技奖项，为这部人气剧集再添荣耀。
+
+![张凌赫脸颊、脖子布满唇印照疯传！刚和卢昱晓拍完亲密戏？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OSXPplTz--%2Fc_crop%2Ch_399%2Cw_711%2Cx_1%2Cy_38%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2F20261112_ent_e-news_zhang-linghe-face-and-neck-covered-in-lipstick-marks.png%3Fitok%3Deyv9khRy&q=75)
+
+![张凌赫粉丝注意！7-Eleven独家推出拉面范新品，买杯面送小卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PKB68lBO--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F08%2F20261108_ent_zhang-linghe-jinmailang-7-eleven_01.jpg%3Fitok%3DKePeXsYK&q=75)
+
+![打开淘宝有惊喜！张凌赫邀你解锁互动玩法+限定周边](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Kjnq4sY9--%2Fc_crop%2Ch_1674%2Cw_2976%2Cx_12%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_taobao-zhang-linghe_01.jpg%3Fitok%3DyyWQLvf8&q=75)
+
+![张凌赫陪你搭地铁！淘宝双11在新加坡推出主题列车](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--80VaMda7--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_taobao-zhang-ling-he_01.jpg%3Fitok%3Df62AbVbr&q=75)
+
+![张凌赫出任Anker首位品牌代言人！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OJKgzoSn--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ls_zhang-linghe-anker_01.jpg%3Fitok%3Dn-FoXuoj&q=75)
+
+![高冷形象秒破功！张凌赫被粉丝阵仗吓到，真实反应笑翻网友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_47JrKuJ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F13%2F20260913_ent_zhang_linghe_01.jpg%3Fitok%3DxdoI8HdO&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄](https://www.8world.com/e-news/zhang-linghe-tian-xiwei-iqiyi-scream-night-3361746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 浮罗交怡：海岛假期的另一面
 
 ![Kilim Geoforest Park（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NF6I9Per--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_01.jpg%3Fitok%3DIMvpMgwQ&q=75)
@@ -1609,105 +1661,3 @@ Merry Gathering（$298，原价$348） 适合4至6人，主打烤卡真鸡和烤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
-
-一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。煮炒风味遇上圣诞经典Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cQeMyGKw--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
-
-（图：Fullerton Hotels）
-
-一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！
-
-新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。
-
-Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。
-
-咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fc2AG8TI--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeway2.jpg%3Fitok%3Dh3x074CT&q=75)
-
-佳节外带烤肉与甜点（图：Fullerton Hotels）
-
-肉食爱好者还可选择两款新登场的烤肉，包括香草香料烤肋眼牛排（$308）以及以柠檬百里香、夏威夷果仁和野生李子盐提味的8小时慢烤羊腿（$188）。另有经典香槟火腿（$278起）、传统烤火鸡（$288）及红烧牛后腿肉（$208），均搭配传统配菜。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gi1qqT6c--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-yule-logs.jpg%3Fitok%3DYvS4i_VM&q=75)
-
-（图：Fullerton Hotels）
-
-今年新登场的香草杏仁黄梨树桐蛋糕（$88），以蜂蜜海绵蛋糕搭配黄梨果酱、烤杏仁奶油及本地香草，让经典圣诞甜点散发热带水果香气。
-
-喜欢茶香的食客，可选择同样新推出的伯爵茶佛手柑树桐蛋糕（$88），结合柑橘、伯爵茶奶油及黑巧克力，呈现茶香与果香的层次。
-
-想挑战更特别的组合？限量版草莓椰子莳萝蛋糕（$128净价）大胆结合草莓、椰子、莳萝香草与白巧克力，颠覆一般人对圣诞蛋糕的想象。
-
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--llR4eSCZ--%2Fc_crop%2Ch_877%2Cw_1560%2Cx_0%2Cy_163%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeaway-brunch.jpg%3Fitok%3DT4BtT0Mh&q=75)
-
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Dr_CgRE0--%2Fc_crop%2Ch_1311%2Cw_2331%2Cx_1%2Cy_122%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-earl-grey-bergamot.jpg%3Fitok%3Doqbm_Nqf&q=75)
-
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aMeuKDAp--%2Fc_crop%2Ch_1499%2Cw_2665%2Cx_1%2Cy_140%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-fruitcake.jpg%3Fitok%3DU_XATBDm&q=75)
-
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--h23Sbqpd--%2Fc_crop%2Ch_1407%2Cw_2503%2Cx_1%2Cy_80%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-panettone.jpg%3Fitok%3DeFKEqnH5&q=75)
-
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lLAb_gRc--%2Fc_crop%2Ch_1509%2Cw_2684%2Cx_0%2Cy_141%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-strawberry-coconut-dill.jpg%3Fitok%3DOSRhbnpS&q=75)
-
-居家节庆早午餐套餐（Festive Brunch at Home，$558）徇众要求下回归，从海鲜鸡尾酒拼盘、香料芥末烤牛肉、慢烤火鸡胸肉到全新香草杏仁黄梨树桐蛋糕一应俱全，适合4至6人享用，让一家大小在家也能轻松享用丰盛圣诞大餐。
-
-圣诞大餐不只有火鸡和火腿，到酒店用餐选择更丰盛。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1GruRu8Y--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-buffet.jpg%3Fitok%3DhVV6e4JP&q=75)
-
-Town佳节自助餐美味（图：Fullerton Hotels）
-
-富丽敦酒店Town Restaurant于12月24日及25日推出圣诞晚餐自助餐，除了阿拉斯加帝王蟹、波士顿龙虾、雪蟹脚及烤牛肋排，也能吃到新加坡辣椒螃蟹配馒头、虾酱鸡和烧腊。
-
-喜欢叻沙的食客，还能自行搭配龙虾、螯虾等海鲜，为熟悉的本地美食增添节日气派。晚餐成人每位$198++，6至11岁儿童$118++。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZzfwbD9N--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-jade-xmas-big-brunch.jpg%3Fitok%3DyHouh_jT&q=75)
-
-Christmas Day Big Brunch（图：Fullerton Hotels）
-
-一家大小口味不同？圣诞节当天的Christmas Day Big Brunch集合Town Restaurant、中餐馆Jade及The North Courtyard的美食，除了烤火鸡、海鲜和牛肋排，还有北京烤鸭、蜜汁伊比利亚猪肉叉烧，以及以海胆、蟹肉和鱼子酱点缀的印度脆球。
-
-甜品区则化身圣诞甜点天地，除了树桐蛋糕、意大利圣诞面包，也有娘惹糕和榴梿甜品。
-
-现场将有音乐表演、儿童游戏室，以及圣诞老人和圣诞女郎现身，让小朋友也能感受节日气氛。成人每位$288++，儿童$138++。
-
-想换个环境过节，能欣赏滨海湾美景的富丽敦海湾酒店La Brasserie今年新增圣诞晚餐自助餐。
-
-丰盛美味包括波士顿龙虾、扇贝、传统烤火鸡及慢烤澳洲安格斯牛肋排，甜点也藏着惊喜。现场制作的Snow Kiss，以酸奶蛋白霜搭配芒果凝胶、覆盆子奶油及柠檬巧克力雪花，在炎热的新加坡，也能用味蕾感受一场“白色圣诞”。
-
-12月24日及25日晚餐供应，成人每位$138++，儿童$69++。
-
-节庆外带美食可通过富丽敦酒店的 线上商店 订购，或亲临新加坡富丽敦酒店大堂的The Fullerton Cake Boutique选购。
-
-外带美食须在12月22日前订购，并预留至少三个工作日处理订单。取货及送货日期为11月20日至12月27日。本地外送为每个地点$50（净价），单笔消费满$500可享一次免费外送服务。
-
-若想在酒店享用圣诞自助餐、早午餐或节庆套餐，可通过富丽敦酒店的 餐饮网站 提前订位。询问详情可拨(65) 6877 8943或电邮fullertonshop@fullertonhotels.com。
-
-![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PTF_0XDG--%2Fc_crop%2Ch_962%2Cw_1711%2Cx_1%2Cy_195%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
-
-![谁舍得吃下去？Cedric Grolet圣诞限定甜点美得像艺术品！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--__6DszPc--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_cedric-grolet-5.jpg%3Fitok%3DCjmjdp43&q=75)
-
-![福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WXPSrWTe--%2Fc_crop%2Ch_1125%2Cw_1999%2Cx_1%2Cy_75%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75)
-
-![圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--G6s2zm8f--%2Fc_crop%2Ch_898%2Cw_1597%2Cx_1%2Cy_76%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_tablescape-festive-celebration-set.jpg%3Fitok%3DHGS5R_k_&q=75)
-
-![Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oXY4jHLv--%2Fc_crop%2Ch_866%2Cw_1541%2Cx_1%2Cy_348%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75)
-
-![圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gJPZcaGA--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://www.8world.com/food/christmas-dining-and-takeaway-delights-at-the-fullerton-hotels-3356776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾

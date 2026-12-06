@@ -4,8 +4,18 @@
 - 授權條款：版權屬澳洲特別廣播服務公司（SBS）及公眾
 - 轉載條件：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS Cantonese 並附原文連結。
 - 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 10:00 UTC
+- 最新文章時間：2026-12-06 16:20 UTC
 
+## 芝士控必試！香濃素菜焗通心粉
+
+*2026-12-06*
+
+芝士素菜焗通心粉以通心粉配搭多款蔬菜，再加入香濃芝士醬，放入焗爐烤至表面金黃。通心粉吸收醬汁精華，配上蔬菜的清甜及芝士的濃郁香氣，口感豐富，既飽肚又滋味。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[芝士控必試！香濃素菜焗通心粉](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cheesy-baked-vegetable-pasta/ppgagkkge)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 【文化360】《廣州十三行》（一）
 
 *2026-12-06*
@@ -493,13 +503,3 @@ Learn everyday English for asking about accessibility and access needs at an eve
 澳洲人退休前究竟需要儲蓄多少錢，才足以應付退休生活？ #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[退休要幾多錢？遲申領養老金隨時少收2.5萬元](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-much-do-you-need-to-retire-research-warns-australians-not-to-miss-out-on-the-age-pension/q1qej8sad)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【入夏迎熱浪】首府城市本周何時最熱？如何預防中暑？
-
-*2026-11-30*
-
-澳洲入夏即迎極端熱浪，全澳八大首府城市本周何時最熱？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【入夏迎熱浪】首府城市本周何時最熱？如何預防中暑？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/extreme-heatwave-au-summer/gsjfja11t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

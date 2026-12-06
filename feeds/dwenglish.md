@@ -140,7 +140,7 @@ Most of the victims were on a bus that got blocked inside the tunnel after the t
 
 *2026-12-05*
 
-At least 34 people have died while 96 others are undergoing treatment after allegedly consuming spurious liquor in Odisha. DW has the latest.
+At least 34 people have died and 96 others are undergoing treatment after allegedly consuming spurious liquor in Odisha. DW has the latest.
 
 > 原文出處：[India news: Dozens dead in Odisha after consuming illicit alcohol](https://www.dw.com/en/india-news-dozens-dead-in-odisha-after-consuming-illicit-alcohol/live-80147575?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
