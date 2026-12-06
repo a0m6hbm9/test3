@@ -48,7 +48,7 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-06 22:07 UTC
+- 最新文章時間：2026-12-06 22:24 UTC
 - 訂閱：[XML](cofacts.xml)｜[MD](cofacts.md)
 
 ## 大城誌
@@ -192,7 +192,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-07 05:50 UTC
+- 最新文章時間：2026-12-07 06:08 UTC
 - 訂閱：[XML](cna.xml)｜[MD](cna.md)
 
 ## SBS 中文（澳洲特別廣播服務）
@@ -228,7 +228,7 @@
 - 授權條款：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 - 轉載條件：新傳媒為新加坡政府全資擁有（淡馬錫控股）的媒體集團；須註明出處 8world 並附原文連結。
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 23:35 UTC
+- 最新文章時間：2026-12-07 06:47 UTC
 - 訂閱：[XML](8world.xml)｜[MD](8world.md)
 
 ## BBC News 中文（繁體）
@@ -300,7 +300,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 22:06 UTC
+- 最新文章時間：2026-12-06 21:45 UTC
 - 訂閱：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)
 
 ## ABC News English（澳洲廣播公司英文）
@@ -309,7 +309,7 @@
 - 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 22:05 UTC
+- 最新文章時間：2026-12-06 22:39 UTC
 - 訂閱：[XML](abcenglish.xml)｜[MD](abcenglish.md)
 
 ## 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -390,7 +390,7 @@
 - 授權條款：版權屬越南人民報（Nhan Dan）所有
 - 轉載條件：越南人民報為越共中央機關報（國家與黨政財政支持）；須註明出處 越南人民報網並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：越南人民報網由越南共產黨及國家財政支持；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 20:50 UTC
+- 最新文章時間：2026-12-07 05:55 UTC
 - 訂閱：[XML](nhandan.xml)｜[MD](nhandan.md)
 
 ## 華文《西貢解放日報》Sai Gon Giai Phong（胡志明市市委機關報）
@@ -426,7 +426,7 @@
 - 授權條款：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 - 轉載條件：RNZ 為紐西蘭 Crown Entity（公帑撥款公共廣播）；須註明出處 RNZ 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：RNZ 由紐西蘭政府公帑撥款（Crown Entity）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-04 17:34 UTC
+- 最新文章時間：2026-12-07 11:45 UTC
 - 訂閱：[XML](rnzchinese.xml)｜[MD](rnzchinese.md)
 
 ## 蒙通社中文 MONTSAME（蒙古國家通訊社）

@@ -3728,91 +3728,71 @@ Shui是水，也是田水（tien shuiˊ）；東興圳源自前人引水灌溉�
 
 
 ---
-## 每桌7888元開搶！美濃白玉蘿蔔千人辦桌　阿海師端客家手路菜 - 客新聞 HakkaNews
+## 新竹縣推4場客家藝文展演　客家方口獅、花鼓等週末接力登場 - 客新聞 HakkaNews
 
-*2026-11-09*
+*2026-12-01*
 
 ![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-09-file-1794203280.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
 
-【簡琬真／綜合報導】高雄美濃 白玉蘿蔔 迎來盛產季，美濃區公所順應於12月6日席開103桌、千人共食，由在地總舖師劉春樹（阿海師）以白玉蘿蔔為主角，端上以客家封煮帶出黑豬肉、白玉蘿蔔與筍干滷製醇香的「白玉藏香封肉宴」，以及融合新鮮蘿蔔與陳年老菜脯所燉煮的「三代同堂菜脯雞」雞湯等10道以上手路菜。現以每桌10人開放報名，一般價7888元，另推限量45桌早鳥優惠7188元、現賺700元，還能獲得總市值約2000元的「白玉福袋」。
+【客庄中心／綜合報導】新竹縣政府文化局推出「藝遊客庄・鬧熱看戲－上客趣」活動，以客庄聚落文化與無形文化資產為主軸，規劃12月5日至6日推出新埔「從人的生活，走進客庄記憶」及竹北六家「從屋的空間，看見地方的時間軌跡」兩條走讀路線，帶領民眾走訪傳統街區、宗祠家廟與古厝聚落，同時規劃客家獅藝、北管八音及花鼓等傳統民俗展演，邀請民眾觀賞免費演出。
 
-![「富足添福雙喜封」由客家豬腳搭配高麗菜冬瓜封。美濃區公所提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-09-file-1794196895.webp&q=75)
+文化局表示，目前新埔及竹北六家兩條走讀路線名額已額滿，此外活動共規劃四場傳統民俗展演，12月5日上午11時30分由「新竹縣客家武術舞獅發展協會」於新埔褒忠亭義民廟登場，以客家方口獅、全棚獅、流民拳、五色傢伙及傳統鼓樂為特色，融合武術與舞獅技藝，展現客家武獅剛柔並濟的力與美。
 
-![「美濃7味迎賓來」結合醃蘿蔔、花生豆腐、紹興醉雞等。美濃區公所提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-09-7.webp&q=75)
+12月5日下午4時則由來自寶山鄉深井村的「深井新興軒北管八音團」接力演出，透過客家八音慢吹場、快吹場及北管西皮亂彈，呈現客庄歲時節慶與民俗信仰中的熱鬧聲景。
 
-![美濃在地總舖師父子劉春樹（阿海師，左）將聯合兒子劉峰瑋（右）端出客庄手路菜。美濃區公所提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-09-file-1794198117.webp&q=75)
+![深井新興軒北管八音團演奏傳統北管八音，重現客庄歲時節慶的熱鬧樂音。新竹縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-29eee784-5432-4ee0-ae5d-d81cc8688ef7.webp&q=75)
 
-今年美濃白玉蘿蔔辦桌宴以「白玉開席，共下食飯！」為軸，邀請到美濃在地總舖師父子劉春樹（阿海師）及劉峰瑋，聯合端出客庄手路菜客家封煮、慢煨料理，搭配「米界愛馬仕」高雄147米飯上桌，將冬季農產融入客家辦桌菜式。
+12月6日展演移師竹北六家新瓦屋客家文化保存區忠孝堂禾埕，上午11時30分由創立於1921年的「田屋北管八音團」登場，傳承竹北百年北管八音文化，運用嗩吶、鑼鼓、笛子及胡琴等傳統樂器，演繹客家八音與北管音樂的豐富韻味。
 
-桌宴主打菜色包括「白玉藏香封肉宴」，選用在地黑豬肉、白玉蘿蔔與筍干，分別滷製入味後組合成菜，呈現客家封煮的醇厚滋味；「三代同堂菜脯雞」以新鮮白玉蘿蔔、陳放2至3年菜脯及10年以上老菜脯燉煮雞湯，帶出農村醃漬、保存食材的飲食智慧。
+12月6日下午4時則由創立於1947年的「新瓦屋花鼓隊」壓軸演出。團隊由竹北六家新瓦屋聚落林氏族人組成，傳承近80年的客家花鼓技藝，透過熱鬧鑼鼓、繽紛花傘與花棒，搭配詼諧逗趣的演出，展現客庄獨特的民俗風情。
 
-![「白玉藏香封肉宴」以客家封煮帶出黑豬肉、白玉蘿蔔與筍干滷製醇香。美濃區公所提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-09-file-1794196870.webp&q=75)
+四場展演皆開放民眾免費入場，無須事先報名，歡迎大小朋友前來欣賞，近距離感受傳統技藝的文化魅力與世代傳承。
 
-![「灶頭麻香大草蝦」以麻油香煎大草蝦。美濃區公所提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-09-file-1794196877.webp&q=75)
+新竹縣政府文化局長朱淑敏表示，客庄文化不僅存在於歷史建築與文獻之中，本次活動以「上客趣」為主題，取「上課去」與「來新竹作客」的雙重意涵，同時為滿足不同年齡層的文化探索與學習需求，特別規劃「親子場」及「青年與成人文史組」，透過適齡化的導覽內容，讓親子從趣味探索中認識客庄，成人則能深入了解地方歷史與文化脈絡。
 
-![美濃白玉蘿蔔辦桌主菜客家香酥鴨。美濃區公所提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-09-dsc01761.webp&q=75)
+![田屋北管八音演繹傳承成百年的客家八音與北管音樂，展現傳統樂曲的深厚韻味。新竹縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-54e54add-d80b-45b9-a198-069374a5b547710x470.webp&q=75)
 
-「高麗菜乾煨海鱸魚」將客家媽媽自製的高麗菜乾鋪於鮮蒸鱸魚上，以酸煨手法襯托魚肉鮮甜，讓魚鮮與鹹香交織甘韻；「古法麻油香煎大草蝦」則選用美濃百年麻油搭配老薑烹製而成；「XO醬炒粄條」則是以特製的油蔥酥、金鉤蝦、貝絲與蠔油爆炒，帶出辣香的鍋氣料理；此外，阿海師更額外加碼隱藏版「桂圓銀耳」，祝福大家新的一年圓圓滿滿。
+![新瓦屋花鼓隊帶來傳統花鼓展演，以詼諧逗趣的演出風格展現客庄獨特的民俗風情。新竹縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-70f8b982-fe32-4aad-8d50-82c0ad2f632b.webp&q=75)
 
-現活動已開放認桌至25日，早鳥優惠限量45桌，每桌7188元，額滿後恢復一般價7888元，民眾可於 活動網站 報名，認桌成功還可獲得總市值約2000元的「白玉福袋」，內含10人份拔蘿蔔體驗券、5張客庄市集DIY折價券、美濃在地農特產與高雄147米香茶2罐。
+![芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1.webp&q=75)
 
-![今年美濃白玉蘿蔔辦桌將出11道菜及1道隱藏版甜品「銀耳桂圓」。美濃區公所提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-09-111.webp&q=50)
-
-![阿海師將加碼辦桌隱藏版甜品「桂圓銀耳」。美濃區公所提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-09-file-1794198116.webp&q=75)
-
-![曾賣到斷貨！美濃種出「米界愛馬仕」 高雄147進軍北台灣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-18-1-21.webp&q=75)
-
-美濃區長謝鶴琳表示，此次聯同美濃區農會打造特色辦桌、拔蘿蔔體驗、農產市集一條龍規劃，活動絕對物超所值，辦桌宴主打白玉蘿蔔與美濃在地農產特色料理，讓更多外地遊客認識美濃的客家飲食文化。
-
-謝鶴琳透露，過去每逢白玉蘿蔔產季，大批民眾前來體驗拔蘿蔔，卻常因人潮眾多、餐廳客滿，面臨用餐不便的困擾，因此美濃區公所特別舉辦「白玉蘿蔔辦桌宴」，認桌民眾不但有內容豐富的「白玉福袋」，更不必再為行程傷腦筋。
-
-美濃區農會理事長蕭銘興提及，白玉蘿蔔雖然外型樸實，卻是美濃的重要經濟作物，今年白玉蘿蔔辦桌宴規模較往年擴大，邀請大家一同品嘗當季好滋味。
-
-![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
-
-美濃區公所表示，美濃秋冬季除了白玉蘿蔔，也孕育紅豆、雜糧、敏豆等多元作物，透過設計客庄辦桌菜單，呈現從產地到餐桌的飲食文化，讓民眾從鹹食到甜點，品嚐美濃冬季裡作的豐富風味。
-
-辦桌宴將於12月6日（日）在高雄市美濃區公所（高雄市美濃區美中路260號）舉行，當天將規劃農產市集、客庄尋寶集章，以及醃蘿蔔、打粢粑、手磨擂茶與農業剩餘材料手抄紙等DIY活動，詳細資訊可至 高雄市美濃區公所臉書專頁 查詢。
-
-![美濃區公所表示，透過設計客庄辦桌菜單，呈現從產地到餐桌的飲食文化，讓民眾從鹹食到甜點，品嚐美濃冬季裡作的豐富風味。美濃區公所提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-09-file-1794196936.webp&q=75)
-
-![2026美濃白玉蘿蔔辦桌宴已開放報名認桌。美濃區公所提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-09-2026.webp&q=75)
-
-![當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-05-dsc07532.webp&q=75)
-
-![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
-
-![鄧君婷／科學城之外，尋轉大隘的後生人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-hak-1-1.webp&q=75)
-
-![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
-
-![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1.webp&q=75)
-
-![邱適珩／年輕人一直都在](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-hak-1.webp&q=65)
-
-![Pokémon GO Tour明年重返高雄 異色毒貝比初登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2026pokemon-go-tour2-1.webp&q=75)
-
-![臺東慢食出張所開幕 米其林主廚搭風土引路人共創永續食譜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-f7e772f8-9da8-4405-9f4f-ab88ffe62577.webp&q=75)
+![台中2027記事手札山川建築交織 12/7起連三天限量送](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-file-1796178638-e1796178876789.webp&q=75)
 
 ![近1.4萬跑友齊聚風城 2026新竹城市馬拉松週日登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-582918238-1272849958194158-2294045176482830785-n.webp&q=75)
 
-![苗栗公館「銀養美食」千歲宴 70長輩樂享「質地調整」客家菜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-535f613a-810f-480d-bb73-38836fdc086f-e1796181424156.webp&q=75)
-
-![116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-116-1.webp&q=75)
+![竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796113133.webp&q=75)
 
 ![從五歲神童到八音名家 關西祖傳隴西八音團故事出版成書](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-file-1796022384.webp&q=75)
+
+![「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-28-05012026-e1795602509141.webp&q=75)
+
+![客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75)
+
+![台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-81-1.webp&q=75)
+
+![楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2026-1.webp&q=75)
+
+![溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-2.webp&q=75)
+
+![2026吳濁流文學獎名單出爐！賴嘉騏〈半秒〉、〈心臼話〉成雙料得主](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-20262026-1-0.webp&q=75)
+
+![烏魚米粉回歸！新竹烏魚節11/21揭開「九降金品」魅力](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-1-2.webp&q=75)
 
 ![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-f3618ffd-a03b-470f-adbf-ea2b00a727d0-1-201-a.webp&q=65)
 
 ![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-05-dsc07536.webp&q=75)
 
+![當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-05-dsc07532.webp&q=75)
+
 ![候鳥抵達中！香山濕地水鳥季12/12登場 設解說站讓新手輕鬆體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1-3.webp&q=75)
 
 ![見證竹塹百年風華！金山寺施食臺、淡水廳城碑記等4古物獲指定文資](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796373700.webp&q=75)
+
+![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
 
 ![穿雨衣頂烈日排練數月 臺藝大揭國慶客家曲目演出幕後](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796362582.webp&q=75)
 
@@ -3822,15 +3802,11 @@ Shui是水，也是田水（tien shuiˊ）；東興圳源自前人引水灌溉�
 
 ![來銅鑼吃「銅鑼燒」！客庄杭菊變身甜點、牛奶冰淇淋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796271183.webp&q=75)
 
-![芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1.webp&q=75)
-
 ![花蓮全民運動館啟用 溫水泳池、健身房收費一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-12.webp&q=75)
 
 ![玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-316964c3-bad6-487b-a961-10f70f7932c2-1.webp&q=75)
 
-![桃園富岡鐵道藝術生活節 百年伯公廟中廟、楊梅仙草花田一日遊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-592343818-1174424794885108-3885639077690323458-n.webp&q=75)
-
-> 原文出處：[每桌7888元開搶！美濃白玉蘿蔔千人辦桌　阿海師端客家手路菜 - 客新聞 HakkaNews](https://hakkanews.tw/2026/11/09/311302/)｜授權：版權屬客家公共傳播基金會及公眾
+> 原文出處：[新竹縣推4場客家藝文展演　客家方口獅、花鼓等週末接力登場 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/01/315273/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
@@ -5592,6 +5568,98 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 
 
 ---
+## 經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews
+
+*2025-02-02*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-0-3.webp&q=75)
+
+【宋佩遙／綜合報導】每當提到客家菜，很多人會想到那些簡單卻富有深厚文化的美味佳餚。最經典的就是客家的「四炆四炒」，其中客家小炒無疑是經典中的經典。這道料理不僅是客家人生活中的常見菜色，也是許多餐廳的招牌菜。無論是過年過節，還是家常飯，客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。
+
+四炆四炒是客家菜的傳統特色，展現客家人惜物的精神。「炆」是指用慢火將食材煮至熟軟，而「炒」則是利用熱油將食材爆炒至香氣四溢。四炆包括：鹹菜炆豬肚、炆爌肉、排骨炆菜頭與肥湯炆筍乾；四炒則有：客家小炒、豬腸炒薑絲、鴨血炒韭菜以及鹹酸甜味的豬肺鳳梨炒木耳。這些菜色雖不奢華，每道都色香味俱佳，讓人一試成主顧。
+
+「客家小炒」起源於客家人傳統祭祀習俗，每逢初一、十五，客家人會祭拜伯公、阿公婆等儀式，祭品中的三牲常包括雞、豬肉、豆干或乾魷魚等，這些食材經燙過處理後，搭配蔥、芹菜等配菜，與五花肉一起大火快炒，成就了這道色香味俱全的經典菜餚。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-21.webp&q=75)
+
+雖然名字簡單，但要做出一盤好吃的客家小炒，其實有很多小技巧。朱愷元攝
+
+雖然名字簡單，但要做出一盤好吃的客家小炒，有很多小技巧；今天，就讓我們一起來了解如何在家輕鬆做出這道傳統的客家小炒。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-20.webp&q=75)
+
+五花肉、豆干、芹菜、蔥、辣椒、蒜頭、香菇、蝦米、乾魷魚。朱愷元攝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-19.webp&q=75)
+
+熱鍋中放入蒜頭、香菇、蝦米翻炒，直到香氣四溢，再加入蔥白段一起翻炒。朱愷元攝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-17.webp&q=75)
+
+五花肉的肥瘦相間能在炒製過程中釋放出香氣，讓整道菜更具口感層次。朱愷元攝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-18.webp&q=75)
+
+將所有食材放入鍋中，一起大火快炒，沿著鍋壁淋上一些米酒嗆出鍋氣。朱愷元攝
+
+過年假期是與家人團聚的好時光，不妨在家一起動手做這道客家小炒。這道菜不僅操作簡單，而且所有食材都能輕鬆在市場上找到，最重要的是，它能帶來滿滿的家庭味和溫暖感，一起品嚐屬於你們客家味。
+
+![客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。李台源攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-b0000863.webp&q=75)
+
+![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
+
+![法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75)
+
+![老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-4.webp&q=60)
+
+![選戰客家／徐欣瑩無懼科技人口沖淡客家 端美食打造竹縣成世界客都](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-2026-1-0-4.webp&q=75)
+
+![桃園客家星級粄食36店家名單揭曉 中壢「答嘴鼓」牛汶水獲五星](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-0.webp&q=75)
+
+![北埔老街店家齊推客家「睡虎宴」 菜色曝光30桌即秒殺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-18-file-1787062501.webp&q=75)
+
+![粄條尬桔醬！美濃客家米食營隊創意爆發 面帕粄6吃搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-03-1.webp&q=75)
+
+![美食展沁涼抗暑！關西仙草、大湖草莓做成Gelato 一口吃下客庄味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-1-5.webp&q=75)
+
+![福菜可麗露、髒髒豆堡顛覆味蕾 台灣美食展客家館全場最潮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-2026-1-2.webp&q=75)
+
+![「為了包一顆粽子，種出整片山谷」 客庄職人的風土與米香記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-1.webp&q=75)
+
+![客食新星征戰環球廚藝賽 翻轉紅蔥頭、紫蘇奪雙銀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0.webp&q=75)
+
+![大武山下，竹田醬油X內埔黑豬肉的美味雙重奏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-x-1.webp&q=75)
+
+![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
+
+![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
+
+![ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70)
+
+![季節限定！阿里山賞楓列車11/17開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70)
+
+![尋找貓裏紅：從古圳到山城甜點的風味旅行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55)
+
+![台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75)
+
+![龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70)
+
+![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
+
+![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
+
+![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
+
+![香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75)
+
+![艾粄、芋頭粄、梅乾扣肉粽該怎麼選？台灣美食展客家必吃米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-2.webp&q=75)
+
+> 原文出處：[經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews](https://hakkanews.tw/2025/02/02/175837/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
 ## 秋季黃澄澄風景正夯！北埔六塘石柿餅　迎九降風Q彈上市 - 客新聞 HakkaNews
 
 *2026-10-15*
@@ -5691,98 +5759,6 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 ![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
 
 > 原文出處：[秋季黃澄澄風景正夯！北埔六塘石柿餅　迎九降風Q彈上市 - 客新聞 HakkaNews](https://hakkanews.tw/2026/10/15/307323/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
-## 經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews
-
-*2025-02-02*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-0-3.webp&q=75)
-
-【宋佩遙／綜合報導】每當提到客家菜，很多人會想到那些簡單卻富有深厚文化的美味佳餚。最經典的就是客家的「四炆四炒」，其中客家小炒無疑是經典中的經典。這道料理不僅是客家人生活中的常見菜色，也是許多餐廳的招牌菜。無論是過年過節，還是家常飯，客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。
-
-四炆四炒是客家菜的傳統特色，展現客家人惜物的精神。「炆」是指用慢火將食材煮至熟軟，而「炒」則是利用熱油將食材爆炒至香氣四溢。四炆包括：鹹菜炆豬肚、炆爌肉、排骨炆菜頭與肥湯炆筍乾；四炒則有：客家小炒、豬腸炒薑絲、鴨血炒韭菜以及鹹酸甜味的豬肺鳳梨炒木耳。這些菜色雖不奢華，每道都色香味俱佳，讓人一試成主顧。
-
-「客家小炒」起源於客家人傳統祭祀習俗，每逢初一、十五，客家人會祭拜伯公、阿公婆等儀式，祭品中的三牲常包括雞、豬肉、豆干或乾魷魚等，這些食材經燙過處理後，搭配蔥、芹菜等配菜，與五花肉一起大火快炒，成就了這道色香味俱全的經典菜餚。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-21.webp&q=75)
-
-雖然名字簡單，但要做出一盤好吃的客家小炒，其實有很多小技巧。朱愷元攝
-
-雖然名字簡單，但要做出一盤好吃的客家小炒，有很多小技巧；今天，就讓我們一起來了解如何在家輕鬆做出這道傳統的客家小炒。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-20.webp&q=75)
-
-五花肉、豆干、芹菜、蔥、辣椒、蒜頭、香菇、蝦米、乾魷魚。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-19.webp&q=75)
-
-熱鍋中放入蒜頭、香菇、蝦米翻炒，直到香氣四溢，再加入蔥白段一起翻炒。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-17.webp&q=75)
-
-五花肉的肥瘦相間能在炒製過程中釋放出香氣，讓整道菜更具口感層次。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-18.webp&q=75)
-
-將所有食材放入鍋中，一起大火快炒，沿著鍋壁淋上一些米酒嗆出鍋氣。朱愷元攝
-
-過年假期是與家人團聚的好時光，不妨在家一起動手做這道客家小炒。這道菜不僅操作簡單，而且所有食材都能輕鬆在市場上找到，最重要的是，它能帶來滿滿的家庭味和溫暖感，一起品嚐屬於你們客家味。
-
-![客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。李台源攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-b0000863.webp&q=75)
-
-![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
-
-![法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75)
-
-![老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-4.webp&q=60)
-
-![選戰客家／徐欣瑩無懼科技人口沖淡客家 端美食打造竹縣成世界客都](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-2026-1-0-4.webp&q=75)
-
-![桃園客家星級粄食36店家名單揭曉 中壢「答嘴鼓」牛汶水獲五星](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-0.webp&q=75)
-
-![北埔老街店家齊推客家「睡虎宴」 菜色曝光30桌即秒殺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-18-file-1787062501.webp&q=75)
-
-![粄條尬桔醬！美濃客家米食營隊創意爆發 面帕粄6吃搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-03-1.webp&q=75)
-
-![美食展沁涼抗暑！關西仙草、大湖草莓做成Gelato 一口吃下客庄味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-1-5.webp&q=75)
-
-![福菜可麗露、髒髒豆堡顛覆味蕾 台灣美食展客家館全場最潮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-2026-1-2.webp&q=75)
-
-![「為了包一顆粽子，種出整片山谷」 客庄職人的風土與米香記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-1.webp&q=75)
-
-![客食新星征戰環球廚藝賽 翻轉紅蔥頭、紫蘇奪雙銀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0.webp&q=75)
-
-![大武山下，竹田醬油X內埔黑豬肉的美味雙重奏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-x-1.webp&q=75)
-
-![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
-
-![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
-
-![ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70)
-
-![季節限定！阿里山賞楓列車11/17開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70)
-
-![尋找貓裏紅：從古圳到山城甜點的風味旅行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55)
-
-![台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75)
-
-![龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70)
-
-![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
-
-![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
-
-![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
-
-![香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75)
-
-![艾粄、芋頭粄、梅乾扣肉粽該怎麼選？台灣美食展客家必吃米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-2.webp&q=75)
-
-> 原文出處：[經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews](https://hakkanews.tw/2025/02/02/175837/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---

@@ -268,6 +268,16 @@ BBC Sport looks at the key points from the 958-page judgement of an independent 
 
 
 ---
+## Trump defeats Wu to claim third UK title
+
+*2026-12-06*
+
+Perhaps nobody had told Judd Trump the narrative heading into the weekend at the UK Championship had revolved around a changing of the guard and new era of Chinese domination. Or perhaps they did and he simply ignored it.
+
+> 原文出處：[Trump defeats Wu to claim third UK title](https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Extraordinary era is over - but Arsenal set pace in throwback season
 
 *2026-12-06*
@@ -295,13 +305,3 @@ England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qual
 This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.
 
 > 原文出處：[Emotions overwhelm Verstappen as he makes major statement with one of his great drives](https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Who has made Troy's Premier League team of the week?
-
-*2026-12-06*
-
-After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
-
-> 原文出處：[Who has made Troy's Premier League team of the week?](https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

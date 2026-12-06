@@ -366,6 +366,36 @@ The police said the accident involved a car and was believed to have been caused
 
 
 ---
+## 美参议院民主党领袖舒默：2028年不连任
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BoY-E_Nb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t170320z_558527938_rc2g2pacil74_rtrmadp_3_usa-politics-schumer.jpg%3Fitok%3D7mKo6CYT&q=75)
+
+美国参议院民主党领袖舒默。（图：路透社）
+
+美国参议院民主党领袖舒默宣布，2028年不再寻求连任，将结束近半世纪国会生涯。
+
+舒默说，中期选举显示民主党有能力“击败特朗普主义”，现在是交棒的时候。
+
+他上周刚连任参议院民主党领袖；民主党明年初成为多数党后，他将出任多数党领袖。
+
+US Senate Democratic leader Schumer won't seek re-election in 2028
+
+US Senate Democratic leader Chuck Schumer announced that he will not seek re-election in 2028, bringing to an end a Parliament career spanning nearly half a century. Schumer said the midterm elections showed that Democrats are capable of “defeating Trumpism”, and that now is the time to hand over the baton. He was re-elected Senate Democratic leader last week; after the Democrats become the majority party early next year, he will serve as majority leader.
+
+美国参议院民主党领袖舒默宣布，不会在2028年寻求连任，意味着到时将结束近半个世纪的国会生涯。
+
+舒默在社交媒体发文宣布这个消息时说，上个月的中期选举证明，民主党有能力“击败特朗普主义”。
+
+舒默上星期在参议院民主党人的投票中，以38对12票击败对手，成功连任参议院民主党领袖职位。随着民主党在明年初成为参议院多数党，他到时将正式出任多数党领袖。
+
+76岁的舒默1981年进入众议院，1998年进入参议院，2017年接任参议院民主党领袖，并在2021年成为美国首位犹太裔参议院多数党领袖。
+
+> 原文出處：[美参议院民主党领袖舒默：2028年不连任](https://www.8world.com/world/chuck-schumer-3362301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 熊撞破木板逃出排水隧道 袭击两人后被围捕击毙
 
 *2026-12-06*
@@ -645,40 +675,6 @@ Cindy事后在社交媒体发文，质疑航空公司究竟依据什么标准挑
 《8视界新闻网》已就此事向美国航空公司发出询问。
 
 > 原文出處：[搭乘头等舱被要求让座给洋人 华裔女子质疑遭种族歧视](https://www.8world.com/world/american-airlines-first-class-passenger-forced-downgrade-economy-3361901)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 纽约华裔厨师遭围殴身亡 万人游行示威伸张正义
-
-*2026-12-06*
-
-美国纽约一名华裔厨师在地铁车厢内遭人围殴， 最终伤重不治 ，引发民众对公共交通安全及社会治安问题的不满。约1万名民众日前走上街头，要求市政府采取行动改善治安。
-
-美国福克斯新闻（Fox News）报道，当地时间星期六（5日），示威者从布鲁克林的卡德曼广场（Cadman Plaza）出发，穿过布鲁克林大桥（Brooklyn Bridge），游行至市政厅公园（City Hall Park）。
-
-这场示威活动由纽约市布鲁克林区市议员庄文怡（Susan Zhuang）发起。
-
-示威者抵达市政厅外后，将矛头指向民主党籍纽约市长马姆达尼（Zohran Mamdani），对他未出席集会表达不满，并高喊“马姆达尼在哪里“及”市长在哪里“等口号。
-
-庄文怡在集会上说，这起悲剧让纽约乃至全美各地的移民家庭深感悲痛。
-
-她也批评市政府与死者家属沟通不足，并要求马姆达尼出席将于星期三（9日）在日落公园（Sunset Park）举行的社区会议。
-
-同为民主党籍的纽约市议员黄友兴（Phil Wong）则质疑市政府有关治安改善的说法。
-
-他说，尽管市长一再强调犯罪率下降、治安有所改善，民众却依然缺乏安全感。
-
-“如果真的安全，这名厨师现在应该已经回家，与妻儿团聚了。”
-
-纽约州总检察长莱蒂西亚·詹姆斯（Letitia James）及民间治安组织“守护天使“（Guardian Angels）创办人柯蒂斯·斯利瓦（Curtis Sliwa）也出席了集会。
-
-早前报道，42岁的梁杰财在感恩节前夕下班后搭乘地铁回家途中，遭三名年龄介于12岁至17岁的未成年人围殴，送院抢救但在昏迷九天后伤重不治。
-
-布鲁克林检方计划在验尸报告出炉后，以二级谋杀罪在成人法庭起诉涉案的17岁少年，另外两名未成年人也已受到司法处理。
-
-另一方面，为死者家属发起的网上筹款活动，迄今已筹得超过250万美元（约323万新元）。
-
-> 原文出處：[纽约华裔厨师遭围殴身亡 万人游行示威伸张正义](https://www.8world.com/world/new-york-city-chef-killed-subway-attack-protest-3361896)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
