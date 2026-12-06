@@ -1,3 +1,27 @@
+## 我国与南方共同市场贸易额五年翻倍 盼深化区域经贸关系
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Vx9-uT0G--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fdesign_untitled_10.png%3Fitok%3DYoT8JStd&q=75)
+
+人力部兼能源及贸工部政务部长符策翔前天（4日）在乌拉圭首都蒙得维的亚（Montevideo）出席南方共同市场峰会。（图：Facebook/符策翔）
+
+我国与南方共同市场（MERCOSUR）的贸易额过去五年增长超过一倍，去年达119亿元。随着我国明年出任亚细安轮值主席国，南方共同市场与东南亚有望进一步深化贸易和投资关系。 能源、贸易及工业部今天（6日）发文告说，人力部兼能源及贸工部政务部长符策翔前天（4日）在乌拉圭首都蒙得维的亚（Montevideo)出席南方共同市场峰会。 符策翔在峰会上强调，在全球不确定性加剧之际，南方共同市场—新加坡自由贸易协定（MCSFTA）对加强我国与南方共同市场的贸易关系尤为重要。 符策翔也指出，随着我国明年担任亚细安轮值主席国，南方共同市场与东南亚有机会进一步加强经济联系，尤其是在贸易和投资方面。
+
+符策翔说，这份自由贸易协定是我国与南方共同市场乃至整个拉丁美洲地区建立经济伙伴关系的重要里程碑。 他说：“我们希望在这个基础上，鼓励企业充分利用这份协定、建立新的伙伴关系，并在彼此的市场开拓商机。” 符策翔是本月2日至5日到巴西和乌拉圭进行正式访问。 他在峰会期间会见南方共同市场成员国、其他拉丁美洲国家及与会经济体的政府代表，探讨加强双边经济关系，以及深化区域合作的机会。 他也在巴西圣保罗（São Paulo）和乌拉圭蒙得维的亚同商界代表交流，探讨我国与当地企业之间的商机，并鼓励更多企业善用自由贸易协定。
+
+南方共同市场是由阿根廷、巴西、巴拉圭和乌拉圭发起成立的区域经济组织，旨在促进区域贸易与经济一体化。我国在2023年12月与这四个创始成员国签署自由贸易协定，这也是南方共同市场首次与东南亚国家签署自贸协定。 根据协定，南方共同市场将在15年内逐步取消约96%产品的进口关税，其中约25%的产品可立即享有免关税待遇。协定也有助提高投资环境的透明度，并促进粮食安全、数码化及中小企业发展等领域的合作。
+
+![黄循财总理会晤巴西总统 盼深化双边合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Y6bOFnHw--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F15%2F20261115_pm_wong_brazil.jpg%3Fitok%3DqmBQFMoX&q=75)
+
+![南方共同市场—新加坡自由贸易协定对阿根廷正式生效](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uEWvdKma--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2023%2F12%2F08%2Fscreenshot_2023-12-08_at_8.48.05_am.png%3Fitok%3Drp7bKCYd&q=75)
+
+![新加坡与巴西自由贸易协定正式生效 深化双边经贸合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rVL1fmmB--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2023%2F12%2F08%2Fscreenshot_2023-12-08_at_8.43.58_am.png%3Fitok%3DVTlzxaYX&q=75)
+
+![傅海燕结束巴拉圭访问 两国加强政府与企业合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ExVoGt9R--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F04%2F20%2F20260420_grace_fu_paraguay_2.jpg%3Fitok%3DhHimEy_0&q=75)
+
+> 原文出處：[我国与南方共同市场贸易额五年翻倍 盼深化区域经贸关系](https://www.8world.com/singapore/sg-mercosur-trade-grew-five-times-over-last-five-years-latin-america-3362146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 涉参与冒充政府官员骗局 28岁本地男子将被控
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--TsFbMN7J--%2Fc_crop%2Ch_1192%2Cw_2120%2Cx_0%2Cy_409%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F10%2Fwhatsapp_image_2026-09-10_at_23.56.35.jpeg%3Fitok%3DpES__UPn&q=75)
@@ -176,33 +200,13 @@ Singapore International Marathon
 
 
 ---
-## 我国计划首次委任常驻阿曼大使 加强两国外交关系
+## 我国与阿曼互派常驻大使 提升两国外交代表层级
 
-我国计划首次委任常驻阿曼大使，进一步加强在当地的外交联系。正在阿曼进行国事访问的尚达曼总统表示，这体现了我国致力于深化同阿曼的双边伙伴关系，以及加强在海湾地区外交联系的决心。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--72wTU7kf--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Ftharman_in_oman.jpg%3Fitok%3DearBSa0P&q=75)
 
-尚达曼总统在阿曼首都马斯喀特受到阿曼苏丹海赛姆的欢迎。两国领导人重申两国长久以来的友好关系，并就区域和国际课题交换意见。
+我国和阿曼将互派常驻大使，进一步提升双边外交代表层级。正在阿曼进行国事访问的尚达曼总统表示，首次在阿曼委任常驻大使，体现了我国致力于加强双边伙伴关系，以及深化在海湾地区立足点的决心。 首次对阿曼展开国事访问的尚达曼总统抵达马斯喀特后，受到了阿曼苏丹海赛姆的热烈欢迎。 两位领导人重申，两国之间长久以来的友好关系，并就包括中东局势在内的区域和国际课题交换意见。 他们还见证了双方交换《数码经济合作路线图》以及多项合作备忘录的签署，涉及的领域涵盖海运与港口、贸易发展以及经济特区等。 新加坡公共事务对外合作局长官维文说：“我认为最大的机遇无疑是在经济特区领域。新加坡企业将有很多机会参与其中，包括经济特区的管理，协助实现相关运作流程数码化，甚至加快进出口业务的办理速度。” 两位领导人还强调，维护国际水域航行自由的重要性。他们对亚细安与海湾合作委员会，日益密切的关系表示欢迎，并希望双方能在贸易、投资和互联互通等领域进一步深化合作。 尚达曼总统也感谢阿曼在今年早些时候，中东地区航空交通受阻时，为我国公民返回新加坡提供协助，同时肯定阿曼在促进区域对话，缓和紧张局势方面所发挥的作用。
 
-两国领导人也强调维护国际水域航行自由的重要性，并欢迎亚细安与海湾阿拉伯国家合作委员会日益密切的关系，希望双方在贸易、投资和互联互通等领域进一步深化合作。
-
-Singapore plans to appoint its first resident ambassador to Oman to strengthen bilateral ties
-
-Singapore plans to appoint its first resident ambassador to Oman to further strengthen its diplomatic presence there. President Tharman, who is on a state visit to Oman, said this reflected Singapore's commitment to deepening its bilateral partnership with Oman and strengthening its diplomatic links in the Gulf region.
-
-In Muscat, President Tharman received a ceremonial welcome from Oman's Sultan Haitham Bin Tarik. The two leaders reaffirmed the longstanding friendship between their countries. They also exchanged views on regional and global developments, including the situation in the Middle East.
-
-Both leaders stressed the importance of upholding freedom of navigation in international waters. They also welcomed growing ties between ASEAN and the Gulf Cooperation Council and expressed hopes for deeper cooperation between both sides, in areas like trade, investment and connectivity.
-
-我国计划首次在阿曼委任常驻大使，以提升新加坡在当地的外交影响力。正在阿曼进行国事访问的尚达曼总统表示，这体现了我国致力于加强与阿曼的双边伙伴关系，以及深化在海湾地区立足点的决心。
-
-尚达曼总统抵达马斯喀特后，受到了阿曼苏丹海赛姆的热烈欢迎。两位领导人重申两国之间长久以来的友好关系，并就包括中东局势在内的区域和国际课题交换意见。
-
-总统也感谢阿曼在今年早些时候，中东地区航空交通受阻时，为我国公民返回新加坡提供协助，同时肯定阿曼在促进区域对话，缓和紧张局势方面所发挥的作用。
-
-两位领导人还强调，维护国际水域航行自由的重要性。他们对亚细安与海湾合作委员会，日益密切的关系表示欢迎，并希望双方能在贸易、投资和互联互通等领域进一步深化合作。
-
-Tharman Shanmugaratnam
-
-> 原文出處：[我国计划首次委任常驻阿曼大使 加强两国外交关系](https://www.8world.com/singapore/tharman-in-oman-3361926)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[我国与阿曼互派常驻大使 提升两国外交代表层级](https://www.8world.com/singapore/tharman-in-oman-3361926)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -340,17 +344,15 @@ Photos circulating online showed a large hole smashed through the flat unit's br
 
 
 ---
-## 渣打银行网上和手机银行服务陆续恢复 金管局正跟进原因
+## 日本防长妻子驾车撞伤六岁儿及保安 警方展开调查
 
-新加坡渣打银行的网上和手机银行服务中断一天后逐渐恢复正常，用户在今天（6日）中午开始可使用相关服务进行转账。渣打银行官网有关服务中断的告示也已经撤下。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1vbZFkQN--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_214957.png%3Fitok%3D1dWdYN0e&q=75)
 
-渣打银行今天下午发文证实，在进行旨在加强安全性的预防性维修工作后，银行正从手机银行应用程序开始，陆续恢复在本地的服务。 金融管理局发言人今天向《8视界新闻网》证实，渣打银行集团决定在多个市场实施额外的网络安全管控措施后，新加坡渣打银行昨天（5日）通知金管局，已暂时停止网上和手机银行服务。 金管局正密切跟进服务中断的情况和根本原因。银行已向金管局保证，将致力于在确保安全的情况下，尽快恢复网上和手机银行服务。 当局也要求银行确保客户在服务暂时中断期间，仍可通过其他渠道使用银行服务。 新加坡渣打银行是在昨天下午2点左右在Facebook发文说，网上和手机银行服务暂时无法使用，并对所造成的不便致歉。银行昨天答复《8视界新闻网》询问时证实消息，但没有透露服务中断的原因。 有用户在网上留言表示，服务早在昨天早上7点就已中断，无法登录系统。
+2019年8月，时任环境部长小泉进次郎（左）与泷川克里斯汀（右）在首相官邸向时任首相安倍晋三报告婚讯后接受采访。（图：共同社）
 
-![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
+日本防卫部长小泉进次郎的妻子、知名主播泷川克里斯汀，涉嫌在东京一家超市的停车场驾车撞伤六岁儿子及一名保安人员，其中保安人员伤势严重。 据共同社报道，这起事故于今天（6日）下午2点左右，发生在东京都港区南麻布一家超市的停车场。 办案人员透露，49岁的泷川克里斯汀（Christel Takigawa）当时正准备将车驶入停车位，却撞上走在车前方的儿子和一名保安人员。 两人随后被送院治疗。其中，六岁儿子受了擦伤，50多岁的保安人员则骨盆骨折，伤势严重。 事发时，小泉进次郎也在附近，但没有受伤。 东京警视厅正以涉嫌过失致人受伤为由，向泷川克里斯汀问话，并调查事故详情。 泷川克里斯汀的父亲是法国人，她曾担任新闻主播，在日本颇有知名度。 她也曾于2013年以多种语言发表演说，协助东京成功申办于2021年举行的夏季奥运会及残奥会。
 
-![渣打网上和手机银行服务暂无法使用 银行：正努力恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iXh0ti9Y--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2F3846882-20171006-sg-stanchart-inquiry-2.jpg%3Fitok%3D7lrERnbH&q=75)
-
-> 原文出處：[渣打银行网上和手机银行服务陆续恢复 金管局正跟进原因](https://www.8world.com/singapore/standard-chartered-services-resume-3361741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[日本防长妻子驾车撞伤六岁儿及保安 警方展开调查](https://www.8world.com/world/japan-defense-chiefs-wife-injures-2-in-parking-lot-accident-3362151)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -566,6 +568,8 @@ Cindy事后在社交媒体发文，质疑航空公司究竟依据什么标准挑
 
 《8视界新闻网》就这起事件联系Cindy时，她透露，目前已委托律师处理此事。 “由于我目前已有律师代表，因此现阶段不会就此事提供任何进一步的详情或评论。”
 
+《8视界新闻网》已就此事向美国航空公司发出询问。
+
 > 原文出處：[搭乘头等舱被要求让座给洋人 华裔女子质疑遭种族歧视](https://www.8world.com/world/american-airlines-first-class-passenger-forced-downgrade-economy-3361901)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -619,26 +623,6 @@ Cindy事后在社交媒体发文，质疑航空公司究竟依据什么标准挑
 研究人员建议，韩国善用越南现有制造业基础，扩大在晶片设计、材料、零部件、设备及成熟制程生产等领域的合作，同时分散生产、采购和出口市场，降低对少数市场的依赖。
 
 > 原文出處：[越南成韩国第三大晶片出口市场 占逾14%](https://www.8world.com/world/vietnam-takes-over-14-of-south-koreas-chip-exports-3361886)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 以军：夜间空袭卡萨地带 击毙哈马斯军事部门负责人
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XNRcJ0DF--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_170825.png%3Fitok%3DhxejYikv&q=75)
-
-以色列军方表示，以军在夜间对卡萨地带发动的袭击中，击毙巴勒斯坦武装组织哈马斯军事部门负责人斯贝赫。
-
-以色列总理内坦亚胡和国防部长发表联合声明说，斯贝赫（Nafez Sbeih）曾参与针对以色列平民和士兵的袭击。以色列将继续向哈马斯所有领导人追究责任。
-
-哈马斯尚未公开证实斯贝赫的死讯，《路透社》也暂时无法同哈马斯取得联系。
-
-自去年10月在美国斡旋下达成停火协议以来，以色列几乎每天都对卡萨地带发动袭击。
-
-以色列称，袭击目标是曾参与袭击以色列平民和士兵，或对驻扎在卡萨地带的士兵构成威胁的哈马斯武装人员。
-
-卡萨卫生部门官员说，自去年10月停火协议生效以来，卡萨已有超过1700名巴勒斯坦人丧命。
-
-> 原文出處：[以军：夜间空袭卡萨地带 击毙哈马斯军事部门负责人](https://www.8world.com/world/israeli-military-says-chief-hamas-armed-wing-killed-in-gaza-strike-3361891)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

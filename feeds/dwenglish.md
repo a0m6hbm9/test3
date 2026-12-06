@@ -1,3 +1,13 @@
+## Huge car bomb exploded near Pakistani copper mine, officials say
+
+*2026-12-06*
+
+Officials have given details of Saturday's militant attack on a mine in Balochistan that killed at least nine people, including an Australian and two South Africans.
+
+> 原文出處：[Huge car bomb exploded near Pakistani copper mine, officials say](https://www.dw.com/en/huge-car-bomb-exploded-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## German car industry lags in international comparison
 
 *2026-12-06*
@@ -185,16 +195,6 @@ At least 34 people have died and 96 others are undergoing treatment after allege
 Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it "one of the most prestigious positions, anywhere in the World."
 
 > 原文出處：[US: Trump appoints UN ambassador Mike Waltz as press secretary](https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## US immigration agent shoots, critically injures man in Texas
-
-*2026-12-05*
-
-The man was hospitalized and is undergoing surgery, according to police officials in San Antonio. It is the latest such incident amid the Trump administration's immigration crackdown.
-
-> 原文出處：[US immigration agent shoots, critically injures man in Texas](https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

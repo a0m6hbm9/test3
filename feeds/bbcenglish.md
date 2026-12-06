@@ -18,13 +18,23 @@ Jonathan Reynolds says blocking progress in the sector would see the UK lose acc
 
 
 ---
-## Two British men freed after 18 years in Dubai prison
+## Two men arrested after girl dies crossing Channel
 
 *2026-12-06*
 
-Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.
+Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.
 
-> 原文出處：[Two British men freed after 18 years in Dubai prison](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Two men arrested after girl dies crossing Channel](https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Police probe part of Lucy Letby investigation
+
+*2026-12-06*
+
+The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
+
+> 原文出處：[Police probe part of Lucy Letby investigation](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -38,16 +48,6 @@ Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival
 
 
 ---
-## Burnham's meetings with Man City to be published 'shortly', minister says
-
-*2026-12-06*
-
-Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.
-
-> 原文出處：[Burnham's meetings with Man City to be published 'shortly', minister says](https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## I let an AI agent organise my life and it became weirdly protective of me
 
 *2026-12-06*
@@ -55,26 +55,6 @@ Burnham has faced pressure over his meetings with the club, since it was charged
 Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.
 
 > 原文出處：[I let an AI agent organise my life and it became weirdly protective of me](https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## King and Queen reveal 2026 Christmas card
-
-*2026-12-05*
-
-They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.
-
-> 原文出處：[King and Queen reveal 2026 Christmas card](https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Why 'housefishing' is making it harder for renters in New York to find a home
-
-*2026-12-06*
-
-BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.
-
-> 原文出處：[Why 'housefishing' is making it harder for renters in New York to find a home](https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,33 +98,43 @@ Choosing the word of the year is "something you’re always thinking about", say
 
 
 ---
-## Democratic Senator Chuck Schumer will not seek re-election in 2028
+## Why 'housefishing' is making it harder for renters in New York to find a home
 
 *2026-12-06*
 
-Schumer will serve as the Senate's majority leader for his final two years in Congress.
+BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.
 
-> 原文出處：[Democratic Senator Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## US military executes Fort Hood attacker by firing squad
-
-*2026-12-05*
-
-The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.
-
-> 原文出處：[US military executes Fort Hood attacker by firing squad](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why 'housefishing' is making it harder for renters in New York to find a home](https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## The battle to boost children's speaking skills in the age of screens
+## Burnham's meetings with Man City to be published 'shortly', minister says
 
 *2026-12-06*
 
-The government says oracy should be the foundation of every lesson in English schools.
+Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.
 
-> 原文出處：[The battle to boost children's speaking skills in the age of screens](https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham's meetings with Man City to be published 'shortly', minister says](https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Democratic Senate leader Chuck Schumer will not seek re-election in 2028
+
+*2026-12-06*
+
+Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.
+
+> 原文出處：[Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Two British men freed after 18 years in Dubai prison
+
+*2026-12-06*
+
+Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.
+
+> 原文出處：[Two British men freed after 18 years in Dubai prison](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,33 +148,13 @@ The TV actress, who also appeared in The Wire, died after a "brief illness", a r
 
 
 ---
-## Mild start to the week ahead of cooler weather later
+## Man Utd co-chair Glazer says he doesn't blame fans for frustration after protests
 
 *2026-12-06*
 
-This week's weather is forecast to be less disruptive and remain fairly mild for early December.
+Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.
 
-> 原文出處：[Mild start to the week ahead of cooler weather later](https://www.bbc.co.uk/weather/articles/c64gn5j7jq1lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Hamas military chief killed in overnight Gaza strike
-
-*2026-12-06*
-
-The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".
-
-> 原文出處：[Hamas military chief killed in overnight Gaza strike](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Why Euro 2028 draw is so complicated and what it means for the co-hosts
-
-*2026-12-06*
-
-The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.
-
-> 原文出處：[Why Euro 2028 draw is so complicated and what it means for the co-hosts](https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Man Utd co-chair Glazer says he doesn't blame fans for frustration after protests](https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -275,13 +245,3 @@ Manchester United co-chair Avi Glazer speaks about the protests that caused Satu
 The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.
 
 > 原文出處：[Why Euro 2028 draw is so complicated - and what it means for the co-hosts](https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## McIlroy considers taking break after 2027 Ryder Cup
-
-*2026-12-06*
-
-Rory McIlroy says "disappearing for a few months sounds like a nice thing to do" after the Ryder Cup next September, if the year goes well.
-
-> 原文出處：[McIlroy considers taking break after 2027 Ryder Cup](https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
