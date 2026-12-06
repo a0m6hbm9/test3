@@ -6,6 +6,56 @@
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-03 23:45 UTC
 
+## 新柔地铁通车商机挑战并存 本地企业家：借鉴深港创新吸客
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4QkJkx7o--%2Fc_crop%2Ch_1152%2Cw_2048%2Cx_0%2Cy_341%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F339a9722-71e0-4319-9911-1a6f16e60530.jpg%3Fitok%3DHoKrXanc&q=75)
+
+新加坡企业代表团走访无人机企业大疆，并在现场合影留念。（图：零售管理学院）
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F4e5dee1b-7352-4925-8f98-b51700d9150d%2Fimage.jpg%3Ft%3D1796476422%26size%3DMedium&q=75)
+
+受访企业家指出，随着新柔地铁系统明年投入服务，我国可借鉴中国深圳和香港互通的经验，以创新经营模式留住本地顾客，并吸引柔佛居民来新加坡消费。30名本地企业家到深圳考察，了解深港两地的交通和商业往来。
+
+连接新加坡和柔佛的地铁，预计将明年2月通车，随着地铁线通车，新加坡本地的商家，可能面对更激烈的跨境消费竞争与挑战，但也有望迎来新的商机。
+
+近日赴中国深圳参访的本地企业家指出，从深圳和邻近的香港两地互通中，本地企业可以从中得到借鉴，商家需要寻找更有创意的经营模式，留住本地顾客，同时吸引柔佛居民来新加坡消费。
+
+赴深圳参访学习交流 的本地企业家有30位，这趟学习之旅由南洋理工学院属下的新加坡零售管理学院主办、老板联谊会协办，并由老板联谊会会长洪启强率领，他也是金山岭饮食集团主席兼总裁。参访日期是本月15日至21日。
+
+据了解，这些企业家除走访当地多家中国顶尖大企业外，也了解深港两地的交通连接与商业往来情况，希望从中汲取经验，为新柔地铁通车后可能出现的商机与挑战寻找答案。
+
+洪启强接受《8视界新闻网》访问时表示，从这次的参访、交流和走动中，他观察到许多香港居民，会踊跃热络前往深圳消费，两地的价格差异是其中一个原因。
+
+他表示，新加坡与柔佛新山同样存在消费价格差异，因此新柔地铁通车后，部分本地商家可能面对新的竞争，尤其是靠近兀兰一带的商家。
+
+361度咨询有限公司总裁梁志浩（50岁）则认为，通车可能对不同行业带来不同影响。靠近车站的餐饮业者可能受惠于人流增加；但本地按摩、美甲等服务业，可能因为新山或柔佛其他地方的相关服务价格较低，而面对更激烈的竞争。
+
+守护者设施服务有限公司总裁周荣耀（46岁）指出，本地零售商面对租金及人力成本等经营压力，随着跨境交通更加便利，商家需要寻找更有创意的方式留住顾客，并吸引柔佛居民前来新加坡消费。
+
+他举例说，部分深圳居民会前往香港购买奢侈品，其中一个原因是香港没有一般进口的关税，部分商品因此对中国内陆的消费者具有吸引力。
+
+他认为，新加坡商家也需要思考，有哪些商品或服务是柔佛市场没有、又足以吸引当地消费者前来消费的。
+
+不过，梁志浩和周荣耀也指出，深港与新柔的情况并不完全相同。深圳和香港同属中国，在部分政策方面可以共同研究和协调；新加坡与马来西亚则是两个独立国家，跨境政策协调可能面对不同的挑战。
+
+除了跨境消费可能带来的竞争，本地企业或商家也可以思考，如何利用新马两地不同的资源优势。
+
+洪启强提出，柔佛在人力、租金及土地成本方面具有优势，新加坡企业或可考虑将部分制造及后勤业务安排在马来西亚，以降低经营成本。
+
+此外，他表示，新柔地铁通车也可能带来新的旅游商机。例如，外国游客原本在新加坡可能只安排三天两夜行程，未来可以结合柔佛的旅游资源，将行程延长至四天三夜或五天四夜，其中一两天就跨境前往柔佛游玩。
+
+![30本地企业家深圳参访大企业 了解创新科技探索合作商机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--88GHMiTT--%2Fc_crop%2Ch_1125%2Cw_2000%2Cx_0%2Cy_376%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F26%2Fwhatsapp_image_2026-11-26_at_9.33.47_am.jpeg%3Fitok%3DWfnPFpjY&q=75)
+
+![美关税及晶片出口限制引关注 新马探讨联合应对策略](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--F8r_p0XB--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796457345-image.jpg%3Fitok%3DbxAG6Io4&q=75)
+
+![海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WMXUXUVX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_news_roastgoosetakeoff.png%3Fitok%3DnJCRHzwu&q=75)
+
+![柔佛嘛嘛餐厅闹人手荒 业者称每家只获五名外劳不够用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OAmC8Gnz--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fc6c8e513-3425-40c3-a5e3-333943fe14b5.png%3Fitok%3DI9b8V2-o&q=75)
+
+> 原文出處：[新柔地铁通车商机挑战并存 本地企业家：借鉴深港创新吸客](https://www.8world.com/singapore/singapore-business-owners-share-views-on-rts-link-3361651)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+
+
+---
 ## 全岛17个小贩中心 明天起陆续关闭清洗
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--B9mbh0fM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fciyuan.png%3Fitok%3DWvISshq9&q=75)
@@ -68,6 +118,12 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 ![渣打网上和手机银行服务暂无法使用 银行：正努力恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iXh0ti9Y--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2F3846882-20171006-sg-stanchart-inquiry-2.jpg%3Fitok%3D7lrERnbH&q=75)
 
+![美关税及晶片出口限制引关注 新马探讨联合应对策略](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--F8r_p0XB--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796457345-image.jpg%3Fitok%3DbxAG6Io4&q=75)
+
+![海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WMXUXUVX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_news_roastgoosetakeoff.png%3Fitok%3DnJCRHzwu&q=75)
+
+![柔佛嘛嘛餐厅闹人手荒 业者称每家只获五名外劳不够用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OAmC8Gnz--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fc6c8e513-3425-40c3-a5e3-333943fe14b5.png%3Fitok%3DI9b8V2-o&q=75)
+
 > 原文出處：[渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://www.8world.com/singapore/standard-chartered-services-down-3361571)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
@@ -124,6 +180,12 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 以电玩游戏为灵感制作的视频受到不少网民喜爱，大赞视频极具创意，有网民同样玩起“GTA”梗，期待部长在下一集视频中展示如何获得游戏中的“爱心恋爱等级”。
 
+![美关税及晶片出口限制引关注 新马探讨联合应对策略](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--F8r_p0XB--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796457345-image.jpg%3Fitok%3DbxAG6Io4&q=75)
+
+![海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WMXUXUVX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_news_roastgoosetakeoff.png%3Fitok%3DnJCRHzwu&q=75)
+
+![柔佛嘛嘛餐厅闹人手荒 业者称每家只获五名外劳不够用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OAmC8Gnz--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fc6c8e513-3425-40c3-a5e3-333943fe14b5.png%3Fitok%3DI9b8V2-o&q=75)
+
 > 原文出處：[陈振声玩GTA梗 带网民探访我国空军驻美分遣队](https://www.8world.com/singapore/chan-chun-sing-grand-theft-auto-spin-grand-tour-airbase-peace-carvin-ii-3361536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
@@ -141,6 +203,12 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 受访美食博主Daniel Ang认为，曾在香港品尝烧鹅的国人，以及过去在本地吃过鹅肉的年长食客，可能会对重新推出的鹅肉菜肴感兴趣。不过，鸡肉仍是本地消费者较常食用的家禽肉，年轻一代也可能需要时间适应鹅肉较为浓郁的风味和较高的脂肪含量。 对于小贩而言，除了食材成本和消费需求，现有烤炉能否容纳体型较大的鹅，以及当天卖不完所造成的食物浪费，也是他们面对的实际挑战。 另一名美食博主Veronica Phua表示，期待本地潮州餐馆重新推出传统卤鹅。过去由于鹅肉供应受限，不少餐馆改用鸭肉制作传统卤味。她认为，餐馆接下来将有机会重新推出这道菜肴，但厨师必须进行研发和试验，确保菜肴达到食客期待的水准。 海南是中国首个获准向我国出口冷冻和冷藏禽肉及带壳禽蛋的省份，获准进口的禽肉包括鹅肉和海南鸡饭常用的文昌鸡。 早前，新加坡食品局同海南食品安全及动物卫生部门联合展开实地审查，走访当地养殖场、屠宰场和政府实验室，评估动物卫生、食品安全管理和卫生标准。 食品局目前正同中国海关总署敲定行政程序，之后会公布符合出口资格的海南企业名单。当局表示，商业出口必须等到有关名单公布后才能展开。
 
 ![海南获准向我国出口禽肉猪肉及禽蛋 新中扩大医疗产品监管合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MIW2Ftlp--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F09%2F05%2F2025-09-05_18h33_21.png%3Fitok%3DzgsfRhpI&q=75)
+
+![美关税及晶片出口限制引关注 新马探讨联合应对策略](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--F8r_p0XB--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796457345-image.jpg%3Fitok%3DbxAG6Io4&q=75)
+
+![海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WMXUXUVX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_news_roastgoosetakeoff.png%3Fitok%3DnJCRHzwu&q=75)
+
+![柔佛嘛嘛餐厅闹人手荒 业者称每家只获五名外劳不够用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OAmC8Gnz--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fc6c8e513-3425-40c3-a5e3-333943fe14b5.png%3Fitok%3DI9b8V2-o&q=75)
 
 > 原文出處：[海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://www.8world.com/singapore/will-roast-goose-take-off-in-singapore-3361521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
@@ -254,29 +322,43 @@ The man was arrested for allegedly using criminal force to deter a public servan
 
 
 ---
-## 尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作
+## 曾称新加坡人“最肮脏” 韩国部长提名人道歉
 
-尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--baG2zzXH--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_114957.png%3Fitok%3DzUY6_dHm&q=75)
 
-尚达曼总统说，新加坡武装部队未来实力取决于指挥官和军事专才能否有效协作。
+韩国行政安全部长提名人韩俊镐（Han Jun-ho）。（图：News1）
 
-他强调，指挥官须善用军事专才意见，军事专才也要理解其专业如何支撑作战决策。
+韩国行政安全部长提名人韩俊镐为2011年贬低新加坡人的言论致歉。
 
-新加坡武装部队首次为军官和高级军事专才举行联合结业典礼；575人完成38周训练并获颁新军衔。
+他曾称我国华族、马来族和印度族居民为“全世界最肮脏的人”，并贬低新加坡学生。
 
-Tharman: SAF's future strength depends on effective collaboration between Commandants and military experts
+韩国反对党议员呼吁总统李在明撤回提名，称他不适合领导负责社会凝聚力的部门。
 
-President Tharman said the SAF's future strength depends on whether Commandants and military experts can work together effectively. He stressed that Commandants must make good use of military experts' input, while military experts must also understand how their expertise supports operational decision-making. The SAF held its first joint commissioning parade for officers and senior military experts, with 575 people completing 38 weeks of training and receiving their new ranks.
+South Korean Minister nominee apologises for calling Singaporeans 'the dirtiest'
 
-尚达曼总统表示，新加坡武装部队未来的实力，将取决于指挥官和军事专才能否有效协作。
+South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apologised for remarks he made in 2011 belittling Singaporeans. He had described Chinese, Malay and Indian residents in Singapore as “the dirtiest people in the world”, and also disparaged Singaporean students. Opposition lawmakers in South Korea called on President Lee Jae-myung to withdraw the nomination, saying he was unfit to lead a ministry responsible for social cohesion.
 
-尚达曼总统今天出席了新加坡武装部队首次为军官和高级军事专才举行的联合结业典礼。
+获提名出任韩国行政安全部长的执政党共同民主党议员韩俊镐为早年发表贬低新加坡人的言论致歉。
 
-他说：“指挥官必须懂得如何借助军事专才的专业意见，即使这些意见与最初的判断有所出入。同样,军事专才也必须了解自身专业知识所支持的作战决策。在复杂的情况下，关键在于双方通过共同训练和协作所建立的相互理解和默契。”
+当地媒体日前报道，韩俊镐继学历申报有误引发争议后，又被揭发曾在2011年一段访谈中，将我国华族、马来族和印度族居民形容为。
 
-这场结业典礼标志着见习军官和军事专才完成了为期38周的严格训练。共有575人在典礼上获颁新军衔。
+他还说，新加坡人其实没有那么聪明，在那里求学的韩国学生更聪明。
 
-> 原文出處：[尚达曼总统：武装部队未来实力 取决于指挥官和军事专才能否有效协作](https://www.8world.com/singapore/cadet-commission-3361466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+《韩国时报》（Korea Times）报道，韩俊镐今天（6日）在发给《法新社》的简短声明中表示，为当年受访时使用欠缺考虑的措辞道歉。
+
+另一方面，当地反对党议员呼吁总统李在明撤回韩俊镐的提名，认为他并不适合领导行政安全部。
+
+提出反对的议员说，平等尊重所有人，是负责促进多元文化社会凝聚力的行政安全部长必须具备的基本条件，并指撤回提名，是以此表明韩国坚持绝不容忍这类种族主义行为的原则。
+
+![美关税及晶片出口限制引关注 新马探讨联合应对策略](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--F8r_p0XB--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796457345-image.jpg%3Fitok%3DbxAG6Io4&q=75)
+
+![海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WMXUXUVX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_news_roastgoosetakeoff.png%3Fitok%3DnJCRHzwu&q=75)
+
+柔佛嘛嘛餐厅闹人手荒 业者称每家只获五名外劳不够用
+
+![柔佛嘛嘛餐厅闹人手荒 业者称每家只获五名外劳不够用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OAmC8Gnz--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fc6c8e513-3425-40c3-a5e3-333943fe14b5.png%3Fitok%3DI9b8V2-o&q=75)
+
+> 原文出處：[曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://www.8world.com/world/han-jun-ho-3361671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---
@@ -361,6 +443,14 @@ President Tharman said the SAF's future strength depends on whether Commandants 
 胡塞武装袭击驻沙特也门政府军 致60死逾150伤
 
 ![胡塞武装袭击驻沙特也门政府军 致60死逾150伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9CYlQl3S--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t152526z_133069325_rc2dyoaa4fcj_rtrmadp_3_iran-crisis-yemen-houthis.jpg%3Fitok%3DttHDe45S&q=75)
+
+![美关税及晶片出口限制引关注 新马探讨联合应对策略](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--F8r_p0XB--%2Fc_fill%2Cf_webp%2Cg_auto%2Ch_976%2Cw_549%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F1796457345-image.jpg%3Fitok%3DbxAG6Io4&q=75)
+
+![海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WMXUXUVX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_news_roastgoosetakeoff.png%3Fitok%3DnJCRHzwu&q=75)
+
+柔佛嘛嘛餐厅闹人手荒 业者称每家只获五名外劳不够用
+
+![柔佛嘛嘛餐厅闹人手荒 业者称每家只获五名外劳不够用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OAmC8Gnz--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fc6c8e513-3425-40c3-a5e3-333943fe14b5.png%3Fitok%3DI9b8V2-o&q=75)
 
 > 原文出處：[伊朗寻求永久结束对美战争](https://www.8world.com/world/iran-3361516)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
@@ -587,36 +677,6 @@ Donald Trump announced the appointment of US ambassador to the United Nations Ti
 white house press secretary
 
 > 原文出處：[特朗普任命美国驻联合国大使沃尔兹为白宫新闻秘书](https://www.8world.com/world/mike-waltz-appointed-as-white-house-press-secretary-3361081)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EzoEWMg_--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Funtitled.jpg%3Fitok%3D5E1dxsV4&q=75)
-
-美国纽约一名华裔厨师上星期在地铁列车内遭人围殴，重伤昏迷多日后不幸身亡。（图：CNN、GoFundMe）
-
-美国纽约一名华裔厨师上星期在地铁列车内遭人围殴，重伤昏迷多日后，于昨天（4日）不幸身亡。警方已逮捕三名未成年嫌犯，检方将寻求以二级谋杀罪起诉其中一名17岁少年。
-
-据美国有线电视新闻网（CNN）报道，42岁的梁杰财（Jie Cai Liang）于11月25日晚上约9点20分搭乘地铁时，遭至少两人多次拳打脚踢面部，导致颅骨骨折、脑出血及瘫痪，伤势严重。
-
-警方随后公布三名嫌犯的闭路电视画面，并陆续逮捕两名分别为12岁和17岁的男孩，以及一名少女。
-
-三人最初因涉嫌谋杀未遂等罪名被捕，案件目前由家事法庭审理。
-
-警方消息人士透露，袭击动机仍有待查明，由于目前没有迹象显示袭击涉及种族动机，案件暂未被列为仇恨犯罪。
-
-梁杰财去世后，布鲁克林地区检察官表示，将寻求以二级谋杀罪起诉17岁嫌犯。
-
-梁杰财的表亲在筹款平台GoFundMe发文透露，梁杰财生前是一名勤奋的厨师，每天工作11个小时赚钱养家。他的妻子因儿时患病而留下慢性健康问题，也需要他的照顾。
-
-梁杰财的母亲和11岁儿子目前仍在中国，家人正设法安排两人前往美国。
-
-事件引起社会广泛关注，纽约市长马姆达尼（Zohran Mamdani）也谴责这起袭击事件，形容有关行为骇人听闻且卑劣。
-
-梁杰财的家属在他去世后发表声明，表示已决定捐献他的器官，并感谢社会各界在这个艰难时刻给予支持。
-
-> 原文出處：[纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治](https://www.8world.com/world/us-chef-dies-after-subway-attack-3361051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
 
 
 ---

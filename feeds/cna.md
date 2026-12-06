@@ -4,7 +4,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA） and the public
 - 轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 11:28 UTC
+- 最新文章時間：2026-12-06 11:48 UTC
 
 ## 沈伯洋競總最後開放日  小水滴一早湧入排領文宣品 | 政治 | 中央社 CNA
 
@@ -300,6 +300,124 @@
 
 
 ---
+## 輝達延遲季報及升息預期　法人：台股恐回測4萬點 | 證券 | 中央社 CNA
+
+*2026-12-06*
+
+![台股示意圖。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x800_wmky_509054753762_202502250026000000.jpg&q=75)
+
+（中央社記者 曾仁凱 台北6日電）台股週線連2紅，上週上漲1655.38點或4.21%，指數收在40963.46點。不過輝達延遲提交完整的10-Q季報，且將加強審查從台灣出口的AI伺服器，加上聯準會本週可能升息，法人預估，台股本週恐面臨苦戰，恐再回測4萬點支撐。
+
+台股上週五下跌1079.63點，跌幅2.57%，8大類股全面弱勢，僅電子次族群資訊服務、數位雲端類股收紅，AI風險帶動資安需求升溫，資訊服務股逆勢強漲4.59%。台股上週收在40963.46點，週線上漲1655.38點，週線連2紅。
+
+美股方面，由於OpenAI截至11月底的年化營收約500億美元，未達財務目標；加上輝達（NVIDIA）執行長黃仁勳於美國國會作證未能化解市場疑慮、輝達向證管會（SEC）申請延遲提交完整的10-Q季報，美股4大指數上週五全面收黑，那斯達克指數下跌586.24點或2.37%；費城半導體指數更重跌639.81點或6.4%，收9362.48點，再度失守萬點大關。
+
+永豐金投顧認為，美國期中選舉結果引發市場對未來政策方向的重新評估，新國會於2027年1月就任前，12月處於權力交接空窗期；但輝達變數、美國預算協商及政策不確定性可能帶來波動，建議投資人控制槓桿水位。
+
+法人分析，AI產業利空頻傳，市場對AI發展疑慮未解、輝達延遲提交10-Q季報，且將加強審查從台灣出口的AI伺服器，以確認是否符合美國出口管制規定，後續需觀察對台灣供應鏈出貨、庫存及營收的多重影響。
+
+群益期貨指出，美國聯準會預計台灣時間12月10日凌晨公布利率決議，目前市場普遍預期升息1碼，資金收緊同樣不利股市。法人分析，台股本週難逃劇烈震盪，不排除回測4萬點大關。
+
+統一投顧總經理廖婉婷認為，AI產業跑太快，現在同時面臨供應鏈卡卡、電力等基建配套未跟上，以及監理面等問題，許多供需錯配需要時間修復，可能對台股短線帶來壓力。
+
+不過廖婉婷認為，這些調整遲早都要面對，先解決不是壞事，AI仍然持續進展，包括從代理AI逐漸走向實體AI，有機會帶動機器人相關商機；AI上太空也會帶來新的機會，台股長多格局不變。（編輯：張良知）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[輝達延遲季報及升息預期　法人：台股恐回測4萬點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060045.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 中國移民廚師遇襲身亡　紐約萬人遊行聲援、反仇恨亞裔犯罪 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社記者 廖漢原 華盛頓5日專電）中國移民廚師梁傑財上月底在紐約地鐵站遇襲重傷，4日死亡。紐約華裔社群今天發起遊行，要求市府重視亞裔仇恨犯罪、地鐵安全與司法改革等問題。
+
+42歲的梁傑財11月25日在布魯克林漢密爾頓堡公園大道站（Fort Hamilton Parkway）月台，遭兩名青少年毆打重傷，送醫後靠維生系統維持生命。紐約郵報（New York Post）報導，梁傑財在4日中午死亡。
+
+紐約郵報取得梁傑財遇襲時駭人的手機影像，攻擊者在已經倒下的梁傑財身上踩跳。影像在社群平台流傳，引起全美關注。
+
+紐約市亞裔社群5日發起遊行，由布魯克林出發，經布魯克林大橋行至曼哈頓市政廳，除了要求市府重視仇恨亞裔犯罪問題外，也訴求地鐵安全、青少年犯罪與司法改革。社群影片顯示，參加群眾逾萬人。
+
+示威群眾手持「停止亞裔仇恨」標語、美國國旗與僑社旗幟。出席遊行的紐約市議員莊文怡（Susan Zhuang）呼籲群眾，想要正義，不能沒有聲音，必須做選民登記並投票。
+
+梁傑財身亡後，在中國的母親與兒子生活頓失依靠。梁傑財的親友Jiming Wu發起網路籌款，至美東時間5日晚間，募款金額已超過290萬美元（約新台幣9570萬元）。
+
+紐約市長曼達尼（Zohran Mamdani）在社群平台X發文表示，已探視梁傑財的家人，感謝紐約警方逮捕攻擊案涉事者，他們必須為犯行負責，還給梁傑財家人一個公道。
+
+紐約選出的聯邦參議員舒默（Chuck Schumer）在X寫道，對暴力攻擊事件感到震驚與悲傷，努力的梁傑財工作一整天只是搭乘地鐵回家，辦公室已協助梁傑財家人取得簽證赴美見他一面。
+
+紐約選出的聯邦眾議員傑福瑞斯（Hakeem Jeffries）在X寫道，案件必須以可能的仇恨犯罪方向調查，亞裔社群是紐約市美麗圖像不可或缺的一部分，反亞裔仇恨必須終止。（編輯：楊昇儒）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中國移民廚師遇襲身亡　紐約萬人遊行聲援、反仇恨亞裔犯罪 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060047.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 誣指法官開庭時用言語下馬威 男子判刑6月 | 社會 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社記者 林長順 台北6日電）陳姓男子因民事訴訟到法院開庭後，聲稱楊姓法官在庭上用「法官我最大」等言語下馬威並公然脅迫他，請友人聲請法官評鑑，楊姓法官提告誣告。士林地方法院依誣告罪判處陳男6月徒刑，可上訴。
+
+根據判決，陳男遭人提起拆屋還地訴訟由士林地方法院楊姓法官審理，楊姓法官於民國112年6月5日、8月7日、11月30日、12月28日陸續開庭審理。
+
+陳男事後向友人聲稱，法官在多次調解審理過程中，公然在庭上以「法官我最大」等語，向他下馬威，並在庭上公然脅迫教訓他，由友人撰寫聲請狀後寄送至法官評鑑委員會，聲請對楊姓法官個案評鑑。
+
+法官評鑑委員會於113年9月20日收受聲請法官評鑑狀，於同年12月20日決議不付評鑑。楊姓法官於收受評鑑決議書後才知道此事，向士林地檢署提告誣告。檢察官依誣告罪起訴陳男。
+
+士院審理後，認為陳男明知所申告的具體事實與客觀事實不符，仍故意為之，主觀上確有意圖使楊姓法官受懲戒處分的犯意，依誣告罪判處陳男有期徒刑6月。全案可上訴。（編輯：張銘坤）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[誣指法官開庭時用言語下馬威 男子判刑6月 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612060046.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
 ## 池恩齊失誤被說重話  記取教訓找到提升專注度方式 | 運動 | 中央社 CNA
 
 *2026-12-06*
@@ -461,82 +579,6 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[美10月通膨創3年新高　市場預期聯準會下週將重啟升息 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060032.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 中國央行：進一步擴大內需  大力提振消費 | 兩岸 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社台北6日電）中國經濟不佳，官方近年來持續擴大內需政策，中國人民銀行（央行）副行長宣昌能表示，中國將在「十五五」（2026至2030年）時期進一步擴大有效內需，大力提振消費，將投資於物和投資於人緊密結合。
-
-據中國人民銀行官網消息，宣昌能4日在國際貨幣基金上海中心舉辦的第二屆年度研究會議發表主旨演講時，作了上述表示。
-
-宣昌能表示，中國央行近年來不斷推進貨幣政策架構轉型、完善利率體系、豐富貨幣政策工具箱以及用好結構性貨幣政策工具，為中國經濟穩定增長和金融市場的平穩運行，營造良好的貨幣金融環境。
-
-宣昌能並且指出，應從更全面的視角看待所謂的全球經濟失衡。全球貿易順差與逆差的分布與全球分工格局演進、國際貨幣體系固有矛盾等密切相關，需要逆差國和順差國共同努力，推動結構性改革和國際貨幣體系變革。
-
-中國經濟下滑，內需不足是關鍵問題，官方近年將擴大內需置於經濟工作的重要位置，2024年12月與2025年12月的中共中央政治局會議都將擴大內需列為首要任務之一，其中2024年提出「要大力提振消費、提高投資效益、全方位擴大國內需求」，2025年表示「要堅持內需主導，建設強大國內市場」。
-
-在預期12月上旬召開的中共中央政治局會議與後續的中共中央經濟工作會議前夕，市場普遍預期2027年仍將延續「更加積極的財政政策與適度寬鬆的貨幣政策」基調；經濟成長則預計趨緩，全年成長率約在4.2%至4.8%區間遊走，年均約4.5%。（編輯： 周慧盈 /邱國強）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[中國央行：進一步擴大內需  大力提振消費 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060030.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 花蓮吉安4寶  冷鏈保鮮加持韭菜成高經濟特色產業 | 地方 | 中央社 CNA
-
-*2026-12-06*
-
-![花蓮吉安鄉有來自奇萊山水源的灌溉，富含微量元素，農產品質優良，韭菜與龍鬚菜、稻米、芋頭併稱吉安4寶；在農政單位輔導冷鏈保鮮加持下，成為高經濟特色產業。（農糧署東區分署提供）中央社記者李先鳳傳真 115年12月6日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F900x1200_wmkn_0_C20261206000007.jpg&q=75)
-
-（中央社記者 李先鳳 花蓮縣6日電）花蓮吉安鄉有來自奇萊山水源的灌溉，富含微量元素，農產品質優，韭菜與龍鬚菜、稻米、芋頭稱吉安4寶；在農政單位輔導冷鏈保鮮加持下，年產值近3000萬元。
-
-有別於傳統韭菜給人濃郁辛辣的第一印象，吉安鄉白頭韭菜帶有清甜、爽脆多汁的不同風味。為推廣這極具特色的在地滋味，農糧署東區分署輔導吉安鄉農會今天舉辦韭菜推廣活動，結合趣味農事競賽、水餃DIY體驗、展售農特產品等活動，邀請消費者共同參與，瞭解吉安鄉白頭韭菜的產業故事及美味料理。
-
-農糧署東區分署說明，吉安鄉韭菜種植面積29公頃，僅占全國種植面積4%，但所生產的白頭韭菜風味獨特深受市場肯定，是北部果菜拍賣市場白頭韭菜的最大供應產地，拍賣量占比達85%以上。
-
-農民以高畦種植及覆蓋韭菜葉鞘基部的特有栽培方式，生產出全台盛名的白頭韭菜，韭白可達10公分至15公分，相較於一般常見的韭菜辛辣度低，口味甘甜且纖維細緻，而韭菜低熱量、高纖維、富含維生素A、C、葉酸、鉀等，是營養價值極高的蔬菜。
-
-農糧署東區分署指出，為保有白頭韭菜的優良品質與獨特風味，輔導吉安鄉農會與韭菜農導入冷鏈儲運，農民於採收後先於家中冷藏庫預冷去除田間熱，再送至農會集貨場以冷藏車運往北部拍賣，全程保鮮冷鏈不中斷。
-
-在高品質把關下，吉安白頭韭菜年產值新台幣近3000萬元，在台北第一果菜市場拍賣平均單價更可達每公斤72元。
-
-農糧署東區分署表示，白頭韭菜除栽培管理需較高技術，且採收後更需仰賴大量人力，以人工逐一去除葉鞘基部多餘外葉。為讓消費者親身感受這份得來不易的美味，活動特別規劃「挑韭菜比賽」，讓民眾體驗農友處理韭菜的辛勞，進而認同在地農業價值，理解農產品從田間到餐桌所需付出的時間與心力。（編輯：張銘坤）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[花蓮吉安4寶  冷鏈保鮮加持韭菜成高經濟特色產業 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060029.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -1082,40 +1124,6 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 
 
 ---
-## 澳洲東部再傳鯊魚咬死人　人體遺骸被尋獲 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社雪梨6日綜合外電報導）澳洲東部一處海灘附近今天發生鯊魚攻擊衝浪客的事件，警方表示，搜救失蹤男子期間，已經發現人體遺骸。澳洲今年已經發生多起鯊魚咬死人的案件。
-
-法新社報導，這名失蹤男子年約20幾歲，他今天上午在納魯瑪（Narooma）的手帕海灘（Handkerchief Beach）下落不明，使當局隨即啟動搜救行動。他失蹤的地點位在雪梨（Sydney）以南約400公里處。
-
-新南威爾斯州（New South Wales）警方透過聲明表示，「搜救期間尋獲人體遺骸以及部分衝浪板，而這塊衝浪板據信是屬於這名失蹤的20幾歲男性衝浪客」。
-
-澳洲今年發生多起鯊魚襲人致死案。今年9月，一名男子在澳洲西部城市伯斯（Perth）的知名海灘游泳時，被鯊魚咬死，成為澳洲今年第5起鯊魚襲人致死案。
-
-根據記錄鯊魚與人類接觸事件的資料庫，自1791年以來，澳洲境內約發生1300起鯊魚攻擊事件，其中逾260起事件造成人員死亡。（編譯： 楊惟敬 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[澳洲東部再傳鯊魚咬死人　人體遺骸被尋獲 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060013.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
 ## 邱垂正出席移民節活動：陸委會是大家最堅實後盾 | 兩岸 | 中央社 CNA
 
 *2026-12-05*
@@ -1155,6 +1163,42 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[邱垂正出席移民節活動：陸委會是大家最堅實後盾 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612050214.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 中國央行：進一步擴大內需  大力提振消費 | 兩岸 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社台北6日電）中國經濟不佳，官方近年來持續擴大內需政策，中國人民銀行（央行）副行長宣昌能表示，中國將在「十五五」（2026至2030年）時期進一步擴大有效內需，大力提振消費，將投資於物和投資於人緊密結合。
+
+據中國人民銀行官網消息，宣昌能4日在國際貨幣基金上海中心舉辦的第二屆年度研究會議發表主旨演講時，作了上述表示。
+
+宣昌能表示，中國央行近年來不斷推進貨幣政策架構轉型、完善利率體系、豐富貨幣政策工具箱以及用好結構性貨幣政策工具，為中國經濟穩定增長和金融市場的平穩運行，營造良好的貨幣金融環境。
+
+宣昌能並且指出，應從更全面的視角看待所謂的全球經濟失衡。全球貿易順差與逆差的分布與全球分工格局演進、國際貨幣體系固有矛盾等密切相關，需要逆差國和順差國共同努力，推動結構性改革和國際貨幣體系變革。
+
+中國經濟下滑，內需不足是關鍵問題，官方近年將擴大內需置於經濟工作的重要位置，2024年12月與2025年12月的中共中央政治局會議都將擴大內需列為首要任務之一，其中2024年提出「要大力提振消費、提高投資效益、全方位擴大國內需求」，2025年表示「要堅持內需主導，建設強大國內市場」。
+
+在預期12月上旬召開的中共中央政治局會議與後續的中共中央經濟工作會議前夕，市場普遍預期2027年仍將延續「更加積極的財政政策與適度寬鬆的貨幣政策」基調；經濟成長則預計趨緩，全年成長率約在4.2%至4.8%區間遊走，年均約4.5%。（編輯： 周慧盈 /邱國強）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中國央行：進一步擴大內需  大力提振消費 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060030.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -1991,43 +2035,3 @@ KPMG資深經濟學家舒史密斯（Ben Shoesmith）告訴法新社，聯準會
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[大立光11月營收49.79億元年月雙減　估12月動能下滑 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050040.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA
-
-*2026-12-05*
-
-![圖為台灣證券交易所招牌。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F2000x1436_wmky_02815784827987_202509010141000000.jpg&q=75)
-
-（中央社記者 曾仁凱 台北5日電）台灣證券交易所持續優化盤中零股交易制度，首波調整將於7日開始實施。新制上路後，盤中零股交易委託開始時間將由現行上午9時提前至上午8時30分；開盤時間也由現行上午9時10分，提前至上午9時，與整股交易時間同步。
-
-證交所表示，台股自2020年10月開放盤中零股交易，日均量規模持續擴大。尤其近年台股大漲，千金股數量爆增，1張股票動輒新台幣上百萬元、甚至千萬元，零股交易有助降低介入門檻，已成為小資族參與台股的重要管道。
-
-證交所總經理李愛玲指出，零股交易占大盤的成交值比重，已由2025年全年平均2.08%，到今年10月單月已提升至4.6%，足足增加逾1倍。
-
-證交所也持續優化盤中零股交易制度，此次把交易委託開始時間提前到上午8時30分，與整股交易同步，希望藉此提升盤前資訊透明度，讓市場充分反映零股買賣供需。另外盤中零股交易同步實施開盤前資訊揭露及暫緩開盤等配套措施，以維持價格發現功能及市場交易秩序。
-
-同時，證交所11月中公布第2階段，盤中零股撮合間隔將從現行的5秒，再縮短至1秒，新制將從2027年7月5日起實施，進一步拉齊盤中零股交易與整股交易的遊戲規則。
-
-雖然盤中零股交易與整股交易的規則逐漸拉齊，但證交所強調，兩者分屬不同市場，兩市場各自依投資人買賣委託情形決定開盤價格，因此同1檔股票在整股與盤中零股市場的開盤價格可能有所差異。
-
-另外，證券營業員也特別提醒，盤中零股交易與整股交易有不同下單介面，投資人在介面轉換時需特別留意，零股交易的下單單位是「股」，一般整股交易的單位為「張」，投資人要避免下單1股變成1張，會造成價款放大千倍，甚至違約交割。（編輯：林淑媛）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
