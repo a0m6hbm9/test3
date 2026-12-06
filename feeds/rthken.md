@@ -4,8 +4,26 @@
 - 授權條款：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
 - 轉載條件：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 01:34 UTC
+- 最新文章時間：2026-12-06 02:19 UTC
 
+## Human remains found after shark attack in NSW
+
+Human remains found after shark attack in NSW
+
+2026-12-06 HKT 09:35
+
+![There have been multiple shark attacks in Australia this year. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880465_1_L_20261206093557.jpg&q=75)
+
+There have been multiple shark attacks in Australia this year. File photo: Reuters
+
+A shark attacked a surfer Sunday off a beach in eastern Australia, with police saying human remains had been found during a search for the missing man. The man in his twenties went missing from Handkerchief Beach in Narooma, roughly 400 kilometres south of Sydney early Sunday morning, sparking a search and rescue operation. "During the search, human remains along with part of a surfboard believed to belong to the missing surfer -- a man aged in his 20s -- were located," NSW police said in a statement. "No further information is available at this time." Beaches around the area have been closed until further notice. There have been multiple shark attack fatalities around the country this year. In September, a shark killed a man as he swam off a popular beach near Perth in Western Australia. It was the fifth death from a shark attack in Australia this year. Sunday's is the first shark attack in New South Wales since June, when a school teacher was mauled. Leah Stewart was placed in an induced coma and had part of her left arm amputated after the attack at Sydney's Coogee Beach. She survived, later describing how she fired a "left hook" at the predator before it dragged her underwater. There have been around 1,300 shark incidents around Australia since 1791, of which more than 260 resulted in death, according to a database of their encounters with humans. (AFP)
+
+Edited by Robert Kemp
+
+> 原文出處：[Human remains found after shark attack in NSW](https://news.rthk.hk/rthk/en/component/k2/1880465-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+
+
+---
 ## WSD says hackers gain access to e-Application system
 
 WSD says hackers gain access to e-Application system
@@ -865,21 +883,3 @@ The Transport Department says the operator has since issued a warning to the dri
 The Transport Department has told a minibus operator to ensure its drivers focus on driving after a viral video raised concerns about a driver allegedly delivering food while carrying passengers. The video circulating online showed a minibus driver being questioned by passengers who suspected he was making a food delivery during his shift, which he denied. The driver was operating Kowloon green minibus route 44S, a circular route running between Hoi Lai Estate and Castle Peak Road. In response, the Transport Department said it attaches great importance to the service performance and efficiency of minibuses. It has asked the operator to urge its drivers to focus on driving, provide service according to the prescribed routes and frequencies, refrain from engaging in other activities while driving that could delay passengers’ journeys, and treat passengers politely. The operator has since issued a warning to the driver involved, the department added.
 
 > 原文出處：[Minibus driver warned over food delivery on shift](https://news.rthk.hk/rthk/en/component/k2/1880237-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
-
-
----
-## Jury in Abby Choi trial to resume deliberations on Fri
-
-Jury in Abby Choi trial to resume deliberations on Fri
-
-2026-12-03 HKT 22:06
-
-![The jury failed to reach a verdict after the first day of deliberations at the High Court. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880238_1_L_20261203220606.jpg&q=75)
-
-The jury failed to reach a verdict after the first day of deliberations at the High Court. File photo: RTHK
-
-An eight-member jury presiding over the murder trial of celebrity Abby Choi retired on Thursday night without reaching a verdict, after nearly nine hours of deliberations. Deputy High Court Judge Brian Keith instructed the jurors, comprising seven men and one woman, to stay overnight at the court, and resume deliberations in their best condition on Friday. The panel was reminded not to discuss the case until then. Choi's mother and husband were among those present at the court on Thursday. Giving guidance to the jurors on Thursday morning, Keith said he hoped they would reach a unanimous verdict as far as practicable. Otherwise, a 7-1 or 6-2 majority would be required for a valid verdict. The jury retired to deliberate behind closed doors shortly after 10am. All three defendants – Choi's ex-husband Alex Kwong Kong-chi, former brother-in-law Anthony Kwong and former father-in-law Kwong Kau – had denied murdering Choi on February 21, 2023 at Lung Mei Village in Tai Po. But they admitted preventing the lawful burial of her body. The prosecution had told the court earlier that Choi's murder was carefully planned, with the three defendants each playing a role in the case.
-
-Edited by Raymond Yeung
-
-> 原文出處：[Jury in Abby Choi trial to resume deliberations on Fri](https://news.rthk.hk/rthk/en/component/k2/1880238-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public

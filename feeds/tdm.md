@@ -4,7 +4,7 @@
 - 授權條款：版權屬澳門廣播電視股份有限公司（TDM） and the public
 - 轉載條件：TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 08:58 UTC
+- 最新文章時間：2026-12-06 09:51 UTC
 
 ## 週中降溫有雨  週五最低16°C
 
@@ -57,6 +57,24 @@
 《澳門講場特派員》是由澳廣視中文電台新聞及資訊節目科製作的網上短視頻或圖文的節目。我們的特派員會跟進了解《澳門講場》聽眾反映的問題，採訪真情實況。歡迎大家透過澳廣視網站電台節目《澳門講場》網上重溫、澳廣視Facebook專頁、TDM 微信公眾號，以及訂閱TDM YouTube頻道收看短視頻節目。
 
 > 原文出處：[《澳門講場特派員》2026年11月30日](https://www.tdm.com.mo/zh-hant/news/1267488)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
+
+
+---
+## 曼聯球迷示威阻球員作賽  一度與警衝突
+
+*2026-12-06｜澳廣視 TDM（澳門廣播電視）*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F731e337879bf90806d79945d186aef35.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34352f6218a6585ba8c37b5890c71195.jpg&q=75)
+
+(澳門電台消息) 英超球會曼聯的球迷不滿球隊戰績欠佳，到卡靈頓訓練基地外示威抗議，期間與警方發生衝突，造成 2名警員受傷，1名男子涉嫌襲警被捕。
+
+事發於當地週六 (5日) 曼聯主場對高雲地利的比賽前。外電報道，約 80名球迷聚集訓練基地外，阻擋載有球員的巴士前往奧脫福球場，又堵塞附近多條道路。警方派員到場，組成人鏈阻隔示威者，協助巴士離開，警員驅散示威者期間，雙方一度推撞。賽事最終延後 95分鐘舉行。警方稱，正調查事件，有需要時會採取適當行動。
+
+曼聯今季表現低迷，目前在英超 14戰僅勝 2場，跌入降班區，引起球迷不滿，要求撤換球會管理層。 (梁舒婷  何嘉敏)
+
+> 原文出處：[曼聯球迷示威阻球員作賽  一度與警衝突](https://www.tdm.com.mo/zh-hant/news/1269741)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
 
 
 ---
@@ -943,27 +961,3 @@
 福建省政府已成立事故調查組，將儘快查明事故原因，依法依規嚴肅追責問責。(鄭家賜  何嘉敏)
 
 > 原文出處：[國務院安委會掛牌督辦閩26死隧道火災](https://www.tdm.com.mo/zh-hant/news/1269555)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
-
-
----
-## 今年訪澳旅客已4007萬人次  創歷史新高
-
-*2026-12-05｜澳廣視 TDM（澳門廣播電視）*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff460353037bc30e02d64edc7d63f67c0.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F35b7a87cfc90e1312a864f2784e907b7.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feeee15bbe13550a3246b1c17b0016ace.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fde2ad3cd8b78b05f104eea5aa06c63b9.jpg&q=75)
-
-(澳門電台消息) 今年(2026年)訪澳旅客已突破 4,000萬人次，較去年提前 26天；日均入境旅客累 計11.8萬人次，按年升約 8.3%。治安警表示，截至 12月 5日下午 5時，今年至今訪澳旅客總量已達到 4,007萬人次，超過去年 4,006萬人次訪澳旅客的歷史最高紀錄。
-
-治安警表示，受惠國家惠澳政策持續落地及大型盛事活動接連舉辦，訪澳旅客數量持續上升。本澳本月(12月)將迎來回歸紀念日、聖誕節及除夕等重要節慶，預料各口岸將出現出入境客流高峰，警方會提前周密部署，落實各項應對預案，保障節慶期間通關安全順暢。
-
-當局又稱，將持續加強與本澳、內地及香港相關部門協作，推進智能化口岸建設及系統升級，研究擴展便利通關措施，並將人流預測預警系統推展至橫琴口岸，確保通關安全有序。 (謝娜娜  黃翠婷)
-
-註: 此稿 23:51更新內容
-
-> 原文出處：[今年訪澳旅客已4007萬人次  創歷史新高](https://www.tdm.com.mo/zh-hant/news/1269558)｜授權：版權屬澳門廣播電視股份有限公司（TDM） and the public
