@@ -432,11 +432,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqC5zByvsps7lE_o7kOhjKpuNssbd_GVJv9bIvMsb02U5VOuP9hYbSH0o4bC78B1mnhv2nmimv8ooXIobQt8klDSyzpu4U_1SGrIe6odjy_3nInDonFZUFkaWZ_J1VM48fwn4SI-4PaSTj-p5hNLuuT%2Fttxvn-viet-nam-hoan-thanh-xuat-sac-vai-tro-chu-tich-hoi-dong-ke-hoach-colombo-nam.jpg.webp&q=75)
 
-2026年12月03日星期四 15:20
+2026年12月06日星期日 19:21
 
-越南与匈牙利加强企业对接，拓展经贸投资合作
+乌拉圭媒体重点报道越乌关系提升为全面伙伴关系的重要里程碑
 
-近日，越南驻匈牙利大使馆与匈牙利豪伊杜-比豪尔州工商会、匈牙利-越南企业理事会在德布勒森市联合举办越南-匈牙利贸易与投资促进研讨会。
+乌拉圭媒体大篇幅报道越南国家副主席武氏映春对乌拉圭进行的正式访问，强调此访在推动两国友好合作方面取得的重要成果，尤其是双边关系提升为全面伙伴关系这一重要事件。
 
 > 原文出處：[越南出色完成2026年科伦坡计划理事会轮值主席国职责](https://cn.nhandan.vn/article-post163809.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -640,9 +640,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年11月29日星期日 21:37
+2026年12月04日星期五 21:46
 
-林同省吉仙地区的玛族妇女通过一针一线的编织技艺、色彩搭配和图案设计，延续传统织锦手工艺，展现这一民族独具特色的文化印记。
+从苏黎世市的平明越南语学校到各类文化活动，旅居瑞士越南人社群已努力传承民族特色、加强代际联系并培养对祖国的感情。上周末，越南驻瑞士大使馆与旅居瑞士越南人协会联合举行了主题为“2026 AVNS相聚之约”的全民大团结日暨越南文化日活动。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -666,15 +666,11 @@
 
 *2026-11-17*
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH06o48YBrptvJdgyX5GzpfuHPbjSd4WyWrkXxK7GA3Yw%2Fvideoframe-1201.png.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -688,11 +684,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGrIWCR_0GCtoyzxT9_vGt3jpkHBZ4u9oDwd38aizhwgA%2Fvideoframe-11453.png.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -722,11 +716,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGyC5o4UuGcPDP1mJgGffPb45v8mTRNo4kf2WHw_Z0t-Q%2Fvideoframe-48606.png.webp&q=75)
 
-2026年11月04日星期三 20:45
+2026年12月06日星期日 16:43
 
-岘港市：越南唯一城市入选2027年'全球最佳目的地'榜单
-
-知名旅游指南《孤独星球》（Lonely Planet）近日将越南岘港市列入2027年最佳旅行目的地（Best in Travel 2027）榜单，并将其推介为山海风光、独特文化与精美美食交相辉映的理想目的地。
+胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -774,11 +766,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jwNYy2HEFDzDTjzk_L8SK-pCk1RNfCdzf9gd5gFU7d6Q%2F611tq1.jpg.webp&q=75)
 
-2026年12月06日星期日 19:22
+2026年12月03日星期四 15:22
 
-越南国家主席向冲入铁轨救人的男子授予勇敢勋章
+第四届奥越科技论坛在维也纳举行 聚焦新兴纳米量子技术生态系统
 
-12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
+越南驻奥地利大使馆与越南科学技术翰林院、FPT公司、奥地利联邦经济商会、维也纳工业大学和奥地利技术研究院在首都维也纳联合举办题为“新兴纳米量子技术生态系统：对奥地利和越南的科学与经济影响”的第四届奥越科技论坛。
 
 > 原文出處：[宣光省：动员群众上缴武器 守护村寨平安](https://cn.nhandan.vn/article-post163864.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -792,11 +784,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKPD2bnipEdORo1WWiIeA_R%2Fanh.jpg.webp&q=75)
 
-2026年12月03日星期四 15:22
+2026年12月06日星期日 19:22
 
-第四届奥越科技论坛在维也纳举行 聚焦新兴纳米量子技术生态系统
+越南国家主席向冲入铁轨救人的男子授予勇敢勋章
 
-越南驻奥地利大使馆与越南科学技术翰林院、FPT公司、奥地利联邦经济商会、维也纳工业大学和奥地利技术研究院在首都维也纳联合举办题为“新兴纳米量子技术生态系统：对奥地利和越南的科学与经济影响”的第四届奥越科技论坛。
+12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
 
 > 原文出處：[宣光省加强国庆假期交通安全保障](https://cn.nhandan.vn/article-post163857.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

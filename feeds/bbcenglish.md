@@ -58,13 +58,13 @@ Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train ho
 
 
 ---
-## One year on from Bondi Beach shooting, Australia remembers
+## Kevin Godley: 10cc star and music video pioneer dies aged 81
 
 *2026-12-06*
 
-Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.
+He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
 
-> 原文出處：[One year on from Bondi Beach shooting, Australia remembers](https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Kevin Godley: 10cc star and music video pioneer dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -72,19 +72,19 @@ Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival
 
 *2026-12-06*
 
-French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.
+Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.
 
 > 原文出處：[French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival](https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Gambian president wins third term in tight election
+## One year on from Bondi Beach shooting, Australia remembers
 
 *2026-12-06*
 
-Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.
+Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.
 
-> 原文出處：[Gambian president wins third term in tight election](https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[One year on from Bondi Beach shooting, Australia remembers](https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,13 +98,13 @@ The child's death is being treated as unexplained but not suspicious, says Surre
 
 
 ---
-## £70m spend on scrapped rail project should be investigated, says ex-Welsh Secretary
+## Gambian president wins third term in tight election
 
 *2026-12-06*
 
-It was claimed GCRE would create 1,000 jobs - but the rail project failed to secure required funds.
+Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.
 
-> 原文出處：[£70m spend on scrapped rail project should be investigated, says ex-Welsh Secretary](https://www.bbc.co.uk/news/articles/c3y0x9ely540o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Gambian president wins third term in tight election](https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,13 +268,13 @@ BBC Sport looks at the key points from the 958-page judgement of an independent 
 
 
 ---
-## Extraordinary era is over - but Arsenal keep grinding in throwback season
+## Extraordinary era is over - but Arsenal set pace in throwback season
 
 *2026-12-06*
 
 An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.
 
-> 原文出處：[Extraordinary era is over - but Arsenal keep grinding in throwback season](https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Extraordinary era is over - but Arsenal set pace in throwback season](https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,16 +288,6 @@ England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qual
 
 
 ---
-## 'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos
-
-*2026-12-06*
-
-Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle full-back came on as a substitute and conceded a penalty before being sent off.
-
-> 原文出處：['Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos](https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Emotions overwhelm Verstappen as he makes major statement with one of his great drives
 
 *2026-12-06*
@@ -308,10 +298,10 @@ This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding 
 
 
 ---
-## Late Gabriel header rescues point for Arsenal against Spurs
+## Who has made Troy's Premier League team of the week?
 
 *2026-12-06*
 
-Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.
+After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
 
-> 原文出處：[Late Gabriel header rescues point for Arsenal against Spurs](https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Who has made Troy's Premier League team of the week?](https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

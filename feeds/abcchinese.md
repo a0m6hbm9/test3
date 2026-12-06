@@ -5154,6 +5154,26 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+Suspected Ebola case discovered in NSW
+
+![Medical staff in hazmat suits carry patient in a clear container](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd1b385ce228fdb084fb7a588d18622ca%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D720%26cropW%3D1280%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 4 minutes 17 seconds .
+
+Has Audio Duration: 3 minutes 1 second .
+
+Government prepares its mid-year economic report
+
+![Jim Chalmers looks serious at press conference in front of flags](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6c5a59526dcec2e9f3cdce36f762e420%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 4 minutes 25 seconds .
+
+Former Australian soldier killed in Pakistan attack
+
+![Aerial view of copper-gold project on sandy desert](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F57889e7df3cd14ec2982f71b6688fc57%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 4 minutes 27 seconds .
+
 NSW community mourns surfer
 
 ![Man in shorts smiling](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe36b1ddf888a973b51b2ab3fcf86b7f2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D579%26cropW%3D1030%26xPos%3D0%26yPos%3D76%26width%3D862%26height%3D485&q=75)
@@ -5164,31 +5184,7 @@ Deadline looming for Eisenkot to form government
 
 ![Gadi Eisenkot wearing a black suit and smiling while waving his right hand in front of a large image of his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5f2666ccf3ce303f1afa34614db0dc9b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D259%26width%3D862%26height%3D485&q=75)
 
-Has Audio Duration: 2 minutes 36 seconds .
-
-Jewish community remembers Bondi victims
-
-![Attendees at We are One — from Darkness to Light event](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F609d33eac12948573331541d9ca22479%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D909%26cropW%3D1616%26xPos%3D0%26yPos%3D86%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 3 minutes 45 seconds .
-
-Crown-of-thorns starfish targeted with new method
-
-![Close shot of spiky starfish sitting on coral](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa876813e0795bafb15ada21ef68695c8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D327%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 3 minutes 37 seconds .
-
-Heatwave scorches much of Australia
-
-![A river with surrounding vegetation silhouetted against a bright sun.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbb2fbf53788e90239bafa7e26375d579%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1102%26cropW%3D1959%26xPos%3D44%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 4 minutes 22 seconds .
-
-Andrews adviser lunched with CFMEU reps
-
-![Mathew Toner a former Andrews government staffer in witness box at royal commission](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa25523d2d6cdd970affc5341204c3587%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 4 minutes 43 seconds .
+Has Audio Duration: 3 minutes 24 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

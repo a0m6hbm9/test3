@@ -1,3 +1,23 @@
+## Live: Experts answer your questions about summer ahead
+
+*2026-12-06｜Brianna Morris-Grant and Ahmed Yussuf*
+
+Just days into summer, temperatures are already soaring around the country. We're answering your questions about what to expect.
+
+> 原文出處：[Live: Experts answer your questions about summer ahead](https://www.abc.net.au/news/2026-12-07/summer-heat-experts-blog/107468784)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Days without water, while 'millions' of litres wasted
+
+*2026-12-06｜Chloe Henville and Chris Lewis*
+
+Midwest residents are not sure if they will have water on any given day due to leaking pipes and recurring faults on aging state government pipelines.
+
+> 原文出處：[Days without water, while 'millions' of litres wasted](https://www.abc.net.au/news/2026-12-07/water-outages-wa-midwest-millions-litres-wasted/107456332)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Further funding woes for waste incinerator in Victoria's east
 
 *2026-12-06｜Rio Davis*
@@ -78,13 +98,13 @@ Medicare Urgent Care Clinics were never designed for ongoing care, but in a GP s
 
 
 ---
-## Abandoned jetski sparks search for man on Queensland lake
+## Dive squad, drones dispatched in search for man after jetski found
 
 *2026-12-06｜Owen Jacques*
 
 A major air, land and water search will resume this morning after a jetski was found abandoned in a popular lake south of Gympie.
 
-> 原文出處：[Abandoned jetski sparks search for man on Queensland lake](https://www.abc.net.au/news/2026-12-07/borumba-dam-searched-after-abandoned-jetski-found/107468620)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Dive squad, drones dispatched in search for man after jetski found](https://www.abc.net.au/news/2026-12-07/borumba-dam-searched-after-abandoned-jetski-found/107468620)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -138,13 +158,13 @@ The death of a baby in a homeless camp at Wagga Wagga sparked an urgent governme
 
 
 ---
-## Returned traveller from Congo tested for Ebola in NSW
+## Traveller from Congo tested for Ebola poses 'negligible' risk
 
 *2026-12-06*
 
 A person is being tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo, with the state's chief health officer describing the risk to the public as negligible.
 
-> 原文出處：[Returned traveller from Congo tested for Ebola in NSW](https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Traveller from Congo tested for Ebola poses 'negligible' risk](https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ Police are investigating the circumstances of the crash near an intersection at 
 Army veteran Shane Hudson was killed by militants in a terror attack over the weekend, with the Pakistani prime minister's office vowing a full investigation into the incident.
 
 > 原文出處：[Pakistani government 'profoundly sad' after Australian man killed in terror attack](https://www.abc.net.au/news/2026-12-07/pakistan-government-shane-hudson-terror-attack-apology/107467832)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Firefighters say new airport's technology is 'our worst nightmare'
-
-*2026-12-06｜Pat McGrath, Kirsten Robb, and Jasper Wells*
-
-Australia's first digital air traffic control tower has been plagued by technical problems, including aircraft-monitoring cameras dropping out and going blank for up to five minutes during its opening months of operation.
-
-> 原文出處：[Firefighters say new airport's technology is 'our worst nightmare'](https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Concerns that mining is behind rare rhinos' proposed relocation
-
-*2026-12-06｜Tri Ardhya*
-
-Only an estimated 50 Javan rhinos remain in the world, all living in a single national park in Indonesia. A proposal to relocate some of them has sparked a political controversy.
-
-> 原文出處：[Concerns that mining is behind rare rhinos' proposed relocation](https://www.abc.net.au/news/2026-12-07/rare-rhino-became-a-political-controversy-in-indonesia/107455426)｜授權：版權屬澳洲廣播公司（ABC）及公眾
