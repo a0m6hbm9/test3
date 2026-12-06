@@ -5,11 +5,15 @@
 函數直接重用自 rthk.py（RTHK 新聞 RSS 轉載器）入面已實測驗證嘅邏輯：
   - wsrv_base_url()      ：將原始圖片 URL 包成 wsrv.nl CDN base URL（無 q 參數）
   - modify_image_url()   ：喺 wsrv URL query 入面設定 q 值（照抄 rthk.py）
+  - candidate_wsrv_bases()：三級候選鏈 — wsrv 直連 →
+                             wsrv + external-content.duckduckgo.com/iu/?u= 組合 →
+                             wsrv + i3.wp.com 組合（wp.com 只收無參數圖片，query 自動剝走）
   - optimize_image_quality()：q=75 起步、每輪 -5 直至 q=1，
                              用 HEAD Content-Length / x-upstream-response-length
                              確保最終圖片 ≤ MAX_IMAGE_BYTES（100 KB），
                              回傳實際採用（帶真實 q 值）嘅 URL，
-                             並記錄 original_size / final_size / final_q / 失敗原因
+                             並記錄 original_size / final_size / final_q / 失敗原因；
+                             當前候選 failed / timed out / refused / denied 時自動改試下一個候選
 """
 import asyncio
 import re
@@ -49,6 +53,34 @@ def normalize_original_url(url):
     return url
 
 
+DDG_IMAGE_PREFIX = "https://external-content.duckduckgo.com/iu/?u="
+WP_PROXY_HOST = "i3.wp.com"
+
+
+def candidate_wsrv_bases(wsrv_base):
+    # 三級候選鏈：直連 → DDG 圖片代理組合 → i3.wp.com 組合（wp.com 只收無參數圖片）
+    bases = [wsrv_base]
+    match = re.search(r"[?&]url=([^&]+)", wsrv_base)
+    if not match:
+        return bases
+    original = urllib.parse.unquote(match.group(1))
+    ddg_url = DDG_IMAGE_PREFIX + urllib.parse.quote(original, safe="")
+    bases.append(wsrv_base_url(ddg_url))
+    parsed = urllib.parse.urlsplit(original)
+    if parsed.netloc and parsed.path:
+        wp_url = "https://" + WP_PROXY_HOST + "/" + parsed.netloc + parsed.path
+        bases.append(wsrv_base_url(wp_url))
+    return bases
+
+
+def base_label(wsrv_base):
+    if "external-content.duckduckgo.com" in wsrv_base:
+        return "wsrv+DDG"
+    if WP_PROXY_HOST in wsrv_base:
+        return "wsrv+" + WP_PROXY_HOST
+    return "wsrv"
+
+
 def modify_image_url(imageUrl, new_quality):
     # 修改圖片 URL 中嘅質量參數（照抄 rthk.py）
     parsed_url = urllib.parse.urlparse(imageUrl)
@@ -60,9 +92,9 @@ def modify_image_url(imageUrl, new_quality):
     return new_url
 
 
-async def optimize_image_quality(client, wsrv_base, article="", category="", records=None, failures=None, attempts=3, lock=None):
-    # 優化圖片品質：由 q=75 開始，每輪 -5 直至 q=1，確保最終圖片細過 MAX_IMAGE_BYTES（100 KB）
-    # 邏輯同 rthk.py optimize_image_quality 一致，改為接收呼叫者嘅 httpx client；lock 用於自由執行緒模式下保護共享 records／failures 列表
+async def _optimize_with_base(client, wsrv_base, article="", category="", failures=None, attempts=3, lock=None):
+    # 單一候選 base 嘅 q 優化循環：成功回傳 (chosen_url, chosen_q, original_size, final_size)，
+    # 候選層級失敗（網路錯誤／HTTP 拒絕）回傳 None 交由呼叫者改試下一個候選
     q = 75
     chosen_imgUrl = modify_image_url(wsrv_base, 1)  # 保底：最低品質
     chosen_q = 1
@@ -91,12 +123,12 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
                 await asyncio.sleep(attempt)
 
         if response is None:
-            _log("⚠️", f"圖片大小查詢失敗，用 q=1 保底 ─ {url_with_q} ─ {type(last_err).__name__}: {last_err}")
+            _log("⚠️", f"圖片大小查詢失敗（{base_label(wsrv_base)}）─ {type(last_err).__name__}: {last_err} ─ {short_url(wsrv_base)}")
             _append(failures, {
                     "url": wsrv_base,
                     "article": article or "(未知標題)",
                     "category": category or "",
-                    "reason": "HEAD 大小查詢重試多次後仍失敗",
+                    "reason": f"HEAD 大小查詢重試多次後仍失敗（{base_label(wsrv_base)}）",
                     "error": f"{type(last_err).__name__}: {last_err}",
                 })
             return None
@@ -105,12 +137,12 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
             if q > 1:
                 q = 1
                 continue
-            _log("⚠️", f"無法獲取圖片 (HTTP {response.status_code})，使用 q=1 保底 ─ {url_with_q}")
+            _log("⚠️", f"無法獲取圖片 (HTTP {response.status_code}，{base_label(wsrv_base)}) ─ {short_url(wsrv_base)}")
             _append(failures, {
                     "url": wsrv_base,
                     "article": article or "(未知標題)",
                     "category": category or "",
-                    "reason": f"HTTP {response.status_code}：伺服器拒絕回應",
+                    "reason": f"HTTP {response.status_code}：伺服器拒絕回應（{base_label(wsrv_base)}）",
                     "error": f"HTTP {response.status_code}",
                 })
             return None
@@ -146,6 +178,48 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
             break
 
         q = max(1, q - 5)
+
+    return chosen_imgUrl, chosen_q, original_size, final_size
+
+
+async def optimize_image_quality(client, wsrv_base, article="", category="", records=None, failures=None, attempts=3, lock=None):
+    # 優化圖片品質：由 q=75 開始，每輪 -5 直至 q=1，確保最終圖片細過 MAX_IMAGE_BYTES（100 KB）
+    # 三級候選鏈：wsrv 直連失敗（failed / timed out / refused / denied）→ wsrv+DDG 組合 →
+    # wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，candidate_wsrv_bases 已自動剝走 query）
+    bases = candidate_wsrv_bases(wsrv_base)
+    chosen_imgUrl = None
+    chosen_q = 1
+    original_size = 0
+    final_size = 0
+
+    def _append(target, entry):
+        if target is None:
+            return
+        if lock is not None:
+            with lock:
+                target.append(entry)
+        else:
+            target.append(entry)
+
+    for idx, base in enumerate(bases):
+        last = idx == len(bases) - 1
+        result = await _optimize_with_base(
+            client,
+            base,
+            article=article,
+            category=category,
+            failures=failures if last else None,
+            attempts=attempts,
+            lock=lock,
+        )
+        if result is not None:
+            chosen_imgUrl, chosen_q, original_size, final_size = result
+            break
+        if not last:
+            _log("ℹ️", f"圖片候選 {idx + 1}/{len(bases)}（{base_label(base)}）失敗，改試下一個候選（{base_label(bases[idx + 1])}）")
+
+    if chosen_imgUrl is None:
+        return None
 
     if original_size:
         _append(records, {
