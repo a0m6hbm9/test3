@@ -8,13 +8,13 @@ A 19-year-old stranded on a jet ski off Rottnest Island for about eight hours ye
 
 
 ---
-## Live: Piastri survives early drama as safety car called for first lap retirement
+## Live: Piastri loses lead to teammate as McLaren make curious pit call
 
 *2026-12-06｜Michael Doyle*
 
 Oscar Piastri has one last chance to end the year on a high at the season-finale Abu Dhabi Grand Prix. Follow live.
 
-> 原文出處：[Live: Piastri survives early drama as safety car called for first lap retirement](https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Piastri loses lead to teammate as McLaren make curious pit call](https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---

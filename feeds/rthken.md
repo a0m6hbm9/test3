@@ -1,3 +1,19 @@
+## HK rejects US joint statement on human rights
+
+HK rejects US joint statement on human rights
+
+2026-12-06 HKT 21:26
+
+![The SAR government strongly condemns and resolutely refutes the "untrue and biased slanders and smears" made in the so-called Joint Statement on the Human Rights Situation in China. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880508_1_L_20261206212654.jpg&q=75)
+
+The SAR government strongly condemns and resolutely refutes the "untrue and biased slanders and smears" made in the so-called Joint Statement on the Human Rights Situation in China. File photo: RTHK
+
+The SAR government on Sunday strongly condemned a statement made by the United States and a few other countries that smeared the territory's efforts in safeguarding national security and protecting human rights. It said that it "strongly condemns and must resolutely refute the untrue and biased slanders and smears" against such efforts made in the so-called Joint Statement on the Human Rights Situation in China, which mentioned the national security offences of former media tycoon Jimmy Lai. "The HKSAR government must stress again that the court decided the case strictly in accordance with the evidence and all applicable laws and handed down severe sentences for Lai and the other defendants in accordance with the law," it said. "The government noticed foreign forces led by the US and the West keep smearing the HKSAR's law enforcement actions and judicial proceedings in Lai's case...These despicable schemes will inevitably collapse of their own accord following the impartial judgments delivered by the courts of HKSAR. "It is however such a disgrace for the US, with some other countries, when being faced with these ironclad facts, to continue to distort the truth and maliciously attack." The joint statement also mentioned former activist Joshua Wong. "In the face of overwhelming facts and evidence, it was impossible for Wong to deny his wrongdoing," it said. "In fact, apart from the present case, Wong repeatedly broke the law, including taking part in unlawful assemblies and contempt of court, demonstrating his utter disregard for the law. The punishment that he has received in accordance with the law across all these criminal cases is fully justified, and he has only himself to blame. The government statement added that "the HKSAR steadfastly safeguards national sovereignty, security and development interests, and fully and faithfully lives up to this top priority of the one country, two systems principle". "At the same time, it will firmly adhere to the principle of the rule of law and safeguard the rights and freedoms enjoyed by Hong Kong people in accordance with the law, ensuring the steadfast and successful implementation of one country, two systems. "The HKSAR Government once again strongly urges the US and the other countries to discern facts from fallacies, respect the international law and basic norms governing international relations, and immediately stop interfering with Hong Kong matters, which are purely China's internal affairs," it added.
+
+> 原文出處：[HK rejects US joint statement on human rights](https://news.rthk.hk/rthk/en/component/k2/1880508-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Evening News on TV32 - Dec 6
 
 &lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Sunday, Dec 6, 2026&lt;/b&gt;&lt...
@@ -825,21 +841,3 @@ Last updated: 2026-12-04 HKT 15:41
 Edited by Edmond Fong
 
 > 原文出處：[Trio found guilty of murdering Abby Choi](https://news.rthk.hk/rthk/en/component/k2/1880303-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Hang Seng Index slips amid wait on US jobs data
-
-Hang Seng Index slips amid wait on US jobs data
-
-2026-12-04 HKT 10:48
-
-![The Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685 on Friday. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880290_1_L_20261204100400.jpg&q=75)
-
-The Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685 on Friday. File photo: RTHK
-
-Asian shares were set for a second week of gains as an AI rout calmed, ahead of US jobs data later in the day where a strong result will likely fuel wagers for more aggressive interest rate hikes while lifting the US dollar and pressuring bonds. In Hong Kong, the benchmark Hang Seng Index opened down 75 points, or 0.34 percent, at 22,461. The tech index slipped four points, or 0.13 percent, to 3,513 while the China enterprises index fell 23 points, or 0.32 percent, to 7,508. On the mainland, the Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685. The Shenzhen Component Index was 55 points, or 0.5 percent, higher at 11,090 while the ChiNext Index was 19 points, or 0.79 percent, up at 2,483. In Tokyo, the benchmark Nikkei opened up 52 points, or 0.09 percent, at 61,662, broke through the 62,000 level and was 411 points higher at one stage before lunch. In Seoul, the Kospi opened 88 points, or 1.59 percent, higher at 5,606 and wandered up to be 133 points up at one stage before noon. Overnight in US stocks, Nvidia dipped 0.8 percent as US lawmakers excoriated its chief executive Jensen Huang over his affair with a Chinese businesswoman. Its rival AMD jumped 7 percent. There was "momentous" dip-buying in stocks on Thursday after initial concern about big tech flagging AI risk to cybersecurity but that became old news by the end of the day, said senior economist Jose Torres at Interactive Brokers. "Participants realised that the renewed anxiety regarding AI was likely overdone and that growth prospects remained alive and well," said Torres. In Asia, Nasdaq futures were steady and S&P 500 futures slipped 0.1 percent. A run of strong data underscored US economic strength. Weekly jobless claims fell to the lowest since 1969, and a private survey showed service-sector activity picked up strongly in November, with new orders jumping to a near five-year high. Nonfarm payrolls figures are due later in the global day. The median market estimate is an increase of 90,000 jobs in November, with an unemployment rate steady at 4.1 percent. "If anything, the risks are probably skewed towards a lower [unemployment] number than a high number," said Ray Attrill, head of FX strategy at National Australia Bank. "If we see signs of wages growth picking up from here, I think that could be a cause of at least mild consternation when the Fed comes to meet next week about whether the labour market is potentially adding to rather than subtracting from underlying inflation pressures." Futures imply a quarter-point interest hike is essentially locked in at the US Federal Reserve's policy meeting on December 8-9, with a 10 percent chance of a 50-basis-point move. The market has priced in 90 bps of tightening. In currency markets, the US dollar edged up 0.1 percent against major peers to 105.11, the highest since March 2025. For the week, it is up 1.1 percent. Bonds took a kicking as Fed rate-hike expectations built. The two-year US Treasury yield rose two basis points on Friday to 4.8832 percent, adding to a weekly increase of 18 bps. The benchmark 10-year Treasury yield also added two bps to 5.0987 percent, and was up nearly 17 bps for the week. (Agencies)
-
-Edited by Edmond Fong
-
-> 原文出處：[Hang Seng Index slips amid wait on US jobs data](https://news.rthk.hk/rthk/en/component/k2/1880290-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
