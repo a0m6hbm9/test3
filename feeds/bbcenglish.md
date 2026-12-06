@@ -268,6 +268,16 @@ BBC Sport looks at the key points from the 958-page judgement of an independent 
 
 
 ---
+## Extraordinary era is over - but Arsenal keep grinding in throwback season
+
+*2026-12-06*
+
+An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.
+
+> 原文出處：[Extraordinary era is over - but Arsenal keep grinding in throwback season](https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Sweden or Serbia? England learn Euro 2028 qualifying opponents
 
 *2026-12-06*

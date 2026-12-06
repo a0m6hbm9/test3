@@ -1,3 +1,33 @@
+## Further funding woes for waste incinerator in Victoria's east
+
+*2026-12-06｜Rio Davis*
+
+A major partner of a planned rubbish incinerator in Victoria's east has pulled out of the project, as the industry keeps a close eye on developments.
+
+> 原文出處：[Further funding woes for waste incinerator in Victoria's east](https://www.abc.net.au/news/2026-12-07/waste-energy-funding-falters-again-for-maryvale-mill-project-/107454922)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Senator to learn outcome of land council boss defamation case
+
+*2026-12-06｜Olivana Lathouris*
+
+The Federal Court will today deliver its judgement in a defamation lawsuit brought against Senator Jacinta Nampijinpa Price by the boss of the Central Land Council over a press release claiming he was unfit to lead the organisation.
+
+> 原文出處：[Senator to learn outcome of land council boss defamation case](https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Head reflects on magical Perth ton as Kiwis await
+
+*2026-12-06*
+
+Australia is getting set for the first Test against New Zealand in Perth, and Travis Head is hoping for a repeat of his Ashes ton at the same venue last year.
+
+> 原文出處：[Head reflects on magical Perth ton as Kiwis await](https://www.abc.net.au/news/2026-12-07/head-reflects-on-magical-perth-ton-as-kiwis-await/107468664)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## From zero koalas to a thriving population
 
 *2026-12-06｜Ellen-Maree Elliot*
@@ -12,7 +42,7 @@ In an environment of "negative news" about koalas, a team of researchers quietly
 
 *2026-12-06｜James Elton*
 
-Many residents required to prepay for their electricity are struggling to keep their air conditioners on as temperatures rise, and advocates want a "do-not-disconnect" policy on 40 degree days.
+Many residents required to prepay for their electricity are struggling to keep their air conditioners on as temperatures rise, and advocates want a "do-not-disconnect" policy on 40-degree days.
 
 > 原文出處：[No credit, no power: The families losing electricity in 40-degree heat](https://www.abc.net.au/news/2026-12-07/nt-remote-residents-prepaid-power-disconnections-40-degree-ban/107459322)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -22,7 +52,7 @@ Many residents required to prepay for their electricity are struggling to keep t
 
 *2026-12-06｜Jordan Bissell*
 
-Domestic violence services say they're seeing an "exponential" increase in demand, both from victims and offenders seeking support.
+Domestic violence services say they are seeing an "exponential" increase in demand, both from victims and offenders seeking support.
 
 > 原文出處：[Programs helping boys young as 12 at risk of becoming DV offenders](https://www.abc.net.au/news/2026-12-07/qld-domestic-violence-programs-young-offenders/107452820)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -58,13 +88,13 @@ A major air, land and water search will resume this morning after a jetski was f
 
 
 ---
-## Live: Joyce defends One Nation free speech stance as party proposes referendum
+## Live: Labor 'committed' to acting on antisemitism royal commission recommendations
 
 *2026-12-06｜Joshua Boscaini*
 
-Barnaby Joyce has defended his party's approach to free speech as One Nation pushes to hold a referendum on the matter. Follow live.
+Matt Thistlethwaite says Labor is committed to acting on the recommendations of the antisemitism royal commission when they are released next week. Follow live.
 
-> 原文出處：[Live: Joyce defends One Nation free speech stance as party proposes referendum](https://www.abc.net.au/news/2026-12-07/federal-politics-live-blog-one-nation-referedum/107468572)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Labor 'committed' to acting on antisemitism royal commission recommendations](https://www.abc.net.au/news/2026-12-07/federal-politics-live-blog-one-nation-referedum/107468572)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -88,13 +118,13 @@ The 18-year-old is the sole survivor of a shocking crash that killed four other 
 
 
 ---
-## Live: Wall Street falls on AI rout and US job losses, ASX set to gain
+## Live: ASX set to gain ahead of RBA call as Wall Street falls on AI rout, US job losses
 
 *2026-12-06｜Stephen Letts*
 
-Wall Street stocks were again sold off sharply, with AI and chip stocks hit the hardest, but the ASX is priced for a gain today. Follow the day's events and insights on the ABC News live markets blog.
+The ASX is priced for a gain ahead of tomorrow's RBA meeting  while Wall Street stocks were again sold off sharply. Follow the day's events and insights on the ABC News live markets blog.
 
-> 原文出處：[Live: Wall Street falls on AI rout and US job losses, ASX set to gain](https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: ASX set to gain ahead of RBA call as Wall Street falls on AI rout, US job losses](https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -215,33 +245,3 @@ Australia's first digital air traffic control tower has been plagued by technica
 Only an estimated 50 Javan rhinos remain in the world, all living in a single national park in Indonesia. A proposal to relocate some of them has sparked a political controversy.
 
 > 原文出處：[Concerns that mining is behind rare rhinos' proposed relocation](https://www.abc.net.au/news/2026-12-07/rare-rhino-became-a-political-controversy-in-indonesia/107455426)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## About 600 investors who switched into self-managed super funds may lose it
-
-*2026-12-06｜Nassim Khadem*
-
-About 600 Australian retail investors who lost $160 million in the collapse of the Australian Fiduciaries fund are fighting to recover their money.
-
-> 原文出處：[About 600 investors who switched into self-managed super funds may lose it](https://www.abc.net.au/news/2026-12-07/600-australians-lost-super-after-australian-fiduciaries-collapse/107457524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## With no set recession definition, knowing when we're in one can be hazy
-
-*2026-12-06｜Margaret Burin, Jessica Riga, Joshua Byrd, Jarrod Fankhauser, and Matt Liddy*
-
-Between rate hikes, inflation and rising unemployment, it can be hard to avoid talk of a possible recession. But if it happens, how and when will we know? And as the cost of living bites, does it even matter?
-
-> 原文出處：[With no set recession definition, knowing when we're in one can be hazy](https://www.abc.net.au/news/2026-12-07/is-australia-heading-for-recession-how-to-know/107424732)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## What's it like to be unemployed right now?
-
-*2026-12-06*
-
-The ABC wants to speak to people who have lost their job or are trying to find a job.
-
-> 原文出處：[What's it like to be unemployed right now?](https://www.abc.net.au/news/2026-12-07/unemployment-call-out/107452976)｜授權：版權屬澳洲廣播公司（ABC）及公眾
