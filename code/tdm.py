@@ -4,7 +4,7 @@
 
 資料來源：澳廣視 TDM 官方 JSON API（/api/v1.0/news）：直接取標題＋完整 HTML 內文＋圖片＋日期，免抓 SPA 頁面
 官方網站：https://www.tdm.com.mo/zh-hant/news
-授權條款：版權屬澳門廣播電視股份有限公司（TDM） and the public
+授權條款：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 轉載條件：TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。
 內容深度：完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB
 
@@ -76,7 +76,7 @@ SOURCE = '澳廣視 TDM 新聞（澳門廣播電視股份有限公司）'
 SITE_NAME = 'tdm.com.mo'
 SOURCE_URL = 'https://www.tdm.com.mo/zh-hant/news'
 FEED_URL = 'https://www.tdm.com.mo/api/v1.0/news（官方 JSON API）'
-LICENSE = '版權屬澳門廣播電視股份有限公司（TDM） and the public'
+LICENSE = '版權屬澳門廣播電視股份有限公司（TDM）及公眾'
 LICENSE_NOTE = 'TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。'
 PUBLIC_FUND_NOTE = "TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases."
 TITLE_SUFFIXES = ()
@@ -320,6 +320,16 @@ def _item(title, link, published=None, author="", content_html="", summary=""):
 def parse_feed(raw_bytes):
     root = ET.fromstring(raw_bytes)
     items = []
+    if root.tag.rstrip().endswith("RDF"):
+        rss_ns = "{http://purl.org/rss/1.0/}"
+        for entry in root.findall(rss_ns + "item"):
+            title = (entry.findtext(rss_ns + "title", "") or "").strip()
+            link = (entry.findtext(rss_ns + "link", "") or "").strip()
+            published = _parse_date(entry.findtext("{http://purl.org/dc/elements/1.1/}date", "") or "")
+            content = (entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "") or "").strip()
+            summary = (entry.findtext(rss_ns + "description", "") or "").strip()
+            items.append(_item(title, link, published, "", content, summary))
+        return items
     if root.tag.rstrip().endswith("feed"):
         ns = {"atom": "http://www.w3.org/2005/Atom"}
         for entry in root.findall("atom:entry", ns):
@@ -338,7 +348,7 @@ def parse_feed(raw_bytes):
         return items
     channel = root.find("channel")
     if channel is None:
-        raise ValueError("搵唔到 channel／entry，唔係有效嘅 RSS/ATOM feed")
+        raise ValueError("找不到 channel／entry，不是有效的 RSS/ATOM feed")
     for entry in channel.findall("item"):
         title = entry.findtext("title", "") or ""
         link = (entry.findtext("link", "") or "").strip()

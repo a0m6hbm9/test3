@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>NHK World Radio Japan News（English）（轉載 feed）</title>
+    <link>https://www3.nhk.or.jp/nhkworld/</link>
+    <description>NHK World Radio Japan News（English） 自動轉載 ─ 授權：版權屬日本放送協會（NHK）及公眾</description>
+    <generator>rss_sources pipeline</generator>
+    <language>zh-Hant</language>
+    <item>
+      <title>NHK WORLD RADIO JAPAN - English News at 04:30 (JST), December 06</title>
+      <link>https://www3.nhk.or.jp/nhkworld/upld/medias/en/radio/news/20261206043000_english_1.mp3</link>
+      <description>NHK WORLD RADIO JAPAN - English News at 04:30 (JST), December 06</description>
+      <content:encoded><![CDATA[<p>NHK WORLD RADIO JAPAN - English News at 04:30 (JST), December 06</p><hr/><p>📄 原文出處：<a href="https://www3.nhk.or.jp/nhkworld/upld/medias/en/radio/news/20261206043000_english_1.mp3">NHK World Radio Japan News（English）</a><br/>⚖️ 授權條款：版權屬日本放送協會（NHK）及公眾<br/>NHK 條款對圖片／音訊／影片有特別限制，本轉載只含文字；須註明出處 NHK 並附原文連結。<br/>🏛️ 公帑資助聲明：NHK 由日本國民收視費（公共性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
+      <guid isPermaLink="false">https://www3.nhk.or.jp/nhkworld/upld/medias/en/radio/news/20261206043000_english_1.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 04:40:00 +0900</pubDate>
+    </item>
+  </channel>
+</rss>

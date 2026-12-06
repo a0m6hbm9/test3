@@ -1,7 +1,7 @@
 # ABC 中文（澳洲廣播公司）（轉載彙整）
 
 - 官方網站：https://www.abc.net.au/news/chinese
-- 授權條款：版權屬澳洲廣播公司（ABC） and the public
+- 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲聯邦政府撥款資助；須註明出處 ABC 中文並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-03 04:59 UTC
@@ -114,7 +114,7 @@
 
 “双方经济关系或许会出现一些改善，但这些改善未必会公开宣布。即便中国愿意无视联合国对平壤的制裁，目前阻碍中国与朝鲜开展贸易、人员往来和投资的许多障碍和限制，其实更多来自朝鲜自身，”他说。
 
-> 原文出處：[金正恩盛赞习近平 北京对朝鲜核问题“避而不谈”](https://www.abc.net.au/chinese/2026-12-03/xi-jinping-kim-jong-un-meeting-key-takeaways/107452696)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[金正恩盛赞习近平 北京对朝鲜核问题“避而不谈”](https://www.abc.net.au/chinese/2026-12-03/xi-jinping-kim-jong-un-meeting-key-takeaways/107452696)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -232,7 +232,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 社论称：“人工智能代表的是一场全球性的产业变革，而不是一个私人俱乐部。最终引领这场变革的国家，未必是筑起最高围墙的那个，而是能够营造出最具创新力、最开放、最有韧性的生态系统的那个。”
 
-> 原文出處：[黄仁勋“王者”归来 芯片流入中国的“地下网络”浮出水面](https://www.abc.net.au/chinese/2026-11-26/nvidia-megaspeed-jensen-huang-alice-huang-scandal-explained/107428642)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[黄仁勋“王者”归来 芯片流入中国的“地下网络”浮出水面](https://www.abc.net.au/chinese/2026-11-26/nvidia-megaspeed-jensen-huang-alice-huang-scandal-explained/107428642)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -390,7 +390,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 不过，阿尔巴尼斯访华前夕刚与菲律宾签署防务合作协议，参加了四方机制峰会，并签署了一项美国牵头的人工智能供应链协议，这些举动北京未必乐见。
 
-> 原文出處：[90分钟、五段话：中美俄历史性峰会结束 各方反应迥异](https://www.abc.net.au/chinese/2026-11-20/trump-xi-and-putin-release-peace-declaration-from-summit/107407930)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[90分钟、五段话：中美俄历史性峰会结束 各方反应迥异](https://www.abc.net.au/chinese/2026-11-20/trump-xi-and-putin-release-peace-declaration-from-summit/107407930)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -498,7 +498,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “同一件事，有那么多不同的人在讲，加上朋友、家人也在讲，不停地重复，形成回音，担忧就会越来越大，”她说。
 
-> 原文出處：[外卖骑手街头遇害 墨尔本“宜居城市”美誉遭质疑](https://www.abc.net.au/chinese/2026-11-16/melbourne-crime-fears-challenge-liveability-reputation/107389722)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[外卖骑手街头遇害 墨尔本“宜居城市”美誉遭质疑](https://www.abc.net.au/chinese/2026-11-16/melbourne-crime-fears-challenge-liveability-reputation/107389722)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -580,7 +580,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “[中国社保体系]短期内不存在支付危机，但确实面临现实的结构性[人口]压力。”她说。
 
-> 原文出處：[中国希望更多人加入社保 但一些人表示负担不起](https://www.abc.net.au/chinese/2026-11-06/china-to-fine-employers-not-paying-social-insurance/107351150)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[中国希望更多人加入社保 但一些人表示负担不起](https://www.abc.net.au/chinese/2026-11-06/china-to-fine-employers-not-paying-social-insurance/107351150)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -676,7 +676,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 内政部数据还显示，截至2026年8月的六个月内，约有47宗香港居民的境内保护签证申请获批。
 
-> 原文出處：[香港“反送中”入狱者获释后 新生活之路举步维艰](https://www.abc.net.au/chinese/2026-11-05/hongkongers-struggle-to-start-new-life-after-protests/107348900)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[香港“反送中”入狱者获释后 新生活之路举步维艰](https://www.abc.net.au/chinese/2026-11-05/hongkongers-struggle-to-start-new-life-after-protests/107348900)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -766,7 +766,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 “被比作杀人的人，或者让数以百万计的人生活悲惨的人……我不认为我这辈子做过这种事。所以这件事很复杂。”
 
-> 原文出處：[姆巴佩就“毛泽东梗图”争议道歉 多家中国品牌与其切割](https://www.abc.net.au/chinese/2026-10-28/kylian-mbappe-mao-meme-backlash-china/107317472)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[姆巴佩就“毛泽东梗图”争议道歉 多家中国品牌与其切割](https://www.abc.net.au/chinese/2026-10-28/kylian-mbappe-mao-meme-backlash-china/107317472)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -864,7 +864,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 澳大利亚联邦警察局（AFP）公布的数据显示，在2025–2026年度，警方收到了1067起针对国会议员、高官以及相关办公室和设施的威胁、骚扰、骚扰性及攻击性行为的举报，较上一年增长了12%。
 
-> 原文出處：[澳洲独立议员海恩斯遭汽车撞倒 伤势危重](https://www.abc.net.au/chinese/2026-10-20/mp-helen-haines-attacked-in-the-street/107286926)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[澳洲独立议员海恩斯遭汽车撞倒 伤势危重](https://www.abc.net.au/chinese/2026-10-20/mp-helen-haines-attacked-in-the-street/107286926)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -946,7 +946,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 编辑注（2026年10月20日）： 本文已删除原文中非铝制门窗的图片。
 
-> 原文出處：[澳洲初步裁定中国进口铝制门窗存在倾销 立即开征临时保证金](https://www.abc.net.au/chinese/2026-10-16/chinese-aluminium-windows-doors-imports-trade-remedies-report/107270076)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[澳洲初步裁定中国进口铝制门窗存在倾销 立即开征临时保证金](https://www.abc.net.au/chinese/2026-10-16/chinese-aluminium-windows-doors-imports-trade-remedies-report/107270076)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -1048,7 +1048,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 “在国家安全相关法律框架下，政府几乎可以为所欲为。”
 
-> 原文出處：[中国推动AI数字人登记管理 相关企业已超过130万](https://www.abc.net.au/chinese/2026-10-13/china-trials-identity-card-for-ai-digital-humans/107241918)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[中国推动AI数字人登记管理 相关企业已超过130万](https://www.abc.net.au/chinese/2026-10-13/china-trials-identity-card-for-ai-digital-humans/107241918)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -1142,7 +1142,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 “在政治敏感的城市空域，监管和管控可能会更加严格；与此同时，无人机制造、研发以及商业应用仍会在其他地区继续发展，”她说。
 
-> 原文出處：[北京禁止持有无人机 机主纷纷转移或低价出售](https://www.abc.net.au/chinese/2026-10-12/beijing-residents-dispose-drones-ahead-of-ban-on-ownership/107255342)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[北京禁止持有无人机 机主纷纷转移或低价出售](https://www.abc.net.au/chinese/2026-10-12/beijing-residents-dispose-drones-ahead-of-ban-on-ownership/107255342)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -1210,7 +1210,7 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 
 在2026财年，参加ADS团体游的游客人数降至70,205人。
 
-> 原文出處：[澳大利亚成为中国游客“黄金周”假期的热门目的地之一](https://www.abc.net.au/chinese/2026-10-08/chinese-tourist-visit-australia-in-golden-week/107241992)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[澳大利亚成为中国游客“黄金周”假期的热门目的地之一](https://www.abc.net.au/chinese/2026-10-08/chinese-tourist-visit-australia-in-golden-week/107241992)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -1286,7 +1286,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 因此，即便全部66架F-16V Block 70在短期内全部被台湾空军接收，一旦台海战事爆发也无能为力。
 
-> 原文出處：[从“战隼”到“蝰蛇”：新型F16战机将给台湾带来什么？](https://www.abc.net.au/chinese/2026-10-07/taiwan-receives-first-two-f-16v-fighters-after-xi-trump-summit/107236188)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[从“战隼”到“蝰蛇”：新型F16战机将给台湾带来什么？](https://www.abc.net.au/chinese/2026-10-07/taiwan-receives-first-two-f-16v-fighters-after-xi-trump-summit/107236188)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -1380,7 +1380,7 @@ F-16战斗机的官方绰号是“战隼”，但很多飞行员都习惯私下�
 
 尽管美国科技界重量级人物悉数出席，了解美国政府计划的人士表示，特朗普很可能仍会维持对美国科技产品的严格出口管制，而这些管制正是习近平希望放宽的措施。
 
-> 原文出處：[习近平访美：一场象征意义浓厚的特习会](https://www.abc.net.au/chinese/2026-09-25/trump-welcomes-china-s-xi-with-fanfare-but-no-breakthroughs/107196682)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[习近平访美：一场象征意义浓厚的特习会](https://www.abc.net.au/chinese/2026-09-25/trump-welcomes-china-s-xi-with-fanfare-but-no-breakthroughs/107196682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -1590,7 +1590,7 @@ Business and Industry Regulation
 
 Information Technology Industry
 
-> 原文出處：[澳大利亚人不太信任AI 其他国家怎么看？](https://www.abc.net.au/chinese/2026-09-25/trust-in-ai-across-australia-and-asia-pacific/107182222)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[澳大利亚人不太信任AI 其他国家怎么看？](https://www.abc.net.au/chinese/2026-09-25/trust-in-ai-across-australia-and-asia-pacific/107182222)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -1846,7 +1846,7 @@ Government and Politics
 
 Information Technology Industry
 
-> 原文出處：[人工智能如何重塑全球力量平衡](https://www.abc.net.au/chinese/2026-09-24/ai-race-chips-data-energy-cake-stack-us-china-asia-pacific/107178886)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[人工智能如何重塑全球力量平衡](https://www.abc.net.au/chinese/2026-09-24/ai-race-chips-data-energy-cake-stack-us-china-asia-pacific/107178886)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -1968,7 +1968,7 @@ Information Technology Industry
 
 他说：“[特朗普]不仅对中国下了狠手, 同时也对美国的欧亚盟友挥武大棒。”
 
-> 原文出處：[“特习会”能带来什么？中国问题专家看法不一](https://www.abc.net.au/chinese/2026-09-23/donald-trump-xi-jinping-meeting-washington-trade-ai/107184036)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[“特习会”能带来什么？中国问题专家看法不一](https://www.abc.net.au/chinese/2026-09-23/donald-trump-xi-jinping-meeting-washington-trade-ai/107184036)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -2032,7 +2032,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 在规则改变之前，参赛者如果在赛道上乱扔垃圾、吐痰或清理鼻腔，都可能受到处罚。一些网友认为，这暴露出赛事规则的执行存在“双重标准”。
 
-> 原文出處：[“后悔没有退赛” 失禁后仍继续比赛的澳洲HYROX运动员致歉](https://www.abc.net.au/chinese/2026-09-18/soiled-hyrox-athlete-gives-back-points/107167828)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[“后悔没有退赛” 失禁后仍继续比赛的澳洲HYROX运动员致歉](https://www.abc.net.au/chinese/2026-09-18/soiled-hyrox-athlete-gives-back-points/107167828)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -2144,7 +2144,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 他说：“由于这条航线地处偏远，传统的污染清理方法将面临极大的挑战。”
 
-> 原文出處：[中国货轮经北极抵达英国 “冰上丝绸之路”启动常态化航行](https://www.abc.net.au/chinese/2026-09-10/chinese-cargo-ship-completes-arctic-voyage-to-uk/107138856)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[中国货轮经北极抵达英国 “冰上丝绸之路”启动常态化航行](https://www.abc.net.au/chinese/2026-09-10/chinese-cargo-ship-completes-arctic-voyage-to-uk/107138856)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -2232,7 +2232,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 随着中国通过提供拨款、基础设施项目和援助等方式持续扩大其在太平洋地区的影响力，澳大利亚和美国已宣布将共同提供5.8亿美元资金，支持太平洋岛国。
 
-> 原文出處：[头条：太平洋岛国就中国试射导弹发出“团结一致”的批评](https://www.abc.net.au/chinese/2026-09-04/pacific-leaders-criticise-china-missile-test/107115396)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：太平洋岛国就中国试射导弹发出“团结一致”的批评](https://www.abc.net.au/chinese/2026-09-04/pacific-leaders-criticise-china-missile-test/107115396)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -2292,7 +2292,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 根据尼泊尔政府的评估，这场洪水从中尼边境一路向下游席卷168公里，至少摧毁了四个监测站。洪水携带的水量约为5740万立方米，比正常水量多出一半以上。
 
-> 原文出處：[头条：三分之一澳洲人不确定美国会否在中国攻击时保护澳洲](https://www.abc.net.au/chinese/2026-09-03/one-in-three-australians-unsure-us-would-defend-them/107110446)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：三分之一澳洲人不确定美国会否在中国攻击时保护澳洲](https://www.abc.net.au/chinese/2026-09-03/one-in-three-australians-unsure-us-would-defend-them/107110446)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -2442,7 +2442,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 库珀表示，未来需要建立更完善的监测系统，以及相关国家之间更有效的跨境数据共享机制。
 
-> 原文出處：[报告显示尼泊尔冰川坍塌前数日出现预警迹象](https://www.abc.net.au/chinese/2026-09-02/warning-signs-visible-before-glacier-collapse-in-nepal/107106402)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[报告显示尼泊尔冰川坍塌前数日出现预警迹象](https://www.abc.net.au/chinese/2026-09-02/warning-signs-visible-before-glacier-collapse-in-nepal/107106402)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -2544,7 +2544,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 今年早些时候，澳大利亚联邦警察局宣布，毒品走私的激增对澳大利亚和该地区都构成了严重的国家安全威胁，今年迄今已查获超过17吨的非法可卡因和甲基苯丙胺，较2025年的5.5吨大幅上升。
 
-> 原文出處：[头条：路透社报道中国航运巨头中远集团利用隐蔽设备为北京收集情报](https://www.abc.net.au/chinese/2026-09-02/chinese-shipper-cosco-allegedly-collects-intel-for-beijing/107105852)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：路透社报道中国航运巨头中远集团利用隐蔽设备为北京收集情报](https://www.abc.net.au/chinese/2026-09-02/chinese-shipper-cosco-allegedly-collects-intel-for-beijing/107105852)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -2612,7 +2612,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 目前，按约270亿美元的估值计算，希音的身价已与 H&M旗鼓相当，但仍远落后于Zara母公司印地纺（Inditex）和优衣库母公司迅销集团（Fast Retailing）等竞争对手。
 
-> 原文出處：[中国警告台湾 出席太平洋岛国论坛领袖峰会将产生“后果”](https://www.abc.net.au/chinese/2026-09-01/china-warns-of-consequences-over-taiwan-attendance/107101200)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[中国警告台湾 出席太平洋岛国论坛领袖峰会将产生“后果”](https://www.abc.net.au/chinese/2026-09-01/china-warns-of-consequences-over-taiwan-attendance/107101200)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -2690,7 +2690,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 美国副国务卿 克里斯托弗·兰道（Chris Landau）将率领美国代表团出席会议。此外，台湾外交部长林佳龙也将出席会议。
 
-> 原文出處：[头条：泥石流灾难前尼泊尔曾请求中国提供早期预警](https://www.abc.net.au/chinese/2026-08-31/nepal-asked-china-for-early-warnings-before-flood-catastrophe/107096952)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：泥石流灾难前尼泊尔曾请求中国提供早期预警](https://www.abc.net.au/chinese/2026-08-31/nepal-asked-china-for-early-warnings-before-flood-catastrophe/107096952)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -2794,7 +2794,7 @@ ABC已联系尼泊尔外交部、尼泊尔电力局以及中国驻堪培拉大�
 
 “我们想尽力帮助社区，比如筹集善款，”他说。
 
-> 原文出處：[家乡山洪肆虐 澳洲尼泊尔和藏人社区牵挂亲友安危](https://www.abc.net.au/chinese/2026-08-28/nepali-australian-community-anxiously-await-news-flash-flood/107090044)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[家乡山洪肆虐 澳洲尼泊尔和藏人社区牵挂亲友安危](https://www.abc.net.au/chinese/2026-08-28/nepali-australian-community-anxiously-await-news-flash-flood/107090044)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -2852,7 +2852,7 @@ Wednesday Finance with David Chau
 
 Has Video Duration: 1 minute 42 seconds .
 
-> 原文出處：[视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -2972,7 +2972,7 @@ Has Video Duration: 1 minute 42 seconds .
 
 陆克文表示，中国共产党面临的难题在于，如何在不损害党的意识形态的前提下，与拥有技术和创新能力的私营部门合作。
 
-> 原文出處：[头条：尼泊尔西藏两个堰塞湖形成 恐引发第二轮泥石流和洪水](https://www.abc.net.au/chinese/2026-08-28/new-flood-warnings-issued-in-nepal-tibet-as-death-toll-rises/107088352)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：尼泊尔西藏两个堰塞湖形成 恐引发第二轮泥石流和洪水](https://www.abc.net.au/chinese/2026-08-28/new-flood-warnings-issued-in-nepal-tibet-as-death-toll-rises/107088352)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -3098,7 +3098,7 @@ DFAT提醒，需要紧急领事协助的澳大利亚人，可拨打领事紧急�
 
 目前，澳华历史博物馆正在举行有关唐人街牌坊的展览。
 
-> 原文出處：[头条：尼泊尔-西藏交界山洪暴发 34名澳洲人失联](https://www.abc.net.au/chinese/2026-08-27/australian-missing-in-nepal-flood/107081340)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：尼泊尔-西藏交界山洪暴发 34名澳洲人失联](https://www.abc.net.au/chinese/2026-08-27/australian-missing-in-nepal-flood/107081340)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -3204,7 +3204,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 张女士表示，她支持警方打击犯罪集团的行动，但希望有关部门能够将非法货物与合法货物区分开来。
 
-> 原文出處：[“不要波及无辜”：澳洲警方打击走私 华人消费者包裹清关受阻](https://www.abc.net.au/chinese/2026-08-26/tobacco-crackdown-puts-legitimate-parcels-in-limbo/107079718)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[“不要波及无辜”：澳洲警方打击走私 华人消费者包裹清关受阻](https://www.abc.net.au/chinese/2026-08-26/tobacco-crackdown-puts-legitimate-parcels-in-limbo/107079718)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -3310,7 +3310,7 @@ H-1B是美国针对高技能外国劳工的工作签证项目，允许美国雇�
 
 然而，尽管有这一建议，澳大利亚并未对含糖饮料征税；此后数年间，尽管卫生专业人士多次呼吁，目前仍未采取相关措施。
 
-> 原文出處：[头条：卫星图像显示中国在南中国海加速军事部署](https://www.abc.net.au/chinese/2026-08-26/new-installations-emerge-islet-china-accelerates-build-up/107078720)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：卫星图像显示中国在南中国海加速军事部署](https://www.abc.net.au/chinese/2026-08-26/new-installations-emerge-islet-china-accelerates-build-up/107078720)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -3406,7 +3406,7 @@ H-1B是美国针对高技能外国劳工的工作签证项目，允许美国雇�
 
 新闻稿中提到的两家公司均未立即回应路透社的置评请求。
 
-> 原文出處：[头条：美国公布制裁伊朗的“经济决战日”措施](https://www.abc.net.au/chinese/2026-08-25/us-unveils-economic-d-day-of-sanctions/107074324)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：美国公布制裁伊朗的“经济决战日”措施](https://www.abc.net.au/chinese/2026-08-25/us-unveils-economic-d-day-of-sanctions/107074324)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -3466,7 +3466,7 @@ Wednesday Finance with David Chau
 
 Has Video Duration: 1 minute 42 seconds .
 
-> 原文出處：[动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -3596,7 +3596,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 根据昆州的提案，数据中心在提交开发申请前，必须提供社会影响评估报告，并与相关地方议会签订社区利益协议，这与该州针对电池储能和太阳能发电场项目评估方式的改革类。
 
-> 原文出處：[头条：印度外海货轮沉没 22名船员失踪包括18名中国籍](https://www.abc.net.au/chinese/2026-08-24/japan-election-sanae-takaichi-landslide-victory/107070444)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：印度外海货轮沉没 22名船员失踪包括18名中国籍](https://www.abc.net.au/chinese/2026-08-24/japan-election-sanae-takaichi-landslide-victory/107070444)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -3722,7 +3722,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 “去年，超过1500个家庭面临着令人心碎的现实——他们在等待签证期间失去了父母，”他说。
 
-> 原文出處：[家庭签证新政生效 海外父母移民等待期恐再延长](https://www.abc.net.au/chinese/2026-08-21/families-frustrated-as-government-changes-offshore-visas-policy/107062658)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[家庭签证新政生效 海外父母移民等待期恐再延长](https://www.abc.net.au/chinese/2026-08-21/families-frustrated-as-government-changes-offshore-visas-policy/107062658)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -3828,7 +3828,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 联邦政府还指出，尽管伊朗战争对建筑业造成了影响——尤其是对燃料价格的影响——但还是实现了上述进展。
 
-> 原文出處：[头条：美国敦促盟友和中国加入最新“摧毁”伊朗的经济攻势](https://www.abc.net.au/chinese/2026-08-21/us-economic-warfare-iran-allies-china/107062150)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：美国敦促盟友和中国加入最新“摧毁”伊朗的经济攻势](https://www.abc.net.au/chinese/2026-08-21/us-economic-warfare-iran-allies-china/107062150)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -3898,7 +3898,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 李在明曾提议就朝鲜战争各方参与、旨在实现半岛持久和平的多边会谈进行磋商。
 
-> 原文出處：[头条：中澳联手捣毁跨国走私烟草团伙  逾6000万支香烟被查获](https://www.abc.net.au/chinese/2026-08-20/china-and-australia-work-together-on-tobacco-syndicate/107056840)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：中澳联手捣毁跨国走私烟草团伙  逾6000万支香烟被查获](https://www.abc.net.au/chinese/2026-08-20/china-and-australia-work-together-on-tobacco-syndicate/107056840)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -3980,7 +3980,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 警方表示，两人曾因金钱问题发生争执，但拒绝透露更多细节。
 
-> 原文出處：[头条：中国敦促澳洲不要以国家安全为由限制教育和科研合作](https://www.abc.net.au/chinese/2026-08-19/china-urges-australia-stop-restrict-education-research-ties/107053048)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：中国敦促澳洲不要以国家安全为由限制教育和科研合作](https://www.abc.net.au/chinese/2026-08-19/china-urges-australia-stop-restrict-education-research-ties/107053048)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -4112,7 +4112,7 @@ Carol Kong认为，中国经济不会再经历高速增长。
 
 当《四角方圆》节目将这些调查结果提交给老年护理部长萨姆·雷（Sam Rae）时，他否认曾有任何变化，称“等候名单一直都是按照目前的方式编制计算的”。
 
-> 原文出處：[头条：澳洲警方捣毁走私烟草犯罪网络 涉案跨境物流清关公司大批包裹被查扣](https://www.abc.net.au/chinese/2026-08-18/alleged-illegal-tobacco-trade-sees-two-men-arrested/107048946)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：澳洲警方捣毁走私烟草犯罪网络 涉案跨境物流清关公司大批包裹被查扣](https://www.abc.net.au/chinese/2026-08-18/alleged-illegal-tobacco-trade-sees-two-men-arrested/107048946)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -4188,7 +4188,7 @@ ABC财经节目主持人兼专栏作家艾伦·科勒（Alan Kohler）在一篇 
 
 今天的ABC中文《头条》就是这些，感谢关注！
 
-> 原文出處：[头条：澳洲据报以国家安全为由终止两所知名大学与中国的合作项目](https://www.abc.net.au/chinese/2026-08-17/penny-wong-shuts-down-anu-joint-venture-with-shandong-university/107045494)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：澳洲据报以国家安全为由终止两所知名大学与中国的合作项目](https://www.abc.net.au/chinese/2026-08-17/penny-wong-shuts-down-anu-joint-venture-with-shandong-university/107045494)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -4306,7 +4306,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 本文中文翻译及补充报道： Kai Feng
 
-> 原文出處：[志愿者实习项目遭质疑 维州自由党候选人接受党内“谈话”](https://www.abc.net.au/chinese/2026-08-14/liberal-party-jacky-sun-international-student-volunteers/107036994)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[志愿者实习项目遭质疑 维州自由党候选人接受党内“谈话”](https://www.abc.net.au/chinese/2026-08-14/liberal-party-jacky-sun-international-student-volunteers/107036994)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -4390,7 +4390,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 “鼓励澳大利亚从世界及其相关机构中撤退，同样无益。”
 
-> 原文出處：[头条：澳洲总理与特朗普“长时间”通话 美国考虑对澳洲豁免关税](https://www.abc.net.au/chinese/2026-08-14/albanese-trump-call/107036712)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：澳洲总理与特朗普“长时间”通话 美国考虑对澳洲豁免关税](https://www.abc.net.au/chinese/2026-08-14/albanese-trump-call/107036712)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -4484,7 +4484,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 他表示，据报道海面风浪汹涌，浪高达四米，这给救援工作带来了困难。
 
-> 原文出處：[头条：中国科考船“割草机”式频闯南太海域 被质疑收集军事情报](https://www.abc.net.au/chinese/2026-08-13/chinese-research-vessels-spark-alarm-in-palau/107031604)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：中国科考船“割草机”式频闯南太海域 被质疑收集军事情报](https://www.abc.net.au/chinese/2026-08-13/chinese-research-vessels-spark-alarm-in-palau/107031604)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -4566,7 +4566,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 而在中国加入世贸组织后，澳中贸易飞速发展。双边贸易额从1999年的100多亿澳元增加到2002年的200多亿澳元。朱镕基卸任前一年的2002年，澳中两国又签署了加强能源和资源领域合作的框架协议。
 
-> 原文出處：[中国前国务院总理朱镕基逝世 享年98岁](https://www.abc.net.au/chinese/2026-08-12/chinese-former-pm-zhu-rongji-dies/106295440)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[中国前国务院总理朱镕基逝世 享年98岁](https://www.abc.net.au/chinese/2026-08-12/chinese-former-pm-zhu-rongji-dies/106295440)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -4670,7 +4670,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 皇冠房地产项目已获得一项价值4450万澳元的有条件重建批准，该项目将把现有的三层建筑改造成一座包含22套住宅公寓的16层综合体。
 
-> 原文出處：[头条：澳洲前驻华大使警告澳中关系依然脆弱](https://www.abc.net.au/chinese/2026-08-12/former-ambassador-warns-china-relationship-vulnerable/107027064)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：澳洲前驻华大使警告澳中关系依然脆弱](https://www.abc.net.au/chinese/2026-08-12/former-ambassador-warns-china-relationship-vulnerable/107027064)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -4754,7 +4754,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 今天的ABC中文《头条》就是这些，感谢关注！
 
-> 原文出處：[头条：中国长征七号甲运载火箭发射失败](https://www.abc.net.au/chinese/2026-08-11/china-says-long-march-7a-rocket-launch-failed/107022834)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：中国长征七号甲运载火箭发射失败](https://www.abc.net.au/chinese/2026-08-11/china-says-long-march-7a-rocket-launch-failed/107022834)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -4830,7 +4830,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 在许多情况下，青少年会尾随健身房会员进入健身场所，随后从无人看管的储物柜或开放式储物格中盗取钥匙。
 
-> 原文出處：[头条：台风“白海豚”袭击中国东部沿海 超百万人被疏散](https://www.abc.net.au/chinese/2026-08-10/typhoon-dolphin-hits-china-s-east-coast/107016086)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：台风“白海豚”袭击中国东部沿海 超百万人被疏散](https://www.abc.net.au/chinese/2026-08-10/typhoon-dolphin-hits-china-s-east-coast/107016086)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -4964,7 +4964,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 “虽然我们无法满足所有通过这一流程收到的反馈与请求，但我们致力于确保人口普查尽可能真实地反映当代澳大利亚的现状。”
 
-> 原文出處：[“编码为华人祖源”：在澳港人2026年人口普查仍无法填写香港祖先来源](https://www.abc.net.au/chinese/2026-08-07/census-2026-hong-kong-ancestry-chinese-community/107008428)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[“编码为华人祖源”：在澳港人2026年人口普查仍无法填写香港祖先来源](https://www.abc.net.au/chinese/2026-08-07/census-2026-hong-kong-ancestry-chinese-community/107008428)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -5050,7 +5050,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 “然而，如果抗议活动以违反法律法规的方式进行，或者所使用的语言、口号和信息被解读为具有更广泛的政治含义，那么这一话题可能会变得具有政治敏感性。”
 
-> 原文出處：[“旺旺”事件引发全球关注 悉尼民众呼吁中国制定动物保护法](https://www.abc.net.au/chinese/2026-08-07/sydney-protest-stray-dog-wang-wang-animal-cruelty-laws-china/107008532)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[“旺旺”事件引发全球关注 悉尼民众呼吁中国制定动物保护法](https://www.abc.net.au/chinese/2026-08-07/sydney-protest-stray-dog-wang-wang-animal-cruelty-laws-china/107008532)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -5142,4 +5142,4 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 杨晧暐表示，对预备役的重视体现了台湾为应对与大陆之间军事力量不对称所做的努力。中国拥有全球规模最大的军队，现役军人超过200万，几乎是台湾现役武装力量规模的九倍。
 
-> 原文出處：[头条：据报TikTok和阿里巴巴计划在澳洲设立数据中心](https://www.abc.net.au/chinese/2026-08-07/tiktok-and-alibaba-want-to-build-data-centre-in-australia/107007942)｜授權：版權屬澳洲廣播公司（ABC） and the public
+> 原文出處：[头条：据报TikTok和阿里巴巴计划在澳洲设立数据中心](https://www.abc.net.au/chinese/2026-08-07/tiktok-and-alibaba-want-to-build-data-centre-in-australia/107007942)｜授權：版權屬澳洲廣播公司（ABC）及公眾
