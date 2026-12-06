@@ -1,3 +1,23 @@
+## Gadi Eisenkot: A former IDF general and Israel's next prime minister
+
+*2026-12-06*
+
+Gadi Eisenkot looks set to take on Israel's top job. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.
+
+> 原文出處：[Gadi Eisenkot: A former IDF general and Israel's next prime minister](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Israel: Gadi Eisenkot tells president he can form government
+
+*2026-12-06*
+
+Israel's opposition leader Gadi Eisenkot says he can form a government after weeks of talks. The former military chief still needs to win a vote in parliament before he can replace Benjamin Netanyahu.
+
+> 原文出處：[Israel: Gadi Eisenkot tells president he can form government](https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Iran allows women to get motorcycle licenses, with hijab mandatory
 
 *2026-12-06*
@@ -975,23 +995,3 @@ Germany's women's football team are to wear UN Women badges in games against Arg
 German auto workers profited during the industry's boom years, but are now increasingly being asked to trade past gains for future job security.
 
 > 原文出處：[German auto workers on back foot as costs, competition bite](https://www.dw.com/en/german-auto-workers-on-back-foot-as-costs-competition-bite/a-80036111?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Domestic violence soars to record high in Germany
-
-*2026-11-25*
-
-Every three days in Germany, a man kills his wife or ex-partner. Every 10 minutes, the police record a sexual offense against a woman. "A shocking finding," according to Justice Minister Stefanie Hubig.
-
-> 原文出處：[Domestic violence soars to record high in Germany](https://www.dw.com/en/domestic-violence-soars-to-record-high-in-germany/a-80041678?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## CAS reinstates Senegal as 2025 AFCON champions
-
-*2026-11-24*
-
-The Court of Arbitration for Sport has reinstated Senegal as 2025 AFCON champions, overturning a CAF decision that stripped them of the title. Morocco, previously declared winners, are confirmed runners-up.
-
-> 原文出處：[CAS reinstates Senegal as 2025 AFCON champions](https://www.dw.com/en/cas-reinstates-senegal-as-2025-afcon-champions/a-80021027?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

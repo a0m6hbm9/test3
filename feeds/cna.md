@@ -336,6 +336,50 @@
 
 
 ---
+## 諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 | 國際 | 中央社 CNA
+
+*2026-12-07*
+
+（中央社斯德哥爾摩6日綜合外電報導）兩位2026年諾貝爾醫學獎得主今天表示，人工智慧（AI）可以成為科學的新起點並且促成新發現，前提是研究人員將AI當作工具，而非完全依賴它。
+
+法新社報導，因探索大腦奧祕而獲獎的美國科學家戴瑟羅斯（Karl Deisseroth）表示：「它幫助我們看見有哪些事可以做到，以及原則上哪些推理與探究的方法能夠做到。」
+
+他說：「一旦知道某件事是可以理解的，我們就能花些時間去理解它，這也為我們開闢前進的道路。」
+
+共同得獎人之一、德國科學家內格爾（Georg Nagel）強調，AI產生的答案仍須由人類審視。
+
+他說：「我們必須加以解讀，必須查證這是否確實屬實。這只是一個新的起點。」
+
+不過戴瑟羅斯強調，重要的是靠自己建立理解，而不是完全依賴機器。
+
+他說：「我理解事物的方式是透過語言與文字，建構出我自己的概念、我自己的文字脈絡。」
+
+兩人是在諾貝爾週（Nobel Week）揭幕之際發表上述看法。諾貝爾週將於10日結束，當天將舉行由瑞典國王主持的正式頒獎典禮，隨後在斯德哥爾摩市政廳舉行晚宴。
+
+戴瑟羅斯、內格爾與德國科學家赫吉曼（Peter Hegemann）因在光遺傳學領域的開創性研究，共同獲頒2026年諾貝爾醫學獎。
+
+光遺傳學是神經科學的一個領域，利用光來控制神經訊號，協助研究人員了解特定類型的細胞如何影響諸如學習、恐懼、成癮和動作等複雜行為。（編譯： 何宏儒 ）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 甘比亞選委會：現任總統巴羅贏得第3任期 | 國際 | 中央社 CNA
 
 *2026-12-07*
@@ -975,50 +1019,6 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060187.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 法國青少年提議政府修法　年滿16歲享有投票權 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社巴黎6日綜合外電報導）法國高中生長達數月上街抗議，要求政府改善學習環境後，部分學生呼籲當局修法讓年滿16歲青少年享有投票權，以便參與明年總統大選投票。
-
-17歲學生布魯恩（Brune）在一場示威活動中告訴法新社她感到無奈，因為自己無法在明年登場的兩輪制總統大選投票，選出現任總統馬克宏（Emmanuel Macron）的繼任者。
-
-布魯恩認為「這同樣影響到我的未來」，並表示民調顯示極右派將在第一輪投票中領先，指出「做決定的人終究是享有龐大特權的年長者」。
-
-部分高中生協會領袖上週在社運人士和學者支持下，於「世界報」（Le Monde）撰文要求政府將投票年齡從18歲下修至16歲。
-
-他們在投書中表示：「為什麼我們滿16歲就可以工作、繳稅、撫養孩子、創立公司或協會、甚至入獄服刑…卻依然沒有投票權？開放另外170萬名年輕人投票，將使我們的訴求更具份量，還有助於重新平衡選民結構。」
-
-不過，同樣在抗議現場受訪的16歲青少年瑪格達（Magda）認為，在她這個年紀的一些人仍需透過高中教育探索和形塑人格，「我看到很多人還沒準備好投票，這也包括年滿18歲的人」。
-
-17歲青少年瑪格（Margot）說，她非常贊成下修法定投票年齡，前提是政府須先提供適當的公民教育。
-
-瑪格指出：「許多人甚至沒有機會對政治產生興趣。他們覺得自己完全被排除在整個體制外，因為從來沒有人與他們對話。」
-
-分析師貝多克（Camille Bedock）表示，其他國家的研究顯示下修投票年齡有助於抑制棄投率，因為它能鞏固「一個能維持一輩子的習慣」。
-
-貝多克強調，年滿16歲投票「對選舉參與度的正面影響，較18歲投票更為顯著」。（編譯： 洪啓原 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[法國青少年提議政府修法　年滿16歲享有投票權 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060183.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

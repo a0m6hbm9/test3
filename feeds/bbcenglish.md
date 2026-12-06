@@ -48,16 +48,6 @@ Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Polic
 
 
 ---
-## One year on from Bondi Beach shooting, Australia remembers
-
-*2026-12-06*
-
-Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.
-
-> 原文出處：[One year on from Bondi Beach shooting, Australia remembers](https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## New Yorkers march to honour immigrant chef killed in subway attack
 
 *2026-12-06*
@@ -65,6 +55,16 @@ Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival
 Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.
 
 > 原文出處：[New Yorkers march to honour immigrant chef killed in subway attack](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## One year on from Bondi Beach shooting, Australia remembers
+
+*2026-12-06*
+
+Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.
+
+> 原文出處：[One year on from Bondi Beach shooting, Australia remembers](https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -258,13 +258,13 @@ A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winn
 
 
 ---
-## The detail behind the deception in Man City 'sham' deals - over 958 pages
+## The powerful figures and detail behind Man City deception - over 958 pages
 
 *2026-12-06*
 
 BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.
 
-> 原文出處：[The detail behind the deception in Man City 'sham' deals - over 958 pages](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The powerful figures and detail behind Man City deception - over 958 pages](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -278,10 +278,30 @@ England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qual
 
 
 ---
-## Emotional Verstappen passes Piastri for thrilling win
+## 'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos
 
 *2026-12-06*
 
-Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.
+Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle full-back came on as a substitute and conceded a penalty before being sent off.
 
-> 原文出處：[Emotional Verstappen passes Piastri for thrilling win](https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos](https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Emotions overwhelm Verstappen as he makes major statement with one of his great drives
+
+*2026-12-06*
+
+This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.
+
+> 原文出處：[Emotions overwhelm Verstappen as he makes major statement with one of his great drives](https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Late Gabriel header rescues point for Arsenal against Spurs
+
+*2026-12-06*
+
+Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.
+
+> 原文出處：[Late Gabriel header rescues point for Arsenal against Spurs](https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
