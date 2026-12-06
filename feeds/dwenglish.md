@@ -4,8 +4,38 @@
 - 授權條款：版權屬德國之聲（Deutsche Welle）及公眾
 - 轉載條件：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 01:49 UTC
+- 最新文章時間：2026-12-06 06:19 UTC
 
+## Less sex, fewer children: How technology is changing our sexuality
+
+*2026-12-06*
+
+People around the world are having less sex and fewer children. Researchers believe that such factors as smartphones, pornography and sex dolls may be partly to blame.
+
+> 原文出處：[Less sex, fewer children: How technology is changing our sexuality](https://www.dw.com/en/less-sex-fewer-children-how-technology-is-changing-our-sexuality/a-80123709?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany is desperately seeking its fighter jet of the future
+
+*2026-12-06*
+
+Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.
+
+> 原文出處：[Germany is desperately seeking its fighter jet of the future](https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Barrow seeking third term in Gambia's presidential election
+
+*2026-12-06*
+
+Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.
+
+> 原文出處：[Barrow seeking third term in Gambia's presidential election](https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Human remains found after shark attack on surfer in Australia
 
 *2026-12-06*
@@ -96,16 +126,6 @@ As millions of youths struggle to find a foothold in work and education prospect
 
 
 ---
-## Barrow seeking third term in Gambia's presidential election
-
-*2026-12-05*
-
-Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.
-
-> 原文出處：[Barrow seeking third term in Gambia's presidential election](https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
 ## The far-right AfD has a pathway to power in Saxony-Anhalt
 
 *2026-12-05*
@@ -183,26 +203,6 @@ It remains unclear whether the plane was shot down or experienced mechanical pro
 Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.
 
 > 原文出處：[Russia: What really happened at the nuclear research center blast?](https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Meta bans 1.8M accounts tied to West Africa sextortion
-
-*2026-12-04*
-
-Sextortion networks based in Nigeria and Ivory Coast targeted thousands of victims, including teenagers, across the US, Canada and countries in Europe.
-
-> 原文出處：[Meta bans 1.8M accounts tied to West Africa sextortion](https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Tunisia: At least 23 people dead after migrant boat capsizes
-
-*2026-12-04*
-
-Local authorities said the people were migrants from countries in sub-Saharan Africa who were attempting to reach Italy. Four children were among the dead.
-
-> 原文出處：[Tunisia: At least 23 people dead after migrant boat capsizes](https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
