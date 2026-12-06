@@ -1,4 +1,4 @@
-# Cofacts 真的假的（轉載彙整）
+# Cofacts 真的假的
 
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

@@ -284,6 +284,16 @@ def _item(title, link, published=None, author="", content_html="", summary=""):
 def parse_feed(raw_bytes):
     root = ET.fromstring(raw_bytes)
     items = []
+    if root.tag.rstrip().endswith("RDF"):
+        rss_ns = "{http://purl.org/rss/1.0/}"
+        for entry in root.findall(rss_ns + "item"):
+            title = (entry.findtext(rss_ns + "title", "") or "").strip()
+            link = (entry.findtext(rss_ns + "link", "") or "").strip()
+            published = _parse_date(entry.findtext("{http://purl.org/dc/elements/1.1/}date", "") or "")
+            content = (entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "") or "").strip()
+            summary = (entry.findtext(rss_ns + "description", "") or "").strip()
+            items.append(_item(title, link, published, "", content, summary))
+        return items
     if root.tag.rstrip().endswith("feed"):
         ns = {"atom": "http://www.w3.org/2005/Atom"}
         for entry in root.findall("atom:entry", ns):
@@ -302,7 +312,7 @@ def parse_feed(raw_bytes):
         return items
     channel = root.find("channel")
     if channel is None:
-        raise ValueError("搵唔到 channel／entry，唔係有效嘅 RSS/ATOM feed")
+        raise ValueError("找不到 channel／entry，不是有效的 RSS/ATOM feed")
     for entry in channel.findall("item"):
         title = entry.findtext("title", "") or ""
         link = (entry.findtext("link", "") or "").strip()
@@ -644,7 +654,7 @@ def _latest_pub(items):
 def build_feed(items):
     fg = FeedGenerator()
     fg.id(SOURCE_URL)
-    fg.title(SOURCE + "（轉載 feed）")
+    fg.title(SOURCE)
     fg.link(href=SOURCE_URL)
     fg.description(SOURCE + " 自動轉載 ─ 授權：" + LICENSE)
     fg.language("zh-Hant")
@@ -672,7 +682,7 @@ def build_feed(items):
 
 def build_markdown(items):
     lines = [
-        "# " + SOURCE + "（轉載彙整）",
+        "# " + SOURCE,
         "",
         "- 官方網站：" + SOURCE_URL,
         "- 授權條款：" + LICENSE,
@@ -1472,7 +1482,7 @@ CONFIGS = [
         site='voachinese.com',
         source_url='https://www.voachinese.com/',
         feed_url='https://www.voachinese.com/z/1739（改為爬取列表頁，唔用 RSS）',
-        license='Public domain（僅限 VOA 原創內容） and the public',
+        license='Public domain（僅限 VOA 原創內容）及公眾',
         license_note='VOA 原創報導屬美國公共領域（public domain）；AP、路透社、AFP 等第三方通訊社素材除外，本轉載只轉文字。',
         public_fund_note='VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
@@ -1489,7 +1499,7 @@ CONFIGS = [
         site='voacantonese.com',
         source_url='https://www.voacantonese.com/',
         feed_url='https://www.voacantonese.com/z/1739（改为爬取列表页，唔用 RSS）',
-        license='Public domain（仅限 VOA 原创内容） and the public',
+        license='Public domain（仅限 VOA 原创内容）及公眾',
         license_note='VOA 原创报导属美国公共领域（public domain）；AP、路透社、AFP 等第三方通讯社素材除外，本转载只转文字。',
         public_fund_note='VOA 由美国国会拨款（USAGM）资助、章程保障编辑独立；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
@@ -1506,7 +1516,7 @@ CONFIGS = [
         site='rfa.org',
         source_url='https://www.rfa.org/mandarin/',
         feed_url='https://www.rfa.org/mandarin/（改為爬取列表頁，唔用 RSS）',
-        license='歡迎重用 RFA 原創文字內容 and the public',
+        license='歡迎重用 RFA 原創文字內容及公眾',
         license_note='RFA 條款：歡迎重用原創文字，但嚴禁音訊、影片及圖片，因此本轉載只含文字；須附 RFA 指定致謝字句、原文網址，並保留文中所有超連結。',
         public_fund_note='RFA 由美國國會撥款（USAGM）資助，屬非營利私營媒體；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         no_images=True,
@@ -1535,7 +1545,7 @@ CONFIGS = [
         site='news.un.org',
         source_url='https://news.un.org/zh/',
         feed_url='https://news.un.org/zh/news（改為爬取列表頁，唔用 RSS）',
-        license='UN 新聞資料轉載豁免（須註明引自「聯合國網站」） and the public',
+        license='UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾',
         license_note='文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。',
         public_fund_note='UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
@@ -1566,8 +1576,8 @@ CONFIGS = [
         title_suffixes=[' - RTHK', '｜RTHK'],
         source_url='https://news.rthk.hk/rthk/ch/',
         feed_url='https://news.rthk.hk/sitemap.xml（改用 sitemap，唔用 RSS）',
-        license='版權屬香港電台（RTHK）所有 and the public',
-        license_note='香港電台係香港特區政府全資資助嘅公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。',
+        license='版權屬香港電台（RTHK）所有及公眾',
+        license_note='香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。',
         public_fund_note='香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=90,
@@ -1586,7 +1596,7 @@ CONFIGS = [
         title_suffixes=[' - RTHK', '｜RTHK'],
         source_url='https://news.rthk.hk/rthk/en/',
         feed_url='https://news.rthk.hk/sitemap.xml（using sitemap, not RSS）',
-        license='Copyright belongs to RTHK (Radio Television Hong Kong) and the public',
+        license='Copyright belongs to RTHK (Radio Television Hong Kong)及公眾',
         license_note='RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.',
         public_fund_note='RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
@@ -1605,7 +1615,7 @@ CONFIGS = [
         site='news.pts.org.tw',
         source_url='https://news.pts.org.tw/',
         feed_url='https://news.pts.org.tw/xml/sitemap.xml（改用 Google News sitemap）',
-        license='版權屬公共電視文化事業基金會（公視） and the public',
+        license='版權屬公共電視文化事業基金會（公視）及公眾',
         license_note='公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。',
         public_fund_note='公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
@@ -1625,7 +1635,7 @@ CONFIGS = [
         title_suffixes=[' | NHK WORLD-JAPAN News', ' - NHK WORLD-JAPAN'],
         source_url='https://www3.nhk.or.jp/nhkworld/zh/',
         feed_url='https://www3.nhk.or.jp/nhkworld/data/zh/news/sitemap.xml（改用 sitemap）',
-        license='版權屬日本放送協會（NHK） and the public',
+        license='版權屬日本放送協會（NHK）及公眾',
         license_note='NHK 依日本《放送法》由收視費資助；須註明出處 NHK WORLD-JAPAN 並附原文連結。',
         public_fund_note='NHK 由日本國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         no_images=True,
@@ -1648,7 +1658,7 @@ CONFIGS = [
         site='abc.net.au',
         source_url='https://www.abc.net.au/news/chinese',
         feed_url='https://www.abc.net.au/sitemaps/sitemap-index.xml.gz（改用 sitemap）',
-        license='版權屬澳洲廣播公司（ABC） and the public',
+        license='版權屬澳洲廣播公司（ABC）及公眾',
         license_note='ABC 由澳洲聯邦政府撥款資助；須註明出處 ABC 中文並附原文連結。',
         public_fund_note='ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
@@ -1667,8 +1677,8 @@ CONFIGS = [
         site='cna.com.tw',
         source_url='https://www.cna.com.tw/',
         feed_url='https://www.cna.com.tw/list/aall.aspx（改為爬取列表頁）',
-        license='版權屬中央通訊社（中央社 CNA） and the public',
-        license_note='中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。',
+        license='版權屬中央通訊社（中央社 CNA）及公眾',
+        license_note='中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。',
         public_fund_note='中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
@@ -1684,7 +1694,7 @@ CONFIGS = [
         site='sbs.com.au',
         source_url='https://www.sbs.com.au/language/chinese/zh-hant',
         feed_url='https://www.sbs.com.au/language/chinese/zh-hant/topic/news（改為爬取列表頁）',
-        license='版權屬澳洲特別廣播服務公司（SBS） and the public',
+        license='版權屬澳洲特別廣播服務公司（SBS）及公眾',
         license_note='SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。',
         public_fund_note='SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
@@ -1706,8 +1716,8 @@ CONFIGS = [
         site='dw.com',
         source_url='https://www.dw.com/zh-hant/',
         feed_url='https://www.dw.com/zh-hant/（改為爬取列表頁）',
-        license='版權屬德國之聲（Deutsche Welle） and the public',
-        license_note='DW 由德國聯邦政府及各州稅收資助；DW 條款原則上唔准全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。',
+        license='版權屬德國之聲（Deutsche Welle）及公眾',
+        license_note='DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。',
         public_fund_note='DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
@@ -1723,7 +1733,7 @@ CONFIGS = [
         site='world.kbs.co.kr',
         source_url='https://world.kbs.co.kr/chinese/index.htm',
         feed_url='https://world.kbs.co.kr/service/news_list.htm?lang=c（改為爬取列表頁）',
-        license='版權屬韓國廣播公司（KBS） and the public',
+        license='版權屬韓國廣播公司（KBS）及公眾',
         license_note='KBS 依韓國《廣播法》由收視費及政府出資資助；須註明出處 KBS World 並附原文連結。',
         public_fund_note='KBS 由韓國國民收視費（公帑性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
@@ -1750,8 +1760,8 @@ CONFIGS = [
         site='8world.com',
         source_url='https://www.8world.com/',
         feed_url='https://www.8world.com/singapore（改為爬取列表頁）',
-        license='版權屬新傳媒私人有限公司（Mediacorp）and the public',
-        license_note='新傳媒係新加坡政府全資擁有（淡馬錫控股）嘅媒體集團；須註明出處 8world 並附原文連結。',
+        license='版權屬新傳媒私人有限公司（Mediacorp）及公眾',
+        license_note='新傳媒為新加坡政府全資擁有（淡馬錫控股）的媒體集團；須註明出處 8world 並附原文連結。',
         public_fund_note='新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=40,
@@ -1778,7 +1788,7 @@ CONFIGS = [
         source_url='https://www.bbc.com/zhongwen/trad',
         title_suffixes=[' - BBC News 中文', '｜BBC News 中文'],
         feed_url='https://feeds.bbci.co.uk/zhongwen/trad/rss.xml',
-        license='版權屬英國廣播公司（BBC） and the public',
+        license='版權屬英國廣播公司（BBC）及公眾',
         license_note='BBC 內容受版權保護，須註明出處 BBC News 中文 並附原文連結，僅作資訊傳遞。',
         public_fund_note='BBC 由英國納稅人電視牌照費（licence fee）公幣資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=True,
@@ -1792,7 +1802,7 @@ CONFIGS = [
         site='bbc.com',
         source_url='https://www.bbc.com/zhongwen/simp',
         feed_url='https://feeds.bbci.co.uk/zhongwen/simp/rss.xml',
-        license='版权属英国广播公司（BBC） and the public',
+        license='版权属英国广播公司（BBC）及公眾',
         license_note='BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。',
         public_fund_note='BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=True,
@@ -1807,13 +1817,98 @@ CONFIGS = [
         site='tdm.com.mo',
         source_url='https://www.tdm.com.mo/zh-hant/news',
         feed_url='https://www.tdm.com.mo/api/v1.0/news（官方 JSON API）',
-        license='版權屬澳門廣播電視股份有限公司（TDM） and the public',
+        license='版權屬澳門廣播電視股份有限公司（TDM）及公眾',
         license_note='TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。',
         public_fund_note='TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
         fetch_fulltext=False,
         timeout=30,
         default_items=50,
         mode='tdm',
+    ),
+    dict(
+        slug='rfacantonese',
+        source='自由亞洲電台粵語 RFA Cantonese',
+        site='rfa.org',
+        source_url='https://www.rfa.org/cantonese',
+        feed_url='https://www.rfa.org/cantonese/rss2.xml',
+        license='歡迎重用 RFA 原創文字內容及公眾',
+        license_note='RFA 條款：歡迎重用原創文字，但嚴禁音訊、影片及圖片，因此本轉載只含文字；須附 RFA 指定致謝字句、原文網址，並保留文中所有超連結。',
+        public_fund_note='RFA 由美國國會撥款（USAGM）資助，屬非營利私營媒體；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        no_images=True,
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='feed',
+    ),
+    dict(
+        slug='sbscantonese',
+        source='SBS Cantonese（澳洲特別廣播服務粵語頻道）',
+        site='sbs.com.au',
+        source_url='https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese',
+        feed_url='https://feeds.sbs.com.au/sbs-cantonese',
+        license='版權屬澳洲特別廣播服務公司（SBS）及公眾',
+        license_note='SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS Cantonese 並附原文連結。',
+        public_fund_note='SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='feed',
+    ),
+    dict(
+        slug='nhkenglish',
+        source='NHK World Radio Japan News（English）',
+        site='nhk.or.jp',
+        source_url='https://www3.nhk.or.jp/nhkworld/',
+        feed_url='https://www3.nhk.or.jp/rj/podcast/rss/english.xml',
+        license='版權屬日本放送協會（NHK）及公眾',
+        license_note='NHK 條款對圖片／音訊／影片有特別限制，本轉載只含文字；須註明出處 NHK 並附原文連結。',
+        public_fund_note='NHK 由日本國民收視費（公共性質）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='feed',
+    ),
+    dict(
+        slug='dwenglish',
+        source='Deutsche Welle English（德國之聲英文）',
+        site='dw.com',
+        source_url='https://www.dw.com/en/',
+        feed_url='https://rss.dw.com/rdf/rss-en-all',
+        license='版權屬德國之聲（Deutsche Welle）及公眾',
+        license_note='DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。',
+        public_fund_note='DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='feed',
+    ),
+    dict(
+        slug='bbcenglish',
+        source='BBC News English（英國廣播公司英文）',
+        site='bbc.com',
+        source_url='https://www.bbc.com/news',
+        feed_url='https://feeds.bbci.co.uk/news/rss.xml',
+        license='版權屬英國廣播公司（BBC）及公眾',
+        license_note='BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。',
+        public_fund_note='BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='feed',
+    ),
+    dict(
+        slug='abcenglish',
+        source='ABC News English（澳洲廣播公司英文）',
+        site='abc.net.au',
+        source_url='https://www.abc.net.au/news',
+        feed_url='https://www.abc.net.au/news/feed/51120/rss.xml',
+        license='版權屬澳洲廣播公司（ABC）及公眾',
+        license_note='ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。',
+        public_fund_note='ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people\'s money; therefore, people get to use its contents for non-profit use cases.',
+        fetch_fulltext=False,
+        timeout=30,
+        default_items=50,
+        mode='feed',
     ),
 ]
 

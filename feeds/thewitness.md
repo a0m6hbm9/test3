@@ -1,4 +1,4 @@
-# 法庭線 The Witness（轉載彙整）
+# 法庭線 The Witness
 
 - 官方網站：https://thewitnesshk.com/
 - 授權條款：CC BY 4.0

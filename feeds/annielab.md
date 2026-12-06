@@ -1,4 +1,4 @@
-# Annie Lab（轉載彙整）
+# Annie Lab
 
 - 官方網站：https://annielab.org/
 - 授權條款：CC BY-ND 4.0

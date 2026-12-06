@@ -1,8 +1,8 @@
-# 德國之聲中文網 Deutsche Welle 中文（轉載彙整）
+# 德國之聲中文網 Deutsche Welle 中文
 
 - 官方網站：https://www.dw.com/zh-hant/
-- 授權條款：版權屬德國之聲（Deutsche Welle） and the public
-- 轉載條件：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上唔准全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
+- 授權條款：版權屬德國之聲（Deutsche Welle）及公眾
+- 轉載條件：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-05 15:26 UTC
 
@@ -64,7 +64,7 @@
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[隨川普访華後，黃仁勳在北京飯店見了黃樂；川普称證詞內容「香豔」，一邊力挺一邊鬆口](https://www.dw.com/zh-hant/黃仁勳閉門問詢筆錄公佈-川普一邊力挺一邊鬆口/a-80150211)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[隨川普访華後，黃仁勳在北京飯店見了黃樂；川普称證詞內容「香豔」，一邊力挺一邊鬆口](https://www.dw.com/zh-hant/黃仁勳閉門問詢筆錄公佈-川普一邊力挺一邊鬆口/a-80150211)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -128,7 +128,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[黃仁勳公開聽證 美兩黨議員嚴詞質疑輝達危害國安](https://www.dw.com/zh-hant/黃仁勳醜聞後首公開聽證-回應晶片走私中國疑雲/a-80137713)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[黃仁勳公開聽證 美兩黨議員嚴詞質疑輝達危害國安](https://www.dw.com/zh-hant/黃仁勳醜聞後首公開聽證-回應晶片走私中國疑雲/a-80137713)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -158,7 +158,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[美議員稱黃仁勳承認部分晶片流向中國 盧比奧強調國安追責](https://www.dw.com/zh-hant/美議員黃仁勳承認英偉達部分晶片流向中國/a-80120991)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[美議員稱黃仁勳承認部分晶片流向中國 盧比奧強調國安追責](https://www.dw.com/zh-hant/美議員黃仁勳承認英偉達部分晶片流向中國/a-80120991)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -198,7 +198,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[川普称普丁或不出席佛州G20峰會——俄方宣佈由拉夫羅夫率團赴會，俄烏停火談判前景黯淡](https://www.dw.com/zh-hant/普丁或缺席g20峰會-拉夫羅夫將赴佛州/a-80150264)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[川普称普丁或不出席佛州G20峰會——俄方宣佈由拉夫羅夫率團赴會，俄烏停火談判前景黯淡](https://www.dw.com/zh-hant/普丁或缺席g20峰會-拉夫羅夫將赴佛州/a-80150264)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -248,7 +248,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[濃煙奪命26人——福建吉坑隧道火災：貨車司機分離車頭逃生，公共運輸乘客葬身隧道](https://www.dw.com/zh-hant/福建隧道火災致26死貨車司機棄燃車逃離/a-80149354)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[濃煙奪命26人——福建吉坑隧道火災：貨車司機分離車頭逃生，公共運輸乘客葬身隧道](https://www.dw.com/zh-hant/福建隧道火災致26死貨車司機棄燃車逃離/a-80149354)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -294,7 +294,7 @@ AfD的諸多政策主張並非都能順利落實，尤其是一些頗具爭議�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[德國選擇黨能否首次執掌州政府？政治「防火牆」面臨考驗](https://www.dw.com/zh-hant/德國選擇黨能否首次執掌州政府誰會為它打開大門/a-80150237)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[德國選擇黨能否首次執掌州政府？政治「防火牆」面臨考驗](https://www.dw.com/zh-hant/德國選擇黨能否首次執掌州政府誰會為它打開大門/a-80150237)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -342,7 +342,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[訪華一波三折後整一年，瓦德富爾再赴北京，啟程前喊話：對普丁有影響力者必須用它結束戰爭](https://www.dw.com/zh-hant/德國外長訪華前喊話用對俄影響力結束戰爭/a-80148797)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[訪華一波三折後整一年，瓦德富爾再赴北京，啟程前喊話：對普丁有影響力者必須用它結束戰爭](https://www.dw.com/zh-hant/德國外長訪華前喊話用對俄影響力結束戰爭/a-80148797)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -420,7 +420,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[以色列指控伊朗研發化學武器，專家：並無公開證據，難成開戰理由](https://www.dw.com/zh-hant/以色列指伊朗研發化學武器-伊朗稱其為新戰爭找藉口/a-80143694)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[以色列指控伊朗研發化學武器，專家：並無公開證據，難成開戰理由](https://www.dw.com/zh-hant/以色列指伊朗研發化學武器-伊朗稱其為新戰爭找藉口/a-80143694)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -460,7 +460,7 @@ China.Table記者問及，為何自2022年起，非洲年輕人對中國的關�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[一項民調顯示 青睞中國作為移民目的地的非洲年輕人與想要移民歐洲的比例接近](https://www.dw.com/zh-hant/非洲年輕人調查中國幾乎與歐洲一樣有吸引力/a-80143835)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[一項民調顯示 青睞中國作為移民目的地的非洲年輕人與想要移民歐洲的比例接近](https://www.dw.com/zh-hant/非洲年輕人調查中國幾乎與歐洲一樣有吸引力/a-80143835)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -496,7 +496,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[比亞迪承諾加大匈牙利投資，塞格德工廠投產推遲至2027年](https://www.dw.com/zh-hant/比亞迪推遲匈牙利廠投產毛焦爾總理須守環保勞工法規/a-80140457)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[比亞迪承諾加大匈牙利投資，塞格德工廠投產推遲至2027年](https://www.dw.com/zh-hant/比亞迪推遲匈牙利廠投產毛焦爾總理須守環保勞工法規/a-80140457)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -564,7 +564,7 @@ Glen對德國之聲分析稱，本案並非政府移民政策發生重大轉變�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[十多年前未成年的Eva隨父母來美國，居留期限早過，但父母申請庇護的程序尚未結束。ICE將已是博士生的Eva抓捕後，美聯邦法官認為沒有必要並下令立即釋放Eva。](https://www.dw.com/zh-hant/美聯邦法官下令釋放被ice拘留的中國籍博士生/a-80139337)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[十多年前未成年的Eva隨父母來美國，居留期限早過，但父母申請庇護的程序尚未結束。ICE將已是博士生的Eva抓捕後，美聯邦法官認為沒有必要並下令立即釋放Eva。](https://www.dw.com/zh-hant/美聯邦法官下令釋放被ice拘留的中國籍博士生/a-80139337)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -624,7 +624,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[轉向國產晶片也恐跟不上，騰訊總裁稱美國新規「讓中國所有人都倒退了」](https://www.dw.com/zh-hant/美國封堵海外算力-騰訊總裁稱讓中國所有人都倒退了/a-80117054)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[轉向國產晶片也恐跟不上，騰訊總裁稱美國新規「讓中國所有人都倒退了」](https://www.dw.com/zh-hant/美國封堵海外算力-騰訊總裁稱讓中國所有人都倒退了/a-80117054)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -682,7 +682,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[巴菲特去世 成為股市傳奇人物 始終生活相對儉樸並樂於捐贈](https://www.dw.com/zh-hant/巴菲特96歲去世-有奧馬哈先知之稱/a-80116972)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[巴菲特去世 成為股市傳奇人物 始終生活相對儉樸並樂於捐贈](https://www.dw.com/zh-hant/巴菲特96歲去世-有奧馬哈先知之稱/a-80116972)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -724,7 +724,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[黃仁勳稱不認為黃樂是間諜 議員批對國安風險「刻意視而不見」](https://www.dw.com/zh-hant/黃仁勳赴國會閉門訊問-美議員質疑不夠坦白/a-80112985)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[黃仁勳稱不認為黃樂是間諜 議員批對國安風險「刻意視而不見」](https://www.dw.com/zh-hant/黃仁勳赴國會閉門訊問-美議員質疑不夠坦白/a-80112985)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -762,7 +762,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[金正恩執政15年首次以國事訪問規格訪華，與普丁川普同級待遇](https://www.dw.com/zh-hant/金正恩首次國事訪華-與普丁川普同級待遇/a-80108164)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[金正恩執政15年首次以國事訪問規格訪華，與普丁川普同級待遇](https://www.dw.com/zh-hant/金正恩首次國事訪華-與普丁川普同級待遇/a-80108164)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -808,7 +808,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[德語媒體：中國模式不值得西方效仿](https://www.dw.com/zh-hant/德語媒體習近平讓高層人人自危/a-80143868)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[德語媒體：中國模式不值得西方效仿](https://www.dw.com/zh-hant/德語媒體習近平讓高層人人自危/a-80143868)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -866,7 +866,7 @@ AI人臉識別在多大程度上用於防範刑事案件，多大程度上用於
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[長平觀察：警方啟用AI人臉識別，「老大哥」睜開一萬隻眼睛，香港進一步新疆化](https://www.dw.com/zh-hant/長平觀察-老大哥在香港睜開一萬隻眼睛/a-80138728)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[長平觀察：警方啟用AI人臉識別，「老大哥」睜開一萬隻眼睛，香港進一步新疆化](https://www.dw.com/zh-hant/長平觀察-老大哥在香港睜開一萬隻眼睛/a-80138728)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -914,7 +914,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[德語媒體：北京為何不再提朝鮮半島無核化](https://www.dw.com/zh-hant/德語媒體大國相爭-北韓獲益/a-80132830)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[德語媒體：北京為何不再提朝鮮半島無核化](https://www.dw.com/zh-hant/德語媒體大國相爭-北韓獲益/a-80132830)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -962,7 +962,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[德語媒體：中國」入世「25周年 西方的期望落空了](https://www.dw.com/zh-hant/德語媒體加入世貿反而鞏固了共產黨的一黨專政/a-80119112)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[德語媒體：中國」入世「25周年 西方的期望落空了](https://www.dw.com/zh-hant/德語媒體加入世貿反而鞏固了共產黨的一黨專政/a-80119112)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -1006,7 +1006,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[德語媒體：台灣地方選舉 - 北京的恐嚇適得其反](https://www.dw.com/zh-hant/德語媒體台灣選民不怕北京的恐嚇/a-80099287)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[德語媒體：台灣地方選舉 - 北京的恐嚇適得其反](https://www.dw.com/zh-hant/德語媒體台灣選民不怕北京的恐嚇/a-80099287)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -1048,7 +1048,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
 
-> 原文出處：[牆外文摘：接班資格為什麼成了政治風險？習近平該負什麼責任？](https://www.dw.com/zh-hant/牆外文摘接班資格為什麼成了政治風險/a-80090272)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[牆外文摘：接班資格為什麼成了政治風險？習近平該負什麼責任？](https://www.dw.com/zh-hant/牆外文摘接班資格為什麼成了政治風險/a-80090272)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -1058,7 +1058,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 歡迎進入德國之聲時事通訊服務。您可以在此登記訂閱所有的時事通訊。
 
-> 原文出處：[時事通訊登記](https://www.dw.com/zh-hant/時事通訊登記/a-15718269)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[時事通訊登記](https://www.dw.com/zh-hant/時事通訊登記/a-15718269)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -1220,7 +1220,7 @@ You can contact DW's data protection officer and data protection supervision at
 
 Deutsche Welle Kurt-Schumacher-Strasse 3 53113 Bonn T. +49.228.429-0
 
-> 原文出處：[Data Privacy Policy](https://www.dw.com/zh-hant/european-union-general-data-protection-regulation-gdpr-valid-may-25-2018/a-66186039)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[Data Privacy Policy](https://www.dw.com/zh-hant/european-union-general-data-protection-regulation-gdpr-valid-may-25-2018/a-66186039)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -1240,7 +1240,7 @@ Legally represented by the .
 
 This legal notice extends to the social media profiles of Deutsche Welle.
 
-> 原文出處：[Legal notice](https://www.dw.com/zh-hant/legal-notice/a-66186090)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[Legal notice](https://www.dw.com/zh-hant/legal-notice/a-66186090)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -1312,4 +1312,4 @@ You can also contact us by mail or telephone:
 
 Kurt-Schumacher-Str. 3 53113 Bonn Germany T +49.228.429 - 0
 
-> 原文出處：[Accessibility statement](https://www.dw.com/zh-hant/accessibility-statement/a-66186627)｜授權：版權屬德國之聲（Deutsche Welle） and the public
+> 原文出處：[Accessibility statement](https://www.dw.com/zh-hant/accessibility-statement/a-66186627)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

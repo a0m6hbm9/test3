@@ -4,7 +4,7 @@
 
 資料來源：feedpage 模式：官方 feed 只攞文章清單（feed 內文常係 summary），再逐篇抓文章頁取完整全文
 官方網站：https://www.bbc.com/zhongwen/trad
-授權條款：版權屬英國廣播公司（BBC） and the public
+授權條款：版權屬英國廣播公司（BBC）及公眾
 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 中文 並附原文連結，僅作資訊傳遞。
 內容深度：完整全文；所有圖片一律改經 wsrv.nl CDN（w=800、webp、q=75）並確保 ≤100 KB
 
@@ -76,7 +76,7 @@ SOURCE = 'BBC News 中文（繁體）'
 SITE_NAME = 'bbc.com'
 SOURCE_URL = 'https://www.bbc.com/zhongwen/trad'
 FEED_URL = 'https://feeds.bbci.co.uk/zhongwen/trad/rss.xml'
-LICENSE = '版權屬英國廣播公司（BBC） and the public'
+LICENSE = '版權屬英國廣播公司（BBC）及公眾'
 LICENSE_NOTE = 'BBC 內容受版權保護，須註明出處 BBC News 中文 並附原文連結，僅作資訊傳遞。'
 PUBLIC_FUND_NOTE = "BBC 由英國納稅人電視牌照費（licence fee）公幣資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases."
 TITLE_SUFFIXES = (' - BBC News 中文', '｜BBC News 中文')
@@ -320,6 +320,16 @@ def _item(title, link, published=None, author="", content_html="", summary=""):
 def parse_feed(raw_bytes):
     root = ET.fromstring(raw_bytes)
     items = []
+    if root.tag.rstrip().endswith("RDF"):
+        rss_ns = "{http://purl.org/rss/1.0/}"
+        for entry in root.findall(rss_ns + "item"):
+            title = (entry.findtext(rss_ns + "title", "") or "").strip()
+            link = (entry.findtext(rss_ns + "link", "") or "").strip()
+            published = _parse_date(entry.findtext("{http://purl.org/dc/elements/1.1/}date", "") or "")
+            content = (entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "") or "").strip()
+            summary = (entry.findtext(rss_ns + "description", "") or "").strip()
+            items.append(_item(title, link, published, "", content, summary))
+        return items
     if root.tag.rstrip().endswith("feed"):
         ns = {"atom": "http://www.w3.org/2005/Atom"}
         for entry in root.findall("atom:entry", ns):
@@ -338,7 +348,7 @@ def parse_feed(raw_bytes):
         return items
     channel = root.find("channel")
     if channel is None:
-        raise ValueError("搵唔到 channel／entry，唔係有效嘅 RSS/ATOM feed")
+        raise ValueError("找不到 channel／entry，不是有效的 RSS/ATOM feed")
     for entry in channel.findall("item"):
         title = entry.findtext("title", "") or ""
         link = (entry.findtext("link", "") or "").strip()
@@ -680,7 +690,7 @@ def _latest_pub(items):
 def build_feed(items):
     fg = FeedGenerator()
     fg.id(SOURCE_URL)
-    fg.title(SOURCE + "（轉載 feed）")
+    fg.title(SOURCE)
     fg.link(href=SOURCE_URL)
     fg.description(SOURCE + " 自動轉載 ─ 授權：" + LICENSE)
     fg.language("zh-Hant")
@@ -708,7 +718,7 @@ def build_feed(items):
 
 def build_markdown(items):
     lines = [
-        "# " + SOURCE + "（轉載彙整）",
+        "# " + SOURCE,
         "",
         "- 官方網站：" + SOURCE_URL,
         "- 授權條款：" + LICENSE,

@@ -1,7 +1,7 @@
-# 自由亞洲電台普通話 RFA Mandarin（轉載彙整）
+# 自由亞洲電台普通話 RFA Mandarin
 
 - 官方網站：https://www.rfa.org/mandarin/
-- 授權條款：歡迎重用 RFA 原創文字內容 and the public
+- 授權條款：歡迎重用 RFA 原創文字內容及公眾
 - 轉載條件：RFA 條款：歡迎重用原創文字，但嚴禁音訊、影片及圖片，因此本轉載只含文字；須附 RFA 指定致謝字句、原文網址，並保留文中所有超連結。
 - 公帑資助聲明：RFA 由美國國會撥款（USAGM）資助，屬非營利私營媒體；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-05 10:32 UTC
@@ -48,7 +48,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 其他专家则指出，中国相关的信息操弄确实是加深了台湾在不同政治倾向族群之间的极化。“ 它长期想要做的目标应该是分裂台湾社会，或是让台湾人民不相信政府，或是不相信投票制度”，马丽昕说。
 
-> 原文出處：[AI假账号、政治迷因、广告投放 中国介入台湾地方选举多管齐下](https://www.rfa.org/mandarin/yataibaodao/2026/12/04/china-information-manipulation-in-taiwan-nine-in-one-local-election/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[AI假账号、政治迷因、广告投放 中国介入台湾地方选举多管齐下](https://www.rfa.org/mandarin/yataibaodao/2026/12/04/china-information-manipulation-in-taiwan-nine-in-one-local-election/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -82,7 +82,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 荣鼎集团9月发布的另一份研究指出，中国开发前沿AI模型的实验室过去主要向大型云服务商租用算力，而基础设施和算力成本上涨，已让部分企业面临更大的财务压力。如果海外供应商进一步收紧服务，依赖这些供应商的中国AI企业可能得花更多钱租用算力，或推迟大型模型的训练计划。影响有多大，要看原有供应商能否获准继续提供服务，以及企业能多快找到替代算力。
 
-> 原文出處：[黄仁勋国会听证之际 研究报告指中企在东南亚数据中心投资暴增](https://www.rfa.org/mandarin/yataibaodao/2026/12/03/chinese-data-centers-surge-in-southeast-asia/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[黄仁勋国会听证之际 研究报告指中企在东南亚数据中心投资暴增](https://www.rfa.org/mandarin/yataibaodao/2026/12/03/chinese-data-centers-surge-in-southeast-asia/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -108,7 +108,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 目前，由于信息披露有限，沈晓明案的具体缘由仍有待官方进一步通报。
 
-> 原文出處：[沈晓明退居二线未满月即被查 中国政坛再震动](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/02/china-shen-xiaoming-investigation/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[沈晓明退居二线未满月即被查 中国政坛再震动](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/02/china-shen-xiaoming-investigation/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -182,7 +182,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 针对黄仁勋向国会坚称相信Megaspeed没有转运高阶芯片至中国、不认为黄乐是间谍等表态，王宏仁认为，黄仁勋很有可能是想将国安责任推回政府头上，认为美国政府若发现有国安疑虑，便有责任提醒企业，而不是要企业自己去调查合作对象是否有问题。王宏仁指出，有可能在这样的逻辑下，英伟达的国安疑虑一案会不了了之，因为即便之后国会因此采取更严格的立法，也不会溯及既往。
 
-> 原文出處：[黄仁勋众院听证12小时  挨批”天真”、”国安盲点”](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/nvidia-huang-congress-hearing/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[黄仁勋众院听证12小时  挨批”天真”、”国安盲点”](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/nvidia-huang-congress-hearing/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -228,7 +228,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 从北京的角度看，丁树范认为，2028年美国大选之后，现阶段的美中关系能否维持稳定仍有变数。无论下届政府由哪个政党执政，华盛顿对华竞争的方式都可能改变，美国与日本、台湾的安全关系也可能进一步拉近。他研判，习近平可能主动提出以国事访问规格接待金正恩，借此表明北京重视平壤，并在美国政府换届前稳住与朝鲜的关系。
 
-> 原文出處：[金正恩罕见对中国进行国事访问 为重启与特朗普对话增添契机](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/kim-xi-meeting-implication/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[金正恩罕见对中国进行国事访问 为重启与特朗普对话增添契机](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/kim-xi-meeting-implication/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -282,7 +282,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 “以前很多人看到主流媒体对中国的报导，就觉得中国全是坏的。现在呢，因为去中国旅游了，就认为中国全是好的。我觉得他们应该把这两件事情放在一起看，这两件事情是可以同时存在的。包括我想让大家知道的，我个人以及我所认识的人所经历的跨国镇压。”
 
-> 原文出處：[周末读书 /  成蕾：7分钟，8个字的泄密犯](https://www.rfa.org/mandarin/yataibaodao/2026/12/05/chenglei-australia-prisoner/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[周末读书 /  成蕾：7分钟，8个字的泄密犯](https://www.rfa.org/mandarin/yataibaodao/2026/12/05/chenglei-australia-prisoner/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -306,7 +306,7 @@ FactLink调查主任马丽昕则说，中国现在操弄台湾信息环境的手
 
 据红星新闻报道，一名目击者说，当时他驾驶小轿车在对面车道行驶，隧道都走了一半了，隔壁隧道货车突然起火，由于风向问题，烟很快从疏散通道窜到他所在隧道，他立马丢车往隧道口跑，“烟来得非常快，百米冲刺跑都跑不过，跑了一公里多，跑离隧道口最后两三百米的时候，真以为自己不行了。”据报道，大部分死者为烟熏致死。
 
-> 原文出處：[福建宁德隧道货车起火酿26人死](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/05/truck-fire-in-chinas-fujian-highway-tunnel-26-dead/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[福建宁德隧道货车起火酿26人死](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/05/truck-fire-in-chinas-fujian-highway-tunnel-26-dead/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -340,7 +340,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 24岁的中国留学生李则认为，现在对中国人印象不好可以理解，因为犯人真的做了很过分的事；但她指出，嫌犯与中国人这个群体是不能挂钩的。李表示，这起事件也让远在中国的家人关注，父母的确稍微担心她是否会在日本受到不友善对待，”爸爸建议她到现场献花，希望能让情绪不要这么敌对，也希望为这位无辜年轻女生哀悼。
 
-> 原文出處：[日本女大学生遭推落轨　中国留学生：理解日人愤怒，应严惩凶手](https://www.rfa.org/mandarin/yataibaodao/2026/12/03/chinese-killing-japan/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[日本女大学生遭推落轨　中国留学生：理解日人愤怒，应严惩凶手](https://www.rfa.org/mandarin/yataibaodao/2026/12/03/chinese-killing-japan/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -394,7 +394,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 颜维婷认为这是台湾这次选举的最大意义，也值得继续研究。未来，台湾所有政治人物都知道可以用这种正向的方式选举。而选民的胃口变大了，对候选人的要求会更高，选民会期待和候选人讨论政策，“这对于台湾的民主深化来说，应该还是有蛮好，长远来说是有很正面的效果的。”
 
-> 原文出處：[选后覆盘：从大幅落后到人气旋风  “洋流”是如何兴起的？](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/taiwan-taipei-mayor-election-analysis-ocean-current-puma-shen/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[选后覆盘：从大幅落后到人气旋风  “洋流”是如何兴起的？](https://www.rfa.org/mandarin/yataibaodao/2026/12/02/taiwan-taipei-mayor-election-analysis-ocean-current-puma-shen/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -410,7 +410,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 受白宫考虑入股英伟达等消息影响，英伟达股价当天走高。众议院情报委员会会前退出此次联合问询，引发两党对调查透明度的争议。按照国会接下来的听证日程，英伟达总法律顾问蒂姆·特特（Tim Teter）将于12月2日接受上述众议院两委员会的闭门问询；12月3日上午10时，黄仁勋则将作为唯一证人出席参议院银行委员会围绕《保护美国人工智能优势：美国出口管制监督》举行的公开听证会，届时这场电视直播质询预计将引发更广泛的媒体与监管聚焦。
 
-> 原文出處：[绯闻、国安与出口管制：黄仁勋接受美国会超8小时闭门质询，说了什么?](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/01/jensen-huang-congress-closed-door-hearing/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[绯闻、国安与出口管制：黄仁勋接受美国会超8小时闭门质询，说了什么?](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/01/jensen-huang-congress-closed-door-hearing/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -438,7 +438,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 台湾陆委会副主委兼发言人梁文杰10月1日曾表示，自纪录片上映以来，管建忠不断受到威胁，后来更有人冒用他的姓名或电话号码恐吓他人，导致他多次被通知到案说明。梁文杰当时说，陆委会将这些冒名事件暂列为跨境镇压案例，司法机关仍在调查。
 
-> 原文出處：[(独家)接待加国观选团 台博馆传遭炸弹威胁 证据指向跨境恐吓惯犯](https://www.rfa.org/mandarin/yataibaodao/2026/12/01/bomb-threat-taiwan/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[(独家)接待加国观选团 台博馆传遭炸弹威胁 证据指向跨境恐吓惯犯](https://www.rfa.org/mandarin/yataibaodao/2026/12/01/bomb-threat-taiwan/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -460,7 +460,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 克罗宁还分析认为，韩国或借机寻找对话契机，日本力求避免被边缘化。他对习金会晤成果持审慎态度，认为“我不预计会有太多实质性成果。我预计更多会是形象展示，以及精心安排的外交场面。”
 
-> 原文出處：[金正恩访华与习近平会面  各方盘算与对美博弈前瞻](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/01/kim-jong-un-xi-jinping-meeting/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[金正恩访华与习近平会面  各方盘算与对美博弈前瞻](https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/01/kim-jong-un-xi-jinping-meeting/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -490,7 +490,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 王丹认为”洋流”现象让海外很多追求中国民主的人看到，在一个华人社会里，确实民主在台湾是一步一步深化的，甚至在”我们认为都撬不动的这种天龙国里头，这都能够带起这样大的政治变化”，这种民主的”优质化”，给海外很多自由派中国人很大的信心。
 
-> 原文出處：[台湾地方选举：”洋流”虽止步北市却挹注各地](https://www.rfa.org/mandarin/yataibaodao/2026/11/28/taiwan-election-shenboyan/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[台湾地方选举：”洋流”虽止步北市却挹注各地](https://www.rfa.org/mandarin/yataibaodao/2026/11/28/taiwan-election-shenboyan/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -526,7 +526,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 回应宣称中国将继续坚持一个中国原则和“九二共识”，团结广大台湾同胞，深化两岸交流合作、融合发展，坚决打击“台独”分裂势力，反对外部势力干涉，坚定推动两岸关系和平发展、推进祖国统一大业。
 
-> 原文出處：[台湾地方选举：北蓝南绿，台中大翻转](https://www.rfa.org/mandarin/yataibaodao/2026/11/28/taiwan-election-two-party/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[台湾地方选举：北蓝南绿，台中大翻转](https://www.rfa.org/mandarin/yataibaodao/2026/11/28/taiwan-election-two-party/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -548,7 +548,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 台湾此前曾披露，解放军2023年和2024年都在大埕湾动用滚装货轮进行两栖登陆演习。路透社去年也在广东南部外海记录到类似演练。上述国安官员说，这次演习反映解放军越来越重视岛群作战，但实际作战效用仍有待检验，参与架桥的驳船在战时容易成为攻击目标。
 
-> 原文出處：[解放军测试以民船搭浮桥  台湾国防部评估影响](https://www.rfa.org/mandarin/yataibaodao/2026/11/27/pontoon-pla-taiwan/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[解放军测试以民船搭浮桥  台湾国防部评估影响](https://www.rfa.org/mandarin/yataibaodao/2026/11/27/pontoon-pla-taiwan/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -596,7 +596,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 这可能才是“跨国镇压”背后，真正值得关注的问题。
 
-> 原文出處：[离开中国就安全了？维吾尔人面对“跨国镇压”](https://www.rfa.org/mandarin/guoji/2026/08/31/xinjiang-uyghurs-transnational-repression/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[离开中国就安全了？维吾尔人面对“跨国镇压”](https://www.rfa.org/mandarin/guoji/2026/08/31/xinjiang-uyghurs-transnational-repression/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -862,7 +862,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 马聚经常来拉面店里探望及帮忙。他说支持他坚持走到现在的既不是信仰，也不是愤怒，而是这些人——那些不愿放弃良善与尊严的人。
 
-> 原文出處：[美国司法系统是否成了北京镇压批评者的工具？](https://www.rfa.org/mandarin/zhengzhi/renquan/2025/04/16/special-reportschina-lawfare-transnational-repression/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[美国司法系统是否成了北京镇压批评者的工具？](https://www.rfa.org/mandarin/zhengzhi/renquan/2025/04/16/special-reportschina-lawfare-transnational-repression/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -884,7 +884,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 此外，今年10月，金正恩刚到访与朝鲜接壤的辽宁丹东，当天往返。当时距离APEC峰会开幕已不到两周；特朗普在会前曾表示可能与金正恩会面，最终并未成行。
 
-> 原文出處：[金正恩将访中国与习近平会面](https://www.rfa.org/mandarin/yataibaodao/2026/11/30/kimjongun-china-xijinping/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[金正恩将访中国与习近平会面](https://www.rfa.org/mandarin/yataibaodao/2026/11/30/kimjongun-china-xijinping/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -902,7 +902,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 蔡赴朝任内曾签署规定，禁止电视台在每集电视剧中间插播广告。随着网络影音兴起，他在2014年提出，网络与传统媒体应适用统一的内容标准，网络剧和微电影应实行“先审后播”。
 
-> 原文出處：[中宣部原副部长蔡赴朝被开除党籍](https://www.rfa.org/mandarin/yataibaodao/2026/11/26/caifuchao-anticorruption-ccp/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[中宣部原副部长蔡赴朝被开除党籍](https://www.rfa.org/mandarin/yataibaodao/2026/11/26/caifuchao-anticorruption-ccp/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -916,7 +916,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 林培瑞则从群体竞争、给对手贴标签等心理机制切入，分析普通人如何在政治运动中走向相互伤害。他强调，文革中的极端现象不能仅归因于中国文化，还需要审视普遍人性如何被政治权力利用。
 
-> 原文出處：[文革六十周年：从历史记忆到现实警示](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/24/cultural-revolution-60th-anniversary/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[文革六十周年：从历史记忆到现实警示](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/24/cultural-revolution-60th-anniversary/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -936,7 +936,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 截止目前，官方尚未公布具体涉案细节、处分结论或上海市委书记接任人选。
 
-> 原文出處：[中共上海市委书记陈吉宁被查 上海市委召开扩大会议](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/24/china-shanghai-chen-jining-investigation/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[中共上海市委书记陈吉宁被查 上海市委召开扩大会议](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/24/china-shanghai-chen-jining-investigation/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -958,7 +958,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 据路透社11月23日报道，民主党参议员伊丽莎白·沃伦批评黄仁勋复职的决定“鲁莽”，并表示，英伟达董事会仍须就公司遵守美国出口管制规定的情况向国会作出解释。
 
-> 原文出處：[黄仁勋重返英伟达掌舵 美官方确认无国安风险但国会问询照旧](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/23/nvidia-jensen-huang-reinstatement/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[黄仁勋重返英伟达掌舵 美官方确认无国安风险但国会问询照旧](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/23/nvidia-jensen-huang-reinstatement/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -980,7 +980,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 上述两名知情人士对路透表示，台积电的指引也要求对客户的营运地点、母公司、主要股东、封装供应商及运输路线进行更严格的审查。审查范围也涵盖通过海外子公司或中间商下达的订单，包括设于台湾、美国、欧洲、日本及东南亚的企业。
 
-> 原文出處：[路透：美国新规堵住芯片制造漏洞 台积电收紧对中国AI芯片限制](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/20/tsmc-tightens-china-ai-chip-curbs-bis/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[路透：美国新规堵住芯片制造漏洞 台积电收紧对中国AI芯片限制](https://www.rfa.org/mandarin/xinwenkuaixun/2026/11/20/tsmc-tightens-china-ai-chip-curbs-bis/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1014,7 +1014,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 刘先生还说，有些人在秦城服了超过一半刑期后，被转往外地，在监狱以外的场所单独关押。
 
-> 原文出處：[秦城监狱扩建　知情人士称部分官员转关押异地](https://www.rfa.org/mandarin/zhengzhi/2026/11/23/china-qincheng-prison-imprisonment-prison-corrupt-officials/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[秦城监狱扩建　知情人士称部分官员转关押异地](https://www.rfa.org/mandarin/zhengzhi/2026/11/23/china-qincheng-prison-imprisonment-prison-corrupt-officials/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1044,7 +1044,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 从BIS远程算力新规到国会讨论中的MATCH法案，新的技术限制措施持续引发关注。截至发稿时，美中两国元首已定于周四19日会晤。本台将持续为您报道最新进展。
 
-> 原文出處：[美中元首会晤前夕 专家解读美AI管制新规及美中博弈](https://www.rfa.org/mandarin/zhengzhi/2026/11/18/us-bis-ai-computing-restrictions-china/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[美中元首会晤前夕 专家解读美AI管制新规及美中博弈](https://www.rfa.org/mandarin/zhengzhi/2026/11/18/us-bis-ai-computing-restrictions-china/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1084,7 +1084,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 会议周新闻中心已于11日在深圳会展中心（福田）2号馆启用。据新华社报道，新闻中心将为近5000名中外记者提供会议资讯、广播电视公共信号及新闻发布等服务。
 
-> 原文出處：[美中俄元首APEC会晤在即 深圳数百公里空域管制](https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/11/16/china-apec-trump-xi-jinping-putin-tariffs-and-trade/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[美中俄元首APEC会晤在即 深圳数百公里空域管制](https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/11/16/china-apec-trump-xi-jinping-putin-tariffs-and-trade/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1144,7 +1144,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 《甘肃经济日报》报道景泰云境项目已开工。但截至本台此次检索，仍未找到该项目芯片到货、设备验收或停工的公开记录。
 
-> 原文出處：[西工大购芯片公告消失 两百亿项目生变](https://www.rfa.org/mandarin/shangye/jingji/2026/11/15/china-nvidia-jensen-huang-chips-large-scale-data-models/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[西工大购芯片公告消失 两百亿项目生变](https://www.rfa.org/mandarin/shangye/jingji/2026/11/15/china-nvidia-jensen-huang-chips-large-scale-data-models/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1176,7 +1176,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 支持这些措施的美国非营利组织“负责任创新美国人”发言人麦肯齐向路透社表示，法案仍需争取白宫支持。白宫未就相关措施发表评论。包括英伟达在内的企业所属行业组织信息技术产业理事会，此前反对这些法案，理由是相关措施可能削弱美国竞争力，并使出口管制政策更加复杂。
 
-> 原文出處：[美国国会推动三项法案收紧对华芯片出口管制](https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/11/12/us-china-trade-jensen-huang-chip-exports-espionage-case/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[美国国会推动三项法案收紧对华芯片出口管制](https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/11/12/us-china-trade-jensen-huang-chip-exports-espionage-case/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1220,7 +1220,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 英伟达董事会已就黄仁勋是否成为外国情报行动目标展开独立调查，并表示目前没有理由相信美国国家安全信息或公司商业机密受到损害。中国外交部本周否认有关黄乐的间谍指控。
 
-> 原文出處：[拆局黄乐芯片交易：钱哪里来？货交给谁？](https://www.rfa.org/mandarin/shangye/2026/11/11/chinese-female-spy-huang-le-jensen-huang-chips/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[拆局黄乐芯片交易：钱哪里来？货交给谁？](https://www.rfa.org/mandarin/shangye/2026/11/11/chinese-female-spy-huang-le-jensen-huang-chips/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1252,7 +1252,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 达赖喇嘛强调：”除此机制以外，任谁皆不具备认证转世的正当性，这一原则永远不会改变！”
 
-> 原文出處：[藏人学者：中共政权恐以操弄”观湖”程序，介入达赖喇嘛转世](https://www.rfa.org/mandarin/guoji/yatai/2026/11/22/dalailama-reincarnation-china/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[藏人学者：中共政权恐以操弄”观湖”程序，介入达赖喇嘛转世](https://www.rfa.org/mandarin/guoji/yatai/2026/11/22/dalailama-reincarnation-china/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1284,7 +1284,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 赵通不排除美中未来继续开展有限的核问题交流。他推测，中方可能希望通过这类接触，减轻美国在核问题上的公开批评和外交压力，但对话本身未必能带来实质性的军控成果。
 
-> 原文出處：[美中俄元首三方会晤　将展开降低核风险对话](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/tri-party-summit-apec/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[美中俄元首三方会晤　将展开降低核风险对话](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/tri-party-summit-apec/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1312,7 +1312,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 两人会谈开始前还有一段小插曲，特朗普临时与俄罗斯总统普京(Vladimir Putin)进行会晤，特朗普进入会场前看到普京就先开玩笑说”他是谁？他是我的好朋友”。
 
-> 原文出處：[美中元首峰会，聚焦农产贸易及结束俄乌战争](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/apec-summit-us-china/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[美中元首峰会，聚焦农产贸易及结束俄乌战争](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/apec-summit-us-china/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1338,7 +1338,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 中山强调，即使两国存在外交分歧，确保对方领袖安全也是理所当然的责任，要求中国清楚交代舷梯架设及安全检查安排。
 
-> 原文出處：[深圳APEC峰会 高市早苗接待规格明显较低](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/apec-takaichi-shenzhen/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[深圳APEC峰会 高市早苗接待规格明显较低](https://www.rfa.org/mandarin/yataibaodao/2026/11/19/apec-takaichi-shenzhen/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1368,7 +1368,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 目前，英伟达进入新的领导层过渡阶段。其新管理层能否维持技术创新、客户合作及市场竞争优势，将成为全球科技行业持续关注的焦点。
 
-> 原文出處：[黄仁勋突辞英伟达CEO 全球AI产业迎“地震”](https://www.rfa.org/mandarin/guoji/2026/11/12/nvidia-jensen-huang-resign-alice-huang-national-security-ai/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[黄仁勋突辞英伟达CEO 全球AI产业迎“地震”](https://www.rfa.org/mandarin/guoji/2026/11/12/nvidia-jensen-huang-resign-alice-huang-national-security-ai/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1390,7 +1390,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 曾建元呼吁台湾政府基于人道考虑，坚守不遣返政治犯的原则：“在没有相关法律的基础之上，希望政府方面能够就这个案做成政治上的决定，在第三国收容他之前，让他可以在台湾先平安地生活，来等待他能够真正获得自由身份那个时刻的到来。”
 
-> 原文出處：[流亡海外中国媒体人程万军飞抵台湾桃园机场寻求人道保护](https://www.rfa.org/mandarin/guoji/yatai/gangtai/2026/11/03/chinese-exile-chengwanjun-taiwan-airport-seek-humanitarianprotection/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[流亡海外中国媒体人程万军飞抵台湾桃园机场寻求人道保护](https://www.rfa.org/mandarin/guoji/yatai/gangtai/2026/11/03/chinese-exile-chengwanjun-taiwan-airport-seek-humanitarianprotection/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1442,7 +1442,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 揭仲认为，北京在演习开始前已进行航母及舰队活动，意在回应美日军事部署；但中方也可能控制行动强度，避免过度刺激局势，影响正在筹备的美中高层会晤。
 
-> 原文出處：[“利剑27”前推西南诸岛 美日验证持续作战能力](https://www.rfa.org/mandarin/guoji/yatai/2026/10/29/keen-sword72-exercise/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[“利剑27”前推西南诸岛 美日验证持续作战能力](https://www.rfa.org/mandarin/guoji/yatai/2026/10/29/keen-sword72-exercise/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1472,7 +1472,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 蔡智豪呼吁欧洲各界持续关注香港政治囚犯与遭受迫害者，在与中国及香港当局往来时提出人权议题，并建立可信任的求助、法律、心理及安全支持管道。他强调：「保障安全的责任，不能只依靠当事人的勇气。」
 
-> 原文出處：[人权工作者：以”有罪推定”原则对抗跨国镇压](https://www.rfa.org/mandarin/guoji/2026/10/12/transnational-repression-leeminzhe/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[人权工作者：以”有罪推定”原则对抗跨国镇压](https://www.rfa.org/mandarin/guoji/2026/10/12/transnational-repression-leeminzhe/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1506,7 +1506,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 中国学者赵先生把寺庙查账与此前针对私企、网络主播的税务查处相比较。他说，检查功德箱收入及寺庙商业活动，既涉及地方财政收入，也涉及当局对宗教场所的财务管控：“我认为这不是在宗教领域的反腐行动，更像是一场收割。归根结底是地方财政预算收紧。”
 
-> 原文出處：[多地查账从企业个人继续扩大  寺庙、道观也成对象](https://www.rfa.org/mandarin/shehui/2026/11/10/china-tax-audits-temples-income-tax-fines-economic-downturn/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[多地查账从企业个人继续扩大  寺庙、道观也成对象](https://www.rfa.org/mandarin/shehui/2026/11/10/china-tax-audits-temples-income-tax-fines-economic-downturn/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1550,7 +1550,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 外交部强调未来会在这个基础上持续深化与美国在安全、经贸、科技及教育等各领域的全方位合作，确保美国国会及地方政府对台美关系及双方共同关切议题的重视及支持。
 
-> 原文出處：[美国中期选举国会易手　对华政策面临新博弈](https://www.rfa.org/mandarin/shehui/2026/11/05/zhongguo-meiguo-zhongqi-xuanju-guohui-zhong-mei-guanxi-dui-hua-zhengce-22-china-us-midterm-elections-congress-us-china-relations-policy-toward-china/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[美国中期选举国会易手　对华政策面临新博弈](https://www.rfa.org/mandarin/shehui/2026/11/05/zhongguo-meiguo-zhongqi-xuanju-guohui-zhong-mei-guanxi-dui-hua-zhengce-22-china-us-midterm-elections-congress-us-china-relations-policy-toward-china/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1588,7 +1588,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 会议期间，深圳还将限制外地车辆及货车通行。11月17日至20日，外地牌照载客汽车每天早6时至晚10时在福田、罗湖等六区限行，部分道路及车辆除外；11月16日至20日，危险货物运输车辆全市禁行，承担特定保障任务的车辆可申请通行证。深圳人社部门同时倡议，企业在会议当周实行灵活工作安排。
 
-> 原文出處：[深圳APEC加强安保　桑拿店须上传顾客身分](https://www.rfa.org/mandarin/shehui/2026/11/04/china-apec-heightened-security-shenzhen-restrictions-on-kitchen-knives/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[深圳APEC加强安保　桑拿店须上传顾客身分](https://www.rfa.org/mandarin/shehui/2026/11/04/china-apec-heightened-security-shenzhen-restrictions-on-kitchen-knives/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1626,7 +1626,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 佳全教会于2006年3月在周子逊夫妇租住的家中开始主日敬拜，同年8月在北京望京一栋写字楼正式建立。崔进荣表示，过去20年间，教会曾多次更换聚会场地，也曾遭遇礼拜堂被封锁。周子逊此次被批捕后，她正通过律师了解丈夫的情况，并呼吁各地教会持续关注。
 
-> 原文出處：[北京佳全教会牧师被批捕　七同工取保候审](https://www.rfa.org/mandarin/shehui/2026/10/29/china-family-gathering-religion-jiaquan-church-zhou-zixun/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[北京佳全教会牧师被批捕　七同工取保候审](https://www.rfa.org/mandarin/shehui/2026/10/29/china-family-gathering-religion-jiaquan-church-zhou-zixun/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1672,7 +1672,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 当晚9时08分，中央广播电视总台相关人士回应称，已经注意到有关信息，并称“我们听其言更观其行”，希望西甲联盟、皇家马德里和姆巴佩从事件中吸取教训。
 
-> 原文出處：[姆巴佩称毛泽东独裁者  中国举国声讨](https://www.rfa.org/mandarin/shehui/2026/10/28/china-mbappe-mao-zedong-football-patriotism/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[姆巴佩称毛泽东独裁者  中国举国声讨](https://www.rfa.org/mandarin/shehui/2026/10/28/china-mbappe-mao-zedong-football-patriotism/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1706,7 +1706,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 官方通报称，王文灵私自携带、阅看有严重政治问题的书籍，利用职务便利，在公司改制、融资上市及入职金融机构等方面为他人谋利，非法收受巨额财物，涉嫌受贿犯罪。其涉嫌犯罪问题已移送检察机关依法审查起诉。另有聊天群内未经证实的消息称，王文灵涉嫌挪用社保资金一万亿元人民币。
 
-> 原文出處：[官称养老先靠自己 民众追问政府责任](https://www.rfa.org/mandarin/shehui/2026/10/21/china-elderly-care-ministry-of-human-resources-and-social-security-older-adults-social-security-funds/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[官称养老先靠自己 民众追问政府责任](https://www.rfa.org/mandarin/shehui/2026/10/21/china-elderly-care-ministry-of-human-resources-and-social-security-older-adults-social-security-funds/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1738,7 +1738,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 记者从多方了解到，五中全会前夕，北京各区街道办已派网格员到居民小区开展慰问和调查。朝阳区一位居委会工作人员说，他们从本周一起每晚值班，直至五中全会结束，主要任务是确保不发生恶性事件。
 
-> 原文出處：[五中全会前北京戒备 民兵守桥武警巡街](https://www.rfa.org/mandarin/shehui/2026/10/20/china-fifth-plenary-session-of-the-cpc-central-committee-dissidents-being-placed-under-surveillancemonitored-petitioners/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[五中全会前北京戒备 民兵守桥武警巡街](https://www.rfa.org/mandarin/shehui/2026/10/20/china-fifth-plenary-session-of-the-cpc-central-committee-dissidents-being-placed-under-surveillancemonitored-petitioners/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1770,7 +1770,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 目前，上述情况主要来自教会一方提供的投诉材料及相关人士陈述，尚未获得警方及写字楼管理方的回应。
 
-> 原文出處：[广州广福教会遭警方取缔 被迫搬离聚会场所](https://www.rfa.org/mandarin/shehui/2026/10/19/china-guangfu-church-ma-chao-suppression-of-a-church-christian-house-church/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[广州广福教会遭警方取缔 被迫搬离聚会场所](https://www.rfa.org/mandarin/shehui/2026/10/19/china-guangfu-church-ma-chao-suppression-of-a-church-christian-house-church/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1806,7 +1806,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 安田峰俊说，在中国现今的政治、学术气氛之下，恐龙研究领域，相对还是一个很能与世界知识界对接的正常领域。他真心希望能这样的现况能一直维持下来，否则“再政治化下去，哪一天真的出现’习氏中华伟大龙’这种名称，真的就太悲哀了。”
 
-> 原文出處：[周末读书 / 安田峰俊： “恐龙研究，是中国少数仍然’正常’的领域”](https://www.rfa.org/mandarin/wenhua/2026/11/15/dinosaur-china-yasudaminetoshi/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[周末读书 / 安田峰俊： “恐龙研究，是中国少数仍然’正常’的领域”](https://www.rfa.org/mandarin/wenhua/2026/11/15/dinosaur-china-yasudaminetoshi/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1846,7 +1846,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 而是，当“开玩笑”本身也需要越来越谨慎的时候，喜剧还能不能保持它最重要的东西——对现实的讽刺和冒犯？
 
-> 原文出處：[郭德纲改编红歌被查：相声“红线”越来越窄？](https://www.rfa.org/mandarin/wenhua/2026/08/21/guo-de-gang-red-song-investigation-comedy-red-lines/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[郭德纲改编红歌被查：相声“红线”越来越窄？](https://www.rfa.org/mandarin/wenhua/2026/08/21/guo-de-gang-red-song-investigation-comedy-red-lines/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1866,7 +1866,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 由于回响热烈，主办单位考虑未来将展览办到高雄甚至海外各地。
 
-> 原文出處：[台北“备份苹果”展  为历史留下记录](https://www.rfa.org/mandarin/guoji/yatai/gangtai/2026/06/29/hongkong-appledaily-exhibition-censorship-backup/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[台北“备份苹果”展  为历史留下记录](https://www.rfa.org/mandarin/guoji/yatai/gangtai/2026/06/29/hongkong-appledaily-exhibition-censorship-backup/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1898,7 +1898,7 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 被列入雪藏名单的纪录片包括《最后的棒棒》《垃圾围城》《差馆》《请为我投票》《我虽死去》《生门》《人间世》《乡村里的中国》等。其中，《上访》为赵亮历时12年拍摄，持续记录北京南站附近访民群体。这部时长逾五小时的作品，因触及信访机制与执法冲突，在中国大陆几乎难以公开呈现。
 
-> 原文出處：[雪藏清单流出 三十部纪录片限制传播](https://www.rfa.org/mandarin/wenhua/2026/04/06/china-independent-documentary-independent-producer-banned/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[雪藏清单流出 三十部纪录片限制传播](https://www.rfa.org/mandarin/wenhua/2026/04/06/china-independent-documentary-independent-producer-banned/)｜授權：歡迎重用 RFA 原創文字內容及公眾
 
 
 ---
@@ -1932,4 +1932,4 @@ X账号“李老师不是你老师”转述，深圳龙华区“玖道耕全牛�
 
 此次清明档表面上题材更加多样，但在内容排序与宣传重点上，仍体现出革命历史题材优先呈现的特点。学者陆军与业内人士周先生均指出，节假日档期不仅承担票房功能，也成为官方进行历史叙事与意识形态传播的重要渠道。
 
-> 原文出處：[中国清明档电影集中上映  官方强化叙事推介结构](https://www.rfa.org/mandarin/wenhua/2026/04/03/china-movie-mainstream-theme-ideology-revolution-qingming-festival/)｜授權：歡迎重用 RFA 原創文字內容 and the public
+> 原文出處：[中国清明档电影集中上映  官方强化叙事推介结构](https://www.rfa.org/mandarin/wenhua/2026/04/03/china-movie-mainstream-theme-ideology-revolution-qingming-festival/)｜授權：歡迎重用 RFA 原創文字內容及公眾
