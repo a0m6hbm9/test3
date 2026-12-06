@@ -4,8 +4,26 @@
 - 授權條款：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
 - 轉載條件：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 23:08 UTC
+- 最新文章時間：2026-12-06 00:56 UTC
 
+## US Army executes Fort Hood shooter Nidal Hasan
+
+US Army executes Fort Hood shooter Nidal Hasan
+
+2026-12-06 HKT 07:51
+
+![Fort Hood ahead of the execution by firing squad of former Major Nidal Hasan. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880458_2_L_20261206075148.jpg&q=75)
+
+Fort Hood ahead of the execution by firing squad of former Major Nidal Hasan. Photo: Reuters
+
+A firing squad executed Fort Hood gunman Nidal Hasan on Saturday for a deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years. The execution, the Army’s first by firing squad since World War Two, followed the former military psychiatrist’s failed last-minute appeal to the US Supreme Court and was carried out at the sprawling Texas base where he killed 13 people in the worst shooting ever at a US military facility. He was seated in an "execution chair," and the charges against him were read, the Army said. A hood was placed over his head before the order was given to fire. The firing squad consisted of 14 soldiers who volunteered for the duty — 4 firing live ammunition, 9 firing blanks and 1 officer in charge, according to the Army. Some 55 survivors and family members of the victims were in attendance, along with witnesses from two media organisations, Fox News and Reuters, the Army said. The event had taken on political overtones after US Defence Secretary Pete Hegseth initially sought to livestream the execution to the world. US President Donald Trump eventually vetoed the broadcast after a widespread public outcry but approved Hasan's death by firing squad, a plan advanced by Hegseth. Hasan, born in the US to Palestinian parents, expressed no remorse over the 2009 attack, when he shouted "Allahu Akbar" — which in Arabic means "God is greatest" — and opened fire on fellow soldiers. In addition to those killed, 31 were wounded. Military police shot Hasan during the attack, leaving him partially paralysed and confined to a wheelchair. According to court documents, Hasan had warned a co-worker after being informed of his planned deployment to Afghanistan: "They've got another thing coming if they think they are going to deploy me." Hegseth said in October it was a "no-brainer" that Hasan would die by firing squad, asserting that the former Army major was a “radical Islamist” and his death should mirror the time, place and manner of his attack. Critics of the firing squad execution, including some legal experts, say it risks making a martyr of Hasan. Hasan, who was convicted by a military court in 2013 and sentenced to death, represented himself during his trial and admitted at the outset that he was the killer. The judge did not allow the former Army major to pursue his planned defence that the killings were justified ⁠because he was defending the Taliban in Afghanistan from the US military. Hasan, 56, had staged a last-minute court effort to win a legal reprieve. But the Supreme Court on Friday denied his request to postpone his execution while he mounted a challenge to his conviction and sentence. A federal court judge, an appeals court and finally the Supreme Court rejected last-minute appeals on Saturday. Hundreds of soldiers were executed by firing squad during the US Civil War from 1861 to 1865, often for desertion, but it has been rare in modern US history. The military's last firing squad execution was in 1945. The last time it put a soldier to death was by hanging in 1961. The idea of using firing squads is making a comeback in both federal and state court systems, driven by high-profile botched lethal injections and difficulties obtaining lethal injection drugs. South Carolina executed three people by firing squad in 2025. (Reuters)
+
+Edited by Robert Kemp
+
+> 原文出處：[US Army executes Fort Hood shooter Nidal Hasan](https://news.rthk.hk/rthk/en/component/k2/1880458-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+
+
+---
 ## Man United notch up rare victory after player siege
 
 Man United notch up rare victory after player siege
@@ -865,19 +883,3 @@ Police Commissioner Joe Chow said the Hong Kong police force is seeking to stren
 Edited by Raymond Yeung
 
 > 原文出處：[Hong Kong police eye stronger Africa ties](https://news.rthk.hk/rthk/en/component/k2/1880212-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
-
-
----
-## Evening News on TV32 - Dec 3
-
-&lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Thursday, Dec 3, 2026&lt;/b&gt;&...
-
-Evening News on TV32 - Dec 3
-
-2026-12-03 HKT 20:33
-
-- Police make seven arrests over a $12 million watch robbery. - The Interpol general assembly comes to a close in Wan Chai. - The government vows to root out any abuse of staff leave following a scandal involving hawker control officers.
-
-Top stories for Thursday, Dec 3, 2026
-
-> 原文出處：[Evening News on TV32 - Dec 3](https://news.rthk.hk/rthk/en/component/k2/1880229-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public

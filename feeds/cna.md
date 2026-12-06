@@ -4,7 +4,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA） and the public
 - 轉載條件：中央社係台灣政府捐助成立嘅財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 07:42 UTC
+- 最新文章時間：2026-12-06 08:35 UTC
 
 ## 北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA
 
@@ -320,6 +320,162 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 
 ---
+## 吳德榮：7日前暖如春高溫逾32度　9日北部、東部有雨降溫 | 生活 | 中央社 CNA
+
+*2026-12-06*
+
+![遊客在中正紀念堂喝著清涼飲料。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F2000x1333_wmky_72344763346177_202612050025000000.jpg&q=75)
+
+（中央社記者 張雄風 台北6日電）氣象專家吳德榮表示，今明兩天各地暖陽如春，高溫上看攝氏32度以上；8日起鋒面掠過，北海岸、北部山區偶有短暫雨，9日至13日轉濕涼，北部、東半部有雨降溫。
+
+中央大學大氣科學系兼任副教授吳德榮今天在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲模式模擬顯示，今、明兩天受高壓迴流影響，持續晴朗穩定，各地白天「暖陽如春」，高溫升至32度以上，日夜溫差大；西半部晨間有局部霧，東側水氣微增，東半部偶有零星飄雨。
+
+吳德榮表示，最新歐洲模式模擬顯示，8日微弱鋒面掠過、影響輕微，北台灣雲量略增，氣溫微降，基隆北海岸、北部山區偶有局部短暫降雨，其他各地仍多雲時晴、天氣偏暖。
+
+吳德榮指出，9至13日鋒面及東北風挾「弱冷空氣」南下，北部及東半部轉有雨、氣溫逐日漸降，10日至12日北台灣明顯轉涼，但僅符合東北季風強度。（編輯：張銘坤）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[吳德榮：7日前暖如春高溫逾32度　9日北部、東部有雨降溫 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612060012.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 印度動物園老虎脫逃　出動無人機、活羊誘捕 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社新德里6日綜合外電報導）印度最南端的坦米爾那都邦（Tamil Nadu）有老虎從動物園籠舍脫逃，官員和當地媒體表示，當局已出動武裝突擊隊、熱顯像無人機，甚至以活山羊作為誘餌，試圖尋獲老虎。
+
+法新社報導，坦米爾那都邦森林部長蘭吉特庫馬（RV Ranjithkumar）表示，萬達魯爾動物園（Arignar Anna Zoological Park，又稱Vandalur Zoo）昨天發現一隻名為T37的老虎已不在籠舍內，當局「目前正全力搜尋這隻失蹤老虎的下落」。
+
+當地媒體報導，搜尋人員已在多處放置活山羊作為誘餌，並在部分區域灑血，試圖引誘老虎現身。
+
+印度新聞信託社（Press Trust of India）報導，T37據報曾在坦米爾那都邦尼爾吉里（Nilgiri）地區兩起不同事件中咬死兩人，搜尋人員歷經1個月行動，於9月將牠捕獲。
+
+此後，這隻老虎一直受到圈養。印度野生動物官員認定，牠的一顆犬齒受損，影響獵捕野生獵物的能力，因此不適合野放。
+
+「新印度快報」（The New Indian Express）報導，突擊隊與狙擊手也已加入搜尋行動，動員人數超過200人。
+
+官員研判，這隻老虎可能仍在動物園內，因為牠的腿部受傷腫脹，可能難以翻越園區高牆與帶刺鐵絲圍籬。
+
+坦米爾那都邦首席野生動物保育官拉吉庫馬（Rajkumar）告訴媒體：「無人機、麻醉槍及獸醫團隊均已就位。」
+
+印度共有3682隻老虎，約占全球總數的70%。但隨著老虎數量增加，加上棲地流失及都市擴張，人虎衝突也日益頻繁。（編譯： 蔡佳敏 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[印度動物園老虎脫逃　出動無人機、活羊誘捕 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060011.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 伊朗革命衛隊：5艘油輪闖荷莫茲海峽禁區　遭爆炸攻擊起火 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社德黑蘭5日綜合外電報導）伊朗革命衛隊（Revolutionary Guards）今天表示，5艘油輪據稱在試圖經由德黑蘭視為禁區的航線、通過荷莫茲海峽運輸原油時，遭爆炸攻擊並起火。
+
+法新社報導，伊朗經常針對荷莫茲海峽（Strait of Hormuz）及周邊海域的船隻發動攻擊，試圖封鎖商業航運。與此同時，美軍則持續對伊朗港口實施報復性海上封鎖。
+
+伊朗革命衛隊海軍在國營電視台播出的聲明中表示：「5艘違規油輪因涉及多項違規行為，包括非法運輸原油、使用未經授權的航線，以及將貨物轉運至大型船舶，遭到爆炸攻擊並陷入猛烈火勢。」
+
+這支伊朗軍方的意識形態部隊表示，這些油輪關閉定位系統，並取道荷莫茲海峽南部航線，在「該水道東段向超級油輪進行船對船貨物轉運時」遭到攻擊。
+
+這項聲明發布前，海事安全機構表示，今天稍早一艘油輪在阿拉伯聯合大公國外海遇襲起火，另有兩艘船隻前一天在同一海域遭到攻擊。
+
+英國海事貿易行動辦公室（UKMTO）表示，阿曼灣今天凌晨有一艘船遭「不明投射物」擊中並引發大火，目前火勢已經撲滅。
+
+該機構指出：「所有船員均安全，且已確認全員下落，目前尚未接獲環境受影響的通報。」
+
+根據海事安全公司Vanguard，這艘懸掛印度國旗的船隻當時停泊在阿聯城市富查伊哈（Fujairah）以東約33公里處。
+
+自中東戰爭爆發以來，富查伊哈因其港口能夠繞開荷姆茲海峽而日益具備戰略重要性。（編譯： 陳昱婷 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[伊朗革命衛隊：5艘油輪闖荷莫茲海峽禁區　遭爆炸攻擊起火 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060010.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 法總統參選人雷朋倡「法義西」右翼聯盟　調整援烏方式 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+（中央社記者 黃雅詩 羅馬5日專電）近期聲勢高漲的法國極右派領袖雷朋（Marine Le Pen）接受義媒專訪，倡議建立「羅馬、巴黎、馬德里」的歐洲右翼新軸線，取代歐洲以「巴黎、柏林」為軸心的傳統，她也呼籲調整援助烏克蘭的方式，「法國已無財政能力再向烏克蘭提供資金援助」。
+
+法國國民聯盟（RN）領袖雷朋目前是明年法國總統大選中極具聲勢的參選人，她應邀至羅馬出席義大利總理梅洛尼（Giorgia Meloni）所屬政黨「義大利兄弟黨」（Fratelli d'Italia）的年度集會「Atreju」，表定6日登台演說。雷朋訪義前夕先接受義大利晚郵報（Corriere della Sera）專訪，暢談歐洲右翼政黨合作藍圖。
+
+雷朋強調，有別於許多人的認知，她和義大利總理梅洛尼的關係「一點也不疏遠」，她非常肯定梅洛尼的務實政策，且她以「法國復興」為競選口號，而她衷心認為，文藝復興搖籃義大利正是喚起歐洲復興的最佳地點，她也盛讚聯盟黨（LEGA）領袖、義大利副總理薩爾維尼（Matteo Salvini）是偉大政治家，是她的長期盟友。
+
+對於梅洛尼主張繼續支持烏克蘭，與雷朋立場是否相左，雷朋直言「法國已無力向烏克蘭提供財政援助，因為法國已國庫空虛，如果說還有餘力，那就是撒謊。」但她認為法國可用其他方式幫助烏克蘭抵抗俄羅斯侵略，例如提供裝備、訓練士兵與展開外交活動，「這也是我向烏克蘭駐法大使說的話」。
+
+雷朋認為她和梅洛尼面對烏克蘭問題「有相同願景」，述說相同的愛國主義語言，在尊重邊界和國際法方面毫不妥協，但這場戰爭已造成超過200萬人死傷，因此她強烈主張召開一次重要的和平會議。
+
+法、義、波蘭2027年都將舉行大選，西班牙日前也剛舉行大選，雷朋對西班牙將組成右翼聯合政府表達恭賀，她認為近期歐洲5個最大國家當中有4國改選，屆時各國右派愛國力量可用「聯盟」形式執政，並對歐盟議程產生重大影響，「巴黎-羅馬-馬德里」聯盟很快就能形成，並發揮強大力量，在捷克、奧地利等其他歐洲國家產生骨牌效應。
+
+雷朋重申，若她當選法國總統，31歲的國民聯盟黨魁巴德拉（Jordan Bardella）將成為她的總理。（編輯：韋樞）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[法總統參選人雷朋倡「法義西」右翼聯盟　調整援烏方式 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060009.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
 ## 早安世界》川普出席台積電擴廠典禮　魏哲家承諾在美打造最先進生態系 | 生活 | 中央社 CNA
 
 *2026-12-06*
@@ -368,47 +524,11 @@ FactLink數位素養實驗室調查主任馬麗昕指出，slopaganda（AI垃圾
 
 
 ---
-## 法總統參選人雷朋倡「法義西」右翼聯盟  調整援烏方式 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-（中央社記者 黃雅詩 羅馬5日專電）近期聲勢高漲的法國極右派領袖雷朋（Marine Le Pen）接受義媒專訪，倡議建立「羅馬、巴黎、馬德里」的歐洲右翼新軸線，取代歐洲以「巴黎、柏林」為軸心的傳統，她也呼籲調整援助烏克蘭的方式，「法國已無財政能力再向烏克蘭提供資金援助」。
-
-法國國民聯盟（RN）領袖雷朋目前是明年法國總統大選中極具聲勢的參選人，她應邀至羅馬出席義大利總理梅洛尼（Giorgia Meloni）所屬政黨「義大利兄弟黨」（Fratelli d'Italia）的年度集會「Atreju」，表定6日登台演說。雷朋訪義前夕先接受義大利晚郵報（Corriere della Sera）專訪，暢談歐洲右翼政黨合作藍圖。
-
-雷朋強調，有別於許多人的認知，她和義大利總理梅洛尼的關係「一點也不疏遠」，她非常肯定梅洛尼的務實政策，且她以「法國復興」為競選口號，而她衷心認為，文藝復興搖籃義大利正是喚起歐洲復興的最佳地點，她也盛讚聯盟黨（LEGA）領袖、義大利副總理薩爾維尼（Matteo Salvini）是偉大政治家，是她的長期盟友。
-
-對於梅洛尼主張繼續支持烏克蘭，與雷朋立場是否相左，雷朋直言「法國已無力向烏克蘭提供財政援助，因為法國已國庫空虛，如果說還有餘力，那就是撒謊。」但她認為法國可用其他方式幫助烏克蘭抵抗俄羅斯侵略，例如提供裝備、訓練士兵與展開外交活動，「這也是我向烏克蘭駐法大使說的話」。
-
-雷朋認為她和梅洛尼面對烏克蘭問題「有相同願景」，述說相同的愛國主義語言，在尊重邊界和國際法方面毫不妥協，但這場戰爭已造成超過200萬人死傷，因此她強烈主張召開一次重要的和平會議。
-
-法、義、波蘭2027年都將舉行大選，西班牙日前也剛舉行大選，雷朋對西班牙將組成右翼聯合政府表達恭賀，她認為近期歐洲5個最大國家當中有4國改選，屆時各國右派愛國力量可用「聯盟」形式執政，並對歐盟議程產生重大影響，「巴黎-羅馬-馬德里」聯盟很快就能形成，並發揮強大力量，在捷克、奧地利等其他歐洲國家產生骨牌效應。
-
-雷朋重申，若她當選法國總統，31歲的國民聯盟黨魁巴德拉（Jordan Bardella）將成為她的總理。（編輯：韋樞）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[法總統參選人雷朋倡「法義西」右翼聯盟  調整援烏方式 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060009.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
 ## 瓦爾茲將重返白宮任新聞秘書　駐聯合國期間挺台國際參與 | 國際 | 中央社 CNA
 
 *2026-12-06*
+
+![美國駐聯合國大使瓦爾茲（前）將於明年1月轉任白宮新聞秘書。（圖取自facebook.com/MichaelWaltzForCongress）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1080x720_wmkn_301856750656_0.jpg&q=75)
 
 （中央社記者 侯姿瑩 華盛頓5日專電）美國總統川普宣布，美國駐聯合國大使瓦爾茲將於明年1月轉任白宮新聞秘書；面對將由民主黨掌控的國會新局面，川普急需一位能強勢為政府辯護的代言人，曾任國安顧問的瓦爾茲從紐約重返華府，顯示他已回歸川普核心圈。
 
@@ -541,132 +661,6 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[密碼安全受威脅　Anthropic、OpenAI加速升級防護 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612060006.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-![美國男子哈山2009年在胡德堡槍擊案造成13人死亡，遭處死刑。（貝爾郡警長辦公室 via 路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F960x639_wmkn_34097356790_0.jpg&q=75)
-
-（中央社德州胡德堡5日綜合外電報導）前美國陸軍少校哈山今天在德州胡德堡（Fort Hood）遭行刑隊槍決。他曾是美軍精神科醫師，2009年為報復美國主導的伊拉克與阿富汗戰爭，在這座軍事基地開槍殺害13人，成為美國軍事基地史上最嚴重槍擊事件。
-
-美聯社報導，這是美軍自1961年以來首次執行死刑，也是第二次世界大戰以來唯一一次由行刑隊處決。現場約70人見證，包括罹難者親屬以及這起攻擊中約30名傷者的部分人士。槍決過程的細節並未對外公開。
-
-美國總統川普（Donald Trump）10月批准處決哈山（Nidal Malik Hasan）。戰爭部長赫格塞斯（Pete Hegseth）起初表示將進行網路直播，引發強烈反彈，川普隨後否決直播，但批准赫格塞斯提出以行刑隊槍決哈山的計畫。
-
-哈山的律師在他生前最後幾個小時接連提出上訴，其中一項遭美國最高法院駁回，當時距離預定行刑時間僅約10分鐘。
-
-2009年11月5日，曾任陸軍精神科醫師的哈山走進一棟建築，當時一群未攜帶武器的軍人正在裡面等候接受派駐前的醫療評估。他高喊阿拉伯語「Allahu akbar！」，意即「真主至大！」，隨即開槍。一名憲兵後來開槍擊中他，導致他癱瘓。
-
-哈山耗費數週策劃胡德堡槍擊案，包括買手槍及請教如何快速精準更換彈匣。目擊者作證表示，哈山換彈匣速度極快，讓人幾乎無法阻止這場屠殺。
-
-調查人員表示，他備有400發子彈；他們在醫療大樓內尋獲146枚彈殼，另在屋外發現數十枚。哈山曾在屋外朝逃跑軍人的背部開槍。
-
-哈山在審判中自我辯護，承認自己就是槍手，並形容自己在美國發動的「反伊斯蘭戰爭」中轉投敵方陣營。他說，他想阻止部隊派駐阿富汗，因為他們會在當地殺害他的穆斯林同胞。他表示，希望在這場他所稱的「非法戰爭」中保護塔利班（Taliban）戰士。
-
-哈山2013年8月被判有罪並處以死刑。他告訴法庭，即使伏法，他「仍會是殉道者」。（編譯： 徐崇哲 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060005.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-![美國總統川普4日在雷根總統圖書館發表演說。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x799_wmkn_102122436756_0.jpg&q=75)
-
-（中央社加州錫米谷5日綜合外電報導）美國總統川普昨天在雷根總統圖書館（Ronald Reagan Presidential Library）發表演說時重申，除非在美國設廠，否則他將課徵最高達300%的關稅。
-
-川普（Donald Trump）在加州錫米谷（Simi Valley）雷根總統圖書館舉行的雷根國防論壇（Reagan National Defense Forum）上表示，「全世界都用關稅欺負我們」。他並點名韓國、中國、日本、墨西哥及加拿大。
-
-韓國「朝鮮日報」英文版報導，川普指出：「如果你想在美國銷售產品，卻不雇用美國勞工、不透過美國企業，也不在這裡設廠，就會依產業別面臨100%、200%或300%的關稅。」
-
-儘管韓美自由貿易協定（FTA）已取消韓國與美國間大多數關稅，這番談話仍重申川普政府的關稅政策立場。
-
-川普也表示，他將以關稅作為安全與外交談判的工具。他說：「與外國政府就戰爭與和平等非貿易議題談判時，光是揚言加徵關稅，就能發揮決定性作用。」（編譯： 徐崇哲 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060004.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-![英國對外情報機構「軍情六處」（MI6）首長梅特維利。（Kirsty Wigglesworth/Pool via 路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1080x720_wmkn_743227368838_0.jpg&q=75)
-
-（中央社杜哈5日綜合外電報導）英國對外情報機構「軍情六處」（MI6）首長梅特維利呼籲西方與中國建立危機熱線，因應人工智慧（AI）快速發展帶來的威脅。她也評估俄羅斯對烏克蘭的戰爭將持續下去，但不會擴大為更廣泛的衝突。
-
-路透社報導，梅特維利（Blaise Metreweli）今天在卡達杜哈論壇（Doha Forum）發表演說時表示：「危險確實存在。」她呼籲各國政府與企業「做好準備，迎接即將到來的劇變」。
-
-梅特維利談及俄烏戰爭及涉及伊朗的戰事時表示，過去一年來，「威脅更加嚴峻」。「這些威脅更複雜、彼此牽連更深，也更加致命，而且還在不斷增加。」
-
-她警告：「再加上日益普及、自主性愈來愈高，且在這個緊張時期訓練出來的工具，我們可能面臨前所未有的危險。軍情六處正追蹤新興、恐將造成災難的風險，包括AI可能加速生化或自主武器的取得或研發，以及對國家關鍵基礎設施和支撐經濟運作的密碼系統發動攻擊。」
-
-梅特維利也呼籲與中國溝通，討論如何管理風險。她說：「中國政府的意見具有價值。我們可以，也必須彼此對話，討論如何因應。我們不必事事取得共識，但可以同意建立危機熱線、通報事件、進行測試與評估，並確立一項共同的基本認知：掌握控制權的必須始終是人類，而非演算法。」
-
-此外，她向美國到中國的全球AI開發業者提出3項要求：開放模型接受獨立測試、優先支援防範AI威脅以及「確保由人類把關決策」。
-
-梅特維利也表示，她評估俄羅斯對烏克蘭的戰爭將持續下去，但不會擴大為更廣泛的衝突。
-
-她說：「最可能的情境仍是代價極為慘重、曠日廢時的消耗戰。」「我聽到各方擔憂，認為我們正無可避免地走向重大衝突。事實並非如此。」
-
-她指出，俄羅斯目前傷亡人數已超過160萬，其中逾60萬喪生，卻在今年僅攻占烏克蘭0.3%的領土。彭博昨天報導，西方評估顯示，11月有7萬名俄軍陣亡或重傷。
-
-梅特維利表示，歐洲應準備因應俄羅斯「未來越來越多的認知作戰」，例如一份聲稱是英國首相柏南（Andy Burnham）與法國總統馬克宏（Emmanuel Macron）通話內容的偽造逐字稿，本週就在克里姆林宮推波助瀾下廣為流傳。（編譯： 徐崇哲 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060003.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -930,6 +924,132 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 
 
 ---
+## 胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+![美國男子哈山2009年在胡德堡槍擊案造成13人死亡，遭處死刑。（貝爾郡警長辦公室 via 路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F960x639_wmkn_34097356790_0.jpg&q=75)
+
+（中央社德州胡德堡5日綜合外電報導）前美國陸軍少校哈山今天在德州胡德堡（Fort Hood）遭行刑隊槍決。他曾是美軍精神科醫師，2009年為報復美國主導的伊拉克與阿富汗戰爭，在這座軍事基地開槍殺害13人，成為美國軍事基地史上最嚴重槍擊事件。
+
+美聯社報導，這是美軍自1961年以來首次執行死刑，也是第二次世界大戰以來唯一一次由行刑隊處決。現場約70人見證，包括罹難者親屬以及這起攻擊中約30名傷者的部分人士。槍決過程的細節並未對外公開。
+
+美國總統川普（Donald Trump）10月批准處決哈山（Nidal Malik Hasan）。戰爭部長赫格塞斯（Pete Hegseth）起初表示將進行網路直播，引發強烈反彈，川普隨後否決直播，但批准赫格塞斯提出以行刑隊槍決哈山的計畫。
+
+哈山的律師在他生前最後幾個小時接連提出上訴，其中一項遭美國最高法院駁回，當時距離預定行刑時間僅約10分鐘。
+
+2009年11月5日，曾任陸軍精神科醫師的哈山走進一棟建築，當時一群未攜帶武器的軍人正在裡面等候接受派駐前的醫療評估。他高喊阿拉伯語「Allahu akbar！」，意即「真主至大！」，隨即開槍。一名憲兵後來開槍擊中他，導致他癱瘓。
+
+哈山耗費數週策劃胡德堡槍擊案，包括買手槍及請教如何快速精準更換彈匣。目擊者作證表示，哈山換彈匣速度極快，讓人幾乎無法阻止這場屠殺。
+
+調查人員表示，他備有400發子彈；他們在醫療大樓內尋獲146枚彈殼，另在屋外發現數十枚。哈山曾在屋外朝逃跑軍人的背部開槍。
+
+哈山在審判中自我辯護，承認自己就是槍手，並形容自己在美國發動的「反伊斯蘭戰爭」中轉投敵方陣營。他說，他想阻止部隊派駐阿富汗，因為他們會在當地殺害他的穆斯林同胞。他表示，希望在這場他所稱的「非法戰爭」中保護塔利班（Taliban）戰士。
+
+哈山2013年8月被判有罪並處以死刑。他告訴法庭，即使伏法，他「仍會是殉道者」。（編譯： 徐崇哲 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060005.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+![美國總統川普4日在雷根總統圖書館發表演說。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1200x799_wmkn_102122436756_0.jpg&q=75)
+
+（中央社加州錫米谷5日綜合外電報導）美國總統川普昨天在雷根總統圖書館（Ronald Reagan Presidential Library）發表演說時重申，除非在美國設廠，否則他將課徵最高達300%的關稅。
+
+川普（Donald Trump）在加州錫米谷（Simi Valley）雷根總統圖書館舉行的雷根國防論壇（Reagan National Defense Forum）上表示，「全世界都用關稅欺負我們」。他並點名韓國、中國、日本、墨西哥及加拿大。
+
+韓國「朝鮮日報」英文版報導，川普指出：「如果你想在美國銷售產品，卻不雇用美國勞工、不透過美國企業，也不在這裡設廠，就會依產業別面臨100%、200%或300%的關稅。」
+
+儘管韓美自由貿易協定（FTA）已取消韓國與美國間大多數關稅，這番談話仍重申川普政府的關稅政策立場。
+
+川普也表示，他將以關稅作為安全與外交談判的工具。他說：「與外國政府就戰爭與和平等非貿易議題談判時，光是揚言加徵關稅，就能發揮決定性作用。」（編譯： 徐崇哲 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060004.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
+## 英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線 | 國際 | 中央社 CNA
+
+*2026-12-06*
+
+![英國對外情報機構「軍情六處」（MI6）首長梅特維利。（Kirsty Wigglesworth/Pool via 路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261206%2F1080x720_wmkn_743227368838_0.jpg&q=75)
+
+（中央社杜哈5日綜合外電報導）英國對外情報機構「軍情六處」（MI6）首長梅特維利呼籲西方與中國建立危機熱線，因應人工智慧（AI）快速發展帶來的威脅。她也評估俄羅斯對烏克蘭的戰爭將持續下去，但不會擴大為更廣泛的衝突。
+
+路透社報導，梅特維利（Blaise Metreweli）今天在卡達杜哈論壇（Doha Forum）發表演說時表示：「危險確實存在。」她呼籲各國政府與企業「做好準備，迎接即將到來的劇變」。
+
+梅特維利談及俄烏戰爭及涉及伊朗的戰事時表示，過去一年來，「威脅更加嚴峻」。「這些威脅更複雜、彼此牽連更深，也更加致命，而且還在不斷增加。」
+
+她警告：「再加上日益普及、自主性愈來愈高，且在這個緊張時期訓練出來的工具，我們可能面臨前所未有的危險。軍情六處正追蹤新興、恐將造成災難的風險，包括AI可能加速生化或自主武器的取得或研發，以及對國家關鍵基礎設施和支撐經濟運作的密碼系統發動攻擊。」
+
+梅特維利也呼籲與中國溝通，討論如何管理風險。她說：「中國政府的意見具有價值。我們可以，也必須彼此對話，討論如何因應。我們不必事事取得共識，但可以同意建立危機熱線、通報事件、進行測試與評估，並確立一項共同的基本認知：掌握控制權的必須始終是人類，而非演算法。」
+
+此外，她向美國到中國的全球AI開發業者提出3項要求：開放模型接受獨立測試、優先支援防範AI威脅以及「確保由人類把關決策」。
+
+梅特維利也表示，她評估俄羅斯對烏克蘭的戰爭將持續下去，但不會擴大為更廣泛的衝突。
+
+她說：「最可能的情境仍是代價極為慘重、曠日廢時的消耗戰。」「我聽到各方擔憂，認為我們正無可避免地走向重大衝突。事實並非如此。」
+
+她指出，俄羅斯目前傷亡人數已超過160萬，其中逾60萬喪生，卻在今年僅攻占烏克蘭0.3%的領土。彭博昨天報導，西方評估顯示，11月有7萬名俄軍陣亡或重傷。
+
+梅特維利表示，歐洲應準備因應俄羅斯「未來越來越多的認知作戰」，例如一份聲稱是英國首相柏南（Andy Burnham）與法國總統馬克宏（Emmanuel Macron）通話內容的偽造逐字稿，本週就在克里姆林宮推波助瀾下廣為流傳。（編譯： 徐崇哲 ）1151206
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060003.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
+
+
+---
 ## CBS：輝達核心夥伴偉仕佳杰有中國政府持股、與解放軍有關連 | 國際 | 中央社 CNA
 
 *2026-12-05*
@@ -1007,110 +1127,6 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[胡德堡13死槍擊案經過17年　美軍準備槍決凶手 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050225.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 日圓貶值觀光兩樣情　台灣客開心購物、淺草商家嘆日本人減少 | 國際 | 中央社 CNA
-
-*2026-12-05*
-
-![東京淺草是深受外國觀光客喜愛的旅遊景點，從雷門、仲見世商店街到淺草寺，充滿日本傳統文化與庶民風情，不少遊客特地穿上和服，在街頭漫步、拍照留念。隨著日圓貶值，赴日旅遊及購物的吸引力也進一步提升。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000153.jpg&q=70)
-
-（中央社記者 戴雅真 東京5日專電）日圓近期持續走弱，讓不少台灣民眾更有意願赴日旅遊。不過，外國遊客享受匯率帶來的購物樂趣，日本民眾卻苦於物價上漲，連在國內旅遊都得精打細算。東京淺草商家受訪表示，近來日本遊客明顯減少，所幸台灣觀光客愈來愈多，「真的幫了我們很大的忙」。
-
-東京淺草雷門前，不少外國觀光客穿著和服拍照留念。來自台灣的張小姐已經是第3次體驗穿和服，她笑說，每次來日本都一定要穿和服，拍些漂亮的照片回去。日圓貶值也讓她買起東西更不手軟，除了自己喜歡的商品，也願意多帶一些伴手禮回去送給家人。
-
-張小姐表示，現在的匯率讓她更想經常來日本玩。這趟旅程花最多錢的地方是UNIQLO，因為台灣的UNIQLO並不算便宜，在日本購買，換算下來還是有明顯價差。
-
-不過，經常赴日旅遊的她也發現，日本的東西其實愈來愈貴。以前總覺得在日本買UNIQLO很便宜，現在卻不完全是這麼回事，「要不是匯率好，其實換算起來跟台灣差不多貴」。
-
-![來自台灣的張小姐（中）已經是第3次體驗穿和服，她笑說，每次來日本都一定要穿和服，拍些漂亮的照片回去。日圓貶值也讓她買起東西更不手軟，除了自己喜歡的商品，也願意多帶一些伴手禮回去送給家人。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000154.jpg&q=75)
-
-對東京淺草仲見世商店街人形燒店三鳩堂店主齋木隆而言，日圓貶值帶來的感受又不太一樣。
-
-齋木隆接受中央社訪問表示，最近有很多台灣觀光客來到淺草，每次看到台灣遊客都很開心，也很感謝他們前來消費。
-
-他說，日本現在正苦於物價上漲，但從外國人的角度來看，因為日圓貶值，來日本好像買什麼都很便宜。然而，對生活在日本的人來說，收入並沒有因此增加，飯店住宿費甚至漲到原來的兩倍，吃東西也變貴了，願意到淺草遊玩的日本人愈來愈少。
-
-「不過，台灣觀光客不斷增加，真的幫了我們很大的忙。」齋木隆說，外國人因為日圓貶值而增加赴日旅遊的意願，但日本人的生活水準並沒有因此提高，現在日本的處境其實相當辛苦。
-
-被問到是否期待首相高市早苗改善經濟情況，他語帶保留地說：「寄望於她，又會怎麼樣呢？如果能有所改變就好了。」
-
-![東京淺草仲見世商店街人形燒店三鳩堂店主齋木隆表示，最近有很多台灣觀光客來到淺草，每次看到台灣遊客都很開心，也很感謝他們前來消費。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000155.jpg&q=75)
-
-根據日本政府觀光局（JNTO）統計，今年10月訪日外國旅客達391萬2500人次，較去年同期增加0.4%，創下單月歷史新高。儘管受到中國政府持續呼籲民眾避免赴日旅遊影響，中國旅客人數大減47%，但紅葉季節、韓國等亞洲國家的連假旅遊需求，加上日圓貶值，仍帶動整體訪日旅客人數創新高。
-
-相較於外國遊客赴日旅遊熱度不減，日本民眾在國內旅遊的意願卻有所下降。
-
-日本大型旅行社JTB於3日公布年末年初旅遊趨勢預測，今年12月20日至明年1月5日，預計有3808萬人次在日本國內旅遊，較去年同期減少2%，但每人平均旅費卻增加2.3%，達4萬5000日圓，創下2000年以來新高。
-
-JTB的問卷調查顯示，不打算在年末年初出遊的民眾中，有27.6%是因為旅遊費用太高。JTB分析，物價上漲讓日本民眾更傾向節省開支，但住宿費等費用攀升，即使出遊的人變少，每個人花的錢卻更多。
-
-海外旅遊方面，預計出國旅遊的日本民眾將增加2.5%，達81萬人，其中韓國及台灣是最受歡迎的旅遊目的地。不過，每人平均旅費也比去年增加10.2%，達35萬5000日圓，同樣創下2000年以來新高。
-
-![東京淺草仲見世商店街連接雷門與淺草寺，沿途販售日式傳統點心、伴手禮及各式特色小物，是外國觀光客造訪東京時喜愛的購物景點。日圓貶值讓海外遊客消費更為划算，也為當地商家帶來商機。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000156.jpg&q=75)
-
-除了日本物價上漲，今年11月上路的退稅新制，也讓原本開心購物的台灣旅客多了一層顧慮。
-
-張小姐表示，來日本之前就已經做過功課，知道購物退稅需要掃描QR Code、上網填寫資料等，但直到準備返台前，還是有些擔心，不知道實際操作起來會不會遇到困難。相較之下，她還是覺得以前直接在店家辦理免稅比較方便。
-
-至於退稅新制會不會影響以後來日本購物的意願，她笑說：「如果我這次失敗的話，就會影響；如果成功，就不會影響。」
-
-對台灣遊客來說，日圓貶值仍是說走就走、來日本旅遊的一大誘因，但隨著日本物價逐漸上漲，過去那種「來日本買什麼都便宜」的感受也正在改變。而對淺草商家來說，在日本民眾愈來愈捨不得花錢的情況下，這些遠道而來的海外遊客，也成為愈來愈重要的客源。（編輯：陳承功）1151205
-
-![東京羽田機場內懸掛退稅指引看板，提醒外國旅客辦理相關手續。日本今年11月起實施退稅新制，外國旅客購物時須先支付含稅價格，離境時經海關確認商品後才能辦理退稅，旅客也須預留更多時間完成相關程序。中央社記者戴雅真東京攝 115年12月5日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x900_wmky_0_C20261205000157.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[日圓貶值觀光兩樣情　台灣客開心購物、淺草商家嘆日本人減少 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050222.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 比特幣續跌　重挫13.8%至4萬1399美元 | 國際 | 中央社 CNA
-
-*2026-12-05*
-
-![比特幣價格於美東時間5日上午8時5分重挫約13.8%，報4萬1399.77美元。（圖取自Pixabay圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1280x898_wmkn_797714112485_0.jpg&q=75)
-
-（中央社紐約5日綜合外電報導）全球市值最大的加密貨幣比特幣（Bitcoin）於美東時間今天上午8時5分重挫約13.8%，報4萬1399.77美元。這顯示比特幣昨天跌破5萬美元關卡後，仍持續下挫。
-
-受市場擔憂人工智慧（AI）技術進步可能威脅加密貨幣所依賴的加密技術影響，比特幣近日遭劇烈拋售。
-
-美國國家標準暨技術研究院（NIST）近日發布聲明，呼籲各機構加速向「後量子密碼技術」（Post Quantum Cryptography, PQC）轉型，包括OpenAI、Anthropic、微軟（Microsoft）及谷歌（Google）等多家大型科技公司亦罕見地聯合示警，敦促各組織採用PQC，這是一種專門設計來抵禦先進量子電腦攻擊的加密標準。
-
-比特幣去年10月創下超過12萬6000美元的歷史新高價後，即一路走跌。（編譯： 洪培英 ）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[比特幣續跌　重挫13.8%至4萬1399美元 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612050218.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
 
 
 ---
@@ -2037,39 +2053,3 @@ MaiCoin表示，將持續關注後量子密碼技術的發展，並評估其對�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[盤中零股新制7日上路　提前上午8時30分委託、9時開盤 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050029.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
-
-
----
-## 科技股領跌美股　比特幣續挫10% | 證券 | 中央社 CNA
-
-*2026-12-05*
-
-（中央社紐約4日綜合外電報導）科技股歷經數週震盪交易後，不確定性進一步升高，今天帶領美股下挫。此外，由於市場憂心人工智慧（AI）威脅加密貨幣賴以運作的加密技術，比特幣（Bitcoin）今天續挫10%。
-
-全球最熱門的加密貨幣比特幣前一個交易日已下跌12%，在當局敦促企業緊急更新資安規範後，今天紐約市場最新報價下挫9.83%報48383.76美元，盤中一度跌至48234美元。
-
-道瓊工業指數終場下跌396.08點，或0.77%，收在50760.79點。
-
-標準普爾500指數下跌108.91點，或1.47%，收在7297.07點。
-
-以科技股為主的那斯達克指數下跌586.24點，或2.37%，收在24186.78點。
-
-費城半導體指數下跌639.810點，或6.40%，收在9362.484點。（編譯： 徐睿承 ）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[科技股領跌美股　比特幣續挫10% | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050011.aspx)｜授權：版權屬中央通訊社（中央社 CNA） and the public
