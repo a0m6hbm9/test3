@@ -4,8 +4,26 @@
 - 授權條款：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
 - 轉載條件：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 00:56 UTC
+- 最新文章時間：2026-12-06 01:04 UTC
 
+## Central Kowloon bypass opens to traffic
+
+Central Kowloon bypass opens to traffic
+
+2026-12-06 HKT 08:57
+
+![The new Kowloon Bay section completes the bypass and Route 6. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880461_1_L_20261206085721.jpg&q=75)
+
+The new Kowloon Bay section completes the bypass and Route 6. File photo: RTHK
+
+The final section of the Central Kowloon bypass opened to traffic at 7 o'clock this morning. The Kowloon Bay section completes the bypass and Route 6, which connects Yau Ma Tei with Tseung Kwan O. It also links up the West Kowloon High-Speed ​​Rail Station, Kai Tak, and Kowloon East. The toll is a flat HK$8 for all vehicles. From Sunday, three franchised bus routes will operate along Route 6. The government has said at least 20 bus services will use at least part of the route by the end of the year.
+
+Edited by Robert Kemp
+
+> 原文出處：[Central Kowloon bypass opens to traffic](https://news.rthk.hk/rthk/en/component/k2/1880461-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+
+
+---
 ## US Army executes Fort Hood shooter Nidal Hasan
 
 US Army executes Fort Hood shooter Nidal Hasan
@@ -865,21 +883,3 @@ The Interpol General Assembly concluded on Thursday as delegates adopted a serie
 Edited by Raymond Yeung
 
 > 原文出處：[Interpol adopts measures to tackle evolving threats](https://news.rthk.hk/rthk/en/component/k2/1880224-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
-
-
----
-## Hong Kong police eye stronger Africa ties
-
-Hong Kong police eye stronger Africa ties
-
-2026-12-03 HKT 20:44
-
-![Joe Chow says some bilateral meetings ended up with mutual agreements to maintain exchange. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880212_1_L_20261203191725.jpg&q=75)
-
-Joe Chow says some bilateral meetings ended up with mutual agreements to maintain exchange. Photo: RTHK
-
-Police Commissioner Joe Chow said the Hong Kong police force is seeking to strengthen collaboration with its African counterparts following a series of bilateral meetings at the Interpol General Assembly. Speaking to reporters at the end of the four-day event on Thursday, Chow said the force held 38 bilateral meetings with countries worldwide. He noted that Hong Kong's engagement with African countries had previously been limited by geographical distance, but stressed the importance of deepening cooperation now that transnational crime is borderless. "We touched on how either our partners or the Hong Kong police tackle cybercrimes and financial crimes, money laundering, [these kinds] of transnational crimes and also how to combat the criminal networks," he said. "At the same time, we also touch on the capacity building and professional training because we see the importance of sharing our experience, expertise or knowledge amongst each other." Chow said a number of participants agreed to maintain exchange, and possibly sign memoranda of understanding in the future. On the signing of a training agreement for the Hong Kong International Academy of Policing to join the Interpol Global Academy Network, Chow said he hopes to invite member countries to the academy for training. He said the academy will host more than 20 training programmes and several leadership forums. The police chief believes the training agreement will allow police leaders from around the world to come to the SAR to share and learn from one another.
-
-Edited by Raymond Yeung
-
-> 原文出處：[Hong Kong police eye stronger Africa ties](https://news.rthk.hk/rthk/en/component/k2/1880212-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
