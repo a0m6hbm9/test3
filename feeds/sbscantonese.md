@@ -1,3 +1,13 @@
+## 昆州官員因救護車延誤致病人死亡宣布辭職
+
+*2026-12-07*
+
+昆士蘭救護車服務處處長因救護車延誤致病人死亡，宣布辭職。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[昆州官員因救護車延誤致病人死亡宣布辭職](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/queensland-official-resigns-following-ambulance-ramping-and-delays/ppxvrygb3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 芝士控必試！香濃素菜焗通心粉
 
 *2026-12-06*
@@ -985,13 +995,3 @@ Practise speaking the dialogue from episode #123 Talking about a big night. - �
 2026 年 11 月 24 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS廣東話新聞（2026年11月24日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261124/e35zw837j)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS九點半新聞 (2026 年 11 月 24 日)
-
-*2026-11-24*
-
-2026 年 11 月 24 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS九點半新聞 (2026 年 11 月 24 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-24112026/7vdd0xvo3)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

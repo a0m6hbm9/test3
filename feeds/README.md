@@ -24,7 +24,7 @@
 - 官方網站：https://thecollectivehk.com/
 - 授權條款：CC BY（見官方版權聲明）
 - 轉載條件：須標明出處《集誌社》；相片及影片版權可能屬第三方，本轉載 只轉載文字。
-- 最新文章時間：2026-11-28 07:00 UTC
+- 最新文章時間：2026-12-06 12:56 UTC
 - 訂閱：[XML](thecollectivehk.xml)｜[MD](thecollectivehk.md)
 
 ## Factcheck Lab 事實查核實驗室
@@ -273,7 +273,7 @@
 - 授權條款：版權屬澳洲特別廣播服務公司（SBS）及公眾
 - 轉載條件：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS Cantonese 並附原文連結。
 - 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 16:20 UTC
+- 最新文章時間：2026-12-07 08:30 UTC
 - 訂閱：[XML](sbscantonese.xml)｜[MD](sbscantonese.md)
 
 ## NHK World Radio Japan News（English）
@@ -300,7 +300,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 20:36 UTC
+- 最新文章時間：2026-12-06 21:31 UTC
 - 訂閱：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)
 
 ## ABC News English（澳洲廣播公司英文）
@@ -309,7 +309,7 @@
 - 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 21:01 UTC
+- 最新文章時間：2026-12-06 21:31 UTC
 - 訂閱：[XML](abcenglish.xml)｜[MD](abcenglish.md)
 
 ## 韓聯社中文網 Yonhap News（韓國國家通訊社）
