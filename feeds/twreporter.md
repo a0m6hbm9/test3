@@ -1,4 +1,4 @@
-# 報導者 The Reporter
+# 報導者 The Reporter（轉載彙整）
 
 - 官方網站：https://www.twreporter.org/
 - 授權條款：CC BY-NC-ND 3.0 TW

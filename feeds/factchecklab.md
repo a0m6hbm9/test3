@@ -1,4 +1,4 @@
-# Factcheck Lab 事實查核實驗室
+# Factcheck Lab 事實查核實驗室（轉載彙整）
 
 - 官方網站：https://www.factchecklab.org/
 - 授權條款：CC BY-ND 4.0

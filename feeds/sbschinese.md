@@ -1,7 +1,7 @@
-# SBS 中文（澳洲特別廣播服務）
+# SBS 中文（澳洲特別廣播服務）（轉載彙整）
 
 - 官方網站：https://www.sbs.com.au/language/chinese/zh-hant
-- 授權條款：版權屬澳洲特別廣播服務公司（SBS）及公眾
+- 授權條款：版權屬澳洲特別廣播服務公司（SBS） and the public
 - 轉載條件：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。
 - 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-06 01:00 UTC
@@ -78,7 +78,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[巴基斯坦銅金礦遇襲 兩澳洲人質一死一生還](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-hostage-killed-pakistan-mine-attack-reko-diq-barrick/um2bswhof)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[巴基斯坦銅金礦遇襲 兩澳洲人質一死一生還](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-hostage-killed-pakistan-mine-attack-reko-diq-barrick/um2bswhof)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -142,7 +142,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[澳洲多地氣溫突破40度 維州主要農業產區實施全面禁火令](https://www.sbs.com.au/language/chinese/zh-hant/article/victoria-total-fire-bans-mallee-wimmera-heatwave-cfa-warnings-sunday/j465m5oji)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[澳洲多地氣溫突破40度 維州主要農業產區實施全面禁火令](https://www.sbs.com.au/language/chinese/zh-hant/article/victoria-total-fire-bans-mallee-wimmera-heatwave-cfa-warnings-sunday/j465m5oji)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -194,7 +194,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[【從黑暗走向光明】邦迪恐襲近一周年萬人聚首悼念遇難者](https://www.sbs.com.au/language/chinese/zh-hant/article/bondi-beach-hanukkah-concert-we-are-one-anniversary-terror-attack/1g2xb5pxm)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[【從黑暗走向光明】邦迪恐襲近一周年萬人聚首悼念遇難者](https://www.sbs.com.au/language/chinese/zh-hant/article/bondi-beach-hanukkah-concert-we-are-one-anniversary-terror-attack/1g2xb5pxm)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -278,7 +278,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[【澳洲都有未知紅線？】新國防法允許『秘密法律』惹爭議](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-government-secret-laws-defence-legislation/iusw2fa6u)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[【澳洲都有未知紅線？】新國防法允許『秘密法律』惹爭議](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-government-secret-laws-defence-legislation/iusw2fa6u)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -332,7 +332,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[【五年過千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-native-wildlife-licence-to-kill-permits-wombats-kangaroos-report/av0wawwrd)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[【五年過千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-native-wildlife-licence-to-kill-permits-wombats-kangaroos-report/av0wawwrd)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -366,7 +366,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[中國再延長對澳洲等49國免簽安排至2028年底](https://www.sbs.com.au/language/chinese/zh-hant/article/china-extends-visa-free-entry-for-australia-until-the-end-of-2028/vo4lkanu4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[中國再延長對澳洲等49國免簽安排至2028年底](https://www.sbs.com.au/language/chinese/zh-hant/article/china-extends-visa-free-entry-for-australia-until-the-end-of-2028/vo4lkanu4)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -462,7 +462,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[財長警告明年經濟恐更差 專家教路慳錢應對2027年挑戰](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-cost-of-living-economic-pain-jim-chalmers-household-finance-tips-2027/7jfsct1zy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[財長警告明年經濟恐更差 專家教路慳錢應對2027年挑戰](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-cost-of-living-economic-pain-jim-chalmers-household-finance-tips-2027/7jfsct1zy)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -572,7 +572,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[生活成本高企 三代同堂如何住得和諧？](https://www.sbs.com.au/language/chinese/zh-hant/article/three-generation-living-under-the-same-roof-amid-cost-of-living-crisis-in-australia/ab9myu0k8)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[生活成本高企 三代同堂如何住得和諧？](https://www.sbs.com.au/language/chinese/zh-hant/article/three-generation-living-under-the-same-roof-amid-cost-of-living-crisis-in-australia/ab9myu0k8)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -610,7 +610,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[美國投資大師「股神」巴菲特逝世 終年96歲](https://www.sbs.com.au/language/chinese/zh-hant/article/us-billionaire-warren-buffett-dies-aged-96/b7l7j0q3p)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[美國投資大師「股神」巴菲特逝世 終年96歲](https://www.sbs.com.au/language/chinese/zh-hant/article/us-billionaire-warren-buffett-dies-aged-96/b7l7j0q3p)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -650,7 +650,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[再有本地公司受網絡攻擊影響 客戶護照資料或外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/flight-centre-data-breach-passport-information-exposed/3r06dls6o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[再有本地公司受網絡攻擊影響 客戶護照資料或外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/flight-centre-data-breach-passport-information-exposed/3r06dls6o)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -692,7 +692,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-national-pleads-guilty-to-trying-to-bribe-public-official-with-20-000/4a8welpbu)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-national-pleads-guilty-to-trying-to-bribe-public-official-with-20-000/4a8welpbu)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -734,7 +734,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[中國「國車」進軍澳洲 目標超越國際大品牌](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-auto-influx-hongqi-lands-in-australia-and-aim-to-surpass-tesla/8f5amrod7)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[中國「國車」進軍澳洲 目標超越國際大品牌](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-auto-influx-hongqi-lands-in-australia-and-aim-to-surpass-tesla/8f5amrod7)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -786,7 +786,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[澳洲前駐華大使：澳中世界觀分歧 難成真正夥伴](https://www.sbs.com.au/language/chinese/zh-hant/article/worldview-gulf-behind-strained-australia-and-china-ties/ml654pw6o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[澳洲前駐華大使：澳中世界觀分歧 難成真正夥伴](https://www.sbs.com.au/language/chinese/zh-hant/article/worldview-gulf-behind-strained-australia-and-china-ties/ml654pw6o)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -824,7 +824,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[工黨大會邀台灣代表出席 中方抗議無果離席抗議](https://www.sbs.com.au/language/chinese/zh-hant/article/china-protest-to-taiwan-rep-at-labor-conference/2xifqhezr)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[工黨大會邀台灣代表出席 中方抗議無果離席抗議](https://www.sbs.com.au/language/chinese/zh-hant/article/china-protest-to-taiwan-rep-at-labor-conference/2xifqhezr)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -864,7 +864,7 @@ Share this with family and friends
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
-> 原文出處：[維州新政府公布內閣名單 再有華裔議員任廳長](https://www.sbs.com.au/language/chinese/zh-hant/article/jess-wilson-victoria-ministry-opposition-greens-full-list/ma52jirre)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[維州新政府公布內閣名單 再有華裔議員任廳長](https://www.sbs.com.au/language/chinese/zh-hant/article/jess-wilson-victoria-ministry-opposition-greens-full-list/ma52jirre)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -894,7 +894,7 @@ Skip to article content
 
 Share this with family and friends
 
-> 原文出處：[我們的團隊 - Meet the Cantonese team](https://www.sbs.com.au/language/chinese/zh-hant/article/meet-the-cantonese-team/zyzswxw37)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[我們的團隊 - Meet the Cantonese team](https://www.sbs.com.au/language/chinese/zh-hant/article/meet-the-cantonese-team/zyzswxw37)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public
 
 
 ---
@@ -924,4 +924,4 @@ Published 5 December 2026 10:00 am
 
 Share this with family and friends
 
-> 原文出處：[全澳多地本周末将持续出现高温天气](https://www.sbs.com.au/language/chinese/zh-hans/article/heat-wave-to-persist-across-many-parts-of-australia-this-weekend/73qrnvnv1)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[全澳多地本周末将持续出现高温天气](https://www.sbs.com.au/language/chinese/zh-hans/article/heat-wave-to-persist-across-many-parts-of-australia-this-weekend/73qrnvnv1)｜授權：版權屬澳洲特別廣播服務公司（SBS） and the public

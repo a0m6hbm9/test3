@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>MyGoPen 麥擱騙</title>
+    <title>MyGoPen 麥擱騙（轉載 feed）</title>
     <link>https://www.mygopen.com/</link>
     <description>MyGoPen 麥擱騙 自動轉載 ─ 授權：公益目的無償授權（非標準 CC 條款）</description>
     <generator>rss_sources pipeline</generator>
