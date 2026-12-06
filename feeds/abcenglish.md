@@ -226,13 +226,13 @@ The only thing bigger than Grace Cummings's theatrical, orchestral sound is the 
 
 
 ---
-## 10 die in horror week on Queensland roads, with fears toll will rise
+## 11 die in horror week on Queensland roads, with fears toll will rise
 
 *2026-12-05｜Owen Jacques*
 
-It has been a horror week on Queensland's roads, with 10 people dead after traffic accidents.
+It has been a horror week on Queensland's roads, with 11 people dead after traffic accidents.
 
-> 原文出處：[10 die in horror week on Queensland roads, with fears toll will rise](https://www.abc.net.au/news/2026-12-06/horror-week-on-queensland-roads/107465790)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[11 die in horror week on Queensland roads, with fears toll will rise](https://www.abc.net.au/news/2026-12-06/horror-week-on-queensland-roads/107465790)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---

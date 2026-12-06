@@ -6,6 +6,18 @@
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-03 23:45 UTC
 
+## 谢健平率国会代表团访问越南和老挝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1b4hieGo--%2Fc_crop%2Ch_1440%2Cw_2560%2Cx_0%2Cy_202%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F09%2F05%2Fwhatsapp_image_2025-09-05_at_18.38.14.jpeg%3Fitok%3DOYF0Z1-m&q=75)
+
+国会议长谢健平。（图：CNA/Wallace Woon）
+
+国会议长谢健平今天（6日）起率领国会代表团，到越南和老挝展开为期六天的正式访问，加强同两国国会之间的联系，并深化新加坡同两个国家的长期友好关系。 国会秘书处发表文告说，谢健平是应越南国会主席陈青敏（Tran Thanh Man）和老挝国会主席宋赛西潘敦（Sonexay Siphandone）的邀请，从今天起到12月11日先后访问两国。 随行的四名国会议员是陈佩玲、娜蒂雅、林纬量和工人党议员莫哈默法理。 在越南首都河内，谢健平和代表团将会见越南共产党中央总书记兼国家主席苏林（To Lam）、总理黎明兴（Le Minh Hung）、国会主席陈青敏，以及越共中央书记处常务书记陈锦秀（Tran Cam Tu）。这些会晤旨在进一步巩固新越两国的友好关系，加强国会交流，并就共同关注的课题交换意见。 代表团也将前往北宁省（Bac Ninh Province），会见当地领导人，并参观设在北宁省的越南—新加坡工业园，以及同在河内经商的新加坡商界人士交流。这些活动将让代表团进一步了解越南的经济发展，并加强新越两国的经贸和民间联系。 在老挝首都万象，谢健平和代表团将会见老挝人民革命党中央总书记兼国家主席通伦西苏里（Thongloun Sisoulith）、国会主席宋赛西潘敦，以及总理沙伦赛贡玛西（Saleumxay Kommasith）。 谢健平也将同老挝国会议员，以及曾参加新加坡合作计划的历届学员举行圆桌对话会。 代表团也会同旅居万象的新加坡人交流，并参观具有历史和文化意义的场所，包括老挝妇女文化遗产博物馆和COPE访客中心，以增进对老挝历史和文化的了解，加强两国民间联系。
+
+> 原文出處：[谢健平率国会代表团访问越南和老挝](https://www.8world.com/singapore/seah-kian-peng-leads-parliamentary-delegation-on-official-visit-3361736)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 后港男子见警员就逃 被捕后遭搜出电子烟
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--UYK3nk5m--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F05%2F19%2F20260519_arrested_istock.jpg%3Fitok%3D3OQKritB&q=75)
@@ -134,10 +146,6 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 一辆轿车疑似打滑撞上马路分界堤，41岁男司机涉毒被捕。网民在社交媒体发布的照片显示，一辆白色轿车撞上马路分界堤，整辆车停在分界堤上，围栏被撞坏，车头损毁。警方答复《8视界新闻网》询问时证实，在星期五（4日）清晨4点40分左右接到通报，指史蒂尔路（Still Road）发生一起交通事故，汽车相信是自行打滑。警方随后在男子车上搜出电子烟烟弹和吸毒用具。“41岁男司机因涉嫌触犯毒品相关罪行，以及在毒品影响下驾驶而被捕。”当局表示，涉及电子烟的违例行为已交由卫生科学局处理，涉及毒品的相关罪行则由中央肃毒局调查。
 
-渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复
-
-![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
-
 > 原文出處：[轿车撞上马路分界堤 41岁男司机涉毒驾被捕](https://www.8world.com/singapore/car-skids-and-crashes-in-still-road-3361606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -222,8 +230,6 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 ![海南获准向我国出口禽肉猪肉及禽蛋 新中扩大医疗产品监管合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MIW2Ftlp--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F09%2F05%2F2025-09-05_18h33_21.png%3Fitok%3DzgsfRhpI&q=75)
 
-![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
-
 > 原文出處：[海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://www.8world.com/singapore/will-roast-goose-take-off-in-singapore-3361521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -290,34 +296,6 @@ The man was arrested for allegedly using criminal force to deter a public servan
 
 
 ---
-## 樟宜机场将迎来三层楼玻璃屋 设餐厅酒吧及活动空间
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rqr6ASb5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fchangi_3_storey_glass.png%3Fitok%3DAcK-fWW5&q=75)
-
-樟宜机场即将兴建的三层楼玻璃屋构想图。（图：樟宜机场集团、1-Group）
-
-樟宜机场将迎来一座三层楼高的热带风格玻璃屋，设有餐厅、酒吧、户外花园露台及活动空间，预计2028年第三季度开幕。
-
-根据亚洲新闻台CNA报道，樟宜机场集团星期五（4日）宣布，同生活时尚集团1-Group合作打造名为1-Conserva3的餐饮及休闲场所。
-
-这个占地1648平方米的新项目位于樟宜机场第三搭客大厦和星耀樟宜之间。
-
-玻璃屋将设有多达十种不同主题的餐饮及休闲空间，包括花园咖啡馆、酒吧和屋顶活动空间。
-
-一楼名为The Arrival Garden，靠近樟宜机场皇冠假日酒店（Crowne Plaza Changi Airport）的入口，主要提供休闲餐饮选择，包括外带餐点、亚洲风味烧烤及酒吧饮品。
-
-二楼则将设有同知名餐饮业者合作打造的特色餐厅和酒吧，另设有现场娱乐表演空间，以及户外花园露台。
-
-三楼则是集餐饮和活动空间于一体的热带玻璃温室，可用于举办婚礼、私人聚会及企业活动。户外露台也可供宾客露天用餐及举办活动。
-
-樟宜机场集团希望通过这个新项目，为樟宜机场的餐饮及休闲体验增添新元素。
-
-![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
-
-> 原文出處：[樟宜机场将迎来三层楼玻璃屋 设餐厅酒吧及活动空间](https://www.8world.com/singapore/new-3-storey-glasshouse-in-changi-3361471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 赫格塞斯促国会批准1.5万亿美元军费预算
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--c2lXa0W6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-05t205501z_481409474_rc2w1pao5h69_rtrmadp_3_usa-defense.jpg%3Fitok%3DRc2EmUm9&q=75)
@@ -339,10 +317,6 @@ US War Minister Hegseth urged Parliament to pass Donald Trump's US$1.5 trillion 
 他表示，增加五角大楼的预算，将吸引更多企业进入国防工业领域。
 
 另一方面，美国联邦政府部门现有拨款将在下星期五（11日）到期。两党议员正考虑达成协议，以避免联邦政府下星期停摆。协议可能包含民主党要求的条款，以限制美国对伊朗的战争行动。
-
-渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复
-
-![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
 
 > 原文出處：[赫格塞斯促国会批准1.5万亿美元军费预算](https://www.8world.com/world/pete-hegseth-3361706)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -369,8 +343,6 @@ US War Minister Hegseth urged Parliament to pass Donald Trump's US$1.5 trillion 
 梅因克说，这项试验显示中国正在迅速取得进展，美国必须保持紧迫感，才能继续领先。
 
 他也指出，美国在三个月内就发射了超过200枚卫星，数量是此前十年发射总数的大约一半，凸显美国太空行动正在加速推进。
-
-![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
 
 > 原文出處：[美军印太司令：中国试射太空武器带来新军事挑战](https://www.8world.com/world/samuel-paparo-3361701)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -429,8 +401,6 @@ US War Minister Hegseth urged Parliament to pass Donald Trump's US$1.5 trillion 
 ![黄仁勋11个小时供证过程中 共有260次回答“不知道”或“不记得”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4Zquqy4r--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F11%2F1111jensen.jpeg%3Fitok%3D1dNjtb1L&q=75)
 
 ![英伟达调查黄仁勋及晶片出口问题 延迟提交季报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iQE5DoS5--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F16%2Fscreenshot_2026-11-16_113439.png%3Fitok%3DJxDhjJ4L&q=75)
-
-![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
 
 > 原文出處：[黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://www.8world.com/world/jensen-huang-black-nails-3361691)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1122,41 +1092,33 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 
 
 ---
-## BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有
+## 马国网红贺岁歌《接好运！接好孕！》惹争议，MV上线不到一天急下架道歉！
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1uWSsL8j--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--duF5xCmM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_je-pong_01.jpg%3Fitok%3Dah4PPQF3&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Y7rzENNk--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+（综合讯）马来西亚网红JE Pong庞琂予昨天（5日）推出羊年贺岁歌曲《接好运！接好孕！》，集结5名真的孕妈妈共同演唱，没想到MV上线不到一天，就因部分歌词及画面设计引发舆论反弹，被网友批评物化女性、制造生育焦虑。面对争议，庞琂予紧急宣布全面下架MV，并公开发文道歉！
 
-韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
+庞琂予这次邀来另外4名怀孕妈妈，包括Stephy郑意文、Quennie王浈琳、Hello Sonia及Grace Choong钟欣燕共同演唱，并邀请韩晓嗳饰演被亲友催婚的30岁单身女子，拥有超过1900万订阅者的YouTuber Siowei也客串演出。
 
-率先登场的是“BTS POP-UP: ARIRANG”旗舰快闪店，于今天（4日）起至12月31日，在国家美术馆的最高法院露台举行，每天10am至7pm开放。
+MV以农历新年家庭聚餐开场，三姑六婆围着韩晓嗳追问：“30岁了还单身，还没结婚吗？”
 
-快闪店以BTS全新专辑“ARIRANG”为主题，除了设有沉浸式视觉展示及拍照打卡空间，也汇集多款官方演唱会周边、专辑及特色商品，让“ARMY”（粉丝昵称）尽情选购心仪的收藏品！
+她不慌不忙回应：“姐不是不想嫁，想飞哪就飞哪。”庞琂予看似上前解围，却以一句“要生Baby记得Call Me”，召来一众孕妈。
 
-快闪店售卖的周边商品种类相当丰富，包括印有BTS成员肖像的T恤、海报、连帽卫衣、球衣、帽子、肩背包、手提袋、钥匙圈、卡套及发饰等，满足粉丝的日常穿搭需求。
+MV中，Hello Sonia还化身直播主，叫卖“结婚”及“生孩子”，最后宣布售罄。5名孕妈也配合羊年主题换上绵羊装，挺着孕肚跳舞，最后由财神爷登场派红包。
 
-除了服饰，现场也推出不少实用又具收藏价值的生活用品，包括马克杯、毛毯、拖鞋、抱枕、镜子、香薰蜡烛、台灯、折扇及筷子等，让粉丝将BTS元素融入日常生活。
+庞琂予透露，歌曲的创作灵感源自网友经常留言的“接好孕”，原本希望借此传递新年祝福，没想到却引发争议。
 
-ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官方应援棒，还有应援棒造型钥匙圈、装饰配件和专用收纳袋等，让粉丝进一步丰富自己的应援装备。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5arA5eei--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_je-pong_02.png%3Fitok%3DR8SLwWIH&q=75)
 
-专辑方面，现场也有BTS第5张专辑“ARIRANG”的多个版本，包括Weverse Albums版、Rooted in Music版、Rooted in Korea版、Living Legend版，以及标准黑胶唱片和豪华黑胶唱片版本，供粉丝选购收藏。
+除了不断重复的“接好运”、“接好孕”，歌曲中还出现“一辈子没人叫你妈妈”、“不好意思，我们sold out”等歌词，引起不少网友反感。
 
-从最新专辑、服饰配件到居家用品，各式周边应有尽有，绝对让ARMY逛得过瘾！
+部分网友认为，相关歌词及画面有物化女性、制造生育焦虑及道德绑架之嫌，不仅缺乏对选择不婚不育群体的尊重，也可能伤害因身体或现实因素而无法生育的女性。
 
-详情可浏览： weverse.io/bts/notice/41295
+也有网友质疑，为何要将新年祝福与怀孕生子挂钩，认为贺岁歌曲不应该强化女性必须结婚生育的社会压力。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GMBQV-XW--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02.jpeg%3Fitok%3DbRrkT0pl&q=75)
+随着争议持续延烧，庞琂予在Threads发表道歉声明，感谢大众的提醒与指正，并向所有受到伤害及冒犯的人致歉，“我们深刻反省这次在创作与把关上的不足，深感愧疚，向大家说声对不起”。
 
-![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hLxdE50n--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
-
-![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--eascyZT6--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
-
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1ahF6atX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
-
-![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_q_RAsmr--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
-
-![全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zB2lkZ-f--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75)
+目前相关MV已全面下架，她也承诺未来会更加严谨地检视每一部作品的内容，避免类似情况再次发生。
 
 ---
 
@@ -1168,35 +1130,119 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[马国网红贺岁歌《接好运！接好孕！》惹争议，MV上线不到一天急下架道歉！](https://www.8world.com/e-news/je-pong-cny-song-mv-3361731)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 言承旭、张钧甯狮城患急性肠胃炎缺席活动，曹瑞原导演代为致歉
+## BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4WAJyxQr--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_jerryyan.jpg%3Fitok%3DhgGiREFZ&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kn6SFoNE--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3DPQHi2SYO&q=75)
 
-（综合讯）言承旭、张钧甯日前来到新加坡宣传剧集《时候》，竟在活动前夕双双因急性肠胃炎紧急送医，接受点滴治疗后仍未好转，被迫取消3日 亚洲影艺创意大奖 红毯、颁奖及多项宣传行程，让主办单位措手不及，守候多时的粉丝也失望扑空。
+去曼谷只懂逛街、按摩、跑咖啡馆？这次不妨换个玩法！从Lisa新歌“SaWaDiKa”MV取景地Dib Bangkok当代艺术馆，到规模直逼两个VivoCity的新晋创意园区Cloud 11，都值得加入你的旅行清单。跟着这张文青新地图，解锁不一样的曼谷！
 
-对此，张钧甯经纪人及导演曹瑞原昨天（4日）证实，两人经过休养后身体状况已有改善，张钧甯上午更已与导演一同和片商开会。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Gjel5lc8--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib1.jpg%3Fitok%3DTv-MbKq5&q=75)
 
-由曹瑞原执导、张钧甯担任监制的影集《时候》，此次受邀前往新加坡参与亚洲影艺创意大奖。曹瑞原偕同张钧甯、言承旭、黄旭熙及卢以恩抵达当地，原本准备透过一系列公开活动为新剧宣传暖身，没想到行程尚未正式展开，就因演员突发身体不适而打乱安排。
+谁能想到，一座1980年代的钢铁仓库，竟摇身一变成为曼谷最潮的艺术打卡地，连Lisa都来这里拍MV！
 
-日前才刚结束演唱会的言承旭，与张钧甯于2日凌晨同时出现身体不适，经送医诊断确认为急性肠胃炎。两人吊完点滴返回酒店休息，症状却迟迟未见好转。曹瑞原考量两人的健康状况，要求他们务必好好休养，并向相关单位提出诊断证明告假，亲自带着黄旭熙及卢以恩继续原定行程。
+去年12月开幕的当代艺术馆Dib Bangkok，由日本建筑大师安藤忠雄的弟子、泰裔建筑师Kulapat Yantrasast操刀设计，保留旧仓库的工业建筑元素，巧妙融入清水混凝土、玻璃与自然光。“Dib”在泰语里有原始真实之意，整个空间没有过多装饰，光影本身就是一道风景。
 
-至于两人为何同时罹患急性肠胃炎，是否因饮食不慎所致，曹瑞原及张钧甯经纪人均未回应。张钧甯经纪人向台媒报平安：“谢谢关心，钧甯现在已经好多了，真抱歉，还让你们费心担心了，谢谢。”
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YkJPDOrl--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib2.jpg%3Fitok%3Dqy83o8y4&q=75)
 
-对于筹备许久的海外宣传活动，却因演员健康因素临时生变，曹瑞原表示，这是各方都不愿见到的结果，并代表剧组及演员向主办单位及期待见面的粉丝致歉。
+白色螺旋楼梯：从地下停车场盘旋而上，流畅的弧线搭配极简的纯白空间，随手一拍就是艺术大片。想复刻MV同款画面，记得从楼梯下方往上拍。
 
-导演也强调，演员的身体健康比宣传工作更重要，承诺待影集正式推出后，将再安排两人与观众见面。“但最重要的是身体，未来等《时候》上档时一定让两人再与大家见面。”
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iWAjIfQg--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib3.jpg%3Fitok%3DrctwiCTc&q=75)
 
-![言承旭来新抱恙缺席盛会，粉丝7am到场守候，有人抱病从印尼飞来应援！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kZAJHWDw--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_jerry_yan_fans_rally.jpg%3Fitok%3DjzLygdte&q=75)
+通往“Straight Up”的楼梯：笔直的阶梯连接美国艺术家James Turrell创作的圆柱形艺术空间，利落的几何线条在蓝天衬托下格外抢眼。MV中，Lisa与舞群就在这里霸气登场。
 
-![许凯、言承旭、张钧甯等逾40位海内外艺人齐聚狮城！亚洲影艺创意大奖星光熠熠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--mmlXGhDS--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ent_jerryyan_xukai.jpg%3Fitok%3DztjvbkH9&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hg7y_7VG--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib4.jpg%3Fitok%3DhFn1kORe&q=75)
 
-![这组合也太回忆杀！言承旭半夜推《失眠信》 女主角竟是12年前的超甜CP？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--u-tIC98S--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_jerry-yan-1.jpg%3Fitok%3DP08TYlff&q=75)
+户外广场与“Pars pro Toto”：粗犷的工业风建筑、造型独特的锥形展厅，加上德国艺术家Alicja Kwade创作的石球装置“Pars pro Toto”，让整个广场宛如科幻电影场景，为Lisa与舞群的劲歌热舞增添几分神秘感。
 
-![言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aRNXbdOM--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_fforever-1.jpg%3Fitok%3DXVRI0Y43&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xnqPusZz--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib5.jpg%3Fitok%3DDmqyesTB&q=75)
+
+难得来到这里，不妨买票好好逛展。正在举行的“Giving Life”特展汇集33名泰国及国际艺术家的逾160件作品，展期至2027年5月3日。泰国当代艺术先驱Montien Boonma将佛教思想融入创作，甚至运用草药香气，让观众不只用眼睛，也能用鼻子欣赏艺术。
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3HAbilCF--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib7.jpg%3Fitok%3DC_rNQfDr&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SQcYXJ24--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib6.jpg%3Fitok%3DU_ZFKe9z&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--u6Creigw--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib9.jpg%3Fitok%3DX54NqWgV&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vmxRw0E6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib8.jpg%3Fitok%3DLCIBt7e5&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--tlnpRwS5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib10.jpg%3Fitok%3Dru7olXS3&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Xf29L_lb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib11.jpg%3Fitok%3DcKObBcU2&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Dei-Kmol--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib12.jpg%3Fitok%3Dw9yjrdV3&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HTqtbIlv--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib13.jpg%3Fitok%3DV7-3XjJH&q=75)
+
+另一名泰国艺术家Somboon Hormtientong的装置作品“The Unheard Voice”也颇有意思。他将旧佛寺的木柱视如逝去的亲人，还请来14名僧侣为它们举行丧葬仪式。馆方特地备有坐垫，据导览员透露，甚至有访客在这里静坐冥想。
+
+地址 ：111 Soi Sukhumvit 40, Bangkok 交通 ：搭乘BTS至Ekkamai站，步行约20分钟，或转搭德士前往。 门票 ：700泰铢（约S$28） 网站 ： https://dibbangkok.org
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3VYM5SzR--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud1.jpg%3Fitok%3DdCfQ3SdV&q=75)
+
+本地最大商场VivoCity已经够你逛到腿软了吧？曼谷新晋创意地标Cloud 11的总楼面面积达25.4万平方米，相当于近两个VivoCity！
+
+今年7月开幕的Cloud 11，由屡获国际大奖的挪威建筑事务所Snøhetta联手泰国A49设计。通透的玻璃建筑、抢眼的明黄色步道，加上错落有致的绿植，光是建筑本身就够你拍个不停。
+
+Cloud 11的野心可不小，目标是成为亚洲创意产业的大本营。从专业录音棚、内容制作空间，到独立电影院、艺术画廊及现场音乐表演空间Melt Livehouse，连时下流行的板式网球（Padel）球场都有。创意工作者在这里追梦，游客也能玩出新花样。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nwv8DrS3--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud2.jpg%3Fitok%3DjG1wxE0I&q=75)
+
+法国艺术家JR把Cloud 11变成巨型艺术画布！“Thailand Creative Archive”是JR的全球艺术计划“Inside Out Project”迄今在东南亚规模最大的展览。来自泰国11个创意领域的逾2500张黑白人物肖像，遍布Cloud 11建筑内外。平时负责制造精彩画面的人，这回自己成了主角。展览持续至2027年1月31日，免费参观。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1R0MEvZc--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud3.jpg%3Fitok%3DDSeciWKj&q=75)
+
+喜欢泰国潮玩艺术的朋友，不妨来Trendy Gallery寻宝。人气玩偶CRYBABY的创作者，以及擅长描绘梦幻海洋世界的Mackcha，都是这家画廊合作的艺术家。展品不定期更换，出发前记得查看最新展讯。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YVb7FXU5--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud4.jpg%3Fitok%3DitKt2JKi&q=75)
+
+继Thonglor及Saladaeng之后，theCOMMONS在Cloud 11开设第3家分店，也是迄今最大的一家，横跨4楼及5楼，占地5420平方米。
+
+除了逾40家特色餐饮店，还设有共享办公空间及宠物友善休闲区。想来场高空野餐？到theCOMMONS Clubhouse租张野餐垫，就能在草坪上悠闲度过一个下午。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DglSBoU6--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud5.jpg%3Fitok%3Dz-sYG8EF&q=75)
+
+Cloud 11 Park的空中花园是散步放空的好所在，还能俯瞰素坤逸南部一带的城市景观。园区不定期举办音乐节、户外电影放映等活动。我到访的那个周末，现场正筹备身心健康主题活动。下次再来，说不定又有新玩法。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fjddodVp--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud6.jpg%3Fitok%3Dsfq_UO9f&q=75)
+
+喜欢本地独立电影院Filmhouse的影迷，不妨到曼谷的Doc Club & Friends挖掘小众佳作。这里主打纪录片及艺术电影，观影前记得查询放映时间及字幕语言。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--t-ws749m--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud7.jpg%3Fitok%3D8Zrnkk84&q=75)
+
+额外彩蛋：连7-Eleven都不走寻常路线！这里的特色概念店设有专属茶饮吧、烘焙区和关东煮专柜，便利店控别错过。
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SQXUMvBZ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud10.jpg%3Fitok%3DV__ecO8U&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nRSAKzDV--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud11.jpg%3Fitok%3Don6GVkoX&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VU55XWCO--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud12.jpg%3Fitok%3DfGfah0on&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WfA28fhb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud13.jpg%3Fitok%3Dk7Zn-KTn&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--J5xYAURG--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud14.jpg%3Fitok%3DrsDfe-R9&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--T8jDbtO2--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud8.jpg%3Fitok%3DaunJ3pJ3&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3IgV7ZI6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud9.jpg%3Fitok%3DSs0Om5LM&q=75)
+
+Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。园区对面就是科技及创业园区True Digital Park，再往Bang Na方向，还有正在建设中的大型商场Bangkok Mall。未来几年，这一带说不定会成为曼谷下一个旅游夯点。趁还没爆红，赶紧来踩点。
+
+地址 ：888 Sukhumvit Road, Bang Chak, Phra Khanong, Bangkok 交通 ：搭乘BTS至Punnawithi站，经空中步道前往。 网站 ： https://cloud11bangkok.com
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5ANBCzeD--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-yotel.jpg%3Fitok%3D3ohQI35M&q=75)
+
+白天探索创意园区，晚上入住科技感十足的酒店，连客房服务都有惊喜。
+
+与Cloud 11相连的YOTEL Bangkok Sukhumvit于今年10月开幕，是这个英国酒店品牌进军泰国的首家酒店，共设250间客房。入住手续可以自助搞定，SmartBed智能床按个键就能变成沙发，想多拿瓶水或毛巾，还有机器人员工送上门。
+
+酒店设有结合餐饮及共享办公的Komyuniti休闲空间，适合边度假边办公的数字游民。想探索曼谷其他潮流地带？酒店经空中步道连接BTS，前往Thong Lo、Ekkamai及Asok都很方便。
+
+机器人员工到底靠不靠谱？智能床又有多好睡？记得留意vibes接下来的酒店开箱实测！
 
 ---
 
@@ -1208,7 +1254,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[言承旭、张钧甯狮城患急性肠胃炎缺席活动，曹瑞原导演代为致歉](https://www.8world.com/e-news/jerry-yan-ning-chang-3360881)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://www.8world.com/travel/new-arts-space-bkk-3361286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1466,38 +1512,6 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 
 ---
-## 晒超声波照分享喜悦，关楚耀要当爸爸了！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9zGFU83x--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_kelvinkwan.jpg%3Fitok%3D0jg9oLQ8&q=75)
-
-（综合讯）港星关楚耀与网红前空姐太太Joann今天（5日）透过社媒宣布怀孕喜讯！两人在社交平台分享多张甜蜜合照及短片，身穿白色情侣装的他们在绿意盎然的草地上留下幸福时刻。
-
-照片中可见，Joann身穿白色露背长裙，孕肚明显隆起，手中还拿著超声波照片，正式公开怀孕喜讯。
-
-准爸爸关楚耀则兴奋地拿起一双可爱的面包超人婴儿袜子向镜头展示，两人更在草地上深情拥吻，洋溢幸福气息。
-
-Joann在贴文中感性分享喜悦，写道：“约了一个小宝宝2027年春天见面，9年爱情结晶来报到啦！Half of you, Half of me，爸爸妈妈期待你很久了，要平平安安健康足月和我们见面。”
-
-Joann也罕有分享怀孕初期的辛酸，透露当时孕吐相当严重，加上食欲不振，体重一度大幅下降。不过，每次产检看到宝宝逐渐长大，都让她感到十分神奇。
-
-今孕期已过大半，随着腹部日渐隆起，她笑言“真的藏不住啦”，并深情向宝宝告白：“谢谢你选择我们当你的爸爸妈妈，欢迎来到充满爱的家庭，素未谋面，爱你至深。”
-
-喜讯公布后，陈山聪、郑融等圈中好友纷纷留言送上祝福，不少网民也留言恭贺两人即将迎来人生新阶段。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[晒超声波照分享喜悦，关楚耀要当爸爸了！](https://www.8world.com/e-news/kelvin-kwan-3361356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 新片上映：Violent Night 2
 
 在动作喜剧电影续集“Violent Night 2”中， David Harbour 再度饰演圣诞老人，在圣诞节火爆性十足的全新篇章中火力全开、大搞破坏。
@@ -1595,3 +1609,105 @@ Merry Gathering（$298，原价$348） 适合4至6人，主打烤卡真鸡和烤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
+
+一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。煮炒风味遇上圣诞经典Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cQeMyGKw--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+
+（图：Fullerton Hotels）
+
+一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！
+
+新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。
+
+Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。
+
+咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fc2AG8TI--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeway2.jpg%3Fitok%3Dh3x074CT&q=75)
+
+佳节外带烤肉与甜点（图：Fullerton Hotels）
+
+肉食爱好者还可选择两款新登场的烤肉，包括香草香料烤肋眼牛排（$308）以及以柠檬百里香、夏威夷果仁和野生李子盐提味的8小时慢烤羊腿（$188）。另有经典香槟火腿（$278起）、传统烤火鸡（$288）及红烧牛后腿肉（$208），均搭配传统配菜。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gi1qqT6c--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-yule-logs.jpg%3Fitok%3DYvS4i_VM&q=75)
+
+（图：Fullerton Hotels）
+
+今年新登场的香草杏仁黄梨树桐蛋糕（$88），以蜂蜜海绵蛋糕搭配黄梨果酱、烤杏仁奶油及本地香草，让经典圣诞甜点散发热带水果香气。
+
+喜欢茶香的食客，可选择同样新推出的伯爵茶佛手柑树桐蛋糕（$88），结合柑橘、伯爵茶奶油及黑巧克力，呈现茶香与果香的层次。
+
+想挑战更特别的组合？限量版草莓椰子莳萝蛋糕（$128净价）大胆结合草莓、椰子、莳萝香草与白巧克力，颠覆一般人对圣诞蛋糕的想象。
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--llR4eSCZ--%2Fc_crop%2Ch_877%2Cw_1560%2Cx_0%2Cy_163%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeaway-brunch.jpg%3Fitok%3DT4BtT0Mh&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Dr_CgRE0--%2Fc_crop%2Ch_1311%2Cw_2331%2Cx_1%2Cy_122%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-earl-grey-bergamot.jpg%3Fitok%3Doqbm_Nqf&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aMeuKDAp--%2Fc_crop%2Ch_1499%2Cw_2665%2Cx_1%2Cy_140%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-fruitcake.jpg%3Fitok%3DU_XATBDm&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--h23Sbqpd--%2Fc_crop%2Ch_1407%2Cw_2503%2Cx_1%2Cy_80%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-panettone.jpg%3Fitok%3DeFKEqnH5&q=75)
+
+![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lLAb_gRc--%2Fc_crop%2Ch_1509%2Cw_2684%2Cx_0%2Cy_141%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-strawberry-coconut-dill.jpg%3Fitok%3DOSRhbnpS&q=75)
+
+居家节庆早午餐套餐（Festive Brunch at Home，$558）徇众要求下回归，从海鲜鸡尾酒拼盘、香料芥末烤牛肉、慢烤火鸡胸肉到全新香草杏仁黄梨树桐蛋糕一应俱全，适合4至6人享用，让一家大小在家也能轻松享用丰盛圣诞大餐。
+
+圣诞大餐不只有火鸡和火腿，到酒店用餐选择更丰盛。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1GruRu8Y--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-buffet.jpg%3Fitok%3DhVV6e4JP&q=75)
+
+Town佳节自助餐美味（图：Fullerton Hotels）
+
+富丽敦酒店Town Restaurant于12月24日及25日推出圣诞晚餐自助餐，除了阿拉斯加帝王蟹、波士顿龙虾、雪蟹脚及烤牛肋排，也能吃到新加坡辣椒螃蟹配馒头、虾酱鸡和烧腊。
+
+喜欢叻沙的食客，还能自行搭配龙虾、螯虾等海鲜，为熟悉的本地美食增添节日气派。晚餐成人每位$198++，6至11岁儿童$118++。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZzfwbD9N--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-jade-xmas-big-brunch.jpg%3Fitok%3DyHouh_jT&q=75)
+
+Christmas Day Big Brunch（图：Fullerton Hotels）
+
+一家大小口味不同？圣诞节当天的Christmas Day Big Brunch集合Town Restaurant、中餐馆Jade及The North Courtyard的美食，除了烤火鸡、海鲜和牛肋排，还有北京烤鸭、蜜汁伊比利亚猪肉叉烧，以及以海胆、蟹肉和鱼子酱点缀的印度脆球。
+
+甜品区则化身圣诞甜点天地，除了树桐蛋糕、意大利圣诞面包，也有娘惹糕和榴梿甜品。
+
+现场将有音乐表演、儿童游戏室，以及圣诞老人和圣诞女郎现身，让小朋友也能感受节日气氛。成人每位$288++，儿童$138++。
+
+想换个环境过节，能欣赏滨海湾美景的富丽敦海湾酒店La Brasserie今年新增圣诞晚餐自助餐。
+
+丰盛美味包括波士顿龙虾、扇贝、传统烤火鸡及慢烤澳洲安格斯牛肋排，甜点也藏着惊喜。现场制作的Snow Kiss，以酸奶蛋白霜搭配芒果凝胶、覆盆子奶油及柠檬巧克力雪花，在炎热的新加坡，也能用味蕾感受一场“白色圣诞”。
+
+12月24日及25日晚餐供应，成人每位$138++，儿童$69++。
+
+节庆外带美食可通过富丽敦酒店的 线上商店 订购，或亲临新加坡富丽敦酒店大堂的The Fullerton Cake Boutique选购。
+
+外带美食须在12月22日前订购，并预留至少三个工作日处理订单。取货及送货日期为11月20日至12月27日。本地外送为每个地点$50（净价），单笔消费满$500可享一次免费外送服务。
+
+若想在酒店享用圣诞自助餐、早午餐或节庆套餐，可通过富丽敦酒店的 餐饮网站 提前订位。询问详情可拨(65) 6877 8943或电邮fullertonshop@fullertonhotels.com。
+
+![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PTF_0XDG--%2Fc_crop%2Ch_962%2Cw_1711%2Cx_1%2Cy_195%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
+
+![谁舍得吃下去？Cedric Grolet圣诞限定甜点美得像艺术品！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--__6DszPc--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_cedric-grolet-5.jpg%3Fitok%3DCjmjdp43&q=75)
+
+![福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WXPSrWTe--%2Fc_crop%2Ch_1125%2Cw_1999%2Cx_1%2Cy_75%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75)
+
+![圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--G6s2zm8f--%2Fc_crop%2Ch_898%2Cw_1597%2Cx_1%2Cy_76%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_tablescape-festive-celebration-set.jpg%3Fitok%3DHGS5R_k_&q=75)
+
+![Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oXY4jHLv--%2Fc_crop%2Ch_866%2Cw_1541%2Cx_1%2Cy_348%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75)
+
+![圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gJPZcaGA--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://www.8world.com/food/christmas-dining-and-takeaway-delights-at-the-fullerton-hotels-3356776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
