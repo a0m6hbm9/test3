@@ -22,7 +22,7 @@
 
 網絡流傳的畫面顯示，梁傑財在車廂內受到多名青少年的滋擾，隨後發生肢體衝突。他逃離地鐵車廂後，被追到月台上毆打。
 
-![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
+![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 《紐約郵報》獲得的一段影片顯示，一名男子躺在月台的地上，而一名身穿紅衣的青少年跳起來猛踩他的頭部，後者已似乎沒有意識。
 
@@ -69,8 +69,6 @@
 政府並稱，一名士兵在槍戰中陣亡。巴基斯坦也指控長期對手印度資助攻擊背後的網絡；德里（Delhi）否認，稱此指控「毫無根據」。
 
 與巴基斯坦政府共同擁有該礦場的巴里克礦業公司（Barrick Mining Corporation）表示，四名員工與四名承包商遇害，已通知家屬。
-
-![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 該公司總裁馬克·希爾（Mark Hill）稱，公司正與巴基斯坦「不懈合作」，以確保所有剩餘人員的安全，雷科迪克所有作業已暫停。
 
@@ -125,6 +123,8 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 「一人樣指選擇獨自享受活動與體驗的人，包括用餐，」東京建築師岩佐宏明（Hiroaki Iwasa 音譯）向BBC解釋道。
 
 他設計了多家餐廳，平衡不同食客的需求，包括獨食者。
+
+![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 「這個詞反映了對個人生活方式與獨自消費受到廣泛的社會接納。」他說。
 
@@ -208,8 +208,6 @@ OpenAI與Anthropic表示，這些弱點存在於底層數學原理中，且一�
 
 這些機器將能比現有電腦更快、更複雜地運算，意味著它們有能力破解保護這些資訊的複雜數學。
 
-![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
-
 因此，NSA多年來一直建議組織轉用後量子密碼學（post-quantum cryptography）——專為抵禦量子電腦攻擊而設計的新加密方法。
 
 OpenAI與Anthropic表示，他們強烈支持該機構加速這一轉移的呼籲，並指出這些新標準並不具備他們所發現的弱點。
@@ -248,7 +246,7 @@ OpenAI與Anthropic表示，他們強烈支持該機構加速這一轉移的呼�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
+![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -342,7 +340,7 @@ OpenAI與Anthropic表示，他們強烈支持該機構加速這一轉移的呼�
 
 它在2000年被選為克萊數學研究所的千禧年獎問題（Millennium Prize Problems）之一，共七個該學科最棘手的問題——解決其中一個的人都有資格獲得100萬美元獎金。
 
-![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
+![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 在Anthropic工作的阿爾珀格對Claude在其突破中的角色一直很公開，他表示AI系統在研究過程中經常「超越」他，讓他「感到敬畏」。
 
@@ -403,8 +401,6 @@ OpenAI宣布，它可能已解決該問題，但這項宣布所引起的反應�
 ![BBC製圖：蔡天鳳案人物關係圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Fc47d%2Flive%2F70195000-efa7-11f1-99b6-a35a62fa4264.png.webp&q=75)
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
-
-![在沒有月台幕門的月台上等候列車時低頭看手機的人們。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2Fe666%2Flive%2F47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg.webp&q=75)
 
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 
@@ -555,8 +551,6 @@ Nvidia（輝達；英偉達）執行長黃仁勳在美國國會聽證會上，�
 他在婚外情曝光後曾辭去執行長一職，但離任僅11天便恢復原職。
 
 黃仁勳承認婚外情，向議員表示他與她有過性關係，但否認向她透露敏感資訊，也否認知道她是中國間諜。
-
-![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 被問及是否相信與黃樂有關聯的公司Megaspeed曾向中國企業轉移晶片時，黃仁勳回答：「根據我們的調查，我們沒有發現證據顯示這些指控屬實。」
 
@@ -1436,8 +1430,6 @@ Christy全家居於最先起火的宏昌閣，她的丈夫逃生時在樓梯間�
 
 遺屬的聲音能否被聽見？市民可否集體悼念？對於會否舉行官方悼念活動，政府一直未有明確表態。
 
-![獨自用餐的日本女性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F0386%2Flive%2F334c4570-f145-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
-
 至周年兩日前（周二），政務司司長陳國基表示，坊間已有悼念活動，政府不會舉辦官方活動，亦不會妨礙巿民參與合法悼念，又指留意網上有人呼籲藉機破壞，提醒市民小心選擇活動；若有破壞，政府會執法。
 
 BBC中文梳理大火發生至周年前夕的社會氛圍，遺屬與居民如何承受壓力，在前線記錄的新聞工作者又如何經歷言論空間的改變。
@@ -1763,6 +1755,8 @@ Christy問女兒：「那你現在在哪裡？」
 多位接受BBC中文採訪的白紙親歷者、研究中國社會運動的學者不約而同地提到同一個變化：城市裡供年輕人聚集、交談的空間，以及陌生人之間建立安全連結的場所，正在一個個消失。
 
 通過親歷者們、酒吧經營者和研究社會運動的學者，BBC中文試圖記錄這些空間如何消失，以及那些連結流向了哪裡。
+
+![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 ![一些電瓶車經過烏魯木齊中路，附近有圍欄，一些青年準備過馬路。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F66ff%2Flive%2Fcb3e5730-e7c5-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
 
@@ -2921,6 +2915,8 @@ BBC詢問專家，有哪些方法可以提高進入這種有些難以捉摸的�
 來自約克郡（Yorkshire）的凱薩琳，每個月至少一次到高級餐廳獨自用餐，單次花費通常在100至200英鎊之間。
 
 她表示，許多朋友是純素或素食者，而自己則是「非常愛吃肉的人」。
+
+![蔡天鳳Instagram照片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F660%2Fcpsprodpb%2F4220%2Flive%2F1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg.webp&q=75)
 
 「能夠自己出門選餐廳，不必先仔細查看菜單確認是否適合他們，我覺得很不錯。」
 

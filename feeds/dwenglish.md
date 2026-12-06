@@ -1,3 +1,33 @@
+## Some scientists have linked tear gas to reproduction issues
+
+*2026-12-06*
+
+Cramps, bleeding, even miscarriages: That is what respondents to a French survey described after being exposed to police tear gas. Is the harm caused by tear gas underestimated? And should it be banned?
+
+> 原文出處：[Some scientists have linked tear gas to reproduction issues](https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Chuck Schumer to retire from US Senate in 2029
+
+*2026-12-06*
+
+Chuck Schumer's planned departure opens two contests: who will fill his New York seat and who will lead the Senate Democrats after him.
+
+> 原文出處：[Chuck Schumer to retire from US Senate in 2029](https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Nigeria: At least 80 killed in attacks in Plateau State
+
+*2026-12-06*
+
+Scores were killed in attacks on communities attributed to bandits in the Barkin Ladi area. Central Nigeria has for years seen clashes between farmers and herders over land and resources.
+
+> 原文出處：[Nigeria: At least 80 killed in attacks in Plateau State](https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Huge car bomb exploded near Pakistani copper mine, officials say
 
 *2026-12-06*
@@ -165,36 +195,6 @@ Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be
 German President Frank-Walter Steinmeier has called for regional dialogue in a speech at the Doha Forum. German car manufacturers are seeing a decline as international competitors flourish, an analysis shows. Follow DW.
 
 > 原文出處：[Germany news: Steinmeier calls for Middle East dialogue on final trip](https://www.dw.com/en/germany-news-steinmeier-calls-for-middle-east-dialogue-on-final-trip/live-80147897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## China: Dozens killed as truck catches fire inside tunnel
-
-*2026-12-05*
-
-Most of the victims were on a bus that got blocked inside the tunnel after the truck caught fire, media reported.
-
-> 原文出處：[China: Dozens killed as truck catches fire inside tunnel](https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## India news: Dozens dead in Odisha after consuming illicit alcohol
-
-*2026-12-05*
-
-At least 34 people have died and 96 others are undergoing treatment after allegedly consuming spurious liquor in Odisha. DW has the latest.
-
-> 原文出處：[India news: Dozens dead in Odisha after consuming illicit alcohol](https://www.dw.com/en/india-news-dozens-dead-in-odisha-after-consuming-illicit-alcohol/live-80147575?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## US: Trump appoints UN ambassador Mike Waltz as press secretary
-
-*2026-12-05*
-
-Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it "one of the most prestigious positions, anywhere in the World."
-
-> 原文出處：[US: Trump appoints UN ambassador Mike Waltz as press secretary](https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
