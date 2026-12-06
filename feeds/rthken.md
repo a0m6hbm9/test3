@@ -1,10 +1,10 @@
-# RTHK English News (Hong Kong public broadcaster)（轉載彙整）
+# RTHK English News (Hong Kong public broadcaster)
 
 - 官方網站：https://news.rthk.hk/rthk/en/
-- 授權條款：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+- 授權條款：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 - 轉載條件：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 04:01 UTC
+- 最新文章時間：2026-12-06 03:52 UTC
 
 ## Fed expected to raise rates this week
 
@@ -20,7 +20,7 @@ US Federal Reserve policymakers are set to meet this week with markets expecting
 
 Edited by Robert Kemp
 
-> 原文出處：[Fed expected to raise rates this week](https://news.rthk.hk/rthk/en/component/k2/1880467-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Fed expected to raise rates this week](https://news.rthk.hk/rthk/en/component/k2/1880467-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -38,7 +38,7 @@ A shark attacked a surfer Sunday off a beach in eastern Australia, with police s
 
 Edited by Robert Kemp
 
-> 原文出處：[Human remains found after shark attack in NSW](https://news.rthk.hk/rthk/en/component/k2/1880465-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Human remains found after shark attack in NSW](https://news.rthk.hk/rthk/en/component/k2/1880465-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -52,11 +52,11 @@ Water Supplies Department suffers data leak
 
 The Water Supplies Department said affected users are corporate or organisation accounts, and not individuals.
 
-The Water Supplies Department says hackers accessed its e-Application System via email. It said affected users are corporate or organisation accounts, and not individuals. In a statement late on Saturday, it said hackers had accessed five applications: Water Efficiency Labelling, Drinking Devices Labelling (Drinking Water Dispensers and Filters), General Acceptance of Pipes and Fittings, Quality Water Supply for Buildings (Fresh water and Flushing Water), and conducting activities in waterworks areas/buildings. All have now been suspended. The department said, as a result of the hack, its system might have sent emails containing verification codes to affected users. It also confirmed that two had received such emails. The e-Application System contains data on about 1,400 users. This includes company names, contact persons' names, contact telephone numbers, correspondence addresses, fax numbers, and email addresses. The department said the incident took place on Thursday. It said it had contacted the police, the Office of the Privacy Commissioner for Personal Data, and the Digital Policy Office.
+The Water Supplies Department says hackers accessed its e-Application System via email. It said affected users are corporate or organisation accounts, and not individuals. In a statement late on Saturday, it said hackers had accessed five applications: Water Efficiency Labelling, Drinking Devices Labelling (Drinking Water Dispensers and Filters), General Acceptance of Pipes and Fittings, Quality Water Supply for Buildings (Fresh water and Flushing Water), and conducting activities in waterworks areas/buildings. All have now been suspended. The e-Application System contains data on about 1,400 users. This includes company names, contact persons' names, contact telephone numbers, correspondence addresses, fax numbers, and email addresses.
 
 Edited by Robert Kemp
 
-> 原文出處：[Water Supplies Department suffers data leak](https://news.rthk.hk/rthk/en/component/k2/1880464-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Water Supplies Department suffers data leak](https://news.rthk.hk/rthk/en/component/k2/1880464-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -74,7 +74,7 @@ The final section of the Central Kowloon Bypass opened to traffic at 7 o'clock t
 
 Edited by Robert Kemp
 
-> 原文出處：[Central Kowloon Bypass opens to traffic](https://news.rthk.hk/rthk/en/component/k2/1880461-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Central Kowloon Bypass opens to traffic](https://news.rthk.hk/rthk/en/component/k2/1880461-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -92,7 +92,7 @@ A firing squad executed Fort Hood gunman Nidal Hasan on Saturday for a deadly 20
 
 Edited by Robert Kemp
 
-> 原文出處：[US Army executes Fort Hood shooter Nidal Hasan](https://news.rthk.hk/rthk/en/component/k2/1880458-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[US Army executes Fort Hood shooter Nidal Hasan](https://news.rthk.hk/rthk/en/component/k2/1880458-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -110,7 +110,7 @@ Manchester United beat Coventry 3-1 to clinch Mauricio Pochettino's first win as
 
 Edited by Robert Kemp
 
-> 原文出處：[Man United notch up rare victory after player siege](https://news.rthk.hk/rthk/en/component/k2/1880456-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Man United notch up rare victory after player siege](https://news.rthk.hk/rthk/en/component/k2/1880456-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -128,7 +128,7 @@ Coventry City fans wait outside the stadium before the match as kick off is dela
 
 Manchester United's Premier League match against Coventry on Saturday was delayed after United players and staff were barricaded inside the club's training ground by angry supporters. United sit second bottom of the Premier League, having failed to win in their last 11 Premier League matches. Fan protests calling for a change of ownership at the 20-time English champions have escalated with the club at risk of being relegated for the first time since 1974. "Due to unforeseen circumstances, today's kick-off is delayed. Further updates will be provided as soon as possible," United said in a statement less than an hour ahead of the scheduled 1500GMT kick-off time (2300 Hong Kong time). New manager Mauricio Pochettino has lost all three of his league games in charge since replacing the sacked Michael Carrick last month. Pochettino was seen remonstrating with supporters at the gates of the club's Carrington training ground as twice his players and staff had to abort attempts to make their way to Old Trafford. United director of football Jason Wilcox and performance director Sam Erith left the club this week in the latest shake-up to try and turn around the club's fortunes. But it is more fundamental change at the top of the club that supporters are demanding. Despite fierce and persistent protests over two decades, the US-based Glazer family still hold a majority stake in the club, which Malcolm Glazer bought via a leveraged takeover in 2005, saddling United with huge debts. Any hopes that the arrival of British billionaire Jim Ratcliffe as a minority owner in 2024 would signal a new dawn have since faded. Ratcliffe, founder and chairman of industrial giant INEOS, has overseen cost-cutting measures, including widespread redundancies, and hiked up ticket prices, but the club's debt has still soared above £1.1 billion. United have not contended for the Premier League or Champions League since former manager Alex Ferguson retired in 2013. But their awful start to this season has hit a new low. Police and security personnel were in attendance at Carrington in a bid to end the impasse. "We are currently in attendance at #mufc training ground in Trafford, to assist security at the facility with an ongoing protest," Greater Manchester Police said in a statement. "Officers will be present to help facilitate the protection of the site, the right to peaceful protest, and the safety of those in the area." Coventry, who sit seven points ahead of United in the table, did arrive at Old Trafford as scheduled. (AFP)
 
-> 原文出處：[Man Utd v Coventry match delayed by fan protest](https://news.rthk.hk/rthk/en/component/k2/1880447-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Man Utd v Coventry match delayed by fan protest](https://news.rthk.hk/rthk/en/component/k2/1880447-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -146,7 +146,7 @@ Silver medallist Yu Zidi (left), gold medallist Jenna Forrester and bronze medal
 
 French superstar Léon Marchand and US sensation Kate Douglass both set world records at the short-course world swimming championships in Beijing on Saturday. Four-time Olympic champion Marchand destroyed the men's 400m medley world record by more than two seconds to win in a stunning 3min 52.23sec to clinch gold. The 24-year-old comfortably held off Russia's Ilia Borodin, who finished 4.38sec behind for second, and Italy's Alberto Razzetti in third. Marchand's dazzling victory, his third of the week, ended Ryan Lochte's longstanding championship record of 3min 55.5sec set in Dubai in 2010. In the women's 400m medley, Australia's Jenna Forrester held off a challenge by China's 14-year-old star Yu Zidi to win in 4min 22.36sec. The 23-year-old pulled ahead in the backstroke to finish 00.29 seconds faster than Yu, who set an Asian record and beat third-placed Agostina Hein of Argentina by just one-hundredth of a second. Douglass, 25, smashed the women's 50m freestyle world record - twice. She delivered a blistering 22.65sec in the semi-finals, shaving 0.04 seconds from her time in the qualifying heats hours earlier, which had been an all-time best. The Olympic champion later powered the United States to gold in the mixed 4x100m medley relay, anchoring the team to a 3min 24.88sec finish and a world record, lowering the mark by more than five seconds. Her team-mate Gretchen Walsh crushed the 100m butterfly with a dominant 53.20sec, edging the next best by more than a second. The whole podium had reason to celebrate. Second-placed Roos Vanotterdijk of Belgium claimed a European record with 54.46sec and China's Zhang Yufei notched an Asian record of 54.72sec in third. France's Maxime Grousset won the men's 100m fly in 47.80sec, with Hungary's Hubert Kos 0.03sec behind to take silver and Switzerland's Noe Ponti grabbing bronze. Australia's Samuel Short won gold in the men's 800m freestyle with a championship record 7min 23.18sec, edging out Ireland's Daniel Wiffen in second and Germany's Sven Schwarz in third. (AFP)
 
-> 原文出處：[Marchand and Douglass shatter world records in Beijing](https://news.rthk.hk/rthk/en/component/k2/1880446-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Marchand and Douglass shatter world records in Beijing](https://news.rthk.hk/rthk/en/component/k2/1880446-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -162,7 +162,7 @@ Evening News on TV32 - Dec 5
 
 Top stories for Saturday, Dec 5, 2026
 
-> 原文出處：[Evening News on TV32 - Dec 5](https://news.rthk.hk/rthk/en/component/k2/1880437-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Evening News on TV32 - Dec 5](https://news.rthk.hk/rthk/en/component/k2/1880437-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -180,7 +180,7 @@ The JoyYou Card is gaining wider merchant participation with its numbers hitting
 
 Hong Kong's Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou Card set to take over as proof of one's entitlements to senior concessions under a "one card for all" push. The Social Welfare Department said the last day for applications by residents aged 65 or above for the Senior Citizen Card will be January 31. First introduced in 1994 to give residents aged 65 and above proof of age for discounts, the card is being phased out as the JoyYou Card – a personalised Octopus card used for the HK$2 public transport fare concession scheme and held by 2.72 million people aged 60 and over – gains wider merchant participation. Existing Senior Citizen Card holders can keep their cards though anyone wanting a JoyYou Card – including for schemes or offers tied to the card – still needs to apply for one separately. The department said the Senior Citizen Card "no longer serves a practical purpose," adding that its functions can be merged with those of the JoyYou Card so older residents can enjoy concessions simply by presenting their JoyYou Card.
 
-> 原文出處：[Senior Citizen Card era to end as JoyYou comes of age](https://news.rthk.hk/rthk/en/component/k2/1880432-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Senior Citizen Card era to end as JoyYou comes of age](https://news.rthk.hk/rthk/en/component/k2/1880432-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -198,7 +198,7 @@ The Tianwen-2 probe landed and collected samples from asteroid 2016HO3. Photo co
 
 China's Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 on Saturday, according to the China National Space Administration. The probe, at an altitude of 30 metres above the asteroid, used autonomous navigation and control to match the asteroid's rotational velocity and attitude, aligning itself with the sampling site. It then descended vertically and made high-precision contact with the sampling area at 11.59am. Employing a sampling device with brushes and high-velocity gas, the probe collected samples before lifting off again, the agency said. Video data from the probe's sampling-process monitoring camera confirmed the samples were successfully acquired, it said. China launched its first asteroid sample-return mission, Tianwen-2, on May 29, 2026, aiming to achieve multiple goals over a decade-long expedition: collecting samples from the near-Earth asteroid 2016HO3 and exploring the main-belt comet 311P, which is more distant than Mars. After rendezvousing with the asteroid in July this year, the Tianwen-2 probe conducted scientific exploration at various altitudes above the asteroid, acquiring high-resolution images, spectral data and thermal radiation data. By analysing and studying the acquired data, the mission team determined the asteroid's orbit, rotational characteristics, shape and size, morphological features and surface properties. Known as a quasi-satellite of Earth, asteroid 2016HO3 orbits the sun and appears to circle around Earth as well, remaining a constant companion to our planet. Dubbed as "cosmic fossils," asteroids preserve critical information about the solar system's infancy, scientists say. The study of 2016HO3 is akin to opening a window to the early history of the solar system, offering significant scientific value for unraveling the material composition, formation processes and evolutionary trajectory of the solar system in its primordial phase. As the first spacecraft in history to approach asteroid 2016HO3 for close-up investigation, Tianwen-2 has overcome the limitations of previous ground-based and space telescope observations in terms of accuracy, deepening humanity's scientific understanding of near-Earth asteroids. The asteroid has complex rotational characteristics and is the smallest celestial body ever sampled internationally, making the operation extremely difficult and risky. Before embarking on its return journey to Earth in April, 2027, the Tianwen-2 mission will continue to perform sampling operations and scientific exploration, provided that the spacecraft's safety can be ensured, the agency said. After completing the sampling, the spacecraft will fly back to the vicinity of Earth. A return capsule will separate from the main probe and is expected to deliver the samples to Earth by the end of 2027. The main probe will then continue its voyage to rendezvous with the more distant target, the main-belt comet 311P, to carry out subsequent exploration tasks. (Xinhua)
 
-> 原文出處：[Tianwen-2 collects sample from Earth-circling asteroid](https://news.rthk.hk/rthk/en/component/k2/1880429-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Tianwen-2 collects sample from Earth-circling asteroid](https://news.rthk.hk/rthk/en/component/k2/1880429-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -214,7 +214,7 @@ The Hong Kong Institute of Certified Public Accountants says it is investigating
 
 The Hong Kong Institute of Certified Public Accountants has reported a data breach, with the personal information of around 110,000 current, former and student members exposed. In a statement, the accounting body said it detected the cybersecurity incident on Friday involving unauthorised access to personal data. The compromised information includes names, identity document numbers, correspondence addresses, phone numbers and email addresses. The institute said it has reported the incident to the Office of the Privacy Commissioner for Personal Data, the Accounting and Financial Reporting Council and the police. The full scope of the impact is subject to further investigation, the institute said, adding that affected individuals will be notified. The accounting body added that it has taken urgent remedial measures, including strengthening its firewall and network monitoring protection, resetting relevant system and account passwords, and launching a comprehensive investigation and system security assessment. Members are urged to be on the alert for suspicious phone calls, emails, text messages or links. The Accounting and Financial Reporting Council said it has ordered the institute to submit a report within four weeks, adding that it will closely monitor remediation efforts to ensure legal and regulatory standards are maintained and the interests of the profession and the public are protected.
 
-> 原文出處：[110,000 put on alert after hacking of accounting body](https://news.rthk.hk/rthk/en/component/k2/1880421-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[110,000 put on alert after hacking of accounting body](https://news.rthk.hk/rthk/en/component/k2/1880421-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -230,7 +230,7 @@ Prime Minister Shehbaz Sharif says security forces have been directed 'to ensure
 
 Separatist militants launched a deadly attack on the major Reko Diq mining site in southwestern Pakistan, authorities said on Saturday, with Australia confirming two of its nationals were among around 30 hostages seized at the Canadian-run project. The provincial government in resource-rich Balochistan said eight people were killed and 14 others wounded in the attack and ensuing clashes at the gold and copper mine operated by Canada's Barrick Mining Corporation with security forces continuing operations to free roughly two dozen hostages. Pakistan's army has been battling growing insurgencies in the country's border regions. The latest attack, claimed by an ethnic separatist group, could strike a blow to Islamabad's attempts, backed by the powerful military, to attract international investment in its potentially lucrative but under-developed mining sector. Balochistan, Pakistan's poorest and largest province, is home to some of the world's biggest untapped copper reserves and an estimated value of trillions of dollars' worth of mineral resources beneath its surface. The province's chief minister Sarfraz Bugti said one security personnel member and four civilians were killed during the attack and subsequent fighting and four security personnel and 10 civilians were wounded. Three militants were also killed, Bugti said, adding security forces were carrying out an operation to ensure the release of "two dozen hostages including [a] few foreigners" with around 950 people already rescued from the site. A spokesperson for Australia's foreign ministry said "at least two Australians are among 30 miners reportedly taken hostage" at the project, adding it was in close contact with both Pakistani officials and Barrick. Pakistan's Prime Minister Shehbaz Sharif said the safe recovery of hostages was the "top priority" and authorities in Balochistan and security forces had been directed "to ensure the safety of all abductees during the ongoing operation". The Balochistan Liberation Front claimed responsibility and its spokesman said the separatist group's fighters had entered the mining site after detonating explosives that destroyed an entrance gate. Footage released by the front appeared to show a group of hostages, including foreign nationals, being held. One of the hostages who spoke to the camera said he was Australian, while two others spoke with South African accents. The provincial government initially blamed the attack on the Balochistan Liberation Army, another separatist militant group. "The targeting of Pakistani and foreign nationals engaged in economic and development activities is a reprehensible and unacceptable act of terrorism by this Indian proxy," Balochistan's provincial government said in the statement. Reko Diq, a vast copper and gold mining project, lies around 500 kilometres west of the provincial capital Quetta, near Pakistan's borders with Iran and Afghanistan. Toronto-headquartered Barrick said in a statement the safety of staff was its "utmost priority" and it was "working closely with local government authorities to respond". In April, the firm said it was reviewing "all aspects" of the Reko Diq project, still in the development phase, "in light of the escalation of security risks and increased security incidents", threatening to delay the start of production originally scheduled for 2028. Barrick holds a 50 percent stake in the project, with the remainder owned by Pakistani federal government firms and Balochistan's provincial government. (AFP)
 
-> 原文出處：[Multiple killed in Pakistan mine hostage standoff](https://news.rthk.hk/rthk/en/component/k2/1880423-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Multiple killed in Pakistan mine hostage standoff](https://news.rthk.hk/rthk/en/component/k2/1880423-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -246,7 +246,7 @@ Rory McIlroy hits out of a bunker during the third round of the Australian Open.
 
 A rock-solid Joaquin Niemann opened up a four-shot lead at the Australian Open on Saturday, with Rory McIlroy nine off the pace and the world number two conceding he is too far behind to make a title run. Chile's Niemann, the 2023 champion, nailed six birdies to a single bogey in a clinical 66 to be 13-under for the DP World Tour event at Kingston Heath in Melbourne. It left him four clear of South Korea's An Byeong-hun (67), veteran Marc Leishman (69) and fellow Australian Elvis Smylie, who hit 64 to equal the course record. Thailand's Kiradech Aphibarnrat carded 67 to be a shot further back. Back-to-back Masters winner McIlroy, playing his first tournament since securing a record-equalling eighth Race to Dubai, carded 69 with three birdies to one bogey. He started well and was only four shots behind after picking up shots at the fourth and sixth. But the Northern Irishman sprayed his tee shot into the trees on the par-4 ninth and declared it unplayable, taking a drop and doing well to only post a bogey. Another birdie on the next got him back on track before a run of eight pars to finish. "I definitely feel the way I've played the last two days, I haven't got the most out of my game," he said. Elsewhere, Tiger Woods struggled through another rocky round of his return to competitive golf, firing a three-over-par 75 at the PGA Tour's Hero World Challenge in the Bahamas. The 15-time major champion, playing in his first tournament since missing the cut at the 2024 British Open, made five bogeys and two birdies to reach the halfway stage at eight-over par 152. Woods had marked his return to golf in Thursday's first round at Albany Golf Club with a five-over 77. (AFP)
 
-> 原文出處：[Niemann four clear at Aus Open as McIlroy slips behind](https://news.rthk.hk/rthk/en/component/k2/1880424-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Niemann four clear at Aus Open as McIlroy slips behind](https://news.rthk.hk/rthk/en/component/k2/1880424-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -262,7 +262,7 @@ Christine Choi says the number of mainland participating institutions has grown 
 
 Secretary for Education Christine Choi said on Saturday the government would continue to support students pursuing further studies on the mainland. Speaking at the Mainland Higher Education Expo 2027/28 at the Convention and Exhibition Centre in Wan Chai, she noted that a scheme facilitating Hong Kong students pursuing tertiary education on the mainland has entered its 16th year, benefiting tens of thousands of youngsters. “The admission network has continued to expand, growing from about 60 participating institutions at its inception to 169 institutions for the 2027/28 academic year, spanning across 21 provinces, municipalities and two autonomous regions on the mainland,” Choi said. More top mainland institutions, she pointed out, have joined the scheme and the range of programmes has become more diverse. The government, Choi said, will continue to offer support by providing financial assistance to eligible students, disseminating internship and employment information, and organising career guidance talks to help students make the campus to workplace transition. Zhang Jin, deputy director-general at the Ministry of Education's department of international cooperation and exchanges, stressed that the ministry attaches great importance to educational exchanges and cooperation between the mainland and Hong Kong. Around 34,000 Hong Kong students are currently studying at mainland higher education institutions, she said, adding that roughly 47 percent of last year's secondary six graduates who pursued higher studies outside the SAR chose the mainland. She said the ministry would continue to support the development of Hong Kong's education sector, providing students with quality higher-education resources and wide-ranging opportunities for development.
 
-> 原文出處：[Students get aid pledge as mainland uni options boom](https://news.rthk.hk/rthk/en/component/k2/1880410-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Students get aid pledge as mainland uni options boom](https://news.rthk.hk/rthk/en/component/k2/1880410-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -280,7 +280,7 @@ Horace Cheung says the Pilot Scheme on Sports Dispute Resolution has settled fou
 
 Hong Kong's pilot scheme for resolving sports disputes is gaining traction in its first year, having already settled four cases with over a dozen more currently being processed. Speaking on a Commercial Radio programme, Deputy Secretary for Justice Horace Cheung said the strong early uptake shows athletes and sports bodies were actively turning to the scheme as a faster, lower-cost alternative to court battles. Confidentiality is a crucial component of the scheme, he noted, giving parties the confidence to come forward and address their disputes. "For athletes and coaches, given their relationships with sports associations – and the fact that these associations are often very sensitive about such matters – the prospect of a dispute being aired publicly in open court is the worst-case scenario," Cheung said. "It could cause significant damage to their reputations. Therefore, the principle of confidentiality is very important." Launched late last year, the Pilot Scheme on Sports Dispute Resolution – which makes up of 53 mediators and 43 arbitrators from 23 jurisdictions – serves as the city's first dedicated mechanism for sports-related conflicts, operating on a "mediation first, arbitration next" model. Applications and evidence are submitted through an online platform, which Cheung said is especially convenient for athletes training or competing overseas. He added that the initiative is central to Hong Kong's broader push to establish itself as an international hub for sports law. "Our objective is to establish Hong Kong as an international hub for legal dispute resolution, and the resolution of sports-related disputes is a key part of this vision," Cheung said. "Over the next few years, we aim to actively build an ecosystem for sports dispute resolution here in Hong Kong – ensuring that when it comes to resolving sports disputes, especially within Asia, Hong Kong is the go-to destination." In a further boost for that goal, the Asian Sports Lawyers Association, led by the Olympic Council of Asia, will sign an agreement on Tuesday to establish its headquarters and secretariat in the city.
 
-> 原文出處：[Game on for sports dispute resolution pilot](https://news.rthk.hk/rthk/en/component/k2/1880417-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Game on for sports dispute resolution pilot](https://news.rthk.hk/rthk/en/component/k2/1880417-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -296,7 +296,7 @@ Mike Waltz and wife Julia Nesheiwat react during a keynote address by Donald Tru
 
 US President Donald Trump said United Nations ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary. Trump made the announcement on social media on Friday night, saying “Mike is Highly Respected by all, and has done a FANTASTIC job in every capacity”. Waltz is slated to start on January 1, he said on the same day that Waltz and his wife were present at a defence forum in California where Trump gave a keynote address. Waltz, a retired Army National Guard officer and war veteran, was the first Green Beret elected to the US House, where he served three terms representing an east-central Florida district. Trump picked him as his national security adviser at the start of his second term. But Waltz's tenure was derailed by a security scandal when he added the editor-in-chief of The Atlantic to a group chat with US Defense Secretary Pete Hegseth, US Vice President JD Vance, US Secretary of State Marco Rubio and Tulsi Gabbard, who was then Trump’s director of national intelligence. Trump didn’t fire him, but instead moved Waltz to the United Nations. (AP)
 
-> 原文出處：[Trump picks UN envoy to be White House press secretary](https://news.rthk.hk/rthk/en/component/k2/1880411-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Trump picks UN envoy to be White House press secretary](https://news.rthk.hk/rthk/en/component/k2/1880411-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -314,7 +314,7 @@ The full commissioning of the Central Kowloon Bypass will enable more convenient
 
 Edited by Robert Kemp
 
-> 原文出處：[Completion of bypass &#039;to bring momentum to economy&#039;](https://news.rthk.hk/rthk/en/component/k2/1880400-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Completion of bypass &#039;to bring momentum to economy&#039;](https://news.rthk.hk/rthk/en/component/k2/1880400-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -332,7 +332,7 @@ An F-16 fighter jet crashed in the Middle East, but the pilot is “fine” and 
 
 Edited by Robert Kemp
 
-> 原文出處：[US pilot rescued after F-16 jet crashes in Hormuz](https://news.rthk.hk/rthk/en/component/k2/1880404-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[US pilot rescued after F-16 jet crashes in Hormuz](https://news.rthk.hk/rthk/en/component/k2/1880404-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -350,7 +350,7 @@ The US Supreme Court has declined to halt the execution of Nidal Hasan, clearing
 
 Edited by Robert Kemp
 
-> 原文出處：[Top court clears way for execution of Fort Hood killer](https://news.rthk.hk/rthk/en/component/k2/1880398-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Top court clears way for execution of Fort Hood killer](https://news.rthk.hk/rthk/en/component/k2/1880398-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -366,7 +366,7 @@ A blaze in a tunnel on an expressway in Fujian killed at least 26 people who wer
 
 Edited by Robert Kemp
 
-> 原文出處：[Twenty-six killed in Fujian expressway tunnel fire](https://news.rthk.hk/rthk/en/component/k2/1880402-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Twenty-six killed in Fujian expressway tunnel fire](https://news.rthk.hk/rthk/en/component/k2/1880402-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -380,7 +380,7 @@ Commissioner for Belt and Road Nicholas Ho said on Saturday that Hong Kong will 
 
 Edited by Robert Kemp
 
-> 原文出處：[Hong Kong to consolidate trade ties with Asean](https://news.rthk.hk/rthk/en/component/k2/1880394-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Hong Kong to consolidate trade ties with Asean](https://news.rthk.hk/rthk/en/component/k2/1880394-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -398,7 +398,7 @@ Sharp drops for stocks tied to the artificial intelligence industry on Friday wi
 
 Edited by Robert Kemp
 
-> 原文出處：[US markets end lower as AI concerns unsettle investors](https://news.rthk.hk/rthk/en/component/k2/1880383-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[US markets end lower as AI concerns unsettle investors](https://news.rthk.hk/rthk/en/component/k2/1880383-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -418,7 +418,7 @@ John Bolton, who served as Donald Trump's national security advisor before becom
 
 Edited by Robert Kemp
 
-> 原文出處：[John Bolton sentenced to six months in jail](https://news.rthk.hk/rthk/en/component/k2/1880382-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[John Bolton sentenced to six months in jail](https://news.rthk.hk/rthk/en/component/k2/1880382-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -434,7 +434,7 @@ Economists estimate that the US economy needs to create anywhere from zero to 40
 
 The US economy unexpectedly lost jobs in November, but the unemployment rate fell to four percent, suggesting that the labour market was not rapidly deteriorating. Nonfarm payrolls dropped by 6,000 jobs last month after rising by a downwardly revised 144,000 in October, the Labor Department's Bureau of Labor Statistics said on Friday. Economists polled by Reuters had forecast payrolls advancing by 90,000 jobs after a previously reported 165,000 jump in October. Estimates ranged from 50,000 to 210,000 jobs added. Some economists said nonfarm payrolls were boosted in the last quarter by increased government spending, with the funds deployed in the private sector. November's midterm elections, which were marked by record spending by both Republicans and Democrats, also powered job growth, especially in October. Economists estimate that the economy needs to create anywhere from zero to 40,000 jobs per month to keep up with growth in the working-age population. The so-called breakeven rate has declined from above 150,000 in 2024 as retirements accelerate and the Trump administration cracks down on immigration. The unemployment rate fell from 4.1 percent in October. It has dropped from 4.5 percent in November 2025, reflecting a smaller workforce. Economists expected the Federal Reserve to raise interest rates next Wednesday. Financial markets are leaning towards another hike in January, CME's FedWatch tool showed. November's employment report, which also showed wages maintained a moderate pace of growth last month, could cast doubts on some economists' belief that the labour market was tightening, a theme that gained traction after the Labor Department reported on Thursday that first-time applications for unemployment benefits dropped to a 57-1/2-year low last week. The government also reported this week that job openings increased to a near 2-1/2-year high of 7.739 million in October, translating to 1.09 jobs for every unemployed person. Economists say a smaller workforce and uncertainty, some of it related to AI and the drawn-out US-Israeli war with Iran, are holding back companies from filling those jobs. Young Americans have virtually been locked out of the labour market. Robust domestic demand, mostly consumer spending and businesses aggressively investing in AI, is limiting job cuts. (Reuters)
 
-> 原文出處：[US economy unexpectedly shed jobs in November](https://news.rthk.hk/rthk/en/component/k2/1880365-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[US economy unexpectedly shed jobs in November](https://news.rthk.hk/rthk/en/component/k2/1880365-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -450,7 +450,7 @@ Cathay says it would continue to closely monitor the evolving situation in the M
 
 Cathay Pacific has extended its suspension of flights to and from Dubai and Riyadh until March 27, citing the latest developments in the Middle East. The move pushes back the previous end date of January 31. The city's flagship carrier said affected passengers will be offered the choice to rebook, reroute or refund their tickets. Passengers have until May 31 to make a new booking, and they will have to travel by July 31. Cathay said it would continue to closely monitor the evolving situation in the Middle East.
 
-> 原文出處：[Cathay extends Dubai, Riyadh flight suspension](https://news.rthk.hk/rthk/en/component/k2/1880362-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Cathay extends Dubai, Riyadh flight suspension](https://news.rthk.hk/rthk/en/component/k2/1880362-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -466,7 +466,7 @@ HKMU says it attaches great importance to the incident, and offered deep apologi
 
 Hong Kong Metropolitan University (HKMU) on Friday confirmed a data breach after hackers broke into its IT systems, making it the latest institution in the city to be hit by a cyberattack. The Office of the Privacy Commissioner for Personal Data (PCPD) said it received notification of the data leak on November 9. Preliminary information indicated that the incident involved a hacker intrusion, with unauthorised people illegally breaking into the university’s IT systems. The watchdog said HKMU confirmed that more 670,000 people could potentially be impacted. The compromised personal data may include student numbers, Chinese and English names, dates of birth, and Hong Kong identity card and passport numbers. According to the PCPD, the university has disabled the functions of the affected systems and isolated them. It has also required affected users to reset their passwords, blocked suspicious IP addresses and engaged digital forensics experts to assist in the investigation. As of Thursday, the PCPD received two enquiries and two complaints related to the incident. In response to media enquiries, HKMU said it attached great importance to the incident, offered apologies to those potentially affected and had provided relevant security advice to them.
 
-> 原文出處：[HKMU says cyberattack affected 670,000](https://news.rthk.hk/rthk/en/component/k2/1880357-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[HKMU says cyberattack affected 670,000](https://news.rthk.hk/rthk/en/component/k2/1880357-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -482,7 +482,7 @@ Evening News on TV32 - Dec 4
 
 Top stories for Friday, Dec 4, 2026
 
-> 原文出處：[Evening News on TV32 - Dec 4](https://news.rthk.hk/rthk/en/component/k2/1880350-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Evening News on TV32 - Dec 4](https://news.rthk.hk/rthk/en/component/k2/1880350-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -502,7 +502,7 @@ An emergency that triggered a fire at Russia's main nuclear research centre in S
 
 Edited by Edmond Fong
 
-> 原文出處：[Five killed in fire at Russia&#039;s nuclear research hub](https://news.rthk.hk/rthk/en/component/k2/1880340-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Five killed in fire at Russia&#039;s nuclear research hub](https://news.rthk.hk/rthk/en/component/k2/1880340-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -522,7 +522,7 @@ The government has been urged to offer more support to middle-income families am
 
 Edited by Edmond Fong
 
-> 原文出處：[&#039;More help for middle-income families over childbirth&#039;](https://news.rthk.hk/rthk/en/component/k2/1880344-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[&#039;More help for middle-income families over childbirth&#039;](https://news.rthk.hk/rthk/en/component/k2/1880344-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -540,7 +540,7 @@ The government is proposing a producer responsibility scheme for beverage contai
 
 Edited by Edmond Fong
 
-> 原文出處：[Beverage makers to carry the can in recycling push](https://news.rthk.hk/rthk/en/component/k2/1880325-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Beverage makers to carry the can in recycling push](https://news.rthk.hk/rthk/en/component/k2/1880325-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -558,7 +558,7 @@ Mainland and Hong Kong stock benchmarks each fell more than 1 percent on Friday 
 
 Edited by Edmond Fong
 
-> 原文出處：[HK, regional markets retreat as OpenAI fuels AI fears](https://news.rthk.hk/rthk/en/component/k2/1880329-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[HK, regional markets retreat as OpenAI fuels AI fears](https://news.rthk.hk/rthk/en/component/k2/1880329-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -574,7 +574,7 @@ Last updated: 2026-12-04 HKT 21:55
 
 Edited by Edmond Fong
 
-> 原文出處：[13 FEHD staff arrested, suspended over leave &#039;fraud&#039;](https://news.rthk.hk/rthk/en/component/k2/1880335-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[13 FEHD staff arrested, suspended over leave &#039;fraud&#039;](https://news.rthk.hk/rthk/en/component/k2/1880335-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -592,7 +592,7 @@ The Constitution offers the fundamental legal basis for national development pla
 
 Edited by Edmond Fong
 
-> 原文出處：[Constitution powers national planning: CE](https://news.rthk.hk/rthk/en/component/k2/1880328-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Constitution powers national planning: CE](https://news.rthk.hk/rthk/en/component/k2/1880328-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -610,7 +610,7 @@ Philippine Vice President Sara Duterte took the stand in her impeachment trial o
 
 Edited by Edmond Fong
 
-> 原文出處：[Sara Duterte takes stand in impeachment trial](https://news.rthk.hk/rthk/en/component/k2/1880314-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Sara Duterte takes stand in impeachment trial](https://news.rthk.hk/rthk/en/component/k2/1880314-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -628,7 +628,7 @@ Supermarket chain Woolworths said on Friday cybercriminals gained access to a da
 
 Edited by Edmond Fong
 
-> 原文出處：[Woolworths hit as hackers access data on 14m customers](https://news.rthk.hk/rthk/en/component/k2/1880312-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Woolworths hit as hackers access data on 14m customers](https://news.rthk.hk/rthk/en/component/k2/1880312-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -644,7 +644,7 @@ Edited by Edmond Fong
 
 Edited by Edmond Fong
 
-> 原文出處：[&#039;Kwong family gets what they deserve’](https://news.rthk.hk/rthk/en/component/k2/1880318-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[&#039;Kwong family gets what they deserve’](https://news.rthk.hk/rthk/en/component/k2/1880318-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -660,7 +660,7 @@ Children use a damaged suspension bridge to cross Trishuli River in Nuwakot dist
 
 Nepal has started handing over the remains of victims killed in an August flood disaster to their families following the first confirmed DNA matches, officials said on Friday. The August 26 flood, caused by the collapse of a mountain glacier on the China-Nepal border which experts say was fuelled by climate change, killed more than 4,000 people and left nearly 2,000 missing. "We have sent 13 body identification reports to relevant districts for handover to their relatives," said Dharam Raj Uprety, chief of Nepal's disaster authority. "The districts will take the process forward for handover." Hundreds of foreigners are among the dead and missing, but all 13 people identified through DNA testing so far are Nepalis. The Himalayan nation faces a huge task identifying victims of one of its worst natural disasters. Authorities recovered more than 1,400 bodies, but only 112 were initially identified and returned to their families, with DNA testing now helping identify the rest. At Nepal's two forensic laboratories in the capital Kathmandu, experts are analysing more than 3,300 DNA samples, taken from recovered bodies and their relatives. "It is a challenging process," said Mukul Pradhan, spokesman at the National Forensic Science Laboratory. "The pool of samples we are dealing with is very large, and the task of finding the match is not straightforward." Nepal has buried more than 1,200 bodies, carefully numbering and tagging them so they can be retrieved once a DNA match is made. Several countries sent forensic teams to help with the identification process. On Thursday Nepal declared as dead some 3,915 people previously listed as missing, taking the official death toll in the country to 4,027, with 1,370 unaccounted for. In China, the toll is 43 dead and 519 missing, according to state media. Among those declared dead in Nepal are 213 people from India, 85 from China, 69 from the United States, 54 each from Ukraine and Malaysia. There are also 33 dead from Australia, 32 from Britain, 27 from Canada and 11 from Russia, as well as nine citizens each from Singapore and South Korea – and several other nations. (Reuters)
 
-> 原文出處：[Nepal returns flood victims&#039; bodies after DNA matches](https://news.rthk.hk/rthk/en/component/k2/1880321-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Nepal returns flood victims&#039; bodies after DNA matches](https://news.rthk.hk/rthk/en/component/k2/1880321-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -682,7 +682,7 @@ Last updated: 2026-12-04 HKT 15:41
 
 Edited by Edmond Fong
 
-> 原文出處：[Trio found guilty of murdering Abby Choi](https://news.rthk.hk/rthk/en/component/k2/1880303-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Trio found guilty of murdering Abby Choi](https://news.rthk.hk/rthk/en/component/k2/1880303-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -700,7 +700,7 @@ Asian shares were set for a second week of gains as an AI rout calmed, ahead of 
 
 Edited by Edmond Fong
 
-> 原文出處：[Hang Seng Index slips amid wait on US jobs data](https://news.rthk.hk/rthk/en/component/k2/1880290-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Hang Seng Index slips amid wait on US jobs data](https://news.rthk.hk/rthk/en/component/k2/1880290-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -718,7 +718,7 @@ The Security Bureau led the disciplined services in a flag-raising ceremony on F
 
 Edited by Cecil Wong
 
-> 原文出處：[HK marks Constitution Day with flag-raising ceremony](https://news.rthk.hk/rthk/en/component/k2/1880291-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[HK marks Constitution Day with flag-raising ceremony](https://news.rthk.hk/rthk/en/component/k2/1880291-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -736,7 +736,7 @@ The Security Bureau warned on Thursday that some people and organisations who ha
 
 Edited by Cecil Wong
 
-> 原文出處：[Absconders working to destabilise HK, govt warns](https://news.rthk.hk/rthk/en/component/k2/1880278-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Absconders working to destabilise HK, govt warns](https://news.rthk.hk/rthk/en/component/k2/1880278-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -754,7 +754,7 @@ The number of Americans filing for unemployment benefits tumbled last week to th
 
 Edited by Cecil Wong
 
-> 原文出處：[US unemployment claims tumble to lowest since 1969](https://news.rthk.hk/rthk/en/component/k2/1880246-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[US unemployment claims tumble to lowest since 1969](https://news.rthk.hk/rthk/en/component/k2/1880246-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -772,7 +772,7 @@ Lamine Yamal will be out of action until after La Liga's Christmas break after p
 
 Edited by Cecil Wong
 
-> 原文出處：[Barca&#039;s Yamal out until new year with hamstring injury](https://news.rthk.hk/rthk/en/component/k2/1880248-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Barca&#039;s Yamal out until new year with hamstring injury](https://news.rthk.hk/rthk/en/component/k2/1880248-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -790,7 +790,7 @@ Tiger Woods struggled on Thursday in his long-awaited return to competitive golf
 
 Edited by Cecil Wong
 
-> 原文出處：[Tiger struggles to 77 in return to competitive golf](https://news.rthk.hk/rthk/en/component/k2/1880266-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Tiger struggles to 77 in return to competitive golf](https://news.rthk.hk/rthk/en/component/k2/1880266-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -808,7 +808,7 @@ Fulham held Tottenham to a 1-1 draw on Thursday, checking the momentum of their 
 
 Edited by Cecil Wong
 
-> 原文出處：[Fulham, Tottenham play to 1-1 draw in Premier League](https://news.rthk.hk/rthk/en/component/k2/1880268-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Fulham, Tottenham play to 1-1 draw in Premier League](https://news.rthk.hk/rthk/en/component/k2/1880268-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -828,7 +828,7 @@ Democratic People's Republic of Korea leader Kim Jong Un returned home on Friday
 
 Edited by Cecil Wong
 
-> 原文出處：[China visit advanced ties to new stage: Kim Jong Un](https://news.rthk.hk/rthk/en/component/k2/1880277-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[China visit advanced ties to new stage: Kim Jong Un](https://news.rthk.hk/rthk/en/component/k2/1880277-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -846,7 +846,7 @@ Deserts turned green. Forests turned to ash. Livestock dying in the dust. Across
 
 Edited by Cecil Wong
 
-> 原文出處：[Record El Nino fuels extremes as global heat rises](https://news.rthk.hk/rthk/en/component/k2/1880254-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Record El Nino fuels extremes as global heat rises](https://news.rthk.hk/rthk/en/component/k2/1880254-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -866,7 +866,7 @@ Nvidia boss Jensen Huang faced a bruising Senate grilling on Thursday, admitting
 
 Edited by Cecil Wong
 
-> 原文出處：[Nvidia chief acknowledges chips being smuggled abroad](https://news.rthk.hk/rthk/en/component/k2/1880258-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Nvidia chief acknowledges chips being smuggled abroad](https://news.rthk.hk/rthk/en/component/k2/1880258-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -884,4 +884,4 @@ Bitcoin slumped more than 12 percent on Thursday after US security agencies urge
 
 Edited by Cecil Wong
 
-> 原文出處：[Bitcoin slides after encryption alert, Nvidia dips](https://news.rthk.hk/rthk/en/component/k2/1880272-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong) and the public
+> 原文出處：[Bitcoin slides after encryption alert, Nvidia dips](https://news.rthk.hk/rthk/en/component/k2/1880272-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

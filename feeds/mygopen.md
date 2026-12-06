@@ -1,4 +1,4 @@
-# MyGoPen 麥擱騙（轉載彙整）
+# MyGoPen 麥擱騙
 
 - 官方網站：https://www.mygopen.com/
 - 授權條款：公益目的無償授權（非標準 CC 條款）

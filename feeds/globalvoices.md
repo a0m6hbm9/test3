@@ -1,4 +1,4 @@
-# Global Voices 全球之聲（繁體中文）（轉載彙整）
+# Global Voices 全球之聲（繁體中文）
 
 - 官方網站：https://zht.globalvoices.org/
 - 授權條款：CC BY 3.0

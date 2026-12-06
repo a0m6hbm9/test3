@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>台灣事實查核中心 TFC（轉載 feed）</title>
+    <title>台灣事實查核中心 TFC</title>
     <link>https://tfc-taiwan.org.tw/</link>
     <description>台灣事實查核中心 TFC 自動轉載 ─ 授權：非營利轉載授權（非標準 CC 條款）</description>
     <generator>rss_sources pipeline</generator>
