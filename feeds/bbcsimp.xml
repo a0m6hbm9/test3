@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>BBC News 中文（简体）（轉載 feed）</title>
+    <title>BBC News 中文（简体）</title>
     <link>https://www.bbc.com/zhongwen/simp</link>
     <description>BBC News 中文（简体） 自動轉載 ─ 授權：版权属英国广播公司（BBC）及公眾</description>
     <generator>rss_sources pipeline</generator>
@@ -57,6 +57,40 @@
 <p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。</p></body></html><hr/><p>📄 原文出處：<a href="https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&amp;at_campaign=rss">BBC News 中文（简体）</a><br/>⚖️ 授權條款：版权属英国广播公司（BBC）及公眾<br/>BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。<br/>🏛️ 公帑資助聲明：BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&amp;at_campaign=rss</guid>
       <pubDate>Sat, 05 Dec 2026 00:14:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？</title>
+      <link>https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>數學家與AI合作破解了數學屆中歷史最悠久的難題之一——黎曼猜想，但功勞歸誰呢？</description>
+      <content:encoded><![CDATA[<html><body><p>數學家與AI合作破解了數學屆中歷史最悠久的難題之一——黎曼猜想，但功勞歸誰呢？</p><p><img alt="一個男人在黑板上寫數學公式" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2Ffde7%2Flive%2F8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg.webp&amp;q=75"/></p>
+<p>超過四分之一個世紀以來，克萊數學研究所（Clay Mathematics Institute）承諾向能解決黎曼猜想（Riemann hypothesis）的人提供100萬美元（79萬英鎊）獎金。</p>
+<p>今年11月，一位數學專家宣布，他使用了Anthropic尚未發布的Claude聊天機器人版本，最終破解了這個問題。</p>
+<p>這是迄今AI在數學領域開創新天地的最有力的例子，同時也引發了一系列棘手問題，包括：當AI在重大新發現中扮演核心角色時，究竟應該由誰獲得這項成果的功勞？</p>
+<p>在解決方案由土耳其裔的美國數學家萊文特·阿爾珀格（Levent Alpöge）與Claude提供之前，黎曼猜想已困擾數學家超過160年。</p>
+<p>這一刻讓克萊數學研究所進入未知領域，一旦正式驗證程序完成，該把功勞頒給誰呢？「討論仍在進行。我們尚未決定，」研究所主席馬丁·布里奇森教授（Prof Martin Bridson）告訴BBC，並解釋這是前所未有的情況。</p>
+<p>他說：「獎項規則是在前AI時代制定的。」他形容過去幾個月AI在數學上的進展預示著一個「新紀元」。</p>
+<p>黎曼猜想涉及支配質數的隱藏模式，這是純數學中的重要問題，對現代密碼學與電腦科學也有重要影響。</p>
+<p>它在2000年被選為克萊數學研究所的千禧年獎問題（Millennium Prize Problems）之一，共七個該學科最棘手的問題——解決其中一個的人都有資格獲得100萬美元獎金。</p>
+
+
+
+
+<p>在Anthropic工作的阿爾珀格對Claude在其突破中的角色一直很公開，他表示AI系統在研究過程中經常「超越」他，讓他「感到敬畏」。</p>
+<p>事實上，除了黎曼猜想，另一個千禧年問題——納維-斯托克斯方程（Navier-Stokes Equation）——也可能在9月使用AI被破解。</p>
+<p>OpenAI宣布，它可能已解決該問題，但這項宣布所引起的反應卻更為負面。有人聲稱，OpenAI在研究過程中大量借鑑了其他人的研究成果，卻沒有充分承認這些貢獻。此外，這項解答目前仍未經人類以與黎曼猜想相同的可信程度加以驗證。</p>
+<p>據估計，這些AI巨頭正花費數千萬美元的AI運算來解決這些聲望很高的數學問題。</p>
+<p>但儘管如此，它凸顯了AI正在深刻改變數學的方式——這一趨勢在Anthropic週一宣布更多密碼學突破性研究時也顯而易見。</p>
+<p>這些事件在數學界及以外引發衝擊波，有些人如馬斯克（Elon Musk）暗示，這預示著AI能力進入新時代。</p>
+<p>「有各種情緒混合！」牛津大學數學家詹姆斯·梅納德教授（Prof James Maynard）說，他曾贏得該學科最著名的獎項——菲爾茲獎（Fields Medal）。</p>
+<p>「我非常興奮聽到這個問題已被解決，我真的想知道這個深層奧秘是什麼，以及黎曼猜想為真的解釋，」他告訴BBC。</p>
+<p>但他補充說，「由AI證明」有些「不太令人滿意」，他說，目前沒有人類真正完全理解它。</p>
+<p>他指出，「在某種意義上，數學在這裡是煤礦中的金絲雀」。</p>
+<p>「AI的能力不應被低估。就原始智力能力而言，人類能做的事，這些AI幾乎沒有做不到的，它將廣泛衝擊科學與社會。」他又說。</p>
+<p>他解釋，一度被認為需要數十年才能實現的科學突破，可能透過人工智慧的使用來得更快。</p>
+<p>「和許多人一樣，我也對此感到興奮，但與此同時，我也認同許多人對人工智能安全及其價值觀對齊問題的憂慮。這是一股巨大的力量。」他告訴BBC。</p>
+<p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。</p></body></html><hr/><p>📄 原文出處：<a href="https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&amp;at_campaign=rss">BBC News 中文（简体）</a><br/>⚖️ 授權條款：版权属英国广播公司（BBC）及公眾<br/>BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。<br/>🏛️ 公帑資助聲明：BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
+      <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sun, 06 Dec 2026 02:18:53 +0000</pubDate>
     </item>
     <item>
       <title>香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生</title>
@@ -461,63 +495,6 @@
 <p>此前獲聯合國教科文組織認可的飲食文化還包括地中海飲食和日本和食（Washoku）。</p></body></html><hr/><p>📄 原文出處：<a href="https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&amp;at_campaign=rss">BBC News 中文（简体）</a><br/>⚖️ 授權條款：版权属英国广播公司（BBC）及公眾<br/>BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。<br/>🏛️ 公帑資助聲明：BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&amp;at_campaign=rss</guid>
       <pubDate>Thu, 03 Dec 2026 04:06:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損</title>
-      <link>https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>烏克蘭總統澤連斯基形容，這次的無人機攻擊是「絕對蓄意、肆無忌憚且卑劣的俄羅斯恐怖行徑」。</description>
-      <content:encoded><![CDATA[<html><body><p>烏克蘭總統澤連斯基形容，這次的無人機攻擊是「絕對蓄意、肆無忌憚且卑劣的俄羅斯恐怖行徑」。</p><p><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F512xn%2Fp0pr2wml.jpg.webp&amp;q=75"/></p>
-<p>烏克蘭官員表示，俄羅斯發動致命無人機攻擊，造成烏克蘭各地至少25人喪生，德國駐基輔大使館也在此波攻擊中受損。</p>
-<p>在基輔，這波攻擊造成至少10人死亡、數十人受傷。烏克蘭總統澤連斯基（Volodymyr Zelensky）形容，這是俄羅斯「絕對蓄意、明目張膽且卑劣的恐怖行徑」。</p>
-<p>位於基輔市中心的烏克蘭國家歌劇院外牆受損，該院管弦樂團的一名成員罹難。德國方面表示，大使館外牆雖受損，但館內人員並未受傷。</p>
-<p>烏克蘭官員指出，週三稍早，俄羅斯對烏克蘭第二大城哈爾科夫（Kharkiv）的主要巴士總站發動攻擊，造成6人死亡、34人受傷。</p>
-<p>俄軍對烏克蘭南部札波羅熱（Zaporizhzhia）地區發動攻擊，造成4人死亡。同屬南部的敖德薩（Odesa）地區也有3人傷亡。</p>
-<p>在中部的波塔瓦（Poltava）地區，俄軍無人機襲擊了一座加油站，導致1人喪生。東部頓內茨克（Donetsk）地區的斯洛維揚斯克（Slovyansk）市也據報有1人死亡。</p>
-<p>烏克蘭內政部長伊萬·維希夫斯基（Ivan Vyhivskyi）表示，全國各地共有超過90人受傷。據烏克蘭國家緊急服務局指出，其中50人位於基輔。</p>
-<p>俄羅斯總統普京（Vladimir Putin）於2022年2月對烏克蘭發動全面入侵，迄今已拒絕了基輔及其歐洲盟友提出的所有停火建議。</p>
-
-
-
-
-<p><img alt="在俄羅斯無人機襲擊基輔烏克蘭國家歌劇院附近後，現場冒出濃煙，人們正將一名傷者撤離。照片攝於2026年12月2日。" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F3f34%2Flive%2Fe7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg.webp&amp;q=75"/></p>
-<p>基輔市長維塔利·克里契科（Vitaliy Klitshcko）表示，無人機墜落的殘骸導致市中心的車輛起火燃燒。</p>
-<p>烏克蘭國家歌劇院管弦樂團一名80歲團員喪生，另有多人受傷。官方隨即宣布暫停該劇團的所有活動。</p>
-<p>烏克蘭國家歌劇與芭蕾舞劇院藝術總監阿納托利·索洛維亞年科（Anatoly Solovyanenko）在臉書上表示：「在今天的攻擊中，我們共事多年的傑出同仁——獲頒『烏克蘭榮譽藝術家』稱號的奧列克桑德爾·約西波維奇·梅爾尼克（Oleksandr Iosipovich Melnyk）罹難，另有幾位同仁受傷。」</p>
-<p>根據國家歌劇院官網資料，梅爾尼克自1980年起便在該樂團擔任低音提琴手。</p>
-<p>網路上流傳的照片顯示，這場攻擊導致這座建於1901年、裝潢華麗的歌劇院內，窗戶、外牆及家具皆遭震碎或損毀。</p>
-<p>在烏克蘭國家歌劇院負責傳播事務的波赫達娜·米甚科夫斯卡（Bohdana Myshkovska）描述了俄軍發動攻擊時的情景，當時劇院工作人員正在排練一場聖誕演出。</p>
-<p>她告訴BBC：「我們聽到爆炸聲越來越近，大家面面相覷。」</p>
-<p>「接著天花板的灰泥開始剝落，表演者也聽到了窗戶碎裂的聲響。人們開始尖叫並奔逃。濃煙瞬間湧入，窗戶被震碎，舞台上也充滿了煙霧。」</p>
-<p><img alt="計程車司機德米特羅·赫里霍里耶夫（Dmytro Hryhoriev）坐在車內——該車擋風玻璃已有裂痕——地點位於基輔市中心的烏克蘭國家歌劇院附近。" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F962a%2Flive%2F236e8c90-ee83-11f1-a647-5d854ff6b6ff.jpg.webp&amp;q=75"/></p>
-<p>圖像來源， Mohamed Madi / BBC</p>
-<p>芭蕾舞者安德里·菲洛內茨（Andriy Filonets）向BBC表示，當俄軍無人機發動攻擊時，他與同事們正在歌劇院內排練。</p>
-<p>他說：「當時我們正在排練《白雪公主》，這部舞碼原定於本週六首演。遺憾的是，這已無法實現，因為所有演出都已暫停，而且我們不知道會暫停多久。」</p>
-<p>「我們非常幸運，沒有受傷。現場到處都是碎玻璃，衝擊力甚至讓牆壁劇烈震動。」</p>
-<p>歌劇院藝術總監阿納托利表示，梅爾尼克在這次攻擊中喪生，他是資深且備受推崇的同事，另有幾名員工受傷。</p>
-<p>阿納托利說：「目前我們被迫暫停工作。希望在不久的將來，我們能恢復演出。」</p>
-<p>計程車司機德米特羅·赫里霍里耶夫（Dmytro Hryhoriev）告訴BBC，當時他載著乘客行經歌劇院附近，一聲爆炸就在他們後方僅20公尺處發生；爆炸不僅損毀了他的車輛，還導致他短暫失去聽力。</p>
-<p>赫里霍里耶夫說，爆炸發生後，他的頭部至今仍感到疼痛，但能活下來真的非常幸運。</p>
-<p><img alt="位於烏克蘭基輔市中心的德國大使館建築，其窗戶出現破損（左上角）與龜裂（右下角）。" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F640%2Fcpsprodpb%2F4e0e%2Flive%2Fec999af0-ee75-11f1-99b6-a35a62fa4264.jpg.webp&amp;q=75"/></p>
-<p>烏克蘭外長安德里·西比哈（Andrii Sybiha）表示，他會見了德國外長約翰·瓦德普爾（Johann Wadephul）。西比哈形容，俄羅斯的攻擊導致德國大使館受損一事，是「蓄意的國家恐怖主義與恐嚇行徑」。</p>
-<p>西比哈在社群平台X上發文寫道：「我們向德國同仁表達聲援，並感謝他們勇敢的付出。」</p>
-<p>瓦德普爾證實，大使館的外牆受損，部分窗戶也被震碎。他補充說，攻擊發生時，所有使館人員都在避難。</p>
-<p>談到普京，瓦德普爾表示：「這個人根本不想談判，他只想持續轟炸。正因如此，我們必須繼續支持烏克蘭，即便身處險境也在所不辭。」</p>
-<p>德國駐烏克蘭大使鮑里斯·魯格（Boris Ruge）表示：「我們對今日攻擊事件的受害者及其家屬深表慰問」，並強調德國駐基輔大使館的工作將會持續進行。</p>
-<p>此前一天，英國首相貝安德（Andy Burnham）表示，俄軍一次襲擊所產生的彈片擊中了英國駐基輔大使官邸。</p>
-<p>他表示，這次襲擊於周二凌晨發生，造成英國駐烏克蘭大使尼爾．克朗普頓爵士（Sir Neil Crompton）的官邸受損，但所有工作人員均安全無恙。</p>
-<p>俄羅斯國防部週三表示，已對烏克蘭境內的「能源與後勤基礎設施」發動了攻擊。</p>
-<p>俄方稱，攻擊目標包括東北部城市蘇梅（Sumy）和南部港口城市敖德薩，此外在黑海上也擊中了一艘載有「軍民兩用貨物」的貨船。</p>
-<p>該報告並未提及針對基輔或哈爾基夫（Kharkiv）的攻擊行動。</p>
-<p>近幾個月來，俄羅斯加劇了對烏克蘭關鍵基礎設施的攻擊，目標包括發電設施與橋樑。</p>
-<p>基輔當局及其歐洲盟友指出，由於俄軍在漫長的戰線上未能取得重大戰果，普京正試圖透過讓數百萬平民在寒冬中面臨斷水斷電的困境，來瓦解烏克蘭的抵抗意志。</p>
-<p>週三，美國國務卿馬可·盧比奧（Marco Rubio）發出警告，指出俄羅斯對烏克蘭的戰爭正面臨「擴散」至其他地區的風險，這主要是由於無人機的使用日益頻繁，且戰火波及了並未直接參與衝突的國家。</p>
-<p>在布魯塞爾舉行的北約（NATO）外長會議前夕，盧比奧表示：「比當前這場戰爭更糟糕的情況，就是戰火蔓延到其他國家。」</p>
-<p>莫斯科與基輔雙方發射的無人機，經常誤入鄰國領土，不僅觸發了當地的空襲警報，也引發了關於衝突可能意外升級的擔憂。</p>
-<p>然而，這類事件在最近幾週內有增加的趨勢。</p>
-<p>俄羅斯的飛彈曾落入波蘭境內。丹麥也曾針對俄羅斯的破壞行動發出警告。此外，烏克蘭的無人機還擊中了位於利比亞外海及芬蘭灣的俄羅斯油輪。</p>
-<p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。</p></body></html><hr/><p>📄 原文出處：<a href="https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&amp;at_campaign=rss">BBC News 中文（简体）</a><br/>⚖️ 授權條款：版权属英国广播公司（BBC）及公眾<br/>BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。<br/>🏛️ 公帑資助聲明：BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people&#x27;s money; therefore, people get to use its contents for non-profit use cases.<br/>本文由程式自動整理轉載，如有出入一律以原文為準。</p>]]></content:encoded>
-      <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Thu, 03 Dec 2026 04:56:56 +0000</pubDate>
     </item>
     <item>
       <title>股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富</title>

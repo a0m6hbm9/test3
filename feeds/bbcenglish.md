@@ -1,10 +1,10 @@
-# BBC News English（英國廣播公司英文）（轉載彙整）
+# BBC News English（英國廣播公司英文）
 
 - 官方網站：https://www.bbc.com/news
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-05 23:50 UTC
+- 最新文章時間：2026-12-06 03:04 UTC
 
 ## US military executes Fort Hood attacker by firing squad
 
@@ -16,13 +16,33 @@ The execution, the first carried out by the US military since 1961, had been the
 
 
 ---
-## MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+## BBC speaks to journalist who witnessed Fort Hood firing squad execution
 
-*2026-12-05*
+*2026-12-06*
 
-In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "world of unpeace" that is "complex, contested" and "on an escalatory path".
+Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.
 
-> 原文出處：[MI6 chief accuses Russia of sabotage, assassinations and cyber attacks](https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[BBC speaks to journalist who witnessed Fort Hood firing squad execution](https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Jensen Huang's Senate grilling may be just a preview for what big tech has coming
+
+*2026-12-06*
+
+Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
+
+> 原文出處：[Jensen Huang's Senate grilling may be just a preview for what big tech has coming](https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Surfer dies in shark attack in eastern Australia
+
+*2026-12-06*
+
+Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.
+
+> 原文出處：[Surfer dies in shark attack in eastern Australia](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -36,13 +56,33 @@ Three foreign nationals and five Pakistanis have been killed in a militant attac
 
 
 ---
-## OpenAI and Anthropic say their discovery prompted US encryption warning
+## Two men die in Channel crossing after girl's death
 
 *2026-12-05*
 
-The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.
+Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.
 
-> 原文出處：[OpenAI and Anthropic say their discovery prompted US encryption warning](https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Two men die in Channel crossing after girl's death](https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## I let an AI agent organise my life and it became weirdly protective of me
+
+*2026-12-06*
+
+Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.
+
+> 原文出處：[I let an AI agent organise my life and it became weirdly protective of me](https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## 'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings
+
+*2026-12-06*
+
+Several of the papers look at a police investigation into “apparent inconsistencies" in evidence given at Lucy Letby’s trial.
+
+> 原文出處：['Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings](https://www.bbc.co.uk/news/articles/cmrlg44gd28do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -56,73 +96,63 @@ After the delay to the decision on Rosebank oil field, some are wondering if Bur
 
 
 ---
-## Two men die in Channel crossing after girl's death
+## The battle to boost children's speaking skills in the age of screens
 
-*2026-12-05*
+*2026-12-06*
 
-Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.
+The government says oracy should be the foundation of every lesson in English schools.
 
-> 原文出處：[Two men die in Channel crossing after girl's death](https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham
-
-*2026-12-05*
-
-Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.
-
-> 原文出處：[15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham](https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The battle to boost children's speaking skills in the age of screens](https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## New questions raised by BBC investigation into couple's limoncello poisoning deaths
+## Hits, misses and hidden gems - the games that made 2026
 
-*2026-12-05*
+*2026-12-06*
 
-Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.
+These are the games that caught our attention, and what they told us about the wider video game industry.
 
-> 原文出處：[New questions raised by BBC investigation into couple's limoncello poisoning deaths](https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## The air in our city is now so toxic, we limit our three-year-old's time outside
-
-*2026-12-05*
-
-Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.
-
-> 原文出處：[The air in our city is now so toxic, we limit our three-year-old's time outside](https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hits, misses and hidden gems - the games that made 2026](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?
+## The Disney star who turned Eurovision setback into pop success
 
-*2026-12-05*
+*2026-12-06*
 
-Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.
+The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.
 
-> 原文出處：[From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?](https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Warren Buffett made billions - here's what you can learn from his approach to money
-
-*2026-12-05*
-
-Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.
-
-> 原文出處：[Warren Buffett made billions - here's what you can learn from his approach to money](https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The Disney star who turned Eurovision setback into pop success](https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## King and Queen reveal 2026 Christmas card
+## MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
 
 *2026-12-05*
 
-They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.
+In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "world of unpeace" that is "complex, contested" and "on an escalatory path".
 
-> 原文出處：[King and Queen reveal 2026 Christmas card](https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[MI6 chief accuses Russia of sabotage, assassinations and cyber attacks](https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## OpenAI and Anthropic say their discovery prompted US encryption warning
+
+*2026-12-05*
+
+The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.
+
+> 原文出處：[OpenAI and Anthropic say their discovery prompted US encryption warning](https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Do you need a back-up bank account? Why millions of people already have one
+
+*2026-12-06*
+
+From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.
+
+> 原文出處：[Do you need a back-up bank account? Why millions of people already have one](https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -136,43 +166,23 @@ Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 mur
 
 
 ---
-## She spent millions on her ex-husband and his family - then they brutally killed her
-
-*2026-12-04*
-
-The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.
-
-> 原文出處：[She spent millions on her ex-husband and his family - then they brutally killed her](https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Heart surgeon linked to seven patient deaths sacked by NHS
+## King and Queen reveal 2026 Christmas card
 
 *2026-12-05*
 
-Karen Booth carried out operations she was not skilled enough to perform, an investigation found.
+They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.
 
-> 原文出處：[Heart surgeon linked to seven patient deaths sacked by NHS](https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Hezbollah says it is launching political movement to defend its existence
-
-*2026-12-05*
-
-It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.
-
-> 原文出處：[Hezbollah says it is launching political movement to defend its existence](https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[King and Queen reveal 2026 Christmas card](https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Trump renames California forest after film star John Wayne
+## Five celestial events to look out for this winter
 
-*2026-12-05*
+*2026-12-06*
 
-Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.
+Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.
 
-> 原文出處：[Trump renames California forest after film star John Wayne](https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Five celestial events to look out for this winter](https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

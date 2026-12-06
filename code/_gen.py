@@ -654,7 +654,7 @@ def _latest_pub(items):
 def build_feed(items):
     fg = FeedGenerator()
     fg.id(SOURCE_URL)
-    fg.title(SOURCE + "（轉載 feed）")
+    fg.title(SOURCE)
     fg.link(href=SOURCE_URL)
     fg.description(SOURCE + " 自動轉載 ─ 授權：" + LICENSE)
     fg.language("zh-Hant")
@@ -682,7 +682,7 @@ def build_feed(items):
 
 def build_markdown(items):
     lines = [
-        "# " + SOURCE + "（轉載彙整）",
+        "# " + SOURCE,
         "",
         "- 官方網站：" + SOURCE_URL,
         "- 授權條款：" + LICENSE,

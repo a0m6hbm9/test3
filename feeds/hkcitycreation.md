@@ -1,4 +1,4 @@
-# 大城誌（轉載彙整）
+# 大城誌
 
 - 官方網站：https://hkcitycreation.com/
 - 授權條款：CC BY-NC 4.0

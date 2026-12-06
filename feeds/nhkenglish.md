@@ -1,4 +1,4 @@
-# NHK World Radio Japan News（English）（轉載彙整）
+# NHK World Radio Japan News（English）
 
 - 官方網站：https://www3.nhk.or.jp/nhkworld/
 - 授權條款：版權屬日本放送協會（NHK）及公眾

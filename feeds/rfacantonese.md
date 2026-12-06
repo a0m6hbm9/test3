@@ -1,4 +1,4 @@
-# 自由亞洲電台粵語 RFA Cantonese（轉載彙整）
+# 自由亞洲電台粵語 RFA Cantonese
 
 - 官方網站：https://www.rfa.org/cantonese
 - 授權條款：歡迎重用 RFA 原創文字內容及公眾

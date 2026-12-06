@@ -1,11 +1,101 @@
-# ABC News English（澳洲廣播公司英文）（轉載彙整）
+# ABC News English（澳洲廣播公司英文）
 
 - 官方網站：https://www.abc.net.au/news
 - 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-06 00:39 UTC
+- 最新文章時間：2026-12-06 03:45 UTC
 
+## Authorities try to locate missing man in WA's north
+
+*2026-12-06｜Giulia Bertoglio*
+
+Michael Polyakov was last seen at a remote rest area on the Great Northern Highway, 110km north of Halls Creek.
+
+> 原文出處：[Authorities try to locate missing man in WA's north](https://www.abc.net.au/news/2026-12-06/police-search-missing-man-wa-michael-polyakov/107467268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Christmas tradition to close for SA brewery site redevelopment work
+
+*2026-12-06*
+
+A popular Christmas attraction in Adelaide's inner west will close as works are carried out as part of a major housing development.
+
+> 原文出處：[Christmas tradition to close for SA brewery site redevelopment work](https://www.abc.net.au/news/2026-12-06/river-torrens-christmas-lights-display-to-close-for-two-years/107467180)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Bears board to meet after coach Mal Meninga charged with drink driving
+
+*2026-12-06*
+
+Inaugural Perth Bears coach Mal Meninga is charged with drink driving after blowing 0.081 in a roadside breath test on Saturday.
+
+> 原文出處：[Bears board to meet after coach Mal Meninga charged with drink driving](https://www.abc.net.au/news/2026-12-06/mal-meninga-perth-bears-coach-drink-driving/107467398)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Two people die after charter boat capsizes off Bellarine Peninsula
+
+*2026-12-06*
+
+Two people have died after a charter boat carrying eight people capsized off the Bellarine Peninsula this morning.
+
+> 原文出處：[Two people die after charter boat capsizes off Bellarine Peninsula](https://www.abc.net.au/news/2026-12-06/charter-boat-barwon-heads-deaths-victoria-police/107467296)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Amputation or experimental surgery? A tough decision for this boy's parents
+
+*2026-12-06｜Lauren Roberts*
+
+Lifesaving cancer surgery left Haider Bilal with a 14cm difference between his left and right leg. Here's how doctors helped it partially regrow.
+
+> 原文出處：[Amputation or experimental surgery? A tough decision for this boy's parents](https://www.abc.net.au/news/health/2026-12-06/sarcoma-cancer-treatment-leg-grow/107442816)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## British spy chief warns AI could have 'catastrophic risks'
+
+*2026-12-06*
+
+The chief of MI6 says the world must prepare for a period of "broad, complex cyber disruption", warning AI threatens to undermine global defences if development is left unchecked.
+
+> 原文出處：[British spy chief warns AI could have 'catastrophic risks'](https://www.abc.net.au/news/2026-12-06/british-spy-chief-blaise-metreweli-warns-of-ai-risks/107467186)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## What fans and critics are saying about the cosy new Pride and Prejudice
+
+*2026-12-06｜Vyshnavee Wijekumar*
+
+Jane Austen's immortal Regency-era classic stars 30-year-old breakout actor from The Crown, Emma Corrin, and has found a new audience.
+
+> 原文出處：[What fans and critics are saying about the cosy new Pride and Prejudice](https://www.abc.net.au/news/2026-12-06/pride-and-prejudice-2026-emma-corrin-jack-lowden/107463064)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Poems capture devastation and beauty of life and death in paediatric ICU
+
+*2026-12-06｜Sharnie Kim and Adam Stephen*
+
+Melanie Jansen regularly sees people's utter devastation while working in paediatric intensive care. The Brisbane doctor has turned to writing poetry to help cope with the emotional toll of her job.
+
+> 原文出處：[Poems capture devastation and beauty of life and death in paediatric ICU](https://www.abc.net.au/news/2026-12-06/doctor-poetry-captures-life-and-death-in-paediatric-icu/107457662)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## AI smoke camera won't replace existing fire detection in new trial
+
+*2026-12-06｜Kate Forrester*
+
+Authorities say four AI-cameras will help WA battle bushfires in the state's southern forests.
+
+> 原文出處：[AI smoke camera won't replace existing fire detection in new trial](https://www.abc.net.au/news/2026-12-06/artificial-intelligence-cameras-bushfire-smoke-western-australia/107458174)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Union says blaze at fire station a 'damning' indictment of former Vic govt
 
 *2026-12-06*
@@ -46,13 +136,13 @@ Neither WBBL champions the Sydney Sixers nor the beaten Perth Scorchers are happ
 
 
 ---
-## Back-burning planned for Tasmanian bushfire ahead of severe winds
+## Fire fighting on Tasmanian east coast disrupted by high winds
 
 *2026-12-05*
 
-Work on strengthening containment lines around an uncontrolled vegetation fire on Tasmania's east coast is underway ahead of forecast damaging winds.
+Work on strengthening containment lines around an uncontrolled vegetation fire on Tasmania's east coast has been hampered by forecast damaging winds.
 
-> 原文出處：[Back-burning planned for Tasmanian bushfire ahead of severe winds](https://www.abc.net.au/news/2026-12-06/fire-crews-conduct-back-burning-tasmania-east-coast-sunday/107466994)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Fire fighting on Tasmanian east coast disrupted by high winds](https://www.abc.net.au/news/2026-12-06/fire-crews-conduct-back-burning-tasmania-east-coast-sunday/107466994)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -90,7 +180,7 @@ Luigi Mangione said he was "certainly not a hero" in a court filing as his lawye
 
 *2026-12-05｜Brooke Chandler and Isla Evans*
 
-Human remains are found during the search for a missing surfer on the NSW south coast.
+Emergency services were called to Handkerchief Beach at Narooma, south of Batemans Bay, this morning after reports a surfer had been attacked by a shark and had not resurfaced.
 
 > 原文出處：[Human remains found after suspected shark attack on NSW south coast](https://www.abc.net.au/news/2026-12-06/surfer-missing-after-shark-sighting/107466990)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -163,93 +253,3 @@ A $1.2 million replacement breast screening bus has been delayed a second time, 
 Temperatures in some Queensland towns are forecast to hit as high as 45 degrees today, while the state's south-east might be in line for stormy conditions tomorrow.
 
 > 原文出處：[Temperatures set to soar across Queensland](https://www.abc.net.au/news/2026-12-06/heatwave-warning-temperatures-set-soar-across-queensland/107466046)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Protesting fans block Manchester United bus, delay EPL game
-
-*2026-12-05*
-
-The drama at Manchester United continues, with the struggling Premier League giant grabbing a vital win after being forced to delay its game when fans blockaded the team bus.
-
-> 原文出處：[Protesting fans block Manchester United bus, delay EPL game](https://www.abc.net.au/news/2026-12-06/protesting-fans-block-manchester-united-bus-delay-epl-game/107466882)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'We come unseen’: The obscure history of this stretch of the Brisbane River
-
-*2026-12-05｜Arianna Levy*
-
-The Brisbane River, affectionately known as the brown snake, is a defining landmark of the city, but few know of the story that lies beneath the surface.
-
-> 原文出處：['We come unseen’: The obscure history of this stretch of the Brisbane River](https://www.abc.net.au/news/2026-12-06/american-submarines-wwii-brisbane-river/107455960)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## They look like toys, but guns printed in bedrooms pose deadly risk
-
-*2026-12-05｜Lily Nothling*
-
-Police warn that 3D-printed guns being made in homes in Australia pose a growing and deadly threat.
-
-> 原文出處：[They look like toys, but guns printed in bedrooms pose deadly risk](https://www.abc.net.au/news/2026-12-06/police-warn-3d-printed-firearms-in-homes-are-a-growing-problem/107465280)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## What to know as Tasmania heads into bushfire season
-
-*2026-12-05*
-
-The fire service has a simple message for Tasmanians ahead of bushfire season: Make a plan, and know where to get your information.
-
-> 原文出處：[What to know as Tasmania heads into bushfire season](https://www.abc.net.au/news/2026-12-06/tas-bushfire-outlook-tfs-preparedness/107442498)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## As bee numbers collapse, pollination is a full-time job
-
-*2026-12-05｜Megan Hughes and Tayla Larsen*
-
-From backyards to back paddocks, the busy little workers relied upon for pollination have stopped showing up for their shift, putting food security at risk.
-
-> 原文出處：[As bee numbers collapse, pollination is a full-time job](https://www.abc.net.au/news/2026-12-06/pollination-coordination-becomes-full-time-job/107461134)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Diamonds dethroned in world rankings after 13 years on top
-
-*2026-12-05｜Brittany Carter*
-
-For the first time since 2013, the Diamonds are not the world's best. So what does that mean for Australian netball, and what changes should it consider before the next World Cup?
-
-> 原文出處：[Diamonds dethroned in world rankings after 13 years on top](https://www.abc.net.au/news/2026-12-06/australian-diamonds-lose-number-one-world-ranking/107465404)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Hair dryer' heat to exceed 40C across parts of Australia
-
-*2026-12-05｜Daniel Keane and Jack Colantuono*
-
-Parts of the country will endure another sweltering day on Sunday as heat in central Australia pushes southwards — but a cool change will bring relief as it crosses into Victoria.
-
-> 原文出處：['Hair dryer' heat to exceed 40C across parts of Australia](https://www.abc.net.au/news/2026-12-06/hot-weather-to-continue-across-parts-of-australia/107465444)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Aussie duo strike world gold for Dolphins in Beijing
-
-*2026-12-05*
-
-It has been another big night in the pool for Australia, with Sam Short and Jenna Forrester winning gold in contrasting styles at the World Short Course Swimming Championships in Beijing.
-
-> 原文出處：[Aussie duo strike world gold for Dolphins in Beijing](https://www.abc.net.au/news/2026-12-06/aussie-duo-win-world-gold-for-dolphins-in-beijing/107466850)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Pothole pain has SA drivers fearing 'becoming like Victoria'
-
-*2026-12-05｜Josh Brine and Aiden McNamara*
-
-As blown tyres and bent rims pile up, SA drivers fear their roads are becoming like their neighbours in Victoria.
-
-> 原文出處：[Pothole pain has SA drivers fearing 'becoming like Victoria'](https://www.abc.net.au/news/2026-12-06/sa-drivers-bear-cost-of-pothole-pain/107455732)｜授權：版權屬澳洲廣播公司（ABC）及公眾

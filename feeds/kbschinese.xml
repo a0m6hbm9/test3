@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>KBS World 韓國廣播公司中文新聞（轉載 feed）</title>
+    <title>KBS World 韓國廣播公司中文新聞</title>
     <link>https://world.kbs.co.kr/chinese/index.htm</link>
     <description>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</description>
     <generator>rss_sources pipeline</generator>

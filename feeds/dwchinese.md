@@ -1,4 +1,4 @@
-# 德國之聲中文網 Deutsche Welle 中文（轉載彙整）
+# 德國之聲中文網 Deutsche Welle 中文
 
 - 官方網站：https://www.dw.com/zh-hant/
 - 授權條款：版權屬德國之聲（Deutsche Welle）及公眾

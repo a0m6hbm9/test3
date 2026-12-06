@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>自由亞洲電台粵語 RFA Cantonese（轉載 feed）</title>
+    <title>自由亞洲電台粵語 RFA Cantonese</title>
     <link>https://www.rfa.org/cantonese</link>
     <description>自由亞洲電台粵語 RFA Cantonese 自動轉載 ─ 授權：歡迎重用 RFA 原創文字內容及公眾</description>
     <generator>rss_sources pipeline</generator>
