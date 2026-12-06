@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>莽莽 Mangmang（轉載 feed）</title>
+    <title>莽莽 Mangmang</title>
     <link>https://mangmang.run/</link>
     <description>莽莽 Mangmang 自動轉載 ─ 授權：CC BY-NC-ND 2.0</description>
     <generator>rss_sources pipeline</generator>

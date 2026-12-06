@@ -1,8 +1,8 @@
-# 8world 新傳媒中文新聞（轉載彙整）
+# 8world 新傳媒中文新聞
 
 - 官方網站：https://www.8world.com/
-- 授權條款：版權屬新傳媒私人有限公司（Mediacorp）and the public
-- 轉載條件：新傳媒係新加坡政府全資擁有（淡馬錫控股）嘅媒體集團；須註明出處 8world 並附原文連結。
+- 授權條款：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+- 轉載條件：新傳媒為新加坡政府全資擁有（淡馬錫控股）的媒體集團；須註明出處 8world 並附原文連結。
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間：2026-12-03 23:45 UTC
 
@@ -36,7 +36,7 @@ Police also found a vaporiser and a pod on him, and referred the vaporiser relat
 
 警方也从男子的身上搜出一个电子烟和一个烟弹，有关电子烟的案件已交由卫生科学局处理。
 
-> 原文出處：[后港男子见警员就逃 被捕后遭搜出电子烟](https://www.8world.com/singapore/man-arrest-criminal-force-against-police-vape-and-pod-found-3361676)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[后港男子见警员就逃 被捕后遭搜出电子烟](https://www.8world.com/singapore/man-arrest-criminal-force-against-police-vape-and-pod-found-3361676)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -80,7 +80,7 @@ Police also found a vaporiser and a pod on him, and referred the vaporiser relat
 
 ![30本地企业家深圳参访大企业 了解创新科技探索合作商机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--88GHMiTT--%2Fc_crop%2Ch_1125%2Cw_2000%2Cx_0%2Cy_376%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F26%2Fwhatsapp_image_2026-11-26_at_9.33.47_am.jpeg%3Fitok%3DWfnPFpjY&q=75)
 
-> 原文出處：[新柔地铁通车商机挑战并存 本地企业家：借鉴深港创新吸客](https://www.8world.com/singapore/singapore-business-owners-share-views-on-rts-link-3361651)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[新柔地铁通车商机挑战并存 本地企业家：借鉴深港创新吸客](https://www.8world.com/singapore/singapore-business-owners-share-views-on-rts-link-3361651)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -110,7 +110,7 @@ Meanwhile, Block 726 Clementi West Street 2 Market and hawker centre, Kim Keat P
 
 另外，目前因维修和重新粉刷工程而关闭的金文泰西2街第726座巴刹与小贩中心、金吉坊巴刹与熟食中心和直落布兰雅坡巴刹，工程预计分别于这个月27日、13日和31日完成。
 
-> 原文出處：[全岛17个小贩中心 明天起陆续关闭清洗](https://www.8world.com/singapore/hawker-centre-closed-for-cleaning-3361631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[全岛17个小贩中心 明天起陆续关闭清洗](https://www.8world.com/singapore/hawker-centre-closed-for-cleaning-3361631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -134,7 +134,11 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 一辆轿车疑似打滑撞上马路分界堤，41岁男司机涉毒被捕。网民在社交媒体发布的照片显示，一辆白色轿车撞上马路分界堤，整辆车停在分界堤上，围栏被撞坏，车头损毁。警方答复《8视界新闻网》询问时证实，在星期五（4日）清晨4点40分左右接到通报，指史蒂尔路（Still Road）发生一起交通事故，汽车相信是自行打滑。警方随后在男子车上搜出电子烟烟弹和吸毒用具。“41岁男司机因涉嫌触犯毒品相关罪行，以及在毒品影响下驾驶而被捕。”当局表示，涉及电子烟的违例行为已交由卫生科学局处理，涉及毒品的相关罪行则由中央肃毒局调查。
 
-> 原文出處：[轿车撞上马路分界堤 41岁男司机涉毒驾被捕](https://www.8world.com/singapore/car-skids-and-crashes-in-still-road-3361606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复
+
+![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
+
+> 原文出處：[轿车撞上马路分界堤 41岁男司机涉毒驾被捕](https://www.8world.com/singapore/car-skids-and-crashes-in-still-road-3361606)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -146,7 +150,7 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 ![渣打网上和手机银行服务暂无法使用 银行：正努力恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iXh0ti9Y--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2F3846882-20171006-sg-stanchart-inquiry-2.jpg%3Fitok%3D7lrERnbH&q=75)
 
-> 原文出處：[渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://www.8world.com/singapore/standard-chartered-services-down-3361571)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://www.8world.com/singapore/standard-chartered-services-down-3361571)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -176,7 +180,7 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 居民在星期六（5日）晚上创下的最长篝火舞蹈纪录，已列入新加坡纪录大全。（图：人民协会）
 
-> 原文出處：[288人围篝火共舞 正华居民创全国纪录](https://www.8world.com/singapore/zhenghua-longest-campfire-dance-3361551)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[288人围篝火共舞 正华居民创全国纪录](https://www.8world.com/singapore/zhenghua-longest-campfire-dance-3361551)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -202,7 +206,7 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 以电玩游戏为灵感制作的视频受到不少网民喜爱，大赞视频极具创意，有网民同样玩起“GTA”梗，期待部长在下一集视频中展示如何获得游戏中的“爱心恋爱等级”。
 
-> 原文出處：[陈振声玩GTA梗 带网民探访我国空军驻美分遣队](https://www.8world.com/singapore/chan-chun-sing-grand-theft-auto-spin-grand-tour-airbase-peace-carvin-ii-3361536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[陈振声玩GTA梗 带网民探访我国空军驻美分遣队](https://www.8world.com/singapore/chan-chun-sing-grand-theft-auto-spin-grand-tour-airbase-peace-carvin-ii-3361536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -218,7 +222,9 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 ![海南获准向我国出口禽肉猪肉及禽蛋 新中扩大医疗产品监管合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MIW2Ftlp--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F09%2F05%2F2025-09-05_18h33_21.png%3Fitok%3DzgsfRhpI&q=75)
 
-> 原文出處：[海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://www.8world.com/singapore/will-roast-goose-take-off-in-singapore-3361521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
+
+> 原文出處：[海南鹅肉获准进口 本地烧鹅市场能否迎来新商机？](https://www.8world.com/singapore/will-roast-goose-take-off-in-singapore-3361521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -230,7 +236,7 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 一名参加新加坡国际马拉松半程马拉松比赛的女选手，因涉嫌拿走其他选手的水瓶而被取消比赛资格，引起热议。新加坡田径总会（Singapore Athletics）发文强调，裁决是依据竞赛规则和既定程序作出的。 新加坡国际马拉松于昨天（5日）清晨举行半程马拉松锦标赛。在女子组中以第三名冲线的选手Cloey Wong，因涉嫌在选手专用补给站拿走其他选手的水瓶而被取消资格。她事后对结果提出上诉无果，事件在网上引发热议。 我国长跑好手苏睿勇昨天在社媒发布视频，质疑赛事工作人员未按照世界田径总会的规则，即在选手首次违规时出示黄卡给予警告；再次违规时才出示红卡，取消资格。 新加坡田径总会昨天在社交媒体发布声明说，赛事技术人员在事发后审查相关视频画面，并在评估事发情况后，认为选手违反竞赛规则，因此取消其比赛资格。 “根据赛事的上诉程序，选手有机会就裁决提出上诉。上诉由指定的上诉委员会审理，委员会由赛事主办方新加坡国际马拉松（SGIM）的三名代表组成。委员会在审议后，决定维持原判。” 田总也在声明中写道，已在赛前的技术说明会上向选手讲解竞赛规则，包括指定的选手专用补给站的使用规定，以及违规所须承担的后果，并特别强调了这项规定。 田总表示，理解这类决定对投入大量时间和精力备赛的选手而言，可能难以接受。不过，竞赛规则及其一致执行，对于确保赛事的公平性和公正性至关重要。 “重要的是，所有运动员都应受到平等对待，而有关裁决必须以适用的规则和证据为依据，通过既定的技术裁决和上诉程序作出。” 田总并未在声明中点名涉事选手，也没有解释为何选手未先受到警告，就被取消比赛资格。 《8视界新闻网》早前 报道 ，我国长跑健儿吴文熙和刘穗宣在日前举行的新加坡国际马拉松半程马拉松比赛中分别夺下男子组和女子组冠军。 刘穗宣以1小时24分42秒的成绩夺冠，领先亚军超过一分钟。
 
-> 原文出處：[半马女选手涉拿他人水瓶被取消资格 田总：裁决依据竞赛规则](https://www.8world.com/singapore/women-half-marathon-disqualified-athlete-bottle-singapore-athletics-3361511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[半马女选手涉拿他人水瓶被取消资格 田总：裁决依据竞赛规则](https://www.8world.com/singapore/women-half-marathon-disqualified-athlete-bottle-singapore-athletics-3361511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -256,7 +262,7 @@ A vaporiser pod and drug paraphernalia were found in the car. The vaporiser-rela
 
 ![淡滨尼组屋凌晨失火 五人送院约80人疏散](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9DLkxgAQ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F933672796_1579278660913130_1685433043595437055_n.jpg%3Fitok%3DESJ7Dv-D&q=75)
 
-> 原文出處：[淡滨尼组屋火患 基层义工将发起募捐助居民度难关](https://www.8world.com/singapore/tampines-fire-followup-3361461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[淡滨尼组屋火患 基层义工将发起募捐助居民度难关](https://www.8world.com/singapore/tampines-fire-followup-3361461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -280,7 +286,7 @@ The man was arrested for allegedly using criminal force to deter a public servan
 
 一名男子在接受民防部队救护人员救治时，看到警员到场后突然逃跑，并涉嫌推搡和辱骂警员，最终被逮捕。警方表示，今天（5日）下午约1点40分接获求助电话后，前往后港1道第105座组屋。警员抵达现场时，发现一名男子正在接受民防部队救护人员的救治。男子看到警员后立即徒步逃跑，警员随即展开追捕，并将他截停。过程中，男子涉嫌推搡一名警员，并对警员口出秽言。这名34岁男子因涉嫌使用暴力妨碍公务员执行职务，以及辱骂公务员而被捕。警方也在男子身上发现一支电子烟和一个烟弹，并将它们扣押。涉及电子烟的违法行为已交由卫生科学局处理。警方仍在调查这起案件。
 
-> 原文出處：[男子见警员到场后逃跑 涉推搡辱骂警员被捕](https://www.8world.com/singapore/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang-3361486)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[男子见警员到场后逃跑 涉推搡辱骂警员被捕](https://www.8world.com/singapore/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang-3361486)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -306,7 +312,127 @@ The man was arrested for allegedly using criminal force to deter a public servan
 
 樟宜机场集团希望通过这个新项目，为樟宜机场的餐饮及休闲体验增添新元素。
 
-> 原文出處：[樟宜机场将迎来三层楼玻璃屋 设餐厅酒吧及活动空间](https://www.8world.com/singapore/new-3-storey-glasshouse-in-changi-3361471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
+
+> 原文出處：[樟宜机场将迎来三层楼玻璃屋 设餐厅酒吧及活动空间](https://www.8world.com/singapore/new-3-storey-glasshouse-in-changi-3361471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 赫格塞斯促国会批准1.5万亿美元军费预算
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--c2lXa0W6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-05t205501z_481409474_rc2w1pao5h69_rtrmadp_3_usa-defense.jpg%3Fitok%3DRc2EmUm9&q=75)
+
+美国战争部长赫格塞斯敦促国会通过特朗普提出的1万5000亿美元军费预算。
+
+预算旨在增加弹药库存，并提升无人机、造船和人工智能能力。
+
+联邦政府拨款11日到期，两党正寻求协议避免停摆；协议可能限制美国对伊朗战争行动。
+
+Hegseth urges Parliament to approve US$1.5 trillion military Budget
+
+US War Minister Hegseth urged Parliament to pass Donald Trump's US$1.5 trillion military Budget. The Budget aims to boost ammunition stockpiles and enhance capabilities in drones, shipbuilding and artificial intelligence. Federal government funding expires on the 11th, and both parties are seeking an agreement to avoid a shutdown; the deal may limit US military action against Iran.
+
+美国战争部长赫格塞斯敦促国会通过总统特朗普提出的1万5000亿美元（约1万9500亿新元）的军费预算，以增加美国的弹药库存，并提升无人机、造船及人工智能方面的能力。
+
+赫格塞斯昨天（5日）在加利福尼亚州举行的里根国防论坛上表示，在伊朗战争及其他冲突持续之际，特朗普政府需要这笔预算，确保美国拥有必要的工业能力，进行创新、生产、并提供美国作战人员赢得战争所需的装备和能力。
+
+他表示，增加五角大楼的预算，将吸引更多企业进入国防工业领域。
+
+另一方面，美国联邦政府部门现有拨款将在下星期五（11日）到期。两党议员正考虑达成协议，以避免联邦政府下星期停摆。协议可能包含民主党要求的条款，以限制美国对伊朗的战争行动。
+
+渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复
+
+![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
+
+> 原文出處：[赫格塞斯促国会批准1.5万亿美元军费预算](https://www.8world.com/world/pete-hegseth-3361706)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 美军印太司令：中国试射太空武器带来新军事挑战
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--R2cJKIX4--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-05t191303z_709017904_rc2v1padin2h_rtrmadp_3_usa-defense.jpg%3Fitok%3De68mb4lS&q=75)
+
+美军印太司令部司令帕帕罗。（图：路透社）
+
+美军印太司令部司令帕帕罗（Samuel Paparo）警告，中国首次测试从在轨卫星发射武器，将带来新的军事挑战。
+
+帕帕罗昨天（5日）在加利福尼亚州举行的里根国防论坛上表示，中国如此公然在太空使用武器，令他感到惊讶，并指此举揭开了太空战的面纱。
+
+较早前，《路透社》引述三名知情人士的话说，中国今年10月尝试利用 在轨卫星发射拦截弹 ，击落一枚从地面发射的导弹。
+
+帕帕罗是首位公开评论这项试验的美国官员。
+
+这项试验标志着中国从太空打击目标的能力可能取得重大进展，也引发人们对美国军事资产面临威胁的关注，以及战争可能扩展到地球大气层之外的担忧。
+
+美国空军部长梅因克（Troy Meink）在论坛场边接受《路透社》访问时说，美方正在开发太空拦截器的能力，在这方面仍领先北京，但没有提供进一步细节。
+
+梅因克说，这项试验显示中国正在迅速取得进展，美国必须保持紧迫感，才能继续领先。
+
+他也指出，美国在三个月内就发射了超过200枚卫星，数量是此前十年发射总数的大约一半，凸显美国太空行动正在加速推进。
+
+![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
+
+> 原文出處：[美军印太司令：中国试射太空武器带来新军事挑战](https://www.8world.com/world/samuel-paparo-3361701)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 胡德堡枪击案凶手伏法 受害者家属：正义终于得到伸张
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--u-r40Xit--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fe61ab4a0-ac55-4b1c-adda-1ce5a5cc07c7.png%3Fitok%3D2LXW6Kk6&q=75)
+
+胡德堡军事基地入口。（图：美国有限电视新闻网）
+
+美国胡德堡枪击案凶手尼达尔·哈桑（Nidal Hasan）伏法后，受害者家属表示，等待多年的正义终于得到伸张，但失去亲人的伤痛并未因此结束。
+
+路透社报道，哈桑星期六（12月5日）被执行死刑后，受害者家属及军人召开记者会，谈及这一天的感受。
+
+美国陆军上士阿隆佐·伦斯福德（Alonzo Lunsford）说，行刑时，他听见家属啜泣，也听到有人说“谢天谢地”，让他深刻感受到死者亲人的悲痛。
+
+退役军士金伯莉·丹妮丝·芒利（Kimberley Denise Munley）表示，她庆祝的是正义得到伸张，而不是一个人的死亡。她认为，这份正义来得太迟，司法过程也一波三折。
+
+受害者弗兰切斯卡·贝莱斯（Francheska Velez）的表亲戴安娜·罗伯逊（Diana Robertson）说，这不是值得庆祝的事，家属的悲痛不会就此结束，但希望能够因此获得释怀，重新过上平静的生活。
+
+受害者的嫂子亚琳·贝莱斯（Yarine Velez）则呼吁美国总统特朗普承认，事件共造成14名遇难，包括弗兰切斯卡当时腹中尚未出生的胎儿，并把事件认定为发生在美国本土的恐怖主义行为。
+
+> 原文出處：[胡德堡枪击案凶手伏法 受害者家属：正义终于得到伸张](https://www.8world.com/world/fort-hood-shooting-victims-killer-executed-families-say-justice-has-3361696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 黄仁勋指甲发黑脱皮引关注 医生：或同感染有关
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JfX_3SYT--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-03T171626Z_1145189916_RC2F0PAONC2X_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG%3Fitok%3DOzp_sVaF&q=75)
+
+黄仁勋近日被发现多根手指的指甲发黑，周围皮肤疑似脱皮。（图：路透社）
+
+美国晶片巨头英伟达（Nvidia）总裁黄仁勋近日被发现多根手指的指甲发黑，周围皮肤疑似脱皮，引发外界对他健康状况的关注。有医生指出，这可能与色素沉淀或感染有关。
+
+台湾《联合报》报道，黄仁勋星期四（3日）出席美国参议院银行委员会听证会，接受议员质询时，有媒体拍下他的手部特写。眼尖网民发现，他几乎每根手指的指甲都呈紫黑色，部分还出现黑色条纹，指甲周围也疑似有脱皮及分离的情况。
+
+![黄仁勋近日被发现多根手指的指甲发黑，周围皮肤疑似脱皮。（图：法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6sbEtdDd--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fimage-a3a9d201.jpg%3Fitok%3Dn7Xd0bSq&q=75)
+
+![黄仁勋近日被发现多根手指的指甲发黑，周围皮肤疑似脱皮。（图：法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6muVBNHB--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fimage-555f7f01.jpg%3Fitok%3DimUiuNKb&q=75)
+
+台湾皮肤科医生赵昭明表示，指甲出现黑色或棕色条纹，可能是黑甲症的表现，常见原因包括色素沉淀、真菌感染，甚至黑色素瘤。
+
+不过，他认为，从黄仁勋的指甲外观来看，可能只是长期接触某些物质或受到感染，未必是病变。
+
+赵昭明解释，长期接触水、清洁剂或化学物质，都可能导致指甲变色。例如厨师及清洁工人，就较容易出现类似情况。此外，细菌或真菌感染也可能影响指甲颜色。
+
+至于指甲周围疑似脱皮的情况，他指出，这可能与甲沟炎有关。当指甲根部组织受到化学物质刺激或感染时，可能导致指甲表面凹凸不平、周围皮肤脱皮，甚至出现指甲与皮肤分离的情况。
+
+不过，赵昭明强调，黄仁勋的实际情况仍须由医生亲自检查，才能作出诊断。
+
+![黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FJQIFppB--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-03T171626Z_1145189916_RC2F0PAONC2X_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG%3Fitok%3DOyWiufyS&q=75)
+
+![黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--o3cIPJK4--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjensen.jpg%3Fitok%3Dc_XoB2TQ&q=75)
+
+![黄仁勋11个小时供证过程中 共有260次回答“不知道”或“不记得”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4Zquqy4r--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F11%2F1111jensen.jpeg%3Fitok%3D1dNjtb1L&q=75)
+
+![英伟达调查黄仁勋及晶片出口问题 延迟提交季报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iQE5DoS5--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F16%2Fscreenshot_2026-11-16_113439.png%3Fitok%3DJxDhjJ4L&q=75)
+
+![渣打网上和手机银行服务中断近一天 用户不满迟迟未恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q3K1r8RD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F05%2Fistock-2166763945.jpg%3Fitok%3DZ92oQxyi&q=75)
+
+> 原文出處：[黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://www.8world.com/world/jensen-huang-black-nails-3361691)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -338,7 +464,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 提出反对的议员说，平等尊重所有人，是负责促进多元文化社会凝聚力的行政安全部长必须具备的基本条件，并指撤回提名，是以此表明韩国坚持绝不容忍这类种族主义行为的原则。
 
-> 原文出處：[曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://www.8world.com/world/han-jun-ho-3361671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[曾称新加坡人“最肮脏” 韩国部长提名人道歉](https://www.8world.com/world/han-jun-ho-3361671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -364,7 +490,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 美国陆军表示，共有约55名枪击案幸存者及受害者家属出席处决仪式。
 
-> 原文出處：[美军以枪决执行死刑 现场记者：行刑过程非常迅速](https://www.8world.com/world/reuters-eyewitness-fort-hood-shooter-hasans-execution-was-very-quick-3361656)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[美军以枪决执行死刑 现场记者：行刑过程非常迅速](https://www.8world.com/world/reuters-eyewitness-fort-hood-shooter-hasans-execution-was-very-quick-3361656)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -394,7 +520,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 报道也指出，随着人工智能需求持续增加，台积电正考虑在德克萨斯州设立新厂，投资额可能达到数百亿美元。
 
-> 原文出處：[特朗普称台积电美国投资增至3650亿美元 公司否认金额增加](https://www.8world.com/world/trump-touts-tsmc-investment-in-us-chip-plant-to-support-ai-boom-3361531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[特朗普称台积电美国投资增至3650亿美元 公司否认金额增加](https://www.8world.com/world/trump-touts-tsmc-investment-in-us-chip-plant-to-support-ai-boom-3361531)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -424,7 +550,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 ![胡塞武装袭击驻沙特也门政府军 致60死逾150伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9CYlQl3S--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t152526z_133069325_rc2dyoaa4fcj_rtrmadp_3_iran-crisis-yemen-houthis.jpg%3Fitok%3DttHDe45S&q=75)
 
-> 原文出處：[伊朗寻求永久结束对美战争](https://www.8world.com/world/iran-3361516)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[伊朗寻求永久结束对美战争](https://www.8world.com/world/iran-3361516)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -444,7 +570,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 巴基斯坦总理谢里夫强烈谴责这起令人发指的恐怖袭击，并向遇害者家属表示慰问。
 
-> 原文出處：[巴基斯坦矿区挟持人质事件 武装分子全被击毙](https://www.8world.com/world/pakistan-mine-3361501)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[巴基斯坦矿区挟持人质事件 武装分子全被击毙](https://www.8world.com/world/pakistan-mine-3361501)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -470,7 +596,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 美国总统特朗普在自家社交平台发文，形容哈桑是恐怖分子，并表示，哈桑被枪决是为被他杀害的13名无辜者伸张正义的行动。他的残暴行径给无数家庭带来悲痛，导致许多家庭支离破碎。
 
-> 原文出處：[二战以来首次 美军枪决胡德堡枪击案凶手](https://www.8world.com/world/usa-3361496)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[二战以来首次 美军枪决胡德堡枪击案凶手](https://www.8world.com/world/usa-3361496)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -500,7 +626,7 @@ South Korea's nominee for Minister of the Interior and Safety, Han Jun-ho, apolo
 
 另一方面，他在曼哈顿州法院还面对另一项谋 杀案指控。鉴于他已在联邦法院认罪，州法院法官预计将在来临星期四（10 日）裁定这项指控是否还能继续审理。
 
-> 原文出處：[枪杀美国医保巨头总裁 枪手道歉求刑不超过25年](https://www.8world.com/world/mangione-asks-us-judge-for-no-more-than-25-year-sentence-3361426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[枪杀美国医保巨头总裁 枪手道歉求刑不超过25年](https://www.8world.com/world/mangione-asks-us-judge-for-no-more-than-25-year-sentence-3361426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -528,127 +654,7 @@ An oil tanker caught fire after being hit by an unknown object 18 nautical miles
 
 另外，一艘位于富查伊拉以东九海里处的油轮昨天（4日）也发生机房火患，导致部分船员受伤。
 
-> 原文出處：[一艘油轮在阿联酋附近海域遭不明物体击中引发火患](https://www.8world.com/world/uae-oil-tanker-3361346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 美国母子遭自养三只大型犬袭击身亡
-
-美国弗吉尼亚州中部一名男子与八旬母亲在家中，遭自养的三只大型卡斯罗犬袭击身亡。美联社报道，坎贝尔县警长办公室副主管布莱恩·默里（Brian Murray）说，警方星期三（2日）深夜接获通报赶抵现场时，三只狗极具攻击性，导致警员无法靠近检查受害者情况，最终不得不开枪将狗击毙。两人在不同地方被攻击警方在车道上发现48岁男子的尸体，他81岁的母亲则倒毙在后院。调查人员相信，老妇可能在早些时候遇害。儿子稍后抵达住家时，可能刚下车便遭狗群袭击。警方猜测，儿子甚至不知道母亲死在20多米的地方。法医表示，两人的死因均为多处“锐器及钝器伤“，伤势确认由狗造成。目前案件仍在调查中。美国年均43人遭狗攻击死亡卡斯罗犬是源自意大利的大型獒犬，过去主要用于看守及狩猎，成年犬的肩高可达68公分，体重可超过45公斤。犬类行为专家指出，不能单凭犬种认定狗会攻击主人，而狗的行为受到遗传、训练、社会化、健康及环境等多重因素影响。若狗突然攻击家人，背后可能涉及疾病、神经系统变化、疼痛、恐惧或压力等因素。根据美国疾病控制与预防中心的数据，在2011年至2021年间，美国共有468人因遭犬只咬伤或撞击而死亡，平均每年有43人。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BUzcV-Re--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_at_7.25.23_pm.png%3Fitok%3DhKG1ZzPE&q=65)
-
-男子与八旬母亲在家中遭三只大型犬袭击身亡。（图：WSET/美联社）
-
-美国弗吉尼亚州中部一名男子与八旬母亲在家中，遭自养的三只大型卡斯罗犬袭击身亡。
-
-美联社报道，坎贝尔县警长办公室副主管布莱恩·默里（Brian Murray）说，警方星期三（2日）深夜接获通报赶抵现场时，三只狗极具攻击性，导致警员无法靠近检查受害者情况，最终不得不开枪将狗击毙。
-
-警方在车道上发现48岁男子的尸体，他81岁的母亲则倒毙在后院。调查人员相信，老妇可能在早些时候遇害。儿子稍后抵达住家时，可能刚下车便遭狗群袭击。
-
-警方猜测，儿子甚至不知道母亲死在20多米的地方。
-
-法医表示，两人的死因均为多处“锐器及钝器伤“，伤势确认由狗造成。
-
-卡斯罗犬是源自意大利的大型獒犬，过去主要用于看守及狩猎，成年犬的肩高可达68公分，体重可超过45公斤。
-
-犬类行为专家指出，不能单凭犬种认定狗会攻击主人，而狗的行为受到遗传、训练、社会化、健康及环境等多重因素影响。若狗突然攻击家人，背后可能涉及疾病、神经系统变化、疼痛、恐惧或压力等因素。
-
-根据美国疾病控制与预防中心的数据，在 2011 年至 2021 年间，美国共有 468 人因遭犬只咬伤或撞击而死亡，平均每年有 43 人。
-
-> 原文出處：[美国母子遭自养三只大型犬袭击身亡](https://www.8world.com/world/man-81-year-mother-fatally-mauled-3-large-dog-3361196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 巴基斯坦西南部采矿营地遭袭击 至少五人死亡
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RJaG6UT4--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_170917.png%3Fitok%3D70Fjln5l&q=75)
-
-巴基斯坦俾路支省雷科迪克铜金矿项目营地遭分离主义武装袭击，冲突造成至少5人死亡、14人受伤。
-
-约24人仍被挟持为人质，包括几名外国人；安全部队正展开营救。
-
-俾路支省首席部长说，安全部队已确保逾950人安全；3名武装分子被击毙。
-
-At least 5 killed in attack on mining camp in southwestern Pakistan
-
-A separatist militant attack on the camp for the Reko Diq copper-gold mining project in Pakistan's Balochistan province left at least five people dead and 14 injured. About 24 people, including several foreigners, are still being held hostage, and security forces are carrying out a rescue operation. The Balochistan chief minister said security forces have secured the safety of more than 950 people, and three militants were killed.
-
-巴基斯坦西南部一个采矿项目的营地遭分离主义武装分子袭击，随后爆发冲突，造成至少五人死亡、14人受伤。目前仍有约24人被挟持为人质，其中包括几名外国人。
-
-综合《路透社》和《法新社》报道，俾路支省（Balochistan）首席部长布格蒂（Sarfraz Bugti）在社交媒体发表声明说，遭袭击的是加拿大巴里克矿业公司（Barrick Mining）旗下的雷科迪克铜金矿项目。
-
-事件造成一名安全人员和四名平民死亡，另外有四名安全人员和十名平民受伤。三名武装分子也被击毙。
-
-布格蒂说，安全部队已确保超过950人的安全，其中包括外国人。目前，安全部队仍在展开行动，营救其余人质。
-
-> 原文出處：[巴基斯坦西南部采矿营地遭袭击 至少五人死亡](https://www.8world.com/world/pakistan-mine-attack-3361126)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--W4AuENVF--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjensen.jpg%3Fitok%3DBxofT1FA&q=75)
-
-黄仁勋称是自己先主动认识黄乐。（图：路透社）
-
-美国国会公布黄仁勋闭门问询笔录，他承认主动与新加坡超速国际前高管黄乐发展婚外情，并发生3至4次性关系。
-
-黄仁勋曾把存有英伟达业务机密的个人设备留在房内，黄乐当时独自在房内；他称未记得接受过反间谍培训。
-
-英伟达去年6月已把超速国际列入禁售名单，但黄仁勋仍与黄乐联系；今年年中在总法律顾问建议下停止往来。
-
-Closed-door testimony reveals Jensen Huang admitted pursuing extramarital affair with Huang Le
-
-The US Parliament released the transcript of Jensen Huang's closed-door questioning, in which he admitted that he had taken the initiative in pursuing an extramarital affair with Huang Le, a former executive at Singapore-based Superspeed International, and that they had sex three to four times. Huang had once left a personal device containing Nvidia business secrets in the room while Huang Le was alone there. He said he did not recall receiving any counter-espionage training. Although Nvidia had placed Superspeed International on a banned sales list in June last year, Huang remained in contact with Huang Le and only ended the relationship around the middle of this year on the advice of the general counsel.
-
-美国国会公布英伟达首席执行官黄仁勋接受众议院委员会闭门问询的笔录，揭露他与新加坡超速国际（Megaspeed）前高管黄乐婚外情的更多细节。黄仁勋坦承，是自己先主动发展这段关系，两人曾发生三至四次性关系。
-
-据《华尔街日报》报道，黄仁勋透露，他是在英伟达于新加坡举办的一场活动上，经销售团队成员Raymond Teh介绍认识黄乐。当时，英伟达邀请了区域云端服务合作伙伴出席活动。
-
-黄仁勋说，两人于2024年开始发生性关系，并从2023年至今年断断续续保持联系，偶尔通过短信或电话沟通。黄乐也曾告诉他自己已婚。
-
-黄仁勋透露，他曾将存有英伟达业务机密的个人电子设备留在房间内，自己离开时，黄乐仍独自留在房内。
-
-他回忆，事情可能发生在2024年的上海。黄仁勋也透露，黄乐曾到访英伟达总部，出席一场面向亚洲区域云端服务供应商高管的年度活动，但他认为黄乐并未进入公司不对外开放的区域。被问及英伟达是否曾为他提供反间谍培训时，黄仁勋回答，印象中并没有。
-
-黄仁勋透露，今年5月随美国总统特朗普访问北京后，他曾在特朗普离开当地后，与黄乐在北京文华东方酒店见面。当时，黄乐通过英伟达销售团队提出见面的要求。
-
-黄仁勋说，两人简单庆祝了他所形容的黄乐“人生的新阶段”。黄乐也向他提出建议，谈及英伟达如何在就业市场上更好地推介公司。英伟达早在去年6月就已将超速国际列入禁售名单，但黄仁勋与黄乐仍保持联系。黄仁勋表示，两人的关系于今年年中结束，当时英伟达总法律顾问泰特（Tim Teter）建议他停止与黄乐的一切往来。英伟达早在去年6月就已将超速国际列入禁售名单。
-
-> 原文出處：[黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情](https://www.8world.com/world/jensen-huang-testimony-transcript-3361086)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
-
-
----
-## 特朗普任命美国驻联合国大使沃尔兹为白宫新闻秘书
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--pnfVX-n6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fimages.jpg%3Fitok%3DjCiBA_ad&q=75)
-
-沃尔兹（Mike Waltz）。（图：路透社）
-
-特朗普宣布任命美国驻联合国大使沃尔兹为新任白宫新闻秘书，明年1月1日上任。
-
-白宫新闻秘书一职自扎卡里亚10月16日离职后一直空缺；接替沃尔兹出任联合国大使的人选将另行公布。
-
-沃尔兹曾任国家安全顾问，因Signal群聊泄密事件被撤职后，改任美国驻联合国大使。
-
-Donald Trump appoints US ambassador to UN Tim Walz as White House press secretary
-
-Donald Trump announced the appointment of US ambassador to the United Nations Tim Walz as the new White House press secretary, with effect from Jan 1 next year. The post has been vacant since Zakaria left on Oct 16; a successor to Walz as ambassador to the United Nations will be announced separately. Walz had previously served as national security adviser, and was reassigned as US ambassador to the United Nations after being removed over the Signal group chat leak incident.
-
-美国总统特朗普宣布，任命美国驻联合国大使沃尔兹（Mike Waltz）为新任白宫新闻秘书。沃尔兹将在明年1月1日走马上任。
-
-特朗普在自家社交媒体平台Truth Social发文说，沃尔兹在各方面都表现出色，相信他将成为一名优秀的白宫新闻秘书。接替沃尔兹出任美国驻联合国大使的人选将在适当时候公布。
-
-上一任白宫新闻秘书扎卡里亚（Katie Zacharia）今年10月16日离职，当时她上任还不到一个星期。这个职位至今一直空缺。
-
-曾担任国会议员和特种部队军官的沃尔兹去年1月加入特朗普政府，出任国家安全顾问，但上任不到四个月，就因卷入通讯软件Signal群聊泄密事件而被撤职。特朗普随后任命他为美国驻联合国大使。
-
-特朗普赞扬沃尔兹和他的团队在过去一年推动联合国改革，削减联合国数十亿美元的预算，并在国际舞台上取得亮眼成绩，始终秉持“美国优先”的原则。
-
-white house press secretary
-
-> 原文出處：[特朗普任命美国驻联合国大使沃尔兹为白宫新闻秘书](https://www.8world.com/world/mike-waltz-appointed-as-white-house-press-secretary-3361081)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[一艘油轮在阿联酋附近海域遭不明物体击中引发火患](https://www.8world.com/world/uae-oil-tanker-3361346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -678,7 +684,7 @@ Singapore rower Fu Xuehua won the women's lightweight 500m title at the World Ro
 
 View this post on Instagram
 
-> 原文出處：[傅雪鏵成为新加坡首位赛艇世界冠军](https://www.8world.com/sports/joan-poh-3361566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[傅雪鏵成为新加坡首位赛艇世界冠军](https://www.8world.com/sports/joan-poh-3361566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -702,7 +708,7 @@ View this post on Instagram
 
 English Premier League
 
-> 原文出處：[英超：曼联3比1击败考文垂](https://www.8world.com/sports/english-premier-league-3361541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[英超：曼联3比1击败考文垂](https://www.8world.com/sports/english-premier-league-3361541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -720,7 +726,7 @@ Singapore runners swept the men's and women's half marathon titles at the Singap
 
 而在女子组赛事中，我国长跑女将刘穗宣以1小时24分42秒的成绩夺冠，领先紧随其后的对手超过一分钟。
 
-> 原文出處：[新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军](https://www.8world.com/sports/international-marathon-3361451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军](https://www.8world.com/sports/international-marathon-3361451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -740,7 +746,7 @@ Italian Cup round of 16: Juventus beat Sassuolo 2-1 to advance to the quarter-fi
 
 尤文图斯在16强赛中，以2比1击退萨索洛，成功打进复赛。
 
-> 原文出處：[足坛消息：托特纳姆在英超 以1比1踢和富勒姆](https://www.8world.com/sports/epl-itacup-3359941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[足坛消息：托特纳姆在英超 以1比1踢和富勒姆](https://www.8world.com/sports/epl-itacup-3359941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -768,7 +774,7 @@ F组的我国狮城水手队在惹兰勿刹体育场举行的最后一场小组�
 
 Lion City Sailors Football Club
 
-> 原文出處：[亚洲冠军杯二级足球联赛 狮城水手队晋级16强](https://www.8world.com/sports/afc-champions-3359876)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[亚洲冠军杯二级足球联赛 狮城水手队晋级16强](https://www.8world.com/sports/afc-champions-3359876)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -800,7 +806,7 @@ China and Japan both booked their places in the semi-finals early after winning 
 
 本届混合团体世界杯采取15局8胜制，每场团体赛由混合双打、男子单打、女子单打、男子双打或混合双打、女子双打或混合双打等盘数组成。每盘原则上打满3局，先累计赢得8局的队伍获胜。
 
-> 原文出處：[国际乒联混合团体世界杯：中国和日本队提前晋级半决赛](https://www.8world.com/sports/ttf-mixed-team-world-cup-3359686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[国际乒联混合团体世界杯：中国和日本队提前晋级半决赛](https://www.8world.com/sports/ttf-mixed-team-world-cup-3359686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -818,7 +824,7 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 
 西班牙甲组足球联赛消息：皇家社会以0比4，惨败给皇家马德里队。巴塞罗那以2比1，战胜马德里竞技队。
 
-> 原文出處：[西甲：皇家社会0比4惨败给皇马](https://www.8world.com/sports/la-liga-real-sociedad-real-madrid-3357991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[西甲：皇家社会0比4惨败给皇马](https://www.8world.com/sports/la-liga-real-sociedad-real-madrid-3357991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -844,7 +850,7 @@ Several Premier League matches have concluded, with Chelsea scoring twice in sto
 
 English Premier League
 
-> 原文出處：[英超：切尔西补时连进两球 2比1险胜水晶宫](https://www.8world.com/sports/epl-chelsea-crystal-palace-3357976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[英超：切尔西补时连进两球 2比1险胜水晶宫](https://www.8world.com/sports/epl-chelsea-crystal-palace-3357976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -864,7 +870,7 @@ In the Italian Cup round of 16, Cremonese beat Como 2-0 away from home. Cremones
 
 意大利杯足球赛消息：客场作战的克雷莫内塞在16强赛中，以2比0战胜科莫，成功打进复赛。
 
-> 原文出處：[意大利杯：克雷莫内塞2比0战胜科莫 打进复赛](https://www.8world.com/sports/coppa-italia-us-cremonese-3357966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[意大利杯：克雷莫内塞2比0战胜科莫 打进复赛](https://www.8world.com/sports/coppa-italia-us-cremonese-3357966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -888,7 +894,7 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 
 德国杯足球赛消息：客场作战的莱比锡在16强赛中，同莱沃库森陷入苦战。正赛结束时，两队以3比3打成平手。加时再战，两队又各进一球，难分胜负，直到加时赛结束前一分钟，法国籍边锋恩昆库为莱比锡攻入致胜一球，助球队以5比4胜出，打进复赛。完场前，两队各有一名球员接到红卡。其他赛事方面：凯撒斯劳滕以1比2，输给弗赖堡，止步16强。法兰克福以5比2，狂胜多特蒙德，晋级八强。波鸿先盛后衰，最终以1比2不敌奥格斯堡，无缘晋级。
 
-> 原文出處：[德国杯：莱比锡加时赛5比4险胜莱沃库森 晋级复赛](https://www.8world.com/sports/dfb-pokal-leipzig-3357961)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[德国杯：莱比锡加时赛5比4险胜莱沃库森 晋级复赛](https://www.8world.com/sports/dfb-pokal-leipzig-3357961)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -900,7 +906,7 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 
 国际米兰在16强赛中，以1比0小胜热那亚，成功打进复赛。
 
-> 原文出處：[意杯：国际米兰1比0胜热那亚](https://www.8world.com/sports/coppa-italia-3357166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[意杯：国际米兰1比0胜热那亚](https://www.8world.com/sports/coppa-italia-3357166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -918,7 +924,7 @@ In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extr
 
 门兴格拉德巴赫以1比2，输给达姆施塔特，无缘八强。
 
-> 原文出處：[德国杯：霍尔斯坦基尔5比2力挫科隆](https://www.8world.com/sports/dfb-pokal-3357136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[德国杯：霍尔斯坦基尔5比2力挫科隆](https://www.8world.com/sports/dfb-pokal-3357136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -950,7 +956,7 @@ Taylor Swift早前现身加州SoFi体育场，观看堪萨斯城酋长队对垒�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[2个细节引发粉丝猜测，Taylor Swift要当妈妈了？](https://www.8world.com/e-news/taylor-swift-travis-kelce-3361526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[2个细节引发粉丝猜测，Taylor Swift要当妈妈了？](https://www.8world.com/e-news/taylor-swift-travis-kelce-3361526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1002,7 +1008,7 @@ Taylor Swift早前现身加州SoFi体育场，观看堪萨斯城酋长队对垒�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[洪金宝自曝年轻时沉迷赌博，连船费都输没了！](https://www.8world.com/e-news/sammo-hung-3361561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[洪金宝自曝年轻时沉迷赌博，连船费都输没了！](https://www.8world.com/e-news/sammo-hung-3361561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1050,7 +1056,7 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲](https://www.8world.com/e-news/tay-yin-yin-3361336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲](https://www.8world.com/e-news/tay-yin-yin-3361336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1112,7 +1118,7 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验](https://www.8world.com/food/watcha-matcha-3359481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验](https://www.8world.com/food/watcha-matcha-3359481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1162,7 +1168,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1202,7 +1208,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[言承旭、张钧甯狮城患急性肠胃炎缺席活动，曹瑞原导演代为致歉](https://www.8world.com/e-news/jerry-yan-ning-chang-3360881)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[言承旭、张钧甯狮城患急性肠胃炎缺席活动，曹瑞原导演代为致歉](https://www.8world.com/e-news/jerry-yan-ning-chang-3360881)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1284,7 +1290,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[浮罗交怡：海岛假期的另一面](https://www.8world.com/travel/langkawi-3361686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[浮罗交怡：海岛假期的另一面](https://www.8world.com/travel/langkawi-3361686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1322,7 +1328,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[曾创作反诈歌曲！女歌手险被骗，被精神控制长达2周](https://www.8world.com/e-news/misi-ke-3361646)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[曾创作反诈歌曲！女歌手险被骗，被精神控制长达2周](https://www.8world.com/e-news/misi-ke-3361646)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1372,7 +1378,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[郭富城新片化身讨债人，拍重头戏整晚哭不停！](https://www.8world.com/movies-shows/aaron-kwok-iou-3361616)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[郭富城新片化身讨债人，拍重头戏整晚哭不停！](https://www.8world.com/movies-shows/aaron-kwok-iou-3361616)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1424,7 +1430,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[与型男十指紧扣被拍！叶子楣急澄清，笑曝真命天子2028年才会出现](https://www.8world.com/e-news/amy-yip-3361576)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[与型男十指紧扣被拍！叶子楣急澄清，笑曝真命天子2028年才会出现](https://www.8world.com/e-news/amy-yip-3361576)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1456,7 +1462,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[24岁选美网红遭遇车祸，送医抢救2天伤重不治！](https://www.8world.com/e-news/influencer-selena-grande-dies-after-new-york-car-crash-3361556)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[24岁选美网红遭遇车祸，送医抢救2天伤重不治！](https://www.8world.com/e-news/influencer-selena-grande-dies-after-new-york-car-crash-3361556)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1488,7 +1494,7 @@ Joann也罕有分享怀孕初期的辛酸，透露当时孕吐相当严重，加
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[晒超声波照分享喜悦，关楚耀要当爸爸了！](https://www.8world.com/e-news/kelvin-kwan-3361356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[晒超声波照分享喜悦，关楚耀要当爸爸了！](https://www.8world.com/e-news/kelvin-kwan-3361356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1520,7 +1526,7 @@ Joann也罕有分享怀孕初期的辛酸，透露当时孕吐相当严重，加
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1588,4 +1594,4 @@ Merry Gathering（$298，原价$348） 适合4至6人，主打烤卡真鸡和烤
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）and the public
+> 原文出處：[Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
