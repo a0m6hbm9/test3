@@ -296,6 +296,114 @@
 
 
 ---
+## 烏克蘭總司令：遏止俄軍頓巴斯攻勢　兵力耗損下降25% | 國際 | 中央社 CNA
+
+*2026-12-07*
+
+![烏克蘭總司令德拉帕蒂（左）。（Ukrainian Presidential Press Service/Handout via 路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F960x640_wmkn_841659349504_0.jpg&q=75)
+
+（中央社基輔6日綜合外電報導）烏克蘭總司令德拉帕蒂（Mykhailo Drapatyi）今天表示，自夏季以來，烏軍全力遏止俄軍在頓巴斯推進，兵力耗損減少達1/4，但星盾通訊受限與愛國者飛彈短缺，仍屬當前挑戰。
+
+路透社報導，德拉帕蒂今天在上任後首場記者會表示，烏克蘭透過增援東部頓巴斯（Donbas）前線關鍵區域，成功遏止俄軍推進，同時自夏季以來，已將兵力損失減少1/4。
+
+今年7月上任的德拉帕蒂表示，他透過撤換表現不佳的指揮官、重組前線部隊，大致達成阻止俄軍在推進的目標。
+
+德拉帕蒂指出，雖然俄軍今年已占領1700平方公里土地，但烏軍又另收復1200平方公里，這代表俄羅斯的推進大幅減緩。
+
+德拉帕蒂表示：「我相信我們已部分達成目標，前線情勢…如今樂觀、而非危急。（俄軍）沒有取得進展，新年之前也不會有。」
+
+德拉帕蒂表示，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）任命他接替瑟爾斯基（Oleksandr Syrskyi）將軍時，所交付的任務是「防止失敗」；瑟爾斯基先前因僵化的階級作風，兵力嚴重受損，飽受批評。
+
+德拉帕蒂說，遏止俄軍推進是優先要務，但「並非不惜任何代價，也不是在各前線陣地投入大量人力」。他接著說，自7月接掌指揮權以來，陣亡或失蹤的烏克蘭士兵人數已下降25%。相較之下，烏克蘭情報顯示，俄羅斯上個月折損兵力，已超過其補充能力。
+
+俄羅斯國防部在這場歷時4年半的戰爭，自初期以來便未公布傷亡數字。
+
+不過，德拉帕蒂表示，烏克蘭的作戰仍受到美國太空探索科技公司（SpaceX）「星盾」（Starshield）衛星通訊系統設定的限制。在俄占烏克蘭地區，移動速度低於每小時約161公里的烏軍目標才能收到訊息。
+
+德拉帕蒂表示這項影響「並非關鍵」，僅波及以俄占烏克蘭境內俄軍後勤工事為目標的中程無人機。這代表烏克蘭需多投入2至3倍的無人機，攻擊才能奏效。
+
+德拉帕蒂也表示，他已調派一個旅強化頓巴斯重兵設防城市組成的「堡壘腰帶」（fortress belt），包括斯拉維揚斯克（Sloviansk）、克拉莫托斯克（Kramatorsk）、德魯日基夫卡（Druzhkivka）與康斯坦丁諾夫卡（Kostyantynivka），以及周邊聚落。
+
+俄羅斯總統普丁（Vladimir Putin）已多次表示，他希望掌控頓巴斯其餘地區，才會考慮達成和平協議。（編譯： 屈享平 ）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[烏克蘭總司令：遏止俄軍頓巴斯攻勢　兵力耗損下降25% | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070020.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 新台幣開盤貶0.9分　為32.99元 | 產經 | 中央社 CNA
+
+*2026-12-07*
+
+（中央社台北7日電）台北外匯市場新台幣兌美元匯率今天以32.99元開盤，貶0.9分。
+
+新台幣兌美元開盤交易區間為32.99元至33.022元。1151207
+
+新台幣貶值3.5分 央行：待美國升息強勢美元將見頂
+
+股災引爆外資匯出創紀錄 央行穩匯11月外匯存底連3降
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[新台幣開盤貶0.9分　為32.99元 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070019.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 台股開盤跌506.79點 | 證券 | 中央社 CNA
+
+*2026-12-07*
+
+（中央社台北7日電）台北股市今天開盤跌506.79點，加權股價指數為40456.67點，成交金額新台幣111.61億元。1151207
+
+輝達重查出貨、交易新制上路 法人：台股力守4萬點
+
+輝達延遲季報及升息預期 法人：台股恐回測4萬點
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台股開盤跌506.79點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070018.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 越南電動車浪潮席捲　台商參與供應鏈轉型升級拓版圖 | 產經 | 中央社 CNA
 
 *2026-12-07*
@@ -535,134 +643,6 @@ VinFast更加速拓展海外版圖，今年躍升為菲律賓純電動車銷售�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[輝達重查出貨、交易新制上路　法人：台股力守4萬點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070013.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究 | 科技 | 中央社 CNA
-
-*2026-12-07*
-
-![示意圖。（圖取自Unsplash圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261203%2F2000x1334_wmkn_99674703086478_0.jpg&q=75)
-
-（中央社華盛頓6日綜合外電報導）鑑於外界日益擔憂AI有能力找出支撐數位經濟的加密演算法漏洞，知情人士指出，美國國家安全局（NSA）正研議對AI業者運用AI進行密碼學研究祭出全面限制。
-
-路透社報導，匿名消息人士指出，可能採取的規範包括要求人工智慧（AI）產業界人員在從事敏感的密碼學工作時，須取得美國政府核發的安全許可，同時也包含限制商用AI使用者找出加密演算法漏洞的相關措施。
-
-消息人士表示，作為這項計畫的一環，美國國安局正考慮制定一項規定，要求在AI輔助破解密碼的研究中，一旦有任何重大發現，必須先由該情報機構優先審閱。
-
-消息人士指出，Alphabet旗下的Google、OpenAI與Anthropic已應美國國安局要求，皆已暫停運用AI進行密碼學研究。
-
-根據消息人士，Google的密碼學研究11月幾乎完全停擺。其中一名消息人士指出，Anthropic自10月以來，相關研究工作也一直處於暫停狀態。
-
-消息人士指出，美國國安局已將擬議規範告知AI業者。路透社無法確認，美國政府是否打算將這些提案訂為正式規定；若是，將如何實施，以及最終由哪個政府機關負責監督執行。路透社也無法確認，美國國安局計劃將這些規範適用於多大範圍。
-
-美國國安局是美國情報體系中負責竊聽與破解密碼的最高層級機關。
-
-科技新聞媒體The Information 11月30日報導，OpenAI最近也暫緩可能在密碼學領域取得重大突破的研究。「紐約時報」（The New York Times）12月3日則報導，OpenAI與Anthropic暫停相關研究，是應美國國安局的要求。
-
-Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭出更嚴格限制的消息，此前並未曝光。
-
-美國國安局、OpenAI、Anthropic及Google均未立即回應置評請求。（編譯： 陳昱婷 ）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070012.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 台北爵士大樂隊紐奧良跨界演出　港都夜雨幻化現代音符 | 文化 | 中央社 CNA
-
-*2026-12-07*
-
-![台北爵士大樂隊5日在紐奧良爵士博物館舉行的年度「即興盛會：冬日光芒」活動，演出多首台灣民謠改編曲目。（休士頓台灣書院提供）中央社記者廖漢原華盛頓傳真 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x900_wmkn_0_C20261207000001.jpg&q=75)
-
-（中央社記者 廖漢原 華盛頓6日專電）台北爵士大樂隊近期在美國紐奧良等地演出，曲目包括「一顆紅蛋」、「高山青」及「港都夜雨」等，透過台美爵士樂手跨界合作，將台灣文化庶民記憶以當代爵士語彙與世界對話。
-
-台北爵士大樂隊5日在紐奧良爵士博物館舉行的年度「即興盛會：冬日光芒」（Improvisations Gala: Winter Lights）活動演出，吸引不少爵士樂迷到場。
-
-紐奧良當代銅管樂隊「叛逆靈魂」（The Soul Rebels）、長號傳奇大師魏斯利（Fred Wesley）、Bounce音樂女王Big Freedia等代表性音樂人接力演出，深化台美音樂連結。
-
-駐休士頓台灣書院新聞稿指出，由音樂總監暨指揮李承育帶領的台北爵士大樂隊，12月起在美國德州休士頓與路易斯安那州巴頓魯治（Baton Rouge）、紐奧良演出。
-
-巡演期間，樂團分別在亞洲協會德州中心（Asia Society Texas）、第9屆紐奧良即興盛會等活動演出，並與路易斯安那州立大學音樂系師生交流，以台灣味的當代爵士語彙，為美南樂壇帶來耳目一新的聽覺。
-
-巡演以「感爵台灣」為主題，曲目以樂團深耕的「台灣歌謠爵士委託計畫」內容為主，包括國內外作曲家及編曲家，如美國編曲家林頓（Aaron Lington）、杜賓斯（Bill Dobbins）、戴納（Mike Dana）、歐文 （Steve Owen）、旅日美國音樂家卡茲（Jonathan Katz）及爵士音樂家廖品勳、謝智揚等。將台灣歌謠、童謠與民間音樂轉化為情緒豐富的爵士作品。
-
-演出曲目包括歌謠之父鄧雨賢經典「四月望雨」、「一顆紅蛋」及民謠「基隆山之戀」、「高山青」、「港都夜雨」等。熟悉旋律在銅管聲響、節奏律動與即興中展開新樣貌，屬於台灣的文化庶民記憶以當代爵士語彙與世界對話。
-
-休士頓薩克斯風演奏家維特（Woody Witt）、培瑞斯（Brian Perez），紐奧爾良薩克斯風音樂家史東（Doug Stone）、卓克斯勒（Dylan Trochsler）等，在巡演期間與台灣樂手同台飆技，歌謠透過爵士編曲，與美南樂手即興對話，激盪多元火花。
-
-駐休士頓台灣書院指出，2024年起與紐奧良爵士博物館合作，持續邀請台灣樂團演出，館長蘭博西（Greg Lambousy）曾多次到台灣拜會多位爵士音樂家及藝文機構。台北爵士大樂隊巡演希望透過爵士風的台灣歌謠，向美國樂迷推薦結合傳統與創新的新台灣樂曲。（編輯：唐聲揚）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台北爵士大樂隊紐奧良跨界演出　港都夜雨幻化現代音符 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070011.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美司法部長不排除約談黃仁勳　稱由檢察官決定 | 國際 | 中央社 CNA
-
-*2026-12-07*
-
-![輝達執行長黃仁勳（前中）。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F960x640_wmkn_39173993274_0.jpg&q=75)
-
-（中央社華盛頓6日綜合外電報導）美國司法部長布蘭希在美國國家廣播公司（NBC）節目「會晤新聞界」（Meet the Press）上表示，是否在司法部目前進行的調查中約談輝達執行長黃仁勳，將由聯邦檢察官決定。
-
-彭博（Bloomberg News）報導，他說：「我不會以司法部長的身分指示這件事。在任何案件中，我都不會掣肘或束縛我的檢察官。」
-
-此外，布蘭希（Todd Blanche）今天稍早表示，司法部沒有任何證據顯示晶片大廠輝達（Nvidia）或其執行長黃仁勳涉及犯罪。
-
-布蘭希告訴美國廣播公司新聞網（ABC News）節目「本週」（This Week）主持人史蒂法諾普洛（George Stephanopoulos），司法部「正在進行多項調查」，對象是「各種可能違反我國出口法規的企業」，而輝達已協助司法部進行這些調查。
-
-11月23日，輝達董事會恢復黃仁勳的職務後，美國總統川普在一次專訪中指出，司法部「進行了相當完善的調查，他們認為黃仁勳本人已獲得平反」。
-
-布蘭希表示：「川普總統回答的問題，我非常同意，那就是司法部是否掌握證據，證明黃仁勳或輝達犯了罪？誠如川普總統所言，答案絕對是否定的。我們沒有證據。」（編輯： 張曉雯 ）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美司法部長不排除約談黃仁勳　稱由檢察官決定 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070010.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -942,6 +922,44 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 
 
 ---
+## 美司法部長不排除約談黃仁勳　稱由檢察官決定 | 國際 | 中央社 CNA
+
+*2026-12-07*
+
+![輝達執行長黃仁勳（前中）。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F960x640_wmkn_39173993274_0.jpg&q=75)
+
+（中央社華盛頓6日綜合外電報導）美國司法部長布蘭希在美國國家廣播公司（NBC）節目「會晤新聞界」（Meet the Press）上表示，是否在司法部目前進行的調查中約談輝達執行長黃仁勳，將由聯邦檢察官決定。
+
+彭博（Bloomberg News）報導，他說：「我不會以司法部長的身分指示這件事。在任何案件中，我都不會掣肘或束縛我的檢察官。」
+
+此外，布蘭希（Todd Blanche）今天稍早表示，司法部沒有任何證據顯示晶片大廠輝達（Nvidia）或其執行長黃仁勳涉及犯罪。
+
+布蘭希告訴美國廣播公司新聞網（ABC News）節目「本週」（This Week）主持人史蒂法諾普洛（George Stephanopoulos），司法部「正在進行多項調查」，對象是「各種可能違反我國出口法規的企業」，而輝達已協助司法部進行這些調查。
+
+11月23日，輝達董事會恢復黃仁勳的職務後，美國總統川普在一次專訪中指出，司法部「進行了相當完善的調查，他們認為黃仁勳本人已獲得平反」。
+
+布蘭希表示：「川普總統回答的問題，我非常同意，那就是司法部是否掌握證據，證明黃仁勳或輝達犯了罪？誠如川普總統所言，答案絕對是否定的。我們沒有證據。」（編輯： 張曉雯 ）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美司法部長不排除約談黃仁勳　稱由檢察官決定 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070010.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## F-16墜荷莫茲海峽附近　美國軍方：另一美軍飛機「錯誤鎖定」 | 國際 | 中央社 CNA
 
 *2026-12-07*
@@ -1157,40 +1175,6 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[甘比亞選委會：現任總統巴羅贏得第3任期 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 飛航追蹤資料：美國註冊政府專機降落莫斯科　未公布訪問行程 | 國際 | 中央社 CNA
-
-*2026-12-07*
-
-（中央社莫斯科6日綜合外電報導）飛航追蹤資料顯示，一架在美國註冊的波音757-200型政府行政專機今晚降落俄羅斯首都莫斯科。
-
-路透社報導，這架註冊編號為N874TW、由美國司法部營運的飛機，從拉脫維亞首都里加（Riga）起飛，降落莫斯科的伏努科沃機場（Vnukovo Airport）。
-
-目前尚未公布未來幾天有任何正式訪問行程。路透社無法立即查證機上人員身分。
-
-自從俄羅斯2022年入侵烏克蘭以來，在美國註冊的飛機約有十幾次飛抵俄羅斯，通常搭載美國總統川普的特使魏科夫（Steve Witkoff）前往會晤俄羅斯總統普丁（Vladimir Putin）。
-
-美國中央情報局（CIA）局長雷克里夫（John Ratcliffe）去年8月曾在未事先公布行程的情況下訪問莫斯科，當時搭乘美國空軍所屬波音（Boeing）環球霸王式巨型飛機（Globemaster），從里加飛抵莫斯科伏努科沃機場。（編譯： 何宏儒 ）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[飛航追蹤資料：美國註冊政府專機降落莫斯科　未公布訪問行程 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1844,50 +1828,6 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 
 
 ---
-## 輝達重查出貨　專家：台積電影響小、組裝廠防庫存 | 產經 | 中央社 CNA
-
-*2026-12-05*
-
-![圖為台北市南港區輝達台灣分公司外觀。 （中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x800_wmky_816543884758_202611160062000000.jpg&q=75)
-
-（中央社記者 何秀玲 台北5日電）輝達將重新檢視在台灣的部分受管制產品出貨，專家表示，若後續出貨合規審查趨嚴，短期將可能影響台廠出貨及營收認列，AI伺服器組裝廠恐面臨庫存積壓及資金週轉風險；由於全球AI算力需求強勁，對台積電先進製程及先進封裝產能利用率的影響有限。
-
-輝達（NVIDIA）4日向美國證券交易委員會（SEC）提交延遲申報季報通知，除了財務報導內控存在重大缺失，輝達正重新評估在台灣的部分受管制產品出貨是否符合美國法規，以及相關會計、財報與內控影響。根據輝達先前公布的補充財務資訊，截至今年10月25日止的一季，來自總部設於台灣的客戶營收約303億美元，占總營收26.2%。
-
-萬寶投顧執行長王榮旭今天接受中央社記者電訪表示，目前相關資訊尚不明確，須釐清究竟是延後出貨、取消出貨，或整體AI需求下降；現階段研判主要風險在於出貨遞延，對台灣AI伺服器組裝廠的影響恐較大。
-
-王榮旭指出，由於須重新驗證出貨流程，確認可出貨的產品及目的地，程序將耗費時間，造成廠商庫存積壓；部分國內AI伺服器廠商原本就面臨營運資金壓力，若出貨遞延，將增加資金週轉風險。
-
-他分析，業務高度集中於輝達的伺服器廠商面臨的壓力較大，相較之下，若業務布局較為分散，涵蓋客製化晶片（ASIC）及超微（AMD）等相關產品，受到的影響相對有限。
-
-至於對台積電的影響，王榮旭認為，除了輝達之外，包括超微、Google及亞馬遜等國際科技大廠，對台積電先進製程均有強勁需求，即使輝達因出貨審查而暫停或遞延下單，其他客戶的晶片需求可望填補，尤其目前無證據顯示輝達將停止向台積電下單。
-
-台灣經濟研究院產經資料庫總監劉佩真表示，若輝達加強終端客戶與產品部署地的審查，將拉長文件審核週期，干擾台廠訂單節奏，使出貨及營收認列時間向後推遲。
-
-劉佩真指出，短期出口合規審查可能使輝達微調不同市場的產品組合與出貨排程，但全球大型雲端服務商對AI算力的需求強勁，受管制地區的訂單缺口可望由美國及非管制市場的客戶遞補；加上輝達高階晶片高度依賴台積電先進製程及先進封裝（CoWoS），只要全球AI資本支出未見反轉，台積電產能利用率可望維持高檔。
-
-對台灣經濟的影響，劉佩真認為，若出貨審查僅止於強化合規程序及物流遞延，對半導體出口及經濟成長的影響，多屬短期遞延效應，不至扭轉長期成長趨勢；但若美國擴大出口管制範圍，導致全球大型雲端業者削減資本支出，可能削弱台灣資通訊及半導體出口動能，使經濟成長面臨趨緩壓力。（編輯：林克倫、楊凱翔）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[輝達重查出貨　專家：台積電影響小、組裝廠防庫存 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050183.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 輝達加強出口審查　仁寶華碩否認暫停出貨 | 證券 | 中央社 CNA
 
 *2026-12-06*
@@ -2176,21 +2116,31 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 
 
 ---
-## 科技股領跌美股　比特幣續挫10% | 證券 | 中央社 CNA
+## 防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究 | 科技 | 中央社 CNA
 
-*2026-12-05*
+*2026-12-07*
 
-（中央社紐約4日綜合外電報導）科技股歷經數週震盪交易後，不確定性進一步升高，今天帶領美股下挫。此外，由於市場憂心人工智慧（AI）威脅加密貨幣賴以運作的加密技術，比特幣（Bitcoin）今天續挫10%。
+![示意圖。（圖取自Unsplash圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261203%2F2000x1334_wmkn_99674703086478_0.jpg&q=75)
 
-全球最熱門的加密貨幣比特幣前一個交易日已下跌12%，在當局敦促企業緊急更新資安規範後，今天紐約市場最新報價下挫9.83%報48383.76美元，盤中一度跌至48234美元。
+（中央社華盛頓6日綜合外電報導）鑑於外界日益擔憂AI有能力找出支撐數位經濟的加密演算法漏洞，知情人士指出，美國國家安全局（NSA）正研議對AI業者運用AI進行密碼學研究祭出全面限制。
 
-道瓊工業指數終場下跌396.08點，或0.77%，收在50760.79點。
+路透社報導，匿名消息人士指出，可能採取的規範包括要求人工智慧（AI）產業界人員在從事敏感的密碼學工作時，須取得美國政府核發的安全許可，同時也包含限制商用AI使用者找出加密演算法漏洞的相關措施。
 
-標準普爾500指數下跌108.91點，或1.47%，收在7297.07點。
+消息人士表示，作為這項計畫的一環，美國國安局正考慮制定一項規定，要求在AI輔助破解密碼的研究中，一旦有任何重大發現，必須先由該情報機構優先審閱。
 
-以科技股為主的那斯達克指數下跌586.24點，或2.37%，收在24186.78點。
+消息人士指出，Alphabet旗下的Google、OpenAI與Anthropic已應美國國安局要求，皆已暫停運用AI進行密碼學研究。
 
-費城半導體指數下跌639.810點，或6.40%，收在9362.484點。（編譯： 徐睿承 ）1151205
+根據消息人士，Google的密碼學研究11月幾乎完全停擺。其中一名消息人士指出，Anthropic自10月以來，相關研究工作也一直處於暫停狀態。
+
+消息人士指出，美國國安局已將擬議規範告知AI業者。路透社無法確認，美國政府是否打算將這些提案訂為正式規定；若是，將如何實施，以及最終由哪個政府機關負責監督執行。路透社也無法確認，美國國安局計劃將這些規範適用於多大範圍。
+
+美國國安局是美國情報體系中負責竊聽與破解密碼的最高層級機關。
+
+科技新聞媒體The Information 11月30日報導，OpenAI最近也暫緩可能在密碼學領域取得重大突破的研究。「紐約時報」（The New York Times）12月3日則報導，OpenAI與Anthropic暫停相關研究，是應美國國安局的要求。
+
+Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭出更嚴格限制的消息，此前並未曝光。
+
+美國國安局、OpenAI、Anthropic及Google均未立即回應置評請求。（編譯： 陳昱婷 ）1151207
 
 ---
 
@@ -2198,7 +2148,7 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2208,7 +2158,7 @@ Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[科技股領跌美股　比特幣續挫10% | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050011.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070012.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -3563,6 +3513,50 @@ Carthage Capital投資基金創辦人史蒂芬．吳（Stephen Wu，音譯）解
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[新住民長輩藝術創作桃園展出　呈現從印尼到台灣的生命故事 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060107.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 台北爵士大樂隊紐奧良跨界演出　港都夜雨幻化現代音符 | 文化 | 中央社 CNA
+
+*2026-12-07*
+
+![台北爵士大樂隊5日在紐奧良爵士博物館舉行的年度「即興盛會：冬日光芒」活動，演出多首台灣民謠改編曲目。（休士頓台灣書院提供）中央社記者廖漢原華盛頓傳真 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x900_wmkn_0_C20261207000001.jpg&q=75)
+
+（中央社記者 廖漢原 華盛頓6日專電）台北爵士大樂隊近期在美國紐奧良等地演出，曲目包括「一顆紅蛋」、「高山青」及「港都夜雨」等，透過台美爵士樂手跨界合作，將台灣文化庶民記憶以當代爵士語彙與世界對話。
+
+台北爵士大樂隊5日在紐奧良爵士博物館舉行的年度「即興盛會：冬日光芒」（Improvisations Gala: Winter Lights）活動演出，吸引不少爵士樂迷到場。
+
+紐奧良當代銅管樂隊「叛逆靈魂」（The Soul Rebels）、長號傳奇大師魏斯利（Fred Wesley）、Bounce音樂女王Big Freedia等代表性音樂人接力演出，深化台美音樂連結。
+
+駐休士頓台灣書院新聞稿指出，由音樂總監暨指揮李承育帶領的台北爵士大樂隊，12月起在美國德州休士頓與路易斯安那州巴頓魯治（Baton Rouge）、紐奧良演出。
+
+巡演期間，樂團分別在亞洲協會德州中心（Asia Society Texas）、第9屆紐奧良即興盛會等活動演出，並與路易斯安那州立大學音樂系師生交流，以台灣味的當代爵士語彙，為美南樂壇帶來耳目一新的聽覺。
+
+巡演以「感爵台灣」為主題，曲目以樂團深耕的「台灣歌謠爵士委託計畫」內容為主，包括國內外作曲家及編曲家，如美國編曲家林頓（Aaron Lington）、杜賓斯（Bill Dobbins）、戴納（Mike Dana）、歐文 （Steve Owen）、旅日美國音樂家卡茲（Jonathan Katz）及爵士音樂家廖品勳、謝智揚等。將台灣歌謠、童謠與民間音樂轉化為情緒豐富的爵士作品。
+
+演出曲目包括歌謠之父鄧雨賢經典「四月望雨」、「一顆紅蛋」及民謠「基隆山之戀」、「高山青」、「港都夜雨」等。熟悉旋律在銅管聲響、節奏律動與即興中展開新樣貌，屬於台灣的文化庶民記憶以當代爵士語彙與世界對話。
+
+休士頓薩克斯風演奏家維特（Woody Witt）、培瑞斯（Brian Perez），紐奧爾良薩克斯風音樂家史東（Doug Stone）、卓克斯勒（Dylan Trochsler）等，在巡演期間與台灣樂手同台飆技，歌謠透過爵士編曲，與美南樂手即興對話，激盪多元火花。
+
+駐休士頓台灣書院指出，2024年起與紐奧良爵士博物館合作，持續邀請台灣樂團演出，館長蘭博西（Greg Lambousy）曾多次到台灣拜會多位爵士音樂家及藝文機構。台北爵士大樂隊巡演希望透過爵士風的台灣歌謠，向美國樂迷推薦結合傳統與創新的新台灣樂曲。（編輯：唐聲揚）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台北爵士大樂隊紐奧良跨界演出　港都夜雨幻化現代音符 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070011.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

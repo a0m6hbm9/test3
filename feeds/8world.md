@@ -414,6 +414,88 @@ The police said the accident involved a car and was believed to have been caused
 
 
 ---
+## 特朗普再施压联储局要求减息
+
+*2026-12-07*
+
+美国总统特朗普再次向联邦储备局施压，要求减息。特朗普在自家社交平台发文说，美国的利率过高，并把责任归咎于联储局。他指美国目前面对通货紧缩，而非通货膨胀，所以需要大幅减息，才能把节省下来的资金用来偿还债务。他也指美国房屋市场因联储局的政策而“死气沉沉”。他指出，时间是关键，呼吁联储局迅速行动。联储局定明、后天（8日至9日）举行今年最后一次的议息会议。市场普遍预期当局会加息25个基点。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ffPSjN9f--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-05t020918z_1855196035_rc2e1paz4wvw_rtrmadp_3_usa-trump.jpg%3Fitok%3DWecLFDPL&q=75)
+
+美国总统特朗普再度施压联邦储备局，要求迅速大幅减息。
+
+特朗普称美国利率过高，并指当前面对通货紧缩而非通胀。
+
+联储局将在8日至9日召开今年最后一次议息会议；市场普遍预期会加息25个基点。
+
+Donald Trump again presses Fed to cut interest rates
+
+US President Donald Trump again pressed the Federal Reserve to cut interest rates sharply and quickly. Trump said US interest rates were too high, and argued that the country was facing deflation rather than inflation. The Fed will hold its final rate-setting meeting of the year on the 8th and 9th, and markets widely expect it to raise rates by 25 basis points.
+
+美国总统特朗普再次向联邦储备局施压，要求减息。
+
+特朗普在自家社交平台发文说，美国的利率过高，并把责任归咎于联储局。
+
+他指美国目前面对通货紧缩，而非通货膨胀，所以需要大幅减息，才能把节省下来的资金用来偿还债务。
+
+他也指美国房屋市场因联储局的政策而“死气沉沉”。
+
+他指出，时间是关键，呼吁联储局迅速行动。
+
+联储局定明、后天（8日至9日）举行今年最后一次的议息会议。市场普遍预期当局会加息25个基点。
+
+> 原文出處：[特朗普再施压联储局要求减息](https://www.8world.com/world/donald-trump-3362381)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 忧AI发现加密漏洞 美国拟限制密码学研究
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kJ4lxY_p--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fistock-2201418920.jpg%3Fitok%3Ddz8DtKo8&q=75)
+
+随着外界日益担心支撑数码经济的加密算法可能被人工智能发现存在漏洞，美国国家安全局正考虑对人工智能公司利用这项技术进行的密码学研究，实施全面限制。
+
+《路透社》引述知情人士的话说，拟议中的规定包括：要求业界人士在从事敏感密码学研究前，必须取得美国政府颁发的安全许可，同时采取措施，限制商业人工智能用户利用相关技术寻找加密算法漏洞的能力。
+
+消息人士指出，美国国家安全局也正在考虑规定任何利用人工智能进行密码破解研究所取得的重大成果，都必须先提交当局审查。
+
+消息人士透露，当局已向人工智能公司分享拟议中的规定。
+
+此外，三大人工智能企业谷歌、OpenAI和Anthropic已应国家安全局的要求，暂停利用人工智能进行密码学研究。
+
+国家安全局，以及谷歌、OpenAI和Anthropic还未对报道置评。
+
+如果美国政府最终要求利用人工智能从事密码破解研究的人员取得安全许可，这将是美国自上世纪90年代以来，对密码学技术实施的最严格限制。
+
+> 原文出處：[忧AI发现加密漏洞 美国拟限制密码学研究](https://www.8world.com/world/usa-ai-3362376)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 艾森科特宣布组建少数派政府 有望取代内坦亚胡
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vtJKIvjq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t191746z_1173542945_rc270mab8l1u_rtrmadp_3_israel-politics.jpg%3Fitok%3DxUhoGrUX&q=75)
+
+以色列正直党党魁艾森科特（Gadi Eisenkot）。（图：路透社）
+
+受命组织新政府的以色列正直党党魁艾森科特（Gadi Eisenkot）在限期届满前，宣布成功组建少数派政府，并通知总统。预计，国会未来几天，将对新政府进行信任投票。
+
+以色列国会必须在一星期内，举行信任投票，以决定艾森科特同由中间派、右翼和左翼政党组成的联盟，能否取代看守总理内坦亚胡和极右翼盟友。
+
+艾森科特表示，在别无选择的情况下，只能先成立少数派新政府，也就是紧急政府，然后在稳定强大的基础上继续谈判，扩大执政联盟。如果他上任后，无法扩大执政联盟，就会寻求再次举行选举。
+
+艾森科特宣布成功组阁后，以色列两个阿拉伯人主导的政党都向他表示祝贺。
+
+外界普遍预计，艾森科特领导的少数派政府将在国会信任投票中，获得这两个阿拉伯政党大多数议员的支持。两党在国会拥有19名议员。
+
+内坦亚胡领导的利库德集团批评艾森科特依靠阿拉伯少数族群的支持，组建少数派政府，让支持恐怖主义的政治伙伴，也就是国家的敌人，主导政府。
+
+> 原文出處：[艾森科特宣布组建少数派政府 有望取代内坦亚胡](https://www.8world.com/world/israel-gadi-eisenkot-3362361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 泽连斯基：G20峰会没受邀 特朗普邀普京但他不去
 
 *2026-12-07*
@@ -716,71 +798,19 @@ The Israeli military said an overnight air strike in the Gaza Strip killed Sbeih
 
 
 ---
-## 防护服着火仍奋力灭火 哈萨克斯坦消防员获表彰
+## 英超：纽卡斯尔败给桑德兰
 
-*2026-12-06*
+*2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--jI5UIVOm--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_202059.png%3Fitok%3DT67Cj64h&q=75)
+英格兰超级足球联赛消息：纽卡斯尔以0比1，败给桑德兰。埃弗顿以2比2，踢和富勒姆。托特纳姆以1比1，逼和阿申纳。
 
-通加托夫不顾防护服着火，仍坚持奋力灭火，与队友成功救出及疏散11人。（图：Tengrinews.kz）
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VJdzuL4U--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t155004z_97092825_up1emc617zfdq_rtrmadp_3_soccer-england-new-sun.jpg%3Fitok%3DCks6Q7T2&q=75)
 
-哈萨克斯坦一名28岁消防员不顾防护服着火，仍坚持奋力灭火，与队友成功救出及疏散11人。他的英勇表现获网民纷纷点赞。哈萨克斯坦总统托卡耶夫随后向他授勋，表彰他英勇无私、尽忠职守的精神。 哈萨克斯坦媒体Tengrinews.kz报道，这名消防员是28岁的通加托夫（Dauren Tungatov），在首都阿斯塔纳第十消防站担任高级消防救援人员。 阿斯塔纳科什卡尔巴耶夫街（Koshkarbayev Street）一处住宅区的三楼单位星期五（4日）发生火患，通加托夫参与灭火救援行动。
+桑德兰队球员阿霍卡（Jules Ahoka）与纽卡斯尔队球员巴恩斯（Harvey Barnes）争球。照片摄于12月6日。（图：路透社）
 
-社交媒体流传的视频显示，通加托夫在灭火过程中，身上的防护服已燃起火焰，但他仍坚持奋力灭火。 哈萨克斯坦紧急情况部随后证实，通加托夫在灭火过程中手部受伤，所幸没有生命危险。他身穿的专业防护装备有效抵挡了高温。 消防人员从浓烟弥漫的楼梯间救出一人，并成功疏散另外十人。火势于当天早上8点43分完全扑灭。
+English Premier League
 
-相关视频在网上广泛流传，不少网民纷纷赞扬通加托夫的英勇表现，并关心他的伤势。 也有网民关注消防员的薪资待遇，认为他们冒着生命危险拯救他人，理应获得更高的薪酬。 有网民留言说：“这些人应该获得很高的薪水。他们冒着生命危险，离开家人去拯救他人。” 哈萨克斯坦总统托卡耶夫随后签署总统令，向通加托夫颁发三级艾宾勋章（Aibyn Order），表彰他在危急关头尽忠职守，展现非凡勇气及无私奉献的精神。
-
-> 原文出處：[防护服着火仍奋力灭火 哈萨克斯坦消防员获表彰](https://www.8world.com/world/kazakh-firefighter-honoured-for-bravery-after-astana-blaze-3362111)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 英情报官员警告AI或酿灾难性风险 伦敦爆发大规模反AI示威
-
-*2026-12-06*
-
-英国军情六处处长警告，AI可能带来灾难性风险，全球须准备应对大范围复杂网络动荡。
-
-他指出，AI可能被用于研发武器，甚至攻击国家关键基础设施。
-
-伦敦数百人游行反AI，呼吁加强监管和提高透明度、问责。
-
-UK intelligence chief warns AI could pose catastrophic risks as large anti-AI protest breaks out in London
-
-The head of Britain's MI6 warned that AI could pose catastrophic risks and that the world must prepare for widespread, complex cyber disruptions. He said AI could be used to develop weapons and even attack countries' critical infrastructure. Hundreds of people marched in London to protest against AI, calling for tighter regulation and greater transparency and accountability.
-
-英国首席情报官员警告，人工智能可能带来灾难性风险，全球应做好准备，应对未来一段时期大范围且复杂的网络动荡。在这同时,伦敦街头爆发大规模的反人工智能示威活动。
-
-数百名示威者从英国广播公司总部外一路朝唐宁街游行，抗议人工智能带来的潜在危害，并呼吁加强监管。这场示威活动由30多个倡议团体和非营利组织联合发起。
-
-倡议组织副主任文森特说：“早就应该提高人工智能的透明度和问责，是时候从硅谷手中收回权力交还给民众。”
-
-英国军情六处处长梅特雷韦利在多哈论坛上警告，人工智能可能被用来研发武器，甚至攻击国家关键基础设施。
-
-梅特雷韦利强调，各国必须携手合作，防止人工智能的发展超出人类的控制。
-
-Artificial Intelligence
-
-> 原文出處：[英情报官员警告AI或酿灾难性风险 伦敦爆发大规模反AI示威](https://www.8world.com/world/uk-ai-protest-3362071)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 胡塞武装恫言袭击利雅得地标与沙特阿美 沙特联军果断反击
-
-*2026-12-06*
-
-中东局势持续紧张，也门胡塞武装恫言将袭击沙特阿拉伯首都利雅得的地标性摩天大楼法沙利塔以及石油巨头沙特阿美的总部。沙特领导的联军随后表示对胡塞武装发动了果断的军事回应。
-
-也门胡塞武装星期六通报，沙特领导的联军对也门首都在内的多个省份发动了空袭，造成至少八人丧命,十人受伤，并称过去24小时内遭遇沙特超过90次的空袭和导弹袭击，遇袭目标包括民用设施。
-
-而在伊朗方面，伊朗革命卫队海军表示，有五艘违例的油槽船在霍尔木兹海峡东部水域爆炸起火，并指这些船只关掉了导航系统，试图通过未经批准的航道非法运输石油。
-
-伊朗外长阿拉格齐出席多哈论坛时强调，美伊局势依然十分危险。
-
-伊朗外长阿拉格齐说：“当前的区域局势谁都不乐见。没有和平也没有战争比打仗更糟。当然我们对于开战或是和平都做好了准备。针对下一场战役,我们的准备比之前更充分。同时我们愿意以和平和外交应对。一切看美国如何决定。”
-
-他也表示如果美国接受伊朗的要求，德黑兰愿意通过外交途径解决这场纷争。
-
-> 原文出處：[胡塞武装恫言袭击利雅得地标与沙特阿美 沙特联军果断反击](https://www.8world.com/world/mideast-crisis-3362056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1055,32 +1085,6 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 西班牙甲组足球联赛消息：皇家社会以0比4，惨败给皇家马德里队。巴塞罗那以2比1，战胜马德里竞技队。
 
 > 原文出處：[西甲：皇家社会0比4惨败给皇马](https://www.8world.com/sports/la-liga-real-sociedad-real-madrid-3357991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 英超：切尔西补时连进两球 2比1险胜水晶宫
-
-*2026-12-03*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--30cJTGTk--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_223%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F2026-12-02t193858z_1205728876_up1emc21ikwf3_rtrmadp_3_soccer-england-che-cry.jpg%3Fitok%3DLSpjSn2j&q=75)
-
-切尔西在下半场伤停补时阶段连进两球，以2比1险胜水晶宫。（图：路透社）
-
-英超多场比赛结束，切尔西伤停补时连进两球，以2比1险胜水晶宫。
-
-领头羊阿申纳客场被布伦特福德1比1逼和。
-
-利物浦2比1击败桑德兰，曼城2比0击退利兹联，纽卡斯尔2比1战胜曼联。
-
-Premier League: Chelsea score 2 stoppage-time goals to edge Crystal Palace 2-1
-
-Several Premier League matches have concluded, with Chelsea scoring twice in stoppage time to edge Crystal Palace 2-1. Leaders Arsenal were held to a 1-1 away draw by Brentford. Liverpool beat Sunderland 2-1, Manchester City defeated Leeds United 2-0, and Newcastle won 2-1 against Manchester United.
-
-英格兰超级足球联赛消息：切尔西在下半场伤停补时阶段连进两球，以2比1险胜水晶宫。客场作战的领头羊阿申纳，遭布伦特福德以1比1逼和。赫尔市同样以1比1，同诺丁汉森林握手言和。利物浦以2比1，打败桑德兰。曼彻斯特市队以2比0，击退利兹联队。伯恩茅斯和布莱顿互交白卷。阿斯顿维拉以2比1，战胜埃弗顿。纽卡斯尔以2比1，气走曼彻斯特联队。
-
-English Premier League
-
-> 原文出處：[英超：切尔西补时连进两球 2比1险胜水晶宫](https://www.8world.com/sports/epl-chelsea-crystal-palace-3357976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1469,6 +1473,174 @@ Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://www.8world.com/travel/new-arts-space-bkk-3361286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 阿信首场个人演唱会突发意外，吉他手踩空坠台送医！
+
+*2026-12-07*
+
+《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
+
+红足半世纪，明星御用发型师David Gan宣布关闭发廊
+
+“Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Rv3cGR_q--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_ashin_concert_01.jpeg%3Fitok%3Di9KBfTuh&q=75)
+
+Mayday's Ashin hit by mishap at first solo concert as guitarist falls off stage, taken to hospital
+
+Mayday frontman Ashin turned 51 on Saturday (Dec 6) and made his solo debut at the Taipei Arena with his first personal concert, “ΛSHIN Λ:LIVΞ Ashin．Live in Creation｜See You There”. During the encore song “Alive”, session musician Alan AC accidentally stepped into empty space and fell from a lifting stage about the height of a person. B'in Music said Alan AC had been taken to hospital for checks; Ashin also explained the situation on stage, and audience members later sang Happy Birthday to celebrate his birthday.
+
+五月天主唱阿信6日迎来51岁生日，并首度以个人身分登上台北小巨蛋，举行个人首场演唱会《ΛSHIN Λ:LIVΞ阿信．创作现场｜不见不散》。
+
+演出Encore曲“Alive”时，担任乐手的阿兰AC不慎踩空，跌落约1个人高的升降舞台。相信音乐表示，阿兰AC已送院检查；阿信也在台上说明情况，现场观众随后唱生日快乐歌为阿信庆生。
+
+（综合讯）五月天主唱阿信昨天（6日）迎来51岁生日，首度以个人身分站上台北小巨蛋，举办个人首场演唱会《ΛSHIN Λ:LIVΞ阿信．创作现场｜不见不散》，不料唱到Encore曲“Alive”时，舞台随着音乐升高后，吉他手阿兰AC却不慎踩空跌倒，跌落约1个人高的升降舞台，让不少粉丝惊吓不已。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vWsFTavK--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_ashin_concert_02.jpeg%3Fitok%3DjJ4rjp3f&q=75)
+
+五月天这次演出邀请宇宙人方Q、阿兰AC、AJ担任乐手，不料在Encore时，吉他手阿兰AC却不慎踩空跌落升降舞台，让全场吓傻，对此，相信音乐也回应：“已经送去医院检查。”阿信在尾声也心疼又无奈地说道：“也许是命运的偶然，组一个团一定要有一个戴眼镜的，还要有一个腰痛的，刚阿兰撞到他的腰，现在送急救，这首安可他没有唱到，待会在他的IG唱，我这边先随便唱一点。”全场也唱起生日快乐歌，为阿信庆生。
+
+言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾
+
+![言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aRNXbdOM--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_fforever-1.jpg%3Fitok%3DXVRI0Y43&q=75)
+
+五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了
+
+![五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rgqJFLF5--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_ashin.jpg%3Fitok%3D7rjpD0y9&q=75)
+
+五月天休团中，主唱阿信发布个人新歌《棠棣赋》
+
+![五月天休团中，主唱阿信发布个人新歌《棠棣赋》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YaYF3hxe--%2Fc_crop%2Ch_1103%2Cw_1962%2Cx_0%2Cy_197%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ashin_01.png%3Fitok%3D1xSXEYCH&q=75)
+
+F✦FOREVER与刘宇宁惊喜合唱新歌！阿信预告：还有无限可能
+
+![F✦FOREVER与刘宇宁惊喜合唱新歌！阿信预告：还有无限可能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ozDhvNJf--%2Fc_crop%2Ch_1055%2Cw_1877%2Cx_1%2Cy_190%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F23%2F20261023_ent_fforever-liu-yuning.png%3Fitok%3DR_Hzb0_n&q=75)
+
+![周刊爆石头想退团，阿信凌晨首发声！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wTwsmPQ5--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F21%2F20261021_ent_mayday-stone-ashin_01.jpg%3Fitok%3DumDhenIB&q=75)
+
+新片上映：Violent Night 2
+
+Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
+
+最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[阿信首场个人演唱会突发意外，吉他手踩空坠台送医！](https://www.8world.com/e-news/ashin-concert-guitarist-falls-off-stage-3362366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 曼谷新酒店开箱！机器人跑腿、床会变形，YOTEL好住吗？
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cPc27eAd--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-main.jpg%3Fitok%3D_oqxL8uH&q=75)
+
+（图：YOTEL Bangkok Sukhumvit）
+
+把飞机头等舱的设计概念搬进酒店，还让机器人当员工！进驻新加坡多年的英国酒店品牌YOTEL，主打智能科技、时尚设计和亲民价格。品牌早前在曼谷开设泰国首家酒店YOTEL Bangkok Sukhumvit，vibes受邀开箱实测。会变形的床、会跑腿的机器人，这些科技设计究竟只是噱头，还是能为住宿体验加分？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SmiJxHIB--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel1.jpg%3Fitok%3DOxYH_sgD&q=75)
+
+（图：YOTEL Bangkok Sukhumvit）
+
+一进房间，我就迫不及待地研究起传说中的SmartBed智能床。按键调节靠背角度的感觉，跟操作飞机商务舱座椅颇为相似。白天把床变成沙发，靠着追剧或滑手机，晚上再切换至睡床模式。第一晚我选择躺平睡觉，第二晚则尝试稍微调高靠背，感觉腰部更舒服一些。床垫的软硬度见仁见智，胜在能自行调节角度，找到适合自己的睡姿。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wKnVdD9P--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel2.jpg%3Fitok%3DjjxwHOeX&q=75)
+
+（图：YOTEL Bangkok Sukhumvit）
+
+酒店共有250间客房，入门房型Premium Queen及Premium Twin的面积约16至17平方米。空间虽不大，无线充电座、智能电视、雨淋式花洒等却一样没少，智能床兼任沙发也能腾出更多活动空间。
+
+如果你是拖着两个超大行李箱来曼谷扫货的购物达人，不妨考虑面积更大的First Class King房型，免得每晚上演行李箱版俄罗斯方块。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ALSXaLdz--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel3.jpg%3Fitok%3DXSxtBmzf&q=75)
+
+入住期间，当然少不了召唤酒店的两名机器人员工。想多拿瓶水或毛巾？小家伙会自己搭电梯，抵达房门口后还会打电话通知你开门取物。最搞笑的是，它完成配送任务后不但会礼貌道谢，临走前还不忘请你给个好评。机器人也不容易啊！
+
+别看它萌萌的，办事效率还挺高，下单后约10分钟就出现在我房门口。对于I人来说，不必与酒店员工面对面交流，就能享受送货上门服务，又是一个加分项。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yQA5ufBb--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel4.jpg%3Fitok%3De5ZEXCiG&q=75)
+
+（图：YOTEL Bangkok Sukhumvit）
+
+科技体验从Check-in开始，自助入住最快不到一分钟就能搞定。科技小白也不用慌，24小时都有真人员工可以求助。此外，这也是亚洲首家纳入Select by Hilton体系的YOTEL酒店。
+
+我挺喜欢YOTEL的整体美学，未来感十足的设计搭配标志性的紫色灯光，年轻有型，却没有科技实验室的冰冷感。
+
+想边玩边工作，可以到结合餐饮与共享办公的Komyuniti休闲空间。酒店还有户外泳池、池畔酒吧、健身房及高空餐厅酒吧Fatty's。想当数字游民还是躺平族？两种模式任你切换。
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xdgMysnA--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud5.jpg%3Fitok%3DkmFrcHJk&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ITrCymCq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud1.jpg%3Fitok%3Dgqvsn2gi&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1wUO62CA--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud3.jpg%3Fitok%3DJMJ7kQHo&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oJpWn_Ie--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud2.jpg%3Fitok%3DaWAfUB8s&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a5LZqO_q--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud4.jpg%3Fitok%3D_ngj2Wp_&q=75)
+
+与酒店相连的曼谷新晋创意地标Cloud 11，除了集合特色餐饮的theCOMMONS，还有一家7-Eleven创意概念店值得打卡。INFINITUU冰柜利用镜面营造无限延伸的视觉效果，D.I.YRAL体验区可以DIY创意泡面，EZY Food Bar甚至还卖起了日式关东煮。酒店对面的True Digital Park也有超市、药妆店及餐饮选择，吃饭逛街都很方便。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--55rTjznU--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-thonglor.jpg%3Fitok%3DSnyV0RnP&q=75)
+
+随着Cloud 11及周边大型项目陆续发展，South Sukhumvit逐渐成为曼谷的新兴创意生活圈。这里离Siam及CentralWorld等热门商圈稍远，但沿空中步道走约5分钟就是BTS Punnawithi站。前往Thong Lo、Ekkamai及Asok等潮流街区相当方便，就连文青聚集的Ari也无需换线。
+
+这次我在Thong Lo的Supanniga Eating Room品尝了泰国家传料理，饭后到对街的隐藏式鸡尾酒吧Rabbit Hole续摊。一款名为Fear的鸡尾酒竟配上一条烤虫，喝个酒也要面对“虫虫危机”，你敢挑战吗？
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3pEY1b9Y--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel5.jpg%3Fitok%3DI1XdRPj_&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SXxdX7Hc--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel6.jpg%3Fitok%3DVpEwVzdi&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ThZBqMBm--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel7.jpg%3Fitok%3D9KNpqlzn&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--tZSM2U3p--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel8.jpg%3Fitok%3DuDuRDFQK&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0jAi16Mm--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel9.jpg%3Fitok%3DnjiGvQLM&q=75)
+
+这次入住，我留意到不少住客都是泰国人。想想也不难理解，楼下有吃有喝，游泳、小酌都不用出远门，连跑腿都有机器人代劳。难怪曼谷人也爱来这里Staycation。
+
+讲究住宿美学又注重CP值的小资旅客应该会喜欢YOTEL。曼谷刷过N次了？下次不妨换个地方住，谁说来曼谷一定要逛到腿软才够本？
+
+地址：888/2 Sukhumvit Road, Bangkok 10260, Thailand 交通：从BTS Punnawithi站经空中步道步行约5分钟，或从Udom Suk站步行约10分钟 参考房价：每晚1800泰铢（约S$70）起 网址： www.yotel.com
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kEON7ggO--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel14.jpg%3Fitok%3DUl2ktLCB&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---UaRZcU9--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel13.jpg%3Fitok%3DzLunmHi5&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Qb9uga3r--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel15.jpg%3Fitok%3DtGDKjlYc&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6HtF4ro8--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel16.jpg%3Fitok%3DkWBaES60&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wCejJ2ur--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel10.jpg%3Fitok%3DLeGNBJPm&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--M2zZNAc_--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel11.jpg%3Fitok%3DHu-HJ8h-&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Im054ixo--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel12.jpg%3Fitok%3DlVZLLWwA&q=75)
+
+![BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4A56mAsX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3Dmd43fkOT&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[曼谷新酒店开箱！机器人跑腿、床会变形，YOTEL好住吗？](https://www.8world.com/travel/bangkok-yotel-3361721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2611,104 +2783,6 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## SHINee泰民来新加坡陪你跨年！新传媒在圣淘沙举办“Let's Celebrate 2027”免费倒数派对，还有机器人热舞、双海滩烟花秀
-
-*2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EHgByqLS--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GSyrYM6q--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_lets-celebrate-2027-2.jpg%3Fitok%3DrC4Q6MKw&q=75)
-
-韩流粉丝注意！SHINee成员泰民（Taemin）即将来新加坡陪大家跨年！新传媒（Mediacorp）年度跨年盛会“Let's Celebrate 2027”将于12月31日重返圣淘沙西乐索海滩（Siloso Beach），除了有泰民压轴演出，还有本地歌手轮番登台、7台人形机器人热舞，以及两大海滩同步绽放的烟花秀，重点是免费入场！
-
-继2025年首次移师圣淘沙海滩后，新传媒今年再度携手圣淘沙发展局（Sentosa Development Corporation），以“Out of This World”为主题，打造充满宇宙奇幻色彩的跨年派对，让大家在海风、音乐与璀璨烟花的陪伴下，一起迎接2027年。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--LffooZOe--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_taemin-1.jpg%3Fitok%3DSpmYphs8&q=75)
-
-今年跨年派对最让K-pop粉丝期待的，当然是泰民！
-
-作为人气男团SHINee成员，泰民凭借精湛舞技及极具个人特色的舞台魅力，深受全球粉丝喜爱。他的个人代表作品包括“MOVE”、“WANT”、“Criminal”及“Guilty”，今年4月更成为首位登上美国Coachella音乐节舞台演出的韩国男性个人歌手。
-
-继2025年在西乐索海滩演出后，泰民这次将再次回到熟悉的海边舞台，带来一系列深受粉丝喜爱的歌曲，以充满张力的歌舞表演陪大家迎接新年。
-
-跨年盛会将由新传媒主持人Sonia Chew（周取贤）及Fadli Kamsani联手主持，带动现场热闹气氛。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---gGpZtcE--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_desmond-tan-1.jpg%3Fitok%3D39JHXZho&q=75)
-
-除了泰民，今年的跨年演出还将结合科技与舞台艺术，带来别开生面的视觉体验！
-
-配合“Out of This World”主题，舞台将随着不同演出篇章不断变换，从充满未来感的科幻场景，到神秘的哥特式梦幻世界，再到复古的1980年代舞池，带你展开一场跨越时空的音乐旅程。
-
-其中一大亮点，就是7台Unitree G1人形机器人将与本地无伴奏人声乐团MICappella同台演出！
-
-机器人将随着音乐舞动，与真人表演者相互配合，呈现科技与音乐结合的特别演出。
-
-本地艺人陈泂江（Desmond Tan）也将在一系列电影感十足的画面中化身太空人，从月球向地球伸出手，为整场演出增添奇幻色彩。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rU42Fm8L--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_lets-celebrate-2027-1.jpg%3Fitok%3DMl7LI-Un&q=75)
-
-（图：Cross Ratio Entertainment）
-
-除了国际巨星，跨年舞台也将汇集多位本地音乐人，带来不同曲风的精彩表演。
-
-本地创作歌手Benjamin Kheng（金文明）将以自己的跑步经历为灵感，把原创歌曲“SHEARES”及“STRIDES”重新编排成串烧演出。
-
-曾参加《创造营亚洲第2季》（Chuang Asia Season 2）的本地歌手WHYLUCAS，则会与创作歌手Shaun Jansen首次联手呈献现代流行歌曲对唱。
-
-新传媒马来语歌唱比赛“Anugerah 2026”的冠军Nada Fitri及亚军Farras Qushayyi，也将带来浪漫动人的合唱演出。
-
-Soorya Anand与Durgashini则会联手呈献深情表演，而本地新生代歌手shazza将以霓虹灯光及充满活力的舞台演出，带你重返1980年代的复古音乐世界。
-
-想提早感受派对气氛的朋友，可以从7.30pm开始，欣赏DJ The Iceman带来的音乐演出。10pm起，MICappella、Shaun Jansen、shazza及WHYLUCAS也将陆续带来个人演出，为跨年倒数暖场。
-
-跨年倒数结束后，DJ The Iceman还会再次登场，让派对气氛持续升温！
-
-跨年派对不只是看表演，现场还有一系列互动游戏及拍照体验，让你从下午玩到晚上！
-
-活动将于12月31日4pm开放入场，你可以参与“Moon Rock Hunt”寻宝活动，在现场寻找隐藏的月球岩石，有机会赢取总值超过$5000的奖品。
-
-喜欢挑战游戏的朋友，则可以到“Cosmic Playground”，与家人或朋友一较高下，挑战不同互动游戏，争取登上排行榜并赢取购物礼券。
-
-想以特别造型迎接新年？不妨到“Cosmic Glow-up Bar”为自己的派对装扮增添亮点，再到“Snap Spot”拍照区，与发光星球装置合照，在夕阳下留下充满宇宙感的美照。
-
-玩累了也不用担心肚子饿！现场的“Food Marketplace”将汇集各式美食，包括韩式街头小吃、亚洲融合风味饭食、意大利料理及甜点，让大家一边享用美食，一边等待跨年倒数。
-
-跨年夜最不能错过的，当然是迎接新年的烟花秀！
-
-今年圣淘沙将在西乐索海滩（Siloso Beach）及巴拉湾海滩（Palawan Beach）同步燃放烟花，两处各有长达10分钟的烟花表演，合计20分钟的烟花节目将点亮圣淘沙夜空。
-
-其中，还将首次在新加坡呈现“Lollipop Fireworks”棒棒糖烟花，为跨年夜增添惊喜。
-
-除了西乐索海滩的倒数派对，巴拉湾海滩也将从5pm至10.45pm举办电影马拉松，让一家大小可以在海边享受电影时光，之后再由DJ接棒带动气氛。
-
-圣淘沙心之音（Sensoryscape）也将在晚上呈献现场表演，节目持续至11pm。
-
-岛上其他参与活动的商家及景点，也将举办各自的跨年派对与活动，让你可以安排一整天的圣淘沙行程。
-
-“Let's Celebrate 2027”将于2026年12月31日在圣淘沙西乐索海滩举行，4pm起开放入场，无需购票即可参与。无法亲临现场的朋友，也可以透过直播一起倒数！
-
-节目将从10pm起，在 mewatch 、新传媒娱乐 YouTube频道（Mediacorp Entertainment） 及新传媒 TikTok 平台同步直播，5频道（Channel 5）则从11pm开始播出。
-
-从2027年1月1日起，你也可以在 mewatch 及新传媒娱乐 YouTube频道 免费观看节目重播。
-
-想在海边与泰民及众多歌手一起迎接2027年，记得把12月31日空出来！
-
-更多详情可浏览 新传媒官方网站 或 圣淘沙官方网站 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[SHINee泰民来新加坡陪你跨年！新传媒在圣淘沙举办“Let's Celebrate 2027”免费倒数派对，还有机器人热舞、双海滩烟花秀](https://www.8world.com/travel/mediacorp-lets-celebrate-2027-k-pop-icon-taemin-headlines-beachfront-3360066)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

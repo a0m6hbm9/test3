@@ -392,9 +392,9 @@
 
 2026年11月19日，越共中央总书记、国家主席苏林出席2026年亚太经合组织第33次领导人非正式会议并接任2027年东道主职责。
 
-![越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lABjV1Y5GUdsMWcQRDvifsZmPK59VMZo1i6Vk7hO2TRbuwT6JwMA0_AwgKIa3PlMzbHRHLjuqNm_w_6YxxHvr1ibIa3Vc8fBf4BzX7pirnl_MMtXtbGYX9dTE-eWKD3Q2w%2Fphu-nhan-tong-bi-thu-chu-tich-nuoc-va-phu-nhan-tong-thong-azerbaijan-8738.jpg.avif&q=75)
+![苏林总书记、国家主席: 推动APEC真正成为合作、创新与共同繁荣的空间](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FukmaoHArA0rGq-ukw9E3mWIxv2tPbkGhlW3tkyJtyTEYixaM62GQTCYWJ6MliHY1bugT9Mujjz0GBi_3hTDdzv3vC_QQZCtSToUmTHO5kgZGy2HtUKjftfZtF55OvgJBIq1q10XTOvl1FLcHOcIeli_y3U4EUo_ti6ZTmb5K5c1D4lr0V6gtpbaCPxKQQ2XH%2Fvnanet_tong-bi-thu-chu-tich-nuoc-to-lam-phat-bieu-tai-hoi-nghi-thuong-dinh-doanh-nghiep-apec-2026-9163437.jpg.avif&q=75)
 
-越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演
+苏林总书记、国家主席: 推动APEC真正成为合作、创新与共同繁荣的空间
 
 > 原文出處：[苏林总书记、国家主席出席2026年APEC领导人非正式会议并接任2027年东道主职责](https://zh.vietnamplus.vn/article-post271424.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -468,7 +468,7 @@
 
 *2026-12-06*
 
-志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
+胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
 
 ![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
 
