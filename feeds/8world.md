@@ -1,3 +1,55 @@
+## 【一文看懂】裕廊岛爆炸事件：生物质？为何有爆炸风险？
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2Fscreenshot_2026-12-04_104301.png%3Fitok%3DooguDUOj&q=75)
+
+裕廊岛生物燃料筒仓大火。（图：TikTok/小马）
+
+裕廊岛一个储存生物质材料的筒仓上星期四（3日）发生爆炸， 导致一人伤重不治 ，六人受伤。
+
+究竟什么是生物质？它有什么用途？为什么会有爆炸风险？《8视界新闻网》带你一文看懂。
+
+据亚洲新闻台CNA报道，生物质（Biomass）是源自植物及动物的有机物质，可用于生产能源。
+
+常见用于生产可再生能源的生物质包括木材、农作物、有机废弃物及污水。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fwaste.JPG%3Fitok%3DagBUJGTq&q=75)
+
+燃烧是从生物质获取能源的主要方式之一。例如，碎木片等固体生物质可通过燃烧产生热能，进而发电。
+
+除了发电，生物质也可在锅炉中燃烧产生蒸汽，为工业生产及制造过程提供所需的热能。
+
+一些生物质材料也可经过加工，制成不同类型的燃料。例如，植物油、动物脂肪及废弃食用油，就可用于生产可再生柴油和可持续航空燃料（Sustainable Aviation Fuel）。
+
+目前，新加坡也利用生物质发电，不过生物质在我国整体能源结构中所占的比重仍然有限。
+
+永续发展与环境部指出，生物质并不适合作为新加坡的主要能源来源。我国目前已将大量废弃物转化为能源，满足全国约2%的电力需求。
+
+上周发生爆炸事故的地点，是本地唯一燃煤发电厂登布苏多联产设施（Tembusu Multi-Utilities Complex）。
+
+该设施利用多种生物质材料生产能源，包括木质颗粒（Wood Pellets）、棕榈仁壳（Palm Kernel Shells）及废木片（Waste Wood Chips）。
+
+生物质虽然可用于生产能源，但碎木片等材料本身具有可燃性，在处理及加工过程中产生的细微粉尘，也可能带来爆炸风险。
+
+新加坡国立大学化学与生物分子工程系教授唐彦华指出，爆炸风险取决于生物质的种类及粉尘浓度。
+
+他解释，在密闭空间内，当空气中的干燥生物质粉尘达到一定浓度时，一旦遇到点火源，就可能发生爆炸。
+
+此外，生物质在储存过程中也可能分解，并在特定条件下产生甲烷等可燃气体，进一步增加火患及爆炸风险。
+
+南洋理工大学土木与环境工程学院副教授费璕瑺指出，工业设施储存大量生物质材料，粉尘爆炸的风险相对较高。不过，日常生活中较少同时出现引发这类爆炸的条件，公众无须过于担心。
+
+妥善管理储存环境，是降低生物质起火及爆炸风险的重要一环。专家指出，储存生物质时，必须适当控制温度和湿度，以降低材料内部热量积聚的风险，同时也须加强粉尘管理，并消除潜在的点火源。
+
+其中一项防范措施，是通过在储存生物质的筒仓内安装感应器，监测温度、湿度及空气成分，包括氧气含量。
+
+工作人员也应使用合适的个人防护装备，以降低产生静电火花的风险。
+
+> 原文出處：[【一文看懂】裕廊岛爆炸事件：生物质？为何有爆炸风险？](https://www.8world.com/singapore/what-is-biomass-3362876)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 调查：近八成标榜环保产品 环保声明或具误导性
 
 *2026-12-07*
@@ -383,30 +435,6 @@ Singapore Land Authority
 食阁和其他餐饮场所的销售额跌幅最大，达到2.5%。餐馆的销售额也下滑0.5%。
 
 > 原文出處：[本地零售业连续九个月扩张 10月零售销售额同比涨1.5%](https://www.8world.com/singapore/retail-fnb-indices-3362561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 外交部长维文医生今起访问芬兰和挪威
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F27%2Fscreenshot-2026-02-27-123000.png%3Fitok%3D9mlTELzs&q=75)
-
-外交部长维文医生结束在卡塔尔的工作访问后，将从今天（7日）起到本月12日，到芬兰和挪威进行工作访问。
-
-在芬兰访问期间，维文医生将拜会芬兰总统斯图布（Alexander Stubb），并会见芬兰外长瓦尔托宁（Elina Valtonen）。
-
-在挪威访问期间，维文医生将会见挪威外长艾德（Espen Barth Eide）和商界领袖。
-
-Following his working visit to Qatar, Minister for Foreign Affairs Dr Vivian Balakrishnan will make a working visit to Finland and Norway from today (7 December) to 12 December.
-
-During his visit to Finland, Dr Balakrishnan will call on Finnish President Alexander Stubb and meet Finnish Foreign Minister Elina Valtonen.
-
-During his visit to Norway, Dr Balakrishnan will meet Norwegian Foreign Minister Espen Barth Eide and business leaders.
-
-外交部长维文医生结束在卡塔尔的工作访问后，将从今天起到本月12日，到芬兰和挪威进行工作访问。外交部今天（7日）发表文告说，维文医生昨天和今天在卡塔尔进行工作访问，并出席多哈论坛（Doha Forum）。这之后，他会启程前往芬兰和挪威。在芬兰访问期间，维文医生将拜会芬兰总统斯图布（Alexander Stubb），并会见芬兰外交部长瓦尔托宁（Elina Valtonen）。在挪威访问期间，维文医生将会见挪威外交部长艾德（Espen Barth Eide）和商界领袖。维文医生将在外交部官员的陪同下访问两地。
-
-> 原文出處：[外交部长维文医生今起访问芬兰和挪威](https://www.8world.com/singapore/mfa-vivian-balakrishnan-to-qatar-finland-and-norway-3362536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

@@ -532,11 +532,11 @@ VinFuture 2026：期待科学领域新突破
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月04日星期五 10:35
+2026年12月07日星期一 13:18
 
-金瓯省成功转移处理3枚总重近1吨的遗留炸弹
+500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士
 
-金瓯省军事指挥部工兵力量12月3日下午成功处置并安全转移了3枚战争遗留炸弹。
+搜寻战争中越南失踪人员的努力不仅具有深远的人道主义意义，帮助各家庭找回牺牲亲人的信息和遗物，还有助于抚平战争留下的创伤、增进相互理解并推动越美合作关系发展。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -550,11 +550,11 @@ VinFuture 2026：期待科学领域新突破
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75)
 
-2026年12月07日星期一 13:18
+2026年12月04日星期五 10:35
 
-500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士
+金瓯省成功转移处理3枚总重近1吨的遗留炸弹
 
-搜寻战争中越南失踪人员的努力不仅具有深远的人道主义意义，帮助各家庭找回牺牲亲人的信息和遗物，还有助于抚平战争留下的创伤、增进相互理解并推动越美合作关系发展。
+金瓯省军事指挥部工兵力量12月3日下午成功处置并安全转移了3枚战争遗留炸弹。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -632,11 +632,15 @@ VinFuture 2026：期待科学领域新突破
 
 *2026-11-17*
 
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH06o48YBrptvJdgyX5GzpfuHPbjSd4WyWrkXxK7GA3Yw%2Fvideoframe-1201.png.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -650,11 +654,9 @@ VinFuture 2026：期待科学领域新突破
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGrIWCR_0GCtoyzxT9_vGt3jpkHBZ4u9oDwd38aizhwgA%2Fvideoframe-11453.png.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -668,11 +670,9 @@ VinFuture 2026：期待科学领域新突破
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -734,11 +734,9 @@ VinFuture 2026：期待科学领域新突破
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6na3XelNnkflvabxIuDzf-cxWNH5RJ5P4Z0imfDQOqRg%2Ftuyen-quang-thue.png.webp&q=75)
 
-2026年12月03日星期四 12:18
+2026年12月03日星期四 16:55
 
-2026年越南'一乡一品'节首次在胡志明市举办
-
-2026年越南“一乡一品”（OCOP）节首次在胡志明市举办，汇聚来自34个省市的OCOP产品、手工艺村产品和乡村旅游目的地，规模相当于约350个展位。
+在581.1亿美元的注册外资总额中，注册资本315.9亿美元，新批项目达3815个，项目数量和注册资本分别较去年同期增长3.2%和72.5%。
 
 > 原文出處：[宣光省竭尽全力完成2026年度收税任务](https://cn.nhandan.vn/article-post163865.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -830,13 +828,15 @@ VinFuture 2026：期待科学领域新突破
 
 *2026-11-28*
 
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w%2Fu17.png.webp&q=75)
 
-2026年11月28日星期六 18:35
+2026年10月18日星期日 20:48
 
-2026年U17男足世界杯：越南U17男足队赛后回国【组图】
+1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1044,11 +1044,11 @@ VinFuture 2026：期待科学领域新突破
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0-Xf3PQa3wvSspn3RknvYq%2F01.jpg.webp&q=75)
 
-2026年12月07日星期一 13:18
+2026年12月04日星期五 10:35
 
-500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士
+金瓯省成功转移处理3枚总重近1吨的遗留炸弹
 
-搜寻战争中越南失踪人员的努力不仅具有深远的人道主义意义，帮助各家庭找回牺牲亲人的信息和遗物，还有助于抚平战争留下的创伤、增进相互理解并推动越美合作关系发展。
+金瓯省军事指挥部工兵力量12月3日下午成功处置并安全转移了3枚战争遗留炸弹。
 
 > 原文出處：[宣光省加强保障游客交通安全](https://cn.nhandan.vn/article-post163843.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

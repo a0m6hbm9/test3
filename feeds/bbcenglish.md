@@ -1,10 +1,10 @@
-## Hospitals given two years to eradicate 'distressing' corridor care
+## Hospitals given two years to eradicate corridor care
 
 *2026-12-07*
 
-Health secretary brings forward deadline to end practice of treating patients in make-shift areas.
+Health secretary brings forward deadline to end practice of treating patients in makeshift areas.
 
-> 原文出處：[Hospitals given two years to eradicate 'distressing' corridor care](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hospitals given two years to eradicate corridor care](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,13 +98,13 @@ The Malaysia Airlines jet vanished in 2014, sparking one of the largest search o
 
 
 ---
-## Bomb squad called in after suspicious package sent to Oxfordshire barracks
+## Bomb squad called after suspicious package sent to barracks
 
 *2026-12-07*
 
-Authorities say the area around the Vauxhall Barracks is now safe and police are investigating the incident.
+The package is thought to be similar to explosive devices sent to properties in Northern Ireland.
 
-> 原文出處：[Bomb squad called in after suspicious package sent to Oxfordshire barracks](https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Bomb squad called after suspicious package sent to barracks](https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

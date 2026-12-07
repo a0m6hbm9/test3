@@ -40,7 +40,7 @@
 
 怒瓦闊特縣比德爾市／Tara Devi Tamang 和其他災民正在市政府的辦公室等待領取救濟物資和日常用品（照片由作者提供；經授權使用）
 
-![散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FDaily-essentials-scattered.webp&q=1)
+![散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FDaily-essentials-scattered.webp&q=75)
 
 怒瓦闊特縣比德爾市／散落在災區的日常用品（照片由作者提供；經授權使用）
 
@@ -52,7 +52,7 @@
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
-![破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-viral-house-broken-window.webp&q=1)
+![破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-viral-house-broken-window.webp&q=55)
 
 怒瓦闊特縣比德爾市／破損的玻璃窗被用於緊急逃生的這張照片，引發各界關注（照片由作者提供；經授權使用）
 
@@ -482,7 +482,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 要讓年輕人覺得：使用族語不只是學習義務，而是一件「酷的事」；只有讓語言成為生活的一部分，才能把它真正地延續下去
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FIMG_9986-1200x800.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FIMG_9986.jpeg&q=75)
 
 泰雅 族語工作者 Pasang Teru（照片提供：Pasang Teru；經同意使用）
 
@@ -840,7 +840,7 @@ Elena 說：「我從 2005 年開始就一直嘗試給自己申請〔身分〕�
 
 在這類社群平台之中，TikTok 又是特別容易讓複雜的地緣政治關係被簡化、激化的一個；上面流通的訊息，也常常經過刻意曲解。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEthiopiavsEgypt-800x450.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FEthiopiavsEgypt.png&q=75)
 
 圖片截取自 TLDR News Global 的 YouTube 影片「 為什麼埃及和索馬利亞要聯合起來對付衣索比亞 」 （合理使用）
 
@@ -4818,7 +4818,7 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 根據亞馬遜環境保育組織「亞馬遜前線」的 報告 ：亞馬遜原住民從數千年的觀察中，累積了大量關於森林的知識，包括如何維護本地生態系統的再生。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR-800x600.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR.jpg&q=75)
 
 Photo from DAR activists showing maps of Block 58, used with permission
 

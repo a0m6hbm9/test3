@@ -1,3 +1,33 @@
+## 【⚠️ Apple 帳號安全警示 ⚠️】
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+【⚠️ Apple 帳號安全警示 ⚠️】
+
+我們在您的 Apple ID 帳戶中發現了一次不尋常的購買嘗試。在 2026/12/7，系統攔截了一筆與您消費習慣不符且登入裝置異常的訂單，導致交易未能成功完成。
+
+該筆訂單詳情如下：
+
+項目：Nintendo eShop 禮物卡 3000元 (30張)
+
+數量：30 張
+
+總計金額：NT$ 90,000
+
+狀態：等待付款
+
+為了保護您的帳號 ID 安全並防止 ID 被鎖定，請您在 2026/12/7 23:59 前聯絡 Apple 支援中心客服。
+
+如果您確實購買了此商品，請停止手動嘗試付款，系統將自動從您名下綁定的所有「信用卡 / 簽帳金融卡」扣款並寄出。
+
+如果您並未授權此交易，這意味著您的 ID 帳號密碼可能已經外洩。請立即聯絡 Apple 支援中心 Line：https://line.me/ti/p/~@172gxbfd
+
+支援中心 Line ID：@172gxbfd
+
+> 原文出處：[【⚠️ Apple 帳號安全警示 ⚠️】](https://cofacts.tw/article/3cjecxtdb7lnu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://youtube.com/shorts/vyjom0HOXQo?si=MH2hOaE37vXhiRNO
 
 *2026-12-07｜Cofacts 真的假的（社群查核資料）*
@@ -2267,13 +2297,3 @@ ZENTO交易所平台
 https://www.threads.com/share/BAWL88ToDZ
 
 > 原文出處：[https://www.threads.com/share/BAWL88ToDZ](https://cofacts.tw/article/1e2vtqpfkcj8j)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1EuLK4P8fj/
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1EuLK4P8fj/
-
-> 原文出處：[https://www.facebook.com/share/v/1EuLK4P8fj/](https://cofacts.tw/article/i6ge13p9ax9n)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

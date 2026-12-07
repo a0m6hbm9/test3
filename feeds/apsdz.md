@@ -1,6 +1,6 @@
 ## 部长会议公报
 
-![圖片](https://www.aps.dz/cn/assets/article/77d0339432536dfdf1b73ac0e77c5f0b.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F77d0339432536dfdf1b73ac0e77c5f0b.webp&q=75)
 
 阿尔及尔——共和国总统、武装部队最高统帅兼国防部长阿卜杜勒马吉德·特本先生于星期日主持召开部长会议，会议听取了涉及多个领域的报告。以下为阿尔及利亚新闻社提供的部长会议公报译文：
 
@@ -10,7 +10,7 @@
 ---
 ## 共和国总统向当选人员表示祝贺，并呼吁他们在履行职责时，始终将国家和公民置于核心位置
 
-![圖片](https://www.aps.dz/cn/assets/article/60332dce3bb340e6d084500d7924af1d.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F60332dce3bb340e6d084500d7924af1d.webp&q=75)
 
 共和国总统向当选人员表示祝贺，并呼吁他们在履行职责时，始终将国家和公民置于核心位置
 
@@ -22,7 +22,7 @@
 ---
 ## 共和国总统委托文化艺术部长，向所有为泽利吉以阿尔及利亚名义成功列入联合国教科文组织名录作出贡献的人员转达感谢
 
-![圖片](https://www.aps.dz/cn/assets/article/3ebf90f9203176ee4b19f3ae3563bfec.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3ebf90f9203176ee4b19f3ae3563bfec.webp&q=75)
 
 共和国总统委托文化艺术部长，向所有为泽利吉以阿尔及利亚名义成功列入联合国教科文组织名录作出贡献的人员转达感谢
 
@@ -34,7 +34,7 @@
 ---
 ## 共和国总统对交通运输部长及其部门所作出的努力表示肯定，特别是他们在缩短货船靠港停泊时间方面所取得的成果
 
-![圖片](https://www.aps.dz/cn/assets/article/85edca7113b6f8a0b5ac84b9f3a885ac.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F85edca7113b6f8a0b5ac84b9f3a885ac.webp&q=75)
 
 共和国总统对交通运输部长及其部门所作出的努力表示肯定，特别是他们在缩短货船靠港停泊时间方面所取得的成果
 
@@ -46,7 +46,7 @@
 ---
 ## 共和国总统下令提出一种新的地方财政模式
 
-![圖片](https://www.aps.dz/cn/assets/article/88bdc260cf359c14f6dfeecf851025f7.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F88bdc260cf359c14f6dfeecf851025f7.webp&q=75)
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在其于星期日主持召开的部长会议上，下令提出一种新的地方财政模式，其中包括地方政府的税收收入及各类地方税费。
 
@@ -56,7 +56,7 @@
 ---
 ## 共和国总统指示加快电子支付手段的深化推广和全面普及工作
 
-![圖片](https://www.aps.dz/cn/assets/article/047eb851f5190419e3bfd75af3bb8675.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F047eb851f5190419e3bfd75af3bb8675.webp&q=75)
 
 共和国总统指示加快电子支付手段的深化推广和全面普及工作
 
@@ -68,7 +68,7 @@
 ---
 ## 陆军上将赛义德·尚格里哈对越南社会主义共和国进行正式访问
 
-![圖片](https://www.aps.dz/cn/assets/article/b390d560a38cd9cd4ac9e71d9849d660.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb390d560a38cd9cd4ac9e71d9849d660.webp&q=75)
 
 陆军上将赛义德·尚格里哈对越南社会主义共和国进行正式访问
 

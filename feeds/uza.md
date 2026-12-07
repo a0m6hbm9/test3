@@ -82,6 +82,20 @@
 
 
 ---
+## 中国经验：人工智能正在拓展小企业机遇
+
+*2026-12-07*
+
+在中国义乌市，人工智能不仅进入大型公司的业务，也进入普通商人的经营活动，拓展了他们进入国际市场、开发新产品以及与客户沟通的机会。
+
+![乌兹别克斯坦和中国扩大在人工智能和数字经济领域的专家合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F20%2F17%2F48%2FN3mTgDr2VYjd8ddBwLjWX2xQtASoNKYR_low.jpg&q=75)
+
+乌兹别克斯坦和中国扩大在人工智能和数字经济领域的专家合作
+
+> 原文出處：[中国经验：人工智能正在拓展小企业机遇](https://uza.uz/cn/posts/post_953673)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
+
+
+---
 ## 瑞士的美丽角落——卢加诺
 
 *2026-12-07*
@@ -281,18 +295,6 @@
 ![特斯拉向马斯克提供了前所未有的回报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F09%2F07%2F16%2F43%2F72TSjly3xZKpfMuo9RLuWenEsPNVrsTu_low.jpg&q=75)
 
 > 原文出處：[“特斯拉”公司推出了一家移动餐厅](https://uza.uz/cn/posts/post_950972)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
-
-
----
-## 2026年成为法国有观测记录以来最热的一年
-
-*2026-12-04*
-
-据法国国家气象局（Météo-France）数据，2026年被记录为该国自开始气象观测以来最热的一年。全年平均气温为15摄氏度。
-
-![巴黎领导人将这场严重的热浪归咎于美国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F01%2F10%2F08%2FEFyWinQqMrixr39OPU7ppT3PYmwQlH7i_low.webp&q=75)
-
-> 原文出處：[2026年成为法国有观测记录以来最热的一年](https://uza.uz/cn/posts/2026_950868)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
 
 ---

@@ -224,10 +224,6 @@ New bypass section 'diverts Kowloon East traffic'
 
 2026-12-07 HKT 11:42
 
-![Mable Chan says traffic conditions on Route 6 have been smooth. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880566_1_L_20261207111304.jpg&q=75)
-
-Mable Chan says traffic conditions on Route 6 have been smooth. Photo: RTHK
-
 Transport minister Mable Chan said the Kowloon Bay section of the Central Kowloon Bypass has recorded more than 20,000 vehicle trips since it opened to traffic on Sunday. The opening of the section completed the bypass and Route 6 that connects Yau Ma Tei with Tseung Kwan O. Speaking to reporters on Monday after inspecting traffic conditions on the first working day for the new section, Chan said traffic conditions on Route 6 have been smooth. The newly opened Kowloon Bay section has achieved traffic diversion, she said. "We have noticed that the section helped divert traffic in Kowloon East, with a particularly immediate effect in the traffic volume on Kwun Tong Bypass which had reduced by 15 percent than before," Chan said. She said there were no longer long queues at Kwun Tong Bypass or Tseung Kwan O Tunnel during peak hours on Monday. The secretary for transport and logistics went on to say that the Transport Department had deployed 150 staff to monitor traffic conditions and make quick response in case of any emergencies. Chan said 80 temporary road signs had been installed along Route 6. As drivers are demanding clearer instructions, the authorities would add signage or make adjustments, she said. As for bus services, Chan said three franchised routes are now operating along Route 6, connecting Tseung Kwan O with Cheung Sha Wan, Tsuen Wan and the airport, and that 20 routes will use at least part of the route by the end of the year.
 
 Edited by Edmond Fong
