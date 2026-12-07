@@ -1,3 +1,39 @@
+## F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F141843.jpg%3Fitok%3D_jX6m6Dx&q=75)
+
+45岁被告Matthew James Fountain在去年的F1新加坡大奖赛演唱会上非礼陌生女子，还说要带她回家，今天被判非礼罪成，罚款5000元。（图：CNA/Raydza Rahman）
+
+一名英国籍男子去年在世界一级方程式赛车（F1）新加坡大奖赛的演唱会上，未经同意拥抱一名陌生女子，还说要带她回家，今天（7日）被判罚款5000元。
+
+据亚洲新闻台CNA报道，45岁的被告Matthew James Fountain承认一项非礼罪，另一项涉及隔着衣服触碰女子胸部的非礼控状，在量刑时纳入考量。
+
+为保护受害者身份，法庭发出限制令，媒体不可报道任何可能泄露她身份的资料。
+
+案情显示，被告去年10月4日下午独自到场观看F1赛事，整个下午持续饮酒，到了傍晚已喝醉。
+
+受害女子当晚和姐妹到政府大厦前草场（Padang）观看演唱会。随着人潮增多，她感到不适，便走到人群后方坐在地上。
+
+晚上8点45分左右，被告走近女子，拉着她的手将她拉起。女子起初以为，对方只是友善地邀请她加入观众人群，但被告随后将她拉向演唱会区域后方，与她十指紧扣，并试图拥抱她。
+
+女子挣脱后回到原处，被告却跟了上去。女子坐下后，他再次拉她起身，从正面抱住她，并说：“我想带你回家。”
+
+女子感到恐慌，随即逃开并向保安人员求助。保安随后报警，被告隔天被捕。
+
+控方要求判处3000元至5000元罚款，并指出女子受到惊吓是加重刑罚的因素。
+
+辩护律师则以被告只拥抱女子一次、已有悔意为由，要求判处罚款3000元。
+
+法官量刑时，考虑到案中的非礼行为相对轻微、被告已认罪，但也考虑了他持续纠缠女子，以及另一项纳入考量的非礼控状，最终判处罚款5000元。
+
+非礼罪一旦罪成，可被判坐牢最长三年、罚款或鞭刑，或同时面对其中两种或三种刑罚。
+
+> 原文出處：[F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元](https://www.8world.com/singapore/british-man-fined-molest-woman-f1-concert-3362951)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 【一文看懂】裕廊岛爆炸事件：究竟什么是生物质？为何有爆炸风险？
 
 *2026-12-07*
@@ -208,10 +244,6 @@ Standard Chartered bank
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fcross_border_ecommerce.jpg%3Fitok%3DacAywUfg&q=75)
-
-随着Temu和拼多多等电商平台崛起，本地物流业者处理越来越多的跨境包裹，配送能力也面临考验。
-
 随着Temu和拼多多等电商平台崛起，本地物流业者处理越来越多的跨境包裹，配送能力也面临考验。有业者在双11购物节前处理的跨境包裹量激增65%，增幅是本地包裹的两倍多。
 
 跨境网购日益普及，海外包裹占了物流业者更大的业务比重。新邮政表示，目前每处理十件电商包裹，就有六件来自海外电商平台。
@@ -264,17 +296,19 @@ Standard Chartered bank
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fsimplygo_and_helloride.jpeg%3Fitok%3DqFLMmz-6&q=75)
-
-公众今后可通过新易通应用租用HelloRide脚踏车。左为HelloRide执行总裁朱政諹，右为新易通助理副总裁林洪文。（图：新易通）
-
 公众今后可通过新易通（SimplyGo）手机应用程序租用HelloRide共享脚踏车，并使用新易通易通卡或优惠车资卡支付租车费用。
 
 新易通今天（7日）发文告宣布，同共享脚踏车业者HelloRide合作，将共享脚踏车服务纳入SimplyGo应用程序，为公众提供更便利的出行选择。
 
-乘客可直接在新易通应用程序内查找附近可供租用的HelloRide脚踏车，扫描脚踏车上的二维码解锁，并在结束行程后支付相对的费用。完成付款后，用户也可查看骑行时间、距离和费用等行程详情。
-
 随着服务的整合，乘客如今只需一张卡，就能支付公共交通车资和共享脚踏车租车费用，无需为不同的交通方式使用不同的付款选项。
+
+Members of the public can now rent HelloRide shared bicycles through the SimplyGo mobile app and pay for their rides using SimplyGo EZ-Link or concession cards.
+
+In a media release today (Dec 7), SimplyGo announced its partnership with bike-sharing operator HelloRide to integrate bike-sharing services into the SimplyGo app, offering commuters more convenient travel options.
+
+With the integration, commuters now need only one card to pay for both public transport fares and bicycle rental fees, without having to use separate payment methods for different modes of transport.
+
+乘客可直接在新易通应用程序内查找附近可供租用的HelloRide脚踏车，扫描脚踏车上的二维码解锁，并在结束行程后支付相对的费用。完成付款后，用户也可查看骑行时间、距离和费用等行程详情。
 
 新易通表示，这项合作也将让乘客在规划行程时有更大的灵活性，尤其是往返公共交通站点的首段和最后一段路程。
 
@@ -404,37 +438,35 @@ Singapore Land Authority
 
 
 ---
-## 本地零售业连续九个月扩张 10月零售销售额同比涨1.5%
+## 对美以联手打击伊朗持开放态度 艾森科特驳斥阻挠行动指控
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F19%2Fshopper_in_retails_store_istock_credit_primeimages.jpg%3Fitok%3DHg75OF8O&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_084019.png%3Fitok%3DK2lnU9cI&q=75)
 
-消费者在零售店内选购商品。（图：iStock）
+以色列总理候选人艾森科特。（图：路透社）
 
-我国10月份的零售销售额连续第九个月扩张，10月同比上升1.5%，增幅与前个月相同。经季节性调整后，10月零售销售额环比上涨1.6%。
+以色列总理候选人艾森科特所属政党称，他对以美联合攻击伊朗持开放态度。
 
-统计局今天（7日）公布的数据显示，10月份零售销售额估计达到45亿元。其中网上销售占16.5%，低于9月的17.5%。
+正直党驳斥看守国防部长卡茨指他加快组阁是为阻止对伊军事行动的说法，称卡茨撒谎。
 
-不包括汽车、零件及配件，零售销售总额约为39亿元，其中网上销售占19.1%。
+伊朗外交部重申，无论以色列由谁领导，对伊朗都没有区别。
 
-电脑及电信设备、家具及家居用品，以及超级市场和大型超市的网上销售额，分别占各自行业整体销售额的58.6%、37.4%和12.7%。
+Open to joint US-Israeli strike on Iran, Eisenkot rejects claims he obstructed action
 
-在零售业中，油站的销售额同比增长20.8%，主要受高汽油价格带动。
+The party of Israeli prime ministerial candidate Eisenkot said he is open to a joint Israeli-US strike on Iran. It rejected caretaker Minister for Defence Katz's claim that he was speeding up coalition talks to block military action against Iran, saying Katz was lying. Iran's MFA reiterated that it makes no difference to Iran who leads Israel.
 
-此外，家具及家居用品、电脑及电信设备、化妆品、个人护理用品及医疗用品的销售额也分别增长8.9%、7.5%和6%。
+以色列总理候选人艾森科特（Gadi Eisenkot）所属政党表示，艾森科特对以色列和美国联合攻击伊朗持开放态度，并驳斥看守政府指控他加快组阁，是为了阻止新一轮对伊军事行动的说法。
 
-相比之下，百货公司和手表与珠宝的销售额，分别同比下跌8.6%和8.3%。
+较早前，艾森科特宣布，，以取代长期执政的总理内坦亚胡。
 
-餐饮服务销售额方面，10月份同比增长0.8%，低于九月份1.3%的增幅。经过季节性调整后，10月餐饮服务业销售额环比增长2.4%。
+以色列看守国防部长卡茨（Israel Katz）在社交平台X发文指责艾森科特急于宣布组阁成功，是因为艾森科特担心，如果以色列攻击伊朗，支持他组阁的阿拉伯裔国会议员可能撤回支持。
 
-10月的餐饮服务销售额估计达到17亿元，其中网上销售占21.7%，高于9月的21.5%。
+艾森科特所属政党正直党随即发表声明，指责卡茨撒谎。声明强调，艾森科特已告诉内坦亚胡，他将支持以色列和美国联合对伊朗采取军事行动。
 
-从个别领域来看，快餐店的销售额同比增幅最高，达到7%。餐饮供应商和咖啡馆的销售额，分别上涨4.9%和3.1%。
+另一方面，伊朗外交部重申，无论以色列由谁领导，对伊朗来说，都不会有任何区别。
 
-食阁和其他餐饮场所的销售额跌幅最大，达到2.5%。餐馆的销售额也下滑0.5%。
-
-> 原文出處：[本地零售业连续九个月扩张 10月零售销售额同比涨1.5%](https://www.8world.com/singapore/retail-fnb-indices-3362561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[对美以联手打击伊朗持开放态度 艾森科特驳斥阻挠行动指控](https://www.8world.com/world/israels-eisenkot-open-to-attacking-iran-party-says-3362936)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -775,32 +807,6 @@ Iran has for the first time allowed women to apply for motorcycle licences, endi
 英国一家慈善机构在今年圣诞节，邀请海因斯和另外六名患者，组成名为失声合唱团的组合，重新演绎经典的圣诞歌曲，并透过人工智能生成的虚拟形象，制作音乐短片筹集善款，希望能帮助更多患者，透过人工智能寻回被病魔剥夺的声音。
 
 > 原文出處：[英国用AI重现失语病患声音 七人组成合唱团](https://www.8world.com/world/uk-ai-3362651)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 遭巴基斯坦指涉矿区袭击 印度阿富汗否认指控
-
-*2026-12-07*
-
-巴基斯坦指控印度是袭击西南部地区一个大型铜金矿项目的幕后主使，并指阿富汗也被利用来发动袭击。印度和阿富汗纷纷驳斥指控。
-
-伤者被送往巴基斯坦俾路支省首府奎达的医院治疗。幸存者忆述事发经过时仍心有余悸。
-
-这名工人说有一两发子弹从身边飞过，有人当场就没命了。
-
-巴基斯坦官员透露，武装分子在矿场附近引爆一辆，装有2000公斤炸药的汽车。
-
-巴基斯坦内政部长纳克维透露，武装分子挟持23名工人，并导致八人遇害，死者包括一名澳大利亚和两名南非公民。
-
-纳克维指控印度对外情报机构，是这起事件的幕后主谋，同时指责阿富汗塔利班政府为武装分子提供援助。
-
-巴基斯坦内政部长纳克维说：“阿富汗正被印度利用，他们试图在俾路支斯坦制造局势。但我们拥有确凿证据，袭击幕后黑手有印度的参与这一点毫无怀疑。我们非常清楚。”
-
-印度外交部反驳说有关指控毫无根据，指责巴基斯坦将国内问题归咎于他人。否认指控的阿富汗政府也强调，不会允许任何组织利用阿富汗领土，对其他国家发动袭击。
-
-美国驻伊斯兰堡大使馆，也在社交平台上发文谴责这起袭击事件。
-
-> 原文出處：[遭巴基斯坦指涉矿区袭击 印度阿富汗否认指控](https://www.8world.com/world/pakistan-mine-3362646)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1266,6 +1272,148 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 
 
 ---
+## Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+*2026-12-07*
+
+今年圣诞节，想在家轻松准备一桌丰盛大餐，又不想花太多时间下厨？RE&S集团推出超过20款日式圣诞外带美食，从圣诞树造型寿司拼盘、日式炖牛肉，到Mister Donut与KITKAT联手打造的限定甜甜圈，让你轻松在家举办一场充满日式风味的圣诞派对！今年的圣诞系列集合Ichiban Boshi、Kuriya Japanese Market、Mister Donut及Gokoku Japanese Bakery旗下美食，单点菜色从$28.90起，还有适合亲友聚餐的节庆套餐，以及可以亲手组装的甜甜圈圣诞树，让圣诞餐桌变得更加吸睛。圣诞树变寿司拼盘！还有火腿马铃薯沙拉
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+
+今年圣诞节，想在家轻松准备一桌丰盛大餐，又不想花太多时间下厨？RE&S集团推出超过20款日式圣诞外带美食，从圣诞树造型寿司拼盘、日式炖牛肉，到Mister Donut与KITKAT联手打造的限定甜甜圈，让你轻松在家举办一场充满日式风味的圣诞派对！
+
+今年的圣诞系列集合Ichiban Boshi、Kuriya Japanese Market、Mister Donut及Gokoku Japanese Bakery旗下美食，单点菜色从$28.90起，还有适合亲友聚餐的节庆套餐，以及可以亲手组装的甜甜圈圣诞树，让圣诞餐桌变得更加吸睛。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-1.jpeg%3Fitok%3DHowWifry&q=75)
+
+圣诞节少不了圣诞树，但你看过可以吃的圣诞树吗？
+
+今年RE&S集团特别推出两款圣诞树造型的节庆料理，让熟悉的美食换上可爱的圣诞装扮。
+
+其中， “Christmas Tree Merry Maki Sushi Platter”（$48.90） 将多款人气寿司排列成圣诞树造型，搭配色彩缤纷的寿司卷，让整盘料理充满节庆气息。由于拼盘中的大部分寿司都采用熟食食材，也特别适合一家大小一起享用。
+
+另一款 “Christmas Tree Smoked Virginia Ham with Potato Salad”（$28.90） ，则把经典的烟熏火腿与马铃薯沙拉装进圣诞树造型餐盘中，为传统圣诞料理增添趣味。
+
+两款料理不仅适合圣诞聚餐，也能成为餐桌上的拍照亮点。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-2.jpeg%3Fitok%3D0qF2to7-&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-3.jpeg%3Fitok%3Dr9-NPCDG&q=75)
+
+喜欢日本料理的朋友，今年也有多款适合分享的寿司及海鲜拼盘可以选择。
+
+其中， “Jolly Sushi Platter”（$56.90） 集合48件寿司，包括鳗鱼、玉子烧及明太子三文鱼等人气口味，中央还以三文鱼片摆成玫瑰花造型，精致又吸睛。
+
+三文鱼爱好者则可以选择 “Ultimate Salmon Sushi Platter”（$69.90） ，一盒集合42件寿司，适合与亲友一起分享。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-4.jpeg%3Fitok%3DQPzq5mAD&q=60)
+
+想吃得更精致，不妨试试 “Truffle Somen with Ikura & Hotate”（$58.90） 。
+
+这道料理以冰凉的日式素面搭配松露、海胆酱、北海道扇贝、三文鱼卵及真正的蟹肉，结合浓郁鲜味与清爽口感，为圣诞餐桌增添一份高级日式风味。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-5.jpg%3Fitok%3DhqQ58iDa&q=75)
+
+想让圣诞聚餐多一点互动乐趣？今年还有一款可以让你亲手制作的特别料理！
+
+“DIY Self-Heating Ikura & Mango Seafood Kueh Pie Tee”（$58.90） 将本地熟悉的小金杯重新演绎成日式海鲜版本。
+
+这款料理附有自热装置，可将萝卜馅料加热，再由你自行把温热的馅料放入酥脆的小金杯中。
+
+接着加入融合芒果的海鲜沙拉，里面有油甘鱼、蟹肉、虾、三文鱼、章鱼、扇贝及飞鱼卵等丰富食材，最后再铺上晶莹剔透的三文鱼卵。
+
+一口咬下，可以同时品尝到酥脆外壳、温热萝卜及清爽海鲜的不同口感，也让大家在聚餐时多了一项有趣的DIY体验。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-6.jpg%3Fitok%3DUsqihux4&q=75)
+
+除了寿司，RE&S集团也准备了一系列热腾腾的日式主菜，让圣诞大餐更加丰盛。
+
+其中一大亮点，就是 “Kichi Kichi Kyoto Beef Stew”（$75.90） 。
+
+这道京都风味炖牛肉由日本知名厨师Motokichi Yukimura创作。他正是凭借独特蛋包饭料理及表演风格在网络爆红的京都Kichi Kichi Omurice主厨。
+
+今年圣诞节，不用飞到日本，也能把这位人气主厨创作的炖牛肉带回家享用。
+
+其他节庆主菜还包括明太子焗海鲜意大利面 “Baked Seafood Mentaiko Pasta”（$43.90） 、日式叉烧炒饭 “Japanese Chashu Fried Rice”（$43.90） ，以及搭配杏鲍菇酱汁的烤鸡 “Roasted Chicken with Eringi Mushroom Sauce”（$59.90） 。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-7.jpg%3Fitok%3DEmhzJs7f&q=75)
+
+喜欢猪肉料理的朋友，可以选择焦糖苹果酱猪颈肉 “Pork Collar in Caramelised Apple Sauce”（$66.90） ；海鲜爱好者则可品尝柚子芥末酱焗三文鱼 “Baked Salmon with Yuzu Mustard Sauce” （$72.90）。
+
+如果不想烦恼要搭配什么菜色，也可以直接选择RE&S集团推出的5款圣诞外带套餐，价格从$138至$238。
+
+适合小型聚会的 “Santa Delight”（$138） ，包含烟熏火腿马铃薯沙拉、三文鱼卵芒果海鲜小金杯，以及杏鲍菇酱烤鸡。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-8.jpg%3Fitok%3DnUpXDGSY&q=75)
+
+“Seasonal Treat”（$148） 则以烟熏火腿马铃薯沙拉，搭配48件Jolly寿司拼盘及柚子芥末酱焗三文鱼。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-9.jpg%3Fitok%3DRjSweGeD&q=75)
+
+如果家里有更多人一起庆祝，可以考虑 “Merry Party”（$178） ，集合火腿马铃薯沙拉、海鲜小金杯、烤鸡及明太子焗海鲜意大利面。
+
+“Magical Moments”（$188） 则以火腿马铃薯沙拉、海鲜小金杯、日式叉烧炒饭及焗三文鱼组成。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-10.jpg%3Fitok%3D3VFImneo&q=75)
+
+想准备更丰盛的圣诞大餐，还有 “X'mas Xtravaganza”（$238） ，一次集合5道料理，包括圣诞树寿司拼盘、烟熏火腿马铃薯沙拉、海鲜小金杯、日式叉烧炒饭及京都炖牛肉，让亲友聚餐更加热闹。
+
+今年Mister Donut Singapore首次携手KITKAT推出3款圣诞限定甜甜圈，以圣诞花环及节庆装饰为灵感，打造充满圣诞气息的甜蜜新品。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-11.jpeg%3Fitok%3D_Vw9tEIi&q=75)
+
+“Holly Berry Wreath” 采用Mister Donut招牌Q弹甜甜圈，裹上草莓巧克力，再搭配香脆的KITKAT巧克力威化棒，呈现红色圣诞花环般的可爱造型。
+
+“Frosty Choco Bauble” 则以松软甜甜圈包裹浓郁KITKAT巧克力酱，再裹上一层雪白巧克力，仿佛一颗覆满白雪的圣诞装饰球。
+
+喜欢薄荷巧克力的朋友，可以试试 “Merry Mint Garland” ，以Q弹甜甜圈夹入薄荷风味KITKAT巧克力酱，外层再裹上薄荷巧克力，带来清凉香甜的滋味。
+
+3款限定甜甜圈在Mister Donut门店单个售价 $3.50 ，也可以通过Ichiban Boshi及Kuriya Japanese Market的圣诞外带订购渠道，购买6件装圣诞组合（$21），每种口味各有两件。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-12.jpg%3Fitok%3Dcp-JBRTT&q=75)
+
+今年最有趣的圣诞甜点，莫过于Mister Donut推出的 “Christmas Donut Tree” ！
+
+只要购买售价$8.80的圣诞甜甜圈树展示架（Christmas Donut Tree Stand），就可以把自己喜欢的Mister Donut甜甜圈层层摆放，组装成一棵可以吃的圣诞树。
+
+展示架采用DIY组装设计，可以搭配圣诞限定甜甜圈或其他经典口味，自由打造专属的甜甜圈圣诞树。建议使用4盒6件装甜甜圈，让整棵圣诞树看起来更加丰盛。
+
+无论是作为圣诞派对的甜点中心装饰，还是与家人朋友一起动手组装，都能为聚餐增添乐趣！
+
+要注意的是，甜甜圈树展示架须另外购买，并不包含在6件装甜甜圈组合内。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-13.jpeg%3Fitok%3Dos6daKf5&q=75)
+
+喜欢日式烘焙甜点的朋友，也可以留意Gokoku Japanese Bakery的圣诞限定系列。
+
+今年品牌推出3款圣诞树桐蛋糕（Log Cake），每款售价 $52.90 ，包括巧克力口味的 “Chocolate Noël” 、草莓风味的 “Strawberry Velvet” ，以及带有清新柚子香气的 “Yuzu Meringue” 。
+
+此外，还有适合聚餐分享的 “Mochi Fruit Parade”（$15.90） ，以小巧的水果麻糬为圣诞餐桌增添甜蜜滋味。
+
+RE&S集团的圣诞外带系列已开放预订，订购截止日期为12月31日，取餐日期则从11月10日至2027年1月3日。
+
+Gokoku Japanese Bakery推出圣诞树桐蛋糕早鸟优惠，只要在12月10日或之前订购，即可享有15%折扣。
+
+&Rewards会员则可获得一张$5圣诞礼券，在12月10日或之前购买符合条件的圣诞商品时使用，无最低消费要求，但不适用于套餐及甜点。
+
+DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200减$20，消费满$250则可减$30，优惠适用于符合条件的线上及实体店订单。
+
+想在家轻松准备一场日式圣诞派对，可以浏览 RE&S圣诞外带订购网站 ，或前往参与活动的Ichiban Boshi及Kuriya Japanese Market门店了解详情。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起](https://www.8world.com/food/res-group-serves-up-more-than-20-ways-to-feast-this-christmas-3362741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## Coliwoo Hotel Changi Expo 2027年1月开业，入住能下厨、泡澡、唱K，还能录Podcast！
 
 *2026-12-07*
@@ -1361,50 +1509,6 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”](https://www.8world.com/music/chen-yiyi-returns-with-new-ep-release-after-21-years-3362446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3DCB9OYn_A&q=75)
-
-（综合讯）韩国天团BTS于3、5和6日在泰国曼谷举行“ARIRANG”世界巡回演唱会，昨晚（6日）的压轴场，BLACKPINK的泰籍成员Lisa被发现也坐在观众席朝圣，让粉丝相当惊喜。Lisa随后也在IG限时动态分享自己到后台和BTS成员J-hope、田柾国拍下的合照，歌迷嗨翻直呼“梦幻连动”！
-
-BTS昨晚在曼谷开唱，Lisa也和好友一起去朝圣演唱会。只见她身穿休闲服坐在台下，还故意戴了帽子掩饰身分，怎料还是被摄影师抓到，放大镜头特写Lisa，把她投上大萤幕；Lisa见状只好对着台上比爱心，随后还害羞捂脸，让现场尖叫声不断。
-
-而Lisa坐的位置并非摇滚区，看起来也不像是VIP包厢，身旁还有其他去朝圣演唱会的粉丝，看到Lisa就坐在自己附近后，频频转头确认，相当惊喜；Lisa只能露出靦腆微笑，看起来有点不好意思，显然没想到自己默默朝圣欧巴会被发现。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_02.jpeg%3Fitok%3DpMbPkaTt&q=75)
-
-演唱会结束后，Lisa则受邀到后台和BTS成员见面，她也在IG贴出一张她与J-hope、柾国的合照，Lisa看起来是素颜，短版上衣露出小蛮腰，被两名帅哥包围，害羞神态宛如迷妹，与舞台上霸气十足的模样判若两人。粉丝见状也纷纷留言：“超珍贵照片”、“我最爱的偶像居然合体了”！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_03.jpg%3Fitok%3DdgG2lVyA&q=75)
-
-据悉，BTS和BLACKPINK并未公开合作过，也没有在颁奖典礼上带来合作舞台，但双方都是韩国顶级天团，因此这次能在演唱会上另类同框，让粉丝们都觉得十分难得。也有人推测，是因为Lisa与J-hope同时担任Louis Vuitton（LV）品牌大使，有一起出席过LV活动这才有私交。
-
-![BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3Dmd43fkOT&q=75)
-
-![BLACKPINK Lisa赌城开唱疑遭男舞者“拍臀”！网友掀两极评价](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_blackpink-lisa_01.jpg%3Fitok%3DSoJsJjFS&q=75)
-
-![“泰国车银优”Blue亲自澄清与BLACKPINK Lisa绯闻 认了只是“同圈好友”，强调目前单身](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_blue-pongtiwat-tangwancharoen-blackpink-lisa-1.jpg%3Fitok%3DAiAGf0mb&q=75)
-
-![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
-
-![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国](https://www.8world.com/jk-zone/blackpink-lisa-bts-j-hope-jungkok-3362466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1613,148 +1717,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[玄彬、孙艺真东京约会被偶遇，夫妻真实日常藏不住！](https://www.8world.com/jk-zone/hyun-bin-son-yejin-3362746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-*2026-12-07*
-
-今年圣诞节，想在家轻松准备一桌丰盛大餐，又不想花太多时间下厨？RE&S集团推出超过20款日式圣诞外带美食，从圣诞树造型寿司拼盘、日式炖牛肉，到Mister Donut与KITKAT联手打造的限定甜甜圈，让你轻松在家举办一场充满日式风味的圣诞派对！今年的圣诞系列集合Ichiban Boshi、Kuriya Japanese Market、Mister Donut及Gokoku Japanese Bakery旗下美食，单点菜色从$28.90起，还有适合亲友聚餐的节庆套餐，以及可以亲手组装的甜甜圈圣诞树，让圣诞餐桌变得更加吸睛。圣诞树变寿司拼盘！还有火腿马铃薯沙拉
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
-
-今年圣诞节，想在家轻松准备一桌丰盛大餐，又不想花太多时间下厨？RE&S集团推出超过20款日式圣诞外带美食，从圣诞树造型寿司拼盘、日式炖牛肉，到Mister Donut与KITKAT联手打造的限定甜甜圈，让你轻松在家举办一场充满日式风味的圣诞派对！
-
-今年的圣诞系列集合Ichiban Boshi、Kuriya Japanese Market、Mister Donut及Gokoku Japanese Bakery旗下美食，单点菜色从$28.90起，还有适合亲友聚餐的节庆套餐，以及可以亲手组装的甜甜圈圣诞树，让圣诞餐桌变得更加吸睛。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-1.jpeg%3Fitok%3DHowWifry&q=75)
-
-圣诞节少不了圣诞树，但你看过可以吃的圣诞树吗？
-
-今年RE&S集团特别推出两款圣诞树造型的节庆料理，让熟悉的美食换上可爱的圣诞装扮。
-
-其中， “Christmas Tree Merry Maki Sushi Platter”（$48.90） 将多款人气寿司排列成圣诞树造型，搭配色彩缤纷的寿司卷，让整盘料理充满节庆气息。由于拼盘中的大部分寿司都采用熟食食材，也特别适合一家大小一起享用。
-
-另一款 “Christmas Tree Smoked Virginia Ham with Potato Salad”（$28.90） ，则把经典的烟熏火腿与马铃薯沙拉装进圣诞树造型餐盘中，为传统圣诞料理增添趣味。
-
-两款料理不仅适合圣诞聚餐，也能成为餐桌上的拍照亮点。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-2.jpeg%3Fitok%3D0qF2to7-&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-3.jpeg%3Fitok%3Dr9-NPCDG&q=75)
-
-喜欢日本料理的朋友，今年也有多款适合分享的寿司及海鲜拼盘可以选择。
-
-其中， “Jolly Sushi Platter”（$56.90） 集合48件寿司，包括鳗鱼、玉子烧及明太子三文鱼等人气口味，中央还以三文鱼片摆成玫瑰花造型，精致又吸睛。
-
-三文鱼爱好者则可以选择 “Ultimate Salmon Sushi Platter”（$69.90） ，一盒集合42件寿司，适合与亲友一起分享。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-4.jpeg%3Fitok%3DQPzq5mAD&q=60)
-
-想吃得更精致，不妨试试 “Truffle Somen with Ikura & Hotate”（$58.90） 。
-
-这道料理以冰凉的日式素面搭配松露、海胆酱、北海道扇贝、三文鱼卵及真正的蟹肉，结合浓郁鲜味与清爽口感，为圣诞餐桌增添一份高级日式风味。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-5.jpg%3Fitok%3DhqQ58iDa&q=75)
-
-想让圣诞聚餐多一点互动乐趣？今年还有一款可以让你亲手制作的特别料理！
-
-“DIY Self-Heating Ikura & Mango Seafood Kueh Pie Tee”（$58.90） 将本地熟悉的小金杯重新演绎成日式海鲜版本。
-
-这款料理附有自热装置，可将萝卜馅料加热，再由你自行把温热的馅料放入酥脆的小金杯中。
-
-接着加入融合芒果的海鲜沙拉，里面有油甘鱼、蟹肉、虾、三文鱼、章鱼、扇贝及飞鱼卵等丰富食材，最后再铺上晶莹剔透的三文鱼卵。
-
-一口咬下，可以同时品尝到酥脆外壳、温热萝卜及清爽海鲜的不同口感，也让大家在聚餐时多了一项有趣的DIY体验。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-6.jpg%3Fitok%3DUsqihux4&q=75)
-
-除了寿司，RE&S集团也准备了一系列热腾腾的日式主菜，让圣诞大餐更加丰盛。
-
-其中一大亮点，就是 “Kichi Kichi Kyoto Beef Stew”（$75.90） 。
-
-这道京都风味炖牛肉由日本知名厨师Motokichi Yukimura创作。他正是凭借独特蛋包饭料理及表演风格在网络爆红的京都Kichi Kichi Omurice主厨。
-
-今年圣诞节，不用飞到日本，也能把这位人气主厨创作的炖牛肉带回家享用。
-
-其他节庆主菜还包括明太子焗海鲜意大利面 “Baked Seafood Mentaiko Pasta”（$43.90） 、日式叉烧炒饭 “Japanese Chashu Fried Rice”（$43.90） ，以及搭配杏鲍菇酱汁的烤鸡 “Roasted Chicken with Eringi Mushroom Sauce”（$59.90） 。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-7.jpg%3Fitok%3DEmhzJs7f&q=75)
-
-喜欢猪肉料理的朋友，可以选择焦糖苹果酱猪颈肉 “Pork Collar in Caramelised Apple Sauce”（$66.90） ；海鲜爱好者则可品尝柚子芥末酱焗三文鱼 “Baked Salmon with Yuzu Mustard Sauce” （$72.90）。
-
-如果不想烦恼要搭配什么菜色，也可以直接选择RE&S集团推出的5款圣诞外带套餐，价格从$138至$238。
-
-适合小型聚会的 “Santa Delight”（$138） ，包含烟熏火腿马铃薯沙拉、三文鱼卵芒果海鲜小金杯，以及杏鲍菇酱烤鸡。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-8.jpg%3Fitok%3DnUpXDGSY&q=75)
-
-“Seasonal Treat”（$148） 则以烟熏火腿马铃薯沙拉，搭配48件Jolly寿司拼盘及柚子芥末酱焗三文鱼。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-9.jpg%3Fitok%3DRjSweGeD&q=75)
-
-如果家里有更多人一起庆祝，可以考虑 “Merry Party”（$178） ，集合火腿马铃薯沙拉、海鲜小金杯、烤鸡及明太子焗海鲜意大利面。
-
-“Magical Moments”（$188） 则以火腿马铃薯沙拉、海鲜小金杯、日式叉烧炒饭及焗三文鱼组成。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-10.jpg%3Fitok%3D3VFImneo&q=75)
-
-想准备更丰盛的圣诞大餐，还有 “X'mas Xtravaganza”（$238） ，一次集合5道料理，包括圣诞树寿司拼盘、烟熏火腿马铃薯沙拉、海鲜小金杯、日式叉烧炒饭及京都炖牛肉，让亲友聚餐更加热闹。
-
-今年Mister Donut Singapore首次携手KITKAT推出3款圣诞限定甜甜圈，以圣诞花环及节庆装饰为灵感，打造充满圣诞气息的甜蜜新品。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-11.jpeg%3Fitok%3D_Vw9tEIi&q=75)
-
-“Holly Berry Wreath” 采用Mister Donut招牌Q弹甜甜圈，裹上草莓巧克力，再搭配香脆的KITKAT巧克力威化棒，呈现红色圣诞花环般的可爱造型。
-
-“Frosty Choco Bauble” 则以松软甜甜圈包裹浓郁KITKAT巧克力酱，再裹上一层雪白巧克力，仿佛一颗覆满白雪的圣诞装饰球。
-
-喜欢薄荷巧克力的朋友，可以试试 “Merry Mint Garland” ，以Q弹甜甜圈夹入薄荷风味KITKAT巧克力酱，外层再裹上薄荷巧克力，带来清凉香甜的滋味。
-
-3款限定甜甜圈在Mister Donut门店单个售价 $3.50 ，也可以通过Ichiban Boshi及Kuriya Japanese Market的圣诞外带订购渠道，购买6件装圣诞组合（$21），每种口味各有两件。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-12.jpg%3Fitok%3Dcp-JBRTT&q=75)
-
-今年最有趣的圣诞甜点，莫过于Mister Donut推出的 “Christmas Donut Tree” ！
-
-只要购买售价$8.80的圣诞甜甜圈树展示架（Christmas Donut Tree Stand），就可以把自己喜欢的Mister Donut甜甜圈层层摆放，组装成一棵可以吃的圣诞树。
-
-展示架采用DIY组装设计，可以搭配圣诞限定甜甜圈或其他经典口味，自由打造专属的甜甜圈圣诞树。建议使用4盒6件装甜甜圈，让整棵圣诞树看起来更加丰盛。
-
-无论是作为圣诞派对的甜点中心装饰，还是与家人朋友一起动手组装，都能为聚餐增添乐趣！
-
-要注意的是，甜甜圈树展示架须另外购买，并不包含在6件装甜甜圈组合内。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-13.jpeg%3Fitok%3Dos6daKf5&q=75)
-
-喜欢日式烘焙甜点的朋友，也可以留意Gokoku Japanese Bakery的圣诞限定系列。
-
-今年品牌推出3款圣诞树桐蛋糕（Log Cake），每款售价 $52.90 ，包括巧克力口味的 “Chocolate Noël” 、草莓风味的 “Strawberry Velvet” ，以及带有清新柚子香气的 “Yuzu Meringue” 。
-
-此外，还有适合聚餐分享的 “Mochi Fruit Parade”（$15.90） ，以小巧的水果麻糬为圣诞餐桌增添甜蜜滋味。
-
-RE&S集团的圣诞外带系列已开放预订，订购截止日期为12月31日，取餐日期则从11月10日至2027年1月3日。
-
-Gokoku Japanese Bakery推出圣诞树桐蛋糕早鸟优惠，只要在12月10日或之前订购，即可享有15%折扣。
-
-&Rewards会员则可获得一张$5圣诞礼券，在12月10日或之前购买符合条件的圣诞商品时使用，无最低消费要求，但不适用于套餐及甜点。
-
-DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200减$20，消费满$250则可减$30，优惠适用于符合条件的线上及实体店订单。
-
-想在家轻松准备一场日式圣诞派对，可以浏览 RE&S圣诞外带订购网站 ，或前往参与活动的Ichiban Boshi及Kuriya Japanese Market门店了解详情。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起](https://www.8world.com/food/res-group-serves-up-more-than-20-ways-to-feast-this-christmas-3362741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2227,6 +2189,52 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[海南宝剩余三间餐馆全关？樟宜机场过境区咖啡吐司店照常营业](https://www.8world.com/food/the-hainan-story-closes-remaining-restaurants-3360371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 食谱：咸鱼炒豆芽
+
+*2026-12-03*
+
+材料：食油/2汤匙蒜蓉/1汤匙红色指天椒（切碎）/1条咸鱼(去骨、切细条）/10cm炸豆腐（切条）/2块豆芽（去根、洗净沥干）/500g青葱（切段）/6棵鱼露/2茶匙胡椒粉/适量白糖/少许做法：1. 锅中加入食油，以中火加热。放入蒜蓉，炒至微微金黄色，散发香味。2. 加入指天椒碎和咸鱼条继续翻炒至咸鱼香气充分释放，表面略带金黄色。3. 放入切好的炸豆腐条轻轻翻炒4. 转大火，加入豆芽快速翻炒，让豆芽均匀受热。5. 加入青葱段和鱼露，速翻炒1分钟，让所有食材充分混合。6. 撒入适量的胡椒粉，也可加入少许白糖平衡咸味。7. 在豆芽炒至刚好熟透，仍保持爽脆时，即可关火盛盘。
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
+
+3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_food_fried-bean-sprouts-recipe.jpeg%3Fitok%3DLToUqxFh&q=75)
+
+（食谱、图：Mr. Peter Cooking Show FB）
+
+食油/2汤匙蒜蓉/1汤匙红色指天椒（切碎）/1条咸鱼(去骨、切细条）/10cm炸豆腐（切条）/2块豆芽（去根、洗净沥干）/500g青葱（切段）/6棵鱼露/2茶匙胡椒粉/适量白糖/少许
+
+1. 锅中加入食油，以中火加热。放入蒜蓉，炒至微微金黄色，散发香味。2. 加入指天椒碎和咸鱼条继续翻炒至咸鱼香气充分释放，表面略带金黄色。3. 放入切好的炸豆腐条轻轻翻炒4. 转大火，加入豆芽快速翻炒，让豆芽均匀受热。5. 加入青葱段和鱼露，速翻炒1分钟，让所有食材充分混合。6. 撒入适量的胡椒粉，也可加入少许白糖平衡咸味。7. 在豆芽炒至刚好熟透，仍保持爽脆时，即可关火盛盘。
+
+![食谱：凉拌酸辣豆芽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F08%2F26%2F20240826_ls_food_sour-spicy-bean-sprouts-recipe.jpg%3Fitok%3Dg-gbHuHj&q=75)
+
+![食谱：咸鱼煎肉饼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F23%2F20260123_ls_food_pan-fried-pork-patty-with-salted-fish-recipe.jpg%3Fitok%3D5vDW4Y-G&q=75)
+
+![食谱：梅香咸鱼肉饼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F08%2F20241108_ls_food_salt-fish-meat-cake-recipe.jpg%3Fitok%3Dc_P7ppq-&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+新片上映：Violent Night 2
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[食谱：咸鱼炒豆芽](https://www.8world.com/food/fried-bean-sprouts-recipe-3359021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

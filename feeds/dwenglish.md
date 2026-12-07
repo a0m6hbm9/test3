@@ -1,3 +1,13 @@
+## Ukraine: Zelenskyy to meet with UK's Andy Burnham in London
+
+*2026-12-07*
+
+Ukrainian President Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with UK Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.
+
+> 原文出處：[Ukraine: Zelenskyy to meet with UK's Andy Burnham in London](https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Syria 2 years after Assad's ouster: Progress, but obstacles remain
 
 *2026-12-07*
@@ -985,13 +995,3 @@ The player widely seen as Germany's biggest ice hockey talent to come along in y
 Climate-vulnerable countries fought for years to create a loss and damage fund. Four years on, demand far outstrips funding, pledges are scarce, and disaster-hit nations are still waiting for support.
 
 > 原文出處：[Climate loss and damage fund exists, but the money doesn't](https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany's women's football team take stand against domestic violence
-
-*2026-11-25*
-
-Germany's women's football team are to wear UN Women badges in games against Argentina and Peru, as domestic violence hits a record high in Germany.
-
-> 原文出處：[Germany's women's football team take stand against domestic violence](https://www.dw.com/en/germany-s-women-s-football-team-take-stand-against-domestic-violence/a-70907974?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

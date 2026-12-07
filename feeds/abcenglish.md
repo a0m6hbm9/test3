@@ -22,7 +22,7 @@ Andrew Forrest's AI ambitions move closer to reality as Fortescue secures enviro
 
 *2026-12-07｜Kirstie Wellauer and Tahnee Jash*
 
-Australia logs its highest number of deaths in custody on record, with First Nations people over-represented.
+First Nations people made up more than a quarter of those who died as deaths in custody hits the highest number since reporting began.
 
 > 原文出處：[Deaths in custody highest on record with 30pc spike in one year](https://www.abc.net.au/news/2026-12-07/australia-highest-number-of-deaths-in-custody-on-record/107469606)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

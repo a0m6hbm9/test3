@@ -1,31 +1,3 @@
-## 索马利亚西南部爆发战斗　地方长老称至少20死
-
-*2026-12-07*
-
-索马利亚西南部爆发战斗 地方长老称至少20死
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92500169.jpg%3Fver%3D132502bb&q=75)
-
-（法新社摩加迪休7日电） 索马利亚西南部城市拜多阿（Baidoa）爆发激烈战斗，一名地方民兵指挥官与地方长老今天表示，至少20人丧生。这是地方部队与政府军之间最新一波冲突。
-
-地方长老穆罕默德（Adan Mohamed）表示：「从昨天至今，已在市郊发现约20具遗体。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-地方民兵指挥官莫阿里姆（Ibrahim Moalim）表示，战斗「仍在持续」，并说他们已「折损超过10名士兵」。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[索马利亚西南部爆发战斗　地方长老称至少20死](https://www.swissinfo.ch/chi/%e7%b4%a2%e9%a9%ac%e5%88%a9%e4%ba%9a%e8%a5%bf%e5%8d%97%e9%83%a8%e7%88%86%e5%8f%91%e6%88%98%e6%96%97%e3%80%80%e5%9c%b0%e6%96%b9%e9%95%bf%e8%80%81%e7%a7%b0%e8%87%b3%e5%b0%9120%e6%ad%bb/92500182)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ## 非洲联盟官员：土耳其与非洲峰会延期
 
 *2026-12-07*
@@ -1257,3 +1229,37 @@
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
 > 原文出處：[俄军空袭乌克兰　泽伦斯基证实4人丧命](https://www.swissinfo.ch/chi/%e4%bf%84%e5%86%9b%e7%a9%ba%e8%a2%ad%e4%b9%8c%e5%85%8b%e5%85%b0%e3%80%80%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%e8%af%81%e5%ae%9e4%e4%ba%ba%e4%b8%a7%e5%91%bd/92491493)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 海事机构：阿联外海两艘油轮遇袭后起火
+
+*2026-12-05*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92491494.jpg%3Fver%3Df94dcc2e&q=75)
+
+（法新社杜拜5日电） 海事安全机构表示，一艘油轮今天在阿拉伯联合大公国外海遇袭后起火，而就在几小时前，另一艘船也在相同海域遭到攻击。
+
+伊朗经常攻击这一带海域的船只，试图封锁商业航运；美军则以持续封锁伊朗港口作为回应。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+英国海事贸易行动办公室（UKMTO）表示，一艘船今天稍早在阿曼湾遭「不明投射物」击中并起火，火势目前已扑灭。
+
+该机构指出：「所有船员平安无虞，目前未接获环境受影响的通报。」
+
+根据海事安全公司Vanguard，这艘悬挂印度国旗的船只当时停泊在阿联城市富查伊哈（Fujairah）以东约33公里处。
+
+今天这起袭击，已是富查伊哈外海于两天内发生的第2起船舶遇袭事件。
+
+英国海事安全机构昨天指出，另一艘油轮在富查伊哈以东9�纱τ鱿�起火，导致数人受伤。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[海事机构：阿联外海两艘油轮遇袭后起火](https://www.swissinfo.ch/chi/%e6%b5%b7%e4%ba%8b%e6%9c%ba%e6%9e%84%ef%bc%9a%e9%98%bf%e8%81%94%e5%a4%96%e6%b5%b7%e4%b8%a4%e8%89%98%e6%b2%b9%e8%bd%ae%e9%81%87%e8%a2%ad%e5%90%8e%e8%b5%b7%e7%81%ab/92491507)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

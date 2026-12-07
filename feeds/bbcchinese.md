@@ -26,6 +26,8 @@
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
 
+![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
+
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
 與此同時，科技公司知道特朗普還有兩年總統任期，而此時幾乎美國每家主要科技公司都在競相擴張業務，並從AI成長中獲利。
@@ -170,7 +172,7 @@ AI人工智慧競賽大幅提升對某些先進晶片的需求，這些晶片為
 
 與此同時，印度的晶片製造業因數十年忽視而停滯——直到政府五年前啟動該使命，才帶來快速變化。
 
-![黃仁勳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d53%2Flive%2F7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
+![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
 
 根據券商傑富瑞（Jefferies）近期報告，印度的抱負已從「政策意圖」轉為「執行」。憑藉至少12座製造設施的200億美元投資，以及政府的大額財政補貼，印度已成功讓一座晶片製造廠動工。
 
@@ -252,7 +254,7 @@ BBC已就此向海洋無限和馬來西亞航空尋求回應。
 
 馬來西亞政府已給予海洋無限期限，要求公司最遲於2027年6月30日前完成搜尋工作。根據2025年達成的「找不到殘骸，不收取費用」（No find, no fee）協議，若海洋無限成功找到客機殘骸，將可獲得7,000萬美元報酬。
 
-![黃仁勳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d53%2Flive%2F7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
+![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
 
 今次搜尋範圍涵蓋南印度洋一個面積達1.5萬平方公里的海域。
 
@@ -292,7 +294,7 @@ MH370航班於2014年3月8日起飛後不足一小時，與航空交通管制中
 
 網絡流傳的畫面顯示，梁傑財在車廂內受到多名青少年的滋擾，隨後發生肢體衝突。他逃離地鐵車廂後，被追到月台上毆打。
 
-![黃仁勳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d53%2Flive%2F7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
+![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
 
 《紐約郵報》獲得的一段影片顯示，一名男子躺在月台的地上，而一名身穿紅衣的青少年跳起來猛踩他的頭部，後者已似乎沒有意識。
 
@@ -600,8 +602,6 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 阿米尼因據稱違反頭巾規定，在被伊朗道德警察拘留期間死亡。
 
-![黃仁勳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d53%2Flive%2F7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
-
 部分女性在駕駛時並未遵守頭巾規定，至於女性機車騎士是否也會出現類似的反抗行為，仍有待觀察。
 
 伊朗警察總長拉丹表示，「大多數女性」將被限制只能騎乘引擎排氣量70cc的機車。
@@ -626,6 +626,8 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 美國、中國、俄羅斯和印度都曾從地面發射導彈，摧毀本國老化或已停用的衛星，完成破壞性動能反衛星試驗。另外九個國家也正在研發類似的「反太空」系統，包括伊朗、朝鮮及韓國。如今，美國聲稱美中兩國均已在太空部署武器，能夠直接從太空發射反衛星導彈。
 
+![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
+
 就在三個月前，美國宣佈已在太空部署武器時，聽起來還像是科幻小說的情節。
 
 然而，美國空軍部長特洛伊·梅因克（Troy Meink）當時宣佈部署的「能夠防禦敵對勢力行動的在軌太空控制武器」，如今可能已非美國獨有。
@@ -643,8 +645,6 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 這種依賴在很大程度上「不為公眾所察覺」，因為衛星服務已融入人們視為理所當然的日常科技和基礎設施，例如智能手機、衛星導航，以及網上銀行和支付服務。
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
-
-![黃仁勳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d53%2Flive%2F7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
 
 巴爾姆向BBC表示，在1998年，「銀河四號（Galaxy IV）衛星的機載控制系統發生故障，導致美國約80%至90%的傳呼機無法運作，數百萬人受到影響，包括醫生和緊急聯絡人員。」
 
@@ -810,8 +810,6 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-![黃仁勳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d53%2Flive%2F7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
-
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -907,6 +905,8 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 ![BBC製圖：蔡天鳳案人物關係圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc47d%2Flive%2F70195000-efa7-11f1-99b6-a35a62fa4264.png.webp&q=75)
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
+
+![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
 
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 
@@ -2184,6 +2184,8 @@ BBC中文解析台灣產業、政界與社會，如何重新審視這幾年來�
 
 科技專家林宏文在 台媒專欄 稱，輝達和台積電的合作從1990年代末就開始了，彼時輝達還是小公司，台積電也還不是今天的台積電，兩家公司一路互相成就：輝達絕大多數的GPU（Graphics Processing Unit，圖形處理單元）都由台積電製造，台積電的先進製程和CoWoS（Chip-on-Wafer-on-Substrate）先進封裝，也在輝達的訂單推動下不斷往前衝。
 
+![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
+
 到了AI時代，這條供應鏈更擴大成一整個半導體產業聚落——大廠鴻海、廣達等上百家台灣公司，讓「台灣是AI島」不再只是口號。
 
 林宏文舉例，去年台北Computex現場，黃仁勳不是站在台上等人來致意，而是「一桌一桌、一位一位走過去，和每一位台灣供應商握手、寒暄」，那些握手握的是「幾十年的交情」。
@@ -2972,6 +2974,8 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 
 他設計了多家餐廳，平衡不同食客的需求，包括獨食者。
 
+![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
+
 「這個詞反映了對個人生活方式與獨自消費受到廣泛的社會接納。」他說。
 
 ![壽司餐廳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc171%2Flive%2Ffc101010-f143-11f1-99a1-253766e7ad8b.jpg.webp&q=70)
@@ -3051,8 +3055,6 @@ Hitori（ひとり）意為「一個人」，而敬語後綴 sama（さま）為
 為了了解母親的大腦發生了甚麼變化，卡莫娜和其他科學家把研究重點放在大腦中由「灰質」（grey matter）構成的區域。許多高階思考、學習和記憶功能都在這些區域進行。
 
 研究顯示，大腦這個重要部分似乎會在懷孕期間萎縮。例如，卡莫娜及其同事分析了127名初為人母的女性的大腦掃描影像，發現與資訊處理、情緒及同理心有關的腦區，其灰質體積縮小了約5%。
-
-![黃仁勳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4d53%2Flive%2F7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
 
 資訊處理能力突然下降，或許可以解釋為甚麼現在每當我需要深入思考時，都感覺像是試圖重新啟動一部從閣樓翻出來的老舊筆記型電腦。
 

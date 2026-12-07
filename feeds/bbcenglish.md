@@ -8,13 +8,13 @@ Health secretary brings forward deadline to end practice of treating patients in
 
 
 ---
-## Eisenkot says he has formed a government to replace Netanyahu as Israeli PM
+## Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
 
 *2026-12-07*
 
-The former military chief said he had no choice but to form an "emergency government" before continuing negotiations to broaden his coalition.
+Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.
 
-> 原文出處：[Eisenkot says he has formed a government to replace Netanyahu as Israeli PM](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -38,16 +38,6 @@ During a visit to the UK Ukraine's president says Russia will increase its hybri
 
 
 ---
-## Why reading to kids can boost their life chances
-
-*2026-12-07*
-
-Parents tell BBC News how a reading project is helping their children's chances of a healthy future.
-
-> 原文出處：[Why reading to kids can boost their life chances](https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Harry Potter cast reassure fans over new TV show: 'We're not deleting the films'
 
 *2026-12-07*
@@ -55,16 +45,6 @@ Parents tell BBC News how a reading project is helping their children's chances 
 The BBC sits down on set with the stars of the new Harry Potter TV series.
 
 > 原文出處：[Harry Potter cast reassure fans over new TV show: 'We're not deleting the films'](https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Sports Personality of the Year shortlist announced
-
-*2026-12-07*
-
-Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.
-
-> 原文出處：[Sports Personality of the Year shortlist announced](https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,6 +68,16 @@ English Heritage will open bookings for weddings at Stonehenge from January.
 
 
 ---
+## Sports Personality of the Year shortlist announced
+
+*2026-12-07*
+
+Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.
+
+> 原文出處：[Sports Personality of the Year shortlist announced](https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## RAF shot down drone heading towards UK's biggest warship
 
 *2026-12-07*
@@ -98,13 +88,13 @@ The unidentified drone was intercepted as it travelled towards the aircraft carr
 
 
 ---
-## What the full unredacted report reveals about Man City's financial rule breaches
+## Bezos consortium wins approval to buy Liverpool stake
 
-*2026-12-06*
+*2026-12-07*
 
-A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.
+A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.
 
-> 原文出處：[What the full unredacted report reveals about Man City's financial rule breaches](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Bezos consortium wins approval to buy Liverpool stake](https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,6 +108,36 @@ The Malaysia Airlines jet vanished in 2014, sparking one of the largest search o
 
 
 ---
+## One of last WW2 Navajo Code Talkers dies
+
+*2026-12-07*
+
+Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.
+
+> 原文出處：[One of last WW2 Navajo Code Talkers dies](https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Why reading to kids can boost their life chances
+
+*2026-12-07*
+
+Parents tell BBC News how a reading project is helping their children's chances of a healthy future.
+
+> 原文出處：[Why reading to kids can boost their life chances](https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## What the full unredacted report reveals about Man City's financial rule breaches
+
+*2026-12-06*
+
+A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.
+
+> 原文出處：[What the full unredacted report reveals about Man City's financial rule breaches](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## I found out I had incurable bowel cancer at 21 - you're never 'too young'
 
 *2026-12-07*
@@ -128,33 +148,13 @@ Sophie is one of a rising number of younger people being diagnosed with bowel ca
 
 
 ---
-## Warning ticket prices will rise if more budget airlines collapse
-
-*2026-12-07*
-
-Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.
-
-> 原文出處：[Warning ticket prices will rise if more budget airlines collapse](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Three ways to spend less this December
+## Are you already spending too much? Here's how to stop
 
 *2026-12-07*
 
 Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.
 
-> 原文出處：[Three ways to spend less this December](https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Who will get the motorhome at centre of Peter Murrell embezzlement case?
-
-*2026-12-07*
-
-Prosecutors are to begin trying to recover the money the former SNP chief executive embezzled from the SNP.
-
-> 原文出處：[Who will get the motorhome at centre of Peter Murrell embezzlement case?](https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Are you already spending too much? Here's how to stop](https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,13 +168,13 @@ No clear winner has yet emerged in the private battle between Lewis Hamilton and
 
 
 ---
-## One of last WW2 Navajo Code Talkers dies
+## Murrell 'anxious' to settle proceeds of crime action 'as soon as possible'
 
 *2026-12-07*
 
-Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.
+The former SNP chief executive is currently serving more than five years in HMP Dumfries for stealing more than £400,000 from the party.
 
-> 原文出處：[One of last WW2 Navajo Code Talkers dies](https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Murrell 'anxious' to settle proceeds of crime action 'as soon as possible'](https://www.bbc.co.uk/news/articles/cm0l3ek14pxjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,13 +188,13 @@ Recovery is driven by legal protections, reduced pollution and wider conservatio
 
 
 ---
-## 10cc star and music video pioneer Kevin Godley dies aged 81
+## Warning ticket prices will rise if more budget airlines collapse
 
-*2026-12-06*
+*2026-12-07*
 
-He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
+Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.
 
-> 原文出處：[10cc star and music video pioneer Kevin Godley dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Warning ticket prices will rise if more budget airlines collapse](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -208,16 +208,6 @@ The package is thought to be similar to explosive devices sent to properties in 
 
 
 ---
-## Fighter jet downed near Hormuz was 'friendly fire' incident, US military says
-
-*2026-12-07*
-
-The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.
-
-> 原文出處：[Fighter jet downed near Hormuz was 'friendly fire' incident, US military says](https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Community mourns boy, 4, found dead in pond
 
 *2026-12-07*
@@ -225,16 +215,6 @@ The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was
 Surrey Police say the death at Bellfields, Guildford, is being treated as unexplained at this time.
 
 > 原文出處：[Community mourns boy, 4, found dead in pond](https://www.bbc.co.uk/news/articles/c65y1xg1vrlmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Only one train a week will stop at the UK's newest station - for now
-
-*2026-12-07*
-
-A new halt will be among the least served stations in the UK for the first few months of operation.
-
-> 原文出處：[Only one train a week will stop at the UK's newest station - for now](https://www.bbc.co.uk/news/articles/c6qx50j3r1g7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
