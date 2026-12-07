@@ -5154,6 +5154,12 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+Anger over outdated water system
+
+![Les Hepworth holds a trickling hose, standing in front of a rural property in summer](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe948eddbffaf022e37bec9c55a58b147%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D905%26cropW%3D1609%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 3 minutes 36 seconds .
+
 Eisenkot announces he can form Israeli government
 
 ![Gadi Eisenkot wearing a black suit and smiling while waving his right hand in front of a large image of his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5f2666ccf3ce303f1afa34614db0dc9b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D259%26width%3D862%26height%3D485&q=75)
@@ -5183,8 +5189,6 @@ Suspected Ebola case discovered in NSW
 ![Medical staff in hazmat suits carry patient in a clear container](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd1b385ce228fdb084fb7a588d18622ca%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D720%26cropW%3D1280%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 Has Audio Duration: 4 minutes 17 seconds .
-
-Has Audio Duration: 3 minutes 1 second .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

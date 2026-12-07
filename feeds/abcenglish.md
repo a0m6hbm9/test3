@@ -1,3 +1,23 @@
+## Owner of truck comes forward after falling rock kills Melbourne bus driver
+
+*2026-12-07*
+
+The owner of a truck believed to be carrying a rock that fell and killed a Melbourne bus driver has contacted police after recognising the vehicle in CCTV vision.
+
+> 原文出處：[Owner of truck comes forward after falling rock kills Melbourne bus driver](https://www.abc.net.au/news/2026-12-07/donnybrook-bus-rock-crash-truck-owner/107470206)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Community mourns shark attack death of 22-year-old surfer
+
+*2026-12-07｜Brooke Chandler, Isla Evans, and Mikayla McGuirk-Scolaro*
+
+An outpouring of grief for follows the death of Phillip Davies, who was attacked by a shark at Narooma on the weekend.
+
+> 原文出處：[Community mourns shark attack death of 22-year-old surfer](https://www.abc.net.au/news/2026-12-07/narooma-shark-attack-death-phillip-davies-mourned/107469872)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Former school teacher jailed for 18 months over child abuse offences
 
 *2026-12-07｜Meghan Dansie*
@@ -225,23 +245,3 @@ Just days into summer, temperatures are already soaring around the country. We a
 Midwest residents are not sure if they will have water on any given day due to leaking pipes and recurring faults on aging state government pipelines.
 
 > 原文出處：[Taps run dry in WA town as 'millions' of litres wasted from leaking pipeline](https://www.abc.net.au/news/2026-12-07/water-outages-wa-midwest-millions-litres-wasted/107456332)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Further funding woes for waste incinerator in Victoria's east
-
-*2026-12-06｜Rio Davis*
-
-A major partner of a planned rubbish incinerator in Victoria's east has pulled out of the project, as the industry keeps a close eye on developments.
-
-> 原文出處：[Further funding woes for waste incinerator in Victoria's east](https://www.abc.net.au/news/2026-12-07/waste-energy-funding-falters-again-for-maryvale-mill-project-/107454922)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Senator Jacinta Nampijinpa Price found to have defamed land council boss
-
-*2026-12-06｜Olivana Lathouris*
-
-The Federal Court finds senator Jacinta Nampijinpa Price defamed Central Land Council boss Lesley Turner, and awards him $160,700 in damages.
-
-> 原文出處：[Senator Jacinta Nampijinpa Price found to have defamed land council boss](https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626)｜授權：版權屬澳洲廣播公司（ABC）及公眾
