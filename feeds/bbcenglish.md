@@ -48,33 +48,33 @@ Parents tell BBC News how a reading project is helping their children's chances 
 
 
 ---
-## Kevin Godley: 10cc star and music video pioneer dies aged 81
-
-*2026-12-06*
-
-He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
-
-> 原文出處：[Kevin Godley: 10cc star and music video pioneer dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show
+## Harry Potter cast on how the new TV series will differ from the films
 
 *2026-12-07*
 
 The BBC sits down on set with the stars of the new Harry Potter TV series.
 
-> 原文出處：[New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show](https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Harry Potter cast on how the new TV series will differ from the films](https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Stonehenge to hold weddings from 2027 - for £13k
+## Sports Personality of the Year shortlist announced
+
+*2026-12-07*
+
+Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.
+
+> 原文出處：[Sports Personality of the Year shortlist announced](https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Stonehenge to hold weddings from 2027
 
 *2026-12-07*
 
 English Heritage will open bookings for weddings at Stonehenge from January.
 
-> 原文出處：[Stonehenge to hold weddings from 2027 - for £13k](https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Stonehenge to hold weddings from 2027](https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,13 +88,13 @@ A document released by the Premier League details how Man City were found guilty
 
 
 ---
-## Fighter jet downed near Hormuz was 'friendly fire' incident, US military says
+## Search for missing MH370 plane resumes as families cling to hope for answers
 
 *2026-12-07*
 
-The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.
+The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.
 
-> 原文出處：[Fighter jet downed near Hormuz was 'friendly fire' incident, US military says](https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Search for missing MH370 plane resumes as families cling to hope for answers](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,13 +108,13 @@ Authorities say the area around the Vauxhall Barracks is now safe and police are
 
 
 ---
-## Search for missing MH370 plane resumes as families cling to hope for answers
+## New 23-hour-a-day Wall Street trading kicks off in Asia
 
 *2026-12-07*
 
-The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.
+Investors in key Asian financial hubs can now more easily trade US shares during their own working day.
 
-> 原文出處：[Search for missing MH370 plane resumes as families cling to hope for answers](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[New 23-hour-a-day Wall Street trading kicks off in Asia](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -128,23 +128,23 @@ Sophie is one of a rising number of younger people being diagnosed with bowel ca
 
 
 ---
-## Will more budget airlines go bankrupt and ticket prices go up?
+## Will more budget airlines go bust and ticket prices go up?
 
 *2026-12-07*
 
 Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.
 
-> 原文出處：[Will more budget airlines go bankrupt and ticket prices go up?](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Will more budget airlines go bust and ticket prices go up?](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Dodging rounds and ditching impulse buys – three ways to save in December
+## Spending too much already this month? Here are 3 ways to stop
 
 *2026-12-07*
 
 Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.
 
-> 原文出處：[Dodging rounds and ditching impulse buys – three ways to save in December](https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Spending too much already this month? Here are 3 ways to stop](https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,13 +168,23 @@ The release of a new Premier League 958-page report on Manchester City's cheatin
 
 
 ---
-## New 23-hour-a-day Wall Street trading kicks off in Asia
+## Kevin Godley: 10cc star and music video pioneer dies aged 81
+
+*2026-12-06*
+
+He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
+
+> 原文出處：[Kevin Godley: 10cc star and music video pioneer dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Fighter jet downed near Hormuz was 'friendly fire' incident, US military says
 
 *2026-12-07*
 
-Investors in key Asian financial hubs can now more easily trade US shares during their own working day.
+The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.
 
-> 原文出處：[New 23-hour-a-day Wall Street trading kicks off in Asia](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Fighter jet downed near Hormuz was 'friendly fire' incident, US military says](https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,26 +208,6 @@ India has rejected claims of its involvement in the attack, which saw eight kill
 
 
 ---
-## Police probe part of Lucy Letby investigation
-
-*2026-12-06*
-
-The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
-
-> 原文出處：[Police probe part of Lucy Letby investigation](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Two men arrested after girl dies crossing Channel
-
-*2026-12-06*
-
-Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.
-
-> 原文出處：[Two men arrested after girl dies crossing Channel](https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Peter Murrell: Who will get the motorhome?
 
 *2026-12-07*
@@ -225,16 +215,6 @@ Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Polic
 Prosecutors are to begin trying to recover the money the former SNP chief executive embezzled from the SNP.
 
 > 原文出處：[Peter Murrell: Who will get the motorhome?](https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: Destruction as tornadoes hit southern US states
-
-*2026-12-06*
-
-Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.
-
-> 原文出處：[Watch: Destruction as tornadoes hit southern US states](https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,23 +248,13 @@ A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winn
 
 
 ---
-## The powerful figures and detail behind Man City deception - over 958 pages
+## Hunt, Kane, Kerr, Littler, McIlroy and Weston on Sports Personality shortlist
 
-*2026-12-06*
+*2026-12-07*
 
-BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.
+Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.
 
-> 原文出處：[The powerful figures and detail behind Man City deception - over 958 pages](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'We know what they're capable of now' - can Spurs push for Champions League?
-
-*2026-12-06*
-
-Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.
-
-> 原文出處：['We know what they're capable of now' - can Spurs push for Champions League?](https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hunt, Kane, Kerr, Littler, McIlroy and Weston on Sports Personality shortlist](https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -298,13 +268,13 @@ An element of normality is returning to the Premier League after an extraordinar
 
 
 ---
-## Emotions overwhelm Verstappen as he makes major statement with one of his great drives
+## The powerful figures and detail behind Man City deception - over 958 pages
 
 *2026-12-06*
 
-This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.
+BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.
 
-> 原文出處：[Emotions overwhelm Verstappen as he makes major statement with one of his great drives](https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The powerful figures and detail behind Man City deception - over 958 pages](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -318,20 +288,30 @@ Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a 
 
 
 ---
-## Trump defeats Wu to claim third UK title
+## 'We know what they're capable of now' - can Spurs push for Champions League?
 
 *2026-12-06*
 
-Perhaps nobody had told Judd Trump the narrative heading into the weekend at the UK Championship had revolved around a changing of the guard and new era of Chinese domination. Or perhaps they did and he simply ignored it.
+Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.
 
-> 原文出處：[Trump defeats Wu to claim third UK title](https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['We know what they're capable of now' - can Spurs push for Champions League?](https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Voting open for World Sport Star of the Year - meet the contenders
+## A punch machine and overnight trains - Fury-Joshua talking points
 
-*2026-12-03*
+*2026-12-07*
 
-Six contenders have been shortlisted for the BBC's World Sport Star of the Year award, which will be presented on 13 December.
+BBC Sport looks at the key talking points heading into arguably the biggest fight in British boxing history as rivals Tyson Fury and Anthony Joshua meet in Cardiff.
 
-> 原文出處：[Voting open for World Sport Star of the Year - meet the contenders](https://www.bbc.co.uk/sport/articles/cr8680ne7pj8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[A punch machine and overnight trains - Fury-Joshua talking points](https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Emotions overwhelm Verstappen after one of his great drives
+
+*2026-12-06*
+
+This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.
+
+> 原文出處：[Emotions overwhelm Verstappen after one of his great drives](https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

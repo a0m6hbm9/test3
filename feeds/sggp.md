@@ -1,12 +1,26 @@
+## 党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+*2026-12-07*
+
+据越通社报道，12月7日，中央公安党委、公安部在河内隆重召开第82次全国公安会议，总结评估2026年各项公安工作情况与成效，讨论并部署2027年的重点方向、任务、目标及解决方案。党中央总书记、国家主席苏林出席会议并发表指导性讲话。
+
+![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+
+越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+
+> 原文出處：[党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动](https://cn.sggp.org.vn/党中央总书记国家主席苏林推动三最竞赛运动深入基层成为每位干部战士的自觉自愿行动-post147357.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 胡志明市党部执委会第十一次会议开幕
 
 *2026-12-07*
 
 12月7日上午，2025-2030年任期第一届胡志明市党部执委会举行第十一次会议（扩大会议）。党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持会议。
 
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[胡志明市党部执委会第十一次会议开幕](https://cn.sggp.org.vn/胡志明市党部执委会第十一次会议开幕-post147346.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -18,9 +32,9 @@
 
 据越通社报道，据国会办公厅的消息，12月7日上午，国会常委会将在河内举行以“为国家快速可持续发展目标创新立法思维”为主题的第二次立法论坛。党中央政治局委员、国会主席陈青敏和各位党中央委员主持论坛。
 
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[越南国会主席陈青敏将主持关于创新立法思维的论坛](https://cn.sggp.org.vn/越南国会主席陈青敏将主持关于创新立法思维的论坛-post147284.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -32,9 +46,9 @@
 
 12月3日，在胡志明市，外交部党委常务处与胡志明市委常务处举行签署仪式，签署2026-2030年对外工作及国际融入协调配合机制。
 
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[胡志明市发挥主动性与创造性 推动对外工作及国际融入](https://cn.sggp.org.vn/胡志明市发挥主动性与创造性-推动对外工作及国际融入-post147189.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -46,9 +60,9 @@
 
 据越通社报道，应越南党中央总书记、国家主席苏林邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
 
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[越南与白俄罗斯发表联合声明，推动战略伙伴关系深入发展](https://cn.sggp.org.vn/越南与白俄罗斯发表联合声明推动战略伙伴关系深入发展-post147166.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -60,25 +74,11 @@
 
 12月2日下午，中央公安党委在河内召开2026年中央公安党委会议，总结2026年工作，制定2027年全面领导与指导各项工作的重大方针和重点措施，并审议职权范围内的相关事项。
 
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[党中央总书记、国家主席苏林出席2026年中央公安党委会议](https://cn.sggp.org.vn/党中央总书记国家主席苏林出席2026年中央公安党委会议-post147164.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 党中央总书记、国家主席苏林主持仪式 欢迎白俄罗斯总统卢卡申科访越
-
-*2026-12-02*
-
-据越通社报道，12月2日上午，党中央总书记、国家主席苏林在国会大厦主持仪式，欢迎于12月1日至3日对越南进行正式访问的白俄罗斯共和国总统亚历山大·卢卡申科（Aleksandr Lukashenko）。
-
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
-
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
-
-> 原文出處：[党中央总书记、国家主席苏林主持仪式 欢迎白俄罗斯总统卢卡申科访越](https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E4%B8%BB%E6%8C%81%E4%BB%AA%E5%BC%8F-%E6%AC%A2%E8%BF%8E%E7%99%BD%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F%E5%8D%A2%E5%8D%A1%E7%94%B3%E7%A7%91%E8%AE%BF%E8%B6%8A-post147137.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -88,9 +88,9 @@
 
 马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
 
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[2027 APEC “越南年”：越南外交实现战略转型](https://cn.sggp.org.vn/2027-apec-越南年越南外交实现战略转型-post147347.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -102,9 +102,9 @@
 
 12月7日上午，越南政府总理黎明兴在政府驻地主持仪式，正式欢迎于12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
 
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[越南政府总理黎明兴主持仪式 正式欢迎捷克共和国总理安德烈·巴比什](https://cn.sggp.org.vn/越南政府总理黎明兴主持仪式-正式欢迎捷克共和国总理安德烈巴比什-post147351.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -116,25 +116,11 @@
 
 据越通社报道，12月7日上午，国会常务委员会在国会大厦举行主题为“创新立法思维，服务国家快速与可持续发展目标”的第二届立法论坛。党中央政治局委员、国会主席陈青敏主持论坛。
 
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[越南国会主席陈青敏：创新立法思维，擘画未来发展新空间](https://cn.sggp.org.vn/越南国会主席陈青敏创新立法思维擘画未来发展新空间-post147350.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 党中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会
-
-*2026-12-07*
-
-12月6日晚，越南电视台（VTV）与岘港市在奠海城国家级特别遗迹联合举办题为“广岘——不屈的精神源流”的政论性特别艺术晚会，弘扬广南—岘港军民历代爱国传统和不屈不挠的斗争精神。
-
-![2026年青年美术俱乐部展览展出125名青年画家创作的136件绘画、雕塑及陶艺作品](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_11_30%2Fh1-pgsts-nha-dieu-khac-tran-thanh-nam-chu-tich-hoi-my-thuat-tphcm-trao-giai-giai-nhat-cho-hoa-si-bao-nguyen-doat-giai-nhat-voi-tac-pham-ngam-8116-3081.jpg&q=75)
-
-2026年青年美术俱乐部展览展出125名青年画家创作的136件绘画、雕塑及陶艺作品
-
-> 原文出處：[党中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会](https://cn.sggp.org.vn/党中央书记处常务书记陈锦秀出席广岘不屈的精神源流特别艺术晚会-post147344.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -149,6 +135,48 @@
 2027年福建二府会馆闽裔孤寡贫困老人补助金暨闽裔高龄乡亲敬老会启事
 
 > 原文出處：[胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事](https://cn.sggp.org.vn/胡志明市培德精舍第廿六届-2026年11月施棺善信芳名录-鸣谢启事-post147140.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 英勇救人之举及感人故事引发国际媒体广泛关注
+
+*2026-12-07*
+
+一名越南男子不顾危险冲入铁轨，将一名昏迷骑手拉离危险区域，在火车驶来前一秒成功救人。这一画面近日被多家国际通讯社和新闻媒体机构广泛报道，其义举被赞誉为英勇无畏、充满人道主义精神。在国际媒体上引发强烈反响的视频主人公，是岘港市三英乡美山村62岁的申仁先生。
+
+![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
+
+300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
+
+> 原文出處：[英勇救人之举及感人故事引发国际媒体广泛关注](https://cn.sggp.org.vn/英勇救人之举及感人故事引发国际媒体广泛关注-post147358.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 胡志明市全面刺激2027年春节购物需求
+
+*2026-12-07*
+
+胡志明市工商厅领导12月7日表示，2026年越南OCOP盛会（12月3日至6日在阮惠步行街举行）为年终及2027年春节购物旺季营造了势头。
+
+![政府副总理胡国勇参观平阳陶瓷产品。图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fpho-thu-tuong-ho-quoc-dung-tim-hieu-cac-san-pham-gom-su-binh-duong-2912-2400.jpg&q=75)
+
+2026年越南“一乡一品”盛会隆重开幕：弘扬本土特色 拓展国内外供应链
+
+> 原文出處：[胡志明市全面刺激2027年春节购物需求](https://cn.sggp.org.vn/胡志明市全面刺激2027年春节购物需求-post147356.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 载送工人客车与野象相撞后落入水沟
+
+*2026-12-07*
+
+12月7日凌晨约5时，一辆载送工人的48座客车在同奈市治安坊辖区ĐT.761路行驶时，突然与一群横穿马路的野象相撞。事故导致客车冲入路边水沟，一头大象受伤。
+
+![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
+
+300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
+
+> 原文出處：[载送工人客车与野象相撞后落入水沟](https://cn.sggp.org.vn/载送工人客车与野象相撞后落入水沟-post147355.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -172,9 +200,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 搜寻战争中越南失踪人员的努力不仅具有深远的人道主义意义，帮助各家庭找回牺牲亲人的信息和遗物，还有助于抚平战争留下的创伤、增进相互理解并推动越美合作关系发展。
 
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士](https://cn.sggp.org.vn/500个昼夜行动美国得克萨斯理工大学支持越南搜寻战争中失踪烈士-post147353.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -205,34 +233,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
 
 > 原文出處：[保护和发挥昆岛自然价值](https://cn.sggp.org.vn/保护和发挥昆岛自然价值-post147338.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 防范煤气泄漏引发的火灾、爆炸隐患
-
-*2026-12-07*
-
-胡志明市居民区接连发生火灾、爆炸事故，这要求及早主动识别和管控风险。各大城市需要在整合现有数据的基础上绘制火灾、爆炸隐患地图，以提高防范成效，保护人民的生命和财产安全。
-
-![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
-
-300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
-
-> 原文出處：[防范煤气泄漏引发的火灾、爆炸隐患](https://cn.sggp.org.vn/防范煤气泄漏引发的火灾爆炸隐患-post147345.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 马克思列宁主义科学和胡志明思想奥林匹克竞赛颁奖
-
-*2026-12-07*
-
-12月6日晚，胡志明市市委宣教处、市人委会党委、共青团胡志明市市委及胡志明市国立大学联合举办第13届2026年“跨世纪视野”马克思列宁主义科学及胡志明思想奥林匹克竞赛总结与颁奖活动。
-
-![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
-
-300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
-
-> 原文出處：[马克思列宁主义科学和胡志明思想奥林匹克竞赛颁奖](https://cn.sggp.org.vn/马克思列宁主义科学和胡志明思想奥林匹克竞赛颁奖-post147342.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -298,9 +298,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 2026年12月6日下午，抵达河内后，捷克共和国总理安德烈·巴比什漫步河内古街，品尝河粉和河内传统咖啡，体验首都的特色美食与风土人情。
 
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[捷克总理安德烈·巴比什漫步河内古街，品尝河内美食](https://cn.sggp.org.vn/捷克总理安德烈巴比什漫步河内古街品尝河内美食-post147334.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -348,17 +348,45 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-## 西贡河畔越南传统服饰秀上演
+## 防范煤气泄漏引发的火灾、爆炸隐患
 
-*2026-12-06*
+*2026-12-07*
 
-12月5日下午，在胡志明市安庆坊的西贡河畔公园，越南传统服饰（越服）走秀展演活动上演，吸引了包括形象大使、13家越服文化单位代表以及众多热爱传统服饰的年轻人在内的逾200人踊跃参与。
+胡志明市居民区接连发生火灾、爆炸事故，这要求及早主动识别和管控风险。各大城市需要在整合现有数据的基础上绘制火灾、爆炸隐患地图，以提高防范成效，保护人民的生命和财产安全。
 
-![国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75)
+![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
 
-贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
+300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
 
-> 原文出處：[西贡河畔越南传统服饰秀上演](https://cn.sggp.org.vn/西贡河畔越南传统服饰秀上演-post147313.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[防范煤气泄漏引发的火灾、爆炸隐患](https://cn.sggp.org.vn/防范煤气泄漏引发的火灾爆炸隐患-post147345.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 党中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会
+
+*2026-12-07*
+
+12月6日晚，越南电视台（VTV）与岘港市在奠海城国家级特别遗迹联合举办题为“广岘——不屈的精神源流”的政论性特别艺术晚会，弘扬广南—岘港军民历代爱国传统和不屈不挠的斗争精神。
+
+![2026年青年美术俱乐部展览展出125名青年画家创作的136件绘画、雕塑及陶艺作品](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_11_30%2Fh1-pgsts-nha-dieu-khac-tran-thanh-nam-chu-tich-hoi-my-thuat-tphcm-trao-giai-giai-nhat-cho-hoa-si-bao-nguyen-doat-giai-nhat-voi-tac-pham-ngam-8116-3081.jpg&q=75)
+
+2026年青年美术俱乐部展览展出125名青年画家创作的136件绘画、雕塑及陶艺作品
+
+> 原文出處：[党中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会](https://cn.sggp.org.vn/党中央书记处常务书记陈锦秀出席广岘不屈的精神源流特别艺术晚会-post147344.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 马克思列宁主义科学和胡志明思想奥林匹克竞赛颁奖
+
+*2026-12-07*
+
+12月6日晚，胡志明市市委宣教处、市人委会党委、共青团胡志明市市委及胡志明市国立大学联合举办第13届2026年“跨世纪视野”马克思列宁主义科学及胡志明思想奥林匹克竞赛总结与颁奖活动。
+
+![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
+
+300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
+
+> 原文出處：[马克思列宁主义科学和胡志明思想奥林匹克竞赛颁奖](https://cn.sggp.org.vn/马克思列宁主义科学和胡志明思想奥林匹克竞赛颁奖-post147342.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -404,48 +432,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-## 捷克总理巴比什：加强越捷经贸合作，推动两国关系迈向更高水平
-
-*2026-12-07*
-
-应越南政府总理黎明兴邀请，捷克共和国总理安德烈·巴比什将于12月6日至9日对越南进行正式访问。巴比什在接受越通社记者采访时表示，越南是捷克在亚洲最重要的市场之一，捷方希望进一步扩大两国在多个领域的合作。
-
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
-
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
-
-> 原文出處：[捷克总理巴比什：加强越捷经贸合作，推动两国关系迈向更高水平](https://cn.sggp.org.vn/捷克总理巴比什加强越捷经贸合作推动两国关系迈向更高水平-post147326.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南老街推动与中国云南之间的跨境经济和物流合作
-
-*2026-12-07*
-
-老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。
-
-![政府副总理胡国勇参观平阳陶瓷产品。图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fpho-thu-tuong-ho-quoc-dung-tim-hieu-cac-san-pham-gom-su-binh-duong-2912-2400.jpg&q=75)
-
-2026年越南“一乡一品”盛会隆重开幕：弘扬本土特色 拓展国内外供应链
-
-> 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://cn.sggp.org.vn/越南老街推动与中国云南之间的跨境经济和物流合作-post147324.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 捷克总理安德烈·巴比什参观河内古街
-
-*2026-12-06*
-
-在对越南进行正式访问期间，12月6日下午，捷克共和国总理安德烈·巴比什参观河内古街，走访首都中心区的著名景点，体验当地特色文化。
-
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
-
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
-
-> 原文出處：[捷克总理安德烈·巴比什参观河内古街](https://cn.sggp.org.vn/捷克总理安德烈巴比什参观河内古街-post147336.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 侦破非法跨境运输黄金团伙
 
 *2026-12-04*
@@ -471,6 +457,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
 
 > 原文出處：[安东坊公安成功破获盗窃案 将青釉瓷香炉归还义安会馆](https://cn.sggp.org.vn/安东坊公安成功破获盗窃案-将青釉瓷香炉归还义安会馆-post147207.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南老街推动与中国云南之间的跨境经济和物流合作
+
+*2026-12-07*
+
+老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。
+
+![政府副总理胡国勇参观平阳陶瓷产品。图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fpho-thu-tuong-ho-quoc-dung-tim-hieu-cac-san-pham-gom-su-binh-duong-2912-2400.jpg&q=75)
+
+2026年越南“一乡一品”盛会隆重开幕：弘扬本土特色 拓展国内外供应链
+
+> 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://cn.sggp.org.vn/越南老街推动与中国云南之间的跨境经济和物流合作-post147324.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -604,9 +604,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[纪念越南荣军烈士节：赓续民族“饮水思源、报恩答义”优良传统](https://cn.sggp.org.vn/纪念越南荣军烈士节赓续民族饮水思源报恩答义优良传统-post141258.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -710,6 +710,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+## 西贡河畔越南传统服饰秀上演
+
+*2026-12-06*
+
+12月5日下午，在胡志明市安庆坊的西贡河畔公园，越南传统服饰（越服）走秀展演活动上演，吸引了包括形象大使、13家越服文化单位代表以及众多热爱传统服饰的年轻人在内的逾200人踊跃参与。
+
+![国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75)
+
+贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
+
+> 原文出處：[西贡河畔越南传统服饰秀上演](https://cn.sggp.org.vn/西贡河畔越南传统服饰秀上演-post147313.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 胡志明市可妙坛二〇二六年十一月施棺善信鸣谢启事
 
 *2026-12-04*
@@ -770,6 +784,8 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 *2025-07-31*
 
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
 党中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会
 
 越南国会主席陈青敏将主持关于创新立法思维的论坛
@@ -783,8 +799,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 党中央总书记、国家主席苏林出席2026年中央公安党委会议
 
 越南党中央总书记、国家主席苏林与白俄罗斯总统会见记者
-
-党中央总书记、国家主席苏林主持仪式 欢迎白俄罗斯总统卢卡申科访越
 
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 
@@ -820,6 +834,8 @@ quangcaohoavan09@gmail.com;
 
 *2025-07-30*
 
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
 党中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会
 
 越南国会主席陈青敏将主持关于创新立法思维的论坛
@@ -833,8 +849,6 @@ quangcaohoavan09@gmail.com;
 党中央总书记、国家主席苏林出席2026年中央公安党委会议
 
 越南党中央总书记、国家主席苏林与白俄罗斯总统会见记者
-
-党中央总书记、国家主席苏林主持仪式 欢迎白俄罗斯总统卢卡申科访越
 
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 
@@ -870,6 +884,8 @@ quangcaohoavan09@gmail.com;
 
 *2025-07-29*
 
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
 党中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会
 
 越南国会主席陈青敏将主持关于创新立法思维的论坛
@@ -883,8 +899,6 @@ quangcaohoavan09@gmail.com;
 党中央总书记、国家主席苏林出席2026年中央公安党委会议
 
 越南党中央总书记、国家主席苏林与白俄罗斯总统会见记者
-
-党中央总书记、国家主席苏林主持仪式 欢迎白俄罗斯总统卢卡申科访越
 
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 

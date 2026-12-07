@@ -1,3 +1,21 @@
+## Think tank calls for solar power boost in NM
+
+Think tank calls for solar power boost in NM
+
+2026-12-07 HKT 16:01
+
+![The Our Hong Kong Foundation said solar farms could be developed in the Northern Metropolis. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880599_1_L_20261207153745.jpg&q=75)
+
+The Our Hong Kong Foundation said solar farms could be developed in the Northern Metropolis. Photo: RTHK
+
+The Our Hong Kong Foundation on Monday urged the government to push forward the development of solar power plants in the Northern Metropolis in a bid to boost renewable energy generated in the SAR. The think tank said local renewable energy currently only accounts for less than one percent of the city's fuel mix for electricity generation – far lower than the government’s target of 7.5 - 10 percent by 2035. "Developing local renewable energy actually is an indispensable strategy because it would help Hong Kong to strengthen our energy security," said Pascal Siu, the head of green and sustainability at the foundation. "The other point is to diversify electricity transmission risk. "At the same time, I think local [renewable energy] can also help hedge against fuel price volatility and also help meet an increasing need from data centres or corporates to have more like green energy and to fulfil their ESG goals." The think tank said the Northern Metropolis brings opportunities to the development of large-scale solar power plants. Around 500 hectares of land across the Northern Metropolis have the potential for developing solar farms, where more than 400 million kilowatt-hours of electricity could be generated per year, it said. The foundation called on the government to offer preferential policies to encourage land owners or private developers to build solar farms. Authorities are also urged to set up a cross-departmental task force on solar power development, streamlining approval procedures and providing technical guidelines.
+
+Edited by Edmond Fong
+
+> 原文出處：[Think tank calls for solar power boost in NM](https://news.rthk.hk/rthk/en/component/k2/1880599-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## China raises alert as snowfall, storms to hit north
 
 China raises alert as snowfall, storms to hit north
@@ -22,11 +40,11 @@ Over 30 injured as KMB buses collide in San Po Kong
 
 2026-12-07 HKT 15:27
 
-![Police say the crash occurred near Rhythm Garden in San Po Kong. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880589_1_L_20261207142948.jpg&q=75)
+![The crash near Rhythm Garden leaves dozens injured. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880589_2_L_20261207160858.jpg&q=75)
 
-Police say the crash occurred near Rhythm Garden in San Po Kong. File photo: RTHK
+The crash near Rhythm Garden leaves dozens injured. Photo: RTHK
 
-Two KMB buses collided in San Po Kong shortly after noon on Monday, police said, leaving more than 30 people injured. The crash involving buses Nos. 84M and 11C occurred near Rhythm Garden, a housing estate on Choi Hung Road. At least 33 people were initially reported to have been hurt, with ambulance crews treating them at the scene. The route 84M bus connects Chevalier Garden in Ma On Shan with Lok Fu, while route 11C operates between Sau Mau Ping and Chuk Yuen Estate. Online photos showed that the windscreen of the 11C bus was dented and cracked.
+Two KMB buses collided in San Po Kong shortly after noon on Monday, police said, leaving more than 30 people injured. The crash involving buses No. 84M and 11C occurred near Rhythm Garden, a housing estate on Choi Hung Road. At least 33 people were initially reported to have been hurt, with ambulance crews treating them at the scene. The route 84M bus connects Chevalier Garden in Ma On Shan with Lok Fu, while route 11C operates between Sau Mau Ping and Chuk Yuen Estate. Online photos showed that the windscreen of the 11C bus was dented and cracked.
 
 Edited by Edmond Fong
 
@@ -1729,19 +1747,3 @@ England's higher education sector is facing a £1.4 billion drop in expected inc
 Edited by Tony Sabine
 
 > 原文出處：[English campuses find themselves in overseas money pit](https://news.rthk.hk/rthk/en/component/k2/1880162-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## HK and regional markets mixed amid rates concern
-
-HK and regional markets mixed amid rates concern
-
-2026-12-03 HKT 11:05
-
-![The Hang Seng Index opened up 29 points, or 0.13 percent, at 22,692 in Hong Kong on Thursday. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880157_1_L_20261203103410.jpg&q=75)
-
-The Hang Seng Index opened up 29 points, or 0.13 percent, at 22,692 in Hong Kong on Thursday. File photo: RTHK
-
-Stocks made tentative gains at the start of Asian trading on Thursday although a six-day rally in equities looked to be losing some steam as expectations of higher US interest rates and Nvidia's drama in Washington, DC, weighed on investor confidence. In Hong Kong, the Hang Seng Index opened up 29 points, or 0.13 percent, at 22,692 before a fairly steep plunge to put the benchmark down 155 points at one stage in early trading. The tech index edged up five points, or 0.16 percent, to 3,546 while the China Enterprises Index fell four points, or 0.05 percent, to 7,601. Across the border, the Shanghai Composite Index opened down nine points, or 0.27 percent, at 3,657. The Shenzhen Component Index was down 52 points, or 0.47 percent, at 11,010 while the ChiNext Index fell 19 points, or 0.8 percent, to 2,464. In Tokyo, the Nikkei opened 200 points, or 0.33 percent, higher at 60,832 before clambering up 739 points at one stage before lunch. In Seoul, the Kospi inched up six points, or 0.12 percent, to 5,355 before working its way higher to be 119 points higher at one stage before noon. But S&P 500 e-mini futures were down 0.5 percent, with semiconductor shares weighing on returns. "As we enter December, several of the forces that amplified November's selloff are beginning to reverse," said Scott Rubner, head of equity and equity derivatives strategy at Citadel Securities in New York. "Yet systematic exposure remains depressed, volatility is still elevated, and much of the damage has yet to be repaired." Overnight, stocks on Wall Street were mixed as investors weighed the prospect of higher interest rates against decent private-sector jobs numbers for November from ADP Research, ahead of Friday's more closely watched jobs report from the Bureau of Labor Statistics. Nvidia shares slid percent in after-hours trading, extending losses after chief executive Jensen Huang returned to Capitol Hill on Wednesday after a nearly 12-hour grilling a day earlier. US lawmakers said the chipmaker's top lawyer, Tim Teter, was forthright in answering their questions in a closed-door hearing on Wednesday about how its coveted AI chips ended up in China. "Jensen Huang’s big day in Congress watered down bullish sentiment, with the headline risk alone enough to keep the so-called dip buyers on the sidelines for the time being," said Kyle Rodda, senior market analyst at Capital.com in Melbourne. "Even if Huang himself is safe, there could be policy implications for the business and the entire tech industry from what US lawmakers discover." In rates, traders are ramping up expectations that the US Federal Reserve will accelerate the pace of interest rate hikes. Citigroup said on Wednesday it expects the Fed to raise interest rates by 25 basis points at its review this month and then again in January. (Agencies)
-
-> 原文出處：[HK and regional markets mixed amid rates concern](https://news.rthk.hk/rthk/en/component/k2/1880157-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

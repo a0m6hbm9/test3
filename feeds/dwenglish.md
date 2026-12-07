@@ -1,3 +1,33 @@
+## Germany news: Verdict due in 'White Tiger' online abuse case
+
+*2026-12-07*
+
+A court is to hand down a verdict in the trial of a man accused of sadistic online crimes on an international scale. German automotive suppliers are struggling to compete with global rivals, a survey shows. DW has more.
+
+> 原文出處：[Germany news: Verdict due in 'White Tiger' online abuse case](https://www.dw.com/en/germany-news-verdict-due-in-white-tiger-online-abuse-case/live-80154485?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## India: Supreme Court allows Bilkis Bano to join convicts' appeals
+
+*2026-12-07*
+
+The top court allowed Bilkis Bano to be heard in the appeals of convicts granted bail, after she said she got no notice. Meanwhile the Congress has won most seats in Ladakh's first polls since the councils were expanded.
+
+> 原文出處：[India: Supreme Court allows Bilkis Bano to join convicts' appeals](https://www.dw.com/en/india-supreme-court-allows-bilkis-bano-to-join-convicts-appeals/live-80154444?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Thailand: PM Anutin faces no-confidence motion
+
+*2026-12-07*
+
+The opposition has accused PM Anutin Charnvirakul of abusing power and manipulating the 2024 Senate elections.
+
+> 原文出處：[Thailand: PM Anutin faces no-confidence motion](https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## US military kills 2 in Caribbean boat strike
 
 *2026-12-07*
@@ -165,36 +195,6 @@ Polls show incumbent Adama Barrow is on course for a third election victory, des
 A surfboard was also found by the search and rescue operation launched after the reported shark attack.
 
 > 原文出處：[Human remains found after shark attack on surfer in Australia](https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Iran says 5 tankers 'struck by explosions' in Strait of Hormuz
-
-*2026-12-05*
-
-Tehran has kept the strategic strait largely closed for around ten months since the US and Israel launched their war. While some tankers have gotten through, the number is massively reduced from before the war.
-
-> 原文出處：[Iran says 5 tankers 'struck by explosions' in Strait of Hormuz](https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Pakistan: 3 foreign nationals among 8 killed in mine attack
-
-*2026-12-05*
-
-Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.
-
-> 原文出處：[Pakistan: 3 foreign nationals among 8 killed in mine attack](https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## US military executes Fort Hood shooter by firing squad
-
-*2026-12-05*
-
-Nidal Hasan killed 13 people and injured over 30 more in a 2009 shooting. His execution, which he had repeatedly appealed, marked the first time the US military has carried out a death sentence in over 60 years.
-
-> 原文出處：[US military executes Fort Hood shooter by firing squad](https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
