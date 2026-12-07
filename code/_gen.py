@@ -16,8 +16,13 @@ import sqlite3
 import sys
 import sysconfig
 import threading
+import warnings as warnings_mod
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+
+# lxml 6.x 喺 free-threaded build 上 import 時會重新啟用 GIL 並發 RuntimeWarning；
+# 唔好強制 PYTHON_GIL，等日後 lxml 7.0（真正支援 GIL-disabled）自動受惠 free-threading
+warnings_mod.filterwarnings("ignore", message="The global interpreter lock.*")
 from email.utils import parsedate_to_datetime
 import hashlib
 
