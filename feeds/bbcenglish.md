@@ -38,16 +38,6 @@ A document released by the Premier League details how Man City were found guilty
 
 
 ---
-## Criticism grows of potential BBC funding proposal as licence fee decision looms
-
-*2026-12-06*
-
-Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.
-
-> 原文出處：[Criticism grows of potential BBC funding proposal as licence fee decision looms](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show
 
 *2026-12-07*
@@ -58,13 +48,13 @@ The BBC sits down on set with the stars of the new Harry Potter TV series.
 
 
 ---
-## Police probe part of Lucy Letby investigation
+## New 23-hour-a-day Wall Street trading kicks off in Asia
 
-*2026-12-06*
+*2026-12-07*
 
-The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
+It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.
 
-> 原文出處：[Police probe part of Lucy Letby investigation](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[New 23-hour-a-day Wall Street trading kicks off in Asia](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,16 +78,6 @@ The child's death is being treated as unexplained but not suspicious, says Surre
 
 
 ---
-## New 23-hour-a-day Wall Street trading kicks off in Asia
-
-*2026-12-07*
-
-It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.
-
-> 原文出處：[New 23-hour-a-day Wall Street trading kicks off in Asia](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Fighter jet downed near Hormuz was 'friendly fire' incident, US military says
 
 *2026-12-07*
@@ -108,6 +88,16 @@ The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was
 
 
 ---
+## Police probe part of Lucy Letby investigation
+
+*2026-12-06*
+
+The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
+
+> 原文出處：[Police probe part of Lucy Letby investigation](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Two men arrested after girl dies crossing Channel
 
 *2026-12-06*
@@ -115,6 +105,16 @@ The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was
 Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.
 
 > 原文出處：[Two men arrested after girl dies crossing Channel](https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Criticism grows of potential BBC funding proposal as licence fee decision looms
+
+*2026-12-06*
+
+Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.
+
+> 原文出處：[Criticism grows of potential BBC funding proposal as licence fee decision looms](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

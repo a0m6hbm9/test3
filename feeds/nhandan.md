@@ -366,22 +366,6 @@
 
 
 ---
-## 瓦努阿图共和国总理乔撒姆·纳帕特圆满结束对越南进行的正式访问
-
-*2026-12-04*
-
-12月4日晚，瓦努阿图共和国总理乔撒姆·纳帕特和夫人莱蒂斯·纳帕特圆满结束应越南政府总理黎明兴邀请于11月29日至12月4日对越南进行的正式访问。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToSkKy9bTTYS_43GKMUZ8ckJ_qCQ0WvAxDacU64z4HPug%2Fdsc.jpg.webp&q=75)
-
-2026年12月07日星期一 05:54
-
-在对越南进行正式访问期间，12月6日下午，捷克共和国总理安德烈·巴比什参观河内古街，走访首都中心区的著名景点，体验当地特色文化。
-
-> 原文出處：[瓦努阿图共和国总理乔撒姆·纳帕特圆满结束对越南进行的正式访问](https://cn.nhandan.vn/article-post163811.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
 ## 保护和发挥昆岛自然价值
 
 *2026-12-06*
@@ -458,11 +442,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqC5zByvsps7lE_o7kOhjKpuNssbd_GVJv9bIvMsb02U5VOuP9hYbSH0o4bC78B1mnhv2nmimv8ooXIobQt8klDSyzpu4U_1SGrIe6odjy_3nInDonFZUFkaWZ_J1VM48fwn4SI-4PaSTj-p5hNLuuT%2Fttxvn-viet-nam-hoan-thanh-xuat-sac-vai-tro-chu-tich-hoi-dong-ke-hoach-colombo-nam.jpg.webp&q=75)
 
-2026年12月03日星期四 15:20
+2026年12月06日星期日 19:21
 
-越南与匈牙利加强企业对接，拓展经贸投资合作
+乌拉圭媒体重点报道越乌关系提升为全面伙伴关系的重要里程碑
 
-近日，越南驻匈牙利大使馆与匈牙利豪伊杜-比豪尔州工商会、匈牙利-越南企业理事会在德布勒森市联合举办越南-匈牙利贸易与投资促进研讨会。
+乌拉圭媒体大篇幅报道越南国家副主席武氏映春对乌拉圭进行的正式访问，强调此访在推动两国友好合作方面取得的重要成果，尤其是双边关系提升为全面伙伴关系这一重要事件。
 
 > 原文出處：[越南出色完成2026年科伦坡计划理事会轮值主席国职责](https://cn.nhandan.vn/article-post163809.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -644,11 +628,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年12月06日星期日 17:09
+2026年11月19日星期四 09:09
 
-社论：推动越捷战略伙伴关系不断迈上新台阶
+社论：越南与阿塞拜疆战略伙伴关系的重要里程碑
 
-应越南政府总理黎明兴邀请，捷克共和国总理安德烈·巴比什于2026年12月6日至9日对越南进行正式访问。此访有助于增进政治互信，推动合作框架得到有效落实，促进两国关系不断深化并取得务实成果。
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人的邀请，阿塞拜疆共和国总统伊利哈姆·阿利耶夫及夫人于11月19日至21日对越南进行正式访问。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -688,15 +672,11 @@
 
 *2026-11-17*
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH06o48YBrptvJdgyX5GzpfuHPbjSd4WyWrkXxK7GA3Yw%2Fvideoframe-1201.png.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -794,11 +774,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFdCJ1MnY_qA432fRTQYaQy%2Fa1.jpg.webp&q=70)
 
-2026年12月03日星期四 15:22
+2026年12月06日星期日 19:22
 
-第四届奥越科技论坛在维也纳举行 聚焦新兴纳米量子技术生态系统
+越南国家主席向冲入铁轨救人的男子授予勇敢勋章
 
-越南驻奥地利大使馆与越南科学技术翰林院、FPT公司、奥地利联邦经济商会、维也纳工业大学和奥地利技术研究院在首都维也纳联合举办题为“新兴纳米量子技术生态系统：对奥地利和越南的科学与经济影响”的第四届奥越科技论坛。
+12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
 
 > 原文出處：[宣光省全力完成政策性信贷计划](https://cn.nhandan.vn/article-post163871.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -812,11 +792,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6372dCO-5DHrF8y9tqEmr80NtpE5fkkkTV0QdBVCLTCg%2Fthanh-tuyen.png.webp&q=75)
 
-2026年12月03日星期四 15:22
+2026年12月06日星期日 19:22
 
-第四届奥越科技论坛在维也纳举行 聚焦新兴纳米量子技术生态系统
+越南国家主席向冲入铁轨救人的男子授予勇敢勋章
 
-越南驻奥地利大使馆与越南科学技术翰林院、FPT公司、奥地利联邦经济商会、维也纳工业大学和奥地利技术研究院在首都维也纳联合举办题为“新兴纳米量子技术生态系统：对奥地利和越南的科学与经济影响”的第四届奥越科技论坛。
+12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
 
 > 原文出處：[确保2026年宣城文化节安全](https://cn.nhandan.vn/article-post163867.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -910,15 +890,13 @@
 
 *2026-11-28*
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w%2Fu17.png.webp&q=75)
 
-2026年10月18日星期日 20:48
+2026年11月28日星期六 18:35
 
-1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
+2026年U17男足世界杯：越南U17男足队赛后回国【组图】
 
-10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -932,11 +910,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4tCy2P7SuI-Tg2Q3Bme6BWK9M0oJ1ilanQRcn4L1OPpA%2F2026-11-27-anh.png.webp&q=75)
 
-2026年10月18日星期日 20:48
+2026年11月28日星期六 18:35
 
-1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
+2026年U17男足世界杯：越南U17男足队赛后回国【组图】
 
-10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
 
 > 原文出處：[2026年VnExpress河内午夜马拉松赛吸引1.2万名跑者参赛](https://cn.nhandan.vn/article-post163468.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1020,9 +998,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年12月02日星期三 23:34
+2026年06月04日星期四 20:14
 
-应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
+越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
+
+值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1052,9 +1032,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqW7qxnBB3dpMO5Mrn0BmCvagAx4Hwl2eFU3gaqYfcCciBgKl8RaQ3F0fBYquRWzhheX4ksIpd5msWgn8BJu8R90dMimEn_qYGTx9VZsLvWbJdWqTktBlXM_aTDIScNhkfsXtZO9ogFxJwPIZFiWr_X%2Fpotal-80-nam-hien-phap-viet-nam-thuong-ton-hien-phap-phap-luat-trong-ky-nguyen-moi-stand.jpg.webp&q=75)
 
-2026年12月02日星期三 23:34
+2026年06月04日星期四 20:14
 
-应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
+越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
+
+值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
 
 > 原文出處：[越共中央总书记、国际主席苏林：尊崇宪法和法律——推动国家发展的建设性动力](https://cn.nhandan.vn/article-post162459.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1110,11 +1092,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTprXPGEGVVqQE2GjCP42YgjnJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75)
 
-2026年12月07日星期一 09:06
+2026年11月26日星期四 10:15
 
 越南外汇和黄金市场的相关信息【图表新闻】
 
-2026年12月7日上午，越南国家银行所公布的越盾对美元的中心汇率为25695。
+2026年11月26日上午，越南国家银行所公布的越盾对美元的中心汇率为25676。
 
 > 原文出處：[12月4日越南证券市场数据一览 【图表新闻】](https://cn.nhandan.vn/article-post163777.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1128,11 +1110,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0-Xf3PQa3wvSspn3RknvYq%2F01.jpg.webp&q=75)
 
-2026年12月03日星期四 15:22
+2026年12月06日星期日 19:22
 
-第四届奥越科技论坛在维也纳举行 聚焦新兴纳米量子技术生态系统
+越南国家主席向冲入铁轨救人的男子授予勇敢勋章
 
-越南驻奥地利大使馆与越南科学技术翰林院、FPT公司、奥地利联邦经济商会、维也纳工业大学和奥地利技术研究院在首都维也纳联合举办题为“新兴纳米量子技术生态系统：对奥地利和越南的科学与经济影响”的第四届奥越科技论坛。
+12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
 
 > 原文出處：[宣光省加强保障游客交通安全](https://cn.nhandan.vn/article-post163843.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
