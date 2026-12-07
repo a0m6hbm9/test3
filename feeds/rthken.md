@@ -1,6 +1,24 @@
-## Ex-CUHK dean set to take over Baptist University reins
+## HK stocks rise as policy support lifts property sector
 
-Ex-CUHK dean set to take over Baptist University reins
+HK stocks rise as policy support lifts property sector
+
+2026-12-07 HKT 17:28
+
+![The benchmark Hang Seng Index ended 79 points, or 0.4 percent, higher at 22,351. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880607_1_L_20261207162917.jpg&q=75)
+
+The benchmark Hang Seng Index ended 79 points, or 0.4 percent, higher at 22,351. Photo: Reuters
+
+Mainland real estate stocks jumped on Monday after the country's top leaders pledged to arrest the deepening property slowdown that for years has dragged on the economy, the stock market and consumer confidence. In Hong Kong, the benchmark Hang Seng Index ended 79 points, or 0.4 percent, higher at 22,351 on turnover of HK$197.31 billion. The tech index rose 33 points, or one percent, to 3,502 while the China enterprises index was 36 points, or 0.5 percent, up at 7,495. The Politburo pledge on the property sector followed last month's cabinet order for state-backed investors to play a bigger role in the market, and reassured investors that authorities are stepping in to steady Chinese equities following a months-long selloff. Property shares sharply outperformed the market, with an index tracking the sector closing up 4.4 percent in its sharpest one-day gain for a month. A Hong Kong index tracking mainland developers rose 1.75 percent and shares of some of the more beaten-down mainland-listed developers surged. Taken together with the cabinet move, the Politburo statement was yet another high-level signal of support, said Laura Wang, chief China equity strategist at Morgan Stanley. "We should be confident about the commitment of the regulators and policymakers to developing a more sustainable, healthy, developing equity market, with a long-term potentially upward trend," she said. The Shanghai Composite Index pared earlier losses to end 18 points, or 0.5 percent, down at 3,600 on turnover of 733.22 billion yuan. The Shenzhen Component Index dropped 101 points, or 0.95 percent, to 10,599 on turnover of 841.09 billion yuan while the ChiNext Index declined 53 points, or 2.25 percent, to 2,301 on turnover of 382 billion yuan. The Politburo said China would adopt a "more proactive and effective" fiscal policy and an "appropriately loose" monetary policy as policymakers prioritise stabilising employment and stimulating domestic demand, according to a state media readout. "The guidance on the property and capital markets was notably more supportive, signalling a clear intent to stabilise market expectations through targeted policy measures," said Xing Zhaopeng, senior China strategist at ANZ. But Xing said changes in the wording from previous Politburo meetings pointed to "a somewhat more cautious policy stance, suggesting aggregate easing measures may remain restrained and reducing the likelihood of a near-term interest rate cut". That seemed to limit market gains, and tech shares remained a drag on the market amid simmering concerns over the AI boom. By the close, the startup board ChiNext Composite index fell 2.3 percent and Shanghai's tech-focused Star50 index dropped 2.4 percent. "We need to wait for more messages" from the Central Economic Work Conference when it meets later this month, said Zhang Zhiwei, chief economist at Pinpoint Asset Management. The conference typically comes in the days after the Politburo meeting and sets the tone for economic policy ahead of the National People's Congress in March, when major growth targets are usually unveiled. In Tokyo, the Nikkei reversed early gains to close 321 points, or 0.54 percent, lower at 59,623, extending Friday's 2.7 percent slide, although shares in Kioxia surged 4.07 percent after the chipmaker said it would buy back up to 2.2 trillion yen in stock and that it had registered to list in the US. The broader Topix slipped 23 points, or 0.6 percent, to 3,892. In Seoul, the Kospi edged down 17 points, or 0.34 percent, to 5,223 as Samsung Electronics fell 1.75 percent while chipmaking peer SK Hynix lost 1.52 percent. (Agencies)
+
+Edited by Edmond Fong
+
+> 原文出處：[HK stocks rise as policy support lifts property sector](https://news.rthk.hk/rthk/en/component/k2/1880607-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Ex-CUHK dean takes over Baptist University reins
+
+Ex-CUHK dean takes over Baptist University reins
 
 2026-12-07 HKT 17:11
 
@@ -8,11 +26,13 @@ Ex-CUHK dean set to take over Baptist University reins
 
 Francis Chan is said to have told Baptist University stakeholders he hopes to bring together the smartest and most capable talents. Photo courtesy of CUHK website
 
-A former dean of medicine has been recommended as the sole candidate to lead Hong Kong Baptist University from next year. Francis Chan, former dean of the Chinese University of Hong Kong’s faculty of medicine, emerged as the final candidate after the Kowloon Tong institution conducted a global search for its next head. He's set to succeed current president Alexander Wai, who became the university’s sixth president and vice-chancellor in February 2021 and would be finishing his term on July 31. On Monday morning, Chan met with various stakeholders, including alumni and council members, at the Kowloon Tong campus. After the meeting, Chow Sak-ying, a member of the Hong Kong Baptist University Foundation, described Chan as humble and said his medical background could support the institution’s future development. She quoted Chan as saying he "is not the smartest or most capable person" but hopes to bring together the smartest and most capable talents around him, and that the work requires teamwork and cannot be handled by one person alone.
+A former dean of medicine has been named the new head of Hong Kong Baptist University. Francis Chan, former dean of the Chinese University of Hong Kong’s faculty of medicine, had emerged as the final candidate after the Kowloon Tong institution conducted a global search for its next head. His appointment was approved by the university’s council following a unanimous recommendation by its search committee. Chan will succeed current president Alexander Wai, who became the university’s sixth president and vice-chancellor in February 2021 and would be finishing his term on July 31. Baptist University said in a statement: “Beyond his exceptional academic and research achievements, Professor Chan brings a stellar record of institutional leadership. "He served a highly successful decade-long tenure as Dean of the Faculty of Medicine at CUHK, during which he spearheaded numerous strategic initiatives that significantly elevated the Faculty’s global standing and research capabilities. "In recent years, he has remained committed to translating gut microbiome research into real-world applications through collaboration with industry partners. His contributions support Hong Kong’s development as an international innovation and technology hub." Kennedy Wong, chairman of the university’s Council, called Chan a “visionary leader” capable of institutional advancement. "His remarkable achievements at CUHK, strategic foresight, extensive networks and collaborative leadership style, coupled with his dedication to blending science with the humanities, make him the ideal person to steer the University into its next phase of development," Wong said in a statement. "We are thrilled to welcome a leader of his calibre to the HKBU family.” Before his appointment was announced on Monday morning, Chan met with various stakeholders, including alumni and council members, at the Kowloon Tong campus. After the meeting, Chow Sak-ying, a member of the Hong Kong Baptist University Foundation, described Chan as humble and said his medical background could support the institution’s future development. She quoted Chan as saying he "is not the smartest or most capable person" but hopes to bring together the smartest and most capable talents around him, and that the work requires teamwork and cannot be handled by one person alone. ____________________________
+
+Last updated: 2026-12-07 HKT 17:44
 
 Edited by Edmond Fong
 
-> 原文出處：[Ex-CUHK dean set to take over Baptist University reins](https://news.rthk.hk/rthk/en/component/k2/1880602-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Ex-CUHK dean takes over Baptist University reins](https://news.rthk.hk/rthk/en/component/k2/1880602-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -1731,17 +1751,3 @@ Indonesia will start construction of three new "smart" cities in collaboration w
 Edited by Tony Sabine
 
 > 原文出處：[Jakarta to start building 'smart' cities like Shenzhen](https://news.rthk.hk/rthk/en/component/k2/1880173-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## HK to attract promising sectors with incentives: CE
-
-HK to attract promising sectors with incentives: CE
-
-2026-12-03 HKT 11:21
-
-Chief Executive John Lee on Thursday said Hong Kong would offer preferential policy packages to attract high potential industries with financial incentives. Speaking at an international business summit hosted by the Hong Kong General Chamber of Commerce, Lee said the government is focused on attracting businesses and investments. "That includes expediting the development of the Northern Metropolis, providing some 900 hectares of spade-ready sites over the next five years," he said. "It will take on the mission of becoming home to university towns and I&T and industry development, becoming the ideal space for living, working, and also travelling." Lee said the government was putting together preferential policy packages that offer financial incentives to draw industries with high potential to the SAR, particularly the Northern Metropolis. He added that the number of enterprises in Hong Kong with mainland or overseas parent companies rose to more than 11,000 last year, breaking previous records. Lee expressed confidence that the city's status as an investment destination and hub for business expansion would continue to grow. Lee also said the task force on supporting mainland enterprises in going global had helped more than 360 companies set up or expand their business in Hong Kong and was preparing them for further expansion to global markets. "In today's supercharged and geopolitically fraught global economy, Hong Kong's role as a two-way gateway connecting the Chinese mainland and the world has never been more vital," he noted. Lee stressed that regional cooperation is the city's policy priority, and the SAR is expanding the circle of business partners. The government was also encouraging local businesses to embrace the digital economy and was promoting the adoption of artificial intelligence across sectors, he added.
-
-Edited by Tony Sabine
-
-> 原文出處：[HK to attract promising sectors with incentives: CE](https://news.rthk.hk/rthk/en/component/k2/1880164-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

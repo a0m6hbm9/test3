@@ -8,7 +8,7 @@
 
 Published 7 December 2026 3:53 pm
 
-Updated 1 hr ago, 7:16 pm
+Updated 2 hrs ago, 7:16 pm
 
 Woolworths 上周四 (12 月 3 日) 晚上偵測到系統出現異常活動，翌日確認顧客資料遭洩露。行政總裁巴德韋爾 (Amanda Bardwell) 已去信顧客致歉。
 

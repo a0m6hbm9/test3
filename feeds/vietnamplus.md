@@ -1,3 +1,19 @@
+## 越南国会主席陈青敏与新加坡国会议长谢健平举行会谈
+
+*2026-12-07*
+
+越南国会主席陈青敏与新加坡国会议长谢健平在7日上午举行的会谈上一致同意继续密切配合，推动务实落实2025-2030年越新全面战略伙伴关系行动计划；有效挖掘双方在数字化转型、人工智能、创新、清洁能源、经济互联互通、国际金融中心建设以及高素质人力资源培训等领域的合作潜力。
+
+![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+
+凝聚全球越南智慧：健全机制推动科技合作走深走实
+
+对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+
+> 原文出處：[越南国会主席陈青敏与新加坡国会议长谢健平举行会谈](https://zh.vietnamplus.vn/article-post272191.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## APEC 2027：越南提出三大重点优先事项
 
 *2026-12-07*
@@ -30,11 +46,11 @@
 
 
 ---
-## 拓展越南与塔吉克斯坦之间的发展潜力
+## 推动越南与捷克经济合作向纵深、务实、高效方向发展
 
 *2026-12-07*
 
-应越共中央总书记、国家主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙将于2026年12月8日至10日对越南进行正式访问。这是埃莫马利·拉赫蒙总统自1999年首次访越以来第二次对越南进行正式访问。此访为进一步巩固和加强两国传统友好关系注入新动力。
+值此捷克共和国总理安德烈·巴比什（Andrej Babiš）访问越南之际，12月7日下午，越南政府总理黎明兴与巴比什总理在河内共同出席了越南—捷克共和国企业论坛。
 
 ![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
 
@@ -42,39 +58,7 @@
 
 对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
 
-> 原文出處：[拓展越南与塔吉克斯坦之间的发展潜力](https://zh.vietnamplus.vn/article-post272167.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越共中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
-
-*2026-12-07*
-
-越共中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
-
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
-
-凝聚全球越南智慧：健全机制推动科技合作走深走实
-
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
-
-> 原文出處：[越共中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动](https://zh.vietnamplus.vn/article-post272203.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会
-
-*2026-12-06*
-
-值此越南全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行。越共中央总书记、国家主席、中央军委书记苏林出席活动。
-
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
-
-凝聚全球越南智慧：健全机制推动科技合作走深走实
-
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
-
-> 原文出處：[越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会](https://zh.vietnamplus.vn/article-post272150.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[推动越南与捷克经济合作向纵深、务实、高效方向发展](https://zh.vietnamplus.vn/article-post272210.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -94,11 +78,11 @@
 
 
 ---
-## 越南国会主席陈青敏与新加坡国会议长谢健平举行会谈
+## 越南与捷克力争早日将双边贸易额提升至50亿美元
 
 *2026-12-07*
 
-越南国会主席陈青敏与新加坡国会议长谢健平在7日上午举行的会谈上一致同意继续密切配合，推动务实落实2025-2030年越新全面战略伙伴关系行动计划；有效挖掘双方在数字化转型、人工智能、创新、清洁能源、经济互联互通、国际金融中心建设以及高素质人力资源培训等领域的合作潜力。
+12月7日上午，越南政府总理黎明兴与捷克共和国总理安德烈·巴比什（Andrej Babiš）举行会谈取得圆满成功后共同会见了记者，通报会谈成果。
 
 ![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
 
@@ -106,7 +90,37 @@
 
 对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
 
-> 原文出處：[越南国会主席陈青敏与新加坡国会议长谢健平举行会谈](https://zh.vietnamplus.vn/article-post272191.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南与捷克力争早日将双边贸易额提升至50亿美元](https://zh.vietnamplus.vn/article-post272185.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
+
+*2026-12-07*
+
+越共中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
+
+![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+
+凝聚全球越南智慧：健全机制推动科技合作走深走实
+
+对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+
+> 原文出處：[越共中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动](https://zh.vietnamplus.vn/article-post272203.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## APEC 2027：越南提出三大重点优先事项
+
+*2026-12-07*
+
+越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
+
+![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
+
+锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
+
+> 原文出處：[APEC 2027：越南提出三大重点优先事项](https://zh.vietnamplus.vn/article-post272208.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -167,22 +181,6 @@
 锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
 
 > 原文出處：[健美运动员范文脉第八次夺得世界冠军](https://zh.vietnamplus.vn/article-post272202.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席夫人与新加坡国会主席夫人参访镇国寺
-
-*2026-12-07*
-
-12月7日上午，在新加坡国会议长谢健平对越南进行正式访问期间，越南国会主席陈青敏夫人阮氏清娥与新加坡国会议长夫人Jean Yap Hong Meng一同参访了位于河内西湖畔的古刹——镇国寺。
-
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
-
-凝聚全球越南智慧：健全机制推动科技合作走深走实
-
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
-
-> 原文出處：[越南国会主席夫人与新加坡国会主席夫人参访镇国寺](https://zh.vietnamplus.vn/article-post272197.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -247,6 +245,22 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席夫人与新加坡国会主席夫人参访镇国寺
+
+*2026-12-07*
+
+12月7日上午，在新加坡国会议长谢健平对越南进行正式访问期间，越南国会主席陈青敏夫人阮氏清娥与新加坡国会议长夫人Jean Yap Hong Meng一同参访了位于河内西湖畔的古刹——镇国寺。
+
+![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+
+凝聚全球越南智慧：健全机制推动科技合作走深走实
+
+对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+
+> 原文出處：[越南国会主席夫人与新加坡国会主席夫人参访镇国寺](https://zh.vietnamplus.vn/article-post272197.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -357,22 +371,6 @@
 从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
 
 > 原文出處：[英勇救人之举及感人故事引发国际媒体广泛关注](https://zh.vietnamplus.vn/article-post272188.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 全球海外越南人第五次会议：推动海外越南知识分子与国内科研需求有效对接
-
-*2026-12-07*
-
-全球海外越南人第五次会议将于2026年12月8日至10日举行，主题为“海外越南人社群为提升国家综合实力作出贡献”。
-
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
-
-凝聚全球越南智慧：健全机制推动科技合作走深走实
-
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
-
-> 原文出處：[全球海外越南人第五次会议：推动海外越南知识分子与国内科研需求有效对接](https://zh.vietnamplus.vn/article-post272179.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -847,6 +845,22 @@
 据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。
 
 > 原文出處：[2026年越南文化日：加拿大多元文化生活中的越南面包](https://zh.vietnamplus.vn/article-post272143.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会
+
+*2026-12-06*
+
+值此越南全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行。越共中央总书记、国家主席、中央军委书记苏林出席活动。
+
+![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+
+凝聚全球越南智慧：健全机制推动科技合作走深走实
+
+对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+
+> 原文出處：[越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会](https://zh.vietnamplus.vn/article-post272150.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

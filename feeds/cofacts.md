@@ -1,3 +1,157 @@
+## 親愛的用戶您好：益普索IPSOS市調公司邀請您填寫電信品牌調查問卷，有機會抽100元超商禮券！限時參加，詳情見問卷說明： https://twsurvey.ip…
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+親愛的用戶您好：益普索IPSOS市調公司邀請您填寫電信品牌調查問卷，有機會抽100元超商禮券！限時參加，詳情見問卷說明： https://twsurvey.ipsosinteractive.com/?F10081030YS
+
+> 原文出處：[親愛的用戶您好：益普索IPSOS市調公司邀請您填寫電信品牌調查問卷，有機會抽100元超商禮券！限時參加，詳情見問卷說明： https://twsurvey.ip…](https://cofacts.tw/article/22zafx6z69pvu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 聊天室資訊
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+聊天室資訊
+
+提供使用資料
+
+允許LINE取得位置資訊
+
+即使關閉此設定,您仍可使用其他須存取您裝置所在位置以提
+
+供功能的服務。
+
+瞭解更多
+
+LINE通知型訊息
+
+LINE Beacon
+
+LINE Beacon接收記錄
+
+LINE官方帳號AI功能的資訊使用
+
+> 原文出處：[聊天室資訊](https://cofacts.tw/article/qznaT6IBEY7yIwhp82V9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 相簿
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+相簿
+
+Premium項目
+
+LINE Premium會員可上傳影片及原始畫質的照片。
+
+隱藏的相簿
+
+可使用 >
+
+>
+
+同意提供相簿項目資訊
+
+開啟此選項即同意我們取得部分LINE相簿相關資訊,以用於排
+
+序照片和確認詳細資訊等用途。
+
+瞭解更多
+
+清除所有相簿快取
+
+無法上傳或讀取相簿和項目時,請嘗試清除所有相簿的快取資
+
+料。
+
+> 原文出處：[相簿](https://cofacts.tw/article/qDnaT6IBEY7yIwhp82V7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## yaoo09153小時
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+yaoo09153小時
+
++
+
+注意 注意!LINE 最新使用協議
+
+還沒關掉的朋友們快去檢查!!!
+
+請花10秒鐘,立即更新設定:
+
+1. LINE 設定 相簿 關閉「同意提供
+
+相簿項目資訊」。
+
+甲 2. LINE 設定隱私設定 提供使用資
+
+料 關閉「聊天室資訊」。
+
+目前預設為開啟(超可惡)
+
+若沒有手動關閉,代表你同意提供授
+
+權使用。
+
+上傳的照片、影片,連拍攝時間、地
+
+點都可能被蒐集。
+
+資料可能分享至 LINE 子公司、關係
+
+企業及外包廠商。
+
+相簿有身分證、護照、個人文件等
+
+敏感資料,請特別留意。
+
+> 原文出處：[yaoo09153小時](https://cofacts.tw/article/qjnaT6IBEY7yIwhp82V8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 密碼鎖定
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+密碼鎖定
+
+隱私設定
+
+允許利用 ID 加入好友
+
+其他用戶可透過ID搜尋將您加入好友。
+
+阻擋訊息
+
+可拒絕來自非好友用戶的訊息。若關閉此設定,您將會收到來
+
+自非好友用戶的邀請訊息,且訊息將會顯示於「來自非好友用
+
+戶的邀請」列表。
+
+更新行動條碼
+
+外部應用程式存取
+
+將您加入好友的用戶若允許外部應用程式存取其好友名單資料
+
+時,您在此處的設定可允許或拒絕該外部應用程式存取您的個
+
+人檔案。
+
+提供使用資料
+
+廣告相關設定
+
+> 原文出處：[密碼鎖定](https://cofacts.tw/article/qTnaT6IBEY7yIwhp82V8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 中國假信實變台灣新聞新加坡媒體調查中天186部影片不實或誤導
 
 *2026-12-07｜Cofacts 真的假的（社群查核資料）*
@@ -2205,55 +2359,3 @@ https://www.threads.com/share/BAXzkMszpX
 難怪台灣不抽菸的女性也得肺癌
 
 > 原文出處：[難怪台灣不抽菸的女性也得肺癌](https://cofacts.tw/article/2bn135dxzb1zk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 您的初審結果已經出來，初審通過了。
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-您的初審結果已經出來，初審通過了。
-
-> 原文出處：[您的初審結果已經出來，初審通過了。](https://cofacts.tw/article/28i4g636e4pm9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## @All ↓如果有用Line視訊，對方叫你要用「派對模式」的話請不要使用。
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-@All ↓如果有用Line視訊，對方叫你要用「派對模式」的話請不要使用。
-
-https://www.facebook.com/share/r/1mbDN7Ynni/?mibextid=wwXIfr
-
-> 原文出處：[@All ↓如果有用Line視訊，對方叫你要用「派對模式」的話請不要使用。](https://cofacts.tw/article/3pyyddp13qzxr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/1J2i5awDf5/
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1J2i5awDf5/
-
-> 原文出處：[https://www.facebook.com/share/r/1J2i5awDf5/](https://cofacts.tw/article/31ati8iaq5l7g)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1DvBBRFiNN/?mibextid=wwXIfr
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1DvBBRFiNN/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/v/1DvBBRFiNN/?mibextid=wwXIfr](https://cofacts.tw/article/ew7o1is0sbek)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 730
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-730
-
-> 原文出處：[730](https://cofacts.tw/article/CTmPSaIBEY7yIwhptFsq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

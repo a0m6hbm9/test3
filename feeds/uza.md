@@ -108,6 +108,20 @@
 
 
 ---
+## 美国一架F-16战斗机在霍尔木兹海峡附近被美国另一架飞机击落
+
+*2026-12-07*
+
+根据美国中央司令部（CENTCOM）的初步消息，12月4日，美国空军一架F-16战斗机因飞行员被另一架美国航空器误瞄，被迫弹射逃生。
+
+![美国在霍尔木兹海峡附近击沉了16艘伊朗扫雷艇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F03%2F12%2F11%2F10%2Fda0gD7dhXohIfYjeYB5Y6voOSRKnQKjr_low.jpg&q=75)
+
+美国在霍尔木兹海峡附近击沉了16艘伊朗扫雷艇
+
+> 原文出處：[美国一架F-16战斗机在霍尔木兹海峡附近被美国另一架飞机击落](https://uza.uz/cn/posts/f-16_953529)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
+
+
+---
 ## 相扑选手在“独联体杯”上获奖，跳水项目中塔什干队获得乌兹别克斯坦杯冠军
 
 *2026-12-07*
@@ -279,18 +293,6 @@
 ![巴黎领导人将这场严重的热浪归咎于美国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F01%2F10%2F08%2FEFyWinQqMrixr39OPU7ppT3PYmwQlH7i_low.webp&q=75)
 
 > 原文出處：[2026年成为法国有观测记录以来最热的一年](https://uza.uz/cn/posts/2026_950868)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
-
-
----
-## 英国呼吁企业转向新的网络防护系统
-
-*2026-12-04*
-
-英国政府呼吁企业转向新的数据保护系统，使未来超强计算机也难以破解。
-
-![英国情报部门警告存在严重冲突的风险](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2024%2F02%2F09%2F06%2F38%2FuPJlB0Lz3zHnaTrjiOs1lLUHkFg88IzK_low.jpg&q=75)
-
-> 原文出處：[英国呼吁企业转向新的网络防护系统](https://uza.uz/cn/posts/post_950969)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
 
 ---

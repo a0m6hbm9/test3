@@ -1,3 +1,41 @@
+## 汽车快速公路燃起熊熊大火 整辆车被火舌吞噬
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zFLpFSC_--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fkje_car_fire.jpg%3Fitok%3DgydBcPfG&q=75)
+
+一辆汽车昨晚（6日）在克兰芝快速公路（KJE）燃起熊熊大火，整辆车子完全被火舌吞噬。（图：TikTok／@blackwinter_6）
+
+一辆汽车昨晚（6日）在克兰芝快速公路（KJE）燃起熊熊大火，整辆车子被火舌吞噬。
+
+民防部队答复《8视界新闻网》询问时表示，当局昨晚9点55分左右接获通报，指克兰芝快速公路往泛岛快速公路方向、靠近信佳高架桥（Senja Flyover）一带发生火患。
+
+火患涉及汽车的引擎室，消防员使用一支水枪将火扑灭。
+
+Car engulfed in flames on expressway
+
+A car was engulfed in a fierce fire on the Kranji Expressway (KJE) last night (Sep 6).
+
+Responding to queries from 8World News, the SCDF said it was alerted at about 9.55pm to a fire along the Kranji Expressway towards the Pan-Island Expressway, near Senja Flyover.
+
+The fire involved the car's engine compartment, and firefighters put it out with a water jet.
+
+一辆汽车昨晚（6日）在克兰芝快速公路（KJE）燃起熊熊大火，整辆车子完全被火舌吞噬。
+
+网上流传多段现场视频，只见汽车被大火吞没，已完全看不出原本的样子，一些视频中还可以看到车子疑似被盖上灭火毯。
+
+现场也可看到好几辆警方特别行动指挥处的战术防暴车和多名警员驻守，引导车辆绕过起火汽车。
+
+民防部队答复《8视界新闻网》询问时表示，当局昨晚9点55分左右接获通报，指克兰芝快速公路往泛岛快速公路（PIE）方向、靠近信佳高架桥（Senja Flyover）一带发生火患。
+
+火患涉及一辆汽车的引擎室，消防员使用一支水枪将火扑灭。
+
+民防部队表示，事故未传出有人受伤，起火原因仍在调查中。
+
+> 原文出處：[汽车快速公路燃起熊熊大火 整辆车被火舌吞噬](https://www.8world.com/singapore/kje-car-fire-senja-flyover-3362781)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## iChange服务器遭入侵 支付卡服务至今未恢复
 
 *2026-12-07*
@@ -349,56 +387,6 @@ OBU也会在车辆驶入收费地点前发出提醒，提供当时的收费信�
 ![ERP 2明年启用 10月起设置新路面标志](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--LCoqG_E4--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F28%2Fscreenshot_28-9-2026_174130_www.channelnewsasia.com_.jpeg%3Fitok%3DEFhvFme0&q=75)
 
 > 原文出處：[明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器](https://www.8world.com/singapore/transition-to-erp-20-obu-installation-alternate-vehicle-scheme-3362401)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 同座组屋装两款晾衣架 蔡厝港居民感困惑
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5YeHhX6I--%2Fc_crop%2Ch_1656%2Cw_2945%2Cx_1%2Cy_150%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Flaundry_racks.jpg%3Fitok%3D-jj6vvMW&q=75)
-
-蔡厝港北5路第752座组屋安装两款晾衣架，上方是伸缩式晾衣架，下方是F形晾衣架。（图：亚洲新闻台/Syamil Sapari）
-
-蔡厝港一些组屋完成家居改进计划后，有居民发现同座组屋竟安装了两款晾衣架。建屋发展局表示，当局尽可能安装伸缩式晾衣架，以降低使用竹竿的安全风险。目前，全岛已有约9万1000个组屋单位安装这类晾衣架。
-
-新传媒亚洲新闻台CNA报道，在蔡厝港北5路第751座到761座组屋，二楼不少单位安装的是可放置传统晾衣竹竿的F形晾衣架，较高楼层的单位则安装无需使用竹竿的伸缩式晾衣架。
-
-隔了一条街的蔡厝港53街第701座到708座组屋，有些组屋全是安装F形晾衣架，有些则全部安装伸缩式晾衣架。
-
-CNA访问了两个组屋区约30名居民，部分居民对不能自行选择晾衣架的款式而感到不解。
-
-住在第751组屋的Joanne说，她被告知基于安全考量，不能选择F形晾衣架，因此不明白为什么二楼单位就没有这方面的安全顾虑。她和几名居民也向邻居收集意见，希望向建屋局反映，争取更换晾衣架。
-
-住在第757座组屋二楼的Zainal Arrifin则说，本以为住家会安装伸缩式晾衣架，结果装上的却是F型的。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7BpTvbsU--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Ff_laundry_racks.jpg%3Fitok%3DKFSH_Vc2&q=75)
-
-蔡厝港53街第704座组屋安装两款晾衣架。（图：亚洲新闻台/Syamil Sapari）
-
-建屋局受询时说，只要条件允许，都会安装伸缩式晾衣架，但由于组屋单位的格局和窗户设计各异，工程人员会在安装前逐一评估。
-
-“只有在建筑设计、结构或单位格局等因素限制伸缩式晾衣架的安装时，才会提供F形晾衣架等替代选项。”
-
-当局也已在家居改进计划投票前，以书面方式通知屋主将安装哪款晾衣架。两个组屋区的所有居民也都在工程展开前，同意安装获安排的款式。
-
-建屋局是在2020年推出伸缩式晾衣架，以降低居民使用竹竿晾衣时受伤或坠楼的风险，以及竹竿掉落伤及路人或损坏财物的风险。
-
-当局指出，自2000年以来，本地至少发生100起竹竿从高处坠落的事故，也曾有人在把晾衣竹竿伸出窗外时不慎坠楼，导致伤亡。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VraLwYQV--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fretractable_laundry_racks.jpg%3Fitok%3Dg0surf5c&q=75)
-
-蔡厝港北5路第752座组屋在家居改进计划下安装的户外伸缩式晾衣架。（图：亚洲新闻台/Syamil Sapari）
-
-住在第751组屋的Susanna说，伸缩式晾衣架沉重，也不方便晾晒大型寝具，原本一两天就能晾干的物品，如今得花上约一个星期。
-
-住在第752座组屋的Varalakshmi Selva则认为，用伸缩式晾衣架晾晒床单等大型物件不成问题。
-
-建屋局表示，当局已根据居民反馈改良设计，2023年起进行投票的家居改进计划项目，采用的伸缩式晾衣架已从六根晾衣杆增至七根。
-
-当局将继续探讨如何改善晾衣架的设计，让居民更方便使用。
-
-> 原文出處：[同座组屋装两款晾衣架 蔡厝港居民感困惑](https://www.8world.com/singapore/choa-chu-kang-hdb-residents-laundry-racks-home-improvement-programme-3362351)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1234,8 +1222,6 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 ![东部新度假选择！Coliwoo Resort Changi 7月开幕，380间客房打造新加坡首个共居度假村](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FA9djH5v--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F16%2F20260716_ls_coliwoo-resort-changi-_2_0.jpg%3Fitok%3D9sZ8GxuM&q=75)
 
-![Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--k-ixq3f6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-12.jpg%3Fitok%3DBnKlryKk&q=75)
-
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
@@ -1333,6 +1319,84 @@ BTS昨晚在曼谷开唱，Lisa也和好友一起去朝圣演唱会。只见她�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国](https://www.8world.com/jk-zone/blackpink-lisa-bts-j-hope-jungkok-3362466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1uWSsL8j--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zKeVZd0r--%2Fc_crop%2Ch_1078%2Cw_1917%2Cx_1%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Ffotojet.jpg%3Fitok%3DSd_mVdgP&q=75)
+
+一代武打巨星李小龙的影响力跨越世代，其人生哲学至今仍启发着许多人。李小龙女儿李香凝（Shannon Lee）接受vibes专访，分享童年与父亲相处的珍贵回忆，以及多年来传承父亲精神的心路历程。
+
+在李香凝的记忆中，父亲还有鲜为人知的一面。她形容，李小龙为人充满爱心，不仅十分关心家人，也总是活力十足，喜欢玩乐、讲笑话，极具幽默感，也很爱笑。
+
+李香凝年仅4岁时，李小龙便离世，因此父女相处的记忆大多是零碎的片段。
+
+“我还记得曾到嘉禾片场探望他，也记得在家里和他一起玩。但我最难忘的，其实是他带给我的感受，是他的关注、他的爱，以及他在我身边的感觉。”
+
+李香凝形容，父亲与人相处时，总能将注意力完全集中在对方身上，而这份被重视的感受，至今仍伴随着她。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--IaAC5MjW--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_12.32.02_pm.jpeg%3Fitok%3DbmvzuCXM&q=75)
+
+李小龙的经典名言“Be Water, My Friend”（像水一样吧，朋友），也是李香凝日常生活中奉行的人生哲学。她曾为此撰写书籍“Be Water, My Friend: The Teachings of Bruce Lee”，并努力培养自己随机应变的能力。
+
+“我尽量专注于当下生活中发生的事情，试着顺着自己的人生道路前进，让一切自然流动。如果有些事情行不通，我就会尝试寻找另一条路，或者问问自己，是否需要作出一些改变，才能找到自己的方向。其实，我一直都在实践这个理念。”
+
+身为传奇人物的女儿，李香凝不讳言，自己也曾质疑能否达到父亲的成就，让父亲引以为傲。
+
+“我的确感受过压力，怎么可能没有呢？他是这样一位传奇人物。我常常想，我怎样才能让他为我感到骄傲？我的身体状态永远不会像他那么好，也永远不会像他那么成功。”
+
+不过，李香凝也明白，自己无需成为父亲那样的人，而是应该活出属于自己的人生。
+
+肩负传承父亲精神的责任，李香凝每天都围绕着父亲的事迹展开工作，要建立属于自己的身份并不容易。随着时间推移，她逐渐从中找到对自己而言重要的事物，也找到了属于自己的声音。
+
+“我骨子里就是一个富有创意的人，所以我可以开展各种创作项目、写作，也可以深入思考他的哲学，这些都是我喜欢做的事。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EF84Vzbc--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_12.29.48_pm.jpeg%3Fitok%3DIR99R7Cs&q=75)
+
+为了让更多人认识父亲，李香凝目前正着手多个创作项目，包括动画、剧集和电影，也刚完成两部以父亲理念为基础的青少年奇幻小说。“我一直在创作，也一直在寻找不同的方式，让新的受众认识他。”
+
+对于利用AI技术重现李小龙，李香凝认为这是一个较为棘手的课题。
+
+“首先，我理解大家想再次看到他，也明白影迷有多希望再次见到他。但我也想确保无论创作出什么，都能忠于他本人，不会让人觉得不对劲，或是觉得那不像他。我希望非常谨慎地运用AI技术。”
+
+她现阶段只打算进行一些小规模的尝试，待进一步观察这项技术的发展，再考虑扩大运用范围。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--8sEhJn7x--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_12.30.51_pm.jpeg%3Fitok%3DAk0Su_vH&q=75)
+
+李香凝希望透过不同形式的创作，激发年轻一代对父亲的好奇心，进一步认识他的生平与理念。
+
+“我想很多人都知道李小龙这个名字，会联想到武术和动作场面，但他们其实并不真正了解他所坚持的理念，也不太了解他的人生故事。”
+
+她希望年轻一代能够明白父亲为何是如此重要的文化人物，并从他的理念中获得启发，为自己的人生带来改变。
+
+李香凝也特别向新加坡影迷表达谢意，感谢大家至今仍惦记着父亲。
+
+“我非常感谢你们记得他，继续颂扬他、敬仰他。我也很感激能够来到新加坡，继续传承他的精神，让大家记得他，也希望大家能够不断加深对他的认识。”
+
+![AI李小龙有望“重出江湖”？女儿李香凝携手武贝导演酝酿新作！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HExJfD5C--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ent_ai_bruce_lee_01.jpeg%3Fitok%3DOi-XuIlh&q=75)
+
+![亚洲电影学院于新加坡正式开幕，李小龙女儿李香凝出席剪彩！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--eSnICpa3--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_191%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_asi_01.jpeg%3Fitok%3DKnrxwHRi&q=75)
+
+![第2届金狮大赏评审阵容曝光 惠英红领军张颂文、李香凝等9电影人！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_qFDE0gV--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_kara-wai-zhang-song-wen_01.jpg%3Fitok%3DhpHpr9m6&q=75)
+
+![李小龙遗孀庆80岁大寿，女儿李香凝晒照曝近况](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--dV5a7ATo--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F03%2F23%2F20250323_ent_linda-lee.jpg%3Fitok%3D-cTL1Z4S&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！](https://www.8world.com/people/shannon-lee-3362721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1576,8 +1640,6 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 ![爆合作《折腰》与宋祖儿擦爱火 刘宇宁首正面回应，6字终结恋情传闻！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--tJ2Vcnc8--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F04%2F24%2F20260424_ent_the-prisoner-of-beauty-liu-yu-ning-song-zu-er-1.jpg%3Fitok%3DUAlICAkb&q=75)
 
-![Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--k-ixq3f6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-12.jpg%3Fitok%3DBnKlryKk&q=75)
-
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
@@ -1670,38 +1732,6 @@ JE庞琂予也坦言，无论创作初衷是什么，都不应该让大家感到
 
 
 ---
-## 新片上映：Zero A.D.: The Birth of Christ
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hefzi-o8--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_133%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zeroad_01.jpg%3Fitok%3DPSBa0hpq&q=75)
-
-筹备12年、豪华卡士阵容携手“ Sound of Freedom ” 亿万导演Alejandro Monteverde打造的史诗电影“Zero A.D.: The Birth of Christ”改编自《圣经》中的《马太福音》，集结Deva Cassel、Sam Worthington及Ben Mendelsohn主演。
-
-剧情讲述残暴多疑的希律王（Jim Caviezel饰）听闻预言，将有一位改变历史的婴孩降生，未来将夺走他的王位。为了保住权力，希律王下令屠杀伯利恒所有的男婴。
-
-年轻的玛利亚（Deva Cassel饰）与约瑟只能带着刚出生的孩子逃亡，在希律王的血腥追杀下，守护这个被寄予救世希望的生命……
-
-谈及拍摄过程，导演Alejandro Monteverde透露，他曾告诉剧组，光是做到百分之百还不够，必须付出百分之两百的努力。他也分享如何善用自然环境，将电影打造为一幅“会动的画作”，并透露全片近95%的画面皆采实景拍摄。历经长达77天的拍摄，他形容每天都是最艰难的一天。
-
-其中，一场长达7分钟的长镜头更成为拍摄过程中的一大挑战。此外，他也谈到自己心目中圣诞节真正的意义，希望透过这部电影，让观众对圣诞节有更深刻的理解，甚至在电影结束后，才真正开始思考作品所传达的讯息。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kB5p-5JY--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zeroad_02.jpeg%3Fitok%3DDyukmxAC&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[新片上映：Zero A.D.: The Birth of Christ](https://www.8world.com/movies-shows/zero-ad-3362481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
 
 *2026-12-07*
@@ -1783,6 +1813,38 @@ JE庞琂予也坦言，无论创作初衷是什么，都不应该让大家感到
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 新片上映：Zero A.D.: The Birth of Christ
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hefzi-o8--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_133%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zeroad_01.jpg%3Fitok%3DPSBa0hpq&q=75)
+
+筹备12年、豪华卡士阵容携手“ Sound of Freedom ” 亿万导演Alejandro Monteverde打造的史诗电影“Zero A.D.: The Birth of Christ”改编自《圣经》中的《马太福音》，集结Deva Cassel、Sam Worthington及Ben Mendelsohn主演。
+
+剧情讲述残暴多疑的希律王（Jim Caviezel饰）听闻预言，将有一位改变历史的婴孩降生，未来将夺走他的王位。为了保住权力，希律王下令屠杀伯利恒所有的男婴。
+
+年轻的玛利亚（Deva Cassel饰）与约瑟只能带着刚出生的孩子逃亡，在希律王的血腥追杀下，守护这个被寄予救世希望的生命……
+
+谈及拍摄过程，导演Alejandro Monteverde透露，他曾告诉剧组，光是做到百分之百还不够，必须付出百分之两百的努力。他也分享如何善用自然环境，将电影打造为一幅“会动的画作”，并透露全片近95%的画面皆采实景拍摄。历经长达77天的拍摄，他形容每天都是最艰难的一天。
+
+其中，一场长达7分钟的长镜头更成为拍摄过程中的一大挑战。此外，他也谈到自己心目中圣诞节真正的意义，希望透过这部电影，让观众对圣诞节有更深刻的理解，甚至在电影结束后，才真正开始思考作品所传达的讯息。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kB5p-5JY--%2Fw_800%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zeroad_02.jpeg%3Fitok%3DDyukmxAC&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[新片上映：Zero A.D.: The Birth of Christ](https://www.8world.com/movies-shows/zero-ad-3362481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

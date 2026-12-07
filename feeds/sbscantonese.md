@@ -1,10 +1,10 @@
-## 收到清盤通知是否等於失業？律師分析僱員保障權益
+## 收到公司清盤通知是否等同失業？律師分析僱員保障權益
 
 *2026-12-07*
 
-近期全澳多間企業接連裁員，部份公司更進入清盤程序。當收到公司結業或清盤通知時，是否就等於失去工作？欠薪、退休金和遣散費又能否追回？ #sbsaudiopodcast #sbscantonese #cantonese
+近期全澳多間企業接連裁員，部份公司進入清盤程序。當收到公司結業或清盤通知時，是否等於失去工作？欠薪、退休金和遣散費又能否追回？ #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[收到清盤通知是否等於失業？律師分析僱員保障權益](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/does-a-company-liquidation-mean-job-loss-lawyer-explains-workers-rights/qd0gfpu1g)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[收到公司清盤通知是否等同失業？律師分析僱員保障權益](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/does-a-company-liquidation-mean-job-loss-lawyer-explains-workers-rights/qd0gfpu1g)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

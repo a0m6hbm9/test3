@@ -1,3 +1,13 @@
+## Malaysia resumes search for missing flight MH370
+
+*2026-12-07*
+
+The search for the Malaysian flight which went missing 13 years ago will be held over a period of 60 days.
+
+> 原文出處：[Malaysia resumes search for missing flight MH370](https://www.dw.com/en/malaysia-resumes-search-for-missing-flight-mh370/a-80155166?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Germany news: Verdict due in 'White Tiger' online abuse case
 
 *2026-12-07*
@@ -185,16 +195,6 @@ Germany's military needs a new fighter jet. Since plans to develop one with Fran
 Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.
 
 > 原文出處：[Barrow seeking third term in Gambia's presidential election](https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Human remains found after shark attack on surfer in Australia
-
-*2026-12-06*
-
-A surfboard was also found by the search and rescue operation launched after the reported shark attack.
-
-> 原文出處：[Human remains found after shark attack on surfer in Australia](https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

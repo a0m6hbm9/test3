@@ -1,3 +1,27 @@
+## 網傳「台中13投開票所同票數」 選委會：不足以證明選務異常 ｜ 公視新聞 PNN
+
+*2026-12-07*
+
+九合一選舉後，網路流傳台中有13處投開票所江啟臣與何欣純得票數完全相同，質疑選務是否遭操控。台中市選委會今（7）日回應，台中各投開票所選舉人數、投票率及候選人得票率均可能相近，當大量資料比對後，出現相同票數結果並不罕見；至於網傳交叉配對相同票數結果，是依特定篩選條件產生，不能據此認定選舉結果遭人為調整。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304074%2Fconversions%2F5M2tFGASQ6jjW55JFfiZGU8rhlPN0BHSVHACvo4w-cover_lg.webp&q=75)
+
+九合一選舉落幕逾一週後，近期網路社群有貼文指出，台中有超過10間投開票所出現市長候選人江啟臣與當選人何欣純票數一致情形，質疑選務是否遭操控；也有人指控投不同開票所經交叉比對出現相同票數情形，如江啟臣A投開票所得票數，與何欣純B投開票所得票數相同。
+
+台中市選委會 今（7）日回應，全市各投開票所的選舉人數、投票率及候選人得票率可能相近，當透過大量資料進行比對時，就可能出現部分候選人得票數相同或交叉相同的情形。網路所列配對資料，是以2名候選人相同得票數作為篩選條件，因此每組加總後票數相同，是該篩選條件產生的數學結果，並非選務異常事證。
+
+檢視 中選會 資訊，台中市29個行政區域此次共設置1980個投開票所，何欣純和江啟臣得票數完全相同的投開票所有13處，占比約0.66%，其中除西屯區2里外，其他投開票所皆散落在各個不同行政區。
+
+中市選委會強調，各投開票所均應依相關規定辦理公開開票，透過逐張唱票、計票及監察程序，將各候選人實際得票數填列於投開票報告表，並依規定辦理後續計票資料登錄及核對作業。選委會呼籲，數據分析應建立在完整資料、合理統計方法及客觀事證基礎上，不宜僅憑特定數字排列，即推論選務人員涉及不法行為。
+
+國民黨市長候選人 江啟臣 昨（6）日晚間發文指出，台中市有網友及選民反映出現「13處投開票所相同票數」，中選會身為國家選舉的主辦機關，有義務逐一調查並說明，給所有候選人及全國人民一個交代，以彌平人民對於真相的疑慮與情緒。
+
+民進黨市長當選人 何欣純 則表示，選舉是台灣作為一個民主國家的基石，任何人都不應該憑臆測否定民主選舉結果，相信台中市選務人員的公正性，更要感謝他們的辛勞。何欣純並向市府祕書長兼選委會主任黃崇典、市長盧秀燕喊話，希望他們盡速回應江啟臣提出的疑問。
+
+> 原文出處：[網傳「台中13投開票所同票數」 選委會：不足以證明選務異常 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838952)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
 ## 外來種海蟾蜍累計移除近5萬隻 林保署：已進入清零關鍵期 ｜ 公視新聞 PNN
 
 *2026-12-07*
@@ -174,25 +198,23 @@
 
 *2026-12-07*
 
-國民黨金門縣長當選人陳玉珍在當選後隨即到北京會見中國國台辦主任宋濤，引發討論。陸委會主委邱垂正表示，希望加速《兩岸條例》修法，讓現任立委能比照縣市首長及政務官，由內政部聯審會審查許可後才能前赴中國。而選舉期間，中共被揭露運用在地協力者對台跨境鎮壓及統戰滲透，行政院正研議「外國代理人登記制」的修法。
+國民黨金門縣長當選人陳玉珍當選後隨即到北京會見中國國台辦主任宋濤，引發討論。陸委會主委邱垂正希望加速《兩岸條例》修法，讓立委赴中比照縣市首長及政務官，由內政部聯審會審查。另外行政院研議修正《反滲透法》，並把「外國代理人登記制度」納入研議，但朝野看法不一。中國則持續侵擾，中國海警船6日進入我東沙限制水域，海巡調派台南艦併航監控、廣播驅離，兩船相距最近僅1浬。
 
-九合一選舉落幕，國民黨金門縣長當選人、同時也是現任立委的陳玉珍，在就職前到中國會見國台辦主任宋濤，被質疑規避審查，對此陸委會再喊話希望加速《兩岸條例》的修法，讓立委能比照縣市首長及政務官，由內政部聯審會審查許可後才能夠前赴中國。
+台南艦海巡人員廣播，「請立即轉向，盡速離開我國水域」
+
+兩艦對峙，距離最近只有1浬。6日上午，中國海警船被偵獲侵擾我東沙水域，甚至以廣播嗆聲「中華民國不存在」，海巡署台南艦全程監控、強勢驅離。海巡署指出，今（2026）年已在東沙水域驅離中國海警船累計14次、17艘次，大選後雖未異常增加，但會持續掌握海域動態、採取必要措施。
+
+海巡署長張忠龍表示，「中國大陸對於台灣的主權部分，這是他一向慣用的伎倆，對於這個我們會堅持我國的主權，然後保障我國的主權維護，在這個部分是沒有問題的，我們可以堅定我們的執法。」
+
+然而，九合一選舉落幕，國民黨金門縣長當選人、同時也是現任立委的陳玉珍，在就職前到中國會見國台辦主任宋濤，被質疑規避審查。對此陸委會則喊話希望加速《兩岸條例》的修法，讓立委能比照縣市首長及政務官，由內政部聯審會審查許可後才能夠前赴中國。
 
 陸委會主委邱垂正表示，「版本也有十幾案，我們也希望立法院還有立法委員，早日讓陸委會的《兩岸條例》最新的修法有付委審查的機會。我們也希望我們委員赴陸，還是要有國家安全、國際視聽以及社會觀感的這些考量。」
 
-不過選前，中國官媒就被發現透過社群、訊息操弄等樣態介入台灣大選，行政院透露正研議修正《反滲透法》，避免民眾主動或被動協助境外勢力，並將「外國代理人登記制度」納入研議，但朝野看法不一，陸委會也表示還需要社會共識。
-
-國民黨立委賴士葆認為，「這個針對性太強了，因為你去大陸有跟哪個人接觸、有跟誰吃飯，你就是代理人，這個定義就很寬了。所以這裡面就是有一點類似《戒嚴法》的一部分，太容易入人於罪。」
-
-民進黨立院黨團書記長范雲則表示，「採取的是一個民主防衛的方式，也就是說它用公開透明的陽光監督方式，回頭來守護自己國家的主權跟自由民主。那這樣的制度，我想對台灣來講非常地重要。」
+不過選前，中國官媒就被發現透過社群、訊息操弄等樣態介入台灣大選，行政院透露正研議修正《反滲透法》，避免民眾主動或被動協助境外勢力，並將「外國代理人登記制度」納入研議，民進黨立委表達贊同，認為登記是為了讓資訊公開透明，但國民黨立委質疑針對性太強，陸委會則表示還需要社會共識。
 
 邱垂正指出，「如果大街小巷都說我是中共代理人，這部分國人是不是可以接受？你要不要去承認他合法代理的正當性？我想台灣社會還是需要進一步來討論。」
 
-主委邱垂正也示警，中共總書記習近平預料明（2027）年將取得第4任期，對台政策將積極推進「未統先治」，逐步改變並破壞台海現狀。尤其6日上午，中國海警船被偵獲侵擾台灣東沙水域，甚至以廣播嗆聲「中華民國不存在」，海巡人員強硬回擊。
-
-台南艦海巡人員廣播，「中華民國台灣是主權獨立的國家，你們未經許可進入我國水域。」
-
-兩艦對峙，距離最近只有1浬。海巡署指出，今年已在東沙水域驅離中國海警船累計14次、17艘次，強調將持續掌握海域動態，採取必要措施守護國家主權。
+主委邱垂正也示警，中共總書記習近平預料明（2027）年將取得第4任期，對台政策將不再侷限於傳統「和統」與「武統」的二元框架，而是積極推進「未統先治」，逐步改變並破壞台海現狀。
 
 > 原文出處：[政院擬設外國代理人制度 朝野看法不一 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838919)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -2365,25 +2387,3 @@ Cuaca dingin dan panas datang silih berganti, pasien saluran pernapasan, asma da
 Selain mewaspadai perbedaan suhu siang dan malam, wilayah tengah dan selatan juga berpotensi diselimuti kabut sporadis atau awan rendah pada subuh hari, dengan jarak pandang kurang dari 200 meter. Fron awan tiba Selasa depan, menurunkan hujan singkat di wilayah utara dan timur laut. Mulai Rabu, angin monsun timur laut menguat, suhu turun drastis.
 
 > 原文出處：[Suhu pagi-malam berfluktuasi, pasien hipertensi+kolesterol+diabetes awas stroke! ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838644)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 8 korporasi teknologi bunyikan alarm: Teknologi kriptografi memiliki kelemahan ｜ 公視新聞 PNN
-
-*2026-12-04*
-
-Delapan perusahaan teknologi raksasa mencakup Google dan Apple, merilis pernyataan bersama yang mendesak perusahaan dan lembaga global, untuk segera mengganti teknologi enkripsi lama. Riset terbaru menemukan, ternyata AI memiliki kemampuan analisis algoritma yang mengejutkan, sehingga pakar keamanan siber khawatir bahwa ancaman masa depan datang lebih cepat dari perkiraan awal, dan mengimbau agar semua pihak segera beralih ke standar enkripsi generasi baru, yang mampu menangkis serangan komputer kuantum dan AI.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303860%2Fconversions%2Fcover-cover_lg.webp&q=75)
-
-Delapan korporasi teknologi, mencakup Amazon, Apple, Google, Microsoft dan OpenAI merilis pernyataan bersama tanggal 2, mendukung secara terbuka pedoman keamanan siber yang diumumkan pemerintah AS dan mendesak perusahaan dan lembaga pemerintah di seluruh dunia untuk mempercepat transisi menuju standar kriptografi pasca-kuantum. Hal ini dipicu oleh peringatan dari Badan Keamanan Nasional AS dan temuan dari perusahaan AI, Anthropic saat menguji model terbaru produknya belum lama ini. Mereka menemukan bahwa AI memiliki kemampuan dalam menganalisis potensi kelemahan algoritma kriptografi.
-
-==Pakar data dan teknologi AI Prancis== Kalau seluruh korporasi raksasa telah mengeluarkan peringatan terhadap hal ini Artinya kita sekarang berada di situasi yang tidak aman
-
-Bulan Juni lalu, Presiden Donald Trump menandatangani perintah eksekutif untuk mempercepat transisi menuju standar kriptografi pasca-kuantum, atau sejenis sistem enkripsi yang dirancang mampu menahan upaya dekripsi oleh komputer kuantum di masa depan. Jika teknologi enkripsi saat ini diibaratkan sebagai "gembok mekanis tradisional rumit" yang butuh waktu puluhan ribu tahun bagi peretas untuk membukanya, maka komputer kuantum dan teknologi AI di masa depan merupakan "kunci induknya" (master key).
-
-Namun, pakar menunjukkan, hal ini bukan berarti gembok pintu kita sudah berhasil dibobol, melainkan gembok lama yang semula diperkirakan dapat bertahan selama satu dekade kini harus diganti lebih awal dari perkiraan semula. Baik pemerintah maupun korporasi perlu segera memasang gembok baru yang lebih tangguh dan tahan terhadap teknologi kuantum.
-
-Di era serba teknologi AI dan komputasi kuantum, tidak ada gembok digital yang tak bisa dibuka. Bagi pemerintah atau perusahaan yang menyimpan data krusial, ke depannya, meningkatkan sistem enkripsi bukan lagi sekadar langkah opsional, melainkan suatu kebutuhan mendesak yang perlu dilakukan saat ini.
-
-> 原文出處：[8 korporasi teknologi bunyikan alarm: Teknologi kriptografi memiliki kelemahan ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838643)｜授權：版權屬公共電視文化事業基金會（公視）及公眾

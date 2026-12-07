@@ -178,6 +178,16 @@ He won international acclaims for songs like I'm Not in Love; and videos for U2 
 
 
 ---
+## Otters make 'remarkable' return to rivers in Wales after 50 years
+
+*2026-12-07*
+
+Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.
+
+> 原文出處：[Otters make 'remarkable' return to rivers in Wales after 50 years](https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Fighter jet downed near Hormuz was 'friendly fire' incident, US military says
 
 *2026-12-07*
@@ -215,6 +225,16 @@ India has rejected claims of its involvement in the attack, which saw eight kill
 Prosecutors are to begin trying to recover the money the former SNP chief executive embezzled from the SNP.
 
 > 原文出處：[Who will get the motorhome at centre of Peter Murrell embezzlement case?](https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Only one train a week will stop at the UK's newest station - for now
+
+*2026-12-07*
+
+A new halt will be among the least served stations in the UK for the first few months of operation.
+
+> 原文出處：[Only one train a week will stop at the UK's newest station - for now](https://www.bbc.co.uk/news/articles/c6qx50j3r1g7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -278,16 +298,6 @@ Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a 
 
 
 ---
-## 'We know what they're capable of now' - can Spurs push for Champions League?
-
-*2026-12-06*
-
-Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.
-
-> 原文出處：['We know what they're capable of now' - can Spurs push for Champions League?](https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## A punch machine and overnight trains - Fury-Joshua talking points
 
 *2026-12-07*
@@ -295,6 +305,16 @@ Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sun
 BBC Sport looks at the key talking points heading into arguably the biggest fight in British boxing history as rivals Tyson Fury and Anthony Joshua meet in Cardiff.
 
 > 原文出處：[A punch machine and overnight trains - Fury-Joshua talking points](https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Who has made Troy's Premier League team of the week?
+
+*2026-12-06*
+
+After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
+
+> 原文出處：[Who has made Troy's Premier League team of the week?](https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

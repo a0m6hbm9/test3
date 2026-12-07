@@ -1,7 +1,7 @@
-## NHK WORLD RADIO JAPAN - English News at 14:00 (JST), December 07
+## NHK WORLD RADIO JAPAN - English News at 18:00 (JST), December 07
 
 *2026-12-07*
 
-NHK WORLD RADIO JAPAN - English News at 14:00 (JST), December 07
+NHK WORLD RADIO JAPAN - English News at 18:00 (JST), December 07
 
-> 原文出處：[NHK WORLD RADIO JAPAN - English News at 14:00 (JST), December 07](https://www3.nhk.or.jp/nhkworld/upld/medias/en/radio/news/20261207140000_english_1.mp3)｜授權：版權屬日本放送協會（NHK）及公眾
+> 原文出處：[NHK WORLD RADIO JAPAN - English News at 18:00 (JST), December 07](https://www3.nhk.or.jp/nhkworld/upld/medias/en/radio/news/20261207180000_english_1.mp3)｜授權：版權屬日本放送協會（NHK）及公眾

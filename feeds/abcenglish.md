@@ -1,3 +1,13 @@
+## Fortescue a step closer to building outback data centre
+
+*2026-12-07｜Alistair Bates*
+
+Andrew Forrest's AI ambitions move closer to reality as Fortescue secures environmental approval for its first data centre in Western Australia's Pilbara.
+
+> 原文出處：[Fortescue a step closer to building outback data centre](https://www.abc.net.au/news/2026-12-07/fortescue-environmental-approval-for-solomon-data-centre/107471022)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Deaths in custody highest on record with 30pc spike in one year
 
 *2026-12-07｜Kirstie Wellauer and Tahnee Jash*
@@ -235,13 +245,3 @@ A 34-year-old man has been charged with one count of murder after human remains 
 Whatever your Christmas looks like, we have something for you, from the perfect centrepiece to easy picnic-style food you can make in advance.
 
 > 原文出處：[Need ideas for your Christmas menu? Try these 10 recipes](https://www.abc.net.au/news/2026-12-07/need-ideas-for-your-christmas-menu-try-these-10-recipes/107447830)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Guide to listening: Christmas on ABC Classic
-
-*2026-12-07*
-
-From carols to special concerts and programs marking the season, enjoy music for Christmas on ABC Classic.
-
-> 原文出處：[Guide to listening: Christmas on ABC Classic](https://www.abc.net.au/news/2026-12-07/guide-to-listening-christmas-on-abc-classic-2026/107469504)｜授權：版權屬澳洲廣播公司（ABC）及公眾
