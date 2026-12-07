@@ -1,3 +1,743 @@
+## https://chn.belta.by/politics/view/-49848-2026/
+
+> 原文出處：[https://chn.belta.by/politics/view/-49848-2026/](https://chn.belta.by/politics/view/-49848-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+## 雷任科夫：白俄罗斯的经验将引起联合国水资源会议与会者兴趣
+
+![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
+
+Monday, 7 December 2026
+
+![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+雷任科夫：白俄罗斯的经验将引起联合国水资源会议与会者兴趣
+
+图尔钦会见下诺夫哥罗德州州长：拓展供货品类，推进“白俄罗斯村”落地
+
+白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
+白俄罗斯1至10月商品对外贸易额增至近869亿美元
+
+沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
+
+第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
+
+沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
+
+谢尔盖延科：议会大会青年工作重点聚焦保存历史记忆
+
+沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席
+
+谢尔盖延科：议会大会工作旨在取得具体成果、改善人民生活
+
+速滑运动员米格达列夫连续两站U23世界杯夺得三金
+
+“孩子们像备战世界锦标赛一样准备”：青少年舞者亮相“成为冠军！”大奖赛决赛
+
+花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
+
+最高拉达议员：乌克兰人无人可依靠，也无处获得保护
+
+水作为国际资源：联合国为何在阿布扎比召集世界领导人
+
+白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
+
+现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
+
+乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
+
+"白俄罗斯航空"计划2027年开通哪些航线
+
+法列伊在法国WTA-125赛事中获得第二名
+
+白俄罗斯队获悉2028年欧洲杯预选赛对手
+
+最高层级的"远弧"：总统周总结——阿曼和越南之行
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796655493_49849_big.jpg&q=75)
+
+白通社阿布扎比12月7日电 白通社记者报道，白俄罗斯外交部长马克西姆·雷任科夫向记者表示，白方在水资源保护和利用方面的经验可在阿布扎比联合国水资源会议成果文件中占据应有位置。
+
+马克西姆·雷任科夫在谈到白俄罗斯国家元首访问阿联酋时指出，目的之一是参加在阿布扎比举行的联合国水资源会议。长期以来这一主题未受到很大关注，但最近世界事件表明其现实性，涉及气候变化、技术性灾难及其他与人类活动相关的过程。
+
+马克西姆·雷任科夫说：“我们支持阿联酋与塞内加尔和联合国共同举办会议的的努力，会议旨在提高对这些问题的关注，尝试制定人类今后在保护和利用水资源方面如何行动的决定。”
+
+他指出，白俄罗斯拥有大量水资源，不仅负责任地管理它们，还拥有水净化技术。这位外长确信：“白俄罗斯共和国的经验、我们的方针甚至可在本次会议成果文件中占据应有位置，因为我们有话说。总的来说，我们总统在资源分配和建立该主题国际合作与互动机制方面的方针将很重要。当然，所有人都期待他的发言。”
+
+![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796645820_49842_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796640958_49837_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796636550_49833_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796636307_49832_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796627193_49826_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796554564_49804_medium.jpg&q=75)
+
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796655108_49847_small.jpg&q=75)
+
+noindex /noindex /noindex
+
+卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
+
+波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
+
+疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
+
+卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
+
+乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
+
+速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
+
+花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
+
+白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
+
+![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
+
+> 原文出處：[雷任科夫：白俄罗斯的经验将引起联合国水资源会议与会者兴趣](https://chn.belta.by/politics/view/-49849-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+## https://chn.belta.by/president/view/-49847-2026/
+
+> 原文出處：[https://chn.belta.by/president/view/-49847-2026/](https://chn.belta.by/president/view/-49847-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+## 白俄罗斯更新街道和通道设计规范
+
+![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
+
+Monday, 7 December 2026
+
+![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+图尔钦会见下诺夫哥罗德州州长：拓展供货品类，推进“白俄罗斯村”落地
+
+白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
+白俄罗斯1至10月商品对外贸易额增至近869亿美元
+
+沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
+
+第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
+
+沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
+
+谢尔盖延科：议会大会青年工作重点聚焦保存历史记忆
+
+沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席
+
+谢尔盖延科：议会大会工作旨在取得具体成果、改善人民生活
+
+速滑运动员米格达列夫连续两站U23世界杯夺得三金
+
+“孩子们像备战世界锦标赛一样准备”：青少年舞者亮相“成为冠军！”大奖赛决赛
+
+花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
+
+最高拉达议员：乌克兰人无人可依靠，也无处获得保护
+
+水作为国际资源：联合国为何在阿布扎比召集世界领导人
+
+白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
+
+现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
+
+乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
+
+"白俄罗斯航空"计划2027年开通哪些航线
+
+法列伊在法国WTA-125赛事中获得第二名
+
+白俄罗斯队获悉2028年欧洲杯预选赛对手
+
+最高层级的"远弧"：总统周总结——阿曼和越南之行
+
+白俄罗斯约三分之二的公证行为已可远程办理
+
+卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796651694_49846_big.jpg&q=75)
+
+白通社明斯克12月7日电 白通社报道，白俄罗斯更新了居民点街道和通道设计规范。这由建筑和建设部2026年10月9日第86号决议规定，该决议已发布在国家法律互联网门户网站上。
+
+批准的建筑规范SN 3.03.06-2026取代现行SN 3.03.06-2022，将在正式公布后60个日历日生效。规范适用于城市和农村街道、通道及其设施，不涉及公共和非公共公路、工业和农业企业内部道路、林道和临时道路。
+
+建筑和建设部新闻处解释说，修改旨在简化设计实践，消除交叉引用、重复和局部矛盾，使建筑规范具有适应性，同时保持普遍性和必要的施工安全要求。现行规范被分为两份文件，即SN 3.03.06-2026《居民点街道》和补充的SP 3.03.10-2026《居民点街道网络》。
+
+新闻处解释说：“新规范和建筑规则的新颖之处在于纳入了街道元素设计的最新规定，保障道路交通安全、环形交叉口，以及对人行道和自行车道的要求。过于细化的规定要求从强制性建筑规范移入自愿适用的建筑规则。特别是简化了街道主要参数（车道宽度、横纵断面等）的确定程序。红线范围内工程管网设计流程得到科学论证和简化。”
+
+规范和规则纳入了改造更新条款。改造区域街道网络设计文件编制时保留现有参数，有助于维持既有建筑分区和街道用途的统一体系。
+
+新文件将重点从详细规定转向为目标指标和最终结果功能要求，统一和典型化设计解决方案，降低设计成本，加快施工进度。
+
+![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796649303_49844_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796647017_49843_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796641226_49839_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796640927_49838_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796638977_49835_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796642687_49811_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
+
+卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
+
+noindex /noindex /noindex
+
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
+
+波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
+
+疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
+
+卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
+
+乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
+
+速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
+
+花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
+
+白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
+
+![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
+
+> 原文出處：[白俄罗斯更新街道和通道设计规范](https://chn.belta.by/economics/view/-49846-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+## 图尔钦会见下诺夫哥罗德州州长：拓展供货品类，推进“白俄罗斯村”落地
+
+![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
+
+Monday, 7 December 2026
+
+![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+图尔钦会见下诺夫哥罗德州州长：拓展供货品类，推进“白俄罗斯村”落地
+
+白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
+白俄罗斯1至10月商品对外贸易额增至近869亿美元
+
+沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
+
+第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
+
+沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
+
+谢尔盖延科：议会大会青年工作重点聚焦保存历史记忆
+
+沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席
+
+谢尔盖延科：议会大会工作旨在取得具体成果、改善人民生活
+
+速滑运动员米格达列夫连续两站U23世界杯夺得三金
+
+“孩子们像备战世界锦标赛一样准备”：青少年舞者亮相“成为冠军！”大奖赛决赛
+
+花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
+
+最高拉达议员：乌克兰人无人可依靠，也无处获得保护
+
+水作为国际资源：联合国为何在阿布扎比召集世界领导人
+
+白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
+
+现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
+
+乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
+
+"白俄罗斯航空"计划2027年开通哪些航线
+
+法列伊在法国WTA-125赛事中获得第二名
+
+白俄罗斯队获悉2028年欧洲杯预选赛对手
+
+最高层级的"远弧"：总统周总结——阿曼和越南之行
+
+白俄罗斯约三分之二的公证行为已可远程办理
+
+卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796649303_49844_big.jpg&q=75)
+
+白通社明斯克12月7日电 白通社记者报道，白俄罗斯总理亚历山大·图尔钦在会见俄罗斯下诺夫哥罗德州州长格列布·尼基京时，指出了与该州合作的主要方向。
+
+亚历山大·图尔钦说：“下诺夫哥罗德州历来是白俄罗斯俄罗斯地区主要合作伙伴之一。现有接触水平和强度表明双方有严肃的相互兴趣，致力于发展双边合作。”同时他指出，仍有工作可做。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2FPIV_0260_rezultat0260.jpg&q=75)
+
+他特别谈到产业协作问题。总理指出：“我们在这方面有良好合作经验。联盟国家项目‘米宁’有轨电车，我想所有人都知道。这是非常成功的联合项目。”
+
+白俄罗斯与下诺夫哥罗德州还在汽车零部件供应方面合作。这位总理补充说：“我相信这种协作将进一步扩大。在我看来，我们应开发新的相互供应品类。这方面工作正在积极推进。我们希望2027年能落实许多事项。这对白俄罗斯和下诺夫哥罗德州都大有裨益。我们传统上愿意供应货运车辆和农业机械。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2FPIV_3747_rezultat3747.jpg&q=75)
+
+下一个合作方向是建设。亚历山大·图尔钦强调：“我们的设计和建筑组织在俄罗斯各地区积累了不错的经验。建成项目获得高度评价。2025年在诺夫哥罗德州实施了一所学校建设项目，两个学校建设项目已高度就绪，我们确认愿意落实这些项目。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2FPIV_0196_rezultat0196.jpg&q=75)
+
+还有一个有趣的话题是航运领域协作。总理补充说：“我们近期需要确定该领域合作方向。我认为，联合组装、设计和建造船舶能力方面的本地化，可以成为该领域合作共同主题。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2FPIV_0325_rezultat0325.jpg&q=75)
+
+他还指出，下诺夫哥罗德州是白俄罗斯食品供应伏尔加联邦管区的关键方向之一，这些食品历来受该地区居民欢迎。近期计划开设“白俄罗斯村”项目门店。
+
+这位总理最后说：“我们在信息技术、科学领域有相当不错的能力，因此在制定2027至2032年双边合作发展计划时，必须更仔细地研究这些互动板块的契合点。我认为，我们应以具体步骤充实2027至2029年三年实施计划，扩大经济和人道领域伙伴关系。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2FPIV_3337_result.jpg&q=75)
+
+这位州长指出，下诺夫哥罗德州在国际方向倚重与白俄罗斯合作，白俄罗斯历来是与该地区贸易商业合作规模领先的国家。他说：“我们有巨大的地区间合作。我们与白俄罗斯所有六个州都签署了合作协议，市政单位签署了47份协议文件。我们有30个友好城市。工作按2026至2028年市际合作发展计划开展，这已是第三份计划。我们不断更新，纳入新联系、新友好城市。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2FPIV_0156_rezultat0156.jpg&q=75)
+
+格列布·尼基京指出，贸易额取得良好成果，但还需努力让这些数字更大。
+
+![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796651694_49846_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796647017_49843_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796641226_49839_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796640927_49838_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796638977_49835_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796642687_49811_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
+
+卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
+
+noindex /noindex /noindex
+
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
+
+波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
+
+疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
+
+卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
+
+乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
+
+速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
+
+花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
+
+白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
+
+![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
+
+> 原文出處：[图尔钦会见下诺夫哥罗德州州长：拓展供货品类，推进“白俄罗斯村”落地](https://chn.belta.by/economics/view/-49844-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+## 白俄罗斯展区亮相莫斯科“俄罗斯健康周”
+
+![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
+
+Monday, 7 December 2026
+
+![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
+白俄罗斯1至10月商品对外贸易额增至近869亿美元
+
+沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
+
+第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
+
+沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
+
+谢尔盖延科：议会大会青年工作重点聚焦保存历史记忆
+
+沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席
+
+谢尔盖延科：议会大会工作旨在取得具体成果、改善人民生活
+
+速滑运动员米格达列夫连续两站U23世界杯夺得三金
+
+“孩子们像备战世界锦标赛一样准备”：青少年舞者亮相“成为冠军！”大奖赛决赛
+
+花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
+
+最高拉达议员：乌克兰人无人可依靠，也无处获得保护
+
+水作为国际资源：联合国为何在阿布扎比召集世界领导人
+
+白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
+
+现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
+
+乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
+
+"白俄罗斯航空"计划2027年开通哪些航线
+
+法列伊在法国WTA-125赛事中获得第二名
+
+白俄罗斯队获悉2028年欧洲杯预选赛对手
+
+最高层级的"远弧"：总统周总结——阿曼和越南之行
+
+白俄罗斯约三分之二的公证行为已可远程办理
+
+卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
+
+波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
+
+从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796647017_49843_big.jpg&q=75)
+
+白通社明斯克12月7日电 白通社从白俄罗斯工商会“白俄罗斯国际展览”单一制企业获悉，本国制药行业和医疗器械生产领域龙头企业参加的白俄罗斯展区，于12月7日至10日在莫斯科举行的“2026俄罗斯健康周”国际专业论坛期间展出。
+
+“俄罗斯健康周”场地展示了来自56个地区和11个国家（包括白俄罗斯、俄罗斯、中国、印度、土耳其、法国等）的900多家公司。参展者展示医疗器械和设备、创新医疗和康复技术、服务解决方案、卫生组织最佳实践、医疗服务出口和疗养度假行业。
+
+白俄罗斯展区由最大行业控股公司“白俄罗斯制药”旗下企业组成，包括“白俄罗斯医药制剂”共和国单一制企业、“鲍里索夫制药厂”开放式股份公司、“明斯克胶囊”单一制企业、“埃克松”开放式股份公司。企业展示广泛药品、医疗器械和专用产品生产线。
+
+展区还包括微电子旗舰企业“集成”开放式股份公司，即“集成”控股公司管理公司。该控股公司业务方向之一是生产“因医”和“集成”商标的医疗技术和医疗器械用于健康监测。公司提供广泛产品，从辅助设备到保障医疗机构医疗技术流程。企业展出医疗家具和医疗设备。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2Fmoe%2F3_3_rezultat3.jpg&q=75)
+
+主办方指出：“白俄罗斯生产商提供有效的综合方案和解决方案，已在许多国家包括俄罗斯的医学和卫生领域成功应用。因此参加论坛是对白俄罗斯产品高质量和专家能力的确认。”
+
+“俄罗斯健康周”国际科学实践论坛自1974年起每年举办，是独联体医学和卫生领域包括设备生产、科学和临床医学方面最大规模综合性项目。展区运营方为白俄罗斯工商会“白俄罗斯国际展览”单一制企业。
+
+该论坛是俄罗斯医学领域主要会议展览活动之一，也是展示卫生创新成果的主要平台。活动汇聚2.2万多名专家、行业领袖。论坛期间举办主题活动，包括“卫生”“健康生活方式”“医疗旅游博览会·疗养院·度假地·医疗中心”国际展览。
+
+![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796641226_49839_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796640927_49838_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796638977_49835_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796642687_49811_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796561219_49807_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796500797_49791_medium.jpg&q=75)
+
+卡兰克维奇：白俄罗斯视多哥共和国为前景伙伴
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
+
+卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
+
+noindex /noindex /noindex
+
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
+
+疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
+
+卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
+
+乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
+
+速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
+
+花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
+
+白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
+
+拟赦免近 800 人，以纪念白俄罗斯妇女年
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
+
+![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
+
+> 原文出處：[白俄罗斯展区亮相莫斯科“俄罗斯健康周”](https://chn.belta.by/economics/view/-49843-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+## 白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
+
+Monday, 7 December 2026
+
+![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
+白俄罗斯1至10月商品对外贸易额增至近869亿美元
+
+沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
+
+第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
+
+沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
+
+谢尔盖延科：议会大会青年工作重点聚焦保存历史记忆
+
+沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席
+
+谢尔盖延科：议会大会工作旨在取得具体成果、改善人民生活
+
+速滑运动员米格达列夫连续两站U23世界杯夺得三金
+
+“孩子们像备战世界锦标赛一样准备”：青少年舞者亮相“成为冠军！”大奖赛决赛
+
+花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
+
+最高拉达议员：乌克兰人无人可依靠，也无处获得保护
+
+水作为国际资源：联合国为何在阿布扎比召集世界领导人
+
+白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
+
+现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
+
+乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
+
+"白俄罗斯航空"计划2027年开通哪些航线
+
+法列伊在法国WTA-125赛事中获得第二名
+
+白俄罗斯队获悉2028年欧洲杯预选赛对手
+
+最高层级的"远弧"：总统周总结——阿曼和越南之行
+
+白俄罗斯约三分之二的公证行为已可远程办理
+
+卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
+
+波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
+
+从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
+
+"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796644877_49841_big.jpg&q=75)
+
+白通社明斯克12月7日电 白通社从白俄罗斯艺术体操协会新闻处获悉。白俄罗斯选手达里娅·格罗霍托娃在塔什干举行的“天空优雅”杯国际艺术体操比赛中获奖。
+
+格罗霍托娃在跳绳操项目中获得铜牌，在圈操决赛中位列第四。达里娅在全能项目中获得第八名，另外两名白俄罗斯选手玛格丽塔·茹罗维奇和阿纳斯塔西娅·伊利延科分别位列第18和第23名。俄罗斯选手玛丽亚·鲍里索娃夺得冠军。
+
+![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796642648_49840_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796639402_49836_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796638710_49834_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796632183_49831_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796630726_49830_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796628974_49829_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
+
+卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
+
+noindex /noindex /noindex
+
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
+
+疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
+
+卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
+
+乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
+
+速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
+
+花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
+
+白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
+
+拟赦免近 800 人，以纪念白俄罗斯妇女年
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
+
+![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
+
+> 原文出處：[白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名](https://chn.belta.by/society/view/-49841-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+## 联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
+
+Monday, 7 December 2026
+
+![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
+白俄罗斯1至10月商品对外贸易额增至近869亿美元
+
+沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
+
+第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
+
+沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
+
+谢尔盖延科：议会大会青年工作重点聚焦保存历史记忆
+
+沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席
+
+谢尔盖延科：议会大会工作旨在取得具体成果、改善人民生活
+
+速滑运动员米格达列夫连续两站U23世界杯夺得三金
+
+“孩子们像备战世界锦标赛一样准备”：青少年舞者亮相“成为冠军！”大奖赛决赛
+
+花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
+
+最高拉达议员：乌克兰人无人可依靠，也无处获得保护
+
+水作为国际资源：联合国为何在阿布扎比召集世界领导人
+
+白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
+
+现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
+
+乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
+
+"白俄罗斯航空"计划2027年开通哪些航线
+
+法列伊在法国WTA-125赛事中获得第二名
+
+白俄罗斯队获悉2028年欧洲杯预选赛对手
+
+最高层级的"远弧"：总统周总结——阿曼和越南之行
+
+白俄罗斯约三分之二的公证行为已可远程办理
+
+卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
+
+波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
+
+从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
+
+"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
+
+越南为何能比世界其他地区增长更快？专家作答
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796645820_49842_big.jpg&q=75)
+
+白通社明斯克12月7日电 白通社援引白俄罗斯外交部门消息报道，白俄罗斯外交部长马克西姆·雷任科夫7日在阿布扎比（阿拉伯联合酋长国）会见了联合国副秘书长、联合国水资源会议秘书长李军华。
+
+这位部长抵达阿布扎比参加此次会议。会晤中，双方讨论了2030年可持续发展议程落实情况。联合国副秘书长高度评价白俄罗斯实现可持续发展目标国家架构的工作效率以及白方在该方向的努力。
+
+这位外交部门负责人提请注意单边强制措施对各国落实可持续发展目标的负面影响。这些非法制裁违背捐助方在可持续发展领域的义务。
+
+双方还审议了欧亚地区局势以及联合国在白俄罗斯实施项目活动的问题，反对将其政治化。白方确认有意实施在白俄罗斯执行“2030议程”的国际技术援助项目。
+
+![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796640958_49837_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796636550_49833_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796636307_49832_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796627193_49826_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796554564_49804_medium.jpg&q=75)
+
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796468814_49789_medium.jpg&q=75)
+
+白俄罗斯与巴基斯坦外长讨论加强最高级别和高级别接触
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
+
+卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
+
+noindex /noindex /noindex
+
+疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
+
+卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
+
+乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
+
+速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
+
+花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
+
+白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
+
+拟赦免近 800 人，以纪念白俄罗斯妇女年
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
+
+![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
+
+> 原文出處：[联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率](https://chn.belta.by/politics/view/-49842-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
 ## 保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
@@ -126,6 +866,14 @@ Monday, 7 December 2026
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
+图尔钦会见下诺夫哥罗德州州长：拓展供货品类，推进“白俄罗斯村”落地
+
+白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
 白俄罗斯1至10月商品对外贸易额增至近869亿美元
 
 沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
@@ -170,16 +918,6 @@ Monday, 7 December 2026
 
 波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
 
-从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
-
-"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
-
-越南为何能比世界其他地区增长更快？专家作答
-
-谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
-
-卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796641226_49839_big.jpg&q=75)
 
 白通社明斯克12月7日电 白通社报道。据白俄罗斯国家统计委员会网站公布的数据，2026年1至10月白俄罗斯商品对外贸易额为868.717亿美元。
@@ -190,6 +928,10 @@ Monday, 7 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796649303_49844_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796647017_49843_medium.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796640927_49838_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796638977_49835_medium.jpg&q=75)
@@ -198,15 +940,15 @@ Monday, 7 December 2026
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796561219_49807_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796500797_49791_medium.jpg&q=75)
-
-卡兰克维奇：白俄罗斯视多哥共和国为前景伙伴
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796503528_49793_medium.jpg&q=75)
+从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
+卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
+
 noindex /noindex /noindex
+
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
 疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
 
@@ -240,6 +982,16 @@ Monday, 7 December 2026
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
+图尔钦会见下诺夫哥罗德州州长：拓展供货品类，推进“白俄罗斯村”落地
+
+白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
+白俄罗斯1至10月商品对外贸易额增至近869亿美元
+
 沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
 
 第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
@@ -282,18 +1034,6 @@ Monday, 7 December 2026
 
 波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
 
-从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
-
-"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
-
-越南为何能比世界其他地区增长更快？专家作答
-
-谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
-
-卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
-
-索拉在尤格拉俄罗斯杯冬季两项分站赛短距离比赛中获得第二名
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796640927_49838_big.jpg&q=75)
 
 白通社莫斯科12月7日电 白通社报道。白俄罗斯和俄罗斯联盟议会大会12月7日在莫斯科举行的会议上通过了2027年联盟国家预算草案。议员们一次性二读表决通过了这一联盟国家主要财政文件。
@@ -310,25 +1050,27 @@ Monday, 7 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796649303_49844_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796647017_49843_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796641226_49839_medium.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796638977_49835_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796642687_49811_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796561219_49807_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796500797_49791_medium.jpg&q=75)
-
-卡兰克维奇：白俄罗斯视多哥共和国为前景伙伴
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796503528_49793_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796502888_49792_medium.jpg&q=75)
-
-转基因山羊、农艺无人机与实验室：白俄罗斯现代农业工业综合体一览
+从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
+卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
+
 noindex /noindex /noindex
+
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
 
 疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
 
@@ -343,8 +1085,6 @@ noindex /noindex /noindex
 白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
 
 拟赦免近 800 人，以纪念白俄罗斯妇女年
-
-全白俄罗斯人民大会主席如何选举产生及其职权
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
@@ -364,6 +1104,16 @@ Monday, 7 December 2026
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
+图尔钦会见下诺夫哥罗德州州长：拓展供货品类，推进“白俄罗斯村”落地
+
+白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
+白俄罗斯1至10月商品对外贸易额增至近869亿美元
+
 沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
 
 第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
@@ -406,20 +1156,6 @@ Monday, 7 December 2026
 
 波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
 
-从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
-
-"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
-
-越南为何能比世界其他地区增长更快？专家作答
-
-谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
-
-卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
-
-索拉在尤格拉俄罗斯杯冬季两项分站赛短距离比赛中获得第二名
-
-全白俄罗斯人民大会秘书处是什么，有哪些职能
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796640958_49837_big.jpg&q=75)
 
 白通社莫斯科12月7日电 白通社报道。西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权。白俄罗斯和俄罗斯联盟议会大会主席、俄罗斯国家杜马主席维亚切斯拉夫·沃洛金12月7日在莫斯科举行的议会大会会议上作出上述表示。
@@ -430,6 +1166,8 @@ Monday, 7 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796645820_49842_medium.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796636550_49833_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796636307_49832_medium.jpg&q=75)
@@ -438,13 +1176,15 @@ Monday, 7 December 2026
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796554564_49804_medium.jpg&q=75)
 
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796468814_49789_medium.jpg&q=75)
 
 白俄罗斯与巴基斯坦外长讨论加强最高级别和高级别接触
 
-白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
+
+卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
 
 noindex /noindex /noindex
 
@@ -458,9 +1198,7 @@ noindex /noindex /noindex
 
 花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
 
-拟赦免近 800 人，以纪念白俄罗斯妇女年
-
-全白俄罗斯人民大会主席如何选举产生及其职权
+白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
@@ -470,7 +1208,13 @@ noindex /noindex /noindex
 
 
 ---
-## 第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
+## https://chn.belta.by/society/view/85-49836-2026/
+
+> 原文出處：[https://chn.belta.by/society/view/85-49836-2026/](https://chn.belta.by/society/view/85-49836-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+
+
+---
+## 沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
@@ -479,6 +1223,18 @@ Monday, 7 December 2026
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+图尔钦会见下诺夫哥罗德州州长：拓展供货品类，推进“白俄罗斯村”落地
+
+白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
+白俄罗斯1至10月商品对外贸易额增至近869亿美元
+
+沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
 
 第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
 
@@ -518,142 +1274,6 @@ Monday, 7 December 2026
 
 卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
 
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
-
-"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
-
-越南为何能比世界其他地区增长更快？专家作答
-
-谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
-
-卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
-
-索拉在尤格拉俄罗斯杯冬季两项分站赛短距离比赛中获得第二名
-
-全白俄罗斯人民大会秘书处是什么，有哪些职能
-
-白俄罗斯二人组夺得"标准舞表演"世界冠军
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796639402_49836_big.jpg&q=75)
-
-白通社莫斯科12月7日电 白通社报道。第三届联盟国家国际论坛"伟大遗产——共同未来"计划于2027年在俄罗斯首都举行，并纪念莫斯科会战结束85周年。俄罗斯国家杜马主席维亚切斯拉夫·沃洛金的这一倡议于12月7日在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会会议上获得支持。
-
-维亚切斯拉夫·沃洛金表示："2027年是莫斯科会战结束85周年。战斗行动于1942年4月20日结束。因此，让我们委托保存和保护历史记忆委员会开始筹备在莫斯科举行的第三届论坛。"
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F00000000%2FPPNS1692_rezultat1692.jpg&q=75)
-
-联盟国家国际论坛"伟大遗产——共同未来"于2025年4月在伏尔加格勒首次举行。第二届论坛于2026年6月20日至22日在布列斯特举行。
-
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796638710_49834_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796632183_49831_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796630726_49830_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796628974_49829_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796626854_49825_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796629728_49817_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
-
-noindex /noindex /noindex
-
-疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
-
-卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
-
-乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
-
-速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
-
-花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
-
-白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
-
-拟赦免近 800 人，以纪念白俄罗斯妇女年
-
-全白俄罗斯人民大会主席如何选举产生及其职权
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
-> 原文出處：[第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年](https://chn.belta.by/society/view/85-49836-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## 沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
-
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
-Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
-
-沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
-
-谢尔盖延科：议会大会青年工作重点聚焦保存历史记忆
-
-沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席
-
-谢尔盖延科：议会大会工作旨在取得具体成果、改善人民生活
-
-速滑运动员米格达列夫连续两站U23世界杯夺得三金
-
-“孩子们像备战世界锦标赛一样准备”：青少年舞者亮相“成为冠军！”大奖赛决赛
-
-花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
-
-最高拉达议员：乌克兰人无人可依靠，也无处获得保护
-
-水作为国际资源：联合国为何在阿布扎比召集世界领导人
-
-白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
-
-现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
-
-乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
-
-"白俄罗斯航空"计划2027年开通哪些航线
-
-法列伊在法国WTA-125赛事中获得第二名
-
-白俄罗斯队获悉2028年欧洲杯预选赛对手
-
-最高层级的"远弧"：总统周总结——阿曼和越南之行
-
-白俄罗斯约三分之二的公证行为已可远程办理
-
-卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
-
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
-
-"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
-
-越南为何能比世界其他地区增长更快？专家作答
-
-谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
-
-卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
-
-索拉在尤格拉俄罗斯杯冬季两项分站赛短距离比赛中获得第二名
-
-全白俄罗斯人民大会秘书处是什么，有哪些职能
-
-白俄罗斯二人组夺得"标准舞表演"世界冠军
-
-速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796638977_49835_big.jpg&q=75)
 
 白通社莫斯科12月7日电 白通社报道。白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一。白俄罗斯和俄罗斯联盟议会大会主席、俄罗斯国家杜马主席维亚切斯拉夫·沃洛金12月7日在莫斯科举行的议会大会会议上指出这一点。
@@ -664,27 +1284,27 @@ Monday, 7 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796572958_49811_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796651694_49846_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796561219_49807_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796649303_49844_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796500797_49791_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796647017_49843_medium.jpg&q=75)
 
-卡兰克维奇：白俄罗斯视多哥共和国为前景伙伴
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796641226_49839_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796503528_49793_medium.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796640927_49838_medium.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796502888_49792_medium.jpg&q=75)
-
-转基因山羊、农艺无人机与实验室：白俄罗斯现代农业工业综合体一览
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796415894_49780_medium.jpg&q=75)
-
-克拉斯诺亚尔斯克企业在白俄大宗用商品交易所 11 个月交易额增长 12 倍
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1796642687_49811_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
+卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
+
 noindex /noindex /noindex
+
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
+
+波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
 
 疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
 
@@ -692,13 +1312,11 @@ noindex /noindex /noindex
 
 乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
 
+速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
+
 花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
 
 白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
-
-拟赦免近 800 人，以纪念白俄罗斯妇女年
-
-全白俄罗斯人民大会主席如何选举产生及其职权
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
@@ -834,6 +1452,18 @@ Monday, 7 December 2026
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
 
+白俄罗斯队将在2028年欧洲足球锦标赛预选赛首战对阵罗马尼亚
+
+图尔钦会见下诺夫哥罗德州州长：拓展供货品类，推进“白俄罗斯村”落地
+
+白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
+白俄罗斯1至10月商品对外贸易额增至近869亿美元
+
 沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
 
 第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
@@ -874,20 +1504,6 @@ Monday, 7 December 2026
 
 卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
 
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
-
-"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
-
-越南为何能比世界其他地区增长更快？专家作答
-
-谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
-
-卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
-
-索拉在尤格拉俄罗斯杯冬季两项分站赛短距离比赛中获得第二名
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796636550_49833_big.jpg&q=75)
 
 白通社莫斯科12月7日电 白通社报道。俄罗斯国家杜马主席维亚切斯拉夫·沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席。12月7日，他的候选人资格在议会大会会议上获得一致支持。
@@ -900,6 +1516,8 @@ Monday, 7 December 2026
 
 ![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796645820_49842_medium.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796640958_49837_medium.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796636307_49832_medium.jpg&q=75)
@@ -908,15 +1526,19 @@ Monday, 7 December 2026
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796554564_49804_medium.jpg&q=75)
 
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796468814_49789_medium.jpg&q=75)
 
 白俄罗斯与巴基斯坦外长讨论加强最高级别和高级别接触
 
-白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
 
+卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
+
 noindex /noindex /noindex
+
+波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
 
 疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
 
@@ -928,7 +1550,7 @@ noindex /noindex /noindex
 
 花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
 
-拟赦免近 800 人，以纪念白俄罗斯妇女年
+白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
 
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
@@ -962,523 +1584,27 @@ noindex /noindex /noindex
 
 
 ---
-## 花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
+## https://chn.belta.by/society/view/-49825-2026/
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
-Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
-
-花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
-
-最高拉达议员：乌克兰人无人可依靠，也无处获得保护
-
-水作为国际资源：联合国为何在阿布扎比召集世界领导人
-
-白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
-
-现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
-
-乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
-
-"白俄罗斯航空"计划2027年开通哪些航线
-
-法列伊在法国WTA-125赛事中获得第二名
-
-白俄罗斯队获悉2028年欧洲杯预选赛对手
-
-最高层级的"远弧"：总统周总结——阿曼和越南之行
-
-白俄罗斯约三分之二的公证行为已可远程办理
-
-卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
-
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
-
-"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
-
-越南为何能比世界其他地区增长更快？专家作答
-
-谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
-
-卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
-
-索拉在尤格拉俄罗斯杯冬季两项分站赛短距离比赛中获得第二名
-
-全白俄罗斯人民大会秘书处是什么，有哪些职能
-
-白俄罗斯二人组夺得"标准舞表演"世界冠军
-
-速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
-
-农场、居民和自有果园：如何与生产商合作形成原料基地
-
-速滑运动员米格达列夫和西韦茨在加拿大U23世界杯第二站夺冠
-
-卢卡申科祝贺吉尔吉斯斯坦总统萨德尔·扎帕罗夫生日快乐
-
-卢卡申科确信白俄罗斯和芬兰两国人民将克服现有的"人为限制"
-
-卡兰克维奇：白俄罗斯视多哥共和国为前景伙伴
-
-疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796626854_49825_big.jpg&q=75)
-
-白通社明斯克12月7日电 白通社记者报道，白俄罗斯选手叶卡捷琳娜·安德烈耶娃和德米特里·布利诺夫在布达佩斯举行的国际花样滑冰比赛“冰上经典赛”上获得银牌。
-
-冰舞项目共有17对选手参赛。安德烈耶娃和布利诺夫在节奏舞和自由滑中合计得到169.81分，继乌克兰选手之后位列第二。中国组合获得第三名。白俄罗斯花样滑冰选手的下一场比赛将是12月24日至27日在明斯克举行的全国锦标赛。
-
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796629728_49817_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796624877_49819_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796624675_49818_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796623533_49816_medium.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796583107_49815_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796581983_49814_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
-
-noindex /noindex /noindex
-
-卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
-
-乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
-
-花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
-
-白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
-
-拟赦免近 800 人，以纪念白俄罗斯妇女年
-
-全白俄罗斯人民大会主席如何选举产生及其职权
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
-> 原文出處：[花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军](https://chn.belta.by/society/view/-49825-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+> 原文出處：[https://chn.belta.by/society/view/-49825-2026/](https://chn.belta.by/society/view/-49825-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
-## 最高拉达议员：乌克兰人无人可依靠，也无处获得保护
+## https://chn.belta.by/society/view/-49817-2026/
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
-Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
-
-最高拉达议员：乌克兰人无人可依靠，也无处获得保护
-
-水作为国际资源：联合国为何在阿布扎比召集世界领导人
-
-白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
-
-现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
-
-乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
-
-"白俄罗斯航空"计划2027年开通哪些航线
-
-法列伊在法国WTA-125赛事中获得第二名
-
-白俄罗斯队获悉2028年欧洲杯预选赛对手
-
-最高层级的"远弧"：总统周总结——阿曼和越南之行
-
-白俄罗斯约三分之二的公证行为已可远程办理
-
-卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
-
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
-
-"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
-
-越南为何能比世界其他地区增长更快？专家作答
-
-谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
-
-卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
-
-索拉在尤格拉俄罗斯杯冬季两项分站赛短距离比赛中获得第二名
-
-全白俄罗斯人民大会秘书处是什么，有哪些职能
-
-白俄罗斯二人组夺得"标准舞表演"世界冠军
-
-速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
-
-农场、居民和自有果园：如何与生产商合作形成原料基地
-
-速滑运动员米格达列夫和西韦茨在加拿大U23世界杯第二站夺冠
-
-卢卡申科祝贺吉尔吉斯斯坦总统萨德尔·扎帕罗夫生日快乐
-
-卢卡申科确信白俄罗斯和芬兰两国人民将克服现有的"人为限制"
-
-卡兰克维奇：白俄罗斯视多哥共和国为前景伙伴
-
-疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
-
-乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796629728_49817_big.jpg&q=75)
-
-白通社明斯克12月7日电 白通社报道，乌克兰人民议员阿尔乔姆·德米特鲁克在白通社《主题》项目中介绍了普通民众的情绪，指出乌克兰人民在自己的国家里无人可依靠，国内居民需要战争间歇，以便不再为自己生命担忧。
-
-这位议员提醒说，乌克兰人经历了许多震荡，包括危机、革命、国家政变。他强调：“今天我们处于极其复杂的境地，说身处国内的乌克兰公民能够根本改变什么、认清什么，是不正确的。为了让我们了解乌克兰公民客观真实的立场，他需要间歇。就像拳击回合之间需要休息，让他能抬起头，不只想着如何生存，字面意义上的生存。也就是说，普通乌克兰人应当回归较为正常的生活方式。许多长老、圣徒谈到苏联解体、乌克兰悲剧、战争开始等等。但他们也谈到必然到来的下一阶段，即我们的团结。拉夫连季·切尔尼戈夫斯基认为，俄罗斯、乌克兰和白俄罗斯就是神圣罗斯。这里我想说，乌克兰公民需要帮助。”
-
-他认为，乌克兰人被剥夺了果断行动的可能。阿尔乔姆·德米特鲁克说：“乌克兰公民被一个恐怖组织扣为人质：人们在街上被绑架，戴上手铐，在所谓的酷刑室遭受折磨，然后被押解、在枪口下送到前线，在那里丧命。今天乌克兰大多数人都想要和平。但为了让我们听到并看到这一点，他们需要帮助。乌克兰公民无人可依靠，无处获得保护和帮助。这样的机构应当是议会，因为这是所有乌克兰公民投票选出的机关。这总有一天会发生，但问题在于我们以什么代价、何时走到那一步。”
-
-这位议员说，国内选出合法总统的问题很现实，但近期不会解决。他认为：“这不可能。按今天已有的形式以及可能随之而来的形式举行选举，肯定不是近期能解决的问题。应当从乌克兰存在的建设性现实和实际问题出发。”
-
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796624877_49819_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796624675_49818_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796623533_49816_medium.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796583107_49815_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796581983_49814_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796580849_49813_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
-
-noindex /noindex /noindex
-
-卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
-
-花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
-
-白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
-
-拟赦免近 800 人，以纪念白俄罗斯妇女年
-
-全白俄罗斯人民大会主席如何选举产生及其职权
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
-> 原文出處：[最高拉达议员：乌克兰人无人可依靠，也无处获得保护](https://chn.belta.by/society/view/-49817-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+> 原文出處：[https://chn.belta.by/society/view/-49817-2026/](https://chn.belta.by/society/view/-49817-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
-## 水作为国际资源：联合国为何在阿布扎比召集世界领导人
+## https://chn.belta.by/politics/view/-49826-2026/
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
-Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
-
-最高拉达议员：乌克兰人无人可依靠，也无处获得保护
-
-水作为国际资源：联合国为何在阿布扎比召集世界领导人
-
-白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
-
-现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
-
-乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
-
-"白俄罗斯航空"计划2027年开通哪些航线
-
-法列伊在法国WTA-125赛事中获得第二名
-
-白俄罗斯队获悉2028年欧洲杯预选赛对手
-
-最高层级的"远弧"：总统周总结——阿曼和越南之行
-
-白俄罗斯约三分之二的公证行为已可远程办理
-
-卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
-
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
-
-"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
-
-越南为何能比世界其他地区增长更快？专家作答
-
-谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
-
-卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
-
-索拉在尤格拉俄罗斯杯冬季两项分站赛短距离比赛中获得第二名
-
-全白俄罗斯人民大会秘书处是什么，有哪些职能
-
-白俄罗斯二人组夺得"标准舞表演"世界冠军
-
-速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
-
-农场、居民和自有果园：如何与生产商合作形成原料基地
-
-速滑运动员米格达列夫和西韦茨在加拿大U23世界杯第二站夺冠
-
-卢卡申科祝贺吉尔吉斯斯坦总统萨德尔·扎帕罗夫生日快乐
-
-卢卡申科确信白俄罗斯和芬兰两国人民将克服现有的"人为限制"
-
-卡兰克维奇：白俄罗斯视多哥共和国为前景伙伴
-
-疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
-
-乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796627193_49826_big.jpg&q=75)
-
-水正成为国际安全、经济发展和国家稳定的关键因素之一。气候变化、水体污染、消费增长和淡水分布不均加剧了对水系统的压力，而安全饮用水的获取对数十亿人来说仍是问题。为加速解决这些问题，各国、国际组织、企业和科学界代表将于12月8日至10日在阿布扎比举行的联合国水资源会议上进行讨论。白俄罗斯也将参加此次峰会。
-
-正式而言，该活动名为联合国加速实现可持续发展目标6会议，即确保所有人获得水和卫生设施并对其进行合理管理。会议由联合国经济和社会事务部组织，阿联酋和塞内加尔担任共同主席。地点为阿布扎比国家展览中心。
-
-联合国数据反映了问题的规模：全球约21亿人无法获得安全管理的饮用水，34亿人缺乏安全管理的卫生服务。
-
-最令人担忧的例子之一是喀布尔局势。据专家评估，阿富汗首都正接近严重水危机：近十年来含水层水位下降30米，城市相当一部分水井已经干涸。若当前趋势持续，该市可能在近几年面临地下水资源完全枯竭。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2FDSC_6711_1.jpg&q=75)
-
-国际气候学家团队发现，与厄尔尼诺活跃相关的2023年和2024年创纪录炎热夏季，急剧减少了全球河流和湖泊的淡水储量，比近三十年典型值平均减少5%至10%。相关研究发表在《科学》杂志上。
-
-在地区层面，非洲、西伯利亚和亚洲受这些变化影响最小，而南美洲、欧洲和北美洲淡水储量减少最严重。
-
-联合国也警告全球淡水储量枯竭的威胁。世界气象组织专家指出，陆地水储量，即地下水、湖泊和河流、土壤、植被、冰和雪中所含水的总量，自2010年代中期以来持续减少。
-
-世界气象组织秘书长塞莱斯特·绍洛表示：“传统上，这些变化缓慢的储量充当地球的储蓄账户，是一种缓冲，让人度过不利年份，使个别干旱或旱季不会直接导致水危机。我们正在耗尽这个储蓄账户。自2014至2016年以来，陆地水储量呈减少趋势。”
-
-同时，水不仅用于满足人的基本需求。农业、能源、工业、城市运行和自然生态系统状态都依赖水。因此水议程直接关系粮食和能源安全、医疗卫生和经济发展。
-
-阿布扎比峰会将延续2023年纽约上届联合国水资源会议开启的全球对话。当时各国和伙伴提出了水资源行动议程，汇集800多项自愿承诺和倡议。下一阶段是推动其实际落实，确保必要投资、技术和国际合作。
-
-时间有限：距2030年可持续发展议程执行期限结束只剩几年。据联合国评估，可持续发展目标6的任何一项任务目前都未走上届时完全实现的轨道。
-
-会议日程围绕六场主题对话：“水为人”“水为繁荣”“水为地球”“水为合作”“多边进程中的水”和“水投资”。它们涵盖居民饮用水和卫生设施获取，以及共同水资源管理、生态系统保护、融资和新技术引进。
-
-投资占据特殊位置。供水和污水处理系统的建设与现代化、发展基础设施和引进现代技术需要大量资金。因此与会者打算研究如何吸引公共和私人融资、发展伙伴关系并将前景倡议转化为具体项目。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2FMGUK5873_result.jpg&q=75)
-
-另一个重要主题是跨界合作。河流、湖泊和地下含水层往往是多国共有的。一国作出的决定可能影响另一国的水质和水量，因此这类资源管理需要信息交流、协调方针和联合行动。
-
-据联合国数据，153个国家与其他国家共享跨界水资源。然而只有43个国家至少为其90%的跨界流域建立了运作中的合作机制。只有26个国家的此类机制覆盖所有共享水资源。这表明承认合作必要性与实际落实之间的差距仍然很大。
-
-然而跨界水资源不仅可能是潜在分歧的对象，也可能是加强国家间信任的基础。共同管理河流和湖泊需要定期信息交流、协调生态要求、开展研究和协调行动。这种实际工作不仅有助于防止可能的水争端，还能形成邻国间稳定的互动机制。
-
-公平分配财政负担问题在全球生态议程中占据重要位置。白俄罗斯总统亚历山大·卢卡申科2023年12月1日在迪拜世界气候行动峰会上提出了这一主题。
-
-白俄罗斯领导人表示：“不能一方面用制裁打压政治对手，另一方面又要求采取对国家经济代价高昂的决定，即关乎整个大气、所有地下水和世界海洋清洁的决定。”他还指出，对于尚未克服殖民历史后果的国家，没有相应国际支持，很难指望其采取大规模昂贵的气候措施。
-
-白俄罗斯当时呼吁考虑各国对环境的历史责任，确保为气候问题作出相称贡献，并加强对发展中国家和转型经济国家的支持。
-
-这一逻辑也适用于水议程。供水排水系统现代化、污水处理设施建设、水回用技术引进都需要大量投资。同时各国财政和技术能力差异巨大。因此国际合作不仅应规定共同生态目标，还应包括使资源有限国家在不损害自身发展的情况下实现目标的机制。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2Fnelnel.jpg&q=75)
-
-联合国秘书长安东尼奥·古特雷斯也谈到解决水问题需要国际支持。据他所说，水太常成为冲突源，但若管理得当，它能团结人并促进和平。
-
-安东尼奥·古特雷斯2026年3月22日世界水日致辞中说：“现在是各国政府增加投资、加强国家供水和卫生系统的时候了，办法是增强服务提供能力、培训人员和确保可靠融资。发达国家应分享技术、经验和资金，这些是建设安全、可持续和可靠供水与卫生基础设施所必需的。”
-
-对白俄罗斯而言，水议程有其特殊性。白俄罗斯拥有大量淡水储量，但资源存在本身并不消除合理利用、保护和维持水质的问题。地表水和地下水状况、供排水系统可靠性、基础设施现代化和适应气候变化后果都具有重要意义。
-
-根据白俄罗斯2025年编写的可持续发展目标国家自愿评估，全国99.2%居民可获得优质饮用水，而2022年该指标为97.1%。明斯克100%人口由地下水源供水。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F255661-19_1.jpg&q=75)
-
-亚历山大·卢卡申科2025年1月10日在明斯克自流井水供水启动仪式上强调：“有人说我们没有矿产。我们最大的矿产是清洁水。我已经说过，联合国某年评估水质，我记得我国和克罗地亚的水最干净。因此为近两百万人口的大都市提供完全自流井水，是我们这一代人的伟大功绩。很少有人，我甚至不知道有哪些国家能如此关心人民地处理这个问题。我们本可以轻松维持现状。我们曾有好的水，但如今做出了极好的水。现在明斯克像任何村庄一样生活，而村庄都靠水井生活。这是非常严肃的项目，我想明斯克人会评价它。这是大事。”
-
-白俄罗斯境内有2万多条河流和水道，总长超过9.06万公里，还有1万多个湖泊。最大河流包括第聂伯河、别列津纳河、普季奇河、普里皮亚季河和涅曼河。例如第聂伯河境内长704公里，全长2021公里。普里皮亚季河分别为500公里和761公里，涅曼河为471公里和937公里。这直观表明白俄罗斯水系统相当一部分与跨界流域相关。因此水资源国际合作对白俄罗斯不是抽象话题，而是实际需要。水体状况不仅取决于国界内行动，也取决于整个流域进程。这使水文信息交流、联合监测和与邻国协调环保措施变得重要。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-11-01-Images%2F870-3_1.jpg&q=75)
-
-会议前夕，白俄罗斯加入了由联合国欧洲经济委员会《水与健康议定书》和世卫组织欧洲区域办事处实施的“人人享有可持续供水和卫生系统”倡议。共有17个国家在该倡议框架内提出了具体自愿承诺。
-
-白俄罗斯的承诺规定支持科学研究，以加强提高供水和卫生系统韧性措施的证据基础。这指的是该领域决策应以研究结果和可靠数据为依据，系统本身应能在新气候、基础设施等挑战下可靠运行。
-
-该倡议规定各国宣布的行动将在2028年下届联合国水资源会议或2030年前落实。因此参与其中不仅是意向声明，也是今后实际工作的方向。
-
-会议不打算缔结新的具有法律约束力的水资源分配国际条约。其任务是推动已商定国际目标的落实，查明障碍，凝聚各国和伙伴努力，吸引投资并确定今后工作方向。
-
-成果文件将是会议共同主席阿联酋和塞内加尔的总结。其中应反映与会者立场和加速实现可持续发展目标6的集体行动方向。
-
-下届联合国水资源会议计划于2028年在杜尚别举行。因此阿布扎比会议不是孤立事件，而是更长期工作的中间阶段。其成效不取决于发言和声明数量，而取决于所提解决方案能否转化为国家规划、联合项目和人民生活的实际变化。
-
-对白俄罗斯而言，参与这一议程意味着有机会介绍本国水资源管理经验、标明国家优先方向，并在科学、监测和跨界水体保护领域发展合作。归根结底，水是不承认国界的资源，因此其保护和合理利用需要所有利益相关方的责任和协调行动。
-
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796554564_49804_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796468814_49789_medium.jpg&q=75)
-
-白俄罗斯与巴基斯坦外长讨论加强最高级别和高级别接触
-
-白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796377445_49772_medium.jpg&q=75)
-
-未来国际关系专业人才参加白俄罗斯外交部研讨会
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796330011_49767_medium.jpg&q=75)
-
-白俄罗斯大使与土耳其外交部副部长总结 2026 年两国协作成果
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1796330418_49768_medium.jpg&q=75)
-
-外交部：北约向白俄罗斯边境集结兵力是通往欧洲更大冲突之路
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
-
-noindex /noindex /noindex
-
-卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
-
-花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
-
-拟赦免近 800 人，以纪念白俄罗斯妇女年
-
-全白俄罗斯人民大会主席如何选举产生及其职权
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
-> 原文出處：[水作为国际资源：联合国为何在阿布扎比召集世界领导人](https://chn.belta.by/politics/view/-49826-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+> 原文出處：[https://chn.belta.by/politics/view/-49826-2026/](https://chn.belta.by/politics/view/-49826-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
-## 白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
+## https://chn.belta.by/society/view/-49819-2026/
 
-![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
-
-Monday, 7 December 2026
-
-![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
-
-速滑运动员米格达列夫连续两站U23世界杯夺得三金
-
-“孩子们像备战世界锦标赛一样准备”：青少年舞者亮相“成为冠军！”大奖赛决赛
-
-花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
-
-最高拉达议员：乌克兰人无人可依靠，也无处获得保护
-
-水作为国际资源：联合国为何在阿布扎比召集世界领导人
-
-白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
-
-现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
-
-乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
-
-"白俄罗斯航空"计划2027年开通哪些航线
-
-法列伊在法国WTA-125赛事中获得第二名
-
-白俄罗斯队获悉2028年欧洲杯预选赛对手
-
-最高层级的"远弧"：总统周总结——阿曼和越南之行
-
-白俄罗斯约三分之二的公证行为已可远程办理
-
-卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
-
-波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
-
-"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
-
-越南为何能比世界其他地区增长更快？专家作答
-
-谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
-
-卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
-
-索拉在尤格拉俄罗斯杯冬季两项分站赛短距离比赛中获得第二名
-
-全白俄罗斯人民大会秘书处是什么，有哪些职能
-
-白俄罗斯二人组夺得"标准舞表演"世界冠军
-
-速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
-
-农场、居民和自有果园：如何与生产商合作形成原料基地
-
-速滑运动员米格达列夫和西韦茨在加拿大U23世界杯第二站夺冠
-
-卢卡申科祝贺吉尔吉斯斯坦总统萨德尔·扎帕罗夫生日快乐
-
-卢卡申科确信白俄罗斯和芬兰两国人民将克服现有的"人为限制"
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796624877_49819_big.jpg&q=75)
-
-白通社明斯克12月7日电 白通社记者报道，白俄罗斯选手杰尼斯·拉扎维克在葡萄牙举行的欧洲国际象棋锦标赛快棋项目中夺冠。
-
-共有150名棋手参加快棋比赛。拉扎维克赢下八局、三局弈和，在11轮可能得分中得到9.5分，排名第一。另一位白俄罗斯选手阿尔乔姆·斯特里布克进入前25名。马克西姆·察鲁克和维亚切斯拉夫·扎鲁比茨基也代表白俄罗斯在葡萄牙参赛。12月7日，参赛者将争夺超快棋（闪电战）奖牌。
-
-![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796632183_49831_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796630726_49830_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796628974_49829_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796626854_49825_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796629728_49817_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796624675_49818_medium.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
-
-noindex /noindex /noindex
-
-疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
-
-卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
-
-乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
-
-花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
-
-白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
-
-拟赦免近 800 人，以纪念白俄罗斯妇女年
-
-全白俄罗斯人民大会主席如何选举产生及其职权
-
-![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
-
-![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
-> 原文出處：[白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军](https://chn.belta.by/society/view/-49819-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+> 原文出處：[https://chn.belta.by/society/view/-49819-2026/](https://chn.belta.by/society/view/-49819-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
@@ -1518,45 +1644,9 @@ noindex /noindex /noindex
 
 
 ---
-## https://chn.belta.by/economics/view/-49811-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/-49811-2026/](https://chn.belta.by/economics/view/-49811-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49809-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49809-2026/](https://chn.belta.by/society/view/-49809-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
 ## https://chn.belta.by/president/view/-49810-2026/
 
 > 原文出處：[https://chn.belta.by/president/view/-49810-2026/](https://chn.belta.by/president/view/-49810-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49808-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49808-2026/](https://chn.belta.by/society/view/-49808-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/economics/view/-49807-2026/
-
-> 原文出處：[https://chn.belta.by/economics/view/-49807-2026/](https://chn.belta.by/economics/view/-49807-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49806-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49806-2026/](https://chn.belta.by/society/view/-49806-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49805-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49805-2026/](https://chn.belta.by/society/view/-49805-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
@@ -1566,9 +1656,9 @@ noindex /noindex /noindex
 
 
 ---
-## https://chn.belta.by/president/view/-49803-2026/
+## https://chn.belta.by/society/view/-49808-2026/
 
-> 原文出處：[https://chn.belta.by/president/view/-49803-2026/](https://chn.belta.by/president/view/-49803-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+> 原文出處：[https://chn.belta.by/society/view/-49808-2026/](https://chn.belta.by/society/view/-49808-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
@@ -1605,15 +1695,3 @@ noindex /noindex /noindex
 ## https://chn.belta.by/politics/view/-49787-2026/
 
 > 原文出處：[https://chn.belta.by/politics/view/-49787-2026/](https://chn.belta.by/politics/view/-49787-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/-49775-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/-49775-2026/](https://chn.belta.by/society/view/-49775-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
-
-
----
-## https://chn.belta.by/society/view/800-49774-2026/
-
-> 原文出處：[https://chn.belta.by/society/view/800-49774-2026/](https://chn.belta.by/society/view/800-49774-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有

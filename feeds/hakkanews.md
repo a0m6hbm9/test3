@@ -4634,88 +4634,6 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 
 
 ---
-## 雀巢「啟賦奶粉」恐用到含菌原料　下架兩批號、8.3萬罐 - 客新聞 HakkaNews
-
-*2026-01-08*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-08-0.webp&q=75)
-
-【生活中心／綜合報導】 國際食品大廠雀巢（Nestlé）嬰兒奶粉檢出仙人掌桿菌，多國召回 。衛生福利部食品藥物管理署今天（8日）表示，台灣雖未販售問題批次，但因無法排除是否使用到問題原料，預防性下架倆批號、總共8萬3496罐。
-
-食藥署副署長蔡淑貞說，台灣雀巢公司今天自主通報，經與總公司聯繫後，發現去年進口的兩批號產品，「無法排除使用到可能受源自仙人掌桿菌物質污染的原料，」基於對消費者健康安全的重視，啟動預防性自主下架。
-
-根據食藥署提供資訊，台灣雀巢預防性自主下架產品分別為「啟賦幼兒成長專用配方（產品批號51690017C1）」、「啟賦幼童成長專用配方（產品批號51680017C2）」，總共8萬3496罐。
-
-國際食品大廠雀巢嬰兒奶粉傳出品質疑慮，目前歐洲至少12國召回。根據雀巢官網聲明，例行監測時，在生產線部分區域檢出「仙人掌桿菌（Bacillus cereus）」，追查發現來自供應商的微量原料、花生四烯酸油（Arachidonic acid oil）遭污染。
-
-蔡淑貞提醒，如果民眾買到前述批號產品，「請立即停止食用」，仙人掌桿菌毒素（cereulide）為仙人掌桿菌（Bacillus cereus）可能產生的毒素，耐熱且不易經烹調破壞。如果攝入，可能出現噁心、嘔吐及脹氣等症狀。
-
-林口長庚醫院臨床毒物中心主任顏宗海表示，仙人掌桿菌在環境中分布廣泛，食品加工過程中，若加熱溫度不足，未能殺滅仙人掌桿菌孢子，或加熱後食品放置在室溫下的時間過長，孢子萌發促使仙人掌桿菌大量繁殖並產生毒素，導致食品中毒。
-
-仙人掌桿菌引起中毒症狀可分為「嘔吐型」及「腹瀉型」兩類。顏宗海指出，「嘔吐型」的潛伏期較短，約30分鐘到6小時就會發作，症狀有噁心及嘔吐等；「腹瀉型」的潛伏期較長，約6到15小時，症狀有腹瀉及腹痛，以腸炎表現為主。
-
-顏宗海提醒，嬰幼兒的抵抗力較弱，若不小心吃下受污染食品，症狀會比大人嚴重很多，除了急性腸胃炎，最嚴重還可能引發敗血症，且仙人掌桿菌毒素耐熱、不易經烹調破壞，這是為什麼業者要回收。
-
-食藥署提醒，食品業者應依據《食品安全衛生管理法》第7條，落實自主管理，若發現產品有危害衛生安全疑慮，應即主動停止販賣及回收並通報所在地衛生局。
-
-![台灣雀巢預防性自主下架產品](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-08-page-0001-2.webp&q=75)
-
-![憂遭仙人掌桿菌污染產生毒素 雀巢全球召回多款嬰兒配方奶粉](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-07-sma0jpg.webp&q=75)
-
-![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
-
-![嗶！桃園捷運行動支付升級 明年3月全線閘門可刷手機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-54242452.webp&q=75)
-
-![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
-
-![竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-218.webp&q=75)
-
-![後生文學獎投稿427件創新高 評審肯定年輕人書寫自己的時代](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-3.webp&q=75)
-
-![全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796629780.webp&q=75)
-
-![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
-
-![客座教授安烈炫／黃賢強：從抵制美貨運動認識華人社會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0-4.webp&q=75)
-
-![勞工紓困貸款12/18起開辦 每人最高可貸10萬元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F09%2FDSC09752-2-jpg.webp&q=75)
-
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
-
-![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
-
-![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
-
-![【詐騙】Threads流傳當選市長就送筆電？留言加LINE好友？當心釣魚網站！假客服誘騙轉帳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Ffnet.webp&q=75)
-
-![【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796381338435.webp&q=75)
-
-![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
-
-![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
-
-![迎2027第一道曙光 阿里山觀日列車12/10開放預約購票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
-
-![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1.webp&q=75)
-
-![【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796290360243.webp&q=75)
-
-![2027連假雙鐵搶票日一次看！農曆春節車票1/4、1/5開賣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-202620271-41-5-1.webp&q=75)
-
-![澎湖冬日農村小旅行走進南寮社區 捏雞母狗、吃傳統米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796289377-e1796289653639.webp&q=75)
-
-![12/14「雙子座流星雨」登場 平安夜迎接最大滿月](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-8dd759f3-c153-4f96-b220-0389bc781b94.webp&q=75)
-
-![中美館推無階梯漫遊地圖 輪椅、嬰兒車皆可通](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286671-e1796287063233.webp&q=75)
-
-![行憲及元旦連假國道避塞攻略！好走時段、易塞路段一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286620.webp&q=75)
-
-> 原文出處：[雀巢「啟賦奶粉」恐用到含菌原料　下架兩批號、8.3萬罐 - 客新聞 HakkaNews](https://hakkanews.tw/2026/01/08/253011/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
 ## 27位客家後生海外實習　芎林青年蹲點馬來西亞「開發網路遊戲」 - 客新聞 HakkaNews
 
 *2026-12-04*
@@ -4815,6 +4733,88 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 ![【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796290360243.webp&q=75)
 
 > 原文出處：[27位客家後生海外實習　芎林青年蹲點馬來西亞「開發網路遊戲」 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/04/315979/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
+## 雀巢「啟賦奶粉」恐用到含菌原料　下架兩批號、8.3萬罐 - 客新聞 HakkaNews
+
+*2026-01-08*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-08-0.webp&q=75)
+
+【生活中心／綜合報導】 國際食品大廠雀巢（Nestlé）嬰兒奶粉檢出仙人掌桿菌，多國召回 。衛生福利部食品藥物管理署今天（8日）表示，台灣雖未販售問題批次，但因無法排除是否使用到問題原料，預防性下架倆批號、總共8萬3496罐。
+
+食藥署副署長蔡淑貞說，台灣雀巢公司今天自主通報，經與總公司聯繫後，發現去年進口的兩批號產品，「無法排除使用到可能受源自仙人掌桿菌物質污染的原料，」基於對消費者健康安全的重視，啟動預防性自主下架。
+
+根據食藥署提供資訊，台灣雀巢預防性自主下架產品分別為「啟賦幼兒成長專用配方（產品批號51690017C1）」、「啟賦幼童成長專用配方（產品批號51680017C2）」，總共8萬3496罐。
+
+國際食品大廠雀巢嬰兒奶粉傳出品質疑慮，目前歐洲至少12國召回。根據雀巢官網聲明，例行監測時，在生產線部分區域檢出「仙人掌桿菌（Bacillus cereus）」，追查發現來自供應商的微量原料、花生四烯酸油（Arachidonic acid oil）遭污染。
+
+蔡淑貞提醒，如果民眾買到前述批號產品，「請立即停止食用」，仙人掌桿菌毒素（cereulide）為仙人掌桿菌（Bacillus cereus）可能產生的毒素，耐熱且不易經烹調破壞。如果攝入，可能出現噁心、嘔吐及脹氣等症狀。
+
+林口長庚醫院臨床毒物中心主任顏宗海表示，仙人掌桿菌在環境中分布廣泛，食品加工過程中，若加熱溫度不足，未能殺滅仙人掌桿菌孢子，或加熱後食品放置在室溫下的時間過長，孢子萌發促使仙人掌桿菌大量繁殖並產生毒素，導致食品中毒。
+
+仙人掌桿菌引起中毒症狀可分為「嘔吐型」及「腹瀉型」兩類。顏宗海指出，「嘔吐型」的潛伏期較短，約30分鐘到6小時就會發作，症狀有噁心及嘔吐等；「腹瀉型」的潛伏期較長，約6到15小時，症狀有腹瀉及腹痛，以腸炎表現為主。
+
+顏宗海提醒，嬰幼兒的抵抗力較弱，若不小心吃下受污染食品，症狀會比大人嚴重很多，除了急性腸胃炎，最嚴重還可能引發敗血症，且仙人掌桿菌毒素耐熱、不易經烹調破壞，這是為什麼業者要回收。
+
+食藥署提醒，食品業者應依據《食品安全衛生管理法》第7條，落實自主管理，若發現產品有危害衛生安全疑慮，應即主動停止販賣及回收並通報所在地衛生局。
+
+![台灣雀巢預防性自主下架產品](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-08-page-0001-2.webp&q=75)
+
+![憂遭仙人掌桿菌污染產生毒素 雀巢全球召回多款嬰兒配方奶粉](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-07-sma0jpg.webp&q=75)
+
+![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
+
+![嗶！桃園捷運行動支付升級 明年3月全線閘門可刷手機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-54242452.webp&q=75)
+
+![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
+
+![竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-218.webp&q=75)
+
+![後生文學獎投稿427件創新高 評審肯定年輕人書寫自己的時代](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-3.webp&q=75)
+
+![全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796629780.webp&q=75)
+
+![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
+
+![客座教授安烈炫／黃賢強：從抵制美貨運動認識華人社會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0-4.webp&q=75)
+
+![勞工紓困貸款12/18起開辦 每人最高可貸10萬元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F09%2FDSC09752-2-jpg.webp&q=75)
+
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+
+![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
+
+![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
+
+![【詐騙】Threads流傳當選市長就送筆電？留言加LINE好友？當心釣魚網站！假客服誘騙轉帳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Ffnet.webp&q=75)
+
+![【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796381338435.webp&q=75)
+
+![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
+
+![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
+
+![迎2027第一道曙光 阿里山觀日列車12/10開放預約購票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
+
+![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1.webp&q=75)
+
+![【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796290360243.webp&q=75)
+
+![2027連假雙鐵搶票日一次看！農曆春節車票1/4、1/5開賣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-202620271-41-5-1.webp&q=75)
+
+![澎湖冬日農村小旅行走進南寮社區 捏雞母狗、吃傳統米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796289377-e1796289653639.webp&q=75)
+
+![12/14「雙子座流星雨」登場 平安夜迎接最大滿月](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-8dd759f3-c153-4f96-b220-0389bc781b94.webp&q=75)
+
+![中美館推無階梯漫遊地圖 輪椅、嬰兒車皆可通](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286671-e1796287063233.webp&q=75)
+
+![行憲及元旦連假國道避塞攻略！好走時段、易塞路段一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286620.webp&q=75)
+
+> 原文出處：[雀巢「啟賦奶粉」恐用到含菌原料　下架兩批號、8.3萬罐 - 客新聞 HakkaNews](https://hakkanews.tw/2026/01/08/253011/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
@@ -5260,86 +5260,6 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 
 
 ---
-## 2024年不分區立委名單出爐　藍綠白囊括34席次 - 客新聞 HakkaNews
-
-*2024-01-16*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%259B%258A%25E6%258B%25AC34%25E5%25B8%25AD%25E6%25AC%25A1-jpg.webp&q=75)
-
-【蘇佑昇／綜合報導】第十六任總統副總統與第十一屆立法委員選舉結果於1月13日晚間出爐，中央選舉委員會公布，本次共選出113立委席次，分別是79位區域立委，以及34位不分區立委，其中政黨票34席不分區立委席次，分別由國民黨拿下13席、民進黨13席、台灣民眾黨8席；本次政黨票三足鼎立，其他小黨全因政黨票未過5％門檻，全軍覆沒，未取得任何席次。
-
-民進黨不分區立委當選人，分別是第一順位的林月琴、第二順位的沈伯洋，接續是張雅琳、洪申翰、羅美玲、游錫堃、范雲、柯建銘、沈發惠、莊瑞雄、林楚茵、郭昱晴；而選前民進黨喊出的「搶救王義川」（排序不分區第14），因為婦女的保障名額須達1/2，因此依法律規定，排名第13的王正旭（男性）、排名第14的王義川（男性）被直接跳過，接續排名第12的郭昱晴之後，最後一席民進黨不分區席次，由排名第15的現任不分區陳培瑜（女性）順位當選，陳培瑜的位置，是2023年遞補出任海委會主委管碧玲的缺額，接下來未來4年陳培瑜將續留國會殿堂。
-
-國民黨不分區立委，共取得13席次，分別是第一順位的韓國瑜、第二順位的柯志恩、接續是葛如鈞、翁曉玲、陳菁徽、吳宗憲、林倩綺、陳永康、許宇甄、謝龍介、蘇清泉、張嘉郡、王育敏。
-
-台灣民眾黨不分區立委名單，共取得8席次，分別是第一順位的黃珊珊、第二順位的黃國昌、接續是陳昭姿、吳春城、麥玉珍、林國成、林憶君、張啓楷。
-
-本屆不分區立委共34席次，全由民進黨、國民黨、台灣民眾黨全數拿下，民進黨政黨票獲得4,981,060票，得票率 36.16 ％（扣除其他未達5％得票率後，得票率自動進位成38.96%）、國民黨政黨票獲得4,764,293票 ，得票率34.58％（扣除其他未達5％得票率後，得票率自動進位成37.26 %）、台灣民眾黨政黨票獲得3,040,334票 ，得票率22.07％（扣除其他未達5％得票率後，得票率自動進位成23.78%）。
-
-民進黨不分區委員當選名單（共13位）： （紅色標註為當選者）
-
-國民黨不分區委員當選名單（共13位）： （紅色標註為當選者）
-
-台灣民眾黨不分區委員當選名單（共8位）： （紅色標註為當選者）
-
-2024年全台區域立委 最新當選完整名單、得票率一覽表
-
-立法院大洗牌59人連任、54人新任 國民黨新人增加最多
-
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
-
-![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
-
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
-
-![台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75)
-
-![何來美／從藍綠白競合看今年選局](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1.webp&q=75)
-
-![六都選前之夜一次看！張善政改開12HR直播 黃世杰熱鬧辦「前夜祭」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-5.webp&q=75)
-
-![選戰倒數！沈伯洋取消選前之夜 蔣萬安說願讓市府路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-1.webp&q=75)
-
-![北市選前之夜隔5.7公里尬場 沈伯洋攻仁愛路、蔣萬安登上凱道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-1795522379050.webp&q=75)
-
-![何來美／歷來台北市長選舉的流變](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-21-1795235998674.webp&q=75)
-
-![台灣客社等20民團駁「兩岸和平倡議」 嚴正譴責：假和平，真統戰！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-1-6.webp&q=75)
-
-![新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1-4.webp&q=75)
-
-![竹北市長選舉政見會 藍綠白攻防交通與社福](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-2026-1.webp&q=75)
-
-![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
-
-![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
-
-![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
-
-![來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-03-ncc-3.webp&q=75)
-
-![美公布301關稅我為最低級別「15%不疊加」 政院：有信心維持](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-301-1.webp&q=75)
-
-![施振榮代表出席深圳APEC 總統府：若遭不公待遇將要求更正](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-12-apec1.webp&q=75)
-
-![立院試辦AI宣讀法案 《失智症基本法》15案70分鐘讀完、省近半時間【影】](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-ai-0.webp&q=75)
-
-![邀後生參與公共事務 客委會第2屆青年諮詢委員招募至11/20止](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-0.webp&q=75)
-
-![國安基金拍板進場護盤 金管會祭「限空令」提出五大救市措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-1-2.webp&q=75)
-
-![黃之鋒再遭判囚10年 歐盟、英美齊聲譴責籲立即釋放](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-file-1793962716.webp&q=75)
-
-![台股一早暴跌3700點 金管會下午提救市、不排除祭「限空令」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-file-1793943737.webp&q=75)
-
-![黃之鋒被控「勾結外國勢力」遭判囚10年 陸委會籲停止迫害](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-04-2026-09-04-143034.webp&q=75)
-
-> 原文出處：[2024年不分區立委名單出爐　藍綠白囊括34席次 - 客新聞 HakkaNews](https://hakkanews.tw/2024/01/16/100958/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
 ## 宋廷棟出任客傳會董事長　喊話客家共同戰線「We Are One」 - 客新聞 HakkaNews
 
 *2026-01-12*
@@ -5431,6 +5351,86 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 ![講客電臺現身台北燈節！歌手主持人客語唱跳 民眾驚艷：原來那麼潮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-27-1-3.webp&q=75)
 
 > 原文出處：[宋廷棟出任客傳會董事長　喊話客家共同戰線「We Are One」 - 客新聞 HakkaNews](https://hakkanews.tw/2026/01/12/253501/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
+## 2024年不分區立委名單出爐　藍綠白囊括34席次 - 客新聞 HakkaNews
+
+*2024-01-16*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%259B%258A%25E6%258B%25AC34%25E5%25B8%25AD%25E6%25AC%25A1-jpg.webp&q=75)
+
+【蘇佑昇／綜合報導】第十六任總統副總統與第十一屆立法委員選舉結果於1月13日晚間出爐，中央選舉委員會公布，本次共選出113立委席次，分別是79位區域立委，以及34位不分區立委，其中政黨票34席不分區立委席次，分別由國民黨拿下13席、民進黨13席、台灣民眾黨8席；本次政黨票三足鼎立，其他小黨全因政黨票未過5％門檻，全軍覆沒，未取得任何席次。
+
+民進黨不分區立委當選人，分別是第一順位的林月琴、第二順位的沈伯洋，接續是張雅琳、洪申翰、羅美玲、游錫堃、范雲、柯建銘、沈發惠、莊瑞雄、林楚茵、郭昱晴；而選前民進黨喊出的「搶救王義川」（排序不分區第14），因為婦女的保障名額須達1/2，因此依法律規定，排名第13的王正旭（男性）、排名第14的王義川（男性）被直接跳過，接續排名第12的郭昱晴之後，最後一席民進黨不分區席次，由排名第15的現任不分區陳培瑜（女性）順位當選，陳培瑜的位置，是2023年遞補出任海委會主委管碧玲的缺額，接下來未來4年陳培瑜將續留國會殿堂。
+
+國民黨不分區立委，共取得13席次，分別是第一順位的韓國瑜、第二順位的柯志恩、接續是葛如鈞、翁曉玲、陳菁徽、吳宗憲、林倩綺、陳永康、許宇甄、謝龍介、蘇清泉、張嘉郡、王育敏。
+
+台灣民眾黨不分區立委名單，共取得8席次，分別是第一順位的黃珊珊、第二順位的黃國昌、接續是陳昭姿、吳春城、麥玉珍、林國成、林憶君、張啓楷。
+
+本屆不分區立委共34席次，全由民進黨、國民黨、台灣民眾黨全數拿下，民進黨政黨票獲得4,981,060票，得票率 36.16 ％（扣除其他未達5％得票率後，得票率自動進位成38.96%）、國民黨政黨票獲得4,764,293票 ，得票率34.58％（扣除其他未達5％得票率後，得票率自動進位成37.26 %）、台灣民眾黨政黨票獲得3,040,334票 ，得票率22.07％（扣除其他未達5％得票率後，得票率自動進位成23.78%）。
+
+民進黨不分區委員當選名單（共13位）： （紅色標註為當選者）
+
+國民黨不分區委員當選名單（共13位）： （紅色標註為當選者）
+
+台灣民眾黨不分區委員當選名單（共8位）： （紅色標註為當選者）
+
+2024年全台區域立委 最新當選完整名單、得票率一覽表
+
+立法院大洗牌59人連任、54人新任 國民黨新人增加最多
+
+![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
+
+![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
+
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+
+![台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75)
+
+![何來美／從藍綠白競合看今年選局](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1.webp&q=75)
+
+![六都選前之夜一次看！張善政改開12HR直播 黃世杰熱鬧辦「前夜祭」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-5.webp&q=75)
+
+![選戰倒數！沈伯洋取消選前之夜 蔣萬安說願讓市府路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-1.webp&q=75)
+
+![北市選前之夜隔5.7公里尬場 沈伯洋攻仁愛路、蔣萬安登上凱道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-1795522379050.webp&q=75)
+
+![何來美／歷來台北市長選舉的流變](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-21-1795235998674.webp&q=75)
+
+![台灣客社等20民團駁「兩岸和平倡議」 嚴正譴責：假和平，真統戰！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-1-6.webp&q=75)
+
+![新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1-4.webp&q=75)
+
+![竹北市長選舉政見會 藍綠白攻防交通與社福](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-2026-1.webp&q=75)
+
+![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
+
+![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
+
+![選後內閣小改組？張惇涵：任命權在總統、行政團隊不因此怠慢](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F03%2F2026-03-13-596ff2e4-cba1-4148-b67f-7850799f773d0.webp&q=75)
+
+![來電拜票顯示境外恐有詐 打詐中心：不接不回、善用阻擋APP、撥打165](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-03-ncc-3.webp&q=75)
+
+![美公布301關稅我為最低級別「15%不疊加」 政院：有信心維持](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-301-1.webp&q=75)
+
+![施振榮代表出席深圳APEC 總統府：若遭不公待遇將要求更正](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-12-apec1.webp&q=75)
+
+![立院試辦AI宣讀法案 《失智症基本法》15案70分鐘讀完、省近半時間【影】](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-ai-0.webp&q=75)
+
+![邀後生參與公共事務 客委會第2屆青年諮詢委員招募至11/20止](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-0.webp&q=75)
+
+![國安基金拍板進場護盤 金管會祭「限空令」提出五大救市措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-1-2.webp&q=75)
+
+![黃之鋒再遭判囚10年 歐盟、英美齊聲譴責籲立即釋放](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-file-1793962716.webp&q=75)
+
+![台股一早暴跌3700點 金管會下午提救市、不排除祭「限空令」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-file-1793943737.webp&q=75)
+
+![黃之鋒被控「勾結外國勢力」遭判囚10年 陸委會籲停止迫害](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-04-2026-09-04-143034.webp&q=75)
+
+> 原文出處：[2024年不分區立委名單出爐　藍綠白囊括34席次 - 客新聞 HakkaNews](https://hakkanews.tw/2024/01/16/100958/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---

@@ -1,3 +1,23 @@
+## The Odyssey leads Golden Globes field with nine nominations
+
+*2026-12-07*
+
+Christopher Nolan's epic adventure, The Odyssey, has dominated nominations for the 84th annual Golden Globe Awards, securing nine nods to strengthen its position as an early Oscars favourite.
+
+> 原文出處：[The Odyssey leads Golden Globes field with nine nominations](https://www.abc.net.au/news/2026-12-08/golden-globes-nominees-announced-the-odyssey/107462440)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Tennis champ claims Australia's top tennis honour for fifth year
+
+*2026-12-07*
+
+Alex de Minaur has joined the great Ash Barty as a record five-time Newcombe Medal winner after claiming the 2026 award.
+
+> 原文出處：[Tennis champ claims Australia's top tennis honour for fifth year](https://www.abc.net.au/news/2026-12-08/alex-de-minaur/107472310)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Search for missing Malaysia Airlines flight MH370 resumes
 
 *2026-12-07*
@@ -225,23 +245,3 @@ Gadi Eisenkot is poised to become Israel's next leader, marking the end to Benja
 Fewer than half of the social and affordable homes the Tasmanian government said it would build by mid-next year have been completed, a new report shows.
 
 > 原文出處：[Target missed on way to 10,000 social and affordable homes commitment](https://www.abc.net.au/news/2026-12-07/tasmania-progress-on-social-affordable-housing-target-slows/107469584)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man found not guilty of mother's attempted murder due to mental impairment
-
-*2026-12-07｜Monte Bovill*
-
-A Canberra man who stabbed his mother 16 times has been found not guilty of attempted murder due to mental impairment, with the court finding he "did not know the conduct was wrong".
-
-> 原文出處：[Man found not guilty of mother's attempted murder due to mental impairment](https://www.abc.net.au/news/2026-12-07/act-man-not-guilty-mothers-attempted-murder-mental-impairment/107468910)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Some kind of monster': Sydney serial rapist jailed for 34 years
-
-*2026-12-07｜Jamie McKinnell*
-
-Glenn Gary Cameron sexually assaulted eight women on nights between 1991 and 1993 after luring them to secluded areas in Moore Park and the inner west.
-
-> 原文出處：['Some kind of monster': Sydney serial rapist jailed for 34 years](https://www.abc.net.au/news/2026-12-07/glenn-gary-cameron-known-as-moore-park-rapist-jailed-34-years/107470878)｜授權：版權屬澳洲廣播公司（ABC）及公眾

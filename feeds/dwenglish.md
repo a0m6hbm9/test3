@@ -1,3 +1,43 @@
+## Far-right AfD takes aim at Germany's Holocaust remembrance culture
+
+*2026-12-07*
+
+Germany wanted to learn from the crimes of Nazism. But as the Alternative for Germany (AfD) gains political clout, historians, survivors and minority groups are worried about how the past is being questioned.
+
+> 原文出處：[Far-right AfD takes aim at Germany's Holocaust remembrance culture](https://www.dw.com/en/far-right-afd-takes-aim-at-germany-s-holocaust-remembrance-culture/a-80159376?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Europe drives global arms sales to a record high
+
+*2026-12-07*
+
+Every European arms maker in a global top 100 ranking increased its military sales in 2025. Meanwhile, two US firms focused on military AI made their debut to the list of weapon makers grew faster than any other company.
+
+> 原文出處：[Europe drives global arms sales to a record high](https://www.dw.com/en/europe-drives-global-arms-sales-to-a-record-high/a-80158880?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Taliban crackdown forces Afghan women into informal jobs
+
+*2026-12-07*
+
+Millions of Afghan women face shrinking opportunities under Taliban rule. Yet, some are building livelihoods through handicrafts, carpet weaving and small businesses to support their families.
+
+> 原文出處：[Taliban crackdown forces Afghan women into informal jobs](https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany-China diplomacy stuck on trade tensions, Russia support
+
+*2026-12-07*
+
+Germany's foreign minister is visiting Beijing, with trade imbalances, access to rare earths and China's support for Russia dominating the agenda.
+
+> 原文出處：[Germany-China diplomacy stuck on trade tensions, Russia support](https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Nigeria is declared free of Ebola virus, WHO confirms
 
 *2026-12-07*
@@ -165,36 +205,6 @@ Ukraine's president is making a surprise visit to boost ties with London. Meanwh
 Cramps, bleeding, even miscarriages: That is what respondents to a French survey described after being exposed to police tear gas. Is the harm caused by tear gas underestimated? And should it be banned?
 
 > 原文出處：[Some scientists have linked tear gas to reproduction issues](https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Chuck Schumer to retire from US Senate in 2029
-
-*2026-12-06*
-
-Chuck Schumer's planned departure opens two contests: who will fill his New York seat and who will lead the Senate Democrats after him.
-
-> 原文出處：[Chuck Schumer to retire from US Senate in 2029](https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Nigeria: At least 80 killed in attacks in Plateau State
-
-*2026-12-06*
-
-Scores were killed in attacks on communities attributed to bandits in the Barkin Ladi area. Central Nigeria has for years seen clashes between farmers and herders over land and resources.
-
-> 原文出處：[Nigeria: At least 80 killed in attacks in Plateau State](https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Car bomb used in militant attack on Pakistani mine, officials say
-
-*2026-12-06*
-
-Officials have given details of Saturday's militant attack on a mine in Balochistan that killed at least nine people, including an Australian and two South Africans.
-
-> 原文出處：[Car bomb used in militant attack on Pakistani mine, officials say](https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ The budget for 2027 has reached new highs, and pension funds, defense spending a
 German businesses are optimistic about Africa, but Berlin's cautious approach to risk is holding them back from cashing in on the opportunities that their competitors from countries like the UAE and Turkey are seizing.
 
 > 原文出處：[German firms eye Africa as global trade shocks hit traditional markets](https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Ice hockey prospect Max Calce follows Leon Draisaitl's path, leaving Mannheim for Canada
-
-*2026-11-25*
-
-The player widely seen as Germany's biggest ice hockey talent to come along in years is leaving the country's top professional league for Canada – changing tracks in his bid to make it to the NHL.
-
-> 原文出處：[Ice hockey prospect Max Calce follows Leon Draisaitl's path, leaving Mannheim for Canada](https://www.dw.com/en/ice-hockey-prospect-max-calce-follows-leon-draisaitl-s-path-leaving-mannheim-for-canada/a-80049458?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

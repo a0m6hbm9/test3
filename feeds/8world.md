@@ -1,3 +1,183 @@
+## 为新工作私存64份政府文件 前经发局经理违反《官方机密法令》认罪
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F141869.jpg%3Fitok%3Dk6rrhhrS&q=75)
+
+为新工作私存64份政府文件，前经发局经理违反《官方机密法令》认罪。（图：CNA/Raydza Rahman）
+
+经济发展局一名前经理为新工作做准备，在离职前将64份政府文件发送到个人电邮账户，并在离职后继续擅自保留这些文件。他今天（7日）承认违反《官方机密法令》。
+
+根据新传媒亚洲新闻台CNA报道，29岁的新加坡籍被告Joshua Gei Ming An承认一项违反《官方机密法令》（Official Secrets Act）的合并控状，另外两项抵触《滥用电脑法令》（Computer Misuse Act）的控状，将在判刑时一并考虑。案件展延至明年1月15日下判。
+
+被告私存的文件包括会议记录、演示文稿、内部策略文件及简报材料。控方指出，这些文件一旦未经授权被披露，可能损害外界对经济发展局及新加坡政府的信任，并导致我国失去投资机会。
+
+由于案件涉及敏感信息，法庭发出禁令（gag order），禁止公开任何可能危及我国国家安全的资料，包括被告保留的文件中的相关内容。媒体也不得旁听庭审。
+
+根据法庭文件，被告于2022年8月15日加入经济发展局，主要负责接洽跨国企业和商业高管，鼓励他们到新加坡投资。
+
+他入职时签署文件，确认自己有责任按照《官方机密法令》保守机密。
+
+被告于去年8月22日提出辞呈，当时担任经济发展局家族资本与影响力部门经理。他的最后工作日是去年9月19日，雇佣关系则在同月21日正式结束。
+
+去年9月16日，被告再次签署文件，确认自己了解《官方机密法令》有关保密资料使用的规定，同意离职后不使用任职期间取得的机密信息，并确认自己没有保留任何官方档案或文件。
+
+不过，控方指出，被告两天后决定复制经济发展局的文件，供自己离职后参考。他打算利用这些资料为新工作做准备，并履行职务。
+
+被告在去年9月18日和19日，通过工作电邮账户，将64份文件发送到私人电邮账户。
+
+这些文件除了会议记录、有关新加坡投资环境的演示文稿和内部策略文件，也包括供经发局管理层及特定外部人士参考的简报，以及供经发局人员使用的沟通口径资料。
+
+控方表示，被告清楚知道自己无权保留这些文件。
+
+被告在最后工作日归还工作电脑，完成离职手续，但仍把文件保留在私人电邮账户中。
+
+经济发展局在他离职后的隔天审查内部记录时，发现他擅自保留文件的行为。
+
+去年9月22日，被告到一家全球投资管理公司上班。同一天，经济发展局在审查内部记录时发现事件，并于两天后报警。被告当天被捕。
+
+被告的代表律师要求法庭判处4000元罚款，理由是事件并未造成实际损害。
+
+辩方指出，被告没有向第三方披露相关资料，而且只保留文件短短几天，因此造成损害的风险较低，所涉及文件的敏感程度也相对较低。
+
+律师也指出，被告并非预谋犯案，手法也不复杂，也不是经济发展局的高级职员，因此罪责较轻。
+
+律师同时请求法庭考虑，被告是初犯，已经认罪，并在调查过程中配合当局。
+
+根据《官方机密法令》，有关罪行可判监最长两年，或罚款最高2000元。由于被告面对的是合并控状，最高刑罚可增至监禁四年或罚款4000元。
+
+> 原文出處：[为新工作私存64份政府文件 前经发局经理违反《官方机密法令》认罪](https://www.8world.com/singapore/ex-edb-manager-breaching-osa-3363086)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 兀兰组屋凌晨失火 两人送院约60人疏散
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_222712.png%3Fitok%3Dm3NSOU3-&q=75)
+
+兀兰52通道第622座组屋一个二楼单位12月7日凌晨发生火灾。（图：谷歌地图）
+
+兀兰一座组屋凌晨发生火患，消防员从失火单位的卧室救出一人。现场约60人紧急疏散，两人因吸入浓烟被送往医院，
+
+民防部队答复《8视界新闻网》询问时表示，今天（7日）凌晨2点35分左右接获通报，指兀兰52通道第622座组屋发生火患。
+
+火患涉及二楼一个单位客厅内的置物架，消防员使用一支水枪将火扑灭。
+
+消防员在灭火行动中发现失火单位卧室内有一人，立即将他救出。
+
+两人因吸入浓烟被送往新加坡中央医院，其中一人来自失火单位。
+
+约60人在民防部队抵达前已从涉事组屋疏散。
+
+民防部队表示起火原因仍在调查中，并提醒公众提高警惕，预防火患。
+
+民防部队提醒，住宅火患最常见的三大原因是烹煮食物时无人看管、电器故障，以及点燃的物品无人看管。
+
+当局呼吁居民烹煮食物时不要离开，并保持炉灶、抽油烟机和烤箱清洁，避免油脂堆积。此外，也应避免电插座超负荷，以及让电子设备在无人看管或过夜时持续充电。
+
+民防部队也提醒公众，不要让点燃的香或香烟无人看管，并确保这些物品完全熄灭后才丢弃。
+
+> 原文出處：[兀兰组屋凌晨失火 两人送院约60人疏散](https://www.8world.com/singapore/woodlands-hdb-fire-3363056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 新邮政推出羊年生肖邮票 明天起开放网上预购
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fsingpost_goat_stamp.jpg%3Fitok%3D6sh9mkGX&q=75)
+
+新加坡邮政推出羊年生肖邮票。（图：新加坡邮政）
+
+新加坡邮政推出羊年生肖邮票，公众明天（8日）起可上网预购，邮票将于明年1月8日正式发售。
+
+新邮政今天（7日）发文告说，羊年邮票共有两种面值，分别是6角2分的第一级本地邮资（1st Local）和2元邮票，图案由本地插画师林愿玲设计。
+
+6角2分的邮票采用白底蓝羊的设计，羊身上饰有花卉图案，羊角则融入多种色彩。2元邮票则以蓝色为背景，印有一大一小两只白羊，配上色彩鲜艳的花卉图案。
+
+贴有全套邮票并盖上羊年特别邮戳的首日封售价为4.95元，邮票纪念套售价为5.35元。
+
+新邮政也推出珍藏版羊年邮票张，内含一枚面值10元的纪念邮票，售价为19.15元。其他收藏品还包括明信片和小型张等。
+
+公众明天起可通过新邮政网上商店（shop.singpost.com）预购羊年邮票。
+
+明年1月8日起，公众也可到邮政总局的集邮柜台、淡滨尼集邮商店或新邮政网上商店购买邮票及相关礼品，售完为止。
+
+新邮政也将于明年1月6日至10日，在新邮政中心（SingPost Centre）中庭举办一年一度的农历新年集邮路演，时间为每天上午10点半至晚上9点。
+
+路演除了展售生肖邮票，也将推出促销优惠和节庆活动。集邮爱好者还可在现场取得路演独有的限量版日期邮戳和纪念戳。
+
+限量版羊年主题邮费标签也将从1月8日起在路演现场推出。
+
+> 原文出處：[新邮政推出羊年生肖邮票 明天起开放网上预购](https://www.8world.com/singapore/singpost-year-of-the-goat-stamps-3363031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 我国和阿曼寻求深化基建及再生能源合作
+
+*2026-12-07*
+
+尚达曼总统在阿曼展开国事访问的第二天，会见了当地高层官员，了解阿曼的经济转型计划。两国希望在基础设施和再生能源等领域深化合作。
+
+尚达曼总统同阿曼主管经济事务的副首相迪亚赞一起听取阿曼2040愿景发展蓝图的简报，了解阿曼如何推动经济转型，减少对石油和天然气的依赖。
+
+总统较早时也参观了阿曼国家博物馆，了解当地丰富的文化遗产和海洋历史，并会见马斯喀特之珠号仿古商船的船长。这艘仿照九世纪商船建造的船只，曾在2010年从阿曼航行到新加坡。
+
+Singapore and Oman seek deeper cooperation in infrastructure and renewable energy
+
+Singapore President Tharman Shanmugaratnam met with senior Omani officials on the second day of his state visit to the Sultanate. Among the key engagements, a briefing on Oman's ambitious plans to transform its economy, as both countries look to deepen cooperation in areas ranging from infrastructure to renewable energy.
+
+Mr Tharman received a briefing with the country's Deputy Prime Minister for Economic Affairs on its long-term development blueprint - or what's been termed Oman Vision 2040.
+
+Earlier in the day, Mr Tharman visited the National Museum, where he was given a glimpse into the Sultanate's rich cultural heritage and maritime history. He met with the captain who sailed the Jewel of Muscat - a reconstruction of a ninth-century trading vessel that famously sailed all the way from Oman to Singapore in 2010.
+
+总统较早时也参观了阿曼国家博物馆，了解当地丰富的文化遗产和海洋历史，并会见了马斯喀特之珠号仿古商船的船长。这艘仿照九世纪商船建造的船只，曾在2010年从阿曼一路航行到新加坡。
+
+尚达曼总统也同阿曼青年组织的代表交流。总统接下来将会见由新加坡工商联合总会率领的商务代表团成员，并在今晚出席招待会，同旅居阿曼的新加坡人交流。
+
+Tharman Shanmugaratnam
+
+> 原文出處：[我国和阿曼寻求深化基建及再生能源合作](https://www.8world.com/singapore/tharman-in-oman-day-2-3363006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 能源价格高涨 本地商家如何应对成本压力？
+
+*2026-12-07*
+
+能源价格上涨加剧本地企业的营运成本压力。有蛋糕店8月和9月的电费增加100元到200元。
+
+为节省开支，蛋糕店更换电力零售商、减少蛋糕种类，并减少使用冰箱。专家指出，依赖柴油的企业也可能被迫将额外成本转嫁给消费者。
+
+为降低海外能源供应受阻的风险，我国公布五年计划，加强能源基础设施，并推动能源来源多元化。
+
+As energy prices surge, how are businesses in Singapore coping with cost pressures?
+
+Rising energy prices have added to operating costs for local businesses. A bakery saw its electricity bills increase by $100 to $200 in August and September.
+
+To cut costs, the bakery switched electricity retailers, reduced its cake offerings and used fewer refrigerators. An economist said diesel-reliant businesses may also have to pass additional costs on to consumers.
+
+To reduce the risk of overseas energy supply disruptions, Singapore unveiled a five-year plan to strengthen its energy infrastructure and diversify its energy sources.
+
+伊朗战争推高能源价格。国际油价自今年以来已增加超过四成，电价也随之飙升。本地第三季的电价创新高，加剧家庭和企业的成本压力。
+
+受访蛋糕店表示，电费自6月起明显上涨，8、9月的电费增加100元到200元。
+
+为了节省开支，业者除了更换电力零售商，也简化了烘焙流程。
+
+蛋糕店创办人周俊杰说：“我们减少了店面出售的蛋糕种类，这样就不必制作那么多蛋糕，也能减少储存空间。我们因此不必使用那么多冰箱。就能节省电费。”
+
+在这同时，本地车主也感受到油价上涨带来的压力。柴油一度比汽油还贵，依赖柴油的商家负担更重。
+
+南洋理工大学经济学助理教授蔡耀辉博士表示：“对这些企业来说，柴油占营运成本相当大的比重。因此当柴油价格上涨时，企业一般有两个选择。一是自行承担额外成本但利润会减少，二是把增加的成本转嫁给消费者。”
+
+为降低海外能源供应受阻带来的风险，我国公布五年计划，加强能源基础设施，并推动能源来源多元化。
+
+> 原文出處：[能源价格高涨 本地商家如何应对成本压力？](https://www.8world.com/singapore/rising-energy-prices-singapore-businesses-coping-with-higher-costs-3362981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 东南亚最大波普艺术群展周五开幕 逾200件作品亮相国家美术馆
 
 *2026-12-07*
@@ -111,6 +291,10 @@ Life of Imitation。（图：本地艺术家黄汉明）
 法官量刑时，考虑到案中的非礼行为相对轻微、被告已认罪，但也考虑了他持续纠缠女子，以及另一项纳入考量的非礼控状，最终判处罚款5000元。
 
 非礼罪一旦罪成，可被判坐牢最长三年、罚款或鞭刑，或同时面对其中两种或三种刑罚。
+
+![【一文看懂】裕廊岛爆炸事件：究竟什么是生物质？为何有爆炸风险？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2Fscreenshot_2026-12-04_104301.png%3Fitok%3DS_okSpfI&q=75)
+
+![中断两天 新加坡渣打银行网上银行服务恢复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fstanchart_bank.png%3Fitok%3DwgRL5Jh0&q=75)
 
 > 原文出處：[F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元](https://www.8world.com/singapore/british-man-fined-molest-woman-f1-concert-3362951)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -352,147 +536,49 @@ Standard Chartered bank
 
 
 ---
-## 骨痛热症病例持续高于去年同期 专家：或与病毒基因差异有关
+## 澳洲男子涉当街施暴打死女友 驾车逃跑撞伤女司机
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ang_mo_kio_dengue_cluster.jpeg%3Fitok%3DOddgHDYe&q=70)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712au.jpg%3Fitok%3DqcJ1dfCe&q=75)
 
-宏茂桥4道和5道的十座组屋一带被列为骨痛热症红色警戒区。（图：沈欣颖）
+警方封锁案发现场进行调查。（图：ABC News）
 
-我国已过了传统的骨痛热症高峰期，但近期病例却出现回升迹象。传染病管理局的数据显示，自今年7月中旬以来，每周通报的骨痛热症病例持续高于去年同期，11月中下旬的病例更是去年同期的约两倍。 数据显示，我国今年第46周通报110起骨痛热症病例，第47周虽然回落至78起，但仍是去年同期的两倍。 同期的住院人数则从18人减至六人。 11月份骨痛热症病毒血清型检测的初步结果显示，第三型病毒占比最高，达38.6%，其次是第一型病毒，占36.1%。第二型和第四型病毒则分别占19.3%和6%。
+澳大利亚一名22岁男子涉嫌违反警方发出的家庭暴力保护指示，对23岁女友施暴致死。他事后驾车逃离现场，途中与另一辆轿车相撞，导致一名56岁女司机受伤。
 
-杜克-新加坡国立大学医学院黄英勇教授受访时指出，本地的埃及伊蚊主要在室内滋生，降雨量和蚊虫滋生并没有明显的关联，因此近期忽晴忽雨的天气不太可能是病例增加的原因。 他指出，病毒本身的基因特征可能是病例增加的其中一个原因。 他解释，即使是同一种血清型的骨痛热症病毒，也存在基因差异，患者感染后出现的症状也可能有所不同。与去年相比，目前传播的病毒可能更容易引发发烧症状，促使更多人求医和接受骨痛热症检测，进而导致确诊病例增加。
+英国《卫报》报道，警方指出，这起命案于星期天（6日）清晨6点40分之前，发生在布里斯班（Brisbane）市中心的玛格丽特街（Margaret Street）。
 
-宏茂桥4道和5道的十座组屋一带被列为骨痛热症红色警戒区，至今累计通报18起病例，其中九名患者是在过去两个星期出现症状。 宏茂桥5道第604座组屋通报的病例最多，共有六起，其次是第602座组屋，共有三起。 记者走访当地时，多名受访商家和居民表示，平时都有采取防蚊措施，包括定期检查盆栽是否积水，以及使用灭蚊产品等。 商家玛格丽说，她每天都会检查盆栽是否有积水，一旦发现就会立即倒掉。有关当局此前也曾前来检查，并未发现问题。 居民杨宝妹指出，附近有一些工程正在进行，自己做好防蚊措施不会太担心。 有种植花卉的居民王女士也说，她都会悉心照料植物，确保没有积水。 不过，居民林女士说，邻居有种植植物，每逢下雨后就会有蚊虫出现，她的丈夫和女佣也多次被蚊虫叮咬。由于担心向邻居反映情况会引起对方不满，她只能自行使用灭蚊产品和动手打蚊子。 另一名居民张德云说，有关当局曾上门检查他家的厕所和厨房，查看是否有积水，并未发现任何问题。 针对宏茂桥出现骨痛热症感染群的原因，黄英勇指出，除了附近建筑工地可能存在蚊虫滋生处，也不排除当地居民对病毒的免疫力相对较低。 不过，他强调，病毒传播涉及多种因素，难以确定感染群形成的具体原因。
+事发后，多名路人停下脚步，协助受伤女子。
 
-宏茂桥市镇理事会答复《8视界新闻网》询问时表示，理事会定期巡视和维护公共区域，找出并清除潜在的蚊虫滋生处，包括沟渠、排水集水井和可能积水的容器。 鉴于当地的骨痛热症情况，理事会已加强受影响地区的巡视和灭蚊工作，并同承包商及国家环境局密切合作，处理潜在的蚊虫滋生源头。 理事会也将继续跟进居民的反馈，加强虫害防治措施，包括在必要时对沟渠进行处理和喷油灭蚊，同时呼吁居民清除住家内的积水，防止蚊虫滋生。
+她随后被送院抢救，但最终于当天（6日）下午伤重不治。
 
-黄英勇指出，每周病例数出现波动并不罕见，单凭短期数据难以准确预测疫情走势。 他指出，我国的蚊虫防治措施降低了病毒传播率，本地大规模暴发骨痛热症疫情的间隔约为七到九年，比东南亚多数国家的三到四年长。 我国上一次大规模暴发骨痛热症疫情是在2022年。黄英勇预计，短期内的病例数不会有太大变化，下一次大规模疫情可能要到2028年至2030年才会出现。 尽管如此，公众仍不应松懈。除了要清除住家内外的积水，也应留意公共区域是否有潜在的蚊虫滋生处，共同做好防蚊工作。 黄英勇也提醒公众多关注身边的年长者，尤其是患有心脏病或糖尿病等慢性疾病的人。这些患者一旦感染骨痛热症，出现重症和死亡的风险更高，即使康复后，并发症也可能持续长达一年。
+警方指出，嫌犯和死者在案发前正在交往，并同住于布里斯班斯普林希尔（Spring Hill）的一处住所，双方此前都曾与警方有过接触。
 
-> 原文出處：[骨痛热症病例持续高于去年同期 专家：或与病毒基因差异有关](https://www.8world.com/singapore/ang-mo-kio-dengue-cluster-3362816)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+北布里斯班地区刑事调查督察保罗·布朗（Paul Browne）形容，这起袭击事件特别暴力，警方仍在调查男子的犯案动机。
 
+布朗说，警方需要时间厘清两人在案发前的行踪，以及他们为何会出现在案发现场。
 
----
-## 新易通应用新增共享脚踏车服务 乘客可用车资卡支付租车费
+警方相信，男子涉嫌施暴后，驾驶一辆属于女死者的酒红色轿车逃离现场。
 
-*2026-12-07*
+他随后在菲利克斯街（Felix Street）与玛格丽特街交界处，与一辆白色轿车相撞，导致车内一名56岁女司机受伤。
 
-公众今后可通过新易通（SimplyGo）手机应用程序租用HelloRide共享脚踏车，并使用新易通易通卡或优惠车资卡支付租车费用。
+布朗说，女伤者已送院治疗，预计能够完全康复。
 
-新易通今天（7日）发文告宣布，同共享脚踏车业者HelloRide合作，将共享脚踏车服务纳入SimplyGo应用程序，为公众提供更便利的出行选择。
+男子也在车祸中受伤，被送往皇家布里斯班医院（Royal Brisbane Hospital）接受治疗。
 
-随着服务的整合，乘客如今只需一张卡，就能支付公共交通车资和共享脚踏车租车费用，无需为不同的交通方式使用不同的付款选项。
+警方今天（7日）正式起诉男子，罪名包括一项谋杀罪、导致他人身体受伤的袭击罪、涉及勒颈、窒息或绞杀的罪名，以及非法剥夺他人自由罪。相关罪名均涉及家庭暴力。
 
-Members of the public can now rent HelloRide shared bicycles through the SimplyGo mobile app and pay for their rides using SimplyGo EZ-Link or concession cards.
+男子也被控在受酒精或药物等致醉物质影响下危险驾驶，并导致他人严重身体受伤，以及违反警方保护指示。
 
-In a media release today (Dec 7), SimplyGo announced its partnership with bike-sharing operator HelloRide to integrate bike-sharing services into the SimplyGo app, offering commuters more convenient travel options.
+男子预计将于当地时间明天（8日）在布里斯班地方法院出庭面控。
 
-With the integration, commuters now need only one card to pay for both public transport fares and bicycle rental fees, without having to use separate payment methods for different modes of transport.
+警方目前认为，这起袭击事件并非事先策划，而是随机发生，但已确认男子与女死者当时正处于亲密关系，两人也同住一处。
 
-乘客可直接在新易通应用程序内查找附近可供租用的HelloRide脚踏车，扫描脚踏车上的二维码解锁，并在结束行程后支付相对的费用。完成付款后，用户也可查看骑行时间、距离和费用等行程详情。
+根据报道，昆士兰州警方于2025年推出警方保护指示（Police Protection Directions），旨在减少警员处理家庭暴力事件时所需的文书工作。
 
-新易通表示，这项合作也将让乘客在规划行程时有更大的灵活性，尤其是往返公共交通站点的首段和最后一段路程。
+这项制度取代了过去的临时保护通知（Protection Notices）。旧制度下，临时保护通知只在法官聆讯正式家庭暴力保护令申请之前有效；新制度则允许警方在现场直接发出保护指示，有效期长达一年，而且无须经过法庭监督。
 
-新易通也希望通过这项合作，鼓励公众将骑行融入日常生活，采用更环保的出行方式。
-
-> 原文出處：[新易通应用新增共享脚踏车服务 乘客可用车资卡支付租车费](https://www.8world.com/singapore/simplygo-brings-helloride-bike-sharing-into-app-3362801)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 汽车快速公路燃起熊熊大火 整辆车被火舌吞噬
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fkje_car_fire.jpg%3Fitok%3DgydBcPfG&q=75)
-
-一辆汽车昨晚（6日）在克兰芝快速公路（KJE）燃起熊熊大火，整辆车子完全被火舌吞噬。（图：TikTok／@blackwinter_6）
-
-一辆汽车昨晚（6日）在克兰芝快速公路（KJE）燃起熊熊大火，整辆车子被火舌吞噬。
-
-民防部队答复《8视界新闻网》询问时表示，当局昨晚9点55分左右接获通报，指克兰芝快速公路往泛岛快速公路方向、靠近信佳高架桥（Senja Flyover）一带发生火患。
-
-火患涉及汽车的引擎室，消防员使用一支水枪将火扑灭。
-
-Car engulfed in flames on expressway
-
-A car was engulfed in a fierce fire on the Kranji Expressway (KJE) last night (Sep 6).
-
-Responding to queries from 8World News, the SCDF said it was alerted at about 9.55pm to a fire along the Kranji Expressway towards the Pan-Island Expressway, near Senja Flyover.
-
-The fire involved the car's engine compartment, and firefighters put it out with a water jet.
-
-一辆汽车昨晚（6日）在克兰芝快速公路（KJE）燃起熊熊大火，整辆车子完全被火舌吞噬。
-
-网上流传多段现场视频，只见汽车被大火吞没，已完全看不出原本的样子，一些视频中还可以看到车子疑似被盖上灭火毯。
-
-现场也可看到好几辆警方特别行动指挥处的战术防暴车和多名警员驻守，引导车辆绕过起火汽车。
-
-民防部队答复《8视界新闻网》询问时表示，当局昨晚9点55分左右接获通报，指克兰芝快速公路往泛岛快速公路（PIE）方向、靠近信佳高架桥（Senja Flyover）一带发生火患。
-
-火患涉及一辆汽车的引擎室，消防员使用一支水枪将火扑灭。
-
-民防部队表示，事故未传出有人受伤，起火原因仍在调查中。
-
-> 原文出處：[汽车快速公路燃起熊熊大火 整辆车被火舌吞噬](https://www.8world.com/singapore/kje-car-fire-senja-flyover-3362781)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## iChange服务器遭入侵 支付卡服务至今未恢复
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3Dz5QTwoUj&q=75)
-
-金融服务供应商iChange发现服务器遭未经授权访问后，暂停多项服务，包括支付卡、汇款及电子钱包登录服务。部分服务目前已重启，但支付卡服务仍未恢复。
-
-据亚洲新闻台（CNA）报道，iChange的母公司Intraco指出，iChange上个星期五（4日）接获基础设施服务供应商通知，得知发生网络安全事故。
-
-为防止系统遭进一步入侵，iChange启动事故应对计划，暂停旗下服务，并采取措施确保系统安全，包括隔离受影响系统、加强访问权限管控，以及更换数据库主密码。
-
-截至昨天（6日），iChange应用程序及电子钱包已可以重新登录，汇款服务也已恢复。不过，支付卡服务仍无法使用。公司正与伙伴合作，争取尽快恢复相关服务。
-
-Intraco表示，目前仍在调查是否有客户资料遭到读取，不过系统并没有储存客户的完整支付卡号码、安全码（security codes）及个人识别码（PINs）。
-
-如果发现客户个人资料受影响，iChange将直接联系相关客户，并通知有关当局。
-
-公司也说，根据付款服务法（Payment Services Act）要求，客户的资金存放在本地一家持牌银行的指定账户中，与iChange的资金是分开存放的。
-
-iChange已向金融管理局通报这起事件，并会持续向当局汇报最新调查进展。
-
-公司已通知客户有关服务暂时中断的情况，并将在服务逐步恢复时提供最新消息。客户可通过iChange应用查看最新消息，或联系客户服务团队。
-
-iChange是获金管局经营执照的大型支付机构，可提供包括跨境汇款、货币兑换及电子货币发行服务等支付服务。
-
-> 原文出處：[iChange服务器遭入侵 支付卡服务至今未恢复](https://www.8world.com/singapore/ichangi-card-service-still-down-3362766)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## CNA国际新闻频道登陆三星免费串流平台
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fdownload-17966333390269613473691787338249CNA%2520International%2520Image.jpg%3Fitok%3DjvEabKjM&q=75)
-
-新传媒旗下亚洲新闻台CNA国际新闻频道即日起（7日）正式登陆Samsung TV Plus。
-
-新加坡、泰国和菲律宾的观众无需付费订阅，即可通过平台收看CNA国际新闻频道的新闻及时事节目。
-
-三星发文告表示，引入CNA国际新闻频道将进一步丰富平台的新闻内容。
-
-CNA International Channel launches on Samsung TV Plus
-
-Mediacorp’s CNA International Channel officially launched on Samsung TV Plus from today (Jul 7). Viewers in Singapore, Thailand and the Philippines can watch its news and current affairs programmes on the platform without a paid subscription. Samsung said in a statement that adding CNA International Channel will further enrich the platform’s news offering.
-
-新传媒旗下亚洲新闻台CNA国际新闻频道（CNA International）即日起（7日）正式登陆三星免费串流平台Samsung TV Plus。
-
-新加坡、泰国和菲律宾的观众无需付费订阅，即可通过平台收看CNA国际新闻频道的新闻及时事节目，掌握亚太地区及全球最新动态。
-
-Samsung TV Plus目前拥有28个新闻及评论频道。
-
-三星发文告表示，引入CNA国际新闻频道将进一步丰富平台的新闻内容，让观众有更多机会接触优质新闻报道。
-
-> 原文出處：[CNA国际新闻频道登陆三星免费串流平台](https://www.8world.com/singapore/cna-international-now-available-on-samsung-tv-plus-3362756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[澳洲男子涉当街施暴打死女友 驾车逃跑撞伤女司机](https://www.8world.com/world/brisbane-man-charged-murder-partner-domestic-violence-order-3363001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -850,21 +936,87 @@ Iran has for the first time allowed women to apply for motorcycle licences, endi
 
 
 ---
-## 英国用AI重现失语病患声音 七人组成合唱团
+## 父亲推脑瘫女儿跑半马 新加坡国际马拉松赛温情冲线
 
 *2026-12-07*
 
-人工智能技术迅速发展，如今还能让失去说话能力的病患，有机会“开口”唱歌，找回自己的声音。英国一家慈善机构利用人工智能，帮助七名运动神经元疾病患者，重现他们往日的声音，甚至组成合唱团，为更多患者筹集善款。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fhero_image_-_2026-12-07t221759.622.jpg%3Fitok%3DpUyEUKc1&q=75)
 
-悠扬的圣诞歌曲传来，但这些歌声并非真人演唱，而是由人工智能重建的声音。患有运动神经元病的海因斯，三年前确诊后就逐渐失去行动和说话能力。如今在人工智能的帮助下，海因斯凭借过去一段婚礼录像，听见自己久违的嗓音。
+一名父亲抱着女儿，冲过新加坡国际马拉松半程赛道的终点线。（图：Instagram/wiradihan_bikeisable）
 
-海因斯说：“我忍不住哭了，听到自己的声音感觉非常不真实，仿佛有一位老朋友再次向我打招呼。”
+新加坡国际马拉松半程赛道上，一名父亲推着坐在特制跑步推车里的女儿，一路向前奔跑。临近终点时，他将女儿抱入怀中，伴随着现场众人的欢呼声，一同冲过终点线。
 
-这项技术不但能让患者重新发声，甚至能让他们一展歌喉。
+这是来自马来西亚雪兰莪州的威拉（Wira Sudepja Rabu）和18岁女儿蒂涵（Dihan）第四次参加新加坡国际马拉松赛，也是父女俩第二次完成这项赛事的半程马拉松赛程。
 
-英国一家慈善机构在今年圣诞节，邀请海因斯和另外六名患者，组成名为失声合唱团的组合，重新演绎经典的圣诞歌曲，并透过人工智能生成的虚拟形象，制作音乐短片筹集善款，希望能帮助更多患者，透过人工智能寻回被病魔剥夺的声音。
+威拉接受《8视界新闻网》访问时说，他希望未来继续带女儿到新加坡参赛，也希望将共融跑步和骑行活动推广到新加坡和泰国，让更多残障儿童有机会参与体育赛事。
 
-> 原文出處：[英国用AI重现失语病患声音 七人组成合唱团](https://www.8world.com/world/uk-ai-3362651)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fhero_image_-_2026-12-07t222854.294.jpg%3Fitok%3D6_13NyrH&q=75)
+
+蒂涵跟着父亲，参与超过300场跑步及骑行赛事。（图：Instagram/wiradihan_bikeisable）
+
+威拉表示，蒂涵患有四肢瘫痪型脑性麻痹。她长期卧床、无法说话，身体活动能力十分有限，日常生活完全依赖他人照顾。
+
+不过，蒂涵的生活并不局限于家中。过去十多年，她跟着父亲走出家门，踏上不同国家的赛道，至今已参与超过300场跑步及骑行赛事。
+
+这段旅程始于2014年，当时的蒂涵只有六岁。
+
+威拉说，起初并没有什么远大的目标，只是单纯希望女儿能够多接触家门外的世界，体验不同的生活。
+
+2015年，父女俩开始更积极地参加跑步和骑行赛事。从趣味跑、公路赛，到半程马拉松、超长距离赛事，甚至骑车登坡挑战，两人的足迹逐渐遍布马来西亚、泰国和新加坡。
+
+今年已是他们第四次参加新加坡国际马拉松赛。父女俩在2023年和2024年参加10公里组别，去年首次挑战半程马拉松，今年再次完成21.1公里的赛程。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fhero_image_-_2026-12-07t222318.311.jpg%3Fitok%3DByUS7EK_&q=75)
+
+今年18岁的蒂涵，再次完成新加坡国际马拉松赛21.1公里的赛程。（图：Instagram_wiradihan_bikeisable）
+
+威拉说，参加这些赛事，从来不是为了追求速度或奖牌。他只是希望蒂涵能够接触不同的人和事物，感受现场的热闹气氛，也像其他人一样，享受参与赛事的乐趣。
+
+每当接近终点线，威拉通常都会做同一件事：把蒂涵从推车里抱起。
+
+他希望女儿能够更近距离地感受现场的欢呼声，与其他跑者一起分享冲过终点线时的兴奋与喜悦。
+
+“我希望她能够感受到，自己也是这个时刻的一分子，而不只是坐在推车里观看。”
+
+虽然蒂涵无法用言语告诉父亲自己的感受，但威拉说，每当带她参加活动，经常能看见她露出笑容，有时甚至会开心得笑出声来。
+
+“她的笑容，比任何奖牌或完赛成绩都来得珍贵。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fhero_image_-_2026-12-07t223744.448.jpg%3Fitok%3DaW7SpG0a&q=75)
+
+蒂涵参加活动时，经常会露出笑容。（图：Instagram/wiradihan_bikeisable）
+
+推着女儿完成一场又一场长距离赛事，并不是一件容易的事。
+
+51岁的威拉说，自己的日常训练主要着重于耐力和力量，而不是速度。他必须拥有足够的体能，才能负担女儿和相关设备的重量，完成长距离赛事。
+
+不过，比起自己能跑多快、多远，他更在意的是女儿在赛道上的身体状况。
+
+从特制推车的座椅能否为蒂涵的头部和身躯提供适当支撑，到她是否摄取足够的水分、是否感到舒适，以及何时需要休息，每一个细节都不能忽略。
+
+威拉也不忘提及妻子的付出。每场赛事前后，蒂涵的母亲都会确保女儿的各种需求得到妥善照顾。
+
+他说，每一次备赛，都是全家人共同努力的成果。
+
+“对我们来说，能够完成比赛是额外的收获。真正重要的是，蒂涵在整个过程中能够安全、舒适和开心。”
+
+十多年来，改变的不只是蒂涵的生活，还有威拉对社会共融的理解。
+
+从最初鲜少有人认识蒂涵，到如今有人主动向她打招呼、在赛道上喊着她的名字为她加油，甚至邀请她参与活动，威拉亲眼见证了一个友善、包容的社群，能够为女儿的生活带来多大的改变。
+
+“刚开始，是我们带着蒂涵走向世界。慢慢地，一件美好的事情发生了：世界开始走向蒂涵。”
+
+如今，威拉也希望把这份美好的经历带给更多家庭。通过他成立的社区俱乐部BikeIsAble，其他育有残障儿童的家庭也陆续加入他们，一起参与跑步和骑行活动。
+
+威拉说，他希望女儿的故事唤起的不是同情，而是更多的理解与接纳。无论身体能力如何，每个人都值得拥有尊严，也应该有机会以自己的方式体验生活。
+
+“她不需要能够走路或跑步，才有资格成为跑步赛事的一分子。她所需要的，只是一个能够参与其中的机会，让她以自己的方式，与其他人一起享受赛事。”
+
+威拉也说，他们想传达的信息，始终没有改变。
+
+“我们不想仅仅活着，而是希望真正活出精彩的人生。”
+
+> 原文出處：[父亲推脑瘫女儿跑半马 新加坡国际马拉松赛温情冲线](https://www.8world.com/sports/msian-dad-carried-daughter-with-cerebral-palsy-across-marathon-finish-line-3363096)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1140,24 +1292,6 @@ China and Japan both booked their places in the semi-finals early after winning 
 
 
 ---
-## 西甲：皇家社会0比4惨败给皇马
-
-*2026-12-03*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F2026-12-02t194637z_330808918_up1emc21ixog7_rtrmadp_3_soccer-spain-rso-rma.jpg%3Fitok%3DE7pSFyJ3&q=75)
-
-皇家社会以0比4，惨败给皇家马德里队。（图：路透社）
-
-La Liga: Real Sociedad thrashed 4-0 by Real Madrid
-
-In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atletico Madrid 2-1.
-
-西班牙甲组足球联赛消息：皇家社会以0比4，惨败给皇家马德里队。巴塞罗那以2比1，战胜马德里竞技队。
-
-> 原文出處：[西甲：皇家社会0比4惨败给皇马](https://www.8world.com/sports/la-liga-real-sociedad-real-madrid-3357991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
 
 *2026-12-07*
@@ -1219,6 +1353,8 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 ![第2届金狮大赏评审阵容曝光 惠英红领军张颂文、李香凝等9电影人！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_kara-wai-zhang-song-wen_01.jpg%3Fitok%3DhpHpr9m6&q=75)
 
 ![李小龙遗孀庆80岁大寿，女儿李香凝晒照曝近况](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F23%2F20250323_ent_linda-lee.jpg%3Fitok%3D-cTL1Z4S&q=75)
+
+![新片上映：Violent Night 2](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_01.jpg%3Fitok%3DTJnk6quw&q=75)
 
 ---
 
@@ -1327,6 +1463,158 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！](https://www.8world.com/food/ah-ong-hokkien-mee-reopens-3362666)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 骆思卫、刘佳慧专访 听光影背后的新生代音符
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75)
+
+从本地动画长片《 沧海琴声 》摘下法国安纳西国际动画电影节“SACEM最佳原创长片音乐奖”，到《 我们不是陌生人 》荣获第63届金马奖“最佳原创电影音乐”，本地影视配乐人才接连在国际舞台上绽放光芒，也让这个鲜少受到关注的幕后创作领域走进大众视野。
+
+而在影视光影背后，也正跳动着新一代作曲配乐家的梦想和音符。
+
+32岁的本地音乐人Sulwyn骆思卫和29岁的Jazreel刘佳慧，便是其中两位值得关注的新生代影视配乐师。两人接受vibes专访，畅谈各自走上音乐之路的契机，以及如何在理想与现实之间找到平衡，谱写属于自己的人生乐章。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_06_.png%3Fitok%3DK0NY1A1J&q=75)
+
+回溯音乐启蒙时，Sulwyn回忆自己3、4岁时参加祖父的丧礼，被和尚诵经的声音深深吸引，趁着休息时段，他还好奇地摆弄木鱼、钟、锣等法器。
+
+“那时候我就告诉父母，长大后想当和尚。后来才发现，其实我想成为的是音乐家，只是当时年纪太小，根本不知道有音乐家这个职业！”
+
+中学时期接触华乐的Sulwyn，升上初级学院后修读物理、化学和数学，原本有望朝工程或金融领域发展，却在面临升学抉择时，开始思考自己真正想过怎样的人生。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sco.jpg%3Fitok%3D0wzqOyjq&q=75)
+
+骆思卫（右）和华乐团演奏家（图：受访者IG）
+
+后来，就读于新加坡国立大学杨秀桃音乐学院开设的录音艺术与科学（Recording Arts and Science）的他在求学过程中逐渐认清自己对创作的热爱。
+
+“比起技术性的工作，我更喜欢创意工作。原本以为毕业后只有一条路可走，后来才发现，人生其实有许多不同的道路，只是未必都是大家熟悉的康庄大道。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_04.jpg%3Fitok%3D8TCeFfZd&q=75)
+
+Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对音乐创作的热爱。尽管升上初级学院后修读的是数学、科学等学科，她最终仍选择追随内心的向往，毅然申请修读拉萨尔艺术学院的作曲课程。
+
+然而，当兴趣成为职业，现实远比想象中复杂。
+
+“学校启发我们的创意，让我们对未来充满憧憬，但真正踏入社会后，我才发现自己甚至不知道合约条款是否合理、公平。我们懂得如何成为艺术家，却不懂得如何经营事业。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_02.jpg%3Fitok%3D3c9eTo07&q=75)
+
+毕业时适逢冠病疫情，Jazreel曾靠教钢琴维持生计，后来虽找到收入稳定的全职工作，却因忙于协助他人创作，近2年没有为自己写过音乐，甚至一度陷入自我怀疑：“明明很想创作，却一点力气都没有，这是不是意味着我是个糟糕的作曲家？”
+
+直到导师提醒她，日常工作本身已在消耗创作精力，她才重新审视自己的处境，下定决心专注于真正热爱的作曲事业。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_sul_with_dick_lee.jpg%3Fitok%3DuUWYoK0L&q=75)
+
+骆思卫和本地音乐人Dick Lee合影（图：受访者提供）
+
+刚从杨秀桃音乐学院毕业时，Sulwyn为了维持生计及探索兴趣，身兼乐团、音乐制作和录音等多项工作，却发现留给作曲的时间与精力越来越少。
+
+为了专注创作，他从2019年前后开始调整事业方向，将工作重心放在作曲上，后来更获得奖学金，赴纽约大学（NYU）修读影视配乐，并在当地生活和学习约3年。
+
+随着事业逐渐发展，如何兼顾音乐事业与家庭生活，也成了他面对的另一项课题。由于影视配乐涉及录音、排练等工作，熬夜甚至牺牲周末都是常有的事，Sulwyn也开始尝试主动和客户沟通，尽量将工作安排在平日的办公时段。
+
+“刚开始也会担心，提出这样的要求，会不会显得自己很大牌？后来才发现，客户其实愿意理解和配合，这个过程也让我慢慢认识到自己的价值。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_in_recording.jpg%3Fitok%3DKfLz6G_S&q=75)
+
+Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022年便已结下。当时他们分别前往奥地利参加为期1个月的音乐工作坊，后来Sulwyn从纽约回到新加坡，两人重新联系，交流影视配乐的工作经验，渐渐发现彼此虽有不同的音乐背景和创作方式，却有着相近的理念。
+
+“很难得遇到一个真正的知音，对故事、对配乐这门技艺有着同样的尊重。在新加坡，像我们这样专注影视配乐的人并不多，既然理念相近，为什么不一起合作？”
+
+两人也恰好都曾获得全国青年电影奖（National Youth Film Awards，现为Singapore Youth Film Festival）“最佳原创音乐”奖。Sulwyn于2019年凭“Bodhi”获奖，同年共有3部由他配乐的作品入围，其中“ADAM”更入选戛纳电影节Cinéfondation单元；Jazreel则于2023年凭纪录短片“Pulau”获奖。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_austria_01.jpeg%3Fitok%3DJk7y_U0-&q=75)
+
+两人相识于奥地利音乐工作坊（图：受访者提供）
+
+除了创作理念契合，两人在事业上也能互相扶持，甚至有了为彼此争取权益的底气。“作为自由工作者，我不太擅长为自己争取权益，但如果是为了别人，我反而能够站出来。”
+
+他们也透露，创办iki music co.的初期成本主要用于网站、行政及营运开销，4位数便能起步，但两人过去在音乐制作软件、虚拟乐器及音源库上的投入，估计已达数万元。而这些年各自累积的创作经验与人脉，更是无法单以金钱衡量的资产。
+
+Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel的获奖作品“Pulau”做了一个有趣的实验。他先将纪录片开头约一分钟的声音完全关掉，让学生单看画面，猜测故事的发展、人物的处境，以及画面带给他们的感受，再打开声音，让大家重新观看同一段影片。
+
+明明是完全相同的画面，但音乐出现前后，却让学生对故事和人物的理解有了明显的变化。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png%3Fitok%3DCL2NF24i&q=75)
+
+骆思卫（右）录制演奏家音乐（图：受访者提供）
+
+“画面可能看起来很开心，但导演希望观众感受到的，未必只是快乐，也可能是一种很复杂的情绪，甚至让人怀疑眼前的快乐是否真实。配乐师要思考的是，如何透过音乐，让观众体验到导演想传达的感受。”
+
+因此，在真正动手作曲前，两人往往得花不少时间和导演沟通，从对方为何想拍这部电影、希望表达什么，到人物的情绪、故事的节奏，甚至导演本身的成长背景和世界观，都可能成为音乐创作的依据。
+
+进入制作阶段后，还得考量预算、乐器配置、录音和混音等实际操作问题。有时画面只改动了几秒，音乐便得重新调整速度或拍子，才能让情绪和画面精准衔接。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_03.jpg%3Fitok%3DVXACmg9g&q=75)
+
+刘佳慧（左）和乐团演奏家（图：受访者IG）
+
+Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过程。
+
+“导演、制片人、摄影师、剪辑师，都是各自领域的专业人士。当这些拥有不同专长的人聚在一起创作，最后完成的作品，能够超越任何一个人单独创作所能达到的成果。这是我觉得电影制作特别有意义的地方。”
+
+还记得年初数码发展及新闻部（MDDI）所推出的农历新年短片《顺风顺水》吗？这个作品是iki music co.的作品之一，原来幕后竟有个鲜为人知的小插曲。
+
+当时制作团队原本希望使用经典贺岁歌曲《恭喜恭喜》，却因制作时间紧迫，难以及时处理版权授权，Sulwyn索性提议：“不然我写一首新的给你们？”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg%3Fitok%3DUhTh90CO&q=75)
+
+从作曲、编曲到录音，他在短时间内完成一首原创贺岁歌曲，还亲自叠录了好几层人声。原本只是为了解决几秒钟画面的音乐需求，没想到这段旋律后来被反复运用在社交媒体的宣传短片中，意外成了影片的音乐记忆点。
+
+“短片播出后，有朋友和亲戚一看到我，就直接唱里面的旋律给我听！”
+
+Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025年在纽约亚洲电影节世界首映的本地电影《We Can Save the World!!!》。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg%3Fitok%3DBUIrpalZ&q=75)
+
+骆思卫（中）和“We Can Save The World!!!”制作团队（图：受访者提供）
+
+而Jazreel最满意的作品，则是动画短片《戏罗刹》（The Mask）。她将西洋管弦乐、华乐与古筝结合，并邀请古筝演奏家参与实际录音，让不同音乐元素共同构筑动画里的声音世界。
+
+另一部令她难忘的纪录短片“Last Time”，则采用了截然不同的音乐处理方式。她写下一段简短的钢琴旋律，加入混响后再将声音倒放，营造出空灵的听觉效果，仿佛时间正在缓缓倒流。
+
+从夸张荒谬的喜剧配乐，到细腻而克制的纪录片音乐，对两人而言，创作的重点从来不是展示自己能写出多少种风格，而是为故事编出最有意境的声音。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png%3Fitok%3DUe82LmUe&q=75)
+
+刘佳慧（左）为《戏罗刹》配乐，录制古筝演奏家弹奏曲目（图：受访者提供）
+
+当AI短短几秒就能生成一段音乐，两人是否担心自己的专业有一天会被取代？
+
+Jazreel不否认AI对行业带来的冲击，尤其是较为制式化的商业配乐。她也曾尝试利用AI探索不同音乐风格的可能性，但对于作品的原创性及知识产权，仍有所顾虑。
+
+“作为艺术家，如果在作品上署名，你真的会为它感到骄傲吗？对客户而言，这段音乐是否具有原创性，又能否拥有相关知识产权？这些都是必须考虑的问题。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_nus_in_studio_2026.jpg%3Fitok%3DwOfSosQ0&q=65)
+
+骆思卫（左）回到母校录音（图：受访者提供）
+
+Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难以取代的部分。
+
+“你可以让AI生成一段悲伤的钢琴曲，但悲伤有很多层次，究竟是哪一种悲伤？情绪的出发点又是什么？”
+
+在他看来，配乐既是一门艺术，也是一门技艺。创作者必须深入了解导演的背景、世界观和创作初衷，再融入自身的人生经历与感悟，为故事谱写贯穿始终的音乐脉络。
+
+这也是两人选择在AI时代携手创业的初衷，在科技不断革新的同时，坚守影视音乐创作中属于人的情感和温度。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[骆思卫、刘佳慧专访 听光影背后的新生代音符](https://www.8world.com/people/sulwyn-lok-jazreel-low-3362991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1528,33 +1816,45 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 
 ---
-## 陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”
+## 在一个数码时代，我们还需要圣诞老人吗？
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_chen-yiyi-wu-jiahui_01.jpg%3Fitok%3DTbgXpLpO&q=75)
+在一个屏幕无处不在、电玩随时开启、人工智能几乎无所不能的年代，我们还需要圣诞老人吗？
 
-暌违21年再推出个人专辑，出道30年的陈依依携全新EP《写你》重返乐坛。这次回归不仅是她音乐生涯的新起点，更离不开丈夫伍家辉的支持与鼓励。夫妻俩首次以歌手与制作人的身份携手打造作品，让彼此找到新的音乐火花。
+过去，孩子们盼着圣诞老人，是因为相信他会在平安夜驾着驯鹿雪橇，从遥远的北方赶来，把玩具和糖果悄悄塞进袜子里。那份快乐，源于一年一度的期待与纯真的想象。反观今天的孩子，有疑问可以问AI，想娱乐有无数网游，想要新玩具，父母也未必等到年底才买。科技让愿望实现得越来越快，却也让许多曾经珍贵的情感体验变得稀缺。
 
-陈依依上一张个人专辑于2005年发行，之后因家庭及人生不同阶段，逐渐淡出乐坛。如今重新投入音乐，她感慨地说：“我觉得很庆幸，音乐没有放弃我，兜兜转转还是把我拉了回来。”
+正因如此，在这个什么都讲求效率的时代，圣诞老人不仅没有过时，反而显得更加必要。
 
-父亲是马来西亚资深音乐人陈欣（又名陈新），陈依依曾因自己离开音乐而感到遗憾，甚至觉得辜负了父亲希望她继续从事音乐的期望。直到遇见伍家辉，看见他与团队对创作的热忱，才重新找回做音乐的快乐。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_lifetips_do-we-still-need-santa-claus_02.jpg%3Fitok%3DW7QB6lSx&q=75)
 
-新EP《写你》筹备超过两年，收录5首歌曲，其中粤语同名主打歌最能代表陈依依现阶段的心境。她表示，歌曲并非写给某个特定的人，而是记录许多人共同经历的平凡故事，“它其实不是什么大起大落的故事，就是你也是我”。
+数码时代崇尚速度：点击屏幕，答案立刻跳出；输入指令，内容瞬间生成。习惯了“即时满足”的孩子，很容易忽略等待本身的价值。
 
-伍家辉这次除了参与词曲创作，也担任EP制作人。谈及夫妻合作是否容易产生摩擦，两人毫不犹豫承认：“肯定会！”
+然而，圣诞老人一年只来一次。孩子必须提前写信、怀抱期盼，在平安夜前夕静静守候。这种一年一度的仪式感，教会孩子一个朴素的道理：美好的事物并非唾手可得，愿望也未必能立刻实现。懂得耐心等待，才会更珍惜拥有的一切，也才懂得心怀感恩。在万物加速的今天，这种“慢下来”的能力，比任何昂贵的礼物都更值得送给孩子。
 
-陈依依形容，两人的音乐喜好截然不同。伍家辉对喜欢的曲风相当执着，她则热爱爵士、歌剧及音乐剧等不同类型，喜欢将各种元素融合，因此经常出现意见分歧。不过随着相处时间增长，两人逐渐学会接纳彼此。
+今天的孩子从不缺少玩具，缺少的是不被屏幕打扰的家庭时光。父母忙于工作，孩子沉迷手机，一家人即便坐在同一张沙发上，也未必有真正的交流。
 
-陈依依表示这次录歌时她选择完全信任丈夫，将主导权交给制作人，反而让伍家辉笑言压力更大：“虽然这是她的个人EP，但里面也结合了很多我眼中的她，以及我想呈现的音乐方式。”
+因此，圣诞老人的礼物，未必要是最新款的电子产品，它完全可以是一份“陪伴的约定”——一家人暂时放下手机，围坐一起玩桌游；在夜晚走到户外看星星；或者一起动手制作圣诞卡片，写下平日羞于启齿的感谢。圣诞老人提醒着孩子，也提醒着大人：真正的快乐不在虚拟世界里，一顿用心的晚餐、一场全情投入的游戏，本身就是最好的礼物。
 
-除了音乐，两人的生活习惯也大不相同。陈依依喜欢探索新餐馆，伍家辉却偏爱熟悉的食物，甚至曾陪妻子到咖啡座却什么也不点。伍家辉笑称，两人花了整整7年才找到婚姻中的“生存法则”。如今他愿意陪妻子尝试不同食物，彼此迁就成为维系感情的重要方式。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_lifetips_do-we-still-need-santa-claus_04.jpg%3Fitok%3DkuffJLIT&q=75)
 
-随着陈依依顺利推出EP，接下来夫妻俩的音乐重心将转向伍家辉。伍家辉透露，计划于2027年开始专注个人音乐作品，同时不排除邀请太太参与词曲创作。他也表示，两人的合唱作品将持续推出，希望每年都能有新歌与歌迷见面。
+人工智能可以生成华丽的祝福语，大数据也能精准推送孩子喜欢的商品，但真正打动人心的，从来不是礼物的价格或算法的精准，而是背后那份“愿意为你花心思”的诚意。
 
-陈依依则笑言，重新投入创作后已经开始“上瘾”，格外珍惜如今能够专心写歌的时光。《写你》不仅是陈依依的回归之作，也是夫妻携手开启音乐新篇章的起点。
+圣诞老人顶着风雪、在深夜悄悄派送礼物的传说，看似充满童话色彩，实则传递着最真实的价值观：爱与关怀，需要付出与行动。科技让沟通变得无比便捷，却无法保证心与心的贴近——我们可以随时群发祝福，却未必愿意停下来倾听；可以一键下单网购，却未必肯花时间了解对方真正需要什么。圣诞老人守护的，正是这份算法算不出来的温度。
+
+或许，我们根本不必替圣诞老人换上高科技战衣，也不必让他改用无人机派送礼物。就让他继续穿着红衣、留着白胡子，驾着那架古老的驯鹿雪橇，在平安夜不慌不忙地到来。
+
+因为在数码时代，我们享受科技便利的同时，更需要为人与人之间的真实情感留出一块自留地。
+
+只要我们依然看重善意、期盼与真心，我们就永远需要——圣诞老人。
+
+![CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DmV40wVS8&q=75)
+
+![异国相遇、远嫁法国、携手创业，卓僡仪让葡萄酒的醇香飘进新加坡人的生活](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_food_sarah-toh-talks-about-french-wines_01.jpeg%3Fitok%3D4Kz60lWE&q=75)
+
+![新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75)
 
 ---
 
@@ -1566,7 +1866,59 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”](https://www.8world.com/music/chen-yiyi-returns-with-new-ep-release-after-21-years-3362446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[在一个数码时代，我们还需要圣诞老人吗？](https://www.8world.com/life/do-we-still-need-santa-claus-3363101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 食谱：参巴虾米苏东
+
+*2026-12-07*
+
+材料：苏东（去内脏、去皮、洗净）/300g食用油/2汤匙红葱蓉/1汤匙红辣椒（剁碎）/1条小米椒（剁碎）/4条虾米（浸软后剁碎）/50g调味料：蚝油/1汤匙酱油/半汤匙白糖/4茶匙绍兴酒/1汤匙做法：1. 将处理好的苏东彻底洗净，在苏东内侧轻轻划上十字花刀，再切成适口大小。2. 锅中烧水至沸腾，放入苏东快速汆烫约10–20秒。看到苏东开始卷曲，立即捞起，沥干备用。3. 将油倒入锅中，以中火加热，放入红葱蓉，炒至微金黄色。4. 加入红辣椒、小米椒和虾米碎，持续翻炒2分钟，直到虾米香气充分释放，呈现浓郁干香。5. 加入调味料，快速翻炒均匀，让调味料与虾米辣椒充分融合。炒至酱汁稍微浓稠、香气四溢。6. 将汆烫好的苏东铺在盘中，把炒好的辣椒虾米酱均匀淋在苏东上，轻轻拌匀，让苏东吸收酱料的鲜香，趁热上桌。
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
+
+3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_food_sambal-sotong-with-dried-shrimp-recipe.jpeg%3Fitok%3DJByrzIJ4&q=75)
+
+（食谱、图：Mr. Peter Cooking Show FB）
+
+苏东（去内脏、去皮、洗净）/300g食用油/2汤匙红葱蓉/1汤匙红辣椒（剁碎）/1条小米椒（剁碎）/4条虾米（浸软后剁碎）/50g
+
+蚝油/1汤匙酱油/半汤匙白糖/4茶匙绍兴酒/1汤匙
+
+1. 将处理好的苏东彻底洗净，在苏东内侧轻轻划上十字花刀，再切成适口大小。2. 锅中烧水至沸腾，放入苏东快速汆烫约10–20秒。看到苏东开始卷曲，立即捞起，沥干备用。3. 将油倒入锅中，以中火加热，放入红葱蓉，炒至微金黄色。4. 加入红辣椒、小米椒和虾米碎，持续翻炒2分钟，直到虾米香气充分释放，呈现浓郁干香。5. 加入调味料，快速翻炒均匀，让调味料与虾米辣椒充分融合。炒至酱汁稍微浓稠、香气四溢。6. 将汆烫好的苏东铺在盘中，把炒好的辣椒虾米酱均匀淋在苏东上，轻轻拌匀，让苏东吸收酱料的鲜香，趁热上桌。
+
+![食谱：酥炸苏东](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F05%2F20260105_ls_food_crispy-fried-sotong-recipe.jpg%3Fitok%3DZriZJhe3&q=75)
+
+![食谱：宫保苏东虾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F07%2F20250207_ls_food_kung-po-squid-and-shrimp-recipe.jpg%3Fitok%3DaxiiHzU4&q=75)
+
+![食谱：鱿鱼蕹菜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F29%2F20260929_ls_food_cuttlefish-and-kangkong-with-spicy-tamarind-sauce-recipe.jpeg%3Fitok%3D7eZe50Vu&q=75)
+
+![食谱：辣椒鱿鱼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ls_food_spicy-stir-fried-squid-recipe.jpeg%3Fitok%3Dsx0T8OuI&q=75)
+
+![食谱：酱炒鱿鱼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2F20260407_ls_food_stir-fried-squid-in-soy-sauce-recipe.jpeg%3Fitok%3D0dKhvmxJ&q=75)
+
+![食谱：炸鱿鱼仔](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F04%2F20251204ls_food_fried-baby-squid-recipe.jpg%3Fitok%3Dj2Wt23Y8&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[食谱：参巴虾米苏东](https://www.8world.com/food/sambal-sotong-with-dried-shrimp-recipe-3363011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1762,8 +2114,6 @@ Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美
 
 Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
 
-新片上映：Violent Night 2
-
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
@@ -1775,46 +2125,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[玄彬、孙艺真东京约会被偶遇，夫妻真实日常藏不住！](https://www.8world.com/jk-zone/hyun-bin-son-yejin-3362746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 健身房遭偷拍、录音喘气声，刘宇宁开直播怒呛“变态”！
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_liu_yuning_01.jpeg%3Fitok%3DBmrpGxr3&q=75)
-
-（综合讯）刘宇宁近日在酒店内的健身房锻炼，竟被私生饭尾随并持续跟拍，还偷偷录下他运动时的喘气声，让他忍无可忍，气得随即开直播与该名粉丝当面对质，怒呛“你变态啊！”，超过2000万名网友涌入观看。
-
-刘宇宁于5日晚间在酒店健身房运动，怎料竟有私生饭一路尾随，不仅掌握他的行程，被发现后更变本加厉，改用录音方式录下他运动时的喘气声，刘宇宁索性直接拿手机开直播反击，对着镜头开骂：“给你一个人看不如开直播，让大家一起看！”
-
-据悉，刘宇宁当时在与对方沟通时要求删除偷拍视频，但对方放弃摄影后竟改为私下录音，这举动彻底惹怒刘宇宁，严肃表示健身房属于公共区域，虽欢迎自由使用，但禁止任何人进行偷拍或长时间盯梢，并警告私生饭不准外流录音，“你回家偷摸听，你不要给我传播”。
-
-刘宇宁在结束直播后，很快就将视频下架，据传是为了顾及当时画面中不慎入镜的民众个资，同时他在直播中解释，因隔天有工作行程且觉得自己体态变肿，才临时安排夜间健身，事发后“刘宇宁怒斥私生饭”的话题迅速登上热搜，大批网友留言支持他维护隐私，并强烈抨击私生饭偷录音的夸张行径。
-
-![F✦FOREVER与刘宇宁惊喜合唱新歌！阿信预告：还有无限可能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F23%2F20261023_ent_fforever-liu-yuning.png%3Fitok%3DR_Hzb0_n&q=75)
-
-![与龚俊综艺互动掀争议！刘宇宁遭持续抹黑，工作室喊告](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F23%2F20260723_ent_liu-yu-ning-gong-jun-wow-the-world_01.jpg%3Fitok%3DofPWQy7q&q=75)
-
-![刘宇宁推龚俊下高台惹怒粉丝，双方急发声灭火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F20260720_ent_liu-yuning_gong_jun_02.jpg%3Fitok%3DocfUvpDD&q=75)
-
-![王鹤棣、沈月疑8年友情生变！网翻出刘宇宁过往“1句话”狂赞神预言](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F25%2F20260525_ent_dylan-wang-shen-yue-liu-yuning.jpg%3Fitok%3D_D-oXL7P&q=75)
-
-![一句“不走柔弱路线”引热议，刘宇宁遭疑暗讽张凌赫？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F03%2F20260530_liu-yuning_zhang-linghe_01.jpg%3Fitok%3D6O5WpLf-&q=75)
-
-![爆合作《折腰》与宋祖儿擦爱火 刘宇宁首正面回应，6字终结恋情传闻！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F24%2F20260424_ent_the-prisoner-of-beauty-liu-yu-ning-song-zu-er-1.jpg%3Fitok%3DUAlICAkb&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[健身房遭偷拍、录音喘气声，刘宇宁开直播怒呛“变态”！](https://www.8world.com/e-news/liu-yuning-3362691)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1872,6 +2182,8 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 *2026-12-03*
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_violentnight2_01.jpg%3Fitok%3DTJnk6quw&q=75)
+
 在动作喜剧电影续集“Violent Night 2”中， David Harbour 再度饰演圣诞老人，在圣诞节火爆性十足的全新篇章中火力全开、大搞破坏。
 
 电影由Tommy Wirkola执导，演员阵容包括David Harbour、Kristen Bell、Jared Harris、Joe Pantoliano、Maxwell Friedman、Daniela Melchior及Andrew Bachelor。
@@ -1899,6 +2211,46 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 健身房遭偷拍、录音喘气声，刘宇宁开直播怒呛“变态”！
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_liu_yuning_01.jpeg%3Fitok%3DBmrpGxr3&q=75)
+
+（综合讯）刘宇宁近日在酒店内的健身房锻炼，竟被私生饭尾随并持续跟拍，还偷偷录下他运动时的喘气声，让他忍无可忍，气得随即开直播与该名粉丝当面对质，怒呛“你变态啊！”，超过2000万名网友涌入观看。
+
+刘宇宁于5日晚间在酒店健身房运动，怎料竟有私生饭一路尾随，不仅掌握他的行程，被发现后更变本加厉，改用录音方式录下他运动时的喘气声，刘宇宁索性直接拿手机开直播反击，对着镜头开骂：“给你一个人看不如开直播，让大家一起看！”
+
+据悉，刘宇宁当时在与对方沟通时要求删除偷拍视频，但对方放弃摄影后竟改为私下录音，这举动彻底惹怒刘宇宁，严肃表示健身房属于公共区域，虽欢迎自由使用，但禁止任何人进行偷拍或长时间盯梢，并警告私生饭不准外流录音，“你回家偷摸听，你不要给我传播”。
+
+刘宇宁在结束直播后，很快就将视频下架，据传是为了顾及当时画面中不慎入镜的民众个资，同时他在直播中解释，因隔天有工作行程且觉得自己体态变肿，才临时安排夜间健身，事发后“刘宇宁怒斥私生饭”的话题迅速登上热搜，大批网友留言支持他维护隐私，并强烈抨击私生饭偷录音的夸张行径。
+
+![F✦FOREVER与刘宇宁惊喜合唱新歌！阿信预告：还有无限可能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F23%2F20261023_ent_fforever-liu-yuning.png%3Fitok%3DR_Hzb0_n&q=75)
+
+![与龚俊综艺互动掀争议！刘宇宁遭持续抹黑，工作室喊告](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F23%2F20260723_ent_liu-yu-ning-gong-jun-wow-the-world_01.jpg%3Fitok%3DofPWQy7q&q=75)
+
+![刘宇宁推龚俊下高台惹怒粉丝，双方急发声灭火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F20260720_ent_liu-yuning_gong_jun_02.jpg%3Fitok%3DocfUvpDD&q=75)
+
+![王鹤棣、沈月疑8年友情生变！网翻出刘宇宁过往“1句话”狂赞神预言](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F25%2F20260525_ent_dylan-wang-shen-yue-liu-yuning.jpg%3Fitok%3D_D-oXL7P&q=75)
+
+![一句“不走柔弱路线”引热议，刘宇宁遭疑暗讽张凌赫？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F03%2F20260530_liu-yuning_zhang-linghe_01.jpg%3Fitok%3D6O5WpLf-&q=75)
+
+![爆合作《折腰》与宋祖儿擦爱火 刘宇宁首正面回应，6字终结恋情传闻！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F24%2F20260424_ent_the-prisoner-of-beauty-liu-yu-ning-song-zu-er-1.jpg%3Fitok%3DUAlICAkb&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[健身房遭偷拍、录音喘气声，刘宇宁开直播怒呛“变态”！](https://www.8world.com/e-news/liu-yuning-3362691)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2048,6 +2400,48 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 
 ---
+## 陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_chen-yiyi-wu-jiahui_01.jpg%3Fitok%3DTbgXpLpO&q=75)
+
+暌违21年再推出个人专辑，出道30年的陈依依携全新EP《写你》重返乐坛。这次回归不仅是她音乐生涯的新起点，更离不开丈夫伍家辉的支持与鼓励。夫妻俩首次以歌手与制作人的身份携手打造作品，让彼此找到新的音乐火花。
+
+陈依依上一张个人专辑于2005年发行，之后因家庭及人生不同阶段，逐渐淡出乐坛。如今重新投入音乐，她感慨地说：“我觉得很庆幸，音乐没有放弃我，兜兜转转还是把我拉了回来。”
+
+父亲是马来西亚资深音乐人陈欣（又名陈新），陈依依曾因自己离开音乐而感到遗憾，甚至觉得辜负了父亲希望她继续从事音乐的期望。直到遇见伍家辉，看见他与团队对创作的热忱，才重新找回做音乐的快乐。
+
+新EP《写你》筹备超过两年，收录5首歌曲，其中粤语同名主打歌最能代表陈依依现阶段的心境。她表示，歌曲并非写给某个特定的人，而是记录许多人共同经历的平凡故事，“它其实不是什么大起大落的故事，就是你也是我”。
+
+伍家辉这次除了参与词曲创作，也担任EP制作人。谈及夫妻合作是否容易产生摩擦，两人毫不犹豫承认：“肯定会！”
+
+陈依依形容，两人的音乐喜好截然不同。伍家辉对喜欢的曲风相当执着，她则热爱爵士、歌剧及音乐剧等不同类型，喜欢将各种元素融合，因此经常出现意见分歧。不过随着相处时间增长，两人逐渐学会接纳彼此。
+
+陈依依表示这次录歌时她选择完全信任丈夫，将主导权交给制作人，反而让伍家辉笑言压力更大：“虽然这是她的个人EP，但里面也结合了很多我眼中的她，以及我想呈现的音乐方式。”
+
+除了音乐，两人的生活习惯也大不相同。陈依依喜欢探索新餐馆，伍家辉却偏爱熟悉的食物，甚至曾陪妻子到咖啡座却什么也不点。伍家辉笑称，两人花了整整7年才找到婚姻中的“生存法则”。如今他愿意陪妻子尝试不同食物，彼此迁就成为维系感情的重要方式。
+
+随着陈依依顺利推出EP，接下来夫妻俩的音乐重心将转向伍家辉。伍家辉透露，计划于2027年开始专注个人音乐作品，同时不排除邀请太太参与词曲创作。他也表示，两人的合唱作品将持续推出，希望每年都能有新歌与歌迷见面。
+
+陈依依则笑言，重新投入创作后已经开始“上瘾”，格外珍惜如今能够专心写歌的时光。《写你》不仅是陈依依的回归之作，也是夫妻携手开启音乐新篇章的起点。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”](https://www.8world.com/music/chen-yiyi-returns-with-new-ep-release-after-21-years-3362446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## en王翊恩2027年1月来新开唱！
 
 *2026-12-06*
@@ -2098,8 +2492,6 @@ Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美
 
 Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
 
-新片上映：Violent Night 2
-
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
@@ -2111,48 +2503,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 停工8年传来好消息，张宇正在规划个人巡演
-
-*2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_philchang_01.jpg%3Fitok%3DM7YI_G0w&q=75)
-
-（综合讯）张宇长年饱受罕病“僵直性声音痉挛（spasmodic dysphonia）”，他在2018年无预警宣布无限期停工。最近张宇在社媒透露将举办演唱会的消息，掀起各地歌迷许愿到自己家乡开唱，更有人喊话必须实名制，让真正的乐迷有机会进场。
-
-张宇与妻子十一郎共同经营的FB粉丝专页“张宇十一郎粉丝页”日前更新动态，曝光与金牌制作人陈镇川团队“源活娱乐”的开会照片。
-
-据台媒报道，张宇的经纪人证实正积极规划中，相关消息会再公告。
-
-张宇自2018年宣布无限期停工后便鲜少公开露面，直到今年4月惊喜担任好友游鸿明演唱会嘉宾，凭借依旧浑厚具爆发力的招牌嗓音震撼全场，勾起无数乐迷的青春回忆。
-
-之后张宇于11月11日在FB粉专晒出妆发工作照，幽默写下“中老年人重返职场”正式预告复出，当时就引发网友热烈讨论，期盼他能举办个人专场演出。
-
-事实上，张宇暂别舞台的这段期间，一直默默承受著声带疾病的煎熬。十一郎曾于今年4月底发文透露，张宇长年饱受罕见疾病“僵直性声音痉挛”所苦，病情严重时甚至连日常开口说话都相当困难。
-
-尽管夫妻俩多年来四处求医尝试各种疗法仍无法彻底根治，但他始终没有放弃对音乐的热爱，私下坚持每日自主练唱，努力维持最佳的发声状态。
-
-![张宇多年不开唱真相曝光，老婆揭罕病缠20年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F30%2F20260430_ent_phil-chang_01.jpg%3Fitok%3DHnr1BSD5&q=75)
-
-![“小胖基金”发起人张宇送别袁惟仁，霸气承诺照顾家人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F10%2F20260310_ent_phil-chang.jpg%3Fitok%3Dk0I4XSQJ&q=75)
-
-![袁惟仁告别式：陶晶莹、Ella、张宇、游鸿明来送别，前妻陆元琪最后一刻现身](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F10%2F20260310_ent_john-yuan-funeral-cover.jpg%3Fitok%3DZRX99tja&q=75)
-
-![消失8年首度现身！赴袁惟仁灵堂致哀 张宇哽咽：对他来说是解脱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F08%2F20260308_ent_phil-chang-john-yuan-1.jpg%3Fitok%3DMj7DFm-4&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[停工8年传来好消息，张宇正在规划个人巡演](https://www.8world.com/music/phil-chang-3361181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2247,118 +2597,6 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[海南宝剩余三间餐馆全关？樟宜机场过境区咖啡吐司店照常营业](https://www.8world.com/food/the-hainan-story-closes-remaining-restaurants-3360371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 食谱：咸鱼炒豆芽
-
-*2026-12-03*
-
-材料：食油/2汤匙蒜蓉/1汤匙红色指天椒（切碎）/1条咸鱼(去骨、切细条）/10cm炸豆腐（切条）/2块豆芽（去根、洗净沥干）/500g青葱（切段）/6棵鱼露/2茶匙胡椒粉/适量白糖/少许做法：1. 锅中加入食油，以中火加热。放入蒜蓉，炒至微微金黄色，散发香味。2. 加入指天椒碎和咸鱼条继续翻炒至咸鱼香气充分释放，表面略带金黄色。3. 放入切好的炸豆腐条轻轻翻炒4. 转大火，加入豆芽快速翻炒，让豆芽均匀受热。5. 加入青葱段和鱼露，速翻炒1分钟，让所有食材充分混合。6. 撒入适量的胡椒粉，也可加入少许白糖平衡咸味。7. 在豆芽炒至刚好熟透，仍保持爽脆时，即可关火盛盘。
-
-4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
-
-没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
-
-3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_food_fried-bean-sprouts-recipe.jpeg%3Fitok%3DLToUqxFh&q=75)
-
-（食谱、图：Mr. Peter Cooking Show FB）
-
-食油/2汤匙蒜蓉/1汤匙红色指天椒（切碎）/1条咸鱼(去骨、切细条）/10cm炸豆腐（切条）/2块豆芽（去根、洗净沥干）/500g青葱（切段）/6棵鱼露/2茶匙胡椒粉/适量白糖/少许
-
-1. 锅中加入食油，以中火加热。放入蒜蓉，炒至微微金黄色，散发香味。2. 加入指天椒碎和咸鱼条继续翻炒至咸鱼香气充分释放，表面略带金黄色。3. 放入切好的炸豆腐条轻轻翻炒4. 转大火，加入豆芽快速翻炒，让豆芽均匀受热。5. 加入青葱段和鱼露，速翻炒1分钟，让所有食材充分混合。6. 撒入适量的胡椒粉，也可加入少许白糖平衡咸味。7. 在豆芽炒至刚好熟透，仍保持爽脆时，即可关火盛盘。
-
-![食谱：凉拌酸辣豆芽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F08%2F26%2F20240826_ls_food_sour-spicy-bean-sprouts-recipe.jpg%3Fitok%3Dg-gbHuHj&q=75)
-
-![食谱：咸鱼煎肉饼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F23%2F20260123_ls_food_pan-fried-pork-patty-with-salted-fish-recipe.jpg%3Fitok%3D5vDW4Y-G&q=75)
-
-![食谱：梅香咸鱼肉饼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F08%2F20241108_ls_food_salt-fish-meat-cake-recipe.jpg%3Fitok%3Dc_P7ppq-&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
-新片上映：Violent Night 2
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[食谱：咸鱼炒豆芽](https://www.8world.com/food/fried-bean-sprouts-recipe-3359021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 耳根软，你就会吃定这4种亏！
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_being-too-easily-influenced-will-cost-you-in-these-4-ways_01.jpg%3Fitok%3DEBHDh4Z8&q=75)
-
-耳根软/耳朵轻，简单来说，就是一个人缺乏主见，太容易听信别人的话，也太容易被周围人的情绪和看法牵着鼻子走。
-
-这样的人在生活中其实很常见，小到网购挑商品、聚会点菜，大到换工作、做投资，他们总是在别人的三言两语中动摇。
-
-如果不懂得分辨，一味顺从外界的声音，最先委屈的就是自己。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_being-too-easily-influenced-will-cost-you-in-these-4-ways_02.jpg%3Fitok%3DBLtxh0Jh&q=75)
-
-看重外界评价，瞬间动摇：原本已经挑好了餐厅或商品，只要瞥见几条网上差评，或者听旁人随口一句“不划算”，心里立刻打鼓，马上推翻重选。
-
-习惯随大流，不敢提异议：无论是同事聚餐还是朋友出游，总是跟着声音最大、最先拍板的人走。哪怕心里有别的想法，话到嘴边也咽了回去。
-
-轻信一面之词，轻易站队：听朋友或同事抱怨某个人，还没搞清楚事情的来龙去脉，就跟着义愤填膺，迅速对那个人贴上负面标签。
-
-容易盲目跟风，忽略风险：听说熟人靠某个项目赚了钱，或者大家都在抢购某样东西，立刻心动跟进，总觉得“别人行我也行”，却很少冷静评估背后的风险。
-
-计划总被别人的几句话打乱：原本已经安排好了周末行程或工作步骤，只要有人在旁边插一句“我觉得这样更好”，就开始怀疑自己，甚至推倒重来。
-
-情绪像海绵，极易被传染：身边人一着急，自己跟着慌乱；别人一焦虑，自己也跟着坐立难安。常常把别人的烦恼背在自己身上，心情全由外界决定。
-
-符合以上1–2条，说明你性格随和、愿意倾听；符合3–4条，说明你已经有些“耳根软”了；如果5条以上全中，你可能需要好好守住自己的心理边界了！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_being-too-easily-influenced-will-cost-you-in-these-4-ways_03.jpg%3Fitok%3DBtT_p3EK&q=75)
-
-耳朵轻的人大多心软、重感情，总想照顾别人的感受。但如果长期把别人的意见凌驾于自己的判断之上，生活很容易陷入内耗，吃亏难免：
-
-因为太在意别人的眼光，做决定时瞻前顾后。无论是买大件、选工作还是谈合作，常常因为听信片面之词而放弃初衷，最后选了一个最不适合自己的方案。
-
-别人随口一句话，就能打乱你一天的安排；别人一个坏脸色，就能毁掉你一整天的好心情。活得像个“情绪接收器”，整天围着别人的想法转，既疲惫又迷茫。
-
-无意间卷入是非，里外不是人。 听风就是雨，有时好心安慰几句，或者无意间把话传给了第三方，莫名其妙就成了别人的“传话筒”。遇到立场对立的人，两边都想讨好，最后反而把自己逼进死胡同。
-
-每次做完决定，心里总在打鼓：“我是不是选错了？”长期否定自己的直觉和经验，久而久之就会失去底气，遇到大事再也不敢独立拍板。
-
-说到底，耳根软的人只是太善良、太怕发生冲突。要改的，不是把自己变成固执己见、听不进劝的硬石头，而是在保持温和的同时，坚持自己。
-
-当别人向你推荐东西、提出建议，或者突然抛出一个消息时，千万别当场拍板。给自己留出哪怕十分钟、半天的缓冲期，静下心来问自己两个问题：“这是我真正需要的吗？”“如果没人这样说，我原本会怎么选？”尤其是涉及金钱、跳槽和重大决定时，慢半拍，就能避开八成的坑。
-
-听到别人夸赞或贬低某人、某事时，在心里默默提醒自己：“这只是他一个人的视角，不代表全部真相。” 试着多看几个角度，多了解一下背景，再结合自己的实际情况做判断。别人的经验可以参考，但绝不能直接拿来当标准答案。
-
-![是“没有原则，就没有底线”，还是“没有底线，才会没有原则”？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F20261016_ls_lifetips_no-principles-no-boundaries-or-no-boundaries-no-principles_01.png%3Fitok%3DYwnmjYMQ&q=75)
-
-![别让你的“心软”，一步步把自己逼死！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2F0261014_ls_lifetips_do-not-let-your-soft-heart-slowly-destroy_you_01.jpg%3Fitok%3DUnUgCAU-&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[耳根软，你就会吃定这4种亏！](https://www.8world.com/life/being-too-easily-influenced-will-cost-you-in-these-4-ways-3362416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -3217,8 +3455,6 @@ artificial intelligence
 Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
 
 Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
-新片上映：Violent Night 2
 
 ---
 

@@ -170,7 +170,7 @@ AI人工智慧競賽大幅提升對某些先進晶片的需求，這些晶片為
 
 與此同時，印度的晶片製造業因數十年忽視而停滯——直到政府五年前啟動該使命，才帶來快速變化。
 
-![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
+![正在講話的陳吉寧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd057%2Flive%2F8d390820-e80d-11f1-ab42-55d8d8278025.jpg.webp&q=75)
 
 根據券商傑富瑞（Jefferies）近期報告，印度的抱負已從「政策意圖」轉為「執行」。憑藉至少12座製造設施的200億美元投資，以及政府的大額財政補貼，印度已成功讓一座晶片製造廠動工。
 
@@ -252,7 +252,7 @@ BBC已就此向海洋無限和馬來西亞航空尋求回應。
 
 馬來西亞政府已給予海洋無限期限，要求公司最遲於2027年6月30日前完成搜尋工作。根據2025年達成的「找不到殘骸，不收取費用」（No find, no fee）協議，若海洋無限成功找到客機殘骸，將可獲得7,000萬美元報酬。
 
-![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
+![正在講話的陳吉寧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd057%2Flive%2F8d390820-e80d-11f1-ab42-55d8d8278025.jpg.webp&q=75)
 
 今次搜尋範圍涵蓋南印度洋一個面積達1.5萬平方公里的海域。
 
@@ -292,7 +292,7 @@ MH370航班於2014年3月8日起飛後不足一小時，與航空交通管制中
 
 網絡流傳的畫面顯示，梁傑財在車廂內受到多名青少年的滋擾，隨後發生肢體衝突。他逃離地鐵車廂後，被追到月台上毆打。
 
-![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
+![正在講話的陳吉寧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd057%2Flive%2F8d390820-e80d-11f1-ab42-55d8d8278025.jpg.webp&q=75)
 
 《紐約郵報》獲得的一段影片顯示，一名男子躺在月台的地上，而一名身穿紅衣的青少年跳起來猛踩他的頭部，後者已似乎沒有意識。
 
@@ -598,7 +598,7 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 阿米尼因據稱違反頭巾規定，在被伊朗道德警察拘留期間死亡。
 
-![一張經藝術化處理的合成圖片，將太空發射場景疊加在行人和騎單車人士的俯瞰畫面上。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbff0%2Flive%2F3e047350-efee-11f1-99b6-a35a62fa4264.png.webp&q=75)
+![正在講話的陳吉寧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd057%2Flive%2F8d390820-e80d-11f1-ab42-55d8d8278025.jpg.webp&q=75)
 
 部分女性在駕駛時並未遵守頭巾規定，至於女性機車騎士是否也會出現類似的反抗行為，仍有待觀察。
 

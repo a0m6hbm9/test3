@@ -110,6 +110,48 @@
 
 
 ---
+## 捷克总理安德烈·巴比什参观文庙—国子监 体验越南茶艺
+
+*2026-12-07*
+
+据越通社报道， 12月7日下午，在对越南进行正式访问期间，捷克总理安德烈·巴比什及代表团参观了文庙—国子监国家级特别遗迹区（河内市），并体验越南人的品茶艺术。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[捷克总理安德烈·巴比什参观文庙—国子监 体验越南茶艺](https://cn.sggp.org.vn/捷克总理安德烈巴比什参观文庙国子监-体验越南茶艺-post147378.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 党中央总书记、国家主席苏林会见新加坡国会议长谢健平
+
+*2026-12-07*
+
+据越通社报道，12月7日，党中央总书记、国家主席苏林在河内会见正在对越南进行正式访问的新加坡国会议长谢健平。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[党中央总书记、国家主席苏林会见新加坡国会议长谢健平](https://cn.sggp.org.vn/党中央总书记国家主席苏林会见新加坡国会议长谢健平-post147375.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
+
+*2026-12-07*
+
+党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动](https://cn.sggp.org.vn/党中央总书记国家主席苏林将赴美国出席二十国集团峰会并开展双边活动-post147364.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## APEC 2027：越南提出三大重点优先事项
 
 *2026-12-07*
@@ -138,20 +180,6 @@
 
 
 ---
-## 越南国会主席陈青敏与新加坡国会议长谢健平举行会谈
-
-*2026-12-07*
-
-越南国会主席陈青敏与新加坡国会议长谢健平在12月7日上午举行的会谈上一致同意继续密切配合，推动务实落实2025-2030年越新全面战略伙伴关系行动计划；有效挖掘双方在数字化转型、人工智能、创新、清洁能源、经济互联互通、国际金融中心建设以及高素质人力资源培训等领域的合作潜力。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[越南国会主席陈青敏与新加坡国会议长谢健平举行会谈](https://cn.sggp.org.vn/越南国会主席陈青敏与新加坡国会议长谢健平举行会谈-post147359.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 *2026-12-07*
@@ -163,6 +191,76 @@
 2027年福建二府会馆闽裔孤寡贫困老人补助金暨闽裔高龄乡亲敬老会启事
 
 > 原文出處：[胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事](https://cn.sggp.org.vn/胡志明市培德精舍第廿六届-2026年11月施棺善信芳名录-鸣谢启事-post147140.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南与马尔代夫推动经济、贸易和旅游合作
+
+*2026-12-07*
+
+据越通社报道，12月6日下午，越南—马尔代夫旅游、贸易与投资促进座谈会暨马尔代夫—越南企业协会（MVEA）亮相仪式在马尔代夫胡鲁马累隆重举行。马尔代夫有关部委、越南驻马尔代夫大使馆、30多家马尔代夫企业代表及众多嘉宾出席活动。
+
+![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+
+2026年前11月越南工业生产增长13% 动力来自加工制造业
+
+> 原文出處：[越南与马尔代夫推动经济、贸易和旅游合作](https://cn.sggp.org.vn/越南与马尔代夫推动经济贸易和旅游合作-post147379.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇
+
+*2026-12-07*
+
+在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。
+
+![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+
+2026年前11月越南工业生产增长13% 动力来自加工制造业
+
+> 原文出處：[越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇](https://cn.sggp.org.vn/越南与以色列在实施越以自贸协定两年后拓展贸易与投资机遇-post147370.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 胡志明市民2027年预计继续享受巴士免票政策
+
+*2026-12-07*
+
+胡志明市人委会刚向2026—2031年任期第十一届胡志明市人民议会第八次会议提交呈文，提请审议关于胡志明市公共交通客运发展政策的决议草案。预计2027年，胡志明市将为乘坐市内巴士线的所有乘客提供100%的票价补贴。
+
+![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
+
+300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
+
+> 原文出處：[胡志明市民2027年预计继续享受巴士免票政策](https://cn.sggp.org.vn/胡志明市民2027年预计继续享受巴士免票政策-post147377.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南成为韩国医疗产业海外扩张的第二大目的地
+
+*2026-12-07*
+
+据越通社报道，2016年至2025年期间，越南以43起注册次数，位居韩国医疗机构海外扩张目的国第二位。这一成绩充分表明，越南市场在韩国医疗产业国际化战略中的地位正日益凸显。
+
+![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+
+2026年前11月越南工业生产增长13% 动力来自加工制造业
+
+> 原文出處：[越南成为韩国医疗产业海外扩张的第二大目的地](https://cn.sggp.org.vn/越南成为韩国医疗产业海外扩张的第二大目的地-post147371.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南查鱼力争2027年出口额达24亿美元
+
+*2026-12-07*
+
+据越通社报道，越南查鱼产业提出2027年全国查鱼产量保持在约190万吨，并力争实现出口额达24亿美元的目标。
+
+![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+
+2026年前11月越南工业生产增长13% 动力来自加工制造业
+
+> 原文出處：[越南查鱼力争2027年出口额达24亿美元](https://cn.sggp.org.vn/越南查鱼力争2027年出口额达24亿美元-post147376.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -186,9 +284,9 @@
 
 12月7日，胡志明市旅游厅举行新闻发布会，公布2026年胡志明市旅游奖——Vibrant Awards 2026。这是一项每年举办的旅游行业专业奖项，旨在表彰为胡志明市旅游业作出切实贡献的组织、企业、个人、旅游目的地、产品、服务及传媒单位。
 
-![政府副总理胡国勇参观平阳陶瓷产品。图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fpho-thu-tuong-ho-quoc-dung-tim-hieu-cac-san-pham-gom-su-binh-duong-2912-2400.jpg&q=75)
+![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
 
-2026年越南“一乡一品”盛会隆重开幕：弘扬本土特色 拓展国内外供应链
+2026年前11月越南工业生产增长13% 动力来自加工制造业
 
 > 原文出處：[公布2026年胡志明市旅游奖](https://cn.sggp.org.vn/公布2026年胡志明市旅游奖-post147373.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -205,62 +303,6 @@
 300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
 
 > 原文出處：[向困难家庭移交“大团结屋”](https://cn.sggp.org.vn/向困难家庭移交大团结屋-post147374.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南地域特色借助“一乡一品”产品走向欧洲市场
-
-*2026-12-07*
-
-据越通社报道，在意大利米兰举行的2026年意大利米兰国际礼品工艺品展览会上，越南设立面积达80平方米的展位，展示“一乡一品”（OCOP）产品、特色农产品和越南手工艺品，为越南产品开拓欧洲市场创造更多机会，满足欧洲市场对产品质量、溯源和可持续性的高标准。
-
-![世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_05%2Fimg-8367-3464-8825.png&q=75)
-
-世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员
-
-> 原文出處：[越南地域特色借助“一乡一品”产品走向欧洲市场](https://cn.sggp.org.vn/越南地域特色借助一乡一品产品走向欧洲市场-post147369.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 北部87个气象站中有39个录得破纪录高温
-
-*2026-12-07*
-
-北部冬季出现异常炎热天气，部分地区录得气象观测史上12月份的最高气温纪录。
-
-![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
-
-300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
-
-> 原文出處：[北部87个气象站中有39个录得破纪录高温](https://cn.sggp.org.vn/北部87个气象站中有39个录得破纪录高温-post147367.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 国会主席夫人与新加坡国会主席夫人参访镇国寺
-
-*2026-12-07*
-
-据越通社报道，12月7日上午，在新加坡国会议长谢健平对越南进行正式访问期间，越南国会主席陈青敏夫人阮氏清娥与新加坡国会议长夫人Jean Yap Hong Meng一同参访了位于河内西湖畔的古刹——镇国寺。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[国会主席夫人与新加坡国会主席夫人参访镇国寺](https://cn.sggp.org.vn/国会主席夫人与新加坡国会主席夫人参访镇国寺-post147363.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 英勇救人之举及感人故事引发国际媒体广泛关注
-
-*2026-12-07*
-
-一名越南男子不顾危险冲入铁轨，将一名昏迷骑手拉离危险区域，在火车驶来前一秒成功救人。这一画面近日被多家国际通讯社和新闻媒体机构广泛报道，其义举被赞誉为英勇无畏、充满人道主义精神。在国际媒体上引发强烈反响的视频主人公，是岘港市三英乡美山村62岁的申仁先生。
-
-![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
-
-300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
-
-> 原文出處：[英勇救人之举及感人故事引发国际媒体广泛关注](https://cn.sggp.org.vn/英勇救人之举及感人故事引发国际媒体广泛关注-post147358.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -326,9 +368,9 @@
 
 12月6日晚，为期4天（12月3日至6日）的越南2026年“一乡一品”（OCOP）博览会在胡志明市阮惠步行街举行闭幕式。
 
-![政府副总理胡国勇参观平阳陶瓷产品。图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fpho-thu-tuong-ho-quoc-dung-tim-hieu-cac-san-pham-gom-su-binh-duong-2912-2400.jpg&q=75)
+![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
 
-2026年越南“一乡一品”盛会隆重开幕：弘扬本土特色 拓展国内外供应链
+2026年前11月越南工业生产增长13% 动力来自加工制造业
 
 > 原文出處：[逾30万人次参观越南2026年OCOP博览会](https://cn.sggp.org.vn/逾30万人次参观越南2026年ocop博览会-post147335.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -376,31 +418,87 @@
 
 
 ---
+## 越南地域特色借助“一乡一品”产品走向欧洲市场
+
+*2026-12-07*
+
+据越通社报道，在意大利米兰举行的2026年意大利米兰国际礼品工艺品展览会上，越南设立面积达80平方米的展位，展示“一乡一品”（OCOP）产品、特色农产品和越南手工艺品，为越南产品开拓欧洲市场创造更多机会，满足欧洲市场对产品质量、溯源和可持续性的高标准。
+
+![世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_05%2Fimg-8367-3464-8825.png&q=75)
+
+世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员
+
+> 原文出處：[越南地域特色借助“一乡一品”产品走向欧洲市场](https://cn.sggp.org.vn/越南地域特色借助一乡一品产品走向欧洲市场-post147369.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 北部87个气象站中有39个录得破纪录高温
+
+*2026-12-07*
+
+北部冬季出现异常炎热天气，部分地区录得气象观测史上12月份的最高气温纪录。
+
+![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
+
+300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
+
+> 原文出處：[北部87个气象站中有39个录得破纪录高温](https://cn.sggp.org.vn/北部87个气象站中有39个录得破纪录高温-post147367.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 国会主席夫人与新加坡国会主席夫人参访镇国寺
+
+*2026-12-07*
+
+据越通社报道，12月7日上午，在新加坡国会议长谢健平对越南进行正式访问期间，越南国会主席陈青敏夫人阮氏清娥与新加坡国会议长夫人Jean Yap Hong Meng一同参访了位于河内西湖畔的古刹——镇国寺。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[国会主席夫人与新加坡国会主席夫人参访镇国寺](https://cn.sggp.org.vn/国会主席夫人与新加坡国会主席夫人参访镇国寺-post147363.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南国会主席陈青敏与新加坡国会议长谢健平举行会谈
+
+*2026-12-07*
+
+越南国会主席陈青敏与新加坡国会议长谢健平在12月7日上午举行的会谈上一致同意继续密切配合，推动务实落实2025-2030年越新全面战略伙伴关系行动计划；有效挖掘双方在数字化转型、人工智能、创新、清洁能源、经济互联互通、国际金融中心建设以及高素质人力资源培训等领域的合作潜力。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[越南国会主席陈青敏与新加坡国会议长谢健平举行会谈](https://cn.sggp.org.vn/越南国会主席陈青敏与新加坡国会议长谢健平举行会谈-post147359.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 英勇救人之举及感人故事引发国际媒体广泛关注
+
+*2026-12-07*
+
+一名越南男子不顾危险冲入铁轨，将一名昏迷骑手拉离危险区域，在火车驶来前一秒成功救人。这一画面近日被多家国际通讯社和新闻媒体机构广泛报道，其义举被赞誉为英勇无畏、充满人道主义精神。在国际媒体上引发强烈反响的视频主人公，是岘港市三英乡美山村62岁的申仁先生。
+
+![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
+
+300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
+
+> 原文出處：[英勇救人之举及感人故事引发国际媒体广泛关注](https://cn.sggp.org.vn/英勇救人之举及感人故事引发国际媒体广泛关注-post147358.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 胡志明市全面刺激2027年春节购物需求
 
 *2026-12-07*
 
 胡志明市工商厅领导12月7日表示，2026年越南OCOP盛会（12月3日至6日在阮惠步行街举行）为年终及2027年春节购物旺季营造了势头。
 
-![政府副总理胡国勇参观平阳陶瓷产品。图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fpho-thu-tuong-ho-quoc-dung-tim-hieu-cac-san-pham-gom-su-binh-duong-2912-2400.jpg&q=75)
+![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
 
-2026年越南“一乡一品”盛会隆重开幕：弘扬本土特色 拓展国内外供应链
+2026年前11月越南工业生产增长13% 动力来自加工制造业
 
 > 原文出處：[胡志明市全面刺激2027年春节购物需求](https://cn.sggp.org.vn/胡志明市全面刺激2027年春节购物需求-post147356.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 载送工人客车与野象相撞后落入水沟
-
-*2026-12-07*
-
-12月7日凌晨约5时，一辆载送工人的48座客车在同奈市治安坊辖区ĐT.761路行驶时，突然与一群横穿马路的野象相撞。事故导致客车冲入路边水沟，一头大象受伤。
-
-![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
-
-300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
-
-> 原文出處：[载送工人客车与野象相撞后落入水沟](https://cn.sggp.org.vn/载送工人客车与野象相撞后落入水沟-post147355.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -415,76 +513,6 @@
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
 > 原文出處：[Shark Thủy 被提议判处无期徒刑](https://cn.sggp.org.vn/shark-thuy-被提议判处无期徒刑-post147354.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士
-
-*2026-12-07*
-
-搜寻战争中越南失踪人员的努力不仅具有深远的人道主义意义，帮助各家庭找回牺牲亲人的信息和遗物，还有助于抚平战争留下的创伤、增进相互理解并推动越美合作关系发展。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士](https://cn.sggp.org.vn/500个昼夜行动美国得克萨斯理工大学支持越南搜寻战争中失踪烈士-post147353.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 2027 APEC “越南年”：越南外交实现战略转型
-
-*2026-12-07*
-
-马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[2027 APEC “越南年”：越南外交实现战略转型](https://cn.sggp.org.vn/2027-apec-越南年越南外交实现战略转型-post147347.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 保护和发挥昆岛自然价值
-
-*2026-12-07*
-
-据越通社报道，昆岛国家公园生物多样性丰富的生态系统正得到保护，尽可能保持完整的原始状态。当地开始发挥这些自然价值，推动经济社会发展，并传递携手保护环境的信息。
-
-![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
-
-300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
-
-> 原文出處：[保护和发挥昆岛自然价值](https://cn.sggp.org.vn/保护和发挥昆岛自然价值-post147338.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南政府总理黎明兴主持仪式 正式欢迎捷克共和国总理安德烈·巴比什
-
-*2026-12-07*
-
-12月7日上午，越南政府总理黎明兴在政府驻地主持仪式，正式欢迎于12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[越南政府总理黎明兴主持仪式 正式欢迎捷克共和国总理安德烈·巴比什](https://cn.sggp.org.vn/越南政府总理黎明兴主持仪式-正式欢迎捷克共和国总理安德烈巴比什-post147351.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
-
-*2026-12-07*
-
-党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动](https://cn.sggp.org.vn/党中央总书记国家主席苏林将赴美国出席二十国集团峰会并开展双边活动-post147364.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -723,20 +751,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 胡志明市委副书记阮福禄：确保新坚医疗区各项工程进度与质量
 
 > 原文出處：[越南面临消化及肝胆疾病的双重负担](https://cn.sggp.org.vn/越南面临消化及肝胆疾病的双重负担-post147323.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 河内发挥老年人资源优势 发展银发经济
-
-*2026-12-06*
-
-据越通社报道，河内正在6个乡、坊的医疗站试点日间照护模式，结合健康监测、康复和社区活动。在扩大照护服务的同时，该市对接就业，为老年人继续劳动、咨询和传艺创造条件，在银发经济发展中发挥老年人资源作用。
-
-![胡志明市市委副书记阮福禄在工作会议上发表讲话。图:黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_12%2Fanh-pho-bi-thu-thanh-uy-tphcm-nguyen-phuoc-loc-phat-bieu-tai-buoi-lam-viec-2899-4844.jpg&q=75)
-
-胡志明市市委副书记阮福禄：医疗投资须以更好服务人民为目标
-
-> 原文出處：[河内发挥老年人资源优势 发展银发经济](https://cn.sggp.org.vn/河内发挥老年人资源优势-发展银发经济-post147283.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

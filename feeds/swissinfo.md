@@ -1,95 +1,3 @@
-## 非洲联盟官员：土耳其与非洲峰会延期
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92499012.jpg%3Fver%3D314978f8&q=75)
-
-（法新社安卡拉7日电） 非洲联盟（African Union）一名官员今天告诉法新社，每5年举行一次、原订本周在利比亚的黎波里（Tripoli）登场的土耳其与非洲峰会已延期。
-
-非洲联盟执行委员会资深新闻官卡拉尔（Gamal Eldin Ahmed A. Karrar）表示：「伙伴关系峰会已延期，何时举行另行通知。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-这项消息公布前不到两周，土耳其总统艾尔段（Recep Tayyip Erdogan）才在首都安卡拉（Ankara）会见利比亚东部军事领袖哈夫塔（Khalifa Haftar）。
-
-那是哈夫塔首次正式访问土耳其。利比亚内战期间，土耳其曾力挺位于的黎波里、获联合国承认的政府，对抗哈夫塔旗下的东部部队。
-
-然而，近年来，安卡拉一直寻求深化与利比亚各方实权人物的关系。利比亚至今仍处于分裂状态。
-
-利比亚自2011年爆发起义、长期统治者格达费（Muammar Gaddafi）遭推翻并丧命以来，始终动荡不安。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[非洲联盟官员：土耳其与非洲峰会延期](https://www.swissinfo.ch/chi/%e9%9d%9e%e6%b4%b2%e8%81%94%e7%9b%9f%e5%ae%98%e5%91%98%ef%bc%9a%e5%9c%9f%e8%80%b3%e5%85%b6%e4%b8%8e%e9%9d%9e%e6%b4%b2%e5%b3%b0%e4%bc%9a%e5%bb%b6%e6%9c%9f/92499025)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 马来西亚证实重启MH370失踪客机搜寻行动
-
-*2026-12-07*
-
-马来西亚证实重启MH370失踪客机搜寻行动
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92498984.jpg%3Fver%3D62e9a58e&q=75)
-
-（法新社吉隆坡7日电） 马来西亚今天证实，已重启MH370失踪客机搜寻行动，为解开这起逾十年的航空谜团带来新希望。
-
-马来西亚交通部在声明中表示，深海搜寻船Armada 86-05将在南印度洋一处被评估为「最有可能寻获飞机」的海域展开搜寻。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-过去的搜寻行动均无所获，但自这架客机2014年3月8日从吉隆坡（Kuala Lumpur）飞往北京途中从雷达萤幕上消失以来，机上239人的家属始终要求查明真相。
-
-机上乘客有2/3是中国籍，其余包括马来西亚、印尼、澳洲、印度、美国、荷兰及法国籍人士。
-
-迄今仅寻获MH370的部分残骸。自2015年以来，从留尼旺岛（Reunion）到莫三比克，相距数千公里的沿岸陆续有疑似来自这架客机的机翼、起落架及机身碎片被冲上岸，总数不到30件。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[马来西亚证实重启MH370失踪客机搜寻行动](https://www.swissinfo.ch/chi/%e9%a9%ac%e6%9d%a5%e8%a5%bf%e4%ba%9a%e8%af%81%e5%ae%9e%e9%87%8d%e5%90%afmh370%e5%a4%b1%e8%b8%aa%e5%ae%a2%e6%9c%ba%e6%90%9c%e5%af%bb%e8%a1%8c%e5%8a%a8/92498997)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 中国籍厨师纽约遇袭身亡　中国吁美防范歧视性暴力行为
-
-*2026-12-07*
-
-中国籍厨师纽约遇袭身亡 中国吁美防范歧视性暴力行为
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92498998.jpg%3Fver%3D06ce9835&q=75)
-
-（法新社北京7日电） 美国纽约一名移民厨师在地铁上遭3名青少年攻击后伤重不治，中国今天敦促美方防范「歧视性」攻击。
-
-中国外交部发言人毛宁在记者会上表示，中方希望美国「采取切实有效措施，防止歧视性的暴力行为」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-42岁的厨师梁杰财11月25日在纽约被3名未成年人殴打后身亡，当地时间12月5日，纽约政界人士和大批市民在纽约举行大规模游行，呼吁为他伸张正义。
-
-11月25日当日，梁杰财在结束了11小时的轮班厨师工作后，乘坐纽约D线地铁回家。在布鲁克林汉密尔顿堡公园大道站（Fort Hamilton Parkway），他在车厢内和月台上遭到3名未成年人残酷殴打。而他原计划第二天，也就是11月26日飞回中国。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[中国籍厨师纽约遇袭身亡　中国吁美防范歧视性暴力行为](https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e7%b1%8d%e5%8e%a8%e5%b8%88%e7%ba%bd%e7%ba%a6%e9%81%87%e8%a2%ad%e8%ba%ab%e4%ba%a1%e3%80%80%e4%b8%ad%e5%9b%bd%e5%90%81%e7%be%8e%e9%98%b2%e8%8c%83%e6%ad%a7%e8%a7%86%e6%80%a7%e6%9a%b4%e5%8a%9b%e8%a1%8c%e4%b8%ba/92499011)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ## 瑞士研究团队发现癌症免疫治疗的新靶点
 
 *2026-12-07*
@@ -124,6 +32,8 @@
 
 此内容发布于 2026年10月27日 黑色素瘤临床试验取得积极结果，让根据每位患者肿瘤特征定制的疫苗更显前景。然而，仅过了几天，罗氏参与研发的一款疫苗就遭遇挫折。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
@@ -151,8 +61,6 @@
 （法新社纳比雷7日电） 印尼军方发布声明表示，正从印尼最东端的巴布亚（Papua）地区撤离数以百计平民。撤离原因为上周发生的暴动造成64人死亡，外界担心当地民众恐遭报复攻击。
 
 印尼国军（TNI）宣布，已将共806名「难民」从巴布亚中部高地的瓦梅纳镇（Wamena），撤往巴布亚省滨海首府查亚普拉（Jayapura）。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 其他人则被送往苏拉威西岛（Sulawesi）锡江（Makassar）等城市，以及比亚克岛（Biak）。
 
@@ -190,8 +98,6 @@
 
 印度总理莫迪（Narendra Modi）本周访问加拿大，预料将签署扩大双边经济关系的协议。与此同时，莫迪政府否认曾策划在加拿大境内恐吓及暴力对待锡克社运人士，包括涉及一起谋杀案。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 世界锡克组织（World Sikh Organization）成员辛赫（Balpreet Singh）在多伦多以北的纽马克特（Newmarket）接受法新社访问时指出，卡尼邀请莫迪访问加拿大令人不安。纽马克特是加拿大锡克社群数十年来蓬勃发展的郊区社区之一。
 
 加拿大拥有印度以外规模最大的锡克社群。主张建立名为「哈利斯坦」（Khalistan）独立锡克国家的加拿大人士，长期以来抱怨遭印度政府特工或其代理人打压。
@@ -228,8 +134,6 @@
 
 63岁的家庭主妇舒兹（Bonilda Schultz）说：「这简直难以忍受，我们觉得肺部很沉重。」她把丈夫的呼吸道问题归咎于这片霾害。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 人口36万的桑塔林，是巴西亚马逊地区这波野火中受创最严重的城市之一。
 
 圣婴气候现象使当地气温升高、降雨减少，导致植被干燥并助长火势蔓延。
@@ -259,8 +163,6 @@
 （法新社巴西利亚6日电） 巴西最高法院今天朝维持一项法律的效力更进一步，这项法律可减轻前总统波索纳洛（Jair Bolsonaro）及其他因2022年政变未遂案遭定罪者的刑期。
 
 多数大法官认定这项2025年通过的法律合宪。这项法律可让企图阻止左翼总统鲁拉（Luiz Inacio Lula da Silva）就职者减刑，并加快转入较宽松监禁制度的速度。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 最高法院将持续审议至12月15日，当天是大法官线上表决的截止日。在此之前，大法官随时可以更改投票决定。
 
@@ -325,8 +227,6 @@
 （法新社拉尔莫巴登6日电） 耶诞节将至，法国一名警察乘船拿着双筒望远镜巡视海岸线沿线的生蚝养殖场，同时也有直升机在海域上空盘旋搜寻，严防宵小偷窃贝类海产。
 
 生蚝养殖户欧布瑞（Pierre-Henri Aubry）表示，很高兴布列塔尼（Brittany）警方在节庆前加强监控，确保他能顺利将海鲜出货给巴黎的顾客。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 他在沿海村庄拉尔莫巴登（Larmor-Baden）接受法新社访问时说：「我可承担不起耶诞节出任何差错。」这波节庆旺季占了他全年营业额近20%。
 
@@ -414,8 +314,6 @@
 
 泽伦斯基在伦敦西北方的布莱兹诺顿（Brize Norton）皇家空军（RAF）基地降落后，在停机坪上受到英国国防大臣斯特里廷（Wes Streeting）及其他英国高层官员迎接。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 这位乌克兰领袖在脸书贴文中表示：「我们正致力强化合作，并准备做出非常重要的决策。」
 
 他说，他也会与「在这里与英国、加拿大和美国进行第一阶段联合飞行训练」的乌克兰飞官会面。
@@ -458,8 +356,6 @@
 
 1986年12月6日晚间，乌塞金（Malik Oussekine）在巴黎拉丁区（Latin Quarter）听完爵士音乐会后返家，途中遭2名骑机车的警察追赶并殴打，警方显然误以为他是附近学生抗议活动的示威者。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 这名22岁青年遇害后，法国陷入数周动荡，他也成为法国警察暴力对待少数族裔的象徵。
 
 葛瑞格华（Emmanuel Gregoire）在事件40周年之际，于乌塞金遭殴打致死的建筑物外举行仪式悼念，表示法国必须对抗「系统性种族歧视」，并保证「不会再有人20多岁就在巴黎街头丧命」。
@@ -487,8 +383,6 @@
 （法新社贝鲁特6日电） 黎巴嫩真主党（Hezbollah）支持者今天升高抗议行动，反对政府打压这个伊朗撑腰的组织，并封锁通往贝鲁特机场的主要道路，无视总统奥恩呼吁避免局势进一步升级。
 
 根据官方和真主党媒体报导，抗议今天已连续第6天爆发，示威者用卡车、瓦砾堆和燃烧的轮胎，阻断通往黎巴嫩唯一国际机场的主要公路。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 真主党旗下的玛纳电视台（Al-Manar）报导，真主党国会议员哈山（Hussein Hajj Hassan）表示，机场道路上的抗议行动「不会撤退」，真主党「正在重新部署当地的抗议行动」。
 
