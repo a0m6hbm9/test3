@@ -1,59 +1,3 @@
-## 2026年前11月越南工业生产增长13% 动力来自加工制造业
-
-*2026-12-06*
-
-据越南财政部统计局公布的最新报告，2026年11月越南工业生产保持积极增长势头。工业生产指数（IIP）预计环比增长3.6%，同比增长18.6%。
-
-![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
-
-越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
-
-> 原文出處：[2026年前11月越南工业生产增长13% 动力来自加工制造业](https://zh.vietnamplus.vn/article-post272158.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 捷克总理巴比什：加强越捷经贸合作，推动两国关系迈向更高水平
-
-*2026-12-06*
-
-应越南政府总理黎明兴邀请，捷克共和国总理安德烈·巴比什将于12月6日至9日对越南进行正式访问。访问前夕，巴比什在接受越通社记者采访时表示，越南是捷克在亚洲最重要的市场之一，捷方希望进一步扩大两国在多个领域的合作。
-
-![越南驻捷克大使杨怀南。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AjkTAA-FWORtHgXa_D8f-VQpnbdmYJEuLgm7UUj31H1c4YOD3CVrkLlUQmfaE9bcJohm2XP5CMLFlgBcsdY4vOH856fSUImzPCSKBg7yzVkVC54IHTNyGBOEP7xIbVQz14DVsAQCL_Hmtn9TEef8SMQUiYf3979NStt3ZOpSusJF%2Fvnanet-potal-gan-ket-cong-dong-nguoi-viet-tai-chau-au-phat-huy-suc-manh-dai-doan-ket-dan-toc-9110135.jpg.avif&q=75)
-
-在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
-
-> 原文出處：[捷克总理巴比什：加强越捷经贸合作，推动两国关系迈向更高水平](https://zh.vietnamplus.vn/article-post272153.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 捷克总理安德烈·巴比什抵达河内，开始对越南进行正式访问
-
-*2026-12-06*
-
-12月6日下午，捷克共和国总理安德烈·巴比什抵达河内，应越南政府总理黎明兴邀请，于12月6日至9日对越南进行正式访问。
-
-![越南驻捷克大使杨怀南。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AjkTAA-FWORtHgXa_D8f-VQpnbdmYJEuLgm7UUj31H1c4YOD3CVrkLlUQmfaE9bcJohm2XP5CMLFlgBcsdY4vOH856fSUImzPCSKBg7yzVkVC54IHTNyGBOEP7xIbVQz14DVsAQCL_Hmtn9TEef8SMQUiYf3979NStt3ZOpSusJF%2Fvnanet-potal-gan-ket-cong-dong-nguoi-viet-tai-chau-au-phat-huy-suc-manh-dai-doan-ket-dan-toc-9110135.jpg.avif&q=75)
-
-在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
-
-> 原文出處：[捷克总理安德烈·巴比什抵达河内，开始对越南进行正式访问](https://zh.vietnamplus.vn/article-post272152.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 捷克总理安德烈·巴比什参观河内古街
-
-*2026-12-06*
-
-在对越南进行正式访问期间，12月6日下午，捷克共和国总理安德烈·巴比什参观河内古街，走访首都中心区的著名景点，体验当地特色文化。
-
-![越南驻捷克大使杨怀南。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AjkTAA-FWORtHgXa_D8f-VQpnbdmYJEuLgm7UUj31H1c4YOD3CVrkLlUQmfaE9bcJohm2XP5CMLFlgBcsdY4vOH856fSUImzPCSKBg7yzVkVC54IHTNyGBOEP7xIbVQz14DVsAQCL_Hmtn9TEef8SMQUiYf3979NStt3ZOpSusJF%2Fvnanet-potal-gan-ket-cong-dong-nguoi-viet-tai-chau-au-phat-huy-suc-manh-dai-doan-ket-dan-toc-9110135.jpg.avif&q=75)
-
-在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
-
-> 原文出處：[捷克总理安德烈·巴比什参观河内古街](https://zh.vietnamplus.vn/article-post272165.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 捷克总理安德烈·巴比什漫步河内古街，品尝河内美食
 
 *2026-12-06*
@@ -81,6 +25,92 @@
 12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
 
 > 原文出處：[2026年国家旅游年: 嘉莱省接待游客同比增长近30%](https://zh.vietnamplus.vn/article-post272162.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年前11月越南工业生产增长13% 动力来自加工制造业
+
+*2026-12-06*
+
+据越南财政部统计局公布的最新报告，2026年11月越南工业生产保持积极增长势头。工业生产指数（IIP）预计环比增长3.6%，同比增长18.6%。
+
+![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
+
+越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
+
+> 原文出處：[2026年前11月越南工业生产增长13% 动力来自加工制造业](https://zh.vietnamplus.vn/article-post272158.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 推进标准化建设 守护会安灯笼传统工艺品牌
+
+*2026-12-07*
+
+在色彩斑斓的古街巷中，灯笼早已成为岘港市会安古城独具魅力的标志性景观。通过2026年会安国际灯笼节，传统材料与创新设计再次碰撞融合，为传统手工艺产品注入新活力，同时进一步传播当地文化价值。
+
+![越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lABjV1Y5GUdsMWcQRDvifsZmPK59VMZo1i6Vk7hO2TRbuwT6JwMA0_AwgKIa3PlMzbHRHLjuqNm_w_6YxxHvr1ibIa3Vc8fBf4BzX7pirnl_MMtXtbGYX9dTE-eWKD3Q2w%2Fphu-nhan-tong-bi-thu-chu-tich-nuoc-va-phu-nhan-tong-thong-azerbaijan-8738.jpg.avif&q=75)
+
+越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演
+
+> 原文出處：[推进标准化建设 守护会安灯笼传统工艺品牌](https://zh.vietnamplus.vn/article-post272061.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 传统中秋玩具——许多越南人的美好记忆
+
+*2024-09-13*
+
+中秋节的传统玩具，如星星灯笼、鲤鱼灯笼、纸塑面具、鼓等如今或多或少都被现代玩具所取代。不过，这些传统玩具仍然有一定的价值，其不仅是许多越南人童年记忆，也是每逢中秋节来临时必不可少的东西。
+
+![越共中央总书记、国家主席苏林与白俄罗斯总统亚历山大·卢卡申科举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lKKO55NPRdjvJXtwssCj91ZN8tZvVf3qaCECtGkCrDhr4yTkBaSd01OTb5VEkncn1w%2Fvnanet_vietnam-belarus-1.jpg.avif&q=75)
+
+越共中央总书记、国家主席苏林与白俄罗斯总统亚历山大·卢卡申科举行会谈
+
+> 原文出處：[传统中秋玩具——许多越南人的美好记忆](https://zh.vietnamplus.vn/article-post224788.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 广宁市全国率先实现清真认证餐厅落地
+
+*2026-12-07*
+
+广宁市是越南全国首个签署合作协议、实施穆斯林友好型旅游标准的地方，也是全国首个拥有清真认证餐厅的地方。
+
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+> 原文出處：[广宁市全国率先实现清真认证餐厅落地](https://zh.vietnamplus.vn/article-post271983.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 捷克总理安德烈·巴比什参观河内古街
+
+*2026-12-06*
+
+在对越南进行正式访问期间，12月6日下午，捷克共和国总理安德烈·巴比什参观河内古街，走访首都中心区的著名景点，体验当地特色文化。
+
+![越南驻捷克大使杨怀南。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AjkTAA-FWORtHgXa_D8f-VQpnbdmYJEuLgm7UUj31H1c4YOD3CVrkLlUQmfaE9bcJohm2XP5CMLFlgBcsdY4vOH856fSUImzPCSKBg7yzVkVC54IHTNyGBOEP7xIbVQz14DVsAQCL_Hmtn9TEef8SMQUiYf3979NStt3ZOpSusJF%2Fvnanet-potal-gan-ket-cong-dong-nguoi-viet-tai-chau-au-phat-huy-suc-manh-dai-doan-ket-dan-toc-9110135.jpg.avif&q=75)
+
+在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
+
+> 原文出處：[捷克总理安德烈·巴比什参观河内古街](https://zh.vietnamplus.vn/article-post272165.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 胡志明市越南国际金融中心完善生态系统 引导资金流入实体经济
+
+*2026-12-07*
+
+基础设施发展和扩大生产经营的资本需求正在为越南新的融资渠道创造空间。在此背景下，位于胡志明市的越南国际金融中心被期望成为国际金融资源与国内投资机会之间的桥梁，同时扩大金融机构对资本市场的参与。
+
+![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
+
+锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
+
+> 原文出處：[胡志明市越南国际金融中心完善生态系统 引导资金流入实体经济](https://zh.vietnamplus.vn/article-post271863.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -144,22 +174,6 @@
 
 
 ---
-## 越南国家主席向冲入铁轨救人的男子授予勇敢勋章
-
-*2026-12-06*
-
-12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
-
-![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
-
-嘉莱省全力筹备2027年APEC高官会议
-
-从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
-
-> 原文出處：[越南国家主席向冲入铁轨救人的男子授予勇敢勋章](https://zh.vietnamplus.vn/article-post272159.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
@@ -173,36 +187,6 @@
 在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 18项被入选联合国教科文组织非物质文化遗产名录的越南遗产
-
-*2026-12-06*
-
-联合国教科文组织刚将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
-
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-> 原文出處：[18项被入选联合国教科文组织非物质文化遗产名录的越南遗产](https://zh.vietnamplus.vn/article-post272020.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 金瓯省提升盐业价值 推动产业可持续发展
-
-*2026-12-06*
-
-目前，金瓯省盐田面积超过1580公顷，主要分布在东海、永厚、龙田、澜豪等重点产盐地区。近年来，当地盐业逐步从传统粗盐生产向技术化、标准化生产转型。越来越多的盐农开始采用铺设防水膜的盐田结晶技术，取代传统制盐方式。目前，该技术的应用面积已超过237公顷，不仅使食盐产量提高20%以上，还使盐粒更加洁白、洁净，产品质量得到进一步提升。
-
-![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
-
-锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
-
-> 原文出處：[金瓯省提升盐业价值 推动产业可持续发展](https://zh.vietnamplus.vn/article-post272049.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -235,6 +219,22 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国家主席向冲入铁轨救人的男子授予勇敢勋章
+
+*2026-12-06*
+
+12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
+
+![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+
+嘉莱省全力筹备2027年APEC高官会议
+
+从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+
+> 原文出處：[越南国家主席向冲入铁轨救人的男子授予勇敢勋章](https://zh.vietnamplus.vn/article-post272159.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -298,6 +298,20 @@
 
 
 ---
+## 金瓯省提升盐业价值 推动产业可持续发展
+
+*2026-12-06*
+
+目前，金瓯省盐田面积超过1580公顷，主要分布在东海、永厚、龙田、澜豪等重点产盐地区。近年来，当地盐业逐步从传统粗盐生产向技术化、标准化生产转型。越来越多的盐农开始采用铺设防水膜的盐田结晶技术，取代传统制盐方式。目前，该技术的应用面积已超过237公顷，不仅使食盐产量提高20%以上，还使盐粒更加洁白、洁净，产品质量得到进一步提升。
+
+![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
+
+锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
+
+> 原文出處：[金瓯省提升盐业价值 推动产业可持续发展](https://zh.vietnamplus.vn/article-post272049.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会
 
 *2026-12-06*
@@ -325,22 +339,6 @@
 锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
 
 > 原文出處：[深耕民族文化进校园 让非遗文化在校园落地生根](https://zh.vietnamplus.vn/article-post272042.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南与联合国加强社会发展和民族工作合作
-
-*2026-12-05*
-
-在访问美国期间，越共中央委员、国会常务委员会委员、国会民族委员会常务副主席黄维征日前在纽约联合国总部与联合国经济和社会事务部（UNDESA）包容性社会发展司司长查尔斯·卡托安加（Charles Katoanga）举行工作会谈。
-
-![越南驻哈萨克斯坦大使阮成黎。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXihgEDWQe5SasHEhAx89_qP4h-NFsElGYY6Tal1rDUSuLNMhOKjqRDmkiI58N9k4waVKP1qoUPaR2ITLDS2nkjnTY0uwF4aefzg83EPz4cusS%2Fvnanet_potal-dai-su-nguyen-thanh-le-tra-loi-phong-van-8992628.jpg.avif&q=75)
-
-推动越哈议会合作，拓展同中亚地区互联互通
-
-在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
-
-> 原文出處：[越南与联合国加强社会发展和民族工作合作](https://zh.vietnamplus.vn/article-post272148.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -539,20 +537,6 @@
 越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演
 
 > 原文出處：[越南文化在当代手工艺中焕发新活力](https://zh.vietnamplus.vn/article-post271980.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南三府圣母祭祀信仰遗产的守护者
-
-*2026-12-04*
-
-被联合国教科文组织列入人类非物质文化遗产代表作名录十年后，越南三府圣母祭祀信仰实践继续在现实生活中得到维护与传承。在遗产保护进程中发挥重要作用的是各位艺人和乩童，他们直接践行仪式、守护传统文化价值，并将遗产代代相传。
-
-![越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lABjV1Y5GUdsMWcQRDvifsZmPK59VMZo1i6Vk7hO2TRbuwT6JwMA0_AwgKIa3PlMzbHRHLjuqNm_w_6YxxHvr1ibIa3Vc8fBf4BzX7pirnl_MMtXtbGYX9dTE-eWKD3Q2w%2Fphu-nhan-tong-bi-thu-chu-tich-nuoc-va-phu-nhan-tong-thong-azerbaijan-8738.jpg.avif&q=75)
-
-越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演
-
-> 原文出處：[越南三府圣母祭祀信仰遗产的守护者](https://zh.vietnamplus.vn/article-post271923.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

@@ -512,7 +512,7 @@ Latest Tab Most Popular Tab
 ---
 ## 朝鲜最高领导人金正恩将对中国进行国事访问
 
-![圖片](http://vovworld.vn:443/sites/default/files/styles/og_image/public/2026-11/30.11_am_13_0.jpg)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-11%2F30.11_am_13_0.jpg&q=75)
 
 朝鲜最高领导人金正恩将对中国进行国事访问
 
@@ -2669,7 +2669,7 @@ Audio Player Latest Section Popular Section
 
 [VOVWORLD] - 从管理数字化到利用现代数字学习资源创新教学方法，数字化转型正逐步给奠边省教育部门带来显著变化。这一变化不仅提升了教育质量，也为所有领域的学生打开了知识之门。以上是本台常驻西北地区记者武利在奠边省芒青中小学的报道。
 
-![圖片](http://vovworld.vn:443/sites/default/files/styles/og_image/public/2026-12/bq-30.11-6.12-vncds-anh_3.jpg)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-12%2Fbq-30.11-6.12-vncds-anh_3.jpg&q=75)
 
 教室大屏的生动画面、有趣音效和互动游戏，让芒青中小学 1A3 班的越南语课变得更加生动有趣。学生们不再只是被动地听讲和看书，而是可以自由地观看、聆听，并通过点击选项直接参与到课堂中。
 

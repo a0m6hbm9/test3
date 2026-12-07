@@ -188,32 +188,6 @@ C组（10-12岁） 冠军：何睿思 亚军：陈宁怡 季军：Agnes Bong Jin
 
 
 ---
-## Pengorbanan anggota tentera wajar terus dihargai - TVS
-
-*2026-12-06*
-
-KOTA SAMARAHAN, 6 Dis: Pengorbanan anggota tentera dalam mempertahankan keselamatan dan kedaulatan negara perlu terus dihargai termasuk memastikan hak mereka sebagai pengundi diberi perhatian sewajarnya. Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Stakan, Datuk Hamzah Brahim berkata, anggota tentera merupakan sebahagian daripada masyarakat yang memainkan peranan penting dalam menjamin keselamatan dan keamanan Sarawak serta Malaysia.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-15-1.png&q=75)
-
-Calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Stakan, Datuk Hamzah Brahim berkata, anggota tentera merupakan sebahagian daripada masyarakat yang memainkan peranan penting dalam menjamin keselamatan dan keamanan Sarawak serta Malaysia.
-
-Menurutnya, sumbangan dan pengorbanan golongan berkenaan tidak seharusnya dilupakan, malah perlu terus mendapat pengiktirafan daripada semua pihak.
-
-“Anggota tentera ini adalah golongan yang begitu penuh berjasa kepada kita kerana menjamin keselamatan di Sarawak dan negara kita, Malaysia,” katanya.
-
-Beliau berkata demikian ketika ditemui pemberita selepas menghadiri program bersama masyarakat anjuran Persatuan Masyarakat Jalan Muara Tuang di sini, malam tadi.
-
-Sehubungan itu, Hamzah menegaskan kepentingan anggota tentera perlu sentiasa diberi perhatian termasuk memastikan kebajikan dan hak mereka sebagai sebahagian daripada masyarakat terus dihormati.
-
-Dalam pada itu, beliau turut merakamkan penghargaan kepada anggota tentera yang bakal menunaikan tanggungjawab sebagai pengundi menerusi pengundian awal pada 8 Disember ini.
-
-Hamzah menyifatkan peluang berkenaan sebagai sebahagian daripada pengiktirafan terhadap peranan anggota tentera yang bukan sahaja mempertahankan keselamatan negara, malah turut mempunyai hak untuk menentukan masa depan negeri dan negara melalui proses demokrasi.-TVS
-
-> 原文出處：[Pengorbanan anggota tentera wajar terus dihargai - TVS](https://www.tvsarawak.my/2026/12/06/pengorbanan-anggota-tentera-wajar-terus-dihargai/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Pelan induk Matu disemak semula susulan perubahan pembangunan - Awang Tengah - TVS
 
 *2026-12-06*
@@ -309,3 +283,33 @@ Untuk rekod, Jambatan Batang Saribas 2 dibina dengan kos RM385 juta dan mempunya
 Projek yang dibiayai sepenuhnya menerusi dana Kerajaan Sarawak itu merupakan sebahagian daripada usaha memperkukuh jaringan perhubungan di kawasan pesisir, sekali gus meningkatkan akses penduduk serta membuka lebih banyak peluang pembangunan ekonomi di kawasan sekitarnya.-TVS
 
 > 原文出處：[Dulu sejam, kini kurang 30 minit - TVS](https://www.tvsarawak.my/2026/12/06/dulu-sejam-kini-kurang-30-minit/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Cerisologo anak jati Pelagus tahu keperluan tempatan - John Sikie - TVS
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-17.39.39.jpeg&q=75)
+
+KAPIT, 6 Dis: Kelebihan calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Pelagus, Cerisologo Sabut sebagai anak jati Pelagus memudahkannya untuk memahami keperluan dan aspirasi penduduk tempatan.
+
+Presiden Parti Rakyat Sarawak (PRS), Dato Sri John Sikie Tayai berkata, pengalaman Cerisologo bekerja sebagai penjawat awam selama 33 tahun boleh diterjemahkan kepada perkhidmatannya apabila diberi mandat oleh rakyat semasa Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13.
+
+“Tidak ada sebab pengundi di kawasan Pelagus ini tidak memilih anak tempatan kita sendiri menjadi wakil rakyat.
+
+“Cerisologo ini seorang calon yang berpendidikan dan pernah bertugas sebagai Pegawai Daerah di Kapit dan Kanowit, serta beberapa agensi kerajaan yang lain, ” katanya ketika berucap pada Program Lawatan Bersama Rombongan PRS dan GPS di Rumah Jelani, Nanga Sama hari ini.
+
+Turut hadir, Timbalan Menteri Digital yang juga Ahli Parlimen Hulu Rajang, Datuk Wilson Ugak Kumbong.
+
+Menurutnya, beliau meletakkan keyakinan yang tinggi bahawa calon PRS-GPS di DUN Pelagus mampu menang besar bagi meneruskan agenda pembangunan di kawasan pedalaman.
+
+“Saya mahu mengingatkan para pengundi di Pelagus ini supaya membuat pilihan yang bijak dan jangan silap memilih wakil rakyat kerana keputusan PRU kali ini akan memberi impak yang sangat panjang iaitu lima tahun,” jelasnya.
+
+Katanya, DUN Pelagus sebelum ini pernah dikuasai wakil rakyat pihak pembangkang untuk beberapa penggal sekali gus menjadi faktor utama pembangunan tidak sampai secara berkesan kepada rakyat tempatan.
+
+Kerusi DUN Pelagus pada pilihan raya kali ini menyaksikan pertandingan satu lawan satu antara Cerisologo dengan calon Parti Bangsa Malaysia (PBM), Datuk Larry Sng Wei Shien
+
+Kerusi berkenaan pernah dimenangi Wilson Nyabong Ijang pada 2016 sebelum dipertahankannya pada 2021 dengan majoriti 1,049 undi. – TVS
+
+> 原文出處：[Cerisologo anak jati Pelagus tahu keperluan tempatan - John Sikie - TVS](https://www.tvsarawak.my/2026/12/06/cerisologo-anak-jati-pelagus-tahu-keperluan-tempatan-john-sikie/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

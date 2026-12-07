@@ -1,3 +1,23 @@
+## New coach out to prevent AFLW player exodus from struggling Saints
+
+*2026-12-07*
+
+St Kilda names former Brisbane assistant coach Phil Lovett as the Saints new AFLW coach and his first task is to convince a trio of players, including forward Jesse Tawhiao-Wardlaw, to stay.
+
+> 原文出處：[New coach out to prevent AFLW player exodus from struggling Saints](https://www.abc.net.au/news/2026-12-07/st-kilda-saints-coach-phil-lovett-aflw-trade-exodus/107469444)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Teen injured after disturbance at popular beach
+
+*2026-12-07*
+
+A 16-year-old boy was injured after a disturbance involving a large group of youths at a popular Adelaide beach.
+
+> 原文出處：[Teen injured after disturbance at popular beach](https://www.abc.net.au/news/2026-12-07/teen-injured-after-disturbance-at-popular-beach/107469250)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Rugby 7s 'trailblazer' joins NRLW premiers, Aussies claim Cape Town silver
 
 *2026-12-06｜Luke Pentony*
@@ -32,7 +52,7 @@ When sand mining ceased on North Stradbroke Island, the government promised wave
 
 *2026-12-06｜Samantha Goerling*
 
-The Western Australian government says a new 300-megawatt gas-fired power plant in Kwinana will come online in 2029, a year before the deadline for state-owned coal-fired generators to be switched off.
+The Western Australian government says a new 300-megawatt gas-fired power plant in Naval Base will come online in 2029, a year before the deadline for state-owned coal-fired generators to be switched off.
 
 > 原文出處：[Billion-dollar gas-fired power station to be built in Perth's south](https://www.abc.net.au/news/2026-12-07/billion-dollar-gas-fired-power-station-to-be-built-in-naval-base/107468998)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -42,7 +62,7 @@ The Western Australian government says a new 300-megawatt gas-fired power plant 
 
 *2026-12-06｜Miriah Davis*
 
-NSW Health says a man is being transported to the Westmead Biocontainment Centre after authorities could not rule out Ebola.
+NSW Health says a man is being transported to the NSW Biocontainment Centre in Westmead after authorities could not rule out Ebola.
 
 > 原文出處：[What the potential Ebola case in NSW means for Australia](https://www.abc.net.au/news/2026-12-07/what-is-ebola-explainer-amid-potential-case-in-nsw/107468578)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -108,13 +128,13 @@ A volunteer firefighter has died in a Rural Fire Service truck crash in far nort
 
 
 ---
-## Live: Experts answer your questions about summer ahead
+## Experts answer your questions about summer ahead — as it happened
 
 *2026-12-06｜Brianna Morris-Grant and Ahmed Yussuf*
 
-Just days into summer, temperatures are already soaring around the country. We're answering your questions about what to expect.
+Just days into summer, temperatures are already soaring around the country. We answered your questions about what to expect.
 
-> 原文出處：[Live: Experts answer your questions about summer ahead](https://www.abc.net.au/news/2026-12-07/summer-heat-experts-blog/107468784)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Experts answer your questions about summer ahead — as it happened](https://www.abc.net.au/news/2026-12-07/summer-heat-experts-blog/107468784)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -138,13 +158,13 @@ A major partner of a planned rubbish incinerator in Victoria's east has pulled o
 
 
 ---
-## Court to deliver judgment after Jacinta Nampijinpa Price defamation trial
+## Breaking: Senator Jacinta Nampijinpa Price found to have defamed land council boss
 
 *2026-12-06｜Olivana Lathouris*
 
-The Federal Court will today deliver its judgement in a defamation lawsuit brought against Senator Jacinta Nampijinpa Price by the boss of the Central Land Council over a press release claiming he was unfit to lead the organisation.
+The Federal Court has found  Senator Jacinta Nampijinpa Price defamed Central Land Council boss Lesley Turner, awarding him $167,000 in damages.
 
-> 原文出處：[Court to deliver judgment after Jacinta Nampijinpa Price defamation trial](https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Breaking: Senator Jacinta Nampijinpa Price found to have defamed land council boss](https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ A major air, land and water search will resume this morning after a jetski was f
 Matt Thistlethwaite says Labor is committed to acting on the recommendations of the antisemitism royal commission when they are released next week. Follow live.
 
 > 原文出處：[Live: Labor 'committed' to acting on antisemitism royal commission recommendations](https://www.abc.net.au/news/2026-12-07/federal-politics-live-blog-one-nation-referedum/107468572)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Hamas armed wing leader killed in Israeli strike on Gaza
-
-*2026-12-06*
-
-Palestinian officials say six people including two children are dead after the strike on a Gaza City apartment building, where Israel's military says Nafez Sbeih was located.
-
-> 原文出處：[Hamas armed wing leader killed in Israeli strike on Gaza](https://www.abc.net.au/news/2026-12-07/israeli-military-kills-hamas-senior-leader-nafez-sbeih/107468408)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Family of young woman who survived fatal horror crash 'praying for a miracle'
-
-*2026-12-06｜Cindy Wockner*
-
-The 18-year-old is the sole survivor of a shocking crash that killed four of her friends.
-
-> 原文出處：[Family of young woman who survived fatal horror crash 'praying for a miracle'](https://www.abc.net.au/news/2026-12-07/chelsea-wiggins-lockyer-valley-crash-prayers-for-recovery/107467806)｜授權：版權屬澳洲廣播公司（ABC）及公眾

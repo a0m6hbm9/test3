@@ -430,18 +430,6 @@
 
 
 ---
-## 美军击落了一架伊朗无人机
-
-*2026-11-30*
-
-美国武装力量中央司令部（“CentCom”）表示，在霍尔木兹海峡击毁了一架试图布设水雷的伊朗无人潜航器。
-
-![美国秘密技术现在是否落入了伊朗人手中？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F11%2F10%2F31%2Fcnp4Io2ZqN34XueVrHLNgxOfrSQS7CZa_low.png&q=75)
-
-> 原文出處：[美军击落了一架伊朗无人机](https://uza.uz/cn/posts/post_947116)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
-
-
----
 ## 美国发生7.4级地震
 
 *2026-11-30*
@@ -451,6 +439,18 @@
 ![马来西亚发生7.1级地震](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F23%2F14%2F52%2Ft6LBgGPR3CAJMA56jpksvY4pFPqnQBFE_low.jpg&q=75)
 
 > 原文出處：[美国发生7.4级地震](https://uza.uz/cn/posts/74_947255)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
+
+
+---
+## 美军击落了一架伊朗无人机
+
+*2026-11-30*
+
+美国武装力量中央司令部（“CentCom”）表示，在霍尔木兹海峡击毁了一架试图布设水雷的伊朗无人潜航器。
+
+![美国秘密技术现在是否落入了伊朗人手中？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F11%2F10%2F31%2Fcnp4Io2ZqN34XueVrHLNgxOfrSQS7CZa_low.png&q=75)
+
+> 原文出處：[美军击落了一架伊朗无人机](https://uza.uz/cn/posts/post_947116)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
 
 ---
