@@ -1,3 +1,203 @@
+## Death of Chinese chef in New York sparks anger, calls to protect immigrants
+
+*2026-12-07｜Xiaoning Mo*
+
+Thousands of people have marched to protest the death of a Chinese immigrant chef who was severely beaten in a New York subway station.
+
+> 原文出處：[Death of Chinese chef in New York sparks anger, calls to protect immigrants](https://www.abc.net.au/news/2026-12-07/new-york-chinese-immigrant-chef-dies-beating-subway/107470700)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Police close investigation into claim Katy Perry sexually assaulted Ruby Rose
+
+*2026-12-07*
+
+Victorian detectives close an investigation into an allegation by Australian actor Ruby Rose that she was sexually assaulted by US pop star Katy Perry in 2010.
+
+> 原文出處：[Police close investigation into claim Katy Perry sexually assaulted Ruby Rose](https://www.abc.net.au/news/2026-12-07/ruby-rose-katy-perry-police-sex-assault-investigation-melbourne/107471700)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Child dies after car drives off cliff in NSW Blue Mountains
+
+*2026-12-07*
+
+A child has died after a car dove off a cliff and down an embankment at a lookout in the NSW Blue Mountains.
+
+> 原文出處：[Breaking: Child dies after car drives off cliff in NSW Blue Mountains](https://www.abc.net.au/news/2026-12-07/nsw-car-drives-off-cliff-down-embankment-at-hawkesbury-heights/107471622)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Concerns about Christian Porter's behaviour raised in letter to chief justice
+
+*2026-12-07｜Louise Milligan and Lara Sonnenschein*
+
+A letter opposing the former attorney-general's application to be made senior counsel raised concerns about his integrity.
+
+> 原文出處：[Concerns about Christian Porter's behaviour raised in letter to chief justice](https://www.abc.net.au/news/2026-12-07/christian-porter-questioned-lawyers-wa-letter-opposing-silk-bid/107470036)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Murder trial of former GC councillor hears stepfather was 'domestic tyrant'
+
+*2026-12-07｜Nicholas McElroy*
+
+Ryan Bayldon-Lumsden has pleaded not guilty to the 2023 murder of his stepfather Robert Lumsden.
+
+> 原文出處：[Murder trial of former GC councillor hears stepfather was 'domestic tyrant'](https://www.abc.net.au/news/2026-12-07/ryan-bayldon-lumsden-murder-trials-hears-stepfather-abusive/107469106)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Steve Georgallis named as New South Wales coach
+
+*2026-12-07*
+
+Steve Georgallis will coach the New South Wales women's Origin team in 2027 after being announced as John Strange's successor.
+
+> 原文出處：[Steve Georgallis named as New South Wales coach](https://www.abc.net.au/news/2026-12-07/nsw-sky-blues-announce-new-coach/107471336)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Twenty-three-year-old man one of two dead in Barwon Heads boating tragedy
+
+*2026-12-07｜Harrison Tippet*
+
+Police have confirmed a 23-year-old male was one of two people who died after a fishing charter boat capsized amid "hazardous" conditions near Geelong on Sunday.
+
+> 原文出處：[Twenty-three-year-old man one of two dead in Barwon Heads boating tragedy](https://www.abc.net.au/news/2026-12-07/23-year-old-man-one-of-two-dead-in-barwon-heads-boating-tragedy/107471174)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Officer shot in alleged ambush thanks community for 'kindness'
+
+*2026-12-07｜Monty Jacka*
+
+Sergeant Michael Preshaw has released his first statement since being shot outside a Flinders Island police station in an alleged ambush.
+
+> 原文出處：[Officer shot in alleged ambush thanks community for 'kindness'](https://www.abc.net.au/news/2026-12-07/sergeant-michael-preshaw-flinders-island-statement/107471362)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man charged with murder after allegedly assaulting partner in Brisbane CBD
+
+*2026-12-07*
+
+The man was charged with murder, assault occasioning bodily harm, choking, suffocation or strangulation and deprivation of liberty as domestic violence offences.
+
+> 原文出處：[Man charged with murder after allegedly assaulting partner in Brisbane CBD](https://www.abc.net.au/news/2026-12-07/qld-man-charged-with-dv-murder-brisbane-cbd/107471566)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## No ‘instant fix’ for Whyalla steelworks with more taxpayer support coming
+
+*2026-12-07｜Thomas Kelsall*
+
+A major surplus has been delivered by the South Australian government as it presses on with negotiations over the Whyalla steelworks.
+
+> 原文出處：[No ‘instant fix’ for Whyalla steelworks with more taxpayer support coming](https://www.abc.net.au/news/2026-12-07/no-instant-fix-for-whyalla-steelworks-following-budget-update/107470618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Boy, 13, pleads guilty to two shooting incidents in suburban Perth
+
+*2026-12-07｜Lucy Murray*
+
+A 13-year-old boy pleads guilty to a drive-by shooting in the Perth suburb of Gosnells and an attempted shooting at an address in Mount Pleasant.
+
+> 原文出處：[Boy, 13, pleads guilty to two shooting incidents in suburban Perth](https://www.abc.net.au/news/2026-12-07/gosnells-drive-by-shooting-boy-pleads-guilty/107471546)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## More jobs to go and households to rein in spending in 2027, Treasury says
+
+*2026-12-07｜Tom Crowley*
+
+Treasury expects the unemployment rate will reach 5.25 per cent next financial year, equivalent to more than 100,000 job losses.
+
+> 原文出處：[More jobs to go and households to rein in spending in 2027, Treasury says](https://www.abc.net.au/news/2026-12-07/treasury-forecasts-high-unemployment-and-weaker-households/107470994)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## The ex-war cabinet member set to unseat Benjamin Netanyahu
+
+*2026-12-07｜Phoebe Hosier and Lucia Stein*
+
+Gadi Eisenkot is poised to become Israel's next leader, marking the end to Benjamin Netanyahu's decades-long dominance of Israeli politics. But how different are the two men and what could his rise mean for Gaza and the West Bank?
+
+> 原文出處：[The ex-war cabinet member set to unseat Benjamin Netanyahu](https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-set-to-unseat-benjamin-netanyahu-/107469754)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Target missed on way to 10,000 social and affordable homes commitment
+
+*2026-12-07｜Lucy MacDonald*
+
+Fewer than half of the social and affordable homes the Tasmanian government said it would build by mid-next year have been completed, a new report shows.
+
+> 原文出處：[Target missed on way to 10,000 social and affordable homes commitment](https://www.abc.net.au/news/2026-12-07/tasmania-progress-on-social-affordable-housing-target-slows/107469584)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man found not guilty of mother's attempted murder due to mental impairment
+
+*2026-12-07｜Monte Bovill*
+
+A Canberra man who stabbed his mother 16 times has been found not guilty of attempted murder due to mental impairment, with the court finding he "did not know the conduct was wrong".
+
+> 原文出處：[Man found not guilty of mother's attempted murder due to mental impairment](https://www.abc.net.au/news/2026-12-07/act-man-not-guilty-mothers-attempted-murder-mental-impairment/107468910)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'Some kind of monster': Sydney serial rapist jailed for 34 years
+
+*2026-12-07｜Jamie McKinnell*
+
+Glenn Gary Cameron sexually attacked eight women on nights between 1991 and 1993 after luring them to secluded areas in Moore Park and the inner west.
+
+> 原文出處：['Some kind of monster': Sydney serial rapist jailed for 34 years](https://www.abc.net.au/news/2026-12-07/glenn-gary-cameron-known-as-moore-park-rapist-jailed-34-years/107470878)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man charged with murder after human remains found in Victoria's south-east
+
+*2026-12-07｜Jarrod Whittaker*
+
+A 34-year-old man is charged with one count of murder after human remains were found at a property south-east of Melbourne on Saturday.
+
+> 原文出處：[Man charged with murder after human remains found in Victoria's south-east](https://www.abc.net.au/news/2026-12-07/man-charged-with-murder-after-human-remains-found-lang-lang/107468800)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Need ideas for your Christmas menu? Try these 10 recipes
+
+*2026-12-07｜Jo Joyce*
+
+Whatever your Christmas looks like, we have something for you, from the perfect centrepiece to easy picnic-style food you can make in advance.
+
+> 原文出處：[Need ideas for your Christmas menu? Try these 10 recipes](https://www.abc.net.au/news/2026-12-07/need-ideas-for-your-christmas-menu-try-these-10-recipes/107447830)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Guide to listening: Christmas on ABC Classic
+
+*2026-12-07*
+
+From carols to special concerts and programs marking the season, enjoy music for Christmas on ABC Classic.
+
+> 原文出處：[Guide to listening: Christmas on ABC Classic](https://www.abc.net.au/news/2026-12-07/guide-to-listening-christmas-on-abc-classic-2026/107469504)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Qld premier deflects questions over cost of 2032 Olympic venues
+
+*2026-12-07｜Alex Brewster*
+
+Queensland's premier has not committed to revealing the cost of any 2032 Olympic and Paralympic Games venues, including the new Brisbane stadium, before the next election.
+
+> 原文出處：[Qld premier deflects questions over cost of 2032 Olympic venues](https://www.abc.net.au/news/2026-12-07/olympic-venues-brisbane-2032-cost/107470006)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Cost among reasons against compulsory voting in SA council elections
 
 *2026-12-07｜George Yankovich*
@@ -8,13 +208,13 @@ South Australian mayors are divided on supporting compulsory council voting but 
 
 
 ---
-## Terracotta warriors among 'ancient treasures' on display in Canberra
+## Eight of China's 'incredible' terracotta warriors on display in Canberra
 
 *2026-12-07｜Lily Nothling*
 
 A collection of China's terracotta warriors, considered among the most stunning archaeological finds of modern times, has gone on display in Canberra as part of a major cultural exchange.
 
-> 原文出處：[Terracotta warriors among 'ancient treasures' on display in Canberra](https://www.abc.net.au/news/2026-12-07/act-china-terracotta-warriors-national-museum-exhibition/107468652)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Eight of China's 'incredible' terracotta warriors on display in Canberra](https://www.abc.net.au/news/2026-12-07/act-china-terracotta-warriors-national-museum-exhibition/107468652)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -38,210 +238,10 @@ The family of the 31-year-old held a ceremony and unveiled a plaque in Bathurst 
 
 
 ---
-## Melbourne high school notifies parents of teacher charged with child sex offences
+## Melbourne high school teacher charged with child sex offences
 
 *2026-12-07｜Olivia Jenkins*
 
 In a letter to parents, Wellington Secondary College says a former humanities teacher at the school has been barred from working after being charged with child sexual offences.
 
-> 原文出處：[Melbourne high school notifies parents of teacher charged with child sex offences](https://www.abc.net.au/news/2026-12-07/ashley-stewart-child-sex-offence-allegations-wellington/107470726)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Alan Jones had sexual interest in younger men and acted on it, court told
-
-*2026-12-07｜Isobel Roe*
-
-The former radio broadcaster's mammoth trial is in its final stages, with about four days' worth of closing submissions.
-
-> 原文出處：[Alan Jones had sexual interest in younger men and acted on it, court told](https://www.abc.net.au/news/2026-12-07/nsw-alan-jones-court-trial-closing-submissions-begin/107470570)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Queensland businessman receives five-year ASIC ban over $4.1m debt
-
-*2026-12-07｜Heloise Vyas*
-
-Benjamin Hennock runs a mobile truck washing business and related entities based out of the Gold Coast.
-
-> 原文出處：[Queensland businessman receives five-year ASIC ban over $4.1m debt](https://www.abc.net.au/news/2026-12-07/gold-coast-entrepreneur-benjamin-hennock-banned-by-asic/107470558)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## CIA director says Cuba now focus of US team that captured Venezuela's Maduro
-
-*2026-12-07｜Luke Cooper*
-
-After months of tensions between Havana and the US, John Ratcliffe revealed he told Cuban leaders to not "let what happened to Maduro happen to you".
-
-> 原文出處：[CIA director says Cuba now focus of US team that captured Venezuela's Maduro](https://www.abc.net.au/news/2026-12-07/cuba-now-focus-of-us-military-cia-director-says/107469716)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Sam Wood to spend Christmas behind bars as domestic violence charges adjourned
-
-*2026-12-07｜Owen Jacques and Jessica Ross*
-
-Fitness influencer Sam Wood's case was mentioned briefly in court on the Sunshine Coast today, with his case adjourned until January.
-
-> 原文出處：[Sam Wood to spend Christmas behind bars as domestic violence charges adjourned](https://www.abc.net.au/news/2026-12-07/sam-wood-to-spend-christmas-in-prison-domestic-violence-charges/107469192)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Monash IVF patients say  'intimate' data stolen
-
-*2026-12-07｜Liz Gwynn and Jessica Black*
-
-On Saturday — two days after Monash IVF notified the stock exchange — an email went out to patients from the company's CEO acknowledging they had put "enormous trust in us".
-
-> 原文出處：[Monash IVF patients say  'intimate' data stolen](https://www.abc.net.au/news/2026-12-07/monash-ivf-patients-data-breach/107467524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Paedophile magistrate 'never showed leniency', lawyer says
-
-*2026-12-07｜Daniel Keane*
-
-A prominent Adelaide lawyer has reflected on her legal interactions with notorious paedophile and former magistrate Peter Liddy, describing him as a man who was "cruel and mean in sentencing".
-
-> 原文出處：[Paedophile magistrate 'never showed leniency', lawyer says](https://www.abc.net.au/news/2026-12-07/paedophile-peter-liddy-never-showed-leniency-claire-oconnor-says/107469098)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Owner of truck comes forward after falling rock kills Melbourne bus driver
-
-*2026-12-07*
-
-The owner of a truck believed to be carrying a rock that fell and killed a Melbourne bus driver has contacted police after recognising the vehicle in CCTV vision.
-
-> 原文出處：[Owner of truck comes forward after falling rock kills Melbourne bus driver](https://www.abc.net.au/news/2026-12-07/donnybrook-bus-rock-crash-truck-owner/107470206)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Community mourns shark attack death of 22-year-old surfer
-
-*2026-12-07｜Brooke Chandler, Isla Evans, and Mikayla McGuirk-Scolaro*
-
-An outpouring of grief for follows the death of Phillip Davies, who was attacked by a shark at Narooma on the weekend.
-
-> 原文出處：[Community mourns shark attack death of 22-year-old surfer](https://www.abc.net.au/news/2026-12-07/narooma-shark-attack-death-phillip-davies-mourned/107469872)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Former school teacher jailed for 18 months over child abuse offences
-
-*2026-12-07｜Meghan Dansie*
-
-A former Catholic school deputy principal has been sentenced to 18 months' imprisonment for accessing and possessing child abuse material.
-
-> 原文出處：[Former school teacher jailed for 18 months over child abuse offences](https://www.abc.net.au/news/2026-12-07/qld-teacher-jailed-child-abuse-offences/107469710)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Murders, grievous bodily harm charges increase in Queensland
-
-*2026-12-07｜Alex Brewster*
-
-The adult crime, adult time slogan propelled the LNP to power, and David Crisafulli today seized on figures showing sharp reductions in charges for stolen cars, robberies, and home break-ins.
-
-> 原文出處：[Murders, grievous bodily harm charges increase in Queensland](https://www.abc.net.au/news/2026-12-07/queensland-premier-defends-adult-crime-adult-time/107469850)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## ACT police release footage of dangerous driving to encourage reporting
-
-*2026-12-07*
-
-In 2026, police said 2,640 reports had so far been made, with 1,423 infringement notices issued, accounting for more than $710,000 in penalties.
-
-> 原文出處：[ACT police release footage of dangerous driving to encourage reporting](https://www.abc.net.au/news/2026-12-07/act-police-footage-dangerous-driving-encourage-reporting/107469864)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## West Coast Eagles co-captain steps down, out of 2027 season
-
-*2026-12-07｜Nicolas Perpitch*
-
-Key West Coast Eagles player Liam Duggan is stepping down as co-captain and will be sidelined for the whole of next season as he undergoes a knee reconstruction.
-
-> 原文出處：[West Coast Eagles co-captain steps down, out of 2027 season](https://www.abc.net.au/news/2026-12-07/liam-duggan-out-for-2027-afl-stands-down-as-eagles-co-captain/107469916)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## When their rugby league club was axed, Rabbitohs diehards kept the faith
-
-*2026-12-07*
-
-The expulsion of the Rabbitohs from the NRL triggered a four-year legal battle and sparked an 80,000-strong protest across the streets of Sydney.
-
-> 原文出處：[When their rugby league club was axed, Rabbitohs diehards kept the faith](https://www.abc.net.au/news/2026-12-07/nsw-rabbitohs-battle-nrl-murdoch-27-years-on/107395272)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Christmas flight chaos looms as QantasLink pilots threaten strike action
-
-*2026-12-07｜Kristy Sexton-McGrath*
-
-QantasLink pilots are threatening strike action that could disrupt Christmas fights amid industrial tensions across the aviation sector.
-
-> 原文出處：[Christmas flight chaos looms as QantasLink pilots threaten strike action](https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Parents whose unborn baby died in car crash renew call for Zoe's Law
-
-*2026-12-07*
-
-The death of Sayera Zaki and her unborn baby in Melbourne's south-east on Friday night has reignited calls for Victoria to adopt similar legislation to New South Wales.
-
-> 原文出處：[Parents whose unborn baby died in car crash renew call for Zoe's Law](https://www.abc.net.au/news/2026-12-07/sayera-zaki-pregnant-fatal-aldridge-family-law/107469832)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## New flood early warning system brings hope to Warmun community
-
-*2026-12-07｜Giulia Bertoglio and Matty Francis*
-
-A network of real-time rain and river gauges will alert of flash flooding and help inform emergency services in Western Australia's north.
-
-> 原文出處：[New flood early warning system brings hope to Warmun community](https://www.abc.net.au/news/2026-12-07/new-early-flood-warning-system-warmun-wa/107457082)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## New coach out to prevent AFLW player exodus from struggling Saints
-
-*2026-12-07*
-
-St Kilda names former Brisbane assistant coach Phil Lovett as the Saints new AFLW coach and his first task is to convince a trio of players, including forward Jesse Tawhiao-Wardlaw, to stay.
-
-> 原文出處：[New coach out to prevent AFLW player exodus from struggling Saints](https://www.abc.net.au/news/2026-12-07/st-kilda-saints-coach-phil-lovett-aflw-trade-exodus/107469444)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Teen injured after disturbance at popular Adelaide beach
-
-*2026-12-07*
-
-A 16-year-old boy was injured after a disturbance involving a large group of youths at a popular beach in Adelaide's western suburbs.
-
-> 原文出處：[Teen injured after disturbance at popular Adelaide beach](https://www.abc.net.au/news/2026-12-07/teen-injured-after-disturbance-at-popular-beach/107469250)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Rugby 7s 'trailblazer' joins NRLW premiers, Aussies claim Cape Town silver
-
-*2026-12-06｜Luke Pentony*
-
-The Sydney Roosters sign an Australian rugby sevens great, as they look ahead to their NRLW premiership defence in 2027.
-
-> 原文出處：[Rugby 7s 'trailblazer' joins NRLW premiers, Aussies claim Cape Town silver](https://www.abc.net.au/news/2026-12-07/australia-rugby-sevens-nrlw-sydney-roosters-charlotte-caslick/107469190)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Hackers advertising data of 10.3 million Woolworths customers on dark web
-
-*2026-12-06｜Ange Lavoipierre and Hanan Dervisevic*
-
-The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.
-
-> 原文出處：[Hackers advertising data of 10.3 million Woolworths customers on dark web](https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Melbourne high school teacher charged with child sex offences](https://www.abc.net.au/news/2026-12-07/ashley-stewart-child-sex-offence-allegations-wellington/107470726)｜授權：版權屬澳洲廣播公司（ABC）及公眾

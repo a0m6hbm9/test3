@@ -8,13 +8,13 @@ Trusts in England will be given targets and hospitals placed in league tables, w
 
 
 ---
-## Eisenkot says he's ready to form Israeli government
+## Eisenkot says he has formed a government to replace Netanyahu as Israeli PM
 
 *2026-12-07*
 
-His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.
+The former military chief said he had no choice but to form an "emergency government" before continuing negotiations to broaden his coalition.
 
-> 原文出處：[Eisenkot says he's ready to form Israeli government](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Eisenkot says he has formed a government to replace Netanyahu as Israeli PM](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -28,33 +28,23 @@ Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a governm
 
 
 ---
-## 'No doubt' Man City chairman knew of disguised funding, says new 958-page document
-
-*2026-12-06*
-
-A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.
-
-> 原文出處：['No doubt' Man City chairman knew of disguised funding, says new 958-page document](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show
+## Zelensky warns UK that Russia 'hates you'
 
 *2026-12-07*
 
-The BBC sits down on set with the stars of the new Harry Potter TV series.
+During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.
 
-> 原文出處：[New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show](https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Zelensky warns UK that Russia 'hates you'](https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## New 23-hour-a-day Wall Street trading kicks off in Asia
+## Why reading to kids can boost their life chances
 
 *2026-12-07*
 
-It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.
+Parents tell BBC News how a reading project is helping their children's chances of a healthy future.
 
-> 原文出處：[New 23-hour-a-day Wall Street trading kicks off in Asia](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why reading to kids can boost their life chances](https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -68,13 +58,33 @@ He won international acclaims for songs like I'm Not in Love; and videos for U2 
 
 
 ---
-## Body of missing child found in pond, say police
+## New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show
+
+*2026-12-07*
+
+The BBC sits down on set with the stars of the new Harry Potter TV series.
+
+> 原文出處：[New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show](https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Stonehenge to hold weddings from 2027 - for £13k
+
+*2026-12-07*
+
+English Heritage will open bookings for weddings at Stonehenge from January.
+
+> 原文出處：[Stonehenge to hold weddings from 2027 - for £13k](https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## The powerful figures and detail behind Man City's financial deception - over 958 pages
 
 *2026-12-06*
 
-The child's death is being treated as unexplained but not suspicious, says Surrey Police.
+A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.
 
-> 原文出處：[Body of missing child found in pond, say police](https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The powerful figures and detail behind Man City's financial deception - over 958 pages](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,33 +98,33 @@ The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was
 
 
 ---
-## Police probe part of Lucy Letby investigation
+## Bomb squad called in after suspicious package sent to Oxfordshire barracks
 
-*2026-12-06*
+*2026-12-07*
 
-The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
+Authorities say the area around the Vauxhall Barracks is now safe and police are investigating the incident.
 
-> 原文出處：[Police probe part of Lucy Letby investigation](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Two men arrested after girl dies crossing Channel
-
-*2026-12-06*
-
-Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.
-
-> 原文出處：[Two men arrested after girl dies crossing Channel](https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Bomb squad called in after suspicious package sent to Oxfordshire barracks](https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Criticism grows of potential BBC funding proposal as licence fee decision looms
+## Search for missing MH370 plane resumes as families cling to hope for answers
 
-*2026-12-06*
+*2026-12-07*
 
-Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.
+The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.
 
-> 原文出處：[Criticism grows of potential BBC funding proposal as licence fee decision looms](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Search for missing MH370 plane resumes as families cling to hope for answers](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## I found out I had incurable bowel cancer at 21 - you're never 'too young'
+
+*2026-12-07*
+
+Sophie is one of a rising number of younger people being diagnosed with bowel cancer.
+
+> 原文出處：[I found out I had incurable bowel cancer at 21 - you're never 'too young'](https://www.bbc.co.uk/news/articles/cqgklr4zzvklo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,23 +148,13 @@ Sticking to a budget doesn't mean missing out and three experts share their tips
 
 
 ---
-## Why reading to kids can boost their life chances
+## India wants to be a chip powerhouse. What's standing in its way?
 
 *2026-12-07*
 
-Parents tell BBC News how a reading project is helping their children's chances of a healthy future.
+Despite a government push, catching up with Taiwan or South Korea will take time, say experts.
 
-> 原文出處：[Why reading to kids can boost their life chances](https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## I found out I had incurable bowel cancer at 21 - you're never 'too young'
-
-*2026-12-06*
-
-Sophie is one of a rising number of younger people being diagnosed with bowel cancer.
-
-> 原文出處：[I found out I had incurable bowel cancer at 21 - you're never 'too young'](https://www.bbc.co.uk/news/articles/cqgklr4zzvklo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[India wants to be a chip powerhouse. What's standing in its way?](https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,6 +168,66 @@ The release of a new Premier League 958-page report on Manchester City's cheatin
 
 
 ---
+## New 23-hour-a-day Wall Street trading kicks off in Asia
+
+*2026-12-07*
+
+Investors in key Asian financial hubs can now more easily trade US shares during their own working day.
+
+> 原文出處：[New 23-hour-a-day Wall Street trading kicks off in Asia](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Body of missing child found in pond, say police
+
+*2026-12-06*
+
+The child's death is being treated as unexplained but not suspicious, says Surrey Police.
+
+> 原文出處：[Body of missing child found in pond, say police](https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Pakistan accuses India's spy agency of masterminding copper mine attack
+
+*2026-12-07*
+
+India has rejected claims of its involvement in the attack, which saw eight killed, as "baseless".
+
+> 原文出處：[Pakistan accuses India's spy agency of masterminding copper mine attack](https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Police probe part of Lucy Letby investigation
+
+*2026-12-06*
+
+The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
+
+> 原文出處：[Police probe part of Lucy Letby investigation](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Two men arrested after girl dies crossing Channel
+
+*2026-12-06*
+
+Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.
+
+> 原文出處：[Two men arrested after girl dies crossing Channel](https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Peter Murrell: Who will get the motorhome?
+
+*2026-12-07*
+
+Prosecutors are to begin trying to recover the money the former SNP chief executive embezzled from the SNP.
+
+> 原文出處：[Peter Murrell: Who will get the motorhome?](https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Watch: Destruction as tornadoes hit southern US states
 
 *2026-12-06*
@@ -175,66 +235,6 @@ The release of a new Premier League 958-page report on Manchester City's cheatin
 Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.
 
 > 原文出處：[Watch: Destruction as tornadoes hit southern US states](https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival
-
-*2026-12-06*
-
-Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.
-
-> 原文出處：[French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival](https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Pies minced as lorry hits Britain's most bashed bridge
-
-*2026-12-06*
-
-A local councillor warned the lorry could have been carrying medical equipment when it hit the notorious railway bridge.
-
-> 原文出處：[Pies minced as lorry hits Britain's most bashed bridge](https://www.bbc.co.uk/news/articles/cw24edj2p17mo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## New Yorkers march to honour immigrant chef killed in subway attack
-
-*2026-12-06*
-
-Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.
-
-> 原文出處：[New Yorkers march to honour immigrant chef killed in subway attack](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Burnham's meetings with Man City to be published 'shortly', minister says
-
-*2026-12-06*
-
-Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.
-
-> 原文出處：[Burnham's meetings with Man City to be published 'shortly', minister says](https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Search for missing MH370 plane resumes, families say, as they 'remain hopeful'
-
-*2026-12-07*
-
-The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.
-
-> 原文出處：[Search for missing MH370 plane resumes, families say, as they 'remain hopeful'](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Iran says women can ride motorcycles - but only if they wear a hijab
-
-*2026-12-06*
-
-Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.
-
-> 原文出處：[Iran says women can ride motorcycles - but only if they wear a hijab](https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,16 +288,6 @@ Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sun
 
 
 ---
-## Trump defeats Wu to claim third UK title
-
-*2026-12-06*
-
-Perhaps nobody had told Judd Trump the narrative heading into the weekend at the UK Championship had revolved around a changing of the guard and new era of Chinese domination. Or perhaps they did and he simply ignored it.
-
-> 原文出處：[Trump defeats Wu to claim third UK title](https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Extraordinary era is over - but Arsenal set pace in throwback season
 
 *2026-12-06*
@@ -305,16 +295,6 @@ Perhaps nobody had told Judd Trump the narrative heading into the weekend at the
 An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.
 
 > 原文出處：[Extraordinary era is over - but Arsenal set pace in throwback season](https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Sweden or Serbia? England learn Euro 2028 qualifying opponents
-
-*2026-12-06*
-
-England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.
-
-> 原文出處：[Sweden or Serbia? England learn Euro 2028 qualifying opponents](https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -328,10 +308,30 @@ This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding 
 
 
 ---
-## Who has made Troy's Premier League team of the week?
+## Late Gabriel header rescues point for Arsenal against Spurs
 
 *2026-12-06*
 
-After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
+Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.
 
-> 原文出處：[Who has made Troy's Premier League team of the week?](https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Late Gabriel header rescues point for Arsenal against Spurs](https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Trump defeats Wu to claim third UK title
+
+*2026-12-06*
+
+Perhaps nobody had told Judd Trump the narrative heading into the weekend at the UK Championship had revolved around a changing of the guard and new era of Chinese domination. Or perhaps they did and he simply ignored it.
+
+> 原文出處：[Trump defeats Wu to claim third UK title](https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Voting open for World Sport Star of the Year - meet the contenders
+
+*2026-12-03*
+
+Six contenders have been shortlisted for the BBC's World Sport Star of the Year award, which will be presented on 13 December.
+
+> 原文出處：[Voting open for World Sport Star of the Year - meet the contenders](https://www.bbc.co.uk/sport/articles/cr8680ne7pj8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

@@ -2806,6 +2806,26 @@ X (formerly Twitter)
 
 Stories from ABC News
 
+Volunteers build connection through sailing for people with disabilities
+
+![Row of sailing boats alongside a wharf](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8c2ea7cc7503e2f06c1107f165784cc4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Video Duration: 49 seconds .
+
+Friday Finance with David Chau
+
+Business, Economics and Finance
+
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Video Duration: 1 minute 54 seconds .
+
+Senator Warren accuses Nvidia's Huang of lying
+
+![Senator Elizabeth Warren raises hand angrily](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3163d6188a12dc9c9e4c37ffd1448fbf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Video Duration: 1 minute 21 seconds .
+
 Senator Kennedy's spat with Jensen Huang over affairs
 
 ![US Senator John Kennedy raises hand in frustration](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F155cede928e9707022367510501a8e5e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
@@ -2814,10 +2834,6 @@ Has Video Duration: 1 minute 8 seconds .
 
 Thursday Finance with David Chau
 
-Business, Economics and Finance
-
-![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
 Has Video Duration: 1 minute 48 seconds .
 
 Industry frustration at 'utterly insane' regulations making housing more expensive
@@ -2825,24 +2841,6 @@ Industry frustration at 'utterly insane' regulations making housing more expensi
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0637cc34777a69e06ace30f9328309f6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 Has Video Duration: 3 minutes 10 seconds .
-
-Australian markets up, but volatility could return, says Betashares
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F015199e9a5589f8d240cbde44909fc92%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Video Duration: 4 minutes 13 seconds .
-
-Organised crime is costing the economy and driving up inflation, says ACIC
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc7872bb7952ddeea855ddb9799649353%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Video Duration: 5 minutes 28 seconds .
-
-The world won't see another Warren Buffett for a long time, says fund manager
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcf3d12157e2f80c2bb5073b875ea9597%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Video Duration: 8 minutes 49 seconds .
 
 > 原文出處：[视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -3420,6 +3418,26 @@ X (formerly Twitter)
 
 Stories from ABC News
 
+Volunteers build connection through sailing for people with disabilities
+
+![Row of sailing boats alongside a wharf](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8c2ea7cc7503e2f06c1107f165784cc4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Video Duration: 49 seconds .
+
+Friday Finance with David Chau
+
+Business, Economics and Finance
+
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Video Duration: 1 minute 54 seconds .
+
+Senator Warren accuses Nvidia's Huang of lying
+
+![Senator Elizabeth Warren raises hand angrily](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3163d6188a12dc9c9e4c37ffd1448fbf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Video Duration: 1 minute 21 seconds .
+
 Senator Kennedy's spat with Jensen Huang over affairs
 
 ![US Senator John Kennedy raises hand in frustration](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F155cede928e9707022367510501a8e5e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
@@ -3428,10 +3446,6 @@ Has Video Duration: 1 minute 8 seconds .
 
 Thursday Finance with David Chau
 
-Business, Economics and Finance
-
-![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
 Has Video Duration: 1 minute 48 seconds .
 
 Industry frustration at 'utterly insane' regulations making housing more expensive
@@ -3439,24 +3453,6 @@ Industry frustration at 'utterly insane' regulations making housing more expensi
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0637cc34777a69e06ace30f9328309f6%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 Has Video Duration: 3 minutes 10 seconds .
-
-Australian markets up, but volatility could return, says Betashares
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F015199e9a5589f8d240cbde44909fc92%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Video Duration: 4 minutes 13 seconds .
-
-Organised crime is costing the economy and driving up inflation, says ACIC
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc7872bb7952ddeea855ddb9799649353%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Video Duration: 5 minutes 28 seconds .
-
-The world won't see another Warren Buffett for a long time, says fund manager
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcf3d12157e2f80c2bb5073b875ea9597%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2160%26cropW%3D3840%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Video Duration: 8 minutes 49 seconds .
 
 > 原文出處：[动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -5154,41 +5150,41 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+WA town sets new gingerbread record
+
+![A gingerbread house decorated with lollies and marshmallows.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa500fe99490322af29b414e8370f47e4%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 4 minutes 51 seconds .
+
+Urgent care clinics struggle with regional demand
+
+![Black metal gates are shut in front of the urgent care clinic, two handmade signs say the clinic is closed for staff shortages.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9148c29a9d610d2cf238be1bf11dce39%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 4 minutes 2 seconds .
+
+Woolworths customer data for sale on dark web
+
+![A large sign reads WOOLWORTHS, underneath is a smaller sign that reads CBD PLAZA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F15dc51854eaaf8692595c186c18ca317%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2592%26cropW%3D4608%26xPos%3D0%26yPos%3D145%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 4 minutes 18 seconds .
+
+Has Ebola spread to Australia?
+
+![health workers inside a fenced area in hazmat suits](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F332d19dd3d74590fe3c9983e246e4a2e%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D260%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 4 minutes 33 seconds .
+
+Eisenkot to form coalition govt in Israel
+
+![A close up of Gadi Eisenkot while he is on stage.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F38afd27fe260ac107c588da6b7caea6d%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1152%26cropW%3D2048%26xPos%3D0%26yPos%3D107%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 5 minutes 41 seconds .
+
 Stradbroke Island: Tourism operators worried
 
 ![Drone photo of North Gorge and ocean at Point Lookout and Main Beach on North Stradbroke Island](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F443e54b318da747ea1cfc334169ca273%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D843%26cropW%3D1499%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
 
 Has Audio Duration: 3 minutes 42 seconds .
-
-Anger over outdated water system
-
-![Les Hepworth holds a trickling hose, standing in front of a rural property in summer](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe948eddbffaf022e37bec9c55a58b147%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D905%26cropW%3D1609%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 3 minutes 36 seconds .
-
-Eisenkot announces he can form Israeli government
-
-![Gadi Eisenkot wearing a black suit and smiling while waving his right hand in front of a large image of his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5f2666ccf3ce303f1afa34614db0dc9b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D259%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 4 minutes 2 seconds .
-
-Pakistan to investigate mine terror attack
-
-![An aerial view of a mine site in a sandy desolate landscape](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9b44ece38469d53c8262006da99782a2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D302%26cropW%3D537%26xPos%3D33%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 3 minutes 57 seconds .
-
-Trauma resurfaces for Jewish students
-
-![Woman with long black hair sitting behind desk softly smiling at camera](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff124d72aa72bb79575766a3f628d2ccf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D10%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 4 minutes 5 seconds .
-
-NSW patient tested for Ebola virus
-
-![A nurse slips on protective gloves as she gets into her PPE in a hospital.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F62e8cc223d17b32ec778f9c1db3f270f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D194%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 4 minutes 26 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
