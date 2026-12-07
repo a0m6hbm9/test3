@@ -1,66 +1,10 @@
-## 美军打击加勒比海船只　击毙两名毒品恐怖分子
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497510.jpg%3Fver%3D8ffb2d4b&q=75)
-
-（法新社华盛顿6日电）    美国军方今天表示，已在加勒比海对一艘船只发动攻击，击毙两名美军所称的「毒品恐怖分子」。
-
-这起空袭是美军针对其所称涉及走私毒品船只发动的一系列打击行动之一，人权团体与法律专家表示，这类攻击可能构成法外处决。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-美军南方司令部（US Southern Command）表示，这艘「高速快艇」当时正「沿着已知的毒品走私路线航行」，「经证实的情报显示」，这艘船只与毒品走私有关。
-
-如同先前宣布的消息，美军南方司令部还附上一段黑白影片，显示这艘船只在疑似遭一枚投射物击中后爆炸。这艘船只在爆炸前似乎没有在移动。
-
-根据法新社统计，在美国总统川普第2任期内，针对加勒比海与东太平洋小型船只发动的打击行动，已造成至少245人丧生或推估死亡，他声称这些行动阻止毒品流入美国。
-
-近年来，随着许多拉丁美洲国家的选举结果向右翼倾斜，川普政府加强与南部邻国的往来，尤其是在缉毒行动方面。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[美军打击加勒比海船只　击毙两名毒品恐怖分子](https://www.swissinfo.ch/chi/%e7%be%8e%e5%86%9b%e6%89%93%e5%87%bb%e5%8a%a0%e5%8b%92%e6%af%94%e6%b5%b7%e8%88%b9%e5%8f%aa%e3%80%80%e5%87%bb%e6%af%99%e4%b8%a4%e5%90%8d%e6%af%92%e5%93%81%e6%81%90%e6%80%96%e5%88%86%e5%ad%90/92497523)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 甘比亚大选　现任总统巴罗赢得第3任期
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497464.jpg%3Fver%3Df52e94cb&q=75)
-
-（法新社甘比亚班竹6日电） 西非国家甘比亚选举委员会宣布，总统巴罗今天以39%的得票率赢得第3个任期，获得新的民意授权，在执政10年后继续掌权。
-
-独立选举委员会（Independent Electoral Commission）主席柯里（Joseph Colley）在这场7人角逐的选举结束后告诉记者：「本人在此宣布，巴罗（Adama Barrow）正式当选甘比亚共和国总统。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-失业、移民、贪腐及总统任期限制等都是影响选民投票意向的议题。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[甘比亚大选　现任总统巴罗赢得第3任期](https://www.swissinfo.ch/chi/%e7%94%98%e6%af%94%e4%ba%9a%e5%a4%a7%e9%80%89%e3%80%80%e7%8e%b0%e4%bb%bb%e6%80%bb%e7%bb%9f%e5%b7%b4%e7%bd%97%e8%b5%a2%e5%be%97%e7%ac%ac3%e4%bb%bb%e6%9c%9f/92497477)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ## 伊朗首度准许女性申请机车驾照　但上路仍得戴头巾
 
 *2026-12-06*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92496310.jpg%3Fver%3D89c44f8f&q=75)
 
-（法新社德黑兰6日电）    伊朗警方首长今天表示，该国女性如今可以申请机车驾照，这是首度开放女性申请，但必须遵守当地服装规定佩戴头巾。
+（法新社德黑兰6日电） 伊朗警方首长今天表示，该国女性如今可以申请机车驾照，这是首度开放女性申请，但必须遵守当地服装规定佩戴头巾。
 
 法新社报导，伊朗法律并未明文禁止女性骑乘机车或速克达，但直到现在，驾照都只核发给男性。这使女性处于法律灰色地带，即使事故并非她们的过失，她们也经常被追究责任。
 
@@ -94,7 +38,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92496001.jpg%3Fver%3D0695d0f2&q=75)
 
-（法新社巴黎6日电）    法国高中生长达数月上街抗议要求政府改善学习环境后，部分学生呼吁政当局修法让年满16岁青少年享有投票权，以便参与明年总统大选投票。
+（法新社巴黎6日电） 法国高中生长达数月上街抗议要求政府改善学习环境后，部分学生呼吁政当局修法让年满16岁青少年享有投票权，以便参与明年总统大选投票。
 
 17岁学生布鲁恩（Brune）在一场示威活动中告诉法新社她感到无奈，因为自己无法在明年登场的两轮制总统大选投票，选出现任总统马克宏（Emmanuel Macron）的继任者。
 
@@ -137,8 +81,6 @@
 （法新社梵蒂冈市6日电） 罗马天主教教宗良十四世（Pope Leo XIV）今天呼吁，应紧急向加萨流离失所的平民提供人道援助，当地民众正面临豪雨及洪水。他也再次呼吁在乌克兰实现和平。
 
 法新社报导，教宗在圣伯多禄广场（St. Peter’s Square）诵读完三钟经（Angelus Prayer）表示：「加萨走廊再度遭洪水侵袭，当地平民本已处于极度匮乏。我向许多流离失所者致上关怀，并呼吁各方提供适当且紧急的人道援助。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 教宗说，与此同时，近日在乌克兰，「许多人在从事日常活动时遭到攻击」，「无论基于什么理由，都不能合理化针对平民的暴力与攻击」。
 
@@ -250,7 +192,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494375.jpg%3Fver%3D1e6d7b68&q=75)
 
-（法新社北京5日电）    中国沈海高速公路福建省宁德市路段一处隧道今天凌晨发生火烧车，造成26人死亡。中共福建省委书记赵龙表示，这起事故「教训惨痛」，福建全省各级党政单位要深入开展安全隐患「大排查（清查）、大整治」，严密防范并坚决遏制重特大事故发生。
+（法新社北京5日电） 中国沈海高速公路福建省宁德市路段一处隧道今天凌晨发生火烧车，造成26人死亡。中共福建省委书记赵龙表示，这起事故「教训惨痛」，福建全省各级党政单位要深入开展安全隐患「大排查（清查）、大整治」，严密防范并坚决遏制重特大事故发生。
 
 中共福建省委机关报福建日报报导，赵龙当天在福州主持福建省「安全生产工作部署会」时说，全省各地、各部门须对照中央考核巡查组回馈的问题，全面系统清查、逐项整改，不放过任何漏洞隐患。
 
@@ -280,7 +222,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494198.jpg%3Fver%3D149cda06&q=75)
 
-（法新社首尔6日电）    南韩内政部长提名人韩俊镐（Han Jun-ho）今天为过去形容新加坡是全球「最肮脏种族居住地」的言论道歉。
+（法新社首尔6日电） 南韩内政部长提名人韩俊镐（Han Jun-ho）今天为过去形容新加坡是全球「最肮脏种族居住地」的言论道歉。
 
 法新社报导，现年52岁、曾任电视主播的国会议员韩俊镐获总统李在明（Lee Jae Myung）提名，将掌管负责公共安全及外籍居民支持政策的部会。
 
@@ -350,7 +292,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494169.jpg%3Fver%3D788d8dbe&q=75)
 
-（法新社胡德堡5日电）    美国陆军行刑队今天处决2009年德州胡德堡（Fort Hood）军事基地枪击案凶嫌哈山（Nidal Hasan），这是美军睽违60余年来首度执行死刑。
+（法新社胡德堡5日电） 美国陆军行刑队今天处决2009年德州胡德堡（Fort Hood）军事基地枪击案凶嫌哈山（Nidal Hasan），这是美军睽违60余年来首度执行死刑。
 
 法新社报导，哈山曾是陆军精神科医师，受到盖达组织（Al-Qaeda）启发，在胡德堡基地开枪扫射，造成13人死亡。胡德堡当时是美军部署至海外战区前的集结地点。
 
@@ -388,7 +330,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494080.jpg%3Fver%3D453c2da4&q=75)
 
-（法新社雪梨6日电）    澳洲新南威尔斯州一处海滩附近今晨有人被鲨鱼咬死。警方表示，搜救失踪男子期间已发现人体遗骸。
+（法新社雪梨6日电） 澳洲新南威尔斯州一处海滩附近今晨有人被鲨鱼咬死。警方表示，搜救失踪男子期间已发现人体遗骸。
 
 这名失踪男子年约20几岁，他今天上午在纳鲁玛（Narooma）的手帕海滩（Handkerchief Beach）下落不明，使当局随即启动搜救行动。他失踪的地点位在雪梨（Sydney）以南约400公里处。
 
@@ -444,7 +386,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494108.jpg%3Fver%3D8157461e&q=75)
 
-（法新社伦敦5日电）    英国警方表示，有2名男子搭乘小船横渡英吉利海峡前往英国途中丧命。就在前一天，另有1名女童在同样危险的偷渡航程中死亡。
+（法新社伦敦5日电） 英国警方表示，有2名男子搭乘小船横渡英吉利海峡前往英国途中丧命。就在前一天，另有1名女童在同样危险的偷渡航程中死亡。
 
 英格兰东南部肯特郡（Kent）警方发布声明指出，中午接获通报，得知有2名男子搭乘小型船只横渡海峡时情况令人担忧。警消人员随后赶赴多佛港（Dover）西码头（Western Docks），确认两人皆已死亡，目前正与相关单位合作调查事发经过。
 
@@ -472,7 +414,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494049.jpg%3Fver%3D3a2c2232&q=75)
 
-（法新社瓜纳雷5日电）    工会表示，委内瑞拉反对派领袖马查多（Maria Corina Machado）今天率领数百人参加一场带有浓厚政治意味的宗教朝圣活动时，车队遭到支持政府人士投掷石块攻击。
+（法新社瓜纳雷5日电） 工会表示，委内瑞拉反对派领袖马查多（Maria Corina Machado）今天率领数百人参加一场带有浓厚政治意味的宗教朝圣活动时，车队遭到支持政府人士投掷石块攻击。
 
 委内瑞拉全国新闻工作者工会在社群平台X发文表示，当地称为「查维斯派人士」（Chavista）的亲政府抗议群众，锁定车队中的国内外记者攻击，并破坏他们的车辆，所幸无人受伤。
 
@@ -506,7 +448,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494010.jpg%3Fver%3Df23ad553&q=75)
 
-（法新社新德里6日电）    印度官员及当地媒体表示，印度最南端的坦米尔那都邦（Tamil Nadu）已出动武装突击队、热显像无人机，甚至动用山羊，试图寻获一只逃出动物园围栏的老虎。
+（法新社新德里6日电） 印度官员及当地媒体表示，印度最南端的坦米尔那都邦（Tamil Nadu）已出动武装突击队、热显像无人机，甚至动用山羊，试图寻获一只逃出动物园围栏的老虎。
 
 坦米尔那都邦森林部长兰吉特库马（RV Ranjithkumar）表示，万达鲁尔动物园（Arignar Anna Zoological Park，又称Vandalur Zoo）昨天发现一只名为T37的老虎已不在笼舍内，当局「目前正全力搜寻这只失踪老虎的下落」。
 
@@ -540,7 +482,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494024.jpg%3Fver%3Ded7e7378&q=75)
 
-（法新社德黑兰5日电）    伊朗革命卫队（Revolutionary Guards）今天表示，5艘油轮据称在试图经由德黑兰视为禁区的航线、通过荷莫兹海峡运输原油时，遭爆炸攻击并起火。
+（法新社德黑兰5日电） 伊朗革命卫队（Revolutionary Guards）今天表示，5艘油轮据称在试图经由德黑兰视为禁区的航线、通过荷莫兹海峡运输原油时，遭爆炸攻击并起火。
 
 伊朗经常针对荷莫兹海峡（Strait of Hormuz）及周边海域的船只发动攻击，试图封锁商业航运。与此同时，美军则持续对伊朗港口实施报复性海上封锁。
 
@@ -674,7 +616,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92490778.jpg%3Fver%3Df92591fc&q=75)
 
-（法新社奎达市5日电）    巴基斯坦俾路支省省长今天表示，分离主义武装分子袭击该国西南部一处矿场并引发交火，目前至少造成5人死亡、14人受伤，另有约24人仍遭挟持，其中包括数名外籍人士；安全部队则已救出950人。
+（法新社奎达市5日电） 巴基斯坦俾路支省省长今天表示，分离主义武装分子袭击该国西南部一处矿场并引发交火，目前至少造成5人死亡、14人受伤，另有约24人仍遭挟持，其中包括数名外籍人士；安全部队则已救出950人。
 
 俾路支省（Balochistan）省长巴格提（Sarfraz Bugti）在社群媒体发布声明指出，加拿大巴瑞克矿业公司（Barrick Mining Corporation）营运的雷科迪克（Reko Diq）矿场遇袭，有1名安全人员与4名平民丧生，另有4名安全人员及10名平民受伤。
 
@@ -702,7 +644,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92490554.jpg%3Fver%3Dfaa3d11f&q=75)
 
-（法新社休士顿4日电）    美国德州警方表示，一名移民暨海关执法局（ICE）人员今天在德州开枪击伤一名男子。这是总统川普政府打击无证移民行动中，最新一起动用致命武力的事件。
+（法新社休士顿4日电） 美国德州警方表示，一名移民暨海关执法局（ICE）人员今天在德州开枪击伤一名男子。这是总统川普政府打击无证移民行动中，最新一起动用致命武力的事件。
 
 圣安东尼奥（San Antonio）警察局长萨拉梅（Jesse Salame）告诉记者，两名「执法人员追捕一名男子，过程中…其中一人开枪击中男子躯干」，并补充说伤者已送医治疗，情况危急。
 
@@ -740,7 +682,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92490477.jpg%3Fver%3D9eedc9af&q=75)
 
-（法新社华盛顿4日电）    美国总统川普今天深夜宣布，驻联合国大使瓦尔兹（Mike Waltz）将出任下一任白宫新闻秘书。
+（法新社华盛顿4日电） 美国总统川普今天深夜宣布，驻联合国大使瓦尔兹（Mike Waltz）将出任下一任白宫新闻秘书。
 
 川普在自家社群平台「真实社群」（Truth Social）发表这项人事公告时写道：「麦克（瓦尔兹）在各个层面都表现杰出，我毫不怀疑他将成为一名真正伟大的新闻秘书，追随李威特（Karoline Leavitt）等前任的脚步，他们都表现得非常出色。」
 
@@ -804,7 +746,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92490463.jpg%3Fver%3D3dd001ab&q=75)
 
-（法新社巴黎4日电）    俄罗斯当局今天因一份英法领袖通话逐字稿召见两国大使，英法痛批这份文件是伪造，并指责俄罗斯使出「拖延战术」，藉此转移外界对乌克兰和平努力的注意力。
+（法新社巴黎4日电） 俄罗斯当局今天因一份英法领袖通话逐字稿召见两国大使，英法痛批这份文件是伪造，并指责俄罗斯使出「拖延战术」，藉此转移外界对乌克兰和平努力的注意力。
 
 这份所谓的逐字稿声称，法国总统马克宏（Emmanuel Macron）与英国首相柏南（Andy Burnham）在通话中谈及一项延长乌克兰战争的阴谋。
 
@@ -840,7 +782,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92490449.jpg%3Fver%3D71ef5423&q=75)
 
-（法新社伊斯兰马巴德5日电）    巴基斯坦西南部雷科迪克大型矿场遭分离主义武装分子袭击，总理夏立夫今天发声明谴责，并强调确保人质获释是目前首要任务。澳洲方面证实，约30名遭挟持人质中有两人是澳洲公民。
+（法新社伊斯兰马巴德5日电） 巴基斯坦西南部雷科迪克大型矿场遭分离主义武装分子袭击，总理夏立夫今天发声明谴责，并强调确保人质获释是目前首要任务。澳洲方面证实，约30名遭挟持人质中有两人是澳洲公民。
 
 夏立夫（Shehbaz Sharif）办公室发布声明指出，总理已宣布「安全救出所有人质为首要任务」，并「指示俾路支省（Balochistan）政府与安全部队在当前行动中，确保所有人质的安全」。
 
@@ -870,7 +812,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92490292.jpg%3Fver%3Da58c2963&q=75)
 
-（法新社北京5日电）    中国官媒今天报导，中国东部一条高速公路隧道内发生货车起火事故，造成26名受困者丧生。      中国中央电视台（CCTV）报导，福建省沈海高速公路吉坑隧道昨天晚间约11时50分发生事故，「一辆重型半挂货车起火，造成车辆及人员受困」。
+（法新社北京5日电） 中国官媒今天报导，中国东部一条高速公路隧道内发生货车起火事故，造成26名受困者丧生。 中国中央电视台（CCTV）报导，福建省沈海高速公路吉坑隧道昨天晚间约11时50分发生事故，「一辆重型半挂货车起火，造成车辆及人员受困」。
 
 央视引述当地应急管理部门声明报导，火灾「产生大量浓烟」。
 

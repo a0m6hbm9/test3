@@ -1,3 +1,71 @@
+## 艾巴尼斯表明競逐2028年連任 工黨民望跌至任內新低
+
+*2026-12-07*
+
+總理艾巴尼斯 (Anthony Albanese) 表明，會角逐 2028 年聯邦大選，儘管維州工黨在州選舉中慘敗，黨內對他的領導亦出現不滿聲音，最新民調就顯示，工黨的民望跌至本屆任期最低。
+
+![Anthony Albanese wearing a suit with red and black poppy tie.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fb1ad857%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F5385x3029%2B1%2B384%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F6e%252F15%252F43d450c44536b9c342e374c81dbe%252F20261203137616091567-original.jpg%26imwidth%3D1280&q=75)
+
+Published 7 December 2026 12:53 pm
+
+艾巴尼斯星期日 (12 月 6 日) 早上接受澳洲廣播公司 ABC 時事節目《Insiders》訪問，再次確認有意留任總理。
+
+他表示，自己每天都享受這份工作，並會參加 2028 年聯邦大選。
+
+他又說，出任總理是莫大的榮譽，自己絕不會視之為理所當然，又指有責任令澳洲變得更強大。
+
+他強調，決定再次參選，是希望確保政府施政保持連貫穩定。
+
+最新民意調查就顯示，聯邦工黨的支持率下跌。
+
+雪梨晨鋒報 (Sydney Morning Herald) 星期一報道的民調顯示，聯邦工黨首選票 (primary vote) 跌至 25%，較上月下跌 3 個百分點，是本屆國會任期最低水平。
+
+聯邦兩黨聯盟支持率升至 26%， 首次領先工黨。
+
+韓珍 (Pauline Hanson) 領導的一國黨，支持率同樣是 26%
+
+艾巴尼斯近日面對黨內批評，有工黨議員指黨內部存在「恐懼文化」，艾巴尼斯否認。
+
+來自維州工黨右派參議員安南達拉賈 (Michelle Ananda-Rajah) 早前促請政府在本月公布的預算更新中，大幅調整政策，應付通脹問題。她警告，在艾巴尼斯領導下，聯邦工黨黨團已經變得「過份順從」，情況令人憂慮。
+
+來自雪梨西區、工黨後排議員胡錫克 (Ed Husic) 亦批評黨內不斷強調紀律和團結，令部份國會議員理解為不應公開發表不同意見。
+
+艾巴尼斯星期日回應時表示，工黨會繼續專注施政，不受外界評論影響。他強調每次選舉都會面對各種猜測和批評，政府會在有需要時作出調整，並形容現屆政府施政穩定、內部團結，執政以來沒有重大醜聞。
+
+對於外界猜測會否改組內閣，艾巴尼斯表示無意大幅換班。強調內閣人事變動會自然出現，個別官員會自行決定未來去向。
+
+至於政府被批評未能有效應付通脹和生活開支上升，艾巴尼斯表示，政府難以預計全球通脹等外圍因素，但強調已透過預算案節省開支，並妥善處理燃油供應，減輕伊朗戰爭帶來的影響。他指出，目前汽油供應較今年 2 月底充裕，亦有助減低油價上升對運輸及物價的衝擊。
+
+對於自由黨批評修改負扣稅及資本增值稅安排推高通脹，艾巴尼斯為政策辯護，指稅制改革並不容易，部份人利用信託基金避稅，結果令一般打工仔承擔更多稅務負擔，做法並不公平。
+
+![Woman in a light blue blazer stands among supporters and media at an election event, with cameras, large screens and a crowd visible in the background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F81%2Fad%2Ffdcf31904b83a504985340e67133%2F20261128129900406471-original.jpg%3Fimwidth%3D1280&q=75)
+
+談到維州選舉結果，艾巴尼斯承認工黨遭受沉重打擊，但認為工黨需要從中汲取教訓。
+
+維州工黨上星期在州選舉中遭遇重挫，在下議院 56 席中，大跌至僅保住 3 席。兩黨聯盟取得勝利，威爾遜 (Jess Wilson) 亦成為維州歷來首位自由黨女州長。
+
+艾巴尼斯形容，這是工黨非常沉痛的一日，反映維州選民已經不再支持維州工黨。
+
+至於獲聯邦政府大力支持的墨爾本郊區鐵路環線計劃被新上任的維州政府暫停，艾巴尼斯表示已與威爾遜討論有關問題，並尊重維州政府在檢討期間暫停工程的決定。
+
+艾巴尼斯在 2022 年 5 月當選總理，帶領工黨結束兩黨聯盟近十年的執政。並於 2025 年大選，成功連任。
+
+現年 63 歲的艾巴尼斯於 1996 年起代表雪梨 Grayndler 選區，出任聯邦國會議員，曾經擔任多個重要部長職務，並於 2013 年出任副總理。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[艾巴尼斯表明競逐2028年連任 工黨民望跌至任內新低](https://www.sbs.com.au/language/chinese/zh-hant/article/albanese-2028-australian-federal-election-labor-leader/3h3y7z340)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 新州男子剛果返澳發燒 將接受伊波拉病毒檢測
 
 *2026-12-06*
@@ -6,9 +74,9 @@
 
 ![WESTMEAD HOSPITAL OVERCROWDING RALLY](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F2705860%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7867x4425%2B0%2B410%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fb3%252Ff6%252Ffebb551f47159394e989426dc423%252F20250623141597407021-original.jpg%26imwidth%3D1280&q=75)
 
-Published 7 December 2026 10:39 am
+Published 7 December 2026 10:39 am
 
-Updated 1 hr ago, 11:26 am
+Updated 2 hrs ago, 11:26 am
 
 一名從剛果民主共和國 (DRC) 工作返澳後的新州男子，返回新州中北岸家中後，出現發燒、肌肉及關節疼痛等，與感染伊波拉病毒有關的症狀。
 
@@ -68,9 +136,9 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 ![A view of the Pakistan desert where the Reko Diq mine is situated.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F58afb98%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1600x900%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fb7%252F85%252F1651f15245a79019e444f2fa99fa%252Freko-diq-041222.jpg%26imwidth%3D1280&q=75)
 
-Published 6 December 2026 noon
+Published 6 December 2026 noon
 
-Updated 56 min ago, 11:31 am
+Updated 2 hrs ago, 11:31 am
 
 巴基斯坦外交部證實，武裝分子襲擊加拿大礦業公司巴里克 (Barrick) 位於巴基斯坦的雷科迪克 (Reko Diq) 銅金礦項目，一名澳洲人質在事件中遇害。
 
@@ -146,7 +214,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 ![A sign indicating an extreme fire risk in front of a fire engine.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fde2440a%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F5898x3318%2B0%2B307%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F09%252F9d%252F07504dde4fccb85f890aac8ef6df%252F20260112184576206099-original.jpg%26imwidth%3D1280&q=75)
 
-Published 6 December 2026 10:45 am
+Published 6 December 2026 10:45 am
 
 隨著熱浪持續席捲澳洲南部各州，當局已在全國其中一個主要農業產區頒布全面禁火令。
 
@@ -210,7 +278,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 ![A Rabbi lights a Hannukah candle outside with pine trees in the background and a cloudy but clear sky.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F160868a%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F2999x1687%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F30%252F8c%252F39c4f08d4898935716d6f14e5593%252F20261204160207999720-original.jpg%26imwidth%3D1280&q=75)
 
-Published 6 December 2026 10:15 am
+Published 6 December 2026 10:15 am
 
 去年 12 月 14 日恐襲事件的倖存者、前線救援人員及遇難者家屬，將於星期日晚上聚首一堂，悼念 15 名遇難者，並慶祝猶太光明節 (Hanukkah) 的第三個晚上。
 
@@ -262,7 +330,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 ![Two people embrace on a grassy lawn outside a building, with one wearing a brown hat and light-coloured jacket and the other a dark jacket.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F6c57394%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7396x4160%2B0%2B385%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F6b%252F9d%252Fae7ba75f4903a91d8e0af92ad90c%252F20261016134135067489-original.jpg%26imwidth%3D1280&q=75)
 
-Published 5 December 2026 12:56 pm
+Published 5 December 2026 12:56 pm
 
 Source : The Conversation
 
@@ -338,60 +406,6 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## 【五年逾千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批
-
-*2026-12-05*
-
-環保倡議人士批評當局審批射殺許可證時，過於寬鬆。農戶警告野生動物若不加以管理，將會摧毀農作物。
-
-![A close-up of a wombat in a grassy field.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fad2b500%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7008x3942%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fd1%252Fc5%252F0bb3f3d74265968232b66014bd30%252F20261123194071638449-original.jpg%26imwidth%3D1280&q=75)
-
-Published 5 December 2026 12:21 pm
-
-Updated 42 min ago, 11:45 am
-
-澳洲動物福利組織「Humane World for Animals Australia」周六 (12 月 5 日) 發表最新報告指出，2021 至 2025 年間，全澳各州合共發出近 1,150 萬個批准殺害本土動物許可證。
-
-組織發表第二份《射殺許可證》(Licence to Kill) 報告，透過公開數據及《資訊自由法》取得的資料顯示，2024 年獲批殺死的本土動物超過 250 萬隻，2025 年增至近 270 萬隻，兩年總數突破 510 萬。
-
-其中以新州、維州及南澳升幅最為顯著，截至 2025 年的五年間，相關批核數量翻倍。報告強調有關數字反映的是獲批許可配額，實際死亡數量無法準確統計。
-
-目前全澳各州及領地，允許土地擁有人以野生動物破壞財產、爭奪牲畜飼料與水源，或構成安全威脅為由，申請許可證撲殺、誘捕或遷移本土動物。
-
-許可證涵蓋澳洲國徽上的袋鼠、鴯鶓、喜鵲、袋熊、葵花鳳頭鸚鵡、彩虹吸蜜鸚鵡、白䴉、狐蝠、蒼鷺、粉紅鳳頭鸚鵡、百靈鳥及負鼠等。
-
-2024 年底，一隻名為德克斯特 (Dexter) 光鼻袋熊 (bare-nosed wombat) 在坎培拉，被野生動物護理員送往動物急症室救治。獸醫原以為牠遭汽車撞擊，經 X 光檢查後，發現其頭骨內嵌有多塊 0.22 口徑步槍子彈碎片，傷口嚴重感染潰爛。
-
-組織野生動物政策經理查拉蘭布斯 (Renae Charalambous) 表示，目前新州及維州公開許可證登記冊，其他司法管轄區的數據，須透過繁複且昂貴的資訊申請程序方能獲取。
-
-她指出，單靠撲殺不能從根源解決問題，如殺死破壞圍欄的袋熊後，很快有另一袋熊填補生態空缺；政府應支援農民採用果園防護網、隔離圍欄及馬瑞馬牧羊犬等，非致命管理工具。
-
-![A kangaroo seen during golden hour on a farm.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F88%2F60%2F8f2acb3642149bc85e547cfde064%2F20240201001896160713-original.jpg%3Fimwidth%3D1280&q=75)
-
-新州議會由動物正義黨議員赫斯特 (Emma Hurst) 主持的委員會，於 2026 年全年就發牌制度展開調查，農業團體當時拒絕出席作證。調查報告指，制度缺乏透明度、沒有要求地主證明曾嘗試非致命方案，亦未有訂立最低槍械技能標準。
-
-澳洲野味業議會生物學家芬奇 (Neal Finch) 在聽證會上指出，不能期望農民具備與專業袋鼠獵人同等的射擊技術，強調在私人土地上管理數量過剩的野生動物，對維持農業生產及生計至關重要。
-
-![A sulphur-crested cockatoo in a gum tree.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fc5%2Fb8%2F6b4c1f3c45759e1b35b5fe1af01f%2F20260806161255314535-original.jpg%3Fimwidth%3D1280&q=75)
-
-國家黨議員巴雷特 (Scott Barrett) 及自由黨議員麥當勞 (Aileen MacDonald) 發表反對聲明，批評調查報告立場偏頗，過度代表保育團體及忽視農民面對的實際困境，提及包括袋熊在民居地底掘洞引致河岸侵蝕、乾旱期間袋鼠搶食牧草，以及雀鳥一夜之間摧毀果樹收成等現象。
-
-新州政府 10 月回應議會調查時表示，現行發牌制度已為野生動物提供有力保障，當局已成立「生物多樣性及遺產監管局」加強合規與透明度，並要求申請人提交更詳細證據，優先鼓勵採用非致命措施。西澳政府亦正檢討《生物多樣性保育法》，而前維州政府曾承諾改革《野生動物法》。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[【五年逾千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-native-wildlife-licence-to-kill-permits-wombats-kangaroos-report/av0wawwrd)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
 ## 財長警告明年經濟恐更差 專家教路慳錢應對2027年挑戰
 
 *2026-11-24*
@@ -400,9 +414,9 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 ![A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Faa15d5e%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1920x1080%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F04%252Fa4%252Fbfa41cb64239a13a8f56f623f6cb%252Fgfx-251126-economic-pain-lead-image.png%26imwidth%3D1280&q=75)
 
-Published 25 November 2026 10:15 am
+Published 25 November 2026 10:15 am
 
-Updated 25 November 2026 1:56 pm
+Updated 25 November 2026 1:56 pm
 
 財長查默斯星期一 (11 月 23 日) 罕有地在國會發表聲明，警告澳洲經濟正處於嚴峻時刻，政府必須作出重大決策應付。
 
@@ -496,9 +510,9 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 ![A variety of cookies shaped as houses.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F2825fd9%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F5990x3369%2B0%2B312%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F1f%252F7a%252F993896cd414ba4bb807aeecd2186%252Fgettyimages-1743082727.jpg%26imwidth%3D1280&q=75)
 
-Published 13 November 2026 3:00 pm
+Published 13 November 2026 3:00 pm
 
-Updated 13 November 2026 8:38 pm
+Updated 13 November 2026 8:38 pm
 
 By Yee Ching Gloria Lau
 
@@ -606,7 +620,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 ![Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fbd3d9d6%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4853x2730%2B1%2B26%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F25%252Fa4%252F6712c1a24c149e6f860c6dc12cce%252F20261202189026617984-original.jpg%26imwidth%3D1280&q=75)
 
-Published 2 December 2026 11:23 am
+Published 2 December 2026 11:23 am
 
 Source : AFP, Reuters
 
@@ -644,7 +658,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 ![China Visa Free](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F5b07dac%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7399x4162%2B0%2B231%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fd4%252Fbe%252Fdb393d4c4c5d81165200fce1d1fb%252F20250708177896157966-original.jpg%26imwidth%3D1280&q=75)
 
-Published 2 December 2026 7:28 pm
+Published 2 December 2026 7:28 pm
 
 中國自 2024 年 6 月國務院總理李強訪澳後，將澳洲納入單方面免簽國家範圍；翌年對 45 國延長免簽至 2026 年底。
 
@@ -678,9 +692,9 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 ![People walk past the glass-fronted entrance of a Flight Centre travel agency, with illuminated signage and holiday advertisements visible inside the store.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F3d9712b%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4852x2729%2B1%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fd7%252F70%252F1d13f03c47aab66cb30017e3f839%252F20250826113526941460-original.jpg%26imwidth%3D1280&q=75)
 
-Published 27 November 2026 8:00 am
+Published 27 November 2026 8:00 am
 
-Updated 27 November 2026 11:22 am
+Updated 27 November 2026 11:22 am
 
 本地大型旅遊社 Flight Centre 正調查一宗，涉及第三方訂房供應商的資料外洩事件，表示事件可能導致客戶護照資料，遭未經授權人士獲取。
 
@@ -718,7 +732,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 ![Untitled.jpg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F8461342%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1280x720%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F74%252Fd6%252F1a05218b497e921f1500b783a623%252Funtitled.jpg%26imwidth%3D1280&q=75)
 
-Published 20 August 2026 3:04 pm
+Published 20 August 2026 3:04 pm
 
 40 歲被告據報為中國太陽能企業古瑞瓦特 (Growatt) 澳洲國家經理朱國鑫，洋名 Allen。今日 (8 月 20 日) 在布里斯本裁判法院承認一項罪名，以不當提供或提出有價值的利益，影響他人處理公司事務或業務。
 
@@ -760,9 +774,9 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 ![Sri Lanka Politics](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F218e5de%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F711x400%2B44%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fdrupal%252Fyourlanguage%252Fpublic%252Fbrand_new_cars.jpg%26imwidth%3D1280&q=75)
 
-Published 18 August 2026 2:31 pm
+Published 18 August 2026 2:31 pm
 
-Updated 18 August 2026 2:38 pm
+Updated 18 August 2026 2:38 pm
 
 總部在雪梨的經銷商，綠色科技電動車公司 (Greentech) 證實，紅旗電動車將以「HQ」這簡稱進入澳洲市場。
 
@@ -802,7 +816,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 ![An Australian flag and a Chinese flag in front of a mural showing the Great Wall of China.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F1c1360d%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4241x2386%2B483%2B1455%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F19%252Fc4%252F4a85d127441c843520f7d3d8e9a8%252F20250715113172153530-original.jpg%26imwidth%3D1280&q=75)
 
-Published 10 August 2026 10:54 am
+Published 10 August 2026 10:54 am
 
 澳洲在時任總理莫理遜 (Scott Morrison) 領導下，與中國外交局勢的緊張程度於新冠疫情期間達至高峰，艾巴尼斯政府其後尋求穩定與中國的關係。
 
@@ -854,7 +868,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 ![ALP NATIONAL CONFERENCE](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fa89ff3e%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F8256x4644%2B0%2B430%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fad%252F66%252F2a714b584b02adc0c2b50c6623b0%252F20260723141714409276-original.jpg%26imwidth%3D1280&q=75)
 
-Published 27 July 2026 3:44 pm
+Published 27 July 2026 3:44 pm
 
 澳洲工黨第 50 屆全國大會從上周四到周六一連三天在阿德雷德舉行。在揭幕當天上午，總理艾巴尼斯致詞，多國外交官受邀出席。
 
@@ -892,7 +906,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 ![Bathers take refuge at Surfers Paradise beach on the Gold Coast during hotter than average conditions in South East Queensland, Monday, December 5, 2005.The state government today issued a heatwave alert for the greater Brisbane area predicted temperature](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fc323fca%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F704x396%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fdrupal%252Fyourlanguage%252Fpublic%252Fqueensland.jpg%26imwidth%3D1280&q=75)
 
-Published 5 December 2026 10:00 am
+Published 5 December 2026 10:00 am
 
 悉尼受到的影响尤其严重。悉尼机场和悉尼西部 部分地区的气温接近42摄氏度。气象专家说，这是一场初夏热浪。
 
@@ -911,6 +925,60 @@ Published 5 December 2026 10:00 am
 Share this with family and friends
 
 > 原文出處：[全澳多地本周末将持续出现高温天气](https://www.sbs.com.au/language/chinese/zh-hans/article/heat-wave-to-persist-across-many-parts-of-australia-this-weekend/73qrnvnv1)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【五年逾千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批
+
+*2026-12-05*
+
+環保倡議人士批評當局審批射殺許可證時，過於寬鬆。農戶警告野生動物若不加以管理，將會摧毀農作物。
+
+![A close-up of a wombat in a grassy field.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fad2b500%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7008x3942%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fd1%252Fc5%252F0bb3f3d74265968232b66014bd30%252F20261123194071638449-original.jpg%26imwidth%3D1280&q=75)
+
+Published 5 December 2026 12:21 pm
+
+Updated 2 hrs ago, 11:45 am
+
+澳洲動物福利組織「Humane World for Animals Australia」周六 (12 月 5 日) 發表最新報告指出，2021 至 2025 年間，全澳各州合共發出近 1,150 萬個批准殺害本土動物許可證。
+
+組織發表第二份《射殺許可證》(Licence to Kill) 報告，透過公開數據及《資訊自由法》取得的資料顯示，2024 年獲批殺死的本土動物超過 250 萬隻，2025 年增至近 270 萬隻，兩年總數突破 510 萬。
+
+其中以新州、維州及南澳升幅最為顯著，截至 2025 年的五年間，相關批核數量翻倍。報告強調有關數字反映的是獲批許可配額，實際死亡數量無法準確統計。
+
+目前全澳各州及領地，允許土地擁有人以野生動物破壞財產、爭奪牲畜飼料與水源，或構成安全威脅為由，申請許可證撲殺、誘捕或遷移本土動物。
+
+許可證涵蓋澳洲國徽上的袋鼠、鴯鶓、喜鵲、袋熊、葵花鳳頭鸚鵡、彩虹吸蜜鸚鵡、白䴉、狐蝠、蒼鷺、粉紅鳳頭鸚鵡、百靈鳥及負鼠等。
+
+2024 年底，一隻名為德克斯特 (Dexter) 光鼻袋熊 (bare-nosed wombat) 在坎培拉，被野生動物護理員送往動物急症室救治。獸醫原以為牠遭汽車撞擊，經 X 光檢查後，發現其頭骨內嵌有多塊 0.22 口徑步槍子彈碎片，傷口嚴重感染潰爛。
+
+組織野生動物政策經理查拉蘭布斯 (Renae Charalambous) 表示，目前新州及維州公開許可證登記冊，其他司法管轄區的數據，須透過繁複且昂貴的資訊申請程序方能獲取。
+
+她指出，單靠撲殺不能從根源解決問題，如殺死破壞圍欄的袋熊後，很快有另一袋熊填補生態空缺；政府應支援農民採用果園防護網、隔離圍欄及馬瑞馬牧羊犬等，非致命管理工具。
+
+![A kangaroo seen during golden hour on a farm.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F88%2F60%2F8f2acb3642149bc85e547cfde064%2F20240201001896160713-original.jpg%3Fimwidth%3D1280&q=75)
+
+新州議會由動物正義黨議員赫斯特 (Emma Hurst) 主持的委員會，於 2026 年全年就發牌制度展開調查，農業團體當時拒絕出席作證。調查報告指，制度缺乏透明度、沒有要求地主證明曾嘗試非致命方案，亦未有訂立最低槍械技能標準。
+
+澳洲野味業議會生物學家芬奇 (Neal Finch) 在聽證會上指出，不能期望農民具備與專業袋鼠獵人同等的射擊技術，強調在私人土地上管理數量過剩的野生動物，對維持農業生產及生計至關重要。
+
+![A sulphur-crested cockatoo in a gum tree.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fc5%2Fb8%2F6b4c1f3c45759e1b35b5fe1af01f%2F20260806161255314535-original.jpg%3Fimwidth%3D1280&q=75)
+
+國家黨議員巴雷特 (Scott Barrett) 及自由黨議員麥當勞 (Aileen MacDonald) 發表反對聲明，批評調查報告立場偏頗，過度代表保育團體及忽視農民面對的實際困境，提及包括袋熊在民居地底掘洞引致河岸侵蝕、乾旱期間袋鼠搶食牧草，以及雀鳥一夜之間摧毀果樹收成等現象。
+
+新州政府 10 月回應議會調查時表示，現行發牌制度已為野生動物提供有力保障，當局已成立「生物多樣性及遺產監管局」加強合規與透明度，並要求申請人提交更詳細證據，優先鼓勵採用非致命措施。西澳政府亦正檢討《生物多樣性保育法》，而前維州政府曾承諾改革《野生動物法》。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[【五年逾千萬隻本土動物被殺】澳洲射殺許可證欠監管捱批](https://www.sbs.com.au/language/chinese/zh-hant/article/australia-native-wildlife-licence-to-kill-permits-wombats-kangaroos-report/av0wawwrd)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

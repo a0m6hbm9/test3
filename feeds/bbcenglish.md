@@ -10,7 +10,7 @@ Trusts in England will be given targets and hospitals placed in league tables, w
 ---
 ## Eisenkot says he's ready to form Israeli government
 
-*2026-12-06*
+*2026-12-07*
 
 His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.
 
@@ -18,13 +18,13 @@ His declaration puts him a step closer to replacing Benjamin Netanyahu on a path
 
 
 ---
-## Watch: What hurdles remain before a new Israeli government forms?
+## Watch: What hurdles remain for Eisenkot to become Israel's next PM?
 
 *2026-12-06*
 
 Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.
 
-> 原文出處：[Watch: What hurdles remain before a new Israeli government forms?](https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: What hurdles remain for Eisenkot to become Israel's next PM?](https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -68,33 +68,13 @@ The Met Police are asked to look at one "specific aspect" of the original Lucy L
 
 
 ---
-## Two men arrested after girl dies crossing Channel
+## Kevin Godley: 10cc star and music video pioneer dies aged 81
 
 *2026-12-06*
 
-Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.
+He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
 
-> 原文出處：[Two men arrested after girl dies crossing Channel](https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## New Yorkers march to honour immigrant chef killed in subway attack
-
-*2026-12-06*
-
-Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.
-
-> 原文出處：[New Yorkers march to honour immigrant chef killed in subway attack](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Watch: Destruction as tornadoes hit southern US states
-
-*2026-12-06*
-
-Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.
-
-> 原文出處：[Watch: Destruction as tornadoes hit southern US states](https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Kevin Godley: 10cc star and music video pioneer dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,13 +88,33 @@ The child's death is being treated as unexplained but not suspicious, says Surre
 
 
 ---
-## Kevin Godley: 10cc star and music video pioneer dies aged 81
+## Watch: Destruction as tornadoes hit southern US states
 
 *2026-12-06*
 
-He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
+Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.
 
-> 原文出處：[Kevin Godley: 10cc star and music video pioneer dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: Destruction as tornadoes hit southern US states](https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## New Yorkers march to honour immigrant chef killed in subway attack
+
+*2026-12-06*
+
+Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.
+
+> 原文出處：[New Yorkers march to honour immigrant chef killed in subway attack](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Two men arrested after girl dies crossing Channel
+
+*2026-12-06*
+
+Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.
+
+> 原文出處：[Two men arrested after girl dies crossing Channel](https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -122,7 +122,7 @@ He won international acclaims for songs like I'm Not in Love; and videos for U2 
 
 *2026-12-07*
 
-Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.
+Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.
 
 > 原文出處：[Will more budget airlines go bankrupt and ticket prices go up?](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -188,6 +188,16 @@ Burnham has faced pressure over his meetings with the club, since it was charged
 
 
 ---
+## Search for missing MH370 plane resumes, families say, as they 'remain hopeful'
+
+*2026-12-07*
+
+The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.
+
+> 原文出處：[Search for missing MH370 plane resumes, families say, as they 'remain hopeful'](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Business secretary warns against laws to slow AI development
 
 *2026-12-06*
@@ -215,16 +225,6 @@ Tehran has launched a programme allowing women to receive a motorcycle licence -
 The incoming Senate majority leader, who first won office in 1974, says that "this is where I pass the baton".
 
 > 原文出處：[Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Two British men freed after 18 years in Dubai prison
-
-*2026-12-06*
-
-Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.
-
-> 原文出處：[Two British men freed after 18 years in Dubai prison](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

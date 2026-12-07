@@ -888,7 +888,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 圖片截取自 mona_christ1 所發布的 TikTok 短片 （合理使用）
 
-衣索比亞的內部分歧，也在這場資訊站中遭到利用：支持埃及、索馬利亞主張的一方會蓄意散布一些陰謀論，刻意挑起衣索比亞僑民之間──尤其是 安哈拉民族主義 者與其他群體之間──的矛盾，意圖從內部分化衣國社會。這些陰謀論聲稱：一旦埃及與索馬利亞對（衣索比亞 總理）Abiy Ahmed 所領導 的政府動手， 安哈拉人 將會和兩國裡應外合。這些將衣索比亞政府指為國安威脅的論述，在埃及、索馬利亞陣營中大受歡迎──他們都希望能藉衣索比亞的內部矛盾來謀求到自己的利益。
+衣索比亞的內部分歧，也在這場資訊站中遭到利用：支持埃及、索馬利亞主張的一方會蓄意散布一些陰謀論，刻意挑起衣索比亞僑民之間──尤其是 安哈拉民族主義 者與其他群體之間──的矛盾，意圖從內部分化衣國社會。這些陰謀論聲稱：一旦埃及與索馬利亞對（衣索比亞 總理）Abiy Ahmed 所領導 的政府動手， 安哈拉人 將會和兩國裡應外合。這些將衣索比亞政府指為國安威脅的論述，在埃及、索馬利亞陣營中大受歡迎──他們都希望能藉衣索比亞的內部矛盾來謀求到自己的利益。
 
 支持衣索比亞政府的 TikTok 用戶，也並未在這場數位衝突之中保持沉默。他們援引了衣索比亞 對抗 外來勢力的悠長歷史──包括與埃及之間的歷史 衝突 ──來回應這些陰謀論述，將衣索比亞復興大壩比作國家主權的象徵；從爭取民族自決的 大脈絡 看來，大壩在他們的心目中，是衣索比亞的榮耀。
 
@@ -904,7 +904,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FAI-Images.png&q=75)
 
-圖片截取自 GMN TV Ethiopia 的 YouTube 影片 （合理使用）
+圖片截取自 GMN TV Ethiopia 的 YouTube 影片 （合理使用）
 
 雖然 TikTok 已仿效 Meta 監督委員會的模式，針對南撒哈拉地區 成立 了安全諮詢委員會。不過，此舉能否有效遏止有害內容傳播，不讓這片土地更添動盪，仍有待觀察。
 
@@ -942,7 +942,7 @@ Rajan Kathet (RK) ：對於我們這些紀錄片工作者來說，最大的挑�
 
 FN：那以亞洲來講，有什麼地方或者影展是可以讓你放映作品、和同行交流的嗎？
 
-RK: For the past two decades, South Korea has been a prime destination for Nepali filmmakers seeking grant support and prestigious premieres, whether Asian or World. The Busan International Film Festival stands out as a top priority, especially for fiction filmmakers, due to its rich array of market forums and workshops aimed at nurturing Asian talent. In recent years, however, Nepali filmmakers have expanded their reach to other Asian festivals in Japan, Hong Kong, Taiwan, India, Singapore, and beyond. My first feature documentary, “No Winter Holidays”, received financial support from DMZ Docs in South Korea, where it also had its Asian premiere. The film enjoyed a successful run across major Indian festivals like Dharamshala IFF , MIFF Mumbai, Kolkata IFF, and Kolkata People's Film Festival , and was recently showcased at the Taiwan International Documentary Film Festival  (TIDF) and the Golden Apricot International Film Festival in Armenia.
+RK: For the past two decades, South Korea has been a prime destination for Nepali filmmakers seeking grant support and prestigious premieres, whether Asian or World. The Busan International Film Festival stands out as a top priority, especially for fiction filmmakers, due to its rich array of market forums and workshops aimed at nurturing Asian talent. In recent years, however, Nepali filmmakers have expanded their reach to other Asian festivals in Japan, Hong Kong, Taiwan, India, Singapore, and beyond. My first feature documentary, “No Winter Holidays”, received financial support from DMZ Docs in South Korea, where it also had its Asian premiere. The film enjoyed a successful run across major Indian festivals like Dharamshala IFF , MIFF Mumbai, Kolkata IFF, and Kolkata People's Film Festival , and was recently showcased at the Taiwan International Documentary Film Festival (TIDF) and the Golden Apricot International Film Festival in Armenia.
 
 RK ：在過去的二十年裡，南韓已經成了尼泊爾電影工作者找尋資金和放映機會的首選──不管是以亞洲或者全世界來講。以劇情片來說， 釜山國際電影節 是首選中的首選──它不但為電影人提供了許多曝光、交流的機會，也栽培了不少亞洲的後起之秀。不過近年來，尼泊爾的電影工作者也把觸角延伸到了亞洲的其他地方──你在日本、香港、台灣、印度、新加坡等地的影展，都可以看到他們的蹤影。我第一部紀錄長片《巡冬沒有假期 》的資金就是從南韓的 DMZ 國際影展 來的，也在那裡舉辦了亞洲首映；它在印度 達蘭薩拉 、孟買、 加爾各答 等地的幾個主要影展都得到不錯的迴響，最近也 獲選 在台灣的國際紀錄片影展及亞美尼亞的 金杏國際電影節 進行了放映。
 
@@ -1228,7 +1228,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.35.17%E2%80%AFPM-800x450.png&q=75)
 
-中亞-中國天然氣管道系統的一部分。圖片來自中國新華電視TV  Youtube 頻道。
+中亞-中國天然氣管道系統的一部分。圖片來自中國新華電視TV Youtube 頻道。
 
 2022 年，土庫曼向中國出口了 350 億立方公尺 的天然氣，超過了俄羅斯；俄羅斯目前是中國第二大天然氣進口夥伴，每年向中國出口 100 億立方公尺。而中國為土庫曼天然氣支付的價格比俄羅斯天然氣 高出 30％ 。路透社引述 業內人士的話 稱，由於土庫曼政府堅持「與全球定價慣例保持一致」，中國未能取得談判成功。
 
@@ -1618,7 +1618,7 @@ DRC ：是的，咖啡樹的花期變得越來越難以預測。當這個計畫�
 
 EL：有機農業在加勒比地區貌似還屬於小眾活動。您如何看待它的作用和價值？您認為這項產業可以被擴大嗎？政府的干預對它來說是不是必要的？
 
-DRC : Agriculture in Jamaica is driven by the chemical companies. Note the offers of [webinar] training from two local companies almost every week. [One] even offered something on ‘organic production,’ but it was clear they were not knowledgeable about organic farming. They mostly read from the Jamaica Organic Agriculture Movement (JOAM) handbook and then promoted their ‘organic’ products.
+DRC : Agriculture in Jamaica is driven by the chemical companies. Note the offers of [webinar] training from two local companies almost every week. [One] even offered something on ‘organic production,’ but it was clear they were not knowledgeable about organic farming. They mostly read from the Jamaica Organic Agriculture Movement (JOAM) handbook and then promoted their ‘organic’ products.
 
 If we are going to survive in agriculture and manage climate crises, we need to move to sustainable practices; organic practices are the foundation of these. People don't need to get certified. They need to understand that — as the FAO points out — organically managed soils can adapt to flooding and drought. Several years ago, [after] extended drought and fires on coffee plantations, most farmers lost the seedlings they had planted out. My farm lost three — we are rain-fed and had no rain from the end of June into August.
 
@@ -1874,7 +1874,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 以軍空襲過後，硝煙在黎巴嫩南部冉冉升起（法新社 影片 截圖／合理使用）
 
-本文作者為  Hassan Sindyan，原於 2024 年 1 月 5 日 首度發表 在 Raseef22；全球之聲係依內容共享協議，將其重新編輯、轉載於此。
+本文作者為 Hassan Sindyan，原於 2024 年 1 月 5 日 首度發表 在 Raseef22；全球之聲係依內容共享協議，將其重新編輯、轉載於此。
 
 「加薩戰爭開始的第二天，我們就加入了戰鬥的行列。本次的『阿克薩風暴』行動，百分之百是由巴勒斯坦人所策動、發起的。」
 
@@ -1954,13 +1954,13 @@ Ignacio 出生在玻利維亞東部、 聖克魯斯省 境內的 Concepción 市
 
 Mi situación de estudio de secundaria y superior, en varias oportunidades se vio cargado de racismo y discriminación a los indígenas (colegio y universidad), y lo que había visto es la muy poca información real en el idioma Besɨro en el internet es por ello inicié utilizando herramientas digitales para dar a conocer el MONKOX (chiquitano), mi identidad.
 
-My secondary and higher education experience was often marred by racism and discrimination against Indigenous people (both in school and university). What I had noticed was that there was limited information available in the Besɨro language on the internet. That's why I began using digital tools to promote MONKOX (Chiquitano), my identity.
+My secondary and higher education experience was often marred by racism and discrimination against Indigenous people (both in school and university). What I had noticed was that there was limited information available in the Besɨro language on the internet. That's why I began using digital tools to promote MONKOX (Chiquitano), my identity.
 
 在中學和大學時期，我經常因為原住民的身分而遭到種族歧視。我也注意到，網路上幾乎找不到什麼 Besɨro 語的資訊；所以我就開始利用數位工具來向大家介紹 MONKOX（ Chiquitano ），我的文化、我的認同。
 
 他和幾位住在聖克魯斯的原住民因為志同道合，便一起成立了「都原之聲」（ Voces Indígenas Urbanas ），希望透過社群媒體、部落格以及每週的廣播節目，來改變大眾對於「都市原住民」的看法。在和發聲計畫談起 Ignacio 的時候，「都原之聲」的共同發起人 José Chuvé 是這樣說的：
 
-Fue una de las primeras personas en utilizar las TICs para la difusión del idioma bésɨro , lo cual permitió llegar a más público, joven, sobre todo. Como comunicador indígena, en el programa radial Voces Indígenas Urbanas, espacio en el que conocí a mi amigo y hermano, transmitía cantos y cuentos en el idioma bésiro. Una persona muy querendona y comprometida con la nación Monkox chiquitana.
+Fue una de las primeras personas en utilizar las TICs para la difusión del idioma bésɨro , lo cual permitió llegar a más público, joven, sobre todo. Como comunicador indígena, en el programa radial Voces Indígenas Urbanas, espacio en el que conocí a mi amigo y hermano, transmitía cantos y cuentos en el idioma bésiro. Una persona muy querendona y comprometida con la nación Monkox chiquitana.
 
 He was one of the first people to use ICTs [Information and Communication Technologies] for the promotion of the Bésɨro language, which allowed reaching a wider audience, especially the youth. As an indigenous communicator on the radio program “Urban Indigenous Voices,” where I met my friend and brother, he would broadcast songs and stories in the Bésiro language. He was a very affectionate person and deeply committed to the Monkox Chiquitana nation.
 
@@ -1968,7 +1968,7 @@ He was one of the first people to use ICTs [Information and Communication Techno
 
 在他過世的消息傳開以後，「都原之聲」也特別製作了一期節目來向他致敬。
 
-Programa radial Voces Indígenas Urbanas – VIU                                            Programa Especial  A la memoria del educador, investigador, hablante del idioma besiro y radialista IGNACIO TOMICHÁ CHUVÉ
+Programa radial Voces Indígenas Urbanas – VIU Programa Especial A la memoria del educador, investigador, hablante del idioma besiro y radialista IGNACIO TOMICHÁ CHUVÉ
 
 Programa Especial A la memoria del educador, investigador, hablante del idioma besiro y radialista IGNACIO TOMICHÁ CHUVÉ
 
@@ -1976,9 +1976,9 @@ Posted by Voces Indigenas Urbanas on Saturday, September 9, 2023
 
 「都原之聲」的另一位共同發起人 Isapi Rúa 是位 瓜拉尼 主持人；對於 Ignacio 的成就，他做出了這樣的評價：
 
-Ignacio Tomichá expandió los caminos para la revalorización de las lenguas indígenas, desarrollando no solo investigación si no además difundiéndola en diversos espacios entre ellos, en la radio. Junto a Ignacio fundamos el programa Voces Indígenas Urbanas, durante 10 años, su participación fue clave en ampliar los conocimientos de los pueblos indígenas de tierras bajas para potencializar estas prácticas en las comunidades urbanas y rurales.
+Ignacio Tomichá expandió los caminos para la revalorización de las lenguas indígenas, desarrollando no solo investigación si no además difundiéndola en diversos espacios entre ellos, en la radio. Junto a Ignacio fundamos el programa Voces Indígenas Urbanas, durante 10 años, su participación fue clave en ampliar los conocimientos de los pueblos indígenas de tierras bajas para potencializar estas prácticas en las comunidades urbanas y rurales.
 
-Ignacio Tomichá paved the way for once again demonstrate the value of indigenous languages, not only conducting research but also disseminating it in various spaces, including on the radio. Together with Ignacio, we founded the Urban Indigenous Voices program, which ran for 10 years. His involvement was instrumental in expanding the knowledge of lowland indigenous peoples to enhance these practices in urban and rural communities.
+Ignacio Tomichá paved the way for once again demonstrate the value of indigenous languages, not only conducting research but also disseminating it in various spaces, including on the radio. Together with Ignacio, we founded the Urban Indigenous Voices program, which ran for 10 years. His involvement was instrumental in expanding the knowledge of lowland indigenous peoples to enhance these practices in urban and rural communities.
 
 Ignacio Tomichá 是個開路先鋒，讓我們看到應該怎樣讓原住民語言再現它們的價值；在研究之外，他也會把成果透過廣播等等的方式分享出去。我們和 Ignacio 一起把「都原之聲」給做起來，已經十年了啊。因為有他在，我們才能夠很好地把關於低地原住民的一切介紹給大家，讓大家無論是在都市或偏遠地區，都能認識到這些原住民文化。
 
@@ -1992,7 +1992,7 @@ Ignacio 所做的事情，很快就開始得到國際上的認可：他參加了
 
 來自瀕危語言振興協會的 Anna Luisa Daigneault 透過臉書 發表了一篇 感人的悼詞 ，以下是部分節錄：
 
-Today, I mourn my Bolivian colleague, Ignacio Tomicha Chuve (1985–2023). A kind, inquisitive, helpful and driven person, he possessed all the qualities of a great leader. And indeed, as one of the first-ever Indigenous Bésɨro linguists, he invested himself into the documentation and revitalization of his native tongue with great dedication.
+Today, I mourn my Bolivian colleague, Ignacio Tomicha Chuve (1985–2023). A kind, inquisitive, helpful and driven person, he possessed all the qualities of a great leader. And indeed, as one of the first-ever Indigenous Bésɨro linguists, he invested himself into the documentation and revitalization of his native tongue with great dedication.
 
 This past year, I had the great honor of helping him edit and upload over 900 new words and phrases in his language into an online dictionary that he had authored, the Monkox Bésɨro (Chiquitano) Living Dictionary , which we had started back in 2013 at the Voces Duraderas workshop in Chile. We had plans for uploading hundreds more entries this year alone. His unexpected passing leaves a great sadness in me. I send my sincere condolences to his family and loved ones in Bolivia.
 
@@ -2006,7 +2006,7 @@ This past year, I had the great honor of helping him edit and upload over 900 ne
 
 牛津大學的博士生 Brittany Hause 曾在籌辦一場國際會議的時候和 Ignacio 共事過；那次會議圍繞著玻利維亞〔 Chiquitania 地區 〕 的原住民語言展開，許多專門研究當地語言的學者、會說當地語言的人，都參與了這次被 Ignacio 給命名為 Bobikíxh 的線上會議。〔談起 Ignacio 時〕Brittany 這樣說道：
 
-Ignacio/Ñasio was convinced that the language of his parents and grandparents was something to be valued, rejoiced in, and cultivated by its speakers now and for generations to come. He didn't view Bésɨro as an intriguing relic of the past, but as an integral, non-negotiable feature of his daily existence. The myriad ways he lived this conviction as father, son, researcher, writer, teacher, translator, and public speaker compelled his relations, neighbors, friends, and colleagues to share his view of Bésɨro as a communal asset to be nourished and cherished rather than as a dying force to be prematurely mourned. For those who knew him in life, that influence remains strong, and the books, recordings, and other materials Ignacio/Ñasio's years of dedicated work have left behind will continue to inspire and encourage the same perspective even in those, young or old, who never had the chance to meet him.
+Ignacio/Ñasio was convinced that the language of his parents and grandparents was something to be valued, rejoiced in, and cultivated by its speakers now and for generations to come. He didn't view Bésɨro as an intriguing relic of the past, but as an integral, non-negotiable feature of his daily existence. The myriad ways he lived this conviction as father, son, researcher, writer, teacher, translator, and public speaker compelled his relations, neighbors, friends, and colleagues to share his view of Bésɨro as a communal asset to be nourished and cherished rather than as a dying force to be prematurely mourned. For those who knew him in life, that influence remains strong, and the books, recordings, and other materials Ignacio/Ñasio's years of dedicated work have left behind will continue to inspire and encourage the same perspective even in those, young or old, who never had the chance to meet him.
 
 Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好珍惜上一輩所留下來的語言，盡情地去使用它、去滋養它。對於他來說，Bésɨro 並不是什麼來自過去的有趣遺跡，而是他的日常生活裡不可或缺、理所當然的存在。無論是為人父、為人子，從事研究教學、翻譯寫作或者公開演講，他始終是這樣相信著；而他的信念也感染了他的親人、朋友、鄰居和同事，讓他們同樣相信：Bésɨro 是大家共有的〔文化〕資產，應該被滋養、被珍惜，而不是一股正在衰微、 急待悼念的力量。和他相處過的人，絕對不會忘記他所帶給他們的影響；相信就連那些和他素昧平生的人們──無論老幼──也都能持續透過 Ignacio 經年累月所留下的工作成果和各種書籍、音檔得到啟發，從而有同樣的信心〔去擁抱自己的語言〕。
 
@@ -2198,9 +2198,9 @@ Ramil Niyazov-Adyldzhyan（RNA）： 我們這些從後蘇聯時期就在這裡�
 
 F N：你既寫詩、也寫散文，你的靈感來源是什麼？
 
-РНА: Я бы сказал, что я пишу о степи, смерти и любви. Пишу по-русски как Маркес по-испански, как Йейтс по-британски, как Целан по-немецки. Как Дарвиш-палестинец пишет об Андалусии, так я пишу о Кашгаре. Абдурехим Откур поселится в моей спальне, как Лорка — у Дарвиша. Пишу о местах, в которых хочется умирать (таких немного). Конечно, ещё я пишу для того, чтобы обновить язык и он не застаивался и не превращался в болото.  В мире много смерти, и её не станет меньше, а поэзии мало. Ни от чего она не спасает, но и помирать без неё жаль. Исламские богословы говорят, что только знающий человечьи пределы языка, может понять слова на том уровне, на котором Господь говорил в откровении.
+РНА: Я бы сказал, что я пишу о степи, смерти и любви. Пишу по-русски как Маркес по-испански, как Йейтс по-британски, как Целан по-немецки. Как Дарвиш-палестинец пишет об Андалусии, так я пишу о Кашгаре. Абдурехим Откур поселится в моей спальне, как Лорка — у Дарвиша. Пишу о местах, в которых хочется умирать (таких немного). Конечно, ещё я пишу для того, чтобы обновить язык и он не застаивался и не превращался в болото. В мире много смерти, и её не станет меньше, а поэзии мало. Ни от чего она не спасает, но и помирать без неё жаль. Исламские богословы говорят, что только знающий человечьи пределы языка, может понять слова на том уровне, на котором Господь говорил в откровении.
 
-RNA: I would say that I write about the steppe, death and love. I write in Russian like Marquez did in Spanish, Yeats in English, Paul Celan in German. The same way Palestinian poet Mahmoud Darwish wrote about Andalusia , I write about Kashgar [a center of Uyghur culture in today's Xinjiang province of China]. Abdurehim Ötkür [a famous Uyghur poet] lives in my bedroom, just like [Spanish poet] Lorca did in Darwish's room. I write about places where I want to die (there are a few of them). Of course, I also write in order to renew the language, so that it doesn't  stagnate or turn into a swamp. There is a lot of death in the world, and it won't diminish, but there is not enough poetry. Poetry does not provide any salvation, but it is a pity to die without her. Islamic theologians say that only those who know the human limits of language can understand the words at the same level as God did when he spoke in revelation. That's why I read poetry.
+RNA: I would say that I write about the steppe, death and love. I write in Russian like Marquez did in Spanish, Yeats in English, Paul Celan in German. The same way Palestinian poet Mahmoud Darwish wrote about Andalusia , I write about Kashgar [a center of Uyghur culture in today's Xinjiang province of China]. Abdurehim Ötkür [a famous Uyghur poet] lives in my bedroom, just like [Spanish poet] Lorca did in Darwish's room. I write about places where I want to die (there are a few of them). Of course, I also write in order to renew the language, so that it doesn't stagnate or turn into a swamp. There is a lot of death in the world, and it won't diminish, but there is not enough poetry. Poetry does not provide any salvation, but it is a pity to die without her. Islamic theologians say that only those who know the human limits of language can understand the words at the same level as God did when he spoke in revelation. That's why I read poetry.
 
 RNA： 應該可以說，我所書寫的不外乎是草原、死亡和愛情。我用俄語寫作，就好像 馬奎斯 用西語、 葉慈 用英語、而 保羅・策蘭 用德語寫作一樣；我書寫 喀什 ，一如巴勒斯坦詩人 Mahmoud Darwish 書寫 安達盧西亞 ；我的房間裡住著（維吾爾詩人） Abdurehim Ötkür ，就像 Darwish 的房間裡也住著（西班牙詩人） 羅卡 。我會書寫心目中理想的葬身之地──倒還真有幾處；當然，我也會為了鍛鍊文筆、不讓文思枯竭而寫。世上有太多的死亡、永不稍減，可〔詠嘆死亡的〕詩歌卻遠遠不足；雖然詩歌無法提供救贖，但沒有詩歌陪葬卻令人遺憾。伊斯蘭的神學家說，只有那些了解人類語言極限的人，才能真正理解神的話語。這就是我讀詩的理由。
 
@@ -2218,7 +2218,7 @@ I wish / your love ran over me / like a tank runs over a Chechen / that your lov
 
 你的愛能將那舌頭卸去 一如 哈吉穆拉德 的頭顱被人卸去
 
-你的愛似無明　讓過往轉瞬成空 一如清真寺中的韃靼　雙眼空空
+你的愛似無明 讓過往轉瞬成空 一如清真寺中的韃靼 雙眼空空
 
 FN：我看到你也有將一些維吾爾詩歌譯成俄語。有特別喜歡的維吾爾作家嗎？
 
@@ -2238,9 +2238,9 @@ RNA： 如果要用「中亞語言」來定義的話，我認為所謂的「中�
 
 FN：在如今的哈薩克，去殖民化是個相當熱門的話題；但是在俄羅斯，卻幾乎從來沒有關於殖民議題的公開討論。你認為這其中的原因是什麼？
 
-РНА: Кроме расистского исламофобного правительства, что устроило геноцид чеченцев в 90-е, а в нулевых на фоне т.н. “global war on terror” перебило всю кавказскую интеллигенцию – то есть только в рамках контр-террористических операций ?  Нет человека с большим эдиповым комплексом перед США, чем русские государственники и русские либералы. Одни говорят: “Почему им можно бомбить Ирак, а нам – нет?”, а вторые: “США тоже бомбили Ирак, и их же за это не отменяли в медиа?”.
+РНА: Кроме расистского исламофобного правительства, что устроило геноцид чеченцев в 90-е, а в нулевых на фоне т.н. “global war on terror” перебило всю кавказскую интеллигенцию – то есть только в рамках контр-террористических операций ? Нет человека с большим эдиповым комплексом перед США, чем русские государственники и русские либералы. Одни говорят: “Почему им можно бомбить Ирак, а нам – нет?”, а вторые: “США тоже бомбили Ирак, и их же за это не отменяли в медиа?”.
 
-RNA: Besides the [Russian] racist Islamophobic government, which staged the genocide of Chechens in the 90s, and in the 2000s against the backdrop of the so-called “global war on terror” killed the entire Caucasian intelligentsia, this topic is mentioned only as part of anti-terrorist operations.  There is no person with a greater oedipal complex in relation to the US than Russian state officials and Russian liberals. Some of them say: “Why can they [the US] bomb Iraq, but we can't?”
+RNA: Besides the [Russian] racist Islamophobic government, which staged the genocide of Chechens in the 90s, and in the 2000s against the backdrop of the so-called “global war on terror” killed the entire Caucasian intelligentsia, this topic is mentioned only as part of anti-terrorist operations. There is no person with a greater oedipal complex in relation to the US than Russian state officials and Russian liberals. Some of them say: “Why can they [the US] bomb Iraq, but we can't?”
 
 RNA： 除了談論歧視又恐伊的俄羅斯政府是如何在九〇年代屠戮車臣人民、又是如何在千禧年前後假「全球反恐」之名大舉清算高加索的知識分子，這樣的話題只有在討論反恐行動的時候才會有人提起。再沒有人比俄羅斯官員、還有俄羅斯的自由派對於美國懷有更深的伊底帕斯情結了；連「為什麼〔美國〕可以轟炸伊拉克，就我們不行」這樣的話，他們也說得出口。
 
@@ -2268,7 +2268,7 @@ Mohammed Kamal-Deen Fuseini 是一名熱衷於語言推廣的倡議人士，他�
 
 發聲計畫（以下簡稱 RV）：您的語言在網路上和生活中現況如何？
 
-Mohammed Kamal-Deen Fuseini (MKF): In the offline space, the Gurene/Farefare language is currently spoken by over 800,000 people in towns and villages in the Upper East region of Ghana. It is a major program of tutelage at the University of Education, Winneba, at the Ajumako campus. It is also studied as a course in most of the colleges of education in Ghana and as a subject at the basic schools in the Upper East region.
+Mohammed Kamal-Deen Fuseini (MKF): In the offline space, the Gurene/Farefare language is currently spoken by over 800,000 people in towns and villages in the Upper East region of Ghana. It is a major program of tutelage at the University of Education, Winneba, at the Ajumako campus. It is also studied as a course in most of the colleges of education in Ghana and as a subject at the basic schools in the Upper East region.
 
 In the digital space, it is currently a language on Wikipedia. The language is currently being used to train AI algorithms to speak and translate between Gurene and English on the Khaya app .
 
@@ -2336,7 +2336,7 @@ While Nigeria, a large literary nation, has a door open into all major publishin
 
 En Afrique anglophone, le Nigéria, le Kenya et l'Afrique du Sud sont les grands pôles littéraires avec leurs revues comme Kwani? et Chimurenga , des maisons d’édition comme Cassava Republic . Pour l’Afrique francophone, le Sénégal et le Cameroun jouaient jadis ce rôle, par l’entremise des Nouvelles Editions Africaines du Sénégal et les éditions Clé. Au Congo-Kinshasa, nous payons les pots cassés de nos turbulences politiques. La littérature demeure encore un objet rare et désirable même si des initiatives d’ordre privé essaient de palier à la carence d’une politique culturelle nationale. L’institution de prix littéraires, tout comme la création des bibliothèques et des maisons d’édition sont une nouvelle espérance. Mais seuls la décoration et les bâtiments ne suffisent pas. Je suis persuadé que la matrice littéraire d’un pays dépend pour beaucoup de la qualité de son enseignement et du niveau de vie.
 
-In Anglophone Africa, Nigeria, Kenya and South Africa are the main literary hubs with their own magazines such as Kwani? and Chimurenga , as well as publishing houses such as Cassava Republic . For Francophone Africa, Senegal and Cameroon played that role in the past, thanks to publishing houses such as Nouvelles Editions Africaines du Sénégal and éditions Clé. In Congo-Kinshasa, we pay the price for our political instability. Literature remains a rare and desirable object even if private initiatives try to compensate for the lack of a national cultural policy. The creation of literary prizes, libraries and publishing houses brings hope, but just having buildings and the decor is not enough. I am convinced that the literary matrix of a country depends largely on the quality of its educational system and of its living standards.
+In Anglophone Africa, Nigeria, Kenya and South Africa are the main literary hubs with their own magazines such as Kwani? and Chimurenga , as well as publishing houses such as Cassava Republic . For Francophone Africa, Senegal and Cameroon played that role in the past, thanks to publishing houses such as Nouvelles Editions Africaines du Sénégal and éditions Clé. In Congo-Kinshasa, we pay the price for our political instability. Literature remains a rare and desirable object even if private initiatives try to compensate for the lack of a national cultural policy. The creation of literary prizes, libraries and publishing houses brings hope, but just having buildings and the decor is not enough. I am convinced that the literary matrix of a country depends largely on the quality of its educational system and of its living standards.
 
 以非洲的英語系國家來說，文風最為鼎盛的當數奈及利亞、肯亞和南非──他們不但擁有 Kwani? 和 Chimurenga 等雜誌，也有像 Cassava Republic 這樣的出版商；而過去塞內加爾和喀麥隆之所以能在非洲的法語文壇扮演要角，也是多虧了 Nouvelles Editions Africaines du Sénégal 、 éditions Clé 等出版社〔的耕耘〕。但在民主剛果，政局不穩卻讓我們付出了代價──我們沒有一套完整的文化政策；即便民間試圖補缺、做了許多〔推動文學的〕努力，卻仍是文風難振。雖然說，設立文學獎、圖書館及出版社確實為我們帶來了一線曙光，但空有這些卻是不夠的。我深信，唯有健全教育體系、提升生活水準，才能讓一個國家的文學好好地茁壯起來。
 
@@ -2364,7 +2364,7 @@ Un écrivain a comme outil principal la langue. Quand je me suis installé dans 
 
 Quand je suis en France, on me définit comme écrivain autrichien. À Vienne on m’identifie comme écrivain de Graz, et en Allemagne comme écrivain autrichien. Au Congo on m’identifie comme écrivain congolais mais vivant en Autriche. Mon identité est polyphonique et mouvante. Mudimbe , philosophe congolais, parlait d’expérience ou de subjectivité africaine. J’ajouterais à cela une subjectivité autrichienne. Graz et Lubumbashi sont mes points de ralliement et d’observation, lieux à partir desquels j’élabore mon discours.
 
-For a writer, language is his or her main tool. When I settled in Mitteleuropa, as we call Central Europe in German, I had not only to learn the language but to establish a literary genealogy. I write in French and German but the latter is taking over. I am used to talking about my  writing in that language.
+For a writer, language is his or her main tool. When I settled in Mitteleuropa, as we call Central Europe in German, I had not only to learn the language but to establish a literary genealogy. I write in French and German but the latter is taking over. I am used to talking about my writing in that language.
 
 In France, I am defined as an Austrian writer. In Vienna, I am identified as a writer from Graz, and in Germany as an Austrian author. In the Congo, as a Congolese writer living in Austria. My identity is polyphonic and on the move. Mudimbe , a Congolese philosopher, used to say talk about African subjectivity or experience. I would add to that the Austrian subjectivity: Graz and Lubumbashi are my points of connection and observation, places from where I build my discourse.
 
@@ -2384,7 +2384,7 @@ In Austria, I consider myself as a Congolese, an African, or as a Black Austrian
 
 Ce qui m’intéresse est le dynamisme interafricain, ainsi que la porosité des frontières héritées de la Colonisation. Mes deux romans sont des réflexions sur la gestion (post)coloniale et urbaine de l‘espace africain. “Tram 83″ met à nu la fragilité des états nés de la colonisation—c‘est-à-par par hasard— où le discours sécessionniste se décline comme premier et dernier recours contre un nationalisme doublé d‘autoritarisme. “La Danse du Vilain” poursuit la même réflexion en mettant en lumière le devenir de la ville blanche, occupée aujourd‘hui par les enfants de la rue et autres marginaux.
 
-What interests me are inter-African dynamics, and the porosity of borders inherited from the colonial period. My two novels reflect on the colonial and postcolonial urban management of the African space.  “Tram 83″ discloses the fragility of the states born out of colonisation — born by chance — where secessionist discourses develop as a form of resistance against nationalism and authoritarianism. “La Danse du Vilain” extends the same theme by showcasing the future of the city of white people, currently occupied by street kids and other marginal people.
+What interests me are inter-African dynamics, and the porosity of borders inherited from the colonial period. My two novels reflect on the colonial and postcolonial urban management of the African space. “Tram 83″ discloses the fragility of the states born out of colonisation — born by chance — where secessionist discourses develop as a form of resistance against nationalism and authoritarianism. “La Danse du Vilain” extends the same theme by showcasing the future of the city of white people, currently occupied by street kids and other marginal people.
 
 最讓我感到興趣的，是非洲人和非洲人之間的關係，還有那承襲自殖民時期、徒具形式的〔物理〕疆界。我在兩部小說中，都針對非洲場域中殖民時期與後殖民時期的都市管理進行了探討： 《83 路電車》讓大家看到了，在殖民勢力之下所誕生的國家── 一個缺乏脈絡的國家──能有多麼脆弱；而分離主義者反民族主義、反威權主義的論述，正是由此茁壯起來。而《惡棍之舞》，則是在這個主題上做了進一步延伸，帶著大家來到了白人的城市，看看如今滿是街頭遊童、邊緣人士的地方，將來又會是何光景。
 
@@ -2770,7 +2770,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內格羅河漂流至此的垃圾（照片來源：Paulo Desana/Agência Pública）
 
-住在內格羅河支流 沃佩斯河 下游、 上內格羅原住民領地 Açaí-Paraná 聚落的  Piratapuya 族人 Rosivaldo Miranda 則注意到了另一個重要的變化──就連住在鳳梨花裡的蠕蟲，也在慢慢地減少。
+住在內格羅河支流 沃佩斯河 下游、 上內格羅原住民領地 Açaí-Paraná 聚落的 Piratapuya 族人 Rosivaldo Miranda 則注意到了另一個重要的變化──就連住在鳳梨花裡的蠕蟲，也在慢慢地減少。
 
 這種蟲通常長在河邊，但當河水水位即將上漲的時候，它們就會躲進高掛樹上的鳳梨花裡。無法預測什麼時候會下雨、也不知道什麼時候洪水會來，似乎也打亂了蠕蟲的生態；而這些變化，也只有生活在森林裡的人才能夠察覺得到。
 
@@ -2884,7 +2884,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 至於研究成果如何呢？我認為，最寶貴的收穫，還是看到民眾的態度因為參與了這個計畫而有所改變。比方說，15 歲的 Ola 便分享道：
 
-I think that for me a turning point was finding artificial, acrylic… nail in the sand. A plastic nail, can you imagine that ?!–  It's hard to find a more useless invention, something we don't really need, something we use because we find our own nails… too natural or something. And then we go to the beach, such a plastic, artificial nail will fall into the sand, and then some seagull or tern will mistake it for food and die because of it. It made me think a lot.
+I think that for me a turning point was finding artificial, acrylic… nail in the sand. A plastic nail, can you imagine that ?!– It's hard to find a more useless invention, something we don't really need, something we use because we find our own nails… too natural or something. And then we go to the beach, such a plastic, artificial nail will fall into the sand, and then some seagull or tern will mistake it for food and die because of it. It made me think a lot.
 
 我覺得，對我來說，真正改變了我的，是我在沙子裡找到一片壓克力做的⋯⋯假指甲的時候。塑膠指甲欸！誰想得到？！真的很難找到比這更廢的發明了，我們沒有這個也不會怎樣，還是說我們想要用這個，只是因為覺得自己的指甲⋯⋯太天然了還是怎樣。然後我們去海邊玩，這片塑膠做的假指甲就掉進沙子裡；可能會有海鷗或燕鷗以為它是可以吃的東西，然後因為這樣就死掉了。這真的讓我想了很多。
 
@@ -3416,7 +3416,7 @@ MSD 裝置讓民眾展露歡顏（照片：NB 農村技術研究所／經許可�
 
 這個 MSD 裝置，是全世界第一個混合型太陽能照明裝置，它不但能妥善利用直接日光〔來照亮陽光到不了的內室〕，更可〔透過太陽能板〕將太陽能轉化為電能供人使用。根據〔NB 農村技術研究所〕Chaudhuri 的說法，每一個裝置，都可以將每月溫室氣體的排放量降低 27 公斤有餘。
 
-而NB 農村技術研究所也提供了相關訓練，教導民眾該如何進行裝置的保養與維護。負責培訓的 Tanmay Singha Mahapatra 說，在當地非盈利組織的協助之下，他們已經把  MSD 裝置的安裝以及簡易故障排除的方法，都教給了村裡的年輕人。
+而NB 農村技術研究所也提供了相關訓練，教導民眾該如何進行裝置的保養與維護。負責培訓的 Tanmay Singha Mahapatra 說，在當地非盈利組織的協助之下，他們已經把 MSD 裝置的安裝以及簡易故障排除的方法，都教給了村裡的年輕人。
 
 Mahapatra 進一步說道：「相較之下，MSD 裝置其實不太需要保養。只要不時把壓克力半球和太陽能板清潔一下，這樣就可以了。」雖然裡頭的電池大概每 18 個月就需要更換，這兩片太陽能板的使用壽命卻可以達到 25 年之久。
 
@@ -3700,11 +3700,11 @@ Stop the bombs, bring back our dreams, Our sunflowers, that are scared of the da
 
 Slike stradanja vratile su mi i potisnuta sjećanja na ono što smo mi sa područja ex Yu preživljavali devedesetih godina kada je i moje spokojno i bajkovito djetinjstvo bilo prekinuto užasima rata.
 
-Sa druge strane –   u samom korijenu nastanka medija u kojima radim je anti-ratni aktivizam – od Monitora, preko novine, televizije, portala Vijesti i Centra za istraživačko novinarstvo – osnivači su uvijek dizali glas protiv nepravde i agresije moćnih. Sve to je uticalo da pjesmu napišem, skoro pa u jednom dahu, dok sam sa koleginicama i kolegama pripremala akciju pomoći djeci Ukrajine…
+Sa druge strane – u samom korijenu nastanka medija u kojima radim je anti-ratni aktivizam – od Monitora, preko novine, televizije, portala Vijesti i Centra za istraživačko novinarstvo – osnivači su uvijek dizali glas protiv nepravde i agresije moćnih. Sve to je uticalo da pjesmu napišem, skoro pa u jednom dahu, dok sam sa koleginicama i kolegama pripremala akciju pomoći djeci Ukrajine…
 
 Images of suffering brought back to me the suppressed memories of what all of us residents of the area of former Yugoslavia suffered during the 1990s when my own quiet and fairytale childhood ended due to horrors of war .
 
-On the other hand, the media I work at have antiwar activism at their root, from the  weekly Monitor, as well as the newspaper, TV and internet portal Vijesti and the Center for Investigative Journalism. Their founders have always raised their voices against injustice and the aggression of the mighty. This all influenced me to write the song almost in one breath, at the time when I was preparing a humanitarian action to help the children of Ukraine with my colleagues…
+On the other hand, the media I work at have antiwar activism at their root, from the weekly Monitor, as well as the newspaper, TV and internet portal Vijesti and the Center for Investigative Journalism. Their founders have always raised their voices against injustice and the aggression of the mighty. This all influenced me to write the song almost in one breath, at the time when I was preparing a humanitarian action to help the children of Ukraine with my colleagues…
 
 他們所經受的一切，讓我不禁回想起那些埋藏在記憶深處、前南斯拉夫時期人們苦難的過往──我那平靜無波、童話般的童年，就這樣在 1990 年代、 戰爭所帶來的恐怖 之中劃下句點。
 
@@ -4142,7 +4142,7 @@ You don’t just go and invest like that: it matters who brings you and how embe
 
 Η εταιρική σχέση υπήρχε, και θα υπήρχε ανεξαρτήτως από το BRI ή όχι. Το BRI έρχεται να δώσει μία συνολική πλατφόρμα, ένα όραμα σε όλες αυτές τις επιχειρηματικές δραστηριότητες των κινεζικών εταιριών, κρατικών και μη. Επίσης, τους προσφέρει κάποια χρηματοδοτικά εργαλεία.
 
-The partnership existed, and would exist whether or not the BRI existed at all. The BRI provides a holistic platform, a vision for all the business activities of both state and non-state Chinese companies. And it also provides them with some basic financing tools.
+The partnership existed, and would exist whether or not the BRI existed at all. The BRI provides a holistic platform, a vision for all the business activities of both state and non-state Chinese companies. And it also provides them with some basic financing tools.
 
 無論「一帶一路」計劃是否存在，夥伴關係早已存在。「一帶一路」只是提供了一個整體的平台，是中國國有和非國有企業對其商業活動的願景。 也為他們造就了一些融資渠道。
 
@@ -4164,7 +4164,7 @@ The Greek shipowners’ support of Chinese manufacturers has contributed signifi
 
 比雷埃夫斯 碼頭工會 總書記Yiorgos Gogos向Global Voices表示，早在「一帶一路」計劃開始之前，有一個人在把中國帶進希臘方面發揮了關鍵作用：
 
-Πιστεύουμε ότι ήταν ο Κωνσταντακόπουλος, της Costa Mare, ο οποίος έφερε σε επαφή τον Καραμανλή και τον επικεφαλής της COSCO στα πλαίσια της επίσκεψης του πρώτου στην Κίνα το 2006 . Οι Έλληνες εφοπλιστές έφεραν την COSCO  στον Πειραιά, και μέσα από συμφωνίες με διαδοχικές ελληνικές κυβερνήσεις πήραν τα τρία πράγματα που οι εφοπλιστές χρειάζονται περισσότερο: φορτία, παραγγελίες σε κινέζικα ναυπηγεία, και χρηματοδότηση από κινέζικες τράπεζες. Η Ελλάδα είναι το Ελ Ντοράντο της ελληνικής ναυτηλίας.
+Πιστεύουμε ότι ήταν ο Κωνσταντακόπουλος, της Costa Mare, ο οποίος έφερε σε επαφή τον Καραμανλή και τον επικεφαλής της COSCO στα πλαίσια της επίσκεψης του πρώτου στην Κίνα το 2006 . Οι Έλληνες εφοπλιστές έφεραν την COSCO στον Πειραιά, και μέσα από συμφωνίες με διαδοχικές ελληνικές κυβερνήσεις πήραν τα τρία πράγματα που οι εφοπλιστές χρειάζονται περισσότερο: φορτία, παραγγελίες σε κινέζικα ναυπηγεία, και χρηματοδότηση από κινέζικες τράπεζες. Η Ελλάδα είναι το Ελ Ντοράντο της ελληνικής ναυτηλίας.
 
 We believe that it was Constantacopoulos, of the Costa Mare shipping group, who brought together [Greek prime minister] Karamanlis and the head of COSCO, during the former’s visit to China in 2006 . Greek shipowners brought COSCO to Piraeus, and through deals with consecutive Greek governments got the three things that shipowners need most: cargo, orders in Chinese shipyards, and finance from Chinese banks. China is the El Dorado of Greek Shipping.
 
@@ -5052,7 +5052,7 @@ For instance, the [state-owned–ed.] newspaper of Alyaksandr Lukashenka's admin
 
 無國界記者 柏林辦事處的負責人 Christian Mihr 將這項判決 稱之為 「駭人聽聞」；他告訴德國之聲，此一判決預示了（對於新聞自由的）「壓制正在愈演愈烈」：
 
-В прошедшие недели и месяцы с начала протестов после президентских выборов в августе мы наблюдали многочисленные аресты журналистов, однако во всех случаях речь шла о кратковременном заключении под стражу, например, на 14 дней. Сегодня же, впервые с момента августовских выборов, речь идет о приговоре, срок которого исчисляется годами.
+В прошедшие недели и месяцы с начала протестов после президентских выборов в августе мы наблюдали многочисленные аресты журналистов, однако во всех случаях речь шла о кратковременном заключении под стражу, например, на 14 дней. Сегодня же, впервые с момента августовских выборов, речь идет о приговоре, срок которого исчисляется годами.
 
 During the weeks and months since the start of the protests after the August presidential elections we saw multiple journalists arrested, but in all cases these were short-term detentions of up to 14 days, for instance. But today for the first time since August, we're talking about a sentence whose length is measured in years.
 
@@ -5460,7 +5460,7 @@ In the image: “The world says it already misses you. Come back!”.
 
 隨著反對陣營以及許多民眾質疑日前出爐的白俄羅斯總統大選結果所引發的抗議行動，許多白俄羅斯藝術家紛紛發聲譴責國家暴力，表達與示威者團結一心的支持。現居美國、以白俄羅斯語以及英語創作的知名白俄羅斯詩人Valzhyna Mort向全球之聲表達了她的反應、她的感想，以及她要用以喚醒大眾認知的行動。
 
-Valzhyna Mort著有Factory of Tears(暫譯：眼淚工廠)和Collected Body(暫譯：收集而成的身體)兩本詩集。她曾獲得蘭南基金會獎金(Lannan foundation fellowship)、 艾美克蘭皮特獎金(Amy Clampitt fellowship foundation fellowship)以及《詩歌》雜誌(Poetry magazine)的貝絲霍金絲獎(Bess Hokins prize)。她也在康乃爾大學任教。她的第二本白俄羅斯語著作Эпідэмія Ружаў (The Rose Epidemic，暫譯：玫瑰瘟疫)於2017年問世。她的下一本著作Music for the Dead and Resurrected(暫譯：獻給死者與復活者的音樂)將於2020年出版。
+Valzhyna Mort著有Factory of Tears(暫譯：眼淚工廠)和Collected Body(暫譯：收集而成的身體)兩本詩集。她曾獲得蘭南基金會獎金(Lannan foundation fellowship)、 艾美克蘭皮特獎金(Amy Clampitt fellowship foundation fellowship)以及《詩歌》雜誌(Poetry magazine)的貝絲霍金絲獎(Bess Hokins prize)。她也在康乃爾大學任教。她的第二本白俄羅斯語著作Эпідэмія Ружаў (The Rose Epidemic，暫譯：玫瑰瘟疫)於2017年問世。她的下一本著作Music for the Dead and Resurrected(暫譯：獻給死者與復活者的音樂)將於2020年出版。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2F117430524_10220335074301426_2026704710088837776_o-600x600.jpg&q=50)
 
@@ -5550,7 +5550,7 @@ VM： 我的新詩集Music for the Dead and Resurrected是一本極度具有白�
 
 Bazlova是自2008年就移居捷克共和國的白俄羅斯人，她向全球之聲指出她創作的動機：
 
-V České republice žiji již 12 let. Přestěhovala jsem se za studiem v roce 2008. Studovala jsem ilustraci na ZČU v Plzni a pak scénografii na KALD DAMU v Praze. Je to jednoduché – reaguji na to, co se děje v Bělorusku. Vycházím přímo z toho, co vidím ve správach a síti telegram. Běloruský ornament je v nějakém smyslu zakódovaná historie národa. Navíc červená barva na bílém lnu je symbolem života. Jak možná víte, původní vlajka Běloruské Lidové republiky vzniklé v r. 1918 měla červený pruh na bílém pozadí. Lukašenko z nějakého důvodu se nevrátil ke kořenům a rozhodl se pro novou variantu – současnou oficiální červeno-zelenou vlajku, která však taky má na sobě tradiční běloruský ornament.
+V České republice žiji již 12 let. Přestěhovala jsem se za studiem v roce 2008. Studovala jsem ilustraci na ZČU v Plzni a pak scénografii na KALD DAMU v Praze. Je to jednoduché – reaguji na to, co se děje v Bělorusku. Vycházím přímo z toho, co vidím ve správach a síti telegram. Běloruský ornament je v nějakém smyslu zakódovaná historie národa. Navíc červená barva na bílém lnu je symbolem života. Jak možná víte, původní vlajka Běloruské Lidové republiky vzniklé v r. 1918 měla červený pruh na bílém pozadí. Lukašenko z nějakého důvodu se nevrátil ke kořenům a rozhodl se pro novou variantu – současnou oficiální červeno-zelenou vlajku, která však taky má na sobě tradiční běloruský ornament.
 
 我已經在捷克住了12年，我在2008年搬到這裡讀書，曾在比爾森Plzeň學習插畫，並在布拉格學習透視畫法。一切都很簡單：我在對當前白俄羅斯所發生的事進行回應。我從我新聞以及Telegram頻道上所看到的消息中尋找靈感。白俄羅斯裝飾對我們國家歷史來說在某種方式上是一個密碼。傳統上，繡線上的紅色是一種生命的象徵。你們可能知道，1918年白俄羅斯民主共和國的原始旗幟上就是在白色背景上有條紅條紋。基於某些原因魯卡申柯並沒有採用原始的旗幟，決定採用新的版本：同樣吸收了傳統裝飾風格的紅綠旗。
 
@@ -5806,7 +5806,7 @@ Izoizolyatsiya臉書社團發起名畫再創作的挑戰，變成一股舉國狂
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2FIzolyatsiya_Kahlo-800x450.png&q=75)
 
-芙烈達·卡蘿的自畫像 (1940), 由RuNet的使用者瑪麗亞.莫羅佐娃重新創作 (2020年4月25日)， 取自臉書社團 Izoizolyacia的截圖。
+芙烈達·卡蘿的自畫像 (1940), 由RuNet的使用者瑪麗亞.莫羅佐娃重新創作 (2020年4月25日)， 取自臉書社團 Izoizolyacia的截圖。
 
 看更多全球之聲針對 新冠肺炎對全球所帶來影響 的專題報導。
 
@@ -5994,7 +5994,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 2019年12月，ECOWAS法院認定獅子山共和國因禁止懷孕女學生上學， 違反了懷孕女孩的受教權 。
 
-非政府組織 Equality Now 評論 了法院的裁決：
+非政府組織 Equality Now 評論 了法院的裁決：
 
 在法院這次簡潔但強大的裁決中認定，政府不止實施了一項歧視性的政策，阻止懷孕女孩上學，同時也未成功根據內戰後所實施的降低青少年懷孕全國策略(National Strategy for the Reduction of Teen Pregnancies)來採取措施降低青少年懷孕的情況。
 
@@ -6086,7 +6086,7 @@ A post shared by Las brujas del mar (@brujasdelmarver)
 
 以 Animal MX digital media 的 Sorora collective 的話來說，這起示威的目的是：
 
-hacer visible la violencia estructural que vivimos las niñas y mujeres en el país. Para enfatizar el impacto de nuestra ‘ausencia’ en un sistema patriarcal-capitalista que cosifica y comercializa nuestros cuerpos y que se sostiene por el trabajo de cuidados no pagados y la precarización laboral de las mujeres.
+hacer visible la violencia estructural que vivimos las niñas y mujeres en el país. Para enfatizar el impacto de nuestra ‘ausencia’ en un sistema patriarcal-capitalista que cosifica y comercializa nuestros cuerpos y que se sostiene por el trabajo de cuidados no pagados y la precarización laboral de las mujeres.
 
 要讓這個國家中女孩及女性所經驗到的結構性暴力讓人看見；要強調出我們「缺席」會對這個父權-資本主義系統所帶來的影響，這個系統一直將我們的身體物化、商品化，同時也被女性的無償照護工作以及就業不穩定所支撐著。
 
@@ -6220,7 +6220,7 @@ ADN-Balkans的創始成員包含兩個全球之聲的內容夥伴，分別是來
 
 阿根廷人進入 居家強制隔離 已有十多天，以此作為防範新冠肺炎的方法。這段期間阿根廷女性集結力量，抗議隔離期間， 性暴力案件發生件數增加 。上個月三十日，當天晚上六點鐘，阿國全國多座城市被一場名為 ruidazo【1】 的抗議聲浪所包圍。女性利用哨子、鍋碗瓢盆以及其他用來做家事的工具製造出噪音，來到自家窗口前、門廊及陽台上，表達關注。
 
-根據布宜諾斯艾利斯省女性、性別政策及性別多元部部長 艾斯特拉.狄亞茲(Estela Díaz) ，當首都布宜諾斯艾利斯進入封城首日，針對性暴力所設置的求助電話，撥打人數即增加六成。 非政府組織聚會之家( La Casa del Encuentro) 則表示，阿根廷從三月二十日到四月二日這段期間，至少發生了 十二起女性謀殺案 。三月二十五日，在布宜諾斯艾利斯南部城鎮拉奴斯，一名女性受害者和她七歲大的女兒的 遺體被發現 ，引發社會群情憤怒。
+根據布宜諾斯艾利斯省女性、性別政策及性別多元部部長 艾斯特拉.狄亞茲(Estela Díaz) ，當首都布宜諾斯艾利斯進入封城首日，針對性暴力所設置的求助電話，撥打人數即增加六成。 非政府組織聚會之家( La Casa del Encuentro) 則表示，阿根廷從三月二十日到四月二日這段期間，至少發生了 十二起女性謀殺案 。三月二十五日，在布宜諾斯艾利斯南部城鎮拉奴斯，一名女性受害者和她七歲大的女兒的 遺體被發現 ，引發社會群情憤怒。
 
 在 FiloNews新聞網站所刊登的這篇文章裡 ，對於所有在隔離期間前十天發生的女性謀殺案，有更詳細的描述。
 
@@ -6378,7 +6378,7 @@ The gov will lose their credibility when they start attacking media& journalists
 
 4月10日，馬來西亞新聞局（Jabatan Penerangan Malaysia）發佈了一張 資訊圖表 ，告知大眾哪些訊息是假新聞。下列幾種內容會被認定為假新聞（ 由獨立新聞中心〈Centre for Independent Journalism，簡稱CIJ〉翻譯）：
 
-[content that] brings down the dignity and image of an individual, the reputation of an organisation and the country; instills hate towards the ruling government and leaders; relates to the infrastructure of critical information about the country; involves teachings of extremist beliefs; touches on the sensitivity of religion and race; and contains elements of pornography, gambling and lies.
+[content that] brings down the dignity and image of an individual, the reputation of an organisation and the country; instills hate towards the ruling government and leaders; relates to the infrastructure of critical information about the country; involves teachings of extremist beliefs; touches on the sensitivity of religion and race; and contains elements of pornography, gambling and lies.
 
 抹黑個人的尊嚴、形象、組織和國家名譽；煽動對政府和領導者的不滿；和國家重要資訊相關的基礎設施；教唆極端信仰；觸及關於地區和宗教的敏感問題；包含色情、賭博和詐騙等元素。
 
@@ -6460,7 +6460,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 這正是為什麼許多女性主義者 感到 ，俄國根本不以嚴肅的眼光看待家庭暴力。現在，身處弱勢的女性還可能因為違反居家隔離措施，賠上一大筆錢。
 
-在俄羅斯，令人震驚的家暴案件通常會成為新聞頭條，我們可以，而且應當記得 哈帢圖良(Хачатурян )姊妹的案子 ，她們刺殺多年來使兩人飽受性侵害及肢體暴力的父親。2017年12月， 瑪格麗特.格拉切娃 的丈夫剁斷她的雙手；二十四歲的學生 安娜史塔西亞.耶許琴科 ，則慘遭她六十三歲的教授同時也是伴侶的奧列格.索柯洛夫剁下頭部。
+在俄羅斯，令人震驚的家暴案件通常會成為新聞頭條，我們可以，而且應當記得 哈帢圖良(Хачатурян )姊妹的案子 ，她們刺殺多年來使兩人飽受性侵害及肢體暴力的父親。2017年12月， 瑪格麗特.格拉切娃 的丈夫剁斷她的雙手；二十四歲的學生 安娜史塔西亞.耶許琴科 ，則慘遭她六十三歲的教授同時也是伴侶的奧列格.索柯洛夫剁下頭部。
 
 這幾起案件自然吸引大眾的關注。但除了這些案例，比較不那麼驚悚的犯行則天天上演，卻很少被討論，因此在俄國家暴案件的確切數字是個未知數。
 
@@ -6582,9 +6582,9 @@ Filip Noubel：你是一名尼泊爾裔印度籍作家，成長於錫金，以�
 
 圖為Parajuly小說《我所逃離的土地》(暫譯，Land Where I Flee)的法語版本書封。圖片經授權使用。
 
-Prajwal Parajuly (PP)： 我是個有尼泊爾血統的印度人，雙親來自不同的國家。另外，我成長在錫金這個1975年才被印度併吞的前喜馬拉雅山小國。我想，要是有人聽見印度國歌《人民的意志》(Jana Gana Mana)時會起雞皮疙瘩，但身處尼泊爾首都加德滿都時比在任何印度大城都還自在，這樣也是能夠被人接受的。對一個國家宣誓效忠，但也與另一個國家有許多共同性，這樣也是可能的。
+Prajwal Parajuly (PP)： 我是個有尼泊爾血統的印度人，雙親來自不同的國家。另外，我成長在錫金這個1975年才被印度併吞的前喜馬拉雅山小國。我想，要是有人聽見印度國歌《人民的意志》(Jana Gana Mana)時會起雞皮疙瘩，但身處尼泊爾首都加德滿都時比在任何印度大城都還自在，這樣也是能夠被人接受的。對一個國家宣誓效忠，但也與另一個國家有許多共同性，這樣也是可能的。
 
-我認為我的第一語言是英語以及尼泊爾語。我會以英語思考及做夢，但我在祈禱時經常使用的是尼泊爾語。尼泊爾語是一種美麗的語言：我可以無止盡地說出尼泊爾語中豐富的悅耳擬聲詞。我們以galala的聲音大笑。我們用 pyachcha的聲響吐痰。我們坐下時是thyaachakka。我曾經不只一次把我的小說《我所逃離的土地》(暫譯， Land Where I Flee )稱為「一封寫給尼泊爾語的情書」。
+我認為我的第一語言是英語以及尼泊爾語。我會以英語思考及做夢，但我在祈禱時經常使用的是尼泊爾語。尼泊爾語是一種美麗的語言：我可以無止盡地說出尼泊爾語中豐富的悅耳擬聲詞。我們以galala的聲音大笑。我們用 pyachcha的聲響吐痰。我們坐下時是thyaachakka。我曾經不只一次把我的小說《我所逃離的土地》(暫譯， Land Where I Flee )稱為「一封寫給尼泊爾語的情書」。
 
 能夠做為印度文學的代表出席巴黎書展是很大的殊榮。我喜歡這個展覽中有一個主題國的概念。這能夠將聚光燈帶到人們一般不會拿起來閱讀的書上，這也彰顯了翻譯的重要性。翻譯能夠讓世界保持理智。
 

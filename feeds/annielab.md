@@ -362,7 +362,7 @@ The unrest also became the subject of political debate. According to the Associa
 
 French officials in President Emmanuel Macron’s government rejected those interpretations, arguing that the unrest should be understood in the context of domestic political and socio-economic issues.
 
-Reported reasons for the protests include high living costs, economic pressures, and poor school conditions, while officials have pointed to “ opportunistic delinquents ” and radical activists , according to ABC News 4 , The Guardian, and the BBC.
+Reported reasons for the protests include high living costs, economic pressures, and poor school conditions, while officials have pointed to “ opportunistic delinquents ” and radical activists , according to ABC News 4 , The Guardian, and the BBC.
 
 Full Fact examined several viral claims about the protests involving AI-generated images and videos, edited photographs, or footage from unrelated events. The fact-checking organization found that some material shared as evidence of the unrest was fabricated or presented without proper context.
 
@@ -500,7 +500,7 @@ As of this writing, the post has drawn close to 300,000 views, 13,000 likes, 3,4
 
 However, this post is misleading.
 
-Although the visa decision data published by the Irish Embassy in New Delhi supports the 31,247 figure and the 85.6% approval rate, visa grants are not the same as the number of Indian nationals who moved to Ireland.
+Although the visa decision data published by the Irish Embassy in New Delhi supports the 31,247 figure and the 85.6% approval rate, visa grants are not the same as the number of Indian nationals who moved to Ireland.
 
 The figures include both short-term and long-term visas. A visa grant also does not show that a person entered Ireland, stayed there, or settled permanently.
 
@@ -2458,7 +2458,7 @@ Currently, no vaccines against hantaviruses have been recognized by the WHO .
 
 These efforts reflect long‑standing, incremental research programs spanning multiple countries, institutions, and viral strains. There is no evidence that they were initiated in response to any single recent outbreak or developed with foreknowledge of specific events; rather, they are part of broader, ongoing efforts to prepare for a range of known hantaviruses.
 
-Nicolas Hulscher holds a Master of Public Health (MPH) degree from the University of Michigan, according to his biography ,  and refers to himself as an epidemiologist. He has been publicly discussing vaccine safety, particularly issues related to COVID‑19 vaccines.
+Nicolas Hulscher holds a Master of Public Health (MPH) degree from the University of Michigan, according to his biography , and refers to himself as an epidemiologist. He has been publicly discussing vaccine safety, particularly issues related to COVID‑19 vaccines.
 
 Several independent fact‑checking and media organizations investigated the vaccine-related claims attributed to Hulscher. For example, in January 2025, Science Feedback reviewed his statements suggesting COVID‑19 vaccines have “negative efficacy” and found these claims were unsupported and based on a misinterpretation of data.
 
@@ -4280,7 +4280,7 @@ Some AI chatbots also reiterated the cancellation claims.
 
 For example, a Baidu AI search summary in Chinese cited a Weibo post from Oct. 18, stating, “Following the terrorist attacks in Berlin and Magdeburg, Germany, in October 2025, regulators raised security requirements for large events, leading many organizers to cancel events due to excessive costs.”
 
-[ Correction on Nov. 21, 2025] The publishing date of the Weibo post, the screenshot and translation of the Baidu AI summary have been revised.
+[ Correction on Nov. 21, 2025] The publishing date of the Weibo post, the screenshot and translation of the Baidu AI summary have been revised.
 
 Similarly, Grok , an AI chatbot developed by xAI, provided information consistent with the Duna Press article.
 
@@ -4688,7 +4688,7 @@ It also reported that security personnel guided the setup of more than 100 tents
 
 虽然原始抖音影片已被删除，但该截图在 X（又称推特；备份链接 1 、 2 ）与 Threads 等社交平台引发热议，其中一个中文 X 帖子迅速获得超 3,100 次点赞与 300 次转发。
 
-台湾媒体 Newtalk 新闻网 在报道中国 “ 一带一路 ” 议题时也引用该截图，暗指连接中欧的铁路遭破坏。
+台湾媒体 Newtalk 新闻网 在报道中国 “ 一带一路 ” 议题时也引用该截图，暗指连接中欧的铁路遭破坏。
 
 然而此说法与事实不符。Annie Lab 查证发现，该影片实为 2023 年瑞士伯尔尼市（Bern）的电车轨道翻修工程记录。广传截图既与中欧班列无关，也与 2025 年 9 月波兰拆除铁路毫无关联。
 
@@ -4698,7 +4698,7 @@ It also reported that security personnel guided the setup of more than 100 tents
 
 通过图片反搜，首先找到 Instagram 用户 @big_machinery 于 2024 年 4 月 22 日发布的 短片 （ 备份链接 ），其中文字部分指出轨道拆除工程由瑞士建筑公司 Eberhard 承办，摄于 2023 年瑞士中部城市伯尔尼。
 
-其后我们在该用户 2023 年 3 月 27 日的一个题为 “ Gleisabbruch ” 的限时动态合集中发现相同影片。该限时动态合集标题为德文，意为 “轨道拆除”。
+其后我们在该用户 2023 年 3 月 27 日的一个题为 “ Gleisabbruch ” 的限时动态合集中发现相同影片。该限时动态合集标题为德文，意为 “轨道拆除”。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_3.png&q=75)
 
@@ -5550,7 +5550,7 @@ In most cases, signing is followed by ratification or its equivalent in each cou
 
 Some international news media also used the word “ sign ” in the headlines, even though the agreement document specifically says that the treaty will be “open for signature” at a later stage.
 
-In fact, several conditions must be met before the agreement takes any binding legal effect:
+In fact, several conditions must be met before the agreement takes any binding legal effect:
 
 The adopted text and related documents explicitly refute the misleading narrative that the agreement will cause member nations to lose sovereignty.
 

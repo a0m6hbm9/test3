@@ -1,4 +1,4 @@
-## &#039;Man City officials misled inquiry into club finances&#039;
+## 'Man City officials misled inquiry into club finances'
 
 'Man City officials misled inquiry into club finances'
 
@@ -12,7 +12,7 @@ Manchester City board member Simon Pearce and chief executive Ferran Soriano mis
 
 Edited by Cecil Wong
 
-> 原文出處：[&#039;Man City officials misled inquiry into club finances&#039;](https://news.rthk.hk/rthk/en/component/k2/1880542-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：['Man City officials misled inquiry into club finances'](https://news.rthk.hk/rthk/en/component/k2/1880542-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -36,7 +36,7 @@ Edited by Cecil Wong
 ---
 ## Arsenal earn draw as Sunderland down Newcastle
 
-Gabriel Magalhaes rode to Arsenal&#039;s rescue to salvage a 1-1 draw against Tottenham in the Premier League on Sunday...
+Gabriel Magalhaes rode to Arsenal's rescue to salvage a 1-1 draw against Tottenham in the Premier League on Sunday...
 
 Arsenal earn draw as Sunderland down Newcastle
 
@@ -92,7 +92,7 @@ Edited by Cecil Wong
 ---
 ## Pakistan accuses India of orchestrating mine attack
 
-Pakistan accused India&rsquo;s spy agency on Sunday of orchestrating an attack on the Reko Diq copper and gold project i...
+Pakistan accused India’s spy agency on Sunday of orchestrating an attack on the Reko Diq copper and gold project i...
 
 Pakistan accuses India of orchestrating mine attack
 
@@ -112,7 +112,7 @@ Edited by Cecil Wong
 
 
 ---
-## &#039;F16 brought down by another US aircraft&#039;
+## 'F16 brought down by another US aircraft'
 
 'F16 brought down by another US aircraft'
 
@@ -126,7 +126,7 @@ A preliminary assessment indicates that "incorrect targeting" by another America
 
 Edited by Cecil Wong
 
-> 原文出處：[&#039;F16 brought down by another US aircraft&#039;](https://news.rthk.hk/rthk/en/component/k2/1880535-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：['F16 brought down by another US aircraft'](https://news.rthk.hk/rthk/en/component/k2/1880535-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -148,7 +148,7 @@ Edited by Cecil Wong
 
 
 ---
-## Israel&#039;s Eisenkot announces new government
+## Israel's Eisenkot announces new government
 
 Israel's Eisenkot announces new government
 
@@ -162,11 +162,11 @@ Gadi Eisenkot, the ex-military chief seeking to oust Israeli Prime Minister Benj
 
 Edited by Cecil Wong
 
-> 原文出處：[Israel&#039;s Eisenkot announces new government](https://news.rthk.hk/rthk/en/component/k2/1880532-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Israel's Eisenkot announces new government](https://news.rthk.hk/rthk/en/component/k2/1880532-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
-## US Senate Democratic leader Schumer to retire in &#039;28
+## US Senate Democratic leader Schumer to retire in '28
 
 US Senate Democratic leader Schumer to retire in '28
 
@@ -178,7 +178,7 @@ Chuck Schumer oversaw midterm election wins that delivered Democrats a 56-44 sea
 
 US Senate Democratic leader Chuck Schumer will not seek reelection in 2028, he told the New York Times in an interview published on Sunday. “It’s time to pass the torch,” Schumer said. Schumer has faced questions about whether he could win another term in New York, with some Democrats demanding a change at the top. Still, despite a push from some progressives to oust him from leadership, the US Senate Democrats chose him on Tuesday to be their majority leader beginning in January, as he fought off a challenge from the more progressive Democratic Senator Chris Van Hollen of Maryland. “I wanted to do it on my own terms,” he said in the interview. “I wanted to show that my colleagues supported me, period – and they did, overwhelmingly.” Schumer, a 76-year-old New York Democrat, oversaw midterm election wins that delivered Democrats a 56-44 seat majority in the Senate, but also raised party calls for a leadership change. While supporters pointed to Schumer's fundraising prowess, legislative experience and winning election strategy, backers of Van Hollen said they expected him to be more aggressive on legislation and to push progressive policies on healthcare costs and wages. After the US Senate Democrats' midterm election win, progressives responded to Schumer with a collective "thank you, next," arguing that he should now make way for a successor. Critics said Schumer's decades in Washington, his age, and his close ties to the party establishment make him ill-suited to lead a Senate Democratic caucus increasingly shaped by younger, anti-establishment lawmakers. "We write first to thank you," leaders of the Working Families Party, which backs like-minded Democratic candidates in elections, said in a November 13 letter to Schumer that called for a generational leadership change. In his interview with the New York Times, Schumer pointed to two numbers, the 38 votes he received to return as majority leader and the 56-seat majority Senate Democrats will hold next year, as providing an opportune moment to step aside from a position of strength. Schumer said he intended to use his remaining months to push his party’s economic initiatives. “America really needs lots of change,” he said. “And when I push it, I don’t want anyone to think I’m doing it for my reelection, whether as leader here or in New York.”
 
-> 原文出處：[US Senate Democratic leader Schumer to retire in &#039;28](https://news.rthk.hk/rthk/en/component/k2/1880512-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[US Senate Democratic leader Schumer to retire in '28](https://news.rthk.hk/rthk/en/component/k2/1880512-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -200,7 +200,7 @@ The SAR government on Sunday strongly condemned a statement made by the United S
 ---
 ## Evening News on TV32 - Dec 6
 
-&lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Sunday, Dec 6, 2026&lt;/b&gt;&lt...
+Top stories for Sunday, Dec 6, 2026 <...
 
 Evening News on TV32 - Dec 6
 
@@ -310,7 +310,7 @@ The head of the Food and Environmental Hygiene Department (FEHD) on Sunday said 
 
 
 ---
-## FS to lead delegation to Xi&#039;an, Chongqing and Chengdu
+## FS to lead delegation to Xi'an, Chongqing and Chengdu
 
 FS to lead delegation to Xi'an, Chongqing and Chengdu
 
@@ -322,7 +322,7 @@ Paul Chan says Shaanxi, Chongqing and Sichuan already have a strong cooperation 
 
 Financial Secretary Paul Chan will lead a delegation to Xi'an, Chongqing and Chengdu for a five-day visit starting on Monday, with the aim of deepening cooperation in innovation and technology and exploring new business opportunities for Hong Kong. Writing in his weekly blog on Sunday, Chan said the trip will include promotion events and roundtable discussions, along with visits to local research institutions and enterprises. He pointed to what each city brings to the table: Xi’an’s strength in research and aerospace, Chongqing’s advanced manufacturing and international logistics corridors, and Chengdu’s solid base in electronic information, new energy and commercial aerospace. Chan noted that Shaanxi, Chongqing and Sichuan already have strong cooperation with Hong Kong. Last year, combined imports and exports between the three places and Hong Kong reached nearly 160 billion yuan, with Sichuan’s trade with Hong Kong alone growing by almost 80 percent year on year. More than 70 enterprises from the three places are listed in Hong Kong, and cooperation mechanisms covering trade and investment, finance, innovation and technology, logistics, law, and education and culture are already in place. He said the visit will seek to deepen cooperation on two fronts. According to the finance chief, Hong Kong will continue to leverage its strengths in internationalisation, capital markets and professional services to help local enterprises expand their international business. At the same time, cooperation will be extended further into research and development, commercialisation of research outcomes, advanced manufacturing and talent development. Chan said the trip is part of the government’s broader push to attract high value-added operations – such as cutting-edge research, pilot production, advanced manufacturing, supply chain management and regional headquarters – to take root in Hong Kong and expand. As these businesses grow locally, he wrote, technology and talent will accumulate, and the city’s industrial network will become more complete.
 
-> 原文出處：[FS to lead delegation to Xi&#039;an, Chongqing and Chengdu](https://news.rthk.hk/rthk/en/component/k2/1880475-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[FS to lead delegation to Xi'an, Chongqing and Chengdu](https://news.rthk.hk/rthk/en/component/k2/1880475-20261206.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -462,7 +462,7 @@ Edited by Robert Kemp
 ---
 ## Man Utd v Coventry match delayed by fan protest
 
-Manchester United&#039;s Premier League match against Coventry on Saturday was delayed after United players and staff we...
+Manchester United's Premier League match against Coventry on Saturday was delayed after United players and staff we...
 
 Man Utd v Coventry match delayed by fan protest
 
@@ -480,7 +480,7 @@ Manchester United's Premier League match against Coventry on Saturday was delaye
 ---
 ## Marchand and Douglass shatter world records in Beijing
 
-French superstar L&eacute;on Marchand and US sensation Kate Douglass both set world records at the short-course world sw...
+French superstar Léon Marchand and US sensation Kate Douglass both set world records at the short-course world sw...
 
 Marchand and Douglass shatter world records in Beijing
 
@@ -498,7 +498,7 @@ French superstar Léon Marchand and US sensation Kate Douglass both set world re
 ---
 ## Evening News on TV32 - Dec 5
 
-&lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Saturday, Dec 5, 2026&lt;/b&gt;&...
+Top stories for Saturday, Dec 5, 2026 &...
 
 Evening News on TV32 - Dec 5
 
@@ -514,7 +514,7 @@ Top stories for Saturday, Dec 5, 2026
 ---
 ## Senior Citizen Card era to end as JoyYou comes of age
 
-Hong Kong&#039;s Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou Ca...
+Hong Kong's Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou Ca...
 
 Senior Citizen Card era to end as JoyYou comes of age
 
@@ -532,7 +532,7 @@ Hong Kong's Senior Citizen Card is to be retired in February 2027 after more tha
 ---
 ## Tianwen-2 collects sample from Earth-circling asteroid
 
-China&#039;s Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 on Saturday, according to the...
+China's Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 on Saturday, according to the...
 
 Tianwen-2 collects sample from Earth-circling asteroid
 
@@ -614,7 +614,7 @@ Secretary for Education Christine Choi said on Saturday the government would con
 ---
 ## Game on for sports dispute resolution pilot
 
-Hong Kong&#039;s pilot scheme for resolving sports disputes is gaining traction in its first year, having already settle...
+Hong Kong's pilot scheme for resolving sports disputes is gaining traction in its first year, having already settle...
 
 Game on for sports dispute resolution pilot
 
@@ -646,7 +646,7 @@ US President Donald Trump said United Nations ambassador Mike Waltz, who left a 
 
 
 ---
-## Completion of bypass &#039;to bring momentum to economy&#039;
+## Completion of bypass 'to bring momentum to economy'
 
 Completion of bypass 'to bring momentum to economy'
 
@@ -656,7 +656,7 @@ The full commissioning of the Central Kowloon Bypass will enable more convenient
 
 Edited by Robert Kemp
 
-> 原文出處：[Completion of bypass &#039;to bring momentum to economy&#039;](https://news.rthk.hk/rthk/en/component/k2/1880400-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Completion of bypass 'to bring momentum to economy'](https://news.rthk.hk/rthk/en/component/k2/1880400-20261205.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -746,7 +746,7 @@ Edited by Robert Kemp
 ---
 ## John Bolton sentenced to six months in jail
 
-John Bolton, who served as Donald Trump&#039;s national security advisor before becoming an outspoken critic of the US p...
+John Bolton, who served as Donald Trump's national security advisor before becoming an outspoken critic of the US p...
 
 John Bolton sentenced to six months in jail
 
@@ -814,7 +814,7 @@ Hong Kong Metropolitan University (HKMU) on Friday confirmed a data breach after
 ---
 ## Evening News on TV32 - Dec 4
 
-&lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Friday, Dec 4, 2026&lt;/b&gt;&lt...
+Top stories for Friday, Dec 4, 2026 <...
 
 Evening News on TV32 - Dec 4
 
@@ -828,9 +828,9 @@ Top stories for Friday, Dec 4, 2026
 
 
 ---
-## Five killed in fire at Russia&#039;s nuclear research hub
+## Five killed in fire at Russia's nuclear research hub
 
-An emergency that triggered a fire at Russia&#039;s main nuclear research centre in Sarov left five people dead, the cou...
+An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the cou...
 
 Five killed in fire at Russia's nuclear research hub
 
@@ -844,11 +844,11 @@ An emergency that triggered a fire at Russia's main nuclear research centre in S
 
 Edited by Edmond Fong
 
-> 原文出處：[Five killed in fire at Russia&#039;s nuclear research hub](https://news.rthk.hk/rthk/en/component/k2/1880340-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Five killed in fire at Russia's nuclear research hub](https://news.rthk.hk/rthk/en/component/k2/1880340-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
-## &#039;More help for middle-income families over childbirth&#039;
+## 'More help for middle-income families over childbirth'
 
 'More help for middle-income families over childbirth'
 
@@ -864,7 +864,7 @@ The government has been urged to offer more support to middle-income families am
 
 Edited by Edmond Fong
 
-> 原文出處：[&#039;More help for middle-income families over childbirth&#039;](https://news.rthk.hk/rthk/en/component/k2/1880344-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：['More help for middle-income families over childbirth'](https://news.rthk.hk/rthk/en/component/k2/1880344-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -904,7 +904,7 @@ Edited by Edmond Fong
 
 
 ---
-## 13 FEHD staff arrested, suspended over leave &#039;fraud&#039;
+## 13 FEHD staff arrested, suspended over leave 'fraud'
 
 13 FEHD staff arrested, suspended over leave 'fraud'
 
@@ -916,7 +916,7 @@ Last updated: 2026-12-04 HKT 21:55
 
 Edited by Edmond Fong
 
-> 原文出處：[13 FEHD staff arrested, suspended over leave &#039;fraud&#039;](https://news.rthk.hk/rthk/en/component/k2/1880335-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[13 FEHD staff arrested, suspended over leave 'fraud'](https://news.rthk.hk/rthk/en/component/k2/1880335-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -974,9 +974,9 @@ Edited by Edmond Fong
 
 
 ---
-## &#039;Kwong family gets what they deserve’
+## 'Kwong family gets what they deserve’
 
-&ldquo;The Kwong family has gotten what they deserved,&rdquo; Abby Choi&#039;s partner, Chris Tam, said after Choi&#039;...
+“The Kwong family has gotten what they deserved,” Abby Choi's partner, Chris Tam, said after Choi'...
 
 'Kwong family gets what they deserve’
 
@@ -986,11 +986,11 @@ Edited by Edmond Fong
 
 Edited by Edmond Fong
 
-> 原文出處：[&#039;Kwong family gets what they deserve’](https://news.rthk.hk/rthk/en/component/k2/1880318-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：['Kwong family gets what they deserve’](https://news.rthk.hk/rthk/en/component/k2/1880318-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
-## Nepal returns flood victims&#039; bodies after DNA matches
+## Nepal returns flood victims' bodies after DNA matches
 
 Nepal returns flood victims' bodies after DNA matches
 
@@ -1002,13 +1002,13 @@ Children use a damaged suspension bridge to cross Trishuli River in Nuwakot dist
 
 Nepal has started handing over the remains of victims killed in an August flood disaster to their families following the first confirmed DNA matches, officials said on Friday. The August 26 flood, caused by the collapse of a mountain glacier on the China-Nepal border which experts say was fuelled by climate change, killed more than 4,000 people and left nearly 2,000 missing. "We have sent 13 body identification reports to relevant districts for handover to their relatives," said Dharam Raj Uprety, chief of Nepal's disaster authority. "The districts will take the process forward for handover." Hundreds of foreigners are among the dead and missing, but all 13 people identified through DNA testing so far are Nepalis. The Himalayan nation faces a huge task identifying victims of one of its worst natural disasters. Authorities recovered more than 1,400 bodies, but only 112 were initially identified and returned to their families, with DNA testing now helping identify the rest. At Nepal's two forensic laboratories in the capital Kathmandu, experts are analysing more than 3,300 DNA samples, taken from recovered bodies and their relatives. "It is a challenging process," said Mukul Pradhan, spokesman at the National Forensic Science Laboratory. "The pool of samples we are dealing with is very large, and the task of finding the match is not straightforward." Nepal has buried more than 1,200 bodies, carefully numbering and tagging them so they can be retrieved once a DNA match is made. Several countries sent forensic teams to help with the identification process. On Thursday Nepal declared as dead some 3,915 people previously listed as missing, taking the official death toll in the country to 4,027, with 1,370 unaccounted for. In China, the toll is 43 dead and 519 missing, according to state media. Among those declared dead in Nepal are 213 people from India, 85 from China, 69 from the United States, 54 each from Ukraine and Malaysia. There are also 33 dead from Australia, 32 from Britain, 27 from Canada and 11 from Russia, as well as nine citizens each from Singapore and South Korea – and several other nations. (Reuters)
 
-> 原文出處：[Nepal returns flood victims&#039; bodies after DNA matches](https://news.rthk.hk/rthk/en/component/k2/1880321-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Nepal returns flood victims' bodies after DNA matches](https://news.rthk.hk/rthk/en/component/k2/1880321-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
 ## Trio found guilty of murdering Abby Choi
 
-Abby Choi&#039;s ex-husband, his father and brother were on Friday found guilty of murdering the 28-year-old celebrity m...
+Abby Choi's ex-husband, his father and brother were on Friday found guilty of murdering the 28-year-old celebrity m...
 
 Trio found guilty of murdering Abby Choi
 
@@ -1100,7 +1100,7 @@ Edited by Cecil Wong
 
 
 ---
-## Barca&#039;s Yamal out until new year with hamstring injury
+## Barca's Yamal out until new year with hamstring injury
 
 Barca's Yamal out until new year with hamstring injury
 
@@ -1114,7 +1114,7 @@ Lamine Yamal will be out of action until after La Liga's Christmas break after p
 
 Edited by Cecil Wong
 
-> 原文出處：[Barca&#039;s Yamal out until new year with hamstring injury](https://news.rthk.hk/rthk/en/component/k2/1880248-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Barca's Yamal out until new year with hamstring injury](https://news.rthk.hk/rthk/en/component/k2/1880248-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -1156,7 +1156,7 @@ Edited by Cecil Wong
 ---
 ## China visit advanced ties to new stage: Kim Jong Un
 
-Democratic People&#039;s Republic of Korea leader Kim Jong Un returned home on Friday after concluding his first state v...
+Democratic People's Republic of Korea leader Kim Jong Un returned home on Friday after concluding his first state v...
 
 China visit advanced ties to new stage: Kim Jong Un
 
@@ -1302,7 +1302,7 @@ Edited by Raymond Yeung
 ---
 ## Evening News on TV32 - Dec 3
 
-&lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Thursday, Dec 3, 2026&lt;/b&gt;&...
+Top stories for Thursday, Dec 3, 2026 &...
 
 Evening News on TV32 - Dec 3
 
@@ -1350,7 +1350,7 @@ Edited by Tony Sabine
 
 
 ---
-## Probe ordered after concertgoers&#039; shoes turn green
+## Probe ordered after concertgoers' shoes turn green
 
 Probe ordered after concertgoers' shoes turn green
 
@@ -1364,7 +1364,7 @@ The West Kowloon Cultural District Authority has ordered an investigation after 
 
 Edited by Edmond Fong
 
-> 原文出處：[Probe ordered after concertgoers&#039; shoes turn green](https://news.rthk.hk/rthk/en/component/k2/1880187-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Probe ordered after concertgoers' shoes turn green](https://news.rthk.hk/rthk/en/component/k2/1880187-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -1474,7 +1474,7 @@ Edited by Tony Sabine
 
 
 ---
-## Jakarta to start building &#039;smart&#039; cities like Shenzhen
+## Jakarta to start building 'smart' cities like Shenzhen
 
 Jakarta to start building 'smart' cities like Shenzhen
 
@@ -1488,7 +1488,7 @@ Indonesia will start construction of three new "smart" cities in collaboration w
 
 Edited by Tony Sabine
 
-> 原文出處：[Jakarta to start building &#039;smart&#039; cities like Shenzhen](https://news.rthk.hk/rthk/en/component/k2/1880173-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[Jakarta to start building 'smart' cities like Shenzhen](https://news.rthk.hk/rthk/en/component/k2/1880173-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -1508,7 +1508,7 @@ Edited by Tony Sabine
 ---
 ## English campuses find themselves in overseas money pit
 
-England&#039;s higher education sector is facing a &pound;1.4 billion drop in expected income because the number of over...
+England's higher education sector is facing a £1.4 billion drop in expected income because the number of over...
 
 English campuses find themselves in overseas money pit
 
@@ -1590,9 +1590,9 @@ Edited by Cecil Wong
 
 
 ---
-## DPRK&#039;s Kim Jong Un visits Tianjin: KCNA
+## DPRK's Kim Jong Un visits Tianjin: KCNA
 
-The leader of the Democratic People&#039;s Republic of Korea, Kim Jong Un, visited Tianjin on Wednesday after arriving i...
+The leader of the Democratic People's Republic of Korea, Kim Jong Un, visited Tianjin on Wednesday after arriving i...
 
 DPRK's Kim Jong Un visits Tianjin: KCNA
 
@@ -1606,7 +1606,7 @@ The leader of the Democratic People's Republic of Korea, Kim Jong Un, visited Ti
 
 Edited by Cecil Wong
 
-> 原文出處：[DPRK&#039;s Kim Jong Un visits Tianjin: KCNA](https://news.rthk.hk/rthk/en/component/k2/1880138-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+> 原文出處：[DPRK's Kim Jong Un visits Tianjin: KCNA](https://news.rthk.hk/rthk/en/component/k2/1880138-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -1630,7 +1630,7 @@ Edited by Cecil Wong
 ---
 ## Man Utd beaten again; Chelsea late rally sinks Palace
 
-Manchester United&#039;s Premier League nightmare deepened on Wednesday as they slumped to defeat at Newcastle, but Crys...
+Manchester United's Premier League nightmare deepened on Wednesday as they slumped to defeat at Newcastle, but Crys...
 
 Man Utd beaten again; Chelsea late rally sinks Palace
 
