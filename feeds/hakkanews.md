@@ -2734,6 +2734,8 @@ MyGoPen 實際詢問新北市選舉委員會，副總幹事黃堯章表示，經
 
 官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
 
+![防AI找出加密漏洞 傳美國安局擬限制AI業者密碼學研究](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-aec8a4cdb166779c3a0c14eb74607e4c.webp&q=75)
+
 ![​​​​​​​花蓮至天祥客運恢復通車 每天2班往返](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-74db524ca5eee9117d8ab57df14880a8.webp&q=75)
 
 ![《高雄．好客》創刊號！曾貴海、林生祥登首期人物](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0f2b322b694962773fd0123b0c4b9fb6.webp&q=75)
@@ -2779,8 +2781,6 @@ MyGoPen 實際詢問新北市選舉委員會，副總幹事黃堯章表示，經
 ![健康幣擬擴大國旅折抵 追星族敲碗盼納演唱會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-6cb4844d4e58bba5150ec8c38c16e748.webp&q=75)
 
 ![漫遊森林古道 嘉縣府推薦阿里山部落自駕兩日遊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-8dc04f2dbfb5c14dac3126092179a771.webp&q=70)
-
-![鼓勵入住合法旅宿 116年2月底前登錄月月抽好禮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-41a72826475d4aee419458d98585b72d.webp&q=60)
 
 > 原文出處：[高雄水果月曆、手繪年曆亮相　12/10起開放索取 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/04/316018/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -5582,98 +5582,6 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 
 
 ---
-## 經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews
-
-*2025-02-02*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-0-3.webp&q=75)
-
-【宋佩遙／綜合報導】每當提到客家菜，很多人會想到那些簡單卻富有深厚文化的美味佳餚。最經典的就是客家的「四炆四炒」，其中客家小炒無疑是經典中的經典。這道料理不僅是客家人生活中的常見菜色，也是許多餐廳的招牌菜。無論是過年過節，還是家常飯，客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。
-
-四炆四炒是客家菜的傳統特色，展現客家人惜物的精神。「炆」是指用慢火將食材煮至熟軟，而「炒」則是利用熱油將食材爆炒至香氣四溢。四炆包括：鹹菜炆豬肚、炆爌肉、排骨炆菜頭與肥湯炆筍乾；四炒則有：客家小炒、豬腸炒薑絲、鴨血炒韭菜以及鹹酸甜味的豬肺鳳梨炒木耳。這些菜色雖不奢華，每道都色香味俱佳，讓人一試成主顧。
-
-「客家小炒」起源於客家人傳統祭祀習俗，每逢初一、十五，客家人會祭拜伯公、阿公婆等儀式，祭品中的三牲常包括雞、豬肉、豆干或乾魷魚等，這些食材經燙過處理後，搭配蔥、芹菜等配菜，與五花肉一起大火快炒，成就了這道色香味俱全的經典菜餚。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-21.webp&q=75)
-
-雖然名字簡單，但要做出一盤好吃的客家小炒，其實有很多小技巧。朱愷元攝
-
-雖然名字簡單，但要做出一盤好吃的客家小炒，有很多小技巧；今天，就讓我們一起來了解如何在家輕鬆做出這道傳統的客家小炒。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-20.webp&q=75)
-
-五花肉、豆干、芹菜、蔥、辣椒、蒜頭、香菇、蝦米、乾魷魚。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-19.webp&q=75)
-
-熱鍋中放入蒜頭、香菇、蝦米翻炒，直到香氣四溢，再加入蔥白段一起翻炒。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-17.webp&q=75)
-
-五花肉的肥瘦相間能在炒製過程中釋放出香氣，讓整道菜更具口感層次。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-18.webp&q=75)
-
-將所有食材放入鍋中，一起大火快炒，沿著鍋壁淋上一些米酒嗆出鍋氣。朱愷元攝
-
-過年假期是與家人團聚的好時光，不妨在家一起動手做這道客家小炒。這道菜不僅操作簡單，而且所有食材都能輕鬆在市場上找到，最重要的是，它能帶來滿滿的家庭味和溫暖感，一起品嚐屬於你們客家味。
-
-![客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。李台源攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-b0000863.webp&q=75)
-
-![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
-
-![法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75)
-
-![老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-4.webp&q=60)
-
-![選戰客家／徐欣瑩無懼科技人口沖淡客家 端美食打造竹縣成世界客都](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-2026-1-0-4.webp&q=75)
-
-![桃園客家星級粄食36店家名單揭曉 中壢「答嘴鼓」牛汶水獲五星](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-0.webp&q=75)
-
-![北埔老街店家齊推客家「睡虎宴」 菜色曝光30桌即秒殺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-18-file-1787062501.webp&q=75)
-
-![粄條尬桔醬！美濃客家米食營隊創意爆發 面帕粄6吃搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-03-1.webp&q=75)
-
-![美食展沁涼抗暑！關西仙草、大湖草莓做成Gelato 一口吃下客庄味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-1-5.webp&q=75)
-
-![福菜可麗露、髒髒豆堡顛覆味蕾 台灣美食展客家館全場最潮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-2026-1-2.webp&q=75)
-
-![「為了包一顆粽子，種出整片山谷」 客庄職人的風土與米香記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-1.webp&q=75)
-
-![客食新星征戰環球廚藝賽 翻轉紅蔥頭、紫蘇奪雙銀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0.webp&q=75)
-
-![大武山下，竹田醬油X內埔黑豬肉的美味雙重奏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-x-1.webp&q=75)
-
-![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
-
-![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
-
-![ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70)
-
-![季節限定！阿里山賞楓列車11/17開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70)
-
-![尋找貓裏紅：從古圳到山城甜點的風味旅行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55)
-
-![台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75)
-
-![龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70)
-
-![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
-
-![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
-
-![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
-
-![香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75)
-
-![艾粄、芋頭粄、梅乾扣肉粽該怎麼選？台灣美食展客家必吃米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-2.webp&q=75)
-
-> 原文出處：[經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews](https://hakkanews.tw/2025/02/02/175837/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
 ## 秋季黃澄澄風景正夯！北埔六塘石柿餅　迎九降風Q彈上市 - 客新聞 HakkaNews
 
 *2026-10-15*
@@ -5773,6 +5681,98 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 ![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
 
 > 原文出處：[秋季黃澄澄風景正夯！北埔六塘石柿餅　迎九降風Q彈上市 - 客新聞 HakkaNews](https://hakkanews.tw/2026/10/15/307323/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
+## 經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews
+
+*2025-02-02*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-0-3.webp&q=75)
+
+【宋佩遙／綜合報導】每當提到客家菜，很多人會想到那些簡單卻富有深厚文化的美味佳餚。最經典的就是客家的「四炆四炒」，其中客家小炒無疑是經典中的經典。這道料理不僅是客家人生活中的常見菜色，也是許多餐廳的招牌菜。無論是過年過節，還是家常飯，客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。
+
+四炆四炒是客家菜的傳統特色，展現客家人惜物的精神。「炆」是指用慢火將食材煮至熟軟，而「炒」則是利用熱油將食材爆炒至香氣四溢。四炆包括：鹹菜炆豬肚、炆爌肉、排骨炆菜頭與肥湯炆筍乾；四炒則有：客家小炒、豬腸炒薑絲、鴨血炒韭菜以及鹹酸甜味的豬肺鳳梨炒木耳。這些菜色雖不奢華，每道都色香味俱佳，讓人一試成主顧。
+
+「客家小炒」起源於客家人傳統祭祀習俗，每逢初一、十五，客家人會祭拜伯公、阿公婆等儀式，祭品中的三牲常包括雞、豬肉、豆干或乾魷魚等，這些食材經燙過處理後，搭配蔥、芹菜等配菜，與五花肉一起大火快炒，成就了這道色香味俱全的經典菜餚。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-21.webp&q=75)
+
+雖然名字簡單，但要做出一盤好吃的客家小炒，其實有很多小技巧。朱愷元攝
+
+雖然名字簡單，但要做出一盤好吃的客家小炒，有很多小技巧；今天，就讓我們一起來了解如何在家輕鬆做出這道傳統的客家小炒。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-20.webp&q=75)
+
+五花肉、豆干、芹菜、蔥、辣椒、蒜頭、香菇、蝦米、乾魷魚。朱愷元攝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-19.webp&q=75)
+
+熱鍋中放入蒜頭、香菇、蝦米翻炒，直到香氣四溢，再加入蔥白段一起翻炒。朱愷元攝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-17.webp&q=75)
+
+五花肉的肥瘦相間能在炒製過程中釋放出香氣，讓整道菜更具口感層次。朱愷元攝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-18.webp&q=75)
+
+將所有食材放入鍋中，一起大火快炒，沿著鍋壁淋上一些米酒嗆出鍋氣。朱愷元攝
+
+過年假期是與家人團聚的好時光，不妨在家一起動手做這道客家小炒。這道菜不僅操作簡單，而且所有食材都能輕鬆在市場上找到，最重要的是，它能帶來滿滿的家庭味和溫暖感，一起品嚐屬於你們客家味。
+
+![客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。李台源攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-b0000863.webp&q=75)
+
+![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
+
+![法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75)
+
+![老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-4.webp&q=60)
+
+![選戰客家／徐欣瑩無懼科技人口沖淡客家 端美食打造竹縣成世界客都](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-2026-1-0-4.webp&q=75)
+
+![桃園客家星級粄食36店家名單揭曉 中壢「答嘴鼓」牛汶水獲五星](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-0.webp&q=75)
+
+![北埔老街店家齊推客家「睡虎宴」 菜色曝光30桌即秒殺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-18-file-1787062501.webp&q=75)
+
+![粄條尬桔醬！美濃客家米食營隊創意爆發 面帕粄6吃搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-03-1.webp&q=75)
+
+![美食展沁涼抗暑！關西仙草、大湖草莓做成Gelato 一口吃下客庄味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-1-5.webp&q=75)
+
+![福菜可麗露、髒髒豆堡顛覆味蕾 台灣美食展客家館全場最潮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-2026-1-2.webp&q=75)
+
+![「為了包一顆粽子，種出整片山谷」 客庄職人的風土與米香記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-1.webp&q=75)
+
+![客食新星征戰環球廚藝賽 翻轉紅蔥頭、紫蘇奪雙銀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0.webp&q=75)
+
+![大武山下，竹田醬油X內埔黑豬肉的美味雙重奏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-x-1.webp&q=75)
+
+![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
+
+![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
+
+![ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70)
+
+![季節限定！阿里山賞楓列車11/17開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70)
+
+![尋找貓裏紅：從古圳到山城甜點的風味旅行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55)
+
+![台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75)
+
+![龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70)
+
+![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
+
+![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
+
+![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
+
+![香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75)
+
+![艾粄、芋頭粄、梅乾扣肉粽該怎麼選？台灣美食展客家必吃米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-2.webp&q=75)
+
+> 原文出處：[經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews](https://hakkanews.tw/2025/02/02/175837/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
@@ -9366,6 +9366,94 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 
 ---
+## ​​​​​​​花蓮至天祥客運恢復通車　每天2班往返 - 客新聞 HakkaNews
+
+*2026-12-04*
+
+花蓮至天祥客運恢復通車 每天2班往返 【王于郡／南投四縣腔】「1141路線花蓮至台中梨山客運路線」今天（4日）恢復花蓮轉運站至天祥段通車，是0403強震後第一條復駛至天祥地區的客運路線，採線上預約制。 客運業者今天重啟花蓮至天祥段路線，配合公路放行時間，每天2班往返，第1班上午6時25分出發、上午9時45分回程；第2班...
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-74db524ca5eee9117d8ab57df14880a8.webp&q=75)
+
+【王于郡／南投四縣腔】「1141路線花蓮至台中梨山客運路線」今天（4日）恢復花蓮轉運站至天祥段通車，是0403強震後第一條復駛至天祥地區的客運路線，採線上預約制。
+
+客運業者今天重啟花蓮至天祥段路線，配合公路放行時間，每天2班往返，第1班上午6時25分出發、上午9時45分回程；第2班上午11時50分出發，下午2時45分回程；終點站天祥停留75分鐘，業者說，待道路修復完工後，將延伸至台中市梨山地區。（中央社）
+
+九合一選舉落幕，檢方查賄仍不停歇。苗栗地檢署偵辦泰安鄉黃姓村長候選人及後龍鎮陳姓里長候選人涉嫌賄選案，共傳訊8人到案，檢方訊問後諭知黃姓當選人及陳姓候選人父親交保。
+
+此兩案中，黃姓村長候選人當選；陳姓里長候選人落選。檢方強調，查賄沒有終期，並將在檢視相關證據事由，審慎研議提起當選無效之訴。（中央社）
+
+台灣原創兒少影視再創國際佳績，短片「自然捲」與「預備！嗶！」透過貼近學童生活的校園故事，引導孩子面對容貌焦慮與挫折得失心，2部作品獲15項國內外重要影展入圍肯定。
+
+小公視與富邦文教基金會合作的「新銳導演短片計畫」，集結7名台灣新銳導演，呈現當代兒少的校園日常與內心考驗。短片「自然捲」與「預備！嗶！」5日起每週六晚間9時30分在小公視頻道，以及小公視 YouTube、公視＋影音平台播出。（中央社）
+
+「1141路線花蓮到台中梨山客運路線」今晡日恢復花蓮轉運站到天祥段通車，係0403強度地動過後第一條恢復營運到天祥地區个客運路線，採取線上注文。
+
+客運業者今晡日重新開始花蓮到天祥段路線，配合公路放行時間，逐日2枋來往，第1枋係朝晨6點25分出發、上晝9點45分轉；第2枋係上晝11點50分出發，下晝2點45分轉；會在終點站天祥停75分鐘，業者講，等道路修復完工後，會延伸到台中市梨山地區。
+
+九合一選舉結束了，檢方還係煞猛在查賄選。苗栗地檢署偵辦泰安鄉姓黃个村長候選人還有後龍鎮姓陳个里長候選人涉嫌賄選案，總共傳訊8儕人到案，檢方問話後通知講姓黃个當選人還有姓陳个候選人阿爸來交保。
+
+這兩案當中，姓黃个村長候選人當選；姓陳个里長候選人無選著。檢方強調，查賄選還吂結束，也會在檢視相關證據事由後，審慎研議提起當選無效个訴求。
+
+台灣原創兒少影視再過創下國際好成績，短片「自然捲」還有「預備！嗶！」透過接近兒童生活个校園故事，引導細人仔面對愁慮面容還有面對失敗這兜，2部作品得著15項國內外重要影展入圍个肯定。
+
+小公視摎富邦文教基金會合作个「新銳導演短片計畫」，集結7儕台灣新銳導演，呈現當代兒少个校園日常摎內心考驗。短片「自然捲」還有「預備！嗶！」5號起勢逐禮拜六暗晡9點半在小公視頻道，還有小公視 YouTube、公視+影音平台播出。
+
+官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
+
+![雲林地院已受理4件驗票 12/4起展開](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-4ee12a5dd7063b17630977f37bdf9644.webp&q=75)
+
+![台中山谷燈光節 海拔最高耶誕樹12/5點燈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-4aaf411439e96bf092516db4ec38d37b.webp&q=75)
+
+![台南建置43處優先號誌路口 爭取傷病患救援時間](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-7c0dad2cfbce2f5aa72e0a1a1a73e4eb.webp&q=75)
+
+![核三廠模擬強震複合災害演習 驗證停機階段安全整備](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-446fdeef8f20c825541ccaac86fd6c28.webp&q=75)
+
+![日本硫磺島火山噴發 在南岸形成大片新陸地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-c5136ea16ad868edb7f317d0cab0baad.webp&q=75)
+
+![​​​​​​​政見發表會李四川強調執行力 蘇巧慧訴求區域均衡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-c4fec8ce762e8f3ee95938e100373634.webp&q=75)
+
+![警署選舉維安指揮所揭牌 持續阻絕境外勢力等介選](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-30-7c9f8d2d1e8482c846192a7f26cf6909.webp&q=75)
+
+![颱風薔琵10/23距台最近 北部、宜蘭防豪雨以上降雨](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-0d9ca6f4a45db58daadd2578c3aae609.webp&q=60)
+
+![國慶連假桃機估運量日均14.7萬人次 10日上午3時段停飛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-06-4436ff45dec6b2e112818117e11d004b.webp&q=75)
+
+![南投世界茶業博覽會10/3登場 35主題館活動豐富](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-29-a2c5634f7d4b3f6fd2aee87dfacbb506.webp&q=75)
+
+![新北檢查察妨害選舉小組揭牌 跨單位嚴查賄選賭盤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-25-52eff24b763901ff183105ada3157165.webp&q=75)
+
+![手作越南斗笠吊飾 移民署長照講座邀新住民夫妻共學](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-25-750508c2c5e632811d61ef0a686e75ad.webp&q=75)
+
+![《高雄．好客》創刊號！曾貴海、林生祥登首期人物](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0f2b322b694962773fd0123b0c4b9fb6.webp&q=75)
+
+![AI改寫經濟結構 今年民間消費占GDP比重估跌破4成](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-53486efc13d58a91fa08874734794cad.webp&q=75)
+
+![推廣台南胡麻 沈伯洋體驗麻油雞、古早味椪餅蛋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-cc2b89f58d732f522c2b779dd7fa6b5c.webp&q=75)
+
+![尋找熊本熊和虎將 台南推出美好搜查任務集章](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-51fb6d4287ba8ff7d5a24edf816ca355.webp&q=75)
+
+![高雄水果月曆、手繪年曆亮相 12/10起開放索取](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-f2c436a64951d71fab8af31d75e99dcd.webp&q=75)
+
+![12/7前高溫32度以上 吳德榮：下週鋒面北、東部轉雨](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-ed9f47df81fba3bf09f8d2ec3c866d1f.webp&q=75)
+
+![國健署揪7000多人拚腰瘦 3個月減腰圍相當50層樓高](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-cb3e873189bb793cf9d71181433bc3cc.webp&q=75)
+
+![民進黨選後6天新增3508名黨員 40歲以下逾7成](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-4dc18e633f70423dcaa8dd8064600ba3.webp&q=75)
+
+![新北深坑老街辦桌飄香 多福宴12/4開放報名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-a9f48afdba47a17192bc463a2ca79630.webp&q=75)
+
+![台南男網兜售保育類「鯊魚劍」 海巡署上門查獲送辦](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-5c4d8d797d39f4e831c678886184bf6e.webp&q=75)
+
+![花蓮縣府擴大公務員交通補助 估116年上路盼留任人才](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-ee259704868a69982ec476f1f42b0a9b.webp&q=75)
+
+![追星族盼健康幣折抵演唱會門票 衛福部：努力研議](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-0186dac56a1e6b053ccd086e01238438.webp&q=75)
+
+> 原文出處：[​​​​​​​花蓮至天祥客運恢復通車　每天2班往返 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/04/316389/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
 ## 《高雄．好客》創刊號！曾貴海、林生祥登首期人物 - 客新聞 HakkaNews
 
 *2026-12-04*
@@ -9414,6 +9502,8 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 ![悍將主題日大巨蛋登場 邀言承旭、SUPER JUNIOR小分隊、SHINee隊長開球](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-e3d6594c4e317fe0f3e05dc1ef8bb958.webp&q=75)
 
+![防AI找出加密漏洞 傳美國安局擬限制AI業者密碼學研究](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-aec8a4cdb166779c3a0c14eb74607e4c.webp&q=75)
+
 ![​​​​​​​花蓮至天祥客運恢復通車 每天2班往返](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-74db524ca5eee9117d8ab57df14880a8.webp&q=75)
 
 ![AI改寫經濟結構 今年民間消費占GDP比重估跌破4成](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-53486efc13d58a91fa08874734794cad.webp&q=75)
@@ -9436,86 +9526,4 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 ![花蓮縣府擴大公務員交通補助 估116年上路盼留任人才](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-ee259704868a69982ec476f1f42b0a9b.webp&q=75)
 
-![追星族盼健康幣折抵演唱會門票 衛福部：努力研議](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-0186dac56a1e6b053ccd086e01238438.webp&q=75)
-
 > 原文出處：[《高雄．好客》創刊號！曾貴海、林生祥登首期人物 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/04/316381/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
-## AI改寫經濟結構　今年民間消費占GDP比重估跌破4成 - 客新聞 HakkaNews
-
-*2026-12-04*
-
-AI改寫經濟結構 今年民間消費占GDP比重估跌破4成 【黎西荃／新竹竹北海陸腔】AI狂潮催動出口與投資雙引擎，成為近年支撐經濟高速成長的關鍵。主計總處11月底發布最新經濟預測，大幅上修2026年經濟成長率至13.28%，近半世紀新高。 值得注意的是，台灣經濟成長交出亮眼成績單，但同時也發生結構轉變，國外淨需求占比顯著攀...
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-53486efc13d58a91fa08874734794cad.webp&q=75)
-
-【黎西荃／新竹竹北海陸腔】AI狂潮催動出口與投資雙引擎，成為近年支撐經濟高速成長的關鍵。主計總處11月底發布最新經濟預測，大幅上修2026年經濟成長率至13.28%，近半世紀新高。 值得注意的是，台灣經濟成長交出亮眼成績單，但同時也發生結構轉變，國外淨需求占比顯著攀升，民間消費占比則明顯下降。到了2026年，國外淨需求占比正式突破2成、攀至24.86%，民間消費跌破4成、滑落至38.43%。主計總處綜合統計處處長蔡鈺泰坦言，儘管高科技產業出口賺了很多錢，創造很多獲利及所得，畢竟人沒有變多，且美國關稅疑慮、年底股市震盪都會影響消費信心。（中央社）
-
-教育部今天發布新聞稿說明，政府持續鼓勵青年投入多元志願服務，在全台設有12家青年志工中心，辦理各項培力及主題服務方案，並持續透過「青志獎」，獎勵有具體服務成果的團隊。
-
-教育部115年度青年志工行動競賽表揚計畫「青志獎」已開放徵件，12月21日截止，15到35歲團隊可線上報名，並至少要有6人，預計116年3月舉辦決選，爭取新台幣1萬元到5萬元的獎勵金，並與其他績優團隊互動交流。（中央社）
-
-瘦瘦針「GLP－1」減重大熱門，藥師公會全聯會今年度通報移送2759件網路違法販售藥品案件，高達9成是瘦瘦針。藥師提醒，「即使在國外屬於合法藥品或民眾自認是保健食品，擅自帶回國內網路轉賣，就是違法。」凡是未經衛生福利部食品藥物管理署查驗登記、未取得合格藥品許可證字號，依法皆被列為未經核准的違法偽藥。（中央社）
-
-AI熱潮帶動出口摎投資，成為這幾年經濟高速成長个關鍵。主計總處11月底發布最新經濟預測，大幅度上修2026年經濟成長率到13.28%，係這半世紀以來最高。 值得注意个係，雖然台灣經濟成長表現當好，毋過乜同時出現結構个改變，國外需求个占比明顯挷高，民間消費占比係明顯降低。到了2026年，國外需求个占比會突破2成、提升到24.86%，民間消費會跌破4成、落到38.43%。主計總處綜合統計處處長蔡鈺泰講，雖然高科技產業出口賺了當多錢，提升了獲利摎所得，毋過人口無增加，還過米國關稅个疑慮、摎年底股市个波動都影響著消費者个信心。
-
-教育部今晡日發布新聞稿說明，政府為著鼓勵青年投入多元志願服務，在全台灣設立12間青年志工中心，辦理各項培力摎主題服務方案，還透過「青志獎」，獎勵有具體服務成果个團隊。
-
-教育部115年度青年志工行動競賽表揚計畫「青志獎」已經開放收件，到12月21為止，15歲到35歲个團隊都做得線上報名，逐隻團隊最少愛有6儕人，預估116年3月舉辦決選，爭取新台幣1萬到5萬箍个獎勵金，還做得摎其他績優團隊互動交流。
-
-瘦瘦針「GLP－1」係當時行个減重藥物，藥師公會全聯會今年通報移送2759件網路違法販售藥品，其中9成案件係瘦瘦針。藥師提醒，「就算在國外係合法藥品或者民眾認為係保健食品，自家帶轉來在網路項販售，就係違法。」單淨係無經過衛生福利部食品藥物管理署查驗登記、無取得合格藥品許可證字號，依法都係無經過核准个違法藥品。
-
-官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
-
-![投資傳奇巴菲特96歲辭世](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-9d928ce1f625b7470991de8d5ca4c7f4.webp&q=75)
-
-![劉世芳揭內政部每天遭15萬次網攻 AI聯防強化資安](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-3506eab480430277b6fe1e2f9ff2d6eb.webp&q=75)
-
-![部分員工資訊遭置外部網站 台積電：無證據顯示系統遭入侵](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-12-4e756762136b15717358391d67228514.webp&q=75)
-
-![​​​​​​​亞洲13市場詐騙財損估1365億美元 泰國籲跨國合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-4d515306a919b483e75e891b00106620.webp&q=75)
-
-![國泰永續高股息11/17除息 預估配息1.25元續創新高](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-9c30f1cd92d339ac0ad506ed54dfd1a8.webp&q=75)
-
-![降血壓藥易安穩爆缺貨 食藥署：陸續到貨、有替代品](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-43ee715bcca1206434bd77a725321b3e-scaled.webp&q=75)
-
-![​​​​​​​台北孔廟古禮紀念孔子誕辰2576週年 沖繩久米崇聖會來台致謝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-29-e6d5b924b434e32bd91863a720e27563.webp&q=75)
-
-![川普禁CNN等媒體進白宮 3媒體提告控侵害新聞自由](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-22-0f2f1d582fea753b48adbd82eca62587.webp&q=75)
-
-![觀光署拚國際旅客重遊 消費金吸引新加坡東南亞等國](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-08-ebae06235c8a5058d213b8a721f70d7a.webp&q=75)
-
-![華爾街搶用AI如魔鬼交易 高盛憂年輕人才思考力退化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-25-1d69ada6f39ca990b8f4238c13aaa45c-scaled.webp&q=75)
-
-![慈大研發長者AI健身器材 可指導動作及監控數據](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-13-849f9228ba2a2afd5dd56f26d250382f.webp&q=75)
-
-![AI提升油氣產量遠超綠能 恐致全球碳排量大增](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-11-b463a20788db0c02eab9c3f19ad8ffe5.webp&q=75)
-
-![​​​​​​​花蓮至天祥客運恢復通車 每天2班往返](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-74db524ca5eee9117d8ab57df14880a8.webp&q=75)
-
-![《高雄．好客》創刊號！曾貴海、林生祥登首期人物](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0f2b322b694962773fd0123b0c4b9fb6.webp&q=75)
-
-![推廣台南胡麻 沈伯洋體驗麻油雞、古早味椪餅蛋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-cc2b89f58d732f522c2b779dd7fa6b5c.webp&q=75)
-
-![尋找熊本熊和虎將 台南推出美好搜查任務集章](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-51fb6d4287ba8ff7d5a24edf816ca355.webp&q=75)
-
-![高雄水果月曆、手繪年曆亮相 12/10起開放索取](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-f2c436a64951d71fab8af31d75e99dcd.webp&q=75)
-
-![12/7前高溫32度以上 吳德榮：下週鋒面北、東部轉雨](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-ed9f47df81fba3bf09f8d2ec3c866d1f.webp&q=75)
-
-![國健署揪7000多人拚腰瘦 3個月減腰圍相當50層樓高](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-cb3e873189bb793cf9d71181433bc3cc.webp&q=75)
-
-![民進黨選後6天新增3508名黨員 40歲以下逾7成](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-4dc18e633f70423dcaa8dd8064600ba3.webp&q=75)
-
-![新北深坑老街辦桌飄香 多福宴12/4開放報名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-a9f48afdba47a17192bc463a2ca79630.webp&q=75)
-
-![台南男網兜售保育類「鯊魚劍」 海巡署上門查獲送辦](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-5c4d8d797d39f4e831c678886184bf6e.webp&q=75)
-
-![花蓮縣府擴大公務員交通補助 估116年上路盼留任人才](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-ee259704868a69982ec476f1f42b0a9b.webp&q=75)
-
-![追星族盼健康幣折抵演唱會門票 衛福部：努力研議](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-0186dac56a1e6b053ccd086e01238438.webp&q=75)
-
-> 原文出處：[AI改寫經濟結構　今年民間消費占GDP比重估跌破4成 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/04/316083/)｜授權：版權屬客家公共傳播基金會及公眾

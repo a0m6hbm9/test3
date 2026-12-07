@@ -88,13 +88,13 @@ The child's death is being treated as unexplained but not suspicious, says Surre
 
 
 ---
-## Wall Street's new 23-hour-a-day trading kicks off in Asia
+## New 23-hour-a-day Wall Street trading kicks off in Asia
 
 *2026-12-07*
 
 It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.
 
-> 原文出處：[Wall Street's new 23-hour-a-day trading kicks off in Asia](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[New 23-hour-a-day Wall Street trading kicks off in Asia](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,13 +188,13 @@ Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister
 
 
 ---
-## Lorry sheds mince pie load after hitting bridge
+## Pies minced as lorry hits Britain's most bashed bridge
 
 *2026-12-06*
 
-The railway bridge was recently named Britain's most bashed bridge by Network Rail.
+A local councillor warned the lorry could have been carrying medical equipment when it hit the notorious railway bridge.
 
-> 原文出處：[Lorry sheds mince pie load after hitting bridge](https://www.bbc.co.uk/news/articles/cw24edj2p17mo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Pies minced as lorry hits Britain's most bashed bridge](https://www.bbc.co.uk/news/articles/cw24edj2p17mo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
