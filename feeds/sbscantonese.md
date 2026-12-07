@@ -1,10 +1,30 @@
-## 多項福利金明年元旦起增加 3.9%
+## 收到清盤通知是否等於失業？律師分析僱員保障權益
 
 *2026-12-07*
 
-由明年 1 月 1 日起，部份福利金將上調，近百萬人受惠。 #sbsaudiopodcast #sbscantonese #cantonese
+近期全澳多間企業接連裁員，部份公司更進入清盤程序。當收到公司結業或清盤通知時，是否就等於失去工作？欠薪、退休金和遣散費又能否追回？ #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[多項福利金明年元旦起增加 3.9%](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/payment-boost-for-students-young-job-seekers-and-carers/mom5y58i7)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[收到清盤通知是否等於失業？律師分析僱員保障權益](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/does-a-company-liquidation-mean-job-loss-lawyer-explains-workers-rights/qd0gfpu1g)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS 晚間新聞 (2026 年 12 月 7 日)
+
+*2026-12-07*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS 晚間新聞 (2026 年 12 月 7 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261207-sbs-cantonese-nightly-news/guor5pizw)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 多項福利金明年元旦起增加3.9%
+
+*2026-12-07*
+
+明年 1 月 1 日起，部份福利金將上調，近百萬人受惠。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[多項福利金明年元旦起增加3.9%](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/payment-boost-for-students-young-job-seekers-and-carers/mom5y58i7)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -975,23 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「泰式炆牛肋骨配香椰飯」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【泰式香濃滋味】炆牛肋骨配香椰飯](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-thai-braised-beef-ribs-coconut-rice/xi8ltkxge)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【黃仁勳值幾多？】一人去留牽動全球股市 創辦人是資產還是風險？
-
-*2026-11-25*
-
-投資者以真金白銀支持，員工以掌聲和歡呼聲迎接回歸，黃仁勳個人影響力值多少？當企業領袖能夠為公司創造巨大價值，企業對其高度依賴，是否同時構成一種重大風險？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【黃仁勳值幾多？】一人去留牽動全球股市 創辦人是資產還是風險？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-25112026/3ymwgjefi)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS九點半新聞 (2026 年 11 月 25 日)
-
-*2026-11-25*
-
-2026 年 11 月 25 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS九點半新聞 (2026 年 11 月 25 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-25112026/ril867qp0)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

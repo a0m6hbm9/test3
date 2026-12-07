@@ -1,3 +1,35 @@
+## 12月7日主要外汇牌价和韩国综合股价指数
+
+韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1334.45, 1元人民币兑韩币的汇率是1比206.62；顾客现钞卖出价，1美元兑韩币的汇率是1比1288.55，1元人民币兑韩币的汇率是1比186.96。12月7日韩国综合股价指数（KOSPI）以5223.94点收 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+> 原文出處：[12月7日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91468)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
+## 路透社：SK海力士取消450亿美元纽约州建厂计划
+
+韩国国际广播电台报道：据路透社当地时间4日报道，SK海力士美国子公司Solidigm已取消在美国纽约州马西地区斥资450亿美元建设NAND闪存芯片工厂的计划。纽约州州长凯西·霍楚尔的发言人也发表声明，证实该计划已被取消，并表示尊重公司决定。Solidigm原计划在该地区建 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+> 原文出處：[路透社：SK海力士取消450亿美元纽约州建厂计划](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91467)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
 ## 青瓦台：韩美情报共享限制大部分已解除 与人事变动无关
 
 韩国国际广播电台报道：韩国总统府青瓦台表示，美国对韩美双方共享北韩相关情报采取的限制措施，目前已有相当一部分得到解除。青瓦台发言人金性完7日在记者会上回答相关提问时作出上述表态。他还表示，如果仍有部分限制尚未解除，需要通过韩美双方沟通来进一步解决。部分媒体报道称，韩国调整 ...
@@ -123,38 +155,6 @@
 ![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[韩国科技论文发表量首次跻身全球前十 影响力和研究产出却停滞不前](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91459)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 韩国散户美股美债净买入额创半年度新高
-
-韩国国际广播电台报道：韩国个人投资者的美国股票及债券净买入额仅用了五个月的时间便刷新了此前的半年度历史最高纪录。根据韩国预托决济院的数据，今年7月至11月，个人投资者净买入249亿美元的美股和美债。这一数字已超过去年下半年六个月创下的纪录（226亿美元）。其中，股票净买入 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[韩国散户美股美债净买入额创半年度新高](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91458)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 越南占据韩国半导体出口总额约14% 崛起为东盟供应链枢纽
-
-韩国国际广播电台报道：韩国半导体出口的约七分之一流向越南。根据韩国产业研究院6日发布的报告，去年，韩国对越南的半导体出口额为246亿美元，在出口总额中占比为14.2%。韩国对越南、马来西亚、菲律宾、印度4国的半导体出口总额为358.8亿美元，占比为20.7%。截至 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[越南占据韩国半导体出口总额约14% 崛起为东盟供应链枢纽](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91457)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
 
 ---

@@ -1,3 +1,31 @@
+## CNA国际新闻频道登陆三星免费串流平台
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Vg2d5ezP--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fdownload-17966333390269613473691787338249CNA%2520International%2520Image.jpg%3Fitok%3DjvEabKjM&q=75)
+
+新传媒旗下亚洲新闻台CNA国际新闻频道即日起（7日）正式登陆Samsung TV Plus。
+
+新加坡、泰国和菲律宾的观众无需付费订阅，即可通过平台收看CNA国际新闻频道的新闻及时事节目。
+
+三星发文告表示，引入CNA国际新闻频道将进一步丰富平台的新闻内容。
+
+CNA International Channel launches on Samsung TV Plus
+
+Mediacorp’s CNA International Channel officially launched on Samsung TV Plus from today (Jul 7). Viewers in Singapore, Thailand and the Philippines can watch its news and current affairs programmes on the platform without a paid subscription. Samsung said in a statement that adding CNA International Channel will further enrich the platform’s news offering.
+
+新传媒旗下亚洲新闻台CNA国际新闻频道（CNA International）即日起（7日）正式登陆三星免费串流平台Samsung TV Plus。
+
+新加坡、泰国和菲律宾的观众无需付费订阅，即可通过平台收看CNA国际新闻频道的新闻及时事节目，掌握亚太地区及全球最新动态。
+
+Samsung TV Plus目前拥有28个新闻及评论频道。
+
+三星发文告表示，引入CNA国际新闻频道将进一步丰富平台的新闻内容，让观众有更多机会接触优质新闻报道。
+
+> 原文出處：[CNA国际新闻频道登陆三星免费串流平台](https://www.8world.com/singapore/cna-international-now-available-on-samsung-tv-plus-3362756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 忠邦城综合发展项目逐步成型 首阶段超市餐饮等四业者中标
 
 *2026-12-07*
@@ -366,21 +394,135 @@ CNA访问了两个组屋区约30名居民，部分居民对不能自行选择晾
 
 
 ---
-## 捷星航空退出新加坡市场 廉航选择减少机票或涨价？
+## 一岁女童商场内遭挥拳打脸 男子若无其事离开
 
-*2026-12-06*
+*2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3CZc51Vw--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F06%2F11%2F20250611_jetstar.jpg%3Fitok%3DCYK9iMcn&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--CJmH-Ri3--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F5640b8c7-912a-4876-bcb2-95267fe2b812.png%3Fitok%3Dq9Zf4VGg&q=75)
 
-捷星航空计划明年8月全面退出新加坡市场。航空业专家指出，随着营运成本持续攀升，廉航承受的压力尤其大，旅客长远可能面对更少的廉价航班选择，但机票未必因此涨价。（图：CNA）
+一岁女童商场内遭黑衣男子挥拳打脸受伤。（视频截图：News12)
 
-捷星航空（Jetstar Airways）计划明年8月全面停飞新加坡航线，或反映廉价航空在本地市场持续面临困境。受访航空专家警告，随着营运成本持续攀升，从长远来看，樟宜机场的廉航选择可能减少。 不过专家也认为，这并不意味着机票价格上涨是必然的。对本地旅客的影响，还需要看其他航空公司是否能填补捷星航空退出后留下的运力缺口。 据亚洲新闻台CNA报道，燃油价格上涨以及冲突造成的干扰，使得航空业面对日益严峻的成本环境。即使是提供全面服务的航空公司也受到影响，廉价航空公司承受的压力则更大。 受访航空专家表示，这些压力促使航空公司在运力部署时更加谨慎，优先选择那些具可持续性的航线，而不是单纯为了维持市场份额，继续经营盈利能力较差的航线。 捷星航空是澳洲航空（Qantas）集团旗下的廉价航空公司，自2010年起在新加坡开展业务。 公司早前答复《8视界新闻网》询问时表示，将把运力调往客户需求强劲的热门旅游航线，但没有进一步说明2027年停飞所有往返新加坡航班的原因。 同属澳洲航空集团的廉价航空公司捷星亚洲航空（Jetstar Asia），也已在去年7月31日结束营运。
+美国纽约一名一岁女童在购物中心内走近一名男子时，突然遭对方挥拳打脸，导致头部和嘴唇受伤。男子事后若无其事地离开现场，警方正追查他的下落。
 
-针对捷星航空退出新加坡市场对本地旅客的影响，受访专家预计，虽然目前看来影响有限，但对短期机票价格的影响，仍存在不确定性。 航空咨询公司负责人Brendan Sobie指出，捷星航空目前经营的航线本来就竞争激烈，而且公司如今的航班数量也不多。 “停飞航线更多是象征意义，标志着捷星品牌在新加坡经营超过20年后将全面退出市场。去年捷星亚洲的关闭，实际上才是更重大的运力缩减。” 航空数据公司OAG亚太区商业与行业事务主管Mayur Patel则援引数据，认为捷星航空此前已在不断缩减新加坡业务。 “以新加坡往返墨尔本航线为例，2026年1至10月期间的计划座位运力，较2025年同期下降了约14.6%。新加坡往返珀斯航线的运力削减更加明显，同期减少约56.9%。” 不过，专家指出，随着捷星航空的退出，酷航（Scoot）将成为唯一提供新加坡往返墨尔本直飞服务的廉价航空公司，使得廉航市场的竞争减弱。 对此，区域航空顾问Priveen Raj认为，这条航线的需求依然强劲。 “在今年第三季度樟宜机场十大繁忙航线中，墨尔本航线是增长最快的两条航线之一，增幅达到5.1%。” Mayur Patel则认为，如果一家航空公司退出市场，而竞争对手没有提供足够的替代运力，就可能对机票价格构成上涨压力。 “不过，机票价格上涨并非必然，因为其他航空公司可能通过增加航班班次、使用更大型客机，或推出促销票价，争取现有的乘客需求。” 整体而言，专家预计在捷星航空退出本地市场后，它目前经营的航线仍将保持相当激烈的竞争。 Brendan Sobie说：“樟宜机场一直在通过其他航空公司的运力扩张以及新航空公司的入驻，来填补独立廉航（主要是捷星航空和亚洲航空集团）缩减运力后留下的空白。” “目前机票价格普遍较高，但这并非因为缺乏竞争，而是由于燃油价格高企所致。”
+综合美国媒体News 12和ABC7报道，事件于星期六（5日）下午约1点30分，发生在纽约布鲁克林的国王广场购物中心（Kings Plaza Shopping Center）。
 
-受访专家指出，捷星航空退出新加坡市场之际，廉价航空公司也正面对不断加剧的成本压力，部分业者甚至停止营运。 例如，美国廉价航空公司精神航空（Spirit Airlines）已于今年5月停止营运。挪威廉价航空公司北欧大西洋航空（Norse Atlantic）也在今年11月暂停航班，并进入破产程序。 区域航空顾问Priveen Raj说：““即使酷航的客座率高达90.8%，截至9月的六个月内，仍录得2400万新元的营业亏损。” Mayur Patel也认同，廉价航空正面对越来越严峻的经营环境。 “捷星亚洲2025年关闭，随后印尼亚航随后停止新加坡航线服务，如今捷星航空也做出相同决定，这些迹象都显示对于独立廉航而言，营运环境正变得愈发困难。” 他还说：“更值得注意的是，廉航的运力同比下降了约3.3%，而提供全面服务的航空公司运力则增长了约2.5%。这表明运力结构正逐渐向全服务航空公司倾斜。” 尽管近期的这些变化，未必会削弱樟宜机场作为航空枢纽的竞争力，但从长远来看，即便市场需求依然强劲，旅客可选择的经济实惠型航班可能会减少。 受访专家也强调，让廉价航空保持良性竞争至关重要。只要这样才能确保新加坡继续提供方便且价格合理的航空服务，尤其是对休闲旅客及对票价较敏感的乘客而言。
+纽约警方公布的闭路电视画面显示，男子当时坐在商场休息区，女童走近他时，他突然挥拳打向女童的脸部，导致她向后倒地。
 
-> 原文出處：[捷星航空退出新加坡市场 廉航选择减少机票或涨价？](https://www.8world.com/singapore/jetstar-singapore-exit-budget-airlines-airfares-3362266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+男子随后若无其事地拿起外套，起身离开现场。
+
+警方表示，女童头部和嘴唇受伤，事后由救护人员送院治疗。
+
+女童30岁的母亲接受《纽约邮报》访问时回忆，自己当时就坐在商场休息区，女儿像其他小孩一样，在附近跑来跑去，没想到竟突然遭人袭击。
+
+她以西班牙语受访时说：“他打了她，然后就走了。他很快就离开了，我当时完全吓呆了。”
+
+她说，女儿遇袭后开始大哭，一名目睹事发经过的路人随后拨电报警。
+
+事件引起当地居民和购物者的震惊及愤慨。一名购物者受访时直斥男子的行为令人发指，更何况受害者只是一名年幼的孩子。
+
+警方已公布涉案男子的照片，呼吁知情公众提供线索，协助确认他的身份及下落。
+
+> 原文出處：[一岁女童商场内遭挥拳打脸 男子若无其事离开](https://www.8world.com/world/man-wanted-for-punching-1-year-old-girl-in-the-face-at-kings-plaza-3362761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 经DNA比对确认身份 尼泊尔当局归还十具洪灾遇难者遗体
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--y-njk9Go--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_161643.png%3Fitok%3DHN2i0GuW&q=75)
+
+尼泊尔当局6日首次归还经DNA比对确认身份的洪灾遇难者遗体，共10具。
+
+当局早前通过亲属DNA样本确认13名遇难者身份；检测期间，遗体和残肢暂葬加德满都郊外临时地点。
+
+政府已宣布8月灾害中失踪的3915人全部遇难，包括19国623名外国人和9名新加坡人。
+
+Nepal returns 10 flood victims' bodies after confirming identities through DNA matching
+
+Nepalese authorities on the 6th returned, for the first time, the bodies of flood victims whose identities had been confirmed through DNA matching, with a total of 10 bodies handed over. Earlier, authorities had confirmed the identities of 13 victims using DNA samples from their relatives. During the testing period, bodies and body parts were temporarily buried at a site on the outskirts of Kathmandu. The government has declared that all 3,915 people reported missing in the August disaster are dead, including 623 foreigners from 19 countries and nine Singaporeans.
+
+尼泊尔当局把十具经过脱氧核糖核酸（DNA）比对、确认身份的洪灾遇难者遗体归还家属。
+
+《美联社》报道，这是当地自今年8月发生山洪灾难后，当局首次将脱氧核糖核酸核实身份的遇难者遗体归还家属。
+
+加德满都首席行政官保德尔说，当局早前已通过比对亲属提供的脱氧核糖核酸样本，
+
+脱氧核糖核酸检测期间，当局把寻获的遗体和残肢暂时安葬在加德满都郊外东北部的临时地点。
+
+当局昨天（6日）安排其中10名遇难者的家属到临时地点，由士兵负责挖掘遗体并完成记录后，再将遗体搬上货车，让家属运回准备葬礼。
+
+在这之前，当局已归还了112名可凭肉眼辨认身份的遇难者遗体给家属。
+
+尼泊尔政府上个星期宣布，，当中有来自19个国家的623名外国人，包括九名新加坡人。
+
+在8月严重灾害中失踪的3915人全部遇难
+
+> 原文出處：[经DNA比对确认身份 尼泊尔当局归还十具洪灾遇难者遗体](https://www.8world.com/world/nepal-returns-remains-of-10-flood-victims-to-families-3362726)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 女按摩师涉性侵被捕 男顾客事后在车内痛哭
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--IO7v0CM2--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F1e5211b9-f05a-4b89-984f-209691d35f59.png%3Fitok%3DK8nT7J2L&q=75)
+
+美国犹他州穆雷市女按摩师涉性侵被捕。（图：ABC4新闻网）
+
+美国犹他州一名男子到按摩院消费时，疑遭一名58岁女按摩师性侵，对方还擅自从他的信用卡收取50美元（约64新元）的小费。男子事后在车内痛哭发抖，被巡逻警员发现。涉案女按摩师已被捕。
+
+据美国ABC4新闻网报道，穆雷市警方于11月22日发现一辆汽车驶离一家按摩院后，转弯时没有打方向灯，于是将车辆截停。
+
+警员上前查看时，发现男司机情绪激动，不断哭泣和发抖，并声称自己刚遭到性侵。
+
+男子向警方透露，女按摩师在按摩过程中对他作出不当触碰，尽管他已明确表示拒绝，对方仍继续侵犯他。
+
+女按摩师随后还刷了他的信用卡，擅自收取50美元小费。
+
+警方根据按摩院停车场的车辆资料及早前的调查，锁定58岁的冯静（Jing Feng）为嫌犯。男子几天后接受警方问话时，也认出她就是涉案按摩师。
+
+警方此前曾接获举报，指涉事按摩院“999 Nice Massage”涉及卖淫活动。
+
+调查人员透露，多名接受警方盘查的顾客承认曾付费购买性服务。
+
+一名卧底警员到访按摩院时，也有员工主动提出提供性服务。
+
+冯静于星期二（1日）因涉嫌强制性性侵犯及从事卖淫活动被捕，目前被扣留在盐湖县监狱，不获保释，尚未被正式提控。
+
+> 原文出處：[女按摩师涉性侵被捕 男顾客事后在车内痛哭](https://www.8world.com/world/woman-jailed-for-sexual-assault-prostitution-at-murray-massage-studio-3362716)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 遭黑客入侵系统 日本知名连锁影院明起停业两天
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--TLtaK7yw--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_155914.png%3Fitok%3D70NMWvY_&q=75)
+
+日本知名连锁电影院109 Cinemas。（图：共同社）
+
+109 Cinemas运营商东急娱乐因系统遭非法访问，旗下所有影院8日和9日暂停营业。
+
+公司称可能有新的个人信息外泄，暂停售票和预售服务以确保系统安全；恢复时间待公布。
+
+早前约170万条会员信息可能泄露，不含支付信息；截至4日，约9万条网络用户信息已外泄。
+
+Japanese cinema chain 109 Cinemas to shut for 2 days from tomorrow after system hack
+
+Tokyu Recreation, the operator of 109 Cinemas, said all cinemas in the chain will suspend operations on Aug 8 and 9 after its systems were illegally accessed. The company said there could be a fresh leak of personal data, and ticket sales and advance bookings have been suspended to ensure system security; it has yet to announce when services will resume. About 1.7 million member records may have been leaked earlier, though payment information was not involved; as of the 4th, about 90,000 online user records had already been leaked.
+
+日本知名连锁电影院109 Cinemas的运营商在系统遭到入侵后，宣布旗下所有影院明、后两天（8日和9日）暂停营业。
+
+《共同网》报道，运营商东急娱乐公司在官网上宣布，公司发现系统遭到非法访问，可能有新的个人信息外泄。为确保系统安全，加上修复工作需要一定时间，公司决定暂停售票等服务。
+
+除了已售出电影票场次的部分影院外，其他影院今天（7日）暂停营业。预售戏票服务也暂停到后天（9日）。系统恢复的时间则有待确定后公布。
+
+公司早前表示，包括影院积分卡的会员姓名、地址等在内，可能有大约170万个信息泄露，当中不包含信用卡等支付信息。
+
+另外，截至上个星期五（4日），有大约9万个姓名和地址等网络用户信息外泄。
+
+> 原文出處：[遭黑客入侵系统 日本知名连锁影院明起停业两天](https://www.8world.com/world/109-cinemas-3362696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -392,7 +534,7 @@ CNA访问了两个组屋区约30名居民，部分居民对不能自行选择晾
 
 韩国行政安全部长提名人韩俊镐（Han Jun-ho）公开道歉。（图：朝鲜日报）
 
-曾发表贬低新加坡人言论的韩国行政安全部长提名人韩俊镐（Han Jun-ho）首次在争议爆发后在媒体面前公开道歉，并承诺在国会听证会上回应相关争议。
+曾发表 贬低新加坡人 言论的韩国行政安全部长提名人韩俊镐（Han Jun-ho）首次在争议爆发后在媒体面前公开道歉，并承诺在国会听证会上回应相关争议。
 
 据《韩国先驱报》报道，52岁的韩俊镐今天（7日）抵达位于首尔的听证会筹备办公室时，再次为自己的"轻率言论给他人造成的伤害和冒犯道歉"。
 
@@ -607,144 +749,6 @@ Standard Chartered suspended its online and mobile banking services across multi
 渣打昨天较早时也表示，银行已开始逐步恢复服务。在这期间，客户仍可通过银行的客户服务中心、自助银行设施和分行办理业务。
 
 > 原文出處：[渣打11个市场手机银行服务恢复 部分网银仍受影响](https://www.8world.com/world/standard-chartered-restores-digital-banking-services-in-some-countries-3362471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## LG新能源遭网络攻击 所有工厂暂停运作
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1r8HizpA--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-07t023701z_1710349215_rc21c7ac4ghz_rtrmadp_3_lgenergysolution-cyberattack.jpg%3Fitok%3DJmfmCxOR&q=75)
-
-韩国LG新能源（LG Energy Solution）总部展示电池芯。照片摄于2024年4月23日。（图：路透社）
-
-LG新能源6日遭网络攻击，关闭网络系统并暂停国内外所有工厂运作。
-
-公司设24小时紧急应对机制，称完成系统安全检查后复产，但未公布时间表。
-
-LG新能源客户包括特斯拉、通用和现代；消息公布后，股价7日早盘一度跌5.5%。
-
-LG Energy Solution hit by cyberattack, halts all factory operations
-
-LG Energy Solution came under a cyberattack on the 6th, shut down its network systems and suspended operations at all its domestic and overseas plants. The company activated a 24-hour emergency response mechanism and said production would resume after completing system security checks, but did not give a timeline. LG Energy Solution's customers include Tesla, General Motors and Hyundai; after the news was announced, its share price fell as much as 5.5 per cent in early trade on the 7th.
-
-韩国电池制造商LG新能源解决方案公司（LG Energy Solution）遭到网络攻击，并暂停国内外所有工厂的运作。
-
-LG新能源在提交给当地监管机构的文件中指出，公司在昨天（6日）凌晨侦测到外部网络攻击后，关闭网络系统，以防止损失进一步扩大。公司将在完成系统安全检查后，恢复工厂的运作。
-
-公司在另一份声明中说，已设立全天24小时运作的紧急应对机制，并集中资源，争取尽快恢复正常运营，但未公布恢复生产的具体时间表。
-
-LG新能源的客户包括特斯拉、通用汽车和现代汽车等。公司表示，将竭尽所能，把事件对客户及商业伙伴造成的影响降到最低。
-
-消息传出后，LG新能源的股价在今天（7日）早盘交易中一度下跌5.5%。
-
-> 原文出處：[LG新能源遭网络攻击 所有工厂暂停运作](https://www.8world.com/world/lg-energy-solution-3362436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 两女在韩购物说华语 涉偷窃用英语否认日语道歉
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9PqOhOQ9--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_20261207100859_251_2.jpg%3Fitok%3DDcPBwbz2&q=75)
-
-两女子在韩国首尔商店涉嫌偷窃。（视频截图：韩国电视台JTBC）
-
-两名疑似中国籍女子在韩国首尔一家商店涉嫌偷窃，被店主拦下后先用英语否认，遭揭发后却突然改用日语道歉，随后逃离现场。
-
-韩国电视台JTBC时事节目于11月30日曝光这起发生在10月18日的偷窃案。事发当天下午约2点，两名女子头戴棒球帽、身穿连帽衣，在首尔龙山区梨泰院一家手工艺品店内闲逛，期间以华语交谈。
-
-店员透露，其中一名女子趁机走到闭路电视拍不到的地方，将商品陆续塞进同伴的包内。
-
-两人离开后，店员整理货架时发现部分商品不翼而飞，查看闭路电视画面后，立即追出店外将两人拦下。
-
-面对店主质问，两人先用英语回答“不知道”（I don't know）。店主检查她们的包时，发现里面装有围巾、钥匙扣等失窃商品，总值约30万韩元（约270新元）。
-
-店主要求两人归还未付款的商品时，她们突然用日语说了一句“对不起”（Sumimasen），随后面带笑容准备离开。
-
-店主记得两人在店内以华语交谈，于是询问她们是否是日本人，两人随即逃走。
-
-店主虽然取回部分失窃商品，却无法确认另一名女子的包内是否还有其他商品。她原本担心遭到报复而犹豫是否报警，最终为了避免其他商家受害，决定报案。
-
-警方正根据闭路电视画面及其他证据，调查两人的身份、国籍及下落。
-
-报道指出，两人若被证实合伙偷窃，可能面对韩国刑法下的特殊盗窃罪，一旦罪成，可被判监一年至十年。若被判处监禁，也可能遭驱逐出境，并被禁止入境五年。
-
-事件曝光后，引发韩国和日本网民热议，有网民质疑两人试图通过使用日语掩饰身份。
-
-> 原文出處：[两女在韩购物说华语 涉偷窃用英语否认日语道歉](https://www.8world.com/world/chinese-while-shopping-english-when-caught-sumimasen-when-running-away-3362421)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 涉违反外国代理人相关法律 黄乐据报遭美国刑事调查
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VKDPi4Gb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3DoyPgxYfP&q=75)
-
-黄仁勋和黄乐在台湾台北国际电脑展。（图：路透社）
-
-美国司法部据报正对曾与英伟达（Nvidia）首席执行官黄仁勋有婚外情的超速国际（Megaspeed）前高管黄乐展开刑事调查，以查明她是否涉嫌未经申报充当外国政府代理人。
-
-美国哥伦比亚广播公司（CBS News）引述知情人士报道，美国联邦调查局正调查中国籍的黄乐是否违反《外国代理人登记法》或其他相关联邦法律。
-
-美国法律规定，代表外国利益在美国开展活动的人士一般须向美国政府登记，未经通报便在美国充当外国政府代理人，也可能触犯法律。
-
-消息人士指出，这项调查独立于早前针对人工智能技术涉嫌违反美国出口管制规定、被转移至中国的联邦调查。
-
-目前，调查的具体性质和范围尚不明确。美国司法部未回应CBS的置评请求，CBS也无法联系上黄乐。
-
-中国政府此前已否认黄乐充当外国代理人的指控，中国外交部发言人郭嘉昆上个月形容 有关说法毫无根据 。
-
-黄仁勋上星期在美国参议院银行委员会听证会上， 证实自己与黄乐曾有婚外情 ，但强调当时并不认为黄乐是间谍，也否认曾向她透露公司敏感资料。
-
-美国司法部长托德·布兰奇（Todd Blanche）昨天（6日）上节目受访时表示， 目前没有证据起诉 黄仁勋或英伟达其他人员。
-
-美国中央情报局局长拉特克利夫（John Ratcliffe）星期六（5日）出席里根国防论坛时透露，中情局发现涉及黄乐的国家安全疑虑后，已将 案件交由美国国内执法机构处理 。
-
-![涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--m08FGi1V--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
-
-![美司法部长：无证据指英伟达或黄仁勋涉刑事罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1J_gt2_t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-03t173906z_1813827766_rc2h0pa2koty_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3Deu3tNOmJ&q=75)
-
-![美国中央情报局局长大致证实 黄乐与中国情报机构有关联](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5O6xnyIU--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2Fscreenshot_2026-11-12_100555.png%3Fitok%3DmJBEDD7x&q=75)
-
-![黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FJQIFppB--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-03T171626Z_1145189916_RC2F0PAONC2X_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG%3Fitok%3DOyWiufyS&q=75)
-
-> 原文出處：[涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://www.8world.com/world/jensen-huang-nvidia-3362411)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 特朗普再施压联储局要求减息
-
-*2026-12-07*
-
-美国总统特朗普再次向联邦储备局施压，要求减息。特朗普在自家社交平台发文说，美国的利率过高，并把责任归咎于联储局。他指美国目前面对通货紧缩，而非通货膨胀，所以需要大幅减息，才能把节省下来的资金用来偿还债务。他也指美国房屋市场因联储局的政策而“死气沉沉”。他指出，时间是关键，呼吁联储局迅速行动。联储局定明、后天（8日至9日）举行今年最后一次的议息会议。市场普遍预期当局会加息25个基点。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ffPSjN9f--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-05t020918z_1855196035_rc2e1paz4wvw_rtrmadp_3_usa-trump.jpg%3Fitok%3DWecLFDPL&q=75)
-
-美国总统特朗普再度施压联邦储备局，要求迅速大幅减息。
-
-特朗普称美国利率过高，并指当前面对通货紧缩而非通胀。
-
-联储局将在8日至9日召开今年最后一次议息会议；市场普遍预期会加息25个基点。
-
-Donald Trump again presses Fed to cut interest rates
-
-US President Donald Trump again pressed the Federal Reserve to cut interest rates sharply and quickly. Trump said US interest rates were too high, and argued that the country was facing deflation rather than inflation. The Fed will hold its final rate-setting meeting of the year on the 8th and 9th, and markets widely expect it to raise rates by 25 basis points.
-
-美国总统特朗普再次向联邦储备局施压，要求减息。
-
-特朗普在自家社交平台发文说，美国的利率过高，并把责任归咎于联储局。
-
-他指美国目前面对通货紧缩，而非通货膨胀，所以需要大幅减息，才能把节省下来的资金用来偿还债务。
-
-他也指美国房屋市场因联储局的政策而“死气沉沉”。
-
-他指出，时间是关键，呼吁联储局迅速行动。
-
-联储局定明、后天（8日至9日）举行今年最后一次的议息会议。市场普遍预期当局会加息25个基点。
-
-> 原文出處：[特朗普再施压联储局要求减息](https://www.8world.com/world/donald-trump-3362381)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1326,6 +1330,222 @@ BTS昨晚在曼谷开唱，Lisa也和好友一起去朝圣演唱会。只见她�
 
 
 ---
+## 玄彬、孙艺真东京约会被偶遇，夫妻真实日常藏不住！
+
+*2026-12-07*
+
+《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！
+
+戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
+
+3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--i4b-XmYn--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_hyun_bin_son_yejin_01.png%3Fitok%3DzpsNMHh5&q=75)
+
+Hyun Bin and Son Ye-jin spotted on a date in Tokyo, their real-life married routine on full display
+
+Son Ye-jin and Hyun Bin were recently spotted by netizens outside a 100-yen shop in Tokyo, Japan. They did not make any effort to hide themselves and were seen strolling naturally along the street, sparking discussion after their off-screen dynamic as a married couple was revealed. The pair were also photographed in Tokyo in September this year travelling with their son, with Son Ye-jin ordering food while Hyun Bin watched over the baby stroller, showing a warm family routine for the trio. Beyond Tokyo, Hyun Bin, Son Ye-jin and their family have also been spotted holidaying in Los Angeles and Okinawa. In an earlier interview, Son Ye-jin said she would ask people to delete photos of her child to protect her son's privacy.
+
+孙艺真、玄彬近日被网友目击现身日本东京百元商店前，未刻意遮掩，在街头自然散步，夫妻私下状态曝光后引发讨论。
+
+两人今年9月也曾在东京被拍到带着儿子出行，孙艺真点餐、玄彬照看婴儿推车，一家三口日常温馨。
+
+除东京外，玄彬、孙艺真一家也曾被目击在美国洛杉矶及冲绳旅游；孙艺真早前受访提到，会要求偷拍者删除孩子照片，保护儿子隐私。
+
+（综合讯）韩国人气夫妻档孙艺真、玄彬婚后生活备受关注，时常被目击到一同外出约会的两人，如今又被网友直击现身日本东京百元商店前，没有刻意戴口罩遮脸，大方在街头散步，难得的私下模样曝光后，立刻引起讨论。
+
+照片中，玄彬将墨镜架在头顶，低着头滑手机，孙艺真则穿着厚外套、戴上帽子站在对面，互动自然。事实上，夫妻俩今年9月也曾在东京被捕获，当时孙艺真正在点餐，玄彬则在后方扶着儿子的婴儿推车等待，一家三口的日常画面相当温馨。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hEqd9Gcx--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_hyun_bin_son_yejin_02.jpeg%3Fitok%3DmCZTW_Vd&q=75)
+
+除了日本东京，玄彬、孙艺真一家三口过去也曾被目击在美国洛杉矶及冲绳旅游。更有目击网友大赞孩子漂亮得像AI合成，直呼是自己这辈子见过最漂亮的孩子。对于儿子遭到偷拍，孙艺真先前受访时也坦言，经常有人趁机拍摄一家人的照片，因此会上前请对方删除，并表示：“拍到我们倒是没办法，但孩子现在还是有点不一样吧”，相当注重儿子的隐私。
+
+玄彬、孙艺真夫妻同场不同框！青龙奖颁奖礼各自携“前任”亮相掀回忆杀
+
+![玄彬、孙艺真夫妻同场不同框！青龙奖颁奖礼各自携“前任”亮相掀回忆杀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Lts2b-hy--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_hyun-bin-son-yejin.jpg%3Fitok%3DgwJWyW9Q&q=75)
+
+青龙奖夫妻合体！孙艺真甜喊玄彬“我老公” 感叹：以后还有可能再发生这种事吗
+
+![青龙奖夫妻合体！孙艺真甜喊玄彬“我老公” 感叹：以后还有可能再发生这种事吗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XZYANy8A--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_son-ye-jin-hyun-bin-1.jpg%3Fitok%3Dgh-dwtJu&q=75)
+
+玄彬、孙艺真青龙奖再同台！打手印仪式预告典礼高潮
+
+![玄彬、孙艺真青龙奖再同台！打手印仪式预告典礼高潮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Q-Q2MnEo--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F27%2F20261027_ent_hyun-bin-son-ye-jin-1.jpg%3Fitok%3DMkytNxpT&q=75)
+
+孙艺真婚后首演19禁诱惑池昌旭！放闪亲揭老公玄彬的反应
+
+![孙艺真婚后首演19禁诱惑池昌旭！放闪亲揭老公玄彬的反应](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_K92iEGk--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F30%2F20260930_ent_son-ye-jin-1.jpg%3Fitok%3D3m_JR6X4&q=75)
+
+玄彬背后“怒瞪”孙艺真、池昌旭？她逗趣留言笑翻网友
+
+![玄彬背后“怒瞪”孙艺真、池昌旭？她逗趣留言笑翻网友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--d0MejJN4--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F23%2F20260923_ent_hyun_bin_son_yejin_01.jpg%3Fitok%3DSmen5vng&q=75)
+
+![孙艺真在家育儿累垮！玄彬私下陪练戏超甜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kcxhc04y--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F09%2F23%2F20250923_ent_son-ye-jin_01.jpg%3Fitok%3D7neEfRS7&q=75)
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+新片上映：Violent Night 2
+
+Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[玄彬、孙艺真东京约会被偶遇，夫妻真实日常藏不住！](https://www.8world.com/jk-zone/hyun-bin-son-yejin-3362746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+*2026-12-07*
+
+今年圣诞节，想在家轻松准备一桌丰盛大餐，又不想花太多时间下厨？RE&S集团推出超过20款日式圣诞外带美食，从圣诞树造型寿司拼盘、日式炖牛肉，到Mister Donut与KITKAT联手打造的限定甜甜圈，让你轻松在家举办一场充满日式风味的圣诞派对！今年的圣诞系列集合Ichiban Boshi、Kuriya Japanese Market、Mister Donut及Gokoku Japanese Bakery旗下美食，单点菜色从$28.90起，还有适合亲友聚餐的节庆套餐，以及可以亲手组装的甜甜圈圣诞树，让圣诞餐桌变得更加吸睛。圣诞树变寿司拼盘！还有火腿马铃薯沙拉
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EHgByqLS--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5F0BAWYq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-14.jpg%3Fitok%3DsmcOtp-h&q=75)
+
+今年圣诞节，想在家轻松准备一桌丰盛大餐，又不想花太多时间下厨？RE&S集团推出超过20款日式圣诞外带美食，从圣诞树造型寿司拼盘、日式炖牛肉，到Mister Donut与KITKAT联手打造的限定甜甜圈，让你轻松在家举办一场充满日式风味的圣诞派对！
+
+今年的圣诞系列集合Ichiban Boshi、Kuriya Japanese Market、Mister Donut及Gokoku Japanese Bakery旗下美食，单点菜色从$28.90起，还有适合亲友聚餐的节庆套餐，以及可以亲手组装的甜甜圈圣诞树，让圣诞餐桌变得更加吸睛。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GUtrpG3Y--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-1.jpeg%3Fitok%3DHowWifry&q=75)
+
+圣诞节少不了圣诞树，但你看过可以吃的圣诞树吗？
+
+今年RE&S集团特别推出两款圣诞树造型的节庆料理，让熟悉的美食换上可爱的圣诞装扮。
+
+其中， “Christmas Tree Merry Maki Sushi Platter”（$48.90） 将多款人气寿司排列成圣诞树造型，搭配色彩缤纷的寿司卷，让整盘料理充满节庆气息。由于拼盘中的大部分寿司都采用熟食食材，也特别适合一家大小一起享用。
+
+另一款 “Christmas Tree Smoked Virginia Ham with Potato Salad”（$28.90） ，则把经典的烟熏火腿与马铃薯沙拉装进圣诞树造型餐盘中，为传统圣诞料理增添趣味。
+
+两款料理不仅适合圣诞聚餐，也能成为餐桌上的拍照亮点。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3BvwyVF1--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-2.jpeg%3Fitok%3D0qF2to7-&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_rXgdpn6--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-3.jpeg%3Fitok%3Dr9-NPCDG&q=75)
+
+喜欢日本料理的朋友，今年也有多款适合分享的寿司及海鲜拼盘可以选择。
+
+其中， “Jolly Sushi Platter”（$56.90） 集合48件寿司，包括鳗鱼、玉子烧及明太子三文鱼等人气口味，中央还以三文鱼片摆成玫瑰花造型，精致又吸睛。
+
+三文鱼爱好者则可以选择 “Ultimate Salmon Sushi Platter”（$69.90） ，一盒集合42件寿司，适合与亲友一起分享。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--r8ayHu-g--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-4.jpeg%3Fitok%3DQPzq5mAD&q=60)
+
+想吃得更精致，不妨试试 “Truffle Somen with Ikura & Hotate”（$58.90） 。
+
+这道料理以冰凉的日式素面搭配松露、海胆酱、北海道扇贝、三文鱼卵及真正的蟹肉，结合浓郁鲜味与清爽口感，为圣诞餐桌增添一份高级日式风味。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7YEkWmbG--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-5.jpg%3Fitok%3DhqQ58iDa&q=75)
+
+想让圣诞聚餐多一点互动乐趣？今年还有一款可以让你亲手制作的特别料理！
+
+“DIY Self-Heating Ikura & Mango Seafood Kueh Pie Tee”（$58.90） 将本地熟悉的小金杯重新演绎成日式海鲜版本。
+
+这款料理附有自热装置，可将萝卜馅料加热，再由你自行把温热的馅料放入酥脆的小金杯中。
+
+接着加入融合芒果的海鲜沙拉，里面有油甘鱼、蟹肉、虾、三文鱼、章鱼、扇贝及飞鱼卵等丰富食材，最后再铺上晶莹剔透的三文鱼卵。
+
+一口咬下，可以同时品尝到酥脆外壳、温热萝卜及清爽海鲜的不同口感，也让大家在聚餐时多了一项有趣的DIY体验。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VSBp8Xc5--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-6.jpg%3Fitok%3DUsqihux4&q=75)
+
+除了寿司，RE&S集团也准备了一系列热腾腾的日式主菜，让圣诞大餐更加丰盛。
+
+其中一大亮点，就是 “Kichi Kichi Kyoto Beef Stew”（$75.90） 。
+
+这道京都风味炖牛肉由日本知名厨师Motokichi Yukimura创作。他正是凭借独特蛋包饭料理及表演风格在网络爆红的京都Kichi Kichi Omurice主厨。
+
+今年圣诞节，不用飞到日本，也能把这位人气主厨创作的炖牛肉带回家享用。
+
+其他节庆主菜还包括明太子焗海鲜意大利面 “Baked Seafood Mentaiko Pasta”（$43.90） 、日式叉烧炒饭 “Japanese Chashu Fried Rice”（$43.90） ，以及搭配杏鲍菇酱汁的烤鸡 “Roasted Chicken with Eringi Mushroom Sauce”（$59.90） 。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ikskZ79U--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-7.jpg%3Fitok%3DEmhzJs7f&q=75)
+
+喜欢猪肉料理的朋友，可以选择焦糖苹果酱猪颈肉 “Pork Collar in Caramelised Apple Sauce”（$66.90） ；海鲜爱好者则可品尝柚子芥末酱焗三文鱼 “Baked Salmon with Yuzu Mustard Sauce” （$72.90）。
+
+如果不想烦恼要搭配什么菜色，也可以直接选择RE&S集团推出的5款圣诞外带套餐，价格从$138至$238。
+
+适合小型聚会的 “Santa Delight”（$138） ，包含烟熏火腿马铃薯沙拉、三文鱼卵芒果海鲜小金杯，以及杏鲍菇酱烤鸡。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--y1mC-YBT--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-8.jpg%3Fitok%3DnUpXDGSY&q=75)
+
+“Seasonal Treat”（$148） 则以烟熏火腿马铃薯沙拉，搭配48件Jolly寿司拼盘及柚子芥末酱焗三文鱼。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KQxB-yqB--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-9.jpg%3Fitok%3DRjSweGeD&q=75)
+
+如果家里有更多人一起庆祝，可以考虑 “Merry Party”（$178） ，集合火腿马铃薯沙拉、海鲜小金杯、烤鸡及明太子焗海鲜意大利面。
+
+“Magical Moments”（$188） 则以火腿马铃薯沙拉、海鲜小金杯、日式叉烧炒饭及焗三文鱼组成。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PHWJYNWD--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-10.jpg%3Fitok%3D3VFImneo&q=75)
+
+想准备更丰盛的圣诞大餐，还有 “X'mas Xtravaganza”（$238） ，一次集合5道料理，包括圣诞树寿司拼盘、烟熏火腿马铃薯沙拉、海鲜小金杯、日式叉烧炒饭及京都炖牛肉，让亲友聚餐更加热闹。
+
+今年Mister Donut Singapore首次携手KITKAT推出3款圣诞限定甜甜圈，以圣诞花环及节庆装饰为灵感，打造充满圣诞气息的甜蜜新品。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--h7Of8pm7--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-11.jpeg%3Fitok%3D_Vw9tEIi&q=75)
+
+“Holly Berry Wreath” 采用Mister Donut招牌Q弹甜甜圈，裹上草莓巧克力，再搭配香脆的KITKAT巧克力威化棒，呈现红色圣诞花环般的可爱造型。
+
+“Frosty Choco Bauble” 则以松软甜甜圈包裹浓郁KITKAT巧克力酱，再裹上一层雪白巧克力，仿佛一颗覆满白雪的圣诞装饰球。
+
+喜欢薄荷巧克力的朋友，可以试试 “Merry Mint Garland” ，以Q弹甜甜圈夹入薄荷风味KITKAT巧克力酱，外层再裹上薄荷巧克力，带来清凉香甜的滋味。
+
+3款限定甜甜圈在Mister Donut门店单个售价 $3.50 ，也可以通过Ichiban Boshi及Kuriya Japanese Market的圣诞外带订购渠道，购买6件装圣诞组合（$21），每种口味各有两件。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5KNamXYl--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-12.jpg%3Fitok%3Dcp-JBRTT&q=75)
+
+今年最有趣的圣诞甜点，莫过于Mister Donut推出的 “Christmas Donut Tree” ！
+
+只要购买售价$8.80的圣诞甜甜圈树展示架（Christmas Donut Tree Stand），就可以把自己喜欢的Mister Donut甜甜圈层层摆放，组装成一棵可以吃的圣诞树。
+
+展示架采用DIY组装设计，可以搭配圣诞限定甜甜圈或其他经典口味，自由打造专属的甜甜圈圣诞树。建议使用4盒6件装甜甜圈，让整棵圣诞树看起来更加丰盛。
+
+无论是作为圣诞派对的甜点中心装饰，还是与家人朋友一起动手组装，都能为聚餐增添乐趣！
+
+要注意的是，甜甜圈树展示架须另外购买，并不包含在6件装甜甜圈组合内。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--g7EnJvsC--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_re-s-13.jpeg%3Fitok%3Dos6daKf5&q=75)
+
+喜欢日式烘焙甜点的朋友，也可以留意Gokoku Japanese Bakery的圣诞限定系列。
+
+今年品牌推出3款圣诞树桐蛋糕（Log Cake），每款售价 $52.90 ，包括巧克力口味的 “Chocolate Noël” 、草莓风味的 “Strawberry Velvet” ，以及带有清新柚子香气的 “Yuzu Meringue” 。
+
+此外，还有适合聚餐分享的 “Mochi Fruit Parade”（$15.90） ，以小巧的水果麻糬为圣诞餐桌增添甜蜜滋味。
+
+RE&S集团的圣诞外带系列已开放预订，订购截止日期为12月31日，取餐日期则从11月10日至2027年1月3日。
+
+Gokoku Japanese Bakery推出圣诞树桐蛋糕早鸟优惠，只要在12月10日或之前订购，即可享有15%折扣。
+
+&Rewards会员则可获得一张$5圣诞礼券，在12月10日或之前购买符合条件的圣诞商品时使用，无最低消费要求，但不适用于套餐及甜点。
+
+DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200减$20，消费满$250则可减$30，优惠适用于符合条件的线上及实体店订单。
+
+想在家轻松准备一场日式圣诞派对，可以浏览 RE&S圣诞外带订购网站 ，或前往参与活动的Ichiban Boshi及Kuriya Japanese Market门店了解详情。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起](https://www.8world.com/food/res-group-serves-up-more-than-20-ways-to-feast-this-christmas-3362741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 健身房遭偷拍、录音喘气声，刘宇宁开直播怒呛“变态”！
 
 *2026-12-07*
@@ -1557,76 +1777,6 @@ JE庞琂予也坦言，无论创作初衷是什么，都不应该让大家感到
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
-
-*2026-12-03*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EHgByqLS--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
-
-圣诞请客最怕忙到没时间跟客人聊天。Swissbake今年连同姐妹品牌ZAC Butchery推出“The Heart of Your Festive Table”圣诞系列，清真认证的应节食品，从烤肉、配菜到树桐蛋糕一应俱全，还备好3款套餐，让你少花时间准备、多花时间陪客。圣诞系列即日起在 www.portopantry.com 接受预订，12月7日至27日送货或自取，最迟须在12月23日前下单，且须至少提前4个工作日订。
-
-![烤牛肉肋眼（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3BlVIE2W--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-1.jpg%3Fitok%3DLFnttH6S&q=75)
-
-![烤羊架（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5vqi30SI--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-2.jpg%3Fitok%3DY0UeuBOv&q=75)
-
-![烤卡真鸡（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--41VPuzFu--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-3.jpg%3Fitok%3DiyxNt7Ho&q=75)
-
-![鸡肉千层面（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2wnMmmez--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-4.jpg%3Fitok%3DoJ3qkqEF&q=75)
-
-ZAC Butchery的 烤牛肉肋眼（1.5kg，$168） 用澳大利亚牛肋眼以香料调味后烤制，配浓郁demi-glace酱，切开粉嫩多汁，是整桌最稳的“镇场”菜。 烤羊架（1kg，$158） 同样来自澳洲，裹上buffalo香料，辛香够劲，适合想一次上两种肉的场合。想换口味， 烤卡真鸡（1.8kg，$72） 配蔓越莓鸡肉馅，香料带出的咸香和蔓越莓的酸甜很搭，是整桌重肉之间的清爽调剂。 鸡肉千层面（1kg，$38） 则是稳妥的饱肚选项，适合人多、菜色要铺满桌的聚会。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--w8SKA4fl--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-5.jpg%3Fitok%3DqnApQbuS&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--F2z5vQV_--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-6.jpg%3Fitok%3DG3n2IekH&q=75)
-
-配菜方面， 藜麦蔓越莓沙拉（450g，$15） 走清爽路线，柑橘酸香、蔓越莓甜和坚果脆感，刚好平衡烤肉的油腻。 蜂蜜烤番薯配焦糖核桃（450g，$15） 则偏暖甜，番薯的自然甜味配焦糖核桃，和咸香烤肉一起吃很顺口。两款都属“看起来不起眼、吃起来会续盘”的类型。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DivS_0ZH--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-7.jpg%3Fitok%3Dhcfo8T1d&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kHSse1dv--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-8.jpg%3Fitok%3D9mXHZwbc&q=75)
-
-甜点收尾有两款树桐蛋糕： 浓郁巧克力树桐蛋糕（650g，$78） 走经典路线，巧克力和圣诞的搭配不会出错； 魔法抹茶芋头树桐蛋糕（530g，$78） 把抹茶和芋头凑在一起，茶香和芋泥的绵密感意外合拍，想尝鲜的可以选它。另外还有蔓越莓柠檬水果蛋糕和巧克力橙子水果蛋糕（各340g，$28），适合小聚会、送礼或下午茶。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HinBG-cr--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-9.jpg%3Fitok%3DcufTpGi_&q=65)
-
-Holiday Classic（图：商家提供）
-
-不想伤脑筋配菜的话，3款套餐直接解决。 Holiday Classic（$248，原价$294） 适合2至4人，有烤火鸡、鸡肉千层面、两款沙拉和一款树桐蛋糕，是小家庭过节的经典配置。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hIBwgicY--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-10.jpg%3Fitok%3DnLx7Fp2X&q=75)
-
-Merry Gathering（图：商家提供）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9sJllDOr--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_swissbake-11.jpg%3Fitok%3Dp8jqnT4d&q=75)
-
-Ultimate Joy（图：商家提供）
-
-Merry Gathering（$298，原价$348） 适合4至6人，主打烤卡真鸡和烤牛肉肋眼双肉，配两款沙拉和一款树桐蛋糕，肉量更足。想再丰盛一点， Ultimate Joy（$418，原价$506） 同样4至6人，一次上烤卡真鸡、烤羊架和烤牛肉肋眼三款肉，配两款沙拉和一款树桐蛋糕，适合喜欢摆满一桌、每样都想尝的场合。3款套餐最多可省$88。
-
-订单每地点收$25，满$180免运费；送货到Tuas和Sentosa加收$10，指定时段送货，每地点加收$35。
-
-![最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fpPiIMLK--%2Fc_crop%2Ch_907%2Cw_1613%2Cx_1%2Cy_146%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-kam-heong-turkey.jpg%3Fitok%3DTsVUQdRG&q=75)
-
-![The Peranakan限量推出正宗娘惹风味烤火鸡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ACqjQhaF--%2Fc_crop%2Ch_576%2Cw_1024%2Cx_0%2Cy_24%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_food_the-peranakan-turkey.jpeg%3Fitok%3DpAHzV2J8&q=75)
-
-![异国相遇、远嫁法国、携手创业，卓僡仪让葡萄酒的醇香飘进新加坡人的生活](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5nf_aXYx--%2Fc_crop%2Ch_864%2Cw_1536%2Cx_0%2Cy_159%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_food_sarah-toh-talks-about-french-wines_01.jpeg%3Fitok%3D4Kz60lWE&q=75)
-
-![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PTF_0XDG--%2Fc_crop%2Ch_962%2Cw_1711%2Cx_1%2Cy_195%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起](https://www.8world.com/food/swissbake-christmas-2026-festive-collection-3358051)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1923,52 +2073,6 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[海南宝剩余三间餐馆全关？樟宜机场过境区咖啡吐司店照常营业](https://www.8world.com/food/the-hainan-story-closes-remaining-restaurants-3360371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 食谱：咸鱼炒豆芽
-
-*2026-12-03*
-
-材料：食油/2汤匙蒜蓉/1汤匙红色指天椒（切碎）/1条咸鱼(去骨、切细条）/10cm炸豆腐（切条）/2块豆芽（去根、洗净沥干）/500g青葱（切段）/6棵鱼露/2茶匙胡椒粉/适量白糖/少许做法：1. 锅中加入食油，以中火加热。放入蒜蓉，炒至微微金黄色，散发香味。2. 加入指天椒碎和咸鱼条继续翻炒至咸鱼香气充分释放，表面略带金黄色。3. 放入切好的炸豆腐条轻轻翻炒4. 转大火，加入豆芽快速翻炒，让豆芽均匀受热。5. 加入青葱段和鱼露，速翻炒1分钟，让所有食材充分混合。6. 撒入适量的胡椒粉，也可加入少许白糖平衡咸味。7. 在豆芽炒至刚好熟透，仍保持爽脆时，即可关火盛盘。
-
-《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！
-
-戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
-
-3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DXo_EDc---%2Fc_crop%2Ch_607%2Cw_1080%2Cx_0%2Cy_81%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_food_fried-bean-sprouts-recipe.jpeg%3Fitok%3DLToUqxFh&q=75)
-
-（食谱、图：Mr. Peter Cooking Show FB）
-
-食油/2汤匙蒜蓉/1汤匙红色指天椒（切碎）/1条咸鱼(去骨、切细条）/10cm炸豆腐（切条）/2块豆芽（去根、洗净沥干）/500g青葱（切段）/6棵鱼露/2茶匙胡椒粉/适量白糖/少许
-
-1. 锅中加入食油，以中火加热。放入蒜蓉，炒至微微金黄色，散发香味。2. 加入指天椒碎和咸鱼条继续翻炒至咸鱼香气充分释放，表面略带金黄色。3. 放入切好的炸豆腐条轻轻翻炒4. 转大火，加入豆芽快速翻炒，让豆芽均匀受热。5. 加入青葱段和鱼露，速翻炒1分钟，让所有食材充分混合。6. 撒入适量的胡椒粉，也可加入少许白糖平衡咸味。7. 在豆芽炒至刚好熟透，仍保持爽脆时，即可关火盛盘。
-
-![食谱：凉拌酸辣豆芽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DlOM-mUi--%2Fc_crop%2Ch_845%2Cw_1503%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2024%2F08%2F26%2F20240826_ls_food_sour-spicy-bean-sprouts-recipe.jpg%3Fitok%3Dg-gbHuHj&q=75)
-
-![食谱：咸鱼煎肉饼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3CebB_sk--%2Fc_crop%2Ch_248%2Cw_442%2Cx_0%2Cy_32%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F01%2F23%2F20260123_ls_food_pan-fried-pork-patty-with-salted-fish-recipe.jpg%3Fitok%3D5vDW4Y-G&q=75)
-
-![食谱：梅香咸鱼肉饼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--D0m9Sx9B--%2Fc_crop%2Ch_654%2Cw_1163%2Cx_1%2Cy_28%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2024%2F11%2F08%2F20241108_ls_food_salt-fish-meat-cake-recipe.jpg%3Fitok%3Dc_P7ppq-&q=75)
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
-新片上映：Violent Night 2
-
-Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[食谱：咸鱼炒豆芽](https://www.8world.com/food/fried-bean-sprouts-recipe-3359021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

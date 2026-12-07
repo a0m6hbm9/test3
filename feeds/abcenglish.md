@@ -1,3 +1,53 @@
+## No restrictions as Australia lets Green off the leash
+
+*2026-12-07*
+
+Despite not bowling in a competitive match for months there will be no limits placed on Cameron Green with ball in hand during Australia's looming Test match against New Zealand.
+
+> 原文出處：[No restrictions as Australia lets Green off the leash](https://www.abc.net.au/news/2026-12-07/cameron-green-australia-new-zealand-first-test/107472104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Big Build bureaucrat denies memory of key decisions at royal commission
+
+*2026-12-07｜Antonia O'Flaherty and Costa Haritos*
+
+Corey Hannett has told the royal commission he has no memory of threatening to withhold future contracts if a construction boss did not negotiate with the CFMEU.
+
+> 原文出處：[Big Build bureaucrat denies memory of key decisions at royal commission](https://www.abc.net.au/news/2026-12-07/big-build-royal-commission-wrap-corey-hannett-cfmeu/107471924)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Hundreds of residents without power as Perth swelters, storms on horizon
+
+*2026-12-07｜Tabarak Al Jrood and Lauren Smith*
+
+Hundreds of people are without power with spot fires igniting across Perth as the city sweltered through its hottest day since February.
+
+> 原文出處：[Breaking: Hundreds of residents without power as Perth swelters, storms on horizon](https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man guilty over violent home invasion linked to High Court immigration ruling
+
+*2026-12-07｜David Weber*
+
+A jury finds Joel Leslie Painter guilty of attacking a cancer-stricken woman, after his accomplices were released from immigration detention.
+
+> 原文出處：[Man guilty over violent home invasion linked to High Court immigration ruling](https://www.abc.net.au/news/2026-12-07/joel-leslie-painter-guilty-over-girrawheen-home-invasion/107471618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man convicted for racially abusing Jase Burgoyne on social media
+
+*2026-12-07*
+
+A Victorian man has been convicted for online racial abuse of Port Adelaide's Burgoyne on an anonymous Instagram account after a match in 2025.
+
+> 原文出處：[Man convicted for racially abusing Jase Burgoyne on social media](https://www.abc.net.au/news/2026-12-07/port-adelaide-jase-burgoyne-racism-abuse-/107471814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Death of Chinese chef in New York sparks anger, calls to protect immigrants
 
 *2026-12-07｜Xiaoning Mo*
@@ -18,13 +68,13 @@ Victorian detectives close an investigation into an allegation by Australian act
 
 
 ---
-## Breaking: Child dies after car drives off cliff in NSW Blue Mountains
+## Child dies after car drives off cliff in NSW Blue Mountains
 
 *2026-12-07*
 
 A child has died after a car dove off a cliff and down an embankment at a lookout in the NSW Blue Mountains.
 
-> 原文出處：[Breaking: Child dies after car drives off cliff in NSW Blue Mountains](https://www.abc.net.au/news/2026-12-07/nsw-car-drives-off-cliff-down-embankment-at-hawkesbury-heights/107471622)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Child dies after car drives off cliff in NSW Blue Mountains](https://www.abc.net.au/news/2026-12-07/nsw-car-drives-off-cliff-down-embankment-at-hawkesbury-heights/107471622)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -162,7 +212,7 @@ Glenn Gary Cameron sexually attacked eight women on nights between 1991 and 1993
 
 *2026-12-07｜Jarrod Whittaker*
 
-A 34-year-old man is charged with one count of murder after human remains were found at a property south-east of Melbourne on Saturday.
+A 34-year-old man has been charged with one count of murder after human remains were found at a property south-east of Melbourne on Saturday.
 
 > 原文出處：[Man charged with murder after human remains found in Victoria's south-east](https://www.abc.net.au/news/2026-12-07/man-charged-with-murder-after-human-remains-found-lang-lang/107468800)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -195,53 +245,3 @@ From carols to special concerts and programs marking the season, enjoy music for
 Queensland's premier has not committed to revealing the cost of any 2032 Olympic and Paralympic Games venues, including the new Brisbane stadium, before the next election.
 
 > 原文出處：[Qld premier deflects questions over cost of 2032 Olympic venues](https://www.abc.net.au/news/2026-12-07/olympic-venues-brisbane-2032-cost/107470006)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Cost among reasons against compulsory voting in SA council elections
-
-*2026-12-07｜George Yankovich*
-
-South Australian mayors are divided on supporting compulsory council voting but have not ruled out further talks about the thorny question.
-
-> 原文出處：[Cost among reasons against compulsory voting in SA council elections](https://www.abc.net.au/news/2026-12-07/lga-sa-rejects-mandatory-voting-council-election/107468798)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Eight of China's 'incredible' terracotta warriors on display in Canberra
-
-*2026-12-07｜Lily Nothling*
-
-A collection of China's terracotta warriors, considered among the most stunning archaeological finds of modern times, has gone on display in Canberra as part of a major cultural exchange.
-
-> 原文出處：[Eight of China's 'incredible' terracotta warriors on display in Canberra](https://www.abc.net.au/news/2026-12-07/act-china-terracotta-warriors-national-museum-exhibition/107468652)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Hill believes AFL has turned a corner with Indigenous numbers
-
-*2026-12-07*
-
-On the back of a "crazy" rookie draft, St Kilda veteran and Indigenous leader Brad Hill believes the AFL has turned things around after a declining number of Indigenous players in recent years.
-
-> 原文出處：[Hill believes AFL has turned a corner with Indigenous numbers](https://www.abc.net.au/news/2026-12-07/brad-hill-indigenous-afl-training-session-numbers-career-length/107470714)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Memorial marks 25 years since Janine Vaughan's disappearance
-
-*2026-12-07｜Hamish Cole and Alex James*
-
-The family of the 31-year-old held a ceremony and unveiled a plaque in Bathurst on Monday, to mark 25 years since her disappearance.
-
-> 原文出處：[Memorial marks 25 years since Janine Vaughan's disappearance](https://www.abc.net.au/news/2026-12-07/janine-vaughan-missing-25-year-anniversary-memorial-bathurst/107460690)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Melbourne high school teacher charged with child sex offences
-
-*2026-12-07｜Olivia Jenkins*
-
-In a letter to parents, Wellington Secondary College says a former humanities teacher at the school has been barred from working after being charged with child sexual offences.
-
-> 原文出處：[Melbourne high school teacher charged with child sex offences](https://www.abc.net.au/news/2026-12-07/ashley-stewart-child-sex-offence-allegations-wellington/107470726)｜授權：版權屬澳洲廣播公司（ABC）及公眾
