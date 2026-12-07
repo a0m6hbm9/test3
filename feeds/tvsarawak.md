@@ -1,3 +1,39 @@
+## 鼓声激荡弦音悠扬 节令鼓Sape跨界交融 - TVS
+
+*2026-12-07*
+
+（古晋8日讯）当充满力量的二十四节令鼓，遇上悠扬独特的砂传统乐器沙贝，会擦出怎样的音乐火花？
+
+在 2026 年 12 月 5 日至 6 日举行的 HyperFreedom 音乐节上， Drum Talker Percussion 携手古晋中华第一中学二十四节令鼓队及 SJ Borneo 展开跨界音乐合作，将二十四节令鼓与砂传统音乐元素巧妙结合，以鼓声与弦音交织出独具特色的舞台演出，展现砂多元文化的艺术魅力。
+
+此次演出以二十四节令鼓强劲鲜明的节奏为主轴，融入沙贝富有民族特色旋律，通过不同音乐元素交汇与融合，呈现传统与现代相互碰撞的艺术效果。
+
+鼓声气势磅礴，弦音悠扬婉转，两种风格迥异的音乐元素在舞台上相互呼应，为观众带来耳目一新的听觉体验。
+
+演出过程中， Drum Talker Percussion 与古晋中华第一中学二十四节令鼓队鼓手们，以充满力量的击鼓技巧、鲜明节奏变化及富有张力的肢体动作，展现二十四节令鼓独有艺术感染力。
+
+同时， SJ Borneo 的沙贝演奏者则以传统弦乐器独特的音色，为整场演出注入浓厚的砂本土文化气息。鼓与弦之间交错配合，不仅丰富了音乐层次，也让不同文化背景的艺术元素在同一舞台上产生共鸣。
+
+这次三方合作不仅是一场不同乐器之间的音乐交流，更是一次跨文化艺术融合的尝试。通过结合二十四节令鼓与沙贝，演出突破传统单一乐器表演形式，为传统音乐注入现代舞台元素，探索本土文化艺术更多元发展可能。
+
+对 Drum Talker Percussion 及古晋中华第一中学二十四节令鼓队而言，这次演出也是一次难得艺术交流与舞台实践机会。通过与不同音乐领域演奏者合作，年轻鼓手得以接触多元音乐文化、拓展艺术视野，并从中探索二十四节令鼓在当代舞台上的创新表现方式。
+
+此次在 HyperFreedom 音乐节的跨界演出，不仅让观众感受到鼓声与弦音交织的独特魅力，也进一步展现砂多元文化所蕴含的艺术潜力。
+
+当传统鼓艺遇上本土弦乐，碰撞的不只是节奏与旋律，更是不同文化之间的交流与共鸣。
+
+Drum Talker Percussion 与古晋中华第一中学二十四节令鼓队期望，未来能继续推动更多跨界合作，让传统艺术以创新形式走进大众视野，并透过音乐向更多人展现砂丰富多元文化特色。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-9.44.53-PM.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-9.44.54-PM-2.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-9.44.54-PM.jpeg&q=75)
+
+> 原文出處：[鼓声激荡弦音悠扬 节令鼓Sape跨界交融 - TVS](https://www.tvsarawak.my/2026/12/08/%e9%bc%93%e5%a3%b0%e6%bf%80%e8%8d%a1%e5%bc%a6%e9%9f%b3%e6%82%a0%e6%89%ac-%e8%8a%82%e4%bb%a4%e9%bc%93sape%e8%b7%a8%e7%95%8c%e4%ba%a4%e8%9e%8d/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 军机运毒案迎新进展 警方公布照片缉主谋 - TVS
 
 *2026-12-07*
@@ -102,27 +138,33 @@
 
 
 ---
-## 【SPM泄题案】3教师遭提控上庭 - TVS
+## Polis edar gambar ahli politik dipercayai dalang seludup dadah guna aset TUDM - TVS
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-4-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-16.37.37-e1796632777247.jpeg&q=75)
 
-（怡保7日讯）涉嫌涉及大马教育文凭（SPM）考试试卷泄题案的3名男教师，今天在怡保地庭被控。3人共面对24项控状，惟他们均否认有罪。
+SUBANG, 7 Dis : Seorang ahli politik tempatan yang dipercayai menjadi dalang sindiket penyeludupan dadah menggunakan aset ketenteraan Tentera Udara Diraja Malaysia (TUDM) dikenal pasti antara tiga suspek utama yang melarikan diri ke luar negara.
 
-3名被告分别是59岁的阿里瓦拉甘、48岁的安巴南丹以及47岁的莫哈末阿兹哈。每人各面对8项控状。
+Ketua Polis Negara, Tan Sri Mohd Khalid Ismail berkata, individu berkenaan dikenali sebagai Devid Udin, 47, manakala dua lagi suspek ialah pasangan suami isteri, Nadzrib Faisal dan Nurulaida Jamaludin, 34.
 
-根据控状，首名被告阿里瓦拉甘是在《1972年官方机密法令》第8(1)(d)(iii)条文下被控8项罪名；至于安巴南丹与莫哈末阿兹哈，则各自在相同条文下被控8项罪名，并与该法令第14(c)条文同读。
+Menurutnya, ketiga-tiga suspek dipercayai meloloskan diri ke luar negara sebaik sahaja pihaknya melancarkan operasi tangkapan terhadap rangkaian anggota sindiket terbabit.
 
-一旦罪名成立，被告可被判处不少于1年及不超过7年监禁。
+“(Suspek) pertama dikenali sebagai Devid Udin yang dipercayai bertindak sebagai dalang utama sindiket dan telah meloloskan diri ke luar negara.
 
-控状指，三名嫌犯在2026年11月16日至30日期间，在怡保彬如国中的考试保险库内犯下有关行为。
+“Dua lagi individu pula berperanan sebagai koordinator yang menyelaraskan urusan kemasukan dan pengedaran dadah, bukan sahaja di dalam negara, malah ke luar negara,” jelasnya pada sidang media di Pangkalan Udara Subang, di sini, hari ini.
 
-法官基于案件所涉及的情况相当特殊，因此驳回三名被告的保释申请，并将他们押往华都牙也监狱候审。案件择定明年1月27日过堂。
+Turut hadir, Panglima Angkatan Tentera, Jeneral Tan Sri Malek Razak Sulaiman; Panglima Tentera Udara, Jeneral Tan Sri Muhamad Norazlan Aris; serta Pengarah Jabatan Siasatan Jenayah Narkotik (JSJN) Bukit Aman, Datuk Seri Hussein Omar Khan.
 
-这起泄题事件影响全国超过42万名SPM考生，6个科目试卷必须安排重考。 考试局已择定这6个受影响科目将在2027年1月11日至18日重考。
+Sehubungan itu, Mohd Khalid berkata, PDRM dan Angkatan Tentera Malaysia (ATM) akan memperkukuh kerjasama dengan agensi penguat kuasa luar negara bagi mengesan dan menahan ketiga-tiga suspek berkenaan untuk dibawa ke muka pengadilan.
 
-> 原文出處：[【SPM泄题案】3教师遭提控上庭 - TVS](https://www.tvsarawak.my/2026/12/07/%e3%80%90spm%e6%b3%84%e9%a2%98%e6%a1%88%e3%80%913%e6%95%99%e5%b8%88%e9%81%ad%e6%8f%90%e6%8e%a7%e4%b8%8a%e5%ba%ad/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+Dalam perkembangan sama, beliau memaklumkan seramai 26 individu telah ditahan setakat hari ini, merangkumi sembilan pegawai dan anggota TUDM, dua anggota penjara, seorang pegawai kastam serta 14 orang awam.
+
+“Daripada jumlah itu, lapan suspek telah dituduh mengikut Seksyen 39B Akta Dadah Berbahaya 1952, manakala enam lagi disiasat di bawah Akta Dadah Berbahaya (Langkah-Langkah Pencegahan Khas) 1985,” katanya.
+
+Keseluruhan rampasan dadah dalam kes berprofil tinggi itu dianggarkan seberat 1,136 kilogram dengan nilai pasaran mencecah RM56.88 juta.-TVS.
+
+> 原文出處：[Polis edar gambar ahli politik dipercayai dalang seludup dadah guna aset TUDM - TVS](https://www.tvsarawak.my/2026/12/07/polis-edar-gambar-ahli-politik-dipercayai-dalang-seludup-dadah-guna-aset-tudm/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -177,36 +219,6 @@ Sbeih merupakan komander kelima yang mengetuai briged itu sejak Israel melancark
 Sejak Oktober 2023, Israel melancarkan perang genosid di Gaza yang mengorbankan lebih 74,000 rakyat Palestin dan mencederakan lebih 176,000 yang lain, kebanyakannya wanita dan kanak-kanak, selain memusnahkan 90 peratus infrastruktur wilayah itu. Pelanggaran gencatan senjata yang berkuat kuasa sejak Oktober 2025 terus berlaku tanpa henti. -TVS
 
 > 原文出處：[Hamas sahkan ketua sayap tentera, tiga komander terkorban dalam serangan Israel - TVS](https://www.tvsarawak.my/2026/12/07/hamas-sahkan-ketua-sayap-tentera-tiga-komander-terkorban-dalam-serangan-israel/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Polis edar gambar ahli politik dipercayai dalang seludup dadah guna aset TUDM - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-16.37.37-e1796632777247.jpeg&q=75)
-
-SUBANG, 7 Dis : Seorang ahli politik tempatan yang dipercayai menjadi dalang sindiket penyeludupan dadah menggunakan aset ketenteraan Tentera Udara Diraja Malaysia (TUDM) dikenal pasti antara tiga suspek utama yang melarikan diri ke luar negara.
-
-Ketua Polis Negara, Tan Sri Mohd Khalid Ismail berkata, individu berkenaan dikenali sebagai Devid Udin, 47, manakala dua lagi suspek ialah pasangan suami isteri, Nadzrib Faisal dan Nurulaida Jamaludin, 34.
-
-Menurutnya, ketiga-tiga suspek dipercayai meloloskan diri ke luar negara sebaik sahaja pihaknya melancarkan operasi tangkapan terhadap rangkaian anggota sindiket terbabit.
-
-“(Suspek) pertama dikenali sebagai Devid Udin yang dipercayai bertindak sebagai dalang utama sindiket dan telah meloloskan diri ke luar negara.
-
-“Dua lagi individu pula berperanan sebagai koordinator yang menyelaraskan urusan kemasukan dan pengedaran dadah, bukan sahaja di dalam negara, malah ke luar negara,” jelasnya pada sidang media di Pangkalan Udara Subang, di sini, hari ini.
-
-Turut hadir, Panglima Angkatan Tentera, Jeneral Tan Sri Malek Razak Sulaiman; Panglima Tentera Udara, Jeneral Tan Sri Muhamad Norazlan Aris; serta Pengarah Jabatan Siasatan Jenayah Narkotik (JSJN) Bukit Aman, Datuk Seri Hussein Omar Khan.
-
-Sehubungan itu, Mohd Khalid berkata, PDRM dan Angkatan Tentera Malaysia (ATM) akan memperkukuh kerjasama dengan agensi penguat kuasa luar negara bagi mengesan dan menahan ketiga-tiga suspek berkenaan untuk dibawa ke muka pengadilan.
-
-Dalam perkembangan sama, beliau memaklumkan seramai 26 individu telah ditahan setakat hari ini, merangkumi sembilan pegawai dan anggota TUDM, dua anggota penjara, seorang pegawai kastam serta 14 orang awam.
-
-“Daripada jumlah itu, lapan suspek telah dituduh mengikut Seksyen 39B Akta Dadah Berbahaya 1952, manakala enam lagi disiasat di bawah Akta Dadah Berbahaya (Langkah-Langkah Pencegahan Khas) 1985,” katanya.
-
-Keseluruhan rampasan dadah dalam kes berprofil tinggi itu dianggarkan seberat 1,136 kilogram dengan nilai pasaran mencecah RM56.88 juta.-TVS.
-
-> 原文出處：[Polis edar gambar ahli politik dipercayai dalang seludup dadah guna aset TUDM - TVS](https://www.tvsarawak.my/2026/12/07/polis-edar-gambar-ahli-politik-dipercayai-dalang-seludup-dadah-guna-aset-tudm/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---

@@ -1,3 +1,53 @@
+## Prepare for pain if Trump's man pulls trigger on interest rates
+
+*2026-12-07｜Ian Verrender*
+
+Those with mortgages will watch the Reserve Bank closely today but it's an upcoming decision by the US Federal Reserve that will affect whether Australians have a happy economic new year.
+
+> 原文出處：[Prepare for pain if Trump's man pulls trigger on interest rates](https://www.abc.net.au/news/2026-12-08/verrender-column/107470308)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'How dare someone do that?' National racism inquiry to release findings
+
+*2026-12-07｜Dana Morse*
+
+A national inquiry into racism, hatred and violence towards First Nations people launched in the wake of an attempted terror attack at an Invasion Day rally in Perth this year will deliver its final report later today.
+
+> 原文出處：['How dare someone do that?' National racism inquiry to release findings](https://www.abc.net.au/news/2026-12-08/national-inquiry-racism-violence-targeting-first-nations-report/107460072)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Mortgage pain, rent rises and falling prices define 2026 housing market
+
+*2026-12-07｜Hanan Dervisevic and Adelaide Miller*
+
+The 2026 housing market has been a wild ride. Here's how different households fared at the end of the year.
+
+> 原文出處：[Mortgage pain, rent rises and falling prices define 2026 housing market](https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Australian man goes on trial in Pattaya suitcase murder case
+
+*2026-12-07｜Karishma Vyas*
+
+The trial of the Australian 45-year-old, who is accused of murdering a Thai girl aged 17 and hiding her body in a suitcase earlier this year, will begin today.
+
+> 原文出處：[Australian man goes on trial in Pattaya suitcase murder case](https://www.abc.net.au/news/2026-12-08/murder-trial-of-simon-carman-begins-in-thailand/107469402)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Older Australians bear the brunt as COVID cases jump 50 per cent
+
+*2026-12-07｜Rachel Carbonell*
+
+COVID-19 cases jumped by 51 per cent last month, but overall numbers are much lower than last year.
+
+> 原文出處：[Older Australians bear the brunt as COVID cases jump 50 per cent](https://www.abc.net.au/news/2026-12-08/covid-cases-up-51-per-cent/107471672)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Militant group blames Pakistani army for death of Australian man
 
 *2026-12-07*
@@ -195,53 +245,3 @@ Steve Georgallis will coach the New South Wales women's Origin team in 2027 afte
 Police have confirmed a 23-year-old male was one of two people who died after a fishing charter boat capsized amid "hazardous" conditions near Geelong on Sunday.
 
 > 原文出處：[Twenty-three-year-old man one of two dead in Barwon Heads boating tragedy](https://www.abc.net.au/news/2026-12-07/23-year-old-man-one-of-two-dead-in-barwon-heads-boating-tragedy/107471174)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Officer shot in alleged ambush thanks community for 'kindness'
-
-*2026-12-07｜Monty Jacka*
-
-Sergeant Michael Preshaw has released his first statement since being shot outside a Flinders Island police station in an alleged ambush.
-
-> 原文出處：[Officer shot in alleged ambush thanks community for 'kindness'](https://www.abc.net.au/news/2026-12-07/sergeant-michael-preshaw-flinders-island-statement/107471362)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man charged with murder after allegedly assaulting partner in Brisbane CBD
-
-*2026-12-07*
-
-The man was charged with murder, assault occasioning bodily harm, choking, suffocation or strangulation and deprivation of liberty as domestic violence offences.
-
-> 原文出處：[Man charged with murder after allegedly assaulting partner in Brisbane CBD](https://www.abc.net.au/news/2026-12-07/qld-man-charged-with-dv-murder-brisbane-cbd/107471566)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## No ‘instant fix’ for Whyalla steelworks with more taxpayer support coming
-
-*2026-12-07｜Thomas Kelsall*
-
-A major surplus has been delivered by the South Australian government as it presses on with negotiations over the Whyalla steelworks.
-
-> 原文出處：[No ‘instant fix’ for Whyalla steelworks with more taxpayer support coming](https://www.abc.net.au/news/2026-12-07/no-instant-fix-for-whyalla-steelworks-following-budget-update/107470618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Boy, 13, pleads guilty to two shooting incidents in suburban Perth
-
-*2026-12-07｜Lucy Murray*
-
-A 13-year-old boy pleads guilty to a drive-by shooting in the Perth suburb of Gosnells and an attempted shooting at an address in Mount Pleasant.
-
-> 原文出處：[Boy, 13, pleads guilty to two shooting incidents in suburban Perth](https://www.abc.net.au/news/2026-12-07/gosnells-drive-by-shooting-boy-pleads-guilty/107471546)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## More jobs to go and households to rein in spending in 2027, Treasury says
-
-*2026-12-07｜Tom Crowley*
-
-Treasury expects the unemployment rate will reach 5.25 per cent next financial year, equivalent to more than 100,000 job losses.
-
-> 原文出處：[More jobs to go and households to rein in spending in 2027, Treasury says](https://www.abc.net.au/news/2026-12-07/treasury-forecasts-high-unemployment-and-weaker-households/107470994)｜授權：版權屬澳洲廣播公司（ABC）及公眾

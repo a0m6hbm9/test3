@@ -294,24 +294,6 @@
 
 
 ---
-## 越南已建成10个AI数据中心
-
-*2026-12-04*
-
-目前，越南全国共有42个数据中心，设计总容量约为373兆瓦。这些数据中心全部由越南企业拥有。值得关注的是，越南已建成10个AI数据中心，隶属于Viettel、VNPT以及公安部国家数据中心等大型机构。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGdW37Y8UJ8rkdHgans--XX8J-EiPuD2kk4_qeYTS7rkw%2Faisua.jpg.webp&q=75)
-
-2026年12月01日星期二 21:14
-
-扩大国内外科学界在环境领域中的交流与合作
-
-“相约越南”科学协会同ICISE中心及河内科技大学（USTH）12月1日上午，在国际跨学科科学与教育中心（ICISE）配合举行第六届越南国际地球与环境科学会议（iVCEES-2026）开幕式。
-
-> 原文出處：[越南已建成10个AI数据中心](https://cn.nhandan.vn/article-post163768.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
 ## 推动越哈议会合作，拓展同中亚地区互联互通
 
 *2026-12-06*
@@ -327,24 +309,6 @@
 越南国会主席陈青敏12月7日在国会大厦会见于12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
 
 > 原文出處：[推动越哈议会合作，拓展同中亚地区互联互通](https://cn.nhandan.vn/article-post163862.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越共中央政治局、中央书记处与芹苴市委常委会举行工作会议【组图】
-
-*2026-12-04*
-
-12月4日，越共中央政治局、中央书记处在党中央总部与芹苴市委常委会举行工作会议，听取三地落实越共十四大决议、党中央及政治局、书记处各项决议和结论以及2025—2030年任期地方党代会决议首年执行情况的报告，并部署下一阶段任务。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTonO98UK9_PsiFeO_w9jRKI9b9iSRlbkAE9N5juNmcaNmpSGuuCuc32abQv4HaYqmq-jo81soLl2VthLteKlMvqXmtp7OBB3_2fd94877XzYCSU08c7RBjj78pJYhwIn2jxcbx8JKZUqCEow_0szO7N%2Fvna-potal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-thanh-uy-can-tho-1447.jpg.webp&q=75)
-
-2026年12月07日星期一 18:09
-
-越共中央总书记、国家主席苏林出席第82次全国公安会议【组图】
-
-越共中央总书记、国家主席苏林12月7日上午在河内出席第82次全国公安会议。
-
-> 原文出處：[越共中央政治局、中央书记处与芹苴市委常委会举行工作会议【组图】](https://cn.nhandan.vn/article-post163803.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -364,6 +328,24 @@
 
 
 ---
+## 越南老街推动与中国云南之间的跨境经济和物流合作
+
+*2026-12-06*
+
+老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。自2025年7月1日与安沛省合并后，老街省的发展空间进一步拓展，形成了从边境地区到沿内排—老街高速公路中游地区的连片发展格局。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpPpyxSd4m07QH2Z_WBRb0cRcykMW9OQZl5Kxb3tK739VXJ9Airw_U1dLnFLh1p2UsUIHJ8znvTSPmvsFAwYmMDSmK_R_-f4vXWg3dOgsw3M9nOJmmXw-sGeoRJWdBzR7lsxGYzR08_PCwvKkzg1vuO8E0xn4U9x1H6QVOjSR2dbPCfhIj7g9pJOP6nmE0u65M%2F211634-potal-40-nam-cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-thanh-pho-lao-cai-doi-thay-tung-ngay-183200897-stand.jpg.webp&q=75)
+
+2026年11月26日星期四 14:13
+
+越南国际贸易博览会举办在即 拓展国际合作新空间
+
+题为“汇聚商贸合作—激发增长动力”的第24届越南国际贸易博览会将于12月3日至5日在胡志明市西贡会展中心举行。
+
+> 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://cn.nhandan.vn/article-post163853.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ## 夯实越新全面战略伙伴关系的政治和法律基础
 
 *2026-12-05*
@@ -379,6 +361,20 @@
 越南国会主席陈青敏12月7日在国会大厦会见于12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
 
 > 原文出處：[夯实越新全面战略伙伴关系的政治和法律基础](https://cn.nhandan.vn/article-post163836.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南政府总理黎明兴出席三大国家数据平台启动仪式【组图】
+
+*2026-12-05*
+
+12月5日下午，越南政府总理黎明兴在河内出席国家数据中心的国家数据交易平台和国家区块链平台（NDAChain）正式启用仪式，并宣布国家产品和货物身份标识、认证及溯源平台（VNUID）启动试运行。
+
+![越南国会主席陈青敏偕夫人主持仪式，欢迎新加坡国会议长谢健平偕夫人访越。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cw0g8Lz3knBJURHsSVvSphm%2F01-7764.jpg.avif&q=75)
+
+越南国会主席陈青敏偕夫人主持仪式 欢迎新加坡国会议长谢健平偕夫人访越【组图】
+
+> 原文出處：[越南政府总理黎明兴出席三大国家数据平台启动仪式【组图】](https://cn.nhandan.vn/article-post163835.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -548,11 +544,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月04日星期五 22:51
+2026年12月07日星期一 22:14
 
-逾千名代表将出席2026年东盟学习型城市与区域伙伴会议
-
-以“数字化转型推动智慧、可持续和包容性学习型城市建设与发展”为主题的2026年东盟及区域伙伴学习型城市会议将于12月10日至11日在胡志明市举行。本次会议由联合国教科文化组织（UNESCO）与胡志明市共同举办。
+数字化转型和人工智能正在为艺术教学开辟新途径，同时也对课程改革、培养方式创新和人才队伍建设提出了新的要求。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -584,9 +578,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年12月05日星期六 17:14
+2026年11月25日星期三 23:35
 
-2026年11月份及前11个月的经济形势呈现诸多亮点，各行业、各领域和各地方的增长继续取得积极进展；宏观经济总体保持稳定，各项重大平衡得到维护；体制和法律体系不断完善，投资营商环境持续改善，战略基础设施建设稳步推进。
+凭借日照、风能资源优势以及发展燃气发电的潜力，庆和省正迎来成为区域能源中心的重要机遇。目前，一系列大型能源项目正在加快推进，然而，为了充分释放能源发展潜力，该省正着力破解项目实施中的瓶颈，切实加快建设进度。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -600,11 +594,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年11月25日星期三 21:05
+2026年12月07日星期一 13:34
 
-APEC 2027：从区域互联互通到经济发展动力
+从ISOM到APEC 2027：拓展嘉莱省合作与发展新空间
 
-越南承办2027年亚太经合组织（APEC）领导人非正式会议是越南发挥其在地区的作用和地位，同时推动经济发展目标、基础设施现代化和扩大融入国际规模的重要战略机遇。
+2027年亚太经合组织（APEC）非正式高官会（ISOM）将在嘉莱省举行，标志着2027 APEC越南年的开端。值此机会，越通社记者对越共中央委员、嘉莱省委副书记、省人民委员会主席范英俊进行了采访。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -686,11 +680,15 @@ APEC 2027：从区域互联互通到经济发展动力
 
 *2026-11-17*
 
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH06o48YBrptvJdgyX5GzpfuHPbjSd4WyWrkXxK7GA3Yw%2Fvideoframe-1201.png.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -738,11 +736,9 @@ APEC 2027：从区域互联互通到经济发展动力
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGyC5o4UuGcPDP1mJgGffPb45v8mTRNo4kf2WHw_Z0t-Q%2Fvideoframe-48606.png.webp&q=75)
 
-2026年11月04日星期三 20:45
+2026年11月09日星期一 18:09
 
-岘港市：越南唯一城市入选2027年'全球最佳目的地'榜单
-
-知名旅游指南《孤独星球》（Lonely Planet）近日将越南岘港市列入2027年最佳旅行目的地（Best in Travel 2027）榜单，并将其推介为山海风光、独特文化与精美美食交相辉映的理想目的地。
+捷克民众在2026—2027年圣诞节和新年假期期间前往远途目的地旅游的需求持续增长，其中，越南、泰国和桑给巴尔日益受到关注。值得注意的是，前往河内的航班受到的关注度同比增长47%。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -840,11 +836,11 @@ APEC 2027：从区域互联互通到经济发展动力
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ%2F2-12-anh-fifa.jpg.webp&q=75)
 
-2026年12月07日星期一 17:17
+2026年12月07日星期一 22:32
 
-越南国会主席夫人与新加坡国会主席夫人参访镇国寺
+越南国会主席陈青敏会见捷克共和国总理安德烈·巴比什【组图】
 
-在新加坡国会议长谢健平对越南进行正式访问期间，12月7日上午，越南国会主席陈青敏夫人阮氏清娥与新加坡国会议长夫人Jean Yap Hong Meng一同参访了位于河内西湖畔的古刹——镇国寺。
+越南国会主席陈青敏12月7日在国会大厦会见于12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
 
 > 原文出處：[国际足联主席承诺全面支持越南足球发展](https://cn.nhandan.vn/article-post163716.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -940,9 +936,11 @@ APEC 2027：从区域互联互通到经济发展动力
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年12月02日星期三 23:34
+2026年05月14日星期四 20:36
 
-应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
+“胡志明主席号召全国抗战80周年”专题展览在义安省举行
+
+专题展览“胡志明主席号召全国抗战80周年”（1946年12月19日－2026年12月19日）将于5月19日至23日在义安－义静苏维埃博物馆举行。这是2026年莲花村文化节框架内的一项活动。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

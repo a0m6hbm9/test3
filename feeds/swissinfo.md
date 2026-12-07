@@ -1,3 +1,137 @@
+## 德国外长呼吁中国 施压普丁来结束俄乌战争
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92502279.jpg%3Fver%3D9f5f1415&q=75)
+
+（法新社北京7日电） 德国外交部长瓦德福今天在北京呼吁中国运用对俄罗斯总统普丁的影响力，来推动俄乌战争结束。他还表示，欧洲与中国的贸易失衡「无法继续下去」，欧洲已准备好捍卫自身利益。
+
+瓦德福（Johann Wadephul）在与中国外长及其他官员会谈后告诉媒体记者：「俄罗斯能否继续这场战争，中国具有影响力，因此中国必须向普丁（Vladimir Putin）表明清楚，他的这场非法侵略战争不会得逞。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+瓦德福进一步直言：「若有人支持普丁的行动，又宣称立场中立，会令人非常难以相信。」
+
+至于和俄罗斯的和谈前景，瓦德福表示：「过去几天普丁展现我们再熟悉不过的模式：设法回避谈判，并一再提出新要求。他并不想认真谈判。」
+
+针对欧中贸易议题，瓦德福说：「中国知道我们注意到贸易失衡，而对于欧洲市场而言，这种情况无法长久持续下去。」
+
+瓦德福透露，他已告诉中国商务部长王文涛，欧洲不会躲拒和中国竞争，「但竞争必须以透明且公平的规则为基础，适用于所有人」。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[德国外长呼吁中国 施压普丁来结束俄乌战争](https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e5%a4%96%e9%95%bf%e5%91%bc%e5%90%81%e4%b8%ad%e5%9b%bd-%e6%96%bd%e5%8e%8b%e6%99%ae%e4%b8%81%e6%9d%a5%e7%bb%93%e6%9d%9f%e4%bf%84%e4%b9%8c%e6%88%98%e4%ba%89/92502292)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 泽伦斯基称俄军战场处境「数年来最弱」　吁华府施压莫斯科
+
+*2026-12-07*
+
+泽伦斯基称俄军战场处境「数年来最弱」 吁华府施压莫斯科
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92501319.jpg%3Fver%3D1129c8b3&q=75)
+
+（法新社伦敦7日电） 目前正在英国访问的乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天表示，俄罗斯目前在战场上的处境是「数年来最弱」，并敦促华府向莫斯科施压。
+
+泽伦斯基在伦敦举行的「克里米亚平台」（Crimea Platform）会议上指出：「只要对侵略者施压，美国就能停止这场战争。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+他并警告，与俄罗斯总统普丁（Vladimir Putin）靠拢的政治人物「正在失去公众信任，也正在输掉选举」。
+
+泽伦斯基昨天抵达英国访问，寻求「深化」与伦敦的合作，预计今天与英国首相柏南（Andy Burnham）会晤。?
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[泽伦斯基称俄军战场处境「数年来最弱」　吁华府施压莫斯科](https://www.swissinfo.ch/chi/%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%e7%a7%b0%e4%bf%84%e5%86%9b%e6%88%98%e5%9c%ba%e5%a4%84%e5%a2%83%e3%80%8c%e6%95%b0%e5%b9%b4%e6%9d%a5%e6%9c%80%e5%bc%b1%e3%80%8d%e3%80%80%e5%90%81%e5%8d%8e%e5%ba%9c%e6%96%bd%e5%8e%8b%e8%8e%ab%e6%96%af%e7%a7%91/92501332)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 以色列可能新总理艾森科特不排斥攻击伊朗
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92500707.jpg%3Fver%3Df1d86d33&q=75)
+
+（法新社耶路撒冷7日电） 有望成为以色列新总理的艾森科特领导的正直党今天表示，艾森科特对攻击伊朗持开放态度，驳斥他藉由推进组阁、试图阻挠以色列对伊朗采取新一波军事行动。
+
+艾森科特（Gadi Eisenkot）昨天宣布，他已取得足够支持，可将新政府名单提交国会，以取代长期执政的总理尼坦雅胡（Benjamin Netanyahu）。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+早在以色列10月27日举行国会选举之前，尼坦雅胡便不断扬言将再次打击伊朗。选后尼坦雅胡领导的右翼阵营猛烈抨击艾森科特可能仰赖以色列国会中阿拉伯少数族裔议员的票数，来成功组阁执政。
+
+以色列看守国防部长卡兹（Israel Katz）在艾森科特宣布消息后，在社群媒体平台X发文写道：「艾森科特急着宣布『我已成功』，唯一目的就是要在以色列新政府组成之前，防止以美两国可能联手攻击伊朗。」
+
+艾森科特有理由在昨天宣布组阁有望，因为当天是他有权组阁的最后期限，但他也可向总统赫佐格（Isaac Herzog）请求延长期限。
+
+卡兹表示，艾森科特4日便已听取过对付伊朗的可能选项相关简报，以及获悉伊朗「威胁的严重程度」；但他却选择组成政府，「只为了1个政治理由：担心阿拉伯裔国会议员会在发生（以色列和美国对伊朗发动）攻击后收回支持，不赞成他的组阁」。
+
+正直党（Yashar）迅速发表声明回应，指卡兹在「说谎」，「艾森科特已告诉尼坦雅胡，他会支持以美两国联手对伊朗采取军事行动」，且他与美国总统川普（Donald Trump）通话时也讨论到这个可能性，「在这项议题上，艾森科特与以色列国安体系的看法一致」。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[以色列可能新总理艾森科特不排斥攻击伊朗](https://www.swissinfo.ch/chi/%e4%bb%a5%e8%89%b2%e5%88%97%e5%8f%af%e8%83%bd%e6%96%b0%e6%80%bb%e7%90%86%e8%89%be%e6%a3%ae%e7%a7%91%e7%89%b9%e4%b8%8d%e6%8e%92%e6%96%a5%e6%94%bb%e5%87%bb%e4%bc%8a%e6%9c%97/92500720)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 黎巴嫩真主党支持者持续抗议　封锁通往机场道路
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92500721.jpg%3Fver%3D24180473&q=75)
+
+（法新社贝鲁特6日电） 黎巴嫩政军组织「真主党」（Hezbollah）的支持者今天持续抗议黎巴嫩政府打压真主党，封锁通往首都贝鲁特机场的主要道路，无视总统奥恩呼吁避免让情势进一步升高。
+
+黎巴嫩国营媒体和真主党旗下媒体报导，这波动乱今天进入第6天，抗议民众以卡车、成堆瓦砾和燃烧的轮胎，阻断通往黎巴嫩唯一国际机场的主要公路。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+真主党旗下「玛纳电视台」（Al-Manar）报导，真主党籍国会议员哈山（Hussein Hajj Hassan）表示，不会撤出机场道路上的抗议行动，还说真主党正在「重新组织当地的抗议活动」。
+
+在当局罕见对一起涉及查获真主党所属爆裂物的案件提起诉讼后，黎巴嫩爆发连日冲突。政府表示，6天来已有逾80名军人和安全部队人员受伤。
+
+奥恩（Joseph Aoun）在声明中表示：「表达个人意见的权利固然正当，但不能以牺牲国家安全与稳定为代价。」
+
+「因此，我呼吁所有相关人士停止任何可能加剧紧张情势的行动。」
+
+然而，奥恩发表谈话后，真主党支持者今天晚间又在贝鲁特发起抗议，示威者封锁其他主要道路。
+
+法新社一名摄影记者目击，数十名抗议民众以燃烧的轮胎，封锁贝鲁特另一条主要干道沙立姆萨莱姆公路（Salim Salam highway），同时亦能看到军队沿市区主要道路部署。
+
+黎巴嫩官方国家通讯社（NNA）也报导，抗议民众封锁首都其他地区及真主党大本营贝鲁特南郊的道路。
+
+真主党背后有伊朗支持，是黎巴嫩重要的政治与军事势力，掌控国内部分地区。
+
+黎巴嫩政府已批准解除真主党武装的计画，真主党则指控当局屈从于美国与以色列的压力。
+
+真主党领袖卡西姆（Naim Qassem）昨天矢言，抗议活动将「无限期」持续下去。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[黎巴嫩真主党支持者持续抗议　封锁通往机场道路](https://www.swissinfo.ch/chi/%e9%bb%8e%e5%b7%b4%e5%ab%a9%e7%9c%9f%e4%b8%bb%e5%85%9a%e6%94%af%e6%8c%81%e8%80%85%e6%8c%81%e7%bb%ad%e6%8a%97%e8%ae%ae%e3%80%80%e5%b0%81%e9%94%81%e9%80%9a%e5%be%80%e6%9c%ba%e5%9c%ba%e9%81%93%e8%b7%af/92500734)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 索马利亚西南部爆发战斗　地方长老称至少20死
 
 *2026-12-07*
@@ -9,6 +143,8 @@
 （法新社摩加迪休7日电） 索马利亚西南部城市拜多阿（Baidoa）爆发激烈战斗，一名地方民兵指挥官与地方长老今天表示，至少20人丧生。这是地方部队与政府军之间最新一波冲突。
 
 地方长老穆罕默德（Adan Mohamed）表示：「从昨天至今，已在市郊发现约20具遗体。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 地方民兵指挥官莫阿里姆（Ibrahim Moalim）表示，战斗「仍在持续」，并说他们已「折损超过10名士兵」。
 
@@ -33,6 +169,8 @@
 （法新社安卡拉7日电） 非洲联盟（African Union）一名官员今天告诉法新社，每5年举行一次、原订本周在利比亚的黎波里（Tripoli）登场的土耳其与非洲峰会已延期。
 
 非洲联盟执行委员会资深新闻官卡拉尔（Gamal Eldin Ahmed A. Karrar）表示：「伙伴关系峰会已延期，何时举行另行通知。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 这项消息公布前不到两周，土耳其总统艾尔段（Recep Tayyip Erdogan）才在首都安卡拉（Ankara）会见利比亚东部军事领袖哈夫塔（Khalifa Haftar）。
 
@@ -64,6 +202,8 @@
 
 马来西亚交通部在声明中表示，深海搜寻船Armada 86-05将在南印度洋一处被评估为「最有可能寻获飞机」的海域展开搜寻。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 过去的搜寻行动均无所获，但自这架客机2014年3月8日从吉隆坡（Kuala Lumpur）飞往北京途中从雷达萤幕上消失以来，机上239人的家属始终要求查明真相。
 
 机上乘客有2/3是中国籍，其余包括马来西亚、印尼、澳洲、印度、美国、荷兰及法国籍人士。
@@ -93,6 +233,8 @@
 （法新社北京7日电） 美国纽约一名移民厨师在地铁上遭3名青少年攻击后伤重不治，中国今天敦促美方防范「歧视性」攻击。
 
 中国外交部发言人毛宁在记者会上表示，中方希望美国「采取切实有效措施，防止歧视性的暴力行为」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 42岁的厨师梁杰财11月25日在纽约被3名未成年人殴打后身亡，当地时间12月5日，纽约政界人士和大批市民在纽约举行大规模游行，呼吁为他伸张正义。
 
@@ -144,6 +286,8 @@
 
 此内容发布于 2026年10月27日 黑色素瘤临床试验取得积极结果，让根据每位患者肿瘤特征定制的疫苗更显前景。然而，仅过了几天，罗氏参与研发的一款疫苗就遭遇挫折。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
@@ -171,6 +315,8 @@
 （法新社纳比雷7日电） 印尼军方发布声明表示，正从印尼最东端的巴布亚（Papua）地区撤离数以百计平民。撤离原因为上周发生的暴动造成64人死亡，外界担心当地民众恐遭报复攻击。
 
 印尼国军（TNI）宣布，已将共806名「难民」从巴布亚中部高地的瓦梅纳镇（Wamena），撤往巴布亚省滨海首府查亚普拉（Jayapura）。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 其他人则被送往苏拉威西岛（Sulawesi）锡江（Makassar）等城市，以及比亚克岛（Biak）。
 
@@ -208,6 +354,8 @@
 
 印度总理莫迪（Narendra Modi）本周访问加拿大，预料将签署扩大双边经济关系的协议。与此同时，莫迪政府否认曾策划在加拿大境内恐吓及暴力对待锡克社运人士，包括涉及一起谋杀案。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 世界锡克组织（World Sikh Organization）成员辛赫（Balpreet Singh）在多伦多以北的纽马克特（Newmarket）接受法新社访问时指出，卡尼邀请莫迪访问加拿大令人不安。纽马克特是加拿大锡克社群数十年来蓬勃发展的郊区社区之一。
 
 加拿大拥有印度以外规模最大的锡克社群。主张建立名为「哈利斯坦」（Khalistan）独立锡克国家的加拿大人士，长期以来抱怨遭印度政府特工或其代理人打压。
@@ -244,6 +392,8 @@
 
 63岁的家庭主妇舒兹（Bonilda Schultz）说：「这简直难以忍受，我们觉得肺部很沉重。」她把丈夫的呼吸道问题归咎于这片霾害。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 人口36万的桑塔林，是巴西亚马逊地区这波野火中受创最严重的城市之一。
 
 圣婴气候现象使当地气温升高、降雨减少，导致植被干燥并助长火势蔓延。
@@ -274,6 +424,8 @@
 
 多数大法官认定这项2025年通过的法律合宪。这项法律可让企图阻止左翼总统鲁拉（Luiz Inacio Lula da Silva）就职者减刑，并加快转入较宽松监禁制度的速度。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 最高法院将持续审议至12月15日，当天是大法官线上表决的截止日。在此之前，大法官随时可以更改投票决定。
 
 鲁拉在2022年10月大选击败波索纳洛，波索纳洛因密谋推翻鲁拉的胜选结果，被判处27年徒刑，但他至今仍是巴西右翼及极右派的领袖人物。
@@ -303,6 +455,8 @@
 （法新社马来西亚红土坎基地7日电） 法新社记者目击，马来西亚今天展开新一轮遣返行动。人权团体担忧，将移民送回饱受战火蹂躏的缅甸，可能危及他们的人身安全。
 
 根据报导，警方车队护送巴士进入马来西亚西部的红土坎海军基地（Lumut naval base），这批移民今天稍晚预计将在此处登上缅甸海军船舰。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 马来西亚首相安华（Anwar Ibrahim）上个月宣布，将把超过6500名移民遣送回缅甸。
 
@@ -1173,35 +1327,3 @@
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[荷莫兹海峡再传袭击 伊朗称5艘油轮闯禁区遇袭起火](https://www.swissinfo.ch/chi/%e8%8d%b7%e8%8e%ab%e5%85%b9%e6%b5%b7%e5%b3%a1%e5%86%8d%e4%bc%a0%e8%a2%ad%e5%87%bb-%e4%bc%8a%e6%9c%97%e7%a7%b05%e8%89%98%e6%b2%b9%e8%bd%ae%e9%97%af%e7%a6%81%e5%8c%ba%e9%81%87%e8%a2%ad%e8%b5%b7%e7%81%ab/92494037)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 欧盟：俄罗斯频打击乌克兰平民目标　恐构成战争罪
-
-*2026-12-05*
-
-欧盟：俄罗斯频打击乌克兰平民目标 恐构成战争罪
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92492350.jpg%3Fver%3D5e485388&q=75)
-
-（法新社布鲁塞尔5日电） 欧洲联盟（EU）外交与安全政策高级代表卡拉斯今天表示，俄罗斯近期频频对乌克兰的平民目标发动「无差别且蓄意」的攻击，恐怕构成战争罪。
-
-卡拉斯（Kaja Kallas）在声明中说：「过去几天，俄罗斯的无人机和飞弹在乌克兰各地打击住宅区、购物中心、公共基础设施及其他民用设施。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-「俄罗斯现在无法在战场上达成他们的目的，就转而寻求恐吓乌克兰人民、破坏基本服务、制造人道危机情况。这些行动可能构成战争罪。」
-
-随着冬季到来，俄罗斯已开始加强对乌克兰的轰炸，一再对其能源网路、桥梁及其他基础设施发动攻击。
-
-根据欧盟统计，在打了4年多的俄乌战争期间，基辅已对莫斯科涉嫌犯下的20万余起国际刑事犯罪案展开调查，另有18个欧盟成员国也正在调查其类似犯行。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[欧盟：俄罗斯频打击乌克兰平民目标　恐构成战争罪](https://www.swissinfo.ch/chi/%e6%ac%a7%e7%9b%9f%ef%bc%9a%e4%bf%84%e7%bd%97%e6%96%af%e9%a2%91%e6%89%93%e5%87%bb%e4%b9%8c%e5%85%8b%e5%85%b0%e5%b9%b3%e6%b0%91%e7%9b%ae%e6%a0%87%e3%80%80%e6%81%90%e6%9e%84%e6%88%90%e6%88%98%e4%ba%89%e7%bd%aa/92492363)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

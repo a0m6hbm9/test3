@@ -72,9 +72,19 @@ The graffiti has appeared on a brick wall just off Whitehall and uses two securi
 
 *2026-12-07*
 
-A senior security source has described the bombs to BBC News as "crude", but capable of causing injury.
+Two further "suspicious" items are also being examined after being found at the barracks on Monday, counter terrorism police said.
 
 > 原文出處：[New IRA suspected to have sent letter bomb to army barracks in England](https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Girl, 16, died from neck compression, inquest told
+
+*2026-12-07*
+
+Wania Islam was found unresponsive at her home address in Newham on 27 November, the inquest hears.
+
+> 原文出處：[Girl, 16, died from neck compression, inquest told](https://www.bbc.co.uk/news/articles/cw782rz829ymo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,23 +98,13 @@ Olivia Wilde's comedy drama The Invite and Spanish gay war epic La Bola Negra al
 
 
 ---
-## Hospitals given two years to eradicate corridor care
+## Nvidia shares fall further as Huang's affair delays financial filing
 
 *2026-12-07*
 
-Health secretary brings forward deadline to end practice of treating patients in makeshift areas.
+The chipmaker said those weaknesses related to Huang's affair and other policy violations.
 
-> 原文出處：[Hospitals given two years to eradicate corridor care](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Girl, 16, died from neck compression, inquest told
-
-*2026-12-07*
-
-Wania Islam was found unresponsive at her home address in Newham on 27 November, the inquest hears.
-
-> 原文出處：[Girl, 16, died from neck compression, inquest told](https://www.bbc.co.uk/news/articles/cw782rz829ymo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Nvidia shares fall further as Huang's affair delays financial filing](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,6 +188,26 @@ Sophie is one of a rising number of younger people being diagnosed with bowel ca
 
 
 ---
+## Hospitals given two years to eradicate corridor care
+
+*2026-12-07*
+
+Health secretary brings forward deadline to end practice of treating patients in makeshift areas.
+
+> 原文出處：[Hospitals given two years to eradicate corridor care](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Belgian murderer swaps clothes with daughter to escape prison
+
+*2026-12-07*
+
+Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.
+
+> 原文出處：[Belgian murderer swaps clothes with daughter to escape prison](https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## US pilot found with cocaine at Heathrow sentenced
 
 *2026-12-07*
@@ -198,23 +218,13 @@ Captain Wayne Sigler, 64, turned up drunk at Heathrow to fly an American Airline
 
 
 ---
-## Counter-terror police probe barracks package
+## Man murdered partner while their six children were in house
 
 *2026-12-07*
 
-Residents near the Didcot barracks, home to Army bomb disposal experts, were evacuated on Sunday.
+The murder of Lisa Smith was a "callous, ferocious, cowardly" attack, Leeds Crown Court hears.
 
-> 原文出處：[Counter-terror police probe barracks package](https://www.bbc.co.uk/news/articles/ckz6q7ynyv2qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'We're struggling to afford visiting our tiny baby in hospital'
-
-*2026-12-07*
-
-Elijah has spent more than 100 days in three hospitals after being born at 29 weeks.
-
-> 原文出處：['We're struggling to afford visiting our tiny baby in hospital'](https://www.bbc.co.uk/news/articles/cmewv8g2zvx7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Man murdered partner while their six children were in house](https://www.bbc.co.uk/news/articles/cw053d00e5vgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -245,16 +255,6 @@ The unidentified drone was intercepted as it travelled towards the aircraft carr
 A combination of the two companies would have marked one of the largest mergers in history.
 
 > 原文出處：[Elon Musk's Tesla and SpaceX call off talks over mega-merger](https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## One of last WW2 Navajo Code Talkers dies
-
-*2026-12-07*
-
-Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.
-
-> 原文出處：[One of last WW2 Navajo Code Talkers dies](https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -328,6 +328,16 @@ BBC Sport looks at the key talking points heading into arguably the biggest figh
 
 
 ---
+## Hamilton, Leclerc and the question that hangs over Ferrari
+
+*2026-12-07*
+
+No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?
+
+> 原文出處：[Hamilton, Leclerc and the question that hangs over Ferrari](https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Filer's need for speed -  being the fastest female bowler in England
 
 *2026-12-07*
@@ -345,13 +355,3 @@ England's fastest female bowler on speed in the women's game, bowling fast, tech
 A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.
 
 > 原文出處：[Bezos consortium wins approval to buy Liverpool stake](https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Hamilton, Leclerc and the question that hangs over Ferrari
-
-*2026-12-07*
-
-No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?
-
-> 原文出處：[Hamilton, Leclerc and the question that hangs over Ferrari](https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

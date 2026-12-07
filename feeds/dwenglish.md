@@ -1,3 +1,13 @@
+## China condemns killing of immigrant chef Liang Jie Cai in New York
+
+*2026-12-07*
+
+Liang, also known as Jacky, was attacked by youths in New York's subway while coming home from a restaurant shift. Beijing has called for justice for the 42-year-old Chinese citizen.
+
+> 原文出處：[China condemns killing of immigrant chef Liang Jie Cai in New York](https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Will Balochistan militancy harm Pakistan's foreign investment push?
 
 *2026-12-07*
@@ -185,16 +195,6 @@ The US military says a preliminary assessment points to "incorrect targeting" by
 Gadi Eisenkot looks set to take on Israel's top job. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.
 
 > 原文出處：[Gadi Eisenkot: A former IDF general and Israel's next prime minister](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Israel: Gadi Eisenkot tells president he can form government
-
-*2026-12-06*
-
-Israel's opposition leader Gadi Eisenkot says he can form a government after weeks of talks. The former military chief still needs to win a vote in parliament before he can replace Benjamin Netanyahu.
-
-> 原文出處：[Israel: Gadi Eisenkot tells president he can form government](https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
