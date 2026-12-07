@@ -296,6 +296,132 @@
 
 
 ---
+## 防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究 | 科技 | 中央社 CNA
+
+*2026-12-07*
+
+![示意圖。（圖取自Unsplash圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261203%2F2000x1334_wmkn_99674703086478_0.jpg&q=75)
+
+（中央社華盛頓6日綜合外電報導）鑑於外界日益擔憂AI有能力找出支撐數位經濟的加密演算法漏洞，知情人士指出，美國國家安全局（NSA）正研議對AI業者運用AI進行密碼學研究祭出全面限制。
+
+路透社報導，匿名消息人士指出，可能採取的規範包括要求人工智慧（AI）產業界人員在從事敏感的密碼學工作時，須取得美國政府核發的安全許可，同時也包含限制商用AI使用者找出加密演算法漏洞的相關措施。
+
+消息人士表示，作為這項計畫的一環，美國國安局正考慮制定一項規定，要求在AI輔助破解密碼的研究中，一旦有任何重大發現，必須先由該情報機構優先審閱。
+
+消息人士指出，Alphabet旗下的Google、OpenAI與Anthropic已應美國國安局要求，皆已暫停運用AI進行密碼學研究。
+
+根據消息人士，Google的密碼學研究11月幾乎完全停擺。其中一名消息人士指出，Anthropic自10月以來，相關研究工作也一直處於暫停狀態。
+
+消息人士指出，美國國安局已將擬議規範告知AI業者。路透社無法確認，美國政府是否打算將這些提案訂為正式規定；若是，將如何實施，以及最終由哪個政府機關負責監督執行。路透社也無法確認，美國國安局計劃將這些規範適用於多大範圍。
+
+美國國安局是美國情報體系中負責竊聽與破解密碼的最高層級機關。
+
+科技新聞媒體The Information 11月30日報導，OpenAI最近也暫緩可能在密碼學領域取得重大突破的研究。「紐約時報」（The New York Times）12月3日則報導，OpenAI與Anthropic暫停相關研究，是應美國國安局的要求。
+
+Google暫停相關研究，以及美國國安局計劃針對密碼學研究祭出更嚴格限制的消息，此前並未曝光。
+
+美國國安局、OpenAI、Anthropic及Google均未立即回應置評請求。（編譯： 陳昱婷 ）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070012.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 台北爵士大樂隊紐奧良跨界演出　港都夜雨幻化現代音符 | 文化 | 中央社 CNA
+
+*2026-12-07*
+
+![台北爵士大樂隊5日在紐奧良爵士博物館舉行的年度「即興盛會：冬日光芒」活動，演出多首台灣民謠改編曲目。（休士頓台灣書院提供）中央社記者廖漢原華盛頓傳真 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x900_wmkn_0_C20261207000001.jpg&q=75)
+
+（中央社記者 廖漢原 華盛頓6日專電）台北爵士大樂隊近期在美國紐奧良等地演出，曲目包括「一顆紅蛋」、「高山青」及「港都夜雨」等，透過台美爵士樂手跨界合作，將台灣文化庶民記憶以當代爵士語彙與世界對話。
+
+台北爵士大樂隊5日在紐奧良爵士博物館舉行的年度「即興盛會：冬日光芒」（Improvisations Gala: Winter Lights）活動演出，吸引不少爵士樂迷到場。
+
+紐奧良當代銅管樂隊「叛逆靈魂」（The Soul Rebels）、長號傳奇大師魏斯利（Fred Wesley）、Bounce音樂女王Big Freedia等代表性音樂人接力演出，深化台美音樂連結。
+
+駐休士頓台灣書院新聞稿指出，由音樂總監暨指揮李承育帶領的台北爵士大樂隊，12月起在美國德州休士頓與路易斯安那州巴頓魯治（Baton Rouge）、紐奧良演出。
+
+巡演期間，樂團分別在亞洲協會德州中心（Asia Society Texas）、第9屆紐奧良即興盛會等活動演出，並與路易斯安那州立大學音樂系師生交流，以台灣味的當代爵士語彙，為美南樂壇帶來耳目一新的聽覺。
+
+巡演以「感爵台灣」為主題，曲目以樂團深耕的「台灣歌謠爵士委託計畫」內容為主，包括國內外作曲家及編曲家，如美國編曲家林頓（Aaron Lington）、杜賓斯（Bill Dobbins）、戴納（Mike Dana）、歐文 （Steve Owen）、旅日美國音樂家卡茲（Jonathan Katz）及爵士音樂家廖品勳、謝智揚等。將台灣歌謠、童謠與民間音樂轉化為情緒豐富的爵士作品。
+
+演出曲目包括歌謠之父鄧雨賢經典「四月望雨」、「一顆紅蛋」及民謠「基隆山之戀」、「高山青」、「港都夜雨」等。熟悉旋律在銅管聲響、節奏律動與即興中展開新樣貌，屬於台灣的文化庶民記憶以當代爵士語彙與世界對話。
+
+休士頓薩克斯風演奏家維特（Woody Witt）、培瑞斯（Brian Perez），紐奧爾良薩克斯風音樂家史東（Doug Stone）、卓克斯勒（Dylan Trochsler）等，在巡演期間與台灣樂手同台飆技，歌謠透過爵士編曲，與美南樂手即興對話，激盪多元火花。
+
+駐休士頓台灣書院指出，2024年起與紐奧良爵士博物館合作，持續邀請台灣樂團演出，館長蘭博西（Greg Lambousy）曾多次到台灣拜會多位爵士音樂家及藝文機構。台北爵士大樂隊巡演希望透過爵士風的台灣歌謠，向美國樂迷推薦結合傳統與創新的新台灣樂曲。（編輯：唐聲揚）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台北爵士大樂隊紐奧良跨界演出　港都夜雨幻化現代音符 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070011.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 美司法部長不排除約談黃仁勳　稱由檢察官決定 | 國際 | 中央社 CNA
+
+*2026-12-07*
+
+（中央社華盛頓6日綜合外電報導）美國司法部長布蘭希在美國國家廣播公司（NBC）節目「會晤新聞界」（Meet the Press）上表示，是否在司法部目前進行的調查中約談輝達執行長黃仁勳，將由聯邦檢察官決定。
+
+彭博（Bloomberg News）報導，他說：「我不會以司法部長的身分指示這件事。在任何案件中，我都不會掣肘或束縛我的檢察官。」
+
+此外，布蘭希（Todd Blanche）今天稍早表示，司法部沒有任何證據顯示晶片大廠輝達（Nvidia）或其執行長黃仁勳涉及犯罪。
+
+布蘭希告訴美國廣播公司新聞網（ABC News）節目「本週」（This Week）主持人史蒂法諾普洛（George Stephanopoulos），司法部「正在進行多項調查」，對象是「各種可能違反我國出口法規的企業」，而輝達已協助司法部進行這些調查。
+
+11月23日，輝達董事會恢復黃仁勳的職務後，美國總統川普在一次專訪中指出，司法部「進行了相當完善的調查，他們認為黃仁勳本人已獲得平反」。
+
+布蘭希表示：「川普總統回答的問題，我非常同意，那就是司法部是否掌握證據，證明黃仁勳或輝達犯了罪？誠如川普總統所言，答案絕對是否定的。我們沒有證據。」（編輯： 張曉雯 ）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美司法部長不排除約談黃仁勳　稱由檢察官決定 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070010.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 早安世界》美股延長交易今上路　對台股、台灣投資人影響為何？重點一次看 | 生活 | 中央社 CNA
 
 *2026-12-07*
@@ -388,7 +514,7 @@
 
 *2026-12-07*
 
-![圖為紐約證券交易所。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F2000x1333_wmky_29915128334985_202101010077000000.jpg&q=75)
+![紐約證券交易所。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F2000x1333_wmky_917027358119_202402230005000000.jpg&q=75)
 
 （中央社記者 廖漢原 華盛頓6日專電）美國股市今天開始施行每週5天，每天23小時，近乎全天候的23/5交易模式。市場預期新制初期投資人仍以一般交易時段為主，不過夜間新聞資訊將直接反映在股價上。全球關注美股延長交易如何影響主要股市的資金動向。
 
@@ -516,131 +642,11 @@
 
 
 ---
-## 諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 | 國際 | 中央社 CNA
-
-*2026-12-07*
-
-![2026年諾貝爾醫學獎得主戴瑟羅斯。（Jim Gensheimer/Stanford Medicine/Handout via 路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261005%2F1080x675_wmkn_390255792511_0.jpg&q=75)
-
-（中央社斯德哥爾摩6日綜合外電報導）兩位2026年諾貝爾醫學獎得主今天表示，人工智慧（AI）可以成為科學的新起點並且促成新發現，前提是研究人員將AI當作工具，而非完全依賴它。
-
-法新社報導，因探索大腦奧祕而獲獎的美國科學家戴瑟羅斯（Karl Deisseroth）表示：「它幫助我們看見有哪些事可以做到，以及原則上哪些推理與探究的方法能夠做到。」
-
-他說：「一旦知道某件事是可以理解的，我們就能花些時間去理解它，這也為我們開闢前進的道路。」
-
-共同得獎人之一、德國科學家內格爾（Georg Nagel）強調，AI產生的答案仍須由人類審視。
-
-![德國科學家內格爾。（圖取自維基共享資源，作者Christian Wiese，CC0 1.0）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1317x1754_wmkn_824415525453_0.jpg&q=75)
-
-他說：「我們必須加以解讀，必須查證這是否確實屬實。這只是一個新的起點。」
-
-不過戴瑟羅斯強調，重要的是靠自己建立理解，而不是完全依賴機器。
-
-他說：「我理解事物的方式是透過語言與文字，建構出我自己的概念、我自己的文字脈絡。」
-
-兩人是在諾貝爾週（Nobel Week）揭幕之際發表上述看法。諾貝爾週將於10日結束，當天將舉行由瑞典國王主持的正式頒獎典禮，隨後在斯德哥爾摩市政廳舉行晚宴。
-
-戴瑟羅斯、內格爾與德國科學家赫吉曼（Peter Hegemann）因在光遺傳學領域的開創性研究，共同獲頒2026年諾貝爾醫學獎。
-
-光遺傳學是神經科學的一個領域，利用光來控制神經訊號，協助研究人員了解特定類型的細胞如何影響諸如學習、恐懼、成癮和動作等複雜行為。（編譯： 何宏儒 ）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 甘比亞選委會：現任總統巴羅贏得第3任期 | 國際 | 中央社 CNA
-
-*2026-12-07*
-
-![甘比亞總統巴羅（前中）6日以39%的得票率贏得第3個任期。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x800_wmkn_112652981923_0.jpg&q=75)
-
-（中央社甘比亞班竹6日綜合外電報導）西非國家甘比亞選舉委員會宣布，總統巴羅今天以39%的得票率贏得第3個任期，獲得新的民意授權，在執政10年後繼續掌權。
-
-法新社報導，獨立選舉委員會（Independent Electoral Commission）主席柯里（Joseph Colley）在這場7人角逐的選舉結束後告訴記者：「本人在此宣布，巴羅（Adama Barrow）正式當選甘比亞共和國總統。」
-
-失業、移民、貪腐及總統任期限制等都是影響選民投票意向的議題。
-
-美聯社報導，主要反對派聯合民主黨（United Democratic Party）籍候選人達博（Ousainou Darboe）獲得約34%選票。
-
-許多分析人士原本就看好巴羅勝選，部分原因是他的政府在全國各地興建道路、擴充基礎建設的政績。不過他先前曾承諾推動總統任期以兩任為限，卻仍尋求第3任期，也因此受到批評。
-
-西非小國甘比亞幾乎全境都被塞內加爾包圍，約有115萬人登記投票。
-
-巴羅擊敗長期掌權的威權領袖賈梅（Yahya Jammeh）後，於2017年就任，並於2021年連任。賈梅長達22年統治期間普遍存在侵犯人權情事。（編譯： 何宏儒 ）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[甘比亞選委會：現任總統巴羅贏得第3任期 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 飛航追蹤資料：美國註冊政府專機降落莫斯科　未公布訪問行程 | 國際 | 中央社 CNA
-
-*2026-12-07*
-
-（中央社莫斯科6日綜合外電報導）飛航追蹤資料顯示，一架在美國註冊的波音757-200型政府行政專機今晚降落俄羅斯首都莫斯科。
-
-路透社報導，這架註冊編號為N874TW、由美國司法部營運的飛機，從拉脫維亞首都里加（Riga）起飛，降落莫斯科的伏努科沃機場（Vnukovo Airport）。
-
-目前尚未公布未來幾天有任何正式訪問行程。路透社無法立即查證機上人員身分。
-
-自從俄羅斯2022年入侵烏克蘭以來，在美國註冊的飛機約有十幾次飛抵俄羅斯，通常搭載美國總統川普的特使魏科夫（Steve Witkoff）前往會晤俄羅斯總統普丁（Vladimir Putin）。
-
-美國中央情報局（CIA）局長雷克里夫（John Ratcliffe）去年8月曾在未事先公布行程的情況下訪問莫斯科，當時搭乘美國空軍所屬波音（Boeing）環球霸王式巨型飛機（Globemaster），從里加飛抵莫斯科伏努科沃機場。（編譯： 何宏儒 ）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[飛航追蹤資料：美國註冊政府專機降落莫斯科　未公布訪問行程 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 13處投開票所票數相同　江啟臣、何欣純都要求說明 | 政治 | 中央社 CNA
+## 台中市長選舉13處投開票所票數相同　江啟臣、何欣純都要求說明 | 政治 | 中央社 CNA
 
 *2026-12-06*
+
+![國民黨立委江啟臣（右）與民進黨台中市長當選人何欣純（左）。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261103%2F796x596_wmky_879111574780_0.jpg&q=75)
 
 （中央社記者 趙麗妍 台中6日電）國民黨立委江啟臣與民進黨台中市長當選人何欣純在選舉中有13處投開票所票數相同，中市選委會今天說，藍綠都有監票員，票開出來就是如此。江啟臣晚間要求中選會說明，何欣純則呼籲中市選委會回應。
 
@@ -670,7 +676,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[13處投開票所票數相同　江啟臣、何欣純都要求說明 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060191.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[台中市長選舉13處投開票所票數相同　江啟臣、何欣純都要求說明 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060191.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -912,6 +918,128 @@
 
 
 ---
+## 諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 | 國際 | 中央社 CNA
+
+*2026-12-07*
+
+![2026年諾貝爾醫學獎得主戴瑟羅斯。（Jim Gensheimer/Stanford Medicine/Handout via 路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261005%2F1080x675_wmkn_390255792511_0.jpg&q=75)
+
+（中央社斯德哥爾摩6日綜合外電報導）兩位2026年諾貝爾醫學獎得主今天表示，人工智慧（AI）可以成為科學的新起點並且促成新發現，前提是研究人員將AI當作工具，而非完全依賴它。
+
+法新社報導，因探索大腦奧祕而獲獎的美國科學家戴瑟羅斯（Karl Deisseroth）表示：「它幫助我們看見有哪些事可以做到，以及原則上哪些推理與探究的方法能夠做到。」
+
+他說：「一旦知道某件事是可以理解的，我們就能花些時間去理解它，這也為我們開闢前進的道路。」
+
+共同得獎人之一、德國科學家內格爾（Georg Nagel）強調，AI產生的答案仍須由人類審視。
+
+![德國科學家內格爾。（圖取自維基共享資源，作者Christian Wiese，CC0 1.0）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1317x1754_wmkn_824415525453_0.jpg&q=75)
+
+他說：「我們必須加以解讀，必須查證這是否確實屬實。這只是一個新的起點。」
+
+不過戴瑟羅斯強調，重要的是靠自己建立理解，而不是完全依賴機器。
+
+他說：「我理解事物的方式是透過語言與文字，建構出我自己的概念、我自己的文字脈絡。」
+
+兩人是在諾貝爾週（Nobel Week）揭幕之際發表上述看法。諾貝爾週將於10日結束，當天將舉行由瑞典國王主持的正式頒獎典禮，隨後在斯德哥爾摩市政廳舉行晚宴。
+
+戴瑟羅斯、內格爾與德國科學家赫吉曼（Peter Hegemann）因在光遺傳學領域的開創性研究，共同獲頒2026年諾貝爾醫學獎。
+
+光遺傳學是神經科學的一個領域，利用光來控制神經訊號，協助研究人員了解特定類型的細胞如何影響諸如學習、恐懼、成癮和動作等複雜行為。（編譯： 何宏儒 ）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 甘比亞選委會：現任總統巴羅贏得第3任期 | 國際 | 中央社 CNA
+
+*2026-12-07*
+
+![甘比亞總統巴羅（前中）6日以39%的得票率贏得第3個任期。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x800_wmkn_112652981923_0.jpg&q=75)
+
+（中央社甘比亞班竹6日綜合外電報導）西非國家甘比亞選舉委員會宣布，總統巴羅今天以39%的得票率贏得第3個任期，獲得新的民意授權，在執政10年後繼續掌權。
+
+法新社報導，獨立選舉委員會（Independent Electoral Commission）主席柯里（Joseph Colley）在這場7人角逐的選舉結束後告訴記者：「本人在此宣布，巴羅（Adama Barrow）正式當選甘比亞共和國總統。」
+
+失業、移民、貪腐及總統任期限制等都是影響選民投票意向的議題。
+
+美聯社報導，主要反對派聯合民主黨（United Democratic Party）籍候選人達博（Ousainou Darboe）獲得約34%選票。
+
+許多分析人士原本就看好巴羅勝選，部分原因是他的政府在全國各地興建道路、擴充基礎建設的政績。不過他先前曾承諾推動總統任期以兩任為限，卻仍尋求第3任期，也因此受到批評。
+
+西非小國甘比亞幾乎全境都被塞內加爾包圍，約有115萬人登記投票。
+
+巴羅擊敗長期掌權的威權領袖賈梅（Yahya Jammeh）後，於2017年就任，並於2021年連任。賈梅長達22年統治期間普遍存在侵犯人權情事。（編譯： 何宏儒 ）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[甘比亞選委會：現任總統巴羅贏得第3任期 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 飛航追蹤資料：美國註冊政府專機降落莫斯科　未公布訪問行程 | 國際 | 中央社 CNA
+
+*2026-12-07*
+
+（中央社莫斯科6日綜合外電報導）飛航追蹤資料顯示，一架在美國註冊的波音757-200型政府行政專機今晚降落俄羅斯首都莫斯科。
+
+路透社報導，這架註冊編號為N874TW、由美國司法部營運的飛機，從拉脫維亞首都里加（Riga）起飛，降落莫斯科的伏努科沃機場（Vnukovo Airport）。
+
+目前尚未公布未來幾天有任何正式訪問行程。路透社無法立即查證機上人員身分。
+
+自從俄羅斯2022年入侵烏克蘭以來，在美國註冊的飛機約有十幾次飛抵俄羅斯，通常搭載美國總統川普的特使魏科夫（Steve Witkoff）前往會晤俄羅斯總統普丁（Vladimir Putin）。
+
+美國中央情報局（CIA）局長雷克里夫（John Ratcliffe）去年8月曾在未事先公布行程的情況下訪問莫斯科，當時搭乘美國空軍所屬波音（Boeing）環球霸王式巨型飛機（Globemaster），從里加飛抵莫斯科伏努科沃機場。（編譯： 何宏儒 ）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[飛航追蹤資料：美國註冊政府專機降落莫斯科　未公布訪問行程 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 法國瑪琳．雷朋會晤梅洛尼　盼攜手義大利、西班牙重塑歐洲 | 國際 | 中央社 CNA
 
 *2026-12-07*
@@ -999,40 +1127,6 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美司法部長：無證據顯示輝達或黃仁勳涉及犯罪 | 國際 | 中央社 CNA
-
-*2026-12-06*
-
-![輝達執行長黃仁勳。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F2000x1500_wmky_72461806325581_202606020026000000.jpg&q=75)
-
-（中央社華盛頓6日綜合外電報導）美國司法部長布蘭希（Todd Blanche）今天表示，司法部沒有任何證據顯示晶片大廠輝達（Nvidia）或其執行長黃仁勳涉及犯罪。
-
-布蘭希告訴美國廣播公司新聞網（ABC News）節目「本週」（This Week）主持人史蒂法諾普洛（George Stephanopoulos）司法部「正在進行多項調查」，對象是「各種可能違反我國出口法規的企業」，而輝達已協助司法部進行這些調查。
-
-11月23日，輝達董事會恢復黃仁勳的職務後，美國總統川普在一次專訪中指出，司法部「進行了相當完善的調查，他們認為黃仁勳本人已獲得平反」。
-
-布蘭希表示：「川普總統回答的問題，我非常同意，那就是司法部是否掌握證據，證明黃仁勳或輝達犯了罪？誠如川普總統所言，答案絕對是否定的。我們沒有證據。」（編譯： 陳正健 ）1151206
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美司法部長：無證據顯示輝達或黃仁勳涉及犯罪 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060192.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2462,48 +2556,6 @@ Carthage Capital投資基金創辦人史蒂芬．吳（Stephen Wu，音譯）解
 
 
 ---
-## AWS蓋機房像寫軟體　資料中心建置期縮至12個月 | 科技 | 中央社 CNA
-
-*2026-12-04*
-
-![亞馬遜網路服務（AWS）首席AI暨技術長伍德（Matt Wood）3日在美國拉斯維加斯舉行的AWS re:Invent 2026年度大會發表閉幕主題演講。他指出，透過把資料中心拆解成可平行作業的模組，建置週期從過去30個月大幅縮短至12個月。中央社記者吳家豪拉斯維加斯攝 115年12月4日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1200x900_wmky_0_C20261204000017.jpg&q=75)
-
-（中央社記者 吳家豪 拉斯維加斯3日電）全球人工智慧（AI）算力需求暴增，亞馬遜網路服務（AWS）AI與技術長伍德今天表示，透過把資料中心拆解成可平行作業的模組，用寫軟體的邏輯來蓋機房，AWS將資料中心建置週期從過去的30個月大幅縮短到約12個月，單週就能新增超過20座機房與數萬顆AI晶片。
-
-AWS re:Invent 2026年度大會今天進入最後一天議程，伍德（Matt Wood）發表閉幕主題演講。他指出，AI正在以前所未有的速度擴大開發者的企圖心，並直接轉化為對底層基礎設施的龐大需求，若沿用傳統思維建設機房，已無法滿足客戶腳步。
-
-伍德在演講中直言，過去傳統資料中心採「階梯式」建設，必須先買地、灌漿蓋完整棟建築、安裝機電與伺服器，最後才一次開電交付；但面對如今的算力需求，這種做法不僅太慢且缺乏效率。他向台下開發者喊話，「你的下一步企圖心就從這裡開始」。
-
-為此，AWS導入系統工程思維，借鏡傳統軟體開發的「平行化」（parallelize）模式。伍德透露，AWS已將約50%的機電與機械工程轉移至工廠內平行作業，在資料中心實體建築動工的同時，工廠就同步組裝伺服器與能源系統，而非等大樓蓋好才進場。
-
-在硬體製造端，AWS也導入機器人自動化系統組裝伺服器，直接將Trainium自研晶片安裝至機殼中，不僅大幅提升每小時伺服器產量，更提高首次測試通過率、減少重工時間。
-
-伍德說，透過這種將大型機房分解為小型可交付單元的模式，AWS將傳統從簽署租約到資料中心上線所需的30個月建置週期，一口氣壓縮至約12個月；且隨著模組化規模進一步縮小，建置時間正朝向「再減半」邁進。
-
-除了拚速度，AWS也強調透過「軟體調度」榨出更多算力。伍德表示，AWS透過變壓器感知排程與流量高峰動態調度，在不額外擴建硬體的情況下，從現有機房每年額外釋放出相當於750 MW（百萬瓦）的可用算力，約為美國胡佛水壩年發電量的1.7倍。
-
-在能源效率方面，伍德指出，AWS全球機房的電力使用效率（PUE）達到1.14，相較於企業傳統自建機房省電約40%至45%。他強調，AWS在追求算力擴張的同時也兼顧永續，「我們不會為了追求速度，而犧牲負責任的成長」，未來將持續結合低碳能源與系統優化，支持全球AI基礎設施擴張。（編輯：潘羿菁）1151204
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[AWS蓋機房像寫軟體　資料中心建置期縮至12個月 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612040059.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 家總辦互喘餃子節　16縣市據點像到朋友家作客 | 生活 | 中央社 CNA
 
 *2026-12-06*
@@ -3809,56 +3861,6 @@ AWS re:Invent 2026年度大會今天進入最後一天議程，伍德（Matt Woo
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[李遠：台灣通往世界最快的路是人權 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612050099.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 「文訊」面臨搬遷危機　童子賢捐1200萬元相助 | 文化 | 中央社 CNA
-
-*2026-12-04*
-
-![「文訊」雜誌社累積龐大文學典藏資料庫，自1999年起落腳張榮發基金會大樓，2027年底將面臨搬遷。長年支持藝文產業的和碩聯合科技董事長童子賢（前左3），日前決定再伸出援手，捐出1200萬元協助「文訊」渡過難關。圖為童子賢2025年參加詩人零雨（前中）新書發表會。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1200x739_wmky_971516451145_202511120160000000.jpg&q=75)
-
-（中央社記者 邱祖胤 台北4日電）「文訊」雜誌社累積龐大文學典藏資料庫，自1999年起落腳張榮發基金會大樓，如今面臨必須搬家窘境。和碩聯合科技董事長童子賢決定再伸出援手，捐出1200萬元協助「文訊」渡過難關。
-
-「文訊」雜誌發行人封德屏今天向中央社證實這項消息。
-
-封德屏昨晚在臉書發文，引用她親自撰寫、登在最新一期「文訊」的文章「我們必須搬家了─『文學』何處立命安身？」文中明確表示「文訊」必須在2027年12月31日前必須搬離張榮發基金會。
-
-消息傳出，引起熱烈關注，童子賢更在深夜致電封德屏，表示願意助「文訊」一臂之力。
-
-封德屏表示，童子賢昨晚告知決定捐款，1000萬元為個人捐助，200萬元由和碩聯合科技捐出，「預計一週內到位。」封德屏說，她真的是很感動，她同時轉述童子賢的說法：「希望藉此拋磚引玉，讓更多人理解文化資產的保存人人有責」，童子賢更向封德屏強調，「文訊」的文藝資料中心是「我們的公共財」。
-
-封德屏表示，其實童子賢從2017年到2026年間已連續幫助「文訊」長達10年，每年支應200萬元的租金，加上這次，不論以公司或個人名義，累計總金額已高達3200萬元。
-
-「文訊」1982年成立的「文藝資料中心」，典藏涵蓋1945至2026年1萬多位作家的作品11萬餘冊、雜誌期刊800餘種、手稿與書信3萬餘件，近10年捐贈數量激增。
-
-面對明年底將搬遷的困境，封德屏說，「地點是最大的問題」，目前仍沒有消息，封德屏期盼有銀行或企業能提供幾層樓空間，「加起來有300坪就好了。」
-
-封德屏強調，「典藏就是我們的母體」，1949年後來台的作家，近10年相繼凋零，文藝資料中心是作家對她的託付和信任，她不能不要，也不能放棄。
-
-封德屏表示，為了渡過這次難關，「文訊」將分兩梯次舉辦募款拍賣會，一次在本月27日，一次在2027年春天，在「帝圖藝術拍賣」舉辦，有童子賢登高一呼，強力支持，無疑給她、「文訊」夥伴以及支持文學的朋友們一劑強心針，她也將積極為「文訊」找新家。
-
-封德屏表示，一路雖風雨飄搖，沿途總有貴人護衛扶持，一顆顆「維繫文學不死」的初心，是「我們堅定的共同信念。」（編輯：龍柏安）1151204
-
-![「文訊」1982年成立的「文藝資料中心」，典藏涵蓋1945至2026年1萬多位作家的作品11萬餘冊、雜誌期刊800餘種、手稿與書信3萬餘件，近10年捐贈數量激增。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1200x900_wmky_463153929199_201807010099000000.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[「文訊」面臨搬遷危機　童子賢捐1200萬元相助 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612040277.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

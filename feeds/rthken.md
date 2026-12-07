@@ -1,3 +1,133 @@
+## Arsenal earn draw as Sunderland down Newcastle
+
+Gabriel Magalhaes rode to Arsenal&#039;s rescue to salvage a 1-1 draw against Tottenham in the Premier League on Sunday...
+
+Arsenal earn draw as Sunderland down Newcastle
+
+2026-12-07 HKT 07:55
+
+![Gabriel Magalhaes equalised for Arsenal to restore their four-point lead at the top of the Premier League table. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880539_1_L_20261207075502.jpg&q=75)
+
+Gabriel Magalhaes equalised for Arsenal to restore their four-point lead at the top of the Premier League table. Photo: Reuters
+
+Gabriel Magalhaes rode to Arsenal's rescue to salvage a 1-1 draw against Tottenham in the Premier League on Sunday as Sunderland inflicted another painful derby defeat on Newcastle. Arsenal restored their four-point lead after the leading contenders all dropped points, but four successive league draws have stopped the Gunners from opening up a more commanding advantage. Tottenham were made to rue a missed opportunity themselves as their wait for a first north London derby win since 2022 goes on. Mohammed Kudus's stunning overhead kick opened the scoring for Roberto De Zerbi's men just before half-time. Gabriel powered home a header from Declan Rice's free-kick to bring the Gunners level. But Tottenham were twice inches away from a winner when Pedro Porro hit the post and then the crossbar from outside the box. A point does at least halt Spurs' five-game losing run against their local rivals. Tottenham remain in 10th, but just four points outside the top four after a run of one defeat in nine games. Sunderland boosted their chances of Premier League survival by extending their derby dominance over Newcastle with a 1-0 win at St James' Park. The injury-ravaged Black Cats began the day second bottom of the table but moved above Manchester United thanks to Trai Hume's penalty and Amar Dedic's red card in first-half stoppage time. Newcastle had turned a corner after a difficult start under Matthias Jaissle with impressive victories over Brighton and United in the past week. But the Magpies undid that good work in the fixture that matters most on Tyneside, as Sunderland stretched their unbeaten run in league fixtures between the sides to 12 games stretching back to 2011. First-half substitute Dedic received his first yellow card for wrestling Wilson Isidor to the ground, and a spot-kick was awarded after a VAR review. Lukas Hornicek got a hand to Hume's penalty, but the Northern Irishman put just enough power on the shot to beat the Czech goalkeeper. Moments later Dedic dived in foolishly on Chemsdine Talbi and was shown a second booking. Sunderland remain in the relegation zone but only on goal difference behind Ipswich, closing to within one point of Fulham in the battle for survival. "Important win for two reasons. We need points in the Premier League, with nine players sidelined, important players," said Sunderland boss Regis Le Bris. Fulham twice came from behind to hold Everton to a 2-2 draw at the Hill Dickinson Stadium. Thierno Barry scrambled home the opening goal from a corner but the lead lasted only three minutes before Hugo Larsson equalised. Kiernan Dewsbury-Hall restored Everton's advantage in the second half, but the Toffees are now winless in their last four games after failing to hold on for the three points. Kenny Tete, a longtime target for Everton, headed in to rescue a fifth draw in six games for Fulham. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Arsenal earn draw as Sunderland down Newcastle](https://news.rthk.hk/rthk/en/component/k2/1880539-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Betis snatch victory over Atletico in 11-goal thriller
+
+Betis snatch victory over Atletico in 11-goal thriller
+
+2026-12-07 HKT 07:45
+
+![Real Betis earned a thrilling 6-5 victory over Atletico Madrid in a La Liga clash for the ages. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880531_1_L_20261207071106.jpg&q=75)
+
+Real Betis earned a thrilling 6-5 victory over Atletico Madrid in a La Liga clash for the ages. Photo: Reuters
+
+Ez Abde earned Real Betis an astonishing 6-5 victory at Atletico Madrid on Sunday in an all-time great La Liga clash. Hosts Atletico, third, took an early two goal lead on Betis, fourth, who pulled one back before half-time in the high-octane thriller. Three Betis goals in 10 minutes at the start of the second half gave them the advantage but Atletico then netted three in a row to go back ahead. Troy Parrott tied the score at five each and Abde scored his second of the night in the 100th minute to earn his team the three points on a wild night in the Spanish capital. "It was a crazy game... we effectively won it twice, and what's happened to us just can't happen," Atletico captain Koke told Movistar. "At 2-0 up they put four goals past us, we turned the game around and then let them turn it around again, and that can't happen." Betis moved four points behind Atletico with a game in hand on Diego Simeone's side, once famed for their defensive strength. "Above all (I'm feeling) euphoria, I can't think straight now, it was crazy," match-winner Abde told Movistar. "It was a really crazy match and honestly we're very happy to win here above all, because it's a very tough place to go." Marc Pubill volleyed home superbly from a corner to give Atletico the lead in the sixth minute. Giuliano Simeone doubled his team's advantage after Jonathan David's cushioned header into his path. Former Real Madrid playmaker Isco pulled one back for the visitors before the interval with a precise curling finish into the top corner from just inside the area. Betis scored within seconds after the break, with Morocco international Abde breaking in behind and coolly slotting past Jan Oblak. It was the first of three goals in a 10-minute blitz for the visitors, with Cucho Hernandez finishing an excellent team move to put Betis ahead. Nelson Deossa lashed home from long range to extend their lead to 4-2 after 55 minutes. However Atletico pulled level with two goals inside four minutes from Alex Baena and then David from point-blank range after Julian Alvarez set him up. Canada international David then won a penalty for Atletico under a clumsy foul by Marc Bartra. Alvaro Valles saved Alejandro Grimaldo's spot kick but the defender was able to take it again because of encroachment, and slotted home at the second time of asking for Atletico's fifth. The Rojiblancos could not hold on and Irish striker Parrott pulled Betis level with a neat low finish, becoming the 10th different goalscorer of the night, before nine minutes of stoppage time were added on. With just seconds remaining Abde secured Betis the three points with a precise finish into the bottom corner. Betis's win cemented a fine weekend for La Liga leaders Barcelona after they thrashed Celta Vigo 4-1 on Saturday, with second place Real Madrid drawing 1-1 at Athletic Bilbao earlier Sunday. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Betis snatch victory over Atletico in 11-goal thriller](https://news.rthk.hk/rthk/en/component/k2/1880531-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Meloni and Le Pen meet to mend ties
+
+Meloni and Le Pen meet to mend ties
+
+2026-12-07 HKT 07:43
+
+![Marine Le Pen is attending the Atreju gathering hosted by Brothers of Italy, the party of Italian Prime Minister Giorgia Meloni, in Rome. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880537_1_L_20261207074338.jpg&q=75)
+
+Marine Le Pen is attending the Atreju gathering hosted by Brothers of Italy, the party of Italian Prime Minister Giorgia Meloni, in Rome. Photo: Reuters
+
+Italian Prime Minister Giorgia Meloni and French far-right leader Marine Le Pen met in Rome on Sunday after years of strained relations, as both look ahead to elections next year that could reshape Europe's political balance. The leader of France's National Rally (RN) party, who leads opinion polls ahead of the French presidential vote in April, was in the Italian capital to address Atreju, the annual festival of Meloni's Brothers of Italy party. Meloni and Le Pen met privately beforehand at a lunch where they talked about possible areas of cooperation. "It was a very pleasant lunch, with no language barrier, as Giorgia Meloni speaks perfect French," Le Pen told reporters. "We discussed all the issues that concern us, as well as the pressing topics of the moment," she said. Budget constraints were a "critical" issue for both countries, added Le Pen, who this week heaped praise on Meloni while at the same time acknowledging political differences. Le Pen had previously signalled she would seek Italy's support in delaying an agreement on the European Union's next seven-year budget and tightening immigration policies. Sunday's meeting marks a significant thaw in relations between the two. Tensions flared during the 2023 migration crisis, when Le Pen suggested Meloni was a coward for allowing migrants to land on the Italian island of Lampedusa. "I thank Marine Le Pen for taking part in Atreju. Her presence offered a valuable opportunity to meet and exchange views. Thank you for sharing this occasion with us," Meloni said in a Facebook post. Carlo Fidanza, head of Brothers of Italy's delegation in the European Parliament, said elections in Spain and Poland were encouraging closer ties among right-wing parties, potentially steering the EU back towards "pragmatism and common sense". Brothers of Italy traces its roots to a neo-fascist group set up after World War Two, but Meloni has looked to distance herself from the far right in recent years. Meloni, who says her party is mainstream conservative, will be seeking a second term in a general election due next year. Le Pen repeatedly invoked the idea of a European 'renaissance', the historical and cultural movement that began in Italy, in a speech lasting around 20 minutes. With Meloni looking on from the front row, Le Pen appealed for closer political cooperation, urging Europe's nationalist forces to unite and reshape the balance of power in Brussels. "It is up to us to bring about a new democratic majority among the peoples and nations of Europe. A new majority in Brussels, driven by the strength of our peoples, will chart a new course for our entire continent," she said. The two previously failed to unite their rival political groups in the European Parliament in 2024. Brothers of Italy belongs to the European Conservatives and Reformists (ECR) group and has pursued a strategy of working with EU institutions to maximise Italian influence in Brussels, while RN belongs to the more eurosceptic Patriots for Europe. (Reuters)
+
+Edited by Cecil Wong
+
+> 原文出處：[Meloni and Le Pen meet to mend ties](https://news.rthk.hk/rthk/en/component/k2/1880537-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Pakistan accuses India of orchestrating mine attack
+
+Pakistan accused India&rsquo;s spy agency on Sunday of orchestrating an attack on the Reko Diq copper and gold project i...
+
+Pakistan accuses India of orchestrating mine attack
+
+2026-12-07 HKT 07:37
+
+![Eight hostages died in the attack on the Reko Diq copper-gold mine before Pakistani soldiers killed the hostage-takers. Photo: handout via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880536_1_L_20261207073745.jpg&q=75)
+
+Eight hostages died in the attack on the Reko Diq copper-gold mine before Pakistani soldiers killed the hostage-takers. Photo: handout via Reuters
+
+Pakistan accused India’s spy agency on Sunday of orchestrating an attack on the Reko Diq copper and gold project in southwestern Pakistan, where militants killed eight hostages, including an Australian and two South Africans. Interior Minister Mohsin Naqvi said he had no doubt India’s intelligence agency, known as RAW, was behind the attack and that Pakistan had evidence to support the accusation. India’s Ministry of External Affairs dismissed Pakistan’s allegations as “baseless” and urged Islamabad to address its own problems and stop blaming others. Naqvi spoke during a televised news conference in Islamabad hours after Canadian mining company Barrick said it was suspending all operations at the site. The company gave no timeline for resuming work. Separatist groups have largely targeted smaller mines and transportation routes in Balochistan, with few attacks on major projects such as Reko Diq. Some analysts said the attack marked a significant escalation in the insurgency and could jeopardise efforts to attract foreign investment. Naqvi said the attack began on Saturday when a vehicle packed with explosives blew up near the mining camp in Chagai district and militants drove into the compound in a second vehicle. Pakistani officials said the gunmen took about two dozen people hostage and recorded propaganda videos before killing eight of the captives. The Balochistan Liberation Front, one of several separatist groups in the province, has claimed responsibility. Naqvi alleged that a representative of India’s intelligence agency met in Afghanistan’s Kandahar Province in August with Pakistani militant commander Hafiz Gul Bahadur and Baloch Liberation Army commander Bashir Zeb. Naqvi said Zeb sought help because his group was struggling to recruit fighters and that the Pakistani Taliban were told at the meeting to assist the separatists. He said intercepted communications indicated that the attackers were in touch during the assault with a handler he identified as an Indian intelligence operative. Pakistan’s Foreign Ministry said late on Saturday that security forces killed all seven attackers during a rescue operation. A Pakistani soldier was also killed. Naqvi said security forces rescued 1,693 people, including foreign nationals. The Pakistani government said a swift response prevented the gunmen from taking more hostages and that army commandos secured the camp and evacuated employees. In a statement late Saturday, Barrick said four of its employees and four contractors were killed and their families had been notified. “We condemn this horrific attack and are devastated by the loss of our colleagues,” said Mark Hill, Barrick’s chief executive officer. “No words can express the heartbreak of the families who have lost those they love, and we are doing everything we can to support them.” South Africa’s Foreign Ministry confirmed that two South Africans were killed. Ministry spokesperson Nelson Kgwete condemned the “cold-blooded and heinous act of terror in the strongest possible terms.” Australia initially said two of its citizens had been kidnapped and later confirmed that one was killed. Foreign Minister Penny Wong said “a number of other Australians affected by the attack” were safe, citing Pakistani officials. Officials in Canberra put the number of hostages at 30 but did not say where that figure came from. (AP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Pakistan accuses India of orchestrating mine attack](https://news.rthk.hk/rthk/en/component/k2/1880536-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## &#039;F16 brought down by another US aircraft&#039;
+
+'F16 brought down by another US aircraft'
+
+2026-12-07 HKT 07:28
+
+![US Central Command said an F-16 was "incorrectly targeted" by another US aircraft near the Strait of Hormuz on Friday. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880535_1_L_20261207072854.jpg&q=75)
+
+US Central Command said an F-16 was "incorrectly targeted" by another US aircraft near the Strait of Hormuz on Friday. File photo: AFP
+
+A preliminary assessment indicates that "incorrect targeting" by another American aircraft brought down a US Air Force F-16 jet near the Strait of Hormuz on Friday, the US military said on Sunday. The statement posted to social media by US Central Command represented the first public explanation of the downing offered by the American military. "Centcom's preliminary assessment indicates that a US Air Force F-16 pilot conducted an emergency ejection on December 4 due to incorrect targeting by another US aircraft," Central Command stated. "The incident occurred in a highly dynamic operating environment and followed multiple IRGC-initiated aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz," it added, referring to Iran's Islamic Revolutionary Guard Corps. A full investigation into the circumstances of the incident is ongoing, it said. The F-16 pilot was rescued and was "in good condition," the US military said on Friday. US President Donald Trump told reporters on Saturday that the rescued pilot was "in great shape." Iran gave conflicting accounts on Saturday, with its armed forces saying the American jet had been mistakenly shot down by another US F-16 while the semi-official Mehr news agency said the aircraft was downed by the Iranian army's 15 Khordad air defense system. A US F-15E jet was shot down ⁠over Iran in April, and one of the crewmen was rescued within hours, while US special forces recovered another days later. (Reuters)
+
+Edited by Cecil Wong
+
+> 原文出處：[&#039;F16 brought down by another US aircraft&#039;](https://news.rthk.hk/rthk/en/component/k2/1880535-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Riyadh skyscraper struck by drone in Houthi attack
+
+Riyadh skyscraper struck by drone in Houthi attack
+
+2026-12-07 HKT 07:27
+
+![The Faisaliah Tower in Riyadh was hit by a drone strike attributed to Yemen's Houthis. Photo: Saudi Press Agency via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880534_1_L_20261207072747.jpg&q=75)
+
+The Faisaliah Tower in Riyadh was hit by a drone strike attributed to Yemen's Houthis. Photo: Saudi Press Agency via Reuters
+
+A drone struck a landmark skyscraper in a busy commercial district of Riyadh on Sunday evening, causing limited damage and no injuries, according to Saudi civil defense, in the fifth Houthi strike on an office tower in the Saudi capital since November. Yemen's Houthis claimed responsibility on the Iran-backed group's Telegram channel, a day after they threatened to strike the more than 250-metre tower in response to a Saudi-led coalition attack on an oil installation in the Yemeni capital Sanaa. Saudi authorities said they had intercepted several Houthi drones launched at Riyadh on Sunday but added a projectile had hit a tower. A Reuters reporter saw a drone flying low over Riyadh on Sunday before exploding against the east-facing facade of the Faisaliah Tower, a monumental structure bearing a large glass orb that contains a restaurant and observation area. Faisaliah is Riyadh's oldest skyscraper and hosts a mixed-use complex, including an office block and a luxury shopping mall, as well as residences. Fighting resumed between the Houthis and the Saudi-backed, internationally recognised Yemeni government over the summer after a years-long truce, and the Iran-aligned group has made sweeping gains on the ground, while also firing at Saudi cities. Attacks have caused damage to five Riyadh office towers in less than a month, with the Houthis declaring Saudi airspace and business hubs military areas, while Saudi authorities affirm their efforts to defend their infrastructure. A strike damaged a little-known office building just a few blocks from the Faisaliah Tower a few days ago, while the headquarters of the Saudi sovereign wealth fund was struck twice and state oil giant Aramco's offices once in November. (Reuters)
+
+Edited by Cecil Wong
+
+> 原文出處：[Riyadh skyscraper struck by drone in Houthi attack](https://news.rthk.hk/rthk/en/component/k2/1880534-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Israel&#039;s Eisenkot announces new government
+
+Israel's Eisenkot announces new government
+
+2026-12-07 HKT 07:15
+
+![A minority government led by Gadi Eisenkot is widely expected to be backed by most of the 19 members of Israel's Arab-led parties. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880532_1_L_20261207071514.jpg&q=75)
+
+A minority government led by Gadi Eisenkot is widely expected to be backed by most of the 19 members of Israel's Arab-led parties. File photo: Reuters
+
+Gadi Eisenkot, the ex-military chief seeking to oust Israeli Prime Minister Benjamin Netanyahu, informed Israel's president on Sunday that he has formed a government, with a confidence vote on the new government expected within days. The confidence vote by the parliament, or Knesset, must be held within a week and will determine whether Eisenkot and his coalition of centrist, right and left-wing parties will unseat Netanyahu and his far-right partners. That could set the stage for a turn in Israeli policy toward the Palestinians and in the region. Eisenkot has pledged to crack down on surging settler violence in the occupied West Bank and vowed to cooperate with US President Donald Trump's postwar Gaza plan. He has also stated that he does not see an imminent need to restart US-Israeli attacks on Iran, for which Netanyahu has lobbied. Eisenkot was tapped to form a government after Israel's inconclusive October 27 election, in which neither he and his allies, nor Netanyahu and his partners, won a majority in the 120-seat Knesset. However, Eisenkot is betting he can form a minority government with just the 47 seats secured by his centre-right Yashar party and its allies. "We have no choice but to form a new government first – an emergency government – and then continue negotiations to broaden it from a position of stability and strength," Eisenkot said. "We will make every effort to broaden the government, both before it is sworn in and afterward." Eisenkot said on Friday that he will seek another election if he fails to broaden his ruling coalition after taking office. A minority government would be inherently fragile, but it would allow Eisenkot to take ⁠office and end Netanyahu's premiership. To do that, his new government would need to win a simple majority in a parliament confidence vote – meaning more votes in favour than against. While the prime minister's Likud party is still the largest in parliament, Netanyahu faces a Knesset majority intent on unseating him after one of the country's most tumultuous eras. An Eisenkot-led minority government is widely expected to be backed by most of the 19 members of Israel's Arab-led parties, giving him enough votes. After Eisenkot's announcement, both Arab parties offered congratulations. Likud said that Eisenkot has opted to form a government backed by Israel's enemies. To shore up further support, Eisenkot has been negotiating a coalition deal with ultra-Orthodox United Torah Judaism (UTJ). Eisenkot's Yashar is also set to match Likud's 27 seats by absorbing a smaller allied faction. (Reuters)
+
+Edited by Cecil Wong
+
+> 原文出處：[Israel&#039;s Eisenkot announces new government](https://news.rthk.hk/rthk/en/component/k2/1880532-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## US Senate Democratic leader Schumer to retire in &#039;28
 
 US Senate Democratic leader Schumer to retire in '28
@@ -1609,133 +1739,3 @@ Evening News on TV32 - Dec 2
 Top stories for Wednesday, Dec 2, 2026
 
 > 原文出處：[Evening News on TV32 - Dec 2](https://news.rthk.hk/rthk/en/component/k2/1880100-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Shooting star lights up night sky
-
-A shooting star that lit up Hong Kong&#039;s night sky in the early hours of Wednesday was a very bright meteor known as...
-
-Shooting star lights up night sky
-
-2026-12-02 HKT 18:38
-
-![A fireball can be seen in a video posted on social media.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880087_1_L_20261202183816.jpg&q=75)
-
-A fireball can be seen in a video posted on social media.
-
-Huey Pang speaks to Bobo Ho
-
-A shooting star that lit up Hong Kong's night sky in the early hours of Wednesday was a very bright meteor known as a fireball – according to an astronomy enthusiast. Dashcam video from a taxi heading towards the airport captured a bright white light with a long white tail, which briefly burst into bluish-green light before fading away. Huey Pang from Astrolink, a local group of astronomy enthusiasts, said it's rare to observe a fireball near the airport's heavy light pollution. "So theoretically, every night you can see meteors. Usually on average, it's about six meteors every hour," Pang told RTHK. "But when we talk about fireball, the chance is much much much smaller. So it may be once every week, or even a month. Again it's a random event, so it's hard to say. But I have to say, it's quite rare." He said the colour of the fireball reflects its composition, which may contain different kinds of metal or substances. Pang also suggested that the meteor might either be a sporadic fireball – which means it's a completely random event – or is associated with the annual Northern Taurid meteor shower.
-
-Edited by Edmond Fong
-
-> 原文出處：[Shooting star lights up night sky](https://news.rthk.hk/rthk/en/component/k2/1880087-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Xi, Kim &#039;hold fruitful talks, reach new consensus&#039;
-
-Xi, Kim 'hold fruitful talks, reach new consensus'
-
-2026-12-02 HKT 17:39
-
-![President Xi Jinping, First Lady Peng Liyuan, DPRK leader Kim Jong Un and his wife Ri Sol Ju meet for tea. Photo: Xinhua](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880078_1_L_20261202173515.jpg&q=75)
-
-President Xi Jinping, First Lady Peng Liyuan, DPRK leader Kim Jong Un and his wife Ri Sol Ju meet for tea. Photo: Xinhua
-
-Jamie Clarke reports
-
-President Xi Jinping said he held fruitful talks with Kim Jong Un during the Democratic People's Republic of Korea (DPRK) leader's state visit to China. Xi said the two leaders reached "new and important common understandings on continuing to maintain high-level exchanges, deepening and expanding practical cooperation, and strengthening people-to-people exchanges to enhance mutual understanding between the two peoples" in their talks on Tuesday, according to Xinhua News Agency. The president made the comments as he and First Lady Peng Liyuan had a tea chat with Kim and his wife, Ri Sol Ju, in Beijing on Wednesday. Xi stressed that both sides attach great importance to the exchanges and cooperation between the Communist Party of China and the Workers' Party of Korea. Kim said he engaged in in-depth exchanges with Xi and expressed his hope that ties between Beijing and Pyongyang would reach "a new historical height". Analysts said Kim's first state visit to China at the invitation of Xi placed him in the same tier as the leaders of superpowers such as Russia and the United States. (Xinhua and agencies)
-
-> 原文出處：[Xi, Kim &#039;hold fruitful talks, reach new consensus&#039;](https://news.rthk.hk/rthk/en/component/k2/1880078-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## DAB urges closer collaboration to weed out blackspots
-
-DAB urges closer collaboration to weed out blackspots
-
-2026-12-02 HKT 17:27
-
-![DAB lawmakers and district councillors presented the first-phase results of their campaign at the Legislative Council on Wednesday. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880071_1_L_20261202170057.jpg&q=75)
-
-DAB lawmakers and district councillors presented the first-phase results of their campaign at the Legislative Council on Wednesday. Photo: RTHK
-
-The DAB on Wednesday called for more joint collaboration between government departments to tackle what it called "blackspots" in Southern District, after residents logged 109 complaints in three months. The party launched the campaign in September — saying routine government patrols could not cover all corners of the district and some problems were left unattended. It set up a hotline for residents to report issues, then checked each case and passed it on to the departments responsible. These included the Food and Environmental Hygiene Department, the Highways Department, the Leisure and Cultural Services Department and the Housing Department. Speaking to RTHK, district councillor Li Ka-ying, who chairs the DAB's Southern District branch, said the approach made it easier for residents to raise concerns with government departments. "We are familiar with the government [departments] and we know what they want, and [what] evidence is useful," Li said. The party said 43 of the complaints involved uneven road surfaces and 35 were about environmental hygiene. The rest concerned weeds and debris, tree care, drains and blocked passageways. The party said the various departments had responded positively, and fixed the problems in just a few days. The party has put forward three proposals, including periodic meetings between various departments, more responsibility for owners of private land as well as and an electronic database to keep track of recurring problems. DAB vice-chairman Chan Hok-fung said the campaign could help the government improve how districts are run. "This is the start of a new way of working together, which we hope can help the SAR government improve district governance," he said. "We hope to gradually extend it to other districts… so together we can improve our community and give our residents a better place to live."
-
-Edited by Tony Sabine
-
-> 原文出處：[DAB urges closer collaboration to weed out blackspots](https://news.rthk.hk/rthk/en/component/k2/1880071-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## HK shares close 0.6pc lower
-
-HK shares close 0.6pc lower
-
-2026-12-02 HKT 17:17
-
-![Local shares fell while stocks on the mainland held steady. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880075_1_L_20261202171757.jpg&q=75)
-
-Local shares fell while stocks on the mainland held steady. File photo: RTHK
-
-The Hang Seng Index fell 0.6 percent to close at 22,663 on Wednesday while the Hang Seng China Enterprises Index dropped 0.92 percent, and the Hang Seng Tech Index finished 1.3 percent lower. Meanwhile, mainland stocks consolidated on Wednesday, holding steady after several volatile sessions in the wake of Beijing's pledge last week to support the capital market, while tech shares outperformed, buoyed by gains in domestic chipmakers. By the close, the Shanghai Composite index had inched up 0.4 percent, while the blue-chip CSI300 index lost 0.2 percent. The Shenzhen index rose 0.8 percent, the startup board ChiNext Composite index gained 0.6 percent and Shanghai's tech-focused STAR50 index was up 1.9 percent. Over in Japan, the Nikkei ended fractionally higher, as investors tempered their early enthusiasm for AI and chip stocks and took profits. The Nikkei rose 0.46 percent to close at 60,632, extending its rally to five straight sessions after paring gains of as much as 2.33 percent earlier in the session. The broader Topix climbed 0.31 percent to 3,917. (Xinhua/Reuters)
-
-Edited by Tony Sabine
-
-> 原文出處：[HK shares close 0.6pc lower](https://news.rthk.hk/rthk/en/component/k2/1880075-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Two arrested &#039;for illegally flying drones&#039;
-
-Two arrested 'for illegally flying drones'
-
-2026-12-02 HKT 15:48
-
-![Police say the two suspects are arrested in Central and Whampoa. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880058_1_L_20261202154813.jpg&q=75)
-
-Police say the two suspects are arrested in Central and Whampoa. File photo: RTHK
-
-Police said two people were arrested in separate incidents on Wednesday on suspicion of illegally flying drones as the government enforced a territory-wide temporary restricted flying zone while the Interpol General Assembly is being held at the Convention and Exhibition Centre in Wan Chai. Officers said they arrested a 32-year-old man in Central on Wednesday morning for flying a small unmanned aircraft without permission inside a restricted flying zone, and seized a small drone. A 66-year-old man was arrested in Whampoa at 3pm, also accused of flying a drone in a restricted flying zone. Police said a small drone was seized in the operation. The government said the temporary restrictions apply across Hong Kong until 5pm on Thursday. Within the restricted zone, all flights by helicopters and light aircraft are banned except for those of the Government Flying Service. Activities including drone flying, paragliding, airship flights, kite flying, tethered balloon operations and the mass release of balloons are also prohibited. The restrictions do not affect civil aviation services. Police and the Civil Aviation Department reminded the public that anyone who flies a small unmanned aircraft without authorisation commits an offence, and faces a maximum fine of HK$100,000 and two years' imprisonment. _____________________________
-
-Last updated: 2026-12-02 HKT 21:51
-
-Edited by Tony Sabine
-
-> 原文出處：[Two arrested &#039;for illegally flying drones&#039;](https://news.rthk.hk/rthk/en/component/k2/1880058-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Interpol fugitive hunt leads to 21 arrests
-
-Interpol fugitive hunt leads to 21 arrests
-
-2026-12-02 HKT 15:29
-
-![Branislava Stojchevski says Interpol is working on a unified framework of fugitive apprehension during the General Assembly. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880055_1_L_20261202151725.jpg&q=75)
-
-Branislava Stojchevski says Interpol is working on a unified framework of fugitive apprehension during the General Assembly. Photo: RTHK
-
-An Interpol official on Wednesday said a global operation targeting high-profile fugitives coordinated by the organisation in September had led to 21 arrests and the location of another 24 wanted persons. The operation, INFRA PRIME, targeted individuals wanted internationally under Interpol Red Notices for serious offences, including murder, child sexual abuse, rape, kidnapping, organised crime, drug trafficking and large-scale financial fraud. Speaking to reporters, director of missing and wanted persons at Interpol Branislava Stojchevski said the operation was the latest one under an INFRA model, which stands for International Fugitive Round-Up and Arrest. She said more than 50 operations had been organised under the INFRA initiative, describing the operations as “very successful”. Stojchevski went on to say that Interpol was bringing forward a resolution focused on a unified framework of fugitive apprehension during the General Assembly held in Hong Kong. “We are bringing together all global policing capabilities Interpol is offering to our member countries in order to support their efforts for the location and arrest of international fugitives,” she said. “Speaking about policing capabilities, we are talking about the channel of communication and our global police communication system I-24/7 – that is available to our national central bureaus in each of our 196 member countries, biometric capabilities intelligence, intelligence sharing and collection, financial intelligence as well.” She said all available policing capabilities would be brought to fugitive investigators, adding that every piece of information is valuable and could bring police officers closer to the arrest of fugitives.
-
-Edited by Tony Sabine
-
-> 原文出處：[Interpol fugitive hunt leads to 21 arrests](https://news.rthk.hk/rthk/en/component/k2/1880055-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Tougher civil service discipline rules to take effect
-
-Tougher civil service discipline rules to take effect
-
-2026-12-02 HKT 14:58
-
-![The government says it attaches great importance to the conduct and integrity of civil servants. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880053_1_L_20261202145817.jpg&q=75)
-
-The government says it attaches great importance to the conduct and integrity of civil servants. File photo: RTHK
-
-New measures to streamline the civil service disciplinary mechanism will take effect on Friday, in a bid to improve the efficiency and effectiveness of handling disciplinary cases. A spokesman for the Civil Service Bureau said the amendments will help establish a rigorous and comprehensive disciplinary mechanism and enhance the effectiveness of governance. "The main purpose of the amendments is to enhance the civil service disciplinary mechanism through streamlining disciplinary proceedings and enhancing interdiction arrangements, thereby improving the efficiency of handling disciplinary cases," the spokesman said. The changes will simplify disciplinary procedures and cut out duplicate hearings, including allowing a hearing to continue if the officer concerned is absent without good reason or leaves partway through. The amendments will also improve suspension arrangements, widening the scope of cases in which an officer may be suspended to cover those set to be retired on grounds of persistently unsatisfactory performance, and expand the arrangements for withholding emoluments during interdiction and for forfeiting such withheld emoluments. The spokesman stressed that the government attaches great importance to the conduct and integrity of civil servants and will deal decisively with those who break the law or discipline, imposing disciplinary action promptly. The amended orders and regulations will be gazetted on Friday and take effect the same day.
-
-> 原文出處：[Tougher civil service discipline rules to take effect](https://news.rthk.hk/rthk/en/component/k2/1880053-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

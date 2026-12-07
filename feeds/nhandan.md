@@ -36,9 +36,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpTTH-_mJIwDR3oV_6zWgNDIMB1RfwGj0oZQgiaZRffEtz4-J__GfwfWZ1IT-Id-TVQ3ViGXztbWahLUTVBwmJOlQip88HAdX5JVTB1D_-6_z4rnZPM0JGM_6CidH3lgL09fd8RtHq1U3fP3vDXXMJq%2F1796547609788-2299616843599713976-4963452192194971056-6a0bb29956f605f53c639f13da04e93e.jpg.webp&q=75)
 
-2026年12月05日星期六 15:42
+2026年12月01日星期二 11:12
 
-同塔省计划重点推动文化旅游、节庆活动、传统手工艺和美食文化等具有优势的文化产业发展，将文化价值保护弘扬与社区旅游发展相结合，为当地居民创造生计，全力落实越共中央政治局关于越南文化发展的第80-NQ/TW号决议。
+2026年《首都法》助力河内挖掘过境旅客'金矿'
+
+2026年《首都法》及河内市人民议会的相关细化决议，正为河内通过内排国际机场开发专项中转旅游产品奠定法律、基础设施及技术基础。
 
 > 原文出處：[2026年国家旅游年: 嘉莱省接待游客同比增长近30%](https://cn.nhandan.vn/article-post163863.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -302,11 +304,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGdW37Y8UJ8rkdHgans--XX8J-EiPuD2kk4_qeYTS7rkw%2Faisua.jpg.webp&q=75)
 
-2026年12月01日星期二 11:31
+2026年11月30日星期一 18:07
 
-胡志明市：助力企业发展成为创新活动的核心主体
-
-基于各类创新指数所揭示的优势与“瓶颈”，胡志明市明确将企业确立为创新活动的核心主体，加大研发投入力度，加快科技成果商业化进程，全面提升劳动生产率与核心竞争力。
+尽管全球市场面临难以预测的波动，越南依然跻身全球顶尖芯片供应国行列。
 
 > 原文出處：[越南已建成10个AI数据中心](https://cn.nhandan.vn/article-post163768.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -350,15 +350,11 @@
 
 *2026-12-06*
 
-胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGQZ1G0ueeR5C2z0oaWxHNlIt7ALhjMkVj3yTMXX5SDo5vnYGOE_nqjavS5H9xJiZx581OXy5uC78nJqWEUES7-F7URl4zG2477diYVjVsXyg%2Fvnanet-potal-con-dao-thien-duong-kham-pha-va-trai-nghiem-sinh-thai.jpg.webp&q=75)
 
-2026年11月04日星期三 20:45
+2026年12月06日星期日 16:43
 
-岘港市：越南唯一城市入选2027年'全球最佳目的地'榜单
-
-知名旅游指南《孤独星球》（Lonely Planet）近日将越南岘港市列入2027年最佳旅行目的地（Best in Travel 2027）榜单，并将其推介为山海风光、独特文化与精美美食交相辉映的理想目的地。
+胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
 
 > 原文出處：[保护和发挥昆岛自然价值](https://cn.nhandan.vn/article-post163849.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -388,11 +384,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgTC6f7Y2432bc1VTXvjuqPHkO3i02eaoDnB-9VyY4dbg%2Fcai-mep.jpg.webp&q=75)
 
-2026年12月06日星期日 19:22
+2026年12月03日星期四 14:17
 
-越南老街推动与中国云南之间的跨境经济和物流合作
-
-老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。自2025年7月1日与安沛省合并后，老街省的发展空间进一步拓展，形成了从边境地区到沿内排—老街高速公路中游地区的连片发展格局。
+越南驻匈牙利大使馆与海杜-比豪尔工商会、匈牙利—越南企业理事会日前在德布勒森市联合举办越南—匈牙利贸易与投资促进研讨会，旨在推动两国经济、贸易和投资合作。
 
 > 原文出處：[为国家工业—能源中心发展开辟道路](https://cn.nhandan.vn/article-post163804.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -476,11 +470,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK3ZToVO7Xn8VWAWJ04lPZZNBD90sdTX62VUPD7hEMxGtdMLuvqTZjDHVoXJA9bhpFsP2U4CfAFtqzdbiOCpVgA-lj-XeJswnTyadPJyTTEHdaR2TNoZzoeQOL5NnsbQDnxcbx8JKZUqCEow_0szO7N%2F1796363399143-2299616843599713976-4963452192194971056-f4cd5bedf6472ec6956d2a5a4991b3c7.jpg.webp&q=75)
 
-2026年11月04日星期三 20:45
+2026年12月06日星期日 16:43
 
-岘港市：越南唯一城市入选2027年'全球最佳目的地'榜单
-
-知名旅游指南《孤独星球》（Lonely Planet）近日将越南岘港市列入2027年最佳旅行目的地（Best in Travel 2027）榜单，并将其推介为山海风光、独特文化与精美美食交相辉映的理想目的地。
+胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
 
 > 原文出處：[豪华游轮“The World”载国际游客抵达归仁](https://cn.nhandan.vn/article-post163797.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -612,11 +604,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年11月19日星期四 09:09
+2026年12月06日星期日 17:09
 
-社论：越南与阿塞拜疆战略伙伴关系的重要里程碑
+社论：推动越捷战略伙伴关系不断迈上新台阶
 
-应越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人的邀请，阿塞拜疆共和国总统伊利哈姆·阿利耶夫及夫人于11月19日至21日对越南进行正式访问。
+应越南政府总理黎明兴邀请，捷克共和国总理安德烈·巴比什于2026年12月6日至9日对越南进行正式访问。此访有助于增进政治互信，推动合作框架得到有效落实，促进两国关系不断深化并取得务实成果。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -630,9 +622,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月04日星期五 21:46
+2026年11月29日星期日 21:37
 
-从苏黎世市的平明越南语学校到各类文化活动，旅居瑞士越南人社群已努力传承民族特色、加强代际联系并培养对祖国的感情。上周末，越南驻瑞士大使馆与旅居瑞士越南人协会联合举行了主题为“2026 AVNS相聚之约”的全民大团结日暨越南文化日活动。
+林同省吉仙地区的玛族妇女通过一针一线的编织技艺、色彩搭配和图案设计，延续传统织锦手工艺，展现这一民族独具特色的文化印记。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -660,9 +652,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH06o48YBrptvJdgyX5GzpfuHPbjSd4WyWrkXxK7GA3Yw%2Fvideoframe-1201.png.webp&q=75)
 
-2026年05月11日星期一 13:10
+2026年10月02日星期五 21:44
 
-据越南财政部统计局数据，2026年4月，越南工业生产指数环比增长3%，同比增长近10%。累计今年前四个月，工业全行业增长9.2%，显示出生产领域的稳步复苏与扩张态势。
+越南农林水产品贸易顺差近170亿美元【视频】
+
+越南农业与环境部报告显示，今年前九个月，越南果蔬出口额近73.5亿美元，同比增长19.9%。仅在9月份，果蔬出口额就估计达11.9亿美元。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -676,11 +670,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGrIWCR_0GCtoyzxT9_vGt3jpkHBZ4u9oDwd38aizhwgA%2Fvideoframe-11453.png.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -694,11 +686,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年05月30日星期六 15:41
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
+香格里拉对话会：越南独特外交理念引发广泛共鸣【视频】
 
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+当今世界比以往任何时候都更需加强联通、担当责任、增进互信，并以长远眼光应对各种挑战。苏林总书记、国家主席的主旨演讲被认为弘扬这一共同精神做出积极贡献。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -712,9 +704,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGyC5o4UuGcPDP1mJgGffPb45v8mTRNo4kf2WHw_Z0t-Q%2Fvideoframe-48606.png.webp&q=75)
 
-2026年11月03日星期二 10:06
+2026年11月09日星期一 18:09
 
-越南北部山区各省的社区旅游和乡村旅游取得积极进展，已成为推动农村经济发展的重要方向。
+捷克民众在2026—2027年圣诞节和新年假期期间前往远途目的地旅游的需求持续增长，其中，越南、泰国和桑给巴尔日益受到关注。值得注意的是，前往河内的航班受到的关注度同比增长47%。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -744,11 +736,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6na3XelNnkflvabxIuDzf-cxWNH5RJ5P4Z0imfDQOqRg%2Ftuyen-quang-thue.png.webp&q=75)
 
-2026年12月06日星期日 19:22
+2026年12月03日星期四 16:44
 
-越南老街推动与中国云南之间的跨境经济和物流合作
+11月份越南居民消费价格指数环比下降1.41%
 
-老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。自2025年7月1日与安沛省合并后，老街省的发展空间进一步拓展，形成了从边境地区到沿内排—老街高速公路中游地区的连片发展格局。
+2026年11月份居民消费价格指数（CPI）环比下降1.41%，主要原因是国内成品油价格根据国际燃料价格走势下调。总体来看，2026年11月份CPI较2025年12月上涨2.94%，同比上涨3.14%。2026年前11个月，CPI平均上涨4.44%，核心通胀率上涨4.19%。
 
 > 原文出處：[宣光省竭尽全力完成2026年度收税任务](https://cn.nhandan.vn/article-post163865.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -762,11 +754,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6372dCO-5DHrF8y9tqEmr80NtpE5fkkkTV0QdBVCLTCg%2Fthanh-tuyen.png.webp&q=75)
 
-2026年12月06日星期日 19:22
+2026年12月03日星期四 14:11
 
-越南国家主席向冲入铁轨救人的男子授予勇敢勋章
+从边境村寨筑牢防线 严厉打击人口贩运犯罪
 
-12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
+坚持以预防为重点、以人民群众为主体、以基层地区为基础，顺化市边防部队正逐步构建坚实的人口贩运防范打击体系，为保护群众合法权益、维护边境地区安宁作出积极贡献。
 
 > 原文出處：[确保2026年宣城文化节安全](https://cn.nhandan.vn/article-post163867.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -832,11 +824,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEdYTmCKVbJCmcRLf9yi_7ZCyisqvfhFQvDp6lmSJOnJA%2Ftiengvietsua.jpg.webp&q=75)
 
-2026年12月02日星期三 14:48
+2026年12月06日星期日 19:21
 
-2027年APEC会议：越南发挥连接作用，创造共同增长动力
+乌拉圭媒体重点报道越乌关系提升为全面伙伴关系的重要里程碑
 
-越南担任2027年亚太经济合作组织（APEC）东道国不仅肯定国家日益提高的国际地位和信誉，还为越南参与塑造地区议程、推动经济一体化和创造新增长动力开辟机会。这是俄罗斯科学院经济研究所高级专家、俄越知识网络理事会主席阮国雄在接受越通社记者采访时作出的评价。
+乌拉圭媒体大篇幅报道越南国家副主席武氏映春对乌拉圭进行的正式访问，强调此访在推动两国友好合作方面取得的重要成果，尤其是双边关系提升为全面伙伴关系这一重要事件。
 
 > 原文出處：[越南语激发旅居瑞士越南人团结精神](https://cn.nhandan.vn/article-post163791.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -850,9 +842,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEFbGeOIerVDb725GE-Z-Ox%2Fdl1.jpg.webp&q=75)
 
-2026年12月04日星期五 21:46
+2026年11月29日星期日 21:37
 
-从苏黎世市的平明越南语学校到各类文化活动，旅居瑞士越南人社群已努力传承民族特色、加强代际联系并培养对祖国的感情。上周末，越南驻瑞士大使馆与旅居瑞士越南人协会联合举行了主题为“2026 AVNS相聚之约”的全民大团结日暨越南文化日活动。
+不仅是年底的文化、娱乐活动，2026年第二届芹苴水乡文化节还被寄望通过连接企业、拓展市场和打造特色产品，为当地旅游、贸易经济发展增添动力。
 
 > 原文出處：[2026年会安国际灯笼节开幕 8个国家12个代表团参加](https://cn.nhandan.vn/article-post163764.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -916,11 +908,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGDcqxC3eLvBoS-IqikGT2eico8TvfzZUE-Vh7go75uag%2Fgiaosusua.jpg.webp&q=75)
 
-2026年12月06日星期日 19:21
+2026年12月03日星期四 15:20
 
-乌拉圭媒体重点报道越乌关系提升为全面伙伴关系的重要里程碑
+越南与匈牙利加强企业对接，拓展经贸投资合作
 
-乌拉圭媒体大篇幅报道越南国家副主席武氏映春对乌拉圭进行的正式访问，强调此访在推动两国友好合作方面取得的重要成果，尤其是双边关系提升为全面伙伴关系这一重要事件。
+近日，越南驻匈牙利大使馆与匈牙利豪伊杜-比豪尔州工商会、匈牙利-越南企业理事会在德布勒森市联合举办越南-匈牙利贸易与投资促进研讨会。
 
 > 原文出處：[捷克总理巴比什：加强越捷经贸合作，推动两国关系迈向更高水平](https://cn.nhandan.vn/article-post163852.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -934,11 +926,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFc3c8jwRaGMg1u069e_n1_HkO3i02eaoDnB-9VyY4dbg%2Fbanmisua.jpg.webp&q=75)
 
-2026年12月03日星期四 15:20
+2026年12月06日星期日 19:21
 
-越南与匈牙利加强企业对接，拓展经贸投资合作
+乌拉圭媒体重点报道越乌关系提升为全面伙伴关系的重要里程碑
 
-近日，越南驻匈牙利大使馆与匈牙利豪伊杜-比豪尔州工商会、匈牙利-越南企业理事会在德布勒森市联合举办越南-匈牙利贸易与投资促进研讨会。
+乌拉圭媒体大篇幅报道越南国家副主席武氏映春对乌拉圭进行的正式访问，强调此访在推动两国友好合作方面取得的重要成果，尤其是双边关系提升为全面伙伴关系这一重要事件。
 
 > 原文出處：[加拿大多元文化生活中的越南面包](https://cn.nhandan.vn/article-post163847.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1124,11 +1116,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0-Xf3PQa3wvSspn3RknvYq%2F01.jpg.webp&q=75)
 
-2026年12月06日星期日 19:22
+2026年12月03日星期四 15:20
 
-越南国家主席向冲入铁轨救人的男子授予勇敢勋章
+弘扬越南语：搭建沟通桥梁，增强国家综合实力
 
-12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
+出席第五届全球海外越南人会议的加越文化教育委员会（CVCEC）主席潘氏琼庄希望分享在加拿大举行文化和教育活动以及维持越南语教学工作的经验。她期待本次会议成为该委员会与国内有关机构建立联系的机会，以开展教师培训，并逐步在加拿大开展越南语水平评估。
 
 > 原文出處：[宣光省加强保障游客交通安全](https://cn.nhandan.vn/article-post163843.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

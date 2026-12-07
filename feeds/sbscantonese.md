@@ -1,3 +1,33 @@
+## SBS廣東話新聞（2026 年 12 月 7 日）
+
+*2026-12-07*
+
+2026 年 12 月 7 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS廣東話新聞（2026 年 12 月 7 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261207/f0cw254qy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【職‧夢‧人】一件馬卡龍燃起烘焙夢 Rita從手造四千個月餅到開班授徒
+
+*2026-12-07*
+
+甜品師文裕卿（Rita Man） 從小學時對甜品的熱愛出發，遠赴澳洲藍帶修讀甜品課程，歷經高壓廚房與賭場即時出餐的嚴苛磨練，最終在墨爾本扎根、開設店舖的故事。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【職‧夢‧人】一件馬卡龍燃起烘焙夢 Rita從手造四千個月餅到開班授徒](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/rita-bakery-australia-possible/zxmi9q6cn)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【每9人約1人患哮喘】澳洲哮喘死亡個案十年最多 女性佔近三份之二
+
+*2026-12-07*
+
+484 宗哮喘死亡個案中，女性佔近三份之二。全國健康調查估計，全澳有接近 280 萬人有哮喘，相當於每 9 人約有 1 人。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【每9人約1人患哮喘】澳洲哮喘死亡個案十年最多 女性佔近三份之二](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-registered-484-asthma-deaths-in-2025-the-highest-count-in-a-decade/d8a1ky8s4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## SBS九點半新聞 (2026 年 12 月 7 日)
 
 *2026-12-07*
@@ -965,33 +995,3 @@ Practise speaking the dialogue from episode #123 Talking about a big night. - �
 2025 年 11 月推出的綜合評估工具 (Integrated Assessment Tool, IAT)，至今已逾一年。有前線安老服務員工表示，IAT 令評估流程加快，但標準化問卷未必能全面反映長者的實際照顧需要，非英語長者更要面對語言問題。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[長者評估工具未能反映照顧需要 非英語者更受語言障礙](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/iat-fail-to-reflect-care-needs-non-english-speaking-seniors-are-more-affected-by-language-barriers/kvwkwm9fn)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS 晚間新聞 (2026 年 11 月 24 日)
-
-*2026-11-24*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS 晚間新聞 (2026 年 11 月 24 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261124-sbscantonese-nightly-news/e3uk7ywbe)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 逾七成政客指從政損害精神健康 專家憂影響澳洲民主運作
-
-*2026-11-24*
-
-一項研究顯示，超過七成澳洲各級民選的議員及前議員表示，從政工作損害精神健康，不少曾出現自我傷害，甚至輕生念頭，引起外界關注政界工作環境對民主制度的影響。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[逾七成政客指從政損害精神健康 專家憂影響澳洲民主運作](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-hidden-factor-that-could-be-shaping-australias-political-future/5aaec4peh)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【醫家等你call】服中藥的忌囗
-
-*2026-11-24*
-
-中醫師陳曙儀在今集【醫家等你Call】談及中醫忌口，回應聽眾來電提問關於皮膚搔癢、消化不良、失眠、月經問題及糖尿病飲食等疑問。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【醫家等你call】服中藥的忌囗](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/tcm-dietary-restrictions/mucyjv1um)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

@@ -1,3 +1,63 @@
+## Rugby 7s 'trailblazer' joins NRLW premiers, Aussies claim Cape Town silver
+
+*2026-12-06｜Luke Pentony*
+
+The Sydney Roosters sign an Australian rugby sevens great, as they look ahead to their NRLW premiership defence in 2027.
+
+> 原文出處：[Rugby 7s 'trailblazer' joins NRLW premiers, Aussies claim Cape Town silver](https://www.abc.net.au/news/2026-12-07/australia-rugby-sevens-nrlw-sydney-roosters-charlotte-caslick/107469190)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Hackers advertising data of 10.3 million Woolworths customers on dark web
+
+*2026-12-06｜Ange Lavoipierre*
+
+The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.
+
+> 原文出處：[Hackers advertising data of 10.3 million Woolworths customers on dark web](https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Island businesses say plan for post-sand mine tourism boom was 'false promise'
+
+*2026-12-06｜Lucy Loram and Kirrin McKechnie*
+
+When sand mining ceased on North Stradbroke Island, the government promised waves of tourists would keep businesses afloat. Six years on, they have that sinking feeling.
+
+> 原文出處：[Island businesses say plan for post-sand mine tourism boom was 'false promise'](https://www.abc.net.au/news/2026-12-07/no-tourism-boom-after-north-stradbroke-island-sand-mine-shuts/107448492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Billion-dollar gas-fired power station to be built in Perth's south
+
+*2026-12-06｜Samantha Goerling*
+
+The Western Australian government says a new 300-megawatt gas-fired power plant in Kwinana will come online in 2029, a year before the deadline for state-owned coal-fired generators to be switched off.
+
+> 原文出處：[Billion-dollar gas-fired power station to be built in Perth's south](https://www.abc.net.au/news/2026-12-07/billion-dollar-gas-fired-power-station-to-be-built-in-naval-base/107468998)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## What the potential Ebola case in NSW means for Australia
+
+*2026-12-06｜Miriah Davis*
+
+NSW Health says a man is being transported to the Westmead Biocontainment Centre after authorities could not rule out Ebola.
+
+> 原文出處：[What the potential Ebola case in NSW means for Australia](https://www.abc.net.au/news/2026-12-07/what-is-ebola-explainer-amid-potential-case-in-nsw/107468578)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'Incorrect targeting' by US military caused F-16 jet's Middle East crash
+
+*2026-12-06*
+
+An F-16 fighter jet that crashed near the Strait of Hormuz went down after incorrect targeting by another American aircraft, the US military has confirmed.
+
+> 原文出處：['Incorrect targeting' by US military caused F-16 jet's Middle East crash](https://www.abc.net.au/news/2026-12-07/f16-fighter-jet-crashed-after-incorrect-targeting-by-us-aircraft/107469146)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Paul Simon announces final tour of Australia
 
 *2026-12-06｜Al Newstead*
@@ -185,63 +245,3 @@ Palestinian officials say six people including two children are dead after the s
 The 18-year-old is the sole survivor of a shocking crash that killed four of her friends.
 
 > 原文出處：[Family of young woman who survived fatal horror crash 'praying for a miracle'](https://www.abc.net.au/news/2026-12-07/chelsea-wiggins-lockyer-valley-crash-prayers-for-recovery/107467806)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: ASX set to gain ahead of RBA call as Wall Street falls
-
-*2026-12-06｜Stephen Letts*
-
-The ASX is priced for a gain ahead of tomorrow's RBA meeting  while Wall Street stocks were again sold off sharply. Follow the day's events and insights on the ABC News live markets blog.
-
-> 原文出處：[Live: ASX set to gain ahead of RBA call as Wall Street falls](https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Familiar problem returns seven months after baby's tragic death
-
-*2026-12-06｜Jostina Basta*
-
-The death of a baby in a homeless camp at Wagga Wagga sparked an urgent government response, but the issue is not going away.
-
-> 原文出處：[Familiar problem returns seven months after baby's tragic death](https://www.abc.net.au/news/2026-12-07/homeless-people-return-wagga-after-infant-death/107450572)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man being tested for Ebola in NSW alerted public health, authorities say
-
-*2026-12-06｜Tim Fernandez*
-
-A man is being tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo, with the state's chief health officer describing the risk to the public as negligible.
-
-> 原文出處：[Man being tested for Ebola in NSW alerted public health, authorities say](https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Piastri has his smile and confidence back, just in time to fire in 2027
-
-*2026-12-06｜Michael Doyle*
-
-Oscar Piastri struggled for consistency in 2026, but his refusal to quit has given him the momentum to return to the top of F1.
-
-> 原文出處：[Piastri has his smile and confidence back, just in time to fire in 2027](https://www.abc.net.au/news/2026-12-07/oscar-piastri-ends-f1-season-with-three-podiums/106998778)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Four-gold Pallister and speedy McEvoy seal brilliant Beijing finale
-
-*2026-12-06*
-
-Lani Pallister makes swimming history, adding the 200m freestyle title to the 400, 800 and 1,500m crowns on the final day of the world short course titles.
-
-> 原文出處：[Four-gold Pallister and speedy McEvoy seal brilliant Beijing finale](https://www.abc.net.au/news/2026-12-07/four-gold-pallister-speedy-mcevoy-beijing-short-course/107468526)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Eisenkot says he can form new Israeli government
-
-*2026-12-06｜Matthew Doran*
-
-Benjamin Netanyahu's main rival for the Israeli prime ministership, Gadi Eisenkot, declares that he has succeeded in forming a new government.
-
-> 原文出處：[Eisenkot says he can form new Israeli government](https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730)｜授權：版權屬澳洲廣播公司（ABC）及公眾
