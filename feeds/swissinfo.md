@@ -8,6 +8,8 @@
 
 瓦德福（Johann Wadephul）在与中国外长及其他官员会谈后告诉媒体记者：「俄罗斯能否继续这场战争，中国具有影响力，因此中国必须向普丁（Vladimir Putin）表明清楚，他的这场非法侵略战争不会得逞。」
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 瓦德福进一步直言：「若有人支持普丁的行动，又宣称立场中立，会令人非常难以相信。」
 
 至于和俄罗斯的和谈前景，瓦德福表示：「过去几天普丁展现我们再熟悉不过的模式：设法回避谈判，并一再提出新要求。他并不想认真谈判。」

@@ -1,3 +1,45 @@
+## 新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾
+
+*2026-12-07*
+
+新州一宗伊波拉疑似個案已排除感染。傳染病專家表示，病毒對澳洲社區構成的風險極低。
+
+![Personal protection equipment are seen at a facility](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fff%2F869f7cab41ee9cc44dbebe5dbeec%2Fnsw-ebola-test.jpg&q=75)
+
+Published 8 December 2026 9:13 am
+
+一名早前懷疑感染致命伊波拉病毒的新州男子，最新病毒檢測結果呈陰性。外界一度憂慮他可能成為澳洲首宗伊波拉病毒感染個案。
+
+新州衛生部發言人周二早上表示，該名男子的瘧疾檢測結果呈陽性，衛生當局將繼續為他提供適切的治療及支援。
+
+該名男子因出現與多種傳染病相符的症狀，周一被轉送至雪梨 Westmead 生物隔離中心 (Westmead Biocontainment Centre)。
+
+這名居於新州中北部沿岸地區的男子，近日因公務前往剛果民主共和國，並已返回澳洲。當地爆發的伊波拉疫情已造成逾 6,000 人死亡。
+
+伊波拉是一種病毒性出血熱，可透過直接接觸受感染人士的血液及其他體液在人與人之間傳播。
+
+伊波拉患者在出現症狀前並不具傳染性，病毒亦不會經空氣中的飛沫傳播。
+
+剛果民主共和國東部的伊波拉疫情，2026 年至今已造成逾 12,000 人感染，6,209 人死亡，是有紀錄以來第二嚴重的伊波拉疫情。
+
+今次疫情由罕見的本迪布焦病毒 (Bundibugyo virus) 引起，目前尚未有獲批准使用的疫苗或治療方法。
+
+傳染病專家表示，澳洲醫療系統已做好充分準備，應對任何境外傳入的伊波拉病毒感染個案，病毒對社區構成的風險極低。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾](https://www.sbs.com.au/language/chinese/zh-hant/article/nsw-man-tests-negative-for-ebola/fpgasbtgc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 暗網兜售Woolworths資料 黑客稱涉逾千萬客戶
 
 *2026-12-07*
@@ -8,7 +50,7 @@
 
 Published 7 December 2026 3:53 pm
 
-Updated 13 hrs ago, 7:16 pm
+Updated 14 hrs ago, 7:16 pm
 
 Woolworths 上周四 (12 月 3 日) 晚上偵測到系統出現異常活動，翌日確認顧客資料遭洩露。行政總裁巴德韋爾 (Amanda Bardwell) 已去信顧客致歉。
 
@@ -116,7 +158,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 Published 7 December 2026 10:39 am
 
-Updated 21 hrs ago, 11:26 am
+Updated 22 hrs ago, 11:26 am
 
 一名從剛果民主共和國工作返澳後的新州男子，返回新州中北岸家中後，出現發燒、肌肉及關節疼痛等，與感染伊波拉病毒有關的症狀。
 
@@ -164,7 +206,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 6 December 2026 noon
 
-Updated 19 hrs ago, 1:45 pm
+Updated 20 hrs ago, 1:45 pm
 
 巴基斯坦外交部證實，武裝分子襲擊加拿大礦業公司巴里克 (Barrick)，位於巴基斯坦的雷科迪克 (Reko Diq) 銅金礦項目，一名澳洲人質在事件中遇害。
 
@@ -227,68 +269,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[巴基斯坦銅金礦遇襲 兩澳洲人質一死一生還](https://www.sbs.com.au/language/chinese/zh-hant/article/australian-hostage-killed-pakistan-mine-attack-reko-diq-barrick/um2bswhof)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 澳洲多地氣溫突破40度 維州主要農業產區實施全面禁火令
-
-*2026-12-05*
-
-維州鄉郊消防局局長庫克 (Garry Cook) 表示，熱浪伴隨強風亦威脅農作物收成，呼籲外出人士做好應對火災的緊急計劃。
-
-![A sign indicating an extreme fire risk in front of a fire engine.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F09%2F9d%2F07504dde4fccb85f890aac8ef6df%2F20260112184576206099-original.jpg&q=75)
-
-Published 6 December 2026 10:45 am
-
-Updated 18 hrs ago, 1:55 pm
-
-隨著熱浪持續席捲澳洲南部各州，當局已在全國其中一個主要農業產區頒布全面禁火令。
-
-維州約六成小麥產自 Mallee 及 Wimmera 地區，兩個地區已實施全面禁火令。
-
-維州西北部正值農作物收割季節，近期降雨及風暴一度令收割工作受阻。
-
-星期日的天氣情況預料達極端水平，氣溫將升至攝氏 40 度，風速超過每小時 30 公里，風向亦變化不定。
-
-全面禁火令意味著星期六午夜至星期日午夜期間，任何人不得在露天地方生火，亦不得讓已燃點的火種繼續燃燒。
-
-維州鄉郊消防局局長庫克表示，當局作出今次決定前，上星期已兩度在 Mallee 地區頒布禁火令。亦是 Wimmera 地區今年夏季首次實施全面禁火令。
-
-庫克表示：「一旦發生火災，這些天氣條件將令消防人員更難控制火勢。」
-
-「我們呼籲民眾嚴格遵守全面禁火令的相關規定，重新考慮任何農務活動或休閒外出安排。」
-
-「了解火災風險上升將如何影響自己，透過 VicEmergency 應用程式掌握最新消息，確保你的火災應變計劃涵蓋所有可能出現的情況。」
-
-維州居民可透過鄉郊消防局網站，查閱所處地區是否實施禁火令。相關消息通常會於前一天下午 5 時 (澳洲東部夏令時間) 前公布。
-
-過去一星期，澳洲大部份地區受酷熱天氣影響。截至星期六前，除維州及塔州外，其餘各州均曾發布熱浪警告。
-
-西澳 Marble Bar 星期三錄得攝氏 47 度高溫。
-
-雪梨情況未及西澳嚴重，但雪梨機場星期五亦錄得攝氏 41.7 度的酷熱天氣，令旅客備受煎熬。
-
-維州 Gabo Island 星期四錄得攝氏 37.5 度最高氣溫，是當地半世紀以來最炎熱的一天。
-
-這股初夏持續出現的熱浪，由一個幾乎停滯不動的澳洲內陸天氣系統所引發，預料至少持續至下星期中段。
-
-新州天氣尤其炎熱，雪梨西部、Illawarra 及南岸地區均受酷熱天氣影響。
-
-根據歐洲氣候監測服務機構哥白尼 (Copernicus) 數據，11 月全球平均氣溫較工業化前水平，高出超過攝氏 2.05 度。不但對生態系統構成壓力，亦增加風暴、洪水、熱浪及長期乾旱等，極端天氣事件發生的可能性及嚴重程度。
-
-全球科學機構持續警告，隨著燃燒化石燃料所產生的溫室氣體在地球大氣層中不斷累積，極端天氣事件可能變得越來越嚴重。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[澳洲多地氣溫突破40度 維州主要農業產區實施全面禁火令](https://www.sbs.com.au/language/chinese/zh-hant/article/victoria-total-fire-bans-mallee-wimmera-heatwave-cfa-warnings-sunday/j465m5oji)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -814,6 +794,68 @@ Share this with family and friends
 
 
 ---
+## 澳洲多地氣溫突破40度 維州主要農業產區實施全面禁火令
+
+*2026-12-05*
+
+維州鄉郊消防局局長庫克 (Garry Cook) 表示，熱浪伴隨強風亦威脅農作物收成，呼籲外出人士做好應對火災的緊急計劃。
+
+![A sign indicating an extreme fire risk in front of a fire engine.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F09%2F9d%2F07504dde4fccb85f890aac8ef6df%2F20260112184576206099-original.jpg&q=75)
+
+Published 6 December 2026 10:45 am
+
+Updated 20 hrs ago, 1:55 pm
+
+隨著熱浪持續席捲澳洲南部各州，當局已在全國其中一個主要農業產區頒布全面禁火令。
+
+維州約六成小麥產自 Mallee 及 Wimmera 地區，兩個地區已實施全面禁火令。
+
+維州西北部正值農作物收割季節，近期降雨及風暴一度令收割工作受阻。
+
+星期日的天氣情況預料達極端水平，氣溫將升至攝氏 40 度，風速超過每小時 30 公里，風向亦變化不定。
+
+全面禁火令意味著星期六午夜至星期日午夜期間，任何人不得在露天地方生火，亦不得讓已燃點的火種繼續燃燒。
+
+維州鄉郊消防局局長庫克表示，當局作出今次決定前，上星期已兩度在 Mallee 地區頒布禁火令。亦是 Wimmera 地區今年夏季首次實施全面禁火令。
+
+庫克表示：「一旦發生火災，這些天氣條件將令消防人員更難控制火勢。」
+
+「我們呼籲民眾嚴格遵守全面禁火令的相關規定，重新考慮任何農務活動或休閒外出安排。」
+
+「了解火災風險上升將如何影響自己，透過 VicEmergency 應用程式掌握最新消息，確保你的火災應變計劃涵蓋所有可能出現的情況。」
+
+維州居民可透過鄉郊消防局網站，查閱所處地區是否實施禁火令。相關消息通常會於前一天下午 5 時 (澳洲東部夏令時間) 前公布。
+
+過去一星期，澳洲大部份地區受酷熱天氣影響。截至星期六前，除維州及塔州外，其餘各州均曾發布熱浪警告。
+
+西澳 Marble Bar 星期三錄得攝氏 47 度高溫。
+
+雪梨情況未及西澳嚴重，但雪梨機場星期五亦錄得攝氏 41.7 度的酷熱天氣，令旅客備受煎熬。
+
+維州 Gabo Island 星期四錄得攝氏 37.5 度最高氣溫，是當地半世紀以來最炎熱的一天。
+
+這股初夏持續出現的熱浪，由一個幾乎停滯不動的澳洲內陸天氣系統所引發，預料至少持續至下星期中段。
+
+新州天氣尤其炎熱，雪梨西部、Illawarra 及南岸地區均受酷熱天氣影響。
+
+根據歐洲氣候監測服務機構哥白尼 (Copernicus) 數據，11 月全球平均氣溫較工業化前水平，高出超過攝氏 2.05 度。不但對生態系統構成壓力，亦增加風暴、洪水、熱浪及長期乾旱等，極端天氣事件發生的可能性及嚴重程度。
+
+全球科學機構持續警告，隨著燃燒化石燃料所產生的溫室氣體在地球大氣層中不斷累積，極端天氣事件可能變得越來越嚴重。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[澳洲多地氣溫突破40度 維州主要農業產區實施全面禁火令](https://www.sbs.com.au/language/chinese/zh-hant/article/victoria-total-fire-bans-mallee-wimmera-heatwave-cfa-warnings-sunday/j465m5oji)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 【從黑暗走向光明】邦迪恐襲近一周年 萬人聚首悼念遇難者
 
 *2026-12-05*
@@ -824,7 +866,7 @@ Share this with family and friends
 
 Published 6 December 2026 10:15 am
 
-Updated 19 hrs ago, 1:50 pm
+Updated 20 hrs ago, 1:50 pm
 
 去年 12 月 14 日恐襲事件的倖存者、前線救援人員及遇難者家屬，將於星期日晚上聚首一堂，悼念 15 名遇難者，並慶祝猶太光明節 (Hanukkah) 的第三個晚上。
 

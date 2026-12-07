@@ -152,7 +152,7 @@ The search for the flight, which went missing over a decade ago, will be held ov
 
 *2026-12-07*
 
-A top conservative says members of his CDU who vote for a far-right candidate in Saxony-Anhalt will be expelled. A court has handed down a verdict in the trial of a man accused of sadistic online crimes. DW has more.
+A top conservative says members of his CDU who vote for a far-right candidate in Saxony-Anhalt will be expelled. A court has handed down a verdict in the trial of a man accused of sadistic online crimes.
 
 > 原文出處：[Germany news: Merz ally warns against backing far right in state vote](https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 

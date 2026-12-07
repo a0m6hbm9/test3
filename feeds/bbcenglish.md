@@ -1,3 +1,23 @@
+## UK social media ban for under-16s to start on 26 May
+
+*2026-12-07*
+
+The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.
+
+> 原文出處：[UK social media ban for under-16s to start on 26 May](https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Watch: What we know about UK's under-16s social media ban
+
+*2026-12-07*
+
+The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.
+
+> 原文出處：[Watch: What we know about UK's under-16s social media ban](https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
 
 *2026-12-07*
@@ -8,16 +28,6 @@ It marks the Ukrainian president's first official audience with the Prince of Wa
 
 
 ---
-## Zelensky comes to UK with 'stark warning' on Russia
-
-*2026-12-07*
-
-It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.
-
-> 原文出處：[Zelensky comes to UK with 'stark warning' on Russia](https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Football regulator investigating senior Man City officials
 
 *2026-12-07*
@@ -25,16 +35,6 @@ It comes as Andy Burnham announces a new package of long-range missiles for Ukra
 BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.
 
 > 原文出處：[Football regulator investigating senior Man City officials](https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
-
-*2026-12-07*
-
-Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.
-
-> 原文出處：[Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,6 +118,16 @@ Manchester United drawn away to Chelsea in the third round of the FA Cup - one o
 
 
 ---
+## Seven key questions about the UK's social media ban for under-16s
+
+*2026-12-07*
+
+When will the social media ban come in, what's included, how will age checks work and other questions answered.
+
+> 原文出處：[Seven key questions about the UK's social media ban for under-16s](https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## The unexpected and surprising details in the 958-page Man City document
 
 *2026-12-07*
@@ -175,16 +185,6 @@ The 22-year-old's in the middle of a world tour and his track with Travis Scott 
 Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.
 
 > 原文出處：[What we know about New York subway killing of chef Liang Jie Cai](https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## The six 2026 champions who make up shortlist for Sports Personality of the Year
-
-*2026-12-07*
-
-Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.
-
-> 原文出處：[The six 2026 champions who make up shortlist for Sports Personality of the Year](https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,16 +288,6 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
-## Man Utd drawn away to Chelsea in FA Cup third round
-
-*2026-12-07*
-
-Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.
-
-> 原文出處：[Man Utd drawn away to Chelsea in FA Cup third round](https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## The unexpected and surprising details in the 958-page Man City document
 
 *2026-12-07*
@@ -305,6 +295,16 @@ Manchester United drawn away to Chelsea in the third round of the FA Cup - one o
 The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.
 
 > 原文出處：[The unexpected and surprising details in the 958-page Man City document](https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Former England captain Knight retires from cricket
+
+*2026-12-07*
+
+Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.
+
+> 原文出處：[Former England captain Knight retires from cricket](https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -318,6 +318,16 @@ Manchester United believe the Premier League's refusal to allow them more time t
 
 
 ---
+## Who are the Man City officials in 'sham' funding 'circle of trust'?
+
+*2026-12-07*
+
+BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.
+
+> 原文出處：[Who are the Man City officials in 'sham' funding 'circle of trust'?](https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## A punch machine and overnight trains - Fury-Joshua talking points
 
 *2026-12-07*
@@ -328,10 +338,10 @@ BBC Sport looks at the key talking points heading into arguably the biggest figh
 
 
 ---
-## Hamilton, Leclerc and the question that hangs over Ferrari
+## Two Major League Baseball pitchers convicted in six-figure gambling scheme
 
 *2026-12-07*
 
-No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?
+The Cleveland Guardians players had been accused of rigging bets placed on individual pitches.
 
-> 原文出處：[Hamilton, Leclerc and the question that hangs over Ferrari](https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Two Major League Baseball pitchers convicted in six-figure gambling scheme](https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

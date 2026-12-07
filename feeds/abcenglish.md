@@ -1,3 +1,33 @@
+## Jessica Rozen lost her innocence at Bondi. She can't get it back
+
+*2026-12-07｜Jessica Kidd and Danuta Kozaki*
+
+A year on from the devastating Bondi terror attack, survivor Jessica Rozen says the trauma is layered with another kind of grief that will never fully go away.
+
+> 原文出處：[Jessica Rozen lost her innocence at Bondi. She can't get it back](https://www.abc.net.au/news/2026-12-08/psychological-trauma-lingers-for-bondi-terror-attack-suvivors/107461104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Backpacker bed shortage as Margaret River's summer rush begins
+
+*2026-12-07｜Gabrielle Becerra Mellet*
+
+As the summer rush to Margaret River begins, this travellers' paradise is again facing a shortage of beds and simmering local frustration with illegal camping.
+
+> 原文出處：[Backpacker bed shortage as Margaret River's summer rush begins](https://www.abc.net.au/news/2026-12-08/margaret-river-overflow-camp-backpackers/107472160)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Children at risk from cognitive testing policy change, experts warn
+
+*2026-12-07｜Mark Rigby*
+
+Education and medical experts say Queensland children could suffer under new rules restricting who can perform intellectual and cognitive assessments in schools.
+
+> 原文出處：[Children at risk from cognitive testing policy change, experts warn](https://www.abc.net.au/news/2026-12-08/cognitive-testing-changes-guidance-officers-pearson/107456524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Sydney-based official named 860 times in Manchester City investigation
 
 *2026-12-07*
@@ -58,13 +88,13 @@ The Reserve Bank is expected to hold rates steady as it meets for the final time
 
 
 ---
-## Live: Labor frontbencher doesn't rule out further CGT changes
+## Live: Labor senator says Indigenous deaths in custody an 'indictment on all of us'
 
 *2026-12-07｜Joshua Boscaini*
 
-Andrew Charlton hasn't ruled out further changes to the capital gains tax. Follow live.
+Jana Stewart says record First Nations deaths in custody are "incredibly devastating". Follow live.
 
-> 原文出處：[Live: Labor frontbencher doesn't rule out further CGT changes](https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Labor senator says Indigenous deaths in custody an 'indictment on all of us'](https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -128,43 +158,43 @@ The Queensland Fire Department says lithium-ion batteries have caused 280 fires 
 
 
 ---
-## Charites ease burden of choice between food or gifts this Christmas
+## Thousands of Christmas hampers trucked west as charity demand soars
 
 *2026-12-07｜Catherine James*
 
 Army reservists deliver 3,000 hampers to Dubbo as charities report more working families looking for help.
 
-> 原文出處：[Charites ease burden of choice between food or gifts this Christmas](https://www.abc.net.au/news/2026-12-08/changing-face-of-christmas-hardship/107469334)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Thousands of Christmas hampers trucked west as charity demand soars](https://www.abc.net.au/news/2026-12-08/changing-face-of-christmas-hardship/107469334)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## NSW man tests negative for Ebola after working in Congo
+## NSW man feared to have Ebola diagnosed with malaria instead
 
-*2026-12-07｜Caitlan Charles*
+*2026-12-07｜Caitlan Charles and Samuel O'Brien*
 
-A man feared to have Ebola after returning from the Democratic Republic of the Congo returns a negative test.
+A man feared to have Ebola after returning from the Democratic Republic of the Congo has tested negative, but has tested positive for malaria.
 
-> 原文出處：[NSW man tests negative for Ebola after working in Congo](https://www.abc.net.au/news/2026-12-08/nsw-traveller-suspected-ebola-case-returns-negative-result-nsw/107470164)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[NSW man feared to have Ebola diagnosed with malaria instead](https://www.abc.net.au/news/2026-12-08/nsw-traveller-suspected-ebola-case-returns-negative-result-nsw/107470164)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Labradors detect pests before they destroy priceless artefacts
+## Meet Tarlie and Stan, the dogs working to preserve history
 
 *2026-12-07｜Briana Fiore*
 
 Sniffer dogs Tarlie and Stan are being used to save some of Australia's most priceless historical objects before deterioration begins.
 
-> 原文出處：[Labradors detect pests before they destroy priceless artefacts](https://www.abc.net.au/news/2026-12-08/sniffer-dogs-tarlie-and-stan-protect-cultural-artefacts/107469640)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Meet Tarlie and Stan, the dogs working to preserve history](https://www.abc.net.au/news/2026-12-08/sniffer-dogs-tarlie-and-stan-protect-cultural-artefacts/107469640)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## BOM blames 'quieter' weather, AI for massive website traffic fall
+## BOM blames 'quieter' weather, AI for massive website drop-off
 
 *2026-12-07｜Justine Longmore and Warwick Long*
 
 The BOM says calmer weather, and not disappointment with the new online offering, is behind the dramatic visitation drop-off.
 
-> 原文出處：[BOM blames 'quieter' weather, AI for massive website traffic fall](https://www.abc.net.au/news/2026-12-08/bureau-of-meteorology-new-website-visits-down-326-million/107457012)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[BOM blames 'quieter' weather, AI for massive website drop-off](https://www.abc.net.au/news/2026-12-08/bureau-of-meteorology-new-website-visits-down-326-million/107457012)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -188,16 +218,6 @@ Australia's science agency and the energy market operator say renewable energy s
 
 
 ---
-## 'Gifted' dog's remarkable talent for words
-
-*2026-12-07｜Jackie Dent*
-
-Billie can identify 70 toys by name, making her one of just 70 dogs worldwide recognised as a "gifted word learner", an extraordinary ability most dogs never acquire.
-
-> 原文出處：['Gifted' dog's remarkable talent for words](https://www.abc.net.au/news/2026-12-08/billie-australia-first-gifted-word-learner-dog/107409350)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
 ## Why summer can be a triggering time for people with eating disorders
 
 *2026-12-07｜Amy Sheehan*
@@ -208,6 +228,16 @@ Isabella says her eating disorder used to stop her from enjoying life over summe
 
 
 ---
+## 'Gifted' dog's remarkable talent for words
+
+*2026-12-07｜Jackie Dent*
+
+Billie can identify 70 toys by name, making her one of just 70 dogs worldwide recognised as a "gifted word learner", an extraordinary ability most dogs never acquire.
+
+> 原文出處：['Gifted' dog's remarkable talent for words](https://www.abc.net.au/news/2026-12-08/billie-australia-first-gifted-word-learner-dog/107409350)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Myth or fact? This quiz tests your health knowledge
 
 *2026-12-07｜Tegan Taylor and Shelby Traynor*
@@ -215,33 +245,3 @@ Isabella says her eating disorder used to stop her from enjoying life over summe
 You've probably come across a few claims that ring true, but are they? See if you can sort your medical facts from mythinformation in our quiz.
 
 > 原文出處：[Myth or fact? This quiz tests your health knowledge](https://www.abc.net.au/news/health/2026-12-08/medical-fact-versus-mythinformation-quiz/107313076)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Calls for urgent Victorian reform as illegal rubbish dumps swell across Melbourne
-
-*2026-12-07｜Elise Kinsella*
-
-Property owners and local residents are increasingly frustrated with illegal dumping on Melbourne's outskirts, with several accusing authorities of being too slow to intervene.
-
-> 原文出處：[Calls for urgent Victorian reform as illegal rubbish dumps swell across Melbourne](https://www.abc.net.au/news/2026-12-08/victoria-illegal-dumping-sunbury-diggers-rest-epa/107354478)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Freshly picked and packed Tasmanian food sold at hyper-local market
-
-*2026-12-07｜Laurissa Smith*
-
-A community food network is taking off in Tasmania's north, where a hyper-local online farmers' market operates out of a cool room in the Pipers River region.
-
-> 原文出處：[Freshly picked and packed Tasmanian food sold at hyper-local market](https://www.abc.net.au/news/2026-12-08/tasmanian-farmers-start-online-hyper-local-food-market/107469368)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Ex-leader, successor at odds over Labor's position on Hobart stadium
-
-*2026-12-07｜Paddy Manning*
-
-In the lead-up to a vote on whether Labor should support a motion to force the Tasmanian government to hold to a promise on taxpayer funding of the Hobart stadium, senior figures of the party were divided, the ABC can reveal.
-
-> 原文出處：[Ex-leader, successor at odds over Labor's position on Hobart stadium](https://www.abc.net.au/news/2026-12-08/tasmania-labor-internal-division-hobart-stadium-cost/107470748)｜授權：版權屬澳洲廣播公司（ABC）及公眾

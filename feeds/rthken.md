@@ -1,3 +1,23 @@
+## Iran says four tankers on fire after hitting mines
+
+Iran's army and the Revolutionary Guards said on Monday in separate statements that four oil tankers hit mines and...
+
+Iran says four tankers on fire after hitting mines
+
+2026-12-08 HKT 06:20
+
+![In recent weeks, Tehran has made multiple announcements saying ships have caught fire in the Strait of Hormuz. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880663_1_L_20261208043828.jpg&q=75)
+
+In recent weeks, Tehran has made multiple announcements saying ships have caught fire in the Strait of Hormuz. File photo: Reuters
+
+Iran's army and the Revolutionary Guards said on Monday in separate statements that four oil tankers hit mines and caught fire in the strategic Strait of Hormuz. Since the start of the Middle East war in late February, Tehran has sought to restrict traffic through the waterway, insisting vessels use only routes approved by the Islamic republic. It has regularly targeted ships that transit the strait without its authorisation. The United States has in response imposed a naval blockade on Iranian ports and helped tankers transit the strait, which under normal circumstances carries about one-fifth of global oil supplies. "Over the past hour, three oil tankers in the waters of the Strait of Hormuz have suffered explosions and intense fires following collisions with naval mines," the Islamic Revolutionary Guard Corps, the ideological arm of Iran's military, said in a statement carried by state TV. "One of these tankers struck a naval mine in the eastern section of the Strait of Hormuz, while the other two encountered mines west of Ghanem Island, resulting in explosions and fires," the statement added. Iran's army meanwhile said in a statement carried by state TV that "a violating tanker that was travelling in a restricted area east of the Strait of Hormuz, ignoring previous warnings and with its communications and positioning systems disconnected, caught fire after hitting a naval mine." In recent weeks, Tehran has made multiple announcements saying ships have caught fire in the strait, often claiming they struck mines. The US military recently said it had cleared all mines from the main routes through the waterway. US Central Command, which oversees US military operations in the region, said in October that it had helped Gulf countries export 1.5 billion barrels of oil via Hormuz since the summer. (AFP)
+
+Edited by Robert Kemp
+
+> 原文出處：[Iran says four tankers on fire after hitting mines](https://news.rthk.hk/rthk/en/component/k2/1880663-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## 'The Odyssey' leads Golden Globe nominations with nine
 
 Christopher Nolan's "The Odyssey" is leading the Golden Globes nominations pack with nine, as dramedy &qu...
@@ -1727,17 +1747,3 @@ A Chinese University medical research team has found that a certain type of slee
 Edited by Tony Sabine
 
 > 原文出處：[Study links sleep disorder with neurodegeneration](https://news.rthk.hk/rthk/en/component/k2/1880214-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Interpol assembly closes in Hong Kong with action call
-
-Interpol assembly closes in Hong Kong with action call
-
-2026-12-03 HKT 17:44
-
-Chief Executive John Lee called for coordinated international action against cross-border crime as the 94th Interpol General Assembly closed on Thursday. Speaking as the four-day gathering ended, he said delegates had held intensive and productive dialogue on issues including digital threat strategies, global financial asset tracking, cyber syndicates, cross-border financial crime and the misuse of advanced technology. Lee said such threats transcend national borders and continued to harm societies. He argued that threats of such scale and sophistication cannot be tackled through isolated efforts alone, making Interpol’s networks and trusted channels of communication essential for coordinated global action. "Interpol's networks, its notices system and its trusted channels of communication allow law enforcement agencies across 196 member countries to act in concert," Lee said. "They enable members to share intelligence and coordinate cross-jurisdictional operations in real time, ensuring that a suspect pursued in one jurisdiction is not out of reach in another." Lee said the assembly had worked to turn shared challenges into coordinated plans, including reviewing measures to reinforce global security, advancing digital threat strategies, applying targeted tools such as the Silver Notice and welcoming new capacity-building avenues. He welcomed a training agreement for the Hong Kong International Academy of Policing to join the Interpol Global Academy Network. Under the "One Country, Two Systems" principle, Lee said Hong Kong took pride in its role as a "super-connector" and "super value-adder" in global law enforcement cooperation. He cited initiatives including the AI engine Rapid, the Frontier Plus anti-scam platform and the new Academy of Policing, saying Hong Kong was "fully committed to doing our part in the global fight against crime". He wished Qatar a successful general assembly in 2027.
-
-Edited by Tony Sabine
-
-> 原文出處：[Interpol assembly closes in Hong Kong with action call](https://news.rthk.hk/rthk/en/component/k2/1880204-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

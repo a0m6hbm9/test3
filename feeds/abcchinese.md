@@ -5158,6 +5158,24 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+Alarm over violence towards First Nations community
+
+![Jana Stewart](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fef31c4ebfae399b78b731f7ad1c6b21e&q=75)
+
+Has Audio Duration: 6 minutes 5 seconds .
+
+Record number of deaths in custody
+
+![Racism Hearing in Darwin](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F81485f031444b9c325298787aa7b0361&q=75)
+
+Has Audio Duration: 3 minutes 23 seconds .
+
+Calls to tax mining companies for Diesel
+
+![A mining shovel and a haul truck in the Super Pit gold mine.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcb425a04c639bbe8dfd6a2afb41f0b04&q=75)
+
+Has Audio Duration: 1 minute 34 seconds .
+
 Experts warn 'public safety at risk' in mental health plea to PM
 
 ![A photo of a man in a suit with a white bear and white hair.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F32fedd94e8d7b06fb2cc9c9df1996521&q=75)
@@ -5174,25 +5192,7 @@ Report finds renewables cheapest for future energy
 
 ![Generic images from a mine site, wind turbine against a cloudy sky.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F82e4d3b753ffc80259bdf3e310d2a8a3&q=75)
 
-Has Audio Duration: 2 minutes 42 seconds .
-
-Racism inquiry final report
-
-![Racism Hearing in Darwin](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F84ef972effadfd5f598612f3843e2e48&q=75)
-
-Has Audio Duration: 2 minutes 59 seconds .
-
-WA town sets new gingerbread record
-
-![A gingerbread house decorated with lollies and marshmallows.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa500fe99490322af29b414e8370f47e4&q=75)
-
-Has Audio Duration: 4 minutes 51 seconds .
-
-Urgent care clinics struggle with regional demand
-
-![Black metal gates are shut in front of the urgent care clinic, two handmade signs say the clinic is closed for staff shortages.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9148c29a9d610d2cf238be1bf11dce39&q=75)
-
-Has Audio Duration: 4 minutes 2 seconds .
+Has Audio Duration: 3 minutes 4 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

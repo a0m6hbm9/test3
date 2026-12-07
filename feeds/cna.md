@@ -316,6 +316,8 @@
 
 *2026-12-08*
 
+![美國副總統范斯。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1280x854_wmkn_408217629770_0.jpg&q=75)
+
 （中央社華盛頓7日綜合外電報導）美國副總統范斯（JD Vance）今天表示，美國政府告訴晶片巨擘輝達（NVIDIA）執行長黃仁勳他並未受到調查。
 
 路透社報導，范斯在華府告訴媒體：「我們對黃仁勳說的是他並未受到調查，因為事實上他就是沒有。黃仁勳目前沒有受到調查，先前也沒有。」
@@ -325,6 +327,16 @@
 他說：「我會鼓勵國會非常認真地看待強化出口管制一事。」
 
 黃仁勳上週接受聯邦眾議院兩個委員會閉門詢問，之後出席聯邦參議院銀行委員會公開聽證會，預定將於10日向聯邦眾議院情報委員會閉門作證。（編譯：）1151208
+
+美司法部長不排除約談黃仁勳 稱由檢察官決定
+
+黃仁勳稱范斯曾致電 轉達政府願就回任執行長向董事會提供保證
+
+回顧》黃仁勳眾院作證逐字稿重點一次看 坦承存在晶片走私轉運
+
+「七夜怪談西洋篇」童星長大成美眾院法律顧問 閉門質詢黃仁勳
+
+輝達晶片流入中國疑雲未解 黃仁勳將再接受國會質詢
 
 ---
 
@@ -343,6 +355,70 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[范斯：美方告訴黃仁勳他未受調查 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 中東地區供應持續回升　國際油價下滑 | 產經 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社紐約7日綜合外電報導）中東地區原油供應持續恢復，蓋過了近期多艘油輪遇襲引發的擔憂，使國際油價今天呈現挫跌。
+
+紐約商品交易所西德州中級原油2027年1月交割價下跌1.56美元或1.88%，來到每桶81.59美元。
+
+倫敦北海布倫特原油2027年2月交割價下挫1.74美元或1.9%，來到每桶89.89美元。（編譯：）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中東地區供應持續回升　國際油價下滑 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍 | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+川普稱美國政府若停擺 恐被迫從亞洲等地撤走美軍
+
+（中央社華盛頓7日綜合外電報導）美國總統川普（Donald Trump）今天指出，若國會沒能避免聯邦政府在耶誕節期間停擺，將被迫撤走駐紮於亞洲和歐洲等地區的美軍。
+
+法新社報導，美國國會議員正忙於在11日期限前達成聯邦政府經費的協議。
+
+川普於自家社群平台「真實社群」（Truth Social）發文寫道：「如果民主黨迫使政府關門，我們將被迫從亞洲、歐洲（包括烏克蘭與北大西洋公約組織）、非洲及世界其他地區撤出我們的部隊。」
+
+他還表示：「除此之外，我們將無法提供任何進一步的對外援助，包括對烏克蘭。」
+
+俄羅斯全面侵略烏克蘭的戰爭期間，美國有派駐少數軍事顧問到烏國，但並未在當地駐紮部隊。（編譯：）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -525,48 +601,6 @@ Notion開始推動這項工作並與微軟取得聯繫，當時負責微軟AI代
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[AI疑慮再起　歐洲股市收盤多下跌 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 喬丹捐逾6億元　助NBA退役球員度難關 | 運動 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社紐約7日綜合外電報導）美國職籃NBA和國家籃球協會球員工會（NBPA）今天宣布，傳奇球星喬丹捐款2000萬美元（約新台幣6億3700萬元）給NBA球員傳承基金。這筆資金將支持一項名為「喬丹助攻」的新計畫，協助面臨醫療問題、財務困難或其他困境的退役球員。
-
-美聯社報導，曾6度帶領芝加哥公牛奪下NBA總冠軍的籃球名人堂成員喬丹（Michael Jordan）表示：「我一直非常敬重在我之前為後人鋪路並協助成就今日籃球運動的球員。」
-
-他說：「我覺得自己有責任盡一份心力，確保退役球員能取得所需資源，尤其是在他們面臨困境時。『喬丹助攻』（The Jordan Assist）是要讓他們知道他們的貢獻受到重視，他們並未被遺忘。」
-
-成立超過40年的NBA球員傳承基金（NBA Players Legacy Fund）協助符合資格、曾效力3季以上的前NBA和美國籃球協會（ABA）球員，提供現金補助、財務諮詢、職涯規劃及教育服務，也可支付喪葬與追思活動費用。
-
-喬丹的捐款將讓服務規模擴大，納入更多健康篩檢與心理健康支援，並改善技術及基礎設施，讓基金能協助更多退役球員。
-
-前NBA球員柯瑞（Eddy Curry）說：「我認為這對退役球員和他們的家人意義重大。重要的是要了解，在某些情況下，很遺憾，其實是很多情況下，這項傳承基金曾支付喪葬費、醫療費及其他各種開銷…而喬丹對我們所有人來說真的是最高標竿。他是我們所有人的指引。」
-
-這項基金成立以來已協助超過500名前球員，幾乎始終低調行事，並嚴格保護球員隱私。NBA或球員工會都沒有請求喬丹捐款，而是他主動提出。他將此視為自身其他慈善事業的延續。這些事業部分重點在於擴大醫療保健的普及度、幫助弱勢兒童、職業培訓、導師輔導、理財教育及社會工作等領域。
-
-NBA總裁席佛（Adam Silver）讚揚喬丹「慷慨解囊，致力於支持退役球員」。球員工會執行董事凱利（David Kelly）表示，喬丹「對退役球員及籃球運動的付出，與球員工會的價值觀高度契合」。
-
-喬丹未來也可能進一步捐款支持這項基金。柯瑞表示，他也希望喬丹的捐款能為其他人樹立榜樣。（編譯： 盧映孜 ）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[喬丹捐逾6億元　助NBA退役球員度難關 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -839,76 +873,6 @@ NBA總裁席佛（Adam Silver）讚揚喬丹「慷慨解囊，致力於支持退
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[黃國昌拋總統人選比民調　藍：任何合作形式都可討論 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070153.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 2027日全食落埃及　歷史學家解析古埃及「選擇性沉默」 | 國際 | 中央社 CNA
-
-*2026-12-07*
-
-![明年8月2日將迎來本世紀第2長日全食，且最長黑暗時刻將落在埃及南部旅遊勝地勒克索。埃及旅遊部和導遊已進入旅遊盛事籌備階段，將為遊客提供「天文結合考古」的獨特體驗。圖為勒克索位於尼羅河西岸的「門農巨像」。（達利提供）中央社記者施婉清開羅傳真 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1352x900_wmkn_0_C20261207003016.jpg&q=75)
-
-（中央社記者 施婉清 開羅7日專電）2027年8月2日，月球陰影將掠過「日全食帶」；且埃及南部城市勒克索（Luxor）為絕佳觀測位置。對現代天文學家，這是研究日冕的絕佳機會；但埃及學家從古埃及文明角度來看，這場天象事件另具一段「避免記錄」的特殊歷史意義。
-
-中央社特別訪問埃及歷史學家暨人類學博士後研究員達利（Hamdy El Daly），從古埃及天文學與宗教世界觀角度，來詮釋日全食在法老文明中的定位。
-
-達利告訴中央社，古埃及人同樣也會觀測到日食；但他們選擇不記錄這個天象，因為書寫此事，被他們視為一種如同魔法的不祥行為。
-
-這時達利也反問記者，「崇拜太陽」是古埃及3000年歷史文明中的信仰核心，怎對日食現象沒有任何文獻記載呢？
-
-![埃及南部旅遊勝地勒克索將在2027年8月迎來一場，受全球矚目的「日全食」天文結合古文明旅遊盛事。來自南部上埃及的歷史學家暨人類學博士後研究員達利，從古埃及文明歷史角度剖析，古埃及人如何看待「日食」現象。（達利提供）中央社記者施婉清開羅傳真 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F896x1200_wmkn_0_C20261207003015.jpg&q=75)
-
-不論是舊王國、中王國，或新王國時期均無直接記載。最早明確提到日食現象的時間，出現在希臘－羅馬時期。而且在此時期的文獻中，日食被描述為「可怕的徵兆」，而非天文事件。
-
-達利引用歷史學家史密斯（Mark Smith）的解釋說，這不是因為古埃及人沒看到日食，而是因為他們故意不寫。
-
-達利從古埃及神話開始說明，在古埃及宗教架構中，日食並非單純的天文現象，而是宇宙秩序受到挑戰的時刻。古埃及人相信太陽神「拉」（Ra）在白天穿越天空；在夜晚則穿越冥界，並在此期間內不斷與混沌黑暗巨蛇「阿波菲斯」（Apophis）搏鬥。
-
-在這場永無止境的鬥爭中，當阿波菲斯試圖想吞下太陽時，「日食」成為它在白天中的「一場暫時領先」。
-
-「對古埃及人來說，日食不是太陽出問題，只是那隻巨蟒暫時獲勝而已。」達利如此解釋。
-
-達利接著又說，由於古埃及人認為，太陽神終究會取得勝利，因此這個日食現象只是一段有驚無險的混沌時刻。
-
-這時，這名歷史學家從心理學角度來看古埃及人的觀念。他們認為，書寫此現象是一種如同魔法的不祥行為。把一個「混沌獲勝」的事件刻在石頭上或寫在紙草上，等於是在召喚那些黑暗力量。
-
-「你不會想讓這個黑暗面被永遠記住。」達利對此「選擇性沉默」如此下註腳。
-
-這名埃及歷史學家也以大英博物館館藏「林德紙草」（Bremner-Rhind Papyrus）上「推翻阿波菲斯之書」所記載的儀式，來作為自己如此解讀的佐證依據。
-
-達利另外還提醒，天文學在古埃及文明中，並非只用來觀察星星，而是時間、農業與神聖建築的基石。
-
-比方，古埃及人將最亮恆星「天狼星」的「偕日升」（Heliacal Rising of Sirius）與尼羅河年度泛濫相結合，發展出目前已知最早的太陽曆，將一年分成3季，每季4個月各30天，年末加5天，使一年成為365天。
-
-更令人讚嘆的是在神廟的天文對齊上。達利引述「聯合國教科文組織」天文遺產網站上的紀錄說明，卡納克神廟（Karnak）的主軸線對準冬至日出。他讚嘆說，「這是建築、天文與神學的精密結合，象徵宇宙秩序的重生。」
-
-對於達利這名來自南部上埃及的歷史學家來說，2027年8月2日勒克索日全食天文旅遊盛事，讓他特別與有榮焉。因為，勒克索正是此一天文傳統的地理核心，前身是埃及古都底比斯，城市橫跨尼羅河，西岸有帝王谷與皇后谷。
-
-而且，達利從學術角度分析，這種古代建築與現代天象的重疊結合，更能為遊客的觀測體驗賦予一個獨一無二的歷史意義。
-
-他說：「你不是在一塊空地上看日食。你是在一個3000年前就被設計來接收太陽光的地方，看著太陽消失。」
-
-達利期待參與勒克索這場天文旅遊盛事的遊客，能從觀測中體驗到兩層意義。除科學價值意義外，即是更深層的古文明意義——站在人類最早系統性觀測太陽的土地上，親身體會一次讓古人恐懼與敬畏的天象。
-
-達利最後以強有力的語氣下結論說：「站在卡納克石柱間，看著天空變暗，氣溫下降，去感受，為什麼一個以太陽為核心信仰的文明，要選擇將這件事寫進神話，而不是寫進歷史。」（編輯：陳承功）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[2027日全食落埃及　歷史學家解析古埃及「選擇性沉默」 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070292.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1709,42 +1673,6 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[經部：沙拉油廠商全力出貨　每桶出廠價均未逾1100元 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070238.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 研調：電視品牌第4季面板採購減幅擴大　12月價格持平 | 產經 | 中央社 CNA
-
-*2026-12-07*
-
-![集邦科技（TrendForce）公布12月上旬電視面板報價，除電視面板持平，液晶顯示器（Monitor）、筆電面板也持平；圖為面板廠展示。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x869_wmky_534761910638_201503110140000000.jpg&q=75)
-
-（中央社記者 潘智義 台北7日電）集邦科技研究副總經理范博毓今天表示，12月整體電視面板需求未見起色，品牌商除控管庫存外，電視用系統單晶片（SOC）載板供應吃緊，影響品牌對面板的拉貨意願，第4季主要電視品牌商採購量預計季減幅擴大至7%至8%，12月電視面板價格持平。
-
-集邦科技（TrendForce）今天公布12月上旬電視面板報價，除電視面板持平，液晶顯示器（Monitor）、筆電面板也持平。
-
-范博毓指出，面板廠感受到品牌客戶拉貨意願降低，雖然持續營造面板價格即將上漲的氛圍，但在需求疲軟下，價格能夠上漲的機率偏低。同時面板廠也必須透過執行有感的產能調整，來調整手中庫存，才有機會讓供需狀態轉為緊俏，進而創造價格再次上漲的契機。
-
-集邦預估，12月液晶顯示器面板需求依然疲弱，第4季需求季減約9.6%，即便面板廠面臨成本上漲壓力，也難以說服品牌客戶接受面板價格上漲；加上電視面板價格目前仍未見到上漲機會，連帶使液晶顯示器面板更不容易創造價格上漲空間。以目前觀察，12月液晶顯示器面板價格，將全面持平。
-
-此外，集邦預估，12月筆電面板需求持續疲弱不振，筆電品牌商庫存過高待去化，第4季主要品牌的面板拉貨動能大幅衰退，可能季減約25%或更多。（編輯：張良知）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[研調：電視品牌第4季面板採購減幅擴大　12月價格持平 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070233.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -3813,6 +3741,48 @@ Kween B Mesula說，外國觀眾對台灣的認知不應侷限於「同婚合法
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[許皓鋐中盤勝賴均輔　締造圍棋中環國手賽8連霸 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612070269.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 喬丹捐逾6億元　助NBA退役球員度難關 | 運動 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社紐約7日綜合外電報導）美國職籃NBA和國家籃球協會球員工會（NBPA）今天宣布，傳奇球星喬丹捐款2000萬美元（約新台幣6億3700萬元）給NBA球員傳承基金。這筆資金將支持一項名為「喬丹助攻」的新計畫，協助面臨醫療問題、財務困難或其他困境的退役球員。
+
+美聯社報導，曾6度帶領芝加哥公牛奪下NBA總冠軍的籃球名人堂成員喬丹（Michael Jordan）表示：「我一直非常敬重在我之前為後人鋪路並協助成就今日籃球運動的球員。」
+
+他說：「我覺得自己有責任盡一份心力，確保退役球員能取得所需資源，尤其是在他們面臨困境時。『喬丹助攻』（The Jordan Assist）是要讓他們知道他們的貢獻受到重視，他們並未被遺忘。」
+
+成立超過40年的NBA球員傳承基金（NBA Players Legacy Fund）協助符合資格、曾效力3季以上的前NBA和美國籃球協會（ABA）球員，提供現金補助、財務諮詢、職涯規劃及教育服務，也可支付喪葬與追思活動費用。
+
+喬丹的捐款將讓服務規模擴大，納入更多健康篩檢與心理健康支援，並改善技術及基礎設施，讓基金能協助更多退役球員。
+
+前NBA球員柯瑞（Eddy Curry）說：「我認為這對退役球員和他們的家人意義重大。重要的是要了解，在某些情況下，很遺憾，其實是很多情況下，這項傳承基金曾支付喪葬費、醫療費及其他各種開銷…而喬丹對我們所有人來說真的是最高標竿。他是我們所有人的指引。」
+
+這項基金成立以來已協助超過500名前球員，幾乎始終低調行事，並嚴格保護球員隱私。NBA或球員工會都沒有請求喬丹捐款，而是他主動提出。他將此視為自身其他慈善事業的延續。這些事業部分重點在於擴大醫療保健的普及度、幫助弱勢兒童、職業培訓、導師輔導、理財教育及社會工作等領域。
+
+NBA總裁席佛（Adam Silver）讚揚喬丹「慷慨解囊，致力於支持退役球員」。球員工會執行董事凱利（David Kelly）表示，喬丹「對退役球員及籃球運動的付出，與球員工會的價值觀高度契合」。
+
+喬丹未來也可能進一步捐款支持這項基金。柯瑞表示，他也希望喬丹的捐款能為其他人樹立榜樣。（編譯： 盧映孜 ）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[喬丹捐逾6億元　助NBA退役球員度難關 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
