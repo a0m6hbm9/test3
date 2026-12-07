@@ -48,13 +48,13 @@ Business Secretary Jonathan Reynolds says the government is committed to finding
 
 
 ---
-## Business secretary warns against laws to slow AI development
+## New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show
 
-*2026-12-06*
+*2026-12-07*
 
-Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.
+On set with the stars of the new Harry Potter TV series.
 
-> 原文出處：[Business secretary warns against laws to slow AI development](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show](https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,23 +88,13 @@ Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train ho
 
 
 ---
-## Kevin Godley: 10cc star and music video pioneer dies aged 81
+## Watch: Destruction as tornadoes hit southern US states
 
 *2026-12-06*
 
-He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
+Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.
 
-> 原文出處：[Kevin Godley: 10cc star and music video pioneer dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival
-
-*2026-12-06*
-
-Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.
-
-> 原文出處：[French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival](https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: Destruction as tornadoes hit southern US states](https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,6 +108,56 @@ The child's death is being treated as unexplained but not suspicious, says Surre
 
 
 ---
+## Kevin Godley: 10cc star and music video pioneer dies aged 81
+
+*2026-12-06*
+
+He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
+
+> 原文出處：[Kevin Godley: 10cc star and music video pioneer dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Will more budget airlines go bankrupt and ticket prices go up?
+
+*2026-12-07*
+
+Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.
+
+> 原文出處：[Will more budget airlines go bankrupt and ticket prices go up?](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Dodging rounds and ditching impulse buys – three ways to save in December
+
+*2026-12-07*
+
+Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.
+
+> 原文出處：[Dodging rounds and ditching impulse buys – three ways to save in December](https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Why reading to kids can boost their life chances
+
+*2026-12-07*
+
+Parents tell BBC News how a reading project is helping their children's chances of a healthy future.
+
+> 原文出處：[Why reading to kids can boost their life chances](https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## I found out I had incurable bowel cancer at 21 - you're never 'too young'
+
+*2026-12-06*
+
+Sophie is one of a rising number of younger people being diagnosed with bowel cancer.
+
+> 原文出處：[I found out I had incurable bowel cancer at 21 - you're never 'too young'](https://www.bbc.co.uk/news/articles/cqgklr4zzvklo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## I let an AI agent organise my life and it became weirdly protective of me
 
 *2026-12-06*
@@ -128,43 +168,13 @@ Could an AI agent make me feel like a Zen master of life admin? For one month, I
 
 
 ---
-## The games that made 2026 and the ones you might have missed
+## French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival
 
 *2026-12-06*
 
-These are the games that caught our attention, and what they told us about the wider video game industry.
+Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.
 
-> 原文出處：[The games that made 2026 and the ones you might have missed](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Meet the teenager balancing Disney fame with a pop breakthrough
-
-*2026-12-06*
-
-The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.
-
-> 原文出處：[Meet the teenager balancing Disney fame with a pop breakthrough](https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Jensen Huang's Senate grilling may be just a preview for what big tech has coming
-
-*2026-12-06*
-
-Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
-
-> 原文出處：[Jensen Huang's Senate grilling may be just a preview for what big tech has coming](https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Slopaganda, human and mogging - what we can read into the words of the year
-
-*2026-12-06*
-
-Choosing the word of the year is "something you’re always thinking about", says an editor from Oxford English Dictionary.
-
-> 原文出處：[Slopaganda, human and mogging - what we can read into the words of the year](https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival](https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,13 +188,13 @@ Burnham has faced pressure over his meetings with the club, since it was charged
 
 
 ---
-## Gambian president wins third term in tight election
+## Business secretary warns against laws to slow AI development
 
 *2026-12-06*
 
-Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.
+Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.
 
-> 原文出處：[Gambian president wins third term in tight election](https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Business secretary warns against laws to slow AI development](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -195,6 +205,16 @@ Adama Barrow narrowly beats his main rival and former vice-president Ousainu Dar
 Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.
 
 > 原文出處：[Iran says women can ride motorcycles - but only if they wear a hijab](https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Democratic Senate leader Chuck Schumer will not seek re-election in 2028
+
+*2026-12-06*
+
+The incoming Senate majority leader, who first won office in 1974, says that "this is where I pass the baton".
+
+> 原文出處：[Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -215,26 +235,6 @@ Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 20
 Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.
 
 > 原文出處：[Dozens killed in attacks in Nigerian plateau, local group says](https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Democratic Senate leader Chuck Schumer will not seek re-election in 2028
-
-*2026-12-06*
-
-The incoming Senate majority leader, who first won office in 1974, says that "this is where I pass the baton".
-
-> 原文出處：[Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Violence in DR Congo is worsening Ebola outbreak, warns WHO chief
-
-*2026-12-06*
-
-The Director-General of the World Health Organization has said armed conflict is "derailing" the Ebola response in the outbreak's epicentre.
-
-> 原文出處：[Violence in DR Congo is worsening Ebola outbreak, warns WHO chief](https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

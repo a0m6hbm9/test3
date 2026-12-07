@@ -1,3 +1,13 @@
+## 【重返邦廸海灘】走出悲痛慶祝光明節 譴責仇恨延續凝聚力
+
+*2026-12-07*
+
+12月6日數以千計民眾聚集在邦迪海灘，參與光明節慶祝活動。距離去年造成多人死亡的恐怖襲擊，至今接近一年。政界及社區領袖藉活動呼籲社會團結，並譴責仇恨。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【重返邦廸海灘】走出悲痛慶祝光明節 譴責仇恨延續凝聚力](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/hanukkah-celebrations-return-to-bondi-beach/vsehnixij)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## SBS廣東話新聞（2026 年 12 月 7 日）
 
 *2026-12-07*
@@ -98,23 +108,23 @@
 
 
 ---
-## This Queensland region was named an International City of Peace. We went there to find out why - 【SBS Examines】昆州 Toowoomba 獲頒「國際和平城市」美譽 背後有何秘訣？
+## This Queensland region was named an International City of Peace. We went there to find out why - 【SBS Examines】昆州Toowoomba獲頒「國際和平城市」美譽 背後有何秘訣？
 
 *2026-12-05*
 
-Last year, Toowoomba was named an International City of Peace. Locals told SBS Examines the work of maintaining harmony and cohesion is ongoing. - Toowoomba 去年獲頒「國際和平城市」的美譽。當地居民接受 SBS Examines 訪問時表示，維繫社區和諧與凝聚力，需要持之以恆的努力。 #sbsaudiopodcast #SBSExamines - #sbsaudiopodcast #cantonese #sbscantonese #SBSExamines
+Last year, Toowoomba was named an International City of Peace. Locals told SBS Examines the work of maintaining harmony and cohesion is ongoing. - Toowoomba 去年獲頒「國際和平城市」美譽。當地居民接受 SBS Examines 訪問時表示，維繫社區和諧與凝聚力，需要持之以恆的努力。 #sbsaudiopodcast #SBSExamines - #sbsaudiopodcast #cantonese #sbscantonese #SBSExamines
 
-> 原文出處：[This Queensland region was named an International City of Peace. We went there to find out why - 【SBS Examines】昆州 Toowoomba 獲頒「國際和平城市」美譽 背後有何秘訣？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/toowoomba-queensland-international-city-of-peace/vdr984pq4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[This Queensland region was named an International City of Peace. We went there to find out why - 【SBS Examines】昆州Toowoomba獲頒「國際和平城市」美譽 背後有何秘訣？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/toowoomba-queensland-international-city-of-peace/vdr984pq4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
-## 【瀛寰搜奇】四億英鎊打造 一座可看盡倫敦百態的博物館四年後重開
+## 【瀛寰搜奇】耗資逾四億英鎊改建 看盡倫敦百態博物館重開
 
 *2026-12-05*
 
-Museum of London 適逢五十週年慶祝，除了改名為 London Museum 之外，亦搬到新地址，甚至還會 24 小時營業及推出「夜遊」活動？ #sbsaudiopodcast #sbscantonese #cantonese
+Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬到新地址，甚至 24 小時營業及推出「夜遊」活動。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【瀛寰搜奇】四億英鎊打造 一座可看盡倫敦百態的博物館四年後重開](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/around-the-world-london-museum/a2hy93w5c)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[【瀛寰搜奇】耗資逾四億英鎊改建 看盡倫敦百態博物館重開](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/around-the-world-london-museum/a2hy93w5c)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 Practise speaking the dialogue from episode #123 Talking about a big night. - 讓我們一同練習上星期在第 123 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English. - #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[Bonus Practice: #123 Talking about a big night (Med) - 【SBS學英語】重溫 123 集：享受狂歡之夜](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/bonus-practice-123-talking-about-big-night/9c6tqox8u)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 長者評估工具未能反映照顧需要 非英語者更受語言障礙
-
-*2026-11-24*
-
-2025 年 11 月推出的綜合評估工具 (Integrated Assessment Tool, IAT)，至今已逾一年。有前線安老服務員工表示，IAT 令評估流程加快，但標準化問卷未必能全面反映長者的實際照顧需要，非英語長者更要面對語言問題。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[長者評估工具未能反映照顧需要 非英語者更受語言障礙](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/iat-fail-to-reflect-care-needs-non-english-speaking-seniors-are-more-affected-by-language-barriers/kvwkwm9fn)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

@@ -1,3 +1,23 @@
+## Parents whose unborn baby died in car crash renew call for Zoe's Law
+
+*2026-12-07*
+
+The death of Sayera Zaki and her unborn baby in Melbourne's south-east on Friday night has reignited calls for Victoria to adopt similar legislation to New South Wales.
+
+> 原文出處：[Parents whose unborn baby died in car crash renew call for Zoe's Law](https://www.abc.net.au/news/2026-12-07/sayera-zaki-pregnant-fatal-aldridge-family-law/107469832)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## New flood early warning system brings hope to Warmun community
+
+*2026-12-07｜Giulia Bertoglio and Matty Francis*
+
+A network of real-time rain and river gauges will alert of flash flooding and help inform emergency services in Western Australia's north.
+
+> 原文出處：[New flood early warning system brings hope to Warmun community](https://www.abc.net.au/news/2026-12-07/new-early-flood-warning-system-warmun-wa/107457082)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## New coach out to prevent AFLW player exodus from struggling Saints
 
 *2026-12-07*
@@ -158,13 +178,13 @@ A major partner of a planned rubbish incinerator in Victoria's east has pulled o
 
 
 ---
-## Breaking: Senator Jacinta Nampijinpa Price found to have defamed land council boss
+## Senator Jacinta Nampijinpa Price found to have defamed land council boss
 
 *2026-12-06｜Olivana Lathouris*
 
-The Federal Court has found  Senator Jacinta Nampijinpa Price defamed Central Land Council boss Lesley Turner, awarding him $167,000 in damages.
+The Federal Court finds senator Jacinta Nampijinpa Price defamed Central Land Council boss Lesley Turner, and awards him $167,000 in damages.
 
-> 原文出處：[Breaking: Senator Jacinta Nampijinpa Price found to have defamed land council boss](https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Senator Jacinta Nampijinpa Price found to have defamed land council boss](https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ Moriah College students in Sydney's east are accompanied by security when they p
 Medicare Urgent Care Clinics were never designed for ongoing care, but in a GP shortage, regional patients say they have nowhere else to go.
 
 > 原文出處：[Regional patients forced to rely on urgent care clinics amid GP shortage](https://www.abc.net.au/news/2026-12-07/regional-gp-shortage-leads-patients-to-urgent-care/107451502)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Dive squad, drones dispatched in search for man after jetski found
-
-*2026-12-06｜Owen Jacques*
-
-A major air, land and water search will resume this morning after a jetski was found abandoned in a popular lake south of Gympie.
-
-> 原文出處：[Dive squad, drones dispatched in search for man after jetski found](https://www.abc.net.au/news/2026-12-07/borumba-dam-searched-after-abandoned-jetski-found/107468620)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Labor 'committed' to acting on antisemitism royal commission recommendations
-
-*2026-12-06｜Joshua Boscaini*
-
-Matt Thistlethwaite says Labor is committed to acting on the recommendations of the antisemitism royal commission when they are released next week. Follow live.
-
-> 原文出處：[Live: Labor 'committed' to acting on antisemitism royal commission recommendations](https://www.abc.net.au/news/2026-12-07/federal-politics-live-blog-one-nation-referedum/107468572)｜授權：版權屬澳洲廣播公司（ABC）及公眾
