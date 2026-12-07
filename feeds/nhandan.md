@@ -514,11 +514,11 @@ VinFuture 2026：期待科学领域新突破
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月04日星期五 10:35
+2026年12月07日星期一 13:18
 
-金瓯省成功转移处理3枚总重近1吨的遗留炸弹
+500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士
 
-金瓯省军事指挥部工兵力量12月3日下午成功处置并安全转移了3枚战争遗留炸弹。
+搜寻战争中越南失踪人员的努力不仅具有深远的人道主义意义，帮助各家庭找回牺牲亲人的信息和遗物，还有助于抚平战争留下的创伤、增进相互理解并推动越美合作关系发展。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -550,9 +550,9 @@ VinFuture 2026：期待科学领域新突破
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年12月05日星期六 17:14
+2026年11月25日星期三 23:35
 
-2026年11月份及前11个月的经济形势呈现诸多亮点，各行业、各领域和各地方的增长继续取得积极进展；宏观经济总体保持稳定，各项重大平衡得到维护；体制和法律体系不断完善，投资营商环境持续改善，战略基础设施建设稳步推进。
+凭借日照、风能资源优势以及发展燃气发电的潜力，庆和省正迎来成为区域能源中心的重要机遇。目前，一系列大型能源项目正在加快推进，然而，为了充分释放能源发展潜力，该省正着力破解项目实施中的瓶颈，切实加快建设进度。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -566,11 +566,11 @@ VinFuture 2026：期待科学领域新突破
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年11月25日星期三 23:36
+2026年11月19日星期四 09:09
 
-APEC 2027：越南参与亚太区域治理、塑造合作议程的重要契机
+社论：越南与阿塞拜疆战略伙伴关系的重要里程碑
 
-随着在深圳举办的亚太经合组织（APEC）第三十三次领导人会议落幕，越南正式接过东道主接力棒，将主办2027年APEC全年系列会议及领导人会议。
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人的邀请，阿塞拜疆共和国总统伊利哈姆·阿利耶夫及夫人于11月19日至21日对越南进行正式访问。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -584,11 +584,9 @@ APEC 2027：越南参与亚太区域治理、塑造合作议程的重要契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年11月27日星期五 21:34
+2026年12月04日星期五 21:46
 
-2026年广治国际热气球节：在和平家乡上空飞翔
-
-题为“在和平家家乡上空飞翔”的2026年广治国际热气球节于11月27日在广治古城国家特别遗迹正式开幕。这是2026年和平节系列活动中的一大亮点。
+从苏黎世市的平明越南语学校到各类文化活动，旅居瑞士越南人社群已努力传承民族特色、加强代际联系并培养对祖国的感情。上周末，越南驻瑞士大使馆与旅居瑞士越南人协会联合举行了主题为“2026 AVNS相聚之约”的全民大团结日暨越南文化日活动。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -616,11 +614,13 @@ APEC 2027：越南参与亚太区域治理、塑造合作议程的重要契机
 
 *2026-11-17*
 
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH06o48YBrptvJdgyX5GzpfuHPbjSd4WyWrkXxK7GA3Yw%2Fvideoframe-1201.png.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年05月11日星期一 13:10
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+据越南财政部统计局数据，2026年4月，越南工业生产指数环比增长3%，同比增长近10%。累计今年前四个月，工业全行业增长9.2%，显示出生产领域的稳步复苏与扩张态势。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -650,9 +650,11 @@ APEC 2027：越南参与亚太区域治理、塑造合作议程的重要契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -716,9 +718,11 @@ APEC 2027：越南参与亚太区域治理、塑造合作议程的重要契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6na3XelNnkflvabxIuDzf-cxWNH5RJ5P4Z0imfDQOqRg%2Ftuyen-quang-thue.png.webp&q=75)
 
-2026年12月03日星期四 16:55
+2026年12月07日星期一 09:06
 
-在581.1亿美元的注册外资总额中，注册资本315.9亿美元，新批项目达3815个，项目数量和注册资本分别较去年同期增长3.2%和72.5%。
+越南外汇和黄金市场的相关信息【图表新闻】
+
+2026年12月7日上午，越南国家银行所公布的越盾对美元的中心汇率为25695。
 
 > 原文出處：[宣光省竭尽全力完成2026年度收税任务](https://cn.nhandan.vn/article-post163865.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -810,15 +814,13 @@ APEC 2027：越南参与亚太区域治理、塑造合作议程的重要契机
 
 *2026-11-28*
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w%2Fu17.png.webp&q=75)
 
-2026年10月18日星期日 20:48
+2026年11月28日星期六 18:35
 
-1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
+2026年U17男足世界杯：越南U17男足队赛后回国【组图】
 
-10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -832,11 +834,11 @@ APEC 2027：越南参与亚太区域治理、塑造合作议程的重要契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4tCy2P7SuI-Tg2Q3Bme6BWK9M0oJ1ilanQRcn4L1OPpA%2F2026-11-27-anh.png.webp&q=75)
 
-2026年11月28日星期六 18:35
+2026年10月18日星期日 20:48
 
-2026年U17男足世界杯：越南U17男足队赛后回国【组图】
+1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
 
 > 原文出處：[2026年VnExpress河内午夜马拉松赛吸引1.2万名跑者参赛](https://cn.nhandan.vn/article-post163468.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -898,11 +900,9 @@ APEC 2027：越南参与亚太区域治理、塑造合作议程的重要契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年06月04日星期四 20:14
+2026年12月02日星期三 23:34
 
-越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
-
-值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

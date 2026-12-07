@@ -48,13 +48,13 @@ Parents tell BBC News how a reading project is helping their children's chances 
 
 
 ---
-## Harry Potter cast on how the new TV series will differ from the films
+## Harry Potter cast reassure fans over new TV show: 'We're not deleting the films'
 
 *2026-12-07*
 
 The BBC sits down on set with the stars of the new Harry Potter TV series.
 
-> 原文出處：[Harry Potter cast on how the new TV series will differ from the films](https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Harry Potter cast reassure fans over new TV show: 'We're not deleting the films'](https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -148,13 +148,13 @@ Sticking to a budget doesn't mean missing out and three experts share their tips
 
 
 ---
-## India wants to be a chip powerhouse. What's standing in its way?
+## Who will get the motorhome at centre of Peter Murrell embezzlement case?
 
 *2026-12-07*
 
-Despite a government push, catching up with Taiwan or South Korea will take time, say experts.
+Prosecutors are to begin trying to recover the money the former SNP chief executive embezzled from the SNP.
 
-> 原文出處：[India wants to be a chip powerhouse. What's standing in its way?](https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Who will get the motorhome at centre of Peter Murrell embezzlement case?](https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,16 +198,6 @@ The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was
 
 
 ---
-## Body of missing child found in pond, say police
-
-*2026-12-06*
-
-The child's death is being treated as unexplained but not suspicious, says Surrey Police.
-
-> 原文出處：[Body of missing child found in pond, say police](https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Pakistan accuses India's spy agency of masterminding copper mine attack
 
 *2026-12-07*
@@ -215,16 +205,6 @@ The child's death is being treated as unexplained but not suspicious, says Surre
 India has rejected claims of its involvement in the attack, which saw eight killed, as "baseless".
 
 > 原文出處：[Pakistan accuses India's spy agency of masterminding copper mine attack](https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Who will get the motorhome at centre of Peter Murrell embezzlement case?
-
-*2026-12-07*
-
-Prosecutors are to begin trying to recover the money the former SNP chief executive embezzled from the SNP.
-
-> 原文出處：[Who will get the motorhome at centre of Peter Murrell embezzlement case?](https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
