@@ -1,3 +1,13 @@
+## 多項福利金明年元旦起增加 3.9%
+
+*2026-12-07*
+
+由明年 1 月 1 日起，部份福利金將上調，近百萬人受惠。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[多項福利金明年元旦起增加 3.9%](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/payment-boost-for-students-young-job-seekers-and-carers/mom5y58i7)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 【重返邦廸海灘】走出悲痛慶祝光明節 譴責仇恨延續凝聚力
 
 *2026-12-07*
@@ -985,13 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 2026 年 11 月 25 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS九點半新聞 (2026 年 11 月 25 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-25112026/ril867qp0)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## Bonus Practice: #123 Talking about a big night (Med) - 【SBS學英語】重溫 123 集：享受狂歡之夜
-
-*2026-11-25*
-
-Practise speaking the dialogue from episode #123 Talking about a big night. - 讓我們一同練習上星期在第 123 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English. - #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[Bonus Practice: #123 Talking about a big night (Med) - 【SBS學英語】重溫 123 集：享受狂歡之夜](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/bonus-practice-123-talking-about-big-night/9c6tqox8u)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
