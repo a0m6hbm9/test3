@@ -73,7 +73,7 @@ except Exception:
     HESHEL_AVAILABLE = False
 
 from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, wsrv_base_url
-from feed_clean import clean_article_html, dedup_items, unescape_feed_xml
+from feed_clean import clean_article_html, clean_text_line, dedup_items, unescape_feed_xml, unescape_text_deep
 
 SOURCE = '原視新聞網 TITV News（財團法人原住民族文化事業基金會）'
 SITE_NAME = 'news.ipcf.org.tw'
@@ -312,12 +312,12 @@ def _item(title, link, published=None, author="", content_html="", summary=""):
         author = ""
     content_html = clean_article_html('titv', _CTRL_CHARS_RE.sub("", content_html or ""))
     return {
-        "title": _strip_title_suffix(_CTRL_CHARS_RE.sub("", title.strip())) or link,
+        "title": _strip_title_suffix(unescape_text_deep(_CTRL_CHARS_RE.sub("", title.strip()))) or link,
         "link": link,
         "published": published,
         "author": author,
         "content_html": content_html,
-        "summary": _CTRL_CHARS_RE.sub("", summary or ""),
+        "summary": unescape_text_deep(_CTRL_CHARS_RE.sub("", summary or "")),
     }
 
 
@@ -436,7 +436,7 @@ def _extract_content_html(soup):
             alt_attr = (' alt="' + html_mod.escape(alt_txt, quote=True) + '"') if alt_txt else ""
             paras.append('<p><img src="' + html_mod.escape(src, quote=True) + '"' + alt_attr + ' /></p>')
             continue
-        text = el.get_text(" ", strip=True)
+        text = unescape_text_deep(el.get_text(" ", strip=True))
         if len(text) >= 20 and not _is_junk_text(text):
             paras.append("<p>" + html_mod.escape(text) + "</p>")
 
@@ -462,6 +462,7 @@ def _extract_content_html(soup):
                 continue
             direct = "".join(el.find_all(string=True, recursive=False)).strip()
             direct = re.sub(r"\s+", " ", direct)
+            direct = unescape_text_deep(direct)
             if len(direct) >= 20 and direct not in seen_texts and not _is_junk_text(direct):
                 seen_texts.add(direct)
                 paras.append("<p>" + html_mod.escape(direct) + "</p>")
@@ -772,7 +773,7 @@ def build_markdown(items):
                         lines.append("")
                         lines.append("![" + (alt_txt or "圖片") + "](" + img_src + ")")
                 else:
-                    text = el.get_text(" ", strip=True)
+                    text = clean_text_line(el.get_text(" ", strip=True))
                     if text and not _is_junk_text(text):
                         lines.append("")
                         lines.append(text)
