@@ -186,7 +186,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1012ca5681cc00b5c8c55891da9e126b152df83e9fd-medium&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b27afdf3321a5cde05ac4c5aecdd1b66b16262ca4c1e-medium&q=75)
 
 > 原文出處：[安华：监督私人医院过度收费·明年调高7000名官员执法津贴](https://bernama.com/man/news.php?id=2644727)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -236,7 +236,7 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1012ca5681cc00b5c8c55891da9e126b152df83e9fd-medium&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b27afdf3321a5cde05ac4c5aecdd1b66b16262ca4c1e-medium&q=75)
 
 > 原文出處：[公服高层须设ARPA绩效指标·公服局：加强领导层问责制](https://bernama.com/man/news.php?id=2644725)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -246,7 +246,7 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 
 *BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1012ca5681cc00b5c8c55891da9e126b152df83e9fd&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b27afdf3321a5cde05ac4c5aecdd1b66b16262ca4c1e&q=75)
 
 （多哈6日马新社讯）副首相拿督斯里阿末扎希博士说，东盟与海湾阿拉伯国家合作委员会（GCC）可通过确保贸易通道畅通、在能源供应中断时及早共享资讯，以及共同投资新能源，进一步加强能源合作。
 
@@ -448,7 +448,7 @@ RelatedNews Recommended
 
 公服高层须设ARPA绩效指标·公服局：加强领导层问责制
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1012ca5681cc00b5c8c55891da9e126b152df83e9fd-medium&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b27afdf3321a5cde05ac4c5aecdd1b66b16262ca4c1e-medium&q=75)
 
 > 原文出處：[阿都哈迪今受委人资部秘书长·续推动劳动力与人才发展议程](https://bernama.com/man/news.php?id=2644688)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 

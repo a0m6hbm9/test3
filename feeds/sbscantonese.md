@@ -398,13 +398,13 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 
 ---
-## 【創意家常菜】番茄響鈴肥牛蝦滑卷
+## 【創意家常菜】蕃茄響鈴肥牛蝦滑卷
 
 *2026-12-02*
 
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「番茄響鈴肥牛蝦滑卷」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
+今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「蕃茄響鈴肥牛蝦滑卷」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【創意家常菜】番茄響鈴肥牛蝦滑卷](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-tomato-beef-prawn-crispy-bean-curd-rolls/csv3q48ym)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[【創意家常菜】蕃茄響鈴肥牛蝦滑卷](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-tomato-beef-prawn-crispy-bean-curd-rolls/csv3q48ym)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

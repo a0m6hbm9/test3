@@ -452,8 +452,6 @@ LG新能源的客户包括特斯拉、通用汽车和现代汽车等。公司表
 
 消息传出后，LG新能源的股价在今天（7日）早盘交易中一度下跌5.5%。
 
-捷星航空退出新加坡市场 廉航选择减少机票或涨价？
-
 > 原文出處：[LG新能源遭网络攻击 所有工厂暂停运作](https://www.8world.com/world/lg-energy-solution-3362436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -558,8 +556,6 @@ US President Donald Trump again pressed the Federal Reserve to cut interest rate
 
 联储局定明、后天（8日至9日）举行今年最后一次的议息会议。市场普遍预期当局会加息25个基点。
 
-捷星航空退出新加坡市场 廉航选择减少机票或涨价？
-
 > 原文出處：[特朗普再施压联储局要求减息](https://www.8world.com/world/donald-trump-3362381)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -640,8 +636,6 @@ Volodymyr Zelenskyy confirmed that he had not been invited to the US G20 summit 
 
 克里姆林宫上星期五（4日）宣布，俄罗斯外交部长拉夫罗夫将率团，出席定下个星期一和星期二（14日至15日）在迈阿密举行的二十国集团峰会。
 
-捷星航空退出新加坡市场 廉航选择减少机票或涨价？
-
 > 原文出處：[泽连斯基：G20峰会没受邀 特朗普邀普京但他不去](https://www.8world.com/world/g20-3362356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -681,8 +675,6 @@ US Justice Minister Blanche said there is currently no evidence that Nvidia or i
 黄仁勋指甲发黑脱皮引关注 医生：或同感染有关
 
 ![黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FJQIFppB--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-03T171626Z_1145189916_RC2F0PAONC2X_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG%3Fitok%3DOyWiufyS&q=75)
-
-捷星航空退出新加坡市场 廉航选择减少机票或涨价？
 
 > 原文出處：[美司法部长：无证据指英伟达或黄仁勋涉刑事罪](https://www.8world.com/world/jensen-huang-3362326)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -726,8 +718,6 @@ The US military said an initial assessment found that the F-16 fighter jet that 
 
 ![美军F-16战机坠霍峡 疑美军误击己方](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ldhE4aPQ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_141247.png%3Fitok%3DtMV6uTQS&q=75)
 
-捷星航空退出新加坡市场 廉航选择减少机票或涨价？
-
 > 原文出處：[美军：霍峡坠毁F-16遭同袍锁定为攻击目标](https://www.8world.com/world/attack-on-iran-3362311)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -766,8 +756,6 @@ The Al Faisaliah Tower, a Riyadh landmark, was hit by a drone attack by Yemen's 
 
 高度超过250米的费萨利亚塔是沙特第一座摩天大楼。除了办公楼，这个综合项目也设有豪华购物商场、住宅单位等。
 
-捷星航空退出新加坡市场 廉航选择减少机票或涨价？
-
 > 原文出處：[利雅得摩天大楼遭胡塞无人机袭击](https://www.8world.com/world/al-faisaliah-tower-3362306)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -797,8 +785,6 @@ US Senate Democratic leader Chuck Schumer announced that he will not seek re-ele
 舒默上星期在参议院民主党人的投票中，以38对12票击败对手，成功连任参议院民主党领袖职位。随着民主党在明年初成为参议院多数党，他到时将正式出任多数党领袖。
 
 76岁的舒默1981年进入众议院，1998年进入参议院，2017年接任参议院民主党领袖，并在2021年成为美国首位犹太裔参议院多数党领袖。
-
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[美参议院民主党领袖舒默：2028年不连任](https://www.8world.com/world/chuck-schumer-3362301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -850,8 +836,6 @@ US Senate Democratic leader Chuck Schumer announced that he will not seek re-ele
 
 English Premier League
 
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
-
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -865,8 +849,6 @@ English Premier League
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--glQFU-tZ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151251z_1468521518_up1emc6169dc8_rtrmadp_3_soccer-italy-laz-ata.jpg%3Fitok%3DnkMmpsJL&q=75)
 
 拉齐奥队门将曼达斯（Christos Mandas）在比赛中对亚特兰大队球员克尔斯托维奇（Nikola Krstovic）犯规，导致球队被判罚点球。照片摄于12月6日。（图：路透社）
-
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[意甲：拉齐奥憾平亚特兰大](https://www.8world.com/sports/serie-a-3362346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -900,8 +882,6 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 
 这是维斯塔潘第六次在阿布扎比赛道称王，创下纪录，也是他职业生涯的第76场胜利。
 
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
-
 > 原文出處：[F1阿布扎比大奖赛：维斯塔潘夺冠](https://www.8world.com/sports/f1-abu-dhabi-3362336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -915,8 +895,6 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2Kl_IQLw--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fap26340656377580.jpg%3Fitok%3DfZjV7uCZ&q=75)
 
 多特蒙德队门将科贝尔（Gregor Kobel）在对垒沙尔克队的比赛中扑球。照片摄于12月6日。（图：美联社）
-
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[德甲：沙尔克不敌多特蒙德](https://www.8world.com/sports/bundesliga-3362331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -958,8 +936,6 @@ In the open category, Ethiopia's Dechasa Alemu and Belarus' Volha Mazuronak won 
 
 Singapore International Marathon
 
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
-
 > 原文出處：[新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军](https://www.8world.com/sports/singapore-international-marathon-soh-rui-yong-rachel-see-national-champions-3361931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -988,8 +964,6 @@ Singapore rower Fu Xuehua won the women's lightweight 500m title at the World Ro
 
 View this post on Instagram
 
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
-
 > 原文出處：[傅雪鏵成为新加坡首位赛艇世界冠军](https://www.8world.com/sports/joan-poh-3361566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1016,8 +990,6 @@ View this post on Instagram
 
 English Premier League
 
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
-
 > 原文出處：[英超：曼联3比1击败考文垂](https://www.8world.com/sports/english-premier-league-3361541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1037,8 +1009,6 @@ Singapore runners swept the men's and women's half marathon titles at the Singap
 在男子组赛事中，我国半程马拉松全国纪录保持者吴文熙以1小时16分07秒的成绩，力压其他选手夺冠。
 
 而在女子组赛事中，我国长跑女将刘穗宣以1小时24分42秒的成绩夺冠，领先紧随其后的对手超过一分钟。
-
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军](https://www.8world.com/sports/international-marathon-3361451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1061,8 +1031,6 @@ Premier League: Tottenham drew 1-1 with Fulham.
 Italian Cup round of 16: Juventus beat Sassuolo 2-1 to advance to the quarter-finals.
 
 尤文图斯在16强赛中，以2比1击退萨索洛，成功打进复赛。
-
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[足坛消息：托特纳姆在英超 以1比1踢和富勒姆](https://www.8world.com/sports/epl-itacup-3359941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1091,8 +1059,6 @@ F组的我国狮城水手队在惹兰勿刹体育场举行的最后一场小组�
 另外，G组的我国淡滨尼流浪队客场以1比2不敌日本的町田泽维亚队，六战全败，在小组垫底，被淘汰出局。
 
 Lion City Sailors Football Club
-
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[亚洲冠军杯二级足球联赛 狮城水手队晋级16强](https://www.8world.com/sports/afc-champions-3359876)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1126,8 +1092,6 @@ China and Japan both booked their places in the semi-finals early after winning 
 
 本届混合团体世界杯采取15局8胜制，每场团体赛由混合双打、男子单打、女子单打、男子双打或混合双打、女子双打或混合双打等盘数组成。每盘原则上打满3局，先累计赢得8局的队伍获胜。
 
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
-
 > 原文出處：[国际乒联混合团体世界杯：中国和日本队提前晋级半决赛](https://www.8world.com/sports/ttf-mixed-team-world-cup-3359686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1145,8 +1109,6 @@ La Liga: Real Sociedad thrashed 4-0 by Real Madrid
 In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atletico Madrid 2-1.
 
 西班牙甲组足球联赛消息：皇家社会以0比4，惨败给皇家马德里队。巴塞罗那以2比1，战胜马德里竞技队。
-
-明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[西甲：皇家社会0比4惨败给皇马](https://www.8world.com/sports/la-liga-real-sociedad-real-madrid-3357991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 

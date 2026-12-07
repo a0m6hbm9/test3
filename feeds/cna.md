@@ -296,27 +296,27 @@
 
 
 ---
-## 鋼琴家納莫拉澤首度訪台  身兼作曲與神經心理學研究 | 文化 | 中央社 CNA
+## 台積電挫跌、千金股慘綠　台股重挫逾1600點失守年線 | 證券 | 中央社 CNA
 
 *2026-12-07*
 
-![鋼琴家納莫拉澤（Nicolas Namoradze）（圖）身兼作曲家與神經心理學研究，將首度來台舉行鋼琴獨奏會，帶來貝多芬「第22號鋼琴奏鳴曲」、巴赫「平均律鍵盤曲集」第二冊選曲以及拉威爾「鏡」作品。（鵬博藝術提供） 中央社記者趙靜瑜傳真 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1348x900_wmkn_0_C20261207000018.jpg&q=75)
+![美股延長交易及台股零股交易等新制上路，台股7日開低走低，早盤最低38905.65點，下跌2057.81點。圖為台灣證交所大盤走勢。中央社記者趙世勳攝 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1376x900_wmky_0_C20261207000016.jpg&q=75)
 
-（中央社記者 趙靜瑜 台北7日電）鋼琴家納莫拉澤（Nicolas Namoradze）身兼作曲家與神經心理學研究，將首度來台舉行鋼琴獨奏會。他表示，作為一名演奏家兼作曲家，「我很高興看到這種雙重身分再次流行起來。」
+（中央社記者 鍾榮峰 台北7日電）日韓股市震盪、美股期指翻黑，美股延長交易及台股零股交易等新制上路，台股今天開低震盪，早盤最低38905.65點，下跌2057.81點，盤中跌點漸收斂至1600點左右，暫失月線約40476點、4萬點大關以及年線約39980點。
 
-納莫拉澤表示，鋼琴家身兼作曲，除了20世紀後半葉的短暫分裂之外，其實是過往古典音樂創作常態，「身為作曲家，我可以深切意識到任何樂譜可以表達的音樂侷限，人們必須多麼深入地去解讀字裡行間的含義；這也讓我察覺作曲家可能希望演奏家演奏出憑直覺理解，但卻無法在樂譜上明確標示的樂曲。」
+到10時47分，加權指數39300.42點，下跌1663.04點，跌幅4.06%，成交值約新台幣4314.86億元，電子指數挫跌4.26%，金融指數下跌3.08%，代表中小型股的櫃買OTC指數跌5.39%。
 
-納莫拉澤表示，這種影響是雙向，他的鋼琴演奏也塑造了他的作曲，「鋼琴非常不符合人體工學，並不自然，每根手指的形狀和重量都不同，但我們卻想以均勻且可控的方式演奏，這常常讓我在演奏時跳脫鋼琴，開始研究，尤其是表現在對鋼琴演奏技巧的探索。」
+權值龍頭台積電早盤最低2165元，下跌95元，跌幅逾4%，盤中跌幅漸收斂至3.3%，主要電子權值股聯發科跌2.5%，台達電跌至1085元，日月光投控挫跌近6%，鴻海跌逾3%，聯電跌近5%，記憶體廠南亞科跌6%，被動元件廠國巨跌逾6%。
 
-1992年出生於喬治亞首都提比里斯的納莫拉澤，在出生2個月後便隨父母移居匈牙利布達佩斯，7歲開始學習鋼琴。納莫拉澤的音樂養成橫跨布達佩斯、維也納與佛羅倫斯，隨後赴美深造，取得紐約茱莉亞音樂院碩士學位與紐約市立大學研究生中心音樂藝術博士學位。
+股價超過千元的高價股幾乎綠油油，力旺逆勢鎖漲停2850元，健策、旺矽、穎崴、奇鋐、光聖等千元股鎖跌停，高價股力守「34千金」。
 
-求學期間納莫拉澤曾受艾克斯（Emanuel Ax）、席夫（András Schiff）、薇莎拉茲（Eliso Virsaladze）等人指導，跟隨美國作曲家柯瑞里亞諾（John Corigliano）學習作曲。2018年拿到加拿大三年一度的霍南斯（Honens）國際鋼琴大賽首獎，贏得首獎及10萬加幣獎金，至今活躍於國際樂壇。
+輝達（NVIDIA）遞延季報且重估台灣特定供應鏈出貨，包括電子零組件和電腦周邊等概念股盤中表現弱勢。
 
-納莫拉澤博士論文運用數學模型探討音樂感知與和聲結構，研究匈牙利作曲家李給悌（Gyorgy Ligeti）的音樂；之後納莫拉澤遠赴倫敦國王學院進修神經心理學，研究心智練習、專注力如何影響音樂演奏，並嘗試將認知科學融入音樂教育與音樂會形式。目前任教於紐約市立大學研究生中心，亦在茱莉亞音樂院擔任鋼琴教學。
+啟發投顧副總經理容逸燊指出，輝達內控議題對台廠供應鏈影響有限，已有廠商否認暫停出貨的傳言，台股早盤重挫，評估主要反應部分投信法人換股或停損操作。
 
-這次台灣鋼琴獨奏會，他將帶來貝多芬「第22號鋼琴奏鳴曲」、巴赫「平均律鍵盤曲集」第二冊選曲以及拉威爾「鏡」作品。從巴洛克音樂精密的對位結構、貝多芬大膽的形式創新，到拉威爾細膩而絢麗的音響世界，首度訪台獨奏會可說是納莫拉澤個人音樂養成與藝術理念的縮影。
+觀察美股延長交易及台股零股交易等新制上路對台股影響，容逸燊分析，台積電美國存託憑證（ADR）走勢與台積電現貨股價關聯性會更密切，台股白天時間走勢與美股連動性提高，至於零股交易部分有助推升台股量能。
 
-鋼琴家納莫拉澤獨奏會將於12月12日在高雄衛武營表演廳，13日在台北國家兩廳院演奏廳演出。（編輯：李淑華）1151207
+展望台股後市，容逸燊預期台股上半週回檔可止穩，回測前低35000點至36000點區間機會不大，後續觀察新台幣匯率走勢，牽動外資在台股現貨市場布局動向。（編輯：潘羿菁）1151207
 
 ---
 
@@ -334,7 +334,57 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[鋼琴家納莫拉澤首度訪台  身兼作曲與神經心理學研究 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070042.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[台積電挫跌、千金股慘綠　台股重挫逾1600點失守年線 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070044.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## AI密碼學研究牽動國安　阿特曼稱美政府有意介入監管 | 科技 | 中央社 CNA
+
+*2026-12-07*
+
+（中央社紐約6日綜合外電報導）OpenAI執行長阿特曼（Sam Altman）在Podcast節目中透露，美國政府有意對頂尖人工智慧（AI）企業在密碼學領域的研究工作實施監管。
+
+法新社報導，阿特曼在今天播出的The a16z Show節目中說：「這需要政府與企業建立更緊密的合作關係，因為研究何時進行、如何逐步推動、如何驗證演算法，以及何時向哪些人揭露相關資訊，都需由政府主導。我認為，政府認定這類決策應由自己掌握，是正確的做法。」
+
+媒體先前報導，美國情報官員已要求暫停利用AI進行密碼學研究，以便與科技公司一同研擬合作架構。
+
+阿特曼說：「密碼學是攸關國家安全的重大議題之一，我相信政府將主導這項工作，並制定相關計畫與合作規範。」
+
+OpenAI與競爭對手Anthropic昨天罕見發布聯合聲明，表示目前並無立即性威脅存在，但兩家公司「各自發現用來保護網際網路的部分密碼學技術存在弱點」。
+
+聲明指出：「我們已立即向美國政府通報這些弱點，自此之後一直與政府密切合作，包括就應揭露哪些資訊及揭露時機進行密切協商，同時強調必須以負責任且迅速的方式採取行動。」
+
+近幾個月來，OpenAI與Anthropic相繼宣稱，其最先進的AI模型已具備解決重大數學難題的能力。
+
+對此，科學界示警，這類技術可能危及用來保護資料及網路通訊的加密演算法安全。
+
+阿特曼在Podcast節目中也承認這項風險，他說，「我預期全球將出現許多極為擅長數學的模型，而這些模型可能找出現行密碼系統中的重大漏洞」。
+
+他補充說，儘管目前尚未出現迫在眉睫的危機，但他確實認為，這將是個艱鉅的挑戰。
+
+專家預期，廣泛用於網站驗證及通訊平台安全防護的「橢圓曲線密碼學」（ECC），可能被發現存在缺陷。
+
+谷歌（Google）日前表示，鑑於「情勢日益迫切」，自明年3月中旬起，將不再認可採用P-256系統的ECC憑證。
+
+以太坊基金會（Ethereum Foundation）今天也以涉及ECC相關結構的安全警訊為由，建議數位貨幣平台Tornado Cash用戶撤回資金。（編譯： 劉文瑜 ）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[AI密碼學研究牽動國安　阿特曼稱美政府有意介入監管 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070045.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -377,6 +427,48 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[擴大國安基金規模　立院財委會召開公聽會後再審 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070043.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 鋼琴家納莫拉澤首度訪台  身兼作曲與神經心理學研究 | 文化 | 中央社 CNA
+
+*2026-12-07*
+
+![鋼琴家納莫拉澤（Nicolas Namoradze）（圖）身兼作曲家與神經心理學研究，將首度來台舉行鋼琴獨奏會，帶來貝多芬「第22號鋼琴奏鳴曲」、巴赫「平均律鍵盤曲集」第二冊選曲以及拉威爾「鏡」作品。（鵬博藝術提供） 中央社記者趙靜瑜傳真 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1348x900_wmkn_0_C20261207000018.jpg&q=75)
+
+（中央社記者 趙靜瑜 台北7日電）鋼琴家納莫拉澤（Nicolas Namoradze）身兼作曲家與神經心理學研究，將首度來台舉行鋼琴獨奏會。他表示，作為一名演奏家兼作曲家，「我很高興看到這種雙重身分再次流行起來。」
+
+納莫拉澤表示，鋼琴家身兼作曲，除了20世紀後半葉的短暫分裂之外，其實是過往古典音樂創作常態，「身為作曲家，我可以深切意識到任何樂譜可以表達的音樂侷限，人們必須多麼深入地去解讀字裡行間的含義；這也讓我察覺作曲家可能希望演奏家演奏出憑直覺理解，但卻無法在樂譜上明確標示的樂曲。」
+
+納莫拉澤表示，這種影響是雙向，他的鋼琴演奏也塑造了他的作曲，「鋼琴非常不符合人體工學，並不自然，每根手指的形狀和重量都不同，但我們卻想以均勻且可控的方式演奏，這常常讓我在演奏時跳脫鋼琴，開始研究，尤其是表現在對鋼琴演奏技巧的探索。」
+
+1992年出生於喬治亞首都提比里斯的納莫拉澤，在出生2個月後便隨父母移居匈牙利布達佩斯，7歲開始學習鋼琴。納莫拉澤的音樂養成橫跨布達佩斯、維也納與佛羅倫斯，隨後赴美深造，取得紐約茱莉亞音樂院碩士學位與紐約市立大學研究生中心音樂藝術博士學位。
+
+求學期間納莫拉澤曾受艾克斯（Emanuel Ax）、席夫（András Schiff）、薇莎拉茲（Eliso Virsaladze）等人指導，跟隨美國作曲家柯瑞里亞諾（John Corigliano）學習作曲。2018年拿到加拿大三年一度的霍南斯（Honens）國際鋼琴大賽首獎，贏得首獎及10萬加幣獎金，至今活躍於國際樂壇。
+
+納莫拉澤博士論文運用數學模型探討音樂感知與和聲結構，研究匈牙利作曲家李給悌（Gyorgy Ligeti）的音樂；之後納莫拉澤遠赴倫敦國王學院進修神經心理學，研究心智練習、專注力如何影響音樂演奏，並嘗試將認知科學融入音樂教育與音樂會形式。目前任教於紐約市立大學研究生中心，亦在茱莉亞音樂院擔任鋼琴教學。
+
+這次台灣鋼琴獨奏會，他將帶來貝多芬「第22號鋼琴奏鳴曲」、巴赫「平均律鍵盤曲集」第二冊選曲以及拉威爾「鏡」作品。從巴洛克音樂精密的對位結構、貝多芬大膽的形式創新，到拉威爾細膩而絢麗的音響世界，首度訪台獨奏會可說是納莫拉澤個人音樂養成與藝術理念的縮影。
+
+鋼琴家納莫拉澤獨奏會將於12月12日在高雄衛武營表演廳，13日在台北國家兩廳院演奏廳演出。（編輯：李淑華）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[鋼琴家納莫拉澤首度訪台  身兼作曲與神經心理學研究 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070042.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -527,80 +619,6 @@ Anthropic與OpenAI週末表示，他們正加速在其商用與內部AI模型上
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[空軍首批2架MQ-9B無人機　8日接裝強化海空監偵 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070038.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 高雄116年元旦升旗　發放5000張特製「一卡通」 | 地方 | 中央社 CNA
-
-*2026-12-07*
-
-![迎接民國116年，高雄市議會攜手市府舉行元旦升旗典禮，活動並將發放5000張特製版「一卡通」。（高雄市議會提供）中央社記者蔡孟妤傳真 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x1200_wmkn_0_C20261207003005.jpg&q=75)
-
-（中央社記者 蔡孟妤 高雄7日電）迎接民國116年，高雄市議會攜手市府舉行元旦升旗典禮，活動並將發放5000張特製版「一卡通」，圖案設計以羊為意象，號碼牌於元旦上午6時起發放，典禮結束後即可持號碼牌兌換。
-
-高雄市議會自民國101年起，已連續16年舉行元旦升旗典禮。議長康裕成表示，新的一年府會團隊將繼續攜手打拚，期待市民共同參與，向全國展現高雄安居、友善的城市形象，一起迎向美好的116年。
-
-高雄市議會今天新聞稿說明，116年元旦升旗典禮主題為「旋向新程，共織高雄」，將在高雄市文化中心圓形廣場舉行，由高雄女中樂儀隊為活動揭開序幕，接著國軍娃娃帶來活力演出，海軍陸戰隊樂儀隊也延續傳統，展現雄壯激昂的演出。
-
-高雄市議會表示，升旗活動將限量發放5000張特製版「一卡通」。迎接羊年到來，今年圖案設計以羊為意象，由大羊承載著一群小羊，蜿蜒的道路象徵城市連結與生活交會，也寄予新的一年平安順遂、一起向前的祝福。
-
-一卡通號碼牌預計116年1月1日上午6時起發放，以文化中心卡啡那文化探索館為排隊起點，發完為止。升旗典禮結束後，民眾可持號碼牌至指定地點兌換，兌換時間至上午10時。
-
-高雄市議會提醒，活動當天實施交通管制，呼籲市民多利用大眾捷運，可搭乘高雄捷運橘線文化中心站3號出口前往。（編輯：李淑華）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[高雄116年元旦升旗　發放5000張特製「一卡通」 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612070037.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 集保：股務事務電子通知服務用戶突破200萬人 | 證券 | 中央社 CNA
-
-*2026-12-07*
-
-![台股交易熱絡，帶動投資人對數位金融服務的需求持續攀升。集保結算所今天透過新聞稿表示，股務事務電子通知服務（eNotice）申請使用人數正式突破200萬大關；圖為台灣集保結算所董事長林丙輝。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x992_wmky_991612088666_202611060030000000.jpg&q=75)
-
-（中央社記者 潘智義 台北7日電）台股市場交易熱絡，帶動投資人對數位金融服務的需求持續攀升。集保結算所今天透過新聞稿表示，股務事務電子通知服務（eNotice）申請使用人數正式突破200萬大關，展現投資人對股務數位化服務的高度肯定。
-
-集保結算所總經理陳德鄉表示，eNotice服務自民國112年6月30日上線至今，已有1602家上市、上櫃及興櫃公司，以及25家投信公司簽約使用，累計發送逾4300萬筆電子通知。透過電子化通知，不僅有效降低企業郵寄及作業成本，更能減少用紙量與碳排放，兼顧服務效率與環境永續。
-
-在服務應用方面，陳德鄉說明，eNotice服務持續擴大應用範圍，從初期的現金股利與股票股利通知、ETF收益分配通知，今年進一步新增現金增資股票發放與公開收購2項通知服務，讓投資人更全面掌握重要股務資訊。
-
-他指出，投資人只須登入集保「股東e服務」平台完成申請，即可透過email及集保e手掌握App即時接收電子通知，並隨時查閱個人配息彙總金額、股利發放日期等資訊，省去等待紙本郵件的時間、提升資訊取得便利性，也有效降低紙本郵件寄送過程中的個人資料外洩風險。
-
-集保結算所指出，致力推動股務數位轉型，打造「股東e服務」全方位數位生態系，除eNotice服務外，也能使用電子投票（eVoting）參與公司決策，藉由股東會視訊會議（eMeeting）出席股東會，或利用股務事務e櫃台（eCounter）線上變更基本資料；將持續透過一站式服務，革新股東數位體驗，實踐「數位創新、金融共好」理念。（編輯：林家嫻）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[集保：股務事務電子通知服務用戶突破200萬人 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070036.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1844,6 +1862,42 @@ VinFast更加速拓展海外版圖，今年躍升為菲律賓純電動車銷售�
 
 
 ---
+## 集保：股務事務電子通知服務用戶突破200萬人 | 證券 | 中央社 CNA
+
+*2026-12-07*
+
+![台股交易熱絡，帶動投資人對數位金融服務的需求持續攀升。集保結算所今天透過新聞稿表示，股務事務電子通知服務（eNotice）申請使用人數正式突破200萬大關；圖為台灣集保結算所董事長林丙輝。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x992_wmky_991612088666_202611060030000000.jpg&q=75)
+
+（中央社記者 潘智義 台北7日電）台股市場交易熱絡，帶動投資人對數位金融服務的需求持續攀升。集保結算所今天透過新聞稿表示，股務事務電子通知服務（eNotice）申請使用人數正式突破200萬大關，展現投資人對股務數位化服務的高度肯定。
+
+集保結算所總經理陳德鄉表示，eNotice服務自民國112年6月30日上線至今，已有1602家上市、上櫃及興櫃公司，以及25家投信公司簽約使用，累計發送逾4300萬筆電子通知。透過電子化通知，不僅有效降低企業郵寄及作業成本，更能減少用紙量與碳排放，兼顧服務效率與環境永續。
+
+在服務應用方面，陳德鄉說明，eNotice服務持續擴大應用範圍，從初期的現金股利與股票股利通知、ETF收益分配通知，今年進一步新增現金增資股票發放與公開收購2項通知服務，讓投資人更全面掌握重要股務資訊。
+
+他指出，投資人只須登入集保「股東e服務」平台完成申請，即可透過email及集保e手掌握App即時接收電子通知，並隨時查閱個人配息彙總金額、股利發放日期等資訊，省去等待紙本郵件的時間、提升資訊取得便利性，也有效降低紙本郵件寄送過程中的個人資料外洩風險。
+
+集保結算所指出，致力推動股務數位轉型，打造「股東e服務」全方位數位生態系，除eNotice服務外，也能使用電子投票（eVoting）參與公司決策，藉由股東會視訊會議（eMeeting）出席股東會，或利用股務事務e櫃台（eCounter）線上變更基本資料；將持續透過一站式服務，革新股東數位體驗，實踐「數位創新、金融共好」理念。（編輯：林家嫻）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[集保：股務事務電子通知服務用戶突破200萬人 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070036.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 台股早盤重挫逾2000點摜破4萬點大關　台積電跌逾4% | 證券 | 中央社 CNA
 
 *2026-12-07*
@@ -2125,46 +2179,6 @@ VinFast更加速拓展海外版圖，今年躍升為菲律賓純電動車銷售�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[鴻海前11月營收創高突破10兆　第4季估強勁成長 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050152.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 輝達內控風波　投顧：台股短線震盪長線看多 | 證券 | 中央社 CNA
-
-*2026-12-05*
-
-![圖為輝達台灣分公司外觀。 （中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261205%2F1200x800_wmky_04971006288_202611300052000000.jpg&q=75)
-
-（中央社記者 何秀玲 台北5日電）輝達因內控重大缺失延後提交季度財報，股價4日挫逾7%。富邦投顧董事長陳奕光接受中央社記者訪問表示，預期下週一台股開盤將面臨考驗，12月16日台指期結算前，不排除跌破4萬點，不過台股基本面良好，維持明年底挑戰5萬5000點的看法，只是「過程將較為顛簸」。
-
-輝達4日向美國證券交易委員會（SEC）提交延遲申報通知，指出公司財務與內控存在重大缺失，雖未造成先前公布的財務報表出現錯誤，但未來恐有重大錯誤未能及時防止或發現的風險。此外，輝達正重新檢視在台灣的部分受管制產品出貨是否符合美國法規。
-
-輝達風波延燒，市場關注科技股賣壓是否波及台股，4日美股全面收黑，其中費城半導體指數重挫6.4%，輝達股價下跌逾7%，台積電ADR下跌4.69%，不過台指期夜盤小漲16點。
-
-陳奕光今天接受中央社記者採訪表示，目前輝達在台灣的相關產品出貨情況受到檢視，後續發展有待觀察。儘管輝達股價重挫，台指期夜盤反而微幅上漲，但考量台積電ADR下跌，他認為「下週一台股開盤將面臨考驗」。
-
-他預期，12月16日台指期結算前，市場面臨期貨及現貨賣壓，台股可能在4萬點附近震盪，不排除跌破4萬點；16日之後，隨著法人及集團作帳行情展開，台股有機會回升至4萬2000點至4萬3000點。
-
-富邦投顧日前於2027富邦財經趨勢論壇預估，台股有機會挑戰5萬5000點。對於輝達風波，陳奕光表示，對明年第1季台股持續向上的看法不變，而明年1月台積電法人說明會將是農曆年前的重要觀察指標，預期明年台積電獲利可望維持年成長。
-
-他認為，台股基本面良好，即使短線受到利空消息衝擊，市場將評估股價修正後的投資價值，因此維持明年底台股挑戰5萬5000點的目標。（編輯：翟思嘉）1151205
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[輝達內控風波　投顧：台股短線震盪長線看多 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050106.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2545,52 +2559,6 @@ Carthage Capital投資基金創辦人史蒂芬．吳（Stephen Wu，音譯）解
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[富比世AI新星孫凡耘深耕機器人訓練  看好台灣引領實體浪潮【專訪】 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612040111.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 科技巨頭促升級加密技術　AWS：自研晶片早已就緒 | 科技 | 中央社 CNA
-
-*2026-12-04*
-
-![亞馬遜雲端運算服務（AWS）副總裁暨傑出工程師布沙拉（Nafea Bshara）3日在美國拉斯維加斯接受台灣媒體聯訪，強調AWS過去幾代自研晶片均已「後量子加密（PQC）就緒」，無需為此設計新晶片。中央社記者吳家豪拉斯維加斯攝 115年12月3日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261204%2F1200x900_wmky_0_C20261204000031.jpg&q=75)
-
-（中央社記者 吳家豪 拉斯維加斯3日電）亞馬遜（Amazon）等8大科技巨頭2日聯合呼籲加速轉移至後量子加密（PQC）標準，亞馬遜旗下雲端大廠AWS副總裁暨傑出工程師布沙拉（Nafea Bshara）今天受訪時強調，AWS過去幾代自研晶片早已「PQC就緒」，無需為此設計新晶片。
-
-此外，面對高頻寬記憶體（HBM）與先進封裝產能吃緊，他揭露AWS最新推出的Trainium3SR晶片完全不使用CoWoS先進封裝與HBM，而是將所有記憶體直接整合在晶片內建的靜態隨機存取記憶體（SRAM）中，以滿足代理型人工智慧（Agentic AI）的低延遲推理需求。
-
-亞馬遜2日與Anthropic、蘋果、Cloudflare、Google、微軟、OpenAI、Oracle等8大科技巨頭發表聯合聲明，呼籲各界加速轉移至後量子加密標準，外界關注現有伺服器硬體是否面臨大規模汰換潮。
-
-主導AWS自研晶片部門Annapurna Labs的布沙拉今天在re:Invent年度大會接受中央社等台灣媒體聯訪，被問及業界呼籲加速轉移至後量子加密標準的影響時表示，「我們過去幾代打造的所有晶片都已PQC就緒」（All our chips that we built in the last few generations are PQC-ready）。
-
-面對美國國家安全局（NSA）對現有硬體支援度的警告，他說無法評論國安局所指為何種硬體，但AWS對現有硬體非常有信心（very comfortable with the hardware we have），不需要為此再設計新晶片。
-
-在AI晶片架構創新方面，布沙拉指出，AWS最新發表的Trainium3SR晶片採取顛覆性設計，不僅是為了緩解短期供應鏈瓶頸的策略，更是基於物理極限的長期架構布局，因為HBM的傳輸速度永遠追不上晶片內建的SRAM。
-
-他強調，隨著代理型人工智慧需要極低延遲的即時回應，純SRAM架構能提供最快的記憶體速度，且Trainium3SR僅花費數季就完成開發，成為AWS史上研發速度最快的晶片產品。
-
-展望未來AI應用趨勢，布沙拉指出，實體AI與機器人正成為繼代理型AI之後的下一波重要成長引擎。由於機器人端受限於晶片體積與成本，模型必須小巧高效，但訓練機器人無法全靠實體環境測試，因此需要仰賴雲端強大算力進行大規模物理模擬與合成數據生成，AWS已與多家實體AI新創合作，採用Trainium3晶片進行訓練與模擬。
-
-此外，面對美國各地興起反對資料中心耗水耗電的抗議浪潮，布沙拉回應，AWS興建資料中心已有15年經驗，向來與當地社區、教育機構及政府密切合作，致力打造最省電、最低噪音且最環保的設施。
-
-他強調，AWS追求晶片高能效是為了提供客戶最低成本與最大算力，並非因為外在抗議壓力才被迫設計省電晶片。（編輯：張均懋）1151204
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[科技巨頭促升級加密技術　AWS：自研晶片早已就緒 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612040097.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -3347,6 +3315,44 @@ Carthage Capital投資基金創辦人史蒂芬．吳（Stephen Wu，音譯）解
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[汽車代檢廠檢驗員涉收賄  中檢搜索13處2人羈押禁見 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612060143.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 高雄116年元旦升旗　發放5000張特製「一卡通」 | 地方 | 中央社 CNA
+
+*2026-12-07*
+
+![迎接民國116年，高雄市議會攜手市府舉行元旦升旗典禮，活動並將發放5000張特製版「一卡通」。（高雄市議會提供）中央社記者蔡孟妤傳真 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x1200_wmkn_0_C20261207003005.jpg&q=75)
+
+（中央社記者 蔡孟妤 高雄7日電）迎接民國116年，高雄市議會攜手市府舉行元旦升旗典禮，活動並將發放5000張特製版「一卡通」，圖案設計以羊為意象，號碼牌於元旦上午6時起發放，典禮結束後即可持號碼牌兌換。
+
+高雄市議會自民國101年起，已連續16年舉行元旦升旗典禮。議長康裕成表示，新的一年府會團隊將繼續攜手打拚，期待市民共同參與，向全國展現高雄安居、友善的城市形象，一起迎向美好的116年。
+
+高雄市議會今天新聞稿說明，116年元旦升旗典禮主題為「旋向新程，共織高雄」，將在高雄市文化中心圓形廣場舉行，由高雄女中樂儀隊為活動揭開序幕，接著國軍娃娃帶來活力演出，海軍陸戰隊樂儀隊也延續傳統，展現雄壯激昂的演出。
+
+高雄市議會表示，升旗活動將限量發放5000張特製版「一卡通」。迎接羊年到來，今年圖案設計以羊為意象，由大羊承載著一群小羊，蜿蜒的道路象徵城市連結與生活交會，也寄予新的一年平安順遂、一起向前的祝福。
+
+一卡通號碼牌預計116年1月1日上午6時起發放，以文化中心卡啡那文化探索館為排隊起點，發完為止。升旗典禮結束後，民眾可持號碼牌至指定地點兌換，兌換時間至上午10時。
+
+高雄市議會提醒，活動當天實施交通管制，呼籲市民多利用大眾捷運，可搭乘高雄捷運橘線文化中心站3號出口前往。（編輯：李淑華）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[高雄116年元旦升旗　發放5000張特製「一卡通」 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612070037.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
