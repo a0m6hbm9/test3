@@ -186,8 +186,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -211,6 +209,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[劉千鈺、鄭宇辰／當影像成為有機的物質總和：2026巴塞隆納實驗攝影節](https://www.twreporter.org/a/photo-barcelona-experimental-photo-festival-2026)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -302,8 +301,6 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -327,6 +324,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【Long Game】陳子軒／等待運動場上的公民力量──更超越勝負、更開放參與的「洋流」](https://www.twreporter.org/a/saturday-features-long-game-quest-for-civic-energy-in-taiwan-sports-culture)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -410,8 +408,6 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -435,6 +431,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？](https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -584,8 +581,6 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -609,6 +604,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪](https://www.twreporter.org/a/opinion-chen-po-liang-20-years-100-caps)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -656,8 +652,6 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -681,6 +675,7 @@ Long Game，《報導者》的運動專欄，由研究專長為運動社會學�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【選後觀察】張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳](https://www.twreporter.org/a/2026-local-elections-teng-chi-chang-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -752,8 +747,6 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -777,6 +770,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【選後觀察】野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央](https://www.twreporter.org/a/2026-local-elections-nojima-tsuyoshi-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -824,8 +818,6 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -849,6 +841,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【選後觀察】王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲](https://www.twreporter.org/a/2026-local-elections-yi-ting-wang-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -972,8 +965,6 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -997,6 +988,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[18張圖表，帶你看2026九合一大選關鍵結果](https://www.twreporter.org/a/data-reporter-2026-local-elections-result-charts)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1058,8 +1050,6 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -1083,6 +1073,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【選後觀察】卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察](https://www.twreporter.org/a/2026-local-elections-chung-pei-pien-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1140,8 +1131,6 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -1165,6 +1154,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【選後觀察】小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題](https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1290,8 +1280,6 @@ A post shared by 報導者 The Reporter (@twreporter)
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -1315,6 +1303,7 @@ A post shared by 報導者 The Reporter (@twreporter)
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[家人缺席之後：陪伴陌生人走完最後一程的有緣人](https://www.twreporter.org/a/age-of-disconnection-strangers-last-journey)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1424,8 +1413,6 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -1449,6 +1436,7 @@ NGO認為，六都市長候選人在長照、疫苗、篩檢、諮商等都喊�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【總論篇】檢視六都市長候選人政見：擴大公共服務，誰能做到制度和效率改革？](https://www.twreporter.org/a/2026-local-elections-municipality-mayor-candidates-policies-introduction)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1626,8 +1614,6 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -1651,6 +1637,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【Hello World】當晶片的巨人在間諜醜聞中難堪倒下，黃仁勳下台風暴洗牌美中台晶片賽局？](https://www.twreporter.org/a/hello-world-2026-11-12)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1770,8 +1757,6 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -1795,6 +1780,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[吃盤乾炒牛河，找到善惡背後的理解──《善男信女》楊兩全的香港浮世繪](https://www.twreporter.org/a/2026-taipei-golden-horse-film-festival-we-are-born-good)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -1858,8 +1844,6 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -1883,6 +1867,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【POV遊戲】通學路上：體驗孩童上學考驗](https://www.twreporter.org/a/school-zone-safety-pov-game)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2016,8 +2001,6 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -2041,6 +2024,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身](https://www.twreporter.org/a/opinion-iwp-cate-dicharry)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2150,8 +2134,6 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -2175,6 +2157,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[Bolt司機台64線丟包乘客案，國民法官一審「遺棄致死罪」判刑13年](https://www.twreporter.org/a/bolt-driver-gets-13-years-in-fatal-abandonment-case)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2260,8 +2243,6 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -2285,6 +2266,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[那一天來臨前，我該怎麼做──善終對話，持續進行](https://www.twreporter.org/a/controversy-over-vsed-in-taiwan-end-of-life-conversations)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2464,8 +2446,6 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -2489,6 +2469,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[台南廢棄物爆炸毀民宅：溯源失靈、難究責，居民災後3週仍求償無門](https://www.twreporter.org/a/tainan-magnesium-explosion)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2634,8 +2615,6 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -2659,6 +2638,7 @@ NVIDIA表示，董事會針對黃仁勳的獨立調查仍將「持續進行」�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投](https://www.twreporter.org/a/2026-local-elections-referendum-to-abolish-the-nuclear-free-policy)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2806,8 +2786,6 @@ A老師認為，問卷存在嚴重瑕疵，三題除了預設「老師有大吼�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -2831,6 +2809,7 @@ A老師認為，問卷存在嚴重瑕疵，三題除了預設「老師有大吼�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[從保護學生到成為教師噩夢：校事會議三次修法，能否走出信任危機？](https://www.twreporter.org/a/amendment-of-the-campus-incident-resolution-council-regulations)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -2894,8 +2873,6 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -2919,6 +2896,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[線上收聽：《報導者》Podcast節目The Real Story、路邊攤計畫列表](https://www.twreporter.org/a/podcast-list)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3006,8 +2984,6 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -3031,6 +3007,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【圖輯】金馬63：把艱難化為永恆的光](https://www.twreporter.org/a/photo-2026-taipei-golden-horse-film-festival)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3132,8 +3109,6 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -3157,6 +3132,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[詹育杰／在資本主義的無盡「後室」，尋找文化理論家馬克．費雪的藍色幽靈](https://www.twreporter.org/a/photo-backrooms-art-liminal-space-mark-fisher)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3260,8 +3236,6 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -3285,6 +3259,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【Hello World】從天而降的「高山海嘯」：冰河退縮、救災矛盾和沉默的跨境預警，如何加劇尼泊爾世紀洪災？](https://www.twreporter.org/a/hello-world-2026-08-31)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3402,8 +3377,6 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -3427,6 +3400,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[「高深」莫測，三度發布紅色警戒又解除：花蓮萬里溪堰塞湖穩定溢流，互動地圖看災防過程](https://www.twreporter.org/a/hualien-wanli-creek-barrier-lake)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3554,8 +3528,6 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -3579,6 +3551,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[【Data Reporter】獨家圖解：橋梁機車道實體分隔島拆除後，交通事故降低多少？](https://www.twreporter.org/a/rethinking-motorcycle-lane-safety-on-the-danjiang-bridge-2)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3648,7 +3621,7 @@ AI影像不僅挑戰攝影「可信見證」的角色，更迫使影像從「再
 
 成立以來，我們收到不少此類詢問，然而至今仍尚未正式開放招收實習生。我們認為，招收實習生應該要雙方都有收穫：實習生能夠在《報導者》學到東西，並且在《報導者》的作品產製過程有所貢獻，否則實習只會徒具形式，甚至淪為打雜。但《報導者》人力資源有限，我們在無法確認能帶領實習生完成報導的前提下，尚不會貿然收實習生。
 
-不過，若在校生已有具體的學習計畫（包括文字記者、攝影記者、工程師、多媒體等），歡迎向《報導者》提案（聯絡信箱： [email protected] ），編輯檯會進一步評估，讓在校生有機會以專案實習或特約的身份在《報導者》刊登作品，並且支付合理稿費。這是我們量力而為可以做到的事，期待有志於新聞工作與數位敘事的在校生能夠積極主動提案。
+不過，若在校生已有具體的學習計畫（包括文字記者、攝影記者、工程師、多媒體等），歡迎向《報導者》提案（聯絡信箱： [email protected] ），編輯檯會進一步評估，讓在校生有機會以專案實習或特約的身份在《報導者》刊登作品，並且支付合理稿費。這是我們量力而為可以做到的事，期待有志於新聞工作與數位敘事的在校生能夠積極主動提案。
 
 不少大專院校社團學生曾來信提出活動計劃案，並希望請求《報導者》提供經費贊助，由於《報導者》是非營利媒體，所有經費來自社會大眾的贊助支持，募得的款項也都用於產出能影響社會的深度調查報導為主，因此請包涵我們在經費的運用上，無法用於各校舉辦活動。
 
@@ -3688,8 +3661,6 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -3713,6 +3684,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[《報導者》常見問題 Q&A](https://www.twreporter.org/a/about-us-questions)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3764,8 +3736,6 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -3789,6 +3759,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[《報導者》影響力報告：看見深度追蹤報導對社會的實質改變](https://www.twreporter.org/a/impact-and-annual-report)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3826,15 +3797,13 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 若您希望透過信託、保單或遺贈等方式支持《報導者》，由於各類資產的移轉、稅務及法律程序不同，我們會在確認資產性質等相關後續，與您聯繫處理。
 
-如有興趣以各種形式與《報導者》合作，歡迎 填寫表單 ，或來信《報導者》行銷部 [email protected] ，02-2536-3030。
+如有興趣以各種形式與《報導者》合作，歡迎 填寫表單 ，或來信《報導者》行銷部 [email protected] ，02-2536-3030。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095640-60e4653f4475aa042302c200572e64f9-mobile.png&q=1)
 
 © 2024 All rights reserved.
 
 ---
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
@@ -3859,6 +3828,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[《報導者》公益合作](https://www.twreporter.org/a/cooperation)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3900,8 +3870,6 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 ---
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
 在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
@@ -3925,6 +3893,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[5個方法讓你第一時間掌握《報導者》最新消息](https://www.twreporter.org/a/how-to-follow-the-reporter)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3944,13 +3913,11 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 其他於頁面另行標示為保留權利之內容，就此等保留著作權相關權利之著作，將於各該網頁另行標示為：© YYYY All rights reserved.，請您務必於取得合法授權後，始得利用之。
 
-若您不確定某篇內容是否適用CC授權，或希望進行商業使用、改作或其他未包含於授權範圍之利用方式，請與本基金會聯繫： [email protected]
+若您不確定某篇內容是否適用CC授權，或希望進行商業使用、改作或其他未包含於授權範圍之利用方式，請與本基金會聯繫： [email protected]
 
 © 2015 All rights reserved.
 
 ---
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
@@ -3975,6 +3942,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[授權許可](https://www.twreporter.org/a/license-footer)｜授權：CC BY-NC-ND 3.0 TW
 
@@ -3996,7 +3964,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 《報導者》蒐集、處理及利用個人資料之特定目的如下：行銷、客戶管理與服務、資訊通訊服務。
 
-依《個人資料保護法》規定，若您就個人資料之提供有請求《報導者》刪除、停止處理或利用之必要時，請來信至 [email protected] 。若《報導者》依法負有保存義務或法律另有規定者，不在此限。
+依《個人資料保護法》規定，若您就個人資料之提供有請求《報導者》刪除、停止處理或利用之必要時，請來信至 [email protected] 。若《報導者》依法負有保存義務或法律另有規定者，不在此限。
 
 除非是為了向您提供您所要求的服務、獲得您的授權，或有以下情形，否則《報導者》不會向任何其他人士或非關係企業提供您的個人資料，或與之分享：
 
@@ -4006,7 +3974,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 我們認為為了調查和防止非法活動、涉嫌詐欺、對人身安全有潛在威脅的狀況、對《報導者》服務條款的違反，或為了對上述情形採取應對措施，或法律另有規定，而有必要分享您的個人資料時。
 
-《報導者》 會在您的電腦上設定並存取 twreporter cookie 。
+《報導者》 會在您的電腦上設定並存取 twreporter cookie 。
 
 我們會將有權存取您個人資料之員工，限於我們合理相信是為了向您提供服務或為了完成工作而需要取得這些資料的員工。
 
@@ -4017,8 +3985,6 @@ KKBOX｜ https://bit.ly/3vHAeED
 如果您有任何問題或建議，請填寫 意見反應表，或透過《報導者》電子信箱與我們聯繫。
 
 ---
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
 
@@ -4043,5 +4009,6 @@ KKBOX｜ https://bit.ly/3vHAeED
 ![報導者學院](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75)
 
 ![即時追蹤最新報導](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75)
+
 
 > 原文出處：[報導者－隱私權保護](https://www.twreporter.org/a/privacy-footer)｜授權：CC BY-NC-ND 3.0 TW

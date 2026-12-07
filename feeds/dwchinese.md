@@ -48,6 +48,7 @@
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[「我們已忍無可忍「」為他伸張正義」：紐約民眾遊行悼念地鐵上遇害的華裔廚師](https://www.dw.com/zh-hant/我們已忍無可忍-紐約民眾悼念遇害的華裔廚師/a-80152309)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -117,6 +118,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese ，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[市長認罪充當中國代理人 華裔社區憂心忡忡](https://www.dw.com/zh-hant/市長認罪充當中國代理人-華裔社區憂心忡忡/a-77477451)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -226,6 +228,7 @@ FBI的數據來源於各基層執法機構記錄的案例。據 《華盛頓郵�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[加拿大總理卡尼將獲查理曼獎，因推動加歐合作與應對川普压力受肯定，馮德萊恩稱讚其為「歐洲真正的朋友」。](https://www.dw.com/zh-hant/加拿大總理卡尼將獲查理曼獎馮德萊恩稱其為歐洲真正的朋友/a-80152925)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -255,6 +258,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[北韓官方媒體稱時隔40年北韓最高領導人對中國的國事訪問，為兩國關係中「最重要的一年」畫上了句號。此次訪問維護了雙方的共同利益和戰略環境。](https://www.dw.com/zh-hant/北韓官方稱朝中峰會為兩國關係史上最重要的一年畫上了句號/a-80151999)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -295,6 +299,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[川普称普丁或不出席佛州G20峰會——俄方宣佈由拉夫羅夫率團赴會，俄烏停火談判前景黯淡](https://www.dw.com/zh-hant/普丁或缺席g20峰會-拉夫羅夫將赴佛州/a-80150264)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -343,6 +348,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[德國是今年第三季度唯一一個出現營收下滑的汽車製造國。專家警告，再不變革，德國將面臨去工業化風險。](https://www.dw.com/zh-hant/生存還是死亡-德國汽車行業面臨生死選擇/a-80152214)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -420,6 +426,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[原子彈爆炸81年後，日本擬研究核動力潛艇：是自衛所需還是邁向核武裝？](https://www.dw.com/zh-hant/日本考慮引進核潛艇反核人士違背和平憲法/a-80132420)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -476,6 +483,7 @@ Küsters 建議，企業應對AI智慧型體的每一次工具調用實施嚴格
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[中國AI模型價廉物美 美眾議院警告切莫過度依賴](https://www.dw.com/zh-hant/美眾院警告美國企業不可過度依賴中國ai模型/a-80108009)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -523,6 +531,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[花費數百萬歐元只遣返20人？德國盧安達移民遣返計畫遭批評](https://www.dw.com/zh-hant/德國擬在盧安達設遣返中心引爭議/a-80109622)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -602,6 +611,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[川普削減風能太陽能支持，美國新增電力裝機卻九成以上來自可再生能源，「陽光和風不必經過霍爾木茲海峽」](https://www.dw.com/zh-hant/川普力挺化石能源-美國綠色電力卻逆勢大漲/a-80120709)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -648,6 +658,7 @@ AfD的諸多政策主張並非都能順利落實，尤其是一些頗具爭議�
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[德國選擇黨能否首次執掌州政府？政治「防火牆」面臨考驗](https://www.dw.com/zh-hant/德國選擇黨能否首次執掌州政府誰會為它打開大門/a-80150237)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -687,6 +698,7 @@ China.Table記者問及，為何自2022年起，非洲年輕人對中國的關�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[一項民調顯示 青睞中國作為移民目的地的非洲年輕人與想要移民歐洲的比例接近](https://www.dw.com/zh-hant/非洲年輕人調查中國幾乎與歐洲一樣有吸引力/a-80143835)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -756,6 +768,7 @@ Glen對德國之聲分析稱，本案並非政府移民政策發生重大轉變�
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[十多年前未成年的Eva隨父母來美國，居留期限早過，但父母申請庇護的程序尚未結束。ICE將已是博士生的Eva抓捕後，美聯邦法官認為沒有必要並下令立即釋放Eva。](https://www.dw.com/zh-hant/美聯邦法官下令釋放被ice拘留的中國籍博士生/a-80139337)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -793,6 +806,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[牆外文摘：國民黨守住雙北卻失掉中台灣，北京的地方協力網路已難以為繼](https://www.dw.com/zh-hant/牆外文摘以經促統為什麼失靈了/a-80151861)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -839,6 +853,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[德語媒體：中國模式不值得西方效仿](https://www.dw.com/zh-hant/德語媒體習近平讓高層人人自危/a-80143868)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -898,6 +913,7 @@ AI人臉識別在多大程度上用於防範刑事案件，多大程度上用於
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[長平觀察：警方啟用AI人臉識別，「老大哥」睜開一萬隻眼睛，香港進一步新疆化](https://www.dw.com/zh-hant/長平觀察-老大哥在香港睜開一萬隻眼睛/a-80138728)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -945,6 +961,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[德語媒體：北京為何不再提朝鮮半島無核化](https://www.dw.com/zh-hant/德語媒體大國相爭-北韓獲益/a-80132830)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -994,6 +1011,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
+
 > 原文出處：[德語媒體：中國」入世「25周年 西方的期望落空了](https://www.dw.com/zh-hant/德語媒體加入世貿反而鞏固了共產黨的一黨專政/a-80119112)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
@@ -1037,6 +1055,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
 
 > 原文出處：[德語媒體：台灣地方選舉 - 北京的恐嚇適得其反](https://www.dw.com/zh-hant/德語媒體台灣選民不怕北京的恐嚇/a-80099287)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -1106,7 +1125,7 @@ We employ usage data for statistical purposes and analyses to help us to constan
 
 The apps that are currently distributed by Deutsche Welle are designed to serve the purpose of data economy. For statistical evaluation purposes, we collect information on when and how often the apps are started, used, closed and updated. This information is analyzed as individual pieces of data and not linked to any other data. No personal data is used during the data analysis process. For evaluation purposes, the IP addresses of devices that use DW-Apps will be logged; however, this happens anonymously.
 
-This anonymization process is outsourced to a specialized service provider. On principle, DW does not collect any data on location or device identification number (UDID). If personal data is to be collected and used within the framework of an app by Deutsche Welle, this app will contain a separate declaration and information on data protection.
+This anonymization process is outsourced to a specialized service provider. On principle, DW does not collect any data on location or device identification number (UDID). If personal data is to be collected and used within the framework of an app by Deutsche Welle, this app will contain a separate declaration and information on data protection.
 
 Deutsche Welle, however, has no influence on which data is collected and stored by network providers and operating system manufacturers when using its apps and how such data used.
 

@@ -362,7 +362,7 @@ The unrest also became the subject of political debate. According to the Associa
 
 French officials in President Emmanuel Macron’s government rejected those interpretations, arguing that the unrest should be understood in the context of domestic political and socio-economic issues.
 
-Reported reasons for the protests include high living costs, economic pressures, and poor school conditions, while officials have pointed to “ opportunistic delinquents ” and radical activists , according to ABC News 4 , The Guardian, and the BBC.
+Reported reasons for the protests include high living costs, economic pressures, and poor school conditions, while officials have pointed to “ opportunistic delinquents ” and radical activists , according to ABC News 4 , The Guardian, and the BBC.
 
 Full Fact examined several viral claims about the protests involving AI-generated images and videos, edited photographs, or footage from unrelated events. The fact-checking organization found that some material shared as evidence of the unrest was fabricated or presented without proper context.
 
@@ -500,7 +500,7 @@ As of this writing, the post has drawn close to 300,000 views, 13,000 likes, 3,4
 
 However, this post is misleading.
 
-Although the visa decision data published by the Irish Embassy in New Delhi supports the 31,247 figure and the 85.6% approval rate, visa grants are not the same as the number of Indian nationals who moved to Ireland.
+Although the visa decision data published by the Irish Embassy in New Delhi supports the 31,247 figure and the 85.6% approval rate, visa grants are not the same as the number of Indian nationals who moved to Ireland.
 
 The figures include both short-term and long-term visas. A visa grant also does not show that a person entered Ireland, stayed there, or settled permanently.
 
@@ -2458,7 +2458,7 @@ Currently, no vaccines against hantaviruses have been recognized by the WHO .
 
 These efforts reflect long‑standing, incremental research programs spanning multiple countries, institutions, and viral strains. There is no evidence that they were initiated in response to any single recent outbreak or developed with foreknowledge of specific events; rather, they are part of broader, ongoing efforts to prepare for a range of known hantaviruses.
 
-Nicolas Hulscher holds a Master of Public Health (MPH) degree from the University of Michigan, according to his biography ,  and refers to himself as an epidemiologist. He has been publicly discussing vaccine safety, particularly issues related to COVID‑19 vaccines.
+Nicolas Hulscher holds a Master of Public Health (MPH) degree from the University of Michigan, according to his biography , and refers to himself as an epidemiologist. He has been publicly discussing vaccine safety, particularly issues related to COVID‑19 vaccines.
 
 Several independent fact‑checking and media organizations investigated the vaccine-related claims attributed to Hulscher. For example, in January 2025, Science Feedback reviewed his statements suggesting COVID‑19 vaccines have “negative efficacy” and found these claims were unsupported and based on a misinterpretation of data.
 

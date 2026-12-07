@@ -244,7 +244,7 @@ The rider was pronounced dead at the scene by an SCDF paramedic, and police inve
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F6caeeea7-ff6e-4729-8479-b51600f04ec6%2Fimage.jpg%3Ft%3D1796395441%26size%3DMedium&q=75)
 
-本地知名猪杂汤店&ldquo;正正文志记猪什汤大王&rdquo;歇业后，老板陈仁耀和好友展开54天跨国自驾游，从新加坡一路开到中国，并沿途行善。
+本地知名猪杂汤店“正正文志记猪什汤大王”歇业后，老板陈仁耀和好友展开54天跨国自驾游，从新加坡一路开到中国，并沿途行善。
 
 结束经营15年的猪杂汤餐馆生意后，现年60岁的老板陈仁耀，与多位友人展开长达54天、全程超过2万1000公里的跨国自驾游，从新加坡一路北上到中国黑龙江最北端的漠河。
 

@@ -458,7 +458,7 @@ https://www.setn.com/news/1948239?utm_source=linetoday&utm_medium=rss&utm_campai
 
 *2026-12-06｜Cofacts 真的假的（社群查核資料）*
 
-警方示警！LINE「視訊1功能」　一打開帳戶恐被搬空 https://www.ettoday.net/news/20261206/3284254.htm?from=ettoday_app
+警方示警！LINE「視訊1功能」 一打開帳戶恐被搬空 https://www.ettoday.net/news/20261206/3284254.htm?from=ettoday_app
 
 > 原文出處：[警方示警！LINE「視訊1功能」　一打開帳戶恐被搬空 https://www.ettoday.net/news/20261206/3284254.htm?fro…](https://cofacts.tw/article/2hsdmrk95r0nb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
@@ -1356,7 +1356,7 @@ https://koyumi-tokyo.com/zh-tw/pages/renaissance-cream-7-reasons-tw?utm_source=F
 
 最好不要開刀
 
-文   森本誠一
+文 森本誠一
 
 日本眼科醫生
 

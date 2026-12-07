@@ -32,6 +32,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[就職典禮規劃中  何欣純：幫助台中市政的人都會邀請 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060117.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -65,6 +66,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[民進黨指中國介選3大階段　盼政府民間共築國安防線 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060098.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -106,6 +108,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[雲林縣長選舉驗票12/7展開　藍綠陣營盼公平公正公開 | 社會 | 中央社 CNA](https://www.cna.com.tw/news/asoc/202612060089.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -140,6 +143,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[沈伯洋競總最後開放日  小水滴一早湧入排領文宣品 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060031.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -173,6 +177,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[有效票袋掉新北市街頭　大安區公所：未裝過任何選舉票備用袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612060022.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -214,6 +219,7 @@
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[北市里長選舉票袋現蹤新北林口　選委會稱應是備用票袋 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612050209.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -251,6 +257,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[傳盧秀燕北中設辦公室　藍委籲黨內太陽及早表態勿失先機 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612050208.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -291,6 +298,7 @@
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[婦團肯定女性議員當選比例首破4成  盼縮小城鄉差距 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612050162.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -344,6 +352,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[CNN：中企名列美國黑名單　疑仍靠輝達晶片訓練AI模型 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060188.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -390,6 +399,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060187.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -428,6 +438,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[曾負責中國獵狐行動　公安部退休副部長孟慶豐被調查 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060186.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -464,6 +475,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[台灣海洋奪中職聯軍冬盟首冠　高國輝成台灣教頭第3人 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612060185.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -499,6 +511,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[CTPBA職業撞球巡迴賽高雄站　柯秉中連拿9局賽史2度奪冠 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612060184.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -544,6 +557,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[法國青少年提議政府修法　年滿16歲享有投票權 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060183.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -584,6 +598,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[台灣紀錄片登新加坡影展　呈現民間信仰與人情 | 娛樂 | 中央社 CNA](https://www.cna.com.tw/news/amov/202612060182.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -615,6 +630,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[捷克國會議員訪台　府：台捷是彼此信賴民主盟友 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060163.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -649,6 +665,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[許宇甄：藍白合出現裂痕　可思考將兩黨磋商機制規範化 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060160.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -685,6 +702,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[政院核定孫儉元調升駐希臘代表　林東亨任領務局長 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060079.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -738,6 +756,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[陳水扁「台灣的十字架」再版　新增「天牢狂想」詩文 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060076.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -779,6 +798,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[政院不副署普發2萬元特別條例　蔣萬安：凌駕立法權 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060055.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -822,6 +842,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[黃國昌：國民黨2028若要繼續合作　說到做到才是重點 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060028.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -849,6 +870,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[7艘共艦1艘公務船擾台　國軍嚴密監控 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612060015.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -885,6 +907,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[美參院民主黨領袖舒默不競選連任　稱交棒時刻到了 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060181.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -925,6 +948,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[中國海警船發射水砲阻撓執法　菲律賓提出外交抗議 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060180.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -978,6 +1002,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[德國賓士勞資達初步協議　員工每週增工時不加薪解關廠危機 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060179.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1021,6 +1046,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[共同社：日銀告知政府下週決策會議擬升息1碼 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060175.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1074,6 +1100,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[立陶宛傳統賽跑慶佳節　數千名耶誕老人參賽添歡樂 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060174.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1120,6 +1147,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[Windows XP藍天綠地經典桌布拍攝者癌逝　享壽84歲 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612060172.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1153,6 +1181,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[上海12月單日氣溫再刷紀錄　衝上攝氏26.6度 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060166.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1202,6 +1231,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[教召擴大　軍事專家余宗基：未必針對戴維森窗口 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060164.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1244,6 +1274,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[防範跨國鎮壓  檢察官林達：政府應盡速修反滲透法 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060149.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1281,6 +1312,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[陸股跌跌不休  2026年8成股民虧損、人均賠10萬元 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060140.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1334,6 +1366,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[陸委會：習近平第4任期　對台將採「未統先治」策略 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060112.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1367,6 +1400,7 @@ Tesari情報長安德森（Brian Andersen）告訴CNN，他看不出像智譜這
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[談陸配亞亞案　檢察官林達：應嚴格審查 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060103.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1430,6 +1464,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[財新：Megaspeed崛起　源於中國對於高階算力需求 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060092.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1484,6 +1519,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[政府因應跨國鎮壓  檢察官林達：有修法補強必要 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612060090.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1519,6 +1555,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[經濟部：研議擴大高階晶片等出口管制配套作法 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060178.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1561,6 +1598,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[國銀富豪戶管理資產規模破3.4兆元　存款比率探近5年新低 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060126.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1610,6 +1648,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[輝達重查出貨震動供應鏈　法人估影響伺服器組裝、ASIC無礙 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060122.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1647,6 +1686,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[台壽資安事件涉客戶個資　籲民眾留意冒名聯繫或詐騙 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060114.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1694,6 +1734,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[AI量測步態免穿戴　助攻精準醫療掌握復健進度 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1735,6 +1776,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[數發部訂定網路爬蟲治理參考原則　拚明年上半年公布 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060021.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1780,6 +1822,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[輝達重查出貨　專家：台積電影響小、組裝廠防庫存 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050183.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1814,6 +1857,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[中火燃煤機組4日全開？台電澄清：全天減發3091萬度約3成 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050133.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -1847,6 +1891,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[輸銀3大核心業務成長　明年完成100億元增資計畫 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050121.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1885,6 +1930,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[輝達加強出口審查　仁寶華碩否認暫停出貨 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060063.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1927,6 +1973,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[輝達延遲季報及升息預期　法人：台股恐回測4萬點 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060045.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -1986,6 +2033,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
+
 > 原文出處：[美股延長交易7日上路　對台股、台灣投資人影響為何？重點一次看 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612060018.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
@@ -2021,6 +2069,7 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[鴻海前11月營收創高突破10兆　第4季估強勁成長 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050152.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
@@ -2061,5 +2110,6 @@ Megaspeed初期擴張速度超出預期，最大客戶是阿里巴巴集團旗�
 ![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
 
 > 原文出處：[輝達內控風波　投顧：台股短線震盪長線看多 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612050106.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

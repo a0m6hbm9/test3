@@ -382,7 +382,7 @@ Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事�
 
 *2026-12-02*
 
-Learn everyday English for asking about accessibility and access needs at an event. Practise asking about access features, explaining what support you may need and arranging help before you arrive. - 學習日常英語，掌握如何用英語查詢無障礙設施和支援服務，包括詢問場地設施、說明自己需要甚麼協助及預先安排所需支援，讓參加活動時更加方便。 Keep practising the phrases from this episode and test what you’ve learned with our quiz https://bit.ly/49aAaSU.  #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的測驗，測試你的學習成果。
+Learn everyday English for asking about accessibility and access needs at an event. Practise asking about access features, explaining what support you may need and arranging help before you arrive. - 學習日常英語，掌握如何用英語查詢無障礙設施和支援服務，包括詢問場地設施、說明自己需要甚麼協助及預先安排所需支援，讓參加活動時更加方便。 Keep practising the phrases from this episode and test what you’ve learned with our quiz https://bit.ly/49aAaSU. #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的測驗，測試你的學習成果。
 
 > 原文出處：[#124 Asking about accessibility (Med) - 【SBS學英語】第 124 集：了解無障礙設施](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/124-asking-about-accessibility-med/i6ett0nfa)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 

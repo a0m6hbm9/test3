@@ -82,7 +82,7 @@
 
 ![Military officials look at nuclear sub with red star on its front](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F42f5e8327b7b711214ddb9e2bc1e8312%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2347%26cropW%3D3521%26xPos%3D12%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-朝鲜领导人金正恩出席朝鲜一艘新型战术核攻击潜艇的下水仪式。 ( Reuters: KCNA news agency )
+朝鲜领导人金正恩出席朝鲜一艘新型战术核攻击潜艇的下水仪式。 ( Reuters: KCNA news agency )
 
 “随着中国与美国及其盟友之间竞争加剧，朝鲜对北京的战略价值也随之上升，”卓少杰博士表示。
 
@@ -532,7 +532,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 ![A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6f6aeee5a0e6eb044fe420878fba6db1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-不少人表示，自己承担不起全部社保费用。 ( AP: Mark Schiefelbein )
+不少人表示，自己承担不起全部社保费用。 ( AP: Mark Schiefelbein )
 
 根据全国人大2025年12月发布的一份报告，中国有超过2亿人从事灵活就业。
 
@@ -732,7 +732,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 ![A portrait of Chairman Mao with masked people in the foreground](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff3fe30ca6342a4085ccedd5847ed4897%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-在中国，拿国家领导人开玩笑通常被视为禁忌。 ( Reuters: Tingshu Wang )
+在中国，拿国家领导人开玩笑通常被视为禁忌。 ( Reuters: Tingshu Wang )
 
 ABC查看了多个中国社交媒体平台，均找不到该采访的原始视频。
 
@@ -2046,7 +2046,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 ![A map showing Russia's Northern Sea Route and the existing primary trade route through the Suez Canal.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F990712a124a3748f6b0901cec1749ddf%3Fsrc&q=75)
 
-从亚洲出发，经北方海路（红色）与经马六甲海峡和苏伊士运河（蓝色）到欧洲的两条航线对比。 ( ABC News graphic by Jarrod Fankhauser )
+从亚洲出发，经北方海路（红色）与经马六甲海峡和苏伊士运河（蓝色）到欧洲的两条航线对比。 ( ABC News graphic by Jarrod Fankhauser )
 
 与经马六甲海峡和苏伊士运河的传统航线相比，北方海路可以将航行时间缩短近一半。
 
@@ -3566,7 +3566,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 尽管昆州表示反对，联邦政府仍预计将在周三（8月26日）的全国内阁会议上敲定针对大型人工智能数据中心的新能源和用水规定，这将使联邦制定的法律凌驾于该州之上。
 
-昆州州长大卫·克里萨弗利（David Crisafulli ）誓言将在周三的会议上坚守立场，反对那些要求数据中心项目必须从由天然气支持的新可再生能源项目购买电力的规定——此举旨在防止这些耗能巨大的设施产生更多需求，从而推高电价。
+昆州州长大卫·克里萨弗利（David Crisafulli ）誓言将在周三的会议上坚守立场，反对那些要求数据中心项目必须从由天然气支持的新可再生能源项目购买电力的规定——此举旨在防止这些耗能巨大的设施产生更多需求，从而推高电价。
 
 昆州和北领地政府表示，他们不会签署将数据中心与可再生能源项目捆绑、同时排除煤炭和天然气参与的标准。
 
@@ -4570,7 +4570,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 ![Chinese and Australian flags at an event in Shanghai](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7285a12baf671cf57366430829208855%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1374%26cropW%3D2443%26xPos%3D0%26yPos%3D242%26width%3D862%26height%3D485&q=75)
 
-前澳洲驻华大使表示，澳中关系仍处于微妙之中，不可掉以轻心。 ( Reuters: Aly Song )
+前澳洲驻华大使表示，澳中关系仍处于微妙之中，不可掉以轻心。 ( Reuters: Aly Song )
 
 每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是2026年8月12日，星期三。
 
@@ -4816,7 +4816,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 维州警方现已向到健身房健身人士发出警告，提醒他们在锻炼时务必格外小心，以免车辆被盗。
 
-墨尔本东南部的当地警方报告称，2025年11月至今年4月期间，健身房停车场共发生250起汽车被盗案，其中超过一半的案件发生在Greater Dandenong 、 Casey和Cardinia地区。
+墨尔本东南部的当地警方报告称，2025年11月至今年4月期间，健身房停车场共发生250起汽车被盗案，其中超过一半的案件发生在Greater Dandenong 、 Casey和Cardinia地区。
 
 维州警察局表示，已有年仅13岁的未成年人因涉嫌从健身房停车场盗窃汽车而被捕。
 
@@ -4968,7 +4968,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 ![悉尼市政厅外，抗议者声援中国流浪狗“旺旺”。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F438f279725874375781bc7191162b5d3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D180%26width%3D862%26height%3D485&q=75)
 
-悉尼市政厅外，抗议者声援中国流浪狗“旺旺”。 ( Supplied: Tomoko Horrell )
+悉尼市政厅外，抗议者声援中国流浪狗“旺旺”。 ( Supplied: Tomoko Horrell )
 
 中国发生的一起流浪狗及其幼崽遭残忍杀害的事件引发公愤，上周悉尼街头涌现出抗议人群，呼吁伸张正义。
 
@@ -4986,7 +4986,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 ![A man looks down at posters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5b56775c856db6ed1e6332b5af8a7d12%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D549%26cropW%3D824%26xPos%3D0%26yPos%3D68%26width%3D862%26height%3D575&q=75)
 
-路人在看悉尼抗议活动中“旺旺”的海报。 ( Supplied: Tomoko Horrell )
+路人在看悉尼抗议活动中“旺旺”的海报。 ( Supplied: Tomoko Horrell )
 
 上周末，友子·霍雷尔（Tomoko Horrell） 与十余人手持标语牌和海报来到悉尼市政厅前，声援旺旺的支持者。
 
@@ -5010,7 +5010,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 ![poster](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4eda6d316f4141fa8d23ec5e43d636b8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D833%26cropW%3D1250%26xPos%3D115%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-悉尼街头一张旺旺的海报。 ( Supplied: Tomoko Horrell )
+悉尼街头一张旺旺的海报。 ( Supplied: Tomoko Horrell )
 
 动物领养志愿者、歌手陈向前在小红书账号上发布关于“旺旺”的帖子后，其拥有23万粉丝的账号上所有帖子均不可见。
 

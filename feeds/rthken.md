@@ -16,7 +16,7 @@ The SAR government on Sunday strongly condemned a statement made by the United S
 ---
 ## Evening News on TV32 - Dec 6
 
-&lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Sunday, Dec 6, 2026&lt;/b&gt;&lt...
+Top stories for Sunday, Dec 6, 2026 <...
 
 Evening News on TV32 - Dec 6
 
@@ -126,7 +126,7 @@ The head of the Food and Environmental Hygiene Department (FEHD) on Sunday said 
 
 
 ---
-## FS to lead delegation to Xi&#039;an, Chongqing and Chengdu
+## FS to lead delegation to Xi'an, Chongqing and Chengdu
 
 FS to lead delegation to Xi'an, Chongqing and Chengdu
 
@@ -278,7 +278,7 @@ Edited by Robert Kemp
 ---
 ## Man Utd v Coventry match delayed by fan protest
 
-Manchester United&#039;s Premier League match against Coventry on Saturday was delayed after United players and staff we...
+Manchester United's Premier League match against Coventry on Saturday was delayed after United players and staff we...
 
 Man Utd v Coventry match delayed by fan protest
 
@@ -296,7 +296,7 @@ Manchester United's Premier League match against Coventry on Saturday was delaye
 ---
 ## Marchand and Douglass shatter world records in Beijing
 
-French superstar L&eacute;on Marchand and US sensation Kate Douglass both set world records at the short-course world sw...
+French superstar Léon Marchand and US sensation Kate Douglass both set world records at the short-course world sw...
 
 Marchand and Douglass shatter world records in Beijing
 
@@ -314,7 +314,7 @@ French superstar Léon Marchand and US sensation Kate Douglass both set world re
 ---
 ## Evening News on TV32 - Dec 5
 
-&lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Saturday, Dec 5, 2026&lt;/b&gt;&...
+Top stories for Saturday, Dec 5, 2026 &...
 
 Evening News on TV32 - Dec 5
 
@@ -330,7 +330,7 @@ Top stories for Saturday, Dec 5, 2026
 ---
 ## Senior Citizen Card era to end as JoyYou comes of age
 
-Hong Kong&#039;s Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou Ca...
+Hong Kong's Senior Citizen Card is to be retired in February 2027 after more than three decades, with the JoyYou Ca...
 
 Senior Citizen Card era to end as JoyYou comes of age
 
@@ -348,7 +348,7 @@ Hong Kong's Senior Citizen Card is to be retired in February 2027 after more tha
 ---
 ## Tianwen-2 collects sample from Earth-circling asteroid
 
-China&#039;s Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 on Saturday, according to the...
+China's Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 on Saturday, according to the...
 
 Tianwen-2 collects sample from Earth-circling asteroid
 
@@ -430,7 +430,7 @@ Secretary for Education Christine Choi said on Saturday the government would con
 ---
 ## Game on for sports dispute resolution pilot
 
-Hong Kong&#039;s pilot scheme for resolving sports disputes is gaining traction in its first year, having already settle...
+Hong Kong's pilot scheme for resolving sports disputes is gaining traction in its first year, having already settle...
 
 Game on for sports dispute resolution pilot
 
@@ -462,7 +462,7 @@ US President Donald Trump said United Nations ambassador Mike Waltz, who left a 
 
 
 ---
-## Completion of bypass &#039;to bring momentum to economy&#039;
+## Completion of bypass 'to bring momentum to economy'
 
 Completion of bypass 'to bring momentum to economy'
 
@@ -562,7 +562,7 @@ Edited by Robert Kemp
 ---
 ## John Bolton sentenced to six months in jail
 
-John Bolton, who served as Donald Trump&#039;s national security advisor before becoming an outspoken critic of the US p...
+John Bolton, who served as Donald Trump's national security advisor before becoming an outspoken critic of the US p...
 
 John Bolton sentenced to six months in jail
 
@@ -630,7 +630,7 @@ Hong Kong Metropolitan University (HKMU) on Friday confirmed a data breach after
 ---
 ## Evening News on TV32 - Dec 4
 
-&lt;font style=&quot;font-size:110%&quot; my=&quot;my&quot;&gt;&lt;b&gt;Top stories for Friday, Dec 4, 2026&lt;/b&gt;&lt...
+Top stories for Friday, Dec 4, 2026 <...
 
 Evening News on TV32 - Dec 4
 
@@ -644,9 +644,9 @@ Top stories for Friday, Dec 4, 2026
 
 
 ---
-## Five killed in fire at Russia&#039;s nuclear research hub
+## Five killed in fire at Russia's nuclear research hub
 
-An emergency that triggered a fire at Russia&#039;s main nuclear research centre in Sarov left five people dead, the cou...
+An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the cou...
 
 Five killed in fire at Russia's nuclear research hub
 
@@ -664,7 +664,7 @@ Edited by Edmond Fong
 
 
 ---
-## &#039;More help for middle-income families over childbirth&#039;
+## 'More help for middle-income families over childbirth'
 
 'More help for middle-income families over childbirth'
 
@@ -720,7 +720,7 @@ Edited by Edmond Fong
 
 
 ---
-## 13 FEHD staff arrested, suspended over leave &#039;fraud&#039;
+## 13 FEHD staff arrested, suspended over leave 'fraud'
 
 13 FEHD staff arrested, suspended over leave 'fraud'
 
@@ -790,9 +790,9 @@ Edited by Edmond Fong
 
 
 ---
-## &#039;Kwong family gets what they deserve’
+## 'Kwong family gets what they deserve’
 
-&ldquo;The Kwong family has gotten what they deserved,&rdquo; Abby Choi&#039;s partner, Chris Tam, said after Choi&#039;...
+“The Kwong family has gotten what they deserved,” Abby Choi's partner, Chris Tam, said after Choi'...
 
 'Kwong family gets what they deserve’
 
@@ -806,7 +806,7 @@ Edited by Edmond Fong
 
 
 ---
-## Nepal returns flood victims&#039; bodies after DNA matches
+## Nepal returns flood victims' bodies after DNA matches
 
 Nepal returns flood victims' bodies after DNA matches
 
@@ -824,7 +824,7 @@ Nepal has started handing over the remains of victims killed in an August flood 
 ---
 ## Trio found guilty of murdering Abby Choi
 
-Abby Choi&#039;s ex-husband, his father and brother were on Friday found guilty of murdering the 28-year-old celebrity m...
+Abby Choi's ex-husband, his father and brother were on Friday found guilty of murdering the 28-year-old celebrity m...
 
 Trio found guilty of murdering Abby Choi
 

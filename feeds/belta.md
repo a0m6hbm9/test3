@@ -1,7 +1,5 @@
 ## 白俄罗斯约三分之二的公证行为已可远程办理
 
-![Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
-
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
 Sunday, 6 December 2026
@@ -110,15 +108,11 @@ noindex /noindex /noindex
 
 ![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
-: Copyright ©Belarusian Telegraph Agency, 1999-2026. All rights reserved. <p><br />必须有指向资料来源的超链接。<a href="http://chn.belta.by/copyright-zh">使用资料条件</a></p>
-
 > 原文出處：[白俄罗斯约三分之二的公证行为已可远程办理](https://chn.belta.by/society/view/-49809-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
-
-![Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
@@ -232,15 +226,11 @@ noindex /noindex /noindex
 
 ![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
 
-: Copyright ©Belarusian Telegraph Agency, 1999-2026. All rights reserved. <p><br />必须有指向资料来源的超链接。<a href="http://chn.belta.by/copyright-zh">使用资料条件</a></p>
-
 > 原文出處：[卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相](https://chn.belta.by/president/view/-49810-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---
 ## 波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
-
-![Яндекс.Метрика](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Finformer.yandex.ru%2Finformer%2F15029098%2F1_1_FFFFFFFF_EFEFEFFF_0_pageviews&q=75)
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
@@ -469,7 +459,5 @@ noindex /noindex /noindex
 ![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
 
 ![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
-
-: Copyright ©Belarusian Telegraph Agency, 1999-2026. All rights reserved. <p><br />必须有指向资料来源的超链接。<a href="http://chn.belta.by/copyright-zh">使用资料条件</a></p>
 
 > 原文出處：[波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游](https://chn.belta.by/society/view/-49808-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
