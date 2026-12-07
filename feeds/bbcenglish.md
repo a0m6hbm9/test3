@@ -168,6 +168,16 @@ No clear winner has yet emerged in the private battle between Lewis Hamilton and
 
 
 ---
+## One of last WW2 Navajo Code Talkers dies
+
+*2026-12-07*
+
+Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.
+
+> 原文出處：[One of last WW2 Navajo Code Talkers dies](https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Otters make 'remarkable' return to rivers in Wales after 50 years
 
 *2026-12-07*
@@ -218,16 +228,6 @@ Surrey Police say the death at Bellfields, Guildford, is being treated as unexpl
 
 
 ---
-## Pakistan accuses India's spy agency of masterminding copper mine attack
-
-*2026-12-07*
-
-India has rejected claims of its involvement in the attack, which saw eight killed, as "baseless".
-
-> 原文出處：[Pakistan accuses India's spy agency of masterminding copper mine attack](https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Only one train a week will stop at the UK's newest station - for now
 
 *2026-12-07*
@@ -258,16 +258,6 @@ A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winn
 
 
 ---
-## Hunt, Kane, Kerr, Littler, McIlroy and Weston on Sports Personality shortlist
-
-*2026-12-07*
-
-Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.
-
-> 原文出處：[Hunt, Kane, Kerr, Littler, McIlroy and Weston on Sports Personality shortlist](https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Bezos consortium wins approval to buy Liverpool stake
 
 *2026-12-07*
@@ -275,6 +265,16 @@ Six contenders are shortlisted for the BBC's Sports Personality of the Year awar
 A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.
 
 > 原文出處：[Bezos consortium wins approval to buy Liverpool stake](https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Hunt, Kane, Kerr, Littler, McIlroy and Weston on Sports Personality shortlist
+
+*2026-12-07*
+
+Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.
+
+> 原文出處：[Hunt, Kane, Kerr, Littler, McIlroy and Weston on Sports Personality shortlist](https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

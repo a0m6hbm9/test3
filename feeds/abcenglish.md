@@ -98,13 +98,13 @@ Victorian detectives close an investigation into an allegation by Australian act
 
 
 ---
-## Child dies after car drives off cliff in NSW Blue Mountains
+## 9yo boy dies, girl critical after car drives off cliff in NSW Blue Mountains
 
 *2026-12-07*
 
-A child has died after a car dove off a cliff and down an embankment at a lookout in the NSW Blue Mountains.
+A car with five passengers, including four children, drove off a cliff and down an embankment at a lookout in the NSW Blue Mountains.
 
-> 原文出處：[Child dies after car drives off cliff in NSW Blue Mountains](https://www.abc.net.au/news/2026-12-07/nsw-car-drives-off-cliff-down-embankment-at-hawkesbury-heights/107471622)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[9yo boy dies, girl critical after car drives off cliff in NSW Blue Mountains](https://www.abc.net.au/news/2026-12-07/nsw-car-drives-off-cliff-down-embankment-at-hawkesbury-heights/107471622)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---

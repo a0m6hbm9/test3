@@ -110,6 +110,20 @@
 
 
 ---
+## 越南政府总理黎明兴与捷克共和国总理安德烈·巴比什举行会谈
+
+*2026-12-07*
+
+12月7日上午，越南政府总理黎明兴与捷克共和国总理安德烈·巴比什（Andrej Babiš）举行了会谈。
+
+![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
+
+锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
+
+> 原文出處：[越南政府总理黎明兴与捷克共和国总理安德烈·巴比什举行会谈](https://zh.vietnamplus.vn/article-post272215.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南占族伊斯兰教群体、高棉族与西原文化齐聚首都“共同家园”
 
 *2026-10-06*
@@ -169,22 +183,6 @@
 锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
 
 > 原文出處：[APEC 2027：越南提出三大重点优先事项](https://zh.vietnamplus.vn/article-post272208.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇
-
-*2026-12-07*
-
-在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。
-
-![以色列专家。越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FNZKylzS-zcQXynWO9yyT_JsQcbvMN19Vct63iZQ62jjeTwN3202l6QSxgEZrAmFaGt16fwFtAGQWETL_mOw9r0l1rh-g84TplxSr-9fUgfGqMCxjLrpQfT7IEpGRfHuS497zDgoaEcWgTadvgpOHpQ4WGbrrjD5qz0AKG1KnhAsjjwbNgkymGf-BWg-jbQYBLaFL2moVxCXOrzfxhl3WFooDy1qOt02Q_WU_PHFMquvX3Tuc-CDWtD-0mA0P3Vry%2Fvnanet-potal-chuyen-gia-cong-nghe-israel-viet-nam-nen-uu-tien-phat-trien-nhan-luc-va-thiet-ke-chip-thay-vi-chay-dua-xay-dung-cac-nha-may-che-tao-8937599.jpg.avif&q=75)
-
-以色列专家：优先发展芯片设计与半导体人力资源是符合越南实际需求的发展方向
-
-以色列目前被评为全球半导体技术领域顶尖的创新中心之一。在越南立志成为全球半导体供应链中重要一环以及《越南-以色列自由贸易协定》（VIFTA）大力展开的背景下，越通社驻以色列记者就以色列半导体产业发展战略及两国高科技合作前景，对拥有逾40年从业经验、曾就职于国际商用机器公司（IBM）长达37年的资深技术专家梅尔·沙莱夫（Mel Shalev）进行了采访。
-
-> 原文出處：[越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇](https://zh.vietnamplus.vn/article-post272205.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -249,6 +247,22 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇
+
+*2026-12-07*
+
+在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。
+
+![以色列专家。越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FNZKylzS-zcQXynWO9yyT_JsQcbvMN19Vct63iZQ62jjeTwN3202l6QSxgEZrAmFaGt16fwFtAGQWETL_mOw9r0l1rh-g84TplxSr-9fUgfGqMCxjLrpQfT7IEpGRfHuS497zDgoaEcWgTadvgpOHpQ4WGbrrjD5qz0AKG1KnhAsjjwbNgkymGf-BWg-jbQYBLaFL2moVxCXOrzfxhl3WFooDy1qOt02Q_WU_PHFMquvX3Tuc-CDWtD-0mA0P3Vry%2Fvnanet-potal-chuyen-gia-cong-nghe-israel-viet-nam-nen-uu-tien-phat-trien-nhan-luc-va-thiet-ke-chip-thay-vi-chay-dua-xay-dung-cac-nha-may-che-tao-8937599.jpg.avif&q=75)
+
+以色列专家：优先发展芯片设计与半导体人力资源是符合越南实际需求的发展方向
+
+以色列目前被评为全球半导体技术领域顶尖的创新中心之一。在越南立志成为全球半导体供应链中重要一环以及《越南-以色列自由贸易协定》（VIFTA）大力展开的背景下，越通社驻以色列记者就以色列半导体产业发展战略及两国高科技合作前景，对拥有逾40年从业经验、曾就职于国际商用机器公司（IBM）长达37年的资深技术专家梅尔·沙莱夫（Mel Shalev）进行了采访。
+
+> 原文出處：[越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇](https://zh.vietnamplus.vn/article-post272205.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -357,22 +371,6 @@
 对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
 
 > 原文出處：[第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作](https://zh.vietnamplus.vn/article-post272193.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南与卡塔尔举行第四次政治磋商会议
-
-*2026-12-07*
-
-12月6日，越南外交部副部长阮黄龙与卡塔尔外交事务国务大臣苏尔坦·本·萨阿德·穆莱基在卡塔尔首都多哈共同主持越南与卡塔尔第四次政治磋商会议。
-
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
-
-凝聚全球越南智慧：健全机制推动科技合作走深走实
-
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
-
-> 原文出處：[越南与卡塔尔举行第四次政治磋商会议](https://zh.vietnamplus.vn/article-post272190.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -522,11 +520,11 @@
 
 12月3日下午，越南政府总理黎明兴与新加坡总理黄循财出席主题为“VSIP三十年——接续成功，共创未来”的越南—新加坡工业园区（VSIP）成立30周年庆典。
 
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
 
-凝聚全球越南智慧：健全机制推动科技合作走深走实
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
 
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
 > 原文出處：[越南政府总理黎明兴： VSIP是两国关系发展的生动见证](https://zh.vietnamplus.vn/article-post272065.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

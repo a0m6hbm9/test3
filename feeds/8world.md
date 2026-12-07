@@ -264,9 +264,9 @@ Standard Chartered bank
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fhelloride_bicycles.jpeg%3Fitok%3Dv1FrHdKn&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fsimplygo_and_helloride.jpeg%3Fitok%3DqFLMmz-6&q=75)
 
-公众今后可通过新易通手机应用程序租用HelloRide共享脚踏车。（图：SimplyGo）
+公众今后可通过新易通应用租用HelloRide脚踏车。左为HelloRide执行总裁朱政諹，右为新易通助理副总裁林洪文。（图：新易通）
 
 公众今后可通过新易通（SimplyGo）手机应用程序租用HelloRide共享脚踏车，并使用新易通易通卡或优惠车资卡支付租车费用。
 
@@ -1408,6 +1408,56 @@ BTS昨晚在曼谷开唱，Lisa也和好友一起去朝圣演唱会。只见她�
 
 
 ---
+## 手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！
+
+*2026-12-07*
+
+人已经在路上了，一摸口袋，你才发现自己把手机落在家里了！你的第一反应是：A. 天塌下来也要回去拿！不管前面有什么要事，都要火速折返。B. 算了，没带就没带吧！反正没有十万火急的大事，既来之则安之，难得清静一天。解析选A：高度自律的“掌控型人格”手机早已是你与外界保持秩序的桥梁。离开它，你焦虑的不是不便，而是“失控感”——怕漏接重要讯息、怕耽误正事，更怕生活节奏被打乱。你做事有条理、责任感极强，习惯把一切握在手里，在别人眼中非常靠谱；但只有你自己知道，你的神经其实常年紧绷，很少允许自己真正“断线”。天其实没那么容易塌下来。试着在周末给自己留一两小时的“无手机时间”，你会发现，世界离了你半天依然转得好好的，而你的心却能得到难得的喘息。选B：自带边界的“松弛感哲学家”你拥有极强的“心理钝感力”，不会被即时信息牵着鼻子走，甚至对这种被迫“人间蒸发”的清静隐隐有一丝享受。你活得通透，精神世界自给自足。没有手机刷，你也能看看窗外发呆，或专注享受眼前的时光——对你而言，“当下的体验”远比“随时的连线”重要。这份洒脱是你对抗内耗的最佳武器。不过遇上需要协作的场合，不妨借用身边人的电话或电脑给关键联系人报个平安，既保住从容，也不让等你的人白白焦急。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png%3Fitok%3DfisOC929&q=75)
+
+人已经在路上了，一摸口袋，你才发现自己把手机落在家里了！
+
+A. 天塌下来也要回去拿！不管前面有什么要事，都要火速折返。
+
+B. 算了，没带就没带吧！反正没有十万火急的大事，既来之则安之，难得清静一天。
+
+手机早已是你与外界保持秩序的桥梁。离开它，你焦虑的不是不便，而是“失控感”——怕漏接重要讯息、怕耽误正事，更怕生活节奏被打乱。
+
+你做事有条理、责任感极强，习惯把一切握在手里，在别人眼中非常靠谱；但只有你自己知道，你的神经其实常年紧绷，很少允许自己真正“断线”。
+
+天其实没那么容易塌下来。试着在周末给自己留一两小时的“无手机时间”，你会发现，世界离了你半天依然转得好好的，而你的心却能得到难得的喘息。
+
+你拥有极强的“心理钝感力”，不会被即时信息牵着鼻子走，甚至对这种被迫“人间蒸发”的清静隐隐有一丝享受。
+
+你活得通透，精神世界自给自足。没有手机刷，你也能看看窗外发呆，或专注享受眼前的时光——对你而言，“当下的体验”远比“随时的连线”重要。
+
+这份洒脱是你对抗内耗的最佳武器。不过遇上需要协作的场合，不妨借用身边人的电话或电脑给关键联系人报个平安，既保住从容，也不让等你的人白白焦急。
+
+![什么时候为手机充电，暴露了你的真实个性！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F20261012_ls_lifetips_quiz-when-will-you-charge-your-handphone_01.jpg%3Fitok%3DeJ4kk-rk&q=75)
+
+![一家人气新餐厅开张了，你会……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3DcJOl7lQt&q=75)
+
+![从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg%3Fitok%3DzvCHJlo9&q=75)
+
+![如果世界只剩下黑与白，你会站在哪一块领土？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_lifetips_quiz-black-or-white.png%3Fitok%3D139Ni4Rv&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！](https://www.8world.com/life/quiz-are-you-a-control-freak-or-a-free-spirit-when-you-left-your-phone-at-3362921)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 万梓良婉拒与李修贤见面？好友揭背后原因
 
 *2026-12-07*
@@ -1748,68 +1798,6 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
-## 《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_anggeckgeck.jpeg%3Fitok%3DbXfimIRe&q=75)
-
-（图：Jogja-NETPAC Asian Film Festival/洪玉桔提供）
-
-本地电影 《泡泡糖女孩》 再传捷报！继日前在第27届东京FILMeX国际电影节夺下评审团大奖，如今再获国际肯定，在印度尼西亚举行的日惹亚洲电影节（Jogja-NETPAC Asian Film Festival）上获颁荣誉！
-
-第21届日惹亚洲电影节于11月28日至12月5日在印尼日惹举行。在电影节的颁奖礼上，《泡》成功拿下“奈派克奖” （NETPAC Award）。评审团盛赞《泡》透过独特而细腻的女孩视角，呈现能伴随观众一同成长的影像，以及唤醒观众内心童真的声音。
-
-“NETPAC奈派克奖”是由亚洲电影促进联盟设立的国际性电影奖项，旨在表彰优秀亚洲电影、鼓励新锐导演，并将亚洲电影及电影人推向国际舞台。
-
-洪玉桔接受vibes访问时难掩感恩之情，形容《泡》一路走来获得的每一个奖项，都是一份意想不到的小礼物，而这次获得东南亚邻国的肯定，对她而言更是别具意义。
-
-“这让我意识到，尽管我们有着不同的文化背景，但在童年经历和家庭相处模式上，却有许多相似之处。”
-
-电影节期间，观众的真挚反应也让洪玉桔留下深刻印象。有观众看完电影后，含着泪走到她面前，就连评审也向她透露，他们观影时感动落泪，还看了两遍电影。片中小演员王宣静、王雪萁的表现尤其令大家印象深刻。
-
-洪玉桔欣慰地说：“身为导演，知道这么年轻的演员能够打动不同山文化背景的观众，让我很有满足感。比起奖项本身，这些真挚的交流往往更让我难忘。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_anggeckgeck_01.jpg%3Fitok%3Dwb203MKe&q=75)
-
-（图：Jogja-NETPAC Asian Film Festival/洪玉桔提供）
-
-洪玉桔坦言，当初拍摄《泡》时，并没有多想电影能否获得国际肯定，只希望透过作品，让有过相似童年经历的人获得一些疗愈，不再觉得那么孤单。
-
-“这就像是人生交给我去完成的一项任务。无论我选择做什么，都希望尽自己最大的努力。”
-
-身为Marvel超级英雄电影的粉丝，洪玉桔也有着远大的抱负：“我一直梦想有一天能够执导一部Marvel电影，也希望能朝着这个目标努力！”
-
-她完全理解在大银幕上观看“Avengers”的兴奋心情，也期盼国人能以同样的热情支持本地电影。
-
-“我希望我们在为国际电影感到兴奋的同时，也能对来自自己家乡的故事抱有同样的热情和自豪感，尤其是当这些作品在世界各地受到喜爱与肯定时。”
-
-洪玉桔也希望《泡》能成为观众与亲友交流的契机：“我希望观众能从电影中看到一点自己、父母或童年的影子。或许，这部电影还能让他们与亲爱的人展开一些过去从未有过的对话。”
-
-![900人影厅座无虚席，《泡泡糖女孩》夺东京国际电影节“评审团大奖”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ent_anggeckgeck_01.jpg%3Fitok%3DnS-uo-y-&q=75)
-
-![20261119 ent ahgirl 02](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261119_ent_ahgirl_02.jpg%3Fitok%3DIx7WVOVE&q=75)
-
-![为《泡泡糖女孩》豁出去了！谢俊峰“脱衣脱裤”，自认出道以来最大尺度！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ahgirl_01.jpg%3Fitok%3Dc2puUqfO&q=75)
-
-![一个想吵架、一个想救妹妹！《泡泡糖女孩》两童星要再拍洪玉桔电影](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2F20261105_ent_ahgirl_01.jpg%3Fitok%3Duat_AZis&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！](https://www.8world.com/movies-shows/ah-girl-3362491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
 
 *2026-12-07*
@@ -1891,6 +1879,68 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[新片上映：Violent Night 2](https://www.8world.com/movies-shows/violent-night-2-3359631)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_anggeckgeck.jpeg%3Fitok%3DbXfimIRe&q=75)
+
+（图：Jogja-NETPAC Asian Film Festival/洪玉桔提供）
+
+本地电影 《泡泡糖女孩》 再传捷报！继日前在第27届东京FILMeX国际电影节夺下评审团大奖，如今再获国际肯定，在印度尼西亚举行的日惹亚洲电影节（Jogja-NETPAC Asian Film Festival）上获颁荣誉！
+
+第21届日惹亚洲电影节于11月28日至12月5日在印尼日惹举行。在电影节的颁奖礼上，《泡》成功拿下“奈派克奖” （NETPAC Award）。评审团盛赞《泡》透过独特而细腻的女孩视角，呈现能伴随观众一同成长的影像，以及唤醒观众内心童真的声音。
+
+“NETPAC奈派克奖”是由亚洲电影促进联盟设立的国际性电影奖项，旨在表彰优秀亚洲电影、鼓励新锐导演，并将亚洲电影及电影人推向国际舞台。
+
+洪玉桔接受vibes访问时难掩感恩之情，形容《泡》一路走来获得的每一个奖项，都是一份意想不到的小礼物，而这次获得东南亚邻国的肯定，对她而言更是别具意义。
+
+“这让我意识到，尽管我们有着不同的文化背景，但在童年经历和家庭相处模式上，却有许多相似之处。”
+
+电影节期间，观众的真挚反应也让洪玉桔留下深刻印象。有观众看完电影后，含着泪走到她面前，就连评审也向她透露，他们观影时感动落泪，还看了两遍电影。片中小演员王宣静、王雪萁的表现尤其令大家印象深刻。
+
+洪玉桔欣慰地说：“身为导演，知道这么年轻的演员能够打动不同山文化背景的观众，让我很有满足感。比起奖项本身，这些真挚的交流往往更让我难忘。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_anggeckgeck_01.jpg%3Fitok%3Dwb203MKe&q=75)
+
+（图：Jogja-NETPAC Asian Film Festival/洪玉桔提供）
+
+洪玉桔坦言，当初拍摄《泡》时，并没有多想电影能否获得国际肯定，只希望透过作品，让有过相似童年经历的人获得一些疗愈，不再觉得那么孤单。
+
+“这就像是人生交给我去完成的一项任务。无论我选择做什么，都希望尽自己最大的努力。”
+
+身为Marvel超级英雄电影的粉丝，洪玉桔也有着远大的抱负：“我一直梦想有一天能够执导一部Marvel电影，也希望能朝着这个目标努力！”
+
+她完全理解在大银幕上观看“Avengers”的兴奋心情，也期盼国人能以同样的热情支持本地电影。
+
+“我希望我们在为国际电影感到兴奋的同时，也能对来自自己家乡的故事抱有同样的热情和自豪感，尤其是当这些作品在世界各地受到喜爱与肯定时。”
+
+洪玉桔也希望《泡》能成为观众与亲友交流的契机：“我希望观众能从电影中看到一点自己、父母或童年的影子。或许，这部电影还能让他们与亲爱的人展开一些过去从未有过的对话。”
+
+![900人影厅座无虚席，《泡泡糖女孩》夺东京国际电影节“评审团大奖”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ent_anggeckgeck_01.jpg%3Fitok%3DnS-uo-y-&q=75)
+
+![20261119 ent ahgirl 02](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261119_ent_ahgirl_02.jpg%3Fitok%3DIx7WVOVE&q=75)
+
+![为《泡泡糖女孩》豁出去了！谢俊峰“脱衣脱裤”，自认出道以来最大尺度！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ahgirl_01.jpg%3Fitok%3Dc2puUqfO&q=75)
+
+![一个想吵架、一个想救妹妹！《泡泡糖女孩》两童星要再拍洪玉桔电影](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2F20261105_ent_ahgirl_01.jpg%3Fitok%3Duat_AZis&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！](https://www.8world.com/movies-shows/ah-girl-3362491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2243,62 +2293,6 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[耳根软，你就会吃定这4种亏！](https://www.8world.com/life/being-too-easily-influenced-will-cost-you-in-these-4-ways-3362416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 一家人气新餐厅开张了，你会……
-
-*2026-12-04*
-
-面对排队人潮的反应，往往藏着一个人最真实的生活节奏。有人喜欢追逐新鲜感，享受身处热闹之中的期待；也有人看重时间与舒适度，不喜欢把精力耗在漫长的等待里。换作是你，刚好路过一家大排长龙的新餐厅，你会：A. 既然来了就排吧！哪怕要等久一点也无所谓，就是想亲自尝鲜，看看它到底有什么魅力？B. 果断转身离开！才不会把宝贵的时间耗在排队上，等热潮过了，再找个时间来慢慢品尝。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3Dgq8IIwuG&q=75)
-
-面对排队人潮的反应，往往藏着一个人最真实的生活节奏。
-
-有人喜欢追逐新鲜感，享受身处热闹之中的期待；也有人看重时间与舒适度，不喜欢把精力耗在漫长的等待里。
-
-换作是你，刚好路过一家大排长龙的新餐厅，你会：
-
-A. 既然来了就排吧！哪怕要等久一点也无所谓，就是想亲自尝鲜，看看它到底有什么魅力？
-
-B. 果断转身离开！才不会把宝贵的时间耗在排队上，等热潮过了，再找个时间来慢慢品尝。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_02.jpg%3Fitok%3DWLhMnx7a&q=75)
-
-你是热衷体验的“尝鲜行动派”，对新事物抱有天然的好奇心，凡事喜欢亲自验证，而不满足于只听别人的转述。对你而言，排队本身也是参与热闹的一部分，能第一时间解锁新鲜体验，会让你感到充实与兴奋。
-
-你的好奇心旺盛、行动力强，对流行趋势敏锐，总能掌握第一手的生活资讯。
-
-不过，你也容易被外在的热闹氛围牵引，有时甚至带有隐隐的“错失恐惧”（FOMO）。下次准备加入长队前，不妨先问问自己：这是我真正喜欢的，还是我只是不想错过大家都在谈论的话题？
-
-你是讲求自在的“从容理性派”，对时间和精力有着清晰的边界感，不喜欢把时间消耗在漫长的等待上。对你来说，美食与体验固然重要，但过程中的舒适度与掌控感更不可或缺——好东西经得起时间检验，不必急于一时。
-
-你务实理性、独立有主见，不易被从众心理左右，更看重内在的松弛感与生活品质。
-
-不过，这种习惯等待“人少、时机成熟”的完美状态，有时难免因为过度权衡而错失了当下的冲动与惊喜。偶尔放下对效率的计算，随性感受一次热闹，或许会有意想不到的收获。
-
-![从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg%3Fitok%3DzvCHJlo9&q=75)
-
-![一顿饭，测出你所请的人是不是把你当“冤大头”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ls_lifetips_one-meal-is-all-it-takes-to-reveal-whether-your-guest-sees-you-as-a-walking-atm_01.png%3Fitok%3DNUIwCgcl&q=75)
-
-![买单时，你会看一眼总额就付钱，还是仔细核对明细？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75)
-
-![吃饭先订位，还是说走就走？两种习惯暴露不同性格](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F23%2F20260723_ls_lifetips_quiz-when-you-want-to-dine-at-a-restaurant.jpg%3Fitok%3DWZOERDgt&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[一家人气新餐厅开张了，你会……](https://www.8world.com/life/quiz-will-you-queue-for-a-newly-open-restaurant-3360766)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

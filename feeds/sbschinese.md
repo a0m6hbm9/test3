@@ -240,7 +240,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 6 December 2026 10:45 am
 
-Updated 8 hrs ago, 1:55 pm
+Updated 9 hrs ago, 1:55 pm
 
 隨著熱浪持續席捲澳洲南部各州，當局已在全國其中一個主要農業產區頒布全面禁火令。
 
@@ -824,7 +824,7 @@ Share this with family and friends
 
 Published 6 December 2026 10:15 am
 
-Updated 8 hrs ago, 1:50 pm
+Updated 9 hrs ago, 1:50 pm
 
 去年 12 月 14 日恐襲事件的倖存者、前線救援人員及遇難者家屬，將於星期日晚上聚首一堂，悼念 15 名遇難者，並慶祝猶太光明節 (Hanukkah) 的第三個晚上。
 

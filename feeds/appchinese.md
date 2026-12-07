@@ -146,6 +146,8 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 
 他表示，中巴战略伙伴关系将继续创造新的机遇，改善民众生活，并进一步巩固两国源远流长的传统友谊。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
@@ -159,8 +161,6 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAmbassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp&q=75)
 
 > 原文出處：[中巴经济走廊将深化巴基斯坦与中国在农业、矿业、工业及科技领域的合作：中国驻巴基斯坦大使](https://chinese.app.com.pk/2026/12/04/35648/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -244,6 +244,8 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 
 大使表示，自2012年中共十八大以来，习近平主席高度重视提升中国航天实力。习近平主席明确指出，“中国愿同国际社会加强合作，和平探索、开发和利用外层空间，使太空探索及其技术进步为建设更加美好的未来做出贡献。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
@@ -257,8 +259,6 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAmbassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp&q=75)
 
 > 原文出處：[大使：中巴联合航天任务标志着双边战略合作的历史性里程碑](https://chinese.app.com.pk/2026/12/04/35639/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -282,6 +282,8 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 
 普京总统对巴基斯坦总理的来访表示欢迎，感谢他接受俄罗斯的邀请并率领庞大的代表团出访，并表示希望此次访问取得丰硕成果。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
@@ -295,8 +297,6 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAmbassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp&q=75)
 
 > 原文出處：[总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系](https://chinese.app.com.pk/2026/12/04/35636/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -360,6 +360,10 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 
 阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
+
+巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
 
 巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
@@ -385,7 +389,5 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAmbassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp&q=75)
 
 > 原文出處：[总理呼吁加强巴基斯坦与俄罗斯的双边贸易](https://chinese.app.com.pk/2026/12/03/35628/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
