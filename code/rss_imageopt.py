@@ -37,8 +37,55 @@ def is_wsrv_url(url):
     return WSRV_HOST in url
 
 
+_TRANSFORM_QUERY_KEYS = {
+    "width", "w", "height", "h", "fit", "crop", "cropmode", "resize", "resizemode",
+    "thumbnail", "thumb", "quality", "q", "format", "fm", "output", "dpr", "sharpen",
+    "sharpening", "blur", "gravity", "auto", "x-oss-process", "imageview", "imageview2",
+}
+_TRANSFORM_SEG_RE = re.compile(r"^(?:s--[^/]+--)$")
+_TRANSFORM_TOKEN_RE = re.compile(r"^[a-z]{1,3}_[\w.+-]+$", re.IGNORECASE)
+_TRANSFORM_PREFIXES = {"c", "g", "h", "w", "f", "q", "fl", "dpr", "a", "b", "e", "r", "t", "x", "y", "z", "o", "co", "ar"}
+
+
+def strip_image_transforms(url):
+    for _ in range(3):
+        parts = urllib.parse.urlsplit(url)
+        host = parts.netloc.lower()
+        if host == WSRV_HOST or host == "images.weserv.nl" or "duckduckgo.com" in host:
+            query = urllib.parse.parse_qs(parts.query)
+            target = query.get("url") or query.get("u")
+            if target:
+                url = urllib.parse.unquote(target[0])
+                continue
+        break
+    parts = urllib.parse.urlsplit(url)
+    kept = []
+    for seg in parts.path.split("/"):
+        if not seg:
+            continue
+        if _TRANSFORM_SEG_RE.match(seg):
+            continue
+        tokens = seg.split(",")
+        if len(tokens) >= 2 and all(_TRANSFORM_TOKEN_RE.match(t) and t.split("_", 1)[0].lower() in _TRANSFORM_PREFIXES for t in tokens):
+            continue
+        kept.append(seg)
+    path = "/" + "/".join(kept) if kept else "/"
+    pairs = [pair for pair in parts.query.split("&") if pair]
+    kept_pairs = []
+    for pair in pairs:
+        key = urllib.parse.unquote(pair.split("=", 1)[0]).lower()
+        if key not in _TRANSFORM_QUERY_KEYS:
+            kept_pairs.append(pair)
+    clean_query = "&".join(kept_pairs)
+    return urllib.parse.urlunsplit((parts.scheme or "https", parts.netloc, path, clean_query, ""))
+
+
 def wsrv_base_url(original_url):
     # 同 rthk.py process_article 入面嘅做法一致：q 參數留返俾 modify_image_url 處理
+    return "https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=" + urllib.parse.quote(strip_image_transforms(original_url), safe="")
+
+
+def wsrv_base_url_raw(original_url):
     return "https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=" + urllib.parse.quote(original_url, safe="")
 
 

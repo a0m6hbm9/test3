@@ -77,7 +77,7 @@ try:
 except Exception:
     HESHEL_AVAILABLE = False
 
-from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, wsrv_base_url
+from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, wsrv_base_url, wsrv_base_url_raw
 from feed_clean import clean_article_html, clean_text_line, dedup_items, unescape_feed_xml, unescape_text_deep
 
 SOURCE = '聯合早報（新報業媒體信託 SPH Media）'
@@ -677,15 +677,24 @@ async def optimize_item_images(client, item):
 
     async def process_img(img, src):
         async with semaphore:
-            base = wsrv_base_url(normalize_original_url(src))
+            original = normalize_original_url(src)
             chosen = await optimize_image_quality(
                 client,
-                base,
+                wsrv_base_url(original),
                 article=item["title"][:60],
                 records=IMAGE_RECORDS,
-                failures=IMAGE_FAILURES,
+                failures=None,
                 lock=stats_lock,
             )
+            if chosen is None:
+                chosen = await optimize_image_quality(
+                    client,
+                    wsrv_base_url_raw(original),
+                    article=item["title"][:60],
+                    records=IMAGE_RECORDS,
+                    failures=IMAGE_FAILURES,
+                    lock=stats_lock,
+                )
         with stats_lock:
             if chosen:
                 img["src"] = chosen
