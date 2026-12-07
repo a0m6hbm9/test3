@@ -50,7 +50,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 120
     env:
       GITHUB_TOKEN: ${{ github.token }}
     steps:
@@ -137,14 +137,14 @@ jobs:
           echo "WARP verified: warp-cli Connected + 1.1.1.1/cdn-cgi/trace warp=on over MASQUE (QUIC/HTTP3)"
 
       - name: Refresh (single round)
-        timeout-minutes: 60
+        timeout-minutes: 90
         env:
           GIT_AUTHOR_NAME: github-actions[bot]
           GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
           GIT_COMMITTER_NAME: github-actions[bot]
           GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
         run: |
-          set -u
+          set -u -o pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B main 2>/dev/null || true
@@ -177,7 +177,7 @@ jobs:
           }
 
           SCRIPTS="thewitness thecollectivehk factchecklab annielab tfc hkcitycreation mangmang mygopen globalvoices twreporter cofacts watchout voachinese voacantonese rfamandarin rfacantonese unnews inmediahk rthkch rthken ptsnews nhkworldzh nhkenglish abcchinese cna sbschinese sbscantonese dwchinese dwenglish kbschinese 8world bbcchinese bbcsimp bbcenglish abcenglish tdm yna titv hakkanews zaobao redants bernama tvsarawak vietnamplus nhandan sggp akp appchinese rnzchinese montsame kabar uza armenpress belta trtchinese apsdz shihang rri vovworld swissinfo deutschland"
-          BATCH=4
+          BATCH=8
           echo "=== single round start (parallel batches of $BATCH) $(date -u +%FT%TZ) ==="
           flush_batch() {
             local i
@@ -185,17 +185,15 @@ jobs:
               rc=0
               wait "${batch_pids[$i]}" || rc=$?
               if [ "$rc" -ne 0 ]; then
-                echo "::warning::${batch_names[$i]} exited with status $rc"
+                echo "::warning::${batch_names[$i]} exited with status $rc (full log: /tmp/run_${batch_names[$i]}.log)"
               fi
-              echo "--- output: ${batch_names[$i]} (rc=$rc)"
-              cat "/tmp/run_${batch_names[$i]}.log" 2>/dev/null || true
             done
             batch_pids=(); batch_names=()
           }
           batch_pids=(); batch_names=()
           for f in $SCRIPTS; do
             echo "--- launching $f"
-            timeout 600 python "code/$f.py" > "/tmp/run_$f.log" 2>&1 &
+            timeout 600 python -u "code/$f.py" 2>&1 | awk -v s="$f" '{ printf "[%s] %s\n", s, $0; fflush() }' | tee "/tmp/run_$f.log" >/dev/null &
             batch_pids+=("$!"); batch_names+=("$f")
             if [ "${#batch_pids[@]}" -ge "$BATCH" ]; then flush_batch; fi
           done
