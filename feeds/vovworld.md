@@ -186,6 +186,18 @@ Audio Player Latest Section Popular Section
 
 
 ---
+## 2026/12/06
+
+星期一, 07:22, 07/12/2026
+
+[VOVWORLD] - 2026/12/06
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[2026/12/06](https://vovworld.vn/zh-CN/yizhouyinpin/20261206-2485877.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 2026/12/05
 
 星期六, 21:25, 05/12/2026
@@ -220,9 +232,9 @@ Latest Tab Most Popular Tab
 
 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
 
-越南提出促进《禁止核武器条约》执行的三个优先事项
-
 嘉莱省为2027年APEC非正式高官会做好准备
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
 
 柬埔寨首相抵达河内，出席CLMV 12峰会和ACMECS 11峰会
 
@@ -264,57 +276,13 @@ Latest Tab Most Popular Tab
 
 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
 
-越南提出促进《禁止核武器条约》执行的三个优先事项
-
 嘉莱省为2027年APEC非正式高官会做好准备
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
 
 柬埔寨首相抵达河内，出席CLMV 12峰会和ACMECS 11峰会
 
 > 原文出處：[2026/12/04](https://vovworld.vn/zh-CN/yizhouyinpin/20261204-2485417.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 2026/12/03
-
-Thứ năm, 23:18, 03/12/2026
-
-Latest Tab Most Popular Tab
-
-捷克总理安德烈·巴比什抵达河内，开始对越南进行正式访问
-
-乌拉圭媒体重点报道乌越关系升级为全面伙伴的里程碑事件
-
-越南在2026年多哈论坛上强调对话与构建国际合作信任
-
-捷克总理安德烈·巴比什：加强经济合作，将越捷关系提升到新水平
-
-国会主席陈青敏出席第三次“儿童国会”模拟会议
-
-新加坡国会议长谢健平抵达河内 对越南进行正式访问
-
-欧盟力求缩小财政预算和援助乌克兰方面的分歧
-
-朝鲜最高领导人金正恩将对中国进行国事访问
-
-越南政府总理黎明兴欢迎出席柬埔寨-老挝-缅甸-越南（CLMV）峰会的各国领导人
-
-越南和中国共同构建和平、稳定、尊重法律的海域
-
-越南一贯尊重缅甸的独立、主权、统一和领土完整
-
-欧盟反对美国关于向中国出口芯片制造设备的法案
-
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
-广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
-
-越南提出促进《禁止核武器条约》执行的三个优先事项
-
-嘉莱省为2027年APEC非正式高官会做好准备
-
-柬埔寨首相抵达河内，出席CLMV 12峰会和ACMECS 11峰会
-
-> 原文出處：[2026/12/03](https://vovworld.vn/zh-CN/yizhouyinpin/20261203-2485189.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -422,20 +390,6 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 周日看越南：2026年12月6日
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-12%2Fng%25C3%25A0y%2520tri%2520%25C3%25A2n.jpg&q=75)
-
-星期日, 11:30, 06/12/2026
-
-[VOVWORLD] - 这一周，越南将每年7月27日定为全国法定假日，纺织服装出口预计达到480亿美元，河内计划安装6200多台人工智能摄像头。与此同时，越南电子商务周即将启动，嘉莱省人工智能中心配套城区项目公布住房销售计划，越南美食再次获得国际认可。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[周日看越南：2026年12月6日](https://vovworld.vn/zh-CN/podcast/zhourikanyuenan2026nian12yue6ri-2485523.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 2026/11/30
 
 星期一, 21:11, 30/11/2026
@@ -470,9 +424,9 @@ Latest Tab Most Popular Tab
 
 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
 
-越南提出促进《禁止核武器条约》执行的三个优先事项
-
 嘉莱省为2027年APEC非正式高官会做好准备
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
 
 柬埔寨首相抵达河内，出席CLMV 12峰会和ACMECS 11峰会
 
@@ -544,9 +498,9 @@ Latest Tab Most Popular Tab
 
 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
 
-越南提出促进《禁止核武器条约》执行的三个优先事项
-
 嘉莱省为2027年APEC非正式高官会做好准备
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
 
 柬埔寨首相抵达河内，出席CLMV 12峰会和ACMECS 11峰会
 
@@ -578,6 +532,24 @@ Audio Player Latest Section Popular Section
 
 
 ---
+## 越南和中国共同构建和平、稳定、尊重法律的海域
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-11%2F27.11-amc_21.jpg&q=75)
+
+越南和中国共同构建和平、稳定、尊重法律的海域
+
+星期五, 19:37, 27/11/2026
+
+[VOVWORLD] - 越南和中国共同构建和平、稳定、尊重法律的海域
+
+11月24日至26日，越南海警与中国海警在北部湾分界线附近海域开展2026年第二次联合巡逻。越南海警派出由CSB 8004号和CSB 8002号舰船组成的巡逻编队，由越南海警第一海区司令陈文诗少将担任越方指挥长。中国海警派出由4305号和4203号舰船组成的巡逻编队，由中国海警局南海分局副局长刘天荣大校担任中方指挥长。 期间，两国海警力量进行直接磋商，就海上行动计划进行交流与协调；开展联合搜救演练；对在海上分界线附近作业的双方渔船进行检查与监控；向渔民宣传相关信息，并就海上守法的重要性开展教育引导；此外，还通过无线电通信进行了总结交流。此次联合巡逻取得了圆满成功，为建设和平、稳定且遵纪守法的海上环境做出了贡献。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[越南和中国共同构建和平、稳定、尊重法律的海域](https://vovworld.vn/zh-CN/xinwen/yuenanhezhongguogongtonggoujianhepingwendingzunzhongfaludehaiyu-2483680.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 越南政府总理黎明兴欢迎出席柬埔寨-老挝-缅甸-越南（CLMV）峰会的各国领导人
 
 [VOVWORLD] - 越南政府总理黎明兴11月28日下午在河内主持仪式，欢迎出席第12届柬埔寨-老挝-缅甸-越南（CLMV）合作峰会的各国政府领导人。
@@ -594,21 +566,23 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 越南和中国共同构建和平、稳定、尊重法律的海域
+## 越中国际贸易旅游博览会开幕
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-11%2F27.11-amc_21.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-11%2F29.11-am-5-khai_mac_hoi_cho.jpg&q=75)
 
-越南和中国共同构建和平、稳定、尊重法律的海域
+星期日, 18:06, 29/11/2026
 
-星期五, 19:37, 27/11/2026
+[VOVWORLD] - 越中国际贸易旅游博览会开幕
 
-[VOVWORLD] - 越南和中国共同构建和平、稳定、尊重法律的海域
+越中国际商品、旅游交易会11月28日晚在谅山开幕。交易会每两年举办一次，由越南谅山省与中国广西凭祥市轮流承办。
 
-11月24日至26日，越南海警与中国海警在北部湾分界线附近海域开展2026年第二次联合巡逻。越南海警派出由CSB 8004号和CSB 8002号舰船组成的巡逻编队，由越南海警第一海区司令陈文诗少将担任越方指挥长。中国海警派出由4305号和4203号舰船组成的巡逻编队，由中国海警局南海分局副局长刘天荣大校担任中方指挥长。 期间，两国海警力量进行直接磋商，就海上行动计划进行交流与协调；开展联合搜救演练；对在海上分界线附近作业的双方渔船进行检查与监控；向渔民宣传相关信息，并就海上守法的重要性开展教育引导；此外，还通过无线电通信进行了总结交流。此次联合巡逻取得了圆满成功，为建设和平、稳定且遵纪守法的海上环境做出了贡献。
+主题为“谅山——越南、东盟与中国之间的贸易门户”的本届交易会于11月27日至12月3日在谅山贸易博览中心举行。交易会为企业和贸易商提供了交流对接、展示推广产品、进行商品交易及建立商业联系的平台。此外，它还旨在促进合资与合作，以拓展产品市场，并推动谅山省与国内外各类企业及地区在旅游领域的协同发展。
+
+谅山省与中国广西壮族自治区接壤，边界线长达231多公里。该省设有2个国际口岸、4条通关通道，其中包括友谊国际口岸的一条专用通道、1个国家级口岸以及5个辅助口岸。其中，友谊国际口岸是越中边境规模最大、最繁忙的口岸之一。2026年前11个月，经由友谊国际口岸进行的越中进出口贸易总额超过1165亿美元，较2025年同期增长39%。
 
 Audio Player Latest Section Popular Section
 
-> 原文出處：[越南和中国共同构建和平、稳定、尊重法律的海域](https://vovworld.vn/zh-CN/xinwen/yuenanhezhongguogongtonggoujianhepingwendingzunzhongfaludehaiyu-2483680.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+> 原文出處：[越中国际贸易旅游博览会开幕](https://vovworld.vn/zh-CN/xinwen/yuezhongguojimaoyiluyoubolanhuikaimu-2484071.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -646,9 +620,9 @@ Latest Tab Most Popular Tab
 
 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
 
-越南提出促进《禁止核武器条约》执行的三个优先事项
-
 嘉莱省为2027年APEC非正式高官会做好准备
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
 
 柬埔寨首相抵达河内，出席CLMV 12峰会和ACMECS 11峰会
 
@@ -656,23 +630,47 @@ Latest Tab Most Popular Tab
 
 
 ---
-## 越中国际贸易旅游博览会开幕
+## 2026/12/03
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-11%2F29.11-am-5-khai_mac_hoi_cho.jpg&q=75)
+Thứ năm, 23:18, 03/12/2026
 
-星期日, 18:06, 29/11/2026
+Latest Tab Most Popular Tab
 
-[VOVWORLD] - 越中国际贸易旅游博览会开幕
+捷克总理安德烈·巴比什抵达河内，开始对越南进行正式访问
 
-越中国际商品、旅游交易会11月28日晚在谅山开幕。交易会每两年举办一次，由越南谅山省与中国广西凭祥市轮流承办。
+乌拉圭媒体重点报道乌越关系升级为全面伙伴的里程碑事件
 
-主题为“谅山——越南、东盟与中国之间的贸易门户”的本届交易会于11月27日至12月3日在谅山贸易博览中心举行。交易会为企业和贸易商提供了交流对接、展示推广产品、进行商品交易及建立商业联系的平台。此外，它还旨在促进合资与合作，以拓展产品市场，并推动谅山省与国内外各类企业及地区在旅游领域的协同发展。
+越南在2026年多哈论坛上强调对话与构建国际合作信任
 
-谅山省与中国广西壮族自治区接壤，边界线长达231多公里。该省设有2个国际口岸、4条通关通道，其中包括友谊国际口岸的一条专用通道、1个国家级口岸以及5个辅助口岸。其中，友谊国际口岸是越中边境规模最大、最繁忙的口岸之一。2026年前11个月，经由友谊国际口岸进行的越中进出口贸易总额超过1165亿美元，较2025年同期增长39%。
+捷克总理安德烈·巴比什：加强经济合作，将越捷关系提升到新水平
 
-Audio Player Latest Section Popular Section
+国会主席陈青敏出席第三次“儿童国会”模拟会议
 
-> 原文出處：[越中国际贸易旅游博览会开幕](https://vovworld.vn/zh-CN/xinwen/yuezhongguojimaoyiluyoubolanhuikaimu-2484071.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+新加坡国会议长谢健平抵达河内 对越南进行正式访问
+
+欧盟力求缩小财政预算和援助乌克兰方面的分歧
+
+朝鲜最高领导人金正恩将对中国进行国事访问
+
+越南政府总理黎明兴欢迎出席柬埔寨-老挝-缅甸-越南（CLMV）峰会的各国领导人
+
+越南和中国共同构建和平、稳定、尊重法律的海域
+
+越南一贯尊重缅甸的独立、主权、统一和领土完整
+
+欧盟反对美国关于向中国出口芯片制造设备的法案
+
+国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
+
+广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
+
+嘉莱省为2027年APEC非正式高官会做好准备
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
+
+柬埔寨首相抵达河内，出席CLMV 12峰会和ACMECS 11峰会
+
+> 原文出處：[2026/12/03](https://vovworld.vn/zh-CN/yizhouyinpin/20261203-2485189.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -695,6 +693,28 @@ Audio Player Latest Section Popular Section
 Audio Player Latest Section Popular Section
 
 > 原文出處：[越南一贯尊重缅甸的独立、主权、统一和领土完整](https://vovworld.vn/zh-CN/xinwen/yuenanyiguanzunzhongmiandiandedulizhuquantongyihelingtuwanzheng-2484073.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-11%2F28.11-ams_17_0.jpg&q=75)
+
+广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
+
+星期六, 15:03, 28/11/2026
+
+[VOVWORLD] - 2026年卧云文化遗产周将于12月8日至19日在卧云寺和卧云禅村举行。
+
+本次活动由越南佛教协会广宁市执行委员会与卧云安子文化旅游股份公司联合举办。
+
+适值陈仁宗皇帝涅槃718周年并面向其诞辰768周年，本次文化遗产周将举办一系列纪念活动、研讨会、文化艺术交流和文化遗产体验活动。活动关注佛皇一生中的重要事件，旨在介绍和传播竹林佛教的历史、文化和思想价值，使遗产更贴近社区和当代生活。
+
+遗产周举办一系列文化、艺术和学术活动，其中包括：以“卧云圣夜”为主题的陈仁宗皇帝涅槃纪念仪式暨开幕式，仪式将在皇帝涅槃之时举行。此外，组委会还将举办书籍、照片、文献及文学艺术作品展览；以及多场关于陈仁宗皇帝生平事迹和卧云地区的研讨会、传统文化节、纪录片展映和艺术作品展。（完）
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝](https://vovworld.vn/zh-CN/xinwen/guangningsheng2026nianwoyunwenhuayichanzhou-jinianchenrenzonghuangdi-2483803.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -732,81 +752,13 @@ Latest Tab Most Popular Tab
 
 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
 
-越南提出促进《禁止核武器条约》执行的三个优先事项
-
 嘉莱省为2027年APEC非正式高官会做好准备
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
 
 柬埔寨首相抵达河内，出席CLMV 12峰会和ACMECS 11峰会
 
 > 原文出處：[2026/11/29](https://vovworld.vn/zh-CN/yizhouyinpin/20261129-2484076.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 欧盟反对美国关于向中国出口芯片制造设备的法案
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-12%2F01.12-ams_16.jpg&q=75)
-
-欧盟反对美国关于向中国出口芯片制造设备的法案
-
-星期二, 17:38, 01/12/2026
-
-[VOVWORLD] - 欧盟反对美国关于向中国出口芯片制造设备的法案
-
-11月30日，欧盟对美国国会目前正在审议的《硬件技术控制多边协同法案》（MATCH）表示关切，指出该法案可能迫使盟友按照华盛顿的要求，收紧对华出口芯片制造设备的限制。欧盟贸易委员马罗什·谢夫乔维奇在接受媒体采访时敦促华盛顿不要向欧洲施压，要求其限制此类对华出口。他对法案可能会对荷兰阿斯麦公司（ASML）造成直接打击表示关切。
-
-根据美国政府目前正在推动的一项提案，如果盟友未能实施与美国同样严格的出口管制标准，美国将有权阻止这些盟友企业所生产的特定高科技设备出口至中国。
-
-与此同时，法国贸易部长尼古拉·福里西耶表示，如果该法案获得通过，欧盟不排除采取报复性措施的可能。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[欧盟反对美国关于向中国出口芯片制造设备的法案](https://vovworld.vn/zh-CN/xinwen/oumengfanduimeiguoguanyuxiangzhongguochukouxinpianzhizaoshebeidefaan-2484583.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-12%2F01.12-fms_8.jpg&q=75)
-
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
-星期二, 11:49, 01/12/2026
-
-[VOVWORLD] - 杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
-
-2025年3月14日，菲律宾前总统罗德里戈·杜特尔特在荷兰海牙国际刑事法院的视频听证会上 图自: THX/TTXVN
-
-11月30日，菲律宾前总统罗德里戈·杜特尔特在位于荷兰海牙的国际刑事法院（ICC）开庭受审，他对反人类罪的指控拒不认罪。随后，控方代表、辩方律师以及各方法律代表分别进行了开庭陈述。控方计划在庭审期间传唤多名证人。预计庭审将持续到2027年，之后由三名法官组成的合议庭将在合理的时间范围内作出判决。
-
-杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
-
-这是杜特尔特自2025年3月因与备受争议的禁毒运动相关的逮捕令被捕并被移送至国际刑事法院拘留所以来，第二次在国际刑事法院公开出庭。他于2016年至2022年担任菲律宾总统。2025年11月28日，国际刑事法院驳回了他以年迈体弱为由提出的释放申请。4月23日，法院维持了对他的三项反人类罪指控，并决定对其进行审判。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案](https://vovworld.vn/zh-CN/xinwen/guojixingshifayuankaitingshenlifeilubinqianzongtongluodeligeduteertean-2484439.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-11%2F28.11-ams_17_0.jpg&q=75)
-
-广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
-
-星期六, 15:03, 28/11/2026
-
-[VOVWORLD] - 2026年卧云文化遗产周将于12月8日至19日在卧云寺和卧云禅村举行。
-
-本次活动由越南佛教协会广宁市执行委员会与卧云安子文化旅游股份公司联合举办。
-
-适值陈仁宗皇帝涅槃718周年并面向其诞辰768周年，本次文化遗产周将举办一系列纪念活动、研讨会、文化艺术交流和文化遗产体验活动。活动关注佛皇一生中的重要事件，旨在介绍和传播竹林佛教的历史、文化和思想价值，使遗产更贴近社区和当代生活。
-
-遗产周举办一系列文化、艺术和学术活动，其中包括：以“卧云圣夜”为主题的陈仁宗皇帝涅槃纪念仪式暨开幕式，仪式将在皇帝涅槃之时举行。此外，组委会还将举办书籍、照片、文献及文学艺术作品展览；以及多场关于陈仁宗皇帝生平事迹和卧云地区的研讨会、传统文化节、纪录片展映和艺术作品展。（完）
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝](https://vovworld.vn/zh-CN/xinwen/guangningsheng2026nianwoyunwenhuayichanzhou-jinianchenrenzonghuangdi-2483803.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -844,13 +796,59 @@ Latest Tab Most Popular Tab
 
 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
 
-越南提出促进《禁止核武器条约》执行的三个优先事项
-
 嘉莱省为2027年APEC非正式高官会做好准备
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
 
 柬埔寨首相抵达河内，出席CLMV 12峰会和ACMECS 11峰会
 
 > 原文出處：[2026/12/01](https://vovworld.vn/zh-CN/yizhouyinpin/20261201-2484669.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-12%2F01.12-fms_8.jpg&q=75)
+
+国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
+
+星期二, 11:49, 01/12/2026
+
+[VOVWORLD] - 杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
+
+2025年3月14日，菲律宾前总统罗德里戈·杜特尔特在荷兰海牙国际刑事法院的视频听证会上 图自: THX/TTXVN
+
+11月30日，菲律宾前总统罗德里戈·杜特尔特在位于荷兰海牙的国际刑事法院（ICC）开庭受审，他对反人类罪的指控拒不认罪。随后，控方代表、辩方律师以及各方法律代表分别进行了开庭陈述。控方计划在庭审期间传唤多名证人。预计庭审将持续到2027年，之后由三名法官组成的合议庭将在合理的时间范围内作出判决。
+
+杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
+
+这是杜特尔特自2025年3月因与备受争议的禁毒运动相关的逮捕令被捕并被移送至国际刑事法院拘留所以来，第二次在国际刑事法院公开出庭。他于2016年至2022年担任菲律宾总统。2025年11月28日，国际刑事法院驳回了他以年迈体弱为由提出的释放申请。4月23日，法院维持了对他的三项反人类罪指控，并决定对其进行审判。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案](https://vovworld.vn/zh-CN/xinwen/guojixingshifayuankaitingshenlifeilubinqianzongtongluodeligeduteertean-2484439.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 欧盟反对美国关于向中国出口芯片制造设备的法案
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-12%2F01.12-ams_16.jpg&q=75)
+
+欧盟反对美国关于向中国出口芯片制造设备的法案
+
+星期二, 17:38, 01/12/2026
+
+[VOVWORLD] - 欧盟反对美国关于向中国出口芯片制造设备的法案
+
+11月30日，欧盟对美国国会目前正在审议的《硬件技术控制多边协同法案》（MATCH）表示关切，指出该法案可能迫使盟友按照华盛顿的要求，收紧对华出口芯片制造设备的限制。欧盟贸易委员马罗什·谢夫乔维奇在接受媒体采访时敦促华盛顿不要向欧洲施压，要求其限制此类对华出口。他对法案可能会对荷兰阿斯麦公司（ASML）造成直接打击表示关切。
+
+根据美国政府目前正在推动的一项提案，如果盟友未能实施与美国同样严格的出口管制标准，美国将有权阻止这些盟友企业所生产的特定高科技设备出口至中国。
+
+与此同时，法国贸易部长尼古拉·福里西耶表示，如果该法案获得通过，欧盟不排除采取报复性措施的可能。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[欧盟反对美国关于向中国出口芯片制造设备的法案](https://vovworld.vn/zh-CN/xinwen/oumengfanduimeiguoguanyuxiangzhongguochukouxinpianzhizaoshebeidefaan-2484583.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -1176,7 +1174,7 @@ Audio Player Latest Section Popular Section
 ---
 ## 与鼓行画对话：让遗产更贴近年轻人
 
-![圖片](http://vovworld.vn:443/sites/default/files/styles/og_image/public/2026-11/bq-dinh_nam_huong_1.jpg)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=75)
 
 星期六, 17:00, 21/11/2026
 
@@ -1296,7 +1294,7 @@ Audio Player Latest Section Popular Section
 ---
 ## 嘉莱省诸登亚火山进入金色花季
 
-![圖片](http://vovworld.vn:443/sites/default/files/styles/og_image/public/2026-11/mua_vang_13_0.jpg)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2F2026-11%2Fmua_vang_13_0.jpg&q=75)
 
 星期六, 22:37, 07/11/2026
 
@@ -2672,7 +2670,7 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 《胡志明市三大服务民众的数字技术应用模式》
+## 胡志明市三大服务民众的数字技术应用模式
 
 [VOVWORLD] - 胡志明市近期推出了三大数字技术应用模式，涵盖公共交通互联、医疗数据整合以及居家死亡登记等多个方面，体现了以民为本的理念。这不仅是技术应用领域的一大进步，也体现了治理理念的转变，即建设更贴近民众、更好服务民众的现代政府。
 
@@ -2698,7 +2696,7 @@ GoTrust公司董事长范俊英表示：“该模式旨在实现每次出行都�
 
 作为越南主要的经济、科技中心，胡志明市的做法可以供其他地方在数字政府和智慧城市建设过程中借鉴。（完）
 
-> 原文出處：[《胡志明市三大服务民众的数字技术应用模式》](https://vovworld.vn/zh-CN/yuenanshuzizhuanxing/huzhimingshisandafuwuminzhongdeshuzijishuyingyongmoshi-2483325.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+> 原文出處：[胡志明市三大服务民众的数字技术应用模式](https://vovworld.vn/zh-CN/yuenanshuzizhuanxing/huzhimingshisandafuwuminzhongdeshuzijishuyingyongmoshi-2483325.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---

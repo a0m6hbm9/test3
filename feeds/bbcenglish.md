@@ -52,7 +52,7 @@ Business Secretary Jonathan Reynolds says the government is committed to finding
 
 *2026-12-07*
 
-On set with the stars of the new Harry Potter TV series.
+The BBC sits down on set with the stars of the new Harry Potter TV series.
 
 > 原文出處：[New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show](https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -88,23 +88,23 @@ The child's death is being treated as unexplained but not suspicious, says Surre
 
 
 ---
-## Watch: Destruction as tornadoes hit southern US states
+## Wall Street's new 23-hour-a-day trading kicks off in Asia
 
-*2026-12-06*
+*2026-12-07*
 
-Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.
+It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.
 
-> 原文出處：[Watch: Destruction as tornadoes hit southern US states](https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Wall Street's new 23-hour-a-day trading kicks off in Asia](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## New Yorkers march to honour immigrant chef killed in subway attack
+## Fighter jet downed near Hormuz was 'friendly fire' incident, US military says
 
-*2026-12-06*
+*2026-12-07*
 
-Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.
+The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.
 
-> 原文出處：[New Yorkers march to honour immigrant chef killed in subway attack](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Fighter jet downed near Hormuz was 'friendly fire' incident, US military says](https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,13 +158,23 @@ Sophie is one of a rising number of younger people being diagnosed with bowel ca
 
 
 ---
-## I let an AI agent organise my life and it became weirdly protective of me
+## The Papers: 'Putin hates Britain' and 'Red and blue murder'
+
+*2026-12-07*
+
+The release of a new Premier League 958-page report on Manchester City's cheating scandal has dominated several headlines.
+
+> 原文出處：[The Papers: 'Putin hates Britain' and 'Red and blue murder'](https://www.bbc.co.uk/news/articles/cqgkl0m82n5ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Watch: Destruction as tornadoes hit southern US states
 
 *2026-12-06*
 
-Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.
+Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.
 
-> 原文出處：[I let an AI agent organise my life and it became weirdly protective of me](https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: Destruction as tornadoes hit southern US states](https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -175,6 +185,26 @@ Could an AI agent make me feel like a Zen master of life admin? For one month, I
 Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.
 
 > 原文出處：[French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival](https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Lorry sheds mince pie load after hitting bridge
+
+*2026-12-06*
+
+The railway bridge was recently named Britain's most bashed bridge by Network Rail.
+
+> 原文出處：[Lorry sheds mince pie load after hitting bridge](https://www.bbc.co.uk/news/articles/cw24edj2p17mo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## New Yorkers march to honour immigrant chef killed in subway attack
+
+*2026-12-06*
+
+Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.
+
+> 原文出處：[New Yorkers march to honour immigrant chef killed in subway attack](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,16 +228,6 @@ The Malaysia Airlines jet vanished in 2014, sparking one of the largest search o
 
 
 ---
-## Business secretary warns against laws to slow AI development
-
-*2026-12-06*
-
-Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.
-
-> 原文出處：[Business secretary warns against laws to slow AI development](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Iran says women can ride motorcycles - but only if they wear a hijab
 
 *2026-12-06*
@@ -215,26 +235,6 @@ Jonathan Reynolds says blocking progress in the sector would see the UK lose acc
 Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.
 
 > 原文出處：[Iran says women can ride motorcycles - but only if they wear a hijab](https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Democratic Senate leader Chuck Schumer will not seek re-election in 2028
-
-*2026-12-06*
-
-The incoming Senate majority leader, who first won office in 1974, says that "this is where I pass the baton".
-
-> 原文出處：[Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Dozens killed in attacks in Nigerian plateau, local group says
-
-*2026-12-06*
-
-Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.
-
-> 原文出處：[Dozens killed in attacks in Nigerian plateau, local group says](https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

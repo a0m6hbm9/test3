@@ -2,7 +2,7 @@
 
 *2026-12-07*
 
-12月6日數以千計民眾聚集在邦迪海灘，參與光明節慶祝活動。距離去年造成多人死亡的恐怖襲擊，至今接近一年。政界及社區領袖藉活動呼籲社會團結，並譴責仇恨。 #sbsaudiopodcast #sbscantonese #cantonese
+12 月 6 日數以千計民眾聚集邦迪海灘，參與光明節慶祝活動。距離去年造成多人死亡的恐怖襲擊，至今近一年。政界及社區領袖藉活動呼籲社會團結，並譴責仇恨。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【重返邦廸海灘】走出悲痛慶祝光明節 譴責仇恨延續凝聚力](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/hanukkah-celebrations-return-to-bondi-beach/vsehnixij)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -102,7 +102,7 @@
 
 *2026-12-06*
 
-公司聖誕派對雖然在放工後舉行，僱主仍然可能有照顧責任。如果有人飲醉酒、發生爭執或者性騷擾，應該如何處理？今集【創業搵食GUIDE】詳細了解。 #sbsaudiopodcast #sbscantonese #cantonese
+公司聖誕派對雖然在放工後舉行，僱主仍然可能有照顧責任。如果有人飲醉酒、發生爭執或牽涉性騷擾，應該如何處理？今集【創業搵食GUIDE】詳細了解。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【創業搵食GUIDE】公司聖誕派對一旦出事 僱主要負責？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261206-career-kickstart-guide-dec-ep45/y6kzksp5e)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -152,7 +152,7 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 
 *2026-12-04*
 
-相比以吸引遊客為主的斐濟，同屬太平洋島國的「湯加」(Tonga) 向旅客展現截然不同的面貌，當地沒有大型酒店，連較合規的公共交通系統亦欠奉，但卻展示出濃濃的人情味。 #sbsaudiopodcast #sbscantonese #cantonese
+相比以吸引遊客為主的斐濟，同屬太平洋島國的湯加 (Tonga) 向旅客展現截然不同的面貌，當地沒有大型酒店，連較合規的公共交通系統亦欠奉，但卻展示出濃濃的人情味。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【最有人情味島國湯加】周日全民返教會 遊客搵食點算好？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/everyone-at-church-on-sunday-is-it-hard-for-tourists-to-find-food-in-tonga/4rirbqzo2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 

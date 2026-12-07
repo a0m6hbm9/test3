@@ -82,7 +82,7 @@
 
 ![Military officials look at nuclear sub with red star on its front](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F42f5e8327b7b711214ddb9e2bc1e8312%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2347%26cropW%3D3521%26xPos%3D12%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-朝鲜领导人金正恩出席朝鲜一艘新型战术核攻击潜艇的下水仪式。 ( Reuters: KCNA news agency )
+朝鲜领导人金正恩出席朝鲜一艘新型战术核攻击潜艇的下水仪式。 ( Reuters: KCNA news agency )
 
 “随着中国与美国及其盟友之间竞争加剧，朝鲜对北京的战略价值也随之上升，”卓少杰博士表示。
 
@@ -532,7 +532,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 ![A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6f6aeee5a0e6eb044fe420878fba6db1%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D3333%26cropW%3D5000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-不少人表示，自己承担不起全部社保费用。 ( AP: Mark Schiefelbein )
+不少人表示，自己承担不起全部社保费用。 ( AP: Mark Schiefelbein )
 
 根据全国人大2025年12月发布的一份报告，中国有超过2亿人从事灵活就业。
 
@@ -732,7 +732,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 ![A portrait of Chairman Mao with masked people in the foreground](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff3fe30ca6342a4085ccedd5847ed4897%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1365%26cropW%3D2048%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-在中国，拿国家领导人开玩笑通常被视为禁忌。 ( Reuters: Tingshu Wang )
+在中国，拿国家领导人开玩笑通常被视为禁忌。 ( Reuters: Tingshu Wang )
 
 ABC查看了多个中国社交媒体平台，均找不到该采访的原始视频。
 
@@ -2046,7 +2046,7 @@ HYROX联合创始人莫里茨·菲尔斯特（Moritz Fürste）此前也在Insta
 
 ![A map showing Russia's Northern Sea Route and the existing primary trade route through the Suez Canal.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F990712a124a3748f6b0901cec1749ddf%3Fsrc&q=75)
 
-从亚洲出发，经北方海路（红色）与经马六甲海峡和苏伊士运河（蓝色）到欧洲的两条航线对比。 ( ABC News graphic by Jarrod Fankhauser )
+从亚洲出发，经北方海路（红色）与经马六甲海峡和苏伊士运河（蓝色）到欧洲的两条航线对比。 ( ABC News graphic by Jarrod Fankhauser )
 
 与经马六甲海峡和苏伊士运河的传统航线相比，北方海路可以将航行时间缩短近一半。
 
@@ -3566,7 +3566,7 @@ MV Ocean Winner是一艘注册在巴拿马的货轮。 ( Supplied: vesseltracker
 
 尽管昆州表示反对，联邦政府仍预计将在周三（8月26日）的全国内阁会议上敲定针对大型人工智能数据中心的新能源和用水规定，这将使联邦制定的法律凌驾于该州之上。
 
-昆州州长大卫·克里萨弗利（David Crisafulli ）誓言将在周三的会议上坚守立场，反对那些要求数据中心项目必须从由天然气支持的新可再生能源项目购买电力的规定——此举旨在防止这些耗能巨大的设施产生更多需求，从而推高电价。
+昆州州长大卫·克里萨弗利（David Crisafulli ）誓言将在周三的会议上坚守立场，反对那些要求数据中心项目必须从由天然气支持的新可再生能源项目购买电力的规定——此举旨在防止这些耗能巨大的设施产生更多需求，从而推高电价。
 
 昆州和北领地政府表示，他们不会签署将数据中心与可再生能源项目捆绑、同时排除煤炭和天然气参与的标准。
 
@@ -4570,7 +4570,7 @@ JR Academy表示，已启动调查，以进一步了解在现场招募志愿者�
 
 ![Chinese and Australian flags at an event in Shanghai](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7285a12baf671cf57366430829208855%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1374%26cropW%3D2443%26xPos%3D0%26yPos%3D242%26width%3D862%26height%3D485&q=75)
 
-前澳洲驻华大使表示，澳中关系仍处于微妙之中，不可掉以轻心。 ( Reuters: Aly Song )
+前澳洲驻华大使表示，澳中关系仍处于微妙之中，不可掉以轻心。 ( Reuters: Aly Song )
 
 每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是2026年8月12日，星期三。
 
@@ -4816,7 +4816,7 @@ SpaceNews分析指出，编号较小的中星系列卫星通常被认为服务�
 
 维州警方现已向到健身房健身人士发出警告，提醒他们在锻炼时务必格外小心，以免车辆被盗。
 
-墨尔本东南部的当地警方报告称，2025年11月至今年4月期间，健身房停车场共发生250起汽车被盗案，其中超过一半的案件发生在Greater Dandenong 、 Casey和Cardinia地区。
+墨尔本东南部的当地警方报告称，2025年11月至今年4月期间，健身房停车场共发生250起汽车被盗案，其中超过一半的案件发生在Greater Dandenong 、 Casey和Cardinia地区。
 
 维州警察局表示，已有年仅13岁的未成年人因涉嫌从健身房停车场盗窃汽车而被捕。
 
@@ -4968,7 +4968,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 ![悉尼市政厅外，抗议者声援中国流浪狗“旺旺”。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F438f279725874375781bc7191162b5d3%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D180%26width%3D862%26height%3D485&q=75)
 
-悉尼市政厅外，抗议者声援中国流浪狗“旺旺”。 ( Supplied: Tomoko Horrell )
+悉尼市政厅外，抗议者声援中国流浪狗“旺旺”。 ( Supplied: Tomoko Horrell )
 
 中国发生的一起流浪狗及其幼崽遭残忍杀害的事件引发公愤，上周悉尼街头涌现出抗议人群，呼吁伸张正义。
 
@@ -4986,7 +4986,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 ![A man looks down at posters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5b56775c856db6ed1e6332b5af8a7d12%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D549%26cropW%3D824%26xPos%3D0%26yPos%3D68%26width%3D862%26height%3D575&q=75)
 
-路人在看悉尼抗议活动中“旺旺”的海报。 ( Supplied: Tomoko Horrell )
+路人在看悉尼抗议活动中“旺旺”的海报。 ( Supplied: Tomoko Horrell )
 
 上周末，友子·霍雷尔（Tomoko Horrell） 与十余人手持标语牌和海报来到悉尼市政厅前，声援旺旺的支持者。
 
@@ -5010,7 +5010,7 @@ ABS发言人表示，在每次人口普查前都会“进行广泛的咨询和�
 
 ![poster](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4eda6d316f4141fa8d23ec5e43d636b8%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D833%26cropW%3D1250%26xPos%3D115%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-悉尼街头一张旺旺的海报。 ( Supplied: Tomoko Horrell )
+悉尼街头一张旺旺的海报。 ( Supplied: Tomoko Horrell )
 
 动物领养志愿者、歌手陈向前在小红书账号上发布关于“旺旺”的帖子后，其拥有23万粉丝的账号上所有帖子均不可见。
 
@@ -5154,6 +5154,30 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+Eisenkot announces he can form Israeli government
+
+![Gadi Eisenkot wearing a black suit and smiling while waving his right hand in front of a large image of his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5f2666ccf3ce303f1afa34614db0dc9b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D259%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 4 minutes 2 seconds .
+
+Pakistan to investigate mine terror attack
+
+![An aerial view of a mine site in a sandy desolate landscape](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9b44ece38469d53c8262006da99782a2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D302%26cropW%3D537%26xPos%3D33%26yPos%3D0%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 3 minutes 57 seconds .
+
+Trauma resurfaces for Jewish students
+
+![Woman with long black hair sitting behind desk softly smiling at camera](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff124d72aa72bb79575766a3f628d2ccf%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D10%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 4 minutes 5 seconds .
+
+NSW patient tested for Ebola virus
+
+![A nurse slips on protective gloves as she gets into her PPE in a hospital.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F62e8cc223d17b32ec778f9c1db3f270f%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D194%26width%3D862%26height%3D485&q=75)
+
+Has Audio Duration: 4 minutes 26 seconds .
+
 Suspected Ebola case discovered in NSW
 
 ![Medical staff in hazmat suits carry patient in a clear container](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd1b385ce228fdb084fb7a588d18622ca%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D720%26cropW%3D1280%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
@@ -5161,30 +5185,6 @@ Suspected Ebola case discovered in NSW
 Has Audio Duration: 4 minutes 17 seconds .
 
 Has Audio Duration: 3 minutes 1 second .
-
-Government prepares its mid-year economic report
-
-![Jim Chalmers looks serious at press conference in front of flags](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6c5a59526dcec2e9f3cdce36f762e420%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D1%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 4 minutes 25 seconds .
-
-Former Australian soldier killed in Pakistan attack
-
-![Aerial view of copper-gold project on sandy desert](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F57889e7df3cd14ec2982f71b6688fc57%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D1080%26cropW%3D1920%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 4 minutes 27 seconds .
-
-NSW community mourns surfer
-
-![Man in shorts smiling](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe36b1ddf888a973b51b2ab3fcf86b7f2%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D579%26cropW%3D1030%26xPos%3D0%26yPos%3D76%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 3 minutes 13 seconds .
-
-Deadline looming for Eisenkot to form government
-
-![Gadi Eisenkot wearing a black suit and smiling while waving his right hand in front of a large image of his face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5f2666ccf3ce303f1afa34614db0dc9b%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2813%26cropW%3D5000%26xPos%3D0%26yPos%3D259%26width%3D862%26height%3D485&q=75)
-
-Has Audio Duration: 3 minutes 24 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -5884,7 +5884,7 @@ Source Certain首席技术官卡梅伦·斯卡丁（Cameron Scadding）表示，
 
 报告认为，如果隐藏式车门把手已被证明存在安全风险，就应通过法律加以规范，而不能仅依赖ANCAP在没有执法权的情况下发出安全警示。
 
-本文源于墨尔本大学城市风险与韧性副教授、首席研究员米拉德·哈加尼（Milad Haghani）发表在《对话》 （The Conversation）网站的 文章 。
+本文源于墨尔本大学城市风险与韧性副教授、首席研究员米拉德·哈加尼（Milad Haghani）发表在《对话》 （The Conversation）网站的 文章 。
 
 > 原文出處：[头条：“一中”争端升级 台湾暂停采购部分巴新天然气](https://www.abc.net.au/chinese/2026-07-30/taiwan-to-stop-buying-png-gas-on-spot-market/106975260)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -5922,9 +5922,9 @@ Source Certain首席技术官卡梅伦·斯卡丁（Cameron Scadding）表示，
 
 据估计，医疗保健、物流、专业服务和制造业中约有三分之一的从业人员出生于海外。
 
-该智库估计，到 2050 年，仅老年护理行业就需要额外 40 万名员工，而澳大利亚仅靠国内劳动力无法满足这些需求。
+该智库估计，到 2050 年，仅老年护理行业就需要额外 40 万名员工，而澳大利亚仅靠国内劳动力无法满足这些需求。
 
-报告发现，海外学历认可度低每年给澳大利亚经济造成约 40 亿澳元的工资损失。
+报告发现，海外学历认可度低每年给澳大利亚经济造成约 40 亿澳元的工资损失。
 
 报告指出，移民通常在其黄金工作年龄来到澳大利亚，有助于缓解人口老龄化带来的压力，同时他们缴纳的税款也高于其在澳大利亚享受的服务。
 
@@ -6002,7 +6002,7 @@ Source Certain首席技术官卡梅伦·斯卡丁（Cameron Scadding）表示，
 
 每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是7月28日，星期二。
 
-维州州长杰辛塔·艾伦（Jacinta Allan ） 宣布她将辞去维州工党党魁和州长职务。维州工党今天稍后将举行的党团领导权改选表决。副州长本·卡罗尔（Ben Carroll）昨天表示，他将竞逐党魁职位。
+维州州长杰辛塔·艾伦（Jacinta Allan ） 宣布她将辞去维州工党党魁和州长职务。维州工党今天稍后将举行的党团领导权改选表决。副州长本·卡罗尔（Ben Carroll）昨天表示，他将竞逐党魁职位。
 
 艾伦今天表示，如果卡罗尔在她宣布辞去党魁职务后参选党魁，她将给予他毫无保留的支持。
 
@@ -7160,7 +7160,7 @@ Homer的数据显示，6月份全国房屋在市时间中位数为42天，高于
 
 澳大利亚一国党党魁宝琳·汉森在伦敦登台时笑容满面。 ( ABC News: Riley Stuart )
 
-澳大利亚一国党议员巴纳比·乔伊斯 （Barnaby Joyce）表示，尽管该党领导人此前曾发表相关言论，但该党并不支持“白澳政策” （White Australia policy）。
+澳大利亚一国党议员巴纳比·乔伊斯 （Barnaby Joyce）表示，尽管该党领导人此前曾发表相关言论，但该党并不支持“白澳政策” （White Australia policy）。
 
 宝琳·汉森（Pauline Hanson）上周与英国极右翼活动家、有犯罪前科的汤米·罗宾逊（ Tommy Robinson）共同录制了一期播客，该期节目已于上周发布。
 
@@ -7174,15 +7174,15 @@ Homer的数据显示，6月份全国房屋在市时间中位数为42天，高于
 
 在昨晚的节目中，宝琳·汉森支持大规模驱逐出境的政策，称她非常赞同这一想法，但随后澄清说她指的是非法移民。
 
-汉森还被发现与澳大利亚亿万富翁吉娜·莱因哈特（ Gina Rinehart  ）一同现身于西西里岛陶尔米纳镇的一家豪华度假村，并出席了杜嘉班纳（Dolce & Gabbana）的时装秀。
+汉森还被发现与澳大利亚亿万富翁吉娜·莱因哈特（ Gina Rinehart ）一同现身于西西里岛陶尔米纳镇的一家豪华度假村，并出席了杜嘉班纳（Dolce & Gabbana）的时装秀。
 
 总理阿尔巴尼斯表示，他认为宝琳·汉森利用海外之行“贬低和诋毁”澳大利亚的做法“令人震惊”。
 
-“我在海外时，总是大力宣传澳大利亚。而宝琳·汉森却远赴海外，与一些边缘人物进行各种活动，并贬低澳大利亚。我认为这种行为并不恰当，” 阿尔巴尼斯表示。
+“我在海外时，总是大力宣传澳大利亚。而宝琳·汉森却远赴海外，与一些边缘人物进行各种活动，并贬低澳大利亚。我认为这种行为并不恰当，” 阿尔巴尼斯表示。
 
 当被问及为何工党在最新的新闻民调（Newspoll）中支持率下滑——该民调显示其首轮支持率与一国党持平时，阿尔巴尼斯表示，政府目前正专注于生活成本相关措施。
 
-自由党副党魁简·休姆在（Jane Hume）接受天空新闻台（Sky News）采访时表示，她目前专注于联盟党的事务。
+自由党副党魁简·休姆在（Jane Hume）接受天空新闻台（Sky News）采访时表示，她目前专注于联盟党的事务。
 
 “我对此也不在意。宝琳和一国党可以随心所欲地做他们想做的事。我正专注于对澳大利亚人而言真正重要的事，”休姆说道。
 
@@ -7336,7 +7336,7 @@ Homer的数据显示，6月份全国房屋在市时间中位数为42天，高于
 
 ![a graphic of Chinese and Taiwanese flags](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F25045d0631a51bb5348ddf1f43aa969c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-北京与台北的外交战一直没有停歇过。 ( Reuters: Dado Ruvic )
+北京与台北的外交战一直没有停歇过。 ( Reuters: Dado Ruvic )
 
 巴布亚新几内亚外长贾斯汀·特卡琴科（Justin Tkatchenko）表示，该国政府已决定立即关闭台湾驻巴布亚新几内亚代表处。此举获得了中国赞赏，不过台北方面则表示，该代表处将继续运作。
 
@@ -7382,7 +7382,7 @@ Homer的数据显示，6月份全国房屋在市时间中位数为42天，高于
 
 澳大利亚汽车经销商协会（AADA）委托编制的一份报告详细列举了各类问题，包括经销商在申请保修时遇到的语言障碍，以及因新制造商在澳大利亚境内无库存而导致的备件——尤其是电动汽车电池——供应延迟等问题。
 
-该报告由新南威尔士大学（UNSW）名誉教授珍妮·布坎（Jenny Buchan）执笔，发现澳大利亚的消费者法律将法律责任归咎于经销商，而对汽车缺陷的实际控制权却越来越多地掌握在制造商手中。
+该报告由新南威尔士大学（UNSW）名誉教授珍妮·布坎（Jenny Buchan）执笔，发现澳大利亚的消费者法律将法律责任归咎于经销商，而对汽车缺陷的实际控制权却越来越多地掌握在制造商手中。
 
 这最终导致车主尽管拥有强有力的法律权利，却仍面临不确定性。报告警告称，由于无法承担财务负担，经销商可能会开始拒绝维修或提供代步车。
 
@@ -7632,7 +7632,7 @@ Homer的数据显示，6月份全国房屋在市时间中位数为42天，高于
 
 荣玉芳本人也是一名地震学家，但她并未参与丈夫的研究工作。
 
-弗利基金会（Foley Foundation）是一个关注陈友林案件的人质权益组织。该组织的人质权益倡导主任伊丽莎白·理查兹（Elizabeth Richards）表示， 弗利基金会认为，至少有12名美国人在中国被不公正地拘留，其中包括一些被禁止出境的人员。
+弗利基金会（Foley Foundation）是一个关注陈友林案件的人质权益组织。该组织的人质权益倡导主任伊丽莎白·理查兹（Elizabeth Richards）表示， 弗利基金会认为，至少有12名美国人在中国被不公正地拘留，其中包括一些被禁止出境的人员。
 
 白宫副新闻秘书安娜·凯利（Anna Kelly）表示：“特朗普总统已明确表示，他希望所有被拘留在海外的美国公民都能返回家园。自本届任期上任以来，他已帮助100多名被拘留者与家人团聚。”
 
@@ -8170,7 +8170,7 @@ Homer的数据显示，6月份全国房屋在市时间中位数为42天，高于
 
 Cathy Ngo建议陷入焦虑或情绪低落的新手妈妈尽早寻求专业帮助。 ( Supplied by Gidget Foundation Australia )
 
-吉吉特基金会项目交付总监阿丽莎·雷拉（Alyssa Lalor） 表示，许多来自多元文化和语言背景的父母可能意识不到自己焦虑或抑郁，因为他们此前没有任何心理健康问题。
+吉吉特基金会项目交付总监阿丽莎·雷拉（Alyssa Lalor） 表示，许多来自多元文化和语言背景的父母可能意识不到自己焦虑或抑郁，因为他们此前没有任何心理健康问题。
 
 她指出，多元文化和语言背景群体寻求帮助的比例远低于澳大利亚其他人群。
 
@@ -8420,7 +8420,7 @@ A map shows location of Chinese vessels east coast of Taiwan during an operation
 
 ![a graphic of Chinese and Taiwanese flags](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F25045d0631a51bb5348ddf1f43aa969c%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D2667%26cropW%3D4000%26xPos%3D0%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
-中国视台湾为中国领土的一部分，但台湾则称其是独立国家。 ( Reuters: Dado Ruvic )
+中国视台湾为中国领土的一部分，但台湾则称其是独立国家。 ( Reuters: Dado Ruvic )
 
 台湾国防安全研究院的安全专家钟志东（William Chung）表示，北京正在使用更多非军事手段加强其存在，旨在维护其对台湾及相关地区的主权。
 
@@ -8450,7 +8450,7 @@ A map shows location of Chinese vessels east coast of Taiwan during an operation
 
 中国海警在 一份声明中 表示，这支海警巡逻队将在该地区进行“执法巡逻”，并补充说将加强在中国管辖海域的此类巡逻，“坚决维护国家领土主权和海洋权益”。
 
-同一天，台湾陆委会也发表 声明 ，表示台北 “提出严正驳斥，并对中共海警破坏现状及区域稳定的行为，予以强烈谴责”。
+同一天，台湾陆委会也发表 声明 ，表示台北 “提出严正驳斥，并对中共海警破坏现状及区域稳定的行为，予以强烈谴责”。
 
 陆委会还指出，北京在台湾以东海域不存在任何主权及相关权利，也没有管辖权，中国所有公务舰艇在此也没有执法权力。
 
@@ -8536,15 +8536,15 @@ ABC公司一位发言人表示，人工智能工具为新闻报道提供了“�
 
 “我们值得信赖的新闻由ABC记者制作——这是独具特色、原创的新闻报道，是人工智能无法复制的，”该发言人说道。
 
-在6月25日发送给ABC全体员工的邮件中，ABC总经理马克斯（Hugh Marks）和首席人力资源官迪娜·阿莫雷利（Deena Amorelli）概述了ABC在AI方面的新策略。
+在6月25日发送给ABC全体员工的邮件中，ABC总经理马克斯（Hugh Marks）和首席人力资源官迪娜·阿莫雷利（Deena Amorelli）概述了ABC在AI方面的新策略。
 
 “公共广播机构面临的问题不是是否使用AI，而是如何按照自己的条件并遵循自身价值观来塑造AI的使用方式，”马克斯先生和阿莫雷利女士写道。
 
-这封电子邮件透露，ABC已选定美国公司Anthropic旗下的Claude AI作为其全公司范围内的标准AI工具，此外还保留了微软的现有工具以及内部开发的聊天机器人。
+这封电子邮件透露，ABC已选定美国公司Anthropic旗下的Claude AI作为其全公司范围内的标准AI工具，此外还保留了微软的现有工具以及内部开发的聊天机器人。
 
 据称，该项目的推广将从7月开始，首先由来自全公司的100名“AI先锋”参与试点，随后将分阶段扩大范围。
 
-ABC的一位发言人表示，该广播公司目前对人工智能的应用包括：使用第三方工具完成转录等制作任务，以及开发自有的人工智能系统“ABC Assist”，用于新闻选题研究和制作。
+ABC的一位发言人表示，该广播公司目前对人工智能的应用包括：使用第三方工具完成转录等制作任务，以及开发自有的人工智能系统“ABC Assist”，用于新闻选题研究和制作。
 
 ABC还以最近的一项调查为例，说明了人工智能如何助力公益新闻报道：该调查利用人工智能帮助揭示了原住民在羁押期间死亡案件中的疏忽问题。
 
@@ -8718,7 +8718,7 @@ ASIO总干事伯吉斯上周发表年度安全评估演讲。 ( ABC News: Che Ch
 
 “中国自身长期遭受外国干涉，既无意也从未对澳大利亚进行过所谓的干涉。”
 
-ASIO 对这些批评进行了强烈反驳，一位发言人指出，还有其他干预行为的例子已在法庭上得到证实。
+ASIO 对这些批评进行了强烈反驳，一位发言人指出，还有其他干预行为的例子已在法庭上得到证实。
 
 “既然大使强调法治，我们提醒他注意：一名墨尔本男子因试图干预澳大利亚政治体系、为中国共产党利益服务而被定罪。”
 
@@ -8740,7 +8740,7 @@ CCTV footage shows two men ordering from Weipa bakery. ( Supplied: Weipa bakery 
 
 每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是2026年7月2日，星期四。
 
-澳大利亚联邦警察局（AFP）、昆州警察局 (QPS) 及澳大利亚边境执法局 (ABF) 联合 发布信息 称，一名台湾籍男子因涉嫌参与一起偷渡人口未遂事件，而遭指控。
+澳大利亚联邦警察局（AFP）、昆州警察局 (QPS) 及澳大利亚边境执法局 (ABF) 联合 发布信息 称，一名台湾籍男子因涉嫌参与一起偷渡人口未遂事件，而遭指控。
 
 这名34岁的男子于6月30日在昆州远北地区的韦帕镇（Weipa）一家超市的停车场被捕。此前，当地社区曾举报该地区存在可疑活动。
 
@@ -8750,7 +8750,7 @@ CCTV footage shows two men ordering from Weipa bakery. ( Supplied: Weipa bakery 
 
 另一名30岁的男子也在现场接受了警方盘问，并根据《移民法》被拘留，等待进一步调查。此案的调查仍在进行中。
 
-据澳大利亚广播公司（ABC） 驻当地记者报道 ，一艘载有中国公民的船只于周二（6月30日）凌晨在昆州远北约克角半岛的韦帕）彭尼法瑟海滩（Pennefather Beach）上岸，该海滩是韦帕以北约 50 公里处的一个热门露营地。
+据澳大利亚广播公司（ABC） 驻当地记者报道 ，一艘载有中国公民的船只于周二（6月30日）凌晨在昆州远北约克角半岛的韦帕）彭尼法瑟海滩（Pennefather Beach）上岸，该海滩是韦帕以北约 50 公里处的一个热门露营地。
 
 据报道，船上有12人以上，据信均为中国公民。
 
@@ -9298,7 +9298,7 @@ Meta的一位发言人拒绝了ABC对马克·扎克伯格的采访请求。亚�
 
 她表示，语言学习必须与文化紧密结合，并补充说，这也是人们在商业、政治、贸易或中国社会日常生活中真正建立稳固跨文化联系的唯一方式。
 
-阿德莱德大学生物医学工程与中文双专业学生伊莱贾·巴罗特-沃尔什（Elijah Barrott-Walsh）对此表示认同。
+阿德莱德大学生物医学工程与中文双专业学生伊莱贾·巴罗特-沃尔什（Elijah Barrott-Walsh）对此表示认同。
 
 “语言与文化、历史和传统是密不可分的。中文是一种高度依赖习语的语言，从中文翻译成英文时会丢失很多含义，”巴罗特-沃尔什先生说。
 
@@ -9974,11 +9974,11 @@ ABC《Insiders》节目主持人大卫·斯皮尔斯（David Speers）第五次�
 
 在2017年出版的关于汉森的书中，作家兼电影制作人艾莉森·布罗伊诺夫斯基（Alison Broinowski）重现了那段电视采访。
 
-“我脑子里一片混乱，”汉森回忆道，“我该诈唬一番吗？” “我该怎么办？”
+“我脑子里一片混乱，”汉森回忆道，“我该诈唬一番吗？” “我该怎么办？”
 
 与此同时，库罗提出这个问题时，假设“如果她读过过去三周内任何关于她的文章，她肯定会看到这个词”。
 
-“所以……要么她根本不看评论，要么如果她看到生僻词，就直接略过，” 库罗说。
+“所以……要么她根本不看评论，要么如果她看到生僻词，就直接略过，” 库罗说。
 
 最终，汉森咬牙切齿地问道：“请解释一下？”当时汉森的政治顾问约翰·帕斯夸雷利（John Pasquarelli）在一旁看着。
 
@@ -9986,7 +9986,7 @@ ABC《Insiders》节目主持人大卫·斯皮尔斯（David Speers）第五次�
 
 采访播出后几个小时，汉森、帕斯夸雷利以及库罗都清楚地意识到，这次失言的结果与他们预想的截然相反。
 
-“媒体都是一群自作聪明的家伙，想贬低我，”她告诉布罗伊诺夫斯基。 “但他们越是抨击我、诋毁我，我得到的公众支持就越多。”
+“媒体都是一群自作聪明的家伙，想贬低我，”她告诉布罗伊诺夫斯基。 “但他们越是抨击我、诋毁我，我得到的公众支持就越多。”
 
 ![pauline smiles at her colleagues as a cameraman films in the background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F747825ddf8bb426dd530e9d0b8519131%3Fimpolicy%3Dwcms_crop_resize%26cropH%3D900%26cropW%3D1350%26xPos%3D250%26yPos%3D0%26width%3D862%26height%3D575&q=75)
 
@@ -9994,7 +9994,7 @@ ABC《Insiders》节目主持人大卫·斯皮尔斯（David Speers）第五次�
 
 “请解释一下”如今已成为汉森个人品牌不可或缺的一部分。这句话既是布罗伊诺夫斯基的书名，也是汉森所在政党定期在YouTube上发布的讽刺漫画的标题，这些漫画深受观众喜爱。
 
-这幅漫画的基调尖锐，反建制。例如，在2023年9月，这幅漫画讽刺了总理安东尼·阿尔巴尼斯让他的成年儿子内森进入澳航主席（Qantas Chairman）休息室，并将当时的澳航首席执行官描绘成保留总理睾丸，作为 “幸运符”。
+这幅漫画的基调尖锐，反建制。例如，在2023年9月，这幅漫画讽刺了总理安东尼·阿尔巴尼斯让他的成年儿子内森进入澳航主席（Qantas Chairman）休息室，并将当时的澳航首席执行官描绘成保留总理睾丸，作为 “幸运符”。
 
 不到三年，一国党领袖就接受了澳大利亚实力雄厚的企业高管吉娜·莱因哈特（Gina Rinehart）赠送的一架飞机。她还暗示，她的女儿李（Lee）可能会接替她成为一国党领袖。
 
@@ -10298,7 +10298,7 @@ ABC《Insiders》节目主持人大卫·斯皮尔斯（David Speers）第五次�
 
 随着特朗普政府削减对乌援助，法国及其欧洲盟友如今已成为向基辅提供军事和财政支持的最大来源。
 
-特朗普对俄乌战争对美国的影响轻描淡写，但对伤亡人数表示痛惜。“这整件事荒唐透顶，所以，我会尽我所能，” 他说。
+特朗普对俄乌战争对美国的影响轻描淡写，但对伤亡人数表示痛惜。“这整件事荒唐透顶，所以，我会尽我所能，” 他说。
 
 与此同时，英国宣布对俄罗斯用于运输油气的“影子船队”及其规避西方制裁的金融网络实施新一轮制裁。
 

@@ -1,3 +1,43 @@
+## HK rises as rate hikes loom, US starts 23-hour trading
+
+HK rises as rate hikes loom, US starts 23-hour trading
+
+2026-12-07 HKT 10:46
+
+![New York Stock Exchange and other representatives mark the start of 23-hour weekday trading with a ceremony in Hong Kong. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880560_1_L_20261207103713.jpg&q=75)
+
+New York Stock Exchange and other representatives mark the start of 23-hour weekday trading with a ceremony in Hong Kong. Photo: Reuters
+
+Asian share markets edged lower on Monday as investors kept a wary eye on Nvidia and its essential role in the circular financing of artificial intelligence while five central banks meet this week with at least three expected to raise interest rates. In Hong Kong, the benchmark Hang Seng Index opened the week up 64 points, or 0.29 percent, at 22,337. The China enterprises index rose 24 points, or 0.33 percent, to 7,483 while the tech index inched up just under a point at 3,469. Up north, the Shanghai Composite Index opened down 12 points, or 0.35 percent, at 3,606. The Shenzhen Component Index was 95 points, or 0.9 percent, lower at 10,605 while the ChiNext Index fell 30 points, or 1.28 percent, to 2,324. In Tokyo, the Nikkei opened 462 points, or 0.77 percent, up at 60,407 before slipping to be 60 points lower at one stage before noon. In Seoul, the Kospi opened close to 100 points, or 1.9 percent, higher at 5,341 before losing ground to be 33 points up at one stage before lunch. The mixed start came with Nvidia having until Wednesday to file its 10-Q financial report after delaying it due to "material weaknesses" in internal controls, while its embattled chief executive, Jensen Huang, testifies in a closed-door session before the full House Intelligence Committee on Thursday. "It is important the 10-Q gets filed this week as the worries around the street will grow if this continues to get delayed and the auditors do not sign off," said Dan Ives, a senior managing director at Yorkville Ives. "Jensen and Nvidia are a core linchpin of the AI revolution and this is an important period to navigate for Jensen over the coming weeks and months to get through this firestorm." Already, Washington's new chip export controls have led to more scrutiny of borrowers and delays to loan syndication plans as banks weigh the possibility that some AI infrastructure firms in Asia may not get the licences they need. Nvidia's shares slumped more than 11 percent on Friday, vapourising US$2.6 trillion in market value since its October peak. S&P 500 AI infrastructure stocks have shed 22 percent in the same period. Monday will see the start of 23-hour trading of US stocks, in a move that is supposed to help investors react more quickly to news that breaks outside US market hours. The pullback in AI-linked shares combined with a weak US payrolls report to support bonds, with yields on 10-year Treasuries holding at 5.016 percent after falling five basis points on Friday. The market faces a major test when the Federal Reserve meets on Wednesday and is widely expected to raise rates by 25 basis points despite the disappointing jobs data. Analysts are focused on Fed members' dot plots for how high rates might go in future, and how hawkish Fed chairman Kevin Warsh chooses to be in his media conference. "Fed officials are likely to remain hawkishly focused on inflation for the next couple months and we expect another 25bp hike in January," said Andrew Hollenhorst, chief US economist at Citi. "But plans to raise policy rates are already running into the reality of a US economy that is highly dependent on AI-related investment that is in turn highly dependent on the availability and cost of funding." Central banks in Canada and New Zealand meet on Wednesday and are considered likely to raise rates. The Reserve Bank of Australia holds its meeting on Tuesday and is seen holding steady at 4.85 percent, having already lifted rates five times this year. The Swiss National Bank is likely to leave rates at zero on Thursday, though the market implies a 22 percent chance of a hike. (Agencies)
+
+Edited by Edmond Fong
+
+> 原文出處：[HK rises as rate hikes loom, US starts 23-hour trading](https://news.rthk.hk/rthk/en/component/k2/1880560-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Patriots beat Bills again as Purdy sparks 49ers win
+
+Patriots beat Bills again as Purdy sparks 49ers win
+
+2026-12-07 HKT 10:13
+
+![The New England Patriots completed their first season sweep of Buffalo since 2019 with a 26-24 win. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880556_1_L_20261207100156.jpg&q=75)
+
+The New England Patriots completed their first season sweep of Buffalo since 2019 with a 26-24 win. Photo: Reuters
+
+![49ers quarterback Brock Purdy threw for 308 yards and four touchdowns with zero interceptions in his side's win over the New York Giants. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880556_2_L_20261207100156.jpg&q=75)
+
+49ers quarterback Brock Purdy threw for 308 yards and four touchdowns with zero interceptions in his side's win over the New York Giants. Photo: Reuters
+
+A dramatic goal-line defensive stand gave New England a thrilling 26-24 NFL victory over Buffalo on Sunday while Brock Purdy threw four touchdown passes to lead San Francisco over the New York Giants. Tommy DeVito threw for 265 yards and two touchdowns to spark the Patriots, who moved into an AFC playoff spot at 7-5 while snapping Buffalo's seven-game win streak and dropping the Bills 10-2, both losses to New England. "Never a doubt," DeVito said. "It's awesome. It's special. It's a testament to the guys. They put in the work when we could have packed it up and said the season is over. "We come in every day. We fight. We work. We practise hard. We do everything the right way. Just keep that going and believe in each other and anything is possible." DeVito, a backup until Drake Maye suffered a fractured fibula last month, completed 19-of-25 passes, including his first 10, as the Patriots seized a 20-7 lead, Buffalo's largest deficit all season. Buffalo quarterback Josh Allen threw a seven-yard touchdown pass to Dalton Kincaid and James Cook scored on a five-yard run as the Bills rallied for a 24-23 lead. Andy Borregales kicked his fourth field goal, a 41-yarder with 7:13 to play, to put New England back ahead. Allen drove the Bills 69 yards in 13 plays before being stopped on a fourth-down plunge from just outside the goal line. Buffalo, who chose not to try a go-ahead field goal, was undone when the Patriots offence ran out the clock to win. "Yeah, there was no decision," Bills coach Joe Brady said. "I'd do it again and I'd call the same play again... we just didn't finish it, didn't execute it." At New York, Purdy arrived on Saturday after his wife gave birth to their second child on Friday, then completed 25-of-34 passes for 308 yards to spark a 33-23 Niners victory for an NFL-best 11-1 record. "It has been a lot but I wouldn't want it any other way," Purdy said. "Just to have our family be growing and see my wife go through what she went through and still have my back and support me to come out here. Shoutout Jenna, I love you." The NFC West-division leading Niners stretched their win streak to five games while the NFC East-leading Giants slid to 7-4-1. "Our team has been awesome," Niners coach Kyle Shanahan said. "They always put the work in and are ready to go on Sunday." In another battle of division leaders at Chicago, the host Bears boosted their win streak to seven games with a 27-9 victory over AFC South leader Jacksonville (8-4). Caleb Williams completed 17-of-34 passes for 234 yards and three touchdowns for the NFC North pacesetters, who improved to 10-2. Detroit stayed one game off Chicago's lead with a 20-12 victory at Atlanta as Jared Goff threw for 258 yards and a touchdown and Jahmyr Gibbs ran for a touchdown for the Lions (9-3). Bo Nix threw for 258 yards and three touchdowns to spark host Denver over Miami 41-10, the Broncos (9-3) pulling one game behind Buffalo for the AFC lead. Host Cleveland defeated Cincinnati 27-10 to pull within a game of the AFC North division leaders with Shedeur Sanders throwing for 209 yards and two touchdowns for the triumphant Browns (7-5). Green Bay's Jordan Love threw for 344 yards and three touchdowns to spark the Packers (7-5) in a 33-20 triumph at New Orleans. Tampa Bay's Baker Mayfield threw for one touchdown and ran for another to lead the Buccaneers over the Los Angeles Chargers 20-12. Cam Ward threw for 285 yards and two touchdowns and ran for another score to lead host Tennessee over Washington 27-20, snapping the Commanders' three-game win streak as Washington lost quarterback Jayden Daniels to an ankle injury. Kedon Slovis threw for three touchdowns, Chad Ryland kicked a go-ahead 32-yard field goal and Mack Wilson's interceptions sealed Arizona's 39-38 victory over visiting Philadelphia. Minnesota improved to 9-3 as Kirk Cousins threw for 382 yards and two touchdowns in the Vikings' 30-17 home triumph over Carolina. (AFP)
+
+Edited by Nazvi Careem
+
+> 原文出處：[Patriots beat Bills again as Purdy sparks 49ers win](https://news.rthk.hk/rthk/en/component/k2/1880556-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## 'Man City officials misled inquiry into club finances'
 
 'Man City officials misled inquiry into club finances'
@@ -1705,39 +1745,3 @@ The US Senate unanimously approved a proposal on Wednesday to force the release 
 Edited by Cecil Wong
 
 > 原文出處：[US Senate unanimously passes Epstein bill](https://news.rthk.hk/rthk/en/component/k2/1880125-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Wall Street mixed as Nvidia weighs on Nasdaq
-
-Wall Street mixed as Nvidia weighs on Nasdaq
-
-2026-12-03 HKT 06:36
-
-![Nvidia shares fell 3 percent, while other leading AI-related companies were mixed. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880128_1_L_20261203055647.jpg&q=75)
-
-Nvidia shares fell 3 percent, while other leading AI-related companies were mixed. File photo: Reuters
-
-Wall Street ended mixed on Wednesday as Nvidia and other AI-related stocks retreated, while Amgen fueled gains in the healthcare sector. The Dow Jones Industrial Average rose, while the S&P 500 and Nasdaq ended lower, as chip designer Nvidia declined 3 percent ahead of CEO Jensen Huang's testimony before the Senate Banking Committee on Thursday. "Investors have basically decided to give Jensen a pass, but lawmakers and regulators have not," said Jed Ellerbroek, portfolio manager at Argent Capital in St Louis. "The market is struggling to price the importance of congressional anger at Nvidia and Jensen." The S&P 500 healthcare sector index rose 1.7 percent, with Amgen up 3.4 percent after Wells Fargo upgraded the drugmaker to "overweight" from "equal weight." The S&P 500 declined 0.04 percent to 7,401.26 points. The Nasdaq declined 0.5 percent to 24,689.01 points, while the Dow Jones Industrial Average rose 0.6 percent to 51,257.32 points. Other AI-linked stocks were mostly weaker. Storage component seller Sandisk dropped over 4 percent while server maker Hewlett Packard Enterprise lost 1.2 percent. Data on Wednesday showed US private payrolls increased moderately in November, leading up to the November jobs report due on Friday. Traders are nearly fully pricing in the US central bank raising interest rates by 25 basis points next week, according to the CME FedWatch Tool. Yields on US government bonds rose across the curve, with the yield on the 10-year note sitting above 5 percent for the second straight session, further signalling expectations of an aggressive Federal Reserve. Rocket Companies gained 3.4 percent after S&P Dow Jones Indices said the mortgage lender will join the S&P 500, effective before market open on Friday. (Reuters)
-
-Edited by Cecil Wong
-
-> 原文出處：[Wall Street mixed as Nvidia weighs on Nasdaq](https://news.rthk.hk/rthk/en/component/k2/1880128-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## China confident of meeting development targets: Li
-
-China confident of meeting development targets: Li
-
-2026-12-02 HKT 22:36
-
-![Premier Li Qiang says China's economy has withstood pressure and maintained steady growth. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880111_1_L_20261202223611.jpg&q=75)
-
-Premier Li Qiang says China's economy has withstood pressure and maintained steady growth. Photo: Reuters
-
-Premier Li Qiang on Wednesday expressed confidence that China would achieve its economic and social development targets for the year. The premier also said Beijing remains committed to integrating its economy with the world economy and pursuing common development with the rest of the world at the "1+10" Dialogue with heads of major international economic organisations in Xiamen. Li said the world's second-largest economy has withstood pressure and maintained steady growth, playing an important role in strengthening global innovation momentum and maintaining the stability of international industrial and supply chains. China will maintain supportive macroeconomic policies, step up countercyclical adjustments as needed and place greater emphasis on improving policy effectiveness to support economic growth, he said. The premier added Beijing will remain committed to its strategy of expanding domestic demand, closely integrating efforts to improve people's well-being and boost consumption with investment in both physical assets and people. Li also said China stands ready to work with all parties to uphold the right direction of openness and cooperation. "China will continue to be an active promoter and contributor to common development, firmly uphold the multilateral trading system, properly handle differences and deepen cooperation with its trading partners, and advance high-standard opening up," he said. New Development Bank president Dilma Rousseff, World Bank president Ajay Banga and World Trade Organization director-general Ngozi Okonjo-Iweala were among those attending the dialogue. (Xinhua and agencies)
-
-Edited by Edmond Fong
-
-> 原文出處：[China confident of meeting development targets: Li](https://news.rthk.hk/rthk/en/component/k2/1880111-20261202.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

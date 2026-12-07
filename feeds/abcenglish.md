@@ -1,3 +1,33 @@
+## Former school teacher jailed for 18 months over child abuse offences
+
+*2026-12-07｜Meghan Dansie*
+
+A former Catholic school deputy principal has been sentenced to 18 months' imprisonment for accessing and possessing child abuse material.
+
+> 原文出處：[Former school teacher jailed for 18 months over child abuse offences](https://www.abc.net.au/news/2026-12-07/qld-teacher-jailed-child-abuse-offences/107469710)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Qld premier defends adult crime, adult time despite uptick in murder charges
+
+*2026-12-07｜Alex Brewster*
+
+The adult crime, adult time slogan propelled the LNP to power, and David Crisafulli today seized on figures showing sharp reductions in charges for stolen cars, robberies, and home break-ins.
+
+> 原文出處：[Qld premier defends adult crime, adult time despite uptick in murder charges](https://www.abc.net.au/news/2026-12-07/queensland-premier-defends-adult-crime-adult-time/107469850)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## ACT police release footage of dangerous driving to encourage reporting
+
+*2026-12-07*
+
+In 2026, police said 2,640 reports had so far been made, with 1,423 infringement notices issued, accounting for more than $710,000 in penalties.
+
+> 原文出處：[ACT police release footage of dangerous driving to encourage reporting](https://www.abc.net.au/news/2026-12-07/act-police-footage-dangerous-driving-encourage-reporting/107469864)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## West Coast Eagles co-captain steps down, out of 2027 season
 
 *2026-12-07｜Nicolas Perpitch*
@@ -215,33 +245,3 @@ A major partner of a planned rubbish incinerator in Victoria's east has pulled o
 The Federal Court finds senator Jacinta Nampijinpa Price defamed Central Land Council boss Lesley Turner, and awards him $160,700 in damages.
 
 > 原文出處：[Senator Jacinta Nampijinpa Price found to have defamed land council boss](https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Head reflects on magical Perth ton as Kiwis await
-
-*2026-12-06*
-
-Australia is getting set for the first Test against New Zealand in Perth, and Travis Head is hoping for a repeat of his Ashes ton at the same venue last year.
-
-> 原文出處：[Head reflects on magical Perth ton as Kiwis await](https://www.abc.net.au/news/2026-12-07/head-reflects-on-magical-perth-ton-as-kiwis-await/107468664)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## From zero koalas to a thriving population
-
-*2026-12-06｜Ellen-Maree Elliot*
-
-In an environment of "negative news" about koalas, a team of researchers quietly manages a small miracle, re-establishing the marsupials in capital city bushland they abandoned decades ago.
-
-> 原文出處：[From zero koalas to a thriving population](https://www.abc.net.au/news/2026-12-07/koala-resurgence-in-brisbane-bushland/107461098)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## No credit, no power: The families losing electricity in 40-degree heat
-
-*2026-12-06｜James Elton*
-
-Many residents required to prepay for their electricity are struggling to keep their air conditioners on as temperatures rise, and advocates want a "do-not-disconnect" policy on 40-degree days.
-
-> 原文出處：[No credit, no power: The families losing electricity in 40-degree heat](https://www.abc.net.au/news/2026-12-07/nt-remote-residents-prepaid-power-disconnections-40-degree-ban/107459322)｜授權：版權屬澳洲廣播公司（ABC）及公眾
