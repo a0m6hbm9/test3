@@ -856,58 +856,6 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## 【從黑暗走向光明】邦迪恐襲近一周年 萬人聚首悼念遇難者
-
-*2026-12-05*
-
-雪梨邦迪恐襲震驚全澳，事件發生近一年後，有 15,000 人將聚首邦迪海灘，共同走上療癒之路。
-
-![A Rabbi lights a Hannukah candle outside with pine trees in the background and a cloudy but clear sky.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F30%2F8c%2F39c4f08d4898935716d6f14e5593%2F20261204160207999720-original.jpg&q=75)
-
-Published 6 December 2026 10:15 am
-
-Updated 20 hrs ago, 1:50 pm
-
-去年 12 月 14 日恐襲事件的倖存者、前線救援人員及遇難者家屬，將於星期日晚上聚首一堂，悼念 15 名遇難者，並慶祝猶太光明節 (Hanukkah) 的第三個晚上。
-
-預計約 15,000 人將出席名為「我們同心 — 從黑暗走向光明」(We Are One – from Darkness to Light) 紀念音樂會。主辦單位預料，這將成為澳洲歷史上最大規模的猶太社區集會。
-
-活動將以宣讀遇難者姓名及點燃猶太燭台 (Menorah) 揭開序幕，其後由國際知名猶太歌手弗里德曼 (Benny Friedman) 及夏皮羅 (Mordechai Shapiro)，聯同澳洲本地藝術家表演音樂。
-
-一卷為紀念遇難者而特別委託製作《妥拉》(Torah) 經卷，將於儀式期間完成。
-
-2025 年，邦迪海灘一場猶太光明節慶祝活動遭遇反猶太主義襲擊，造成 15人 死亡，另有一名 90 歲女子於今年 11 月傷重不治。
-
-音樂會由邦迪哈巴德猶太宗教組織 (Chabad of Bondi) 聯同猶太社區籌辦，獲聯邦政府及新州政府支持。
-
-新州州長柯民思 (Chris Minns) 表示，對遇難者家屬、倖存者，以及仍在努力走出襲擊創傷人士而言，事件一周年是一段特別艱難的時期。
-
-他說：「這是一宗針對猶太社區的反猶太主義恐怖襲擊，我們絕不能忘記這一點。」
-
-柯民思希望一系列紀念活動能為受影響人士帶來慰藉。
-
-星期日的音樂會是一周年系列紀念活動之一。其他活動，包括一項由超過 6,000 個亮燈手工陶器組成的公共藝術裝置，裝置星期五在邦迪 Archer Park 已揭幕。
-
-12 月 14 日當天，海灘救生員將於黎明時份在海灘聚集，向遇難者致哀，當晚將在邦迪展館 (Bondi Pavilion) 附近舉行紀念儀式。
-
-當局鼓勵新州各地社區在事件一周年當天，默哀一分鐘。
-
-星期日音樂會免費入場，參加者須預先領取門票，活動將於晚上 7 時開始。亦將透過電視在全國播出，提供網上直播，讓澳洲各地及海外民眾共同參與紀念活動。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[【從黑暗走向光明】邦迪恐襲近一周年 萬人聚首悼念遇難者](https://www.sbs.com.au/language/chinese/zh-hant/article/bondi-beach-hanukkah-concert-we-are-one-anniversary-terror-attack/1g2xb5pxm)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
 ## 我們的團隊 - Meet the Cantonese team
 
 *2014-09-26*

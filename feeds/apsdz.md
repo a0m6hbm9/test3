@@ -46,7 +46,7 @@
 ---
 ## 让公民社会参与公共事务管理：迈向巩固参与式民主的关键一步
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F9306557846011fa0830d5a3433929f96.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F9306557846011fa0830d5a3433929f96.webp&q=1)
 
 让公民社会参与公共事务管理：迈向巩固参与式民主的关键一步
 
@@ -58,7 +58,7 @@
 ---
 ## 阿塔夫先生在安曼强调面对武装冲突需重振国际人道法精神
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fa0c2aed139de008016e7d8143fbcb462.webp&q=1)
+![圖片](https://www.aps.dz/cn/assets/article/a0c2aed139de008016e7d8143fbcb462.webp)
 
 阿塔夫先生在安曼强调面对武装冲突需重振国际人道法精神
 
@@ -82,7 +82,7 @@
 ---
 ## 纳斯里会见芬兰共和国驻阿尔及利亚大使
 
-![圖片](https://www.aps.dz/cn/assets/article/fb366c8110a1dae7cc631ed16d82c9c4.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ffb366c8110a1dae7cc631ed16d82c9c4.webp&q=75)
 
 阿尔及尔——据阿尔及利亚民族院发布的一份公报，民族院议长阿祖兹·纳斯里（Azouz Nasri）先生周一接见了前来礼节性拜会的芬兰共和国驻阿尔及利亚大使安妮-克里斯汀·克兰克（Anne-Christine Krank）女士。
 

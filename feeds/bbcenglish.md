@@ -58,6 +58,16 @@ Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Ro
 
 
 ---
+## I'm A Celebrity 2026 winner crowned in series final
+
+*2026-12-07*
+
+Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.
+
+> 原文出處：[I'm A Celebrity 2026 winner crowned in series final](https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Banksy tribute to Michael Caine appears in London
 
 *2026-12-07*
@@ -95,16 +105,6 @@ Wania Islam was found unresponsive at her home address in Newham on 27 November,
 Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards.
 
 > 原文出處：[The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off](https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Arrest after two men died in Channel crossing
-
-*2026-12-07*
-
-A man is arrested after two people died attempting to cross the English Channel.
-
-> 原文出處：[Arrest after two men died in Channel crossing](https://www.bbc.co.uk/news/articles/ckge308pl3v8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -318,16 +318,6 @@ Manchester United believe the Premier League's refusal to allow them more time t
 
 
 ---
-## Who are the Man City officials in 'sham' funding 'circle of trust'?
-
-*2026-12-07*
-
-BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.
-
-> 原文出處：[Who are the Man City officials in 'sham' funding 'circle of trust'?](https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## A punch machine and overnight trains - Fury-Joshua talking points
 
 *2026-12-07*
@@ -345,3 +335,13 @@ BBC Sport looks at the key talking points heading into arguably the biggest figh
 The Cleveland Guardians players had been accused of rigging bets placed on individual pitches.
 
 > 原文出處：[Two Major League Baseball pitchers convicted in six-figure gambling scheme](https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Man Utd drawn away to Chelsea in FA Cup third round
+
+*2026-12-07*
+
+Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.
+
+> 原文出處：[Man Utd drawn away to Chelsea in FA Cup third round](https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

@@ -1,3 +1,13 @@
+## SBS九點半新聞 (2026 年 12 月 8 日)
+
+*2026-12-08*
+
+2026 年 12 月 8 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS九點半新聞 (2026 年 12 月 8 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-08122026/l19a5h9r2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 收到公司清盤通知是否等同失業？律師分析僱員保障權益
 
 *2026-12-07*
@@ -985,13 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 2026 年 11 月 25 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS廣東話新聞 (2026 年 11 月 25 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-25112026/ym07lypva)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【泰式香濃滋味】炆牛肋骨配香椰飯
-
-*2026-11-25*
-
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「泰式炆牛肋骨配香椰飯」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【泰式香濃滋味】炆牛肋骨配香椰飯](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-thai-braised-beef-ribs-coconut-rice/xi8ltkxge)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
