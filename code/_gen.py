@@ -29,7 +29,7 @@ import hashlib
 import httpx
 from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
-from urllib.parse import urljoin
+from urllib.parse import parse_qs, unquote, urljoin, urlsplit
 
 try:
     import hishel
@@ -584,6 +584,43 @@ async def process_item(client, item):
     await optimize_item_images(client, item)
 
 
+_PROXY_IMG_HOSTS = ("wsrv.nl", "images.weserv.nl", "duckduckgo.com")
+_TRANSFORM_SEG_RE = re.compile(r"^(?:s--[^/]+--|v\\d+)$")
+_TRANSFORM_TOKEN_RE = re.compile(r"^[a-z]{1,3}_[\\w.+-]+$", re.IGNORECASE)
+_TRANSFORM_PREFIXES = {"c", "g", "h", "w", "f", "q", "fl", "dpr", "a", "b", "e", "r", "t", "x", "y", "z", "o", "co", "ar"}
+
+
+def _image_identity(src):
+    url = src
+    for _ in range(3):
+        parts = urlsplit(url)
+        host_lower = parts.netloc.lower()
+        if not any(host_lower == h or host_lower.endswith("." + h) for h in _PROXY_IMG_HOSTS):
+            break
+        q = parse_qs(parts.query)
+        target = None
+        for key in ("url", "u"):
+            if key in q:
+                target = q[key][0]
+                break
+        if not target:
+            break
+        url = unquote(target)
+    parts = urlsplit(url)
+    host = parts.netloc.lower().removeprefix("www.")
+    kept = []
+    for seg in parts.path.split("/"):
+        if not seg:
+            continue
+        if _TRANSFORM_SEG_RE.match(seg):
+            continue
+        tokens = seg.split(",")
+        if len(tokens) >= 2 and all(_TRANSFORM_TOKEN_RE.match(t) and t.split("_", 1)[0].lower() in _TRANSFORM_PREFIXES for t in tokens):
+            continue
+        kept.append(seg)
+    return (host, "/".join(kept))
+
+
 async def optimize_item_images(client, item):
     body = item["content_html"]
     if not body:
@@ -597,6 +634,7 @@ async def optimize_item_images(client, item):
     soup = BeautifulSoup(body, "lxml")
     semaphore = asyncio.Semaphore(4)
     tasks = []
+    seen_image_ids = set()
 
     async def process_img(img, src):
         async with semaphore:
@@ -625,6 +663,11 @@ async def optimize_item_images(client, item):
             src = "https:" + src
         if src.startswith("data:") or not src.startswith("http"):
             continue
+        identity = _image_identity(src)
+        if identity in seen_image_ids:
+            img.decompose()
+            continue
+        seen_image_ids.add(identity)
         tasks.append(process_img(img, src))
     if tasks:
         await asyncio.gather(*tasks)
