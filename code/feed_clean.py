@@ -13,6 +13,7 @@ from urllib.parse import parse_qs, unquote, urlparse
 
 _ATTR_RE = re.compile(r"src=[\"']([^\"']*)[\"']")
 _TAG_RE = re.compile(r"<[^>]+>")
+_TAGLIKE_RE = re.compile(r"</?[A-Za-z][A-Za-z0-9]*(?:\s[^<>]*)?>")
 _BLOCK_RE = re.compile(r"<p\b[^>]*>.*?</p\s*>|<img\b[^>]*/?>", re.S)
 _WSRV_HOSTS = ("wsrv.nl", "images.weserv.nl")
 
@@ -107,6 +108,19 @@ JUNK_TEXT = {
         r"class=\"youtube\"",
         r"class=\"instagram\"",
     ),
+    "belta": (
+        r"Copyright ©Belarusian Telegraph Agency",
+        r"必須有指向資料來源",
+        r"使用資料條件",
+    ),
+    "hakkanews": (
+        r"fb-comment-title",
+        r"fb-root",
+        r"class=\"fb-comments\"",
+    ),
+    "vovworld": (
+        r"\[if IE",
+    ),
 }
 
 # 廣告／宣傳文字（屬於廣告，保留但搬到文章末尾）
@@ -176,6 +190,9 @@ JUNK_IMG = {
         r"newsstatic\.rthk\.hk/frontend_images/",
         r"waiting\.gif",
     ),
+    "belta": (
+        r"informer\.yandex\.ru",
+    ),
 }
 
 # 廣告／宣傳圖片（屬於廣告，保留但搬到文章末尾）
@@ -240,6 +257,33 @@ AD_DIVIDER = (
 
 def _match_any(patterns, value):
     return any(p.search(value) for p in patterns)
+
+
+def unescape_text_deep(text):
+    """反覆解碼 HTML entities 至收斂（站方雙重編碼 &amp;amp;ldquo; 嗰類）。"""
+    prev = text
+    for _ in range(6):
+        new = html_mod.unescape(prev)
+        if new == prev:
+            break
+        prev = new
+    return prev
+
+
+def clean_text_line(text):
+    """純文字行清理：解碼 entities＋剝走殘留 tag 形狀字串＋收窄空白。"""
+    text = unescape_text_deep(text)
+    text = _TAGLIKE_RE.sub(" ", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def fix_fragment_entities(fragment):
+    """HTML 片段入面淨係解碼文字節點嘅 entities，唔掂屬性值。"""
+    parts = re.split(r"(<[^>]+>)", fragment)
+    return "".join(
+        part if part.startswith("<") else unescape_text_deep(part)
+        for part in parts
+    )
 
 
 def _text_of(fragment):
@@ -325,6 +369,17 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         pos = m.end()
     out.append(body[pos:])
     body = "".join(out)
+    body = re.sub(
+        r"<p\b[^>]*>.*?</p\s*>",
+        lambda m: re.sub(
+            r"(<p\b[^>]*>)(.*)(</p\s*>)",
+            lambda mm: mm.group(1) + fix_fragment_entities(mm.group(2)) + mm.group(3),
+            m.group(0),
+            flags=re.S,
+        ),
+        body,
+        flags=re.S,
+    )
     if ads:
         divider = "" if AD_DIVIDER in body else AD_DIVIDER + "\n"
         body = body.rstrip() + "\n" + divider + "\n".join(ads) + "\n"

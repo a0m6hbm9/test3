@@ -26,10 +26,12 @@ from feed_clean import (  # noqa: E402
     _crossdup_threshold,
     clean_article_html,
     classify,
+    clean_text_line,
     crossdup_srcs,
     crossdup_texts,
     real_src,
     unescape_feed_xml,
+    unescape_text_deep,
 )
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -80,7 +82,7 @@ def _crossdup_texts(slug, articles):
     for art in articles:
         seen = set()
         for line in art["lines"]:
-            if line.startswith(IMAGE_LINE_PREFIX) or line.startswith("## ["):
+            if line.startswith(IMAGE_LINE_PREFIX) or line.startswith("## "):
                 continue
             text = re.sub(r"\s+", " ", line.strip())
             if len(text) >= TEXT_CROSSDUP_MIN_LEN and text not in seen:
@@ -124,15 +126,26 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                     continue
             out.append(line)
         else:
-            text = re.sub(r"\s+", " ", line.strip())
+            stripped = line.strip()
+            if stripped.startswith("## ") or META_LINE_RE.match(stripped):
+                fixed = unescape_text_deep(stripped)
+                if fixed != stripped:
+                    out.append(fixed)
+                else:
+                    out.append(line)
+                continue
+            fixed = clean_text_line(line)
+            if not fixed:
+                continue
+            text = fixed
             verdict = classify(slug, "text", text)
             if verdict == "junk" or (drop_texts and text in drop_texts):
                 continue
             if verdict == "ad":
-                if line not in ads:
-                    ads.append(line)
+                if text not in ads:
+                    ads.append(text)
                 continue
-            out.append(line)
+            out.append(fixed)
     cleaned = []
     prev_blank = False
     for line in out:
@@ -158,13 +171,13 @@ def _clean_markdown(slug, path):
     lines = text.splitlines()
     header = []
     i = 0
-    while i < len(lines) and not lines[i].startswith("## ["):
+    while i < len(lines) and not lines[i].startswith("## "):
         header.append(lines[i])
         i += 1
     articles = []
     cur = None
     for line in lines[i:]:
-        if line.startswith("## ["):
+        if line.startswith("## "):
             if cur is not None:
                 articles.append(cur)
             cur = {"head": [], "lines": [line]}
@@ -221,6 +234,23 @@ def _clean_rss(slug, path):
         )
 
     raw = re.sub(r"\0CLEAN(\d+)\0", _put, raw)
+
+    def _clean_desc(m):
+        inner = m.group(2)
+        cdata = re.match(r"^\s*<!\[CDATA\[(.*)\]\]>\s*$", inner, re.S)
+        if not cdata:
+            return m.group(0)
+        text = cdata.group(1).replace("]]]]><![CDATA[>", "]]>")
+        if re.search(r"<(p|img|br|div|html|body)\b", text, re.I):
+            cleaned = html_mod.escape(
+                clean_article_html(slug, text, drop_srcs=drop_srcs, drop_texts=drop_texts),
+                quote=False,
+            )
+        else:
+            cleaned = html_mod.escape(unescape_text_deep(html_mod.unescape(text)), quote=False)
+        return m.group(1) + cleaned + m.group(3)
+
+    raw = re.sub(r"(<description>)(.*?)(</description>)", _clean_desc, raw, flags=re.S)
     raw = unescape_feed_xml(raw)
     ET.fromstring(raw)
     with open(path, "w", encoding="utf-8") as handle:
@@ -233,6 +263,7 @@ def main():
     md_files = sorted(glob.glob(os.path.join(FEEDS_DIR, "*.md")))
     if slugs:
         md_files = [p for p in md_files if os.path.splitext(os.path.basename(p))[0] in slugs]
+    md_files = [p for p in md_files if os.path.basename(p) != "README.md"]
     for md_path in md_files:
         slug = os.path.splitext(os.path.basename(md_path))[0]
         xml_path = os.path.join(FEEDS_DIR, slug + ".xml")
