@@ -16,7 +16,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非物质文化遗产名录](https://cn.akp.gov.kh/post/detail/365)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -40,7 +40,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[中国向班迭棉吉省洪灾灾民捐赠紧急粮食援助 420户受灾家庭获援](https://cn.akp.gov.kh/post/detail/364)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -76,7 +76,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式](https://cn.akp.gov.kh/post/detail/363)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -118,7 +118,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[特佐和平博物馆将保护柬埔寨历史并弘扬和平文化](https://cn.akp.gov.kh/post/detail/362)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -176,7 +176,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁保护和传承文化遗产](https://cn.akp.gov.kh/post/detail/361)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -198,7 +198,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[申遗成功！高棉传统婚礼走向国际舞台](https://cn.akp.gov.kh/post/detail/360)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -234,7 +234,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[柬埔寨传统高棉婚礼获联合国教科文组织非物质文化遗产认可](https://cn.akp.gov.kh/post/detail/359)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -288,7 +288,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[高棉婚礼传统：代代相传的活态文化遗产](https://cn.akp.gov.kh/post/detail/358)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -328,7 +328,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[参议院主席：12月2日阵线和1月7日胜利为柬埔寨今日的发展进步奠定了基础](https://cn.akp.gov.kh/post/detail/357)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -368,7 +368,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[洪玛奈总理下令紧急采取行动，营救被骗至海外工作的柬埔寨公民](https://cn.akp.gov.kh/post/detail/356)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -402,7 +402,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[柬中高度评价排雷合作成果 续深化民生与安全领域协作](https://cn.akp.gov.kh/post/detail/1)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -452,7 +452,7 @@ Single Featured Post
 
 洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[汪文斌大使向2108户流离失所家庭提供援助物资](https://cn.akp.gov.kh/post/detail/74)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -498,7 +498,7 @@ Single Featured Post
 
 洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[洪玛奈首相会见亚投行行长兼董事会主席](https://cn.akp.gov.kh/post/detail/60)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -550,7 +550,7 @@ Single Featured Post
 
 洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为](https://cn.akp.gov.kh/post/detail/58)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -598,7 +598,7 @@ Single Featured Post
 
 洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[碧占莫妮夫人向磅清扬省烈士家属移交新居](https://cn.akp.gov.kh/post/detail/35)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -644,7 +644,7 @@ Single Featured Post
 
 洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[洪森亲王会见法语国家国际组织秘书长](https://cn.akp.gov.kh/post/detail/27)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -688,7 +688,7 @@ Single Featured Post
 
 洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[洪玛奈首相会见新任联合国驻柬协调员](https://cn.akp.gov.kh/post/detail/26)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -736,7 +736,7 @@ Single Featured Post
 
 洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[洪玛奈首相出席和平委员会会议](https://cn.akp.gov.kh/post/detail/16)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
@@ -788,6 +788,6 @@ Single Featured Post
 
 洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0%2F&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[外交部向外国使节通报打击网络犯罪行动情况](https://cn.akp.gov.kh/post/detail/15)｜授權：版權屬柬埔寨新聞社（AKP）所有

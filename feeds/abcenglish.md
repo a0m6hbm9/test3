@@ -1,10 +1,20 @@
-## Fortescue a step closer to building outback data centre
+## Brick wall falls on popular Sydney cafe, cars during mid-morning rush
+
+*2026-12-07｜Eden  Regan*
+
+A popular Sydney cafe remains cordoned off after a 30 metre brick wall collapsed onto a section of the building and several parked cars.
+
+> 原文出處：[Brick wall falls on popular Sydney cafe, cars during mid-morning rush](https://www.abc.net.au/news/2026-12-07/brick-wall-collapses-on-popular-sydney-cafe/107472106)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Fortescue's plans for outback data centre move a step closer
 
 *2026-12-07｜Alistair Bates*
 
 Andrew Forrest's AI ambitions move closer to reality as Fortescue secures environmental approval for its first data centre in Western Australia's Pilbara.
 
-> 原文出處：[Fortescue a step closer to building outback data centre](https://www.abc.net.au/news/2026-12-07/fortescue-environmental-approval-for-solomon-data-centre/107471022)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Fortescue's plans for outback data centre move a step closer](https://www.abc.net.au/news/2026-12-07/fortescue-environmental-approval-for-solomon-data-centre/107471022)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ Glenn Gary Cameron sexually attacked eight women on nights between 1991 and 1993
 A 34-year-old man has been charged with one count of murder after human remains were found at a property south-east of Melbourne on Saturday.
 
 > 原文出處：[Man charged with murder after human remains found in Victoria's south-east](https://www.abc.net.au/news/2026-12-07/man-charged-with-murder-after-human-remains-found-lang-lang/107468800)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Need ideas for your Christmas menu? Try these 10 recipes
-
-*2026-12-07｜Jo Joyce*
-
-Whatever your Christmas looks like, we have something for you, from the perfect centrepiece to easy picnic-style food you can make in advance.
-
-> 原文出處：[Need ideas for your Christmas menu? Try these 10 recipes](https://www.abc.net.au/news/2026-12-07/need-ideas-for-your-christmas-menu-try-these-10-recipes/107447830)｜授權：版權屬澳洲廣播公司（ABC）及公眾

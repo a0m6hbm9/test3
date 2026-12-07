@@ -4326,7 +4326,7 @@ Sam说：希望这次大会就像中国共产党第一次代表大会一样，�
 
 “我始终把跨性别议题放在整个LGBT的大议题之下。我觉得LGBT议题属于一个大的性别议题的范畴。跨性别议题当然有它的特殊性，但更多是一个细分的领域。可能跨性别社群有一些敏感点和特有的社群文化，但总的来说，大家争取的东西是一样的，就是性别平等。”芷津这样总结。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5feac89c-d7d5-44ab-b324-b472a636feda.tif&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5feac89c-d7d5-44ab-b324-b472a636feda.tif&q=75)
 
 一面是越发收紧的红线，另一面是热情高涨的社群与公众，一些活动家觉得窒息疲惫，但另一些觉得仍然可以大展宏图，中国LGBT运动就这样走到了2019年的年底。新冠肺炎疫情在中国武汉爆发，一时间整个国家似乎按下了暂停键，而以疫情防控为由，中国政府也大幅加深了社会控制，即便疫情结束也仍然持续高压的监管手段，中国公民社会迎来了前所未有的寒冬。
 
@@ -4348,7 +4348,7 @@ Sam说：希望这次大会就像中国共产党第一次代表大会一样，�
 
 在内外交困之下，中国同志组织迎来了巨大的挫折。2020年8月，上海骄傲节宣布终止一切未来活动，停止运作；2021年7月，包括成立超过十六年的复旦大学知和社在内的近30个高校性少数组织的微信公众号，在一夜之间被关停，成为“未命名公众号”；2021年11月，中国同志平等权益促进会（权促会）宣布停止运作；2023年5月，中国最大的LGBTQ组织，北京同志中心宣布停止运作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F15234b36-469b-45c7-ab78-964da41a5e79.tif&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F15234b36-469b-45c7-ab78-964da41a5e79.tif&q=75)
 
 未来可能会怎么样？多数受访者聊到这里，都会流露出遗憾和犹豫。大家的遗憾直指大环境，“不是我们做得不够，而是环境里的不可抗力所致。”
 

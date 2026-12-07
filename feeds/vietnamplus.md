@@ -382,11 +382,11 @@
 
 在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。
 
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
 
-凝聚全球越南智慧：健全机制推动科技合作走深走实
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
 
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
 > 原文出處：[第十六届国会第二次会议：正式新增两个法定带薪节假日](https://zh.vietnamplus.vn/article-post271528.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -500,33 +500,17 @@
 
 
 ---
-## 保护和发挥昆岛自然价值
-
-*2026-12-06*
-
-胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
-
-![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
-
-嘉莱省全力筹备2027年APEC高官会议
-
-从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
-
-> 原文出處：[保护和发挥昆岛自然价值](https://zh.vietnamplus.vn/article-post272121.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 促进胡志明市与瓦努阿图伙伴的合作
 
 *2026-12-04*
 
 12月4日，胡志明市人民委员会主席黎国峰会见了正在对越南进行正式访问的瓦努阿图总理乔撤姆·纳帕特（Jotham Napat）及夫人。
 
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
 
-凝聚全球越南智慧：健全机制推动科技合作走深走实
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
 
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
 > 原文出處：[促进胡志明市与瓦努阿图伙伴的合作](https://zh.vietnamplus.vn/article-post272102.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -545,6 +529,22 @@
 对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
 
 > 原文出處：[越南政府总理黎明兴： VSIP是两国关系发展的生动见证](https://zh.vietnamplus.vn/article-post272065.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国内航空公司建议推迟隆城机场投运时间
+
+*2026-12-03*
+
+三家越南国内航空公司（越南航空、越捷航空、越游航空）已向有关单位致函，就调整隆城国际航空港（简称隆城机场）的投入运营时间提出意见。
+
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
+
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
+
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
+
+> 原文出處：[越南国内航空公司建议推迟隆城机场投运时间](https://zh.vietnamplus.vn/article-post272063.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -650,22 +650,6 @@
 
 
 ---
-## 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
-
-*2026-12-06*
-
-在2026年嘉莱国家旅游年，嘉莱省接待游客约达1600万人次，同比增长29%，旅游总收入预计达36.1万亿越盾，同比增长24.5%。这是越南文化体育与旅游部12月6日同嘉莱省人民委员会联合举行的2026年嘉莱国家旅游年总结会议上提供的消息。
-
-![曼谷—岘港直达航线开通仪式。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjzNZaPPeQ7RJB57Ys0s4GmJMEDNYE0AaSGUAQ1dDzy5jdZeOjsSyFI9cvWArG3-khpKRp0x57fGPI1TTlaWATKQNLSYsk7JocW-DONG7p34EjssKMwaXJ7NmudqCCZRNkDMffOv2NmtBzuzwUpZL87o%2Fvnanet_potal-da-nang-tang-cuong-ket-noi-hang-khong-mo-rong-thi-truong-khach-duong-dai-9190683.jpg.avif&q=75)
-
-泰国国家航空公司正式开通曼谷—岘港直达航线
-
-12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
-
-> 原文出處：[2026年国家旅游年: 嘉莱省接待游客同比增长近30%](https://zh.vietnamplus.vn/article-post272162.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 文化特色赋能社区旅游发展
 
 *2026-12-05*
@@ -714,6 +698,22 @@
 
 
 ---
+## 安江省旅游业积极筹备服务2027年APEC会议
+
+*2026-12-04*
+
+2026年前11月，安江省旅游总收入超过68.268万亿越盾（约合人民币179.6亿元），同比增长34.2%；游客人数增长16.8%。这一成绩为该省筹备2027年APEC年相关活动所需的基础设施、人力资源和服务质量提供了更多资源。
+
+![曼谷—岘港直达航线开通仪式。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjzNZaPPeQ7RJB57Ys0s4GmJMEDNYE0AaSGUAQ1dDzy5jdZeOjsSyFI9cvWArG3-khpKRp0x57fGPI1TTlaWATKQNLSYsk7JocW-DONG7p34EjssKMwaXJ7NmudqCCZRNkDMffOv2NmtBzuzwUpZL87o%2Fvnanet_potal-da-nang-tang-cuong-ket-noi-hang-khong-mo-rong-thi-truong-khach-duong-dai-9190683.jpg.avif&q=75)
+
+泰国国家航空公司正式开通曼谷—岘港直达航线
+
+12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
+
+> 原文出處：[安江省旅游业积极筹备服务2027年APEC会议](https://zh.vietnamplus.vn/article-post272096.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 英勇救人之举及感人故事引发国际媒体广泛关注
 
 *2026-12-07*
@@ -743,6 +743,22 @@
 从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
 
 > 原文出處：[越南国家主席向冲入铁轨救人的男子授予勇敢勋章](https://zh.vietnamplus.vn/article-post272159.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## “儿童国会”第三次模拟会议开幕 聚焦建设安全友好的数字环境
+
+*2026-12-05*
+
+“儿童国会”第三次模拟会议于2026年12月5日上午在国会大厦延洪大会堂开幕，来自越南全国34个省市的320名儿童代表参加。
+
+![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+
+嘉莱省全力筹备2027年APEC高官会议
+
+从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+
+> 原文出處：[“儿童国会”第三次模拟会议开幕 聚焦建设安全友好的数字环境](https://zh.vietnamplus.vn/article-post272131.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -856,11 +872,11 @@
 
 值此越南全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行。越共中央总书记、国家主席、中央军委书记苏林出席活动。
 
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
 
-凝聚全球越南智慧：健全机制推动科技合作走深走实
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
 
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
 > 原文出處：[越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会](https://zh.vietnamplus.vn/article-post272150.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

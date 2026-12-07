@@ -334,9 +334,9 @@ Latest Tab Most Popular Tab
 
 越南和中国共同构建和平、稳定、尊重法律的海域
 
-越南一贯尊重缅甸的独立、主权、统一和领土完整
-
 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
+
+越南一贯尊重缅甸的独立、主权、统一和领土完整
 
 国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
 
@@ -347,8 +347,6 @@ Latest Tab Most Popular Tab
 嘉莱省为2027年APEC非正式高官会做好准备
 
 柬埔寨首相抵达河内，出席CLMV 12峰会和ACMECS 11峰会
-
-2026年越南国际防务展将展出现代化武器、装备和技术
 
 > 原文出處：[2026/12/04](https://vovworld.vn/zh-CN/yizhouyinpin/20261204-2485417.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
@@ -470,30 +468,6 @@ Latest Tab Most Popular Tab
 
 
 ---
-## 朝鲜最高领导人金正恩将对中国进行国事访问
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11_am_13_0.jpg&q=75)
-
-朝鲜最高领导人金正恩将对中国进行国事访问
-
-星期一, 14:20, 30/11/2026
-
-[VOVWORLD] - 中共中央对外联络部发言人11月30日上午发表声明称，朝鲜劳动党总书记、国务委员会委员长金正恩将对中国进行国事访问。
-
-中国政协主席王沪宁在朝鲜领导人金正恩访问丹东期间接见了他
-
-当天，朝鲜民主主义人民共和国通讯社——朝中社也发布了此次访问的消息。但双方均未公布具体的访问时间和行程安排。
-
-这将是中朝两国领导人今年的第二次会晤，此前中国国家主席习近平于2026年6月对平壤进行国事访问。此外，此次访问是在11月19日中俄美三国领导人在中国深圳举行三方会晤之后进行的。在这次会晤中，三国发表了四点和平宣言，内容涵盖联合国改革、能源合作、尊重主权和防止核战争等。
-
-在此背景下，观察人士认为金正恩此次访问将聚焦美朝关系、核问题以及东北亚安全局势。一些分析人士指出，北京可能会于12月14日至15日在迈阿密举行的二十国集团峰会上向美国转达平壤的立场。（完）
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[朝鲜最高领导人金正恩将对中国进行国事访问](https://vovworld.vn/zh-CN/xinwen/chaoxianzuigaolingdaorenjinzhengenjiangduizhongguojinxingguoshifangwen-2484175.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 2026/11/28
 
 星期六, 20:26, 28/11/2026
@@ -534,6 +508,46 @@ Latest Tab Most Popular Tab
 
 
 ---
+## 朝鲜最高领导人金正恩将对中国进行国事访问
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11_am_13_0.jpg&q=75)
+
+朝鲜最高领导人金正恩将对中国进行国事访问
+
+星期一, 14:20, 30/11/2026
+
+[VOVWORLD] - 中共中央对外联络部发言人11月30日上午发表声明称，朝鲜劳动党总书记、国务委员会委员长金正恩将对中国进行国事访问。
+
+中国政协主席王沪宁在朝鲜领导人金正恩访问丹东期间接见了他
+
+当天，朝鲜民主主义人民共和国通讯社——朝中社也发布了此次访问的消息。但双方均未公布具体的访问时间和行程安排。
+
+这将是中朝两国领导人今年的第二次会晤，此前中国国家主席习近平于2026年6月对平壤进行国事访问。此外，此次访问是在11月19日中俄美三国领导人在中国深圳举行三方会晤之后进行的。在这次会晤中，三国发表了四点和平宣言，内容涵盖联合国改革、能源合作、尊重主权和防止核战争等。
+
+在此背景下，观察人士认为金正恩此次访问将聚焦美朝关系、核问题以及东北亚安全局势。一些分析人士指出，北京可能会于12月14日至15日在迈阿密举行的二十国集团峰会上向美国转达平壤的立场。（完）
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[朝鲜最高领导人金正恩将对中国进行国事访问](https://vovworld.vn/zh-CN/xinwen/chaoxianzuigaolingdaorenjinzhengenjiangduizhongguojinxingguoshifangwen-2484175.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 越南政府总理黎明兴欢迎出席柬埔寨-老挝-缅甸-越南（CLMV）峰会的各国领导人
+
+[VOVWORLD] - 越南政府总理黎明兴11月28日下午在河内主持仪式，欢迎出席第12届柬埔寨-老挝-缅甸-越南（CLMV）合作峰会的各国政府领导人。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F28.11-amc_23.png&q=75)
+
+越南作为2026年柬埔寨-老挝-缅甸-越南（CLMV）合作机制轮值主席国，主持召开第12届CLMV峰会，并与伊洛瓦底江-湄南河-湄公河经济合作机制（ACMECS）轮值主席国——缅甸协调，共同筹办第十一届ACMECS峰会。
+
+当天下午，第12届越老柬缅峰会（CLMV 12）后，第11届伊洛瓦底江—湄南河—湄公河经济合作战略峰会（ACMECS 11）也在河内召开。越南政府总理黎明兴、缅甸联邦共和总统敏昂莱、柬埔寨王国首相洪马奈、老挝人民民主共和国总理沙伦赛·贡马西、泰国总理阿努丁·占维拉古、东盟秘书长高金洪以及地区伙伴和国际组织代表出席会议。
+
+以“对接越老柬缅峰会——发挥潜力——共建繁荣未来”为主题的第十二届柬埔寨、老挝、缅甸和越南（CLMV）峰会重点讨论了以下关键议题：加强CLMV集团内部以及CLMV与区域外伙伴之间的经济互联互通；有效调动资源，推动合作取得突破。预计越南政府总理黎明兴和CLMV成员国领导人将发表联合声明，为下一阶段的合作指明方向，并提出促进整体合作和各国发展的重要举措。（完）
+
+> 原文出處：[越南政府总理黎明兴欢迎出席柬埔寨-老挝-缅甸-越南（CLMV）峰会的各国领导人](https://vovworld.vn/zh-CN/xinwen/yuenanzhengfuzonglilimingxinghuanyingchuxijianbuzhai-laowo-miandian-2483855.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 越中国际贸易旅游博览会开幕
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F29.11-am-5-khai_mac_hoi_cho.jpg&q=75)
@@ -551,22 +565,6 @@ Latest Tab Most Popular Tab
 Audio Player Latest Section Popular Section
 
 > 原文出處：[越中国际贸易旅游博览会开幕](https://vovworld.vn/zh-CN/xinwen/yuezhongguojimaoyiluyoubolanhuikaimu-2484071.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 越南政府总理黎明兴欢迎出席柬埔寨-老挝-缅甸-越南（CLMV）峰会的各国领导人
-
-[VOVWORLD] - 越南政府总理黎明兴11月28日下午在河内主持仪式，欢迎出席第12届柬埔寨-老挝-缅甸-越南（CLMV）合作峰会的各国政府领导人。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F28.11-amc_23.png&q=75)
-
-越南作为2026年柬埔寨-老挝-缅甸-越南（CLMV）合作机制轮值主席国，主持召开第12届CLMV峰会，并与伊洛瓦底江-湄南河-湄公河经济合作机制（ACMECS）轮值主席国——缅甸协调，共同筹办第十一届ACMECS峰会。
-
-当天下午，第12届越老柬缅峰会（CLMV 12）后，第11届伊洛瓦底江—湄南河—湄公河经济合作战略峰会（ACMECS 11）也在河内召开。越南政府总理黎明兴、缅甸联邦共和总统敏昂莱、柬埔寨王国首相洪马奈、老挝人民民主共和国总理沙伦赛·贡马西、泰国总理阿努丁·占维拉古、东盟秘书长高金洪以及地区伙伴和国际组织代表出席会议。
-
-以“对接越老柬缅峰会——发挥潜力——共建繁荣未来”为主题的第十二届柬埔寨、老挝、缅甸和越南（CLMV）峰会重点讨论了以下关键议题：加强CLMV集团内部以及CLMV与区域外伙伴之间的经济互联互通；有效调动资源，推动合作取得突破。预计越南政府总理黎明兴和CLMV成员国领导人将发表联合声明，为下一阶段的合作指明方向，并提出促进整体合作和各国发展的重要举措。（完）
-
-> 原文出處：[越南政府总理黎明兴欢迎出席柬埔寨-老挝-缅甸-越南（CLMV）峰会的各国领导人](https://vovworld.vn/zh-CN/xinwen/yuenanzhengfuzonglilimingxinghuanyingchuxijianbuzhai-laowo-miandian-2483855.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -668,50 +666,6 @@ Latest Tab Most Popular Tab
 
 
 ---
-## 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F28.11-ams_17_0.jpg&q=75)
-
-广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
-
-星期六, 15:03, 28/11/2026
-
-[VOVWORLD] - 2026年卧云文化遗产周将于12月8日至19日在卧云寺和卧云禅村举行。
-
-本次活动由越南佛教协会广宁市执行委员会与卧云安子文化旅游股份公司联合举办。
-
-适值陈仁宗皇帝涅槃718周年并面向其诞辰768周年，本次文化遗产周将举办一系列纪念活动、研讨会、文化艺术交流和文化遗产体验活动。活动关注佛皇一生中的重要事件，旨在介绍和传播竹林佛教的历史、文化和思想价值，使遗产更贴近社区和当代生活。
-
-遗产周举办一系列文化、艺术和学术活动，其中包括：以“卧云圣夜”为主题的陈仁宗皇帝涅槃纪念仪式暨开幕式，仪式将在皇帝涅槃之时举行。此外，组委会还将举办书籍、照片、文献及文学艺术作品展览；以及多场关于陈仁宗皇帝生平事迹和卧云地区的研讨会、传统文化节、纪录片展映和艺术作品展。（完）
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝](https://vovworld.vn/zh-CN/xinwen/guangningsheng2026nianwoyunwenhuayichanzhou-jinianchenrenzonghuangdi-2483803.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 越南一贯尊重缅甸的独立、主权、统一和领土完整
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F29.11-am-13-vn_nhat_quan.jpg&q=75)
-
-越南一贯尊重缅甸的独立、主权、统一和领土完整
-
-星期日, 18:09, 29/11/2026
-
-[VOVWORLD] - 越南一贯尊重缅甸的独立、主权、统一和领土完整
-
-11月29日，越共中央总书记、国家主席苏林在河内会见前来出席第12届柬老缅越合作峰会（CLMV-12）和第11届伊洛瓦底江—湄南河—湄公河经济合作战略峰会（ACMECS-11）的缅甸总统敏昂莱。
-
-苏林建议两国加强企业对接，在符合各自需求和优势的新领域寻找合作机会，积极沟通、解决企业困难和障碍。希望双方推进文化合作和民间交流，为2027年越缅建立全面合作伙伴关系10周年纪念活动做好准备。苏林强调，越南一贯尊重缅甸独立、主权、统一和领土完整，支持由缅甸主导和引领的解决方案。
-
-敏昂莱表示，希望继续在CLMV和ACMECS机制中加强与越南合作。双方一致认为，两国还有许多共同研究、推动陆路和海路连接合作的机会，进而发挥各自国家潜力和优势，加强次区域各经济体之间的对接。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[越南一贯尊重缅甸的独立、主权、统一和领土完整](https://vovworld.vn/zh-CN/xinwen/yuenanyiguanzunzhongmiandiandedulizhuquantongyihelingtuwanzheng-2484073.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 2026/11/29
 
 星期日, 18:24, 29/11/2026
@@ -752,25 +706,47 @@ Latest Tab Most Popular Tab
 
 
 ---
-## 欧盟反对美国关于向中国出口芯片制造设备的法案
+## 越南一贯尊重缅甸的独立、主权、统一和领土完整
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-ams_16.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F29.11-am-13-vn_nhat_quan.jpg&q=75)
 
-欧盟反对美国关于向中国出口芯片制造设备的法案
+越南一贯尊重缅甸的独立、主权、统一和领土完整
 
-星期二, 17:38, 01/12/2026
+星期日, 18:09, 29/11/2026
 
-[VOVWORLD] - 欧盟反对美国关于向中国出口芯片制造设备的法案
+[VOVWORLD] - 越南一贯尊重缅甸的独立、主权、统一和领土完整
 
-11月30日，欧盟对美国国会目前正在审议的《硬件技术控制多边协同法案》（MATCH）表示关切，指出该法案可能迫使盟友按照华盛顿的要求，收紧对华出口芯片制造设备的限制。欧盟贸易委员马罗什·谢夫乔维奇在接受媒体采访时敦促华盛顿不要向欧洲施压，要求其限制此类对华出口。他对法案可能会对荷兰阿斯麦公司（ASML）造成直接打击表示关切。
+11月29日，越共中央总书记、国家主席苏林在河内会见前来出席第12届柬老缅越合作峰会（CLMV-12）和第11届伊洛瓦底江—湄南河—湄公河经济合作战略峰会（ACMECS-11）的缅甸总统敏昂莱。
 
-根据美国政府目前正在推动的一项提案，如果盟友未能实施与美国同样严格的出口管制标准，美国将有权阻止这些盟友企业所生产的特定高科技设备出口至中国。
+苏林建议两国加强企业对接，在符合各自需求和优势的新领域寻找合作机会，积极沟通、解决企业困难和障碍。希望双方推进文化合作和民间交流，为2027年越缅建立全面合作伙伴关系10周年纪念活动做好准备。苏林强调，越南一贯尊重缅甸独立、主权、统一和领土完整，支持由缅甸主导和引领的解决方案。
 
-与此同时，法国贸易部长尼古拉·福里西耶表示，如果该法案获得通过，欧盟不排除采取报复性措施的可能。
+敏昂莱表示，希望继续在CLMV和ACMECS机制中加强与越南合作。双方一致认为，两国还有许多共同研究、推动陆路和海路连接合作的机会，进而发挥各自国家潜力和优势，加强次区域各经济体之间的对接。
 
 Audio Player Latest Section Popular Section
 
-> 原文出處：[欧盟反对美国关于向中国出口芯片制造设备的法案](https://vovworld.vn/zh-CN/xinwen/oumengfanduimeiguoguanyuxiangzhongguochukouxinpianzhizaoshebeidefaan-2484583.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+> 原文出處：[越南一贯尊重缅甸的独立、主权、统一和领土完整](https://vovworld.vn/zh-CN/xinwen/yuenanyiguanzunzhongmiandiandedulizhuquantongyihelingtuwanzheng-2484073.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F28.11-ams_17_0.jpg&q=75)
+
+广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
+
+星期六, 15:03, 28/11/2026
+
+[VOVWORLD] - 2026年卧云文化遗产周将于12月8日至19日在卧云寺和卧云禅村举行。
+
+本次活动由越南佛教协会广宁市执行委员会与卧云安子文化旅游股份公司联合举办。
+
+适值陈仁宗皇帝涅槃718周年并面向其诞辰768周年，本次文化遗产周将举办一系列纪念活动、研讨会、文化艺术交流和文化遗产体验活动。活动关注佛皇一生中的重要事件，旨在介绍和传播竹林佛教的历史、文化和思想价值，使遗产更贴近社区和当代生活。
+
+遗产周举办一系列文化、艺术和学术活动，其中包括：以“卧云圣夜”为主题的陈仁宗皇帝涅槃纪念仪式暨开幕式，仪式将在皇帝涅槃之时举行。此外，组委会还将举办书籍、照片、文献及文学艺术作品展览；以及多场关于陈仁宗皇帝生平事迹和卧云地区的研讨会、传统文化节、纪录片展映和艺术作品展。（完）
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝](https://vovworld.vn/zh-CN/xinwen/guangningsheng2026nianwoyunwenhuayichanzhou-jinianchenrenzonghuangdi-2483803.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -795,6 +771,28 @@ Audio Player Latest Section Popular Section
 Audio Player Latest Section Popular Section
 
 > 原文出處：[国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案](https://vovworld.vn/zh-CN/xinwen/guojixingshifayuankaitingshenlifeilubinqianzongtongluodeligeduteertean-2484439.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 欧盟反对美国关于向中国出口芯片制造设备的法案
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-ams_16.jpg&q=75)
+
+欧盟反对美国关于向中国出口芯片制造设备的法案
+
+星期二, 17:38, 01/12/2026
+
+[VOVWORLD] - 欧盟反对美国关于向中国出口芯片制造设备的法案
+
+11月30日，欧盟对美国国会目前正在审议的《硬件技术控制多边协同法案》（MATCH）表示关切，指出该法案可能迫使盟友按照华盛顿的要求，收紧对华出口芯片制造设备的限制。欧盟贸易委员马罗什·谢夫乔维奇在接受媒体采访时敦促华盛顿不要向欧洲施压，要求其限制此类对华出口。他对法案可能会对荷兰阿斯麦公司（ASML）造成直接打击表示关切。
+
+根据美国政府目前正在推动的一项提案，如果盟友未能实施与美国同样严格的出口管制标准，美国将有权阻止这些盟友企业所生产的特定高科技设备出口至中国。
+
+与此同时，法国贸易部长尼古拉·福里西耶表示，如果该法案获得通过，欧盟不排除采取报复性措施的可能。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[欧盟反对美国关于向中国出口芯片制造设备的法案](https://vovworld.vn/zh-CN/xinwen/oumengfanduimeiguoguanyuxiangzhongguochukouxinpianzhizaoshebeidefaan-2484583.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -878,22 +876,6 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 特朗普反对以色列对伊朗发动新的袭击
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_10.jpg&q=75)
-
-星期二, 11:40, 01/12/2026
-
-[VOVWORLD] - 特朗普反对以色列对伊朗发动新的袭击
-
-美国总统唐纳德·特朗普11月30日表示，他不支持以色列恢复对伊朗的攻击。特朗普总统指出，在就进一步的军事行动做出任何决定之前，应先明确以色列新政府的构成。特朗普是在以色列组建新政府的谈判进入关键阶段之际讲这番话的。以色列“亚沙尔”（Yashar）党领导人、同时也是总理内塔尼亚胡政治对手的加迪·艾森科特（Gadi Eisenkot）当天对美国总统的立场表示支持，并强调在发动任何大规模军事行动之前，必须先在国内达成广泛共识。 关于中东局势，在以色列宣布允许在加沙地带进行“国际稳定部队”（ISF）的试点部署后，哈马斯当天呼吁在加沙实现“真正停火”。哈马斯在声明中主张，应允许一个由巴勒斯坦技术官僚组成的委员会接管加沙的日常行政管理工作，同时要求以色列结束对该地区的封锁。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[特朗普反对以色列对伊朗发动新的袭击](https://vovworld.vn/zh-CN/xinwen/telangpufanduiyiselieduiyilangfadongxindexiji-2484437.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 柬埔寨首相抵达河内，出席CLMV 12峰会和ACMECS 11峰会
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F28.11-fms_4.jpg&q=75)
@@ -916,25 +898,39 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 2026年越南国际防务展将展出现代化武器、装备和技术
+## 特朗普反对以色列对伊朗发动新的袭击
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-30-11-fm-05_0.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_10.jpg&q=75)
 
-2026年越南国际防务展将展出现代化武器、装备和技术
+星期二, 11:40, 01/12/2026
 
-星期一, 11:28, 30/11/2026
+[VOVWORLD] - 特朗普反对以色列对伊朗发动新的袭击
 
-[VOVWORLD] - 第三届越南国际防务展将于12月10日至13日在河内嘉林机场举行。此次展会由国防部主办，旨在展示越南在武器装备领域取得的成就和技术进步。
-
-关于展览展出的武器装备和技术，组委会表示，展会将分为五个展区：防空和空军系统及装备；海军系统及装备；陆军系统及装备；安全系统及装备；高科技系统及其他领域。
-
-其中，一些值得关注的国防产品包括：潜艇、军舰、无人水下航行器和潜水器；多管火箭炮系统、高射炮、地对地导弹、反坦克导弹、坦克、装甲车辆；战斗机、直升机、遥控飞机、无人机系统；反恐和国土安全系统；救援、救济、灾害应对和执法系统、设备和服务。
-
-展览将于12月12日13时至17时以及12月13日9时至15时向公众开放。（完）
+美国总统唐纳德·特朗普11月30日表示，他不支持以色列恢复对伊朗的攻击。特朗普总统指出，在就进一步的军事行动做出任何决定之前，应先明确以色列新政府的构成。特朗普是在以色列组建新政府的谈判进入关键阶段之际讲这番话的。以色列“亚沙尔”（Yashar）党领导人、同时也是总理内塔尼亚胡政治对手的加迪·艾森科特（Gadi Eisenkot）当天对美国总统的立场表示支持，并强调在发动任何大规模军事行动之前，必须先在国内达成广泛共识。 关于中东局势，在以色列宣布允许在加沙地带进行“国际稳定部队”（ISF）的试点部署后，哈马斯当天呼吁在加沙实现“真正停火”。哈马斯在声明中主张，应允许一个由巴勒斯坦技术官僚组成的委员会接管加沙的日常行政管理工作，同时要求以色列结束对该地区的封锁。
 
 Audio Player Latest Section Popular Section
 
-> 原文出處：[2026年越南国际防务展将展出现代化武器、装备和技术](https://vovworld.vn/zh-CN/xinwen/2026nianyuenanguojifangwuzhanjiangzhanchuxiandaihuawuqizhuangbeihejishu-2484144.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+> 原文出處：[特朗普反对以色列对伊朗发动新的袭击](https://vovworld.vn/zh-CN/xinwen/telangpufanduiyiselieduiyilangfadongxindexiji-2484437.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 红海沿岸港口和霍尔木兹海峡紧张局势升级
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30-11-fm-08.jpg&q=75)
+
+星期一, 13:33, 30/11/2026
+
+[VOVWORLD] - 沙特阿拉伯主导的联军29日呼吁平民从也门拉斯伊萨港撤离。胡塞武装随后威胁袭击吉达港和沙特阿拉伯红海沿岸其他港口。
+
+霍尔木兹海峡 图自: THX/TTXVN
+
+拉斯伊萨的警告是在联军宣布拦截一枚胡塞武装向首都利雅得发射的导弹数小时后发出的。最新事态加剧了也门冲突扩大的风险，同时引发了对红海和曼德海峡地区海上安全的更多担忧——曼德海峡是连接地中海与印度洋的海上运输通道的关键环节。
+
+与此同时，在霍尔木兹海峡，伊朗伊斯兰革命卫队海军29日表示，两艘油轮触雷，其中一艘载有超过200万桶原油的大型油轮在阿曼哈萨卜港以北触雷。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[红海沿岸港口和霍尔木兹海峡紧张局势升级](https://vovworld.vn/zh-CN/xinwen/honghaiyanangangkouhehuoermuzihaixiajinzhangjushishengji-2484161.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---

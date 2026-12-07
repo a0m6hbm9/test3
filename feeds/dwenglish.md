@@ -1,8 +1,18 @@
+## Germany: 'White Tiger' online abuser gets over 9 years in jail
+
+*2026-12-07*
+
+A German-Iranian man has been convicted of abusing children and young people online, causing one to kill themselves.
+
+> 原文出處：[Germany: 'White Tiger' online abuser gets over 9 years in jail](https://www.dw.com/en/germany-white-tiger-online-abuser-gets-over-9-years-in-jail/a-80157407?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Malaysia confirms MH370 search has resumed
 
 *2026-12-07*
 
-The search for the flight, which went missing 13 years ago, will be held over a period of 60 days. It is being carried out a private US and UK-based firm with the understanding of the Malaysian government.
+The search for the flight, which went missing over a decade ago, will be held over a period of 60 days. It is being carried out by a private US and UK-based firm with the understanding of the Malaysian government.
 
 > 原文出處：[Malaysia confirms MH370 search has resumed](https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -185,16 +195,6 @@ People around the world are having less sex and fewer children. Researchers beli
 Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.
 
 > 原文出處：[Germany is desperately seeking its fighter jet of the future](https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Barrow seeking third term in Gambia's presidential election
-
-*2026-12-06*
-
-Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.
-
-> 原文出處：[Barrow seeking third term in Gambia's presidential election](https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

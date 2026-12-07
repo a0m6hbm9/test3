@@ -1,3 +1,81 @@
+## 黄笃荣强调砂盟政治实力 关系砂争取MA63权益 - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-4.57.38-PM.jpeg&q=75)
+
+（古晋7日讯）砂盟浮罗岸区候选人黄笃荣表示，维持砂盟强大与稳定的政治力量，有助于砂政府在与联邦政府谈判时掌握更有利筹码，进一步争取1963年大马建国契约（MA63）所赋予砂权益。
+
+黄笃荣今日发文告指出，行动党前万宜区国会议员王建民发表的文章，引出了一个值得探讨的问题，即反对党除了在议会发声，还能在推动砂发展及争取权益方面作出哪些实质贡献。
+
+他引述王建民的文章指出，后者早在2023年便曾建议砂行动党领导层，善用该党在联邦政府及槟城和雪兰莪的执政资源，协助推动砂发展，惟有关建议并未获得积极回应。
+
+“砂行动党既然在多项宏观政策上认同砂盟发展方向，却在选举期间强调反对党监督与制衡角色，所以我非常质疑该党的政治立场。”
+
+黄笃荣指出，本土政党与总部设在西马的全国性政党，在组织架构及决策机制上存在差异。
+
+他认为，当砂与联邦政府在资源分配及自主权方面出现分歧时，本土政党能更自主地作出决定，优先维护砂利益。
+
+“争取砂权益是一项长期且艰巨工作，涉及法律、财政、资源管理及行政权限等多领域，需要专业研究、持续谈判及后续跟进。”
+
+他认为，若砂盟在砂立法议会的政治力量受到削弱，可能影响砂政府与联邦政府的谈判筹码。
+
+黄笃荣也强调，争取砂权益与落实政府问责并不矛盾。执政阵营人民代议士同样能在政策制定阶段反映民意，并对资源管理、财政开支及工程进度进行监督，确保相关资源真正用于教育、医疗、基础设施及人民福利。
+
+谈及浮罗岸发展，黄笃荣指出，过去近20年来，由于缺乏执政阵营代议士协调，浮罗岸老城区在争取跨部门大型发展规划及基础设施升级方面面临挑战。
+
+他强调，政治最终必须回归人民实际需求，并希望通过加强选区与政府决策层之间的联系，将发展政策转化为具体建设成果，为浮罗岸居民及下一代创造更好发展条件。
+
+> 原文出處：[黄笃荣强调砂盟政治实力 关系砂争取MA63权益 - TVS](https://www.tvsarawak.my/2026/12/07/%e9%bb%84%e7%ac%83%e8%8d%a3%e5%bc%ba%e8%b0%83%e7%a0%82%e7%9b%9f%e6%94%bf%e6%b2%bb%e5%ae%9e%e5%8a%9b-%e5%85%b3%e7%b3%bb%e7%a0%82%e4%ba%89%e5%8f%96ma63%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 军方部署5234军人应对东北季候风 - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FKHALID-PERISIKAN-e1796620867123.jpg&q=75)
+
+（吉隆坡7日讯）为应对东北季候风期间，全国各地可能发生的水灾情况，国防卫队已做好充分准备，随时动员5234名军人以及各类行动资产投入救灾。
+
+国防部长拿督斯里莫哈末卡立今日在国防部军营阅兵场主持“亲善行动”（Op Murni）汇报和推介礼后指出，今年的行动涉及陆、海、空三军，较去年的4428人增加806人，增幅约18%。
+
+“国防部同时也调配了陆海空三方面各类资产，包括5589辆陆路机动装备、344项水上机动装备及17项空中机动装备。”
+
+他补充，所有装备均根据实际行动需求进行配置，包括在发生水灾时，负责将救援人员、粮食及药物运送至陆路交通中断的偏远地区。
+
+他指出，国防卫队也特备关注国家天灾管理机构（NADMA）所鉴定的水灾热点地区、过往灾情记录以及气象局的天气预报，以确保能在第一时间提前调派兵力与救灾装备进驻高风险地区。
+
+国防部也在文告中表示，根据汇报，全国目前鉴定出2414个水灾热点，其中彭亨州最多，共571个，其次是柔佛州312个及霹雳州271个。
+
+> 原文出處：[军方部署5234军人应对东北季候风 - TVS](https://www.tvsarawak.my/2026/12/07/%e5%86%9b%e6%96%b9%e9%83%a8%e7%bd%b25234%e5%86%9b%e4%ba%ba%e5%ba%94%e5%af%b9%e4%b8%9c%e5%8c%97%e5%ad%a3%e5%80%99%e9%a3%8e/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 合约医生问题分批处理 卫长：料明年底前全面解决 - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fzul-doktor-e1796619245270.jpg&q=75)
+
+（布城7日讯）尽管首相拿督斯里安华要求在今年底前解决合约医生问题，但卫生部长拿督斯里祖基菲里阿末坦言，鉴于永久职位的填补工作必须分阶段进行，预计有关问题将在2027年底前全面解决。
+
+祖基菲里今日出席卫生部常月集会后接受媒体访问时表示，由于涉及招聘程序及相关行政机制，整个过程仍需要一定时间。
+
+他说，尽管无法按照首相要求，在今年内全面解决合约医生问题，但卫生部将分阶段推进相关工作，确保各项招聘程序及安排顺利落实。
+
+“虽然有关职位已存在，但相关编制尚未落实。因此，招聘程序将分4批进行，预计最后一批将在2027年10月完成。”
+
+沙砂获750特别职位 已接获452份申请
+
+另一方面，祖基菲里指出，卫生部近期也特别为沙巴及砂拉越提供750个职位，目前已接获约452份申请，反应比预期理想。
+
+他说，为吸引更多医生前往沙巴及砂拉越服务，卫生部也提供多项激励措施，包括让医生有机会继续攻读硕士课程，以及申请联邦全额培训奖励，以促进医生的专业发展。
+
+> 原文出處：[合约医生问题分批处理 卫长：料明年底前全面解决 - TVS](https://www.tvsarawak.my/2026/12/07/%e5%90%88%e7%ba%a6%e5%8c%bb%e7%94%9f%e9%97%ae%e9%a2%98%e5%88%86%e6%89%b9%e5%a4%84%e7%90%86-%e5%8d%ab%e9%95%bf%ef%bc%9a%e6%96%99%e6%98%8e%e5%b9%b4%e5%ba%95%e5%89%8d%e5%85%a8%e9%9d%a2%e8%a7%a3%e5%86%b3/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 【SPM泄题案】3教师遭提控上庭 - TVS
 
 *2026-12-07*
@@ -45,136 +123,6 @@
 他强调，合约医生问题不应再继续拖延，有关部门必须加快处理进度，确保相关安排尽早落实。
 
 > 原文出處：[卫部调高执法津贴 安华：每月增至300 - TVS](https://www.tvsarawak.my/2026/12/07/%e5%8d%ab%e9%83%a8%e8%b0%83%e9%ab%98%e6%89%a7%e6%b3%95%e6%b4%a5%e8%b4%b4-%e5%ae%89%e5%8d%8e%ef%bc%9a%e6%af%8f%e6%9c%88%e5%a2%9e%e8%87%b3300/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 罗克强针对苏天仁视频报案 促警方及MCMC查明真相 - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F46b2d537-dc6e-4aa7-8175-08b41809b2ba.jpeg&q=75)
-
-（古晋7日讯）砂盟峇都吉当选区候选人拿督罗克强表示，针对行动党峇都吉当选区 候选人苏天仁于本月5日发布的新闻视频，他已向警方报案，并将有关事件提交大马通讯及多媒体委员会（MCMC），以寻求公平及公正的调查，同时保留采取法律行动的权利。
-
-罗克强今日发文告指出，选民有权了解事实，因此有必要厘清有关事件的来龙去脉。
-
-他说，近期在脸书流传的视频中所提及的人士，于今年4月遭逮捕及被带上法庭，并于6月被正式提控。他指出，有关人士目前被还押在婆罗洲高原监狱。
-
-“在此之前，并没有任何公开信息或证据显示有关人士涉及私会党活动。我又怎么可能与自今年4月起便被还押的人士一同出席生日庆祝会？”
-
-罗克强指出，苏天仁本身也强调，并未认定他与有关人士存在任何不当关系。
-
-他说，若苏天仁确实怀疑涉及任何不法行为，理应将有关视频及照片的原始档案提交警方调查。
-
-他援引《1950年证据法令》（第56号法令）第101条文指出，任何人若要求法庭依据其所主张的事实，对有关法律权利或责任作出判决，就必须证明有关事实确实存在。
-
-他说，拥有法律专业背景的苏天仁理应了解这一基本法律原则，并认为不应通过拼凑旧照片，作出缺乏实质证据支持的论述。
-
-罗克强表示，过去砂议会也曾出现类似情况，并指部分反对党议员曾援引议会豁免权，在议会内提出未经证实的指控、社交媒体传言及未经核实的消息。
-
-他说，张健仁此前在砂议会提出有关事件时，相关人士尚未被法庭定罪。
-
-他指出，由于议会发言将永久记录在议会正式记录中，若有关未经证实的指控继续保留在议会记录内，对砂人联党及相关人士并不公平，也可能导致日后查阅议会记录者误以为有关方面与“24党”私会党存在关联。
-
-他说，这也是砂议会于2024年11月收紧议会常规的原因，并援引议会常规第32条，强调议员提出指控时必须有证据支持。
-
-罗克强表示，他希望以诚实、廉正及光明正大的方式参与选举，而非不择手段争取胜利。
-
-他也促请反对党向选民交代落实竞选承诺的资金来源，以及具体执行方案，并指出改善基础设施需要实际的财政资源。
-
-他说，过去10年来，他一直深入基层服务，并致力改善峇都吉当选区人民的民生福祉及生活水平。
-
-罗克强重申，有关事件已交由警方及大马通讯及多媒体委员会处理，他也保留采取法律行动的权利。
-
-> 原文出處：[罗克强针对苏天仁视频报案 促警方及MCMC查明真相 - TVS](https://www.tvsarawak.my/2026/12/07/%e7%bd%97%e5%85%8b%e5%bc%ba%e9%92%88%e5%af%b9%e8%8b%8f%e5%a4%a9%e4%bb%81%e8%a7%86%e9%a2%91%e6%8a%a5%e6%a1%88-%e4%bf%83%e8%ad%a6%e6%96%b9%e5%8f%8amcmc%e6%9f%a5%e6%98%8e%e7%9c%9f%e7%9b%b8/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 砂同心善堂喜迎一甲子 秉慈悲精神持续济世 - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-4.52.20-PM.jpeg&q=75)
-
-（古晋7日讯）砂同心善堂将于明年迎来创堂60周年，理事会届时将举办盛大庆典，与各界善信共同欢庆这一具有纪念意义的里程碑。
-
-砂同心善堂主席黄国远表示，有关60周年庆典活动安排及节目详情，将于适当时候对外公布。
-
-黄国远今日上午与理事及众善信出席该善堂主神宋大峰祖师千秋宝诞庆典，并在完成膜拜祈福仪式后接受媒体访问时，如是表示。
-
-他感谢历届理事多年来的付出与贡献，并指自砂同心善堂在古晋成立以来，始终秉持宋大峰祖师“慈悲济世、扶危济困”精神，数十年来积极推动各项慈善公益活动，为社会弱势群体提供援助。
-
-“砂同心善堂除了常年不分种族，为弱势群体提供食品援助，也积极支持华文教育、举办社区中医义诊及施医赠药活动，并为贫困病患提供医疗器材，持续回馈社会。”
-
-此外，该善堂也为贫困家庭提供施棺及丧葬援助，并应有需要家属要求，免费提供殡仪馆设施及相关丧葬服务，协助他们渡过难关。
-
-黄国远强调，砂同心善堂供奉北宋高僧宋大峰祖师，并以祖师圣训及慈悲济世精神作为行事准则。
-
-据记载，宋大峰祖师俗姓林，名灵噩，字通叟，生于宋宝元二年（公元1039年）。他自幼通晓儒学与佛法，曾考取进士并出任县令，后来因感慨仕途与世风，毅然辞官出家，法号“大峰”。
-
-宋大峰祖师晚年云游至广东潮阳和平一带，当地适逢水灾、旱灾及瘟疫肆虐，百姓流离失所。他率众施医赠药、赈济灾民，并亲自收殓无主遗体、施棺安葬，以防止疫病蔓延。
-
-为解决当地百姓渡河时面临的危险，宋大峰祖师也发愿建桥，并广募善款推动工程。然而，在桥梁即将竣工之际，祖师因操劳过度而圆寂，享年88岁，建桥工程随后由弟子及当地乡民接力完成。
-
-宋大峰祖师慈悲济世、无私奉献精神，也成为善堂世代传承及推动慈善公益事业的重要理念。
-
-> 原文出處：[砂同心善堂喜迎一甲子 秉慈悲精神持续济世 - TVS](https://www.tvsarawak.my/2026/12/07/%e7%a0%82%e5%90%8c%e5%bf%83%e5%96%84%e5%a0%82%e5%96%9c%e8%bf%8e%e4%b8%80%e7%94%b2%e5%ad%90-%e7%a7%89%e6%85%88%e6%82%b2%e7%b2%be%e7%a5%9e%e6%8c%81%e7%bb%ad%e6%b5%8e%e4%b8%96/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 都东提前投票筹备顺利 2065军警与配偶明投票 - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-15.22.36.jpeg&q=75)
-
-（诗巫7日讯）第13届砂选举都东议席提前投票筹备工作已完成约80%，预计共有2065名登记选民，包括警员、军人及其配偶，将于明日履行投票责任。
-
-都东选区选举官赛益恩刚指出，目前各项筹备工作进展顺利，工作人员正检查投票箱内的物资，并将在与负责护送的警方人员协调后，前往各提前投票中心展开最后阶段的准备工作。
-
-“目前筹备工作进展顺利，工作人员正在检查投票箱，随后将前往各投票中心，完成最后准备工作。”
-
-赛益恩刚今日在位于诗巫再也社区礼堂的都东议席计票中心接受媒体访问时，如是表示。
-
-他说，选举工作人员将前往4所提前投票中心，确保所有投票设备及物资准备就绪，以迎接明日的提前投票程序。
-
-4所提前投票中心分别为诗巫再也警局、Junaco军营、Bumimas国民服务训练营，以及普通行动部队（PGA）营地，共设有7条投票渠道。
-
-其中，诗巫再也警局的投票中心将于下午2时关闭，其余3所投票中心则运作至下午5时。
-
-针对天气可能影响投票程序问题，他表示，采用室内礼堂作为投票场所，有助于确保即使遇上恶劣天气，投票程序仍能顺利进行。
-
-> 原文出處：[都东提前投票筹备顺利 2065军警与配偶明投票 - TVS](https://www.tvsarawak.my/2026/12/07/%e9%83%bd%e4%b8%9c%e6%8f%90%e5%89%8d%e6%8a%95%e7%a5%a8%e7%ad%b9%e5%a4%87%e9%a1%ba%e5%88%a9-2065%e5%86%9b%e8%ad%a6%e4%b8%8e%e9%85%8d%e5%81%b6%e6%98%8e%e6%8a%95%e7%a5%a8/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Cerisologo anak jati Pelagus tahu keperluan tempatan - John Sikie - TVS
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-17.39.39.jpeg&q=75)
-
-KAPIT, 6 Dis: Kelebihan calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Pelagus, Cerisologo Sabut sebagai anak jati Pelagus memudahkannya untuk memahami keperluan dan aspirasi penduduk tempatan.
-
-Presiden Parti Rakyat Sarawak (PRS), Dato Sri John Sikie Tayai berkata, pengalaman Cerisologo bekerja sebagai penjawat awam selama 33 tahun boleh diterjemahkan kepada perkhidmatannya apabila diberi mandat oleh rakyat semasa Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13.
-
-“Tidak ada sebab pengundi di kawasan Pelagus ini tidak memilih anak tempatan kita sendiri menjadi wakil rakyat.
-
-“Cerisologo ini seorang calon yang berpendidikan dan pernah bertugas sebagai Pegawai Daerah di Kapit dan Kanowit, serta beberapa agensi kerajaan yang lain, ” katanya ketika berucap pada Program Lawatan Bersama Rombongan PRS dan GPS di Rumah Jelani, Nanga Sama hari ini.
-
-Turut hadir, Timbalan Menteri Digital yang juga Ahli Parlimen Hulu Rajang, Datuk Wilson Ugak Kumbong.
-
-Menurutnya, beliau meletakkan keyakinan yang tinggi bahawa calon PRS-GPS di DUN Pelagus mampu menang besar bagi meneruskan agenda pembangunan di kawasan pedalaman.
-
-“Saya mahu mengingatkan para pengundi di Pelagus ini supaya membuat pilihan yang bijak dan jangan silap memilih wakil rakyat kerana keputusan PRU kali ini akan memberi impak yang sangat panjang iaitu lima tahun,” jelasnya.
-
-Katanya, DUN Pelagus sebelum ini pernah dikuasai wakil rakyat pihak pembangkang untuk beberapa penggal sekali gus menjadi faktor utama pembangunan tidak sampai secara berkesan kepada rakyat tempatan.
-
-Kerusi DUN Pelagus pada pilihan raya kali ini menyaksikan pertandingan satu lawan satu antara Cerisologo dengan calon Parti Bangsa Malaysia (PBM), Datuk Larry Sng Wei Shien
-
-Kerusi berkenaan pernah dimenangi Wilson Nyabong Ijang pada 2016 sebelum dipertahankannya pada 2021 dengan majoriti 1,049 undi. – TVS
-
-> 原文出處：[Cerisologo anak jati Pelagus tahu keperluan tempatan - John Sikie - TVS](https://www.tvsarawak.my/2026/12/06/cerisologo-anak-jati-pelagus-tahu-keperluan-tempatan-john-sikie/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -278,28 +226,56 @@ C组（10-12岁） 冠军：何睿思 亚军：陈宁怡 季军：Agnes Bong Jin
 
 
 ---
-## Tiong King Sing turun padang bantu kempen Rolland di Meluan - TVS
+## 刘可杰吁凝聚各界力量 加快峇旺阿山发展步伐 - TVS
 
 *2026-12-06*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-16.12.34.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-11.07.59-PM.jpeg&q=75)
 
-JULAU, 6 Dis: Presiden Parti Demokratik Progresif (PDP), Datuk Seri Tiong King Sing turun padang membantu kempen calon Gabungan Parti Sarawak (GPS) bagi Dewan Undangan Negeri (DUN) Meluan, Dato Rolland Duat Jubin.
+（诗巫6日讯）砂盟峇旺阿山区候选人刘可杰表示，未来5年是峇旺阿山发展关键时期，他希望传承前辈服务精神，凝聚各界力量，持续推动基础设施建设及经济发展，让峇旺阿山更好地融入诗巫整体发展格局。
 
-Beliau meluangkan masa mengunjungi penduduk di Rumah Fabian Unggang dan Rumah Edmund Tangai bagi mendekati masyarakat serta menyatakan sokongan terhadap calon GPS berkenaan.
+刘可杰今日出席峇旺阿山区乡区发展与安全委员会（JKKK）联谊晚会上致词时指出，未来5年，峇旺阿山的发展不能停滞不前，而是必须加快步伐，为地方创造更多发展机遇。
 
-Kehadiran beliau mendapat sambutan hangat penduduk kedua-dua rumah panjang itu sekali gus mencerminkan sokongan dan keyakinan mereka terhadap kepimpinan Rolland.
+他以汽车作比喻指出，一辆车不能一直踩着煞车，必须拥有良好引擎及明确前进方向，才能持续向前迈进。
 
-Tiong berkata, sokongan padu itu wajar diberikan berdasarkan pengalaman, kemampuan dan komitmen Rolland dalam melaksanakan tanggungjawab sebagai wakil rakyat, khususnya membantu menyelesaikan permasalahan penduduk.
+“我希望在场各位领袖及整个团队，都能成为推动发展的引擎，大家齐心协力，把这辆车开得更远，让人民看到更多希望，也让峇旺阿山持续发展，为居民带来更多福祉。”
 
-“Kesanggupan saya hadir di sini adalah semata-mata untuk menyaksikan GPS mencapai kemenangan besar di kawasan ini,” katanya.
+他也呼吁砂人民继续凝聚力量，共同维护砂自主发展方向，并强调团结是推动砂持续进步的重要基础。
 
-Beliau turut menegaskan kepentingan mempergiat usaha menaik taraf kemudahan infrastruktur, terutama di kawasan rumah panjang, bagi memastikan penduduk menikmati kehidupan lebih selesa dan sejahtera.
+刘可杰指出，人民代议士除了推动地方建设，也必须扮演人民与政府部门之间的沟通桥梁，及时反映基层面对的问题，并通过相关渠道积极争取解决方案。
 
-Menurutnya, sebarang kelemahan dalam kepimpinan boleh diperbaiki melalui komunikasi terbuka, kerjasama erat serta kesediaan menerima pandangan dan teguran masyarakat.
+他强调，无论是整个社会还是华社，都需要进一步加强团结。只要大家愿意携手合作，即使面对各种挑战，也能凝聚力量，为社区争取更多发展机会。
 
-Katanya, perbezaan pendapat tidak seharusnya menjadi penghalang kepada usaha memperkukuh perpaduan, sebaliknya semua pihak perlu mengutamakan kepentingan rakyat dan kesinambungan agenda pembangunan.
+“我希望大家不要各走各路，而是团结一致，为峇旺阿山未来共同努力。只要大家给予支持，并与我们携手合作，我们就有更大力量争取发展，让下一代拥有更好生活与更多机会。”
 
-Sehubungan itu, beliau menggesa penduduk Meluan supaya terus memberikan sokongan padu kepada Rolland bagi memastikan kemenangan besar GPS pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13. -TVS
+> 原文出處：[刘可杰吁凝聚各界力量 加快峇旺阿山发展步伐 - TVS](https://www.tvsarawak.my/2026/12/06/%e5%88%98%e5%8f%af%e6%9d%b0%e5%90%81%e5%87%9d%e8%81%9a%e5%90%84%e7%95%8c%e5%8a%9b%e9%87%8f-%e5%8a%a0%e5%bf%ab%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1%e5%8f%91%e5%b1%95%e6%ad%a5%e4%bc%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
-> 原文出處：[Tiong King Sing turun padang bantu kempen Rolland di Meluan - TVS](https://www.tvsarawak.my/2026/12/06/tiong-king-sing-turun-padang-bantu-kempen-rolland-di-meluan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+---
+## AirBorneo teliti tambah penerbangan Limbang, kerjasama Royal Brunei Airlines - TVS
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX3-PREMIER-RANGAU-VALLEY-LIMBANG-20261206-YAZID.jpg&q=75)
+
+LIMBANG, 6 Dis: Cadangan menambah kekerapan penerbangan AirBorneo bagi laluan Limbang akan diteliti di peringkat lembaga pengarah syarikat penerbangan itu selepas kerja-kerja pembangunan Lapangan Terbang Limbang selesai.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, penilaian itu penting bagi menentukan kemampuan AirBorneo untuk menambah kekerapan penerbangan ke kawasan berkenaan.
+
+Menurutnya, cadangan yang dikemukakan calon GPS (DUN Bukit Kota) Datuk Dr Abdul Rahman Ismail itu akan dibawa oleh Pengerusi AirBorneo untuk dibincangkan di peringkat lembaga pengarah sebelum sebarang keputusan dibuat.
+
+“Pengerusi AirBorneo akan berbincang di peringkat lembaga untuk menilai sama ada kita dapat menambahkan penerbangan. Sekarang ini Lapangan Terbang Limbang masih dalam pembinaan. Selepas siap kelak, barulah kita menilai perkara itu,” katanya.
+
+Beliau berkata demikian ketika ditemui media selepas Majlis Penyerahan Kunci Rumah Mampu Milik Rangau Valley, Limbang, hari ini.
+
+Dalam perkembangan berkaitan, Abang Johari turut melihat potensi kerjasama antara AirBorneo dan Royal Brunei Airlines menerusi perkongsian kod penerbangan atau codeshare.
+
+Katanya, kedudukan Limbang yang hanya kira-kira 15 minit perjalanan dari Bandar Seri Begawan menerusi Jambatan Sungai Limbang membuka ruang kepada kerjasama lebih rapat antara kedua-dua syarikat penerbangan.
+
+“Menerusi jambatan baharu kita dengan Bandar Seri Begawan hanya 15 minit. Jadi kita boleh bekerjasama, mungkin code-sharing antara AirBorneo dengan Royal Brunei Airlines,” ujarnya lagi.
+
+Pendekatan itu dilihat berupaya memperluas hubungan penerbangan serantau, sekali gus meningkatkan keberhubungan Limbang dengan Brunei dan destinasi lain.
+
+Kedua-dua cadangan itu bagaimanapun masih di peringkat penelitian dan belum dimuktamadkan. – TVS
+
+> 原文出處：[AirBorneo teliti tambah penerbangan Limbang, kerjasama Royal Brunei Airlines - TVS](https://www.tvsarawak.my/2026/12/06/airborneo-teliti-tambah-penerbangan-limbang-kerjasama-royal-brunei-airlines/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

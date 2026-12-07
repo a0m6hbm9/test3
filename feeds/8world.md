@@ -1,3 +1,191 @@
+## 调查：近八成标榜环保产品 环保声明或具误导性
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fgrab_20261207_184715_2084.jpg%3Fitok%3DNPuiakFO&q=75)
+
+本地一项调查发现，在600多款标榜环保的受调查超市日用品中，近八成有至少一项环保声明可能误导消费者。
+
+新加坡环境理事会昨天（6日）发布的报告指出，研究人员是在今年6月至7月走访本地11家超市，评估1048款日用品后得出这一结论。这些日用品涵盖家用纸制品、洗碗用品、多用途清洁剂和衣物洗护用品。
+
+研究发现，618款产品的包装上有至少一项环保声明，其中79%有至少一项声明可能误导消费者。
+
+研究人员是参照了新加坡竞争与消费者委员会的相关指南，从产品包装上的环保声明是否准确、清晰、有实际意义，以及是否提供足够的说明来进行评估。若任何一方面不达标，有关声明就被列为可能误导消费者。
+
+报告指出，声称可生物降解或可堆肥产品问题最为显著。它们大多数没有清楚说明，究竟是整个产品、部分成分，还是包装材料可以分解，也没有交代分解所需的条件，以及消费者应如何弃置用过的产品。
+
+不少产品也使用“环保”、“可持续”或“对地球友善”等笼统字眼，却没有具体说明产品能带来哪些环保效益。
+
+另外，采用天然、植物性或源自天然成分的相关说法，也含糊不清。
+
+相较于业者自行标榜环保，获得公认第三方机构认证的产品，环保声明较为扎实，因为这些认证一般有明确的评估标准，消费者也较容易查阅相关资料。
+
+研究也没有发现，产品是否附有环保声明与其零售价格之间存在显著关联。虽然部分标榜环保的多用途清洁剂和衣物洗护相关用品售价较高，但其他一些类别的产品售价反而较低。
+
+环境理事会呼吁供应商和生产商避免使用笼统、缺乏说明的环保字眼，并提供充分资料，让消费者了解产品的实际环保效益及局限。
+
+理事会也建议商家确保环保声明符合消费者保护原则及本地实际情况，并在适当情况下采用获认可的第三方认证。
+
+> 原文出處：[调查：近八成标榜环保产品 环保声明或具误导性](https://www.8world.com/singapore/sec-study-finds-that-majority-of-environment-claims-of-consumer-product-3362871)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 中断两天 新加坡渣打银行网上银行服务恢复
+
+*2026-12-07*
+
+新加坡渣打银行的网上银行服务在中断两天后，已全面恢复。渣打银行今天（7日）傍晚5点40分在Facebook发文表示，本地各渠道的数码银行服务已经全面恢复。贴文中写道，为安全起见，银行暂时中止部分市场的网上银行和手机银行服务，以便能循序渐进地实施额外的安全措施。银行对这次系统维护时间延长所造成的不便道歉。《8视界新闻网》早前报道，新加坡渣打银行最初是在前天（5日）下午，于Facebook社媒账号上透露，网上和手机银行服务暂时无法使用。银行后来在昨天（6日）更新消息说，从手机应用程序开始，陆续恢复在本地的数码银行服务。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fstanchart_bank.png%3Fitok%3Dls-duAFn&q=75)
+
+资料画面（图：路透社/Edgar Su）
+
+新加坡渣打银行网上银行服务中断两天后，7日傍晚已全面恢复。
+
+银行称为实施额外安全措施，暂时中止部分市场网上和手机银行服务。
+
+银行的数码银行服务5日起无法使用，6日起从手机应用程序陆续恢复；银行为维护延长致歉。
+
+Standard Chartered Singapore's online banking services restored after two-day disruption
+
+Standard Chartered Singapore's
+
+digital banking services have been restored across all channels.
+
+The bank said it had temporarily suspended online banking and mobile banking services in some markets to implement additional security measures.
+
+Its digital banking services had been unavailable since the 5th, and services gradually resumed on the mobile app from the 6th. The bank apologised for the extended maintenance.
+
+新加坡渣打银行的网上银行服务在中断两天后，已全面恢复。
+
+渣打银行今天（7日）傍晚5点40分在Facebook发文表示，本地各渠道的数码银行服务已经全面恢复。
+
+贴文中写道，为安全起见，银行暂时中止部分市场的网上银行和手机银行服务，以便能循序渐进地实施额外的安全措施。
+
+银行对这次系统维护时间延长所造成的不便道歉。
+
+，新加坡渣打银行最初是在前天（5日），于Facebook社媒账号上透露，网上和手机银行服务暂时无法使用。
+
+，从手机应用程序开始，陆续恢复在本地的数码银行服务。
+
+Standard Chartered bank
+
+> 原文出處：[中断两天 新加坡渣打银行网上银行服务恢复](https://www.8world.com/singapore/stanchart-digital-banking-services-fully-restored-3362851)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 四大名著展明起开放 沉浸式主题空间重现文学经典
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F1_discover_the_enduring_influence_of_the_four_classics_on_popular_culture_credit_nlb.jpg%3Fitok%3Dx9rvcBfU&q=75)
+
+《四大名著：经典再叙》展将从12月8日举行至2027年6月6日。（图：新加坡国家图书馆）
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F128d2bde-4d0a-40fe-a9d6-b51900ab289c%2Fimage.jpg%3Ft%3D1796639603%26size%3DMedium&q=75)
+
+国家图书馆的四大名著展将在明天正式对公众开放。 黄循财总理表示，这次的展览体现了新中两国的密切关系。他希望国人把握这难得的机会，更深入了解中华文化。
+
+从《水浒传》的英雄豪情，到《红楼梦》的人世悲欢，中国四大名著将通过四个别具特色的沉浸式故事空间，在新加坡国家图书馆生动呈现。
+
+四大名著展将从明天（8日）起正式开放，展览以双语呈现，并融入数码互动和多媒体装置，让公众以更生动有趣的方式走进中国经典文学的世界。
+
+黄循财总理今天（7日）傍晚为展览主持开幕仪式。他在致辞时表示，我国非常荣幸能举办这场展览。
+
+“这次的展览，体现了新中两国的密切关系，也是两国图书馆携手合作的成果。我们期待今后有更多这样的文化交流，增进两国人民之间的了解和友谊。”
+
+黄总理说，展览为国人提供了深入了解中华文化的机会，并希望大家踊跃前来参观，感受四大名著的魅力。
+
+![《三国演义》展区通过动画和投影技术，重现赤壁之战和猇亭之战等经典情节。（图：许凯菱）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_3.53.41_pm_1.jpeg%3Fitok%3D1B8jly9T&q=75)
+
+![在《水浒传》展区，公众可以通过数码装置认识40名好汉的性格与人物关系。（图：许凯菱）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_3.53.41_pm.jpeg%3Fitok%3DMIw1yUTj&q=75)
+
+![在《红楼梦》展区，公众可以走进以数码技术重现的大观园，通过互动投影探索小说中的诗词、象征意涵，以及对历史的评述。（图：许凯菱）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_3.53.58_pm.jpeg%3Fitok%3DbixBs8mI&q=75)
+
+这场名为《四大名著：经典再叙》的展览，汇集中国国家图书馆的41件珍贵馆藏，以及新加坡本地收藏的文学和历史资料。展品包括四大名著的早期版本、木刻版画、戏剧曲谱和连环图等，其中两件更是中国最高级别的一级文物。
+
+媒体日前受邀抢先参观展览。展览以《水浒传》、《西游记》、《三国演义》和《红楼梦》为主题，打造四个沉浸式故事空间，并分别以“义”“悟”“命”和“梦”四个汉字，概括每部小说的核心思想。
+
+新加坡国家图书馆展览部副处长锺尚宏接受媒体访问时解释，四大名著各有独特的思想内涵。国家图书馆希望通过一个具有代表性的汉字作为切入点，帮助公众掌握每部小说的主题，即使未曾读过原著，也能一窥经典文学的精髓。
+
+“四大名著每一本小说都是非常地独特的。每一部小说里面，它有一个中心思想，我们希望能够透过这个中心思想来介绍每一部小说，让读者能够比较容易明白这个小说的中心思想是什么，它的主题，它的故事是围绕在哪一些主题上面。所以即使是不熟悉这些四大名著的观众，也能够比较容易地来了解这些小说的内容。”
+
+锺尚宏指出，这些拥有数百年历史的经典文学作品，对现代读者，尤其是年轻一代而言，或许较为陌生。国家图书馆因此借助数码科技和多媒体装置，将书中的人物和情节转化为互动体验，拉近公众与经典文学之间的距离。
+
+例如，在《水浒传》展区，公众可以通过数码装置认识40名好汉的性格与人物关系；《三国演义》展区则通过动画和投影技术，重现赤壁之战和猇亭之战等经典情节。
+
+展览也追溯四大名著在新加坡的传播历程，探索这些经典文学作品如何跨越语言和文化界限，成为本地文化遗产的一部分。
+
+展览除了呈献来自中国的珍贵馆藏，也展出本地收藏的早期版本和翻译作品，包括四大名著中三部小说的峇峇马来语译本。
+
+公众也能聆听本地电台讲古节目的档案录音，以及听众回忆当年收听讲古节目的口述历史访谈，从中了解四大名著如何通过不同语言和媒介，在本地广泛流传。
+
+从构思到正式开幕，这场展览的筹备工作历时约两年。
+
+锺尚宏透露，我国国家图书馆于2024年向中国国家图书馆提出合作构想，双方随后在去年签署合作备忘录，并通过紧密合作促成这场展览。
+
+如何在有限的展览空间内，深入浅出地呈现四部内容丰富、思想深邃的文学巨著，是团队面对的一大考验。
+
+“这个四大名著是非常的博大精深，所以我们也绞尽了脑汁想办法怎么样把它们汇集在一个展览里面，用深入浅出、生动的方式、多媒体互动的方式来呈现，希望观众有一个很新颖的体会，来让他们更容易地欣赏这个四大名著，也感受这些四大名著的魅力。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F6102929613592925864.jpg%3Fitok%3D4L7vNm1E&q=75)
+
+除了展览内容和策划与呈现，如何确保这些珍贵古籍和文物在跨国运输及展出期间得到妥善保护，也是筹备工作的一大挑战。
+
+锺尚宏表示，由于部分馆藏已有数百年历史，馆方在运输和展出等各个环节，都必须采取严格的保护措施。
+
+“比方说在文物离境前以及抵达新加坡后，我们都要做很严谨的文物状况检查，确保它们没有任何的受损。”
+
+为避免文物在展出期间受损，展柜内的温度、湿度和照明也必须符合严格标准。
+
+“在展柜方面我们的要求也是非常严格的，博物馆的要求对于温度、湿度还有灯光的照明都有非常严格的这个标准，确保这些文物在展出的期间能够得到非常妥善的保护。”
+
+《四大名著：经典再叙》展将从明天（8日）起至明年6月6日，在新加坡国家图书馆十楼举行，入场免费。更多详情可浏览 https://exhibitions.nlb.gov.sg/fourclassics/about/ 。
+
+![四大名著珍贵文物首次境外展出 揭秘古籍保护幕后工作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2Fnlb_chi_classics_exhibition_hero_image.jpg%3Fitok%3DcmnYTVDc&q=75)
+
+![《红楼梦》早期手抄本等41件珍藏 12月来新展出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F21%2Fvideoframe_2047093.png%3Fitok%3DLJxX_P4P&q=75)
+
+![17世纪中国文学瑰宝明年亮相新加坡国家图书馆](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F28%2Fwhatsapp_image_2025-03-28_at_5.39.07_pm.jpeg%3Fitok%3DI97HabIL&q=75)
+
+> 原文出處：[四大名著展明起开放 沉浸式主题空间重现文学经典](https://www.8world.com/singapore/four-classics-exhibition-officially-opened-3362701)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 跨境包裹量激增 本地物流业者配送能力面临考验
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fcross_border_ecommerce.jpg%3Fitok%3DacAywUfg&q=75)
+
+随着Temu和拼多多等电商平台崛起，本地物流业者处理越来越多的跨境包裹，配送能力也面临考验。
+
+随着Temu和拼多多等电商平台崛起，本地物流业者处理越来越多的跨境包裹，配送能力也面临考验。有业者在双11购物节前处理的跨境包裹量激增65%，增幅是本地包裹的两倍多。
+
+跨境网购日益普及，海外包裹占了物流业者更大的业务比重。新邮政表示，目前每处理十件电商包裹，就有六件来自海外电商平台。
+
+新邮政首席营运长梁舒云表示：“我们正努力让末端配送能力跟上包裹分拣能力。即使我们有能力处理30万到40万件包裹，也必须确保有足够的末端配送能力，把包裹送到消费者手中。”
+
+其他物流业者也观察到类似趋势。本地物流公司Ninja Van表示，过去一年，跨境包裹在企业对消费者（B2C）配送业务量中所占的比重显著增加。
+
+物流公司极兔速递（J&T Express）则指出，在11月首十天处理的跨境包裹量激增65%，增幅是本地包裹的两倍多。
+
+跨境电商业务迅速增长，海外平台的营运模式高度依赖本地物流业者。
+
+以淘宝为例，平台目前在我国没有仓库，近期也没有在本地设立仓库的计划。从中国运来的包裹，都交由本地物流合作伙伴配送。
+
+淘宝新加坡市场营销负责人谢旻洁说：“新加坡的平均消费能力相当强。因此新加坡是我们测试新举措的市场之一，看看消费者的反应如何。如果反应良好，我们就可以把这些举措推广到其他东南亚国家。”
+
+受访分析师指出，随着跨境电商业务扩大，海外电商平台和本地物流业者的合作模式也可能改变。
+
+墨腾创投研究团队负责人陈玮函指出：“随着电商平台的业务规模不断扩大，它们或许可以同物流业者争取更低的运费，让消费者最终能以更优惠的价格购买商品。”
+
+不过，物流业者在迎来更多商机的同时，也得提高配送效率，以应付日益增长的需求。
+
+> 原文出處：[跨境包裹量激增 本地物流业者配送能力面临考验](https://www.8world.com/singapore/cross-border-ecommerce-3362826)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 骨痛热症病例持续高于去年同期 专家：或与病毒基因差异有关
 
 *2026-12-07*
@@ -39,12 +227,6 @@
 新易通表示，这项合作也将让乘客在规划行程时有更大的灵活性，尤其是往返公共交通站点的首段和最后一段路程。
 
 新易通也希望通过这项合作，鼓励公众将骑行融入日常生活，采用更环保的出行方式。
-
-![20261207_FL_migrantworker_vod02](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F1796559609-image.jpg%3Fitok%3DKRwu8vrQ&q=75)
-
-![20261206_china coast guard blast water cannon at philippines coast guard boat_vod1](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F1796570119-image.jpg%3Fitok%3DUu_OiKiS&q=75)
-
-![华裔厨师遇袭身亡 特朗普同意助家属取得赴美签证](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2307850749.jpg%3Fitok%3DXyCLeNSm&q=75)
 
 > 原文出處：[新易通应用新增共享脚踏车服务 乘客可用车资卡支付租车费](https://www.8world.com/singapore/simplygo-brings-helloride-bike-sharing-into-app-3362801)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -225,148 +407,6 @@ During his visit to Norway, Dr Balakrishnan will meet Norwegian Foreign Minister
 外交部长维文医生结束在卡塔尔的工作访问后，将从今天起到本月12日，到芬兰和挪威进行工作访问。外交部今天（7日）发表文告说，维文医生昨天和今天在卡塔尔进行工作访问，并出席多哈论坛（Doha Forum）。这之后，他会启程前往芬兰和挪威。在芬兰访问期间，维文医生将拜会芬兰总统斯图布（Alexander Stubb），并会见芬兰外交部长瓦尔托宁（Elina Valtonen）。在挪威访问期间，维文医生将会见挪威外交部长艾德（Espen Barth Eide）和商界领袖。维文医生将在外交部官员的陪同下访问两地。
 
 > 原文出處：[外交部长维文医生今起访问芬兰和挪威](https://www.8world.com/singapore/mfa-vivian-balakrishnan-to-qatar-finland-and-norway-3362536)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 普杰立率团到阿布扎比 出席联合国水事会议
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F05%2Fgrab_20260805_111601_1.jpg%3Fitok%3DUI5B-y6g&q=75)
-
-普杰立医生将前往阿拉伯联合酋长国首都阿布扎比，出席联合国水事会议。
-
-永续发展与环境部兼教育部高级政务部长普杰立医生将在明天（8日）和后天（9日），率领新加坡代表团到阿拉伯联合酋长国首都阿布扎比，出席联合国水事会议。
-
-永续发展与环境部今天（7日）发文告说，普杰立将代表我国发表国家声明，并在互动对话会上发言。
-
-他将介绍我国在可持续水资源管理方面取得的进展，以及为实现全球水资源目标所作出的贡献，同时重申我国推动全球水资源相关行动的承诺。
-
-普杰立也将在我国主办的场边活动上发表主旨演讲，并参与阿布扎比水务与电力周的部长级座谈会（Abu Dhabi Water and Power Week Ministerial Panel），分享我国加强水资源韧性的经验，并在我国明年担任亚细安轮值主席国之际，阐述全球伙伴合作的重要性。
-
-普杰立也将在会议期间，同其他国家的代表举行双边会谈，讨论同水资源有关的可持续发展工作，并深化双方在气候和环境可持续发展等领域的合作。
-
-永续发展与环境部和公用事业局的官员将随行。
-
-> 原文出處：[普杰立率团到阿布扎比 出席联合国水事会议](https://www.8world.com/singapore/janil-puthucheary-to-attend-the-2026-united-nations-water-conference-3362496)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 本地研究：摄取足够钾有助排出体内多余钠 从而降低血压
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2021%2F11%2F18%2Fistock-1134372175.jpg%3Fitok%3Dlmpe8jc-&q=75)
-
-本地一项最新研究发现，摄取足够的钾有助于减少体内积存的钠，并降低血压，效果可媲美服用降血压药物。
-
-樟宜综合医院与杜克—新加坡国立大学医学院今天（7日）发布联合文告说，高血压患者在补充钾后，即使没有改变原有的饮食习惯和用药剂量，收缩压也能降低约7到8毫米汞柱（mmHg）。
-
-相比之下，服用一种降血压药物一般可使收缩压降低7到9毫米汞柱。
-
-文告指出，血压每降低5毫米汞柱，心脏病发作或中风的风险就可降低约一成。我国每三名成年人中，就有一人患有高血压，高于2010年的每五人中有一人。大多数高血压患者需要终身服药控制病情。
-
-共有40名来自樟宜综合医院的高血压患者参与了这次的研究。团队根据他们原有的血钾水平，在六到九个星期的期间，调整每人服用氯化钾补充剂的剂量。参与者在研究期间维持了原有的盐分摄取量和降血压药物剂量。
-
-研究人员也采用特殊的钠磁共振成像技术（Sodium MRI），测量参与者在补充钾前后肌肉组织内的钠含量。这项技术能够检测一般血液检验无法发现的组织内钠含量。
-
-结果显示，无论参与者患有哪种类型的高血压，补充钾后，肌肉组织内积存的钠都减少，血压也显著下降。
-
-过去医学界普遍认为，摄取过多盐分会导致体内水分滞留，增加血液量，进而推高血压。不过，最新研究显示，钾摄取不足也可能是导致高血压的重要因素。
-
-钾有助于人体细胞维持水分。当体内钾含量过低时，细胞会流失水分，人体则会通过在细胞内积存钠来补偿水分流失，进而导致血压升高。
-
-文告指出，过去的研究已发现，富含钾的饮食和含钾代盐有助于降低血压及心脏病死亡率，但一直无法确定这是因为人们减少了钠的摄取量，还是增加了钾的摄取量。
-
-这项研究显示，增加钾的摄取量，纠正体内缺钾的情况，有助于排出多余的钠和降低血压，与减少盐分摄取相辅相成。
-
-根据世界卫生组织（WHO）的建议，成人每天应该摄取至少3510毫克钾。
-
-然而，新加坡人的平均钾摄取量估计为每天2400毫克，不到世界卫生组织建议摄取量的70%。
-
-钾水平偏低的其中一个原因，可能是典型的新加坡饮食以白米和面条等精制淀粉为主，而这类饮食本身缺乏富含钾的食物。
-
-经常在外用餐和食用加工食品等饮食习惯，也使新加坡人容易同时出现钠摄取量高和钾摄取量低的情况，形成叠加的不平衡，并可能导致血压升高。
-
-报告指出，转向整体更均衡的饮食，并食用如香蕉、橙、木瓜等水果；菠菜、西兰花和番茄等蔬菜；以及马铃薯、牛奶、鱼和肉类等食物，或使用添加钾的代盐，也能增加钾的摄取量。
-
-不过研究指出，患有肾病或心脏病等健康问题的人，在大幅改变饮食之前应该咨询医生。而补充钾也不应被视为现有高血压治疗的替代方案。
-
-研究成果目前已发表在美国医学期刊《循环研究》（Circulation Research）。
-
-> 原文出處：[本地研究：摄取足够钾有助排出体内多余钠 从而降低血压](https://www.8world.com/singapore/cgh-and-duke-nus-researchers-find-potassium-deficiency-to-be-a-driver-of-3362511)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 入境时未如实报税 逾3万人被罚830万元
-
-*2026-12-07*
-
-今年首十个月，共有3万4936名旅客在海陆空关卡入境时被发现，没有如实为物品申报应缴交的消费税和关税，总共被罚款830万元。
-
-新加坡关税局在今天（7日）发布的文告中透露，和去年同期相比，违规的旅客人数增加约五成，销案罚款金额则增加约两成。
-
-2025年和2024年同期有2万3742名和1万3099名旅客被发现违规，销案罚金分别约为710万元和340万元。
-
-文告也说，今年首十个月，共有147名旅客因物品信息申报不准确或不完整，被处以最高5000元的销案罚金，与去年同期的142人相近。2024年同期则有46人被处以最高罚金。
-
-关税局表示，与往年一样，未如实申报商品种类众多，包括装修材料、木工用品、机械零件、服饰、手表、手机、包、保健品、护肤品、食品、玩具、收藏品，以及香烟和酒类等。
-
-关税局也在文告中提及几起较令人注意的案件。
-
-2026年9月1日：一名从兀兰关卡入境的男性旅客，被发现携带未申报，供个人使用的吊扇。
-
-2026年10月21日：一名女旅客从樟宜机场入境时，被发现携带一批未申报的奢侈品。她声称这些物品是海外朋友赠送的礼物。
-
-2026年10月22日：一名男性旅客从樟宜机场入境时，被发现携带大量未申报，供商业用途的集换式卡牌。
-
-2026年10月25日：一名女性旅客在通过樟宜机场入境时，被发现携带一只未申报的手表。女子声称，手表是她为个人使用而购买的。
-
-随着年终假期临近，当局呼吁旅客在入境前，熟悉能获得的关税豁免和消费税减免金额，在海外缴纳销售税或增值税，并不意味着，他们在本地无需支付消费税。
-
-关税局强调，所有入境旅客都应准确申报所携商品，并缴纳相应的关税和消费税。旅客可通过Customs@SG应用程序进行在线申报。
-
-当局将继续对蓄意逃税者采取严厉处罚。根据关税法令，逃税者一旦罪成，可被判最高相当于逃税额20倍的罚款，或坐牢最长两年。
-
-> 原文出處：[入境时未如实报税 逾3万人被罚830万元](https://www.8world.com/singapore/nearly-35000-travellers-fined-for-tax-evasion-3362501)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 圣诞火鸡需求看涨 有业者多年维持88元售价料销量增两成
-
-*2026-12-07*
-
-圣诞节聚餐少不了火鸡！随着佳节临近，受访餐饮业者表示，今年的火鸡需求有所增加。有酒店因运输成本上涨和采用品质更好的食材，将售价调高8%。也有业者多年来不曾涨价，预计今年销量将增加两成。
-
-在ABC砖厂熟食中心和红山设有档口的餐饮业者Bliss Catering，今年继续以88元的价格售卖四公斤的迷迭香烤火鸡。
-
-负责人杨昌文受访时说，公司采取薄利多销的策略，以较实惠的价格吸引顾客。
-
-“订购火鸡的顾客包括企业和家庭，新加坡人重视圣诞节传统，认为聚会上有火鸡，才能增添节日气氛。”
-
-业者也观察到，近年来有更多顾客注重健康饮食，要求餐点少油少盐，并搭配更多蔬菜。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fgrab_20261207_111551_1634.jpg%3Fitok%3DlF-pl1Uj&q=75)
-
-餐饮业者Bliss Catering预计今年销量将增加约两成。（视频截图）
-
-新加坡万豪董厦酒店售卖的火鸡，每只重约4.5公斤至5公斤，可供10到15人享用，售价从去年的250元调高到今年的270元。
-
-酒店行政总厨黄昫嵃受访时说，除了运输成本上涨，酒店今年也采用一些品质更好的进口食材，因此调高售价。
-
-“酒店在定价时也参考了本地其他酒店的售价，顾客普遍能够接受今年的价格调整。”
-
-他指出，酒店约八成的火鸡订单来自家庭和朋友聚会，其余两成来自企业。
-
-除了传统的栗子鸭肝馅烤火鸡，酒店今年也推出融入朗姆酒和香料的新口味火鸡，希望吸引年轻消费者。
-
-不过，传统口味仍最受顾客青睐，占火鸡订单的约六至七成。
-
-黄昫嵃透露，酒店早在今年4月就开始向供应商预订火鸡，并在约一个月前着手准备腌制等工作。
-
-目前已有顾客陆续领取预订的火鸡，不过订单仍主要集中在平安夜和圣诞节当天，分别占总订单的约五成和四成。
-
-> 原文出處：[圣诞火鸡需求看涨 有业者多年维持88元售价料销量增两成](https://www.8world.com/singapore/2026-christmas-turkey-demand-rises-3362456)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1026,51 +1066,67 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 
 
 ---
-## 《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！
+## 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
 
 *2026-12-07*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-（图：Jogja-NETPAC Asian Film Festival/洪玉桔提供）
+一代武打巨星李小龙的影响力跨越世代，其人生哲学至今仍启发着许多人。李小龙女儿李香凝（Shannon Lee）接受vibes专访，分享童年与父亲相处的珍贵回忆，以及多年来传承父亲精神的心路历程。
 
-本地电影 《泡泡糖女孩》 再传捷报！继日前在第27届东京FILMeX国际电影节夺下评审团大奖，如今再获国际肯定，在印度尼西亚举行的日惹亚洲电影节（Jogja-NETPAC Asian Film Festival）上获颁荣誉！
+在李香凝的记忆中，父亲还有鲜为人知的一面。她形容，李小龙为人充满爱心，不仅十分关心家人，也总是活力十足，喜欢玩乐、讲笑话，极具幽默感，也很爱笑。
 
-第21届日惹亚洲电影节于11月28日至12月5日在印尼日惹举行。在电影节的颁奖礼上，《泡》成功拿下“奈派克奖” （NETPAC Award）。评审团盛赞《泡》透过独特而细腻的女孩视角，呈现能伴随观众一同成长的影像，以及唤醒观众内心童真的声音。
+李香凝年仅4岁时，李小龙便离世，因此父女相处的记忆大多是零碎的片段。
 
-“NETPAC奈派克奖”是由亚洲电影促进联盟设立的国际性电影奖项，旨在表彰优秀亚洲电影、鼓励新锐导演，并将亚洲电影及电影人推向国际舞台。
+“我还记得曾到嘉禾片场探望他，也记得在家里和他一起玩。但我最难忘的，其实是他带给我的感受，是他的关注、他的爱，以及他在我身边的感觉。”
 
-洪玉桔接受vibes访问时难掩感恩之情，形容《泡》一路走来获得的每一个奖项，都是一份意想不到的小礼物，而这次获得东南亚邻国的肯定，对她而言更是别具意义。
+李香凝形容，父亲与人相处时，总能将注意力完全集中在对方身上，而这份被重视的感受，至今仍伴随着她。
 
-“这让我意识到，尽管我们有着不同的文化背景，但在童年经历和家庭相处模式上，却有许多相似之处。”
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_02.jpeg%3Fitok%3D8vVlM5VY&q=75)
 
-电影节期间，观众的真挚反应也让洪玉桔留下深刻印象。有观众看完电影后，含着泪走到她面前，就连评审也向她透露，他们观影时感动落泪，还看了两遍电影。片中小演员王宣静、王雪萁的表现尤其令大家印象深刻。
+李小龙的经典名言“Be Water, My Friend”（像水一样吧，朋友），也是李香凝日常生活中奉行的人生哲学。她曾为此撰写书籍“Be Water, My Friend: The Teachings of Bruce Lee”，并努力培养自己随机应变的能力。
 
-洪玉桔欣慰地说：“身为导演，知道这么年轻的演员能够打动不同山文化背景的观众，让我很有满足感。比起奖项本身，这些真挚的交流往往更让我难忘。”
+“我尽量专注于当下生活中发生的事情，试着顺着自己的人生道路前进，让一切自然流动。如果有些事情行不通，我就会尝试寻找另一条路，或者问问自己，是否需要作出一些改变，才能找到自己的方向。其实，我一直都在实践这个理念。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_anggeckgeck_01.jpg%3Fitok%3Dwb203MKe&q=75)
+身为传奇人物的女儿，李香凝不讳言，自己也曾质疑能否达到父亲的成就，让父亲引以为傲。
 
-（图：Jogja-NETPAC Asian Film Festival/洪玉桔提供）
+“我的确感受过压力，怎么可能没有呢？他是这样一位传奇人物。我常常想，我怎样才能让他为我感到骄傲？我的身体状态永远不会像他那么好，也永远不会像他那么成功。”
 
-洪玉桔坦言，当初拍摄《泡》时，并没有多想电影能否获得国际肯定，只希望透过作品，让有过相似童年经历的人获得一些疗愈，不再觉得那么孤单。
+不过，李香凝也明白，自己无需成为父亲那样的人，而是应该活出属于自己的人生。
 
-“这就像是人生交给我去完成的一项任务。无论我选择做什么，都希望尽自己最大的努力。”
+肩负传承父亲精神的责任，李香凝每天都围绕着父亲的事迹展开工作，要建立属于自己的身份并不容易。随着时间推移，她逐渐从中找到对自己而言重要的事物，也找到了属于自己的声音。
 
-身为Marvel超级英雄电影的粉丝，洪玉桔也有着远大的抱负：“我一直梦想有一天能够执导一部Marvel电影，也希望能朝着这个目标努力！”
+“我骨子里就是一个富有创意的人，所以我可以开展各种创作项目、写作，也可以深入思考他的哲学，这些都是我喜欢做的事。”
 
-她完全理解在大银幕上观看“Avengers”的兴奋心情，也期盼国人能以同样的热情支持本地电影。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_03.jpeg%3Fitok%3DMLW_drhz&q=75)
 
-“我希望我们在为国际电影感到兴奋的同时，也能对来自自己家乡的故事抱有同样的热情和自豪感，尤其是当这些作品在世界各地受到喜爱与肯定时。”
+为了让更多人认识父亲，李香凝目前正着手多个创作项目，包括动画、剧集和电影，也刚完成两部以父亲理念为基础的青少年奇幻小说。“我一直在创作，也一直在寻找不同的方式，让新的受众认识他。”
 
-洪玉桔也希望《泡》能成为观众与亲友交流的契机：“我希望观众能从电影中看到一点自己、父母或童年的影子。或许，这部电影还能让他们与亲爱的人展开一些过去从未有过的对话。”
+对于利用AI技术重现李小龙，李香凝认为这是一个较为棘手的课题。
 
-![900人影厅座无虚席，《泡泡糖女孩》夺东京国际电影节“评审团大奖”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ent_anggeckgeck_01.jpg%3Fitok%3DnS-uo-y-&q=75)
+“首先，我理解大家想再次看到他，也明白影迷有多希望再次见到他。但我也想确保无论创作出什么，都能忠于他本人，不会让人觉得不对劲，或是觉得那不像他。我希望非常谨慎地运用AI技术。”
 
-![20261119 ent ahgirl 02](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261119_ent_ahgirl_02.jpg%3Fitok%3DIx7WVOVE&q=75)
+她现阶段只打算进行一些小规模的尝试，待进一步观察这项技术的发展，再考虑扩大运用范围。
 
-![为《泡泡糖女孩》豁出去了！谢俊峰“脱衣脱裤”，自认出道以来最大尺度！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ahgirl_01.jpg%3Fitok%3Dc2puUqfO&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_04.jpeg%3Fitok%3DI9EnULNP&q=75)
 
-![一个想吵架、一个想救妹妹！《泡泡糖女孩》两童星要再拍洪玉桔电影](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2F20261105_ent_ahgirl_01.jpg%3Fitok%3Duat_AZis&q=75)
+李香凝希望透过不同形式的创作，激发年轻一代对父亲的好奇心，进一步认识他的生平与理念。
+
+“我想很多人都知道李小龙这个名字，会联想到武术和动作场面，但他们其实并不真正了解他所坚持的理念，也不太了解他的人生故事。”
+
+她希望年轻一代能够明白父亲为何是如此重要的文化人物，并从他的理念中获得启发，为自己的人生带来改变。
+
+李香凝也特别向新加坡影迷表达谢意，感谢大家至今仍惦记着父亲。
+
+“我非常感谢你们记得他，继续颂扬他、敬仰他。我也很感激能够来到新加坡，继续传承他的精神，让大家记得他，也希望大家能够不断加深对他的认识。”
+
+![AI李小龙有望“重出江湖”？女儿李香凝携手武贝导演酝酿新作！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ent_ai_bruce_lee_01.jpeg%3Fitok%3DOi-XuIlh&q=75)
+
+![亚洲电影学院于新加坡正式开幕，李小龙女儿李香凝出席剪彩！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_asi_01.jpeg%3Fitok%3DKnrxwHRi&q=75)
+
+![第2届金狮大赏评审阵容曝光 惠英红领军张颂文、李香凝等9电影人！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_kara-wai-zhang-song-wen_01.jpg%3Fitok%3DhpHpr9m6&q=75)
+
+![李小龙遗孀庆80岁大寿，女儿李香凝晒照曝近况](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F23%2F20250323_ent_linda-lee.jpg%3Fitok%3D-cTL1Z4S&q=75)
 
 ---
 
@@ -1082,37 +1138,53 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！](https://www.8world.com/movies-shows/ah-girl-3362491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！](https://www.8world.com/people/shannon-lee-3362721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
+## 没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
 
-本地阿哥戚玉武11月28日迎来50岁生日，老婆白薇秀安排一家人出游庆生，让他与生命中最重要的人一起度过这个特别的日子。
+（图：艺人IG/ Steven Ong）
 
-白薇秀在社媒发文分享感想，透露多年来庆祝感恩节已成为家中的小传统。今年，一家人没有像往年一样准备丰盛大餐，而是选择举家出游，为戚玉武庆祝50岁生日。
+在没有社媒和即时通讯软件的年代，想和偶像交流，靠的是一封封亲笔写下的信，而等待偶像回信的那份期待，也是如今不少资深电视迷难忘的追星回忆。
 
-她坦言，旅途中为了兼顾每个人不同的需求，难免手忙脚乱，有时甚至感到疲惫，但回首这趟旅程，即使再来一次，他们依然会做出同样的选择。
+一名网友Steven Ong 在FB群组“Heritage SG Memories”晒出一封珍藏了44年的亲笔回信，勾起昔日追星的美好回忆，而写信人正是本地资深艺人向云！
 
-白薇秀有感而发，随着年纪增长，人们对生日的愿望或许也变得越来越简单。
+这位网友配文写道：“1982年12月7日，你在哪里？”，他忆述当年年仅17岁的自己，曾写信给心仪的偶像向云。
 
-“父母依然能够陪伴出游，看着孩子与祖父母创造共同回忆，即使各自有不同的生活，一家人仍能相聚，这些都是值得珍惜的幸福。”
+“这位小男孩，当年才17岁，他也真爱问，问东问西，问长问短，而这位姐姐还颇有耐性，不厌其烦一一回答他的所问。”
 
-她也感慨，人们有时会将这些事情视为理所当然，直到意识到相聚的时光并非随时都能拥有。今年的感恩节，餐桌上虽然没有火鸡，但值得感恩的事情一点也不少。
+网友形容，当时收到偶像回信的喜悦，非笔墨所能形容，而这封信连同照片，一收藏就是44年。
 
-白薇秀最后不忘甜蜜向老公告白：“50岁生日快乐，我的爱人。愿未来的岁月带给我们健康、更多冒险，以及更多与所爱之人相聚的机会。”
+从网友晒出的亲笔信可见，向云当年以工整的字迹，逐一回答这名小粉丝提出的问题，从为何改艺名、曾主持过哪些节目，到自己的生日、籍贯及兴趣等，都耐心地一一作答。
 
-![独自踏出舒适圈迎挑战，白薇秀七夕告白戚玉武：若没有你我做不到](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F20%2F20260820_ent_joannepeh_qiyuwu.jpg%3Fitok%3DQDKzfSu3&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_xiangyun_02.jpeg%3Fitok%3DUVBFLw-D&q=75)
 
-![白薇秀接受中国合作方高层道歉，退回对方LV道歉礼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F20%2F20260620_ent_joannepeh_qiyuwu.jpg%3Fitok%3D4QBq7ODq&q=75)
+谈及为何取艺名，向云在信中透露，这是公司的意思，认为这个名字比她的本名陈翠嫦来得更好听。她也提到，除了主持《信不信由你》和《斗歌竞艺》，也曾主持《歌林新蕾》，当时则较少在儿童剧中演出。
 
-![白薇秀取消直播带货，哽咽怒斥中国商家态度恶劣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F19%2F20260619_ent_joannepeh.jpg%3Fitok%3Djb76b7wv&q=75)
+有趣的是，向云还透露自己喜欢唱歌，却谦虚地表示唱得不好。得知粉丝希望听她唱歌，她也不忘提醒对方，自己曾在最后一期《信》中献唱，相信对方应该有看过。
 
-![Longchamp“绿色概念专店”登陆狮城！戚玉武、白薇秀、黄思恬、黄暄婷抢先打卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F29%2F20260429_ls_longchamp-green-concept-boutique-cover.jpg%3Fitok%3DqyAIm89q&q=75)
+尽管粉丝足足等了8个月才收到回信，向云也特地在信中解释，虽然对方早在4月份寄出信件，但自己直到最近几个星期才收到，因此未能及时回复，并请对方原谅。
+
+信末，她不忘感谢粉丝的支持与鼓励，表示希望下次再收到对方的回信，还特地附上照片，最后以“顺祝：安康”和俏皮的“Bye-Bye”作结，并留下亲笔签名及日期。
+
+这篇珍贵又温暖的亲笔信照片曝光后，瞬间掀起不少集体回忆，也有人标注向云，并纷纷留言称赞她私下亲切友善的一面。
+
+![向云迎来65岁生日 步入“空巢期”曝晚年心愿](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F20261027_ent_xiangyun.jpg%3Fitok%3DsNHdumgG&q=75)
+
+![结婚37周年罕放闪 向云甜蜜告白陈之财！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F06%2F20260606_ent_xiang-yun-edmund-chen-1.jpg%3Fitok%3DKV-Bnj5Y&q=75)
+
+![如何在AI年代生存？AI给予向云超正面答复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ent_xiangyun_ai.jpg%3Fitok%3D7UrnPWSl&q=75)
+
+![欧萱和“妈妈”向云畅聊拍戏往事，难忘和黄文永片场点滴](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F10%2F20260510_ent_xiangyun_jeanetteaw_huangwenyong.jpg%3Fitok%3DThPUTX_a&q=75)
+
+![陈熙日本举行婚礼 感谢向云缺席《红星大奖》见证自己的人生大事！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F19%2F20260419_ent_e-nerws_chen-xi-holds_wedding-in-japan_02.jpeg%3Fitok%3D7uH_GqQV&q=75)
+
+![7届视帝陈汉玮再争“最佳男主角”掀讨论，向云这样说！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F18%2F20260318_ent_xiangyun_01.jpg%3Fitok%3DetkUL9Np&q=75)
 
 ---
 
@@ -1124,7 +1196,7 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游](https://www.8world.com/e-news/qi-yuwu-50-year-old-birthday-joanne-peh-grateful-three-generation-family-3362406)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆](https://www.8world.com/e-news/xiang-yun-3362831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1308,6 +1380,44 @@ BTS昨晚在曼谷开唱，Lisa也和好友一起去朝圣演唱会。只见她�
 
 
 ---
+## 万梓良婉拒与李修贤见面？好友揭背后原因
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_alex_man_01.jpg%3Fitok%3Dtr0Vho8M&q=75)
+
+（综合讯）曾演出本地戏剧《金枕头》、《陌生人》以及经典港剧和电影的69岁影帝万梓良，近年淡出演艺圈，移居中国长沙生活，却屡次传出健康状况不佳，过去出席公开活动时，不仅被拍到走路不稳、需要工作人员搀扶，甚至得靠轮椅代步。近日与他交情深厚的港星吴志雄在直播中透露，李修贤一直挂念老友，希望能安排两人见面，没想到万梓良却直接婉拒，让外界相当关注他的近况。
+
+万梓良传出定居中国长沙， 好友“大B哥”吴志雄透露李修贤一直想和万梓良相聚叙旧，希望透过他居中牵线，未料，却遭万梓良一口婉拒：“这段时间不方便，暂时不会见人了”。消息传出后，让外界好奇两人是否不合，对此，吴志雄否认此事，他澄清万梓良只是状况欠佳，想要在家里安静休养，并非彼此有嫌隙。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_alex_man_02.jpeg%3Fitok%3D26zyRQaO&q=75)
+
+万梓良过去曾透露自己患有遗传性糖尿病，必须长期服药并注射胰岛素控制病情，近年健康状况反覆，双腿不时出现严重红肿，甚至影响神经系统，导致行动明显迟缓，外出时也曾需要仰赖轮椅代步。
+
+![离婚万梓良30年，恬妞享受单身生活：一个人多逍遥！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ent_tien-niu-tian-xiwei_01.jpg%3Fitok%3DUr-xQoQs&q=75)
+
+![68岁万梓良健康亮红灯？王晶揭老友长期酗酒导致糖尿病，如今靠轮椅代步](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F03%2F20260303_ent_alex-man-1.jpg%3Fitok%3Dh6FLsmNP&q=75)
+
+![67岁万梓良罹病难行走，王晶爆料：靠酒吧卖唱维生](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F01%2F20260301_ent_wan-zi-liang-wong-jing_01.jpg%3Fitok%3DjsKD2w-Y&q=75)
+
+![67岁万梓良恶疾缠身仍坚持演出 登台腿软险摔倒](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F04%2F07%2F20250407_ent_alex-man-1.jpg%3Fitok%3DseHuE42f&q=75)
+
+![近年频传健康状况不佳 万梓良3字亲曝现状](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F05%2F20241005_ent_wan-ziliang.jpg%3Fitok%3DZTYbaHKh&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[万梓良婉拒与李修贤见面？好友揭背后原因](https://www.8world.com/e-news/alex-man-3362866)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 把优质狗粮当一餐 “Human-grade”宠物食品真的可以安心吃？
 
 *2026-12-07*
@@ -1356,91 +1466,13 @@ BTS昨晚在曼谷开唱，Lisa也和好友一起去朝圣演唱会。只见她�
 
 
 ---
-## 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
-
-![20261207 ent shannonlee 01](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_01.jpg%3Fitok%3DyfaQo44b&q=75)
-
-一代武打巨星李小龙的影响力跨越世代，其人生哲学至今仍启发着许多人。李小龙女儿李香凝（Shannon Lee）接受vibes专访，分享童年与父亲相处的珍贵回忆，以及多年来传承父亲精神的心路历程。
-
-在李香凝的记忆中，父亲还有鲜为人知的一面。她形容，李小龙为人充满爱心，不仅十分关心家人，也总是活力十足，喜欢玩乐、讲笑话，极具幽默感，也很爱笑。
-
-李香凝年仅4岁时，李小龙便离世，因此父女相处的记忆大多是零碎的片段。
-
-“我还记得曾到嘉禾片场探望他，也记得在家里和他一起玩。但我最难忘的，其实是他带给我的感受，是他的关注、他的爱，以及他在我身边的感觉。”
-
-李香凝形容，父亲与人相处时，总能将注意力完全集中在对方身上，而这份被重视的感受，至今仍伴随着她。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_02.jpeg%3Fitok%3D8vVlM5VY&q=75)
-
-李小龙的经典名言“Be Water, My Friend”（像水一样吧，朋友），也是李香凝日常生活中奉行的人生哲学。她曾为此撰写书籍“Be Water, My Friend: The Teachings of Bruce Lee”，并努力培养自己随机应变的能力。
-
-“我尽量专注于当下生活中发生的事情，试着顺着自己的人生道路前进，让一切自然流动。如果有些事情行不通，我就会尝试寻找另一条路，或者问问自己，是否需要作出一些改变，才能找到自己的方向。其实，我一直都在实践这个理念。”
-
-身为传奇人物的女儿，李香凝不讳言，自己也曾质疑能否达到父亲的成就，让父亲引以为傲。
-
-“我的确感受过压力，怎么可能没有呢？他是这样一位传奇人物。我常常想，我怎样才能让他为我感到骄傲？我的身体状态永远不会像他那么好，也永远不会像他那么成功。”
-
-不过，李香凝也明白，自己无需成为父亲那样的人，而是应该活出属于自己的人生。
-
-肩负传承父亲精神的责任，李香凝每天都围绕着父亲的事迹展开工作，要建立属于自己的身份并不容易。随着时间推移，她逐渐从中找到对自己而言重要的事物，也找到了属于自己的声音。
-
-“我骨子里就是一个富有创意的人，所以我可以开展各种创作项目、写作，也可以深入思考他的哲学，这些都是我喜欢做的事。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_03.jpeg%3Fitok%3DMLW_drhz&q=75)
-
-为了让更多人认识父亲，李香凝目前正着手多个创作项目，包括动画、剧集和电影，也刚完成两部以父亲理念为基础的青少年奇幻小说。“我一直在创作，也一直在寻找不同的方式，让新的受众认识他。”
-
-对于利用AI技术重现李小龙，李香凝认为这是一个较为棘手的课题。
-
-“首先，我理解大家想再次看到他，也明白影迷有多希望再次见到他。但我也想确保无论创作出什么，都能忠于他本人，不会让人觉得不对劲，或是觉得那不像他。我希望非常谨慎地运用AI技术。”
-
-她现阶段只打算进行一些小规模的尝试，待进一步观察这项技术的发展，再考虑扩大运用范围。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_04.jpeg%3Fitok%3DI9EnULNP&q=75)
-
-李香凝希望透过不同形式的创作，激发年轻一代对父亲的好奇心，进一步认识他的生平与理念。
-
-“我想很多人都知道李小龙这个名字，会联想到武术和动作场面，但他们其实并不真正了解他所坚持的理念，也不太了解他的人生故事。”
-
-她希望年轻一代能够明白父亲为何是如此重要的文化人物，并从他的理念中获得启发，为自己的人生带来改变。
-
-李香凝也特别向新加坡影迷表达谢意，感谢大家至今仍惦记着父亲。
-
-“我非常感谢你们记得他，继续颂扬他、敬仰他。我也很感激能够来到新加坡，继续传承他的精神，让大家记得他，也希望大家能够不断加深对他的认识。”
-
-![AI李小龙有望“重出江湖”？女儿李香凝携手武贝导演酝酿新作！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ent_ai_bruce_lee_01.jpeg%3Fitok%3DOi-XuIlh&q=75)
-
-![亚洲电影学院于新加坡正式开幕，李小龙女儿李香凝出席剪彩！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_asi_01.jpeg%3Fitok%3DKnrxwHRi&q=75)
-
-![第2届金狮大赏评审阵容曝光 惠英红领军张颂文、李香凝等9电影人！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_kara-wai-zhang-song-wen_01.jpg%3Fitok%3DhpHpr9m6&q=75)
-
-![李小龙遗孀庆80岁大寿，女儿李香凝晒照曝近况](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F23%2F20250323_ent_linda-lee.jpg%3Fitok%3D-cTL1Z4S&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！](https://www.8world.com/people/shannon-lee-3362721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 玄彬、孙艺真东京约会被偶遇，夫妻真实日常藏不住！
 
 *2026-12-07*
 
-《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
 
-戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
+没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
 
 3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
 
@@ -1688,33 +1720,53 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
-## 子宫肌瘤突下滑、大量出血送急诊，黄小柔亲揭惊魂经历
+## 《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_sunnie_huang_01.jpg%3Fitok%3DM2UjHoH-&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
 
-（综合讯）台湾女星黄小柔日前传出身体不适紧急停工，引发外界担忧，她今天（7日）透过社媒向外界报平安，透露自己因为子宫肌瘤突然下滑，造成大量出血才送急诊，呼吁“身体发出的讯号真的不能轻忽”，最重要的是定期做身体健康检查。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_anggeckgeck.jpeg%3Fitok%3DbXfimIRe&q=75)
 
-黄小柔今天在社媒发长文，一开头写道“这几天，真的经历了一场让自己难忘的惊魂记”，透露自己因为子宫肌瘤突然下滑，造成大量出血，幸好她的老公立刻决定送急诊，才免于一场憾事发生，但当下的心情却是“又慌又害怕”。
+（图：Jogja-NETPAC Asian Film Festival/洪玉桔提供）
 
-黄小柔也在文中感谢一路协助的护理人员，不仅在最需要的时候时刻陪伴在身旁，也展现专业的态度处理病情“让我能够平安度过这次难关”。
+本地电影 《泡泡糖女孩》 再传捷报！继日前在第27届东京FILMeX国际电影节夺下评审团大奖，如今再获国际肯定，在印度尼西亚举行的日惹亚洲电影节（Jogja-NETPAC Asian Film Festival）上获颁荣誉！
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_sunnie_huang_02.jpg%3Fitok%3DvGz4FMg5&q=75)
+第21届日惹亚洲电影节于11月28日至12月5日在印尼日惹举行。在电影节的颁奖礼上，《泡》成功拿下“奈派克奖” （NETPAC Award）。评审团盛赞《泡》透过独特而细腻的女孩视角，呈现能伴随观众一同成长的影像，以及唤醒观众内心童真的声音。
 
-黄小柔接着分享经历这场意外的心情，表示因为忙于工作和关心家人，却疏于照顾自己，让她惊觉“身体发出的讯号真的不能轻忽，定期健康检查、留意身体的变化，有任何不舒服都不要拖延，更不要觉得忍一忍就没事了”，体认到有一个健康的身体多么难能可贵的一件事，她在文末写下“记得，照顾好自己，才有更多力量照顾我们爱的人。健康，真的比什么都重要”。
+“NETPAC奈派克奖”是由亚洲电影促进联盟设立的国际性电影奖项，旨在表彰优秀亚洲电影、鼓励新锐导演，并将亚洲电影及电影人推向国际舞台。
 
-帖文一出，不少网友都纷纷留言，替她加油打气，祝福她早日康复。
+洪玉桔接受vibes访问时难掩感恩之情，形容《泡》一路走来获得的每一个奖项，都是一份意想不到的小礼物，而这次获得东南亚邻国的肯定，对她而言更是别具意义。
 
-![晒病床照宣布取消多项工作，黄小柔发文向亲友致歉！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_sunniehuang.jpg%3Fitok%3Dhqfm-474&q=75)
+“这让我意识到，尽管我们有着不同的文化背景，但在童年经历和家庭相处模式上，却有许多相似之处。”
 
-![黄小柔爆料“演艺圈黑幕”，这些小动作让她直呼看不下去！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F01%2F15%2F20250115_ent_sunnie-huang_01.jpg%3Fitok%3DtQVwRUWY&q=75)
+电影节期间，观众的真挚反应也让洪玉桔留下深刻印象。有观众看完电影后，含着泪走到她面前，就连评审也向她透露，他们观影时感动落泪，还看了两遍电影。片中小演员王宣静、王雪萁的表现尤其令大家印象深刻。
 
-![演艺圈真的不好混 黄小柔揭耍心机内幕，劝儿子三思](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F07%2F20241007_ent_e-news_sunnie-huang.jpg%3Fitok%3DfCBbcQem&q=75)
+洪玉桔欣慰地说：“身为导演，知道这么年轻的演员能够打动不同山文化背景的观众，让我很有满足感。比起奖项本身，这些真挚的交流往往更让我难忘。”
 
-![点名“后辈占位”，黄小柔遭网酸：老艺人真恐怖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F19%2F20241219_ent_sunnie-huang_01.jpg%3Fitok%3D9M70UoP3&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_anggeckgeck_01.jpg%3Fitok%3Dwb203MKe&q=75)
 
-![庆祝结婚10周年，黄小柔揪家人重拍婚纱！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F13%2F20241113_ent_huang-xiao-rou_01.jpg%3Fitok%3DqZRuBgRd&q=75)
+（图：Jogja-NETPAC Asian Film Festival/洪玉桔提供）
+
+洪玉桔坦言，当初拍摄《泡》时，并没有多想电影能否获得国际肯定，只希望透过作品，让有过相似童年经历的人获得一些疗愈，不再觉得那么孤单。
+
+“这就像是人生交给我去完成的一项任务。无论我选择做什么，都希望尽自己最大的努力。”
+
+身为Marvel超级英雄电影的粉丝，洪玉桔也有着远大的抱负：“我一直梦想有一天能够执导一部Marvel电影，也希望能朝着这个目标努力！”
+
+她完全理解在大银幕上观看“Avengers”的兴奋心情，也期盼国人能以同样的热情支持本地电影。
+
+“我希望我们在为国际电影感到兴奋的同时，也能对来自自己家乡的故事抱有同样的热情和自豪感，尤其是当这些作品在世界各地受到喜爱与肯定时。”
+
+洪玉桔也希望《泡》能成为观众与亲友交流的契机：“我希望观众能从电影中看到一点自己、父母或童年的影子。或许，这部电影还能让他们与亲爱的人展开一些过去从未有过的对话。”
+
+![900人影厅座无虚席，《泡泡糖女孩》夺东京国际电影节“评审团大奖”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ent_anggeckgeck_01.jpg%3Fitok%3DnS-uo-y-&q=75)
+
+![20261119 ent ahgirl 02](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261119_ent_ahgirl_02.jpg%3Fitok%3DIx7WVOVE&q=75)
+
+![为《泡泡糖女孩》豁出去了！谢俊峰“脱衣脱裤”，自认出道以来最大尺度！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ahgirl_01.jpg%3Fitok%3Dc2puUqfO&q=75)
+
+![一个想吵架、一个想救妹妹！《泡泡糖女孩》两童星要再拍洪玉桔电影](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2F20261105_ent_ahgirl_01.jpg%3Fitok%3Duat_AZis&q=75)
 
 ---
 
@@ -1726,7 +1778,7 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[子宫肌瘤突下滑、大量出血送急诊，黄小柔亲揭惊魂经历](https://www.8world.com/e-news/sunnie-huang-3362616)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！](https://www.8world.com/movies-shows/ah-girl-3362491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1898,57 +1950,15 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
-## 节目表（12月7日至12月13日）
-
-*2026-12-05*
-
-Signal: Part 2悬疑神剧“Signal”正式推出第2季，李帝勋、金憓秀、赵震雄3大主演原班回归，金牌编剧金银姬也再度操刀。故事延续首季留下的悬念，过去与现在的刑警再次透过神秘无线电联手查案，这回更将深挖政商勾结与公权力腐败的黑幕。12月7日，星期一，HBO Max上线。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tvhighlights_01.jpeg%3Fitok%3DxT7Exd7v&q=75)
-
-悬疑神剧“Signal”正式推出第2季，李帝勋、金憓秀、赵震雄3大主演原班回归，金牌编剧金银姬也再度操刀。故事延续首季留下的悬念，过去与现在的刑警再次透过神秘无线电联手查案，这回更将深挖政商勾结与公权力腐败的黑幕。
-
-12月7日，星期一，HBO Max上线。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tvhighlights_03.jpg%3Fitok%3DglDjB-8v&q=75)
-
-韩国年代剧“Tantara”由宋慧乔与孔刘首度合作演出，以细腻的笔触记录了现代商业娱乐产业跨越数十年的崛起与变迁。该剧名源自韩语词汇“ddanddara”，这一词汇在历史上曾带有轻蔑意味，常被用于指代艺人、音乐人或巡回表演者，但在当今流行文化中已演变得更为随性。作为探讨“奢华腕表”般精致演艺圈生态的作品，它通过独特的视角引发观众共鸣。
-
-剧情跟随一群在战后工业化进程中，于首尔社会环境中寻找生存与发展契机的角色。随着拍摄工作于2026年初圆满落幕，这部历史叙事剧深入剖析了人才管理、唱片制作、舞台表演及独立创业如何构建起韩国20世纪娱乐文化的基石。这部剧如同精准的奢华腕表，巧妙地将时代变迁与个人命运融合在一起。
-
-12月11日，星期五，Netflix上线。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tvhighlights_02.jpg%3Fitok%3D09b7xnt_&q=75)
-
-微短剧“The Inheritance”由Rurusama、黄豪 、陈锦宏、 郑斌辉 及许美珍登主演。剧情讲述21岁的Han Ji-eun（Rurusama饰）在韩国生活了10年，应祖父的要求返回新加坡，没想到迎接她的竟是祖父的葬礼。她更意外继承了自己一直抗拒的林氏家族商业帝国的控股权。
-
-当祖父的鬼魂现身，恳求她挽救家族声誉，Ji-eun与青梅竹马 Ziming（黄豪饰）逐渐卷入一场错综复杂的家族谜团。随着尘封多年的秘密逐一浮出水面，她对家族的一切认知也面临颠覆。
-
-“The Inheritance”融合家族恩怨、悬疑及超自然元素，探讨财富背后的代价、家族传承的重担，以及那些终究无法被掩埋的秘密。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[节目表（12月7日至12月13日）](https://www.8world.com/movies-shows/tv-highlights-3361101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## en王翊恩2027年1月来新开唱！
 
 *2026-12-06*
 
 中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。en王翊恩“LISTEN”世界巡回演唱会（新加坡站）日期：2027年1月24日（星期日）时间：6pm地点：圣淘沙名胜世界会议中心
 
-《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
 
-戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
+没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
 
 3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
 
@@ -3078,9 +3088,9 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
 
-《泡泡糖女孩》印尼夺下“NETPAC奈派克奖”，洪玉桔梦想执导Marvel电影！
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
 
-戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
+没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
 
 3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
 

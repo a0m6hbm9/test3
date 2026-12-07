@@ -1,3 +1,25 @@
+## https://youtube.com/shorts/vyjom0HOXQo?si=MH2hOaE37vXhiRNO
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/vyjom0HOXQo?si=MH2hOaE37vXhiRNO
+
+> 原文出處：[https://youtube.com/shorts/vyjom0HOXQo?si=MH2hOaE37vXhiRNO](https://cofacts.tw/article/2wzzapbfvq07o)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 「合利他命」天天吃？網友驚喊不知是藥品 藥師示警：過量恐傷神經 | 聯合新聞網 | LINE TODAY
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+「合利他命」天天吃？網友驚喊不知是藥品 藥師示警：過量恐傷神經 | 聯合新聞網 | LINE TODAY
+
+https://liff.line.me/1454987169-1WAXAP3K/v3/article/Op3mV2v?utm_source=lineshare
+
+> 原文出處：[「合利他命」天天吃？網友驚喊不知是藥品 藥師示警：過量恐傷神經 | 聯合新聞網 | LINE TODAY](https://cofacts.tw/article/3qb4qczhr3kpa)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://vip-tcat.ncb3nuao.cfd/?q=hM208181
 
 *2026-12-07｜Cofacts 真的假的（社群查核資料）*
@@ -2255,123 +2277,3 @@ https://www.threads.com/share/BAWL88ToDZ
 https://www.facebook.com/share/v/1EuLK4P8fj/
 
 > 原文出處：[https://www.facebook.com/share/v/1EuLK4P8fj/](https://cofacts.tw/article/i6ge13p9ax9n)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1D59j35pCZ/
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1D59j35pCZ/
-
-> 原文出處：[https://www.facebook.com/share/v/1D59j35pCZ/](https://cofacts.tw/article/2m1wg6dg4xqp0)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 為什麼買了「TOYOTA」的人都後悔了?
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-為什麼買了「TOYOTA」的人都後悔了?
-
-因為有5大缺點一定要知道
-
-*「核心優勢」:妥協與平衡的代名詞
-
-1.长途驾驶舒服√ 同配置更優惠√
-
-1. 經濟性佳√
-
-2.保養成本低√
-
-妥協性能
-
-「核心缺點」:5大潛在不滿與弊端
-
-1. 動力保守(保守)
-
-1. 保守动力系统
-
-2. 後勁不足
-
-2.車漆偏薄(薄/軟)
-
-1. 易受損
-
-2.保養難√
-
-3. 妥協性能
-
-零件供應豐富
-
-4. 定期檢查
-
-妥協駕駛手
-
-4.「潰縮吸能」(潰縮)
-
-濆縮吸能設計
-
-3.車身隔音(隔音) ○
-
-1. 隔音水平一般
-
-2. 噪音過大
-
-5.底盤調校(舒適)
-
-1.底偏向舒適
-
-2. 缺乏操控趕
-
-操控樂趣(操樂)
-
-台汽車行驶:理性選擇
-
-Correct choices
-
-1. 長途駕駛
-
-2. 溢價與性價
-
-3. 視野與盲區
-
-經濟
-
-長途驾驶,
-
-前視
-
-个☑操控?
-
-窗的揲路的
-
-方式
-
-SUV與轿車综合方案综合性能分析...
-
-☑保養?
-
-☑車漆?
-
-正確選擇√
-
-經濟佳√
-
-經濟佳 √
-
-保養低。
-
-保守動力
-
-√高油耗
-
-˙高油耗
-
-√車漆薄
-
-舒適底盤√
-
-耗油效果:豐田<豐田√保養性:豐田<豐田/推薦:市區通勤->豐田:長途行駛>操控図
-
-> 原文出處：[為什麼買了「TOYOTA」的人都後悔了?](https://cofacts.tw/article/MTkoSqIBEY7yIwhp31wb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

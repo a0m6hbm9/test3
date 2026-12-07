@@ -1952,7 +1952,7 @@ Apple 知道，在搬新屋、安定下來前，會繼續創作有關宏福苑�
 
 今日下午起，有市民自發到廣福道休憩處獻花，附近有兩名便衣警員駐守。現場所見休憩處一角放置了一個水桶，內有五、六束鮮花，亦有鮮花置放在休憩處不同角落；下午一名男士持白花到場、合起雙眼悼念，有便衣警拍攝作記錄。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F20261122_WanFukCourt-%E5%89%AF%E6%9C%AC-3.jpeg&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F20261122_WanFukCourt-%E5%89%AF%E6%9C%AC-3.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F20261122_WanFukCourt-%E5%89%AF%E6%9C%AC-6.jpeg&q=75)
 
@@ -2310,7 +2310,7 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 
 深夜 11 時許，廉署人員在「澔天」帶走被捕人士。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2FDVS05124-1.jpeg&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2FDVS05124-1.jpeg&q=75)
 
 一男子由廉署人員押到「永豐工程」的辦公室，他當時以白毛巾遮臉。
 

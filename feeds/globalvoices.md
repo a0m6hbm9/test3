@@ -4,7 +4,7 @@
 
 基礎設施受損、災民生計中斷、援助透明度飽受質疑，在在都讓重建災區、恢復公共服務，以及幫助災民重拾生計的工作變得更加艱困， ──對於近期遭遇洪災的尼泊爾社區來說，眼前的復原之路還很漫長。
 
-![塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8663.webp&q=75)
+![塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8663.webp&q=75)
 
 圖為怒瓦闊特縣德維加特村，塔迪河畔的民宅／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -28,7 +28,7 @@
 
 當局尚未對長期重建計畫的具體進度發布 更進一步的消息 。 大部分的外援目前仍然用於滿足醫療援助、食物和臨時住所（如帳篷）等緊急需求 。
 
-![空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses-675x900.webp&q=40)
+![空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=15)
 
 空無一人的房子還能叫做家嗎？本文作者 Susmita Aryal 在 2026 年 10 月 7 日，於怒瓦闊特縣比德爾市的廢墟之中留下了身影（照片由 Maya Devi Aryal 提供；經授權使用）
 
@@ -40,7 +40,7 @@
 
 怒瓦闊特縣比德爾市／Tara Devi Tamang 和其他災民正在市政府的辦公室等待領取救濟物資和日常用品（照片由作者提供；經授權使用）
 
-![散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FDaily-essentials-scattered-1200x675.webp&q=75)
+![散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FDaily-essentials-scattered.webp&q=1)
 
 怒瓦闊特縣比德爾市／散落在災區的日常用品（照片由作者提供；經授權使用）
 
@@ -48,11 +48,11 @@
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-![某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=1)
+![某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=70)
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
-![破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-viral-house-broken-window-1200x675.webp&q=75)
+![破損的玻璃窗被用於緊急逃生，引發關注 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-viral-house-broken-window.webp&q=1)
 
 怒瓦闊特縣比德爾市／破損的玻璃窗被用於緊急逃生的這張照片，引發各界關注（照片由作者提供；經授權使用）
 
@@ -60,7 +60,7 @@
 
 怒瓦闊特縣比德爾市／災區的一處河畔，房屋已蕩然無存（照片由作者提供；經授權使用）
 
-![一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8586-1200x675.webp&q=60)
+![一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FIMG_8586.webp&q=30)
 
 怒瓦闊特縣比德爾市／一頂安全帽孤零零地留在原地，等待主人（照片由作者提供；經授權使用）
 
@@ -746,7 +746,7 @@ ANC總部。影像來源： Babak Fakhamzadeh. 授權條款：需標示原作者
 
 港警考慮使用無人機執行例行勤務，並利用AI分析無人機捕捉的影像。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F12%2Fpexels-peepsbeirne-20339626-1200x683.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F12%2Fpexels-peepsbeirne-20339626.jpg&q=75)
 
 飛行中的無人機。由Ryan Beirne上傳至 Pexels ，可免費使用。
 
@@ -920,7 +920,7 @@ Tiktok 上的埃及用戶 @100._._6 也經常發布影片，一邊讚揚埃及�
 
 為了深入了解身為紀錄片工作者在尼泊爾所要面臨到的挑戰與喜悅，全球之聲對加德滿都電影工作者 Rajan Kathet 進行了採訪
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM.png&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F09%2FScreenshot-2024-09-02-at-6.18.20-AM.png&q=75)
 
 來自 TIDF YouTube 頻道 的 Rajan Kathet 紀錄片《巡冬沒有假期》截圖
 
@@ -1080,7 +1080,7 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 米翁波林地 涵蓋了剛果盆地和南部非洲的好幾個國家。 這些林地由熱帶和亞熱帶草原組成，每公頃每年可吸收 0.5 噸至 0.9 噸的碳 ，使它們成為抵消人類碳排放的重要組成部分。 布隆迪、坦尚尼亞、馬拉威、剛果民主共和國、安哥拉、莫三比克、南非、納米比亞、尚比亞和辛巴威等擁有米翁波林地的國家從森林中受益匪淺，因為這些森林能有效對抗全球暖化和侵蝕現象，並有助於 限制該地區的氣候災害 。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FNyika_miombo.jpg&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FNyika_miombo.jpg&q=70)
 
 馬拉維的米翁波森林。圖片許可： Wikicommons license CC BY-SA 3.0
 
@@ -2048,7 +2048,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 而這組化石的故事背後所揭露的，正是蒙古古生物學界所面臨到的最大挑戰：恐龍化石的走私行為──這組勇士特暴龍化石當初差點在 2012 年一場紐約的拍賣會上被賣掉，後來才在 2013 年被 歸還 給蒙古。而在 2016 年，更有超過 30 組化石是在美國的拍賣會上被找回來的；現如今，這些化石都各自被陳列在蒙古恐龍中央博物館的 不同展廳 之中。 據說 ，在當初被尋回的恐龍化石之中，有一組正是由好萊塢演員 尼可拉斯凱吉 所買下的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345-scaled.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345.jpg&q=75)
 
 勇士特暴龍 化石／烏蘭巴托蒙古恐龍中央博物館（照片由作者提供／經授權使用）
 
@@ -2582,7 +2582,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 台灣的賽德克族也曾有過一段為了自身權益、挺身對抗日本殖民政權的歷史。
 
-![A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=1)
+![A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=65)
 
 賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2622,7 +2622,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 自 1940 年代後期、 國民黨 來到台灣之後，為了方便管理，賽德克族被錯誤地歸類為 泰雅族 的一支，達七十年之久；一直要到 2008 年的四月，賽德克族才 終獲正名 ，成為台灣的第十四個原住民族。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FScreen-Shot-2019-07-25-at-10.44.59-am.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FScreen-Shot-2019-07-25-at-10.44.59-am.png&q=75)
 
 描繪賽德克族的壁畫（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2766,7 +2766,7 @@ A post shared by upasna 🎙️ Comeback Minimalist (@comebackminimalist)
 
 「我們這裡一開始下雨、就是魚兒要開始繁殖的時候了。然後到了六月，魚就肥了。」但問題是，隨著降雨型態改變，本來在六月才會長出的苔蘚、現在五月就出現了，比大家預期的都要早；而一旦魚兒開始吃起這些苔蘚，就不長肉了。他的結論是：「所以，魚還沒肥、雨卻早早來了，魚就肥不起來了。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F08%2FAlcir-Ricardo-da-etnia-Baniwa-mostra-o-lixo-que-esta%CC%81-chegando-pelo-Rio-a-comundade-de-Yamado-fica-da-outro-lado-da-cidade-Foto-Paulo-Desana-2.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F08%2FAlcir-Ricardo-da-etnia-Baniwa-mostra-o-lixo-que-esta%CC%81-chegando-pelo-Rio-a-comundade-de-Yamado-fica-da-outro-lado-da-cidade-Foto-Paulo-Desana-2.jpg&q=75)
 
 Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內格羅河漂流至此的垃圾（照片來源：Paulo Desana/Agência Pública）
 
@@ -2874,7 +2874,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 「公民科學」的概念，就是鼓勵未經訓練的社會大眾〔一起投入科學活動〕，來協助專業團隊達成他們的研究目標；這些民眾可以參與的任務也是相當多元，比方說：在美國航太總署的「 特徵獵人 」計畫中，他們就在資料分析方面幫了大忙；在「 看見鬣蜥 」的計畫裡，他們也在瀕危物種的數量統計中起到了作用；有時候，他們也會協助收集樣本 ── 收集塑膠碎片的活動，便是這樣的例子。我總認為，如果可以從宏觀的角度去看事情、再搭配生活中的在地實踐，那麼便可以期待最好的結果 ── 因為你在拯救地球的同時，也可以造福鄉里。我在我任職的科學中心負責推動這項有關塑膠碎片的公民科學計畫時，也是這樣想的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-4.jpg&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-4.jpg&q=65)
 
 公民科學的參與者是尋找塑膠碎片的重要助力（攝影：Michał Karmelita／經許可使用）
 
@@ -3074,7 +3074,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 倘若能秉持「性別中立」與「多元共融」的精神、放寬衣著標準，職場中的少數族群──如身心障礙者、LGBTQ+ 群體──便可望迎來更多機會。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2Fimage1-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2Fimage1-1.png&q=75)
 
 插畫／© Galina Hasanova（經許可使用）
 
@@ -3886,7 +3886,7 @@ Nigina 目前正在對同樣逃離家鄉、來到伊斯坦堡的俄羅斯人進�
 
 而在卡德柯伊、反戰音樂會的現場──三月上旬才到伊斯坦堡的 Evgeniy 一個人站在場外，呼籲大家團結反戰；他手中的告示這樣寫道：「我們自顧不暇，竟讓戰爭發生。」Evgeniy 受訪時說，在 2014 年、俄羅斯 併吞了克里米亞 的時候，俄羅斯人都忙著自己的事、無暇他顧。「沒有人預見得到，居然會發生今天這樣的事情。而在我看來，即便是現在、在伊斯坦堡這裡，俄羅斯人多還是各有各忙──忙著 到銀行開戶 、忙著申請居留許可；可是在烏克蘭，戰火正在蔓延。雖然我也理解，大家都有自己的問題要面對，但再怎麼說，現在沒有什麼比烏克蘭正在經歷的一切來得更為迫切、更需要大家關注了。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1625.jpeg&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1625.jpeg&q=75)
 
 音樂會場外，舉著告示的 Evgeniy（照片由作者提供）
 
@@ -4908,7 +4908,7 @@ Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with 
 
 *2021-05-03*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2F3-RTF_Collage-800x580.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2F3-RTF_Collage.jpg&q=75)
 
 以「三指為民主」為主意象的拼貼畫；取材自「三指禮」（Raise Three Fingers）網站。
 
@@ -5862,7 +5862,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 在新冠肺炎的疫情中，世界各地的民眾利用敲擊鍋碗瓢盆的方式，吸引政治人物和決測者的注意力......
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2FBolsonaro_%C3%A9_alvo_de_panela%C3%A7o_durante_pronunciamento_sobre_coronav%C3%ADrus_-_YouTube_-_2020-04-13_19.22.34.png&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2FBolsonaro_%C3%A9_alvo_de_panela%C3%A7o_durante_pronunciamento_sobre_coronav%C3%ADrus_-_YouTube_-_2020-04-13_19.22.34.png&q=75)
 
 3月24日，巴西總統在電視上舉行全國性演說時，巴西民眾在自家陽台上抗議的畫面。 圖片:德國之聲(Deutsche Welle)在Youtube頻道上的新聞截圖。
 
@@ -6212,7 +6212,7 @@ ADN-Balkans的創始成員包含兩個全球之聲的內容夥伴，分別是來
 
 阿根廷自上月三十日進入強制居家隔離後，因遭受性暴力而撥打求助專線的女性增加了六成之多。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2Fruidazo.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2Fruidazo.png&q=75)
 
 阿根廷公共新聞電視台(Televisión Pública Noticias)在 Youtube 頻道上的截圖。
 

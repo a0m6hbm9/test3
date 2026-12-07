@@ -1,3 +1,21 @@
+## Groundwork laid out for Muslim-friendly tourism push
+
+Groundwork laid out for Muslim-friendly tourism push
+
+2026-12-07 HKT 18:05
+
+![The Polytechnic University research team surveyed 726 Muslim travellers to pinpoint gaps in Hong Kong's Muslim tourism infrastructure. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880618_1_L_20261207180554.jpg&q=75)
+
+The Polytechnic University research team surveyed 726 Muslim travellers to pinpoint gaps in Hong Kong's Muslim tourism infrastructure. Photo: RTHK
+
+Researchers from the School of Hotel and Tourism Management at Polytechnic University have developed a framework to help Hong Kong evaluate how well it serves Muslim travellers and pinpoint gaps in tourism infrastructure. In the nine months spent on the project, the team first reviewed academic literature and engaged stakeholders through interviews and focus groups, including the Hong Kong Tourism Board and the Incorporated Trustees of the Islamic Community Fund of Hong Kong. Between August and October, the team surveyed 726 Muslim travellers, asking them about their experiences in Hong Kong. Analysing the survey results, the researchers established seven major indicators to assess a city's Muslim-friendliness: policy and halal certification governance; destination accessibility and digital access to Muslim travel-related information; halal dining and certification ecosystem; prayer facilities and religious infrastructure; accommodation and physical facilities; social cultural and recreational environment; as well as service culture and inclusivity cues. Principal investigator Catherine Cheung said respondents generally spoke positively of their experience in Hong Kong, noting the city has the potential to establish itself as a leading Muslim-friendly destination. "Our key finding is that Hong Kong is already perceived positively by Muslim travellers, and Hong Kong also demonstrates strength in policy and certification governance, a safe and clean environment, destination accessibility and overall visitor experience using our Muslim-friendly tourism indicators," the professor said. "Hong Kong can establish itself as a leading Muslim-friendly destination in a Muslim-minority context by combining policy leadership, infrastructure investment, service excellence and service innovation." Pointing to areas for improvement, Cheung stressed that the service industry needs to provide more staff training to build halal knowledge. She stressed that Muslim travellers also want more halal dining options, alongside more prayer and washroom facilities at tourist attractions and transport hubs, adding that authorities should think of ways to differentiate the city.
+
+Edited by Edmond Fong
+
+> 原文出處：[Groundwork laid out for Muslim-friendly tourism push](https://news.rthk.hk/rthk/en/component/k2/1880618-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Politburo meeting highlights technological revolution
 
 Politburo meeting highlights technological revolution
@@ -100,7 +118,9 @@ Over 30 injured as KMB buses collide in San Po Kong
 
 The crash near Rhythm Garden leaves dozens injured. Photo: RTHK
 
-Two KMB buses collided in San Po Kong shortly after noon on Monday, police said, leaving more than 30 people injured. The crash involving buses No. 84M and 11C occurred near Rhythm Garden, a housing estate on Choi Hung Road. At least 33 people were initially reported to have been hurt, with ambulance crews treating them at the scene. The route 84M bus connects Chevalier Garden in Ma On Shan with Lok Fu, while route 11C operates between Sau Mau Ping and Chuk Yuen Estate. Online photos showed that the windscreen of the 11C bus was dented and cracked.
+Two KMB buses collided in San Po Kong shortly after noon on Monday, police said, leaving more than 30 people injured. The crash involving buses No. 84M and 11C occurred near Rhythm Garden, a housing estate on Choi Hung Road. At least 33 people were initially reported to have been hurt, with ambulance crews treating them at the scene. The route 84M bus connects Chevalier Garden in Ma On Shan with Lok Fu, while route 11C operates between Sau Mau Ping and Chuk Yuen Estate. Online photos showed that the windscreen of the 11C bus was dented and cracked. KMB said both drivers have been suspended with immediate effect and that it will cooperate with the police investigation into the cause of the accident. The bus company also said staff were dispatched to provide assistance to the affected passengers. _____________________________
+
+Last updated: 2026-12-07 HKT 18:29
 
 Edited by Edmond Fong
 
@@ -189,10 +209,6 @@ Edited by Edmond Fong
 Booking fee mulled for Po Pin Chau
 
 2026-12-07 HKT 12:47
-
-![Mickey Lai, centre, says the booking fee should not be too low or it would fail to deter no-shows, but it shouldn't be too high either to put off travellers altogether. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880570_1_L_20261207124724.jpg&q=75)
-
-Mickey Lai, centre, says the booking fee should not be too low or it would fail to deter no-shows, but it shouldn't be too high either to put off travellers altogether. Photo: RTHK
 
 A booking fee of less than HK$100 is being proposed for the Po Pin Chau trail in Sai Kung East Country Park during peak periods. Authorities also said those who do not show up will be barred from making new bookings for six months. Earlier, a trial booking system was in place for the trail famous for its volcanic rock columns and coastal scenery. Under the scheme held in September and October, a daily quota of 2,000 was set for weekends, the Mid-Autumn Festival period and the National Day Golden Week, requiring hikers to register for free using their names. While the reservation rate exceeded 90 percent during the trial, actual turnout frequently dropped below 50 percent, with the highest no-show rate hitting 75 percent on October 2. To tackle the issue, authorities will ban no-shows from registering again for six months when the booking system takes effect later this month. The cancellation deadline has been relaxed, shortening to 24 hours in advance from 48 hours during the trial, while officials will waive penalties for extreme weather, such as when an amber rainstorm warning or higher is in effect. While officials have not yet come up with the level of the booking fee, the director of the Agriculture, Fisheries and Conservation Department, Mickey Lai, stressed that setting it too low would fail to discourage no-shows while charging too much could put visitors off altogether. “The fee itself should have enough motivation for visitors to take it seriously," he told a press conference. "If they pay the fee, they need to come so that they will be able to enjoy the hiking experience. "Of course, right now there's no such thing. They can book the place in the reservation system anytime, and just do not turn up with no penalty.” Lai suggested the charge could be around HK$50 to HK$60 – and no more than HK$100 – citing fees at certain mainland scenic spots as well as the standard HK$30 admission fee for the Hong Kong Wetland Park. Authorities said they have started drafting legislative amendments relating to the booking fee and aim to have them passed by mid-next year. Regarding the six-month ban, Lai maintained it is not overly harsh. It will take effect during the next phase of the scheme – running from December 25 to April – with bookings required for weekends, public holidays and the Chinese New Year holiday on the mainland from February 5 to 14.
 
@@ -1737,17 +1753,3 @@ A coalition of US tech companies has issued an extraordinary late-night call for
 Edited by Tony Sabine
 
 > 原文出處：[Tech giants push for urgent advanced encryption takeup](https://news.rthk.hk/rthk/en/component/k2/1880179-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Seven nabbed over HK$12m robbery of 221 Rolex watches
-
-Seven nabbed over HK$12m robbery of 221 Rolex watches
-
-2026-12-03 HKT 14:37
-
-Seven men have been arrested over a robbery of 221 Rolex watches worth about HK$12 million in Hung Hom two days ago. Superintendent Ching Chi-yan on Thursday said the victim, a 39-year-old Italian, was waiting for a car outside his residence in Hung Hom when the incident happened on Tuesday afternoon. He said the victim was threatened by two men with what appeared to be a sharp object. They then snatched his two suitcases before fleeing the scene in a getaway car. Officers, Ching said, arrested four men in Cheung Sha Wan and Tung Chung while another three were apprehended in Shenzhen with the assistance of mainland law enforcers. Five Rolex watches were recovered from the residence of one of the suspects, he added. The seven male suspects, aged 16 to 45, were arrested on suspicion of robbery and assisting offenders and were being detained for investigation as of Thursday. “Following an investigation, we found that this gang had a detailed division of labour, including providing a vehicle and driver, carrying out the robbery, acting as lookouts, providing clothes to change into, and selling the stolen goods. Their aim was to evade detection by police,” Ching said. Investigations, he added, showed the victim did not know the suspects. Police officers are still in the process of trying to recover other stolen items and hunt down those at large. Ching also appealed to the public to be extra careful when buying luxury watches or other expensive items and avoid buying goods of unknown sources or those priced significantly below market values.
-
-Edited by Tony Sabine
-
-> 原文出處：[Seven nabbed over HK$12m robbery of 221 Rolex watches](https://news.rthk.hk/rthk/en/component/k2/1880174-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

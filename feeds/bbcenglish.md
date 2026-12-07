@@ -68,13 +68,13 @@ Six contenders are shortlisted for the BBC's Sports Personality of the Year awar
 
 
 ---
-## Stonehenge to hold weddings from 2027
+## Stonehenge to hold weddings inside stone circle from 2027
 
 *2026-12-07*
 
 English Heritage will open bookings for weddings at Stonehenge from January.
 
-> 原文出處：[Stonehenge to hold weddings from 2027](https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Stonehenge to hold weddings inside stone circle from 2027](https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,13 +88,13 @@ A document released by the Premier League details how Man City were found guilty
 
 
 ---
-## Search for missing MH370 plane resumes as families cling to hope for answers
+## Search for MH370 plane which vanished 12 years ago resumes as families cling to hope
 
 *2026-12-07*
 
 The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.
 
-> 原文出處：[Search for missing MH370 plane resumes as families cling to hope for answers](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Search for MH370 plane which vanished 12 years ago resumes as families cling to hope](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,6 +188,16 @@ Recovery is driven by legal protections, reduced pollution and wider conservatio
 
 
 ---
+## Community mourns boy, 4, found dead in pond
+
+*2026-12-07*
+
+Surrey Police say the death at Bellfields, Guildford, is being treated as unexplained at this time.
+
+> 原文出處：[Community mourns boy, 4, found dead in pond](https://www.bbc.co.uk/news/articles/c65y1xg1vrlmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Fighter jet downed near Hormuz was 'friendly fire' incident, US military says
 
 *2026-12-07*
@@ -215,6 +225,16 @@ India has rejected claims of its involvement in the attack, which saw eight kill
 A new halt will be among the least served stations in the UK for the first few months of operation.
 
 > 原文出處：[Only one train a week will stop at the UK's newest station - for now](https://www.bbc.co.uk/news/articles/c6qx50j3r1g7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Senegal protesters demand easier access to EU visas after migrant boat tragedy
+
+*2026-12-07*
+
+Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.
+
+> 原文出處：[Senegal protesters demand easier access to EU visas after migrant boat tragedy](https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,23 +288,23 @@ BBC Sport looks at the key points from the 958-page judgement of an independent 
 
 
 ---
-## Late Gabriel header rescues point for Arsenal against Spurs
+## Kyrgios denies Cash claims of misogynistic abuse
 
-*2026-12-06*
+*2026-12-07*
 
-Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.
+Nick Kyrgios denies allegations by Pat Cash that he subjected a female tennis player to "unprovoked misogynistic abuse" at a charity event.
 
-> 原文出處：[Late Gabriel header rescues point for Arsenal against Spurs](https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Kyrgios denies Cash claims of misogynistic abuse](https://www.bbc.co.uk/sport/tennis/articles/cwp9dv8gv243o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## What next in intense battle for supremacy at Ferrari?
+## Hamilton, Leclerc and the question that hangs over Ferrari
 
 *2026-12-07*
 
 No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?
 
-> 原文出處：[What next in intense battle for supremacy at Ferrari?](https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hamilton, Leclerc and the question that hangs over Ferrari](https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
