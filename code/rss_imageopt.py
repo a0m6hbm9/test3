@@ -38,37 +38,197 @@ def is_wsrv_url(url):
 
 
 _TRANSFORM_QUERY_KEYS = {
-    "width", "w", "height", "h", "fit", "crop", "cropmode", "resize", "resizemode",
-    "thumbnail", "thumb", "quality", "q", "format", "fm", "output", "dpr", "sharpen",
-    "sharpening", "blur", "gravity", "auto", "x-oss-process", "imageview", "imageview2",
+    # 通用 resize／crop／壓縮參數（imgix、Fastly IO、KeyCDN、Bunny、Sirv、Cloudimage、ImageKit 等）
+    "width", "maxwidth", "maxw", "max-w", "height", "maxheight", "maxh", "max-h",
+    "minwidth", "minw", "minheight", "minh",
+    "fit", "fitmax", "fitname", "fitcrop",
+    "crop", "cropmode", "croppad", "cropposition", "cropx", "cropy", "cropw", "croph", "cropfocus",
+    "xpos", "ypos",
+    "resize", "resizemode", "resizewidth", "resizeheight", "thumbnail", "thumb",
+    "quality", "q", "qlt", "compression", "compress", "lossy",
+    "format", "fm", "f", "output", "fmt",
+    "dpr", "retina", "tr", "rect", "ar", "ratio",
+    "sharpen", "sharpening", "sharp", "usm", "usmrad", "nr", "blur",
+    "gravity", "auto", "flip", "fliph", "flipv", "orient", "orientation", "rot", "rotation",
+    "bri", "brightness", "con", "contrast", "exp", "exposure", "sat", "saturation", "vib", "vibrance",
+    "high", "gam", "gamma", "hue", "tint", "duotone", "mask", "pad", "padding", "bg", "background",
+    "border", "faces", "facepad", "faceindex", "facesize",
+    "circle", "rounded", "radius",
+    "mark", "markw", "markh", "markx", "marky", "markpad", "markscale", "markalign", "markalpha", "markbg",
+    "txt", "txtclr", "txtalign", "txtsize", "txtfont", "txtfit", "txtx", "txty", "txtwidth", "txtpad",
+    "txtline", "txtlinecolor", "txtshad", "trim", "trimcolor",
+    # Akamai Image Manager（im*）
+    "impolicy", "imwidth", "imheight", "imcrop", "imscale", "imrotate", "imflip", "imdensity",
+    "imformat", "imquality", "imcompression", "imcolor", "imcurve", "improcess", "imtransform",
+    # Adobe Scene7／Dynamic Media
+    "wid", "hei", "resmode", "cropn", "align", "carve", "scl", "rgn",
+    # WordPress Photon／Jetpack
+    "zoom", "strip", "webp",
+    # 阿里雲 OSS／騰訊雲 CI／七牛
+    "x-oss-process", "imageview", "imageview2", "imagemogr2", "watermark", "ci-process",
+    # Cloudimage
+    "func", "org_if_sml", "img_filter",
+    "shortcut",
 }
 _TRANSFORM_SEG_RE = re.compile(r"^(?:s--[^/]+--)$")
-_TRANSFORM_TOKEN_RE = re.compile(r"^[a-z]{1,3}_[\w.+-]+$", re.IGNORECASE)
-_TRANSFORM_PREFIXES = {"c", "g", "h", "w", "f", "q", "fl", "dpr", "a", "b", "e", "r", "t", "x", "y", "z", "o", "co", "ar"}
+_CLOUDINARY_VERSION_RE = re.compile(r"^v\d+$", re.IGNORECASE)
+_THUMBOR_SEG_RE = re.compile(r"^(?:unsafe|smart|fit-in|filters:.+)$", re.IGNORECASE)
+_SIZE_SEG_RE = re.compile(r"^\d{1,5}x\d{1,5}$", re.IGNORECASE)
+_BLOGGER_SEG_RE = re.compile(r"^(?:s\d+|[wh]\d+(?:-[wh]\d+)*(?:-[a-z0-9-]+)*)$", re.IGNORECASE)
+_WP_SIZE_FILE_RE = re.compile(r"^(.+?)-\d{2,5}x\d{2,5}(\.(?:jpe?g|png|webp|gif|avif))$", re.IGNORECASE)
+_WP_SCALED_FILE_RE = re.compile(r"^(.+?)-scaled(\.(?:jpe?g|png|webp|gif|avif))$", re.IGNORECASE)
+_SPATIE_FILE_RE = re.compile(r"^(.+?)-[a-z][a-z0-9_]*(\.(?:jpe?g|png|webp|gif|avif))$", re.IGNORECASE)
+_BBC_ACE_RE = re.compile(r"/ace/[^/]+/\d+/")
+_BBC_IC_RE = re.compile(r"/images/ic/\d+xn/")
+_WAGTAIL_OPS_FILE_RE = re.compile(r"\.(?:fill|width|height|scale|max|min)[\w.-]*\.(\w+)$", re.IGNORECASE)
+_TRANSFORM_TOKEN_RE = re.compile(r"^[a-z]{1,3}_[\w.:+-]+$", re.IGNORECASE)
+_TRANSFORM_PREFIXES = {"c", "g", "h", "w", "f", "q", "fl", "dpr", "a", "b", "e", "r", "t", "x", "y", "z", "o", "co", "ar", "bo", "cs", "d", "if", "l", "p", "pg", "u", "vs"}
+
+
+def _unwrap_proxies(url):
+    # 解開包裝：wsrv／DDG 代理、Next.js、Netlify、Cloudflare Images、Arc dims4、Substack、montsame share-image
+    for _ in range(4):
+        parts = urllib.parse.urlsplit(url)
+        host = parts.netloc.lower()
+        path = parts.path or "/"
+        query = urllib.parse.parse_qs(parts.query)
+        target = None
+        if host in (WSRV_HOST, "images.weserv.nl") or "duckduckgo.com" in host:
+            for key in ("url", "u"):
+                if key in query:
+                    target = urllib.parse.unquote(query[key][0])
+        elif path.startswith("/_next/image") or path.startswith("/.netlify/images"):
+            if "url" in query:
+                target = urllib.parse.unquote(query["url"][0])
+        elif "/cdn-cgi/image/" in path:
+            tail = path.split("/cdn-cgi/image/", 1)[1]
+            segs = tail.split("/")
+            k = 0
+            while k < len(segs) and re.match(r"^[a-z0-9-]+=", segs[k]) and not segs[k].lower().startswith("http"):
+                k += 1
+            rest = "/".join(segs[k:]).lstrip("/")
+            if rest:
+                dec = urllib.parse.unquote(rest)
+                if dec.lower().startswith(("http://", "https://")):
+                    target = dec
+                else:
+                    return urllib.parse.urlunsplit((parts.scheme or "https", parts.netloc, "/" + rest, "", ""))
+        elif "/unsafe/" in path or "/smart/" in path or host.endswith("cloudimg.io"):
+            low_path = path.lower()
+            for scheme in ("https://", "http://"):
+                idx = low_path.rfind(scheme)
+                if idx != -1:
+                    target = urllib.parse.unquote(path[idx:])
+                    break
+            if target is None:
+                segs = [s for s in path.split("/") if s]
+                if segs:
+                    dec = urllib.parse.unquote(segs[-1])
+                    if dec.lower().startswith(("http://", "https://")):
+                        target = dec
+        elif "dims4" in path and "url" in query:
+            target = urllib.parse.unquote(query["url"][0])
+        elif host.endswith("substackcdn.com") and path.startswith("/image/fetch/"):
+            segs = [s for s in path.split("/") if s]
+            if segs:
+                dec = urllib.parse.unquote(segs[-1])
+                if dec.lower().startswith(("http://", "https://")):
+                    target = dec
+        elif host == "montsame.mn" and path.rstrip("/").endswith("share-image") and "src" in query:
+            target = urllib.parse.unquote(query["src"][0])
+        if not target:
+            return url
+        url = target
+    return url
 
 
 def strip_image_transforms(url):
-    for _ in range(3):
-        parts = urllib.parse.urlsplit(url)
-        host = parts.netloc.lower()
-        if host == WSRV_HOST or host == "images.weserv.nl" or "duckduckgo.com" in host:
-            query = urllib.parse.parse_qs(parts.query)
-            target = query.get("url") or query.get("u")
-            if target:
-                url = urllib.parse.unquote(target[0])
-                continue
-        break
+    url = _unwrap_proxies(url)
     parts = urllib.parse.urlsplit(url)
+    host = parts.netloc.lower()
+    path = parts.path or "/"
+
+    if host == "ichef.bbci.co.uk" or host.endswith(".bbci.co.uk"):
+        # BBC ichef 必須保留 recipe 段：改用等比例 ws recipe＋最高解像度，唔改就 404
+        path = _BBC_ACE_RE.sub("/ace/ws/1920/", path)
+        path = _BBC_IC_RE.sub("/images/ic/1920xn/", path)
+
+    raw_segs = [s for s in path.split("/") if s]
+    cloudinary_style = "image/upload" in path
+    is_blogger = host.endswith("googleusercontent.com") or host.endswith("blogspot.com") or host.endswith("ggpht.com")
+    is_ucare = host.endswith("ucarecdn.com")
+    is_cna = host == "imgcdn.cna.com.tw"
+    is_kabar = host == "cn.kabar.kg"
+    spatie = "/conversions/" in path
+    drupal = "/sites/" in path
+
     kept = []
-    for seg in parts.path.split("/"):
-        if not seg:
+    i = 0
+    n = len(raw_segs)
+    while i < n:
+        seg = raw_segs[i]
+        low = seg.lower()
+
+        if is_ucare and seg == "-":
+            break
+        if drupal and low == "styles" and i + 1 < n:
+            i += 2
+            if i < n and raw_segs[i].lower() in ("public", "private", "s3", "files"):
+                i += 1
+            continue
+        if low == "resized" and i + 1 < n and raw_segs[i + 1].isdigit():
+            i += 2
+            continue
+        if spatie and low == "conversions":
+            i += 1
             continue
         if _TRANSFORM_SEG_RE.match(seg):
+            i += 1
             continue
+        if cloudinary_style and _CLOUDINARY_VERSION_RE.match(seg):
+            i += 1
+            continue
+        if _THUMBOR_SEG_RE.match(low):
+            i += 1
+            continue
+        if _SIZE_SEG_RE.match(low):
+            i += 1
+            continue
+        if is_blogger:
+            if _BLOGGER_SEG_RE.match(low):
+                i += 1
+                continue
+            if "=" in seg:
+                seg = seg.split("=", 1)[0]
+        if is_cna and seg.isdigit() and len(seg) <= 4:
+            i += 1
+            continue
+        if host.endswith("storyblok.com") and low == "m" and i + 1 < n:
+            nxt_low = raw_segs[i + 1].lower()
+            if nxt_low in ("fit-in", "") or _SIZE_SEG_RE.match(nxt_low) or nxt_low.startswith("filters:"):
+                i += 1
+                continue
+        if is_kabar:
+            new_seg = _WAGTAIL_OPS_FILE_RE.sub(r".original.\1", seg)
+            if new_seg != seg:
+                seg = new_seg
         tokens = seg.split(",")
-        if len(tokens) >= 2 and all(_TRANSFORM_TOKEN_RE.match(t) and t.split("_", 1)[0].lower() in _TRANSFORM_PREFIXES for t in tokens):
+        if all(_TRANSFORM_TOKEN_RE.match(t) and t.split("_", 1)[0].lower() in _TRANSFORM_PREFIXES for t in tokens) and (len(tokens) >= 2 or cloudinary_style):
+            i += 1
             continue
         kept.append(seg)
+        i += 1
+
+    if kept:
+        if "wp-content/uploads" in path:
+            m = _WP_SIZE_FILE_RE.match(kept[-1]) or _WP_SCALED_FILE_RE.match(kept[-1])
+            if m:
+                kept[-1] = m.group(1) + m.group(2)
+        if spatie:
+            m = _SPATIE_FILE_RE.match(kept[-1])
+            if m:
+                kept[-1] = m.group(1) + m.group(2)
+
     path = "/" + "/".join(kept) if kept else "/"
     pairs = [pair for pair in parts.query.split("&") if pair]
     kept_pairs = []

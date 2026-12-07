@@ -78,7 +78,7 @@ try:
 except Exception:
     HESHEL_AVAILABLE = False
 
-from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, wsrv_base_url, wsrv_base_url_raw
+from rss_imageopt import normalize_original_url, optimize_image_quality, short_url, strip_image_transforms, wsrv_base_url, wsrv_base_url_raw
 from feed_clean import clean_article_html, clean_text_line, dedup_items, unescape_feed_xml, unescape_text_deep
 
 SOURCE = '大城誌'
@@ -624,41 +624,9 @@ async def process_item(client, item):
     await optimize_item_images(client, item)
 
 
-_PROXY_IMG_HOSTS = ("wsrv.nl", "images.weserv.nl", "duckduckgo.com")
-_TRANSFORM_SEG_RE = re.compile(r"^(?:s--[^/]+--|v\d+)$")
-_TRANSFORM_TOKEN_RE = re.compile(r"^[a-z]{1,3}_[\w.+-]+$", re.IGNORECASE)
-_TRANSFORM_PREFIXES = {"c", "g", "h", "w", "f", "q", "fl", "dpr", "a", "b", "e", "r", "t", "x", "y", "z", "o", "co", "ar"}
-
-
 def _image_identity(src):
-    url = src
-    for _ in range(3):
-        parts = urlsplit(url)
-        host_lower = parts.netloc.lower()
-        if not any(host_lower == h or host_lower.endswith("." + h) for h in _PROXY_IMG_HOSTS):
-            break
-        q = parse_qs(parts.query)
-        target = None
-        for key in ("url", "u"):
-            if key in q:
-                target = q[key][0]
-                break
-        if not target:
-            break
-        url = unquote(target)
-    parts = urlsplit(url)
-    host = parts.netloc.lower().removeprefix("www.")
-    kept = []
-    for seg in parts.path.split("/"):
-        if not seg:
-            continue
-        if _TRANSFORM_SEG_RE.match(seg):
-            continue
-        tokens = seg.split(",")
-        if len(tokens) >= 2 and all(_TRANSFORM_TOKEN_RE.match(t) and t.split("_", 1)[0].lower() in _TRANSFORM_PREFIXES for t in tokens):
-            continue
-        kept.append(seg)
-    return (host, "/".join(kept))
+    parts = urlsplit(strip_image_transforms(src))
+    return (parts.netloc.lower().removeprefix("www."), parts.path)
 
 
 async def optimize_item_images(client, item):
