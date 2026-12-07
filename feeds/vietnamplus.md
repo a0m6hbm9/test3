@@ -50,7 +50,7 @@
 
 *2026-12-07*
 
-值此捷克共和国总理安德烈·巴比什（Andrej Babiš）访问越南之际，12月7日下午，越南政府总理黎明兴与巴比什总理在河内共同出席了越南—捷克共和国企业论坛。
+值此捷克共和国总理安德烈·巴比什访问越南之际，12月7日下午，越南政府总理黎明兴与巴比什总理在河内共同出席了越南—捷克共和国企业论坛。
 
 ![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
 

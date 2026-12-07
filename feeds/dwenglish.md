@@ -1,3 +1,13 @@
+## Syria 2 years after Assad's ouster: Progress, but obstacles remain
+
+*2026-12-07*
+
+Two years after the end of the Assad dictatorship, Syria's new leadership has international recognition and reconstruction aid. But inside the country, problems with security, justice, politics and human rights remain.
+
+> 原文出處：[Syria 2 years after Assad's ouster: Progress, but obstacles remain](https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Germany: 'White Tiger' online abuser gets over 9 years in jail
 
 *2026-12-07*
@@ -18,13 +28,13 @@ The search for the flight, which went missing over a decade ago, will be held ov
 
 
 ---
-## Germany news: Verdict due in 'White Tiger' online abuse case
+## Germany news: Merz ally warns against backing far right in state vote
 
 *2026-12-07*
 
-A court is to hand down a verdict in the trial of a man accused of sadistic online crimes on an international scale. German automotive suppliers are struggling to compete with global rivals, a survey shows. DW has more.
+A top conservative says members of his CDU who vote for a far-right candidate in Saxony-Anhalt will be expelled. A court has handed down a verdict in the trial of a man accused of sadistic online crimes. DW has more.
 
-> 原文出處：[Germany news: Verdict due in 'White Tiger' online abuse case](https://www.dw.com/en/germany-news-verdict-due-in-white-tiger-online-abuse-case/live-80154485?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Germany news: Merz ally warns against backing far right in state vote](https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ Climate-vulnerable countries fought for years to create a loss and damage fund. 
 Germany's women's football team are to wear UN Women badges in games against Argentina and Peru, as domestic violence hits a record high in Germany.
 
 > 原文出處：[Germany's women's football team take stand against domestic violence](https://www.dw.com/en/germany-s-women-s-football-team-take-stand-against-domestic-violence/a-70907974?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## German auto workers on back foot as costs, competition bite
-
-*2026-11-25*
-
-German auto workers profited during the industry's boom years, but are now increasingly being asked to trade past gains for future job security.
-
-> 原文出處：[German auto workers on back foot as costs, competition bite](https://www.dw.com/en/german-auto-workers-on-back-foot-as-costs-competition-bite/a-80036111?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

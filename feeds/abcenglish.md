@@ -232,7 +232,7 @@ A Canberra man who stabbed his mother 16 times has been found not guilty of atte
 
 *2026-12-07｜Jamie McKinnell*
 
-Glenn Gary Cameron sexually attacked eight women on nights between 1991 and 1993 after luring them to secluded areas in Moore Park and the inner west.
+Glenn Gary Cameron sexually assaulted eight women on nights between 1991 and 1993 after luring them to secluded areas in Moore Park and the inner west.
 
 > 原文出處：['Some kind of monster': Sydney serial rapist jailed for 34 years](https://www.abc.net.au/news/2026-12-07/glenn-gary-cameron-known-as-moore-park-rapist-jailed-34-years/107470878)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

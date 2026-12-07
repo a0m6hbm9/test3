@@ -654,28 +654,6 @@ Latest Tab Most Popular Tab
 
 
 ---
-## 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F28.11-ams_17_0.jpg&q=75)
-
-广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
-
-星期六, 15:03, 28/11/2026
-
-[VOVWORLD] - 2026年卧云文化遗产周将于12月8日至19日在卧云寺和卧云禅村举行。
-
-本次活动由越南佛教协会广宁市执行委员会与卧云安子文化旅游股份公司联合举办。
-
-适值陈仁宗皇帝涅槃718周年并面向其诞辰768周年，本次文化遗产周将举办一系列纪念活动、研讨会、文化艺术交流和文化遗产体验活动。活动关注佛皇一生中的重要事件，旨在介绍和传播竹林佛教的历史、文化和思想价值，使遗产更贴近社区和当代生活。
-
-遗产周举办一系列文化、艺术和学术活动，其中包括：以“卧云圣夜”为主题的陈仁宗皇帝涅槃纪念仪式暨开幕式，仪式将在皇帝涅槃之时举行。此外，组委会还将举办书籍、照片、文献及文学艺术作品展览；以及多场关于陈仁宗皇帝生平事迹和卧云地区的研讨会、传统文化节、纪录片展映和艺术作品展。（完）
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝](https://vovworld.vn/zh-CN/xinwen/guangningsheng2026nianwoyunwenhuayichanzhou-jinianchenrenzonghuangdi-2483803.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
 ## 2026/11/29
 
 星期日, 18:24, 29/11/2026
@@ -714,6 +692,28 @@ Latest Tab Most Popular Tab
 
 
 ---
+## 广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F28.11-ams_17_0.jpg&q=75)
+
+广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝
+
+星期六, 15:03, 28/11/2026
+
+[VOVWORLD] - 2026年卧云文化遗产周将于12月8日至19日在卧云寺和卧云禅村举行。
+
+本次活动由越南佛教协会广宁市执行委员会与卧云安子文化旅游股份公司联合举办。
+
+适值陈仁宗皇帝涅槃718周年并面向其诞辰768周年，本次文化遗产周将举办一系列纪念活动、研讨会、文化艺术交流和文化遗产体验活动。活动关注佛皇一生中的重要事件，旨在介绍和传播竹林佛教的历史、文化和思想价值，使遗产更贴近社区和当代生活。
+
+遗产周举办一系列文化、艺术和学术活动，其中包括：以“卧云圣夜”为主题的陈仁宗皇帝涅槃纪念仪式暨开幕式，仪式将在皇帝涅槃之时举行。此外，组委会还将举办书籍、照片、文献及文学艺术作品展览；以及多场关于陈仁宗皇帝生平事迹和卧云地区的研讨会、传统文化节、纪录片展映和艺术作品展。（完）
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[广宁省：2026年卧云文化遗产周——纪念陈仁宗皇帝](https://vovworld.vn/zh-CN/xinwen/guangningsheng2026nianwoyunwenhuayichanzhou-jinianchenrenzonghuangdi-2483803.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
 ## 越南一贯尊重缅甸的独立、主权、统一和领土完整
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F29.11-am-13-vn_nhat_quan.jpg&q=75)
@@ -733,52 +733,6 @@ Latest Tab Most Popular Tab
 Audio Player Latest Section Popular Section
 
 > 原文出處：[越南一贯尊重缅甸的独立、主权、统一和领土完整](https://vovworld.vn/zh-CN/xinwen/yuenanyiguanzunzhongmiandiandedulizhuquantongyihelingtuwanzheng-2484073.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_8.jpg&q=75)
-
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
-星期二, 11:49, 01/12/2026
-
-[VOVWORLD] - 杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
-
-2025年3月14日，菲律宾前总统罗德里戈·杜特尔特在荷兰海牙国际刑事法院的视频听证会上 图自: THX/TTXVN
-
-11月30日，菲律宾前总统罗德里戈·杜特尔特在位于荷兰海牙的国际刑事法院（ICC）开庭受审，他对反人类罪的指控拒不认罪。随后，控方代表、辩方律师以及各方法律代表分别进行了开庭陈述。控方计划在庭审期间传唤多名证人。预计庭审将持续到2027年，之后由三名法官组成的合议庭将在合理的时间范围内作出判决。
-
-杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
-
-这是杜特尔特自2025年3月因与备受争议的禁毒运动相关的逮捕令被捕并被移送至国际刑事法院拘留所以来，第二次在国际刑事法院公开出庭。他于2016年至2022年担任菲律宾总统。2025年11月28日，国际刑事法院驳回了他以年迈体弱为由提出的释放申请。4月23日，法院维持了对他的三项反人类罪指控，并决定对其进行审判。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案](https://vovworld.vn/zh-CN/xinwen/guojixingshifayuankaitingshenlifeilubinqianzongtongluodeligeduteertean-2484439.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
-
-
----
-## 欧盟反对美国关于向中国出口芯片制造设备的法案
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-ams_16.jpg&q=75)
-
-欧盟反对美国关于向中国出口芯片制造设备的法案
-
-星期二, 17:38, 01/12/2026
-
-[VOVWORLD] - 欧盟反对美国关于向中国出口芯片制造设备的法案
-
-11月30日，欧盟对美国国会目前正在审议的《硬件技术控制多边协同法案》（MATCH）表示关切，指出该法案可能迫使盟友按照华盛顿的要求，收紧对华出口芯片制造设备的限制。欧盟贸易委员马罗什·谢夫乔维奇在接受媒体采访时敦促华盛顿不要向欧洲施压，要求其限制此类对华出口。他对法案可能会对荷兰阿斯麦公司（ASML）造成直接打击表示关切。
-
-根据美国政府目前正在推动的一项提案，如果盟友未能实施与美国同样严格的出口管制标准，美国将有权阻止这些盟友企业所生产的特定高科技设备出口至中国。
-
-与此同时，法国贸易部长尼古拉·福里西耶表示，如果该法案获得通过，欧盟不排除采取报复性措施的可能。
-
-Audio Player Latest Section Popular Section
-
-> 原文出處：[欧盟反对美国关于向中国出口芯片制造设备的法案](https://vovworld.vn/zh-CN/xinwen/oumengfanduimeiguoguanyuxiangzhongguochukouxinpianzhizaoshebeidefaan-2484583.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -820,23 +774,49 @@ Latest Tab Most Popular Tab
 
 
 ---
-## 嘉莱省为2027年APEC非正式高官会做好准备
+## 欧盟反对美国关于向中国出口芯片制造设备的法案
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F28.11-fms_7.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-ams_16.jpg&q=75)
 
-嘉莱省为2027年APEC非正式高官会做好准备
+欧盟反对美国关于向中国出口芯片制造设备的法案
 
-星期六, 14:38, 28/11/2026
+星期二, 17:38, 01/12/2026
 
-[VOVWORLD] - 2027年亚太经合组织（APEC）非正式高官会（ISOM）将于12月7日至9日在嘉莱省归仁坊举行，拉开2027越南APEC年系列活动的序幕。
+[VOVWORLD] - 欧盟反对美国关于向中国出口芯片制造设备的法案
 
-嘉莱省人民委员会副主席阮氏青历 图片来源： Trịnh Bang Nhiệm/TTXVN
+11月30日，欧盟对美国国会目前正在审议的《硬件技术控制多边协同法案》（MATCH）表示关切，指出该法案可能迫使盟友按照华盛顿的要求，收紧对华出口芯片制造设备的限制。欧盟贸易委员马罗什·谢夫乔维奇在接受媒体采访时敦促华盛顿不要向欧洲施压，要求其限制此类对华出口。他对法案可能会对荷兰阿斯麦公司（ASML）造成直接打击表示关切。
 
-据嘉莱省人民委员会27日在归仁坊举行的新闻发布会上发布的信息，截至目前，会议筹备工作已全部完成。 ISOM全体会议预计于12月9日上午开始。嘉莱省人民委员会副主席阮氏青历表示：“通过本次活动，越南和嘉莱将介绍和推广国家与人民、文化、经济、潜力与优势，以服务文化外交、经济外交、民间外交和政治外交。我省希望展示越南人民和嘉莱人民的好客与重情，让来到嘉莱的游客和代表感到舒适、愉快。”
+根据美国政府目前正在推动的一项提案，如果盟友未能实施与美国同样严格的出口管制标准，美国将有权阻止这些盟友企业所生产的特定高科技设备出口至中国。
+
+与此同时，法国贸易部长尼古拉·福里西耶表示，如果该法案获得通过，欧盟不排除采取报复性措施的可能。
 
 Audio Player Latest Section Popular Section
 
-> 原文出處：[嘉莱省为2027年APEC非正式高官会做好准备](https://vovworld.vn/zh-CN/xinwen/jialaishengwei2027nianapecfeizhengshigaoguanhuizuohaozhunbei-2483774.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+> 原文出處：[欧盟反对美国关于向中国出口芯片制造设备的法案](https://vovworld.vn/zh-CN/xinwen/oumengfanduimeiguoguanyuxiangzhongguochukouxinpianzhizaoshebeidefaan-2484583.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_8.jpg&q=75)
+
+国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
+
+星期二, 11:49, 01/12/2026
+
+[VOVWORLD] - 杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
+
+2025年3月14日，菲律宾前总统罗德里戈·杜特尔特在荷兰海牙国际刑事法院的视频听证会上 图自: THX/TTXVN
+
+11月30日，菲律宾前总统罗德里戈·杜特尔特在位于荷兰海牙的国际刑事法院（ICC）开庭受审，他对反人类罪的指控拒不认罪。随后，控方代表、辩方律师以及各方法律代表分别进行了开庭陈述。控方计划在庭审期间传唤多名证人。预计庭审将持续到2027年，之后由三名法官组成的合议庭将在合理的时间范围内作出判决。
+
+杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
+
+这是杜特尔特自2025年3月因与备受争议的禁毒运动相关的逮捕令被捕并被移送至国际刑事法院拘留所以来，第二次在国际刑事法院公开出庭。他于2016年至2022年担任菲律宾总统。2025年11月28日，国际刑事法院驳回了他以年迈体弱为由提出的释放申请。4月23日，法院维持了对他的三项反人类罪指控，并决定对其进行审判。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案](https://vovworld.vn/zh-CN/xinwen/guojixingshifayuankaitingshenlifeilubinqianzongtongluodeligeduteertean-2484439.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -860,19 +840,23 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 特朗普反对以色列对伊朗发动新的袭击
+## 嘉莱省为2027年APEC非正式高官会做好准备
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_10.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F28.11-fms_7.jpg&q=75)
 
-星期二, 11:40, 01/12/2026
+嘉莱省为2027年APEC非正式高官会做好准备
 
-[VOVWORLD] - 特朗普反对以色列对伊朗发动新的袭击
+星期六, 14:38, 28/11/2026
 
-美国总统唐纳德·特朗普11月30日表示，他不支持以色列恢复对伊朗的攻击。特朗普总统指出，在就进一步的军事行动做出任何决定之前，应先明确以色列新政府的构成。特朗普是在以色列组建新政府的谈判进入关键阶段之际讲这番话的。以色列“亚沙尔”（Yashar）党领导人、同时也是总理内塔尼亚胡政治对手的加迪·艾森科特（Gadi Eisenkot）当天对美国总统的立场表示支持，并强调在发动任何大规模军事行动之前，必须先在国内达成广泛共识。 关于中东局势，在以色列宣布允许在加沙地带进行“国际稳定部队”（ISF）的试点部署后，哈马斯当天呼吁在加沙实现“真正停火”。哈马斯在声明中主张，应允许一个由巴勒斯坦技术官僚组成的委员会接管加沙的日常行政管理工作，同时要求以色列结束对该地区的封锁。
+[VOVWORLD] - 2027年亚太经合组织（APEC）非正式高官会（ISOM）将于12月7日至9日在嘉莱省归仁坊举行，拉开2027越南APEC年系列活动的序幕。
+
+嘉莱省人民委员会副主席阮氏青历 图片来源： Trịnh Bang Nhiệm/TTXVN
+
+据嘉莱省人民委员会27日在归仁坊举行的新闻发布会上发布的信息，截至目前，会议筹备工作已全部完成。 ISOM全体会议预计于12月9日上午开始。嘉莱省人民委员会副主席阮氏青历表示：“通过本次活动，越南和嘉莱将介绍和推广国家与人民、文化、经济、潜力与优势，以服务文化外交、经济外交、民间外交和政治外交。我省希望展示越南人民和嘉莱人民的好客与重情，让来到嘉莱的游客和代表感到舒适、愉快。”
 
 Audio Player Latest Section Popular Section
 
-> 原文出處：[特朗普反对以色列对伊朗发动新的袭击](https://vovworld.vn/zh-CN/xinwen/telangpufanduiyiselieduiyilangfadongxindexiji-2484437.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+> 原文出處：[嘉莱省为2027年APEC非正式高官会做好准备](https://vovworld.vn/zh-CN/xinwen/jialaishengwei2027nianapecfeizhengshigaoguanhuizuohaozhunbei-2483774.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -898,23 +882,41 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## 红海沿岸港口和霍尔木兹海峡紧张局势升级
+## 特朗普反对以色列对伊朗发动新的袭击
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30-11-fm-08.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_10.jpg&q=75)
 
-星期一, 13:33, 30/11/2026
+星期二, 11:40, 01/12/2026
 
-[VOVWORLD] - 沙特阿拉伯主导的联军29日呼吁平民从也门拉斯伊萨港撤离。胡塞武装随后威胁袭击吉达港和沙特阿拉伯红海沿岸其他港口。
+[VOVWORLD] - 特朗普反对以色列对伊朗发动新的袭击
 
-霍尔木兹海峡 图自: THX/TTXVN
-
-拉斯伊萨的警告是在联军宣布拦截一枚胡塞武装向首都利雅得发射的导弹数小时后发出的。最新事态加剧了也门冲突扩大的风险，同时引发了对红海和曼德海峡地区海上安全的更多担忧——曼德海峡是连接地中海与印度洋的海上运输通道的关键环节。
-
-与此同时，在霍尔木兹海峡，伊朗伊斯兰革命卫队海军29日表示，两艘油轮触雷，其中一艘载有超过200万桶原油的大型油轮在阿曼哈萨卜港以北触雷。
+美国总统唐纳德·特朗普11月30日表示，他不支持以色列恢复对伊朗的攻击。特朗普总统指出，在就进一步的军事行动做出任何决定之前，应先明确以色列新政府的构成。特朗普是在以色列组建新政府的谈判进入关键阶段之际讲这番话的。以色列“亚沙尔”（Yashar）党领导人、同时也是总理内塔尼亚胡政治对手的加迪·艾森科特（Gadi Eisenkot）当天对美国总统的立场表示支持，并强调在发动任何大规模军事行动之前，必须先在国内达成广泛共识。 关于中东局势，在以色列宣布允许在加沙地带进行“国际稳定部队”（ISF）的试点部署后，哈马斯当天呼吁在加沙实现“真正停火”。哈马斯在声明中主张，应允许一个由巴勒斯坦技术官僚组成的委员会接管加沙的日常行政管理工作，同时要求以色列结束对该地区的封锁。
 
 Audio Player Latest Section Popular Section
 
-> 原文出處：[红海沿岸港口和霍尔木兹海峡紧张局势升级](https://vovworld.vn/zh-CN/xinwen/honghaiyanangangkouhehuoermuzihaixiajinzhangjushishengji-2484161.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+> 原文出處：[特朗普反对以色列对伊朗发动新的袭击](https://vovworld.vn/zh-CN/xinwen/telangpufanduiyiselieduiyilangfadongxindexiji-2484437.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+
+
+---
+## 2026年越南国际防务展将展出现代化武器、装备和技术
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-30-11-fm-05_0.jpg&q=75)
+
+2026年越南国际防务展将展出现代化武器、装备和技术
+
+星期一, 11:28, 30/11/2026
+
+[VOVWORLD] - 第三届越南国际防务展将于12月10日至13日在河内嘉林机场举行。此次展会由国防部主办，旨在展示越南在武器装备领域取得的成就和技术进步。
+
+关于展览展出的武器装备和技术，组委会表示，展会将分为五个展区：防空和空军系统及装备；海军系统及装备；陆军系统及装备；安全系统及装备；高科技系统及其他领域。
+
+其中，一些值得关注的国防产品包括：潜艇、军舰、无人水下航行器和潜水器；多管火箭炮系统、高射炮、地对地导弹、反坦克导弹、坦克、装甲车辆；战斗机、直升机、遥控飞机、无人机系统；反恐和国土安全系统；救援、救济、灾害应对和执法系统、设备和服务。
+
+展览将于12月12日13时至17时以及12月13日9时至15时向公众开放。（完）
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[2026年越南国际防务展将展出现代化武器、装备和技术](https://vovworld.vn/zh-CN/xinwen/2026nianyuenanguojifangwuzhanjiangzhanchuxiandaihuawuqizhuangbeihejishu-2484144.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---

@@ -68,6 +68,16 @@ Six contenders are shortlisted for the BBC's Sports Personality of the Year awar
 
 
 ---
+## OpenAI boss says US government wants closer ties with AI firms over security risks
+
+*2026-12-07*
+
+The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.
+
+> 原文出處：[OpenAI boss says US government wants closer ties with AI firms over security risks](https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Stonehenge to hold weddings inside stone circle from 2027
 
 *2026-12-07*
@@ -75,6 +85,16 @@ Six contenders are shortlisted for the BBC's Sports Personality of the Year awar
 English Heritage will open bookings for weddings at Stonehenge from January.
 
 > 原文出處：[Stonehenge to hold weddings inside stone circle from 2027](https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## RAF shot down drone heading towards UK's biggest warship
+
+*2026-12-07*
+
+The unidentified drone was intercepted as it travelled towards the aircraft carrier HMS Prince of Wales.
+
+> 原文出處：[RAF shot down drone heading towards UK's biggest warship](https://www.bbc.co.uk/news/articles/cv5y1wdj7l3jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -95,26 +115,6 @@ A document released by the Premier League details how Man City were found guilty
 The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.
 
 > 原文出處：[Search for MH370 plane which vanished 12 years ago resumes as families cling to hope](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Bomb squad called after suspicious package sent to barracks
-
-*2026-12-07*
-
-The package is thought to be similar to explosive devices sent to properties in Northern Ireland.
-
-> 原文出處：[Bomb squad called after suspicious package sent to barracks](https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## New 23-hour-a-day Wall Street trading kicks off in Asia
-
-*2026-12-07*
-
-Investors in key Asian financial hubs can now more easily trade US shares during their own working day.
-
-> 原文出處：[New 23-hour-a-day Wall Street trading kicks off in Asia](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,23 +158,13 @@ Prosecutors are to begin trying to recover the money the former SNP chief execut
 
 
 ---
-## The Papers: 'Putin hates Britain' and 'Red and blue murder'
+## Hamilton, Leclerc and the question that hangs over Ferrari
 
 *2026-12-07*
 
-The release of a new Premier League 958-page report on Manchester City's cheating scandal has dominated several headlines.
+No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?
 
-> 原文出處：[The Papers: 'Putin hates Britain' and 'Red and blue murder'](https://www.bbc.co.uk/news/articles/cqgkl0m82n5ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 10cc star and music video pioneer Kevin Godley dies aged 81
-
-*2026-12-06*
-
-He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
-
-> 原文出處：[10cc star and music video pioneer Kevin Godley dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hamilton, Leclerc and the question that hangs over Ferrari](https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,13 +178,23 @@ Recovery is driven by legal protections, reduced pollution and wider conservatio
 
 
 ---
-## Community mourns boy, 4, found dead in pond
+## 10cc star and music video pioneer Kevin Godley dies aged 81
+
+*2026-12-06*
+
+He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
+
+> 原文出處：[10cc star and music video pioneer Kevin Godley dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Bomb squad called after suspicious package sent to barracks
 
 *2026-12-07*
 
-Surrey Police say the death at Bellfields, Guildford, is being treated as unexplained at this time.
+The package is thought to be similar to explosive devices sent to properties in Northern Ireland.
 
-> 原文出處：[Community mourns boy, 4, found dead in pond](https://www.bbc.co.uk/news/articles/c65y1xg1vrlmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Bomb squad called after suspicious package sent to barracks](https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -205,6 +205,16 @@ Surrey Police say the death at Bellfields, Guildford, is being treated as unexpl
 The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.
 
 > 原文出處：[Fighter jet downed near Hormuz was 'friendly fire' incident, US military says](https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Community mourns boy, 4, found dead in pond
+
+*2026-12-07*
+
+Surrey Police say the death at Bellfields, Guildford, is being treated as unexplained at this time.
+
+> 原文出處：[Community mourns boy, 4, found dead in pond](https://www.bbc.co.uk/news/articles/c65y1xg1vrlmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -225,16 +235,6 @@ India has rejected claims of its involvement in the attack, which saw eight kill
 A new halt will be among the least served stations in the UK for the first few months of operation.
 
 > 原文出處：[Only one train a week will stop at the UK's newest station - for now](https://www.bbc.co.uk/news/articles/c6qx50j3r1g7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Senegal protesters demand easier access to EU visas after migrant boat tragedy
-
-*2026-12-07*
-
-Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.
-
-> 原文出處：[Senegal protesters demand easier access to EU visas after migrant boat tragedy](https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -265,6 +265,16 @@ A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winn
 Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.
 
 > 原文出處：[Hunt, Kane, Kerr, Littler, McIlroy and Weston on Sports Personality shortlist](https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Bezos consortium wins approval to buy Liverpool stake
+
+*2026-12-07*
+
+A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.
+
+> 原文出處：[Bezos consortium wins approval to buy Liverpool stake](https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -315,13 +325,3 @@ No clear winner has yet emerged in the private battle between Lewis Hamilton and
 BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June.
 
 > 原文出處：[The young Lionesses with a point to prove before Brazil 2027](https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## A punch machine and overnight trains - Fury-Joshua talking points
-
-*2026-12-07*
-
-BBC Sport looks at the key talking points heading into arguably the biggest fight in British boxing history as rivals Tyson Fury and Anthony Joshua meet in Cardiff.
-
-> 原文出處：[A punch machine and overnight trains - Fury-Joshua talking points](https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
