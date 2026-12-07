@@ -414,6 +414,44 @@ The police said the accident involved a car and was believed to have been caused
 
 
 ---
+## 涉违反外国代理人登记法 美国调查黄乐
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VKDPi4Gb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3DoyPgxYfP&q=75)
+
+英伟达首席执行官黄仁勋在台湾台北国际电脑展（COMPUTEX）发表主题演讲后，与一名支持者打招呼，黄乐（Alice Huang）则在一旁观看。照片摄于2024年6月2日。（图：路透社）
+
+美国司法部调查英伟达CEO黄仁勋的婚外情对象黄乐，是否违法从事外国代理人活动。
+
+调查聚焦黄乐是否可能为中国从事间谍活动，并违反《外国代理人登记法》。
+
+司法部也查包括超速国际在内的公司，是否违反出口管制向中国转运英伟达高端晶片；美方称目前无证据显示英伟达或黄仁勋涉刑事罪行。
+
+美国司法部正在调查晶片巨头英伟达首席执行官黄仁勋的婚外情对象黄乐是否违法从事外国代理人活动。
+
+美国《哥伦比亚广播公司》（CBS）引述知情人士的话说，鉴于黄乐可能为中国从事间谍活动，美国司法部正在调查黄乐是否违反《外国代理人登记法》。这项法令要求代表外国政府行事的人员都必须向美国政府登记。
+
+另外，美国司法部也在调查包括云计算公司超速国际（Megaspeed）在内的公司，是否违反美国出口管制规定，向中国转运英伟达的高端晶片。
+
+目前没有证据显示，英伟达或黄仁勋犯下刑事罪行
+
+另外，美国中央情报局局长拉特克利夫大致证实，。
+
+![涉违反外国代理人登记法 美国调查黄乐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--m08FGi1V--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
+
+美国中央情报局局长大致证实 黄乐与中国情报机构有关联
+
+![美国中央情报局局长大致证实 黄乐与中国情报机构有关联](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5O6xnyIU--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2Fscreenshot_2026-11-12_100555.png%3Fitok%3DmJBEDD7x&q=75)
+
+黄仁勋指甲发黑脱皮引关注 医生：或同感染有关
+
+![黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FJQIFppB--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-03T171626Z_1145189916_RC2F0PAONC2X_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG%3Fitok%3DOyWiufyS&q=75)
+
+> 原文出處：[涉违反外国代理人登记法 美国调查黄乐](https://www.8world.com/world/jensen-huang-nvidia-3362411)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 特朗普再施压联储局要求减息
 
 *2026-12-07*
@@ -762,42 +800,6 @@ US Senate Democratic leader Chuck Schumer announced that he will not seek re-ele
 
 
 ---
-## 以军击毙哈马斯军事部门负责人 哈马斯发言人证实死讯
-
-*2026-12-06*
-
-以色列军方表示，在夜间对卡萨地带发动的袭击中，击毙巴勒斯坦武装组织哈马斯军事部门负责人斯贝赫。《路透社》报道，以色列总理内坦亚胡和国防部长发表联合声明说，斯贝赫（Nafez Sbeih）曾参与针对以色列平民和士兵的袭击。以色列将继续向哈马斯所有领导人追究责任。哈马斯发言人随后在社交媒体平台X发文，证实这名领导人的死讯。当地居民和医护人员表示，袭击共造成六人死亡，其中包括两名儿童。针对包括两名儿童在内的其他人员在袭击中丧命的报道，以色列军方发言人通过简讯回应说，以军已采取措施，尽可能减少对平民造成的伤害。自去年10月在美国斡旋下达成停火协议以来，以色列几乎每天都对卡萨地带发动袭击。以色列称，袭击目标是曾参与袭击以色列平民和士兵，或对驻扎在卡萨地带的士兵构成威胁的哈马斯武装人员。卡萨卫生部门官员说，自去年10月停火协议生效以来，卡萨已有超过1700名巴勒斯坦人丧命。
-
-以色列军方称，夜间空袭卡萨地带，击毙哈马斯军事部门负责人斯贝赫。
-
-哈马斯证实斯贝赫死亡；当地居民和医护人员称，袭击共造成6人死亡，包括2名儿童。
-
-以色列称将继续追究哈马斯领导人责任；卡萨卫生部门称，去年10月停火以来逾1700名巴勒斯坦人丧命。
-
-Israeli military kills Hamas military department chief, spokesperson confirms death
-
-The Israeli military said an overnight air strike in the Gaza Strip killed Sbeih, the head of Hamas' military department. Hamas confirmed Sbeih's death. Local residents and medical workers said the attack killed six people in total, including two children. Israel said it will continue to hold Hamas leaders accountable, while Gaza health authorities said more than 1,700 Palestinians have been killed since the ceasefire in October last year.
-
-以色列军方表示，，击毙巴勒斯坦武装组织哈马斯军事部门负责人斯贝赫。
-
-《路透社》报道，以色列总理内坦亚胡和国防部长发表联合声明说，斯贝赫（Nafez Sbeih）曾参与针对以色列平民和士兵的袭击。以色列将继续向哈马斯所有领导人追究责任。
-
-哈马斯发言人随后在社交媒体平台X发文，证实这名领导人的死讯。
-
-当地居民和医护人员表示，袭击共造成六人死亡，其中包括两名儿童。
-
-针对包括两名儿童在内的其他人员在袭击中丧命的报道，以色列军方发言人通过简讯回应说，以军已采取措施，尽可能减少对平民造成的伤害。
-
-自去年10月在美国斡旋下达成停火协议以来，以色列几乎每天都对卡萨地带发动袭击。
-
-以色列称，袭击目标是曾参与袭击以色列平民和士兵，或对驻扎在卡萨地带的士兵构成威胁的哈马斯武装人员。
-
-卡萨卫生部门官员说，自去年10月停火协议生效以来，卡萨已有超过1700名巴勒斯坦人丧命。
-
-> 原文出處：[以军击毙哈马斯军事部门负责人 哈马斯发言人证实死讯](https://www.8world.com/world/israeli-military-says-chief-of-hamas-armed-wing-killed-in-gaza-strike-3362116)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 英超：纽卡斯尔败给桑德兰
 
 *2026-12-07*
@@ -1088,41 +1090,35 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 
 
 ---
-## 《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
+## 戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
 
-*2026-12-06*
+*2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MAUszr1Y--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3Dp0uB0C5p&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--J1SfbeCE--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75)
 
-（综合讯）“2026爱奇艺尖叫之夜”昨天（5日）在澳门举行，人气古装剧《逐玉》一举拿下“年度剧王”殊荣，两位主角张凌赫及田曦薇也分别抱走“尖叫男演员”及“尖叫女演员”，成为当晚大赢家！有趣的是，张凌赫发表得奖感言时，提到田曦薇竟突然语塞，害羞模样引来台下粉丝阵阵尖叫。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--c-No_n2g--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_joannepeh_qiyuwu.jpg%3Fitok%3D8z-mx2Mc&q=75)
 
-张凌赫上台领奖时，逐一感谢观众、导演及剧组工作人员。当提到这部戏“也离不开小田”时，他突然语塞，害羞笑称自己不太会说话，逗乐现场粉丝。
+本地阿哥戚玉武11月28日迎来50岁生日，老婆白薇秀安排一家人出游庆生，让他与生命中最重要的人一起度过这个特别的日子。
 
-他随后谦虚表示：“希望我可以承载得起大家对我的这份信任，也希望2027年、再往后的每一年，我可以给大家带来更多更好的作品。”
+白薇秀在社媒发文分享感想，透露多年来庆祝感恩节已成为家中的小传统。今年，一家人没有像往年一样准备丰盛大餐，而是选择举家出游，为戚玉武庆祝50岁生日。
 
-田曦薇则一开口便以剧中角色自我介绍：“我是《逐玉》里的樊长玉。”
+她坦言，旅途中为了兼顾每个人不同的需求，难免手忙脚乱，有时甚至感到疲惫，但回首这趟旅程，即使再来一次，他们依然会做出同样的选择。
 
-她随后感谢剧组所有工作人员，携手创造出这个美好、向上且美妙的故事。
+白薇秀有感而发，随着年纪增长，人们对生日的愿望或许也变得越来越简单。
 
-《逐玉》跳脱一般古装甜宠剧的套路，不以感情线作为唯一卖点，而是融合市井生活、家国情怀及权谋斗争等元素。
+“父母依然能够陪伴出游，看着孩子与祖父母创造共同回忆，即使各自有不同的生活，一家人仍能相聚，这些都是值得珍惜的幸福。”
 
-该剧自今年3月上线以来，热度居高不下。据“云合数据”统计，每集平均有效播放量高达8068万，成为年度播放量冠军的热门作品。
+她也感慨，人们有时会将这些事情视为理所当然，直到意识到相聚的时光并非随时都能拥有。今年的感恩节，餐桌上虽然没有火鸡，但值得感恩的事情一点也不少。
 
-此外，《逐玉》也创下爱奇艺及腾讯视频双平台热度破万的佳绩，并连续4周跻身Netflix全球非英语剧集排行榜前10名，展现强劲的海外影响力。
+白薇秀最后不忘甜蜜向老公告白：“50岁生日快乐，我的爱人。愿未来的岁月带给我们健康、更多冒险，以及更多与所爱之人相聚的机会。”
 
-如今《逐玉》夺下“年度剧王”，张凌赫与田曦薇也双双获得个人演技奖项，为这部人气剧集再添荣耀。
+![独自踏出舒适圈迎挑战，白薇秀七夕告白戚玉武：若没有你我做不到](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Khmqs4QR--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F08%2F20%2F20260820_ent_joannepeh_qiyuwu.jpg%3Fitok%3DQDKzfSu3&q=75)
 
-![张凌赫脸颊、脖子布满唇印照疯传！刚和卢昱晓拍完亲密戏？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OSXPplTz--%2Fc_crop%2Ch_399%2Cw_711%2Cx_1%2Cy_38%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2F20261112_ent_e-news_zhang-linghe-face-and-neck-covered-in-lipstick-marks.png%3Fitok%3Deyv9khRy&q=75)
+![白薇秀接受中国合作方高层道歉，退回对方LV道歉礼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZbIQokan--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F06%2F20%2F20260620_ent_joannepeh_qiyuwu.jpg%3Fitok%3D4QBq7ODq&q=75)
 
-![张凌赫粉丝注意！7-Eleven独家推出拉面范新品，买杯面送小卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PKB68lBO--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F08%2F20261108_ent_zhang-linghe-jinmailang-7-eleven_01.jpg%3Fitok%3DKePeXsYK&q=75)
+![白薇秀取消直播带货，哽咽怒斥中国商家态度恶劣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--g1rfT2_w--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F06%2F19%2F20260619_ent_joannepeh.jpg%3Fitok%3Djb76b7wv&q=75)
 
-![打开淘宝有惊喜！张凌赫邀你解锁互动玩法+限定周边](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Kjnq4sY9--%2Fc_crop%2Ch_1674%2Cw_2976%2Cx_12%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_taobao-zhang-linghe_01.jpg%3Fitok%3DyyWQLvf8&q=75)
-
-![张凌赫陪你搭地铁！淘宝双11在新加坡推出主题列车](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--80VaMda7--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_taobao-zhang-ling-he_01.jpg%3Fitok%3Df62AbVbr&q=75)
-
-![张凌赫出任Anker首位品牌代言人！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OJKgzoSn--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ls_zhang-linghe-anker_01.jpg%3Fitok%3Dn-FoXuoj&q=75)
-
-![高冷形象秒破功！张凌赫被粉丝阵仗吓到，真实反应笑翻网友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_47JrKuJ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F13%2F20260913_ent_zhang_linghe_01.jpg%3Fitok%3DxdoI8HdO&q=75)
+![Longchamp“绿色概念专店”登陆狮城！戚玉武、白薇秀、黄思恬、黄暄婷抢先打卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hIe62zbF--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F04%2F29%2F20260429_ls_longchamp-green-concept-boutique-cover.jpg%3Fitok%3DqyAIm89q&q=75)
 
 ---
 
@@ -1134,7 +1130,47 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄](https://www.8world.com/e-news/zhang-linghe-tian-xiwei-iqiyi-scream-night-3361746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游](https://www.8world.com/e-news/qi-yuwu-50-year-old-birthday-joanne-peh-grateful-three-generation-family-3362406)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NOBX0rCR--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zhang_linghe_bailu_01.jpg%3Fitok%3D8E3F7IwJ&q=75)
+
+（综合讯）中国男星张凌赫5日出席爱奇艺尖叫之夜，在典礼现场和昔日绯闻女友白鹿相逢，男方全程未与她互动或搭话，绕过女方身后时更刻意避免视线接触，两人形同陌路的过程全被捕捉，引发广大网友关注与讨论。
+
+张凌赫在盛典颁奖环节结束后，和男星黄景瑜一同步下舞台，当时白鹿的长裙礼服不小心遭演员沈腾的座椅压住，两人正在现场手忙脚乱挪开椅子，这时张凌赫路过女方身后，直接无视眼前的突发状况，还顺势抬高双手拉开距离，两人完全没有任何眼神交集与互动。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VGzxU1zW--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zhang_linghe_bailu_02.jpeg%3Fitok%3DTI-bTVrs&q=75)
+
+回溯这段绯闻的来龙去脉，张凌赫和白鹿于2022年共同演出古装剧《 宁安如梦 》，同年9月戏份杀青后，女方遭媒体直击两度前往男方住所过夜，甚至能熟练操作密码锁入内，并面向门铃镜头比出爱心手势；到了2023年剧集播出期间，两人私下身穿同款衣服使恋情传闻愈演愈烈，直至2024年10月狗仔再度重提两人同居一事，白鹿团队当即发出声明澄清“单身、专注事业”，自此两人于公众场合便始终维持着社交距离。
+
+![《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0rv2qvVq--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3DP2IAuWmV&q=75)
+
+![张凌赫脸颊、脖子布满唇印照疯传！刚和卢昱晓拍完亲密戏？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OSXPplTz--%2Fc_crop%2Ch_399%2Cw_711%2Cx_1%2Cy_38%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2F20261112_ent_e-news_zhang-linghe-face-and-neck-covered-in-lipstick-marks.png%3Fitok%3Deyv9khRy&q=75)
+
+![张凌赫粉丝注意！7-Eleven独家推出拉面范新品，买杯面送小卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PKB68lBO--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F08%2F20261108_ent_zhang-linghe-jinmailang-7-eleven_01.jpg%3Fitok%3DKePeXsYK&q=75)
+
+![打开淘宝有惊喜！张凌赫邀你解锁互动玩法+限定周边](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Kjnq4sY9--%2Fc_crop%2Ch_1674%2Cw_2976%2Cx_12%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_taobao-zhang-linghe_01.jpg%3Fitok%3DyyWQLvf8&q=75)
+
+![张凌赫陪你搭地铁！淘宝双11在新加坡推出主题列车](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--80VaMda7--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_taobao-zhang-ling-he_01.jpg%3Fitok%3Df62AbVbr&q=75)
+
+![结尾一句“谢谢”麦克风没声音，张凌赫被疑假唱登热搜！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--eToo1aMX--%2Fc_crop%2Ch_810%2Cw_1440%2Cx_0%2Cy_44%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F21%2F20260921_ent_zhanglinghe.jpeg%3Fitok%3DZsrQ7Rad&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议](https://www.8world.com/e-news/zhang-linghe-bailu-3362386)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1185,60 +1221,6 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[红足半世纪，明星御用发型师David Gan宣布关闭发廊](https://www.8world.com/e-news/david-gan-3361911)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## “Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yhV_p6Qt--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_vogue_01.jpg%3Fitok%3DlIc0hFEH&q=75)
-
-（综合讯）国际时尚杂志“Vogue”中国版近日爆发公关危机！入职仅约两个月、网名为“辣堡”的张姓编辑，因公开一名男大学生寻求实习机会的私人邮件，还以“扶贫中”形容双方的交流，导致对方个人资料外泄，引发舆论挞伐。事件持续延烧，杂志编辑总监刘冲亲自出面道歉，涉事编辑不仅丢了饭碗，也遭网红经纪公司解约，最终发长文致歉。
-
-事件起因于北京一名大三男学生前天（4日）向编辑“辣堡”发送邮件，希望争取到“Vogue”实习的机会。
-
-男学生在信中透露，自己辅修新闻传播，对时尚产业充满兴趣，也愿意从拿衣服、寄快递等基础工作做起。
-
-没想到，“辣堡”回信反问：“你能做什么呢？……还是你考上北大只想去时尚杂志寄快递？”还直言：“我也不是树洞，我给不了你答案。”
-
-她随后将双方往来的邮件截图上传至Threads，甚至配上“扶贫中”3个字。由于截图未完整遮盖学生的个人资料，导致对方隐私外泄。
-
-相关内容曝光后，大批网友批评她态度傲慢、不尊重求职者，认为即使无法提供实习机会，也不应该公开私人邮件加以嘲讽。她过去涉及 杨幂 、刘雨昕等艺人的争议言论，也被网友翻出。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--STdCxN0S--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_vogue_02.jpg%3Fitok%3DdolaUx1q&q=75)
-
-随着争议扩大，杂志编辑总监刘冲昨天凌晨紧急发文道歉，承认团队管理存在疏漏，并承诺严肃处理事件。
-
-他更主动向男学生伸出橄榄枝：“我也很想邀请这位学弟来实习，如果你还想来体验学习的话，请后台私信我。”
-
-同日下午，杂志所属母公司康仕广告（上海）有限公司发布正式声明，表示已在第一时间对涉事张姓员工采取停职处分，随后更在官方微博留言区证实，该员工已经离职。
-
-与此同时，“辣堡”合作的网红经纪公司侵尘文化也宣布与她解约。
-
-公司强调，双方展开单一平台商务合作至今尚未满20天，机构无法干预其个人内容创作，但坚决反对相关不当言论，因此即日起终止全部商务合作，并保留追究法律责任的权利。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--j4W7c6IU--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_vogue_03.jpg%3Fitok%3DY6BXR_O3&q=75)
-
-面对外界批评，“辣堡”最初简短发文认错，承认使用“扶贫”一词不妥，并向男学生道歉。
-
-正式办理离职手续后，她再度发布长篇道歉声明，向当事人郑重致歉：“我的不当言论给你造成了伤害，这是我需要正视并承担的责任。对不起。”
-
-她坦言，自己也是从一个对时尚行业充满热情的年轻人，一步步走到今天，更应该理解这份热情的珍贵，尊重每一位希望进入这个行业的人，并尽可能给予支持及鼓励。
-
-她也为事件给公司、领导及同事带来的困扰致歉，强调个人言行由自己负责，不代表公司立场。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[“Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！](https://www.8world.com/e-news/vogue-china-under-fire-over-internship-request-mishandling-3361811)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1476,15 +1458,109 @@ Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。
 
 
 ---
+## 耳根软，你就会吃定这4种亏！
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xO80Vojx--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H7lM48C7--%2Fc_crop%2Ch_360%2Cw_640%2Cx_0%2Cy_14%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_being-too-easily-influenced-will-cost-you-in-these-4-ways_01.jpg%3Fitok%3DEBHDh4Z8&q=75)
+
+耳根软/耳朵轻，简单来说，就是一个人缺乏主见，太容易听信别人的话，也太容易被周围人的情绪和看法牵着鼻子走。
+
+这样的人在生活中其实很常见，小到网购挑商品、聚会点菜，大到换工作、做投资，他们总是在别人的三言两语中动摇。
+
+如果不懂得分辨，一味顺从外界的声音，最先委屈的就是自己。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--40ZXc8nx--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_being-too-easily-influenced-will-cost-you-in-these-4-ways_02.jpg%3Fitok%3DBLtxh0Jh&q=75)
+
+看重外界评价，瞬间动摇：原本已经挑好了餐厅或商品，只要瞥见几条网上差评，或者听旁人随口一句“不划算”，心里立刻打鼓，马上推翻重选。
+
+习惯随大流，不敢提异议：无论是同事聚餐还是朋友出游，总是跟着声音最大、最先拍板的人走。哪怕心里有别的想法，话到嘴边也咽了回去。
+
+轻信一面之词，轻易站队：听朋友或同事抱怨某个人，还没搞清楚事情的来龙去脉，就跟着义愤填膺，迅速对那个人贴上负面标签。
+
+容易盲目跟风，忽略风险：听说熟人靠某个项目赚了钱，或者大家都在抢购某样东西，立刻心动跟进，总觉得“别人行我也行”，却很少冷静评估背后的风险。
+
+计划总被别人的几句话打乱：原本已经安排好了周末行程或工作步骤，只要有人在旁边插一句“我觉得这样更好”，就开始怀疑自己，甚至推倒重来。
+
+情绪像海绵，极易被传染：身边人一着急，自己跟着慌乱；别人一焦虑，自己也跟着坐立难安。常常把别人的烦恼背在自己身上，心情全由外界决定。
+
+符合以上1–2条，说明你性格随和、愿意倾听；符合3–4条，说明你已经有些“耳根软”了；如果5条以上全中，你可能需要好好守住自己的心理边界了！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BmL2GlZJ--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_being-too-easily-influenced-will-cost-you-in-these-4-ways_03.jpg%3Fitok%3DBtT_p3EK&q=75)
+
+耳朵轻的人大多心软、重感情，总想照顾别人的感受。但如果长期把别人的意见凌驾于自己的判断之上，生活很容易陷入内耗，吃亏难免：
+
+因为太在意别人的眼光，做决定时瞻前顾后。无论是买大件、选工作还是谈合作，常常因为听信片面之词而放弃初衷，最后选了一个最不适合自己的方案。
+
+别人随口一句话，就能打乱你一天的安排；别人一个坏脸色，就能毁掉你一整天的好心情。活得像个“情绪接收器”，整天围着别人的想法转，既疲惫又迷茫。
+
+无意间卷入是非，里外不是人。 听风就是雨，有时好心安慰几句，或者无意间把话传给了第三方，莫名其妙就成了别人的“传话筒”。遇到立场对立的人，两边都想讨好，最后反而把自己逼进死胡同。
+
+每次做完决定，心里总在打鼓：“我是不是选错了？”长期否定自己的直觉和经验，久而久之就会失去底气，遇到大事再也不敢独立拍板。
+
+说到底，耳根软的人只是太善良、太怕发生冲突。要改的，不是把自己变成固执己见、听不进劝的硬石头，而是在保持温和的同时，坚持自己。
+
+当别人向你推荐东西、提出建议，或者突然抛出一个消息时，千万别当场拍板。给自己留出哪怕十分钟、半天的缓冲期，静下心来问自己两个问题：“这是我真正需要的吗？”“如果没人这样说，我原本会怎么选？”尤其是涉及金钱、跳槽和重大决定时，慢半拍，就能避开八成的坑。
+
+听到别人夸赞或贬低某人、某事时，在心里默默提醒自己：“这只是他一个人的视角，不代表全部真相。” 试着多看几个角度，多了解一下背景，再结合自己的实际情况做判断。别人的经验可以参考，但绝不能直接拿来当标准答案。
+
+![是“没有原则，就没有底线”，还是“没有底线，才会没有原则”？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3_Jpiffi--%2Fc_crop%2Ch_693%2Cw_1233%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2F20261016_ls_lifetips_no-principles-no-boundaries-or-no-boundaries-no-principles_01.png%3Fitok%3DYwnmjYMQ&q=75)
+
+![别让你的“心软”，一步步把自己逼死！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cNtcMkHG--%2Fc_crop%2Ch_360%2Cw_640%2Cx_0%2Cy_66%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F14%2F0261014_ls_lifetips_do-not-let-your-soft-heart-slowly-destroy_you_01.jpg%3Fitok%3DUnUgCAU-&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[耳根软，你就会吃定这4种亏！](https://www.8world.com/life/being-too-easily-influenced-will-cost-you-in-these-4-ways-3362416)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 《三十而已》江疏影卷入秘婚、金钱纠纷传闻，工作室这样回应！
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_9UyvBk0--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_jiang_shuying_01.jpeg%3Fitok%3DfxY-kunS&q=75)
+
+（综合讯）曾演出热播剧《三十而已》的中国女星江疏影，近日卷入秘婚和金钱纠纷，一名投资人周不弃自称过去帮3线女星争取片酬，向对方借钱周转却遭到拒绝，加码爆料女方早就结婚，还点赞网友猜测当事人就是江疏影的留言，瞬间在网上掀起热烈讨论，江疏影工作室于深夜紧急发文回应此事。
+
+周不弃声称以往出资拍摄电影期间，曾协助当时名气尚属3线的女性演员进行沟通，顺利将演出费由300万元人民币（约约58万2890新元）争取调高至1000万元人民币（约194万2816新元），岂料之后当他出现经济危机，打给女演员求援时，竟换来对方的冷漠回应。
+
+此外，周不弃还指称女方早已有婚约却未对外公开，虽然未说出女演员名字，但他点赞提及江疏影的留言，让外界疯猜女演员就是江疏影，江疏影工作室于深夜紧急发文，以“不能再假”4个字强硬驳斥不实传闻。
+
+在流言疯传之际，网友们纷纷比对爆料内容与江疏影的真实背景，厘清出多处与事实不符之处，周不弃声称该女星自幼由祖母拉拔长大，曾在澳门接拍正剧并与刘德华及周润发两位巨星合作，但江疏影其实从小在上海长大，演艺历程与爆料内容相去甚远。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[《三十而已》江疏影卷入秘婚、金钱纠纷传闻，工作室这样回应！](https://www.8world.com/e-news/jiang-shuying-3362396)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 阿信首场个人演唱会突发意外，吉他手踩空坠台送医！
 
 *2026-12-07*
 
-《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
+戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
+
+张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
 
 红足半世纪，明星御用发型师David Gan宣布关闭发廊
-
-“Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Rv3cGR_q--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_ashin_concert_01.jpeg%3Fitok%3Di9KBfTuh&q=75)
 
@@ -1648,11 +1724,11 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 *2026-12-07*
 
-《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
+戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
+
+张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
 
 红足半世纪，明星御用发型师David Gan宣布关闭发廊
-
-“Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9AdcK0I6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_joker_xue_01.jpeg%3Fitok%3Dw0AgIN4j&q=75)
 
@@ -1755,160 +1831,6 @@ Selina也大方让媒体拍摄母子互动，举手投足间流露出对儿子�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Selina罕见带3岁儿子公开亮相！“小腰果”化身蜘蛛侠萌翻全场](https://www.8world.com/e-news/selina-jen-3361871)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## en王翊恩2027年1月来新开唱！
-
-*2026-12-06*
-
-中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。en王翊恩“LISTEN”世界巡回演唱会（新加坡站）日期：2027年1月24日（星期日）时间：6pm地点：圣淘沙名胜世界会议中心
-
-《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
-
-红足半世纪，明星御用发型师David Gan宣布关闭发廊
-
-“Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1aUWv_bM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_en_01.jpg%3Fitok%3D5PcicjIR&q=75)
-
-en Wang Yien to perform in Singapore in January 2027
-
-Chinese singer en Wang Yien will meet fans in Singapore as part of his new LISTEN world tour.
-
-The Singapore stop is set for 6pm on Sunday, Jan 24, 2027, at the Resorts World Sentosa Convention Centre.
-
-The tour follows his Hello, en World Tour and will trace his growth and creative journey through music.
-
-中国歌手en王翊恩将带着全新“LISTEN”世界巡回演唱会来新加坡与歌迷见面。
-
-新加坡站定于2027年1月24日（星期日）6pm，在圣淘沙名胜世界会议中心举行。
-
-这轮巡演承接“你好，en世界巡回演唱会”，将通过音乐呈现王翊恩的成长与创作历程。
-
-中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！
-
-继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。
-
-这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。
-
-对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。
-
-演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。
-
-en王翊恩“LISTEN”世界巡回演唱会（新加坡站）
-
-2027年1月24日（星期日）6pm圣淘沙名胜世界会议中心
-
-王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气
-
-![王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cIxoFW2t--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F07%2F20260707_ent_en-rainie-yang_01.jpg%3Fitok%3D9vkXoCwX&q=75)
-
-新片上映：Violent Night 2
-
-Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
-
-最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 黄泽锋太太两度高龄产子后健康亮红灯！半年减重近13kg，成功改善“三高”
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_T536o-d--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_lilian_01.jpg%3Fitok%3DA7uAuUBe&q=75)
-
-（综合讯）香港艺人黄泽锋的太太陈丽丽，曾于52岁高龄诞下第一胎，轰动全城，后来58岁再度怀孕诞下二胎。不过，两度高龄生产也让她面临健康危机，不仅血压一度飙升至170多，还验出脂肪肝及血糖指数接近糖尿病门槛。为了陪伴两个女儿健康成长，她决心改变生活及饮食习惯，在中医及营养师的协助下，短短半年成功减重28磅（约12.7kg），多项健康指标也恢复正常。
-
-陈丽丽近日接受YouTube频道《健康吗 Health Code》访问，分享自己两度高龄生产后的健康问题及减重经历。
-
-她坦言，产后体重明显增加，就连大女儿也忍不住问她：“妈妈，你是不是又有了？”
-
-丈夫黄泽锋同样察觉异状，担心太太的身体出现问题，建议她尽快接受检查。
-
-陈丽丽透露，自己第一胎生产时曾因高血压出现妊娠毒血症，二胎生产后原本情况稳定，没想到不久后血压突然飙升。
-
-加上家族有糖尿病病史，自己也患有乙型肝炎，让她格外担心健康状况。
-
-经过一系列检查，她发现血糖指数已接近糖尿病门槛，同时患有脂肪肝，令她相当害怕。
-
-由于过去累积的运动旧患，陈丽丽无法透过剧烈运动减重，因此决定寻求中医及营养师的专业协助，从调整作息及饮食习惯着手。
-
-她按照中医建议调理身体，并尽量争取更多休息时间，同时在营养师指导下调整饮食，多摄取鸡蛋、玉米、黑巧克力、希腊酸奶及鸡肉等食物，更成功戒掉甜品及咖啡。
-
-在专业人士的指导，以及丈夫和女儿的支持下，陈丽丽短短半年便成功减重大约12.7kg。
-
-更令她开心的是，最新检查报告显示脂肪肝已经消失，胰岛素阻抗情况也获得改善，血糖、胆固醇及血压均恢复至正常水平。
-
-黄泽锋在节目中对太太的毅力赞不绝口，直言她在这个年纪生下两个孩子，还能为了健康坚持戒甜，减重前后简直判若两人。
-
-大女儿也大赞妈妈变得更苗条、更漂亮，并暖心表示，希望妈妈保持健康，这样才能陪伴自己到更多地方游玩，一家人长久相伴。
-
-陈丽丽坦言，努力改善健康的最大动力，就是两个女儿。
-
-由于自己在年纪不轻时才成为母亲，她希望能够跟上女儿们成长的步伐，亲眼看着她们长大、结婚、生子。
-
-她更直言，当妈妈是自己的终身事业，因此一定要保持健康，让自己有足够的体力陪伴孩子走得更远
-
-![58岁爱妻平安产女，港星黄泽锋再当爸！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hWH5KVtW--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F09%2F06%2F20250906_ent_brianwong.jpg%3Fitok%3DtWEpOBnP&q=75)
-
-![港星黄泽锋太太怀二胎，当58岁高龄产妇！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4QHdb-MY--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F05%2F06%2F20250506_ent_brian-wong_11.jpg%3Fitok%3D1FuP0kKY&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[黄泽锋太太两度高龄产子后健康亮红灯！半年减重近13kg，成功改善“三高”](https://www.8world.com/e-news/brian-wong-wife-lilian-chan-3361776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 韩国资深歌手金勋惊传离世！真实年龄成谜，死因未公开
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DIejXLad--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_kim-hoon_01.jpg%3Fitok%3DrzZTO3Jg&q=75)
-
-（综合讯）韩国资深歌手金勋惊传已于昨天（5日）去世，具体死因没有公开。由于金勋生前从未公开真实年龄，据多年好友透露，他曾自称于1950年出生，据此推算得年约76岁。近年凭昔日歌曲重新翻红的他，才迎来演艺事业第二春，如今传出噩耗，令不少歌迷深感惋惜。
-
-金勋于1981年以8人乐团“勋和Superstar”队长身份出道，首张专辑主打歌“Orario”凭独特歌名及抒情旋律，成为他的代表作之一。
-
-2018年，金勋重返乐坛，昔日作品“Orario”再次受到关注，另一首歌曲《只能放开你》更成功逆袭音乐排行榜，让他在出道多年后再度迎来人气高峰。
-
-不过，金勋出道以来始终未曾公开真实年龄。与他相识多年的“艺友会”会长赵甲出（音译）透露，曾听金勋亲口表示自己于1950年出生，因此推测他离世时约76岁。
-
-据韩媒报道，金勋的灵堂设于仁川青瓦殡仪馆桂阳分馆，告别仪式将于明天6:30am举行。
-
-金勋纵横韩国乐坛逾40年，留下多首经典歌曲，如今骤然离世，让一路支持他的歌迷相当不舍。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[韩国资深歌手金勋惊传离世！真实年龄成谜，死因未公开](https://www.8world.com/jk-zone/kim-hoon-3361766)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2268,6 +2190,72 @@ Signal: Part 2悬疑神剧“Signal”正式推出第2季，李帝勋、金憓�
 
 
 ---
+## en王翊恩2027年1月来新开唱！
+
+*2026-12-06*
+
+中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。en王翊恩“LISTEN”世界巡回演唱会（新加坡站）日期：2027年1月24日（星期日）时间：6pm地点：圣淘沙名胜世界会议中心
+
+戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
+
+张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
+
+红足半世纪，明星御用发型师David Gan宣布关闭发廊
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1aUWv_bM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_en_01.jpg%3Fitok%3D5PcicjIR&q=75)
+
+en Wang Yien to perform in Singapore in January 2027
+
+Chinese singer en Wang Yien will meet fans in Singapore as part of his new LISTEN world tour.
+
+The Singapore stop is set for 6pm on Sunday, Jan 24, 2027, at the Resorts World Sentosa Convention Centre.
+
+The tour follows his Hello, en World Tour and will trace his growth and creative journey through music.
+
+中国歌手en王翊恩将带着全新“LISTEN”世界巡回演唱会来新加坡与歌迷见面。
+
+新加坡站定于2027年1月24日（星期日）6pm，在圣淘沙名胜世界会议中心举行。
+
+这轮巡演承接“你好，en世界巡回演唱会”，将通过音乐呈现王翊恩的成长与创作历程。
+
+中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！
+
+继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。
+
+这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。
+
+对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。
+
+演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。
+
+en王翊恩“LISTEN”世界巡回演唱会（新加坡站）
+
+2027年1月24日（星期日）6pm圣淘沙名胜世界会议中心
+
+王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气
+
+![王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cIxoFW2t--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F07%2F20260707_ent_en-rainie-yang_01.jpg%3Fitok%3D9vkXoCwX&q=75)
+
+新片上映：Violent Night 2
+
+Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
+
+最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 停工8年传来好消息，张宇正在规划个人巡演
 
 *2026-12-05*
@@ -2392,11 +2380,11 @@ Signal: Part 2悬疑神剧“Signal”正式推出第2季，李帝勋、金憓�
 
 材料：食油/2汤匙蒜蓉/1汤匙红色指天椒（切碎）/1条咸鱼(去骨、切细条）/10cm炸豆腐（切条）/2块豆芽（去根、洗净沥干）/500g青葱（切段）/6棵鱼露/2茶匙胡椒粉/适量白糖/少许做法：1. 锅中加入食油，以中火加热。放入蒜蓉，炒至微微金黄色，散发香味。2. 加入指天椒碎和咸鱼条继续翻炒至咸鱼香气充分释放，表面略带金黄色。3. 放入切好的炸豆腐条轻轻翻炒4. 转大火，加入豆芽快速翻炒，让豆芽均匀受热。5. 加入青葱段和鱼露，速翻炒1分钟，让所有食材充分混合。6. 撒入适量的胡椒粉，也可加入少许白糖平衡咸味。7. 在豆芽炒至刚好熟透，仍保持爽脆时，即可关火盛盘。
 
-《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
+戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
+
+张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
 
 红足半世纪，明星御用发型师David Gan宣布关闭发廊
-
-“Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DXo_EDc---%2Fc_crop%2Ch_607%2Cw_1080%2Cx_0%2Cy_81%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_food_fried-bean-sprouts-recipe.jpeg%3Fitok%3DLToUqxFh&q=75)
 
@@ -2587,66 +2575,6 @@ B. 果断转身离开！才不会把宝贵的时间耗在排队上，等热潮�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[网红太嚣张？流量给的底气，分分钟可能被现实收回](https://www.8world.com/life/influencer-arrogance-fame-can-fade-overnight-3360501)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 每天5罐可乐、偏爱高糖高盐快餐 Warren Buffett的长寿秘诀是什么？
-
-*2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ePiOXUrH--%2Fc_crop%2Ch_708%2Cw_1260%2Cx_0%2Cy_11%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_bodysos_what-is-warren-buffetts-secret-to-longevity_01.jpeg%3Fitok%3DoVX2lIQQ&q=75)
-
-每天严格控糖、清淡饮食，却看着96岁的 Warren Buffett 天天喝5罐可乐、吃高盐快餐依然精神矍铄——这种强烈反差，难免让人对“健康养生”产生动摇。
-
-其实，Warren Buffett并未推翻现代营养学，他的长寿是“顶级基因”、“松弛心境”与“规律作息”共同造就的罕见特例。
-
-从医学与心理学来看，背后的真相主要有5点。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_Q4QOqPi--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_bodysos_what-is-warren-buffetts-secret-to-longevity_02.jpg%3Fitok%3DiK1aWN7Z&q=75)
-
-股神最爱的日常食物。（图：Pexels）
-
-医学界的“新英格兰百岁老人研究”指出，人过90岁后，遗传基因对寿命的影响呈指数级上升。Warren Buffett的母亲活到92岁，兄弟姐妹也普遍长寿，先天底子赋予了他极高的“容错率”。他体内极可能携带罕见的保护性基因变异（涉及脂质代谢、胰岛素敏感性与DNA修复），让身体如同一台配备超级过滤器的引擎，高效分解多余的糖分与钠离子，大幅降低血管内皮发炎和细胞受损的风险。
-
-现代“心理神经免疫学”证实，长期焦虑、压抑或强迫自己吃不喜欢的健康餐，会导致压力荷尔蒙（皮质醇）过量分泌，它对心血管与免疫系统的破坏力，有时不亚于垃圾食品。反观Warren Buffett，做着热爱且擅长的事，每天“跳着踢踏舞去上班”，几乎没有精神内耗。吃冰淇淋、喝可乐带来的纯粹多巴胺与愉悦感，让经系统长期处于松弛状态，间接保护了决定细胞寿命的端粒。
-
-大众只盯着他手上的汉堡和可乐，却忽略了他在其他维度的极致自律：
-
-烟酒不沾：一生远离烟草与酒精这两大一级致癌物和心血管杀手。
-
-睡足8小时：从不熬夜透支，每天保证充足深度睡眠，让身体与大脑得以充分修复。
-
-高频脑力激荡：晚年仍坚持每日阅读、思考与社交，有效延缓了大脑衰老与认知退化。
-
-财富带来的医疗红利同样不容忽视。2012年，81岁的Warren Buffett曾确诊早期前列腺癌，但凭借全天候的顶尖医疗团队与先进放疗技术，很快便完全康复。普通人可能延误的致命隐患，在他这里往往在萌芽阶段就被精准拦截。
-
-全球每天喝可乐、吃快餐的人不计其数，绝大多数在五60岁就已饱受三高、中风或心梗困扰，只是普通人不会成为新闻头条。巴菲特之所以引发热议，正因为他是亿万分之一的“例外”。
-
-为什么有些人“严格养生”反而活得累？如果每天战战兢兢计算卡路里、多吃一口糖就内疚焦虑，或者饮食极其克制却长期熬夜、高压易怒，心理压力诱发的慢性炎症就会悄悄抵消健康饮食的益处。
-
-归根结底，医学提倡的“清淡饮食、规律运动”，是普通人在没有顶级基因加持下，提高长寿概率最稳妥的生存策略。
-
-Warren Buffett的故事告诉我们：他是“尽管这样吃依然长寿”，绝非“因为这样吃才长寿”。 比起盲目模仿他的菜单，学会他那份不内耗的松弛感与规律作息，才是普通人真正能带走的长寿密码。
-
-![“股神”Warren Buffett留下的不只是千亿财富，更有值得一生学习的8大成功哲学](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yvdVBiS_--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ls_life_warren_buffett.jpg%3Fitok%3DZLSMqzzc&q=75)
-
-![3大健康长寿的原因，排名第一的出乎你的意外！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cpscQiso--%2Fc_crop%2Ch_584%2Cw_1039%2Cx_1%2Cy_70%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F04%2F14%2F20260414_ls_bodysos_long-life-secrets.png%3Fitok%3DEzTBPELh&q=75)
-
-![手握一份“长寿食物”名单，一有机会就吃它！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--CsA-n4Nn--%2Fc_crop%2Ch_359%2Cw_640%2Cx_0%2Cy_33%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F05%2F25%2F20260525_ls_bodysos_longlife-food-list.jpg%3Fitok%3DiwE-c0i8&q=75)
-
-![117岁西班牙人瑞健康又长寿，她是这样养生的！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rh4E1xFs--%2Fc_crop%2Ch_4054%2Cw_7207%2Cx_1%2Cy_924%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F10%2F07%2F20251007_ls_bpodysos_centenarian.jpg%3Fitok%3DHbwKF98f&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[每天5罐可乐、偏爱高糖高盐快餐 Warren Buffett的长寿秘诀是什么？](https://www.8world.com/bodysos/what-is-warren-buffetts-secret-to-longevity-3360481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -3286,11 +3214,11 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
 
-《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
+戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
+
+张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
 
 红足半世纪，明星御用发型师David Gan宣布关闭发廊
-
-“Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--p-YaQ1zD--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 

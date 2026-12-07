@@ -1,3 +1,33 @@
+## West Coast Eagles co-captain steps down, out of 2027 season
+
+*2026-12-07｜Nicolas Perpitch*
+
+Key West Coast Eagles player Liam Duggan is stepping down as co-captain and will be sidelined for the whole of next season as he undergoes a knee reconstruction.
+
+> 原文出處：[West Coast Eagles co-captain steps down, out of 2027 season](https://www.abc.net.au/news/2026-12-07/liam-duggan-out-for-2027-afl-stands-down-as-eagles-co-captain/107469916)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## When their rugby league club was axed, Rabbitohs diehards kept the faith
+
+*2026-12-07*
+
+The expulsion of the Rabbitohs from the NRL triggered a four year legal battle and sparked an 80,000-strong protest across the streets of Sydney.
+
+> 原文出處：[When their rugby league club was axed, Rabbitohs diehards kept the faith](https://www.abc.net.au/news/2026-12-07/nsw-rabbitohs-battle-nrl-murdoch-27-years-on/107395272)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Christmas flight chaos looms as QantasLink pilots threaten strike action
+
+*2026-12-07｜Kristy Sexton-McGrath*
+
+QantasLink pilots are threatening strike action that could disrupt Christmas fights amid industrial tensions across the aviation sector.
+
+> 原文出處：[Christmas flight chaos looms as QantasLink pilots threaten strike action](https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Parents whose unborn baby died in car crash renew call for Zoe's Law
 
 *2026-12-07*
@@ -88,13 +118,13 @@ NSW Health says a man is being transported to the NSW Biocontainment Centre in W
 
 
 ---
-## 'Incorrect targeting' by US military caused F-16 jet's Middle East crash
+## 'Incorrect targeting' by US military caused F-16 fighter's Middle East crash
 
 *2026-12-06*
 
-An F-16 fighter jet that crashed near the Strait of Hormuz went down after incorrect targeting by another American aircraft, the US military has confirmed.
+An F-16 jet fighter that crashed near the Strait of Hormuz went down after incorrect targeting by another American aircraft, the US military has confirmed.
 
-> 原文出處：['Incorrect targeting' by US military caused F-16 jet's Middle East crash](https://www.abc.net.au/news/2026-12-07/f16-fighter-jet-crashed-after-incorrect-targeting-by-us-aircraft/107469146)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：['Incorrect targeting' by US military caused F-16 fighter's Middle East crash](https://www.abc.net.au/news/2026-12-07/f16-fighter-jet-crashed-after-incorrect-targeting-by-us-aircraft/107469146)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -182,7 +212,7 @@ A major partner of a planned rubbish incinerator in Victoria's east has pulled o
 
 *2026-12-06｜Olivana Lathouris*
 
-The Federal Court finds senator Jacinta Nampijinpa Price defamed Central Land Council boss Lesley Turner, and awards him $167,000 in damages.
+The Federal Court finds senator Jacinta Nampijinpa Price defamed Central Land Council boss Lesley Turner, and awards him $160,700 in damages.
 
 > 原文出處：[Senator Jacinta Nampijinpa Price found to have defamed land council boss](https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -215,33 +245,3 @@ In an environment of "negative news" about koalas, a team of researchers quietly
 Many residents required to prepay for their electricity are struggling to keep their air conditioners on as temperatures rise, and advocates want a "do-not-disconnect" policy on 40-degree days.
 
 > 原文出處：[No credit, no power: The families losing electricity in 40-degree heat](https://www.abc.net.au/news/2026-12-07/nt-remote-residents-prepaid-power-disconnections-40-degree-ban/107459322)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Programs helping boys as young as 12 at risk of becoming DV offenders
-
-*2026-12-06｜Jordan Bissell*
-
-Domestic violence services say they are seeing an "exponential" increase in demand, both from victims and offenders seeking support.
-
-> 原文出處：[Programs helping boys as young as 12 at risk of becoming DV offenders](https://www.abc.net.au/news/2026-12-07/qld-domestic-violence-programs-young-offenders/107452820)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The Sydney students who attend school with private guards
-
-*2026-12-06｜Victoria Pengilley*
-
-Moriah College students in Sydney's east are accompanied by security when they play sport. It should not be normal, but its principal says it is necessary.
-
-> 原文出處：[The Sydney students who attend school with private guards](https://www.abc.net.au/news/2026-12-07/moriah-college-sydney-on-school-security-after-bondi-shooting/107420450)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Regional patients forced to rely on urgent care clinics amid GP shortage
-
-*2026-12-06｜Violette Storm*
-
-Medicare Urgent Care Clinics were never designed for ongoing care, but in a GP shortage, regional patients say they have nowhere else to go.
-
-> 原文出處：[Regional patients forced to rely on urgent care clinics amid GP shortage](https://www.abc.net.au/news/2026-12-07/regional-gp-shortage-leads-patients-to-urgent-care/107451502)｜授權：版權屬澳洲廣播公司（ABC）及公眾

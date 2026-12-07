@@ -4942,7 +4942,7 @@ Factcheck Lab於myTV SUPER網站檢視翡翠台串流直播片段 [9] ，以及�
 
 網傳圖片為虛構截圖，並非翡翠台真實畫面。
 
-Threads用戶「姜嘉偉」的帖文在查核報告發佈前已刪除，以下為發佈後仍存在之相關帖文。翻查「姜嘉偉」的Instagram帳戶「alan.keung」、該Threads帳戶簡介連結的Facebook專頁「Free HK Media」及其相關Instagram帳戶「freehkmedia」，均可見到貼出同一圖片及附上一句「敵人的旗幟  敵人的媒體」。這三則帖文共獲得2,386個讚好及表情反應、270個留言及28次分享。 [14-16][a]
+Threads用戶「姜嘉偉」的帖文在查核報告發佈前已刪除，以下為發佈後仍存在之相關帖文。翻查「姜嘉偉」的Instagram帳戶「alan.keung」、該Threads帳戶簡介連結的Facebook專頁「Free HK Media」及其相關Instagram帳戶「freehkmedia」，均可見到貼出同一圖片及附上一句「敵人的旗幟 敵人的媒體」。這三則帖文共獲得2,386個讚好及表情反應、270個留言及28次分享。 [14-16][a]
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FInstagram-alan.keung.png&q=75)
 

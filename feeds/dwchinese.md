@@ -1150,7 +1150,7 @@ We employ usage data for statistical purposes and analyses to help us to constan
 
 The apps that are currently distributed by Deutsche Welle are designed to serve the purpose of data economy. For statistical evaluation purposes, we collect information on when and how often the apps are started, used, closed and updated. This information is analyzed as individual pieces of data and not linked to any other data. No personal data is used during the data analysis process. For evaluation purposes, the IP addresses of devices that use DW-Apps will be logged; however, this happens anonymously.
 
-This anonymization process is outsourced to a specialized service provider. On principle, DW does not collect any data on location or device identification number (UDID). If personal data is to be collected and used within the framework of an app by Deutsche Welle, this app will contain a separate declaration and information on data protection.
+This anonymization process is outsourced to a specialized service provider. On principle, DW does not collect any data on location or device identification number (UDID). If personal data is to be collected and used within the framework of an app by Deutsche Welle, this app will contain a separate declaration and information on data protection.
 
 Deutsche Welle, however, has no influence on which data is collected and stored by network providers and operating system manufacturers when using its apps and how such data used.
 

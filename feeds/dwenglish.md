@@ -1,3 +1,13 @@
+## US military kills 2 in Caribbean boat strike
+
+*2026-12-07*
+
+No evidence was provided to back up the claim that the boat had been involved in smuggling drugs. Almost 250 people have been killed in similar operations since last year.
+
+> 原文出處：[US military kills 2 in Caribbean boat strike](https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## US says American aircraft mistakenly targeted F-16 downed near Iran
 
 *2026-12-06*
@@ -185,16 +195,6 @@ Five Pakistanis, an Australian and two South Africans were killed when militants
 Nidal Hasan killed 13 people and injured over 30 more in a 2009 shooting. His execution, which he had repeatedly appealed, marked the first time the US military has carried out a death sentence in over 60 years.
 
 > 原文出處：[US military executes Fort Hood shooter by firing squad](https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Yemen: Saudi coalition launches operation against Houthis
-
-*2026-12-05*
-
-Hostilities in Yemen continue to escalate as Saudi-led forces announce operation against the Iran-backed Houthis, who in turn have threatened to target key Riyadh landmarks.
-
-> 原文出處：[Yemen: Saudi coalition launches operation against Houthis](https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
