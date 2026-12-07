@@ -1,3 +1,77 @@
+## 紫企鹅不见了！刘洁敏为儿子上网寻玩偶
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--l4s0zJvL--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fpurple_penguin_jasmin_lau.jpg%3Fitok%3Dl4jqcB-l&q=75)
+
+刘洁敏小儿子的紫色企鹅玩偶约一个月前在星耀樟宜或樟宜机场失踪了。（图：Instagram/刘洁敏）
+
+是什么难题让人力部代部长刘洁敏也束手无策？原来是小儿子心爱的紫色企鹅玩偶不见了！
+
+身兼人力部代部长与数码发展及新闻部高级政务部长的刘洁敏在网上发文求助，希望公众帮忙寻找小儿子丢失的企鹅玩偶，并向准备到澳大利亚度假的家长求助。
+
+刘洁敏前天（5日）在Instagram上说，小儿子的紫色企鹅约一个月前，在星耀樟宜或樟宜机场丢失了。
+
+一家人沿着当天走过的路线寻找、四处打听、发了无数封电邮，也向失物认领处查询，却始终找不到它。
+
+由于大儿子的蓝色企鹅还安然无恙，小儿子不时会问起自己的紫色企鹅，让刘洁敏不知如何解释紫色企鹅为什么离开了他们。
+
+“妈妈可以解决很多问题，但这个问题让我束手无策。相信孩子曾遗失心爱安抚物或玩偶的家长，都能体会这种心情。”
+
+她因此向近期准备到澳大利亚菲利普岛（Phillip Island）的家长喊话，如果能帮忙在当地礼品店买一只紫色企鹅回来，请私信联系她。她除了会支付玩偶的费用，还将额外请对方喝咖啡。
+
+至于那只失踪的紫色企鹅玩偶，刘洁敏希望公众帮忙留意，无论是在星耀樟宜，还是世界上任何一个角落发现它的踪影，都可以联系她。
+
+贴文发布后，吸引了约2000人点赞。也有不少网民伸出援手，并分享了网上同款企鹅玩具的链接。
+
+刘洁敏在同天较迟时候，在留言处感谢所有网民的帮忙。
+
+“谢谢每一位发链接并主动提出帮忙带回一只的朋友！看来今年12月，我们有望迎来一大群‘紫色企鹅’飞抵新加坡。真心感谢这个在线社群！”
+
+贴文也吸引星耀樟宜的注意，并回应表示：“我们为‘紫色企鹅’的遭遇感到非常难过！星耀樟宜的所有工作人员都会帮忙留意，希望能让你们早日团聚。”
+
+> 原文出處：[紫企鹅不见了！刘洁敏为儿子上网寻玩偶](https://www.8world.com/singapore/jasmin-lau-son-missing-purple-penguin-3362441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HL9ezV2o--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F13%2Fobu.jpg%3Fitok%3Dt38J9pDP&q=75)
+
+我国明年1月1日起正式启用新一代无闸门公路电子收费系统（ERP2.0），符合条件的本地注册车辆届时必须依法安装智能行车器（On-Board Unit – 简称OBU）。陆路交通管理局表示，目前已有99%符合条件的本地注册车辆安装了OBU。
+
+陆交局今天（7日）发布文告说，截至本月1日，仍有约8000辆车未安装OBU。当局已多次向尚未安装OBU的车主发出提醒，促请他们尽快完成安装。
+
+陆交局提醒，如果到了明年1月1日仍未安装，车主可能面对最高2万元罚款、最长12个月监禁，或两者兼施。
+
+随着实体ERP收费闸门从明年元旦起不再作为收费地点的标识，陆交局已推出蓝色椭圆形路面标记和交通标志，协助驾车人士辨识收费地点。
+
+OBU也会在车辆驶入收费地点前发出提醒，提供当时的收费信息，并在车辆驶经收费地点时显示所扣除的金额。
+
+为确保新旧系统顺利过渡，让开车人士有时间适应新的驾驶体验，当局将分阶段为智能行车器增添功能。 明年将推出的新功能包括，让本地注册车辆在使用兀兰长堤和大士第二通道时自动缴付过路费，以及通过OBU支付路边停车费。 当局将在各项功能推出前公布更多详情。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ExeuWNrT--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Ferp_2_road_marking_and_road_sign_.png%3Fitok%3DIAqUHlbX&q=75)
+
+陆交局已推出蓝色椭圆形路面标记和交通标志，协助驾车人士辨识收费地点。（截图：陆交局）
+
+另外，从明年元旦起，当局的系统将能通过OBU，自动识别红牌车（Off-peak cars）、修订版红牌车（Revised Off-peak cars）和周末汽车（Weekend cars），并记录车辆的使用情况。
+
+因此，这类车辆明年起将无须再挂红色车牌，车主也无须每年接受车牌封条检查。不过，车主仍可选择保留现有的红色车牌。
+
+已安装OBU的上述车辆，以及经典和古董车，也无须再事先上网登记使用或购买电子日间执照（e-Day Licence），漏缴执照费时也无须自行申报。
+
+至于未安装智能行车器的经典和古董车，车主则仍须通过OneMotoring网站办理电子日间执照相关手续，并缴付统一费率的公路电子收费。
+
+值得注意的是，电子日间执照的相关手续也将简化。 目前，驾车人士若漏缴公路电子收费，可在交易当天算起的七天内补缴费用。这项宽限期明年起也将适用于漏缴的电子日间执照费。 如果公路电子收费或电子日用执照费的交易不成功，驾车人士将通过OBU屏幕接获通知，并在两天后收到手机简讯提醒。 驾车人士可直接通过智能行车器或OneMotoring网站补缴费用。 如果驾驶者的OBU或ERP收费出现任何问题，可以拨打陆交局热线6377-2255联系当局。
+
+![ERP 2明年启用 10月起设置新路面标志](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--LCoqG_E4--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F28%2Fscreenshot_28-9-2026_174130_www.channelnewsasia.com_.jpeg%3Fitok%3DEFhvFme0&q=75)
+
+> 原文出處：[明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器](https://www.8world.com/singapore/transition-to-erp-20-obu-installation-alternate-vehicle-scheme-3362401)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 同座组屋装两款晾衣架 蔡厝港居民感困惑
 
 *2026-12-07*
@@ -350,105 +424,107 @@ Leonard Lee教授说：“价格过低反而可能让人怀疑商品的品质。
 
 
 ---
-## 钟点家政服务需求持续增加 参与计划公司五年增近三倍
+## LG新能源遭网络攻击 所有工厂暂停运作
 
-*2026-12-06*
+*2026-12-07*
 
-人力部的家政服务计划（Household Services Scheme）成为永久性计划五年来，参与公司从2021年的约80家，增加到今年10月的309家，增幅近三倍。人力部指出，这些公司所服务的家庭数量也有所增加。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1r8HizpA--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-07t023701z_1710349215_rc21c7ac4ghz_rtrmadp_3_lgenergysolution-cyberattack.jpg%3Fitok%3DJmfmCxOR&q=75)
 
-王家今年9月开始通过家政服务计划聘请钟点帮佣上门打扫，每两个星期一次，每次三小时，费用约70元。
+韩国LG新能源（LG Energy Solution）总部展示电池芯。照片摄于2024年4月23日。（图：路透社）
 
-屋主王炎斌说：“平时我们是在家里自己做打扫，那些简单的我们就会自己做。然后像抹窗口、洗厕所、洗风扇这些，我们就会要求她们帮我们做这些比较难做的东西。”
+LG新能源6日遭网络攻击，关闭网络系统并暂停国内外所有工厂运作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5jlh5nfS--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_18.11.50_1.jpeg%3Fitok%3DUya-UjRl&q=75)
+公司设24小时紧急应对机制，称完成系统安全检查后复产，但未公布时间表。
 
-王家今年9月开始通过家政服务计划聘请钟点帮佣上门打扫。（图：洪宝玲）
+LG新能源客户包括特斯拉、通用和现代；消息公布后，股价7日早盘一度跌5.5%。
 
-清洁公司J & S Management在2023年8月加入家政服务计划，至今已为约200户家庭提供服务。业者坦言，由于营运成本上涨，公司已调高价格约一成，目前每小时收费介于20元到25元。
+LG Energy Solution hit by cyberattack, halts all factory operations
 
-负责人沈维杰指出，人手不足仍是公司面对的最大挑战。
+LG Energy Solution came under a cyberattack on the 6th, shut down its network systems and suspended operations at all its domestic and overseas plants. The company activated a 24-hour emergency response mechanism and said production would resume after completing system security checks, but did not give a timeline. LG Energy Solution's customers include Tesla, General Motors and Hyundai; after the news was announced, its share price fell as much as 5.5 per cent in early trade on the 7th.
 
-“尤其是佳节期间好像过年，农历新年需求增加的时候，有出现过情况就是人手不足，我们需要推掉一些预约。”
+韩国电池制造商LG新能源解决方案公司（LG Energy Solution）遭到网络攻击，并暂停国内外所有工厂的运作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FJ2GiOAX--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3A8world-horizontal_REVWH_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fwhatsapp_image_2026-12-06_at_18.11.50_0.jpeg%3Fitok%3DwBhfgKhg&q=75)
+LG新能源在提交给当地监管机构的文件中指出，公司在昨天（6日）凌晨侦测到外部网络攻击后，关闭网络系统，以防止损失进一步扩大。公司将在完成系统安全检查后，恢复工厂的运作。
 
-八达乐在2020年2月已参与家政服务计划，当时计划还处于试行阶段。（图：洪宝玲）
+公司在另一份声明中说，已设立全天24小时运作的紧急应对机制，并集中资源，争取尽快恢复正常运营，但未公布恢复生产的具体时间表。
 
-另一家业者八达乐（BUTLER）在2020年2月已参与家政服务计划，当时计划还处于试行阶段。公司目前每月服务约300户家庭，其中95%要求住家打扫服务，其余的则要求她们采购日用品、照顾年长者和宠物。服务每小时收费介于20元到30元。
+LG新能源的客户包括特斯拉、通用汽车和现代汽车等。公司表示，将竭尽所能，把事件对客户及商业伙伴造成的影响降到最低。
 
-总裁潘大仟说：“大多数新加坡家庭每周用的都是差不多两个小时到四个小时之间。甚至有些就是一个星期上门两次，也是两个小时到四个小时之间。”
+消息传出后，LG新能源的股价在今天（7日）早盘交易中一度下跌5.5%。
 
-针对收费，人力部受询时表示，参与计划的公司根据市场需求和所提供的服务类型自行制定费用，不同公司和服务项目的收费可能因此不一样。
+捷星航空退出新加坡市场 廉航选择减少机票或涨价？
 
-为支持参与计划的公司达到钟点家政服务的需求，人力部在服务业现有的外籍客工比率顶限（Dependency Ratio Ceiling）之外，提供额外的工作准证配额，同时给予业者更大的灵活性，允许他们能从获批准的来源国以外，招聘外籍员工。
-
-人力部指出，家政服务计划已扩大服务范围，提供家庭更多选择和灵活性，以满足不同的需求。当局将继续关注家政服务的需求，并评估是否有必要进一步调整计划，以更好地支持参与计划的公司和不断变化的住户需求。
-
-> 原文出處：[钟点家政服务需求持续增加 参与计划公司五年增近三倍](https://www.8world.com/singapore/household-services-scheme-update-3361951)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[LG新能源遭网络攻击 所有工厂暂停运作](https://www.8world.com/world/lg-energy-solution-3362436)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 涉嫌酒驾导致翻车受困 轻伤男司机被捕
+## 两女在韩购物说华语 涉偷窃用英语否认日语道歉
 
-*2026-12-06*
+*2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--8c6Kiezu--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2F2018_handcuff_reuters_5.jpg%3Fitok%3DQ5OwNXTw&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9PqOhOQ9--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_20261207100859_251_2.jpg%3Fitok%3DDcPBwbz2&q=75)
 
-一名男子涉嫌酒后驾车，星期五（4日）凌晨在广东民路（Cantonment Road）一带发生交通事故。
+两女子在韩国首尔商店涉嫌偷窃。（视频截图：韩国电视台JTBC）
 
-民防部队答复《8视界新闻网》询问时表示，赶到现场后，发现一人受困于汽车驾驶座，于是动用救援设备将人救出。
+两名疑似中国籍女子在韩国首尔一家商店涉嫌偷窃，被店主拦下后先用英语否认，遭揭发后却突然改用日语道歉，随后逃离现场。
 
-警方受询时则指出，事故涉及一辆汽车，相信是因为自行打滑导致。32岁的男性司机受轻伤但拒绝送医，已因涉嫌酒驾被警方逮捕。警方调查仍在进行中。
+韩国电视台JTBC时事节目于11月30日曝光这起发生在10月18日的偷窃案。事发当天下午约2点，两名女子头戴棒球帽、身穿连帽衣，在首尔龙山区梨泰院一家手工艺品店内闲逛，期间以华语交谈。
 
-Driver arrested on suspicion of drink driving after car overturns and traps him
+店员透露，其中一名女子趁机走到闭路电视拍不到的地方，将商品陆续塞进同伴的包内。
 
-A man who was allegedly drink driving was involved in a traffic accident along Cantonment Road in the early hours of Friday (Jul 4).
+两人离开后，店员整理货架时发现部分商品不翼而飞，查看闭路电视画面后，立即追出店外将两人拦下。
 
-Responding to queries from 8World News, the SCDF said it found a person trapped in the driver's seat on arrival and used rescue equipment to free him.
+面对店主质问，两人先用英语回答“不知道”（I don't know）。店主检查她们的包时，发现里面装有围巾、钥匙扣等失窃商品，总值约30万韩元（约270新元）。
 
-The police said the accident involved a car and was believed to have been caused by the vehicle self-skidding. The 32-year-old male driver suffered minor injuries but refused to be taken to hospital. He was arrested on suspicion of drink driving. Police investigations are ongoing.
+店主要求两人归还未付款的商品时，她们突然用日语说了一句“对不起”（Sumimasen），随后面带笑容准备离开。
 
-一名男子涉嫌酒后驾车，在广东民路（Cantonment Road）一带发生交通事故。男子还一度受困车内，最终被民防部队人员救出。警方已经逮捕涉事司机，并对事件展开调查。民防部队答复《8视界新闻网》询问时表示，星期五（4日）凌晨2点左右接到通报，指广东民路发生交通事故。民防部队人员赶到现场后，发现一人受困于汽车驾驶座，于是动用救援设备将人救出。经评估后，获救人员受轻伤，但拒绝被送往医院。警方受询时也证实接到通报，并指出事故发生在广东民路往岌巴路（Keppel Road）方向的路段。警方表示，这起事故涉及一辆汽车，相信是因为自行打滑导致。一名32岁的男性司机受轻伤，但拒绝送医，已因涉嫌酒驾被警方逮捕。警方调查仍在进行中。
+店主记得两人在店内以华语交谈，于是询问她们是否是日本人，两人随即逃走。
 
-> 原文出處：[涉嫌酒驾导致翻车受困 轻伤男司机被捕](https://www.8world.com/singapore/male-driver-arrested-drink-driving-cantonment-road-3361921)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+店主虽然取回部分失窃商品，却无法确认另一名女子的包内是否还有其他商品。她原本担心遭到报复而犹豫是否报警，最终为了避免其他商家受害，决定报案。
+
+警方正根据闭路电视画面及其他证据，调查两人的身份、国籍及下落。
+
+报道指出，两人若被证实合伙偷窃，可能面对韩国刑法下的特殊盗窃罪，一旦罪成，可被判监一年至十年。若被判处监禁，也可能遭驱逐出境，并被禁止入境五年。
+
+事件曝光后，引发韩国和日本网民热议，有网民质疑两人试图通过使用日语掩饰身份。
+
+> 原文出處：[两女在韩购物说华语 涉偷窃用英语否认日语道歉](https://www.8world.com/world/chinese-while-shopping-english-when-caught-sumimasen-when-running-away-3362421)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 涉违反外国代理人登记法 美国调查黄乐
+## 涉违反外国代理人相关法律 黄乐据报遭美国刑事调查
 
 *2026-12-07*
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VKDPi4Gb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3DoyPgxYfP&q=75)
 
-英伟达首席执行官黄仁勋在台湾台北国际电脑展（COMPUTEX）发表主题演讲后，与一名支持者打招呼，黄乐（Alice Huang）则在一旁观看。照片摄于2024年6月2日。（图：路透社）
+黄仁勋和黄乐在台湾台北国际电脑展。（图：路透社）
 
-美国司法部调查英伟达CEO黄仁勋的婚外情对象黄乐，是否违法从事外国代理人活动。
+美国司法部据报正对曾与英伟达（Nvidia）首席执行官黄仁勋有婚外情的超速国际（Megaspeed）前高管黄乐展开刑事调查，以查明她是否涉嫌未经申报充当外国政府代理人。
 
-调查聚焦黄乐是否可能为中国从事间谍活动，并违反《外国代理人登记法》。
+美国哥伦比亚广播公司（CBS News）引述知情人士报道，美国联邦调查局正调查中国籍的黄乐是否违反《外国代理人登记法》或其他相关联邦法律。
 
-司法部也查包括超速国际在内的公司，是否违反出口管制向中国转运英伟达高端晶片；美方称目前无证据显示英伟达或黄仁勋涉刑事罪行。
+美国法律规定，代表外国利益在美国开展活动的人士一般须向美国政府登记，未经通报便在美国充当外国政府代理人，也可能触犯法律。
 
-美国司法部正在调查晶片巨头英伟达首席执行官黄仁勋的婚外情对象黄乐是否违法从事外国代理人活动。
+消息人士指出，这项调查独立于早前针对人工智能技术涉嫌违反美国出口管制规定、被转移至中国的联邦调查。
 
-美国《哥伦比亚广播公司》（CBS）引述知情人士的话说，鉴于黄乐可能为中国从事间谍活动，美国司法部正在调查黄乐是否违反《外国代理人登记法》。这项法令要求代表外国政府行事的人员都必须向美国政府登记。
+目前，调查的具体性质和范围尚不明确。美国司法部未回应CBS的置评请求，CBS也无法联系上黄乐。
 
-另外，美国司法部也在调查包括云计算公司超速国际（Megaspeed）在内的公司，是否违反美国出口管制规定，向中国转运英伟达的高端晶片。
+中国政府此前已否认黄乐充当外国代理人的指控，中国外交部发言人郭嘉昆上个月形容 有关说法毫无根据 。
 
-目前没有证据显示，英伟达或黄仁勋犯下刑事罪行
+黄仁勋上星期在美国参议院银行委员会听证会上， 证实自己与黄乐曾有婚外情 ，但强调当时并不认为黄乐是间谍，也否认曾向她透露公司敏感资料。
 
-另外，美国中央情报局局长拉特克利夫大致证实，。
+美国司法部长托德·布兰奇（Todd Blanche）昨天（6日）上节目受访时表示， 目前没有证据起诉 黄仁勋或英伟达其他人员。
 
-![涉违反外国代理人登记法 美国调查黄乐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--m08FGi1V--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
+美国中央情报局局长拉特克利夫（John Ratcliffe）星期六（5日）出席里根国防论坛时透露，中情局发现涉及黄乐的国家安全疑虑后，已将 案件交由美国国内执法机构处理 。
 
-美国中央情报局局长大致证实 黄乐与中国情报机构有关联
+![美司法部长：无证据指英伟达或黄仁勋涉刑事罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1J_gt2_t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-03t173906z_1813827766_rc2h0pa2koty_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3Deu3tNOmJ&q=75)
 
 ![美国中央情报局局长大致证实 黄乐与中国情报机构有关联](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5O6xnyIU--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2Fscreenshot_2026-11-12_100555.png%3Fitok%3DmJBEDD7x&q=75)
 
-黄仁勋指甲发黑脱皮引关注 医生：或同感染有关
-
 ![黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FJQIFppB--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-03T171626Z_1145189916_RC2F0PAONC2X_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG%3Fitok%3DOyWiufyS&q=75)
 
-> 原文出處：[涉违反外国代理人登记法 美国调查黄乐](https://www.8world.com/world/jensen-huang-nvidia-3362411)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://www.8world.com/world/jensen-huang-nvidia-3362411)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -481,6 +557,8 @@ US President Donald Trump again pressed the Federal Reserve to cut interest rate
 他指出，时间是关键，呼吁联储局迅速行动。
 
 联储局定明、后天（8日至9日）举行今年最后一次的议息会议。市场普遍预期当局会加息25个基点。
+
+捷星航空退出新加坡市场 廉航选择减少机票或涨价？
 
 > 原文出處：[特朗普再施压联储局要求减息](https://www.8world.com/world/donald-trump-3362381)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -562,6 +640,8 @@ Volodymyr Zelenskyy confirmed that he had not been invited to the US G20 summit 
 
 克里姆林宫上星期五（4日）宣布，俄罗斯外交部长拉夫罗夫将率团，出席定下个星期一和星期二（14日至15日）在迈阿密举行的二十国集团峰会。
 
+捷星航空退出新加坡市场 廉航选择减少机票或涨价？
+
 > 原文出處：[泽连斯基：G20峰会没受邀 特朗普邀普京但他不去](https://www.8world.com/world/g20-3362356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -590,6 +670,10 @@ US Justice Minister Blanche said there is currently no evidence that Nvidia or i
 
 特朗普在英伟达董事会上个月23日，恢复黄仁勋职务后表示，司法部进行了相当全面的调查，认为黄仁勋已洗脱嫌疑。
 
+美司法部长：无证据指英伟达或黄仁勋涉刑事罪
+
+![美司法部长：无证据指英伟达或黄仁勋涉刑事罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1J_gt2_t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-03t173906z_1813827766_rc2h0pa2koty_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3Deu3tNOmJ&q=75)
+
 美国中央情报局局长大致证实 黄乐与中国情报机构有关联
 
 ![美国中央情报局局长大致证实 黄乐与中国情报机构有关联](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5O6xnyIU--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2Fscreenshot_2026-11-12_100555.png%3Fitok%3DmJBEDD7x&q=75)
@@ -598,9 +682,7 @@ US Justice Minister Blanche said there is currently no evidence that Nvidia or i
 
 ![黄仁勋指甲发黑脱皮引关注 医生：或同感染有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FJQIFppB--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F2026-12-03T171626Z_1145189916_RC2F0PAONC2X_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG%3Fitok%3DOyWiufyS&q=75)
 
-黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情
-
-![黄仁勋闭门证词曝光 坦承主动与黄乐发展婚外情](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--o3cIPJK4--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2Fjensen.jpg%3Fitok%3Dc_XoB2TQ&q=75)
+捷星航空退出新加坡市场 廉航选择减少机票或涨价？
 
 > 原文出處：[美司法部长：无证据指英伟达或黄仁勋涉刑事罪](https://www.8world.com/world/jensen-huang-3362326)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -644,6 +726,8 @@ The US military said an initial assessment found that the F-16 fighter jet that 
 
 ![美军F-16战机坠霍峡 疑美军误击己方](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ldhE4aPQ--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_141247.png%3Fitok%3DtMV6uTQS&q=75)
 
+捷星航空退出新加坡市场 廉航选择减少机票或涨价？
+
 > 原文出處：[美军：霍峡坠毁F-16遭同袍锁定为攻击目标](https://www.8world.com/world/attack-on-iran-3362311)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -682,6 +766,8 @@ The Al Faisaliah Tower, a Riyadh landmark, was hit by a drone attack by Yemen's 
 
 高度超过250米的费萨利亚塔是沙特第一座摩天大楼。除了办公楼，这个综合项目也设有豪华购物商场、住宅单位等。
 
+捷星航空退出新加坡市场 廉航选择减少机票或涨价？
+
 > 原文出處：[利雅得摩天大楼遭胡塞无人机袭击](https://www.8world.com/world/al-faisaliah-tower-3362306)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -711,6 +797,8 @@ US Senate Democratic leader Chuck Schumer announced that he will not seek re-ele
 舒默上星期在参议院民主党人的投票中，以38对12票击败对手，成功连任参议院民主党领袖职位。随着民主党在明年初成为参议院多数党，他到时将正式出任多数党领袖。
 
 76岁的舒默1981年进入众议院，1998年进入参议院，2017年接任参议院民主党领袖，并在2021年成为美国首位犹太裔参议院多数党领袖。
+
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[美参议院民主党领袖舒默：2028年不连任](https://www.8world.com/world/chuck-schumer-3362301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -750,56 +838,6 @@ US Senate Democratic leader Chuck Schumer announced that he will not seek re-ele
 
 
 ---
-## 日本防长妻子驾车撞伤六岁儿及保安 警方展开调查
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1vbZFkQN--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_214957.png%3Fitok%3D1dWdYN0e&q=75)
-
-2019年8月，时任环境部长小泉进次郎（左）与泷川克里斯汀（右）在首相官邸向时任首相安倍晋三报告婚讯后接受采访。（图：共同社）
-
-日本防卫部长小泉进次郎的妻子、知名主播泷川克里斯汀，涉嫌在东京一家超市的停车场驾车撞伤六岁儿子及一名保安人员，其中保安人员伤势严重。 据共同社报道，这起事故于今天（6日）下午2点左右，发生在东京都港区南麻布一家超市的停车场。 办案人员透露，49岁的泷川克里斯汀（Christel Takigawa）当时正准备将车驶入停车位，却撞上走在车前方的儿子和一名保安人员。 两人随后被送院治疗。其中，六岁儿子受了擦伤，50多岁的保安人员则骨盆骨折，伤势严重。 事发时，小泉进次郎也在附近，但没有受伤。 东京警视厅正以涉嫌过失致人受伤为由，向泷川克里斯汀问话，并调查事故详情。 泷川克里斯汀的父亲是法国人，她曾担任新闻主播，在日本颇有知名度。 她也曾于2013年以多种语言发表演说，协助东京成功申办于2021年举行的夏季奥运会及残奥会。
-
-> 原文出處：[日本防长妻子驾车撞伤六岁儿及保安 警方展开调查](https://www.8world.com/world/japan-defense-chiefs-wife-injures-2-in-parking-lot-accident-3362151)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 美国男子疑吸毒过量毙命家中 自闭症儿伴尸八天后身亡
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Bc1MJ9v6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F0612us.jpeg%3Fitok%3DoCg5741Y&q=75)
-
-警方发现布莱恩及其四岁儿子在屋内死亡。（图：NDTV）
-
-美国亚利桑那州（Arizona）发生一起家庭悲剧，一名51岁男子疑因吸毒过量在家中身亡，患有自闭症且无法说话的四岁儿子失去照料，独自在屋内与父亲的遗体相伴约八天，最终疑因饥饿及营养不良死亡。
-
-综合英国《独立报》、美国AZFamily及Fox 8 Live报道，警方上星期天（29日）接获死者友人的通报，指格伦代尔市（Glendale）一座住宅内父子俩双双身亡。
-
-警方初步调查显示，51岁的布莱恩·利兹已死亡超过一个星期，他四岁的儿子亚瑟（Asher）在父亲死后无人照料，最终也不幸身亡。
-
-警方指出，男童患有自闭症，无法通过言语沟通，需要成年人全天候照料，无法独立生活。
-
-调查人员相信，男童在父亲死后，独自在屋内与父亲逐渐腐烂的遗体相伴约八天，最终疑因饥饿及营养不良死亡。
-
-格伦代尔警局警佐贾斯汀·拉姆齐（Justin Ramsay）说，男童相信是在11月29日早上死亡，警方发现他的遗体时，他才去世不久，而父亲的遗体已开始腐烂。
-
-他指出，初步验尸结果显示，男童身上没有明显外伤，相信是死于营养不良，而非摄入毒品。
-
-警方透露，父子俩最后一次被人见到是在11月22日，当天两人曾与男童的母亲见面。
-
-警方透露，男童的母亲早前自愿将孩子的监护权交给父亲，此后男童一直由父亲全职照料。
-
-据悉，布莱恩过去曾因严重酒驾、贩卖赃物、入室盗窃及企图触犯毒品相关法令等罪名入狱，并于2019年获释。
-
-根据现场发现的毒品及其涉毒犯罪记录，调查人员怀疑布莱恩可能死于吸毒过量。
-
-警方目前不怀疑案件涉及他杀，但仍在调查屋内发现的非法毒品及吸毒用具是否与父子俩的死亡有关。
-
-> 原文出處：[美国男子疑吸毒过量毙命家中 自闭症儿伴尸八天后身亡](https://www.8world.com/world/arizona-boy-starves-father-dies-at-home-3362136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 英超：纽卡斯尔败给桑德兰
 
 *2026-12-07*
@@ -811,6 +849,8 @@ US Senate Democratic leader Chuck Schumer announced that he will not seek re-ele
 桑德兰队球员阿霍卡（Jules Ahoka）与纽卡斯尔队球员巴恩斯（Harvey Barnes）争球。照片摄于12月6日。（图：路透社）
 
 English Premier League
+
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -825,6 +865,8 @@ English Premier League
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--glQFU-tZ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151251z_1468521518_up1emc6169dc8_rtrmadp_3_soccer-italy-laz-ata.jpg%3Fitok%3DnkMmpsJL&q=75)
 
 拉齐奥队门将曼达斯（Christos Mandas）在比赛中对亚特兰大队球员克尔斯托维奇（Nikola Krstovic）犯规，导致球队被判罚点球。照片摄于12月6日。（图：路透社）
+
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[意甲：拉齐奥憾平亚特兰大](https://www.8world.com/sports/serie-a-3362346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -858,6 +900,8 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 
 这是维斯塔潘第六次在阿布扎比赛道称王，创下纪录，也是他职业生涯的第76场胜利。
 
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
+
 > 原文出處：[F1阿布扎比大奖赛：维斯塔潘夺冠](https://www.8world.com/sports/f1-abu-dhabi-3362336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -871,6 +915,8 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--2Kl_IQLw--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fap26340656377580.jpg%3Fitok%3DfZjV7uCZ&q=75)
 
 多特蒙德队门将科贝尔（Gregor Kobel）在对垒沙尔克队的比赛中扑球。照片摄于12月6日。（图：美联社）
+
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[德甲：沙尔克不敌多特蒙德](https://www.8world.com/sports/bundesliga-3362331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -912,6 +958,8 @@ In the open category, Ethiopia's Dechasa Alemu and Belarus' Volha Mazuronak won 
 
 Singapore International Marathon
 
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
+
 > 原文出處：[新加坡国际马拉松落幕 苏睿勇和施文丽分获男女组冠军](https://www.8world.com/sports/singapore-international-marathon-soh-rui-yong-rachel-see-national-champions-3361931)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -940,6 +988,8 @@ Singapore rower Fu Xuehua won the women's lightweight 500m title at the World Ro
 
 View this post on Instagram
 
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
+
 > 原文出處：[傅雪鏵成为新加坡首位赛艇世界冠军](https://www.8world.com/sports/joan-poh-3361566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -966,6 +1016,8 @@ View this post on Instagram
 
 English Premier League
 
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
+
 > 原文出處：[英超：曼联3比1击败考文垂](https://www.8world.com/sports/english-premier-league-3361541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -985,6 +1037,8 @@ Singapore runners swept the men's and women's half marathon titles at the Singap
 在男子组赛事中，我国半程马拉松全国纪录保持者吴文熙以1小时16分07秒的成绩，力压其他选手夺冠。
 
 而在女子组赛事中，我国长跑女将刘穗宣以1小时24分42秒的成绩夺冠，领先紧随其后的对手超过一分钟。
+
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军](https://www.8world.com/sports/international-marathon-3361451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1007,6 +1061,8 @@ Premier League: Tottenham drew 1-1 with Fulham.
 Italian Cup round of 16: Juventus beat Sassuolo 2-1 to advance to the quarter-finals.
 
 尤文图斯在16强赛中，以2比1击退萨索洛，成功打进复赛。
+
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[足坛消息：托特纳姆在英超 以1比1踢和富勒姆](https://www.8world.com/sports/epl-itacup-3359941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1035,6 +1091,8 @@ F组的我国狮城水手队在惹兰勿刹体育场举行的最后一场小组�
 另外，G组的我国淡滨尼流浪队客场以1比2不敌日本的町田泽维亚队，六战全败，在小组垫底，被淘汰出局。
 
 Lion City Sailors Football Club
+
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[亚洲冠军杯二级足球联赛 狮城水手队晋级16强](https://www.8world.com/sports/afc-champions-3359876)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1068,6 +1126,8 @@ China and Japan both booked their places in the semi-finals early after winning 
 
 本届混合团体世界杯采取15局8胜制，每场团体赛由混合双打、男子单打、女子单打、男子双打或混合双打、女子双打或混合双打等盘数组成。每盘原则上打满3局，先累计赢得8局的队伍获胜。
 
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
+
 > 原文出處：[国际乒联混合团体世界杯：中国和日本队提前晋级半决赛](https://www.8world.com/sports/ttf-mixed-team-world-cup-3359686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1085,6 +1145,8 @@ La Liga: Real Sociedad thrashed 4-0 by Real Madrid
 In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atletico Madrid 2-1.
 
 西班牙甲组足球联赛消息：皇家社会以0比4，惨败给皇家马德里队。巴塞罗那以2比1，战胜马德里竞技队。
+
+明年元旦启用ERP 2.0 99%符合条件本地车辆已安装智能行车器
 
 > 原文出處：[西甲：皇家社会0比4惨败给皇马](https://www.8world.com/sports/la-liga-real-sociedad-real-madrid-3357991)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1458,6 +1520,136 @@ Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。
 
 
 ---
+## 陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Ys5EuGdZ--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--QOiHpVXW--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_chen-yiyi-wu-jiahui_01.jpg%3Fitok%3DTbgXpLpO&q=75)
+
+暌违21年再推出个人专辑，出道30年的陈依依携全新EP《写你》重返乐坛。这次回归不仅是她音乐生涯的新起点，更离不开丈夫伍家辉的支持与鼓励。夫妻俩首次以歌手与制作人的身份携手打造作品，让彼此找到新的音乐火花。
+
+陈依依上一张个人专辑于2005年发行，之后因家庭及人生不同阶段，逐渐淡出乐坛。如今重新投入音乐，她感慨地说：“我觉得很庆幸，音乐没有放弃我，兜兜转转还是把我拉了回来。”
+
+父亲是马来西亚资深音乐人陈欣（又名从陈新），陈依依曾因自己离开音乐而感到遗憾，甚至觉得辜负了父亲希望她继续从事音乐的期望。直到遇见伍家辉，看见他与团队对创作的热忱，才重新找回做音乐的快乐。
+
+新EP《写你》筹备超过两年，收录5首歌曲，其中粤语同名主打歌最能代表陈依依现阶段的心境。她表示，歌曲并非写给某个特定的人，而是记录许多人共同经历的平凡故事，“它其实不是什么大起大落的故事，就是你也是我”。
+
+伍家辉这次除了参与词曲创作，也担任EP制作人。谈及夫妻合作是否容易产生摩擦，两人毫不犹豫承认：“肯定会！”
+
+陈依依形容，两人的音乐喜好截然不同。伍家辉对喜欢的曲风相当执着，她则热爱爵士、歌剧及音乐剧等不同类型，喜欢将各种元素融合，因此经常出现意见分歧。不过随着相处时间增长，两人逐渐学会接纳彼此。
+
+陈依依表示这次录歌时她选择完全信任丈夫，将主导权交给制作人，反而让伍家辉笑言压力更大：“虽然这是她的个人EP，但里面也结合了很多我眼中的她，以及我想呈现的音乐方式。”
+
+除了音乐，两人的生活习惯也大不相同。陈依依喜欢探索新餐馆，伍家辉却偏爱熟悉的食物，甚至曾陪妻子到咖啡座却什么也不点。伍家辉笑称，两人花了整整7年才找到婚姻中的“生存法则”。如今他愿意陪妻子尝试不同食物，彼此迁就成为维系感情的重要方式。
+
+随着陈依依顺利推出EP，接下来夫妻俩的音乐重心将转向伍家辉。伍家辉透露，计划于2027年开始专注个人音乐作品，同时不排除邀请太太参与词曲创作。他也表示，两人的合唱作品将持续推出，希望每年都能有新歌与歌迷见面。
+
+陈依依则笑言，重新投入创作后已经开始“上瘾”，格外珍惜如今能够专心写歌的时光。《写你》不仅是陈依依的回归之作，也是夫妻携手开启音乐新篇章的起点。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”](https://www.8world.com/music/chen-yiyi-returns-with-new-ep-release-after-21-years-3362446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 百万粉丝网红病逝，最后帖文惹鼻酸
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--N-jEQTzQ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_xiaoshuiguai_01.jpeg%3Fitok%3D3TEg5Izb&q=75)
+
+（综合讯）以四川话替动物视频配音走红的中国网红“小水怪”惊传病逝。家属昨天（6日）透过社媒平台发布讣告，证实她因病情恶化，已于11月29日晚间离世。“小水怪”在抖音拥有181.6万名粉丝，生前曾多次分享住院近况，最后一则病床上的帖文，如今也成为粉丝追忆她的纪念。
+
+综合中国媒体报道，“小水怪”凭藉甜美外型及独特的搞笑配音风格在网络上打开知名度，更被不少网友称为配音圈的甜妹。她擅长运用四川方言，为各种动物视频设计幽默台词，透过声音及情境搭配，赋予动物不同的角色个性。她的配音作品包括《长颈鹿角掉了》、《北极熊抱错孩子》等，都曾在网上获得超过百万次点赞。除了搞笑内容受到欢迎，她亲切可爱的形象也深受粉丝喜爱，逐渐累积大批追踪者。
+
+回顾“小水怪”生前的社媒动态，她今年10月4日曾公开住院视频，当时向关心她的粉丝表示自己“只是小病”，希望大家不要过度担心。到了11月11日，她再度分享住院画面，躺在病床上的她仍向镜头比出“OK”手势，并写下：“还有多久才可以出院啊，健康真的很重要！”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wVf-TH2S--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_xiaoshuiguai_03.jpeg%3Fitok%3DafLuCwNi&q=75)
+
+然而，这则期盼早日出院的帖文发布仅18天，“小水怪”便因病离世。
+
+家属在讣告中写道：“那个可爱、爱笑的‘小水怪’，已于2026年11月29日晚，化作天上的星星，去了永远没有病魔的地方。”家属透露，在她患病期间，亲友与医疗团队均已竭尽全力，仍未能阻止晚期病情持续恶化。
+
+家属并未在讣告中对外公布“小水怪”的确切年龄及所患疾病，但提到她生前拥有幸福甜蜜的人生，不仅是父母贴心的女儿，也是朋友眼中可爱的伙伴，更是一名美丽善良的妻子。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zt9sXRzF--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_xiaoshuiguai_02.jpeg%3Fitok%3DZekofjHk&q=75)
+
+家属也向长期支持“小水怪”的粉丝表达感谢，希望大家能够记住她生前爱笑、充满活力的模样，而她曾经透过配音作品带给众人的欢笑，也将留存在粉丝的回忆中。
+
+死讯公开后，许多网友纷纷前往“小水怪”的社媒账号留言悼念，有人对突如其来的消息表示难以接受，也有不少粉丝以“晚安，小水怪”向她告别。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[百万粉丝网红病逝，最后帖文惹鼻酸](https://www.8world.com/e-news/china-influencer-xiaoshuiguai-3362451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 陈妍希儿子正脸首曝光！10岁“小星星”走秀亮相，网赞神复制妈妈
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--L2AAdO2j--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_michelle_chen_05.jpg%3Fitok%3Dc_oaHlhE&q=75)
+
+（综合讯） 陈妍希 和前夫陈晓育有一子“小星星”，过去他们对儿子的长相相当保护，分享生活照时多半会刻意遮住正脸。即将在本月迎来10岁生日的“小星星”，近日迎来人生首次走秀，陈妍希也难得公开儿子的完整长相。画面曝光后，“小星星”在伸展台上大方挥手的模样，以及神似妈妈的五官，成为网友讨论焦点。
+
+陈妍希和陈晓于2025年2月宣布离婚，结束8年婚姻。恢复单身后，陈妍希持续在中国发展演艺事业，“小星星”则主要跟着妈妈生活，偶尔也会出现在她分享的社媒动态中。
+
+陈妍希透过微博分享“陈星星首秀”，记录儿子首次担任模特儿的过程。“小星星”面对台下观众毫不怯场，一边走秀，一边向观众挥手打招呼，自信的表现获得不少网友称赞。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---Mcjxa2l--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_michelle_chen_04.jpg%3Fitok%3DSPUZgiTU&q=75)
+
+日前母子俩还一同亮相综艺节目《我家那闺女2026》，“小星星”在节目中展现贴心的一面，不仅会帮忙做家事，妈妈有需要时也会随传随到。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--8f6RYwbm--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_michelle_chen_04_0.jpeg%3Fitok%3DyiL5svTN&q=75)
+
+过去 陈妍希 分享儿子的照片时，经常利用贴图遮挡脸部，或透过拍摄角度避免正脸曝光。不少网友曾根据有限的画面，认为“小星星”的长相较为神似爸爸陈晓，不过这次完整五官公开后，反而有许多人认为他更像妈妈。
+
+网友纷纷留言表示，“简直跟小妍希一模一样，完全复制贴上”、“笑起来眼睛弯弯的好像妈妈”、“幸好完全像妈，男版妍希原来长这样”、“长的外观像妈妈，但整个微表情微动作很像爸爸，尤其是笑起来，眉眼间和爸爸一模一样喔”、“哇陈星宝首露脸，好帅喔”。
+
+![陈妍希身高快被9岁儿追过！帅气侧脸外泄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XS_YeQc4--%2Fc_crop%2Ch_1079%2Cw_1919%2Cx_1%2Cy_90%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F02%2F20261102_ent_michelle-chen_01.jpg%3Fitok%3Dao0B5MTx&q=75)
+
+![陈妍希离婚后谈儿子 “小星星”3岁就想当演员](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nGYtNQ2F--%2Fc_crop%2Ch_765%2Cw_1360%2Cx_0%2Cy_78%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F02%2F20260902_ent_e-news_michelle-chen-on-her-sson.jpeg%3Fitok%3Dxo8DIr0Q&q=75)
+
+![“这个不幸福了，可以下一个” 陈妍希敞开心扉谈离婚，坦承仍心动但不想再婚](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--x_Uv3X64--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F08%2F31%2F20260831_ent_michelle-chen-1.jpg%3Fitok%3DZ6OghyCU&q=75)
+
+![暂无再婚打算，陈妍希：婚姻不是人生必答题](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--tmCmkinD--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F08%2F24%2F20260824_ent_michellechen.jpg%3Fitok%3DYKypuw-6&q=75)
+
+![陈妍希被爆恋上小8岁百亿富二代 男方陪游泰国？本人回应了](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OhTYhd75--%2Fc_crop%2Ch_1125%2Cw_2000%2Cx_0%2Cy_548%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F08%2F15%2F20260815_ent_michelle-chen_01.jpg%3Fitok%3D1lzwakzJ&q=75)
+
+![离婚后首个农历新年！陈妍希母子机场分头走 送儿子找陈晓过年，自己孤单返台引热议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wfbTZmib--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F15%2F20260215_ent_michelle-chen-chen-xiao-1.jpg%3Fitok%3DxDuziIIW&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[陈妍希儿子正脸首曝光！10岁“小星星”走秀亮相，网赞神复制妈妈](https://www.8world.com/e-news/michelle-chens-son-3362426)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 耳根软，你就会吃定这4种亏！
 
 *2026-12-07*
@@ -1717,120 +1909,6 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[曼谷新酒店开箱！机器人跑腿、床会变形，YOTEL好住吗？](https://www.8world.com/travel/bangkok-yotel-3361721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 薛之谦演唱会突发左耳失聪，工作人员：提心吊胆的一晚
-
-*2026-12-07*
-
-戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
-
-张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
-
-红足半世纪，明星御用发型师David Gan宣布关闭发廊
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9AdcK0I6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_joker_xue_01.jpeg%3Fitok%3Dw0AgIN4j&q=75)
-
-Joker Xue suddenly loses hearing in left ear during concert, staff call it a nerve-racking night
-
-Joker Xue suddenly lost hearing in his left ear midway through his The King of Beasts tour concert in Ganzhou, Jiangxi, on Jul 4, and repeatedly checked whether his in-ear monitor was faulty. Although the incident left staff on edge, he still completed the entire show using his right ear and stage experience. His tour began in March and has completed 100 shows so far, and staff said he was suspected to be suffering from “fatigue-related hearing loss” after a prolonged period of intense work. Some fans at the venue voiced concern about his health, while Xue reassured them and joked about the discomfort in his ear to lighten the mood.
-
-薛之谦4日在江西赣州举行《万兽之王》巡回演唱会时，演出途中左耳突然听不见，一度反复确认是否为监听设备故障。
-
-尽管突发状况让工作人员紧张，薛之谦仍靠右耳和舞台经验完成整场演出。
-
-他的巡演自3月展开，至今已完成100场，工作人员透露，薛之谦疑似因长期高强度工作出现“疲劳性失聪”。
-
-有粉丝当场表达对他健康的担忧，薛之谦则安慰歌迷，并以玩笑带过耳朵不适，缓和现场气氛。
-
-（综合讯）中国歌手薛之谦《万兽之王》巡回演唱会自3月展开，至今已经完成100场演出，不过，他于4日在江西赣州登台时，演出途中左耳突然听不见，让他一度以为是监听设备出问题，不断将耳机取下确认，尽管突发状况让现场工作人员捏了一把冷汗，他仍靠着右耳及多年舞台经验，咬牙完成整场演出。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_pTrwDzu--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_joker_xue_02.jpeg%3Fitok%3DeAfOiI8A&q=75)
-
-薛之谦的巡演自3月开始，至今已完成100场演出，平均约2.6天就得登台一次，期间还要兼顾综艺节目录制，行程相当紧凑，工作人员事后透露，当晚可说是“提心吊胆的一晚”，并指出他疑似因长时间、高强度工作，出现“疲劳性失聪”的情况。
-
-另外，薛之谦在演唱会上与歌迷互动时，有粉丝红着眼眶向他喊话，表示如果见面的代价是牺牲健康，宁可不要这样的演出，对此，薛之谦则立刻安慰对方，“我都好啦！”还开玩笑称耳朵怪怪的只是因为“很久没有挖耳屎”，试图缓和现场气氛。
-
-![薛之谦预告50岁退休，粉丝崩溃不接受](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5PQf6rHG--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_jokerxue.jpg%3Fitok%3Djuxh9GS9&q=75)
-
-薛之谦脸肿冒巨痘登台 主动投大屏幕自嘲“好恶心”
-
-![薛之谦脸肿冒巨痘登台 主动投大屏幕自嘲“好恶心”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kovDUt1a--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F11%2F20261011_ent_joker-xue-1.jpg%3Fitok%3D9XbMT9Yt&q=75)
-
-演唱会设备故障被惹怒！薛之谦当众骂团队：现在给我修
-
-![演唱会设备故障被惹怒！薛之谦当众骂团队：现在给我修](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KEatu3su--%2Fc_crop%2Ch_888%2Cw_1579%2Cx_1%2Cy_80%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F02%2F20261002_ent_joker-xue.jpg%3Fitok%3DKD5I-fAH&q=75)
-
-14年烟火气散尽，薛之谦创办的连锁火锅店全数关闭
-
-![14年烟火气散尽，薛之谦创办的连锁火锅店全数关闭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YB43OejA--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F06%2F08%2F20260608_ent_jokerxue.jpg%3Fitok%3DpJZksPOL&q=75)
-
-多次漂染导致头皮受损，薛之谦满头斑秃、冒水泡！
-
-![多次漂染导致头皮受损，薛之谦满头斑秃、冒水泡！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--y73Vo5JG--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F04%2F09%2F20260409_ent_joker_xue_01.jpg%3Fitok%3DCnAR7yvi&q=75)
-
-新片上映：Violent Night 2
-
-Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
-
-最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[薛之谦演唱会突发左耳失聪，工作人员：提心吊胆的一晚](https://www.8world.com/e-news/joker-xue-3362341)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## Selina罕见带3岁儿子公开亮相！“小腰果”化身蜘蛛侠萌翻全场
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--feCI_lsc--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_selina-jen_01.jpg%3Fitok%3DOnaEnHqQ&q=75)
-
-（综合讯） 台湾女星Selina（任家萱）自升格人母后，便将生活重心放在家庭。今天（6日），她难得带着3岁儿子“小腰果”与家人一同现身第2届“星动杯明星匹克球”公益赛，为妹妹任容萱加油打气。小腰果穿着一身可爱的蜘蛛侠服装亮相，活泼模样格外吸睛，母子俩的温馨互动也成为现场焦点。
-
-日前刚庆祝45岁生日的Selina，今天气色红润、笑容满面，时而激动关注场上战况，时而陪伴儿子玩耍，脸上始终挂着幸福笑容。
-
-“小腰果”则化身可爱的“蜘蛛侠”，一会儿自顾自地玩耍，一会儿又黏在妈妈身上，陪着妈妈认真观看比赛。
-
-Selina也大方让媒体拍摄母子互动，举手投足间流露出对儿子的疼爱，画面十分温馨。
-
-妹妹任容萱受访时也开心透露，这次全家人都到场为她加油。她笑说，自己当初透过芳姐接触匹克球，没想到一打就爱上，如今更成为匹克球教练。
-
-有趣的是，姐姐Selina私下也爱上这项运动。谈及姐姐的近况，任容萱笑说：“她现在也很会打匹克球，把身体顾好最重要！”
-
-![Selina迎来45岁生日，用S.H.E 3人名字玩谐音梗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KVby7tcG--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_selina_hebe_ella.jpg%3Fitok%3DcCgDZ1FH&q=75)
-
-![带气质美女逛夜市、赴五星酒店过夜，Selina前夫张承中疑有新欢！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--qae9_ym6--%2Fc_crop%2Ch_357%2Cw_635%2Cx_1%2Cy_32%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F09%2F20260909_ent_richardchang_01.jpg%3Fitok%3Dq9n_UmuR&q=75)
-
-![Selina圆润近照遭酸“肥大妈”，粉丝集体护航反击！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--n90qPLBu--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F08%2F21%2F20260821_ent_selina-jen_01.jpg%3Fitok%3DKmkE7iBe&q=75)
-
-![Selina半年没更新，近况曝光！吃饭会友生活不无聊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rtPKthQY--%2Fc_crop%2Ch_749%2Cw_1332%2Cx_0%2Cy_111%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F08%2F19%2F20260819_ent_selina-jen_01.png%3Fitok%3DWIk3W5I-&q=75)
-
-![Selina宽松衫遮肚引二胎猜测 父亲75岁生日合照 宽松红衣+拿气球遮肚引热议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_wq63PIx--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F08%2F07%2F20260807_ent_selina-jen-1.jpg%3Fitok%3D44wTlhl8&q=75)
-
-![Selina“挺大肚”现身动力火车演唱会，经纪人回应“怀孕传闻”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6cZTs3fI--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F05%2F18%2F20260518_ent_selina_01.jpg%3Fitok%3D7wIP-4AP&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[Selina罕见带3岁儿子公开亮相！“小腰果”化身蜘蛛侠萌翻全场](https://www.8world.com/e-news/selina-jen-3361871)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2295,52 +2373,6 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[停工8年传来好消息，张宇正在规划个人巡演](https://www.8world.com/music/phil-chang-3361181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”
-
-*2026-12-01*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xO80Vojx--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HEgT7ytR--%2Fc_crop%2Ch_288%2Cw_512%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DyF5Yokmm&q=75)
-
-新加坡知名电台DJ Jean Danker正式迈出音乐创作新一步，其个人首支原创圣诞单曲“What Is A Merry Christmas?”于今天（12月1日）在各大音乐流媒体平台 正式上线 。歌曲MV则将在明天上线。
-
-这首充满节庆温度的原创作品，集结了本地实力幕后班底共同打造——由本地音乐人曲班长谱曲、本地导演兼制作人Shawn Tan填词并执导MV、知名唱作人林思彤担任编曲与制作。
-
-在音乐编排上，歌曲融合了吉他、铜管乐器与温暖的管弦乐编制，在层层推进的饱满合唱/和声中。Jean Danker极具情感张力的主唱，从主歌部分细腻内敛的独白，逐步推向副歌澎湃且具凝聚力的大合唱。歌词开篇便直击核心，抛出“什么是快乐圣诞？”的发问——作品跳脱商业送礼与节庆物质消费的框架，引导听众在欢庆之余，看见佳节中被忽略的人群，重新诠释圣诞节作为分享、同理心与温暖陪伴的真正意义。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FROrY2hl--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_02.jpeg%3Fitok%3DchIz7F3O&q=75)
-
-作为新加坡最具代表性的广播人之一，Jean Danker过去20多年来一直通过音乐、娱乐与故事与听众建立深厚连结。一生热爱音乐的她，长期在电台发掘并向听众推荐动人好歌，如今以歌手身份站上麦克风前，将自己对音乐、故事叙述与节庆温度的热爱化为首支个人单曲，希望能把一贯的真诚与快乐传递给更多听众。
-
-被问及此后是否会考虑正式进军歌坛、未来是否还会献上更多音乐作品，抑或这只是一次限定尝试时，Jean Danker告诉vibes：“我肯定还是会继续守住电台主持人和活动司仪的本业，哈哈！但如果未来有更多音乐方面的机会找上门，我也绝对不会说不！”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Fp-OFpzR--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_03.jpeg%3Fitok%3DlTkvgoMN&q=75)
-
-曲班长和Jean Danker。（图：曲班长提供）
-
-为新歌谱曲的曲班长，近年来持续为多位本地歌手打造原创作品。今年8月，他为本地演员兼90年代男团Echo Boys前成员Benjamin Eio（姚景淋）作曲并制作另类国庆单曲 《有一种恋爱》 ；2025年，他也曾为YES 933微短剧《周柯雨抢爱攻略》创作、由DJ张颖双演唱的主题曲《十年前的约定》。
-
-说回这首“What Is A Merry Christmas?”，感觉带有几分乐坛天后Mariah Carey经典圣诞曲的欢快韵味。对此，曲班长表示：“我当初在写这首歌的旋律时，脑海里想的就是要写出一首带有Mariah Carey《All I Want For Christmas Is You》那种氛围的作品。毕竟那首歌已经问世30多年了，乐坛似乎一直没有再出现过拥有那种经典感染力的新圣诞歌。”
-
-![孙立人、曲班长再度携手创作！姚景淋首推华语单曲，Jean Danker担任MV女主角](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--N2WxOTtT--%2Fc_crop%2Ch_1152%2Cw_2048%2Cx_0%2Cy_363%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F08%2F20260708_ent_benjamineio.jpg%3Fitok%3DNjD8gEwc&q=75)
-
-![曲班长、钟添飞合作单曲《沉默响起》，YouTube点击率1个月内突破15万！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ljjdZQMz--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F11%2F20260211_ent_music_chee-yew-chungand-jeffrey-chung-new-single_01.jpeg%3Fitok%3DNqWQQbBD&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://www.8world.com/music/jean-danker-new-christmas-song-3356686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

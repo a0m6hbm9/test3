@@ -1,3 +1,27 @@
+## 韩国拟升级校园安保措施 严防暴力犯罪 | 韩联社
+
+*2026-12-07*
+
+韩联社首尔12月7日电 韩国警察厅7日表示，警方将携手教育部门开展校园安全防护网升级工作。
+
+根据工作安排，警察厅将在校园设置“一键报警器”；针对跟踪骚扰犯罪人员，积极申请对其采取禁止接近校园、佩戴电子监控设备措施；在学校周边、补习班聚集区等学生活动区域增加部署警力，加强巡逻防控；排查学校周边安全隐患，完善犯罪预防设施。
+
+11月30日，一男子闯入的行政办公室，用凶器袭击多名教职员，造成一名教职员身亡，一名校医受重伤。经查发现，犯罪嫌疑人系世宗市教育厅前职员，曾因涉嫌跟踪骚扰被解雇。该事件震动韩国社会，并引起警方、教育部门等各方的广泛关注。（完）
+
+![资料图片：12月7日，在首尔冠岳区的一所小学附近，韩国警方、教育部门负责人开展风险排查工作。 韩联社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F07%2FPYH2026120701360001300_P4.jpg&q=75)
+
+资料图片：12月7日，在首尔冠岳区的一所小学附近，韩国警方、教育部门负责人开展风险排查工作。 韩联社
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
+
+韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王
+
+> 原文出處：[韩国拟升级校园安保措施 严防暴力犯罪 | 韩联社](https://cn.yna.co.kr/view/ACK20261207000900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+
+
+---
 ## JYP朴轸永为弱势群体患儿捐款10亿韩元 | 韩联社
 
 *2026-12-07*
@@ -18,9 +42,9 @@
 
 朴轸永、TWICE和Stray Kids入选格莱美评委
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
-韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯
+韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王
 
 JYP朴轸永为弱势群体患儿捐款10亿韩元
 
@@ -42,9 +66,9 @@ JYP朴轸永为弱势群体患儿捐款10亿韩元
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
-韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯
+韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王
 
 韩国与东盟自贸协定第三轮升级谈判今在釜山启动
 
@@ -82,7 +106,7 @@ JYP朴轸永为弱势群体患儿捐款10亿韩元
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
 > 原文出處：[韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王 | 韩联社](https://cn.yna.co.kr/view/ACK20261207000600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -104,7 +128,7 @@ Tiffany Young个人巡演“Edge of Calm”首尔站宣传海报 韩联社/PACIF
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
 > 原文出處：[少女时代Tiffany Young取消首尔个人演唱会 | 韩联社](https://cn.yna.co.kr/view/ACK20261207000200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -118,9 +142,9 @@ KOSPI开盘报5341.38点，较前一交易日上升99.83点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
-韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯
+韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王
 
 > 原文出處：[股市开盘:KOSPI▲99.83 | 韩联社](https://cn.yna.co.kr/view/ACK20261207000500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -134,9 +158,9 @@ KOSDAQ开盘报723.38点，较前一交易日上升11.99点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
-韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯
+韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王
 
 > 原文出處：[股市开盘:KOSDAQ▲11.99 | 韩联社](https://cn.yna.co.kr/view/ACK20261207000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -162,7 +186,7 @@ KOSDAQ开盘报723.38点，较前一交易日上升11.99点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
 > 原文出處：[朝媒报道跆拳道入遗消息 称其起源于平壤跆跟 | 韩联社](https://cn.yna.co.kr/view/ACK20261207000300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -196,9 +220,9 @@ KOSDAQ开盘报723.38点，较前一交易日上升11.99点。
 
 2026年12月1日韩国主要报纸头条新闻
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
-韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯
+韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王
 
 2026年12月7日韩国主要报纸头条新闻
 
@@ -248,7 +272,7 @@ KOSDAQ开盘报723.38点，较前一交易日上升11.99点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月7日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261104004500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -276,7 +300,7 @@ KOSDAQ开盘报723.38点，较前一交易日上升11.99点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
 > 原文出處：[李在明夫妇正式入住青瓦台总统官邸 | 韩联社](https://cn.yna.co.kr/view/ACK20261206001400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -300,7 +324,9 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
+
+韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王
 
 韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯
 
@@ -328,7 +354,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
 > 原文出處：[韩执政党前党首郑清来批评党领导班子无能 | 韩联社](https://cn.yna.co.kr/view/ACK20261206001200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -356,9 +382,9 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
-韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯
+韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王
 
 CORTIS《REDRED》Spotify播放量破3亿次
 
@@ -392,9 +418,9 @@ CORTIS《REDRED》Spotify播放量破3亿次
 
 韩8月国际收支经常项目顺差461.1亿美元
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
-韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯
+韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王
 
 报告：韩国明年出口额有望增至1.4万亿美元
 
@@ -416,9 +442,9 @@ CORTIS《REDRED》Spotify播放量破3亿次
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
-韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯
+韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王
 
 > 原文出處：[韩中小企业高管组团访华学习借鉴先进技术 | 韩联社](https://cn.yna.co.kr/view/ACK20261206000300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -442,7 +468,7 @@ CORTIS《REDRED》Spotify播放量破3亿次
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
 > 原文出處：[首尔市长吴世勋率团赴深参观考察先进产业设施 | 韩联社](https://cn.yna.co.kr/view/ACK20261206000100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -474,7 +500,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
 > 原文出處：[朝媒总结金正恩访华：推动双边关系迈入战略新阶段 | 韩联社](https://cn.yna.co.kr/view/ACK20261206000200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -520,7 +546,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
 > 原文出處：[2025年12月6日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261116002300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -572,68 +598,6 @@ HOSHI于去年9月以陆军现役身份入伍，此后在陆军跆拳道示范�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
+![韩片《可能的爱》荣膺洛杉矶影评人协会奖双冠王](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207006800038_P1.jpg&q=75)
 
 > 原文出處：[一周韩娱：《可能的爱》获国际奖项 HOSHI因伤退伍 | 韩联社](https://cn.yna.co.kr/view/ACK20261204002300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
-
-
----
-## 2026年12月5日韩国历史上的今天 | 韩联社
-
-*2026-12-05*
-
-1833年 义兵将领崔益铉（1833—1906）出生。1906年 作曲家安益泰（1906—1965）出生。1907年 大韩帝国最后一位皇太子李垠被迫留学日本。1909年 大韩协会等...
-
-1833年 义兵将领崔益铉（1833—1906）出生。
-
-1906年 作曲家安益泰（1906—1965）出生。
-
-1907年 大韩帝国最后一位皇太子李垠被迫留学日本。
-
-1909年 大韩协会等团体在圆觉寺举行声明大会，强烈批评亲日团体“一进会”提出韩日合并论。
-
-1945年 美军政厅设立军事英语学校，培养韩国军队干部。
-
-1946年 朝鲜通讯社（现朝鲜中央通讯社）成立。
-
-1957年 国会表决通过关于禁止同姓同宗及8寸以内血亲结婚的法案。
-
-1975年 岭东线（铁岩至北坪路段）电气化铁路开通。
-
-1981年 韩国第一个电视公益广告播出。
-
-1995年 大检察厅逮捕涉嫌从大企业集团受贿2800亿韩元的前总统卢泰愚，并对其提起公诉。
-
-1997年 韩国第八大证券公司高丽证券倒闭。
-
-2000年 韩国歌剧《英雄李舜臣》在意大利首演。
-
-2002年 韩国民间组织在美国白宫前举行图片展并静坐示威，抗议韩国女初中生被美军战车轧死。
-
-2003年 检方对乐天集团和乐天建设公司进行搜查，查找有关乐天方面是否向政坛非法提供政治资金的证据。
-
-2007年 检方认定总统候选人李明博无操纵投资咨询公司BBK股价嫌疑。
-
-2007年 “开城游”项目正式启动，首批360名游客前往朝鲜开城旅游。
-
-2013年 韩国和澳大利亚宣布韩澳自由贸易协定（FTA）谈判达成一致。
-
-2013年 联合国教科文组织保护非物质文化遗产政府间委员会第八次会议在阿塞拜疆巴库通过决议，正式将韩国“腌制越冬辛奇（韩国泡菜，Kimchi）文化”列入教科文组织人类非物质文化遗产名录。
-
-2017年 韩国总统文在寅入围美国国际时事刊物《外交政策》评选的全球百大思想家。
-
-2018年 韩国自主研发的第一颗静止轨道卫星“千里眼2A”号在南美法属圭亚那太空中心成功发射升空。
-
-2018年 济州道有条件地批准韩国首家外资营利性医院——绿地国际医院开业。
-
-2019年 韩国总统文在寅在青瓦台会见到访的中国国务委员兼外交部长王毅。
-
-2022年 韩国总统尹锡悦在首尔龙山总统府同越南国家主席阮春福举行会谈，双方商定将双边关系提升至全面战略伙伴关系。
-
-2024年 由韩国共同民主党等六大在野党所属190名议员及1名无党派议员发起的总统尹锡悦弹劾案被提呈至国会全体会议。弹劾案指出，尹锡悦宣布戒严违反主权在民主义、三权分立原则等宪法和法律规定。
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩大邱市长秋庆镐因涉YTN电视台民营化案被传讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207000900038_P1.jpg&q=75)
-
-> 原文出處：[2026年12月5日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261104004400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有

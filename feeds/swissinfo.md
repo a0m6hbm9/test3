@@ -1,3 +1,59 @@
+## 美军打击加勒比海船只　击毙两名毒品恐怖分子
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497510.jpg%3Fver%3D8ffb2d4b&q=75)
+
+（法新社华盛顿6日电） 美国军方今天表示，已在加勒比海对一艘船只发动攻击，击毙两名美军所称的「毒品恐怖分子」。
+
+这起空袭是美军针对其所称涉及走私毒品船只发动的一系列打击行动之一，人权团体与法律专家表示，这类攻击可能构成法外处决。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+美军南方司令部（US Southern Command）表示，这艘「高速快艇」当时正「沿着已知的毒品走私路线航行」，「经证实的情报显示」，这艘船只与毒品走私有关。
+
+如同先前宣布的消息，美军南方司令部还附上一段黑白影片，显示这艘船只在疑似遭一枚投射物击中后爆炸。这艘船只在爆炸前似乎没有在移动。
+
+根据法新社统计，在美国总统川普第2任期内，针对加勒比海与东太平洋小型船只发动的打击行动，已造成至少245人丧生或推估死亡，他声称这些行动阻止毒品流入美国。
+
+近年来，随着许多拉丁美洲国家的选举结果向右翼倾斜，川普政府加强与南部邻国的往来，尤其是在缉毒行动方面。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[美军打击加勒比海船只　击毙两名毒品恐怖分子](https://www.swissinfo.ch/chi/%e7%be%8e%e5%86%9b%e6%89%93%e5%87%bb%e5%8a%a0%e5%8b%92%e6%af%94%e6%b5%b7%e8%88%b9%e5%8f%aa%e3%80%80%e5%87%bb%e6%af%99%e4%b8%a4%e5%90%8d%e6%af%92%e5%93%81%e6%81%90%e6%80%96%e5%88%86%e5%ad%90/92497523)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 甘比亚大选　现任总统巴罗赢得第3任期
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497464.jpg%3Fver%3Df52e94cb&q=75)
+
+（法新社甘比亚班竹6日电） 西非国家甘比亚选举委员会宣布，总统巴罗今天以39%的得票率赢得第3个任期，获得新的民意授权，在执政10年后继续掌权。
+
+独立选举委员会（Independent Electoral Commission）主席柯里（Joseph Colley）在这场7人角逐的选举结束后告诉记者：「本人在此宣布，巴罗（Adama Barrow）正式当选甘比亚共和国总统。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+失业、移民、贪腐及总统任期限制等都是影响选民投票意向的议题。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[甘比亚大选　现任总统巴罗赢得第3任期](https://www.swissinfo.ch/chi/%e7%94%98%e6%af%94%e4%ba%9a%e5%a4%a7%e9%80%89%e3%80%80%e7%8e%b0%e4%bb%bb%e6%80%bb%e7%bb%9f%e5%b7%b4%e7%bd%97%e8%b5%a2%e5%be%97%e7%ac%ac3%e4%bb%bb%e6%9c%9f/92497477)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 伊朗首度准许女性申请机车驾照　但上路仍得戴头巾
 
 *2026-12-06*
@@ -81,6 +137,8 @@
 （法新社梵蒂冈市6日电） 罗马天主教教宗良十四世（Pope Leo XIV）今天呼吁，应紧急向加萨流离失所的平民提供人道援助，当地民众正面临豪雨及洪水。他也再次呼吁在乌克兰实现和平。
 
 法新社报导，教宗在圣伯多禄广场（St. Peter’s Square）诵读完三钟经（Angelus Prayer）表示：「加萨走廊再度遭洪水侵袭，当地平民本已处于极度匮乏。我向许多流离失所者致上关怀，并呼吁各方提供适当且紧急的人道援助。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 教宗说，与此同时，近日在乌克兰，「许多人在从事日常活动时遭到攻击」，「无论基于什么理由，都不能合理化针对平民的暴力与攻击」。
 

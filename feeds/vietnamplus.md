@@ -1,95 +1,3 @@
-## 捷克总理安德烈·巴比什参观河内古街
-
-*2026-12-06*
-
-在对越南进行正式访问期间，12月6日下午，捷克共和国总理安德烈·巴比什参观河内古街，走访首都中心区的著名景点，体验当地特色文化。
-
-![越南驻捷克大使杨怀南。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AjkTAA-FWORtHgXa_D8f-VQpnbdmYJEuLgm7UUj31H1c4YOD3CVrkLlUQmfaE9bcJohm2XP5CMLFlgBcsdY4vOH856fSUImzPCSKBg7yzVkVC54IHTNyGBOEP7xIbVQz14DVsAQCL_Hmtn9TEef8SMQUiYf3979NStt3ZOpSusJF%2Fvnanet-potal-gan-ket-cong-dong-nguoi-viet-tai-chau-au-phat-huy-suc-manh-dai-doan-ket-dan-toc-9110135.jpg.avif&q=75)
-
-在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
-
-> 原文出處：[捷克总理安德烈·巴比什参观河内古街](https://zh.vietnamplus.vn/article-post272165.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 捷克总理安德烈·巴比什漫步河内古街，品尝河内美食
-
-*2026-12-06*
-
-2026年12月6日下午，抵达河内后，捷克共和国总理安德烈·巴比什漫步河内古街，品尝河粉和河内传统咖啡，体验首都的特色美食与风土人情。
-
-![越南驻捷克大使杨怀南。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AjkTAA-FWORtHgXa_D8f-VQpnbdmYJEuLgm7UUj31H1c4YOD3CVrkLlUQmfaE9bcJohm2XP5CMLFlgBcsdY4vOH856fSUImzPCSKBg7yzVkVC54IHTNyGBOEP7xIbVQz14DVsAQCL_Hmtn9TEef8SMQUiYf3979NStt3ZOpSusJF%2Fvnanet-potal-gan-ket-cong-dong-nguoi-viet-tai-chau-au-phat-huy-suc-manh-dai-doan-ket-dan-toc-9110135.jpg.avif&q=75)
-
-在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
-
-> 原文出處：[捷克总理安德烈·巴比什漫步河内古街，品尝河内美食](https://zh.vietnamplus.vn/article-post272164.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
-
-*2026-12-06*
-
-在2026年嘉莱国家旅游年，嘉莱省接待游客约达1600万人次，同比增长29%，旅游总收入预计达36.1万亿越盾，同比增长24.5%。这是越南文化体育与旅游部12月6日同嘉莱省人民委员会联合举行的2026年嘉莱国家旅游年总结会议上提供的消息。
-
-![曼谷—岘港直达航线开通仪式。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjzNZaPPeQ7RJB57Ys0s4GmJMEDNYE0AaSGUAQ1dDzy5jdZeOjsSyFI9cvWArG3-khpKRp0x57fGPI1TTlaWATKQNLSYsk7JocW-DONG7p34EjssKMwaXJ7NmudqCCZRNkDMffOv2NmtBzuzwUpZL87o%2Fvnanet_potal-da-nang-tang-cuong-ket-noi-hang-khong-mo-rong-thi-truong-khach-duong-dai-9190683.jpg.avif&q=75)
-
-泰国国家航空公司正式开通曼谷—岘港直达航线
-
-12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
-
-> 原文出處：[2026年国家旅游年: 嘉莱省接待游客同比增长近30%](https://zh.vietnamplus.vn/article-post272162.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南成为韩国半导体供应链的重要据点
-
-*2026-12-07*
-
-韩国产业研究院（KIET）12月6日公布关于韩国与东盟成员国及印度之间半导体产业合作的研究报告显示，2025年韩国对越南的半导体出口额达246亿美元，占韩国半导体出口总额的14.2%。越南所占比重远高于马来西亚（2.9%）、印度（1.9%）和菲律宾（1.7%）。
-
-![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
-
-2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
-
-12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
-
-> 原文出處：[越南成为韩国半导体供应链的重要据点](https://zh.vietnamplus.vn/article-post272168.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南半导体产业营业收入预计达230亿美元 着力提升本土能力
-
-*2026-12-04*
-
-2025年越南半导体产业营业收入超过210亿美元，预计2026年将突破230亿美元。在全球供应链重组的背景下，越南需要进一步提升专业能力，巩固国内供应链，并推动国内企业参与全球半导体生态系统。
-
-![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
-
-2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
-
-12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
-
-> 原文出處：[越南半导体产业营业收入预计达230亿美元 着力提升本土能力](https://zh.vietnamplus.vn/article-post272112.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南推动半导体供应链实现突破
-
-*2026-11-25*
-
-越南已为半导体产业奠定了初步基础，这体现在集成电路设计工程师队伍、科研与培训机构、相关企业以及一批重点投资项目的逐步形成。
-
-![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
-
-2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
-
-12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
-
-> 原文出處：[越南推动半导体供应链实现突破](https://zh.vietnamplus.vn/article-post271637.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 推进标准化建设 守护会安灯笼传统工艺品牌
 
 *2026-12-07*
@@ -120,17 +28,143 @@
 
 
 ---
+## 捷克总理安德烈·巴比什参观河内古街
+
+*2026-12-06*
+
+在对越南进行正式访问期间，12月6日下午，捷克共和国总理安德烈·巴比什参观河内古街，走访首都中心区的著名景点，体验当地特色文化。
+
+![越南驻捷克大使杨怀南。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AjkTAA-FWORtHgXa_D8f-VQpnbdmYJEuLgm7UUj31H1c4YOD3CVrkLlUQmfaE9bcJohm2XP5CMLFlgBcsdY4vOH856fSUImzPCSKBg7yzVkVC54IHTNyGBOEP7xIbVQz14DVsAQCL_Hmtn9TEef8SMQUiYf3979NStt3ZOpSusJF%2Fvnanet-potal-gan-ket-cong-dong-nguoi-viet-tai-chau-au-phat-huy-suc-manh-dai-doan-ket-dan-toc-9110135.jpg.avif&q=75)
+
+在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
+
+> 原文出處：[捷克总理安德烈·巴比什参观河内古街](https://zh.vietnamplus.vn/article-post272165.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 拓展越南与塔吉克斯坦之间的发展潜力
+
+*2026-12-07*
+
+应越共中央总书记、国家主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙将于2026年12月8日至10日对越南进行正式访问。这是埃莫马利·拉赫蒙总统自1999年首次访越以来第二次对越南进行正式访问。此访为进一步巩固和加强两国传统友好关系注入新动力。
+
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
+
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+> 原文出處：[拓展越南与塔吉克斯坦之间的发展潜力](https://zh.vietnamplus.vn/article-post272167.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 塔吉克斯坦总统埃莫马利·拉赫蒙将对越南进行正式访问
+
+*2026-12-04*
+
+应越共中央总书记、国家主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙将于2026年12月8日至10日对越南进行正式访问。
+
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
+
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+> 原文出處：[塔吉克斯坦总统埃莫马利·拉赫蒙将对越南进行正式访问](https://zh.vietnamplus.vn/article-post272115.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会
+
+*2026-12-07*
+
+12月6日晚，越南电视台（VTV）与岘港市在奠海城国家级特别遗迹联合举办题为“广岘——不屈的精神源流”的政论性特别艺术晚会，弘扬广南—岘港军民历代爱国传统和不屈不挠的斗争精神。
+
+![芒巫仪式是芒族社群世代实践并传承的一系列习俗和信仰仪式。图自文化遗产局](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzWV1SArvvxzWqLYBsC9TWCIfPN-C37DNy3rbFCMYdhtc%2Fmo-muong.png.avif&q=75)
+
+越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》
+
+据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。
+
+> 原文出處：[越共中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会](https://zh.vietnamplus.vn/article-post272169.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南成为韩国半导体供应链的重要据点
+
+*2026-12-07*
+
+韩国产业研究院（KIET）12月6日公布关于韩国与东盟成员国及印度之间半导体产业合作的研究报告显示，2025年韩国对越南的半导体出口额达246亿美元，占韩国半导体出口总额的14.2%。越南所占比重远高于马来西亚（2.9%）、印度（1.9%）和菲律宾（1.7%）。
+
+![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ%2Fvnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif&q=75)
+
+2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
+
+12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
+
+> 原文出處：[越南成为韩国半导体供应链的重要据点](https://zh.vietnamplus.vn/article-post272168.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+*2026-12-07*
+
+在全球经济面临保护主义抬头和战略竞争加剧的背景下，马来西亚国际地缘政治分析师、国防研究专家恩佐·西姆认为，越南正汇聚三大突出战略优势，有望有效发挥桥梁作用，推动成员经济体之间的合作并凝聚共识。
+
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1bj0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
+
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+> 原文出處：[2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://zh.vietnamplus.vn/article-post272173.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 日本专家：越南正在快速推进体制改革
+
+*2026-12-07*
+
+越通社驻东京记者采访了在公共财政、基础设施融资以及越南政策咨询领域经验丰富的专家——东京大学高级研究员、亚洲开发银行研究所（ADBI）研究员西泽利郎（Toshiro Nishizawa），共同回顾过去一年越南经济发展的突出成就，并探讨面向2027年的战略重点。
+
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
+
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+> 原文出處：[日本专家：越南正在快速推进体制改革](https://zh.vietnamplus.vn/article-post272171.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2027 APEC “越南年”：越南外交实现战略转型
+
+*2026-12-07*
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+![马来西亚国际地缘政治与国防研究分析人士恩佐·辛 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1ZaOhwcc-YxexEJHTLtYroFVlFCEFr4Q4tDc0FktKkZ_bOBfPd1HnoOadjkPfEc_kotcjwI0Wu1f_yRs4csxUkc-HfkIP16gi-5SheIT_y5y2DqvMEruQsC90FvluiNB_F-p8XSVmhF1UcsYEHsfbYuhcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-chuyen-gia-malaysia-viet-nam-dua-ra-tam-nhin-chien-luoc-ve-mot-asean-tu-cuong-9182080.jpg.avif&q=75)
+
+2027 APEC “越南年”：彰显越南外交地位与战略担当：彰显越南外交地位与战略担当
+
+马来西亚国际地缘政治与国防研究分析人士恩佐·辛（Enzo Sim）接受越通社驻吉隆坡记者采访时表示，2026年是越南外交发展进程中的重要里程碑。凭借坚定的战略定力、灵活的外交应对能力以及不断提升的国际影响力，越南正从积极参与国际事务转向多边议程的倡议者和塑造者。
+
+> 原文出處：[2027 APEC “越南年”：越南外交实现战略转型](https://zh.vietnamplus.vn/article-post272170.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## ☀️ 越通社早安咖啡（2026.12.7）
 
 *2026-12-07*
 
 越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
 
-![越南驻哈萨克斯坦大使阮成黎。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXihgEDWQe5SasHEhAx89_qP4h-NFsElGYY6Tal1rDUSuLNMhOKjqRDmkiI58N9k4waVKP1qoUPaR2ITLDS2nkjnTY0uwF4aefzg83EPz4cusS%2Fvnanet_potal-dai-su-nguyen-thanh-le-tra-loi-phong-van-8992628.jpg.avif&q=75)
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
 
-推动越哈议会合作，拓展同中亚地区互联互通
+2027 APEC “越南年”：越南外交实现战略转型
 
-在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
 
 > 原文出處：[☀️ 越通社早安咖啡（2026.12.7）](https://zh.vietnamplus.vn/article-post272166.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -150,63 +184,17 @@
 
 
 ---
-## 绿色旅游——从认知到行动
-
-*2026-12-06*
-
-在隆城机场逐步形成新发展动力的背景下，同奈市有望迎来客流大幅增长，拓展服务活动，并与国内外旅游市场对接。这一机遇也要求筹备一个同步的旅游生态系统，其中将绿色因素融入到游客接触、信息提供和行程组织等环节。
-
-![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
-
-锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
-
-> 原文出處：[绿色旅游——从认知到行动](https://zh.vietnamplus.vn/article-post272054.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## ☕️ 越通社新闻下午茶（2026.12.6）
-
-*2026-12-06*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-![越南驻哈萨克斯坦大使阮成黎。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXihgEDWQe5SasHEhAx89_qP4h-NFsElGYY6Tal1rDUSuLNMhOKjqRDmkiI58N9k4waVKP1qoUPaR2ITLDS2nkjnTY0uwF4aefzg83EPz4cusS%2Fvnanet_potal-dai-su-nguyen-thanh-le-tra-loi-phong-van-8992628.jpg.avif&q=75)
-
-推动越哈议会合作，拓展同中亚地区互联互通
-
-在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
-
-> 原文出處：[☕️ 越通社新闻下午茶（2026.12.6）](https://zh.vietnamplus.vn/article-post272163.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南在2026年多哈论坛上倡导通过对话增进国际信任
-
-*2026-12-06*
-
-12月5日，以“重塑全球信任”为主题的2026年第24届多哈论坛开幕式在卡塔尔首都多哈举行。来自126个国家的约6750名代表出席论坛，包括各位国家元首、地区和国际组织领导、近30位外交部长和副部长以及企业、非政府组织和媒体代表。越南外交部副部长阮黄龙率越南代表团出席论坛。
-
-![越南外交部副部长阮孟强 图自外交部](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxky8VAhP-Z4TN4aBXWcHnEraXQxH1mo68eMR2nSodOfEo%2Fpx0a0155.jpg.avif&q=75)
-
-越南与瓦努阿图：从传统友好迈向务实发展合作
-
-应越南政府总理黎明兴邀请，瓦努阿图总理约坦·纳帕特（Jotham Napat）于2026年11月29日至12月4日对越南进行正式访问。越共中央委员、外交部党委常务副书记、外交部副部长阮孟强在接受越通社采访时表示，此次访问为深化两国传统友好关系、拓展务实合作注入了新动力。双方应以实际合作成果和互利共赢作为衡量双边关系发展的重要标准。
-
-> 原文出處：[越南在2026年多哈论坛上倡导通过对话增进国际信任](https://zh.vietnamplus.vn/article-post272160.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
 
 人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
 
-![越南驻哈萨克斯坦大使阮成黎。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXihgEDWQe5SasHEhAx89_qP4h-NFsElGYY6Tal1rDUSuLNMhOKjqRDmkiI58N9k4waVKP1qoUPaR2ITLDS2nkjnTY0uwF4aefzg83EPz4cusS%2Fvnanet_potal-dai-su-nguyen-thanh-le-tra-loi-phong-van-8992628.jpg.avif&q=75)
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
 
-推动越哈议会合作，拓展同中亚地区互联互通
+2027 APEC “越南年”：越南外交实现战略转型
 
-在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -241,6 +229,52 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 绿色旅游——从认知到行动
+
+*2026-12-06*
+
+在隆城机场逐步形成新发展动力的背景下，同奈市有望迎来客流大幅增长，拓展服务活动，并与国内外旅游市场对接。这一机遇也要求筹备一个同步的旅游生态系统，其中将绿色因素融入到游客接触、信息提供和行程组织等环节。
+
+![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
+
+锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
+
+> 原文出處：[绿色旅游——从认知到行动](https://zh.vietnamplus.vn/article-post272054.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## ☕️ 越通社新闻下午茶（2026.12.6）
+
+*2026-12-06*
+
+越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
+
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
+
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+> 原文出處：[☕️ 越通社新闻下午茶（2026.12.6）](https://zh.vietnamplus.vn/article-post272163.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南在2026年多哈论坛上倡导通过对话增进国际信任
+
+*2026-12-06*
+
+12月5日，以“重塑全球信任”为主题的2026年第24届多哈论坛开幕式在卡塔尔首都多哈举行。来自126个国家的约6750名代表出席论坛，包括各位国家元首、地区和国际组织领导、近30位外交部长和副部长以及企业、非政府组织和媒体代表。越南外交部副部长阮黄龙率越南代表团出席论坛。
+
+![越南驻哈萨克斯坦大使阮成黎。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AhgEDWQe5SasHEhAx89_qP4h-NFsElGYY6Tal1rDUSuLNMhOKjqRDmkiI58N9k4waVKP1qoUPaR2ITLDS2nkjnTY0uwF4aefzg83EPz4cusS%2Fvnanet_potal-dai-su-nguyen-thanh-le-tra-loi-phong-van-8992628.jpg.avif&q=75)
+
+推动越哈议会合作，拓展同中亚地区互联互通
+
+在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
+
+> 原文出處：[越南在2026年多哈论坛上倡导通过对话增进国际信任](https://zh.vietnamplus.vn/article-post272160.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -280,9 +314,11 @@
 
 在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
 
-![双方在墨西哥参议院总部举行越墨建交50周年纪念铜牌揭幕仪式。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzQbTxhlAy10sgeW3pcr-ptudC5Hw_NabRSKczueEH2iW9rty2xqnHjhijRT-HS3IOL2xw9CJJ2EcLrVQdkMlB0gjEtOvQecBO2dKSS1Da5K2SqezKalPFWhR1IZ9rIGAQ25ZmlM6JMNCE8BRTVNKeBA%2Fvnanet_potal-pho-chu-tich-quoc-hoi-nguyen-thi-hong-tham-va-lam-viec-tai-mexico-9200131.jpg.avif&q=75)
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
 
-从争取民族独立斗争历史中培育的团结、友好基础出发，越南—墨西哥关系正增添务实、深入发展的动力。由越共中央委员、国会副主席阮氏红率领的越南国会代表团于2026年11月30日至12月4日对墨西哥进行工作访问，有助于巩固政治互信，同时为议会、经济、贸易、投资、教育和民间交流等领域的合作开辟新的前景。
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
 
 > 原文出處：[推动越哈议会合作，拓展同中亚地区互联互通](https://zh.vietnamplus.vn/article-post272157.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -294,11 +330,11 @@
 
 应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达德巴伊和俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏及夫人将于2026年12月8日至13日率越南高级代表团对哈萨克斯坦和俄罗斯进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
 
-![越南外交部副部长阮孟强 图自外交部](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxky8VAhP-Z4TN4aBXWcHnEraXQxH1mo68eMR2nSodOfEo%2Fpx0a0155.jpg.avif&q=75)
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
 
-越南与瓦努阿图：从传统友好迈向务实发展合作
+2027 APEC “越南年”：越南外交实现战略转型
 
-应越南政府总理黎明兴邀请，瓦努阿图总理约坦·纳帕特（Jotham Napat）于2026年11月29日至12月4日对越南进行正式访问。越共中央委员、外交部党委常务副书记、外交部副部长阮孟强在接受越通社采访时表示，此次访问为深化两国传统友好关系、拓展务实合作注入了新动力。双方应以实际合作成果和互利共赢作为衡量双边关系发展的重要标准。
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
 
 > 原文出處：[发挥议会外交作用，为越哈、越俄合作注入新动力](https://zh.vietnamplus.vn/article-post272156.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -310,57 +346,13 @@
 
 乌拉圭媒体大篇幅报道越南国家副主席武氏映春对乌拉圭进行的正式访问，强调此访在推动两国友好合作方面取得的重要成果，尤其是双边关系提升为全面伙伴关系这一重要事件。
 
-![越南驻哈萨克斯坦大使阮成黎。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXihgEDWQe5SasHEhAx89_qP4h-NFsElGYY6Tal1rDUSuLNMhOKjqRDmkiI58N9k4waVKP1qoUPaR2ITLDS2nkjnTY0uwF4aefzg83EPz4cusS%2Fvnanet_potal-dai-su-nguyen-thanh-le-tra-loi-phong-van-8992628.jpg.avif&q=75)
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
 
-推动越哈议会合作，拓展同中亚地区互联互通
+2027 APEC “越南年”：越南外交实现战略转型
 
-在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
 
 > 原文出處：[乌拉圭媒体重点报道越乌关系提升为全面伙伴关系的重要里程碑](https://zh.vietnamplus.vn/article-post272155.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南老街推动与中国云南之间的跨境经济和物流合作
-
-*2026-12-06*
-
-老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。
-
-![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
-
-越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
-
-> 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://zh.vietnamplus.vn/article-post272154.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 金瓯省提升盐业价值 推动产业可持续发展
-
-*2026-12-06*
-
-目前，金瓯省盐田面积超过1580公顷，主要分布在东海、永厚、龙田、澜豪等重点产盐地区。近年来，当地盐业逐步从传统粗盐生产向技术化、标准化生产转型。越来越多的盐农开始采用铺设防水膜的盐田结晶技术，取代传统制盐方式。目前，该技术的应用面积已超过237公顷，不仅使食盐产量提高20%以上，还使盐粒更加洁白、洁净，产品质量得到进一步提升。
-
-![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
-
-锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
-
-> 原文出處：[金瓯省提升盐业价值 推动产业可持续发展](https://zh.vietnamplus.vn/article-post272049.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会
-
-*2026-12-06*
-
-值此越南全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行。越共中央总书记、国家主席、中央军委书记苏林出席活动。
-
-![越南驻哈萨克斯坦大使阮成黎。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXihgEDWQe5SasHEhAx89_qP4h-NFsElGYY6Tal1rDUSuLNMhOKjqRDmkiI58N9k4waVKP1qoUPaR2ITLDS2nkjnTY0uwF4aefzg83EPz4cusS%2Fvnanet_potal-dai-su-nguyen-thanh-le-tra-loi-phong-van-8992628.jpg.avif&q=75)
-
-推动越哈议会合作，拓展同中亚地区互联互通
-
-在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
-
-> 原文出處：[越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会](https://zh.vietnamplus.vn/article-post272150.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -370,11 +362,11 @@
 
 在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。
 
-![越南驻哈萨克斯坦大使阮成黎。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXihgEDWQe5SasHEhAx89_qP4h-NFsElGYY6Tal1rDUSuLNMhOKjqRDmkiI58N9k4waVKP1qoUPaR2ITLDS2nkjnTY0uwF4aefzg83EPz4cusS%2Fvnanet_potal-dai-su-nguyen-thanh-le-tra-loi-phong-van-8992628.jpg.avif&q=75)
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
 
-推动越哈议会合作，拓展同中亚地区互联互通
+2027 APEC “越南年”：越南外交实现战略转型
 
-在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
 
 > 原文出處：[第十六届国会第二次会议：正式新增两个法定带薪节假日](https://zh.vietnamplus.vn/article-post271528.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -428,11 +420,11 @@
 
 应日本国邀请，越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人吴芳璃于11月8日至11日对日本进行正式访问。访问期间，苏林总书记、国家主席及夫人会见了日本天皇与皇后，同日本首相高市早苗举行会谈、共同出席双方合作文件交换仪式并发表联合新闻公报。
 
-![越南驻哈萨克斯坦大使阮成黎。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXihgEDWQe5SasHEhAx89_qP4h-NFsElGYY6Tal1rDUSuLNMhOKjqRDmkiI58N9k4waVKP1qoUPaR2ITLDS2nkjnTY0uwF4aefzg83EPz4cusS%2Fvnanet_potal-dai-su-nguyen-thanh-le-tra-loi-phong-van-8992628.jpg.avif&q=75)
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
 
-推动越哈议会合作，拓展同中亚地区互联互通
+2027 APEC “越南年”：越南外交实现战略转型
 
-在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://zh.vietnamplus.vn/article-post270930.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -548,6 +540,34 @@
 
 
 ---
+## 越南老街推动与中国云南之间的跨境经济和物流合作
+
+*2026-12-06*
+
+老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。
+
+![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
+
+越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
+
+> 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://zh.vietnamplus.vn/article-post272154.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 捷克总理安德烈·巴比什漫步河内古街，品尝河内美食
+
+*2026-12-06*
+
+2026年12月6日下午，抵达河内后，捷克共和国总理安德烈·巴比什漫步河内古街，品尝河粉和河内传统咖啡，体验首都的特色美食与风土人情。
+
+![越南驻捷克大使杨怀南。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AjkTAA-FWORtHgXa_D8f-VQpnbdmYJEuLgm7UUj31H1c4YOD3CVrkLlUQmfaE9bcJohm2XP5CMLFlgBcsdY4vOH856fSUImzPCSKBg7yzVkVC54IHTNyGBOEP7xIbVQz14DVsAQCL_Hmtn9TEef8SMQUiYf3979NStt3ZOpSusJF%2Fvnanet-potal-gan-ket-cong-dong-nguoi-viet-tai-chau-au-phat-huy-suc-manh-dai-doan-ket-dan-toc-9110135.jpg.avif&q=75)
+
+在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
+
+> 原文出處：[捷克总理安德烈·巴比什漫步河内古街，品尝河内美食](https://zh.vietnamplus.vn/article-post272164.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南青板瑶传统服饰的绚丽色彩
 
 *2026-12-06*
@@ -573,6 +593,22 @@
 越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演
 
 > 原文出處：[越南文化在当代手工艺中焕发新活力](https://zh.vietnamplus.vn/article-post271980.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
+
+*2026-12-06*
+
+在2026年嘉莱国家旅游年，嘉莱省接待游客约达1600万人次，同比增长29%，旅游总收入预计达36.1万亿越盾，同比增长24.5%。这是越南文化体育与旅游部12月6日同嘉莱省人民委员会联合举行的2026年嘉莱国家旅游年总结会议上提供的消息。
+
+![曼谷—岘港直达航线开通仪式。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjzNZaPPeQ7RJB57Ys0s4GmJMEDNYE0AaSGUAQ1dDzy5jdZeOjsSyFI9cvWArG3-khpKRp0x57fGPI1TTlaWATKQNLSYsk7JocW-DONG7p34EjssKMwaXJ7NmudqCCZRNkDMffOv2NmtBzuzwUpZL87o%2Fvnanet_potal-da-nang-tang-cuong-ket-noi-hang-khong-mo-rong-thi-truong-khach-duong-dai-9190683.jpg.avif&q=75)
+
+泰国国家航空公司正式开通曼谷—岘港直达航线
+
+12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
+
+> 原文出處：[2026年国家旅游年: 嘉莱省接待游客同比增长近30%](https://zh.vietnamplus.vn/article-post272162.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -746,6 +782,22 @@
 
 
 ---
+## 越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会
+
+*2026-12-06*
+
+值此越南全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行。越共中央总书记、国家主席、中央军委书记苏林出席活动。
+
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
+
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+> 原文出處：[越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会](https://zh.vietnamplus.vn/article-post272150.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南茶香飘首尔：莲花茶、山雪茶亮相韩国2026茗园世界茶博览会
 
 *2026-12-05*
@@ -759,22 +811,6 @@
 据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。
 
 > 原文出處：[越南茶香飘首尔：莲花茶、山雪茶亮相韩国2026茗园世界茶博览会](https://zh.vietnamplus.vn/article-post272134.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2026年越南国际防务展：当军人用艺术“讲述国家故事”
-
-*2026-12-04*
-
-2026年第三届越南国际防务展的一大亮点是开幕式上的欢迎文艺演出，整场演出被编排成一曲歌颂民族历史、力量与渴望的交响乐章。节目以荣圣形象为核心，激发出建国卫国的豪迈气概，同时生动刻画了当今国家与越南人民军在建设和保卫祖国征程中的崭新面貌。
-
-![芒巫仪式是芒族社群世代实践并传承的一系列习俗和信仰仪式。图自文化遗产局](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzWV1SArvvxzWqLYBsC9TWCIfPN-C37DNy3rbFCMYdhtc%2Fmo-muong.png.avif&q=75)
-
-越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》
-
-据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。
-
-> 原文出處：[2026年越南国际防务展：当军人用艺术“讲述国家故事”](https://zh.vietnamplus.vn/article-post272093.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

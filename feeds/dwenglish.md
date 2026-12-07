@@ -8,13 +8,13 @@ No evidence was provided to back up the claim that the boat had been involved in
 
 
 ---
-## US says American aircraft mistakenly targeted F-16 downed near Iran
+## US F-16 downed near Iran mistakenly targeted by own side, US says
 
 *2026-12-06*
 
 The US military says a preliminary assessment points to "incorrect targeting" by another American aircraft. Meanwhile, the Pentagon says it will no longer refer to such incidents as "friendly fire."
 
-> 原文出處：[US says American aircraft mistakenly targeted F-16 downed near Iran](https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[US F-16 downed near Iran mistakenly targeted by own side, US says](https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
