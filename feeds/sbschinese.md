@@ -134,7 +134,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 6 December 2026 noon
 
-Updated 1 hr ago, 1:45 pm
+Updated 2 hrs ago, 1:45 pm
 
 巴基斯坦外交部證實，武裝分子襲擊加拿大礦業公司巴里克 (Barrick)，位於巴基斯坦的雷科迪克 (Reko Diq) 銅金礦項目，一名澳洲人質在事件中遇害。
 
@@ -210,7 +210,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 6 December 2026 10:45 am
 
-Updated 1 hr ago, 1:55 pm
+Updated 2 hrs ago, 1:55 pm
 
 隨著熱浪持續席捲澳洲南部各州，當局已在全國其中一個主要農業產區頒布全面禁火令。
 
@@ -272,7 +272,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 6 December 2026 10:15 am
 
-Updated 1 hr ago, 1:50 pm
+Updated 2 hrs ago, 1:50 pm
 
 去年 12 月 14 日恐襲事件的倖存者、前線救援人員及遇難者家屬，將於星期日晚上聚首一堂，悼念 15 名遇難者，並慶祝猶太光明節 (Hanukkah) 的第三個晚上。
 
@@ -930,7 +930,7 @@ Share this with family and friends
 
 Published 5 December 2026 12:21 pm
 
-Updated 3 hrs ago, 11:45 am
+Updated 4 hrs ago, 11:45 am
 
 澳洲動物福利組織「Humane World for Animals Australia」周六 (12 月 5 日) 發表最新報告指出，2021 至 2025 年間，全澳各州合共發出近 1,150 萬個批准殺害本土動物許可證。
 

@@ -1,10 +1,60 @@
-## Jones acted on 'uninvited' sexual interest in young men, court told
+## Cost among reasons against compulsory voting in SA council elections
+
+*2026-12-07｜George Yankovich*
+
+South Australian mayors are divided on supporting compulsory council voting but have not ruled out further talks about the thorny question.
+
+> 原文出處：[Cost among reasons against compulsory voting in SA council elections](https://www.abc.net.au/news/2026-12-07/lga-sa-rejects-mandatory-voting-council-election/107468798)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Terracotta warriors among 'ancient treasures' on display in Canberra
+
+*2026-12-07｜Lily Nothling*
+
+A collection of China's terracotta warriors, considered among the most stunning archaeological finds of modern times, has gone on display in Canberra as part of a major cultural exchange.
+
+> 原文出處：[Terracotta warriors among 'ancient treasures' on display in Canberra](https://www.abc.net.au/news/2026-12-07/act-china-terracotta-warriors-national-museum-exhibition/107468652)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Hill believes AFL has turned a corner with Indigenous numbers
+
+*2026-12-07*
+
+On the back of a "crazy" rookie draft, St Kilda veteran and Indigenous leader Brad Hill believes the AFL has turned things around after a declining number of Indigenous players in recent years.
+
+> 原文出處：[Hill believes AFL has turned a corner with Indigenous numbers](https://www.abc.net.au/news/2026-12-07/brad-hill-indigenous-afl-training-session-numbers-career-length/107470714)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Memorial marks 25 years since Janine Vaughan's disappearance
+
+*2026-12-07｜Hamish Cole and Alex James*
+
+The family of the 31-year-old held a ceremony and unveiled a plaque in Bathurst on Monday, to mark 25 years since her disappearance.
+
+> 原文出處：[Memorial marks 25 years since Janine Vaughan's disappearance](https://www.abc.net.au/news/2026-12-07/janine-vaughan-missing-25-year-anniversary-memorial-bathurst/107460690)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Melbourne high school notifies parents of teacher charged with child sex offences
+
+*2026-12-07｜Olivia Jenkins*
+
+In a letter to parents, Wellington Secondary College says a former humanities teacher at the school has been barred from working after being charged with child sexual offences.
+
+> 原文出處：[Melbourne high school notifies parents of teacher charged with child sex offences](https://www.abc.net.au/news/2026-12-07/ashley-stewart-child-sex-offence-allegations-wellington/107470726)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Alan Jones had sexual interest in younger men and acted on it, court told
 
 *2026-12-07｜Isobel Roe*
 
 The former radio broadcaster's mammoth trial is in its final stages, with about four days' worth of closing submissions.
 
-> 原文出處：[Jones acted on 'uninvited' sexual interest in young men, court told](https://www.abc.net.au/news/2026-12-07/nsw-alan-jones-court-trial-closing-submissions-begin/107470570)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Alan Jones had sexual interest in younger men and acted on it, court told](https://www.abc.net.au/news/2026-12-07/nsw-alan-jones-court-trial-closing-submissions-begin/107470570)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -88,13 +138,13 @@ A former Catholic school deputy principal has been sentenced to 18 months' impri
 
 
 ---
-## Qld premier defends adult crime, adult time despite uptick in murder charges
+## Murders, grievous bodily harm charges increase in Queensland
 
 *2026-12-07｜Alex Brewster*
 
 The adult crime, adult time slogan propelled the LNP to power, and David Crisafulli today seized on figures showing sharp reductions in charges for stolen cars, robberies, and home break-ins.
 
-> 原文出處：[Qld premier defends adult crime, adult time despite uptick in murder charges](https://www.abc.net.au/news/2026-12-07/queensland-premier-defends-adult-crime-adult-time/107469850)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Murders, grievous bodily harm charges increase in Queensland](https://www.abc.net.au/news/2026-12-07/queensland-premier-defends-adult-crime-adult-time/107469850)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -122,7 +172,7 @@ Key West Coast Eagles player Liam Duggan is stepping down as co-captain and will
 
 *2026-12-07*
 
-The expulsion of the Rabbitohs from the NRL triggered a four year legal battle and sparked an 80,000-strong protest across the streets of Sydney.
+The expulsion of the Rabbitohs from the NRL triggered a four-year legal battle and sparked an 80,000-strong protest across the streets of Sydney.
 
 > 原文出處：[When their rugby league club was axed, Rabbitohs diehards kept the faith](https://www.abc.net.au/news/2026-12-07/nsw-rabbitohs-battle-nrl-murdoch-27-years-on/107395272)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -195,53 +245,3 @@ The Sydney Roosters sign an Australian rugby sevens great, as they look ahead to
 The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.
 
 > 原文出處：[Hackers advertising data of 10.3 million Woolworths customers on dark web](https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Island businesses say plan for post-sand mine tourism boom was 'false promise'
-
-*2026-12-06｜Lucy Loram and Kirrin McKechnie*
-
-When sand mining ceased on North Stradbroke Island, the government promised waves of tourists would keep businesses afloat. Six years on, they have that sinking feeling.
-
-> 原文出處：[Island businesses say plan for post-sand mine tourism boom was 'false promise'](https://www.abc.net.au/news/2026-12-07/no-tourism-boom-after-north-stradbroke-island-sand-mine-shuts/107448492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Billion-dollar gas-fired power station to be built in Perth's south
-
-*2026-12-06｜Samantha Goerling*
-
-The Western Australian government says a new 300-megawatt gas-fired power plant in Naval Base will come online in 2029, a year before the deadline for state-owned coal-fired generators to be switched off.
-
-> 原文出處：[Billion-dollar gas-fired power station to be built in Perth's south](https://www.abc.net.au/news/2026-12-07/billion-dollar-gas-fired-power-station-to-be-built-in-naval-base/107468998)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## What the potential Ebola case in NSW means for Australia
-
-*2026-12-06｜Miriah Davis*
-
-NSW Health says a man is being transported to the NSW Biocontainment Centre in Westmead after authorities could not rule out Ebola.
-
-> 原文出處：[What the potential Ebola case in NSW means for Australia](https://www.abc.net.au/news/2026-12-07/what-is-ebola-explainer-amid-potential-case-in-nsw/107468578)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Incorrect targeting' by US military caused F-16 fighter's Middle East crash
-
-*2026-12-06*
-
-An F-16 jet fighter that crashed near the Strait of Hormuz went down after incorrect targeting by another American aircraft, the US military has confirmed.
-
-> 原文出處：['Incorrect targeting' by US military caused F-16 fighter's Middle East crash](https://www.abc.net.au/news/2026-12-07/f16-fighter-jet-crashed-after-incorrect-targeting-by-us-aircraft/107469146)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Paul Simon announces final tour of Australia
-
-*2026-12-06｜Al Newstead*
-
-For his "final ever" Australian tour, the revered singer/songwriter will perform his latest album and a selection of hits in capital cities next March and April.
-
-> 原文出處：[Paul Simon announces final tour of Australia](https://www.abc.net.au/news/2026-12-07/paul-simon-quiet-celebration-2027-final-australian-tour-dates/107469090)｜授權：版權屬澳洲廣播公司（ABC）及公眾

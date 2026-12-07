@@ -1,3 +1,33 @@
+## 林梦增班建议待研究 婆航董事局将作评估 - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX3-PREMIER-RANGAU-VALLEY-LIMBANG-20261206-YAZID.jpg&q=75)
+
+（林梦7日讯）婆罗洲航空（AirBorneo）是否增加林梦航线的航班班次，将待林梦机场提升工程竣工后，由该公司董事局展开研究及评估，再作最终决定。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，相关评估至关重要，以确定婆航是否具备增加林梦航班班次的能力。
+
+他说，这项由砂盟武吉哥打区候选人拿督阿都拉曼依斯迈提出的建议，将由婆航主席提呈董事局讨论，并在完成相关研究与评估后作出决定。
+
+阿邦佐哈里周日在林梦民事中心出席可负担房屋钥匙移交仪式后，接受媒体访问时，如是表示。
+
+“婆罗洲航空主席将在董事局层面展开讨论，评估增加航班班次的可行性。目前，相关研究尚未展开，待研究完成后才作进一步评估。”
+
+另一方面，阿邦佐哈里也看好婆航与汶莱皇家航空公司展开合作的潜力，包括通过代码共享（Code-sharing）方式，进一步深化双方的航空合作。
+
+他指出，林梦地理位置优越，随着林梦河大桥建设，从林梦前往汶莱首都斯里巴加湾市的车程可缩短至约15分钟，为两家航空公司开展合作创造有利条件。
+
+“通过我们新建的大桥，前往斯里巴加湾市仅需15分钟。因此，婆罗洲航空与汶莱皇家航空或可探讨代码共享合作。”
+
+有关合作若能落实，有望进一步拓展区域航空网络，加强林梦、汶莱及其他目的地之间的交通连通性。
+
+不过，林梦航线增班及两家航空公司的潜在合作，目前仍有待进一步研究与评估，尚未作出最终决定。
+
+> 原文出處：[林梦增班建议待研究 婆航董事局将作评估 - TVS](https://www.tvsarawak.my/2026/12/07/%e6%9e%97%e6%a2%a6%e5%a2%9e%e7%8f%ad%e5%bb%ba%e8%ae%ae%e5%be%85%e7%a0%94%e7%a9%b6-%e5%a9%86%e8%88%aa%e8%91%a3%e4%ba%8b%e5%b1%80%e5%b0%86%e4%bd%9c%e8%af%84%e4%bc%b0/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 刘可杰吁凝聚各界力量 加快峇旺阿山发展步伐 - TVS
 
 *2026-12-06*
@@ -124,44 +154,6 @@ C组（10-12岁） 冠军：何睿思 亚军：陈宁怡 季军：Agnes Bong Jin
 
 
 ---
-## 沈桂贤炮轰火箭监督不彰 砂盟主导地位助推砂发展 - TVS
-
-*2026-12-06*
-
-（古晋6日讯）随着砂选举进入最后冲刺阶段，砂人联党主席拿督阿玛沈桂贤今晚将矛头指向砂行动党，质疑该党多年来的监督成效，并批评其竞选承诺与实际表现存在落差。
-
-沈桂贤今晚出席砂人联党古晋支部第13届砂选举动员大会“浮罗岸之夜”时指出，砂行动党过去曾坐拥12个砂议席，如今仅剩两个，并质疑该党过去为砂发展带来的实际成效。
-
-他也批评砂行动党在砂石油与天然气权益课题上的政治承诺，质疑该党是否真正履行监督联邦政府及支持砂争取自主权益的责任。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-9.09.39-PM-1024x576.jpeg&q=75)
-
-针对砂盟的政治主导地位，沈桂贤形容其为“好的霸权”，并认为强大政治力量有助于砂争取自主权益及推动重大发展项目。
-
-他列举峇贡水坝、砂石油公司、民都鲁港口、婆罗洲航空、砂电视台、承认独中统考文凭及艾芬银行等作为例子，同时肯定砂总理阿邦佐哈里通过法律途径争取砂石油与天然气权益的努力。
-
-谈及教育政策，沈桂贤指出，砂免费高等教育计划充分体现砂政府不分种族的教育方针。
-
-“斯威本科技大学砂分校的2802名受惠学生中，有1942人为华裔，占69.3%，另有206名独中统考文凭持有者符合资格；科廷大学则有674名学生受惠。”
-
-他认为，这些政策体现砂政府对各族教育发展的重视，也为砂下一代提供更多升学机会。
-
-在医疗方面，沈桂贤提及砂心脏中心迁往三马拉汉时曾面对批评，但该中心如今已为约30万名病患提供治疗，并跻身亚太区百大心脏治疗中心之列。
-
-“医疗发展除了需要专业技术，更必须重视医护人员的价值观与服务精神。”
-
-在经济发展方面，他指出，砂除了推动22座桥梁建设，也积极吸引国际高科技企业投资。
-
-他以日本软银集团（SoftBank）为例，指相关投资有望带来约5000个就业机会，让更多砂年轻人留在家乡发展，无须离乡背井谋生。
-
-沈桂贤也批评西马当前的政治局势，认为族群及宗教争议、政党纷争与缺乏政治共识，将影响国家发展方向。
-
-他表示，12月12日砂选举结果将受到全国关注，并呼吁选民全力支持砂盟候选人，以延续砂政府发展议程。
-
-> 原文出處：[沈桂贤炮轰火箭监督不彰 砂盟主导地位助推砂发展 - TVS](https://www.tvsarawak.my/2026/12/06/%e6%b2%88%e6%a1%82%e8%b4%a4%e7%82%ae%e8%bd%b0%e7%81%ab%e7%ae%ad%e7%9b%91%e7%9d%a3%e4%b8%8d%e5%bd%b0-%e7%a0%82%e7%9b%9f%e4%b8%bb%e5%af%bc%e5%9c%b0%e4%bd%8d%e5%8a%a9%e6%8e%a8%e7%a0%82%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## 【成邦江区】政坛新人寻求支持 聚焦地方民生建设 - TVS
 
 *2026-12-06*
@@ -249,37 +241,3 @@ Kerusi DUN Pelagus pada pilihan raya kali ini menyaksikan pertandingan satu lawa
 Kerusi berkenaan pernah dimenangi Wilson Nyabong Ijang pada 2016 sebelum dipertahankannya pada 2021 dengan majoriti 1,049 undi. – TVS
 
 > 原文出處：[Cerisologo anak jati Pelagus tahu keperluan tempatan - John Sikie - TVS](https://www.tvsarawak.my/2026/12/06/cerisologo-anak-jati-pelagus-tahu-keperluan-tempatan-john-sikie/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Dulu sejam, kini kurang 30 minit - TVS
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-15.jpg&q=75)
-
-PUSA, 6 Dis: Selepas puluhan tahun menantikan kemudahan perhubungan lebih baik, penduduk sekitar Maludam kini menarik nafas lega apabila pembukaan Jambatan Batang Saribas 2 memudahkan urusan harian dan membuka peluang baharu kepada aktiviti ekonomi setempat.
-
-Bagi Tuai Rumah Bayang Merais, 69, yang juga Ketua Masyarakat dan Ketua Kaum (KMKK) Bahagian Maludam, jambatan berkenaan merupakan kemudahan yang sekian lama dinantikan penduduk bagi meningkatkan pembangunan dan ekonomi kawasan itu.
-
-“Kami berasa bangga kerana inilah projek yang kami nantikan selama ini untuk meningkatkan ekonomi penduduk di kawasan ini.
-
-“Sebelum ini, tanpa jambatan, kegiatan ekonomi kami masih seperti biasa. Namun, sekarang keadaan semakin baik selepas berpuluh-puluh tahun menunggu,” katanya ketika ditemui pada Majlis Pra Pelancaran Jambatan Batang Saribas 2 di Pusa, hari ini.
-
-Menurutnya, kemudahan jambatan itu turut memendekkan masa perjalanan penduduk ke pekan Kabong dan Roban kepada kira-kira 30 minit.
-
-Katanya, perubahan itu memberi kemudahan besar kepada penduduk yang sebelum ini perlu menempuh perjalanan lebih jauh untuk mendapatkan keperluan harian serta menguruskan pelbagai urusan.
-
-Sementara itu, penduduk Kampung Hulu Maludam, Awang Mohd Khalid Awang Hamidon, 33, berkata, pembukaan jambatan berkenaan membawa perubahan ketara dari segi tempoh perjalanan ke Kabong.
-
-Menurutnya, perjalanan yang sebelum ini mengambil masa kira-kira sejam kini dapat dilakukan dalam tempoh kurang 30 minit.
-
-“Saya berasa bangga dengan pembinaan jambatan ini kerana dapat memendekkan masa perjalanan penduduk kampung ke Kabong.
-
-“Sebelum ini, perjalanan mengambil masa lebih kurang sejam, tetapi sekarang tidak sampai 30 minit,” ujarnya.
-
-Untuk rekod, Jambatan Batang Saribas 2 dibina dengan kos RM385 juta dan mempunyai panjang kira-kira 2.43 kilometer.
-
-Projek yang dibiayai sepenuhnya menerusi dana Kerajaan Sarawak itu merupakan sebahagian daripada usaha memperkukuh jaringan perhubungan di kawasan pesisir, sekali gus meningkatkan akses penduduk serta membuka lebih banyak peluang pembangunan ekonomi di kawasan sekitarnya.-TVS
-
-> 原文出處：[Dulu sejam, kini kurang 30 minit - TVS](https://www.tvsarawak.my/2026/12/06/dulu-sejam-kini-kurang-30-minit/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
