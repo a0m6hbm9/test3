@@ -1,3 +1,13 @@
+## Eisenkot says he's ready to form Israeli government
+
+*2026-12-06*
+
+His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.
+
+> 原文出處：[Eisenkot says he's ready to form Israeli government](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## 'No doubt' Man City chairman knew of disguised funding, says new 958-page document
 
 *2026-12-06*

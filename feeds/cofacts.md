@@ -1,3 +1,13 @@
+## https://www.facebook.com/share/v/1HXKkktoML/?mibextid=wwXIfr
+
+*2026-12-06｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1HXKkktoML/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/v/1HXKkktoML/?mibextid=wwXIfr](https://cofacts.tw/article/2u4mv53skphie)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.businesstoday.com.tw/article/category/183029/post/202209080010/?utm_…
 
 *2026-12-06｜Cofacts 真的假的（社群查核資料）*
@@ -2847,13 +2857,3 @@ iMessage
 https://www.facebook.com/share/r/1AC9hEDvoK/
 
 > 原文出處：[https://www.facebook.com/share/r/1AC9hEDvoK/](https://cofacts.tw/article/2muvz0zz9gv2a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.threads.com/share/BBuJe8blIl
-
-*2026-12-05｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BBuJe8blIl
-
-> 原文出處：[https://www.threads.com/share/BBuJe8blIl](https://cofacts.tw/article/xtwq3kijb60o)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

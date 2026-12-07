@@ -1,3 +1,29 @@
+## 甘比亚大选　现任总统巴罗赢得第3任期
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497464.jpg%3Fver%3Df52e94cb&q=75)
+
+（法新社甘比亚班竹6日电） 西非国家甘比亚选举委员会宣布，总统巴罗今天以39%的得票率赢得第3个任期，获得新的民意授权，在执政10年后继续掌权。
+
+独立选举委员会（Independent Electoral Commission）主席柯里（Joseph Colley）在这场7人角逐的选举结束后告诉记者：「本人在此宣布，巴罗（Adama Barrow）正式当选甘比亚共和国总统。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+失业、移民、贪腐及总统任期限制等都是影响选民投票意向的议题。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[甘比亚大选　现任总统巴罗赢得第3任期](https://www.swissinfo.ch/chi/%e7%94%98%e6%af%94%e4%ba%9a%e5%a4%a7%e9%80%89%e3%80%80%e7%8e%b0%e4%bb%bb%e6%80%bb%e7%bb%9f%e5%b7%b4%e7%bd%97%e8%b5%a2%e5%be%97%e7%ac%ac3%e4%bb%bb%e6%9c%9f/92497477)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 伊朗首度准许女性申请机车驾照　但上路仍得戴头巾
 
 *2026-12-06*
@@ -7,6 +33,8 @@
 （法新社德黑兰6日电）    伊朗警方首长今天表示，该国女性如今可以申请机车驾照，这是首度开放女性申请，但必须遵守当地服装规定佩戴头巾。
 
 法新社报导，伊朗法律并未明文禁止女性骑乘机车或速克达，但直到现在，驾照都只核发给男性。这使女性处于法律灰色地带，即使事故并非她们的过失，她们也经常被追究责任。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 官媒伊朗通讯社（IRNA）报导，伊朗警察首长拉丹（Ahmad-Reza Radan）今天指出，在法律中的矛盾之处解决后，「如今已不再有任何法律上的禁令」。
 
@@ -79,6 +107,8 @@
 （法新社梵蒂冈市6日电） 罗马天主教教宗良十四世（Pope Leo XIV）今天呼吁，应紧急向加萨流离失所的平民提供人道援助，当地民众正面临豪雨及洪水。他也再次呼吁在乌克兰实现和平。
 
 法新社报导，教宗在圣伯多禄广场（St. Peter’s Square）诵读完三钟经（Angelus Prayer）表示：「加萨走廊再度遭洪水侵袭，当地平民本已处于极度匮乏。我向许多流离失所者致上关怀，并呼吁各方提供适当且紧急的人道援助。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 教宗说，与此同时，近日在乌克兰，「许多人在从事日常活动时遭到攻击」，「无论基于什么理由，都不能合理化针对平民的暴力与攻击」。
 
@@ -584,8 +614,6 @@
 
 伊朗经常攻击这一带海域的船只，试图封锁商业航运；美军则以持续封锁伊朗港口作为回应。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 英国海事贸易行动办公室（UKMTO）表示，一艘船今天稍早在阿曼湾遭「不明投射物」击中并起火，火势目前已扑灭。
 
 该机构指出：「所有船员平安无虞，目前未接获环境受影响的通报。」
@@ -617,8 +645,6 @@
 （法新社奎达市5日电）    巴基斯坦俾路支省省长今天表示，分离主义武装分子袭击该国西南部一处矿场并引发交火，目前至少造成5人死亡、14人受伤，另有约24人仍遭挟持，其中包括数名外籍人士；安全部队则已救出950人。
 
 俾路支省（Balochistan）省长巴格提（Sarfraz Bugti）在社群媒体发布声明指出，加拿大巴瑞克矿业公司（Barrick Mining Corporation）营运的雷科迪克（Reko Diq）矿场遇袭，有1名安全人员与4名平民丧生，另有4名安全人员及10名平民受伤。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 巴格提谈到，另有3名武装分子遭击毙。他补充，为确保人质获释而展开的安全行动仍在进行，约24名人质中包括数名外籍人士。安全部队已救出950人，其中也包括外籍公民。
 
@@ -684,8 +710,6 @@
 
 川普在自家社群平台「真实社群」（Truth Social）发表这项人事公告时写道：「麦克（瓦尔兹）在各个层面都表现杰出，我毫不怀疑他将成为一名真正伟大的新闻秘书，追随李威特（Karoline Leavitt）等前任的脚步，他们都表现得非常出色。」
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 川普表示，瓦尔兹将于明年1月1日履新，并补充说驻联合国大使的接任人选「将在适当时机公布」。
 
 曾任联邦众议员与特种部队军官的瓦尔兹，于2025年1月加入川普政府担任国家安全顾问，但任期不到4个月。
@@ -747,8 +771,6 @@
 （法新社巴黎4日电）    俄罗斯当局今天因一份英法领袖通话逐字稿召见两国大使，英法痛批这份文件是伪造，并指责俄罗斯使出「拖延战术」，藉此转移外界对乌克兰和平努力的注意力。
 
 这份所谓的逐字稿声称，法国总统马克宏（Emmanuel Macron）与英国首相柏南（Andy Burnham）在通话中谈及一项延长乌克兰战争的阴谋。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 然而，英法两国直指这份文本是「拙劣的假讯息企图」。这份文本近日似乎最早以日文在网路上出现，随后才被俄罗斯媒体与社群平台转传。
 
@@ -865,29 +887,3 @@
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
 > 原文出處：[美众院情委会主席：黄仁勋10日将出席闭门听证会](https://www.swissinfo.ch/chi/%e7%be%8e%e4%bc%97%e9%99%a2%e6%83%85%e5%a7%94%e4%bc%9a%e4%b8%bb%e5%b8%ad%ef%bc%9a%e9%bb%84%e4%bb%81%e5%8b%8b10%e6%97%a5%e5%b0%86%e5%87%ba%e5%b8%ad%e9%97%ad%e9%97%a8%e5%90%ac%e8%af%81%e4%bc%9a/92490199)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 川普前国安顾问波顿遭判6个月徒刑　川普称罪有应得
-
-*2026-12-04*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92489812.jpg%3Fver%3Dada066a6&q=75)
-
-（法新社美国格林贝4日电）    曾在美国总统川普第一任期担任国家安全顾问、后来成为川普批评者的波顿因不当处理机密资讯，今天遭判处6个月有期徒刑。川普对判决表示欢迎，还发文痛批波顿是「彻头彻尾的卑鄙小人」，并称他没有好好为美国服务，应当承担后果。
-
-美国有线电视新闻网（CNN）及其他媒体指出，检方原本要求对78岁的波顿（John Bolton）判处5年徒刑，波顿的辩护律师则向法官西奥多．庄（Theodore Chuang）请求判处缓刑。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-川普在自家社群媒体平台「真实社群」（Truth Social）发文指出：「约翰?波顿是个彻头彻尾的卑鄙小人，因为多项不当行为，已被判处6个月有期徒刑，并被要求支付225万美元罚款，此外还将被剥夺所有退休福利。」
-
-川普说：「他没有好好为我们的国家服务，而当你没有尽到职责时，就应该承受这样的结果。」（编译：徐睿承）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[川普前国安顾问波顿遭判6个月徒刑　川普称罪有应得](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e5%89%8d%e5%9b%bd%e5%ae%89%e9%a1%be%e9%97%ae%e6%b3%a2%e9%a1%bf%e9%81%ad%e5%88%a46%e4%b8%aa%e6%9c%88%e5%be%92%e5%88%91%e3%80%80%e5%b7%9d%e6%99%ae%e7%a7%b0%e7%bd%aa%e6%9c%89%e5%ba%94%e5%be%97/92489825)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
