@@ -138,9 +138,12 @@ def worker_count(total):
     override = os.environ.get("RSS_WORKERS", "").strip()
     if override.isdigit() and int(override) >= 1:
         return max(1, min(int(override), max(total, 1)))
-    if total <= 1 or not detect_free_threading():
+    if total <= 1:
         return 1
-    return min(8, max(2, total // 10))
+    if detect_free_threading():
+        return min(8, max(2, total // 10))
+    # GIL 已啟用（lxml 等未宣告 free-threading safe）：threads 對齊 CPU 核心，I/O 等待照樣釋放 GIL
+    return max(1, min(os.cpu_count() or 4, total))
 
 
 def _handle_sigterm(signum, frame):
@@ -235,6 +238,7 @@ IMAGE_RECORDS = []
 IMAGE_FAILURES = []
 STALE_URLS = []
 COUNTERS = {"total": 0, "changed": 0, "http_revalidated": 0, "http_from_cache": 0, "stale_served": 0}
+_PENDING = {"n": 0}
 
 
 def _parse_date(raw):
@@ -663,6 +667,10 @@ async def _worker_main(worker_index, chunk):
                         "error": f"{type(exc).__name__}: {exc}",
                     })
                 log("⚠️", f"文章處理失敗 {item['link']}（{type(exc).__name__}: {exc}）")
+            with stats_lock:
+                _PENDING["n"] -= 1
+                pending = _PENDING["n"]
+            log("⏳", f"剩 {pending} 篇待抓（{SOURCE}）｜{item['title'][:40] or item['link']}")
 
 
 def _thread_worker(worker_index, chunk):
@@ -916,6 +924,7 @@ def main():
         else:
             items = items[:MAX_ITEMS]
         log("✅", f"共取得 {len(items)} 篇文章")
+        _PENDING["n"] = len(items)
         workers = worker_count(len(items))
         if workers > 1:
             log("🧵", f"自由執行緒模式：{workers} 條 worker threads，每條獨立 event loop＋httpx client")
