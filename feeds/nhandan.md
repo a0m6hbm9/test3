@@ -542,11 +542,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75)
 
-2026年12月04日星期五 10:35
+2026年12月07日星期一 13:18
 
-金瓯省成功转移处理3枚总重近1吨的遗留炸弹
+500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士
 
-金瓯省军事指挥部工兵力量12月3日下午成功处置并安全转移了3枚战争遗留炸弹。
+搜寻战争中越南失踪人员的努力不仅具有深远的人道主义意义，帮助各家庭找回牺牲亲人的信息和遗物，还有助于抚平战争留下的创伤、增进相互理解并推动越美合作关系发展。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -560,11 +560,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年11月23日星期一 19:40
+2026年11月20日星期五 15:43
 
-数字化转型为中小企业进入核心价值链开辟道路
-
-在全球供应链重构背景下，越南迎来提升工业地位的重要机遇。但若继续沿用以单个项目为主的外商直接投资（FDI）引资模式，国内中小企业将难以摆脱低附加值代工环节。发展产业集群、提升管理标准、借助企业资源计划系统（ERP）推进数字化转型以及加大对精密零部件领域的投资力度成为国内企业提升价值链地位的重要方向。
+11月19日下午，胡志明市贸易与投资促进中心（ITPC）举办题为“从战略基础设施和数字化转型到构建可持续投资生态系统”的2026年胡志明市—新加坡投资促进会议。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -578,11 +576,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年12月07日星期一 13:34
+2026年11月25日星期三 23:36
 
-从ISOM到APEC 2027：拓展嘉莱省合作与发展新空间
+APEC 2027：越南参与亚太区域治理、塑造合作议程的重要契机
 
-2027年亚太经合组织（APEC）非正式高官会（ISOM）将在嘉莱省举行，标志着2027 APEC越南年的开端。值此机会，越通社记者对越共中央委员、嘉莱省委副书记、省人民委员会主席范英俊进行了采访。
+随着在深圳举办的亚太经合组织（APEC）第三十三次领导人会议落幕，越南正式接过东道主接力棒，将主办2027年APEC全年系列会议及领导人会议。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -596,9 +594,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月07日星期一 18:09
+2026年11月29日星期日 21:37
 
-此次活动是一次务实的文化外交和民间交流活动，有助于在年轻一代中培育友谊，进一步深化越古特殊关系。
+推动首都文化产业发展：盘活资源，拓展创意空间
+
+为了实施第80号决议，河内市委已签发第08号行动计划，其中明确文化发展方向，将文化发展与体制创新、社会资源动员、技术应用和创意空间拓展相结合，逐步形成具有较强竞争力、达到区域水平的文化产业生态系统。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -626,9 +626,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGrIWCR_0GCtoyzxT9_vGt3jpkHBZ4u9oDwd38aizhwgA%2Fvideoframe-11453.png.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -642,9 +644,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年11月06日星期五 20:25
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+河内市坚持实现地区生产总值增长11%以上的目标【视频】
+
+河内市人民委员会主席近日签发行动计划，落实越共河内市委员会第32号决议，力争2026年全年地区生产总值增长11%以上。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -658,9 +662,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGyC5o4UuGcPDP1mJgGffPb45v8mTRNo4kf2WHw_Z0t-Q%2Fvideoframe-48606.png.webp&q=75)
 
-2026年11月09日星期一 18:09
+2026年11月03日星期二 10:06
 
-捷克民众在2026—2027年圣诞节和新年假期期间前往远途目的地旅游的需求持续增长，其中，越南、泰国和桑给巴尔日益受到关注。值得注意的是，前往河内的航班受到的关注度同比增长47%。
+越南北部山区各省的社区旅游和乡村旅游取得积极进展，已成为推动农村经济发展的重要方向。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -674,9 +678,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULsjZv7NpjH_j9igkhCbKh2-ry1-kH16be-8fDOypnOBHWezJBpZr_4m8Np3BCfgCgn-oJDRa8DENpxTrjPgc-6%2F704154-7fe2fc7c7a464274a8caaf4c17b93056.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年05月11日星期一 13:10
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+据越南财政部统计局数据，2026年4月，越南工业生产指数环比增长3%，同比增长近10%。累计今年前四个月，工业全行业增长9.2%，显示出生产领域的稳步复苏与扩张态势。
 
 > 原文出處：[“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】](https://cn.nhandan.vn/article-post162042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -828,9 +832,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年12月02日星期三 23:34
+2026年06月04日星期四 20:14
 
-应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
+越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
+
+值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -860,9 +866,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqW7qxnBB3dpMO5Mrn0BmCvagAx4Hwl2eFU3gaqYfcCciBgKl8RaQ3F0fBYquRWzhheX4ksIpd5msWgn8BJu8R90dMimEn_qYGTx9VZsLvWbJdWqTktBlXM_aTDIScNhkfsXtZO9ogFxJwPIZFiWr_X%2Fpotal-80-nam-hien-phap-viet-nam-thuong-ton-hien-phap-phap-luat-trong-ky-nguyen-moi-stand.jpg.webp&q=75)
 
-2026年12月02日星期三 23:34
+2026年06月04日星期四 20:14
 
-应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
+越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
+
+值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
 
 > 原文出處：[越共中央总书记、国际主席苏林：尊崇宪法和法律——推动国家发展的建设性动力](https://cn.nhandan.vn/article-post162459.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1004,10 +1012,10 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0-Xf3PQa3wvSspn3RknvYq%2F01.jpg.webp&q=75)
 
-2026年12月07日星期一 13:18
+2026年12月04日星期五 10:35
 
-500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士
+金瓯省成功转移处理3枚总重近1吨的遗留炸弹
 
-搜寻战争中越南失踪人员的努力不仅具有深远的人道主义意义，帮助各家庭找回牺牲亲人的信息和遗物，还有助于抚平战争留下的创伤、增进相互理解并推动越美合作关系发展。
+金瓯省军事指挥部工兵力量12月3日下午成功处置并安全转移了3枚战争遗留炸弹。
 
 > 原文出處：[宣光省加强保障游客交通安全](https://cn.nhandan.vn/article-post163843.html)｜授權：版權屬越南人民報（Nhan Dan）所有

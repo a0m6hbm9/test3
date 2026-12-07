@@ -1,13 +1,3 @@
-## Hospitals given two years to eradicate corridor care
-
-*2026-12-07*
-
-Health secretary brings forward deadline to end practice of treating patients in makeshift areas.
-
-> 原文出處：[Hospitals given two years to eradicate corridor care](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
 
 *2026-12-07*
@@ -28,13 +18,23 @@ Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a governm
 
 
 ---
-## Zelensky warns UK that Russia 'hates you'
+## Hospitals given two years to eradicate corridor care
 
 *2026-12-07*
 
-During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.
+Health secretary brings forward deadline to end practice of treating patients in makeshift areas.
 
-> 原文出處：[Zelensky warns UK that Russia 'hates you'](https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hospitals given two years to eradicate corridor care](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## PM calls for end to 'brutal' Ukraine war ahead of meeting Zelensky in London
+
+*2026-12-07*
+
+The prime minister will also confirm details of a new package of Storm Shadow long-range missiles.
+
+> 原文出處：[PM calls for end to 'brutal' Ukraine war ahead of meeting Zelensky in London](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,23 +58,13 @@ The comments follow a statement by OpenAI and Anthropic that their AI models fou
 
 
 ---
-## Stonehenge to hold weddings inside stone circle from 2027
+## Elon Musk's Tesla and SpaceX call off talks over mega-merger
 
 *2026-12-07*
 
-English Heritage will open bookings for weddings at Stonehenge from January.
+A combination of the two companies would have marked one of the largest mergers in history.
 
-> 原文出處：[Stonehenge to hold weddings inside stone circle from 2027](https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Sports Personality of the Year shortlist announced
-
-*2026-12-07*
-
-Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.
-
-> 原文出處：[Sports Personality of the Year shortlist announced](https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Elon Musk's Tesla and SpaceX call off talks over mega-merger](https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,13 +88,13 @@ A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo
 
 
 ---
-## Search for MH370 plane which vanished 12 years ago resumes as families cling to hope
+## Pickford fined £86k for careless driving in Lamborghini
 
 *2026-12-07*
 
-The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.
+Everton and England goalkeeper Jordan Pickford has admitted driving without due care and attention.
 
-> 原文出處：[Search for MH370 plane which vanished 12 years ago resumes as families cling to hope](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Pickford fined £86k for careless driving in Lamborghini](https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -128,13 +118,13 @@ Parents tell BBC News how a reading project is helping their children's chances 
 
 
 ---
-## What the full unredacted report reveals about Man City's financial rule breaches
+## The six 2026 champions who make up shortlist for Sports Personality of the Year
 
-*2026-12-06*
+*2026-12-07*
 
-A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.
+Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.
 
-> 原文出處：[What the full unredacted report reveals about Man City's financial rule breaches](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The six 2026 champions who make up shortlist for Sports Personality of the Year](https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -148,6 +138,16 @@ Sophie is one of a rising number of younger people being diagnosed with bowel ca
 
 
 ---
+## What do Australian teenagers think of the social media ban one year on?
+
+*2026-12-07*
+
+The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.
+
+> 原文出處：[What do Australian teenagers think of the social media ban one year on?](https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Are you already spending too much? Here's how to stop
 
 *2026-12-07*
@@ -158,6 +158,16 @@ Sticking to a budget doesn't mean missing out and three experts share their tips
 
 
 ---
+## Harry Potter stars on 'surreal' time filming new TV series
+
+*2026-12-07*
+
+Dominic McLaughlin, Arabella Stanton and Alastair Stout speak to BBC Newsround about the new TV series.
+
+> 原文出處：[Harry Potter stars on 'surreal' time filming new TV series](https://www.bbc.co.uk/news/videos/cwm2m904m031o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Hamilton, Leclerc and the question that hangs over Ferrari
 
 *2026-12-07*
@@ -165,6 +175,26 @@ Sticking to a budget doesn't mean missing out and three experts share their tips
 No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?
 
 > 原文出處：[Hamilton, Leclerc and the question that hangs over Ferrari](https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Stonehenge to hold weddings inside stone circle from 2027
+
+*2026-12-07*
+
+English Heritage will open bookings for weddings at Stonehenge from January.
+
+> 原文出處：[Stonehenge to hold weddings inside stone circle from 2027](https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Search for MH370 plane which vanished 12 years ago resumes as families cling to hope
+
+*2026-12-07*
+
+The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.
+
+> 原文出處：[Search for MH370 plane which vanished 12 years ago resumes as families cling to hope](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,16 +228,6 @@ Airlines are struggling with a deep and sustained rise in fuel costs triggered b
 
 
 ---
-## Bomb squad called after suspicious package sent to barracks
-
-*2026-12-07*
-
-The package is thought to be similar to explosive devices sent to properties in Northern Ireland.
-
-> 原文出處：[Bomb squad called after suspicious package sent to barracks](https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Community mourns boy, 4, found dead in pond
 
 *2026-12-07*
@@ -215,6 +235,16 @@ The package is thought to be similar to explosive devices sent to properties in 
 Surrey Police say the death at Bellfields, Guildford, is being treated as unexplained at this time.
 
 > 原文出處：[Community mourns boy, 4, found dead in pond](https://www.bbc.co.uk/news/articles/c65y1xg1vrlmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Only one train a week will stop at the UK's newest station - for now
+
+*2026-12-07*
+
+A new halt will be among the least served stations in the UK for the first few months of operation.
+
+> 原文出處：[Only one train a week will stop at the UK's newest station - for now](https://www.bbc.co.uk/news/articles/c6qx50j3r1g7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,13 +258,13 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-## Russell Crowe stars as betrayed Roman general in the historical epic
+## How did poison get into the drinks that killed a couple in Vietnam?
 
-*2026-11-27*
+*2026-12-05*
 
-A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winning epic
+How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
 
-> 原文出處：[Russell Crowe stars as betrayed Roman general in the historical epic](https://www.bbc.co.uk/iplayer/episode/m0026dmm/gladiator?at_mid=h97xnymUGq&at_campaign=Gladiator&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0026dmm&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[How did poison get into the drinks that killed a couple in Vietnam?](https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_bbc_team=BBC)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -258,23 +288,23 @@ Six contenders are shortlisted for the BBC's Sports Personality of the Year awar
 
 
 ---
-## Extraordinary era is over - but Arsenal set pace in throwback season
+## Genge's rampage, Steward's solace and Englefield's excellence - Prem talking points
 
-*2026-12-06*
+*2026-12-07*
 
-An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.
+England stars Ellis Genge and Freddie Steward impressed on their return to domestic action, while Gloucester and Caolan Englefield's fast start continues
 
-> 原文出處：[Extraordinary era is over - but Arsenal set pace in throwback season](https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Genge's rampage, Steward's solace and Englefield's excellence - Prem talking points](https://www.bbc.co.uk/sport/rugby-union/articles/cm4gn568696jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## The powerful figures and detail behind Man City deception - over 958 pages
+## The young Lionesses with a point to prove before Brazil 2027
 
-*2026-12-06*
+*2026-12-07*
 
-BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.
+BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June.
 
-> 原文出處：[The powerful figures and detail behind Man City deception - over 958 pages](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The young Lionesses with a point to prove before Brazil 2027](https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -295,13 +325,3 @@ Nick Kyrgios denies allegations by Pat Cash that he subjected a female tennis pl
 No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?
 
 > 原文出處：[Hamilton, Leclerc and the question that hangs over Ferrari](https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## The young Lionesses with a point to prove before Brazil 2027
-
-*2026-12-07*
-
-BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June.
-
-> 原文出處：[The young Lionesses with a point to prove before Brazil 2027](https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

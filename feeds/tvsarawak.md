@@ -252,30 +252,28 @@ C组（10-12岁） 冠军：何睿思 亚军：陈宁怡 季军：Agnes Bong Jin
 
 
 ---
-## AirBorneo teliti tambah penerbangan Limbang, kerjasama Royal Brunei Airlines - TVS
+## Penduduk DUN Balai Ringin harap kemudahan asas diberi perhatian - TVS
 
 *2026-12-06*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX3-PREMIER-RANGAU-VALLEY-LIMBANG-20261206-YAZID.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-22.09.24.jpeg&q=75)
 
-LIMBANG, 6 Dis: Cadangan menambah kekerapan penerbangan AirBorneo bagi laluan Limbang akan diteliti di peringkat lembaga pengarah syarikat penerbangan itu selepas kerja-kerja pembangunan Lapangan Terbang Limbang selesai.
+SERIAN, 6 Dis: Penduduk di beberapa kampung sekitar kawasan Dewan Undangan Negeri (DUN) Balai Ringin berharap isu kemudahan asas termasuk jalan raya, dewan komuniti dan bekalan air terus diberi perhatian bagi meningkatkan keselesaan serta kesejahteraan masyarakat setempat.
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, penilaian itu penting bagi menentukan kemampuan AirBorneo untuk menambah kekerapan penerbangan ke kawasan berkenaan.
+Tuai Rumah Lim Kampung Bayu Tumawai, Nila Basat berkata, antara keperluan utama penduduk ialah menaik taraf jalan masuk kampung yang masih sempit selain menyediakan dewan baharu untuk kegunaan bersama penduduk Kampung Bayu dan Kampung Bayu Tumawai.
 
-Menurutnya, cadangan yang dikemukakan calon GPS (DUN Bukit Kota) Datuk Dr Abdul Rahman Ismail itu akan dibawa oleh Pengerusi AirBorneo untuk dibincangkan di peringkat lembaga pengarah sebelum sebarang keputusan dibuat.
+“Penduduk kami ramai dan jalan raya untuk masuk ke kampung kami masih lagi sempit. Saiz balai raya kami juga kecil jadi kami ingin meminta kepada wakil rakyat untuk memperuntukkan sebuah balai ringin besar untuk dua buah kampung,” katanya ketika ditemui pemberita di balai raya di Kampung Tanah Mawang Menyang di sini, hari ini.
 
-“Pengerusi AirBorneo akan berbincang di peringkat lembaga untuk menilai sama ada kita dapat menambahkan penerbangan. Sekarang ini Lapangan Terbang Limbang masih dalam pembinaan. Selepas siap kelak, barulah kita menilai perkara itu,” katanya.
+Menurutnya, pembinaan dewan baharu yang boleh digunakan oleh kedua-dua kampung amat diperlukan, terutama apabila jumlah kenderaan semakin meningkat dan menyukarkan pergerakan penduduk, khususnya golongan warga emas.
 
-Beliau berkata demikian ketika ditemui media selepas Majlis Penyerahan Kunci Rumah Mampu Milik Rangau Valley, Limbang, hari ini.
+Sementara itu, Ketua Kampung Maong, Hajah Gunyang berkata, penduduk di kampung berkenaan masih berdepan masalah bekalan air yang memerlukan perhatian pihak berkaitan.
 
-Dalam perkembangan berkaitan, Abang Johari turut melihat potensi kerjasama antara AirBorneo dan Royal Brunei Airlines menerusi perkongsian kod penerbangan atau codeshare.
+“Masalah air ini sudah lama berlaku. Ada kalanya kami terpaksa menadah air hujan dan memohon bantuan bekalan daripada pihak Jabatan Bekalan Air Luar Bandar (JBALB),” katanya.
 
-Katanya, kedudukan Limbang yang hanya kira-kira 15 minit perjalanan dari Bandar Seri Begawan menerusi Jambatan Sungai Limbang membuka ruang kepada kerjasama lebih rapat antara kedua-dua syarikat penerbangan.
+Dalam pada itu, Ketua Kampung Tanah Mawang Menyang, Timi Umar berharap wakil rakyat terus memberi perhatian kepada keperluan kampung, khususnya bagi penduduk yang masih berdepan masalah.
 
-“Menerusi jambatan baharu kita dengan Bandar Seri Begawan hanya 15 minit. Jadi kita boleh bekerjasama, mungkin code-sharing antara AirBorneo dengan Royal Brunei Airlines,” ujarnya lagi.
+“Walaupun ada antara kita masih belum mendapat bantuan, saya berharap agar kita masih boleh mengundi wakil rakyat kita,” katanya.
 
-Pendekatan itu dilihat berupaya memperluas hubungan penerbangan serantau, sekali gus meningkatkan keberhubungan Limbang dengan Brunei dan destinasi lain.
+Beliau turut berharap penduduk tidak dilupakan dan keperluan yang telah dibangkitkan dapat diberi perhatian sekiranya wakil rakyat berkenaan terus mendapat mandat. – TVS
 
-Kedua-dua cadangan itu bagaimanapun masih di peringkat penelitian dan belum dimuktamadkan. – TVS
-
-> 原文出處：[AirBorneo teliti tambah penerbangan Limbang, kerjasama Royal Brunei Airlines - TVS](https://www.tvsarawak.my/2026/12/06/airborneo-teliti-tambah-penerbangan-limbang-kerjasama-royal-brunei-airlines/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Penduduk DUN Balai Ringin harap kemudahan asas diberi perhatian - TVS](https://www.tvsarawak.my/2026/12/06/penduduk-dun-balai-ringin-harap-kemudahan-asas-diberi-perhatian/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

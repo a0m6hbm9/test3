@@ -1,3 +1,23 @@
+## Nigeria is declared free of Ebola virus, WHO confirms
+
+*2026-12-07*
+
+The Nigerian government declared the country Ebola-free after 42 days had passed, the required monitoring period, without a new case of the disease.
+
+> 原文出處：[Nigeria is declared free of Ebola virus, WHO confirms](https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Malaysia begins deporting 1,450 Myanmar nationals
+
+*2026-12-07*
+
+Three Myanmar navy ships will carry people from a Malaysian naval base. Despite assurances that returns are voluntary, rights advocates say people sent back in an earlier operation were given no choice.
+
+> 原文出處：[Malaysia begins deporting 1,450 Myanmar nationals](https://www.dw.com/en/malaysia-begins-deporting-1-450-myanmar-nationals/a-80155639?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Ukraine: Zelenskyy to meet with UK's Andy Burnham in London
 
 *2026-12-07*
@@ -185,16 +205,6 @@ Officials have given details of Saturday's militant attack on a mine in Balochis
 Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is facing a multitude of challenges, particularly from China.
 
 > 原文出處：[German car industry lags in international comparison](https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Search resumes for missing MH370 plane, families say
-
-*2026-12-06*
-
-An undersea search effort to locate missing flight MH370 is set to resume on Sunday. The passenger jet disappeared from radar screens 12 years ago.
-
-> 原文出處：[Search resumes for missing MH370 plane, families say](https://www.dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -985,13 +995,3 @@ German businesses are optimistic about Africa, but Berlin's cautious approach to
 The player widely seen as Germany's biggest ice hockey talent to come along in years is leaving the country's top professional league for Canada – changing tracks in his bid to make it to the NHL.
 
 > 原文出處：[Ice hockey prospect Max Calce follows Leon Draisaitl's path, leaving Mannheim for Canada](https://www.dw.com/en/ice-hockey-prospect-max-calce-follows-leon-draisaitl-s-path-leaving-mannheim-for-canada/a-80049458?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Climate loss and damage fund exists, but the money doesn't
-
-*2026-11-25*
-
-Climate-vulnerable countries fought for years to create a loss and damage fund. Four years on, demand far outstrips funding, pledges are scarce, and disaster-hit nations are still waiting for support.
-
-> 原文出處：[Climate loss and damage fund exists, but the money doesn't](https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

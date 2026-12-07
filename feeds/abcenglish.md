@@ -1,3 +1,13 @@
+## Search for missing Malaysia Airlines flight MH370 resumes
+
+*2026-12-07*
+
+More than 12 years after MH370 vanished with 239 people on board, a deep-sea search has resumed in the southern Indian Ocean, with a $106 million payment on offer if the wreckage is found.
+
+> 原文出處：[Search for missing Malaysia Airlines flight MH370 resumes](https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Brick wall falls on popular Sydney cafe, cars during mid-morning rush
 
 *2026-12-07｜Eden  Regan*
@@ -235,13 +245,3 @@ A Canberra man who stabbed his mother 16 times has been found not guilty of atte
 Glenn Gary Cameron sexually assaulted eight women on nights between 1991 and 1993 after luring them to secluded areas in Moore Park and the inner west.
 
 > 原文出處：['Some kind of monster': Sydney serial rapist jailed for 34 years](https://www.abc.net.au/news/2026-12-07/glenn-gary-cameron-known-as-moore-park-rapist-jailed-34-years/107470878)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man charged with murder after human remains found in Victoria's south-east
-
-*2026-12-07｜Jarrod Whittaker*
-
-A 34-year-old man has been charged with one count of murder after human remains were found at a property south-east of Melbourne on Saturday.
-
-> 原文出處：[Man charged with murder after human remains found in Victoria's south-east](https://www.abc.net.au/news/2026-12-07/man-charged-with-murder-after-human-remains-found-lang-lang/107468800)｜授權：版權屬澳洲廣播公司（ABC）及公眾

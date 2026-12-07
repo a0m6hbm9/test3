@@ -1,3 +1,147 @@
+## 中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
+
+*2026-12-01*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
+
+中国外交部亚洲司司长Shen Minjuan近日在北京会见了巴基斯坦新任驻华大使Syed Ali Asad Gilani，双方就中巴双边关系及各领域合作进行了交流。
+
+Ali Asad表示，巴中关系独特而密切，两国宇航员成功开展联合航天飞行，充分体现了双方深厚的相互信任和密切合作。
+
+他希望两国继续深化各领域务实合作，推动中巴经济走廊（CPEC）建设取得更多进展。
+
+据中国外交部消息，Shen Minjuan向巴方介绍了中国共产党第二十届中央委员会第五次全体会议的指导原则。
+
+她表示，在两国领导人的战略引领下，中巴关系经受住了时间考验，取得了丰硕成果。
+
+Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领域的务实合作，共同推动构建更加紧密的中巴命运共同体。
+
+巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
+
+巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
+
+巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
+
+中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
+
+中巴经济走廊将深化巴基斯坦与中国在农业、矿业、工业及科技领域的合作：中国驻巴基斯坦大使
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-03-at-10.08.15-PM-1536x864-1.jpeg&q=75)
+
+2026年人民文化节展现巴基斯坦文化多样性人民音乐之夜令观众陶醉
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
+
+大使：中巴联合航天任务标志着双边战略合作的历史性里程碑
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
+
+总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
+
+> 原文出處：[中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani](https://chinese.app.com.pk/2026/12/07/35663/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+
+
+---
+## 巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
+
+*2026-12-01*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
+
+巴通社北京12月7日电 巴基斯坦费萨拉巴德农业大学孔子学院（CI-UAF）在喀喇昆仑国际大学（KIU）设立的教学点上周举办活动，感谢中国为巴基斯坦航天员提供前往中国天宫空间站的机会。这一事件成为巴基斯坦科学领域的历史性里程碑。
+
+活动指出，巴基斯坦航天员Zeeshan Ali在进入太空之前，曾在巴基斯坦的孔子学院学习中文。这一经历极大地鼓舞了巴基斯坦中文学习者，激发了学习中文的热情，吸引越来越多的人加入中文学习行列。
+
+喀喇昆仑国际大学校长顾问Syed Arif Hussain、国际事务办公室主任Sajjad Haider，以及70多名不同学科的负责人、教师和学生出席了活动。学生们用中文发表演讲，主题包括中巴友谊和中国国庆节。
+
+喀喇昆仑国际大学孔子学院教学点负责人Aziz Ahmed Jan也用中文发表讲话，强调孔子学院在语言和文化交流方面的重要作用。
+
+他表示，孔子学院是语言教学和文化交流的重要平台，有助于巴基斯坦青年更好地了解中国语言和文化，促进两国人民之间的交流与联系。
+
+他指出，语言是沟通的桥梁，掌握中文能够为巴基斯坦青年在教育、职业发展和跨文化合作方面创造更多机会。中国国际电视台（CEN）对此进行了报道。
+
+活动期间，一名孔子学院学生演唱了一首中文歌曲。学生们还引用《论语》中的名言，并在纸上写下感谢中国的句子，包括：“有朋自远方来，不亦乐乎？”以及“三人行，必有我师焉”，以此感谢中国帮助巴基斯坦打开太空探索的大门，并表达对中国这位良师益友的感激之情。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-03-at-10.08.15-PM-1536x864-1.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
+
+> 原文出處：[巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升](https://chinese.app.com.pk/2026/12/07/35660/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+
+
+---
+## 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
+
+*2026-12-01*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
+
+巴通社伊斯兰堡12月5日电 巴基斯坦总统周六对中国福建省福鼎市发生的严重隧道火灾表示深切悲痛。此次火灾造成宝贵生命损失。
+
+他向中国国家习主席及中国人民，特别是此次悲剧中失去亲人的遇难者家属，表达最深切的慰问。
+
+总统表示，巴基斯坦人民与中国兄弟姐妹感同身受，共同分担这一悲痛。
+
+他还表达了对伤者早日全面康复的祝愿，并重申巴基斯坦将在这一艰难时刻坚定地与中国站在一起。
+
+巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
+
+巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
+
+中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
+
+中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
+
+中巴经济走廊将深化巴基斯坦与中国在农业、矿业、工业及科技领域的合作：中国驻巴基斯坦大使
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-03-at-10.08.15-PM-1536x864-1.jpeg&q=75)
+
+2026年人民文化节展现巴基斯坦文化多样性人民音乐之夜令观众陶醉
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
+
+大使：中巴联合航天任务标志着双边战略合作的历史性里程碑
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
+
+总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
+
+> 原文出處：[巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼](https://chinese.app.com.pk/2026/12/07/35658/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
+
+
+---
 ## 巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
 
 *2026-12-01*
@@ -9,6 +153,18 @@
 外交部发言人在一份新闻稿中表示，两国领导人对巴基斯坦与埃及关系的积极发展势头表示满意，并重申致力于进一步加强双边合作。
 
 中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义
+
+巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
+
+中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
+
+巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
 
@@ -27,16 +183,6 @@
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
 
 总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75)
-
-阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAmbassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp&q=75)
-
-巴基斯坦敦促联合国安理会团结一致，制止胡塞武装跨境袭击，拯救也门于危机之中
 
 > 原文出處：[巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺](https://chinese.app.com.pk/2026/12/07/35654/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -64,6 +210,22 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 
 中巴经济走廊将深化巴基斯坦与中国在农业、矿业、工业及科技领域的合作：中国驻巴基斯坦大使
 
+巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
+
+中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
+
+巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
+
+巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-03-at-10.08.15-PM-1536x864-1.jpeg&q=75)
@@ -77,20 +239,6 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
 
 总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75)
-
-阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAmbassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp&q=75)
-
-巴基斯坦敦促联合国安理会团结一致，制止胡塞武装跨境袭击，拯救也门于危机之中
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FTatarstan.jpg&q=75)
-
-总理强调加强巴基斯坦与俄罗斯企业间联系和投资合作
 
 > 原文出處：[中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义](https://chinese.app.com.pk/2026/12/07/35650/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -146,6 +294,10 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 
 他表示，中巴战略伙伴关系将继续创造新的机遇，改善民众生活，并进一步巩固两国源远流长的传统友谊。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
@@ -157,10 +309,6 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75)
 
 > 原文出處：[中巴经济走廊将深化巴基斯坦与中国在农业、矿业、工业及科技领域的合作：中国驻巴基斯坦大使](https://chinese.app.com.pk/2026/12/04/35648/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -244,6 +392,10 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 
 大使表示，自2012年中共十八大以来，习近平主席高度重视提升中国航天实力。习近平主席明确指出，“中国愿同国际社会加强合作，和平探索、开发和利用外层空间，使太空探索及其技术进步为建设更加美好的未来做出贡献。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
@@ -255,141 +407,5 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-03-at-10.08.15-PM-1536x864-1.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75)
 
 > 原文出處：[大使：中巴联合航天任务标志着双边战略合作的历史性里程碑](https://chinese.app.com.pk/2026/12/04/35639/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
-
-
----
-## 总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
-
-*2026-12-01*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
-
-巴通社莫斯科12月1日电巴基斯坦和俄罗斯联邦周二表示，双方决心进一步扩大在贸易、农业、能源、钢铁、工程和教育等各领域的双边合作，并承诺将双边关系发展为强有力的经济伙伴关系。
-
-总理与俄罗斯总统弗拉基米尔·普京在莫斯科举行会晤，双方讨论了双边关系与合作，并承诺扩大在贸易、教育和多边外交领域的合作。
-
-总理在开幕致辞中感谢俄罗斯总统并向双方代表团成员致以问候，他表示很高兴访问俄罗斯首都，并强调需要将双边关系发展为经济合作，称之为“双赢”。
-
-总理夏巴兹·夏巴兹·谢赫巴兹携副总理兼外交部长穆罕默德·伊沙克·达尔参议员、陆军参谋长兼国防军总司令赛义德·阿西姆·穆尼尔元帅及其他代表团成员访问俄罗斯。
-
-巴基斯坦总理向俄罗斯总统发出邀请，希望他能在方便的时候对巴基斯坦进行双边访问，并出席明年在伊斯兰堡举行的上海合作组织峰会。总理还请求俄罗斯在峰会举办方面提供指导和支持。
-
-普京总统对巴基斯坦总理的来访表示欢迎，感谢他接受俄罗斯的邀请并率领庞大的代表团出访，并表示希望此次访问取得丰硕成果。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-03-at-10.08.15-PM-1536x864-1.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75)
-
-> 原文出處：[总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系](https://chinese.app.com.pk/2026/12/04/35636/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
-
-
----
-## 阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
-
-*2026-12-01*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75)
-
-巴通社伊斯兰堡12月3日电 中国国际新闻传播中心媒体研究员穆罕默德·扎米尔·阿萨迪周四表示，加强巴基斯坦、俄罗斯和伊朗之间的经济合作可以促进区域贸易，吸引投资，改善互联互通，为共同经济增长和发展创造新的机遇。
-
-他在接受巴基斯坦通讯社采访时表示，加强三国之间的经济伙伴关系不仅可以扩大区域贸易，还可以为共同发展和繁荣开辟新的途径。
-
-阿萨迪指出，巴基斯坦、俄罗斯和伊朗在该地区具有重要的地理和经济地位，加强三国合作有助于增强区域经济实力。通过加强贸易关系、促进商业活动和开展联合经济项目，三国可以相互借鉴彼此的市场和经济潜力。
-
-他观察到，在全球经济格局不断变化的情况下，区域合作、贸易多元化和扩大经济伙伴关系比以往任何时候都更加重要。巴基斯坦、俄罗斯和伊朗之间牢固的经济联系可以开辟新的贸易路线，为商界创造更广阔的机遇。
-
-他表示，三国在能源、农业、工业、交通运输、物流和基础设施等多个领域拥有巨大的合作潜力。在这些领域开展联合行动，既能提升贸易额，又能促进工业发展、技术交流和投资。
-
-阿萨迪强调，区域互联互通和高效贸易走廊的建设对巴基斯坦及该地区其他国家至关重要。改善陆路和贸易联系有助于货物流通，降低企业成本，并拓展区域市场。
-
-他指出，巴基斯坦凭借其战略地理位置，有潜力在加强南亚、中亚和西亚之间的贸易联系方面发挥重要作用。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-03-at-10.08.15-PM-1536x864-1.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAmbassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FTatarstan.jpg&q=75)
-
-> 原文出處：[阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通](https://chinese.app.com.pk/2026/12/04/35632/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
-
-
----
-## 总理呼吁加强巴基斯坦与俄罗斯的双边贸易
-
-*2026-12-01*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75)
-
-巴通社伊斯兰堡12月2日电 巴基斯坦总理穆罕默德·夏巴兹·谢里夫周三强调，有必要扩大与俄罗斯联邦的双边贸易。他指出，目前的贸易额应该反映出两国在各个领域共享的巨大经济潜力。
-
-在莫斯科与俄罗斯总理米哈伊尔·米舒斯京举行的代表团级别会晤中，总理在会谈中表示，两国的双边贸易额并未反映出双方真正的经济实力。此次会晤在巴基斯坦国家电视台播出。
-
-他补充说：“俄罗斯在能源领域拥有无限的经济潜力，包括原油、天然气和液化天然气；当然，在农业、畜牧业、人工智能、信息技术以及铁路和公路交通方面也潜力巨大。”
-
-谢里夫总理赞扬了普京总统提出的国际南北走廊倡议，并表示巴基斯坦完全支持这一愿景，同时希望两国能够为尽快启动铁路连接做出不懈努力。
-
-巴基斯坦敦促联合国安理会团结一致，制止胡塞武装跨境袭击，拯救也门于危机之中
-
-阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
-
-巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
-
-巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
-
-巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
-
-中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
-
-中巴经济走廊将深化巴基斯坦与中国在农业、矿业、工业及科技领域的合作：中国驻巴基斯坦大使
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-03-at-10.08.15-PM-1536x864-1.jpeg&q=75)
-
-2026年人民文化节展现巴基斯坦文化多样性人民音乐之夜令观众陶醉
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
-
-大使：中巴联合航天任务标志着双边战略合作的历史性里程碑
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
-
-总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
-
-> 原文出處：[总理呼吁加强巴基斯坦与俄罗斯的双边贸易](https://chinese.app.com.pk/2026/12/03/35628/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有

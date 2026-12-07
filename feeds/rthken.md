@@ -1,3 +1,35 @@
+## Evening News on TV32 - Dec 7
+
+Top stories for Monday, Dec 7, 2026 <...
+
+Evening News on TV32 - Dec 7
+
+2026-12-07 HKT 20:26
+
+- Officials say the opening of the Kowloon Bay section of the Central Kowloon Bypass has been effective in diverting traffic. - No-showers will be barred from making new bookings to visit the Po Pin Chau trail from Christmas. - Around 33 people were hurt in a collision involving two KMB buses.
+
+Top stories for Monday, Dec 7, 2026
+
+> 原文出處：[Evening News on TV32 - Dec 7](https://news.rthk.hk/rthk/en/component/k2/1880632-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Police remove two cluster munition remnants
+
+Police remove two cluster munition remnants
+
+2026-12-07 HKT 20:21
+
+![The Urban Renewal Authority says no one was injured in the incident. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880631_1_L_20261207194534.jpg&q=75)
+
+The Urban Renewal Authority says no one was injured in the incident. File photo: RTHK
+
+Explosives officers removed two suspected cluster munition remnants found on Monday at a Sham Shui Po construction site, the Urban Renewal Authority (URA) said. The find came after earlier discoveries of shell fragments at the same site near Sham Shui Po Sports Ground. According to the URA, the contractor had been carrying out 3D underground scanning there as a precaution following the earlier finds. On Monday morning, workers noticed two cylinder-shaped objects at the edge of a pile of excavated soil. The URA said they resembled the cluster munition debris found at the site on November 27, prompting the contractor to alert police at about 2.30pm. Officers arrived and sealed off the area before calling in explosives specialists. At around 4.30pm, the Explosive Ordnance Disposal Bureau removed the two suspected cluster munition remnants along with 20 bullet heads. The cordon was then lifted. The URA said no one was injured in the incident.
+
+> 原文出處：[Police remove two cluster munition remnants](https://news.rthk.hk/rthk/en/component/k2/1880631-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Groundwork laid out for Muslim-friendly tourism push
 
 Groundwork laid out for Muslim-friendly tourism push
@@ -1713,41 +1745,3 @@ An Interpol official on Thursday cautioned against rapid technological advanceme
 Edited by Tony Sabine
 
 > 原文出處：[AI lowers entry barrier for cybercrime: Interpol](https://news.rthk.hk/rthk/en/component/k2/1880205-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Ukraine hits back at Russia after deadly Kyiv attack
-
-Ukraine hits back at Russia after deadly Kyiv attack
-
-2026-12-03 HKT 14:50
-
-![A police officer inspects a compound of the Ukrainian National Scientific Medical Library amid the latest Russian attack on Kyiv. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880186_1_L_20261203145056.jpg&q=75)
-
-A police officer inspects a compound of the Ukrainian National Scientific Medical Library amid the latest Russian attack on Kyiv. Photo: Reuters
-
-Kyiv launched hundreds of drones towards Russia overnight, a day after Moscow's strikes across Ukraine killed at least two dozen people. Both Ukraine and Russia have stepped up air attacks in recent months as the conflict between the two nations grinds through its fifth year. Russia shot down 918 Ukrainian drones overnight into Thursday across more than 20 of its regions and annexed Crimea, the defence ministry said in a statement. Moscow's mayor Sergei Sobyanin said 66 drones were destroyed near the capital. In the Rostov region bordering Ukraine more than 70 drones were shot down and suburban train services were disrupted, according to the regional governor, Yuri Slyusar. On Wednesday Russia carried out daytime strikes in Ukraine that killed at least 24 people, including 10 in Kyiv and six in Kharkiv, and damaged the German embassy, as well as a more than century-old theatre in Kyiv. Germany's Foreign Minister Johann Wadephul confirmed the damage to the German embassy in Kyiv, accusing Russia's President Vladimir Putin of "duplicity". Moscow has intensified its aerial bombardment of Ukraine as winter sets in, launching repeated strikes on the country's energy network and critical road infrastructure. US-led efforts to broker a peace deal remain deadlocked, nearly five years after fighting began in February 2022. Ukraine's National Opera suspended operations on Wednesday after the Russian strikes on the capital damaged the troupe's theatre and killed a member of the orchestra. The more than 150-year-old establishment has largely continued performing throughout the war. The company's artistic director Anatoly Solovyanenko said Oleksandr Yosypovych Melnyk, 80, who had played the double bass in the orchestra since 1980, was killed and several others injured in the attack. Interior Minister Ivan Vyhivskyi said "Russia hit busy streets and intersections, as well as pedestrian areas located near parks and hypermarkets". Several diplomatic properties have suffered light damage in Russian strikes, including the residence of the British ambassador this week. US Secretary of State Marco Rubio warned that there was a growing risk the conflict would spread, highlighting how missiles and drones had already landed in Poland and other countries. "When you add to that irregular activity, such as sabotage or potential assassinations or things of that nature, this is very, very dangerous," Rubio said. (AFP)
-
-Edited by Tony Sabine
-
-> 原文出處：[Ukraine hits back at Russia after deadly Kyiv attack](https://news.rthk.hk/rthk/en/component/k2/1880186-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Tech giants push for urgent advanced encryption takeup
-
-Tech giants push for urgent advanced encryption takeup
-
-2026-12-03 HKT 14:45
-
-![The call for organisations to adopt post-quantum cryptography follows a wave of cyberattacks. Illustration: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880179_1_L_20261203135029.jpg&q=75)
-
-The call for organisations to adopt post-quantum cryptography follows a wave of cyberattacks. Illustration: Reuters
-
-Jamie Clarke reports
-
-A coalition of US tech companies has issued an extraordinary late-night call for organisations to "accelerate the migration" to advanced encryption "as soon as possible," with one executive saying online: "Do not ignore this. Do not underestimate it." In messages posted online, OpenAI, Anthropic, and Cloudflare said they were among a group of big tech firms that were "urging organisations" to adopt post-quantum cryptography – a standard meant to resist potential efforts to decode data by advanced quantum computers – "and to accelerate the migration as soon as possible." Other signatories include Microsoft, Alphabet's Google, Oracle and Apple, according to the statements. Microsoft confirmed that it was among the signatories. Google, Oracle and Apple did not immediately return messages. The unusual joint statement follows a statement from the National Security Agency saying that unspecified discoveries by leading AI companies pose "a significant threat to ⁠cryptographic systems protecting sensitive information". On X, Cloudflare chief executive Matthew Prince said, "Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards." (Reuters)
-
-Edited by Tony Sabine
-
-> 原文出處：[Tech giants push for urgent advanced encryption takeup](https://news.rthk.hk/rthk/en/component/k2/1880179-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

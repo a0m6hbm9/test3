@@ -1,3 +1,85 @@
+## 东南亚最大波普艺术群展周五开幕 逾200件作品亮相国家美术馆
+
+*2026-12-07*
+
+从布满圆点的巨型南瓜、张嘴咆哮的漫画狗，到用胶带贴在墙上的香蕉，新加坡国家美术馆将在这个星期五（11日）举办东南亚规模最大的波普艺术群展，展出超过200件作品。
+
+展览名为《Pop after Pop: Art around Us》，将持续到明年4月4日。展览汇集超过100名艺术家的作品，其中超过六成参展艺术家来自东南亚。这也是首次有博物馆展览系统性地探讨波普艺术在东南亚的发展和影响。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fmaurizio_cattelan._comedian._2019._.jpg%3Fitok%3DSVOGrLrV&q=75)
+
+胶带贴香蕉作品。（图：意大利艺术家毛里齐奥·卡特兰）
+
+展出的代表作品包括美国著名波普艺术家安迪·沃霍尔（Andy Warhol）创作的毛泽东肖像、罗伊·利希滕斯坦（Roy Lichtenstein）的漫画狗作品，以及日本艺术家 草间弥生 （Yayoi Kusama）的黄色巨型南瓜。
+
+意大利艺术家毛里齐奥·卡特兰（Maurizio Cattelan）以胶带将香蕉贴在墙上的作品《喜剧演员》（Comedian），也将在明年1月首次在东南亚亮相。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fyayoi_kusama._great_gigantic_pumpkin._2011.jpg%3Fitok%3DOyd_dpha&q=35)
+
+黄色巨型南瓜。（图：日本艺术家草间弥生）
+
+此次展览除了呈现西方波普艺术的经典作品，也聚焦东南亚艺术家如何结合本地文化和社会背景，赋予这种艺术形式新的意义。
+
+例如，菲律宾艺术家Antipas Delotavo的作品，以巨大的可口可乐标志与劳动阶层人物形成强烈对比，反映消费文化对社会的影响。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fantipas_delotavo._itak_sa_puso_ni_mang_juan_dagger_at_the_heart_of_mang_juan._1978.jpg%3Fitok%3D_N1VQnrU&q=75)
+
+可口可乐标志与劳动阶层人物。（图：菲律宾艺术家Antipas Delotavo）
+
+本地艺术家黄汉明（Ming Wong）则通过手绘电影广告牌，将新加坡的电影文化与好莱坞元素结合，呈现不同文化之间的联系。
+
+波普艺术在上世纪50至60年代兴起于英国和美国，艺术家将广告、漫画、消费品和日常生活中的元素融入创作，打破传统艺术与流行文化之间的界限。
+
+展览分为“物品”、“城市”、“反思”和“大众”四大主题，探讨艺术家如何运用日常物品、都市景观、广告和大众媒体，表达对社会、政治及文化的看法。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fming_wong._life_of_imitation._2009.jpg%3Fitok%3DakanqN2G&q=75)
+
+Life of Imitation。（图：本地艺术家黄汉明）
+
+展览由新加坡国家美术馆策划，并同纽约所罗门·R·古根海姆基金会（Solomon R. Guggenheim Foundation）合作，展出部分来自该基金会收藏的作品。
+
+其他参展艺术家包括美国的罗伯特·劳森伯格（Robert Rauschenberg）和杰夫·昆斯（Jeff Koons）、英国的大卫·霍克尼（David Hockney），以及菲律宾的Ronald Ventura和印度尼西亚的FX Harsono等。
+
+展览将在美术馆多个展厅及公共空间举行，让访客在展厅之外也能欣赏艺术作品。
+
+美术馆也将在本月12日举办开幕周末活动，延长开放时间，并安排互动艺术体验和现场表演。
+
+新加坡公民和永久居民的特别展览门票为15元，外国居民和游客则为25元。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fphunk._peace._2026_1.jpg%3Fitok%3DSi07xZtH&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fmartha_rosler._red_stripe_kitchen_from_the_series_house_beautiful_bringing_the_war_home._c._1967-1972.jpg%3Fitok%3Dvui89eW3&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fronald_ventura._breath_-_anito_bart._c._2022.png%3Fitok%3DtOMMY08m&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fvu_dan_tan._suitcases_of_a_pilgrim._1996._1.jpg%3Fitok%3DmGbShITz&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fvu_dan_tan._suitcases_of_a_pilgrim._1996.jpg%3Fitok%3Dd9WR6Ti6&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Froy_lichtenstein._grrrrrrrrrrr._1965.jpg%3Fitok%3D_COuAGje&q=30)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fdavid_hockney._pool_made_with_paper_blue_ink_for_book._1980.jpg%3Fitok%3DacuP59MX&q=70)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Ftomas_vu._exhibition_view_of_blackstar_16_25_60._2022-2025.jpg%3Fitok%3DLbwWIcJn&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fdavid_hockney._lithograph_of_water_made_of_lines_and_a_green_wash._1978-1980.jpg%3Fitok%3Drz9urQpB&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fdavid_hockney._lithographic_water_made_of_lines_and_crayon._1978-1980.jpg.jpg%3Fitok%3D_4xxC_DJ&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Feisa_jocson._becoming_white._2018.jpg%3Fitok%3Dqc6K7Zvr&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fbarbara_kruger._untitled_money_money_money._2011.jpg%3Fitok%3DlsVUbkTW&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fandy_warhol._mao._1972.jpg%3Fitok%3DRP3vB8QS&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fdavid_hockney._afternoon_swimming._1979-1980.jpg%3Fitok%3DUbSyZ3ZO&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Falfonso_ossorio._12_67_animula._1967.jpg%3Fitok%3Dm8QvnnyW&q=75)
+
+> 原文出處：[东南亚最大波普艺术群展周五开幕 逾200件作品亮相国家美术馆](https://www.8world.com/singapore/national-gallery-pop-art-exhibition-1230-530pm-3362861)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元
 
 *2026-12-07*
@@ -184,12 +266,6 @@ Standard Chartered bank
 
 黄总理说，展览为国人提供了深入了解中华文化的机会，并希望大家踊跃前来参观，感受四大名著的魅力。
 
-![《三国演义》展区通过动画和投影技术，重现赤壁之战和猇亭之战等经典情节。（图：许凯菱）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_3.53.41_pm_1.jpeg%3Fitok%3D1B8jly9T&q=75)
-
-![在《水浒传》展区，公众可以通过数码装置认识40名好汉的性格与人物关系。（图：许凯菱）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_3.53.41_pm.jpeg%3Fitok%3DMIw1yUTj&q=75)
-
-![在《红楼梦》展区，公众可以走进以数码技术重现的大观园，通过互动投影探索小说中的诗词、象征意涵，以及对历史的评述。（图：许凯菱）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_3.53.58_pm.jpeg%3Fitok%3DbixBs8mI&q=75)
-
 这场名为《四大名著：经典再叙》的展览，汇集中国国家图书馆的41件珍贵馆藏，以及新加坡本地收藏的文学和历史资料。展品包括四大名著的早期版本、木刻版画、戏剧曲谱和连环图等，其中两件更是中国最高级别的一级文物。
 
 媒体日前受邀抢先参观展览。展览以《水浒传》、《西游记》、《三国演义》和《红楼梦》为主题，打造四个沉浸式故事空间，并分别以“义”“悟”“命”和“梦”四个汉字，概括每部小说的核心思想。
@@ -197,6 +273,12 @@ Standard Chartered bank
 新加坡国家图书馆展览部副处长锺尚宏接受媒体访问时解释，四大名著各有独特的思想内涵。国家图书馆希望通过一个具有代表性的汉字作为切入点，帮助公众掌握每部小说的主题，即使未曾读过原著，也能一窥经典文学的精髓。
 
 “四大名著每一本小说都是非常地独特的。每一部小说里面，它有一个中心思想，我们希望能够透过这个中心思想来介绍每一部小说，让读者能够比较容易明白这个小说的中心思想是什么，它的主题，它的故事是围绕在哪一些主题上面。所以即使是不熟悉这些四大名著的观众，也能够比较容易地来了解这些小说的内容。”
+
+![《三国演义》展区通过动画和投影技术，重现赤壁之战和猇亭之战等经典情节。（图：许凯菱）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_3.53.41_pm_1.jpeg%3Fitok%3D1B8jly9T&q=75)
+
+![在《水浒传》展区，公众可以通过数码装置认识40名好汉的性格与人物关系。（图：许凯菱）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_3.53.41_pm.jpeg%3Fitok%3DMIw1yUTj&q=75)
+
+![在《红楼梦》展区，公众可以走进以数码技术重现的大观园，通过互动投影探索小说中的诗词、象征意涵，以及对历史的评述。（图：许凯菱）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp_image_2026-12-07_at_3.53.58_pm.jpeg%3Fitok%3DbixBs8mI&q=75)
 
 锺尚宏指出，这些拥有数百年历史的经典文学作品，对现代读者，尤其是年轻一代而言，或许较为陌生。国家图书馆因此借助数码科技和多媒体装置，将书中的人物和情节转化为互动体验，拉近公众与经典文学之间的距离。
 
@@ -411,30 +493,6 @@ Samsung TV Plus目前拥有28个新闻及评论频道。
 三星发文告表示，引入CNA国际新闻频道将进一步丰富平台的新闻内容，让观众有更多机会接触优质新闻报道。
 
 > 原文出處：[CNA国际新闻频道登陆三星免费串流平台](https://www.8world.com/singapore/cna-international-now-available-on-samsung-tv-plus-3362756)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 忠邦城综合发展项目逐步成型 首阶段超市餐饮等四业者中标
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fchong_pang_city.jpeg%3Fitok%3DvHJCFdzE&q=75)
-
-忠邦城（Chong Pang City）。（图： Facebook/土地管理局）
-
-义顺忠邦城（Chong Pang City）综合发展项目逐步成型，首阶段四个单位的招标工作已完成。
-
-新加坡土地管理局（SLA）今天（7日）在社交媒体Facebook发文宣布以上消息，并表示首阶段四个单位分别由职总平价超市、舞蹈学校CSPBallet、麦当劳和意式连锁餐厅Saizeriya租用。
-
-土地管理局表示，将在下一阶段为最多九个单位招标，包括供餐饮和零售业者使用的空间。
-
-当局指出，新的商家将同长期扎根在忠邦区的商店、巴刹和小贩摊位相辅相成，为居民带来更多便利，也让社区更具活力和亲切感。
-
-“我们希望忠邦城不仅是购物和用餐的场所，也是一个让不同年龄层居民相聚、共度时光，并感受到归属感的地方。”
-
-Singapore Land Authority
-
-> 原文出處：[忠邦城综合发展项目逐步成型 首阶段超市餐饮等四业者中标](https://www.8world.com/singapore/chong-pang-city-new-offerings-next-phase-tender-3362556)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
