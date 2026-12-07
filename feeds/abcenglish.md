@@ -1,3 +1,53 @@
+## Community fights cost of living with subsidised groceries and cheap coffee
+
+*2026-12-07｜Aston Brown*
+
+The ABC Gives appeal is supporting Foodbank as more people struggle to put food on the table due to the rising cost of living.
+
+> 原文出處：[Community fights cost of living with subsidised groceries and cheap coffee](https://www.abc.net.au/news/2026-12-08/padstow-community-care-helps-cost-of-living-cheap-groceries/107469714)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Racism inquiry calls for national truth-telling process
+
+*2026-12-07｜Kirstie Wellauer and Dana Morse*
+
+The federal inquiry into racism against First Peoples has called for a national truth-telling process, stronger action to combat online hate and rising extremism threats and strategies to address racism in schools, hospitals and media.
+
+> 原文出處：[Breaking: Racism inquiry calls for national truth-telling process](https://www.abc.net.au/news/2026-12-08/racism-inquiry-calls-for-national-truth-telling-process/107473246)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Mother furious after baby killer gets parole 'on his first attempt'
+
+*2026-12-07｜Ashleigh Barraclough*
+
+Tasmanian man Daniel John Ridgers is set to be released on parole today, after three years in custody for causing a baby boy's death by dropping and shaking him.
+
+> 原文出處：[Mother furious after baby killer gets parole 'on his first attempt'](https://www.abc.net.au/news/2026-12-08/daniel-ridgers-release-prison-parole-dropping-shaking-baby-death/107472964)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Second tree poisoning attack suspected at popular Sunshine Coast shoreline
+
+*2026-12-07｜Owen Jacques*
+
+The Sunshine Coast Council says trees along the Dicky Beach shoreline appear to have been targeted with poison, the second such attack in recent months.
+
+> 原文出處：[Second tree poisoning attack suspected at popular Sunshine Coast shoreline](https://www.abc.net.au/news/2026-12-08/second-tree-poisoning-dicky-beach-sunshine-coast/107472946)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Centimetres from WBBL glory, Tahlia Wilson eyes baggy green
+
+*2026-12-07｜Kelly Fuller*
+
+Tahlia Wilson's WBBL season ended just shy of a remarkable rescue, but Alyssa Healy believes the wicketkeeper has what it takes for international cricket.
+
+> 原文出處：[Centimetres from WBBL glory, Tahlia Wilson eyes baggy green](https://www.abc.net.au/news/2026-12-08/tahlia-wilson-alyssa-healy-australian-selection-wbbl/107469844)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Jessica Rozen lost her innocence at Bondi. She can't get it back
 
 *2026-12-07｜Jessica Kidd and Danuta Kozaki*
@@ -8,13 +58,13 @@ A year on from the devastating Bondi terror attack, survivor Jessica Rozen says 
 
 
 ---
-## Backpacker bed shortage as Margaret River's summer rush begins
+## Margaret River's summer rush brings bed shortage and simmering frustrations
 
 *2026-12-07｜Gabrielle Becerra Mellet*
 
-As the summer rush to Margaret River begins, this travellers' paradise is again facing a shortage of beds and simmering local frustration with illegal camping.
+As the influx of summer visitors and backpackers hits Margaret River, this travellers' paradise is again facing a lack of beds and tensions over illegal camping.
 
-> 原文出處：[Backpacker bed shortage as Margaret River's summer rush begins](https://www.abc.net.au/news/2026-12-08/margaret-river-overflow-camp-backpackers/107472160)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Margaret River's summer rush brings bed shortage and simmering frustrations](https://www.abc.net.au/news/2026-12-08/margaret-river-overflow-camp-backpackers/107472160)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -98,13 +148,13 @@ Jana Stewart says record First Nations deaths in custody are "incredibly devasta
 
 
 ---
-## Live: NASA releases first spectacular images from Nancy Grace Roman telescope
+## Live: First stunning photos from NASA's 'next great observatory' released
 
-*2026-12-07｜Rudi Maxwell*
+*2026-12-07｜Rudi Maxwell, Genelle Weule, Jacinta Bowler, and Thomas Morgan*
 
 The refurbished former spy satellite, named after a trailblazing American astronomer, has been taking extraordinarily detailed, wide-angle pictures of the universe since being launched in August. Follow live.
 
-> 原文出處：[Live: NASA releases first spectacular images from Nancy Grace Roman telescope](https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: First stunning photos from NASA's 'next great observatory' released](https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -128,13 +178,13 @@ Leading psychiatrists, advocates and Australians with psychotic illness are call
 
 
 ---
-## Zelenskyy warns UK of Russian threat during London diplomatic push
+## Inside Zelenskyy's London briefing, he had a stark warning for Britain
 
 *2026-12-07｜Kathryn Diss and Thomas Morgan*
 
-The Ukrainian president meets Prince William and addresses the British parliament, but says stopping Vladimir Putin requires America to change course.
+In an exclusive Chatham House interview with just a handful of the world's media in the room, Ukrainian President Volodymyr Zelenskyy appealed for the United States to increase pressure on Russia to end its war — and had a stark warning for Britain.
 
-> 原文出處：[Zelenskyy warns UK of Russian threat during London diplomatic push](https://www.abc.net.au/news/2026-12-08/zelenskyy-warns-uk-russian-threat/107472668)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Inside Zelenskyy's London briefing, he had a stark warning for Britain](https://www.abc.net.au/news/2026-12-08/zelenskyy-warns-uk-russian-threat/107472668)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -195,53 +245,3 @@ Sniffer dogs Tarlie and Stan are being used to save some of Australia's most pri
 The BOM says calmer weather, and not disappointment with the new online offering, is behind the dramatic visitation drop-off.
 
 > 原文出處：[BOM blames 'quieter' weather, AI for massive website drop-off](https://www.abc.net.au/news/2026-12-08/bureau-of-meteorology-new-website-visits-down-326-million/107457012)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## NSW trial replaces police with mental health workers in crisis call-outs
-
-*2026-12-07｜Sean Tarek Goodwin*
-
-The model will be rolled out across parts of Greater Sydney, the Central Coast, the Hunter and the Illawarra.
-
-> 原文出處：[NSW trial replaces police with mental health workers in crisis call-outs](https://www.abc.net.au/news/2026-12-08/nsw-pilot-mental-health-workers-triple-zero-crisis-calls/107470682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Grid run mostly on renewables is cheapest 'if you care about net zero or not'
-
-*2026-12-07｜Nathan Morris and Tim Leslie*
-
-Australia's science agency and the energy market operator say renewable energy sources remain the cheapest way to build new electricity generation.
-
-> 原文出處：[Grid run mostly on renewables is cheapest 'if you care about net zero or not'](https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Why summer can be a triggering time for people with eating disorders
-
-*2026-12-07｜Amy Sheehan*
-
-Isabella says her eating disorder used to stop her from enjoying life over summer, and even in recovery it is still a triggering time.
-
-> 原文出處：[Why summer can be a triggering time for people with eating disorders](https://www.abc.net.au/news/2026-12-08/summer-care-eating-disorder-recovery/107322206)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Gifted' dog's remarkable talent for words
-
-*2026-12-07｜Jackie Dent*
-
-Billie can identify 70 toys by name, making her one of just 70 dogs worldwide recognised as a "gifted word learner", an extraordinary ability most dogs never acquire.
-
-> 原文出處：['Gifted' dog's remarkable talent for words](https://www.abc.net.au/news/2026-12-08/billie-australia-first-gifted-word-learner-dog/107409350)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Myth or fact? This quiz tests your health knowledge
-
-*2026-12-07｜Tegan Taylor and Shelby Traynor*
-
-You've probably come across a few claims that ring true, but are they? See if you can sort your medical facts from mythinformation in our quiz.
-
-> 原文出處：[Myth or fact? This quiz tests your health knowledge](https://www.abc.net.au/news/health/2026-12-08/medical-fact-versus-mythinformation-quiz/107313076)｜授權：版權屬澳洲廣播公司（ABC）及公眾

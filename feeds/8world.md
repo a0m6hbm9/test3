@@ -1,3 +1,35 @@
+## 约8.5万人兑换480万元保费折扣 支付终身健保保费
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F6179180255352917583.jpg%3Fitok%3DlBPylQuV&q=75)
+
+保健卫生部。（图：亚洲新闻台/Ili Nadhirah Mansor）
+
+用健康积分兑换终身健保计划（MediShield Life）保费折扣的试点计划推出超过一年，已有约8万5000名终身健保计划投保人使用健康积分，兑换了总值约480万元的保费折扣，平均每笔兑换的保费折扣金额为56元。
+
+保健卫生部昨天（7日）答复《8视界新闻网》询问时说，50岁至59岁的投保人兑换折扣的情况最踊跃，其次是40岁至49岁和60岁至69岁的人士。各年龄层兑换折扣的女性人数都略多于男性。
+
+大部分兑换保费折扣的人士，是通过参与保健促进局的各项活动来累积健康积分。
+
+健卫部是在去年9月18日展开这项试点计划 ，让40岁以上的终身健保计划投保人通过“Healthy 365”应用的健康积分兑换保费折扣，每150个积分可兑换2元的折扣，以鼓励民众培养健康的生活习惯。
+
+当局说，由于试点计划为期三年，因此并没有为首年的兑换人数或金额设定目标，不过目前的反应令人鼓舞。以兑换金额来看，终身健保计划保费折扣是“Healthy 365”应用内兑换金额最高的奖励之一。
+
+当局将继续关注民众的参与情况和其他相关指标，以评估计划的成效。
+
+另外，针对10月公布的 2025年全国人口健康调查（National Population Health Survey，简称NPHS） 结果，健卫部表示，很欣慰看到更多人的运动量达标。
+
+当局说，随着健康SG计划（Healthier SG）和保健促进局各项健康推广活动的开展，调查结果令人鼓舞，反映出国人越来越重视健康，也更加意识到保持健康的重要性。
+
+![40岁及以上本地居民 可用Healthy 365健康积分兑换保费折扣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F18%2Fistock-1158362998.jpg%3Fitok%3DHuaYWcf5&q=75)
+
+![调查：更多本地居民采取健康生活方式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F09%2Fistock-1822413583.jpg%3Fitok%3D-fWxGJbI&q=75)
+
+> 原文出處：[约8.5万人兑换480万元保费折扣 支付终身健保保费](https://www.8world.com/singapore/redeem-medishield-life-premium-discounts-using-healthpoints-update-3363166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 两狮城男涉境外大耳窿集团 遭印尼遣返后在樟宜机场被捕
 
 *2026-12-07*
@@ -506,39 +538,137 @@ Life of Imitation。（图：本地艺术家黄汉明）
 
 
 ---
-## F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元
+## 英伟达、微软、OpenAI组联盟 推动AI代理互通
 
-*2026-12-07*
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F141843.jpg%3Fitok%3D_jX6m6Dx&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t115829z_1729927235_rc2b6oawdyvc_rtrmadp_3_global-markets-bis.jpg%3Fitok%3DPFsxa_SD&q=75)
 
-45岁被告Matthew James Fountain在去年的F1新加坡大奖赛演唱会上非礼陌生女子，还说要带她回家，今天被判非礼罪成，罚款5000元。（图：CNA/Raydza Rahman）
+英伟达、微软和OpenAI将筹组联盟，推动不同AI代理之间的兼容性。
 
-一名英国籍男子去年在世界一级方程式赛车（F1）新加坡大奖赛的演唱会上，未经同意拥抱一名陌生女子，还说要带她回家，今天（7日）被判罚款5000元。
+企业承诺支持新旧标准，让AI代理可共享数据和上下文信息，并邀请其他机构加入。
 
-据亚洲新闻台CNA报道，45岁的被告Matthew James Fountain承认一项非礼罪，另一项涉及隔着衣服触碰女子胸部的非礼控状，在量刑时纳入考量。
+倡议强调并非所有数据都须共享，聊天记录、记忆和个性化设置可保留在原平台。
 
-为保护受害者身份，法庭发出限制令，媒体不可报道任何可能泄露她身份的资料。
+Nvidia, Microsoft and OpenAI form alliance to drive interoperability among AI agents
 
-案情显示，被告去年10月4日下午独自到场观看F1赛事，整个下午持续饮酒，到了傍晚已喝醉。
+Nvidia, Microsoft and OpenAI will form an alliance to promote compatibility among different AI agents. The companies pledged to support both new and old standards so AI agents can share data and contextual information, and invited other organisations to join. The initiative stressed that not all data has to be shared, and that chat histories, memories and personalised settings can remain on the original platform.
 
-受害女子当晚和姐妹到政府大厦前草场（Padang）观看演唱会。随着人潮增多，她感到不适，便走到人群后方坐在地上。
+晶片巨头英伟达、科技企业微软和人工智能企业OpenAI将筹组联盟，推进各类人工智能代理之间的兼容性。
 
-晚上8点45分左右，被告走近女子，拉着她的手将她拉起。女子起初以为，对方只是友善地邀请她加入观众人群，但被告随后将她拉向演唱会区域后方，与她十指紧扣，并试图拥抱她。
+《彭博社》报道，根据倡议官网发布的信函，各企业承诺加大对全新和现有标准的支持，实现不同人工智能代理之间的数据和上下文信息共享。
 
-女子挣脱后回到原处，被告却跟了上去。女子坐下后，他再次拉她起身，从正面抱住她，并说：“我想带你回家。”
+各企业也邀请其他机构加入。即使不加入，人工智能软件制造商也能通过应用程序介面，提升产品的兼容性。
 
-女子感到恐慌，随即逃开并向保安人员求助。保安随后报警，被告隔天被捕。
+信函也指出，并非所有数据都需要共享，尤其是聊天记录、记忆和个性化设置，都可以合理地保留在人工智能代理或平台上。
 
-控方要求判处3000元至5000元罚款，并指出女子受到惊吓是加重刑罚的因素。
+这项倡议的参与方还包括效率软件初创公司Notion。
 
-辩护律师则以被告只拥抱女子一次、已有悔意为由，要求判处罚款3000元。
+> 原文出處：[英伟达、微软、OpenAI组联盟 推动AI代理互通](https://www.8world.com/world/nvidia-microsoft-openai-3363181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-法官量刑时，考虑到案中的非礼行为相对轻微、被告已认罪，但也考虑了他持续纠缠女子，以及另一项纳入考量的非礼控状，最终判处罚款5000元。
 
-非礼罪一旦罪成，可被判坐牢最长三年、罚款或鞭刑，或同时面对其中两种或三种刑罚。
+---
+## 涉打死华裔厨师 纽约两少年改控谋杀
 
-> 原文出處：[F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元](https://www.8world.com/singapore/british-man-fined-molest-woman-f1-concert-3362951)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DESm8Z7_2&q=75)
+
+涉嫌在美国纽约布鲁克林地铁站殴打华裔厨师的两名嫌犯。（图：路透社）
+
+涉嫌在美国纽约地铁站殴打并导致华裔厨师死亡的17岁青年和13岁少年被改控谋杀罪。
+
+布鲁克林地区检察官说，在法医鉴定死者梁杰财（Jacky Liang Jie Cai ）死于他杀后，大陪审团昨天（7日）也取得了更多证据，并迅速投票通过加重17岁青年的控状，包括谋杀罪、过失杀人罪、袭击罪和其他多项相关罪名。
+
+预计，他下星期一（14日）将出庭面控。他将面对二级谋杀罪，一旦罪名成立，最高刑罚是监禁25年或终身监禁。
+
+《美国有线电视新闻网》（CNN）报道，涉案的13岁少年则被控两项二级谋杀罪和一项过失杀人罪。他犯案时只有12岁，原本被控谋杀未遂和多项袭击罪名。
+
+另外，涉案的15岁少女的控状已减轻为一项袭击未遂罪、一项盗用服务罪和一项三级恐吓罪。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fcopy_of_w.e.f_24_oct_2024_yt_template_12.jpg%3Fitok%3DpYxwAG_7&q=75)
+
+42岁华裔厨师梁杰财在纽约布鲁克林地铁站遭一群少年殴打，送院治疗后伤重不治。（图：路透社）
+
+42岁的死者梁杰财上个月25日晚上下班回家途中，在地铁列车和月台遭到三名青少年袭击，头部多次遭到拳打脚踢，留医超过一个星期后，伤重不治。
+
+事件引起纽约亚裔社区的愤怒，数以千计的人上星期六（5日）上街游行，要求为梁杰财伸张正义。
+
+> 原文出處：[涉打死华裔厨师 纽约两少年改控谋杀](https://www.8world.com/world/new-york-murder-3363176)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 俄罗斯：与美乌三方谈判进程停滞
+
+*2026-12-08*
+
+俄罗斯透露，同美国和乌克兰的三方谈判进程停滞。俄罗斯官方通讯社《塔斯社》引述克里姆林宫发言人佩斯科夫的话说，三方还未就新年前举行新一轮谈判的事宜达成具体协议。这意味着谈判可能超出白宫设定的时间表。白宫曾向欧洲和乌克兰官员表示，希望最迟在下个月初，通过谈判，结束俄乌战争。上一轮的美俄乌三方谈判上个月11日，在阿拉伯联合酋长国首都阿布扎比举行，各方就大规模交换被俘虏人员达成协议，但在结束冲突、领土争议、乌克兰安全保障、欧洲未来安全架构等关键问题上，仍存在重大分歧。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t070006z_1529979318_rc2v2pau5frp_rtrmadp_3_ukraine-crisis-dailylife.jpg%3Fitok%3Dx8oqG0M8&q=75)
+
+乌克兰首都基辅（Kyiv）的国家歌剧院前，遭俄罗斯12月2日无人机袭击烧毁的汽车残骸被积雪覆盖。照片摄于2026年12月7日。（图：路透社）
+
+俄罗斯称美俄乌三方谈判进程停滞，新年前举行新一轮谈判尚无具体协议。
+
+谈判可能超出白宫时间表；白宫希望最迟下月初通过谈判结束俄乌战争。
+
+上轮谈判仅就大规模换俘达成协议，结束冲突、领土和安全保障等关键问题仍有重大分歧。
+
+Russia says progress in trilateral talks with US, Ukraine has stalled
+
+Russia said progress in trilateral talks involving the United States, Russia and Ukraine had stalled, and there was still no concrete agreement on holding a new round of talks before the New Year. The negotiations may run beyond the White House's timetable, with the White House hoping to end the Russia-Ukraine war through talks by early next month at the latest. The previous round of talks produced an agreement only on a large-scale prisoner swap, while major differences remain over key issues such as ending the conflict, territory and security guarantees.
+
+俄罗斯透露，同美国和乌克兰的三方谈判进程停滞。
+
+俄罗斯官方通讯社《塔斯社》引述克里姆林宫发言人佩斯科夫的话说，三方还未就新年前举行新一轮谈判的事宜达成具体协议。
+
+这意味着谈判可能超出白宫设定的时间表。白宫曾向欧洲和乌克兰官员表示，希望最迟在下个月初，通过谈判，结束俄乌战争。
+
+上一轮的美俄乌三方谈判上个月11日，在阿拉伯联合酋长国首都阿布扎比举行，各方就大规模交换被俘虏人员达成协议，但在结束冲突、领土争议、乌克兰安全保障、欧洲未来安全架构等关键问题上，仍存在重大分歧。
+
+吕特：北约准备长期向乌克兰提供军事和经济援助
+
+![吕特：北约准备长期向乌克兰提供军事和经济援助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F1796221219-image.jpg%3Fitok%3DJNMM8w33&q=75)
+
+俄军袭击乌能源设施致八地区断电 巴士总站遇袭酿6死12伤
+
+![俄军袭击乌能源设施致八地区断电 巴士总站遇袭酿6死12伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2Fscreenshot_2026-12-02_184646.png%3Fitok%3D3sxMoat0&q=75)
+
+乌军击沉停靠利比亚俄护卫舰 泽连斯基称未事先与欧洲盟友协调
+
+![乌军击沉停靠利比亚俄护卫舰 泽连斯基称未事先与欧洲盟友协调](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Fscreenshot_2026-11-23_222835.png%3Fitok%3DOFKTlyR4&q=75)
+
+> 原文出處：[俄罗斯：与美乌三方谈判进程停滞](https://www.8world.com/world/russia-3363171)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 特斯拉与SpaceX无法达成共识 终止合并谈判
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-03t160207z_1053646335_rc2dslacnrxo_rtrmadp_3_tesla-agm.jpg%3Fitok%3D1W92kOFC&q=75)
+
+美国太空探索科技公司SpaceX创办人、首席执行官马斯克（Elon Musk）。（图：路透社）
+
+特斯拉和SpaceX因无法就估值等条件达成共识，终止合并谈判。
+
+特斯拉向美国证券交易委员会提交文件公布消息；特斯拉股价一度跌12%，SpaceX股价持平。
+
+马斯克原希望借合并整合特斯拉能源、机器人和制造业务，以及SpaceX火箭、星链和xAI业务，推动AI发展。
+
+Tesla, SpaceX end merger talks after failing to reach agreement
+
+Tesla and SpaceX have ended merger talks after failing to reach agreement on terms including valuation. Tesla disclosed the news in a filing to the US Securities and Exchange Commission; Tesla shares fell as much as 12 per cent, while SpaceX shares were unchanged. Elon Musk had hoped the merger would integrate Tesla's energy, robotics and manufacturing businesses with SpaceX's rockets, Starlink and xAI operations to advance AI development.
+
+美国电动车制造商特斯拉（Tesla）和太空探索科技公司（SpaceX）因为无法就估值等条件达成共识，终止合并谈判。
+
+特斯拉向美国证券交易委员会（SEC）提交文件，宣布这个消息。
+
+特斯拉股价应声下跌，跌幅一度达12%；太空探索科技公司股价则持平。
+
+拥有这两家公司的美国富商马斯克（Elon Musk）原本希望通过合并，整合他的商业王国，加速推进人工智能的发展。如果成功，这将是史上规模最大的企业合并之一，并把特斯拉的能源、机械人和制造业务，同太空探索科技公司的火箭、星链（Starlink）卫星网络和xAI业务整合。
+
+> 原文出處：[特斯拉与SpaceX无法达成共识 终止合并谈判](https://www.8world.com/world/tesla-3363161)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -811,134 +941,6 @@ Nepalese authorities on the 6th returned, for the first time, the bodies of floo
 冯静于星期二（1日）因涉嫌强制性性侵犯及从事卖淫活动被捕，目前被扣留在盐湖县监狱，不获保释，尚未被正式提控。
 
 > 原文出處：[女按摩师涉性侵被捕 男顾客事后在车内痛哭](https://www.8world.com/world/woman-jailed-for-sexual-assault-prostitution-at-murray-massage-studio-3362716)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 遭黑客入侵系统 日本知名连锁影院明起停业两天
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_155914.png%3Fitok%3D70NMWvY_&q=75)
-
-日本知名连锁电影院109 Cinemas。（图：共同社）
-
-109 Cinemas运营商东急娱乐因系统遭非法访问，旗下所有影院8日和9日暂停营业。
-
-公司称可能有新的个人信息外泄，暂停售票和预售服务以确保系统安全；恢复时间待公布。
-
-早前约170万条会员信息可能泄露，不含支付信息；截至4日，约9万条网络用户信息已外泄。
-
-Japanese cinema chain 109 Cinemas to shut for 2 days from tomorrow after system hack
-
-Tokyu Recreation, the operator of 109 Cinemas, said all cinemas in the chain will suspend operations on Aug 8 and 9 after its systems were illegally accessed. The company said there could be a fresh leak of personal data, and ticket sales and advance bookings have been suspended to ensure system security; it has yet to announce when services will resume. About 1.7 million member records may have been leaked earlier, though payment information was not involved; as of the 4th, about 90,000 online user records had already been leaked.
-
-日本知名连锁电影院109 Cinemas的运营商在系统遭到入侵后，宣布旗下所有影院明、后两天（8日和9日）暂停营业。
-
-《共同网》报道，运营商东急娱乐公司在官网上宣布，公司发现系统遭到非法访问，可能有新的个人信息外泄。为确保系统安全，加上修复工作需要一定时间，公司决定暂停售票等服务。
-
-除了已售出电影票场次的部分影院外，其他影院今天（7日）暂停营业。预售戏票服务也暂停到后天（9日）。系统恢复的时间则有待确定后公布。
-
-公司早前表示，包括影院积分卡的会员姓名、地址等在内，可能有大约170万个信息泄露，当中不包含信用卡等支付信息。
-
-另外，截至上个星期五（4日），有大约9万个姓名和地址等网络用户信息外泄。
-
-> 原文出處：[遭黑客入侵系统 日本知名连锁影院明起停业两天](https://www.8world.com/world/109-cinemas-3362696)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 韩部长提名人公开为贬低新加坡人道歉 承诺听证会回应争议
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_152633.png%3Fitok%3Dcj6gy_qP&q=75)
-
-韩国行政安全部长提名人韩俊镐（Han Jun-ho）公开道歉。（图：朝鲜日报）
-
-曾发表 贬低新加坡人 言论的韩国行政安全部长提名人韩俊镐（Han Jun-ho）首次在争议爆发后在媒体面前公开道歉，并承诺在国会听证会上回应相关争议。
-
-据《韩国先驱报》报道，52岁的韩俊镐今天（7日）抵达位于首尔的听证会筹备办公室时，再次为自己的"轻率言论给他人造成的伤害和冒犯道歉"。
-
-他说：“身为公职人员，我未能清楚、准确地交代自己的过往经历，让公众感到失望，对此我深感抱歉。”
-
-他也承诺坦诚面对公众，若获委任为部长，将履行保障公共安全的职责。
-
-韩俊镐2011年担任韩国文化广播公司（MBC）播音员时，曾在一段访谈中将新加坡的华族、马来族和印度族形容为“全世界最肮脏的种族”，并称在新加坡留学的韩国学生比新加坡人聪明。
-
-有关言论曝光后，引发韩国国内外批评，也让外界质疑他是否适合领导负责协助外国居民融入韩国社会的部门。
-
-除了贬低新加坡人的言论，韩俊镐也因学历申报问题受到质疑。
-
-他早前因申报学历时未提及曾就读圆光保健大学，以及以转学生身份进入延世大学而引发争议。
-
-韩俊镐今天承认，自己也受到社会重视学历背景的风气影响。
-
-他说：“我们往往根据一个人就读哪所学校来评价他人，我想自己也陷入了这样的思维。”
-
-他承诺，将在星期四（10日）的国会人事听证会上，进一步交代自己的学历背景及相关争议。
-
-> 原文出處：[韩部长提名人公开为贬低新加坡人道歉 承诺听证会回应争议](https://www.8world.com/world/han-jun-ho-3362681)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 澳超市巨头客户资料外泄 疑在网上公开
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_150806.png%3Fitok%3DEkKLFJg8&q=75)
-
-澳洲连锁超市巨头伍尔沃斯集团。（图：ABC News ）
-
-澳洲连锁超市巨头伍尔沃斯称，网上出现据称与集团外泄顾客资料有关的数据样本。
-
-集团此前称，黑客入侵数据库，约1400万名顾客个人资料可能外泄。
-
-外泄资料包括姓名、出生日期、住址等；信用卡、银行账户、密码和新西兰顾客资料未受影响。
-
-Suspected sample of leaked Woolworths customer data appears online
-
-Australian supermarket giant Woolworths said a data sample allegedly linked to the group's customer data breach had surfaced online. The group had earlier said hackers breached its database and the personal data of about 14 million customers could have been exposed. The leaked data includes names, dates of birth and home addresses; credit card details, bank account information, passwords and the data of customers in New Zealand were not affected.
-
-早前遭遇网络攻击的澳大利亚连锁超市巨头伍尔沃斯集团表示，网上出现一个数据样本，据称是跟集团外泄的多达1400名顾客资料有关联。
-
-不过，集团没有回应《路透社》的询问，进一步说明详情。
-
-集团上个星期五（4日）表示，黑客未经授权入侵公司的数据库，获取顾客的姓名、出生日期、住址、电邮地址、电话号码，以及旗下会员奖励计划的相关资料。
-
-公司当时表示，大约1400万名顾客的个人资料可能外泄，相当于澳洲全国人口的一半左右。
-
-不过，公司强调，顾客的信用卡资料、银行账户信息和密码没有受到影响，新西兰顾客的资料也没有被盗。
-
-> 原文出處：[澳超市巨头客户资料外泄 疑在网上公开](https://www.8world.com/world/australia-woolworths-3362671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 伊朗允许女性骑摩托车 但须戴头巾
-
-*2026-12-07*
-
-伊朗首度允许女性申请摩托车驾照，结束过去只向男性发照的做法。
-
-首批女性22日起可获正式驾照；部分申请者星期天已通过考试取得临时驾照。
-
-女骑士仍须遵守四大要求，包括佩戴头巾；当局已培训女警员和教练负责授课与考试。
-
-Iran allows women to ride motorcycles, but headscarves still required
-
-Iran has for the first time allowed women to apply for motorcycle licences, ending its previous practice of issuing them only to men. The first batch of women can receive formal licences from the 22nd, while some applicants had already passed their tests and obtained temporary licences on Sunday. Female riders must still comply with four requirements, including wearing headscarves. The authorities have also trained female police officers and instructors to conduct lessons and tests.
-
-向来只向男性发放驾照的伊朗，首度允许让女性申请摩托车驾照，不过申请者仍须遵守佩戴头巾等规定。
-
-熟练地戴上安全帽，发动引擎扬长而去，伊朗摩托车教练拉赫马蒂，星期天通过考试，成为{首批}取得临时驾照的女性之一。
-
-拉赫马蒂高兴地表示，现在终于可以合法骑摩托车，不用像以前无证驾驶那样担惊受怕。
-
-伊朗法律虽然没有明文禁止女性骑车，但当局过去向来只向男性发放驾照，女骑士长期处在法律灰色地带，一旦发生交通事故时，即使不是过错方也可能被追究责任。
-
-伊朗政府原本在今年1月，已批准让女性考取驾照，但因执行上的分歧一再拖延，直到星期天才正式落实。
-
-伊朗警察总长表示，女骑士必须遵守四大要求，包括佩戴头巾。当局也已经培训女警员和教练，负责授课和主持考试。警方表示将从这个月22日起，发放首批正式摩托车驾照。
-
-> 原文出處：[伊朗允许女性骑摩托车 但须戴头巾](https://www.8world.com/world/iran-motorcycle-3362656)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

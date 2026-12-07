@@ -312,11 +312,141 @@
 
 
 ---
+## 早安世界》116年軍公教通案調薪4%　職位愈基層調幅愈高 | 生活 | 中央社 CNA
+
+*2026-12-08*
+
+![圖為國軍官兵台北市北投區進行漢光42號實兵演習。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F2000x1333_wmky_85344256780760_202608120098000000.jpg&q=75)
+
+行政院人事行政總處表示，116年度軍公教待遇提升方案包含專業加給（含教師學術研究加給）與主管職務加給各定額調增新台幣2000元，以及116年1月1日起通案調增4%。定額調增預算已於11月20日三讀通過並溯自115年7月1日生效，通案調增4%則納入116年度總預算。加計後，一般公務員整體調幅約5.88%至9.98%，主管約6.39%至11.56%，職位愈基層調幅愈高。（ 看完整報導 ）
+
+立法院財政委員會7日處理攸關擴大國安基金規模的「國家金融安定基金設置及管理條例」修正草案，因藍白立委提出程序動議，要求下週先召開公聽會彙整各方意見後再行審查；最後財委會召委賴惠員宣布，草案擇期繼續審查。對此， 民進黨立法院黨團幹事長莊瑞雄 表示，支持擴大國安基金規模，但擴大哪一個部分要講清楚，勞保、勞退及公務人員退撫基金都是勞工、公務員的活命錢，不宜輕易提高動用額度，應由財政部專業評估，國會審慎討論。（ 看完整報導 ）
+
+受國際股市與美股夜盤走弱影響，台股7日 大跌2077.18 ，收最低38886.28點，寫史上收盤第4大跌點， 台積電 跌120元收2140元。盤中零股交易新制上路，把交易委託開始時間提前到8時30分，與整股交易同步，盤中零股交易同步實施開盤前資訊揭露及暫緩開盤等配套措施。首日成交金額由台積電72.27億元奪冠，成交股數以0050約1715.4萬股居首。（ 看完整報導 ）
+
+勞動部7日公告「116年勞工保險被保險人紓困貸款」，自12月18日至明年1月4日受理申請。每人最高可貸10萬元，貸款期間3年，目前年利率2.335%，前6個月按月付息不還本，第7個月起平均攤還本息。申貸須符合生活困難、勞保年資滿15年、無欠繳保費及滯納金，且未曾借貸或已繳清舊貸；已領取老年給付、終身無工作能力失能給付或補償金者不得申請。勞保局呼籲，為簡化申辦作業流程，建議優先線上申辦。（ 看完整報導 ）
+
+![加入好友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75)
+
+美股延長交易 時間正式上路，進入每日23小時近全天候交易模式，新增夜盤時段與亞洲市場重疊，擴大亞洲投資人參與管道。彭博報導，美股夜盤交易首日以科技股最受青睞，AI晶片大廠輝達以近9億美元成交值居冠，其次為美光科技、晟碟與AI新創公司Anthropic，這4檔股票全數挫跌，其中輝達一度重挫3.7%。盛寶策略師指出，亞洲正成為全球價格發現參與者，初期預料由散戶主導，機構法人則採漸進參與。（ 看完整報導 ）
+
+全球迎來超級央行週，各國決策官員加大力道抗通膨。市場普遍預期美國聯準會9日將升息1碼，並於明年4月前再升息兩次；由於聯準會主席華許主張不提供前瞻指引，外界將從其他18位同僚的利率預測觀察2027年路徑。受高油價與燃料價格推升通膨影響，加拿大央行與紐西蘭央行9日亦預料再度升息；相較之下，澳洲央行因第3季經濟成長低於預期，8日料將按兵不動，瑞士央行10日也預計維持零利率水準不變。（ 看完整報導 ）
+
+最新「雷根國防調查」顯示，70%美國民眾支持動武保衛台灣。美參議員加勒戈6日於雷根國防論壇表示，台灣須具備撐過開戰初期數週至1個月的能力以待美軍馳援，若缺乏抗敵意志恐面臨「香港模式」；參議員朗茲則主張以核武與B-21轟炸機「以實力求和平」。美軍印太司令帕帕羅警告，共軍擴軍並首測軌道衛星太空武器、攻台信心增強，但習近平整肅將領亦增誤判風險；此外，台海關鍵反艦飛彈庫存未受中東戰事影響。（ 看完整報導 ）
+
+為防止AI找出加密演算法漏洞，威脅數位經濟，路透社報導，美國國家安全局正研議對AI業者從事密碼學研究祭出全面限制，包括要求相關人員取得安全許可，且在AI輔助破解密碼的研究中，一有重大發現須先送審；Google、OpenAI與Anthropic均已應要求暫停相關研究。此外， Anthropic 執行長阿莫戴表示，如果中國也參與，全球應以推動「真正全球性且可驗證的暫停」AI發展為目標，但Anthropic、美國AI產業都不應單方面暫停。而為因應近期銀行異常轉帳與壽險個資外洩事件， 金管會 7日決議將資安列為2027年金融檢查重點，將從4面向強化防護，預計明年第1季底將網銀及行動銀行非約定轉帳簡訊OTP逐步退場，改採生物辨識，並請保險及證期業盤點OTP場景防範冒用。（ 看完整報導 ）
+
+雲林縣長選舉民進黨 劉建國 以173票勝出，國民黨張嘉郡聲請驗票。中選會原訂7日下午1時頒發劉建國當選證書，卻臨時通知延期，劉建國競選總部表示錯愕，也擔憂影響交接與25日就職作業。中選會則表示，尊重法院驗票，證書將另擇日致送且不影響新舊任交接。此外，針對台中市長選舉1980個投開票所中有13處何欣純與江啟臣同票引發質疑， 中市選委會 7日澄清各票所皆公開唱票並有藍綠監票員在場，不能僅憑數字現象推論不法。（ 看完整報導 ）
+
+受聖嬰現象影響冬季偏暖， 台北氣象站 7日下午高溫達攝氏31.1度，自5日起連3天高溫達30度以上，前次紀錄為2018年。日本也因降雪不足，新潟神樂、長野野澤溫泉及東北山形藏王溫泉等多座知名滑雪場陸續暫停營業或延後開放。同時，一波 潮濕氣流 影響東北亞，日本九州北部雨量刷新12月觀測紀錄，福岡國際馬拉松近80年來首度停辦，廣島也發生土石崩落；韓國濟州島西歸浦市同日降下高爾夫球大小的冰雹，砸毀車輛與柑橘作物。（ 看完整報導 ）
+
+以下平台上午8時同時發布早安世界，給你最精華的新聞摘要！ 電子報 、 Facebook 、 Instagram限時動態 、 YouTube
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[早安世界》116年軍公教通案調薪4%　職位愈基層調幅愈高 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612085001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 中國移民廚師命案紐約開庭　涉案青少年面臨謀殺與過失殺人等罪 | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社記者 廖漢原 華盛頓7日專電）中國移民廚師梁傑財在紐約地鐵站遭青少年攻擊死亡案，今天在紐約布魯克林家庭法院首次開庭，涉案的其中2名青少年被以謀殺與過失殺人等重罪起訴。
+
+梁傑財11月25日深夜在紐約布魯克林一處地鐵站遭3名青少年暴力攻擊，數日後身亡，涉案的13歲男性與15歲女性青少年，7日首次在布魯克林家庭法院出庭應訊。數十名亞裔人士在開庭期間於法庭外手持標語要求法律主持公道。
+
+13歲青少年涉嫌暴力襲擊梁傑財時為12歲，被控2項二級謀殺罪與1項過失殺人罪。15歲的少女被控1項意圖攻擊罪、1項盜用服務罪（未支付車資）與1項三級威脅罪。
+
+大陪審團另案處理另一名涉案的17歲青少年，起訴罪名包括謀殺、過失殺人和攻擊。
+
+布魯克林地區檢察官龔薩雷茲（Eric Gonzalez）指出，涉案的17歲青少年預計14日出庭審訊，這部分案件將在成人法庭審理。
+
+美國媒體早前報導已提及涉案青少年姓名，由於3人在案發期間在法律上均屬未成年，警方調查文件未寫明姓名。
+
+有線電視新聞網（CNN）報導，檢察官指出，尚未排除以仇恨犯罪罪名起訴的可能。這起暴力事件在紐約及全美掀起亞裔美國人遭暴力攻擊必須維護公理正義的聲浪。
+
+案件涉及敏感的美國多元族裔關係，有人在change.org網站發起訴願，指承審梁案的紐約州最高法院法官華克（Craig Walker）不適任，要求更換。發起人引用媒體公開報導認為，華克過去處理青少年案件的談話，顯示他不適合擔任承審法官。（編輯：唐聲揚）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中國移民廚師命案紐約開庭　涉案青少年面臨謀殺與過失殺人等罪 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080011.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## AI交易再承壓　美國股市收低、費半指數下挫近4% | 證券 | 中央社 CNA
+
+*2026-12-08*
+
+AI交易再承壓 美國股市收低、費半指數下挫近4%
+
+![圖為美國華爾街路標。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250425%2F1200x800_wmky_705454703927_202209270004000000.jpg&q=75)
+
+（中央社紐約7日綜合外電報導）輝達（NVIDIA）執行長黃仁勳近日要再回美國國會接受更多詢問，投資人擔心這間晶片巨擘會陷入更深旋渦，導致人工智慧（AI）交易再承壓，華爾街股市主要指數今天收盤全部下跌。
+
+道瓊工業指數下挫340.18點或0.67%，收50420.61點。
+
+標準普爾500指數下跌74.53點或1.02%，收7222.54點。
+
+那斯達克指數下滑360.74點或1.49%，收23826.04點。
+
+費城半導體指數挫跌370.64點或3.96%，收8991.85點。（編譯：）1151208
+
+與SpaceX合併談判破局 特斯拉早盤股價重挫逾12%
+
+AI疑慮揮之不去 美股多開低那指跌逾1%
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[AI交易再承壓　美國股市收低、費半指數下挫近4% | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080010.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 輝達法務長眾院作證逐字稿出爐　稱不知黃仁勳在想什麼 | 國際 | 中央社 CNA
 
 *2026-12-08*
 
-![輝達法務長泰特（圖）2日向聯邦眾議院兩個委員會作證。（美聯社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1024x682_wmkn_865544505841_0.jpg&q=75)
+![輝達法務長泰特（前）2日向聯邦眾議院兩個委員會作證。（美聯社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1024x682_wmkn_865544505841_0.jpg&q=75)
 
 （中央社華盛頓7日綜合外電報導）美國國會議員今天公布輝達法務長泰特2日向聯邦眾議院兩個委員會作證逐字稿，據報他談到輝達執行長黃仁勳將個人裝置帶到中國一事時說「我不知道黃仁勳當時在想什麼」。
 
@@ -452,9 +582,9 @@
 
 輝達法務長眾院作證逐字稿出爐 稱不知黃仁勳在想什麼
 
-「七夜怪談西洋篇」童星長大成美眾院法律顧問 閉門質詢黃仁勳
+輝達投資人提訴訟 控董事會讓黃仁勳回鍋違反職責
 
-輝達晶片流入中國疑雲未解 黃仁勳將再接受國會質詢
+「七夜怪談西洋篇」童星長大成美眾院法律顧問 閉門質詢黃仁勳
 
 ---
 
@@ -513,118 +643,6 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[輝達投資人提訴訟　控董事會讓黃仁勳回鍋違反職責 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612083002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 輝達微軟OpenAI結盟　推動AI代理資料互通 | 科技 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社舊金山7日綜合外電報導）美國科技公司輝達（NVIDIA）、微軟（Microsoft）與OpenAI正籌組新聯盟，重點在於確保用戶能在不同人工智慧代理（AI agent）之間交換資料，有望讓這項技術更容易導入及管理。
-
-彭博（Bloomberg News）報導，這些公司與生產力工具新創公司Notion將致力擴大支援新的與現有標準，讓不同AI代理能共享資料及背景資訊。他們發出信函邀請其他業者加入，不過AI軟體製造商即使不加入，也能透過應用程式介面（API）提高相容性。
-
-愈來愈多企業與消費者開始使用功能強大的AI代理，代為處理複雜的個人及工作任務。這類產品一次可連續運作數天，甚至數月，處理並儲存大量資料，促使企業尋找跨應用程式共享資料的方法。若不必每次切換都重新向每項產品提供詳盡指令、文件及其他背景資訊，用戶在不同AI代理之間轉換也會更順暢。
-
-與此同時，企業也愈來愈需要追蹤AI代理產生的大量資料。
-
-Notion創辦人趙伊（Ivan Zhao）表示，Notion透過AI代理產生的資料量在上個月超越人類產生的資料量。微軟很可能在2030年前達到相同階段。
-
-趙伊說：「我們關注AI代理讀取與撰寫的內容，特別是技能、記憶及外掛程式之類。到目前為止沒有好的方法確保它們真正互通。」
-
-Notion開始推動這項工作並與微軟取得聯繫，當時負責微軟AI代理及Copilot AI工具業務的微軟執行副總裁拉曼納（Charles Lamanna）也在思考類似問題。他表示，AI代理產生的大量新工作資料，「並非總是那麼容易讓客戶察覺」。
-
-輝達企業生成式AI軟體副總裁布瑞斯基（Kari Briski）表示，輝達參與是因為公司也正與微軟合作一項開放模型風險架構，並說要讓AI代理運作就必須有共通的方法判斷哪些內容值得信任。
-
-布瑞斯基說：「這不會是單一公司能辦到的事，而必須是共享、開放，而且算是具有全球性的做法。」（編譯：盧映孜）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[輝達微軟OpenAI結盟　推動AI代理資料互通 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612083001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 墨西哥2027年調漲最低工資10.5%　來到1萬588披索 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社墨西哥市7日綜合外電報導）墨西哥總統薛恩鮑姆（Claudia Sheinbaum）今天宣布，明年全國最低工資將調升10.5%。
-
-法新社報導，墨西哥調漲工資後，會讓這個拉丁美洲第2大經濟體的最低工資升至每月1萬588.65披索（約新台幣1萬7600元）。
-
-薛恩鮑姆在每日例行記者會表示：「這代表從2018年以來，實質增長了173%。」
-
-根據法新社彙整資料，新的最低工資數據將使墨西哥在拉丁美洲排名第5位，僅次於哥斯大黎加、巴拿馬、烏拉圭及智利。
-
-調漲最低工資一直是當前執政的國家復興運動黨（Morena）重要政策主張。
-
-薛恩鮑姆政府估計，到了今年底，低於貧窮線的墨西哥民眾比起2018年將減少1730萬人。（編譯： 陳彥鈞 ）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[墨西哥2027年調漲最低工資10.5%　來到1萬588披索 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 中國移民廚師命案　紐約市長稱川普准發家屬簽證 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社紐約7日綜合外電報導）中國移民廚師梁傑財日前在美國紐約地鐵站遇襲重傷不治，紐約市長曼達尼（Zohran Mamdani）表示，總統川普已同意向家屬發放簽證。
-
-梁傑財（Liang Jie Cai）11月25日深夜於紐約布魯克林一處地鐵站遭3名青少年暴力攻擊，9天後傷重不治，紐約亞裔社群12月5日發起遊行。這起命案再度引起美國社會關注種族仇恨犯罪、青少年教育與都市治安等問題。
-
-綜合美聯社和彭博報導，川普昨天在自家社群平台「真實社群」（Truth Social）發文說：「美國政府已準備、願意也能夠幫助紐約市、市內過去被稱許的地鐵系統，以及這個偉大都會中每個文化層面，剷除犯罪！」川普還寫道，只要曼達尼一通電話就立即採取行動。
-
-曼達尼表示他已與川普通電話，且川普同意向梁傑財的家屬發放簽證。
-
-3名涉案青少年案發時分別為17歲、15歲及12歲，均已遭到起訴。（編譯： 盧映孜 ）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[中國移民廚師命案　紐約市長稱川普准發家屬簽證 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -900,6 +918,80 @@ Notion開始推動這項工作並與微軟取得聯繫，當時負責微軟AI代
 
 
 ---
+## 墨西哥2027年調漲最低工資10.5%　來到1萬588披索 | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+![墨西哥工人在建築工地勞動。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F720x480_wmkn_692344026244_0.jpg&q=75)
+
+（中央社墨西哥市7日綜合外電報導）墨西哥總統薛恩鮑姆（Claudia Sheinbaum）今天宣布，明年全國最低工資將調升10.5%。
+
+法新社報導，墨西哥調漲工資後，會讓這個拉丁美洲第2大經濟體的最低工資升至每月1萬588.65披索（約新台幣1萬7600元）。
+
+薛恩鮑姆在每日例行記者會表示：「這代表從2018年以來，實質增長了173%。」
+
+根據法新社彙整資料，新的最低工資數據將使墨西哥在拉丁美洲排名第5位，僅次於哥斯大黎加、巴拿馬、烏拉圭及智利。
+
+調漲最低工資一直是當前執政的國家復興運動黨（Morena）重要政策主張。
+
+薛恩鮑姆政府估計，到了今年底，低於貧窮線的墨西哥民眾比起2018年將減少1730萬人。（編譯： 陳彥鈞 ）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[墨西哥2027年調漲最低工資10.5%　來到1萬588披索 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 中國移民廚師命案　紐約市長稱川普准發家屬簽證 | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+![紐約市長曼達尼。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1280x853_wmkn_903616528324_0.jpg&q=75)
+
+（中央社紐約7日綜合外電報導）中國移民廚師梁傑財日前在美國紐約地鐵站遇襲重傷不治，紐約市長曼達尼（Zohran Mamdani）表示，總統川普已同意向家屬發放簽證。
+
+梁傑財（Liang Jie Cai）11月25日深夜於紐約布魯克林一處地鐵站遭3名青少年暴力攻擊，9天後傷重不治，紐約亞裔社群12月5日發起遊行。這起命案再度引起美國社會關注種族仇恨犯罪、青少年教育與都市治安等問題。
+
+綜合美聯社和彭博報導，川普昨天在自家社群平台「真實社群」（Truth Social）發文說：「美國政府已準備、願意也能夠幫助紐約市、市內過去被稱許的地鐵系統，以及這個偉大都會中每個文化層面，剷除犯罪！」川普還寫道，只要曼達尼一通電話就立即採取行動。
+
+曼達尼表示他已與川普通電話，且川普同意向梁傑財的家屬發放簽證。
+
+3名涉案青少年案發時分別為17歲、15歲及12歲，均已遭到起訴。（編譯： 盧映孜 ）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中國移民廚師命案　紐約市長稱川普准發家屬簽證 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 「七夜怪談西洋篇」童星長大成美眾院法律顧問　閉門質詢黃仁勳 | 國際 | 中央社 CNA
 
 *2026-12-07*
@@ -973,52 +1065,6 @@ Notion開始推動這項工作並與微軟取得聯繫，當時負責微軟AI代
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[德外長籲中國施壓普丁結束俄烏戰爭　稱歐洲準備好捍衛對中貿易 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070300.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 緬甸若開軍高層遭泰國拘留　泰外長：與囚犯交換無關將依法處理 | 國際 | 中央社 CNA
-
-*2026-12-07*
-
-（中央社記者 李宗憲 曼谷7日專電）泰國警方日前在曼谷機場拘留緬甸反叛組織若開軍高層覺漢，引發國際關注是否與約800名遭緬甸拘留的泰國人有關。泰國外長希哈薩今天否認囚犯交換，強調兩起事件彼此獨立、將依法處理。泰國人權委員會則呼籲當局別將覺漢遣返緬甸。
-
-泰國公共電視台（Thai PBS）今天報導，緬甸武裝組織若開軍（Arakan Army）高階將領之一的覺漢（Kyaw Han）5日晚間在曼谷蘇凡納布機場（Suvarnabhumi Airport）準備登機時遭到拘留。
-
-據報導，自2021年緬甸發生軍事政變以來，若開軍一直是緬甸軍政府在內戰中最頑強的對手之一，該組織幾乎將緬甸軍方勢力全數逐出若開邦（Rakhine）。
-
-泰國副總理兼外交部長希哈薩（Sihasak Phuangketkeow）今天表示，緬甸一支勢力強大的少數民族武裝部隊的一名高階指揮官在泰國遭到拘留，且可能面臨引渡。
-
-希哈薩指出，移民官員在查驗時發現緬甸當局對其發布通緝令，不過，由於該人士擁有捷克的難民身分，使案情變得複雜，並對媒體說：「雙方都已與我們聯繫。」
-
-希哈薩說：「如果緬甸政府想要引渡他，就必須經過引渡程序，這部分將由檢察官負責處理。一切都將依法定程序辦理。」
-
-泰國人權委員會今天要求政府立即釋放覺漢，並指出，不應將他引渡至緬甸，理由是他在當地恐有生命危險。
-
-曼谷郵報（Bangkok Post）報導，針對各界關注該案件是否與約800名遭緬甸拘留的泰國人有關，希哈薩解釋，約800名泰國人是在緬甸境內遭到逮捕，並依緬甸法律拘留，若開軍領導人遭拘留則是泰國境內的執法行動，兩起事件彼此獨立，不能與交換囚犯相提並論。
-
-希哈薩說：「這兩件事是分開的，不能連結在一起。」泰國駐緬甸大使正努力協助讓泰國人儘速獲釋，並強調這些泰國人是無辜受害者。
-
-約900名泰國人11月27日在緬甸邊境城市妙瓦底（Myawaddy）一處由泰國人經營的非法賭場園區遭逮捕，其中約100人後來獲釋，目前仍有約800人遭到拘留。
-
-希哈薩表示，緬甸監獄收容能力有限，當局可能仍在對這些泰國人進行身分審查。泰國外交部正提供領事協助，並成立線上群組，向遭拘留者家屬更新相關人員的情況。（編輯：陳慧萍）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[緬甸若開軍高層遭泰國拘留　泰外長：與囚犯交換無關將依法處理 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070296.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1660,40 +1706,6 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 
 ---
-## 英業達11月營收創同期高　評估輝達加強審查無影響 | 證券 | 中央社 CNA
-
-*2026-12-07*
-
-![英業達受惠於AI伺服器出貨，今天公布11月合併營收約新台幣851.36億元，月增6.5%，年增63.2%，創歷年同期新高。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x900_wmky_33416109183_202601200142000000.jpg&q=75)
-
-（中央社記者 吳家豪 台北7日電）代工廠英業達受惠人工智慧（AI）伺服器出貨，今天公布11月合併營收約新台幣851.36億元，月增6.5%，年增63.2%，創歷年同期新高；前11個月營收9073.64億元，年增44.8%。
-
-英業達11月筆記型電腦出貨130萬台，月減10萬台。
-
-針對輝達加強審查從台灣出口的AI伺服器，以確保符合美國出口管制規定，英業達對中央社記者表示，客戶主要都是大型雲端服務供應商（CSP），東南亞客戶伺服器出貨比重低於5%，加上今年第4季伺服器主要產品為特殊應用晶片（ASIC）伺服器及通用型伺服器，評估輝達事件對伺服器業務沒有影響。
-
-展望2027年，英業達維持先前法人說明會的看法，預期筆電出貨量與營收將與2026年持平，伺服器出貨與營收有望大幅成長，智慧裝置出貨與營收則維持正成長。（編輯：楊蘭軒）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[英業達11月營收創同期高　評估輝達加強審查無影響 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070274.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## AI疑慮再起　歐洲股市收盤多下跌 | 證券 | 中央社 CNA
 
 *2026-12-08*
@@ -1772,6 +1784,8 @@ AI疑慮揮之不去 美股多開低那指跌逾1%
 
 那斯達克綜合指數下滑266.6點或1.10%，報23920.157點。（編譯：）1151207
 
+AI交易再承壓 美國股市收低、費半指數下挫近4%
+
 與SpaceX合併談判破局 特斯拉早盤股價重挫逾12%
 
 美股23小時交易啟動 輝達夜盤成交值逾4.6億美元居冠
@@ -1795,6 +1809,40 @@ AI疑慮揮之不去 美股多開低那指跌逾1%
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[AI疑慮揮之不去　美股多開低那指跌逾1% | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070295.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 英業達11月營收創同期高　評估輝達加強審查無影響 | 證券 | 中央社 CNA
+
+*2026-12-07*
+
+![英業達受惠於AI伺服器出貨，今天公布11月合併營收約新台幣851.36億元，月增6.5%，年增63.2%，創歷年同期新高。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x900_wmky_33416109183_202601200142000000.jpg&q=75)
+
+（中央社記者 吳家豪 台北7日電）代工廠英業達受惠人工智慧（AI）伺服器出貨，今天公布11月合併營收約新台幣851.36億元，月增6.5%，年增63.2%，創歷年同期新高；前11個月營收9073.64億元，年增44.8%。
+
+英業達11月筆記型電腦出貨130萬台，月減10萬台。
+
+針對輝達加強審查從台灣出口的AI伺服器，以確保符合美國出口管制規定，英業達對中央社記者表示，客戶主要都是大型雲端服務供應商（CSP），東南亞客戶伺服器出貨比重低於5%，加上今年第4季伺服器主要產品為特殊應用晶片（ASIC）伺服器及通用型伺服器，評估輝達事件對伺服器業務沒有影響。
+
+展望2027年，英業達維持先前法人說明會的看法，預期筆電出貨量與營收將與2026年持平，伺服器出貨與營收有望大幅成長，智慧裝置出貨與營收則維持正成長。（編輯：楊蘭軒）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[英業達11月營收創同期高　評估輝達加強審查無影響 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070274.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1938,23 +1986,29 @@ AI疑慮揮之不去 美股多開低那指跌逾1%
 
 
 ---
-## AI需求強勁　研華11月營收創新高、樺漢年增逾21% | 證券 | 中央社 CNA
+## 輝達微軟OpenAI結盟　推動AI代理資料互通 | 科技 | 中央社 CNA
 
-*2026-12-07*
+*2026-12-08*
 
-![研華林口智能共創園區。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x900_wmky_009463339361_202605140095000000.jpg&q=75)
+![圖為微軟商標。（圖取自Unsplash圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F2000x1250_wmkn_72403200282162_0.jpg&q=75)
 
-（中央社記者 吳家豪 台北7日電）工業電腦廠研華、樺漢今天公布11月營收，受惠於邊緣人工智慧（AI）及實體AI應用強勁需求，研華11月合併營收達新台幣116.94億元，年增97.5%，創單月歷史新高；樺漢11月合併營收約160.9億元，年增約21.7%。
+（中央社舊金山7日綜合外電報導）美國科技公司輝達（NVIDIA）、微軟（Microsoft）與OpenAI正籌組新聯盟，重點在於確保用戶能在不同人工智慧代理（AI agent）之間交換資料，有望讓這項技術更容易導入及管理。
 
-研華累計今年前11月合併營收達1019.82億元，年增57.1%。
+彭博（Bloomberg News）報導，這些公司與生產力工具新創公司Notion將致力擴大支援新的與現有標準，讓不同AI代理能共享資料及背景資訊。他們發出信函邀請其他業者加入，不過AI軟體製造商即使不加入，也能透過應用程式介面（API）提高相容性。
 
-觀察研華11月各區域市場表現，以北美及台灣最為突出，分別年增183%及100%；歐洲、中國、日本及韓國市場皆維持雙位數成長，年增率分別為54%、56%、49%及51%；新興市場則較去年同期衰退。
+愈來愈多企業與消費者開始使用功能強大的AI代理，代為處理複雜的個人及工作任務。這類產品一次可連續運作數天，甚至數月，處理並儲存大量資料，促使企業尋找跨應用程式共享資料的方法。若不必每次切換都重新向每項產品提供詳盡指令、文件及其他背景資訊，用戶在不同AI代理之間轉換也會更順暢。
 
-另一家工業電腦大廠樺漢累計今年前11月營收1672.5億元，年增31%。樺漢發布新聞稿表示，目前集團在手訂單金額超過新台幣2800億元，為未來營運提供穩定能見度。
+與此同時，企業也愈來愈需要追蹤AI代理產生的大量資料。
 
-樺漢指出，工業物聯網業務受惠於全球實體AI應用解決方案強勁需求，11月營收呈雙位數成長；智慧工廠與廠務受惠於半導體高科技廠務工程進度推進，11月營收同樣呈現強勁雙位數年增；智慧軟體與方案因新產品導入進度遞延，11月營收小幅衰退。
+Notion創辦人趙伊（Ivan Zhao）表示，Notion透過AI代理產生的資料量在上個月超越人類產生的資料量。微軟很可能在2030年前達到相同階段。
 
-展望未來，樺漢表示，將持續提升AI、軟體與解決方案業務占比，並透過自主研發、策略聯盟及併購整合，擴大高附加價值業務規模，可望受惠於實體AI與產業AI市場的長期成長趨勢。（編輯：楊凱翔）1151207
+趙伊說：「我們關注AI代理讀取與撰寫的內容，特別是技能、記憶及外掛程式之類。到目前為止沒有好的方法確保它們真正互通。」
+
+Notion開始推動這項工作並與微軟取得聯繫，當時負責微軟AI代理及Copilot AI工具業務的微軟執行副總裁拉曼納（Charles Lamanna）也在思考類似問題。他表示，AI代理產生的大量新工作資料，「並非總是那麼容易讓客戶察覺」。
+
+輝達企業生成式AI軟體副總裁布瑞斯基（Kari Briski）表示，輝達參與是因為公司也正與微軟合作一項開放模型風險架構，並說要讓AI代理運作就必須有共通的方法判斷哪些內容值得信任。
+
+布瑞斯基說：「這不會是單一公司能辦到的事，而必須是共享、開放，而且算是具有全球性的做法。」（編譯：盧映孜）1151208
 
 ---
 
@@ -1972,7 +2026,45 @@ AI疑慮揮之不去 美股多開低那指跌逾1%
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[AI需求強勁　研華11月營收創新高、樺漢年增逾21% | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070243.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[輝達微軟OpenAI結盟　推動AI代理資料互通 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612083001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 韓國國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口 | 科技 | 中央社 CNA
+
+*2026-12-07*
+
+（中央社首爾7日綜合外電報導）韓國NHN公司旗下雲端子公司NHN Cloud表示，駭客利用輝達繪圖處理器驅動程式的漏洞，入侵其在光州營運的國家人工智慧（AI）資料中心；目前未傳出個資外洩情況。
+
+韓國「朝鮮日報」報導，NHN Cloud昨天發布公告證實，公司旗下營運的雲端服務發生資安事件，涉及外部人士未經授權存取及植入惡意程式碼。
+
+根據NHN Cloud，最初的入侵嘗試發生於上月29日清晨5時25分左右，攻擊者利用輝達（NVIDIA）繪圖處理器（GPU）驅動程式的漏洞，存取光州資料中心的一個容器（container），也就是用來執行應用程式的隔離環境。
+
+證據顯示，在遭入侵的虛擬機器管理程式（hypervisor）上運行的客戶端執行個體，曾與外部系統進行通訊。
+
+虛擬機器管理程式可將一台實體伺服器劃分為多台虛擬伺服器並加以管理，這意味著客戶在租用的NHN Cloud伺服器上運行的服務，恐已暴露於外部。
+
+NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封鎖入侵途徑、隔離攻擊所使用的節點，以及刪除遭入侵的存取權限等措施，同時調查是否有其他損害。
+
+確認與這起資安事件相關的外部IP位址為84.32.70.155及66.165.226.43。NHN Cloud指出，若發現曾與這些IP位址通訊的紀錄，公司將提供協助，進行後續確認與分析。（編譯： 洪培英 ）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[韓國國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070242.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2037,44 +2129,6 @@ AI疑慮揮之不去 美股多開低那指跌逾1%
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[泰國力拚太空自主　研議太空港發展、盼與台灣探索合作【專訪】 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070203.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 韓國國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口 | 科技 | 中央社 CNA
-
-*2026-12-07*
-
-（中央社首爾7日綜合外電報導）韓國NHN公司旗下雲端子公司NHN Cloud表示，駭客利用輝達繪圖處理器驅動程式的漏洞，入侵其在光州營運的國家人工智慧（AI）資料中心；目前未傳出個資外洩情況。
-
-韓國「朝鮮日報」報導，NHN Cloud昨天發布公告證實，公司旗下營運的雲端服務發生資安事件，涉及外部人士未經授權存取及植入惡意程式碼。
-
-根據NHN Cloud，最初的入侵嘗試發生於上月29日清晨5時25分左右，攻擊者利用輝達（NVIDIA）繪圖處理器（GPU）驅動程式的漏洞，存取光州資料中心的一個容器（container），也就是用來執行應用程式的隔離環境。
-
-證據顯示，在遭入侵的虛擬機器管理程式（hypervisor）上運行的客戶端執行個體，曾與外部系統進行通訊。
-
-虛擬機器管理程式可將一台實體伺服器劃分為多台虛擬伺服器並加以管理，這意味著客戶在租用的NHN Cloud伺服器上運行的服務，恐已暴露於外部。
-
-NHN Cloud表示，目前尚未證實有個資外洩情況。公司已採取封鎖入侵途徑、隔離攻擊所使用的節點，以及刪除遭入侵的存取權限等措施，同時調查是否有其他損害。
-
-確認與這起資安事件相關的外部IP位址為84.32.70.155及66.165.226.43。NHN Cloud指出，若發現曾與這些IP位址通訊的紀錄，公司將提供協助，進行後續確認與分析。（編譯： 洪培英 ）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[韓國國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口 | 科技 | 中央社 CNA](https://www.cna.com.tw/news/ait/202612070242.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2330,34 +2384,6 @@ AI新創MirWork創辦人謝凱文則認為，開放與封閉模型各有優勢�
 
 
 ---
-## 對流雲系發展旺盛　新北宜花防大雨 | 生活 | 中央社 CNA
-
-*2026-12-07*
-
-![新北宜花防大雨。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x1080_wmky_636662877688_202505070004000000.jpg&q=40)
-
-（中央社記者台北7日電）中央氣象署今天晚間發布大雨特報，對流雲系發展旺盛，易有短延時強降雨，今晚至明天北海岸及宜蘭、花蓮山區注意局部大雨。
-
-大雨地區為新北市北海岸、宜蘭縣山區、花蓮縣山區。（編輯：張雅淨）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[對流雲系發展旺盛　新北宜花防大雨 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070285.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 今彩539第115295期　頭獎1注中獎 | 生活 | 中央社 CNA
 
 *2026-12-07*
@@ -2415,6 +2441,38 @@ AI新創MirWork創辦人謝凱文則認為，開放與封閉模型各有優勢�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[威力彩第115098期　頭獎槓龜 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070289.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 對流雲系發展旺盛　新北宜花防大雨 | 生活 | 中央社 CNA
+
+*2026-12-07*
+
+![新北宜花防大雨。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x1080_wmky_636662877688_202505070004000000.jpg&q=40)
+
+（中央社記者台北7日電）中央氣象署今天晚間發布大雨特報，對流雲系發展旺盛，易有短延時強降雨，今晚至明天北海岸及宜蘭、花蓮山區注意局部大雨。
+
+大雨地區為新北市北海岸、宜蘭縣山區、花蓮縣山區。（編輯：張雅淨）1151207
+
+未來一週2波東北季風接力 8日午後北、東部轉雨
+
+台北站午後31.1度 12月連3天逾30度明可能連4天紀錄
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[對流雲系發展旺盛　新北宜花防大雨 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070285.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2591,44 +2649,6 @@ AI新創MirWork創辦人謝凱文則認為，開放與封閉模型各有優勢�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[未來一週2波東北季風接力　8日午後北、東部轉雨 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070225.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 合利他命是藥品非保健食品　藥師：不建議長期服用 | 生活 | 中央社 CNA
-
-*2026-12-07*
-
-![許多民眾赴日本旅遊會購買「合利他命EX」等相關產品，藥師提醒，合利他命是藥品，症狀改善後就不需要持續服用。中央社記者陳婕翎攝 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1189x900_wmky_0_C20261207000130.jpg&q=75)
-
-（中央社記者 陳婕翎 台北7日電）許多民眾赴日本旅遊會購買「合利他命EX PLUS」等相關產品，藥師提醒，合利他命是藥品，甚至在台灣歸類為指示藥品，非一般保健食品，不建議民眾將其視為日常保養長期服用。
-
-近期有民代透露選舉期間工作繁忙、身體疲勞，持續服用合利他命，藥師公會全聯會副發言人王明媛今天接受媒體聯訪時表示，若依照產品建議劑量服用1至3個月，一般而言，不至於對身體造成明顯危害。
-
-王明媛指出，合利他命主要成分有維生素B1、B6及B12，主要用於緩解眼睛疲勞、肩頸僵硬、腰酸背痛及神經相關不適。依照產品建議用量，1天服用3顆，其中B6、B12攝取量可能超過國健署建議的每天攝取上限。
-
-王明媛表示，由於B群主要屬於水溶性維生素，但合利他命也含有維生素E及TTFD等成分，並非所有成分都屬於水溶性。若原有疲勞或壓力已改善，建議逐漸回歸一般營養補充方式，不需要天天服用高單位藥品。
-
-王明媛指出，維生素B6長期過量攝取，可能引發周邊神經病變，出現與原本服用目的相反的結果。臨床曾發現長期服用合利他命的民眾，抽血檢查時B12數值遠高於正常標準；國外文獻指出，極高劑量B12可能引起皮膚搔癢或腸胃不適等副作用。
-
-王明媛表示，合利他命本質上是藥品，應針對實際症狀及需求使用，而非當作日常保養品長期補充。有相關症狀時再短期使用，症狀改善後就不需要持續服用，應回歸均衡飲食，可選擇一般劑量的食品級B群補充即可。（編輯：張雅淨）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[合利他命是藥品非保健食品　藥師：不建議長期服用 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070209.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -3724,45 +3744,11 @@ Kween B Mesula說，外國觀眾對台灣的認知不應侷限於「同婚合法
 
 
 ---
-## 許皓鋐中盤勝賴均輔　締造圍棋中環國手賽8連霸 | 運動 | 中央社 CNA
-
-*2026-12-07*
-
-![圖為職業圍棋棋士許皓鋐九段。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x818_wmky_818143657754_202310140128000000.jpg&q=75)
-
-（中央社記者 陳容琛 台北7日電）在海峰棋院舉行的中環國手賽，台灣圍棋名將許皓鋐今天決勝第3局以中盤勝擊敗賴均輔，締造8連霸，不僅進帳新台幣50萬元冠軍獎金，同時摘下職業生涯第48座冠軍。
-
-台灣圍棋好手許皓鋐日前才在玄樂盃擊敗賴均輔奪冠，如今兩人在中環國手賽再度狹路相逢，許皓鋐在被對手取得聽牌優勢的情況下，連勝兩場上演逆轉勝，如願完成國手賽8連霸，逐步逼近「紅面棋王」周俊勛的50冠里程碑。
-
-前兩場雙方各取1勝，這場決勝局由許皓鋐執黑迎戰賴均輔，一開始賴均輔主動求戰，而許皓鋐立刻碰出反擊，並冷靜選擇與對手完成轉換，開局僅50手就明顯占據優勢，就算局面一度拉近，不過許皓鋐在關鍵時刻開劫，提前鎖定戰果。
-
-許皓鋐賽後接受採訪時透露，其實在取得優勢後，後面蠻多地方都下得不是很好，但順利完成衛冕仍感到特別開心，「今年比較特別，因為第1局就輸了。」
-
-賴均輔則提到，即便處於落後仍沒有就此放棄，保持拚一下的心態，盡力把局面攪亂，儘管最後與冠軍金盃擦肩而過，但這次與許皓鋐下了很多盤番棋，從中看見自己不足之處，「明年如果有機會，肯定還是想要好好表現。」（編輯：張雅淨）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[許皓鋐中盤勝賴均輔　締造圍棋中環國手賽8連霸 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612070269.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 喬丹捐逾6億元　助NBA退役球員度難關 | 運動 | 中央社 CNA
 
 *2026-12-08*
+
+![NBA和國家籃球協會球員工會7日宣布，傳奇球星喬丹捐款2000萬美元（約新台幣6億3700萬元）給NBA球員傳承基金。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1280x874_wmkn_397253284806_0.jpg&q=75)
 
 （中央社紐約7日綜合外電報導）美國職籃NBA和國家籃球協會球員工會（NBPA）今天宣布，傳奇球星喬丹捐款2000萬美元（約新台幣6億3700萬元）給NBA球員傳承基金。這筆資金將支持一項名為「喬丹助攻」的新計畫，協助面臨醫療問題、財務困難或其他困境的退役球員。
 
@@ -3799,6 +3785,42 @@ NBA總裁席佛（Adam Silver）讚揚喬丹「慷慨解囊，致力於支持退
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[喬丹捐逾6億元　助NBA退役球員度難關 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 許皓鋐中盤勝賴均輔　締造圍棋中環國手賽8連霸 | 運動 | 中央社 CNA
+
+*2026-12-07*
+
+![圖為職業圍棋棋士許皓鋐九段。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x818_wmky_818143657754_202310140128000000.jpg&q=75)
+
+（中央社記者 陳容琛 台北7日電）在海峰棋院舉行的中環國手賽，台灣圍棋名將許皓鋐今天決勝第3局以中盤勝擊敗賴均輔，締造8連霸，不僅進帳新台幣50萬元冠軍獎金，同時摘下職業生涯第48座冠軍。
+
+台灣圍棋好手許皓鋐日前才在玄樂盃擊敗賴均輔奪冠，如今兩人在中環國手賽再度狹路相逢，許皓鋐在被對手取得聽牌優勢的情況下，連勝兩場上演逆轉勝，如願完成國手賽8連霸，逐步逼近「紅面棋王」周俊勛的50冠里程碑。
+
+前兩場雙方各取1勝，這場決勝局由許皓鋐執黑迎戰賴均輔，一開始賴均輔主動求戰，而許皓鋐立刻碰出反擊，並冷靜選擇與對手完成轉換，開局僅50手就明顯占據優勢，就算局面一度拉近，不過許皓鋐在關鍵時刻開劫，提前鎖定戰果。
+
+許皓鋐賽後接受採訪時透露，其實在取得優勢後，後面蠻多地方都下得不是很好，但順利完成衛冕仍感到特別開心，「今年比較特別，因為第1局就輸了。」
+
+賴均輔則提到，即便處於落後仍沒有就此放棄，保持拚一下的心態，盡力把局面攪亂，儘管最後與冠軍金盃擦肩而過，但這次與許皓鋐下了很多盤番棋，從中看見自己不足之處，「明年如果有機會，肯定還是想要好好表現。」（編輯：張雅淨）1151207
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[許皓鋐中盤勝賴均輔　締造圍棋中環國手賽8連霸 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612070269.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

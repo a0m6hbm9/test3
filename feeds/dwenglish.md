@@ -1,3 +1,13 @@
+## Belgian murderer escapes prison by swapping clothes with teen daughter
+
+*2026-12-07*
+
+A Belgian prisoner has been added to the country's "most wanted" list after she escaped prison during an unsupervised family visit. Her 15-year-old daughter has been taken for questioning.
+
+> 原文出處：[Belgian murderer escapes prison by swapping clothes with teen daughter](https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Audi greenlights US plant amid German auto sector woes
 
 *2026-12-07*
@@ -175,16 +185,6 @@ The top court allowed Bilkis Bano to be heard in the appeals of convicts granted
 The opposition has accused PM Anutin Charnvirakul of abusing power and manipulating the 2024 Senate elections.
 
 > 原文出處：[Thailand: PM Anutin faces no-confidence motion](https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## US military kills 2 in Caribbean boat strike
-
-*2026-12-07*
-
-No evidence was provided to back up the claim that the boat had been involved in smuggling drugs. Almost 250 people have been killed in similar operations since last year.
-
-> 原文出處：[US military kills 2 in Caribbean boat strike](https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

@@ -38,16 +38,6 @@ BBC Sport looks at the nine Manchester City officials who the independent commis
 
 
 ---
-## Israel is on the verge of a new government. What next?
-
-*2026-12-07*
-
-Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.
-
-> 原文出處：[Israel is on the verge of a new government. What next?](https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Nasa publishes first images of the Universe from new space telescope
 
 *2026-12-07*
@@ -55,6 +45,16 @@ Gadi Eisenkot says he is ready to form the next government, but there are still 
 Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.
 
 > 原文出處：[Nasa publishes first images of the Universe from new space telescope](https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Stars of Avengers: Doomsday keep it spoiler-free at UK fan event
+
+*2026-12-07*
+
+Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the "black carpet".
+
+> 原文出處：[Stars of Avengers: Doomsday keep it spoiler-free at UK fan event](https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -68,6 +68,16 @@ Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or q
 
 
 ---
+## Israel is on the verge of a new government. What next?
+
+*2026-12-07*
+
+Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.
+
+> 原文出處：[Israel is on the verge of a new government. What next?](https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Banksy tribute to Michael Caine appears in London
 
 *2026-12-07*
@@ -75,6 +85,16 @@ Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or q
 The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes.
 
 > 原文出處：[Banksy tribute to Michael Caine appears in London](https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## MPs back Burnham's EU reset bill as Brexit divisions return
+
+*2026-12-07*
+
+MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month.
+
+> 原文出處：[MPs back Burnham's EU reset bill as Brexit divisions return](https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -95,26 +115,6 @@ Two further "suspicious" items are also being examined after being found at the 
 Wania Islam was found unresponsive at her home address in Newham on 27 November, the inquest hears.
 
 > 原文出處：[Girl, 16, died from neck compression, inquest told](https://www.bbc.co.uk/news/articles/cw782rz829ymo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off
-
-*2026-12-07*
-
-Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards.
-
-> 原文出處：[The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off](https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Man Utd drawn away to Chelsea in FA Cup third round
-
-*2026-12-07*
-
-Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.
-
-> 原文出處：[Man Utd drawn away to Chelsea in FA Cup third round](https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,6 +198,36 @@ Jessica Lancini was serving 30 years in prison near Brussels for the murder of h
 
 
 ---
+## Finding out about Huang's affair was 'not good', Nvidia's top lawyer says
+
+*2026-12-07*
+
+Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair.
+
+> 原文出處：[Finding out about Huang's affair was 'not good', Nvidia's top lawyer says](https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off
+
+*2026-12-07*
+
+Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards.
+
+> 原文出處：[The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off](https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Man Utd drawn away to Chelsea in FA Cup third round
+
+*2026-12-07*
+
+Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.
+
+> 原文出處：[Man Utd drawn away to Chelsea in FA Cup third round](https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Hospitals given two years to eradicate corridor care
 
 *2026-12-07*
@@ -225,36 +255,6 @@ The murder of Lisa Smith was a "callous, ferocious, cowardly" attack, Leeds Crow
 A man gives his verdict after gathering with family to bravely try his late gran's final Christmas pudding.
 
 > 原文出處：[Family tucks into gran's final Christmas pudding made in 1974](https://www.bbc.co.uk/news/articles/c5pv9x7x1zkjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Nvidia shares fall further as Huang's affair delays financial filing
-
-*2026-12-07*
-
-Nvidia said it found "material weaknesses" in its internal controls over financial reporting related to Huang's affair.
-
-> 原文出處：[Nvidia shares fall further as Huang's affair delays financial filing](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Pickford fined £86k for careless driving in Lamborghini
-
-*2026-12-07*
-
-The Everton and England goalkeeper admitted driving his supercar without due care and attention.
-
-> 原文出處：[Pickford fined £86k for careless driving in Lamborghini](https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## US pilot found with cocaine at Heathrow sentenced
-
-*2026-12-07*
-
-Captain Wayne Sigler, 64, turned up drunk at Heathrow to fly an American Airlines plane to Dallas.
-
-> 原文出處：[US pilot found with cocaine at Heathrow sentenced](https://www.bbc.co.uk/news/articles/cmy861l30gn2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -298,16 +298,6 @@ The independent commission's report into Manchester City's financial breaches st
 
 
 ---
-## Former England captain Knight retires from cricket
-
-*2026-12-07*
-
-Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.
-
-> 原文出處：[Former England captain Knight retires from cricket](https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Pochettino criticises Premier League over Yoro injury
 
 *2026-12-07*
@@ -315,6 +305,16 @@ Former England captain Heather Knight announces her retirement from cricket at t
 Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.
 
 > 原文出處：[Pochettino criticises Premier League over Yoro injury](https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Former England captain Knight retires from cricket
+
+*2026-12-07*
+
+Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.
+
+> 原文出處：[Former England captain Knight retires from cricket](https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -328,6 +328,16 @@ BBC Sport looks at the key talking points heading into arguably the biggest figh
 
 
 ---
+## Who are the Man City officials in 'sham' funding 'circle of trust'?
+
+*2026-12-07*
+
+BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.
+
+> 原文出處：[Who are the Man City officials in 'sham' funding 'circle of trust'?](https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Two Major League Baseball pitchers convicted in six-figure gambling scheme
 
 *2026-12-07*
@@ -335,13 +345,3 @@ BBC Sport looks at the key talking points heading into arguably the biggest figh
 The Cleveland Guardians players had been accused of rigging bets placed on individual pitches.
 
 > 原文出處：[Two Major League Baseball pitchers convicted in six-figure gambling scheme](https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Man Utd drawn away to Chelsea in FA Cup third round
-
-*2026-12-07*
-
-Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.
-
-> 原文出處：[Man Utd drawn away to Chelsea in FA Cup third round](https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

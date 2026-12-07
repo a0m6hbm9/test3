@@ -196,32 +196,6 @@ Beliau berkata, MTL yang bermula pada Oktober lalu dijangka berterusan sehingga 
 
 
 ---
-## Hamas sahkan ketua sayap tentera, tiga komander terkorban dalam serangan Israel - TVS
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F06%2FPIXX-20260606-GAZA-AFP-PALESTINE.jpg&q=75)
-
-BANDARAYA GAZA, 6 Dis : Hamas pada Ahad mengesahkan ketua sayap tenteranya Nafez Sbeih dan tiga komander lain terkorban dalam serangan udara Israel ke atas sebuah pangsapuri kediaman di sini, lapor Anadolu Ajansi.
-
-Pengesahan itu dibuat beberapa jam selepas tentera Israel memaklumkan bahawa Sbeih disasarkan dan dibunuh dalam satu operasi bersama agensi keselamatan dalam negeri Shin Bet.
-
-Sumber perubatan memberitahu Anadolu bahawa serangan itu mengenai sebuah bangunan kediaman di kawasan Al-Sahaba, kejiranan Al-Daraj di Bandaraya Gaza, mengorbankan enam rakyat Palestin, termasuk dua kanak-kanak.
-
-Hamas mengenal pasti tiga komander lain yang terkorban sebagai Malek Shubeir, ketua badan pengawasan ketenteraan Briged Al-Qassam, Mustafa Ammar yang bertanggungjawab mengawasi keselamatan peribadi Sbeih dan pejabatnya, serta Mahmoud al-Hosari, pembantu Sbeih.
-
-Kumpulan itu memaklumkan bahawa Sbeih pernah terselamat daripada beberapa cubaan pembunuhan oleh Israel, termasuk satu cubaan ketika perang di Gaza. Anak lelaki sulungnya, Jalal, turut terkorban beberapa bulan lepas.
-
-Hamas menegaskan pembunuhan itu “tidak akan mematahkan tekad rakyat kami dan penentangan mereka” serta meletakkan tanggungjawab ke atas kerajaan Israel atas akibat pembunuhan yang berterusan itu.
-
-Sbeih merupakan komander kelima yang mengetuai briged itu sejak Israel melancarkan perang ke atas Gaza pada Oktober 2023. Beliau menggantikan Mohammed Odeh yang dibunuh oleh Israel pada Mei lepas.
-
-Sejak Oktober 2023, Israel melancarkan perang genosid di Gaza yang mengorbankan lebih 74,000 rakyat Palestin dan mencederakan lebih 176,000 yang lain, kebanyakannya wanita dan kanak-kanak, selain memusnahkan 90 peratus infrastruktur wilayah itu. Pelanggaran gencatan senjata yang berkuat kuasa sejak Oktober 2025 terus berlaku tanpa henti. -TVS
-
-> 原文出處：[Hamas sahkan ketua sayap tentera, tiga komander terkorban dalam serangan Israel - TVS](https://www.tvsarawak.my/2026/12/07/hamas-sahkan-ketua-sayap-tentera-tiga-komander-terkorban-dalam-serangan-israel/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## 砂同心善堂喜迎一甲子 秉慈悲精神持续济世 - TVS
 
 *2026-12-07*
@@ -251,6 +225,32 @@ Sejak Oktober 2023, Israel melancarkan perang genosid di Gaza yang mengorbankan 
 宋大峰祖师慈悲济世、无私奉献精神，也成为善堂世代传承及推动慈善公益事业的重要理念。
 
 > 原文出處：[砂同心善堂喜迎一甲子 秉慈悲精神持续济世 - TVS](https://www.tvsarawak.my/2026/12/07/%e7%a0%82%e5%90%8c%e5%bf%83%e5%96%84%e5%a0%82%e5%96%9c%e8%bf%8e%e4%b8%80%e7%94%b2%e5%ad%90-%e7%a7%89%e6%85%88%e6%82%b2%e7%b2%be%e7%a5%9e%e6%8c%81%e7%bb%ad%e6%b5%8e%e4%b8%96/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Hamas sahkan ketua sayap tentera, tiga komander terkorban dalam serangan Israel - TVS
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F06%2FPIXX-20260606-GAZA-AFP-PALESTINE.jpg&q=75)
+
+BANDARAYA GAZA, 6 Dis : Hamas pada Ahad mengesahkan ketua sayap tenteranya Nafez Sbeih dan tiga komander lain terkorban dalam serangan udara Israel ke atas sebuah pangsapuri kediaman di sini, lapor Anadolu Ajansi.
+
+Pengesahan itu dibuat beberapa jam selepas tentera Israel memaklumkan bahawa Sbeih disasarkan dan dibunuh dalam satu operasi bersama agensi keselamatan dalam negeri Shin Bet.
+
+Sumber perubatan memberitahu Anadolu bahawa serangan itu mengenai sebuah bangunan kediaman di kawasan Al-Sahaba, kejiranan Al-Daraj di Bandaraya Gaza, mengorbankan enam rakyat Palestin, termasuk dua kanak-kanak.
+
+Hamas mengenal pasti tiga komander lain yang terkorban sebagai Malek Shubeir, ketua badan pengawasan ketenteraan Briged Al-Qassam, Mustafa Ammar yang bertanggungjawab mengawasi keselamatan peribadi Sbeih dan pejabatnya, serta Mahmoud al-Hosari, pembantu Sbeih.
+
+Kumpulan itu memaklumkan bahawa Sbeih pernah terselamat daripada beberapa cubaan pembunuhan oleh Israel, termasuk satu cubaan ketika perang di Gaza. Anak lelaki sulungnya, Jalal, turut terkorban beberapa bulan lepas.
+
+Hamas menegaskan pembunuhan itu “tidak akan mematahkan tekad rakyat kami dan penentangan mereka” serta meletakkan tanggungjawab ke atas kerajaan Israel atas akibat pembunuhan yang berterusan itu.
+
+Sbeih merupakan komander kelima yang mengetuai briged itu sejak Israel melancarkan perang ke atas Gaza pada Oktober 2023. Beliau menggantikan Mohammed Odeh yang dibunuh oleh Israel pada Mei lepas.
+
+Sejak Oktober 2023, Israel melancarkan perang genosid di Gaza yang mengorbankan lebih 74,000 rakyat Palestin dan mencederakan lebih 176,000 yang lain, kebanyakannya wanita dan kanak-kanak, selain memusnahkan 90 peratus infrastruktur wilayah itu. Pelanggaran gencatan senjata yang berkuat kuasa sejak Oktober 2025 terus berlaku tanpa henti. -TVS
+
+> 原文出處：[Hamas sahkan ketua sayap tentera, tiga komander terkorban dalam serangan Israel - TVS](https://www.tvsarawak.my/2026/12/07/hamas-sahkan-ketua-sayap-tentera-tiga-komander-terkorban-dalam-serangan-israel/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
