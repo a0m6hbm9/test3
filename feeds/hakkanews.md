@@ -2830,7 +2830,7 @@ MyGoPen 實際詢問新北市選舉委員會，副總幹事黃堯章表示，經
 
 ![楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2026-1.webp&q=75)
 
-![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
+![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-f3618ffd-a03b-470f-adbf-ea2b00a727d0-1-201-a.webp&q=65)
 
 ![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-05-dsc07536.webp&q=75)
 
@@ -3446,7 +3446,7 @@ MyGoPen 實際詢問新北市選舉委員會，副總幹事黃堯章表示，經
 
 ![大新竹輕軌「紅藍線整合」達共識 拚2027年底前送審](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-22-1-1.webp&q=75)
 
-![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
+![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-f3618ffd-a03b-470f-adbf-ea2b00a727d0-1-201-a.webp&q=65)
 
 ![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-05-dsc07536.webp&q=75)
 
@@ -3702,7 +3702,7 @@ Shui是水，也是田水（tien shuiˊ）；東興圳源自前人引水灌溉�
 
 ![後生學子田調屏東平原水文化 成果展六堆登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-2026-11-16-115437.webp&q=75)
 
-![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
+![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-f3618ffd-a03b-470f-adbf-ea2b00a727d0-1-201-a.webp&q=65)
 
 ![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-05-dsc07536.webp&q=75)
 

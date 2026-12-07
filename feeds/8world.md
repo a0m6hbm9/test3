@@ -1,3 +1,53 @@
+## 同座组屋装两款晾衣架 蔡厝港居民感困惑
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5YeHhX6I--%2Fc_crop%2Ch_1656%2Cw_2945%2Cx_1%2Cy_150%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Flaundry_racks.jpg%3Fitok%3D-jj6vvMW&q=75)
+
+蔡厝港北5路第752座组屋安装两款晾衣架，上方是伸缩式晾衣架，下方是F形晾衣架。（图：亚洲新闻台/Syamil Sapari）
+
+蔡厝港一些组屋完成家居改进计划后，有居民发现同座组屋竟安装了两款晾衣架。建屋发展局表示，当局尽可能安装伸缩式晾衣架，以降低使用竹竿的安全风险。目前，全岛已有约9万1000个组屋单位安装这类晾衣架。
+
+新传媒亚洲新闻台CNA报道，在蔡厝港北5路第751座到761座组屋，二楼不少单位安装的是可放置传统晾衣竹竿的F形晾衣架，较高楼层的单位则安装无需使用竹竿的伸缩式晾衣架。
+
+隔了一条街的蔡厝港53街第701座到708座组屋，有些组屋全是安装F形晾衣架，有些则全部安装伸缩式晾衣架。
+
+CNA访问了两个组屋区约30名居民，部分居民对不能自行选择晾衣架的款式而感到不解。
+
+住在第751组屋的Joanne说，她被告知基于安全考量，不能选择F形晾衣架，因此不明白为什么二楼单位就没有这方面的安全顾虑。她和几名居民也向邻居收集意见，希望向建屋局反映，争取更换晾衣架。
+
+住在第757座组屋二楼的Zainal Arrifin则说，本以为住家会安装伸缩式晾衣架，结果装上的却是F型的。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7BpTvbsU--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Ff_laundry_racks.jpg%3Fitok%3DKFSH_Vc2&q=75)
+
+蔡厝港53街第704座组屋安装两款晾衣架。（图：亚洲新闻台/Syamil Sapari）
+
+建屋局受询时说，只要条件允许，都会安装伸缩式晾衣架，但由于组屋单位的格局和窗户设计各异，工程人员会在安装前逐一评估。
+
+“只有在建筑设计、结构或单位格局等因素限制伸缩式晾衣架的安装时，才会提供F形晾衣架等替代选项。”
+
+当局也已在家居改进计划投票前，以书面方式通知屋主将安装哪款晾衣架。两个组屋区的所有居民也都在工程展开前，同意安装获安排的款式。
+
+建屋局是在2020年推出伸缩式晾衣架，以降低居民使用竹竿晾衣时受伤或坠楼的风险，以及竹竿掉落伤及路人或损坏财物的风险。
+
+当局指出，自2000年以来，本地至少发生100起竹竿从高处坠落的事故，也曾有人在把晾衣竹竿伸出窗外时不慎坠楼，导致伤亡。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VraLwYQV--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fretractable_laundry_racks.jpg%3Fitok%3Dg0surf5c&q=75)
+
+蔡厝港北5路第752座组屋在家居改进计划下安装的户外伸缩式晾衣架。（图：亚洲新闻台/Syamil Sapari）
+
+住在第751组屋的Susanna说，伸缩式晾衣架沉重，也不方便晾晒大型寝具，原本一两天就能晾干的物品，如今得花上约一个星期。
+
+住在第752座组屋的Varalakshmi Selva则认为，用伸缩式晾衣架晾晒床单等大型物件不成问题。
+
+建屋局表示，当局已根据居民反馈改良设计，2023年起进行投票的家居改进计划项目，采用的伸缩式晾衣架已从六根晾衣杆增至七根。
+
+当局将继续探讨如何改善晾衣架的设计，让居民更方便使用。
+
+> 原文出處：[同座组屋装两款晾衣架 蔡厝港居民感困惑](https://www.8world.com/singapore/choa-chu-kang-hdb-residents-laundry-racks-home-improvement-programme-3362351)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 新加坡国际马拉松落幕 主办方：将改善明年赛事安排
 
 *2026-12-07*
@@ -364,23 +414,35 @@ The police said the accident involved a car and was believed to have been caused
 
 
 ---
-## 华助会明年财政赤字料扩大至900万元 每月捐款额将调高
+## 泽连斯基：G20峰会没受邀 特朗普邀普京但他不去
 
-*2026-12-06*
+*2026-12-07*
 
-华社自助理事会明年将拨出5283万元，加强对低收入家庭和孩童童的援助，也会降低申请补习计划和助学金的家庭收入门槛。 随着援助工作不断扩大，华助会明年的财政赤字预料增加两倍至900万元。华助会董事会主席王乙康透露，理事会计划调高华族社群对华助会的每月捐款额，但最低收入群体的捐款额预计维持不变。 华助会今天（6日）举行一年一度的“准备上学咯！”活动。迈入第23个年头的这项活动今年回到华助会总部举行，约1000户受惠家庭到场参与活动。 社会政策统筹部长兼保健卫生部长、华助会董事会主席王乙康也到场同受惠家庭交流。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--CCNieJwi--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-21t114508z_915095712_rc29soauuhoi_rtrmadp_3_ukraine-crisis-britain-defence.jpg%3Fitok%3DufF9TD7Z&q=75)
 
-王乙康接受媒体访问时指出，华助会今年的财政预算为4400万元，明年预计将增至近5300万元，财政赤字也预计将从今年的300万元扩大到明年的900万元。 他说，随着援助工作和需要帮助的人越来越多，华助会面临的财政压力也越来越大，相信其他自助团体也面对同样的挑战。 华助会已向慈善机构寻求资助，虽然取得一些进展，但仍不足以填补赤字。此外，不少慈善机构只对指定课程或项目拨款，因此华助会在动用这些资金时也受到一定限制。 王乙康指出，调高华族社群对华助会的每月捐款额在所难免，但华助会将谨慎制定调整方案。 “最低收入的家庭，我们希望不要有任何调整。现在他们每个月捐五角钱，不要去改变它，继续五角钱。收入比较高的可能增加五角或一块钱，收入最高的可能就每个月多出几块钱吧。” 王乙康也呼吁华社继续支持华助会，不要退出每月自动扣款的捐款计划，让华助会能够帮助更多弱势群体。
+乌克兰总统泽连斯基（Volodymyr Zelenskiy）。（图：路透社）
 
-为了让更多家庭获得教育援助，华助会明年将降低申请补习和助学金计划的门槛，把家庭总月入顶限从4800元调高到5300元，家庭人均月入顶限则从1400元调高到2000元。 华助会预计，随着收入条件放宽，明年补习计划的学生名额将增加16%，助学金受惠人数则增加9%。
+泽连斯基证实未受邀出席美国G20峰会，并质疑普京是否在主导局面。
 
-华助会明年也将进一步加强“种草植树”策略，在扩大援助范围的同时，为有需要的群体提供更深入和持续的支持。 华助会将聚焦玩乐、兴趣、导师指导和家庭四大领域，帮助孩子建立自信、发掘自身长处和兴趣，以及同值得信赖的成年人建立良好关系，同时加强家庭对孩子的支持。 王乙康指出，过去几年，华助会已推出多项新课程，并同多所学校合作，通过游戏帮助孩子更好地学习，以及发掘他们在学业以外的才华。 他也希望华助会的工作人员能够成为孩子的榜样，在成长的关键阶段给予他们引导。
+他称特朗普邀请普京却未邀他，是因普京若见他受邀就不会出席；但普京最终也不会出席。
 
-华助会今年也通过“准备上学咯！”计划，协助约8500户低收入家庭为新学年做好准备。 每户符合资格的家庭将获得400元家庭电子礼券，可通过SimplyGo支付交通费，也可在参与计划的商家使用，以减轻家庭日常和孩子上学的相关开销。
+泽连斯基建议特朗普改变对普京策略、施压促谈；俄罗斯将由外长拉夫罗夫率团出席14日至15日峰会。
 
-华助会也将扩大社区服务网络，方便更多家庭参与各项计划和使用相关服务。 王乙康透露，华助会计划在2030年之前增设五间服务中心。 首间位于榜鹅北岸的“华助会@榜鹅”新中心预计将在明年第三季末启用，适逢华助会成立35周年。 华助会此前已同当地居民举行两场交流会，以进一步了解居民的需求。
+Volodymyr Zelenskyy: Not invited to G20 summit, Donald Trump invited Putin but he will not attend
 
-> 原文出處：[华助会明年财政赤字料扩大至900万元 每月捐款额将调高](https://www.8world.com/singapore/cdac-ready-for-school-3361936)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+Volodymyr Zelenskyy confirmed that he had not been invited to the US G20 summit and questioned whether Putin was calling the shots. He said Donald Trump had invited Putin but not him because Putin would not attend if he saw that Zelenskyy had been invited; however, Putin ultimately will not attend either. Zelenskyy suggested that Donald Trump change his strategy towards Putin and apply pressure to push for talks. Russia will be represented by a delegation led by Foreign Minister Lavrov at the summit from the 14th to the 15th.
+
+乌克兰总统泽连斯基证实，没有受邀出席在美国举行的二十国集团（G20）峰会，并质疑究竟是美国总统特朗普还是俄罗斯总统普京在主导局面。
+
+泽连斯基接受美国新闻媒体Newsmax访问时说，特朗普邀请了普京出席峰会，却没有邀请他，是因为如果他也受邀，普京就不会出席，而普京最终还是不会出席峰会。
+
+泽连斯基指普京正在向外界展示究竟是谁在制定政策，并认为这不是特朗普的错误，而是二十国集团领导人所犯的错误。
+
+他也建议特朗普改变对普京的策略，转而向普京施压，以展开谈判。
+
+克里姆林宫上星期五（4日）宣布，俄罗斯外交部长拉夫罗夫将率团，出席定下个星期一和星期二（14日至15日）在迈阿密举行的二十国集团峰会。
+
+> 原文出處：[泽连斯基：G20峰会没受邀 特朗普邀普京但他不去](https://www.8world.com/world/g20-3362356)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -407,10 +469,6 @@ US Justice Minister Blanche said there is currently no evidence that Nvidia or i
 布兰奇也同意总统特朗普早前的说法，强调司法部没有证据证明黄仁勋犯罪。
 
 特朗普在英伟达董事会上个月23日，恢复黄仁勋职务后表示，司法部进行了相当全面的调查，认为黄仁勋已洗脱嫌疑。
-
-美司法部长：无证据指英伟达或黄仁勋涉刑事罪
-
-![美司法部长：无证据指英伟达或黄仁勋涉刑事罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1J_gt2_t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-03t173906z_1813827766_rc2h0pa2koty_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3Deu3tNOmJ&q=75)
 
 美国中央情报局局长大致证实 黄乐与中国情报机构有关联
 
@@ -726,19 +784,49 @@ Artificial Intelligence
 
 
 ---
-## 印度五岁女童遭奸杀 18岁嫌犯与警方交火中枪落网
+## 意甲：拉齐奥憾平亚特兰大
 
-*2026-12-06*
+*2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iCHn_wcc--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_182203.png%3Fitok%3DYxfQJSsf&q=75)
+意大利甲组足球联赛消息：拉齐奥遭亚特兰大以2比2逼和。热那亚也以2比2，踢和都灵。尤文图斯以4比0，轻取乌迪内。体育米兰以1比0，险胜帕尔马。
 
-案件发生在印度北方邦贡达（Gonda）一家酒店附近，嫌犯是酒店业主的18岁儿子米什拉（Lavkush Mishra）。（图：印度时报）
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--glQFU-tZ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151251z_1468521518_up1emc6169dc8_rtrmadp_3_soccer-italy-laz-ata.jpg%3Fitok%3DnkMmpsJL&q=75)
 
-印度发生一起女童遭奸杀案。一名五岁女童被发现时身受重伤，送院不治。警方在案发后四小时内逮捕一名18岁男子，嫌犯在与警方交火过程中左腿中枪。 《印度时报》报道，案件发生在印度北方邦贡达（Gonda）一家酒店附近，嫌犯是酒店业主的18岁儿子米什拉（Lavkush Mishra）。 事发时，女童一家回家途中，途经纳瓦布甘杰（Nawabganj）时，决定在酒店附近的路旁过夜。 警方指出，嫌犯涉嫌趁机将女童从母亲身边带走。不久后，女童家属接获消息，得知女童发生意外。 家属赶到现场后，发现女童伤势严重，立即将她送院抢救，但最终不治。 家属随后向警方报案，指控女童遭人强奸及杀害。 当地警方援引强奸罪及《保护儿童免受性侵害法令》的相关条文展开调查，并在女童身亡后追加谋杀罪名。
+拉齐奥队门将曼达斯（Christos Mandas）在比赛中对亚特兰大队球员克尔斯托维奇（Nikola Krstovic）犯规，导致球队被判罚点球。照片摄于12月6日。（图：路透社）
 
-警方通过闭路电视画面锁定嫌犯身份，并将他带往接受问话。 警方指出，嫌犯途中涉嫌以如厕为由要求下车，趁机夺走一名警员的手枪，企图逃跑，并在遭警方包围后向警员开枪。 警方随即开枪还击，击中嫌犯左腿，将他逮捕后送院治疗。 警方表示，嫌犯在案发后短短四小时内落网，案件仍在进一步调查中。
+> 原文出處：[意甲：拉齐奥憾平亚特兰大](https://www.8world.com/sports/serie-a-3362346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-> 原文出處：[印度五岁女童遭奸杀 18岁嫌犯与警方交火中枪落网](https://www.8world.com/world/india-5-year-old-girl-raped-murdered-3361941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+---
+## F1阿布扎比大奖赛：维斯塔潘夺冠
+
+*2026-12-07*
+
+世界一级方程式车赛阿布扎比大奖赛消息：四届世界冠军、红牛车队荷兰籍车手维斯塔潘以1小时27分36.635秒的成绩，摘下冠军。迈凯伦车队澳大利亚籍车手皮亚斯特里以1.672秒的差距，屈居亚军。季军归本赛季冠军、马赛地车队意大利籍车手安东内利。这是维斯塔潘第六次在阿布扎比赛道称王，创下纪录，也是他职业生涯的第76场胜利。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wF7jSZvI--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151452z_814047228_up1emc616crce_rtrmadp_3_motor-f1-abudhabi.jpg%3Fitok%3Da5eExuCT&q=75)
+
+红牛车队车手维斯塔潘（Max Verstappen）夺得阿布扎比一级方程式赛车大奖赛冠军。（图：路透社）
+
+红牛车手维斯塔潘夺得一级方程式阿布扎比大奖赛冠军。
+
+这是维斯塔潘第6次在阿布扎比赛道称王，创下纪录，也是职业生涯第76胜。
+
+迈凯伦车手皮亚斯特里获亚军；马赛地车手安东内利获季军。
+
+F1 Abu Dhabi Grand Prix: Verstappen wins
+
+Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was Verstappen's sixth victory at the Abu Dhabi circuit, a record, and the 76th win of his career. McLaren driver Oscar Piastri came in second, while Mercedes-Benz driver Antonelli finished third.
+
+四届世界冠军、红牛车队荷兰籍车手维斯塔潘以1小时27分36.635秒的成绩，摘下冠军。
+
+迈凯伦车队澳大利亚籍车手皮亚斯特里以1.672秒的差距，屈居亚军。
+
+季军归本赛季冠军、马赛地车队意大利籍车手安东内利。
+
+这是维斯塔潘第六次在阿布扎比赛道称王，创下纪录，也是他职业生涯的第76场胜利。
+
+> 原文出處：[F1阿布扎比大奖赛：维斯塔潘夺冠](https://www.8world.com/sports/f1-abu-dhabi-3362336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -993,50 +1081,6 @@ Several Premier League matches have concluded, with Chelsea scoring twice in sto
 English Premier League
 
 > 原文出處：[英超：切尔西补时连进两球 2比1险胜水晶宫](https://www.8world.com/sports/epl-chelsea-crystal-palace-3357976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 意大利杯：克雷莫内塞2比0战胜科莫 打进复赛
-
-*2026-12-03*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cBAU3x1N--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F941928601_2081231762584420_7642372786777690602_n.jpeg%3Fitok%3DJJ5G8D38&q=75)
-
-客场作战的克雷莫内塞在16强赛中，以2比0战胜科莫，成功打进复赛。（图：Facebook/U.S. Cremonese）
-
-意大利杯16强赛，克雷莫内塞客场2比0击败科莫。
-
-Italian Cup: Cremonese beat Como 2-0 to advance
-
-In the Italian Cup round of 16, Cremonese beat Como 2-0 away from home. Cremonese advanced to the next round.
-
-意大利杯足球赛消息：客场作战的克雷莫内塞在16强赛中，以2比0战胜科莫，成功打进复赛。
-
-> 原文出處：[意大利杯：克雷莫内塞2比0战胜科莫 打进复赛](https://www.8world.com/sports/coppa-italia-us-cremonese-3357966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 德国杯：莱比锡加时赛5比4险胜莱沃库森 晋级复赛
-
-*2026-12-03*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zGTfabbc--%2Fc_crop%2Ch_1687%2Cw_3000%2Cx_0%2Cy_180%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F2026-12-02t193623z_1778129887_up1emc21igmep_rtrmadp_3_soccer-germany-lev-rbl.jpg%3Fitok%3DtDSMHBMy&q=75)
-
-莱比锡以5比4险胜莱沃库森，打进复赛。（图：路透社）
-
-德国杯16强赛，莱比锡客场加时以5比4险胜莱沃库森，晋级八强。
-
-双方正赛3比3、加时各进一球；恩昆库在加时结束前一分钟攻入制胜球。
-
-法兰克福5比2大胜多特蒙德晋级；弗赖堡和奥格斯堡也分别淘汰对手。
-
-German Cup: Leipzig edge Leverkusen 5-4 after extra time to reach quarter-finals
-
-In the German Cup round of 16, Leipzig beat Bayer Leverkusen 5-4 away after extra time to advance to the quarter-finals. The sides were tied 3-3 at the end of regulation and scored once each in extra time, with Christopher Nkunku netting the winner a minute before the end of extra time. Eintracht Frankfurt thrashed Borussia Dortmund 5-2 to go through, while Freiburg and Augsburg also knocked out their respective opponents.
-
-德国杯足球赛消息：客场作战的莱比锡在16强赛中，同莱沃库森陷入苦战。正赛结束时，两队以3比3打成平手。加时再战，两队又各进一球，难分胜负，直到加时赛结束前一分钟，法国籍边锋恩昆库为莱比锡攻入致胜一球，助球队以5比4胜出，打进复赛。完场前，两队各有一名球员接到红卡。其他赛事方面：凯撒斯劳滕以1比2，输给弗赖堡，止步16强。法兰克福以5比2，狂胜多特蒙德，晋级八强。波鸿先盛后衰，最终以1比2不敌奥格斯堡，无缘晋级。
-
-> 原文出處：[德国杯：莱比锡加时赛5比4险胜莱沃库森 晋级复赛](https://www.8world.com/sports/dfb-pokal-leipzig-3357961)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1428,6 +1472,76 @@ Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。
 
 
 ---
+## 薛之谦演唱会突发左耳失聪，工作人员：提心吊胆的一晚
+
+*2026-12-07*
+
+《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄
+
+红足半世纪，明星御用发型师David Gan宣布关闭发廊
+
+“Vogue”中国版编辑公开大学生实习求助信，嘲讽“扶贫中”惹众怒、丢饭碗！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--9AdcK0I6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_joker_xue_01.jpeg%3Fitok%3Dw0AgIN4j&q=75)
+
+Joker Xue suddenly loses hearing in left ear during concert, staff call it a nerve-racking night
+
+Joker Xue suddenly lost hearing in his left ear midway through his The King of Beasts tour concert in Ganzhou, Jiangxi, on Jul 4, and repeatedly checked whether his in-ear monitor was faulty. Although the incident left staff on edge, he still completed the entire show using his right ear and stage experience. His tour began in March and has completed 100 shows so far, and staff said he was suspected to be suffering from “fatigue-related hearing loss” after a prolonged period of intense work. Some fans at the venue voiced concern about his health, while Xue reassured them and joked about the discomfort in his ear to lighten the mood.
+
+薛之谦4日在江西赣州举行《万兽之王》巡回演唱会时，演出途中左耳突然听不见，一度反复确认是否为监听设备故障。
+
+尽管突发状况让工作人员紧张，薛之谦仍靠右耳和舞台经验完成整场演出。
+
+他的巡演自3月展开，至今已完成100场，工作人员透露，薛之谦疑似因长期高强度工作出现“疲劳性失聪”。
+
+有粉丝当场表达对他健康的担忧，薛之谦则安慰歌迷，并以玩笑带过耳朵不适，缓和现场气氛。
+
+（综合讯）中国歌手薛之谦《万兽之王》巡回演唱会自3月展开，至今已经完成100场演出，不过，他于4日在江西赣州登台时，演出途中左耳突然听不见，让他一度以为是监听设备出问题，不断将耳机取下确认，尽管突发状况让现场工作人员捏了一把冷汗，他仍靠着右耳及多年舞台经验，咬牙完成整场演出。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_pTrwDzu--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_joker_xue_02.jpeg%3Fitok%3DeAfOiI8A&q=75)
+
+薛之谦的巡演自3月开始，至今已完成100场演出，平均约2.6天就得登台一次，期间还要兼顾综艺节目录制，行程相当紧凑，工作人员事后透露，当晚可说是“提心吊胆的一晚”，并指出他疑似因长时间、高强度工作，出现“疲劳性失聪”的情况。
+
+另外，薛之谦在演唱会上与歌迷互动时，有粉丝红着眼眶向他喊话，表示如果见面的代价是牺牲健康，宁可不要这样的演出，对此，薛之谦则立刻安慰对方，“我都好啦！”还开玩笑称耳朵怪怪的只是因为“很久没有挖耳屎”，试图缓和现场气氛。
+
+![薛之谦预告50岁退休，粉丝崩溃不接受](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5PQf6rHG--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_jokerxue.jpg%3Fitok%3Djuxh9GS9&q=75)
+
+薛之谦脸肿冒巨痘登台 主动投大屏幕自嘲“好恶心”
+
+![薛之谦脸肿冒巨痘登台 主动投大屏幕自嘲“好恶心”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kovDUt1a--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F11%2F20261011_ent_joker-xue-1.jpg%3Fitok%3D9XbMT9Yt&q=75)
+
+演唱会设备故障被惹怒！薛之谦当众骂团队：现在给我修
+
+![演唱会设备故障被惹怒！薛之谦当众骂团队：现在给我修](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KEatu3su--%2Fc_crop%2Ch_888%2Cw_1579%2Cx_1%2Cy_80%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F02%2F20261002_ent_joker-xue.jpg%3Fitok%3DKD5I-fAH&q=75)
+
+14年烟火气散尽，薛之谦创办的连锁火锅店全数关闭
+
+![14年烟火气散尽，薛之谦创办的连锁火锅店全数关闭](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YB43OejA--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F06%2F08%2F20260608_ent_jokerxue.jpg%3Fitok%3DpJZksPOL&q=75)
+
+多次漂染导致头皮受损，薛之谦满头斑秃、冒水泡！
+
+![多次漂染导致头皮受损，薛之谦满头斑秃、冒水泡！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--y73Vo5JG--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F04%2F09%2F20260409_ent_joker_xue_01.jpg%3Fitok%3DCnAR7yvi&q=75)
+
+新片上映：Violent Night 2
+
+Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
+
+最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[薛之谦演唱会突发左耳失聪，工作人员：提心吊胆的一晚](https://www.8world.com/e-news/joker-xue-3362341)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## Selina罕见带3岁儿子公开亮相！“小腰果”化身蜘蛛侠萌翻全场
 
 *2026-12-06*
@@ -1623,90 +1737,6 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[韩国资深歌手金勋惊传离世！真实年龄成谜，死因未公开](https://www.8world.com/jk-zone/kim-hoon-3361766)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 浮罗交怡：海岛假期的另一面
-
-*2026-12-06*
-
-![Kilim Geoforest Park（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NF6I9Per--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_01.jpg%3Fitok%3DIMvpMgwQ&q=75)
-
-![天空中盘旋着不少猛禽（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KluuW1Xa--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_06.jpg%3Fitok%3DvEgvDBQW&q=75)
-
-![弹涂鱼（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--QqVTyaas--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_05.jpg%3Fitok%3De__0T0k2&q=75)
-
-![猴子跳上船头（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NghphK75--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_07.jpg%3Fitok%3DU6QNFqB0&q=75)
-
-![穿过石灰岩洞（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--sHZFx49b--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_08.jpg%3Fitok%3DSmg6nLrO&q=75)
-
-![古老岩壁（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nV_93TMx--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_02.jpg%3Fitok%3D2ONE1FN5&q=75)
-
-![红树林种子（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nHgXZ_7y--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_04.jpg%3Fitok%3D-IFHzApo&q=75)
-
-![浮罗交怡是观赏红树林的最佳地点之一（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--LGLoqvO8--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_03.jpg%3Fitok%3DoPifYsvC&q=65)
-
-提起浮罗交怡（Langkawi），大多数人想到的，或许是海滩、度假酒店和海上活动。这趟旧地重游没有选择海边，而是住进乡村风情的 Temple Tree Resort体验南洋老宅 。除了不一样的住宿体验，也探索阳光沙滩之外的浮罗交怡，从乘船深入红树林，认识岛上的自然生态，到亲手陶艺制作，了解当地的传统工艺。换个角度，感受海岛假期的另一面。
-
-乘船探索红树林是浮罗交怡旅游的一大亮点，多家旅行业者都推出红树林游船（Mangrove River Cruise），带你来到岛屿东北部基利姆森林公园（Kilim Geoforest Park），沿着基利姆河参观石灰岩洞、游览红树林保护区，观赏老鹰猎食，呈献非常“国家地理”式的旅游趣味，很受游客的欢迎。
-
-我们参加的是由生态旅游专家JungleWalla（https://junglewalla.com/）安排的私人包船行程，导游对生态和自然环境有更深入的讲解。游船时间长达三个小时，原本担心会有点沉闷，没想到一路惊喜不断，从地质、植物到野生动物都有新的认识，原来红树林比想象中精彩得多。
-
-浮罗交怡是观赏红树林的最佳地点之一。马来西亚拥有丰富的红树林生态，全球114种专属红树林植物中，马来西亚就有104种，占约91%，浮罗交怡记录了85种红树林植物，占马来西亚相关物种总数的70%以上。
-
-浮罗交怡是联合国教科文组织世界地质公园，拥有东南亚最古老的岩层，岛上不同地区的岩石形成于不同地质时期，最古老的岩层已有超过5亿5000万年历史。基利姆一带的石灰岩地貌经过漫长岁月的侵蚀，形成峭壁、峡谷和洞穴。大片红树林就生长在这些古老的石灰岩地貌之间，雨林与远古岩层交织，构成独特的自然景观。船只从开阔水域驶入红树林水道，也让人有机会近距离观察沿岸植物和湿地生态。
-
-滩涂上看到弹涂鱼和招潮蟹，水边可见水獭、翠鸟和蜥蜴。来到老鹰聚集的区域，天空中盘旋着不少猛禽，JungleWalla主张无喂食的环保导览，不使用食物诱导动物，坐在船上安静观察，同样可以捕捉道精彩画面。
-
-进入猴子出没的区域，更加有趣。其他船只靠近时，猴子往往会向游客伸手讨食，甚至跳上船来。不过，看到JungleWalla的船只靠近，居然分辨得出，知道这家的导游不会提供食物，对船上的我们不理不睬。
-
-![自己捏制的珊瑚饰纹作品（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ssvIr_1m--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_11.jpg%3Fitok%3DYA2FsY5H&q=75)
-
-![陶艺家Radzi Ismail（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7uwMvx04--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_10.jpg%3Fitok%3DLQpKeNHh&q=75)
-
-![拉坯示范（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--pmYr_0_3--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_13.jpg%3Fitok%3DAtXK8kxa&q=75)
-
-![压纹示范（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JRYWp78L--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_12.jpg%3Fitok%3DZwITDTCq&q=75)
-
-![岛上的第一家陶艺工作坊。（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PQqpRIIC--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_09.jpg%3Fitok%3DlVXsbWZ4&q=75)
-
-![工作室的礼品部门（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WzQ0mn9T--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_14.jpg%3Fitok%3DQrNRhHKo&q=75)
-
-从自然生态转到亲手制作陶艺，是另一种认识浮罗交怡的方式。位于瓜镇的Ilham Ceramic Studio，是当地陶艺家Radzi Ismail创办的工作室。他是第四代浮罗交怡岛民，2015年回到家乡后，在这里发展陶艺创作与教学，也把岛上的自然景观和海洋生物融入作品设计。
-
-工作室也为游客设计陶艺体验活动，不需要任何陶艺基础，也能动手创作。看过老师的陶艺示范之后，轮到我们自己动手制作珊瑚饰纹陶盘。先将陶土压在碗形模具上，塑出盘子的基本形状，再慢慢修整边缘，接着用小块陶土黏上海星和贝壳等装饰，做出海洋主题的纹理。
-
-完成初步塑形后，陶盘必须先晾干，再以玻璃球在陶土表面制作色彩，之后放入窑炉烧制，整个过程还需要好一段时日才能取回或安排寄送。成品可以寄送到马来西亚境内，来自新加坡的游客，通常会安排寄到马来西亚朋友家中，再带回新加坡。亲手制作的陶盘虽然不算精致，却是每件独一无二，成为海岛假期很有纪念意义的作品。
-
-![传统文化博物馆（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GNFdY257--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_16.jpg%3Fitok%3DbbSLOzVx&q=75)
-
-![浮罗交怡手工艺品文化中心（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--v1u_EGS5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_15.jpg%3Fitok%3Dk6ui2F1m&q=75)
-
-![婚俗博物馆（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--eg2k02TE--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_17.jpg%3Fitok%3DLinUKsGq&q=75)
-
-![认识马来西亚传统手工艺（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HlWnc0_w--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_18.jpg%3Fitok%3DD2mcgEfL&q=75)
-
-![销售区（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JwtJ-Wh---%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_19.jpg%3Fitok%3DsnVRhhL3&q=75)
-
-浮罗交怡是免税岛屿，岛上有很多免税商店，随意看了几间，都是巧克力、糕饼、免税酒等等。团友想找一些更有地方特色的手工艺品作为纪念，于是来到了浮罗交怡手工艺品文化中心（Langkawi Craft Complex）。
-
-司机推荐这里是什么都有的手工艺品大卖场，实际来到才发现这其实也是一处文化展厅，除了销售区，还有传统文化博物馆和婚俗博物馆，通过实物藏品和图文展板，介绍马来西亚的传统工艺、历史文物和婚俗文化，而且免费开放参观。
-
-中心也安排传统工艺示范和互动体验活动，包括蜡染绘画、木雕、编织等，游客有机会近距离了解工匠的制作过程，也可以报名参加手工艺工作坊，部分活动需要提前预约。可惜我们到访时现场相当安静，游客不多，未能看到太多活动进行。
-
-销售区则汇集了来自马来西亚各地的手工艺品，包括木雕、藤编、织物、陶瓷、手工染色纺织品等，选择相当丰富。团友们在这里慢慢挑选，一次过把圣诞礼物都买好！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[浮罗交怡：海岛假期的另一面](https://www.8world.com/travel/langkawi-3361686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2445,6 +2475,90 @@ Warren Buffett的故事告诉我们：他是“尽管这样吃依然长寿”，
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[每天5罐可乐、偏爱高糖高盐快餐 Warren Buffett的长寿秘诀是什么？](https://www.8world.com/bodysos/what-is-warren-buffetts-secret-to-longevity-3360481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 浮罗交怡：海岛假期的另一面
+
+*2026-12-06*
+
+![Kilim Geoforest Park（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NF6I9Per--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_01.jpg%3Fitok%3DIMvpMgwQ&q=75)
+
+![天空中盘旋着不少猛禽（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--KluuW1Xa--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_06.jpg%3Fitok%3DvEgvDBQW&q=75)
+
+![弹涂鱼（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--QqVTyaas--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_05.jpg%3Fitok%3De__0T0k2&q=75)
+
+![猴子跳上船头（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NghphK75--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_07.jpg%3Fitok%3DU6QNFqB0&q=75)
+
+![穿过石灰岩洞（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--sHZFx49b--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_08.jpg%3Fitok%3DSmg6nLrO&q=75)
+
+![古老岩壁（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nV_93TMx--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_02.jpg%3Fitok%3D2ONE1FN5&q=75)
+
+![红树林种子（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nHgXZ_7y--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_04.jpg%3Fitok%3D-IFHzApo&q=75)
+
+![浮罗交怡是观赏红树林的最佳地点之一（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--LGLoqvO8--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_03.jpg%3Fitok%3DoPifYsvC&q=65)
+
+提起浮罗交怡（Langkawi），大多数人想到的，或许是海滩、度假酒店和海上活动。这趟旧地重游没有选择海边，而是住进乡村风情的 Temple Tree Resort体验南洋老宅 。除了不一样的住宿体验，也探索阳光沙滩之外的浮罗交怡，从乘船深入红树林，认识岛上的自然生态，到亲手陶艺制作，了解当地的传统工艺。换个角度，感受海岛假期的另一面。
+
+乘船探索红树林是浮罗交怡旅游的一大亮点，多家旅行业者都推出红树林游船（Mangrove River Cruise），带你来到岛屿东北部基利姆森林公园（Kilim Geoforest Park），沿着基利姆河参观石灰岩洞、游览红树林保护区，观赏老鹰猎食，呈献非常“国家地理”式的旅游趣味，很受游客的欢迎。
+
+我们参加的是由生态旅游专家JungleWalla（https://junglewalla.com/）安排的私人包船行程，导游对生态和自然环境有更深入的讲解。游船时间长达三个小时，原本担心会有点沉闷，没想到一路惊喜不断，从地质、植物到野生动物都有新的认识，原来红树林比想象中精彩得多。
+
+浮罗交怡是观赏红树林的最佳地点之一。马来西亚拥有丰富的红树林生态，全球114种专属红树林植物中，马来西亚就有104种，占约91%，浮罗交怡记录了85种红树林植物，占马来西亚相关物种总数的70%以上。
+
+浮罗交怡是联合国教科文组织世界地质公园，拥有东南亚最古老的岩层，岛上不同地区的岩石形成于不同地质时期，最古老的岩层已有超过5亿5000万年历史。基利姆一带的石灰岩地貌经过漫长岁月的侵蚀，形成峭壁、峡谷和洞穴。大片红树林就生长在这些古老的石灰岩地貌之间，雨林与远古岩层交织，构成独特的自然景观。船只从开阔水域驶入红树林水道，也让人有机会近距离观察沿岸植物和湿地生态。
+
+滩涂上看到弹涂鱼和招潮蟹，水边可见水獭、翠鸟和蜥蜴。来到老鹰聚集的区域，天空中盘旋着不少猛禽，JungleWalla主张无喂食的环保导览，不使用食物诱导动物，坐在船上安静观察，同样可以捕捉道精彩画面。
+
+进入猴子出没的区域，更加有趣。其他船只靠近时，猴子往往会向游客伸手讨食，甚至跳上船来。不过，看到JungleWalla的船只靠近，居然分辨得出，知道这家的导游不会提供食物，对船上的我们不理不睬。
+
+![自己捏制的珊瑚饰纹作品（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ssvIr_1m--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_11.jpg%3Fitok%3DYA2FsY5H&q=75)
+
+![陶艺家Radzi Ismail（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--7uwMvx04--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_10.jpg%3Fitok%3DLQpKeNHh&q=75)
+
+![拉坯示范（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--pmYr_0_3--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_13.jpg%3Fitok%3DAtXK8kxa&q=75)
+
+![压纹示范（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JRYWp78L--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_12.jpg%3Fitok%3DZwITDTCq&q=75)
+
+![岛上的第一家陶艺工作坊。（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PQqpRIIC--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_09.jpg%3Fitok%3DlVXsbWZ4&q=75)
+
+![工作室的礼品部门（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WzQ0mn9T--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_14.jpg%3Fitok%3DQrNRhHKo&q=75)
+
+从自然生态转到亲手制作陶艺，是另一种认识浮罗交怡的方式。位于瓜镇的Ilham Ceramic Studio，是当地陶艺家Radzi Ismail创办的工作室。他是第四代浮罗交怡岛民，2015年回到家乡后，在这里发展陶艺创作与教学，也把岛上的自然景观和海洋生物融入作品设计。
+
+工作室也为游客设计陶艺体验活动，不需要任何陶艺基础，也能动手创作。看过老师的陶艺示范之后，轮到我们自己动手制作珊瑚饰纹陶盘。先将陶土压在碗形模具上，塑出盘子的基本形状，再慢慢修整边缘，接着用小块陶土黏上海星和贝壳等装饰，做出海洋主题的纹理。
+
+完成初步塑形后，陶盘必须先晾干，再以玻璃球在陶土表面制作色彩，之后放入窑炉烧制，整个过程还需要好一段时日才能取回或安排寄送。成品可以寄送到马来西亚境内，来自新加坡的游客，通常会安排寄到马来西亚朋友家中，再带回新加坡。亲手制作的陶盘虽然不算精致，却是每件独一无二，成为海岛假期很有纪念意义的作品。
+
+![传统文化博物馆（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GNFdY257--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_16.jpg%3Fitok%3DbbSLOzVx&q=75)
+
+![浮罗交怡手工艺品文化中心（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--v1u_EGS5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_15.jpg%3Fitok%3Dk6ui2F1m&q=75)
+
+![婚俗博物馆（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--eg2k02TE--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_17.jpg%3Fitok%3DLinUKsGq&q=75)
+
+![认识马来西亚传统手工艺（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HlWnc0_w--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_18.jpg%3Fitok%3DD2mcgEfL&q=75)
+
+![销售区（图：黄匡宁）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--JwtJ-Wh---%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_langkawi_19.jpg%3Fitok%3DsnVRhhL3&q=75)
+
+浮罗交怡是免税岛屿，岛上有很多免税商店，随意看了几间，都是巧克力、糕饼、免税酒等等。团友想找一些更有地方特色的手工艺品作为纪念，于是来到了浮罗交怡手工艺品文化中心（Langkawi Craft Complex）。
+
+司机推荐这里是什么都有的手工艺品大卖场，实际来到才发现这其实也是一处文化展厅，除了销售区，还有传统文化博物馆和婚俗博物馆，通过实物藏品和图文展板，介绍马来西亚的传统工艺、历史文物和婚俗文化，而且免费开放参观。
+
+中心也安排传统工艺示范和互动体验活动，包括蜡染绘画、木雕、编织等，游客有机会近距离了解工匠的制作过程，也可以报名参加手工艺工作坊，部分活动需要提前预约。可惜我们到访时现场相当安静，游客不多，未能看到太多活动进行。
+
+销售区则汇集了来自马来西亚各地的手工艺品，包括木雕、藤编、织物、陶瓷、手工染色纺织品等，选择相当丰富。团友们在这里慢慢挑选，一次过把圣诞礼物都买好！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[浮罗交怡：海岛假期的另一面](https://www.8world.com/travel/langkawi-3361686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

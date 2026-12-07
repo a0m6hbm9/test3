@@ -18,13 +18,13 @@
 
 
 ---
-## 【每9人約1人患哮喘】澳洲哮喘死亡個案十年最多 女性佔近三份之二
+## 【每9人1人患哮喘】澳洲哮喘死亡個案十年最多 女性佔近三份之二
 
 *2026-12-07*
 
-484 宗哮喘死亡個案中，女性佔近三份之二。全國健康調查估計，全澳有接近 280 萬人有哮喘，相當於每 9 人約有 1 人。 #sbsaudiopodcast #sbscantonese #cantonese
+484 宗哮喘死亡個案中，女性佔近三份之二。全國健康調查估計，全澳有近 280 萬人有哮喘，相當於每 9 人，約有 1 人。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【每9人約1人患哮喘】澳洲哮喘死亡個案十年最多 女性佔近三份之二](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-registered-484-asthma-deaths-in-2025-the-highest-count-in-a-decade/d8a1ky8s4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[【每9人1人患哮喘】澳洲哮喘死亡個案十年最多 女性佔近三份之二](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-registered-484-asthma-deaths-in-2025-the-highest-count-in-a-decade/d8a1ky8s4)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -558,13 +558,13 @@ Learn everyday English for asking about accessibility and access needs at an eve
 
 
 ---
-## 【入夏迎熱浪】首府城市本周何時最熱？如何預防中暑？
+## 【入夏迎熱浪】首府城市何時最熱？如何預防中暑？
 
 *2026-11-30*
 
 澳洲入夏即迎極端熱浪，全澳八大首府城市本周何時最熱？ #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【入夏迎熱浪】首府城市本周何時最熱？如何預防中暑？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/extreme-heatwave-au-summer/gsjfja11t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[【入夏迎熱浪】首府城市何時最熱？如何預防中暑？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/extreme-heatwave-au-summer/gsjfja11t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

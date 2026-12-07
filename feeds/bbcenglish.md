@@ -1,3 +1,13 @@
+## Hospital bosses given one month to draw up plans to end corridor care
+
+*2026-12-07*
+
+Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.
+
+> 原文出處：[Hospital bosses given one month to draw up plans to end corridor care](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Eisenkot says he's ready to form Israeli government
 
 *2026-12-06*
@@ -5,6 +15,16 @@
 His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.
 
 > 原文出處：[Eisenkot says he's ready to form Israeli government](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Watch: What hurdles remain before a new Israeli government forms?
+
+*2026-12-06*
+
+Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.
+
+> 原文出處：[Watch: What hurdles remain before a new Israeli government forms?](https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -88,16 +108,6 @@ Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister
 
 
 ---
-## One year on from Bondi Beach shooting, Australia remembers
-
-*2026-12-06*
-
-Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.
-
-> 原文出處：[One year on from Bondi Beach shooting, Australia remembers](https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Body of missing child found in pond, say police
 
 *2026-12-06*
@@ -105,16 +115,6 @@ Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival
 The child's death is being treated as unexplained but not suspicious, says Surrey Police.
 
 > 原文出處：[Body of missing child found in pond, say police](https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Gambian president wins third term in tight election
-
-*2026-12-06*
-
-Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.
-
-> 原文出處：[Gambian president wins third term in tight election](https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,6 +178,16 @@ Burnham has faced pressure over his meetings with the club, since it was charged
 
 
 ---
+## Gambian president wins third term in tight election
+
+*2026-12-06*
+
+Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.
+
+> 原文出處：[Gambian president wins third term in tight election](https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Iran says women can ride motorcycles - but only if they wear a hijab
 
 *2026-12-06*
@@ -195,16 +205,6 @@ Tehran has launched a programme allowing women to receive a motorcycle licence -
 Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.
 
 > 原文出處：[Two British men freed after 18 years in Dubai prison](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Hamas military chief killed in overnight Gaza strike
-
-*2026-12-06*
-
-The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".
-
-> 原文出處：[Hamas military chief killed in overnight Gaza strike](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

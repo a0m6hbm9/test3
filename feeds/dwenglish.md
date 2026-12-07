@@ -52,7 +52,7 @@ Gambia's electoral commission says incumbent Adama Barrow, who came to power a d
 
 *2026-12-06*
 
-Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia. DW has more
+Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia.
 
 > 原文出處：[Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation](https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -242,7 +242,7 @@ Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be
 
 *2026-12-05*
 
-Frank-Walter Steinmeier has renewed his call for a two-state solution during a visit to Israel. The German president is on a tour of the Middle East that also includes stops in Qatar and Jordan. DW has more.
+Frank-Walter Steinmeier has renewed his call for a two-state solution during a visit to Israel. The German president is on a tour of the Middle East that also includes stops in Qatar and Jordan.
 
 > 原文出處：[Germany news: Steinmeier urges Israel to pursue two-state solution](https://www.dw.com/en/germany-news-steinmeier-urges-israel-to-pursue-two-state-solution/live-80147897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
