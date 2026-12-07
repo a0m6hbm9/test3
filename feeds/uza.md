@@ -82,6 +82,32 @@
 
 
 ---
+## 瑞士的美丽角落——卢加诺
+
+*2026-12-07*
+
+融合了意大利文化与瑞士宁静的卢加诺，以其清澈的湖泊、雄伟的阿尔卑斯山景和独特的建筑，成为独具特色的摄影胜地。
+
+![乌兹别克斯坦苏尔坎达里亚的美妙目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2022%2F06%2F06%2F02%2F45%2FVNnZBaem6MWFHVfp89QpTW8bk71dUhgp_low.jpg&q=35)
+
+> 原文出處：[瑞士的美丽角落——卢加诺](https://uza.uz/cn/posts/post_953509)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
+
+
+---
+## 阿曼将主办大型国际展览
+
+*2026-12-07*
+
+12月8日至9日，阿曼将举办首届“物流-2026”展览暨会议。预计将有70多家本地和国际机构、来自各领域的近30名演讲者以及22家初创企业参加。
+
+![阿曼媒体：乌兹别克斯坦与阿曼正迈入经济合作新阶段](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F23%2F07%2F53%2FDjRFdl4raGrT5m22vUGnyooM0VludxBT_low.jpg&q=75)
+
+阿曼媒体：乌兹别克斯坦与阿曼正迈入经济合作新阶段
+
+> 原文出處：[阿曼将主办大型国际展览](https://uza.uz/cn/posts/post_953518)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
+
+
+---
 ## 相扑选手在“独联体杯”上获奖，跳水项目中塔什干队获得乌兹别克斯坦杯冠军
 
 *2026-12-07*
@@ -265,30 +291,6 @@
 ![英国情报部门警告存在严重冲突的风险](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2024%2F02%2F09%2F06%2F38%2FuPJlB0Lz3zHnaTrjiOs1lLUHkFg88IzK_low.jpg&q=75)
 
 > 原文出處：[英国呼吁企业转向新的网络防护系统](https://uza.uz/cn/posts/post_950969)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
-
-
----
-## 俄罗斯正在扩大其在北约东北边境附近的军事存在
-
-*2026-12-04*
-
-据“路透社”报道，通过商业卫星拍摄的图像显示，芬兰和瑞典加入北约后，俄罗斯正在扩大其在该联盟东北翼附近的军事基础设施。
-
-![俄罗斯警告与北约发生军事对抗的高风险](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F28%2F12%2F41%2FF19gIoPJkAkRoa8zFc1M6XeFRbMo5J3y_low.jpg&q=75)
-
-> 原文出處：[俄罗斯正在扩大其在北约东北边境附近的军事存在](https://uza.uz/cn/posts/post_950872)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
-
-
----
-## 疫苗受害者应向谁索赔？疫苗受害者应向谁索赔？
-
-*2026-12-04*
-
-德国联邦最高法院就声称接种新冠疫苗后健康受损的公民作出了一项重要裁决。在此类情况下，负责支付赔偿的是联邦政府。
-
-![在奥地利，拒绝接种疫苗的公民将被罚款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F02%2F11%2F51%2FDJDzee1pX1nT7MlGFtlQ2EiW9fYgimfG_low.jpg&q=75)
-
-> 原文出處：[疫苗受害者应向谁索赔？疫苗受害者应向谁索赔？](https://uza.uz/cn/posts/post_950965)｜授權：版權屬烏茲別克國家通訊社（UzA）所有
 
 
 ---

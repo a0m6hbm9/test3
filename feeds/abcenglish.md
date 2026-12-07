@@ -1,3 +1,13 @@
+## Deaths in custody highest on record with 30pc spike in one year
+
+*2026-12-07｜Kirstie Wellauer and Tahnee Jash*
+
+Australia logs its highest number of deaths in custody on record, with First Nations people over-represented.
+
+> 原文出處：[Deaths in custody highest on record with 30pc spike in one year](https://www.abc.net.au/news/2026-12-07/australia-highest-number-of-deaths-in-custody-on-record/107469606)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## No restrictions as Australia lets Green off the leash
 
 *2026-12-07*
@@ -18,13 +28,13 @@ Corey Hannett has told the royal commission he has no memory of threatening to w
 
 
 ---
-## Breaking: Hundreds of residents without power as Perth swelters, storms on horizon
+## Fires and power outages across Perth as city records hottest day since February
 
 *2026-12-07｜Tabarak Al Jrood and Lauren Smith*
 
 Hundreds of people are without power with spot fires igniting across Perth as the city sweltered through its hottest day since February.
 
-> 原文出處：[Breaking: Hundreds of residents without power as Perth swelters, storms on horizon](https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Fires and power outages across Perth as city records hottest day since February](https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ Whatever your Christmas looks like, we have something for you, from the perfect 
 From carols to special concerts and programs marking the season, enjoy music for Christmas on ABC Classic.
 
 > 原文出處：[Guide to listening: Christmas on ABC Classic](https://www.abc.net.au/news/2026-12-07/guide-to-listening-christmas-on-abc-classic-2026/107469504)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Qld premier deflects questions over cost of 2032 Olympic venues
-
-*2026-12-07｜Alex Brewster*
-
-Queensland's premier has not committed to revealing the cost of any 2032 Olympic and Paralympic Games venues, including the new Brisbane stadium, before the next election.
-
-> 原文出處：[Qld premier deflects questions over cost of 2032 Olympic venues](https://www.abc.net.au/news/2026-12-07/olympic-venues-brisbane-2032-cost/107470006)｜授權：版權屬澳洲廣播公司（ABC）及公眾

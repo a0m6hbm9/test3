@@ -1,3 +1,23 @@
+## 中國假信實變台灣新聞新加坡媒體調查中天186部影片不實或誤導
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+中國假信實變台灣新聞新加坡媒體調查中天186部影片不實或誤導
+
+> 原文出處：[中國假信實變台灣新聞新加坡媒體調查中天186部影片不實或誤導](https://cofacts.tw/article/24lm9l2bcysmi)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://vt.tiktok.com/ZSs332Xpw/
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+https://vt.tiktok.com/ZSs332Xpw/
+
+> 原文出處：[https://vt.tiktok.com/ZSs332Xpw/](https://cofacts.tw/article/1srjr88y5t8ax)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.youtube.com/shorts/dFMNA_nPZmI?si=-bZL-rjDKAzsr1e3
 
 *2026-12-07｜Cofacts 真的假的（社群查核資料）*
@@ -2237,23 +2257,3 @@ https://www.facebook.com/share/v/1DvBBRFiNN/?mibextid=wwXIfr
 730
 
 > 原文出處：[730](https://cofacts.tw/article/CTmPSaIBEY7yIwhptFsq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/1EChs3ZYB8/
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1EChs3ZYB8/
-
-> 原文出處：[https://www.facebook.com/share/r/1EChs3ZYB8/](https://cofacts.tw/article/2j7pvdf2dgo2n)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://vt.tiktok.com/ZSs7rVYbN/
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-https://vt.tiktok.com/ZSs7rVYbN/
-
-> 原文出處：[https://vt.tiktok.com/ZSs7rVYbN/](https://cofacts.tw/article/20f45909clhir)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

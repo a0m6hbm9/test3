@@ -52,6 +52,8 @@ SPM泄题案: 3教师被控24罪不允保释
 
 考试局随后将2026年SPM受影响科目的重考日期定于2027年1月11日至18日。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
@@ -94,6 +96,8 @@ SPM泄题案: 3教师被控24罪不允保释
 
 MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一，已耗资约2亿美元（约8亿3747万令吉），共有来自26个国家的82架飞机及84艘船只参与。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
@@ -132,6 +136,8 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 因此，教育部决定，SPM考生必须重考受影响的试卷，并将有关试卷考试时间重新安排在2027年1月11日至18日之间，而此安排将依据4大核心原则，即有效性、可靠、公平及廉正。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
@@ -140,43 +146,77 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 
 ---
-## 安华：监督私人医院过度收费·明年调高7000名官员执法津贴
+## SPM泄题案：3男子明在怡保地庭面控
 
 *BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269&q=75)
 
-（布城7日马新社讯）首相拿督斯里安华指示卫生部继续监督及设法遏制私人医院过度收费，以免加重病人的负担。
+（吉隆坡6日马新社讯）日前被捕协助调查大马教育文凭（SPM）考试泄题案的3名男嫌犯，将于明天被控上怡保地庭。
 
-他指出，尽管我国奉行自由开放的经济制度，允许私人医院运营，但政府不能允许私人医院牟取暴利，导致医药费飙升。
+律政司丹斯里莫哈末杜苏基接受马新社询问时说，该3人将在官方机密法令第8（1）条文下面控。
 
-他说：“必须解决牟取过度利润导致费用过高的问题。我已经要求卫生部长拿督斯里祖基菲里博士继续监督，并寻找公平的途径和方式来减轻病患的负担。
+考试局总监阿布阿兹在12月2日证实，本届SPM考试一共有6个科目的8份试卷泄题，因此，所有涉及考生须重考。
 
-“我们在卫生部（医疗机构）不仅照顾政府医院的病患，同时也照顾国内所有病患。”
+他说，泄题试卷包括数学（试卷2）、历史（试卷1）、生物（试卷1和试卷2）、商业（试卷2）、科学（试卷1和试卷2），以及物理（试卷1）。
 
-兼任财长的安华今天在配合卫生部常月集会所主办的“与卫生部职员会面”活动上致词时，这么说。
+霹雳州总警长拿督莫哈末阿尔威当天在同一场记者会说，霹雳警方逮捕3名年龄介于47至59岁的男子，分别是一名教师及两名SPM考试场所监督员。
 
-出席者包括政府首席秘书丹斯里山苏阿兹里、公共服务总监拿督阿都哈林及祖基菲里。
+他说，警方援引1972年官方机密法令第8（1）（d）（iv）条文、刑事法典第203A条文，以及1998年通讯及多媒体法令第233条文，从疏忽看管受托付的官方机密，及不当使用网络设施或网络服务的角度彻查。
 
-安华提到，研究发现大部分暴增的利润，并没流入医生或医疗从业人员手中，而是落入经营相关医疗机构的公司。
+因受泄题事件影响，而需重考部分科目的考生，将在明年1月11日至18日期间重考。
 
-他也说，政府与私人医疗机构之间的专业知识和技能可相辅相成，包括两者之间的合作。
+根据最新的重考时间表，数学（试卷2）在1月11日重考；科学（试卷1和试卷2）及物理（试卷1）则在1月12日。
 
-另一方面，安华宣布，从2027年起，符合资格的卫生部官员执法激励津贴（BIP）将从每月200令吉调高至300令吉，惠及7000名官员。
+至于历史（试卷1）和商业（试卷2）的重考日期为1月13日；生物（试卷1和试卷2）则是1月18日。
 
-他说，调高100令吉是政府感谢卫生部执法人员贡献的举措之一。
-
-根据记录，执法激励津贴于2001年9月推出，自实施以来从未检讨。
-
-安华也提及2027年财政预算案中宣布的卫生部人员福利措施，包括基础岗位津贴（BIPB）及飞行医生服务（FDS）津贴。
-
-基础岗位津贴从每月100令吉调高至200令吉，惠及超过4万7386名护士与辅助医疗人员；飞行医生服务津贴则从每趟飞行30令吉调高至100令吉。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
 
-> 原文出處：[安华：监督私人医院过度收费·明年调高7000名官员执法津贴](https://bernama.com/man/news.php?id=2644727)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[SPM泄题案：3男子明在怡保地庭面控](https://bernama.com/man/news.php?id=2644541)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 马泰陆路边界可疑入境活动增 · 印度公民明年起恢复签证措施
+
+*BERNAMA*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0&q=75)
+
+（吉隆坡7日马新社讯）鉴于马泰陆路边界的可疑入境活动攀升，政府决定自明年1月1日起不再向印度公民给予免签入境便利，该国公民在入境我国前，必须先申请有效签证。
+
+内政部副部长拿督斯里山苏安努亚博士说，移民局记录显示，持社交访问通行证的印度公民通过马泰陆路边界入境后，未有出境记录的情况有所增加。
+
+他说：“因此，该记录作为风险指标，并与移民局执法记录的逾期逗留案数据一同评估。”
+
+他今天在国会上议院总结2027年供应法案辩论时，这么说。
+
+山苏安努亚说，恢复签证之举可让移民局通过评估行程目的及申请者支持文件，进行入境前审查，可尽早鉴定具滥用便利风险的申请者。
+
+他指出，该审查可完善我国入境处的检查，以及入境后针对违反证件规定行为所采取的目标式执法行动。
+
+他说：“这项综合措施可让移民局加强应对从签证申请阶段至访客逗留期限届满各个阶段的风险。”
+
+山苏安努亚说，根据目前的观察，印度公民违反社交访问规定的趋势日益上升，包括逾期逗留、滥用访问通行证等等。
+
+他指出，有鉴于此，内政部维持终止印度公民短期社交访问免签30天便利的决定。
+
+另一方面，山苏安努亚说，至11月30日，全国移民局扣留营一共安置1万1853名缅甸籍扣留者，其中6364人是罗兴亚人。
+
+他说，内政部正考虑建立法律基础的建议，以向在难民登记文件下被鉴定为难民的人士发出卡式特别证件。
+
+“移民拘留营向每一名拘留者提供饮食的费用为每天15令吉，因此，试想想我们耗费的金钱总数。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60619cb18dff1d519b80e826af372f676b166915664d1-medium&q=75)
+
+> 原文出處：[马泰陆路边界可疑入境活动增 · 印度公民明年起恢复签证措施](https://bernama.com/man/news.php?id=2644998)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -185,6 +225,8 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 *BERNAMA*
 
 武装部队5234军人950设备·就绪应对东�
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60619cb18dff1d519b80e826af372f676b166915664d1&q=75)
 
 （吉隆坡7日马新社讯）马来西亚武装部队已动员5234名军人和950台海陆空移动设备，以应对预计持续至明年3月的2026/2027年东北季候风季节。
 
@@ -214,11 +256,11 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 全国也已鉴定8180所临时疏散中心，总容量约187万人，以应对可能发生的水灾。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium&q=75)
 
 > 原文出處：[武装部队5234军人950设备·就绪应对东北季候风水灾](https://bernama.com/man/news.php?id=2644951)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -266,6 +308,8 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 此前，首相拿督斯里安华于7月29日宣布，经过两国政府协商，缅甸同意接收约5000名被大马扣留的缅甸公民。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
@@ -300,6 +344,8 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 他说，调查将继续聚焦查明考题泄露的源头、每名涉案者所起到的作用，以及考试材料的传播链，包括是否存在牟取经济利益或串谋行为。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
@@ -308,55 +354,45 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 
 ---
-## 首席秘书汇报各部门肃贪及治理措施·安华促卫生部加强医院设施清洁维护
+## 安华：监督私人医院过度收费·明年调高7000名官员执法津贴
 
 *BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5&q=75)
 
-（布城7日马新社讯）首相拿督斯里安华要求政府首席秘书丹斯里山苏阿兹里，在下周的内阁会议上提呈报告，汇报各政府部门及机构为加强治理、肃贪及防止滥权所采取的措施。
+（布城7日马新社讯）首相拿督斯里安华指示卫生部继续监督及设法遏制私人医院过度收费，以免加重病人的负担。
 
-他说，他也要求所有部门秘书长、总监及机构负责人立即采取行动，加强监督，并确保行政体系不存在任何漏洞，以免出现资金纰漏及滥权的情况。
+他指出，尽管我国奉行自由开放的经济制度，允许私人医院运营，但政府不能允许私人医院牟取暴利，导致医药费飙升。
 
-“任何涉及滥权的新闻，都必须给予关注并采取行动，让我们自行采取应对措施。不要等到反贪污委员会或警方刑事调查部展开调查。这是各自必须承担的责任。
+他说：“必须解决牟取过度利润导致费用过高的问题。我已经要求卫生部长拿督斯里祖基菲里博士继续监督，并寻找公平的途径和方式来减轻病患的负担。
 
-“可能在下周三的内阁会议上，我会要求政府首席秘书汇报所有部门及机构所采取的措施。”
+“我们在卫生部（医疗机构）不仅照顾政府医院的病患，同时也照顾国内所有病患。”
 
-他今日在配合卫生部常月集会所主办的“与卫生部职员会面”活动上致词时，这么说。
+兼任财长的安华今天在配合卫生部常月集会所主办的“与卫生部职员会面”活动上致词时，这么说。
 
-安华提到，一些人对于过去4年来不断听到有关治理及打击贪污的提醒感到厌倦，但他强调，这个问题不可掉以轻心，因为贪污是一个系统性问题。
+出席者包括政府首席秘书丹斯里山苏阿兹里、公共服务总监拿督阿都哈林及祖基菲里。
 
-他举例，利用空军资产进行毒品走私案件，以及影响全国学生的大马教育文凭（SPM）考试试卷泄题事件，相关弊端必须受到严正处理，否则国家将难以安宁。
+安华提到，研究发现大部分暴增的利润，并没流入医生或医疗从业人员手中，而是落入经营相关医疗机构的公司。
 
-他表明，即使面对政治批评或危及自身职位，他也不会在履行肃贪及滥权的职责上妥协。
+他也说，政府与私人医疗机构之间的专业知识和技能可相辅相成，包括两者之间的合作。
 
-“我已经受够了。看看国会，看看那些从政者，有多少人愿意在这课题上采取强硬立场？有人说，首相这样做，任期不会长久。即使任期不长也无所谓，我不在乎。即使我只剩下一天任期，我也会履行自己的责任。”
+另一方面，安华宣布，从2027年起，符合资格的卫生部官员执法激励津贴（BIP）将从每月200令吉调高至300令吉，惠及7000名官员。
 
-另一方面，安华要求卫生部更加重视医院基本设施的清洁与维护工作，包括厕所及大厅，以确保患者及访客享有舒适的环境。
+他说，调高100令吉是政府感谢卫生部执法人员贡献的举措之一。
 
-他说，即使维修工程只涉及约2万至4万令吉的小额拨款，也必须立即处理，无需等待耗时冗长的官僚程序。
+根据记录，执法激励津贴于2001年9月推出，自实施以来从未检讨。
 
-“我有时会去探访亲友，我曾到雪兰莪一间医院，看到那里的厕所、大厅等设施，情况非常不理想。
+安华也提及2027年财政预算案中宣布的卫生部人员福利措施，包括基础岗位津贴（BIPB）及飞行医生服务（FDS）津贴。
 
-“我希望各方认真看待这项提醒，并在年终假期前采取行动。我也要求卫生部长拿督斯里祖基菲里阿末监督此事，以妥善解决这些长期存在的问题。”
+基础岗位津贴从每月100令吉调高至200令吉，惠及超过4万7386名护士与辅助医疗人员；飞行医生服务津贴则从每趟飞行30令吉调高至100令吉。
 
-他认为，优先处理紧迫事项的做法，与伊斯兰优先次序法学（fiqh awlawiyyat）的理念契合，即强调在采取行动时分清轻重缓急，同时也体现公务员的责任、品格及价值观。
-
-他也强调，卫生部全体职员须了解政府为改善医疗领域所推行的各项措施、拨款及倡议，而非只专注于各自的工作范围。
-
-他说，卫生部管理层应通过每周或每月会议，定期向职员传达相关政策、拨款及倡议的资讯，让他们掌握卫生部的工作与资源分配，并从宏观层面了解相关课题，包括石油课题。
-
-此外，安华指示卫生部加快解决合约医生课题，并确保有关事项在今年底前完成。
-
-他说，尽管公共服务局已作出决定，卫生部内部仍有一些落实程序需要时间处理，但这项课题已拖延多时，必须加快进度。
-
-卫生部长拿督斯里祖基菲里阿末在另一场记者会上说，受落实机制及人力供应限制，合约医生课题预计须分4批处理，预计至2027年10月前才能全面解决。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
 
-> 原文出處：[首席秘书汇报各部门肃贪及治理措施·安华促卫生部加强医院设施清洁维护](https://bernama.com/man/news.php?id=2644771)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[安华：监督私人医院过度收费·明年调高7000名官员执法津贴](https://bernama.com/man/news.php?id=2644727)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -400,59 +436,13 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组织建设、服务交付，以及公私与社会协同合作。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
 
 > 原文出處：[公服高层须设ARPA绩效指标·公服局：加强领导层问责制](https://bernama.com/man/news.php?id=2644725)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 扎希：东盟海合会可深化能源合作
-
-*BERNAMA*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b27afdf3321a5cde05ac4c5aecdd1b66b16262ca4c1e&q=75)
-
-（多哈6日马新社讯）副首相拿督斯里阿末扎希博士说，东盟与海湾阿拉伯国家合作委员会（GCC）可通过确保贸易通道畅通、在能源供应中断时及早共享资讯，以及共同投资新能源，进一步加强能源合作。
-
-阿末扎希今天在2026年多哈论坛上，题为“动荡时代的能源安全：重建全球市场信任”的专题会议致闭幕词时说，论坛的讨论已明确两大区域可进一步深化合作的领域。
-
-“今天的讨论已明确东盟与海合会可在哪些能源领域加强合作。我们可以确保贸易通道畅通，在供应中断时及早共享资讯，并共同投资新能源。”
-
-正在卡塔尔展开工作访问的阿末扎希促请与会者，将多哈论坛的讨论成果转化为实质合作，以确保电力供应不中断，并让更多人获得可靠的能源供应。
-
-他指出，海湾地区数十年来一直协助满足亚洲与日俱增的能源需求，但霍尔木兹海峡运输受阻事件显示，能源供应可能在短时间内面临巨大压力。
-
-他说，在运输受阻之前，全球近五分之一的液化天然气（LNG）供应经由该海峡运输，尽管海湾地区以外的生产商提高产量，但今年3月至10月的全球液化天然气产量仍较去年同期下降6%，其影响远远超出海湾地区。
-
-他指出，各国被迫寻求成本更高的替代能源供应，导致企业营运成本和家庭电费上涨，且使政府用于基本公共服务的财政预算承受压力。
-
-有鉴于此，阿末扎希重申，大马支持航行自由，以通过外交途径和平解决争端，并肯定卡塔尔为保持对话渠道畅通所做出的努力。
-
-他说，大马同时作为能源采购国和供应国，有必要保障国内民众和工业领域能源供应的同时，履行对海外客户的供货承诺。
-
-他以国油公司与卡塔尔能源公司（QatarEnergy）今年较早时在多哈签署的首份长期液化天然气供应协议为例，指出这类协议让买家与生产商更有信心制定长远规划。
-
-该协议为期20年，每年供应量多达200万吨液化天然气。
-
-阿末扎希强调，供应商在货运延误时及早通知买家，以及双方事先就应急措施达成共识，是建立合作伙伴互信的基础。
-
-提到区域合作，他说，应以合作外交取代零和竞争，并以大马与泰国40多年前签署谅解备忘录，在泰国湾联合开发和勘探油气资源为例。
-
-他说，同样的合作精神如今也成为东盟跨境电力贸易的基础，即通过泰国和大马的电网，将寮国水力发电的电力输送至新加坡。
-
-这项倡议目前已迈入第二阶段，涉及200兆瓦的跨境电力贸易。
-
-“在国内，大马正加强电网建设，并根据国家能源转型路线图，放眼在2050年将可再生能源占全国发电装机容量的比重提高至70%。”
-
-谈及受到柴油和肥料成本上涨影响的乡区居民，阿末扎希指出，大马主要棕油生产商FGV今年已扩大生物柴油的试验应用范围，涵盖园丘的拖拉机和发电机，有望提供另一种燃料选择，并为油棕种植者开拓新市场。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
-
-> 原文出處：[扎希：东盟海合会可深化能源合作](https://bernama.com/man/news.php?id=2644543)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -476,9 +466,11 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 
 2023年9月，一家洋灰生产商在法庭上诉中胜诉，获准将该寺庙逐出有关地段，不过，此举遭到文化遗产和自然保育团体反对，他们要求保护拱桥山的文化价值和独特生态系统。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60619cb18dff1d519b80e826af372f676b166915664d1-medium&q=75)
 
 > 原文出處：[安华促尽快解决释迦圣法岩寺课题](https://bernama.com/man/news.php?id=2644984)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -518,9 +510,11 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 
 “作为推动基于信任的创新数码转型议程的一环，这次政策推介将进一步增强投资者信心，提升数码经济竞争力，并推动大马跻身区域科技发展前沿。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60619cb18dff1d519b80e826af372f676b166915664d1-medium&q=75)
 
 > 原文出處：[安华推介国家区块链政策和行动计划](https://bernama.com/man/news.php?id=2644970)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -547,6 +541,8 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 慕斯达法说，2026至2030年国家安全政策（DKN）也把网络安全与科技板块，列为国家安全理事会（MKN）协调之下的新战略重点领域。
 
 他提到，NC4负责在国家层面监控威胁及协调网络安全事件应对工作，并获得计划在2007个联邦机构展开网络安全渗透测试（VAPT）的支持。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
@@ -602,6 +598,8 @@ SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中�
 
 在SELC、东南亚教师教育计划（SEA-TEP）及SEAOHUN取得成果的基础上，SEAMEO STEM-ED及合作伙伴将继续与各国教育部、大学、学校及发展伙伴合作，开发微证书课程，并加强区域内的STEM及“同一健康”课程。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
@@ -652,6 +650,8 @@ SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中�
 
 上述表现也意味着，两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
@@ -660,43 +660,53 @@ SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中�
 
 
 ---
-## 安华官访泰国料进一步深化双边合作
+## 扎希：东盟海合会可深化能源合作
 
 *BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6c56cc22de546ce9e084543877eb64716b15161d307da&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b27afdf3321a5cde05ac4c5aecdd1b66b16262ca4c1e&q=75)
 
-（曼谷6日马新社讯）首相拿督斯里安华明日起至8日对泰国展开官访，预计将进一步加强马泰双边合作，尤其是在安全、边境发展、贸易、投资、能源和交通互联互通等领域。
+（多哈6日马新社讯）副首相拿督斯里阿末扎希博士说，东盟与海湾阿拉伯国家合作委员会（GCC）可通过确保贸易通道畅通、在能源供应中断时及早共享资讯，以及共同投资新能源，进一步加强能源合作。
 
-泰国政府发言人艾卡蓬说，泰国首相阿努廷将接待以泰国政府贵宾身份到访的安华。
+阿末扎希今天在2026年多哈论坛上，题为“动荡时代的能源安全：重建全球市场信任”的专题会议致闭幕词时说，论坛的讨论已明确两大区域可进一步深化合作的领域。
 
-他今天发文告说，本次访问将延续阿努廷今年7月访问大马期间，两国领导人会谈所取得的成果基础，进一步推进双边合作。
+“今天的讨论已明确东盟与海合会可在哪些能源领域加强合作。我们可以确保贸易通道畅通，在供应中断时及早共享资讯，并共同投资新能源。”
 
-“双方将审视此前讨论事项的进展，并推动取得实质成果，包括加强安全和边境地区发展、改善交通基础设施互联互通、促进经济活动和边境贸易，以及扩大能源合作。”
+正在卡塔尔展开工作访问的阿末扎希促请与会者，将多哈论坛的讨论成果转化为实质合作，以确保电力供应不中断，并让更多人获得可靠的能源供应。
 
-两国领导人预计也将就区域和全球重大局势发展交流。
+他指出，海湾地区数十年来一直协助满足亚洲与日俱增的能源需求，但霍尔木兹海峡运输受阻事件显示，能源供应可能在短时间内面临巨大压力。
 
-安华率领代表团定于本月7日傍晚抵达泰国。
+他说，在运输受阻之前，全球近五分之一的液化天然气（LNG）供应经由该海峡运输，尽管海湾地区以外的生产商提高产量，但今年3月至10月的全球液化天然气产量仍较去年同期下降6%，其影响远远超出海湾地区。
 
-阿努廷则将于周二上午在泰国政府大楼举行官方仪式迎接安华，随后检阅仪仗队，并就双边安全议题展开会谈。
+他指出，各国被迫寻求成本更高的替代能源供应，导致企业营运成本和家庭电费上涨，且使政府用于基本公共服务的财政预算承受压力。
 
-访问行程也包括全体会议、由两国领导人共同见证的文件交换仪式、联合记者会，以及款待安华的午宴。
+有鉴于此，阿末扎希重申，大马支持航行自由，以通过外交途径和平解决争端，并肯定卡塔尔为保持对话渠道畅通所做出的努力。
 
-艾卡蓬说，泰国与大马不仅是拥有共同边界的邻国，也是两国领导层和民间均保持密切关系的战略伙伴。
+他说，大马同时作为能源采购国和供应国，有必要保障国内民众和工业领域能源供应的同时，履行对海外客户的供货承诺。
 
-他说，两国领导人在同一年内实现互访，体现双方致力于将双边合作转化为实际惠民成果，包括创造经济机遇和改善人民生活水平，尤其是边境地区居民的生活。
+他以国油公司与卡塔尔能源公司（QatarEnergy）今年较早时在多哈签署的首份长期液化天然气供应协议为例，指出这类协议让买家与生产商更有信心制定长远规划。
 
-“有关合作也将有助于巩固两国和区域的和平与安全，并促进共同繁荣。”
+该协议为期20年，每年供应量多达200万吨液化天然气。
 
-2025年，泰国是大马全球第六大贸易伙伴，也是东盟成员国中的第二大贸易伙伴，双边贸易总额达1185亿7000万令吉（277亿3000万美元）。
+阿末扎希强调，供应商在货运延误时及早通知买家，以及双方事先就应急措施达成共识，是建立合作伙伴互信的基础。
 
-2026年首3个月，马泰双边贸易额达313亿3000万令吉（79亿美元），高于2025年同期的273亿5000万令吉（61亿5000万美元）。
+提到区域合作，他说，应以合作外交取代零和竞争，并以大马与泰国40多年前签署谅解备忘录，在泰国湾联合开发和勘探油气资源为例。
+
+他说，同样的合作精神如今也成为东盟跨境电力贸易的基础，即通过泰国和大马的电网，将寮国水力发电的电力输送至新加坡。
+
+这项倡议目前已迈入第二阶段，涉及200兆瓦的跨境电力贸易。
+
+“在国内，大马正加强电网建设，并根据国家能源转型路线图，放眼在2050年将可再生能源占全国发电装机容量的比重提高至70%。”
+
+谈及受到柴油和肥料成本上涨影响的乡区居民，阿末扎希指出，大马主要棕油生产商FGV今年已扩大生物柴油的试验应用范围，涵盖园丘的拖拉机和发电机，有望提供另一种燃料选择，并为油棕种植者开拓新市场。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
 
-> 原文出處：[安华官访泰国料进一步深化双边合作](https://bernama.com/man/news.php?id=2644511)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[扎希：东盟海合会可深化能源合作](https://bernama.com/man/news.php?id=2644543)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -723,6 +733,8 @@ SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中�
 “如果他们未能达到PUE及WUE目标，政府将不会提供激励措施，因为相关激励措施是根据PUE及WUE的实际表现发放。若未达到目标，就不能申请有关激励措施。”
 
 他解释，部门通过MIDA持续鼓励企业采用创新的节能节水技术，以改善和优化各自数据中心设施在运作阶段的PUE及WUE表现。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
@@ -758,6 +770,8 @@ SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中�
 
 他说，国人能够理解其他社群的语言、文化、习俗及信仰，使我国在与中国及西亚国家开展商业往来时具备优势。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
@@ -789,6 +803,8 @@ Karpowership 是一家全球能源企业，三十余年来始终致力于交付�
 本公告所附照片可在以下网址获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/ac7dabf5-5119-4327-aa2d-ae843b64ff1d
 
 SOURCE: KARPOWERSHIP GLOBAL DMCC
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 

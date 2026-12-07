@@ -1,10 +1,10 @@
-## Hospital bosses given one month to draw up plans to end corridor care
+## Hospitals given two years to eradicate 'distressing' corridor care
 
 *2026-12-07*
 
-Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.
+Health secretary brings forward deadline to end practice of treating patients in make-shift areas.
 
-> 原文出處：[Hospital bosses given one month to draw up plans to end corridor care](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hospitals given two years to eradicate 'distressing' corridor care](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -128,23 +128,23 @@ Sophie is one of a rising number of younger people being diagnosed with bowel ca
 
 
 ---
-## Will more budget airlines go bust and ticket prices go up?
+## Warning ticket prices will rise if more budget airlines collapse
 
 *2026-12-07*
 
 Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.
 
-> 原文出處：[Will more budget airlines go bust and ticket prices go up?](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Warning ticket prices will rise if more budget airlines collapse](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Spending too much already this month? Here are 3 ways to stop
+## Three ways to spend less this December
 
 *2026-12-07*
 
 Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.
 
-> 原文出處：[Spending too much already this month? Here are 3 ways to stop](https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Three ways to spend less this December](https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -208,13 +208,13 @@ India has rejected claims of its involvement in the attack, which saw eight kill
 
 
 ---
-## Peter Murrell: Who will get the motorhome?
+## Who will get the motorhome at centre of Peter Murrell embezzlement case?
 
 *2026-12-07*
 
 Prosecutors are to begin trying to recover the money the former SNP chief executive embezzled from the SNP.
 
-> 原文出處：[Peter Murrell: Who will get the motorhome?](https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Who will get the motorhome at centre of Peter Murrell embezzlement case?](https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -225,16 +225,6 @@ Prosecutors are to begin trying to recover the money the former SNP chief execut
 Top stories, breaking news, live reporting, and follow news topics that match your interests
 
 > 原文出處：[Download now](https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Water Pressure: When the Taps Run Dry
-
-*2026-12-04*
-
-The BBC investigates a water company which left tens of thousands of homes without supply.
-
-> 原文出處：[Water Pressure: When the Taps Run Dry](https://www.bbc.co.uk/iplayer/episode/m003529j?at_mid=zoAyG06Y2n&at_campaign=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m003529j&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_bbc_team=BBC&at_creation=News)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

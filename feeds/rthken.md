@@ -1,3 +1,21 @@
+## Ex-CUHK dean set to take over Baptist University reins
+
+Ex-CUHK dean set to take over Baptist University reins
+
+2026-12-07 HKT 17:11
+
+![Francis Chan is said to have told Baptist University stakeholders he hopes to bring together the smartest and most capable talents. Photo courtesy of CUHK website](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880602_2_L_20261207165337.jpg&q=75)
+
+Francis Chan is said to have told Baptist University stakeholders he hopes to bring together the smartest and most capable talents. Photo courtesy of CUHK website
+
+A former dean of medicine has been recommended as the sole candidate to lead Hong Kong Baptist University from next year. Francis Chan, former dean of the Chinese University of Hong Kong’s faculty of medicine, emerged as the final candidate after the Kowloon Tong institution conducted a global search for its next head. He's set to succeed current president Alexander Wai, who became the university’s sixth president and vice-chancellor in February 2021 and would be finishing his term on July 31. On Monday morning, Chan met with various stakeholders, including alumni and council members, at the Kowloon Tong campus. After the meeting, Chow Sak-ying, a member of the Hong Kong Baptist University Foundation, described Chan as humble and said his medical background could support the institution’s future development. She quoted Chan as saying he "is not the smartest or most capable person" but hopes to bring together the smartest and most capable talents around him, and that the work requires teamwork and cannot be handled by one person alone.
+
+Edited by Edmond Fong
+
+> 原文出處：[Ex-CUHK dean set to take over Baptist University reins](https://news.rthk.hk/rthk/en/component/k2/1880602-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Think tank calls for solar power boost in NM
 
 Think tank calls for solar power boost in NM
@@ -1727,23 +1745,3 @@ Chief Executive John Lee on Thursday said Hong Kong would offer preferential pol
 Edited by Tony Sabine
 
 > 原文出處：[HK to attract promising sectors with incentives: CE](https://news.rthk.hk/rthk/en/component/k2/1880164-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## English campuses find themselves in overseas money pit
-
-England's higher education sector is facing a £1.4 billion drop in expected income because the number of over...
-
-English campuses find themselves in overseas money pit
-
-2026-12-03 HKT 11:10
-
-![International recruitment has fallen 15.3 percent for undergraduates and 18.9 percent for postgrads. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880162_1_L_20261203105822.jpg&q=75)
-
-International recruitment has fallen 15.3 percent for undergraduates and 18.9 percent for postgrads. File photo: Reuters
-
-England's higher education sector is facing a £1.4 billion drop in expected income because the number of overseas student recruitment has fallen "sharply below expectations", an independent regulator warned on Thursday. The Office for Students watchdog said in its latest report the sector was facing "significant financial pressure" after provisional data showed year-on-year international recruitment had fallen 15.3 percent for undergraduates and 18.9 percent for postgraduates. The sector had previously predicted global recruitment would rise annually by 3.5 percent for undergraduates and 2.5 percent for postgraduates. More broadly, overall immigration into the UK has plummeted to its lowest annual level in decades – excluding the Covid years – as successive governments have tightened the rules. The decline in overseas arrivals could pose various challenges to the UK economy, with the office cautioning that higher education remains particularly vulnerable financially to international student recruitment "volatility". It said interim financial returns for the sector suggested "an overall reduction in income of £1.4 billion in 2026-27 since the last annual financial return" owing to the unexpected recruitment falls. "Many higher education providers are taking action in response, but continued overoptimistic forecasting has increased the scale and pace of the changes now required and needs to be urgently addressed," it said. The regulator urged English universities to take a more "conservative" approach to financial planning, noting a tendency towards "persistent optimism". Libby Hackett, chief executive of the Russell Group of 24 leading British universities, called the findings "deeply concerning". "Universities have been under sustained pressures for several years now, and although awareness has increased, little has changed in reality," she said. "Russell Group universities are working hard to mitigate pressures and maintain world-leading standards of excellence, but the whole sector is feeling the impact of financial strain." (AFP)
-
-Edited by Tony Sabine
-
-> 原文出處：[English campuses find themselves in overseas money pit](https://news.rthk.hk/rthk/en/component/k2/1880162-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
