@@ -140,6 +140,19 @@ def detect_free_threading():
         return False
 
 
+def detect_cpu_cores():
+    # 自動偵測真正可用核心：container／cgroup／taskset 限制下 cpu_count() 會報 host 數值
+    try:
+        return max(1, len(os.sched_getaffinity(0)))
+    except (AttributeError, OSError):
+        pass
+    try:
+        return max(1, len(os.process_cpu_count() or 0))
+    except AttributeError:
+        pass
+    return max(1, os.cpu_count() or 4)
+
+
 def worker_count(total):
     override = os.environ.get("RSS_WORKERS", "").strip()
     if override.isdigit() and int(override) >= 1:
@@ -148,8 +161,8 @@ def worker_count(total):
         return 1
     if detect_free_threading():
         return min(8, max(2, total // 10))
-    # GIL 已啟用（lxml 等未宣告 free-threading safe）：threads 對齊 CPU 核心，I/O 等待照樣釋放 GIL
-    return max(1, min(os.cpu_count() or 4, total))
+    # GIL 已啟用（lxml 等未宣告 free-threading safe）：threads 自動對齊可用核心，I/O 等待照樣釋放 GIL
+    return max(1, min(detect_cpu_cores(), total))
 
 
 def _handle_sigterm(signum, frame):
