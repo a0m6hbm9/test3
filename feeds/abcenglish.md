@@ -1,3 +1,63 @@
+## Jones acted on 'uninvited' sexual interest in young men, court told
+
+*2026-12-07｜Isobel Roe*
+
+The former radio broadcaster's mammoth trial is in its final stages, with about four days' worth of closing submissions.
+
+> 原文出處：[Jones acted on 'uninvited' sexual interest in young men, court told](https://www.abc.net.au/news/2026-12-07/nsw-alan-jones-court-trial-closing-submissions-begin/107470570)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Queensland businessman receives five-year ASIC ban over $4.1m debt
+
+*2026-12-07｜Heloise Vyas*
+
+Benjamin Hennock runs a mobile truck washing business and related entities based out of the Gold Coast.
+
+> 原文出處：[Queensland businessman receives five-year ASIC ban over $4.1m debt](https://www.abc.net.au/news/2026-12-07/gold-coast-entrepreneur-benjamin-hennock-banned-by-asic/107470558)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## CIA director says Cuba now focus of US team that captured Venezuela's Maduro
+
+*2026-12-07｜Luke Cooper*
+
+After months of tensions between Havana and the US, John Ratcliffe revealed he told Cuban leaders to not "let what happened to Maduro happen to you".
+
+> 原文出處：[CIA director says Cuba now focus of US team that captured Venezuela's Maduro](https://www.abc.net.au/news/2026-12-07/cuba-now-focus-of-us-military-cia-director-says/107469716)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Sam Wood to spend Christmas behind bars as domestic violence charges adjourned
+
+*2026-12-07｜Owen Jacques and Jessica Ross*
+
+Fitness influencer Sam Wood's case was mentioned briefly in court on the Sunshine Coast today, with his case adjourned until January.
+
+> 原文出處：[Sam Wood to spend Christmas behind bars as domestic violence charges adjourned](https://www.abc.net.au/news/2026-12-07/sam-wood-to-spend-christmas-in-prison-domestic-violence-charges/107469192)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Monash IVF patients say  'intimate' data stolen
+
+*2026-12-07｜Liz Gwynn and Jessica Black*
+
+On Saturday — two days after Monash IVF notified the stock exchange — an email went out to patients from the company's CEO acknowledging they had put "enormous trust in us".
+
+> 原文出處：[Monash IVF patients say  'intimate' data stolen](https://www.abc.net.au/news/2026-12-07/monash-ivf-patients-data-breach/107467524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Paedophile magistrate 'never showed leniency', lawyer says
+
+*2026-12-07｜Daniel Keane*
+
+A prominent Adelaide lawyer has reflected on her legal interactions with notorious paedophile and former magistrate Peter Liddy, describing him as a man who was "cruel and mean in sentencing".
+
+> 原文出處：[Paedophile magistrate 'never showed leniency', lawyer says](https://www.abc.net.au/news/2026-12-07/paedophile-peter-liddy-never-showed-leniency-claire-oconnor-says/107469098)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Owner of truck comes forward after falling rock kills Melbourne bus driver
 
 *2026-12-07*
@@ -108,13 +168,13 @@ St Kilda names former Brisbane assistant coach Phil Lovett as the Saints new AFL
 
 
 ---
-## Teen injured after disturbance at popular beach
+## Teen injured after disturbance at popular Adelaide beach
 
 *2026-12-07*
 
-A 16-year-old boy was injured after a disturbance involving a large group of youths at a popular Adelaide beach.
+A 16-year-old boy was injured after a disturbance involving a large group of youths at a popular beach in Adelaide's western suburbs.
 
-> 原文出處：[Teen injured after disturbance at popular beach](https://www.abc.net.au/news/2026-12-07/teen-injured-after-disturbance-at-popular-beach/107469250)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Teen injured after disturbance at popular Adelaide beach](https://www.abc.net.au/news/2026-12-07/teen-injured-after-disturbance-at-popular-beach/107469250)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -130,7 +190,7 @@ The Sydney Roosters sign an Australian rugby sevens great, as they look ahead to
 ---
 ## Hackers advertising data of 10.3 million Woolworths customers on dark web
 
-*2026-12-06｜Ange Lavoipierre*
+*2026-12-06｜Ange Lavoipierre and Hanan Dervisevic*
 
 The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.
 
@@ -185,63 +245,3 @@ An F-16 jet fighter that crashed near the Strait of Hormuz went down after incor
 For his "final ever" Australian tour, the revered singer/songwriter will perform his latest album and a selection of hits in capital cities next March and April.
 
 > 原文出處：[Paul Simon announces final tour of Australia](https://www.abc.net.au/news/2026-12-07/paul-simon-quiet-celebration-2027-final-australian-tour-dates/107469090)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Country town 'knocks off New York' to claim gingerbread village record
-
-*2026-12-06｜Andrew Chounding*
-
-A small town in WA has unseated a professional gingerbread builder from New York City to claim the world record for the largest gingerbread village ever made. But it almost did not happen.
-
-> 原文出處：[Country town 'knocks off New York' to claim gingerbread village record](https://www.abc.net.au/news/2026-12-07/pingelly-sets-world-record-for-largest-gingerbread-village/107466796)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Wind change switches focus for Tasmanian east coast fire
-
-*2026-12-06｜Meg Whitfield*
-
-A bushfire burning in "really challenging country" north of Triabunna on Tasmania's east coast is not yet fully contained, while fire crews on Flinders Island hope thermal-imaging aircraft could help identify lingering hotspots.
-
-> 原文出處：[Wind change switches focus for Tasmanian east coast fire](https://www.abc.net.au/news/2026-12-07/tas-triabunna-and-flinders-island-bushfires-monday/107468640)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Historic garden may be home to world's oldest cultivated macadamia tree
-
-*2026-12-06｜Jennifer Nichols*
-
-In an incredible colonial garden, south-west of Sydney, a survivor of Brisbane's "lost" wild trees could be the world's oldest cultivated macadamia.
-
-> 原文出處：[Historic garden may be home to world's oldest cultivated macadamia tree](https://www.abc.net.au/news/rural/2026-12-07/lost-brisbane-macadamias-wild-conservation-camden-park/107458590)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Volunteer dies in northern NSW fire truck crash
-
-*2026-12-06｜Cath Adams*
-
-A volunteer firefighter has died in a Rural Fire Service truck crash in far north New South Wales.
-
-> 原文出處：[Volunteer dies in northern NSW fire truck crash](https://www.abc.net.au/news/2026-12-07/nsw-rfs-volunteer-dies-truck-crash-tyalgum/107468992)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Experts answer your questions about summer ahead — as it happened
-
-*2026-12-06｜Brianna Morris-Grant and Ahmed Yussuf*
-
-Just days into summer, temperatures are already soaring around the country. We answered your questions about what to expect.
-
-> 原文出處：[Experts answer your questions about summer ahead — as it happened](https://www.abc.net.au/news/2026-12-07/summer-heat-experts-blog/107468784)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Taps run dry in WA town as 'millions' of litres wasted from leaking pipeline
-
-*2026-12-06｜Chloe Henville and Chris Lewis*
-
-Midwest residents are not sure if they will have water on any given day due to leaking pipes and recurring faults on aging state government pipelines.
-
-> 原文出處：[Taps run dry in WA town as 'millions' of litres wasted from leaking pipeline](https://www.abc.net.au/news/2026-12-07/water-outages-wa-midwest-millions-litres-wasted/107456332)｜授權：版權屬澳洲廣播公司（ABC）及公眾

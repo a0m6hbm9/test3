@@ -1,79 +1,3 @@
-## 推进标准化建设 守护会安灯笼传统工艺品牌
-
-*2026-12-07*
-
-在色彩斑斓的古街巷中，灯笼早已成为岘港市会安古城独具魅力的标志性景观。通过2026年会安国际灯笼节，传统材料与创新设计再次碰撞融合，为传统手工艺产品注入新活力，同时进一步传播当地文化价值。
-
-![越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lABjV1Y5GUdsMWcQRDvifsZmPK59VMZo1i6Vk7hO2TRbuwT6JwMA0_AwgKIa3PlMzbHRHLjuqNm_w_6YxxHvr1ibIa3Vc8fBf4BzX7pirnl_MMtXtbGYX9dTE-eWKD3Q2w%2Fphu-nhan-tong-bi-thu-chu-tich-nuoc-va-phu-nhan-tong-thong-azerbaijan-8738.jpg.avif&q=75)
-
-越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演
-
-> 原文出處：[推进标准化建设 守护会安灯笼传统工艺品牌](https://zh.vietnamplus.vn/article-post272061.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 广宁市全国率先实现清真认证餐厅落地
-
-*2026-12-07*
-
-广宁市是越南全国首个签署合作协议、实施穆斯林友好型旅游标准的地方，也是全国首个拥有清真认证餐厅的地方。
-
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-> 原文出處：[广宁市全国率先实现清真认证餐厅落地](https://zh.vietnamplus.vn/article-post271983.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 捷克总理安德烈·巴比什参观河内古街
-
-*2026-12-06*
-
-在对越南进行正式访问期间，12月6日下午，捷克共和国总理安德烈·巴比什参观河内古街，走访首都中心区的著名景点，体验当地特色文化。
-
-![越南驻捷克大使杨怀南。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AjkTAA-FWORtHgXa_D8f-VQpnbdmYJEuLgm7UUj31H1c4YOD3CVrkLlUQmfaE9bcJohm2XP5CMLFlgBcsdY4vOH856fSUImzPCSKBg7yzVkVC54IHTNyGBOEP7xIbVQz14DVsAQCL_Hmtn9TEef8SMQUiYf3979NStt3ZOpSusJF%2Fvnanet-potal-gan-ket-cong-dong-nguoi-viet-tai-chau-au-phat-huy-suc-manh-dai-doan-ket-dan-toc-9110135.jpg.avif&q=75)
-
-在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
-
-> 原文出處：[捷克总理安德烈·巴比什参观河内古街](https://zh.vietnamplus.vn/article-post272165.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 拓展越南与塔吉克斯坦之间的发展潜力
-
-*2026-12-07*
-
-应越共中央总书记、国家主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙将于2026年12月8日至10日对越南进行正式访问。这是埃莫马利·拉赫蒙总统自1999年首次访越以来第二次对越南进行正式访问。此访为进一步巩固和加强两国传统友好关系注入新动力。
-
-![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
-
-2027 APEC “越南年”：越南外交实现战略转型
-
-马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
-
-> 原文出處：[拓展越南与塔吉克斯坦之间的发展潜力](https://zh.vietnamplus.vn/article-post272167.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 塔吉克斯坦总统埃莫马利·拉赫蒙将对越南进行正式访问
-
-*2026-12-04*
-
-应越共中央总书记、国家主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙将于2026年12月8日至10日对越南进行正式访问。
-
-![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
-
-2027 APEC “越南年”：越南外交实现战略转型
-
-马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
-
-> 原文出處：[塔吉克斯坦总统埃莫马利·拉赫蒙将对越南进行正式访问](https://zh.vietnamplus.vn/article-post272115.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 越共中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会
 
 *2026-12-07*
@@ -103,6 +27,126 @@
 12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
 
 > 原文出處：[越南成为韩国半导体供应链的重要据点](https://zh.vietnamplus.vn/article-post272168.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 推进标准化建设 守护会安灯笼传统工艺品牌
+
+*2026-12-07*
+
+在色彩斑斓的古街巷中，灯笼早已成为岘港市会安古城独具魅力的标志性景观。通过2026年会安国际灯笼节，传统材料与创新设计再次碰撞融合，为传统手工艺产品注入新活力，同时进一步传播当地文化价值。
+
+![越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lABjV1Y5GUdsMWcQRDvifsZmPK59VMZo1i6Vk7hO2TRbuwT6JwMA0_AwgKIa3PlMzbHRHLjuqNm_w_6YxxHvr1ibIa3Vc8fBf4BzX7pirnl_MMtXtbGYX9dTE-eWKD3Q2w%2Fphu-nhan-tong-bi-thu-chu-tich-nuoc-va-phu-nhan-tong-thong-azerbaijan-8738.jpg.avif&q=75)
+
+越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演
+
+> 原文出處：[推进标准化建设 守护会安灯笼传统工艺品牌](https://zh.vietnamplus.vn/article-post272061.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南政府总理黎明兴主持仪式 正式欢迎捷克共和国总理安德烈·巴比什
+
+*2026-12-07*
+
+12月7日上午，越南政府总理黎明兴在政府驻地主持仪式，正式欢迎于12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
+
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
+
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+> 原文出處：[越南政府总理黎明兴主持仪式 正式欢迎捷克共和国总理安德烈·巴比什](https://zh.vietnamplus.vn/article-post272177.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 捷克总理安德烈·巴比什参观河内古街
+
+*2026-12-06*
+
+在对越南进行正式访问期间，12月6日下午，捷克共和国总理安德烈·巴比什参观河内古街，走访首都中心区的著名景点，体验当地特色文化。
+
+![越南驻捷克大使杨怀南。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AjkTAA-FWORtHgXa_D8f-VQpnbdmYJEuLgm7UUj31H1c4YOD3CVrkLlUQmfaE9bcJohm2XP5CMLFlgBcsdY4vOH856fSUImzPCSKBg7yzVkVC54IHTNyGBOEP7xIbVQz14DVsAQCL_Hmtn9TEef8SMQUiYf3979NStt3ZOpSusJF%2Fvnanet-potal-gan-ket-cong-dong-nguoi-viet-tai-chau-au-phat-huy-suc-manh-dai-doan-ket-dan-toc-9110135.jpg.avif&q=75)
+
+在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
+
+> 原文出處：[捷克总理安德烈·巴比什参观河内古街](https://zh.vietnamplus.vn/article-post272165.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 捷克总理巴比什：加强越捷经贸合作，推动两国关系迈向更高水平
+
+*2026-12-06*
+
+应越南政府总理黎明兴邀请，捷克共和国总理安德烈·巴比什将于12月6日至9日对越南进行正式访问。访问前夕，巴比什在接受越通社记者采访时表示，越南是捷克在亚洲最重要的市场之一，捷方希望进一步扩大两国在多个领域的合作。
+
+![越南驻捷克大使杨怀南。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AjkTAA-FWORtHgXa_D8f-VQpnbdmYJEuLgm7UUj31H1c4YOD3CVrkLlUQmfaE9bcJohm2XP5CMLFlgBcsdY4vOH856fSUImzPCSKBg7yzVkVC54IHTNyGBOEP7xIbVQz14DVsAQCL_Hmtn9TEef8SMQUiYf3979NStt3ZOpSusJF%2Fvnanet-potal-gan-ket-cong-dong-nguoi-viet-tai-chau-au-phat-huy-suc-manh-dai-doan-ket-dan-toc-9110135.jpg.avif&q=75)
+
+在捷克共和国总理安德烈·巴比什（Andrej Babiš）于12月6日至9日对越南进行正式访问前夕，越南驻捷克大使杨怀南在接受越通社驻布拉格记者采访时认为，此访将为推动越捷战略伙伴关系朝着更加实质、深入的方向发展注入新动力。此次访问恰逢两国即将迎来建交77周年（1950—2027）以及两国关系升级为战略伙伴关系两周年（2025—2027）。
+
+> 原文出處：[捷克总理巴比什：加强越捷经贸合作，推动两国关系迈向更高水平](https://zh.vietnamplus.vn/article-post272153.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士
+
+*2026-12-07*
+
+搜寻战争中越南失踪人员的努力不仅具有深远的人道主义意义，帮助各家庭找回牺牲亲人的信息和遗物，还有助于抚平战争留下的创伤、增进相互理解并推动越美合作关系发展。
+
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
+
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+> 原文出處：[500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士](https://zh.vietnamplus.vn/article-post272176.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏：创新立法思维，擘画未来发展新空间
+
+*2026-12-07*
+
+12月7日上午，越南国会常务委员会在国会大厦举办主题为“创新立法思维，服务国家快速与可持续发展目标”的第二届立法论坛。
+
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
+
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+> 原文出處：[越南国会主席陈青敏：创新立法思维，擘画未来发展新空间](https://zh.vietnamplus.vn/article-post272175.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 拓展越南与塔吉克斯坦之间的发展潜力
+
+*2026-12-07*
+
+应越共中央总书记、国家主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙将于2026年12月8日至10日对越南进行正式访问。这是埃莫马利·拉赫蒙总统自1999年首次访越以来第二次对越南进行正式访问。此访为进一步巩固和加强两国传统友好关系注入新动力。
+
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
+
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+> 原文出處：[拓展越南与塔吉克斯坦之间的发展潜力](https://zh.vietnamplus.vn/article-post272167.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南成为韩国医疗产业海外扩张的第二大目的地
+
+*2026-12-07*
+
+2016年至2025年期间，越南以43起注册次数，位居韩国医疗机构海外扩张目的国第二位。这一成绩充分表明，越南市场在韩国医疗产业国际化战略中的地位正日益凸显。
+
+![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
+
+越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
+
+> 原文出處：[越南成为韩国医疗产业海外扩张的第二大目的地](https://zh.vietnamplus.vn/article-post272172.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -154,11 +198,11 @@
 
 
 ---
-## ☀️ 越通社早安咖啡（2026.12.7）
+## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
-*2026-12-07*
+*2026-10-14*
 
-越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
+人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
 
 ![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
 
@@ -166,7 +210,23 @@
 
 马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
 
-> 原文出處：[☀️ 越通社早安咖啡（2026.12.7）](https://zh.vietnamplus.vn/article-post272166.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 广宁市全国率先实现清真认证餐厅落地
+
+*2026-12-07*
+
+广宁市是越南全国首个签署合作协议、实施穆斯林友好型旅游标准的地方，也是全国首个拥有清真认证餐厅的地方。
+
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+> 原文出處：[广宁市全国率先实现清真认证餐厅落地](https://zh.vietnamplus.vn/article-post271983.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -181,22 +241,6 @@
 锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
 
 > 原文出處：[胡志明市越南国际金融中心完善生态系统 引导资金流入实体经济](https://zh.vietnamplus.vn/article-post271863.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
-
-*2026-10-14*
-
-人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
-
-![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
-
-2027 APEC “越南年”：越南外交实现战略转型
-
-马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
-
-> 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -229,6 +273,22 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## ☀️ 越通社早安咖啡（2026.12.7）
+
+*2026-12-07*
+
+越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
+
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
+
+2027 APEC “越南年”：越南外交实现战略转型
+
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
+
+> 原文出處：[☀️ 越通社早安咖啡（2026.12.7）](https://zh.vietnamplus.vn/article-post272166.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -321,38 +381,6 @@
 马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
 
 > 原文出處：[推动越哈议会合作，拓展同中亚地区互联互通](https://zh.vietnamplus.vn/article-post272157.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 发挥议会外交作用，为越哈、越俄合作注入新动力
-
-*2026-12-06*
-
-应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达德巴伊和俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏及夫人将于2026年12月8日至13日率越南高级代表团对哈萨克斯坦和俄罗斯进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
-
-![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
-
-2027 APEC “越南年”：越南外交实现战略转型
-
-马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
-
-> 原文出處：[发挥议会外交作用，为越哈、越俄合作注入新动力](https://zh.vietnamplus.vn/article-post272156.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 乌拉圭媒体重点报道越乌关系提升为全面伙伴关系的重要里程碑
-
-*2026-12-06*
-
-乌拉圭媒体大篇幅报道越南国家副主席武氏映春对乌拉圭进行的正式访问，强调此访在推动两国友好合作方面取得的重要成果，尤其是双边关系提升为全面伙伴关系这一重要事件。
-
-![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
-
-2027 APEC “越南年”：越南外交实现战略转型
-
-马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
-
-> 原文出處：[乌拉圭媒体重点报道越乌关系提升为全面伙伴关系的重要里程碑](https://zh.vietnamplus.vn/article-post272155.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -500,11 +528,11 @@
 
 12月4日，胡志明市人民委员会主席黎国峰会见了正在对越南进行正式访问的瓦努阿图总理乔撤姆·纳帕特（Jotham Napat）及夫人。
 
-![越南驻哈萨克斯坦大使阮成黎。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXihgEDWQe5SasHEhAx89_qP4h-NFsElGYY6Tal1rDUSuLNMhOKjqRDmkiI58N9k4waVKP1qoUPaR2ITLDS2nkjnTY0uwF4aefzg83EPz4cusS%2Fvnanet_potal-dai-su-nguyen-thanh-le-tra-loi-phong-van-8992628.jpg.avif&q=75)
+![2027 APEC “越南年”：越南外交实现战略转型](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk7j0jYzwT5_s38nR-MfAF0ZLHYT-4XD4CKnRnJ3Xfh-r%2Fbieu-trung-apec.jpg.avif&q=75)
 
-推动越哈议会合作，拓展同中亚地区互联互通
+2027 APEC “越南年”：越南外交实现战略转型
 
-在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
+马来西亚泰莱大学高级讲师朱莉娅·罗克尼法德博士在接受越通社驻吉隆坡记者采访时表示，2026年标志着越南外交从区域和国际事务的积极参与者逐步转变为区域和全球议程的主动塑造者与建设者，实现了战略性转型。2027年担任亚太经合组织（APEC）东道主，将进一步彰显越南的国际地位和外交作用。
 
 > 原文出處：[促进胡志明市与瓦努阿图伙伴的合作](https://zh.vietnamplus.vn/article-post272102.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

@@ -1,3 +1,17 @@
+## 胡志明市党部执委会第十一次会议开幕
+
+*2026-12-07*
+
+12月7日上午，2025-2030年任期第一届胡志明市党部执委会举行第十一次会议（扩大会议）。党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持会议。
+
+![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
+
+越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
+
+> 原文出處：[胡志明市党部执委会第十一次会议开幕](https://cn.sggp.org.vn/胡志明市党部执委会第十一次会议开幕-post147346.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 越南国会主席陈青敏将主持关于创新立法思维的论坛
 
 *2026-12-05*
@@ -124,20 +138,6 @@
 
 
 ---
-## 越南老街推动与中国云南之间的跨境经济和物流合作
-
-*2026-12-07*
-
-老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。
-
-![政府副总理胡国勇参观平阳陶瓷产品。图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fpho-thu-tuong-ho-quoc-dung-tim-hieu-cac-san-pham-gom-su-binh-duong-2912-2400.jpg&q=75)
-
-2026年越南“一乡一品”盛会隆重开幕：弘扬本土特色 拓展国内外供应链
-
-> 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://cn.sggp.org.vn/越南老街推动与中国云南之间的跨境经济和物流合作-post147324.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 穗城会馆赞助华人学生越文补习班
 
 *2026-12-07*
@@ -149,6 +149,20 @@
 2027年福建二府会馆闽裔孤寡贫困老人补助金暨闽裔高龄乡亲敬老会启事
 
 > 原文出處：[穗城会馆赞助华人学生越文补习班](https://cn.sggp.org.vn/穗城会馆赞助华人学生越文补习班-post147341.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 防范煤气泄漏引发的火灾、爆炸隐患
+
+*2026-12-07*
+
+胡志明市居民区接连发生火灾、爆炸事故，这要求及早主动识别和管控风险。各大城市需要在整合现有数据的基础上绘制火灾、爆炸隐患地图，以提高防范成效，保护人民的生命和财产安全。
+
+![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
+
+300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
+
+> 原文出處：[防范煤气泄漏引发的火灾、爆炸隐患](https://cn.sggp.org.vn/防范煤气泄漏引发的火灾爆炸隐患-post147345.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -208,6 +222,20 @@
 
 
 ---
+## 越南老街推动与中国云南之间的跨境经济和物流合作
+
+*2026-12-07*
+
+老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。
+
+![政府副总理胡国勇参观平阳陶瓷产品。图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fpho-thu-tuong-ho-quoc-dung-tim-hieu-cac-san-pham-gom-su-binh-duong-2912-2400.jpg&q=75)
+
+2026年越南“一乡一品”盛会隆重开幕：弘扬本土特色 拓展国内外供应链
+
+> 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://cn.sggp.org.vn/越南老街推动与中国云南之间的跨境经济和物流合作-post147324.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 逾30万人次参观越南2026年OCOP博览会
 
 *2026-12-06*
@@ -219,20 +247,6 @@
 2026年越南“一乡一品”盛会隆重开幕：弘扬本土特色 拓展国内外供应链
 
 > 原文出處：[逾30万人次参观越南2026年OCOP博览会](https://cn.sggp.org.vn/逾30万人次参观越南2026年ocop博览会-post147335.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
-
-*2026-12-06*
-
-在2026年嘉莱国家旅游年，嘉莱省接待游客约达1600万人次，同比增长29%，旅游总收入预计达36.1万亿元，同比增长24.5%。这是文体与旅游部12月6日同嘉莱省人委会联合举行的2026年嘉莱国家旅游年总结会议上提供的消息。
-
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_02%2Fda-nang-top-diem-den-giang-sinh-nam-moi-h84-h84-6301-6820.jpeg&q=75)
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-> 原文出處：[2026年国家旅游年: 嘉莱省接待游客同比增长近30%](https://cn.sggp.org.vn/2026年国家旅游年-嘉莱省接待游客同比增长近30-post147333.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -334,6 +348,20 @@
 
 
 ---
+## 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
+
+*2026-12-06*
+
+在2026年嘉莱国家旅游年，嘉莱省接待游客约达1600万人次，同比增长29%，旅游总收入预计达36.1万亿元，同比增长24.5%。这是文体与旅游部12月6日同嘉莱省人委会联合举行的2026年嘉莱国家旅游年总结会议上提供的消息。
+
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_02%2Fda-nang-top-diem-den-giang-sinh-nam-moi-h84-h84-6301-6820.jpeg&q=75)
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+> 原文出處：[2026年国家旅游年: 嘉莱省接待游客同比增长近30%](https://cn.sggp.org.vn/2026年国家旅游年-嘉莱省接待游客同比增长近30-post147333.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 今日下午胡志明市出现大雨，是否受热带低压影响？
 
 *2026-12-06*
@@ -415,34 +443,6 @@
 胡志明市委副书记阮福禄：确保新坚医疗区各项工程进度与质量
 
 > 原文出處：[近2500人跑步筹集6.8亿元帮助癌症患者](https://cn.sggp.org.vn/近2500人跑步筹集68亿元帮助癌症患者-post147325.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 夯实越新全面战略伙伴关系的政治和法律基础
-
-*2026-12-06*
-
-新加坡国会议长谢健平及夫人应越南国会主席陈青敏及夫人邀请，将于12月6日至8日对越南进行正式访问。这是两国国会一项值得关注的对外活动，表明越新全面战略伙伴关系正通过政府和国会两个渠道同步得到培育和巩固。
-
-![越南国会主席陈青敏 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-9188921-3461-5180.jpg&q=75)
-
-越南国会主席陈青敏及夫人将对哈萨克斯坦共和国和俄罗斯联邦进行正式访问
-
-> 原文出處：[夯实越新全面战略伙伴关系的政治和法律基础](https://cn.sggp.org.vn/夯实越新全面战略伙伴关系的政治和法律基础-post147322.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南面临消化及肝胆疾病的双重负担
-
-*2026-12-06*
-
-12月6日，胡志明市医药大学医院举行第三届消化与肝脏周学术研讨会（Gastro-Liver Week 2026），主题为“从新证据到临床决策”。
-
-![市委副书记阮福禄视察范玉石医科大学实习医院建设用地。 图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fbajokv%2F2026_12_04%2Fimg-8337-4805-5437.jpeg&q=75)
-
-胡志明市委副书记阮福禄：确保新坚医疗区各项工程进度与质量
-
-> 原文出處：[越南面临消化及肝胆疾病的双重负担](https://cn.sggp.org.vn/越南面临消化及肝胆疾病的双重负担-post147323.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -696,6 +696,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+## 越南面临消化及肝胆疾病的双重负担
+
+*2026-12-06*
+
+12月6日，胡志明市医药大学医院举行第三届消化与肝脏周学术研讨会（Gastro-Liver Week 2026），主题为“从新证据到临床决策”。
+
+![市委副书记阮福禄视察范玉石医科大学实习医院建设用地。 图：黄雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2F300x200%2FUploaded%2F2026%2Fbajokv%2F2026_12_04%2Fimg-8337-4805-5437.jpeg&q=75)
+
+胡志明市委副书记阮福禄：确保新坚医疗区各项工程进度与质量
+
+> 原文出處：[越南面临消化及肝胆疾病的双重负担](https://cn.sggp.org.vn/越南面临消化及肝胆疾病的双重负担-post147323.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 河内发挥老年人资源优势 发展银发经济
 
 *2026-12-06*
@@ -800,10 +814,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 党中央总书记、国家主席苏林主持仪式 欢迎白俄罗斯总统卢卡申科访越
 
-越南政府总理黎明兴会见联合国教科文组织总干事
-
-党中央总书记、国家主席苏林会见瓦努阿图总理乔撤姆·纳帕特
-
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 
 ![SGGP Đầu tư Tài chính](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75)
@@ -854,10 +864,6 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林主持仪式 欢迎白俄罗斯总统卢卡申科访越
 
-越南政府总理黎明兴会见联合国教科文组织总干事
-
-党中央总书记、国家主席苏林会见瓦努阿图总理乔撤姆·纳帕特
-
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 
 ![SGGP Đầu tư Tài chính](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75)
@@ -907,10 +913,6 @@ quangcaohoavan09@gmail.com;
 越南党中央总书记、国家主席苏林与白俄罗斯总统会见记者
 
 党中央总书记、国家主席苏林主持仪式 欢迎白俄罗斯总统卢卡申科访越
-
-越南政府总理黎明兴会见联合国教科文组织总干事
-
-党中央总书记、国家主席苏林会见瓦努阿图总理乔撤姆·纳帕特
 
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 

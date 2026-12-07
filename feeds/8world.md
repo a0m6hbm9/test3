@@ -1,3 +1,45 @@
+## 圣诞火鸡需求看涨 有业者多年维持88元售价料销量增两成
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zco8zJ2a--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fgrab_20261207_110540_1634.jpg%3Fitok%3DPr6hoEMj&q=75)
+
+新加坡万豪董厦酒店今年的圣诞火鸡售价上涨8%至每只270元。（视频截图）
+
+圣诞节聚餐少不了火鸡！随着佳节临近，受访餐饮业者表示，今年的火鸡需求有所增加。有酒店因运输成本上涨和采用品质更好的食材，将售价调高8%。也有业者多年来不曾涨价，预计今年销量将增加两成。
+
+在ABC砖厂熟食中心和红山设有档口的餐饮业者Bliss Catering，今年继续以88元的价格售卖四公斤的迷迭香烤火鸡。
+
+负责人杨昌文受访时说，公司采取薄利多销的策略，以较实惠的价格吸引顾客。
+
+“订购火鸡的顾客包括企业和家庭，新加坡人重视圣诞节传统，认为聚会上有火鸡，才能增添节日气氛。”
+
+业者也观察到，近年来有更多顾客注重健康饮食，要求餐点少油少盐，并搭配更多蔬菜。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5NzU0fiU--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fgrab_20261207_111551_1634.jpg%3Fitok%3DlF-pl1Uj&q=75)
+
+餐饮业者Bliss Catering预计今年销量将增加约两成。（视频截图）
+
+新加坡万豪董厦酒店售卖的火鸡，每只重约4.5公斤至5公斤，可供10到15人享用，售价从去年的250元调高到今年的270元。
+
+酒店行政总厨黄昫嵃受访时说，除了运输成本上涨，酒店今年也采用一些品质更好的进口食材，因此调高售价。
+
+“酒店在定价时也参考了本地其他酒店的售价，顾客普遍能够接受今年的价格调整。”
+
+他指出，酒店约八成的火鸡订单来自家庭和朋友聚会，其余两成来自企业。
+
+除了传统的栗子鸭肝馅烤火鸡，酒店今年也推出融入朗姆酒和香料的新口味火鸡，希望吸引年轻消费者。
+
+不过，传统口味仍最受顾客青睐，占火鸡订单的约六至七成。
+
+黄昫嵃透露，酒店早在今年4月就开始向供应商预订火鸡，并在约一个月前着手准备腌制等工作。
+
+目前已有顾客陆续领取预订的火鸡，不过订单仍主要集中在平安夜和圣诞节当天，分别占总订单的约五成和四成。
+
+> 原文出處：[圣诞火鸡需求看涨 有业者多年维持88元售价料销量增两成](https://www.8world.com/singapore/2026-christmas-turkey-demand-rises-3362456)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 紫企鹅不见了！刘洁敏为儿子上网寻玩偶
 
 *2026-12-07*
@@ -400,27 +442,69 @@ Leonard Lee教授说：“价格过低反而可能让人怀疑商品的品质。
 
 
 ---
-## 从一顿饭到一段情谊 人力部推新书分享客工故事
+## 东京歌舞伎町诈骗案激增 外国游客成主要目标
 
-*2026-12-06*
+*2026-12-07*
 
-一顿饭、一份家乡的味道，也能成为人与人之间建立情谊的桥梁。为配合每年12月18日的国际客工日，人力部推出一本新书，展现客工与本地社区如何通过美食建立情谊。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--o7VA3a0---%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2Fdownload_1.jpg%3Fitok%3D1sF__ofW&q=75)
 
-名为《Our Migrants’Circle》的新书是三年前出版的一本食谱集《Our Migrants' Kitchen》的续篇，共收录12个故事，讲述九种不同国籍人士的生活经历。
+11月28日凌晨1点，日本东京新宿区的警员提醒外国游客提防诈骗和非法拉客行为。（图：日本新闻）
 
-其中一个故事讲述三名印度籍客工，每天在宿舍一起下厨、分享美食，在远离家乡的日子里互相扶持。
+日本著名旅游景点东京歌舞伎町的诈骗问题日益严重，外国游客已成为诈骗分子的主要目标。当地警方敦促游客提高警惕。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VxD5jjJ2--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2Fgrab_20261206_185823_2272.jpg%3Fitok%3DZJYpG0_g&q=75)
+《日本新闻》（The Japan News）报道，根据东京警视厅提供的数据，新宿警署今年头十个月在所管辖的歌舞伎町及其他地区，共接到约340起诈骗案件，比去年同期增加约195起。
 
-名为“Our Migrants’Circle”的新书。
+其中，约160起案件涉及顾客在疑似外籍拉客人员的带领下到店家消费，结果遭到诈骗。
 
-人力部政务部长迪内希今天（6日）在淡滨尼天地主持新书推介仪式时说，美食能拉近国人与客工之间的距离，增进彼此的了解。
+报道说，最常见的诈骗手法之一，是盗用醉酒顾客的信用卡。许多受害者表示，他们喝下高酒精浓度的饮料后失去意识，醒来才发现信用卡遭盗用。
 
-迪内希说：“我们的客工和外籍女佣为维持新加坡的运作做出巨大的贡献，让国人能够从事其他工作。因此，我们是互补的。表达感激的最好方式，就是向他们说声谢谢，并增进彼此的了解。”
+报道指出，警方接到的诈骗举报可能只是冰山一角，因为短期访日的外国游客，可能要等到回国后才发现信用卡出现未经授权的交易。
 
-公众明年起可到公共图书馆借阅这本书，多种语言的电子书译本也将在本月底前推出。
+此外，他们也可能记不起涉事店家的名称或位置，因而打消向警方报案的念头。
 
-> 原文出處：[从一顿饭到一段情谊 人力部推新书分享客工故事](https://www.8world.com/singapore/mom-our-migrants-circle-book-launch-3361956)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+除了外国游客，日本人受骗的情况也越来越多。疑似外国人的拉客人员也会在夜间，专门寻找喝醉酒的上班族下手。部分顾客遭拉客人员强行带到店内，甚至演变成肢体冲突。
+
+东京警视厅正加强打击这类诈骗行为。其中，新宿警署今年9月成立约20人的专责小组。
+
+小组每天从傍晚到凌晨在歌舞伎町巡逻，并整理巡逻期间收集到的情报，预防犯罪并打击非法活动。
+
+东京警视厅也要求信用卡公司，终止同歌舞伎町内多次遭投诉及举报涉及诈骗的商家之间的服务合约，阻止这些商家继续使用信用卡付款终端。
+
+东京警视厅一名高级官员表示，不法拉客人员和诈骗行为是严重问题，不仅损害日本作为安全国家的形象，也危害公共治安。
+
+警方将加强宣传，提高公众的防范意识，并加大打击非法活动的力度，以恢复当地的秩序。
+
+> 原文出處：[东京歌舞伎町诈骗案激增 外国游客成主要目标](https://www.8world.com/world/police-officers-warn-foreign-tourists-about-scams-and-illegal-touting-at-1-3362476)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 渣打11个市场手机银行服务恢复 部分网银仍受影响
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--AhVYJXq7--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F05%2F19%2F2026-05-19_15h56_55.png%3Fitok%3DIFRupH4U&q=75)
+
+渣打银行因加强网络安全采取预防措施，暂停多个市场的网上和手机银行服务。
+
+新加坡、香港、印度、中国和阿联酋等11个市场的手机银行服务已恢复正常。
+
+新加坡、香港和印度等主要市场的网上银行服务仍未全面恢复；客户可通过客服中心、提款机和分行办理业务。
+
+Standard Chartered mobile banking restored in 11 markets, some online banking services still affected
+
+Standard Chartered suspended its online and mobile banking services across multiple markets as a precaution after strengthening cybersecurity measures. Mobile banking services have resumed as normal in 11 markets, including Singapore, Hong Kong, India, China and the UAE. Online banking services in key markets such as Singapore, Hong Kong and India have yet to be fully restored; customers can use customer service centres, ATMs and branches for their banking needs.
+
+数码银行服务一度中断的渣打银行表示，多个主要市场的手机银行服务已经恢复正常，但部分网上银行服务仍然受到影响。
+
+《彭博社》报道，总部设在英国伦敦的渣打银行发表声明说，银行为加强网络安全，采取预防措施，暂停多个市场的网上银行和手机银行服务。这是渣打近年来影响范围最广的服务中断事件之一。
+
+目前，包括新加坡、香港、印度、中国和阿拉伯联合酋长国在内的11个市场，手机银行服务已经恢复正常。不过，新加坡、香港和印度等主要市场的网上银行服务仍未全面恢复。
+
+渣打早前在多个市场的网站发布通知，指银行正在进行系统维护，但没有说明服务中断的原因或预计恢复时间。
+
+渣打昨天较早时也表示，银行已开始逐步恢复服务。在这期间，客户仍可通过银行的客户服务中心、自助银行设施和分行办理业务。
+
+> 原文出處：[渣打11个市场手机银行服务恢复 部分网银仍受影响](https://www.8world.com/world/standard-chartered-restores-digital-banking-services-in-some-countries-3362471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -760,70 +844,6 @@ The Al Faisaliah Tower, a Riyadh landmark, was hit by a drone attack by Yemen's 
 
 
 ---
-## 美参议院民主党领袖舒默：2028年不连任
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BoY-E_Nb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t170320z_558527938_rc2g2pacil74_rtrmadp_3_usa-politics-schumer.jpg%3Fitok%3D7mKo6CYT&q=75)
-
-美国参议院民主党领袖舒默。（图：路透社）
-
-美国参议院民主党领袖舒默宣布，2028年不再寻求连任，将结束近半世纪国会生涯。
-
-舒默说，中期选举显示民主党有能力“击败特朗普主义”，现在是交棒的时候。
-
-他上周刚连任参议院民主党领袖；民主党明年初成为多数党后，他将出任多数党领袖。
-
-US Senate Democratic leader Schumer won't seek re-election in 2028
-
-US Senate Democratic leader Chuck Schumer announced that he will not seek re-election in 2028, bringing to an end a Parliament career spanning nearly half a century. Schumer said the midterm elections showed that Democrats are capable of “defeating Trumpism”, and that now is the time to hand over the baton. He was re-elected Senate Democratic leader last week; after the Democrats become the majority party early next year, he will serve as majority leader.
-
-美国参议院民主党领袖舒默宣布，不会在2028年寻求连任，意味着到时将结束近半个世纪的国会生涯。
-
-舒默在社交媒体发文宣布这个消息时说，上个月的中期选举证明，民主党有能力“击败特朗普主义”。
-
-舒默上星期在参议院民主党人的投票中，以38对12票击败对手，成功连任参议院民主党领袖职位。随着民主党在明年初成为参议院多数党，他到时将正式出任多数党领袖。
-
-76岁的舒默1981年进入众议院，1998年进入参议院，2017年接任参议院民主党领袖，并在2021年成为美国首位犹太裔参议院多数党领袖。
-
-> 原文出處：[美参议院民主党领袖舒默：2028年不连任](https://www.8world.com/world/chuck-schumer-3362301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 熊撞破木板逃出排水隧道 袭击两人后被围捕击毙
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--s7vvQ5ZA--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F0612japan.jpeg%3Fitok%3DVH-l5Pc5&q=75)
-
-12月6日拍摄的照片显示，群马县前桥市一处地下水道入口处，设置了一个笼式陷阱以捕捉熊。（图：共同社）
-
-日本群马县（Gunma）发生熊只袭击事件。一头相信早前藏身排水隧道内的熊，今天（6日）清晨突然撞破木板逃出，先后袭击两人造成轻伤，最后一户民宅的庭院内被击毙。
-
-共同社报道，当地政府表示，早在上个月17日，这头成年熊与一只幼熊一同被发现，幼熊当天被捕获，成年熊则于11月21日进入排水隧道。
-
-直到11月30日，监控摄像头仍拍到它出现在隧道内。
-
-当局于星期四（3日）在隧道入口设置捕熊陷阱，并以厚约1厘米的胶合板围挡陷阱周围，试图捕获这头熊。不过，熊最终还是撞破木板，成功逃离。
-
-当地政府指出，今天清晨约6点10分，附近监控摄像头拍到熊从排水隧道内逃出。
-
-约25分钟后，一名60多岁女子报警，称手臂遭熊咬伤。
-
-早上约6点50分，一名40多岁男子的家人也报警，指男子遭熊袭击。
-
-当地政府推测，清晨降雨导致排水隧道内水位上涨，可能促使熊逃出隧道，但当局并未预料到熊会撞破木板。
-
-据报道，超过100名市政府职员和警员参与搜索及围捕行动，最终在当地时间下午2点45分，在距离隧道出口约750米的一户民宅庭院内，将熊击毙。
-
-前桥市市长小川晶今天召开新闻发布会，为两名居民遭熊袭击受伤致歉。
-
-她说：“如果当时能够捕获这头熊，今天就不会有人受伤。我们将对此展开调查。”
-
-> 原文出處：[熊撞破木板逃出排水隧道 袭击两人后被围捕击毙](https://www.8world.com/world/japan-gunma-bear-attacks-two-drainage-tunnel-escape-3362286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 英超：纽卡斯尔败给桑德兰
 
 *2026-12-07*
@@ -1158,330 +1178,6 @@ In La Liga, Real Sociedad were thrashed 4-0 by Real Madrid. Barcelona beat Atlet
 
 
 ---
-## 张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NOBX0rCR--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zhang_linghe_bailu_01.jpg%3Fitok%3D8E3F7IwJ&q=75)
-
-（综合讯）中国男星张凌赫5日出席爱奇艺尖叫之夜，在典礼现场和昔日绯闻女友白鹿相逢，男方全程未与她互动或搭话，绕过女方身后时更刻意避免视线接触，两人形同陌路的过程全被捕捉，引发广大网友关注与讨论。
-
-张凌赫在盛典颁奖环节结束后，和男星黄景瑜一同步下舞台，当时白鹿的长裙礼服不小心遭演员沈腾的座椅压住，两人正在现场手忙脚乱挪开椅子，这时张凌赫路过女方身后，直接无视眼前的突发状况，还顺势抬高双手拉开距离，两人完全没有任何眼神交集与互动。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VGzxU1zW--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zhang_linghe_bailu_02.jpeg%3Fitok%3DTI-bTVrs&q=75)
-
-回溯这段绯闻的来龙去脉，张凌赫和白鹿于2022年共同演出古装剧《 宁安如梦 》，同年9月戏份杀青后，女方遭媒体直击两度前往男方住所过夜，甚至能熟练操作密码锁入内，并面向门铃镜头比出爱心手势；到了2023年剧集播出期间，两人私下身穿同款衣服使恋情传闻愈演愈烈，直至2024年10月狗仔再度重提两人同居一事，白鹿团队当即发出声明澄清“单身、专注事业”，自此两人于公众场合便始终维持着社交距离。
-
-![《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0rv2qvVq--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3DP2IAuWmV&q=75)
-
-![张凌赫脸颊、脖子布满唇印照疯传！刚和卢昱晓拍完亲密戏？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OSXPplTz--%2Fc_crop%2Ch_399%2Cw_711%2Cx_1%2Cy_38%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2F20261112_ent_e-news_zhang-linghe-face-and-neck-covered-in-lipstick-marks.png%3Fitok%3Deyv9khRy&q=75)
-
-![张凌赫粉丝注意！7-Eleven独家推出拉面范新品，买杯面送小卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PKB68lBO--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F08%2F20261108_ent_zhang-linghe-jinmailang-7-eleven_01.jpg%3Fitok%3DKePeXsYK&q=75)
-
-![打开淘宝有惊喜！张凌赫邀你解锁互动玩法+限定周边](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Kjnq4sY9--%2Fc_crop%2Ch_1674%2Cw_2976%2Cx_12%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_taobao-zhang-linghe_01.jpg%3Fitok%3DyyWQLvf8&q=75)
-
-![张凌赫陪你搭地铁！淘宝双11在新加坡推出主题列车](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--80VaMda7--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_taobao-zhang-ling-he_01.jpg%3Fitok%3Df62AbVbr&q=75)
-
-![结尾一句“谢谢”麦克风没声音，张凌赫被疑假唱登热搜！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--eToo1aMX--%2Fc_crop%2Ch_810%2Cw_1440%2Cx_0%2Cy_44%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F21%2F20260921_ent_zhanglinghe.jpeg%3Fitok%3DZsrQ7Rad&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议](https://www.8world.com/e-news/zhang-linghe-bailu-3362386)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 红足半世纪，明星御用发型师David Gan宣布关闭发廊
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--G1PUEN1d--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_david-gan_01.jpg%3Fitok%3DIf8p8sPo&q=75)
-
-新加坡知名发型师颜天发（David Gan）宣布将结束经营多年的高级发廊Passion Hair Salon，暂时放下工作，好好休息！
-
-曾为郑惠玉、范文芳、欧萱、章子怡及刘嘉玲等大牌女星打理发型的颜天发，今天（6日）在IG限时动态发长文宣布这项决定，透露过去几个月一直在考虑休息，甚至将发廊收起来。
-
-他强调，这并非一时冲动，而是经过长时间思考后作出的决定。
-
-颜天发坦言，大环境不景气、市场持续低迷，是促使他作出决定的原因之一，但更重要的是，自己逐渐失去了创作的灵感与动力。
-
-他写道：“日复一日，做来做去，好像总是在重复看同样的东西。对于一个创作者来说，这其实是一件很不健康的事。”
-
-回顾数十年的事业，来自马来西亚的颜天发坦言自己没有受过正规教育，因此一路走来并不容易，必须付出比别人多几倍的努力，才能走到今天。
-
-他感恩一路上遇到许多帮助过自己的人，并表示随着事业发展，自己也一直尽力扶持和鼓励他人。“如果说我曾经在这个圈子里做出过一些成绩，那从来都不是我一个人的功劳，而是许多人一路扶持、成就我的结果。”
-
-不过，他坦言如今已没有过去那样的精力：“我不再年轻，从踏入这个行业至今，几十年来几乎没有真正停下脚步，好像一直都在赶路、一直都在努力，是时候让自己喘一口气，好好休息一下了。”
-
-他也特别澄清：“这不是因为走投无路，不是因为欠债，也不是因为到了退休的年纪，而是单纯地想给自己一段休息的时间，重新整理生活，也重新找回自己。”
-
-至于未来是否会重返发型界，颜天发并未把话说死。
-
-他表示，休息只是为了走更长远的路，暂时停下脚步不代表结束，“等我养精蓄锐，重新吸收养分，找回热情与创作的动力，我会以更好的状态再次出发”。
-
-他最后写道：“这一回，想先好好照顾自己。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uidePQwb--%2Fc_crop%2Ch_1077%2Cw_610%2Cx_0%2Cy_82%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_david-gan_02.jpeg%3Fitok%3DwjZsgRpq&q=75)
-
-![颜天发感慨社会生病，李荣达矛头转向谢韵仪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fLtFX2Iw--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F05%2F15%2F20250515_ent_davingan_addylee.jpg%3Fitok%3D9pKBoFc7&q=75)
-
-![李凯馨卷辱华风波！明星发型师颜天发力挺：以实力征服观众](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wl1WTRM1--%2Fc_crop%2Ch_607%2Cw_1080%2Cx_0%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F05%2F10%2F20250510_ent_eleanor-lee-david-gan.jpg%3Fitok%3DV_0MpIGm&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[红足半世纪，明星御用发型师David Gan宣布关闭发廊](https://www.8world.com/e-news/david-gan-3361911)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验
-
-*2026-12-03*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bsYEpuO--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
-
-![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H60YxtOX--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_01.jpg%3Fitok%3DGNqehOH9&q=75)
-
-![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HYkj0bVG--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_08.jpg%3Fitok%3DUZxcgmwt&q=75)
-
-![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wtkRZpuN--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_09.jpg%3Fitok%3DNuPo21IV&q=75)
-
-抹茶控又有新去处！主打沉浸式抹茶体验的全新咖啡馆Watcha Matcha，在新加坡市中心Stanley Street开业。从过滤水质、现场研磨茶叶，到闻香、筛粉、打茶，每一个制作步骤都在你的眼前完成，喝抹茶也变得很有仪式感。
-
-店内采用茶道级（Ceremonial Grade）抹茶，你可以通过闻香，认识来自日本、韩国和中国3个不同产地的抹茶，探索自己喜欢的风味。
-
-![玻璃过滤水柱。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--mKnLJPwv--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_05.jpg%3Fitok%3DMosPmcG-&q=75)
-
-![石磨实验室。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1-OGgC2T--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_06.jpg%3Fitok%3DEK2EKaHS&q=75)
-
-![闻香区。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--feu-BENq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_07.jpg%3Fitok%3DBNY8BJg3&q=75)
-
-店内设有玻璃过滤水柱，让水经过3层过滤介质，带出抹茶的清甜与鲜味。
-
-另一大看点是Stone Mill Lab（石磨实验室），店家自行研磨茶叶，顾客可以亲眼看着石磨缓缓转动，茶叶变成鲜绿色的细腻粉末。
-
-这里提供来自日本（宇治、鹿儿岛、静冈县）、韩国（宝城郡、济州岛、河东）和中国（贵州、河北、浙江）的抹茶，单从闻香就能感受到细微差别。个人觉得中国抹茶的香气最浓重，日本抹茶偏清香，韩国抹茶则介于两者之间。
-
-当天试喝纯抹茶（Core Matcha，$7）时选了产地韩国的，原以为不加奶的纯抹茶会带有明显苦涩味，没想到喝起来非常顺口，苦味不明显，即使不是资深抹茶控，接受度应该也很高。
-
-Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典抹茶，还有坚果、水果等创意风味，也会搭配适合的抹茶产地制作。
-
-![纯抹茶（左）、黑芝麻抹茶。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aegRoMEL--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_02.jpg%3Fitok%3D6mnFg3TO&q=75)
-
-![草莓抹茶云朵（左）、芒果抹茶拿铁。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--qfi6qQls--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_03.jpg%3Fitok%3D9pp6Dr3J&q=75)
-
-最惊喜的是黑芝麻抹茶（Black Sesame，$9）。黑芝麻香气明显，却完全不抢韩国抹茶的风头，两者融合得恰到好处，谁也没有盖过谁，是这次试喝的私心第一名！
-
-芒果抹茶拿铁（Mango Latte，$12）表现也不错，芒果果香自然，配上中国抹茶带来不一样的风味。
-
-最上镜的则是草莓抹茶云朵（Strawberry Cloud，$12），粉嫩草莓色配上抹茶绿，光看就很讨喜，顶部的抹茶奶油也相当浓郁。
-
-当然也有抹茶风味甜品，Crackissant（$9）可以理解为外皮更加酥脆的可颂，里面挤满浓郁的抹茶奶油，酥脆外皮与绵滑内馅形成鲜明对比，一口咬下去大满足。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--QYQ-KOoA--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_04.jpg%3Fitok%3DkSL121Kb&q=75)
-
-店内装潢以抹茶绿、拉丝金属和混凝土为设计主调，开放式吧台让筛粉、打茶、倒茶的过程一览无遗，光是看着一杯抹茶慢慢完成，就颇为疗愈。
-
-地点： 15 & 16 Stanley Street, Singapore 068734 营业时间： 10am-6pm
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验](https://www.8world.com/food/watcha-matcha-3359481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 马国网红贺岁歌《接好运！接好孕！》惹争议，MV上线不到一天急下架道歉！
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--duF5xCmM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_je-pong_01.jpg%3Fitok%3Dah4PPQF3&q=75)
-
-（综合讯）马来西亚网红JE Pong庞琂予昨天（5日）推出羊年贺岁歌曲《接好运！接好孕！》，集结5名真的孕妈妈共同演唱，没想到MV上线不到一天，就因部分歌词及画面设计引发舆论反弹，被网友批评物化女性、制造生育焦虑。面对争议，庞琂予紧急宣布全面下架MV，并公开发文道歉！
-
-庞琂予这次邀来另外4名怀孕妈妈，包括Stephy郑意文、Quennie王浈琳、Hello Sonia及Grace Choong钟欣燕共同演唱，并邀请韩晓嗳饰演被亲友催婚的30岁单身女子，拥有超过1900万订阅者的YouTuber Siowei也客串演出。
-
-MV以农历新年家庭聚餐开场，三姑六婆围着韩晓嗳追问：“30岁了还单身，还没结婚吗？”
-
-她不慌不忙回应：“姐不是不想嫁，想飞哪就飞哪。”庞琂予看似上前解围，却以一句“要生Baby记得Call Me”，召来一众孕妈。
-
-MV中，Hello Sonia还化身直播主，叫卖“结婚”及“生孩子”，最后宣布售罄。5名孕妈也配合羊年主题换上绵羊装，挺着孕肚跳舞，最后由财神爷登场派红包。
-
-庞琂予透露，歌曲的创作灵感源自网友经常留言的“接好孕”，原本希望借此传递新年祝福，没想到却引发争议。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5arA5eei--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_je-pong_02.png%3Fitok%3DR8SLwWIH&q=75)
-
-除了不断重复的“接好运”、“接好孕”，歌曲中还出现“一辈子没人叫你妈妈”、“不好意思，我们sold out”等歌词，引起不少网友反感。
-
-部分网友认为，相关歌词及画面有物化女性、制造生育焦虑及道德绑架之嫌，不仅缺乏对选择不婚不育群体的尊重，也可能伤害因身体或现实因素而无法生育的女性。
-
-也有网友质疑，为何要将新年祝福与怀孕生子挂钩，认为贺岁歌曲不应该强化女性必须结婚生育的社会压力。
-
-随着争议持续延烧，庞琂予在Threads发表道歉声明，感谢大众的提醒与指正，并向所有受到伤害及冒犯的人致歉，“我们深刻反省这次在创作与把关上的不足，深感愧疚，向大家说声对不起”。
-
-目前相关MV已全面下架，她也承诺未来会更加严谨地检视每一部作品的内容，避免类似情况再次发生。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[马国网红贺岁歌《接好运！接好孕！》惹争议，MV上线不到一天急下架道歉！](https://www.8world.com/e-news/je-pong-cny-song-mv-3361731)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区
-
-*2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kn6SFoNE--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3DPQHi2SYO&q=75)
-
-去曼谷只懂逛街、按摩、跑咖啡馆？这次不妨换个玩法！从Lisa新歌“SaWaDiKa”MV取景地Dib Bangkok当代艺术馆，到规模直逼两个VivoCity的新晋创意园区Cloud 11，都值得加入你的旅行清单。跟着这张文青新地图，解锁不一样的曼谷！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Gjel5lc8--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib1.jpg%3Fitok%3DTv-MbKq5&q=75)
-
-谁能想到，一座1980年代的钢铁仓库，竟摇身一变成为曼谷最潮的艺术打卡地，连Lisa都来这里拍MV！
-
-去年12月开幕的当代艺术馆Dib Bangkok，由日本建筑大师安藤忠雄的弟子、泰裔建筑师Kulapat Yantrasast操刀设计，保留旧仓库的工业建筑元素，巧妙融入清水混凝土、玻璃与自然光。“Dib”在泰语里有原始真实之意，整个空间没有过多装饰，光影本身就是一道风景。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YkJPDOrl--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib2.jpg%3Fitok%3Dqy83o8y4&q=75)
-
-白色螺旋楼梯：从地下停车场盘旋而上，流畅的弧线搭配极简的纯白空间，随手一拍就是艺术大片。想复刻MV同款画面，记得从楼梯下方往上拍。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iWAjIfQg--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib3.jpg%3Fitok%3DrctwiCTc&q=75)
-
-通往“Straight Up”的楼梯：笔直的阶梯连接美国艺术家James Turrell创作的圆柱形艺术空间，利落的几何线条在蓝天衬托下格外抢眼。MV中，Lisa与舞群就在这里霸气登场。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hg7y_7VG--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib4.jpg%3Fitok%3DhFn1kORe&q=75)
-
-户外广场与“Pars pro Toto”：粗犷的工业风建筑、造型独特的锥形展厅，加上德国艺术家Alicja Kwade创作的石球装置“Pars pro Toto”，让整个广场宛如科幻电影场景，为Lisa与舞群的劲歌热舞增添几分神秘感。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xnqPusZz--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib5.jpg%3Fitok%3DDmqyesTB&q=75)
-
-难得来到这里，不妨买票好好逛展。正在举行的“Giving Life”特展汇集33名泰国及国际艺术家的逾160件作品，展期至2027年5月3日。泰国当代艺术先驱Montien Boonma将佛教思想融入创作，甚至运用草药香气，让观众不只用眼睛，也能用鼻子欣赏艺术。
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3HAbilCF--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib7.jpg%3Fitok%3DC_rNQfDr&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SQcYXJ24--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib6.jpg%3Fitok%3DU_ZFKe9z&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--u6Creigw--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib9.jpg%3Fitok%3DX54NqWgV&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vmxRw0E6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib8.jpg%3Fitok%3DLCIBt7e5&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--tlnpRwS5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib10.jpg%3Fitok%3Dru7olXS3&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Xf29L_lb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib11.jpg%3Fitok%3DcKObBcU2&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Dei-Kmol--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib12.jpg%3Fitok%3Dw9yjrdV3&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HTqtbIlv--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib13.jpg%3Fitok%3DV7-3XjJH&q=75)
-
-另一名泰国艺术家Somboon Hormtientong的装置作品“The Unheard Voice”也颇有意思。他将旧佛寺的木柱视如逝去的亲人，还请来14名僧侣为它们举行丧葬仪式。馆方特地备有坐垫，据导览员透露，甚至有访客在这里静坐冥想。
-
-地址 ：111 Soi Sukhumvit 40, Bangkok 交通 ：搭乘BTS至Ekkamai站，步行约20分钟，或转搭德士前往。 门票 ：700泰铢（约S$28） 网站 ： https://dibbangkok.org
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3VYM5SzR--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud1.jpg%3Fitok%3DdCfQ3SdV&q=75)
-
-本地最大商场VivoCity已经够你逛到腿软了吧？曼谷新晋创意地标Cloud 11的总楼面面积达25.4万平方米，相当于近两个VivoCity！
-
-今年7月开幕的Cloud 11，由屡获国际大奖的挪威建筑事务所Snøhetta联手泰国A49设计。通透的玻璃建筑、抢眼的明黄色步道，加上错落有致的绿植，光是建筑本身就够你拍个不停。
-
-Cloud 11的野心可不小，目标是成为亚洲创意产业的大本营。从专业录音棚、内容制作空间，到独立电影院、艺术画廊及现场音乐表演空间Melt Livehouse，连时下流行的板式网球（Padel）球场都有。创意工作者在这里追梦，游客也能玩出新花样。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nwv8DrS3--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud2.jpg%3Fitok%3DjG1wxE0I&q=75)
-
-法国艺术家JR把Cloud 11变成巨型艺术画布！“Thailand Creative Archive”是JR的全球艺术计划“Inside Out Project”迄今在东南亚规模最大的展览。来自泰国11个创意领域的逾2500张黑白人物肖像，遍布Cloud 11建筑内外。平时负责制造精彩画面的人，这回自己成了主角。展览持续至2027年1月31日，免费参观。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1R0MEvZc--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud3.jpg%3Fitok%3DDSeciWKj&q=75)
-
-喜欢泰国潮玩艺术的朋友，不妨来Trendy Gallery寻宝。人气玩偶CRYBABY的创作者，以及擅长描绘梦幻海洋世界的Mackcha，都是这家画廊合作的艺术家。展品不定期更换，出发前记得查看最新展讯。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YVb7FXU5--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud4.jpg%3Fitok%3DitKt2JKi&q=75)
-
-继Thonglor及Saladaeng之后，theCOMMONS在Cloud 11开设第3家分店，也是迄今最大的一家，横跨4楼及5楼，占地5420平方米。
-
-除了逾40家特色餐饮店，还设有共享办公空间及宠物友善休闲区。想来场高空野餐？到theCOMMONS Clubhouse租张野餐垫，就能在草坪上悠闲度过一个下午。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DglSBoU6--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud5.jpg%3Fitok%3Dz-sYG8EF&q=75)
-
-Cloud 11 Park的空中花园是散步放空的好所在，还能俯瞰素坤逸南部一带的城市景观。园区不定期举办音乐节、户外电影放映等活动。我到访的那个周末，现场正筹备身心健康主题活动。下次再来，说不定又有新玩法。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fjddodVp--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud6.jpg%3Fitok%3Dsfq_UO9f&q=75)
-
-喜欢本地独立电影院Filmhouse的影迷，不妨到曼谷的Doc Club & Friends挖掘小众佳作。这里主打纪录片及艺术电影，观影前记得查询放映时间及字幕语言。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--t-ws749m--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud7.jpg%3Fitok%3D8Zrnkk84&q=75)
-
-额外彩蛋：连7-Eleven都不走寻常路线！这里的特色概念店设有专属茶饮吧、烘焙区和关东煮专柜，便利店控别错过。
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SQXUMvBZ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud10.jpg%3Fitok%3DV__ecO8U&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nRSAKzDV--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud11.jpg%3Fitok%3Don6GVkoX&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VU55XWCO--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud12.jpg%3Fitok%3DfGfah0on&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WfA28fhb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud13.jpg%3Fitok%3Dk7Zn-KTn&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--J5xYAURG--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud14.jpg%3Fitok%3DrsDfe-R9&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--T8jDbtO2--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud8.jpg%3Fitok%3DaunJ3pJ3&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3IgV7ZI6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud9.jpg%3Fitok%3DSs0Om5LM&q=75)
-
-Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。园区对面就是科技及创业园区True Digital Park，再往Bang Na方向，还有正在建设中的大型商场Bangkok Mall。未来几年，这一带说不定会成为曼谷下一个旅游夯点。趁还没爆红，赶紧来踩点。
-
-地址 ：888 Sukhumvit Road, Bang Chak, Phra Khanong, Bangkok 交通 ：搭乘BTS至Punnawithi站，经空中步道前往。 网站 ： https://cloud11bangkok.com
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5ANBCzeD--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-yotel.jpg%3Fitok%3D3ohQI35M&q=75)
-
-白天探索创意园区，晚上入住科技感十足的酒店，连客房服务都有惊喜。
-
-与Cloud 11相连的YOTEL Bangkok Sukhumvit于今年10月开幕，是这个英国酒店品牌进军泰国的首家酒店，共设250间客房。入住手续可以自助搞定，SmartBed智能床按个键就能变成沙发，想多拿瓶水或毛巾，还有机器人员工送上门。
-
-酒店设有结合餐饮及共享办公的Komyuniti休闲空间，适合边度假边办公的数字游民。想探索曼谷其他潮流地带？酒店经空中步道连接BTS，前往Thong Lo、Ekkamai及Asok都很方便。
-
-机器人员工到底靠不靠谱？智能床又有多好睡？记得留意vibes接下来的酒店开箱实测！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://www.8world.com/travel/new-arts-space-bkk-3361286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”
 
 *2026-12-07*
@@ -1494,7 +1190,7 @@ Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。
 
 陈依依上一张个人专辑于2005年发行，之后因家庭及人生不同阶段，逐渐淡出乐坛。如今重新投入音乐，她感慨地说：“我觉得很庆幸，音乐没有放弃我，兜兜转转还是把我拉了回来。”
 
-父亲是马来西亚资深音乐人陈欣（又名从陈新），陈依依曾因自己离开音乐而感到遗憾，甚至觉得辜负了父亲希望她继续从事音乐的期望。直到遇见伍家辉，看见他与团队对创作的热忱，才重新找回做音乐的快乐。
+父亲是马来西亚资深音乐人陈欣（又名陈新），陈依依曾因自己离开音乐而感到遗憾，甚至觉得辜负了父亲希望她继续从事音乐的期望。直到遇见伍家辉，看见他与团队对创作的热忱，才重新找回做音乐的快乐。
 
 新EP《写你》筹备超过两年，收录5首歌曲，其中粤语同名主打歌最能代表陈依依现阶段的心境。她表示，歌曲并非写给某个特定的人，而是记录许多人共同经历的平凡故事，“它其实不是什么大起大落的故事，就是你也是我”。
 
@@ -1521,6 +1217,100 @@ Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”](https://www.8world.com/music/chen-yiyi-returns-with-new-ep-release-after-21-years-3362446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xO80Vojx--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+一首是1974年的华语电影主题曲，一首是2026年岁末推出的英语原创圣诞歌；语言、曲风与背景截然不同，前奏却意外“撞了个正着”！
+
+本地知名DJ Jean Danker近日推出温馨欢快的圣诞单曲 “What Is A Merry Christmas” ，没想到有资深乐迷一听前奏便直呼“耳熟”——开头最初两个小节的编曲，竟和凤飞飞1974年演唱的电影同名主题曲《半山飘雨半山晴》如出一辙！
+
+两首八竿子打不着的作品跨越半世纪隔空交会，并非刻意致敬，而是制作团队事前根本没听过凤飞飞这首歌。面对这份意外的音乐缘分，作曲人曲班长和编曲人林思彤和vibes分享了幕后趣事。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aX990xwL--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_music_jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-moviue-classic_02.png%3Fitok%3D8ecVlmGe&q=75)
+
+（左起）Jean Danker、林思彤和曲班长。（图：曲班长提供）
+
+听说两首歌“撞前奏”后，作曲人曲班长特地找来《半》一探究竟。他笑言，自己之前从未听过这首歌，但听到前奏第一、二小节时确实吓了一跳，直呼奇妙！
+
+在他看来，新歌前奏一响起，当代听众就能秒懂其中的圣诞氛围，没想到这股浓浓的佳节感，早在半个多世纪前就已出现在一首描写晴雨的华语流行曲中。
+
+曲班长对“What Is A Merry Christmas”的编曲赞不绝口。他透露，当初收到林思彤交来的编曲初稿时，不仅零修改直接过关，成品甚至比预期更理想，完美烘托出圣诞气息，让团队迅速拍板进棚录音。
+
+相比于曲班长的惊讶，被指“撞前奏”的编曲人林思彤坦言制作前确实没听过《半》，不存在模仿之说。在流行音乐中，经典的和弦走向、旋律组合与节奏形态，本就容易让不同世代的音乐人在毫无预谋的情况下不约而同地使用。“如果新歌能勾起听众对50多年前的音乐回忆，反而证明了音乐的迷人与趣味。”
+
+在林思彤眼中，时代、审美与制作技术虽然不断演变，但音乐作为共通语言，某些旋律带给人的感动不会随时间褪色，反而能跨越年代引发共鸣。
+
+至于“What Is A Merry Christmas”的编曲灵感，林思彤揭秘，曲班长最初提供了两首圣诞神曲让它参考——一首是Mariah Carey的“All I Want for Christmas Is You”，另一首则是英国乐团Wizzard的“I Wish It Could Be Christmas Everyday”。
+
+不过她强调，这两首歌仅作为氛围参考，而非编曲蓝本。团队希望在热闹之外，营造出更温暖、令人心情愉悦的幸福感，因此从乐器配置、和声到节奏层次，全都围绕旋律本身与Jean Danker的声线特质量身打造。“编曲始终是为歌曲服务，把作品原本的情感放大，听众才能感受到温度。”
+
+短短两个小节的相似，虽不代表两首歌有任何创作关联，却成功让新旧乐迷有了共同话题，也让年轻听众有机会重新认识凤飞飞的经典。
+
+今年圣诞节，当“What Is A Merry Christmas”的前奏响起时，大家不妨也顺道点开《半山飘雨半山晴》对比一番。一首唱圣诞，一首唱风雨，这份不期而遇的缘分，不正是乐坛提前送来的最佳圣诞彩蛋吗？
+
+![CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--bg5HxUHg--%2Fc_crop%2Ch_288%2Cw_512%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DmV40wVS8&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！](https://www.8world.com/music/jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-3362461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HUlP4M1b--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3DCB9OYn_A&q=75)
+
+（综合讯）韩国天团BTS于3、5和6日在泰国曼谷举行“ARIRANG”世界巡回演唱会，昨晚（6日）的压轴场，BLACKPINK的泰籍成员Lisa被发现也坐在观众席朝圣，让粉丝相当惊喜。Lisa随后也在IG限时动态分享自己到后台和BTS成员J-hope、田柾国拍下的合照，歌迷嗨翻直呼“梦幻连动”！
+
+BTS昨晚在曼谷开唱，Lisa也和好友一起去朝圣演唱会。只见她身穿休闲服坐在台下，还故意戴了帽子掩饰身分，怎料还是被摄影师抓到，放大镜头特写Lisa，把她投上大萤幕；Lisa见状只好对着台上比爱心，随后还害羞捂脸，让现场尖叫声不断。
+
+而Lisa坐的位置并非摇滚区，看起来也不像是VIP包厢，身旁还有其他去朝圣演唱会的粉丝，看到Lisa就坐在自己附近后，频频转头确认，相当惊喜；Lisa只能露出靦腆微笑，看起来有点不好意思，显然没想到自己默默朝圣欧巴会被发现。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--49okOxYO--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_02.jpeg%3Fitok%3DpMbPkaTt&q=75)
+
+演唱会结束后，Lisa则受邀到后台和BTS成员见面，她也在IG贴出一张她与J-hope、柾国的合照，Lisa看起来是素颜，短版上衣露出小蛮腰，被两名帅哥包围，害羞神态宛如迷妹，与舞台上霸气十足的模样判若两人。粉丝见状也纷纷留言：“超珍贵照片”、“我最爱的偶像居然合体了”！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BJvifb4e--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_03.jpg%3Fitok%3DdgG2lVyA&q=75)
+
+据悉，BTS和BLACKPINK并未公开合作过，也没有在颁奖典礼上带来合作舞台，但双方都是韩国顶级天团，因此这次能在演唱会上另类同框，让粉丝们都觉得十分难得。也有人推测，是因为Lisa与J-hope同时担任Louis Vuitton（LV）品牌大使，有一起出席过LV活动这才有私交。
+
+![BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4A56mAsX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3Dmd43fkOT&q=75)
+
+![BLACKPINK Lisa赌城开唱疑遭男舞者“拍臀”！网友掀两极评价](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ys9iiE5M--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_blackpink-lisa_01.jpg%3Fitok%3DSoJsJjFS&q=75)
+
+![“泰国车银优”Blue亲自澄清与BLACKPINK Lisa绯闻 认了只是“同圈好友”，强调目前单身](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Yo23eLQu--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_blue-pongtiwat-tangwancharoen-blackpink-lisa-1.jpg%3Fitok%3DAiAGf0mb&q=75)
+
+![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--eascyZT6--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
+
+![BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--uKxbjH04--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国](https://www.8world.com/jk-zone/blackpink-lisa-bts-j-hope-jungkok-3362466)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1706,55 +1496,31 @@ Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。
 
 
 ---
-## 阿信首场个人演唱会突发意外，吉他手踩空坠台送医！
+## 张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
 
 *2026-12-07*
 
-戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--NOBX0rCR--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zhang_linghe_bailu_01.jpg%3Fitok%3D8E3F7IwJ&q=75)
 
-张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
+（综合讯）中国男星张凌赫5日出席爱奇艺尖叫之夜，在典礼现场和昔日绯闻女友白鹿相逢，男方全程未与她互动或搭话，绕过女方身后时更刻意避免视线接触，两人形同陌路的过程全被捕捉，引发广大网友关注与讨论。
 
-红足半世纪，明星御用发型师David Gan宣布关闭发廊
+张凌赫在盛典颁奖环节结束后，和男星黄景瑜一同步下舞台，当时白鹿的长裙礼服不小心遭演员沈腾的座椅压住，两人正在现场手忙脚乱挪开椅子，这时张凌赫路过女方身后，直接无视眼前的突发状况，还顺势抬高双手拉开距离，两人完全没有任何眼神交集与互动。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Rv3cGR_q--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_ashin_concert_01.jpeg%3Fitok%3Di9KBfTuh&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VGzxU1zW--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_zhang_linghe_bailu_02.jpeg%3Fitok%3DTI-bTVrs&q=75)
 
-Mayday's Ashin hit by mishap at first solo concert as guitarist falls off stage, taken to hospital
+回溯这段绯闻的来龙去脉，张凌赫和白鹿于2022年共同演出古装剧《 宁安如梦 》，同年9月戏份杀青后，女方遭媒体直击两度前往男方住所过夜，甚至能熟练操作密码锁入内，并面向门铃镜头比出爱心手势；到了2023年剧集播出期间，两人私下身穿同款衣服使恋情传闻愈演愈烈，直至2024年10月狗仔再度重提两人同居一事，白鹿团队当即发出声明澄清“单身、专注事业”，自此两人于公众场合便始终维持着社交距离。
 
-Mayday frontman Ashin turned 51 on Saturday (Dec 6) and made his solo debut at the Taipei Arena with his first personal concert, “ΛSHIN Λ:LIVΞ Ashin．Live in Creation｜See You There”. During the encore song “Alive”, session musician Alan AC accidentally stepped into empty space and fell from a lifting stage about the height of a person. B'in Music said Alan AC had been taken to hospital for checks; Ashin also explained the situation on stage, and audience members later sang Happy Birthday to celebrate his birthday.
+![《逐玉》CP同台领奖！张凌赫致辞提“小田”竟害羞语塞，引粉丝尖叫起哄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0rv2qvVq--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_zhang-linghe-tian-xiwei_01.jpg%3Fitok%3DP2IAuWmV&q=75)
 
-五月天主唱阿信6日迎来51岁生日，并首度以个人身分登上台北小巨蛋，举行个人首场演唱会《ΛSHIN Λ:LIVΞ阿信．创作现场｜不见不散》。
+![张凌赫脸颊、脖子布满唇印照疯传！刚和卢昱晓拍完亲密戏？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--OSXPplTz--%2Fc_crop%2Ch_399%2Cw_711%2Cx_1%2Cy_38%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F12%2F20261112_ent_e-news_zhang-linghe-face-and-neck-covered-in-lipstick-marks.png%3Fitok%3Deyv9khRy&q=75)
 
-演出Encore曲“Alive”时，担任乐手的阿兰AC不慎踩空，跌落约1个人高的升降舞台。相信音乐表示，阿兰AC已送院检查；阿信也在台上说明情况，现场观众随后唱生日快乐歌为阿信庆生。
+![张凌赫粉丝注意！7-Eleven独家推出拉面范新品，买杯面送小卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PKB68lBO--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F08%2F20261108_ent_zhang-linghe-jinmailang-7-eleven_01.jpg%3Fitok%3DKePeXsYK&q=75)
 
-（综合讯）五月天主唱阿信昨天（6日）迎来51岁生日，首度以个人身分站上台北小巨蛋，举办个人首场演唱会《ΛSHIN Λ:LIVΞ阿信．创作现场｜不见不散》，不料唱到Encore曲“Alive”时，舞台随着音乐升高后，吉他手阿兰AC却不慎踩空跌倒，跌落约1个人高的升降舞台，让不少粉丝惊吓不已。
+![打开淘宝有惊喜！张凌赫邀你解锁互动玩法+限定周边](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Kjnq4sY9--%2Fc_crop%2Ch_1674%2Cw_2976%2Cx_12%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ent_taobao-zhang-linghe_01.jpg%3Fitok%3DyyWQLvf8&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vWsFTavK--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_ashin_concert_02.jpeg%3Fitok%3DjJ4rjp3f&q=75)
+![张凌赫陪你搭地铁！淘宝双11在新加坡推出主题列车](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--80VaMda7--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_taobao-zhang-ling-he_01.jpg%3Fitok%3Df62AbVbr&q=75)
 
-五月天这次演出邀请宇宙人方Q、阿兰AC、AJ担任乐手，不料在Encore时，吉他手阿兰AC却不慎踩空跌落升降舞台，让全场吓傻，对此，相信音乐也回应：“已经送去医院检查。”阿信在尾声也心疼又无奈地说道：“也许是命运的偶然，组一个团一定要有一个戴眼镜的，还要有一个腰痛的，刚阿兰撞到他的腰，现在送急救，这首安可他没有唱到，待会在他的IG唱，我这边先随便唱一点。”全场也唱起生日快乐歌，为阿信庆生。
-
-言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾
-
-![言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aRNXbdOM--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_fforever-1.jpg%3Fitok%3DXVRI0Y43&q=75)
-
-五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了
-
-![五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rgqJFLF5--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_ashin.jpg%3Fitok%3D7rjpD0y9&q=75)
-
-五月天休团中，主唱阿信发布个人新歌《棠棣赋》
-
-![五月天休团中，主唱阿信发布个人新歌《棠棣赋》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YaYF3hxe--%2Fc_crop%2Ch_1103%2Cw_1962%2Cx_0%2Cy_197%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ashin_01.png%3Fitok%3D1xSXEYCH&q=75)
-
-F✦FOREVER与刘宇宁惊喜合唱新歌！阿信预告：还有无限可能
-
-![F✦FOREVER与刘宇宁惊喜合唱新歌！阿信预告：还有无限可能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ozDhvNJf--%2Fc_crop%2Ch_1055%2Cw_1877%2Cx_1%2Cy_190%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F23%2F20261023_ent_fforever-liu-yuning.png%3Fitok%3DR_Hzb0_n&q=75)
-
-![周刊爆石头想退团，阿信凌晨首发声！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wTwsmPQ5--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F21%2F20261021_ent_mayday-stone-ashin_01.jpg%3Fitok%3DumDhenIB&q=75)
-
-新片上映：Violent Night 2
-
-Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
-
-最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
+![结尾一句“谢谢”麦克风没声音，张凌赫被疑假唱登热搜！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--eToo1aMX--%2Fc_crop%2Ch_810%2Cw_1440%2Cx_0%2Cy_44%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F21%2F20260921_ent_zhanglinghe.jpeg%3Fitok%3DZsrQ7Rad&q=75)
 
 ---
 
@@ -1766,111 +1532,7 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[阿信首场个人演唱会突发意外，吉他手踩空坠台送医！](https://www.8world.com/e-news/ashin-concert-guitarist-falls-off-stage-3362366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 曼谷新酒店开箱！机器人跑腿、床会变形，YOTEL好住吗？
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cPc27eAd--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-main.jpg%3Fitok%3D_oqxL8uH&q=75)
-
-（图：YOTEL Bangkok Sukhumvit）
-
-把飞机头等舱的设计概念搬进酒店，还让机器人当员工！进驻新加坡多年的英国酒店品牌YOTEL，主打智能科技、时尚设计和亲民价格。品牌早前在曼谷开设泰国首家酒店YOTEL Bangkok Sukhumvit，vibes受邀开箱实测。会变形的床、会跑腿的机器人，这些科技设计究竟只是噱头，还是能为住宿体验加分？
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SmiJxHIB--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel1.jpg%3Fitok%3DOxYH_sgD&q=75)
-
-（图：YOTEL Bangkok Sukhumvit）
-
-一进房间，我就迫不及待地研究起传说中的SmartBed智能床。按键调节靠背角度的感觉，跟操作飞机商务舱座椅颇为相似。白天把床变成沙发，靠着追剧或滑手机，晚上再切换至睡床模式。第一晚我选择躺平睡觉，第二晚则尝试稍微调高靠背，感觉腰部更舒服一些。床垫的软硬度见仁见智，胜在能自行调节角度，找到适合自己的睡姿。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wKnVdD9P--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel2.jpg%3Fitok%3DjjxwHOeX&q=75)
-
-（图：YOTEL Bangkok Sukhumvit）
-
-酒店共有250间客房，入门房型Premium Queen及Premium Twin的面积约16至17平方米。空间虽不大，无线充电座、智能电视、雨淋式花洒等却一样没少，智能床兼任沙发也能腾出更多活动空间。
-
-如果你是拖着两个超大行李箱来曼谷扫货的购物达人，不妨考虑面积更大的First Class King房型，免得每晚上演行李箱版俄罗斯方块。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ALSXaLdz--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel3.jpg%3Fitok%3DXSxtBmzf&q=75)
-
-入住期间，当然少不了召唤酒店的两名机器人员工。想多拿瓶水或毛巾？小家伙会自己搭电梯，抵达房门口后还会打电话通知你开门取物。最搞笑的是，它完成配送任务后不但会礼貌道谢，临走前还不忘请你给个好评。机器人也不容易啊！
-
-别看它萌萌的，办事效率还挺高，下单后约10分钟就出现在我房门口。对于I人来说，不必与酒店员工面对面交流，就能享受送货上门服务，又是一个加分项。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yQA5ufBb--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel4.jpg%3Fitok%3De5ZEXCiG&q=75)
-
-（图：YOTEL Bangkok Sukhumvit）
-
-科技体验从Check-in开始，自助入住最快不到一分钟就能搞定。科技小白也不用慌，24小时都有真人员工可以求助。此外，这也是亚洲首家纳入Select by Hilton体系的YOTEL酒店。
-
-我挺喜欢YOTEL的整体美学，未来感十足的设计搭配标志性的紫色灯光，年轻有型，却没有科技实验室的冰冷感。
-
-想边玩边工作，可以到结合餐饮与共享办公的Komyuniti休闲空间。酒店还有户外泳池、池畔酒吧、健身房及高空餐厅酒吧Fatty's。想当数字游民还是躺平族？两种模式任你切换。
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xdgMysnA--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud5.jpg%3Fitok%3DkmFrcHJk&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ITrCymCq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud1.jpg%3Fitok%3Dgqvsn2gi&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1wUO62CA--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud3.jpg%3Fitok%3DJMJ7kQHo&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oJpWn_Ie--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud2.jpg%3Fitok%3DaWAfUB8s&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a5LZqO_q--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud4.jpg%3Fitok%3D_ngj2Wp_&q=75)
-
-与酒店相连的曼谷新晋创意地标Cloud 11，除了集合特色餐饮的theCOMMONS，还有一家7-Eleven创意概念店值得打卡。INFINITUU冰柜利用镜面营造无限延伸的视觉效果，D.I.YRAL体验区可以DIY创意泡面，EZY Food Bar甚至还卖起了日式关东煮。酒店对面的True Digital Park也有超市、药妆店及餐饮选择，吃饭逛街都很方便。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--55rTjznU--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-thonglor.jpg%3Fitok%3DSnyV0RnP&q=75)
-
-随着Cloud 11及周边大型项目陆续发展，South Sukhumvit逐渐成为曼谷的新兴创意生活圈。这里离Siam及CentralWorld等热门商圈稍远，但沿空中步道走约5分钟就是BTS Punnawithi站。前往Thong Lo、Ekkamai及Asok等潮流街区相当方便，就连文青聚集的Ari也无需换线。
-
-这次我在Thong Lo的Supanniga Eating Room品尝了泰国家传料理，饭后到对街的隐藏式鸡尾酒吧Rabbit Hole续摊。一款名为Fear的鸡尾酒竟配上一条烤虫，喝个酒也要面对“虫虫危机”，你敢挑战吗？
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3pEY1b9Y--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel5.jpg%3Fitok%3DI1XdRPj_&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SXxdX7Hc--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel6.jpg%3Fitok%3DVpEwVzdi&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ThZBqMBm--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel7.jpg%3Fitok%3D9KNpqlzn&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--tZSM2U3p--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel8.jpg%3Fitok%3DuDuRDFQK&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0jAi16Mm--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel9.jpg%3Fitok%3DnjiGvQLM&q=75)
-
-这次入住，我留意到不少住客都是泰国人。想想也不难理解，楼下有吃有喝，游泳、小酌都不用出远门，连跑腿都有机器人代劳。难怪曼谷人也爱来这里Staycation。
-
-讲究住宿美学又注重CP值的小资旅客应该会喜欢YOTEL。曼谷刷过N次了？下次不妨换个地方住，谁说来曼谷一定要逛到腿软才够本？
-
-地址：888/2 Sukhumvit Road, Bangkok 10260, Thailand 交通：从BTS Punnawithi站经空中步道步行约5分钟，或从Udom Suk站步行约10分钟 参考房价：每晚1800泰铢（约S$70）起 网址： www.yotel.com
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kEON7ggO--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel14.jpg%3Fitok%3DUl2ktLCB&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---UaRZcU9--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel13.jpg%3Fitok%3DzLunmHi5&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Qb9uga3r--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel15.jpg%3Fitok%3DtGDKjlYc&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6HtF4ro8--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel16.jpg%3Fitok%3DkWBaES60&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wCejJ2ur--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel10.jpg%3Fitok%3DLeGNBJPm&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--M2zZNAc_--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel11.jpg%3Fitok%3DHu-HJ8h-&q=75)
-
-![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Im054ixo--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel12.jpg%3Fitok%3DlVZLLWwA&q=75)
-
-![BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4A56mAsX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3Dmd43fkOT&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[曼谷新酒店开箱！机器人跑腿、床会变形，YOTEL好住吗？](https://www.8world.com/travel/bangkok-yotel-3361721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议](https://www.8world.com/e-news/zhang-linghe-bailu-3362386)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1978,95 +1640,53 @@ Merry Gathering（$298，原价$348） 适合4至6人，主打烤卡真鸡和烤
 
 
 ---
-## 最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
+## 阿信首场个人演唱会突发意外，吉他手踩空坠台送医！
 
-*2026-12-01*
+*2026-12-07*
 
-一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。煮炒风味遇上圣诞经典Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
+戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cQeMyGKw--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75)
+陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”
 
-（图：Fullerton Hotels）
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
 
-一家庆圣诞，长辈却不爱吃传统烤火鸡？今年不如来点南洋风情！
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Rv3cGR_q--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_ashin_concert_01.jpeg%3Fitok%3Di9KBfTuh&q=75)
 
-新加坡富丽敦酒店（The Fullerton Hotel Singapore）和富丽敦海湾酒店（The Fullerton Bay Hotel Singapore）今年的圣诞菜单，除了经典西式料理，也融入亚洲风味，从居家聚餐到丰盛自助餐，为年末聚会增添新意。
+Mayday's Ashin hit by mishap at first solo concert as guitarist falls off stage, taken to hospital
 
-Fullerton Hotels今年最有特色的圣诞料理，绝对是以煮炒风味为灵感的甘香火鸡（$268）。
+Mayday frontman Ashin turned 51 on Saturday (Dec 6) and made his solo debut at the Taipei Arena with his first personal concert, “ΛSHIN Λ:LIVΞ Ashin．Live in Creation｜See You There”. During the encore song “Alive”, session musician Alan AC accidentally stepped into empty space and fell from a lifting stage about the height of a person. B'in Music said Alan AC had been taken to hospital for checks; Ashin also explained the situation on stage, and audience members later sang Happy Birthday to celebrate his birthday.
 
-咖喱叶、虾米和辣椒的香气融入火鸡，经过36小时腌制，再以100°C低温慢烤，让香料风味慢慢渗入肉中，同时保留肉汁。搭配浓郁微辣的甘香风味酱汁，以及充满南洋风情的香兰香茅饭、脆饼，以及以石榴醋腌制的蔬果，酸甜滋味开胃解腻。
+五月天主唱阿信6日迎来51岁生日，并首度以个人身分登上台北小巨蛋，举行个人首场演唱会《ΛSHIN Λ:LIVΞ阿信．创作现场｜不见不散》。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fc2AG8TI--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeway2.jpg%3Fitok%3Dh3x074CT&q=75)
+演出Encore曲“Alive”时，担任乐手的阿兰AC不慎踩空，跌落约1个人高的升降舞台。相信音乐表示，阿兰AC已送院检查；阿信也在台上说明情况，现场观众随后唱生日快乐歌为阿信庆生。
 
-佳节外带烤肉与甜点（图：Fullerton Hotels）
+（综合讯）五月天主唱阿信昨天（6日）迎来51岁生日，首度以个人身分站上台北小巨蛋，举办个人首场演唱会《ΛSHIN Λ:LIVΞ阿信．创作现场｜不见不散》，不料唱到Encore曲“Alive”时，舞台随着音乐升高后，吉他手阿兰AC却不慎踩空跌倒，跌落约1个人高的升降舞台，让不少粉丝惊吓不已。
 
-肉食爱好者还可选择两款新登场的烤肉，包括香草香料烤肋眼牛排（$308）以及以柠檬百里香、夏威夷果仁和野生李子盐提味的8小时慢烤羊腿（$188）。另有经典香槟火腿（$278起）、传统烤火鸡（$288）及红烧牛后腿肉（$208），均搭配传统配菜。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vWsFTavK--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_ashin_concert_02.jpeg%3Fitok%3DjJ4rjp3f&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gi1qqT6c--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-yule-logs.jpg%3Fitok%3DYvS4i_VM&q=75)
+五月天这次演出邀请宇宙人方Q、阿兰AC、AJ担任乐手，不料在Encore时，吉他手阿兰AC却不慎踩空跌落升降舞台，让全场吓傻，对此，相信音乐也回应：“已经送去医院检查。”阿信在尾声也心疼又无奈地说道：“也许是命运的偶然，组一个团一定要有一个戴眼镜的，还要有一个腰痛的，刚阿兰撞到他的腰，现在送急救，这首安可他没有唱到，待会在他的IG唱，我这边先随便唱一点。”全场也唱起生日快乐歌，为阿信庆生。
 
-（图：Fullerton Hotels）
+言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾
 
-今年新登场的香草杏仁黄梨树桐蛋糕（$88），以蜂蜜海绵蛋糕搭配黄梨果酱、烤杏仁奶油及本地香草，让经典圣诞甜点散发热带水果香气。
+![言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aRNXbdOM--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_fforever-1.jpg%3Fitok%3DXVRI0Y43&q=75)
 
-喜欢茶香的食客，可选择同样新推出的伯爵茶佛手柑树桐蛋糕（$88），结合柑橘、伯爵茶奶油及黑巧克力，呈现茶香与果香的层次。
+五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了
 
-想挑战更特别的组合？限量版草莓椰子莳萝蛋糕（$128净价）大胆结合草莓、椰子、莳萝香草与白巧克力，颠覆一般人对圣诞蛋糕的想象。
+![五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--rgqJFLF5--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_ashin.jpg%3Fitok%3D7rjpD0y9&q=75)
 
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--llR4eSCZ--%2Fc_crop%2Ch_877%2Cw_1560%2Cx_0%2Cy_163%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-takeaway-brunch.jpg%3Fitok%3DT4BtT0Mh&q=75)
+五月天休团中，主唱阿信发布个人新歌《棠棣赋》
 
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Dr_CgRE0--%2Fc_crop%2Ch_1311%2Cw_2331%2Cx_1%2Cy_122%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-earl-grey-bergamot.jpg%3Fitok%3Doqbm_Nqf&q=75)
+![五月天休团中，主唱阿信发布个人新歌《棠棣赋》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YaYF3hxe--%2Fc_crop%2Ch_1103%2Cw_1962%2Cx_0%2Cy_197%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ashin_01.png%3Fitok%3D1xSXEYCH&q=75)
 
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aMeuKDAp--%2Fc_crop%2Ch_1499%2Cw_2665%2Cx_1%2Cy_140%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-fruitcake.jpg%3Fitok%3DU_XATBDm&q=75)
+F✦FOREVER与刘宇宁惊喜合唱新歌！阿信预告：还有无限可能
 
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--h23Sbqpd--%2Fc_crop%2Ch_1407%2Cw_2503%2Cx_1%2Cy_80%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-panettone.jpg%3Fitok%3DeFKEqnH5&q=75)
+![F✦FOREVER与刘宇宁惊喜合唱新歌！阿信预告：还有无限可能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ozDhvNJf--%2Fc_crop%2Ch_1055%2Cw_1877%2Cx_1%2Cy_190%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F23%2F20261023_ent_fforever-liu-yuning.png%3Fitok%3DR_Hzb0_n&q=75)
 
-![（图：Fullerton Hotels）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lLAb_gRc--%2Fc_crop%2Ch_1509%2Cw_2684%2Cx_0%2Cy_141%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-strawberry-coconut-dill.jpg%3Fitok%3DOSRhbnpS&q=75)
+![周刊爆石头想退团，阿信凌晨首发声！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wTwsmPQ5--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F21%2F20261021_ent_mayday-stone-ashin_01.jpg%3Fitok%3DumDhenIB&q=75)
 
-居家节庆早午餐套餐（Festive Brunch at Home，$558）徇众要求下回归，从海鲜鸡尾酒拼盘、香料芥末烤牛肉、慢烤火鸡胸肉到全新香草杏仁黄梨树桐蛋糕一应俱全，适合4至6人享用，让一家大小在家也能轻松享用丰盛圣诞大餐。
+新片上映：Violent Night 2
 
-圣诞大餐不只有火鸡和火腿，到酒店用餐选择更丰盛。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1GruRu8Y--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-buffet.jpg%3Fitok%3DhVV6e4JP&q=75)
-
-Town佳节自助餐美味（图：Fullerton Hotels）
-
-富丽敦酒店Town Restaurant于12月24日及25日推出圣诞晚餐自助餐，除了阿拉斯加帝王蟹、波士顿龙虾、雪蟹脚及烤牛肋排，也能吃到新加坡辣椒螃蟹配馒头、虾酱鸡和烧腊。
-
-喜欢叻沙的食客，还能自行搭配龙虾、螯虾等海鲜，为熟悉的本地美食增添节日气派。晚餐成人每位$198++，6至11岁儿童$118++。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ZzfwbD9N--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_fullerton-town-jade-xmas-big-brunch.jpg%3Fitok%3DyHouh_jT&q=75)
-
-Christmas Day Big Brunch（图：Fullerton Hotels）
-
-一家大小口味不同？圣诞节当天的Christmas Day Big Brunch集合Town Restaurant、中餐馆Jade及The North Courtyard的美食，除了烤火鸡、海鲜和牛肋排，还有北京烤鸭、蜜汁伊比利亚猪肉叉烧，以及以海胆、蟹肉和鱼子酱点缀的印度脆球。
-
-甜品区则化身圣诞甜点天地，除了树桐蛋糕、意大利圣诞面包，也有娘惹糕和榴梿甜品。
-
-现场将有音乐表演、儿童游戏室，以及圣诞老人和圣诞女郎现身，让小朋友也能感受节日气氛。成人每位$288++，儿童$138++。
-
-想换个环境过节，能欣赏滨海湾美景的富丽敦海湾酒店La Brasserie今年新增圣诞晚餐自助餐。
-
-丰盛美味包括波士顿龙虾、扇贝、传统烤火鸡及慢烤澳洲安格斯牛肋排，甜点也藏着惊喜。现场制作的Snow Kiss，以酸奶蛋白霜搭配芒果凝胶、覆盆子奶油及柠檬巧克力雪花，在炎热的新加坡，也能用味蕾感受一场“白色圣诞”。
-
-12月24日及25日晚餐供应，成人每位$138++，儿童$69++。
-
-节庆外带美食可通过富丽敦酒店的 线上商店 订购，或亲临新加坡富丽敦酒店大堂的The Fullerton Cake Boutique选购。
-
-外带美食须在12月22日前订购，并预留至少三个工作日处理订单。取货及送货日期为11月20日至12月27日。本地外送为每个地点$50（净价），单笔消费满$500可享一次免费外送服务。
-
-若想在酒店享用圣诞自助餐、早午餐或节庆套餐，可通过富丽敦酒店的 餐饮网站 提前订位。询问详情可拨(65) 6877 8943或电邮fullertonshop@fullertonhotels.com。
-
-![Paris Baguette圣诞蛋糕颜值吸睛！聚餐甜点、送礼好选择](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--PTF_0XDG--%2Fc_crop%2Ch_962%2Cw_1711%2Cx_1%2Cy_195%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_christmas-paris-baguette-cakes.jpg%3Fitok%3DdU3B7uAv&q=75)
-
-![谁舍得吃下去？Cedric Grolet圣诞限定甜点美得像艺术品！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--__6DszPc--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_cedric-grolet-5.jpg%3Fitok%3DCjmjdp43&q=75)
-
-![福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WXPSrWTe--%2Fc_crop%2Ch_1125%2Cw_1999%2Cx_1%2Cy_75%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75)
-
-![圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--G6s2zm8f--%2Fc_crop%2Ch_898%2Cw_1597%2Cx_1%2Cy_76%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_tablescape-festive-celebration-set.jpg%3Fitok%3DHGS5R_k_&q=75)
-
-![Conrad Singapore Marina Bay大厅变身圣诞集市！还有真人大小姜饼屋、节庆美食迎佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oXY4jHLv--%2Fc_crop%2Ch_866%2Cw_1541%2Cx_1%2Cy_348%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_conrad-singapore-marina-bay-christmas-market.jpg%3Fitok%3DFa44GvZx&q=75)
-
-![圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gJPZcaGA--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75)
+Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
 
 ---
 
@@ -2078,7 +1698,7 @@ Christmas Day Big Brunch（图：Fullerton Hotels）
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜](https://www.8world.com/food/christmas-dining-and-takeaway-delights-at-the-fullerton-hotels-3356776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[阿信首场个人演唱会突发意外，吉他手踩空坠台送医！](https://www.8world.com/e-news/ashin-concert-guitarist-falls-off-stage-3362366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2238,9 +1858,9 @@ Signal: Part 2悬疑神剧“Signal”正式推出第2季，李帝勋、金憓�
 
 戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
 
-张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
+陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”
 
-红足半世纪，明星御用发型师David Gan宣布关闭发廊
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1aUWv_bM--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_en_01.jpg%3Fitok%3D5PcicjIR&q=75)
 
@@ -2279,8 +1899,6 @@ en王翊恩“LISTEN”世界巡回演唱会（新加坡站）
 新片上映：Violent Night 2
 
 Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
-
-最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
 
 ---
 
@@ -2338,6 +1956,116 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 
 ---
+## CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”
+
+*2026-12-01*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xO80Vojx--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HEgT7ytR--%2Fc_crop%2Ch_288%2Cw_512%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DyF5Yokmm&q=75)
+
+新加坡知名电台DJ Jean Danker正式迈出音乐创作新一步，其个人首支原创圣诞单曲“What Is A Merry Christmas?”于今天（12月1日）在各大音乐流媒体平台 正式上线 。歌曲MV则将在明天上线。
+
+这首充满节庆温度的原创作品，集结了本地实力幕后班底共同打造——由本地音乐人曲班长谱曲、本地导演兼制作人Shawn Tan填词并执导MV、知名唱作人林思彤担任编曲与制作。
+
+在音乐编排上，歌曲融合了吉他、铜管乐器与温暖的管弦乐编制，在层层推进的饱满合唱/和声中。Jean Danker极具情感张力的主唱，从主歌部分细腻内敛的独白，逐步推向副歌澎湃且具凝聚力的大合唱。歌词开篇便直击核心，抛出“什么是快乐圣诞？”的发问——作品跳脱商业送礼与节庆物质消费的框架，引导听众在欢庆之余，看见佳节中被忽略的人群，重新诠释圣诞节作为分享、同理心与温暖陪伴的真正意义。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--FROrY2hl--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_02.jpeg%3Fitok%3DchIz7F3O&q=75)
+
+作为新加坡最具代表性的广播人之一，Jean Danker过去20多年来一直通过音乐、娱乐与故事与听众建立深厚连结。一生热爱音乐的她，长期在电台发掘并向听众推荐动人好歌，如今以歌手身份站上麦克风前，将自己对音乐、故事叙述与节庆温度的热爱化为首支个人单曲，希望能把一贯的真诚与快乐传递给更多听众。
+
+被问及此后是否会考虑正式进军歌坛、未来是否还会献上更多音乐作品，抑或这只是一次限定尝试时，Jean Danker告诉vibes：“我肯定还是会继续守住电台主持人和活动司仪的本业，哈哈！但如果未来有更多音乐方面的机会找上门，我也绝对不会说不！”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Fp-OFpzR--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_03.jpeg%3Fitok%3DlTkvgoMN&q=75)
+
+曲班长和Jean Danker。（图：曲班长提供）
+
+为新歌谱曲的曲班长，近年来持续为多位本地歌手打造原创作品。今年8月，他为本地演员兼90年代男团Echo Boys前成员Benjamin Eio（姚景淋）作曲并制作另类国庆单曲 《有一种恋爱》 ；2025年，他也曾为YES 933微短剧《周柯雨抢爱攻略》创作、由DJ张颖双演唱的主题曲《十年前的约定》。
+
+说回这首“What Is A Merry Christmas?”，感觉带有几分乐坛天后Mariah Carey经典圣诞曲的欢快韵味。对此，曲班长表示：“我当初在写这首歌的旋律时，脑海里想的就是要写出一首带有Mariah Carey《All I Want For Christmas Is You》那种氛围的作品。毕竟那首歌已经问世30多年了，乐坛似乎一直没有再出现过拥有那种经典感染力的新圣诞歌。”
+
+![孙立人、曲班长再度携手创作！姚景淋首推华语单曲，Jean Danker担任MV女主角](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--N2WxOTtT--%2Fc_crop%2Ch_1152%2Cw_2048%2Cx_0%2Cy_363%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F07%2F08%2F20260708_ent_benjamineio.jpg%3Fitok%3DNjD8gEwc&q=75)
+
+![曲班长、钟添飞合作单曲《沉默响起》，YouTube点击率1个月内突破15万！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ljjdZQMz--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F11%2F20260211_ent_music_chee-yew-chungand-jeffrey-chung-new-single_01.jpeg%3Fitok%3DNqWQQbBD&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://www.8world.com/music/jean-danker-new-christmas-song-3356686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验
+
+*2026-12-03*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4bsYEpuO--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
+
+![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--H60YxtOX--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_01.jpg%3Fitok%3DGNqehOH9&q=75)
+
+![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HYkj0bVG--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_08.jpg%3Fitok%3DUZxcgmwt&q=75)
+
+![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wtkRZpuN--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_09.jpg%3Fitok%3DNuPo21IV&q=75)
+
+抹茶控又有新去处！主打沉浸式抹茶体验的全新咖啡馆Watcha Matcha，在新加坡市中心Stanley Street开业。从过滤水质、现场研磨茶叶，到闻香、筛粉、打茶，每一个制作步骤都在你的眼前完成，喝抹茶也变得很有仪式感。
+
+店内采用茶道级（Ceremonial Grade）抹茶，你可以通过闻香，认识来自日本、韩国和中国3个不同产地的抹茶，探索自己喜欢的风味。
+
+![玻璃过滤水柱。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--mKnLJPwv--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_05.jpg%3Fitok%3DMosPmcG-&q=75)
+
+![石磨实验室。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1-OGgC2T--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_06.jpg%3Fitok%3DEK2EKaHS&q=75)
+
+![闻香区。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--feu-BENq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_07.jpg%3Fitok%3DBNY8BJg3&q=75)
+
+店内设有玻璃过滤水柱，让水经过3层过滤介质，带出抹茶的清甜与鲜味。
+
+另一大看点是Stone Mill Lab（石磨实验室），店家自行研磨茶叶，顾客可以亲眼看着石磨缓缓转动，茶叶变成鲜绿色的细腻粉末。
+
+这里提供来自日本（宇治、鹿儿岛、静冈县）、韩国（宝城郡、济州岛、河东）和中国（贵州、河北、浙江）的抹茶，单从闻香就能感受到细微差别。个人觉得中国抹茶的香气最浓重，日本抹茶偏清香，韩国抹茶则介于两者之间。
+
+当天试喝纯抹茶（Core Matcha，$7）时选了产地韩国的，原以为不加奶的纯抹茶会带有明显苦涩味，没想到喝起来非常顺口，苦味不明显，即使不是资深抹茶控，接受度应该也很高。
+
+Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典抹茶，还有坚果、水果等创意风味，也会搭配适合的抹茶产地制作。
+
+![纯抹茶（左）、黑芝麻抹茶。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--aegRoMEL--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_02.jpg%3Fitok%3D6mnFg3TO&q=75)
+
+![草莓抹茶云朵（左）、芒果抹茶拿铁。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--qfi6qQls--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_03.jpg%3Fitok%3D9pp6Dr3J&q=75)
+
+最惊喜的是黑芝麻抹茶（Black Sesame，$9）。黑芝麻香气明显，却完全不抢韩国抹茶的风头，两者融合得恰到好处，谁也没有盖过谁，是这次试喝的私心第一名！
+
+芒果抹茶拿铁（Mango Latte，$12）表现也不错，芒果果香自然，配上中国抹茶带来不一样的风味。
+
+最上镜的则是草莓抹茶云朵（Strawberry Cloud，$12），粉嫩草莓色配上抹茶绿，光看就很讨喜，顶部的抹茶奶油也相当浓郁。
+
+当然也有抹茶风味甜品，Crackissant（$9）可以理解为外皮更加酥脆的可颂，里面挤满浓郁的抹茶奶油，酥脆外皮与绵滑内馅形成鲜明对比，一口咬下去大满足。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--QYQ-KOoA--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_04.jpg%3Fitok%3DkSL121Kb&q=75)
+
+店内装潢以抹茶绿、拉丝金属和混凝土为设计主调，开放式吧台让筛粉、打茶、倒茶的过程一览无遗，光是看着一杯抹茶慢慢完成，就颇为疗愈。
+
+地点： 15 & 16 Stanley Street, Singapore 068734 营业时间： 10am-6pm
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验](https://www.8world.com/food/watcha-matcha-3359481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 海南宝剩余三间餐馆全关？樟宜机场过境区咖啡吐司店照常营业
 
 *2026-12-04*
@@ -2376,9 +2104,9 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
 
-张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
+陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”
 
-红足半世纪，明星御用发型师David Gan宣布关闭发廊
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DXo_EDc---%2Fc_crop%2Ch_607%2Cw_1080%2Cx_0%2Cy_81%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_food_fried-bean-sprouts-recipe.jpeg%3Fitok%3DLToUqxFh&q=75)
 
@@ -2398,8 +2126,6 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 
 Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
 
-最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
-
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
@@ -2411,54 +2137,6 @@ Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[食谱：咸鱼炒豆芽](https://www.8world.com/food/fried-bean-sprouts-recipe-3359021)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## CHAGEE携手TXT成员SOOBIN 提拉米苏系列12月4日开卖，还有限量小卡、杯套免费送！
-
-*2026-12-03*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--EHgByqLS--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--B5fn-3AC--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_chagee-soobin-3.jpg%3Fitok%3D8x6yzuRh&q=75)
-
-年底想喝点甜的，又刚好是MOA（TXT粉丝昵称）的话，这波真的不能错过！CHAGEE（霸王茶姬）找来TOMORROW X TOGETHER（TXT）队长SOOBIN合作，担任节日限定“Tea'ramisu”系列的代言人，把大家熟悉的提拉米苏甜点变成一杯杯茶饮，新加坡门店将从2026年12月4日（星期五）起正式开卖。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--F70T5oeT--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_chagee-soobin-1.jpg%3Fitok%3D4dx8VkVZ&q=75)
-
-这次合作的主题叫“Take Me Away with SOOBIN”，走的是温暖陪伴路线。SOOBIN以温柔亲切的形象著称，和提拉米苏那种层层堆叠、慢慢品味的甜点气质很搭。他也邀请大家在年底忙碌的节奏里慢下来，和想念的人聚一聚，一起喝杯茶。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--RwtbD15u--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_chagee-soobin-2.jpg%3Fitok%3DLObaHPDE&q=75)
-
-系列共有两大茶基底选择：一款是CHAGEE招牌的大红袍，混合肉桂、云香水仙和奇兰3种岩茶，喝起来有花香果香、蜜甜和焙火尾韵。
-
-另一款则是低温研磨的抹茶，口感细致清爽。提拉米苏风味的灵魂则来自三层奶油基底，包括云南和越南的咖啡粉带来深焙香气、西非Forastero可可豆配马来西亚可可粉增添浓郁巧克力味，以及丹麦进口的马斯卡彭芝士带出柔滑微酸的层次。虽然喝得到淡淡兰姆酒香，但所有饮品都不含酒精，这点可以放心。
-
-价格方面，Tea'ramisu奶茶从$5.50起，加奶盖版$6.20；Tea'ramisu抹茶拿铁$7.20，加奶盖$7.70。
-
-想收集周边的人更要看好时间：12月4日起买任何一杯Tea'ramisu饮品，就送CHAGEE x SOOBIN限量杯套；12月11日起买2杯，则送限量透明小卡，数量有限送完为止。另外还有卡套吊饰$14、笔电包$25和2027年日历$21.50，都可以搭配一杯Tea'ramisu饮品加购。日历和笔电包则从12月4日起在CHAGEE App、12月8日起在Grab独家开放外送购买。
-
-一杯茶、一份甜点风味，再加上SOOBIN的温柔邀请，这个12月就约上好久不见的朋友，一起去CHAGEE碰个杯吧。
-
-![从foodpanda到CHAGEE！新加坡CEO Lawrence Wen：吸引顾客尝鲜不难，难的是让他们一再回头](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lGMAwD_B--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F09%2F20261109_ls_chagee_ceo_01.jpg%3Fitok%3DwzJZ5EBG&q=75)
-
-![CHAGEE欢庆9周年推出芒果茉莉新品，买奶茶有机会赢iPhone Duo、Dyson吹风机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--jsbCH7LC--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F05%2F20261106_ls_chagee_01.jpg%3Fitok%3Di_ZX7NFi&q=75)
-
-![CHAGEE卖冰淇淋了！Geelato亚太首发登陆新加坡，8款茶香口味$6.90起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--T3bs_tGr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F30%2F20261030_ls_chagee-geelato-1.jpg%3Fitok%3D8iomcZ_5&q=75)
-
-![CHAGEE携手Janice Wong打造中秋月饼！开心果遇上桂圆红枣、海盐巧克力邂逅黑松露](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fU5KBugk--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F09%2F17%2F20260917_ls_chagee_janice_wong_mooncake_01.jpg%3Fitok%3DrqtkdYYt&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[CHAGEE携手TXT成员SOOBIN 提拉米苏系列12月4日开卖，还有限量小卡、杯套免费送！](https://www.8world.com/food/soobin-of-tomorrow-x-together-chagee-tearamisu-series-3358081)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2572,6 +2250,110 @@ B. 果断转身离开！才不会把宝贵的时间耗在排队上，等热潮�
 
 
 ---
+## 曼谷新酒店开箱！机器人跑腿、床会变形，YOTEL好住吗？
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--cPc27eAd--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-main.jpg%3Fitok%3D_oqxL8uH&q=75)
+
+（图：YOTEL Bangkok Sukhumvit）
+
+把飞机头等舱的设计概念搬进酒店，还让机器人当员工！进驻新加坡多年的英国酒店品牌YOTEL，主打智能科技、时尚设计和亲民价格。品牌早前在曼谷开设泰国首家酒店YOTEL Bangkok Sukhumvit，vibes受邀开箱实测。会变形的床、会跑腿的机器人，这些科技设计究竟只是噱头，还是能为住宿体验加分？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SmiJxHIB--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel1.jpg%3Fitok%3DOxYH_sgD&q=75)
+
+（图：YOTEL Bangkok Sukhumvit）
+
+一进房间，我就迫不及待地研究起传说中的SmartBed智能床。按键调节靠背角度的感觉，跟操作飞机商务舱座椅颇为相似。白天把床变成沙发，靠着追剧或滑手机，晚上再切换至睡床模式。第一晚我选择躺平睡觉，第二晚则尝试稍微调高靠背，感觉腰部更舒服一些。床垫的软硬度见仁见智，胜在能自行调节角度，找到适合自己的睡姿。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wKnVdD9P--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel2.jpg%3Fitok%3DjjxwHOeX&q=75)
+
+（图：YOTEL Bangkok Sukhumvit）
+
+酒店共有250间客房，入门房型Premium Queen及Premium Twin的面积约16至17平方米。空间虽不大，无线充电座、智能电视、雨淋式花洒等却一样没少，智能床兼任沙发也能腾出更多活动空间。
+
+如果你是拖着两个超大行李箱来曼谷扫货的购物达人，不妨考虑面积更大的First Class King房型，免得每晚上演行李箱版俄罗斯方块。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ALSXaLdz--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel3.jpg%3Fitok%3DXSxtBmzf&q=75)
+
+入住期间，当然少不了召唤酒店的两名机器人员工。想多拿瓶水或毛巾？小家伙会自己搭电梯，抵达房门口后还会打电话通知你开门取物。最搞笑的是，它完成配送任务后不但会礼貌道谢，临走前还不忘请你给个好评。机器人也不容易啊！
+
+别看它萌萌的，办事效率还挺高，下单后约10分钟就出现在我房门口。对于I人来说，不必与酒店员工面对面交流，就能享受送货上门服务，又是一个加分项。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--yQA5ufBb--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel4.jpg%3Fitok%3De5ZEXCiG&q=75)
+
+（图：YOTEL Bangkok Sukhumvit）
+
+科技体验从Check-in开始，自助入住最快不到一分钟就能搞定。科技小白也不用慌，24小时都有真人员工可以求助。此外，这也是亚洲首家纳入Select by Hilton体系的YOTEL酒店。
+
+我挺喜欢YOTEL的整体美学，未来感十足的设计搭配标志性的紫色灯光，年轻有型，却没有科技实验室的冰冷感。
+
+想边玩边工作，可以到结合餐饮与共享办公的Komyuniti休闲空间。酒店还有户外泳池、池畔酒吧、健身房及高空餐厅酒吧Fatty's。想当数字游民还是躺平族？两种模式任你切换。
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xdgMysnA--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud5.jpg%3Fitok%3DkmFrcHJk&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ITrCymCq--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud1.jpg%3Fitok%3Dgqvsn2gi&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1wUO62CA--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud3.jpg%3Fitok%3DJMJ7kQHo&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oJpWn_Ie--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud2.jpg%3Fitok%3DaWAfUB8s&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--a5LZqO_q--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-cloud4.jpg%3Fitok%3D_ngj2Wp_&q=75)
+
+与酒店相连的曼谷新晋创意地标Cloud 11，除了集合特色餐饮的theCOMMONS，还有一家7-Eleven创意概念店值得打卡。INFINITUU冰柜利用镜面营造无限延伸的视觉效果，D.I.YRAL体验区可以DIY创意泡面，EZY Food Bar甚至还卖起了日式关东煮。酒店对面的True Digital Park也有超市、药妆店及餐饮选择，吃饭逛街都很方便。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--55rTjznU--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-thonglor.jpg%3Fitok%3DSnyV0RnP&q=75)
+
+随着Cloud 11及周边大型项目陆续发展，South Sukhumvit逐渐成为曼谷的新兴创意生活圈。这里离Siam及CentralWorld等热门商圈稍远，但沿空中步道走约5分钟就是BTS Punnawithi站。前往Thong Lo、Ekkamai及Asok等潮流街区相当方便，就连文青聚集的Ari也无需换线。
+
+这次我在Thong Lo的Supanniga Eating Room品尝了泰国家传料理，饭后到对街的隐藏式鸡尾酒吧Rabbit Hole续摊。一款名为Fear的鸡尾酒竟配上一条烤虫，喝个酒也要面对“虫虫危机”，你敢挑战吗？
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3pEY1b9Y--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel5.jpg%3Fitok%3DI1XdRPj_&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SXxdX7Hc--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel6.jpg%3Fitok%3DVpEwVzdi&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ThZBqMBm--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel7.jpg%3Fitok%3D9KNpqlzn&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--tZSM2U3p--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel8.jpg%3Fitok%3DuDuRDFQK&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0jAi16Mm--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel9.jpg%3Fitok%3DnjiGvQLM&q=75)
+
+这次入住，我留意到不少住客都是泰国人。想想也不难理解，楼下有吃有喝，游泳、小酌都不用出远门，连跑腿都有机器人代劳。难怪曼谷人也爱来这里Staycation。
+
+讲究住宿美学又注重CP值的小资旅客应该会喜欢YOTEL。曼谷刷过N次了？下次不妨换个地方住，谁说来曼谷一定要逛到腿软才够本？
+
+地址：888/2 Sukhumvit Road, Bangkok 10260, Thailand 交通：从BTS Punnawithi站经空中步道步行约5分钟，或从Udom Suk站步行约10分钟 参考房价：每晚1800泰铢（约S$70）起 网址： www.yotel.com
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kEON7ggO--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel14.jpg%3Fitok%3DUl2ktLCB&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs---UaRZcU9--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel13.jpg%3Fitok%3DzLunmHi5&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Qb9uga3r--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel15.jpg%3Fitok%3DtGDKjlYc&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--6HtF4ro8--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel16.jpg%3Fitok%3DkWBaES60&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--wCejJ2ur--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel10.jpg%3Fitok%3DLeGNBJPm&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--M2zZNAc_--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel11.jpg%3Fitok%3DHu-HJ8h-&q=75)
+
+![（图：YOTEL Bangkok Sukhumvit）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Im054ixo--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ls_bkk-yotel12.jpg%3Fitok%3DlVZLLWwA&q=75)
+
+![BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4A56mAsX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3Dmd43fkOT&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Crnz8Y18--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--lvhoPTjr--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[曼谷新酒店开箱！机器人跑腿、床会变形，YOTEL好住吗？](https://www.8world.com/travel/bangkok-yotel-3361721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 浮罗交怡：海岛假期的另一面
 
 *2026-12-06*
@@ -2656,43 +2438,117 @@ B. 果断转身离开！才不会把宝贵的时间耗在排队上，等热潮�
 
 
 ---
-## BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有
+## BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区
 
 *2026-12-05*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1uWSsL8j--%2Fc_fill%2Cg_auto%2Ch_100%2Cw_100%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--kn6SFoNE--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3DPQHi2SYO&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Y7rzENNk--%2Fc_crop%2Ch_828%2Cw_1472%2Cx_0%2Cy_138%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75)
+去曼谷只懂逛街、按摩、跑咖啡馆？这次不妨换个玩法！从Lisa新歌“SaWaDiKa”MV取景地Dib Bangkok当代艺术馆，到规模直逼两个VivoCity的新晋创意园区Cloud 11，都值得加入你的旅行清单。跟着这张文青新地图，解锁不一样的曼谷！
 
-韩国天团BTS的“BTS THE CITY ARIRANG SINGAPORE”系列活动正式登陆狮城，掀起一股紫色热潮！配合新加坡国家美术馆举办的“Pop after Pop: Art around Us”展览，活动将结合音乐、艺术与流行文化，带来主题艺术导览、沉浸式互动装置、夜间派对、拍照打卡区及限定餐饮体验，让粉丝以不同方式走进BTS的音乐世界。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Gjel5lc8--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib1.jpg%3Fitok%3DTv-MbKq5&q=75)
 
-率先登场的是“BTS POP-UP: ARIRANG”旗舰快闪店，于今天（4日）起至12月31日，在国家美术馆的最高法院露台举行，每天10am至7pm开放。
+谁能想到，一座1980年代的钢铁仓库，竟摇身一变成为曼谷最潮的艺术打卡地，连Lisa都来这里拍MV！
 
-快闪店以BTS全新专辑“ARIRANG”为主题，除了设有沉浸式视觉展示及拍照打卡空间，也汇集多款官方演唱会周边、专辑及特色商品，让“ARMY”（粉丝昵称）尽情选购心仪的收藏品！
+去年12月开幕的当代艺术馆Dib Bangkok，由日本建筑大师安藤忠雄的弟子、泰裔建筑师Kulapat Yantrasast操刀设计，保留旧仓库的工业建筑元素，巧妙融入清水混凝土、玻璃与自然光。“Dib”在泰语里有原始真实之意，整个空间没有过多装饰，光影本身就是一道风景。
 
-快闪店售卖的周边商品种类相当丰富，包括印有BTS成员肖像的T恤、海报、连帽卫衣、球衣、帽子、肩背包、手提袋、钥匙圈、卡套及发饰等，满足粉丝的日常穿搭需求。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YkJPDOrl--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib2.jpg%3Fitok%3Dqy83o8y4&q=75)
 
-除了服饰，现场也推出不少实用又具收藏价值的生活用品，包括马克杯、毛毯、拖鞋、抱枕、镜子、香薰蜡烛、台灯、折扇及筷子等，让粉丝将BTS元素融入日常生活。
+白色螺旋楼梯：从地下停车场盘旋而上，流畅的弧线搭配极简的纯白空间，随手一拍就是艺术大片。想复刻MV同款画面，记得从楼梯下方往上拍。
 
-ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官方应援棒，还有应援棒造型钥匙圈、装饰配件和专用收纳袋等，让粉丝进一步丰富自己的应援装备。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--iWAjIfQg--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib3.jpg%3Fitok%3DrctwiCTc&q=75)
 
-专辑方面，现场也有BTS第5张专辑“ARIRANG”的多个版本，包括Weverse Albums版、Rooted in Music版、Rooted in Korea版、Living Legend版，以及标准黑胶唱片和豪华黑胶唱片版本，供粉丝选购收藏。
+通往“Straight Up”的楼梯：笔直的阶梯连接美国艺术家James Turrell创作的圆柱形艺术空间，利落的几何线条在蓝天衬托下格外抢眼。MV中，Lisa与舞群就在这里霸气登场。
 
-从最新专辑、服饰配件到居家用品，各式周边应有尽有，绝对让ARMY逛得过瘾！
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hg7y_7VG--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib4.jpg%3Fitok%3DhFn1kORe&q=75)
 
-详情可浏览： weverse.io/bts/notice/41295
+户外广场与“Pars pro Toto”：粗犷的工业风建筑、造型独特的锥形展厅，加上德国艺术家Alicja Kwade创作的石球装置“Pars pro Toto”，让整个广场宛如科幻电影场景，为Lisa与舞群的劲歌热舞增添几分神秘感。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--GMBQV-XW--%2Fc_fill%2Cg_auto%2Ffl_relative%2Cg_north_east%2Cl_one-cms%3Acore%3Awatermark%3Avibes_watermark%2Cw_0.1%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02.jpeg%3Fitok%3DbRrkT0pl&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--xnqPusZz--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib5.jpg%3Fitok%3DDmqyesTB&q=75)
 
-![BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--hLxdE50n--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75)
+难得来到这里，不妨买票好好逛展。正在举行的“Giving Life”特展汇集33名泰国及国际艺术家的逾160件作品，展期至2027年5月3日。泰国当代艺术先驱Montien Boonma将佛教思想融入创作，甚至运用草药香气，让观众不只用眼睛，也能用鼻子欣赏艺术。
 
-![圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--eascyZT6--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75)
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3HAbilCF--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib7.jpg%3Fitok%3DC_rNQfDr&q=75)
 
-![BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1ahF6atX--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75)
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SQcYXJ24--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib6.jpg%3Fitok%3DU_ZFKe9z&q=75)
 
-![BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--_q_RAsmr--%2Fc_crop%2Ch_607%2Cw_1079%2Cx_1%2Cy_1%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75)
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--u6Creigw--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib9.jpg%3Fitok%3DX54NqWgV&q=75)
 
-![全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--zB2lkZ-f--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75)
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--vmxRw0E6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib8.jpg%3Fitok%3DLCIBt7e5&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--tlnpRwS5--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib10.jpg%3Fitok%3Dru7olXS3&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Xf29L_lb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib11.jpg%3Fitok%3DcKObBcU2&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Dei-Kmol--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib12.jpg%3Fitok%3Dw9yjrdV3&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--HTqtbIlv--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib13.jpg%3Fitok%3DV7-3XjJH&q=75)
+
+另一名泰国艺术家Somboon Hormtientong的装置作品“The Unheard Voice”也颇有意思。他将旧佛寺的木柱视如逝去的亲人，还请来14名僧侣为它们举行丧葬仪式。馆方特地备有坐垫，据导览员透露，甚至有访客在这里静坐冥想。
+
+地址 ：111 Soi Sukhumvit 40, Bangkok 交通 ：搭乘BTS至Ekkamai站，步行约20分钟，或转搭德士前往。 门票 ：700泰铢（约S$28） 网站 ： https://dibbangkok.org
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3VYM5SzR--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud1.jpg%3Fitok%3DdCfQ3SdV&q=75)
+
+本地最大商场VivoCity已经够你逛到腿软了吧？曼谷新晋创意地标Cloud 11的总楼面面积达25.4万平方米，相当于近两个VivoCity！
+
+今年7月开幕的Cloud 11，由屡获国际大奖的挪威建筑事务所Snøhetta联手泰国A49设计。通透的玻璃建筑、抢眼的明黄色步道，加上错落有致的绿植，光是建筑本身就够你拍个不停。
+
+Cloud 11的野心可不小，目标是成为亚洲创意产业的大本营。从专业录音棚、内容制作空间，到独立电影院、艺术画廊及现场音乐表演空间Melt Livehouse，连时下流行的板式网球（Padel）球场都有。创意工作者在这里追梦，游客也能玩出新花样。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nwv8DrS3--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud2.jpg%3Fitok%3DjG1wxE0I&q=75)
+
+法国艺术家JR把Cloud 11变成巨型艺术画布！“Thailand Creative Archive”是JR的全球艺术计划“Inside Out Project”迄今在东南亚规模最大的展览。来自泰国11个创意领域的逾2500张黑白人物肖像，遍布Cloud 11建筑内外。平时负责制造精彩画面的人，这回自己成了主角。展览持续至2027年1月31日，免费参观。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--1R0MEvZc--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud3.jpg%3Fitok%3DDSeciWKj&q=75)
+
+喜欢泰国潮玩艺术的朋友，不妨来Trendy Gallery寻宝。人气玩偶CRYBABY的创作者，以及擅长描绘梦幻海洋世界的Mackcha，都是这家画廊合作的艺术家。展品不定期更换，出发前记得查看最新展讯。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--YVb7FXU5--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud4.jpg%3Fitok%3DitKt2JKi&q=75)
+
+继Thonglor及Saladaeng之后，theCOMMONS在Cloud 11开设第3家分店，也是迄今最大的一家，横跨4楼及5楼，占地5420平方米。
+
+除了逾40家特色餐饮店，还设有共享办公空间及宠物友善休闲区。想来场高空野餐？到theCOMMONS Clubhouse租张野餐垫，就能在草坪上悠闲度过一个下午。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--DglSBoU6--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud5.jpg%3Fitok%3Dz-sYG8EF&q=75)
+
+Cloud 11 Park的空中花园是散步放空的好所在，还能俯瞰素坤逸南部一带的城市景观。园区不定期举办音乐节、户外电影放映等活动。我到访的那个周末，现场正筹备身心健康主题活动。下次再来，说不定又有新玩法。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--fjddodVp--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud6.jpg%3Fitok%3Dsfq_UO9f&q=75)
+
+喜欢本地独立电影院Filmhouse的影迷，不妨到曼谷的Doc Club & Friends挖掘小众佳作。这里主打纪录片及艺术电影，观影前记得查询放映时间及字幕语言。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--t-ws749m--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud7.jpg%3Fitok%3D8Zrnkk84&q=75)
+
+额外彩蛋：连7-Eleven都不走寻常路线！这里的特色概念店设有专属茶饮吧、烘焙区和关东煮专柜，便利店控别错过。
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--SQXUMvBZ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud10.jpg%3Fitok%3DV__ecO8U&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--nRSAKzDV--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud11.jpg%3Fitok%3Don6GVkoX&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--VU55XWCO--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud12.jpg%3Fitok%3DfGfah0on&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--WfA28fhb--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud13.jpg%3Fitok%3Dk7Zn-KTn&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--J5xYAURG--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud14.jpg%3Fitok%3DrsDfe-R9&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--T8jDbtO2--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud8.jpg%3Fitok%3DaunJ3pJ3&q=75)
+
+![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--3IgV7ZI6--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud9.jpg%3Fitok%3DSs0Om5LM&q=75)
+
+Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。园区对面就是科技及创业园区True Digital Park，再往Bang Na方向，还有正在建设中的大型商场Bangkok Mall。未来几年，这一带说不定会成为曼谷下一个旅游夯点。趁还没爆红，赶紧来踩点。
+
+地址 ：888 Sukhumvit Road, Bang Chak, Phra Khanong, Bangkok 交通 ：搭乘BTS至Punnawithi站，经空中步道前往。 网站 ： https://cloud11bangkok.com
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5ANBCzeD--%2Fc_fill%2Cg_auto%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-yotel.jpg%3Fitok%3D3ohQI35M&q=75)
+
+白天探索创意园区，晚上入住科技感十足的酒店，连客房服务都有惊喜。
+
+与Cloud 11相连的YOTEL Bangkok Sukhumvit于今年10月开幕，是这个英国酒店品牌进军泰国的首家酒店，共设250间客房。入住手续可以自助搞定，SmartBed智能床按个键就能变成沙发，想多拿瓶水或毛巾，还有机器人员工送上门。
+
+酒店设有结合餐饮及共享办公的Komyuniti休闲空间，适合边度假边办公的数字游民。想探索曼谷其他潮流地带？酒店经空中步道连接BTS，前往Thong Lo、Ekkamai及Asok都很方便。
+
+机器人员工到底靠不靠谱？智能床又有多好睡？记得留意vibes接下来的酒店开箱实测！
 
 ---
 
@@ -2704,7 +2560,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--BusKIT6t--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有](https://www.8world.com/travel/bts-pop-up-arirang-3360856)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://www.8world.com/travel/new-arts-space-bkk-3361286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -3210,9 +3066,9 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游
 
-张凌赫、白鹿同场形同陌路！擦肩而过零互动，昔日绯闻再掀热议
+陈依依暌违21年再发专辑 伍家辉曝夫妻相处“生存法则”
 
-红足半世纪，明星御用发型师David Gan宣布关闭发廊
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--p-YaQ1zD--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 
@@ -3249,8 +3105,6 @@ artificial intelligence
 新片上映：Violent Night 2
 
 Swissbake圣诞大餐预订开始！烤牛肉肋眼、烤羊架、抹茶芋头树桐蛋糕，3款套餐$248起
-
-最对胃的甘香火鸡这里找！Fullerton Hotels圣诞美味登场，热带风味树桐蛋糕添惊喜
 
 ---
 

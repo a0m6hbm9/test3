@@ -1,3 +1,43 @@
+## 安华：监督私人医院过度收费·明年调高7000名官员执法津贴
+
+*BERNAMA*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5&q=75)
+
+（布城7日马新社讯）首相拿督斯里安华指示卫生部继续监督及设法遏制私人医院过度收费，以免加重病人的负担。
+
+他指出，尽管我国奉行自由开放的经济制度，允许私人医院运营，但政府不能允许私人医院牟取暴利，导致医药费飙升。
+
+他说：“必须解决牟取过度利润导致费用过高的问题。我已经要求卫生部长拿督斯里祖基菲里博士继续监督，并寻找公平的途径和方式来减轻病患的负担。
+
+“我们在卫生部（医疗机构）不仅照顾政府医院的病患，同时也照顾国内所有病患。”
+
+兼任财长的安华今天在配合卫生部常月集会所主办的“与卫生部职员会面”活动上致词时，这么说。
+
+出席者包括政府首席秘书丹斯里山苏阿兹里、公共服务总监拿督阿都哈林及祖基菲里。
+
+安华提到，研究发现大部分暴增的利润，并没流入医生或医疗从业人员手中，而是落入经营相关医疗机构的公司。
+
+他也说，政府与私人医疗机构之间的专业知识和技能可相辅相成，包括两者之间的合作。
+
+另一方面，安华宣布，从2027年起，符合资格的卫生部官员执法激励津贴（BIP）将从每月200令吉调高至300令吉，惠及7000名官员。
+
+他说，调高100令吉是政府感谢卫生部执法人员贡献的举措之一。
+
+根据记录，执法激励津贴于2001年9月推出，自实施以来从未检讨。
+
+安华也提及2027年财政预算案中宣布的卫生部人员福利措施，包括基础岗位津贴（BIPB）及飞行医生服务（FDS）津贴。
+
+基础岗位津贴从每月100令吉调高至200令吉，惠及超过4万7386名护士与辅助医疗人员；飞行医生服务津贴则从每趟飞行30令吉调高至100令吉。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
+
+> 原文出處：[安华：监督私人医院过度收费·明年调高7000名官员执法津贴](https://bernama.com/man/news.php?id=2644727)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
 ## SPM泄题案：3男子明在怡保地庭面控
 
 *BERNAMA*
@@ -22,11 +62,9 @@
 
 至于历史（试卷1）和商业（试卷2）的重考日期为1月13日；生物（试卷1和试卷2）则是1月18日。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[SPM泄题案：3男子明在怡保地庭面控](https://bernama.com/man/news.php?id=2644541)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -60,11 +98,9 @@
 
 据媒体报道，美国商务部近日推出新规，规定大马、新加坡、印尼、泰国和巴西5个国家若要取得最先进晶片，必须申请美国出口许可证，以防止该技术流入未经授权的第三方手中。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[安华指示佐哈里阿米尔·研究美晶片出口新限制](https://bernama.com/man/news.php?id=2644484)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -96,99 +132,63 @@
 
 他指出，此举旨在彰显柔新经济特区的发展不仅由大马政府推动，也获得新加坡方面的全力支持与配合。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[柔新经济特区蓝图最终草案·阿克玛：马新已达成共识](https://bernama.com/man/news.php?id=2644423)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
-## 大马卡塔尔加强防务合作 · 聚焦国防工业及军事训练
+## 首席秘书汇报各部门肃贪及治理措施·安华促卫生部加强医院设施清洁维护
 
 *BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9589c4edb2be93edae90e64f44d2ec2c6b14ce53032c9&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c&q=75)
 
-（多哈6日马新社讯）大马和卡塔尔致力加强在国防领域的合作，包括通过发展国防工业、展开军事合作，以及在吉隆坡设立卡塔尔国防武官。
+（布城7日马新社讯）首相拿督斯里安华要求政府首席秘书丹斯里山苏阿兹里，在下周的内阁会议上提呈报告，汇报各政府部门及机构为加强治理、肃贪及防止滥权所采取的措施。
 
-副首相拿督斯里阿末扎希博士说，他与卡塔尔副首相兼国防事务部长谢赫沙乌德在第24届多哈论坛场边活动期间，进行双边会谈时谈论上述事项。
+他说，他也要求所有部门秘书长、总监及机构负责人立即采取行动，加强监督，并确保行政体系不存在任何漏洞，以免出现资金纰漏及滥权的情况。
 
-他在会谈结束后对媒体说，国家国防工业政策（DIPN）执行方面是所讨论的主要事项之一，不仅涉及培训，同时具潜力扩展至产品生产。
+“任何涉及滥权的新闻，都必须给予关注并采取行动，让我们自行采取应对措施。不要等到反贪污委员会或警方刑事调查部展开调查。这是各自必须承担的责任。
 
-他指出，两人讨论此事，以鉴定执行步骤和后续行动。
+“可能在下周三的内阁会议上，我会要求政府首席秘书汇报所有部门及机构所采取的措施。”
 
-“我非常了解此事，因为当我在 2009 年担任国防部长时，我们已讨论这点，之后我们将采取后续行动。”
+他今日在配合卫生部常月集会所主办的“与卫生部职员会面”活动上致词时，这么说。
 
-也是中央灾害管理委员会主席的阿末扎希，目前在卡塔尔进行为期4天工作访问。
+安华提到，一些人对于过去4年来不断听到有关治理及打击贪污的提醒感到厌倦，但他强调，这个问题不可掉以轻心，因为贪污是一个系统性问题。
 
-阿末扎希说，大马邀请卡塔尔派出代表团，参与定于明年4月举行的2027年浮罗交怡国际海事与航空展（LIMA），并在这两年一度的盛会展示该国的国防资产。
+他举例，利用空军资产进行毒品走私案件，以及影响全国学生的大马教育文凭（SPM）考试试卷泄题事件，相关弊端必须受到严正处理，否则国家将难以安宁。
 
-他指出，两国也讨论把已签署的防务谅解备忘录转化为更具体执行的举措，包括举行联合军事训练，以及互派军官培训军事人员。
+他表明，即使面对政治批评或危及自身职位，他也不会在履行肃贪及滥权的职责上妥协。
 
-“此外，大马也要求卡塔尔考虑重新在吉隆坡设立国防武官，以加强两国之间的关系和国防合作协调。
+“我已经受够了。看看国会，看看那些从政者，有多少人愿意在这课题上采取强硬立场？有人说，首相这样做，任期不会长久。即使任期不长也无所谓，我不在乎。即使我只剩下一天任期，我也会履行自己的责任。”
 
-“虽然他们在邻国设有国防武官，同时负责大马事务，但若直接在大马设立该职，将会更好。”
+另一方面，安华要求卫生部更加重视医院基本设施的清洁与维护工作，包括厕所及大厅，以确保患者及访客享有舒适的环境。
 
-另一方面，阿末扎希说，大马获献议参与卡塔尔明年主办的灾害管理活动，大马将派出国家灾害管理机构（NADMA）旗下的特别天灾援助和拯救队（SMART）出席。
+他说，即使维修工程只涉及约2万至4万令吉的小额拨款，也必须立即处理，无需等待耗时冗长的官僚程序。
 
-他提到，通过参与该活动，大马可分享在灾害管理和救援行动方面的经验和专业知识，反映我国对国际合作的承诺。
+“我有时会去探访亲友，我曾到雪兰莪一间医院，看到那里的厕所、大厅等设施，情况非常不理想。
 
-阿末扎希感谢卡塔尔对SMART予以信任，SMART也获得联合国旗下的国际搜索与救援咨询团（INSARAG）认可。
+“我希望各方认真看待这项提醒，并在年终假期前采取行动。我也要求卫生部长拿督斯里祖基菲里阿末监督此事，以妥善解决这些长期存在的问题。”
 
-“这项认可使SMART列为东盟区域最著名的两支搜救队之一，也反映国际社会对大马救援队伍能力和专业的认可。”
+他认为，优先处理紧迫事项的做法，与伊斯兰优先次序法学（fiqh awlawiyyat）的理念契合，即强调在采取行动时分清轻重缓急，同时也体现公务员的责任、品格及价值观。
+
+他也强调，卫生部全体职员须了解政府为改善医疗领域所推行的各项措施、拨款及倡议，而非只专注于各自的工作范围。
+
+他说，卫生部管理层应通过每周或每月会议，定期向职员传达相关政策、拨款及倡议的资讯，让他们掌握卫生部的工作与资源分配，并从宏观层面了解相关课题，包括石油课题。
+
+此外，安华指示卫生部加快解决合约医生课题，并确保有关事项在今年底前完成。
+
+他说，尽管公共服务局已作出决定，卫生部内部仍有一些落实程序需要时间处理，但这项课题已拖延多时，必须加快进度。
+
+卫生部长拿督斯里祖基菲里阿末在另一场记者会上说，受落实机制及人力供应限制，合约医生课题预计须分4批处理，预计至2027年10月前才能全面解决。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
-
-> 原文出處：[大马卡塔尔加强防务合作 · 聚焦国防工业及军事训练](https://bernama.com/man/news.php?id=2644399)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 安华：监督私人医院过度收费·明年调高7000名官员执法津贴
-
-*BERNAMA*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5&q=75)
-
-（布城7日马新社讯）首相拿督斯里安华指示卫生部继续监督及设法遏制私人医院过度收费，以免加重病人的负担。
-
-他指出，尽管我国奉行自由开放的经济制度，允许私人医院运营，但政府不能允许私人医院牟取暴利，导致医药费飙升。
-
-他说：“必须解决牟取过度利润导致费用过高的问题。我已经要求卫生部长拿督斯里祖基菲里博士继续监督，并寻找公平的途径和方式来减轻病患的负担。
-
-“我们在卫生部（医疗机构）不仅照顾政府医院的病患，同时也照顾国内所有病患。”
-
-兼任财长的安华今天在配合卫生部常月集会所主办的“与卫生部职员会面”活动上致词时，这么说。
-
-出席者包括政府首席秘书丹斯里山苏阿兹里、公共服务总监拿督阿都哈林及祖基菲里。
-
-安华提到，研究发现大部分暴增的利润，并没流入医生或医疗从业人员手中，而是落入经营相关医疗机构的公司。
-
-他也说，政府与私人医疗机构之间的专业知识和技能可相辅相成，包括两者之间的合作。
-
-另一方面，安华宣布，从2027年起，符合资格的卫生部官员执法激励津贴（BIP）将从每月200令吉调高至300令吉，惠及7000名官员。
-
-他说，调高100令吉是政府感谢卫生部执法人员贡献的举措之一。
-
-根据记录，执法激励津贴于2001年9月推出，自实施以来从未检讨。
-
-安华也提及2027年财政预算案中宣布的卫生部人员福利措施，包括基础岗位津贴（BIPB）及飞行医生服务（FDS）津贴。
-
-基础岗位津贴从每月100令吉调高至200令吉，惠及超过4万7386名护士与辅助医疗人员；飞行医生服务津贴则从每趟飞行30令吉调高至100令吉。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b27afdf3321a5cde05ac4c5aecdd1b66b16262ca4c1e-medium&q=75)
-
-> 原文出處：[安华：监督私人医院过度收费·明年调高7000名官员执法津贴](https://bernama.com/man/news.php?id=2644727)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[首席秘书汇报各部门肃贪及治理措施·安华促卫生部加强医院设施清洁维护](https://bernama.com/man/news.php?id=2644771)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -232,11 +232,9 @@
 
 ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组织建设、服务交付，以及公私与社会协同合作。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b27afdf3321a5cde05ac4c5aecdd1b66b16262ca4c1e-medium&q=75)
 
 > 原文出處：[公服高层须设ARPA绩效指标·公服局：加强领导层问责制](https://bernama.com/man/news.php?id=2644725)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -282,11 +280,9 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 
 谈及受到柴油和肥料成本上涨影响的乡区居民，阿末扎希指出，大马主要棕油生产商FGV今年已扩大生物柴油的试验应用范围，涵盖园丘的拖拉机和发电机，有望提供另一种燃料选择，并为油棕种植者开拓新市场。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[扎希：东盟海合会可深化能源合作](https://bernama.com/man/news.php?id=2644543)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -324,11 +320,9 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 
 2026年首3个月，马泰双边贸易额达313亿3000万令吉（79亿美元），高于2025年同期的273亿5000万令吉（61亿5000万美元）。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[安华官访泰国料进一步深化双边合作](https://bernama.com/man/news.php?id=2644511)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -366,11 +360,9 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 
 他也说，目前我国的情况比数个邻国更好，因为政府致力落实良好管理。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[安华：严厉对付SPM泄题涉案者](https://bernama.com/man/news.php?id=2644504)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -406,11 +398,9 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 
 吉隆坡湖滨植物公园于1889年建立，是吉隆坡首座公园；国家迎宾馆则于1913年竣工，旧称为King's House和Istana Tetamu，经国库控股修复后，自去年底起作为文化遗产展览馆向公众开放。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[衔接湖滨公园国家迎宾馆·安华沿着新天桥步行视察](https://bernama.com/man/news.php?id=2644432)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -440,15 +430,15 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 
 RelatedNews Recommended
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
+首席秘书汇报各部门肃贪及治理措施·安华促卫生部加强医院设施清洁维护
+
+BITGET 成立专项研究团队，推进比特币后量子安全
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
 
 安华：监督私人医院过度收费·明年调高7000名官员执法津贴
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-公服高层须设ARPA绩效指标·公服局：加强领导层问责制
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b27afdf3321a5cde05ac4c5aecdd1b66b16262ca4c1e-medium&q=75)
 
 > 原文出處：[阿都哈迪今受委人资部秘书长·续推动劳动力与人才发展议程](https://bernama.com/man/news.php?id=2644688)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -484,11 +474,9 @@ RelatedNews Recommended
 
 欲掌握第13届砂州选举的最新消息，可浏览马新社专页 https://election.bernama.com/prn/sarawak/2026/ 。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[砂预计两年内15%人口超过60岁·沈桂贤：加强准备工作应对挑战](https://bernama.com/man/news.php?id=2644442)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -516,11 +504,9 @@ RelatedNews Recommended
 
 来自该项目的水供将通过位于保佛的滤水站，以及全长约220公里的水管，输送至实必丹石油与天然气工业园区（SOGIP）、亚庇、必打丹、兵南邦、金马利、京那律、保佛及瓜拉班尤。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[乌鲁巴达斯水力发电建设进度达35%](https://bernama.com/man/news.php?id=2644427)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -548,17 +534,15 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
+首席秘书汇报各部门肃贪及治理措施·安华促卫生部加强医院设施清洁维护
+
+BITGET 成立专项研究团队，推进比特币后量子安全
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
 
 安华：监督私人医院过度收费·明年调高7000名官员执法津贴
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-公服高层须设ARPA绩效指标·公服局：加强领导层问责制
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
-
-阿都哈迪今受委人资部秘书长·续推动劳动力与人才发展议程
 
 > 原文出處：[法迪拉工作访问阿联酋3天 · 出席水资源大会考察智慧城](https://bernama.com/man/news.php?id=2644417)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -604,11 +588,9 @@ RelatedNews Recommended
 
 他说，马来西亚感谢卡塔尔邀请SMART队员参与2027年举行的国际搜救演习，并形容这是宝贵机会，有助于加强各方应对未来灾难的集体准备及响应能力。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[大马促中等强国应塑造全球秩序·扎希：跨分歧建立信任促进合作](https://bernama.com/man/news.php?id=2644216)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -644,11 +626,9 @@ RelatedNews Recommended
 
 “我必定会亲自向安华首相征询意见，听取他的看法和建议，以便我们携手深化区域一体化，并加强东盟与世界各方的伙伴关系。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[马新能源合作取得大进展·推动东盟电网区域一体化](https://bernama.com/man/news.php?id=2644132)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -680,11 +660,9 @@ RelatedNews Recommended
 
 他说，国人能够理解其他社群的语言、文化、习俗及信仰，使我国在与中国及西亚国家开展商业往来时具备优势。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
 
 > 原文出處：[批近9亿融资予槟城7000企业家·沈志强：拨款2.3亿助华裔商贩](https://bernama.com/man/news.php?id=2644191)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -724,10 +702,14 @@ RelatedNews Recommended
 
 “我认为，如今这项逻辑更加明显，在当前全球环境下也更加必要，我们将密切合作，共同促成这项计划落实。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F55429d71dc6bf5e1f59f8fab92d4abab6b1629133113c-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F47d41fee78b8fa2a31cdb018c5a94d796b161b0c123c5-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0c773bd4edf8a22f2eae5f544494b15648a95c6e4609-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd44469e2fb64982ca714830949040f306b160ccd87bd0-medium&q=75)
-
 > 原文出處：[安华：马新探讨应对关税及芯片限制](https://bernama.com/man/news.php?id=2644146)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## https://bernama.com/man/news.php?id=2644770
+
+> 原文出處：[https://bernama.com/man/news.php?id=2644770](https://bernama.com/man/news.php?id=2644770)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
