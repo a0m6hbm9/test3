@@ -670,25 +670,33 @@ async def optimize_item_images(client, item):
         item["content_html"] = str(soup)
 
 
+ITEM_CONCURRENCY = max(4, detect_cpu_cores())
+
+
 async def _worker_main(worker_index, chunk):
     async with _build_client(f"_t{worker_index}") as client:
-        for item in chunk:
-            try:
-                await process_item(client, item)
-            except Exception as exc:
+        semaphore = asyncio.Semaphore(int(os.environ.get("RSS_ITEM_CONCURRENCY", "") or ITEM_CONCURRENCY))
+
+        async def _process_one(item):
+            async with semaphore:
+                try:
+                    await process_item(client, item)
+                except Exception as exc:
+                    with stats_lock:
+                        IMAGE_FAILURES.append({
+                            "url": item["link"],
+                            "article": item["title"][:60] or "(未知標題)",
+                            "category": "",
+                            "reason": "文章處理失敗（全文／圖片階段）",
+                            "error": f"{type(exc).__name__}: {exc}",
+                        })
+                    log("⚠️", f"文章處理失敗 {item['link']}（{type(exc).__name__}: {exc}）")
                 with stats_lock:
-                    IMAGE_FAILURES.append({
-                        "url": item["link"],
-                        "article": item["title"][:60] or "(未知標題)",
-                        "category": "",
-                        "reason": "文章處理失敗（全文／圖片階段）",
-                        "error": f"{type(exc).__name__}: {exc}",
-                    })
-                log("⚠️", f"文章處理失敗 {item['link']}（{type(exc).__name__}: {exc}）")
-            with stats_lock:
-                _PENDING["n"] -= 1
-                pending = _PENDING["n"]
-            log("⏳", f"剩 {pending} 篇待抓（{SOURCE}）｜{item['title'][:40] or item['link']}")
+                    _PENDING["n"] -= 1
+                    pending = _PENDING["n"]
+                log("⏳", f"剩 {pending} 篇待抓（{SOURCE}）｜{item['title'][:40] or item['link']}")
+
+        await asyncio.gather(*[_process_one(item) for item in chunk])
 
 
 def _thread_worker(worker_index, chunk):
