@@ -1430,6 +1430,10 @@ LG新能源已启动全天候紧急应对行动，以尽快恢复生产。
 
 帕内尔表示，此类事件今后将被称为“错误锁定目标”（incorrect targeting）。
 
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
+外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+
 ![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
 
 埃尔多安：我们正努力使我国成为全球经济的强大力量之一
@@ -1475,10 +1479,6 @@ LG新能源已启动全天候紧急应对行动，以尽快恢复生产。
 ![土耳其国防部：我们在采取各项措施时，始终以国家利益为重](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11324616a1426db9e5e9f0%2Foriginal%2Fa442b462-6153-4e64-88ce-7bcd0c748cdd-1796289094346.jpg&q=75)
 
 土耳其国防部：我们在采取各项措施时，始终以国家利益为重
-
-![俄罗斯安全委员会副主席梅德韦杰夫对3个国家发出核打击威胁](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F30%2F69f3231751c6661d706fe14b%2Foriginal%2Fb6a81145-e46a-4ae2-a8dd-168728da7f8f-1777541911468.jpg&q=75)
-
-俄罗斯安全委员会副主席梅德韦杰夫对3个国家发出核打击威胁
 
 > 原文出處：[TRT 中文 - 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://www.trtzhongwen.com/article/0c5fcb5bff72)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2754,6 +2754,8 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 
 调查显示，美国两党中都存在对以色列的反感情绪。民主党人中，将以色列视为盟友的比例在一年内从57%降至49%；共和党人中的这一比例则从77%降至72%。
 
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
 ![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
 
 ![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
@@ -2779,8 +2781,6 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 ![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 ![土耳其国防部：我们在采取各项措施时，始终以国家利益为重](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11324616a1426db9e5e9f0%2Foriginal%2Fa442b462-6153-4e64-88ce-7bcd0c748cdd-1796289094346.jpg&q=75)
-
-![俄罗斯安全委员会副主席梅德韦杰夫对3个国家发出核打击威胁](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F30%2F69f3231751c6661d706fe14b%2Foriginal%2Fb6a81145-e46a-4ae2-a8dd-168728da7f8f-1777541911468.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 美国一半的年轻人和32%的民众将以色列视为敌人](https://www.trtzhongwen.com/article/9a09a2f246a1)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 

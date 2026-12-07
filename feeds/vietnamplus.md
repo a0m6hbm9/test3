@@ -1,8 +1,8 @@
-## 越共中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
+## 越共中央书记处常务书记陈锦秀会见新加坡国会议长谢健平
 
 *2026-12-07*
 
-越共中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
+12月7日下午，越共中央政治局委员、中央书记处常务书记陈锦秀会见新加坡国会议长谢健平（Seah Kian Peng）。
 
 ![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
 
@@ -10,23 +10,71 @@
 
 2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
-> 原文出處：[越共中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动](https://zh.vietnamplus.vn/article-post272203.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越共中央书记处常务书记陈锦秀会见新加坡国会议长谢健平](https://zh.vietnamplus.vn/article-post272223.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
-## 越南与捷克竭尽全力将战略伙伴关系框架内涵落到实处
+## 捷克总理安德烈·巴比什参观文庙—国子监，体验越南茶艺
 
 *2026-12-07*
 
-12月7日上午，越南政府总理黎明兴与捷克共和国总理安德烈·巴比什（Andrej Babiš）举行了会谈。
+12月7日下午，在对越南进行正式访问期间，捷克总理安德烈·巴比什及代表团参观了文庙—国子监国家级特别遗迹区（河内市），并体验越南人的品茶艺术。
 
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
 
-凝聚全球越南智慧：健全机制推动科技合作走深走实
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
 
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
-> 原文出處：[越南与捷克竭尽全力将战略伙伴关系框架内涵落到实处](https://zh.vietnamplus.vn/article-post272198.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[捷克总理安德烈·巴比什参观文庙—国子监，体验越南茶艺](https://zh.vietnamplus.vn/article-post272221.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央总书记、国家主席苏林会见新加坡国会议长谢健平
+
+*2026-12-07*
+
+12月7日，越共中央总书记、国家主席苏林在河内会见正在对越南进行正式访问的新加坡国会议长谢健平。
+
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+
+> 原文出處：[越共中央总书记、国家主席苏林会见新加坡国会议长谢健平](https://zh.vietnamplus.vn/article-post272217.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南政府总理黎明兴会见新加坡国会议长谢健平
+
+*2026-12-07*
+
+12月7日下午，越南政府总理黎明兴在河内会见正对越南进行正式访问的新加坡国会议长谢健平。
+
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+
+> 原文出處：[越南政府总理黎明兴会见新加坡国会议长谢健平](https://zh.vietnamplus.vn/article-post272226.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席夫人与新加坡国会主席夫人参访镇国寺
+
+*2026-12-07*
+
+12月7日上午，在新加坡国会议长谢健平对越南进行正式访问期间，越南国会主席陈青敏夫人阮氏清娥与新加坡国会议长夫人Jean Yap Hong Meng一同参访了位于河内西湖畔的古刹——镇国寺。
+
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+
+> 原文出處：[越南国会主席夫人与新加坡国会主席夫人参访镇国寺](https://zh.vietnamplus.vn/article-post272197.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -46,51 +94,67 @@
 
 
 ---
-## 捷克总理安德烈·巴比什参观文庙—国子监，体验越南茶艺
+## 越南国会主席陈青敏会见捷克总理安德烈·巴比什
 
 *2026-12-07*
 
-12月7日下午，在对越南进行正式访问期间，捷克总理安德烈·巴比什及代表团参观了文庙—国子监国家级特别遗迹区（河内市），并体验越南人的品茶艺术。
+12月7日下午，越南国会主席陈青敏在国会大厦会见自12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
 
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
 
-凝聚全球越南智慧：健全机制推动科技合作走深走实
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
 
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
-> 原文出處：[捷克总理安德烈·巴比什参观文庙—国子监，体验越南茶艺](https://zh.vietnamplus.vn/article-post272221.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南国会主席陈青敏会见捷克总理安德烈·巴比什](https://zh.vietnamplus.vn/article-post272225.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
-## 推动越南与捷克经济合作向纵深、务实、高效方向发展
+## 越共中央总书记、国家主席苏林：越捷需要推动经济合作取得强劲转变
 
 *2026-12-07*
 
-值此捷克共和国总理安德烈·巴比什访问越南之际，12月7日下午，越南政府总理黎明兴与巴比什总理在河内共同出席了越南—捷克共和国企业论坛。
+12月7日，越共中央总书记、国家主席苏林在河内会见了正在对越南进行正式访问的捷克总理安德烈·巴比什。
 
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
 
-凝聚全球越南智慧：健全机制推动科技合作走深走实
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
 
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
-> 原文出處：[推动越南与捷克经济合作向纵深、务实、高效方向发展](https://zh.vietnamplus.vn/article-post272210.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越共中央总书记、国家主席苏林：越捷需要推动经济合作取得强劲转变](https://zh.vietnamplus.vn/article-post272224.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
-## 越共中央总书记、国家主席苏林会见新加坡国会议长谢健平
+## 越南与捷克联合声明（全文）
 
 *2026-12-07*
 
-12月7日，越共中央总书记、国家主席苏林在河内会见正在对越南进行正式访问的新加坡国会议长谢健平。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
-![越南驻德国大使馆科技参赞何氏林红 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk-IeixOVuHew34NsI0gXKQ6K_qdfkn8UbU6z4H2vhohj9kJGK8K5ftO4TLxSOjJWPq0Pi00O1DimXNvffhJxMHHNVBj0GaPM5KvMPAyT-pUdmYcJeWRg14nc8TSK1dzfIIpi9MWVxWWnEyLUm2815tI%2Fvnanet_potal-nghi-quyet-23-tao-the-che-cho-hop-tac-khcn-ben-vung-co-chieu-sau-9199695.jpg.avif&q=75)
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
 
-凝聚全球越南智慧：健全机制推动科技合作走深走实
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
 
-对于旅德越南知识分子而言，第23号决议（23-NQ/TW）为其深度参与国家科技发展和创新事业创造了新机遇。将政策导向转化为具体、稳定、长效的合作机制，是推动相关政策落地见效的关键。在越南加快推进科技创新的背景下，加强与旅德越南知识分子的联系，有助于汇聚高素质人才、拓展国际科研网络，推动两国高校、科研机构和企业建立长期合作关系。
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
-> 原文出處：[越共中央总书记、国家主席苏林会见新加坡国会议长谢健平](https://zh.vietnamplus.vn/article-post272217.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南与捷克联合声明（全文）](https://zh.vietnamplus.vn/article-post272229.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央书记处常务书记陈锦秀：提高战略参谋质量，推动数字化转型取得实效
+
+*2026-12-07*
+
+12月7日，越共中央政治局委员、中央书记处常务书记、中央党机关党委书记陈锦秀在河内主持召开中央党机关党委常务委员会会议，按照越共中央政治局第366-QĐ/TW号规定，对集体和个人进行检视、评估和分类定级。
+
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+
+> 原文出處：[越共中央书记处常务书记陈锦秀：提高战略参谋质量，推动数字化转型取得实效](https://zh.vietnamplus.vn/article-post272222.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -135,36 +199,6 @@
 锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
 
 > 原文出處：[推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动](https://zh.vietnamplus.vn/article-post272216.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南查鱼力争2027年出口额达24亿美元
-
-*2026-12-07*
-
-越南查鱼产业提出2027年全国查鱼产量保持在约190万吨，并力争实现出口额达24亿美元的目标。
-
-![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
-
-2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
-
-12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
-
-> 原文出處：[越南查鱼力争2027年出口额达24亿美元](https://zh.vietnamplus.vn/article-post272212.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南政府总理黎明兴与捷克共和国总理安德烈·巴比什举行会谈
-
-*2026-12-07*
-
-12月7日上午，越南政府总理黎明兴与捷克共和国总理安德烈·巴比什（Andrej Babiš）举行了会谈。
-
-![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
-
-锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
-
-> 原文出處：[越南政府总理黎明兴与捷克共和国总理安德烈·巴比什举行会谈](https://zh.vietnamplus.vn/article-post272215.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -229,6 +263,36 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南查鱼力争2027年出口额达24亿美元
+
+*2026-12-07*
+
+越南查鱼产业提出2027年全国查鱼产量保持在约190万吨，并力争实现出口额达24亿美元的目标。
+
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
+
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
+
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
+
+> 原文出處：[越南查鱼力争2027年出口额达24亿美元](https://zh.vietnamplus.vn/article-post272212.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南政府总理黎明兴与捷克共和国总理安德烈·巴比什举行会谈
+
+*2026-12-07*
+
+12月7日上午，越南政府总理黎明兴与捷克共和国总理安德烈·巴比什（Andrej Babiš）举行了会谈。
+
+![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
+
+锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
+
+> 原文出處：[越南政府总理黎明兴与捷克共和国总理安德烈·巴比什举行会谈](https://zh.vietnamplus.vn/article-post272215.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -321,36 +385,6 @@
 越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
 
 > 原文出處：[2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾](https://zh.vietnamplus.vn/article-post272207.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南驻俄罗斯大使邓明魁：推动越俄议会合作走深走实
-
-*2026-12-07*
-
-应俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏和夫人将率领越南高级代表团于12月10日至13日对俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
-
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
-
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
-
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
-
-> 原文出處：[越南驻俄罗斯大使邓明魁：推动越俄议会合作走深走实](https://zh.vietnamplus.vn/article-post272206.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 健美运动员范文脉第八次夺得世界冠军
-
-*2026-12-07*
-
-健美运动员范文脉再次证明了自己的实力，在老挝万象举行的2026年世界健美与健身锦标赛上夺得男子55公斤级金牌。这是这位1976年出生的运动员第八次在世界赛场上登顶，其中2023、2025和2026年连续三年夺冠。
-
-![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
-
-锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
-
-> 原文出處：[健美运动员范文脉第八次夺得世界冠军](https://zh.vietnamplus.vn/article-post272202.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -523,22 +557,6 @@
 12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
 
 > 原文出處：[越南国内航空公司建议推迟隆城机场投运时间](https://zh.vietnamplus.vn/article-post272063.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南国会主席夫人与新加坡国会主席夫人参访镇国寺
-
-*2026-12-07*
-
-12月7日上午，在新加坡国会议长谢健平对越南进行正式访问期间，越南国会主席陈青敏夫人阮氏清娥与新加坡国会议长夫人Jean Yap Hong Meng一同参访了位于河内西湖畔的古刹——镇国寺。
-
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
-
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
-
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
-
-> 原文出處：[越南国会主席夫人与新加坡国会主席夫人参访镇国寺](https://zh.vietnamplus.vn/article-post272197.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

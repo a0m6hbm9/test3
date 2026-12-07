@@ -1,3 +1,23 @@
+## Militant group blames Pakistani army for death of Australian man
+
+*2026-12-07*
+
+The bodies of an Australian man and two South Africans killed in the attack have begun the repatriation process, Pakistan authorities say.
+
+> 原文出處：[Militant group blames Pakistani army for death of Australian man](https://www.abc.net.au/news/2026-12-08/australian-man-body-begins-repatriation-from-pakistan/107472278)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Elon Musk's SpaceX and Tesla abruptly abandon mega-merger talks
+
+*2026-12-07*
+
+The collapse of talks is a blow to Elon Musk's plan to unify his trillion-dollar empire.
+
+> 原文出處：[Elon Musk's SpaceX and Tesla abruptly abandon mega-merger talks](https://www.abc.net.au/news/2026-12-08/spacex-tesla-abandon-merger-elon-musk/107472462)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## The Odyssey leads Golden Globes field with nine nominations
 
 *2026-12-07*
@@ -225,23 +245,3 @@ A 13-year-old boy pleads guilty to a drive-by shooting in the Perth suburb of Go
 Treasury expects the unemployment rate will reach 5.25 per cent next financial year, equivalent to more than 100,000 job losses.
 
 > 原文出處：[More jobs to go and households to rein in spending in 2027, Treasury says](https://www.abc.net.au/news/2026-12-07/treasury-forecasts-high-unemployment-and-weaker-households/107470994)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The ex-war cabinet member set to unseat Benjamin Netanyahu
-
-*2026-12-07｜Phoebe Hosier and Lucia Stein*
-
-Gadi Eisenkot is poised to become Israel's next leader, marking the end to Benjamin Netanyahu's decades-long dominance of Israeli politics. But how different are the two men and what could his rise mean for Gaza and the West Bank?
-
-> 原文出處：[The ex-war cabinet member set to unseat Benjamin Netanyahu](https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-set-to-unseat-benjamin-netanyahu-/107469754)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Target missed on way to 10,000 social and affordable homes commitment
-
-*2026-12-07｜Lucy MacDonald*
-
-Fewer than half of the social and affordable homes the Tasmanian government said it would build by mid-next year have been completed, a new report shows.
-
-> 原文出處：[Target missed on way to 10,000 social and affordable homes commitment](https://www.abc.net.au/news/2026-12-07/tasmania-progress-on-social-affordable-housing-target-slows/107469584)｜授權：版權屬澳洲廣播公司（ABC）及公眾

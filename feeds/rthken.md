@@ -1,3 +1,21 @@
+## 'The Odyssey' leads Golden Globe nominations with nine
+
+Christopher Nolan's "The Odyssey" is leading the Golden Globes nominations pack with nine, as dramedy &qu...
+
+'The Odyssey' leads Golden Globe nominations with nine
+
+2026-12-07 HKT 22:49
+
+![Christopher Nolan's adaptation of Homer's Greek epic has notched a spate of nominations. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880646_1_L_20261207224915.jpg&q=75)
+
+Christopher Nolan's adaptation of Homer's Greek epic has notched a spate of nominations. File photo: AFP
+
+Christopher Nolan's "The Odyssey" is leading the Golden Globes nominations pack with nine, as dramedy "The Invite" and the ambitious Spanish production "La Bola Negra" will head into the gala with seven nods, organisers announced on Monday. The nominations, which are determined by a body of more than 300 international entertainment journalists, fall a month before the January 10 ceremony in Los Angeles, the first major show of the glitzy awards season. The Globes honour both film and television and are seen as a potential bellwether for the Oscars, whose nominations are set to be announced January 21. Nolan's adaptation of Homer's Greek epic notched a spate of nominations including for its cast, with Matt Damon, Anne Hathaway, Samantha Morton, and John Leguizamo all securing chances at a prize. Nolan meanwhile is up for best director. The ambitious Spanish production "La Bola Negra" ("The Black Ball") has been heavily promoted, generated significant buzz and posted a strong showing, earning seven nominations. The film from Javier Calvo and Javier Ambrossi – the duo known as "Los Javis," who will compete for best director – spans the period from the lead-up to the Spanish Civil War to the present day, exploring the connections between three gay men across time. "La Bola Negra" will be in play for best drama as well as best screenplay, while artist Guitarricadelafuente earned an acting nod, as well as a nomination for the film's song "La Nieve." It is also in the running for the best non-English language film. And "The Invite" – which centres on two married couples at a dinner party that spirals out of control – will also enter next month's gala with seven nominations, including for best comedy, best screenplay and best director, which Olivia Wilde will compete for. Wilde also earned an acting nomination for her performance in the film, as did co-stars Penelope Cruz, Seth Rogen and Edward Norton. (AFP)
+
+> 原文出處：['The Odyssey' leads Golden Globe nominations with nine](https://news.rthk.hk/rthk/en/component/k2/1880646-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Broadway Circuit cyberattack affects 30,000 members
 
 Broadway Circuit cyberattack affects 30,000 members
@@ -1723,21 +1741,3 @@ Chief Executive John Lee called for coordinated international action against cro
 Edited by Tony Sabine
 
 > 原文出處：[Interpol assembly closes in Hong Kong with action call](https://news.rthk.hk/rthk/en/component/k2/1880204-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Probe ordered after concertgoers' shoes turn green
-
-Probe ordered after concertgoers' shoes turn green
-
-2026-12-03 HKT 17:43
-
-![The West Kowloon Cultural District Authority has urged AXA Wonderland's operator to follow up on complaints about the artificial turf. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880187_1_L_20261203145658.jpg&q=75)
-
-The West Kowloon Cultural District Authority has urged AXA Wonderland's operator to follow up on complaints about the artificial turf. Photo: RTHK
-
-The West Kowloon Cultural District Authority has ordered an investigation after fans complained that artificial turf at a concert venue stained their footwear green. The complaints followed Canadian rock band Simple Plan’s concert on Tuesday at AXA Wonderland, which lies within the cultural district. Many fans shared photographs online showing their shoes, clothing and bags stained green after the event, while one attendee said green dust came out when she blew her nose. According to the authority, the concert was an event organised by a private company that had rented the commercial venue. The site is leased to a venue operator under a short-term arrangement, with the operator responsible for its day-to-day running. In response to enquiries, the authority said it had received complaints about the artificial turf and had urged the venue operator to follow up seriously while it monitored the situation closely. It added that it has always placed a high priority on visitor safety and, through its venue rental terms and conditions, requires all event organisers to ensure events are run safely. The authority said it has asked the operator to carry out a full investigation, thoroughly inspect the venue, adopt improvement measures, submit a report and respond properly to participants’ concerns. In a social media post, AXA Wonderland said it would immediately arrange for professional staff to examine and address the turf problems, including replacing the affected section and strengthening site maintenance.
-
-Edited by Edmond Fong
-
-> 原文出處：[Probe ordered after concertgoers' shoes turn green](https://news.rthk.hk/rthk/en/component/k2/1880187-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

@@ -1,8 +1,38 @@
+## Will Balochistan militancy harm Pakistan's foreign investment push?
+
+*2026-12-07*
+
+Pakistani authorities want to attract more investors to mining and infrastructure projects, but a recent militant attack has provided a grim reminder of security risks.
+
+> 原文出處：[Will Balochistan militancy harm Pakistan's foreign investment push?](https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Roya Karimi: From child bride to top bodybuilder
+
+*2026-12-07*
+
+In Afghanistan, Roya Karimi escaped a forced marriage. In Norway, she's built a new life for herself, encouraging Afghan women to strive for freedom and pursue their dreams.
+
+> 原文出處：[Roya Karimi: From child bride to top bodybuilder](https://www.dw.com/en/roya-karimi-from-child-bride-to-top-bodybuilder/a-80159770?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Why music is good for the brain
+
+*2026-12-07*
+
+The "Notes and Neurons" concert series explores how music can support brain health, emotional connection and even prevent disease. Researchers hope to gain new insights with the help of audiences.
+
+> 原文出處：[Why music is good for the brain](https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Far-right AfD takes aim at Germany's Holocaust remembrance culture
 
 *2026-12-07*
 
-Germany wanted to learn from the crimes of Nazism. But as the Alternative for Germany (AfD) gains political clout, historians, survivors and minority groups are worried about how the past is being questioned.
+Germany has long sought to remember Nazi-era crimes to avert future atrocities. But as the far-right Alternative for Germany (AfD) gains clout, historians, survivors and minority groups say the past is being questioned.
 
 > 原文出處：[Far-right AfD takes aim at Germany's Holocaust remembrance culture](https://www.dw.com/en/far-right-afd-takes-aim-at-germany-s-holocaust-remembrance-culture/a-80159376?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -58,13 +88,13 @@ Three Myanmar navy ships will carry people from a Malaysian naval base. Despite 
 
 
 ---
-## Ukraine: Zelenskyy to meet with UK's Andy Burnham in London
+## Ukraine: Zelenskyy meets with UK's Andy Burnham in London
 
 *2026-12-07*
 
-Ukrainian President Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with UK Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.
+Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians. DW has more.
 
-> 原文出處：[Ukraine: Zelenskyy to meet with UK's Andy Burnham in London](https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Ukraine: Zelenskyy meets with UK's Andy Burnham in London](https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -165,36 +195,6 @@ Gadi Eisenkot looks set to take on Israel's top job. A former military chief who
 Israel's opposition leader Gadi Eisenkot says he can form a government after weeks of talks. The former military chief still needs to win a vote in parliament before he can replace Benjamin Netanyahu.
 
 > 原文出處：[Israel: Gadi Eisenkot tells president he can form government](https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Iran allows women to get motorcycle licenses, with hijab mandatory
-
-*2026-12-06*
-
-Iran has opened the way for women to obtain motorcycle licenses for the first time, ending years of legal uncertainty. But applicants must still follow strict safety rules and wear the mandatory hijab.
-
-> 原文出處：[Iran allows women to get motorcycle licenses, with hijab mandatory](https://www.dw.com/en/iran-allows-women-to-get-motorcycle-licenses-with-hijab-mandatory/a-80153641?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Gambia: President Adama Barrow wins re-election
-
-*2026-12-06*
-
-Gambia's electoral commission says incumbent Adama Barrow, who came to power a decade ago, has secured a third term.
-
-> 原文出處：[Gambia: President Adama Barrow wins re-election](https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation
-
-*2026-12-06*
-
-Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia.
-
-> 原文出處：[Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation](https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

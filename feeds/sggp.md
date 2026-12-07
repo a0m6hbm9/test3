@@ -32,9 +32,9 @@
 
 据越通社报道，12月7日，中央公安党委、公安部在河内隆重召开第82次全国公安会议，总结评估2026年各项公安工作情况与成效，讨论并部署2027年的重点方向、任务、目标及解决方案。党中央总书记、国家主席苏林出席会议并发表指导性讲话。
 
-![越共中央总书记、国家主席苏林 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-dien-dam-voi-thu-tuong-australia-8723543-4881-1460.jpg&q=75)
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
 
-党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
 > 原文出處：[党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动](https://cn.sggp.org.vn/党中央总书记国家主席苏林推动三最竞赛运动深入基层成为每位干部战士的自觉自愿行动-post147357.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -110,6 +110,20 @@
 
 
 ---
+## 2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+*2026-12-07*
+
+在全球经济面临保护主义抬头和战略竞争加剧的背景下，马来西亚国际地缘政治分析师、国防研究专家恩佐·西姆认为，越南正汇聚三大突出战略优势，有望有效发挥桥梁作用，推动成员经济体之间的合作并凝聚共识。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://cn.sggp.org.vn/2027-apec越南年三大优势和四大优先领域助力越南留下深刻印记-post147348.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 捷克总理安德烈·巴比什参观文庙—国子监 体验越南茶艺
 
 *2026-12-07*
@@ -121,6 +135,20 @@
 党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[捷克总理安德烈·巴比什参观文庙—国子监 体验越南茶艺](https://cn.sggp.org.vn/捷克总理安德烈巴比什参观文庙国子监-体验越南茶艺-post147378.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 推动越塔关系迈上新高度
+
+*2026-12-07*
+
+据越通社报道，应党中央总书记、国家主席苏林的邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙（Emomali Rahmon）将于12月8日至10日对越南进行正式访问。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[推动越塔关系迈上新高度](https://cn.sggp.org.vn/推动越塔关系迈上新高度-post147352.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -149,34 +177,6 @@
 党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动](https://cn.sggp.org.vn/党中央总书记国家主席苏林将赴美国出席二十国集团峰会并开展双边活动-post147364.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## APEC 2027：越南提出三大重点优先事项
-
-*2026-12-07*
-
-越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[APEC 2027：越南提出三大重点优先事项](https://cn.sggp.org.vn/apec-2027越南提出三大重点优先事项-post147361.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 推动越南与捷克经济合作向纵深、务实、高效方向发展
-
-*2026-12-07*
-
-据越通社报道，值捷克共和国总理安德烈·巴比什（Andrej Babiš）访问越南之际，12月7日下午，政府总理黎明兴与巴比什总理在河内共同出席了越南—捷克共和国企业论坛。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[推动越南与捷克经济合作向纵深、务实、高效方向发展](https://cn.sggp.org.vn/推动越南与捷克经济合作向纵深务实高效方向发展-post147368.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -432,6 +432,34 @@
 
 
 ---
+## APEC 2027：越南提出三大重点优先事项
+
+*2026-12-07*
+
+越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[APEC 2027：越南提出三大重点优先事项](https://cn.sggp.org.vn/apec-2027越南提出三大重点优先事项-post147361.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 推动越南与捷克经济合作向纵深、务实、高效方向发展
+
+*2026-12-07*
+
+据越通社报道，值捷克共和国总理安德烈·巴比什（Andrej Babiš）访问越南之际，12月7日下午，政府总理黎明兴与巴比什总理在河内共同出席了越南—捷克共和国企业论坛。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[推动越南与捷克经济合作向纵深、务实、高效方向发展](https://cn.sggp.org.vn/推动越南与捷克经济合作向纵深务实高效方向发展-post147368.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 北部87个气象站中有39个录得破纪录高温
 
 *2026-12-07*
@@ -471,34 +499,6 @@
 党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[越南国会主席陈青敏与新加坡国会议长谢健平举行会谈](https://cn.sggp.org.vn/越南国会主席陈青敏与新加坡国会议长谢健平举行会谈-post147359.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 英勇救人之举及感人故事引发国际媒体广泛关注
-
-*2026-12-07*
-
-一名越南男子不顾危险冲入铁轨，将一名昏迷骑手拉离危险区域，在火车驶来前一秒成功救人。这一画面近日被多家国际通讯社和新闻媒体机构广泛报道，其义举被赞誉为英勇无畏、充满人道主义精神。在国际媒体上引发强烈反响的视频主人公，是岘港市三英乡美山村62岁的申仁先生。
-
-![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
-
-300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
-
-> 原文出處：[英勇救人之举及感人故事引发国际媒体广泛关注](https://cn.sggp.org.vn/英勇救人之举及感人故事引发国际媒体广泛关注-post147358.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 胡志明市全面刺激2027年春节购物需求
-
-*2026-12-07*
-
-胡志明市工商厅领导12月7日表示，2026年越南OCOP盛会（12月3日至6日在阮惠步行街举行）为年终及2027年春节购物旺季营造了势头。
-
-![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
-
-2026年前11月越南工业生产增长13% 动力来自加工制造业
-
-> 原文出處：[胡志明市全面刺激2027年春节购物需求](https://cn.sggp.org.vn/胡志明市全面刺激2027年春节购物需求-post147356.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

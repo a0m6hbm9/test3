@@ -126,122 +126,6 @@
 
 
 ---
-## 黄顺舸盼刘可杰接棒 专心服务峇旺阿山 - TVS
-
-*2026-12-06*
-
-（诗巫6日讯）原任峇旺阿山区议员拿督斯里黄顺舸呼吁选民支持砂盟候选人刘可杰，让年轻一代接过服务接力棒，为峇旺阿山注入新思维与活力，推动地方发展。
-
-他说，刘可杰过去3年积极参与地方社区活动，深入基层了解民情，对当地居民需求已有一定认识，是一名重视基层、贴近人民的年轻候选人。
-
-他指出，峇旺阿山幅员广阔，拥有超过百间伊班长屋，以及华裔、马来裔和马兰诺裔乡村社区，需要一名愿意投入时间与精力，经常走访各地、聆听民声的人民代议士。
-
-“峇旺阿山需要一名能全心投入、随时随地为居民服务的代表。”
-
-黄顺舸今日出席峇旺阿山区乡区发展与安全委员会（JKKK）联谊晚会上致词时表示，自己在峇旺阿山服务近40年，对当地各族群及社区发展有深厚感情，也希望将多年来累积经验与服务精神传承给年轻一代。
-
-他说，刘可杰作为砂盟候选人，也有机会通过与砂政府合作，争取更多发展资源，推动道路、桥梁、水供、电力及通讯等基本设施建设。
-
-“我支持刘可杰，不单纯因为他是砂盟候选人，而是希望峇旺阿山能迎来一名有干劲、有毅力、愿意付出，并能与砂政府合作的年轻领袖。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-11.07.59-PM-1.jpeg&q=75)
-
-另一方面，黄顺舸也针对另一名候选人、诗巫南兰区国会议员刘强燕若当选峇旺阿山区议员后，能否兼顾不同选区服务工作提出疑问。
-
-他说，刘强燕目前除了担任国会议员，也肩负国会下议院副议长职务，因此选民有必要考虑她是否有足够时间兼顾南兰及峇旺阿山两个选区的服务需求。
-
-他认为，峇旺阿山需要一名能长期扎根当地、持续关注居民需求的代表。
-
-“国会议员与国会下议院副议长都有各自重要职责，但峇旺阿山同样需要长期投入。选民应该思考，谁能真正把足够时间和精力放在当地，为人民解决问题。”
-
-黄顺舸强调，选举不应只看候选人的政治资历，更重要的是谁愿意把人民利益放在首位。
-
-他希望选民给予刘可杰机会，让年轻一代接过服务接力棒，通过实际行动赢得人民信任，延续服务精神，为峇旺阿山争取更多发展机会。
-
-> 原文出處：[黄顺舸盼刘可杰接棒 专心服务峇旺阿山 - TVS](https://www.tvsarawak.my/2026/12/06/%e9%bb%84%e9%a1%ba%e8%88%b8%e7%9b%bc%e5%88%98%e5%8f%af%e6%9d%b0%e6%8e%a5%e6%a3%92-%e4%b8%93%e5%bf%83%e6%9c%8d%e5%8a%a1%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 刘可杰吁凝聚各界力量 加快峇旺阿山发展步伐 - TVS
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-11.07.59-PM.jpeg&q=75)
-
-（诗巫6日讯）砂盟峇旺阿山区候选人刘可杰表示，未来5年是峇旺阿山发展关键时期，他希望传承前辈服务精神，凝聚各界力量，持续推动基础设施建设及经济发展，让峇旺阿山更好地融入诗巫整体发展格局。
-
-刘可杰今日出席峇旺阿山区乡区发展与安全委员会（JKKK）联谊晚会上致词时指出，未来5年，峇旺阿山的发展不能停滞不前，而是必须加快步伐，为地方创造更多发展机遇。
-
-他以汽车作比喻指出，一辆车不能一直踩着煞车，必须拥有良好引擎及明确前进方向，才能持续向前迈进。
-
-“我希望在场各位领袖及整个团队，都能成为推动发展的引擎，大家齐心协力，把这辆车开得更远，让人民看到更多希望，也让峇旺阿山持续发展，为居民带来更多福祉。”
-
-他也呼吁砂人民继续凝聚力量，共同维护砂自主发展方向，并强调团结是推动砂持续进步的重要基础。
-
-刘可杰指出，人民代议士除了推动地方建设，也必须扮演人民与政府部门之间的沟通桥梁，及时反映基层面对的问题，并通过相关渠道积极争取解决方案。
-
-他强调，无论是整个社会还是华社，都需要进一步加强团结。只要大家愿意携手合作，即使面对各种挑战，也能凝聚力量，为社区争取更多发展机会。
-
-“我希望大家不要各走各路，而是团结一致，为峇旺阿山未来共同努力。只要大家给予支持，并与我们携手合作，我们就有更大力量争取发展，让下一代拥有更好生活与更多机会。”
-
-> 原文出處：[刘可杰吁凝聚各界力量 加快峇旺阿山发展步伐 - TVS](https://www.tvsarawak.my/2026/12/06/%e5%88%98%e5%8f%af%e6%9d%b0%e5%90%81%e5%87%9d%e8%81%9a%e5%90%84%e7%95%8c%e5%8a%9b%e9%87%8f-%e5%8a%a0%e5%bf%ab%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1%e5%8f%91%e5%b1%95%e6%ad%a5%e4%bc%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Tapak pembesaran Kampung Buso siap 80 peratus, atasi masalah banjir - TVS
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-8.jpg&q=75)
-
-BAU, 6 Dis: Tapak pembesaran Kampung Buso kini mencapai 80 peratus siap, kata Penghulu Masyarakat Melayu Daerah Bau, Wahab Mainol, 61.
-
-Projek berkenaan katanya bakal memberi nafas baharu kepada penduduk kampung berkenaan yang sering kali dibelenggu masalah banjir setiap tahun.
-
-“Kerajaan Gabungan Parti Sarawak (GPS) telah prihatin untuk membuka satu tempat untuk pembesaran kampung. Jadi, kawasan tersebut agak tinggi. Di samping projek pembesaran kampung, kita juga ada satu jalan raya yang mana daripada kawasan Musi hinggalah ke kawasan jalan utama daripada Bau ke Kuching yang akan dibina,” katanya ketika ditemui TVS, di sini, hari ini.
-
-Projek jalan raya berkenaan jelasnya, sudah bermula pada tahun lalu dengan siap 40 peratus. Ia dijangka siap pada 2028.
-
-“Penduduk-penduduk dari daerah Bau juga akan menggunakan jalan tersebut khususnya pada waktu puncak iaitu Jalan Buso ke Musi ataupun Bau ke Musi. Ia cuma mengambil masa lebih kurang dalam 15 minit sahaja,” ujarnya.
-
-Wahab menyifatkan pembangunan yang dibawa masuk ke kampung berkenaan diibaratkan seperti kulat tumbuh pada waktu hujan.
-
-Pada masa sama beliau memaklumkan bahawa masyarakat Melayu Islam di Bau tidak ketinggalan menikmati pembangunan meskipun kawasan Dewan Undangan Negeri (DUN) Tasik Biru diwakili individu berbeza bangsa dan agama.
-
-Senada dengan beliau, Ketua Kaum Kampung Buso, Sarkawi Bujang,70, turut berharap agar kerjasama antara semua ketua masyarakat terus utuh.
-
-“Semoga apa yang kami cita-citakan akan menjadi impian. Mudah-mudahan calon yang akan datang dapat merealisasikan lagi projek-projek yang kami mahu laksanakan,” jelasnya.
-
-Dalam perkembangan lain, bakal Ketua Kaum Kampung Boyan Buso, Dayang Rosita Abang Abdul, 62 memberitahu bahawa tapak pembesaran kampung yang baharu itu dinamakan sebagai Kampung Boyan Buso kelak dan akan menempatkan 44 buah rumah.
-
-“Ada sekitar 200 orang warga kampung untuk bahagian Boyan Buso. Saya berharap pembangunan akan diteruskan lagi di kawasan kampung dan juga daerah secara keseluruhannya sebab saya melihat pencapaian sekarang sudah cukup cemerlang dan ia perlu diterukan lagi,” katanya. – TVS
-
-> 原文出處：[Tapak pembesaran Kampung Buso siap 80 peratus, atasi masalah banjir - TVS](https://www.tvsarawak.my/2026/12/06/tapak-pembesaran-kampung-buso-siap-80-peratus-atasi-masalah-banjir/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Verstappen kekal jaguh Abu Dhabi - TVS
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261206__D9MY6PH__v1__MidRes__AutoPrixF1UaeRace.jpg&q=75)
-
-ABU DHABI, 6 Dis: Max Verstappen membuktikan kehebatannya di Litar Yas Marina apabila meraih kemenangan Grand Prix (GP) Abu Dhabi selepas memintas pelumba McLaren, Oscar Piastri pada lap terakhir dalam perlumbaan penutup Kejuaraan Dunia Formula Satu (F1) 2026, hari ini.
-
-Kemenangan dramatik itu mengulangi kejayaan Verstappen di litar sama musim lalu, ketika beliau turut muncul juara perlumbaan namun terpaksa menyaksikan Lando Norris merangkul gelaran dunia F1 2025.
-
-Pemandu Red Bull Racing itu menamatkan perlumbaan dengan kelebihan 1.672 saat di hadapan Piastri, manakala juara dunia musim ini, Andrea Kimi Antonelli (Mercedes AMG- Petronas) melengkapkan podium di tempat ketiga, 2.315 saat di belakang pemenang.
-
-Norris (McLaren) menamatkan perlumbaan di tempat keempat, diikuti George Russell (Mercedes) di kedudukan kelima.
-
-Russell turut mengesahkan kedudukan ketiga Kejuaraan Pemandu dengan 282 mata, diikuti Lewis Hamilton (Ferrari) di tempat keempat dengan 275 mata, manakala Norris (McLaren) di tangga kelima dengan 274 mata, hanya satu mata memisahkan kedua-duanya.
-
-Keputusan itu turut menyaksikan juara bertahan Kejuaraan Pengeluar, McLaren terlepas peluang menamatkan musim dalam kelompok tiga terbaik apabila sekadar mengumpul 456 mata, jumlah sama dengan Red Bull Racing yang menduduki tangga ketiga berdasarkan pemutus seri kejuaraan. -TVS
-
-> 原文出處：[Verstappen kekal jaguh Abu Dhabi - TVS](https://www.tvsarawak.my/2026/12/06/verstappen-kekal-jaguh-abu-dhabi/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS
 
 *2026-12-07*
@@ -267,3 +151,125 @@ Beliau berkata, MTL yang bermula pada Oktober lalu dijangka berterusan sehingga 
 “ATM bukan sahaja melaksanakan tanggungjawab tindak balas dan sokongan ketika bencana berlaku, malah turut membantu kerja pemulihan selepas banjir termasuk membersihkan rumah, kawasan kediaman dan infrastruktur yang terjejas,”katanya. -TVS.
 
 > 原文出處：[ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS](https://www.tvsarawak.my/2026/12/07/atm-kerah-5234-anggota-lebih-5900-aset-hadapi-monsun-timur-laut/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Hamas sahkan ketua sayap tentera, tiga komander terkorban dalam serangan Israel - TVS
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F06%2FPIXX-20260606-GAZA-AFP-PALESTINE.jpg&q=75)
+
+BANDARAYA GAZA, 6 Dis : Hamas pada Ahad mengesahkan ketua sayap tenteranya Nafez Sbeih dan tiga komander lain terkorban dalam serangan udara Israel ke atas sebuah pangsapuri kediaman di sini, lapor Anadolu Ajansi.
+
+Pengesahan itu dibuat beberapa jam selepas tentera Israel memaklumkan bahawa Sbeih disasarkan dan dibunuh dalam satu operasi bersama agensi keselamatan dalam negeri Shin Bet.
+
+Sumber perubatan memberitahu Anadolu bahawa serangan itu mengenai sebuah bangunan kediaman di kawasan Al-Sahaba, kejiranan Al-Daraj di Bandaraya Gaza, mengorbankan enam rakyat Palestin, termasuk dua kanak-kanak.
+
+Hamas mengenal pasti tiga komander lain yang terkorban sebagai Malek Shubeir, ketua badan pengawasan ketenteraan Briged Al-Qassam, Mustafa Ammar yang bertanggungjawab mengawasi keselamatan peribadi Sbeih dan pejabatnya, serta Mahmoud al-Hosari, pembantu Sbeih.
+
+Kumpulan itu memaklumkan bahawa Sbeih pernah terselamat daripada beberapa cubaan pembunuhan oleh Israel, termasuk satu cubaan ketika perang di Gaza. Anak lelaki sulungnya, Jalal, turut terkorban beberapa bulan lepas.
+
+Hamas menegaskan pembunuhan itu “tidak akan mematahkan tekad rakyat kami dan penentangan mereka” serta meletakkan tanggungjawab ke atas kerajaan Israel atas akibat pembunuhan yang berterusan itu.
+
+Sbeih merupakan komander kelima yang mengetuai briged itu sejak Israel melancarkan perang ke atas Gaza pada Oktober 2023. Beliau menggantikan Mohammed Odeh yang dibunuh oleh Israel pada Mei lepas.
+
+Sejak Oktober 2023, Israel melancarkan perang genosid di Gaza yang mengorbankan lebih 74,000 rakyat Palestin dan mencederakan lebih 176,000 yang lain, kebanyakannya wanita dan kanak-kanak, selain memusnahkan 90 peratus infrastruktur wilayah itu. Pelanggaran gencatan senjata yang berkuat kuasa sejak Oktober 2025 terus berlaku tanpa henti. -TVS
+
+> 原文出處：[Hamas sahkan ketua sayap tentera, tiga komander terkorban dalam serangan Israel - TVS](https://www.tvsarawak.my/2026/12/07/hamas-sahkan-ketua-sayap-tentera-tiga-komander-terkorban-dalam-serangan-israel/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Polis edar gambar ahli politik dipercayai dalang seludup dadah guna aset TUDM - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-16.37.37-e1796632777247.jpeg&q=75)
+
+SUBANG, 7 Dis : Seorang ahli politik tempatan yang dipercayai menjadi dalang sindiket penyeludupan dadah menggunakan aset ketenteraan Tentera Udara Diraja Malaysia (TUDM) dikenal pasti antara tiga suspek utama yang melarikan diri ke luar negara.
+
+Ketua Polis Negara, Tan Sri Mohd Khalid Ismail berkata, individu berkenaan dikenali sebagai Devid Udin, 47, manakala dua lagi suspek ialah pasangan suami isteri, Nadzrib Faisal dan Nurulaida Jamaludin, 34.
+
+Menurutnya, ketiga-tiga suspek dipercayai meloloskan diri ke luar negara sebaik sahaja pihaknya melancarkan operasi tangkapan terhadap rangkaian anggota sindiket terbabit.
+
+“(Suspek) pertama dikenali sebagai Devid Udin yang dipercayai bertindak sebagai dalang utama sindiket dan telah meloloskan diri ke luar negara.
+
+“Dua lagi individu pula berperanan sebagai koordinator yang menyelaraskan urusan kemasukan dan pengedaran dadah, bukan sahaja di dalam negara, malah ke luar negara,” jelasnya pada sidang media di Pangkalan Udara Subang, di sini, hari ini.
+
+Turut hadir, Panglima Angkatan Tentera, Jeneral Tan Sri Malek Razak Sulaiman; Panglima Tentera Udara, Jeneral Tan Sri Muhamad Norazlan Aris; serta Pengarah Jabatan Siasatan Jenayah Narkotik (JSJN) Bukit Aman, Datuk Seri Hussein Omar Khan.
+
+Sehubungan itu, Mohd Khalid berkata, PDRM dan Angkatan Tentera Malaysia (ATM) akan memperkukuh kerjasama dengan agensi penguat kuasa luar negara bagi mengesan dan menahan ketiga-tiga suspek berkenaan untuk dibawa ke muka pengadilan.
+
+Dalam perkembangan sama, beliau memaklumkan seramai 26 individu telah ditahan setakat hari ini, merangkumi sembilan pegawai dan anggota TUDM, dua anggota penjara, seorang pegawai kastam serta 14 orang awam.
+
+“Daripada jumlah itu, lapan suspek telah dituduh mengikut Seksyen 39B Akta Dadah Berbahaya 1952, manakala enam lagi disiasat di bawah Akta Dadah Berbahaya (Langkah-Langkah Pencegahan Khas) 1985,” katanya.
+
+Keseluruhan rampasan dadah dalam kes berprofil tinggi itu dianggarkan seberat 1,136 kilogram dengan nilai pasaran mencecah RM56.88 juta.-TVS.
+
+> 原文出處：[Polis edar gambar ahli politik dipercayai dalang seludup dadah guna aset TUDM - TVS](https://www.tvsarawak.my/2026/12/07/polis-edar-gambar-ahli-politik-dipercayai-dalang-seludup-dadah-guna-aset-tudm/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 砂同心善堂喜迎一甲子 秉慈悲精神持续济世 - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-4.52.20-PM.jpeg&q=75)
+
+（古晋7日讯）砂同心善堂将于明年迎来创堂60周年，理事会届时将举办盛大庆典，与各界善信共同欢庆这一具有纪念意义的里程碑。
+
+砂同心善堂主席黄国远表示，有关60周年庆典活动安排及节目详情，将于适当时候对外公布。
+
+黄国远今日上午与理事及众善信出席该善堂主神宋大峰祖师千秋宝诞庆典，并在完成膜拜祈福仪式后接受媒体访问时，如是表示。
+
+他感谢历届理事多年来的付出与贡献，并指自砂同心善堂在古晋成立以来，始终秉持宋大峰祖师“慈悲济世、扶危济困”精神，数十年来积极推动各项慈善公益活动，为社会弱势群体提供援助。
+
+“砂同心善堂除了常年不分种族，为弱势群体提供食品援助，也积极支持华文教育、举办社区中医义诊及施医赠药活动，并为贫困病患提供医疗器材，持续回馈社会。”
+
+此外，该善堂也为贫困家庭提供施棺及丧葬援助，并应有需要家属要求，免费提供殡仪馆设施及相关丧葬服务，协助他们渡过难关。
+
+黄国远强调，砂同心善堂供奉北宋高僧宋大峰祖师，并以祖师圣训及慈悲济世精神作为行事准则。
+
+据记载，宋大峰祖师俗姓林，名灵噩，字通叟，生于宋宝元二年（公元1039年）。他自幼通晓儒学与佛法，曾考取进士并出任县令，后来因感慨仕途与世风，毅然辞官出家，法号“大峰”。
+
+宋大峰祖师晚年云游至广东潮阳和平一带，当地适逢水灾、旱灾及瘟疫肆虐，百姓流离失所。他率众施医赠药、赈济灾民，并亲自收殓无主遗体、施棺安葬，以防止疫病蔓延。
+
+为解决当地百姓渡河时面临的危险，宋大峰祖师也发愿建桥，并广募善款推动工程。然而，在桥梁即将竣工之际，祖师因操劳过度而圆寂，享年88岁，建桥工程随后由弟子及当地乡民接力完成。
+
+宋大峰祖师慈悲济世、无私奉献精神，也成为善堂世代传承及推动慈善公益事业的重要理念。
+
+> 原文出處：[砂同心善堂喜迎一甲子 秉慈悲精神持续济世 - TVS](https://www.tvsarawak.my/2026/12/07/%e7%a0%82%e5%90%8c%e5%bf%83%e5%96%84%e5%a0%82%e5%96%9c%e8%bf%8e%e4%b8%80%e7%94%b2%e5%ad%90-%e7%a7%89%e6%85%88%e6%82%b2%e7%b2%be%e7%a5%9e%e6%8c%81%e7%bb%ad%e6%b5%8e%e4%b8%96/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Pindaan undang-undang perkasa pengiktirafan status Anak Dayak - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-1.17.28-AM.jpeg&q=75)
+
+SIBU, 7 Dis: Pindaan kepada Ordinan Tafsiran 2005 menerusi Ordinan Tafsiran (Pindaan) 2022 yang memperluas pengiktirafan status anak negeri Sarawak kepada anak hasil perkahwinan campur antara masyarakat pribumi dengan bukan pribumi merupakan antara langkah penting dalam menjaga kepentingan masyarakat Dayak di negeri ini.
+
+Setiausaha Agung Parti Bumi Pesaka Bumiputera Bersatu (PBB), Dato Sri Alexander Nanta Linggi berkata, pindaan yang dilaksanakan di bawah kepimpinan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg itu membolehkan anak hasil perkahwinan campur berkenaan mendapat pengiktirafan sebagai orang Dayak atau berstatus Bumiputera, tertakluk kepada syarat yang ditetapkan kerajaan negeri.
+
+Menurutnya, perkara itu penting memandangkan perkahwinan campur merupakan amalan yang lazim dalam kalangan masyarakat Dayak, sekali gus memastikan anak-anak daripada perkahwinan sedemikian turut mendapat pengiktirafan dari segi perundangan.
+
+“Ramai masyarakat Dayak yang berkahwin campur dengan bukan Bumiputera. Sebelum ini, berdasarkan undang-undang lama, anak-anak hasil perkahwinan tersebut tidak diiktiraf sebagai orang Dayak atau Bumiputera. Namun, undang-undang itu kini telah dipinda bagi membolehkan mereka mendapat pengiktirafan berkenaan,” katanya.
+
+Beliau berkata demikian ketika ditemui pada program kempen calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Nangka, Datuk Dr Annuar Rapaee di Rumah Dick Ijau, Batu 8, Jalan Oya Lama, malam tadi.
+
+Pindaan berkenaan dibuat susulan pindaan Perkara 161A Perlembagaan Persekutuan pada 2021 yang memberikan kuasa kepada Sarawak untuk menentukan kaum yang dianggap sebagai pribumi negeri ini menerusi undang-undang negeri.
+
+Dewan Undangan Negeri Sarawak meluluskan Rang Undang-Undang (RUU) Tafsiran (Pindaan) 2022 pada 15 Februari 2022, yang antara lain mengemas kini senarai kaum pribumi Sarawak dengan penambahan 12 kaum serta memperluas pengiktirafan kepada anak hasil perkahwinan campur. Ordinan itu mula berkuat kuasa pada 1 November 2023.
+
+Di bawah peruntukan baharu itu, seseorang yang ingin mendapat pengiktirafan sebagai anak negeri Sarawak perlu merupakan warganegara Malaysia, anak kandung kepada individu daripada kaum pribumi Sarawak dan mempunyai sekurang-kurangnya seorang ibu atau bapa daripada kaum pribumi berkenaan. Pengiktirafan juga tertakluk kepada syarat dan proses yang ditetapkan kerajaan negeri.
+
+Pindaan itu turut menangani kesukaran perundangan yang sebelum ini dihadapi anak hasil perkahwinan campur, khususnya berkaitan pewarisan serta urusan pemilikan dan pemindahan tanah adat, selain pengiktirafan status Bumiputera bagi tujuan tertentu termasuk pendidikan.
+
+Dalam perkembangan berkaitan, Nanta yang juga Menteri Kerja Raya memaklumkan beliau turut mengambil perhatian mengenai permohonan projek infrastruktur kecil, termasuk kerja membaiki jalan, daripada penduduk setempat ketika program berkenaan.
+
+Bagaimanapun, beliau menyatakan permohonan itu belum diteliti dan tiada sebarang keputusan atau pengumuman mengenai kelulusan projek akan dibuat sepanjang tempoh kempen pilihan raya bagi memastikan pematuhan terhadap tatakelola pilihan raya.
+
+“Saya belum mengetahui perinciannya dengan lanjut, tetapi dimaklumkan permohonan berkenaan melibatkan beberapa projek infrastruktur untuk kepentingan penduduk, termasuk kerja membaiki jalan. Bagaimanapun, kita tidak boleh mengumumkan sebarang projek ketika tempoh pilihan raya kerana perlu mematuhi tatakelola pilihan raya,” katanya. – TVS
+
+> 原文出處：[Pindaan undang-undang perkasa pengiktirafan status Anak Dayak - TVS](https://www.tvsarawak.my/2026/12/07/pindaan-undang-undang-perkasa-pengiktirafan-status-anak-dayak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
