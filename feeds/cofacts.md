@@ -1,3 +1,13 @@
+## https://www.instagram.com/reel/DgpU1-XS3_x/?fqnt=OWtjbTUzNDZ4ZW42
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+https://www.instagram.com/reel/DgpU1-XS3_x/?fqnt=OWtjbTUzNDZ4ZW42
+
+> 原文出處：[https://www.instagram.com/reel/DgpU1-XS3_x/?fqnt=OWtjbTUzNDZ4ZW42](https://cofacts.tw/article/zyde3qus3s8q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 我問了移民署的工作人員他們說最好是要去登記，因為現在移民比較敏感，怕到時候查到近期購買了卻沒有登記，會重新審覈之前報備的
 
 *2026-12-07｜Cofacts 真的假的（社群查核資料）*
@@ -2145,13 +2155,3 @@ https://news.tvbs.com.tw/life/4061548?utm_source=LineNewsPush&utm_medium=push&sc
 https://share.google/ENw2tSMAgJXPWHdXX
 
 > 原文出處：[https://share.google/ENw2tSMAgJXPWHdXX](https://cofacts.tw/article/ybrsoq4s3zt1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 如果家裡剛好有一些不穿的衣服、鞋子或其他物品想整理，可以先加入我們的社群裡面有回收登記資訊，想預約到府收件也能直接了解流程，先加入不代表一定要預約，當作多了解一…
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-如果家裡剛好有一些不穿的衣服、鞋子或其他物品想整理，可以先加入我們的社群裡面有回收登記資訊，想預約到府收件也能直接了解流程，先加入不代表一定要預約，當作多了解一個免費服務🥰
-
-> 原文出處：[如果家裡剛好有一些不穿的衣服、鞋子或其他物品想整理，可以先加入我們的社群裡面有回收登記資訊，想預約到府收件也能直接了解流程，先加入不代表一定要預約，當作多了解一…](https://cofacts.tw/article/2v2z3q1lqb5iw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

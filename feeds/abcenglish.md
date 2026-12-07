@@ -1,10 +1,210 @@
-## Prepare for pain if Trump's man pulls trigger on interest rates
+## New program addresses lack of lawyers for domestic violence victims
 
-*2026-12-07｜Ian Verrender*
+*2026-12-07｜Lily Kristanto*
 
-Those with mortgages will watch the Reserve Bank closely today but it's an upcoming decision by the US Federal Reserve that will affect whether Australians have a happy economic new year.
+People seeking family violence help in the regions are often turned away because there are not enough community lawyers. A new program is working to change that.
 
-> 原文出處：[Prepare for pain if Trump's man pulls trigger on interest rates](https://www.abc.net.au/news/2026-12-08/verrender-column/107470308)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[New program addresses lack of lawyers for domestic violence victims](https://www.abc.net.au/news/2026-12-08/domestic-violence-legal-program-emerging-lawyers-program/107446346)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: RBA expected to leave rates on hold
+
+*2026-12-07｜Daniel Ziffer*
+
+The Reserve Bank is expected to hold rates steady as it meets for the final time this year. Follow the day's events on the ABC News live markets blog.
+
+> 原文出處：[Live: RBA expected to leave rates on hold](https://www.abc.net.au/news/2026-12-08/asx-markets-business-live-news-december-8-2026/107469304)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Labor frontbencher doesn't rule out further CGT changes
+
+*2026-12-07｜Joshua Boscaini*
+
+Andrew Charlton hasn't ruled out further changes to the capital gains tax. Follow live.
+
+> 原文出處：[Live: Labor frontbencher doesn't rule out further CGT changes](https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: NASA to release first images from Nancy Grace Roman telescope
+
+*2026-12-07｜Rudi Maxwell*
+
+The refurbished former spy satellite, named after a trailblazing American astronomer, has been taking extraordinarily detailed, wide-angle pictures of the universe since being launched in August. Follow live.
+
+> 原文出處：[Live: NASA to release first images from Nancy Grace Roman telescope](https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Melbourne gym targeted in shooting
+
+*2026-12-07*
+
+Police say a gym at Altona was extensively damaged when multiple shots were fired into the building overnight.
+
+> 原文出處：[Melbourne gym targeted in shooting](https://www.abc.net.au/news/2026-12-08/vic-altona-gym-shooting/107472830)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Experts warn tragedy inevitable without mental health overhaul
+
+*2026-12-07｜Sara Tomevska*
+
+Leading psychiatrists, advocates and Australians with psychotic illness are calling on the federal government to urgently prioritise complex mental health care, or risk tragedy.
+
+> 原文出處：[Experts warn tragedy inevitable without mental health overhaul](https://www.abc.net.au/news/2026-12-08/calls-for-urgent-mental-health-overhaul/107471424)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Zelenskyy warns UK of Russian threat during London diplomatic push
+
+*2026-12-07｜Kathryn Diss and Thomas Morgan*
+
+The Ukrainian president meets Prince William and addresses the British parliament, but says stopping Vladimir Putin requires America to change course.
+
+> 原文出處：[Zelenskyy warns UK of Russian threat during London diplomatic push](https://www.abc.net.au/news/2026-12-08/zelenskyy-warns-uk-russian-threat/107472668)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Parents stunned, advocates 'disturbed' by photos of bullied schoolgirl
+
+*2026-12-07｜Emily Anderson*
+
+A Queensland Catholic school failed to tell the parents of a student with disabilities that a photo of their child on the toilet was being circulated online.
+
+> 原文出處：[Parents stunned, advocates 'disturbed' by photos of bullied schoolgirl](https://www.abc.net.au/news/2026-12-08/alleged-cyberbullying-incident-of-townsville-catholic-schoolgirl/107458646)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Hundreds of lithium-ion battery fires prompt Christmas warning
+
+*2026-12-07*
+
+The Queensland Fire Department says lithium-ion batteries have caused 280 fires this year.
+
+> 原文出處：[Hundreds of lithium-ion battery fires prompt Christmas warning](https://www.abc.net.au/news/2026-12-08/qld-lithium-ion-batteries-fire-warning/107471888)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Charites ease burden of choice between food or gifts this Christmas
+
+*2026-12-07｜Catherine James*
+
+Army reservists deliver 3,000 hampers to Dubbo as charities report more working families looking for help.
+
+> 原文出處：[Charites ease burden of choice between food or gifts this Christmas](https://www.abc.net.au/news/2026-12-08/changing-face-of-christmas-hardship/107469334)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: NSW man tests negative for Ebola after working in Congo
+
+*2026-12-07*
+
+A man feared to have Ebola after returning from the Democratic Republic of the Congo returns a negative test.
+
+> 原文出處：[Breaking: NSW man tests negative for Ebola after working in Congo](https://www.abc.net.au/news/2026-12-08/nsw-traveller-suspected-ebola-case-returns-negative-result-nsw/107470164)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Labradors detect pests before they destroy priceless artefacts
+
+*2026-12-07｜Briana Fiore*
+
+Sniffer dogs Tarlie and Stan are being used to save some of Australia's most priceless historical objects before deterioration begins.
+
+> 原文出處：[Labradors detect pests before they destroy priceless artefacts](https://www.abc.net.au/news/2026-12-08/sniffer-dogs-tarlie-and-stan-protect-cultural-artefacts/107469640)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## BOM blames 'quieter' weather, AI for massive website traffic fall
+
+*2026-12-07｜Justine Longmore and Warwick Long*
+
+The BOM says calmer weather, and not disappointment with the new online offering, is behind the dramatic visitation drop-off.
+
+> 原文出處：[BOM blames 'quieter' weather, AI for massive website traffic fall](https://www.abc.net.au/news/2026-12-08/bureau-of-meteorology-new-website-visits-down-326-million/107457012)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## NSW pilot sees mental health teams replace police in crisis callouts
+
+*2026-12-07｜Sean Tarek Goodwin*
+
+The model will be rolled out across parts of Greater Sydney, the Central Coast, the Hunter and the Illawarra.
+
+> 原文出處：[NSW pilot sees mental health teams replace police in crisis callouts](https://www.abc.net.au/news/2026-12-08/nsw-pilot-mental-health-workers-triple-zero-crisis-calls/107470682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## CSIRO modelling finds renewable-heavy grid the cheapest
+
+*2026-12-07｜Nathan Morris and Tim Leslie*
+
+Australia's science agency and the energy market operator say renewable energy sources remain the cheapest way to build new electricity generation.
+
+> 原文出處：[CSIRO modelling finds renewable-heavy grid the cheapest](https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'Gifted' dog's remarkable talent for words
+
+*2026-12-07｜Jackie Dent*
+
+Billie can identify 70 toys by name, making her one of just 70 dogs worldwide recognised as a "gifted word learner", an extraordinary ability most dogs never acquire.
+
+> 原文出處：['Gifted' dog's remarkable talent for words](https://www.abc.net.au/news/2026-12-08/billie-australia-first-gifted-word-learner-dog/107409350)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Why summer can be a triggering time for people with eating disorders
+
+*2026-12-07｜Amy Sheehan*
+
+Isabella says her eating disorder used to stop her from enjoying life over summer, and even in recovery it is still a triggering time.
+
+> 原文出處：[Why summer can be a triggering time for people with eating disorders](https://www.abc.net.au/news/2026-12-08/summer-care-eating-disorder-recovery/107322206)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Myth or fact? This quiz tests your health knowledge
+
+*2026-12-07｜Tegan Taylor and Shelby Traynor*
+
+You've probably come across a few claims that ring true, but are they? See if you can sort your medical facts from mythinformation in our quiz.
+
+> 原文出處：[Myth or fact? This quiz tests your health knowledge](https://www.abc.net.au/news/health/2026-12-08/medical-fact-versus-mythinformation-quiz/107313076)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Calls for urgent Victorian reform as illegal rubbish dumps swell across Melbourne
+
+*2026-12-07｜Elise Kinsella*
+
+Property owners and local residents are increasingly frustrated with illegal dumping on Melbourne's outskirts, with several accusing authorities of being too slow to intervene.
+
+> 原文出處：[Calls for urgent Victorian reform as illegal rubbish dumps swell across Melbourne](https://www.abc.net.au/news/2026-12-08/victoria-illegal-dumping-sunbury-diggers-rest-epa/107354478)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Freshly picked and packed Tasmanian food sold at hyper-local market
+
+*2026-12-07｜Laurissa Smith*
+
+A community food network is taking off in Tasmania's north, where a hyper-local online farmers' market operates out of a cool room in the Pipers River region.
+
+> 原文出處：[Freshly picked and packed Tasmanian food sold at hyper-local market](https://www.abc.net.au/news/2026-12-08/tasmanian-farmers-start-online-hyper-local-food-market/107469368)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Labor pains revealed over Hobart stadium cost blowout
+
+*2026-12-07｜Paddy Manning*
+
+In the lead-up to a vote on whether Labor should support a motion to force the Tasmanian government to hold to a promise on taxpayer funding of the Hobart stadium, senior figures of the party were divided, the ABC can reveal.
+
+> 原文出處：[Labor pains revealed over Hobart stadium cost blowout](https://www.abc.net.au/news/2026-12-08/tasmania-labor-internal-division-hobart-stadium-cost/107470748)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -15,16 +215,6 @@ Those with mortgages will watch the Reserve Bank closely today but it's an upcom
 A national inquiry into racism, hatred and violence towards First Nations people launched in the wake of an attempted terror attack at an Invasion Day rally in Perth this year will deliver its final report later today.
 
 > 原文出處：['How dare someone do that?' National racism inquiry to release findings](https://www.abc.net.au/news/2026-12-08/national-inquiry-racism-violence-targeting-first-nations-report/107460072)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mortgage pain, rent rises and falling prices define 2026 housing market
-
-*2026-12-07｜Hanan Dervisevic and Adelaide Miller*
-
-The 2026 housing market has been a wild ride. Here's how different households fared at the end of the year.
-
-> 原文出處：[Mortgage pain, rent rises and falling prices define 2026 housing market](https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -48,200 +238,10 @@ COVID-19 cases jumped by 51 per cent last month, but overall numbers are much lo
 
 
 ---
-## Militant group blames Pakistani army for death of Australian man
+## Mortgage pain, rent rises and falling prices define 2026 housing market
 
-*2026-12-07*
+*2026-12-07｜Hanan Dervisevic and Adelaide Miller*
 
-The bodies of an Australian man and two South Africans killed in the attack have begun the repatriation process, Pakistan authorities say.
+The 2026 housing market has been a wild ride. Here's how different households fared at the end of the year.
 
-> 原文出處：[Militant group blames Pakistani army for death of Australian man](https://www.abc.net.au/news/2026-12-08/australian-man-body-begins-repatriation-from-pakistan/107472278)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Elon Musk's SpaceX and Tesla abruptly abandon mega-merger talks
-
-*2026-12-07*
-
-The collapse of talks is a blow to Elon Musk's plan to unify his trillion-dollar empire.
-
-> 原文出處：[Elon Musk's SpaceX and Tesla abruptly abandon mega-merger talks](https://www.abc.net.au/news/2026-12-08/spacex-tesla-abandon-merger-elon-musk/107472462)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The Odyssey leads Golden Globes field with nine nominations
-
-*2026-12-07*
-
-Christopher Nolan's epic adventure, The Odyssey, has dominated nominations for the 84th annual Golden Globe Awards, securing nine nods to strengthen its position as an early Oscars favourite.
-
-> 原文出處：[The Odyssey leads Golden Globes field with nine nominations](https://www.abc.net.au/news/2026-12-08/golden-globes-nominees-announced-the-odyssey/107462440)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Tennis champ claims Australia's top tennis honour for fifth year
-
-*2026-12-07*
-
-Alex de Minaur has joined the great Ash Barty as a record five-time Newcombe Medal winner after claiming the 2026 award.
-
-> 原文出處：[Tennis champ claims Australia's top tennis honour for fifth year](https://www.abc.net.au/news/2026-12-08/alex-de-minaur/107472310)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Search for missing Malaysia Airlines flight MH370 resumes
-
-*2026-12-07*
-
-More than 12 years after MH370 vanished with 239 people on board, a deep-sea search has resumed in the southern Indian Ocean, with a $106 million payment on offer if the wreckage is found.
-
-> 原文出處：[Search for missing Malaysia Airlines flight MH370 resumes](https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Brick wall falls on popular Sydney cafe, cars during mid-morning rush
-
-*2026-12-07｜Eden  Regan*
-
-A popular Sydney cafe remains cordoned off after a 30 metre brick wall collapsed onto a section of the building and several parked cars.
-
-> 原文出處：[Brick wall falls on popular Sydney cafe, cars during mid-morning rush](https://www.abc.net.au/news/2026-12-07/brick-wall-collapses-on-popular-sydney-cafe/107472106)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Fortescue's plans for outback data centre move a step closer
-
-*2026-12-07｜Alistair Bates*
-
-Andrew Forrest's AI ambitions move closer to reality as Fortescue secures environmental approval for its first data centre in Western Australia's Pilbara.
-
-> 原文出處：[Fortescue's plans for outback data centre move a step closer](https://www.abc.net.au/news/2026-12-07/fortescue-environmental-approval-for-solomon-data-centre/107471022)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Deaths in custody highest on record with 30pc spike in one year
-
-*2026-12-07｜Kirstie Wellauer and Tahnee Jash*
-
-First Nations people made up more than a quarter of those who died as deaths in custody hits the highest number since reporting began.
-
-> 原文出處：[Deaths in custody highest on record with 30pc spike in one year](https://www.abc.net.au/news/2026-12-07/australia-highest-number-of-deaths-in-custody-on-record/107469606)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## No restrictions as Australia lets Green off the leash
-
-*2026-12-07*
-
-Despite not bowling in a competitive match for months there will be no limits placed on Cameron Green with ball in hand during Australia's looming Test match against New Zealand.
-
-> 原文出處：[No restrictions as Australia lets Green off the leash](https://www.abc.net.au/news/2026-12-07/cameron-green-australia-new-zealand-first-test/107472104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Big Build bureaucrat denies memory of key decisions at royal commission
-
-*2026-12-07｜Antonia O'Flaherty and Costa Haritos*
-
-Corey Hannett has told the royal commission he has no memory of threatening to withhold future contracts if a construction boss did not negotiate with the CFMEU.
-
-> 原文出處：[Big Build bureaucrat denies memory of key decisions at royal commission](https://www.abc.net.au/news/2026-12-07/big-build-royal-commission-wrap-corey-hannett-cfmeu/107471924)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Fires and power outages across Perth as city records hottest day since February
-
-*2026-12-07｜Tabarak Al Jrood and Lauren Smith*
-
-Thousands of people were left without power and spot fires ignited across Perth as the city sweltered through its hottest day since February.
-
-> 原文出處：[Fires and power outages across Perth as city records hottest day since February](https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man guilty over violent home invasion linked to High Court immigration ruling
-
-*2026-12-07｜David Weber*
-
-A jury finds Joel Leslie Painter guilty of attacking a cancer-stricken woman, after his accomplices were released from immigration detention.
-
-> 原文出處：[Man guilty over violent home invasion linked to High Court immigration ruling](https://www.abc.net.au/news/2026-12-07/joel-leslie-painter-guilty-over-girrawheen-home-invasion/107471618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man convicted for racially abusing Jase Burgoyne on social media
-
-*2026-12-07*
-
-A Victorian man has been convicted for online racial abuse of Port Adelaide's Burgoyne on an anonymous Instagram account after a match in 2025.
-
-> 原文出處：[Man convicted for racially abusing Jase Burgoyne on social media](https://www.abc.net.au/news/2026-12-07/port-adelaide-jase-burgoyne-racism-abuse-/107471814)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Death of Chinese chef in New York sparks anger, calls to protect immigrants
-
-*2026-12-07｜Xiaoning Mo*
-
-Thousands of people have marched to protest the death of a Chinese immigrant chef who was severely beaten in a New York subway station.
-
-> 原文出處：[Death of Chinese chef in New York sparks anger, calls to protect immigrants](https://www.abc.net.au/news/2026-12-07/new-york-chinese-immigrant-chef-dies-beating-subway/107470700)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Police close investigation into claim Katy Perry sexually assaulted Ruby Rose
-
-*2026-12-07*
-
-Victorian detectives close an investigation into an allegation by Australian actor Ruby Rose that she was sexually assaulted by US pop star Katy Perry in 2010.
-
-> 原文出處：[Police close investigation into claim Katy Perry sexually assaulted Ruby Rose](https://www.abc.net.au/news/2026-12-07/ruby-rose-katy-perry-police-sex-assault-investigation-melbourne/107471700)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 9yo boy dies, girl critical after car drives off cliff in NSW Blue Mountains
-
-*2026-12-07*
-
-A car with five passengers, including four children, drove off a cliff and down an embankment at a lookout in the NSW Blue Mountains.
-
-> 原文出處：[9yo boy dies, girl critical after car drives off cliff in NSW Blue Mountains](https://www.abc.net.au/news/2026-12-07/nsw-car-drives-off-cliff-down-embankment-at-hawkesbury-heights/107471622)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Concerns about Christian Porter's behaviour raised in letter to chief justice
-
-*2026-12-07｜Louise Milligan and Lara Sonnenschein*
-
-A letter opposing the former attorney-general's application to be made senior counsel raised concerns about his integrity.
-
-> 原文出處：[Concerns about Christian Porter's behaviour raised in letter to chief justice](https://www.abc.net.au/news/2026-12-07/christian-porter-questioned-lawyers-wa-letter-opposing-silk-bid/107470036)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Murder trial of former GC councillor hears stepfather was 'domestic tyrant'
-
-*2026-12-07｜Nicholas McElroy*
-
-Ryan Bayldon-Lumsden has pleaded not guilty to the 2023 murder of his stepfather Robert Lumsden.
-
-> 原文出處：[Murder trial of former GC councillor hears stepfather was 'domestic tyrant'](https://www.abc.net.au/news/2026-12-07/ryan-bayldon-lumsden-murder-trials-hears-stepfather-abusive/107469106)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Steve Georgallis named as New South Wales coach
-
-*2026-12-07*
-
-Steve Georgallis will coach the New South Wales women's Origin team in 2027 after being announced as John Strange's successor.
-
-> 原文出處：[Steve Georgallis named as New South Wales coach](https://www.abc.net.au/news/2026-12-07/nsw-sky-blues-announce-new-coach/107471336)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Twenty-three-year-old man one of two dead in Barwon Heads boating tragedy
-
-*2026-12-07｜Harrison Tippet*
-
-Police have confirmed a 23-year-old male was one of two people who died after a fishing charter boat capsized amid "hazardous" conditions near Geelong on Sunday.
-
-> 原文出處：[Twenty-three-year-old man one of two dead in Barwon Heads boating tragedy](https://www.abc.net.au/news/2026-12-07/23-year-old-man-one-of-two-dead-in-barwon-heads-boating-tragedy/107471174)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Mortgage pain, rent rises and falling prices define 2026 housing market](https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332)｜授權：版權屬澳洲廣播公司（ABC）及公眾

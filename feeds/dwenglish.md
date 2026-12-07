@@ -1,8 +1,18 @@
+## Audi greenlights US plant amid German auto sector woes
+
+*2026-12-07*
+
+Audi CEO Gernot Döllner had announced the plant in Georgia alongside US President Donald Trump at a rally, drawing criticism. At the same time, Audi proposed to continue production at its German Neckarsulm factory.
+
+> 原文出處：[Audi greenlights US plant amid German auto sector woes](https://www.dw.com/en/audi-greenlights-us-plant-amid-german-auto-sector-woes/a-80162698?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## China condemns killing of immigrant chef Liang Jie Cai in New York
 
 *2026-12-07*
 
-Liang, also known as Jacky, was attacked by youths in New York's subway while coming home from a restaurant shift. Beijing has called for justice for the 42-year-old Chinese citizen.
+Liang, also known as Jacky, was allegedly attacked by youths in New York's subway while coming home from a restaurant shift. Beijing has called for justice for the 42-year-old Chinese citizen.
 
 > 原文出處：[China condemns killing of immigrant chef Liang Jie Cai in New York](https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -175,16 +185,6 @@ The opposition has accused PM Anutin Charnvirakul of abusing power and manipulat
 No evidence was provided to back up the claim that the boat had been involved in smuggling drugs. Almost 250 people have been killed in similar operations since last year.
 
 > 原文出處：[US military kills 2 in Caribbean boat strike](https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## US F-16 downed near Iran mistakenly targeted by own side, US says
-
-*2026-12-06*
-
-The US military says a preliminary assessment points to "incorrect targeting" by another American aircraft. Meanwhile, the Pentagon says it will no longer refer to such incidents as "friendly fire."
-
-> 原文出處：[US F-16 downed near Iran mistakenly targeted by own side, US says](https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

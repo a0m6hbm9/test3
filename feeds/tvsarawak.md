@@ -254,34 +254,28 @@ Sejak Oktober 2023, Israel melancarkan perang genosid di Gaza yang mengorbankan 
 
 
 ---
-## Pindaan undang-undang perkasa pengiktirafan status Anak Dayak - TVS
+## Sikie nafi Anyi calon mesra GPS, minta pengundi tidak terkeliru - TVS
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-1.17.28-AM.jpeg&q=75)
+KANOWIT, 7 Dis: Dakwaan bahawa calon bebas bagi kerusi Dewan Undangan Negeri (DUN) Ngemah, Anyi Jana merupakan calon mesra Gabungan Parti Sarawak (GPS) tidak seharusnya terus dimainkan sepanjang tempoh kempen Pilihan Raya Umum (PRU) DUN Sarawak ke-13. Presiden Parti Rakyat Sarawak (PRS), Dato Sri John Sikie Tayai berkata, kedudukan Anyi selepas mengambil keputusan keluar daripada GPS telah dijelaskan oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
 
-SIBU, 7 Dis: Pindaan kepada Ordinan Tafsiran 2005 menerusi Ordinan Tafsiran (Pindaan) 2022 yang memperluas pengiktirafan status anak negeri Sarawak kepada anak hasil perkahwinan campur antara masyarakat pribumi dengan bukan pribumi merupakan antara langkah penting dalam menjaga kepentingan masyarakat Dayak di negeri ini.
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-17.jpg&q=75)
 
-Setiausaha Agung Parti Bumi Pesaka Bumiputera Bersatu (PBB), Dato Sri Alexander Nanta Linggi berkata, pindaan yang dilaksanakan di bawah kepimpinan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg itu membolehkan anak hasil perkahwinan campur berkenaan mendapat pengiktirafan sebagai orang Dayak atau berstatus Bumiputera, tertakluk kepada syarat yang ditetapkan kerajaan negeri.
+Presiden Parti Rakyat Sarawak (PRS), Dato Sri John Sikie Tayai berkata, kedudukan Anyi selepas mengambil keputusan keluar daripada GPS telah dijelaskan oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
 
-Menurutnya, perkara itu penting memandangkan perkahwinan campur merupakan amalan yang lazim dalam kalangan masyarakat Dayak, sekali gus memastikan anak-anak daripada perkahwinan sedemikian turut mendapat pengiktirafan dari segi perundangan.
+“Jadi, Premier sudah tegas, kalau keluar daripada PRS, bererti dia keluar daripada GPS,” katanya.
 
-“Ramai masyarakat Dayak yang berkahwin campur dengan bukan Bumiputera. Sebelum ini, berdasarkan undang-undang lama, anak-anak hasil perkahwinan tersebut tidak diiktiraf sebagai orang Dayak atau Bumiputera. Namun, undang-undang itu kini telah dipinda bagi membolehkan mereka mendapat pengiktirafan berkenaan,” katanya.
+Beliau berkata demikian ketika ditemui TVS selepas turun membantu kempen calon GPS bagi DUN Ngemah, Alexander Donald, di Dewan Penghulu Seribu, Nanga Tada, di sini, hari ini.
 
-Beliau berkata demikian ketika ditemui pada program kempen calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Nangka, Datuk Dr Annuar Rapaee di Rumah Dick Ijau, Batu 8, Jalan Oya Lama, malam tadi.
+Sehubungan itu, Sikie mengingatkan pengundi supaya tidak terpengaruh dengan dakwaan berkenaan yang masih dibangkitkan sepanjang tempoh berkempen.
 
-Pindaan berkenaan dibuat susulan pindaan Perkara 161A Perlembagaan Persekutuan pada 2021 yang memberikan kuasa kepada Sarawak untuk menentukan kaum yang dianggap sebagai pribumi negeri ini menerusi undang-undang negeri.
+“Saya harap jangan kena tipu atau dibohongi oleh pihak yang masih terus mengatakan khususnya bahawa Anyi ialah calon mesra GPS.
 
-Dewan Undangan Negeri Sarawak meluluskan Rang Undang-Undang (RUU) Tafsiran (Pindaan) 2022 pada 15 Februari 2022, yang antara lain mengemas kini senarai kaum pribumi Sarawak dengan penambahan 12 kaum serta memperluas pengiktirafan kepada anak hasil perkahwinan campur. Ordinan itu mula berkuat kuasa pada 1 November 2023.
+“Itu tidak benar, tidak benar sama sekali,” ujarnya.
 
-Di bawah peruntukan baharu itu, seseorang yang ingin mendapat pengiktirafan sebagai anak negeri Sarawak perlu merupakan warganegara Malaysia, anak kandung kepada individu daripada kaum pribumi Sarawak dan mempunyai sekurang-kurangnya seorang ibu atau bapa daripada kaum pribumi berkenaan. Pengiktirafan juga tertakluk kepada syarat dan proses yang ditetapkan kerajaan negeri.
+Terdahulu, Anyi mengambil keputusan bertanding sebagai calon bebas selepas tidak dicalonkan semula untuk mempertahankan kerusi DUN Ngemah.
 
-Pindaan itu turut menangani kesukaran perundangan yang sebelum ini dihadapi anak hasil perkahwinan campur, khususnya berkaitan pewarisan serta urusan pemilikan dan pemindahan tanah adat, selain pengiktirafan status Bumiputera bagi tujuan tertentu termasuk pendidikan.
+Pada PRU DUN Sarawak ke-13, Alexander berdepan saingan tiga penjuru menentang Anyi dan calon Parti Bansa Dayak Sarawak (PBDS), Tedwin Beti.-TVS
 
-Dalam perkembangan berkaitan, Nanta yang juga Menteri Kerja Raya memaklumkan beliau turut mengambil perhatian mengenai permohonan projek infrastruktur kecil, termasuk kerja membaiki jalan, daripada penduduk setempat ketika program berkenaan.
-
-Bagaimanapun, beliau menyatakan permohonan itu belum diteliti dan tiada sebarang keputusan atau pengumuman mengenai kelulusan projek akan dibuat sepanjang tempoh kempen pilihan raya bagi memastikan pematuhan terhadap tatakelola pilihan raya.
-
-“Saya belum mengetahui perinciannya dengan lanjut, tetapi dimaklumkan permohonan berkenaan melibatkan beberapa projek infrastruktur untuk kepentingan penduduk, termasuk kerja membaiki jalan. Bagaimanapun, kita tidak boleh mengumumkan sebarang projek ketika tempoh pilihan raya kerana perlu mematuhi tatakelola pilihan raya,” katanya. – TVS
-
-> 原文出處：[Pindaan undang-undang perkasa pengiktirafan status Anak Dayak - TVS](https://www.tvsarawak.my/2026/12/07/pindaan-undang-undang-perkasa-pengiktirafan-status-anak-dayak/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Sikie nafi Anyi calon mesra GPS, minta pengundi tidak terkeliru - TVS](https://www.tvsarawak.my/2026/12/07/sikie-nafi-anyi-calon-mesra-gps-minta-pengundi-tidak-terkeliru/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
