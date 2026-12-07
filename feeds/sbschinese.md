@@ -4,7 +4,7 @@
 
 超市巨頭 Woolworths 遭網絡攻擊，客戶資料發現正在暗網兜售。
 
-![Woolworths data breach](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Ffeed938%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1280x720%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fbe%252F81%252F65d215524b1a8d8ad2d00b8f2423%252Fpeople-1.png%26imwidth%3D1280&q=75)
+![Woolworths data breach](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbe%2F81%2F65d215524b1a8d8ad2d00b8f2423%2Fpeople-1.png&q=75)
 
 Published 7 December 2026 3:53 pm
 
@@ -48,7 +48,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 總理艾巴尼斯 (Anthony Albanese) 表明，角逐 2028 年聯邦大選。而最新民調顯示，工黨民望跌至本屆任期最低。
 
-![Anthony Albanese wearing a suit with red and black poppy tie.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fb1ad857%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F5385x3029%2B1%2B384%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F6e%252F15%252F43d450c44536b9c342e374c81dbe%252F20261203137616091567-original.jpg%26imwidth%3D1280&q=75)
+![Anthony Albanese wearing a suit with red and black poppy tie.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6e%2F15%2F43d450c44536b9c342e374c81dbe%2F20261203137616091567-original.jpg&q=75)
 
 Published 7 December 2026 12:53 pm
 
@@ -78,7 +78,7 @@ Published 7 December 2026 12:53 pm
 
 對於自由黨批評，修改負扣稅及資本增值稅的安排推高通脹，艾巴尼斯為政策辯護，指稅制改革不容易，部份人利用信託基金避稅，結果令一般打工仔承擔更多稅務負擔，做法不公平。
 
-![Woman in a light blue blazer stands among supporters and media at an election event, with cameras, large screens and a crowd visible in the background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F81%2Fad%2Ffdcf31904b83a504985340e67133%2F20261128129900406471-original.jpg%3Fimwidth%3D1280&q=75)
+![Woman in a light blue blazer stands among supporters and media at an election event, with cameras, large screens and a crowd visible in the background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F81%2Fad%2Ffdcf31904b83a504985340e67133%2F20261128129900406471-original.jpg&q=75)
 
 談到維州選舉結果，艾巴尼斯承認工黨遭受沉重打擊，認為工黨需要從中汲取教訓。
 
@@ -112,11 +112,11 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 一名從剛果民主共和國 (DRC) 返澳的新州男子，將接受伊波拉病毒檢測。
 
-![WESTMEAD HOSPITAL OVERCROWDING RALLY](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F2705860%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7867x4425%2B0%2B410%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fb3%252Ff6%252Ffebb551f47159394e989426dc423%252F20250623141597407021-original.jpg%26imwidth%3D1280&q=75)
+![WESTMEAD HOSPITAL OVERCROWDING RALLY](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb3%2Ff6%2Ffebb551f47159394e989426dc423%2F20250623141597407021-original.jpg&q=75)
 
 Published 7 December 2026 10:39 am
 
-Updated 9 hrs ago, 11:26 am
+Updated 10 hrs ago, 11:26 am
 
 一名從剛果民主共和國工作返澳後的新州男子，返回新州中北岸家中後，出現發燒、肌肉及關節疼痛等，與感染伊波拉病毒有關的症狀。
 
@@ -160,7 +160,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 巴基斯坦精銳部隊救出逾 1,000 名工人，一名澳洲人質與另外七人在襲擊中遇害。
 
-![A view of the Pakistan desert where the Reko Diq mine is situated.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F58afb98%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1600x900%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fb7%252F85%252F1651f15245a79019e444f2fa99fa%252Freko-diq-041222.jpg%26imwidth%3D1280&q=75)
+![A view of the Pakistan desert where the Reko Diq mine is situated.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb7%2F85%2F1651f15245a79019e444f2fa99fa%2Freko-diq-041222.jpg&q=75)
 
 Published 6 December 2026 noon
 
@@ -236,7 +236,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 維州鄉郊消防局局長庫克 (Garry Cook) 表示，熱浪伴隨強風亦威脅農作物收成，呼籲外出人士做好應對火災的緊急計劃。
 
-![A sign indicating an extreme fire risk in front of a fire engine.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fde2440a%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F5898x3318%2B0%2B307%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F09%252F9d%252F07504dde4fccb85f890aac8ef6df%252F20260112184576206099-original.jpg%26imwidth%3D1280&q=75)
+![A sign indicating an extreme fire risk in front of a fire engine.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F09%2F9d%2F07504dde4fccb85f890aac8ef6df%2F20260112184576206099-original.jpg&q=75)
 
 Published 6 December 2026 10:45 am
 
@@ -298,7 +298,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 財長查默斯承認，澳洲經濟正處於嚴峻時刻，可能在好轉前，進一步轉差。澳洲家庭未來一段時間將面對更大經濟壓力。
 
-![A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Faa15d5e%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1920x1080%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F04%252Fa4%252Fbfa41cb64239a13a8f56f623f6cb%252Fgfx-251126-economic-pain-lead-image.png%26imwidth%3D1280&q=75)
+![A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F04%2Fa4%2Fbfa41cb64239a13a8f56f623f6cb%2Fgfx-251126-economic-pain-lead-image.png&q=75)
 
 Published 25 November 2026 10:15 am
 
@@ -394,7 +394,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 三代人、一家六口，同一屋簷下，是好是壞？當中有何好處、磨合和體會呢？
 
-![A variety of cookies shaped as houses.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F2825fd9%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F5990x3369%2B0%2B312%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F1f%252F7a%252F993896cd414ba4bb807aeecd2186%252Fgettyimages-1743082727.jpg%26imwidth%3D1280&q=75)
+![A variety of cookies shaped as houses.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F1f%2F7a%2F993896cd414ba4bb807aeecd2186%2Fgettyimages-1743082727.jpg&q=65)
 
 Published 13 November 2026 3:00 pm
 
@@ -410,7 +410,7 @@ By Yee Ching Gloria Lau
 
 選擇居住 Doncaster，除了考慮環境，亦希望照顧第一代父母的需要。對英文水平有限的父母來說，附近有華人商店、街坊街里、茶餐廳和飲茶地方，日常買餸、外出用膳較為方便，亦容易適應澳洲生活。身處華人聚居的社區，也帶來一份心理上的安定和歸屬感。
 
-![Lo Sifu home 3.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fcd%2F88%2F207b52564900afb2412c70b8a078%2Flo-sifu-home-3.png%3Fimwidth%3D1280&q=75)
+![Lo Sifu home 3.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fcd%2F88%2F207b52564900afb2412c70b8a078%2Flo-sifu-home-3.png&q=75)
 
 「我們全部由香港過來，第一代英文不太流利，孫兒會幫手，例如買餸、幫忙翻譯文件、診所覆診、看病又會幫手。十年前我們來到的時候，很多老華僑已移民二、三十年，變相要三代同屋可能較為困難，無論英文或生活都不會太依賴下一代。但近年回流居住的家庭，其實很需要一樣東西，要互相幫助、互相支援。」David 說。
 
@@ -418,7 +418,7 @@ David 在這家中是第二代，身份是爸爸，亦是女婿。他觀察到�
 
 「你發覺第三代來到這裡，很快適應澳洲，即是外國式的生活。他們相對獨立或鍾意追求人與人之間的平等。甚麼是平等呢？可能他們會覺得跟第二代、第一代，即是他們爸媽、外祖父母，應該大家平等相待。」
 
-![Lo Sifu home 4.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F77%2Ff0%2F9fb434c04269a5007623f88e0c57%2Flo-sifu-home-4.png%3Fimwidth%3D1280&q=75)
+![Lo Sifu home 4.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F77%2Ff0%2F9fb434c04269a5007623f88e0c57%2Flo-sifu-home-4.png&q=75)
 
 David 補充，第三代認為不一定凡事都要聽從長輩安排。而這種想法未必完全符合第一代的傳統觀念。
 
@@ -426,7 +426,7 @@ David 補充，第三代認為不一定凡事都要聽從長輩安排。而這�
 
 日常生活小事也反映差異。例如在學校有食物掉在地上，小朋友會拿起來吃，外祖父母會覺得不衛生；小朋友在戶外玩耍，弄得滿身泥濘，長輩亦可能認為不夠整潔。
 
-![IMG_4577.jpg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F68%2Fe4%2Fb8c552ee4660829d21ec1d1a65fa%2Fimg-4577.jpg%3Fimwidth%3D1280&q=75)
+![IMG_4577.jpg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F68%2Fe4%2Fb8c552ee4660829d21ec1d1a65fa%2Fimg-4577.jpg&q=75)
 
 Candy 認為，自己作為第二代，正好擔當兩代人之間的橋樑。既了解父母成長背景和生活習慣，也明白子女在澳洲接受教育後形成的思考方式，因此需要在兩邊之間協調。
 
@@ -438,7 +438,7 @@ Candy 認為，自己作為第二代，正好擔當兩代人之間的橋樑。�
 
 「我自己每天花不少時間準備六人飯餸，當然辛苦，但聽到家人稱讚一句，今晚這餐飯很好吃，整天辛勞便一掃而空。」
 
-![Lo Sifu home 1.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F26%2Fc0%2F22dba9a44e1ea438765cd6cc0b54%2Flo-sifu-home-1.png%3Fimwidth%3D1280&q=75)
+![Lo Sifu home 1.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F26%2Fc0%2F22dba9a44e1ea438765cd6cc0b54%2Flo-sifu-home-1.png&q=75)
 
 而家中日常溝通主要使用廣東話，亦是為了遷就不太懂英文的 Bob 和 Ada。遇到需要使用英文的場合，便由子女和孫兒協助。
 
@@ -450,7 +450,7 @@ David 估計，若一家人分開居住，把租金等支出計算在內，總�
 
 分擔住屋成本外，長輩在孫兒年幼時，亦曾幫忙照顧，讓 Candy 和 David 可以安心外出工作，節省託兒費用。
 
-![Lo Sifu home 2.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F4e%2F85%2Fa0ffa07a47f589b762a2a9371eb3%2Flo-sifu-home-2.png%3Fimwidth%3D1280&q=75)
+![Lo Sifu home 2.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F4e%2F85%2Fa0ffa07a47f589b762a2a9371eb3%2Flo-sifu-home-2.png&q=75)
 
 如今子女已長大，亦有能力幫忙照顧公公婆婆，家庭責任不再只落在第二代身上。
 
@@ -462,7 +462,7 @@ Bob 和 Ada 對孫兒的學業和未來相當關心，甚至會向華人社區�
 
 問到為何如此著緊孫兒的學業，Ada 和 Bob 解釋，兩人多年來從事點心工作，體力勞動辛苦，關節因長年工作勞損。他們希望孫兒能夠靠知識改變命運，日後有更好的工作和生活。
 
-![IMG_4574.JPG](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F47%2F20%2F35fc216e40f0a5fc3bcb344a0c44%2Fimg-4574.JPG%3Fimwidth%3D1280&q=75)
+![IMG_4574.JPG](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F47%2F20%2F35fc216e40f0a5fc3bcb344a0c44%2Fimg-4574.JPG&q=75)
 
 相比之下，第二代 David 和 Candy 對子女的期望較為開放。Candy 認為，讀書不是衡量一個人將來成就的唯一標準，人際關係、溝通能力和其他生活技能同樣重要。最希望子女找到自己喜歡的方向，開心生活。
 
@@ -504,7 +504,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 美國傳奇投資者、「股神」巴菲特 (Warren Buffett) 逝世，終年 96 歲。
 
-![Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fbd3d9d6%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4853x2730%2B1%2B26%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F25%252Fa4%252F6712c1a24c149e6f860c6dc12cce%252F20261202189026617984-original.jpg%26imwidth%3D1280&q=75)
+![Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F25%2Fa4%2F6712c1a24c149e6f860c6dc12cce%2F20261202189026617984-original.jpg&q=75)
 
 Published 2 December 2026 11:23 am
 
@@ -542,7 +542,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 中方公布對 49 個國家延長赴華免簽政策至 2028 年 12 月 31 日。
 
-![China Visa Free](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F5b07dac%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F7399x4162%2B0%2B231%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fd4%252Fbe%252Fdb393d4c4c5d81165200fce1d1fb%252F20250708177896157966-original.jpg%26imwidth%3D1280&q=75)
+![China Visa Free](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2Fbe%2Fdb393d4c4c5d81165200fce1d1fb%2F20250708177896157966-original.jpg&q=75)
 
 Published 2 December 2026 7:28 pm
 
@@ -576,7 +576,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 本地旅行社 Flight Centre 表示，正對與第三方訂房供應商的網絡事故作出調查。
 
-![People walk past the glass-fronted entrance of a Flight Centre travel agency, with illuminated signage and holiday advertisements visible inside the store.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F3d9712b%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4852x2729%2B1%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fd7%252F70%252F1d13f03c47aab66cb30017e3f839%252F20250826113526941460-original.jpg%26imwidth%3D1280&q=75)
+![People walk past the glass-fronted entrance of a Flight Centre travel agency, with illuminated signage and holiday advertisements visible inside the store.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd7%2F70%2F1d13f03c47aab66cb30017e3f839%2F20250826113526941460-original.jpg&q=75)
 
 Published 27 November 2026 8:00 am
 
@@ -616,7 +616,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-![Untitled.jpg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F8461342%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1280x720%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F74%252Fd6%252F1a05218b497e921f1500b783a623%252Funtitled.jpg%26imwidth%3D1280&q=75)
+![Untitled.jpg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75)
 
 Published 20 August 2026 3:04 pm
 
@@ -658,7 +658,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 被譽為中國「國車」的紅旗車，預計明年初在澳洲銷售，長遠目標是一年全澳銷量達到 30,000 輛，力求「超越特斯拉 (Tesla)」。
 
-![Sri Lanka Politics](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F218e5de%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F711x400%2B44%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fdrupal%252Fyourlanguage%252Fpublic%252Fbrand_new_cars.jpg%26imwidth%3D1280&q=75)
+![Sri Lanka Politics](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbrand_new_cars.jpg&q=75)
 
 Published 18 August 2026 2:31 pm
 
@@ -700,7 +700,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 澳洲前駐華大使表示，澳洲與中國不太可能建立真正的夥伴關係。
 
-![An Australian flag and a Chinese flag in front of a mural showing the Great Wall of China.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F1c1360d%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4241x2386%2B483%2B1455%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F19%252Fc4%252F4a85d127441c843520f7d3d8e9a8%252F20250715113172153530-original.jpg%26imwidth%3D1280&q=75)
+![An Australian flag and a Chinese flag in front of a mural showing the Great Wall of China.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F19%2Fc4%2F4a85d127441c843520f7d3d8e9a8%2F20250715113172153530-original.jpg&q=75)
 
 Published 10 August 2026 10:54 am
 
@@ -752,7 +752,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 工黨全國大會發生政治風波。受邀出席的中方代表發現台方也在場後，即刻離席。
 
-![ALP NATIONAL CONFERENCE](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fa89ff3e%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F8256x4644%2B0%2B430%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fad%252F66%252F2a714b584b02adc0c2b50c6623b0%252F20260723141714409276-original.jpg%26imwidth%3D1280&q=75)
+![ALP NATIONAL CONFERENCE](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fad%2F66%2F2a714b584b02adc0c2b50c6623b0%2F20260723141714409276-original.jpg&q=75)
 
 Published 27 July 2026 3:44 pm
 
@@ -790,7 +790,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 澳大利亚多地遭遇酷热天气，本周末高温仍将持续，短期内难见明显缓解。
 
-![Bathers take refuge at Surfers Paradise beach on the Gold Coast during hotter than average conditions in South East Queensland, Monday, December 5, 2005.The state government today issued a heatwave alert for the greater Brisbane area predicted temperature](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2Fc323fca%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F704x396%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252Fdrupal%252Fyourlanguage%252Fpublic%252Fqueensland.jpg%26imwidth%3D1280&q=75)
+![Bathers take refuge at Surfers Paradise beach on the Gold Coast during hotter than average conditions in South East Queensland, Monday, December 5, 2005.The state government today issued a heatwave alert for the greater Brisbane area predicted temperature](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fqueensland.jpg&q=75)
 
 Published 5 December 2026 10:00 am
 
@@ -820,7 +820,7 @@ Share this with family and friends
 
 雪梨邦迪恐襲震驚全澳，事件發生近一年後，有 15,000 人將聚首邦迪海灘，共同走上療癒之路。
 
-![A Rabbi lights a Hannukah candle outside with pine trees in the background and a cloudy but clear sky.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdims4%2Fdefault%2F160868a%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F2999x1687%2B0%2B0%2Fresize%2F1280x720%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%252F30%252F8c%252F39c4f08d4898935716d6f14e5593%252F20261204160207999720-original.jpg%26imwidth%3D1280&q=75)
+![A Rabbi lights a Hannukah candle outside with pine trees in the background and a cloudy but clear sky.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F30%2F8c%2F39c4f08d4898935716d6f14e5593%2F20261204160207999720-original.jpg&q=75)
 
 Published 6 December 2026 10:15 am
 

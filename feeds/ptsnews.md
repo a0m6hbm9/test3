@@ -942,7 +942,7 @@ AI潛在的風險，也可能危及國家安全。英國軍情六處首長梅特
 
 財政部公布2027年5月報稅新制，除每人基本生活費調高至22萬元外，包含綜所稅免稅額及扣除額，以及遺贈稅免稅額等均同步調高。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303994%2Fconversions%2F01M95963J90TC91BGPK5M1YA8D-webp.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303994%2F01M95963J90TC91BGPK5M1YA8D.webp&q=75)
 
 輝達執行長黃仁勳因婚外情捲入國安危機，他4日出席美國參議院聽證會時坦言，自己確實認為有搭載輝達晶片的電腦流入中國，同時也回應更多與黃樂婚外情細節。
 
@@ -2090,7 +2090,7 @@ NASA控制中心人員宣布，「距離17公尺，洞察號準備迎接著陸�
 
 環境部昨（3） 日公布《2026台灣家庭剩食行為研究》報告，調查結果顯示，全台家戶年平均丟棄約53公斤食物，相當於浪費106個便當、損失超過萬元。至於造成家庭剩食的三大主因，則分別為「放到過期」和「買太多」和「未妥善保存」。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303875%2Fconversions%2FzADSQD49H01xzUzdBci408kucXdrpP7l9koxJZoW-cover_lg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F303875%2FzADSQD49H01xzUzdBci408kucXdrpP7l9koxJZoW.webp&q=75)
 
 環境部3日公布《2026年台灣家庭剩食行為研究》，發現全台家戶1年平均丟棄約53公斤食物，相當於一年浪費106個便當、損失超過萬元。
 

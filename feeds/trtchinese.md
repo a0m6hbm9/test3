@@ -2318,6 +2318,12 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 
 由于实施种族灭绝的以色列自2023年10月起发动种族灭绝袭击，加沙超过80%的建筑被毁或受损。在约有220万巴勒斯坦人居住的加沙，超过150万因杀人凶手以色列的袭击而被迫流离失所的巴勒斯坦人，正住在临时搭建的帐篷里艰难求生。
 
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
+
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 ![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
@@ -2355,12 +2361,6 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 ![第一夫人世界残疾人日致辞](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b113727d52c4d84bbfacd3d%2Foriginal%2Fae409f38-87c6-4a4b-be13-48393ef9a8a7-1796290343551.jpg&q=75)
 
 ![11个月国防工业出口收入达93亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F07%2F6a4cc7b777ae194ae6330284%2Foriginal%2F8f22e123-ccb3-4407-b8a7-c5ba0df47b46-1783416759464.jpg&q=75)
-
-![沙特遭导弹袭击 4人受伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F03%2F6b110ff00db52e6ccb7f7319%2Foriginal%2F8eb5a4dc-42cc-4310-91ff-a9f2289602a7-1796280304208.jpg&q=75)
-
-![法国银行遭遇网络攻击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b1039d716a1426db9e5e662%2Foriginal%2Fad57adde-d1bb-45cd-9caf-12e568089f3d-1796225495748.jpg&q=75)
-
-![外交部长菲丹出席了北约外长会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F22%2F6a10b8c4d57f6b2c1b7d032a%2Foriginal%2Fea038f28-0e61-41c8-bd7e-145e7bbca915-1779480772931.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 加沙地带12个帐篷营地被淹没](https://www.trtzhongwen.com/article/4f871b3a8c45)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -3016,12 +3016,6 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 
 记录中提到，伦敦和巴黎希望将乌克兰冲突至少延长至2029年。
 
-![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 ![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
@@ -3043,6 +3037,12 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 ![第一夫人世界残疾人日致辞](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b113727d52c4d84bbfacd3d%2Foriginal%2Fae409f38-87c6-4a4b-be13-48393ef9a8a7-1796290343551.jpg&q=75)
 
 ![11个月国防工业出口收入达93亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F07%2F6a4cc7b777ae194ae6330284%2Foriginal%2F8f22e123-ccb3-4407-b8a7-c5ba0df47b46-1783416759464.jpg&q=75)
+
+![沙特遭导弹袭击 4人受伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F03%2F6b110ff00db52e6ccb7f7319%2Foriginal%2F8eb5a4dc-42cc-4310-91ff-a9f2289602a7-1796280304208.jpg&q=75)
+
+![法国银行遭遇网络攻击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b1039d716a1426db9e5e662%2Foriginal%2Fad57adde-d1bb-45cd-9caf-12e568089f3d-1796225495748.jpg&q=75)
+
+![外交部长菲丹出席了北约外长会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F22%2F6a10b8c4d57f6b2c1b7d032a%2Foriginal%2Fea038f28-0e61-41c8-bd7e-145e7bbca915-1779480772931.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 俄罗斯安全委员会副主席梅德韦杰夫对3个国家发出核打击威胁](https://www.trtzhongwen.com/article/2e871ac5ae9f)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 

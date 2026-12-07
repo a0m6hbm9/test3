@@ -42,7 +42,7 @@ Corey Hannett has told the royal commission he has no memory of threatening to w
 
 *2026-12-07｜Tabarak Al Jrood and Lauren Smith*
 
-Hundreds of people are without power with spot fires igniting across Perth as the city sweltered through its hottest day since February.
+Thousands of people were left without power and spot fires ignited across Perth as the city sweltered through its hottest day since February.
 
 > 原文出處：[Fires and power outages across Perth as city records hottest day since February](https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

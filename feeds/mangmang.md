@@ -26,7 +26,7 @@
 
 小月的亲戚多年前申请大马政府推出的“第二家园签证”（MM2H），并定居吉隆坡。来马读硕士前，她先到亲戚家住了一个月，体验这里的生活，才发现大马其实相当安全。原先从新闻里得来的印象，有了可以对照的生活经验，但对大马华人身份认同的认识，却是走出了吉隆坡的中国超市、中国餐厅后，进入了校园才明白。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21QBFW%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fca5d2ad9-b5aa-4323-935f-c2beb6c2446e_2048x1542.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca5d2ad9-b5aa-4323-935f-c2beb6c2446e_2048x1542.jpeg&q=75)
 
 根据大马政府2025年的统计，共有 1万803名 中国人获得第二家园签证，是人数最多的国家，而在大马的中国籍专业人士 有3万679人 ，加上今年在马留学的中国学生至少8万人，在大马生活的中国人已逾12万人；马来亚大学中国研究所饶兆斌所长推估，至少 有15至20万中国人 在大马。
 
@@ -44,7 +44,7 @@
 
 柏翰高中最后两年经历疫情封城，希望大学阶段能到海外生活；他在知乎搜寻留学资讯时注意到大马，而厦门大学马来西亚分校就是他目标，但因高考时没能发挥最好的状态而落榜。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21uQTr%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff55f18e5-4fb6-4977-819b-b2032d3ec1d9_736x490.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff55f18e5-4fb6-4977-819b-b2032d3ec1d9_736x490.jpeg&q=75)
 
 大马作为东南亚高等教育枢纽，共有十一所外国大学分校，其中厦门大学大马校区，是中国大学在海外的第一所分校，而中国公民只能以高考成绩报读。
 
@@ -68,7 +68,7 @@
 
 在《给阿嬷的情书》热映之前，中国社媒上早已充斥着大马华人热爱中华文化，或褒扬东南亚华人的祖籍情结等内容。一些中国留学生确实也因文化的亲近性而能与大马华人打成一片，但有时朋友的一句话，被提醒自己与他们的差异。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21cGDR%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F255cac8e-103e-4371-944a-2e7df2a07524_375x500.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F255cac8e-103e-4371-944a-2e7df2a07524_375x500.png&q=75)
 
 来自黑龙江的本科生小雨，虽和本地华人朋友的交往如胶似漆，但仍会在某些时刻，被提醒自己也是“中国人”的一部分。
 
@@ -216,7 +216,7 @@
 
 这几个星期，他带着相机，陆续拍摄被封锁的校园、人们游行的街头标语、现场留下的冲突对抗后的街景等现场，但随着活动张力逐渐升高，海内外媒体报导也大量增加，尤其针对游行中的暴力冲突画面，让他逐渐有些疲劳。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%211yi4%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F76c896d7-5a22-4561-b277-13aa55b303ad_2048x1366.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76c896d7-5a22-4561-b277-13aa55b303ad_2048x1366.jpeg&q=75)
 
 “一开始我几乎到现场都会拍照片，但到后面自己也觉得有些疲劳了，像是自己在消费这些画面。”他说。
 
@@ -250,7 +250,7 @@
 
 “那天在国家广场（Place de la Nation）的游行，是我第一次参加。（游行）由大学生组织，我们一起走往国家广场，中间很多其他的支援者加入，大家自发组织唱歌、跳舞，然后还有管弦乐表演，开个小演唱会，像party一样，气氛真的很快乐、很平和。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-L-M%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd1c67743-c753-4e76-a2af-aae10b8e95ae_2048x1366.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd1c67743-c753-4e76-a2af-aae10b8e95ae_2048x1366.jpeg&q=75)
 
 但当队伍走到游行终点国家广场的时候，法国的防暴警察（Compagnies républicaines de sécurité，CRS）出现了。
 
@@ -262,7 +262,7 @@ Bolona等了一阵子，决定跟着一些拎着行李箱的人，假装成游�
 
 此外，她也听见记者跟路人说话，讨论警察是否刻意隐藏识别身分的数字名牌（RIO）。 “他们告诉我，站在外面、对着普通群众的警察，他们的名牌是露出来的，但对着里面，在包抄学生的那群警察，却故意把名牌遮挡起来。这也是违法的。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21peJL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd2024552-fc2f-49dc-9451-bc70978c53c6_1536x2048.jpeg&q=65)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2024552-fc2f-49dc-9451-bc70978c53c6_1536x2048.jpeg&q=70)
 
 当天她的现场观察，部分也被《路透社》记者 拍摄记录 了下来。
 
@@ -344,7 +344,7 @@ Bolona也同样观察到，亚裔作为抗议参与者，似乎往往因为“�
 
 她也第一次吃到了催泪弹，满天的烟雾弥散，只听到更多的催泪弹落下来，打中了一辆车，车子随即起火，车子旁是一栋建筑，随后房子也烧了起来。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TL_N%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7e0a290f-a7f3-479c-8574-1a3ec25bd901_2048x1366.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7e0a290f-a7f3-479c-8574-1a3ec25bd901_2048x1366.jpeg&q=75)
 
 “我的人生可能从来，没有见过这么吓人的状况。我完全僵住了，看到一栋建筑，它一下子就开始起火，开始烧，我当时甚至在想，万一里面还有人怎么办。那应该是我第一次看到这么大的、失控的暴力。”
 
@@ -366,7 +366,7 @@ Bolona也同样观察到，亚裔作为抗议参与者，似乎往往因为“�
 
 “我也延伸出了一系列的疑问。比如当前的政治气候、比如接着要来的法国大选、还有整个欧洲当前的状态，都被这些一个一个的问题牵动。我觉得，自己好像从这件事之后，慢慢打开一连串的疑问。也有好多常识，是我以前完全不知道的。比如法国为什么喜欢街头斗争、比如现在法国是第五共和国，梅朗雄（Jean-Luc Mélenchon）提出的法国第六共和国又是什么概念。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YuQX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fbe20f698-17b7-40ab-bc75-b7ff4040d31b_1536x2048.jpeg&q=25)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbe20f698-17b7-40ab-bc75-b7ff4040d31b_1536x2048.jpeg&q=30)
 
 以前在中国国内，宋一多少觉得自己没有机会建立政治参与的路径。不过在巴黎目睹了一场又一场示威的发生，她开始将眼前的经历与原本陌生的政治概念连结起来。
 
@@ -388,7 +388,7 @@ Bolona也同样观察到，亚裔作为抗议参与者，似乎往往因为“�
 
 “他本就为了在中国做生意充满不确定性，才带着一家人来到日本，却又因为日本的签证政策变动而不得不面临新的身份危机。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21KqaF%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fbccabdcb-7b00-493f-9c81-9db0050c19f2_1200x630.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbccabdcb-7b00-493f-9c81-9db0050c19f2_1200x630.png&q=75)
 
 提示：本文字数约8500字，阅读约需13分钟。
 
@@ -560,9 +560,9 @@ BS认为，日本对外来居民一直不友好，根源之一在于“它在法
 
 今年8月13日，有网友“risealtto”在Threads上贴出女巫店的餐饮品项，称这份菜单“大概是全台第一恶的餐酒馆，这家店在女书店楼下，详情我不清楚但应该跟女书店关系很深”。其中对于菜单的评价，引起争论。不过，由于该帐号与贴文目前已因不明原因消失，本文仅能以摘述方式呈现。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21wrXu%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F331e5db2-830c-451d-8947-3e737e7a60a4_1852x2048.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F331e5db2-830c-451d-8947-3e737e7a60a4_1852x2048.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21VbMJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff6a164fd-fdf4-4d69-ba29-e326a1b89526_1852x2048.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6a164fd-fdf4-4d69-ba29-e326a1b89526_1852x2048.jpeg&q=75)
 
 网友“risealtto”指称的“恶心菜单”，在原讨论串与相关支持者的脉络中，特别被点出“不舒服”的原因，在于场馆将餐点名称藉由谐音，发想出大量的性隐喻。例如：香肠大奶面（香肠奶油意大利面）、随狗插（水果茶）等，被网友们指认为是以“羞辱女性”为目的的“辱女词”。
 
@@ -656,7 +656,7 @@ BS认为，日本对外来居民一直不友好，根源之一在于“它在法
 
 这场源于香港的命名运动，很快跨越了地域的界限。1992年，第29届台湾金马影展破天荒地设立了同志专题，在策展人黄翠华的邀请下，林奕华将“同志”一词正式引介到台湾。那一年的金马影展节目单上，“同志”二字铺天盖地：“同志反攻”、“新同志电影”、“同志！实验！！”、“同志上路”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21RpiM%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F16bbc022-9fb4-4c46-abde-b98bcff4e28c_2048x1847.png&q=30)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16bbc022-9fb4-4c46-abde-b98bcff4e28c_2048x1847.png&q=35)
 
 当时的台湾社会正处于1990年野百合学运后的民主转型期，新的公共空间正在打开，同性恋社群也开始从隐秘的私人网络走向校园、出版与文化现场。祁家威早于1986年便已公开出柜争取平权；1993至1994年间，《爱福好自在报》、《女朋友》等女同志刊物相继出现。在两岸三地频繁的文化互动与港台学者的理论引介下，“同志”一词迅速在台湾社群中落地生根，取代了带有医学病理色彩的“同性恋者”。
 
@@ -712,9 +712,9 @@ BS认为，日本对外来居民一直不友好，根源之一在于“它在法
 
 2014年第一版《酷拉时报》刊文《人人都是美少女： “美少女战士拉拉”论辩始末》回顾了这场论辩，争论最初围绕“同性恋是否天生”展开，但很快超出了性倾向成因本身。支持先天论者担心，如果承认性倾向可能流动，便可能为扭转治疗和强制矫正留下空间；酷儿论的支持者则指出，酷儿并不简单等于“后天论”，也不否定一些人将性倾向体验为稳定和先天的事实。它质疑的是：性少数的平等，是否必须建立在“无法选择、无法改变”的科学证明之上。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Tq4A%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe3c586fa-652d-4fcc-bf47-970600a79473_510x733.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3c586fa-652d-4fcc-bf47-970600a79473_510x733.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21jy68%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F002102ef-943e-42c2-8e81-81ec9117f96b_511x697.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F002102ef-943e-42c2-8e81-81ec9117f96b_511x697.png&q=75)
 
 这背后也是对运动策略和目标的不同理解。一部分行动者认为，强调同性恋与异性恋一样稳定、健康，也同样向往婚姻和家庭，是当时争取社会接纳与法律权利的有效策略；另一些行动者则担心，当先天论和婚姻平权成为主要甚至唯一的运动语言，那些更流动的情欲经验、不进入婚姻的人，以及双性恋、跨性别者和其他性/别异见者，可能难以在其中找到位置。
 
@@ -784,7 +784,7 @@ ANTRA澳纽彩盟的小伙伴们正在这里举行一年一度的华人酷儿春
 
 数百位来自中国、香港、台湾、新加坡、马来西亚、澳大利亚等地的酷儿汇集于此，普通话、粤语与英语在交谈中彼此交织。TA们不分族裔、不分国别，一起在这里庆祝新年。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%216Qfh%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F290e71f2-d27f-4705-86f3-72300086bfff_2048x1365.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F290e71f2-d27f-4705-86f3-72300086bfff_2048x1365.jpeg&q=75)
 
 这场春节联欢会是Theodore最喜欢的活动。他和男友支了一个卖食物和饮料的摊位。站在摊位后，他看着人群里许多亚裔酷儿情侣自然地牵手、聊天、拍照。在这里，TA们不必应付国内过年时亲戚的催婚，也不会有一个人在海外过年的孤独。他感叹，“在海外，酷儿群体一起过春节很快乐、自在，而且大家都是类似的文化背景。”
 
@@ -884,7 +884,7 @@ Cedric被这句话激怒了。 那时群里已经聚集了一千多人。他看�
 
 随着与二三代移民酷儿群体的接触加深，Bell受到TA们的启发，开始在澳洲重新了解中国文化，试图用自己的经验解读和定义它。TA还把“重新定义华人文化”这个概念融入了ANTRA的活动当中。蛇年澳洲Mardi Gras骄傲节时，Bell将游行方阵的主题定为伏羲和女娲。TA认为，这两位人首蛇身的创始者既不是完全的人，也不是纯粹的野兽，可以象征一种“超越二元、游走边界、流动共生的存在”。TA觉得，“TA们就像酷儿一样，能够在旧有框架的裂隙中开辟新的叙事，不循既定方向，却孕育出无限的可能。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%210rC8%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F797ae72f-6e1e-4634-a0a1-6a0cb6f60ac6_2048x1365.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F797ae72f-6e1e-4634-a0a1-6a0cb6f60ac6_2048x1365.png&q=75)
 
 马年华人酷儿春节联欢会时，Bell则从山海经里找了许多关于马的形象的神兽，并把它们“酷儿化”。在TA看来，这是一种夺回叙事主权的方式。在意识到自己有权定义华人文化之后，TA便投入其中： 将从前别人用于控制自己的武器，用于赋权和解放自己，也赋权和解放别人。
 
@@ -916,7 +916,7 @@ Cedric被这句话激怒了。 那时群里已经聚集了一千多人。他看�
 
 *2026-08-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%211Gfq%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fca307569-9bcc-4584-93eb-7df81e4f8ac4_1200x630.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca307569-9bcc-4584-93eb-7df81e4f8ac4_1200x630.png&q=75)
 
 提示：本文字数约7300字，阅读约需15分钟。
 
@@ -1052,7 +1052,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 对于连续三晚来到现场的志愿者张月来说，2026年6月重庆的这次反虐待动物集会，既像是一次“春游”，又像是一场发生“在不恰当地方的聚会”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21FNgE%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5a2f41e8-feb7-4c23-b324-76693548fc75_1024x773.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a2f41e8-feb7-4c23-b324-76693548fc75_1024x773.jpeg&q=75)
 
 6月10日晚是集会活动的第四夜，也是志愿者聚集人数最多的时刻。据所有受访者所说，现场氛围十分平和。张月提到，许多人都在主动维持秩序，“有人坐着无聊，干脆开始捡地上的烟头；有人自发地拿着一个大垃圾袋走过来，主动帮我们收走垃圾，保持场地整洁；有人怕大家被蚊子咬，专门拿着花露水来一个个喷好。”此外，还有人主动切西瓜、分发零食饮料或牛肉粉。不少人也带着自家宠物狗来到现场。张月感叹：“如果不是有保安和警车在一旁，我们看起来真的只是坐在一块撸狗乘凉聊天的陌生人而已。”
 
@@ -1070,7 +1070,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 社交媒体平台Threads的多条帖文显示，6月11日凌晨三四点左右，现场来了数百名警务或保安人员，将在场的人抓上大巴车。6月11日白天，现场便拉起数面铁围栏，并有大量便衣看守。其中一面铁围栏贴有告示，上称：收到居民反映有不明异味，拟对该区开展安全隐患排查工作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21ZkoJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F50207663-8f68-4fb0-9839-2477acdf4869_828x822.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50207663-8f68-4fb0-9839-2477acdf4869_828x822.jpeg&q=75)
 
 根据社媒传言，不少被捕者已于11日白天被放归。但许多曾表示参与过重庆集会的社交平台账号目前已显示不可见，也有帖主后续发帖称自己被国安传唤。
 
@@ -1090,11 +1090,11 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 而冯宇发现，来到现场的人很多是出于“保护家里宠物”的心态，人们会聊到家里有狗，为了以防类似的事情发生在自己的宠物身上，所以一定要发声。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%216lMd%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6e55a86a-3c57-4daa-83b7-e822aa8c9384_640x846.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e55a86a-3c57-4daa-83b7-e822aa8c9384_640x846.png&q=75)
 
 在TA们看来，人们的行为更多出自一种朴素的正义感，而非政治性的目的。王蓉蓉说，即使到了现场，大多数人也没有作出任何政治性的表述，只是“在场”，或“看热闹”。曾经在海外留学、见过“正经”的抗议现场的她，甚至觉得一度感到“无聊”。对她来说，那些抗议活动有组织、有需求，但重庆现场非常“peace”，这和她见过的政治性集会完全不同。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21h2EP%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F630529c5-abb2-485b-8022-ddd2d3e61013_634x466.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630529c5-abb2-485b-8022-ddd2d3e61013_634x466.png&q=75)
 
 在这样一群人中间，动保志愿者的目标始终最为明确。张月在现场遇到了另一个遛狗的朋友，这位朋友的狗也被李某“领养”走了，是受害狗之一。这两天她几乎全程都在，肉眼可见地疲惫。在人们窸窸窣窣的低声交谈中，张月得知了更多细节：有自称是小区业主的男子说，李某早年就有过虐狗前科，也报过警，但是没用。
 
@@ -1118,7 +1118,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 晚上11点，张月再次到达现场，此时小区已被团团围住，人们高喊“放人”。她挤不进去，只觉得人声嘈杂、诉求不一。她告诉莽莽记者，现场“很混乱”。人群中既有因警察打人而赶来的，也有前来围观的附近住户，入口被堵得水泄不通。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21GADz%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc0cf8b01-9027-48ce-8b2d-f0810a4196b7_811x541.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0cf8b01-9027-48ce-8b2d-f0810a4196b7_811x541.jpeg&q=75)
 
 张月并不清现场群众与人群之间的矛盾为何持续激化，又是被谁激化的。她只听说是因为下午参与打人的警察在想要离开时现场被人群阻拦，双方发生推搡，于是情绪再度被点燃。
 
@@ -1156,7 +1156,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 在隐去身份的同时，警方也在持续记录场人员的面部特征。据张月回忆，8日晚就有两个便衣在庭院外的公路上停了一辆车，车顶架着摄像头对着人群拍。10日晚，王蓉蓉也发现小区对面小学的平台上，警方架设了摄像头，正在远距离拍摄人群。她说，“有个大哥，他手机摄像头可以放大很多倍，拍到对面两三层楼高的一个平台的小学，有两个黑衣服的男的在调试摄像设备，”那些警方人员完全隐藏在黑影里，肉眼几乎看不到。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21B3Zt%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fef7088ef-78e4-4953-9956-4cfae74d2702_990x1153.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef7088ef-78e4-4953-9956-4cfae74d2702_990x1153.jpeg&q=75)
 
 张月还注意到，一直有便衣在人群里偷听交谈，有些“特别明显”。“穿一身黑，背一个安德玛的包，假装打电话（实际在拍人），转来转去，走到我们旁边的时候扫视我和我朋友，感觉TA们都没有在装。”她觉得很好笑，“就是房间里的大象，大家都心知肚明（彼此）是谁。”
 
@@ -1190,7 +1190,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 线下声援也随之展开。据 李老师帖文 及社交媒体上流传的多张照片，各地动保行动者与商户投放了以遇害犬只“旺旺”母子为主题的公益海报与平面广告，投放地点包括杭州、郑州、厦门、纽约等地的数字大屏。7月13日， 香港旺角 的广告屏为“旺旺”母子亮起。 根据媒体报道 ，荧屏上用简体中文和英文写着“Stop Animal Abuse 弱小亦有尊严，生命不容伤害”，广告底下则以黑字写上“请持续关注事件，推动动物保护立法”，并配上狗妈妈“旺旺”和幼犬的图像。两日后，台北士林夜市上，也有热心人士为“旺旺”母子投放公益广告。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21A0sX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7c1284e5-8f92-473c-b29c-c075d923a6ba_902x1152.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7c1284e5-8f92-473c-b29c-c075d923a6ba_902x1152.png&q=75)
 
 根据 Asian One 报道 ，有志愿者在Change.org 上发起了一项为受虐小狗伸张正义、敦促当局出台动物保护法的 请愿活动 。请愿书中写道：“旺旺和她的小狗们遭受了巨大的痛苦，但她们的遭遇可以成为持久改变的催化剂。” 截至7月18日，该请愿书已获得超过52000人签署。
 
@@ -1216,7 +1216,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 下面还有一行小字：“大家都要平安”，旁边画有一颗小红心。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-iEc%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F596d8b41-b4c3-4e81-8951-0f54c2f50d95_2038x1204.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F596d8b41-b4c3-4e81-8951-0f54c2f50d95_2038x1204.png&q=75)
 
 早在三个月前，隔壁街的另一家独立书店“一拳书馆”，店主庞一鸣在3月24日被香港国安处以涉嫌违反《维护国家安全条例》下的“明知而出售具煽动意图的刊物”罪，上门搜查拘捕。被捕后，铁闸门外，同样是“突发事故，休息一天”。
 
@@ -1230,7 +1230,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 记者两年前曾在猎人书店访问过店长黄文萱，当时的她便展现出敏锐的“挣扎美学”。面对日益狭窄的生存空间，她与许多年轻一代的香港人一样，开始熟练地“玩梗”。他们用网络次文化、动漫符号来包裹政治现实，将沉重的打压转化为游戏术语：政权的突袭搜查是“扣血”，如今暂停营业是去 “练级” 。当政府信誓旦旦地称香港已经“由治及兴”，书店则把自己的书展定名为“由字及兴”。六四三十五周年，书店玻璃的贴纸则换成剧作家庄梅岩六四戏剧的书名“5月35日”，并用一块红布遮盖。在压抑的气氛中，这种戏谑的幽默，实则是智慧的周旋和强韧的心理防御机制。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%2151vw%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fbc8c4d64-4814-4702-bb28-fbc23dbda954_480x360.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc8c4d64-4814-4702-bb28-fbc23dbda954_480x360.jpeg&q=75)
 
 “我未去到愚勇的地步啦，我希望自己有得守有得攻。”面对无处不在的“地雷”，她坦言自己并非无所畏惧。在敏感的日子，她也会选择退一步，不特意去冲那条看不见的红线。“比如六四，之前有其他店铺因为在IG上放蜡烛照片而被找，其实我们也有买，只是不会特意放上IG。既然已经知道这个地雷在这里，我也不会特意去踩。”
 
@@ -1252,11 +1252,11 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 小青和她的朋友还寄了其中一张明信片给李翘楚，一名在2021年被山东警方秘密带走并刑事拘留的人权行动者。她引了香港填词人黄伟文2014年在谢安琪的歌《家明》中的歌词，“浪漫愿他不要改所信是模糊，仍肯冀待，谁愿意为美丽信念坦克也震开。翘楚姐姐，我们爱你，加油！好好吃饭，好好睡觉，早日自由。”——她知道这张卡片不会被送到李翘楚手上，但她至少想让审查者看到。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213iPk%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1e519601-0543-4aaf-adc5-1023c43ae003_960x1280.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e519601-0543-4aaf-adc5-1023c43ae003_960x1280.jpeg&q=75)
 
 最触动小森的一张卡片是，“Be a patriot”被翻译成了“爱自己的地方”，对她来说一个爱国者的宏观叙事被转变成了具体可见的“自己的地方”。这让她瞬间突然有种莫名的连接感，“有这样一群人，爱真相，爱人类，爱一群人类有深切连结的土地。”她选的另外一张卡片是，“别放弃闲话家常。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212KrO%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3e86b0e5-d528-4f6f-86a1-2e3b94c7243f_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e86b0e5-d528-4f6f-86a1-2e3b94c7243f_1600x1200.jpeg&q=75)
 
 小森虽然身为北方人，但因为父母喜欢听广东歌看港产片，从Beyond、罗大佑，到当下的何韵诗，香港文化也成为塑造了她的审美的一部分。就在店长被捕的6月，她还特意到香港观影，同时特地到访猎人书店。她“胆粗粗”的和身边的香港朋友学了不少广东话，但是到书店的时候又怕紧张说不利索，又怕讲普通话店长不欢迎，在书店里当了好久哑巴。熬到结账，她只说出一个“咩”字，而“不出乎意料但是依然好幸福”的是，店长立马转成了普通话和她交谈。
 
@@ -1268,7 +1268,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 “其实，那只花猫是隔壁街坊店铺来串门的。”记者告诉她们。几天后书店重开，那只猫，仍旧如常来串门。猎人书店一直都是这个社区的一部分。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Bedn%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe79d3617-ceed-4933-9466-7b64250aad0a_1918x1438.png&q=45)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe79d3617-ceed-4933-9466-7b64250aad0a_1918x1438.png&q=50)
 
 “我花很长时间在里面看书，因为带不回去。”自称是“饿鬼”的Pno她感觉在猎人总是吃不饱，拿着里面的书胃口大开如饕餮——“我一直很感激能在那里有看见某些printed materials的机会，华语还可以这样排列在我眼前。”
 
@@ -1308,7 +1308,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 7月7日，两位店长被扣押两周后，猎人书店重开。店面的橱窗上，仍留有被撕去的“罕见但也许还有”贴纸痕迹。取而代之的，是用粉红色便利贴贴成的一个大红心，只不过这个红心只剩下四分之一的血量。这大概就代表书店被“扣血”后的状态。 书店的社交媒体又报了平安 ——这是近年香港被捕者被释放后很经常的一个动作，当然这个“平安”并不代表无事发生，他们未来可能仍要经历漫长的保释候查、甚至进入司法程序。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21ObS0%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F927cbe8c-7ffa-4cb4-8b8a-6cedc1e170d5_1930x1442.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F927cbe8c-7ffa-4cb4-8b8a-6cedc1e170d5_1930x1442.png&q=75)
 
 面对“平安就好”、“没事就好”的留言，店长在社媒上有些自嘲的问：“我现在看来的情况像是平安／没事吗？”
 
@@ -1326,7 +1326,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 从武汉大学开放争议到“大学高中化”，校园开放之争背后，是青年对大学、安全与自由的不同想象。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21xw_I%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2e9f1641-3b09-4ce8-97ad-72c6f7648920_1200x630.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e9f1641-3b09-4ce8-97ad-72c6f7648920_1200x630.png&q=75)
 
 提示：本文字数约4700字，阅读约需7分钟。本文为评论作品，平台仅进行事实核查，不干预作者观点。
 
@@ -1394,17 +1394,17 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 而将本作翻译成英文的译者金翎在发表获奖感言时也说：“2022 年，俄罗斯入侵乌克兰时，我做了明确的决定：在可预见的未来，不再无差别地翻译任何华语作品，而只翻译来自台湾的创作。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MN2X%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F27c97122-b3e3-4525-934e-b8d5c909508e_1672x941.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F27c97122-b3e3-4525-934e-b8d5c909508e_1672x941.png&q=75)
 
 《台湾漫游录》这本翻译过程中刻意保留了台湾多文化、多种族现实的小说，将一个发生于日本殖民时代、味道丰富的故事，带到国际读者眼前。但伴随着掌声而来的，也有争论。作者杨双子的同志身份、鲜明的政治立场，书中两位女性角色之间的情感，以及小说对日治时期台湾的书写，都使这本书在获奖后成为公共讨论的焦点。尤其是，当一部小说把日本殖民时期的台湾写得如此细腻、丰富，甚至在带有亲密与朦胧时，它也不可避免地触碰到一个长久存在的“历史禁区”：台湾应该如何书写自己的日治记忆？
 
 在海外 Threads，以及知乎、豆瓣等中文社群平台上，有人批评《台湾漫游录》中两位主角的情愫带有“恋殖”“媚殖”之嫌，认为小说把殖民者写得太好；也有人将它简化为“女同文学”或“轻小说”，质疑它是否配得上国际文学奖；还有人​​直接把批评指向杨双子的政治立场。 激动、鼓舞、质疑与不安同时浮现，也让一个更基本的问题变得清楚：这究竟是怎样一部作品？为什么它能在获奖之后，激起如此多层次的波澜？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21sKJb%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc0af3514-d487-46ba-b568-5d7440b3d936_1086x1448.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0af3514-d487-46ba-b568-5d7440b3d936_1086x1448.png&q=75)
 
 《台湾漫游录》的故事并不复杂，讲述一名日本女作家“青山千鹤子”，于1938年受邀至殖民地台湾旅行。青山千鹤子爱吃，但她很快发现，在台湾的日本人无法带她品尝道地的台湾美食，直到她遇到了神秘的台湾人通译王千鹤。王千鹤举止优雅，恭谨有礼，对青山千鹤子的吃喝愿望有求必应。青山千鹤子在王千鹤引领下，游历台湾各地、遍尝美食。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21oLcd%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3ca99a88-1ffc-4ab1-a07e-b3a76bba5546_1448x1086.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ca99a88-1ffc-4ab1-a07e-b3a76bba5546_1448x1086.png&q=75)
 
 青山千鹤子倾心于总是满足她任性愿望的王千鹤，说“我视小千为挚友”。王千鹤也对青山千鹤子的愿望来者不拒，甚至就连矢志“不做菜给日本人”的传奇总铺师，王千鹤也替青山千鹤子争取到饱餐一顿的机会。但青山千鹤子心中完美的王千鹤，却始终带着有距离的“能面”（能剧中的少女面具）。故事后段，能面无以为继，青山千鹤子与王千鹤的暧昧关系无端破裂。青山千鹤子失落、困惑，最终在一次与他人的谈话中，得知了自己的“盲点”。但青山千鹤子并未有机会与王千鹤真正和解，她回到日本后，写下了《台湾漫游录》。
 
@@ -1414,7 +1414,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 和台湾已有的日治背景小说相比，《台湾漫游录》没有明写殖民者的罪恶与被殖民者的反抗，仿佛只是两名女子优雅愉悦的聊天吃喝。但这些吃吃喝喝远没有那么简单，就像两位女子的感情，也没有那么简单。在本书由虚构人物新日嵯峨子撰写的（伪）推荐序中就已经点出，本书纠缠着的核心，是殖民者与被殖民者之间的权力不对等。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-dqa%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6d7b54a7-08ec-4982-9a91-52aa4860a0fc_1024x731.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d7b54a7-08ec-4982-9a91-52aa4860a0fc_1024x731.png&q=75)
 
 《台湾漫游录》也没有“不文学”。以小说写作技巧来说，《台湾漫游录》娴熟而功力深厚。角色塑造鲜明，对话鲜活而环环相扣。作者杨双子写言情小说出身，“角色”与“对话”正是她的看家本领。青山千鹤子莽撞积极，有主见也有盲点，王千鹤恭敬委婉，不善拒绝也不会直言，两人的对话皆不断重复其角色特性，使角色更加鲜明。
 
@@ -1446,15 +1446,15 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 但以文学的标准来说，这恰恰是最糟糕的。台湾人的日治经验并不只由抵抗与受害构成，也不只有国民政府所规定的那种反思文学写法。日治时期作家龙瑛宗 2 在《植有木瓜树的小镇》中描写台湾人因意识到自己作为被殖民者的次等地位而逐渐沉沦，这当然也是一种殖民批判；但在国民政府的叙事里，人们只会觉得台湾人用日文写作、在日本统治下形成的记忆与文学经验，本身就是一种需要被否定的罪过。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MMDl%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5f0ca0e2-ff57-46b9-bfee-3cfa963f967f_828x788.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f0ca0e2-ff57-46b9-bfee-3cfa963f967f_828x788.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21iNCn%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F653b31d7-b045-4b49-9513-e98b1f67f522_1378x1336.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F653b31d7-b045-4b49-9513-e98b1f67f522_1378x1336.png&q=75)
 
 某种意义上，《台湾漫游录》继承了自日治时期以来的台湾文学史，一部分通过书中提及的作家体现出来，另一部分则通过其后设框架展现出来。青山千鹤子在官方招待下来台湾游历，其原型是日本作家佐藤春夫1920年的台湾之旅。《台湾漫游录》中女校宿舍的一段情节，更是向佐藤春夫的小说《女诫扇绮谭》致敬。青山千鹤子在书中提到将要创作的《台湾纵贯铁道》《龙脉记》，实际作者则是在台湾成长的日本作家西川满。他是最常以“异国情调”视角看待台湾的作家之一。王千鹤曾阅读台湾作家许丙丁的《小封神》，而两位主角重叠的名字“千鹤”，则是在向台湾第一位女记者杨千鹤致敬……这些人物都是台湾日治文学的重要代表。
 
 但在日治经验被贬抑为“奴化”的背景下，西川满与佐藤春夫的台湾题材作品，直到20世纪90年代后期才陆续出现中文译本（分别为1997年和2002年），而此时距离他们创作这些作品已经过去了半个世纪。《台湾漫游录》的译本则被设定为1990年自费出版，却因故遭到删减，直到2020年才得以完整面世。这段虚构的出版史，所呼应的正是日治记忆在战后台湾坎坷曲折的接受史。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Aur6%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5ab9779e-47b7-45bd-90bd-00740a9e7cf7_372x480.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ab9779e-47b7-45bd-90bd-00740a9e7cf7_372x480.png&q=75)
 
 《台湾漫游录》不仅承袭了日治时代的文学传统，也从侧面呈现了威权时期对台湾文化的压制和改造。但杨双子并非孤例，她可以说是一个世代的缩影——与她同代的作家中，有意识地“继承台湾”的小说家并不少，包括潇湘神、黄崇凯、朱宥勋、薛西斯等。这些作者希望在作品中重新面对并延续台湾自身的历史、语言与文化传统。
 
@@ -1524,7 +1524,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 冯哲芸的遭遇并非孤例。许多在外媒的华人新闻工作者，都有过被警方“关照”的经历。曾在多家外媒担任中方助理的小贾说，她与同事出差时常在酒店被敲门问询。只要办理入住时登记了护照，外籍记者的签证就会触发警方或政府部门的注意，引来人员上门追问来意。在中西部城市采访时，TA还遇到过好几部警车一路尾随。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BCRX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa942298c-2d3f-4b2f-8a4b-76277f874ae0_770x513.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa942298c-2d3f-4b2f-8a4b-76277f874ae0_770x513.png&q=75)
 
 不过，警方在采访过程中直接介入的状况并不多见。由于担心直接干预被写入报道、引发国际舆论风险，公权力对于外媒的干预往往更为前置——经常在记者抵达现场之前，警方就已经对受访者进行了警告和施压，预先阻断了接触的可能。
 
@@ -1596,7 +1596,7 @@ Julian就体会过这种门槛。2021年前后，中国发生过多起因房地�
 
 在美媒工作多年的张青则强调，外媒的问题和中国政府对新闻自由的打压，完全不在一个量级上。她指出，“中国政府对中文环境的新闻自由残害，是非常彻底的。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21lX3a%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fbd1b4e33-34d9-4e83-acf5-2222d907005e_2048x881.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd1b4e33-34d9-4e83-acf5-2222d907005e_2048x881.png&q=75)
 
 许多像她这样从中国媒体转向外国媒体的人，都曾期待环境的转变能够带来更多新闻自由；但进入外媒后，TA们又不得不面对新的心理落差。新闻自由在理论上确实增加了，可报道服务的对象也随之改变：TA们需要为外国读者书写中国故事，而一个普通的外国读者在关注国际议题时，往往更在意与自身生活相关的部分，很难天然地对另一个国家的民生议题产生兴趣。
 
@@ -1640,7 +1640,7 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 
 *2026-06-23*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21WsdS%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe25f1974-74fd-4174-a4d1-84955fffa409_1200x630.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe25f1974-74fd-4174-a4d1-84955fffa409_1200x630.png&q=75)
 
 栏目编者按： 中文互联网上从不缺“吵架”。无论是对公共事件的追问和接力发声，还是不同观点的争锋相对，或是亚文化圈子里带有暗语的骂战，社交媒体已成为青年群体讨论和互动的前线，却也受不同平台和公权力的制度影响，如此形成了各异的舆论环境。我们想观察：不仅是中国的软件如微博、豆瓣、小红书，还是中文用户聚集的国际软件如推特、Threads、长毛象，在这些以中文使用者为主的社交媒体上，青年人积极参与了哪些讨论。
 
@@ -1738,7 +1738,7 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 
 杰佛里·爱泼斯坦（Jeffrey Epstein）是一名美国金融家，也是一名儿童性罪犯。他长期经营上流社交圈，与各国政要、商业巨头、社会名流等联络密切。他 被指控于私人岛屿非法拘禁女性 ，同时涉及多宗性侵及拐卖未成年女性的罪名。其女友 吉丝莲·麦克斯韦（Ghislaine Maxwell） 也长期参与并协助爱泼斯坦进行性犯罪与人口拐卖。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Y1TB%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F786b1ff0-e604-4ff1-8e73-da5c78bcea4f_1920x1472.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F786b1ff0-e604-4ff1-8e73-da5c78bcea4f_1920x1472.jpeg&q=75)
 
 自首名受害者向警方求助以来，针对爱泼斯坦的检举与指控已延续近三十年。这期间，美国司法与执法部门积累了来源庞杂、卷帙浩繁的相关材料，其中包括围绕爱泼斯坦与麦克斯韦展开的多起民事、刑事诉讼与调查档案，以及联邦与地方司法执法机关的办案文件。这些内容被统称为“爱泼斯坦文件”。
 
@@ -1778,7 +1778,7 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 
 但怀尔德未曾放弃。自2008起，以她为代表的一群受害者向美国政府 发起法律挑战 ，主张佛州南区联邦检方在2007年与爱泼斯坦达成不起诉协议时，未事先告知或谘询受害者，侵犯了她们在《犯罪被害人权利法》下的权利。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21VIPg%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F59caedf8-c1fa-4f61-9f08-d5787be6f6a8_862x485.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59caedf8-c1fa-4f61-9f08-d5787be6f6a8_862x485.jpeg&q=75)
 
 她们的主张，得到了 保罗·卡塞尔（Paul Cassell） 与 布莱德·爱德华兹（Bradley Edwards） 等律师的支持。他们一路上诉，挑战联邦检方处理不起诉协议的方式。
 
@@ -1798,7 +1798,7 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 
 爱泼斯坦的死亡与麦克斯韦的落网并未为此案画下句点。相反，呼吁官方公开更多调查和诉讼文件的声浪越来越大。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21XA0p%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6165fa65-7b89-4803-9c57-89d012941abb_1280x853.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6165fa65-7b89-4803-9c57-89d012941abb_1280x853.jpeg&q=75)
 
 朱弗雷诉麦克斯韦民事诽谤案的封存文件再次成为突破口。多方争取之下，该案档案于2024年1月迎来 第二波解密 ，纽约地区法院释出逾900页法庭文件。早前卷中匿名的百多名知名人物身份亦随之曝光。
 
@@ -1824,7 +1824,7 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 
 其中最出名的，是 由工程师卢克．伊格尔（Luke Igel）与莱利．沃尔兹（Riley Walz）建立 的 JMail 。他们将爱泼斯坦的电子邮件“Gmail化”，让公众能够以第一人称视角阅览爱泼斯坦的邮箱界面，并对邮件进行检索。在开发工具Cursor和大语言模型Claude的 帮助 下，他们仅 花费五个小时 ，就搭建起了第一个版本。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21NG7P%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F11ac604a-9893-4c1f-8c8e-7230b820edcd_2912x1366.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11ac604a-9893-4c1f-8c8e-7230b820edcd_2912x1366.png&q=75)
 
 随后，他们开发出 Jphoto 、 Jdrive 等更多产品，让公众能够查看更多文件相关内容。其中，Jflight能让公众检索爱泼斯坦以及他的客人的飞行纪录。自创建以来，Jmail吸引了 超过2500万访客 。
 
@@ -1850,11 +1850,11 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 
 自媒体、影视节目与纪录片，也是公众持续参与的方式。 流媒体平台上，不少播客以爱泼斯坦案为题，深入探讨爱泼斯坦的个人经历、案件背后的政商网络与对现代政治的影响等，其中较出名的有 《Epstein: Devil in the Darkness》 和 《True Anon Truth Feed 》 。Netflix制作了纪录片 《Jeffrey Epstein: Filthy Rich》 ，记录受害者的证词与故事。而在TikTok平台上，用户制作了海量有关爱泼斯坦文件的影音视频，更有 创作者带领观众一一读览档案 。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Laad%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F50e6f848-93ce-40ed-bebc-7ba85b178933_851x479.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50e6f848-93ce-40ed-bebc-7ba85b178933_851x479.jpeg&q=75)
 
 不少街头艺术家也从爱泼斯坦案中汲取了灵感，他们以或讽刺或戏谑的方式，对与爱泼斯坦案相关的人物形象进行再创作。壁画 《岛屿男孩》 中，澳洲艺术家斯科特．马什（Scott Marsh） 描绘了爱泼斯坦的赤裸上身，与安德鲁王子等人的狰狞面目。还有人模仿好莱坞星光大道，为31位与爱泼斯坦案有关的名人设计了属于他们“羞耻之路”（Jeffrey Epstein Walk of Shame）。一个个星形与方形的贴纸上，不仅有他们的姓名和肖像，更附有二维码供人扫描查看其档案。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21hzGM%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa7f2aa86-b0a7-4c23-ba61-afe871afe545_1080x675.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7f2aa86-b0a7-4c23-ba61-afe871afe545_1080x675.jpeg&q=75)
 
 不过，过高的舆论热度也可能成为阴谋论的温床。
 
@@ -1878,7 +1878,7 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 
 可以预见的是，公众对真相的追索不会就此停滞。这场公民社会与权贵犯罪集团之间的正义之战，仍将持续。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21hoiq%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F84ef1366-a705-4ccd-a05c-5d33925f1051_601x559.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F84ef1366-a705-4ccd-a05c-5d33925f1051_601x559.png&q=75)
 
 然而，朱弗雷已于2025年4月25日在住所中 轻生离世 ，享年41岁；另一名受害者卡洛琳·安德里亚诺（Carolyn Andriano）也于2023年 因意外药物过量离世 ，年仅36岁，生前长期深陷创伤阴影。临终前，她们所期待的——围绕爱泼斯坦案的档案完全公开、制度变革与更广泛的追责——均未能实现。而我们至今仍难以得知，究竟还有多少爱泼斯坦案受害者的命运匿于黑暗。
 
@@ -1898,7 +1898,7 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 
 “废除ICE”、“停止联邦占领！”、“民主没有国王！”……3月28日，近20万人的抗议声浪响彻明尼苏达州双子城，将全美第三次“无王之日”（No Kings Day）的 抗议浪潮 推向顶峰。作为这场超过800万人参与的全国性抗争主阵地，双子城承载着沉重的血色记忆：两个月前，美国公民亚历克斯·普雷蒂（Alex Pretti）和蕾恩·古德（Renee Good）相继死于联邦移民特工的枪下，彻底引爆了当地公民社会与特朗普政府移民执法中的极限对抗。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21tqzR%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe38c0f6e-afee-494e-95df-efba41ae5d85_960x640.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe38c0f6e-afee-494e-95df-efba41ae5d85_960x640.png&q=75)
 
 远在数百英里外的芝加哥，Lucy和130多位志愿者又忙碌起来了。由于去年9月芝加哥的“中途闪电战”（Operation Midway Blitz）行动，美国移民特工在芝加哥暴力抓捕了超过3000位移民。最近又有 新闻曝出 ，1000名联邦移民执法人员或将重返芝加哥。
 
@@ -1910,7 +1910,7 @@ Lucy和一些志愿者们经历了“中途闪电战”。回忆起那两个月�
 
 从许多新闻中可以拼凑出移民执法人员在抓捕行动中的姿态。2026年1月，明尼苏达州，一位5岁的男孩和他的父亲在从学校回家的路上被ICE抓捕，随即被转运至2400公里以外的得克萨斯州拘留中心。尽管特工的主要抓捕对象是父亲，但孩子也被一起带走。小利亚姆被带上车前的照片在网络上广为流传——他保持沉默，背着红色的书包，戴着一顶蓝色的毛线帽，上面还有小兔子耳朵的装饰。同月的明尼苏达，另一位亚裔老人，尽管多年前已成为美国公民，只穿着短裤，拖鞋，身上裹着条毯子，在大雪天从家中被无故抓走。家人告诉媒体，特工没有搜捕令，家人拒绝开门，但特工还是硬闯进了老人的家 将其带走 。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21oWOd%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F60a135ce-f2d2-4438-b5a3-ec602d6aa490_1200x800.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60a135ce-f2d2-4438-b5a3-ec602d6aa490_1200x800.png&q=75)
 
 这些移民执法人员在许多地方寻找目标：居民区、超市、移民局办事处.......尽管ICE的设置是为了打击“非法移民”，但没有任何犯罪记录的合法居民、甚至是美国公民也会被扣留。那些被扣留的居民会被转运到拘留中心或监狱，而后被送上移民法庭，如果被认定为非法入境，移民局就会对他们开启遣返程序。
 
@@ -1918,7 +1918,7 @@ Lucy和一些志愿者们经历了“中途闪电战”。回忆起那两个月�
 
 根据 报道 ，除了寻找单一目标，移民执法人员还采取“突然出手，快速撤离”的策略，突击超市、停车场等公共场所。他们会一次性抓捕数十人，然后在几分钟内迅速离开。“没有抓捕令，就这样随意抓人，就像纳粹时期的盖世太保，”詹妮弗·史密斯(Jennifer Smith)这样形容。她在芝加哥大学里做行政工作，是快速响应团队（Rapid Response Team）的志愿者。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21k96L%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4e39a90a-9603-4411-bd0e-65be9d9fef0a_1600x1067.png&q=70)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e39a90a-9603-4411-bd0e-65be9d9fef0a_1600x1067.png&q=75)
 
 史密斯的母亲出生于立陶宛，二战期间，妈妈一家在难民营里艰难求生，后来一家人才辗转逃到美国。史密斯从小就听母亲讲述难民时期的经历，因此很容易和难民产生共感。现在母亲已经83岁了，非常支持史密斯参与保护移民的志愿服务。“很多移民被赶出自己的家，被迫离开自己生活的地方，那种感觉就像是在迫害一些并没有做错任何事的人。” 她愤愤地说。
 
@@ -1938,7 +1938,7 @@ The road ahead ain’t pretty. The road ahead ain’t good.
 
 But spring will come and ice will fade away.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21davZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff9cd764d-2b5b-472b-add1-677118b89f4d_1600x1125.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff9cd764d-2b5b-472b-add1-677118b89f4d_1600x1125.png&q=75)
 
 2026年1月，两位美国公民先后殒命于移民执法部门枪下，他们的死亡不仅引起美国社会的极大愤怒，也在全国反对ICE的志工群体中引发震动。志工群体中有很多人是美国公民，但也有移民。此事发生后，他们开始格外看重自身安全，并用加密通讯软件联系彼此。
 
@@ -1948,7 +1948,7 @@ But spring will come and ice will fade away.
 
 去年六月，史密斯刚接受完法律观察员的培训，就在家附近撞见了移民执法人员。当天早上八点左右，她正在Bridgeport街区独自散步。这是个多元的街区，住着不少移民。突然她看到两个穿着绿色的防弹背心的男人，背心后印着“警察（Police）”的字样。他们在一户人家前后绕来绕去，先是按了门铃，没人开门，他们就跑到房子侧面朝里打量。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Lj59%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2721e636-1b0a-4c1f-bed9-1824b2f5b816_928x1184.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2721e636-1b0a-4c1f-bed9-1824b2f5b816_928x1184.png&q=75)
 
 她立刻辨认出眼前的这两名男子就是移民特工——从法律观察员的培训中，她学过如何从衣着上，区分真正的芝加哥城市警察和移民特工。芝加哥城市警察统一穿黑色制服，内里则是白色的短衬衫，而眼前的两位“警察”显然与城市警察的着装不符。史密斯一下子变得很紧张，她问自己：“我应该怎么做？”她所在的街区当时还没有成立快速响应小组，只有她一个人。
 
@@ -1978,13 +1978,13 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 热茶桶、暖宝宝、手套......这些当地的社运参与者装备齐全，大家举着牌子，上面写着“没有自由 没有安宁”，“勇士不应该被关押”等标语。一位白人阿姨还打印了关恒的大头照，上面用中英文写着他那句广为人知的话：“不愿被奴役的人也不愿看到别人被奴役”。Zhang一面觉得感动，一面也觉得惊讶：两三天前，新闻上才传出关恒新一轮听证会的消息。没想到短短时间，就有这么多美国当地居民集结，为一个避难者抗议。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21na3p%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F43e5941b-aa88-40de-96f6-593465d542eb_1404x790.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43e5941b-aa88-40de-96f6-593465d542eb_1404x790.png&q=75)
 
 那天的参与者中有大学教授、学生、英语老师等等。事实上，很多当地人对关恒本人和中国的社运了解不多，但他们很愿意听。所以Zhang就一边声援抗议，一边用这个机会增进他们的了解。此外她发现这些人也同样关注巴以冲突。“（他们）出生在成长在美国的土地上，能够去关注远在中东的巴勒斯坦的人权问题。那如果他了解的话，也同样会为中国维吾尔人的境遇去呼喊。”Zhang说。
 
 后来，其中一位志愿者给关恒的妈妈提供了住处。关恒出狱后，当地居民还送上了花。有人还画了一副关恒的油画，上面用繁体字写着“正义，勇气”。关恒一时成为了这个小城明星。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YFWS%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F68482103-7486-4375-8047-094138e71346_1600x900.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68482103-7486-4375-8047-094138e71346_1600x900.png&q=75)
 
 回忆起那天在纽约上州的抗议，Zhang很感慨。作为海外华人离散群体的一员，她第一次和本地人产生了链接，开始理解彼此：“这些草根，有的像我一样刚参与社运两三年，而更多普通的民众，他们才真正表现出对人性的关注，和他们站在一起，才是真正的盟友，”她对比，“相反那些美国体制（的人），不管他表面怎么说，也可能并不真的在意巴勒斯坦，不在意中国。”
 
@@ -1992,7 +1992,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 在美国各地反对ICE的草根组织中，大部分志愿者都会在居民区和商业区发放“了解你的权利（Know Your Rights）”传单，帮助移民应对执法人员。据Lucy和其他志愿者的观察，很多华人接到传单的第一反应是，“我是合法的，我的雇员也都是合法的。”反之在说西班牙语为主的社区中，大部分接受传单的人都会表现感激。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213RYt%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff86b778b-1ed3-4901-8d12-a1554887fa42_1200x1600.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff86b778b-1ed3-4901-8d12-a1554887fa42_1200x1600.png&q=75)
 
 诚然，西班牙裔是目前受影响最为 严重的族裔 ，在西班牙裔聚居区“扫街”时，志愿者更有可能碰到有迫切需要的移民。然而这也能在一定程度上反映出华人群体对政治和公民参与的“冷淡”态度。
 
@@ -2006,7 +2006,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 然而这其中也夹杂着令人不安的资讯，明尼苏达州的快速响应组织传来消息：有ICE特工混入了当地志愿者团队。Lucy 因此决定，在招募本地志愿者时必须格外谨慎，对申请者进行更仔细的背景了解。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21xexf%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1aa8b3db-58ba-4540-b20b-48a55e806222_1600x1066.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1aa8b3db-58ba-4540-b20b-48a55e806222_1600x1066.png&q=75)
 
 “我知道我并不是唯一在做这件事的人……我想这其中最振奋人心的部分在于：在任何一个社区里，都有人为争取（移民）释放而努力的。你知道，无论美国的某个地方有多保守，只要你在这里，只要你的社区面临这种困境，每个人就都在行动。我不认为有任何一个移民社区——无论是黑人社区、白人社区、原住民社区或夏威夷原住民社区——不在为此奔走。”Lucy 这样说道。■
 
@@ -2018,7 +2018,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 *2026-03-20*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21FL94%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa51d6e35-27f1-45ef-8ffb-128070f38a73_1200x630.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa51d6e35-27f1-45ef-8ffb-128070f38a73_1200x630.png&q=75)
 
 编者按 ：当我们在伦敦的抗议人群、清迈的数字游民部落、吉隆坡的青年空间或是小红书与Threads相互平行的算法结界里描绘“华语青年”时，会发现“大江大海”或“血浓于水”的单一乡愁似乎早已悄然变化。在地缘挤压、数字高墙与离散浪潮的冲刷下，似乎原来以两岸四地为中心的“华语世界”正在迅速崩解、重构。在“华人”、“华裔”这些沉重且包罗万象的标签下，新生代青年正试图从性别、国族等不同的锚点出发，重新锚定自身的坐标。他们在充斥敌意的数字丛林中寻找喘息的缝隙，在家乡的浊水溪中重写历史，在家庭的餐桌上直面撕裂。认同的重塑充满阵痛与敌意，却也催生出了极具生命力的多元宇宙。
 
@@ -2166,7 +2166,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 这次高市早苗掀起的高市旋风是带动选情的重要关键，成功唤醒了一批过往对政治漠不关心、或是才刚踏入社会的首投族的盲目追星式支持者。 但对于长期有在关注政治，或是参与社会运动的人来说，高市早苗一直都是立场高度右倾的保守派政客，甚至还有“名誉男性”的说法——这在日语里常用于批评、讽刺长期受到传统父权社会价值观薰陶，甚至可能反过来批判同为女性的女性。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21f6ZR%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F098464f6-e87c-4282-8f92-e2be56ec0e85_1600x782.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F098464f6-e87c-4282-8f92-e2be56ec0e85_1600x782.png&q=75)
 
 像高市早苗这些能在高度保守的政治环境下“打破玻璃天花板”的女性政治人物，某方面也代表她们必须为此付出更多努力，才能在这个以男性为主的社会存活下来，甚至必须“比男人更像男人”，即在政治主张上必须更加激进保守，展现出自己也能“跟男人一样”，甚至能做得比男人更好，让其他男性甘拜下风。
 
@@ -2174,7 +2174,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 简言之，“名誉男性”不是男性，而是因为立场鲜明的保守派女性必须做得比男人更像男人，几乎可以获颁“名誉男性”的称号，才能让保守派男性愿意臣服于她。高市早苗等自民党内立场极度鲜明的女性政治人物，常常是用来描述这个现象的最佳例证。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21HlUj%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd2cc9265-aa90-473c-b2c6-ad52ec8eaa04_1200x630.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2cc9265-aa90-473c-b2c6-ad52ec8eaa04_1200x630.png&q=75)
 
 自民党的大比例胜选引起了许多人对日本整体刮起右倾保守之风的担忧，选举结果意味着日本社会和年轻人真的不再关注进步议题了吗？从结论上似乎也不尽然如此。
 
@@ -2190,11 +2190,11 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 目前并无相关民调数据能够佐证这个现象的原因，但普遍论调皆认为，立宪民主党虽为左派政党，但近年来面临支持者高龄化、难以获得更多年轻选民支持的窘境。不仅如此，前身为民主党的立宪民主党在15年后，党魁又回到同一人手上，台面上的人物完全没有改朝换代，甚至清一色都是有点年纪的“老男”。就算中道改革联合／立宪民主党主打性别平权，选战中甚至把“开放选择性夫妻别姓”列为主要政见，但“形象上”实在是距离进步价值太遥远，“中道改革联合”这个新名称也不够“酷”，甚至有些老掉牙，觉得了无新意，更加速流失选民支持。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21EKew%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F97a109e5-c0d0-49e1-a045-b5de21fbcf85_1080x1080.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97a109e5-c0d0-49e1-a045-b5de21fbcf85_1080x1080.jpeg&q=75)
 
 相较之下自民党比较有改朝换代之感，年轻人或是女性政治人物也有机会出头天，形象上比较年轻健康，让年轻选民更有亲切感。最近也有如茂木敏充的YouTube频道也 透露 ，自民党确实有在积极招募年轻、优秀、有知名度的年轻女性，就算落选也会提供党公职继续培育人才，即可看出双边差异。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21QSDP%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe4fb82d7-a6e8-4c4d-9b45-95c47a274ecc_1200x630.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4fb82d7-a6e8-4c4d-9b45-95c47a274ecc_1200x630.png&q=75)
 
 除了左翼在野阵营形象落伍、动员无力之外，高市早苗的偶像化则是这次大选的另一个制胜法宝。
 
@@ -2202,7 +2202,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 文学评论家斋藤美奈子对这波 “饭圈文化式”国政选举的评论 很精准——饭圈文化式的选举与民粹政治最大的不同在于，投票行为和政策毫无关系；民粹政治至少还会取决于候选人个人或是政党的主张或政策，但饭圈文化式的政治100%凭印象、100%靠感觉，已经接近无法讲道理的恋爱或是宗教观。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21IO0z%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F80412457-0873-463d-b5a6-0518bedec016_1024x559.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80412457-0873-463d-b5a6-0518bedec016_1024x559.png&q=75)
 
 《日本经济新闻》更进一步 点出 ，这波“早苗活”和过往透过社群平台在网路上掀起一股旋风的政党（令和新选组、国民民主党、参政党）不同： 支持高市早苗的“高市活”几乎不谈政策，而是主打“困境当前总是笑脸迎人迎接挑战的女主角”形象，在这种情况下政策能否实现不再是选战重点，只要外界批判或抵抗这位“逆境下的女主角”，就会让粉丝觉得高市早苗“好可怜”，进而加速凝聚粉丝向心力。
 
@@ -2216,7 +2216,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 笔者曾经采访过的能条桃子就在节目上 坦言 ，她发现很多大学生根本不知道“高市早苗反对同婚”。甚至连日本全国工会总联合会（日本労働組合総連合会），简称“联合”（連合）的会长芳野友子都会错认高市早苗。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21oFxS%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1097f894-8622-4f79-8a86-251a2a07872b_1244x690.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1097f894-8622-4f79-8a86-251a2a07872b_1244x690.png&q=75)
 
 “联合”是工会组织，立场偏左，传统上支持旧民主党派系的左翼政党。理论上应该多少耳闻高市从政以来的政治立场，但却并非如此。
 
@@ -2230,7 +2230,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 同婚议题较为单纯——日本现行法规不允许同性伴侣结婚，目前同婚合宪性诉讼正在最后关头，并已进到最高法院等待大法官解释。但在日本法律背景下，就算最高法院最终作出有利于同婚的违宪判决，也很可能只会在判决中敦促国会尽速修法。 所以日本是否开放同婚及其法律形态还依然取决于国会。目前日本各家民调一直都有过半数（6、7成）民意支持开放同性婚姻，支持度甚至比台湾2019年开放同婚时还要高，因此民意并非修法阻碍。反对同婚的自民党长期掌握国会多数席次，才是无法修法的主因。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%2112Gl%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd7d3cd6e-3963-42d7-af29-da09a86a2aa0_1600x1200.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd7d3cd6e-3963-42d7-af29-da09a86a2aa0_1600x1200.png&q=75)
 
 2025年9月自民党党魁选举期间，高市早苗在 国高中生面前重申其反对同婚的立场 ，但随后提到“我认为同性伴侣是好的”。在此前大阪高等法院已经提出，如果政府为同性伴侣制定异于现行婚姻制度的其他制度会产生新的歧视，但自民党的政治盟友日本维新会仍然主张通过扩大伴侣制度作为同性婚姻的替代方案。按照这一趋势，就算最高法院作出禁止同婚违宪的判决，自民-维新联盟主导下的国会及政府也很可能推出全国性的同性伴侣制度作为替代方案，而若法院作出合宪判决，则很难期待下届政府会主动推进婚姻平权。
 
@@ -2242,7 +2242,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 本次大选结束后，高市早苗明确指示法务大臣（平口洋）及男女共同参画大臣（黄川田仁志）“进一步推广、扩大使用（婚前）旧姓之余，同时做好能单独记载（婚前）旧姓的基础准备”。这是她首次提及考虑开放“单独记载（婚前）旧姓氏”，而这也是执政联盟（ 阁外协力 ）盟友日本维新会的主张——日本维新会认为只要官方文件能单独记载（婚前）旧姓氏，并允许其有更多使用场合，就能免除两种姓氏并列在海外造成的混淆，也能缓解改姓的一方被迫与旧姓告别而产生的被剥夺感。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21nYPU%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7005be95-2605-46c9-bbfc-40b7e4b3e29f_1200x722.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7005be95-2605-46c9-bbfc-40b7e4b3e29f_1200x722.png&q=75)
 
 但是，坚定支持“选择性夫妻别姓”的人们则主张，只扩大使用婚前旧姓氏并不足以解决生活上的难题，唯有开放让民众在婚后不须改姓、让户籍上的姓氏维持原生家庭的姓氏，才是最根本的解决之道。一旦采取执政联盟扩大使用婚前旧姓的折中方案，则代表距离开放“选择性夫妻别姓”的那天更加遥远，因为在短期内不太可能接连有重大进展。
 
@@ -2270,7 +2270,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 在这个春天，正式作为独立媒体的莽莽，将会走上怎样新的旅途？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kjzT%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9c9ffd56-2550-48f4-8347-f95f835bf19f_1912x1002.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c9ffd56-2550-48f4-8347-f95f835bf19f_1912x1002.png&q=75)
 
 2022年11月以来，莽莽已走过3年零3个月。在这段时间里，我们发布了3期纸本杂志，线上线下大约积累了60余篇作品。这些内容关注青年视角下的全球社会运动、华语社会的时事、离散人群的生活和思考等。
 
@@ -2310,7 +2310,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 “华语独立放映”的生态不仅广阔，这个分类本身也正在被各个组织所处的不同现实撕扯。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%217pLJ%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fbfadb135-9ae3-4d28-8aa9-a3a2b907a8ac_1200x630.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfadb135-9ae3-4d28-8aa9-a3a2b907a8ac_1200x630.png&q=75)
 
 提示：本文字数约6300，阅读约需10分钟
 
@@ -2410,7 +2410,7 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 晚上十时，James赶到了大埔墟。刚出地铁站，空气里有刺鼻的焦味。站外的柱子上，有人用纸皮写了几个字——「物资联络站」。旁边搭起一张长桌，桌后堆着纸皮箱和零散物资，桌前排起一条人龙。没有人组织，也没有明确分工，义工却已经聚拢起来，把这里变成一个临时的物资中转点。一箱箱物资从私家车、货车上卸下，经由这里，再被分派到不同的社区支援点。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21aq2h%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8f400171-622d-4192-9c5c-c9d46eb4a5ba_3024x4032.heic&q=10)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f400171-622d-4192-9c5c-c9d46eb4a5ba_3024x4032.heic&q=15)
 
 James看见有人推着手推车，一趟一趟把矿泉水往宏福苑方向送，便自然走进了队伍。队伍里几乎都说粤语，有上了年纪的街坊，也有穿着校服的中学生。大家低着头搬水、抬手递物，很少交谈，偶尔有人用普通话问一句「哪里需要帮忙」，对方便用不太流利的普通话回应。「反正有人喊一声，有东西来，你就先接住，接住之后搬过去。」James回忆当时的状态，「无论你是哪里人，本地也好，大陆也好，先帮忙再说。」
 
@@ -2430,7 +2430,7 @@ James看见有人推着手推车，一趟一趟把矿泉水往宏福苑方向送
 
 有人走到摊位前，用英文问需不需要帮忙。柯俊豪看了看，对方像是说普通话的，便问了一句。对方点头，说是从深圳过来的，看了新闻，觉得这里需要人手。「结果来了之后，发现这边其实并不缺人，人太多了。」柯俊豪说，「他们是问了一圈下来，别的地方都不需要帮忙，才过来我们这边。」一边，不断有人跨境来帮忙；另一边，却有声音把责任全推到「大陆人」身上，让柯俊豪感到唏嘘。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21G_gO%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F74c4b7d8-a616-4678-a740-c0eba5abacf4_4032x3024.heic&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F74c4b7d8-a616-4678-a740-c0eba5abacf4_4032x3024.heic&q=75)
 
 晓欣同样是一名义工，不过，她大部分时间都对着电脑和手机。
 
@@ -2454,7 +2454,7 @@ James看见有人推着手推车，一趟一趟把矿泉水往宏福苑方向送
 
 宏福苑大火触动了许多人。火灾发生后的第一个周末，大批市民前往灾场附近的公园献花悼念。人群安静地汇聚、移动，手里捧着一束白花，排成蜿蜒的人龙，有时一排就是一两公里。有人走了两个小时，从天亮走到天黑，只为在终点放下一束花。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p4vf%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff6112d24-128d-4d66-9fb2-fc555d607a66_4032x3024.heic&q=50)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6112d24-128d-4d66-9fb2-fc555d607a66_4032x3024.heic&q=60)
 
 Marwan是在周日晚十一点，从社交媒体上看到这些画面的。她打开地图，搜索距离最近的派出所办理港澳通行签注，并在当晚订了火车票，第二天一早就动身来香港。「听起来有点突然。」她说，「但如果我可以去现场悼念，是我想做的事情。」
 
@@ -2466,7 +2466,7 @@ Marwan是在周日晚十一点，从社交媒体上看到这些画面的。她�
 
 来到公园，花一束束堆叠成海，空气里弥漫着花香。有人静静地站着，有人眼眶通红。她先是站在人群里，看着那些留言纸条、白花和一张张哭过的脸，像是在确认什么。直到看见烧焦的大楼，她的情绪才终于绷不住了。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Z4NV%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb789cb71-110e-497c-8a3c-116ceb662745_3024x4032.heic&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb789cb71-110e-497c-8a3c-116ceb662745_3024x4032.heic&q=45)
 
 「看见大楼的第一下感觉很深，我就靠在公园的柱子上哭了起来。觉得太伤心了，太愧疚了，太糟糕了。」Marwan说。那是她这一路以来，第一次不用把眼泪藏起来。
 
@@ -2476,7 +2476,7 @@ Marwan是在周日晚十一点，从社交媒体上看到这些画面的。她�
 
 「公共悼念的空间，我是去了一趟香港，才从身体上感受到它有多重要。」Marwan说。那是她第一次，在一个公共空间里，被允许哭出来。「那天觉得心里平静一点，不是说不伤心了，但你有一个可以难过的空间，你被允许站在那栋建筑前，你被允许在那里哭，这个事情本身就是一种治愈。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%216dGY%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F15bb1ce7-d8e1-4611-adc8-d28ef8ccab99_4096x3072.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F15bb1ce7-d8e1-4611-adc8-d28ef8ccab99_4096x3072.jpeg&q=75)
 
 在大陆，她从未真正拥有过这样的经验。「我不知道别的同温层会不会有一个线下空间，可以抱团取暖什么的。我自己这几年生活状态、居住地都不太稳定，很缺少这样的同伴。」
 
@@ -2486,9 +2486,9 @@ Marwan是在周日晚十一点，从社交媒体上看到这些画面的。她�
 
 或许是夜深人静，义工稍微放松了一些。有人主动和常念搭话，问她要不要写点什么，随后聊起白天的情况。义工当中已经有人连续很多个小时没睡，有人边整理边情绪失控，哭着走开。后来才知道，是看见了逝者家属留下的字句。常念站在一旁，心里很难受。本来只是来悼念的，她却突然想为他们分担一些，于是也加入了义工。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21xEU-%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4d7da074-9300-4945-89da-cc2cfe81cb5b_1200x1600.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7da074-9300-4945-89da-cc2cfe81cb5b_1200x1600.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21rNg2%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F88ff3818-9f42-4f0a-8796-85f74d3cd87f_1200x1600.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F88ff3818-9f42-4f0a-8796-85f74d3cd87f_1200x1600.jpeg&q=75)
 
 「我们主要是清理纸条，让第二天来的人有更多位置贴留言。」常念回忆当晚在凉亭的工作，「我们用了整晚去清，很珍贵地，一张张撕下来，放进箱里收好。」每一张纸条都尽可能被义工好好保存下来，打算在悼念结束后重新整理，或烧给逝者。
 
@@ -2502,7 +2502,7 @@ Marwan是在周日晚十一点，从社交媒体上看到这些画面的。她�
 
 这种经验，也让她对中国的公民社会感到悲观。「每一次出事，随之而来的总是舆论监管、封锁现场，最后只剩下一份蓝底白字通告。你完全看不见大家能做什么事。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21JG3d%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9d35cc56-a379-4559-a333-b01db06cb833_4096x3072.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d35cc56-a379-4559-a333-b01db06cb833_4096x3072.jpeg&q=75)
 
 来到香港，她起初觉得这里比起内地，仍保留着不少行动与发声的空间。但真正走进现场，也清楚感受到香港人的紧张与谨慎。
 
@@ -2512,7 +2512,7 @@ Marwan是在周日晚十一点，从社交媒体上看到这些画面的。她�
 
 「我是在这里，真正理解了‘守护’这个词的意思。」常念看着宠物纪念区从无到有建立起来，又被迫迁移到第二个位置，也看见义工一次次与政府部门沟通，争取留下彩虹桥，并把整个过程记录、分享出来。「我感受到他们很想守护那份悼念的心，不会说警察不让你做，你就放弃。在内地，行动之前往往先想到风险和后果；但在香港，你会看到守护的成分更多，遇到困难就试着争取。」常念说。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21LMy0%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2efa1df8-34fd-4d59-b196-8d4c98d63870_1080x810.webp&q=25)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2efa1df8-34fd-4d59-b196-8d4c98d63870_1080x810.webp&q=25)
 
 Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还在密集讨论香港火灾与竹棚问题，「像是一种无法评论本地公共事件的代偿」。一周过去，网上声音平静许多，坐在餐厅吃饭时，周围的人谈笑如常，几乎没人再提起这场灾难。打开手机，她看见一位大学同学前几天到香港，在朋友圈晒中环酒吧的夜景，心里忽然觉得烦躁，索性把对方的联系方式删掉。
 
@@ -2522,7 +2522,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 「香港的公民社会很强大，就像这次火灾之后，普通市民也好，行动者也好，民间互助的响应很迅速，媒体报导也很细致，给我非常强的冲击。但如果让我去思考中国的公民社会，我觉得在中国，没有公民社会。」Marwan说，「该抓的抓完了，该打的也打完了，我们只能在缝隙里看到偶尔发声的人。 我不能说中国有公民社会，只是有公民意识的人散落在这个大地上，但是他们被阻隔着，没有办法形成一个整体。 」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21l5WB%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffde2b466-30a9-4aa6-b0f9-5e14c4f01e39_4096x3072.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffde2b466-30a9-4aa6-b0f9-5e14c4f01e39_4096x3072.jpeg&q=75)
 
 回到大陆后，她翻墙转发香港媒体的报道，试图澄清竹棚并非火灾主因，「在像中国这样高度管控的地方，有时候，让别人知道发生什么就是一种行动。」Marwan说。帖子却很快被删除。
 
@@ -2622,9 +2622,9 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 2024年上映的电影《逆行人生》描述了这样一个典型画像：人到中年，在互联网公司上班的程序员高志磊遭遇裁员，房贷断供、父亲住院、女儿上学种种压力随之而来，他几次尝试面试都遭遇年龄歧视——35岁被认为是互联网行业的一道生死线——最终他选择成为一名外卖员。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21nWm-%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4fc6ebc3-780a-47b8-b451-173c4488f941.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fc6ebc3-780a-47b8-b451-173c4488f941.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21j9zJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F34c49540-36ab-412a-b600-e22038814b85.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F34c49540-36ab-412a-b600-e22038814b85.jpeg&q=75)
 
 很多人可能一觉醒来，整个公司都没了。无破数据发布的《 2024年度全国破产行业大数据报告 》显示，2024年中国涉及破产申请、破产上诉等类型的案件超过10万件，涉及55268家企业，涉及资产高达约1.18万亿元。而2020年到2024年，破产案件数量从2020年的43036件，骤增到2024年103551件。
 
@@ -2650,7 +2650,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 火灾在下午2点51分左右发生之后便迅速蔓延，消防队到达现场后便宣布将火警升为三级，并在傍晚6时22分正式宣布升为五级火警。按照香港火警分级制度，五级大火意味着火势完全失去控制而且迅速蔓延，伤亡人数增加，通常最少出动35辆消防车、150名消防员及26至50条消防喉。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21ixQy%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F45d4e4e6-e7de-4f99-9647-bc3f79814bd2_1200x800.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45d4e4e6-e7de-4f99-9647-bc3f79814bd2_1200x800.jpeg&q=75)
 
 火灾发生之后，迅速引发全港关注。不少香港市民自发前往参与协助，并成立了“大埔物资救援组”等社群，灾场附近的广福邨平台因此成为物资收集区域。在社群实时更新的现场信息中，能看到当前灾场需求如“需要义工 负责清点物资”、“广福商场平台 缺人“等内容。大埔当地不少商铺亦 暂停营业 ，为受灾居民免费提供食物或住所。大埔之外，亦有市民、物流公司协助运送捐赠物资至各收容场所。
 
@@ -2666,7 +2666,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 “竹棚”指的是建筑外墙由竹子搭建而成的脚手架，目的是方便工人施工。这项技术由来已久，早年间在中国大陆亦广为使用，近年来则逐步为金属棚架所替代。今年3月，香港发展局亦发布通知，要求政府工务工程新建楼宇项目中，半数工程合约应采用金属棚架。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21uyuY%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9ab89bd1-8c13-4614-a711-d0780373bdb1_1752x1160.avif&q=60)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9ab89bd1-8c13-4614-a711-d0780373bdb1_1752x1160.avif&q=65)
 
 但值得关注的是，当时发展局明确表示不包含楼宇外墙维修工程，且在公开回复中 表示 ，“在符合法例和相关工作守则的前提下，使用竹棚架和金属棚架均属安全选项，两者各有优点，竹棚架较为灵活、经济，亦较易适应工地环境；金属棚架则较坚固耐用和耐燃”。 声明 还提到，并无完全淘汰竹棚架的打算，“尤其是在工地环境狭窄等特殊情况下。”
 
@@ -2720,11 +2720,11 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 取得14.2%得票率支持、位列第三的人民自由民主党（VVD）在政治光谱上属于中右翼阵营，力主延长入籍年限。如此看来，“获胜”的左翼“领先优势”并不明显，甚至理论上存在所有右翼力量联合而排斥D66组成联合政府的可能性，那么D66到底“获胜”了吗？ 2
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215WdX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faf788208-3ba3-45af-9a87-82dd2a679b5a_1600x905.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf788208-3ba3-45af-9a87-82dd2a679b5a_1600x905.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Dbzp%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1acc99bf-dec1-4658-b331-5bbce7d4a0b8_1600x814.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1acc99bf-dec1-4658-b331-5bbce7d4a0b8_1600x814.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21XhsD%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F917ae605-a445-4aa4-a3a6-a89efc90613c_1600x807.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F917ae605-a445-4aa4-a3a6-a89efc90613c_1600x807.png&q=75)
 
 首次投票的蚂蚁对这个结果就有自己的反思： “我之前一直是坚定地投给左翼小党，这更符合我的政治理念。但是，如果提前预知这个结果，我可能会投给D66吧！扩大左翼领先优势，所以未来我也会思考如何更有策略的投票。”
 
@@ -2734,7 +2734,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 今年荷兰的选票以“尺寸大”、“选项多”的特点引起了广泛的关注：一共27个政党，超过1100多位候选人印刷在一张选票上，选民需要在这当中选择一位候选人进行投票，真可谓千里挑一。但是，想要从中找出最符合自己的选择并不容易。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21rWFC%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe6044c5f-93d5-47eb-8efe-8e9b5199ab17_4896x3264.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6044c5f-93d5-47eb-8efe-8e9b5199ab17_4896x3264.jpeg&q=75)
 
 虽然荷兰跟台湾一样，大选结果是根据最终的政党得票率对应在议会中分得的席位数量，再以政党提名顺序从前往后，来决定最终的当选议员，仿佛人人都是“不分区立委”。但是投票时，公民的投票却是直接针对来自地方的候选人，也就是说，投票时你可以选择排在这个政党第40位来自阿姆斯特丹的某人，这票会被计算到该党的支持率，但是你选择的候选人可能与议会无缘。 在这种情况下，多大程度上大家会跳出政党总体的竞选纲领，关注来自各个地方的“具体的人”呢？
 
@@ -2788,13 +2788,13 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 “霸权的特征就是他总是急于和你争论什么是本质”、“多元社会价值 不遗落每个人”、“诸法无我 性别亦然 众生平等 挺跨必然”、“ABCDEFG LGB要有T”诸如此类标语，搭配粉蓝白相间的跨性别旗帜，像温柔的锋芒，不时闪现在游行队伍。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bz0Y%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7666d464-edc9-4e6c-928e-b13a1ceafb72_3213x5712.jpeg&q=50)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7666d464-edc9-4e6c-928e-b13a1ceafb72_3213x5712.jpeg&q=45)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p8Pg%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9db655a7-8326-453a-96b2-1166b516e8e4_3213x5712.jpeg&q=70)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9db655a7-8326-453a-96b2-1166b516e8e4_3213x5712.jpeg&q=65)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=10)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=15)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=25)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=30)
 
 游行开始前，更有人在舞台上的主办单位发言时大喊：“支持跨性别，反跨真丢脸。”再对照今年游行的宣传语“超·连结——跨越标签，理解差异”，不免显得讽刺。
 
@@ -2814,9 +2814,9 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 2021年9月，台北高等行政法院做出全台首例跨性别免术换证判决——一名生理性别为男性，认同为女性的跨性别者小E，在未进行变性手术的情形下得以登记变更性别。该判决只适用单一个案，而非全体跨性别族群，台湾伴侣权益推动联盟随后推行免术换证修法，并着手《性别登记与变更法》草案。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21xUIz%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F360d2ed4-c5ab-40a9-9de2-d10b2937c117_3213x5712.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F360d2ed4-c5ab-40a9-9de2-d10b2937c117_3213x5712.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dyla%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F490cf2ae-6c7e-42da-b27e-0038dd7acd17_3213x5712.jpeg&q=70)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F490cf2ae-6c7e-42da-b27e-0038dd7acd17_3213x5712.jpeg&q=70)
 
 再者，是代理孕母与人工生殖法的争议。 2024年台湾政府欲修改人工生殖法，将单身者及同性伴侣纳入适用范围，却因代理孕母议题争议过大而搁置。此外，同婚通过后，社交媒体上陆续出现男同志分享跨国代理孕母经验的贴文，引发部分生理女性质疑：这些措施是否物化女性身体，甚至威胁女性权益？
 
@@ -2830,9 +2830,9 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 如今，这些论述正跨越太平洋。该公关的贴文，无论有意无意，都呼应了这股国际排跨思潮，成为其在台湾的本土化表达，即所谓的横向移植。最好的例证，便是该排跨争议延烧之后，台湾LGB联盟便在社交媒体上高调宣布将参加此次同志游行。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21fPg7%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe3fecca6-0066-4cb2-bedf-8d8aa12da0ca_1244x1192.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3fecca6-0066-4cb2-bedf-8d8aa12da0ca_1244x1192.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21cnmF%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4af09247-76e1-4923-bce4-035667099f6d_1370x362.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4af09247-76e1-4923-bce4-035667099f6d_1370x362.png&q=75)
 
 早在去年，LGB联盟便以个人形式参与，高举LGB旗帜。这个策略性的选择——绕过团体报名机制，却以团体名义行动，让他们得以在游行中可见，同时避免主办单位的“审查”。这种“既在又不在”的状态，正是该联盟的惯用策略：以性别平权的语言包装，实则推动排跨议程，在多元的队伍中制造分裂的可能。
 
@@ -2862,9 +2862,9 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 相较于隔日同志游行动辄十万人的盛况，跨性别游行显得小而局促。但参与者的决心不减。队伍中有来自香港的参与者高举“证件改个字母 身体点解挨刀”，有明确针对此次争议的标语“LGBTQ缺一不可 六色宣言从不过时”，也少不了幽默的“平等比iPhone17更珍贵”，既是对排跨势力的回应，也是对同志游行主办单位的提醒。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212y_3%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F499609e9-ced1-4016-8408-65c237eb3dba_3213x5712.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F499609e9-ced1-4016-8408-65c237eb3dba_3213x5712.jpeg&q=70)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21W2ji%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3dee152d-f2f6-4b6e-b332-c918b5874da8_3213x5712.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dee152d-f2f6-4b6e-b332-c918b5874da8_3213x5712.jpeg&q=75)
 
 跨性别游行主办单位为台湾同志咨询热线（下称热线），将今年主题定为“跨越成见，照亮多元”。在排跨争议延烧之际，这主题有了更具体的指涉。
 
@@ -2896,11 +2896,11 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 2025年8月，曼谷文化艺术中心（Bangkok Art and Culture Centre, BACC）举办的名为《共谋星座：视觉化威权团结的全球机器》（Constellation of Complicity: Visualising the Global Machinery of Authoritarian Solidarity）展览遭到来自中国政府的审查。联合策展人称，中国大使馆官员曾到访画廊，要求撤下藏族、香港和维吾尔族艺术家的作品。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21v7sx%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F37d17ae3-095b-4cdf-ae34-8c3d38f491e6_1810x2560.webp&q=50)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37d17ae3-095b-4cdf-ae34-8c3d38f491e6_1810x2560.webp&q=55)
 
 该展览于7月24日开幕。三天后，中国大使馆工作人员在曼谷市政府官员的陪同下，“进入展览现场，要求关闭展览”。展览联合策展人、缅甸艺术家Sai（化名）表示，“被移除的展品包括藏族和维吾尔族旗帜、印有习近平的明信片，以及一张描绘中以关系的明信片。”此外，展览介绍中“香港”、“西藏”和“维吾尔”等字样以及相关艺术家的名字都被黑色胶布遮挡。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Ubzx%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F06e88b42-7aa5-4742-914e-39a89d0d5e71_2930x1596.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F06e88b42-7aa5-4742-914e-39a89d0d5e71_2930x1596.png&q=75)
 
 据 路透社 和 棱角 报道，中国大使馆通过泰国外交部及主要赞助方曼谷大都会管理局（Bangkok Metropolitan Administration）施加压力，要求关闭展览，称展览可能引发中泰外交紧张。
 
@@ -2908,11 +2908,11 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 藏人艺术家丹增明久·帕卓（Tenzin Mingyur Paldron）在该展览中被撤下的作品中，包括藏人手持巴勒斯坦国旗、呼吁追究种族灭绝责任的视频，以及一部名为《倾听原住民的声音》的电影。“通过强迫（画廊）撤下我的大部分作品，中国政府再次表明，它极力想要切断藏人与世界其他地区的联系”，帕卓说道，并补充说，中国“不希望其在其他殖民主义和种族灭绝事件中的共谋行为被承认”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21NpWN%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5140b7dc-5178-4143-a536-faef0d8979ea_1536x864.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5140b7dc-5178-4143-a536-faef0d8979ea_1536x864.webp&q=75)
 
 在艺术展遭遇审查的新闻被报道之后，一个关心政治的泰国艺术家团体在Facebook上发帖，把曼谷文化艺术中心（BACC）称为“Bangkok Art Center of China（中国曼谷艺术中心）”，并在展馆建筑外墙的图片上加了一面中国国旗，旨在讽刺泰中政府的互相勾结。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21y6yX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd0ae6f86-25a2-4bb4-a58c-26d0fbf48b3a_589x896.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0ae6f86-25a2-4bb4-a58c-26d0fbf48b3a_589x896.jpeg&q=75)
 
 泰国的跨境团结组织 “MilkTeaAlliance（奶茶联盟）” 也在社交媒体发文，讽刺中国政府的“控制欲和不安感”，并表示与图博、维吾尔、香港、缅甸艺术家们站在一起。
 
@@ -2920,7 +2920,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 10月12日，一群来自香港、中国、台湾和泰国，经历过中国当局审查的观众们，发起了一项艺术/社会行动，来表达共同的抗议。他们在被审查干预的展览场地旁，于厕所空间与隔间中，张贴了一张原创海报。这张海报上方是被黑色粗线遮盖的「XJP」字样，下方附有一张展览标签。在展签中，作品标题为「███的艺术家 ，2025」，文字说明则写道：「一位未获邀请的北京艺术家闯入、███了展览，一群感到不安的观众于是再次创作以表达异见。」
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21scEX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8a0c2dce-67eb-4d33-b73b-b8efe0aab50c_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a0c2dce-67eb-4d33-b73b-b8efe0aab50c_1600x1200.jpeg&q=75)
 
 Mia是一位参与本次行动的香港艺术家， ta谈到香港在国安法实施后的各界生态，表示“過去幾年喺審查下既生活經驗，也讓我真實嘅感受到，香港未死，自由亦從來都唔係 all or nothing。喺審查嘅間隙，仍然有說真話嘅空間；喺紅線同紅線之間，亦都可以再畀啲掙扎。無論喺呢個時刻，喺我城，監控同審查感覺有幾無孔不入——萬物皆有裂痕，而那是光照進來嘅地方。同其他正經歷緊審查嘅人，一齊喺狹縫中探索表達自由，正正就係我參與呢個行動嘅原因。” 1
 
@@ -2974,7 +2974,7 @@ Queen是拜访我的第一个客人，也是我在柏林的第一个朋友。记
 
 自此我便为queen在家中留了个位置。洗手间的窗户总是微微开着的，厨房的门边，放了一个小碟，里面总不会空着：牛肉、罐头，或者各式猫粮。有时候，我能和queen打个照面，顺便来个拥抱，感受她顺滑靓丽的毛色、带给我的柔软细腻的质感，让我的心瞬间融化；有时候，只是看见碟子空了，便知道她来过了，不留下一片云彩。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Dn_v%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9caaa972-63e4-48d6-b117-1ca56c4992b7_4896x3264.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9caaa972-63e4-48d6-b117-1ca56c4992b7_4896x3264.jpeg&q=75)
 
 公寓位于Schoneburg，距离柏林的政治中心勃兰登堡门不到20分钟的车距，生活极其便利，周边公交、地铁、超市、饭馆、咖啡店，应有尽有，浓重的烟火气有时会让我恍惚如在广州，而镶嵌在城市中心的大片大片的草地、森林和湖泊、河流，又会让我仿佛置身于荒野。
 
@@ -3006,7 +3006,7 @@ Queen是拜访我的第一个客人，也是我在柏林的第一个朋友。记
 
 就在我绝望地准备在火车站的月台上将就一晚时，终于找到了一位好心的出租车司机，连夜把我送进了山里。永远记得那个夜晚，凌晨一点，冒冒失失的我闯进阿尔卑斯山中，抬头望见满天繁星的那一刻，真美！
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212aGy%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb0269cec-835a-4ba2-88fc-d6001b4bbe38_2048x1536.jpeg&q=60)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0269cec-835a-4ba2-88fc-d6001b4bbe38_2048x1536.jpeg&q=65)
 
 八月的一个寻常周日，天气微凉，那天下午，和朋友约了在附近的咖啡馆见面，出门的时候还下着微微小雨，回来的路上，雨停了。
 
@@ -3036,7 +3036,7 @@ Queen是拜访我的第一个客人，也是我在柏林的第一个朋友。记
 
 喜欢观摩街头政治。每次出门，看到了集会游行，只要有时间，基本上会去凑个热闹。勃兰登堡门附近因为是德国的政治中心兼使馆区，因此是各种政治集会的圣地。记得第一次去那里，偶遇好几场示威活动，饶有趣味地拍了照片，回来分享给东道机构的同事们看，其中几张里面举着黑色旗帜的照片让她们大惊失色：这是宣扬种族主义的，以后见到离远点……
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%211F16%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F31b615b4-4831-416c-8c7b-a1f906f79a02_4896x3264.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31b615b4-4831-416c-8c7b-a1f906f79a02_4896x3264.jpeg&q=75)
 
 或许是因为经历过物质短缺的战争年代，德国人的生活底色是低调简单朴实的，用中国话来说，他们是懂得“惜福”的人。纵使这个国家如此的发达和富裕，人们的生活却不夸张，不奢华，不炫耀。这里盛产各种世界名牌车辆，然而街上跑的多是经济节能型小车。柏林人爱分享，不浪费，自家用不上的东西不会随意扔垃圾箱，而是洗得干干净净，整整齐齐地摆放在窗台上或者门口，供有需要的人取用。理论上，你可以在路上捡到你生活所需的任何物品——书籍，家具，衣物，碗碟，应有尽有。周末的社区跳蚤市场简直就是一个超级宝藏，你可以在这里淘到很多漂亮的宝贝甚至老古董。柏林无所不在的二手文化，让我深深感受到了这里的魅力。
 
@@ -3052,11 +3052,11 @@ Queen是拜访我的第一个客人，也是我在柏林的第一个朋友。记
 
 再见了，给过我如家一般温暖的柏林，我还在漂泊，但愿有一天我会回来，和你再次拥抱。■
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21HxUA%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fce240653-eece-47ce-8cf8-7cdfcd8550af_4896x3264.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fce240653-eece-47ce-8cf8-7cdfcd8550af_4896x3264.jpeg&q=75)
 
 “我们Women”的报道《中国公益律师：静水流深三十年》书写了杨斌的经历：
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21lduI%21%2Cw_56%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F63c64a9f-5107-4674-bb40-feda965beab5_750x750.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63c64a9f-5107-4674-bb40-feda965beab5_750x750.png&q=75)
 
 > 原文出處：[杨斌的柏林：做一个孤独而自由的异乡人](https://read.mangmang.run/p/f82)｜授權：CC BY-NC-ND 2.0
 
@@ -3076,7 +3076,7 @@ yoyo说：“一个人在台上表演，是要让别人相信他演的是一个�
 
 狃拉从四年前开始为一些摇滚乐领域的性暴力事件做个人助人志愿者，提供情感支持、资源链接等。 在支持当事人的过程中，她深刻体会到想要让实施暴力的人承担后果有多么难；在当事人付出了巨大的精神、财力的成本后，施暴者也很少受到应有的惩罚，很多人都在继续演出。 1
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21aasO%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb66b9b69-29df-4e34-b172-f44fa7aca18d_1313x1641.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb66b9b69-29df-4e34-b172-f44fa7aca18d_1313x1641.png&q=75)
 
 助人者的经历让狃拉不再为男性乐队消费，因为她已经无法在这些男性乐队的现场感到安全，也无法不想到她的当事人们。狃拉曾经目睹台上主唱对乐队成员的暴力行为，感到冲击的她在场外崩溃了；但是与别的观众交谈后却发现很多人都不以为然，认为这是主唱严肃对待音乐的表现。狃拉质疑道：“这和家暴到底有什么差？大家都欠一堂家暴通识课！”
 
@@ -3094,13 +3094,13 @@ Rocket是在脏手指乐队泰国演出时去现场举牌反对的行动者之�
 
 演出当天，Rocket和两位朋友制作了中英双语的传单，去现场张贴和分发。 ta们在现场遇到了一个“自己人”，抱着前来看看有没有其他同伴的态度；而其余的人对待ta们则恶劣多了。脏手指的朋友们在没有征得ta们同意的情况下，把ta们当作背景板合照；还有人把ta们的海报发上Instagram并配文“大字报”；脏手指的外籍鼓手赵子龙在Instagram发布了举着中指和ta们制作的海报合照的动态......
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215wQR%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1dd5ec4e-f3f9-4f06-a527-f6f79202bccf_1200x1600.jpeg&q=70)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1dd5ec4e-f3f9-4f06-a527-f6f79202bccf_1200x1600.jpeg&q=70)
 
 最终，在简中网络上，似乎并不能看到这次行动的痕迹，也让Rocket更加怀疑当时围着ta们拍照的人的动机。
 
 “感觉太恶心了，无法忍受”，这是Rocket行动的直接原因。和狃拉一样，ta也已经目睹了太多事件，但管啸天性骚扰事件还是让ta很创伤，似乎同样的议题反复讲了好多年也没有改变什么。 ta觉得管啸天并不在意“被骂”，因为还是有大批乐迷为他们消费，业内人士还是会持续和他们合作。管的说辞之所以仍有受众，是因为大众对性骚扰的理解比较肤浅，而管的声明本身也显示乐队们“对性别问题的思考深度就这么一点”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21h_g6%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F277bc749-aa09-4d40-a50a-0f7506a1e75f_1080x1501.png&q=65)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F277bc749-aa09-4d40-a50a-0f7506a1e75f_1080x1501.png&q=65)
 
 虽然不管怎么抵制性骚扰者，还是会有支持他们的人；但Rocket也相信，只要做了这些事就会影响到一小部分人。
 
@@ -3110,7 +3110,7 @@ Rocket是在脏手指乐队泰国演出时去现场举牌反对的行动者之�
 
 7年过去了，性别暴力的制度完善进程缓慢，距离实现摇滚乐中的性别公正还很遥远。 但公众的意识不会像潮水一样回退，更多女性和酷儿音乐人开始创作自己的音乐、有更多人支持ta们的创作、有更多演出空间贴出“禁止性骚扰”等口号、更多当事人选择讲出自己的故事并收获更多支持而不是羞辱......在行动空间紧缩的当前，女孩们仍旧凭借着那些不甘心走到了现场。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21jy0s%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fcc187756-60b8-4261-a329-cf4a59af077f_1080x810.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc187756-60b8-4261-a329-cf4a59af077f_1080x810.png&q=75)
 
 每个人无法孤立地去想象，想要一个什么样的结果；但这些变化和行动仍旧如此珍贵，正如在脏手指的上海演出现场举牌的女生们所写的自述，“我们不是勇敢的人，虽举步维艰，但我们颤颤巍巍地挤出了一小片天空。”
 
@@ -3162,7 +3162,7 @@ yoyo曾经很喜欢左翼摇滚乐。大家都在谈论无政府主义，即使�
 
 小究认为市面上的一些演出仅仅是提供了一个“庆祝女性身份本身”的场地，把最紧要的话题都替换成了社交媒体的标签。“失去了对现有秩序的对抗，仅仅由演出本身和演出之外的女权激荡组成，退一万步说，至少要室内禁烟吧？” 她提到，被迫中止行动的失落感，让她对于做具有性别倾向的演出主办方抱有无意识的排斥和审视，这也是她对大部分有创伤的行动者的观察。她选择接纳这种情绪，然后继续支持彼此。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21FSOW%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F68a0930e-36b7-41e7-bb8a-5d110e26cf89_610x369.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68a0930e-36b7-41e7-bb8a-5d110e26cf89_610x369.jpeg&q=75)
 
 不能“宣传女权”，让票房更加步履维艰，主办们只好私下宣传、或者祈祷乐迷们能识别出其中的暗号。 梅纱所举办的演出就因为担心审查，刚刚开始宣传就被迫中止，对票房造成了很大的影响。果果所举办的某一场演出也出于对“被举报而取消”的担忧，而选择了更隐晦的宣传方式。她认为如果可以自由地表达，票房一定会更好。 “做演出的路上，我的想法真的没怎么变，唯一变的可能就是会思考‘审查’了！”在当下，女权话题比常见的“涉及血腥、暴力”更容易招致处罚，这也让做女权演出的人更加谨慎。
 
@@ -3228,7 +3228,7 @@ runrunrun乐队-窦朝：https://chinadigitaltimes.net/chinese/590888.html
 
 边缘者的聚集、探索、实践皆难能可贵，“我们的行动如果能够影响到一些人，哪怕只有一个人，就已经非常重要。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21lm4X%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fac4b6725-e797-4233-92c5-f8b176a4b5ae_1260x900.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac4b6725-e797-4233-92c5-f8b176a4b5ae_1260x900.jpeg&q=75)
 
 提示：本文字数为13456，阅读约需35分钟。
 
@@ -3474,7 +3474,7 @@ Civil Society News. (2020年9月10日). Covid fund for BAME charities was seven 
 
 “暴女运动（Riot grrrl）”是1990年代从美国华盛顿以及西北岸地区兴起的女权主义朋克风潮，“Grrrl”这个词是将“Girl”的“i”用“r”替换，模仿拉长声音的咆哮。常见代表乐队有BikiniKill、Bratmobile、Leater-Kinney等等。创作形式包含乐队演出、自制zine、口语诗、政治行动等，关注的议题十分宽广，包括但不限于性别暴力、种族歧视、对创作方式的反思，甚至滑板等街头爱好。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%219aXR%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffcbee32a-38d4-41e2-b28a-9cf7385df1e0_900x1156.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffcbee32a-38d4-41e2-b28a-9cf7385df1e0_900x1156.jpeg&q=75)
 
 Riot grrrl文化之所以能活跃多年、不断更新，是因为其不仅强调艺术生产，也扎根于行动主义。从90年代起就有“暴女会议”的传统，倡导女孩们通过本地组织来参与行动。 最著名的暴女会议是1991年由BikiniKill和Bratmobile在华盛顿特区发起，受当地的反种族歧视运动启发，一群女孩们聚集在一起讨论本地朋克圈内的性别歧视问题。这场为期6天的“girl night”演出培育了一种开放、进步的运动基调，而后这场风潮席卷各地，催生了一众暴女创作。 “girl power”这个词就来自于这场运动，虽然后来被辣妹合唱团 1 征用而被主流文化收编。
 
@@ -3484,7 +3484,7 @@ Riot grrrl文化之所以能活跃多年、不断更新，是因为其不仅强�
 
 过去十年间，简中网络关于“暴女运动”的内容逐渐增加，各种音乐和文化媒体都开始翻译暴女的历史、搬运暴女乐队的演出视频，出现了更多的本土化暴女创作。
 
-![ファイル:Guazaihezishang 13.jpg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21UbDF%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F92eda822-9289-4b98-a463-2d6be412d9f5_292x400.jpeg&q=75)
+![ファイル:Guazaihezishang 13.jpg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F92eda822-9289-4b98-a463-2d6be412d9f5_292x400.jpeg&q=75)
 
 暴女文化启发了很多人对“女权+摇滚”的想法。在本文的受访者里，有人表示是观看了暴女纪录片后开始自己的行动，但也有人是先开始在摇滚乐领域进行女权主义的实践，之后才接触暴女文化，再借助这个文化脉络，让关注者更容易理解自己在做的事情。
 
@@ -3498,7 +3498,7 @@ yoyo是一名音乐创作人，她最开始接触暴女文化的时候很有认�
 
 类似地，贝斯手也被视作女性最适合的角色，因为贝斯往往被轻视为“最简单的”乐器，符合人们对女性音乐能力的偏见。而当女性选择“入门更难的乐器”，则因为少见而被放入另一套评价标准——“女生能打鼓/玩吉他就已经很不错了”。《滚石》杂志2001年评选的《史上100位最伟大吉他手》里，只有Bonnie Raitt 5 和Joni Mitchell两位女吉他手上榜。除了历史总是忽视女性成就之外，缺乏榜样或许也是女吉他手更少的原因之一。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21cAzh%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4cdcc6e2-147a-4945-8415-588b94911150_400x585.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4cdcc6e2-147a-4945-8415-588b94911150_400x585.jpeg&q=75)
 
 音乐技术和男性气质总是绑定，当有男性在场，他们总是被默认是更有技术的一方。Le Tigre曾在采访中说：“（在音乐制作的时候）一个男人犯错时会被美化，而女人的错误会被认为很可怕......而且我们本身就在伦敦，ta们却邀请了一群白人男性从外地飞过来参与讨论。” 6
 
@@ -3506,7 +3506,7 @@ yoyo是一名音乐创作人，她最开始接触暴女文化的时候很有认�
 
 她同时还提到“在乐队里当了十年的唯一女生之后，我痛苦地学会了，如果我想让自己的想法被接受，就得假装那些点子是男人的。我后来变得非常擅长这个，甚至自己都没察觉。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21d-XP%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9fb95910-3373-4705-ad6d-29f13ea6bd4a_250x366.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9fb95910-3373-4705-ad6d-29f13ea6bd4a_250x366.jpeg&q=75)
 
 女性音乐从业者更倾向于表演性工作，而非技术型工作，但技术型工作如制作人往往掌握着更大的话语权和影响力。根据2024年三月发布的 《女性音乐家洞察报告》 显示，在英国的音乐行业中，高达 79% 的女性从业者是表演型音乐人，但在现场音响工程师中，女性仅占 15%，而在录音/母带工程师中则仅有 12% 是女性。2023年的 《Fix the Mix 报告》 分析了2022 年流媒体播放量最高的歌曲的版权署名，指出在得到署名的技术人员中，女性和非二元者仅 7 占 5%。
 
@@ -3540,7 +3540,7 @@ yoyo是一名音乐创作人，她最开始接触暴女文化的时候很有认�
 
 虽然大部分观众并不会故意伤害别人，但受伤在冲撞现场时有发生。 根据Safeconcerts的调查 ，不少受访者表示自己因为冲撞而导致瘀伤、割伤、骨折、脑震荡等。极端情况甚至会造成人员伤亡，因此不少乐队会在台上呼吁不要mosh或者跳水，但收效甚微。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TPF5%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fea2786a5-4d54-4757-a949-cb21a4ed4705_275x183.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea2786a5-4d54-4757-a949-cb21a4ed4705_275x183.jpeg&q=75)
 
 很多女性乐迷在社交媒体上表示对冲撞的反感，讲述自己受伤的经历，但这些诉求并没有被严肃对待。狃拉最开始是pogo爱好者，但是自从去过一个白男为主的现场后她便不再热衷于此，“身体的差距被放得特别大，你怎么都不可能撞得动他们，而且他们冲撞的力量让我很害怕，这种差距一直在我心里。”Rocket聊到了ta观看《Punk singer》的时候也对pogo有所思考，“大家pogo的时候如果跟顺男在一起玩就会受伤，我想可以有一个跟别人撞来撞去的、但是安全的空间。”
 
@@ -3580,23 +3580,23 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 注：本漫画分为纸刊版和网络版，取材于同一脚本。纸刊版请见莽莽Vol.3《好彩！酷儿声音》，本篇为网络版。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Woen%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffd758d6f-c3a2-4189-8804-b08f5ffdb892_3150x3937.jpeg&q=45)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd758d6f-c3a2-4189-8804-b08f5ffdb892_3150x3937.jpeg&q=50)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21iXm3%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe4552d54-5c68-4cd3-9a81-188dcee0a08d_3150x3937.jpeg&q=30)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4552d54-5c68-4cd3-9a81-188dcee0a08d_3150x3937.jpeg&q=30)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kpQQ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F0af04a0f-3880-4ec5-acf3-b51a8bc80a08_3150x3937.jpeg&q=30)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0af04a0f-3880-4ec5-acf3-b51a8bc80a08_3150x3937.jpeg&q=30)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%210T-1%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fdbf28fee-d3d1-47b8-867e-062bc219fb6c_3150x3937.jpeg&q=20)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdbf28fee-d3d1-47b8-867e-062bc219fb6c_3150x3937.jpeg&q=20)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21VmfZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5032009f-f21d-4256-92e5-10cc1ac67c8d_3150x3937.jpeg&q=25)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5032009f-f21d-4256-92e5-10cc1ac67c8d_3150x3937.jpeg&q=30)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21nyoL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8c8d9674-8653-47c9-8142-53ff0742a12e_3150x3937.jpeg&q=35)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c8d9674-8653-47c9-8142-53ff0742a12e_3150x3937.jpeg&q=40)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212m8Z%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fec5501e5-c8dd-42bb-8ed3-06c58007da40_3150x3937.jpeg&q=30)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec5501e5-c8dd-42bb-8ed3-06c58007da40_3150x3937.jpeg&q=30)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kMsN%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fdbe2037a-22c4-404e-9328-9f8915547225_3150x3937.jpeg&q=15)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdbe2037a-22c4-404e-9328-9f8915547225_3150x3937.jpeg&q=20)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212xGD%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9995babe-53dc-49ec-b968-c969dc1d375b_3150x3937.jpeg&q=35)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9995babe-53dc-49ec-b968-c969dc1d375b_3150x3937.jpeg&q=40)
 
 「点儿」是同志人群聚集活动的场所。在上世纪，于这些场所里流连的同志，常常需要提防警察。1979年始，刑法中规定了「流氓罪」；有许多警察对这些场所进行蹲点，对其中的同志人群以流氓罪名进行拘捕，后者不得不接受劳动改造。「从异性恋，尤其是从警察的角度来看，被逮住的同性恋者就如一些笼子里的猴子。」王小波在小说《似水柔情》里写道。
 
@@ -3614,37 +3614,37 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 这是一个虚构的故事。小区要拆迁了，但有一位“钉子户”老太太极尽干涉，在居委会门口把邻居和领导骂了个遍，也成为了所有人的眼中钉。时光倒回年轻的妇人时期，她独身抚养自己的儿子，在1988年，她曾送儿子登上火车去北京上大学……
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MMRx%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F36b46ad4-4310-40eb-86bd-df81fdcfed52_1080x1350.jpeg&q=35)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F36b46ad4-4310-40eb-86bd-df81fdcfed52_1080x1350.jpeg&q=35)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21uE-i%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F68ce79b8-0e88-4694-98a0-be0364e7b2d9_1080x1350.jpeg&q=55)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68ce79b8-0e88-4694-98a0-be0364e7b2d9_1080x1350.jpeg&q=55)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Q9Nz%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8f3efe17-64b7-44b4-91eb-549b9197962e_1080x1350.jpeg&q=30)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f3efe17-64b7-44b4-91eb-549b9197962e_1080x1350.jpeg&q=30)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212Mb0%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe5f61cd8-d979-4baf-83b3-93769ee6485f_1080x1350.jpeg&q=35)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5f61cd8-d979-4baf-83b3-93769ee6485f_1080x1350.jpeg&q=35)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21w6sg%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8a48c919-e1f3-4cd1-93e6-0a053f49f114_1080x1350.jpeg&q=30)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a48c919-e1f3-4cd1-93e6-0a053f49f114_1080x1350.jpeg&q=30)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21_mKM%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe205e3ee-3d06-455c-80d8-77097cb9d57d_1080x1350.jpeg&q=35)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe205e3ee-3d06-455c-80d8-77097cb9d57d_1080x1350.jpeg&q=35)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YoJ1%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fef10912f-f5df-4403-9b51-683c012a29a8_1080x1350.jpeg&q=45)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef10912f-f5df-4403-9b51-683c012a29a8_1080x1350.jpeg&q=45)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21DHdk%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5eff16b0-a42d-4cba-b16b-96e6bdab0764_1080x1350.jpeg&q=55)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5eff16b0-a42d-4cba-b16b-96e6bdab0764_1080x1350.jpeg&q=50)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21SZ8D%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1414d0f4-555f-49a6-82f4-afe9249e2cca_1080x1350.jpeg&q=35)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1414d0f4-555f-49a6-82f4-afe9249e2cca_1080x1350.jpeg&q=35)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21DGbo%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F53a6c31a-acf9-4b7f-8124-3db2fe4d8c89_1080x1350.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53a6c31a-acf9-4b7f-8124-3db2fe4d8c89_1080x1350.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21tmfL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fefe7df50-7e88-49fb-9327-1bac00dba2e3_1080x1350.jpeg&q=50)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefe7df50-7e88-49fb-9327-1bac00dba2e3_1080x1350.jpeg&q=50)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21yETS%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9671129e-e485-4ff1-bf8f-8d4b85741078_1080x1350.jpeg&q=40)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9671129e-e485-4ff1-bf8f-8d4b85741078_1080x1350.jpeg&q=40)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215kPk%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6b575d63-737f-470e-93e9-caf452fdac3a_1080x1350.jpeg&q=55)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b575d63-737f-470e-93e9-caf452fdac3a_1080x1350.jpeg&q=50)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%214vFE%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faabfbbdf-945e-4ca8-9e9e-2cfcd0af0aac_1080x1350.jpeg&q=35)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faabfbbdf-945e-4ca8-9e9e-2cfcd0af0aac_1080x1350.jpeg&q=35)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21jOKl%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd743de75-2c90-4ac2-a35b-477609d84d73_1080x1350.jpeg&q=45)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd743de75-2c90-4ac2-a35b-477609d84d73_1080x1350.jpeg&q=45)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%217x6L%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb3a8e08e-4684-4798-bafb-1a9a3fc8f998_1080x1350.jpeg&q=45)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3a8e08e-4684-4798-bafb-1a9a3fc8f998_1080x1350.jpeg&q=45)
 
 > 原文出處：[漫画 | 那年之后只有喜丧](https://read.mangmang.run/p/a7e)｜授權：CC BY-NC-ND 2.0
 
@@ -3656,7 +3656,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 酷儿这一身份是折叠的。在一二线城市成长、和在县城或小镇成长起来的酷儿个体可能拥有完全不同的学业和职业背景、身份认同历程、社群经验；底层的或经济更加脆弱的酷儿，可能也更难现身，去讲述自己的故事和困境……
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21KI5c%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faa0bcb17-8002-47a3-956e-b3c47ce296a2_1260x900.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa0bcb17-8002-47a3-956e-b3c47ce296a2_1260x900.jpeg&q=75)
 
 提示：本文字数约6700，阅读约需20分钟。
 
@@ -3720,7 +3720,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 生长在“互联网一代”的人，同时也是在墙内长大的一代，ta们的一些人长大后成为了互联网审核员。我们不禁会问起，这样庞大的互联网审核系统是如何运转的？系统中的人如何使这套机器有效运行？而身处于“螺丝钉”之位上的人们，ta们的故事往往隐身，被这个强大的系统本身所过滤掉，鲜有人知。《莽莽》特约作者采访了多位互联网大厂审核员，聆听ta们谈“墙”、谈“圈禁下的人生”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Udcn%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F0869250b-8068-4690-ab7b-2c42cee96978_1080x720.jpeg&q=50)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0869250b-8068-4690-ab7b-2c42cee96978_1080x720.jpeg&q=30)
 
 在电话中，他直言他的心理咨询师要价每小时400元人民币，是他三天的工资收入。他很心疼，但他觉得这钱花得值。
 
@@ -4014,7 +4014,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 赖可被关押的地方叫作“小榄精神病治疗中心”，这是一个在香港被用来羁押精神异常或需要精神治疗的嫌疑人和囚犯的地方，既承担着收押所的功能，也承担着监狱的功能。与此同时，全香港的跨性别羁押者也都被羁押在这里。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21d6Kq%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F094a9877-28bf-454d-85f7-4a8f99b65a52_2494x1400.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F094a9877-28bf-454d-85f7-4a8f99b65a52_2494x1400.jpeg&q=75)
 
 2018年的时候，一名叫Navarro的菲律宾籍跨性别女性曾被关押在男监，后来她对香港惩教署提出诉讼，指控歧视和侵犯宪法赋予的人权。最终，高院原诉庭裁定没有歧视和违宪，但要求作出赔偿，并判决不得将跨性别人士关押在与自认性别不符的监室。 “小榄”作为特殊监狱，同时关押着男性和女性囚犯，且狱警也是不分性别的混在一起，于是在那之后就被同时用来关押跨性别囚犯。
 
@@ -4046,7 +4046,7 @@ Christine说，每次去探望赖可，都能看到她因没有药物产生的�
 
 在最初关押的两个月，赖可向外写了许多封信。狱警最初向她保证这些信绝对能寄出去，但最后没有一封来到她朋友的手中。有的信被狱警当面销毁，有的信则彻底消失，而这也是在赖可与外界重新取得联系后才得以确认的。在那之后，赖可逐渐摸索出了监狱的态度：信中不能反应她受到的不公待遇，也不能描述监狱的环境。于是，她开始凭借自己的诗词格律学知识，用古诗和古汉语的方式隐晦地传达自己的狱中生活。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21ATSl%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4160e1f0-e07f-45cb-abc2-5f8ebe057cd1_1280x882.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4160e1f0-e07f-45cb-abc2-5f8ebe057cd1_1280x882.jpeg&q=75)
 
 2023年12月底，赖可向律师投诉了监狱中没有激素药物的情况。而后，她被狱警关了整整一个星期的“小黑屋”。她在出来后向狱警问为什么要关押她，狱警却用不屑、嘲讽、自以为幽默的语气回答：“因为外星人侵略地球”。
 
@@ -4116,7 +4116,7 @@ Christine不知道的是，赖可为紫风写了一篇长长的悼文。不幸�
 
 本文使用「行为人」和「当事人」指代（潜在）性骚扰事件中的双方。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CjFS%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa3851cf1-8810-4200-aee2-d4c9338f2bfd_624x351.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3851cf1-8810-4200-aee2-d4c9338f2bfd_624x351.jpeg&q=75)
 
 「你组织了会议、安排了场地、安排了会议的走向和人的社交，你怎么没有义务去防范性骚扰？」
 
@@ -4152,7 +4152,7 @@ Charlotte认为援助当事人最基本的原则是「 对方需要什么就提�
 
 性少数和女权社群中性解放性自由这类进步观点有时会被用来正当化侵犯行径。有的施暴者自称性少数，将性骚扰的行径包装为「解放女性性欲」，引发争端后公开谴责与其意见不同的人「思想不够进步」，同时又在自己的社交圈树立积极向上、开放多元的友善人设。优卡因此也常常提醒大家「照看自己的感受、提升个人边界意识」，在优先自己感受的同时，也不必去预设行为者必然带着恶意的动机。这同时要求我们去拓宽和情景化性骚扰的定义，它不仅限于（顺性别异性恋男性）言语或肢体上与性有关的侵犯，而应被视作 不平等性别结构下的暴力 ：类似「我对你们跨性别很好奇」的话语，可能会让跨性别伙伴感受到自上而下的凝视与「被猎奇」的冒犯。而在双方不太熟悉的情况下，大家可能因「怕尴尬」或「担心小题大做」而压抑表达自己的感受，这也突显了建立（正式或基于私人沟通的）求助/举报渠道的重要性。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21xezn%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F78831d88-fe59-42c1-ad65-83fe2e5c7651_2412x1360.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F78831d88-fe59-42c1-ad65-83fe2e5c7651_2412x1360.jpeg&q=75)
 
 与前文提到有「明确路径」的性骚扰事件相对应的，是并非完全坐落于社群空间内的骚扰，这类事件处理的难点在于涉及到了「社群的责任边界该如何划定」的问题。将这个问题展开，是对于「 什么性骚扰是社群该干预的性骚扰 」和「 社群应该干预到什么程度 」的追问。前者的顾虑是，举例来说，如果同是社群成员的两人在完全私人的交互场景中（比如单独吃饭时）发生的性骚扰，或成员在加入社群前的性骚扰矛盾被再次提出，又或者涉及情感纠纷的例子，社群该管吗？千惠认为，在蔡崇国等「老民运」性骚扰事件中，他们身份的公共性要求了社群的介入，但在「大家都无名无姓的草根社群」中，社群的责任界线似乎就没有如此分明，可私人的关系又确实会影响到涉事双方在公共空间中的关系。
 
@@ -4180,7 +4180,7 @@ Charlotte认为援助当事人最基本的原则是「 对方需要什么就提�
 
 或许比起争论「到底是建设『全女』还是『性别均衡』社群更好」这种答案因地、因人而异的问题，更应该关注女权主义者之中已经有、可以有怎样的公共反性骚扰尝试和策略，后者才是可以瓦解结构性问题的锤斧。据笔者的不完全观察，目前的行动包括当事人的曝光、提告、在不同媒体平台（播客、视频、Instagram和X账号）上发声和回应，也有伙伴以发帖、撰稿，组织以公开声明、专题讨论会等方式进行声援。最近，就腾彪出席研讨会国际演讲一事，在日中国女权连带会公开致信明治大学国际劳动研究所和参会嘉宾，也陆续发布了 中日学者、行动者和匿名网友的来稿 。尽管时隔一个月后明治大学才做出了「ChatGPT式回复」，但在这期间，这份公开信及联署引发的良性讨论已经相当迅速地产生了行动效果，其社会效应也不会因官方的打太极回应而终止。上述行动荡起来自四面八方的回响，像是各地游行时举起的反性骚扰口号，还有在女权脱口秀里越来越常见的性骚扰主题……
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21GxeG%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F143756d5-cfcc-412c-894c-a48af7e07e13_509x384.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F143756d5-cfcc-412c-894c-a48af7e07e13_509x384.jpeg&q=75)
 
 伙伴们也聊到期待未来不同社群之间可以共享反性骚扰经验，例如可以有行动者的反性骚扰工作坊/讨论会，在保护当事人隐私的情况之下做案例/措施共享、场景模拟；或者能整合现有资源，打磨一套简易好上手的反性骚扰工具包，当行动方法论有迹可循时，大家的启动意愿会更高。
 
@@ -4230,13 +4230,13 @@ MeToo运动的意义包括让个体看见彼此、让受害者和行动者去原
 
 如要从千禧年前讲起，全国各地的同志活动程度开始兴起，但活跃程度大不相同。在较为活跃的北京，1998年前后已形成了一些自发的拉拉线下聚会小组。还有一本面向拉拉社群的杂志《天空》在同年创刊，内容包括女同志的情感和相关资讯，在社群内流传。本着鼓励更多同志“走出来”的目的，北京地区还开设了一个以BP机为载体的“99575同志热线”，它曾登上《希望》杂志的一期同性恋专题，在得到曝光后，拨入热线的数量急剧上升。在新世纪前后，有一些酒吧作为同志的线下空间逐渐发展起来。如北京的枫吧、成都的月恋花等。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21iRys%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6cf226af-df85-4064-9bba-e019de402952_2000x1414.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6cf226af-df85-4064-9bba-e019de402952_2000x1414.jpeg&q=75)
 
 同志的公共活动从最开始就面临着与官方的拉锯战。2001年，北京姐妹小组主要参与筹办的女同性恋文化节就遭到了警察的压力，包括封锁现场、核查现场同志身份，还有对主要组织者的问话和持续监控。尽管这次文化节最后缩小为私人家宅中的内部活动，但警察的介入也让许多参与者对聚集一事心存疑虑，不再加入社群活动。
 
 在2002年，生长在更远的北方的张承才读到了一本小册子《朋友通信》，它创立自开展艾滋病健康教育和干预工作的医学专家张北川。这本刊印的册子以同志、艾滋患者、卫生界和学术人士为目标受众，包含艾滋知识的科普，也有同志情感内容。尽管发心于对健康生活方式、控制艾滋病蔓延的公共卫生目的，这本册子中呈现的同志话题，对张承来说却“似一盏指路的明灯”，因为那个年代能找到的信息实在太少了。彼时，张承没有接触过艾滋病患者，只听过如“狼来了”一般的传闻。同志们也是靠小圈子线下互动，或朋友介绍。同志个体在公园、浴池、公厕小心谨慎地交流，如果某个同志要去外地，可能靠朋友手抄的地图去找人。张承联系上张北川，开始在自己的城市派发这本杂志。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21C62u%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F477138df-f863-4094-b0b6-c2276475b7d8_450x300.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F477138df-f863-4094-b0b6-c2276475b7d8_450x300.png&q=75)
 
 更多地区仍然是难以有同志现身的。随着互联网发展、网民数量的增多，不少同志交友网站为同志开发了一片足够隐匿、又可以进行个性表达的领域。“花开的地方”就是一个规模很广的网络平台，自2002年始，它成为女同志搜索信息、浏览新闻、在论坛里交友聊天的重要虚拟场所。早期的网站使用者并不会太过暴露自己，都隐匿在网名之后；随着网站发展，越来越多网友开始在这里表达自我，发表自己和伴侣的生活照片。网站亦有聊天室，从文字发展为语音；还做过一档声音节目，一开始是录播作品，类似于当下的播客，后面发展出直播，有了与听友更直接的互动。网站上同时登陆的人次通常可达上千人。这一网站于2008年正式关闭，彼时网站用户达到了八万余人。
 
@@ -4250,7 +4250,7 @@ MeToo运动的意义包括让个体看见彼此、让受害者和行动者去原
 
 Sam说：希望这次大会就像中国共产党第一次代表大会一样，成为一个历史的里程碑。大家大笑又哗然。这里应该请政治背景不同的海外朋友谅解，但是相信这次大会撒播出的星星之火，确有燎原的希望。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21U5u0%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc99531b4-6f42-4dc6-a932-df9a80958f96_1141x1185.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc99531b4-6f42-4dc6-a932-df9a80958f96_1141x1185.png&q=75)
 
 大家在这场培训营里介绍各地区的同志运动经验，也讨论了身份认同、家庭经验这样的同志社群基本共同问题，双性恋和跨性别的多元性别光谱，文艺、法律、媒体技巧等运动策略。四天时间的议程排得很满，还会见缝插针利用每天结束后的时间，来鼓励在场的伙伴向大家介绍和发起自己项目的小额筹款环节。在正式议程之外，也有“开心谈性”的夜间环节，与在场伙伴约定“将所有的交流留在这个空间里”之后，大家的性欲、性幻想和性经验得以放至这个空间内展开讨论。在社会氛围仍然对性讳莫如深的当时，这是难得的一次实践。
 
@@ -4284,13 +4284,13 @@ Sam说：希望这次大会就像中国共产党第一次代表大会一样，�
 
 《酷拉时报》在当时流行的微博和豆瓣上都开设了账号，约到的稿件会发布在这些平台上，开放读者的即时评论留言，也会开设专题。在第一期专题中，就以“拉拉与女权运动”为名，讨论女性和性少数的交叉性身份，以及这种身份在运动里如何应对张力。在年底，酷拉会将年度文章整合成刊物印刷出版，一共有两本，其PDF版仍然在今天的网络上流传。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21184h%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4116c1de-32cf-47cb-9b16-1a0e56a56a35_1649x854.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4116c1de-32cf-47cb-9b16-1a0e56a56a35_1649x854.jpeg&q=75)
 
 除了同志的自我发声，创自2011年的彩虹媒体奖，用意则在于追踪和鼓舞主流媒体里同志友好的书写。在中国，很难凭民间的力量开展大型社会调查研究，于是媒体研究就成为了一个理解社会的切入口。从事相关研究的柯予提到，在一些性别意识薄弱但有基础人文关怀的媒体从业者那里，跨性别是一个完全陌生的概念，他们不知道怎么去报道，只能使用诸如“一小伙女扮男装站街卖淫”这样的描述，但这样的报道并不是完全负面的，也会提到背后的阶层困境——“为何他的经济这样脆弱？”尽管这样的报道仍然具有性别盲点，但仍然算是正面，更多的是不了解和知识欠缺带来的。而另一类大量存在的媒体报道则是与同志组织的工作相关，可能是一个倡导案件、一个活动热点，那些具有新闻性的行动将会进入媒体的取材范围。在相当一段时间内，媒体成为了同志运动可以借力的对象，对同志运动持比较开放和关注的态度。柯予也提到，对媒体报道内容、报道态度和动力的分析，可以反映出社会舆论的态度；根据舆论，行动者便可以继续考虑做怎样的倡导传播内容，形成了一种良性互动。
 
 彩虹媒体奖每年发布媒体监测报告、举办颁奖典礼，也会日常开展面向记者的培训。在颁奖典礼上，多位公众人物登上讲台，以其作品和公众表达获得不同奖项，包括最佳报纸杂志奖、最佳网络报道奖、最佳视频影像奖、最佳英文报道奖、以及年度致敬人物奖。在监测报告里，报道会按情感色彩的正面或负面、关注哪个群体等分类来分析。“因为包含实证数据，报告也作为一项与政府对话的渠道，可以将同志在舆论上的呈现较为直观全面地总结出来，让政府看见。”阿柔说。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YoUF%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe7e99527-f46f-4cdd-9d99-7ea38a7d0908_800x533.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7e99527-f46f-4cdd-9d99-7ea38a7d0908_800x533.jpeg&q=75)
 
 “虽然越来越糟，但还是有空间”，这是许多受访者对2015年后同志组织运作状态的描述。面对开始坍缩的空间，同志运动本身的能量似乎越发沉淀，并且的的确确改变了舆论与社会。
 
@@ -4314,7 +4314,7 @@ Sam说：希望这次大会就像中国共产党第一次代表大会一样，�
 
 通过这样一种方式，更多的人如律师、新闻工作者、教育者得以参与进来，站在了同志运动者的身边。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%2178hQ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4fddf2bf-5c33-4c1d-9cdf-80890cb57dd8_2000x1414.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fddf2bf-5c33-4c1d-9cdf-80890cb57dd8_2000x1414.jpeg&q=75)
 
 同志运动里也出现了多元的性别身份，在Lesbian和Gay之外，“LGBTQ+”一词里的内涵逐渐扩充可见，一枚小小的加号里装载了更复杂和细密的性别认同。在网络上、在线下小圈子的社群活动中，双性恋、跨性别男性、跨性别女性、性别酷儿、非二元、无性吸引等等话题在不同程度上都打开了讨论度。
 
@@ -4326,7 +4326,7 @@ Sam说：希望这次大会就像中国共产党第一次代表大会一样，�
 
 “我始终把跨性别议题放在整个LGBT的大议题之下。我觉得LGBT议题属于一个大的性别议题的范畴。跨性别议题当然有它的特殊性，但更多是一个细分的领域。可能跨性别社群有一些敏感点和特有的社群文化，但总的来说，大家争取的东西是一样的，就是性别平等。”芷津这样总结。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Ov0T%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5feac89c-d7d5-44ab-b324-b472a636feda.tif&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5feac89c-d7d5-44ab-b324-b472a636feda.tif&q=1)
 
 一面是越发收紧的红线，另一面是热情高涨的社群与公众，一些活动家觉得窒息疲惫，但另一些觉得仍然可以大展宏图，中国LGBT运动就这样走到了2019年的年底。新冠肺炎疫情在中国武汉爆发，一时间整个国家似乎按下了暂停键，而以疫情防控为由，中国政府也大幅加深了社会控制，即便疫情结束也仍然持续高压的监管手段，中国公民社会迎来了前所未有的寒冬。
 
@@ -4348,7 +4348,7 @@ Sam说：希望这次大会就像中国共产党第一次代表大会一样，�
 
 在内外交困之下，中国同志组织迎来了巨大的挫折。2020年8月，上海骄傲节宣布终止一切未来活动，停止运作；2021年7月，包括成立超过十六年的复旦大学知和社在内的近30个高校性少数组织的微信公众号，在一夜之间被关停，成为“未命名公众号”；2021年11月，中国同志平等权益促进会（权促会）宣布停止运作；2023年5月，中国最大的LGBTQ组织，北京同志中心宣布停止运作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-u83%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F15234b36-469b-45c7-ab78-964da41a5e79.tif&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F15234b36-469b-45c7-ab78-964da41a5e79.tif&q=1)
 
 未来可能会怎么样？多数受访者聊到这里，都会流露出遗憾和犹豫。大家的遗憾直指大环境，“不是我们做得不够，而是环境里的不可抗力所致。”
 
@@ -4366,7 +4366,7 @@ Sam说：希望这次大会就像中国共产党第一次代表大会一样，�
 
 “运动不一定存在机构，也不一定必须有站在前面的活动家。也许在这样新的环境压力下，会出现一个新的状态，也就是LGBT社群的每一个人都去承担、去表达多元性别、LGBT平等。”“ta不一定要去参加一个机构、或者站在前线，当一个人真正关注自己、珍惜自己的时候，就会自然做到正确的事情了。” ▶……
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21IkDN%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5f50b11b-9812-4d38-a749-aad1c5e42ff7_2000x1414.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f50b11b-9812-4d38-a749-aad1c5e42ff7_2000x1414.jpeg&q=75)
 
 （感谢阅读。完整版请见《莽莽·好彩！酷儿声音》纸刊，购买详情将于稍后释出。）
 
@@ -4416,7 +4416,7 @@ ta说：“我们都知道骄傲游行在历史上从来都不是身心障碍友
 
 在泰语的日常对话中，人称代词都是性别中立的，说话者可以通过语气词来暗示自己的性别，只有在官方场合下的用语有更明确的性别区分。由于佛教徒占泰国人口比例90%以上，而佛教并不像基督教那样有着恐同和攻击异教徒的历史，仇恨犯罪在这里不是一个普遍问题，但是“kathoey”们仍然很少被视为“真正的女人”，外表美丽的也只会被作为艺术而欣赏。另外，与国内情况类似的是，这里的跨性别男性和非二元性别者可见度更低，也没有专门的词汇来形容，有时会被和T们一起被称为“tom”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21xYfM%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F18e417eb-3555-4d69-9e60-e674ea6b189e_1094x1058.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F18e417eb-3555-4d69-9e60-e674ea6b189e_1094x1058.jpeg&q=75)
 
 国际特赦组织在六月发布了一份调查报告 2 ，显示在泰国的女性和LGBT行动者更容易遭受网络暴力，包括使用黑客软件攻击等，该组织呼吁政府对相关事件进行及时透明的调查、向幸存者提供有效的补救措施，并在立法层面积极消除性别不平等。
 
@@ -4430,7 +4430,7 @@ ta说：“我们都知道骄傲游行在历史上从来都不是身心障碍友
 
 不过，正如前文所说，可见度并不一定等于接受度，有时候可见性只是带来了更多的暴力和污名。泰国对酷儿并不真正接纳，只是容忍而已，而这种容忍的前提是特定酷儿群体的消费能力。如果想要得到尊重，就只能加入这场资本主义体系下的竞争游戏。正如清迈骄傲节的组织者在游行后的公开演讲上所说，商业公司来骄傲节只是为了宣传自己，明天游行结束之后，LGBTQ劳动者还是一样会在工作场所面临歧视。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21sE27%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F623091c2-7faa-4017-bf90-b80cf0d4eeeb_1199x1600.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F623091c2-7faa-4017-bf90-b80cf0d4eeeb_1199x1600.jpeg&q=75)
 
 在泰国，性工作、性玩具甚至pornhub在理论上都是非法的，但性产业仍然是最受欢迎的旅游项目之一，在主要街道上随处可见“伴游” 4 、“抓龙筋/凤筋”（色情按摩）的广告。根据清迈一家性工作者自组织Empower Foundation的成员描述，由于性工作不合法，警察会向她们的老板按人头收取贿赂，但仍然无法避免偶尔的抓捕；她们没有假期或社保，如果生病就只能自己承担损失。她们中的很多人出身贫困，为了赚钱而离开家乡来到大城市打工，但这份工作的风险和收入成正比。曾经有机构想要用纺织业工人的工作机会来把她们从性工作中“拯救”出来，但是女工在工厂中遭遇的剥削和压迫也十分严重。所以她们既反对来自国家机关的暴力，也反对资本主义和以拯救者自居的那些人。
 
@@ -4446,7 +4446,7 @@ ta说：“我们都知道骄傲游行在历史上从来都不是身心障碍友
 
 后来得知，这是由奶茶联盟（MilkTeaAlliance） 7 、Thai for Palestine（泰国人支持巴勒斯坦）等好几个活跃的年轻小组一起举办的，同样的一批人还在七月份办了一个非二元骄傲游行，它非常符合“人数少但是议题很丰富”的想象，呈现的身份和议题非常多元，有人举着xenogender 8 和无性吸引的旗子，有国际声援的标语，也有本地左翼组织在现场发放自己制作的报纸。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21WH_A%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc91eed7d-832f-46c8-adc6-f625207567b0_1600x1557.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc91eed7d-832f-46c8-adc6-f625207567b0_1600x1557.jpeg&q=75)
 
 在泰国度过骄傲月使我意识到，没有哪个地方是乌托邦一般的“酷儿天堂”，有的只是展示给外来者看的和谐表象，以及背后的普遍被隐蔽的问题。
 
@@ -4518,7 +4518,7 @@ Jason是台湾人，在2022年来海外读硕士之前，他是台北的摇摆�
 
 2024年6月，伦敦骄傲大游行，Julia身披无性恋四色（黑、灰、白、紫）旗帜，走在中国酷儿和女权主义者的队伍里。即便屡屡被诟病商业化和作秀，西方国家每年六月的骄傲游行，仍然是海外华人酷儿群体进行多元性/别表达的公共平台，也是非异性恋情侣可以公开、安全地展示亲密，并接受人群“勇敢爱”祝福的场合。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21WPVJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe7d8f4f4-0b9b-41b7-90f8-8dabead91a69_1200x1200.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7d8f4f4-0b9b-41b7-90f8-8dabead91a69_1200x1200.webp&q=75)
 
 走在游行队伍里，Julia感受到抽离——和其他骄傲拥抱身份认同的酷儿相比，她不觉得自己对无性恋这一身份有多强的归属感，或者说，无性恋对她有多重要。
 
@@ -4534,7 +4534,7 @@ Julia不屑于“搞”，不管是性还是浪漫关系。她将这份底气归
 
 她自认为是无浪漫无性恋，今年4月，世界无性恋日，她在朋友圈公开出柜。但不同于西方身份政治语境下的出柜，Julia的出柜是策略性的——与其说是肯定自己的无性恋身份，倒不如说，她苦于那位“性瘾者”朋友罔顾Julia几次申明“不感兴趣”，仍自顾分享性事细节，她借机告诉朋友们，“你们以后聊恋爱或性生活方面的事情，不要找我”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Xex6%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9ef6c5dd-0404-4c95-8dd3-941df71da9af_1206x701.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9ef6c5dd-0404-4c95-8dd3-941df71da9af_1206x701.jpeg&q=75)
 
 反而骄傲游行那天，有AVEN成员见她身披无性恋旗帜，找她要了邮箱地址，回头发邮件邀请她参加线下活动，可Julia没多大兴趣，“可能我对无性恋的认同没那么在意吧”。于她而言，“女权认同绝对高于无性恋”。去年她初到伦敦，正发愁找工作，一个偶然的机会，她报名女权脱口秀工作坊，认识了组织者暖建国。热心肠的建国当她的求职coach，助她通过一家时尚公司的面试。作为报答，Julia主动要求去女权开放麦做志愿者。
 
@@ -4544,7 +4544,7 @@ Julia不屑于“搞”，不管是性还是浪漫关系。她将这份底气归
 
 Qin是伦敦骄傲游行中国酷儿队伍里的另一名无性恋者。她没披旗帜，也没举任何标语。在一片挥舞的手臂森林，和反映性少数与女权议题的标语海洋里走了一天，她只记住四个字：“县城酷儿”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%218mQs%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fdc86e38e-c31a-4da8-89cf-274022ee86e7_603x805.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc86e38e-c31a-4da8-89cf-274022ee86e7_603x805.jpeg&q=75)
 
 Qin来自湖南的一个县城。因为求学她走出县城，生命轨迹延申到天津，芝加哥，剑桥，再到伦敦，朋友圈子里酷儿越来越多，双性恋、泛性恋都有。在崇尚“性解放”的酷儿朋友面前，单身、“还是处女”的Qin不时被拿来开友善的玩笑；过了25岁，她成为朋友们的重点安慰对象，“没关系，总会等到的”。
 
@@ -4556,7 +4556,7 @@ Qin来自湖南的一个县城。因为求学她走出县城，生命轨迹延�
 
 Qin的疑问，对于小于来说，可以同等置换为一个有性恋关系里的经典拷问：没有性的爱情成立吗？去年10月，小于和在一起十年的同性恋人在英国登记为民事伴侣。今年的骄傲游行，她举了一块“Sexless Life is FINE”的标语牌。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215VDb%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F50aac80e-d2aa-46d3-b854-c30fab370343_452x339.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50aac80e-d2aa-46d3-b854-c30fab370343_452x339.jpeg&q=75)
 
 但对于有性恋者来说，没有性的关系显然是不fine的。小于曾浏览豆瓣“无性恋小组”的讨论，发现不少无性恋者对亲密关系，要么持悲观态度，要么出于愧疚，和担心关系完蛋的无奈，选择开放式关系。小于虽是无性恋者，但她对性和关系的理解，有一套符合社会期待的道德规范，即“在关系中满足伴侣的性需求”，尽管，性在小于眼里无异于“家务劳动”——“做起来很麻烦，但伴侣高兴就好”。
 
@@ -4696,7 +4696,7 @@ TikTok与联邦政府的龃龉由来已久。去年4月，拜登政府签署法�
 
 但问题在于，是什么让这种对话变得如此难能可贵？当中国网友面对这样的景观说出“仿佛回到了互联网最初的样子”、“地球村再现”时，是否想到是什么让我们失去了互联网最初的样子？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21rut_%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F45e8f79d-238b-41b5-a9a9-0d7b8e2cdd70_462x346.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45e8f79d-238b-41b5-a9a9-0d7b8e2cdd70_462x346.png&q=75)
 
 同样有趣的是，在小红书上众多对于这件事的评论中，目前我们唯一能看到的提及中国网络管制的一句话是，“没想到这次墙是从外面被推倒的”——并且在这句话下面，大多是“哈哈哈”的回复。且不谈涌入中国软件的外国用户是否能对墙起到任何影响（事实上，大部分外国人甚至都不知道中国网络防火墙的存在），这样的评论和反应也透露了令人不安的信号：一些中国人似乎已经对墙的存在习惯乃至认可了。
 
@@ -4704,7 +4704,7 @@ TikTok与联邦政府的龃龉由来已久。去年4月，拜登政府签署法�
 
 如果你属于性多元人群，很可能会发现自己的首页推荐出现了许多外国酷儿和同性恋群体，而这是在其他国内平台几乎不可能见到的。但另一方面，同样也有外国用户在小红书表示，“这里竟然只有两个性别选项，太好了！”——不出意料，这样的帖子下出现的中国用户评论大多是对西方“政治正确”的嘲讽，和对中国“没有被政治正确荼毒”的自豪。在这里，西方保守派人群和缺乏性别教育的中国人竟找到了共鸣，“原来美国人也苦政治正确久矣！”然而事实是，那些“被政治正确荼毒了”的美国网友如果就小红书的性别选项提出疑问，这个帖子可能根本发不出来。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21aObE%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Feb2b03f8-4024-4cd4-9e84-1f517a5716a8_602x815.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feb2b03f8-4024-4cd4-9e84-1f517a5716a8_602x815.jpeg&q=75)
 
 同样，由于中国的教育体系中从来没有涉及过性与性别、种族问题等“政治正确”内容，许多中国网民在网络上的发言都肆无忌惮地表现出种族主义乃至法西斯主义色彩，但当外国网友在小红书看到这些时，他们往往会将其归结为翻译问题或文化差异。
 
@@ -4714,7 +4714,7 @@ TikTok与联邦政府的龃龉由来已久。去年4月，拜登政府签署法�
 
 能产生这样的效果，自然也与小红书这一平台的用户特殊性有关——想象一下，当一个在为堕胎权而抗争的美国女性来到一个中国社交软件，被告知这里大部分用户都是女性，所有人都互称sis（姐妹），发出自拍照不仅能获得“姐妹好美”的夸赞，还会有“作为女性你不一定非要美丽”的鼓励，她当然会感动地觉得自己是不是来到了一个母系乌托邦。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21HlGK%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F0d87a0f1-5637-4daa-a926-a0f581bfee12_602x603.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d87a0f1-5637-4daa-a926-a0f581bfee12_602x603.jpeg&q=75)
 
 众所周知，小红书的用户以城市中产女性为主——其一二线城市用户占比50%。而女性用户比例高达70%。这也造成了另一个有趣的现象：当中外用户开始“对账”、想要了解其他国家普通人的生活时，一众中国网友都得出了“感谢祖国让我们生活得这么好”的结论，这显然忽视了两个平台的阶级差异——不同于用户画像极其精确的小红书，TikTok的用户阶级更加分散也更加下沉——更重要的是，受过公民教育的外国网友们都乐于讲述自己国家与政府的缺陷，在民族主义宣传的浸淫中长大的中国网友则正相反，更多会抱着“家丑不可外扬”的心态，对起帐来也自觉或不自觉地田忌赛马。
 
@@ -4738,7 +4738,7 @@ TikTok与联邦政府的龃龉由来已久。去年4月，拜登政府签署法�
 
 When You Live Your Values Every Day, There's No Need for Activist Guilt——回答读者关于决策疲劳、组织策略（organizing tactics）以及永远做得“不够”的羞耻的问题。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%214MlP%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1e4b0457-3e53-4091-b584-d52c6903af58_1080x720.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e4b0457-3e53-4091-b584-d52c6903af58_1080x720.jpeg&q=75)
 
 原文地址 / https://drdevonprice.substack.com/p/when-you-live-your-values-every-day （已获授权）
 
@@ -4864,7 +4864,7 @@ Ta们在台北西门捷运站的秀山街设置了一个小型互动展，并以
 
 “欢迎大家一同前来，让讨论从网路走到现实中。”——台湾MeToo游行团队发布在Instagram（@metoo0827）上的贴文
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%218hMQ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe20d1f2f-ba19-469d-9c2c-8fad0833b456_4800x3200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe20d1f2f-ba19-469d-9c2c-8fad0833b456_4800x3200.jpeg&q=75)
 
 在2023年8月27日，在MeToo主题游行现场负责交通安全的益瑄在人群中突然看到了一位熟悉的朋友，她不曾想见Ta会出现在这里。人流汹涌之中，益瑄停下来与对方打招呼，聊了两句后，朋友突然落下泪来。在那条街上，益瑄意识到这位朋友有相关的经历，霎时间，益瑄感到莫大的震撼。
 
@@ -4878,7 +4878,7 @@ Ta们在台北西门捷运站的秀山街设置了一个小型互动展，并以
 
 曾经，在看到对面不太认同的难看的脸色时，旻锜会觉得很难过，“被当作小丑一样”，但是到了眼前的MeToo游行现场，旻锜感到自己已经可以比较平和地去面对了。虽然人与人的面对面互动可能产生冲突与分歧，但也只有面对面，才能够传递温度和力量。益瑄和旻锜，都投入过实际的社会运动，会跑到现场与大家一起站出来、走上街头去与民众互动和沟通。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21REJG%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fcd6cb4b9-bd60-42ec-9866-a2da6f050d25_4240x2832.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd6cb4b9-bd60-42ec-9866-a2da6f050d25_4240x2832.jpeg&q=75)
 
 在2018年公投期间，当时的台湾社会氛围对同志的接受度仍不乐观。与同志游行这样相对同温层的场域相比，为性别友善和彩虹权益奔走的活动者们要面对诸多异见，投入时间和心力在街头与不太接受的陌生人做激烈讨论。旻锜提到，当初会做懒人包，将自己的诉求和动因编纂成方便路人快速理解的文宣产品，向其进行说明，呼吁联署。这些直面陌生和分歧时产生的勇气、智慧和策略，在一次次街头行动中得到了延续。
 
@@ -4892,9 +4892,9 @@ Ta们在台北西门捷运站的秀山街设置了一个小型互动展，并以
 
 Lin是团队里年纪最小的成员，在大学里念公民教育学系。他在前半段协助了一些合作邀请、公关联络上的工作，而在策划的后半段以及游行现场，他是策展的主要负责人。在思考展览的时候，他将整个法律部分用故事引入，改写了两个真实故事案例，一个是林奕含的《房思琪的初恋乐园》，一个是在台湾发生的校园校长对教师进行性侵犯的MeToo事件。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TOxm%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8cad71ea-36d3-426f-883d-e6e452835535_7432x9161.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8cad71ea-36d3-426f-883d-e6e452835535_7432x9161.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21DZKk%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa5cce42a-3d04-4265-b82a-3f05033e4484_6450x9167.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa5cce42a-3d04-4265-b82a-3f05033e4484_6450x9167.jpeg&q=75)
 
 在Lin的设计中，人们可以通过扫描二维码听到朗读的语音，听完后再来对照思考在具体故事中可以如何运用法律。在这次MeToo运动后，台湾立法院对“性平三法”（即性骚扰防治法、性别平等工作法、性别平等教育法）进行了修订；在游行当天，人们看到这一部分，便会来上前讨论本次修法还有哪些不足，希望法律可以怎么改才能容纳更多受伤的人。
 
@@ -4906,7 +4906,7 @@ Lin是团队里年纪最小的成员，在大学里念公民教育学系。他�
 
 所以，团队想要做的是创造一个可以述说的安全空间，存放无声者的话语。无论是做性别暴力事件叙述的表单收集、还是走上街头鼓励人们在现场发言，都是努力打破沉默螺旋，让一个人发声鼓励更多人的发声。那个表单在游行结束后也没有关闭，团队希望保留这个树洞，可以让它接纳那些遭受性别暴力的人们有一个无忧无虑的地方去述说，让任何人有想表达的东西都可以放进来。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21lcrA%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd927f974-4f57-40a2-acd2-964f2c27741d_4240x2832.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd927f974-4f57-40a2-acd2-964f2c27741d_4240x2832.jpeg&q=75)
 
 这场游行亦试图问责环境和结构为何导致了受害者的脆弱性。台湾已有性平三法，亦有协助和保护的专门热线，但这些法律的适用范围和申诉流程、支持资源的获取途径并不为大多数人所了解。正是因为性别暴力事件的可见度和受关注程度偏低，诸多污名和压力也都封住了受害者的口、束缚了其求助的手脚。
 
@@ -4918,7 +4918,7 @@ MeToo运动试图打破受害者“开不了口”的隐蔽状态，但它也逐
 
 能够用语言去传达和表意是一种技能，亦是某种特权，使用某种话语策略在一些情境里更是不别无他法的无奈之举。无力借助法律和制度而以舆论先行，这对当事人的叙事能力和心理承受能力提出了颇高的要求。如果一个人无力辨别出明确指控的对象，无处问责；如果一个人同时感到爱和被侵犯，是否会审视自己“不够资格开口”；如果一个人拒绝承认自己是“受害者”，也不愿建构出一个“施害者“，是否Ta们的故事就会被永远掩埋于黑暗之中？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21wVAw%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F032414ec-8bfa-4041-af5d-31a4a40a8873_4800x3200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F032414ec-8bfa-4041-af5d-31a4a40a8873_4800x3200.jpeg&q=75)
 
 益瑄、旻锜和Lin都并非社运新人，对性别议题的关注和实践也积蓄已久。益瑄所在的学校有一间2007年便成立的性别酷儿研究社，最开始，这里是多元性别的同学循迹找来的交友的小天地，随着台湾同志社会运动的开始，这个社团如其他大学里的社团类似，除了联谊性质，也开始讨论一些比较学术的性别议题，邀请校外一些专业的老师来学校演讲或者开设社团课、面向全校办比较大型的讲座，也带大家一起去同志大游行。
 
@@ -4940,7 +4940,7 @@ MeToo运动试图打破受害者“开不了口”的隐蔽状态，但它也逐
 
 “我觉得真的很刚好，缘分就是这么神秘，不知道为什么让我们凑在一起了，就是很成功的运作起来了，好像我们每个人都是刚好可以组在一起的齿轮，就是很酷。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213FC8%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F420ecf3f-48a8-488e-bf20-fcdcc5589268_2048x1365.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F420ecf3f-48a8-488e-bf20-fcdcc5589268_2048x1365.jpeg&q=75)
 
 MeToo行动常常招致“以大局为重”这一名由的打压。原先在某一领域里“德高望重”的人物做出的性骚扰行为，很容易被妥协下来；在一个复杂动态的社会系统中，牵一发而动全身的关键人物的“性丑闻”，也似乎是最不值得拿出来讲的事情。这种打压通常伴随着试图削弱性别暴力事件的重要性，和怀疑动机的诛心之论，这二者都是直指受害者喉咙的利剑。Lin提到，在台湾MeToo之浪滔天的时候，也有另一件重要的事情曝光出来，一间位于新北的私立幼儿园的一名教师被疑向幼童喂食药物和不当体罚，“有些人可能就会觉得，MeToo这些事为什么要现在提出来？是不是掌权者想要遮盖喂药这样的社会事件？”
 
@@ -4994,7 +4994,7 @@ MeToo行动常常招致“以大局为重”这一名由的打压。原先在某
 
 她们在大事记中除了记述性骚扰与性侵事件的脉络之外，亦加入了不少女权运动相关的内容。从黄雪琴推动建立反骚扰机制，到对“女权之声”的声援活动，MeToo运动的萌芽、跌宕与重浮在一行行铅字中得到镌刻。在为记录MeToo运动全盛时期的海报配色时，海月特地选取了鹅黄与柔紫，“希望中带有一点淡淡的忧伤。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-W2O%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faf895e47-cf07-42b8-a5d6-b3851ac445e6_4892x3260.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf895e47-cf07-42b8-a5d6-b3851ac445e6_4892x3260.jpeg&q=75)
 
 如果说在一场艺术展里，文字与画面是意义折射的棱镜，那么将这折射光线放大的，则是情绪的张力与触摸。
 
@@ -5014,7 +5014,7 @@ MeToo事件里，发声与记录的第一阶段过去后，便会迎来第二个
 
 在“我人生中最好的事？最坏的事？”的问题底下，有人这样留言。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21RyYG%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9dee46d2-55c8-42b0-9117-a75d7ccf8083_5838x3892.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dee46d2-55c8-42b0-9117-a75d7ccf8083_5838x3892.jpeg&q=75)
 
 性别的悲剧，往往不止关乎性别。一场MeToo事件，也不止只是个体的不幸。其背后影射的是整个社会监督与应对机制的缺位和父权制度的压迫。
 
@@ -5030,7 +5030,7 @@ MeToo事件里，发声与记录的第一阶段过去后，便会迎来第二个
 
 她后来这样说，“我们不断在发声，又不断被压制”，但在被压制之后，她仍然想要追求一种力量，一种存在于一体的、属于女性与酷儿的，破坏与骄傲的力量。而这种力量给予我们秩序重塑的可能。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21owUL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1e76b4f8-996d-4c70-af73-ab66384e67b0_6240x4160.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e76b4f8-996d-4c70-af73-ab66384e67b0_6240x4160.jpeg&q=75)
 
 红底、黑锁，只露出双眼的少女与向上飘扬的长发。
 
@@ -5046,7 +5046,7 @@ MeToo事件里，发声与记录的第一阶段过去后，便会迎来第二个
 
 来自台湾的画家葛温也给展览寄送了她的作品《Me Too Zine》，这是一本不到10页的薄薄小册，纸面光滑，捧在手心如同捧着一叠新月。它所绘的是女性在遭遇性骚扰事件时逐渐被施暴者和负面舆论所影响，最终又重新夺回身体自主权的故事。葛温特地选用了不够精致与混乱的线条，和对比较强的鲜明色调，来描绘受害者心境的变化。在画册的第四页里，她用极细微的笔触捕捉到受害者心中的自疑：“或我想相信这段过往是爱，这样我就从来不是受害者，而是被爱者。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kPLP%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2a08cb03-b554-4248-84e3-162f62901ce2_1748x2063.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a08cb03-b554-4248-84e3-162f62901ce2_1748x2063.jpeg&q=75)
 
 启迪她写下这句话的灵感之一，是《房思琪的初恋乐园》。这本在华语世界里产生巨大影响的自传小说，是许多女权主义者最初的性别意识启蒙。MeToo大事记的两位作者也说道，“在房思琪之前，很多人尽管也遭受了类似的经历，却难以找到语言去诉说。” 林奕含的语言，给无数受害者的伤痛表达提供了范本。
 
@@ -5092,7 +5092,7 @@ MeToo事件里，发声与记录的第一阶段过去后，便会迎来第二个
 
 “我希望在有可能的地方把这种土壤再次做出来，说不定从这个泥土里面能长出些什么。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21DXVM%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7313d99c-5de9-49ec-973f-c6a96fb73899_1200x400.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7313d99c-5de9-49ec-973f-c6a96fb73899_1200x400.jpeg&q=75)
 
 荃湾警署轮奸案：在反修例运动期间，一名少女（代号X小姐）通过律师报案，称于2019年9月27日在荃湾警署内被多名警员轮奸。
 
@@ -5108,7 +5108,7 @@ MeToo事件里，发声与记录的第一阶段过去后，便会迎来第二个
 
 “我们不要就这么算了！”——《人选之人：造浪者》
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TijZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe68b8e34-29bc-419d-99dc-92fc102fe1b3_1080x720.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe68b8e34-29bc-419d-99dc-92fc102fe1b3_1080x720.jpeg&q=75)
 
 这是一篇有些特殊的文章。2024年1月，定居法国、在美参会的民运人士蔡崇国对年轻的女性行动者S进行了性骚扰。随后，S发起公开指控并向法院提告了蔡崇国。在接下来的几天里，女权主义活动人士开展了一次线上讨论会，并发起了在民主运动内反性骚扰的联名倡议信。
 
@@ -5268,7 +5268,7 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 
 如今大选已经尘埃落定，但民主不只关乎胜败。外界和政党最关注的莫过于选举结果和政治权力的分配，而作为一个人—— 一个来自中国，从来没有参与过自由选举的人，我来到台湾不只是观看一场选举，更是想看民主是什么，人民和民主的距离与关系，以及民主的语言。 ｜作者：風泰
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21jiIK%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F47c64e63-f4dc-41a7-92d8-800cc891ee59_1080x720.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47c64e63-f4dc-41a7-92d8-800cc891ee59_1080x720.jpeg&q=75)
 
 1月13日是台湾大选的日子。当天市民纷纷走进投票所投票。在投票所外侧走廊公示张贴着各政党总统副总统候选人和各立法委员的选举公报，上面详细展示了被选举者的个人信息及政见。
 
@@ -5280,7 +5280,7 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 
 “X号XXX一票”，下一秒钟，“X号XXX一票”，计票员快速重复着认票员的话，身体面向正前方的观众在计票纸画上一道，整个过程流畅又铿锵有力。我目不转睛盯着被高举的选票，确认其记录结果真的与认票员所认定的选票结果相符。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21S_Er%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F49f37842-5be5-4bc0-8a97-eed7993a2a13_1802x1352.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49f37842-5be5-4bc0-8a97-eed7993a2a13_1802x1352.jpeg&q=75)
 
 此时此刻，我的目光与其他市民的目光一起聚焦，构成了公民监票。这是我本次观选中唯一能有机会参与民主这件事。不同于在前一晚造势大会上的游离疏远感，这一次，我真真切切地感受到了人生中第一次公民权利实践的滋味，哪怕我做的仅仅是站在这里监督。
 
@@ -5290,7 +5290,7 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 
 计票站的工作人员男女老少皆有，或许他们各自都有不同的政见和喜好，都有心目中理想的总统人选，但在这一刻彼此配合、和睦相处、公正无私。这是在自由选举社会中被焕发出来的一种景象。有人会觉得民主很乱，要选这么多不同的人；计票薄上一笔一画的正字也不尽相同，或许歪歪扭扭看起来不够整齐划一，但它们井然有序，真实不假。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21fMcD%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F69f8f965-8fd1-4c59-98fe-a61d8c2b0fc4_1802x1352.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69f8f965-8fd1-4c59-98fe-a61d8c2b0fc4_1802x1352.jpeg&q=75)
 
 在选举前夜，也就是12日晚，我拜访了国民党和民众党的造势大会现场。
 
@@ -5302,7 +5302,7 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 
 我好奇问她，有自由选举好还是没有自由选举好，她答还是没有选举好。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%214Sc0%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F37cf0d8d-6c4c-4682-9bf2-6b9de7eed729_750x1027.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37cf0d8d-6c4c-4682-9bf2-6b9de7eed729_750x1027.jpeg&q=75)
 
 与此同时另一场造势大会外的马路上，人们三三两两各自走，头上无不戴着绿色的小草头饰，他们是柯文哲的支持者。我努力地在人潮中辨认来者，他们大多为男性，大多为年轻人，当中也不乏一些中年男性的身影。
 
@@ -5332,7 +5332,7 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 
 临别前，小伙子们和我碰拳道保重，我回祝他们明天投票一切顺利。 我跟随人潮渐退，看完此情此景内心难免也开始有些触动，可这样的情绪如此微弱，实在无法于心中掀起波澜。想起那位始终坐在我旁边的小伙子，我们说着同样的语言，但关系好像也不是新认识的朋友；我们两位异国异域，即便为了讲话靠近坐在一起，彼此之间的距离似乎也隔了一个庞大的“国家裂缝”，我们对着裂缝那头的彼此瞭望、喊话，有时能听清，常常不理解，总是在分离。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21sg2l%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F742c3efc-6d7c-4370-ae9e-3e2e8a4ca1fc_1500x1432.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F742c3efc-6d7c-4370-ae9e-3e2e8a4ca1fc_1500x1432.jpeg&q=75)
 
 “全过程人民民主”，“人民当家作主”，“中华人民共和国”，“人民万岁”……在中国的政治语言中能找到的代表“我”的表述基本上都与这些带有“人民”二字的话语有关，即我是这个国家的人民，而人民即为在这套语言中拥有实际权力的主体。“人民”随处可见，遍布中共的政治语言，我梦想中的那些实实在在的政治权利在这样抽象的政治语言中亦被“抽象”掉了。在现实的政治里，我几乎没被任何人和组织称为选民和公民。在身份证上是居民，在政治上是人民，在现实中是臣民。
 
@@ -5386,7 +5386,7 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 
 之前在中国的时候，我们都知道她是个传奇人物，但那次见到她，我一下子就理解了她是个什么样的人，她内心的drive（动力）是什么。以及她真的很爱挂面，她的护工说过，别的东西可以搁在厨房，河南烩面要搁在她床头的架子上。后来纽约物资丰富了，中超里能直接买到了，我每次去就背两袋，她爱死了，总乐得像花儿一样。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21s2vq%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7cd5b74a-7243-48ca-8dbd-23bccff96d52_602x338.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7cd5b74a-7243-48ca-8dbd-23bccff96d52_602x338.png&q=75)
 
 吴：90年代的时候，河南的经济还是不好的。那个时候，他们最简单的就是让老百姓卖血，而且这个是由政府组织的。在各地就起了非常破烂的、临时搭起来的棚子，没有消毒、没有白大褂，而且当时还有传言说用一个针管抽很多血，可怕的是它不是抽了血之后分管保存，而是同血型的血集中搁在一起，打散、让其沉淀，把血清提取走，再将血球输回人体。
 
@@ -5484,7 +5484,7 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 
 高耀洁一生都在说真话。我们有一个小小的短视频传得很广，其中就有一句：“真话可以不说完，但一定不要说假话。”这其实是我们做人的基本原则，你可以不再为所有的利益、亲情、政治上大大小小的压力所困，不要拿这些东西做借口，我们每个人都可以成为一个英雄，而且我相信这也是高耀洁希望看到的事情。她为什么那么希望我们端端正正地做人，她为什么那么在意那个给她写书的人是不是端端正正的记者？我觉得我们看到这些百岁老人一生的过程之后，了解她经历的每一个阶段，在每一个关键阶段做出的选择，这些才会给我们注入力量，这个力量是来自于个人内心的动力的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21QVYr%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fcf95bb6e-4df1-4740-8165-0d08a7dbc4a7_602x451.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf95bb6e-4df1-4740-8165-0d08a7dbc4a7_602x451.png&q=75)
 
 吴：其实高老师的传播渠道特别旧。她不募款，也不收任何人的钱，她在中国的时候就是靠自己自费印宣传材料，当时给农民们普及防控知识什么的。后来她在美国的这些书，还是秉承这个印刷习惯，一次印几百本来送。她只送人不卖。但是这些书还是有出版社的嘛，而且之后纸价涨了，印得越少单价越贵，所以真正的好办法应该是将它电子化，国内的人也可以看到了。她后来同意了，就说，我授权你，你爱干啥干啥吧。后来我也问能不能把这些书放在网上卖，但是只要是涉及到钱，先不说谁出钱呢，卖了书的钱往哪里走呢？反正我没去问她家里人这些决定。我的想法是应该让大家用各种各样的方式继续读到她的遗产。
 
@@ -5562,7 +5562,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 《莽莽》也正如此。这一年中，团队对以上这些议题也有过不断地讨论，咨询意见，但即便如此，我们仍然会感到十分困惑和有压力。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21nmvF%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2c202329-3087-4926-93b4-45c73c809503_1448x1448.png&q=60)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c202329-3087-4926-93b4-45c73c809503_1448x1448.png&q=55)
 
 “迷雾”笼罩，不知前路。这是我们这一年来的困惑，或许也是许多同路人的困惑。
 
@@ -5586,7 +5586,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 莽莽为何关注这位年长的人权捍卫者的故事？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21_UKW%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F903ef568-43cf-46ce-97a7-0016d33dac82_1080x720.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F903ef568-43cf-46ce-97a7-0016d33dac82_1080x720.jpeg&q=75)
 
 起初看到这样一篇关于人权律师的投稿，我本人对这个题并没有太多兴趣，更多是出于责任（my duty）来接这篇稿子，这种很强烈的“责任感”，支撑我做到最后。
 
@@ -5602,7 +5602,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 《莽莽》希望以此篇报道推动年轻世代行动者对不同世代的活动人士的关注，也在此提出某种愿景：不同世代、不同议题下的抗争者彼此能有更多对话，彼此相互关注对方的议题。
 
-![一个延长的709: “律师的律师”李昱函的执着与不屈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dkoq%21%2Cw_140%2Ch_140%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F39a1747e-f80e-4352-b40e-dfc6bee3ef19_1080x720.jpeg&q=75)
+![一个延长的709: “律师的律师”李昱函的执着与不屈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39a1747e-f80e-4352-b40e-dfc6bee3ef19_1080x720.jpeg&q=75)
 
 > 原文出處：[特别面孔｜编辑手记：一个延长的709: “律师的律师”李昱函的执着与不屈](https://read.mangmang.run/p/709-9d8)｜授權：CC BY-NC-ND 2.0
 
@@ -5614,13 +5614,13 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 李昱函，曾经是一名为了儿子维权的母亲，数年前选择踏上更加危险的道路：成为一名人权律师。在代理了709镇压中的王宇案后，她正在面临报复。如今，她已经在看守所里度过了六年，刚刚过完74岁生日。“人民”法院一纸迟来的判决决定了她还要再等待半年时间才能回家。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dkoq%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F39a1747e-f80e-4352-b40e-dfc6bee3ef19_1080x720.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39a1747e-f80e-4352-b40e-dfc6bee3ef19_1080x720.jpeg&q=75)
 
 2017年的初夏，一位人权律师从北京出发，乘坐飞机前往吉林省长春市。看起来，她只是去那里办一起平常的案子，这让她并没有引起当局的警觉。
 
 那时已经六十多岁的李昱函在人权律师的圈子里是一位备受尊敬的“老大姐”。照片里的她梳着松散的卷发，目光坚定地注视着前方，不羁而坚韧。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TMoA%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc5f23d86-e0f4-4f9f-8a55-ae002627a029_1280x904.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5f23d86-e0f4-4f9f-8a55-ae002627a029_1280x904.jpeg&q=75)
 
 长春并不是她的目的地。几天以后，她重新启程，在到达位于该省西北部边境的白城后，把交通工具换成出租车，以避开庞大的数字监控系统。一旦她在网络上购买火车票，国保 1 将获知她的行程，并对她展开拦截和骚扰。
 
@@ -5644,7 +5644,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 她们拥抱在一起。“大概两年的时间里，我是和外界完全隔绝的。”王宇开始陷入回忆，讲到这里时，她的情绪有了些略微的起伏，“两年了，第一次见到亲人那样的感觉，非常激动啊。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21KGRx%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faedb52e6-81d5-4b80-8a6f-40a68e68ee7c_400x210.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faedb52e6-81d5-4b80-8a6f-40a68e68ee7c_400x210.png&q=75)
 
 精心策划的“骗局”被揭穿，这激怒了中国政府，当局很快发起报复：几个月后，李昱函在沈阳被捕。检察官指控她涉嫌“寻衅滋事罪”和“诈骗罪”。随后她被严重超期羁押， 据称期间受到酷刑 ，直到6年后的2023年，也就是最近，才宣判。漫长的岁月里，她的一位代理律师已经离世。
 
@@ -5658,7 +5658,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 李昱函被捕九天后，当习近平在十九大上宣布成立“中央全面依法治国领导小组”时，活动家们已经清楚，对于他们而言，法律是镇压工具，无法提供保护。这个由习近平直接领导的小组不受监督且不透明，凌驾在政府和司法机构之上。“坚定不移走中国特色社会主义法治道路。” 十九大报告 中写道。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dV5V%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F53cc1189-3459-4ada-b9e3-a72db16b66e8_718x539.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53cc1189-3459-4ada-b9e3-a72db16b66e8_718x539.png&q=75)
 
 当中国几十年的经济增长开始停滞，统治出现危机。中国政府正在将法治重新表述为“依法治国”，通过加强民主性缺失的立法来为威权主义政权创造正当性来源。但是，人权律师显然仍旧固执地将法治理解为法律对权力的约束，他们希望通过为个案实现正义来巩固公民的权利基础。
 
@@ -5678,7 +5678,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 工厂的工作十分辛劳，李昱函就利用下班的业余时间自学。后来通过参加成人自考，进入吉林大学的法律专业学习。她在1990年通过律师资格考试，并在一年后开始执业。据统计，在这一时期的全国律师人数仅为三万余人。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21fedC%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F54c0b1ca-7a36-4971-9277-1d1d899c016e_869x1280.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54c0b1ca-7a36-4971-9277-1d1d899c016e_869x1280.png&q=75)
 
 平静的生活在1997年被打破。这一年，李昱函的儿子在中学里遭到严重的校园暴力：他被几个校霸索要钱财和殴打。这导致孩子患上了精神疾病，不敢上学，后来被医院鉴定为二级精神残疾。
 
@@ -5710,7 +5710,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 “一些是信仰方面的案子，”王宇回忆道，她指的是法轮功案。李昱函的另一些当事人还包括被迫害的退伍军人和各地访民。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21g9pW%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc75476f1-b9d2-4146-8818-61d1fa7c1afd_984x701.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc75476f1-b9d2-4146-8818-61d1fa7c1afd_984x701.png&q=75)
 
 当2015年7月席卷全国的镇压来临时，李昱函并没有直接成为当局的目标，直到她在一个月后勇敢地代理被捕律师王宇的案件时才卷入其中。王宇是那场运动最著名的受害者之一，她和丈夫包龙军、儿子包卓轩都遭遇强迫失踪。
 
@@ -5752,7 +5752,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 2016年年初，当王宇被转送到天津的看守所里，她感觉环境正在变得轻松——警察已经不再提审她，而是每天把她请到管教办公室谈话。警察继续要求她电视认罪，并以她在国内的儿子相威胁，为了换取把儿子送出中国和丈夫的释放，她在经历了无数个不眠之夜后妥协了。 5 2018年，包卓轩在原本计划出国的三年后终于踏上了澳洲的土地，接着又辗转来到美国，接受《莽莽》的采访时，他正在美国加利福尼亚州的一所社区大学攻读社会学学士学位。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21X2E8%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4414a82b-423d-4599-8a70-9413484fb32f_1600x893.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4414a82b-423d-4599-8a70-9413484fb32f_1600x893.png&q=75)
 
 王宇在2016年7月23号取保候审，又在天津滞留了一段时间后，一家人一起回到乌兰浩特，住进了国保安排的房子。她的一举一动都被严密监视：一旦踏出家门，国保设在附近的办公室就会警铃大响；即使只是出门买点蔬菜，便衣警察也尾随其后。
 
@@ -5760,7 +5760,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 她们拥抱，诉说着两年来的无限感慨。只是此时国保还在楼下，他们很紧张，没有太多的时间叙旧。李昱函继续做起了律师的本职工作，她让王宇和包龙军重新签署了一些委托书，确认代理关系——她担心这对夫妻会在取保期满后再次被捕。然而不久后，需要被代理的犯罪嫌疑人却变成了她自己。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21gV9J%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd75cf4d1-2cc5-4c81-bcd8-66623ff08ffb_1280x800.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd75cf4d1-2cc5-4c81-bcd8-66623ff08ffb_1280x800.png&q=75)
 
 当警察发现李昱函居然突破了严密封锁、如此大胆地挑衅他们的权威时，他们气急败坏地将她抓捕。2017年10月9日，这天是李昱函68岁的生日，警察以“融冰行动”为幌子，欺骗她称要解决她多年来上访的诉求，当她按约出现在公安局后，至今没有再走出来。
 
@@ -5774,7 +5774,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 12月李柏光律师在另一次会见后发布的通报 里描述了李昱函遭受酷刑的更多细节：在冬天，她被要求用冰冷的凉水洗澡，她购买的水果被故意放在厕所淋上尿液。 两个多月后，李柏光律师因一场离奇的肝病而去世。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CgFc%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc836615d-0617-43d2-a97a-4f1fca53ca8b_1448x1448.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc836615d-0617-43d2-a97a-4f1fca53ca8b_1448x1448.png&q=75)
 
 “我真的以为再也见不到你们了，我真担心会被他们迫害死掉！”
 
@@ -5788,7 +5788,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 “稍微有点法律常识、生活常识的人，（都会认为）我不构成犯罪。” 她告诉律师。漫长的羁押已经摧残了她的身体。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21eYQ6%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb82e98d0-7065-4fb8-87e8-d08b56d0c39b_1600x736.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb82e98d0-7065-4fb8-87e8-d08b56d0c39b_1600x736.png&q=75)
 
 该案在2021年初次开庭。起诉书里，她为残疾的儿子申请低保属于“诈骗”；在天安门前路过，则构成“寻衅滋事”。 律师做无罪辩护 ，否认了全部指控，称这是“对公民自由权利的粗暴践踏”。
 
@@ -5800,13 +5800,13 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 律师称法院甚至禁止他们携带水杯，上厕所时都有法警跟随。但同时，律师表示，法庭“认真听取了李昱函的自辩，以及辩护人的发言”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21I1LY%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff821dcdd-cdcc-498c-a693-014668c6102b_587x391.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff821dcdd-cdcc-498c-a693-014668c6102b_587x391.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bLUJ%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb3c35c2a-dc3e-45d5-b753-1070f0bbd035_872x581.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3c35c2a-dc3e-45d5-b753-1070f0bbd035_872x581.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21soBY%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff93967a2-7328-4af9-8371-d43c10f1516c_932x621.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff93967a2-7328-4af9-8371-d43c10f1516c_932x621.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%210Pai%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1abc8e66-f9df-4caa-ac15-6a450aadffc1_815x543.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1abc8e66-f9df-4caa-ac15-6a450aadffc1_815x543.webp&q=75)
 
 王宇也来到了法院，但她被拒之门外，禁止旁听。她说现场有至少几十个便衣国保，犹如戒严。不过，当各国的外交官员出现在现场时，国保们在一瞬间消失了。
 
@@ -5820,7 +5820,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 沈阳市和平区人民法院没有回复《莽莽》的置评请求。判决书并未公开 7 ，《莽莽》得到了一份判决书的副本。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21UM75%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3b27f543-884d-49f6-a5ee-4d0a4e0c11cd_1170x1156.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b27f543-884d-49f6-a5ee-4d0a4e0c11cd_1170x1156.png&q=75)
 
 献给709律师，和律师的律师，和律师的律师的律师…… █
 
@@ -5850,7 +5850,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 这篇文章来自一位柏林社群行动者“秦晓洁”的投稿。作为一名典型的“留德华”，Ta从为自己起的德语名字出发，讲述了自己从赴德读语言班到大学再到工作后关于身份认同的心路历程。而当Ta参与过在柏林的勃兰登堡门举行的乌鲁木齐大火遇难者烛光悼念活动后，Ta的想法却突然发生了转变：不想再成为“融入”，不想再成为“他者”了。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21SYWO%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe34e1c99-e6c3-42b9-8719-aa8f4e3fa069_1080x1080.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe34e1c99-e6c3-42b9-8719-aa8f4e3fa069_1080x1080.jpeg&q=75)
 
 我叫秦晓洁 1 。从我到德国的第一天起，我就知道，正确地读出我的名字，对于德国人来说是一件不可能完成的事情，无论是我的姓里面的“q”，还是名里面的“x”或者“j”，德国人都根本没有办法准确地发音。从我上语言班开始，老师努力却又别扭地叫我的名字，就是一件令我们双方都觉得颇为尴尬的事情。
 
@@ -5892,17 +5892,17 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 但我没有想到，海外多地爆发抗议集会的信息能够相对顺畅地传回中国各大高校和城市，加上长期的严格防疫封控措施已经让人忍耐到了极限，到11月底，白纸革命爆发了。和国内白纸运动参与者类似，11月26号晚上，我们在勃兰登堡门前悼念乌鲁木齐大火遇难者的集会基本上是自发的，也没有人想要特意喊出抗议性质的政治口号，所以很多参与者都没有像上一次那样戴上口罩，甚至很多参与者应该都和参与第一次抗议集会的人完全不同。然而，在相对肃穆和沉重的气氛中，我突然觉得心底有些尘封已久的情绪被触动了。我在德国的这么多年，从来没有见过这么多中国面孔来到一个带有政治反抗性质的聚会。我第一次看到了一个可以让我有归属感的群体，一个新的 “我们”，我们不再是一个个孤独的反抗的“我”，而是一群有着相似经历和经验的“我们”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21NCnL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3cb831fa-ce3c-4560-9afa-0271d8047e82_1080x720.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3cb831fa-ce3c-4560-9afa-0271d8047e82_1080x720.jpeg&q=75)
 
 我们来自中国，或许为自己能逃离中国这个社会而感到庆幸，却又为这个国家和人民的前途感到担忧；我们又都在海外生活学习，忍受着各种专为外国人或非欧盟公民所设置的限制，觉得难以把海外生活的地方当成家园。 我们恐惧过、焦虑过、也彷徨过。我感觉到，如果我能成为这样的“我们”当中的一员，成为这样的“中国人”，不但不会令我抗拒，反而正是我心所向。
 
 我相信，很多人在那两天的情绪都非常激动。社交媒体的广泛应用使得全世界的突发新闻都进入了多角度现场直播模式，在推特和 Instagram 上面海量的图片视频冲击着我的大脑。 中国人，这个我以为我最熟悉的族群，以我最没有想到的样式呈现出了我最希望看到的团结、勇气和不屈的精神——当然也喊出了我做梦都没有想到的口号。 在迷迷糊糊睡了几个小时之后，白纸革命这个名称已经遍传各大社交媒体——甚至包括中国那些接受严格审查的APP。在持续的亢奋中，我一边继续刷手机，生怕错过什么重大时刻，一边将自己各个社交媒体、头像都改为白纸革命的标志。到了傍晚，德国一台最重要的新闻节目 Tagesschau 在头条报道了中国爆发的抗议运动之后，我就收到了一位关系非常亲密的同事发来的信息:“我太喜欢你的新头像了”。沉浸在兴奋中的我看到之后就不假思索地给她打了电话，在挂完电话之后，我突然意识到我们之间这次谈话完全没有重复过往的那种模式。这一次我没有把自己当作旁观者或者评论者；这是我参与的活动，是属于我的抗议，是我的政治表达。我并非被指定成为某一个角色，而是自己选择成为了其中一份子。而我的同事，也没有将我当作一个“中国问题专家”来期待我表明自己的立场；相反，我能感受到我是她的朋友，而她在尽力支持她的朋友。我突然发现我原来可以选择成为“中国人”和被他人指定为“中国人”，是完全不一样的感受。
 
-![Proteste gegen harten Null-Covid-Kurs in China richten sich auch gegen die Regierung | tagesschau.de](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21mesp%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff117c8dd-2cc3-4338-a105-7f02497379e6_768x432.jpeg&q=75)
+![Proteste gegen harten Null-Covid-Kurs in China richten sich auch gegen die Regierung | tagesschau.de](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff117c8dd-2cc3-4338-a105-7f02497379e6_768x432.jpeg&q=75)
 
 其实那天晚上我更多的情绪还是兴奋和激动，我还想着要让更多的同事看到中国发生的事情。虽然 ta 们肯定都通过媒体知道中国爆发了前所未有的抗议活动，但我这次是真的想要给ta们一个“真切的”感受。于是我打印了几张抗议的图片，用二维码制作了相关信息，第二天一上班就贴在了我的个人储物柜上。让我感到高兴和安慰的是，很快我的储物柜上就出现了同事们贴的纸条，传递了ta们对我和“我们”的支持，更有一位同事在数天之后悄悄地将 ta 从台湾二二八纪念馆带回来的写有“民主”二字的小书签放在了我办公桌上。那几天我和关系比较近的同事们聊了很多关于抗议的事情，也聊了很多有关中国的事情，包括德国企业在中国人权问题上迄今为止仍然在扮演的不光彩角色。我渐渐发现如果接受我中国人的身份，为德国社会带来我自己的经验和视角，我反而能够更好地在这个社会中找到属于我的价值。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YNz6%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F73f498e3-e291-43b9-901d-6745ebac25e0_3024x4032.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73f498e3-e291-43b9-901d-6745ebac25e0_3024x4032.png&q=75)
 
 最典型的例子就是我对我的名字的思考。随着近年来女性运动不断推动，我愈加了解到“晓洁”这个名字背后针对女性的规训意味，也懂得“贞洁”是父权社会给女性带上的镣铐。但其实我一直并不讨厌这个名字，或许，这就是一种自我规训。这种自我规训也体现在当我的同学表示我应该保留我的中文名而不要叫 Katharina 时，我选择了听从和接受；同样当我的同事赞美中国时我条件反射般地选择了自我批判与矮化。尽管随着我对德国社会认识的不断加深，我愈加认识到德国社会也存在大量不公和压迫，但我仍然会强迫自己去否认这种压迫是结构性和制度性的；正如我会强迫自己忘记Katharina这个名字其实就是欧洲语言版的“晓洁”，其背后是父权制对女性一模一样的规训。
 
@@ -5928,7 +5928,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 这是对三位伦敦运动社群行动者的采访，他们来自中国反贼（China Deviants）、伦敦女权开放麦（50 shades of feminism）、左翼中国学生联盟（Left Chinese Student Association）。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%214NBs%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffa1f3324-282e-418e-8865-cd2cdb6b3f37_941x630.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa1f3324-282e-418e-8865-cd2cdb6b3f37_941x630.png&q=75)
 
 六月四日的伦敦天气燥热。因为是星期日，集会的人群在中午便占满了特拉法加广场。围在喷泉周围的是前来悼念39年前金庙屠杀的锡克人 1 ，而他们的后方是一群伊朗抗争者。再加上来来往往的游客穿梭在其中，广场上十分热闹。
 
@@ -5950,7 +5950,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 李文亮医生纪念会，性别问题与民主运动讨论会，防狼暴太极拳训练，六四物料工作坊……在过去的一段时间里，China Deviants 组织了各式各样的线下活动，频率每月两次左右。为了保障大家的安全，蓝莓和伙伴们会在活动前发布参与者的申请表，尽量筛除可疑人员。而在李文亮医生纪念会和六四现场，ta们也请来了安保人员，以应对意外状况的发生。“我们能做的就是把一切安全措施都做好，但是并不能百分之百消除安全隐患，因为没有什么是绝对安全的。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21t3N4%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F441a2786-25e3-4391-9fb5-b2d35ef72168_1079x721.png&q=50)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F441a2786-25e3-4391-9fb5-b2d35ef72168_1079x721.png&q=55)
 
 谈起活动的筹划，蓝莓说很多时候主题都与认识的嘉宾感兴趣的研究领域有关，有时也会在特定的时间点举行活动。比如在四月底，蓝莓和伙伴们邀请到了学运前辈邵江先生，做了一次探讨民刊在民运中集结反抗作用的讲座。因为当天也是林昭的忌日，大家还一起用红笔抄写了她当年在狱中所作的血书，在草地上点燃蜡烛进行悼念。
 
@@ -5990,7 +5990,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 “让我很感动的一点是，一群社恐上台讲话，然后还讲了很多。所以说父权制让外向的人变得内向，全女环境让内向的人变得外向。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21z5Az%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4894ad19-8ac7-452b-83ff-68690d2d6c2c_967x769.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4894ad19-8ac7-452b-83ff-68690d2d6c2c_967x769.png&q=75)
 
 截至采访时，暖建国和朋友们已办完第二期的开放麦。她们专门找了插画师定制海报，并在活动的前一周为演员们安排了线上工作坊，以便交流意见。在开放麦的结尾，她也鼓励台下的朋友为各自的社群打广告：“我希望大家以后形成一个互相帮助的网络。有了开放麦这样的一个girls help girls（女性互助）的空间后，自我赋权会更容易些，之后也有做更多事情的可能。”
 
@@ -6010,7 +6010,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 此外，德曼也认为罢工活动和华人移民的利益切切相关：“英国大学的学生很国际化，老师也有很多来自不同国家有移民背景的，甚至是中国人。而在 UCU 的结构里，移民老师的声音往往得不到很好的表达。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21HST9%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9672a03f-3d5e-4f1f-9d37-172033fbcc9e_2048x1463.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9672a03f-3d5e-4f1f-9d37-172033fbcc9e_2048x1463.png&q=75)
 
 但另一方面，德曼也观察到很多中国留学生“对老师们的工资情况，就业情况，以及ta们没有长期合同的现象可能不是很了解，所以对罢工有一定反感。大家的学费又交得那么贵，他们就会觉得不应该罢工。” 为了给同学们普及 UCU 罢工的背景，德曼和朋友们专门制作了中文的传单在社交媒体上传播，并将打印版在学校附近发放了近两百份。在由China Deviants组织的李文亮医生纪念会上，笔者也收到了来自联盟成员的一份传单。虽然接传单在英国并不是件稀罕的事，但是头一次见到简体中文的纸质罢工倡议，还是让笔者感到陌生又亲切。
 
@@ -6098,7 +6098,7 @@ H： 其实这取决于他们内部的讨论或者他们现在的状况是怎样
 
 所以，如果我们真的想要避免共产党打台湾，就是现在要把事情搞清楚，这不是现在德国政府想要做的事情，那我们就有很多事情可以说服他们要改变。还有就是在香港、中国内部的问题，其实他们也有很多可以做。比如说对于香港的公民社会，在中国的公民社会的一些支持，他们过去对香港支持很多，但是对中国其实没有真的太多。如果他们跟中国的关系只有经济的话，那还是不够的。我们就必须要通过让每一个国家跟中国有关系，通过一点一点的压力去推动一些改变。（完）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21SoR9%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4b04727a-7177-4f9a-a04d-6073341238fd_5755x3767.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b04727a-7177-4f9a-a04d-6073341238fd_5755x3767.jpeg&q=75)
 
 （背后是哥廷根阿尔巴尼广场纪念碑上来自德国诗人Heinrich Heine的话：“焚书者，终焚人”）
 
@@ -6122,7 +6122,7 @@ China Wahl Check是Freiheit für Hongkong e.V.结合 2021 年德国联邦议院�
 
 《莽莽》团队早前前往德国哥廷根，专访香港行动家黄台仰。黄穿着衬衫，梳着背头，带领我们游览了小城城区和公园。我们辗转坐进一家安静的咖啡馆进行访谈，访谈途中黄的伴侣为我们送来几本由海外离散港人创办的独立杂志《如水》，黄本人也是《如水》的编委。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21nceV%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F14fdb83c-7023-47b5-9b70-262caf96b6b7_5505x3737.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14fdb83c-7023-47b5-9b70-262caf96b6b7_5505x3737.jpeg&q=75)
 
 M：来德国已经多年，你目前的生活状况如何？
 
@@ -6198,7 +6198,7 @@ H： “香港独立”不单只是我们政治的一个最终目标，其实也
 
 首先要定义什么是独立，有政治的独立，也有理想的独立就是我们可以当家做主，我们不受其他外在力量去支配我们，这个是比较抽象的一个定义。香港独立可以有不同的形式，我们可以跟其他中国独立的省——或独立的国家组成像欧盟一样的政体。香港是政治意义上独立，但是我们跟其他中国的省有一个对等的关系， 不同的省、不同的人民都可以自由选择我们这个地方的未来，我们这个群体的未来是怎样的。所以如果我们香港人不追求香港独立或是我们不敢去想香港独立，那我们就永远会困在大一统的框架底下，在大一统的框架底下有很多事情，比如共产党现在在做的事情就变得合理化了 ——因为我们中国必须要大一统，所以如果有一些人，譬如说在新疆的维吾尔人，他们不同的文化、不同的宗教让他们有不同的想法，而不同的想法造成冲突，造成这一个一统的国家“不和谐”，不和谐的话我们就需要“和谐”他们，所以就会有压迫的政策了。所以在大一统的框架底下压迫是必然的。 我们如果要让在中国不同的人、不同的民族真正有他们的自主性的话，只有打破大一统的框架，我们才有空间去思考怎样去拥有我们自己的主体性 ，这样才可能有真正意义的和谐，也就是民族共荣。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21mFZa%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6c8aaea3-4221-4c65-a73c-096038084aa8_5430x3559.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c8aaea3-4221-4c65-a73c-096038084aa8_5430x3559.jpeg&q=75)
 
 Freiheit für Hongkong e.V. 是一个总部设在柏林的非营利性协会。该协会成立于 2022 年，由来自德国和香港的活动家组成，以应对香港人权状况的持续恶化。
 
@@ -6216,7 +6216,7 @@ Freiheit für Hongkong e.V. 是一个总部设在柏林的非营利性协会。�
 
 The oppression of countless Uyghur people in China has been confirmed by many democratic countries. China has not only maintained its denial but has also severely blocked all information about it, in spite of repeated condemnations from Europe and the United States. A wide range of people in mainland China know very little about the real situation of their Uyghur neighbours. Mang Mang met a young Uyghur man who protested in front of the Chinese Embassy in Berlin on December 3, 2022. He tells Mang Mang the reason for his participation in the Chinese youth protest in recent months, as well as some words he had rarely spoken to Han Chinese.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21A6Fm%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F94417ba5-b6c9-4c4f-bcae-4006371f86a1_879x681.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F94417ba5-b6c9-4c4f-bcae-4006371f86a1_879x681.jpeg&q=75)
 
 Uyghur Boy (a pseudonym) is a 25-year-old immigrant who has been living in Germany since 2021. Wearing a blue vest with a star and moon pattern, the symbol for "East Turkistan", Mang Mang（莽莽）met him at a rally against China’s authoritarian rule in front of the Chinese Embassy in Berlin on December 3, 2022. Extremely cautious about protecting his identity and hiding his appearance, he repeatedly explains that he has to do so for the sake of his relatives and friends in China.
 
@@ -6230,7 +6230,7 @@ The government’s decision to lift lockdown was supposedly sparked by protests 
 
 In this wave of condemnation of government policies, many overseas Chinese also demonstrated their solidarity with the people at home. By October 2022, following Peng Lifa(彭立发), a protester in Beijing against one-party dictatorship and the Zero-COVID policy, actions by Chinese youth in solidarity withPeng Lifa, and for democracy and freedom of speech, had begun to spread in several countries in Europe and the United States. Immediately after the Ürümqi fire, they echoed the protests in China by starting a new movement, the “A4 Revolution”. The protesters hold aloft a blank A4 sheet of paper to express their unspoken but conspicuous opposition to the Chinese government's strict censorship and authoritarian rule.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YT0F%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe2861c4b-a1a2-4a3a-8bd0-db22d63e9b86_586x416.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2861c4b-a1a2-4a3a-8bd0-db22d63e9b86_586x416.jpeg&q=75)
 
 ▲Uyghur protesters at the A4 Revolution rally on December 3, 2022, Berlin
 
@@ -6246,7 +6246,7 @@ Ever since the Chinese Communist Party(CCP) took power, the government has been 
 
 Before participating in the anti-authoritarian protests in December 2022, Uyghur Boy did not have friends of Han Chinese. “I have never talked to a Han Chinese about our situations Uyghurs before, because many of them don't believe us and say we are liars,” Uyghur Boy continues, but “A4 revolution” makes this new connection possible, “Seeing the protests worldwide after the Ürümqi fire, I realise that there are Han Chinese who are different from the ones I remember.”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21mcO1%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5b5110a6-c329-42fe-95a4-eb6cb9bab67e.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b5110a6-c329-42fe-95a4-eb6cb9bab67e.jpeg&q=75)
 
 “Since the 1950s, the Communist Party has sent many uneducated and ignorant people to Xinjiang who have zero respect for our culture and beliefs,” a sudden burst of anger erupts in the Uyghur Boy's voice, “I remember when I was growing up, many Han Chinese would even mock us with extremely insulting remarks, such as, “Do you not eat pork because your ancestors were pigs?”
 
@@ -6280,7 +6280,7 @@ On the one hand, for those who have never been marginalised or punished for thei
 
 At a rally on Human Rights Day on December 10, 2022, a group of Chinese protesters of “A4Revolution” chanted “Free Xinjiang” and“Stand with Uyghurs”. For Uyghur Boy and other Uyghur protesters, although the Ürümqi fire was extremely saddening, it did awaken some Chinese people to face up to what has happened to the Uyghurs in Xinjiang.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21byhp%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8e85f027-adad-4732-a93c-8626b48d46b2_587x452.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e85f027-adad-4732-a93c-8626b48d46b2_587x452.png&q=75)
 
 ▲ A Boy with his father on Human Rights Day on December 10, 2022, Berlin
 
@@ -6296,7 +6296,7 @@ Nevertheless, Uyghur Boy says that he still hopes the virtually groundless and m
 
 Compromise and oblivion will never be an option for Uyghurs, no matter how small their voice may presently sound. China’s human rights violations against the Uyghurs and other Muslim groups do not seem to be ending. As the CCP keeps denying all the allegations, there are few avenues to investigate the whereabouts of the victims, and the Chinese authorities suspected of committing the crimes have not yet faced any legal consequences. The path to freedom for Uyghur people may still be lonely and rocky. When their vast homeland of more than 1.6 million square kilometres has been turned into a prison, the question of how to get out of this predicament is a difficult one. Sadly, however, as seen many times throughout history, for whatever reason, most people are accustomed to shutting their eyes to the suffering of others. And this is exactly what an authoritarian regime relishes.
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212S9P%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5e627930-68f7-4b86-9d1e-ba93e9c0dccf_879x681.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e627930-68f7-4b86-9d1e-ba93e9c0dccf_879x681.jpeg&q=75)
 
 ▲ A Girl on Human Rights Day on December 10, 2022, Berlin
 
@@ -6328,7 +6328,7 @@ The Bingtuan: China’s Paramilitary Colonizing Force in East Turkestan 04.2018 
 
 24.05.2022 Spiegel International: Data Leak Provides a Look into China's Brutal Camp System https://www.spiegel.de/international/window-into-a-police-state-data-leak-provides-a-look-into-china-s-brutal-camp-system-a-b81a6538-369d-4511-ac94-9b11c28a1f5a
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21vdn5%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F946a5860-c339-405b-9681-bf4b85e8b9d4_529x771.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F946a5860-c339-405b-9681-bf4b85e8b9d4_529x771.jpeg&q=75)
 
 ▲ A Poster on Human Rights Day on December 10, 2022, Berlin
 
@@ -6342,7 +6342,7 @@ The Bingtuan: China’s Paramilitary Colonizing Force in East Turkestan 04.2018 
 
 编者前言： 上世纪六十年代，有一群西柏林留学生曾站在历史的风口浪尖，其留下的手稿一度散佚。而当它们偶然被挖掘出来，行动者们的身影在碎片化的叙述中短暂地闪现，真实的恐惧从三段回忆录日记中漫开，三位来自黑暗时代的人蘸着恐惧化成的墨，书写那段不能被尘封的历史......
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21ZKTw%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8955292b-6718-48bb-bf71-6e3c985900b3_1080x1080.png&q=30)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8955292b-6718-48bb-bf71-6e3c985900b3_1080x1080.png&q=30)
 
 “安全是一种生活方式”，这是克莉丝临走前留下的忠告。得知维克特失踪后，六神无主的我们找到了克莉丝寻求帮助，她经验老道，曾经在东德政府的监控下出版地下刊物。克莉丝向我们讲述了她的故事和经验，包括如何避开史塔西的日常监控，使用假地址收发信件，尽量避免使用电报和邮政系统——这些都在政权的监视之下…………回到家后，我看着家里新买的意大利产奥利维蒂打字机，突然产生了巨大的恐惧，它是否有一个黑匣子，记录了我所有敲过的字？那底部的铭牌和有些缺陷的F键，会不会成为之后定我罪的证据？我为什么这么懒惰，能用纸笔的一切工作却要使用打字机？！尽管我曾是那么喜欢它的触感，排了许久的队才抢到的。
 
@@ -6364,7 +6364,7 @@ The Bingtuan: China’s Paramilitary Colonizing Force in East Turkestan 04.2018 
 
 妈妈，我希望我是一只水母，无耳鼻舌身，全聋盲哑，这样他们即使抓住我，也无法拷问我。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Sv8j%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F205d8c7a-f8d5-450d-84a7-460b27e871c5_1337x1866.png&q=10)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F205d8c7a-f8d5-450d-84a7-460b27e871c5_1337x1866.png&q=10)
 
 “妈妈，我希望我是一只水母，无耳鼻舌身，全聋盲哑，这样他们即使抓住我，也无法拷问我。”
 
@@ -6404,7 +6404,7 @@ The Bingtuan: China’s Paramilitary Colonizing Force in East Turkestan 04.2018 
 
 很冷，我从未历经过这样的春寒，也从未历经这般遥远又近在咫尺的恐惧。自从知道有人在那边被捕，我便开始一遍遍预习我被捕获的场景。会是无窗的四面墙壁吗？会有将眼睛刺激得流泪不止的白炽灯吗，像姐姐说的一样？我是如此弱小不堪一击，如果我坐在那张椅子上的时候正在月经来潮怎么办？他们会嘲笑我的流血吗？我有资格坐在那里由他们嘲笑吗？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21hBhm%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe6644956-4ba4-4a77-928a-19cdf97ca9d0_1326x1919.png&q=5)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6644956-4ba4-4a77-928a-19cdf97ca9d0_1326x1919.png&q=5)
 
 “自从知道有人在那边被捕，我便开始一遍遍预习我被捕获的场景。”
 
@@ -6442,7 +6442,7 @@ The Bingtuan: China’s Paramilitary Colonizing Force in East Turkestan 04.2018 
 
 *本文及文中插图作品均采用 CC BY-NC-ND (署名-非商业性使用-禁止改作) 4.0 国际许可协议进行授权，感谢你的支持与配合。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%210TED%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc3dc07ce-d0cf-439f-90f6-8e8c655b19c6_1346x989.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc3dc07ce-d0cf-439f-90f6-8e8c655b19c6_1346x989.png&q=75)
 
 Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts and support my work.
 
@@ -6456,7 +6456,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 这是“不要算了”赛博游行中的第一篇自述文。作者讲述了随着年龄增长所经历过的程度不一的性侵犯，对权力不平等和强奸文化做出剖析，发出了具有分量的质问。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21S9UW%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F90f59488-721c-4996-9a5b-c68c2ebc74a5_1080x1080.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F90f59488-721c-4996-9a5b-c68c2ebc74a5_1080x1080.png&q=75)
 
 本文将通过我个人从小到大遭遇的事件，来说明我的观点，提出我的质问。陈述事件将会尽量少用比喻的修辞，以客观的第三人的角度来陈述这些事件。然而，在我如此努力想客观、公正地表明我的立场的时候，文化、审查等等对我的强奸就已经开始了。请读者原谅我分不清性侵、强奸、猥亵、性骚扰的区别，它们的区别好像就是“插入”与否，生殖器“露出”与否……吗？我不懂，明明都是对一个人的无情碾压，而法律名词的区分，似乎对受到的伤害也一并区分等级。肉体的痛苦和伤害也许可以区分等级，但是精神的创伤又要怎么区分呢？因此请原谅，不分清几者实在是我没有这项能力。以下的事件，以我成长从小到大为序。
 
@@ -6486,7 +6486,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 所以“性骚扰”的“性”，不是“性别”的“性”，是“性交”的“性”，“性侵”的“性”。 它带着它天然的暴力属性而来，它没有戴上锁住它的镣铐，它是凶悍的；无法在现有的字典里找到精确定义，无法用现存的逻辑去与它沟通、抗争——因为它就是由父权逻辑生产出来的。只能自己积蓄力量，等到我自己成年、取得了权力，用权力去威吓这些曾经的施暴者，让他们对我客气，有距离。这是一种力量对力量的威吓。可是我很不明白，为什么不能让伤害从未发生呢？为什么人不能有良知呢？为什么政治课的教师不能深刻学习自己教授的内容呢？如果连课本都是假的，如果连基础教育都是虚假的、不值一信、可以只说不做的，那么我们考取高分努力理解又是为了什么？那么到底是什么建构了我们的认知？为什么我们质疑的声音却总是发不出来呢？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21j3-I%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffc1e4e12-b360-4489-a29d-5ebf091abbdc_1453x1447.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc1e4e12-b360-4489-a29d-5ebf091abbdc_1453x1447.jpeg&q=75)
 
 Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts and support my work.
 
@@ -6530,7 +6530,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 《莽莽》作为写作平台同样会坚定地支持你的创作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21gP9m%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1d1ec1ea-ac3c-45d1-8b1a-a974ffdbb9d9_4961x3543.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d1ec1ea-ac3c-45d1-8b1a-a974ffdbb9d9_4961x3543.jpeg&q=75)
 
 > 原文出處：[告读者 | 关于这段时间的我们](https://read.mangmang.run/p/620)｜授權：CC BY-NC-ND 2.0
 
@@ -6542,7 +6542,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 “Oath to our friend’s blood, we will stay till the end of this way.”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21_SfZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff01125ba-001f-43a4-bf1c-cac9aa0602db_4000x6000.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff01125ba-001f-43a4-bf1c-cac9aa0602db_4000x6000.jpeg&q=75)
 
 ▲摄影：Justin Essah @Unsplash
 
@@ -6572,7 +6572,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 平安夜下午，非常有幸请到伦敦女权社群的三位伙伴cheesecake, mushroom和蘑菇鱼与《莽莽》做了一次女权活动者的经验分享。三位共同讲述了走上街头参加抗议的契机，也分享了作为中国女权活动者的经验。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21PFl4%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F149a1037-dd05-450d-908b-ff05ba08a90e.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F149a1037-dd05-450d-908b-ff05ba08a90e.jpeg&q=75)
 
 在目睹国内一桩桩令人愤怒心寒的新闻时，我常常在心里想：国内怎么还不造反？作为一个长期关注女性受迫害事件的女性，我这些年其实长期处于一种极度愤怒、焦虑的状态。
 
@@ -6584,7 +6584,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 他们陆续开展的线下活动我们都参与了，但我们不会像听命令式地、等级制地原地等待，我们开始有自己的准备。后来在特拉法加广场，一次可能有200人的活动现场，我们做了一些铁链女的和女权的牌子，有意识地想加入明确的女性主义意象，我们想让大家了解和看到中国女性受压迫的现状。从那一次之后，基本上只要我们参加，就都会有这样的女权元素在里面，如果有些男人说这叫夹带私货，是，我们就是夹带私货的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%210dIn%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F430752b6-1bd0-4d1e-940d-5f69d27b272b.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F430752b6-1bd0-4d1e-940d-5f69d27b272b.jpeg&q=75)
 
 我们是抗议活动参与者，也是女权活动组织者
 
@@ -6648,7 +6648,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 就像在《如何压抑女性写作》里面有一句话是这样说的：每一个女性都是从零开始，因为我们找不到任何女性榜样。能被看到的女性榜样有限，可获取的渠道也有限，那么只有当我们努力把这些东西传承下来之后，我们的知识和经验才是不断累加的，而不是每一代人都去重新创造，让每一代人都活在孤独中。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21f0KO%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa62bde6b-265e-4242-bf3a-8b69ed5418e2.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa62bde6b-265e-4242-bf3a-8b69ed5418e2.jpeg&q=75)
 
 面向中国拉拉的纸质杂志，于2005年12月发布创刊号。
 
@@ -6666,7 +6666,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 抗议活动讲述者：fanfan，坐标英国，小说作者，在乌鲁木齐大火后，参与了11.27位于伦敦大使馆门口的烛光悼念活动，以下是她对当晚经历的讲述。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21mJEx%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8e25f9f3-34aa-41b3-b739-9245727a677d_504x541.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e25f9f3-34aa-41b3-b739-9245727a677d_504x541.png&q=75)
 
 在大使馆门口是我人生第一次走出家门站上街头参加抗议活动，之前从来没有过，这次是真正意义上第一次了，我举了一个“宅女上街吧”的牌子。
 
@@ -6678,7 +6678,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 我印象特别深刻的是乌鲁木齐大火之后，看到乌鲁木齐的人上街了，我没有想过这件事情会发展成这个样子。我在脑海中设想过很多次民众上街游行抗议诸如此类的场景，但那一刻的震撼是没想到它会“真的”发生这么快。同时在那个瞬间，更让我感到痛苦的是因为发生这一切的地方在新疆乌鲁木齐，这个我们熟知的受压迫最多的、被强权高压管制的地方，而在这样的地方，很多事情又是不被允许说的，我们身处外界的人是很难触及这片土地真正的伤痛的，结果在这儿生活着的人们又不得不站出来去反抗，我们没有办法想象上街之后他们会面临什么？讽刺的是这场大火好像不太会发生在上海，也不可能发生在北京这样的城市，恰恰只能发生在那儿。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21E7C5%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F93146d9b-9e8b-4a18-b658-94e2d6f7613f_453x624.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F93146d9b-9e8b-4a18-b658-94e2d6f7613f_453x624.jpeg&q=75)
 
 走上街头去抗议是不得不去做的事情，我没有什么担忧。
 
@@ -6702,7 +6702,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 这样的差异很明显也非常有意思，中国人的生活经验和西方白人的经验完全不一样，我们没有参与民主选举的经历，也不知道如何获取政党信息。更具体一点，西方人在大学里面受到了不公正待遇后，他们会讨论如何使用正当途径争取自己的权益，但是中国人好像不会这样去做，因为我们完全缺乏政治教育，我们不被允许讨论“权利”。这样一种政治生活完全缺席的状态，方方面面影响了中国人的生存经验，我觉得对于一个公民来说这很恐怖，但好像没有什么办法。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21278s%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F26eb0a80-b2cd-4e79-9a7a-1e7f505516a1_907x625.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26eb0a80-b2cd-4e79-9a7a-1e7f505516a1_907x625.jpeg&q=75)
 
 其实在场大多数抗议者都是在中国大陆出生长大的，在如此高压的环境下成长，有多少人能有在几千人的场合中拿着话筒大声表达自己想法的机会。大声喊出“我是拉拉”，“我是无政府主义者”，“我要自由公义”，“我希望这个国家怎么样”等等，说出从未有机会说出来的话，我觉得这就是有意义的。大声喊出诉求后，会有一种重新掌握回自己语言的感觉，这很重要。政府可以发明出“转运”、“清零”这样的词语，而我们的中文里面也保留着“自由”和“公义”，我们应该不停地说下去。
 
@@ -6732,7 +6732,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 无数维吾尔人在中国受到压迫的事实已得到了许多民主国家的证实，然而中国政府不仅坚决否认，而且不顾欧美国家的一再谴责，严密地封锁了所有的相关信息。中国大陆的许多人对他们维吾尔邻居的真实情况知之甚少。《莽莽》采访了一位2022年12月3日在中国驻柏林大使馆前抗议的维吾尔青年。他向我们透露了参加中国青年抗议活动的原因，以及一些鲜有对汉族人说过的话。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21A6Fm%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F94417ba5-b6c9-4c4f-bcae-4006371f86a1_879x681.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F94417ba5-b6c9-4c4f-bcae-4006371f86a1_879x681.jpeg&q=75)
 
 ▲ 吐鲁番市鄯善县吐峪沟麻扎村进村道路（2021），摄影：Erwin
 
@@ -6748,7 +6748,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 政府取消动态清零看似由中国各地的抗议活动引发。2022年11月24日，新疆维吾尔自治区首府乌鲁木齐的一栋公寓发生火灾，造成了许多伤亡，各种形式的反清零抗议活动席卷了中国的一些城市。许多人相信，那些葬身火海的维吾尔人本有可能逃生，然而长达三个月的清零封城让人们无法逃离，在一些地区，一些居民的家门甚至被直接焊死。同时，据媒体报道，自抗议以来，已经有几十名参与者被捕或失踪。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YT0F%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe2861c4b-a1a2-4a3a-8bd0-db22d63e9b86_586x416.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2861c4b-a1a2-4a3a-8bd0-db22d63e9b86_586x416.jpeg&q=75)
 
 ▲Uyghur protesters at the A4 Revolution rally on December 3, 2022, Berlin
 
@@ -6764,7 +6764,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 自从中国共产党（ CCP ） 建政以来，政府在新疆一直奉行明确的同化政策，如强制使用汉语普通话，并严格审查宗教活动。在民族团结与和平共处的名义下，这些强制性的政策实际上埋没了各民族生活和文化的精髓，与真正的多元化背道而驰。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21mcO1%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5b5110a6-c329-42fe-95a4-eb6cb9bab67e.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b5110a6-c329-42fe-95a4-eb6cb9bab67e.jpeg&q=75)
 
 ▲吐鲁番市鄯善县吐峪沟麻扎村清真寺附近（2021），摄影：Erwin
 
@@ -6802,7 +6802,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 在2022年12月国际人权日的集会上，一队中国抗议者高呼“让新疆自由” 和“ 与维吾尔人站在一起”。对维吾尔男孩和其他维吾尔抗议者来说，在乌鲁木齐大火带来悲伤之余，一些中国人的确因此而觉醒，并正视维吾尔人在新疆的遭遇。他继而恳切地说：“我明白这是一个很好的机会，让我们借此说出中国政府的罪行，并告诉更多的人，我们维吾尔人在中国遭受了什么，为何我们对中共如此不满，为何我们渴望独立！”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21byhp%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8e85f027-adad-4732-a93c-8626b48d46b2_587x452.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e85f027-adad-4732-a93c-8626b48d46b2_587x452.png&q=75)
 
 ▲ A Boy with his father on Human Rights Day on December 10, 2022, Berlin
 
@@ -6820,7 +6820,7 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 维吾尔族人的自由之路或许依旧孤独而坎坷。当他们160多万平方公里的广袤家园被变成监狱，如何逃离这种困境是一个极为艰难的问题。然而可悲的是，正如历史上能多次看到的那样，无论出于什么原因，大多数人都习惯于对他人的苦难视而不见。而这正是一个专制政权乐于看到的。■
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212S9P%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5e627930-68f7-4b86-9d1e-ba93e9c0dccf_879x681.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e627930-68f7-4b86-9d1e-ba93e9c0dccf_879x681.jpeg&q=75)
 
 ▲ A Girl on Human Rights Day on December 10, 2022, Berlin
 
@@ -6850,7 +6850,7 @@ The Bingtuan: China’s Paramilitary Colonizing Force in East Turkestan 04.2018 
 
 24.05.2022 Spiegel International: Data Leak Provides a Look into China's Brutal Camp System https://www.spiegel.de/international/window-into-a-police-state-data-leak-provides-a-look-into-china-s-brutal-camp-system-a-b81a6538-369d-4511-ac94-9b11c28a1f5a
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21vdn5%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F946a5860-c339-405b-9681-bf4b85e8b9d4_529x771.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F946a5860-c339-405b-9681-bf4b85e8b9d4_529x771.jpeg&q=75)
 
 ▲A Poster on Human Rights Day on December 10, 2022, Berlin
 
@@ -6880,7 +6880,7 @@ Camila Ribeiro Rocha（德国）： 這是我的第一次線下行動。促使�
 
 火光（美国）： 是的。我国内的好朋友和我说，他们（和他们在国内的朋友）生活的非常糟糕，精神和生理压力都越来越大。再加上乌鲁木齐的火灾让我觉得，我每一个认识的在中国大陆的人都处在危险中，所以我决定做些什么。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MFjK%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F69961326-296c-431e-81c4-5f103cbe88f1_643x416.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69961326-296c-431e-81c4-5f103cbe88f1_643x416.jpeg&q=75)
 
 ▲2022年12月3日，德国华人在柏林大使馆前竖中指抗议
 
@@ -6968,7 +6968,7 @@ kun（美国）： 认识，“学生搞的乱七八糟的”。
 
 蘿妲（德国）： 有兩個朋友知道，其中一個在國內，她們都很認可我，另一個在德國的原本對這類活動無興趣，現在也開始關注。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21SrHJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5123da7c-2fdc-4f98-94b5-215a624b04a8_605x454.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5123da7c-2fdc-4f98-94b5-215a624b04a8_605x454.jpeg&q=75)
 
 ▲ 2022年12月3日，德国华人在柏林亚历山大广场举牌声援中国女权运动
 
@@ -7016,7 +7016,7 @@ Tabitha（美国）： 因為不知道所以才需要練習，activism不是一�
 
 山林道（德国）： 引用幾句歌詞作答：「無論我有百般對或者千般錯全心去承受結果面對世界一切那怕會如何全心保存真的我」任何行動都有意義： 「做好自己的本份，用一種民主、文明的生活方式，去感動你周圍的人」■
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dsJw%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F51fc9ef8-8b25-473c-a2db-82b37ddc238e_879x1007.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51fc9ef8-8b25-473c-a2db-82b37ddc238e_879x1007.jpeg&q=75)
 
 ▲2022年11月26日，德国华人在勃兰登堡门机会悼念乌鲁木齐火灾遇难者
 
@@ -7028,7 +7028,7 @@ Tabitha（美国）： 因為不知道所以才需要練習，activism不是一�
 
 *2023-05-01*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%214nrh%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffbc58af1-2746-4168-8701-ab5908d77550_4000x6000.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbc58af1-2746-4168-8701-ab5908d77550_4000x6000.jpeg&q=75)
 
 ▲Photo：Justin Essah @Unsplash
 
@@ -7068,7 +7068,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 本文来自讲述者：K，北京，媒体人。ta参与了北京的白纸抗议运动。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%218ROb%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F82953bf8-587c-4fbf-911f-f6b8e62df314_530x757.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F82953bf8-587c-4fbf-911f-f6b8e62df314_530x757.jpeg&q=75)
 
 今年所有的事情都必须用政治来解释。防疫带来社会静态，也导致思想层面的静止。
 
@@ -7172,7 +7172,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 
 我对这份工作的理解是，它提供一定的福祉保障，为心理状态不佳的隔离人员解决困难、尽可能避免其在这段时间内遭遇创伤。但是，在这片土地上，这一意义更多体现为“维持各项制度稳定运行”的目标。我想起之前某精神专科医院的医师开展培训，说哪些患者是高风险、哪些是低风险；医生、社区、警察形成的网络会怎样管理这些人云云。如果人被叙述成了“需要管理的风险”，而不是有能动性的生命，何谈去帮助和关怀呢？
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21u-pZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F65efa072-0db5-47da-8c3a-2ac59d1952a3_904x1280.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65efa072-0db5-47da-8c3a-2ac59d1952a3_904x1280.jpeg&q=75)
 
 从服务隔离人员的工作者成为隔离人员，就在一瞬间
 
@@ -7192,7 +7192,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 
 我从别的酒店工作人员那里听说，有份文件上写着我们隔离点的名字，说要撤点，但这份文件又没有发到我们手上。所以有人说一时半会儿也撤不掉。传来的消息一天变一个样。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21D3io%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3c05b11b-74a7-4b10-b5dc-fa39eadeee08_904x1280.jpeg&q=30)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3c05b11b-74a7-4b10-b5dc-fa39eadeee08_904x1280.jpeg&q=25)
 
 我之前在社区担任派遣性质的心理咨询师，但是岗位属性比在隔离点要模糊得多。我可能是一个调解员，也可能是一个社工，很少时候是一个纯粹的心理咨询师。我会被叫去派出所“处理案件”，需要去别人家里走访，需要面向社区居民开展活动，需要出去发传单，需要协助其他同事……偶尔的偶尔才会接个案咨询。今年我也有参与社区核酸点的协助工作、接听防疫热线等等，需要回答来自市民关于防疫的五花八门的问题。当然这一情况在不同的社区会有所不同，有些咨询师可以专注在咨询和讲座服务上。这主要看你的领导究竟能不能认识到很重要的一点：心理咨询师是一个专业岗位，而非什么差事都做的万金油。
 
@@ -7278,7 +7278,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 
 从白纸运动到后来国内防疫政策转变，你其实能感觉到当局用这种转弯式的放开来报复民众，它告诉你，你要闹的话，我要让你看到闹的后果是什么。它用这种极端的方式一方面消耗了自己的公信力，另一方面又以此加强了对民众的控制力。这是非常没有人性的行为。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%211559%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faf8da7f6-48ef-4d53-a5c9-d0b97dd0d434_368x270.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf8da7f6-48ef-4d53-a5c9-d0b97dd0d434_368x270.jpeg&q=75)
 
 铤而走险出来寻求庇护，是因为在国内的状态已经无法再支撑我继续生活下去了
 
@@ -7302,7 +7302,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 
 王目前在难民中心等待着明年的庇护申请听证程序。笔者与ta的通话背景中时常传来乌克兰难民儿童的哭泣声。■
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21DZ_j%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa509b133-febf-4ff4-965e-ce495877eb01_369x295.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa509b133-febf-4ff4-965e-ce495877eb01_369x295.jpeg&q=75)
 
 > 原文出處：[2022年度回顾｜离开是为了不再回来：一位跨性别者决定寻求庇护](https://read.mangmang.run/p/2022-be0)｜授權：CC BY-NC-ND 2.0
 
@@ -7314,7 +7314,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 
 距2022年11月《莽莽》团队正式成立，至今已有两个月。在这短暂的历史瞬间里，我们经历了海外各地华人反对极权的抗争运动之兴起，也见证了国内白纸运动的“昙花一现”。如今抗争运动的潮水似乎渐渐退去，许多声音、图像、记忆与思想随着时间流逝，在审查中被抹去。但这并不意味着一切已经恢复平静，一切，也不可能再回到历史发生前的平静。在这人群散去的大地之下，还有滚烫的岩浆在暗自涌动。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21QjyI%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5ef28610-13bd-4406-b00a-b5406821e766_4961x3543.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ef28610-13bd-4406-b00a-b5406821e766_4961x3543.jpeg&q=75)
 
 距2022年11月《莽莽》团队正式成立，至今已有两个月。
 
@@ -7350,7 +7350,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 
 *2023-01-01*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21vvfG%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F30bce9d5-0754-4b87-9d3f-35cf5a68b604_4961x3543.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F30bce9d5-0754-4b87-9d3f-35cf5a68b604_4961x3543.jpeg&q=75)
 
 一路走来，我们穿过漫长黑暗的历史隧道。冰冻三尺，江苏“丰县八孩铁链母亲”事件从引发全国关注到不了了之，让我们对法治公义彻底失望；春寒料峭，上海精准防疫泡沫破灭、严酷封城摧毁了几代中产对发展成果的信心。“润”出去，成为不少人最终的抉择；而那些“润”不走的人们，亦在日复一日测核酸的消磨里、在基层防疫无法无天的折腾中渐渐失去对生活的预期，甚至失去生活本身......
 
@@ -7408,9 +7408,9 @@ C：我们一直以来有定期举办一些读书会。我记得我加入后的�
 
 而第二个目的，也是令我自己有点分裂的就是，我觉得跨越性别的过程不只是一个悲剧故事。它有它开心的部分，而且是很少有人提到的，我们想要把这部分从未写过的感受带出来。虽然说实话这个目的不太成功，会觉得它仍然是一本伤痕文学，读完还是蛮沉重的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215HAY%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F35df4ab0-564a-45e7-8100-92580bb6add2_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35df4ab0-564a-45e7-8100-92580bb6add2_1600x1200.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MhPc%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F284a49fc-082c-4577-aa78-39bc37ac6414_1479x1109.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F284a49fc-082c-4577-aa78-39bc37ac6414_1479x1109.jpeg&q=75)
 
 夏：我觉得伤痕文学是自己主动把伤口暴露出来的一种书写过程，而不是被动的让自己置身于镜头下、成为一个被纪录者的过程。或者说，它有点像是自己拿起摄像机去拍摄自己的伤痕一样。
 
@@ -7608,7 +7608,7 @@ MtF，跨性别女性（Male to Female）。
 
 政治生态的高压叠加各个互联网公司不断精进的言论审查技术的制约，异见表达对当今的中国人而言已成为无法企及的奢望。这标志着，中国已正式进入失语时代。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%214PU_%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5c995a03-5794-4d8b-8263-dea61915e3b4_1080x720.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c995a03-5794-4d8b-8263-dea61915e3b4_1080x720.jpeg&q=75)
 
 2023年底，易明波原本打算像往年一样撰写一篇自己在过去一年对中国国内市场的观察总结，并发在其个人的微信公众号上。但观望过后，他最终选择放弃。
 
@@ -7870,7 +7870,7 @@ avocado：喜欢，在任何时候能让人笑出来永远是一件有力量的�
 
 三明治：我很喜欢一部日本电影是《笑之大学》，讲述二战时期一位日本喜剧作家和审查人员斗智斗勇，审查人员不断要求修改作品以契合审查要求，却逐渐被喜剧背后的幽默点子所打动，独自一人在冰冷无趣的办公室内放声大笑。搞笑和幽默是最好的解构力量，一切的高屋建瓴在发自内心的幽默面前都会崩塌。在我们熟悉的环境之下，幽默的素材往往来自于荒诞和矛盾，而在无穷的悲剧信息流之下，能够偶尔看到一则直击要害的幽默讽刺，许多时候真叫人拍手称快。█
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213SfH%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd3d71064-14ef-48d5-8f85-916eb2497486_1200x400.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd3d71064-14ef-48d5-8f85-916eb2497486_1200x400.jpeg&q=75)
 
 > 原文出處：[莽莽 × VOCN：五问五答](https://read.mangmang.run/p/vocn)｜授權：CC BY-NC-ND 2.0
 
@@ -7882,7 +7882,7 @@ avocado：喜欢，在任何时候能让人笑出来永远是一件有力量的�
 
 《莽莽》杂志在此诚邀你订阅我们的Newsletter，第一时间追踪我们的最新内容和动态！（详情见下方Q&A）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21wegK%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F11cb774a-a048-4153-86fb-90d22c78beb0_1080x1080.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11cb774a-a048-4153-86fb-90d22c78beb0_1080x1080.png&q=75)
 
 A:《莽莽》会定期在我们的各线上平台发布最新的创作内容，但很多朋友向我们反映，他们因为不常关注社交媒体而无法及时获悉我们的内容更新。因此，我们在Substack上开通了《莽莽》的专属主页，我们今后将在此发布新鲜出炉的文章，并将同时为Newsletter订阅者通过电子邮件推送新文章的发布提示，邀大家一同阅读。 此外，我们也会通过Newsletter向您推送《莽莽》杂志社的最新动态和周边信息，以及杂志的电子版下载链接等。
 
@@ -7890,7 +7890,7 @@ A：您仅需在我们的阅读平台 read.mangmang.run 中任意标有“Subscr
 
 A：是的。您无需付出任何费用即可在我们的阅读平台获取到全部的文章内容。您在输入订阅邮箱后可以选择“No pledge”，确认后即可完成免费订阅。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21qHzk%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa68699aa-38d4-4f5f-aa4d-05ace910f344_459x465.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa68699aa-38d4-4f5f-aa4d-05ace910f344_459x465.png&q=75)
 
 此外，您也可以在订阅时选择月度或年度付费订阅，从而帮助我们分担日常运营费用和作者稿费。该交易仅由平台方（Substack）完成，我们无法接触到您的支付信息和个人资料，敬请放心。
 
@@ -7930,7 +7930,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 在2025年1月13日，翘楚即将34岁的今天，请在 匿名留言板 上给她写下一道祝福，并持续关注厦门聚会案，跟进 关注组 动态以获取最新情况。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21FbAU%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fba73f6e7-d379-431d-97b8-686a3827a9d1_1545x2000.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba73f6e7-d379-431d-97b8-686a3827a9d1_1545x2000.jpeg&q=75)
 
 2019年11月24日，许志永出门，和李翘楚约定一起庆祝29岁生日。
 
@@ -7940,13 +7940,13 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 2020年1月9日， 李公开自己被传唤的具体经过和事由 。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21LIAE%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fbbcfbe2f-6eb4-477c-86db-704ff014caf6_1280x1184.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbcfbe2f-6eb4-477c-86db-704ff014caf6_1280x1184.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21n6DZ%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8a9de72b-945f-48ce-af56-7c735931b4cc_1280x1184.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a9de72b-945f-48ce-af56-7c735931b4cc_1280x1184.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21uss3%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2b634324-7293-4cda-a87a-84f26c757cc3_1280x1184.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b634324-7293-4cda-a87a-84f26c757cc3_1280x1184.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21IMfY%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fdb0539ec-c764-499c-bf37-0cf4c8a4ff8c_1280x1184.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb0539ec-c764-499c-bf37-0cf4c8a4ff8c_1280x1184.png&q=75)
 
 （2020年1月13日，李翘楚的29岁生日）
 
@@ -7956,9 +7956,9 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 2020年8月， 李公开自己的指定居所监视居住的细节经历 。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21I4hT%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7e97ab57-d161-4fdb-b5e5-c9f1422b3a28_1080x600.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7e97ab57-d161-4fdb-b5e5-c9f1422b3a28_1080x600.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%218x4L%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff0191f39-f862-4079-911e-6219a8a628ac_2224x1668.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0191f39-f862-4079-911e-6219a8a628ac_2224x1668.png&q=75)
 
 2020年10月， 李发布《写在许志永被逮捕的100天》 ，11月26日，李以“透露案件信息”为由被刑事传讯。
 
@@ -8030,7 +8030,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 愿我自己，永远睁着看见“皇帝没穿新衣”的眼睛，和房间里的大象愉快玩耍。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21RpIj%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7d34a138-f752-4e48-8aa5-69161a97a526_6240x4160.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d34a138-f752-4e48-8aa5-69161a97a526_6240x4160.jpeg&q=75)
 
 李翘楚收到了父母准备的电子贺卡 ，“没能成长为他们希望中的平静安稳的样子，但依旧善良乐观。”
 
@@ -8044,9 +8044,9 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 在看守所里的李翘楚，从自己订购的食品中拿出了7包方便面、1包之前一直没舍得吃的酱牛肉、3包辣椒酱、3包花生，请“包夹”帮忙把面拌在一个大盆里，给所有人平分着吃，大家都想表达感谢但因规定又不敢跟她说话，就默默地吃面。晚饭快要结束的时候，有人偷偷塞给翘楚一个小塑料盒，里面放着自己用饼干渣、豆奶粉、红糖之类的揉成的“小蛋糕”。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21IbUm%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F79e7f590-fdb2-4683-98cd-934ad71b3220_1170x881.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F79e7f590-fdb2-4683-98cd-934ad71b3220_1170x881.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215YmU%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd97f9827-1388-4d58-bc31-062cb0ac4305_2048x1536.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd97f9827-1388-4d58-bc31-062cb0ac4305_2048x1536.jpeg&q=75)
 
 2022年底到2023年初，监区里的大部分人都处于新冠阳性。翘楚成为了整个监区里唯一一个没有被感染的人，也没有任何难受或者不适的症状。整个看守所停止了会见安排。
 
@@ -8062,13 +8062,13 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 过去的创口变成灰色的伤，李翘楚还在适应带着伤口继续的生活。有诸多报道试还原翘楚作为一个女性行动者的主体性，看见她的成长路径。李翘楚和许志永，自2019年相识相知起，彼此的命运便有了交互，既作为共同体又分别作为独立的个体努力。李翘楚为许奔走之时，时常处于被质疑身份的失落和失望中；而翘楚也如此希望能够撕掉贴在自己身上的各类标签，回归鲜活与自主，不只是“女友、未婚妻、无法律身份的伴侣”，更不只是“女性抗争者、人权捍卫者”，而是一个坚持不需要被定义、鲜活的李翘楚——做人性的守护者，与同伴一起走向凶险未来。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215EZ_%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa983e473-9990-4d8d-9667-1d7c50640ceb_4096x3072.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa983e473-9990-4d8d-9667-1d7c50640ceb_4096x3072.png&q=75)
 
 翘楚曾在 采访 中说：爱与革命，一直是她生命最重要的主题，这两个部分都与许志永紧密相关。许志永曾令她体会到，如何在极权体制下把自己活成生命常态，而非政治机器。
 
 李翘楚的文章写到过，爱是一种坚持到底的冒险，引领着人们进入更伟大的冒险。“爱，是对于真正的平等自由的信念：爱上我们这个即将要完蛋的社会，一直挺下去、熬出头、带着勇气去忍受，在不可能中说话和行动，站在强权的对立面，直到让我们自己都感叹为止。只有爱的贯穿，勇气才能如此彻底。”◼︎
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21PJP8%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd0c8d9f4-8efa-4c67-9c6f-53a0ea8bce82_783x1375.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0c8d9f4-8efa-4c67-9c6f-53a0ea8bce82_783x1375.jpeg&q=75)
 
 > 原文出處：[从29岁到34岁，李翘楚的五个生日](https://read.mangmang.run/p/2934)｜授權：CC BY-NC-ND 2.0
 
@@ -8082,23 +8082,23 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 昨晚，街面上几乎所有的电线杆、水箱，那些贴满本地政客竞选海报的墙面，还有零落街边的“大纪元”破败的报箱上，都被贴满了四款不同的贴纸。这些贴纸都是以小猫的形象出现，有些手举乌鲁木齐中路路牌、蓝星月旗和巴勒斯坦旗，有些戴有标志性的巴勒斯坦围巾。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%214aiy%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3b2e7899-251f-44b4-b2a9-7aad915cc7d9_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b2e7899-251f-44b4-b2a9-7aad915cc7d9_1600x1200.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Ed0Y%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F0ef75f6b-ccd4-4e7b-a10b-6a15063c0bdc_1200x1600.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ef75f6b-ccd4-4e7b-a10b-6a15063c0bdc_1200x1600.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21oqsU%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6275be4b-6bc1-4d0d-be0e-018b6386370a_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6275be4b-6bc1-4d0d-be0e-018b6386370a_1600x1200.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Ha_c%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F0b0ce814-ad59-401b-bedc-346f1b91a8b8_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b0ce814-ad59-401b-bedc-346f1b91a8b8_1600x1200.jpeg&q=75)
 
 这些贴纸上写着如图所示的口号，呼吁纪念乌鲁木齐大火暨白纸运动两周年，并呼吁华人社区同维吾尔、藏人、巴勒斯坦社区紧密团结，共同抗争。此外，在法拉盛标志性的缅街大图书馆外侧地面上，也以粉笔书写了类似的口号。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21oL_t%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe18656bc-473e-4818-a532-6798698d83f7_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe18656bc-473e-4818-a532-6798698d83f7_1600x1200.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%217un2%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F67b57800-fd72-42c6-8961-2dbcb1a59afe_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67b57800-fd72-42c6-8961-2dbcb1a59afe_1600x1200.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%216YCF%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5385f6f4-ac61-4cd0-9909-af9146dc729d_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5385f6f4-ac61-4cd0-9909-af9146dc729d_1600x1200.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21s489%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fdf451bd1-0aef-449e-872a-02063c3c8fc3_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf451bd1-0aef-449e-872a-02063c3c8fc3_1600x1200.jpeg&q=75)
 
 这是“纽约民主墙”社群所展开的一次在地化的街头行动。乌鲁木齐大火暨白纸运动已过去两年，关于运动的意义究竟为何、运动是否已经随着每年站出来集会的人数的下降而趋于名存实亡、运动是应该更聚焦中国本土还是扎根在地离散……等等这类争论在社交媒体上不绝于耳。
 
@@ -8108,13 +8108,13 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 今夜，纽约民主墙将在法拉盛的大街小巷张贴印以海外华人离散社区、东突厥斯坦、巴勒斯坦彼此团结为主题的贴纸，作为两周年纪念活动。由于部分行动参与者存在的安全顾虑，行动将在夜深后于当地时间11月23日晚上十点三十分左右开始。民主墙社群的几位朋友此前一起设计了这些贴纸。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%211RPZ%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb9300759-8b03-4932-885f-b9c372730999_1521x1526.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb9300759-8b03-4932-885f-b9c372730999_1521x1526.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21QyMT%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fabf9a6a0-017b-4955-b1c4-18f24cfae70e_1483x1483.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fabf9a6a0-017b-4955-b1c4-18f24cfae70e_1483x1483.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%211LQy%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fff364ea6-84d0-4c2b-81cf-15d58ab1643f_1503x1503.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff364ea6-84d0-4c2b-81cf-15d58ab1643f_1503x1503.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21EAjj%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe0caf0d8-a73d-4aca-b54f-750a6a4b1d53_1521x1526.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0caf0d8-a73d-4aca-b54f-750a6a4b1d53_1521x1526.jpeg&q=75)
 
 在行动开始前，Miji和其他参与此次行动的朋友们会在法拉盛为数不多的维吾尔餐厅之一见面聚餐。
 
@@ -8154,13 +8154,13 @@ June和Miji一起参加过纪录片《乌鲁木齐中路》的放映讨论会，
 
 今天June把所有晚上贴纸行动所需的物料装在一个帆布包内，这个帆布包是来自ta一个朋友的赠品，是在2024年3月热风举办的女权物料工作坊上制作的。那一期活动，热风邀请了在北美活跃的两位经营各自文创商店的华人女权行动者淼淼和观尔来召开工作坊，邀请大家一同进行陶土制作、激光雕刻、订制帆布包等，把自己的生命体验和女权酷儿表达融入日常性的文创，在制作中彼此诉说、共同疗愈。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21h4lx%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F83463eca-6054-4295-a819-c22bbb76a890_386x486.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83463eca-6054-4295-a819-c22bbb76a890_386x486.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Bg2L%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4b30c15e-1808-4ea2-b7c9-9c95a6464575_345x482.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b30c15e-1808-4ea2-b7c9-9c95a6464575_345x482.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21B2xq%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F505b4fb0-ce3e-4c65-98b2-6752e42b1d99_376x477.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F505b4fb0-ce3e-4c65-98b2-6752e42b1d99_376x477.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21giWw%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff206308f-1fb7-495b-bfef-cc4ee568c2c0_585x570.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff206308f-1fb7-495b-bfef-cc4ee568c2c0_585x570.jpeg&q=75)
 
 在那期活动上，June的朋友制作的帆布包上半部分刻着一系列由“R”开头的词组，有revolution、resistance、remember、rangzen（藏语“自由”的意思）等，最后一句则是“river to the sea”，即取自于支持巴勒斯坦的口号。
 
@@ -8182,9 +8182,9 @@ June在支持巴勒斯坦运动时直接而高调，并且总是抓住契机强�
 
 在位于37街的1804书店中，除了支持巴勒斯坦和其他地区的反殖民议程的书籍和海报外，还张贴有一些让June觉得怎么看怎么奇怪的东西，譬如为已故的委内瑞拉独裁者查韦斯、甚至北韩当局进行辩护的书籍和海报。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21ocMX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7f7008ae-e5b5-4779-ae8c-d1f2c239b54b_1200x1600.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f7008ae-e5b5-4779-ae8c-d1f2c239b54b_1200x1600.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21L_iG%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6de250f9-5bfa-45e8-85a6-bf4a527dfd8c_1200x715.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6de250f9-5bfa-45e8-85a6-bf4a527dfd8c_1200x715.jpeg&q=75)
 
 “批判美国主导的西方帝国主义秩序是正确的，但世界不应该被这样简化，似乎反对西方就要全盘接受一切非西方的政权的议程？非西方的政权就没有内部的压迫？”由于论坛主要关注的议题是西亚北非和拉美以及美国国内政治，极少直接涉及东亚议题，June一度也就对这些睁一只眼闭一只眼。
 
@@ -8192,7 +8192,7 @@ June在支持巴勒斯坦运动时直接而高调，并且总是抓住契机强�
 
 差不多同一时间，论坛在其书店内隆重推介和售卖John Ross（罗思义）的著作China's Great Road，来作为10月的荐书。罗思义同样是一位无条件为北京政权的一切政策辩护，并且在中国人民大学任职的西方学者。罗思义在中国的公共讨论领域非常活跃，经常在维吾尔集中营、香港镇压反送中运动等议题上维护中国政府的立场。在June看来，罗思义已经不仅仅是在重复中国政府的宣传，而是更进一步地用英文世界知识分子听得懂的左翼话语进行包装，在英语世界贩卖一种可以被称为是欺骗性的叙事。甚至罗思义在新冠疫情期间是中国封城政策最积极的辩护者之一。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Nf7D%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa2bb79b9-ed3f-4c2d-b371-34fbf62cad94_1200x1600.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2bb79b9-ed3f-4c2d-b371-34fbf62cad94_1200x1600.jpeg&q=75)
 
 作为白纸运动的参与者、中国国家暴力的幸存者，去和这样的机构有任何接触，显然都会产生巨大的道德危机。
 
@@ -8238,9 +8238,9 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 一张张贴纸渐渐布满社区的大街小巷，被指控充当“中共跨国镇压机器”的美国福建会馆的大门口，以及公开为以色列辩护、且也被控和中国当局暗通款曲的国会议员孟昭文（Grace Meng）的办公室门口，也被贴上了高举抗议旗帜的小猫。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21UkEo%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fef429f53-b44b-4d6f-8991-e52499594105_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef429f53-b44b-4d6f-8991-e52499594105_1600x1200.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%216y8l%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fbb7d9988-ff09-47e7-941d-b72679509111_1600x1200.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb7d9988-ff09-47e7-941d-b72679509111_1600x1200.jpeg&q=75)
 
 结束行动后的大家在回程途中，看到纽约本地社群“热风”同时也在发起的白纸两周年纪念活动：线上连侬墙留言。其中有一条留言质疑“白纸”这个概念，说“今天还在自称是运动的参与者或者纪念该运动到底是为了什么？恐怕这些问题都答不上来的”；也有另一条留言指责“白纸现在是一团浆糊的尴尬”，甚至还有一条评论说“要尽一切努力，用几年甚至几十年时间来重建同盟会”。对于这些留言，大家又有各自不同的看法。在行动过去一周后，参与者之一的June给出了如下的答复：
 
@@ -8276,13 +8276,13 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 拉加镇是青海省果洛州在黄河边上的一个小镇，在这里拉加人只说“学校”就知道说的是那所学校，好像在拉加只有这一所学校似的。在拉加镇和学校之间，意为大鹏展翅的“阿尼群贡”山下，是天下黄河第一寺拉加寺。下文中我会用“拉加学校”来代指吉美坚赞民族职业学校。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213IJJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F49fb3fd1-4a90-4743-bdc1-aa19b50a4d47_1600x1066.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49fb3fd1-4a90-4743-bdc1-aa19b50a4d47_1600x1066.jpeg&q=75)
 
 我在2018-2019年，在这所学校短暂地担任网络技术员，由于工作期间的耳濡目染，加上经手过许多数字档案，我见证了拉加学校在这片土地上的创立、挣扎发展和最终被迫的落幕，见证了这所学校的兴衰和悲欢。
 
 这所学校被称作是藏人的哈佛大学，它的被迫关停对整个藏地的意义重大。如今，身在海外的我听闻学校被迫关停的消息，看到朋友圈里的藏人伙伴们以泪洗面，却因为微信的审查机制，连用母语发表哀痛的机会都没有。我强烈地感到远方的学校和遥远的哭声牵动我心，都与我息息相关。身在海外的我决定把这一切都写下来。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CHeJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F07b65eb6-2fbf-420c-a45e-fb463f330057_1009x758.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F07b65eb6-2fbf-420c-a45e-fb463f330057_1009x758.jpeg&q=75)
 
 吉美坚赞（下称校长）是果洛当地一名僧人，他于1994年创立拉加学校，这是青海省第一所民办福利学校，也是当时藏地首屈一指的教育改革。
 
@@ -8300,7 +8300,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 我看到在一部讲述学校历史的纪录片里，储存了早期学校建筑木材的来源方式。学生分成三组：第一组从黄河上游伐木；第二组把原木冲进黄河，让其一路漂到拉加；第三组从学校边的黄河浅滩上的捞起木材，建成了学校早期的多个建筑。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21yI3D%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F023eae22-fbfe-4435-b8e6-2cf56c01da46_640x427.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F023eae22-fbfe-4435-b8e6-2cf56c01da46_640x427.jpeg&q=75)
 
 校长吉美坚赞是个教育家，也是一个企业家，最初学校得以维持独立办学，就是依靠他创办的“雪域珍宝”奶制品公司（下称奶酪厂）。奶酪厂最开始的技术是从两个欧洲人那里学过来的，做的乳制品也是出口外销的，乳制品可以帮助牧民获得收入，所得的盈利都给学校作开支，让学校免费给学生提供教育和食宿，给教职工发工资。那时我大学毕业后，才开始接触社会组织的运营，我惊叹于长年待在高原的校长，是在哪里学到并建立了这套非常前卫的“社会企业”的理念，用这样先进的模式来促进牧区的可持续发展呢？
 
@@ -8314,13 +8314,13 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 拉加学校是一所男校。在海拔近4000米的牧区，黄河上游的岸边草地上，除了有自由奔跑的兔子、土拨鼠、闲散的牧牛牧羊，还有学生成群成列的散开而坐，背诵每日学习的重点知识，每天傍晚清晨，朗朗的读书声在校园里传响，可谓是学校一景。另外，学生们不分僧俗，每天都有一对一或者一对多的辩论，他们手拿念珠，常常争得面红耳赤、口沫飞溅，我虽然听不懂，但也能感到他们年轻的活力和执着。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%219u6C%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fcb9d8539-bd06-435e-a592-3228040ddbcf_1080x493.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb9d8539-bd06-435e-a592-3228040ddbcf_1080x493.jpeg&q=75)
 
 校长为学校命名为雪域知明院（意为雪域智慧宝洲）。学校的课余时间，除了每日的在室外的群体朗诵和辩经，还有每周固定时间举行的丰富多彩的活动，如藏汉英三语辩论会、演讲比赛、脑筋急转弯、诗歌朗诵会、绕口令、相声小品、历史问答、科技、法律常识问答比赛，甚至还有作文竞赛，藏语新语术语翻译比赛等等。几乎所有的活动都是由学生自己组织，由高年级学长传承给学弟经验。
 
 学校注重多语言教学，我还记得运动会校庆的时候台上的主持报幕有五种语言之多：安多藏语、拉萨藏语、康巴藏语、汉语和英语。藏地各个方言音之间可能会差距很大，一个安多人遇见拉萨人可能完全无法交流，甚至需要用普通话来沟通。而在过去，凡读过书的喇嘛则可以通过书面语交流，因为藏文的书写系统是被统一化的。在拉加学校，学生们不需要剃度出家，就可掌握这套书写系统和藏人知识分子通用的书面语。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21V_Na%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F20de6cc2-d718-43a3-bdf9-48cebdf353d5_1096x731.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20de6cc2-d718-43a3-bdf9-48cebdf353d5_1096x731.jpeg&q=75)
 
 在传统的藏区，女性接受教育的机会很有限，校长为了改变这种情况，从1997年就开始向当地教育部门申请建立一所女子学校，校长说：“女童的教育是母亲的教育，母亲的教育是人类的教育。”最终他通过各种渠道筹措资金，2005年在拉加神山下成立了草原女子学校，这是藏区第一所女子学校，学生也是来自各地牧民的孩子。校长认为，发展女校可以让女孩们自己独立办各样的活动，参与的机会不被男生抢走。
 
@@ -8328,13 +8328,13 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 和男校一样，女校的学生也有丰富的活动，包括学生之间基于每日校本课程的一对一辩论练习。“逻辑辩论不但有利于锻炼人的逻辑思维能力和表达能力，而且对青少年开发智力，强化记忆加深思考”，因此在逐渐的摸索中，校长将寺院传统因明逻辑辩论方式巧妙地结合到现代教学当中，用传统的辩经形式辩论现代化的知识。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21mTUS%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc3f67db9-bb5d-4862-9d90-eecd924f4fde_400x300.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc3f67db9-bb5d-4862-9d90-eecd924f4fde_400x300.jpeg&q=75)
 
 学校的校本课程也是由学校老师跟据藏地自身的情况进行改编的，比如他们的英语课本就是一本用英文描绘高原牧区山川自然的“高原英语读本”，一个英语老师告诉我：“内地的教材不适用于我们，教会学生用外语表达我们的文化才是我们教育的目的。”这个学校的老师很多都是精通多种语言、学科背景多元的精英知识分子。在哲学课上，他们从藏族哲人班智达大师讲到黑格尔和尼采。在天文课上，他们谈论观星，并用藏历演算新年和雪顿节。在英语课上，在印度出生的老师用流利的英语为学生们朗诵英文诗歌，教授日常用英语进行会话。在计算机课上，老师教学生如何安装藏文输入法，把因为缺少语言包乱码的文件转成藏文。学生练习制作幻灯片和杂志排版，好像随时准备把所学技能用于实践。
 
 在我看来，学校的教育理念是一种全人教育（Holistic Education），试图把学生培养成熟练掌握母语的民族通才知识分子。每个高三毕业生都有一两个毕业作品在手，有乡志、家谱、寺院史的书，还有画作、诗集、论文、MV、纪录片、剧情短片这些作品，形成了一大批活跃的独立出版物和独立影像。有时候我觉得学生的文化生活丰富得如同大学，区别是学生做这些毕业作品的目的并不是要满足毕业条件，而是单纯对文化的探索和渴求。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21huIW%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc9d4a62f-c1f8-4510-b793-8cd6e0e69117_949x633.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9d4a62f-c1f8-4510-b793-8cd6e0e69117_949x633.png&q=75)
 
 要说学校有什么我不能接受的教学方法，也许是严格的惩罚制度。我的前任老师告诉我有空一定要去体会一下学校的周会，不过要有心理准备，因为作为跨文化者我们可能会被吓到——大会上老师会拉出过去一周犯错的学生，当众扇学生巴掌。我还能想起来的严重犯错都是有关诚信的，如作弊和私藏手机。
 
@@ -8348,7 +8348,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 学校的教育改革是出于传统僧院教育世俗化现代化的努力，那么显然这种惩罚方式，是还尚未被他们考虑到需要被革新的部分。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21h3BH%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fc9a8c416-3c39-4c65-8ccc-8573e26e3093_1096x821.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9a8c416-3c39-4c65-8ccc-8573e26e3093_1096x821.jpeg&q=75)
 
 我曾经问过在学校任教多年的汉人语文老师，这个学校和她以前任教的内地学校有什么不一样。她回答，学生对知识的渴望很高，和师生的关系更好。她用了“尊师重道”这个词，这让我觉得很遥远，好像是多年前在书上看到的词，而很少见到它在真实世界里是什么样子的。
 
@@ -8376,7 +8376,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 例如当我在学校时，学校的教室正前方就张贴着五星红旗，和从毛泽东到习近平的中国中央政府历届领导人的画像。没有人会真正谈论这些领导人，但这样的画像可以保护学校。学校里有大量的事都可以遵循这样的行事逻辑：没有必要的反对就不反对，可以做到的配合就尽量配合。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MMXw%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faa283c16-91bc-4376-b1c8-33750ac2997f_810x609.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa283c16-91bc-4376-b1c8-33750ac2997f_810x609.png&q=75)
 
 与我接触的多是汉语较好的老师。有的老师并不排斥说自己是中国人，他们甚至认为自己可以同时是中国人、藏族人甚至是共产党员和佛教徒。我有时和老师们谈到藏语教育的危机，他们居然振振有词的说：“我们是五十六个民族的一员，我们就是中国人，我们说的藏话也是中国话。中国既然是一个多民族的国家，为什么不能让我们使用母语？”
 
@@ -8388,7 +8388,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 学校的食堂接受政府的伙食补助资金，在关校前的一段日子里，学校开始接受教育局的政府补贴和资助。没有办法，只要能让学校的课程保持独立，把藏文和民族文化传承下去，这些都是可以接受的让步。我的藏人朋友们这一切的妥协和奉献，都是在为延缓了学校被关停而努力，为青藏高原又培养了几届学生。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CgRy%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1d618ec6-466f-42dc-8adf-34096044a3f3_1267x950.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d618ec6-466f-42dc-8adf-34096044a3f3_1267x950.png&q=75)
 
 关校的压力一直存在，“政府不希望再有私立的学校教藏语和民族文化了，学校都要变公立的”，当我还在拉加学校时，就经常听到学校老师这样和我说。在藏区，早在2018年前，藏区的各地政府就开始打压民族教育，陆续关停教藏语的私立学校，迫使学生到政府开办的学校就学。2021年夏天开始，青海当地政府关闭了一波私立学校，并正式逮捕了至少一名老师和两名学生，来镇压当地藏人对抹除民族文化的教育政策的反对声音。 2
 
@@ -8396,7 +8396,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 三十年以来的办学中，拉加学校一直坚持用藏语教学，用独立的校本课程传承民族文化。在过去，即便是藏区的公立学校也是用藏文教其它科目的。而在如今的藏区公立学校里，政府推行统一的由中文授课的课纲，用汉语教一切内容，把藏语文单独列出来当第二语言来教，和英语一样。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Xqpc%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff026e0da-ce58-4aee-a561-099923a4ef32_2048x1536.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff026e0da-ce58-4aee-a561-099923a4ef32_2048x1536.jpeg&q=75)
 
 有关拉加学校要被关掉的传言已经流传了多年，这也不仅仅是传言。事实上，女校早在多年前就被迫交给了政府管理，我听说，男校和女校如果不交出一所给政府，那么政府就会把两所都关掉。无奈，校长只好把草原女子学校交给了教育局管理，变成了民办公助校。如此妥协让男校又维持了几年，直到最近关校。
 
@@ -8406,7 +8406,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 也有的藏人选择在现有的教育体制里反抗，2024年阿坝县麦尔玛的 一位资深公立学校老师顿云 被吊销教师资格证并解雇，原因是他鼓励学生学习藏文化和使用藏语，校方称，这位藏文教师的教育方式不符合国家教育政策。这所学校是一所公立的寄宿制学校，2018年后，政府把该校各科目的授课语言从藏语统一改成汉语。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-IXZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fa1df091b-af7c-4b8b-b011-db0cd7211e1d_1068x570.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1df091b-af7c-4b8b-b011-db0cd7211e1d_1068x570.png&q=75)
 
 在学校，几乎所有的老师和学生的母语都不是汉语，大家不断强调自己在坚持传承传统的民族文化。这听起来是一个有些虚无缥缈的概念，我时常问自己，也问别人，究竟什么是传统的民族文化呢？有的人认为是佛教、藏文学、藏语、民俗还有历史。在我看来，拉加学校所强调的民族文化，除去民族特色的历史文化知识本身，更多是强调作为一个藏人传统知识分子应有的样子：灵活变通的逻辑思维，藏民族的主体性带来的文化自信和通达的世界观。
 
@@ -8430,13 +8430,13 @@ T老师的态度却很乐观，Ta告诉我，一切都没有定数，也许学�
 
 关校的消息最后传到的，是在学校教了四年汉语文的L老师。她直到看到学生们用僧袍和哈达掩面哭泣、走出校门的那一刻她才知道，学校真的要关掉了。她是个修行人，在学校教了四年书，不问世事，甚至不在学校的教师群里，因为她读不懂藏文。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kwQn%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd82b4e09-8781-4038-a72f-1769ccda4e4f_926x521.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd82b4e09-8781-4038-a72f-1769ccda4e4f_926x521.jpeg&q=75)
 
 拉加学校的最后一课，没有人在黑板上写下“法兰西万岁”。毕业生们在毕业典礼上听到了学校要停办的消息，他们身着绿色的绶带，听着台上老师对他们未来人生的鼓励，他们低下头，抹着眼泪。高一高二的学生也不会在拉加学校有毕业典礼了，毕业生走后，他们也被聚集在一起，听着老师说：学校要关了，你们今天也毕业了。
 
 往常的毕业典礼，学生会手捧哈达从学校走出来，把哈达系在学校大门上，表达对母校的祝福。 这一次，学生们哭着用哈达和僧袍抹眼泪，泪水止不住地落下，没有什么语言可以表达他们心里的话。他们把哈达系在学校大门上，表达对母校的最崇高的敬意与不舍。视频里，我看到有一位僧人老师站在当年我看他们开周会惩罚学生的台上，台下的学生身上披着着绿色绶带，纷纷向他磕头跪拜，痛哭流涕。在微信上，学生们落泪的视频下的留言只有汉语的惋惜、祈求、悲叹和长长的哭泣表情符号，没有一条藏语评论，任何藏语的评论都发表不出来。如今，他们已经没有了用母语表达悲痛的权利。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%213dS2%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd4a2fc15-8130-4031-a59f-7e56e6aea7dd_1024x704.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4a2fc15-8130-4031-a59f-7e56e6aea7dd_1024x704.jpeg&q=75)
 
 县上的公务员开始向身边的人维稳，警告他们不要转发学校关停的消息和学生哭泣的视频，除了微信的零星视频外，小红书微博等社交媒体开始不显示拉加学校的相关消息。转发公众号文章的僧人被带到派出所，被质问：为什么要转发，对政策有什么不满？甚至逼迫僧人签署保证书、按红手印，保证不再发表违背国家政策的言论。
 
@@ -8464,7 +8464,7 @@ T老师的态度却很乐观，Ta告诉我，一切都没有定数，也许学�
 
 就在2024年6月18日，拉加学校关校的一个月前，习近平到访位于青海省西宁市的果洛西宁民族中学视察，强调铸牢“中华民族共同体”意识教育。这是一所全日制的寄宿制公立学校，由上海市援建，学生都是来自果洛州的牧民子女。学校所在位置西宁市是青海的省会城市，距离果洛州有9个小时的车程。学生远离家乡与父母，接受汉语授课的标准课纲教育。我有朋友的孩子在该校就读，这个学校大多数学生都是藏族，但初中和高中都没有一节藏语课。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21qCu4%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F08e99871-3cb1-4295-928c-0a8c8a931848_625x431.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F08e99871-3cb1-4295-928c-0a8c8a931848_625x431.png&q=75)
 
 离开藏地，出国后，我才有机会翻看这片土地的历史。
 
@@ -8484,7 +8484,7 @@ BBC中文：西藏：中国被指透过寄宿学校制度压缩藏语教育
 
 Advocacy about Shut down China's colonial boarding school system in Tibet
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21fadx%21%2Cw_56%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F24f6687e-3150-4d35-9530-04e430941a09_750x750.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24f6687e-3150-4d35-9530-04e430941a09_750x750.png&q=75)
 
 https://freetibet.org/latest/teacher-is-arrested-after-her-school-was-forcibly-closed/
 
@@ -8510,7 +8510,7 @@ http://news.bbc.co.uk/chinese/simp/hi/newsid_7950000/newsid_7957500/7957551.stm
 
 中国的城市中产群体曾经是时代宠儿。在中国经济腾飞的大潮里，Ta们实现了跨越阶层，走上人生顶峰。但当这个时代落幕，其不得不面对苦涩现实。疫情三年后，中国经济没有迎来市场期待的强力复苏，反而一路下滑，裁员、失业成了常态。城市中产们背负着沉重的房贷，在愈发内卷的职场里煎熬；想要重启人生，却发现出路难寻。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21XQVV%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F29962ffe-7976-448a-a17f-82af392f725a_2250x1500.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F29962ffe-7976-448a-a17f-82af392f725a_2250x1500.jpeg&q=75)
 
 以致李嘉明回到工位久久无法回神。而在40分钟之前，人力资源同事找他谈话时，他还曾一度以为是公司要对他进行薪酬调整。
 
@@ -8726,7 +8726,7 @@ http://news.bbc.co.uk/chinese/simp/hi/newsid_7950000/newsid_7957500/7957551.stm
 
 *2024-10-14*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%218dLV%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6d2fcaf4-3de8-41c9-9318-1dc86e1402ff_1080x608.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d2fcaf4-3de8-41c9-9318-1dc86e1402ff_1080x608.jpeg&q=75)
 
 在数以万计且人数仍在不断增长的中国互联网审核员中，Z世代因年轻、体力好、能熬夜、反应快已经成为各大网络平台的审核主力。
 
@@ -9132,7 +9132,7 @@ Righ依法提起诉愿、行政诉讼，台北高等行政法院于2022年4月�
 
 在推动这一议题的过程中，伴侣盟的策略是强调“两岸异性恋可以结婚，而同性恋不可以，这是不平等，因此这是一个人权问题，不是国安问题”，以此来淡化民众对于国安的疑虑。然而，是否来自中国的人就有可能是间谍、而威胁到台湾的国家安全，这样的预设又是否是一种对人权的侵犯，简至洁表示，“我必须承认，当下台湾对于中国人员往来保持警戒，是应该的。以现在中国对台的方式以及渗透方式，所有人都感到紧张，所有人都应该保持警戒。”她认为，这并非歧视，“因为这是对中国政权和所有中国人员往来的警戒”。但同时，她强调，两岸同性伴侣不应该成为代罪羔羊。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21ZYZ0%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F193626fc-f616-45de-8cda-bd4d341bf7da_4896x3264.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F193626fc-f616-45de-8cda-bd4d341bf7da_4896x3264.jpeg&q=75)
 
 第三地的婚姻被承认，并不能为所有人带来长舒一口气的释然。
 
@@ -9154,7 +9154,7 @@ Righ依法提起诉愿、行政诉讼，台北高等行政法院于2022年4月�
 
 然而，它却真实地影响着许多个体的命运。两岸的政治角力之下，爱情可以被异化，血脉亲情可以被忽略，一个人的未来更是可以被轻易地改写。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21oxAZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb3f70aed-9b56-4966-8ab6-4b2d1aa3fa05_3581x2387.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3f70aed-9b56-4966-8ab6-4b2d1aa3fa05_3581x2387.jpeg&q=75)
 
 https://www.mac.gov.tw/News_Content.aspx?n=B383123AEADAEE52&s=3C669B126B485864
 
@@ -9180,7 +9180,7 @@ https://www.bbc.com/zhongwen/trad/chinese-news-52836432
 
 中共当局拆除了乌鲁木齐中路的路牌、封禁了《乌鲁木齐中路》纪录片，但阻止不了乌鲁木齐中路成为白纸运动的抗争符号；中共当局用跨国镇压、网络审查、边境控制的方法让越来越多的国内异议人士无法出国、海外华人华侨不能归乡，但边境线无法阻碍墙内外抗争声音的彼此共情和心灵相通。这就是上文提及的系列放映会发生的背景：陈品霖被捕后，他制作的纪录片在海外产生了更大的反响。在位于纽约的关注中国社会议题的华人离散社群“热风”等团体的倡导下，几十个在各国各地散枝开叶的抗争社群不约而同在2024年4月至5月举办了《乌鲁木齐中路》的放映讨论活动。无论是政治活动人士，还是关心政治问题的青年学者和专业人士，抑或是并非政治活动积极参与者但存有同情心和同理心的人们，大家聚集一堂，彼此诉说、彼此倾听，与哀伤的同哀伤，与愤怒的同愤怒，重建被拆毁的路牌所代表的记忆、也重建被党国叙事所遮蔽和扭曲的自我身份认同。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%211Qgd%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F78fa6c23-9d63-4bbe-9e97-5c5e41bc0b44_1110x642.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F78fa6c23-9d63-4bbe-9e97-5c5e41bc0b44_1110x642.jpeg&q=75)
 
 地处美国南加州的都会城市洛杉矶近年来聚集了许多背景各异的活动人士，即使是在政治活动之外，洛杉矶及周边地区的华人社区也以很快的速度蓬勃发展。在2024年的4月，在白纸运动中成长起来的华语社群活动团体“同议”先后组织了在洛杉矶市、尔湾市、UCLA市组织了三场《乌鲁木齐中路》的放映和讨论会。“同议”脱胎于白纸运动期间中国留学生和其他海外华语社群的行动网络，在2023年6月起开始举办活动。根据该社群的组织者Daisy介绍，同议的自我定位是实践政治反对的华语离散社群。“同议”的名称来自于对自我主体性的实践和探索。“提到政治反对，大家想到的更多可能是‘异议’，所谓的‘异议人士’。但我们不希望把自己继续在所谓的‘反共’叙事，而是要在我们反对什么的基础上寻求共识，探索我们希望共同追求什么、实现什么。我们不满足于‘异议’，所以取名‘同议’，指的是‘一同议论、互为同议’。”
 
@@ -9386,7 +9386,7 @@ Sophie： 哇，那问题超大，然后很好，（观众：不好意思），�
 
 这个《破土》它算是立场之类的跟我相对近了，可是其实我发现，他其实面向的群众是这些西方的知识分子。就他在挑战这些西方知识分子，虽然说我们要打倒美帝，可是他们的论述其实常常还是美帝中心，美国视角。虽然他们很努力的在做要跟对方对话这件事情，可是反过来讲就是我其实不觉得台湾有多少我的朋友们是有在阅读他们的东西的，就是因为他们面向的观众是外国人，并不是台湾自己的进步派或者是知识分子。所以我就会觉得，对啊，我觉得还有很多事情可以做，但我当然也不知道具体可以做什么，但我觉得可能就彼此像今天这样子，可以这样聊聊，我觉得就是一个很好的第一步吧。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21_ggJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb98a1158-8cb3-4bad-bdb8-7a80eecf815a_3024x3024.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb98a1158-8cb3-4bad-bdb8-7a80eecf815a_3024x3024.jpeg&q=75)
 
 The real story by 報導者
 
@@ -9416,7 +9416,7 @@ Hello大家好，我的英文名字是Sophie（張詠瑛），目前在纽泽西
 
 我会首先从我这个世代“长什么样子”开始说起；然后会分享我这个世代的朋友们会希望以怎样的视角去看待台湾，而这会是一个后殖民的视角；再来，我会在“阅读过去，重返历史”这部分分享一些发生在我大学期间发生的事，以及我在台湾参与社会运动的一些经历；最后，我会分享当我人还在台湾的时候，中国对我们来说是什么；如果时间允许，可能再分享2019年我来美国念书后的中国，对我们来讲又是什么。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kGbh%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F24f9f225-98ca-4165-b115-d8e6db5ee0b6_3024x3024.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24f9f225-98ca-4165-b115-d8e6db5ee0b6_3024x3024.jpeg&q=75)
 
 那我先形容一下我这个世代。在台湾历史发展上，有一个时间点蛮重要的是，就是1987年台湾解严。因为在国民党政府1949年来到台湾后，把台湾当成一个反攻大陆的跳板，所以就需要稳定地控制社会，于是它就实施戒严体制。结果戒严体制一实施，就不小心实施了三十八年。因为它一直没有完成收复大陆的梦想，所以就一直实施、一直实施。这个戒严体制其实就是台湾现在说的威权统治时期，一直到1987年才结束。所以我们在谈台湾到底怎么从威权体制走到民主体制的时候，1987算是一个分水岭。
 
@@ -9450,7 +9450,7 @@ Hello大家好，我的英文名字是Sophie（張詠瑛），目前在纽泽西
 
 所以，这是长久以来台湾人的民主发展史，它是一个对抗资源分配不公平的过程，或者是权势全被国民党政权掌握为主的党国史观的过程，并不是在对抗任何一个单一族群。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21HCEq%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4ea9c95d-14f6-482a-949a-48d68604fe28_1456x916.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ea9c95d-14f6-482a-949a-48d68604fe28_1456x916.webp&q=75)
 
 这个（部分）我觉得会讲太多，我想先跳到第三个Bullet Point，就是阅读过去跟重返现场。这边我想要简单分享一下，我在十八岁开始念大学以后，我能有机会去通过修课去阅读到战后台湾民主发展的具体历史。换句话说，它不再只是我以前初中、高中的时候的课本（内容）。课本上顶多只会告诉你1996年台湾人开始选的第一个总统，然后某某年台湾人可以干嘛。但我觉得自己十八岁以后的大学校园内，有机会去真正阅读学者写的历史作品，因为大学教授本身就是（历史）学者。
 
@@ -9512,7 +9512,7 @@ Hello大家好，我的英文名字是Sophie（張詠瑛），目前在纽泽西
 
 我铺陈这么久是为了讲说，这个感觉呢，就是我觉得在白纸运动发生的时候，在INS上一直刷讯息，然后就是从彭立发在四通桥挂布条的那一天开始，我就follow，然后观察我自己的情绪，发现蛮开心的。我开心的原因是我觉得长久以来的那个感觉疏通了一点点。我没办法解释为什么，以及谁帮我疏通，但我知道那个感受。我后来一直follow各种INS的账号。有一些台湾朋友可能跟我有很类似的感受，人也在美国，他们也会互相分享，说有像热风这样的团体或别的团体，有办线下见面的活动，有机会的时候大家就会想来参加，然后认识中国朋友，彼此聊天看看。▶
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21pMXU%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9cd10463-0feb-4459-8f75-164c3b7beaa7_2890x2890.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9cd10463-0feb-4459-8f75-164c3b7beaa7_2890x2890.jpeg&q=75)
 
 > 原文出處：[莽原热风 | 与台湾朋友聊聊：去殖民化与社会运动（上）](https://read.mangmang.run/p/f22)｜授權：CC BY-NC-ND 2.0
 
@@ -9542,7 +9542,7 @@ Hello大家好，我的英文名字是Sophie（張詠瑛），目前在纽泽西
 
 凛冬柏林的街道上，我身着黑衣黑裤，包里放着铁盆铁勺，鲜花蜡烛，插着卷起的横幅。在走向广场的路上，我看到一块“超越精英主义，要求普遍觉醒”的牌子。我快步走到牌子旁边，它的主人帽檐低垂，围巾遮面，正在戴上口罩。我也理了理衣服，摸出袋里的口罩，抽出包里的纸卷。你们在我的附近。没有人能偷走这三年，从今往后，你们都在我的附近。■
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Us2V%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb6c0d50d-2c7e-4ac5-acab-b5e10342897a_907x950.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6c0d50d-2c7e-4ac5-acab-b5e10342897a_907x950.jpeg&q=75)
 
 ▲ 香港反送中游行，摄影：Joseph Chan @Unsplash
 
@@ -9570,9 +9570,9 @@ L一直在欧洲，我看到她拍了许多片子，拿了奖。直到22年她�
 
 我在意大利附近，也在中国附近，我在新冠疫情附近，我在全球受侵害的女性附近，我在乌克兰战争死难家属的附近，我在为自由而背负风险的异议者附近，我在我白天的生活经验附近，也在我深夜的无意识之梦附近，而文字是我记录这些关联的一种方式。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21wQbk%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2cbb36ce-f7b1-4fa0-8865-2621bc35d40f_2283x2258.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2cbb36ce-f7b1-4fa0-8865-2621bc35d40f_2283x2258.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21hV4L%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe60c7224-c74f-49f2-9dc0-15ffd84605a7_2283x2258.jpeg&q=70)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe60c7224-c74f-49f2-9dc0-15ffd84605a7_2283x2258.jpeg&q=75)
 
 作者注：王囊仙，布依族，自幼习武，能以“仙术”为人治病，民间称为王仙姑（布依语中的囊仙意为仙姑）。年轻貌美，武艺高强，是清嘉庆时南笼布依族起事反清的领袖，兵败后被擒，得民心集结十万人，后兵败被活捉，镣铐加身，紧锁囚车中，用重兵押送，凌迟处死时年仅二十岁。
 
@@ -9584,7 +9584,7 @@ L一直在欧洲，我看到她拍了许多片子，拿了奖。直到22年她�
 
 *2023-10-15*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21PzmN%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F62ecc71f-da5f-47be-9f33-a5216314ad03_500x450.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62ecc71f-da5f-47be-9f33-a5216314ad03_500x450.png&q=75)
 
 《莽莽》是一本诞生于2022年中国抗争浪潮的独立杂志，由一群身在海外的年轻伙伴创立，持续吸收关注中国议题的创作者。
 

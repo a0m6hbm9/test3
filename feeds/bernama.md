@@ -38,11 +38,11 @@
 
 这起运毒案于上月被揭发，执法人员当时在准备装上一架空军运输机的行李中，查获重达96.64公斤的疑似冰毒（黑市价值达483万令吉），以及6.98公斤化学物质。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
 
 > 原文出處：[利用空军设施运毒案·警揭主谋协调人身份](https://bernama.com/man/news.php?id=2645017)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -102,11 +102,11 @@ SPM泄题案: 3教师被控24罪不允保释
 
 考试局随后将2026年SPM受影响科目的重考日期定于2027年1月11日至18日。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[SPM泄题案: 3教师被控24罪不允保释](https://bernama.com/man/news.php?id=2644938)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -146,11 +146,11 @@ SPM泄题案: 3教师被控24罪不允保释
 
 MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一，已耗资约2亿美元（约8亿3747万令吉），共有来自26个国家的82架飞机及84艘船只参与。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[马航MH370残骸搜寻重启60天·交通部盼找到答案了解悬案](https://bernama.com/man/news.php?id=2644924)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -186,11 +186,11 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 因此，教育部决定，SPM考生必须重考受影响的试卷，并将有关试卷考试时间重新安排在2027年1月11日至18日之间，而此安排将依据4大核心原则，即有效性、可靠、公平及廉正。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[教育部全面加强试卷保管室监管·法丽娜：考试管理员任期最长5年](https://bernama.com/man/news.php?id=2644851)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -226,11 +226,11 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 “移民拘留营向每一名拘留者提供饮食的费用为每天15令吉，因此，试想想我们耗费的金钱总数。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
 
 > 原文出處：[马泰陆路边界可疑入境活动增 · 印度公民明年起恢复签证措施](https://bernama.com/man/news.php?id=2644998)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -272,11 +272,11 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 全国也已鉴定8180所临时疏散中心，总容量约187万人，以应对可能发生的水灾。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[武装部队5234军人950设备·就绪应对东北季候风水灾](https://bernama.com/man/news.php?id=2644951)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -324,11 +324,11 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 此前，首相拿督斯里安华于7月29日宣布，经过两国政府协商，缅甸同意接收约5000名被大马扣留的缅甸公民。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[大马次阶遣返行动·遣返1450缅被扣者](https://bernama.com/man/news.php?id=2644877)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -360,11 +360,11 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 他说，调查将继续聚焦查明考题泄露的源头、每名涉案者所起到的作用，以及考试材料的传播链，包括是否存在牟取经济利益或串谋行为。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[内政部建议加强安全审计·以防重蹈SPM泄题案覆辙](https://bernama.com/man/news.php?id=2644841)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -402,11 +402,11 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 基础岗位津贴从每月100令吉调高至200令吉，惠及超过4万7386名护士与辅助医疗人员；飞行医生服务津贴则从每趟飞行30令吉调高至100令吉。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[安华：监督私人医院过度收费·明年调高7000名官员执法津贴](https://bernama.com/man/news.php?id=2644727)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -452,13 +452,41 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组织建设、服务交付，以及公私与社会协同合作。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
+
+> 原文出處：[公服高层须设ARPA绩效指标·公服局：加强领导层问责制](https://bernama.com/man/news.php?id=2644725)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 安华促扩大教育机构互联网覆盖
+
+*BERNAMA*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa&q=75)
+
+（吉隆坡7日马新社讯）首相拿督斯里安华促请大马通讯及多媒体委员会，尽速把互联网覆盖范围扩大至师范学院（IPG）及大学预科学院，以确保更多学生获得优质互联网接入以进行学习。
+
+他在其面子书专页发文说，他感谢通讯委会致力扩大公立大专院校，以及隶属人民信托局（MARA）和人力资源部的教育与培训机构的互联网覆盖范围，相关举措涉及6亿6300万令吉。
+
+较早前，安华主持本年度第4场国家数码经济与第4次工业革命理事会（MED4IRN）会议，以审视国家数码议程的执行进度，以及扩大该议程惠及人民和经济领域的举措。
+
+他指出，该会议也讨论数码商业平台的问题，需要相关部门和机构立即协调。
+
+有鉴于此，安华要求数码平台综合队（CEDIFORCE）加强交流，以确保本地商家获得公平竞争的机会，同时维护消费者的利益。
+
+“重要的是，数码化发展必须带来切实的效益，无论是让人民拥有获取教育的更佳途径、更方便处理日常事务，还是为人民提供更开放的商业机会。”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
-
-> 原文出處：[公服高层须设ARPA绩效指标·公服局：加强领导层问责制](https://bernama.com/man/news.php?id=2644725)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[安华促扩大教育机构互联网覆盖](https://bernama.com/man/news.php?id=2645052)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -482,11 +510,11 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 
 2023年9月，一家洋灰生产商在法庭上诉中胜诉，获准将该寺庙逐出有关地段，不过，此举遭到文化遗产和自然保育团体反对，他们要求保护拱桥山的文化价值和独特生态系统。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc92010b88bf69d0ea3a380123faa3b9f6b166df9bece5-medium&q=75)
 
 > 原文出處：[安华促尽快解决释迦圣法岩寺课题](https://bernama.com/man/news.php?id=2644984)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -526,45 +554,55 @@ ARPA涵盖五大核心，即价值观与治理理念、人力资本发展、组�
 
 “作为推动基于信任的创新数码转型议程的一环，这次政策推介将进一步增强投资者信心，提升数码经济竞争力，并推动大马跻身区域科技发展前沿。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[安华推介国家区块链政策和行动计划](https://bernama.com/man/news.php?id=2644970)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
-## 首相署：今年迄今录约6000宗网安事件
+## 扎希：大马愿与格鲁吉亚分享清真认证专业
 
 *BERNAMA*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845&q=75)
 
-（吉隆坡7日马新社讯）首相署（沙巴及砂拉越事务）部长拿督慕斯达法沙末说，今年1月至11月17日全国录得5918宗网络安全事件，相较之下，去年全年通报5837宗。
+（多哈7日马新社讯）副首相拿督斯里阿末扎希博士说，马来西亚愿与格鲁吉亚分享清真认证领域的专业知识，以探索两国新的合作机遇。
 
-他指出，根据国家网络安全机构（NACSA）旗下国家网络协调及管控中心（NC4）的记录，今年高居榜首的组别涉及潜在攻击，高达3777宗，接着是试图入侵，录得1163宗。
+他说，他在多哈进行工作访问并出席2026年多哈论坛期间，与格鲁吉亚副总理兼外交部长博乔里什维利举行双边会晤时，提出上述建议。
 
-他强调，政府推行2025至2030年大马网络安全策略（MCSS）及落实2024年网络安全法令（854法令），以巩固国家关键资讯基础设施（NCII）的韧性。
+阿末扎希自本月4日起在多哈展开为期4天的工作访问，出席第24届多哈论坛是本次主要行程之一。
 
-他说：“在该法令之下，NCII实体务必至少每两年进行一次网络安全审计，以及至少每年进行一次风险评估。
+随着这次会晤，格鲁吉亚将安排相关官员对接，就清真认证展开技术层面的讨论，包括探讨该国肉类产品出口至大马市场须满足的条件。
 
-“由获批准审计师进行的审计程序，以及向NACSA提呈报告的规定，已通过NACSA首席执行员第8号指示详细列明。”
+阿末扎希也提出扩大半导体等大马电气与电子产品对格鲁吉亚出口的潜力，以及在学生交流领域展开合作的机会。
 
-他今天在国会上议院总结2027年供应法案辩论时，这么说。
+“作为初步措施，大马将向格鲁吉亚驻马大使提交吉隆坡大学（UniKL）和马来西亚技术大学（UPTM）的课程资料，以便转交相关当局。”
 
-慕斯达法说，2026至2030年国家安全政策（DKN）也把网络安全与科技板块，列为国家安全理事会（MKN）协调之下的新战略重点领域。
+他说，这两所大学提供从专业文凭至博士学位阶段的技术和专业领域课程。
 
-他提到，NC4负责在国家层面监控威胁及协调网络安全事件应对工作，并获得计划在2007个联邦机构展开网络安全渗透测试（VAPT）的支持。
+此外，阿末扎希也会晤北马其顿第一副总理兼欧洲事务部长贝基姆萨利，双方同意探索在技职教育与培训和高等教育领域的合作。
+
+双方讨论的初步措施包括促进培训机构之间的对接，探索师资交流，并为更多北马其顿学生赴大马深造创造机会。
+
+双方还讨论重启两国商界联系，包括大马商务代表团访问北马其顿的可能性，以探索投资机会和进入西巴尔干地区市场的途径。
+
+阿末扎希也与卡塔尔首相兼外交部长谢赫穆罕默德举行会晤，以进一步加强双边关系。
+
+他感谢卡塔尔政府的热情款待，并肯定该国在确保对话和外交渠道保持畅通方面所发挥的作用，尤其是在推动西亚和平的努力方面。
+
+卡塔尔是大马在西亚的主要战略伙伴之一，两国去年的双边贸易额达33亿7000万令吉（7亿9000万美元）。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
-
-> 原文出處：[首相署：今年迄今录约6000宗网安事件](https://bernama.com/man/news.php?id=2644945)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[扎希：大马愿与格鲁吉亚分享清真认证专业](https://bernama.com/man/news.php?id=2645057)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -614,11 +652,11 @@ SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中�
 
 在SELC、东南亚教师教育计划（SEA-TEP）及SEAOHUN取得成果的基础上，SEAMEO STEM-ED及合作伙伴将继续与各国教育部、大学、学校及发展伙伴合作，开发微证书课程，并加强区域内的STEM及“同一健康”课程。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[SEAMEO携手雪佛龙加强STEM及健康教育，助学生迎接未来](https://bernama.com/man/news.php?id=2644943)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -666,63 +704,13 @@ SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中�
 
 上述表现也意味着，两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[安华即日起官访泰国2天 ·聚焦经济合作边境安全](https://bernama.com/man/news.php?id=2644808)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 扎希：东盟海合会可深化能源合作
-
-*BERNAMA*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b27afdf3321a5cde05ac4c5aecdd1b66b16262ca4c1e&q=75)
-
-（多哈6日马新社讯）副首相拿督斯里阿末扎希博士说，东盟与海湾阿拉伯国家合作委员会（GCC）可通过确保贸易通道畅通、在能源供应中断时及早共享资讯，以及共同投资新能源，进一步加强能源合作。
-
-阿末扎希今天在2026年多哈论坛上，题为“动荡时代的能源安全：重建全球市场信任”的专题会议致闭幕词时说，论坛的讨论已明确两大区域可进一步深化合作的领域。
-
-“今天的讨论已明确东盟与海合会可在哪些能源领域加强合作。我们可以确保贸易通道畅通，在供应中断时及早共享资讯，并共同投资新能源。”
-
-正在卡塔尔展开工作访问的阿末扎希促请与会者，将多哈论坛的讨论成果转化为实质合作，以确保电力供应不中断，并让更多人获得可靠的能源供应。
-
-他指出，海湾地区数十年来一直协助满足亚洲与日俱增的能源需求，但霍尔木兹海峡运输受阻事件显示，能源供应可能在短时间内面临巨大压力。
-
-他说，在运输受阻之前，全球近五分之一的液化天然气（LNG）供应经由该海峡运输，尽管海湾地区以外的生产商提高产量，但今年3月至10月的全球液化天然气产量仍较去年同期下降6%，其影响远远超出海湾地区。
-
-他指出，各国被迫寻求成本更高的替代能源供应，导致企业营运成本和家庭电费上涨，且使政府用于基本公共服务的财政预算承受压力。
-
-有鉴于此，阿末扎希重申，大马支持航行自由，以通过外交途径和平解决争端，并肯定卡塔尔为保持对话渠道畅通所做出的努力。
-
-他说，大马同时作为能源采购国和供应国，有必要保障国内民众和工业领域能源供应的同时，履行对海外客户的供货承诺。
-
-他以国油公司与卡塔尔能源公司（QatarEnergy）今年较早时在多哈签署的首份长期液化天然气供应协议为例，指出这类协议让买家与生产商更有信心制定长远规划。
-
-该协议为期20年，每年供应量多达200万吨液化天然气。
-
-阿末扎希强调，供应商在货运延误时及早通知买家，以及双方事先就应急措施达成共识，是建立合作伙伴互信的基础。
-
-提到区域合作，他说，应以合作外交取代零和竞争，并以大马与泰国40多年前签署谅解备忘录，在泰国湾联合开发和勘探油气资源为例。
-
-他说，同样的合作精神如今也成为东盟跨境电力贸易的基础，即通过泰国和大马的电网，将寮国水力发电的电力输送至新加坡。
-
-这项倡议目前已迈入第二阶段，涉及200兆瓦的跨境电力贸易。
-
-“在国内，大马正加强电网建设，并根据国家能源转型路线图，放眼在2050年将可再生能源占全国发电装机容量的比重提高至70%。”
-
-谈及受到柴油和肥料成本上涨影响的乡区居民，阿末扎希指出，大马主要棕油生产商FGV今年已扩大生物柴油的试验应用范围，涵盖园丘的拖拉机和发电机，有望提供另一种燃料选择，并为油棕种植者开拓新市场。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
-
-> 原文出處：[扎希：东盟海合会可深化能源合作](https://bernama.com/man/news.php?id=2644543)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -750,11 +738,11 @@ SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中�
 
 他解释，部门通过MIDA持续鼓励企业采用创新的节能节水技术，以改善和优化各自数据中心设施在运作阶段的PUE及WUE表现。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[特工队批准60数码中心项目·未达水电效率目标不获激励](https://bernama.com/man/news.php?id=2644816)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -786,11 +774,11 @@ SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中�
 
 他说，国人能够理解其他社群的语言、文化、习俗及信仰，使我国在与中国及西亚国家开展商业往来时具备优势。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[批近9亿融资予槟城7000企业家·沈志强：拨款2.3亿助华裔商贩](https://bernama.com/man/news.php?id=2644191)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -820,11 +808,11 @@ Karpowership 是一家全球能源企业，三十余年来始终致力于交付�
 
 SOURCE: KARPOWERSHIP GLOBAL DMCC
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57ca2fbeb6fcd7ef2b4d442cb89f7d8e6b1686f926845-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd6ee89e0319b902630bd0990251678836b168665356fa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21736faf7b1251f47ac7a85b117f77fd6b167dc7eafdd-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F874f60414ccbb48554e00a03c2529d566afed5bccecb8-medium&q=75)
 
 > 原文出處：[Karpowership 凭借塞内加尔开创性 LNG-to-Power 项目荣获能源转型奖](https://bernama.com/man/news.php?id=2644940)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 

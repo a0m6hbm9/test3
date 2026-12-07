@@ -1,3 +1,21 @@
+## Politburo meeting highlights technological revolution
+
+Politburo meeting highlights technological revolution
+
+2026-12-07 HKT 17:58
+
+![President Xi Jinping chairs the Politburo meeting analysing and studying the economic work of 2027. File photo: Xinhua](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880611_1_L_20261207165040.jpg&q=75)
+
+President Xi Jinping chairs the Politburo meeting analysing and studying the economic work of 2027. File photo: Xinhua
+
+China has promised to lead a new round of technological revolution and industrial transformation, according to a Politburo meeting on Monday. The meeting was chaired by President Xi Jinping – also general secretary of the Communist Party of China Central Committee – to analyse and study the economic work of 2027 and make arrangements to improve Party conduct and combat corruption. The Politburo also stressed the need to give priority to the strategies of expanding domestic demand and putting employment first, and implement proactive and impactful macro policies, according to Xinhua News Agency. It said Beijing will pursue a more "proactive and effective" fiscal policy, along with an appropriately accommodative monetary policy. In a symposium held on Friday, Xi said the world's second-largest economy "has posted generally stable performance, made progress while ensuring stability, and advanced toward innovation-driven, high-quality development", and that "the major targets for economic and social development will be successfully accomplished". (Reporting by Xinhua)
+
+Edited by Altis Wong
+
+> 原文出處：[Politburo meeting highlights technological revolution](https://news.rthk.hk/rthk/en/component/k2/1880611-20261207.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## HK stocks rise as policy support lifts property sector
 
 HK stocks rise as policy support lifts property sector
@@ -1733,21 +1751,3 @@ Seven men have been arrested over a robbery of 221 Rolex watches worth about HK$
 Edited by Tony Sabine
 
 > 原文出處：[Seven nabbed over HK$12m robbery of 221 Rolex watches](https://news.rthk.hk/rthk/en/component/k2/1880174-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Jakarta to start building 'smart' cities like Shenzhen
-
-Jakarta to start building 'smart' cities like Shenzhen
-
-2026-12-03 HKT 12:50
-
-![Prabowo Subianto meets President Xi Jinping in late November on the sidelines of the Apec summit in Shenzhen. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880173_1_L_20261203123917.jpg&q=75)
-
-Prabowo Subianto meets President Xi Jinping in late November on the sidelines of the Apec summit in Shenzhen. File photo: Reuters
-
-Indonesia will start construction of three new "smart" cities in collaboration with China in March 2027, President Prabowo Subianto said on Thursday. Prabowo said he hoped the cities, on Java island, would be like China's innovation hub Shenzhen. Indonesia, he added, is considering setting up an international financial centre on Batam or Bintan, which are islands that are close to Singapore. The country had started building financial hubs on its resort island of Bali and the capital Jakarta. That came as Prabowo said Indonesia has discovered new rare earth deposits worth more than US$200 billion. (Reuters)
-
-Edited by Tony Sabine
-
-> 原文出處：[Jakarta to start building 'smart' cities like Shenzhen](https://news.rthk.hk/rthk/en/component/k2/1880173-20261203.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

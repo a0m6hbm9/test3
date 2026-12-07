@@ -78,13 +78,13 @@ English Heritage will open bookings for weddings at Stonehenge from January.
 
 
 ---
-## The powerful figures and detail behind Man City's financial deception - over 958 pages
+## What the full unredacted report reveals about Man City's financial rule breaches
 
 *2026-12-06*
 
 A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.
 
-> 原文出處：[The powerful figures and detail behind Man City's financial deception - over 958 pages](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[What the full unredacted report reveals about Man City's financial rule breaches](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,13 +168,13 @@ The release of a new Premier League 958-page report on Manchester City's cheatin
 
 
 ---
-## Kevin Godley: 10cc star and music video pioneer dies aged 81
+## 10cc star and music video pioneer Kevin Godley dies aged 81
 
 *2026-12-06*
 
 He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
 
-> 原文出處：[Kevin Godley: 10cc star and music video pioneer dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[10cc star and music video pioneer Kevin Godley dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -278,6 +278,26 @@ Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a 
 
 
 ---
+## What next in intense battle for supremacy at Ferrari?
+
+*2026-12-07*
+
+No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?
+
+> 原文出處：[What next in intense battle for supremacy at Ferrari?](https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## The young Lionesses with a point to prove before Brazil 2027
+
+*2026-12-07*
+
+BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June.
+
+> 原文出處：[The young Lionesses with a point to prove before Brazil 2027](https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## A punch machine and overnight trains - Fury-Joshua talking points
 
 *2026-12-07*
@@ -285,23 +305,3 @@ Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a 
 BBC Sport looks at the key talking points heading into arguably the biggest fight in British boxing history as rivals Tyson Fury and Anthony Joshua meet in Cardiff.
 
 > 原文出處：[A punch machine and overnight trains - Fury-Joshua talking points](https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Who has made Troy's Premier League team of the week?
-
-*2026-12-06*
-
-After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
-
-> 原文出處：[Who has made Troy's Premier League team of the week?](https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Emotions overwhelm Verstappen after one of his great drives
-
-*2026-12-06*
-
-This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.
-
-> 原文出處：[Emotions overwhelm Verstappen after one of his great drives](https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

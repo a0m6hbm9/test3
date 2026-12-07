@@ -194,7 +194,7 @@ Kerusi berkenaan pernah dimenangi Wilson Nyabong Ijang pada 2016 sebelum diperta
 
 “亲子拼图比赛等活动，能让孩子走出数码环境，通过互动、沟通及合作，培养更健康的社交能力。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-21.21.12-1024x768.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-21.21.12.jpeg&q=75)
 
 沈桂贤表示，今年比赛获得约65组亲子队伍参与，参赛儿童年龄介于6岁至12岁之间，其中有5组非华裔亲子组合，但孩子皆就读华文小学，反映活动获得不同族群家庭的积极响应。
 
@@ -236,7 +236,7 @@ Kerusi berkenaan pernah dimenangi Wilson Nyabong Ijang pada 2016 sebelum diperta
 
 “我支持刘可杰，不单纯因为他是砂盟候选人，而是希望峇旺阿山能迎来一名有干劲、有毅力、愿意付出，并能与砂政府合作的年轻领袖。”
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-11.07.59-PM-1-1024x770.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-11.07.59-PM-1.jpeg&q=75)
 
 另一方面，黄顺舸也针对另一名候选人、诗巫南兰区国会议员刘强燕若当选峇旺阿山区议员后，能否兼顾不同选区服务工作提出疑问。
 
@@ -272,7 +272,7 @@ B组（7-9岁） 冠军：林晨甯 亚军：陈文浩 季军：钟心乐
 
 C组（10-12岁） 冠军：何睿思 亚军：陈宁怡 季军：Agnes Bong Jing Xuan
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-21.21.17-1-1024x768.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-06-at-21.21.17-1.jpeg&q=75)
 
 > 原文出處：[陈志平：亲子拼图盼添新意 感谢家长鼎力支持 - TVS](https://www.tvsarawak.my/2026/12/06/%e9%99%88%e5%bf%97%e5%b9%b3%ef%bc%9a%e4%ba%b2%e5%ad%90%e6%8b%bc%e5%9b%be%e7%9b%bc%e6%b7%bb%e6%96%b0%e6%84%8f-%e6%84%9f%e8%b0%a2%e5%ae%b6%e9%95%bf%e9%bc%8e%e5%8a%9b%e6%94%af%e6%8c%81/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 

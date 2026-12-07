@@ -1,8 +1,36 @@
+## 新易通增设共享脚踏车服务 公众可用车资卡付费
+
+*2026-12-07*
+
+![新易通（SimplyGo）与共享脚踏车业者HelloRide合作，将共享脚踏车服务添加到新易通应用。用户星期一（12月7日）起可从新易通主页查询HelloRide共享脚踏车服务，也可用车资卡付费。 （梁麒麟摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb37da285e13b009887dbf38be85ebcd5d3cfcbc5850428dffb84954a3de800c1%3Fo%3Dzbimg%26oloc%3Dse&q=75)
+
+公众即日起可使用新易通应用扫HelloRide共享脚踏车，行程结束后也可直接用车资卡付费，无须另外绑定银行卡或创建账号。
+
+新易通（SimplyGo）星期一（12月7日）发文告宣布与共享脚踏车业者HelloRide合作，将共享脚踏车服务添加到新易通应用。用户可直接从新易通主页找到HelloRide共享脚踏车服务，查询附近可租用的脚踏车，并扫描解锁脚踏车。
+
+行程结束后，用户可选择以车资卡或易通卡（EZ-Link card）付费，并按照例常程序将脚踏车停放在指定停泊处。应用页面显示，骑车收费与HelloRide一致：首30分钟1元，之后每10分钟加征5角。
+
+拥有HelloRide账号的用户，仍然可使用HelloPass骑行优惠卡。新用户可直接通过新易通购买优惠卡，无须另外创建账号。
+
+![记者试用新易通（SimplyGo）应用租用HelloRide共享脚踏车，骑车行程结束后，用户可选择用车资卡或易通卡（EZ-Link card）付费，并按照例常程序将脚踏车停放在指定停泊处。（梁麒麟摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f0184203513836d1d7d0ae799fec9a3fed4487de15fa5c5140507c4c0f7e387&q=75)
+
+首次使用时，用户需点击应用主页下方“服务”（Services），选择“合作伙伴”（Partners），便可看到“HelloRide共享脚踏车”（Bike-sharing）的选项。经常骑车的公众，可点击右上角“收藏”标签（星星图标），HelloRide服务便会出现在首页，更便于操作。
+
+![HelloRide两度提议与Anywheel谈价格 竞消委陆交局发警告](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2a30891114f435f3e76fad603b5a5278e634e48631412eb8b39b28e3d8699d3&q=75)
+
+![本地共享脚踏车车队增5000辆 添新设计优化骑行体验](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe41314b530ab0539a571c4f31c3bca7f7fcbfc5bc4fc9a73b904f2e95c4f36d4&q=75)
+
+文告说，将共享脚踏车服务融入新易通，旨在为通勤者提供一站式出行服务，实现“一卡多用”，让通勤者可以只用一张车资卡或易通卡，满足多种出行需求。
+
+> 原文出處：[新易通增设共享脚踏车服务 公众可用车资卡付费](https://www.zaobao.com.sg/news/singapore/story20261207-10117974)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
 ## 饮料惊见死苍蝇漂浮 消费者举报 食品局调查
 
 *2026-12-07*
 
-![小红书网友“momo是大鼠”星期五（12月4日）发贴文称，她当天从蜜雪冰城南大分店购买一杯饮料，一名眼尖的同学发现，饮料表面竟然漂浮着一只死苍蝇。 （取自小红书用户“momo是大鼠”）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ecbc23fa3176d24358dac04f16eeff6e5ac2a17bd1ffd539361937baad5c2ea%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![小红书网友“momo是大鼠”星期五（12月4日）发贴文称，她当天从蜜雪冰城南大分店购买一杯饮料，一名眼尖的同学发现，饮料表面竟然漂浮着一只死苍蝇。 （取自小红书用户“momo是大鼠”）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ecbc23fa3176d24358dac04f16eeff6e5ac2a17bd1ffd539361937baad5c2ea%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 购买蜜雪冰城饮料解暑，却买到“苍蝇洗澡水”？一名消费者在南洋理工大学蜜雪冰城分店购买饮料后，发现一只死苍蝇漂浮在密封的饮料中，令她大感错愕。虽然店家随后重做饮料，但她仍心有余悸，并已向新加坡食品局举报。
 
@@ -44,7 +72,7 @@
 
 *2026-12-07*
 
-![男子在第110座组屋楼下被捕。 （纪允贤摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F002d9402da3f3fdb05af9fa2da3461ab4e069e38dab40240ca17ebde2c74c05c%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![男子在第110座组屋楼下被捕。 （纪允贤摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F002d9402da3f3fdb05af9fa2da3461ab4e069e38dab40240ca17ebde2c74c05c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 男子疑似神志不清，有人见状后报警，岂料男子发现警员，拔腿就跑，最终被制伏。警方也从他身上发现一支 电子烟 和烟弹。
 
@@ -78,7 +106,7 @@
 
 *2026-12-07*
 
-![陈女士转错了5000元，至今未能追回。 （受访者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8b2c606a2d2b3b6ad6dc6ba4266c2302562f758bb4fafcbad724d711cfb71e2%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![陈女士转错了5000元，至今未能追回。 （受访者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8b2c606a2d2b3b6ad6dc6ba4266c2302562f758bb4fafcbad724d711cfb71e2%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 妇女称，朋友女儿来新求学，她转账5000元给对方，岂料款项迟迟未到账，查询后才发现对方的手机号仍绑定前号主的PayNow账户，至今仍追不回款项。
 
@@ -114,7 +142,7 @@
 
 *2026-12-07*
 
-![店内多处粘贴告示，表明不欢迎涉事阿伯再上门。 （曾美玲摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92e925d6aaa8c6e37b312ff763df9883fac68ef54d9a23a37a38cc6e17b42973%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![店内多处粘贴告示，表明不欢迎涉事阿伯再上门。 （曾美玲摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92e925d6aaa8c6e37b312ff763df9883fac68ef54d9a23a37a38cc6e17b42973%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 七旬伯被指多次到书店顺手牵羊，店家忍无可忍，公开电眼画面，甚至张贴告示下“逐客令”。
 
@@ -148,7 +176,7 @@
 
 *2026-12-07*
 
-![越堤族夫妻下班返家遇车祸双亡。 （互联网）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84ae7617189e2c8b3c282397a483f1393af48f3f9ad9c492e499dc45a4107d5c%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![越堤族夫妻下班返家遇车祸双亡。 （互联网）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84ae7617189e2c8b3c282397a483f1393af48f3f9ad9c492e499dc45a4107d5c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 一对在新加坡工作的年轻夫妻，下班后共乘电单车经新马第二通道返家，途中遇上三车连环车祸，怀有身孕的妻子当场身亡，丈夫送院抢救后也不治。
 
@@ -176,7 +204,7 @@
 
 *2026-12-07*
 
-![杜克－新加坡国立大学医学院心血管与代谢疾病研究项目副教授詹斯·蒂策（Jens Titze，右）、樟宜综合医院内分泌科部门主任与高级顾问医生潘海杰助理教授（中），以及杜克－新加坡国立大学医学院心血管与代谢疾病研究项目的兼任助理教授阿德里安娜·马顿（Adriana Marton）共同展开研究，探讨补钾对人体组织内钠含量及血压的影响。 （樟宜综合医院提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38b15d101dd33894d78223c8437ff9b2090873b71c025c23d0d76c3b39b2638e%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![杜克－新加坡国立大学医学院心血管与代谢疾病研究项目副教授詹斯·蒂策（Jens Titze，右）、樟宜综合医院内分泌科部门主任与高级顾问医生潘海杰助理教授（中），以及杜克－新加坡国立大学医学院心血管与代谢疾病研究项目的兼任助理教授阿德里安娜·马顿（Adriana Marton）共同展开研究，探讨补钾对人体组织内钠含量及血压的影响。 （樟宜综合医院提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38b15d101dd33894d78223c8437ff9b2090873b71c025c23d0d76c3b39b2638e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 控制血压，除了少吃盐，也要摄取足够的钾。本地研究发现， 高血压 患者在维持原有用药和饮食习惯的情况下，补钾六至九个星期后，肌肉组织内积存的钠有所减少，收缩压也下降约7至8毫米汞柱，接近一般服用一种降压药所能达到的降幅。
 
@@ -220,7 +248,7 @@
 
 *2026-12-07*
 
-![刘洁敏小儿子心爱的紫色企鹅玩偶约一个月前在星耀樟宜或樟宜机场一带丢失。 （取自刘洁敏Instagram）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F978a983268c6ced3ae87735dc0d6661661b5440a11fb5f3712c4d18956085a4b%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![刘洁敏小儿子心爱的紫色企鹅玩偶约一个月前在星耀樟宜或樟宜机场一带丢失。 （取自刘洁敏Instagram）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F978a983268c6ced3ae87735dc0d6661661b5440a11fb5f3712c4d18956085a4b%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 一只紫色企鹅“失联”一个月，小儿子天天追问，连部长妈妈也束手无策。
 
@@ -254,7 +282,7 @@
 
 *2026-12-07*
 
-![韩国候任行政安全部长、前电视节目主持人韩俊镐。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5767035cf1d3436f3d50141e67aa102b3a46ae034cd324f06813b7b1dab8df32%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![韩国候任行政安全部长、前电视节目主持人韩俊镐。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5767035cf1d3436f3d50141e67aa102b3a46ae034cd324f06813b7b1dab8df32%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 “华族、马来族、印度族，都以新加坡为家。世界上最肮脏的种族都聚集在这个国家一起生活，但那个地方却很干净，不是吗？
 
@@ -310,7 +338,7 @@
 
 *2026-12-07*
 
-![观赏鱼店遭马赛地撞毁，有熟客慷慨“借出”价值逾10万元的冠军红龙鱼“冲喜”。 （蔡振鸿摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fb48dd47cf455715b0a210216427cbd70b09329c9bbaf66df7fef2f231f66868c%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![观赏鱼店遭马赛地撞毁，有熟客慷慨“借出”价值逾10万元的冠军红龙鱼“冲喜”。 （蔡振鸿摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fb48dd47cf455715b0a210216427cbd70b09329c9bbaf66df7fef2f231f66868c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 观赏鱼店遭马赛地撞毁，老板称痛失5万元，有熟客听闻后，慷慨“借出”价值逾10万元的冠军红龙鱼“冲喜”。
 
@@ -338,41 +366,19 @@
 
 
 ---
-## 办喜事隔天失火 男受困窗边求救
+## 国务院副总理张国清兼任中共上海市委书记
 
 *2026-12-07*
 
-![屋主昨天才刚办完喜事，单位外张贴着不少喜庆装饰。 （纪允贤摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ff3228a3658fb9999538e6c1c117a452d481f028bde489ad35b26325ad04d2fce%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75)
 
-屋主刚办完喜事，岂料疑住家神台突然起火，有一人相信受困单位内，探头吸氧求助。
+新华社星期一（12月7日）消息，日前，中共中央决定，张国清兼任上海市委委员、常委、书记。
 
-这起 火患 发生在星期一（12月7日）凌晨2时许，地点是兀兰52通道第622座组屋的一个单位。
+张国清是中共二十届中央政治局委员，现任国务院副总理。
 
-《新明日报》记者星期一早上走访时，发现涉事单位大门张贴着囍字，以及其他华丽的喜庆装饰，屋外走廊的天花板则明显被熏黑。
+中国连续25个月增持黄金 11月外汇储备下降
 
-现场拍到的画面显示，一名男子拿着水管向二楼单位喷水，当时有一名受困在单位内的男子，打着赤膊，站在窗边“吸氧”，等待救援。
-
-附近居民黄女士（72岁）告诉记者，女儿当时听到声音，看见几个青年跑来跑去，没过多久便看到屋主开着一辆婚车赶回来。
-
-![冲凉遇火患 巴西立组屋男住户裹毛巾逃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F4f1f30e62d47c87b34c2f1a9f651380afdd48b458830afd8f4a3bdfe2799d98f&q=75)
-
-![淡滨尼组屋凌晨发生火患 五人送院约80人疏散](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f651d945e4dcdc17b40f6ee2a907a4d5fb06e6766f1c34d40a6526c973ed36c&q=75)
-
-“他们好像昨天才刚娶媳妇，有看到接亲。不过，事发当天晚上，屋主是不在家的。”
-
-黄女士说，失火的是一个五房式单位，现场来了两辆救护车、两辆消防车和多辆警车，还有警员帮忙将单位内饲养的鹦鹉移到安全的地点。
-
-庆幸的是，楼下有几名青年及时发现火光，迅速采取行动，避免火势蔓延，影响其他住户。
-
-黄女士说，她被疏散到楼下大概30分钟，约凌晨4时许回到住所。
-
-另一名邻居林太太（69岁）则说，遭殃的屋主星期天（6日）才娶媳妇。“平常的时候，单位只有两公婆居住。”
-
-新加坡民防部队 受询时证实，当局于凌晨2时35分接获通知，火患涉及二楼单位客厅的一个架子。民防人员使用一支水枪灭火，约60名居民在民防人员抵达前已经疏散。民防部队救出一人。两人因吸入浓烟被送往新加坡中央医院。
-
-完整报道，请翻阅2026年12月7日的《新明日报》。
-
-> 原文出處：[办喜事隔天失火 男受困窗边求救](https://www.zaobao.com.sg/news/singapore/story20261207-10116789)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+> 原文出處：[国务院副总理张国清兼任中共上海市委书记](https://www.zaobao.com.sg/news/china/story20261207-10118391)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
 ---
@@ -380,7 +386,7 @@
 
 *2026-12-07*
 
-![中国官方最新数据显示，中国连续25个月增持黄金。图为存放在德国慕尼黑保险箱的金条，摄于今年1月。 （路透社档案照）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d09f2672ee7f1ba5b0b35ff18e83a49677fb8233442204a0d31223d6ad6404e%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![中国官方最新数据显示，中国连续25个月增持黄金。图为存放在德国慕尼黑保险箱的金条，摄于今年1月。 （路透社档案照）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d09f2672ee7f1ba5b0b35ff18e83a49677fb8233442204a0d31223d6ad6404e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 官方最新数据显示，中国连续25个月增持黄金，11月外汇储备规模有所下降。
 
@@ -454,7 +460,7 @@
 
 *2026-12-07*
 
-![解放军首名藏族女飞行员格桑白珍驾驶空军主力战机歼-11BS，在珠海航展上进行飞行表演。图为星期一（12月7日），歼-11BS进行飞行表演。 （中新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f0398be1df7d9f179bcf03615d54e0b7466cc6a6a1a63cbfaeef1ce3924467d%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![解放军首名藏族女飞行员格桑白珍驾驶空军主力战机歼-11BS，在珠海航展上进行飞行表演。图为星期一（12月7日），歼-11BS进行飞行表演。 （中新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f0398be1df7d9f179bcf03615d54e0b7466cc6a6a1a63cbfaeef1ce3924467d%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 解放军首名藏族女飞行员格桑白珍驾驶空军主力战机歼-11BS，在珠海航展上进行飞行表演。图为星期一（12月7日），歼-11BS进行飞行表演。 （中新社）
 
@@ -482,7 +488,7 @@
 
 *2026-12-07*
 
-![野村证券经济学家分析，中国经济明年外需强劲与内需疲弱的分化格局仍会持续。图为11月10日，中国广东省深圳市一公园的摊位上，机器人正在售卖冰淇淋。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd55b22b91fb666e201c48f88f9c10d418e6d514aff46437fa68acd29179a2c6b%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![野村证券经济学家分析，中国经济明年外需强劲与内需疲弱的分化格局仍会持续。图为11月10日，中国广东省深圳市一公园的摊位上，机器人正在售卖冰淇淋。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd55b22b91fb666e201c48f88f9c10d418e6d514aff46437fa68acd29179a2c6b%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 野村证券经济学家分析，中国明年将迎来领导层换届，预计未来一年半经济政策刺激力度相对保守。
 
@@ -532,7 +538,7 @@
 
 *2026-12-07*
 
-![中国官方加强短剧监管，明确要求大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比后，最大短剧平台“红果短剧”已下架“重生”、“穿越”等题材标签，被业内视为平台对监管要求的直接响应。 （红果短剧官网截图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6710ebe4fe12829e580aa4e9c3ade3ab68a144cc0a483eba5e2f58d5df3a70a%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![中国官方加强短剧监管，明确要求大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比后，最大短剧平台“红果短剧”已下架“重生”、“穿越”等题材标签，被业内视为平台对监管要求的直接响应。 （红果短剧官网截图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6710ebe4fe12829e580aa4e9c3ade3ab68a144cc0a483eba5e2f58d5df3a70a%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中国官方加强短剧监管，明确要求大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比后，最大短剧平台“红果短剧”已下架“重生”、“穿越”等题材标签，被业内视为平台对监管要求的直接响应。
 
@@ -612,47 +618,11 @@
 
 
 ---
-## 质疑院士颜宁论文后 饶毅微信公号因“违规”被禁搜禁关注
-
-*2026-12-07*
-
-![中国科学院院士、深圳医学科学院创始院长颜宁的论文被指篡改数据，在中国科学界以敢言著称的北京大学终身讲席教授饶毅多次发文质疑后，“饶议科学”突然被微信平台标注为“违规”状态，账号直接进入禁止关注模式。 （互联网）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e99fa5362a2543f7885a49f089e7cd0bd65fc4be393db77b179e2764cbbcc1f%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
-
-中国科学院院士、深圳医学科学院创始院长颜宁的论文被指篡改数据，在中国科学界以敢言著称的北京大学终身讲席教授饶毅多次发文质疑后，他的微信公众号“饶毅科学”显示因“违规”无法关注，也被禁止搜索找到。
-
-《华商报》报道，“饶议科学”在星期天（12月6日）突然被微信平台标注为“违规”状态，账号直接进入禁止关注模式。未关注“饶议科学”的用户，在微信上搜索查找这个账号时，则无法看到“饶议科学”的账号信息。
-
-此前数天，“饶议科学”账号连续发布多篇涉及颜宁学术争议的文章。据新浪科技报道，他在题为《也许中国会出现第一位公开认错的院士》的文章中，质疑颜宁论文有问题，可请委员会调查。
-
-饶毅的文章虽然没有直接点名颜宁，但提到“深圳湾实验室”，并称“其现任领导人，显要论文出现不可解释的问题”。公开信息显示，这个实验室主任由颜宁兼任。
-
-针对如何处理质疑，饶毅列出几种路径：恶意或愚蠢的问题可不回答；问题难、没时间或自认无误但外人听不懂，可请委员会调查。但他以牛顿为例质疑自组委员会的可信度——牛顿曾组织委员会为自己说话，事后被发现有“修改”报告的行为。
-
-![北大教授饶毅：中国学术不端创世界历史纪录](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc182a0191a3241eedfb75df4e8d0e994d1e92025e2c7bafeefaa8261e424d1d1&q=75)
-
-![颜宁回应《自然》论文数据质疑 已申请第三方评估](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23806f4116ebdc4e5333f9d7b61b425e8cb4c37a3e0e15e8bb59cf570be1faa8&q=65)
-
-饶毅提出，批评方若错应公开道歉；被批评方若错应“坦然承认”并自罚，建议包括2027年收入减半、取消外出讲座评审等。
-
-引发争议的论文于今年6月10日在《自然》发表，由颜宁、深圳医学科学院黄健和清华大学靳雪芹共同担任通讯作者，主要研究不同动物神经毒素与人体钠离子通道的结合机制。
-
-据澎湃新闻等报道，今年11月以来，国际学术评论平台PubPeer陆续出现六条匿名评论，质疑上述论文公开的实验源数据存在重复使用和人为修改的痕迹。
-
-匿名评论者发现，两组包含404个数据点的实验记录中，有380个数值完全一致，其余24个数值则出现插入数字、替换数字或删除负号等变化，且修改后的数值均向1靠拢。相关质疑近日在中国网络上引发广泛关注。
-
-颜宁上周回应质疑时称，美国合作者已联系期刊勘误，中国合作者表示数据没问题，她也已致信学术委员会，请求组织外部专家进行第三方评估。
-
-颜宁1977年出生于山东章丘，2000年本科毕业于清华大学，2004年博士毕业于普林斯顿大学。2007年，年仅30岁的颜宁出任清华大学教授、博士生导师，成为“清华最年轻教授”。2022年11月，颜宁宣布回到中国，辞去普林斯顿大学教职，到深圳创立医学科学院。2022年12月，她出任深圳医学科学院院长。2023年3月，她获聘为深圳湾实验室主任，同年11月当选中国科学院院士。
-
-> 原文出處：[质疑院士颜宁论文后 饶毅微信公号因“违规”被禁搜禁关注](https://www.zaobao.com.sg/news/china/story20261207-10116875)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
 ## 泽连斯基称俄罗斯企图摧毁英国金融中心
 
 *2026-12-07*
 
-![11月25日，从伦敦桥走向伦敦城金融区的行人。 （彭博社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08edf7cbb3a603e78a3f9a8b9d1fa5a0568c6b062ff17caa41a575cf8338508f%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![11月25日，从伦敦桥走向伦敦城金融区的行人。 （彭博社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08edf7cbb3a603e78a3f9a8b9d1fa5a0568c6b062ff17caa41a575cf8338508f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 11月25日，从伦敦桥走向伦敦城金融区的行人。 （彭博社档案照片）
 
@@ -686,7 +656,7 @@
 
 *2026-12-07*
 
-![韩国青瓦台的外观 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28fcb5b4763bc23e49e70582ff54d911df45a3cc490435b946f0d136bc9eb5bf%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![韩国青瓦台的外观 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28fcb5b4763bc23e49e70582ff54d911df45a3cc490435b946f0d136bc9eb5bf%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 韩国总统府青瓦台表示，美国对韩情报共享的限制已大幅放宽，但否认是由总统李在明近期改组国家安全团队所促成的。
 
@@ -714,7 +684,7 @@
 
 *2026-12-07*
 
-![12月5日，暴雨过后，加沙地带的安置帐篷和人行道被洪水淹没。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fadc881198377d77dae37ddf42b42d15f768209d0c00d6169c27c6ed97e9ffcef%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![12月5日，暴雨过后，加沙地带的安置帐篷和人行道被洪水淹没。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fadc881198377d77dae37ddf42b42d15f768209d0c00d6169c27c6ed97e9ffcef%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 刚果（金）肆虐的伊波拉疫情，以及厄尔尼诺现象加剧极端天气风险，导致援助成本与人道需求双双攀升，联合国人道援助机构将上调2027年募捐目标，寻求370亿美元（约479亿新元）的援助资金。
 
@@ -744,7 +714,7 @@
 
 *2026-12-07*
 
-![美国总统特朗普星期天（12月6日）坚称，根本没有真正的通货膨胀，只有通货紧缩。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F304551e554e763a0428d0dce353c4c38e3222ff34af036f6dafbdff2a4879fb5%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![美国总统特朗普星期天（12月6日）坚称，根本没有真正的通货膨胀，只有通货紧缩。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F304551e554e763a0428d0dce353c4c38e3222ff34af036f6dafbdff2a4879fb5%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （华盛顿综合电）美国总统特朗普向美国联邦储备局加大施压力度，要求大幅降低借贷成本。
 
@@ -774,7 +744,7 @@
 
 日本九州暴雨破12月纪录 福冈国际马拉松近80年首取消
 
-![12月7日，日本首都东京也在下雨，路人打着伞走在街上。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6b2a77259d4bd1e39be92b0e46d04efee3bf886915b43e72e03e4cd2145fc46%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![12月7日，日本首都东京也在下雨，路人打着伞走在街上。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6b2a77259d4bd1e39be92b0e46d04efee3bf886915b43e72e03e4cd2145fc46%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 12月7日，日本首都东京也在下雨，路人打着伞走在街上。 （法新社）
 
@@ -806,7 +776,7 @@
 
 *2026-12-07*
 
-![特斯拉Optimus人形机器人目前仍处于开发和量产准备阶段，机械手、晶片供应及成本控制都是迈向大规模生产前必须跨过的技术门槛。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c325dd969772578f8df5f19e027eb71d303fa4287764376dccf5038ce419791%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![特斯拉Optimus人形机器人目前仍处于开发和量产准备阶段，机械手、晶片供应及成本控制都是迈向大规模生产前必须跨过的技术门槛。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c325dd969772578f8df5f19e027eb71d303fa4287764376dccf5038ce419791%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 特斯拉首席执行长马斯克正把公司未来增长的重心，从汽车转向人形机器人。他预计，特斯拉Optimus机器人未来将大规模进入工厂和家庭，承担重复、危险或枯燥的工作，甚至让人类逐步摆脱大部分体力劳动。
 
@@ -840,7 +810,7 @@
 
 *2026-12-07*
 
-![澳洲今年五度加息，一笔80万澳元的典型房贷每月还款额已增加约600澳元，家庭财务压力随之加重。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ec67291434c4268056a6e5b2e46996e76104548e69be784752ce9bdc3c67261%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![澳洲今年五度加息，一笔80万澳元的典型房贷每月还款额已增加约600澳元，家庭财务压力随之加重。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ec67291434c4268056a6e5b2e46996e76104548e69be784752ce9bdc3c67261%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 澳大利亚家庭对加息格外敏感，不只是因为利率涨了多少，也与当地的房贷结构有关。澳洲超过95％的未偿还房贷采用浮动利率，央行一加息，银行通常会在数周内跟着调高房贷利率，借款人的月供也随之增加。
 
@@ -872,7 +842,7 @@
 
 *2026-12-07*
 
-![早期肾癌往往没有明显症状，研究人员正探索利用人工智能辅助筛查，帮助医生及早发现可疑病灶。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb509acbc6ba90d722028d8085d6eb6263eec2bab36faf91d744b8f70b443707f%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![早期肾癌往往没有明显症状，研究人员正探索利用人工智能辅助筛查，帮助医生及早发现可疑病灶。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb509acbc6ba90d722028d8085d6eb6263eec2bab36faf91d744b8f70b443707f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 英国剑桥大学研究人员利用新开发的人工智能（AI）工具，重新分析一项肾癌筛查试验中近4000人的计算机断层扫描（CT）影像，成功找出全部13例已确诊肾癌。这项技术未来有望协助医生及早发现肾癌。
 
@@ -898,7 +868,7 @@
 
 *2026-12-07*
 
-![美国消费者今年在数十类食品上的购买量同比减少1.1％，支出却增加2.6％，显示物价上涨已抵消节省效果。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F89d502ba2a1b7f4b3545a186921d02fd276377cf4b675d9d81779db33c18562f%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![美国消费者今年在数十类食品上的购买量同比减少1.1％，支出却增加2.6％，显示物价上涨已抵消节省效果。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F89d502ba2a1b7f4b3545a186921d02fd276377cf4b675d9d81779db33c18562f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 美国消费者今年已减少购买食品，也更多选择超市自有品牌等较便宜的商品，但明年的食品开销仍可能增加。油价、运输、包装和肥料等成本持续上涨，食品企业此前靠长期合约和关税退款缓解成本压力的做法，也越来越难以为继。
 
@@ -932,7 +902,7 @@
 
 *2026-12-07*
 
-![法国极右翼国民联盟领袖勒庞星期天（12月6日）在罗马出席意大利兄弟党年度阿特雷尤政治集会并发表演说。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6aecec8cf6f6fefe5134e017a4da7f4500357b188d7465f9149112d80bd2b343%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![法国极右翼国民联盟领袖勒庞星期天（12月6日）在罗马出席意大利兄弟党年度阿特雷尤政治集会并发表演说。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6aecec8cf6f6fefe5134e017a4da7f4500357b188d7465f9149112d80bd2b343%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 法国国民联盟领袖勒庞呼吁法国、意大利和西班牙建立政治联盟，共同推动欧盟改革，为欧洲注入“新动力”。她与意大利总理梅洛尼虽然在移民和国家主权等问题上立场接近，但在乌克兰政策和对欧盟的态度上，仍有明显分歧。
 
@@ -954,11 +924,67 @@
 
 
 ---
+## 八家台湾上市公司来新争取机构资金 两地探讨资管合作
+
+*2026-12-07*
+
+![台证所表示，它正通过台湾创新板（Taiwan Innovation Board）吸引国际创新企业上市，并推行提升企业价值计划（Power Up Plan），协助企业提高市场知名度和企业价值。 （彭博社提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1226a177a3664c4de99f3299c9c6c8a2127d688953edd068931ca9f423f1f494%3Fo%3Dzbimg%26oloc%3Dse&q=75)
+
+台湾证券交易所（Taiwan Stock Exchange）赴新加坡争取机构资金，安排台湾上市公司与主权财富基金、退休基金及其他机构投资者会面，并探讨资产管理领域的跨境合作。
+
+台证所于星期四（12月3日）与台湾富邦证券（Fubon Securities）和美国投资银行杰富瑞（Jefferies Group LLC）联合举办“2026年台湾企业日”（Taiwan Corporate Day 2026），安排涵盖塑料与电子材料、机电、电脑与服务器、记忆体晶片及电子零组件等领域的八家上市公司，与机构投资者交流业务发展及投资机会。
+
+台证所业务委员胡则华表示，新加坡机构投资者长期参与台湾股票市场，投资范围涵盖大型蓝筹股及准备上市的企业。
+
+除了举办台湾企业日，台证所在此次访新期间也拜会本地基金及投资机构，介绍台湾推动亚洲资产管理中心（Asian Asset Management Center）的政策，并探讨资产管理领域的跨境合作机会。
+
+胡则华指出，台湾累积的私人财富，以及对财富管理服务日益增长的需求，为当地资产管理业发展提供了基础。
+
+![台股上周重挫17% 台湾放宽融资追缴规定](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23abb4fe7a8c20c6e8967bfb94601c96dfdc248c6d086905ac4d71032c55e9c1&q=75)
+
+台证所表示，它正通过台湾创新板（Taiwan Innovation Board）吸引国际创新企业上市，并推行提升企业价值计划（Power Up Plan），协助企业提高市场知名度和企业价值。
+
+台证所全资子公司台湾指数公司（Taiwan Index Plus Corporation）也已推出“台湾璞玉指数”系列（Taiwan Pristine Index Series），希望让更多投资者关注中小市值公司。
+
+> 原文出處：[八家台湾上市公司来新争取机构资金 两地探讨资管合作](https://www.zaobao.com.sg/finance/singapore/story20261207-10117666)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
+## 三大银行股齐跌 海指失守5000点闭市跌1.32％
+
+*2026-12-07*
+
+![此前，海指星期四（12月3日）重返5000点，星期五（12月4日）闭市仍守在5000点以上，星期一则再度跌破这一关口。 （档案图片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c91d772b09d93772f7ad06295d9808c9bf41a61b6b455acf53d291210c48bcd%3Fo%3Dzbimg%26oloc%3Dse&q=75)
+
+市场对人工智能（AI）投资前景的疑虑延续，亚洲股市星期一（12月7日）多数下跌。新加坡海峡时报指数闭市跌66.12点或1.32％，报4942.29点。
+
+新加坡股市全场成交量8亿7267万股，总交易额15亿1084万元。上升股237只，下跌股291只。
+
+此前，海指星期四（12月3日）重返5000点，星期五（12月4日）闭市仍守在5000点以上，星期一则再度跌破这一关口。
+
+上星期五（12月4日），美国科技股再度受压。亚洲股市星期一未能摆脱卖压。台湾股市跌逾5％，韩国和日本股市也下跌。香港恒生指数则结束此前连续四个交易日的跌势，星期一上涨0.36％，收报22351.86点。
+
+投资者也在等待美国联邦储备局星期三（12月9日）的利率决策。美国星期五公布的数据显示，11月就业人数意外减少6000人，使市场对这次会议大幅加息的预期降温。市场普遍预期美联储加息25个基点，接下来更关注它对2027年利率前景的看法。
+
+![OpenAI收入低于预期引忧 亚洲股市收跌海指微挫0.13%](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc4c61d61280cac76e5f4841148f289c110b425598ab77bb83b1e845608acb97&q=75)
+
+![海指成份股名单维持不变 网联宽频信托纳入候补名单](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c8632b59257d8ee74aa5c96455b3cff4ca99e6a21663878cf4f24df37359a69&q=75)
+
+此外，纳斯达克等美国交易所星期一开始实行每周五天、每天23小时的交易安排。通过提供相关服务的券商，亚洲投资者可在本地股市交易时段买卖美股，美国股指期货在亚洲交易时段下跌。
+
+聚焦本地，海指30只成份股中，五只上涨、17只下跌、八只持平。凯德投资（CapitaLand Investment）涨0.91％，收报2.23元，是涨幅最大的成份股；华侨银行（OCBC）跌2.91％，收报26.37元，是跌幅最大的成份股。
+
+不过，三大银行股全线下跌。除了华侨银行，星展集团（DBS）跌1.35％，收报65.80元；大华银行（UOB）跌1.76％，收报35.65元。
+
+> 原文出處：[三大银行股齐跌 海指失守5000点闭市跌1.32％](https://www.zaobao.com.sg/finance/singapore/story20261207-10116632)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
 ## 中国证监会：今年督促37家公司大股东归还占用资金超百亿
 
 *2026-12-07*
 
-![中国证券监督管理委员会介绍上市公司治理专项行动时称，今年累计督促37家公司大股东归还占用资金超196亿元人民币（37亿新元）。 （取自中国政府网站）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa798776dfed10d16c5c7ab10a1b371a06732f819741f5367e9a38e2fd33d38aa%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![中国证券监督管理委员会介绍上市公司治理专项行动时称，今年累计督促37家公司大股东归还占用资金超196亿元人民币（37亿新元）。 （取自中国政府网站）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa798776dfed10d16c5c7ab10a1b371a06732f819741f5367e9a38e2fd33d38aa%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中国证券监督管理委员会介绍上市公司治理专项行动时称，今年累计督促37家公司大股东归还占用资金超196亿元（人民币，下同，37亿新元）。
 
@@ -982,7 +1008,7 @@
 
 评股论经：大华继显调低马可波罗海业目标价
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10090b90dc9277d7bf785831727f5377dced2b95b413afb102576fc9e6eb96a4%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10090b90dc9277d7bf785831727f5377dced2b95b413afb102576fc9e6eb96a4%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 马可波罗海业（Marco Polo Marine）
 
@@ -1002,6 +1028,8 @@
 
 比利时网安公司Aikido Security融资3.7亿美元 拟扩大亚太团队
 
+三大银行股齐跌 海指失守5000点闭市跌1.32％
+
 > 原文出處：[评股论经：大华继显调低马可波罗海业目标价](https://www.zaobao.com.sg/finance/singapore/story20261207-10116822)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
@@ -1010,7 +1038,7 @@
 
 *2026-12-07*
 
-![Aikido提供网络安全平台，公司称可利用人工智能（AI）自动发现和修复软件及系统漏洞。 （Aikido提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7faac3453cb4940b0d4d34014df9fe98059f3bfb1dca5462b4cedfe14c40a65%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![Aikido提供网络安全平台，公司称可利用人工智能（AI）自动发现和修复软件及系统漏洞。 （Aikido提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7faac3453cb4940b0d4d34014df9fe98059f3bfb1dca5462b4cedfe14c40a65%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 比利时 网络安全 公司Aikido Security完成3亿7000万美元（约4亿7900万新元）的C轮 融资 ，估值达40亿美元，较2026年较早前的B轮融资时的四倍。公司计划扩大亚太团队，并将新资金用于拓展企业云端及终端设备安全业务。
 
@@ -1074,7 +1102,7 @@ Aikido提供网络安全平台，公司称可利用 人工智能 （AI）自动�
 
 新加坡与中国金融监管机构巩固长期合作关系
 
-![金管局副局长（金融监管）何恒心与中国国家金融监督管理总局副局长肖远企星期一（12月7日），率领双方官员，于新加坡共同主持了圆桌会谈，延续了长期以来密切对话的传统。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e828118619b9389990e05b4b8c7e79d783bdcecca196e13d55749223e791243%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![金管局副局长（金融监管）何恒心与中国国家金融监督管理总局副局长肖远企星期一（12月7日），率领双方官员，于新加坡共同主持了圆桌会谈，延续了长期以来密切对话的传统。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e828118619b9389990e05b4b8c7e79d783bdcecca196e13d55749223e791243%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 金管局副局长（金融监管）何恒心与中国国家金融监督管理总局副局长肖远企星期一（12月7日），率领双方官员，于新加坡共同主持了圆桌会谈，延续了长期以来密切对话的传统。 （档案照片）
 
@@ -1104,7 +1132,7 @@ Aikido提供网络安全平台，公司称可利用 人工智能 （AI）自动�
 
 *2026-12-07*
 
-![100家新加坡上市公司中，只有30家明确将ESG相关违规行为纳入举报范围。 （何家俊摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F54091de69237d8fcfcccdccf8b5830e37892343be0e310fc7df27cd6b7002299%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![100家新加坡上市公司中，只有30家明确将ESG相关违规行为纳入举报范围。 （何家俊摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F54091de69237d8fcfcccdccf8b5830e37892343be0e310fc7df27cd6b7002299%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 跨境 烟霾 事件引发对 上市公司 环境责任的关注，但最新研究发现，新加坡市值最大的100家上市公司中，只有11家明确将环境违规行为纳入吹哨政策。
 
@@ -1168,7 +1196,7 @@ Aikido提供网络安全平台，公司称可利用 人工智能 （AI）自动�
 
 *2026-12-07*
 
-![上星期四（3日），在美国政府当局和科技公司发出“加密技术急需升级”的警告后，加密货币市场开始暴跌。自那以来，比特币已累计下跌20%，2026年全年累计跌幅更达到46%。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1dfb3e412f81df58ce983708f7adf0bff8a3c050971637ecd66c9ce789a01d19%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![上星期四（3日），在美国政府当局和科技公司发出“加密技术急需升级”的警告后，加密货币市场开始暴跌。自那以来，比特币已累计下跌20%，2026年全年累计跌幅更达到46%。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1dfb3e412f81df58ce983708f7adf0bff8a3c050971637ecd66c9ce789a01d19%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 因市场担心 人工智能 （AI）的进步可能有助于破解现有的加密系统， 加密货币 整体价格陷入剧烈震荡，比特币自上周加密安全警告发布以来下跌超过20%，处于近三年来的最低水平附近。
 
@@ -1204,7 +1232,7 @@ Aikido提供网络安全平台，公司称可利用 人工智能 （AI）自动�
 
 *2026-12-07*
 
-![目前，新加坡银行在全球拥有超过500名客户关系经理。 （新加坡银行提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1794ca15970868a4882ef1cc58c07dae6bbf45604f6672f78858ef3c1d214f9%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![目前，新加坡银行在全球拥有超过500名客户关系经理。 （新加坡银行提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1794ca15970868a4882ef1cc58c07dae6bbf45604f6672f78858ef3c1d214f9%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 新加坡银行 （Bank of Singapore）瞄准台湾 人工智能 （AI）热潮带来的财富增长机遇，计划在明年继续扩充大中华区及北亚业务团队，积极争取当地富裕客户。
 
@@ -1244,81 +1272,11 @@ Aikido提供网络安全平台，公司称可利用 人工智能 （AI）自动�
 
 
 ---
-## 新加坡零售业持续扩张 10月零售销售额同比增长1.5%
-
-*2026-12-07*
-
-新加坡零售业连续第九个月扩张，10月份的零售销售额同比增长1.5%，增幅与9月份相同。
-
-新加坡零售业持续扩张 10月零售销售额同比增长1.5%
-
-![若不包括汽车、零件及配件，10月零售销售额同比增长2.1%，与9月份的2.2%增幅相近。 （邬福梁摄影）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c256dac37251276aac33a872d5e78b34b30316c7e1705f5ce2b4a435233913a%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=70)
-
-若不包括汽车、零件及配件，10月零售销售额同比增长2.1%，与9月份的2.2%增幅相近。 （邬福梁摄影）
-
-新加坡连续第九个月扩张，10月份的零售销售额同比增长1.5%，增幅与9月份相同。
-
-星期一（12月7日）公布的最新数据显示，若不包括汽车、零件及配件，10月零售销售额同比增长2.1%，与9月份的2.2%增幅相近。
-
-经季节性调整，10月份零售销售额环比增长1.6%。若不包括汽车、零件及配件，同样环比增长1.6%。
-
-零售销售额预计达45亿元，其中网络零售销售占16.5%，略低于9月份的17.5%。
-
-若不包括汽车、零件及配件，总零售销售额为39亿元，其中19.1%来自网络零售销售。
-
-传统百货公司不再是商场主力租户 商场靠什么留住消费者？
-
-![传统百货公司不再是商场主力租户 商场靠什么留住消费者？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82e76fa5078b88831ddc7148e9eab04e3929c7ce7d5f4f07ad34b4935f19239e&q=75)
-
-首三季零售房地产交易同比增至74亿元 世邦魏理仕：新加坡成“避风港”
-
-![首三季零售房地产交易同比增至74亿元 世邦魏理仕：新加坡成“避风港”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d6ab9319fb38c10e32754c7495b68bcc0f5c803480bacaaa942d390318b76ca&q=75)
-
-在各个零售领域中，加油站的销售额同比增长20.8%，这主要归因于汽油价格上涨。与此同时，家具及家庭设备、电脑及电信设备，以及化妆品、洗漱用品和医疗用品的销售额分别增长了8.9%、7.5%和6.0%。
-
-渣打银行网上服务中断近两天后全面恢复 分析：持续时间规模极不寻常
-
-新加坡银行瞄准台湾财富增长机遇 增聘客户关系经理
-
-> 原文出處：[新加坡零售业持续扩张 10月零售销售额同比增长1.5%](https://www.zaobao.com.sg/finance/singapore/story20261207-10116246)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
-## 交易员评估美联储加息意愿 金价星期一下跌0.49%
-
-*2026-12-07*
-
-![金价继上星期累计上涨近4%之后，星期一（12月7日）一度攀升0.7%，逼近每安士3820美元，但之后略有下跌。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a208292a46aa9af4cac0d38e9c119543b4adf45acdc532bd0e44fa53553b03a%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
-
-在美国联邦储备局今年最后一次议息会议召开前夕，投资者正密切关注该央行的加息意愿，黄金价格窄幅波动。
-
-金价继上星期累计上涨近4%之后，星期一（12月7日）一度攀升0.7%，逼近每安士3820美元，但之后略有下跌。
-
-截至星期一中午12时，现货黄金下跌0.49%，报每安士3771.29美元。
-
-上星期五（4日）公布的数据显示美国职位空缺意外减少，随后美国国债价格反弹。劳动力市场的持续走弱可能会降低未来几个月进一步加息的可能性。收紧货币政策通常对黄金不利，因为这会削弱黄金相对于生息资产的吸引力。
-
-掉期交易员目前仍预计美联储本周将加息25个基点（0.25个百分点），并在明年继续加息。但与此同时，美国总统 特朗普 加大对央行的施压力度，要求其降低借贷成本，并在周末的一篇社交媒体帖子中说，需要进行一次“大幅度的”降息。
-
-![美股反弹提振效应减退 金价连续第二天下跌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff56e545c26c4b052d8045a1c6e71c6998fb115cde492ea4379936603443a3267&q=75)
-
-![金价从15个月低点反弹 全周上涨近3%](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28d9b7a5ea71600e32e2c12519b16b5c35bed57800de6e05eeb045cd40048fb8&q=75)
-
-尽管受中东战争引发的高能源价格影响，通胀居高不下，使得黄金仍可能写下自2013年以来的最差年度表现，但贵金属在过去两周已收复部分失地。
-
-Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国政府发出数码安全警告后， 比特币上周暴跌至两年多来的最低水平 ，“这可能也将一部分避险和抗货币贬值的资金吸引力重新导向黄金，从而帮助贵金属站稳脚跟。”
-
-投资者目前正密切关注星期三（9日）的美联储利率决议，以及星期四（10日）公布的最新美国消费者价格指数报告，以寻找有关央行利率路径的线索。这也将决定黄金的复苏是具有持续性，还是仅仅是又一次短暂的反弹。
-
-> 原文出處：[交易员评估美联储加息意愿 金价星期一下跌0.49%](https://www.zaobao.com.sg/finance/world/story20261207-10116124)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
 ## 厄尔尼诺恐致菲明年水力发电锐减六成
 
 *2026-12-07*
 
-![菲律宾几乎所有石油都依赖进口，美伊战争爆发以来就面对全球燃料价格高企的冲击。如今强厄尔尼诺现象可能导致水电产能大减，可能进一步加剧菲律宾能源危机。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F004105340684679718476adcc4d7eeb62bfc21d7cfaada5970990f3235ef2952%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![菲律宾几乎所有石油都依赖进口，美伊战争爆发以来就面对全球燃料价格高企的冲击。如今强厄尔尼诺现象可能导致水电产能大减，可能进一步加剧菲律宾能源危机。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F004105340684679718476adcc4d7eeb62bfc21d7cfaada5970990f3235ef2952%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 受酷热干旱的厄尔尼诺现象影响，菲律宾明年3月至6月的水力发电量可能锐减多达60%。菲律宾政府投资一系列可再生能源与电池储能项目，力求填补供电缺口，防止全国陷入电力危机。
 
@@ -1352,7 +1310,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-07*
 
-![泰国明年将调高进口电动车的国产税，刺激消费者赶在年底抢购电动车，曼谷国际车展的电动车展厅挤满人。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03d46d6cabd655127860e78120106a4880ce378c2ef667ff539ddd539d39cf3d%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![泰国明年将调高进口电动车的国产税，刺激消费者赶在年底抢购电动车，曼谷国际车展的电动车展厅挤满人。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F03d46d6cabd655127860e78120106a4880ce378c2ef667ff539ddd539d39cf3d%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 泰国将从明年1月1日起大幅调高整装进口电动车的国产税至35%，刺激大批消费者赶在涨价前置换燃油车，推动泰国年底的电动车销量显著攀升，上周开幕的2026年曼谷国际车展更涌现抢购潮。
 
@@ -1392,7 +1350,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-07*
 
-![图为美国总统特朗普次子、特朗普集团执行副总裁埃里克9月15日通过视频连线，在格鲁吉亚第比利斯举行的“第比利斯特朗普大厦”（Trump Tower Tbilisi）正式发布会上发表讲话。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3a5420d103701fea3ee6bc6b1d9285b34c3e859593acf72043c3baebc5ace24%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![图为美国总统特朗普次子、特朗普集团执行副总裁埃里克9月15日通过视频连线，在格鲁吉亚第比利斯举行的“第比利斯特朗普大厦”（Trump Tower Tbilisi）正式发布会上发表讲话。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3a5420d103701fea3ee6bc6b1d9285b34c3e859593acf72043c3baebc5ace24%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 在河内寻求与华盛顿敲定贸易协议之际，越南领导人苏林预计将在赴美出席二十国集团（G20）峰会期间，在佛罗里达州特朗普家族的一家高尔夫球俱乐部，与美国总统特朗普的次子埃里克（Eric Trump）会面。
 
@@ -1418,7 +1376,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-06*
 
-![柔佛—新加坡经济特区是新马两国携手推动的重要发展项目。从去年1月至今年6月，特区的获批投资总额达888亿3000万令吉（约273亿新元），其中约45％已落实。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28dd3d555ffae79b3c5275e25891b006181790351099f3ec9bc7f36ab73ac693%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![柔佛—新加坡经济特区是新马两国携手推动的重要发展项目。从去年1月至今年6月，特区的获批投资总额达888亿3000万令吉（约273亿新元），其中约45％已落实。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28dd3d555ffae79b3c5275e25891b006181790351099f3ec9bc7f36ab73ac693%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 新加坡和马来西亚已就柔佛—新加坡经济特区总体规划及投资蓝图的最终版本达成共识，两国领导人预计明年初在柔佛共同主持推介仪式。两国也将于明年联合举办投资论坛，进一步吸引投资者进驻经济特区。
 
@@ -1456,7 +1414,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-06*
 
-![第43届泰国国际汽车博览会目前在曼谷举行，吸引许多潜在买家到访。泰国首相阿努廷12月4日出席博览会的开幕式，并宣布政府即将推出的汽车能源转型计划。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8ea3dc60c6d333b6bdb521ef5034e957660d0ecf67b547c82a15fffee6d4e66%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![第43届泰国国际汽车博览会目前在曼谷举行，吸引许多潜在买家到访。泰国首相阿努廷12月4日出席博览会的开幕式，并宣布政府即将推出的汽车能源转型计划。 （彭博社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8ea3dc60c6d333b6bdb521ef5034e957660d0ecf67b547c82a15fffee6d4e66%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （曼谷彭博电）泰国政府加大力度推广使用以本土农作物为原料生产的生物燃料，推出车辆以旧换新、下调生物燃料消费税等措施，旨在刺激消费、提高农民收入并减少对进口石油的依赖。
 
@@ -1484,7 +1442,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-06*
 
-![印尼前总统佐科星期五（12月4日）在个人社交媒体账号发布视频，坚决否认曾下令或指示任何人窃听、叛国或暗杀总统普拉博沃。 （佐科脸书视频截图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19cde8b8fd884ac62829f68c5e1cb7bebaf452a69a8b311b5f3ec497dd428378%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![印尼前总统佐科星期五（12月4日）在个人社交媒体账号发布视频，坚决否认曾下令或指示任何人窃听、叛国或暗杀总统普拉博沃。 （佐科脸书视频截图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19cde8b8fd884ac62829f68c5e1cb7bebaf452a69a8b311b5f3ec497dd428378%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （雅加达综合讯）印度尼西亚前总统佐科首次就牵涉总统普拉博沃的非法窃听、叛国及涉嫌暗杀阴谋公开回应，明确否认曾参与或下令进行有关活动，并促请公众在司法程序查明事实前不要妄下定论。
 
@@ -1524,7 +1482,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-06*
 
-![新山中环综合车站的私召车接送地点从12月1日起迁至敦阿都拉萨路。私召车在路旁等候乘客，加上私家车违规停靠，导致这条通往车站的主要道路严重拥堵。 （马新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f24116e14c1e8440ca6eaca4e12b0429e015cfaba2f61754fce29ca57f28b21%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![新山中环综合车站的私召车接送地点从12月1日起迁至敦阿都拉萨路。私召车在路旁等候乘客，加上私家车违规停靠，导致这条通往车站的主要道路严重拥堵。 （马新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f24116e14c1e8440ca6eaca4e12b0429e015cfaba2f61754fce29ca57f28b21%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （新山综合讯）为配合新柔地铁系统明年投入运作，马来西亚柔佛州新山中环综合车站的私召车接送地点迁至敦阿都拉萨路，却造成该路段严重拥堵；这项新措施也因规划不周而引发批评。
 
@@ -1552,7 +1510,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-06*
 
-![马来西亚沙巴的京那巴鲁山海拔4095米，是东南亚最高峰，多年来吸引各地登山客前来挑战攻顶。 （马新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c91dd5620f553eca2a49b638fe53e975b4820fa40aef1d1b7e83d245fa0d4d2%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![马来西亚沙巴的京那巴鲁山海拔4095米，是东南亚最高峰，多年来吸引各地登山客前来挑战攻顶。 （马新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c91dd5620f553eca2a49b638fe53e975b4820fa40aef1d1b7e83d245fa0d4d2%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （亚庇综合讯）马来西亚沙巴公园局推出新措施，从明年1月8日起，攀登京那巴鲁山的行程配套将从现有的至少两天一夜延长至三天两夜，让登山客有更充裕的休息时间，从而降低下山时发生意外的风险。
 
@@ -1586,7 +1544,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-06*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef6c0c2729e98b03314a7cf4555ebc5a7b7f2d485b9b1e8e36e441b708dfd8ba%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef6c0c2729e98b03314a7cf4555ebc5a7b7f2d485b9b1e8e36e441b708dfd8ba%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 为庆贺高棉传统婚礼申遗成功，柬埔寨政府在全国多地举行盛大庆祝活动，上万人组成的游行队伍星期六（12月5日）身穿传统高棉婚礼服饰在首都金边巡游，首相洪马内也携夫人到场与民同庆。
 
@@ -1610,7 +1568,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-06*
 
-![今年的马来西亚教育文凭考试六个科目八份试卷外泄，导致逾42万名考生须在明年1月中重考，也可能影响明年新学年中学一年级新生的入学日期。 （马新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14e7dee14239ff95967d79d8b5f02c524bfe359f03be3e8dba7ffdc5c7028e5e%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![今年的马来西亚教育文凭考试六个科目八份试卷外泄，导致逾42万名考生须在明年1月中重考，也可能影响明年新学年中学一年级新生的入学日期。 （马新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14e7dee14239ff95967d79d8b5f02c524bfe359f03be3e8dba7ffdc5c7028e5e%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （吉隆坡讯）马来西亚教育文凭考试泄题事件的三名涉案教师，星期一（12月7日）将在霹雳州怡保推事庭面控，罪成最高可判处七年监禁。
 
@@ -1638,7 +1596,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-07*
 
-![湖人在末节发力顶住雷霆的反扑，成功取得二连胜后排名西部第三。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16daf95e81fab380fcfd378883ba905c3527633479d2cfec1e7f999c36301057%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![湖人在末节发力顶住雷霆的反扑，成功取得二连胜后排名西部第三。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16daf95e81fab380fcfd378883ba905c3527633479d2cfec1e7f999c36301057%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （洛杉矶综合电）在新加坡时间星期一（12月7日）进行的美国职业篮球联赛（NBA）中，斯洛文尼亚球星东契奇（Doncic）砍下“两双”数据，帮助洛杉矶湖人（LA Lakers）在主场以117比113险胜俄克拉荷马城雷霆（Oklahoma City Thunder）。
 
@@ -1678,7 +1636,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-07*
 
-![吴宜泽（左）在决赛中不敌特鲁姆普，后者称赞他未来10年至20年将统治斯诺克。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe341cc606fada63570c1a40a906812ce7ce86b07e3d825208c0c0d3f05e04c0%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![吴宜泽（左）在决赛中不敌特鲁姆普，后者称赞他未来10年至20年将统治斯诺克。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe341cc606fada63570c1a40a906812ce7ce86b07e3d825208c0c0d3f05e04c0%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （约克综合电）2026年斯诺克英锦赛星期天（12月6日）在约克结束较量，23岁的中国新星吴宜泽以6比10不敌英格兰名将特鲁姆普（Trump），获得亚军。
 
@@ -1712,7 +1670,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-07*
 
-![法国足总会长迪亚洛（图）不点名批评国际足联的治理方针，并承诺将重建信任和透明度。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71d454bd43dea03d311ac5b6e2157edfafaefac0d073e55b7aa7374f1ec8724b%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![法国足总会长迪亚洛（图）不点名批评国际足联的治理方针，并承诺将重建信任和透明度。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71d454bd43dea03d311ac5b6e2157edfafaefac0d073e55b7aa7374f1ec8724b%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （贝尔法斯特综合电）法国足球总会会长迪亚洛（Diallo）承诺，若当选 国际足球联合会 （FIFA）主席，将推动组织改革、提高透明度及加强协作，并重建国际足联的公信力。他也批评现有领导体制过于强调个人决策，认为国际足联正面临信任危机。
 
@@ -1752,7 +1710,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-07*
 
-![尽管排名不尽人意，但美国高球名将伍兹认为这依旧是一次很好的经历。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F638071f9fb81210d8d8034be337c7246f7864a9c52d43bf2983f474c4248ea06%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![尽管排名不尽人意，但美国高球名将伍兹认为这依旧是一次很好的经历。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F638071f9fb81210d8d8034be337c7246f7864a9c52d43bf2983f474c4248ea06%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （迈阿密综合电）美国高尔夫传奇“老虎” 伍兹 （Tiger Woods）阔别赛场两年多，终于重返竞技舞台，但他于新加坡时间星期一（12月7日）在英雄世界挑战赛的最后一轮陷入苦战，总排名垫底。他赛后说，复出后还需要时间。
 
@@ -1788,7 +1746,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-07*
 
-![在得知裁决结果后，曼市依然大手笔引援，包括从切尔西引进恩佐·费尔南德斯（图）。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4be4ed1c89d406fcf61f6ab1fd9f7b67e212d8230b0c90d82250083ec095f136%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![在得知裁决结果后，曼市依然大手笔引援，包括从切尔西引进恩佐·费尔南德斯（图）。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4be4ed1c89d406fcf61f6ab1fd9f7b67e212d8230b0c90d82250083ec095f136%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （伦敦综合电） 英超 联赛星期天（12月6日）公开的958页完整裁决书揭露， 曼市 （Manchester City）早在今年7月就已得知球会在英超财务违规案中几乎所有罪名成立，却赶在裁决于9月公诸于世之前，仍在夏季转会窗豪掷4亿2080万英镑（约7亿800万新元）签下五名球员。
 
@@ -1826,7 +1784,7 @@ Vantage Global Prime高级市场分析师陈赫贝（Hebe Chen）说，在美国
 
 *2026-12-07*
 
-![由哈兰德（图）领衔的曼市状态自判决9月公开后开始下滑，过去七场联赛仅取得一场胜利。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b30904b440d1ea8782a7c60cb593cb535eaa3f7accfba197e60b47563295152%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![由哈兰德（图）领衔的曼市状态自判决9月公开后开始下滑，过去七场联赛仅取得一场胜利。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b30904b440d1ea8782a7c60cb593cb535eaa3f7accfba197e60b47563295152%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （曼彻斯特综合电）英超联赛星期天（12月6日）公开独立委员会针对 曼市 （Manchester City）财务违规案多达958页的完整裁决书及37份附录。曼市同日发声明称，完整裁决书的发布反而为球会的上诉提供了有力支持。英超则透露，曼市的上诉预计2027年初得出结果。
 
@@ -1868,7 +1826,7 @@ Club statement. 🔗 https://t.co/Bo5Z1QLjwf pic.twitter.com/jvFcPG79lC
 
 *2026-12-07*
 
-![埃扎尔祖利（左）在为贝迪斯攻入第六个进球，绝杀体马后，激动地冲向队友庆祝。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdf905c14e78578b0d4e8c199ee90e04402377efa37e1f37807760d7372fa41ad%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![埃扎尔祖利（左）在为贝迪斯攻入第六个进球，绝杀体马后，激动地冲向队友庆祝。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdf905c14e78578b0d4e8c199ee90e04402377efa37e1f37807760d7372fa41ad%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （马德里综合电）目前西甲第三的体育马德里（Atletico Madrid）与第四的贝迪斯（Betis）在新加坡时间星期一（12月7日）凌晨上演了一场疯狂对决，主场作战的体马轰入五个进球，仍遭贝迪斯以6比5绝杀。
 
@@ -1912,7 +1870,7 @@ Club statement. 🔗 https://t.co/Bo5Z1QLjwf pic.twitter.com/jvFcPG79lC
 
 *2026-12-07*
 
-![维斯塔潘在取胜后一手指天，将胜利献给过世的叔叔。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e6cd0384528b390cfcbd0da3b7e5394b607f4956d922a9a40f70d40f880aa31%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![维斯塔潘在取胜后一手指天，将胜利献给过世的叔叔。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e6cd0384528b390cfcbd0da3b7e5394b607f4956d922a9a40f70d40f880aa31%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （阿布扎比综合电）维斯塔潘（Verstappen）星期天（12月6日）在世界一级方程式赛车（F1）阿布扎比大奖赛上演惊天逆转，在倒数第二圈强势超越迈凯伦车手皮亚斯特里（Piastri），夺下阿布扎比站第六冠后眼含热泪。
 
@@ -1958,7 +1916,7 @@ Celebrating our 2026 champion, Kimi Antonelli 🇮🇹 🎶 Nessun dorma 🎶 #F
 
 *2026-12-07*
 
-![中卫加布里埃尔（左一）以头球拯救阿申纳，为球队抢得一分后，激动庆祝。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff11648aebe31fbd63383d8c1116bbfe9fc3a1e31abb6ddcf34711a39f1808bd1%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![中卫加布里埃尔（左一）以头球拯救阿申纳，为球队抢得一分后，激动庆祝。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff11648aebe31fbd63383d8c1116bbfe9fc3a1e31abb6ddcf34711a39f1808bd1%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （伦敦综合电）“炮兵” 阿申纳 （Arsenal）在新加坡时间星期一（12月7日）凌晨结束的北伦敦德比中，客场与“热刺” 托特纳姆 （Tottenham）1比1言和，各项赛事已遭遇五连和，但仍在英超积分榜上以四分优势领跑。
 
@@ -2004,7 +1962,7 @@ Celebrating our 2026 champion, Kimi Antonelli 🇮🇹 🎶 Nessun dorma 🎶 #F
 
 *2026-12-06*
 
-![在曼联11月对阵阿斯顿维拉的比赛中，曼联球迷打出“格雷泽下台”的标语，公开向俱乐部所有者宣战。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14c09d78331d86da846a95dc40514021463a5276d8f1f3bcab144347a191512f%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![在曼联11月对阵阿斯顿维拉的比赛中，曼联球迷打出“格雷泽下台”的标语，公开向俱乐部所有者宣战。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14c09d78331d86da846a95dc40514021463a5276d8f1f3bcab144347a191512f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 （曼彻斯特综合电） 曼联 联合执行主席阿夫拉姆·格雷泽（Avram Glazer）说，他理解球迷的不满情绪。此前，球迷抗议活动导致曼联星期天（12月6日）对阵考文垂（Coventry）的 英超 比赛延迟开球，曼联最终以3比1取得久违胜利。
 
@@ -2032,11 +1990,49 @@ Celebrating our 2026 champion, Kimi Antonelli 🇮🇹 🎶 Nessun dorma 🎶 #F
 
 
 ---
+## 办喜事隔天失火 男受困窗边求救
+
+*2026-12-07*
+
+![屋主昨天才刚办完喜事，单位外张贴着不少喜庆装饰。 （纪允贤摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ff3228a3658fb9999538e6c1c117a452d481f028bde489ad35b26325ad04d2fce%3Fo%3Dzbimg%26oloc%3Dse&q=75)
+
+屋主刚办完喜事，岂料疑住家神台突然起火，有一人相信受困单位内，探头吸氧求助。
+
+这起 火患 发生在星期一（12月7日）凌晨2时许，地点是兀兰52通道第622座组屋的一个单位。
+
+《新明日报》记者星期一早上走访时，发现涉事单位大门张贴着囍字，以及其他华丽的喜庆装饰，屋外走廊的天花板则明显被熏黑。
+
+现场拍到的画面显示，一名男子拿着水管向二楼单位喷水，当时有一名受困在单位内的男子，打着赤膊，站在窗边“吸氧”，等待救援。
+
+附近居民黄女士（72岁）告诉记者，女儿当时听到声音，看见几个青年跑来跑去，没过多久便看到屋主开着一辆婚车赶回来。
+
+![冲凉遇火患 巴西立组屋男住户裹毛巾逃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F4f1f30e62d47c87b34c2f1a9f651380afdd48b458830afd8f4a3bdfe2799d98f&q=75)
+
+![淡滨尼组屋凌晨发生火患 五人送院约80人疏散](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f651d945e4dcdc17b40f6ee2a907a4d5fb06e6766f1c34d40a6526c973ed36c&q=75)
+
+“他们好像昨天才刚娶媳妇，有看到接亲。不过，事发当天晚上，屋主是不在家的。”
+
+黄女士说，失火的是一个五房式单位，现场来了两辆救护车、两辆消防车和多辆警车，还有警员帮忙将单位内饲养的鹦鹉移到安全的地点。
+
+庆幸的是，楼下有几名青年及时发现火光，迅速采取行动，避免火势蔓延，影响其他住户。
+
+黄女士说，她被疏散到楼下大概30分钟，约凌晨4时许回到住所。
+
+另一名邻居林太太（69岁）则说，遭殃的屋主星期天（6日）才娶媳妇。“平常的时候，单位只有两公婆居住。”
+
+新加坡民防部队 受询时证实，当局于凌晨2时35分接获通知，火患涉及二楼单位客厅的一个架子。民防人员使用一支水枪灭火，约60名居民在民防人员抵达前已经疏散。民防部队救出一人。两人因吸入浓烟被送往新加坡中央医院。
+
+完整报道，请翻阅2026年12月7日的《新明日报》。
+
+> 原文出處：[办喜事隔天失火 男受困窗边求救](https://www.zaobao.com.sg/news/singapore/story20261207-10116789)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+
+
+---
 ## 标榜环保未必真环保 近八成受调查“绿色”日用品或误导消费者
 
 *2026-12-07*
 
-![本地一项研究发现，600多款标榜环保的受调查日用品中，近八成至少有一项环保宣传可能误导消费者。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd06ce2795c96a01459bab7f12ddd73011dddefb0d06ddbf4b0224bdc9a02a8f2%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![本地一项研究发现，600多款标榜环保的受调查日用品中，近八成至少有一项环保宣传可能误导消费者。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd06ce2795c96a01459bab7f12ddd73011dddefb0d06ddbf4b0224bdc9a02a8f2%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 超市货架上，不少清洁剂、纸巾和洗衣用品都标榜“环保”“可持续”或“可生物降解”，但这些说法未必可靠。本地一项研究发现，600多款标榜环保的受调查日用品中，近八成至少有一项环保宣传可能误导消费者。
 
@@ -2086,7 +2082,7 @@ Celebrating our 2026 champion, Kimi Antonelli 🇮🇹 🎶 Nessun dorma 🎶 #F
 
 *2026-12-07*
 
-![盛港部分组屋的接送地点设在地下停车场。 （曾美玲摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F1a53413f8f362883aaf48745c01c3a324d049d3d23e51b211f66c4d6f3119e68%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![盛港部分组屋的接送地点设在地下停车场。 （曾美玲摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F1a53413f8f362883aaf48745c01c3a324d049d3d23e51b211f66c4d6f3119e68%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 继比达达利和乌美新组屋底层被指设计复杂后，又有居民指盛港新组屋停车场宛如迷宫，不少私召车司机也大吐苦水。
 
@@ -2124,7 +2120,7 @@ Celebrating our 2026 champion, Kimi Antonelli 🇮🇹 🎶 Nessun dorma 🎶 #F
 
 *2026-12-07*
 
-![新加坡国际马拉松比赛日前上演动人一幕，参赛者威拉带着脑瘫女儿蒂涵一起完成半马比赛，冲向终点。 （受访者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff5b51db0c0ac1accb1e878836ed404ed9830abe5a99a883bd4b1479142ae4f47%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![新加坡国际马拉松比赛日前上演动人一幕，参赛者威拉带着脑瘫女儿蒂涵一起完成半马比赛，冲向终点。 （受访者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff5b51db0c0ac1accb1e878836ed404ed9830abe5a99a883bd4b1479142ae4f47%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 星期六（12月5日），比亚迪新加坡国际马拉松（BYD Singapore International Marathon）半程赛道上出现动人一幕：一名父亲推着轮椅奔跑，轮椅里躺着的是他18岁、罹患脑性麻痹的女儿。临近终点，他一把抱起女儿，父女一起冲线，现场响起欢呼与掌声。
 
@@ -2178,7 +2174,7 @@ Celebrating our 2026 champion, Kimi Antonelli 🇮🇹 🎶 Nessun dorma 🎶 #F
 
 *2026-12-07*
 
-![外交部星期一（12月7日）发文告说，维文于星期天至星期一（12月6日至7日）访问卡塔尔，出席多哈论坛，接着于星期二至星期六（12日）访问芬兰和挪威。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f26528fa7c27cfca756271f9a1723a7c020a3d72c3362540c6ca50408480c6c%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![外交部星期一（12月7日）发文告说，维文于星期天至星期一（12月6日至7日）访问卡塔尔，出席多哈论坛，接着于星期二至星期六（12日）访问芬兰和挪威。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f26528fa7c27cfca756271f9a1723a7c020a3d72c3362540c6ca50408480c6c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 外交部长 维文 医生从12月6日至12日，先后对卡塔尔、芬兰和挪威进行工作访问，并与当地政商领袖会晤。
 
@@ -2204,7 +2200,7 @@ Celebrating our 2026 champion, Kimi Antonelli 🇮🇹 🎶 Nessun dorma 🎶 #F
 
 *2026-12-07*
 
-![10个候选汉字，哪个最能代表你的2026年？“字述一年”网络投选将于星期四晚截止，海内外读者不妨抓紧时间，投出心中的年度汉字，让我们一起为2026年作总结。 （早报制图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa937744a0d7d990b227ec12d88fd521ed72166cbd94797636d89b1a343f4a5a8%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![10个候选汉字，哪个最能代表你的2026年？“字述一年”网络投选将于星期四晚截止，海内外读者不妨抓紧时间，投出心中的年度汉字，让我们一起为2026年作总结。 （早报制图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa937744a0d7d990b227ec12d88fd521ed72166cbd94797636d89b1a343f4a5a8%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 《联合早报》年度企划“ 字述一年 ”获得海内外读者踊跃参与。截至星期一（12月7日）早上10时，投选活动已吸引全球119个国家和地区的近20万名读者参与，累计投票超过43万次。
 
@@ -2238,7 +2234,7 @@ Celebrating our 2026 champion, Kimi Antonelli 🇮🇹 🎶 Nessun dorma 🎶 #F
 
 *2026-12-07*
 
-![今年首10个月，关税局发现大量未如实申报须缴税物品，如集换式卡牌、珠宝首饰、名表和漏税烟酒等。 （新加坡关税局提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dc887d60f96cd969978e3875cf0f0cb49509642723339e9efdf30af5d4a9195%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![今年首10个月，关税局发现大量未如实申报须缴税物品，如集换式卡牌、珠宝首饰、名表和漏税烟酒等。 （新加坡关税局提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dc887d60f96cd969978e3875cf0f0cb49509642723339e9efdf30af5d4a9195%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 以为“朋友送的”就无需申报？绿色通道不是“免申报通道”。从奢侈品如围巾、饰品，到商业用途集换式卡牌、多台自用吊扇，甚至漏税香烟，都有人试图在关卡蒙混过关。
 
@@ -2278,7 +2274,7 @@ Celebrating our 2026 champion, Kimi Antonelli 🇮🇹 🎶 Nessun dorma 🎶 #F
 
 *2026-12-07*
 
-![永续部星期一（12月7日）发文告说，普杰立将率领代表团到阿拉伯联合酋长国首都阿布扎比，出席联合国水事会议。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F542f035abfe54df38751992e542a9a666fb350c17f434345e2bbef2ba70eb7f1%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![永续部星期一（12月7日）发文告说，普杰立将率领代表团到阿拉伯联合酋长国首都阿布扎比，出席联合国水事会议。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F542f035abfe54df38751992e542a9a666fb350c17f434345e2bbef2ba70eb7f1%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 永续发展与环境部兼教育部高级政务部长 普杰立医生 ，将率领代表团到阿拉伯联合酋长国首都阿布扎比，出席联合国水事会议，分享我国在可持续水资源管理方面取得的进展，以及加强水供韧性的经验。
 
@@ -2300,7 +2296,7 @@ Celebrating our 2026 champion, Kimi Antonelli 🇮🇹 🎶 Nessun dorma 🎶 #F
 
 *2026-12-07*
 
-![陆路交通管理局星期一（12月7日）发文告说，截至12月1日，99%符合条件的本地注册车辆已安装智能行车器（On-Board Unit，简称OBU）。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49557f29da12edf11f13b700874cafd8c67eb85fef14b72bd4de84ec33c84f7b%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![陆路交通管理局星期一（12月7日）发文告说，截至12月1日，99%符合条件的本地注册车辆已安装智能行车器（On-Board Unit，简称OBU）。 （档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49557f29da12edf11f13b700874cafd8c67eb85fef14b72bd4de84ec33c84f7b%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 我国明年1月1日全面启用新一代公路电子收费系统（ERP 2），目前仍有8000辆本地注册的车子尚未安装 智能行车器 。当局提醒，未在期限内完成安装的车主，最高可被罚款2万元、监禁12个月，或两者兼施。
 
@@ -2336,7 +2332,7 @@ ERP 2全面启用的同一天，陆交局也将简化电子通行证（e-Day Lic
 
 *2026-12-07*
 
-![因为年少时曾经历亲友自残，激发罗韫颖决定此后多关心身边的人，避免他人独自承受心理负担。她后来毅然加入社区的“正能量披萨”计划当义工，为青年心理健康提供支持。这项计划未来两年将为150名年满17岁青年提供培训，教他们如何聆听、识别抑郁迹象，加强同龄联系。 （郑一鸣摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5db3837b77b4fc9fd813c6ab5225f14fd75d7451b25f8f831a8d624a4f53a72b%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![因为年少时曾经历亲友自残，激发罗韫颖决定此后多关心身边的人，避免他人独自承受心理负担。她后来毅然加入社区的“正能量披萨”计划当义工，为青年心理健康提供支持。这项计划未来两年将为150名年满17岁青年提供培训，教他们如何聆听、识别抑郁迹象，加强同龄联系。 （郑一鸣摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5db3837b77b4fc9fd813c6ab5225f14fd75d7451b25f8f831a8d624a4f53a72b%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 上中学时，罗韫颖身边一个亲近的人因无法承受学业与课外活动压力而自残，所幸被及时发现，避免了悲剧发生。那次经历让罗韫颖从此对身边的每一个人多付出一份用心，不希望再有朋友独自承受沉重的心理负担。
 
@@ -2366,7 +2362,7 @@ ERP 2全面启用的同一天，陆交局也将简化电子通行证（e-Day Lic
 
 *2026-12-07*
 
-![作为“有意义的美丽”（Beauty With A Purpose）公益使命的一部分，2026年多米尼加共和国世界小姐约海里·莫拉（Joheirry Mola，左二）特地飞来新加坡出席活动。她与2026年新加坡世界小姐艾丝瓦娅（Aishwarya Nicole Tan，左三）及出席者一起拍照留念。 （海峡时报）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7ed0517bdd50a5c5279fb7d60527cf04044f73a18c2d84849a202ecbd1aaec6%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![作为“有意义的美丽”（Beauty With A Purpose）公益使命的一部分，2026年多米尼加共和国世界小姐约海里·莫拉（Joheirry Mola，左二）特地飞来新加坡出席活动。她与2026年新加坡世界小姐艾丝瓦娅（Aishwarya Nicole Tan，左三）及出席者一起拍照留念。 （海峡时报）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7ed0517bdd50a5c5279fb7d60527cf04044f73a18c2d84849a202ecbd1aaec6%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 本地两家慈善机构借慈善午宴探讨 心理健康 课题，通过音乐与戏剧助青年勇敢倾诉心理困扰，消除社会对心理疾病求助的污名。
 
@@ -2392,7 +2388,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-06*
 
-![联创扶轮社（Rotary Club of Nexus Singapore）星期天（12月6日）在樟宜机场皇冠假日酒店举行成立典礼。 联创扶轮社首任社长雅各布（中）、社员发展主委刘淑芬（左）和基金会主委兼服务计划共同主委萧佩珊是联创扶轮社的三位联合创办人。 （林明顺摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe41961bb4acbb02ae5855c87b95713d47c0c8390613b55f08d29c49ed4b2959d%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![联创扶轮社（Rotary Club of Nexus Singapore）星期天（12月6日）在樟宜机场皇冠假日酒店举行成立典礼。 联创扶轮社首任社长雅各布（中）、社员发展主委刘淑芬（左）和基金会主委兼服务计划共同主委萧佩珊是联创扶轮社的三位联合创办人。 （林明顺摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe41961bb4acbb02ae5855c87b95713d47c0c8390613b55f08d29c49ed4b2959d%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 我国第26个扶轮社——联创扶轮社正式成立，汇聚来自不同行业的25名成员，希望通过跨领域合作，帮助 弱势群体 ，并培养新一代社区领袖。
 
@@ -2428,7 +2424,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-06*
 
-![尚达曼总统（左二）星期天上午在阿曼首都马斯喀特的阿拉姆宫，与阿曼苏丹海赛姆（右二）共同见证外交部兼内政部第二部长沈颖（左一）和阿曼交通、通信与信息技术部长赛义德（右一）交换《阿曼—新加坡数码经济合作路线图》文件。 （关俊威摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ac552609b220b48570756022c95c03878561632fe945a483ceca0d9694482b3%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![尚达曼总统（左二）星期天上午在阿曼首都马斯喀特的阿拉姆宫，与阿曼苏丹海赛姆（右二）共同见证外交部兼内政部第二部长沈颖（左一）和阿曼交通、通信与信息技术部长赛义德（右一）交换《阿曼—新加坡数码经济合作路线图》文件。 （关俊威摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ac552609b220b48570756022c95c03878561632fe945a483ceca0d9694482b3%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 我国与阿曼将携手发掘进出口商机，通过商业推广活动和企业对接拓展双边贸易，并探讨在经济特区和自由区的规划、基础设施建设、投资推广及数码转型等领域展开合作，以进一步深化两国的经济联系。
 
@@ -2478,7 +2474,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-06*
 
-![新加坡国立大学设计与工程学院土木与环境工程系助理教授何小刚，是首名全球气候研究奖得主。这奖项有“气候诺贝尔”的美誉。 （陈斌勤摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc742e7665ca8bebde8ff9d97081530eea776142b6eaf113d45319f1578b3b0c2%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![新加坡国立大学设计与工程学院土木与环境工程系助理教授何小刚，是首名全球气候研究奖得主。这奖项有“气候诺贝尔”的美誉。 （陈斌勤摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc742e7665ca8bebde8ff9d97081530eea776142b6eaf113d45319f1578b3b0c2%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 今年6月，英国剑桥传来消息。刚从熟睡中醒来的 新加坡国立大学 年轻学者查阅手机，得知自己从包括诺贝尔化学奖得主在内的四名入围者中脱颖而出，获颁堪称“气候诺贝尔”的全球气候研究奖。
 
@@ -2546,43 +2542,39 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 
 ---
-## 五社区逾七成年长者有衰弱风险 新保集团推试点计划改善体能
+## 质疑院士颜宁论文后 饶毅微信公号因“违规”被禁搜禁关注
 
-*2026-12-06*
+*2026-12-07*
 
-![游戏化舞蹈SinDance让乐龄人士跟着视频画面跳舞，摄像头会实时捕捉他们的肢体动作并根据精准度评分。这套舞蹈系统按难度分成简易、中等和较难版本，伴舞音乐除了英文歌曲，还有广东歌曲。 （何炳耀摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5fe9528de85fd44dfec026eaa74cdbad6b72dd648e958c22aab9a30b0341ef4%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![中国科学院院士、深圳医学科学院创始院长颜宁的论文被指篡改数据，在中国科学界以敢言著称的北京大学终身讲席教授饶毅多次发文质疑后，“饶议科学”突然被微信平台标注为“违规”状态，账号直接进入禁止关注模式。 （互联网）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e99fa5362a2543f7885a49f089e7cd0bd65fc4be393db77b179e2764cbbcc1f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
-本地五个社区超过75%的年长者处于衰弱前期或衰弱状态，为延缓他们的机能退化并提升社区活跃度，新保集团推出社区试点计划，通过游戏化运动、专属步道等措施，实质帮助年长者锻炼身体。
+中国科学院院士、深圳医学科学院创始院长颜宁的论文被指篡改数据，在中国科学界以敢言著称的北京大学终身讲席教授饶毅多次发文质疑后，他的微信公众号“饶毅科学”显示因“违规”无法关注，也被禁止搜索找到。
 
-新保集团 （SingHealth）从2023年到2025年展开“社区原地养老生态系统”（Community-Ageing-in-Place Ecosystem，CAPE）研究。这期间，研究团队在 马林百列 、勿洛南、 中峇鲁 、 直落布兰雅 和 红山 这五个社区，收集了1840名年长者的健康数据，以深入了解他们在社区养老的实际需求。体能测试显示，超过75%的年长者处于衰弱前期或衰弱状态。
+《华商报》报道，“饶议科学”在星期天（12月6日）突然被微信平台标注为“违规”状态，账号直接进入禁止关注模式。未关注“饶议科学”的用户，在微信上搜索查找这个账号时，则无法看到“饶议科学”的账号信息。
 
-新保集团副总裁（区域医疗）李建恩教授回复《联合早报》询问时指出，研究中的定性访谈显示，社区步道的安全性和可达性，以及适合衰弱年长者使用的健身设施仍有改进空间；而规律运动有助于预防和延缓衰弱。
+此前数天，“饶议科学”账号连续发布多篇涉及颜宁学术争议的文章。据新浪科技报道，他在题为《也许中国会出现第一位公开认错的院士》的文章中，质疑颜宁论文有问题，可请委员会调查。
 
-为此，研究团队深入社区推行被称为“生活实验室”的人口健康研究模式。李建恩说，有别于传统医学研究先在实验室做实验再应用到病人身上，“生活实验室”必须深入社区，同时推展多个项目，边做边试。
+饶毅的文章虽然没有直接点名颜宁，但提到“深圳湾实验室”，并称“其现任领导人，显要论文出现不可解释的问题”。公开信息显示，这个实验室主任由颜宁兼任。
 
-一方面，新保集团计划从改善建筑环境着手，构想在马林百列试点开发专为年长者打造的社区步道，沿途设置多个聚集点促进社交，并加入寻路标志等适老化设计，鼓励年长者进行规律的低强度运动；集团也计划通过科技工具追踪步道使用情况，为未来城市适老化改造提供数据支持。
+针对如何处理质疑，饶毅列出几种路径：恶意或愚蠢的问题可不回答；问题难、没时间或自认无误但外人听不懂，可请委员会调查。但他以牛顿为例质疑自组委员会的可信度——牛顿曾组织委员会为自己说话，事后被发现有“修改”报告的行为。
 
-![本地首个地下活跃乐龄中心马林百列地铁站开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fa7c313c906e3dc8a4ef568e86aae4c6ab56fcda76ce6ec6db3b15961aed48c&q=75)
+![北大教授饶毅：中国学术不端创世界历史纪录](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc182a0191a3241eedfb75df4e8d0e994d1e92025e2c7bafeefaa8261e424d1d1&q=75)
 
-![乐龄社区增至四区 助逾11万名年长者原地养老](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b002f97a345387b191231909d471631180d3d5de229279145ada9983ef87f7a&q=75)
+![颜宁回应《自然》论文数据质疑 已申请第三方评估](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23806f4116ebdc4e5333f9d7b61b425e8cb4c37a3e0e15e8bb59cf570be1faa8&q=65)
 
-另一方面，集团近来先后与多个基层社会服务机构合作，推出一系列运动干预试点项目。
+饶毅提出，批评方若错应公开道歉；被批评方若错应“坦然承认”并自罚，建议包括2027年收入减半、取消外出讲座评审等。
 
-在具体落实的试点中，集团与太和观活跃乐龄中心（勿洛）合作开展的游戏化舞蹈SinDance便是其中一例。这个系统由新加坡国立大学杨潞龄医学院李陈爱礼护理学中心的教授与科技公司Senzehub特别针对年长人士需求开发。
+引发争议的论文于今年6月10日在《自然》发表，由颜宁、深圳医学科学院黄健和清华大学靳雪芹共同担任通讯作者，主要研究不同动物神经毒素与人体钠离子通道的结合机制。
 
-68岁的陈宝丽是SinDance的领舞，几乎每周都带领一组乐龄人士跳舞。他们跟着视频画面跳舞时，摄像头会实时捕捉他们的肢体动作，并根据精准度评分。
+据澎湃新闻等报道，今年11月以来，国际学术评论平台PubPeer陆续出现六条匿名评论，质疑上述论文公开的实验源数据存在重复使用和人为修改的痕迹。
 
-这群活跃的参与者不乏80岁的高龄人士。陈宝丽说，跳舞不仅能锻炼全身肌肉和关节、提升身体机能，还需要手脚、眼睛与大脑协调，“动作打分”机制也带给他们不少“成就感”。更重要的是，这些活动能吸引年长人士走出家门，参与社交。
+匿名评论者发现，两组包含404个数据点的实验记录中，有380个数值完全一致，其余24个数值则出现插入数字、替换数字或删除负号等变化，且修改后的数值均向1靠拢。相关质疑近日在中国网络上引发广泛关注。
 
-陈宝丽笑着说：“打高尔夫球等活动消费昂贵，打麻将、赌博可能输钱，参加社区舞蹈活动才是稳赚不赔的健康爱好。”
+颜宁上周回应质疑时称，美国合作者已联系期刊勘误，中国合作者表示数据没问题，她也已致信学术委员会，请求组织外部专家进行第三方评估。
 
-![陈宝丽（中）带领乐龄朋友跳SinDance，也爱跳其他舞蹈。她还会编舞，设计适合年长者的舞步。（何炳耀摄）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7effc7d8a3ac94902f93c55394593f0bdcb2bc86fbb6b467f713cfb56a6b0825&q=75)
+颜宁1977年出生于山东章丘，2000年本科毕业于清华大学，2004年博士毕业于普林斯顿大学。2007年，年仅30岁的颜宁出任清华大学教授、博士生导师，成为“清华最年轻教授”。2022年11月，颜宁宣布回到中国，辞去普林斯顿大学教职，到深圳创立医学科学院。2022年12月，她出任深圳医学科学院院长。2023年3月，她获聘为深圳湾实验室主任，同年11月当选中国科学院院士。
 
-研究团队目前正探讨如何引入更多类似的活动与技术，以便在更多乐龄中心和社区长期推广。
-
-李建恩说：“新保集团目前正积极同政府、医疗与社区等多方合作，计划将这样的试验模式从东部推广至全岛更多地区，让更多新加坡人从中受益，健康地老去。”
-
-> 原文出處：[五社区逾七成年长者有衰弱风险 新保集团推试点计划改善体能](https://www.zaobao.com.sg/news/singapore/story20261206-9750865)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
+> 原文出處：[质疑院士颜宁论文后 饶毅微信公号因“违规”被禁搜禁关注](https://www.zaobao.com.sg/news/china/story20261207-10116875)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
 
 
 ---
@@ -2590,7 +2582,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-07*
 
-![中共政治局星期一（12月7日）召开会议，分析研究明年经济工作。会议提出，努力稳住房地产市场，促进投资止跌回稳。图为2022年4月14日，几名工人走过北京居民楼附近的一处建筑工地。 （路透社档案照）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e8170f196c65ac1619b4a0b677de4608781aee1847e71f197bb17ec508d3037%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![中共政治局星期一（12月7日）召开会议，分析研究明年经济工作。会议提出，努力稳住房地产市场，促进投资止跌回稳。图为2022年4月14日，几名工人走过北京居民楼附近的一处建筑工地。 （路透社档案照）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e8170f196c65ac1619b4a0b677de4608781aee1847e71f197bb17ec508d3037%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中共政治局星期一（12月7日）召开会议，分析研究明年经济工作，并部署党风廉政建设和反腐败工作。会议提出，努力稳住房地产市场，促进投资止跌回稳，并强调坚定不移把反腐败向纵深推进，严肃换届纪律。
 
@@ -2680,7 +2672,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-07*
 
-![中纪委主管的中共党刊《中国纪检监察》发长文谈“破除潜规则”，其中提到有人在上下级之间搞相互利用，人身依附关系的本质是把同志关系异化为主仆关系，把党的干部变成家臣，搞门客、门宦、门附那一套。 （《中国纪检监察》官网截图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a16060c700800c52a0275ce8c73e7daa24dbe120104df940f5e12e95640040c%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![中纪委主管的中共党刊《中国纪检监察》发长文谈“破除潜规则”，其中提到有人在上下级之间搞相互利用，人身依附关系的本质是把同志关系异化为主仆关系，把党的干部变成家臣，搞门客、门宦、门附那一套。 （《中国纪检监察》官网截图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a16060c700800c52a0275ce8c73e7daa24dbe120104df940f5e12e95640040c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中纪委主管的中共党刊《中国纪检监察》发长文谈“破除潜规则”，其中提到有人在上下级之间搞相互利用，人身依附关系的本质是把同志关系异化为主仆关系，把党的干部变成家臣，搞门客、门宦、门附那一套。
 
@@ -2714,7 +2706,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-07*
 
-![台湾前国防部情报局长汪希苓星期天（12月6日）去世，终年97岁。 （自由时报档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F694fd7826da5fe8d91e07ca9cbd05c50711594a3591c553ac3eb45e5388bd308%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![台湾前国防部情报局长汪希苓星期天（12月6日）去世，终年97岁。 （自由时报档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F694fd7826da5fe8d91e07ca9cbd05c50711594a3591c553ac3eb45e5388bd308%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 台湾前国防部情报局长汪希苓星期天（12月6日）去世，终年97岁。他在台湾建军史上扮演重要角色，曾率舰在台海突袭中国大陆军港建功，为台湾潜舰战力奠基，却也卷入震撼台美关系的“江南案”，遭判处无期徒刑。
 
@@ -2746,7 +2738,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-07*
 
-![中国国际航空航天博览会星期一（12月7日）上午在广东珠海开幕。图为会上展出的歼-10C战机。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F17365fe240f001e27899f5672a28f1c66dc00811ef879fa8b5dcb1714d871e07%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![中国国际航空航天博览会星期一（12月7日）上午在广东珠海开幕。图为会上展出的歼-10C战机。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F17365fe240f001e27899f5672a28f1c66dc00811ef879fa8b5dcb1714d871e07%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中国规模最大的航展星期一（12月7日）开幕，展示中国在军事和技术领域的部分最新成果，并重点展出隐身战机、无人机、机器人技术及其他先进武器装备。美国空军官员也到场观摩。
 
@@ -2784,7 +2776,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-07*
 
-![为维护中小学校和幼儿园办学安全，中国教育部提出，中小学幼儿园学生上下学时要有警察在场。图为中国人民大学附属中学分校的学生上星期五（12月4日）在校园内参与配合系列法治教育活动开展的法律词汇“我画你猜”活动。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed6ac4404ce172f7bbc5027966c07b151c80b4c14845d745c768d85ad3b473cf%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![为维护中小学校和幼儿园办学安全，中国教育部提出，中小学幼儿园学生上下学时要有警察在场。图为中国人民大学附属中学分校的学生上星期五（12月4日）在校园内参与配合系列法治教育活动开展的法律词汇“我画你猜”活动。 （新华社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed6ac4404ce172f7bbc5027966c07b151c80b4c14845d745c768d85ad3b473cf%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 为维护中小学校和幼儿园办学安全，中国教育部提出，中小学幼儿园学生上下学时要有警察在场。
 
@@ -2812,7 +2804,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-07*
 
-![台湾加权指数星期一（12月7日）上午一度大跌5%。图为一名男子看着手机，背景为台北101大楼。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ccdcfe2830804661f47346609e9be74b87c81c18608049ee7b768a55a5205ec%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![台湾加权指数星期一（12月7日）上午一度大跌5%。图为一名男子看着手机，背景为台北101大楼。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ccdcfe2830804661f47346609e9be74b87c81c18608049ee7b768a55a5205ec%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 美国晶片巨头英伟达称，正在重新评估在台湾的部分产品出货情况，以核实是否符合美国法律规定。消息传出后，台湾加权指数星期一（12月7日）一度大跌5%。
 
@@ -2836,7 +2828,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-07*
 
-![毛泽东铜像广场是韶山核心景区的中心，是当地各种大型活动的举办场地。 （取自湖南政府网站）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5e110da80ca9afd772a41084f74075553a7badfd310327f54aae81713afe315%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![毛泽东铜像广场是韶山核心景区的中心，是当地各种大型活动的举办场地。 （取自湖南政府网站）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5e110da80ca9afd772a41084f74075553a7badfd310327f54aae81713afe315%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中共已故开国领导人毛泽东的家乡湖南韶山，颁布革命纪念地保护新规，明确禁止“散发非法宣传品或者未经批准张挂、张贴横幅、标语”、“未经批准举行集会、游行、示威”。
 
@@ -2894,7 +2886,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-07*
 
-![中国国家保密局金城出版社旗下微信公众号“保密观”星期一（12月7日）发文称，中国一名男子用无人机升空拍摄数张导弹部队野外驻训部署照片，将照片发送到无人机爱好者微信群组后，被以非法获取国家秘密罪追究刑事责任。 （微信公众号“保密观”截图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7fa8c7ff5eb52735cd9acf41b55492fa15530ce6fdf42531fcba3bce351fbe8a%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![中国国家保密局金城出版社旗下微信公众号“保密观”星期一（12月7日）发文称，中国一名男子用无人机升空拍摄数张导弹部队野外驻训部署照片，将照片发送到无人机爱好者微信群组后，被以非法获取国家秘密罪追究刑事责任。 （微信公众号“保密观”截图）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7fa8c7ff5eb52735cd9acf41b55492fa15530ce6fdf42531fcba3bce351fbe8a%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 中国一名男子用无人机拍摄数张导弹部队野外驻训部署照片，将照片发送到无人机爱好者微信群组后，被以非法获取国家秘密罪追究刑事责任。
 
@@ -2920,7 +2912,7 @@ MTL主席王富华受访时指出，今年慈善午宴的筹款目标是30万元
 
 *2026-12-07*
 
-![彭博行业研究在报告中指出，美国人工智能（AI）研发机构明年将进一步扩大对中国竞争对手的领先优势。 （路透社档案照）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcffccc48c9c0c84b0039ba53af50096db49bd578694ceab3a40c02316783beab%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![彭博行业研究在报告中指出，美国人工智能（AI）研发机构明年将进一步扩大对中国竞争对手的领先优势。 （路透社档案照）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcffccc48c9c0c84b0039ba53af50096db49bd578694ceab3a40c02316783beab%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 彭博行业研究在报告中指出，美国人工智能（AI）研发机构明年将进一步扩大对中国竞争对手的领先优势。届时，美国的晶片贸易限制措施和日益激烈的市场竞争，将压缩阿里巴巴、月之暗面等中国AI领军企业的利润空间。
 
@@ -2952,7 +2944,7 @@ Anthropic和谷歌母公司Alphabet等美国顶尖AI企业，正投入数百亿�
 
 *2026-12-07*
 
-![台北市长蒋万安（台上右）2024年12月16日在台北圆山饭店举办晚宴，宴请到台湾参加双城论坛的上海市副市长华源（台上左）。双方在晚宴开始前举杯致意。 （联合早报）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea857684e3d92e34f04b359cdcf6adca06ae429059377d118229ba4ad2a3f53b%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![台北市长蒋万安（台上右）2024年12月16日在台北圆山饭店举办晚宴，宴请到台湾参加双城论坛的上海市副市长华源（台上左）。双方在晚宴开始前举杯致意。 （联合早报）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea857684e3d92e34f04b359cdcf6adca06ae429059377d118229ba4ad2a3f53b%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 台湾媒体报道，负责涉台事务的上海副市长卢山将率团赴台北参加本月的双城论坛。
 
@@ -2972,41 +2964,11 @@ Anthropic和谷歌母公司Alphabet等美国顶尖AI企业，正投入数百亿�
 
 
 ---
-## “女老虎”张世平遭公诉 被指安排亲属“吃空饷”退而不休
-
-*2026-12-07*
-
-![中国中华全国总工会原副主席张世平被提起公诉，官方此前指这名落马“女老虎”安排亲属不实际工作而获取薪酬，大肆收钱敛财，退而不休。图为张世平2024年出席一场研讨会。 （互联网）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb1db32777510df33d8e2813a0be823f2321f4ac521446eb4aa631ce399b4f9e4%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
-
-中国中华全国总工会原副主席张世平被提起公诉，官方此前指这名退休七年后落马的“女老虎”安排亲属不实际工作而获取薪酬，大肆收钱敛财，退而不休。
-
-中国最高检察院星期一（12月7日）通报，中华全国总工会原中共党组成员、书记处书记、副主席张世平涉嫌受贿、利用影响力受贿一案，由国家监察委员会调查终结，移送检察机关审查起诉。
-
-中国最高检以涉嫌受贿罪、利用影响力受贿罪对张世平作出逮捕决定，并指定由上海市检察院第一分院审查起诉。近日，上海市检察院第一分院已向上海市第一中级法院提起公诉。
-
-通报称，检察机关在审查起诉阶段，告知了被告人张世平享有的诉讼权利，并讯问了被告人，听取了辩护人的意见。
-
-检察机关起诉指控：被告人张世平利用担任中华全国妇女联合会宣传部副部长、办公厅主任、党组成员、书记处书记，中华全国总工会党组成员、书记处书记、副主席，十二届全国政协社会和法制委员会副主任等职务上的便利，以及职权或者地位形成的便利条件，为他人谋取利益，非法收受他人财物，数额特别巨大。
-
-![中国官方打两“虎” 张世平、杨宏勇被开除党籍](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd98db4849f57948820c2e85e30c947851eb66df813c1297b09856bd554abfaea&q=75)
-
-![中华全国总工会原副主席张世平被查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5139abff27cc4b45ac15c59121038db645071b44e0dd015066457cf9e559b6f&q=75)
-
-张世平也被指离职后利用原职权或者地位形成的便利条件，通过其他国家工作人员职务上的行为，为他人谋取不正当利益，非法收受他人财物，数额特别巨大，应当以受贿罪、利用影响力受贿罪追究刑事责任。
-
-公开资料显示，张世平今年72岁，来自中国首都北京，2011年任全国总工会副主席、书记处书记、中共党组成员。2025年12月，官方通报退休已七年的张世平被查。
-
-官方今年7月通报开除张世平中共党籍时称，张世平违规收受礼品、礼金、消费卡，违规接受宴请、旅游活动安排，将应由个人支付的费用由他人支付；廉洁底线失守，违规兼职，安排亲属不实际工作而获取薪酬；毫无纪法底线，将公权力异化为谋取私利的工具，大肆收钱敛财，退而不休，利用职务便利为他人在企业经营、项目承揽等方面谋利，并非法收受巨额财物。
-
-> 原文出處：[“女老虎”张世平遭公诉 被指安排亲属“吃空饷”退而不休](https://www.zaobao.com.sg/news/china/story20261207-10115384)｜授權：版權屬新報業媒體信託（SPH Media Trust）所有
-
-
----
 ## 美国国家安全局拟限制AI密码学研究
 
 *2026-12-07*
 
-![随着AI寻找加密漏洞的能力提升，谷歌、OpenAI和Anthropic据报已应美国国家安全局要求，暂停密码学研究。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4edbb73827e47030d36710e59a16dbf7261f60b0da66aec21947700b7229d592%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![随着AI寻找加密漏洞的能力提升，谷歌、OpenAI和Anthropic据报已应美国国家安全局要求，暂停密码学研究。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4edbb73827e47030d36710e59a16dbf7261f60b0da66aec21947700b7229d592%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 知情人士透露，美国国家安全局（NSA）正考虑对人工智能（AI）企业的密码学研究施加广泛限制。
 
@@ -3034,7 +2996,7 @@ OpenAI和Anthropic星期六说，两家公司分别发现，部分用于保障�
 
 *2026-12-07*
 
-![大批民众星期六（12月5日）在纽约悼念42岁华裔厨师梁杰财。梁杰财此前在地铁遭三名青少年袭击，重伤后不治。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a0b5428bc62d7629263bd91dcc77495016fe265f5285ae473ed61b1e8982b51%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![大批民众星期六（12月5日）在纽约悼念42岁华裔厨师梁杰财。梁杰财此前在地铁遭三名青少年袭击，重伤后不治。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a0b5428bc62d7629263bd91dcc77495016fe265f5285ae473ed61b1e8982b51%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 美国纽约一名42岁华裔厨师下班后搭地铁回家，途中遭三名青少年围殴，重伤九天后不治。数千名民众星期六（12月5日）游行穿越布鲁克林大桥，要求彻查案件，并呼吁重视亚裔乘坐公共交通的安全。
 
@@ -3064,7 +3026,7 @@ OpenAI和Anthropic星期六说，两家公司分别发现，部分用于保障�
 
 *2026-12-07*
 
-![美国总统特朗普特使威特科夫与女婿库什纳11月12日在莫斯科与俄方代表会谈后，所乘专机从伏努科沃国际机场起飞。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0da8d7d0d5a125c77f11e974b39969b5c43e7841fb31f46a6bcdc6f3801dad7%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![美国总统特朗普特使威特科夫与女婿库什纳11月12日在莫斯科与俄方代表会谈后，所乘专机从伏努科沃国际机场起飞。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0da8d7d0d5a125c77f11e974b39969b5c43e7841fb31f46a6bcdc6f3801dad7%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 一架由美国司法部运营的政府专机星期天（12月6日）晚间突然飞抵莫斯科，停留一个多小时后离开。美国和俄罗斯均未宣布近期有相关官方访问，机上人员身份和此行目的仍不明。
 
@@ -3088,7 +3050,7 @@ OpenAI和Anthropic星期六说，两家公司分别发现，部分用于保障�
 
 *2026-12-07*
 
-![黄乐是超速国际前高管，也是英伟达首席执行长黄仁勋承认曾有婚外情的对象，目前正接受美国司法部有关外国代理人问题的刑事调查。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9ccb9b0e91430ae6cbeb0ee359b4bc5d07d9f21a0e5f098a2f0866be0f9f67f%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![黄乐是超速国际前高管，也是英伟达首席执行长黄仁勋承认曾有婚外情的对象，目前正接受美国司法部有关外国代理人问题的刑事调查。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9ccb9b0e91430ae6cbeb0ee359b4bc5d07d9f21a0e5f098a2f0866be0f9f67f%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 美国司法部正对英伟达首席执行长 黄仁勋 的前情人、超速国际前高管 黄乐 展开刑事调查，以查明她是否涉嫌充当外国政府代理人，以及是否违反美国法律。
 
@@ -3116,7 +3078,7 @@ OpenAI和Anthropic星期六说，两家公司分别发现，部分用于保障�
 
 *2026-12-07*
 
-![美国总统特朗普（右）9月22日在纽约出席联合国大会期间，与乌克兰总统泽连斯基会面。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3737431d4f9096167cd95d561b0c2de75274b7826435ced17d0a0eb17b75e1fa%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![美国总统特朗普（右）9月22日在纽约出席联合国大会期间，与乌克兰总统泽连斯基会面。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3737431d4f9096167cd95d561b0c2de75274b7826435ced17d0a0eb17b75e1fa%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 乌克兰总统泽连斯基证实，他没有获邀出席本月在美国举行的二十国集团（G20）峰会。他也公开质疑美国总统特朗普对俄罗斯总统普京是否过于软弱，直问：“房间里谁才是老大？普京还是特朗普？”
 
@@ -3144,7 +3106,7 @@ OpenAI和Anthropic星期六说，两家公司分别发现，部分用于保障�
 
 *2026-12-07*
 
-![澳洲反对党领袖泰勒10月20日在悉尼出席记者会。最新民调显示，自由党—国家党联盟在他领导下首次领先执政工党。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12091df654bebaf5b257825e4ac5cb2d3a592f9103a67a715617298918efce8b%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![澳洲反对党领袖泰勒10月20日在悉尼出席记者会。最新民调显示，自由党—国家党联盟在他领导下首次领先执政工党。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12091df654bebaf5b257825e4ac5cb2d3a592f9103a67a715617298918efce8b%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 澳大利亚执政工党的支持率持续下滑；最新民调显示，工党已落后于中间偏右的自由党—国家党联盟。这是反对党领袖泰勒（Angus Taylor）今年初接掌自由党以来，联盟党首次领先工党。
 
@@ -3172,7 +3134,7 @@ OpenAI和Anthropic星期六说，两家公司分别发现，部分用于保障�
 
 *2026-12-07*
 
-![大批示威者星期天（12月6日）在墨西哥城游行，要求维护国家选举协会（INE）的独立自主。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14e5627581d358689d092061ab82c49638bb8bc8009f64b07c486bdd5fb6d8dd%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![大批示威者星期天（12月6日）在墨西哥城游行，要求维护国家选举协会（INE）的独立自主。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14e5627581d358689d092061ab82c49638bb8bc8009f64b07c486bdd5fb6d8dd%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 墨西哥数千名民众星期天（12月6日）走上首都墨西哥城及全国多个城市街头，抗议他们认为有利于执政党国家复兴运动（Morena）的选举规则，并要求确保国家选举协会（INE）独立。争议在2027年关键选举前进一步升温。
 
@@ -3204,7 +3166,7 @@ OpenAI和Anthropic星期六说，两家公司分别发现，部分用于保障�
 
 *2026-12-07*
 
-![正直党主席艾森科特在10月28日以色列国会选举出口民调公布后，在特拉维夫的竞选总部向支持者竖起拇指。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd433ea569de5d575101bea8129a927e560a3ff82b786ebd79edc39c70343b86c%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![正直党主席艾森科特在10月28日以色列国会选举出口民调公布后，在特拉维夫的竞选总部向支持者竖起拇指。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd433ea569de5d575101bea8129a927e560a3ff82b786ebd79edc39c70343b86c%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 以色列正直党主席艾森科特宣布，已争取到足够支持，可以组建新政府，有望结束看守总理 内坦亚胡 创纪录的长期执政。
 
@@ -3244,7 +3206,7 @@ OpenAI和Anthropic星期六说，两家公司分别发现，部分用于保障�
 
 姜贵瑛：AI两分钟答对国文试题 韩国高考还要考什么？
 
-![11月19日，韩国首尔一处高考考场内，考生们在考试开始前把眼镜放在一旁，待当局检查以防有人利用智能眼镜作弊。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd8c40dd3ca4c94f90a5329aa33791854000bcea06635f22727af5887ebe40fd%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![11月19日，韩国首尔一处高考考场内，考生们在考试开始前把眼镜放在一旁，待当局检查以防有人利用智能眼镜作弊。 （路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd8c40dd3ca4c94f90a5329aa33791854000bcea06635f22727af5887ebe40fd%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 11月19日，韩国首尔一处高考考场内，考生们在考试开始前把眼镜放在一旁，待当局检查以防有人利用智能眼镜作弊。 （路透社）
 
@@ -3268,7 +3230,7 @@ OpenAI和Anthropic星期六说，两家公司分别发现，部分用于保障�
 
 利雅得市中心传巨响 目击者称地标摩天楼遭无人机袭击
 
-![费萨利亚塔耸立于利雅得天际线已有超过25年，是沙特辨识度最高的建筑之一。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff1abac87efb5b560560bd0f650c0434a6bd929f76e8c06c3ff1777dbf713094%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![费萨利亚塔耸立于利雅得天际线已有超过25年，是沙特辨识度最高的建筑之一。 （法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff1abac87efb5b560560bd0f650c0434a6bd929f76e8c06c3ff1777dbf713094%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 费萨利亚塔耸立于利雅得天际线已有超过25年，是沙特辨识度最高的建筑之一。 （法新社）
 
@@ -3298,7 +3260,7 @@ OpenAI和Anthropic星期六说，两家公司分别发现，部分用于保障�
 
 *2026-12-06*
 
-![美国司法部长布兰奇说，目前没有证据显示英伟达或公司首席执行官黄仁勋犯下任何罪行。图为布兰奇11月24日在华盛顿出席一场记者会。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fb4777443d75b52b444a1208c1d115814a33af87d876ac51d673b6ed88e3849%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![美国司法部长布兰奇说，目前没有证据显示英伟达或公司首席执行官黄仁勋犯下任何罪行。图为布兰奇11月24日在华盛顿出席一场记者会。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fb4777443d75b52b444a1208c1d115814a33af87d876ac51d673b6ed88e3849%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 美国司法部长布兰奇说，目前没有证据显示英伟达或公司首席执行官黄仁勋犯下任何罪行。图为布兰奇11月24日在华盛顿出席一场记者会。 （路透社档案照片）
 
@@ -3328,7 +3290,7 @@ OpenAI和Anthropic星期六说，两家公司分别发现，部分用于保障�
 
 *2026-12-06*
 
-![泽连斯基11月24日在乌克兰外喀尔巴阡州（Zakarpattia）与匈牙利总理共同出席联合记者会时发表讲话。 （法新社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22ad3468649d62ff5d4c8bb4dc77366ba5a2bd45d8d0a0dafef0bdf1b78fb10a%3Ff%3Dwebp%26o%3Dzbimg%26oloc%3Dse&q=75)
+![泽连斯基11月24日在乌克兰外喀尔巴阡州（Zakarpattia）与匈牙利总理共同出席联合记者会时发表讲话。 （法新社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22ad3468649d62ff5d4c8bb4dc77366ba5a2bd45d8d0a0dafef0bdf1b78fb10a%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 乌克兰总统泽连斯基呼吁美国改变对俄策略，祭出更强有力的制裁，并向乌方提供更多防空装备。
 

@@ -68,7 +68,7 @@
 
 法官亦認為，案中無跡象顯示申請方透過本案得到任何私人利益，申請方作為記者的工會，代表會員提出訴訟，以促進新聞自由，行使此權利亦是為了廣泛的公眾利益。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2023%2F12%2F20230605-%E8%94%A1%E7%8E%89%E7%8E%B2-1024x682.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2023%2F12%2F20230605-%E8%94%A1%E7%8E%89%E7%8E%B2.png&q=75)
 
 判詞拒絕答辯方的陳詞指，申請方興訟是基於錯誤的事實基礎，針對程序提出一系列狹義的投訴。法官認為，在公法的層面上，一個行政審查機制的程序，往往直接反映憲法權利有否實際上受到保護，對審查標準、所需時間、通知車主等程序上的爭議，可直接引申至實際上能否進行偵查報道。
 
@@ -104,7 +104,7 @@
 
 39 歲男子涉透過虛假轉帳紀錄，訛稱向宏福苑支援基金捐款 2.5 萬元，誘使稅局減稅，被控偽造及使用虛假文書。案件周一（7 日）在西九龍裁判法院再訊，控方就被告答辯意向索取文件，申請押後至明年 3 月 1 日再訊，主任裁判官蘇文隆批准。 被告在庭上透露擬否認兩項控罪，官批准被告續以原有條件保釋。
 
-![被告區家弘](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_01_content_01-copy-1024x683.jpg&q=75)
+![被告區家弘](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0353_01_content_01-copy.jpg&q=75)
 
 被告區家弘（39 歲，報稱中醫），他原被控一項「使用虛假文書」罪，經修訂後，現被控各一項「偽造」和「使用虛假文書」罪。
 
@@ -126,75 +126,75 @@
 
 宏福苑大火一年｜讀彼此的愛
 
-![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101l-1024x538.png&q=75)
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101l.png&q=75)
 
 蔡天鳳案
 
-![譚方駿 張燕花](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-04-1024x682.png&q=75)
+![譚方駿 張燕花](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-04-04.png&q=75)
 
 特寫｜留低的與重生的，也在這邊
 
-![宏福大火一年特寫｜留低的與重生的，也在這邊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Flll-1024x538.png&q=75)
+![宏福大火一年特寫｜留低的與重生的，也在這邊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Flll.png&q=75)
 
 專訪｜上樓拾亡父指骨、遺物憶童年 朱氏姊弟盼勿被遺忘：每個災民都好努力
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fchul-1024x538.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fchul.png&q=75)
 
 專訪｜父親七十大壽變死忌 獨子痛失雙親盼討公義：「難先要你做」
 
-![宏福大火一年｜父親七十大壽變死忌 獨子痛失雙親盼討公義：「難先要你做」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F70-1024x538.png&q=75)
+![宏福大火一年｜父親七十大壽變死忌 獨子痛失雙親盼討公義：「難先要你做」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F70.png&q=75)
 
 宏福苑前物業經理指遭置邦解僱 索償勝訴
 
-![黎永利](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0348_03_link_02-copy-1024x538.jpg&q=75)
+![黎永利](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0348_03_link_02-copy.jpg&q=75)
 
 47人案 3常任法官下周處理終極上訴許可
 
-![47人案 終院下周四處理 11被告終極上訴許可申請](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0352_01_link_01-copy-1024x538.jpg&q=75)
+![47人案 終院下周四處理 11被告終極上訴許可申請](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0352_01_link_01-copy.jpg&q=75)
 
 政府申充公逾億財產 黎智英質疑雙重懲罰
 
-![黎智英 AP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2023%2F12%2FAP23224559953360-1024x683.jpg&q=75)
+![黎智英 AP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2023%2F12%2FAP23224559953360.jpg&q=75)
 
 黃之鋒認串謀勾結判囚10年 提刑罰上訴
 
-![黃之鋒 LINK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-01-15-1024x538.png&q=75)
+![黃之鋒 LINK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-01-15.png&q=75)
 
 逃出理大案 6人妨礙司法公正罪上訴得直
 
-![逃出理大 理工大學](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-02-02-1024x538.png&q=75)
+![逃出理大 理工大學](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-02-02.png&q=75)
 
 李盈姿被捕 警指涉違「行動限制令」
 
-![李盈姿](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03-01-1-1024x538.png&q=75)
+![李盈姿](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03-01-1.png&q=75)
 
 梁國雄集結案囚18個月 申上訴刑罰被拒
 
-![梁國雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0348_04_link_01-copy-1024x538.jpg&q=75)
+![梁國雄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0348_04_link_01-copy.jpg&q=75)
 
 朱江瑋認有牌照前推銷MPF整合 同罪首案
 
-![朱江瑋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0350_01_link_01-copy-1024x538.jpg&q=75)
+![朱江瑋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0350_01_link_01-copy.jpg&q=75)
 
 父認屢姦未成年親女 判囚10年4個月
 
-![48歲父認屢姦未成年親女 判囚10年4個月 心理報告：被告認為社會應接納亂倫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0346_02_link_01-copy-1-1024x538.jpg&q=75)
+![48歲父認屢姦未成年親女 判囚10年4個月 心理報告：被告認為社會應接納亂倫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0346_02_link_01-copy-1.jpg&q=75)
 
 免針紙案醫生蔡淑梅換律師 申請呈新證供
 
-![被指濫發免針紙 醫生蔡淑梅換律師 申請呈新證供 押後明年1.29處理](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0350_03_link_01-copy-1024x538.jpg&q=75)
+![被指濫發免針紙 醫生蔡淑梅換律師 申請呈新證供 押後明年1.29處理](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0350_03_link_01-copy.jpg&q=75)
 
 中學校長涉爆粗被炒 入稟追逾90萬遣散費
 
-![申索人李卓興](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0346_03_link_01-copy-1024x538.jpg&q=75)
+![申索人李卓興](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0346_03_link_01-copy.jpg&q=75)
 
 的士司機認危駕致死 上訴庭促規管駕駛水平
 
-![的士 LINK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-02-01-1024x538.png&q=75)
+![的士 LINK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-02-01.png&q=75)
 
 羈留者遭木棍捅肛案 事主入稟向懲教署索償
 
-![壁屋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0273_06_link_01-copy-1024x538.jpg&q=75)
+![壁屋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0273_06_link_01-copy.jpg&q=75)
 
 > 原文出處：[《法庭線》本周焦點報道　2026.11.29-12.5](https://thewitnesshk.com/%e6%b3%95%e5%ba%ad%e7%b7%9a%e6%9c%ac%e5%91%a8%e7%84%a6%e9%bb%9e%e5%a0%b1%e9%81%93-2026-1129-125/)｜授權：CC BY 4.0
 
@@ -218,7 +218,7 @@
 
 我覺得宏福苑家屬的情況，或者很多大型事故的情況， 很多時家屬第一步需要處理的是生存。現在我們仍然看到很多人好像處於流離失所、未能安頓的境況，我們看到「生存期」似乎很漫長。 很多時，當人安頓下來，才能夠慢慢感受和面對自己的情緒。我會見到，家屬其實已經好努力，繼續生活下去。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-26-10-1024x682.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F05%2F2026-05-26-10.png&q=75)
 
 記：宏福苑街坊的哀傷是否特別複雜？除了失去親人，他們可能失去住了很多年的家、熟悉的老社區，甚至被迫離開大埔。而他們也要面對各樣的問題，處理哀傷的時間是不是也延後了？
 
@@ -238,7 +238,7 @@
 
 所以我想，他們可以按自己的方式去生活、生存。那個方式未必是身邊人完全理解或者認同的，但如果對他們來說，當刻能夠安頓自己不穩定的狀況，是合適的就已經可以。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-06-011-1024x682.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-06-011.png&q=75)
 
 記：有街坊說，他不想放下，甚至想記住火災當日的痛苦，因為覺得這份痛苦是自己與摯親之間最後的連繫。如果慢慢放下，就好像會慢慢忘記對方。這種感受可以如何理解？
 
@@ -256,7 +256,7 @@
 
 最常見例子是嬰兒流產的家屬，他們最常聽到：「你仲後生」、「陀咗兩個月啫」、「生過一個咪得囉」；失去貓狗等寵物的人，有人就會說：「養過一隻咪得囉」；或者有小朋友喪親，其他人會說：「佢咁細，唔識嘅」、「唔使話畀佢聽」、「買個玩具氹佢開心咪無嘢囉」，彷彿這些家屬的經歷從來未被理解或正視，他們的需要輕易被忽視。
 
-![宏福苑五級火 1127](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2025%2F11%2F20251127-taipo-14-1024x682.png&q=75)
+![宏福苑五級火 1127](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2025%2F11%2F20251127-taipo-14.png&q=75)
 
 我想，宏福苑的街坊都一樣，好像他們失去的那些事物，是否不夠重要，或者他們的哀傷不夠強烈、不值得，甚至在比較之下，他們面對的損失「少一些」。這些都是社會上很常見的不被認可的情況。 往往是因家庭、社會或者其他人的眼光、批判，令他們產生這些感受。
 
@@ -268,7 +268,7 @@
 
 田：我剛才提到鐘擺。生活當中總會有一些事情，是我們必須先安頓好自己，處理事務、程序、照顧家庭的安排。可能在這些情況，我們沒辦法不勉強自己，努力令自己穩定下來，才可繼續運作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-06-04-1024x682.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-06-04.png&q=75)
 
 但反過來，如果有一些適當的空間，當我們可以安靜下來的時候，就可以感受自己真實的感受，無論是很難過、想哭、想同人分享，或者用自己覺得舒服的方式去正視自己的感受。 我覺得，容許生活當中有少少空間，去感受自己真實的感受已是好好的事。
 
@@ -288,7 +288,7 @@
 
 很多時候哀傷會令人感覺很孤單、很孤獨。 好像別人都不理解自己，只可以在自己很狹窄的空間裡面孤獨地面對。所以當我們可以打開一扇窗，令人與人之間彼此連結，就可以令他們多一份力量、多一份支持，去面對那份哀傷。所以我覺得這件事是很值得做的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-06-01-1024x682.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-06-01.png&q=75)
 
 記：互讀信件這件事，除了連結災民街坊，是否也可以連結更多人呢？
 
@@ -308,7 +308,7 @@
 
 但坦白講，我們說出來的一刻，其實都知道這些說話未必有用，只是不知為何說了出來，自己就好像安頓了一點。我覺得這份無助感、無力感是很真實的。所以反過來，我們需要思考的，不是應該說些甚麼、做些甚麼，可以令對方好過一點，因為傷心、哀傷本身就是合理的存在。
 
-![（Nasha Chan攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0339_05_content_02-copy-6-1024x683.jpg&q=75)
+![（Nasha Chan攝）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0339_05_content_02-copy-6.jpg&q=75)
 
 我們應該思考的是，可以說些甚麼、做些甚麼，令對方更有力量去面對同一份哀傷。 不是要令到哀傷變細，而是令對方更有力量去面對。對我來說，最重要是令災民感覺到自己並不孤單，令他們感受到連結。這份連結可以是大埔火災街坊之間，亦可以是與整個香港、關心這件事的香港人之間的。
 
@@ -322,7 +322,7 @@
 
 又或者好像我自己的崗位，會接觸很多遺屬，我就希望可以分享多一些，令大家認識哀傷，學習怎樣支持喪親家屬。我覺得每一個人在生活當中仍然有些事情可以做。繼續選擇善良，繼續做一些微小但有意思的事，繼續關懷身邊的人，繼續連結彼此。我覺得這些都是我們可以做的事。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-28-04-1024x682.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-28-04.png&q=75)
 
 記：當我們接觸災民時，如果他們有一些意想不到的反應，例如突然沉默，我們應該如何回應？陪他一起沉默，還是應該做些甚麼？
 
@@ -340,7 +340,7 @@
 
 至於怎樣令生命的圓圈大一些？我想就是剛才所說，希望在過程當中有更多人的關愛、支持與連結，令遺屬有更多資源。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-06-03-1024x682.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-06-03.png&q=75)
 
 這段時間，遺屬其實都是學習很多事情，以前不需要自己做的事，現在可能要自己做；以前依靠親人處理的事情，現在可能要自己去應付。他們要重新學習解決問題，適應不同的處境。或者他們會重新反思自己對生命的看法，學習如何處理情緒。
 
@@ -350,9 +350,9 @@
 
 無論 30 歲、40 歲、50 歲、60 歲，都會有不同的事情需要面對。於是我們會繼續在不同階段，回應那個階段的挑戰，繼續承載着這個黑色的圓點，讓它成為生命的一部分。但我們仍然可以繼續與它好好共存，好好生活。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-06-06-1024x682.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-06-06.png&q=75)
 
-![記宏福 回不去的家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fthumbnail_1200x630-1024x538.png&q=75)
+![記宏福 回不去的家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fthumbnail_1200x630.png&q=75)
 
 ---
 
@@ -396,7 +396,7 @@ Password:
 
 延伸閱讀： 法律101｜甚麼是舉證責任？無罪推定？ 法律101｜刑事與民事訴訟
 
-![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-02-819x1024.png&q=75)
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-02.png&q=75)
 
 在各類侵權行為中，疏忽 (Negligence) 是最普遍、最廣泛應用的訴因。日常生活中的交通意外、醫療、工傷事故等申索，絕大多數都涉及對方疏忽 。
 
@@ -414,11 +414,11 @@ Password:
 
 因果關係與損害：僱員須證明因缺乏適當設備（手推車不足應付該重量），才導致扭傷或重物翻倒受傷，且該受傷在法律上並非過於遙遠或不可預見。
 
-![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-03-819x1024.png&q=75)
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-03.png&q=75)
 
 就上述第一點，怎樣才算有「謹慎責任」？在許多傳統關係中，法律早已確立存在謹慎責任（例如司機對道路使用者、醫生對病人、僱主對僱員）。然而，在未有明確先例的情況下，法庭會遵循源自英國上議院案例 Caparo Industries Plc v Dickman 的三部曲測試，全面審視以下 三個問題：
 
-![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-04-819x1024.png&q=75)
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-04.png&q=75)
 
 在商場、酒樓或店舖等處所跌倒受傷，除了疏忽原則外，亦受 《佔用人法律責任條例》(第314章) 規管。該條例制定法例，以代替普通法舊有規則，專門規管處所佔用人 (Occupier) 因處所狀況，或在處所進行的活動，而對訪客 (Visitor) 所負的責任 ( 第2(1)條 )。
 
@@ -428,7 +428,7 @@ Password:
 
 案例指出，佔用人是否違反謹慎責任， 取決於意外風險程度、防範成本及整體合理性 。佔用人並不需要防範「不可思議或極其不可能發生的風險」。
 
-![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-05-819x1024.png&q=75)
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-05.png&q=75)
 
 在不少索償案件中，直接造成損害的是職員（例如巴士司機、或酒店員工），但原告人往往會同時，甚至直接向其僱主索償。這在法律上稱為「轉承責任」（Vicarious Liability）。
 
@@ -436,7 +436,7 @@ Password:
 
 簡言之，該原則要求法庭 宏觀審視 僱主的整體業務運作，並考慮有關損害 是否屬於僱主業務內在或特徵性的固有風險 （inherent or characteristic risk）。若員工在執行職務期間的未獲授權行為， 與其職務存在極為密切的關聯 ，以致由僱主承擔法律責任屬 公平與公正 ，僱主便須負上轉承責任。
 
-![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-06-819x1024.png&q=75)
+![法律101｜甚麼是「侵權法」？民事索償的基石之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F101-06.png&q=75)
 
 侵權法並非單方面保障受害人，而是在於分配生活中的各類風險。一方面，法律透過施加「謹慎責任」，要求商戶、僱主及處所佔用人做足合理安全預防措施；另一方面，法律亦就此類申索制定「合理可預見性」、「緊密關係」，「公正及合理」等門檻，以免對有關方面施加過於沉重的防範負擔。
 

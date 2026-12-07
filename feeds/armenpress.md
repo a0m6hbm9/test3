@@ -2,7 +2,7 @@
 
 亚美尼亚-伊朗战略伙伴关系文件预计将于明年签署
 
-![亚美尼亚-伊朗战略伙伴关系文件预计将于明年签署](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2Ffaem4WqRSkUFEatmEtYzaT31UC8lf3rWKcJp93i0.webp&q=75)
+![亚美尼亚-伊朗战略伙伴关系文件预计将于明年签署](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2Ffaem4WqRSkUFEatmEtYzaT31UC8lf3rWKcJp93i0.webp&q=75)
 
 亚美尼亚外交与国际贸易部副部长瓦汉.科斯塔尼扬表示，希望亚美尼亚与伊朗明年能最终敲定并签署战略伙伴关系文件。
 
@@ -16,11 +16,35 @@
 
 
 ---
+## 亚美尼亚外交与国际贸易副部称伊朗对TRIPP项目的关切已消除
+
+![亚美尼亚外交与国际贸易副部称伊朗对TRIPP项目的关切已消除](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FrPOkphQTCpgifluIoDi0vdjxsJZvdMPpU6iBOhJ7.webp&q=75)
+
+亚美尼亚外交与国际贸易副部长瓦汉.科斯塔尼扬表示，伊朗对TRIPP项目实施的所有关切已消除。
+
+在接受伊朗伊斯兰共和国通讯社采访时，记者回顾说，亚美尼亚-伊朗关系中的关键问题之一是TRIPP过境路线项目，并指出亚美尼亚政府声明该路线不针对任何第三国的利益。记者还指出，一个关键因素是德黑兰对华盛顿缺乏信任，并询问埃里温如何保证华盛顿不会利用其对该路线的影响力来损害伊朗的安全与稳定。
+
+瓦汉.科斯塔尼扬回应说，重新开放交通路线的总体构想是总理尼科尔.帕什尼扬几年前以“和平十字路口”之名提出的，其主要原则是在重新开放交通时尊重主权、管辖权和对等原则。
+
+“幸运的是，伊朗是最早公开支持‘和平十字路口’及其主要原则的国家之一，即在重新开放交通时尊重主权、管辖权和对等原则。TRIPP项目完全符合‘和平十字路口’所宣布的原则，只是我们重新开放交通路线总体愿景的一个组成部分。我们已完成亚美尼亚与美国政府间协议的谈判，该协议明确规定尊重我们的主权和管辖权。各种猜测和歪曲流传，暗示该项目涉及将外国军事力量引入该地区，而事实从来不是这样，将来也不会是这样。因此，伊朗方面在这方面的关切已经消除，”科斯塔尼扬说。
+
+他补充说，亚美尼亚政府总体上一贯以高度透明的方式行事。
+
+“我国领导层指示我们始终继续与伊朗方面对话，以协调重新开放交通路线的进程，因为对我们来说这完全是一个经济项目。我们相信它将为该地区所有国家带来好处，包括伊朗，并将通过建立铁路通道促进黑海与波斯湾之间的互联互通，这对伊朗也非常重要。”
+
+记者还询问，鉴于美国在参与开发TRIPP项目的公司中持有74%的股份，埃里温如何保证亚美尼亚在海关和边境安全事务上保持主权和有效控制。
+
+“无论74/26的持股比例如何，我们将在所谓的‘保留事项’上设有不同的决策机制。这些事项主要包括安全、主权和管辖权问题。我们已经宣布股东协议最终敲定。我认为，不久之后，当这份文件公布时，所有人，包括我们的地区伙伴和伊朗，都能够审视它，并看到它不会给他们带来任何风险，”副部长回答说。
+
+> 原文出處：[亚美尼亚外交与国际贸易副部称伊朗对TRIPP项目的关切已消除](https://armenpress.am/zh/article/1267600)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
+
+
+---
 ## 莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议
 
 莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议
 
-![莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FOznfqWHzmZCrbio6QCTyxtAGd4F1P85RzqH65HtB.webp&q=75)
+![莫斯科期待帕什尼扬出席欧亚经济联盟总理级会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FOznfqWHzmZCrbio6QCTyxtAGd4F1P85RzqH65HtB.webp&q=75)
 
 俄罗斯副总理阿列克谢.奥韦尔丘克预计亚美尼亚总理尼科尔.帕什尼扬将出席下周在莫斯科举行的有欧亚经济联盟成员国政府首脑参加的理事会会议。
 
@@ -36,7 +60,7 @@
 
 据国防部发言人阿拉姆·托罗相介绍，亚美尼亚国防部长苏伦.帕皮基扬于12月7日出席了在珠海举行的2026年中国国际航空航天博览会（«Airshow China 2026»）开幕式。苏伦.帕皮基扬于12月6日抵达中国进行工作访问。
 
-![亚美尼亚国防部长出席2026年中国航展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FgDdgsbRTe0uvcxLUjZDsrAvko5hcYkYe49SP4pTx.webp&q=75)
+![亚美尼亚国防部长出席2026年中国航展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FgDdgsbRTe0uvcxLUjZDsrAvko5hcYkYe49SP4pTx.webp&q=75)
 
 据国防部发言人阿拉姆·托罗相介绍，亚美尼亚国防部长苏伦.帕皮基扬于12月7日出席了在珠海举行的2026年中国国际航空航天博览会（«Airshow China 2026»）开幕式。
 
@@ -50,7 +74,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬已对约旦哈希姆王国进行工作访问。据亚美尼亚通讯社报道，亚美尼亚政府发布了这一消息。约旦司法国务部长南希.纳姆鲁卡在安曼国际机场迎接了亚美尼亚总理。总理将于12月7日参加“战争条件下的人道主义”高级别国际会议。
 
-![尼科尔.帕什尼扬已抵达约旦](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FYnFRoA9SZZi0EmLu7qsQOi04kKAPJ8tce1XoNpL3.webp&q=75)
+![尼科尔.帕什尼扬已抵达约旦](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F07%2FYnFRoA9SZZi0EmLu7qsQOi04kKAPJ8tce1XoNpL3.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬已对约旦哈希姆王国进行工作访问。
 
@@ -66,7 +90,7 @@
 
 阿伦.西蒙尼扬分享在占贾与希克马特.哈吉耶夫会晤的细节
 
-![阿伦.西蒙尼扬分享在占贾与希克马特.哈吉耶夫会晤的细节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F05%2FMK36nMAjirdSFPP8XfkaqQ6ISLOBt6ERrxyfa4kE.webp&q=75)
+![阿伦.西蒙尼扬分享在占贾与希克马特.哈吉耶夫会晤的细节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F05%2FMK36nMAjirdSFPP8XfkaqQ6ISLOBt6ERrxyfa4kE.webp&q=75)
 
 亚美尼亚安全委员会秘书阿伦.西蒙尼扬分享了他在阿塞拜疆占贾市与阿塞拜疆总统助理希克马特.哈吉耶夫会晤的细节。
 
@@ -80,7 +104,7 @@
 
 阿伦.西蒙尼扬与希克马特.哈吉耶夫在占贾讨论亚美尼亚-阿塞拜疆和平议程
 
-![阿伦.西蒙尼扬与希克马特.哈吉耶夫在占贾讨论亚美尼亚-阿塞拜疆和平议程](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F05%2FbX5eEaKri1CxC5dDH6IbRVUU2VRJsDJvApuZYviJ.webp&q=75)
+![阿伦.西蒙尼扬与希克马特.哈吉耶夫在占贾讨论亚美尼亚-阿塞拜疆和平议程](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F05%2FbX5eEaKri1CxC5dDH6IbRVUU2VRJsDJvApuZYviJ.webp&q=75)
 
 亚美尼亚安全委员会秘书阿伦.西蒙尼扬与阿塞拜疆总统助理希克马特.哈吉耶夫于12月5日在阿塞拜疆占贾市举行了工作会议。
 
@@ -102,7 +126,7 @@
 
 “西阿塞拜疆”叙事与亚美尼亚不可能有任何关联：总理新闻秘书
 
-![“西阿塞拜疆”叙事与亚美尼亚不可能有任何关联：总理新闻秘书](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F04%2FsNkUKmP21pEVPu5gDABeqRWtcjfCEZ3RJzo5HJzz.webp&q=75)
+![“西阿塞拜疆”叙事与亚美尼亚不可能有任何关联：总理新闻秘书](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F04%2FsNkUKmP21pEVPu5gDABeqRWtcjfCEZ3RJzo5HJzz.webp&q=75)
 
 亚美尼亚总理新闻秘书梅拉尼娅.阿鲁图尼扬澄清，“西阿塞拜疆”叙事与亚美尼亚共和国不可能有任何关联。
 
@@ -118,7 +142,7 @@
 ---
 ## 亚美尼亚与拉脱维亚外长讨论合作
 
-![亚美尼亚与拉脱维亚外长讨论合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F04%2FuEmPWOhnrH6QTP9fUQVAYQfiahI3CqtXsefEawpG.webp&q=75)
+![亚美尼亚与拉脱维亚外长讨论合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F04%2FuEmPWOhnrH6QTP9fUQVAYQfiahI3CqtXsefEawpG.webp&q=75)
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬于12月4日与拉脱维亚外交部长吉尔茨.尧恩泽姆斯通了电话。
 
@@ -136,7 +160,7 @@
 
 亚美尼亚外长会见法国大使讨论战略伙伴关系
 
-![亚美尼亚外长会见法国大使讨论战略伙伴关系](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F04%2FYZGsUZfnnlUYP1jHX4gcJalZDgFQ8eeoP41H2SjY.webp&q=75)
+![亚美尼亚外长会见法国大使讨论战略伙伴关系](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F04%2FYZGsUZfnnlUYP1jHX4gcJalZDgFQ8eeoP41H2SjY.webp&q=75)
 
 外交与国际贸易部长阿拉拉特.米尔佐扬接见了法国驻亚美尼亚大使弗洛里安.埃斯库迪耶。
 
@@ -156,7 +180,7 @@
 
 美国称赞亚美尼亚-阿塞拜疆“和平之桥”会议是迈向持久和平的重要一步
 
-![美国称赞亚美尼亚-阿塞拜疆“和平之桥”会议是迈向持久和平的重要一步](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F04%2Fr0tj2Uak6W11D4k89epUqQk4nFqysrLtksgz63PB.webp&q=75)
+![美国称赞亚美尼亚-阿塞拜疆“和平之桥”会议是迈向持久和平的重要一步](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F04%2Fr0tj2Uak6W11D4k89epUqQk4nFqysrLtksgz63PB.webp&q=75)
 
 美国驻亚美尼亚大使馆就亚美尼亚和阿塞拜疆公民社会代表对话框架内在迪利然举行的“和平之桥”倡议会议作出回应。
 
@@ -172,7 +196,7 @@
 
 亚美尼亚副外长会见了瑞士欧安组织轮值主席特别代表
 
-![亚美尼亚副外长会见了瑞士欧安组织轮值主席特别代表](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F04%2F36H37g0So1uVWxvwGWpqquJCc8yFotd3ZRzbIofK.webp&q=75)
+![亚美尼亚副外长会见了瑞士欧安组织轮值主席特别代表](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F04%2F36H37g0So1uVWxvwGWpqquJCc8yFotd3ZRzbIofK.webp&q=75)
 
 亚美尼亚外交与国际贸易部副部长罗伯特.阿比索戈莫尼扬于12月3日在卢加诺举行的第33届欧安组织部长理事会期间会见了瑞士欧安组织轮值主席促进对话与建立信任特别代表塞尔日·鲁曼大使。
 
@@ -188,7 +212,7 @@
 
 关于亚美尼亚铁路管理的进一步决定将依据工作组的调查结果作出：总理
 
-![关于亚美尼亚铁路管理的进一步决定将依据工作组的调查结果作出：总理](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2F43gU5dtY2bclq1ouPfbRcmSHvnslDBaWIoQY9CRs.webp&q=75)
+![关于亚美尼亚铁路管理的进一步决定将依据工作组的调查结果作出：总理](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2F43gU5dtY2bclq1ouPfbRcmSHvnslDBaWIoQY9CRs.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬表示，有关亚美尼亚铁路网管理的进一步决定将根据亚美尼亚-俄罗斯工作组的调查结果和建议作出。
 
@@ -206,7 +230,7 @@
 ---
 ## 俄罗斯对亚美尼亚进口商品实施限制背后的政治问题已解决：帕什尼扬
 
-![俄罗斯对亚美尼亚进口商品实施限制背后的政治问题已解决：帕什尼扬](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2FGMeBKKCrNDj6KLFrj8o8r2lwSMN3Rrbz7GU8o1AX.webp&q=75)
+![俄罗斯对亚美尼亚进口商品实施限制背后的政治问题已解决：帕什尼扬](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2FGMeBKKCrNDj6KLFrj8o8r2lwSMN3Rrbz7GU8o1AX.webp&q=75)
 
 总理尼科尔.帕什尼扬表示，他认为俄罗斯对亚美尼亚商品进口实施限制背后的政治问题已经得到处理和解决，其余问题应在工作层面解决。
 
@@ -232,7 +256,7 @@
 
 亚美尼亚将在2029年1月1日前完全接管与伊朗和土耳其边境的保卫工作
 
-![亚美尼亚将在2029年1月1日前完全接管与伊朗和土耳其边境的保卫工作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2Fld9RpE0CdyzdAprjZzhSAXKGUFsyMbkevpyYUv92.webp&q=75)
+![亚美尼亚将在2029年1月1日前完全接管与伊朗和土耳其边境的保卫工作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2Fld9RpE0CdyzdAprjZzhSAXKGUFsyMbkevpyYUv92.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬表示，亚美尼亚-伊朗和亚美尼亚-土耳其边境的保卫工作将在2029年1月1日前完全移交给亚美尼亚边防局。
 
@@ -250,7 +274,7 @@
 
 亚美尼亚总理尼科尔·帕什尼扬重申，亚美尼亚不认为有必要在亚美尼亚领土上保留俄罗斯军事基地，但如果俄罗斯希望维持其存在，亚美尼亚愿意讨论其继续驻扎的条件。帕什尼扬总理在12月3日的新闻简报会上介绍了他前一天与俄罗斯总统弗拉基米尔·普京会晤的成果，并发表了上述言论。“关于第102基地没有进行广泛讨论。我们相互表明了立场，我说我们再次感谢该基地的活动和存
 
-![帕什尼扬愿意讨论俄罗斯驻亚美尼亚军事基地继续驻扎的条件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2FJgxswtKShcPOn6vVE0xP6jTRDNAjDDgDCYVW8IYe.webp&q=75)
+![帕什尼扬愿意讨论俄罗斯驻亚美尼亚军事基地继续驻扎的条件](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2FJgxswtKShcPOn6vVE0xP6jTRDNAjDDgDCYVW8IYe.webp&q=75)
 
 亚美尼亚总理尼科尔·帕什尼扬重申，亚美尼亚不认为有必要在亚美尼亚领土上保留俄罗斯军事基地，但如果俄罗斯希望维持其存在，亚美尼亚愿意讨论其继续驻扎的条件。
 
@@ -272,7 +296,7 @@
 
 帕什尼扬与普京会谈期间未讨论天然气价格问题
 
-![帕什尼扬与普京会谈期间未讨论天然气价格问题](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F05%2F25%2F306CaAhlOpjzHjD405onqjRb8aVT7Djbk9ua2r1p.webp&q=75)
+![帕什尼扬与普京会谈期间未讨论天然气价格问题](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F05%2F25%2F306CaAhlOpjzHjD405onqjRb8aVT7Djbk9ua2r1p.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬与俄罗斯总统弗拉基米尔.普京12月2日在莫斯科举行的会晤中未讨论天然气价格问题。
 
@@ -290,7 +314,7 @@
 
 帕什尼扬与普京谈及了亚美尼亚亲俄反对派人士的问题
 
-![帕什尼扬与普京谈及了亚美尼亚亲俄反对派人士的问题](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2FVBoHl23duAgRlFQsUZqLUMH3UGwS3pCFnYoIAa6l.webp&q=75)
+![帕什尼扬与普京谈及了亚美尼亚亲俄反对派人士的问题](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2FVBoHl23duAgRlFQsUZqLUMH3UGwS3pCFnYoIAa6l.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬周四表示，他在莫斯科与俄罗斯总统弗拉基米尔.普京的讨论中提到了亚美尼亚亲俄反对派的问题，但该话题并未进行广泛讨论。
 
@@ -308,7 +332,7 @@
 
 亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣
 
-![亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2F7jF2ze2t1pIP8XOx2OpyClZ4H79uTq4zhJoRqcF8.webp&q=75)
+![亚美尼亚对在哈萨克斯坦实施的核电站建设模式感兴趣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F03%2F7jF2ze2t1pIP8XOx2OpyClZ4H79uTq4zhJoRqcF8.webp&q=75)
 
 亚美尼亚对哈萨克斯坦的新核电站建设模式感兴趣。
 
@@ -332,7 +356,7 @@
 ---
 ## 普京认为俄罗斯是亚美尼亚的主要贸易和经济伙伴
 
-![普京认为俄罗斯是亚美尼亚的主要贸易和经济伙伴](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2F1NVqx0zObvUFe9RcaIDGX4MgD8t5RXTYDXlV8FDy.webp&q=75)
+![普京认为俄罗斯是亚美尼亚的主要贸易和经济伙伴](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2F1NVqx0zObvUFe9RcaIDGX4MgD8t5RXTYDXlV8FDy.webp&q=75)
 
 俄罗斯继续是亚美尼亚的主要贸易和经济伙伴。根据俄罗斯总统弗拉基米尔.普京提供的数据，去年两国贸易额达到约64亿美元。
 
@@ -356,7 +380,7 @@
 
 亚美尼亚加入欧盟的计划对俄罗斯构成挑战：普京对帕什尼扬说
 
-![亚美尼亚加入欧盟的计划对俄罗斯构成挑战：普京对帕什尼扬说](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2F2xnda5fcQPjZxoSy6MTsJBYebft8t7MrPdqjvRjG.webp&q=75)
+![亚美尼亚加入欧盟的计划对俄罗斯构成挑战：普京对帕什尼扬说](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2F2xnda5fcQPjZxoSy6MTsJBYebft8t7MrPdqjvRjG.webp&q=75)
 
 俄罗斯总统弗拉基米尔.普京认为亚美尼亚加入欧盟的计划对俄罗斯构成挑战，并强调同时加入欧盟和欧亚经济联盟的不可兼容性。
 
@@ -378,7 +402,7 @@
 
 亚美尼亚总理已抵达俄罗斯联邦：帕什尼扬-普京会晤将在克里姆林宫举行
 
-![亚美尼亚总理已抵达俄罗斯联邦：帕什尼扬-普京会晤将在克里姆林宫举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FZ8hQgkHg9HOqMN93ZK9vqKeQXMLvKp8DiTVH0gt7.webp&q=75)
+![亚美尼亚总理已抵达俄罗斯联邦：帕什尼扬-普京会晤将在克里姆林宫举行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FZ8hQgkHg9HOqMN93ZK9vqKeQXMLvKp8DiTVH0gt7.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬已抵达俄罗斯联邦进行工作访问。
 
@@ -402,7 +426,7 @@
 
 中国南方航空公司在埃里温-乌鲁木齐航线上推出国际通程中转服务
 
-![中国南方航空公司在埃里温-乌鲁木齐航线上推出国际通程中转服务](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FJgBoTPnhAI1aENQ207orOBp12f3rmz9Lrn2sNGxq.webp&q=75)
+![中国南方航空公司在埃里温-乌鲁木齐航线上推出国际通程中转服务](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FJgBoTPnhAI1aENQ207orOBp12f3rmz9Lrn2sNGxq.webp&q=75)
 
 中国南方航空公司在埃里温-乌鲁木齐航线上正式推出国际通程中转服务，使亚美尼亚与中国主要城市之间的出行更加便捷高效。
 
@@ -418,7 +442,7 @@
 
 德米特里.佩斯科夫详细说明了帕什尼扬-普京会晤将有什么议程
 
-![德米特里.佩斯科夫详细说明了帕什尼扬-普京会晤将有什么议程](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FlFXj2Rz8TblZ9Xzmxq70ciSuK3tyjc69af62rVrn.webp&q=75)
+![德米特里.佩斯科夫详细说明了帕什尼扬-普京会晤将有什么议程](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FlFXj2Rz8TblZ9Xzmxq70ciSuK3tyjc69af62rVrn.webp&q=75)
 
 俄罗斯总统新闻秘书德米特里.佩斯科夫详细介绍了亚美尼亚总理尼科尔.帕什尼扬与俄罗斯总统弗拉基米尔.普京12月2日会晤的议程。
 
@@ -432,7 +456,7 @@
 ---
 ## 阿雷尼的酿酒传统和瓦尔达瓦尔已被列入联合国教科文组织非物质文化遗产名录
 
-![阿雷尼的酿酒传统和瓦尔达瓦尔已被列入联合国教科文组织非物质文化遗产名录](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FjzVDWSHtfH2oSgXTn4GxnKycqdxmNcZ7Oqks1i9Y.webp&q=75)
+![阿雷尼的酿酒传统和瓦尔达瓦尔已被列入联合国教科文组织非物质文化遗产名录](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FjzVDWSHtfH2oSgXTn4GxnKycqdxmNcZ7Oqks1i9Y.webp&q=65)
 
 亚美尼亚提交的两项提名被列入联合国教科文组织人类非物质文化遗产代表作名录。它们是《阿雷尼社区酿酒传统》和《敬水与敬雨传统，蒂尔甘/瓦尔达瓦尔》。
 
@@ -480,7 +504,7 @@
 
 尼科尔.帕什尼扬已启程对俄罗斯联邦进行工作访问
 
-![尼科尔.帕什尼扬已启程对俄罗斯联邦进行工作访问](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2Fjq20WNmGOfoxr9T7GXovvTTgws9VYnem1ECuC1od.webp&q=75)
+![尼科尔.帕什尼扬已启程对俄罗斯联邦进行工作访问](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2Fjq20WNmGOfoxr9T7GXovvTTgws9VYnem1ECuC1od.webp&q=75)
 
 亚美尼亚共和国总理尼科尔.帕什尼扬已启程对俄罗斯联邦进行工作访问。
 
@@ -496,7 +520,7 @@
 
 美国总统签署关于亚美尼亚与阿塞拜疆之间冲突已经结束的宣言
 
-![美国总统签署关于亚美尼亚与阿塞拜疆之间冲突已经结束的宣言](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2F4qZa5IxSBxPkzS8nO3I1GmHwpbxuYraHAQ8gPhtf.webp&q=75)
+![美国总统签署关于亚美尼亚与阿塞拜疆之间冲突已经结束的宣言](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2F4qZa5IxSBxPkzS8nO3I1GmHwpbxuYraHAQ8gPhtf.webp&q=75)
 
 据俄罗斯国际文传电讯社报道，美国总统唐纳德.特朗普于12月1日签署宣言，宣布亚美尼亚与阿塞拜疆之间的冲突已经结束，从而使美国能够与双方发展贸易关系。
 
@@ -512,7 +536,7 @@
 
 特朗普在与阿利耶夫的会晤中谈及了TRIPP项目
 
-![特朗普在与阿利耶夫的会晤中谈及了TRIPP项目](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2F0OK8MzgwTg7Vjj7SxG2rO7qWEgdTa3pTY1DDTwUJ.webp&q=75)
+![特朗普在与阿利耶夫的会晤中谈及了TRIPP项目](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2F0OK8MzgwTg7Vjj7SxG2rO7qWEgdTa3pTY1DDTwUJ.webp&q=75)
 
 美国总统唐纳德.特朗普在白宫会见阿塞拜疆总统伊利哈姆.阿利耶夫时提到了“特朗普国际和平与繁荣之路”（TRIPP）项目。
 
@@ -540,7 +564,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 欧盟特别代表欢迎亚美尼亚和阿塞拜疆公民社会代表会议
 
-![欧盟特别代表欢迎亚美尼亚和阿塞拜疆公民社会代表会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2FeyrsNedee5OqfrGWVT31YFaBlqsKBuSIKP9Fbm5f.webp&q=75)
+![欧盟特别代表欢迎亚美尼亚和阿塞拜疆公民社会代表会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2FeyrsNedee5OqfrGWVT31YFaBlqsKBuSIKP9Fbm5f.webp&q=75)
 
 欧盟南高加索及格鲁吉亚危机问题特别代表玛格达莱娜.格罗诺对“和平之桥”倡议第五次会议表示欢迎，此次会议在迪利然汇聚了亚美尼亚和阿塞拜疆公民社会代表，她强调了会议对拉近两国社会距离的贡献。
 
@@ -554,7 +578,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 亚美尼亚副外长向伊朗外长介绍了南高加索地区的最新事态发展
 
-![亚美尼亚副外长向伊朗外长介绍了南高加索地区的最新事态发展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2FmGGt5zMjgaxWzJ2UmoT3WXoJ3PfdmIJksPBIeGqd.webp&q=75)
+![亚美尼亚副外长向伊朗外长介绍了南高加索地区的最新事态发展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2FmGGt5zMjgaxWzJ2UmoT3WXoJ3PfdmIJksPBIeGqd.webp&q=75)
 
 亚美尼亚外交与国际贸易部副部长瓦汉.科斯塔尼扬在德黑兰会见了伊朗外交部长阿巴斯.阿拉格齐。
 
@@ -574,7 +598,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 总理会见了“Teach For All”联合创始人兼首席执行官温迪.科普
 
-![总理会见了“Teach For All”联合创始人兼首席执行官温迪.科普](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2FnVDvbvsgUAtRVQ8IMkvk3kWrjIkkik8Hx2D9XrFa.webp&q=75)
+![总理会见了“Teach For All”联合创始人兼首席执行官温迪.科普](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2FnVDvbvsgUAtRVQ8IMkvk3kWrjIkkik8Hx2D9XrFa.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬接见了国际教育网络“Teach For All”联合创始人兼首席执行官温迪.科普。
 
@@ -592,7 +616,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 亚美尼亚副总理与科威特大使讨论扩大双边合作
 
-![亚美尼亚副总理与科威特大使讨论扩大双边合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2Fk6IKJcb3xDkD0ljaFLTkcA7MOgtdnAhYAPRWHz7D.webp&q=75)
+![亚美尼亚副总理与科威特大使讨论扩大双边合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2Fk6IKJcb3xDkD0ljaFLTkcA7MOgtdnAhYAPRWHz7D.webp&q=75)
 
 亚美尼亚副总理梅赫尔.格里戈良会见了科威特驻亚美尼亚大使穆罕默德.阿里.奥莱凡。
 
@@ -608,7 +632,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 亚美尼亚外长与伊朗大使讨论经济、基础设施和能源领域项目
 
-![亚美尼亚外长与伊朗大使讨论经济、基础设施和能源领域项目](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2FVzKWm69lzpGTQJjhgn8g5jSWFyYDUafuvBzB8vaS.webp&q=75)
+![亚美尼亚外长与伊朗大使讨论经济、基础设施和能源领域项目](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2FVzKWm69lzpGTQJjhgn8g5jSWFyYDUafuvBzB8vaS.webp&q=75)
 
 外交与国际贸易部长阿拉拉特.米尔佐扬会见了伊朗驻亚美尼亚大使哈利勒.希尔戈拉米。
 
@@ -626,7 +650,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 总理尼科尔.帕什尼扬在罗马尼亚国庆日“大统一日”之际，向罗马尼亚总统尼库绍尔.丹和总理卢卡.尼古列斯库致贺信。致丹总统的贺信内容如下：“我代表亚美尼亚共和国及我本人，在贵国国庆日‘大统一日’之际，向您和友好的罗马尼亚人民表示祝贺。我愉快地回忆起11月对罗马尼亚的访问，那是一次绝佳机会，得以讨论深化亚美尼亚与罗马尼亚多领域合作的问
 
-![帕什尼扬总理向罗马尼亚总统和总理致贺信](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2FPRPUJp51DuswZUzjsFS6i4m62loX8GnDIiAkPYUF.webp&q=75)
+![帕什尼扬总理向罗马尼亚总统和总理致贺信](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2FPRPUJp51DuswZUzjsFS6i4m62loX8GnDIiAkPYUF.webp&q=75)
 
 总理尼科尔.帕什尼扬在罗马尼亚国庆日“大统一日”之际，向罗马尼亚总统尼库绍尔.丹和总理卢卡.尼古列斯库致贺信。
 
@@ -642,35 +666,13 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 
 ---
-## 拉夫罗夫重申了俄罗斯本着真正盟友关系的精神加强与亚美尼亚关系的承诺
-
-拉夫罗夫重申了俄罗斯本着真正盟友关系的精神加强与亚美尼亚关系的承诺
-
-![拉夫罗夫重申了俄罗斯本着真正盟友关系的精神加强与亚美尼亚关系的承诺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F01%2FaKei5D9b2v3mpMZAkd0QFDHbbnMUl1sKCFSFDspb.webp&q=75)
-
-11月30日，俄罗斯外交部长谢尔盖.拉夫罗夫会见了即将结束在俄外交使命的亚美尼亚驻俄罗斯大使古尔根.阿尔谢尼扬。
-
-据“亚美尼亚通讯社”报道，俄罗斯外交部发布了这一消息。
-
-消息指出，俄罗斯外长强调了古尔根.阿尔谢尼扬大使在任期内基于落实双边协议对支持亚美尼亚-俄罗斯多边对话的个人贡献。
-
-拉夫罗夫重申了俄方的承诺：本着真正盟友关系的精神加强俄罗斯与亚美尼亚之间的合作。
-
-消息称：“莫斯科愿意在共同价值取向的基础上维持和发展两国人民之间的联系。作为高加索不可分割的一部分，俄罗斯继续关注建设一个和平与繁荣的地区。”
-
-自2024年8月起担任亚美尼亚驻俄罗斯大使的古尔根.阿尔谢尼扬，根据亚美尼亚总统瓦哈根.哈恰图良2026年11月20日的法令被召回。根据亚美尼亚总理尼科尔.帕什尼扬的推荐和总统瓦哈根·哈恰图良的法令，萨姆维尔.姆克尔强被任命为亚美尼亚驻俄罗斯大使。
-
-> 原文出處：[拉夫罗夫重申了俄罗斯本着真正盟友关系的精神加强与亚美尼亚关系的承诺](https://armenpress.am/zh/article/1267046)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
-
-
----
 ## 俄罗斯将军称驻亚美尼亚军事基地对维持莫斯科的地区影响力至关重要
 
 俄罗斯驻亚美尼亚军事基地对莫斯科维持其对亚美尼亚及更广泛地区的影响力至关重要。俄罗斯空降兵前参谋长兼第一副司令尼古拉.斯塔斯科夫中将在回应亚美尼亚总理尼科尔.帕什尼扬关于该军事基地的表态时谈及此事。“我们需要那个军事基地。否则，我们就不会把它部署在那里，因为这个方向对俄罗斯来说相当重要。我们一直认为，正应在南部那里设立一个军事基地。没有它，俄罗斯将不仅失去对亚美尼亚的影响力，
 
 俄罗斯将军称驻亚美尼亚军事基地对维持莫斯科的地区影响力至关重要
 
-![俄罗斯将军称驻亚美尼亚军事基地对维持莫斯科的地区影响力至关重要](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F30%2FjdasyEViYwa76ul6TP1w5ZmkJiMHHvHMR6x1qOeG.webp&q=75)
+![俄罗斯将军称驻亚美尼亚军事基地对维持莫斯科的地区影响力至关重要](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F30%2FjdasyEViYwa76ul6TP1w5ZmkJiMHHvHMR6x1qOeG.webp&q=75)
 
 俄罗斯驻亚美尼亚军事基地对莫斯科维持其对亚美尼亚及更广泛地区的影响力至关重要。
 
@@ -688,7 +690,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 亚美尼亚侨民事务高级专员扎雷·西纳尼扬表示，2025年亚美尼亚的归国侨民趋势处于正常水平。他指出，去年因“热点地区”局势影响，未出现大规模归国，但人员流动也未显著减少。"近年来，最大的增长发生在2022至2023年，这与俄乌冲突有关。去年，大多数归国者来自俄罗斯。这很自然，因为当地居住着大量亚美尼亚人。此外，他们在地理、心理和文化渊源上都与我们很接近
 
-![2025年，大多数返回亚美尼亚的归国者来自俄罗斯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F01%2F12%2FJSUBFsjJxOtojRDyDUmbPsb0bAQ0eRrrgl7pVHd2.webp&q=75)
+![2025年，大多数返回亚美尼亚的归国者来自俄罗斯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F01%2F12%2FJSUBFsjJxOtojRDyDUmbPsb0bAQ0eRrrgl7pVHd2.webp&q=75)
 
 亚美尼亚侨民事务高级专员扎雷·西纳尼扬表示，2025年亚美尼亚的归国侨民趋势处于正常水平。他指出，去年因“热点地区”局势影响，未出现大规模归国，但人员流动也未显著减少。
 
@@ -704,7 +706,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 ---
 ## 勒姆金研究所所长敦促将阿塞拜疆在卡拉巴赫的行动称为种族灭绝，并适用相关公约
 
-![勒姆金研究所所长敦促将阿塞拜疆在卡拉巴赫的行动称为种族灭绝，并适用相关公约](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstatic%2Fnews%2Fb%2F2024%2F04%2F1134238.jpg&q=75)
+![勒姆金研究所所长敦促将阿塞拜疆在卡拉巴赫的行动称为种族灭绝，并适用相关公约](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Fnews%2Fb%2F2024%2F04%2F1134238.jpg&q=75)
 
 埃里温，4月08日，阿尔门新闻媒体: 国际社会有必要采取明确的步骤对阿塞拜疆采取行动，因为像其总统阿里耶夫这样犯下种族灭绝罪行的独裁者，只有在有人强迫他们停止时才会停下来。
 
@@ -768,7 +770,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 独家报道：前国际刑事法院首席检察官路易斯•莫雷诺•奥坎波表示，纳戈尔诺-卡拉巴赫的逃亡是种族灭绝
 
-![独家报道：前国际刑事法院首席检察官路易斯•莫雷诺•奥坎波表示，纳戈尔诺-卡拉巴赫的逃亡是种族灭绝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstatic%2Fnews%2Fb%2F2023%2F11%2F1123809.jpg&q=75)
+![独家报道：前国际刑事法院首席检察官路易斯•莫雷诺•奥坎波表示，纳戈尔诺-卡拉巴赫的逃亡是种族灭绝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Fnews%2Fb%2F2023%2F11%2F1123809.jpg&q=75)
 
 布鲁塞尔，11月9日，阿尔门新闻媒体。国际刑事法院（ICC）前首席检察官路易斯•莫雷诺•奥坎波表示，各国故意忽视种族灭绝的风险，以逃避防止种族灭绝的义务。 奥坎波在接受“阿尔门新闻媒体”通诉社驻布鲁塞尔的记者采访时表示，阿塞拜疆袭击后，亚美尼亚人在纳戈尔诺-卡拉巴赫被迫流离失所，构成种族灭绝。 "奥坎波先生，8月7日，你向阿尔察赫共和国总统提供并发表了你的专业意见，认为封锁和完全围困阿尔察赫是种族灭绝。当时可以启动什么程序来防止即将到来的灾难？" "这份报告很重要，因为我们在公众舆论中提出了一个观点。然而，各国正在做一些令人着迷的事情，他们故意忽视种族灭绝的风险，以逃避防止种族灭绝的义务。我们基本上发现，各国都在努力避免使用种族灭绝这个词。甚至因为当美国国会收到这份报告并开始活动时，当时的美国国务院在没有提及种族灭绝的情况下表示，他们将在国际上保护纳戈尔诺-卡拉巴赫。但为时已晚。他们说，三天后阿利耶夫发动了袭击。" "你如何解读9月19日之后在纳戈尔诺-卡拉巴赫发生的事情？看起来，当许多人说种族灭绝时，他们只是想象一场大屠杀。但在几天内，超过十万人被迫离开了他们的家园，留下了一切。" "根据 《灭绝种族罪公约》 第2B条，这也是一种种族灭绝。 胡安•门德斯（Juan Mendes）的一份新报告称，10万人的离开表明了精神上的伤害。因此，这是另一种形式的种族灭绝，而不仅仅是杀戮。" "有哪些法律机制可以保障阿尔扎赫人民的权利？您认为根据国际规范恢复这些人民的权利有多现实？" "我认为目前重要的是法国正在推动这一点。我们应该争取尊重人民的权利，即使人民已经离开那个地区，他们仍然是土地和地方的所有者，因此他们的权利必须得到尊重。我认为另一个优先事项是恢复，释放人质。阿塞拜疆有53人在监狱里。问题是，国际法并不是说，如果有人偷了你的自行车，你可以去警察局和法院。不，没有这样的事。我们有国际法院，大概是为国家服务的，还有国际刑事法院，负责起诉个人。 释放这些人的法律程序尚不清楚，但我们应该在政治上发展这一程序。这就是为什么这次会议很重要。" "您如何评价国际社会的行为？哪些事情是国际社会本来可以做却没有做的，以及无为就导致了这样的结果？" "好的，这是一个问题，一个设计上的失败。因为世界上没有全球性的机构。基本上，唯一的全球性独立机构是国际刑事法院，仅此而已。这还不够。想象一下，一个国家只有一个法院，没有政府，没有政治制度。因此，亚美尼亚应该参与解决这个问题。这就是为什么这样的会议，与政治领导人讨论他们能做什么，并与欧盟和国际刑事法院阐明这是我们需要做的。亚美尼亚正在表明，不仅亚美尼亚面临风险，文明也面临风险，这就是为什么亚美尼亚人并不孤单。但亚美尼亚至关重要。亚美尼亚在世界各地有一个非常重要的社区，所以你们在那里拥有令人难以置信的力量，我们可以利用它。" "有些冲突比其他冲突更受关注，就好像所有的孩子都不是孩子，所有的女人都不是女人。你对这种二元性的解释是什么？" "媒体的关注时间只有6秒。这很正常。达尔富尔种族灭绝是媒体关注的焦点，然后是阿拉伯之春，然后是利比亚，叙利亚，俄罗斯，耶兹迪人，然后是罗兴亚人。总有一场新的冲突掩盖了前一场冲突的失败。这就是为什么今年我们谈论的话题是在2023年发生五次种族灭绝。现在是时候解决这个问题了。亚美尼亚社区和犹太社区如此广泛，这确实有助于改变这种情况。我理解这对亚美尼亚社区来说是一个非常困难的时刻，甚至有可能袭击亚美尼亚，但你必须明白，如果你停止战斗，你永远不会赢。所以，你必须继续战斗，你并不孤单。" 莉莉特•加斯帕里安
 
@@ -778,7 +780,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 ---
 ## 2025年亚美尼亚贫困率下降4.4个百分点
 
-![2025年亚美尼亚贫困率下降4.4个百分点](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F30%2FoCiVhWEOH1Nq0K1r06XcTIxEJnx4UQ71C4ucD2e7.webp&q=75)
+![2025年亚美尼亚贫困率下降4.4个百分点](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F30%2FoCiVhWEOH1Nq0K1r06XcTIxEJnx4UQ71C4ucD2e7.webp&q=75)
 
 亚美尼亚劳动与福利部长阿尔森.托罗相援引亚美尼亚统计委员会发布的数据表示，2025年亚美尼亚贫困率为17.3%，比2024年下降4.4个百分点。极端贫困率也下降了0.1个百分点，降至0.5%。
 
@@ -796,7 +798,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 2026年1月至10月亚美尼亚对外贸易额增长1.2%
 
-![2026年1月至10月亚美尼亚对外贸易额增长1.2%](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2F8cGW731kRuo1cLiHDCaCYU7zIPEWINfMdSd2122a.webp&q=75)
+![2026年1月至10月亚美尼亚对外贸易额增长1.2%](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2F8cGW731kRuo1cLiHDCaCYU7zIPEWINfMdSd2122a.webp&q=75)
 
 亚美尼亚统计委员会报告称，2026年1月至10月，亚美尼亚对外贸易额与去年同期相比增长1.2%，达到167.055亿美元。
 
@@ -814,41 +816,41 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 ---
 ## 亚美尼亚总理尼科尔.帕什尼扬与罗马尼亚总统尼库绍尔.丹的一对一会晤
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F1080%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FqDduiNdl6gLRf9mi7gBUx7H06zCrxSOGkmuN1Y81.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FqDduiNdl6gLRf9mi7gBUx7H06zCrxSOGkmuN1Y81.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fi69GcojdFdVcDvpTTWxWyRLXep9GnBlOlUHETgL8.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fi69GcojdFdVcDvpTTWxWyRLXep9GnBlOlUHETgL8.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FYvE36njxKWw8WxWU2KTEDfRMNRh4cbihPjmIBtIX.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FYvE36njxKWw8WxWU2KTEDfRMNRh4cbihPjmIBtIX.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FvDUTEzIrGU2FTiIy0c9ZQVPEOe2Bv3EiMeFk7CHq.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FvDUTEzIrGU2FTiIy0c9ZQVPEOe2Bv3EiMeFk7CHq.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FbmJHi7gkeckbd5G738Av73caIskPqw1eWsYPXNtZ.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FbmJHi7gkeckbd5G738Av73caIskPqw1eWsYPXNtZ.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fi1VquSHquea39ssLk9krlon8Barqqt9lvLQcozcG.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fi1VquSHquea39ssLk9krlon8Barqqt9lvLQcozcG.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fnblwmh5xOzvA3EE9C3l2wp64LIvoGmpZGTX5RjbS.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fnblwmh5xOzvA3EE9C3l2wp64LIvoGmpZGTX5RjbS.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2F8xmErnDzMtZGhI7y17QkZDMVxxtkLQKle35j2cG8.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2F8xmErnDzMtZGhI7y17QkZDMVxxtkLQKle35j2cG8.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FCeOhbrVrqwFPAJdfdSTizQFXANO6VvONKUaVSBDj.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FCeOhbrVrqwFPAJdfdSTizQFXANO6VvONKUaVSBDj.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2Ff4ohWRhFdXu0HEZd5LSA2zaZT22YHFRv5SHS5tsB.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2Ff4ohWRhFdXu0HEZd5LSA2zaZT22YHFRv5SHS5tsB.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2F9dsyCk7pbGTCPO770ZglGxvIkWo5peQ20P1BqlWr.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2F9dsyCk7pbGTCPO770ZglGxvIkWo5peQ20P1BqlWr.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FKOAX35dbSJYSjo0IzsCvnabIJxgwB8BQBOja5Lba.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FKOAX35dbSJYSjo0IzsCvnabIJxgwB8BQBOja5Lba.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FEpO8bDpWUgaMGIrPIp8CNa5i552SPQnfzSpBFs1t.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FEpO8bDpWUgaMGIrPIp8CNa5i552SPQnfzSpBFs1t.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FQNiWqbxLPiqKeRrEFjxHTHSGFPTxOu9UjPo18d5a.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FQNiWqbxLPiqKeRrEFjxHTHSGFPTxOu9UjPo18d5a.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2F6w5n9JpHK4zYFRghv9Om3XpX0VwSS0l33SSkpE4A.webp&q=50)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2F6w5n9JpHK4zYFRghv9Om3XpX0VwSS0l33SSkpE4A.webp&q=25)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FhrXcgdyP6kdF5lX8JiH9UXRSdVmzOjsE5zpHh1PA.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FhrXcgdyP6kdF5lX8JiH9UXRSdVmzOjsE5zpHh1PA.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FWmMi2RDd1bgDs4uFla2USUb1ReETaypCcZmlJH7n.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FWmMi2RDd1bgDs4uFla2USUb1ReETaypCcZmlJH7n.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FzSnWDJu6mrMpBFqazqxBHnis1p0Kpiu3qvxVSG4F.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FzSnWDJu6mrMpBFqazqxBHnis1p0Kpiu3qvxVSG4F.webp&q=65)
 
 亚美尼亚总理尼科尔.帕什尼扬与罗马尼亚总统尼库绍尔.丹的一对一会晤
 
@@ -858,17 +860,17 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 ---
 ## 由亚美尼亚总理率领的代表团抵达罗马尼亚
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F1080%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FzXtNDvDPtTw38LWYecB3ig0Y2vgFrqnBPmZqCpmE.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FzXtNDvDPtTw38LWYecB3ig0Y2vgFrqnBPmZqCpmE.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FxEtd4YVVzqncAxGDgYuSIqufWot7WAcgNr8DGCkx.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FxEtd4YVVzqncAxGDgYuSIqufWot7WAcgNr8DGCkx.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FUdSnH8dMVtHdzdRBhWq17JwTLhFGlME4a4QL3wL1.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FUdSnH8dMVtHdzdRBhWq17JwTLhFGlME4a4QL3wL1.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FOOj1tQNdpqjcWezvwu0HRM7zUYPnnq8rVQGnNN2Y.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FOOj1tQNdpqjcWezvwu0HRM7zUYPnnq8rVQGnNN2Y.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FmIqUPIPtfTukeKglUIokv1Xf6yhlJCetQRWzpNh8.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FmIqUPIPtfTukeKglUIokv1Xf6yhlJCetQRWzpNh8.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fa9AKKVBQRiyMwZbjfpfYRW4izFyc3msumYmNDz09.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fa9AKKVBQRiyMwZbjfpfYRW4izFyc3msumYmNDz09.webp&q=75)
 
 > 原文出處：[由亚美尼亚总理率领的代表团抵达罗马尼亚](https://armenpress.am/zh/article/1266439)｜授權：版權屬亞美尼亞通訊社（ARMENPRESS）所有
 
@@ -876,95 +878,95 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 ---
 ## 2026年塔拉勒王子人类发展国际奖颁奖典礼
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F1080%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FFMLYn88Jo6nSdq4faWWL8Blk82GRUN0oQ5awTeuZ.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FFMLYn88Jo6nSdq4faWWL8Blk82GRUN0oQ5awTeuZ.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F7hvLI5t3oRcR3EsDyfNo2DqJGyTrtwezbEBC7W7M.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F7hvLI5t3oRcR3EsDyfNo2DqJGyTrtwezbEBC7W7M.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FGQwGljR52qfFmv3ITttFdSB6xOYDJ3rcpE6LuLBL.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FGQwGljR52qfFmv3ITttFdSB6xOYDJ3rcpE6LuLBL.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F8QxL0IIi82oiZX1GEm4cWnmhGK5bhVXHUOBPycL7.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F8QxL0IIi82oiZX1GEm4cWnmhGK5bhVXHUOBPycL7.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FbCxZ5q4co90ijxBnwSaOV3XLpyxRauu1ZKhMfQGY.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FbCxZ5q4co90ijxBnwSaOV3XLpyxRauu1ZKhMfQGY.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FlgOPuKGsLQU2yaPjQAY2wwcneo9DfgZyw2ybA1QY.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FlgOPuKGsLQU2yaPjQAY2wwcneo9DfgZyw2ybA1QY.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FTfFyWmen9gYqJ3P4N1zPXn7SNVwlK0fBt0Ldk7NK.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FTfFyWmen9gYqJ3P4N1zPXn7SNVwlK0fBt0Ldk7NK.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FjZfqaD3vgzFMm37BqHLjdqgUzieMWgdd3zGRm7In.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FjZfqaD3vgzFMm37BqHLjdqgUzieMWgdd3zGRm7In.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FMGGk3q8sese2E4gHR7OKsbsIo19zZHDQvoIxGkjp.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FMGGk3q8sese2E4gHR7OKsbsIo19zZHDQvoIxGkjp.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FpyJrXcVg6ufpyIbIW676Hdv209v0IojPw3j5Pmx8.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FpyJrXcVg6ufpyIbIW676Hdv209v0IojPw3j5Pmx8.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FdCX7jZTrYD6DgmbglWHt6ZnWTed25qgMqWpETxuI.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FdCX7jZTrYD6DgmbglWHt6ZnWTed25qgMqWpETxuI.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FtgnmjrGqvQxcdgPol523IZzTETDy34vNSf3COzFM.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FtgnmjrGqvQxcdgPol523IZzTETDy34vNSf3COzFM.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FoVc40phxNVCAMgbFz2f8axC76tT3gp60HAyT3fWt.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FoVc40phxNVCAMgbFz2f8axC76tT3gp60HAyT3fWt.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVPbtIUhDp0UjWszC7UancW9kPqyhY89sKVdQIfXH.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVPbtIUhDp0UjWszC7UancW9kPqyhY89sKVdQIfXH.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FHH99l8CacafJTIWZL8AIDTK7HZZG3wzZh9pyUVEw.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FHH99l8CacafJTIWZL8AIDTK7HZZG3wzZh9pyUVEw.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FyrDtN6Ymzs78UcQ5ljEt9BdEdFIS9tkmpg7Cmbm6.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FyrDtN6Ymzs78UcQ5ljEt9BdEdFIS9tkmpg7Cmbm6.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FXLef5rAwRZAkwXaZFM3ckQTH8rZkKDhPwp6jGHFs.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FXLef5rAwRZAkwXaZFM3ckQTH8rZkKDhPwp6jGHFs.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FbCGpyvB6DoDDceJ3zMPBr8yLZOqfFh5pijyvZUnY.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FbCGpyvB6DoDDceJ3zMPBr8yLZOqfFh5pijyvZUnY.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FAMAGVaJCAiW4H7qr50OzbUqkcUUdEYa3c0itZrXL.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FAMAGVaJCAiW4H7qr50OzbUqkcUUdEYa3c0itZrXL.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FkfNY8fUocCFZ35LrBlvRyemIrtoLRa6Hz9lxrs59.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FkfNY8fUocCFZ35LrBlvRyemIrtoLRa6Hz9lxrs59.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FWg5OeRHiyhqnnx22ZnR1OctzeySg5isYLTdrG0Jw.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FWg5OeRHiyhqnnx22ZnR1OctzeySg5isYLTdrG0Jw.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FHMze29SNwCQDU6pDz2kvGrmOMNrE3JEJ0b9AW5Xg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FHMze29SNwCQDU6pDz2kvGrmOMNrE3JEJ0b9AW5Xg.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F8BVIA6PxxC5kpxYtYRsHcOj14FcDeGt9tIzOdS4l.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F8BVIA6PxxC5kpxYtYRsHcOj14FcDeGt9tIzOdS4l.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVgxBx2mqVM4OV4AXg0SL7CHclXyO7Ci9V3h5RGdy.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVgxBx2mqVM4OV4AXg0SL7CHclXyO7Ci9V3h5RGdy.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F2nLcCgGQbvhwwsfWqalwUmUUC6vF9LqzkB3Kgeb6.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F2nLcCgGQbvhwwsfWqalwUmUUC6vF9LqzkB3Kgeb6.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FzANex03aRNCQjhCUONYu8QPMtZwj7aB3sKpaXPT4.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FzANex03aRNCQjhCUONYu8QPMtZwj7aB3sKpaXPT4.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FM0S3W9ZfUeNgJrOw0iEfXwpspT9OAM2fhw3zFb1i.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FM0S3W9ZfUeNgJrOw0iEfXwpspT9OAM2fhw3zFb1i.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FjB51RCdfZFHCLxtg0Vpb6h4iDegAHkH1w37koJXX.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FjB51RCdfZFHCLxtg0Vpb6h4iDegAHkH1w37koJXX.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FiHQ7aoMck4MG2FnFKCj0U4n8QrIbIsymFZ3tx7va.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FiHQ7aoMck4MG2FnFKCj0U4n8QrIbIsymFZ3tx7va.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FI8kFowfZdydXeCldRvpg8QaHJoLyAixHkHg4W0pG.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FI8kFowfZdydXeCldRvpg8QaHJoLyAixHkHg4W0pG.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F4dcgA4xXw4PBc8stUSddF5lvRMdDmY52DRJXQGS6.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F4dcgA4xXw4PBc8stUSddF5lvRMdDmY52DRJXQGS6.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F71uPpR7oIJQtoTmjcquYLohvd3hpwcIzIxb2FQrA.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F71uPpR7oIJQtoTmjcquYLohvd3hpwcIzIxb2FQrA.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fs1qpETndel5dmVKTz1WGGbSyIw7HqpKeV0Zb0pE0.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fs1qpETndel5dmVKTz1WGGbSyIw7HqpKeV0Zb0pE0.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVZmQIywKwcMAJtqSwSV6i8svAM5Bm9343rAa8Nou.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FVZmQIywKwcMAJtqSwSV6i8svAM5Bm9343rAa8Nou.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FRg13SFm75ArwAtNfoMmWoBBoGIjs6K06doeisfhZ.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FRg13SFm75ArwAtNfoMmWoBBoGIjs6K06doeisfhZ.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FmjS6jJi4RJUVCwca4E9dx0PVDA0fnVw8mbzs8bqk.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FmjS6jJi4RJUVCwca4E9dx0PVDA0fnVw8mbzs8bqk.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FdbkmYUhwtmWDofa3eTMkVMGyrRVSYfBlzqbMOXFS.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FdbkmYUhwtmWDofa3eTMkVMGyrRVSYfBlzqbMOXFS.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F1XXyoH9SS9ERpkCCD3DbVMAwcRZtWRpqGIkJDrLn.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F1XXyoH9SS9ERpkCCD3DbVMAwcRZtWRpqGIkJDrLn.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FJmSBM0bXbksXRQMTCwUIHeKKg7mr1nY9isSSIBey.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FJmSBM0bXbksXRQMTCwUIHeKKg7mr1nY9isSSIBey.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fi0UuOW2RZiv8OphUjUWOKZDcAKepyKjRZ9vpg61X.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fi0UuOW2RZiv8OphUjUWOKZDcAKepyKjRZ9vpg61X.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FAmdhza3DA8LeTXh9g1mSlRAIEsFkrB97H0Ay5bkI.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FAmdhza3DA8LeTXh9g1mSlRAIEsFkrB97H0Ay5bkI.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F4200zZxkwidhsvaq3mGlQqVbfb1ALVH2Y3jd1we1.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2F4200zZxkwidhsvaq3mGlQqVbfb1ALVH2Y3jd1we1.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fiy2rN67Ju2uMuTffu6u6CIuSnooCZeKGT1NcllPv.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2Fiy2rN67Ju2uMuTffu6u6CIuSnooCZeKGT1NcllPv.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FOpRbNivr2QZsuTdQYvloPjenpgxLOZqVK6RE7h9U.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FOpRbNivr2QZsuTdQYvloPjenpgxLOZqVK6RE7h9U.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F720%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FDfqlA51hfYbXRg4xB5oKekum46i8Vj7z6aOdoSRW.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F29%2FDfqlA51hfYbXRg4xB5oKekum46i8Vj7z6aOdoSRW.webp&q=75)
 
 2026年塔拉勒王子人类发展国际奖颁奖典礼
 
@@ -996,7 +998,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 
 在2026年世界机器人奥林匹克（WRO）国际公开锦标赛中，“久姆里”发展实验室（GDL）团队夺得欧洲和世界冠军头衔。亚美尼亚青年创新者在“未来创新者”（Future Innovators）类别高年龄组中凭借一款促进无障碍和教育的新颖机器人取得了这一成功。教育类非政府组织Contests Lab联合创始人兼赛事经理安吉拉·巴尔塔
 
-![亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FFTdQ3KCeldVt66WJFNrmoY65BS6VT616Khi4cnvG.webp&q=75)
+![亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FFTdQ3KCeldVt66WJFNrmoY65BS6VT616Khi4cnvG.webp&q=75)
 
 在2026年世界机器人奥林匹克（WRO）国际公开锦标赛中，“久姆里”发展实验室（GDL）团队夺得欧洲和世界冠军头衔。亚美尼亚青年创新者在“未来创新者”（Future Innovators）类别高年龄组中凭借一款促进无障碍和教育的新颖机器人取得了这一成功。
 
@@ -1024,7 +1026,7 @@ TRIPP是一个过境和基础设施项目，旨在通过亚美尼亚领土确保
 ---
 ## 英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者
 
-![英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2Fka3TVtHoDC6oAdQasOskgOmpx1mrxNnAPk58Ho8y.webp&q=75)
+![英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2Fka3TVtHoDC6oAdQasOskgOmpx1mrxNnAPk58Ho8y.webp&q=75)
 
 英伟达创始人兼首席执行官黄仁勋在柏林举行的英伟达GTC（GPU Technology Conference）上发表演讲，讨论了人工智能基础设施的扩展以及新型云公司在这一进程中的作用。Firebird代表团也出席了会议。
 
@@ -1044,7 +1046,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 ---
 ## 《阿耳忒弥斯二号》登月任务的宇航员将在第八届斯塔尔慕斯节日期间发表演讲
 
-![《阿耳忒弥斯二号》登月任务的宇航员将在第八届斯塔尔慕斯节日期间发表演讲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F13%2F3ls6pdA91wmwhxQaHTCacx4bEQYJwp08xFIESgUD.webp&q=75)
+![《阿耳忒弥斯二号》登月任务的宇航员将在第八届斯塔尔慕斯节日期间发表演讲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F13%2F3ls6pdA91wmwhxQaHTCacx4bEQYJwp08xFIESgUD.webp&q=75)
 
 美国宇航局最新月球任务，历史性的《阿耳忒弥斯二号》任务的两名成员美国宇航员维克多.格洛弗和加拿大宇航员杰里米.汉森将作为演讲嘉宾出席第八届斯塔尔慕斯（Starmus）节日。
 
@@ -1066,7 +1068,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 亚美尼亚冻结成员资格后称重返集安组织已无可能
 
-![亚美尼亚冻结成员资格后称重返集安组织已无可能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F11%2FqoRRh18DxqmE61Zw6s6vzM1kXI64Bd5g3tXU8rPK.webp&q=75)
+![亚美尼亚冻结成员资格后称重返集安组织已无可能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F11%2FqoRRh18DxqmE61Zw6s6vzM1kXI64Bd5g3tXU8rPK.webp&q=75)
 
 亚美尼亚冻结其在集体安全条约组织的参与已有数年，且看不到回返之路。
 
@@ -1082,7 +1084,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 ---
 ## 研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性
 
-![研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F07%2F27%2FFI7WdI5QluOG2pbnQfMjYD22VuRaZdvwXMvTSE5e.webp&q=75)
+![研究表明，女性每周投入44至49小时用于家庭照料，工作时间多于男性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F07%2F27%2FFI7WdI5QluOG2pbnQfMjYD22VuRaZdvwXMvTSE5e.webp&q=75)
 
 在亚美尼亚，女性每周用于工作的时间多于男性。女性因承担家务劳动，在体力上比男性负担更重。由《亚美尼亚》咨询公司受联合国人口基金亚美尼亚办事处委托、英国资助进行的研究显示，女性平均每周花费15.3小时用于家务劳动，如做饭、打扫、洗衣，并花费8.6小时用于照看子女、老一辈人等。
 
@@ -1106,7 +1108,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 ---
 ## 重启区域互联互通需要开展极其周密且细致的工作——专家
 
-![重启区域互联互通需要开展极其周密且细致的工作——专家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2025%2F11%2F19%2FlcBFZ21PAy9aKPbphc60L85fS3Uq03OcbrzEMBEC.webp&q=75)
+![重启区域互联互通需要开展极其周密且细致的工作——专家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2025%2F11%2F19%2FlcBFZ21PAy9aKPbphc60L85fS3Uq03OcbrzEMBEC.webp&q=75)
 
 重启南高加索地区的互联互通并协调所有区域国家的利益，需要开展极其周密且细致的工作。
 
@@ -1126,7 +1128,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 ---
 ## 专家表示，亚美尼亚需要为“和平十字路口”倡议争取更大的国际认可
 
-![专家表示，亚美尼亚需要为“和平十字路口”倡议争取更大的国际认可](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2024%2F12%2F23%2FLEsLzaYllFCVIIeKUA0O61uY2aHcyZl4J9VilupU.webp&q=75)
+![专家表示，亚美尼亚需要为“和平十字路口”倡议争取更大的国际认可](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2024%2F12%2F23%2FLEsLzaYllFCVIIeKUA0O61uY2aHcyZl4J9VilupU.webp&q=75)
 
 埃里温，12月24日，阿尔门新闻媒体: 2024年，南高加索地区的局势始终存在某种程度的不确定性。这种不确定性仍然存在，甚至在某些方面可能有所增加。这主要与亚美尼亚和阿塞拜疆关系正常化的现实以及格鲁吉亚正在发生的进程有关。
 
@@ -1156,7 +1158,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 我们仍然是集体安全条约组织的成员，但我们不想成为一个不起作用的机制的一部分——阿拉拉特·米尔佐扬
 
-![我们仍然是集体安全条约组织的成员，但我们不想成为一个不起作用的机制的一部分——阿拉拉特·米尔佐扬](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstatic%2Fnews%2Fb%2F2024%2F04%2F1136070.jpg&q=75)
+![我们仍然是集体安全条约组织的成员，但我们不想成为一个不起作用的机制的一部分——阿拉拉特·米尔佐扬](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Fnews%2Fb%2F2024%2F04%2F1136070.jpg&q=75)
 
 埃里温，4月30日，阿尔门新闻媒体: 亚美尼亚外交部长阿拉拉特·米尔佐扬强调，集体安全条约组织的机制必须运作，亚美尼亚不想成为一个不起作用的机制的一部分。据阿尔门新闻媒体报道，米尔佐扬在接受半岛电视台采访时发表了这番讲话。
 
@@ -1170,7 +1172,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 在10月24日于马耳他举行的“2026年少年欧洲歌唱大赛”国际歌曲比赛中，亚美尼亚代表娜蕾凭借歌曲《BOO!》夺冠。据“亚美尼亚通讯社”报道，西班牙获得第二名，法国获得第三名。观众通过在JESC.tv上在线投票帮助决定获胜者，最多可为三首歌曲投票。在评审团投票中，亚美尼亚分别获得塞浦路斯和阿尔巴尼亚各12分，荷兰和圣马力诺各10分，葡萄牙3
 
-![亚美尼亚赢得2026年少年欧洲歌唱大赛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F25%2Fenr8dgji2YmLqbsA7HgFRN1npFPXbAEGpZXJLZG0.webp&q=75)
+![亚美尼亚赢得2026年少年欧洲歌唱大赛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F25%2Fenr8dgji2YmLqbsA7HgFRN1npFPXbAEGpZXJLZG0.webp&q=75)
 
 在10月24日于马耳他举行的“2026年少年欧洲歌唱大赛”国际歌曲比赛中，亚美尼亚代表娜蕾凭借歌曲《BOO!》夺冠。
 
@@ -1190,7 +1192,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 亚美尼亚总理与联合国教科文组织总干事举行了会晤
 
-![亚美尼亚总理与联合国教科文组织总干事举行了会晤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F16%2Feueyw5c0SgO6zB6Uaxr40B1SgE8hNuAGnX9HneYC.webp&q=75)
+![亚美尼亚总理与联合国教科文组织总干事举行了会晤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F16%2Feueyw5c0SgO6zB6Uaxr40B1SgE8hNuAGnX9HneYC.webp&q=75)
 
 亚美尼亚总理尼科尔.帕什尼扬会见了联合国教科文组织总干事哈立德.阿纳尼。
 
@@ -1208,7 +1210,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 总理与独联体国家元首一起参观民族文化和美食节
 
-![总理与独联体国家元首一起参观民族文化和美食节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F08%2FVMMfWfyfUt7zQdoK5ZEwVRBOv7gw3Gf7djkOmNI1.webp&q=75)
+![总理与独联体国家元首一起参观民族文化和美食节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F08%2FVMMfWfyfUt7zQdoK5ZEwVRBOv7gw3Gf7djkOmNI1.webp&q=75)
 
 总理尼科尔.帕什尼扬与独联体国家领导人一起参观了土库曼斯坦的阿瓦扎国家旅游区。
 
@@ -1228,7 +1230,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 体操运动员亚瑟.达夫特扬成为世界锦标赛双料冠军
 
-![体操运动员亚瑟.达夫特扬成为世界锦标赛双料冠军](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F25%2FgS44XiYFFExHPqDeGQ6oshG8cy8stqfOaqW000o4.webp&q=75)
+![体操运动员亚瑟.达夫特扬成为世界锦标赛双料冠军](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F25%2FgS44XiYFFExHPqDeGQ6oshG8cy8stqfOaqW000o4.webp&q=75)
 
 亚美尼亚体操队成员亚瑟.达夫特扬成为世界锦标赛双料冠军。
 
@@ -1244,7 +1246,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 亚美尼亚选手哈姆莱特.马努基扬在世界艺术体操锦标赛上夺金
 
-![亚美尼亚选手哈姆莱特.马努基扬在世界艺术体操锦标赛上夺金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F24%2FO3rU1xx7ItdggcH4PUaoBiTK19PiEsiAUkYc4T4e.webp&q=75)
+![亚美尼亚选手哈姆莱特.马努基扬在世界艺术体操锦标赛上夺金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F24%2FO3rU1xx7ItdggcH4PUaoBiTK19PiEsiAUkYc4T4e.webp&q=75)
 
 亚美尼亚国家体操队运动员哈姆莱特.马努基扬在荷兰鹿特丹举行的世界艺术体操锦标赛鞍马决赛中夺得金牌。
 
@@ -1262,7 +1264,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 亚美尼亚体操运动员在巴黎“世界挑战杯”上夺得金牌和银牌
 
-![亚美尼亚体操运动员在巴黎“世界挑战杯”上夺得金牌和银牌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F09%2F28%2FPW4a8J3Ugb1RL9QKWTs90xQdxOJkhqq3qGQLl11M.webp&q=75)
+![亚美尼亚体操运动员在巴黎“世界挑战杯”上夺得金牌和银牌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F09%2F28%2FPW4a8J3Ugb1RL9QKWTs90xQdxOJkhqq3qGQLl11M.webp&q=75)
 
 亚美尼亚国家体操队队员在“世界挑战杯”下一阶段比赛中夺得金牌和银牌。
 
@@ -1278,7 +1280,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 
 14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森
 
-![14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F19%2FxW9sfF16zo3SOQ4LPmcAOP4Vr604ndshERIanwTQ.webp&q=75)
+![14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F19%2FxW9sfF16zo3SOQ4LPmcAOP4Vr604ndshERIanwTQ.webp&q=75)
 
 亚美尼亚国际象棋联合会在一份新闻稿中表示，14岁的国际棋联大师、亚美尼亚棋手蒂格兰.汉巴尔祖米扬在8月18日举行的“Titled Tuesday”网络国际象棋锦标赛中击败了世界排名第一的棋手马格努斯.卡尔森。
 
@@ -1290,7 +1292,7 @@ Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第
 ---
 ## 中国驻亚美尼亚大使馆举办“汉语学习暨教学奖”颁奖仪式
 
-![中国驻亚美尼亚大使馆举办“汉语学习暨教学奖”颁奖仪式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FSCPZCHpuKZc5O8Yyz9aC07WYjl38daLJDcQNIs3c.webp&q=75)
+![中国驻亚美尼亚大使馆举办“汉语学习暨教学奖”颁奖仪式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F25%2FSCPZCHpuKZc5O8Yyz9aC07WYjl38daLJDcQNIs3c.webp&q=75)
 
 在学习中文和中文教学方面取得突出进步和成绩的中小学生、大学生、教师和讲师获得了助学金和荣誉证书。
 

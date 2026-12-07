@@ -1,10 +1,10 @@
-## Malaysia resumes search for missing flight MH370
+## Malaysia confirms MH370 search has resumed
 
 *2026-12-07*
 
-The search for the Malaysian flight which went missing 13 years ago will be held over a period of 60 days.
+The search for the flight, which went missing 13 years ago, will be held over a period of 60 days. It is being carried out a private US and UK-based firm with the understanding of the Malaysian government.
 
-> 原文出處：[Malaysia resumes search for missing flight MH370](https://www.dw.com/en/malaysia-resumes-search-for-missing-flight-mh370/a-80155166?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Malaysia confirms MH370 search has resumed](https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

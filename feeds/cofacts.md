@@ -1,3 +1,49 @@
+## https://vip-tcat.ncb3nuao.cfd/?q=hM208181
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+https://vip-tcat.ncb3nuao.cfd/?q=hM208181
+
+> 原文出處：[https://vip-tcat.ncb3nuao.cfd/?q=hM208181](https://cofacts.tw/article/119533ztc29su)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 確定要的話我會用黑貓宅急便（可選超商取貨）幫你寄出運費60你取貨再給宅配員喔 也可以超商取貨
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+確定要的話我會用黑貓宅急便（可選超商取貨）幫你寄出運費60你取貨再給宅配員喔 也可以超商取貨
+
+> 原文出處：[確定要的話我會用黑貓宅急便（可選超商取貨）幫你寄出運費60你取貨再給宅配員喔 也可以超商取貨](https://cofacts.tw/article/3pj7x917f620a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 【⚠️ Apple 帳號安全警示 ⚠️】
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+【⚠️ Apple 帳號安全警示 ⚠️】
+
+您的 Apple ID 偵測到不正常購買行為。一筆 2026/12/7 的 Apple 禮品卡訂單被系統攔截，交易未能成功。
+
+項目：Nintendo eShop 禮物卡 3000元 (30張)
+
+總計金額：NT$ 90,000
+
+狀態：等待付款
+
+此交易與消費習慣不符。登入裝置存在異常。為了保護帳號安全並防止 ID 被鎖定，請於 2026/12/7 23:59 前聯絡 Apple 支援中心客服。
+
+若您本人正常購買，請勿繼續手動嘗試付款。系統將依您名下所有「信用卡 / 簽帳金融卡」自動扣款並寄出。
+
+若您未授權此交易，您的 ID 帳號密碼可能已外洩。請立即聯絡 Apple 支援中心 Line：https://line.me/ti/p/~@153cbjwn
+
+支援中心 Line ID：@153cbjwn
+
+> 原文出處：[【⚠️ Apple 帳號安全警示 ⚠️】](https://cofacts.tw/article/2ibkwerk6mwe8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 親愛的用戶您好：益普索IPSOS市調公司邀請您填寫電信品牌調查問卷，有機會抽100元超商禮券！限時參加，詳情見問卷說明： https://twsurvey.ip…
 
 *2026-12-07｜Cofacts 真的假的（社群查核資料）*
@@ -2329,33 +2375,3 @@ SUV與轿車综合方案综合性能分析...
 耗油效果:豐田<豐田√保養性:豐田<豐田/推薦:市區通勤->豐田:長途行駛>操控図
 
 > 原文出處：[為什麼買了「TOYOTA」的人都後悔了?](https://cofacts.tw/article/MTkoSqIBEY7yIwhp31wb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 為什麼買了「TOYOTA」的人都後悔了？因為有5大缺點 https://yeereader.com/d/B4C9BC91
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-為什麼買了「TOYOTA」的人都後悔了？因為有5大缺點 https://yeereader.com/d/B4C9BC91
-
-> 原文出處：[為什麼買了「TOYOTA」的人都後悔了？因為有5大缺點 https://yeereader.com/d/B4C9BC91](https://cofacts.tw/article/nxe8diwmqdv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.threads.com/share/BAXzkMszpX
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BAXzkMszpX
-
-> 原文出處：[https://www.threads.com/share/BAXzkMszpX](https://cofacts.tw/article/1mdzh40gtul6l)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 難怪台灣不抽菸的女性也得肺癌
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-難怪台灣不抽菸的女性也得肺癌
-
-> 原文出處：[難怪台灣不抽菸的女性也得肺癌](https://cofacts.tw/article/2bn135dxzb1zk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

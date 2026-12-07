@@ -78,15 +78,35 @@
 
 
 ---
-## https://montsame.mn/cn/article/E5B_arPuV6GQUm2qa0gDw
+## 将扩大蒙土医疗卫生领域合作
 
-> 原文出處：[https://montsame.mn/cn/article/E5B_arPuV6GQUm2qa0gDw](https://montsame.mn/cn/article/E5B_arPuV6GQUm2qa0gDw)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fshare-image%3Fv%3D3%26src%3Dhttps%253A%252F%252Fmontsame.next.erxes.io%252Fgateway%252Fread-file%253Fkey%253Derxes-saas%25252FCZFOXUJIrQ2j7HmdkhKKNUntitled.png&q=75)
+
+蒙通社乌兰巴托12月7日电， 蒙古国卫生部国务秘书纳·额尔登巴亚尔于12月3日至6日在土耳其安塔利亚市出席了“第4届国际传统与补充医学大会”暨“第18届欧洲整合医学大会。
+
+此次活动由土耳其共和国卫生部主办，并在土耳其第一夫人埃米内·埃尔多安女士的支持下举行。来自全球20多个国家的代表出席了 会议，围绕传统医学、补充医学领域的国际经验、科研合作以及创新方法和技术进行了讨论。
+
+蒙古国卫生部国务秘书纳·额尔登巴亚尔出席了大会开幕式并致辞。此外，他还会见土耳其卫生部副部长努鲁拉·奥库穆什，就扩大两国医疗卫生健康领域合作问题交换了意见。蒙古国驻土耳其大使奥·拉瓦格苏荣参加了此次会见。
+
+会见中，双方就两国政府签署的《卫生与医科领域合作协议》的落实情况进行了讨论，并商定，提升医生及医疗专业人员的知识水平和技能，以及近期启动为因特定诊断类疾病而需要赴土耳其接受治疗的蒙古国公民提供优惠待遇等事项。
+
+会见结尾，蒙古国药品和医疗器械监督管理局与土耳其相关机构签署了合作谅解备忘录。双方强调，为了落实该谅解备忘录，有必要围绕各合作领域制定具体行动计划，并建立监督合作执行情况的机制。
+
+> 原文出處：[将扩大蒙土医疗卫生领域合作](https://montsame.mn/cn/article/E5B_arPuV6GQUm2qa0gDw)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
-## https://montsame.mn/cn/article/9aJtmftdIT0CWdXdhLP2z
+## 今年出口商品及原材料总额超过201亿美元
 
-> 原文出處：[https://montsame.mn/cn/article/9aJtmftdIT0CWdXdhLP2z](https://montsame.mn/cn/article/9aJtmftdIT0CWdXdhLP2z)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fshare-image%3Fv%3D3%26src%3Dhttps%253A%252F%252Fmontsame.next.erxes.io%252Fgateway%252Fread-file%253Fkey%253Derxes-saas%25252FkSWRYLVmNAuf8xQ7IPb1Cexport.png&q=75)
+
+今年出口商品及原材料总额超过201亿美元
+
+> 原文出處：[今年出口商品及原材料总额超过201亿美元](https://montsame.mn/cn/article/9aJtmftdIT0CWdXdhLP2z)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
 
 
 ---
