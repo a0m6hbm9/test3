@@ -26,6 +26,8 @@
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
 
+![一名伊朗女摩托車騎士戴著安全帽騎摩托車。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F35ff%2Flive%2F0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg.webp&q=75)
+
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
 與此同時，科技公司知道特朗普還有兩年總統任期，而此時幾乎美國每家主要科技公司都在競相擴張業務，並從AI成長中獲利。
@@ -170,7 +172,7 @@ AI人工智慧競賽大幅提升對某些先進晶片的需求，這些晶片為
 
 與此同時，印度的晶片製造業因數十年忽視而停滯——直到政府五年前啟動該使命，才帶來快速變化。
 
-![正在講話的陳吉寧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd057%2Flive%2F8d390820-e80d-11f1-ab42-55d8d8278025.jpg.webp&q=75)
+![一名伊朗女摩托車騎士戴著安全帽騎摩托車。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F35ff%2Flive%2F0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg.webp&q=75)
 
 根據券商傑富瑞（Jefferies）近期報告，印度的抱負已從「政策意圖」轉為「執行」。憑藉至少12座製造設施的200億美元投資，以及政府的大額財政補貼，印度已成功讓一座晶片製造廠動工。
 
@@ -252,7 +254,7 @@ BBC已就此向海洋無限和馬來西亞航空尋求回應。
 
 馬來西亞政府已給予海洋無限期限，要求公司最遲於2027年6月30日前完成搜尋工作。根據2025年達成的「找不到殘骸，不收取費用」（No find, no fee）協議，若海洋無限成功找到客機殘骸，將可獲得7,000萬美元報酬。
 
-![正在講話的陳吉寧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd057%2Flive%2F8d390820-e80d-11f1-ab42-55d8d8278025.jpg.webp&q=75)
+![一名伊朗女摩托車騎士戴著安全帽騎摩托車。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F35ff%2Flive%2F0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg.webp&q=75)
 
 今次搜尋範圍涵蓋南印度洋一個面積達1.5萬平方公里的海域。
 
@@ -292,7 +294,7 @@ MH370航班於2014年3月8日起飛後不足一小時，與航空交通管制中
 
 網絡流傳的畫面顯示，梁傑財在車廂內受到多名青少年的滋擾，隨後發生肢體衝突。他逃離地鐵車廂後，被追到月台上毆打。
 
-![正在講話的陳吉寧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd057%2Flive%2F8d390820-e80d-11f1-ab42-55d8d8278025.jpg.webp&q=75)
+![一名伊朗女摩托車騎士戴著安全帽騎摩托車。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F35ff%2Flive%2F0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg.webp&q=75)
 
 《紐約郵報》獲得的一段影片顯示，一名男子躺在月台的地上，而一名身穿紅衣的青少年跳起來猛踩他的頭部，後者已似乎沒有意識。
 
@@ -580,6 +582,8 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 伊朗允許女性申請摩托車駕照——但需滿足警方規定的條件，包含披上頭巾才能上路。
 
+![一名伊朗女摩托車騎士戴著安全帽騎摩托車。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F35ff%2Flive%2F0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg.webp&q=75)
+
 圖像來源， NurPhoto via Getty Images
 
 伊朗已啟動計劃，允許女性取得機車（電單車，摩托車）駕照，但警方規定，女性駕駛者必須配戴頭巾（Hijab），以及遵守電單車引擎排氣量的限制。
@@ -597,8 +601,6 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 儘管伊朗長期對女性設有法律與社會限制，近年來女性機車騎士人數仍有所增加，尤其是在2022年瑪赫薩·阿米尼（Mahsa Amini）死亡引發全國性抗議後更為明顯。
 
 阿米尼因據稱違反頭巾規定，在被伊朗道德警察拘留期間死亡。
-
-![正在講話的陳吉寧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd057%2Flive%2F8d390820-e80d-11f1-ab42-55d8d8278025.jpg.webp&q=75)
 
 部分女性在駕駛時並未遵守頭巾規定，至於女性機車騎士是否也會出現類似的反抗行為，仍有待觀察。
 

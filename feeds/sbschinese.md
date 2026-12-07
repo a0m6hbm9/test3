@@ -8,7 +8,7 @@
 
 Published 7 December 2026 3:53 pm
 
-Updated 12 hrs ago, 7:16 pm
+Updated 13 hrs ago, 7:16 pm
 
 Woolworths 上周四 (12 月 3 日) 晚上偵測到系統出現異常活動，翌日確認顧客資料遭洩露。行政總裁巴德韋爾 (Amanda Bardwell) 已去信顧客致歉。
 
@@ -116,7 +116,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 Published 7 December 2026 10:39 am
 
-Updated 20 hrs ago, 11:26 am
+Updated 21 hrs ago, 11:26 am
 
 一名從剛果民主共和國工作返澳後的新州男子，返回新州中北岸家中後，出現發燒、肌肉及關節疼痛等，與感染伊波拉病毒有關的症狀。
 
@@ -164,7 +164,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 6 December 2026 noon
 
-Updated 18 hrs ago, 1:45 pm
+Updated 19 hrs ago, 1:45 pm
 
 巴基斯坦外交部證實，武裝分子襲擊加拿大礦業公司巴里克 (Barrick)，位於巴基斯坦的雷科迪克 (Reko Diq) 銅金礦項目，一名澳洲人質在事件中遇害。
 
@@ -824,7 +824,7 @@ Share this with family and friends
 
 Published 6 December 2026 10:15 am
 
-Updated 18 hrs ago, 1:50 pm
+Updated 19 hrs ago, 1:50 pm
 
 去年 12 月 14 日恐襲事件的倖存者、前線救援人員及遇難者家屬，將於星期日晚上聚首一堂，悼念 15 名遇難者，並慶祝猶太光明節 (Hanukkah) 的第三個晚上。
 

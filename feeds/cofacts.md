@@ -1,3 +1,23 @@
+## https://www.zentocrv.com
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+https://www.zentocrv.com
+
+> 原文出處：[https://www.zentocrv.com](https://cofacts.tw/article/2w5zgk95avyfe)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/v/1A7XP7bNFU/?mibextid=wwXIfr
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1A7XP7bNFU/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/v/1A7XP7bNFU/?mibextid=wwXIfr](https://cofacts.tw/article/n8erxl8lif1q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.instagram.com/reel/DgpU1-XS3_x/?fqnt=OWtjbTUzNDZ4ZW42
 
 *2026-12-07｜Cofacts 真的假的（社群查核資料）*
@@ -2135,23 +2155,3 @@ https://www.facebook.com/share/r/1FEZspY4Aj/?mibextid=wwXIfr
 那正确的方法是什么？其实很简单。鸡蛋从冰箱拿出来，先放10分钟，让它回到室温，水烧开了，再把蛋放进去，中火煮6-7分钟，捞出来立刻过冷水。这才是正常的鸡蛋该有的样子，蛋黄金黄，软软的，还带着一点点湿润的口感，蛋白嫩滑，像果冻一样。你可能会问，那蛋壳不会裂吗？裂不裂壳，跟冷水还是开水没关系，跟温差有关系，冰箱里的冷蛋，直接放进沸水，热胀冷缩才会裂。
 
 > 原文出處：[你妈从小教你冷水煮鸡蛋，第一步就错了。冷水煮蛋，正在把每一颗鸡蛋煮成垃圾。](https://cofacts.tw/article/wTlmTaIBEY7yIwhpMGB9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://news.tvbs.com.tw/life/4061548?utm_source=LineNewsPush&utm_medium=push&sc…
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-https://news.tvbs.com.tw/life/4061548?utm_source=LineNewsPush&utm_medium=push&sci=Uffb8fad06d4406ba64f78c26b2974d17&soi=jAvVuvtTHX
-
-> 原文出處：[https://news.tvbs.com.tw/life/4061548?utm_source=LineNewsPush&utm_medium=push&sc…](https://cofacts.tw/article/1itd99yxduzgp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://share.google/ENw2tSMAgJXPWHdXX
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-https://share.google/ENw2tSMAgJXPWHdXX
-
-> 原文出處：[https://share.google/ENw2tSMAgJXPWHdXX](https://cofacts.tw/article/ybrsoq4s3zt1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

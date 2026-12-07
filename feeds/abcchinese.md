@@ -2806,6 +2806,12 @@ X (formerly Twitter)
 
 Stories from ABC News
 
+16 victims of Bondi terror attack remembered
+
+![Photos of the 16 victims of the Bondi terror attack in two lines of 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F056ee373feb51ec14154b13fe62d3a53&q=75)
+
+Has Video Duration: 4 minutes 51 seconds .
+
 Wild harvested in northern Australia and highly sought after in China, a tropical island paradise is hooking its future onto an unusual seafood.
 
 Fishing and Aquaculture Industry
@@ -2839,10 +2845,6 @@ Senator Kennedy's spat with Jensen Huang over affairs
 ![US Senator John Kennedy raises hand in frustration](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F155cede928e9707022367510501a8e5e&q=75)
 
 Has Video Duration: 1 minute 8 seconds .
-
-Thursday Finance with David Chau
-
-Has Video Duration: 1 minute 48 seconds .
 
 > 原文出處：[视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -3420,6 +3422,12 @@ X (formerly Twitter)
 
 Stories from ABC News
 
+16 victims of Bondi terror attack remembered
+
+![Photos of the 16 victims of the Bondi terror attack in two lines of 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F056ee373feb51ec14154b13fe62d3a53&q=75)
+
+Has Video Duration: 4 minutes 51 seconds .
+
 Wild harvested in northern Australia and highly sought after in China, a tropical island paradise is hooking its future onto an unusual seafood.
 
 Fishing and Aquaculture Industry
@@ -3453,10 +3461,6 @@ Senator Kennedy's spat with Jensen Huang over affairs
 ![US Senator John Kennedy raises hand in frustration](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F155cede928e9707022367510501a8e5e&q=75)
 
 Has Video Duration: 1 minute 8 seconds .
-
-Thursday Finance with David Chau
-
-Has Video Duration: 1 minute 48 seconds .
 
 > 原文出處：[动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -5154,6 +5158,30 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+Experts warn 'public safety at risk' in mental health plea to PM
+
+![A photo of a man in a suit with a white bear and white hair.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F32fedd94e8d7b06fb2cc9c9df1996521&q=75)
+
+Has Audio Duration: 4 minutes 30 seconds .
+
+Australian man faces Thai murder trial
+
+![A man behind a screen on the telephone speaking to a reporter.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0278fec174cb9f72e8659fcd05569121&q=75)
+
+Has Audio Duration: 2 minutes 33 seconds .
+
+Report finds renewables cheapest for future energy
+
+![Generic images from a mine site, wind turbine against a cloudy sky.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F82e4d3b753ffc80259bdf3e310d2a8a3&q=75)
+
+Has Audio Duration: 2 minutes 42 seconds .
+
+Racism inquiry final report
+
+![Racism Hearing in Darwin](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F84ef972effadfd5f598612f3843e2e48&q=75)
+
+Has Audio Duration: 2 minutes 59 seconds .
+
 WA town sets new gingerbread record
 
 ![A gingerbread house decorated with lollies and marshmallows.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa500fe99490322af29b414e8370f47e4&q=75)
@@ -5165,30 +5193,6 @@ Urgent care clinics struggle with regional demand
 ![Black metal gates are shut in front of the urgent care clinic, two handmade signs say the clinic is closed for staff shortages.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9148c29a9d610d2cf238be1bf11dce39&q=75)
 
 Has Audio Duration: 4 minutes 2 seconds .
-
-Woolworths customer data for sale on dark web
-
-![A large sign reads WOOLWORTHS, underneath is a smaller sign that reads CBD PLAZA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F15dc51854eaaf8692595c186c18ca317&q=75)
-
-Has Audio Duration: 4 minutes 18 seconds .
-
-Has Ebola spread to Australia?
-
-![health workers inside a fenced area in hazmat suits](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F332d19dd3d74590fe3c9983e246e4a2e&q=75)
-
-Has Audio Duration: 4 minutes 33 seconds .
-
-Eisenkot to form coalition govt in Israel
-
-![A close up of Gadi Eisenkot while he is on stage.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F38afd27fe260ac107c588da6b7caea6d&q=75)
-
-Has Audio Duration: 5 minutes 41 seconds .
-
-Stradbroke Island: Tourism operators worried
-
-![Drone photo of North Gorge and ocean at Point Lookout and Main Beach on North Stradbroke Island](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F443e54b318da747ea1cfc334169ca273&q=75)
-
-Has Audio Duration: 3 minutes 42 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

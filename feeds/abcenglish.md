@@ -1,3 +1,43 @@
+## Sydney-based official named 860 times in Manchester City investigation
+
+*2026-12-07*
+
+Sydney-based Melbourne City vice-chairman Simon Pearce is named 860 times in the investigation into allegations that Manchester City artificially inflated its revenue.
+
+> 原文出處：[Sydney-based official named 860 times in Manchester City investigation](https://www.abc.net.au/news/2026-12-08/australian-official-simon-pearce-named-in-manchester-city-report/107472900)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Bulmer Farms admits to underpaying migrant workers $640,000
+
+*2026-12-07｜Emma Field*
+
+Victorian producer Bulmer Farms appeared in the Federal Circuit Court charged with 18 breaches of the Fair Work Act.
+
+> 原文出處：[Bulmer Farms admits to underpaying migrant workers $640,000](https://www.abc.net.au/news/2026-12-08/bulmers-admits-to-underpaying-migrant-vegetable-workers/107469056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Police offer $500k reward for information in Darwin double road fatality
+
+*2026-12-07｜Joseph Hathaway-Wilson*
+
+Northern Territory Police will today announce a $500,000 reward for information that solves a two-year-old hit-and-run cold case in Darwin's northern suburbs.
+
+> 原文出處：[Police offer $500k reward for information in Darwin double road fatality](https://www.abc.net.au/news/2026-12-08/darwin-double-fatal-hit-and-run-500k-reward-announced/107470788)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 9yo boy killed, family in hospital after car plunged 50m off NSW cliff
+
+*2026-12-07*
+
+A nine-year-old boy has died and a teenage girl is critical after a car drove off a cliff and down a steep embankment in the NSW Blue Mountains.
+
+> 原文出處：[9yo boy killed, family in hospital after car plunged 50m off NSW cliff](https://www.abc.net.au/news/2026-12-08/blue-mountains-hawkesbury-heights-cliff-crash-9yo-boy-dies/107472766)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## New program addresses lack of lawyers for domestic violence victims
 
 *2026-12-07｜Lily Kristanto*
@@ -8,13 +48,13 @@ People seeking family violence help in the regions are often turned away because
 
 
 ---
-## Live: RBA expected to leave rates on hold
+## Live: RBA expected to leave interest rates at 18-year high
 
 *2026-12-07｜Daniel Ziffer*
 
 The Reserve Bank is expected to hold rates steady as it meets for the final time this year. Follow the day's events on the ABC News live markets blog.
 
-> 原文出處：[Live: RBA expected to leave rates on hold](https://www.abc.net.au/news/2026-12-08/asx-markets-business-live-news-december-8-2026/107469304)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: RBA expected to leave interest rates at 18-year high](https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -28,13 +68,13 @@ Andrew Charlton hasn't ruled out further changes to the capital gains tax. Follo
 
 
 ---
-## Live: NASA to release first images from Nancy Grace Roman telescope
+## Live: NASA releases first spectacular images from Nancy Grace Roman telescope
 
 *2026-12-07｜Rudi Maxwell*
 
 The refurbished former spy satellite, named after a trailblazing American astronomer, has been taking extraordinarily detailed, wide-angle pictures of the universe since being launched in August. Follow live.
 
-> 原文出處：[Live: NASA to release first images from Nancy Grace Roman telescope](https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: NASA releases first spectacular images from Nancy Grace Roman telescope](https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -98,13 +138,13 @@ Army reservists deliver 3,000 hampers to Dubbo as charities report more working 
 
 
 ---
-## Breaking: NSW man tests negative for Ebola after working in Congo
+## NSW man tests negative for Ebola after working in Congo
 
-*2026-12-07*
+*2026-12-07｜Caitlan Charles*
 
 A man feared to have Ebola after returning from the Democratic Republic of the Congo returns a negative test.
 
-> 原文出處：[Breaking: NSW man tests negative for Ebola after working in Congo](https://www.abc.net.au/news/2026-12-08/nsw-traveller-suspected-ebola-case-returns-negative-result-nsw/107470164)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[NSW man tests negative for Ebola after working in Congo](https://www.abc.net.au/news/2026-12-08/nsw-traveller-suspected-ebola-case-returns-negative-result-nsw/107470164)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -128,23 +168,23 @@ The BOM says calmer weather, and not disappointment with the new online offering
 
 
 ---
-## NSW pilot sees mental health teams replace police in crisis callouts
+## NSW trial replaces police with mental health workers in crisis call-outs
 
 *2026-12-07｜Sean Tarek Goodwin*
 
 The model will be rolled out across parts of Greater Sydney, the Central Coast, the Hunter and the Illawarra.
 
-> 原文出處：[NSW pilot sees mental health teams replace police in crisis callouts](https://www.abc.net.au/news/2026-12-08/nsw-pilot-mental-health-workers-triple-zero-crisis-calls/107470682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[NSW trial replaces police with mental health workers in crisis call-outs](https://www.abc.net.au/news/2026-12-08/nsw-pilot-mental-health-workers-triple-zero-crisis-calls/107470682)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## CSIRO modelling finds renewable-heavy grid the cheapest
+## Grid run mostly on renewables is cheapest 'if you care about net zero or not'
 
 *2026-12-07｜Nathan Morris and Tim Leslie*
 
 Australia's science agency and the energy market operator say renewable energy sources remain the cheapest way to build new electricity generation.
 
-> 原文出處：[CSIRO modelling finds renewable-heavy grid the cheapest](https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Grid run mostly on renewables is cheapest 'if you care about net zero or not'](https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -198,50 +238,10 @@ A community food network is taking off in Tasmania's north, where a hyper-local 
 
 
 ---
-## Labor pains revealed over Hobart stadium cost blowout
+## Ex-leader, successor at odds over Labor's position on Hobart stadium
 
 *2026-12-07｜Paddy Manning*
 
 In the lead-up to a vote on whether Labor should support a motion to force the Tasmanian government to hold to a promise on taxpayer funding of the Hobart stadium, senior figures of the party were divided, the ABC can reveal.
 
-> 原文出處：[Labor pains revealed over Hobart stadium cost blowout](https://www.abc.net.au/news/2026-12-08/tasmania-labor-internal-division-hobart-stadium-cost/107470748)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'How dare someone do that?' National racism inquiry to release findings
-
-*2026-12-07｜Dana Morse*
-
-A national inquiry into racism, hatred and violence towards First Nations people launched in the wake of an attempted terror attack at an Invasion Day rally in Perth this year will deliver its final report later today.
-
-> 原文出處：['How dare someone do that?' National racism inquiry to release findings](https://www.abc.net.au/news/2026-12-08/national-inquiry-racism-violence-targeting-first-nations-report/107460072)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Australian man goes on trial in Pattaya suitcase murder case
-
-*2026-12-07｜Karishma Vyas*
-
-The trial of the Australian 45-year-old, who is accused of murdering a Thai girl aged 17 and hiding her body in a suitcase earlier this year, will begin today.
-
-> 原文出處：[Australian man goes on trial in Pattaya suitcase murder case](https://www.abc.net.au/news/2026-12-08/murder-trial-of-simon-carman-begins-in-thailand/107469402)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Older Australians bear the brunt as COVID cases jump 50 per cent
-
-*2026-12-07｜Rachel Carbonell*
-
-COVID-19 cases jumped by 51 per cent last month, but overall numbers are much lower than last year.
-
-> 原文出處：[Older Australians bear the brunt as COVID cases jump 50 per cent](https://www.abc.net.au/news/2026-12-08/covid-cases-up-51-per-cent/107471672)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mortgage pain, rent rises and falling prices define 2026 housing market
-
-*2026-12-07｜Hanan Dervisevic and Adelaide Miller*
-
-The 2026 housing market has been a wild ride. Here's how different households fared at the end of the year.
-
-> 原文出處：[Mortgage pain, rent rises and falling prices define 2026 housing market](https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Ex-leader, successor at odds over Labor's position on Hobart stadium](https://www.abc.net.au/news/2026-12-08/tasmania-labor-internal-division-hobart-stadium-cost/107470748)｜授權：版權屬澳洲廣播公司（ABC）及公眾

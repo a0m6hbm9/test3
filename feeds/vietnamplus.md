@@ -126,6 +126,22 @@
 
 
 ---
+## 保护和发挥昆岛自然价值
+
+*2026-12-08*
+
+胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
+
+![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+
+嘉莱省全力筹备2027年APEC高官会议
+
+从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+
+> 原文出處：[保护和发挥昆岛自然价值](https://zh.vietnamplus.vn/article-post272121.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
 
 *2026-12-08*
@@ -190,20 +206,6 @@
 
 
 ---
-## 越新两国国会深化交流合作 助力双边关系发展
-
-*2026-12-07*
-
-12月7日上午，越南国会主席陈青敏及夫人在国会大厦举行仪式，欢迎于12月6日至8日对越南进行正式访问的新加坡国会议长谢健平及夫人。欢迎仪式结束后，国会主席陈青敏与新加坡国会议长谢健平举行会谈。
-
-![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
-
-锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
-
-> 原文出處：[越新两国国会深化交流合作 助力双边关系发展](https://zh.vietnamplus.vn/article-post272218.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
@@ -233,6 +235,20 @@
 国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
 
 > 原文出處：[广宁市全国率先实现清真认证餐厅落地](https://zh.vietnamplus.vn/article-post271983.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越新两国国会深化交流合作 助力双边关系发展
+
+*2026-12-07*
+
+12月7日上午，越南国会主席陈青敏及夫人在国会大厦举行仪式，欢迎于12月6日至8日对越南进行正式访问的新加坡国会议长谢健平及夫人。欢迎仪式结束后，国会主席陈青敏与新加坡国会议长谢健平举行会谈。
+
+![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
+
+锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
+
+> 原文出處：[越新两国国会深化交流合作 助力双边关系发展](https://zh.vietnamplus.vn/article-post272218.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -371,22 +387,6 @@
 锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
 
 > 原文出處：[APEC 2027：越南提出三大重点优先事项](https://zh.vietnamplus.vn/article-post272208.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇
-
-*2026-12-07*
-
-在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。
-
-![以色列专家。越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FNZKylzS-zcQXynWO9yyT_JsQcbvMN19Vct63iZQ62jjeTwN3202l6QSxgEZrAmFaGt16fwFtAGQWETL_mOw9r0l1rh-g84TplxSr-9fUgfGqMCxjLrpQfT7IEpGRfHuS497zDgoaEcWgTadvgpOHpQ4WGbrrjD5qz0AKG1KnhAsjjwbNgkymGf-BWg-jbQYBLaFL2moVxCXOrzfxhl3WFooDy1qOt02Q_WU_PHFMquvX3Tuc-CDWtD-0mA0P3Vry%2Fvnanet-potal-chuyen-gia-cong-nghe-israel-viet-nam-nen-uu-tien-phat-trien-nhan-luc-va-thiet-ke-chip-thay-vi-chay-dua-xay-dung-cac-nha-may-che-tao-8937599.jpg.avif&q=75)
-
-以色列专家：优先发展芯片设计与半导体人力资源是符合越南实际需求的发展方向
-
-以色列目前被评为全球半导体技术领域顶尖的创新中心之一。在越南立志成为全球半导体供应链中重要一环以及《越南-以色列自由贸易协定》（VIFTA）大力展开的背景下，越通社驻以色列记者就以色列半导体产业发展战略及两国高科技合作前景，对拥有逾40年从业经验、曾就职于国际商用机器公司（IBM）长达37年的资深技术专家梅尔·沙莱夫（Mel Shalev）进行了采访。
-
-> 原文出處：[越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇](https://zh.vietnamplus.vn/article-post272205.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -546,19 +546,19 @@
 
 
 ---
-## 越南国内航空公司建议推迟隆城机场投运时间
+## 越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇
 
-*2026-12-03*
+*2026-12-07*
 
-三家越南国内航空公司（越南航空、越捷航空、越游航空）已向有关单位致函，就调整隆城国际航空港（简称隆城机场）的投入运营时间提出意见。
+在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。
 
-![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
+![以色列专家。越通社发](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FNZKylzS-zcQXynWO9yyT_JsQcbvMN19Vct63iZQ62jjeTwN3202l6QSxgEZrAmFaGt16fwFtAGQWETL_mOw9r0l1rh-g84TplxSr-9fUgfGqMCxjLrpQfT7IEpGRfHuS497zDgoaEcWgTadvgpOHpQ4WGbrrjD5qz0AKG1KnhAsjjwbNgkymGf-BWg-jbQYBLaFL2moVxCXOrzfxhl3WFooDy1qOt02Q_WU_PHFMquvX3Tuc-CDWtD-0mA0P3Vry%2Fvnanet-potal-chuyen-gia-cong-nghe-israel-viet-nam-nen-uu-tien-phat-trien-nhan-luc-va-thiet-ke-chip-thay-vi-chay-dua-xay-dung-cac-nha-may-che-tao-8937599.jpg.avif&q=75)
 
-2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
+以色列专家：优先发展芯片设计与半导体人力资源是符合越南实际需求的发展方向
 
-12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
+以色列目前被评为全球半导体技术领域顶尖的创新中心之一。在越南立志成为全球半导体供应链中重要一环以及《越南-以色列自由贸易协定》（VIFTA）大力展开的背景下，越通社驻以色列记者就以色列半导体产业发展战略及两国高科技合作前景，对拥有逾40年从业经验、曾就职于国际商用机器公司（IBM）长达37年的资深技术专家梅尔·沙莱夫（Mel Shalev）进行了采访。
 
-> 原文出處：[越南国内航空公司建议推迟隆城机场投运时间](https://zh.vietnamplus.vn/article-post272063.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇](https://zh.vietnamplus.vn/article-post272205.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -725,22 +725,6 @@
 从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
 
 > 原文出處：[越南国家主席向冲入铁轨救人的男子授予勇敢勋章](https://zh.vietnamplus.vn/article-post272159.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## “儿童国会”第三次模拟会议开幕 聚焦建设安全友好的数字环境
-
-*2026-12-05*
-
-“儿童国会”第三次模拟会议于2026年12月5日上午在国会大厦延洪大会堂开幕，来自越南全国34个省市的320名儿童代表参加。
-
-![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
-
-嘉莱省全力筹备2027年APEC高官会议
-
-从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
-
-> 原文出處：[“儿童国会”第三次模拟会议开幕 聚焦建设安全友好的数字环境](https://zh.vietnamplus.vn/article-post272131.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

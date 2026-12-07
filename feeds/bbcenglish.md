@@ -48,13 +48,13 @@ Gadi Eisenkot says he is ready to form the next government, but there are still 
 
 
 ---
-## Arrest after two men died in Channel crossing
+## Nasa publishes first images of the Universe from new space telescope
 
 *2026-12-07*
 
-A man is arrested after two people died attempting to cross the English Channel.
+Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.
 
-> 原文出處：[Arrest after two men died in Channel crossing](https://www.bbc.co.uk/news/articles/ckge308pl3v8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Nasa publishes first images of the Universe from new space telescope](https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,13 +98,13 @@ Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for ac
 
 
 ---
-## Nvidia shares fall further as Huang's affair delays financial filing
+## Arrest after two men died in Channel crossing
 
 *2026-12-07*
 
-The chipmaker said those weaknesses related to Huang's affair and other policy violations.
+A man is arrested after two people died attempting to cross the English Channel.
 
-> 原文出處：[Nvidia shares fall further as Huang's affair delays financial filing](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Arrest after two men died in Channel crossing](https://www.bbc.co.uk/news/articles/ckge308pl3v8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,6 +228,26 @@ A man gives his verdict after gathering with family to bravely try his late gran
 
 
 ---
+## Nvidia shares fall further as Huang's affair delays financial filing
+
+*2026-12-07*
+
+Nvidia said it found "material weaknesses" in its internal controls over financial reporting related to Huang's affair.
+
+> 原文出處：[Nvidia shares fall further as Huang's affair delays financial filing](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Pickford fined £86k for careless driving in Lamborghini
+
+*2026-12-07*
+
+The Everton and England goalkeeper admitted driving his supercar without due care and attention.
+
+> 原文出處：[Pickford fined £86k for careless driving in Lamborghini](https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## US pilot found with cocaine at Heathrow sentenced
 
 *2026-12-07*
@@ -235,26 +255,6 @@ A man gives his verdict after gathering with family to bravely try his late gran
 Captain Wayne Sigler, 64, turned up drunk at Heathrow to fly an American Airlines plane to Dallas.
 
 > 原文出處：[US pilot found with cocaine at Heathrow sentenced](https://www.bbc.co.uk/news/articles/cmy861l30gn2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Stonehenge to hold weddings inside stone circle from 2027
-
-*2026-12-07*
-
-English Heritage will open bookings for weddings at Stonehenge from January.
-
-> 原文出處：[Stonehenge to hold weddings inside stone circle from 2027](https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## RAF shot down drone heading towards UK's biggest warship
-
-*2026-12-07*
-
-The unidentified drone was intercepted as it travelled towards the aircraft carrier HMS Prince of Wales.
-
-> 原文出處：[RAF shot down drone heading towards UK's biggest warship](https://www.bbc.co.uk/news/articles/cv5y1wdj7l3jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -328,10 +328,10 @@ BBC Sport looks at the key talking points heading into arguably the biggest figh
 
 
 ---
-## Bezos consortium wins approval to buy Liverpool stake
+## Hamilton, Leclerc and the question that hangs over Ferrari
 
 *2026-12-07*
 
-A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.
+No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?
 
-> 原文出處：[Bezos consortium wins approval to buy Liverpool stake](https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Hamilton, Leclerc and the question that hangs over Ferrari](https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

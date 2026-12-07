@@ -8,8 +8,6 @@
 
 瓦德福（Johann Wadephul）在与中国外长及其他官员会谈后告诉媒体记者：「俄罗斯能否继续这场战争，中国具有影响力，因此中国必须向普丁（Vladimir Putin）表明清楚，他的这场非法侵略战争不会得逞。」
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 瓦德福进一步直言：「若有人支持普丁的行动，又宣称立场中立，会令人非常难以相信。」
 
 至于和俄罗斯的和谈前景，瓦德福表示：「过去几天普丁展现我们再熟悉不过的模式：设法回避谈判，并一再提出新要求。他并不想认真谈判。」
@@ -39,6 +37,8 @@
 （法新社伦敦7日电） 目前正在英国访问的乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天表示，俄罗斯目前在战场上的处境是「数年来最弱」，并敦促华府向莫斯科施压。
 
 泽伦斯基在伦敦举行的「克里米亚平台」（Crimea Platform）会议上指出：「只要对侵略者施压，美国就能停止这场战争。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 他并警告，与俄罗斯总统普丁（Vladimir Putin）靠拢的政治人物「正在失去公众信任，也正在输掉选举」。
 
@@ -97,6 +97,8 @@
 （法新社贝鲁特6日电） 黎巴嫩政军组织「真主党」（Hezbollah）的支持者今天持续抗议黎巴嫩政府打压真主党，封锁通往首都贝鲁特机场的主要道路，无视总统奥恩呼吁避免让情势进一步升高。
 
 黎巴嫩国营媒体和真主党旗下媒体报导，这波动乱今天进入第6天，抗议民众以卡车、成堆瓦砾和燃烧的轮胎，阻断通往黎巴嫩唯一国际机场的主要公路。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 真主党旗下「玛纳电视台」（Al-Manar）报导，真主党籍国会议员哈山（Hussein Hajj Hassan）表示，不会撤出机场道路上的抗议行动，还说真主党正在「重新组织当地的抗议活动」。
 
@@ -230,6 +232,8 @@
 
 中国外交部发言人毛宁在记者会上表示，中方希望美国「采取切实有效措施，防止歧视性的暴力行为」。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 42岁的厨师梁杰财11月25日在纽约被3名未成年人殴打后身亡，当地时间12月5日，纽约政界人士和大批市民在纽约举行大规模游行，呼吁为他伸张正义。
 
 11月25日当日，梁杰财在结束了11小时的轮班厨师工作后，乘坐纽约D线地铁回家。在布鲁克林汉密尔顿堡公园大道站（Fort Hamilton Parkway），他在车厢内和月台上遭到3名未成年人残酷殴打。而他原计划第二天，也就是11月26日飞回中国。
@@ -310,6 +314,8 @@
 
 印尼国军（TNI）宣布，已将共806名「难民」从巴布亚中部高地的瓦梅纳镇（Wamena），撤往巴布亚省滨海首府查亚普拉（Jayapura）。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 其他人则被送往苏拉威西岛（Sulawesi）锡江（Makassar）等城市，以及比亚克岛（Biak）。
 
 苏拉威西岛甘达里（Kendari）一处供巴布亚学生住宿的大学宿舍，上周遭到致命攻击，巴布亚及印尼其他地区随后爆发暴力冲突。
@@ -345,6 +351,8 @@
 （法新社加拿大纽马克特7日电） 加拿大民众支持总理卡尼（Mark Carney）寻求海外贸易协议，以因应美国关税冲击，但对加拿大锡克社群而言，卡尼向印度示好无异于再揭锡克社群伤疤，带来痛楚。
 
 印度总理莫迪（Narendra Modi）本周访问加拿大，预料将签署扩大双边经济关系的协议。与此同时，莫迪政府否认曾策划在加拿大境内恐吓及暴力对待锡克社运人士，包括涉及一起谋杀案。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 世界锡克组织（World Sikh Organization）成员辛赫（Balpreet Singh）在多伦多以北的纽马克特（Newmarket）接受法新社访问时指出，卡尼邀请莫迪访问加拿大令人不安。纽马克特是加拿大锡克社群数十年来蓬勃发展的郊区社区之一。
 
@@ -446,6 +454,8 @@
 
 根据报导，警方车队护送巴士进入马来西亚西部的红土坎海军基地（Lumut naval base），这批移民今天稍晚预计将在此处登上缅甸海军船舰。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 马来西亚首相安华（Anwar Ibrahim）上个月宣布，将把超过6500名移民遣送回缅甸。
 
 马来西亚资深移民官员周末强调，最新一批约1450名缅甸移民中，不包含难民或寻求庇护者。这批移民将搭乘3艘缅甸海军船舰返回缅甸。
@@ -478,6 +488,8 @@
 
 生蚝养殖户欧布瑞（Pierre-Henri Aubry）表示，很高兴布列塔尼（Brittany）警方在节庆前加强监控，确保他能顺利将海鲜出货给巴黎的顾客。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 他在沿海村庄拉尔莫巴登（Larmor-Baden）接受法新社访问时说：「我可承担不起耶诞节出任何差错。」这波节庆旺季占了他全年营业额近20%。
 
 他说：「被迫得这样保护生蚝有点无奈，但显然很有必要，因为各地不断传出偷窃与破坏事件。」
@@ -509,6 +521,8 @@
 （法新社耶路撒冷6日电） 作风低调的以色列前参谋总长艾森科特可望取代执政多年的尼坦雅胡出任总理，相较于尼坦雅胡鲜明强势的执政风格，艾森科特以直率、务实的形象，获得选民青睐。
 
 艾森科特表示已掌握足够支持，将出任以色列总理，并承诺将致力化解社会深刻分歧。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 以色列大选结果陷入僵局后，艾森科特（Gadi Eisenkot）坚持立场，成功组成少数政府，拒绝尼坦雅胡（Benjamin Netanyahu）多次邀请共组联合政府，也不愿支持尼坦雅胡重启对伊朗战争。
 
@@ -666,6 +680,8 @@
 
 澳洲数十年来为遏阻人口走私，将搭船前来寻求庇护者送往诺鲁，由诺鲁处理庇护申请并向诺鲁支付相关费用。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 然而，首批中国船民抵达诺鲁的时间点，恰好是北京2024年与诺鲁建交的时候，这是中国扩大太平洋影响力布局的一环。
 
 北京军方今年7月朝太平洋试射1枚洲际弹道飞弹，太平洋岛国领袖群起抗议，诺鲁却是唯一持不同意见的岛国，凸显诺鲁不愿得罪中国的立场。
@@ -711,6 +727,8 @@
 （法新社洛杉矶6日电） 美国总统川普（Donald Trump）已签署行政命令，将加州一座国家森林更名为「约翰韦恩」，以纪念这位已故西部片代表性男星。
 
 此前，加州官员曾因约翰韦恩（John Wayne）的白人至上主义观点，决定将他的名字从一座机场名称中移除。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 川普4日说：「有人喜欢那个主意吗？我不喜欢。我喜欢约翰韦恩。我不认识他，也从没见过他。我喜欢他。他是个真汉子。」
 
