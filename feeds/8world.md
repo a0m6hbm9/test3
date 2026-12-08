@@ -410,6 +410,42 @@ There are currently 17 active dengue clusters islandwide, including three hotspo
 
 
 ---
+## 韩国拟修法 将刑事责任年龄降至13岁
+
+*2026-12-08*
+
+韩国法务部将寻求修法，把最低刑事责任年龄下调一岁，到13岁。在韩国，目前涉及严重罪行的罪犯，年龄必须达到至少14岁，才必须面对刑事责任。但有鉴于青少年犯罪案件日益增多，韩国政府一直在考虑下调面对刑事责任的最低年龄。《韩联社》报道，韩国法务部副部长徐正民（Seo Jeong-min）在国务会议上说，法务部将迅速推进《刑法》和《少年法》的修订工作，把面对刑事责任的最低年龄下调到13岁。不过，即使在修法之后，大部分犯罪的13岁青少年依旧会像现在一样接受改造，只有极少数犯下重罪的青少年会被判刑。目前，韩国10岁到13岁的青少年罪犯中，13岁的罪犯占了超过60%。徐正民指出，近期这个年龄层的青少年犯罪的个案有所增加，许多民众担心，这些青少年罪犯仅仅因为年纪太轻，就不被惩罚。韩国总统李在明对修法的计划表示支持，并指出，政府内部对有关课题有广泛的共识。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-509557490.jpg%3Fitok%3DTk65yP2v&q=75)
+
+韩国法务部将推动修法，把最低刑事责任年龄从14岁下调至13岁。
+
+政府称青少年犯罪增加，且10岁到13岁青少年罪犯中，13岁者占逾60%。
+
+修法后多数13岁犯罪青少年仍接受改造，只有极少数犯重罪者会被判刑；总统李在明支持计划。
+
+South Korea seeks to lower age of criminal responsibility to 13
+
+South Korea's justice ministry will push to revise the law to lower the minimum age of criminal responsibility from 14 to 13. The government said youth crime is increasing, and that 13-year-olds account for more than 60 per cent of offenders aged 10 to 13. After the change, most 13-year-old offenders will still undergo rehabilitation, and only a very small number who commit serious crimes will be sentenced; President Lee Jae-myung supports the plan.
+
+韩国法务部将寻求修法，把最低刑事责任年龄下调一岁，到13岁。
+
+在韩国，目前涉及严重罪行的罪犯，年龄必须达到至少14岁，才必须面对刑事责任。但有鉴于青少年犯罪案件日益增多，韩国政府一直在考虑下调面对刑事责任的最低年龄。
+
+《韩联社》报道，韩国法务部副部长徐正民（Seo Jeong-min）在国务会议上说，法务部将迅速推进《刑法》和《少年法》的修订工作，把面对刑事责任的最低年龄下调到13岁。
+
+不过，即使在修法之后，大部分犯罪的13岁青少年依旧会像现在一样接受改造，只有极少数犯下重罪的青少年会被判刑。
+
+目前，韩国10岁到13岁的青少年罪犯中，13岁的罪犯占了超过60%。
+
+徐正民指出，近期这个年龄层的青少年犯罪的个案有所增加，许多民众担心，这些青少年罪犯仅仅因为年纪太轻，就不被惩罚。
+
+韩国总统李在明对修法的计划表示支持，并指出，政府内部对有关课题有广泛的共识。
+
+> 原文出處：[韩国拟修法 将刑事责任年龄降至13岁](https://www.8world.com/world/korea-minimum-age-of-criminal-3363486)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 美洲风暴肆虐 多地房屋受损
 
 *2026-12-08*
@@ -721,34 +757,6 @@ A Nvidia shareholder filed a suit in a Delaware court on the 4th, alleging that 
 ![纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Funtitled.jpg%3Fitok%3DsJMMR7tr&q=75)
 
 > 原文出處：[中国厨师伤重逝世同天 纽约地铁再有男子被刺身亡](https://www.8world.com/world/spat-over-subway-seat-sparked-fatal-nyc-stabbing-3363236)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 黑客盗文件勒索逾1亿元 雀巢展开调查
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F16%2F000_78ux7g4.jpg%3Fitok%3DYgJtgpjj&q=75)
-
-雀巢疑似发生网络安全事件，已展开调查，并称业务照常运作。
-
-雀巢发现迹象后委托外部专家评估，表示将按调查进展采取适当措施。
-
-黑客组织Emperador声称窃取约36万个文件、51GB数据，并索要8000万美元赎金。
-
-Hackers steal files, demand over US$80 million from Nestle; company launches probe
-
-Nestle is investigating a suspected cyber security incident and said business operations remain normal. After detecting signs of a possible breach, it engaged external experts to carry out an assessment and said it will take appropriate measures as the investigation progresses. The hacker group Emperador claimed to have stolen about 360,000 files and 51GB of data, and demanded a ransom of US$80 million.
-
-全球最大的包装食品公司雀巢（Nestle）疑似发生网络安全事件，公司已展开调查，并表示业务照常运作。
-
-公司说，在发现网安事件迹象后，立即委托外部专家评估情况。调查工作还在进行中，公司会根据调查进展，采取适当措施。
-
-根据网安监测网站FrenchBreaches和Cyberattaque.org，黑客组织Emperador前天（6日）声称，窃取了雀巢约36万个文件、共51吉字节（Gigabyte）的数据。
-
-组织威胁，如果雀巢不以加密货币比特币（Bitcoin）或门罗币（Monero）支付8000万美元的赎金，就会在这个月26日左右，公开这些数据。
-
-> 原文出處：[黑客盗文件勒索逾1亿元 雀巢展开调查](https://www.8world.com/world/nestle-3363231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1804,11 +1812,13 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_culture_xinyao-our-songs-our-story.jpeg%3Fitok%3D3aLiVNZo&q=75)
 
-由新加坡华文教育学会及锡山文艺中心联合主办，新加坡作家协会、新加坡文艺协会及大士文艺协办，并获推广华文学习委员会与德馨学堂支持的《新谣，我们的歌，我们的故事》，将于2027年1月24日（星期日）下午1.30pm至4.30pm，在国家图书馆16楼观景阁举行，入场免费。届时，外交部兼能源、贸易及工业部政务部长颜晓芳将担任主宾。
+由新加坡华文教育学会及锡山文艺中心联合主办，新加坡作家协会、新加坡文艺协会及大士文艺协办，并获推广华文学习委员会与德馨学堂支持的《新谣，我们的歌，我们的故事》，将于2027年1月24日（星期日）下午1.30pm至4.30pm，在国家图书馆16楼观景阁举行。届时，外交部兼能源、贸易及工业部政务部长颜晓芳将担任主宾。
 
-这场演出以新谣为起点，汇聚诗人、作家、音乐人、歌手及师生共同参与，呈现15首风格各异的本地原创歌曲，借由文学与音乐的跨界碰撞，推动新谣文化的传承与发展。15首曲目创作来源丰富，其中包括新加坡文化奖得主陈志锐副教授的诗作，并由张耀天谱曲、演唱；作曲家兼指挥家郭永秀、音乐人曲班长及作家陈帅等人的作品也将一一呈现，展现本地艺文界多元的创作面貌。此外，歌手张玉华等也将参与演出。
+这场演出以新谣为起点，汇聚诗人、作家、音乐人、歌手及师生共同参与，呈现15首风格各异的本地原创歌曲，借由文学与音乐的跨界碰撞，推动新谣文化的传承与发展。15首曲目创作来源丰富，其中包括新加坡文化贡献奖得主陈志锐副教授的诗作，并由张耀天谱曲、演唱；作曲家兼指挥家郭永秀、音乐人曲班长及作家陈帅等人的作品也将一一呈现，展现本地艺文界多元的创作面貌。此外，歌手张玉华等也将参与演出。
 
 节目策划及发起人林义平早年也是新谣创作人及歌手，参与过新谣专辑《新的起步》与相关演出；投身教育界之后，他也积极在校园推广新谣。此次演出特别邀请2026年“新空下”校园新谣比赛创意组与公开组冠军得主登台，演绎各自的原创作品，实现资深音乐人与年轻学子的跨代交流。
+
+《新谣，我们的歌，我们的故事》入场免费。欢迎点击 此 报名出席。
 
 ![38年前旧作遇上27岁新声，林义平携手张嘉思唱响《情诗》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_music_chris-lim-new-xinyao-song-mv-launched_01.png%3Fitok%3DUWurxVAX&q=75)
 

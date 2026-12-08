@@ -165,7 +165,7 @@
 - 授權條款：版權屬公共電視文化事業基金會（公視）及公眾
 - 轉載條件：公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。
 - 公帑資助聲明：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 13:22 UTC
+- 最新文章時間：2026-12-08 13:50 UTC
 - 訂閱：[XML](ptsnews.xml)｜[MD](ptsnews.md)
 
 ## NHK WORLD-JAPAN 中文新聞
@@ -192,7 +192,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 14:28 UTC
+- 最新文章時間：2026-12-08 14:49 UTC
 - 訂閱：[XML](cna.xml)｜[MD](cna.md)
 
 ## SBS 中文（澳洲特別廣播服務）
@@ -228,7 +228,7 @@
 - 授權條款：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 - 轉載條件：新傳媒為新加坡政府全資擁有（淡馬錫控股）的媒體集團；須註明出處 8world 並附原文連結。
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 14:28 UTC
+- 最新文章時間：2026-12-08 14:48 UTC
 - 訂閱：[XML](8world.xml)｜[MD](8world.md)
 
 ## BBC News 中文（繁體）
@@ -237,7 +237,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 中文 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公幣資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 05:08 UTC
+- 最新文章時間：2026-12-08 06:58 UTC
 - 訂閱：[XML](bbcchinese.xml)｜[MD](bbcchinese.md)
 
 ## BBC News 中文（简体）
@@ -246,7 +246,7 @@
 - 授權條款：版权属英国广播公司（BBC）及公眾
 - 轉載條件：BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。
 - 公帑資助聲明：BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 05:08 UTC
+- 最新文章時間：2026-12-08 06:58 UTC
 - 訂閱：[XML](bbcsimp.xml)｜[MD](bbcsimp.md)
 
 ## 澳廣視 TDM 新聞（澳門廣播電視股份有限公司）
@@ -255,7 +255,7 @@
 - 授權條款：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 - 轉載條件：TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 13:42 UTC
+- 最新文章時間：2026-12-08 14:48 UTC
 - 訂閱：[XML](tdm.xml)｜[MD](tdm.md)
 
 ## 自由亞洲電台粵語 RFA Cantonese
@@ -309,7 +309,7 @@
 - 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 06:21 UTC
+- 最新文章時間：2026-12-08 06:52 UTC
 - 訂閱：[XML](abcenglish.xml)｜[MD](abcenglish.md)
 
 ## 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -318,7 +318,7 @@
 - 授權條款：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 - 轉載條件：韓聯社內容受版權保護，須註明出處 韓聯社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：韓聯社為韓國法定國家通訊社，接受政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 15:32 UTC
+- 最新文章時間：2026-12-08 16:03 UTC
 - 訂閱：[XML](yna.xml)｜[MD](yna.md)
 
 ## 原視新聞網 TITV News（財團法人原住民族文化事業基金會）
@@ -345,7 +345,7 @@
 - 授權條款：版權屬新報業媒體信託（SPH Media Trust）所有
 - 轉載條件：聯合早報由新加坡政府資助之新報業媒體信託出版；須註明出處 聯合早報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：聯合早報所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 14:40 UTC
+- 最新文章時間：2026-12-08 15:04 UTC
 - 訂閱：[XML](zaobao.xml)｜[MD](zaobao.md)
 
 ## 紅螞蟻 RedAnts（新報業媒體信託 SPH Media）

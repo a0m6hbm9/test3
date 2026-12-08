@@ -492,11 +492,11 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 12月3日下午，越南政府总理黎明兴与新加坡总理黄循财出席主题为“VSIP三十年——接续成功，共创未来”的越南—新加坡工业园区（VSIP）成立30周年庆典。
 
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+![新加坡驻越大使拉杰帕尔·辛格接受采访 图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1Z-Xw8Ldngs03QPnaSIl_JqzxF-QVC24ux3vaCLtMEN1I-mPOsLXPlo6vcWY50WHA0vPLIU_FTKn8RxxMqstLSptM3hpUOvbI0JsRKtOdegyeJj9zPEtWzgtwQRUxTUvjgbiEHKrir_S5ZQ8aR1ev0c1W_Xw59sxd6FVYcpfUTzPQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-quan-he-doi-tac-chien-luoc-toan-dien-viet-nam-singapore-ngay-cang-di-vao-chieu-sau-thuc-chat-9193260.jpg.avif&q=75)
 
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+越南—新加坡全面战略伙伴关系持续走深走实
 
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+新加坡总理黄循财将于12月3日应越南政府总理黎明兴邀请对越南进行工作访问。新加坡驻越大使拉杰帕尔·辛格在接受媒体采访时表示，此访及两国密集的高层交往，充分体现了双方加强务实合作的政治决心和共同愿望。自两国关系提升为全面战略伙伴关系以来，双边合作不断深化，正朝着更加全面、务实的方向发展。
 
 > 原文出處：[越南政府总理黎明兴： VSIP是两国关系发展的生动见证](https://zh.vietnamplus.vn/article-post272065.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

@@ -1,3 +1,23 @@
+## Stepfather's alleged abuse a focus in murder trial of ex-councillor
+
+*2026-12-08｜Nicholas McElroy*
+
+Robert Lumsden's alleged abusive behaviour continues to be discussed in the trial of former Gold Coast City councillor Ryan Bayldon-Lumsden, who pleaded not guilty to the murder of his stepfather in their family home in August 2023.
+
+> 原文出處：[Stepfather's alleged abuse a focus in murder trial of ex-councillor](https://www.abc.net.au/news/2026-12-08/ryan-bayldon-lumsden-murder-trial-day-two-ruth-katrina/107472040)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Hundreds of miners return home as colliery reopens after almost two years
+
+*2026-12-08｜Kelly Fuller*
+
+Hundreds of workers return to Tahmoor Colliery almost two years after operations were suspended, as its new owners set their sights on the Whyalla Steelworks.
+
+> 原文出處：[Hundreds of miners return home as colliery reopens after almost two years](https://www.abc.net.au/news/2026-12-08/tahmoor-coalmine-reopens-after-two-years/107475668)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Socceroos-Argentina clash in Perth sunk amid political row
 
 *2026-12-08｜Courtney Withers*
@@ -38,13 +58,13 @@ Ryan Gilligan's mum founded RecycleAbilities to support her son's communication 
 
 
 ---
-## Teen charged over crash that killed pregnant woman denied bid to suppress name
+## Driver loses bid to keep identity secret after pregnant woman's death
 
 *2026-12-08｜Alexandra Alvaro*
 
 A magistrate rejects a bid from a teenager charged over a crash that killed a pregnant woman to keep his name out of the media.
 
-> 原文出處：[Teen charged over crash that killed pregnant woman denied bid to suppress name](https://www.abc.net.au/news/2026-12-08/narre-warren-fatal-crash-teen-court-sayera-zaki-aylin/107474596)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Driver loses bid to keep identity secret after pregnant woman's death](https://www.abc.net.au/news/2026-12-08/narre-warren-fatal-crash-teen-court-sayera-zaki-aylin/107474596)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -198,13 +218,13 @@ A NSW coroner says a baby's death could serve as a "cautionary tale" for clinici
 
 
 ---
-## Albemarle to shut down Kemerton lithium refinery permanently
+## Jobs gone permanently as US lithium giant shutters WA refinery
 
 *2026-12-08｜Kirsty Lichtenstein*
 
 Albemarle announces it will permanently shut its Kemerton lithium refinery in WA's South West, with restructuring expected to cost the company more than $3.5 billion.
 
-> 原文出處：[Albemarle to shut down Kemerton lithium refinery permanently](https://www.abc.net.au/news/2026-12-08/albemarle-to-shut-down-kemerton-lithium-refinery-permanently/107474170)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Jobs gone permanently as US lithium giant shutters WA refinery](https://www.abc.net.au/news/2026-12-08/albemarle-to-shut-down-kemerton-lithium-refinery-permanently/107474170)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ A 44-year-old man has been charged with murder over the death of his partner who
 Chess world champion Gukesh Dommaraju has reignited the defence of his title, grinding out a desperately needed victory to close within one point of challenger Javokhir Sindarov.
 
 > 原文出處：[World champ Gukesh reignites title defence after crucial mistake](https://www.abc.net.au/news/2026-12-08/gukesh-dommaraju-wins-game-11-of-world-chess-championship/107475096)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## RBA board leaves cash rate on hold in unanimous decision
-
-*2026-12-08｜Stephanie Chalmers*
-
-The RBA has held interest rates steady as expected at 4.85 per cent, bringing reprieve from further mortgage pain to Australian households. The central bank board next meets in February.
-
-> 原文出處：[RBA board leaves cash rate on hold in unanimous decision](https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Victoria to adopt new laws for crimes affecting unborn babies
-
-*2026-12-08｜Melissa Brown*
-
-The first meeting of the new Coalition cabinet has resolved to pursue new laws after the death of Sayera Zaki and her unborn baby on Friday.
-
-> 原文出處：[Victoria to adopt new laws for crimes affecting unborn babies](https://www.abc.net.au/news/2026-12-08/victoria-to-pursue-specific-offence-for-crimes-unborn-babies/107473862)｜授權：版權屬澳洲廣播公司（ABC）及公眾

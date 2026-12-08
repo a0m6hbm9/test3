@@ -88,13 +88,13 @@ Extending the legal limit from 14 days after an egg is fertilised up to 30 days 
 
 
 ---
-## Germany facing watershed as far-right AfD nears real power for first time
+## Feeling gloomy? Parts of the UK have gone a week without sunshine
 
 *2026-12-08*
 
-Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.
+The start of December has left many parts of the UK with very little recorded sunshine, if any at all.
 
-> 原文出處：[Germany facing watershed as far-right AfD nears real power for first time](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Feeling gloomy? Parts of the UK have gone a week without sunshine](https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,6 +178,16 @@ Three teenagers have been charged over the fatal beating of the Chinese immigran
 
 
 ---
+## Germany facing watershed as far-right AfD nears real power for first time
+
+*2026-12-08*
+
+Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.
+
+> 原文出處：[Germany facing watershed as far-right AfD nears real power for first time](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Banksy tribute to Michael Caine appears in London
 
 *2026-12-07*
@@ -198,6 +208,16 @@ It marks the Ukrainian president's first official audience with the Prince of Wa
 
 
 ---
+## Ethiopian athlete Frehiwot Gesese found dead at 20
+
+*2026-12-08*
+
+Global and Ethiopian athletics bodies mourned her "tragic death", the cause and circumstances of which have not been confirmed.
+
+> 原文出處：[Ethiopian athlete Frehiwot Gesese found dead at 20](https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## MPs back Burnham's EU reset bill as Brexit divisions return
 
 *2026-12-07*
@@ -205,26 +225,6 @@ It marks the Ukrainian president's first official audience with the Prince of Wa
 MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month.
 
 > 原文出處：[MPs back Burnham's EU reset bill as Brexit divisions return](https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Belgian murderer swaps clothes with daughter to escape prison
-
-*2026-12-07*
-
-Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.
-
-> 原文出處：[Belgian murderer swaps clothes with daughter to escape prison](https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Feeling gloomy? Parts of the UK have gone a week without sunshine
-
-*2026-12-08*
-
-The start of December has left many parts of the UK with very little recorded sunshine, if any at all.
-
-> 原文出處：[Feeling gloomy? Parts of the UK have gone a week without sunshine](https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -298,33 +298,23 @@ Former Manchester United and England captain Wayne Rooney has enjoyed a renaissa
 
 
 ---
-## Man Utd drawn away to Chelsea in FA Cup third round
+## Ethiopian athlete Frehiwot Gesese found dead at 20
 
-*2026-12-07*
+*2026-12-08*
 
-Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.
+Global and Ethiopian athletics bodies mourned her "tragic death", the cause and circumstances of which have not been confirmed.
 
-> 原文出處：[Man Utd drawn away to Chelsea in FA Cup third round](https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Former England captain Knight retires
-
-*2026-12-07*
-
-Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.
-
-> 原文出處：[Former England captain Knight retires](https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Ethiopian athlete Frehiwot Gesese found dead at 20](https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## VAR dominates narrative in cup final dress rehearsal
+## Norwich boss Clement to take medical leave from club
 
 *2026-12-07*
 
-All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.
+Norwich City boss Philippe Clement will take a "period of medical leave" from his role as head coach, the Championship club have announced.
 
-> 原文出處：[VAR dominates narrative in cup final dress rehearsal](https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Norwich boss Clement to take medical leave from club](https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -335,6 +325,16 @@ All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the 
 BBC Sport looks at the key talking points heading into arguably the biggest fight in British boxing history as rivals Tyson Fury and Anthony Joshua meet in Cardiff.
 
 > 原文出處：[A punch machine and overnight trains - Fury-Joshua talking points](https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Two Major League Baseball pitchers convicted in six-figure gambling scheme
+
+*2026-12-07*
+
+The Cleveland Guardians players had been accused of rigging bets placed on individual pitches.
+
+> 原文出處：[Two Major League Baseball pitchers convicted in six-figure gambling scheme](https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

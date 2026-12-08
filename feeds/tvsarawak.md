@@ -182,6 +182,32 @@ Keseluruhan rampasan dadah dalam kes berprofil tinggi itu dianggarkan seberat 1,
 
 
 ---
+## AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-10.35.59-PM.jpeg&q=75)
+
+MIRI, 7 Dis: Cadangan memperluas jaringan penerbangan AirBorneo ke Korea Selatan berpotensi membuka peluang baharu kepada sektor pelancongan dan perniagaan di Miri, khususnya menerusi kemasukan pelancong dari negara itu.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kedudukan Miri yang lebih dekat dengan Korea berbanding beberapa destinasi lain di Sarawak boleh dimanfaatkan bagi menarik lebih ramai pelancong, termasuk mereka yang berminat dengan aktiviti golf.
+
+Menurutnya, kehadiran pelancong Korea bukan sahaja memberi manfaat kepada sektor pelancongan, malah berpotensi merancakkan industri perkhidmatan tempatan, termasuk restoran dan perniagaan berkaitan hospitaliti.
+
+“Apabila pelancong dari Korea datang ke Miri untuk bermain golf, mereka juga akan berkunjung ke restoran dan menggunakan perkhidmatan tempatan. Ini akan memberi peluang kepada sektor perniagaan di Miri untuk berkembang,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Makan Malam Penghargaan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) di sini, malam tadi.
+
+Tambahnya, peluasan jaringan penerbangan antarabangsa menerusi AirBorneo mampu memperkukuh hubungan Sarawak dengan pasaran luar, selain mewujudkan limpahan ekonomi kepada komuniti perniagaan tempatan.
+
+Cadangan menghubungkan Sarawak dengan Korea Selatan turut memberi tumpuan kepada Pulau Jeju, yang terkenal sebagai destinasi pelancongan dan diiktiraf sebagai UNESCO Global Geopark.
+
+Usaha itu selaras dengan pendekatan kerajaan negeri untuk memperluas akses udara serta meningkatkan daya tarikan Sarawak sebagai destinasi pelancongan antarabangsa. – TVS
+
+> 原文出處：[AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS](https://www.tvsarawak.my/2026/12/07/airborneo-ke-korea-berpotensi-perkasa-sektor-pelancongan-miri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 砂同心善堂喜迎一甲子 秉慈悲精神持续济世 - TVS
 
 *2026-12-07*
@@ -239,32 +265,6 @@ Terdahulu, Anyi mengambil keputusan bertanding sebagai calon bebas selepas tidak
 Pada PRU DUN Sarawak ke-13, Alexander berdepan saingan tiga penjuru menentang Anyi dan calon Parti Bansa Dayak Sarawak (PBDS), Tedwin Beti.-TVS
 
 > 原文出處：[Sikie nafi Anyi calon mesra GPS, minta pengundi tidak terkeliru - TVS](https://www.tvsarawak.my/2026/12/07/sikie-nafi-anyi-calon-mesra-gps-minta-pengundi-tidak-terkeliru/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-10.35.59-PM.jpeg&q=75)
-
-MIRI, 7 Dis: Cadangan memperluas jaringan penerbangan AirBorneo ke Korea Selatan berpotensi membuka peluang baharu kepada sektor pelancongan dan perniagaan di Miri, khususnya menerusi kemasukan pelancong dari negara itu.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kedudukan Miri yang lebih dekat dengan Korea berbanding beberapa destinasi lain di Sarawak boleh dimanfaatkan bagi menarik lebih ramai pelancong, termasuk mereka yang berminat dengan aktiviti golf.
-
-Menurutnya, kehadiran pelancong Korea bukan sahaja memberi manfaat kepada sektor pelancongan, malah berpotensi merancakkan industri perkhidmatan tempatan, termasuk restoran dan perniagaan berkaitan hospitaliti.
-
-“Apabila pelancong dari Korea datang ke Miri untuk bermain golf, mereka juga akan berkunjung ke restoran dan menggunakan perkhidmatan tempatan. Ini akan memberi peluang kepada sektor perniagaan di Miri untuk berkembang,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Makan Malam Penghargaan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) di sini, malam tadi.
-
-Tambahnya, peluasan jaringan penerbangan antarabangsa menerusi AirBorneo mampu memperkukuh hubungan Sarawak dengan pasaran luar, selain mewujudkan limpahan ekonomi kepada komuniti perniagaan tempatan.
-
-Cadangan menghubungkan Sarawak dengan Korea Selatan turut memberi tumpuan kepada Pulau Jeju, yang terkenal sebagai destinasi pelancongan dan diiktiraf sebagai UNESCO Global Geopark.
-
-Usaha itu selaras dengan pendekatan kerajaan negeri untuk memperluas akses udara serta meningkatkan daya tarikan Sarawak sebagai destinasi pelancongan antarabangsa. – TVS
-
-> 原文出處：[AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS](https://www.tvsarawak.my/2026/12/07/airborneo-ke-korea-berpotensi-perkasa-sektor-pelancongan-miri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
