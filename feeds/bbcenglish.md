@@ -12,7 +12,7 @@ The BBC's technology editor Zoe Kleinman explains how the ban will work when enf
 
 *2026-12-08*
 
-The girl will become only the second child to be awarded the UK's highest civillian bravery award.
+The girl will become only the second child to be awarded the UK's highest civilian bravery award.
 
 > 原文出處：[Girl awarded George Cross for heroism during Southport attack](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -118,6 +118,16 @@ When will the social media ban come in, what's included, how will age checks wor
 
 
 ---
+## Two years after Assad, optimism gives way to realism in Syria
+
+*2026-12-08*
+
+It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.
+
+> 原文出處：[Two years after Assad, optimism gives way to realism in Syria](https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Selena Gomez on her hot British summer of 2026
 
 *2026-12-08*
@@ -138,16 +148,6 @@ So-called "seesaw marriages" see partners toggle who can focus entirely on their
 
 
 ---
-## The unexpected and surprising details in the 958-page Man City document
-
-*2026-12-07*
-
-The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.
-
-> 原文出處：[The unexpected and surprising details in the 958-page Man City document](https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'
 
 *2026-12-08*
@@ -158,13 +158,13 @@ Many front pages focus on the incoming social media ban for under-16s.
 
 
 ---
-## Israel is on the verge of a new government. What next?
+## The unexpected and surprising details in the 958-page Man City document
 
 *2026-12-07*
 
-Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.
+The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.
 
-> 原文出處：[Israel is on the verge of a new government. What next?](https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The unexpected and surprising details in the 958-page Man City document](https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

@@ -1,10 +1,30 @@
-## Jones trial witnesses pre-discussed evidence out of loyalty, court hears
+## Canberra man recycles one-millionth container through ACT deposit scheme
+
+*2026-12-08｜Caitlin Maloney*
+
+Ryan Gilligan's mum founded RecycleAbilities to support her son's communication and decision making.
+
+> 原文出處：[Canberra man recycles one-millionth container through ACT deposit scheme](https://www.abc.net.au/news/2026-12-08/canberra-man-recycles-one-millionth-container/107474978)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Teen charged over crash that killed pregnant woman denied bid to suppress name
+
+*2026-12-08｜Alexandra Alvaro*
+
+A magistrate rejects a bid from a teenager charged over a crash that killed a pregnant woman to keep his name out of the media.
+
+> 原文出處：[Teen charged over crash that killed pregnant woman denied bid to suppress name](https://www.abc.net.au/news/2026-12-08/narre-warren-fatal-crash-teen-court-sayera-zaki-aylin/107474596)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Alan Jones witness lied in court to protect broadcaster, trial told
 
 *2026-12-08｜Isobel Roe*
 
 Mr Jones showed a pattern of behaviour when he allegedly indecently assaulted and sexually touched five men over a period of about 20 years, the Crown has argued.
 
-> 原文出處：[Jones trial witnesses pre-discussed evidence out of loyalty, court hears](https://www.abc.net.au/news/2026-12-08/nsw-sydney-alan-jones-trial-court-closing-arguments/107475686)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Alan Jones witness lied in court to protect broadcaster, trial told](https://www.abc.net.au/news/2026-12-08/nsw-sydney-alan-jones-trial-court-closing-arguments/107475686)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -108,13 +128,13 @@ Former QBCC commissioner Brett Bassett has told a commission of inquiry into the
 
 
 ---
-## Breaking: Woolworths shuts down website, rewards program after cyber attack
+## Woolworths shuts down website and rewards program after cyber attack
 
 *2026-12-08｜Emilia Terzon and Scout Wallen*
 
 Woolworths shuts down its website and rewards program in Australia and New Zealand as it investigates a further cybersecurity incident.
 
-> 原文出處：[Breaking: Woolworths shuts down website, rewards program after cyber attack](https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Woolworths shuts down website and rewards program after cyber attack](https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ US military heavyweights have been spotted at China's biggest military expo, whi
 Paramedics and ambulance call-takers in the ACT are facing increasing incidents of violence and aggression, prompting a call for Canberrans to "do much better than this".
 
 > 原文出處：[Paramedics 'deserve to do their jobs without fear' as abuse increases](https://www.abc.net.au/news/2026-12-08/occupational-violence-act-paramedics-ambulance-call-takers/107474496)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Copyright changes to allow AI scraping a threat to contracts, lawyers say
-
-*2026-12-08｜Malcolm Sutton*
-
-Law experts say legislative changes could affect existing contracts between authors and publishers and that there needs to be a "compelling justification and genuine consultation with the people affected".
-
-> 原文出處：[Copyright changes to allow AI scraping a threat to contracts, lawyers say](https://www.abc.net.au/news/2026-12-08/ai-copyright-laws-existing-contracts-publishers-authors/107469508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Driver charged over fatal crash into Launceston food court
-
-*2026-12-08｜Hayden Smith*
-
-It is alleged a 66-year-old Tasmanian driver charged with one count of causing death by negligent driving is susceptible to uncontrolled seizures.
-
-> 原文出處：[Driver charged over fatal crash into Launceston food court](https://www.abc.net.au/news/2026-12-08/christopher-broadhurst-wayne-mortys-food-court-fatal-crash-bail/107473994)｜授權：版權屬澳洲廣播公司（ABC）及公眾

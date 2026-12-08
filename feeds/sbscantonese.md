@@ -8,13 +8,13 @@
 
 
 ---
-## 高息加劇3%壓力測試重擔 按揭人士淪「房貸監獄」
+## 高息加劇3%壓力測試重擔 按揭人士困「房貸監獄」
 
 *2026-12-08*
 
-信用滿分卻遭銀行拒於門外？在基準利率維持 18 年高位之際，外界開始質疑澳洲的按揭壓力測試規定是否需要重新檢討。 #sbsaudiopodcast #sbscantonese #cantonese
+信用評分滿分仍遭銀行拒批？基準利率維持在 18 年高位，澳洲按揭壓力測試規定是否需要重新檢討，備受關注。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[高息加劇3%壓力測試重擔 按揭人士淪「房貸監獄」](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-prison-08-12-2026/ddy6qediy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[高息加劇3%壓力測試重擔 按揭人士困「房貸監獄」](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-prison-08-12-2026/ddy6qediy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

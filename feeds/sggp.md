@@ -96,6 +96,20 @@
 
 
 ---
+## 越南与捷克联合声明（全文）
+
+*2026-12-08*
+
+据越通社报道， 值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表联合声明。全文如下：
+
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+> 原文出處：[越南与捷克联合声明（全文）](https://cn.sggp.org.vn/越南与捷克联合声明全文-post147396.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 胡志明市人民议会2026年颁布238项决议
 
 *2026-12-08*
@@ -149,20 +163,6 @@
 2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
 > 原文出處：[越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问](https://cn.sggp.org.vn/越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问-post147390.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 党中央总书记、国家主席苏林：越捷需要推动经济合作取得强劲转变
-
-*2026-12-08*
-
-据越通社报道，12月7日，党中央总书记、国家主席苏林在河内会见了正在对越南进行正式访问的捷克总理安德烈·巴比什。
-
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
-
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
-
-> 原文出處：[党中央总书记、国家主席苏林：越捷需要推动经济合作取得强劲转变](https://cn.sggp.org.vn/党中央总书记国家主席苏林越捷需要推动经济合作取得强劲转变-post147383.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

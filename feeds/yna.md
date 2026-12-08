@@ -1,3 +1,27 @@
+## 韩政府拟将刑责年龄下调为“不满13周岁” | 韩联社
+
+*2026-12-08*
+
+韩联社首尔12月8日电 韩国政府8日决定，将刑事责任年龄由现行的“不满14周岁”调整为“不满13周岁”。
+
+法务部次官（副部长）徐桢旼当天出席国务会议并汇报称，将所有犯罪类型的刑事责任年龄一律下调至不满13周岁比较妥当。当前未成年罪犯人员中，13岁者占比高达60%以上，这是判断依据之一。他还说，法务部将尽早推进《刑法》和《少年法》修改工作，并研究构建未成年人犯罪防治体系，制定加强教育改造方案。
+
+就调整刑责年龄的背景，徐桢旼表示，按照现行法律规定，即便犯下重罪，却只因年少而被从轻或免受处罚，这让广大民众深感不安。虽然法务部正在实行防范未成年人犯罪的多项政策，但相关犯罪却每年都在增多。
+
+总统李在明在听取汇报后，对法务部相关方案表示赞同。他表示，部分观点认为应将刑责年龄降至不满12周岁，甚至主张针对重大犯罪进一步降低承担刑责的年龄门槛。但国务委员普遍认为，可先将刑责年龄统一下调1岁，观察两三年后再判断是否有必要采取进一步的措施。据此，建议先按这一方案推进实施。（完）
+
+![12月8日，在总统府青瓦台，李在明（左三）主持召开国务会议。 韩联社/青瓦台通讯摄影记者团](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F08%2FPYH2026120805190001300_P4.jpg&q=75)
+
+12月8日，在总统府青瓦台，李在明（左三）主持召开国务会议。 韩联社/青瓦台通讯摄影记者团
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+
+> 原文出處：[韩政府拟将刑责年龄下调为“不满13周岁” | 韩联社](https://cn.yna.co.kr/view/ACK20261208001600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+
+
+---
 ## 首尔市长吴世勋会见上海市长朱忠明 | 韩联社
 
 *2026-12-08*
@@ -20,7 +44,7 @@
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
 > 原文出處：[首尔市长吴世勋会见上海市长朱忠明 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -42,9 +66,9 @@
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
-LG新能源大部分工厂复产 最早明日全部复工
+在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
 
 > 原文出處：[韩国普莱米娅航空开通仁川至宁波航线 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -66,7 +90,7 @@ LG新能源于6日凌晨遭到网络攻击，为防止损失进一步扩大，�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
 > 原文出處：[LG新能源大部分工厂复产 最早明日全部复工 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -96,9 +120,7 @@ LG新能源于6日凌晨遭到网络攻击，为防止损失进一步扩大，�
 
 在韩出生大熊猫“睿宝”“辉宝”12月将返回中国
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
-
-LG新能源大部分工厂复产 最早明日全部复工
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
 在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
 
@@ -124,7 +146,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
 > 原文出處：[TXT将为联合国儿基会80周年纪念活动发表演讲 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -154,7 +176,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
 > 原文出處：[韩国电影《可能的爱》获金球奖四项提名 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -216,7 +238,7 @@ LG新能源大部分工厂复产 最早明日全部复工
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
 > 原文出處：[详讯：韩10月国际收支经常项目顺差503.6亿美元 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -268,9 +290,9 @@ LG新能源大部分工厂复产 最早明日全部复工
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
-LG新能源大部分工厂复产 最早明日全部复工
+在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
 
 快讯：韩10月国际收支经常项目顺差503.6亿美元
 
@@ -316,7 +338,7 @@ LG新能源大部分工厂复产 最早明日全部复工
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月8日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261104004600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -392,7 +414,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
 > 原文出處：[韩政府发布公共机构招聘考试防AI作弊指南 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -424,7 +446,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月7日韩联社要闻简报 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -450,7 +472,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
 > 原文出處：[首尔中央地方法院法官集体反对弹劾最高院院长 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -474,7 +496,7 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
 
 > 原文出處：[LG新能源部分工厂复工 在华工厂尚待复产 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -505,25 +527,3 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 ![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[李在明：要以五大地方机场为依托提振地方旅游 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
-
-
----
-## 韩总统府：美方部分解除与韩共享涉朝情报限制 | 韩联社
-
-*2026-12-07*
-
-韩联社首尔12月7日电 韩国总统府青瓦台7日就美方不与韩方共享部分涉朝情报一事表示，据了解，相关措施在很大程度上已被解除。
-
-青瓦台高官当天被媒体记者问及相关提问时作如上表述。但该官员否认部分媒体有关“美方在韩方更换‘自主派’外交、安全负责人之后解除相关措施”的报道，表示并非韩方人事调整从中起作用。该官员强调，并不是所谓的“清除自主派”在美方解除相关措施方面起作用，而是韩美其间就有关问题保持了战略沟通。
-
-该官员指出，（媒体）常用“自主派”表述，但并不存在所谓的“自主派”和“同盟派”，只有“国益派”。我对用特定派别分类政府外交、安全负责人的做法表示遗憾。
-
-所谓“自主派”奉行以韩朝关系为重心确立外交与安全路线的原则，“同盟派”则主张应以韩美同盟为基础树立外交路线。总统李在明11月23日改组内阁，在此轮人事任免中被视为“自主派”代表人物的统一部长官郑东泳、国家情报院院长李锺奭均被更换，备受关注。据悉，美方至今多次向韩方就郑东泳、李锺奭等所谓“自主派”人士负责外交与安全事务表示了不满。（完）
-
-![资料图片：青瓦台 韩联社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F02%2F02%2F10%2FPCM20260202000210990_P4.jpg&q=75)
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
-
-> 原文出處：[韩总统府：美方部分解除与韩共享涉朝情报限制 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有

@@ -214,8 +214,6 @@
 
 警方表示，这名男子是澳洲公民，涉嫌替中国国家安全部搜集情报。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 澳洲联邦警署将于稍后将召开记者会，说明案情。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
@@ -241,6 +239,8 @@
 （法新社华盛顿7日电） 美国总统川普（Donald Trump）今天指出，若国会没能避免联邦政府在耶诞节期间停摆，将被迫撤走驻扎于亚洲和欧洲等地区的美军。 美国国会议员正忙于在11日期限前达成联邦政府经费的协议。
 
 川普于自家社群平台「真实社群」（Truth Social）发文写道：「如果民主党迫使政府关门，我们将被迫从亚洲、欧洲（包括乌克兰与北大西洋公约组织）、非洲及世界其他地区撤出我们的部队。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 他还表示：「除此之外，我们将无法提供任何进一步的对外援助，包括对乌克兰。」
 

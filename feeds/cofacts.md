@@ -1,3 +1,23 @@
+## https://share.google/KJzq1V27t2lBNth4m
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://share.google/KJzq1V27t2lBNth4m
+
+> 原文出處：[https://share.google/KJzq1V27t2lBNth4m](https://cofacts.tw/article/o4jiz1wefd0q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 🦵老人養生，最怕跌倒。民間有「一摔減三壽」之說。96歲高齡的投資界傳奇人物沃倫·巴菲特於12月1日安詳離世，伯克希爾·哈撒韋公司宣布消息時未公布具體死因。巴菲特…
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+🦵老人養生，最怕跌倒。民間有「一摔減三壽」之說。96歲高齡的投資界傳奇人物沃倫·巴菲特於12月1日安詳離世，伯克希爾·哈撒韋公司宣布消息時未公布具體死因。巴菲特在離世前數月曾因跌倒導致腿部骨折，之後只能坐輪椅，且始終未完全康復。——完整報導見留言👇
+
+> 原文出處：[🦵老人養生，最怕跌倒。民間有「一摔減三壽」之說。96歲高齡的投資界傳奇人物沃倫·巴菲特於12月1日安詳離世，伯克希爾·哈撒韋公司宣布消息時未公布具體死因。巴菲特…](https://cofacts.tw/article/o02t9bmps7yr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 大家滑手機的時候
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -2219,35 +2239,3 @@ F 換2代敬老卡時若沒帶舊卡
 https://youtube.com/shorts/tVhJX8-16dU?si=WGwm5gCJ3awlhA8w
 
 > 原文出處：[https://youtube.com/shorts/tVhJX8-16dU?si=WGwm5gCJ3awlhA8w](https://cofacts.tw/article/z09e1dr8c57a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://share.google/ruVMnXE6FSh2HJ7UC
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://share.google/ruVMnXE6FSh2HJ7UC
-
-> 原文出處：[https://share.google/ruVMnXE6FSh2HJ7UC](https://cofacts.tw/article/3tm1x6cgrcnou)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 每天工作這麼辛苦，下班之後是不是想好好放鬆一下？
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-每天工作這麼辛苦，下班之後是不是想好好放鬆一下？
-
-如果有個又騷又漂亮的女生現在就邀請你，你會赴約嗎？
-
-用嘴、用身體服務到軟，像情侶做到天亮。
-
-想發洩、想插、想換姿勢都可以講。附近正妹可馬上過去。
-
-上班好累，就讓今晚只剩享受。
-
-SM／F罩杯／空姐制服／口爆／各種性癖通通可以。
-
-加LINE：aynb9
-
-> 原文出處：[每天工作這麼辛苦，下班之後是不是想好好放鬆一下？](https://cofacts.tw/article/2xee4mg20par)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

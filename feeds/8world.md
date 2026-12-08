@@ -1,3 +1,73 @@
+## 星展推出代币化实体黄金交易服务
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--bXW3UQ9i--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2024%2F11%2F07%2Fw_3.png%3Fitok%3DwTOy4BzQ&q=75)
+
+星展银行。（图：路透社/Caroline Chia）
+
+星展银行即日起（8日）推出代币化实体黄金（tokenised physical gold）交易服务，客户可以买卖低至1克的实体黄金代币（Physical Gold Token）。
+
+根据星展今天发出的新闻稿，星展银行推出实体黄金代币（Physical Gold Token，简称PGT），成为本地首家提供代币化实体黄金的银行。
+
+每枚1克的代币对应星展存放在专属金库内的1克实体黄金。按照今天的金价计算，一克黄金约值160新元。
+
+代币化是指将实物资产的所有权，转化为可以进行电子交易的数字代币。星展银行在今年6月时曾公布相关计划，并说这将是新加坡首个让客户透过单一平台，以数码形式接触、持有及交易代币化实物黄金的相关服务。
+
+根据新闻稿，从今天起，星展和储蓄银行客户、星展丰盛理财（DBS Treasures）客户、星展丰盛私人客户（DBS Treasures Private Client），以及星展私人银行（DBS Private Bank）客户均可通过digibank手机应用程序，买卖最低1克的实体黄金代币，而无需自行储存、运输或为黄金购买保险。
+
+银行的企业客户及机构投资者则可通过客户关系经理进行相关交易。
+
+随着黄金需求持续强劲、投资渠道不断演变，星展表示，通过代币扩大实体黄金的投资渠道并降低实体黄金投资门槛，将让更多零售客户能够与机构及高净值投资者一同参与新加坡不断发展的黄金市场，并且也可为客户提供另一种分散投资组合风险的选择。
+
+此前，由于实体黄金投资通常涉及较高的资金门槛，相关投资渠道主要面向机构及合格投资者。零售客户则一般通过黄金基金或交易所挂牌基金（ETF）参与黄金市场。
+
+星展银行（DBS）集团执行董事兼消费银行与财富管理部主管Shee Tse Koon表示：“我们的目标不只是让投资变得更加便捷，更希望帮助客户建立稳健的投资习惯，为实现更具韧性的财务未来奠定基础。”
+
+去年全球黄金需求超过5000公吨，总值达到创纪录的5550亿美元。亚洲占实体金条和金币投资需求，以及黄金首饰需求的一半以上。
+
+星展银行近期的一项调查也指出，除了实体黄金投资，受访者认为未来12个月增长潜力最强的投资渠道包括交易所挂牌基金、衍生产品和代币化黄金。
+
+随着投资者对黄金投资的兴趣不断增加，星展银行财富管理客户的黄金投资按年增加了两倍。
+
+星展表示，接下来还计划在星展数码交易所（DBS Digital Exchange）推出相关代币，为机构投资者提供另一个投资代币化黄金的渠道。
+
+此外，银行也计划让客户以1000个代币，兑换1公斤的实体金条，更多详情将在适时公布。
+
+> 原文出處：[星展推出代币化实体黄金交易服务](https://www.8world.com/singapore/dbs-launches-tokenised-physical-gold-3363326)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 涉从峇厘岛跨境向本地借贷者放高利贷多年 两新加坡男子被控
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Ftwo_men_charged.jpg%3Fitok%3Dw6n8kBL_&q=75)
+
+两嫌犯抵达樟宜机场后，随即被刑事侦查局人员逮捕。（图：新加坡警察部队）
+
+两名涉嫌参与境外无牌放贷集团活动的新加坡籍男子，从印度尼西亚被遣返回国后遭警方逮捕，今天（8日）被控上法庭。
+
+控状显示，两名被告分别是36岁的Bryan Neo Shi Jie和38岁的Desmund Tong Mao Yin，他们各面对一项抵触《放贷人法令》的控状。
+
+其中，Bryan Neo Shi Jie被指在2019年10月至今年10月期间，在没有放贷执照的情况下，从印尼峇厘岛向本地借贷者放贷，并收取利息，前后长达七年。Desmund Tong Mao Yin也面对同样的指控，涉案时间从2021年12月至今年10月，前后近五年。
+
+警方昨天（7日）发文告指出，两人因涉嫌参与一个以本地人士为目标的境外无牌放贷集团，早前被警方通缉。警方相信，这个集团与至少1500起涉及非法放贷活动的报案有关。
+
+两人早前因涉嫌在印尼从事犯罪活动，在峇厘岛被拘留。印尼移民当局星期天（6日）将两人遣返回新加坡。他们抵达樟宜机场后，随即被刑事侦查局人员逮捕。
+
+两人今天被控后，法官下令将他们继续还押中央警署。案件展至12月15日再过堂。
+
+在《放贷人法令》下，即使经营者身处海外，只要完全或部分从境外经营新加坡的放贷业务，法律上仍视为在新加坡经营放贷业务。
+
+无牌经营放贷业务，初犯罪成可被判坐牢最长四年，以及罚款3万元至30万元，另可被判鞭刑最多六下。
+
+再犯者一旦罪成，可被判坐牢最长七年，以及罚款3万元至30万元，另可被判鞭刑最多12下。
+
+> 原文出處：[涉从峇厘岛跨境向本地借贷者放高利贷多年 两新加坡男子被控](https://www.8world.com/singapore/two-men-charged-with-assisting-in-the-business-of-an-unlicensed-3363361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 河川生态园又迎新成员 小熊猫“可玥”从台北抵新
 
 *2026-12-08*
@@ -347,88 +417,6 @@ There are currently 17 active dengue clusters islandwide, including three hotspo
 旅客出国购物时，应留意自己可享有的消费税减免额，如实申报物品，并缴付应缴的消费税，以免触法。
 
 > 原文出處：[【一文看懂】海外购物回国须缴消费税？ 拆包装、穿新品能免税吗？](https://www.8world.com/singapore/tax-evasion-3363141)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 新加坡和文莱近百人参与联合演习 提升爆炸后调查能力
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_232551.png%3Fitok%3DrrE8uwkz&q=75)
-
-今年的演习共进行了五次实地引爆测试。（图：新加坡警察部队）
-
-新加坡警察部队与文莱皇家警察部队举行联合演习，加强爆炸后调查能力。演习共有近100人参与，除了进行实地训练，也测试能以三维模型呈现爆炸现场的法证软件。
-
-新加坡警察部队今天（7日）发文告表示，第七届太阳风演习（Exercise Solar Wind）于11月16日至19日在文莱举行，并获得内政科技局和卫生科学局的支持。
-
-这项演习是警方持续加强爆炸后调查能力，以及深化与本地和海外机构合作的举措之一。
-
-今年的演习共进行了五次实地引爆测试，为参与人员提供测试科技工具及研究爆炸效应的机会。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_232612.png%3Fitok%3DRuieSFZh&q=75)
-
-新加坡与文莱两国警察部队进行实地爆炸测试。（图：新加坡警察部队）
-
-其中，内政科技局法证专业研究中心测试了一款自主研发的软件，能够生成爆炸现场的三维模型，并标记潜在证据的位置。
-
-团队希望通过实地测试进一步完善软件，以便日后应用于实际调查工作。
-
-此外，防御安全中心人员也参与演习，观察爆炸对周围环境造成的影响及破坏。
-
-警方指出，贴近真实情况的演习场景，让参与人员有机会运用并提升调查及法证分析技能。
-
-警方表示，爆炸后调查是处理涉及简易爆炸装置（Improvised Explosive Devices，简称IED）案件的重要环节。
-
-内政科技局的炸弹技术调查组和罪案现场专家，与警队综合法证服务处及调查警员紧密合作，通过系统性勘查爆炸现场、收集及分析证据，还原事发经过，并寻找有助于确认涉案人员身份的线索。
-
-例如，通过对爆炸现场残留碎片进行法证分析，调查人员可进一步了解涉案爆炸装置的特征及作案手法。现场勘查也有助于初步判断所涉及的爆炸物类型。
-
-这些调查结果对于迅速锁定涉案人员、防止进一步的伤害或损失，以及为后续刑事检控提供证据支持，至关重要。
-
-![（图：新加坡警察部队）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_232510.png%3Fitok%3DYVmbVi4M&q=75)
-
-![（图：新加坡警察部队）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_232632.png%3Fitok%3Dugwx970O&q=75)
-
-![（图：新加坡警察部队）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_232533.png%3Fitok%3DJPfw2i_U&q=75)
-
-刑事侦查局局长林玮扬高级助理警察总监在文告中指出，如此规模的实地爆炸演习并不常见，对警员而言是宝贵的训练机会。
-
-“我们不能等到真正发生事故，才知道自己是否准备充分。通过太阳风演习，我们能够在接近实况的条件下检验行动能力、磨练技能，并加强同文莱警方的协调合作。”
-
-> 原文出處：[新加坡和文莱近百人参与联合演习 提升爆炸后调查能力](https://www.8world.com/singapore/exercise-solar-wind-post-blast-investigations-brunei-3363136)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## Azalea发电邮通知Astrea债券持有人 持债金额等资料受影响
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F21%2F2026-10-21_18h15_50.png%3Fitok%3Dh-kgCT8x&q=75)
-
-淡马锡控股旗下Azalea投资管理公司（Azalea Investment Management）就早前的数据泄露事件，向Astrea私募股权债券持有人发出电邮通知。（图：iStock）
-
-淡马锡控股旗下Azalea投资管理公司（Azalea Investment Management）就早前的数据泄露事件，向Astrea私募股权债券持有人发出电邮通知，证实外泄的个人资料包括身份证号码及所持债券金额。
-
-据电邮内容，受影响的资料涵盖持有人的姓名、联络资料（住址、电邮地址或电话号码）、新加坡身份证号码、外国人身份证号码（FIN）或护照号码、国籍、原籍国，以及所持有Astrea债券金额。
-
-公司强调，事件不涉及银行账户资料、密码或登录凭证。客户持有的Astrea债券也未受影响，相关管理系统照常运作。
-
-Azalea表示，目前正持续监测相关平台和渠道，截至发送电邮时，尚未发现有关资料被公开或滥用的证据。
-
-公司也指出，此次通知仅针对已确认受影响的Astrea债券相关资料。如果客户还持有Azalea旗下其他基金，或后续调查发现有更多资料受影响，公司将另行通知。
-
-《8视界新闻网》早前报道 ，Azalea于本月1日公布，公司在上个月26日发现网络安全事件，导致系统及部分客户个人资料遭未经授权访问，约8万7000名投资者和债券持有人受影响。
-
-公司已采取措施控制事态，聘请外部网络安全专家展开调查，并向新加坡金融管理局、个人资料保护委员会和警方通报。
-
-金管局当时表示正密切跟进事件，并与公司合作查明根本原因及加强网络安全措施。
-
-《8视界新闻网》已就最新进展联系Azalea，以了解更多详情。
-
-针对身份证号、联络资料和持债金额等外泄风险，Azalea也在电邮中向持有人说明可采取的防范措施，提醒投资者留意可疑来电或钓鱼讯息。
-
-> 原文出處：[Azalea发电邮通知Astrea债券持有人 持债金额等资料受影响](https://www.8world.com/singapore/azalea-data-breach-astrea-bondholders-singapore-3363126)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1596,6 +1584,102 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
+## 梁烈唯发悼念帖引发误会，网友以为92岁罗兰离世！
+
+*2026-12-08*
+
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_oscar-leung-tribute-post-sparks-death-rumours-about-92-year-old-helena-law.jpeg%3Fitok%3Dyrj2CJjw&q=75)
+
+（综合讯）梁烈唯近日在社媒上发布一张紫色风信子及双手合十的图片，没有附上文字，引起网友猜测。由于平台自动出现“罗兰姐”的相关搜索提示，不少网友误以为92岁的资深演员罗兰离世，消息一度引发恐慌，幸好随后有网友澄清只是一场误会。
+
+事实上，梁烈唯发帖悼念的对象并非罗兰，而是近日在美国纽约遇袭身亡的华裔厨师梁杰财。据报道，他在布鲁克林遇袭后，经9天抢救仍不幸离世，事件引起关注。
+
+梁烈唯与罗兰曾在TVB多次合作，私下交情深厚，梁烈唯一直视她为尊敬的前辈，也经常探望对方。此次因平台关联搜索而引发乌龙，让不少网友虚惊一场。
+
+![艺人直播带货有多好赚？梁烈唯说了！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261119_ent_e-news_oscar-leung-reveals-how-lucrative-is-livestream-selling-for-celebrities_0.png%3Fitok%3DGPM_G5c_&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[梁烈唯发悼念帖引发误会，网友以为92岁罗兰离世！](https://www.8world.com/e-news/oscar-leung-tribute-post-sparks-death-rumours-about-92-year-old-helena-law-3363431)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 徐冬冬宣布2027年息影，转任老公尹子维经纪人
+
+*2026-12-08*
+
+（综合讯）徐冬冬近日宣布将于明年正式退出演艺圈，结束演员生涯。徐冬冬表示，息影并非要退圈，而是希望转换跑道，未来将专注经营个人自媒体、发展导演事业，同时担任老公尹子维的经纪人。此外，重情重义的她透露，早在今年初就已与椰树集团签下免费代言合约，未来还将与家人继续零酬劳为品牌代言。即使品牌日后启用新代言人，她也会给予支持。徐冬冬表示，椰树集团曾在她面对争议时给予支持，因此她也愿意在品牌遇到争议时站出来支持对方。消息曝光后引发网友热议，不少影迷对她息影感到不舍，同时也祝福她以导演和经纪人的新身份开启事业新篇章。
+
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_xu-dong-dong-announces-retirement-from-acting-in-2027.jpeg%3Fitok%3Ds3A27lt3&q=75)
+
+Xu Dongdong announces retirement in 2027, will become husband Terence Wan's manager
+
+Xu Dongdong announced that she will retire next year, ending her acting career, but not leaving showbiz entirely as she plans to shift her career direction. She will focus on running her personal social media accounts, pursuing directing work and serving as her husband Terence Wan's manager. Earlier this year, she also signed an unpaid endorsement deal with Coconut Palm Group, and will continue supporting the brand with her family without pay in future, in return for the company's backing during a period of controversy.
+
+徐冬冬宣布将于明年息影，结束演员生涯，但并非全面退圈，而是准备转换事业方向。
+
+徐冬冬未来将专注经营个人自媒体、发展导演工作，并担任老公尹子维的经纪人。
+
+徐冬冬今年初已与椰树集团签下免费代言合约，未来也会和家人继续零酬劳支持品牌，以回报对方曾在争议时期力挺她。
+
+（综合讯）徐冬冬近日宣布将于明年正式退出演艺圈，结束演员生涯。
+
+徐冬冬表示，息影并非要退圈，而是希望转换跑道，未来将专注经营个人自媒体、发展导演事业，同时担任老公尹子维的经纪人。
+
+此外，重情重义的她透露，早在今年初就已与椰树集团签下免费代言合约，未来还将与家人继续零酬劳为品牌代言。即使品牌日后启用新代言人，她也会给予支持。
+
+徐冬冬表示，椰树集团曾在她面对争议时给予支持，因此她也愿意在品牌遇到争议时站出来支持对方。消息曝光后引发网友热议，不少影迷对她息影感到不舍，同时也祝福她以导演和经纪人的新身份开启事业新篇章。
+
+“世纪婚宴”临时取消，尹子维、徐冬冬完成简单家宴婚礼，还将办答谢宴！
+
+![“世纪婚宴”临时取消，尹子维、徐冬冬完成简单家宴婚礼，还将办答谢宴！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F25%2F20260325_ent_e-newsterence-wan-and-raquel-xu_01.jpeg%3Fitok%3DIf9TECdT&q=75)
+
+尹子维、徐冬冬北京同试婚纱，亲曝婚礼时间和地点
+
+![尹子维、徐冬冬北京同试婚纱，亲曝婚礼时间和地点](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F12%2F20250912_ent_terenceyin_xudongdong.jpg%3Fitok%3DGv7s7zdR&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[徐冬冬宣布2027年息影，转任老公尹子维经纪人](https://www.8world.com/e-news/xu-dong-dong-announces-retirement-from-acting-in-2027-3363376)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 何润东揭爱情剧背后人性黑暗面 现场改剧本挑战泰国女主角极限
 
 *2026-12-08*
@@ -1815,58 +1899,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[NONO入狱后，朱海君被目击现身旗山天后宫](https://www.8world.com/e-news/angel-chu-spotted-at-qishan-tianhou-temple-after-nono-imprisonment-3363241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 食谱：参巴虾米苏东
-
-*2026-12-07*
-
-材料：苏东（去内脏、去皮、洗净）/300g食用油/2汤匙红葱蓉/1汤匙红辣椒（剁碎）/1条小米椒（剁碎）/4条虾米（浸软后剁碎）/50g调味料：蚝油/1汤匙酱油/半汤匙白糖/4茶匙绍兴酒/1汤匙做法：1. 将处理好的苏东彻底洗净，在苏东内侧轻轻划上十字花刀，再切成适口大小。2. 锅中烧水至沸腾，放入苏东快速汆烫约10–20秒。看到苏东开始卷曲，立即捞起，沥干备用。3. 将油倒入锅中，以中火加热，放入红葱蓉，炒至微金黄色。4. 加入红辣椒、小米椒和虾米碎，持续翻炒2分钟，直到虾米香气充分释放，呈现浓郁干香。5. 加入调味料，快速翻炒均匀，让调味料与虾米辣椒充分融合。炒至酱汁稍微浓稠、香气四溢。6. 将汆烫好的苏东铺在盘中，把炒好的辣椒虾米酱均匀淋在苏东上，轻轻拌匀，让苏东吸收酱料的鲜香，趁热上桌。
-
-因为杨林的一句话，陈升和齐秦在餐厅打起来了！
-
-金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
-
-4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_food_sambal-sotong-with-dried-shrimp-recipe.jpeg%3Fitok%3DJByrzIJ4&q=75)
-
-（食谱、图：Mr. Peter Cooking Show FB）
-
-苏东（去内脏、去皮、洗净）/300g食用油/2汤匙红葱蓉/1汤匙红辣椒（剁碎）/1条小米椒（剁碎）/4条虾米（浸软后剁碎）/50g
-
-蚝油/1汤匙酱油/半汤匙白糖/4茶匙绍兴酒/1汤匙
-
-1. 将处理好的苏东彻底洗净，在苏东内侧轻轻划上十字花刀，再切成适口大小。2. 锅中烧水至沸腾，放入苏东快速汆烫约10–20秒。看到苏东开始卷曲，立即捞起，沥干备用。3. 将油倒入锅中，以中火加热，放入红葱蓉，炒至微金黄色。4. 加入红辣椒、小米椒和虾米碎，持续翻炒2分钟，直到虾米香气充分释放，呈现浓郁干香。5. 加入调味料，快速翻炒均匀，让调味料与虾米辣椒充分融合。炒至酱汁稍微浓稠、香气四溢。6. 将汆烫好的苏东铺在盘中，把炒好的辣椒虾米酱均匀淋在苏东上，轻轻拌匀，让苏东吸收酱料的鲜香，趁热上桌。
-
-![食谱：酥炸苏东](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F05%2F20260105_ls_food_crispy-fried-sotong-recipe.jpg%3Fitok%3DZriZJhe3&q=75)
-
-![食谱：宫保苏东虾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F07%2F20250207_ls_food_kung-po-squid-and-shrimp-recipe.jpg%3Fitok%3DaxiiHzU4&q=75)
-
-![食谱：鱿鱼蕹菜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F29%2F20260929_ls_food_cuttlefish-and-kangkong-with-spicy-tamarind-sauce-recipe.jpeg%3Fitok%3D7eZe50Vu&q=75)
-
-![食谱：辣椒鱿鱼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ls_food_spicy-stir-fried-squid-recipe.jpeg%3Fitok%3Dsx0T8OuI&q=75)
-
-![食谱：酱炒鱿鱼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2F20260407_ls_food_stir-fried-squid-in-soy-sauce-recipe.jpeg%3Fitok%3D0dKhvmxJ&q=75)
-
-![食谱：炸鱿鱼仔](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F04%2F20251204ls_food_fried-baby-squid-recipe.jpg%3Fitok%3Dj2Wt23Y8&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[食谱：参巴虾米苏东](https://www.8world.com/food/sambal-sotong-with-dried-shrimp-recipe-3363011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2117,6 +2149,58 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 食谱：参巴虾米苏东
+
+*2026-12-07*
+
+材料：苏东（去内脏、去皮、洗净）/300g食用油/2汤匙红葱蓉/1汤匙红辣椒（剁碎）/1条小米椒（剁碎）/4条虾米（浸软后剁碎）/50g调味料：蚝油/1汤匙酱油/半汤匙白糖/4茶匙绍兴酒/1汤匙做法：1. 将处理好的苏东彻底洗净，在苏东内侧轻轻划上十字花刀，再切成适口大小。2. 锅中烧水至沸腾，放入苏东快速汆烫约10–20秒。看到苏东开始卷曲，立即捞起，沥干备用。3. 将油倒入锅中，以中火加热，放入红葱蓉，炒至微金黄色。4. 加入红辣椒、小米椒和虾米碎，持续翻炒2分钟，直到虾米香气充分释放，呈现浓郁干香。5. 加入调味料，快速翻炒均匀，让调味料与虾米辣椒充分融合。炒至酱汁稍微浓稠、香气四溢。6. 将汆烫好的苏东铺在盘中，把炒好的辣椒虾米酱均匀淋在苏东上，轻轻拌匀，让苏东吸收酱料的鲜香，趁热上桌。
+
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_food_sambal-sotong-with-dried-shrimp-recipe.jpeg%3Fitok%3DJByrzIJ4&q=75)
+
+（食谱、图：Mr. Peter Cooking Show FB）
+
+苏东（去内脏、去皮、洗净）/300g食用油/2汤匙红葱蓉/1汤匙红辣椒（剁碎）/1条小米椒（剁碎）/4条虾米（浸软后剁碎）/50g
+
+蚝油/1汤匙酱油/半汤匙白糖/4茶匙绍兴酒/1汤匙
+
+1. 将处理好的苏东彻底洗净，在苏东内侧轻轻划上十字花刀，再切成适口大小。2. 锅中烧水至沸腾，放入苏东快速汆烫约10–20秒。看到苏东开始卷曲，立即捞起，沥干备用。3. 将油倒入锅中，以中火加热，放入红葱蓉，炒至微金黄色。4. 加入红辣椒、小米椒和虾米碎，持续翻炒2分钟，直到虾米香气充分释放，呈现浓郁干香。5. 加入调味料，快速翻炒均匀，让调味料与虾米辣椒充分融合。炒至酱汁稍微浓稠、香气四溢。6. 将汆烫好的苏东铺在盘中，把炒好的辣椒虾米酱均匀淋在苏东上，轻轻拌匀，让苏东吸收酱料的鲜香，趁热上桌。
+
+![食谱：酥炸苏东](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F05%2F20260105_ls_food_crispy-fried-sotong-recipe.jpg%3Fitok%3DZriZJhe3&q=75)
+
+![食谱：宫保苏东虾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F07%2F20250207_ls_food_kung-po-squid-and-shrimp-recipe.jpg%3Fitok%3DaxiiHzU4&q=75)
+
+![食谱：鱿鱼蕹菜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F29%2F20260929_ls_food_cuttlefish-and-kangkong-with-spicy-tamarind-sauce-recipe.jpeg%3Fitok%3D7eZe50Vu&q=75)
+
+![食谱：辣椒鱿鱼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ls_food_spicy-stir-fried-squid-recipe.jpeg%3Fitok%3Dsx0T8OuI&q=75)
+
+![食谱：酱炒鱿鱼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2F20260407_ls_food_stir-fried-squid-in-soy-sauce-recipe.jpeg%3Fitok%3D0dKhvmxJ&q=75)
+
+![食谱：炸鱿鱼仔](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F04%2F20251204ls_food_fried-baby-squid-recipe.jpg%3Fitok%3Dj2Wt23Y8&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[食谱：参巴虾米苏东](https://www.8world.com/food/sambal-sotong-with-dried-shrimp-recipe-3363011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

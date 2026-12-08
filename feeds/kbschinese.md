@@ -1,3 +1,35 @@
+## 加入OECD 30年期间 韩国经济创新能力排名由第17位升至第7位 升幅居首
+
+韩国国际广播电台报道：分析显示，自加入经济合作与发展组织（OECD）以来的30年期间，韩国在经济和创新能力方面的排名升幅为所有成员国中最大。 根据韩国经济人协会发布的分析资料显示，韩国经济创新综合排名由1996年加入OECD时的第17位升至近期的第7位，上升10位，升幅居OECD ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+> 原文出處：[加入OECD 30年期间 韩国经济创新能力排名由第17位升至第7位 升幅居首](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91477)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
+## LG新能源15家工厂已有13家恢复生产 最快9日全面恢复正常
+
+韩国国际广播电台报道：因网络攻击而暂停全球生产设施运营的LG新能源公司，预计最快将于9日上午前恢复全部生产线的运转。LG新能源方面表示，截至韩国时间8日上午8时，全球15家生产基地中已有13家完成系统恢复并重启生产。目前尚未复产的是位于印度尼西亚卡拉旺的现代汽车合资工厂H ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
+
+> 原文出處：[LG新能源15家工厂已有13家恢复生产 最快9日全面恢复正常](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91476)｜授權：版權屬韓國廣播公司（KBS）及公眾
+
+
+---
 ## 特朗普再次警告美政府“停摆” 称将“波及韩国和日本”
 
 韩国国际广播电台报道：在美国国会未能就预算案达成一致、联邦政府暂时“停摆”的担忧不断升温之际，美国总统特朗普强烈警告称，政府”停摆”将会发生。特朗普表示，如果政府“停摆”，美国将没有资金援助其他国家，并点名提及韩国和日本。此番表态意在警告联邦政府“停摆”的影响不会仅限于美 ...
@@ -123,38 +155,6 @@
 ![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
 
 > 原文出處：[12月7日主要外汇牌价和韩国综合股价指数](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91468)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 路透社：SK海力士取消450亿美元纽约州建厂计划
-
-韩国国际广播电台报道：据路透社当地时间4日报道，SK海力士美国子公司Solidigm已取消在美国纽约州马西地区斥资450亿美元建设NAND闪存芯片工厂的计划。纽约州州长凯西·霍楚尔的发言人也发表声明，证实该计划已被取消，并表示尊重公司决定。Solidigm原计划在该地区建 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[路透社：SK海力士取消450亿美元纽约州建厂计划](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91467)｜授權：版權屬韓國廣播公司（KBS）及公眾
-
-
----
-## 青瓦台：韩美情报共享限制大部分已解除 与人事变动无关
-
-韩国国际广播电台报道：韩国总统府青瓦台表示，美国对韩美双方共享北韩相关情报采取的限制措施，目前已有相当一部分得到解除。青瓦台发言人金性完7日在记者会上回答相关提问时作出上述表态。他还表示，如果仍有部分限制尚未解除，需要通过韩美双方沟通来进一步解决。部分媒体报道称，韩国调整 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75)
-
-> 原文出處：[青瓦台：韩美情报共享限制大部分已解除 与人事变动无关](https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91466)｜授權：版權屬韓國廣播公司（KBS）及公眾
 
 
 ---
