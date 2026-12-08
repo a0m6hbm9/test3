@@ -18,13 +18,13 @@
 
 *2026-12-08*
 
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3NJrDdRf4kM8QJ3iO7HHkdyC5Y_Kw3Ab4jRNDglYNEQw%2F1-1402.jpg.webp&q=75)
 
-2026年12月08日星期二 15:29
+2026年12月04日星期五 23:22
 
-APEC 2027: 越南可成为组织区域合作议程的中等强国
-
-中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+12月4日，东南亚研究中心（CSEAS）在印度尼西亚丹格朗市举行越南与印度尼西亚学者对话会，围绕海上合作、安全及地区问题交换意见。
 
 > 原文出處：[APEC 2027: 越南可成为组织区域合作议程的中等强国](https://cn.nhandan.vn/article-post163964.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -52,13 +52,13 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 *2026-12-08*
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw0gAHAzbjZQ437kUp157b9JdaJebVxR33z-kGn7hJGkAQ%2F1-9040.jpg.webp&q=75)
 
-2026年11月30日星期一 12:25
+2026年12月08日星期二 14:17
 
-在文化产业日益成为推动经济增长和宣传国家形象的重要动力的背景下，发掘、培养艺术人才并为其成长创造良好条件显得尤为重要。
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 > 原文出處：[国际合作在顺化遗产保护工作中发挥重要作用](https://cn.nhandan.vn/article-post163960.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -156,15 +156,13 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 *2026-12-08*
 
-在胡志明市举办的2026年越南OCOP节为期4天，吸引了超过30万国内外游客，直接销售收入和合同及贸易协定的总价值估计接近4000亿越盾。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSQFxMI467c6Ku7SfhTkP9gHkO3i02eaoDnB-9VyY4dbg%2Focop.jpg.webp&q=75)
 
-2026年10月25日星期日 00:42
+2026年12月08日星期二 10:51
 
-《榕树之下》第三期演出——彰显越南《人民报》特色的周末艺术之约【组图】
+连接地方特色价值，推动农村经济发展【组图】
 
-《榕树之下》（Tán Đa Show）第三期演出于10月24日晚举行，以丰富多彩的音乐表演，表达对越南女性的赞美与敬意。歌手Vinh Khuat与Nghich和Sloth两支年轻乐队联袂登台，带来了精彩的演出，给观众留下了深刻印象。
+在胡志明市举办的2026年越南OCOP节为期4天，吸引了超过30万国内外游客，直接销售收入和合同及贸易协定的总价值估计接近4000亿越盾。
 
 > 原文出處：[连接地方特色价值，推动农村经济发展【组图】](https://cn.nhandan.vn/article-post163947.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -174,11 +172,15 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 *2026-12-08*
 
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ%2Fdsc.jpg.webp&q=75)
 
-2026年12月08日星期二 09:33
+2026年08月11日星期二 20:04
 
-值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
+
+在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
 
 > 原文出處：[越南与捷克联合声明（全文）](https://cn.nhandan.vn/article-post163944.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -206,11 +208,11 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1KuOmttxIPtD2JsYMdMOADpCk1RNfCdzf9gd5gFU7d6Q%2F1.jpg.webp&q=75)
 
-2026年12月07日星期一 17:17
+2026年12月08日星期二 15:29
 
-越南国会主席夫人与新加坡国会主席夫人参访镇国寺
+借助G20契机深化越美合作 拓展发展新空间
 
-在新加坡国会议长谢健平对越南进行正式访问期间，12月7日上午，越南国会主席陈青敏夫人阮氏清娥与新加坡国会议长夫人Jean Yap Hong Meng一同参访了位于河内西湖畔的古刹——镇国寺。
+应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林将率领越南高级代表团于12月12日至15日赴美国出席2026年二十国集团（G20）领导人峰会并举行双边会晤。
 
 > 原文出處：[越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问](https://cn.nhandan.vn/article-post163941.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -234,15 +236,13 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 *2026-12-08*
 
-越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1OL6FV99Z3tL6u8oMvq1StnDJTKMcnY_wYTY3IBw-uwDTUfHX6g-b0udqvV7Kck6AwsXYNPCDsKpIkBjOOvmokG4Loz2AvjFG3gFfPmv70Ah5Dt4tNnmqA5wfvVcmOHW4%2Fvnanet-potal-chinh-thuc-dua-vao-khai-thac-toan-bo-nut-giao-long-thanh.jpg.webp&q=75)
 
-2026年12月03日星期四 12:04
+2026年12月08日星期二 14:03
 
-嘉莱省全力筹备2027年APEC高官会议
+越共中央政治局同意成立隆城经济特区 打造国家发展新动力
 
-从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
 
 > 原文出處：[越共中央政治局同意成立隆城经济特区 打造国家发展新动力](https://cn.nhandan.vn/article-post163958.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -256,9 +256,9 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1OL6FV99Z3tL6u8oMvq1St45eE8B8cnd_5PD4tey8UMGABm8NFz0yMa7wjeKou7rYmEzlWvnXMzeAYA4513MnShJeq9Df6QtlJ2i2fcQ2_9XgHR-q-2BPuSqUe8d5MFvg%2Fvnanet-potal-kim-ngach-xuat-khau-hang-hoa-cua-tinh-dong-thap-dat-hon-22-ty-usd.jpg.webp&q=75)
 
-2026年12月05日星期六 02:04
+2026年12月08日星期二 13:52
 
-从开展手工艺村产品推广直播到推出“OCOP HA NOI”TikTok账号，河内市采取多项措施支持生产单位转型，大力推动电子商务发展，使其为首都经济作出日益重要的贡献。
+面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
 
 > 原文出處：[越南出口发力冲刺2026年6000亿美元大关](https://cn.nhandan.vn/article-post163954.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -288,9 +288,11 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpPpyxSd4m07QH2Z_WBRb0cRcykMW9OQZl5Kxb3tK739VXJ9Airw_U1dLnFLh1p2UsUIHJ8znvTSPmvsFAwYmMDSmK_R_-f4vXWg3dOgsw3M9nOJmmXw-sGeoRJWdBzR7lsxGYzR08_PCwvKkzg1vuO8E0xn4U9x1H6QVOjSR2dbPCfhIj7g9pJOP6nmE0u65M%2F211634-potal-40-nam-cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-thanh-pho-lao-cai-doi-thay-tung-ngay-183200897-stand.jpg.webp&q=75)
 
-2026年11月25日星期三 23:33
+2026年11月26日星期四 14:13
 
-越南国家支付股份公司（NAPAS）与新加坡网络支付供应商（Network For Electronic Transfers Pte Ltd，简称NETS）正式推出跨境二维码支付服务（VietQRGlobal），为在新加坡的越南民众提供支付服务。
+越南国际贸易博览会举办在即 拓展国际合作新空间
+
+题为“汇聚商贸合作—激发增长动力”的第24届越南国际贸易博览会将于12月3日至5日在胡志明市西贡会展中心举行。
 
 > 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://cn.nhandan.vn/article-post163853.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -552,9 +554,11 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月05日星期六 15:18
+2026年12月08日星期二 13:45
 
-莱州省正通过同步投资基础设施、构建数据库以及将数字技能普及至高地村寨，切实贯彻落实越共中央政治局关于国家科学、技术、创新与数字化转型突破发展的第57-NQ/TW号决议。
+APEC 2027：越南提出科技合作倡议的契机
+
+越南可提议建立区域内大学间应用研究项目联合资助机制，并搭建企业对接平台，以促进技术合作与转让。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -586,9 +590,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年11月25日星期三 23:35
+2026年11月20日星期五 23:29
 
-凭借日照、风能资源优势以及发展燃气发电的潜力，庆和省正迎来成为区域能源中心的重要机遇。目前，一系列大型能源项目正在加快推进，然而，为了充分释放能源发展潜力，该省正着力破解项目实施中的瓶颈，切实加快建设进度。
+谅山省向总投资额6.36万亿越盾的两座风电项目颁发投资登记证
+
+文朗1号风电场和禄平3号风电场将向国家电网提供清洁、稳定的电力，为保障能源安全、推动当地经济社会发展作出贡献。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -602,11 +608,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年11月21日星期六 12:12
+2026年11月27日星期五 11:31
 
-社论：携手共建充满活力、富有韧性、繁荣昌盛的亚太地区
+老挝总理沙伦塞·贡马西和夫人对越南进行正式访问：推动越老关系日益紧密
 
-越共中央总书记、国家主席苏林偕夫人以及越南高级代表团刚圆满结束的在中国深圳举行的2026年亚太经合组织（APEC）领导人会议周并开展双边活动。此访是应中国共产党中央委员会总书记、中华人民共和国主席习近平及夫人的邀请进行的。
+应越南政府总理黎明兴邀请，老挝政府总理沙伦塞·贡马西和夫人于2026年11月27日至28日对越南进行正式访问，并出席第12届柬埔寨、老挝、缅甸和越南合作峰会（CLMV-12）及第11届伊洛瓦底江—湄南河—湄公河经济合作战略峰会（ACMECS-11）。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -620,9 +626,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年11月29日星期日 21:37
+2026年12月01日星期二 11:06
 
-林同省吉仙地区的玛族妇女通过一针一线的编织技艺、色彩搭配和图案设计，延续传统织锦手工艺，展现这一民族独具特色的文化印记。
+从高棉族同胞欢快激昂的柴耶丹（Chhay - dăm）鼓舞，到丰富多彩的传统节庆和古老寺庙，西宁省拥有颇具特色的文化遗产，成为吸引游客的亮点。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -646,11 +652,15 @@ APEC 2027：越南提出科技合作倡议的契机
 
 *2026-11-17*
 
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH06o48YBrptvJdgyX5GzpfuHPbjSd4WyWrkXxK7GA3Yw%2Fvideoframe-1201.png.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -664,11 +674,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGrIWCR_0GCtoyzxT9_vGt3jpkHBZ4u9oDwd38aizhwgA%2Fvideoframe-11453.png.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -682,9 +690,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -698,11 +708,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGyC5o4UuGcPDP1mJgGffPb45v8mTRNo4kf2WHw_Z0t-Q%2Fvideoframe-48606.png.webp&q=75)
 
-2026年11月04日星期三 20:45
+2026年12月06日星期日 16:43
 
-岘港市：越南唯一城市入选2027年'全球最佳目的地'榜单
-
-知名旅游指南《孤独星球》（Lonely Planet）近日将越南岘港市列入2027年最佳旅行目的地（Best in Travel 2027）榜单，并将其推介为山海风光、独特文化与精美美食交相辉映的理想目的地。
+胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -716,9 +724,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULsjZv7NpjH_j9igkhCbKh2-ry1-kH16be-8fDOypnOBHWezJBpZr_4m8Np3BCfgCgn-oJDRa8DENpxTrjPgc-6%2F704154-7fe2fc7c7a464274a8caaf4c17b93056.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】](https://cn.nhandan.vn/article-post162042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -784,11 +794,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4tCy2P7SuI-Tg2Q3Bme6BWK9M0oJ1ilanQRcn4L1OPpA%2F2026-11-27-anh.png.webp&q=75)
 
-2026年11月28日星期六 18:35
+2026年10月18日星期日 20:48
 
-2026年U17男足世界杯：越南U17男足队赛后回国【组图】
+1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
 
 > 原文出處：[2026年VnExpress河内午夜马拉松赛吸引1.2万名跑者参赛](https://cn.nhandan.vn/article-post163468.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -814,11 +824,13 @@ APEC 2027：越南提出科技合作倡议的契机
 
 *2026-12-07*
 
+2026年，大洋上的“咽喉要道”接连被卷入地缘政治竞争和武装冲突的漩涡。在联合国安理会最近的一次公开辩论会上，联合国秘书长安东尼奥·古特雷斯再次敲响警钟，指出海上风险正威胁全球供应链。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJwkAsviGAHnPnygSSv9_PX8XG8fCSmVKghKMP9LMzuzQ%2Fttklhq.jpg.webp&q=75)
 
-2026年12月07日星期一 19:37
+2026年11月18日星期三 18:57
 
-2026年，大洋上的“咽喉要道”接连被卷入地缘政治竞争和武装冲突的漩涡。在联合国安理会最近的一次公开辩论会上，联合国秘书长安东尼奥·古特雷斯再次敲响警钟，指出海上风险正威胁全球供应链。
+随着近期试图前往西班牙加那利群岛或意大利撒丁岛的非法移民人数激增，移民问题再次成为欧盟2026年议程中的热点。欧盟正致力于收紧边境管控，但这并不足以长期、有效地应对非法移民潮。
 
 > 原文出處：[努力重建海上航线的信任](https://cn.nhandan.vn/article-post163919.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -848,9 +860,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6j-yaVEAKLWJ3uVLPx2_XB7M-kPK2uoz4TVBWUGt9SzA%2F26-12-06.png.webp&q=75)
 
-2026年11月18日星期三 18:57
+2026年12月07日星期一 19:37
 
-随着近期试图前往西班牙加那利群岛或意大利撒丁岛的非法移民人数激增，移民问题再次成为欧盟2026年议程中的热点。欧盟正致力于收紧边境管控，但这并不足以长期、有效地应对非法移民潮。
+2026年，大洋上的“咽喉要道”接连被卷入地缘政治竞争和武装冲突的漩涡。在联合国安理会最近的一次公开辩论会上，联合国秘书长安东尼奥·古特雷斯再次敲响警钟，指出海上风险正威胁全球供应链。
 
 > 原文出處：[承担责任的时间节点](https://cn.nhandan.vn/article-post163855.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -882,9 +894,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75)
 
-2026年12月08日星期二 09:33
+2026年08月11日星期二 20:04
 
-值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
+
+在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://cn.nhandan.vn/article-post162753.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -958,11 +972,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75)
 
-2026年11月25日星期三 21:06
+2026年11月26日星期四 21:25
 
-2026年11月25日越南证券市场数据一览 【图表新闻】
+11月26日越南证券市场数据一览 【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1687.45点和227.46点。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1629.68点和226.57点。
 
 > 原文出處：[广宁市全国率先实现清真认证餐厅落地【图表新闻】](https://cn.nhandan.vn/article-post163870.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -972,15 +986,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 *2026-12-07*
 
-越共中央政治局关于在新纪元推动越南旅游业发展成为支柱产业的第26-NQ/TW号决议不仅明确企业是先锋力量，还提出了到2030年越南拥有15家具有较强品牌影响力和国际竞争力的旅游集团和总公司的目标。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ik0nrkgLWIs4_-1pUXdHEsHkO3i02eaoDnB-9VyY4dbg%2F712cauvang.jpg.webp&q=75)
 
-2026年12月02日星期三 15:18
+2026年12月07日星期一 22:15
 
-广治省新化旅游村被评为 2026 年越南最佳乡村旅游目的地
-
-11月29日，广治省文化体育旅游厅称，广治省金富乡新化旅游村荣获2026年越南“最佳乡村旅游目的地”称号。这对2026年广治文化旅游周期间的当地旅游业来说是个好消息。
+越共中央政治局关于在新纪元推动越南旅游业发展成为支柱产业的第26-NQ/TW号决议不仅明确企业是先锋力量，还提出了到2030年越南拥有15家具有较强品牌影响力和国际竞争力的旅游集团和总公司的目标。
 
 > 原文出處：[培育一批引领越南旅游业发展的企业](https://cn.nhandan.vn/article-post163891.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

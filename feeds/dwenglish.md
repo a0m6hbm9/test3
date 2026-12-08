@@ -1,8 +1,18 @@
+## Who is Ulrich Siegmund, Germany's first AfD premier?
+
+*2026-12-08*
+
+From salesman to state premier: Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state.
+
+> 原文出處：[Who is Ulrich Siegmund, Germany's first AfD premier?](https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Soaring prices: Can central banks bring inflation under control?
 
 *2026-12-08*
 
-Inflation in the eurozone and the United States has remained sticky, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.
+Inflation in the eurozone and the United States has remained high, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.
 
 > 原文出處：[Soaring prices: Can central banks bring inflation under control?](https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -48,13 +58,13 @@ AI systems are now producing proposed proofs for some of mathematics' hardest pr
 
 
 ---
-## Saxony-Anhalt: AfD fails in first-round bid for state premiership
+## Germany's AfD becomes first far-right party to lead a state since WWII
 
 *2026-12-08*
 
-In the first round of voting, Ulrich Siegmund fell short by one vote in his quest to become Germany's first far-right state premier since the defeat of Nazism in 1945. Follow DW.
+In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the defeat of Nazism in 1945. Follow DW.
 
-> 原文出處：[Saxony-Anhalt: AfD fails in first-round bid for state premiership](https://www.dw.com/en/saxony-anhalt-afd-fails-in-first-round-bid-for-state-premiership/live-80147209?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Germany's AfD becomes first far-right party to lead a state since WWII](https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -185,16 +195,6 @@ Millions of Afghan women face shrinking opportunities under Taliban rule. Yet, s
 Germany's foreign minister is visiting Beijing, with trade imbalances, access to rare earths and China's support for Russia dominating the agenda.
 
 > 原文出處：[Germany-China diplomacy stuck on trade tensions, Russia support](https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Nigeria is declared free of Ebola virus, WHO confirms
-
-*2026-12-07*
-
-The Nigerian government declared the country Ebola-free after 42 days had passed, the required monitoring period, without a new case of the disease.
-
-> 原文出處：[Nigeria is declared free of Ebola virus, WHO confirms](https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

@@ -22,7 +22,7 @@
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 
-![一名身穿白色襯衫男子（中）被兩名身穿藍色「澳洲聯邦警察」外套與防護背心的警員押送，三人背對鏡頭，臉容被技術處理模糊（8/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3cf4%2Flive%2F2706deb0-f2da-11f1-8a46-a7ae3d829d66.jpg.webp&q=75)
+![洋流](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 美國傳媒取得的襲擊影片顯示，三名青少年與梁傑財在車廂內發生衝突，其中一名12歲男童向他揮拳。其後，梁傑財跑出車廂，來到Fort Hamilton Parkway地鐵站月台。
 
@@ -89,6 +89,8 @@ Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他�
 目前外界懷疑該公司將部分晶片轉運至中國境內企業，違反美國出口法。黃樂亦被懷疑與中國政府分享情報。
 
 泰特在證詞中表示，他是大約與全球其他人在同一時間，透過媒體報導才得知黃仁勳與黃樂的婚外情。
+
+![洋流](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 在最新公布的逐字稿中，他表示：「那篇報導刊出那個星期五（10月30日），我正開車前往一個會議，而我和黃仁勳有過一次交流，他承認了這件事。」
 
@@ -164,6 +166,8 @@ Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他�
 
 此後，「辣堡」把這些回覆發佈到Instagram，配文三個字「扶貧中」。
 
+![洋流](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
+
 其後，Threads上有網民開始批評她「高高在上」。她的發言被網友轉發至小紅書，招來了更多的批評。小紅書網友用「mean（刻薄）」來形容辣堡，質問「為什麼時尚行業的人一定要這麼說話」，還有人問「現在不想看辣堡瞧不起誰了，想看辣堡瞧得起誰」，更多人在問「給辣堡去信的同學你還好嗎？」。
 
 「辣堡」在小紅書上有兩個帳號，一個用於廣告和營銷，另一個是日常發文的小帳，兩個帳號內容被網友悉數翻出，包括辣堡此前在個人vlog中表示，剛入行時也感到迷茫，面對獵頭、編輯、人力部門感到壓力很大，很感激給機會的前輩。
@@ -212,6 +216,8 @@ Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他�
 
 沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 
+![洋流](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
+
 沈伯洋落敗，但「洋流」未減退，部分支持者的言論和邊哭邊追車等畫面，在選後持續引發「造神」爭議。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 
 「真的有人這麼完美嗎？他是不是有點 too good to be true（好得難以置信）？」台北選民Lillian對BBC中文說，這是民進黨台北市長參選人沈伯洋給她的印象。
@@ -227,8 +233,6 @@ Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他�
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
-
-![數千民眾走過布魯克林大橋。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9ca%2Flive%2F193aff10-f13a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75)
 
@@ -370,8 +374,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 澳洲警察起訴一名40歲的澳洲華人會計師「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集香港民主活動人士許智峯的個人資料。
 
-![一名身穿白色襯衫男子（中）被兩名身穿藍色「澳洲聯邦警察」外套與防護背心的警員押送，三人背對鏡頭，臉容被技術處理模糊（8/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3cf4%2Flive%2F2706deb0-f2da-11f1-8a46-a7ae3d829d66.jpg.webp&q=75)
-
 圖像來源， Australian Federal Police
 
 澳洲聯邦警察（AFP）宣佈拘捕一名涉嫌為中國從事間諜活動的40歲男子，他將面臨「蓄意外國干預」等控罪。若被法院裁定成立，最高可判監禁20年。
@@ -389,6 +391,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 許智峯說：「過去一年，澳洲聯邦警察有持續查詢我是否安全。」他不願就案件作進一步評論。
 
 許智峯曾任香港立法會與香港中西區區議會議員，2021年與家人抵達澳洲後申請政治庇護，2025年8月獲得批准。他及後先後取得澳洲與新西蘭律師執業資格。
+
+![洋流](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 2023年，香港警察國安處對多名流亡海外的香港民主活動人士懸賞100萬港元（12.8萬美元；85.2萬元人民幣；421.2萬元新台幣）通緝。
 
@@ -455,6 +459,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 近年來，隨著微短劇爆發式增長，橫店這座中國最大的影視拍攝基地也開始將「當演員」本身包裝成一種旅遊產品。當真人短劇行業進入調整期，越來越多普通觀眾卻願意為一次短暫的「主角夢」掏錢買單。
 
 在橫店影視城負責素人短劇拍攝項目的張金泉導演記得，在今年國慶假期，僅明清宮一個區域，每天就要給來自中國各地的遊客拍攝上百部體驗式短劇，這意味著明清宮的7個取景地需要同時開工，每個待機導演需要拍攝15部以上。
+
+![洋流](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 ![數千民眾走過布魯克林大橋。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9ca%2Flive%2F193aff10-f13a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
 
@@ -549,6 +555,8 @@ BBC中文閱覽過的一個橫店通告群組裡，一個真人劇的男一號�
 在烏克蘭總統告訴《每日電訊報》（Daily Telegraph），俄羅斯憎恨英國，並將試圖透過混合式攻擊摧毀英國金融體系後，貝安德與澤連斯基舉行會晤。
 
 他提到克里姆林宮（the Kremlin）近期利用虛假訊息，煽動民眾反對英國政府及法國政府。
+
+![洋流](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 俄羅斯媒體及克里姆林宮試圖擴大傳播一份偽造的貝安德與法國總統艾曼紐爾·馬克龍（Emmanuel Macron）的通話記錄，使其看似兩人正策劃將戰爭延長至2029年。
 
@@ -708,7 +716,7 @@ AI人工智慧競賽大幅提升對某些先進晶片的需求，這些晶片為
 
 與此同時，印度的晶片製造業因數十年忽視而停滯——直到政府五年前啟動該使命，才帶來快速變化。
 
-![數千民眾走過布魯克林大橋。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9ca%2Flive%2F193aff10-f13a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![洋流](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 根據券商傑富瑞（Jefferies）近期報告，印度的抱負已從「政策意圖」轉為「執行」。憑藉至少12座製造設施的200億美元投資，以及政府的大額財政補貼，印度已成功讓一座晶片製造廠動工。
 
@@ -835,8 +843,6 @@ MH370航班於2014年3月8日起飛後不足一小時，與航空交通管制中
 「這意味著兩個人實際上可能在同一則貼文下方看到不同版本的對話，」社群媒體顧問、《Geekout Newsletter》作者馬特·納瓦拉（Matt Navarra）說。
 
 他向BBC分析，Instagram、X、YouTube與Meta等平台，都會對留言進行排序：「具體系統各有不同，但整體原則相當普遍。我們都已習慣動態消息會個人化，但人們可能沒意識到，貼文下方的對話也可能被個人化。因此，留言區看起來像是公眾意見的中立快照，實際上平台可能正在決定你先看到哪些意見。」
-
-![一名身穿白色襯衫男子（中）被兩名身穿藍色「澳洲聯邦警察」外套與防護背心的警員押送，三人背對鏡頭，臉容被技術處理模糊（8/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3cf4%2Flive%2F2706deb0-f2da-11f1-8a46-a7ae3d829d66.jpg.webp&q=75)
 
 擁有Instagram與臉書的Meta發言人告訴BBC：「Instagram與Facebook的AI系統會以與你相關的順序顯示貼文留言，預測你最可能感興趣的內容。」
 
@@ -1231,6 +1237,8 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
+
+![洋流](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75)
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 

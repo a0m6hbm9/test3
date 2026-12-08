@@ -1,3 +1,51 @@
+## 首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+柬埔寨王国首相洪玛奈亲王鼓励柬埔寨人民充满自信和自豪地穿着传统高棉服饰，并强调柬埔寨文化遗产在获得国际认可之前，已经过联合国教科文组织（UNESCO）专家及成员国的全面审查。 周二，洪玛奈亲王在金边出席日本大型电子及机械零部件制造商美蓓亚（柬埔寨）有限公司成立15周年庆祝活动时，再次对2026年12月2日柬埔寨传统婚礼被列入联合国教科文组织《人类非物质文化遗产代表作名录》表示祝贺。 首相强调，柬埔寨文化专家为支持申遗工作开展了大量研究和资料整理工作，并指出，申报文件已经由联合国教科文组织专家及成员国代表进行审查。他补充说，在整个审查过程中，其他成员国均未提出异议。 他强调，柬埔寨没有必要挪用其他国家的文化，因为王国拥有充分的历史证据和大量研究资料，能够证明其文化传统的历史渊源，其中包括保存在古代寺庙建筑结构上的相关图像和雕刻。 洪玛奈亲王还鼓励所有柬埔寨人民，包括居住在海外的柬埔寨同胞，自豪地穿着传统高棉服饰，因为这是祖先世代传承下来的宝贵遗产。他呼吁公众积极保护和传承这一文化瑰宝，让其能够延续至子孙后代。 柬埔寨传统婚礼通过其独特的仪式，体现了柬埔寨悠久的历史、信仰、宗教价值观及家庭习俗，其中包括“Sompeas Ptem”（敬拜仪式）和“Preah Thong Toang Sbai”（披戴纱笼仪式），以及传统音乐、舞蹈、服饰和美食。 柬埔寨传统婚礼成功列入联合国教科文组织《人类非物质文化遗产代表作名录》，标志着柬埔寨在国际上推广本国文化认同以及加强保护和传承祖先文化遗产、使其延续至后代的努力迈出了重要一步。
+
+中文编译：英淑萍 (IM SOPHEAP)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
+
+> 原文出處：[首相鼓励柬埔寨人民自豪地穿着传统高棉服饰](https://cn.akp.gov.kh/post/detail/367)｜授權：版權屬柬埔寨新聞社（AKP）所有
+
+
+---
+## 首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
+柬埔寨王国首相洪玛奈亲王表示，日本企业美蓓亚（Minebea）持续扩大在柬埔寨的投资，体现了投资者对柬埔寨稳健投资环境的信心。这一投资环境建立在和平、政治稳定、安全以及有利于企业发展的营商环境基础之上。 周二，洪玛奈亲王在金边皇家集团特别经济区出席美蓓亚（柬埔寨）有限公司成立15周年庆祝活动时表示，该公司持续增加投资，是国际投资者对柬埔寨长期商业发展潜力充满信心的重要体现。 他指出，一家大型国际企业不断扩大投资，向全球投资者传递了一个重要信号，即柬埔寨具备足够安全的环境、必要的发展条件以及适当的激励措施，能够支持企业不断发展壮大。 他说：“当一家大型企业扩大投资时，这向世界各地的投资者传递了一个重要信息，即柬埔寨拥有足够的安全保障、必要的条件以及适当的激励措施，能够让企业持续发展。” 洪玛奈亲王强调，如果一个国家缺乏稳定与安全，或者没有充分关注投资者的需求，就不可能吸引长期投资。他希望美蓓亚继续扩大在柬埔寨的业务，并重申王国政府将继续为该公司提供支持。 首相表示，美蓓亚在柬埔寨取得15年成功，主要归功于柬埔寨实现并坚定致力于维护的和平、政治稳定以及宏观经济稳定。 他还强调了柬埔寨工业生产能力不断增强的情况，并透露，截至2026年10月，柬埔寨共有3,452家正常运营的工厂，雇用员工近140万人。这些数据反映出柬埔寨工业领域持续扩大，以及该国作为区域制造业和投资中心的发展潜力不断提升。 他进一步指出，柬埔寨生产的高科技产品出口迅速增长，其中包括微型滚珠轴承、直流电机、风扇电机、LED背光模组、传感器、印刷电路板组件（PCBAs）以及医疗设备零部件等。这些产品出口至25个以上的国家和地区，包括日本、中国、美国、欧盟成员国、澳大利亚以及拉丁美洲国家。 美蓓亚于1951年在日本成立，并于2010年11月开始在柬埔寨投资，最初仅在金边设立一家工厂。随后，该公司进一步扩大业务，在菩萨省设立第二家工厂，并于2025年正式投入运营。 目前，美蓓亚在柬埔寨的业务共雇用约8,578名员工，成为在柬埔寨雇用员工人数最多的日本企业。 此外，该公司还通过其于2015年启动的智慧城市项目，为城市发展作出贡献。该项目已在金边和暹粒安装约12,000盏节能LED公共路灯。该照明系统还整合了无线网络和传感器技术。
+
+中文编译：英淑萍 (IM SOPHEAP)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
+
+> 原文出處：[首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心](https://cn.akp.gov.kh/post/detail/366)｜授權：版權屬柬埔寨新聞社（AKP）所有
+
+
+---
 ## 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非物质文化遗产名录
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非物质文化遗产名录
@@ -6,15 +54,15 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -30,15 +78,15 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -66,15 +114,15 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -108,15 +156,15 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -166,15 +214,15 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -188,15 +236,15 @@
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -224,15 +272,15 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -278,99 +326,19 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
 > 原文出處：[高棉婚礼传统：代代相传的活态文化遗产](https://cn.akp.gov.kh/post/detail/358)｜授權：版權屬柬埔寨新聞社（AKP）所有
-
-
----
-## 参议院主席：12月2日阵线和1月7日胜利为柬埔寨今日的发展进步奠定了基础
-
-参议院主席：12月2日阵线和1月7日胜利为柬埔寨今日的发展进步奠定了基础
-
-柬新社 金边， 2026 年 12 月 2 日
-
-每一位柬埔寨人民都清楚地认识到，如果没有12月2日阵线的成立和1月7日胜利，柬埔寨就不可能取得今天的发展成就。
-
-柬埔寨参议院主席、柬埔寨人民党（CPP）主席洪森亲王于周三在其社交媒体账号发表上述讲话，以纪念柬埔寨祖国发展团结阵线（SFDCM）成立48周年。该组织此前称为柬埔寨民族救国团结阵线（KUFNS）。
-
-曾在建立民族运动、带领国家摆脱红色高棉政权过程中发挥关键作用的洪森亲王强调：“这是历史的真相。”
-
-柬埔寨民族救国团结阵线由国内外爱国人士团结组建，其中包括现任国王最高顾问委员会名誉主席韩桑林亲王、已故参议院主席谢辛亲王、洪森亲王以及众多其他爱国人士。他们共同努力，于1979年1月7日成功推翻了红色高棉种族灭绝政权。
-
-1978年12月2日，柬埔寨民族救国团结阵线在桔井省斯努尔县皮特努乡（12月2日乡）乔恩克洛村的解放区成立。此后，该组织更名为“柬埔寨祖国发展团结阵线”，并成为执政党柬埔寨人民党的重要群众组织。
-
-洪森亲王继续表示：“响应阵线的号召，全国各地的柬埔寨人民纷纷奋起，团结成为一股民族力量，在越南志愿军以及世界各地众多友好人士的大力支持下，推翻了民主柬埔寨（红色高棉）政权，最终取得了1979年1月7日的伟大胜利。”
-
-1979年1月7日的伟大胜利结束了柬埔寨历史上最黑暗的篇章，开启了一个新时代，使人民重新获得权利、自由以及重建国家的机会。
-
-洪森亲王还呼吁全体同胞继续发扬团结精神，珍惜并捍卫来之不易的和平，确保国家实现进一步发展与繁荣。
-
-中文编译 : 英淑萍 （ Im Sopheap ）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
-
-> 原文出處：[参议院主席：12月2日阵线和1月7日胜利为柬埔寨今日的发展进步奠定了基础](https://cn.akp.gov.kh/post/detail/357)｜授權：版權屬柬埔寨新聞社（AKP）所有
-
-
----
-## 洪玛奈总理下令紧急采取行动，营救被骗至海外工作的柬埔寨公民
-
-洪玛奈总理下令紧急采取行动，营救被骗至海外工作的柬埔寨公民
-
-柬新社 金边， 2026 年 12 月 2 日
-
-柬埔寨王国政府首相洪玛奈亲王已下令政府紧急采取干预措施，营救被招聘网络欺骗并被诱骗至海外工作的柬埔寨公民，其中包括据报被迫在乌克兰服役、参与战斗的人员。
-
-洪玛奈总理于周三上午在其社交媒体账号发布的信息中表示，部分柬埔寨公民成为虚假招聘计划的受害者。这些招聘计划以高薪为诱饵，实际上却将他们带往海外从事非法工作，甚至在某些情况下，强迫他们加入军队，为武装冲突中的相关方作战。
-
-他表示，已指派外交与国际合作部以及内政部立即采取行动，营救受影响的柬埔寨公民，其中包括据报被迫前往乌克兰战场作战的人员。
-
-总理还指示移民总局及相关部委和机构，加强对出境柬埔寨公民的审查，特别是计划前往高风险国家或尚未与柬埔寨王国政府签署劳工协议的国家就业的人员。政府必须采取严格措施，防止公民成为海外虚假招聘网络的受害者。
-
-与此同时，劳动与职业培训部受命对招聘柬埔寨劳工赴海外就业的公司进行全面检查，确保其遵守相关法律法规及协议，并对任何被发现存在违规行为的公司采取严厉措施。
-
-洪玛奈亲王呼吁有意赴海外就业的柬埔寨公民保持警惕，谨慎对待承诺提供高薪或诱人就业机会的广告、招聘活动及其他招揽信息。对于无法确定工作机会真实性的人员，建议向有关主管部门寻求核实或咨询，尤其是劳动与职业培训部。
-
-他还敦促在海外遇到困难的柬埔寨公民，及时联系所在国的柬埔寨大使馆或领事馆寻求协助。外交与国际合作部也已设立热线电话，为身处海外的柬埔寨公民提供求助渠道。
-
-他强调，柬埔寨王国政府始终致力于为身处海外的柬埔寨公民提供帮助，绝不会抛弃任何一位需要援助的柬埔寨国民。
-
-中文编译 : 英淑萍 （ Im Sopheap ）
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
-
-> 原文出處：[洪玛奈总理下令紧急采取行动，营救被骗至海外工作的柬埔寨公民](https://cn.akp.gov.kh/post/detail/356)｜授權：版權屬柬埔寨新聞社（AKP）所有
 
 
 ---
@@ -392,15 +360,15 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75)
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2FnDxk3wGaDOlum5FbWvcA2ShYjkOzxRAcZonN0giT.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -432,6 +400,14 @@ Single Featured Post
 
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
@@ -443,14 +419,6 @@ Single Featured Post
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
 
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -478,6 +446,14 @@ Single Featured Post
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
@@ -489,14 +465,6 @@ Single Featured Post
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
 
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -530,6 +498,14 @@ Single Featured Post
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
@@ -541,14 +517,6 @@ Single Featured Post
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
 
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -578,6 +546,14 @@ Single Featured Post
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
@@ -589,14 +565,6 @@ Single Featured Post
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
 
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -624,6 +592,14 @@ Single Featured Post
 
 图片：Hun Yuthkun & Kok Ky
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
@@ -635,14 +611,6 @@ Single Featured Post
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
 
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -668,6 +636,14 @@ Single Featured Post
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
@@ -679,14 +655,6 @@ Single Featured Post
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
 
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -716,6 +684,14 @@ Single Featured Post
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
@@ -727,14 +703,6 @@ Single Featured Post
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
 
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 
@@ -768,6 +736,14 @@ Single Featured Post
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Ff07S2CWsuvInjVsIMbXXWZj7jBmYLRACEkORz4Is.jpg&q=75)
+
+首相鼓励柬埔寨人民自豪地穿着传统高棉服饰
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F08%2Fewm2Z7izkGCFPmGPVOiGbRo7YJBG3KIbtVIW4YwA.jpg&q=75)
+
+首相：美蓓亚扩大投资反映投资者对柬埔寨投资环境的信心
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F04%2Ffl3L1bHcdJMsfIdFNdQVGTjWZXDYjzUmqjtrbOG2.jpg&q=75)
 
 各国驻柬外交使团祝贺柬埔寨高棉传统婚礼列入联合国教科文组织非...
@@ -779,14 +755,6 @@ Single Featured Post
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FBN1whWnoJHAvugvxiTL4UtSKS2KdXOQBnUtXIH3N.jpg&q=75)
 
 柬埔寨强烈抗议泰国在安塞斯村举行奠基仪式
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FSUatYEymdNFd9fHTabimQ8yDlRWtEsJjuUuWf543.jpg&q=75)
-
-特佐和平博物馆将保护柬埔寨历史并弘扬和平文化
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F12%2F03%2FJHszFjxcDQ0keOOg4TekX6VhIINOQqt7Mx4t8cCy.jpg&q=75)
-
-洪玛奈首相盛赞高棉婚礼获联合国教科文组织认可为国家骄傲，呼吁...
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75)
 

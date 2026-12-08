@@ -110,6 +110,20 @@
 
 
 ---
+## 捷克总理安德烈·巴比什访问兴安省
+
+*2026-12-08*
+
+对越南进行正式访问期间，12月8日，捷克共和国总理安德烈·巴比什率高级代表团访问兴安省。兴安省人委会主席阮孟权及省人委会、各厅局领导与捷克代表团举行工作会谈。
+
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+> 原文出處：[捷克总理安德烈·巴比什访问兴安省](https://cn.sggp.org.vn/捷克总理安德烈巴比什访问兴安省-post147420.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 捷克总理：越南青年将成为推动两国合作项目落地的重要力量
 
 *2026-12-08*
@@ -149,20 +163,6 @@
 2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
 > 原文出處：[塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问](https://cn.sggp.org.vn/塔吉克斯坦共和国总统埃莫马利拉赫蒙开始对越南进行正式访问-post147404.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 国会副主席阮鸿延：发挥胡志明市人民议会的体制塑造作用
-
-*2026-12-08*
-
-在第十一届胡志明市人民议会第八次会议上发表讲话时，国会副主席阮鸿延建议本市人民议会充分发挥体制塑造作用，大胆决策出台突破性优越政策，从而疏通资源瓶颈，为快速、可持续发展注入强劲动力。
-
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
-
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
-
-> 原文出處：[国会副主席阮鸿延：发挥胡志明市人民议会的体制塑造作用](https://cn.sggp.org.vn/国会副主席阮鸿延发挥胡志明市人民议会的体制塑造作用-post147398.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

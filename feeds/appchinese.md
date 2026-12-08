@@ -212,6 +212,18 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 
 巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75)
+
+达尔与澳大利亚外长通电话对雷科迪克袭击事件中澳大利亚公民遇难表示哀悼
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
+
+巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
+
+巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
 
 中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
@@ -227,18 +239,6 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-03-at-10.08.15-PM-1536x864-1.jpeg&q=75)
-
-2026年人民文化节展现巴基斯坦文化多样性人民音乐之夜令观众陶醉
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
-
-大使：中巴联合航天任务标志着双边战略合作的历史性里程碑
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
-
-总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
 
 > 原文出處：[中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义](https://chinese.app.com.pk/2026/12/07/35650/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -338,6 +338,12 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 
 2026年洛克梅拉文化节由洛克维尔萨组织举办，体现了巴基斯坦政府为保护国家非物质文化遗产、推广传统工艺以及将巴基斯坦丰富的文化遗产传承给子孙后代所做出的持续努力。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-07-142122.png&q=75)
@@ -347,12 +353,6 @@ Reko Diq项目是俾路支省一项重要的矿业开发项目，也是巴基斯
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fchib.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
 
 > 原文出處：[2026年人民文化节展现巴基斯坦文化多样性人民音乐之夜令观众陶醉](https://chinese.app.com.pk/2026/12/04/35642/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 

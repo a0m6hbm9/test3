@@ -80,13 +80,15 @@
 
 
 ---
-## 纳斯里会见芬兰共和国驻阿尔及利亚大使
+## 布菲代什女士出席在蒙罗维亚举行的非洲议会议长会议第四届大会
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ffb366c8110a1dae7cc631ed16d82c9c4.webp&q=75)
+![圖片](https://www.aps.dz/cn/assets/article/cb012b2045614da75d4267a98939747b.webp)
 
-阿尔及尔——据阿尔及利亚民族院发布的一份公报，民族院议长阿祖兹·纳斯里（Azouz Nasri）先生周一接见了前来礼节性拜会的芬兰共和国驻阿尔及利亚大使安妮-克里斯汀·克兰克（Anne-Christine Krank）女士。
+布菲代什女士出席在蒙罗维亚举行的非洲议会议长会议第四届大会
 
-> 原文出處：[纳斯里会见芬兰共和国驻阿尔及利亚大使](https://www.aps.dz/cn/algerie/actualite-nationale/mxdkl9hm-纳斯里会见芬兰共和国驻阿尔及利亚大使)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+阿尔及尔——据阿尔及利亚国民议会发布的一份声明称，国民议会议长哈利达·布菲代什（Khalida Boufedeche）将出席非洲议会议长会议（COSPAL）第四届大会。会议于周二在利比里亚首都蒙罗维亚开幕。
+
+> 原文出處：[布菲代什女士出席在蒙罗维亚举行的非洲议会议长会议第四届大会](https://www.aps.dz/cn/algerie/actualite-nationale/mxem2avj-布菲代什女士出席在蒙罗维亚举行的非洲议会议长会议第四届大会)｜授權：版權屬阿爾及利亞新聞社（APS）所有
 
 
 ---

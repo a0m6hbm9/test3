@@ -1,3 +1,151 @@
+## 波兰总理访北京　与习近平会面
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506228.jpg%3Fver%3D3f4ef56a&q=75)
+
+（法新社北京8日电） 中国官方媒体报导，中国国家主席习近平今天在北京会晤波兰总理图斯克（Donald Tusk）时表示，中国与欧洲的分歧是「阶段性的」。
+
+中国中央电视台引述习近平的说法报导，中国与欧洲之间存在的分歧很多是「阶段性的」，「可以在发展中得到解决」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[波兰总理访北京　与习近平会面](https://www.swissinfo.ch/chi/%e6%b3%a2%e5%85%b0%e6%80%bb%e7%90%86%e8%ae%bf%e5%8c%97%e4%ba%ac%e3%80%80%e4%b8%8e%e4%b9%a0%e8%bf%91%e5%b9%b3%e4%bc%9a%e9%9d%a2/92506241)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 德国极右派角逐邦长　首轮表决差一票未能过关
+
+*2026-12-08*
+
+德国极右派角逐邦长 首轮表决差一票未能过关
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506042.jpg%3Fver%3D55b58eab&q=75)
+
+（法新社马德堡8日电） 德国极右派「另类选择党」（AfD）希望今天让党内新星席格蒙德（Ulrich Siegmund）出任东部一个小邦的邦长，但在邦议会首轮投票中，以一票之差未能胜出。
+
+如果另类选择党在后续几轮投票中，成功拿下位于前共产东德地区的萨克森-安哈特邦（Saxony-Anhalt）邦长职位，将是第二次世界大战以来，极右派首度在德国组成政府。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+另类选择党3个月前在当地邦议会选举大胜，但距离过半席次仍差3席。
+
+席格蒙德希望争取其他政党议员支持，助他出任邦长。
+
+在今天首轮不记名投票中，另类选择党距离胜选仅一步之遥，在83席议员中获得41票，距离所需的过半门槛仅差一票，显示有两名其他政党议员投票支持。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[德国极右派角逐邦长　首轮表决差一票未能过关](https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e6%9e%81%e5%8f%b3%e6%b4%be%e8%a7%92%e9%80%90%e9%82%a6%e9%95%bf%e3%80%80%e9%a6%96%e8%bd%ae%e8%a1%a8%e5%86%b3%e5%b7%ae%e4%b8%80%e7%a5%a8%e6%9c%aa%e8%83%bd%e8%bf%87%e5%85%b3/92506055)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 卡达控伊朗锁定攻击液化天然气运输船　斥升高情势
+
+*2026-12-08*
+
+卡达控伊朗锁定攻击液化天然气运输船 斥升高情势
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506070.jpg%3Fver%3D25553c29&q=75)
+
+（法新社杜哈8日电） 卡达今天表示，伊朗锁定卡达一艘液化天然气（LNG）运输船发动攻击，此举使情势危险升高。就在几天前，伊朗外交部长才在卡达首都杜哈（Doha）与卡达外长会面。
+
+卡达外交部表示：「卡达以最强烈措辞，谴责针对卡达天然气运输公司（Qatar Gas Transport Company）旗下LNG运输船乌姆沙拉尔号（Umm Salal）的攻击。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+卡达外交部并呼吁伊朗停止攻击邻国，声明补充道：「这起攻击危险地升高情势，并反映出违背睦邻原则、破坏缓和情势努力的鲁莽行事方式。」
+
+声明并未提到这艘运输船是在何时何地遇袭。
+
+卡达并称「有权采取一切必要措施，以保护自身安全、利益与资产」。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[卡达控伊朗锁定攻击液化天然气运输船　斥升高情势](https://www.swissinfo.ch/chi/%e5%8d%a1%e8%be%be%e6%8e%a7%e4%bc%8a%e6%9c%97%e9%94%81%e5%ae%9a%e6%94%bb%e5%87%bb%e6%b6%b2%e5%8c%96%e5%a4%a9%e7%84%b6%e6%b0%94%e8%bf%90%e8%be%93%e8%88%b9%e3%80%80%e6%96%a5%e5%8d%87%e9%ab%98%e6%83%85%e5%8a%bf/92506083)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 巴基斯坦证实攻击阿富汗境内据点　称击毙逾30人
+
+*2026-12-08*
+
+巴基斯坦证实攻击阿富汗境内据点 称击毙逾30人
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506056.jpg%3Fver%3D65808ce3&q=75)
+
+（法新社伊斯兰马巴德8日电） 巴基斯坦今天证实，已于夜间攻击阿富汗西南部边境宁罗兹省（Nimroz）一处据点，造成「逾36人」死亡。
+
+新闻部长塔拉（Attaullah Tarar）表示，这次「精准打击」击毙数名「高价值目标」，并称该据点是「恐怖分子策划及支援活动的设施」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+阿富汗当局今天稍早表示，巴基斯坦空袭宁罗兹省一处安全哨所，造成阿富汗部队3名成员丧生。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[巴基斯坦证实攻击阿富汗境内据点　称击毙逾30人](https://www.swissinfo.ch/chi/%e5%b7%b4%e5%9f%ba%e6%96%af%e5%9d%a6%e8%af%81%e5%ae%9e%e6%94%bb%e5%87%bb%e9%98%bf%e5%af%8c%e6%b1%97%e5%a2%83%e5%86%85%e6%8d%ae%e7%82%b9%e3%80%80%e7%a7%b0%e5%87%bb%e6%af%99%e9%80%be30%e4%ba%ba/92506069)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 俄媒：美政府飞机3天内两度赴俄
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92505889.jpg%3Fver%3Db790d313&q=75)
+
+（法新社莫斯科8日电） 俄罗斯新闻通讯社报导，一架美国政府的飞机今天再度飞抵俄罗斯，为3天内的第2次，引发外界揣测可能有美方高层到访。
+
+俄罗斯国营媒体引述不具名航空界消息人士报导，这架隶属于美国司法部的波音（Boeing）757飞机从拉脱维亚飞抵俄国首都莫斯科（Moscow）的伏努科沃机场（Vnukovo Airport），停留90分钟后，继续飞往圣彼得堡（Saint Petersburg）。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+同一架飞机6日曾在莫斯科短暂停留1小时，随后返回拉脱维亚首都里加（Riga）。
+
+官方并未公布关于这架飞机的消息，也未宣布有美国官员访俄。
+
+昨天被问及这架飞机首次短暂停留一事时，克里姆林宫发言人培斯科夫（Dmitry Peskov）拒绝置评。
+
+根据航班追踪网站资料，一架美国空军运输机8月曾从拉脱维亚飞抵莫斯科。克宫随后宣布，美国中央情报局（CIA）局长雷克里夫（John Ratcliffe）曾到访，进行情报机构间的会谈。
+
+美国总统川普（Donald Trump）当时称雷克里夫那趟访问是「半例行性质」。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[俄媒：美政府飞机3天内两度赴俄](https://www.swissinfo.ch/chi/%e4%bf%84%e5%aa%92%ef%bc%9a%e7%be%8e%e6%94%bf%e5%ba%9c%e9%a3%9e%e6%9c%ba3%e5%a4%a9%e5%86%85%e4%b8%a4%e5%ba%a6%e8%b5%b4%e4%bf%84/92505902)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 德国萨克森安哈特邦长选举　极右「另类选择党」可望首度执政
 
 *2026-12-08*
@@ -39,8 +187,6 @@
 （法新社华盛顿7日电） 美国官员今天表示，总统川普计划动用政府与TikTok达成的3亿美元（约新台币99亿元）庭外和解金，作为在华府兴建1座巨型拱门的经费。
 
 法新社报导，今年8月TikTok同意向美国联邦政府支付这笔款项，就遭控非法搜集儿童个人资料一案达成和解。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 曾是房地产开发商的川普（Donald Trump）正在美国首都推动多项兴建与整修工程，而根据「纽约时报」（The New York Times）报导，他计划动用这笔和解金来建造他构想以法国巴黎的凯旋门（Arc de Triomphe）为蓝本的1座纪念碑。
 
@@ -145,8 +291,6 @@
 经济学家指出，全球经济之所以表现如此强劲，有多方面的原因。首先，许多国家目前正通过大规模的财政计划支持经济增长。美国预算赤字约占国内生产总值的8%便是例证；中国的预算赤字规模也与之相当。此外，在数据中心建设、能源供应等人工智能领域的投资热潮也为经济增长注入了活力。
 
 与此同时，能源供应的不确定性，也促使各方加大了对能源资源、运输能力和储能设施的投资。最后，市场对重大经济不确定性的适应能力也有所增强。相关新闻稿表示：“如今，即使出现新的负面消息，需求也不再立即崩塌。”
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
@@ -346,6 +490,8 @@
 
 国务院发言人在给法新社的声明中表示，当局「发现潜在的不当活动」，且「国务院已主动采取行动保护敏感资讯」。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 声明补充道：「国务院正透过迅速识别并修补漏洞、加强监控与系统区隔，积极提升整体技术生态系统的资安防护态势。」
 
 由国务卿卢比欧（Marco Rubio）领导的国务院是美国的外交机构，在全球设有数百座大使馆、领事馆与驻外使团。
@@ -373,8 +519,6 @@
 （法新社洛杉矶7日电） 「纽约时报」（The New York Times）今天报导，二次世界大战纳瓦荷族密码通讯员仅存成员之一贝盖（Thomas Begay）6日在新墨西哥州家中辞世，享寿约101岁。
 
 贝盖的确切出生日期并无纪录。他是数百名在美国陆战队担任密码通讯员的纳瓦荷族人之一，随着美军进逼日本帝国，在太平洋战区各部队之间传递并解读最高机密讯息。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 尽管美国原住民长期遭受歧视，1941年12月日本偷袭珍珠港、美国随后投入二次大战后，美军很快便发现他们能派上用场。
 
@@ -413,6 +557,8 @@
 （法新社雪梨7日电） 澳洲财政部长查默斯（Jim Chalmers）今天表示，他已对稀土矿商北方矿业（Northern Minerals）4名国际投资人提起法院诉讼，指控他们未遵守外国投资法。
 
 查默斯曾命令这些涉中资投资人，包括香港英德公司（Hong Kong Ying Tak Limited）、Real International Resources Limited、Qogir Trading & Service Co. Limited与 Chuanyou Cong（音译：丛川友），在7月前将所持北方矿业股份出售「予非其关联方人士」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 他在声明中表示：「在澳洲的外国投资人必须遵守澳洲法律。」
 

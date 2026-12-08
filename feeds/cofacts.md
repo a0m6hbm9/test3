@@ -1,3 +1,43 @@
+## 不想被賣掉的人，自己動手操作一下
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+不想被賣掉的人，自己動手操作一下
+
+關於LINE更新後「隱私權中心設定」要去手動更改設定，
+
+實際操作後多數都是自動「連動」的，
+
+LINE最近更新後有很多設定，
+
+都容易讓人個人資料被大數據、廣告自動化使用，
+
+記得要去設定把它設置成「不連動」。
+
+> 原文出處：[不想被賣掉的人，自己動手操作一下](https://cofacts.tw/article/n8515913dxhw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/r/1ERteNPvcB/
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1ERteNPvcB/
+
+> 原文出處：[https://www.facebook.com/share/r/1ERteNPvcB/](https://cofacts.tw/article/1z1rp3ufl3aoq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/v/1ABZ1DdtC3/
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1ABZ1DdtC3/
+
+> 原文出處：[https://www.facebook.com/share/v/1ABZ1DdtC3/](https://cofacts.tw/article/b006gzgbkrvp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.facebook.com/share/p/1Dmcp5GYRN/
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1331,57 +1371,3 @@ suhan112245>第一型糖尿
 進入到你的血液
 
 > 原文出處：[suhan112245>第一型糖尿](https://cofacts.tw/article/iTn3UqIBEY7yIwhpn2pY)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 後來我看了一篇文章了解,珍奶
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-後來我看了一篇文章了解,珍奶
-
-在我們的胃是無法消化的,喝了
-
-珍奶三個小時照電腦斷層珍珠還
-
-沒有消失!!!!胃液裡面沒有分
-
-解珍珠澱粉的酵素!!!!胃只能
-
-把它磨一磨就推進小腸裡,到了
-
-小腸才有酵素可以分解,分解完
-
-他就開始散發出葡萄糖透過腸壁
-
-進入到你的血液9999你吞
-
-下的珍珠最後都會變成你血液的
-
-糖!然後他的血糖就一直延遲飆
-
-升
-
-真的非常可怕!!
-
-> 原文出處：[後來我看了一篇文章了解,珍奶](https://cofacts.tw/article/iDn3UqIBEY7yIwhpn2pX)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1H8fGf9oZ9/
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1H8fGf9oZ9/
-
-> 原文出處：[https://www.facebook.com/share/v/1H8fGf9oZ9/](https://cofacts.tw/article/1vdvwghdzn4x5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/p/1A3CNBNxuy/
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/p/1A3CNBNxuy/
-
-> 原文出處：[https://www.facebook.com/share/p/1A3CNBNxuy/](https://cofacts.tw/article/8w7buauz21dj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

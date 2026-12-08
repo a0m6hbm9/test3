@@ -270,6 +270,10 @@ Jobstreet的职场幸福感指数调查显示，新加坡有三分之一的员�
 
 岛屿园艺（Island Landscape & Nursery）工作人员进行圣诞树包装。（图：李怡桦）
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F88854fc3-0c58-4f8e-aa39-b51a00b7c08b%2Fimage.jpg%3Ft%3D1796728259%26size%3DMedium&q=75)
+
+圣诞节将至，本地天然圣诞树需求升温，部分受访商家的销量比去年增加10%至18%。除了酒店和购物中心等商业客户带动需求，也有更多消费者提早下单，部分热门尺寸的圣诞树已售罄。
+
 圣诞节将至，本地天然圣诞树需求升温，部分受访商家的销量比去年增加10%至18%。除了酒店和购物中心等商业客户带动需求，也有更多消费者提早下单，部分热门尺寸的圣诞树已售罄。
 
 岛屿园艺（Island Landscape & Nursery）今年的圣诞树销量同比增加约18%，主要是因为酒店和购物中心等商业客户的需求增加。
@@ -325,10 +329,6 @@ The Green Corner业务部经理陈威豪指出，商家的客户主要是本地�
 ## 东海岸路住宅地段 两公司以约1亿4226万元标得
 
 *2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fura_award_tender_east_coast_road.png%3Fitok%3DS9Cd7PfK&q=75)
-
-东海岸路的住宅地段（图：市区重建局网站）
 
 东海岸路一幅99年地契的住宅地段，由Teambuild Village和Macritchie Developments两家公司组成的财团，以约1亿4226万元标得。
 
@@ -459,6 +459,36 @@ The site comprises two plots with a total area of 5,503 square metres and a maxi
 再犯者一旦罪成，可被判坐牢最长七年，以及罚款3万元至30万元，另可被判鞭刑最多12下。
 
 > 原文出處：[涉从峇厘岛跨境向本地借贷者放高利贷多年 两新加坡男子被控](https://www.8world.com/singapore/two-men-charged-with-assisting-in-the-business-of-an-unlicensed-3363361)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 华裔厨师遇袭身亡 家属募款七天筹逾890万新元
+
+*2026-12-08*
+
+美国纽约华裔厨师梁杰财遭人围殴身亡，引发社会广泛关注。为协助死者家属渡过难关而发起的募款活动，短短七天内已筹得逾690万美元（约892万6000新元），达到筹款目标的97%。梁杰财的表亲Jimmy Wu早前在众筹平台GoFundMe发起募款活动，目标是筹集710万美元（约918万新元）。他透露，梁杰财生前是一名勤奋的厨师，每天工作11个小时赚钱养家。他的妻子因儿时患病而留下慢性健康问题，也需要他的照顾。不少网民也在筹款平台上留言，表达对梁杰财一家人的慰问和支持，并希望涉案者受到应有的法律制裁，为死者讨回公道。梁杰财的母亲和11岁儿子仍在中国，美国总统特朗普已同意协助死者家属取得赴美签证，并透露中国国家主席习近平也从中提供协助。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_at_7.30.56_pm.png%3Fitok%3DMwY5m55_&q=75)
+
+梁杰财的表亲Jimmy Wu在众筹平台GoFundMe发起募款活动，短短七天内已筹得逾690万美元（约892万6000新元）。（图：平台截图）
+
+美国纽约，引发社会广泛关注。为协助死者家属渡过难关而发起的募款活动，短短七天内已筹得逾690万美元（约892万6000新元），达到筹款目标的97%。梁杰财的表亲Jimmy Wu早前在众筹平台GoFundMe发起募款活动，目标是筹集710万美元（约918万新元）。他透露，梁杰财生前是一名勤奋的厨师，每天工作11个小时赚钱养家。他的妻子因儿时患病而留下慢性健康问题，也需要他的照顾。不少网民也在筹款平台上留言，表达对梁杰财一家人的慰问和支持，并希望涉案者受到应有的法律制裁，为死者讨回公道。梁杰财的母亲和11岁儿子仍在中国，美国总统特朗普已同意协助死者家属取得赴美签证，并透露中国国家主席习近平也从中提供协助。
+
+纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治
+
+![纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Funtitled.jpg%3Fitok%3DsJMMR7tr&q=75)
+
+纽约华裔厨师遭围殴身亡 万人游行示威伸张正义
+
+![纽约华裔厨师遭围殴身亡 万人游行示威伸张正义](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F0612subway.jpg%3Fitok%3DGfg8nPlR&q=75)
+
+华裔厨师遭围殴身亡案 特朗普怒斥青少年嫌犯是“野兽”
+
+![华裔厨师遭围殴身亡案 特朗普怒斥青少年嫌犯是“野兽”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Funtitled_design_4.jpg%3Fitok%3DQVV9m8oJ&q=75)
+
+![涉打死华裔厨师 纽约两青少年改控谋杀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DoVpO2UO_&q=75)
+
+> 原文出處：[华裔厨师遇袭身亡 家属募款七天筹逾890万新元](https://www.8world.com/world/jacky-liangs-cousin-help-raise-over-8million-in-7-days-3363751)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -785,42 +815,6 @@ Pakistan confirmed an overnight air strike in Afghanistan's Nimruz province, say
 ![纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Funtitled.jpg%3Fitok%3DsJMMR7tr&q=75)
 
 > 原文出處：[纽约地铁再传袭击事件 泰国女子忆述惊险经历](https://www.8world.com/world/man-shouts-on-new-york-city-subway-platform-3363501)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 韩国拟修法 将刑事责任年龄降至13岁
-
-*2026-12-08*
-
-韩国法务部将寻求修法，把最低刑事责任年龄下调一岁，到13岁。在韩国，目前涉及严重罪行的罪犯，年龄必须达到至少14岁，才必须面对刑事责任。但有鉴于青少年犯罪案件日益增多，韩国政府一直在考虑下调面对刑事责任的最低年龄。《韩联社》报道，韩国法务部副部长徐正民（Seo Jeong-min）在国务会议上说，法务部将迅速推进《刑法》和《少年法》的修订工作，把面对刑事责任的最低年龄下调到13岁。不过，即使在修法之后，大部分犯罪的13岁青少年依旧会像现在一样接受改造，只有极少数犯下重罪的青少年会被判刑。目前，韩国10岁到13岁的青少年罪犯中，13岁的罪犯占了超过60%。徐正民指出，近期这个年龄层的青少年犯罪的个案有所增加，许多民众担心，这些青少年罪犯仅仅因为年纪太轻，就不被惩罚。韩国总统李在明对修法的计划表示支持，并指出，政府内部对有关课题有广泛的共识。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-509557490.jpg%3Fitok%3DTk65yP2v&q=75)
-
-韩国法务部将推动修法，把最低刑事责任年龄从14岁下调至13岁。
-
-政府称青少年犯罪增加，且10岁到13岁青少年罪犯中，13岁者占逾60%。
-
-修法后多数13岁犯罪青少年仍接受改造，只有极少数犯重罪者会被判刑；总统李在明支持计划。
-
-South Korea seeks to lower age of criminal responsibility to 13
-
-South Korea's justice ministry will push to revise the law to lower the minimum age of criminal responsibility from 14 to 13. The government said youth crime is increasing, and that 13-year-olds account for more than 60 per cent of offenders aged 10 to 13. After the change, most 13-year-old offenders will still undergo rehabilitation, and only a very small number who commit serious crimes will be sentenced; President Lee Jae-myung supports the plan.
-
-韩国法务部将寻求修法，把最低刑事责任年龄下调一岁，到13岁。
-
-在韩国，目前涉及严重罪行的罪犯，年龄必须达到至少14岁，才必须面对刑事责任。但有鉴于青少年犯罪案件日益增多，韩国政府一直在考虑下调面对刑事责任的最低年龄。
-
-《韩联社》报道，韩国法务部副部长徐正民（Seo Jeong-min）在国务会议上说，法务部将迅速推进《刑法》和《少年法》的修订工作，把面对刑事责任的最低年龄下调到13岁。
-
-不过，即使在修法之后，大部分犯罪的13岁青少年依旧会像现在一样接受改造，只有极少数犯下重罪的青少年会被判刑。
-
-目前，韩国10岁到13岁的青少年罪犯中，13岁的罪犯占了超过60%。
-
-徐正民指出，近期这个年龄层的青少年犯罪的个案有所增加，许多民众担心，这些青少年罪犯仅仅因为年纪太轻，就不被惩罚。
-
-韩国总统李在明对修法的计划表示支持，并指出，政府内部对有关课题有广泛的共识。
-
-> 原文出處：[韩国拟修法 将刑事责任年龄降至13岁](https://www.8world.com/world/korea-minimum-age-of-criminal-3363486)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1494,6 +1488,112 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 
 ---
+## 金刚移居广州 AI兴起影响影视行业，认了拍戏机会减少
+
+*2026-12-08*
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_king-kong-moves-to-guangzhou.png%3Fitok%3D50VanJFQ&q=75)
+
+King Kong moves to Guangzhou, says AI boom has reduced acting opportunities
+
+While attending the second Taiwan "Star Motion Cup Celebrity Pickleball" charity tournament in 2026, King Kong revealed that he is currently living in Guangzhou, that he has fewer work opportunities than before, and that most of his income now comes from commercial performances. On his love life, he said he has been single for more than three years since splitting up with Xiao Xian and that the two have not been in contact; for now, he is taking a let-it-happen approach to romance and is not actively looking for a partner. Speaking about what he looks for in a partner, King Kong said he is not considering someone from the entertainment industry for the time being and will leave love to fate; as for Xiao Tiantian (Zhang Keyun), the two are still in touch and remain friends in private.
+
+金刚出席2026年第2届台湾“星动杯明星匹克球”公益赛时透露，自己现阶段在广州生活，工作机会较以往减少，收入主要来自商业演出。
+
+感情上，金刚表示与小娴分手后已超过3年单身，双方没有再联络；他现阶段对恋爱抱持顺其自然的态度，暂无积极寻觅另一半。
+
+谈及择偶条件，金刚说未来暂不考虑圈内人，感情随缘就好；至于小甜甜（张可昀），两人目前仍有联系，私下维持朋友关系。
+
+（综合讯）金刚近日出席2026年第2届台湾“星动杯明星匹克球”公益赛时，透露自己现阶段在广州生活，工作机会不如以往，收入主要来自商业演出。
+
+感情方面，金刚表示与小娴分手后便没有再联络，至今单身超过3年。他坦言现在对恋爱抱着顺其自然的态度，有时觉得一个人生活也不错，暂时没有积极寻找另一半的打算。
+
+谈到择偶条件，金刚透露未来暂时不考虑圈内人，希望感情能够随缘发展。另外，他与小甜甜（张可昀）至今仍保持联系，私下依然是好友。
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[金刚移居广州 AI兴起影响影视行业，认了拍戏机会减少](https://www.8world.com/e-news/king-kong-moves-to-guangzhou-3363746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 江华夫妇家有喜事，大儿子迎娶相恋多年中学同学
+
+*2026-12-08*
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_kwong-wa-son-marries-his-school-sweetheart_01.png%3Fitok%3DdbKsz6pK&q=75)
+
+Kwong Wa and Connie Mak celebrate as eldest son weds his secondary school sweetheart
+
+Kwong Wa and Connie Mak's 30-year-old eldest son, Chan Yiu Chung, recently married his wife, whom he has known since their student days, marking the happy end of their long romance. The warm wedding drew blessings from family, friends and netizens. Although both his parents are artistes, Chan did not enter showbiz. He turned down invitations from entertainment companies in his younger days and chose a professional path instead, hoping for a stable and meaningful job. After graduation, he became a registered nurse and has worked as a frontline nurse at a public hospital, remaining at his post during the pandemic. Mak once praised him for being filial and responsible, and said she was proud of his work in healthcare.
+
+江华与麦洁文的30岁大儿子陈耀淙，近日与相识于学生时代的太太完婚，两人爱情长跑后修成正果，婚礼温馨，获亲友与网友祝福。
+
+虽然父母都是艺人，陈耀淙未有加入娱乐圈，早年婉拒娱乐公司邀请，选择走专业路线，盼拥有稳定且有意义的工作。
+
+陈耀淙毕业后成为注册护士，并在公立医院担任前线护士，疫情期间也坚守岗位；麦洁文曾称赞他孝顺、有责任感，并以儿子的医护工作为荣。
+
+江华和麦洁文结婚多年，育有一儿一女。现年30岁的大儿子陈耀淙与太太相识于学生时代，两人从校服走到婚纱，经过多年的爱情长跑，终于携手步入婚姻殿堂。婚礼现场气氛温馨，一对新人获得不少祝福，网友更大赞两人郎才女貌。
+
+虽然父母都是演艺圈中人，但陈耀淙并没有选择继承父母衣钵，也无意进军娱乐圈追逐明星梦。早年曾有娱乐公司向他招手，但他最终婉拒邀请，认为自己性格较为内向，不适合娱乐圈的生活，反而希望拥有一份稳定而有意义的专业工作。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_kwong-wa-son-marries-his-school-sweetheart_02.png%3Fitok%3DwfeDHVzP&q=75)
+
+毕业后，陈耀淙顺利考获注册护士资格，并选择在公立医院担任前线护士。公立医院工作繁忙，责任重大，他仍一直坚守岗位，尤其在疫情期间更尽心照顾病人，从不借助父母的名气为自己铺路，低调踏实的作风赢得不少赞赏。
+
+麦洁文过去受访时也曾大赞大儿子生性、孝顺又有责任感，对他选择投身医护行业感到十分骄傲。如今陈耀淙不仅事业稳定，也与中学同学修成正果，人生迎来新阶段。
+
+江华大儿子陈耀淙预告婚礼！晒校园婚纱照，重现“那些年”纯爱
+
+![江华大儿子陈耀淙预告婚礼！晒校园婚纱照，重现“那些年”纯爱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F07%2F20260907_ent_kwong-wa-son-1.jpg%3Fitok%3DvN1Pj7vl&q=75)
+
+![江华痛失至亲，发文悼念母亲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F20260505_ent_e-news_kwong-wa_01.png%3Fitok%3Dys3gCFDD&q=75)
+
+TVB“山头文化”+1 江华也不忍了：有人弄权为乐！
+
+![TVB“山头文化”+1 江华也不忍了：有人弄权为乐！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F04%2F07%2F20250407-_ent_e-news_kwong-wa.jpg%3Fitok%3DjeVzhAyW&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[江华夫妇家有喜事，大儿子迎娶相恋多年中学同学](https://www.8world.com/e-news/kwong-wa-son-marries-his-school-sweetheart-3363741)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 80年老字号陈生成药材汤进驻Great World，第3代接班人揭秘传承三代的好味道
 
 *2026-12-08*
@@ -1907,86 +2007,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[韩国影后家中遭持刀劫匪闯入！抢匪竟嫌“没钻石”、要求汇款](https://www.8world.com/jk-zone/korean-actress-bae-du-na-home-raided-by-armed-thief-3363506)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 迟来的“毕业派对”！陈罗密欧趁休息日宠粉，自掏腰包备礼答谢10年陪伴
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_romeo-tan-belated-graduation-party_01.jpeg%3Fitok%3D97Gg4AzM&q=75)
-
-第31届《红星大奖》已于2026年4月19日在新传媒剧场圆满举行。今年双双晋升“神台”、获颁“超级红星”的是陈罗密欧与黄思恬，两人各自集齐了10座“十大最受欢迎男／女艺人”奖座。
-
-由于得奖后一直忙于拍戏，陈罗密欧迟至12月6日（星期天），才终于抽出空档与粉丝后援会“The Juliet Club”（简称TJC）聚会补庆。他今天（8日）在社媒上分享了聚会视频，记录下当天与粉丝零距离互动的温馨点滴。
-
-陈罗密欧在视频中难掩兴奋地说：“今天（6日）是我的休息日，也是我们The Juliet Club的聚会日！你们都知道我拿到‘超级红星’已经很多个月了，但我一直忙着拍戏，没时间和大家庆祝。今天终于能和他们相聚一天，我也提前准备了很多小礼物要送给他们，像是手工制作的钥匙扣、speaker，还有一些我觉得很可爱的小玩具，等一下都会一一送给大家。”
-
-宠粉的举动还不止于此，粉丝们同样用满满的心意回应偶像——视频的背景音乐，正是粉丝特意用AI为他创作的专属应援歌曲，字里行间尽是支持与祝福。从现场剪辑的画面可见，会场布置得格外用心，不仅备有丰富美食，陈罗密欧更全程与粉丝近距离聊天、合照、送礼……现场笑声不断，气氛甜蜜又温馨。
-
-除了分享视频，陈罗密欧今天也在粉丝专页感性晒出当天所拍的多张聚会照片，向一路同行的TJC大家庭深情告白。他用英文写下：
-
-我终于完成了连续10次荣获“十大最受欢迎奖”的旅程！但今天的意义不只是这些奖杯，更重要的是一路陪伴我的“TJC”大家庭。
-
-我举办这场聚会，是想向大家表达最真挚的感谢。一路走来，你们始终陪伴着我——无论是出席活动、在群组里保持热络互动，还是在我失落时私讯鼓励我、为我打气，你们一直给予我支持和力量。
-
-你们最初只是我的粉丝，如今却成为了真正的朋友。我们一起走过这段旅程，没有你们的陪伴，我也无法走到今天。
-
-希望未来我们还能继续携手同行，延续这份珍贵的友谊！🥂 感谢你们让这场特别的“毕业典礼”成为可能。我爱你们！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[迟来的“毕业派对”！陈罗密欧趁休息日宠粉，自掏腰包备礼答谢10年陪伴](https://www.8world.com/e-news/romeo-tan-belated-graduation-party-3363496)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## Jollibee新品Dynamite鸡肉汉堡登场，韩式辣劲一吃即“爆”！
-
-*2026-12-08*
-
-这个12月，全岛掀起韩流热潮，连快餐界也跟着刮起韩式辣旋风！Jollibee即日起在本地全岛分店推出全新Dynamite Chicken Sandwich，主打品牌至今最辣的K-Spicy酱料，为年末增添几分“火辣”滋味！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_joliibee_dynamite_chicken_sandwich_01.jpg%3Fitok%3Dr4GW0PgI&q=75)
-
-这个12月，全岛掀起韩流热潮，连快餐界也跟着刮起韩式辣旋风！
-
-Jollibee即日起在本地全岛分店推出全新Dynamite Chicken Sandwich，主打品牌至今最辣的K-Spicy酱料，为年末增添几分“火辣”滋味！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_joliibee_dynamite_chicken_sandwich_02.jpg%3Fitok%3D3-xwLPtt&q=75)
-
-新登场的鸡肉汉堡以松软的Brioche Bun夹着Jollibee招牌金黄酥脆的炸鸡肉，再佐以满满的韩式辣酱（K-Spicy Sauce），口感和风味层次丰富。辣酱入口甜咸交织，再慢慢释放出层层辣劲，后劲十足！
-
-想单点尝鲜，Dynamite Chicken Sandwich售价为$7.90，若想吃得更饱足，不妨选择$9.50的超值套餐，附中份薯条和中杯饮料。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_jollibee_dynamite_chicken_sandwich_03.jpg%3Fitok%3D1j9_G3wA&q=75)
-
-你也可以约上好友一起挑战吃辣功力！售价$21.90的双人套餐（Dynamite Combo Deal for 2），除了2个劲辣鸡肉汉堡，还包括2份中份薯条、6块原味鸡块和2杯中杯饮料。
-
-详情可浏览 https://jollibee.com.sg/
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_jollibee_dynamite_chicken_sandwich_04.jpg%3Fitok%3DCqg_FnGf&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[Jollibee新品Dynamite鸡肉汉堡登场，韩式辣劲一吃即“爆”！](https://www.8world.com/food/jollibee-dynamite-chicken-sandwich-3363441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2441,6 +2461,46 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## Jollibee新品Dynamite鸡肉汉堡登场，韩式辣劲一吃即“爆”！
+
+*2026-12-08*
+
+这个12月，全岛掀起韩流热潮，连快餐界也跟着刮起韩式辣旋风！Jollibee即日起在本地全岛分店推出全新Dynamite Chicken Sandwich，主打品牌至今最辣的K-Spicy酱料，为年末增添几分“火辣”滋味！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_joliibee_dynamite_chicken_sandwich_01.jpg%3Fitok%3Dr4GW0PgI&q=75)
+
+这个12月，全岛掀起韩流热潮，连快餐界也跟着刮起韩式辣旋风！
+
+Jollibee即日起在本地全岛分店推出全新Dynamite Chicken Sandwich，主打品牌至今最辣的K-Spicy酱料，为年末增添几分“火辣”滋味！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_joliibee_dynamite_chicken_sandwich_02.jpg%3Fitok%3D3-xwLPtt&q=75)
+
+新登场的鸡肉汉堡以松软的Brioche Bun夹着Jollibee招牌金黄酥脆的炸鸡肉，再佐以满满的韩式辣酱（K-Spicy Sauce），口感和风味层次丰富。辣酱入口甜咸交织，再慢慢释放出层层辣劲，后劲十足！
+
+想单点尝鲜，Dynamite Chicken Sandwich售价为$7.90，若想吃得更饱足，不妨选择$9.50的超值套餐，附中份薯条和中杯饮料。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_jollibee_dynamite_chicken_sandwich_03.jpg%3Fitok%3D1j9_G3wA&q=75)
+
+你也可以约上好友一起挑战吃辣功力！售价$21.90的双人套餐（Dynamite Combo Deal for 2），除了2个劲辣鸡肉汉堡，还包括2份中份薯条、6块原味鸡块和2杯中杯饮料。
+
+详情可浏览 https://jollibee.com.sg/
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_jollibee_dynamite_chicken_sandwich_04.jpg%3Fitok%3DCqg_FnGf&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Jollibee新品Dynamite鸡肉汉堡登场，韩式辣劲一吃即“爆”！](https://www.8world.com/food/jollibee-dynamite-chicken-sandwich-3363441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
