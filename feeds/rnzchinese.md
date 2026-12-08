@@ -1,3 +1,41 @@
+## Ellerslie谋杀案主犯被判终身监禁，26年不得假释
+
+*2026-12-09*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114284%2Fellerslie-26
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75)
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1HzN9fqV--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
+Ellerslie华裔夫妇遇害案主犯凶手今日被定罪，Lok Fung Lorrence Li因对Kwok夫妇实施谋杀、以及预谋杀害前房东未遂被判处终身监禁。
+
+今年9月，Lok Fung Lorrence Li被裁定在2023年对Fuk-Fu Joseph Kwok及其妻子Mei Han Chong实施谋杀的罪名成立；对Li的前房东策划实施谋杀未遂罪名成立。
+
+12月9日，法官Jane Anderson在奥克兰高院给出量刑判决，称Li对受害者夫妇施加的暴力令人发指、冷酷无情。
+
+![Fuk Fu Joseph Kwok and Mei Han Chong](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---yZfeMLC--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JHLBWX_Fuk_Fu_Joseph_Kwok_and_Mei_Han_Chong_16x10_jpg&q=75)
+
+法官对Li做出终身监禁的判决，同时需至少在监内服刑26年。
+
+本案从犯Shu Man Poon早前已经对全部指控表示认罪。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
+
+![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MLheV3F4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE095K_coalition_talks_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114284%2Fellerslie-26
+
+> 原文出處：[Ellerslie谋杀案主犯被判终身监禁，26年不得假释](https://www.rnz.co.nz/news/chinese/3114284/ellerslie-26)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
 ## 奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查
 
 *2026-12-08*
@@ -210,7 +248,9 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 新西兰移民局正在填补其黄金签证规则中的一个"小疏漏"，以确保面临国际制裁的人无法获得居留权。细则调整中包括严重刑事指控、或与倡导或实施严重犯罪的政府或政权有关联的任何人。
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067742
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75)
 
@@ -292,17 +332,17 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
-![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MLheV3F4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE095K_coalition_talks_jpg&q=75)
+![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067742
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
-> 原文出處：[移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？](https://www.rnz.co.nz/news/chinese/3067742/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+> 原文出處：[移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？](https://www.rnz.co.nz/news/chinese-featured/3067742/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -364,159 +404,17 @@ Westland 纪念日：11月29日周一；
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
 ![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aeOlyrO_--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
 > 原文出處：[2027年拼假指南及公共假期提醒](https://www.rnz.co.nz/news/chinese-featured/3062377/2027)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 下届国会中华裔议员数量减少引发代表性不足担忧
-
-*2026-12-04*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75)
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--tEsSMk2W--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-政界人士和社区领袖担心，下届国会中华人面孔的减少可能会让华裔新西兰人的代表性下降，并让这部分群体的声音在未来三年间很难被聆听。他们表示，这一情况在两大主要政党中尤其显著。
-
-最终计票结果显示，拥有亚欧血统的Qiulae Wong取得历史性突破，成为新西兰国会中首位亚裔党魁。Wong带领机遇党取得了5%以上的支持率，成功跨过进入国会的门槛，并让该党成为下届政府组建过程中相当关键的一支力量。
-
-但另一方面，这次大选也让国家党和工党在华裔代表性上"开倒车"，两党均没能出现华裔议员进入国会。
-
-![Cheung is supported by his wife and daughter at his base at a local sports club.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BGmB4pYu--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIUE1_Image_jfif&q=75)
-
-大选日当天，国家党候选人张隽浩与其家人在竞选办公室合影。
-
-国家党候选人张隽浩在Mt Roskill选区席位的争夺中不敌工党候选人Michael Wood，以1128票的劣势败北；国家党排名议员陆楠也无法保住其国会席位。
-
-国家党的党票支持率从2023年时的38%下降到今年的不足30%，因此该党今年没有分配到任何排名席位。
-
-前工党国会议员陈耐锶今年也未能重新进入国会。
-
-在奥克兰市中心选区的角逐中，陈耐锶总得票仅排在第三位，不敌绿党候选人Chlöe Swarbrick和国家党候选人Candace Kinser；此外，她在工党党内的排名过低，也无法以排名议员身份重返国会。
-
-绿党国会议员南西今年以党内排名保住了自己的席位，不过一些曾经进入过国会的前议员和社区领袖表示，与族群人口在全国总人口中的占比相比，华裔新西兰人在国会的代表性仍然过低。
-
-据2023年人口普查数据显示，华裔血统新西兰人在新西兰的人口占比中占比为5.6%。如果议员比例能够反映出人口结构，那么在一个130个席位的国会中，应该有7名华裔议员。
-
-![Nancy Lu and her supporters on election night. The former National MP has missed out a seat at the general election this year.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xk29CNBN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIIN8_IMG_1097_jpeg&q=75)
-
-国家党排名候选人陆楠在大选日当天与支持者合影。
-
-陆楠表示，张隽浩和她本人在上届任期内已经创造了同一党派同时有两名华裔议员的历史。
-
-她说，今年大选中，各党派的华裔参政热情都很高，但最终结果却不尽如人意。
-
-"我之所以担心，是因为从人口占比来看，华裔新西兰人在我们国家中占据相当大的比重。"她说，"我们有差不多6%的人口（是华人），并且在奥克兰这样的大城市占比甚至更高，所以从族裔占比来看，我们在国会确实没有得到充分代表。"
-
-"不幸的是，这意味着我们还有很长的路要走。"陆楠说，"要么……我们应该鼓励华人更多参与政治事务，参与以后的参选；要么……我们应该让人们更清楚他们在中央政府或地方政府等各类机构中表达诉求的途径与选择。"
-
-张隽浩表示，华裔面孔在国会的代表性不足是一个华人关注的长期问题。他将此部分归因于人们在文化观念上对以从政为职业的看法以及从政缺乏工作保障；他表示，这两方面因素可能会让年轻的华裔新西兰人对投身政坛望而却步。
-
-他还表示，华人议员的减少可能让国会中为族裔事务奔走的力量更少，并让华人社区的担忧不断增加。
-
-"（对华人社区来说）将非常难。"他说，"还有一个担忧是，我们华人社区中有些声音就没办法（被）国会听到了。"
-
-![Naisi Chen](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--b-rllqdC--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGU83M_20261013_0S8A6628_jpg&q=75)
-
-陈耐锶说，亚裔新西兰人在国会的代表性历来较低，而两大主要政党中没有华人进入国会，这是华人社区的重大损失。
-
-她说，上届国会任期内，亚裔社区遭到了来自一些政党高层的歧视性针对，因此对于少数族裔社区来说，能够在国会中有代表至关重要。
-
-"我非常担忧。"她说，"这不止是代表性不足的问题，你要有人来推进各种议题。"
-
-她认为，语言障碍、文化隔阂、对新西兰政治体系的陌生以及政府决策层中缺乏亚裔部长都是国会中该群体代表性不足的原因。
-
-![Green MP Lawrence Xu-Nan.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--l-SVGh2I--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFISJT_Image_2026_11_07T205734_456_jpg&q=75)
-
-Cole Eastham-Farrelly
-
-绿党议员南西对于下届国会中华人面孔的减少感到失望。
-
-"作为仅存的几个华裔议员之一，我将继续尽我所能去服务并确保我们华人的声音能够在国会得到倾听。"他说。
-
-南西表示，他在下届任期内的两个主要关注领域是族裔薪酬差异和心理健康问题。
-
-"我将继续保持与移民社区的联系，确保我能对基层民众的感受感同身受。"他说。
-
-许多学者和社区领袖也对下届国会中华人面孔减少感到担忧。
-
-![Paul Chin, national president of the New Zealand Chinese Association](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--T1BH5Tlk--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4K5PQ4O_Paul_Chin_JPG&q=75)
-
-纽西兰华联总会主席陈植钦表示，一个多世纪以来，华人社区一直是新西兰社会不可或缺的一部分。他强调，新西兰华人在经济、社会、文化及各个专业领域都为国家作出了重大贡献，但这些贡献却没能在国会代表性中得到恰当体现。
-
-陈植钦对两大主要政党没有华人议员感到失望。
-
-"没有足够的代表性，我们群体所面临的一些问题，可能就未必总会得到应有的理解或关注。"他说。
-
-陈植钦承认，族裔问题并非是新西兰华人代表性的唯一因素，但他依然希望国会中能有更多的华人面孔。
-
-"我认为每一位议员都有责任去代表所有新西兰人。"他说，"但我也认为，如果我们有文化背景相同的族裔代表，那么在许多问题上可能就会有更深入的理解。"
-
-他认为新西兰华人在国会代表性不足的问题不能完全归咎于各个政党，但这些党派确实有责任发掘来自不同背景的人才，并为他们提供取得成功的机会。就华人社区来说，从政并不是一个对年轻人很有吸引力的人生选择。部分原因是由于文化隔阂、歧视，以及从政可能带来的在个人和收入方面的重大牺牲。
-
-不过他认为，随着年轻一代新西兰华人受教育程度越来越高，并且也具备了一定领导能力，这种局面正在逐渐改观。
-
-陈植钦还提到，社区也有责任培养从政人才，并鼓励人们走上通往政治领导岗位的道路。
-
-![Jason Young](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---U6AKYBk--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4L30DDI_Jason_Young_jpg&q=75)
-
-惠灵顿维多利亚大学当代中国研究中心主任Jason Young。
-
-惠灵顿维多利亚大学当代中国研究中心主任Jason Young认为，两大主要政党都没能把华裔候选人安排在有希望进入国会的位置上。
-
-他认为，国会必须能够反映新西兰社会的多样性，并确保少数群体社区的声音得到倾听，这一点至关重要。
-
-"对新西兰公民而言，重要的是能够从国会中通过包括族裔在内的多种维度看到他们自身得到了代表，"他说，"我认为对于一个正常运转的民主制度而言，这对于建立政府公信力至关重要。"
-
-"我还认为这在另一个层面上也很重要，即某些群体会感到他们的声音得到了代表--而这正是代议制民主的基础。"
-
-Young还提到华人群体内部的政治观点也呈现出多样性，因此指出选民在做决定时考量的因素不仅限于族裔。
-
-"所以不是说你国会中有某些族裔的议员，就意味着他们就能代表新西兰社会中5%的族裔人口。"他说。
-
-Young认为，在提升华人国会代表性方面仍有改进空间；各个党派应付出更大努力，确保其党员和候选人能够广泛体现新西兰社会的多元性。
-
-国家党一名发言人表示，该党致力于服务全体新西兰人，并将持续与所有把新西兰视为家园的族裔社区保持接触。
-
-工党一名发言人则表示，该党对其国会党团的多样性以及党团所代表的各群体感到自豪。
-
-"如果今年我们的党团中能够出现华人面孔就太好了，我们希望下次大选时能够实现这个目标。"该发言人称，"我们清楚，让华人在国会中看到自己的身影至关重要，我们将继续重视并支持他们对我们的社区和国家所做出的贡献。"
-
-![Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JrB1Krs6--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFFTRS_Image_1_jpg&q=75)
-
-机遇党党魁Qiulae Wong是新西兰国会中首个亚裔党魁。
-
-机遇党党魁Qiulae Wong对于自己成为唯二两名华裔议员之一感到自豪。
-
-Wong表示，自己在竞选期间与多个华人团体进行过接触，以深入了解他们所面临的挑战与机遇，其中包括心理健康、成瘾问题、创业，以及他们在新西兰的归属感。
-
-"在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
-
-![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
-
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aeOlyrO_--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
-
-> 原文出處：[下届国会中华裔议员数量减少引发代表性不足担忧](https://www.rnz.co.nz/news/chinese-featured/3006322/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -936,17 +834,159 @@ Peters应该会很想看到自己这两位执政联盟搭档如何回应部落�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
 
 > 原文出處：[分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦](https://www.rnz.co.nz/news/chinese/2926869/luxon-seymour)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 下届国会中华裔议员数量减少引发代表性不足担忧
+
+*2026-12-04*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75)
+
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--tEsSMk2W--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
+
+政界人士和社区领袖担心，下届国会中华人面孔的减少可能会让华裔新西兰人的代表性下降，并让这部分群体的声音在未来三年间很难被聆听。他们表示，这一情况在两大主要政党中尤其显著。
+
+最终计票结果显示，拥有亚欧血统的Qiulae Wong取得历史性突破，成为新西兰国会中首位亚裔党魁。Wong带领机遇党取得了5%以上的支持率，成功跨过进入国会的门槛，并让该党成为下届政府组建过程中相当关键的一支力量。
+
+但另一方面，这次大选也让国家党和工党在华裔代表性上"开倒车"，两党均没能出现华裔议员进入国会。
+
+![Cheung is supported by his wife and daughter at his base at a local sports club.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BGmB4pYu--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIUE1_Image_jfif&q=75)
+
+大选日当天，国家党候选人张隽浩与其家人在竞选办公室合影。
+
+国家党候选人张隽浩在Mt Roskill选区席位的争夺中不敌工党候选人Michael Wood，以1128票的劣势败北；国家党排名议员陆楠也无法保住其国会席位。
+
+国家党的党票支持率从2023年时的38%下降到今年的不足30%，因此该党今年没有分配到任何排名席位。
+
+前工党国会议员陈耐锶今年也未能重新进入国会。
+
+在奥克兰市中心选区的角逐中，陈耐锶总得票仅排在第三位，不敌绿党候选人Chlöe Swarbrick和国家党候选人Candace Kinser；此外，她在工党党内的排名过低，也无法以排名议员身份重返国会。
+
+绿党国会议员南西今年以党内排名保住了自己的席位，不过一些曾经进入过国会的前议员和社区领袖表示，与族群人口在全国总人口中的占比相比，华裔新西兰人在国会的代表性仍然过低。
+
+据2023年人口普查数据显示，华裔血统新西兰人在新西兰的人口占比中占比为5.6%。如果议员比例能够反映出人口结构，那么在一个130个席位的国会中，应该有7名华裔议员。
+
+![Nancy Lu and her supporters on election night. The former National MP has missed out a seat at the general election this year.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xk29CNBN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIIN8_IMG_1097_jpeg&q=75)
+
+国家党排名候选人陆楠在大选日当天与支持者合影。
+
+陆楠表示，张隽浩和她本人在上届任期内已经创造了同一党派同时有两名华裔议员的历史。
+
+她说，今年大选中，各党派的华裔参政热情都很高，但最终结果却不尽如人意。
+
+"我之所以担心，是因为从人口占比来看，华裔新西兰人在我们国家中占据相当大的比重。"她说，"我们有差不多6%的人口（是华人），并且在奥克兰这样的大城市占比甚至更高，所以从族裔占比来看，我们在国会确实没有得到充分代表。"
+
+"不幸的是，这意味着我们还有很长的路要走。"陆楠说，"要么……我们应该鼓励华人更多参与政治事务，参与以后的参选；要么……我们应该让人们更清楚他们在中央政府或地方政府等各类机构中表达诉求的途径与选择。"
+
+张隽浩表示，华裔面孔在国会的代表性不足是一个华人关注的长期问题。他将此部分归因于人们在文化观念上对以从政为职业的看法以及从政缺乏工作保障；他表示，这两方面因素可能会让年轻的华裔新西兰人对投身政坛望而却步。
+
+他还表示，华人议员的减少可能让国会中为族裔事务奔走的力量更少，并让华人社区的担忧不断增加。
+
+"（对华人社区来说）将非常难。"他说，"还有一个担忧是，我们华人社区中有些声音就没办法（被）国会听到了。"
+
+![Naisi Chen](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--b-rllqdC--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGU83M_20261013_0S8A6628_jpg&q=75)
+
+陈耐锶说，亚裔新西兰人在国会的代表性历来较低，而两大主要政党中没有华人进入国会，这是华人社区的重大损失。
+
+她说，上届国会任期内，亚裔社区遭到了来自一些政党高层的歧视性针对，因此对于少数族裔社区来说，能够在国会中有代表至关重要。
+
+"我非常担忧。"她说，"这不止是代表性不足的问题，你要有人来推进各种议题。"
+
+她认为，语言障碍、文化隔阂、对新西兰政治体系的陌生以及政府决策层中缺乏亚裔部长都是国会中该群体代表性不足的原因。
+
+![Green MP Lawrence Xu-Nan.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--l-SVGh2I--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFISJT_Image_2026_11_07T205734_456_jpg&q=75)
+
+Cole Eastham-Farrelly
+
+绿党议员南西对于下届国会中华人面孔的减少感到失望。
+
+"作为仅存的几个华裔议员之一，我将继续尽我所能去服务并确保我们华人的声音能够在国会得到倾听。"他说。
+
+南西表示，他在下届任期内的两个主要关注领域是族裔薪酬差异和心理健康问题。
+
+"我将继续保持与移民社区的联系，确保我能对基层民众的感受感同身受。"他说。
+
+许多学者和社区领袖也对下届国会中华人面孔减少感到担忧。
+
+![Paul Chin, national president of the New Zealand Chinese Association](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--T1BH5Tlk--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4K5PQ4O_Paul_Chin_JPG&q=75)
+
+纽西兰华联总会主席陈植钦表示，一个多世纪以来，华人社区一直是新西兰社会不可或缺的一部分。他强调，新西兰华人在经济、社会、文化及各个专业领域都为国家作出了重大贡献，但这些贡献却没能在国会代表性中得到恰当体现。
+
+陈植钦对两大主要政党没有华人议员感到失望。
+
+"没有足够的代表性，我们群体所面临的一些问题，可能就未必总会得到应有的理解或关注。"他说。
+
+陈植钦承认，族裔问题并非是新西兰华人代表性的唯一因素，但他依然希望国会中能有更多的华人面孔。
+
+"我认为每一位议员都有责任去代表所有新西兰人。"他说，"但我也认为，如果我们有文化背景相同的族裔代表，那么在许多问题上可能就会有更深入的理解。"
+
+他认为新西兰华人在国会代表性不足的问题不能完全归咎于各个政党，但这些党派确实有责任发掘来自不同背景的人才，并为他们提供取得成功的机会。就华人社区来说，从政并不是一个对年轻人很有吸引力的人生选择。部分原因是由于文化隔阂、歧视，以及从政可能带来的在个人和收入方面的重大牺牲。
+
+不过他认为，随着年轻一代新西兰华人受教育程度越来越高，并且也具备了一定领导能力，这种局面正在逐渐改观。
+
+陈植钦还提到，社区也有责任培养从政人才，并鼓励人们走上通往政治领导岗位的道路。
+
+![Jason Young](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---U6AKYBk--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4L30DDI_Jason_Young_jpg&q=75)
+
+惠灵顿维多利亚大学当代中国研究中心主任Jason Young。
+
+惠灵顿维多利亚大学当代中国研究中心主任Jason Young认为，两大主要政党都没能把华裔候选人安排在有希望进入国会的位置上。
+
+他认为，国会必须能够反映新西兰社会的多样性，并确保少数群体社区的声音得到倾听，这一点至关重要。
+
+"对新西兰公民而言，重要的是能够从国会中通过包括族裔在内的多种维度看到他们自身得到了代表，"他说，"我认为对于一个正常运转的民主制度而言，这对于建立政府公信力至关重要。"
+
+"我还认为这在另一个层面上也很重要，即某些群体会感到他们的声音得到了代表--而这正是代议制民主的基础。"
+
+Young还提到华人群体内部的政治观点也呈现出多样性，因此指出选民在做决定时考量的因素不仅限于族裔。
+
+"所以不是说你国会中有某些族裔的议员，就意味着他们就能代表新西兰社会中5%的族裔人口。"他说。
+
+Young认为，在提升华人国会代表性方面仍有改进空间；各个党派应付出更大努力，确保其党员和候选人能够广泛体现新西兰社会的多元性。
+
+国家党一名发言人表示，该党致力于服务全体新西兰人，并将持续与所有把新西兰视为家园的族裔社区保持接触。
+
+工党一名发言人则表示，该党对其国会党团的多样性以及党团所代表的各群体感到自豪。
+
+"如果今年我们的党团中能够出现华人面孔就太好了，我们希望下次大选时能够实现这个目标。"该发言人称，"我们清楚，让华人在国会中看到自己的身影至关重要，我们将继续重视并支持他们对我们的社区和国家所做出的贡献。"
+
+![Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JrB1Krs6--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFFTRS_Image_1_jpg&q=75)
+
+机遇党党魁Qiulae Wong是新西兰国会中首个亚裔党魁。
+
+机遇党党魁Qiulae Wong对于自己成为唯二两名华裔议员之一感到自豪。
+
+Wong表示，自己在竞选期间与多个华人团体进行过接触，以深入了解他们所面临的挑战与机遇，其中包括心理健康、成瘾问题、创业，以及他们在新西兰的归属感。
+
+"在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
+
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+
+![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
+
+![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aeOlyrO_--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
+
+> 原文出處：[下届国会中华裔议员数量减少引发代表性不足担忧](https://www.rnz.co.nz/news/chinese/3006322/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -1370,13 +1410,13 @@ Luxon现在争取到一些更多时间来考虑职务补缺问题，他可以让
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2995672%2Fluxon
 
@@ -1448,13 +1488,13 @@ RNZ发布在求职网站Seek上的招聘广告称，该电台的未来将取决�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3005283%2Frnz-3
 
@@ -1638,13 +1678,13 @@ Marama Davidson对现实阻碍的态度则更加坦率，她说她自己无法�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2953352%2Fpeters
 
@@ -1718,13 +1758,13 @@ Armstrong担心，移民局工作人员并没有完全掌握已经应用的新�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2955707%2Fai
 
@@ -1754,13 +1794,13 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 中国外交部表示，不符合免签条件人员仍需在入境前办理签证。
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2942458%2F30
 
@@ -1898,13 +1938,13 @@ Supplied / NZ Police
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2929440%2F14
 
@@ -1980,13 +2020,13 @@ Luxon在上周日与机遇党党魁Qiulae Wong进行了会面，其办公室称�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2901435%2Fluxon
 
@@ -2070,13 +2110,13 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 
 您对我们的翻译满意吗？如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
 
@@ -2172,13 +2212,13 @@ Lai还表示，由于费用问题，小企业往往会放弃商标争议。
 
 “法律费用可能相当高昂，尤其是对小型企业而言，而且任何形式的法律程序都可能带来很大压力。”她说。
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814442%2Fyfc
 
@@ -2292,82 +2332,6 @@ Lai also said small businesses tended to give up on the fight for a trademark du
 
 
 ---
-## Luxon的“办公室保卫战”：复杂的四党谈判是必经之路
-
-*2026-11-27*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75)
-
-![National leader Christopher Luxon speaks after the final results for the 2026 election were announced.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2Pw8G99s--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_10_jfif&q=75)
-
-时评： 大选最终结果已经出炉，虽然最终只会有一个Chris成为总理，但两个Chris却都宣称自己获得了胜利。
-
-Christopher Luxon说，国家党成功地巩固了"国会第一大党"的地位；而工党的Chris Hipkins则表示工党正式成为新西兰"最受欢迎的政党"。
-
-这两种说法都不算错，但最终能够问鼎权力之巅的却只有一人，不过距离国会大厦9楼总理办公室这最后几步路，却有大量工作要做。
-
-虽然周五的最终结果留下了许多尚无解答的问题，但这其中却不包括工党凑足席位组成政府。
-
-Hipkins强调，在某些方面，大选结果与目前有资格展开联合组阁谈判的各政党情况并不完全吻合；并进一步指出："在本次大选中，投票支持变革的新西兰人多于投票支持维持现状的新西兰人。"
-
-Hipkins难以掩盖自己的失望情绪，同时也将工党当前的局面归咎于联合政府在选民登记时间上进行的调整。
-
-"我们竭尽所能号召民众出来登记、出来投票，但在我看来毫无疑问的是，联合政府进行的毫无意义的调整让数以万计的新西兰人没能参加这次投票。下次大选时这种情况必须要更正。"
-
-Hipkins接下来将暂时"沉寂"，等待新政府组建完成。并且工党在这之后也会进行复盘，对这次大选和整个竞选期间的问题进行内部反思。
-
-![Labour leader Chris Hipkins.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYSQm4xA--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JEI395_Image_jfif&q=75)
-
-RNZ / Samuel Rillstone
-
-这之后他还需要决定自己是否继续领导工党。
-
-目前工党内部没有谁有意立即取代他， 但随着工党及其党团逐渐从沮丧和失望中走出，并开始寻找责任人时，Hipkins继续担任党魁的可能性将越来越渺茫。
-
-政治光谱的另一边也并不是一派胜选的"喜悦氛围"， 右翼政党更像是"松了一口气"：尽管和机遇党谈判可能会让联合政府行事更为掣肘，但至少还能够继续连任。
-
-对于Luxon来说，真正困难的工作才刚开始。他必须把注意力转移到政府的组建上来--而这个政府，将是由四个政治理念和政策主张存在大量分歧的党派组成。
-
-虽然他在上次大选时已经积攒了不少谈判经验，但David Seymour和Winston Peters也没有止步不前。
-
-国家党的支持率已经在28%出头，而行动党和优先党加起来的支持率也已经达到了20%。
-
-![Opportunity Party leader Qiulae Wong addressing media after the final election results were revealed.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JEI4Q1_Image_1_jpg&q=75)
-
-如果国家党、行动党、优先党和机遇党没能达成协议，新西兰将重新大选。
-
-但仅凭支持率不足以决定联合政府的主导格局，因为这中间，机遇党凭借6%的支持率起到了举足轻重的作用。
-
-这让机遇党处于一个相当有利的谈判位置上，不过它却不是真正意义上的"造王者"--因为如果无法与现任联合政府达成共识，该党即便加入左翼阵营也无法改变国会局面。
-
-摆在机遇党面前的只有两种选择，要么与联合政府达成协议；要么重新大选--不过尽管机遇党党魁Qiulae Wong并未排除重新大选的可能性，但这并不是个该党可以认真考虑的选项。
-
-行动党和优先党面临的局面也差不多--除了与已经在联盟内的另外两个友党继续合作，并与机遇党达成协议以外，他们也没有更好的选择。
-
-接下来的联合执政谈判不可能会一帆风顺，摩擦和坎坷一定会存在；并且希望在圣诞节前成功组阁的可能性也是异想天开。
-
-漫长的计票流程终于结束，但接下来数周的日日夜夜里，各党派之间反复周旋、议价、让步和还价的工作才刚刚开始。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
-
-> 原文出處：[Luxon的“办公室保卫战”：复杂的四党谈判是必经之路](https://www.rnz.co.nz/news/chinese/2835604/luxon)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
 ## 天气预报分级：新西兰的气象预警体系是如何运作的？
 
 *2025-05-01*
@@ -2450,13 +2414,13 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
@@ -2548,17 +2512,159 @@ Peters应该会很想看到自己这两位执政联盟搭档如何回应部落�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
 
 > 原文出處：[分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦](https://www.rnz.co.nz/news/chinese-featured/2926869/luxon-seymour)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 下届国会中华裔议员数量减少引发代表性不足担忧
+
+*2026-12-04*
+
+RNZ / News / 中文 / 精选新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75)
+
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--tEsSMk2W--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
+
+政界人士和社区领袖担心，下届国会中华人面孔的减少可能会让华裔新西兰人的代表性下降，并让这部分群体的声音在未来三年间很难被聆听。他们表示，这一情况在两大主要政党中尤其显著。
+
+最终计票结果显示，拥有亚欧血统的Qiulae Wong取得历史性突破，成为新西兰国会中首位亚裔党魁。Wong带领机遇党取得了5%以上的支持率，成功跨过进入国会的门槛，并让该党成为下届政府组建过程中相当关键的一支力量。
+
+但另一方面，这次大选也让国家党和工党在华裔代表性上"开倒车"，两党均没能出现华裔议员进入国会。
+
+![Cheung is supported by his wife and daughter at his base at a local sports club.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BGmB4pYu--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIUE1_Image_jfif&q=75)
+
+大选日当天，国家党候选人张隽浩与其家人在竞选办公室合影。
+
+国家党候选人张隽浩在Mt Roskill选区席位的争夺中不敌工党候选人Michael Wood，以1128票的劣势败北；国家党排名议员陆楠也无法保住其国会席位。
+
+国家党的党票支持率从2023年时的38%下降到今年的不足30%，因此该党今年没有分配到任何排名席位。
+
+前工党国会议员陈耐锶今年也未能重新进入国会。
+
+在奥克兰市中心选区的角逐中，陈耐锶总得票仅排在第三位，不敌绿党候选人Chlöe Swarbrick和国家党候选人Candace Kinser；此外，她在工党党内的排名过低，也无法以排名议员身份重返国会。
+
+绿党国会议员南西今年以党内排名保住了自己的席位，不过一些曾经进入过国会的前议员和社区领袖表示，与族群人口在全国总人口中的占比相比，华裔新西兰人在国会的代表性仍然过低。
+
+据2023年人口普查数据显示，华裔血统新西兰人在新西兰的人口占比中占比为5.6%。如果议员比例能够反映出人口结构，那么在一个130个席位的国会中，应该有7名华裔议员。
+
+![Nancy Lu and her supporters on election night. The former National MP has missed out a seat at the general election this year.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xk29CNBN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIIN8_IMG_1097_jpeg&q=75)
+
+国家党排名候选人陆楠在大选日当天与支持者合影。
+
+陆楠表示，张隽浩和她本人在上届任期内已经创造了同一党派同时有两名华裔议员的历史。
+
+她说，今年大选中，各党派的华裔参政热情都很高，但最终结果却不尽如人意。
+
+"我之所以担心，是因为从人口占比来看，华裔新西兰人在我们国家中占据相当大的比重。"她说，"我们有差不多6%的人口（是华人），并且在奥克兰这样的大城市占比甚至更高，所以从族裔占比来看，我们在国会确实没有得到充分代表。"
+
+"不幸的是，这意味着我们还有很长的路要走。"陆楠说，"要么……我们应该鼓励华人更多参与政治事务，参与以后的参选；要么……我们应该让人们更清楚他们在中央政府或地方政府等各类机构中表达诉求的途径与选择。"
+
+张隽浩表示，华裔面孔在国会的代表性不足是一个华人关注的长期问题。他将此部分归因于人们在文化观念上对以从政为职业的看法以及从政缺乏工作保障；他表示，这两方面因素可能会让年轻的华裔新西兰人对投身政坛望而却步。
+
+他还表示，华人议员的减少可能让国会中为族裔事务奔走的力量更少，并让华人社区的担忧不断增加。
+
+"（对华人社区来说）将非常难。"他说，"还有一个担忧是，我们华人社区中有些声音就没办法（被）国会听到了。"
+
+![Naisi Chen](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--b-rllqdC--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGU83M_20261013_0S8A6628_jpg&q=75)
+
+陈耐锶说，亚裔新西兰人在国会的代表性历来较低，而两大主要政党中没有华人进入国会，这是华人社区的重大损失。
+
+她说，上届国会任期内，亚裔社区遭到了来自一些政党高层的歧视性针对，因此对于少数族裔社区来说，能够在国会中有代表至关重要。
+
+"我非常担忧。"她说，"这不止是代表性不足的问题，你要有人来推进各种议题。"
+
+她认为，语言障碍、文化隔阂、对新西兰政治体系的陌生以及政府决策层中缺乏亚裔部长都是国会中该群体代表性不足的原因。
+
+![Green MP Lawrence Xu-Nan.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--l-SVGh2I--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFISJT_Image_2026_11_07T205734_456_jpg&q=75)
+
+Cole Eastham-Farrelly
+
+绿党议员南西对于下届国会中华人面孔的减少感到失望。
+
+"作为仅存的几个华裔议员之一，我将继续尽我所能去服务并确保我们华人的声音能够在国会得到倾听。"他说。
+
+南西表示，他在下届任期内的两个主要关注领域是族裔薪酬差异和心理健康问题。
+
+"我将继续保持与移民社区的联系，确保我能对基层民众的感受感同身受。"他说。
+
+许多学者和社区领袖也对下届国会中华人面孔减少感到担忧。
+
+![Paul Chin, national president of the New Zealand Chinese Association](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--T1BH5Tlk--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4K5PQ4O_Paul_Chin_JPG&q=75)
+
+纽西兰华联总会主席陈植钦表示，一个多世纪以来，华人社区一直是新西兰社会不可或缺的一部分。他强调，新西兰华人在经济、社会、文化及各个专业领域都为国家作出了重大贡献，但这些贡献却没能在国会代表性中得到恰当体现。
+
+陈植钦对两大主要政党没有华人议员感到失望。
+
+"没有足够的代表性，我们群体所面临的一些问题，可能就未必总会得到应有的理解或关注。"他说。
+
+陈植钦承认，族裔问题并非是新西兰华人代表性的唯一因素，但他依然希望国会中能有更多的华人面孔。
+
+"我认为每一位议员都有责任去代表所有新西兰人。"他说，"但我也认为，如果我们有文化背景相同的族裔代表，那么在许多问题上可能就会有更深入的理解。"
+
+他认为新西兰华人在国会代表性不足的问题不能完全归咎于各个政党，但这些党派确实有责任发掘来自不同背景的人才，并为他们提供取得成功的机会。就华人社区来说，从政并不是一个对年轻人很有吸引力的人生选择。部分原因是由于文化隔阂、歧视，以及从政可能带来的在个人和收入方面的重大牺牲。
+
+不过他认为，随着年轻一代新西兰华人受教育程度越来越高，并且也具备了一定领导能力，这种局面正在逐渐改观。
+
+陈植钦还提到，社区也有责任培养从政人才，并鼓励人们走上通往政治领导岗位的道路。
+
+![Jason Young](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---U6AKYBk--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4L30DDI_Jason_Young_jpg&q=75)
+
+惠灵顿维多利亚大学当代中国研究中心主任Jason Young。
+
+惠灵顿维多利亚大学当代中国研究中心主任Jason Young认为，两大主要政党都没能把华裔候选人安排在有希望进入国会的位置上。
+
+他认为，国会必须能够反映新西兰社会的多样性，并确保少数群体社区的声音得到倾听，这一点至关重要。
+
+"对新西兰公民而言，重要的是能够从国会中通过包括族裔在内的多种维度看到他们自身得到了代表，"他说，"我认为对于一个正常运转的民主制度而言，这对于建立政府公信力至关重要。"
+
+"我还认为这在另一个层面上也很重要，即某些群体会感到他们的声音得到了代表--而这正是代议制民主的基础。"
+
+Young还提到华人群体内部的政治观点也呈现出多样性，因此指出选民在做决定时考量的因素不仅限于族裔。
+
+"所以不是说你国会中有某些族裔的议员，就意味着他们就能代表新西兰社会中5%的族裔人口。"他说。
+
+Young认为，在提升华人国会代表性方面仍有改进空间；各个党派应付出更大努力，确保其党员和候选人能够广泛体现新西兰社会的多元性。
+
+国家党一名发言人表示，该党致力于服务全体新西兰人，并将持续与所有把新西兰视为家园的族裔社区保持接触。
+
+工党一名发言人则表示，该党对其国会党团的多样性以及党团所代表的各群体感到自豪。
+
+"如果今年我们的党团中能够出现华人面孔就太好了，我们希望下次大选时能够实现这个目标。"该发言人称，"我们清楚，让华人在国会中看到自己的身影至关重要，我们将继续重视并支持他们对我们的社区和国家所做出的贡献。"
+
+![Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JrB1Krs6--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFFTRS_Image_1_jpg&q=75)
+
+机遇党党魁Qiulae Wong是新西兰国会中首个亚裔党魁。
+
+机遇党党魁Qiulae Wong对于自己成为唯二两名华裔议员之一感到自豪。
+
+Wong表示，自己在竞选期间与多个华人团体进行过接触，以深入了解他们所面临的挑战与机遇，其中包括心理健康、成瘾问题、创业，以及他们在新西兰的归属感。
+
+"在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
+
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
+![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+
+![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
+
+> 原文出處：[下届国会中华裔议员数量减少引发代表性不足担忧](https://www.rnz.co.nz/news/chinese-featured/3006322/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -2656,13 +2762,13 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
@@ -2744,13 +2850,13 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aeOlyrO_--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
@@ -2802,13 +2908,13 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 
 您对我们的翻译满意吗？如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
 
@@ -2904,13 +3010,13 @@ Lai还表示，由于费用问题，小企业往往会放弃商标争议。
 
 “法律费用可能相当高昂，尤其是对小型企业而言，而且任何形式的法律程序都可能带来很大压力。”她说。
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814442%2Fyfc
 
@@ -2980,13 +3086,13 @@ RNZ / Samuel Rillstone
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
 
@@ -4459,125 +4565,3 @@ Sanders表示，在最新一轮选取工作最终完成后，网站上的信息�
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2556675
 
 > 原文出處：[移民局出现“技术故障”，数百人的父母居民签证意向书选取受到影响](https://www.rnz.co.nz/news/chinese-featured/2556675/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## “现状令人痛心”：大选候选人遭受性别与种族攻击，女候选人处境尤其不利
-
-*2026-11-12*
-
-RNZ / News / 中文 / 精选新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2557507
-
-![The Debating Chamber during the Budget Speech 2026.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JNX2SK_VNP_House_Budget_10_jpg&q=75)
-
-最新数据显示，2026年大选期间及其前夕，在社交媒体上针对候选人的评论中，大约每三条就有一条为辱骂性言论，而其中，女性候选人遭受的攻击尤为严重。
-
-这项分析收集统计了8月1日至11月6日期间针对34名候选人和竞选账号的近15万个评论。总体而言，负面评论的数量远远超过正面评论的数量，比例达到了 2:1 以上。
-
-此前，RNZ报道称，近年来针对议员的威胁数量激增，并且，一支专门负责国会安保的团队在短短三周内处理了超过200起求助请求。
-
-该项统计所分析的社媒账号涵盖了24名女性候选人和9名男性候选人，审核了女性候选人账号上超过11万条的评论，以及男性候选人账号上3万多条评论。
-
-女性候选人所收到的留言中，约有一半为负面评论，正面评论仅有18%.
-
-而男性候选人所收到的留言中，负面言论为38%，正面言论为27%。
-
-开展上述这项统计分析的公司是Areto Labs。其联合创始人兼首席产品官Jacqueline Comer日常主要在新西兰办公。她表示，这一统计结果也反映了全球普遍存在的现状。
-
-Comer说，在竞选过程中，每个候选人都不得不面对这些挑战，无论他们属于哪个党派。但是，女性处境更为极端。
-
-"（她们）面对更为凶恶、更为恶毒的诋毁，更多针对人身的攻击，更多极端恶劣的情况。"
-
-她说，"人们往往将其归结为政治纷争的副产品。但实际上并非如此。这是人们担任公职时不得不默默付出的一种代价，而女性付出的代价比男性更多。"
-
-![Woman Drinking Beverage Mobile Phone Technology Concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ah_Mk0H2--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4OZHAVH_57929050_l_jpg&q=75)
-
-女性候选人所收到的留言中，约有一半为负面评论，正面评论仅有18%。
-
-123RF / Rawpixel Ltd
-
-Areto Labs是一家加拿大科技公司。根据其统计分析，女性所遭受的辱骂更为严重，其中有 5.1%的留言被标记为极端言论，这一比例是男性的两倍，后者为 2.4%。
-
-Comer解释，"极端"的定义是指，被公认为 "极端有害或具有虐待性"的内容。
-
-"例如，强奸威胁的言论，或者极其恶毒、攻击化的种族主义辱骂，其中有被社会公认为不可接受的那些词汇。"
-
-候选人最常面对的辱骂形式是人身攻击。而在基于身份的辱骂当中，种族问题方面的攻击则最为多见，其被检测到的频率是性别歧视的两倍以上。
-
-Comer将这种对种族问题的关注描述为"颇不寻常"。
-
-"通常，如果数据中的女性数量多于男性，我们一般视为性别歧视问题更严重。但在这个分项当中，种族主义更为突出，这种情况非常可悲。"
-
-在女性所遭受的辱骂当中，基于身份的内容占五分之一（20%），而在男性中，这一比例约为八分之一（12.5%）。
-
-女性所遭受的与性别相关的辱骂，也比男性要多得多，几乎是男性的4倍。其中包括性别歧视、反跨性别者言论、反同性恋言论、"性别微歧视"（gender microaggressions）以及外貌羞辱的行为。
-
-Comer表示，这种情况令人极为担忧，并质疑，谁会愿意在一个充满对抗氛围的环境中生活？
-
-"我们也会看到竞选公职的人选类型发生变化，他们可能会从对抗中获得所谓的多巴胺的刺激感，而不是从合作中获得满意。"
-
-![Sir Peter Gluckman](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--GcwMFnEi--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4L4FZRL_Sir_Peter_Gluckman_jpg&q=75)
-
-Supplied / University of Auckland
-
-在大选之前，RNZ记者采访了前首席科学顾问Peter Gluckman爵士，就当前的政治格局进行探讨。而他提到的一个问题是，社交媒体如何加剧了"短期主义"现象。
-
-他还指出，在政治讨论中所使用的语言变得越来越具有侮辱性，反映出网络上开展匿名攻击和人身攻击的行为变得更加容易。
-
-"这就是社交媒体所带来的令人遗憾的现实。它改变了我们进行交流的方式。50 年前，这种对话方式根本不会被接受。"
-
-RNZ 联系了国会中的所有政党，询问他们对这一分析的回应，工党和绿党均给出了回复。
-
-绿党议员Tamatha Paul向 RNZ 表示，这并不令人意外。
-
-她坦言说，由于这个问题，她不得不付费雇请他人帮助维护自己的社媒账号。
-
-此外，她还参与了议会的一项试验，使用人工智能工具监护她的社交媒体平台，帮助识别负面言论、辱骂或死亡威胁。
-
-她形容此举是不惜付出巨大努力以"保护自己的安宁"，同时，维护一个可以令她的追随者能够正常交流的安全的网络环境。
-
-![Green MP Tamatha Paul at the party's "State of the planet" speech.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--KN8O7lH0--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JPXA5J_Image_8_jfif&q=75)
-
-Paul表示，在竞选期间，每次举行选区辩论时，都需要有"国会安保人员和四名身着警服的警察"在场。
-
-"我们不得不在现场层面采取一些保护措施，这一问题不仅仅存在于网络空间。
-
-"我几乎要羡慕仅仅遭受那些网络攻击的人，因为这里的攻击，最终总会演变成现实中的、真实的威胁。"
-
-之后，Paul告诉 RNZ记者，她在周三收到了一条死亡威胁，有人告诉她，他们计划"谋杀"她。
-
-由于之前的政治任期的经历，她希望在社交媒体监管问题上与不同党派合作，"因为这些平台并未对因其纵容而造成的后果承担责任。"
-
-"其行为对民主制度造成了'寒蝉效应'，但他们对此没有承担责任。而且，女性不再愿意参与政治活动，因为她们将不得不为此付出人身安全的代价 -- 而男性并没有这种代价。"
-
-![Labour Party Deputy Leader Carmel Sepuloni.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--W2AdVH54--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KZWZZX_MicrosoftTeams_image_305_png&q=75)
-
-工党的Carmel Sepuloni表示，她经常遭遇一些带有种族主义和歧视女性的言论，其中有许多针对她的外貌。
-
-"像许多从政女性一样，我努力避免受到这种负面言论的影响，以至于我担心自己已经对这种言论变得麻木了。但是我认为，任何人如果每天都要面对这样的恶意攻击，终究会形成伤害。"
-
-她说，从政人士应面对挑战和问责，这是民主的运作方式。"
-
-"但是，批评和辱骂是两种完全不同的行为。仅仅是履行工作职责，没有谁应当为此而承受威胁、人身攻击或仇恨言论的压力。"
-
-Sepuloni最为担心的是"长期后果"问题。
-
-她说， "鉴于我们如今在网上的遭遇，我为女性的心理健康问题感到担忧。这种情况可能会导致优秀的人退出政坛、或者从一开始就不涉足政治活动。
-
-"国会只有能够反映其所服务民众的面貌时，才能发挥最佳作用。这意味着国会议席中应该有更多的女性成员，而不是更少。"
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2557507
-
-> 原文出處：[“现状令人痛心”：大选候选人遭受性别与种族攻击，女候选人处境尤其不利](https://www.rnz.co.nz/news/chinese-featured/2557507/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用

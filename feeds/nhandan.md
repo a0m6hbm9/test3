@@ -2,13 +2,11 @@
 
 *2026-12-08*
 
-12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3FJDyHPcgIUkDgiIRHONvvJ2Qm28gnakPCSBZ4Z4Vo6w%2F1-6613.jpg.webp&q=75)
 
-2026年12月08日星期二 10:42
+2026年12月08日星期二 23:32
 
-马尔代夫—越南企业协会的成立以及越马旅游、贸易和投资促进座谈会的成功举办，有望为两国双边合作关系注入新动力，为推动经济外交工作作出积极贡献。
+12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
 
 > 原文出處：[拓展越南与捷克开展务实合作的机遇](https://cn.nhandan.vn/article-post163998.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -40,11 +38,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2diy1m4nN_KPOylW5qrd4uakaxqyAD3v7LI6WzAOvqSQ%2Fctqh-lao.jpg.webp&q=75)
 
-2026年10月07日星期三 19:30
+2026年10月12日星期一 20:24
 
-越南国会主席陈青敏会见巴拿马总统何塞·劳尔·穆利诺
+越南国会主席陈青敏与中国全国人大常委会委员长赵乐际举行会谈
 
-10月7日，越南国会主席陈青敏在首都河内会见了从10月5日至8日对越南进行正式访问的巴拿马总统何塞·劳尔·穆利诺一行。
+10月12日下午，正在对中国进行正式访问的越南国会主席陈青敏在北京人民大会堂与中国全国人大常委会委员长赵乐际举行会谈，并共同主持越中立法机构联合委员会第二次会议。
 
 > 原文出處：[发挥民间外交力量 培育越老特殊关系](https://cn.nhandan.vn/article-post163999.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -54,13 +52,15 @@
 
 *2026-12-08*
 
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1642.96点和223.39点。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1bVX4qAoFkHlyf9aoRLoOVpUkdfqslkClNweAR6IWHlQ%2F1-4419.png.webp&q=75)
 
-2026年11月30日星期一 16:25
+2026年11月27日星期五 09:08
 
-11月30日越南证券市场数据一览 【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1652.64点和226.30点。
+2026年11月27日上午，越南国家银行所公布的越盾对美元的中心汇率为25687。
 
 > 原文出處：[12月8日越南证券市场数据一览 【图表新闻】](https://cn.nhandan.vn/article-post164000.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -70,15 +70,13 @@
 
 *2026-12-08*
 
-在对哈萨克斯坦共和国进行正式访问框架内，越南国会主席陈青敏及夫人和越南高级代表团于当地时间12月8日下午会见越南驻哈萨克斯坦大使馆干部、人员及在哈越南人代表。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3BArsCk8AzL6QzM-aAtQwsHpzkfSVjzYKXddWh0gH9-g%2F1-7581.jpg.webp&q=75)
 
-2026年12月04日星期五 23:01
+2026年12月08日星期二 23:02
 
-越共中央政治局、书记处部署广宁、芹苴和山罗下一阶段发展任务
+越南国会主席陈青敏会见旅哈萨克斯坦越南人社群代表
 
-12月4日，越共中央政治局、中央书记处在党中央总部与广宁市委常委会、芹苴市委常委会和山罗省委常委会举行工作会议，听取三地落实越共十四大决议、党中央及政治局、书记处各项决议和结论以及2025—2030年任期地方党代会决议首年执行情况的报告，并部署下一阶段任务。
+在对哈萨克斯坦共和国进行正式访问框架内，越南国会主席陈青敏及夫人和越南高级代表团于当地时间12月8日下午会见越南驻哈萨克斯坦大使馆干部、人员及在哈越南人代表。
 
 > 原文出處：[越南国会主席陈青敏会见旅哈萨克斯坦越南人社群代表](https://cn.nhandan.vn/article-post163996.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -120,9 +118,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3RXhXWtc-uR20L1ssxaSczZ8KnDxZ_wY1zMAqMABs63A%2F1-8597.jpg.webp&q=75)
 
-2026年12月08日星期二 10:42
+2026年12月08日星期二 23:32
 
-马尔代夫—越南企业协会的成立以及越马旅游、贸易和投资促进座谈会的成功举办，有望为两国双边合作关系注入新动力，为推动经济外交工作作出积极贡献。
+12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
 
 > 原文出處：[越共中央总书记、国家主席苏林会见斯洛伐克副总理兼国防部长卡利尼亚克](https://cn.nhandan.vn/article-post163992.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -218,11 +216,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2b3QtjX9Q0sozqXl42r_dRQqEA83T4bQQYIFSs8LFtdQ%2F1-5607.jpg.webp&q=75)
 
-2026年12月08日星期二 23:02
+2026年12月04日星期五 23:01
 
-越南国会主席陈青敏会见旅哈萨克斯坦越南人社群代表
+越共中央政治局、书记处部署广宁、芹苴和山罗下一阶段发展任务
 
-在对哈萨克斯坦共和国进行正式访问框架内，越南国会主席陈青敏及夫人和越南高级代表团于当地时间12月8日下午会见越南驻哈萨克斯坦大使馆干部、人员及在哈越南人代表。
+12月4日，越共中央政治局、中央书记处在党中央总部与广宁市委常委会、芹苴市委常委会和山罗省委常委会举行工作会议，听取三地落实越共十四大决议、党中央及政治局、书记处各项决议和结论以及2025—2030年任期地方党代会决议首年执行情况的报告，并部署下一阶段任务。
 
 > 原文出處：[苏林总书记、国家主席：为海外越南人参与国家发展创造更多机会](https://cn.nhandan.vn/article-post163984.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -246,13 +244,15 @@
 
 *2026-12-08*
 
+以“文脉之源-科技之力”为题的2026年兴安省科技与创新节12月7日晚在兴安省开幕。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5deg2cYfIqPROpp1mVqfmpIs8s_W-fsegc5M53Sv-V-A%2Fhung-yen.png.webp&q=75)
 
-2026年12月08日星期二 22:33
+2026年12月03日星期四 10:19
 
-2026年兴安省科技与创新节在兴安省举行
+《至2035年国家核电基础设施发展总体规划》获批
 
-以“文脉之源-科技之力”为题的2026年兴安省科技与创新节12月7日晚在兴安省开幕。
+越南政府副总理胡国勇于2026年12月2日签发关于批准《至2035年国家核电基础设施发展总体规划》的第2360/QĐ-TTg号决定。
 
 > 原文出處：[2026年兴安省科技与创新节在兴安省举行](https://cn.nhandan.vn/article-post163994.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -266,9 +266,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD12BRE6T-wIyzlItV_qlk--eihM5Hs9s7n6vbsALmomHg%2F1-7653.jpg.webp&q=75)
 
-2026年12月08日星期二 10:42
+2026年12月08日星期二 23:32
 
-马尔代夫—越南企业协会的成立以及越马旅游、贸易和投资促进座谈会的成功举办，有望为两国双边合作关系注入新动力，为推动经济外交工作作出积极贡献。
+12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
 
 > 原文出處：[越南与十国交流海上搜救经验](https://cn.nhandan.vn/article-post163995.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -282,9 +282,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw0_tR61J3OMZPa12UspKh6hHkO3i02eaoDnB-9VyY4dbg%2Fqatar.jpg.webp&q=75)
 
-2026年12月05日星期六 17:14
+2026年12月08日星期二 21:20
 
-2026年11月份及前11个月的经济形势呈现诸多亮点，各行业、各领域和各地方的增长继续取得积极进展；宏观经济总体保持稳定，各项重大平衡得到维护；体制和法律体系不断完善，投资营商环境持续改善，战略基础设施建设稳步推进。
+塔吉克斯坦共和国总统埃莫马利·拉赫蒙在对越南进行正式访问期间，于12月8日下午在河内与越南大型代表性企业领导人举行座谈会。越共中央政治局委员、政府常务副总理范嘉足出席座谈会。
 
 > 原文出處：[推动越卡两国投资、能源与贸易合作](https://cn.nhandan.vn/article-post163986.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -298,9 +298,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAETiBqWVyzgWhfwCcNphlpnHkO3i02eaoDnB-9VyY4dbg%2Fhson9877.jpg.webp&q=75)
 
-2026年12月08日星期二 19:23
+2026年12月01日星期二 19:46
 
-12月7日晚，河内市友好组织联合会与古巴驻越南大使馆、智利驻越南大使馆及拉丁美洲各国驻越南大使馆联合举办第十四届拉丁美洲音乐之夜活动。
+越南芒族'芒巫'正式被列入《UNESCO急需保护的非物质文化遗产名录》
+
+据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。
 
 > 原文出處：[“V2纯净之美”：传递对自然的热爱，弘扬人文价值](https://cn.nhandan.vn/article-post163962.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -314,13 +316,29 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2xsyR9C1ko6ACNPrnJwAzBD0HpJOC7Ro8fET12aRsMbA%2Fty-gia-1305.jpg.webp&q=75)
 
-2026年11月23日星期一 09:00
+2026年12月08日星期二 23:17
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月8日越南证券市场数据一览 【图表新闻】
 
-2026年11月23日上午，越南国家银行所公布的越盾对美元的中心汇率为25668。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1642.96点和223.39点。
 
 > 原文出處：[越南外汇和黄金市场的相关信息【图表新闻】](https://cn.nhandan.vn/article-post163872.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 推动越哈议会合作，拓展同中亚地区互联互通
+
+*2026-12-06*
+
+在越南国会主席陈青敏和夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrw61N-2Hdw_InnitylEkM2f0N4Z8UnwIZXejXtjpy-VXEMBhKSQB6wcYCpo_1lOaSWFdp2SrtThTmnynNqKPDAWLIJUD61C8ybQu5xM5i8eQ%2Fvnanet-potal-dai-su-nguyen-thanh-le-tra-loi-phong-van.jpg.webp&q=75)
+
+2026年12月08日星期二 23:32
+
+12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
+
+> 原文出處：[推动越哈议会合作，拓展同中亚地区互联互通](https://cn.nhandan.vn/article-post163862.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -339,22 +357,6 @@
 在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。这是12月6日越南驻以色列大使馆在特拉维夫举办的“评估VIFTA实施进程及推动未来合作机遇研讨会”上公布的信息。
 
 > 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://cn.nhandan.vn/article-post163853.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 推动越哈议会合作，拓展同中亚地区互联互通
-
-*2026-12-06*
-
-在越南国会主席陈青敏和夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrw61N-2Hdw_InnitylEkM2f0N4Z8UnwIZXejXtjpy-VXEMBhKSQB6wcYCpo_1lOaSWFdp2SrtThTmnynNqKPDAWLIJUD61C8ybQu5xM5i8eQ%2Fvnanet-potal-dai-su-nguyen-thanh-le-tra-loi-phong-van.jpg.webp&q=75)
-
-2026年12月08日星期二 23:32
-
-12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
-
-> 原文出處：[推动越哈议会合作，拓展同中亚地区互联互通](https://cn.nhandan.vn/article-post163862.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -382,9 +384,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1JPv0pDpvzsLIq-cG0GTYSXgiAC9yWwj0TfoZY4mSzvy1v6VCo99TTERTL-KSLc84Tb4ftPVIdrzr6GA04R4IXBUMy0CftZPXFqPHSTL8lpw%2Fvnanet-potal-ngay-dau-mien-ve-xe-buyt-tai-tp-ho-chi-minh.jpg.webp&q=75)
 
-2026年12月06日星期日 11:27
+2026年12月08日星期二 22:33
 
-越共中央政治局颁布的关于推进国家科技、创新和数字化转型突破性发展的第57-NQ/TW号决议实施近两年来，提高科技投资效益，将科研与实际需求相结合并增强科研成果商业化能力的要求日益迫切。各地方正通过创新科技任务遴选方式，规划战略技术研究和应用空间，将这一发展方向具体化。
+2026年兴安省科技与创新节在兴安省举行
+
+以“文脉之源-科技之力”为题的2026年兴安省科技与创新节12月7日晚在兴安省开幕。
 
 > 原文出處：[胡志明市拟于2027年继续实行免费公交政策](https://cn.nhandan.vn/article-post163982.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -430,9 +434,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD02fIY2zb9oQ7W5d5kxBlZl8J-EiPuD2kk4_qeYTS7rkw%2F9.jpg.webp&q=75)
 
-2026年12月08日星期二 23:32
+2026年12月08日星期二 10:42
 
-12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
+马尔代夫—越南企业协会的成立以及越马旅游、贸易和投资促进座谈会的成功举办，有望为两国双边合作关系注入新动力，为推动经济外交工作作出积极贡献。
 
 > 原文出處：[越南同10个国家海警共同维护好和平安宁的海上秩序](https://cn.nhandan.vn/article-post163980.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -446,11 +450,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1JPv0pDpvzsLIq-cG0GTYSCBBib_9aL7q6jdLjkGHaOi86WvA7sfcDrvCq4Vjve4qYfNNZKSL32Z47oz-JESqltE3wu8YmuJdxf6_ddgWZpSeExGKkYhnHT2KiTixy78V-Qdmb1lIlHGpLBj4imfZ1%2Fvnanet-potal-kim-long-motor-hue-dinh-huong-tro-thanh-trung-tam-khu-vuc-ve-san-xuat-o-to.jpg.webp&q=75)
 
-2026年11月23日星期一 19:40
+2026年11月25日星期三 23:35
 
-数字化转型为中小企业进入核心价值链开辟道路
-
-在全球供应链重构背景下，越南迎来提升工业地位的重要机遇。但若继续沿用以单个项目为主的外商直接投资（FDI）引资模式，国内中小企业将难以摆脱低附加值代工环节。发展产业集群、提升管理标准、借助企业资源计划系统（ERP）推进数字化转型以及加大对精密零部件领域的投资力度成为国内企业提升价值链地位的重要方向。
+凭借日照、风能资源优势以及发展燃气发电的潜力，庆和省正迎来成为区域能源中心的重要机遇。目前，一系列大型能源项目正在加快推进，然而，为了充分释放能源发展潜力，该省正着力破解项目实施中的瓶颈，切实加快建设进度。
 
 > 原文出處：[顺化市优先吸引先进技术和高附加值项目](https://cn.nhandan.vn/article-post163978.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -464,11 +466,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw0R6B4upn-Ku_mpnX5wWJM6Z8KnDxZ_wY1zMAqMABs63A%2F1-2947.jpg.webp&q=75)
 
-2026年12月08日星期二 23:17
+2026年11月25日星期三 10:00
 
-12月8日越南证券市场数据一览 【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1642.96点和223.39点。
+2026年11月25日上午，越南国家银行所公布的越盾对美元的中心汇率为25679。
 
 > 原文出處：[ESG标准化——提升上市企业竞争力](https://cn.nhandan.vn/article-post163957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -482,11 +484,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hWC0thZDgkFbI3hrnTTdaEHkO3i02eaoDnB-9VyY4dbg%2F812vietnga.jpg.webp&q=75)
 
-2026年12月08日星期二 15:51
+2026年12月08日星期二 23:32
 
-捷克总理：越南青年将成为推动两国合作项目落地的重要力量
-
-捷克总理安德烈·巴比什（Andrej Babiš）表示，越南青年，特别是河内国家大学的学生将为推动两国合作项目落地发挥重要作用。捷克希望重启越南护理人员赴捷工作计划，进一步深化两国在医疗卫生、教育培训和人才交流等领域的合作。
+12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
 
 > 原文出處：[知识合作——越俄关系的重要支柱](https://cn.nhandan.vn/article-post163951.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -518,9 +518,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1KuOmttxIPtD2JsYMdMOADpCk1RNfCdzf9gd5gFU7d6Q%2F1.jpg.webp&q=75)
 
-2026年12月08日星期二 23:32
+2026年12月08日星期二 13:44
 
-12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
+越南驻俄罗斯联邦大使邓明魁与俄罗斯联邦副总理、越俄政府间经贸和科技合作委员会俄方主席德米特里·切尔内申科（Dmitry Chernyshenko）7日在俄罗斯联邦政府办公厅驻地举行了工作会谈。
 
 > 原文出處：[越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问](https://cn.nhandan.vn/article-post163941.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -548,11 +548,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月08日星期二 22:33
+2026年12月05日星期六 23:03
 
-2026年兴安省科技与创新节在兴安省举行
+越南吸引全球优秀越南青年科学家计划：每人最高可获150万美元资助
 
-以“文脉之源-科技之力”为题的2026年兴安省科技与创新节12月7日晚在兴安省开幕。
+12月4日下午，在2026年VinFuture科技周期间，越南科学技术部与Vingroup集团签署合作协议，共同实施“2027—2035年吸引和用好全球优秀越南青年科学家来越南工作方案”。根据该方案，每位入选科学家在前三年可获得最高150万美元的资助。这是国家与企业之间的一种新型合作模式，旨在吸引和充分用好国内外优秀越南青年科学家。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -566,9 +566,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75)
 
-2026年12月05日星期六 17:59
+2026年12月08日星期二 22:33
 
-芹苴市已确定科学技术、创新和数字化转型是提升竞争力的动力。芹苴市已成立面积为200公顷的高科技园区，投入运行Innovation Hub 4.0创新中心，推出科学技术与创新发展基金，同时公布2026-2030年期间的16项重大课题清单，以开展科研委托。
+2026年兴安省科技与创新节在兴安省举行
+
+以“文脉之源-科技之力”为题的2026年兴安省科技与创新节12月7日晚在兴安省开幕。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -582,9 +584,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年12月08日星期二 20:10
+2026年11月26日星期四 14:16
 
-顺化市正着力开展有选择性的招商引资工作，优先吸引技术先进、附加值高、资源利用高效、环境友好且对当地经济具有较强辐射带动能力的投资项目。
+越南北南高速铁路项目最重要咨询标段正式签约
+
+11月25日下午，升龙项目管理委员会举行北南高速铁路项目TV-02咨询标段合同签约仪式。该标段工作内容包括项目勘察、编制可行性研究报告（包括总体技术设计，即FEED）以及编制招标文件。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -598,11 +602,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年11月27日星期五 15:52
+2026年12月08日星期二 21:52
 
-时评：面对网络上的'救火'言论应保持冷静
-
-11月25日上午，越共中央总书记、国家主席苏林向河内市阮文雪街疑似燃气泄漏引发爆炸事故中的遇难者家属表示慰问。越南党和国家最高领导人指示河内市政府及有关部门迅速帮助受影响居民稳定住所和生活，同时对居民区消防安全工作进行检查与完善。
+越南国会主席陈青敏对哈正式访问，彰显越南将发展对哈关系视为本国对中亚地区外交政策中的头等优先。此访有助于深化越南与哈萨克斯坦战略伙伴关系。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -688,11 +690,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSQFxMI467c6Ku7SfhTkP9gHkO3i02eaoDnB-9VyY4dbg%2Focop.jpg.webp&q=75)
 
-2026年10月16日星期五 23:03
+2026年10月25日星期日 00:42
 
-2026年第十届“越南国家品牌”产品公布仪式在河内市举行【组图】
+《榕树之下》第三期演出——彰显越南《人民报》特色的周末艺术之约【组图】
 
-10月16日晚，越南国家品牌委员会与工贸部在国家会议中心联合举行题为“越南品牌之流”的2026年第十届"越南国家品牌"产品公布仪式。近1500名代表和嘉宾出席仪式。
+《榕树之下》（Tán Đa Show）第三期演出于10月24日晚举行，以丰富多彩的音乐表演，表达对越南女性的赞美与敬意。歌手Vinh Khuat与Nghich和Sloth两支年轻乐队联袂登台，带来了精彩的演出，给观众留下了深刻印象。
 
 > 原文出處：[连接地方特色价值，推动农村经济发展【组图】](https://cn.nhandan.vn/article-post163947.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -720,11 +722,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGrIWCR_0GCtoyzxT9_vGt3jpkHBZ4u9oDwd38aizhwgA%2Fvideoframe-11453.png.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年05月11日星期一 13:10
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+据越南财政部统计局数据，2026年4月，越南工业生产指数环比增长3%，同比增长近10%。累计今年前四个月，工业全行业增长9.2%，显示出生产领域的稳步复苏与扩张态势。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -738,9 +738,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -770,9 +772,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULsjZv7NpjH_j9igkhCbKh2-ry1-kH16be-8fDOypnOBHWezJBpZr_4m8Np3BCfgCgn-oJDRa8DENpxTrjPgc-6%2F704154-7fe2fc7c7a464274a8caaf4c17b93056.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年05月30日星期六 15:41
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+香格里拉对话会：越南独特外交理念引发广泛共鸣【视频】
+
+当今世界比以往任何时候都更需加强联通、担当责任、增进互信，并以长远眼光应对各种挑战。苏林总书记、国家主席的主旨演讲被认为弘扬这一共同精神做出积极贡献。
 
 > 原文出處：[“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】](https://cn.nhandan.vn/article-post162042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -830,15 +834,13 @@
 
 *2026-11-28*
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Bjz3-8nTXFjjLslmMoOAT8KKOsJEpSGFPL0hrzqmb-w%2Fu17.png.webp&q=75)
 
-2026年10月18日星期日 20:48
+2026年11月28日星期六 18:35
 
-1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
+2026年U17男足世界杯：越南U17男足队赛后回国【组图】
 
-10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -888,11 +890,11 @@ APEC 2027：越南准备在七个地方举办约200项活动
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3NJrDdRf4kM8QJ3iO7HHkdyC5Y_Kw3Ab4jRNDglYNEQw%2F1-1402.jpg.webp&q=75)
 
-2026年12月05日星期六 18:01
+2026年12月08日星期二 20:20
 
-APEC 2027：越南准备在七个地方举办约200项活动
+第五届全球海外越南人大会开幕：凝聚侨胞力量 增强国家综合实力
 
-越南正积极开展2027年APEC系列活动筹备工作。越南以东道主身份举办的首场活动是预计于12月7日至9日在嘉莱省举行非正式高官会（ISOM）。
+12月8日下午，越南外交部联合有关部门在河内举行第五届全球海外越南人大会开幕式。本届大会以“海外越南人社群为增强国家综合实力作出贡献”为主题，旨在汇聚侨胞智慧、人才和资源，助力国家发展。越共中央总书记、国家主席苏林出席大会并发表讲话。
 
 > 原文出處：[APEC 2027: 越南可成为组织区域合作议程的中等强国](https://cn.nhandan.vn/article-post163964.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -916,15 +918,13 @@ APEC 2027：越南准备在七个地方举办约200项活动
 
 *2026-12-07*
 
-捷克首都布拉格的圣诞集市是欧洲最美丽、最负盛名的圣诞集市之一，充满了浓郁的中欧传统节日氛围。主要集市位于老城广场（Old Town Square），这里最引人注目的是一棵装饰华丽、灯光璀璨的巨型圣诞树，以及一排排充满童话色彩的木质摊位。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrFb9simyKM8-xZ09Y5dTqy51kXOWYrAMkQEdOsX7oy-g%2Fdscf8778.jpg.webp&q=75)
 
-2026年11月17日星期二 22:46
+2026年12月07日星期一 15:29
 
-柬埔寨媒体密集报道越共中央总书记、国家主席苏林出席第20届法语国家组织峰会之旅
+布拉格圣诞集市：邂逅欧洲冬日浪漫【组图】
 
-据越通社报道，柬埔寨媒体近日密集报道了越共中央总书记、国家主席苏林11月14日至16日赴柬埔寨首都金边出席第20届法语国家组织峰会之旅。
+捷克首都布拉格的圣诞集市是欧洲最美丽、最负盛名的圣诞集市之一，充满了浓郁的中欧传统节日氛围。主要集市位于老城广场（Old Town Square），这里最引人注目的是一棵装饰华丽、灯光璀璨的巨型圣诞树，以及一排排充满童话色彩的木质摊位。
 
 > 原文出處：[布拉格圣诞集市：邂逅欧洲冬日浪漫【组图】](https://cn.nhandan.vn/article-post163856.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -950,11 +950,15 @@ APEC 2027：越南准备在七个地方举办约200项活动
 
 *2026-12-08*
 
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ%2Fdsc.jpg.webp&q=75)
 
-2026年12月08日星期二 09:33
+2026年08月11日星期二 20:04
 
-值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
+
+在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
 
 > 原文出處：[越南与捷克联合声明（全文）](https://cn.nhandan.vn/article-post163944.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -984,11 +988,9 @@ APEC 2027：越南准备在七个地方举办约200项活动
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75)
 
-2026年06月01日星期一 17:02
+2026年12月08日星期二 09:33
 
-关于越南社会主义共和国与菲律宾共和国增强型战略伙伴关系的联合声明
-
-越共中央总书记、国家主席苏林偕夫人吴芳璃于2026年5月31日至6月1日对菲律宾进行国事访问期间，两国领导人发表了《关于越南与菲律宾增强型战略伙伴关系的联合声明》。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://cn.nhandan.vn/article-post162753.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1098,11 +1100,9 @@ APEC 2027：越南准备在七个地方举办约200项活动
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7giLKW-l-ARMWbrk_3yh2-O8J-EiPuD2kk4_qeYTS7rkw%2F712tohe.jpg.webp&q=75)
 
-2026年12月02日星期三 15:18
+2026年12月07日星期一 22:15
 
-广治省新化旅游村被评为 2026 年越南最佳乡村旅游目的地
-
-11月29日，广治省文化体育旅游厅称，广治省金富乡新化旅游村荣获2026年越南“最佳乡村旅游目的地”称号。这对2026年广治文化旅游周期间的当地旅游业来说是个好消息。
+越共中央政治局关于在新纪元推动越南旅游业发展成为支柱产业的第26-NQ/TW号决议不仅明确企业是先锋力量，还提出了到2030年越南拥有15家具有较强品牌影响力和国际竞争力的旅游集团和总公司的目标。
 
 > 原文出處：[向德国和奥地利旅行社推介胡志明市旅游资源](https://cn.nhandan.vn/article-post163893.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1116,11 +1116,9 @@ APEC 2027：越南准备在七个地方举办约200项活动
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2adhv9ozog1A4LqoUCR9hdi7ITOyIhkOr7lnjwP3CltQ%2F111jpg-800x436-144.jpg.webp&q=75)
 
-2026年12月02日星期三 15:18
+2026年12月07日星期一 22:15
 
-广治省新化旅游村被评为 2026 年越南最佳乡村旅游目的地
-
-11月29日，广治省文化体育旅游厅称，广治省金富乡新化旅游村荣获2026年越南“最佳乡村旅游目的地”称号。这对2026年广治文化旅游周期间的当地旅游业来说是个好消息。
+越共中央政治局关于在新纪元推动越南旅游业发展成为支柱产业的第26-NQ/TW号决议不仅明确企业是先锋力量，还提出了到2030年越南拥有15家具有较强品牌影响力和国际竞争力的旅游集团和总公司的目标。
 
 > 原文出處：[越捷航空胡志明市—马尔代夫航线正式开通](https://cn.nhandan.vn/article-post163901.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

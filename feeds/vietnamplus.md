@@ -326,6 +326,22 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 
 ---
+## 宁平省设立沟通交流机制 帮助日本企业排忧解难
+
+*2026-12-09*
+
+12月7日，宁平省投资与贸易促进中心举行日本企业和投资者见面会，了解企业在当地投资、生产经营过程中遇到的困难和问题。
+
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
+
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
+
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
+
+> 原文出處：[宁平省设立沟通交流机制 帮助日本企业排忧解难](https://zh.vietnamplus.vn/article-post272239.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南国防部长潘文江大将为阿尔及利亚国防部长级代表赛义德·谢赫里亚访越举行欢迎仪式
 
 *2026-12-08*
@@ -337,20 +353,6 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
 
 > 原文出處：[越南国防部长潘文江大将为阿尔及利亚国防部长级代表赛义德·谢赫里亚访越举行欢迎仪式](https://zh.vietnamplus.vn/article-post272270.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 广治省批准两项总投资超6648万美元的排雷项目
-
-*2026-12-09*
-
-12月8日，广治省人民委员会表示，已批准该省以北和以南地区两项炸弹、地雷及未爆物清除项目第八阶段总体规划，预计总经费超过6648万美元。
-
-![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
-
-越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
-
-> 原文出處：[广治省批准两项总投资超6648万美元的排雷项目](https://zh.vietnamplus.vn/article-post272242.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -635,6 +637,20 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
 
 > 原文出處：[越南新增韩松洞全年探险旅游线路](https://zh.vietnamplus.vn/article-post272111.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 广治省批准两项总投资超6648万美元的排雷项目
+
+*2026-12-09*
+
+12月8日，广治省人民委员会表示，已批准该省以北和以南地区两项炸弹、地雷及未爆物清除项目第八阶段总体规划，预计总经费超过6648万美元。
+
+![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
+
+越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
+
+> 原文出處：[广治省批准两项总投资超6648万美元的排雷项目](https://zh.vietnamplus.vn/article-post272242.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

@@ -1,3 +1,33 @@
+## Woolworths 及澳洲郵政網站均遭黑客入侵 近2000萬民眾資料外洩
+
+*2026-12-09*
+
+超市巨頭Woolworths 繼上周五發生客戶資料外洩事件後，再次受到網絡攻擊，令Woolworths及Big W的網購和獎勵計劃均要暫時停止服務。 另外， 澳洲郵政亦同樣面對客戶資料外洩事件， 大家又可以如何自保？
+
+> 原文出處：[Woolworths 及澳洲郵政網站均遭黑客入侵 近2000萬民眾資料外洩](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-and-australia-post-websites-being-hacked-with-nearly-20-million-people-s-data-being-exposed/c353my69a)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 一夜限定 粵語流行金曲爵士新演繹
+
+*2026-12-09*
+
+這場音樂會不單是一次懷舊之旅，更希望透過不同音樂文化的融合，連結身處海外的港人，讓觀眾重新思考爵士樂與香港文化之間的共通之處，並在熟悉旋律中，重新建構記憶，思考昔日回憶如何在今天賦予新意義。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[一夜限定 粵語流行金曲爵士新演繹](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/today-in-our-memories/t08p1ysjs)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## SBS九點半新聞 (2026 年 12 月 9 日)
+
+*2026-12-09*
+
+2026 年 12 月 9 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS九點半新聞 (2026 年 12 月 9 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-09122026/6j2ixsrnj)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 【全年五度加息】抗通脹只能靠加息？儲銀還有甚麼選擇？
 
 *2026-12-09*
@@ -965,33 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 2026 年 11 月 26 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS廣東話新聞 (2026 年 11 月 26 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-26112026/3ggt9x9qb)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 美國擬再向14個主要貿易夥伴加徵新關稅
-
-*2026-11-26*
-
-美國總統特朗普 (Donald Trump) 宣布向 14 個主要貿易夥伴徵收新一輪關稅，包括中國、日本及歐盟在內。澳洲暫時不在新名單，但長遠影響仍有待觀察。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[美國擬再向14個主要貿易夥伴加徵新關稅](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/trump-unveils-new-section-301-tariffs-of-up-to-40-on-china-japan-and-eu-australia-spared/f7xzcfe04)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【美股看不透？】華爾街看好明年底走勢 途中會否跌入熊市？
-
-*2026-11-26*
-
-有調查指，標普 500 的 2027 年底預測中位數為 8,150 點。即使華爾街看好年底，美股仍有可能在之前先跌入熊市嗎？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【美股看不透？】華爾街看好明年底走勢 途中會否跌入熊市？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-26112026/prc1d769d)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【環球薈報】英收緊永居門檻 BNO港人須達更高英語水平
-
-*2026-11-26*
-
-英國政府於今年 10 月 22 日推出「Be Ready」緊急應變宣傳活動，提醒民眾為應對惡劣天氣、停電或網絡攻擊等突發情況做好準備，建議每個家庭儲備至少 3 天的必需物資。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【環球薈報】英收緊永居門檻 BNO港人須達更高英語水平](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/uk-bno-visa-english-requirement/9jjthzwa1)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

@@ -1,3 +1,35 @@
+## 四青年疑企图偷摩托车现金卡 遭居民喝止后逃离
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fcashcard_suspected_theft_hero_image.jpg%3Fitok%3Derr78vYW&q=75)
+
+四名青年被怀疑企图偷取摩托车智能行车器里的现金卡。（图：辛格）
+
+四名青年在金文泰一个露天停车场徘徊，被居民怀疑企图偷取摩托车智能行车器（OBU）里的现金卡。他们遭喝止后便立即逃离现场。
+
+这起事件发生在星期一（7日）傍晚6点30分到40分之间，地点是金文泰西2街第711座至第713座组屋的露天停车场。
+
+48岁的居民辛格（Singh）在社交媒体Instagram上传相关视频，提醒附近居民多加留意。
+
+辛格接受《8视界新闻网》访问时说，妻子当时发现几名青年在他的摩托车旁徘徊，于是叫他查看。
+
+“我起初以为这些青年只是在欣赏我的摩托车，直到看见他们骑着脚踏车到其他摩托车旁，其中一人还打开其他摩托车的智能行车器。我当下就知道他们想干什么，于是大声喝止，他们马上就逃走了。”
+
+由于辛格怀疑这群青年企图偷取智能行车器里面的现金卡，所以报警处理。他透露，警方已确认其中两人的身份。
+
+他指出，由于一些摩托车的智能行车器没有上锁，现金卡遭窃的情况并不罕见。
+
+他提醒摩托车骑士，停车后记得取出现金卡，并锁好车把和储物箱。
+
+他也呼吁公众提高警惕，不要因为新加坡的治安良好，就忽视自身和财物的安全。
+
+警方回复《8视界新闻网》询问时证实，接到报案，调查正在进行中。
+
+> 原文出處：[四青年疑企图偷摩托车现金卡 遭居民喝止后逃离](https://www.8world.com/singapore/teenagers-suspected-of-stealing-obu-cash-cards-from-motorbikes-3363491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 饮料店现做饮料有苍蝇 客户：苍蝇洗澡水？
 
 *2026-12-08*
@@ -288,43 +320,29 @@ F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元
 
 
 ---
-## 华侨银行首批员工迁入榜鹅数码园区 宣布扩大与新工大合作
+## 新加坡公司卷入英伟达伺服器转运案 中国商人遭美国起诉
 
-*2026-12-08*
+*2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Focbc_punggol_and_singapore_institute_of_technology_buildings_at_punggol_digital_district.jpg%3Fitok%3DuJYxPLxr&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F000_d797763.jpg%3Fitok%3D3sFBwp2V&q=75)
 
-华侨银行扩大同新加坡理工大学的战略合作，未来三年将聚焦应用人工智能、量子科技和智能建筑解决方案三大领域，推动前沿科技的实际应用。（图：华侨银行）
+超速国际（Megaspeed International）设在新加坡海洋金融中心（Ocean Financial Centre）的办公室。（图：法新社）
 
-华侨银行扩大同新加坡理工大学（新工大）的战略合作，未来三年将聚焦应用人工智能、量子科技和智能建筑解决方案三大领域，推动前沿科技在银行业务中的实际应用，同时培养相关领域的人才。
+美国司法部指控一名中国籍商人同总部设在新加坡的云计算服务公司超速国际（Megaspeed）联手，将采用晶片巨头英伟达技术的电脑伺服器转运到中国，涉嫌违反美国出口管制规定。
 
-华侨银行今天（8日）发文告宣布扩大同新工大的合作范围。双方将于这个星期五（11日）榜鹅数码园区正式开幕时，确立扩大合作关系。
+根据提交曼哈顿联邦法院的新控状，这名中国籍商人邵树伟（Shao Shuwei）涉嫌资助超速国际和公司客户采购装有英伟达晶片的电脑伺服器，并协调将这些价值超过25亿美元的伺服器运往中国。
 
-与此同时，银行也透露，近2000名员工已入驻位于榜鹅数码园区（Punggol Digital District），毗邻新工大校园的创新中心（OCBC Punggol）。
+诉状指，邵树伟名下的电子公司同超速国际和中国军方有关联。
 
-随着人工智能（AI）从单一模型发展至多智能体系统（Multi-agent Systems），双方将研究如何让多个AI智能体相互协作，处理复杂的工作流程，并应用于不同的银行业务。
+邵树伟也被指同另外两人串谋，包括在今年3月被美方起诉、总部位于加利福尼亚州的超微电脑（Super Micro Computer）共同创办人廖益贤，以及公司台湾区销售经理张瑞沧。三人被控串谋违反美国的出口管制规定、走私货物，以及欺诈美国政府。
 
-双方也将评估华侨银行今年10月举办的黑客松（hackathon）活动中开发的部分原型，探讨实际应用的可行性。这些方案包括利用人工智能自动审核银行卡交易争议、识别信贷评估文件中的不一致之处，以及预测商业银行客户的融资需求。
+根据诉状，邵树伟和廖益贤在讨论转运伺服器的聊天记录中，曾提到英伟达首席执行官黄仁勋的婚外情对象黄乐（Alice Huang）。起诉书并没有直接提及黄乐的名字。不过，一名知情人士告诉《路透社》，起诉书中出现的超速国际“一号持有人”，指的就是黄乐。
 
-双方也已展开量子科技（quantum technologies）及抗量子攻击安全架构（quantum-safe architectures）方面的研究合作，加强关键银行系统应对量子计算技术发展所带来的网络安全挑战的能力。
+据了解，邵树伟相信身在中国，没有被美国当局拘留。廖益贤早前在美国被捕后，表示不认罪，目前正在候审。张瑞沧则在逃。
 
-目前已有30名华侨银行员工参加新工大的量子安全网络实务培训课程。截至本月，已有超过100名华侨银行员工掌握中级水平的量子科技技能。
+案件中的另一名被告是超微电脑承包商孙廷伟。他已在今年10月认罪。
 
-在智能建筑方面，双方将以榜鹅数码园区作为实地试验场，研发和测试机器人、自动化及节能技术，并将成功验证的方案推广至华侨银行在本地及区域的办公场所。
-
-华侨银行集团总裁陈德隆表示，进驻榜鹅数码园区体现了银行持续投资人工智能、数码科技和数据的决心。通过让员工与园区内的企业、学术机构及人才紧密交流，银行将进一步加强勇于尝试的文化，加快创新步伐。
-
-他说：“科技发展迅速，我们期待与新工大携手探索先进人工智能和量子安全技术等前沿领域，同时让学生和研究人员有机会与我们的团队合作，解决实际业务需求。”
-
-新工大校长蔡其昌教授表示，行业合作是新工大应用学习模式的核心。
-
-“扩大合作将让师生有机会同业界人士携手解决实际问题，为业界研发实用的解决方案，并培养具备实战能力的毕业生。”
-
-此外，华侨银行也透露，首批约2000名员工已迁入银行位于榜鹅数码园区的创新中心。而到了明年3月底，在中心内办公的员工预计将增至4000人。
-
-《8视界新闻网》2024年9月曾经报道 ，华侨银行斥资约5亿元在榜鹅数码园区兴建创新中心。中心占地约43万平方英尺，相当于七座足球场的面积，占据一座12层楼高的多用途大楼中的八层楼。
-
-> 原文出處：[华侨银行首批员工迁入榜鹅数码园区 宣布扩大与新工大合作](https://www.8world.com/singapore/ocbc-expanded-sit-partnership-on-frontier-technology-pdd-3363671)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[新加坡公司卷入英伟达伺服器转运案 中国商人遭美国起诉](https://www.8world.com/world/us-indicts-megaspeed-intermediary-in-chinese-nvidia-chip-scam-3363976)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -662,27 +680,39 @@ Pakistan confirmed an overnight air strike in Afghanistan's Nimruz province, say
 
 
 ---
-## 印度南部暴发立百病毒疫情至少两人亡 当局加强检测与追踪
+## 欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚
 
-*2026-12-08*
+*2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F12%2Fnipah_virus.png%3Fitok%3DMaxFQXVd&q=75)
+欧洲冠军杯足球联赛消息：积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。另一支英格兰球队阿斯顿维拉则同法国巴黎圣日尔曼，以1比1打成平手。德国拜仁慕尼黑以3比5，败给捷克布拉格斯拉维亚。英格兰曼彻斯特联队以1比1，同德国莱比锡握手言和。意大利罗马同葡萄牙体育俱乐部互交白卷。西班牙比利亚雷亚尔以4比2，战胜阿塞拜疆萨巴赫。
 
-一名身穿防护服的医务人员正在处理立百病毒隔离中心的生物危险垃圾。（图：法新社）
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-08t220519z_1210742366_up1emc81pcus3_rtrmadp_3_soccer-champions-bar-mci.jpg%3Fitok%3DH4KW3b7n&q=75)
 
-印度南部暴发立百病毒疫情，至少两人感染病毒后死亡，另外两起死亡病例也可能同病毒有关。当局已加强检测和接触者追踪工作。
+积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。（图：路透社）
 
-《路透社》报道，出现死亡病例的特伦甘纳邦（Telangana）还有两名男子确诊感染立百病毒，目前正在接受治疗。
+欧冠第六轮，积分榜领头羊巴塞罗那以2比1击败曼城，继续暂居榜首。
 
-当地卫生官员表示，这些病例可能都同饮用棕榈酒有关。当局已追踪到至少50名直接接触者，并对他们进行监测。
+阿斯顿维拉与巴黎圣日尔曼1比1战平；曼联也以1比1踢平莱比锡。
 
-这是印度今年第二次出现立百病毒死亡病例。今年较早时候，东部西孟加拉邦（West Bengal）一名医护人员也因感染病毒死亡。
+拜仁慕尼黑3比5不敌布拉格斯拉维亚；比利亚雷亚尔4比2击败萨巴赫。
 
-立百病毒通常通过受感染的蝙蝠或遭蝙蝠污染的水果传染给人类，可导致发烧和脑炎，死亡率介于40%到75%。目前没有获准使用的疫苗或特效疗法。
+Champions League: Barcelona beat Manchester City to stay top, Bayern lose to Slavia Prague
 
-当地政府已发出卫生警示，提醒居民不要攀爬果树、进入废弃水井，以及饮用可能受到果蝠污染的生椰枣树汁。当局也已加强检测、追踪和隔离工作，防止病毒进一步传播。
+In the sixth round of the Champions League, leaders Barcelona beat Manchester City 2-1 to remain top of the table for now. Aston Villa drew 1-1 with Paris Saint-Germain, while Manchester United were also held to a 1-1 draw by Leipzig. Bayern Munich lost 5-3 to Slavia Prague, and Villarreal beat Sabah 4-2.
 
-> 原文出處：[印度南部暴发立百病毒疫情至少两人亡 当局加强检测与追踪](https://www.8world.com/world/two-die-of-nipah-in-southern-india-2-more-deaths-likely-linked-3363611)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+积分榜领头羊西班牙巴塞罗那队在第六轮比赛中，以2比1击败英格兰曼彻斯特市，继续暂居榜首。
+
+另一支英格兰球队阿斯顿维拉则同法国巴黎圣日尔曼，以1比1打成平手。
+
+德国拜仁慕尼黑以3比5，败给捷克布拉格斯拉维亚。
+
+英格兰曼彻斯特联队以1比1，同德国莱比锡握手言和。
+
+西班牙比利亚雷亚尔以4比2，战胜阿塞拜疆萨巴赫。
+
+UEFA Champions League
+
+> 原文出處：[欧冠：巴塞罗那力挫曼城继续领跑 拜仁不敌布拉格斯拉维亚](https://www.8world.com/sports/champions-3363966)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -935,26 +965,6 @@ View this post on Instagram
 English Premier League
 
 > 原文出處：[英超：曼联3比1击败考文垂](https://www.8world.com/sports/english-premier-league-3361541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军
-
-*2026-12-05*
-
-新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军
-
-Singapore runners win men's and women's half marathon titles at Singapore Marathon
-
-Singapore runners swept the men's and women's half marathon titles at the Singapore Marathon, which was held early this morning. In the men's race, national half marathon record holder Goh Wen Xi won in 1:16:07. In the women's race, Liu Suixuan won in 1:24:42, finishing more than a minute ahead of the runner-up.
-
-新加坡国际马拉松今天清晨举行半程马拉松比赛。我国长跑健儿吴文熙和刘穗宣分别夺下男子组和女子组冠军。
-
-在男子组赛事中，我国半程马拉松全国纪录保持者吴文熙以1小时16分07秒的成绩，力压其他选手夺冠。
-
-而在女子组赛事中，我国长跑女将刘穗宣以1小时24分42秒的成绩夺冠，领先紧随其后的对手超过一分钟。
-
-> 原文出處：[新加坡国际马拉松半程比赛 我国长跑健儿夺下男女组冠军](https://www.8world.com/sports/international-marathon-3361451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

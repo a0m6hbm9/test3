@@ -1,3 +1,55 @@
+## Nvidia晶片流向中國再受關注 美起訴涉案中國商人
+
+*2026-12-08*
+
+美國司法部指控一名中國籍人士，涉嫌透過多間空殼公司，協助將受出口管制的 Nvidia 人工智能晶片非法運往中國，再次引起外界關注中國取得美國高端人工智能 AI 晶片的途徑。
+
+![The top of a building with a logo for Nvidia](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2Fbc%2F7f9546044753b45f502e32d1764e%2F20261109168639324952-original.jpg&q=75)
+
+Published 9 December 2026 9:31 am
+
+美國司法部宣布，已向中國公民邵樹偉 (Shuwei "Sam" Shao) 提出起訴，指他涉嫌透過 Megaspeed 及其他中國公司，協調將 Nvidia 晶片非法出口到中國。
+
+被告邵樹偉被列入一宗今年 3 月已提出的案件更新起訴書。案件涉及美國電腦伺服器製造商「超微電腦」 (Super Micro Computer) 的員工，涉嫌合謀將最先進的人工智能晶片轉運到中國，當中包括供中國軍方使用。
+
+起訴書指，涉案人士利用「假伺服器」蒙混美國當局的檢查，並以仿製伺服器作掩飾，將內藏高價值晶片的真正伺服器預先運往中國。
+
+司法部指，「超微電腦」在 2025 年 2 月暫停與 Megaspeed 的交易後，邵樹偉涉嫌與同謀合作，提供虛假的伺服器收貨地址，以繼續安排有關交易。
+
+檢控方表示，被告邵樹偉有時被稱為 Megaspeed 的財務總監。2025 年 2 月，「超微電腦」因合規問題暫停與 Megaspeed 的交易後，被告涉嫌與其他同謀人士合作，向供應商提供虛假的伺服器安裝地址，以逃避監管。
+
+最新起訴文件亦聚焦新加坡公司 Megaspeed 的角色。該公司在 2025 年前由黃樂 (Alice Huang) 領導。黃樂早前被指涉嫌從事中國間諜活動，並曾與 Nvidia 行政總裁黃仁勳 (Jensen Huang) 有婚外情，事件曾引起外界關注。
+
+司法部形容被告邵樹偉目前在逃。指他涉嫌協調將 Nvidia 圖像處理器 (GPU )運往中國，並利用自己控制的公司作為掩護，隱瞞相關伺服器訂單實際上是為 Megaspeed 及中國客戶而下達。
+
+當局又指，被告邵樹偉擁有及經營多間公司，其中一間負責為中國的導彈及雷達系統研發零部件。
+
+今次修訂起訴書亦點名另外兩名人士，分別是廖益賢 (Yih-Shyan "Wally" Liaw) 及張瑞倉 (Ruei-Tsang "Steven" Chang)。兩人早前已被起訴，涉嫌合謀在未獲出口許可下，將價值約 25 億美元、即約 38 億澳元、配備 Nvidia 晶片的伺服器轉運到中國。據悉，廖益賢為美國「超微電腦」共同創辦人，張瑞倉為「超微電腦」台灣總經理。
+
+其中美國公民廖益賢正等候審訊；台灣公民張瑞倉目前仍然在逃。
+
+雖然起訴書沒有提及黃樂的名字，但文件披露，廖益賢在 2025 年 4 月曾以短訊要求邵樹偉，提供「漂亮女老闆」的照片。邵樹偉其後傳送了一張多人合照。
+
+起訴書引述，廖益賢收到照片後回覆：「嘩……這就是 Megaspeed 那位漂亮女老闆的家嗎？」邵樹偉則回答：「嗯。」
+
+美國檢察官占美麥當勞 (Jamie McDonald) 表示，被告涉嫌取得整合敏感 Nvidia 技術的伺服器，並代表 Megaspeed 及其客戶將產品轉運到中國，部份客戶更與中國軍方有聯繫。
+
+他強調，這些非法轉運計劃對美國國家安全構成重大威脅，必須予以制止。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[Nvidia晶片流向中國再受關注 美起訴涉案中國商人](https://www.sbs.com.au/language/chinese/zh-hant/article/chinese-ceo-helped-import-nvidia-tech-us-doj-claims/jynrgzpyx)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 澳洲華裔男子被控外國干預罪 涉為中國國安監視港人
 
 *2026-12-08*
@@ -56,7 +108,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 8 December 2026 9:13 am
 
-Updated 22 hrs ago, 11:13 am
+Updated 23 hrs ago, 11:13 am
 
 一名早前懷疑感染致命伊波拉病毒的新州男子，最新病毒檢測結果呈陰性。外界一度憂慮他可能成為澳洲首宗伊波拉病毒感染個案。
 
@@ -81,50 +133,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[新州男子剛果返澳伊波拉檢測呈陰性 證實感染瘧疾](https://www.sbs.com.au/language/chinese/zh-hant/article/nsw-man-tests-negative-for-ebola/fpgasbtgc)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 暗網兜售Woolworths資料 黑客稱涉逾千萬客戶
-
-*2026-12-07*
-
-超市巨頭 Woolworths 遭網絡攻擊，客戶資料發現正在暗網兜售。
-
-![Woolworths data breach](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbe%2F81%2F65d215524b1a8d8ad2d00b8f2423%2Fpeople-1.png&q=75)
-
-Published 7 December 2026 3:53 pm
-
-Updated 2 days ago, 7:16 pm
-
-Woolworths 上周四 (12 月 3 日) 晚上偵測到系統出現異常活動，翌日確認顧客資料遭洩露。行政總裁巴德韋爾 (Amanda Bardwell) 已去信顧客致歉。
-
-被盜資料包括：姓名、住址、電郵地址、電話號碼、出生日期及 Everyday Rewards 獎賞計劃會員卡號碼。不包含信用卡、銀行戶口、密碼、購物交易紀錄或政府簽發的身份證明文件。
-
-Woolworths 表示，出於謹慎考慮，已關閉 Everyday Rewards 應用程式。顧客嘗試登入時，會被強制登出，顯示「伺服器錯誤，無法載入獎勵」訊息。
-
-澳洲廣播公司 (ABC) 報道，一位名叫 KrimCo 用戶今日 (12 月 7 日) 將上述資料在暗網掛牌出售，售價介乎 10 萬至 20 萬美元。
-
-該用戶在帖文中表示，掌握 1,030 萬名客戶資訊：「澳洲總人口不足 2,800 萬，這是澳洲史上最嚴重的數據外洩事件之一。現在這些數據正在放售。」
-
-KrimCo 是網絡犯罪市場的慣犯，之前亦曾非法出售資料。
-
-Woolworths 發言人表示，直至澳廣就此聯絡他們，才知悉客戶資料被兜售。公司今日發聲明表示，正調查暗網上帖文，目前尚未核實數據的真確性，但不會支付任何贖金。「我們正在外部網絡安全專家支持下，繼續應對這次網絡安全事件，亦正在與相關政府部門合作。」
-
-上星期，雪梨、墨爾本 SEA LIFE 水族館，及黃金海岸 Village Roadshow 主題公園等，因全球票務技術供應商 accesso 受網絡攻擊，大批遊客資訊被盜。
-
-11 月，大型旅遊社 Flight Centre 因第三方住宿預訂系統受攻擊，令資料外洩。9 月公寓式酒店 Quest Apartment Hotels 資料庫系統遭攻擊。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[暗網兜售Woolworths資料 黑客稱涉逾千萬客戶](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-customer-data-for-sale-on-dark-web-after-hack/8r89b5ifk)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -482,46 +490,6 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-## 再有本地公司受網絡攻擊影響 客戶護照資料或外洩
-
-*2026-11-26*
-
-本地旅行社 Flight Centre 表示，正對與第三方訂房供應商的網絡事故作出調查。
-
-![People walk past the glass-fronted entrance of a Flight Centre travel agency, with illuminated signage and holiday advertisements visible inside the store.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd7%2F70%2F1d13f03c47aab66cb30017e3f839%2F20250826113526941460-original.jpg&q=75)
-
-Published 27 November 2026 8:00 am
-
-Updated 27 November 2026 11:22 am
-
-本地大型旅遊社 Flight Centre 正調查一宗，涉及第三方訂房供應商的資料外洩事件，表示事件可能導致客戶護照資料，遭未經授權人士獲取。
-
-公司周四 (11 月 26 日) 向澳洲證券交易所 (ASX) 發表聲明，表示正調查旗下品牌使用的一個第三方住宿預訂系統出現「異常活動」，與供應商及網絡安全事故應對團隊合作，調查事件性質及影響範圍。
-
-目前相信有大量客戶紀錄遭不明人士存取，公司仍未確定實際有多少資料被下載或外洩。
-
-初步調查顯示，大部份被存取的紀錄，包括客戶姓名及部份基本旅遊資訊；極少部份涉及護照資料、電郵地址、電話號碼、出生日期等。在少數個案中，涉及健康或行動能力相關資料。
-
-公司強調，信用卡及銀行帳戶資料並無外洩。
-
-Flight Centre 表示，調查仍在進行，會聯絡受影響客戶。而已預訂住宿的旅客亦可如常出行。
-
-公司表示，明白這類事件會令客戶不安，提醒大家要提高警覺，如收到涉及預訂行程的可疑電郵、電話或短訊，不要隨意點擊連結、開啟附件，亦不要提供個人資料。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[再有本地公司受網絡攻擊影響 客戶護照資料或外洩](https://www.sbs.com.au/language/chinese/zh-hant/article/flight-centre-data-breach-passport-information-exposed/3r06dls6o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
 ## 向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋
 
 *2026-08-20*
@@ -696,6 +664,50 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
+## 暗網兜售Woolworths資料 黑客稱涉逾千萬客戶
+
+*2026-12-07*
+
+超市巨頭 Woolworths 遭網絡攻擊，客戶資料發現正在暗網兜售。
+
+![Woolworths data breach](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbe%2F81%2F65d215524b1a8d8ad2d00b8f2423%2Fpeople-1.png&q=75)
+
+Published 7 December 2026 3:53 pm
+
+Updated 2 days ago, 7:16 pm
+
+Woolworths 上周四 (12 月 3 日) 晚上偵測到系統出現異常活動，翌日確認顧客資料遭洩露。行政總裁巴德韋爾 (Amanda Bardwell) 已去信顧客致歉。
+
+被盜資料包括：姓名、住址、電郵地址、電話號碼、出生日期及 Everyday Rewards 獎賞計劃會員卡號碼。不包含信用卡、銀行戶口、密碼、購物交易紀錄或政府簽發的身份證明文件。
+
+Woolworths 表示，出於謹慎考慮，已關閉 Everyday Rewards 應用程式。顧客嘗試登入時，會被強制登出，顯示「伺服器錯誤，無法載入獎勵」訊息。
+
+澳洲廣播公司 (ABC) 報道，一位名叫 KrimCo 用戶今日 (12 月 7 日) 將上述資料在暗網掛牌出售，售價介乎 10 萬至 20 萬美元。
+
+該用戶在帖文中表示，掌握 1,030 萬名客戶資訊：「澳洲總人口不足 2,800 萬，這是澳洲史上最嚴重的數據外洩事件之一。現在這些數據正在放售。」
+
+KrimCo 是網絡犯罪市場的慣犯，之前亦曾非法出售資料。
+
+Woolworths 發言人表示，直至澳廣就此聯絡他們，才知悉客戶資料被兜售。公司今日發聲明表示，正調查暗網上帖文，目前尚未核實數據的真確性，但不會支付任何贖金。「我們正在外部網絡安全專家支持下，繼續應對這次網絡安全事件，亦正在與相關政府部門合作。」
+
+上星期，雪梨、墨爾本 SEA LIFE 水族館，及黃金海岸 Village Roadshow 主題公園等，因全球票務技術供應商 accesso 受網絡攻擊，大批遊客資訊被盜。
+
+11 月，大型旅遊社 Flight Centre 因第三方住宿預訂系統受攻擊，令資料外洩。9 月公寓式酒店 Quest Apartment Hotels 資料庫系統遭攻擊。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+> 原文出處：[暗網兜售Woolworths資料 黑客稱涉逾千萬客戶](https://www.sbs.com.au/language/chinese/zh-hant/article/woolworths-customer-data-for-sale-on-dark-web-after-hack/8r89b5ifk)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 艾巴尼斯表明競逐2028年連任 工黨民望跌至任內新低
 
 *2026-12-07*
@@ -757,54 +769,6 @@ Share this with family and friends
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 > 原文出處：[艾巴尼斯表明競逐2028年連任 工黨民望跌至任內新低](https://www.sbs.com.au/language/chinese/zh-hant/article/albanese-2028-australian-federal-election-labor-leader/3h3y7z340)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 新州男子剛果返澳發燒 將接受伊波拉病毒檢測
-
-*2026-12-06*
-
-一名從剛果民主共和國 (DRC) 返澳的新州男子，將接受伊波拉病毒檢測。
-
-![WESTMEAD HOSPITAL OVERCROWDING RALLY](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb3%2Ff6%2Ffebb551f47159394e989426dc423%2F20250623141597407021-original.jpg&q=75)
-
-Published 7 December 2026 10:39 am
-
-Updated 2 days ago, 11:26 am
-
-一名從剛果民主共和國工作返澳後的新州男子，返回新州中北岸家中後，出現發燒、肌肉及關節疼痛等，與感染伊波拉病毒有關的症狀。
-
-新州首席衛生官錢特 (Kerry Chant) 表示，當局未能排除感染伊波拉病毒的可能性，該名人士由專門救護車送往 Westmead 醫院生物隔離設施接受檢查。
-
-Westmead 醫院生物隔離設施位於雪梨西部，是澳洲首個專門建造的同類設施，2023 年啟用，目的是應對未來可能出現的疫情，防止傳染病在新州擴散。中心其中一項特別設計，是設有專用升降機，讓載有傳染病患者的救護車可直接駛入中心。
-
-錢特表示：「我希望向公眾保證，即使該名人士真的感染伊波拉病毒，在乘搭交通工具返回澳洲期間並不具傳染性，對社區構成的風險微乎其微。」
-
-該名人士目前情況穩定，預計今晚稍後有檢測結果。錢特表示，同時檢查其他可能引致相關症狀的疾病，包括瘧疾、傷寒、新冠肺炎及流感。
-
-如檢測證實該名人士感染伊波拉病毒，將會是澳洲首次錄得確診病例。
-
-錢特表示，自疫情爆發以來，新州衛生部門一直為這類情況作好準備。雖然這是一次不尋常事件，但並非完全出乎意料。她指出，現時世界各地頻繁往來，有人前往疫情爆發的地區，因此當局一直保持警覺，並已制定相應應變措施。
-
-錢特呼籲，計劃出國旅遊人士，應查閱新州衛生廳的旅客健康資訊，以及聯邦政府 Smartraveller 網站。亦建議計劃出國人士最好先向藥劑師或家庭醫生查詢，獲取適當的健康建議。
-
-自 1976 年首次發現伊波拉病毒以來，非洲各地錄得超過 20 次伊波拉疫情。伊波拉病毒可透過直接接觸感染者血液，或其他體液在人與人之間傳播，並非經空氣傳播。感染者在出現症狀前不具傳染性。
-
-今次疫情由伊波拉病毒的本迪布焦 (Bundibugyo) 型病毒株引起，目前未有獲批准疫苗或特定治療方法。
-
-世界衞生組織 (WHO) 表示，剛果民主共和國疫情仍是國際關注的突發公共衛生事件。截至 12 月 2 日，當地錄得 12,550 宗確診病例，包括 6,209 宗確診死亡個案。
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-> 原文出處：[新州男子剛果返澳發燒 將接受伊波拉病毒檢測](https://www.sbs.com.au/language/chinese/zh-hant/article/person-tested-for-ebola-isolating-on-nsw-after-returning-from-dr-congo/pba13ji6y)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

@@ -242,78 +242,22 @@ DUN Opar menyaksikan pertembungan empat penjuru pada Pilihan Raya Umum (PRU) DUN
 
 
 ---
-## Penduduk Data Kakus harap klinik desa direalisasikan - TVS
+## BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-3-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261208-WA0043.jpg.jpeg&q=75)
 
-BELAGA, 8 Dis: Penduduk Kampung Data Kakus di pedalaman Belaga berharap cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk dapat direalisasikan bagi memudahkan mereka mendapatkan akses kepada perkhidmatan kesihatan yang lebih dekat dan mudah.
+BINTULU, 8 Dis: Sebanyak 486 unit rumah mampu milik bakal dibina di Jepak Jaya menerusi fasa kedua Skim Pembesaran Kampung (SPK) Jelutong bagi memenuhi permintaan tinggi terhadap perumahan di Bintulu.
 
-Ketua Biro Wanita Kampung Data Kakus, Elizabeth Pita Angkau berkata, kemudahan klinik desa amat diperlukan memandangkan penduduk terpaksa menempuh perjalanan antara satu hingga dua jam untuk mendapatkan rawatan di klinik terdekat di Belaga.
+Timbalan Pengerusi Lembaga Kemajuan Bintulu (BDA), Datuk Haidar Khan Asghar Khan, berkata permohonan akan dibuka kepada penduduk yang layak di seluruh bahagian Bintulu, termasuk golongan muda yang berdepan kekangan untuk memiliki rumah sendiri.
 
-“Kami sangat memerlukan klinik desa di sini kerana jarak ke klinik terdekat di Belaga mengambil masa antara satu hingga dua jam.
+“Jika sebelum ini kita mengehadkan permohonan kepada kawasan Jepak sahaja bagi 100 unit pertama, untuk unit seterusnya kita akan membuka permohonan kepada mereka yang layak di seluruh bahagian Bintulu,” katanya ketika berucap pada Majlis Santai Bersama Premier Sarawak di sini, hari ini.
 
-“Dengan adanya kemudahan itu, penduduk akan lebih mudah mendapatkan perkhidmatan kesihatan,” katanya ketika ditemui TVS di Kampung Data Kakus, Belaga, pada Isnin.
+Haidar berkata, BDA menerima kira-kira 1,700 permohonan bagi rumah mampu milik, manakala 111 unit rumah sudah siap dibina setakat ini.
 
-Sementara itu, Ketua Kaum Data Kakus yang juga Ketua Kampung JKK Umat Berangin, Johnny Lenjau berkata, hasrat penduduk untuk mendapatkan kemudahan berkenaan telah lama disuarakan.
+Beliau berharap agensi lain turut menambah penyediaan rumah mampu milik bagi memenuhi keperluan perumahan penduduk Bintulu.
 
-Beliau berharap cadangan pembinaan klinik desa itu terus diberi perhatian dan dipertimbangkan bagi memenuhi keperluan kesihatan masyarakat setempat.
+“Saya tahu 486 unit itu juga masih tidak mencukupi kerana permintaan terlalu tinggi, terutamanya dalam kalangan golongan muda yang tidak mampu membeli rumah di Bintulu berikutan harga yang di luar kemampuan mereka,” katanya. – TVS
 
-“Kami berharap cadangan ini dapat diteruskan dan dipertimbangkan supaya klinik desa dapat dilaksanakan secepat mungkin kerana ia merupakan satu keperluan penting bagi penduduk Data Kakus,” ujarnya.
-
-Senada dengan beliau, Diu Ipit berkata, kemudahan itu amat penting khususnya bagi membantu warga emas yang tinggal di rumah panjang dan berdepan kekangan pengangkutan.
-
-Menurutnya, perjalanan jauh ke Belaga menyukarkan penduduk mendapatkan rawatan, lebih-lebih lagi ketika berdepan keadaan cuaca tidak menentu.
-
-“Klinik desa ini sangat penting bagi kami, terutamanya warga emas, ibu yang hendak melahirkan anak dan mereka yang memerlukan rawatan kecemasan.
-
-“Kami berharap klinik ini dapat diwujudkan bagi memudahkan penduduk mendapatkan rawatan serta bekalan ubat-ubatan,” jelasnya.
-
-Dalam pada itu, Penghulu Komuniti Kenyah Kawasan Ulu Kakus, Tatau, Michael George Nyoring berkata, kemudahan kesihatan yang lebih dekat amat diperlukan bagi membantu golongan ibu dan kanak-kanak, terutama ketika berdepan situasi kecemasan.
-
-Beliau menjelaskan, tindakan awal mendapatkan rawatan merupakan aspek penting yang boleh membantu menyelamatkan nyawa.
-
-“Klinik desa ini sangat diperlukan, terutamanya untuk memudahkan ibu-ibu dan anak-anak mendapatkan rawatan.
-
-“Dalam situasi kecemasan, masa amat penting kerana tindakan awal boleh membantu menyelamatkan nyawa,” katanya.
-
-Beliau turut berharap pembangunan kemudahan lain, termasuk jalan perhubungan dan infrastruktur asas, terus dipertingkatkan bagi meningkatkan kesejahteraan masyarakat di kawasan pedalaman.
-
-Penduduk berharap cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk dapat direalisasikan bagi memastikan masyarakat Kampung Data Kakus menikmati akses perkhidmatan kesihatan yang lebih dekat, mudah dan cepat.
-
-Untuk rekod, tapak cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk telah dikenal pasti pada 2025, sekali gus memberikan harapan kepada penduduk setempat agar kemudahan itu dapat dibangunkan.-TVS
-
-> 原文出處：[Penduduk Data Kakus harap klinik desa direalisasikan - TVS](https://www.tvsarawak.my/2026/12/08/penduduk-data-kakus-harap-klinik-desa-direalisasikan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T175239.421.jpg&q=75)
-
-KUALA LUMPUR, 8 Dis: Penghayatan watak yang mendalam sehingga disangka anggota polis sebenar menjadi pengalaman menarik buat pelakon Salina Saibi dan A. Galak sepanjang membintangi drama Gerak Khas.
-
-Membawakan watak Asisten Superintenden Polis (ASP) Salina dan Sarjan Hashim, kedua-dua pelakon itu mengakui karakter tersebut semakin sebati dalam diri mereka sehingga penonton dan anggota polis sendiri menganggap mereka sebahagian daripada pasukan keselamatan berkenaan.
-
-Salina berkata, beliau bersyukur apabila terus diberi kepercayaan oleh penerbit dan pengarah, Datuk Dr Yusof Haslam untuk meneruskan watak ASP Salina bagi musim kedua.
-
-Katanya, beliau sering menerima maklum balas positif, malah ada yang terus mengaitkan dirinya dengan watak ASP Salina apabila bertemu di luar lokasi penggambaran.
-
-“Alhamdulillah, terima kasih kepada Datuk Yusof Haslam kerana masih lagi memerlukan saya dan memberi kepercayaan untuk meneruskan watak ASP Salina.
-
-“Bukan tugas mudah sebab satu karakter yang amat lasak, garang, memang seorang ASP yang berdedikasi, yang banyak memberi impak dari segi kekeluargaan, persahabatan dengan aksi lasak semua,” katanya.
-
-Beliau berkata demikian ketika ditemui pada sidang media Gerak Khas 2.0 musim kedua di ibu negara, pada Selasa.
-
-Sementara itu, A. Galak yang membawakan watak Sarjan Hashim berkata, pengalaman paling mengesankan apabila anggota polis sebenar yang ditemuinya di luar penggambaran memberikan tabik hormat kerana menyangka beliau juga anggota pasukan itu.
-
-Katanya, pengalaman tersebut bukan sahaja mencetuskan rasa terharu dan bangga, malah membuktikan bagaimana penghayatan watak mampu meninggalkan kesan mendalam sehingga di luar layar televisyen.
-
-“Walaupun saya bukan polis betul, tapi di luar penggambaran mereka semua menganggap saya ini polis betul. Jadi ke mana saya pergi kalau jumpa anggota polis, mereka bagi hormat pada saya.
-
-“Seolah-olah saya ini betul-betul polis, itu saya rasa macam terharu. Saya rasa bangga yang mereka itu menganggap saya macam keluarga mereka,” katanya. –TVS
-
-> 原文出處：[Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis - TVS](https://www.tvsarawak.my/2026/12/08/watak-polis-terlalu-sebati-salina-saibi-a-galak-disangka-anggota-polis/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[BDA bakal bina 486 rumah mampu milik, permohonan diperluas ke seluruh Bintulu - TVS](https://www.tvsarawak.my/2026/12/08/bda-bakal-bina-486-rumah-mampu-milik-permohonan-diperluas-ke-seluruh-bintulu/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

@@ -1,3 +1,13 @@
+## https://youtube.com/shorts/rYcR1_Ee-Pw?si=asVeptnOgBT1-QmK
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/rYcR1_Ee-Pw?si=asVeptnOgBT1-QmK
+
+> 原文出處：[https://youtube.com/shorts/rYcR1_Ee-Pw?si=asVeptnOgBT1-QmK](https://cofacts.tw/article/84xxcet8udrf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 團長也是賺商品中間的價差，記事本裡面商品的配額價，都是團長給我們的，等於說他有從中賺一手，至於我的部分是領助理的薪水+紅利，像我指導的團員有參加配售並且每天穩定…
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1337,13 +1347,3 @@ https://vt.tiktok.com/ZSsKKqdHe/
 現在的銀行都這樣嗎
 
 > 原文出處：[現在的銀行都這樣嗎](https://cofacts.tw/article/33sxqxbmc33aj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 剛差點被氣死掉
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-剛差點被氣死掉
-
-> 原文出處：[剛差點被氣死掉](https://cofacts.tw/article/1jcn4hxvvq07y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

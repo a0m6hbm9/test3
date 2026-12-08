@@ -58,13 +58,13 @@ The Prince of Wales handed out pints during a visit to the city's Frankfurt Chri
 
 
 ---
-## Louise Minchin says she had toes removed after Arctic challenge
+## Louise Minchin says she had toe amputations after Arctic challenge
 
 *2026-12-08*
 
 The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
 
-> 原文出處：[Louise Minchin says she had toes removed after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -295,3 +295,23 @@ Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-an
 BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.
 
 > 原文出處：[Manchester City say their defence is irrefutable - this is their argument](https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Ethiopian athlete Gesese killed and body hidden under bed
+
+*2026-12-08*
+
+Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.
+
+> 原文出處：[Ethiopian athlete Gesese killed and body hidden under bed](https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## McLaren seek to overturn Norris penalty which cost team £7.7m
+
+*2026-12-08*
+
+McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.
+
+> 原文出處：[McLaren seek to overturn Norris penalty which cost team £7.7m](https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

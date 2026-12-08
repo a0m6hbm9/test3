@@ -1,3 +1,21 @@
+## 快讯：韩国2026年三季度GDP增速为1.1% | 韩联社
+
+*2026-12-09*
+
+![韩联社快讯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2023%2F08%2F24%2F18%2FPCM20230824000118990_P4.jpg&q=75)
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+
+韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
+
+快讯：韩国2026年三季度GDP增速为1.1%
+
+> 原文出處：[快讯：韩国2026年三季度GDP增速为1.1% | 韩联社](https://cn.yna.co.kr/view/ACK20261209000100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+
+
+---
 ## 2026年12月9日韩国历史上的今天 | 韩联社
 
 *2026-12-09*
@@ -42,7 +60,7 @@
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月9日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261104004700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -52,7 +70,7 @@
 
 *2026-12-08*
 
-韩联社首尔12月8日电 现代信用卡公司8日表示，公司官方页面遭受黑客攻击，导致约80条加盟商个人信息外泄。
+韩联社首尔12月8日电 现代信用卡公司8日表示，公司官方页面遭受黑客攻击，导致约80万条加盟商个人信息外泄。
 
 现代信用卡方面表示，公司本月6日在官网“加盟店积分率查询”页面发现大量信息被阅览，随即确认存在个人信息泄露的迹象，并于当天向相关部门申报。该页面为‌无需注册登录‌即可访问，可通过搜索查阅加盟商的店名、地址、电话号码及积分率相关信息。
 
@@ -70,9 +88,9 @@
 
 韩国近月来共37家金融公司逾47万条信息遭泄
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
-在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
+韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
 
 韩国现代卡公司遭黑客攻击 约80万条加盟商信息外泄
 
@@ -102,7 +120,7 @@
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
 > 原文出處：[韩国和波兰签署关于相互后勤支援备忘录 | 韩联社](https://cn.yna.co.kr/view/ACK20261208003600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -126,9 +144,9 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
-在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
+韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
 
 韩国国家安保室长访美 或与美磋商安全经贸议题
 
@@ -160,7 +178,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月8日韩联社要闻简报 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -192,7 +210,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
 > 原文出處：[韩国国际地面军防卫展K-DEX开幕 亚洲规模最大 | 韩联社](https://cn.yna.co.kr/view/ACK20261208003400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -222,9 +240,9 @@ NHN PAYCO于8日表示，公司6日发现遭到网络攻击的情况。据该公
 
 报告：韩国30处服务器及域名成朝鲜关联黑客组织攻击目标
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
-在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
+韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
 
 韩快捷支付服务PAYCO约570万用户信息泄露
 
@@ -246,9 +264,9 @@ NHN PAYCO于8日表示，公司6日发现遭到网络攻击的情况。据该公
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
-在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
+韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
 
 > 原文出處：[韩国防部提出军事力量建设发展方向 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -276,7 +294,7 @@ NHN PAYCO于8日表示，公司6日发现遭到网络攻击的情况。据该公
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
 > 原文出處：[极氪宣布明年在韩推出三款新车型 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -290,9 +308,9 @@ KOSDAQ收盘报729.53点，较前一交易日上升22.26点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
-在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
+韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
 
 > 原文出處：[股市收盘:KOSDAQ▲22.26 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -306,9 +324,9 @@ KOSPI收盘报5328.41点，较前一交易日上升104.47点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
-在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
+韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
 
 > 原文出處：[股市收盘:KOSPI▲104.47 | 韩联社](https://cn.yna.co.kr/view/ACK20261208002200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -322,9 +340,9 @@ KOSPI收盘报5328.41点，较前一交易日上升104.47点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
-在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
+韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
 
 15：30外汇汇率:1美元=1320.2韩元
 
@@ -354,9 +372,9 @@ NewJeans成员HANNI将回归东家 DANIELLE解约
 
 NewJeans东家降低向闵熙珍和成员DANIELLE索赔金额
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
-在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
+韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
 
 NewJeans谐潾惠仁明年上半年以两人组回归
 
@@ -380,7 +398,7 @@ KDI表示，在AI基础设施投资扩大的助推下，韩国经济保持扩张
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
 > 原文出處：[韩智库：AI促经济保持扩张 消费复苏势头减弱 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -404,7 +422,7 @@ KDI表示，在AI基础设施投资扩大的助推下，韩国经济保持扩张
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
 > 原文出處：[韩政府拟将刑责年龄下调为“不满13周岁” | 韩联社](https://cn.yna.co.kr/view/ACK20261208001600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -432,7 +450,7 @@ KDI表示，在AI基础设施投资扩大的助推下，韩国经济保持扩张
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
 > 原文出處：[首尔市长吴世勋会见上海市长朱忠明 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -454,9 +472,9 @@ KDI表示，在AI基础设施投资扩大的助推下，韩国经济保持扩张
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
-在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
+韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
 
 > 原文出處：[韩国普莱米娅航空开通仁川至宁波航线 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -478,7 +496,7 @@ LG新能源于6日凌晨遭到网络攻击，为防止损失进一步扩大，�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
 
 > 原文出處：[LG新能源大部分工厂复产 最早明日全部复工 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -508,32 +526,10 @@ LG新能源于6日凌晨遭到网络攻击，为防止损失进一步扩大，�
 
 在韩出生大熊猫“睿宝”“辉宝”12月将返回中国
 
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
+![韩国国际地面军防卫展K-DEX开幕 亚洲规模最大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F09%2FMYH20261209001900038_P1.jpg&q=75)
+
+韩国国际地面军防卫展K-DEX开幕 亚洲规模最大
 
 在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
 
 > 原文出處：[在韩出生双胞胎大熊猫回国在即 下周举行欢送活动 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
-
-
----
-## TXT将为联合国儿基会80周年纪念活动发表演讲 | 韩联社
-
-*2026-12-08*
-
-韩联社首尔12月8日电 联合国儿童基金会（UNICEF）韩国委员会8日表示，韩国男团TOMORROW X TOGETHER（TXT）将出席于当地时间11日上午10时在美国纽约联合国本部举行的联合国儿童基金会成立80周年纪念活动，并发表演讲。
-
-此次活动将回顾联合国儿童基金会80年来的发展历程，并展望未来发展方向。各国政府代表、联合国相关人士及联合国儿童基金会亲善大使将出席活动。据悉，作为联合国儿童基金会的儿童、青少年心理健康项目的全球伙伴，TXT将在此次演讲中强调心理健康的重要性，以及倾听和共情的价值，同时呼吁人们在遭遇困难时相互陪伴、给予慰藉，强调团结互助的必要性。
-
-联合国儿童基金会方面表示，鉴于TXT长期传递的“共同价值”以及韩国从受援国发展成为主要贡献国的历史经验，基金会决定邀请TXT发表演讲。此次活动将通过联合国网络电视（UN Web TV)）进行实况转播。（完）
-
-![男团TXT UNICEF韩国委员会供图（图片严禁转载复制）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F08%2FACK20261208000700881_01_i_P4.jpg&q=75)
-
-男团TXT UNICEF韩国委员会供图（图片严禁转载复制）
-
-zhanglili456@yna.co.kr
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![在韩出生双胞胎大熊猫回国在即 下周举行欢送活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208010200038_P1.jpg&q=75)
-
-> 原文出處：[TXT将为联合国儿基会80周年纪念活动发表演讲 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有

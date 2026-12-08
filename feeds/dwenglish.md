@@ -148,13 +148,13 @@ A Sydney man has been arrested for allegedly spying for China's intelligence age
 
 
 ---
-## Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war
+## Ukraine updates: Zelenskyy, Finnish PM host civil defense summit
 
 *2026-12-08*
 
-Speaking in London, Zelenskyy said Russia is the "weakest" it has been on the battlefield in years. On Tuesday, the Ukrainian president headed for Finland to host an international security summit. DW has the latest.
+Zelenskyy and Finnish PM Petteri Orpo hosted a civil defense summit in Helsinki where European nations and NGOs on pledged more than €100 million. Meanwhile, Ukraine will crack down on draft dodgers. DW has the latest.
 
-> 原文出處：[Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war](https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Ukraine updates: Zelenskyy, Finnish PM host civil defense summit](https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

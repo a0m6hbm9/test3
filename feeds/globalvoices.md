@@ -2582,7 +2582,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 台灣的賽德克族也曾有過一段為了自身權益、挺身對抗日本殖民政權的歷史。
 
-![A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=1)
+![A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=65)
 
 賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
 

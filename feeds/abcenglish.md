@@ -1,3 +1,43 @@
+## Heywire winners tell 'honest and courageous' stories of regional life
+
+*2026-12-08*
+
+Thirty-six young people have been named 2027 ABC Heywire winners for their stories of resilience, kindness and community.
+
+> 原文出處：[Heywire winners tell 'honest and courageous' stories of regional life](https://www.abc.net.au/news/2026-12-09/abc-2027-heywire-winners-young-share-stories-of-remote-australia/107450676)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Crows list manager compares trade period to Gallipoli as star departs
+
+*2026-12-08*
+
+Crows list boss Ash Naulty compares his AFLW trade period to a war zone as Ebony Marinoff is dealt to the Sydney Swans.
+
+> 原文出處：[Crows list manager compares trade period to Gallipoli as star departs](https://www.abc.net.au/news/2026-12-09/aflw-trade-period-ebony-marinoff-joins-sydney-swans/107478178)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Twelve-year-old bowls his way into the cricket record books
+
+*2026-12-08｜Aaron Kelly*
+
+Twelve-year-old RJ Pershouse achieves what many cricketers can only dream of, taking two hat-tricks, and his rare feat has the cricket world talking.
+
+> 原文出處：[Twelve-year-old bowls his way into the cricket record books](https://www.abc.net.au/news/2026-12-09/cricket-two-hat-tricks-in-six-days-rj-pershouse-rockhampton/107467472)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Tasmania's salmon industry granted emergency antibiotic permit, MP says
+
+*2026-12-08｜Jano Gibson*
+
+Independent MP Peter George says the approval of an emergency permit to use florfenicol comes despite fierce opposition from other commercial fishers, doctors and community groups.
+
+> 原文出處：[Breaking: Tasmania's salmon industry granted emergency antibiotic permit, MP says](https://www.abc.net.au/news/2026-12-09/tas-florfenicol-approved-in-salmon-industry/107447618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Grommets hailed as 'legends' after saving drowning woman
 
 *2026-12-08｜Rachel Jennings*
@@ -38,13 +78,13 @@ The race to hear the whispers of the early universe before the roar of AI data c
 
 
 ---
-## Review of Murray-Darling Basin Plan finds climate change complicating reform
+## Recovering water ‘never the end goal’ says Murray-Darling plan boss
 
 *2026-12-08｜Justine Longmore*
 
 The first major review of the Murray-Darling Basin Plan has made 46 recommendations aimed at advancing water reform across the massive river system.
 
-> 原文出處：[Review of Murray-Darling Basin Plan finds climate change complicating reform](https://www.abc.net.au/news/2026-12-09/murray-darling-basin-review-water-reform/107474208)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Recovering water ‘never the end goal’ says Murray-Darling plan boss](https://www.abc.net.au/news/2026-12-09/murray-darling-basin-review-water-reform/107474208)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -62,7 +102,7 @@ Mayor Darcy Byrne will move to scale back the second stage of the council's Fair
 
 *2026-12-08｜Piper Duffy*
 
-A female paramedic in her 30s is in a critical condition after the ambulance vehicle she was driving collided with a truck in the NSW Upper Hunter region.
+A female paramedic in her 30s is in a critical condition after the ambulance she was driving and a truck collided in the NSW Upper Hunter region.
 
 > 原文出處：[Female paramedic critically injured in truck crash](https://www.abc.net.au/news/2026-12-09/nsw-paramedic-critically-injured-muswellbrook-truck-crash/107477790)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -158,13 +198,13 @@ One of the world's largest spy networks has been thrust into the spotlight after
 
 
 ---
-## Eating for two during pregnancy not necessary, study finds
+## Body adapts during pregnancy without extra food or exercise, study shows
 
 *2026-12-08｜Natarsha Kallios*
 
 Adelaide University research reveals a pregnant woman's metabolism increases as the body burns more energy to support a growing baby.
 
-> 原文出處：[Eating for two during pregnancy not necessary, study finds](https://www.abc.net.au/news/2026-12-09/adelaide-research-finds-pregnancy-boosts-metabolism/107452492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Body adapts during pregnancy without extra food or exercise, study shows](https://www.abc.net.au/news/2026-12-09/adelaide-research-finds-pregnancy-boosts-metabolism/107452492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -205,43 +245,3 @@ Which Australian state has a beach that shares a name with Rio de Janeiro's Copa
 For the first time, Australian artists claim the entire top five in Double J's 50 best albums of the year.
 
 > 原文出處：[From Madonna to Mulga Bore: The 50 best albums of 2026](https://www.abc.net.au/news/2026-12-09/50-best-albums-2026-madonna-fontaines-raye-phoebe-bridgers/107456094)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Can Avengers: Doomsday save the Marvel Cinematic Universe?
-
-*2026-12-08｜Jamie Tram*
-
-Avengers: Doomsday sees the return of Robert Downey Jr and Chris Evans to the Marvel Cinematic Universe. But even their star power might not be enough to rescue the franchise.
-
-> 原文出處：[Can Avengers: Doomsday save the Marvel Cinematic Universe?](https://www.abc.net.au/news/2026-12-09/avengers-doomsday-marvel-cinematic-universe/107474422)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## NSW corruption reports reach 30-year high amid election betting warning
-
-*2026-12-08｜Alexander Lewis*
-
-Corruption referrals skyrocketed following an investigation that found a former premier and MP engaged in corrupt conduct while in an undisclosed "close personal relationship", the watchdog's chief commissioner says.
-
-> 原文出處：[NSW corruption reports reach 30-year high amid election betting warning](https://www.abc.net.au/news/2026-12-09/nsw-corruption-reports-reach-30-year-high-icac-election-betting/107476318)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Scepticism remains over no-parking strategy for Hobart ferry expansion
-
-*2026-12-08｜Monty Jacka*
-
-New ferry terminals being proposed for Greater Hobart are expected to accommodate hundreds of passengers every day, but there are no plans to provide car parking.
-
-> 原文出處：[Scepticism remains over no-parking strategy for Hobart ferry expansion](https://www.abc.net.au/news/2026-12-09/river-derwent-ferry-expansion-parking-sandy-bay-lindisfarne/107474238)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Whole country' complicit in illegal dumping, demolition operator claims
-
-*2026-12-08｜Elise Kinsella*
-
-An ABC investigation can reveal links between illegal tips on the outskirts of Melbourne and convicted criminals, demolition companies and a large waste disposal firm.
-
-> 原文出處：['Whole country' complicit in illegal dumping, demolition operator claims](https://www.abc.net.au/news/2026-12-09/illegal-dumping-tips-criminals-demolition-waste-disposal/107408524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
