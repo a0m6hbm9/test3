@@ -1,3 +1,153 @@
+## Eating for two during pregnancy not necessary, study finds
+
+*2026-12-08｜Natarsha Kallios*
+
+Adelaide University research reveals a pregnant woman's metabolism increases as the body burns more energy to support a growing baby.
+
+> 原文出處：[Eating for two during pregnancy not necessary, study finds](https://www.abc.net.au/news/2026-12-09/adelaide-research-finds-pregnancy-boosts-metabolism/107452492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Call to expand program helping people with intellectual disability avoid jail
+
+*2026-12-08｜Rhiannon Hobbins and Nas Campanella*
+
+There are calls to expand a NSW court diversion program helping people with intellectual or cognitive disabilities avoid conviction and reduce reoffending.
+
+> 原文出處：[Call to expand program helping people with intellectual disability avoid jail](https://www.abc.net.au/news/2026-12-09/court-disability-diversion-program/107458036)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## ADF officers took jobs with US arms firms despite conflicts of interest
+
+*2026-12-08｜Mark Willacy*
+
+A high-ranking Australian Army officer told the Department of Defence he believed he had an "actual" conflict of interest in joining Lockheed Martin, Freedom of Information documents show.
+
+> 原文出處：[ADF officers took jobs with US arms firms despite conflicts of interest](https://www.abc.net.au/news/2026-12-09/adf-officers-conflict-of-interest-lockheed-martin/107470824)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Travel quiz: From Brazil to NZ, we're going on a trip
+
+*2026-12-08*
+
+Which Australian state has a beach that shares a name with Rio de Janeiro's Copacabana? And what’s the state capital of Alaska?
+
+> 原文出處：[Travel quiz: From Brazil to NZ, we're going on a trip](https://www.abc.net.au/news/2026-12-09/travel-quiz-december-9/107336218)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Can Avengers: Doomsday save the Marvel Cinematic Universe?
+
+*2026-12-08｜Jamie Tram*
+
+Avengers: Doomsday sees the return of Robert Downey Jr and Chris Evans to the Marvel Cinematic Universe. But even their star power might not be enough to rescue the franchise.
+
+> 原文出處：[Can Avengers: Doomsday save the Marvel Cinematic Universe?](https://www.abc.net.au/news/2026-12-09/avengers-doomsday-marvel-cinematic-universe/107474422)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## From Madonna to Mulga Bore: the 50 best albums of 2026
+
+*2026-12-08*
+
+For the first time, Australian artists claim the entire top five in Double J's 50 best albums of the year.
+
+> 原文出處：[From Madonna to Mulga Bore: the 50 best albums of 2026](https://www.abc.net.au/news/2026-12-09/50-best-albums-2026-madonna-fontaines-raye-phoebe-bridgers/107456094)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## NSW corruption reports reach 30-year high, amid election betting warning
+
+*2026-12-08｜Alexander Lewis*
+
+Corruption referrals skyrocketed following an investigation that found a former premier and MP engaged in corrupt conduct while in an undisclosed "close personal relationship", the watchdog's chief commissioner says.
+
+> 原文出處：[NSW corruption reports reach 30-year high, amid election betting warning](https://www.abc.net.au/news/2026-12-09/nsw-corruption-reports-reach-30-year-high-icac-election-betting/107476318)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Scepticism remains over no-parking strategy for Hobart ferry expansion
+
+*2026-12-08｜Monty Jacka*
+
+New ferry terminals being proposed for Greater Hobart are expected to accommodate hundreds of passengers every day, but there are no plans to provide car parking.
+
+> 原文出處：[Scepticism remains over no-parking strategy for Hobart ferry expansion](https://www.abc.net.au/news/2026-12-09/river-derwent-ferry-expansion-parking-sandy-bay-lindisfarne/107474238)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Tracing the players behind Melbourne's illegal dumping sites
+
+*2026-12-08｜Elise Kinsella*
+
+An ABC investigation can reveal links between illegal tips on the outskirts of Melbourne and convicted criminals, demolition companies and a large waste disposal firm.
+
+> 原文出處：[Tracing the players behind Melbourne's illegal dumping sites](https://www.abc.net.au/news/2026-12-09/illegal-dumping-tips-criminals-demolition-waste-disposal/107408524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Borrowers should budget for a tough year in 2027
+
+*2026-12-08｜Jessica Irvine*
+
+After five interest rate hikes this past year and inflation increasing more than the Reserve Bank would like, here's how to budget for the year ahead.
+
+> 原文出處：[Borrowers should budget for a tough year in 2027](https://www.abc.net.au/news/2026-12-09/should-you-budget-for-further-interest-rate-hikes-in-2027/107473848)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Girls at increased risk of concussion in rugby league, study finds
+
+*2026-12-08｜Kate O'Halloran*
+
+New research from James Cook University finds girls under 17 sustain twice the average number of concussions as older players of both sexes.
+
+> 原文出處：[Girls at increased risk of concussion in rugby league, study finds](https://www.abc.net.au/news/2026-12-09/concussion-risk-girls-adults-rugby-league-la-trobe-research/107431450)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Time to strip juice of 'health halo', experts say amid new dietary guidelines
+
+*2026-12-08｜Paige Cockburn*
+
+With sales already down, citrus growers and the beverage industry push back on new dietary guidelines grouping juice with soft drinks.
+
+> 原文出處：[Time to strip juice of 'health halo', experts say amid new dietary guidelines](https://www.abc.net.au/news/2026-12-09/fruit-juice-industry-to-fight-new-diet-advice/107460850)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Nvidia scandal still sending shockwaves through China's corridors of power
+
+*2026-12-08｜Bang Xiao*
+
+The shock purging of a top Chinese official shows how quickly things can go wrong in the race to capitalise on AI technology.
+
+> 原文出處：[Nvidia scandal still sending shockwaves through China's corridors of power](https://www.abc.net.au/news/2026-12-09/china-shanghai-chen-jining-purge-nvidia-ai-chips-megaspeed/107470104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## The 'death tourism' rule stopping some from dying when they choose
+
+*2026-12-08｜April McLennan*
+
+Voluntary assisted dying is legal in all states and territories across Australia, but some people are still struggling to access the procedure due to residency requirements.
+
+> 原文出處：[The 'death tourism' rule stopping some from dying when they choose](https://www.abc.net.au/news/2026-12-09/vad-residency-rules/107456510)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Mortgage stress rising as research reveals huge daily cost of rate rises
+
+*2026-12-08｜Nassim Khadem*
+
+Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.
+
+> 原文出處：[Mortgage stress rising as research reveals huge daily cost of rate rises](https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Woolworths still reeling from cyber attack as online services remain shut down
 
 *2026-12-08｜Thomas Morgan and Eden  Regan*
@@ -95,153 +245,3 @@ An inquest hears a person of interest said he "wouldn't be sitting here today" i
 There's a high chance your data is for sale on the dark web if you have shopped online at Woolworths or have an Everyday Rewards account. Here's how you can protect yourself.
 
 > 原文出處：[How to protect yourself against large-scale data breaches like the Woolworths hack](https://www.abc.net.au/news/2026-12-08/what-you-can-do-with-a-cyber-breach-like-woolworths/107475976)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Alleged lone wolf spy for China has Australian business past
-
-*2026-12-08｜Xiaoning Mo and Echo Hui*
-
-Shen Yixin, who is accused of spying for China, spent years in Australia directing businesses after arriving to study accounting.
-
-> 原文出處：[Alleged lone wolf spy for China has Australian business past](https://www.abc.net.au/news/2026-12-08/shen-yixin-alleged-spy-for-china/107475114)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Veteran omitted as rookie spinner named for first Test
-
-*2026-12-08*
-
-Australian veteran Josh Hazlewood will not play in the first Test against New Zealand with rookie spinner Corey Rocchiccioli to make his international debut in his home state.
-
-> 原文出處：[Veteran omitted as rookie spinner named for first Test](https://www.abc.net.au/news/2026-12-08/australia-first-test-team-news-hazlewood-rocchiccioli/107477262)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Executive overseeing Western Sydney air traffic control to depart agency
-
-*2026-12-08｜Pat McGrath and Kirsten Robb*
-
-Australia's air traffic control authority has announced the executive in charge of its operations at the new Western Sydney airport is leaving the agency, a day after the ABC revealed major technical faults and a huge cost blowout at its high-tech control tower.
-
-> 原文出處：[Executive overseeing Western Sydney air traffic control to depart agency](https://www.abc.net.au/news/2026-12-08/airservices-australia-executive-peter-curran-to-depart-agency/107476120)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Australia Post hack exposes data of 5 million Australians
-
-*2026-12-08｜Ange Lavoipierre*
-
-Australia Post suffered a hack that exposed the personal information of more than 5 million Australians, but says its operations have not been affected.
-
-> 原文出處：[Australia Post hack exposes data of 5 million Australians](https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Gangland hitman charged over alleged cold case murder
-
-*2026-12-08｜Andrew Mangelsdorf*
-
-Police allege Stephen John Asling murdered Terrence Blewitt in 2004 after the pair travelled to the Victoria-New South Wales border to break into a golf club.
-
-> 原文出處：[Gangland hitman charged over alleged cold case murder](https://www.abc.net.au/news/2026-12-08/victorian-man-charged-over-alleged-cold-case-murder-on-border/107476036)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Australia sues China-linked rare earths investors on national security grounds
-
-*2026-12-08｜Jasmine Hughes*
-
-Four China-linked investors in Northern Minerals, a key player in the Australian rare earths industry, will face Federal Court action over allegations they failed to follow a government order to sell their shares.
-
-> 原文出處：[Australia sues China-linked rare earths investors on national security grounds](https://www.abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Bushfire so intense it spawned its own storm cloud
-
-*2026-12-08｜Kate Forrester and Joanna Prendergast*
-
-Farmers near Bodallin, in WA's Eastern Wheatbelt, say the bushfire they battled for more than a week was like something out of a horror film.
-
-> 原文出處：[Bushfire so intense it spawned its own storm cloud](https://www.abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Company fined $935k after botched welding led to fatal roof collapse
-
-*2026-12-08｜David Weber*
-
-A company responsible for constructing a roof which collapsed at Curtin University, killing one man and injuring others, is fined after admitting guilt.
-
-> 原文出處：[Company fined $935k after botched welding led to fatal roof collapse](https://www.abc.net.au/news/2026-12-08/company-sentenced-over-fatal-curtin-university-roof-collapse/107242776)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Former staffer to premier Jacinta Allan fronts Big Build royal commission
-
-*2026-12-08｜Costa Haritos and Antonia O'Flaherty*
-
-Jacinta Allan's former chief of staff has told the royal commission that the CFMEU made a "sport" of causing trouble at government worksites and disrupting work.
-
-> 原文出處：[Former staffer to premier Jacinta Allan fronts Big Build royal commission](https://www.abc.net.au/news/2026-12-08/royal-commission-big-build-tuesday-dec-8/107475600)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Space telescope offers a new window on the universe
-
-*2026-12-08｜Jacinta Bowler*
-
-Stunning images showcase the extraordinary detail and breadth of the universe captured by NASA's next generation space telescope.
-
-> 原文出處：[Space telescope offers a new window on the universe](https://www.abc.net.au/news/science/2026-12-08/nasa-releases-first-images-from-roman-telescope/107470898)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## NT government pleads guilty to burning sacred trees it was warned to protect
-
-*2026-12-08｜Roxanne Fitzgerald*
-
-The NT's Parks and Wildlife Commission has been accused of continued "disregard for the law" after it burned sacred trees a decade after being convicted of "identical conduct in an identical location".
-
-> 原文出處：[NT government pleads guilty to burning sacred trees it was warned to protect](https://www.abc.net.au/news/2026-12-08/nt-parks-pleads-guilty-to-burning-ghost-gums-sacred-site/107465706)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Ex-NSW Police officer jailed for exchanging information for cocaine
-
-*2026-12-08｜Anne Delaney*
-
-A legal technicality means a former NSW Police officer who exchanged information for free cocaine will serve his sentence in jail rather than the community.
-
-> 原文出處：[Ex-NSW Police officer jailed for exchanging information for cocaine](https://www.abc.net.au/news/2026-12-08/former-nsw-police-officer-jailed-exchanging-information-cocaine/107475234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Cummins happy to be booed for a big crowd, Clayton set for Test debut
-
-*2026-12-08｜Michael Doyle*
-
-Pat Cummins says he is happy to be booed by his own fans if it means a big crowd for the first Test against New Zealand.
-
-> 原文出處：[Cummins happy to be booed for a big crowd, Clayton set for Test debut](https://www.abc.net.au/news/2026-12-08/pat-cummins-happy-to-be-booed-jack-clayton-debut/107476806)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Fall onto 'shards of glass' may have caused doctor's death, trial hears
-
-*2026-12-08｜Eva Blandis*
-
-A defence lawyer has told a Supreme Court trial that her client did not murder well-regarded paediatrician Michael Yung, instead suggesting he may have died after falling on glass.
-
-> 原文出處：[Fall onto 'shards of glass' may have caused doctor's death, trial hears](https://www.abc.net.au/news/2026-12-08/glass-shards-caused-paediatrician-death-murder-trial-defence/107473434)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Stepfather's alleged abuse a focus in murder trial of ex-councillor
-
-*2026-12-08｜Nicholas McElroy*
-
-Robert Lumsden's alleged abusive behaviour continues to be discussed in the trial of former Gold Coast City councillor Ryan Bayldon-Lumsden, who pleaded not guilty to the murder of his stepfather in their family home in August 2023.
-
-> 原文出處：[Stepfather's alleged abuse a focus in murder trial of ex-councillor](https://www.abc.net.au/news/2026-12-08/ryan-bayldon-lumsden-murder-trial-day-two-ruth-katrina/107472040)｜授權：版權屬澳洲廣播公司（ABC）及公眾

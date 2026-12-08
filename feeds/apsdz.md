@@ -1,6 +1,6 @@
 ## 共和国总统主持召开专题工作会议，研究贝沙尔省图米亚特铁精矿厂项目
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3ccd5441c7fe3c4b9fc11508e94acaa9.webp&q=75)
+![圖片](https://www.aps.dz/cn/assets/article/212ca51b896a4a7169e83fdf064c94f7.webp)
 
 共和国总统主持召开专题工作会议，研究贝沙尔省图米亚特铁精矿厂项目
 

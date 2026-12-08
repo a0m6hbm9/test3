@@ -350,6 +350,118 @@
 
 
 ---
+## 貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社華盛頓8日綜合外電報導）美國財政部長貝森特（Scott Bessent）今天揚言說，若伊朗攻擊美軍或美軍區域盟友，藉此報復華府對德黑蘭日益緊縮的制裁網，美方將會祭出「毀滅性的回應」。
+
+法新社報導，貝森特在華府宣布一系列新制裁措施時，向記者表示：「不要搞錯了，一頭狂暴、被逼入絕境且身受重傷的野獸是非常危險的。如果伊朗人想對我們的美軍或我方盟友發動猛烈反撲，將會遭受到毀滅性的回擊。」
+
+這項制裁鎖定一個由俄羅斯人士經營的大型跨國網絡，財政部認為該網絡涉嫌協助伊朗石油出口。
+
+財政部發表聲明說，這項新制裁主要針對與烏克蘭前國會議員巴倫絲基（Viktor Baranskyi）有關的一系列空殼公司及航運仲介網絡，此網絡據說曾協助運送與伊朗伊斯蘭革命衛隊（IRGC）有關的石油貨物。
+
+聲明指出，遭財政部制裁的所謂「巴蘭斯基網絡」（Baranskyi Network）據稱透過多名俄羅斯籍及「親俄」烏克蘭籍人士運作，涵蓋設於摩爾多瓦和香港的企業，以及至少8家位於英國的公司。
+
+貝森特表示：「隨著（伊朗）影子艦隊遭受重創、經濟命脈被切斷，加上美國戰爭部在伊朗家門口成功實施封鎖，伊朗如今已無計可施。在『經濟放逐行動』（Operation Economic Outcast）之下，我們將繼續追查伊朗政權的網絡，以確保它一滴石油也賣不出去。」（編譯： 洪啓原 ）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## AI疑慮環伺　歐股收低 | 證券 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社倫敦8日綜合外電報導）外界對人工智慧（AI）領域獲利能力和輝達（NVIDIA）執行長黃仁勳引發的風波仍感憂心，拖累科技股下挫，歐洲股市主要指數今天全面收低。
+
+倫敦FTSE 100指數下跌25.19點或0.23%，收報10951.74點。
+
+法蘭克福DAX指數下挫40.37點或0.16%，收在25758.99點。
+
+巴黎CAC 40指數滑落36.29點或0.43%，收8310.46點。（編譯：）1151209
+
+輝達收購邁倫科技牽出對中秘密協議 美國安疑慮升高
+
+輝達加碼捐白宮宴會廳 美議員質疑付費換晶片銷中
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[AI疑慮環伺　歐股收低 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 美國聯準會召開決策會議　市場預期升息1碼 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社華盛頓8日綜合外電報導）美國聯邦準備理事會（Fed）今天起召開為期兩天的決策會議，市場預期聯準會將升息1碼（0.25個百分點），以對抗居高不下的通膨。
+
+法新社報導，聯邦公開市場委員會（FOMC）12名具投票權委員的利率決議，將於美東時間9日下午2時（台北時間10日凌晨3時）公布，隨後聯準會主席華許（Kevin Warsh）將召開記者會。
+
+FOMC今年9月決議升息，為3年來首度升息，接下來在10月的決策會議上，決定維持利率不變。
+
+聯準會已近6年未能達到2%的長期通膨目標。在伊朗戰爭、美國總統川普（Donald Trump）的關稅政策及人工智慧（AI）熱潮推波助瀾下，物價漲勢近幾個月來加速。
+
+聯準會偏好的通膨指標10月升至3.8%，創下3年來高點。分析師警告，與伊朗戰爭相關的能源價格上漲效應正擴散至其他商品。
+
+目前聯準會利率目標區間介於3.75%至4.00%之間。芝加哥商品交易所（CME）的FedWatch工具顯示，市場認為Fed本週升息1碼的機率高達95%。
+
+外界預期聯準會未來還會進一步升息，多數分析師認為，若要實質減緩需求面通膨，聯準會至少還需要再升息兩次。
+
+聯準會理事華勒（Chris Waller）11月曾表示，12月會議可能升息2碼，以展現聯準會遏止物價上漲的決心。（編譯： 劉淑琴 ）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美國聯準會召開決策會議　市場預期升息1碼 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 路透揭伊朗遇襲後中國助重建產能　工程師赴伊安裝精密設備 | 國際 | 中央社 CNA
 
 *2026-12-09*
@@ -514,124 +626,6 @@
 
 
 ---
-## 沈伯洋選後直播首秀　觀看人數最高衝破14萬人 | 政治 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社記者 林敬殷 台北8日電）九合一大選結束，民進黨立委沈伯洋挑戰台北市長蔣萬安未能成功。沈伯洋今晚推出直播節目「HAPPY ㄅ'S DAY」，與網友交流，推廣兒童民主教育繪本，更親自開箱PS5暢玩本土遊戲「阿雷塔」，觀看人數最高衝破14萬人，直播抖內（捐款）超過新台幣200萬元。
-
-沈伯洋在節目提及國防預算、藍色天空、成功市場電梯等議題，他表示，政治的解決是彼此互相的調和，跟彼此互相的尊重，當大家彼此尊重的點沒有辦法達成一致，最常卡住的點，就是假消息。
-
-沈伯洋表示，為什麼假消息、陰謀論對民主社會的危害會那麼大，就是因為假消息很容易讓大家無法達成共識，然後又有人去鼓勵陰謀論、假消息。這次選舉看到有那麼多對手的網紅，一直故意散播陰謀論，然後還被鼓勵，這件事情其實非常危險，而且應該要被譴責。
-
-沈伯洋說，錯誤的消息會讓大家無法達成共識，若對於錯誤消息不去解決，就只能在後端用最暴力的方式，比如說拆除電梯來解決問題，這就不是一個民主的方式。所以這個整個的根源是在最前面，消息的透明，程序的透明，還有應該怎麼被解決，正確的消息應該怎麼被傳遞。
-
-沈伯洋的直播節目人氣，如同選舉期間一樣。光是在直播前的等待人數，原定開播時間20時30分時，已有超過5萬人等待觀看，到了20時43分正式開播時，人數已超過10萬人，隨著節目進行，人數不斷攀升。
-
-沈伯洋表示，「陪伴」是他這次競選的重要主軸，雖然在選舉時間被對手陣營笑，但他還是一直認為，尤其是在現代社會，陪伴絕對是最重要的事情。這個節目想達到就是陪伴大家的效果，在陪伴的同時也告訴大家怎麼去陪伴別人，所以會有很多陪伴別人的做法。
-
-沈伯洋也提到選擇今天開直播的理由，他說，根據研究指出，選輸跟選贏，都會有不同的情緒。就是我是一般民眾，不管是選輸或選贏，心情的調適大概是10天左右，今天大概就是10天，這個研究也提到，選贏的人的心情跟選輸的人的心情的落差，「那個開心只差了一點點而已」。
-
-沈伯洋表示，有人會問選輸跟選贏的定義是什麼，他這次尊重民主體制之下，希望打正面的選戰，不去攻擊對方的家人，也有很多人覺得，雖然選輸了，但是至少有守護到某一個價值。當然也會有人說，以後對方的負面攻擊難道都沒有辦法抵擋嗎，他未來會告訴大家如何化解的秘密。
-
-沈伯洋也在節目中分享與民進黨立委陳培瑜共同挑選、推薦的4本繪本，包括「去投票吧！」、「什麼是民主」、「這就是獨裁」及「如果我是市長」，他表示，自己不會因為書本作者有所立場就不推薦，並強調人有立場是正常的事情。另外，沈伯洋也分享「民主國家如何死亡」、「自由的窄廊」、「人，你有權利」等書，並試玩了本土業者開發的一款電玩遊戲。（編輯：蘇龍麒）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[沈伯洋選後直播首秀　觀看人數最高衝破14萬人 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612080335.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 日韓消費更便利　金管會放寬金融業申請加入財金跨境平台 | 產經 | 中央社 CNA
-
-*2026-12-08*
-
-![圖為金管會字樣。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1200x716_wmky_196422945500_202506123021000000.jpg&q=75)
-
-（中央社記者 蘇思云 台北8日電）金管會今天表示，研擬修正草案，放寬銀行、中華郵政、全國農業金庫等都可申請加入財金跨境平台，讓民眾透過TWQR綁定帳戶到日本、韓國、新加坡、越南消費更便利，合計有資格申請財金跨境平台的業者達373家，預計明年首季開放申請。
-
-金管會銀行局副局長張嘉魁表示，現行跨境行為分成「Cash In & Out 跨境網路」與「O2O In & Out 實體通路」，前者可想成日本人到台灣網站購物，可用日本當地電子支付工具支付，後者可想成台灣人到國外實體店面，可以用台灣Pay支付掃碼TWQR，國外確認後就可撥款給日本商店。
-
-金管會統計顯示，目前有6家專營電子支付、23家兼營電子支付的銀行已經加入財金公司跨境平台。台灣民眾到日本、韓國、新加坡與越南可透過掃TWQR支付，日本民眾到台灣也可透過掃描TWQR，使用自家電支就可在夜市消費，新加坡與越南民眾則預計明年第1季到明年第2季可用相關服務。
-
-金管會研擬「與境外機構合作或協助境外機構於我國境內從事電子支付機構業務相關行為管理辦法」修正草案，後續將預告60天。
-
-張嘉魁表示，這次修法有2大重點，第一是擴大申請主體與跨境行為範圍，修法後，銀行、電子支付機構、中華郵政、全國農業金庫及基層金融機構都可申請以間接連方式，從事跨境網路及實體通路等實質交易價金匯出及匯入的代理收付款項服務等跨境行為，同時簡化申辦程序。
-
-第二，強化自律管理，明定非兼營電支業務的銀行、中華郵政、全國農業金庫及境內帳務清算機構（現為財金公司）應加入電支公會，並就基層金融機構的加入方式給予彈性規範與增訂過渡期間的配套措施。
-
-銀行局官員說明，如果沒有修法，業者若想做跨境支付生意，不僅要申請兼營電子支付，也要與跟境外機構洽談，是否可談成合作、系統介接成本等皆為金融機構考量面向。隨著近年財金公司針對掃碼支付建置的共通標準規格（TWQR）推動有成，也希望透過修法，讓民眾跨境支付可以更便利。
-
-官員進一步解釋，現行有些銀行沒有申請兼營電子支付機構，未來也不需要另外申請兼營電子支付，只要加入財金跨境平台就可以做實體通路跨境支付，當然，後續還是要看業者評估業務需求決定是否申請。
-
-例如，某家銀行目前沒申請兼營電子支付業務，如果評估客戶有需求，不需另外系統介接，只要申請加入財金公司跨境平台後，該銀行的用戶透過台灣Pay綁定銀行帳戶後，就可直接到日本相關通路支付，業者也可擴大業務範圍。（編輯：楊蘭軒）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[日韓消費更便利　金管會放寬金融業申請加入財金跨境平台 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080334.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美股開盤反彈　輝達可望終結連4跌 | 證券 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社紐約8日綜合外電報導）在人工智慧（AI）成長前景堪慮引發一波跌勢後，華爾街主要指數今天開高，輝達（Nvidia）可望終結連續4個交易日的跌勢，投資人同時靜待美國聯準會（Fed）今年最後一次會議。
-
-路透社報導，道瓊工業指數開盤上漲28.3點或0.06%，報50448.94點。
-
-標準普爾500指數開盤上漲12.8點或0.18%，報7235.29點。
-
-那斯達克綜合指數開盤上漲73.2點或0.31%，報23899.272點。（編譯：）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美股開盤反彈　輝達可望終結連4跌 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080333.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 賴總統：整合兒少健康資料及跨部會資源　落實健康平權 | 政治 | 中央社 CNA
 
 *2026-12-08*
@@ -677,6 +671,48 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[賴總統：整合兒少健康資料及跨部會資源　落實健康平權 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612080328.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 沈伯洋選後直播首秀　觀看人數最高衝破14萬人 | 政治 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社記者 林敬殷 台北8日電）九合一大選結束，民進黨立委沈伯洋挑戰台北市長蔣萬安未能成功。沈伯洋今晚推出直播節目「HAPPY ㄅ'S DAY」，與網友交流，推廣兒童民主教育繪本，更親自開箱PS5暢玩本土遊戲「阿雷塔」，觀看人數最高衝破14萬人，直播抖內（捐款）超過新台幣200萬元。
+
+沈伯洋在節目提及國防預算、藍色天空、成功市場電梯等議題，他表示，政治的解決是彼此互相的調和，跟彼此互相的尊重，當大家彼此尊重的點沒有辦法達成一致，最常卡住的點，就是假消息。
+
+沈伯洋表示，為什麼假消息、陰謀論對民主社會的危害會那麼大，就是因為假消息很容易讓大家無法達成共識，然後又有人去鼓勵陰謀論、假消息。這次選舉看到有那麼多對手的網紅，一直故意散播陰謀論，然後還被鼓勵，這件事情其實非常危險，而且應該要被譴責。
+
+沈伯洋說，錯誤的消息會讓大家無法達成共識，若對於錯誤消息不去解決，就只能在後端用最暴力的方式，比如說拆除電梯來解決問題，這就不是一個民主的方式。所以這個整個的根源是在最前面，消息的透明，程序的透明，還有應該怎麼被解決，正確的消息應該怎麼被傳遞。
+
+沈伯洋的直播節目人氣，如同選舉期間一樣。光是在直播前的等待人數，原定開播時間20時30分時，已有超過5萬人等待觀看，到了20時43分正式開播時，人數已超過10萬人，隨著節目進行，人數不斷攀升。
+
+沈伯洋表示，「陪伴」是他這次競選的重要主軸，雖然在選舉時間被對手陣營笑，但他還是一直認為，尤其是在現代社會，陪伴絕對是最重要的事情。這個節目想達到就是陪伴大家的效果，在陪伴的同時也告訴大家怎麼去陪伴別人，所以會有很多陪伴別人的做法。
+
+沈伯洋也提到選擇今天開直播的理由，他說，根據研究指出，選輸跟選贏，都會有不同的情緒。就是我是一般民眾，不管是選輸或選贏，心情的調適大概是10天左右，今天大概就是10天，這個研究也提到，選贏的人的心情跟選輸的人的心情的落差，「那個開心只差了一點點而已」。
+
+沈伯洋表示，有人會問選輸跟選贏的定義是什麼，他這次尊重民主體制之下，希望打正面的選戰，不去攻擊對方的家人，也有很多人覺得，雖然選輸了，但是至少有守護到某一個價值。當然也會有人說，以後對方的負面攻擊難道都沒有辦法抵擋嗎，他未來會告訴大家如何化解的秘密。
+
+沈伯洋也在節目中分享與民進黨立委陳培瑜共同挑選、推薦的4本繪本，包括「去投票吧！」、「什麼是民主」、「這就是獨裁」及「如果我是市長」，他表示，自己不會因為書本作者有所立場就不推薦，並強調人有立場是正常的事情。另外，沈伯洋也分享「民主國家如何死亡」、「自由的窄廊」、「人，你有權利」等書，並試玩了本土業者開發的一款電玩遊戲。（編輯：蘇龍麒）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[沈伯洋選後直播首秀　觀看人數最高衝破14萬人 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612080335.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1027,84 +1063,6 @@ COCOM是美軍最高層級的作戰指揮單位。美軍設有多個作戰司令
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[美加軍事關係疑生變　紐時：美擬排除加拿大參與部分軍演兵推 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080318.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 荷莫茲海峽航運風險加劇　歐洲天然氣價格上漲 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社倫敦8日綜合外電報導）荷莫茲海峽（Strait of Hormuz）再度發生船舶遇襲事件，讓市場更加擔心中東天然氣供應恢復情況會受到威脅，歐洲天然氣價格隨之上漲。
-
-彭博（Bloomberg News）今天報導，歐洲天然氣基準期貨價格一度上漲5.3%，而前一個交易日曾跌至兩個月低點。
-
-一艘卡達液化天然氣（LNG）運輸船昨晚在荷莫茲海峽遇襲後起火。而事發前幾小時，另有一艘超大型原油運輸船也在該水道遇襲。
-
-卡達天然氣運輸公司（Qatar Gas Transport Company，Nakilat）已證實，旗下LNG運輸船「烏姆斯拉爾號」（Umm Slal）昨天行經波斯灣（Persian Gulf）時遭不明物體擊中，所有船員均未受傷，但仍在評估船舶損害程度，以及是否可能造成汙染或環境影響。
-
-美國海軍主導的聯合海事資訊中心（JMIC）表示，在伊朗接連發動襲擊後，阿曼灣（Gulf of Oman）的船舶應做好遭遇更多襲擊的準備。該中心已上調此地區的威脅等級。
-
-卡達外交部也說，近期事態發展意味著局勢「危險升級」。
-
-歐洲正值供暖季，天然氣庫存處於季節性低點，且庫存消耗速度創十年新高，因此特別容易遭受供應進一步中斷的衝擊。
-
-近期美國LNG供應增加、亞洲買家搶貨競爭趨緩，加上氣象預報顯示天氣較溫和，都讓歐洲受惠，但全球供需一旦出現任何變化，都可能動搖市場脆弱的平衡。（編輯：楊昭彥）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[荷莫茲海峽航運風險加劇　歐洲天然氣價格上漲 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612083009.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 巴基斯坦空襲阿富汗　稱擊斃逾36名涉礦場攻擊案恐怖分子 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社喀布爾/伊斯蘭馬巴德8日綜合外電報導）巴基斯坦政府今天表示對阿富汗發動空襲，擊斃逾36名「恐怖分子」，並稱他們與巴國俾路支省一處礦場日前遇襲有關；阿富汗則指出，巴國空襲造成3名安全人員喪命。
-
-路透社報導，巴基斯坦政府昨天將俾路支省（Baluchistan）雷科迪克（Reko Diq）銅金礦場本月5日遇襲，歸咎於阿富汗。礦場攻擊案造成8人喪生，其中包括2名南非人與1名澳洲人。
-
-這場空襲再度加劇巴基斯坦與阿富汗的緊張關係，這兩個鄰國自去年初以來，已多次爆發跨境衝突。
-
-巴基斯坦指控阿富汗塔利班政權，窩藏尋求讓巴國西南部俾路支省獨立的武裝叛亂分子。
-
-巴基斯坦新聞部長塔拉（Attaullah Tarar）在社群平台X發文說，巴國鎖定阿富汗寧羅茲省（Nimroz）一處「恐怖分子策劃及支援據點」發動攻勢，擊斃逾36名「恐怖分子」，其中包括數名重要目標人物。
-
-塔拉指死者包括武裝組織領袖俾路支（Sudais Baloch），並宣稱此人是印度對外情報機構與阿富汗塔利班政權的主要中間聯絡人，涉及策劃攻擊礦場事件。
-
-路透社無法獨立查證巴基斯坦與阿富汗各自的說法。（譯者： 高照芬 /核稿：洪培英）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[巴基斯坦空襲阿富汗　稱擊斃逾36名涉礦場攻擊案恐怖分子 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080314.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1462,6 +1420,50 @@ COCOM是美軍最高層級的作戰指揮單位。美軍設有多個作戰司令
 
 
 ---
+## 日韓消費更便利　金管會放寬金融業申請加入財金跨境平台 | 產經 | 中央社 CNA
+
+*2026-12-08*
+
+![圖為金管會字樣。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1200x716_wmky_196422945500_202506123021000000.jpg&q=75)
+
+（中央社記者 蘇思云 台北8日電）金管會今天表示，研擬修正草案，放寬銀行、中華郵政、全國農業金庫等都可申請加入財金跨境平台，讓民眾透過TWQR綁定帳戶到日本、韓國、新加坡、越南消費更便利，合計有資格申請財金跨境平台的業者達373家，預計明年首季開放申請。
+
+金管會銀行局副局長張嘉魁表示，現行跨境行為分成「Cash In & Out 跨境網路」與「O2O In & Out 實體通路」，前者可想成日本人到台灣網站購物，可用日本當地電子支付工具支付，後者可想成台灣人到國外實體店面，可以用台灣Pay支付掃碼TWQR，國外確認後就可撥款給日本商店。
+
+金管會統計顯示，目前有6家專營電子支付、23家兼營電子支付的銀行已經加入財金公司跨境平台。台灣民眾到日本、韓國、新加坡與越南可透過掃TWQR支付，日本民眾到台灣也可透過掃描TWQR，使用自家電支就可在夜市消費，新加坡與越南民眾則預計明年第1季到明年第2季可用相關服務。
+
+金管會研擬「與境外機構合作或協助境外機構於我國境內從事電子支付機構業務相關行為管理辦法」修正草案，後續將預告60天。
+
+張嘉魁表示，這次修法有2大重點，第一是擴大申請主體與跨境行為範圍，修法後，銀行、電子支付機構、中華郵政、全國農業金庫及基層金融機構都可申請以間接連方式，從事跨境網路及實體通路等實質交易價金匯出及匯入的代理收付款項服務等跨境行為，同時簡化申辦程序。
+
+第二，強化自律管理，明定非兼營電支業務的銀行、中華郵政、全國農業金庫及境內帳務清算機構（現為財金公司）應加入電支公會，並就基層金融機構的加入方式給予彈性規範與增訂過渡期間的配套措施。
+
+銀行局官員說明，如果沒有修法，業者若想做跨境支付生意，不僅要申請兼營電子支付，也要與跟境外機構洽談，是否可談成合作、系統介接成本等皆為金融機構考量面向。隨著近年財金公司針對掃碼支付建置的共通標準規格（TWQR）推動有成，也希望透過修法，讓民眾跨境支付可以更便利。
+
+官員進一步解釋，現行有些銀行沒有申請兼營電子支付機構，未來也不需要另外申請兼營電子支付，只要加入財金跨境平台就可以做實體通路跨境支付，當然，後續還是要看業者評估業務需求決定是否申請。
+
+例如，某家銀行目前沒申請兼營電子支付業務，如果評估客戶有需求，不需另外系統介接，只要申請加入財金公司跨境平台後，該銀行的用戶透過台灣Pay綁定銀行帳戶後，就可直接到日本相關通路支付，業者也可擴大業務範圍。（編輯：楊蘭軒）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[日韓消費更便利　金管會放寬金融業申請加入財金跨境平台 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080334.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 金管會揭2027年金檢重點　緊盯公司治理與槓桿信用風險 | 產經 | 中央社 CNA
 
 *2026-12-08*
@@ -1816,6 +1818,38 @@ HTC AI智慧眼鏡VIVE Eagle推出全新圓框款並同步軟體升級，於歐�
 
 
 ---
+## 美股開盤反彈　輝達可望終結連4跌 | 證券 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社紐約8日綜合外電報導）在人工智慧（AI）成長前景堪慮引發一波跌勢後，華爾街主要指數今天開高，輝達（Nvidia）可望終結連續4個交易日的跌勢，投資人同時靜待美國聯準會（Fed）今年最後一次會議。
+
+路透社報導，道瓊工業指數開盤上漲28.3點或0.06%，報50448.94點。
+
+標準普爾500指數開盤上漲12.8點或0.18%，報7235.29點。
+
+那斯達克綜合指數開盤上漲73.2點或0.31%，報23899.272點。（編譯：）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美股開盤反彈　輝達可望終結連4跌 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080333.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 佳能11月營收年月雙增　玉晶光前11月業績成長6.8% | 證券 | 中央社 CNA
 
 *2026-12-08*
@@ -2035,38 +2069,6 @@ AI伺服器方面，緯創表示，目前AI產品占整體營收比重相當高�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[王品前11月營收創同期高　12月再開11店 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080287.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 群聯：明年企業級SSD仍將供不應求　適時提升庫存 | 證券 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社記者 張建中 新竹8日電）記憶體控制晶片廠群聯自結11月營收新台幣302.16億元，創歷年同期新高。群聯執行長潘健成表示，明年企業級固態硬碟（SSD）仍將供不應求，群聯將適時審慎提升庫存水位。
-
-群聯11月營收302.16億元，較10月下滑4.17%，不過，仍較去年同期增加330.32%。累計前11月營收2566.77億元，較去年同期增加301.36%。
-
-潘健成說，近期由於儲存型快閃記憶體（NAND Flash）價格持續維持高檔，零售市場的SSD需求受到一定程度的壓抑；此外，個人電腦（PC）與手機產業也受到整體記憶體成本上升影響，終端系統產品出貨面臨挑戰，使市場對短期需求出現不少雜音。
-
-潘健成表示，2027年AI與伺服器相關需求仍將非常強勁，企業級SSD持續供不應求。群聯將把握零售市場相對低迷的時機，依據客戶需求與市場狀況，在適當時點審慎提升庫存水位，提前做好供應鏈準備，以滿足客戶2027年整體需求。（編輯：楊凱翔）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[群聯：明年企業級SSD仍將供不應求　適時提升庫存 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080282.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

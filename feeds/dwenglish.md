@@ -1,3 +1,13 @@
+## President Steinmeier's Middle East farewell tour: A focus on diplomacy
+
+*2026-12-08*
+
+As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust building and rule of law must be pursued.
+
+> 原文出處：[President Steinmeier's Middle East farewell tour: A focus on diplomacy](https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?
 
 *2026-12-08*
@@ -42,7 +52,7 @@ For Europe and Germany, China is a critical, but risky, trade and technology par
 
 *2026-12-08*
 
-Ten years after ousting longtime ruler Yahya Jammeh, Gambian President Adama Barrow is now firmly part of the establishment. His third term could reshape Gambian politics as challenges such as youth unemployment persist.
+Ten years since he ousted longtime ruler Yahya Jammeh, President Adama Barrow is now a firm part of the establishment. His third term could reshape Gambian politics as challenges such as youth unemployment persist.
 
 > 原文出處：[What Barrow's third term means for Gambia](https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -185,16 +195,6 @@ US President Donald Trump's warning comes as Republicans and Democrats continue 
 Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was "unacceptable."
 
 > 原文出處：[India news: Bangladesh claims Indian drones violated its airspace](https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## French billionaire Vincent Bollore slapped at opening of graft trial
-
-*2026-12-08*
-
-The assailant appeared to reference an old dispute between the media tycoon and a former French prime minister after they fell out over a West African railway project.
-
-> 原文出處：[French billionaire Vincent Bollore slapped at opening of graft trial](https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

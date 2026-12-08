@@ -1,3 +1,13 @@
+## World on borrowed time with AI safety, Microsoft warns
+
+*2026-12-08*
+
+Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.
+
+> 原文出處：[World on borrowed time with AI safety, Microsoft warns](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## I was 14. How could the man accused of raping me argue successfully I consented to sex?
 
 *2026-12-08*
@@ -18,23 +28,13 @@ The operation has led to hundreds of global online networks being identified and
 
 
 ---
-## World on borrowed time with AI safety, Microsoft warns
-
-*2026-12-08*
-
-Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.
-
-> 原文出處：[World on borrowed time with AI safety, Microsoft warns](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Far right takes power in German state for first time since World War Two
+## Far right takes power in a German state for first time since World War Two
 
 *2026-12-08*
 
 Germany's chancellor warns of a "profound turning-point" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.
 
-> 原文出處：[Far right takes power in German state for first time since World War Two](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Far right takes power in a German state for first time since World War Two](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -62,19 +62,29 @@ A man and a woman are arrested on suspicion of neglect after a child's body was 
 
 *2026-12-08*
 
-Miller, best known for his works like Sin City and 300, died from atherosclerotic cardiovascular disease, his family said in a statement.
+Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.
 
 > 原文出處：[Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China
+## Social media ban will be 'emergency brake' for online harm to children, government says
+
+*2026-12-08*
+
+The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.
+
+> 原文出處：[Social media ban will be 'emergency brake' for online harm to children, government says](https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
 
 *2026-12-08*
 
 Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
 
-> 原文出處：[Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,6 +118,16 @@ After eight years as presenter, she is due to host her last edition on 20 Decemb
 
 
 ---
+## What we know about Burnham's meetings with Man City
+
+*2026-12-08*
+
+The number of meetings Andy Burnham had with the scandal-hit club may be about to become clear.
+
+> 原文出處：[What we know about Burnham's meetings with Man City](https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## French right-winger Lisnard shakes up presidential race and challenges front-runners
 
 *2026-12-08*
@@ -115,16 +135,6 @@ After eight years as presenter, she is due to host her last edition on 20 Decemb
 David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.
 
 > 原文出處：[French right-winger Lisnard shakes up presidential race and challenges front-runners](https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Manchester City say their defence is irrefutable - this is their argument
-
-*2026-12-08*
-
-BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.
-
-> 原文出處：[Manchester City say their defence is irrefutable - this is their argument](https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -208,6 +218,16 @@ The body of Lilly Jones was found in Duffryn Park two days after she was reporte
 
 
 ---
+## School trust fined £140k for Russia sanction breach
+
+*2026-12-08*
+
+The trust running the Royal Russell School in Croydon "inadvertently breached the rules", it says.
+
+> 原文出處：[School trust fined £140k for Russia sanction breach](https://www.bbc.co.uk/news/articles/cmlydpzl2d5go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## TRNSMT organisers axe Scotland's biggest music festival
 
 *2026-12-08*
@@ -235,16 +255,6 @@ Education unions said they had no confidence in the system introduced in 2025.
 Jack Slowey and Ricky Ryder plead guilty to setting fire to Peacehaven mosque in October 2025.
 
 > 原文出處：[Men plead guilty to arson over mosque fire](https://www.bbc.co.uk/news/articles/cq0k62g8v6l6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Michael Jackson's Thriller jacket sells for $13.3m at auction
-
-*2026-12-08*
-
-The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations.
-
-> 原文出處：[Michael Jackson's Thriller jacket sells for $13.3m at auction](https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -278,23 +288,13 @@ BBC Sport looks at Manchester City's arguments as the club prepare to appeal aga
 
 
 ---
-## Pochettino's attacking tactics need time but early signs impressive
+## Klitschko predicts victory for 'powerhouse' Joshua
 
 *2026-12-08*
 
-Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?
+Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-anticipated fight in Cardiff on Friday.
 
-> 原文出處：[Pochettino's attacking tactics need time but early signs impressive](https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Fury wary of flu but predicts 'early night' against Joshua
-
-*2026-12-08*
-
-Tyson Fury says he will need just one round to work out how to approach his fight with Anthony Joshua and is expecting an "early night" against his British heavyweight rival.
-
-> 原文出處：[Fury wary of flu but predicts 'early night' against Joshua](https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Klitschko predicts victory for 'powerhouse' Joshua](https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -325,13 +325,3 @@ Australian cricket continues to wrestle with the ghosts of sandpapergate as the 
 International Olympic Committee president Kirsty Coventry says "athletes should not be punished" with bans even if their countries are at war.
 
 > 原文出處：[Athletes should not be punished if their country is at war - Coventry](https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Man Utd fan group rules out protest before Leipzig game
-
-*2026-12-08*
-
-Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.
-
-> 原文出處：[Man Utd fan group rules out protest before Leipzig game](https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

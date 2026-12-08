@@ -260,35 +260,31 @@ Untuk rekod, tapak cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk telah di
 
 
 ---
-## Roland kecam kenyataan jentera kempen PBDS terhadap DBNA - TVS
+## Willie Mongin jelaskan cabaran wakil rakyat di blok pembangkang - TVS
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-19-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-15.43.24.jpeg&q=75)
 
-SERIAN, 8 Dis: Penasihat Persatuan Kebangsaan Dayak Bidayuh (DBNA), Dato Sri Roland Sagah Wee Inn mengecam kenyataan yang didakwa dibuat oleh jentera kempen Parti Bansa Dayak Sarawak (PBDS) serta calonnya di Dewan Undangan Negeri (DUN) N.20 Tarat terhadap persatuan itu.
+LUNDU, 8 Dis: Wakil rakyat yang berada di blok pembangkang dikhuatiri berdepan cabaran membawa masuk peruntukan pembangunan bagi memenuhi keperluan kawasan masing-masing.
 
-Beliau yang juga calon Gabungan Parti Sarawak (GPS) DUN Tarat menyifatkan kenyataan berkenaan sebagai tidak berasas dan berunsur fitnah, selain tidak mencerminkan semangat masyarakat Bidayuh.
+Ahli Parlimen Puncak Borneo, Datuk Willie Mongin berkata, keadaan itu berikutan jumlah perbelanjaan yang besar diperlukan untuk memenuhi pelbagai keperluan penduduk di sesuatu kawasan.
 
-Menurutnya, DBNA yang ditubuhkan kira-kira 70 tahun lalu mempunyai peranan khusus dalam menjaga kepentingan serta kebajikan masyarakat Bidayuh dan tidak seharusnya dikaitkan dengan kepentingan politik mana-mana pihak.
+“Sekiranya calon itu menang namun bukan berada dalam blok kerajaan mana mungkin mereka dapat membawa pembangunan danjuga memenuhi permohonan daripada persatuan, JKKK, tempat ibadat dan banyak lagi.
 
-“Saya selaku penasihat DBNA ingin menegaskan bahawa kenyataan tidak berasas dan berunsur fitnah yang dibuat oleh jentera kempen PBDS, malah calon parti itu di DUN N.20 Tarat, amat dikesali dan sama sekali tidak mencerminkan semangat masyarakat Bidayuh,” katanya.
+“Ini adalah reality yang sememangnya berlaku, bukan kita ingin menekan atau mengugut tetapi inilah reality politik di mana mana,” katanya ketika menyertai Kempen Gabungan Parti Sarawak (GPS) di Dewan Undangan Negeri (DUN) Opar, di sini, hari ini.
 
-Roland berkata demikian dalam satu sidang media di Pejabat PBB Cawangan N.20 Tarat di sini, hari ini.
+Beliau berkata demikian ketika ditemui media dalam lawatan di Kampung Bitokan 2 di Dewan CR Asiang Gihep, Kpg Bitokan/Selampit (DUN Opar), di sini, hari ini.
 
-Roland turut menegaskan bahawa DBNA merupakan sebuah pertubuhan sosial bukan politik dan tidak terbabit dalam Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 mahupun sebarang kempen pilihan raya.
+Jelasnya, perancangan pembangunan lebih mudah dilaksanakan apabila wakil rakyat berada dalam blok kerajaan menerusi pelbagai program kerajaan.
 
-Katanya, pendirian itu turut termaktub dalam perlembagaan persatuan berkenaan.
+“Tempoh 5 tahun itu bukan tempoh yang singkat, kita boleh ketinggalan jauh dari sudut pembangunan. Memilih calon hendaklah berdasarkan rekod pembangunan yang telah dibawa bukan berasaskan emosi.
 
-“Jangan heret DBNA ke dalam arena politik kerana kita mempunyai pendirian bahawa persatuan ini tidak akan sekali-kali terlibat dalam politik,” katanya.
+“Kita tidak membenci pembangkang, pembangkang ad aitu sangat bagus menunjukkan semangat demokrasi tetapi kita juga harus melihat realitinya,” ujarnya.
 
-Beliau berkata, penglibatan mana-mana ahli DBNA dalam kegiatan politik merupakan hak demokrasi individu, namun perkara itu tidak bermakna persatuan berkenaan boleh dikaitkan dengan aktiviti politik mereka.
+DUN Opar menyaksikan pertembungan empat penjuru pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13 dengan GPS diwakili Billy Sujang, Parti Bansa Dayak Sarawak (PBDS), Bayang Teron, Parti Aspirasi Rakyat Sarawak (ASPIRASI) Jileng Kion dan Parti Tindakan Demokratik (DAP), Lim Nee Kon. – TVS
 
-Dalam pada itu, Roland menafikan tuduhan berkaitan prestasi lemah serta dakwaan penipuan terhadap DBNA, sambil menyifatkannya sebagai fitnah yang tidak sepatutnya dilemparkan.
-
-Beliau turut menggesa pihak yang bertanggungjawab supaya menghentikan kenyataan sedemikian dan berharap semua cawangan DBNA di seluruh Sarawak, termasuk di Kuala Lumpur, menyatakan pendirian terhadap tuduhan berkenaan.
-
-> 原文出處：[Roland kecam kenyataan jentera kempen PBDS terhadap DBNA - TVS](https://www.tvsarawak.my/2026/12/08/roland-kecam-kenyataan-jentera-kempen-pbds-terhadap-dbna/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[Willie Mongin jelaskan cabaran wakil rakyat di blok pembangkang - TVS](https://www.tvsarawak.my/2026/12/08/willie-mongin-jelaskan-cabaran-wakil-rakyat-di-blok-pembangkang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---

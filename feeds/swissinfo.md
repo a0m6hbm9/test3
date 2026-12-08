@@ -48,8 +48,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 伊朗虽然是天然气生产大国，却长期面临供暖用天然气短缺问题，过去几个冬季也曾呼吁商家暂停营业，以降低商家及公共设施的供暖需求。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 今年2月爆发的美伊战争加剧了天然气短缺问题。美国联手以色列发动空袭，击中了包括天然气设施在内的关键基础设施。
 
 政府发言人莫哈杰拉尼（Fatemeh Mohajerani）在国营电视台转播的记者会上表示：「鉴于流感蔓延，加上节省燃料的需要，明天，也就是星期三…是全国国定假日。」
@@ -86,8 +84,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 随着访日游客人数屡创新高，过度观光（overtourism）已成一大挑战。日本去年外国游客人数达4200万人次，并计画于2030年达到每年6000万人次的目标。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 京都作为热门旅游胜地，长期饱受交通壅塞与公车过度拥挤所苦，甚至经常导致当地居民无法上车。
 
 根据京都市政府说法，新制度将调整原本一律230日圆的公车成人票价：游客票价调涨至360日圆，当地居民则调降至200日圆。
@@ -113,6 +109,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社多伦多8日电） 加拿大总理卡尼（Mark Carney）领导的自由党今天进一步巩固对国会的掌控，成功翻转两个选区。不过，自由党在蒙特娄意外失利，显示当地选民对他气候政策的不安加深。
 
 卡尼接替民望低迷的杜鲁道（Justin Trudeau）出任总理，至今将近两年。而昨天加拿大举行的6席联邦国会议员补选，整体结果肯定自由党（Liberal Party）仍是加拿大的主导政党。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 自由党拿下魁北克省（Quebec）一个原本由主张分离的「魁人政团」（Bloc Quebecois）掌握的选区。
 
@@ -153,6 +151,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社阿迪斯阿贝巴8日电） 衣索比亚田径选手葛塞塞（Frehiwot Gesese）被发现身亡，成为东非田径界最新一起疑似女性遭杀害案件。
 
 20岁的葛塞塞专攻3000公尺障碍赛，曾代表衣索比亚赴秘鲁参加世界田径总会（World Athletics）U20世界田径锦标赛。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 近年来，东非已有多名女性运动员遭伴侣杀害，倡议人士表示，当地几乎未采取措施解决这个问题。
 
@@ -210,6 +210,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 如果另类选择党在后续几轮投票中，成功拿下位于前共产东德地区的萨克森-安哈特邦（Saxony-Anhalt）邦长职位，将是第二次世界大战以来，极右派首度在德国组成政府。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 另类选择党3个月前在当地邦议会选举大胜，但距离过半席次仍差3席。
 
 席格蒙德希望争取其他政党议员支持，助他出任邦长。
@@ -239,6 +241,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社杜哈8日电） 卡达今天表示，伊朗锁定卡达一艘液化天然气（LNG）运输船发动攻击，此举使情势危险升高。就在几天前，伊朗外交部长才在卡达首都杜哈（Doha）与卡达外长会面。
 
 卡达外交部表示：「卡达以最强烈措辞，谴责针对卡达天然气运输公司（Qatar Gas Transport Company）旗下LNG运输船乌姆沙拉尔号（Umm Salal）的攻击。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 卡达外交部并呼吁伊朗停止攻击邻国，声明补充道：「这起攻击危险地升高情势，并反映出违背睦邻原则、破坏缓和情势努力的鲁莽行事方式。」
 
@@ -296,6 +300,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 俄罗斯国营媒体引述不具名航空界消息人士报导，这架隶属于美国司法部的波音（Boeing）757飞机从拉脱维亚飞抵俄国首都莫斯科（Moscow）的伏努科沃机场（Vnukovo Airport），停留90分钟后，继续飞往圣彼得堡（Saint Petersburg）。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 同一架飞机6日曾在莫斯科短暂停留1小时，随后返回拉脱维亚首都里加（Riga）。
 
 官方并未公布关于这架飞机的消息，也未宣布有美国官员访俄。
@@ -326,6 +332,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 法新社导，另类选择党（AfD）若成功执政，将打破第二次世界大战后的禁忌，成为德国自1945年以来首个极右派政府。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 另类选择党3个月前赢得邦议会选举，但以些微差距未能取得过半席次。另类选择党候选人席格蒙德（Ulrich Siegmund）希望争取其他政党少数几名议员支持，助他登上邦长之位。
 
 德国总理梅尔茨（Friedrich Merz）一直竭力阻止旗下保守派基民盟（CDU）的邦议员倒戈，在不记名投票中支持反移民的另类选择党。
@@ -355,6 +363,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社华盛顿7日电） 美国官员今天表示，总统川普计划动用政府与TikTok达成的3亿美元（约新台币99亿元）庭外和解金，作为在华府兴建1座巨型拱门的经费。
 
 法新社报导，今年8月TikTok同意向美国联邦政府支付这笔款项，就遭控非法搜集儿童个人资料一案达成和解。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 曾是房地产开发商的川普（Donald Trump）正在美国首都推动多项兴建与整修工程，而根据「纽约时报」（The New York Times）报导，他计划动用这笔和解金来建造他构想以法国巴黎的凯旋门（Arc de Triomphe）为蓝本的1座纪念碑。
 
@@ -414,6 +424,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 此内容发布于 2026年07月01日 瑞士仍是全球人均财富最多的国家。据最新发布的《全球财富报告》统计，瑞士成年人人均持有财富910’382美元(约合人民币618万元)。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
@@ -457,6 +469,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 经济学家指出，全球经济之所以表现如此强劲，有多方面的原因。首先，许多国家目前正通过大规模的财政计划支持经济增长。美国预算赤字约占国内生产总值的8%便是例证；中国的预算赤字规模也与之相当。此外，在数据中心建设、能源供应等人工智能领域的投资热潮也为经济增长注入了活力。
 
 与此同时，能源供应的不确定性，也促使各方加大了对能源资源、运输能力和储能设施的投资。最后，市场对重大经济不确定性的适应能力也有所增强。相关新闻稿表示：“如今，即使出现新的负面消息，需求也不再立即崩塌。”
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
