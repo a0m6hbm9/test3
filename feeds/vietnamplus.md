@@ -36,11 +36,9 @@
 
 12月8日下午，越南外交部与有关部门和地方在河内联合举行第五届全球海外越南人大会开幕式。越共中央总书记、国家主席苏林出席并发表讲话，强调要为海外越南人参与国家建设发展创造更多机会，充分发挥侨胞的智慧、人才和资源优势。
 
-![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
+![研讨会现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXiqhYP_wt-DPv2DIOIrKuzYrQNSCpkPHdVt1-x1HtD-oY_xONSvgjodfuZbOb1nFwQhU8lcoFjfcFV2R9Lf3aERxbaKWXtYAxjpaHdCpRsw9Z9_1CYjoJ-15reBSKAnoGlEHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-hoi-thao-chia-se-kinh-nghiem-ve-tim-kiem-cuu-nan-tren-bien-9207470.jpg.avif&q=75)
 
-APEC 2027: 越南可成为组织区域合作议程的中等强国
-
-中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+12月8日下午，在河内举行的2026年第三届“越南海警与朋友们”交流活动框架内，越南海警举办了海上搜救经验分享研讨会。来自10个国家的海上执法力量，以及《亚洲地区反海盗和武装劫船合作协定》信息共享中心（ RECAAP -ISC ）、联合国毒品和犯罪问题办公室（UNODC）、日本国际协力机构（JICA）等国际组织的代表出席了研讨会。
 
 > 原文出處：[苏林总书记、国家主席：为海外越南人参与国家发展创造更多机会](https://zh.vietnamplus.vn/article-post272267.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

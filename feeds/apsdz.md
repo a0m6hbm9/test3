@@ -1,22 +1,22 @@
+## 共和国总统主持召开专题工作会议，研究贝沙尔省图米亚特铁精矿厂项目
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3ccd5441c7fe3c4b9fc11508e94acaa9.webp&q=75)
+
+共和国总统主持召开专题工作会议，研究贝沙尔省图米亚特铁精矿厂项目
+
+阿尔及尔——阿尔及利亚共和国总统府发布公报称，共和国总统阿卜杜勒马吉德·特本（Abdelmadjid Tebboune）先生于本周二主持召开了一场工作会议，专门研究在贝沙尔省建设图米亚特（Toumiat）铁精矿加工厂的项目。
+
+> 原文出處：[共和国总统主持召开专题工作会议，研究贝沙尔省图米亚特铁精矿厂项目](https://www.aps.dz/cn/presidence-news/mxex6hjy-共和国总统主持召开专题工作会议-研究贝沙尔省图米亚特铁精矿厂项目)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+
+
+---
 ## 共和国总统接见刚果碳氢化合物部长
 
-![圖片](https://www.aps.dz/cn/assets/article/519de51b7779c609d68289bc51a6272b.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F519de51b7779c609d68289bc51a6272b.webp&q=75)
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本（Abdelmadjid Tebboune）先生于本周二接见了刚果共和国碳氢化合物部长史蒂夫·桑普利斯·奥南加（Steve Simplice Onanga）先生，后者向其转交了刚果共和国总统的信函。
 
 > 原文出處：[共和国总统接见刚果碳氢化合物部长](https://www.aps.dz/cn/presidence-news/mxet6fex-共和国总统接见刚果碳氢化合物部长)｜授權：版權屬阿爾及利亞新聞社（APS）所有
-
-
----
-## 共和国总统向当选人员表示祝贺，并呼吁他们在履行职责时，始终将国家和公民置于核心位置
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F60332dce3bb340e6d084500d7924af1d.webp&q=75)
-
-共和国总统向当选人员表示祝贺，并呼吁他们在履行职责时，始终将国家和公民置于核心位置
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在其于星期日主持召开的部长会议上，向在去年11月28日地方选举中胜出的新当选人员表示祝贺，并呼吁他们在履行职责和开展工作时，始终将国家和公民置于核心位置。
-
-> 原文出處：[共和国总统向当选人员表示祝贺，并呼吁他们在履行职责时，始终将国家和公民置于核心位置](https://www.aps.dz/cn/presidence-news/mxd00n17-共和国总统向当选人员表示祝贺-并呼吁他们在履行职责时-始终将国家和公民置于核心位置)｜授權：版權屬阿爾及利亞新聞社（APS）所有
 
 
 ---
@@ -82,7 +82,7 @@
 ---
 ## 纳斯里接见透明度、预防和打击腐败高级权力机构代理主席
 
-![圖片](https://www.aps.dz/cn/assets/article/d1d267f68f78405d170f9b3c93a557ec.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd1d267f68f78405d170f9b3c93a557ec.webp&q=75)
 
 纳斯里接见透明度、预防和打击腐败高级权力机构代理主席
 
@@ -94,7 +94,7 @@
 ---
 ## 布菲代什女士出席在蒙罗维亚举行的非洲议会议长会议第四届大会
 
-![圖片](https://www.aps.dz/cn/assets/article/cb012b2045614da75d4267a98939747b.webp)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fcb012b2045614da75d4267a98939747b.webp&q=75)
 
 布菲代什女士出席在蒙罗维亚举行的非洲议会议长会议第四届大会
 

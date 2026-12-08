@@ -182,7 +182,7 @@ US President Donald Trump's warning comes as Republicans and Democrats continue 
 
 *2026-12-08*
 
-Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was "unacceptable." DW has the lastest.
+Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was "unacceptable."
 
 > 原文出處：[India news: Bangladesh claims Indian drones violated its airspace](https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 

@@ -1,3 +1,23 @@
+## Woolworths still reeling from cyber attack as online services remain shut down
+
+*2026-12-08｜Thomas Morgan and Eden  Regan*
+
+The website and rewards program of Australia's largest supermarket remain "temporarily unavailable" after its second cyber incident in under a week.
+
+> 原文出處：[Woolworths still reeling from cyber attack as online services remain shut down](https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## US Justice Department indicts CEO over alleged Nvidia chip smuggling
+
+*2026-12-08*
+
+The US Justice Department indicts a Chinese electronics executive working on behalf of Megaspeed, alleging they conspired with other businessmen to divert computer servers containing Nvidia's AI chips to China.
+
+> 原文出處：[US Justice Department indicts CEO over alleged Nvidia chip smuggling](https://www.abc.net.au/news/2026-12-09/us-megaspeed-indictment-chip-smuggling/107477716)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Trump's envoy to Israel hits out at settler violence in West Bank
 
 *2026-12-08｜Matthew Doran*
@@ -225,23 +245,3 @@ A defence lawyer has told a Supreme Court trial that her client did not murder w
 Robert Lumsden's alleged abusive behaviour continues to be discussed in the trial of former Gold Coast City councillor Ryan Bayldon-Lumsden, who pleaded not guilty to the murder of his stepfather in their family home in August 2023.
 
 > 原文出處：[Stepfather's alleged abuse a focus in murder trial of ex-councillor](https://www.abc.net.au/news/2026-12-08/ryan-bayldon-lumsden-murder-trial-day-two-ruth-katrina/107472040)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Hundreds of miners return home as colliery reopens after almost two years
-
-*2026-12-08｜Kelly Fuller*
-
-Hundreds of workers return to Tahmoor Colliery almost two years after operations were suspended, as its new owners set their sights on the Whyalla Steelworks.
-
-> 原文出處：[Hundreds of miners return home as colliery reopens after almost two years](https://www.abc.net.au/news/2026-12-08/tahmoor-coalmine-reopens-after-two-years/107475668)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Socceroos-Argentina clash in Perth sunk amid political row
-
-*2026-12-08｜Courtney Withers*
-
-Roger Cook says an opportunity to host a friendly between Argentina and the Socceroos in Perth "has now passed", partly blaming the Opposition for airing "negativity" and politicising the issue.
-
-> 原文出處：[Socceroos-Argentina clash in Perth sunk amid political row](https://www.abc.net.au/news/2026-12-08/potential-socceroos-argentina-game-in-perth-falls-through/107475152)｜授權：版權屬澳洲廣播公司（ABC）及公眾

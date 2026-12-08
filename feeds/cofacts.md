@@ -1,3 +1,23 @@
+## https://www.whatbrandonthinks.com/zh-TW/relationship?utm_source=meta&utm_medium=…
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.whatbrandonthinks.com/zh-TW/relationship?utm_source=meta&utm_medium=paid&utm_campaign=kong_launch_tw_01&utm_content=TW-01-T02&fbclid=IwdGRjcAWFHBFleHRuA2FlbQEwAHBkb2YFZmRpZBZRO_p_GjjfK4-gb1MouYWiCfa2Io0bYWRpZAGrOYqb7yIac3J0YwZhcHBfaWQKNjYyODU2ODM3OQABH53kqkOTgzY6FEHeEkflzHezmOQUUGsqPniZ-GXjg5aAeEolUr_KW2pm-w6n_aem_iSrA9VfP4kbvUrwRVCKedA&utm_id=120252882833890506&utm_term=120252882845120506
+
+> 原文出處：[https://www.whatbrandonthinks.com/zh-TW/relationship?utm_source=meta&utm_medium=…](https://cofacts.tw/article/1pps4c9byr184)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/fqpvMVCakzc?si=xS0RiYdW-kY8_oG5
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/fqpvMVCakzc?si=xS0RiYdW-kY8_oG5
+
+> 原文出處：[https://youtube.com/shorts/fqpvMVCakzc?si=xS0RiYdW-kY8_oG5](https://cofacts.tw/article/1n7ss6wfh7cvz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.facebook.com/share/v/1VcTvYY79E/
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1297,33 +1317,3 @@ https://wa.me/+601160907489
 請問有什麼事情嗎？
 
 > 原文出處：[請問有什麼事情嗎？](https://cofacts.tw/article/2o0f7xse4eb0d)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 您好，我是17-3住戶
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-您好，我是17-3住戶
-
-> 原文出處：[您好，我是17-3住戶](https://cofacts.tw/article/kivtpqvlmuvd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 轉傳                                                              【提醒大家防範】
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-轉傳 【提醒大家防範】
-
-今天我手機收到以前訂過的「吳媽媽水餃館」發來訂單簡訊，訂了1萬3千元的麵食產品，由於我們沒訂，所以提高警戒。
-
-這篇詐騙有兩個手法：
-
-1. 上面附了店家電話，誘你想澄清未訂時回撥：我用電腦去查該店家，電話不同。
-
-2. 文內最後附「刪除垃圾文件」，這招厲害，誘你點它刪除：我判斷那句文字底下暗藏網址，按了手機就會被控制。正確的刪除方式：跳出內容到上一層，點選該則簡訊，用手機本身的刪除功能去刪，不要用信內附的「刪除」。
-
-後來注意看這通簡訊的發出電話以 +855 88 開頭，查了一下：來自柬埔寨。
-
-> 原文出處：[轉傳                                                              【提醒大家防範】](https://cofacts.tw/article/141jma4wkeqac)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

@@ -132,7 +132,7 @@
 
 在霍尔木兹海峡以外，阿曼有多个主要港口，又长期采取中立政策，可为新加坡企业拓展中东市场提供较稳定的贸易和投资据点。
 
-![尚达曼：阿曼欲借鉴马六甲海峡经验 确保霍尔木兹海峡通行安排符合国际法](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c934f4dd083432fef0353a22c9920c5f6a91a44de229f6c42acebc622c213b1&q=70)
+![阿曼盼霍尔木兹借鉴马六甲海峡机制 尚达曼总统：新阿一致认同国际法重要性](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07fc766d42fa31c8ca1337e5297d868119b94096baebd747ed3ac69d9d84a6f0&q=50)
 
 ![中东局势升温仍选择返回阿曼 旅居阿曼16年新加坡家庭：当地生活让人安心](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbe873b141fdb9eee5c77cd86bd3c21be18999ec38ac76746dc057ee3edb3403&q=75)
 
@@ -1062,7 +1062,7 @@
 
 *2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75)
+![史密斯呼吁美国政府聘请更多具备人工智能安全专业知识的人才，以落实强制安全测试。 （路透社档案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bc15d8fbfcb95a2cca22021dbb6385eb129146ce1dfac56accc481028fb3704%3Fo%3Dzbimg%26oloc%3Dse&q=75)
 
 微软总裁布拉德·史密斯（Brad Smith）星期二（12月8日）呼吁美国通过立法，要求最先进的人工智能（AI）模型必须接受强制安全测试。他指出，仅靠自愿披露相关信息的要求并不足够。
 
@@ -1073,6 +1073,10 @@
 史密斯星期二在华盛顿发表演讲时说，美国国会应赋予行政部门旗下的机构法律权力，制定并强制执行安全标准，类似美国食品药物管理局（FDA）负责审查和批准药物的职能。
 
 这一建议与他过去对人工智能监管的主张一致。2023年，他曾呼吁成立一个新的政府机构，为人工智能领域制定监管规则，并负责监督人工智能模型的“发牌”制度。
+
+![盖茨警告AI安全风险 指不法分子滥用比AI失控更迫切](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a124c524015c724d3c1265d07face7cd50f860347501560e71d9d651fe172a8&q=75)
+
+![微软首席执行官呼吁针对先进AI建立“紧急制动”机制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fddcf450721f4ac25fefbf27f4a85d147306867bf4392dcbad16ba96b6700c8a9&q=75)
 
 史密斯呼吁美国政府介入人工智能领域之际，距离微软与其他科技公司联合呼吁全球机构尽快采用更先进的加密技术，仅过去数天。这些公司认为，人工智能对保护敏感信息的系统构成潜在威胁。
 

@@ -20,7 +20,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
-![VOGUE在聚光燈下](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff321%2Flive%2Ffb2c65b0-f2d6-11f1-b7a1-91c5c8f82ed0.jpg.webp&q=75)
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 
@@ -110,7 +110,7 @@ Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他�
 
 泰特在證詞中表示，他是大約與全球其他人在同一時間，透過媒體報導才得知黃仁勳與黃樂的婚外情。
 
-![VOGUE在聚光燈下](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff321%2Flive%2Ffb2c65b0-f2d6-11f1-b7a1-91c5c8f82ed0.jpg.webp&q=75)
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 在最新公布的逐字稿中，他表示：「那篇報導刊出那個星期五（10月30日），我正開車前往一個會議，而我和黃仁勳有過一次交流，他承認了這件事。」
 
@@ -166,8 +166,6 @@ Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他�
 
 《VOGUE》中國版編輯「辣堡」因公開大學生求職信引發爭議，輿論焦點迅速從個人失言，延伸至青年就業與社會階層問題。
 
-![VOGUE在聚光燈下](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff321%2Flive%2Ffb2c65b0-f2d6-11f1-b7a1-91c5c8f82ed0.jpg.webp&q=75)
-
 中國版《VOGUE服飾與美容》一名編輯，近日在社交媒體上公開一名大學生的求職郵件截圖，並配文「扶貧中」，在中國引發廣泛批評。
 
 涉事的編輯網名「辣堡」，事發後該雜誌表示她「已離職」，而雜誌中國版總編輯其後也公開道歉。
@@ -185,6 +183,8 @@ Nvidia（英偉達／輝達）首席律師表示，直到媒體報導後，他�
 「辣堡」將郵件截圖發佈在社交平台Threads上，並附上了自己對學生的兩次回覆。她在第一封回覆寫道：「你能做什麼呢？郵件裡既沒有簡歷也沒有體現你的能力：文字功底？你專業給你帶來的學術背景？」學生隨後在回信中附上簡歷，並多次為沒有簡述自己的背景道歉。
 
 此後，「辣堡」把這些回覆發佈到Instagram，配文三個字「扶貧中」。
+
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 其後，Threads上有網民開始批評她「高高在上」。她的發言被網友轉發至小紅書，招來了更多的批評。小紅書網友用「mean（刻薄）」來形容辣堡，質問「為什麼時尚行業的人一定要這麼說話」，還有人問「現在不想看辣堡瞧不起誰了，想看辣堡瞧得起誰」，更多人在問「給辣堡去信的同學你還好嗎？」。
 
@@ -478,7 +478,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 在橫店影視城負責素人短劇拍攝項目的張金泉導演記得，在今年國慶假期，僅明清宮一個區域，每天就要給來自中國各地的遊客拍攝上百部體驗式短劇，這意味著明清宮的7個取景地需要同時開工，每個待機導演需要拍攝15部以上。
 
-![VOGUE在聚光燈下](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff321%2Flive%2Ffb2c65b0-f2d6-11f1-b7a1-91c5c8f82ed0.jpg.webp&q=75)
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 「這還是我們只拍了提前預約的遊客的情況下，有些遊客想現場買票來玩，我們都拒絕了，真的拍不過來。」張金泉這樣說。
 
@@ -712,6 +712,8 @@ Scalp 導彈及其英國版本「風暴影」此前已由英國和法國提供�
 
 印度砸千億及高端人才拚晶片自主，工廠動工、補貼加碼，卻仍難追上台積電與三星的技術領先，專家表示。
 
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
+
 圖像來源， AFP via Getty Images
 
 印度正嘗試少數國家成功做到的事：幾乎從零開始建立半導體產業。
@@ -731,8 +733,6 @@ AI人工智慧競賽大幅提升對某些先進晶片的需求，這些晶片為
 圖像來源， AFP via Getty Images
 
 與此同時，印度的晶片製造業因數十年忽視而停滯——直到政府五年前啟動該使命，才帶來快速變化。
-
-![VOGUE在聚光燈下](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff321%2Flive%2Ffb2c65b0-f2d6-11f1-b7a1-91c5c8f82ed0.jpg.webp&q=75)
 
 根據券商傑富瑞（Jefferies）近期報告，印度的抱負已從「政策意圖」轉為「執行」。憑藉至少12座製造設施的200億美元投資，以及政府的大額財政補貼，印度已成功讓一座晶片製造廠動工。
 
