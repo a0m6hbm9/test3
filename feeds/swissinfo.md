@@ -1,3 +1,91 @@
+## 澳洲提告4名中资稀土投资人 疑违反外国投资法
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503710.jpg%3Fver%3Dbfae100c&q=75)
+
+（法新社雪梨7日电） 澳洲财政部长查默斯（Jim Chalmers）今天表示，他已对稀土矿商北方矿业（Northern Minerals）4名国际投资人提起法院诉讼，指控他们未遵守外国投资法。
+
+查默斯曾命令这些涉中资投资人，包括香港英德公司（Hong Kong Ying Tak Limited）、Real International Resources Limited、Qogir Trading & Service Co. Limited与 Chuanyou Cong（音译：丛川友），在7月前将所持北方矿业股份出售「予非其关联方人士」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+他在声明中表示：「在澳洲的外国投资人必须遵守澳洲法律。」
+
+北方矿业已将其布朗斯山脉（Browns Range）矿场定位为重稀土元素镝（dysprosium）与铽（terbium）的「未来非中国供应基石」，这两种元素对国防与数位科技皆至关重要。
+
+澳洲当局于5月向6名涉中资投资人发布出售令。这项在联邦法院提起的诉讼，将针对其中4名未遵从命令的投资人寻求裁罚。
+
+查默斯说：「我发布出售令，是为了因应收购北方矿业股份所带来的国家安全风险，北方矿业是一家重要的澳洲关键矿产公司。」
+
+自美国总统川普（Donald Trump）与澳洲总理艾班尼斯（Anthony Albanese）于2025年10月会面以来，北方矿业便一直与美国政府融资机构洽谈，但进展受到股东争议阻碍。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[澳洲提告4名中资稀土投资人 疑违反外国投资法](https://www.swissinfo.ch/chi/%e6%be%b3%e6%b4%b2%e6%8f%90%e5%91%8a4%e5%90%8d%e4%b8%ad%e8%b5%84%e7%a8%80%e5%9c%9f%e6%8a%95%e8%b5%84%e4%ba%ba-%e7%96%91%e8%bf%9d%e5%8f%8d%e5%a4%96%e5%9b%bd%e6%8a%95%e8%b5%84%e6%b3%95/92503723)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 澳洲公民涉嫌替中国搜集情报　雪梨落网
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503677.jpg%3Fver%3D47ba287d&q=75)
+
+（法新社雪梨8日电） 澳洲联邦警署今天表示，警方在雪梨中央商业区（CBD）逮捕一名涉嫌替中国情报机关搜集资讯的40岁男子。
+
+警方表示，这名男子是澳洲公民，涉嫌替中国国家安全部搜集情报。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+澳洲联邦警署将于稍后将召开记者会，说明案情。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[澳洲公民涉嫌替中国搜集情报　雪梨落网](https://www.swissinfo.ch/chi/%e6%be%b3%e6%b4%b2%e5%85%ac%e6%b0%91%e6%b6%89%e5%ab%8c%e6%9b%bf%e4%b8%ad%e5%9b%bd%e6%90%9c%e9%9b%86%e6%83%85%e6%8a%a5%e3%80%80%e9%9b%aa%e6%a2%a8%e8%90%bd%e7%bd%91/92503690)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 川普：美国政府若停摆　恐被迫从亚洲等地撤走美军
+
+*2026-12-07*
+
+川普：美国政府若停摆 恐被迫从亚洲等地撤走美军
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503600.jpg%3Fver%3D08b6c6c0&q=75)
+
+（法新社华盛顿7日电） 美国总统川普（Donald Trump）今天指出，若国会没能避免联邦政府在耶诞节期间停摆，将被迫撤走驻扎于亚洲和欧洲等地区的美军。 美国国会议员正忙于在11日期限前达成联邦政府经费的协议。
+
+川普于自家社群平台「真实社群」（Truth Social）发文写道：「如果民主党迫使政府关门，我们将被迫从亚洲、欧洲（包括乌克兰与北大西洋公约组织）、非洲及世界其他地区撤出我们的部队。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+他还表示：「除此之外，我们将无法提供任何进一步的对外援助，包括对乌克兰。」
+
+俄罗斯全面侵略乌克兰的战争期间，美国有派驻少数军事顾问到乌国，但并未在当地驻扎部队。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[川普：美国政府若停摆　恐被迫从亚洲等地撤走美军](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%ef%bc%9a%e7%be%8e%e5%9b%bd%e6%94%bf%e5%ba%9c%e8%8b%a5%e5%81%9c%e6%91%86%e3%80%80%e6%81%90%e8%a2%ab%e8%bf%ab%e4%bb%8e%e4%ba%9a%e6%b4%b2%e7%ad%89%e5%9c%b0%e6%92%a4%e8%b5%b0%e7%be%8e%e5%86%9b/92503613)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 德国外长呼吁中国 施压普丁来结束俄乌战争
 
 *2026-12-07*
@@ -68,8 +156,6 @@
 
 艾森科特（Gadi Eisenkot）昨天宣布，他已取得足够支持，可将新政府名单提交国会，以取代长期执政的总理尼坦雅胡（Benjamin Netanyahu）。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 早在以色列10月27日举行国会选举之前，尼坦雅胡便不断扬言将再次打击伊朗。选后尼坦雅胡领导的右翼阵营猛烈抨击艾森科特可能仰赖以色列国会中阿拉伯少数族裔议员的票数，来成功组阁执政。
 
 以色列看守国防部长卡兹（Israel Katz）在艾森科特宣布消息后，在社群媒体平台X发文写道：「艾森科特急着宣布『我已成功』，唯一目的就是要在以色列新政府组成之前，防止以美两国可能联手攻击伊朗。」
@@ -99,8 +185,6 @@
 （法新社贝鲁特6日电） 黎巴嫩政军组织「真主党」（Hezbollah）的支持者今天持续抗议黎巴嫩政府打压真主党，封锁通往首都贝鲁特机场的主要道路，无视总统奥恩呼吁避免让情势进一步升高。
 
 黎巴嫩国营媒体和真主党旗下媒体报导，这波动乱今天进入第6天，抗议民众以卡车、成堆瓦砾和燃烧的轮胎，阻断通往黎巴嫩唯一国际机场的主要公路。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 真主党旗下「玛纳电视台」（Al-Manar）报导，真主党籍国会议员哈山（Hussein Hajj Hassan）表示，不会撤出机场道路上的抗议行动，还说真主党正在「重新组织当地的抗议活动」。
 
@@ -233,6 +317,8 @@
 （法新社北京7日电） 美国纽约一名移民厨师在地铁上遭3名青少年攻击后伤重不治，中国今天敦促美方防范「歧视性」攻击。
 
 中国外交部发言人毛宁在记者会上表示，中方希望美国「采取切实有效措施，防止歧视性的暴力行为」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 42岁的厨师梁杰财11月25日在纽约被3名未成年人殴打后身亡，当地时间12月5日，纽约政界人士和大批市民在纽约举行大规模游行，呼吁为他伸张正义。
 
@@ -822,6 +908,8 @@
 
 法新社报导，伊朗法律并未明文禁止女性骑乘机车或速克达，但直到现在，驾照都只核发给男性。这使女性处于法律灰色地带，即使事故并非她们的过失，她们也经常被追究责任。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 官媒伊朗通讯社（IRNA）报导，伊朗警察首长拉丹（Ahmad-Reza Radan）今天指出，在法律中的矛盾之处解决后，「如今已不再有任何法律上的禁令」。
 
 他表示，女性只要遵守4项规定即可申请驾照，其中包括佩戴头巾。头巾是伊朗法律规定女性必须佩戴的服饰。
@@ -1110,6 +1198,8 @@
 
 法新社报导，哈山曾是陆军精神科医师，受到盖达组织（Al-Qaeda）启发，在胡德堡基地开枪扫射，造成13人死亡。胡德堡当时是美军部署至海外战区前的集结地点。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 美国陆军发布声明表示，56岁的哈山于美中部标准时间下午1时17分（格林威治时间19时17分）被宣告死亡。
 
 这起案件近期引发不少争议，起因是战争部长赫格塞斯（Pete Hegseth）史无前例地推动全程直播行刑过程，引发国内外反弹声浪，总统川普随后取消这项计画。
@@ -1202,6 +1292,8 @@
 
 英格兰东南部肯特郡（Kent）警方发布声明指出，中午接获通报，得知有2名男子搭乘小型船只横渡海峡时情况令人担忧。警消人员随后赶赴多佛港（Dover）西码头（Western Docks），确认两人皆已死亡，目前正与相关单位合作调查事发经过。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 根据法新社依据官方资料所作的统计，最新这起事故使今年因横渡英吉利海峡而丧命的人数增至至少32人。
 
 肯特郡警方昨天曾表示，这片海域发生涉及小型船只的事故，造成1名女童死亡。这名女童当时被直升机空运至医院抢救，但最终仍宣告不治。
@@ -1215,105 +1307,3 @@
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[英吉利海峡偷渡船事故　2男子丧命](https://www.swissinfo.ch/chi/%e8%8b%b1%e5%90%89%e5%88%a9%e6%b5%b7%e5%b3%a1%e5%81%b7%e6%b8%a1%e8%88%b9%e4%ba%8b%e6%95%85%e3%80%802%e7%94%b7%e5%ad%90%e4%b8%a7%e5%91%bd/92494121)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 委内瑞拉反对派领袖马查多车队遇袭 亲政府群众锁定记者砸车
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494049.jpg%3Fver%3D3a2c2232&q=75)
-
-（法新社瓜纳雷5日电） 工会表示，委内瑞拉反对派领袖马查多（Maria Corina Machado）今天率领数百人参加一场带有浓厚政治意味的宗教朝圣活动时，车队遭到支持政府人士投掷石块攻击。
-
-委内瑞拉全国新闻工作者工会在社群平台X发文表示，当地称为「查维斯派人士」（Chavista）的亲政府抗议群众，锁定车队中的国内外记者攻击，并破坏他们的车辆，所幸无人受伤。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-诺贝尔和平奖得主马查多在流亡10个月后返回委内瑞拉，当时正前往位于首都卡拉卡斯（Caracas）西南方约400公里处瓜纳雷（Guanare）的科罗莫托圣母国家朝圣大教堂（Basilica of the National Shrine of Our Lady of Coromoto），该圣母是委内瑞拉的主保圣人。
-
-约400名抗议群众聚集在朝圣大教堂旁的公园。弥撒期间，数十名查维斯派人士背对祭坛站立，以挑衅姿态面对挤满会场的反对派支持者。
-
-曾代表反对派参选总统的龚萨雷兹（Edmundo Gonzalez Urrutia）也在人群中。他流亡两年后，于3日返回委内瑞拉。
-
-马查多支持者许多人身穿白衣，在教堂外与一群抗议者对峙，高喊：「我是自愿来的，没有人付钱给我。」
-
-他们也高喊：「这个政府已经垮台，注定要垮台！打倒贪腐！」
-
-马查多今天稍晚在X发文表示，瓜纳雷发生的事件展现出「一个正在消逝的犯罪政权，以及一个正在崛起的新共和国」。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[委内瑞拉反对派领袖马查多车队遇袭 亲政府群众锁定记者砸车](https://www.swissinfo.ch/chi/%e5%a7%94%e5%86%85%e7%91%9e%e6%8b%89%e5%8f%8d%e5%af%b9%e6%b4%be%e9%a2%86%e8%a2%96%e9%a9%ac%e6%9f%a5%e5%a4%9a%e8%bd%a6%e9%98%9f%e9%81%87%e8%a2%ad-%e4%ba%b2%e6%94%bf%e5%ba%9c%e7%be%a4%e4%bc%97%e9%94%81%e5%ae%9a%e8%ae%b0%e8%80%85%e7%a0%b8%e8%bd%a6/92494062)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 印度动物园老虎脱逃　狙击手无人机逾200人搜捕
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494010.jpg%3Fver%3Df23ad553&q=75)
-
-（法新社新德里6日电） 印度官员及当地媒体表示，印度最南端的坦米尔那都邦（Tamil Nadu）已出动武装突击队、热显像无人机，甚至动用山羊，试图寻获一只逃出动物园围栏的老虎。
-
-坦米尔那都邦森林部长兰吉特库马（RV Ranjithkumar）表示，万达鲁尔动物园（Arignar Anna Zoological Park，又称Vandalur Zoo）昨天发现一只名为T37的老虎已不在笼舍内，当局「目前正全力搜寻这只失踪老虎的下落」。
-
-当地媒体报导，搜寻人员已在多处放置活山羊作为诱饵，并在部分区域洒血，试图引诱老虎现身。
-
-印度新闻信托社（Press Trust of India）报导，T37据报曾在坦米尔那都邦尼尔吉里（Nilgiri）地区两起不同事件中咬死两人，搜寻人员历经1个月行动，于9月将它捕获。
-
-此后，这只老虎一直受到圈养。印度野生动物官员认定，它的一颗犬齿受损，影响猎捕野生猎物的能力，因此不适合野放。
-
-「新印度快报」（The New Indian Express）报导，突击队与狙击手也已加入搜寻行动，动员人数超过200人。
-
-官员研判，这只老虎可能仍在动物园内，因为它的腿部受伤肿胀，可能难以翻越园区高墙与带刺铁丝围篱。
-
-坦米尔那都邦首席野生动物保育官拉吉库马（Rajkumar）告诉媒体：「无人机、麻醉枪及兽医团队均已就位。」
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[印度动物园老虎脱逃　狙击手无人机逾200人搜捕](https://www.swissinfo.ch/chi/%e5%8d%b0%e5%ba%a6%e5%8a%a8%e7%89%a9%e5%9b%ad%e8%80%81%e8%99%8e%e8%84%b1%e9%80%83%e3%80%80%e7%8b%99%e5%87%bb%e6%89%8b%e6%97%a0%e4%ba%ba%e6%9c%ba%e9%80%be200%e4%ba%ba%e6%90%9c%e6%8d%95/92494023)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 荷莫兹海峡再传袭击 伊朗称5艘油轮闯禁区遇袭起火
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494024.jpg%3Fver%3Ded7e7378&q=75)
-
-（法新社德黑兰5日电） 伊朗革命卫队（Revolutionary Guards）今天表示，5艘油轮据称在试图经由德黑兰视为禁区的航线、通过荷莫兹海峡运输原油时，遭爆炸攻击并起火。
-
-伊朗经常针对荷莫兹海峡（Strait of Hormuz）及周边海域的船只发动攻击，试图封锁商业航运。与此同时，美军则持续对伊朗港口实施报复性海上封锁。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-伊朗革命卫队海军在国营电视台播出的声明中表示：「5艘违规油轮因涉及多项违规行为，包括非法运输原油、使用未经授权的航线，以及将货物转运至大型船舶，遭到爆炸攻击并陷入猛烈火势。」
-
-这支伊朗军方的意识形态部队表示，这些油轮关闭定位系统，并取道荷莫兹海峡南部航线，在「该水道东段向超级油轮进行船对船货物转运时」遭到攻击。
-
-这项声明发布前，海事安全机构表示，今天稍早一艘油轮在阿拉伯联合大公国外海遇袭起火，另有两艘船只前一天在同一海域遭到攻击。
-
-英国海事贸易行动办公室（UKMTO）表示，阿曼湾今天凌晨有一艘船遭「不明投射物」击中并引发大火，目前火势已经扑灭。
-
-该机构指出：「所有船员均安全，且已确认全员下落，目前尚未接获环境受影响的通报。」
-
-根据海事安全公司Vanguard，这艘悬挂印度国旗的船只当时停泊在阿联城市富查伊哈（Fujairah）以东约33公里处。
-
-自中东战争爆发以来，富查伊哈因其港口能够绕开荷姆兹海峡而日益具备战略重要性。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[荷莫兹海峡再传袭击 伊朗称5艘油轮闯禁区遇袭起火](https://www.swissinfo.ch/chi/%e8%8d%b7%e8%8e%ab%e5%85%b9%e6%b5%b7%e5%b3%a1%e5%86%8d%e4%bc%a0%e8%a2%ad%e5%87%bb-%e4%bc%8a%e6%9c%97%e7%a7%b05%e8%89%98%e6%b2%b9%e8%bd%ae%e9%97%af%e7%a6%81%e5%8c%ba%e9%81%87%e8%a2%ad%e8%b5%b7%e7%81%ab/92494037)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

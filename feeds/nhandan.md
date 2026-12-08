@@ -320,11 +320,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hJDVx8aaZSwv50PnEkSY5nqYg5qkzps_kqBeYaZwRJkw%2F512singgapo.jpg.webp&q=75)
 
-2026年12月07日星期一 23:12
+2026年12月07日星期一 05:54
 
-越南政府总理黎明兴会见新加坡国会议长谢健平
-
-越南政府总理黎明兴12月7日下午在河内会见正对越南进行正式访问的新加坡国会议长谢健平。
+在对越南进行正式访问期间，12月6日下午，捷克共和国总理安德烈·巴比什参观河内古街，走访首都中心区的著名景点，体验当地特色文化。
 
 > 原文出處：[夯实越新全面战略伙伴关系的政治和法律基础](https://cn.nhandan.vn/article-post163836.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -532,11 +530,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月04日星期五 23:11
+2026年12月07日星期一 22:14
 
-越共中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
-
-12月4日晚，主题为“启迪科学，创造繁荣”的2026年VinFuture全球科技奖颁奖典礼在河内还剑湖剧院举行，旨在表彰推动知识进步、助力解决人类重大挑战的杰出科学成就。越共中央总书记、国家主席苏林出席典礼。
+数字化转型和人工智能正在为艺术教学开辟新途径，同时也对课程改革、培养方式创新和人才队伍建设提出了新的要求。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -582,11 +578,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年12月07日星期一 13:34
+2026年11月19日星期四 09:09
 
-从ISOM到APEC 2027：拓展嘉莱省合作与发展新空间
+社论：越南与阿塞拜疆战略伙伴关系的重要里程碑
 
-2027年亚太经合组织（APEC）非正式高官会（ISOM）将在嘉莱省举行，标志着2027 APEC越南年的开端。值此机会，越通社记者对越共中央委员、嘉莱省委副书记、省人民委员会主席范英俊进行了采访。
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人的邀请，阿塞拜疆共和国总统伊利哈姆·阿利耶夫及夫人于11月19日至21日对越南进行正式访问。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -626,15 +622,11 @@
 
 *2026-11-17*
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH06o48YBrptvJdgyX5GzpfuHPbjSd4WyWrkXxK7GA3Yw%2Fvideoframe-1201.png.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -682,9 +674,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGyC5o4UuGcPDP1mJgGffPb45v8mTRNo4kf2WHw_Z0t-Q%2Fvideoframe-48606.png.webp&q=75)
 
-2026年11月09日星期一 18:09
+2026年11月04日星期三 20:45
 
-捷克民众在2026—2027年圣诞节和新年假期期间前往远途目的地旅游的需求持续增长，其中，越南、泰国和桑给巴尔日益受到关注。值得注意的是，前往河内的航班受到的关注度同比增长47%。
+岘港市：越南唯一城市入选2027年'全球最佳目的地'榜单
+
+知名旅游指南《孤独星球》（Lonely Planet）近日将越南岘港市列入2027年最佳旅行目的地（Best in Travel 2027）榜单，并将其推介为山海风光、独特文化与精美美食交相辉映的理想目的地。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -698,9 +692,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULsjZv7NpjH_j9igkhCbKh2-ry1-kH16be-8fDOypnOBHWezJBpZr_4m8Np3BCfgCgn-oJDRa8DENpxTrjPgc-6%2F704154-7fe2fc7c7a464274a8caaf4c17b93056.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】](https://cn.nhandan.vn/article-post162042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -934,11 +930,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqW7qxnBB3dpMO5Mrn0BmCvagAx4Hwl2eFU3gaqYfcCciBgKl8RaQ3F0fBYquRWzhheX4ksIpd5msWgn8BJu8R90dMimEn_qYGTx9VZsLvWbJdWqTktBlXM_aTDIScNhkfsXtZO9ogFxJwPIZFiWr_X%2Fpotal-80-nam-hien-phap-viet-nam-thuong-ton-hien-phap-phap-luat-trong-ky-nguyen-moi-stand.jpg.webp&q=75)
 
-2026年06月04日星期四 20:14
+2026年05月14日星期四 20:36
 
-越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
+“胡志明主席号召全国抗战80周年”专题展览在义安省举行
 
-值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
+专题展览“胡志明主席号召全国抗战80周年”（1946年12月19日－2026年12月19日）将于5月19日至23日在义安－义静苏维埃博物馆举行。这是2026年莲花村文化节框架内的一项活动。
 
 > 原文出處：[越共中央总书记、国际主席苏林：尊崇宪法和法律——推动国家发展的建设性动力](https://cn.nhandan.vn/article-post162459.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

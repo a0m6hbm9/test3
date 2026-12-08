@@ -1,3 +1,13 @@
+## 【醫家等你call】白內障何時需要做手術？
+
+*2026-12-08*
+
+白內障是常見的眼睛疾病，患者會因為眼睛內的晶狀體逐漸混濁，導致視力模糊，影響日常生活。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【醫家等你call】白內障何時需要做手術？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/talkback-cataract/4vou7bsz2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩
 
 *2026-12-08*
@@ -985,13 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 比較使用水培和土壤耕種的方式，哪種會令植物生長得更快、更健康？ #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[水耕栽培與土壤耕種哪種更優勝？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/which-plants-can-be-grown-both-hydroponically-and-in-soil/ans5lasdd)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 微軟全球大故障揭系統漏洞 高層發「紅色警報」全面檢討
-
-*2026-11-25*
-
-微軟高層向員工發出最高級別的「紅色警報」(Code Red) ，要求全面檢討系統。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[微軟全球大故障揭系統漏洞 高層發「紅色警報」全面檢討](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/microsoft-issues-code-red-after-global-outage-exposes-system-vulnerabilities/aeswpazbn)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

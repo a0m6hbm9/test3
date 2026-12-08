@@ -582,7 +582,7 @@ Donald Trump warned that if the federal government shuts down, the United States
 
 
 ---
-## 英伟达总法律顾问：审核超速国际时没发现异常
+## 英伟达总法律顾问：审核超速国际时未发现任何危险信号
 
 *2026-12-08*
 
@@ -602,13 +602,13 @@ Donald Trump warned that if the federal government shuts down, the United States
 
 当被问及是否知道超速国际把英伟达晶片转运到中国时，泰特回应说，他至今都不清楚此事，没有人对晶片被转运一事提出质疑。
 
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
+
 ![美国司法部长：无证据显示黄仁勋或英伟达犯罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F1796622322-image.jpg%3Fitok%3DT56mOoQF&q=75)
 
 ![涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
 
-![美司法部长：无证据指英伟达或黄仁勋涉刑事罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-03t173906z_1813827766_rc2h0pa2koty_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3Deu3tNOmJ&q=75)
-
-> 原文出處：[英伟达总法律顾问：审核超速国际时没发现异常](https://www.8world.com/world/nvidia-jensen-huang-3363216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[英伟达总法律顾问：审核超速国际时未发现任何危险信号](https://www.8world.com/world/nvidia-jensen-huang-3363216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1708,6 +1708,70 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 
 ---
+## NONO入狱后，朱海君被目击现身旗山天后宫
+
+*2026-12-08*
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
+
+3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_angel-chu-spotted-at-qishan-tianhou-temple-after-nono-imprisonment.jpeg%3Fitok%3DOL63-3tN&q=75)
+
+After NONO was jailed, Ange Chu spotted at Qishan Tianhou Temple
+
+Angel Chu was recently seen at Qishan Tianhou Temple in Kaohsiung as a goodwill ambassador for the Golden Tiger Lord Association, suggesting she is gradually resuming public appearances after the controversy. People at the scene said she looked noticeably slimmer than before, but appeared to be in stable condition. She remained warm in front of cameras, smiling and proactively interacting with others. Chu had earlier cut back on entertainment work and also ended her 14-year collaboration with Haoji Records; since the start of this year, she has gradually returned to the spotlight and taken part in different programmes.
+
+朱海君近日现身高雄旗山天后宫，担任金虎爷会亲善大使，显示她在风波后正逐步恢复公开活动。
+
+现场民众指出，朱海君比过去消瘦不少，但气色稳定，面对镜头仍亲切微笑、主动互动。
+
+朱海君早前一度减少演艺工作，也结束与豪记唱片长达14年的合作；今年起已陆续回归幕前，参与不同节目。
+
+（综合讯）老公NONO性侵案罪成入狱，金曲台语歌后朱海君近期也逐渐重返演艺圈，近日现身高雄旗山天后宫，担任金虎爷会亲善大使。
+
+有民众在现场巧遇朱海君，发现她比过去明显消瘦许多，但气色不错，面对镜头仍亲切微笑、比赞。
+
+照片曝光后，网友纷纷留言表示心疼，也赞赏她亲民、坚强。
+
+朱海君过去曾减少演艺活动，并结束与豪记唱片长达14年的合作关系。今年开始逐渐恢复幕前工作，重新参与各类节目。
+
+NONO刚入狱，另涉性侵女员工、猥亵粉丝案 二审仍判无罪
+
+![NONO刚入狱，另涉性侵女员工、猥亵粉丝案 二审仍判无罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F23%2F20260423_ent_nono.jpg%3Fitok%3DUnL-p8dC&q=75)
+
+NONO性侵未遂案上诉遭驳回，确定入狱服刑2年半！检方启动防逃机制
+
+![NONO性侵未遂案上诉遭驳回，确定入狱服刑2年半！检方启动防逃机制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_nono.jpg%3Fitok%3Dlrl2OLBS&q=75)
+
+被爆和NONO离婚，朱海君身边牵手的“护花使者”是谁？
+
+![被爆和NONO离婚，朱海君身边牵手的“护花使者”是谁？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F21%2F20260421_ent_angel-chu_01.jpg%3Fitok%3DCluq5e3F&q=75)
+
+被传和NONO离婚，朱海君暴瘦演出躲媒体！陈凯伦：大家都听说了
+
+![被传和NONO离婚，朱海君暴瘦演出躲媒体！陈凯伦：大家都听说了](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F11%2F20260411_ent_angel-chu.jpg%3Fitok%3DTlRulg7g&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[NONO入狱后，朱海君被目击现身旗山天后宫](https://www.8world.com/e-news/angel-chu-spotted-at-qishan-tianhou-temple-after-nono-imprisonment-3363241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
 
 *2026-12-08*
@@ -2018,54 +2082,6 @@ B. 算了，没带就没带吧！反正没有十万火急的大事，既来之�
 
 
 ---
-## 把优质狗粮当一餐 “Human-grade”宠物食品真的可以安心吃？
-
-*2026-12-07*
-
-一名新加坡女生为了支持同学创业，竟把狗粮当成晚餐，还一口气吃光两包！她将同学研发的三文鱼鳕鱼味和鸭肉味“人类级别”（Human-grade）湿狗粮解冻、加味精加热后当正餐享用。“Human-grade”这个标签通常仅代表“原料达到人类食用级别”，并不意味着整款产品的营养配方、加工杀菌与监管标准都符合人类食品规范。偶尔出于好奇尝一两口未必伤身，但若当成正餐长期食用，健康隐患可不小。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_01.jpg%3Fitok%3DerFyK5qx&q=75)
-
-一名新加坡女生为了支持同学创业，竟把狗粮当成晚餐，还一口气吃光两包！
-
-她将同学研发的三文鱼鳕鱼味和鸭肉味“人类级别”（Human-grade）湿狗粮解冻、加味精加热后当正餐享用。
-
-“Human-grade”这个标签通常仅代表“原料达到人类食用级别”，并不意味着整款产品的营养配方、加工杀菌与监管标准都符合人类食品规范。偶尔出于好奇尝一两口未必伤身，但若当成正餐长期食用，健康隐患可不小。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_03.jpg%3Fitok%3DecPxrsxj&q=75)
-
-猫狗与人类的生理代谢截然不同，狗粮配方专为动物打造，若人类长期照单全收，容易引发以下失衡：
-
-脂溶性维生素过量：部分狗粮会强化维生素A和D，人类过量摄取会在体内累积，长期恐导致肝脏损伤、骨骼疼痛及高钙血症。
-
-高蛋白与高嘌呤负担：动物蛋白、内脏与肉粉比例偏高，长期大量食用会加重代谢负担，推高尿酸、痛风及结石风险。
-
-缺乏纤维与维生素C：狗粮无法提供人体必需的膳食纤维与植物营养素，长期代餐容易引发营养不良及便秘。
-
-该名女生在视频中先解冻再开火加热，虽能降低部分微生物风险，却未必能完全消除隐患。宠物食品与人类食品的加工、包装及储运标准不同，尤其是生肉、冻干或未经充分杀菌的产品，较易潜藏沙门氏菌、大肠杆菌及李斯特菌。若解冻温控不当或加热不彻底，轻则腹痛、腹泻、呕吐，重则引发严重感染。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_02.jpg%3Fitok%3DDOTSJ3jH&q=70)
-
-为补充钙质与矿物质，狗粮常添加骨粉、软骨及特定内脏，此外不少湿粮为提升适口性，钠和脂肪含量也偏高。这些成分未必有毒，但若处理与加工未达人类食用级标准，未磨细的骨骼碎片可能划伤消化道，而长期高油高钠饮食，更会对血压与心血管造成负担。
-
-说到底，“原料可给人吃”与“成品适合人吃”完全是两回事。若真把狗粮当成日常蛋白质来源或平价代餐，可就是拿自己的健康开玩笑了！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[把优质狗粮当一餐 “Human-grade”宠物食品真的可以安心吃？](https://www.8world.com/bodysos/is-human-grade-et-food-really-safe-for-humans-3362821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
 
 *2026-12-07*
@@ -2113,76 +2129,6 @@ B. 算了，没带就没带吧！反正没有十万火急的大事，既来之�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！](https://www.8world.com/music/jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-3362461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 玄彬、孙艺真东京约会被偶遇，夫妻真实日常藏不住！
-
-*2026-12-07*
-
-4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
-
-没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
-
-3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_hyun_bin_son_yejin_01.png%3Fitok%3DzpsNMHh5&q=75)
-
-Hyun Bin and Son Ye-jin spotted on a date in Tokyo, their real-life married routine on full display
-
-Son Ye-jin and Hyun Bin were recently spotted by netizens outside a 100-yen shop in Tokyo, Japan. They did not make any effort to hide themselves and were seen strolling naturally along the street, sparking discussion after their off-screen dynamic as a married couple was revealed. The pair were also photographed in Tokyo in September this year travelling with their son, with Son Ye-jin ordering food while Hyun Bin watched over the baby stroller, showing a warm family routine for the trio. Beyond Tokyo, Hyun Bin, Son Ye-jin and their family have also been spotted holidaying in Los Angeles and Okinawa. In an earlier interview, Son Ye-jin said she would ask people to delete photos of her child to protect her son's privacy.
-
-孙艺真、玄彬近日被网友目击现身日本东京百元商店前，未刻意遮掩，在街头自然散步，夫妻私下状态曝光后引发讨论。
-
-两人今年9月也曾在东京被拍到带着儿子出行，孙艺真点餐、玄彬照看婴儿推车，一家三口日常温馨。
-
-除东京外，玄彬、孙艺真一家也曾被目击在美国洛杉矶及冲绳旅游；孙艺真早前受访提到，会要求偷拍者删除孩子照片，保护儿子隐私。
-
-（综合讯）韩国人气夫妻档孙艺真、玄彬婚后生活备受关注，时常被目击到一同外出约会的两人，如今又被网友直击现身日本东京百元商店前，没有刻意戴口罩遮脸，大方在街头散步，难得的私下模样曝光后，立刻引起讨论。
-
-照片中，玄彬将墨镜架在头顶，低着头滑手机，孙艺真则穿着厚外套、戴上帽子站在对面，互动自然。事实上，夫妻俩今年9月也曾在东京被捕获，当时孙艺真正在点餐，玄彬则在后方扶着儿子的婴儿推车等待，一家三口的日常画面相当温馨。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_hyun_bin_son_yejin_02.jpeg%3Fitok%3DmCZTW_Vd&q=75)
-
-除了日本东京，玄彬、孙艺真一家三口过去也曾被目击在美国洛杉矶及冲绳旅游。更有目击网友大赞孩子漂亮得像AI合成，直呼是自己这辈子见过最漂亮的孩子。对于儿子遭到偷拍，孙艺真先前受访时也坦言，经常有人趁机拍摄一家人的照片，因此会上前请对方删除，并表示：“拍到我们倒是没办法，但孩子现在还是有点不一样吧”，相当注重儿子的隐私。
-
-玄彬、孙艺真夫妻同场不同框！青龙奖颁奖礼各自携“前任”亮相掀回忆杀
-
-![玄彬、孙艺真夫妻同场不同框！青龙奖颁奖礼各自携“前任”亮相掀回忆杀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_hyun-bin-son-yejin.jpg%3Fitok%3DgwJWyW9Q&q=75)
-
-青龙奖夫妻合体！孙艺真甜喊玄彬“我老公” 感叹：以后还有可能再发生这种事吗
-
-![青龙奖夫妻合体！孙艺真甜喊玄彬“我老公” 感叹：以后还有可能再发生这种事吗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_son-ye-jin-hyun-bin-1.jpg%3Fitok%3Dgh-dwtJu&q=75)
-
-玄彬、孙艺真青龙奖再同台！打手印仪式预告典礼高潮
-
-![玄彬、孙艺真青龙奖再同台！打手印仪式预告典礼高潮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F20261027_ent_hyun-bin-son-ye-jin-1.jpg%3Fitok%3DMkytNxpT&q=75)
-
-孙艺真婚后首演19禁诱惑池昌旭！放闪亲揭老公玄彬的反应
-
-![孙艺真婚后首演19禁诱惑池昌旭！放闪亲揭老公玄彬的反应](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F30%2F20260930_ent_son-ye-jin-1.jpg%3Fitok%3D3m_JR6X4&q=75)
-
-玄彬背后“怒瞪”孙艺真、池昌旭？她逗趣留言笑翻网友
-
-![玄彬背后“怒瞪”孙艺真、池昌旭？她逗趣留言笑翻网友](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F23%2F20260923_ent_hyun_bin_son_yejin_01.jpg%3Fitok%3DSmen5vng&q=75)
-
-![孙艺真在家育儿累垮！玄彬私下陪练戏超甜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F23%2F20250923_ent_son-ye-jin_01.jpg%3Fitok%3D7neEfRS7&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[玄彬、孙艺真东京约会被偶遇，夫妻真实日常藏不住！](https://www.8world.com/jk-zone/hyun-bin-son-yejin-3362746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2477,6 +2423,54 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[海南宝剩余三间餐馆全关？樟宜机场过境区咖啡吐司店照常营业](https://www.8world.com/food/the-hainan-story-closes-remaining-restaurants-3360371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 把优质狗粮当一餐 “Human-grade”宠物食品真的可以安心吃？
+
+*2026-12-07*
+
+一名新加坡女生为了支持同学创业，竟把狗粮当成晚餐，还一口气吃光两包！她将同学研发的三文鱼鳕鱼味和鸭肉味“人类级别”（Human-grade）湿狗粮解冻、加味精加热后当正餐享用。“Human-grade”这个标签通常仅代表“原料达到人类食用级别”，并不意味着整款产品的营养配方、加工杀菌与监管标准都符合人类食品规范。偶尔出于好奇尝一两口未必伤身，但若当成正餐长期食用，健康隐患可不小。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_01.jpg%3Fitok%3DerFyK5qx&q=75)
+
+一名新加坡女生为了支持同学创业，竟把狗粮当成晚餐，还一口气吃光两包！
+
+她将同学研发的三文鱼鳕鱼味和鸭肉味“人类级别”（Human-grade）湿狗粮解冻、加味精加热后当正餐享用。
+
+“Human-grade”这个标签通常仅代表“原料达到人类食用级别”，并不意味着整款产品的营养配方、加工杀菌与监管标准都符合人类食品规范。偶尔出于好奇尝一两口未必伤身，但若当成正餐长期食用，健康隐患可不小。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_03.jpg%3Fitok%3DecPxrsxj&q=75)
+
+猫狗与人类的生理代谢截然不同，狗粮配方专为动物打造，若人类长期照单全收，容易引发以下失衡：
+
+脂溶性维生素过量：部分狗粮会强化维生素A和D，人类过量摄取会在体内累积，长期恐导致肝脏损伤、骨骼疼痛及高钙血症。
+
+高蛋白与高嘌呤负担：动物蛋白、内脏与肉粉比例偏高，长期大量食用会加重代谢负担，推高尿酸、痛风及结石风险。
+
+缺乏纤维与维生素C：狗粮无法提供人体必需的膳食纤维与植物营养素，长期代餐容易引发营养不良及便秘。
+
+该名女生在视频中先解冻再开火加热，虽能降低部分微生物风险，却未必能完全消除隐患。宠物食品与人类食品的加工、包装及储运标准不同，尤其是生肉、冻干或未经充分杀菌的产品，较易潜藏沙门氏菌、大肠杆菌及李斯特菌。若解冻温控不当或加热不彻底，轻则腹痛、腹泻、呕吐，重则引发严重感染。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_02.jpg%3Fitok%3DDOTSJ3jH&q=70)
+
+为补充钙质与矿物质，狗粮常添加骨粉、软骨及特定内脏，此外不少湿粮为提升适口性，钠和脂肪含量也偏高。这些成分未必有毒，但若处理与加工未达人类食用级标准，未磨细的骨骼碎片可能划伤消化道，而长期高油高钠饮食，更会对血压与心血管造成负担。
+
+说到底，“原料可给人吃”与“成品适合人吃”完全是两回事。若真把狗粮当成日常蛋白质来源或平价代餐，可就是拿自己的健康开玩笑了！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[把优质狗粮当一餐 “Human-grade”宠物食品真的可以安心吃？](https://www.8world.com/bodysos/is-human-grade-et-food-really-safe-for-humans-3362821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

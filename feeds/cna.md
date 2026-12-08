@@ -20,6 +20,10 @@
 
 張峻陣營強調，花蓮縣選委會一再宣稱已做足萬全準備，實際驗票卻是狀況百出，讓人深感遺憾與不解。選務公正性攸關民主根基，絕非單純的行政疏忽可以一筆帶過，再次呼籲檢調機關與監察單位主動徹查所有異常環節，還給花蓮鄉親經得起檢驗、公正清白的選舉。（編輯：陳清芳）1151208
 
+![花蓮地院持續進行花蓮縣長選舉重新計票作業，2個工作天共完成111票箱查驗，重新計票過程中，發現部分選務資料及選票封存情形有異。（民眾提供）中央社記者李先鳳傳真 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1384x900_wmkn_0_C20261208000004.jpg&q=75)
+
+![花蓮地院持續進行花蓮縣長選舉重新計票作業，2個工作天共完成111票箱查驗，並發現多項選務異常情形。圖為開票當日，各鄉公所彌封選票箱送達縣選委會，警方戒護。中央社記者李先鳳攝 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1071x900_wmky_0_C20261208000005.jpg&q=75)
+
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
@@ -310,6 +314,78 @@
 
 
 ---
+## 國安基金：全力維持台股穩定　沒有縮手情形 | 證券 | 中央社 CNA
+
+*2026-12-08*
+
+![美股持續重挫影響，台股受到波及，市場關注國安基金動態。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261123%2F2000x1333_wmky_76534281095378_202610060009000000.jpg&q=75)
+
+（中央社記者 呂晏慈 台北8日電）市場關注國安基金進場護盤穩定台股動態，國安基金今天表示，受到美股持續重挫影響，台股受到波及，仍會全力維持股市穩定，並無媒體報導「縮手」等情形。
+
+國安基金自11月6日召開臨時委員會議，授權執行秘書執行市場安定任務後，已進場展開護盤。媒體今日觀察券商動向指出，估已動用近新台幣2000億元資金穩盤，且隨選後台股回穩，國安基金縮手。
+
+對此，國安基金今天告訴中央社，持續關注美股及國際局勢變化，近期美股仍持續重挫，台股當然就比較辛苦一點，會受到波及，國安基金仍會全力維持股市穩定，並沒有「縮手」等情形。
+
+至於目前護盤金額是否已逼近法定向銀行借款的2000億元上限，國安基金說明，由於仍在護盤期間，無法說明目前已動用多少金額穩盤。
+
+對於國安基金執行安定金融市場任務情形，國安基金循例將於委員會議決議停止執行安定市場任務後，公布護盤期間的處分持股淨現金收入、買入股票成本、買賣股票處分淨利等資訊，以及相關政策效果。（編輯：張均懋）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[國安基金：全力維持台股穩定　沒有縮手情形 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080032.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 珠海航展開幕  美俄伊軍官到場觀摩 | 兩岸 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社記者 張謙 香港8日電）第16屆中國國際航空航天博覽會昨天在廣東珠海開幕，據報導，美國、俄羅斯和伊朗等國都有派遣軍官到場觀摩。
+
+星島日報今天在報導中表示，外軍出席陣容成為這次航展的焦點，根據外電，在五角大樓任職的美國空軍准將克拉克（Tad Clark）與數名身穿軍裝的美國空軍軍官現身珠海航展。
+
+據指出，克拉克擔任區域事務主管，負責與外國航空及太空武官交流，並監督約3600項、總值近2750億美元的對外軍售項目。
+
+此外，俄羅斯、伊朗、土耳其、印尼及秘魯等國家的軍事代表也到場觀摩。
+
+綜合陸媒近日的報導，這次航展展出了中國最新武器裝備，有匿蹤戰機殲-35A、殲-20A、運-20B、無人機攻擊-12、飛彈紅旗-19，以及萬噸級的055型驅逐艦。
+
+去年5月在印巴空戰中「成名」的中國殲10CE（殲10C外貿版），也是本屆航展的焦點。據報導，多國軍方人員前往航展參觀這架戰機。（編輯：周慧盈）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[珠海航展開幕  美俄伊軍官到場觀摩 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612080033.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 南非線上海關申報表錯列中國台灣　外交部抗議、要求更正【獨家】 | 政治 | 中央社 CNA
 
 *2026-12-08*
@@ -393,6 +469,8 @@
 ## 輝達醜聞延燒　美國會擬推3法案加嚴對中晶片管制 | 國際 | 中央社 CNA
 
 *2026-12-08*
+
+![圖為輝達企業標誌。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261027%2F800x600_wmky_780822136271_0.jpg&q=60)
 
 （中央社華盛頓7日綜合外電報導）在輝達（Nvidia）桃色醜聞與間諜疑雲推波助瀾下，美國聯邦國會議員本週研議通過3項法案，進一步限制中國取得先進半導體，此舉恐再度引發美中貿易摩擦。
 
@@ -485,116 +563,6 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[新台幣開盤貶0.2分　為32.957元 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080026.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 台股早盤跌642點滑落至38243點　買盤進場跌勢收歛 | 證券 | 中央社 CNA
-
-*2026-12-08*
-
-台股早盤跌642點滑落至38243點 買盤進場跌勢收歛
-
-![台股8日走弱，早盤最低下跌642點，而後在買盤進場下，跌勢收歛。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F2000x1333_wmky_62423294893610_202611250104000000.jpg&q=75)
-
-台股8日走弱，早盤最低下跌642點，而後在買盤進場下，跌勢收歛。（中央社檔案照片）
-
-（中央社記者台北8日電）美股主要指數全面收跌，與台股連動性高的費城半導體指數下挫370.64點，跌幅達3.96%。台指期夜盤下跌377點，台股今天同步走弱，早盤最低下跌642點，滑落至38243點，而後在買盤進場下，跌勢收歛至平盤附近。
-
-台積電美國存託憑證（ADR）下跌4.91%，台積電今天早盤下跌35元，滑落至2105元，市值降至新台幣54.58兆元，影響大盤約277點。
-
-其餘電子權值股台達電、鴻海、日月光投控等紛紛走跌，影響電子類股指數下跌逾1%。傳統產業股漲跌互見，玻璃類股指數下挫逾4%，塑膠類股指數下跌逾1%，表現相對疲弱。（編輯：張均懋）1151208
-
-AI交易再承壓 美國股市收低、費半指數下挫近4%
-
-AI需求變數未影響擴廠步調 經部：將續助廠商尋地
-
-日本訂單挹注 望隼11月營收創高、晶碩次高
-
-AI族群承壓 法人：台股關注輝達事件後續發展
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台股早盤跌642點滑落至38243點　買盤進場跌勢收歛 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 輝達法務長與黃仁勳說法矛盾　泰特國會作證重點一次看 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社華盛頓7日綜合外電報導）輝達（Nvidia）法務長泰特（Tim Teter）上週赴國會作證時，對執行長黃仁勳何時得知公司於2025年10月停止向Megaspeed銷售半導體晶片一事，與黃仁勳先前證詞出現矛盾。
-
-![輝達法務長泰特（中）2日赴國會作證。（美聯社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1024x682_wmkn_390843048626_0.jpg&q=75)
-
-美國財經媒體CNBC報導，根據今天公布的證詞逐字稿，黃仁勳12月1日向美國聯邦眾議院兩個委員會作證，談到輝達停止向總部位於新加坡的Megaspeed銷售晶片一事時說，「我後來才知道，事實上，是過了相當長一段時間才知道這件事」。
-
-然而，泰特隔天作證時說，2025年10月，Megaspeed拒絕讓輝達進入其位於馬來西亞的設施進行合規查核後，他親自下令停止向該公司銷售晶片，並「立即」告知黃仁勳，而黃仁勳「完全沒有反對」這項做法。
-
-泰特表示：「我告訴他，我們應該這麼做，他接受了。」
-
-泰特與黃仁勳證詞有所出入，可能引發更多疑問。黃仁勳本月10日將出席聯邦眾議院情報委員會的閉門聽證會，屆時可能面臨進一步質詢。
-
-兩人上週透過閉門方式，分別向眾院外交事務委員會和美中戰略競爭特別委員會主席與民主黨首席議員作證。
-
-Megaspeed涉嫌將輝達先進晶片運往中國，違反美國出口法規，目前正受到調查。黃仁勳日前遭媒體爆料與Megaspeed前高階主管、中國籍女商人黃樂（Alice Huang）發生婚外情，美國情報機構已將黃樂列為中國國安部的情報資產。
-
-眾院外交事務委員會主席馬斯特（Brian Mast）和美中戰略競爭特別委員會主席穆勒納爾（John Moolenaar）今天在公布泰特作證的183頁逐字稿隨附聲明中說：「我們感謝泰特在回答問題時坦率以對，但他的解釋讓我們對黃仁勳如何經營公司產生更多疑問。」
-
-兩位主席說：「顯然輝達是否維持基本出口管制法遵制度，以及黃先生是否為了Megaspeed和黃樂讓輝達採取不當行動都存在實質疑問。」
-
-黃仁勳上週向眾議院兩個委員會表示，他無法確認輝達何時停止向Megaspeed銷售晶片，也不清楚公司為何將該企業列入「禁止銷售」名單，還說「沒人問過我」。
-
-黃仁勳說：「他們把Megaspeed列入禁止銷售名單時，這家公司已經是我們相當小的客戶，而且當時沒有人知道我與黃樂的私人關係，因此這不會影響他們是否通知我。」
-
-泰特作證時，也反駁黃仁勳稱法務長對輝達出口管制合規事務握有「最終控制權」的說法。
-
-泰特強調，出口管制合規需要「團隊和整個公司共同參與」，但他承認合規部門隸屬於由他主管的法務團隊。
-
-泰特作證時也談到黃仁勳曾攜帶個人電腦和手機前往中國。他說，自己前往中國時不會攜帶個人裝置。
-
-泰特說：「我上次去中國應該是6年前，當時帶的是借用的設備和另一支手機。我不知道黃仁勳究竟是怎麼想的。」
-
-當被問及是否認為黃仁勳遭黃樂設局或利用時，泰特說他不知道，希望相關調查能查明此事。輝達已聘請沃奇爾．立普頓律師事務所（Wachtell, Lipton, Rosen & Katz）調查黃仁勳行為，以及他的行為是否危害國家安全或洩露公司機密。
-
-對於看見媒體爆出黃仁勳與黃樂發生婚外情後有何感受，泰特說，「感覺不太好。我曾與黃仁勳溝通，他承認這件事」。
-
-泰特說，在這起醜聞曝光後，輝達已禁止和任何與黃樂有關聯的公司進行業務往來。
-
-最新公布的逐字稿顯示，輝達董事會決定讓黃仁勳復職前曾詢問泰特，如果黃仁勳回來，他是否會辭職。
-
-泰特告訴董事會，他會繼續留在公司，還說黃仁勳曾親自向他道歉。
-
-此外，泰特作證時說，他不知道白宮曾聯繫輝達，要求公司捐款支持川普的白宮宴會廳興建計畫。（編譯： 劉文瑜 ）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[輝達法務長與黃仁勳說法矛盾　泰特國會作證重點一次看 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080024.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -749,6 +717,74 @@ Megaspeed涉嫌將輝達先進晶片運往中國，違反美國出口法規，�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[總統接見日本李登輝之友會　盼提升台日產業合作創造福祉 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612070221.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 輝達法務長與黃仁勳說法矛盾　泰特國會作證重點一次看 | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社華盛頓7日綜合外電報導）輝達（Nvidia）法務長泰特（Tim Teter）上週赴國會作證時，對執行長黃仁勳何時得知公司於2025年10月停止向Megaspeed銷售半導體晶片一事，與黃仁勳先前證詞出現矛盾。
+
+![輝達法務長泰特（中）2日赴國會作證。（美聯社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1024x682_wmkn_390843048626_0.jpg&q=75)
+
+美國財經媒體CNBC報導，根據今天公布的證詞逐字稿，黃仁勳12月1日向美國聯邦眾議院兩個委員會作證，談到輝達停止向總部位於新加坡的Megaspeed銷售晶片一事時說，「我後來才知道，事實上，是過了相當長一段時間才知道這件事」。
+
+然而，泰特隔天作證時說，2025年10月，Megaspeed拒絕讓輝達進入其位於馬來西亞的設施進行合規查核後，他親自下令停止向該公司銷售晶片，並「立即」告知黃仁勳，而黃仁勳「完全沒有反對」這項做法。
+
+泰特表示：「我告訴他，我們應該這麼做，他接受了。」
+
+泰特與黃仁勳證詞有所出入，可能引發更多疑問。黃仁勳本月10日將出席聯邦眾議院情報委員會的閉門聽證會，屆時可能面臨進一步質詢。
+
+兩人上週透過閉門方式，分別向眾院外交事務委員會和美中戰略競爭特別委員會主席與民主黨首席議員作證。
+
+Megaspeed涉嫌將輝達先進晶片運往中國，違反美國出口法規，目前正受到調查。黃仁勳日前遭媒體爆料與Megaspeed前高階主管、中國籍女商人黃樂（Alice Huang）發生婚外情，美國情報機構已將黃樂列為中國國安部的情報資產。
+
+眾院外交事務委員會主席馬斯特（Brian Mast）和美中戰略競爭特別委員會主席穆勒納爾（John Moolenaar）今天在公布泰特作證的183頁逐字稿隨附聲明中說：「我們感謝泰特在回答問題時坦率以對，但他的解釋讓我們對黃仁勳如何經營公司產生更多疑問。」
+
+兩位主席說：「顯然輝達是否維持基本出口管制法遵制度，以及黃先生是否為了Megaspeed和黃樂讓輝達採取不當行動都存在實質疑問。」
+
+黃仁勳上週向眾議院兩個委員會表示，他無法確認輝達何時停止向Megaspeed銷售晶片，也不清楚公司為何將該企業列入「禁止銷售」名單，還說「沒人問過我」。
+
+黃仁勳說：「他們把Megaspeed列入禁止銷售名單時，這家公司已經是我們相當小的客戶，而且當時沒有人知道我與黃樂的私人關係，因此這不會影響他們是否通知我。」
+
+泰特作證時，也反駁黃仁勳稱法務長對輝達出口管制合規事務握有「最終控制權」的說法。
+
+泰特強調，出口管制合規需要「團隊和整個公司共同參與」，但他承認合規部門隸屬於由他主管的法務團隊。
+
+泰特作證時也談到黃仁勳曾攜帶個人電腦和手機前往中國。他說，自己前往中國時不會攜帶個人裝置。
+
+泰特說：「我上次去中國應該是6年前，當時帶的是借用的設備和另一支手機。我不知道黃仁勳究竟是怎麼想的。」
+
+當被問及是否認為黃仁勳遭黃樂設局或利用時，泰特說他不知道，希望相關調查能查明此事。輝達已聘請沃奇爾．立普頓律師事務所（Wachtell, Lipton, Rosen & Katz）調查黃仁勳行為，以及他的行為是否危害國家安全或洩露公司機密。
+
+對於看見媒體爆出黃仁勳與黃樂發生婚外情後有何感受，泰特說，「感覺不太好。我曾與黃仁勳溝通，他承認這件事」。
+
+泰特說，在這起醜聞曝光後，輝達已禁止和任何與黃樂有關聯的公司進行業務往來。
+
+最新公布的逐字稿顯示，輝達董事會決定讓黃仁勳復職前曾詢問泰特，如果黃仁勳回來，他是否會辭職。
+
+泰特告訴董事會，他會繼續留在公司，還說黃仁勳曾親自向他道歉。
+
+此外，泰特作證時說，他不知道白宮曾聯繫輝達，要求公司捐款支持川普的白宮宴會廳興建計畫。（編譯： 劉文瑜 ）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[輝達法務長與黃仁勳說法矛盾　泰特國會作證重點一次看 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080024.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1360,40 +1396,6 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 
 ---
-## 習近平談中國經濟：2027年國際國內環境仍複雜嚴峻 | 兩岸 | 中央社 CNA
-
-*2026-12-07*
-
-（中央社記者 張淑伶 北京7日電）中共中央4日召開黨外人士座談會，中共總書記習近平在會中說，明年中國經濟發展面臨的國際、國內環境仍然複雜嚴峻，穩增長、調結構、防風險、惠民生需要克服一些困難挑戰。
-
-12月中共中央政治局會議今天舉行，分析研究2027年經濟工作。據官媒新華社今天報導，中共中央已在4日先召開黨外人士座談會，就今年經濟形勢和明年經濟工作聽取各民主黨派中央、全國工商聯負責人和無黨派人士代表的意見建議，習近平在座談會中作上述表示。
-
-一如官媒今天發布政治局會議的內容重點，習近平在黨外人士座談會上對於2027年的經濟工作也強調，把實施擴大內需戰略和就業優先戰略擺在突出位置，實施積極有為的宏觀政策，加力穩就業、穩企業、穩市場、穩預期等。
-
-據報導，與會人士就加大財政政策力度、增強科技創新能力、培育壯大增長新動能、完善區域產業分工政策、推動傳統製造業轉型升級、深化新型能源體系建設、強化企業科技創新責任擔當、發揮製造業中試平台效能、進一步擴大內需、推動半導體研制創新等提出意見建議。
-
-在中國當前經濟發展面臨的國際環境方面，今年以來，中美元首已經3度會面，雖然成立了美中貿易委員會討論關稅等議題，但美國對中國的晶片出口管制持續加大；歐盟對於中國「產能過剩」的指責，也使雙邊持續就經貿議題談判。（編輯：朱建陵）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[習近平談中國經濟：2027年國際國內環境仍複雜嚴峻 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612070165.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 榮成11月稅前獲利年減76.5%　前11月轉虧為盈 | 產經 | 中央社 CNA
 
 *2026-12-07*
@@ -1688,6 +1690,48 @@ SIPRI的報告還說，解放軍仍是中國國防企業最大及最優先客戶
 
 
 ---
+## 台股早盤跌642點滑落至38243點　買盤進場跌勢收歛 | 證券 | 中央社 CNA
+
+*2026-12-08*
+
+台股早盤跌642點滑落至38243點 買盤進場跌勢收歛
+
+![台股8日走弱，早盤最低下跌642點，而後在買盤進場下，跌勢收歛。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F2000x1333_wmky_62423294893610_202611250104000000.jpg&q=75)
+
+台股8日走弱，早盤最低下跌642點，而後在買盤進場下，跌勢收歛。（中央社檔案照片）
+
+（中央社記者台北8日電）美股主要指數全面收跌，與台股連動性高的費城半導體指數下挫370.64點，跌幅達3.96%。台指期夜盤下跌377點，台股今天同步走弱，早盤最低下跌642點，滑落至38243點，而後在買盤進場下，跌勢收歛至平盤附近。
+
+台積電美國存託憑證（ADR）下跌4.91%，台積電今天早盤下跌35元，滑落至2105元，市值降至新台幣54.58兆元，影響大盤約277點。
+
+其餘電子權值股台達電、鴻海、日月光投控等紛紛走跌，影響電子類股指數下跌逾1%。傳統產業股漲跌互見，玻璃類股指數下挫逾4%，塑膠類股指數下跌逾1%，表現相對疲弱。（編輯：張均懋）1151208
+
+AI交易再承壓 美國股市收低、費半指數下挫近4%
+
+AI需求變數未影響擴廠步調 經部：將續助廠商尋地
+
+日本訂單挹注 望隼11月營收創高、晶碩次高
+
+AI族群承壓 法人：台股關注輝達事件後續發展
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台股早盤跌642點滑落至38243點　買盤進場跌勢收歛 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080025.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 台股開盤跌222.93點 | 證券 | 中央社 CNA
 
 *2026-12-08*
@@ -1935,40 +1979,6 @@ AI交易再承壓 美國股市收低、費半指數下挫近4%
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[英業達11月營收創同期高　評估輝達加強審查無影響 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070274.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 台股11月有交易戶數683萬戶　歷史次高 | 證券 | 中央社 CNA
-
-*2026-12-07*
-
-（中央社記者 曾仁凱 台北7日電）台股11月下跌4092.28點或9.05%，以41119.55點作收，連續2個月回檔，投資人愈跌愈買。根據台灣證券交易所統計，11月集中市場有交易戶數683萬6625戶，比10月增加約54.44萬戶，連續3個月成長，並創歷史次高，僅次於今年6月的693.19萬戶。
-
-根據證交所統計，11月台股自然人成交值比重45.11%，比10月的50.72%下滑；外資成交值比重41.88%，則比10月的37.69%大幅拉升。
-
-另外，11月成交量週轉率11.89%，比10月的10.96%增加。
-
-11月當沖成交值占比43.08%，比10月的38.38%明顯增加；平均每日當沖戶數18萬1502戶，則比10月的18萬2864戶略減。
-
-另外11月ETF成交值占比13.69%，比10月的8.45%大幅拉升。定期定額投資金額新台幣354.01億元，則比10月的375.43億元減少。（編輯：楊蘭軒）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[台股11月有交易戶數683萬戶　歷史次高 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070261.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

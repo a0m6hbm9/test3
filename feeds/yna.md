@@ -14,7 +14,7 @@ LG新能源于6日凌晨遭到网络攻击，为防止损失进一步扩大，�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
 
 > 原文出處：[LG新能源大部分工厂复产 最早明日全部复工 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -44,7 +44,9 @@ LG新能源于6日凌晨遭到网络攻击，为防止损失进一步扩大，�
 
 在韩出生大熊猫“睿宝”“辉宝”12月将返回中国
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+
+LG新能源大部分工厂复产 最早明日全部复工
 
 在韩出生双胞胎大熊猫回国在即 下周举行欢送活动
 
@@ -70,7 +72,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
 
 > 原文出處：[TXT将为联合国儿基会80周年纪念活动发表演讲 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -100,7 +102,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[韩国电影《可能的爱》获金球奖四项提名 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -128,7 +130,9 @@ KOSDAQ开盘报695.84点，较前一交易日下跌11.43点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+
+LG新能源大部分工厂复产 最早明日全部复工
 
 > 原文出處：[股市开盘:KOSDAQ▼11.43 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -158,7 +162,7 @@ KOSDAQ开盘报695.84点，较前一交易日下跌11.43点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[详讯：韩10月国际收支经常项目顺差503.6亿美元 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -192,7 +196,9 @@ KOSDAQ开盘报695.84点，较前一交易日下跌11.43点。
 
 2026年11月25日韩国主要报纸头条新闻
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+
+LG新能源大部分工厂复产 最早明日全部复工
 
 2026年12月8日韩国主要报纸头条新闻
 
@@ -208,7 +214,9 @@ KOSDAQ开盘报695.84点，较前一交易日下跌11.43点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+
+LG新能源大部分工厂复产 最早明日全部复工
 
 快讯：韩10月国际收支经常项目顺差503.6亿美元
 
@@ -278,7 +286,9 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
+
+韩10月国际收支经常项目顺差503.6亿美元
 
 SM娱乐控告两名涉嫌擅闯艺人宿舍外籍“私生粉”
 
@@ -304,7 +314,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
 
 > 原文出處：[韩文体部长官人选：“韩流”有望进一步拓展中国市场 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -328,7 +338,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
 
 > 原文出處：[韩政府发布公共机构招聘考试防AI作弊指南 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -410,7 +420,7 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
 
 > 原文出處：[LG新能源部分工厂复工 在华工厂尚待复产 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -460,7 +470,7 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
 
 > 原文出處：[韩总统府：美方部分解除与韩共享涉朝情报限制 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -498,6 +508,8 @@ KOSDAQ收盘报707.27点，较前一交易日下跌4.12点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
+
+韩10月国际收支经常项目顺差503.6亿美元
 
 > 原文出處：[股市收盘:KOSDAQ▼4.12 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有

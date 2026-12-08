@@ -1,3 +1,13 @@
+## Takashi Murakami combines manga with traditional techniques in new show
+
+*2026-12-08｜Hannah Story*
+
+Japanese artist Takashi Murakami has opened his largest-ever exhibition at Sydney's Art Gallery of New South Wales, bringing together 30 years of work that mixes traditional techniques with pop culture.
+
+> 原文出處：[Takashi Murakami combines manga with traditional techniques in new show](https://www.abc.net.au/news/2026-12-08/takashi-murakami-when-the-mountain-is-high-the-moon-rises-higher/107472052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Man remanded in custody over alleged DV murder in Brisbane CBD
 
 *2026-12-08｜Hannah Moon*
@@ -8,13 +18,13 @@ Lim Pedro Molita is accused of seriously assaulting his partner Charlene Niaring
 
 
 ---
-## Breaking: Murderer Robert Crawford appeals his conviction
+## Breaking: RAAF pilot appeals conviction for staging murder as a lawnmower accident
 
 *2026-12-08｜Talissa Siganto*
 
 Prosecutors successfully proved their case, that the 49-year-old strangled his wife before he manipulated her body and the scene to make it look like a tragic accident.
 
-> 原文出處：[Breaking: Murderer Robert Crawford appeals his conviction](https://www.abc.net.au/news/2026-12-08/qld-robert-crawford-appeals-sentence/107474046)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Breaking: RAAF pilot appeals conviction for staging murder as a lawnmower accident](https://www.abc.net.au/news/2026-12-08/qld-robert-crawford-appeals-sentence/107474046)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -48,13 +58,13 @@ Northern Territory Police are investigating an incident in Alice Springs where a
 
 
 ---
-## Man charged after allegedly hiring private eye as part of Chinese spy plot
+## Man to be charged after allegedly hiring private eye as part of Chinese spy plot
 
 *2026-12-08｜Stephen Dziedzic and Olivia Caisley*
 
 AFP sources told the ABC the man was born in China and has been an Australian citizen for at least 10 years.
 
-> 原文出處：[Man charged after allegedly hiring private eye as part of Chinese spy plot](https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Man to be charged after allegedly hiring private eye as part of Chinese spy plot](https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ A nine-year-old boy has died and a four-year-old girl is critical after a car dr
 People seeking family violence help in the regions are often turned away because there are not enough community lawyers. A new program is working to change that.
 
 > 原文出處：[New program addresses lack of lawyers for domestic violence victims](https://www.abc.net.au/news/2026-12-08/domestic-violence-legal-program-emerging-lawyers-program/107446346)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: RBA expected to leave interest rates at 18-year high
-
-*2026-12-07｜Daniel Ziffer*
-
-The Reserve Bank is expected to hold rates steady as it meets for the final time this year. Follow the day's events on the ABC News live markets blog.
-
-> 原文出處：[Live: RBA expected to leave interest rates at 18-year high](https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304)｜授權：版權屬澳洲廣播公司（ABC）及公眾
