@@ -314,6 +314,240 @@
 
 
 ---
+## 全台郵局系統突異常　中華郵政：調整網路設備所致 | 生活 | 中央社 CNA
+
+*2026-12-08*
+
+全台郵局系統突異常 中華郵政：調整網路設備所致
+
+![中華郵政外觀。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250320%2F1178x768_wmky_0_C20250320000105.jpg&q=75)
+
+（中央社記者台北8日電）今天傳出全台郵局窗口電腦作業系統當機，中華郵政表示，有關全區網路斷線異況，是因下午2時25分調整網路設備所致，下午2時38分各項服務回復正常。
+
+郵局電腦系統今天下午傳出當機，有民眾在社群平台表示，郵局下午全台停擺，信不能領、不行寄，存錢、領錢都不行。
+
+中華郵政透過文字說明，有關全區網路斷線異況，是因下午2時25分調整網路設備所致，經緊急復原相關設定後，下午2時38分各項服務回復正常。
+
+中華郵政發言人蔡文慶告訴媒體，影響範圍包括窗口儲匯和郵務等業務，ATM未受影響。（編輯：李亨山）1151208
+
+郵局ATM提款防止餘額被看光 新版介面預設隱藏
+
+郵局ATM防詐 領錢遮臉暫緩操作、響警示音
+
+金管會：明年金檢重點資安 網銀非約定轉帳OTP簡訊第1季底逐步退場
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[全台郵局系統突異常　中華郵政：調整網路設備所致 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612080179.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 紀錄片呈緬甸政變戰火  導演盼供台灣及國際借鏡 | 娛樂 | 中央社 CNA
+
+*2026-12-08*
+
+![導演楊智強（圖）執導紀錄片「和平陷落」，8日他出席紀錄片世界首映會表示，盼以本片作為縮影，供台灣及國際社會借鏡反思。（公視提供）中央社記者洪素津傳真 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1350x900_wmkn_0_C20261208000113.jpg&q=75)
+
+（中央社記者 洪素津 台北8日電）獨立國際新聞記者楊智強執導「和平陷落」，透過第一手訪談、珍貴影像與原創插畫，見證緬甸雷格高小鎮從維持和平到遭戰火吞噬的過程，盼以此片為縮影，供台灣及國際社會借鏡。
+
+「和平陷落」紀錄著2021年緬甸軍事政變後，位於緬泰邊境、曾被視為和平象徵的雷格高（Lay Kay Kaw）小鎮，遭軍政府軍隊入侵，居民被迫出逃。
+
+此紀錄片今天舉行世界首映會，楊智強分享拍攝過程，當時他與團隊獲特許進入雷格高戰區反抗軍基地，除了取得珍貴影像，更第一手記錄難民營及戰火家園重建過程，他說，「人們面對武力侵犯的暴力產生恐懼是人之常情，但歷史上的案例都告訴我們，因恐懼而妥協之後，暴力並不會因此而消失，最後它仍侵犯了你的國家、社會與自由」。
+
+楊智強盼以本片作為縮影，供台灣及國際社會借鏡反思，「當面對武力威脅時，我們應該如何自處，又該如何做出選擇？」並說，「戰爭最難以平復的傷害，不只是眼前的炮火，更是深藏在人心中的恐懼與創傷」。
+
+「和平陷落」將於10日晚間10時公視頻道首播，公視+次日上架。（編輯：李淑華）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[紀錄片呈緬甸政變戰火  導演盼供台灣及國際借鏡 | 娛樂 | 中央社 CNA](https://www.cna.com.tw/news/amov/202612080178.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 威力盃少棒賽北市奪冠　李杰霖奪3打擊獎完成目標 | 運動 | 中央社 CNA
+
+*2026-12-08*
+
+![第14屆台彩威力盃少棒賽落幕，台北市隊奪下隊史第2冠，抱回獎金新台幣100萬元，高雄市亞軍、獎金50萬元，嘉義縣季軍為隊史最佳成績，獎金20萬元，新竹縣第4名、拿下10萬元獎金。圖為頒獎合照。中央社記者謝靜雯攝 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1200x900_wmky_0_C20261208000114.jpg&q=50)
+
+（中央社記者 謝靜雯 花蓮8日電）台彩威力盃少棒賽台北市隊今天冠軍戰以20比4、5局擊敗高雄市、抱回隊史第2冠。台北市隊長李杰霖賽會表現亮眼，抱回打擊獎第3名、打點獎、全壘打獎，達成個人設定目標。
+
+第14屆台彩威力盃少棒賽台北市與高雄市爭冠，台北市隊長李杰霖擔任先發投手，投2局失掉2分，打擊方面也有單場3安3打點好表現，幫助球隊搶勝奪冠。
+
+台北市隊總教練章子健表示，隊長李杰霖投球具球速優勢，也是球隊主戰捕手，在捕手位置可以穩定軍心，今天投手群安排，本來就是預計讓李杰霖打頭陣、郭睿接替登板，都有照著教練團的預期。
+
+李杰霖在預賽時受訪就曾提到，希望此次球隊可以拿下冠軍，個人可以拿下打擊獎，也都如願達成目標；打擊率6成36抱回打擊獎第3名、13分打點拿下打點獎、敲出1轟也獲得全壘打獎。
+
+台北市隊奪下隊史第2冠，抱回獎金新台幣100萬元，高雄市亞軍、獎金50萬元，嘉義縣季軍為隊史最佳成績，獎金20萬元，新竹縣第4名、拿下10萬元獎金。
+
+其他個人獎項，高雄市隊林迦得以打擊率6成67拿下打擊獎第1名，打擊獎第2名為新竹縣隊田可汗，田可汗另外還拿下投手獎。（編輯：龍柏安）1151208
+
+![第14屆台彩威力盃少棒賽8日冠軍戰，台北市隊以20比4、5局擊敗高雄市隊，奪下隊史第2冠，台北市隊李杰霖擔任先發投手（前），打擊也有3安3打點好表現。中央社記者謝靜雯攝 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1350x900_wmky_0_C20261208000111.jpg&q=75)
+
+![第14屆台彩威力盃少棒賽落幕，高雄市隊林迦得（右1）以打擊率6成67拿下打擊獎第1名，打擊獎第2名為新竹縣隊田可汗（右2），台北市隊李杰霖（左2）打擊率6成36抱回打擊獎第3名。中央社記者謝靜雯攝 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1200x900_wmky_0_C20261208000112.jpg&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[威力盃少棒賽北市奪冠　李杰霖奪3打擊獎完成目標 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080177.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 越南北部冬季異常暖熱  刷新65年來12月最高溫 | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社記者 曾婷瑄 河內8日專電）受超級聖嬰與西部低氣壓影響，越南北部冬季中期遭遇反常熱浪。河內最高溫達攝氏34.3度，較往年12月均溫22度高出逾10度；全國逾70個測站創同日新高，其中12站更打破65年來12月最高溫紀錄。
+
+幾週前拿出的厚棉被這幾天紛紛被收了起來，河內市民打開衣櫃拿出原本已經換季的無袖夏衣，已近12月中的越南首都河內，連日出現高溫。
+
+超級聖嬰現象（El Niño）正席捲全球，越南新聞網（Viet Nam News）今天指出，越南北部各省多地打破65年來的12月份的最高氣溫紀錄。
+
+越南國家水文氣象預報中心表示，西部低氣壓系統使許多地方出現異常高溫。6日當天，越南北部87個氣象站中共有39個創下歷史的月最高紀錄。
+
+7日情況進一步惡化，北部各省又有22個氣象站的氣溫紀錄被打破；不只北部，中部7個氣象站和中部高地3個氣象站也突破各站歷年12月最高氣溫紀錄。
+
+河內市河東氣象站7日測得34.3度，打破前一天創下的33.2度紀錄。根據氣候數據網站，河內歷年12月8日的平均日最高氣溫約為22度，顯示近期氣溫明顯偏高。
+
+值得注意的是，其中12個觀測站自1961年起持續記錄氣溫，此次皆刷新各站65年來的12月最高氣溫紀錄。
+
+越南國家水文氣象預報中心指出，低氣壓將自9日起減弱，氣溫也將逐漸下降。預計10日前後，一波冷空氣將影響越南北部，帶來降雨與降溫，結束這波冬季異常暖熱天氣。
+
+越南國家水文氣象預報中心天氣預報部門負責人阮文香（Nguyen Van Huong）向「越南年輕人報」（Tuổi Trẻ）表示，北部地區冬季異常高溫主要受4項因素影響，一是冷空氣迅速減弱；二是相對濕度高、風力微弱，使熱氣滯留；三是與西部低壓區相連的低壓槽，其南緣影響北部地區；四是強烈聖嬰現象使整體氣溫較多年平均值高出攝氏1至2度。（編輯：張芷瑄）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[越南北部冬季異常暖熱  刷新65年來12月最高溫 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080176.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 紐時告馬斯克SpaceXSI　未經授權用新聞內容訓練AI | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社紐約7日綜合外電報導）「紐約時報」今天向美國舊金山聯邦法院提起訴訟，指控馬斯克（Elon Musk）旗下的SpaceXSI公司，未經許可擅自使用紐時數百萬篇新聞文章，作為訓練其人工智慧（AI）聊天機器人Grok的資料。
+
+路透社報導，紐約時報（The New York Times）在訴訟中要求SpaceXSI賠償數十億美元，指控該公司侵犯紐時的著作權，並將紐時的網站流量轉移至Grok 。
+
+紐時在訴狀中指出，SpaceXSI特別推廣將Grok作為新聞資訊來源使用，然而Grok會「逐字重現紐時的內容，以高度貼近原文的方式進行摘要，並模仿其文字表達風格」。
+
+訴狀寫道：「如果AI公司不須付出任何代價就能直接複製這些作品，使原創出版商失去亟需的營收，新聞機構將無法負擔創作及發布全新、具表現力且原創的新聞報導所需的龐大投資。」
+
+訴狀進一步表示：「被告有系統性的侵權行為，不僅威脅紐時，也威脅整個新聞出版產業。」
+
+SpaceXSI發言人目前尚未回應路透社的置評請求。（編譯： 洪培英 ）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[紐時告馬斯克SpaceXSI　未經授權用新聞內容訓練AI | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080175.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 陳振中獲澎湖縣長當選證書　新團隊人選徵詢中 | 地方 | 中央社 CNA
+
+*2026-12-08*
+
+![中央選舉委員會委員蘇嘉宏（左）8日致送澎湖縣長當選人陳振中（右）當選證書，並恭喜當選第20屆澎湖縣長。中央社 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F955x900_wmky_0_C20261208000116.jpg&q=75)
+
+（中央社澎湖縣8日電）澎湖縣長當選人陳振中今天接受中央選舉委員會致送當選證書時表示，未來新縣府團隊成員，心中雖有人選，但目前處於徵詢與評估階段，再來決定。
+
+中選會委員蘇嘉宏今天在中選會綜合規劃處長張玳綺陪同下，代表中選會主委游盈隆致送澎湖縣長當選人陳振中當選證書，並恭喜當選第20屆澎湖縣長。
+
+陳振中在接受縣長當選證書後表示，當選縣長至今，除了徵詢縣府團隊的人選外，由於本身還是湖西鄉長身分，與新當選湖西鄉長楊昭武就湖西鄉重大建設及未完成工作進行交接，期能在25日卸任前交代清楚。
+
+對於新縣府團隊成員，陳振中表示，心中雖有人選，但還沒有完全確定，擔心憑個人的思維判斷會有誤差，目前正處於徵詢與評估階段，再來決定。
+
+一旁在選戰中不慎摔傷手的縣長夫人許淑芳說，希望能在縣長就職前更換吊帶，未來陳振中擔任縣長後，還能有時間在家掌廚，可以吃到料理可口的餐食，引起一陣笑聲。（編輯：李亨山）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[陳振中獲澎湖縣長當選證書　新團隊人選徵詢中 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080174.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 日本擬打造大型潛艦　搭載垂直發射長程飛彈 | 國際 | 中央社 CNA
 
 *2026-12-08*
@@ -360,6 +594,8 @@
 
 *2026-12-08*
 
+![第14屆台彩威力盃少棒賽台北市郭睿（左）8日在冠軍戰繳出單場4安4打點好表現，中繼2局失2分、拿下勝投，助北市擊敗高雄市隊奪冠。中央社記者謝靜雯攝 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1350x900_wmky_0_C20261208000115.jpg&q=75)
+
 （中央社記者 謝靜雯 台北8日電）台彩威力盃少棒賽台北市郭睿冠軍戰單場4安4打點，外加中繼2局失2分、拿下勝投，助北市奪冠。郭睿接受職棒退役球員官大元指導，學變速球豐富武器庫，最欣賞官大元場上的沉穩。
 
 第14屆台彩威力盃少棒賽台北市與高雄市爭冠，台北市隊郭睿先發打1棒，1局2個打席都敲出安打，5局2次打擊機會、也都敲出安打，單場4安4打點、打擊表現亮眼。
@@ -393,196 +629,6 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[威力盃郭睿投打俱佳率北市奪冠　偶像官大元教變速球助成長 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080172.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 花蓮搜救犬Wilson死亡案　檢警約談領犬員 | 地方 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社記者 李先鳳 花蓮縣8日電）花蓮縣消防局搜救犬Wilson意外死亡案遭爆死因不單純，花蓮檢警今天赴吉安消防分隊搜索，並約談曾姓領犬員釐清案情。花蓮縣消防局重申，全案已進入司法程序，靜待調查結果。
-
-在0403花蓮地震中立下大功的搜救犬Wilson（傑克羅素㹴，被暱稱「特搜小鋼砲」），去年5月底在訓練中心不幸墜樓死亡。因網路爆料指稱死因不單純、涉及領犬員施暴虐死，引發社會高度關注與爭議。
-
-花蓮縣議會也在8月底的臨時大會中，由花蓮縣消防局長吳兆遠針對搜救犬Wilson死亡事件提出專案報告。吳兆遠說明，此案為領犬員在輪休期間進行搜救犬訓練時發生意外事故，曾姓領犬員在去年5月30日進行服從訓練及玩球活動，過程中未確實確認活動區域柵門的安全狀況，疑似Wilson追逐球時自3樓陽台從未完全關閉的柵門門縫鑽出墜落。依據資料，未發現曾姓領犬員有蓄意傷害或不當虐待Wilson情事。
-
-花蓮檢警今天上午持法院搜索票前往曾姓領犬員服務的吉安消防分隊搜索，並帶回偵訊，檢方表示，此案仍在調查中。花蓮縣消防局表示，據內部調查結果，Wilson是在訓練時意外墜樓致死，並沒有遭虐死的情況發生，全案已進入司法程序，靜待調查結果。（編輯：張雅淨）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[花蓮搜救犬Wilson死亡案　檢警約談領犬員 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080171.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 黃偉哲參訪日本山形市　深化友誼、開拓商機 | 地方 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社記者 張榮祥 台南8日電）台南市長黃偉哲昨天率團參訪日本山形市，且出席2026年台南觀光、物產及投資推廣說明會暨商談會，深化雙方城市友誼與產業交流，開拓多元合作商機。
-
-台南市政府今天發布新聞稿指出，2026年台南觀光、物產及投資推廣說明會暨商談會，昨天在日本山形市登場，獲得山形市政府及市議會支持，透過觀光、物產及投資環境簡報、特色物產展示等，進行一對一商務洽談。
-
-黃偉哲指出，日本東北地區山形市是台南重要友誼城市，雙方維持密切交流互動。此次攜手台南觀光、農特產品及工商產業代表進行商務洽談，期盼開創商機，促成產業合作，且希望城市友誼持續深化，透過學生交流扎根，增進兩市年輕世代互動情誼。
-
-市府說明，此次活動採觀光、物產及產業跨域整合行銷策略，介紹台南歷史文化、美食、自然景觀、特色旅宿及最新觀光旅遊資源，也結合農特產品展示與產業投資環境介紹，讓台日業者直接建立聯繫管道，擴大城市交流觀光及經濟效益。
-
-市府表示，未來將持續深耕日本市場，透過友誼城市交流、國際旅展、業者商談及多元行銷活動，拓展國際觀光客源，且結合台南優質物產及特色產業，提升台南國際能見度。（編輯：李淑華）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[黃偉哲參訪日本山形市　深化友誼、開拓商機 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080170.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 國巨11月營收連9個月創高　AI需求強勁助攻 | 證券 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社記者 鍾榮峰 台北8日電）被動元件大廠國巨下午公布11月自結合併營收新台幣180.31億元，月增2.5%，較2025年同期增加47%，續創單月新高，連續9個月寫新猷；累計前11月自結營收1677.82億元，年成長39.1%，也創同期新高。
-
-國巨指出，儘管第4季為傳統淡季，但受惠特殊品及標準品均維持成長，各終端應用穩定成長，加上人工智慧AI相關產品需求持續強勁，帶動11月營收延續今年以來的成長趨勢。
-
-展望未來，國巨表示，AI應用需求持續成長，電子元件產業正迎接結構性轉變，持續密切關注相關發展，儘管地緣政治情勢仍存在不確定性，但客戶庫存水位目前仍維持健康，審慎因應經濟環境變化，並彈性調整以降低關稅政策及匯率波動帶來的影響。
-
-國巨在先前法人說明會上預估，第4季營收可溫和季增，毛利率和營業利益率可小幅成長，預估第4季產能利用率高於95%，包括標準品和特殊品可續成長。國巨第3季AI應用占整體業績比重，從第2季的16%提升至近2成，AI應用需求續帶動積層陶瓷電容（MLCC）和鉭質電容需求。（編輯：楊蘭軒）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[國巨11月營收連9個月創高　AI需求強勁助攻 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080169.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 東協財經／泰合新藥取得馬來西亞發明專利　助攻國際授權業務 | 產經 | 中央社 CNA
-
-*2026-12-08*
-
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
-
-（中央社台北8日電）新藥研發公司泰合生技今天公告，新藥TAH3311抗血栓口溶膜取得馬來西亞「APIXABAN FILM PRODUCT AND USES THEREOF」發明專利，將有助於國際授權業務。
-
-泰合表示，向馬來西亞智慧財產局提出申請的專利「APIXABAN FILM PRODUCT AND USES THEREOF」已經審查獲准，發明涉及TAH3311口溶膜。泰合提醒，新藥開發時程長、投入經費高，且並未保證一定能成功，投資人應審慎判斷、謹慎投資。
-
-泰合生技成立於2010年，專注於自主開發經上皮/透黏膜傳輸藥物系統（Transepithelial Delivery System，TDS）平台技術，致力於創新劑型藥品設計與應用，開發劑型包括經皮吸收貼片、口溶膜及口頰溶膜等。1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[東協財經／泰合新藥取得馬來西亞發明專利　助攻國際授權業務 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612083004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 市場對AI企業前景疑慮再現　日股微幅收漲 | 證券 | 中央社 CNA
-
-*2026-12-08*
-
-市場對AI企業前景疑慮再現 日股微幅收漲
-
-（中央社東京8日綜合外電報導）市場對人工智慧（AI）重量級企業前景的疑慮再度浮上檯面，東京股市今天微幅收漲，首爾股市收盤漲幅則達2%。
-
-日股基準日經225指數收盤上漲388.97點或0.65%，收60012.33點。
-
-東證股價指數收盤上升0.36點或0.01%，收3893.24點。
-
-韓國綜合股價指數（KOSPI）收盤上揚104.47點或2%，收5328.41點。（編譯：）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[市場對AI企業前景疑慮再現　日股微幅收漲 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080168.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 三大法人賣超台股281.84億元 | 證券 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社台北8日電）台股今天漲90.53點，收在38976.81點，成交值新台幣6077.08億元。三大法人外資及陸資賣超、投信賣超、自營商買超，合計賣超281.84億元。
-
-自營商買超18.16億元，投信賣超50.54億元，外資及陸資賣超249.46億元。1151208
-
-傳產股強勢 台股收漲90.53點量縮至6000億元
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[三大法人賣超台股281.84億元 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080167.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1250,92 +1296,6 @@ BCDA副總裁裴拉塔（Erwin Kenneth Peralta）11月時接受中央社訪問�
 
 
 ---
-## 韓國擬下修刑責年齡至13歲　未滿14歲犯罪增8成 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-![韓國總統李在明8日在內閣會議表示，計劃將刑事責任年齡從14歲降至13歲，以回應社會對未成年人重大犯罪增加日益升高的憂慮。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F960x716_wmkn_995125305603_0.jpg&q=75)
-
-（中央社首爾8日綜合外電報導）韓國總統李在明今天在內閣會議表示，計劃將刑事責任年齡從14歲降至13歲，以回應社會對未成年人重大犯罪增加日益升高的憂慮。
-
-綜合路透社和韓國聯合新聞通訊社（韓聯社）報導，韓國法務部這項計畫目的在緩解民眾的不安，因為近年青少年犯罪增加，許多人擔心，未滿14歲者即使犯下重大罪行，也會因年齡因素免於刑事責任。
-
-根據韓國法務部資料，2025年13歲或13歲以下未成年人犯罪案件共2萬1095件，較2021年增加80%；同期性犯罪案件增加85%。
-
-法務部次長徐正民（Seo Jeong-min，音譯）表示，法務部將迅速推動修正刑法與少年法，把最低刑事責任年齡降至13歲。
-
-不過他指出，即使完成修法，多數觸法的13歲少年仍將比照現行制度，接受輔導矯治等措施，而非遭到刑事起訴；只有「極少數」犯下重大罪行者可能遭起訴及處罰。朝鮮日報報導，法務部補充說明，2025年現行刑事責任年齡為14歲，當年14歲嫌疑人遭起訴的比例僅1.8%。
-
-徐正民表示，這項計畫考量到，在10至13歲的犯罪少年中，13歲者占逾6成。
-
-總統李在明表示支持這項計畫，並指出政府內部已有廣泛共識。他在內閣會議說，韓國應在調降刑事責任年齡後觀察情況，但也可能需要考慮針對重大犯罪，進一步將刑事責任年齡降至12歲。（編譯： 蔡佳敏 ）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[韓國擬下修刑責年齡至13歲　未滿14歲犯罪增8成 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080125.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 澳洲央行利率連凍維持4.85%　市場押注提前降息 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社雪梨8日綜合外電報導）澳洲中央銀行今天一如預期將基準利率維持在4.85%不變，並表示今年已升息5次，代表貨幣政策具限制性，促使金融市場押注央行將提前啟動降息。
-
-路透社報導，澳元應聲觸及0.6550美元的1年來新低，3年期公債期貨則進一步走揚，上漲9個跳動點（tick）至95.58。
-
-市場確信澳洲利率已見頂，目前定價反映明年5月首度降息的機率達65%，高於先前的50%。
-
-至於明年6月降息已幾乎完全反映在價格中，市場預期到明年底累計降息幅度將達60個基點（2.4碼）。
-
-澳洲儲備銀行（Reserve Bank of Australia）理事會在結束12月政策會議後，再次未釋出緊縮傾向，並表示這項決定獲得一致通過。不過，理事會也補充指出，通膨預期仍存在「上行風險」。
-
-理事會表示：「由於今年初以來多次調升現金利率目標，金融情勢已具限制性，這正對國內經濟活動造成壓力。」
-
-「考量通膨前景，理事會認為金融情勢在一段時間內維持限制性是適當的做法，以支持通膨回落至目標區間。」
-
-路透社訪調的35位經濟學家先前全數預測澳洲央行將按兵不動，主因上次會議在意見分歧下才決定升息，墊高了進一步緊縮的門檻。自那之後，失業率攀升與房價下跌已推升經濟衰退風險。
-
-貝萊德澳洲（BlackRock Australia）固定收益策略主管巴默（Katherine Palmer）表示：「我們認為澳洲央行已來到需要保持耐心的階段。雖然抑制通膨仍是當務之急，但進一步緊縮恐對本已放緩的經濟增添額外壓力。」
-
-她說：「我們預期利率短期內將維持不變，並有望在2027年下半年啟動降息。」
-
-美國聯邦準備理事會（Fed）與紐西蘭儲備銀行（Reserve Bank of New Zealand）預計都將於本週升息1碼（0.25個百分點），延續全球對抗通膨的行動。（編譯： 李佩珊 ）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[澳洲央行利率連凍維持4.85%　市場押注提前降息 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080119.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 委託旅行社組團赴陸需登錄  陸委會：仍在宣導階段 | 兩岸 | 中央社 CNA
 
 *2026-12-08*
@@ -1646,9 +1606,11 @@ BCDA副總裁裴拉塔（Erwin Kenneth Peralta）11月時接受中央社訪問�
 
 
 ---
-## 香港日語考試涉嫌集體作弊  微型耳機聽答案 | 兩岸 | 中央社 CNA
+## 香港日語考試涉嫌集體作弊　微型耳機聽答案 | 兩岸 | 中央社 CNA
 
 *2026-12-08*
+
+![示意圖。（圖取自Unsplash圖庫）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F2000x1125_wmkn_232937393742_0.jpg&q=75)
 
 （中央社記者 張謙 香港8日電）香港日前舉行的「日本語能力試驗」（JLPT）據報導出現集體作弊，有考生使用微型耳機遠端收聽答案，主辦單位正在調查中。
 
@@ -1678,7 +1640,7 @@ BCDA副總裁裴拉塔（Erwin Kenneth Peralta）11月時接受中央社訪問�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[香港日語考試涉嫌集體作弊  微型耳機聽答案 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612080057.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[香港日語考試涉嫌集體作弊　微型耳機聽答案 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/202612080057.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1723,6 +1685,36 @@ BCDA副總裁裴拉塔（Erwin Kenneth Peralta）11月時接受中央社訪問�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[工研院：2027台灣製造業產值估增13%　AI轉地端接棒 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080123.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 東協財經／泰合新藥取得馬來西亞發明專利　助攻國際授權業務 | 產經 | 中央社 CNA
+
+*2026-12-08*
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北8日電）新藥研發公司泰合生技今天公告，新藥TAH3311抗血栓口溶膜取得馬來西亞「APIXABAN FILM PRODUCT AND USES THEREOF」發明專利，將有助於國際授權業務。
+
+泰合表示，向馬來西亞智慧財產局提出申請的專利「APIXABAN FILM PRODUCT AND USES THEREOF」已經審查獲准，發明涉及TAH3311口溶膜。泰合提醒，新藥開發時程長、投入經費高，且並未保證一定能成功，投資人應審慎判斷、謹慎投資。
+
+泰合生技成立於2010年，專注於自主開發經上皮/透黏膜傳輸藥物系統（Transepithelial Delivery System，TDS）平台技術，致力於創新劑型藥品設計與應用，開發劑型包括經皮吸收貼片、口溶膜及口頰溶膜等。1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[東協財經／泰合新藥取得馬來西亞發明專利　助攻國際授權業務 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612083004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2041,6 +2033,100 @@ CRIF分析，北美與歐洲投資家數雙雙連續成長，顯示歐美市場�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[傳產股強勢　台股收漲90.53點量縮至6000億元 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080135.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 國巨11月營收連9個月創高　AI需求強勁助攻 | 證券 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社記者 鍾榮峰 台北8日電）被動元件大廠國巨下午公布11月自結合併營收新台幣180.31億元，月增2.5%，較2025年同期增加47%，續創單月新高，連續9個月寫新猷；累計前11月自結營收1677.82億元，年成長39.1%，也創同期新高。
+
+國巨指出，儘管第4季為傳統淡季，但受惠特殊品及標準品均維持成長，各終端應用穩定成長，加上人工智慧AI相關產品需求持續強勁，帶動11月營收延續今年以來的成長趨勢。
+
+展望未來，國巨表示，AI應用需求持續成長，電子元件產業正迎接結構性轉變，持續密切關注相關發展，儘管地緣政治情勢仍存在不確定性，但客戶庫存水位目前仍維持健康，審慎因應經濟環境變化，並彈性調整以降低關稅政策及匯率波動帶來的影響。
+
+國巨在先前法人說明會上預估，第4季營收可溫和季增，毛利率和營業利益率可小幅成長，預估第4季產能利用率高於95%，包括標準品和特殊品可續成長。國巨第3季AI應用占整體業績比重，從第2季的16%提升至近2成，AI應用需求續帶動積層陶瓷電容（MLCC）和鉭質電容需求。（編輯：楊蘭軒）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[國巨11月營收連9個月創高　AI需求強勁助攻 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080169.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 市場對AI企業前景疑慮再現　日股微幅收漲 | 證券 | 中央社 CNA
+
+*2026-12-08*
+
+市場對AI企業前景疑慮再現 日股微幅收漲
+
+（中央社東京8日綜合外電報導）市場對人工智慧（AI）重量級企業前景的疑慮再度浮上檯面，東京股市今天微幅收漲，首爾股市收盤漲幅則達2%。
+
+日股基準日經225指數收盤上漲388.97點或0.65%，收60012.33點。
+
+東證股價指數收盤上升0.36點或0.01%，收3893.24點。
+
+韓國綜合股價指數（KOSPI）收盤上揚104.47點或2%，收5328.41點。（編譯：）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[市場對AI企業前景疑慮再現　日股微幅收漲 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080168.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 三大法人賣超台股281.84億元 | 證券 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社台北8日電）台股今天漲90.53點，收在38976.81點，成交值新台幣6077.08億元。三大法人外資及陸資賣超、投信賣超、自營商買超，合計賣超281.84億元。
+
+自營商買超18.16億元，投信賣超50.54億元，外資及陸資賣超249.46億元。1151208
+
+傳產股強勢 台股收漲90.53點量縮至6000億元
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[三大法人賣超台股281.84億元 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080167.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -2946,52 +3032,6 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 
 
 ---
-## 高鐵新竹站月台門啟用　2028年第一季全線完工 | 生活 | 中央社 CNA
-
-*2026-12-08*
-
-![台灣高鐵推動「高鐵2.0」計畫，高鐵8日表示，新竹站月台門即日起正式啟用，板橋站已開始施工，其餘各站也將依規劃裝設，預計2028年第一季全線完工；可大幅提升旅客候車時的人身安全、優化候車秩序，也可同步防止物品掉落軌道、保障營運安全。（台灣高鐵提供）中央社記者黃巧雯傳真 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1349x900_wmkn_0_C20261208000037.jpg&q=75)
-
-（中央社記者 黃巧雯 台北8日電）台灣高鐵推「高鐵2.0」計畫，除新竹站月台門即日起啟用、2028年第一季全線皆設置外，車站指標、網站及售票系統陸續導入中、英、日、韓四國語言，並同步更新列車及車站設施。
-
-台灣高鐵通車營運即將屆滿20年，同步推動「高鐵2.0」計畫，在積極準備導入新世代列車N700ST的同時，高鐵發布新聞稿指出，針對車站及列車各項設備，逐步進行升級改造。
-
-台灣高鐵指出，「高鐵2.0」涵蓋多項旅運服務及設施設備的全面升級，其中月台門的設置，不僅可大幅提升旅客候車時的人身安全、優化候車秩序，也可同步防止物品掉落軌道、保障營運安全，除已完工啟用的台北站外，新竹站即日起也正式啟用，而板橋站月台門已開始施工，接下來嘉義站及桃園站也將規劃工期，預計2028年第一季完成全線裝設。
-
-其他像是台北站在今年6月增設新的出站閘門，有效紓解自由座出站人潮；台中、左營站電梯正在進行汰換，桃園站已新增電梯，另有四站也規劃將新增電梯；各站洗手間、旅客服務台、哺集乳室、候車座椅、充電站也已開始汰舊換新，預計2028年中全線完成。
-
-因應國際旅客增加，台灣高鐵表示，各服務介面已陸續更新為四國語言版本（中/英/日/韓）。
-
-其中，車站售票窗口、自動售票機及高鐵企業網站、網路訂位系統、行動購票「T-EX」APP（須升級至7.40版本以上）均已提供四國語言介面，列車椅背餐桌及行李區標示也已完成更新；車站內指標部分，台北、板橋、桃園、新竹、苗栗、台中、嘉義、台南及左營站已完成四國語言標誌，其餘車站則將在今年底完成。
-
-針對700T商務車廂，台灣高鐵指出，車廂椅套布今年11月開始更換新款，預計2027年3月底前完成，燈罩及扶手也正同步更換，地毯則預計明年起換新。
-
-至於其他700T列車服務設施，台灣高鐵表示，車廂內旅客資訊顯示器，採用更大的全彩LCD螢幕，並透過重新排版讓旅程資訊更清晰，能一次獲得更多旅程資訊。
-
-面對近年旅運需求增加，大型行李放置區常面臨空間不足問題，台灣高鐵指出，部分大型行李放置區增設雙層行李架，改裝後每列700T列車可收納106個28吋行李箱，收納空間與新世代列車N700ST不相上下。
-
-此外，列車洗手間不僅燈光變得更柔和明亮，鏡台還整合水龍頭、洗手乳及消毒液，提升使用便利性；TR31至TR34編組的標準車廂已更換新款椅套布；車廂內窗簾更換為遮光率較高的產品，遮陽效果大幅提升。（編輯：張銘坤）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[高鐵新竹站月台門啟用　2028年第一季全線完工 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612080090.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 屏東小吃部暗藏毒品春色  高雄警逮23人含失聯移工 | 社會 | 中央社 CNA
 
 *2026-12-08*
@@ -3334,6 +3374,76 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 
 
 ---
+## 花蓮搜救犬Wilson死亡案　檢警約談領犬員 | 地方 | 中央社 CNA
+
+*2026-12-08*
+
+![花蓮地檢署檢察大樓外觀。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1200x900_wmky_818849801909_202610050022000000.jpg&q=75)
+
+（中央社記者 李先鳳 花蓮縣8日電）花蓮縣消防局搜救犬Wilson意外死亡案遭爆死因不單純，花蓮檢警今天赴吉安消防分隊搜索，並約談曾姓領犬員釐清案情。花蓮縣消防局重申，全案已進入司法程序，靜待調查結果。
+
+在0403花蓮地震中立下大功的搜救犬Wilson（傑克羅素㹴，被暱稱「特搜小鋼砲」），去年5月底在訓練中心不幸墜樓死亡。因網路爆料指稱死因不單純、涉及領犬員施暴虐死，引發社會高度關注與爭議。
+
+花蓮縣議會也在8月底的臨時大會中，由花蓮縣消防局長吳兆遠針對搜救犬Wilson死亡事件提出專案報告。吳兆遠說明，此案為領犬員在輪休期間進行搜救犬訓練時發生意外事故，曾姓領犬員在去年5月30日進行服從訓練及玩球活動，過程中未確實確認活動區域柵門的安全狀況，疑似Wilson追逐球時自3樓陽台從未完全關閉的柵門門縫鑽出墜落。依據資料，未發現曾姓領犬員有蓄意傷害或不當虐待Wilson情事。
+
+花蓮檢警今天上午持法院搜索票前往曾姓領犬員服務的吉安消防分隊搜索，並帶回偵訊，檢方表示，此案仍在調查中。花蓮縣消防局表示，據內部調查結果，Wilson是在訓練時意外墜樓致死，並沒有遭虐死的情況發生，全案已進入司法程序，靜待調查結果。（編輯：張雅淨）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[花蓮搜救犬Wilson死亡案　檢警約談領犬員 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080171.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 黃偉哲參訪日本山形市　深化友誼、開拓商機 | 地方 | 中央社 CNA
+
+*2026-12-08*
+
+![台南市長黃偉哲（中左1）7日率團參訪日本山形市，且出席2026年台南觀光、物產及投資推廣說明會暨商談會，期盼開創商機，促成產業合作。（台南市政府提供）中央社記者張榮祥台南傳真 114年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1128x900_wmkn_0_C20261208000110.jpg&q=75)
+
+（中央社記者 張榮祥 台南8日電）台南市長黃偉哲昨天率團參訪日本山形市，且出席2026年台南觀光、物產及投資推廣說明會暨商談會，深化雙方城市友誼與產業交流，開拓多元合作商機。
+
+台南市政府今天發布新聞稿指出，2026年台南觀光、物產及投資推廣說明會暨商談會，昨天在日本山形市登場，獲得山形市政府及市議會支持，透過觀光、物產及投資環境簡報、特色物產展示等，進行一對一商務洽談。
+
+黃偉哲指出，日本東北地區山形市是台南重要友誼城市，雙方維持密切交流互動。此次攜手台南觀光、農特產品及工商產業代表進行商務洽談，期盼開創商機，促成產業合作，且希望城市友誼持續深化，透過學生交流扎根，增進兩市年輕世代互動情誼。
+
+市府說明，此次活動採觀光、物產及產業跨域整合行銷策略，介紹台南歷史文化、美食、自然景觀、特色旅宿及最新觀光旅遊資源，也結合農特產品展示與產業投資環境介紹，讓台日業者直接建立聯繫管道，擴大城市交流觀光及經濟效益。
+
+市府表示，未來將持續深耕日本市場，透過友誼城市交流、國際旅展、業者商談及多元行銷活動，拓展國際觀光客源，且結合台南優質物產及特色產業，提升台南國際能見度。（編輯：李淑華）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[黃偉哲參訪日本山形市　深化友誼、開拓商機 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080170.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 新竹市正副議長選舉　國民黨推許修睿、陳慶齡角逐 | 地方 | 中央社 CNA
 
 *2026-12-08*
@@ -3555,50 +3665,6 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[嘉義縣府啟用6輛無障礙公車　提供友善公共運輸服務 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080128.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 信義區下水道冒出大量白沫　北市衛工處將派員會勘[影] | 地方 | 中央社 CNA
-
-*2026-12-08*
-
-![台北市信義商圈百貨公司旁下水道昨晚冒出大批白色泡沫，民眾發現拍照貼社群，議員許淑華指疑業者把剩餘廢液倒入下水道，衛工處8日表示，將派員會勘釐清原因。圖為昨晚清理畫面（衛工處提供）中央社記者劉建邦傳真 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1599x900_wmkn_0_C20261208000063.jpg&q=75)
-
-（中央社記者 劉建邦 台北8日電）台北市信義商圈百貨公司旁下水道孔昨晚冒出大批白色泡沫並湧至路面，民眾發現拍照貼文，議員許淑華指疑因廢液引起，衛工處今天表示，將派員會勘釐清原因如違規就開罰。
-
-民進黨台北市議員許淑華今天透過社群平台粉絲專頁發文，信義商圈內的微風信義百貨公司旁的人行道，突然從污水孔冒出大量白色泡沫，引發民眾擔心是否發生公共下水道遭到不當排放廢棄物的問題。
-
-許淑華說，從昨晚至今，她透過議會辦公室持續跟市府單位追查，市府後續才決定安排會勘。經初步了解，疑似百貨公司業者舉辦耶誕藝術裝置活動後把剩餘廢液倒入下水道，造成大量泡沫回冒。
-
-她指出，北市工務局衛生下水道工程處將邀集廠商到場會勘，釐清責任歸屬，若確認違規，可依台北市下水道管理自治條例第12條，處新台幣3000元以上、1萬元以下罰鍰，屆期未改善將按次處罰。
-
-許淑華說，發生這樣明顯異常狀況，市民都在持續關心，但市府相關單位卻要在議員不斷追問後，才願意進一步處理並研議裁罰，質疑市府可能未設置主動查察機制。
-
-她表示，信義區後續將舉辦多場類似活動，會要求市府主動加強查察，也會追蹤會勘結果及裁罰情形，並要求市府檢討管理機制。
-
-衛工處以文字回應，因地下污水管線系統較為複雜，實際排放來源、位置及行為人須透過現場勘查釐清。考量近期微風信義舉辦相關泡泡活動，已安排於今天下午3時會同商場業者及相關活動廠商辦理現場會勘，確認是否與此次事件有關。
-
-衛工處表示，後續如查明排放行為人及確認違規事實，將依台北市下水道管理自治條例規定裁處，並要求限期改善且會持續追蹤確認改善情形，屆期未改善，可按次處罰至改善為止。
-
-衛工處指出，考量近期適逢耶誕節及跨年活動期間，將主動加強宣導包含針對信義商圈、百貨商場及活動業者，要求應妥善處理活動產生廢液，避免不當排放且會加強查察，以維護公共污水下水道系統正常運作，防止再發生類似情形。（編輯：張銘坤）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[信義區下水道冒出大量白沫　北市衛工處將派員會勘[影] | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/202612080122.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -3939,93 +4005,3 @@ Anthropic與OpenAI表示，他們「正積極將自身系統的轉換時程，�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[擴大表演藝術全球影響力  文化部推國際經紀合作補助 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070069.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 鋼琴家納莫拉澤首度訪台  身兼作曲與神經心理學研究 | 文化 | 中央社 CNA
-
-*2026-12-07*
-
-![鋼琴家納莫拉澤（Nicolas Namoradze）（圖）身兼作曲家與神經心理學研究，將首度來台舉行鋼琴獨奏會，帶來貝多芬「第22號鋼琴奏鳴曲」、巴赫「平均律鍵盤曲集」第二冊選曲以及拉威爾「鏡」作品。（鵬博藝術提供） 中央社記者趙靜瑜傳真 115年12月7日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1348x900_wmkn_0_C20261207000018.jpg&q=75)
-
-（中央社記者 趙靜瑜 台北7日電）鋼琴家納莫拉澤（Nicolas Namoradze）身兼作曲家與神經心理學研究，將首度來台舉行鋼琴獨奏會。他表示，作為一名演奏家兼作曲家，「我很高興看到這種雙重身分再次流行起來。」
-
-納莫拉澤表示，鋼琴家身兼作曲，除了20世紀後半葉的短暫分裂之外，其實是過往古典音樂創作常態，「身為作曲家，我可以深切意識到任何樂譜可以表達的音樂侷限，人們必須多麼深入地去解讀字裡行間的含義；這也讓我察覺作曲家可能希望演奏家演奏出憑直覺理解，但卻無法在樂譜上明確標示的樂曲。」
-
-納莫拉澤表示，這種影響是雙向，他的鋼琴演奏也塑造了他的作曲，「鋼琴非常不符合人體工學，並不自然，每根手指的形狀和重量都不同，但我們卻想以均勻且可控的方式演奏，這常常讓我在演奏時跳脫鋼琴，開始研究，尤其是表現在對鋼琴演奏技巧的探索。」
-
-1992年出生於喬治亞首都提比里斯的納莫拉澤，在出生2個月後便隨父母移居匈牙利布達佩斯，7歲開始學習鋼琴。納莫拉澤的音樂養成橫跨布達佩斯、維也納與佛羅倫斯，隨後赴美深造，取得紐約茱莉亞音樂院碩士學位與紐約市立大學研究生中心音樂藝術博士學位。
-
-求學期間納莫拉澤曾受艾克斯（Emanuel Ax）、席夫（András Schiff）、薇莎拉茲（Eliso Virsaladze）等人指導，跟隨美國作曲家柯瑞里亞諾（John Corigliano）學習作曲。2018年拿到加拿大三年一度的霍南斯（Honens）國際鋼琴大賽首獎，贏得首獎及10萬加幣獎金，至今活躍於國際樂壇。
-
-納莫拉澤博士論文運用數學模型探討音樂感知與和聲結構，研究匈牙利作曲家李給悌（Gyorgy Ligeti）的音樂；之後納莫拉澤遠赴倫敦國王學院進修神經心理學，研究心智練習、專注力如何影響音樂演奏，並嘗試將認知科學融入音樂教育與音樂會形式。目前任教於紐約市立大學研究生中心，亦在茱莉亞音樂院擔任鋼琴教學。
-
-這次台灣鋼琴獨奏會，他將帶來貝多芬「第22號鋼琴奏鳴曲」、巴赫「平均律鍵盤曲集」第二冊選曲以及拉威爾「鏡」作品。從巴洛克音樂精密的對位結構、貝多芬大膽的形式創新，到拉威爾細膩而絢麗的音響世界，首度訪台獨奏會可說是納莫拉澤個人音樂養成與藝術理念的縮影。
-
-鋼琴家納莫拉澤獨奏會將於12月12日在高雄衛武營表演廳，13日在台北國家兩廳院演奏廳演出。（編輯：李淑華）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[鋼琴家納莫拉澤首度訪台  身兼作曲與神經心理學研究 | 文化 | 中央社 CNA](https://www.cna.com.tw/news/acul/202612070042.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 威力盃北市奪隊史第2冠抱回百萬獎金　廖韋勛獲頒MVP | 運動 | 中央社 CNA
-
-*2026-12-08*
-
-![第14屆花蓮台彩威力盃少棒賽8日冠軍戰，台北市隊投打發揮，以20比4、5局擊敗高雄市隊，奪下隊史第2冠。圖為球員贏球開心衝上場灑水慶祝。中央社記者謝靜雯攝 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1350x900_wmky_0_C20261208000096.jpg&q=75)
-
-（中央社記者 謝靜雯 花蓮8日電）威力盃少棒賽今天冠軍戰台北市隊投打發揮，以20比4、5局擊敗高雄市隊，奪下隊史第2冠、抱回百萬獎金，廖韋勛3安3打點，跑出1次盜壘成功，好表現獲選賽會最有價值球員（MVP）。
-
-第14屆花蓮台彩威力盃少棒賽冠軍戰，台北市隊開賽抓緊機會搶分，一口氣打了11人次、攻下6分大局，2局上再拿2分、拉開領先差距。
-
-不過高雄市隊沒有放棄追分，2、3局各追回2分。台北市隊5局上攻勢再起，單局打了超過10支安打，攻勢串聯、攻下12分大局，順利拿下比賽勝利。
-
-台北市隊前兩棒打擊發揮亮眼，郭睿單場4安、貢獻4分打點，廖韋勛敲3安包括1支二壘打、貢獻3分打點，賽會最有價值球員頒給廖韋勛。
-
-台北市隊總教練章子健表示，2023年、2026年兩度打進威力盃冠軍戰，對手都是高雄市隊，但不管對手是誰，就是做好準備應戰，開賽分數來得比較快，也讓守備的壓力減輕。
-
-章子健提到，李杰霖、郭睿都是母隊福林國小的主力投手，本來就設定好李杰霖打頭陣、郭睿接替登板，過程中雖然一度被對手將比數拉近，但也一直鼓勵他們，在設定的局數內拿出最好的運動表現就夠了，透過每一球都讓他們更成長。
-
-章子健提到，賽前也有透過影片情蒐，觀察高雄市隊投手的投球型態，兩隊之前有對戰經驗、並不陌生，提醒球員把守備可以控制的部分控制好，贏球的機會就大，剩下就是等待機會。
-
-章子健表示，很多球員從小學3年級、或是更早就加入球隊，平時努力訓練，到了威力盃，透過與各縣市聯隊高強度對戰，也當作驗收和測試。
-
-台北市隊拿下隊史第2冠、抱回新台幣100萬元獎金，也是本學年度拿下的第5冠。章子健特別感謝福林國小校長李奕寬今天特別到花蓮替球隊加油，也感謝陽信文教基金會的支持，以及母隊福林國小行政團隊的協助。（編輯：張雅淨）1151208
-
-![第14屆花蓮台彩威力盃少棒賽8日冠軍戰，台北市隊投打發揮，奪下隊史第2冠，廖韋勛（圖）3安3打點，跑出1次盜壘成功，好表現獲選賽會最有價值球員（MVP）。中央社記者謝靜雯攝 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1350x900_wmky_0_C20261208000107.jpg&q=75)
-
-![第14屆花蓮台彩威力盃少棒賽8日冠軍戰台北市擊敗高雄市，奪下隊史第2冠，廖韋勛（右）關鍵表現獲選賽會最有價值球員（MVP）。中央社記者謝靜雯攝 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1200x900_wmky_0_C20261208000108.jpg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[威力盃北市奪隊史第2冠抱回百萬獎金　廖韋勛獲頒MVP | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/202612080165.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾

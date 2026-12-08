@@ -28,13 +28,13 @@ With just over a fortnight to go before Andy Burnham's self-imposed deadline, co
 
 
 ---
-## Mother of Henry Nowak's killer set for prison release
+## Mother of Henry Nowak's killer set for early prison release
 
 *2026-12-08*
 
 Vickrum Digwa's mother Kiran Kaur was jailed for three years in July for assisting an offender.
 
-> 原文出處：[Mother of Henry Nowak's killer set for prison release](https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Mother of Henry Nowak's killer set for early prison release](https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,13 +138,13 @@ Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying ti
 
 
 ---
-## We earn $290,000 - how our seesaw marriage has helped our careers
+## 'Seesaw marriage': The couples who take turns focusing on their careers
 
 *2026-12-08*
 
 So-called "seesaw marriages" see partners toggle who can focus entirely on their job ambitions.
 
-> 原文出處：[We earn $290,000 - how our seesaw marriage has helped our careers](https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['Seesaw marriage': The couples who take turns focusing on their careers](https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -298,16 +298,6 @@ Global and Ethiopian athletics bodies mourned her "tragic death", the cause and 
 
 
 ---
-## The unexpected and surprising details in the 958-page Man City document
-
-*2026-12-07*
-
-The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.
-
-> 原文出處：[The unexpected and surprising details in the 958-page Man City document](https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Pochettino's attacking tactics need time but early signs impressive
 
 *2026-12-08*
@@ -318,13 +308,13 @@ Manchester United's Premier League win against Coventry was their best performan
 
 
 ---
-## Norwich boss Clement to take medical leave
+## Trump given NBA championship ring by Knicks owner
 
-*2026-12-07*
+*2026-12-08*
 
-Norwich City boss Philippe Clement will take a "period of medical leave" from his role as head coach, the Championship club have announced.
+New York Knicks owner James Dolan gives US President Donald Trump an NBA championship ring after a report that the team's players chose to skip a White House visit.
 
-> 原文出處：[Norwich boss Clement to take medical leave](https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Trump given NBA championship ring by Knicks owner](https://www.bbc.co.uk/sport/basketball/articles/cm4gn0qwzj71o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -335,6 +325,16 @@ Norwich City boss Philippe Clement will take a "period of medical leave" from hi
 The Cleveland Guardians players had been accused of rigging bets placed on individual pitches.
 
 > 原文出處：[Two Major League Baseball pitchers convicted in six-figure gambling scheme](https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Norwich boss Clement to take medical leave
+
+*2026-12-07*
+
+Norwich City boss Philippe Clement will take a "period of medical leave" from his role as head coach, the Championship club have announced.
+
+> 原文出處：[Norwich boss Clement to take medical leave](https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

@@ -20,11 +20,11 @@
 
 越南政府总理黎明兴代表政府签署第418/NQ-CP号决议，部署2026年11月政府例行会议提出的各项任务和措施。
 
-![河内陈兴道桥项目施工现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FJ_FJdDPifpXC36gPHbIMC9_fwm32bptzreYoAAVh7IsUz-fODGFbcZytiFNq8IKjxWNxS2ohTTCA-2M9xFJ4ct7ewEjEBvDMYMo4pL9rqn00EhAhRiH6NPZRn27eytlGwyWpzkqdLhbMCqy9VcJP4fdUDnYs9rc_uAQRT_cXJDI%2Fvnanet_potal-ha-noi-cau-tran-hung-dao-dat-gan-40-khoi-luong-bat-dau-lap-dam-thep-8998496.jpg.avif&q=75)
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
 
-越南全国公共投资资金拨付额完成既定计划的55.5%
+APEC 2027: 越南可成为组织区域合作议程的中等强国
 
-据越南财政部的报告显示，截至2026年9月24日，全国公共投资资金拨付额达567.7761万亿越盾，完成政府总理交付计划的55.5%。与截至9月17日的数据相比（拨付540.5972万亿越盾，相当于计划的52.9%），一周内拨付资金增加了27.1789万亿越盾。
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[越南政府部署年底重点任务：力争公共投资资金拨付率达100%](https://zh.vietnamplus.vn/article-post272233.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -36,11 +36,11 @@
 
 12月8日上午，塔吉克斯坦共和国总统埃莫马利·拉赫蒙抵达河内，开始应越共中央总书记、国家主席苏林邀请，于12月8日至10日对越南进行正式访问。
 
-![同奈市隆城互通立交。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkwcxJlscdZGmfo7vN5Lc0hDsZNxaDRgQy2th6e5z8j19-0YRGQ5ccowHPsqZ4ilMoZoromXnyzKfqkiWOs1uek6VCC3OvCpc137UZsDS3tDYgrs2n9ZuKPDE6oG4El_sAA%2Fvnanet_potal-chinh-thuc-dua-vao-khai-thac-toan-bo-nut-giao-long-thanh-8809541.jpg.avif&q=75)
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
 
-越共中央政治局同意成立隆城经济特区 打造国家发展新动力
+APEC 2027: 越南可成为组织区域合作议程的中等强国
 
-越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问](https://zh.vietnamplus.vn/article-post272246.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -94,6 +94,20 @@
 
 
 ---
+## 越共中央总书记、国家主席苏林会见新加坡国会议长谢健平
+
+*2026-12-07*
+
+12月7日，越共中央总书记、国家主席苏林在河内会见正在对越南进行正式访问的新加坡国会议长谢健平。
+
+![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
+
+锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
+
+> 原文出處：[越共中央总书记、国家主席苏林会见新加坡国会议长谢健平](https://zh.vietnamplus.vn/article-post272220.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 借助G20契机深化越美合作 拓展发展新空间
 
 *2026-12-08*
@@ -116,11 +130,11 @@
 
 越南驻俄罗斯联邦大使邓明魁与俄罗斯联邦副总理、越俄政府间经贸和科技合作委员会俄方主席德米特里·切尔内申科（Dmitry Chernyshenko）7日在俄罗斯联邦政府办公厅驻地举行了工作会谈。
 
-![越南国会国防安全与对外委员会主任黎晋进。图自外交部](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8Ah_XIbilsnwsOYC9xhzpwvtAWyyiBdqg7vWe8iCHz5mLerZHFHSy3CCj3WJ46sA8h_PwnCI_R7igQnWtTHU0A17uNekNNuUCY3bN1keE901hvQCOl2Cn3WFm6tuVZiruX95b2qErupaHgeENpYFvwbRxom1ANzBmSQlW17KFbW_Y%2F06-12-2026-tang-cuong-hop-tac-nghi-vien-giua-viet-nam-voi-kazakhstan-va-lien-bang-nga-5e3205e4-details.jpg.avif&q=75)
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
 
-发挥议会外交作用，为越哈、越俄合作注入新动力
+APEC 2027: 越南可成为组织区域合作议程的中等强国
 
-应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达德巴伊和俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏及夫人将于2026年12月8日至13日率越南高级代表团对哈萨克斯坦和俄罗斯进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[越俄积极落实两国高层达成的共识](https://zh.vietnamplus.vn/article-post272244.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -158,33 +172,17 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 
 ---
-## 广治省批准两项总投资超6648万美元的排雷项目
-
-*2026-12-08*
-
-12月8日，广治省人民委员会表示，已批准该省以北和以南地区两项炸弹、地雷及未爆物清除项目第八阶段总体规划，预计总经费超过6648万美元。
-
-![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
-
-嘉莱省全力筹备2027年APEC高官会议
-
-从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
-
-> 原文出處：[广治省批准两项总投资超6648万美元的排雷项目](https://zh.vietnamplus.vn/article-post272242.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
 
 人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
 
-![同奈市隆城互通立交。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkwcxJlscdZGmfo7vN5Lc0hDsZNxaDRgQy2th6e5z8j19-0YRGQ5ccowHPsqZ4ilMoZoromXnyzKfqkiWOs1uek6VCC3OvCpc137UZsDS3tDYgrs2n9ZuKPDE6oG4El_sAA%2Fvnanet_potal-chinh-thuc-dua-vao-khai-thac-toan-bo-nut-giao-long-thanh-8809541.jpg.avif&q=75)
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
 
-越共中央政治局同意成立隆城经济特区 打造国家发展新动力
+APEC 2027: 越南可成为组织区域合作议程的中等强国
 
-越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -250,6 +248,22 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 
 ---
+## 广治省批准两项总投资超6648万美元的排雷项目
+
+*2026-12-08*
+
+12月8日，广治省人民委员会表示，已批准该省以北和以南地区两项炸弹、地雷及未爆物清除项目第八阶段总体规划，预计总经费超过6648万美元。
+
+![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+
+嘉莱省全力筹备2027年APEC高官会议
+
+从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+
+> 原文出處：[广治省批准两项总投资超6648万美元的排雷项目](https://zh.vietnamplus.vn/article-post272242.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## ESG标准化——提升上市企业竞争力
 
 *2026-12-08*
@@ -272,11 +286,11 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
 
-![会议现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzSZUy4dXW5voHR6QKS86LXHBxg8jjSrx_bKf_rsoa4dmtsGXA9xCgtSjmr2LJkokCQ%2Fvnanet_tran-cam-tu.jpg.avif&q=75)
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
 
-越共中央书记处常务书记陈锦秀：提高战略参谋质量，推动数字化转型取得实效
+APEC 2027: 越南可成为组织区域合作议程的中等强国
 
-12月7日，越共中央政治局委员、中央书记处常务书记、中央党机关党委书记陈锦秀在河内主持召开中央党机关党委常务委员会会议，按照越共中央政治局第366-QĐ/TW号规定，对集体和个人进行检视、评估和分类定级。
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[越共中央政治局同意成立隆城经济特区 打造国家发展新动力](https://zh.vietnamplus.vn/article-post272238.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -320,11 +334,11 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
 
-![同奈市隆城互通立交。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkwcxJlscdZGmfo7vN5Lc0hDsZNxaDRgQy2th6e5z8j19-0YRGQ5ccowHPsqZ4ilMoZoromXnyzKfqkiWOs1uek6VCC3OvCpc137UZsDS3tDYgrs2n9ZuKPDE6oG4El_sAA%2Fvnanet_potal-chinh-thuc-dua-vao-khai-thac-toan-bo-nut-giao-long-thanh-8809541.jpg.avif&q=75)
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
 
-越共中央政治局同意成立隆城经济特区 打造国家发展新动力
+APEC 2027: 越南可成为组织区域合作议程的中等强国
 
-越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[☀️ 越通社早安咖啡（2026.12.8）](https://zh.vietnamplus.vn/article-post272231.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -343,22 +357,6 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
 
 > 原文出處：[2026年前11月越南工业生产增长13% 动力来自加工制造业](https://zh.vietnamplus.vn/article-post272158.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 保护和发挥昆岛自然价值
-
-*2026-12-08*
-
-胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
-
-![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
-
-嘉莱省全力筹备2027年APEC高官会议
-
-从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
-
-> 原文出處：[保护和发挥昆岛自然价值](https://zh.vietnamplus.vn/article-post272121.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -428,11 +426,11 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 应日本国邀请，越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人吴芳璃于11月8日至11日对日本进行正式访问。访问期间，苏林总书记、国家主席及夫人会见了日本天皇与皇后，同日本首相高市早苗举行会谈、共同出席双方合作文件交换仪式并发表联合新闻公报。
 
-![同奈市隆城互通立交。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkwcxJlscdZGmfo7vN5Lc0hDsZNxaDRgQy2th6e5z8j19-0YRGQ5ccowHPsqZ4ilMoZoromXnyzKfqkiWOs1uek6VCC3OvCpc137UZsDS3tDYgrs2n9ZuKPDE6oG4El_sAA%2Fvnanet_potal-chinh-thuc-dua-vao-khai-thac-toan-bo-nut-giao-long-thanh-8809541.jpg.avif&q=75)
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
 
-越共中央政治局同意成立隆城经济特区 打造国家发展新动力
+APEC 2027: 越南可成为组织区域合作议程的中等强国
 
-越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://zh.vietnamplus.vn/article-post270930.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -460,13 +458,29 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 12月2日上午，越南政府总理黎明兴主持召开2026年11月例行政府会议，与全国34个省市及各部委、行业进行视频连线。会议重点评估2026年11月及前11个月经济社会发展情况，讨论公共投资资金拨付、国家目标计划实施情况以及2027年经济社会发展和国家财政预算的主要任务与措施。
 
-![越南政府例行会议：加快年末冲刺，为2027年两位数增长奠定基础](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F9aZEvUphJdBQ2slqc_d2gA0tnRPNZBy_pR0HPQC5FchgS-cnzIwKhXTjlY-W4oBc33VrsBUUioFUOWL7HuMv_4aJefFx0NJZLGPqug3kkkGBNU8xTBgBcwviffPga3vYVI3B7pnsc9xSVjv_hcQmyVleq8P2HerrSvlxnQFdoFxCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-thu-tuong-le-minh-hung-chu-tri-phien-hop-chinh-phu-thuong-ky-thang-11-nam-2026-9192543.jpg.avif&q=75)
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
 
-越南政府例行会议：加快年末冲刺，为2027年两位数增长奠定基础
+APEC 2027: 越南可成为组织区域合作议程的中等强国
 
-2026年前11个月，越南经济继续保持积极增长势头，多个行业和领域取得可喜成果，各项重大经济平衡基本得到保障。然而，完成增长目标、控制通胀以及破解投资和生产经营领域瓶颈的压力，对年末最后一个月的调控工作以及主动做好2027年计划准备提出了更高要求。
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[越南政府总理黎明兴：12月全力冲刺 力争完成2026年既定目标](https://zh.vietnamplus.vn/article-post271975.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 保护和发挥昆岛自然价值
+
+*2026-12-08*
+
+胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
+
+![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+
+嘉莱省全力筹备2027年APEC高官会议
+
+从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+
+> 原文出處：[保护和发挥昆岛自然价值](https://zh.vietnamplus.vn/article-post272121.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -499,6 +513,22 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 新加坡总理黄循财将于12月3日应越南政府总理黎明兴邀请对越南进行工作访问。新加坡驻越大使拉杰帕尔·辛格在接受媒体采访时表示，此访及两国密集的高层交往，充分体现了双方加强务实合作的政治决心和共同愿望。自两国关系提升为全面战略伙伴关系以来，双边合作不断深化，正朝着更加全面、务实的方向发展。
 
 > 原文出處：[越南政府总理黎明兴： VSIP是两国关系发展的生动见证](https://zh.vietnamplus.vn/article-post272065.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## APEC 2027: 越南可成为组织区域合作议程的中等强国
+
+*2026-12-08*
+
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+
+![同奈市隆城互通立交。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkwcxJlscdZGmfo7vN5Lc0hDsZNxaDRgQy2th6e5z8j19-0YRGQ5ccowHPsqZ4ilMoZoromXnyzKfqkiWOs1uek6VCC3OvCpc137UZsDS3tDYgrs2n9ZuKPDE6oG4El_sAA%2Fvnanet_potal-chinh-thuc-dua-vao-khai-thac-toan-bo-nut-giao-long-thanh-8809541.jpg.avif&q=75)
+
+越共中央政治局同意成立隆城经济特区 打造国家发展新动力
+
+越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
+
+> 原文出處：[APEC 2027: 越南可成为组织区域合作议程的中等强国](https://zh.vietnamplus.vn/article-post272248.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -806,6 +836,22 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 
 ---
+## 德国专家：进一步完善能源基础设施 提升高技术产业招商引资能力
+
+*2026-12-08*
+
+国际律师、财务会计与审计专家、德茂律师事务所 (Duane Morris)越南 LLC公司总经理奥利弗·马斯曼（Oliver Massmann）建议，越南应重点推进输电系统建设，完善电力交易机制，扩大绿电供应范围，从而提升高科技产业吸引外资能力。
+
+![广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif&q=75)
+
+中部地区多省市遭遇强降雨 多方面不同程度受损
+
+据越南农业与环境部堤防与防灾管理局统计，截至11月11日17时，中部地区强降雨已造成2人受伤（顺化市）；38座房屋屋顶被掀翻或受损（广治省12座、顺化市8座、广义省15座、得乐省3座）；11座房屋受到山体滑坡影响（岘港市9座、广义省2座）。目前，广义省福江乡低洼地区仍有部分房屋被淹，平均水深约0.5米。
+
+> 原文出處：[德国专家：进一步完善能源基础设施 提升高技术产业招商引资能力](https://zh.vietnamplus.vn/article-post272250.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 保护臭氧层助力越南减少约2.6亿吨二氧化碳排放
 
 *2026-12-04*
@@ -835,22 +881,6 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 据越南农业与环境部堤防与防灾管理局统计，截至11月11日17时，中部地区强降雨已造成2人受伤（顺化市）；38座房屋屋顶被掀翻或受损（广治省12座、顺化市8座、广义省15座、得乐省3座）；11座房屋受到山体滑坡影响（岘港市9座、广义省2座）。目前，广义省福江乡低洼地区仍有部分房屋被淹，平均水深约0.5米。
 
 > 原文出處：[李山岛海底的“拾荒者”](https://zh.vietnamplus.vn/article-post271774.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 世卫组织：越南为塑造全球气候适应型和低碳卫生系统框架作出贡献
-
-*2026-11-24*
-
-世界卫生组织（WHO）发表了一篇文章，介绍了一项开创性倡议带来的重要教训，使越南与加拿大共同成为首批试点采用世卫组织发布《建设气候适应型和低碳卫生系统的业务框架》相关指标的国家之一。
-
-![广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif&q=75)
-
-中部地区多省市遭遇强降雨 多方面不同程度受损
-
-据越南农业与环境部堤防与防灾管理局统计，截至11月11日17时，中部地区强降雨已造成2人受伤（顺化市）；38座房屋屋顶被掀翻或受损（广治省12座、顺化市8座、广义省15座、得乐省3座）；11座房屋受到山体滑坡影响（岘港市9座、广义省2座）。目前，广义省福江乡低洼地区仍有部分房屋被淹，平均水深约0.5米。
-
-> 原文出處：[世卫组织：越南为塑造全球气候适应型和低碳卫生系统框架作出贡献](https://zh.vietnamplus.vn/article-post271618.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

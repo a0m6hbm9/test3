@@ -22,7 +22,7 @@
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 
-![檔案照片顯示，一架馬來西亞航空波音777客機在晴朗無雲的天空下起飛。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c3d%2Flive%2Fd0809f00-f1de-11f1-be28-a7c392c6bd17.jpg.webp&q=75)
+![一名身穿白色襯衫男子（中）被兩名身穿藍色「澳洲聯邦警察」外套與防護背心的警員押送，三人背對鏡頭，臉容被技術處理模糊（8/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3cf4%2Flive%2F2706deb0-f2da-11f1-8a46-a7ae3d829d66.jpg.webp&q=75)
 
 美國傳媒取得的襲擊影片顯示，三名青少年與梁傑財在車廂內發生衝突，其中一名12歲男童向他揮拳。其後，梁傑財跑出車廂，來到Fort Hamilton Parkway地鐵站月台。
 
@@ -316,7 +316,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 在橫店影視城負責素人短劇拍攝項目的張金泉導演記得，在今年國慶假期，僅明清宮一個區域，每天就要給來自中國各地的遊客拍攝上百部體驗式短劇，這意味著明清宮的7個取景地需要同時開工，每個待機導演需要拍攝15部以上。
 
-![檔案照片顯示，一架馬來西亞航空波音777客機在晴朗無雲的天空下起飛。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c3d%2Flive%2Fd0809f00-f1de-11f1-be28-a7c392c6bd17.jpg.webp&q=75)
+![一名身穿白色襯衫男子（中）被兩名身穿藍色「澳洲聯邦警察」外套與防護背心的警員押送，三人背對鏡頭，臉容被技術處理模糊（8/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3cf4%2Flive%2F2706deb0-f2da-11f1-8a46-a7ae3d829d66.jpg.webp&q=75)
 
 「這還是我們只拍了提前預約的遊客的情況下，有些遊客想現場買票來玩，我們都拒絕了，真的拍不過來。」張金泉這樣說。
 
@@ -568,7 +568,7 @@ AI人工智慧競賽大幅提升對某些先進晶片的需求，這些晶片為
 
 與此同時，印度的晶片製造業因數十年忽視而停滯——直到政府五年前啟動該使命，才帶來快速變化。
 
-![檔案照片顯示，一架馬來西亞航空波音777客機在晴朗無雲的天空下起飛。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c3d%2Flive%2Fd0809f00-f1de-11f1-be28-a7c392c6bd17.jpg.webp&q=75)
+![一名身穿白色襯衫男子（中）被兩名身穿藍色「澳洲聯邦警察」外套與防護背心的警員押送，三人背對鏡頭，臉容被技術處理模糊（8/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3cf4%2Flive%2F2706deb0-f2da-11f1-8a46-a7ae3d829d66.jpg.webp&q=75)
 
 根據券商傑富瑞（Jefferies）近期報告，印度的抱負已從「政策意圖」轉為「執行」。憑藉至少12座製造設施的200億美元投資，以及政府的大額財政補貼，印度已成功讓一座晶片製造廠動工。
 

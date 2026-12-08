@@ -1,3 +1,13 @@
+## https://vt.tiktok.com/ZSsKKqdHe/
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://vt.tiktok.com/ZSsKKqdHe/
+
+> 原文出處：[https://vt.tiktok.com/ZSsKKqdHe/](https://cofacts.tw/article/1exdyo1een9xz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 3:38
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1431,49 +1441,3 @@ https://instagram.com/p/DgnHnDCtVgE/
 https://koyumi-tokyo.com/zh-tw/products/renaissance-cream?utm_source=Facebook&utm_medium=Broad%20TW%20%7C%20Purchase%20%7C%20renaissance-cream%20%7C%20LP&utm_campaign=Testing%20%C2%B7%20Cr%C3%A8me%20Renaissance%20%C2%B7%20TW&utm_content=FENNKO-TW-136%20%7C%20vid%C3%A9o%20%7C%20koriderm%20i07%20%7C%20VO%20TW&campaign_id=120249749911960046&ad_id=120249879378680046&utm_id=120249749911960046&utm_term=120249749972500046&fbclid=PAdGRzdgWDpC9leHRuA2FlbQEwAHBkb2YCYWRpZAGrNr_gSYyOc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn-NCh_hoinIIMxZFLaETSpeEJmCpdh6I__8tqRQtViYwNABdVw3vYYMG3IfU_aem_1SMakQP_lqTN-33Hw_XiKg
 
 > 原文出處：[https://koyumi-tokyo.com/zh-tw/products/renaissance-cream?utm_source=Facebook&ut…](https://cofacts.tw/article/3igxrjbsgyjz8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 平常有在用 LINE 相簿的朋友，記得去檢查一下自己的設定喔！
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-平常有在用 LINE 相簿的朋友，記得去檢查一下自己的設定喔！
-
-我們平常出去玩，聚餐、拍毛孩的照片，都很習慣直接丟到 LINE 相簿裡，方便大家存取，但可能很多人都沒注意到，原來相簿裡還有一個資料使用授權的設定！
-
-除了照片，影片，
-
-就連拍攝時間，
-
-地點等資訊，
-
-都可能在授權使用的範圍內，相關資料也可能提供給 LINE 的關係企業及委外廠商！
-
-尤其是習慣把證件，
-
-私人文件放在相簿裡的朋友，更要多留意一下！
-
-大家可以花個幾秒鐘檢查～
-
-👉 打開 LINE
-
-👉 點選「設定」
-
-👉 找到「相簿」
-
-👉 將「同意提供相簿項目資訊」關閉
-
-如果原本就是開啟的，
-
-又不希望授權這些資料，
-
-就記得手動關掉喔！
-
-現在手機裡真的存了太多我們的生活點滴，隱私這種事，能多注意一點總是好的😊
-
-也記得提醒家人朋友去檢查一下喔！
-
-#個資安全
-
-> 原文出處：[平常有在用 LINE 相簿的朋友，記得去檢查一下自己的設定喔！](https://cofacts.tw/article/32fv5fo4tm96a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

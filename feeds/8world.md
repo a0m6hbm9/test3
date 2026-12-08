@@ -410,6 +410,44 @@ There are currently 17 active dengue clusters islandwide, including three hotspo
 
 
 ---
+## 纽约地铁再传袭击事件 泰国女子忆述惊险经历
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2FWhatsApp%2520Image%25202026-12-08%2520at%25203.54.03%2520PM.jpeg%3Fitok%3DX2V5NTC0&q=75)
+
+美国纽约一名男子在地铁月台大声叫骂和威胁，随后试图动手攻击乘客。（图：Thanyarat Facebook）
+
+美国纽约地铁再传袭击事件。一名泰国女子与同事下班后等候地铁时，遭一名男子持棍威胁和袭击。女子接受《8视界新闻网》访问时坦言，这次经历让她更加担忧日常通勤的安全。
+
+34岁的内容创作者塔尼亚拉特（Thanyarat）昨天（7日）在Facebook发布视频。她称事件发生在发帖前几小时，至今想起仍心有余悸。
+
+塔尼亚拉特接受《8视界新闻网》访问时说，在当地6日晚间11点30分左右，她和同事正在月台等候6号线地铁，准备下班回家。一名男子突然走近两人，大声叫骂并出言威胁，随后也骚扰月台上的其他乘客。
+
+视频显示，男子手持疑似木棍不断高声叫骂，月台上的乘客纷纷走避。
+
+塔尼亚拉特表示，几分钟后，男子突然扑向她和同事，两人赶紧跑开。画面上可见，男子一度朝塔尼亚拉特的女同事近距离挥棍，所幸棍子只打到女同事的手提袋，女同事还是害怕得叫出声来。
+
+塔尼亚拉特在帖文中说，虽然两人都没有受伤，但事发经过让她们至今仍感到害怕。
+
+她透露，自己在纽约住了约五年，经常工作到深夜再搭地铁回家，这次经历让她更担心通勤时的安全。
+
+她表示平时搭地铁会留意周围的情况，尽量待在其他乘客附近，避免与人发生冲突。如果有人表现出攻击性，她会与对方保持距离，但即使有所防备，类似事件仍可能突然发生。
+
+她希望公开这段视频能让更多人关注地铁安全，也促请有关当局采取进一步措施，防止类似事件重演。
+
+纽约地铁近期接连发生致命袭击，42岁中国籍厨师梁杰财11月25日在布鲁克林搭乘地铁时遭围殴，在本月4日伤重不治。
+
+在他逝世当天，布朗克斯区福特汉姆路地铁站也发生致命刺伤案。一名37岁男子因女友在列车上与人发生争执，接到求助后赶到车站，随后身中多刀，送院后不治。
+
+![华裔厨师遇袭身亡 特朗普同意助家属取得赴美签证](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2307850749.jpg%3Fitok%3DXyCLeNSm&q=75)
+
+![纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Funtitled.jpg%3Fitok%3DsJMMR7tr&q=75)
+
+> 原文出處：[纽约地铁再传袭击事件 泰国女子忆述惊险经历](https://www.8world.com/world/man-shouts-on-new-york-city-subway-platform-3363501)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 韩国拟修法 将刑事责任年龄降至13岁
 
 *2026-12-08*
@@ -719,44 +757,6 @@ A Nvidia shareholder filed a suit in a Delaware court on the 4th, alleging that 
 ![涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
 
 > 原文出處：[不满黄仁勋复职 英伟达股东起诉董事会](https://www.8world.com/world/nvidia-jensen-huang-3363251)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 中国厨师伤重逝世同天 纽约地铁再有男子被刺身亡
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fnew_york.jpg%3Fitok%3Dx6MllAiI&q=75)
-
-纽约公共交通系统今年以来发生的10起凶杀案。（图：纽约邮报）
-
-42岁中国籍厨师梁杰财在美国纽约地铁遭围殴不治身亡 。就在他逝世当天，一名37岁美国男子在地铁上与另一名乘客因座位发生争执，在与妻子准备下车时遭对方连刺两刀，送院后不治。
-
-这是纽约公共交通系统今年以来发生的第十起凶杀案。
-
-美国媒体《纽约邮报》引述执法消息人士报道，这起袭击发生于上星期五（4日）下午4点左右，地点在曼哈顿第59街-哥伦布圆环站（Columbus Circle station）北向列车。
-
-报道称，死者迈克尔·布朗（Michael Brown）当时和妻子在列车上，布朗随后与另一名乘客因座位发生口角。
-
-而当两人准备从地铁站下车时，对方突然拔刀对布朗连刺两刀，随后逃离现场。
-
-监控画面显示，布朗受伤后抓着扶手，踉跄地走上楼梯来到街面，妻子陪在他身边。他被紧急送院，过后宣告不治。
-
-警方说，嫌疑人约19岁，留着辫发、身穿黑衣。当时与他同行的还有一名身穿米色外套、年龄约20多岁的女子。
-
-在布朗遇刺当天， 早前在布鲁克林一座地铁站遭三个青少年围殴的42岁中国籍厨师梁杰财也伤重不治 。
-
-梁杰财于11月25日下班回家途中在地铁遇袭，导致颅骨骨折及脑出血，送院后于上星期五（4日）伤重不治。
-
-他遇袭后陷入昏迷，靠设备维持生命超过一星期。
-
-报道指出，纽约公共交通系统今年以来的重大罪案同比增加近4%。
-
-![华裔厨师遇袭身亡 特朗普同意助家属取得赴美签证](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2307850749.jpg%3Fitok%3DXyCLeNSm&q=75)
-
-![纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Funtitled.jpg%3Fitok%3DsJMMR7tr&q=75)
-
-> 原文出處：[中国厨师伤重逝世同天 纽约地铁再有男子被刺身亡](https://www.8world.com/world/spat-over-subway-seat-sparked-fatal-nyc-stabbing-3363236)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1566,6 +1566,56 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
+## 韩国影后家中遭持刀劫匪闯入！抢匪竟嫌“没钻石”、要求汇款
+
+*2026-12-08*
+
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_jk-zone_korean-actress-bae-du-na-home-raided-by-armed-thief.jpeg%3Fitok%3D1tz7zudz&q=75)
+
+Bae Du Na says knife-wielding robber broke into her home, complained there were 'no diamonds' and demanded a transfer
+
+Korean actress Bae Du Na recently recounted a past incident on the YouTube programme Fairy Jaehyung, revealing that when she was in her 20s, a knife-wielding robber broke into her home. Only her mother was at home at the time, and after failing to find any valuables, the robber even mocked the family to her face for not having any jewellery or diamonds. The robber then forced Bae Du Na's mother to hand over her ATM card, and after failing to withdraw any money, demanded a direct bank transfer instead. Her mother snapped back on the spot and hung up the phone.
+
+裴斗娜近日在YouTube节目《妖精在炯》谈及往事，透露自己20多岁时，家中曾遭劫匪持刀闯入。
+
+案发时只有裴斗娜母亲在家，劫匪翻找财物未果，还当面讥讽裴家连珠宝和钻石都没有。
+
+劫匪随后逼裴斗娜母亲交出提款卡，提款失败后还要求直接汇款，裴母当场回呛并挂断电话。
+
+（综合讯）韩国影后裴斗娜近日登上YouTube频道节目《妖精在炯》，分享生活点滴，揭露一段年轻时家中遭遇抢劫的惊险经历。
+
+裴斗娜透露，自己20多岁时，家中曾遭劫匪持刀闯入。当时只有母亲独自在家，劫匪在屋内寻找值钱财物，却始终找不到珠宝，甚至当面嫌弃：“裴斗娜怎么连一颗钻石都没有？”。
+
+更离谱的是，劫匪随后还逼迫裴斗娜的母亲交出提款卡，试图提取现金。没想到提款不顺利，对方竟厚着脸皮打电话给裴母，要求她直接汇款。面对如此无理的要求，裴斗娜的母亲毫不客气地反击，随后直接挂断电话。
+
+接棒李英爱、奉俊昊！裴斗娜入选柏林影展评审团，韩国演员第3人
+
+![接棒李英爱、奉俊昊！裴斗娜入选柏林影展评审团，韩国演员第3人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F30%2F20260130_ent_bae-doona-1.jpg%3Fitok%3DEPSKQ2YH&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[韩国影后家中遭持刀劫匪闯入！抢匪竟嫌“没钻石”、要求汇款](https://www.8world.com/jk-zone/korean-actress-bae-du-na-home-raided-by-armed-thief-3363506)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 迟来的“毕业派对”！陈罗密欧趁休息日宠粉，自掏腰包备礼答谢10年陪伴
 
 *2026-12-08*
@@ -1909,70 +1959,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[舞台剧《夹心》征求女主角 45岁的“林美玲”，你在哪里？](https://www.8world.com/e-news/mandarin-play-sandwiched-seeks-female-lead-3363271)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## NONO入狱后，朱海君被目击现身旗山天后宫
-
-*2026-12-08*
-
-因为杨林的一句话，陈升和齐秦在餐厅打起来了！
-
-金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
-
-4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_angel-chu-spotted-at-qishan-tianhou-temple-after-nono-imprisonment.jpeg%3Fitok%3DOL63-3tN&q=75)
-
-After NONO was jailed, Ange Chu spotted at Qishan Tianhou Temple
-
-Angel Chu was recently seen at Qishan Tianhou Temple in Kaohsiung as a goodwill ambassador for the Golden Tiger Lord Association, suggesting she is gradually resuming public appearances after the controversy. People at the scene said she looked noticeably slimmer than before, but appeared to be in stable condition. She remained warm in front of cameras, smiling and proactively interacting with others. Chu had earlier cut back on entertainment work and also ended her 14-year collaboration with Haoji Records; since the start of this year, she has gradually returned to the spotlight and taken part in different programmes.
-
-朱海君近日现身高雄旗山天后宫，担任金虎爷会亲善大使，显示她在风波后正逐步恢复公开活动。
-
-现场民众指出，朱海君比过去消瘦不少，但气色稳定，面对镜头仍亲切微笑、主动互动。
-
-朱海君早前一度减少演艺工作，也结束与豪记唱片长达14年的合作；今年起已陆续回归幕前，参与不同节目。
-
-（综合讯）老公NONO性侵案罪成入狱，金曲台语歌后朱海君近期也逐渐重返演艺圈，近日现身高雄旗山天后宫，担任金虎爷会亲善大使。
-
-有民众在现场巧遇朱海君，发现她比过去明显消瘦许多，但气色不错，面对镜头仍亲切微笑、比赞。
-
-照片曝光后，网友纷纷留言表示心疼，也赞赏她亲民、坚强。
-
-朱海君过去曾减少演艺活动，并结束与豪记唱片长达14年的合作关系。今年开始逐渐恢复幕前工作，重新参与各类节目。
-
-NONO刚入狱，另涉性侵女员工、猥亵粉丝案 二审仍判无罪
-
-![NONO刚入狱，另涉性侵女员工、猥亵粉丝案 二审仍判无罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F23%2F20260423_ent_nono.jpg%3Fitok%3DUnL-p8dC&q=75)
-
-NONO性侵未遂案上诉遭驳回，确定入狱服刑2年半！检方启动防逃机制
-
-![NONO性侵未遂案上诉遭驳回，确定入狱服刑2年半！检方启动防逃机制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_nono.jpg%3Fitok%3Dlrl2OLBS&q=75)
-
-被爆和NONO离婚，朱海君身边牵手的“护花使者”是谁？
-
-![被爆和NONO离婚，朱海君身边牵手的“护花使者”是谁？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F21%2F20260421_ent_angel-chu_01.jpg%3Fitok%3DCluq5e3F&q=75)
-
-被传和NONO离婚，朱海君暴瘦演出躲媒体！陈凯伦：大家都听说了
-
-![被传和NONO离婚，朱海君暴瘦演出躲媒体！陈凯伦：大家都听说了](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F11%2F20260411_ent_angel-chu.jpg%3Fitok%3DTlRulg7g&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[NONO入狱后，朱海君被目击现身旗山天后宫](https://www.8world.com/e-news/angel-chu-spotted-at-qishan-tianhou-temple-after-nono-imprisonment-3363241)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

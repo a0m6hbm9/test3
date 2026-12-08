@@ -2928,6 +2928,20 @@ X (formerly Twitter)
 
 Stories from ABC News
 
+Monday Finance with David Chau
+
+Business, Economics and Finance
+
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
+
+Has Video Duration: 1 minute 43 seconds .
+
+How much further could the Australian dollar fall?
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fea270439851e3b931262b27c6c29c33d&q=75)
+
+Has Video Duration: 2 minutes 56 seconds .
+
 16 victims of Bondi terror attack remembered
 
 ![Photos of the 16 victims of the Bondi terror attack in two lines of 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F056ee373feb51ec14154b13fe62d3a53&q=75)
@@ -2950,23 +2964,7 @@ Has Video Duration: 49 seconds .
 
 Friday Finance with David Chau
 
-Business, Economics and Finance
-
-![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
-
 Has Video Duration: 1 minute 54 seconds .
-
-Senator Warren accuses Nvidia's Huang of lying
-
-![Senator Elizabeth Warren raises hand angrily](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3163d6188a12dc9c9e4c37ffd1448fbf&q=75)
-
-Has Video Duration: 1 minute 21 seconds .
-
-Senator Kennedy's spat with Jensen Huang over affairs
-
-![US Senator John Kennedy raises hand in frustration](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F155cede928e9707022367510501a8e5e&q=75)
-
-Has Video Duration: 1 minute 8 seconds .
 
 > 原文出處：[视频：尼泊尔致命山洪，巨石顺流而下](https://www.abc.net.au/chinese/2026-08-28/huge-boulder-rolls-down-river-in-deadly-nepal-flash-floods-/107089586)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -3544,6 +3542,20 @@ X (formerly Twitter)
 
 Stories from ABC News
 
+Monday Finance with David Chau
+
+Business, Economics and Finance
+
+![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
+
+Has Video Duration: 1 minute 43 seconds .
+
+How much further could the Australian dollar fall?
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fea270439851e3b931262b27c6c29c33d&q=75)
+
+Has Video Duration: 2 minutes 56 seconds .
+
 16 victims of Bondi terror attack remembered
 
 ![Photos of the 16 victims of the Bondi terror attack in two lines of 8](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F056ee373feb51ec14154b13fe62d3a53&q=75)
@@ -3566,23 +3578,7 @@ Has Video Duration: 49 seconds .
 
 Friday Finance with David Chau
 
-Business, Economics and Finance
-
-![David Chau's Finance Report: Portrait photo of man smiling with glasses and blue suit.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd95b4175c1c771b391eac4c59dcfb83f&q=75)
-
 Has Video Duration: 1 minute 54 seconds .
-
-Senator Warren accuses Nvidia's Huang of lying
-
-![Senator Elizabeth Warren raises hand angrily](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3163d6188a12dc9c9e4c37ffd1448fbf&q=75)
-
-Has Video Duration: 1 minute 21 seconds .
-
-Senator Kennedy's spat with Jensen Huang over affairs
-
-![US Senator John Kennedy raises hand in frustration](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F155cede928e9707022367510501a8e5e&q=75)
-
-Has Video Duration: 1 minute 8 seconds .
 
 > 原文出處：[动画视频：“海洋赢家号”货船路径](https://www.abc.net.au/chinese/2026-08-24/%E5%8A%A8%E7%94%BB%E8%A7%86%E9%A2%91-%E6%B5%B7%E6%B4%8B%E8%B5%A2%E5%AE%B6%E5%8F%B7-%E8%B4%A7%E8%88%B9%E8%B7%AF%E5%BE%84/107071268)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -5280,41 +5276,41 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
-'The Odyssey' leads Golden Globe nominations
+Kelpie's big vocab celebrated
 
-![Christopher Nolan on set with arm up, Matt Damon and Zendaya in character off to one side](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F867fd3ebea015e23142fe3f501459bbb&q=75)
+![Billie, a kelpie-border collie cross, surrounded by her toy collection she knows by name and retrieve them on command.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe5d7c1e19c47c1a6f6b25bd1e11be0ca&q=75)
 
-Has Audio Duration: 3 minutes 51 seconds .
+Has Audio Duration: 4 minutes 4 seconds .
 
-German far-right leader on verge of governing
-
-![A man in a suit holds a sign in the shape of a loveheart, decorated with Ulrich Siegmund's face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdc52f21296a5963f61e783f98930e8c0&q=75)
-
-Has Audio Duration: 3 minutes 45 seconds .
-
-UK Storm Shadow missile pledge
-
-![Three servicemen in uniform stand near an underground shelter, as smoke rises from rubble.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2f19efe72a340d5544f0b5ff2dfbebec&q=75)
-
-Has Audio Duration: 4 minutes 11 seconds .
-
-Interest rate decision looms
-
-![New houses in a sub division in Tasmania.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd6bd323d59f3cf145675de292a57475e&q=75)
-
-Has Audio Duration: 2 minutes 33 seconds .
-
-Record number of deaths in custody
-
-![Protesters at a deaths in custody](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F84e2abb10cc0dc3537bc86f91f5c2c78&q=75)
-
-Has Audio Duration: 4 minutes 35 seconds .
-
-Racism inquiry recommends truth telling
+Indigenous racism inquiry calls for truth telling
 
 ![Two men and two women sit behind a table with laptops and papers.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F84ef972effadfd5f598612f3843e2e48&q=75)
 
-Has Audio Duration: 4 minutes 52 seconds .
+Has Audio Duration: 4 minutes 47 seconds .
+
+RBA leaves cash rate unchanged
+
+![Image of a house, percentage sign and money for interest rates](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F24159aaeddda5a9f53c01009b6983592&q=75)
+
+Has Audio Duration: 4 minutes 6 seconds .
+
+Suspected Chinese spy arrested in Sydney
+
+![Man in white escorted by two police officers](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F61c8a23e228ce77be1608da037f4c26a&q=75)
+
+Has Audio Duration: 3 minutes 10 seconds .
+
+Carmen murder trial starts in Thailand
+
+![A man with dark circles under his eyes holds a phone to his ear, behind bars and a metal screen.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F259df11529e78abc2ad8011e2916a6aa&q=75)
+
+Has Audio Duration: 3 minutes 47 seconds .
+
+Cyber security incident forces Woolworths offline
+
+![Phone screen shows unavailable online shopping on Woolworths app](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fde0b216998d4d862115f8ad28aee9322&q=75)
+
+Has Audio Duration: 3 minutes 39 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

@@ -166,6 +166,20 @@
 
 
 ---
+## 12月8日汇率：美元和人民币汇率同步下跌
+
+*2026-12-08*
+
+12月8日上午，各银行越南盾（VND）兑美元（USD）和人民币（NDT）汇率同步下跌。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[12月8日汇率：美元和人民币汇率同步下跌](https://cn.sggp.org.vn/12月8日汇率美元和人民币汇率同步下跌-post147406.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 胡志明市成功破获近7000起毒品案 警惕跨国操控作案新手段
 
 *2026-12-08*
@@ -247,20 +261,6 @@
 越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
 
 > 原文出處：[中国人民银行2026年11月增加黄金储备](https://cn.sggp.org.vn/中国人民银行2026年11月增加黄金储备-post147389.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 2026年12月7日国际经济要闻
-
-*2026-12-08*
-
-2026年12月7日，国际经济领域有多项值得关注的消息。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[2026年12月7日国际经济要闻](https://cn.sggp.org.vn/2026年12月7日国际经济要闻-post147392.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -346,17 +346,17 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-## 逾30万人次参观越南2026年OCOP博览会
+## 2026年12月7日国际经济要闻
 
-*2026-12-06*
+*2026-12-08*
 
-12月6日晚，为期4天（12月3日至6日）的越南2026年“一乡一品”（OCOP）博览会在胡志明市阮惠步行街举行闭幕式。
+2026年12月7日，国际经济领域有多项值得关注的消息。
 
 ![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
 
 越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
 
-> 原文出處：[逾30万人次参观越南2026年OCOP博览会](https://cn.sggp.org.vn/逾30万人次参观越南2026年ocop博览会-post147335.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[2026年12月7日国际经济要闻](https://cn.sggp.org.vn/2026年12月7日国际经济要闻-post147392.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -444,20 +444,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-## 越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-*2026-12-08*
-
-流入越南的外商直接投资继续保持积极增长，2026年前11个月实际到位资金达到近5年来同期最高水平。然而，为充分发挥这股资金流的效益，越南需要推动外资企业与国内企业加强联系，发展配套产业，提升生产能力，使越南企业更深入地参与全球供应链。
-
-![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
-
-2026年前11月越南工业生产增长13% 动力来自加工制造业
-
-> 原文出處：[越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位](https://cn.sggp.org.vn/越南吸引fdi规模持续增长提升越南企业在全球供应链中的地位-post147360.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 广治省批准两项总投资超6648万美元的排雷项目
 
 *2026-12-08*
@@ -497,20 +483,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
 
 > 原文出處：[安东坊公安成功破获盗窃案 将青釉瓷香炉归还义安会馆](https://cn.sggp.org.vn/安东坊公安成功破获盗窃案-将青釉瓷香炉归还义安会馆-post147207.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南政府部署年底重点任务：力争公共投资资金拨付率达100%
-
-*2026-12-08*
-
-越南政府总理黎明兴代表政府签署第418号《决议》，部署2026年11月政府例行会议提出的各项任务和措施。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[越南政府部署年底重点任务：力争公共投资资金拨付率达100%](https://cn.sggp.org.vn/越南政府部署年底重点任务力争公共投资资金拨付率达100-post147400.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

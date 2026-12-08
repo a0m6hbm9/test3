@@ -208,6 +208,34 @@ Usaha itu selaras dengan pendekatan kerajaan negeri untuk memperluas akses udara
 
 
 ---
+## Sikie nafi Anyi calon mesra GPS, minta pengundi tidak terkeliru - TVS
+
+*2026-12-07*
+
+KANOWIT, 7 Dis: Dakwaan bahawa calon bebas bagi kerusi Dewan Undangan Negeri (DUN) Ngemah, Anyi Jana merupakan calon mesra Gabungan Parti Sarawak (GPS) tidak seharusnya terus dimainkan sepanjang tempoh kempen Pilihan Raya Umum (PRU) DUN Sarawak ke-13. Presiden Parti Rakyat Sarawak (PRS), Dato Sri John Sikie Tayai berkata, kedudukan Anyi selepas mengambil keputusan keluar daripada GPS telah dijelaskan oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-17.jpg&q=75)
+
+Presiden Parti Rakyat Sarawak (PRS), Dato Sri John Sikie Tayai berkata, kedudukan Anyi selepas mengambil keputusan keluar daripada GPS telah dijelaskan oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
+
+“Jadi, Premier sudah tegas, kalau keluar daripada PRS, bererti dia keluar daripada GPS,” katanya.
+
+Beliau berkata demikian ketika ditemui TVS selepas turun membantu kempen calon GPS bagi DUN Ngemah, Alexander Donald, di Dewan Penghulu Seribu, Nanga Tada, di sini, hari ini.
+
+Sehubungan itu, Sikie mengingatkan pengundi supaya tidak terpengaruh dengan dakwaan berkenaan yang masih dibangkitkan sepanjang tempoh berkempen.
+
+“Saya harap jangan kena tipu atau dibohongi oleh pihak yang masih terus mengatakan khususnya bahawa Anyi ialah calon mesra GPS.
+
+“Itu tidak benar, tidak benar sama sekali,” ujarnya.
+
+Terdahulu, Anyi mengambil keputusan bertanding sebagai calon bebas selepas tidak dicalonkan semula untuk mempertahankan kerusi DUN Ngemah.
+
+Pada PRU DUN Sarawak ke-13, Alexander berdepan saingan tiga penjuru menentang Anyi dan calon Parti Bansa Dayak Sarawak (PBDS), Tedwin Beti.-TVS
+
+> 原文出處：[Sikie nafi Anyi calon mesra GPS, minta pengundi tidak terkeliru - TVS](https://www.tvsarawak.my/2026/12/07/sikie-nafi-anyi-calon-mesra-gps-minta-pengundi-tidak-terkeliru/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 砂同心善堂喜迎一甲子 秉慈悲精神持续济世 - TVS
 
 *2026-12-07*
@@ -237,34 +265,6 @@ Usaha itu selaras dengan pendekatan kerajaan negeri untuk memperluas akses udara
 宋大峰祖师慈悲济世、无私奉献精神，也成为善堂世代传承及推动慈善公益事业的重要理念。
 
 > 原文出處：[砂同心善堂喜迎一甲子 秉慈悲精神持续济世 - TVS](https://www.tvsarawak.my/2026/12/07/%e7%a0%82%e5%90%8c%e5%bf%83%e5%96%84%e5%a0%82%e5%96%9c%e8%bf%8e%e4%b8%80%e7%94%b2%e5%ad%90-%e7%a7%89%e6%85%88%e6%82%b2%e7%b2%be%e7%a5%9e%e6%8c%81%e7%bb%ad%e6%b5%8e%e4%b8%96/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Sikie nafi Anyi calon mesra GPS, minta pengundi tidak terkeliru - TVS
-
-*2026-12-07*
-
-KANOWIT, 7 Dis: Dakwaan bahawa calon bebas bagi kerusi Dewan Undangan Negeri (DUN) Ngemah, Anyi Jana merupakan calon mesra Gabungan Parti Sarawak (GPS) tidak seharusnya terus dimainkan sepanjang tempoh kempen Pilihan Raya Umum (PRU) DUN Sarawak ke-13. Presiden Parti Rakyat Sarawak (PRS), Dato Sri John Sikie Tayai berkata, kedudukan Anyi selepas mengambil keputusan keluar daripada GPS telah dijelaskan oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FUnknown-17.jpg&q=75)
-
-Presiden Parti Rakyat Sarawak (PRS), Dato Sri John Sikie Tayai berkata, kedudukan Anyi selepas mengambil keputusan keluar daripada GPS telah dijelaskan oleh Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
-
-“Jadi, Premier sudah tegas, kalau keluar daripada PRS, bererti dia keluar daripada GPS,” katanya.
-
-Beliau berkata demikian ketika ditemui TVS selepas turun membantu kempen calon GPS bagi DUN Ngemah, Alexander Donald, di Dewan Penghulu Seribu, Nanga Tada, di sini, hari ini.
-
-Sehubungan itu, Sikie mengingatkan pengundi supaya tidak terpengaruh dengan dakwaan berkenaan yang masih dibangkitkan sepanjang tempoh berkempen.
-
-“Saya harap jangan kena tipu atau dibohongi oleh pihak yang masih terus mengatakan khususnya bahawa Anyi ialah calon mesra GPS.
-
-“Itu tidak benar, tidak benar sama sekali,” ujarnya.
-
-Terdahulu, Anyi mengambil keputusan bertanding sebagai calon bebas selepas tidak dicalonkan semula untuk mempertahankan kerusi DUN Ngemah.
-
-Pada PRU DUN Sarawak ke-13, Alexander berdepan saingan tiga penjuru menentang Anyi dan calon Parti Bansa Dayak Sarawak (PBDS), Tedwin Beti.-TVS
-
-> 原文出處：[Sikie nafi Anyi calon mesra GPS, minta pengundi tidak terkeliru - TVS](https://www.tvsarawak.my/2026/12/07/sikie-nafi-anyi-calon-mesra-gps-minta-pengundi-tidak-terkeliru/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
