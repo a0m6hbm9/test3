@@ -256,11 +256,11 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 
 越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
 
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+![会议现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzSZUy4dXW5voHR6QKS86LXHBxg8jjSrx_bKf_rsoa4dmtsGXA9xCgtSjmr2LJkokCQ%2Fvnanet_tran-cam-tu.jpg.avif&q=75)
 
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+越共中央书记处常务书记陈锦秀：提高战略参谋质量，推动数字化转型取得实效
 
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+12月7日，越共中央政治局委员、中央书记处常务书记、中央党机关党委书记陈锦秀在河内主持召开中央党机关党委常务委员会会议，按照越共中央政治局第366-QĐ/TW号规定，对集体和个人进行检视、评估和分类定级。
 
 > 原文出處：[越共中央政治局同意成立隆城经济特区 打造国家发展新动力](https://zh.vietnamplus.vn/article-post272238.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

@@ -182,8 +182,6 @@
 
 查默斯曾命令这些涉中资投资人，包括香港英德公司（Hong Kong Ying Tak Limited）、Real International Resources Limited、Qogir Trading & Service Co. Limited与 Chuanyou Cong（音译：丛川友），在7月前将所持北方矿业股份出售「予非其关联方人士」。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 他在声明中表示：「在澳洲的外国投资人必须遵守澳洲法律。」
 
 北方矿业已将其布朗斯山脉（Browns Range）矿场定位为重稀土元素镝（dysprosium）与铽（terbium）的「未来非中国供应基石」，这两种元素对国防与数位科技皆至关重要。

@@ -300,7 +300,7 @@ Mudzakir將在8日下午代表台灣遠洋漁工出席漁工最低工資會議�
 
 疾管署今（8）日公布國內新增1例麻疹境外移入病例，是一名中部30多歲男性，11月中旬前往越南後確診，已經匡列120名接觸者監測。此外今（2026）年適逢聖嬰暖冬，國內仍有2起本土登革熱群聚在監測期。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304186%2F6MCG3Y3NoS5qAv83hrtqvrqAXCjlO6uF6kyK3Kwd.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304186%2Fconversions%2F6MCG3Y3NoS5qAv83hrtqvrqAXCjlO6uF6kyK3Kwd-cover_lg.webp&q=75)
 
 歲末出國旅遊要特別小心，疾管署公布，國內新增1例麻疹境外移入病例，是一名中部30多歲本國籍男性，11月中旬前往越南，返國8天後出現發燒、咳嗽及腹瀉，前後3度就醫，直到臉部及胸背出疹才確診麻疹，衛生單位已匡列120名接觸者監測。
 

@@ -278,16 +278,6 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
-## The unexpected and surprising details in the 958-page Man City document
-
-*2026-12-07*
-
-The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.
-
-> 原文出處：[The unexpected and surprising details in the 958-page Man City document](https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## I'm a Celebrity winner Rooney's brand could 'skyrocket'
 
 *2026-12-08*
@@ -308,23 +298,33 @@ Global and Ethiopian athletics bodies mourned her "tragic death", the cause and 
 
 
 ---
-## Norwich boss Clement to take medical leave from club
+## The unexpected and surprising details in the 958-page Man City document
+
+*2026-12-07*
+
+The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.
+
+> 原文出處：[The unexpected and surprising details in the 958-page Man City document](https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Pochettino's attacking tactics need time but early signs impressive
+
+*2026-12-08*
+
+Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?
+
+> 原文出處：[Pochettino's attacking tactics need time but early signs impressive](https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Norwich boss Clement to take medical leave
 
 *2026-12-07*
 
 Norwich City boss Philippe Clement will take a "period of medical leave" from his role as head coach, the Championship club have announced.
 
-> 原文出處：[Norwich boss Clement to take medical leave from club](https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## A punch machine and overnight trains - Fury-Joshua talking points
-
-*2026-12-07*
-
-BBC Sport looks at the key talking points heading into arguably the biggest fight in British boxing history as rivals Tyson Fury and Anthony Joshua meet in Cardiff.
-
-> 原文出處：[A punch machine and overnight trains - Fury-Joshua talking points](https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Norwich boss Clement to take medical leave](https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

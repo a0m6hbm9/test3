@@ -1,3 +1,73 @@
+## Company fined almost $1 million over fatal university roof collapse
+
+*2026-12-08｜David Weber*
+
+A company responsible for constructing a roof which collapsed at Curtin University, killing one man and injuring others, is fined after admitting guilt.
+
+> 原文出處：[Company fined almost $1 million over fatal university roof collapse](https://www.abc.net.au/news/2026-12-08/company-sentenced-over-fatal-curtin-university-roof-collapse/107242776)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Former staffer to premier Jacinta Allan fronts Big Build royal commission
+
+*2026-12-08｜Costa Haritos and Antonia O'Flaherty*
+
+Jacinta Allan's former chief of staff has told the royal commission that the CFMEU made a "sport" of causing trouble at government worksites and disrupting work.
+
+> 原文出處：[Former staffer to premier Jacinta Allan fronts Big Build royal commission](https://www.abc.net.au/news/2026-12-08/royal-commission-big-build-tuesday-dec-8/107475600)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Space telescope offers a new window on the universe
+
+*2026-12-08｜Jacinta Bowler*
+
+Stunning images showcase the extraordinary detail and breadth of the universe captured by NASA's next generation space telescope.
+
+> 原文出處：[Space telescope offers a new window on the universe](https://www.abc.net.au/news/science/2026-12-08/nasa-releases-first-images-from-roman-telescope/107470898)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## NT government pleads guilty to burning sacred trees it was warned to protect
+
+*2026-12-08｜Roxanne Fitzgerald*
+
+The NT's Parks and Wildlife Commission has been accused of continued "disregard for the law" after it burned sacred trees a decade after being convicted of "identical conduct in an identical location".
+
+> 原文出處：[NT government pleads guilty to burning sacred trees it was warned to protect](https://www.abc.net.au/news/2026-12-08/parks-pleads-guilty-burning-ghost-gums-sacred-site/107465706)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Ex NSW Police officer jailed for exchanging information for cocaine
+
+*2026-12-08｜Anne Delaney*
+
+A legal technicality means a former NSW Police officer who exchanged information for free cocaine will serve his sentence in jail rather than the community.
+
+> 原文出處：[Ex NSW Police officer jailed for exchanging information for cocaine](https://www.abc.net.au/news/2026-12-08/former-nsw-police-officer-jailed-exchanging-information-cocaine/107475234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Cummins happy to be booed for a big crowd, Clayton set for Test debut
+
+*2026-12-08｜Michael Doyle*
+
+Pat Cummins says he is happy to be booed by his own fans if it means a big crowd for the first Test against New Zealand.
+
+> 原文出處：[Cummins happy to be booed for a big crowd, Clayton set for Test debut](https://www.abc.net.au/news/2026-12-08/pat-cummins-happy-to-be-booed-jack-clayton-debut/107476806)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Fall onto 'shards of glass' may have caused doctor's death, trial hears
+
+*2026-12-08｜Eva Blandis*
+
+A defence lawyer has told a Supreme Court trial that her client did not murder well-regarded paediatrician Michael Yung, instead suggesting he may have died after falling on glass.
+
+> 原文出處：[Fall onto 'shards of glass' may have caused doctor's death, trial hears](https://www.abc.net.au/news/2026-12-08/glass-shards-caused-paediatrician-death-murder-trial-defence/107473434)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Stepfather's alleged abuse a focus in murder trial of ex-councillor
 
 *2026-12-08｜Nicholas McElroy*
@@ -175,73 +245,3 @@ As the Australian Cricketers Association waits for answers on Cricket Australia'
 Former QBCC commissioner Brett Bassett has told a commission of inquiry into the CFMEU he was under union and political pressure in his time in the role and feared he would be "punted" from his job.
 
 > 原文出處：[Former building commissioner considered CFMEU organiser his 'boss', inquiry hears](https://www.abc.net.au/news/2026-12-08/cfmeu-inquiry-tuesday-qbcc-de-brenni-bassett/107474452)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Woolworths shuts down website and rewards program after cyber attack
-
-*2026-12-08｜Emilia Terzon, Scout Wallen, and Andrew Thorpe*
-
-Woolworths shuts down its website and rewards program in Australia and New Zealand as it investigates a further cybersecurity incident.
-
-> 原文出處：[Woolworths shuts down website and rewards program after cyber attack](https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Couple jailed for obtaining dead man's $6.7m estate by creating fake will
-
-*2026-12-08｜Grace Crivellaro*
-
-The Wollongong pair's elaborate scheme resulted in them acquiring four properties, life savings and more than $600,000 in superannuation.
-
-> 原文出處：[Couple jailed for obtaining dead man's $6.7m estate by creating fake will](https://www.abc.net.au/news/2026-12-08/couple-jailed-for-fake-will-to-obtain-estate/107474212)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The nervous wait for news about young cricketer struck by lightning
-
-*2026-12-08｜Peter Sanders, Kristy Reading, and Juno Robertson*
-
-Zane Perrett remains in a critical condition after being struck by lightning, with his family overwhelmed by support from the Tamworth community.
-
-> 原文出處：[The nervous wait for news about young cricketer struck by lightning](https://www.abc.net.au/news/2026-12-08/zane-perrett-lightning-strike-community-support/107473156)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Coroner urges doctors to listen to parents after infant death
-
-*2026-12-08｜Zaarkacha Marlan*
-
-A NSW coroner says a baby's death could serve as a "cautionary tale" for clinicians after her mother recalled being dismissed as an overly concerned first-time mum at Mudgee Hospital.
-
-> 原文出處：[Coroner urges doctors to listen to parents after infant death](https://www.abc.net.au/news/2026-12-08/mudgee-hospital-phoebe-yeo-death-coronial-inquest/107457632)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Jobs gone permanently as US lithium giant shutters WA refinery
-
-*2026-12-08｜Kirsty Lichtenstein*
-
-Albemarle announces it will permanently shut its Kemerton lithium refinery in WA's South West, with restructuring expected to cost the company more than $3.5 billion.
-
-> 原文出處：[Jobs gone permanently as US lithium giant shutters WA refinery](https://www.abc.net.au/news/2026-12-08/albemarle-to-shut-down-kemerton-lithium-refinery-permanently/107474170)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man charged with murder over death of 46yo partner in Darwin
-
-*2026-12-08｜Joseph Hathaway-Wilson*
-
-A 44-year-old man has been charged with murder over the death of his partner who was found dead in a Darwin home on Friday.
-
-> 原文出處：[Man charged with murder over death of 46yo partner in Darwin](https://www.abc.net.au/news/2026-12-08/nt-police-charge-man-with-murder-over-malak-womans-death/107473704)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## World champ Gukesh reignites title defence after crucial mistake
-
-*2026-12-08｜Michael Doyle*
-
-Chess world champion Gukesh Dommaraju has reignited the defence of his title, grinding out a desperately needed victory to close within one point of challenger Javokhir Sindarov.
-
-> 原文出處：[World champ Gukesh reignites title defence after crucial mistake](https://www.abc.net.au/news/2026-12-08/gukesh-dommaraju-wins-game-11-of-world-chess-championship/107475096)｜授權：版權屬澳洲廣播公司（ABC）及公眾
