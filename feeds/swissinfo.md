@@ -1,3 +1,177 @@
+## 涉协助中国情报机构　澳洲男子遭起诉
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503959.jpg%3Fver%3D108b8d29&q=75)
+
+（法新社雪梨8日电） 澳洲警方今天起诉1名40岁会计师，指控他涉嫌为中国情报机构搜集情报，包括刺探支持香港民主运动人士、宗教领袖及政府官员的详细资料。
+
+这名男子在雪梨中央商业区（Central Business District）被捕。法院文件显示，他被控蓄意进行外国干预，以及明知而支持外国情报机构等2项罪名，在澳洲最重可分别判处20年与15年徒刑。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+警方表示，这名男子是会计师且具澳洲公民身分。法院文件显示，这名住在雪梨的男子沈伊森（Yixen Shen，音译）将于明天出庭应讯。
+
+澳洲联邦警署（Australian Federal Police）副署长席瑞克（Hilda Sirec）告诉记者，这名男子涉嫌搜集「支持香港民主运动人士、高阶宗教领袖、澳洲高层公职人员及其他政府官员」的公开来源情报。
+
+她说：「随后他涉嫌雇用1名私人侦探，搜集1名澳洲居民的个人资料，这名居民是知名挺港民主运动人士…这些资料包括受害者的住址、职业、银行资料、资产和往来对象。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[涉协助中国情报机构　澳洲男子遭起诉](https://www.swissinfo.ch/chi/%e6%b6%89%e5%8d%8f%e5%8a%a9%e4%b8%ad%e5%9b%bd%e6%83%85%e6%8a%a5%e6%9c%ba%e6%9e%84%e3%80%80%e6%be%b3%e6%b4%b2%e7%94%b7%e5%ad%90%e9%81%ad%e8%b5%b7%e8%af%89/92503972)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 东京市中心年雨量破纪录 气象厅称创1875年以来新高
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503973.jpg%3Fver%3D2f2bf982&q=75)
+
+（法新社东京8日电） 日本气象机构表示，2026年东京市中心降下破纪录雨量，超越1938年创下的前高。
+
+日本气象厅（Japan Meteorological Agency，JMA）今天表示，市中心降雨量达到2230毫米，成为1875年开始有纪录以来最潮湿的一年。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+这项数据是在日本国会与政府建筑所在的东京千代田区测得。
+
+日本首都的雨季通常在6月，但今年整个夏季都出现规律的倾盆大雨，大东京地区也发生致命洪灾。
+
+化石燃料排放助长的气候变迁增加了大气中的水气，使豪雨更易发生。
+
+日本首都光是9月降雨量就将近700毫米，是平均值的3倍。
+
+邻近的千叶部分地区今年也遭遇破纪录降雨。8月的倾盆大雨造成13人丧生、数十人受伤，并损毁数万户民宅。
+
+日本气象厅表示，今年夏天计画开始发布两周预报，以更妥善因应极端天气事件，高于目前的7天。
+
+而今年10月底左右，东京与大阪气温突破摄氏30度，成为两座城市历年出现此类高温的最晚时间。
+
+气象单位在气温达到摄氏40度时，也开始使用一个新词「酷暑日」，呼吁大众将极端高温视为天灾看待。
+
+今年全球天气正受到圣婴现象（El Nino）形塑，圣婴现象会改变风向、气压与云系型态，并可能为部分地区带来豪雨，在其他地方则引发干旱。
+
+日本气象厅表示，由于当地低气压系统与锋面影响，预估东京及首都周边地区直到1月初都将出现温暖天气与降雨。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[东京市中心年雨量破纪录 气象厅称创1875年以来新高](https://www.swissinfo.ch/chi/%e4%b8%9c%e4%ba%ac%e5%b8%82%e4%b8%ad%e5%bf%83%e5%b9%b4%e9%9b%a8%e9%87%8f%e7%a0%b4%e7%ba%aa%e5%bd%95-%e6%b0%94%e8%b1%a1%e5%8e%85%e7%a7%b0%e5%88%9b1875%e5%b9%b4%e4%bb%a5%e6%9d%a5%e6%96%b0%e9%ab%98/92503986)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 中国移民厨师纽约地铁遭殴致死 13岁与17岁少年被控谋杀
+
+*2026-12-08*
+
+中国移民厨师纽约地铁遭殴致死 13岁与17岁少年被控谋杀
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503987.jpg%3Fver%3Dc9eb9c19&q=75)
+
+（法新社纽约8日电） 一名13岁少年因涉嫌在美国纽约地铁殴打一名中国移民厨师致死，被控谋杀罪名；这起案件已引爆纽约亚裔社群的怒火。
+
+大陪审团也针对这起攻击中国移民厨师梁杰财的案件，以谋杀罪名起诉另一名17岁少年。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+事件发生在11月25日，根据当天拍摄的影片，42岁的梁杰财当时正下班搭地铁返回布鲁克林区（Brooklyn）住处，在车厢内遭到3名青少年找碴。
+
+法庭审理时指出，他逃到月台后，仍有两名男性攻击者紧追在后并对他「拳打、脚踢、猛踩」。
+
+被害人家属在声明中表示：「我们无法想像，究竟有多大的仇恨才会做出这种事。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[中国移民厨师纽约地铁遭殴致死 13岁与17岁少年被控谋杀](https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e7%a7%bb%e6%b0%91%e5%8e%a8%e5%b8%88%e7%ba%bd%e7%ba%a6%e5%9c%b0%e9%93%81%e9%81%ad%e6%ae%b4%e8%87%b4%e6%ad%bb-13%e5%b2%81%e4%b8%8e17%e5%b2%81%e5%b0%91%e5%b9%b4%e8%a2%ab%e6%8e%a7%e8%b0%8b%e6%9d%80/92504000)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 美国务院证实遭骇客入侵　积极修补漏洞强化资安
+
+*2026-12-08*
+
+美国务院证实遭骇客入侵 积极修补漏洞强化资安
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503926.jpg%3Fver%3Dbb56cfba&q=75)
+
+（法新社华盛顿7日电） 美国国家广播公司新闻网（NBC News）披露，用来汇款给全球各地美国人员的支付工具两周前遭骇客入侵。消息曝光后，美国国务院今天证实发生资安外泄事件。
+
+国务院发言人在给法新社的声明中表示，当局「发现潜在的不当活动」，且「国务院已主动采取行动保护敏感资讯」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+声明补充道：「国务院正透过迅速识别并修补漏洞、加强监控与系统区隔，积极提升整体技术生态系统的资安防护态势。」
+
+由国务卿卢比欧（Marco Rubio）领导的国务院是美国的外交机构，在全球设有数百座大使馆、领事馆与驻外使团。
+
+国家广播公司新闻网报导，这套遭入侵的中央财务系统（centralized financial hub），供派驻海外的美国人员用来向当地厂商支付学费、房租及其他日常开销。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[美国务院证实遭骇客入侵　积极修补漏洞强化资安](https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e5%8a%a1%e9%99%a2%e8%af%81%e5%ae%9e%e9%81%ad%e9%aa%87%e5%ae%a2%e5%85%a5%e4%be%b5%e3%80%80%e7%a7%af%e6%9e%81%e4%bf%ae%e8%a1%a5%e6%bc%8f%e6%b4%9e%e5%bc%ba%e5%8c%96%e8%b5%84%e5%ae%89/92503939)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 纳瓦荷族密码通讯员贝盖辞世　享寿约101岁
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503912.jpg%3Fver%3Ddb386028&q=75)
+
+（法新社洛杉矶7日电） 「纽约时报」（The New York Times）今天报导，二次世界大战纳瓦荷族密码通讯员仅存成员之一贝盖（Thomas Begay）6日在新墨西哥州家中辞世，享寿约101岁。
+
+贝盖的确切出生日期并无纪录。他是数百名在美国陆战队担任密码通讯员的纳瓦荷族人之一，随着美军进逼日本帝国，在太平洋战区各部队之间传递并解读最高机密讯息。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+尽管美国原住民长期遭受歧视，1941年12月日本偷袭珍珠港、美国随后投入二次大战后，美军很快便发现他们能派上用场。
+
+纳瓦荷语是一种没有文字的声调语言，仅与其他美洲原住民族语言有亲缘关系。由于语言复杂、使用者相对稀少，纳瓦荷语被用来编制敌军难以破解的密码。
+
+尽管纳瓦荷语是1940年代使用最普遍的美洲原住民族语言之一，族人以外却鲜少有人会说，因此陆战队招募29名精通纳瓦荷语的人员，以这种语言设计密码。
+
+密码通讯小组随后跟随各部队分赴太平洋各地，让美军得以舍弃笨重的加密设备，改由熟记密码的无线电通讯员两人一组执行任务。
+
+1942年至1945年间，美国陆战队发动的每一场重大战役都有纳瓦荷族密码通讯员参与，包括进攻瓜达卡纳岛（Guadalcanal）、塔拉瓦（Tarawa）及硫磺岛。
+
+曾参与攻占硫磺岛行动的陆战队第5师通信官康诺尔（Howard Connor）表示，战役最初两天，他麾下6名密码通讯员日夜不停工作，收发超过800则讯息，全都正确无误。
+
+根据美国海军历史与遗产司令部（Naval History and Heritage Command）的资料，他说：「若没有纳瓦荷族人，陆战队绝不可能攻下硫磺岛。」
+
+纳瓦荷语密码通讯计画在1960年代解密后，曾在硫磺岛作战的贝盖与其他成员获誉为英雄。
+
+贝盖于2001年获颁国会银质奖章，并曾在白宫先后接受欧巴马（Barack Obama）及川普（Donald Trump）两位总统的表扬。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[纳瓦荷族密码通讯员贝盖辞世　享寿约101岁](https://www.swissinfo.ch/chi/%e7%ba%b3%e7%93%a6%e8%8d%b7%e6%97%8f%e5%af%86%e7%a0%81%e9%80%9a%e8%ae%af%e5%91%98%e8%b4%9d%e7%9b%96%e8%be%9e%e4%b8%96%e3%80%80%e4%ba%ab%e5%af%bf%e7%ba%a6101%e5%b2%81/92503925)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 澳洲提告4名中资稀土投资人 疑违反外国投资法
 
 *2026-12-08*
@@ -7,6 +181,8 @@
 （法新社雪梨7日电） 澳洲财政部长查默斯（Jim Chalmers）今天表示，他已对稀土矿商北方矿业（Northern Minerals）4名国际投资人提起法院诉讼，指控他们未遵守外国投资法。
 
 查默斯曾命令这些涉中资投资人，包括香港英德公司（Hong Kong Ying Tak Limited）、Real International Resources Limited、Qogir Trading & Service Co. Limited与 Chuanyou Cong（音译：丛川友），在7月前将所持北方矿业股份出售「予非其关联方人士」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 他在声明中表示：「在澳洲的外国投资人必须遵守澳洲法律。」
 
@@ -38,6 +214,8 @@
 
 警方表示，这名男子是澳洲公民，涉嫌替中国国家安全部搜集情报。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 澳洲联邦警署将于稍后将召开记者会，说明案情。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
@@ -63,8 +241,6 @@
 （法新社华盛顿7日电） 美国总统川普（Donald Trump）今天指出，若国会没能避免联邦政府在耶诞节期间停摆，将被迫撤走驻扎于亚洲和欧洲等地区的美军。 美国国会议员正忙于在11日期限前达成联邦政府经费的协议。
 
 川普于自家社群平台「真实社群」（Truth Social）发文写道：「如果民主党迫使政府关门，我们将被迫从亚洲、欧洲（包括乌克兰与北大西洋公约组织）、非洲及世界其他地区撤出我们的部队。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 他还表示：「除此之外，我们将无法提供任何进一步的对外援助，包括对乌克兰。」
 

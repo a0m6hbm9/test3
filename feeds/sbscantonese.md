@@ -8,13 +8,13 @@
 
 
 ---
-## 【房貸監獄擴大】 3% 壓力測試築起轉貸高牆
+## 高息加劇3%壓力測試重擔 按揭人士淪「房貸監獄」
 
 *2026-12-08*
 
-在利率攀升至18年高位之際，外界開始質疑澳洲的房貸壓力測試規定是否需要重新檢討。因銀行在評估借款人還款能力時，必須在貸款利率之外額外加計3個百分點。在高利率環境下，這使得民眾更難轉貸至利率較低的方案。 #sbsaudiopodcast #sbscantonese #cantonese
+信用滿分卻遭銀行拒於門外？在基準利率維持 18 年高位之際，外界開始質疑澳洲的按揭壓力測試規定是否需要重新檢討。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【房貸監獄擴大】 3% 壓力測試築起轉貸高牆](https://www.sbs.com.au/language/chinese/yue/podcast-episode/mortgage-prison-08-12-2026/ddy6qediy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[高息加劇3%壓力測試重擔 按揭人士淪「房貸監獄」](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-prison-08-12-2026/ddy6qediy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

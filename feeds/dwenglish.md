@@ -1,20 +1,30 @@
-## India news: Bangladesh says Indian drones violated its airspace
+## Trump threatens Ukraine aid cuts if US government shuts down
+
+*2026-12-08*
+
+US President Donald Trump's warning comes as Republicans and Democrats continue to be at odds over a government spending plan, with a Friday deadline looming.
+
+> 原文出處：[Trump threatens Ukraine aid cuts if US government shuts down](https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## India news: Bangladesh claims Indian drones violated its airspace
 
 *2026-12-08*
 
 Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was "unacceptable." DW has the lastest.
 
-> 原文出處：[India news: Bangladesh says Indian drones violated its airspace](https://www.dw.com/en/india-news-bangladesh-says-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[India news: Bangladesh claims Indian drones violated its airspace](https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
-## We are currently experiencing issues with the DW app
+## We are experiencing issues with the DW app
 
 *2026-12-08*
 
 DW is working to resolve the issue as soon as possible. We apologize for the inconvenience.
 
-> 原文出處：[We are currently experiencing issues with the DW app](https://www.dw.com/en/we-are-currently-experiencing-issues-with-the-dw-app/a-80163820?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[We are experiencing issues with the DW app](https://www.dw.com/en/we-are-experiencing-issues-with-the-dw-app/a-80163820?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -975,16 +985,6 @@ A court has awarded the highest damages ever in Germany to a victim of sexual ab
 Federal prosecutors say they have ordered the arrest of two members of a pro-Iranian group on suspicion of planning an attack on a synagogue. They were detained in the cities of Heidelberg and Cologne.
 
 > 原文出處：[Germany: 2 arrested, suspected of plotting synagogue attack](https://www.dw.com/en/germany-2-arrested-suspected-of-plotting-synagogue-attack/a-80057715?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## €561 Billion and Still Not Enough: Germany's 2027 Budget Exposes a Coalition on the Brink
-
-*2026-11-25*
-
-The budget for 2027 has reached new highs, and pension funds, defense spending and a weak economy are increasing the pressure. At the same time, tensions are mounting within the government.
-
-> 原文出處：[€561 Billion and Still Not Enough: Germany's 2027 Budget Exposes a Coalition on the Brink](https://www.dw.com/en/€561-billion-and-still-not-enough-germany-s-2027-budget-exposes-a-coalition-on-the-brink/a-80052664?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

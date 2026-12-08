@@ -96,6 +96,20 @@
 
 
 ---
+## 胡志明市人民议会2026年颁布238项决议
+
+*2026-12-08*
+
+截至2026年11月30日，胡志明市人民议会已举行8次会议，颁布238项决议；同时加强监督工作，创新民愿工作，并推行“数字人民议会”模式。
+
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+> 原文出處：[胡志明市人民议会2026年颁布238项决议](https://cn.sggp.org.vn/胡志明市人民议会2026年颁布238项决议-post147397.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 国会副主席阮鸿延：发挥胡志明市人民议会的体制塑造作用
 
 *2026-12-08*
@@ -152,17 +166,31 @@
 
 
 ---
-## 第十一届胡志明市人民议会举行第八次会议
+## 胡志明市潮州义安会馆恭祝周仓将军宝诞
 
 *2026-12-08*
 
-12月8日，第十一届胡志明市人民议会举行第八次会议，这是2026年年终例会。会议于12月8日至9日举行，为期两天，旨在评估2026年经济社会发展情况，决定2027年工作任务，并审议涉及社会保障、医疗、教育、交通及预算等方面的提案。
+12月6日（农历丙午年十月卅），欣逢周仓将军宝诞，胡志明市潮州义安会馆举行参拜仪式。该会馆第九届会长陈振炎率领理事会成员、灯主代表及乡亲虔诚敬拜，恭祝周仓将军圣诞，祈求神明庇佑，赐福乡亲。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
-> 原文出處：[第十一届胡志明市人民议会举行第八次会议](https://cn.sggp.org.vn/第十一届胡志明市人民议会举行第八次会议-post147381.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[胡志明市潮州义安会馆恭祝周仓将军宝诞](https://cn.sggp.org.vn/胡志明市潮州义安会馆恭祝周仓将军宝诞-post147402.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南出口发力冲刺2026年6000亿美元大关
+
+*2026-12-08*
+
+据2026年11月政府例行会议公布的数据显示，今年前11个月，越南累计出口额达5647亿美元。其中，11月FDI经济出口额达556亿美元，增长79%；内资经济出口额近100亿美元，增长17.5%。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[越南出口发力冲刺2026年6000亿美元大关](https://cn.sggp.org.vn/越南出口发力冲刺2026年6000亿美元大关-post147399.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -250,32 +278,6 @@
 
 
 ---
-## 越南-捷克战略伙伴关系
-
-*2026-12-08*
-
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
-
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
-
-> 原文出處：[越南-捷克战略伙伴关系](https://cn.sggp.org.vn/越南-捷克战略伙伴关系-post147384.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 未来三天南部地区持续炎热天气
-
-*2026-12-08*
-
-据南部气象水文台12月8日上午发布的最新气象公报，在未来三天，引发降雨的低压槽逐步减弱，南部地区天气将逐渐转为少雨、白天强日照的晴热形态。
-
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
-
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
-
-> 原文出處：[未来三天南部地区持续炎热天气](https://cn.sggp.org.vn/未来三天南部地区持续炎热天气-post147386.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 越南查鱼力争2027年出口额达24亿美元
 
 *2026-12-07*
@@ -287,6 +289,18 @@
 越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
 
 > 原文出處：[越南查鱼力争2027年出口额达24亿美元](https://cn.sggp.org.vn/越南查鱼力争2027年出口额达24亿美元-post147376.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南-捷克战略伙伴关系
+
+*2026-12-08*
+
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+> 原文出處：[越南-捷克战略伙伴关系](https://cn.sggp.org.vn/越南-捷克战略伙伴关系-post147384.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -374,6 +388,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+## 未来三天南部地区持续炎热天气
+
+*2026-12-08*
+
+据南部气象水文台12月8日上午发布的最新气象公报，在未来三天，引发降雨的低压槽逐步减弱，南部地区天气将逐渐转为少雨、白天强日照的晴热形态。
+
+![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
+
+美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+
+> 原文出處：[未来三天南部地区持续炎热天气](https://cn.sggp.org.vn/未来三天南部地区持续炎热天气-post147386.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
 
 *2026-12-08*
@@ -455,48 +483,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
 > 原文出處：[推动越塔关系迈上新高度](https://cn.sggp.org.vn/推动越塔关系迈上新高度-post147352.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南与马尔代夫推动经济、贸易和旅游合作
-
-*2026-12-07*
-
-据越通社报道，12月6日下午，越南—马尔代夫旅游、贸易与投资促进座谈会暨马尔代夫—越南企业协会（MVEA）亮相仪式在马尔代夫胡鲁马累隆重举行。马尔代夫有关部委、越南驻马尔代夫大使馆、30多家马尔代夫企业代表及众多嘉宾出席活动。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[越南与马尔代夫推动经济、贸易和旅游合作](https://cn.sggp.org.vn/越南与马尔代夫推动经济贸易和旅游合作-post147379.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇
-
-*2026-12-07*
-
-在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇](https://cn.sggp.org.vn/越南与以色列在实施越以自贸协定两年后拓展贸易与投资机遇-post147370.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 胡志明市民2027年预计继续享受巴士免票政策
-
-*2026-12-07*
-
-胡志明市人委会刚向2026—2031年任期第十一届胡志明市人民议会第八次会议提交呈文，提请审议关于胡志明市公共交通客运发展政策的决议草案。预计2027年，胡志明市将为乘坐市内巴士线的所有乘客提供100%的票价补贴。
-
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
-
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
-
-> 原文出處：[胡志明市民2027年预计继续享受巴士免票政策](https://cn.sggp.org.vn/胡志明市民2027年预计继续享受巴士免票政策-post147377.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

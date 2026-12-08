@@ -1,3 +1,43 @@
+## 河川生态园又迎新成员 小熊猫“可玥”从台北抵新
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Funtitled_design_13.png%3Fitok%3DzbGEtVeQ&q=75)
+
+万态保育集团旗下的河川生态园（River Wonders）又迎来新成员！一只来自台北市立动物园的雌性小熊猫，上星期平安抵达我国。（图：Facebook / 万态保育集团）
+
+万态保育集团旗下的河川生态园（River Wonders）又迎来新成员！一只来自台北市立动物园的雌性小熊猫，上星期平安抵达我国。目前正在接受隔离检疫的她，预计很快会搬进新家，有望与本地公众见面。 万态保育集团今天（7日）在Facebook发文说，新成员名叫“可玥”，目前正在兽医和饲养员的悉心照料下，逐渐适应新环境。 园方还上传了照片和视频，让公众在它公开亮相前，就能抢先目睹它可爱的模样。 贴文也指出，小熊猫属于濒危物种。受到栖息地流失、盗猎和非法宠物贸易等因素影响，目前全球野生小熊猫的数量已经只剩不到1万只。 在台北市立动物园与河川生态园的交流计划下，“可玥”以小熊猫“保育大使”的身份来到我国，目的是让更多人了解并关注这个濒危物种。 园方目前正在积极为可玥准备新家，预计它将在不久后入住。园方也将在适当时候通过社交媒体宣布，它何时能正式同本地公众见面。 根据台北市立动物园发布的消息，今年11岁的可玥，是在上周二（12月1日）启程来新加坡的。 台北市立动物园表示，希望通过国际动物园之间的合作，为未来维持受保护动物的数量和基因多样性提供支持。 《8视界新闻网》早前曾报道，河川生态园今年6月也通过同一动物交流计划，迎来一只来自台北市立动物园的11岁小熊猫Yaffa。 它是12年来首只加入河川生态园的小熊猫，已在今年国庆日周末在新建的小熊猫展区正式亮相。
+
+> 原文出處：[河川生态园又迎新成员 小熊猫“可玥”从台北抵新](https://www.8world.com/singapore/mandai-wildlife-reserve-new-red-panda-from-taipei-3363366)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 一些企业年终预算缩紧 客制礼品业者迎商机
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2FGrab_20261207_213649_1.jpg%3Fitok%3DNvL48gH-&q=75)
+
+受访业者指出，邀请与会者动手制作纪念品的现场活动需求有所增加。这类场合包括会议、展览及客户回馈活动。（图：陈智敏）
+
+又到了岁末企业送礼季。有礼品商透露，企业客户如今送礼越来越讲究心意和互动体验，业者今年接到的客制化礼品订单，同比增长了三成。也有业者观察到，企业采购礼品时更加精打细算。 挑选自己喜欢的礼品，再印上心仪的图案、标志或烫上布贴，打造专属的纪念品。这类让收礼者参与制作过程的活动越来越受到企业客户的青睐。 本地礼品商OneDollarOnly的董事许家铭指出，企业客户对现场礼品客制活动的需求今年增加了三成。 “其实有些公司的人力资源部门比较坦白地跟我说，公司预算有稍微减少，所以做不了年终晚会，只能做预算稍微低一点的活动，例如现场打印活动。可能这类活动会比较有意义吧，因为每一个礼品，收礼人都有参与感。” 许家铭指出，虽然企业客户的送礼预算普遍持平，但采购时更加精打细算，从询价到下单的时间也拉长，从以往的大约一个月，延长至三到五个月。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2FGrab_20261207_213559_1.jpg%3Fitok%3Dbmgz9-tk&q=75)
+
+授权商品在企业礼品市场越来越受欢迎。Craftwerkz观察到，客户现在也更愿意支付额外授权费或版权费，在礼品上选用知名品牌或印上热门卡通人物。这在增加礼品吸引力之余，也让收礼者因联乘效应（crossover effect）而对企业品牌加分。（图：陈智敏）
+
+另一家业者Craftwerkz也观察到，企业送礼逐渐走向精品化，客户在控制开支的同时也注重礼品的特色。 公司的视觉设计师刘熙钰说：“虽然客户的期望却越来越高，他们仍然希望礼品具有独特性、创意，并且整体呈现精致和高档。” 有企业客户则选择减少订购的礼品数量，将预算用在更为精致奢华的包装。 当中就包括在礼品包装上使用不同质感的材料，以及使用烫金等工艺，衬托客户想要呈现的品牌形象。 有些客户则青睐送礼到府的服务，为年终送礼增添细腻难忘的体验。 “比起一般的礼品，客户现在更倾于选择具有品牌特色、更高辨识度和独特吸引力的产品，让企业送礼更有特色，也能让收礼者留下更深刻的印象。” 业者预计，强调互动和体验的礼品今后将更受欢迎。 除了让收礼者享受动手制作的乐趣，兼具实用性的礼品也能让人在日常使用过程中加深对企业品牌的印象。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fntu_-_custom_blind_box_factory_manufacturer_blind_box_customisation_singapore_-_simplicity_gift.png%3Fitok%3DdLSKrtEy&q=75)
+
+业者Simplicity Gifts表示，受到消费潮流的影响，本地企业近两年来兴起赠送“惊喜盒子”（盒玩，也称盲盒）。扭蛋及特制玩偶等另类企业礼品也能够为收礼者带来难忘的互动体验，加深与送礼品牌的情感连结。（图：受访者提供）
+
+值得留意的是，尽管较环保礼品已在业内推行三到五年，但这类产品的选购率仍低迷。 许家铭说：“向我们询问这类礼品的顾客不少，但因为这些礼品的价格会比普通产品高出30%到50%不等，公司如果预算有限，最终也无法选购较环保的礼品。” 遇到这样的情况，OneDollarOnly会建议想要更为环保的企业客户采用更简单的包装，包括舍弃礼品的塑料包装或薄膜。 另一方面，以往常见的传统纸制礼品也随着数码时代继续式微。 Craftwerkz指出，包括桌面月历和日记本在内的纸类传统礼品的订单量，与五年前相比大跌了九成。
+
+> 原文出處：[一些企业年终预算缩紧 客制礼品业者迎商机](https://www.8world.com/singapore/businesses-see-greater-demand-for-personalised-corporate-gifts-eoy-3362901)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 嫌执照费太贵不更新却继续非法酿酒逃税 韩国烧烤店两董事被罚逾19万元
 
 *2026-12-08*
@@ -157,8 +197,6 @@ There are currently 17 active dengue clusters islandwide, including three hotspo
 骨痛热症病例持续高于去年同期 专家：或与病毒基因差异有关
 
 ![骨痛热症病例持续高于去年同期 专家：或与病毒基因差异有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ang_mo_kio_dengue_cluster.jpeg%3Fitok%3DhncIZJmD&q=70)
-
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[骨痛热症病例回升 三个黑区集中在宏茂桥一带](https://www.8world.com/singapore/dengue-update-3363246)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -394,141 +432,27 @@ Azalea表示，目前正持续监测相关平台和渠道，截至发送电邮�
 
 
 ---
-## 父亲推脑瘫女儿跑半马 新加坡国际马拉松赛温情冲线
+## 美国会拟通过三法案 进一步限制中国获先进晶片
 
-*2026-12-07*
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fhero_image_-_2026-12-07t221759.622.jpg%3Fitok%3DpUyEUKc1&q=75)
+美国国会考虑在这个星期通过三项法案，进一步限制中国取得先进晶片的管道。《法新社》报道，中国被揭发违反美国出口管制规定，取得英伟达晶片，引起美国国会民主、共和两党议员的关注。两党议员正加紧推动在年底前必须通过的法案中，纳入新的晶片出口限制措施。其中一项法案要求建立机制，追踪关键出口晶片的所在地，并规定获准出口晶片者必须通报涉嫌违规转运的情况。另一项法案旨在加强国会对商务部晶片出口决策的监督权。第三项法案则旨在要求美国盟友采取类似的晶片制造设备出口管制措施，尤其是针对中国的出口。美国副总统万斯表态支持实施更严格的限制措施，强调必须确保美国最先进的科技不会落入不该掌握这些技术的人手中。不过，有关措施引起部分美国盟友的担忧，也可能遭到美国总统特朗普反对。特朗普和英伟达首席执行官黄仁勋都曾表示，不应完全切断中国获取美国科技的渠道。
 
-一名父亲抱着女儿，冲过新加坡国际马拉松半程赛道的终点线。（图：Instagram/wiradihan_bikeisable）
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F12%2F2025-05-12_15h44_06.png%3Fitok%3DoORBEMo6&q=75)
 
-新加坡国际马拉松半程赛道上，一名父亲推着坐在特制跑步推车里的女儿，一路向前奔跑。临近终点时，他将女儿抱入怀中，伴随着现场众人的欢呼声，一同冲过终点线。
+美国国会考虑在这个星期通过三项法案，进一步限制中国取得先进晶片的管道。
 
-这是来自马来西亚雪兰莪州的威拉（Wira Sudepja Rabu）和18岁女儿蒂涵（Dihan）第四次参加新加坡国际马拉松赛，也是父女俩第二次完成这项赛事的半程马拉松赛程。
+《法新社》报道，中国被揭发违反美国出口管制规定，取得英伟达晶片，引起美国国会民主、共和两党议员的关注。两党议员正加紧推动在年底前必须通过的法案中，纳入新的晶片出口限制措施。
 
-威拉接受《8视界新闻网》访问时说，他希望未来继续带女儿到新加坡参赛，也希望将共融跑步和骑行活动推广到新加坡和泰国，让更多残障儿童有机会参与体育赛事。
+其中一项法案要求建立机制，追踪关键出口晶片的所在地，并规定获准出口晶片者必须通报涉嫌违规转运的情况。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fhero_image_-_2026-12-07t222854.294.jpg%3Fitok%3D6_13NyrH&q=75)
+另一项法案旨在加强国会对商务部晶片出口决策的监督权。第三项法案则旨在要求美国盟友采取类似的晶片制造设备出口管制措施，尤其是针对中国的出口。
 
-蒂涵跟着父亲，参与超过300场跑步及骑行赛事。（图：Instagram/wiradihan_bikeisable）
+美国副总统万斯表态支持实施更严格的限制措施，强调必须确保美国最先进的科技不会落入不该掌握这些技术的人手中。
 
-威拉表示，蒂涵患有四肢瘫痪型脑性麻痹。她长期卧床、无法说话，身体活动能力十分有限，日常生活完全依赖他人照顾。
+不过，有关措施引起部分美国盟友的担忧，也可能遭到美国总统特朗普反对。特朗普和英伟达首席执行官黄仁勋都曾表示，不应完全切断中国获取美国科技的渠道。
 
-不过，蒂涵的生活并不局限于家中。过去十多年，她跟着父亲走出家门，踏上不同国家的赛道，至今已参与超过300场跑步及骑行赛事。
-
-这段旅程始于2014年，当时的蒂涵只有六岁。
-
-威拉说，起初并没有什么远大的目标，只是单纯希望女儿能够多接触家门外的世界，体验不同的生活。
-
-2015年，父女俩开始更积极地参加跑步和骑行赛事。从趣味跑、公路赛，到半程马拉松、超长距离赛事，甚至骑车登坡挑战，两人的足迹逐渐遍布马来西亚、泰国和新加坡。
-
-今年已是他们第四次参加新加坡国际马拉松赛。父女俩在2023年和2024年参加10公里组别，去年首次挑战半程马拉松，今年再次完成21.1公里的赛程。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fhero_image_-_2026-12-07t222318.311.jpg%3Fitok%3DByUS7EK_&q=75)
-
-今年18岁的蒂涵，再次完成新加坡国际马拉松赛21.1公里的赛程。（图：Instagram_wiradihan_bikeisable）
-
-威拉说，参加这些赛事，从来不是为了追求速度或奖牌。他只是希望蒂涵能够接触不同的人和事物，感受现场的热闹气氛，也像其他人一样，享受参与赛事的乐趣。
-
-每当接近终点线，威拉通常都会做同一件事：把蒂涵从推车里抱起。
-
-他希望女儿能够更近距离地感受现场的欢呼声，与其他跑者一起分享冲过终点线时的兴奋与喜悦。
-
-“我希望她能够感受到，自己也是这个时刻的一分子，而不只是坐在推车里观看。”
-
-虽然蒂涵无法用言语告诉父亲自己的感受，但威拉说，每当带她参加活动，经常能看见她露出笑容，有时甚至会开心得笑出声来。
-
-“她的笑容，比任何奖牌或完赛成绩都来得珍贵。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fhero_image_-_2026-12-07t223744.448.jpg%3Fitok%3DaW7SpG0a&q=75)
-
-蒂涵参加活动时，经常会露出笑容。（图：Instagram/wiradihan_bikeisable）
-
-推着女儿完成一场又一场长距离赛事，并不是一件容易的事。
-
-51岁的威拉说，自己的日常训练主要着重于耐力和力量，而不是速度。他必须拥有足够的体能，才能负担女儿和相关设备的重量，完成长距离赛事。
-
-不过，比起自己能跑多快、多远，他更在意的是女儿在赛道上的身体状况。
-
-从特制推车的座椅能否为蒂涵的头部和身躯提供适当支撑，到她是否摄取足够的水分、是否感到舒适，以及何时需要休息，每一个细节都不能忽略。
-
-威拉也不忘提及妻子的付出。每场赛事前后，蒂涵的母亲都会确保女儿的各种需求得到妥善照顾。
-
-他说，每一次备赛，都是全家人共同努力的成果。
-
-“对我们来说，能够完成比赛是额外的收获。真正重要的是，蒂涵在整个过程中能够安全、舒适和开心。”
-
-十多年来，改变的不只是蒂涵的生活，还有威拉对社会共融的理解。
-
-从最初鲜少有人认识蒂涵，到如今有人主动向她打招呼、在赛道上喊着她的名字为她加油，甚至邀请她参与活动，威拉亲眼见证了一个友善、包容的社群，能够为女儿的生活带来多大的改变。
-
-“刚开始，是我们带着蒂涵走向世界。慢慢地，一件美好的事情发生了：世界开始走向蒂涵。”
-
-如今，威拉也希望把这份美好的经历带给更多家庭。通过他成立的社区俱乐部BikeIsAble，其他育有残障儿童的家庭也陆续加入他们，一起参与跑步和骑行活动。
-
-威拉说，他希望女儿的故事唤起的不是同情，而是更多的理解与接纳。无论身体能力如何，每个人都值得拥有尊严，也应该有机会以自己的方式体验生活。
-
-“她不需要能够走路或跑步，才有资格成为跑步赛事的一分子。她所需要的，只是一个能够参与其中的机会，让她以自己的方式，与其他人一起享受赛事。”
-
-威拉也说，他们想传达的信息，始终没有改变。
-
-“我们不想仅仅活着，而是希望真正活出精彩的人生。”
-
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
-
-> 原文出處：[父亲推脑瘫女儿跑半马 新加坡国际马拉松赛温情冲线](https://www.8world.com/singapore/msian-dad-carried-daughter-with-cerebral-palsy-across-marathon-finish-line-3363096)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 为新工作私存64份政府文件 前经发局经理违反《官方机密法令》认罪
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F141869.jpg%3Fitok%3Dk6rrhhrS&q=75)
-
-为新工作私存64份政府文件，前经发局经理违反《官方机密法令》认罪。（图：CNA/Raydza Rahman）
-
-经济发展局一名前经理为新工作做准备，在离职前将64份政府文件发送到个人电邮账户，并在离职后继续擅自保留这些文件。他今天（7日）承认违反《官方机密法令》。
-
-根据新传媒亚洲新闻台CNA报道，29岁的新加坡籍被告Joshua Gei Ming An承认一项违反《官方机密法令》（Official Secrets Act）的合并控状，另外两项抵触《滥用电脑法令》（Computer Misuse Act）的控状，将在判刑时一并考虑。案件展延至明年1月15日下判。
-
-被告私存的文件包括会议记录、演示文稿、内部策略文件及简报材料。控方指出，这些文件一旦未经授权被披露，可能损害外界对经济发展局及新加坡政府的信任，并导致我国失去投资机会。
-
-由于案件涉及敏感信息，法庭发出禁令（gag order），禁止公开任何可能危及我国国家安全的资料，包括被告保留的文件中的相关内容。媒体也不得旁听庭审。
-
-根据法庭文件，被告于2022年8月15日加入经济发展局，主要负责接洽跨国企业和商业高管，鼓励他们到新加坡投资。
-
-他入职时签署文件，确认自己有责任按照《官方机密法令》保守机密。
-
-被告于去年8月22日提出辞呈，当时担任经济发展局家族资本与影响力部门经理。他的最后工作日是去年9月19日，雇佣关系则在同月21日正式结束。
-
-去年9月16日，被告再次签署文件，确认自己了解《官方机密法令》有关保密资料使用的规定，同意离职后不使用任职期间取得的机密信息，并确认自己没有保留任何官方档案或文件。
-
-不过，控方指出，被告两天后决定复制经济发展局的文件，供自己离职后参考。他打算利用这些资料为新工作做准备，并履行职务。
-
-被告在去年9月18日和19日，通过工作电邮账户，将64份文件发送到私人电邮账户。
-
-这些文件除了会议记录、有关新加坡投资环境的演示文稿和内部策略文件，也包括供经发局管理层及特定外部人士参考的简报，以及供经发局人员使用的沟通口径资料。
-
-控方表示，被告清楚知道自己无权保留这些文件。
-
-被告在最后工作日归还工作电脑，完成离职手续，但仍把文件保留在私人电邮账户中。
-
-经济发展局在他离职后的隔天审查内部记录时，发现他擅自保留文件的行为。
-
-去年9月22日，被告到一家全球投资管理公司上班。同一天，经济发展局在审查内部记录时发现事件，并于两天后报警。被告当天被捕。
-
-被告的代表律师要求法庭判处4000元罚款，理由是事件并未造成实际损害。
-
-辩方指出，被告没有向第三方披露相关资料，而且只保留文件短短几天，因此造成损害的风险较低，所涉及文件的敏感程度也相对较低。
-
-律师也指出，被告并非预谋犯案，手法也不复杂，也不是经济发展局的高级职员，因此罪责较轻。
-
-律师同时请求法庭考虑，被告是初犯，已经认罪，并在调查过程中配合当局。
-
-根据《官方机密法令》，有关罪行可判监最长两年，或罚款最高2000元。由于被告面对的是合并控状，最高刑罚可增至监禁四年或罚款4000元。
-
-> 原文出處：[为新工作私存64份政府文件 前经发局经理违反《官方机密法令》认罪](https://www.8world.com/singapore/ex-edb-manager-breaching-osa-3363086)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[美国会拟通过三法案 进一步限制中国获先进晶片](https://www.8world.com/world/us-chips-3363371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -549,8 +473,6 @@ Azalea表示，目前正持续监测相关平台和渠道，截至发送电邮�
 今年上榜的女性来自26个国家，她们的影响力遍及经济总量占全球国内生产总值一半以上的国家。她们所领导的机构营收总额近6万亿美元，雇员超过800万人。
 
 《福布斯》连续23年发布这项排行榜，根据财力、媒体曝光度、实际影响力和影响范围四大指标，对来自政治、金融、科技、媒体与娱乐、商业及慈善六大领域的女性领袖进行评选。
-
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[福布斯百大最具权势女性 高市早苗夺冠](https://www.8world.com/world/forbes-women-3363346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -643,8 +565,6 @@ South Korean battery maker LG Energy Solution has resumed operations at 13 of it
 其余两个预计将在完成系统安全检查后，分阶段恢复生产。
 
 公司前天（6日）凌晨侦测到外部网络攻击后，暂停全球所有工厂的生产，并关闭网络系统，以防止损失进一步扩大。
-
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[因网络攻击而停运 LG新能源13厂复工](https://www.8world.com/world/lg-energy-solution-3363291)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -870,38 +790,6 @@ Donald Trump warned that if the federal government shuts down, the United States
 
 
 ---
-## 隐瞒与员工私人关系 埃森哲美洲区首席执行官被解雇
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fcopy_of_w.e.f_24_oct_2024_yt_template_13.jpg%3Fitok%3DKPeq-6f-&q=75)
-
-国际咨询公司埃森哲（Accenture）的美洲区首席执行官沃尔什（John Walsh）。（图：彭博社）
-
-埃森哲美洲区首席执行官沃尔什因未披露与员工的私人关系，被公司开除。
-
-埃森哲称，外部法律顾问审查认定沃尔什违反公司政策；离职与业务、客户项目或财务表现无关。
-
-首席战略与服务官夏尔马将兼任美洲区首席执行官，接替沃尔什。
-
-Accenture Americas CEO fired over undisclosed relationship with employee
-
-Accenture Americas chief executive Jimmy Etheredge Walsh was fired for failing to disclose a personal relationship with an employee. Accenture said a review by external legal counsel found that Walsh had violated company policy, and that his departure was unrelated to the business, client projects or financial performance. Chief Strategy and Services Officer Manish Sharma will also serve as chief executive of the Americas, replacing Walsh.
-
-国际咨询公司埃森哲（Accenture）的美洲区首席执行官因为同一名员工存在未披露的私人关系，而被开除。
-
-埃森哲说，经外部法律顾问独立审查后，确定美洲区首席执行官沃尔什（John Walsh）违反了公司政策，并强调他的离职同公司的业务运营、客户合作项目或财务表现无关。
-
-公司也宣布，现任首席战略与服务官夏尔马（Manish Sharma）兼任美洲区首席执行官。夏尔马曾在2024和2025财政年，担任美洲区首席执行官，因此能无缝接手有关职务。
-
-沃尔什是最新一名因未申报与同事之间的私人关系，而被上市公司解雇的高层主管。
-
-晶片巨头英伟达首席执行官黄仁勋上个月在被揭露出轨的对象包括公司女高管后，一度辞职。不过，公司董事会上个月23日，同意让他复职。
-
-> 原文出處：[隐瞒与员工私人关系 埃森哲美洲区首席执行官被解雇](https://www.8world.com/world/accenture-3363191)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 意甲：菲奥伦蒂那击退卡利亚里
 
 *2026-12-08*
@@ -972,8 +860,6 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 English Premier League
 
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
-
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -987,8 +873,6 @@ English Premier League
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151251z_1468521518_up1emc6169dc8_rtrmadp_3_soccer-italy-laz-ata.jpg%3Fitok%3DnkMmpsJL&q=75)
 
 拉齐奥队门将曼达斯（Christos Mandas）在比赛中对亚特兰大队球员克尔斯托维奇（Nikola Krstovic）犯规，导致球队被判罚点球。照片摄于12月6日。（图：路透社）
-
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[意甲：拉齐奥憾平亚特兰大](https://www.8world.com/sports/serie-a-3362346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1022,8 +906,6 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 
 这是维斯塔潘第六次在阿布扎比赛道称王，创下纪录，也是他职业生涯的第76场胜利。
 
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
-
 > 原文出處：[F1阿布扎比大奖赛：维斯塔潘夺冠](https://www.8world.com/sports/f1-abu-dhabi-3362336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1037,8 +919,6 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fap26340656377580.jpg%3Fitok%3DfZjV7uCZ&q=75)
 
 多特蒙德队门将科贝尔（Gregor Kobel）在对垒沙尔克队的比赛中扑球。照片摄于12月6日。（图：美联社）
-
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[德甲：沙尔克不敌多特蒙德](https://www.8world.com/sports/bundesliga-3362331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1108,8 +988,6 @@ Singapore rower Fu Xuehua won the women's lightweight 500m title at the World Ro
 
 View this post on Instagram
 
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
-
 > 原文出處：[傅雪鏵成为新加坡首位赛艇世界冠军](https://www.8world.com/sports/joan-poh-3361566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1135,8 +1013,6 @@ View this post on Instagram
 客场作战的曼彻斯特市队遭布伦特福德以1比1踢和，错失了把与领头羊阿申纳的积分差距缩小到1分的绝佳机会。
 
 English Premier League
-
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[英超：曼联3比1击败考文垂](https://www.8world.com/sports/english-premier-league-3361541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1179,8 +1055,6 @@ Premier League: Tottenham drew 1-1 with Fulham.
 Italian Cup round of 16: Juventus beat Sassuolo 2-1 to advance to the quarter-finals.
 
 尤文图斯在16强赛中，以2比1击退萨索洛，成功打进复赛。
-
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[足坛消息：托特纳姆在英超 以1比1踢和富勒姆](https://www.8world.com/sports/epl-itacup-3359941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 

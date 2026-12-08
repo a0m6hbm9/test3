@@ -1,13 +1,3 @@
-## UK social media ban for under-16s to start on 26 May
-
-*2026-12-07*
-
-The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.
-
-> 原文出處：[UK social media ban for under-16s to start on 26 May](https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Watch: What we know about UK's under-16s social media ban
 
 *2026-12-07*
@@ -22,7 +12,7 @@ The BBC's technology editor Zoe Kleinman explains how the ban will work when enf
 
 *2026-12-08*
 
-The girl will become only the second child to be awarded the UK's highest peacetime bravery award.
+The girl will become only the second child to be awarded the UK's highest civillian bravery award.
 
 > 原文出處：[Girl awarded George Cross for heroism during Southport attack](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -48,16 +38,6 @@ A BBC investigation finds step-by-step details on how to make and detonate a pip
 
 
 ---
-## Stars of Avengers: Doomsday keep it spoiler-free at UK fan event
-
-*2026-12-07*
-
-Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the "black carpet".
-
-> 原文出處：[Stars of Avengers: Doomsday keep it spoiler-free at UK fan event](https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Nasa publishes first images of the Universe from new space telescope
 
 *2026-12-07*
@@ -65,6 +45,16 @@ Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying ti
 Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.
 
 > 原文出處：[Nasa publishes first images of the Universe from new space telescope](https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Stars of Avengers: Doomsday keep it spoiler-free at UK fan event
+
+*2026-12-07*
+
+Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the "black carpet".
+
+> 原文出處：[Stars of Avengers: Doomsday keep it spoiler-free at UK fan event](https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

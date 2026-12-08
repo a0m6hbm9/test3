@@ -1,3 +1,37 @@
+## 公共采购及项目管理漏洞频现 · 公账会忧滥权资金流失恐重演
+
+*BERNAMA*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118&q=75)
+
+（吉隆坡8日马新社讯）国会公共账目委员会今年发现，公共采购、项目执行及公共资金管理方面，存在5项屡次出现的系统性问题，并警告若不立即采取措施解决，滥权及纰漏问题恐将重演。
+
+公账会主席拿督玛丝艾米雅蒂指出，这5项弱点包括合约管理不善，比如未能执行协议条款、监督松懈，以及服务在没有正式合约的情况下运作；第二则是违例，比如违反法律及财务程序，以及缺乏标准作业程序或严格的成本控制。
+
+她说，另外3项弱点涉及部门之间各自为政的工作文化，即各部门与机构之间缺乏数据协调及沟通；此外，问题还包括因缺乏与利益相关者进行协商而导致规划不完善，以及治理和廉正不足，为利益冲突埋下隐患。
+
+“因此，公账会警告，若未能解决这些问题，滥权及纰漏的情况将会重演，进而影响国家财政稳定及投资者信心。公账会欢迎政府采取改善措施，公账会强调，现有法律只有通过严格执法、领导层问责，以及内阁层面的政治意愿，才能发挥成效。”
+
+她今日在国会大厦召开记者会谈及公账会今年的工作成果，并指公账会今年一共召开112场会议，包括针对各个部门及机构展开40项调查程序，以侦查资金流失、财务弱点及违反治理原则的问题。
+
+她说，公账会今年在国会下议院提呈了17份报告，其中包括6份后续行动报告，以监督早前由公账会提出建议的落实情况。
+
+另一方面，玛丝说，公账会目前正调查3项涉及公共利益的主要课题，即根据皇家调查委员会（RCI）报告的调查结果，调查朝圣基金局；根据《2026年第2系列总审计司报告》调查沙巴泛婆罗洲大道首阶工程，以及马来西亚皇家海军濒海战斗舰（LCS）项目。
+
+她还说，公账会也预计会在明年发布4份后续行动报告，包括隶属联邦法院首席主簿官办公室的电子保释系统（e-Jamin）、国立大学（UKM）的学生收费及开支管理；研究、发展、商业化与创新计划（RDCI）的执行，以及房地产投资有限公司（PHB）的财务隐忧。
+
+她也透露，下议院议长丹斯里佐哈里阿都在与公账会会面时，建议公账会在本次国会会议期间将报告数码化，以便存放在国会图书馆，作为学术参考资料。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
+
+> 原文出處：[公共采购及项目管理漏洞频现 · 公账会忧滥权资金流失恐重演](https://bernama.com/man/news.php?id=2645352)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
 ## MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 *BERNAMA*
@@ -34,11 +68,11 @@ MyDigital ID公司总执行长聂希山指出，这三个受监管领域是该�
 
 目前MyDigital ID已整合约235个公共及私人领域应用程序，并提供超过1000项服务，注册人数从2025年底的700万人，增至目前的1500万人。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa338dd10595375b4996cbbe21be771a76b17721f220ab-medium&q=75)
 
 > 原文出處：[MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗](https://bernama.com/man/news.php?id=2645319)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -84,11 +118,11 @@ MyDigital ID公司总执行长聂希山指出，这三个受监管领域是该�
 
 这起运毒案于上月被揭发，执法人员当时在准备装上一架空军运输机的行李中，查获重达96.64公斤的疑似冰毒（黑市价值达483万令吉），以及6.98公斤化学物质。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[利用空军设施运毒案·警揭主谋协调人身份](https://bernama.com/man/news.php?id=2645017)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -148,57 +182,13 @@ SPM泄题案: 3教师被控24罪不允保释【视
 
 考试局随后将2026年SPM受影响科目的重考日期定于2027年1月11日至18日。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[SPM泄题案: 3教师被控24罪不允保释【视频】](https://bernama.com/man/news.php?id=2644938)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 马航MH370残骸搜寻重启60天·交通部盼找到答案了解悬案
-
-*BERNAMA*
-
-马航MH370残骸搜寻重启60天·交通部盼�
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F790aa27abe974b4576a708ad3908dfb469ace7587e711&q=75)
-
-（雪邦7日马新社讯）自2014年失踪的马航MH370客机残骸搜寻行动已于12月6日重启，为期60天，并根据南印度洋海域的天气及海况分阶段进行。
-
-交通部秘书长拿督斯里嘉纳山迪兰指出，尽管这场悲剧已接近12年，但此次搜寻行动仍是昌明政府为寻找客机失踪真相的努力之一。
-
-“我们对此全力以赴，因为我们也希望找到答案。我们理解遇难者家属的心情，他们至今仍在等待一个明确的交代。我们至少希望这件事能够有个了结。”
-
-嘉纳山迪兰提到，这项搜寻行动由一家提供此类服务的公司执行，相关方案已提呈内阁及获得政府批准。
-
-他解释，搜寻行动为期60天，是考虑到搜寻海域的天气因素及极端海况，包括当地水深及海浪情况充满挑战。
-
-“根据该公司告知，当地海域不仅水深，而且相当危险。”
-
-他说，搜寻行动将使用Armada 86-05号船只进行，搜寻范围仍集中在之前的海域，而非搜寻新区域。
-
-他说，有关公司根据其专业知识及评估，仍相信客机极有可能位于该区域。
-
-谈及搜寻行动费用，他说，只有在有关公司找到与客机相关的确凿证据后，政府才会付款；若搜寻未能找到任何证据，则无需支付费用。
-
-较早前，交通部发文告指出，马来西亚政府从12月6日起恢复海底搜寻行动，以寻找马航MH370客机残骸。
-
-今年6月，内阁同意将马来西亚政府与英国海底勘探公司海洋无限（Ocean Infinity）之间的协议延长12个月，以继续在南印度洋搜寻MH370客机，协议有效期从2026年7月1日至2027年6月30日。
-
-2014年3月8日，载有227名乘客及12名机组人员的MH370客机，从吉隆坡飞往中国北京途中失联。该客机原定于当地时间早上6时30分抵达北京首都国际机场，但最终未能抵达目的地。
-
-MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一，已耗资约2亿美元（约8亿3747万令吉），共有来自26个国家的82架飞机及84艘船只参与。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
-
-> 原文出處：[马航MH370残骸搜寻重启60天·交通部盼找到答案了解悬案](https://bernama.com/man/news.php?id=2644924)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -228,11 +218,11 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 欲掌握第13届砂拉越州选的最新消息，可浏览马新社专页 https://election.bernama.com/prn/sarawak/2026/ 。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa338dd10595375b4996cbbe21be771a76b17721f220ab-medium&q=75)
 
 > 原文出處：[继森甲后砂州选也采OCR-VA · 选委会放眼全国大选全面推行](https://bernama.com/man/news.php?id=2645286)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -256,17 +246,17 @@ MH370搜寻行动是航空史上规模最大、耗资最高的搜寻行动之一
 
 RelatedNews Recommended
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+公共采购及项目管理漏洞频现 · 公账会忧滥权资金流失恐重演
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
+马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-廉正是经济发展基石而非障碍 · 反贪会：建立负责任商业生态
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
-
-继森甲后砂州选也采OCR-VA · 选委会放眼全国大选全面推行
 
 > 原文出處：[柔佛发展工程优先本地承包商 · 元首：确保本土公司直接参与](https://bernama.com/man/news.php?id=2645277)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -306,11 +296,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 欲掌握第13届砂拉越州选的最新消息，可浏览马新社专页 https://election.bernama.com/prn/sarawak/2026/ 。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[砂州选12时提前投票率70.84% · 38违规投报交警方2宗呈反贪会](https://bernama.com/man/news.php?id=2645276)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -346,11 +336,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 “移民拘留营向每一名拘留者提供饮食的费用为每天15令吉，因此，试想想我们耗费的金钱总数。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[马泰陆路边界可疑入境活动增 · 印度公民明年起恢复签证措施](https://bernama.com/man/news.php?id=2644998)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -392,11 +382,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 全国也已鉴定8180所临时疏散中心，总容量约187万人，以应对可能发生的水灾。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[武装部队5234军人950设备·就绪应对东北季候风水灾](https://bernama.com/man/news.php?id=2644951)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -446,11 +436,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 此前，首相拿督斯里安华于7月29日宣布，经过两国政府协商，缅甸同意接收约5000名被大马扣留的缅甸公民。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[大马次阶遣返行动·遣返1450缅被扣者【视频】](https://bernama.com/man/news.php?id=2644877)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -488,11 +478,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 国际反贪日定于每年12月8日举行，以彰显全球打击贪污的共同承诺，且体现2003年10月31日通过的《联合国反腐败公约》（UNCAC）的精神。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa338dd10595375b4996cbbe21be771a76b17721f220ab-medium&q=75)
 
 > 原文出處：[廉正是经济发展基石而非障碍 · 反贪会：建立负责任商业生态](https://bernama.com/man/news.php?id=2645303)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -516,11 +506,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 “重要的是，数码化发展必须带来切实的效益，无论是让人民拥有获取教育的更佳途径、更方便处理日常事务，还是为人民提供更开放的商业机会。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[安华促扩大教育机构互联网覆盖](https://bernama.com/man/news.php?id=2645052)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -546,13 +536,49 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 2023年9月，一家洋灰生产商在法庭上诉中胜诉，获准将该寺庙逐出有关地段，不过，此举遭到文化遗产和自然保育团体反对，他们要求保护拱桥山的文化价值和独特生态系统。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
+
+> 原文出處：[安华促尽快解决释迦圣法岩寺课题](https://bernama.com/man/news.php?id=2644984)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信
+
+*BERNAMA*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415&q=75)
+
+（曼谷8日马新社讯）首相拿督斯里安华与泰国首相阿努廷今日重申，双方致力于加强双边合作，重点是将现有关系转化为惠及两国人民的切实利益。
+
+阿努廷在泰国政府大楼为安华举行官方欢迎仪式。安华于12月7日至8日对泰国展开为期两天的正式访问。
+
+泰国政府发言人艾卡蓬指出，欢迎仪式凸显两国领导人之间的密切友谊，以及两国作为邻国和区域重要伙伴，对长期双边关系的重视。
+
+他在文告中说，两国领导人随后在泰国政府大楼举行安全事务闭门会议，接着进行双边会议，两国部长及高级官员均出席会议。
+
+他说，继阿努廷于今年7月访问马来西亚后，安华此次访问延续两国领导人之间的友谊与互信。
+
+“这也为推进合作并将合作转化为具体成果提供重要契机，以共同促进安全与繁荣，并改善两国人民的生活素质。”
+
+随同安华出访的数名内阁部长包括外交部长拿督斯里莫哈末哈山、农业及粮食安全部长拿督斯里莫哈末沙布、内政部长拿督斯里赛夫丁、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛。
+
+泰国是马来西亚2025年全球第六大贸易伙伴，也是东盟成员国中的第二大贸易伙伴，双边贸易总额达1185亿7000万令吉（277亿3000万美元）。
+
+2026年首10个月，马泰双边贸易总额较2025年同期的980亿9000万令吉（227亿6000万美元），增长29.8%至1273亿令吉（316亿2000万美元）。
+
+两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
-
-> 原文出處：[安华促尽快解决释迦圣法岩寺课题](https://bernama.com/man/news.php?id=2644984)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信](https://bernama.com/man/news.php?id=2645350)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -596,11 +622,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 他希望双方通过分享专业知识及经验，能够加强两国应对安全挑战的能力，同时提高灾害管理方面的应急准备。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[卡塔尔投资局有意拓展在马投资·扎希：加强安全及灾害管理合作](https://bernama.com/man/news.php?id=2645249)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -638,69 +664,13 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 卡塔尔是大马在西亚的主要战略伙伴之一，两国去年的双边贸易额达33亿7000万令吉（7亿9000万美元）。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[扎希：大马愿与格鲁吉亚分享清真认证专业](https://bernama.com/man/news.php?id=2645057)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## SEAMEO携手雪佛龙加强STEM及健康教育，助学生迎接未来
-
-*BERNAMA*
-
-SEAMEO携手雪佛龙加强STEM及健康教育，�
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F011073171bbcd23dcc824349623829f56b1669c3d4c28&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fab1550e499f9e018464018a3796db80d6b166a00b4fdb&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc6d8cebae928eed6f1159ef3853f929c6b166a4b3add2&q=75)
-
-（吉隆坡7日马新社讯）东南亚教育部长组织（SEAMEO）与雪佛龙（Chevron）合作，推动科学、技术、工程及数学（STEM）教育，以及区域健康教育计划，以协助学生应对科技迅速发展所带来的变化。
-
-由SEAMEO科学、技术、工程及数学教育区域中心（SEAMEO STEM-ED）主导这项倡议，早前在大马举办2026年SEAMEO学习论坛，以汇集来自东南亚及哈萨克斯坦的政策制定者、大学及学校代表参与交流。
-
-SEAMEO秘书处主任拿督哈比芭阿都拉欣博士说，将STEM教育与“同一健康”（One Health）理念结合，对培养年轻人的批判思维、创造力及解决问题的能力极其重要，以应对人工智能（AI）日益影响的就业市场。
-
-她指出，配合东SEAMEO成立60周年而举行的上述论坛，也与第49届高级官员会议（HOM）同期接连举行，她形容这项论坛具有里程碑意义，因为这是该组织首次在泰国总部以外，由大马教育部承办。
-
-她早前配合周年庆典接受马新社访问时说：“我们看到全球及区域内的环境正在发生变化，包括科技迅速发展、气候压力、随着社会迈向老龄化而出现的人口结构变化，以及就业市场的转变。
-
-“教育并非独立存在，它也与其他领域息息相关，其中包括科学及卫生，尤其是影响儿童和青少年的传染病及心理健康问题。”
-
-哈比芭说，为了缩小政策与课堂教学之间的差距，SEAMEO推出“STEM教育变革领导力”（SELC）计划，不仅为教师提供培训，也加强校长及教师领袖的领导能力。
-
-“我们关注的不仅是研究，以及如何影响政策，也包括如何协助提升教师的能力，让他们改善教学与学习。单靠教师在课堂上努力或许并不足够，他们也需要学校领导层，以及校内其他教师领袖和当地社区的支持。”
-
-另一方面，SEAMEO STEM-ED中心主任珂莎拉阿蒙武提翁博士说，STEM教育改革不能仅依靠教学方法，还需要赋权学校领导层带动变革、为教师提供持续的专业支持，以及教育主管当局致力于扩大已获验证的有效做法。
-
-“SELC进一步将有关工作延伸至学校及教育体系层面，培养相关领导人才。这些活动让合作伙伴有机会检视SELC落实首年的情况，探讨如何根据各自的教育体系调整相关方式，并与政策制定者讨论如何持续推行及扩大这项工作。”
-
-SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中心（SEAMEO INNOTECH）、SEAMEO区域教育科学及数学中心（SEAMEO RECSAM）、SEAMEO开放与远程学习区域中心（SEAMEO SEAMOLEC）、哈萨克斯坦企业基金组织“知识大篷车”（Caravan of Knowledge）及密歇根州立大学等区域及机构伙伴的支持，并通过“主张－证据－推理”（CER）及建模等实际教学方法，在133所教育机构惠及945名教师及162名督导人员。
-
-东南亚同一健康大学网络（SEAOHUN）执行主任通功米亚姆博士认为，应从学校阶段开始让学生接触“同一健康”理念，将人类、动物及环境健康联系起来，不应等到升上大学后才开始接触。
-
-她说，SEAOHUN过去15年来致力于提升卫生专业人员及大学生的能力，相关经验显示，行为改变必须及早培养，让年轻学习者能够将有关理念应用于日常生活。
-
-“由于工作量繁重，我们无法制定一套全新的课程，因此，我们尝试寻找切入点，将‘同一健康’理念融入现有的普通教育课题或课程，从幼儿园、小学至高中，甚至大学阶段。”
-
-通功说，SEAOHUN在东南亚8个国家建立的学术网络发挥桥梁作用，连接教育机构与政府部门，让学生接触现实生活中的案例。
-
-雪佛龙欧洲、欧亚及亚洲企业事务副总裁扎米拉卡娜皮亚诺娃说，雪佛龙很荣幸能够支持相关计划，赋权教育工作者及学校领导层，培养东南亚及哈萨克斯坦下一代创新者、工程师及问题解决者。
-
-在SELC、东南亚教师教育计划（SEA-TEP）及SEAOHUN取得成果的基础上，SEAMEO STEM-ED及合作伙伴将继续与各国教育部、大学、学校及发展伙伴合作，开发微证书课程，并加强区域内的STEM及“同一健康”课程。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
-
-> 原文出處：[SEAMEO携手雪佛龙加强STEM及健康教育，助学生迎接未来](https://bernama.com/man/news.php?id=2644943)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -728,11 +698,11 @@ SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中�
 
 他解释，部门通过MIDA持续鼓励企业采用创新的节能节水技术，以改善和优化各自数据中心设施在运作阶段的PUE及WUE表现。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[特工队批准60数码中心项目·未达水电效率目标不获激励](https://bernama.com/man/news.php?id=2644816)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -764,11 +734,11 @@ SELC在推行首年获得雪佛龙，以及SEAMEO教育创新与科技区域中�
 
 他说，国人能够理解其他社群的语言、文化、习俗及信仰，使我国在与中国及西亚国家开展商业往来时具备优势。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[批近9亿融资予槟城7000企业家·沈志强：拨款2.3亿助华裔商贩](https://bernama.com/man/news.php?id=2644191)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -798,10 +768,10 @@ Karpowership 是一家全球能源企业，三十余年来始终致力于交付�
 
 SOURCE: KARPOWERSHIP GLOBAL DMCC
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F123ea7571466be7c8357d750e2ba8b196b1775cd03fcc-medium&q=75)
 
 > 原文出處：[Karpowership 凭借塞内加尔开创性 LNG-to-Power 项目荣获能源转型奖](https://bernama.com/man/news.php?id=2644940)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有

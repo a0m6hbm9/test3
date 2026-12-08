@@ -1,3 +1,73 @@
+## Jones trial witnesses pre-discussed evidence out of loyalty, court hears
+
+*2026-12-08｜Isobel Roe*
+
+Mr Jones showed a pattern of behaviour when he allegedly indecently assaulted and sexually touched five men over a period of about 20 years, the Crown has argued.
+
+> 原文出處：[Jones trial witnesses pre-discussed evidence out of loyalty, court hears](https://www.abc.net.au/news/2026-12-08/nsw-sydney-alan-jones-trial-court-closing-arguments/107475686)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man's body recovered after search for missing jetski rider
+
+*2026-12-08｜Janel Shorthouse and Jessica Ross*
+
+Police divers have recovered a body after a man went missing at a popular waterway north of Brisbane.
+
+> 原文出處：[Man's body recovered after search for missing jetski rider](https://www.abc.net.au/news/2026-12-08/jetski-rider-body-found-after-lake-search/107475728)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Coles and Woolworths underpayment dispute could take years to finalise
+
+*2026-12-08｜Bronwyn Herbert*
+
+The litigation case affects almost 30,000 supermarket employees who claim their annual salaries did not cover overtime, penalty rates and other entitlements.
+
+> 原文出處：[Coles and Woolworths underpayment dispute could take years to finalise](https://www.abc.net.au/news/2026-12-08/woolworths-coles-underpayment-federal-court-case/107469476)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## SA man dies after alleged domestic violence stabbing
+
+*2026-12-08*
+
+Police say a man has died in hospital from serious injuries sustained in an alleged domestic violence incident in Port Augusta West last week.
+
+> 原文出處：[SA man dies after alleged domestic violence stabbing](https://www.abc.net.au/news/2026-12-08/indulkana-man-dies-after-alleged-domestic-violence-stabbing/107475336)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Perth Bears announce sanction for Mal Meninga
+
+*2026-12-08*
+
+Perth Bears announce the punishment for inaugural coach Mal Meninga after he was charged with drink driving earlier this week.
+
+> 原文出處：[Perth Bears announce sanction for Mal Meninga](https://www.abc.net.au/news/2026-12-08/perth-bears-mal-meninga-coach-drink-driving/107475584)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Cummins speaks to media ahead of first Test since Sandpaper saga reignited
+
+*2026-12-08｜Michael Doyle*
+
+Australia's men's Test cricket captain Pat Cummins will be addressing the media from Perth ahead of the first Test match against New Zealand, which begins tomorrow. Follow live.
+
+> 原文出處：[Live: Cummins speaks to media ahead of first Test since Sandpaper saga reignited](https://www.abc.net.au/news/2026-12-08/australia-cricket-captain-pat-cummins-speaks-to-media/107475562)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man accused of stealing three Melbourne Cups refused bail
+
+*2026-12-08｜Olivia Jenkins*
+
+Sama Mirzaagha was already on bail for other offences when police say he stole Makybe Diva's three consecutive Melbourne Cups, an Emirates Pavilion trophy and the 1948 Caulfield Cup in a spate of robberies.
+
+> 原文出處：[Man accused of stealing three Melbourne Cups refused bail](https://www.abc.net.au/news/2026-12-08/melbourne-cup-gold-alleged-thief-court-bail/107475282)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Lawyer who left woman injured after hit-run loses practising certificate
 
 *2026-12-08｜Jordanna Schriever*
@@ -42,7 +112,7 @@ Former QBCC commissioner Brett Bassett has told a commission of inquiry into the
 
 *2026-12-08｜Emilia Terzon and Scout Wallen*
 
-Woolworths shuts down its website and rewards program in Australia and New Zealand as it investigates another cybersecurity incident.
+Woolworths shuts down its website and rewards program in Australia and New Zealand as it investigates a further cybersecurity incident.
 
 > 原文出處：[Breaking: Woolworths shuts down website, rewards program after cyber attack](https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -175,73 +245,3 @@ Law experts say legislative changes could affect existing contracts between auth
 It is alleged a 66-year-old Tasmanian driver charged with one count of causing death by negligent driving is susceptible to uncontrolled seizures.
 
 > 原文出處：[Driver charged over fatal crash into Launceston food court](https://www.abc.net.au/news/2026-12-08/christopher-broadhurst-wayne-mortys-food-court-fatal-crash-bail/107473994)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How to watch and follow Test cricket this summer with all the start times
-
-*2026-12-08｜Michael Doyle*
-
-Here is what you need to know about the four-Test series between Australia and New Zealand, which begins tomorrow in Perth.
-
-> 原文出處：[How to watch and follow Test cricket this summer with all the start times](https://www.abc.net.au/news/2026-12-08/australia-new-zealand-cricket-test-start-time-how-to-watch/107473932)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## I'm learning that healing from cancer is a journey in itself
-
-*2026-12-08*
-
-Survivorship is hard. Much harder than I expected. And sometimes I just want my pre-cancer life back.
-
-> 原文出處：[I'm learning that healing from cancer is a journey in itself](https://www.abc.net.au/news/2026-12-08/perspective-being-cancer-free/107390422)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Takashi Murakami combines manga with traditional techniques in new show
-
-*2026-12-08｜Hannah Story*
-
-Japanese artist Takashi Murakami has opened his largest-ever exhibition at Sydney's Art Gallery of New South Wales, bringing together 30 years of work that mixes traditional techniques with pop culture.
-
-> 原文出處：[Takashi Murakami combines manga with traditional techniques in new show](https://www.abc.net.au/news/2026-12-08/takashi-murakami-when-the-mountain-is-high-the-moon-rises-higher/107472052)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man remanded in custody over alleged DV murder in Brisbane CBD
-
-*2026-12-08｜Hannah Moon*
-
-Lim Pedro Molita is accused of seriously assaulting his partner Charlene Niaring, who later died in hospital. He is also facing a string of other domestic violence offences.
-
-> 原文出處：[Man remanded in custody over alleged DV murder in Brisbane CBD](https://www.abc.net.au/news/2026-12-08/qld-domestic-violence-murder-court/107473796)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Former RAAF pilot appeals conviction for staging murder as a lawnmower accident
-
-*2026-12-08｜Talissa Siganto*
-
-Prosecutors successfully proved their case that the 49-year-old strangled his wife before he manipulated her body and the scene to make it look like a tragic accident.
-
-> 原文出處：[Former RAAF pilot appeals conviction for staging murder as a lawnmower accident](https://www.abc.net.au/news/2026-12-08/qld-robert-crawford-appeals-sentence/107474046)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Ten days after Victoria's election, these seats remain in doubt
-
-*2026-12-08｜Casey Briggs*
-
-The contests in seven seats are either too close or different kinds of contests so there is still doubt as to the eventual winner and Victorians likely won't know until the end of the week.
-
-> 原文出處：[Ten days after Victoria's election, these seats remain in doubt](https://www.abc.net.au/news/2026-12-08/vic-election-seats-in-doubt-latest-results-broadmeadows-essendon/107473336)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Belgian murderer escapes prison in daughter's clothing
-
-*2026-12-08*
-
-Police say Jessica Lancini walked out of the prison posing as her daughter, who was left behind in her place, after exchanging clothes in a private room.
-
-> 原文出處：[Belgian murderer escapes prison in daughter's clothing](https://www.abc.net.au/news/2026-12-08/belgian-woman-escapes-prison-swapped-places-with-daughter/107473710)｜授權：版權屬澳洲廣播公司（ABC）及公眾

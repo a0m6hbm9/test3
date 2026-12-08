@@ -1,3 +1,39 @@
+## Hong Kong hosts Olympic assembly for first time
+
+Hong Kong hosts Olympic assembly for first time
+
+2026-12-08 HKT 13:21
+
+![The 28th Association of National Olympic Committees (ANOC) General Assembly opens at AsiaWorld-Expo. Photo courtesy of Sports Federation and Olympic Committee of Hong Kong, China](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880712_1_L_20261208120834.jpg&q=75)
+
+The 28th Association of National Olympic Committees (ANOC) General Assembly opens at AsiaWorld-Expo. Photo courtesy of Sports Federation and Olympic Committee of Hong Kong, China
+
+Hong Kong is hosting the 28th Association of National Olympic Committees (ANOC) General Assembly for the first time, bringing leaders from more than 200 national Olympic committees to the city. The four-day gathering gives global sports leaders a platform to discuss the future of the Olympic movement. Speaking at the opening ceremony on Tuesday, Chief Secretary Eric Chan described hosting the assembly as a historic moment for Hong Kong, saying sport has a unique power to bring people together. He said Hong Kong has long shared the core Olympic values of excellence, friendship and respect and remains committed to promoting sports locally. "Over the past decades, Hong Kong has steadily transformed its sporting culture," he said. "We are dedicating our efforts and resources on five key policy objectives: promoting sports in the community, supporting elite sports development, enhancing sports professionalism, promoting Hong Kong as a centre for major international sports events, and developing sports as an industry." Chan added that Hong Kong has proven its ability to host major international sporting events, citing last year’s co-hosting of the National Games as well as flagship events such as the World Fencing Championships and the Rugby Sevens. Over the coming days, interactive discussions and panel sessions will address issues facing the global Olympic community, including athlete welfare and career transitions, good governance, youth engagement and the road to Los Angeles 2028. ANOC President Robin Mitchell said the event is extremely important for advancing the Olympic movement. "We welcome your views, ideas and perspectives, and our diversity is our greatest strength. By engaging in constructive discussions, we can ensure we emerge even stronger," he said. During the assembly, an election will be held to choose his successor. The two candidates for the 2026-2030 presidency are Mustapha Berraf of Algeria and Alejandro Blanco of Spain. For his part, Timothy Fok, president of the Sports Federation and Olympic Committee of Hong Kong, China, said the gathering of Olympic leaders under one roof is a powerful reminder of unity and friendship. He said the event is not only a proud milestone but also shows the SAR's commitment to advancing international sport.
+
+Edited by Edmond Fong
+
+> 原文出處：[Hong Kong hosts Olympic assembly for first time](https://news.rthk.hk/rthk/en/component/k2/1880712-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## IOMed hailed for rapid progress in first year
+
+IOMed hailed for rapid progress in first year
+
+2026-12-08 HKT 13:01
+
+![Hua Chunying says Beijing will continue to support the development of IOMed. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880713_1_L_20261208124106.jpg&q=75)
+
+Hua Chunying says Beijing will continue to support the development of IOMed. File photo: RTHK
+
+Vice Minister of Foreign Affairs Hua Chunying said on Tuesday that the International Organization for Mediation (IOMed) had made remarkable achievements in just the one year since it started operating. In a video speech to the IOMed Forum, Hua said the organisation had grown stronger with increasing membership. “Its operations have expanded, with several international dispute cases successfully accepted and concluded, which has won wide acclaim,” she said. “Its influence has increased, with dozens of mediation promotion and capacity-building activities held. “It is now an observer at the UN Commission on International Trade Law. All this fully demonstrates that IOMed meets the expectation of the international community.” Hua said mediation serves as an important means for peacefully settling international disputes in a changing and turbulent world. “Mediation advocates harmony. It seeks to resolve conflicts through dialogue and settle disputes through consultation,” she said. “It helps to prevent conflicts, end hostilities and build harmonious international relations.” Hua said the nation has always supported the development of IOMed, with 40 million yuan given to the organisation by the central government. China will continue to support the organisation, she stressed, expressing hope for more countries to join in the efforts to advance the development of global mediation.
+
+Edited by Edmond Fong
+
+> 原文出處：[IOMed hailed for rapid progress in first year](https://news.rthk.hk/rthk/en/component/k2/1880713-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Growing IOMed membership 'shows interest in mediation'
 
 Growing IOMed membership 'shows interest in mediation'
@@ -1731,39 +1767,3 @@ Last updated: 2026-12-04 HKT 15:41
 Edited by Edmond Fong
 
 > 原文出處：[Trio found guilty of murdering Abby Choi](https://news.rthk.hk/rthk/en/component/k2/1880303-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Hang Seng Index slips amid wait on US jobs data
-
-Hang Seng Index slips amid wait on US jobs data
-
-2026-12-04 HKT 10:48
-
-![The Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685 on Friday. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880290_1_L_20261204100400.jpg&q=75)
-
-The Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685 on Friday. File photo: RTHK
-
-Asian shares were set for a second week of gains as an AI rout calmed, ahead of US jobs data later in the day where a strong result will likely fuel wagers for more aggressive interest rate hikes while lifting the US dollar and pressuring bonds. In Hong Kong, the benchmark Hang Seng Index opened down 75 points, or 0.34 percent, at 22,461. The tech index slipped four points, or 0.13 percent, to 3,513 while the China enterprises index fell 23 points, or 0.32 percent, to 7,508. On the mainland, the Shanghai Composite Index rose 21 points, or 0.59 percent, to open at 3,685. The Shenzhen Component Index was 55 points, or 0.5 percent, higher at 11,090 while the ChiNext Index was 19 points, or 0.79 percent, up at 2,483. In Tokyo, the benchmark Nikkei opened up 52 points, or 0.09 percent, at 61,662, broke through the 62,000 level and was 411 points higher at one stage before lunch. In Seoul, the Kospi opened 88 points, or 1.59 percent, higher at 5,606 and wandered up to be 133 points up at one stage before noon. Overnight in US stocks, Nvidia dipped 0.8 percent as US lawmakers excoriated its chief executive Jensen Huang over his affair with a Chinese businesswoman. Its rival AMD jumped 7 percent. There was "momentous" dip-buying in stocks on Thursday after initial concern about big tech flagging AI risk to cybersecurity but that became old news by the end of the day, said senior economist Jose Torres at Interactive Brokers. "Participants realised that the renewed anxiety regarding AI was likely overdone and that growth prospects remained alive and well," said Torres. In Asia, Nasdaq futures were steady and S&P 500 futures slipped 0.1 percent. A run of strong data underscored US economic strength. Weekly jobless claims fell to the lowest since 1969, and a private survey showed service-sector activity picked up strongly in November, with new orders jumping to a near five-year high. Nonfarm payrolls figures are due later in the global day. The median market estimate is an increase of 90,000 jobs in November, with an unemployment rate steady at 4.1 percent. "If anything, the risks are probably skewed towards a lower [unemployment] number than a high number," said Ray Attrill, head of FX strategy at National Australia Bank. "If we see signs of wages growth picking up from here, I think that could be a cause of at least mild consternation when the Fed comes to meet next week about whether the labour market is potentially adding to rather than subtracting from underlying inflation pressures." Futures imply a quarter-point interest hike is essentially locked in at the US Federal Reserve's policy meeting on December 8-9, with a 10 percent chance of a 50-basis-point move. The market has priced in 90 bps of tightening. In currency markets, the US dollar edged up 0.1 percent against major peers to 105.11, the highest since March 2025. For the week, it is up 1.1 percent. Bonds took a kicking as Fed rate-hike expectations built. The two-year US Treasury yield rose two basis points on Friday to 4.8832 percent, adding to a weekly increase of 18 bps. The benchmark 10-year Treasury yield also added two bps to 5.0987 percent, and was up nearly 17 bps for the week. (Agencies)
-
-Edited by Edmond Fong
-
-> 原文出處：[Hang Seng Index slips amid wait on US jobs data](https://news.rthk.hk/rthk/en/component/k2/1880290-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## HK marks Constitution Day with flag-raising ceremony
-
-HK marks Constitution Day with flag-raising ceremony
-
-2026-12-04 HKT 09:58
-
-![Paul Lam says only when the Constitution is genuinely implemented can the rule of law be upheld.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880291_1_L_20261204095838.jpg&q=75)
-
-Paul Lam says only when the Constitution is genuinely implemented can the rule of law be upheld.
-
-The Security Bureau led the disciplined services in a flag-raising ceremony on Friday to mark Constitution Day. The ceremony was officiated by Secretary for Justice Paul Lam. A disciplined services honour guard and flag-raising contingent of more than 100 personnel marched in with a Chinese-style foot drill, the national anthem was played and the national and SAR flags were raised, with a Government Flying Service helicopter performing a flypast salute. In his address, Lam said the SAR published its first five-year plan in September this year – the first development plan drawn up since the handover – and that it aligns proactively with the national 15th Five-Year Plan, describing the move as a milestone. He said the plan is an important demonstration of Hong Kong exercising a high degree of autonomy and planning its own development, under the constitutional framework of "one country, two systems" established by the Constitution and the Basic Law. Lam said watching the national and regional flags rise was a profound reminder that the spirit and authority of the Constitution lie in its implementation. Only when the Constitution is genuinely implemented can the rule of law be upheld, citizens' rights be protected, and national stability and development be ensured, he said. He added that Hong Kong is an inalienable part of the country and shares its fate, and that every resident should deepen their constitutional awareness and act in accordance with the constitutional order formed by the Constitution and the Basic Law. He urged the public to uphold the dignity and authority of the Constitution and to abide by the principle of the supremacy of the Constitution. Lam said the Constitution is the root, and when the root is deep the leaves flourish, expressing the hope that every resident, under the Constitution's solid protection, will walk in step with the country towards a better future.
-
-Edited by Cecil Wong
-
-> 原文出處：[HK marks Constitution Day with flag-raising ceremony](https://news.rthk.hk/rthk/en/component/k2/1880291-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

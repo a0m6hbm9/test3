@@ -1,3 +1,43 @@
+## 砂29席免战省开支 53选区启用新系统 - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-10.25.42-AM.jpeg&q=75)
+
+（古晋8日讯）第13届砂选举共有29个议席不战而胜，选举委员会预计此次选举将节省部分开支，并将在整个选举程序结束后，进一步评估实际节省金额。
+
+选举委员会主席拿督斯里南兰哈伦表示，预计节省的开支主要涉及选举工作人员津贴及人力调配等方面。
+
+不过，他指出，目前尚无法确定具体节省金额，选委会须待整个选举程序结束后，才能展开详细评估。
+
+“肯定会有所节省，尤其是在工作人员津贴及人力安排等方面。不过，目前选委会尚未能确定具体金额。”
+
+“我们将等待本届砂选举结束后再进行评估，以确定实际节省开支。”
+
+南兰哈伦今日前往砂警察普通行动部队总部巡视提前投票情况后，接受媒体访问时，如是指出。
+
+另一方面，南兰哈伦透露，本届砂选举中，选委会也在53个有竞选的选区落实选民出席光学字符识别系统（OCR-VA），进一步推动选举程序数字化。
+
+他说，该系统此前率先在森美兰州选举推行，随后扩大至马六甲州选举，如今进一步应用于砂选举。
+
+他指出，目前该系统运作情况良好，能实时记录选民出席投票的数据，让选委会更有效地掌握投票人数。
+
+“根据我刚才的观察，整个系统运作非常顺畅，目前并未接获任何有关系统出现问题的报告。”
+
+“这套系统能实时记录选民出席情况，让选委会更便捷地掌握已完成投票的选民人数。”
+
+南兰哈伦表示，鉴于砂拥有多元且独特地理环境，此次落实该系统也是评估其在不同地理条件下运作成效的重要契机。
+
+他说，选委会将根据该系统在砂选举期间的实际表现展开进一步评估，并鉴定需要改进的地方，为未来在全国范围内推广该系统做好准备。
+
+“考虑到砂地理条件，此次落实该系统，将成为评估其在全国推广可行性的重要参考。”
+
+他希望，此次取得的成果，能作为进一步评估的依据，再考虑将该系统推广至全国。
+
+> 原文出處：[砂29席免战省开支 53选区启用新系统 - TVS](https://www.tvsarawak.my/2026/12/08/%e7%a0%8229%e5%b8%ad%e5%85%8d%e6%88%98%e7%9c%81%e5%bc%80%e6%94%af-53%e9%80%89%e5%8c%ba%e5%90%af%e7%94%a8%e6%96%b0%e7%b3%bb%e7%bb%9f/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 逾1.7万军警与配偶履责 选委会放眼95%投票率 - TVS
 
 *2026-12-08*
@@ -97,28 +137,6 @@
 警官及警员在肩负维护社会治安职责的同时，也积极履行民主责任，全数完成提前投票。
 
 > 原文出處：[马拉端99名警员提前投票 投票率达100% - TVS](https://www.tvsarawak.my/2026/12/08/%e9%a9%ac%e6%8b%89%e7%ab%af99%e5%90%8d%e8%ad%a6%e5%91%98%e6%8f%90%e5%89%8d%e6%8a%95%e7%a5%a8-%e6%8a%95%e7%a5%a8%e7%8e%87%e8%be%be100/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 美里有望直飞济州岛  吸引韩国高球游客 - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-22.35.58-1.jpeg&q=75)
-
-（美里8日讯）婆罗洲航空未来或开通美里飞往韩国的航线，尤其是济州岛，有望为当地旅游业及商界创造新的发展机遇。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，美里在地理位置上较为接近韩国，可善用这一优势吸引更多韩国游客，尤其是高尔夫球爱好者。
-
-他昨晚出席美里中华总商会（MCCCI）感恩晚宴致词时，如是指出。
-
-“未来有一天，我们或许可以开通从美里飞往韩国的航线，尤其是韩国济州岛，因为美里的地理位置更接近韩国。”
-
-阿邦佐哈里表示，若有关航线得以落实，将有助于拓展美里的国际旅游市场，并带动当地旅游服务业发展。
-
-他指出，这项建议符合砂政府拓展航空网络的方针，同时也有助于进一步提升砂作为国际旅游目的地的吸引力。
-
-> 原文出處：[美里有望直飞济州岛  吸引韩国高球游客 - TVS](https://www.tvsarawak.my/2026/12/08/%e7%be%8e%e9%87%8c%e6%9c%89%e6%9c%9b%e7%9b%b4%e9%a3%9e%e6%b5%8e%e5%b7%9e%e5%b2%9b-%e5%90%b8%e5%bc%95%e9%9f%a9%e5%9b%bd%e9%ab%98%e7%90%83%e6%b8%b8%e5%ae%a2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -238,32 +256,28 @@ Usaha itu selaras dengan pendekatan kerajaan negeri untuk memperluas akses udara
 
 
 ---
-## 黄笃荣强调砂盟政治实力 关系砂争取MA63权益 - TVS
+## ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-4.57.38-PM.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Faskar.banjir-e1796623566883.jpg&q=75)
 
-（古晋7日讯）砂盟浮罗岸区候选人黄笃荣表示，维持砂盟强大与稳定的政治力量，有助于砂政府在与联邦政府谈判时掌握更有利筹码，进一步争取1963年大马建国契约（MA63）所赋予砂权益。
+KUALA LUMPUR, 7 Dis: Angkatan Tentera Malaysia (ATM) berada dalam kesiapsiagaan tinggi bagi memastikan keselamatan rakyat terpelihara sepanjang Monsun Timur Laut (MTL) 2026/2027.
 
-黄笃荣今日发文告指出，行动党前万宜区国会议员王建民发表的文章，引出了一个值得探讨的问题，即反对党除了在议会发声，还能在推动砂发展及争取权益方面作出哪些实质贡献。
+Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin berkata, kementerian setakat ini bersedia menggembleng 5,234 anggota dan pelbagai aset operasi bagi menghadapi kemungkinan banjir di seluruh negara.
 
-他引述王建民的文章指出，后者早在2023年便曾建议砂行动党领导层，善用该党在联邦政府及槟城和雪兰莪的执政资源，协助推动砂发展，惟有关建议并未获得积极回应。
+Jelas beliau, kekuatan anggota yang dikenal pasti untuk melaksanakan Op Murni tahun ini meningkat 18 peratus berbanding tahun sebelumnya membabitkan Tentera Darat Malaysia (TDM), Tentera Laut Diraja Malaysia (TLDM) dan Tentera Udara Diraja Malaysia (TUDM).
 
-“砂行动党既然在多项宏观政策上认同砂盟发展方向，却在选举期间强调反对党监督与制衡角色，所以我非常质疑该党的政治立场。”
+“ATM turut menyediakan 5,589 aset mobiliti darat, 344 aset perairan dan 17 aset udara bagi memastikan pergerakan anggota serta bantuan kepada mangsa banjir dapat dilaksanakan mengikut keperluan operasi.
 
-黄笃荣指出，本土政党与总部设在西马的全国性政党，在组织架构及决策机制上存在差异。
+“Aset udara khususnya berperanan penting untuk membawa anggota, bekalan makanan dan ubat-ubatan ke kawasan terpencil yang sukar diakses menerusi laluan darat ketika berlaku banjir.
 
-他认为，当砂与联邦政府在资源分配及自主权方面出现分歧时，本土政党能更自主地作出决定，优先维护砂利益。
+“Op Murni ini melibatkan ketiga-tiga perkhidmatan ATM, manakala Panglima Tentera Darat bertindak sebagai peneraju yang menyelaras serta menggerakkan kesiapsiagaan pasukan dalam menghadapi bencana banjir,” katanya pada sidang media selepas menyaksikan persiapan Op Murni di Kementerian Pertahanan, di sini, hari ini.
 
-“争取砂权益是一项长期且艰巨工作，涉及法律、财政、资源管理及行政权限等多领域，需要专业研究、持续谈判及后续跟进。”
+Menurut Mohamed Khaled, persiapan operasi turut mengambil kira lokasi panas banjir yang dikenal pasti Agensi Pengurusan Bencana Negara (NADMA), selain rekod kejadian terdahulu dan maklumat ramalan cuaca bagi membolehkan penempatan anggota serta aset dibuat lebih awal.
 
-他认为，若砂盟在砂立法议会的政治力量受到削弱，可能影响砂政府与联邦政府的谈判筹码。
+Beliau berkata, MTL yang bermula pada Oktober lalu dijangka berterusan sehingga Mac 2027, menjadikan tempoh kesiapsiagaan ATM kali ini lebih panjang berbanding kebiasaan, khususnya apabila negara turut berdepan pengaruh fenomena Super El Nino.
 
-黄笃荣也强调，争取砂权益与落实政府问责并不矛盾。执政阵营人民代议士同样能在政策制定阶段反映民意，并对资源管理、财政开支及工程进度进行监督，确保相关资源真正用于教育、医疗、基础设施及人民福利。
+“ATM bukan sahaja melaksanakan tanggungjawab tindak balas dan sokongan ketika bencana berlaku, malah turut membantu kerja pemulihan selepas banjir termasuk membersihkan rumah, kawasan kediaman dan infrastruktur yang terjejas,”katanya. -TVS.
 
-谈及浮罗岸发展，黄笃荣指出，过去近20年来，由于缺乏执政阵营代议士协调，浮罗岸老城区在争取跨部门大型发展规划及基础设施升级方面面临挑战。
-
-他强调，政治最终必须回归人民实际需求，并希望通过加强选区与政府决策层之间的联系，将发展政策转化为具体建设成果，为浮罗岸居民及下一代创造更好发展条件。
-
-> 原文出處：[黄笃荣强调砂盟政治实力 关系砂争取MA63权益 - TVS](https://www.tvsarawak.my/2026/12/07/%e9%bb%84%e7%ac%83%e8%8d%a3%e5%bc%ba%e8%b0%83%e7%a0%82%e7%9b%9f%e6%94%bf%e6%b2%bb%e5%ae%9e%e5%8a%9b-%e5%85%b3%e7%b3%bb%e7%a0%82%e4%ba%89%e5%8f%96ma63%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS](https://www.tvsarawak.my/2026/12/07/atm-kerah-5234-anggota-lebih-5900-aset-hadapi-monsun-timur-laut/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
