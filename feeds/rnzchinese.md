@@ -22,17 +22,65 @@ Ellerslie华裔夫妇遇害案主犯凶手今日被定罪，Lok Fung Lorrence Li
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
 
-![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MLheV3F4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE095K_coalition_talks_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114284%2Fellerslie-26
 
 > 原文出處：[Ellerslie谋杀案主犯被判终身监禁，26年不得假释](https://www.rnz.co.nz/news/chinese/3114284/ellerslie-26)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 政治学者呼吁接触机密信息的人远离社交媒体，避免外国势力干预
+
+*2026-12-09*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114760
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fgaqBv7T--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
+一名中国涉外干预领域的新西兰专家日前指出，那些有机会接触到涉密信息的新西兰人应该考虑远离社交媒体。
+
+本周早些时候，一名澳大利亚会计师因涉嫌为中国从事间谍活动而被澳大利亚联邦警察起诉。
+
+据澳大利亚广播公司（ABC）报道，现年40岁的Shen Yixin出生于中国，以留学身份来到澳大利亚。他被指控受雇监视高级政府官员、公务员、一名佛教领袖以及澳大利亚和新西兰的高级官员。
+
+坎特伯雷大学政治学者Anne-Marie Brady对RNZ称，政府应该在新西兰公共事务领域更加提高保护信息安全的警惕性，比如要"提高网络防范意识，不在社交媒体上分享个人信息"。
+
+"那些能够接触到一定安保级别信息的人，或者有权限接触涉密信息的高级官员应该考虑完全放弃使用社交媒体，仅在更小范围的圈子里分享他们的近况。"
+
+她说，国家或非国家层面的恶意行为执行者正在搜集信息，企图利用这些信息发动网络攻击，也会将知名人士锁定为目标，将其作为可利用的"资产"。
+
+"出于安全原因，我们应该考虑把社交圈缩小到仅限于熟人范围。"
+
+关于澳大利亚这起案子，Brady表示，根据澳联邦警察的说法，Shen涉嫌从公开渠道搜集知名人士的信息，然后与中国国家安全部分享这些情报。
+
+RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土的新西兰外交官被锁定为目标。
+
+澳大利亚联邦警察在本周二对涉案会计师实施了逮捕，新西兰安全情报局一名发言人对RNZ表示，该局已注意到澳有关部门的调查。
+
+发言人称，鉴于本案已移交至澳大利亚司法部门审理，目前无法提供进一步评论。
+
+不过正如此前新西兰情报部门NZSIS发布的年度国家安全报告中所强调的一样，发言人再次提醒，新西兰人有可能成为外国干预行动的目标，并且"如果不加以防范，可能会瓦解我们的民主制度"。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3114760
+
+> 原文出處：[政治学者呼吁接触机密信息的人远离社交媒体，避免外国势力干预](https://www.rnz.co.nz/news/chinese/3114760/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -122,13 +170,13 @@ Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
-
-![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MLheV3F4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE095K_coalition_talks_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3093471
 
@@ -190,55 +238,17 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
 
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
-
-![National leader Christopher Luxon, Opportunity leader Qiulae Wong, NZ First leader Winston Peters and ACT leader David Seymour.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MLheV3F4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE095K_coalition_talks_jpg&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3081160
 
 > 原文出處：[年假期间赶上生病，可以要求雇主年假改病假吗？](https://www.rnz.co.nz/news/chinese/3081160/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## 国家党、行动党党魁进行大选后首次正式会面
-
-*2026-12-07*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--8zJgHPeb--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_giles_dexter_profile_tight_2026_png&q=75)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--_cFWyYR4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-自一周多以前正式大选结果公布以来，国家党和行动党两党党魁终于进行了一次面对面的正式对话。
-
-行动党一名发言人确认，党魁David Seymour本周一与Christopher Luxon在其他国会议员和相关工作人员的参与下于国会大厦正式会面。
-
-两人此前曾通过电话交谈，且两人在上周均分别于优先党党魁Winston Peters进行过会面，但三方党派仍然没有举行过三边对话。
-
-此外，机遇党上周五含蓄地讽刺了国家党及其配合度，称该党已准备随时与国家党会面，双方的工作人员也确实在国家党一方"有空时"进行了会面。
-
-本周一，Luxon在RNZ的早间新闻节目中表示，有关谈判进展缓慢的报道是"彻头彻尾的胡说八道"并且"完全不属实"，并表示谈判正在以最快的速度进行。
-
-"一旦有消息要告诉新西兰人，我们会及时发布最新消息，我们也会尽可能地随时更新进展。"他说。
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
-
-![RNZ](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4Y0IZrdr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXN7_261124_RNZ_generics_14_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
-
-> 原文出處：[国家党、行动党党魁进行大选后首次正式会面](https://www.rnz.co.nz/news/chinese/3071141/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -516,13 +526,13 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4MAX985_copyright_image_262909&q=75)
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
-
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aeOlyrO_--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
@@ -586,13 +596,13 @@ Luxon办公室表示，总理有意将相关职务交由现任其他部长担任
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
@@ -682,13 +692,13 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
@@ -736,17 +746,55 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
 
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
 
 > 原文出處：[RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯](https://www.rnz.co.nz/news/chinese/494063/rnz)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
+## 国家党、行动党党魁进行大选后首次正式会面
+
+*2026-12-07*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--8zJgHPeb--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_giles_dexter_profile_tight_2026_png&q=75)
+
+![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--_cFWyYR4--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
+
+自一周多以前正式大选结果公布以来，国家党和行动党两党党魁终于进行了一次面对面的正式对话。
+
+行动党一名发言人确认，党魁David Seymour本周一与Christopher Luxon在其他国会议员和相关工作人员的参与下于国会大厦正式会面。
+
+两人此前曾通过电话交谈，且两人在上周均分别于优先党党魁Winston Peters进行过会面，但三方党派仍然没有举行过三边对话。
+
+此外，机遇党上周五含蓄地讽刺了国家党及其配合度，称该党已准备随时与国家党会面，双方的工作人员也确实在国家党一方"有空时"进行了会面。
+
+本周一，Luxon在RNZ的早间新闻节目中表示，有关谈判进展缓慢的报道是"彻头彻尾的胡说八道"并且"完全不属实"，并表示谈判正在以最快的速度进行。
+
+"一旦有消息要告诉新西兰人，我们会及时发布最新消息，我们也会尽可能地随时更新进展。"他说。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+
+![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3071141
+
+> 原文出處：[国家党、行动党党魁进行大选后首次正式会面](https://www.rnz.co.nz/news/chinese/3071141/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
@@ -976,13 +1024,13 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 
 "在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
 
 ![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
-
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aeOlyrO_--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
@@ -1304,13 +1352,13 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
@@ -1342,13 +1390,13 @@ Luxon本人将在谈判期间担任财政部长职务，并且其中大部分职
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3067225
 
@@ -1576,13 +1624,13 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aeOlyrO_--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
@@ -1678,13 +1726,13 @@ Marama Davidson对现实阻碍的态度则更加坦率，她说她自己无法�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
 ![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
 
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2953352%2Fpeters
 
@@ -1890,13 +1938,13 @@ Downs法官最终给出的量刑起点分别为Xiuyun Li三年半起步，Jingui
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2926408
 
@@ -2052,13 +2100,13 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
+
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
 
 ![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
-
-![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/2896902
 
@@ -2226,112 +2274,6 @@ Lai还表示，由于费用问题，小企业往往会放弃商标争议。
 
 
 ---
-## Teenager abandons second bid to register 'YFC' trademark after KFC opposition
-
-*2026-11-27*
-
-A teenage entrepreneur says he's feeling helpless after a second application to register a trademark for an abbreviated version of his fried chicken business has again been challenged by global fast food giant KFC.
-
-RNZ / News / 中文 / 英语新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2807200%2Fteenager-abandons-second-bid-to-register-yfc-trademark-after-kfc-opposition
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75)
-
-![Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ttIUerO8--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEM1U6_Ben_Yang_and_his_logos_jpg&q=75)
-
-A teenage entrepreneur says he's feeling helpless after a second application to register a trademark for an abbreviated version of his fried chicken business has again been challenged by global fast food giant KFC.
-
-Ben Yang, who has just turned 19, runs Yang's Fried Chicken from a couple of food trailers selling Korean fried chicken and burgers in Riccarton, Christchurch.
-
-Last year, he turned to social media for ideas after KFC ordered him to rebrand his initial logo, which was an illustration of Yang wearing a red suit on a red background with "YFC" in white typeface.
-
-KFC asked Yang to stop using "YFC", including in logo form.
-
-Yang agreed to withdraw an application for a trademark in respect of the "YFC" logo but told KFC his business wanted to continue using the "YFC" abbreviation.
-
-Yang said KFC stopped communicating with him after he asked whether the fast food giant could cover some of his rebranding costs.
-
-In January this year, Yang applied to trademark the "YFC" abbreviation and received a notice of opposition from KFC in late September after the Intellectual Property Office acknowledged acceptance of the application in June.
-
-The teenager said he applied to trademark the business' full name - "Yang's Fried Chicken" - and the three-letter "YFC" abbreviation, but the full name was turned down as it bore a similar name to another business.
-
-"Though KFC had concerns about YFC before, the previous dispute made me think that a big part of their concern was how similar our old logo looked to theirs," Yang said.
-
-"Since this application was only for the letters 'YFC', I thought it was worth trying to register it."
-
-![Exteriors of shopping brands](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--AdDFMcV3--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4M4HS5P_Takeaways-1&q=75)
-
-However, KFC said in an opposition letter to the Commissioner of Trade Marks the application was "an attempt to register what the applicant could not previously".
-
-The company said the proposed trademark was similar to KFC's, and the use of the trademark would be likely to mislead or deceive and would be contrary to the 1986 Fair Trading Act.
-
-It also said the trademark would cause damage to KFC, including by causing dilution to KFC's trademarks.
-
-The application by Yang's Fried Chicken was made in bad faith, KFC said.
-
-Yang said he had decided not to fight KFC's opposition to his "YFC" trademark application due to potential legal costs.
-
-"Legal costs are very expensive," he said. "It's not worth spending that at our stage in business to go and fight the opposition."
-
-Yang's business has grown from a sole food trailer to a couple of units.
-
-He was troubled by the apparent inability to register his own trademark for his business.
-
-"It creates a very big risk, especially in regard to intellectual property for us as we are a growing business. ... It's quite difficult," he said.
-
-"Regarding how we've built our brand over the last two years, it does make me feel a bit ... helpless because [we] don't have the budget to go and fight them," he said.
-
-"At the end of the day, Yang's is something my family and I have put a huge amount of work into, and I just want to try and protect the name we've been using as we grow."
-
-Neither KFC in New Zealand nor the company's global team were able to respond to an approach by RNZ for comment.
-
-Rebecca James, manager of trademarks and geographical indications at the Intellectual Property Office of New Zealand, said an accepted trademark application was not the same as a registered trademark.
-
-By accepting a trademark application, the Intellectual Property Office had examined it and determined that it met the requirements for acceptance under the 2002 Trade Marks Act, James said.
-
-Once accepted, the application was advertised to allow third parties an opportunity to oppose registration if they believed their rights might be affected, James said.
-
-If no opposition was filed, or any opposition was unsuccessful, the application could then proceed to registration, James said.
-
-![Professor Jessica Lai.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ISaQPA2O--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4NB1DF5_35892_REC001_jpg&q=75)
-
-Professor Jessica Lai from the Victoria University of Wellington
-
-Supplied / Robert Cross
-
-Jessica Lai, a professor from the Victoria University of Wellington who specialises in intellectual property, said costs could be awarded where reasonable in proceedings before the Commissioner of Trade Marks.
-
-"This might relate to the winning party's legal fees," Lai said.
-
-"If the applicant abandons the application by failing to file a counterstatement to an opposition, costs could be awarded."
-
-Lai said abandoning the trademark application meant the trademark wouldn't be registered.
-
-His business could continue to use the trademark, however it was possible an opponent might pursue different means to try and stop its use, Lai said.
-
-For example, consumer law protects against misleading and deceptive conduct in trade, and the tort of "passing off" could prevent people using similar trademarks and "get-up" as that of entities with established goodwill or reputation, Lai said.
-
-Such proceedings would go through the court system rather than the Intellectual Property Office, she said.
-
-Lai also said small businesses tended to give up on the fight for a trademark due to costs.
-
-"Legal costs can be significant, especially for small entities, and any kind of legal proceeding can be very stressful," she said.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![Terracotta warriors in Xi'an, China](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--i5g2QYd8--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE9CHE_terracotta_warriors_in_Xi_an_4_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2807200%2Fteenager-abandons-second-bid-to-register-yfc-trademark-after-kfc-opposition
-
-> 原文出處：[Teenager abandons second bid to register 'YFC' trademark after KFC opposition](https://www.rnz.co.nz/news/chinese/2807200/teenager-abandons-second-bid-to-register-yfc-trademark-after-kfc-opposition)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
 ## 天气预报分级：新西兰的气象预警体系是如何运作的？
 
 *2025-05-01*
@@ -2414,13 +2356,13 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Psmn2eD4--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75)
+
 ![Ellerslie double-murder trial begins](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75)
 
 ![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
 
 ![Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--BHJaN3PB--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75)
-
-![David Seymour and Christopher Luxon at Cardinal McKeefry School](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TckvswmZ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KS027L_RNZD9392_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
@@ -3230,13 +3172,13 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2799403
 
@@ -3274,13 +3216,13 @@ Shane Jones表示，作为一项广泛的宣传活动的一部分，渔政部门
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2791365%2F250
 
@@ -3340,13 +3282,13 @@ Murray表示，他们希望在完成博物馆主楼的重建后将展览带回�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814085
 
@@ -3506,13 +3448,13 @@ Tawhai认为，红蓝两党支持率下跌的主要原因在于短时思维和"�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2772524
 
@@ -3626,13 +3568,13 @@ Walsh表示，儿童及青少年的安全与福祉是首要考虑因素。任何
 
 Walsh说："教师委员会及其纪律机构审理的所有案件，都会根据行为准则以及严重不当行为的认定标准进行评估。"
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2748471
 
@@ -3724,13 +3666,13 @@ Higgins还指出，Niu从未申请过允许他在新西兰合法从事有偿工�
 
 他说，综合考虑所有因素后，Niu未能使他信服，在其提出主张的那些时间段内，他与菜园经营者之间存在雇佣关系。
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2710354%2F12
 
@@ -3814,13 +3756,13 @@ Brown说，他此前试图游说中央政府放宽中国游客的签证要求。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2684719
 
@@ -3910,13 +3852,13 @@ Rashbrooke指出，1986年皇家委员会关于选举体制改革的调查中发
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2660157%2Fmmp
 
@@ -3982,13 +3924,13 @@ Brown此行前往中国主要目的是参加在上海举办的第九届中国国
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2653053%2Fmmp
 
@@ -4042,13 +3984,13 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2634753
 
@@ -4094,13 +4036,13 @@ ANZ资深经济师Miles Workman说，统计局相关数据支持他早前季度�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2639202%2F10
 
@@ -4186,13 +4128,13 @@ Supplied / Consumer NZ
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2631403
 
@@ -4258,13 +4200,13 @@ Richardson说，人们需要以不同的方式看待经济关系。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2628840
 
@@ -4376,13 +4318,13 @@ Knight说："除非总理能证明即将上任的国会议员中多数支持重�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2579408
 
@@ -4460,13 +4402,13 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2575297
 
@@ -4554,13 +4496,13 @@ Sanders表示，在最新一轮选取工作最终完成后，网站上的信息�
 
 新西兰移民局提供的预计队列位置和相应抽选轮次信息显示，2026年10月提交意向书的人预计将在2032年5月被选中。
 
+![Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1wneg1c6--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75)
+
 ![Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--3cONQjNp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75)
 
 ![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Christmas cards from kids.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gb0c3ERN--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75)
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2556675
 

@@ -326,22 +326,6 @@
 
 
 ---
-## 推动越哈议会合作，拓展同中亚地区互联互通
-
-*2026-12-06*
-
-在越南国会主席陈青敏和夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrw61N-2Hdw_InnitylEkM2f0N4Z8UnwIZXejXtjpy-VXEMBhKSQB6wcYCpo_1lOaSWFdp2SrtThTmnynNqKPDAWLIJUD61C8ybQu5xM5i8eQ%2Fvnanet-potal-dai-su-nguyen-thanh-le-tra-loi-phong-van.jpg.webp&q=75)
-
-2026年12月08日星期二 23:32
-
-12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
-
-> 原文出處：[推动越哈议会合作，拓展同中亚地区互联互通](https://cn.nhandan.vn/article-post163862.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
 ## 越南老街推动与中国云南之间的跨境经济和物流合作
 
 *2026-12-06*
@@ -357,6 +341,22 @@
 在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。这是12月6日越南驻以色列大使馆在特拉维夫举办的“评估VIFTA实施进程及推动未来合作机遇研讨会”上公布的信息。
 
 > 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://cn.nhandan.vn/article-post163853.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 推动越哈议会合作，拓展同中亚地区互联互通
+
+*2026-12-06*
+
+在越南国会主席陈青敏和夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrw61N-2Hdw_InnitylEkM2f0N4Z8UnwIZXejXtjpy-VXEMBhKSQB6wcYCpo_1lOaSWFdp2SrtThTmnynNqKPDAWLIJUD61C8ybQu5xM5i8eQ%2Fvnanet-potal-dai-su-nguyen-thanh-le-tra-loi-phong-van.jpg.webp&q=75)
+
+2026年12月08日星期二 13:44
+
+越南驻俄罗斯联邦大使邓明魁与俄罗斯联邦副总理、越俄政府间经贸和科技合作委员会俄方主席德米特里·切尔内申科（Dmitry Chernyshenko）7日在俄罗斯联邦政府办公厅驻地举行了工作会谈。
+
+> 原文出處：[推动越哈议会合作，拓展同中亚地区互联互通](https://cn.nhandan.vn/article-post163862.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -548,11 +548,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月05日星期六 23:03
+2026年12月08日星期二 22:33
 
-越南吸引全球优秀越南青年科学家计划：每人最高可获150万美元资助
+2026年兴安省科技与创新节在兴安省举行
 
-12月4日下午，在2026年VinFuture科技周期间，越南科学技术部与Vingroup集团签署合作协议，共同实施“2027—2035年吸引和用好全球优秀越南青年科学家来越南工作方案”。根据该方案，每位入选科学家在前三年可获得最高150万美元的资助。这是国家与企业之间的一种新型合作模式，旨在吸引和充分用好国内外优秀越南青年科学家。
+以“文脉之源-科技之力”为题的2026年兴安省科技与创新节12月7日晚在兴安省开幕。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -584,11 +584,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年11月26日星期四 14:16
+2026年12月08日星期二 20:10
 
-越南北南高速铁路项目最重要咨询标段正式签约
-
-11月25日下午，升龙项目管理委员会举行北南高速铁路项目TV-02咨询标段合同签约仪式。该标段工作内容包括项目勘察、编制可行性研究报告（包括总体技术设计，即FEED）以及编制招标文件。
+顺化市正着力开展有选择性的招商引资工作，优先吸引技术先进、附加值高、资源利用高效、环境友好且对当地经济具有较强辐射带动能力的投资项目。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -722,9 +720,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGrIWCR_0GCtoyzxT9_vGt3jpkHBZ4u9oDwd38aizhwgA%2Fvideoframe-11453.png.webp&q=75)
 
-2026年05月11日星期一 13:10
+2026年11月17日星期二 22:30
 
-据越南财政部统计局数据，2026年4月，越南工业生产指数环比增长3%，同比增长近10%。累计今年前四个月，工业全行业增长9.2%，显示出生产领域的稳步复苏与扩张态势。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -738,11 +736,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -772,11 +768,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULsjZv7NpjH_j9igkhCbKh2-ry1-kH16be-8fDOypnOBHWezJBpZr_4m8Np3BCfgCgn-oJDRa8DENpxTrjPgc-6%2F704154-7fe2fc7c7a464274a8caaf4c17b93056.jpg.webp&q=75)
 
-2026年05月30日星期六 15:41
+2026年11月17日星期二 22:30
 
-香格里拉对话会：越南独特外交理念引发广泛共鸣【视频】
-
-当今世界比以往任何时候都更需加强联通、担当责任、增进互信，并以长远眼光应对各种挑战。苏林总书记、国家主席的主旨演讲被认为弘扬这一共同精神做出积极贡献。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[“革命情义：参加广州起义的越南同志”专题展正式开幕【视频】](https://cn.nhandan.vn/article-post162042.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -854,11 +848,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4tCy2P7SuI-Tg2Q3Bme6BWK9M0oJ1ilanQRcn4L1OPpA%2F2026-11-27-anh.png.webp&q=75)
 
-2026年10月18日星期日 20:48
+2026年11月28日星期六 18:35
 
-1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
+2026年U17男足世界杯：越南U17男足队赛后回国【组图】
 
-10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
+2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
 
 > 原文出處：[2026年VnExpress河内午夜马拉松赛吸引1.2万名跑者参赛](https://cn.nhandan.vn/article-post163468.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -988,9 +982,11 @@ APEC 2027：越南准备在七个地方举办约200项活动
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75)
 
-2026年12月08日星期二 09:33
+2026年08月11日星期二 20:04
 
-值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
+
+在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://cn.nhandan.vn/article-post162753.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

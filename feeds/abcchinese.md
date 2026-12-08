@@ -5280,6 +5280,12 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+Albanese urged to set up truth telling inquiry
+
+![Katie Kiss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9568b83d315b6bb301bfa0a24f08e86b&q=75)
+
+Has Audio Duration: 4 minutes 2 seconds .
+
 Help for people with disabilities negotiating legal system
 
 ![A white man with short hair sitting at a kitchen table](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff549fab8bf91046bc58554505ca749cc&q=75)
@@ -5309,12 +5315,6 @@ The social media ban's about to turn one and studies show its having an impact
 ![A generic photo of two teenage schoolkids sitting side by side, using their phones.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F32bd2e27ab438bf36bd1ef264972e4c6&q=75)
 
 Has Audio Duration: 3 minutes 10 seconds .
-
-Massive cyberattack cripples Woolworths
-
-![Woolworths sign outside the store with two W logos, generic.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0a55dae814aacc393acaee2eace7735e&q=75)
-
-Has Audio Duration: 3 minutes 47 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

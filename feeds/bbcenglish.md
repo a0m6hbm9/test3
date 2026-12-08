@@ -68,13 +68,13 @@ The broadcaster says the procedure due to frostbite meant for weeks she could no
 
 
 ---
-## Social media ban will be 'emergency brake' for online harm to children, government says
+## Burnham's Man City disclosures held up by fears of missing meetings
 
 *2026-12-08*
 
-The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.
+Concerns that some of the PM's dealings with the club were still missing has delayed publication.
 
-> 原文出處：[Social media ban will be 'emergency brake' for online harm to children, government says](https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -148,13 +148,13 @@ David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the
 
 
 ---
-## How will the under-16s social media ban work?
+## How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?
 
 *2026-12-08*
 
-When will the social media ban come in, what's included, how will age checks work and other questions answered.
+President Trump has posted several AI-generated images of a proposed promenade in Washington DC.
 
-> 原文出處：[How will the under-16s social media ban work?](https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?](https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -185,6 +185,16 @@ So-called "seesaw marriages" see partners toggle who can focus entirely on their
 If a ban on conversion practices becomes law, those guilty could face up to five years in jail.
 
 > 原文出處：[A conversion practices ban is long awaited - why is there debate over what it should cover?](https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Social media ban will be 'emergency brake' for online harm to children, government says
+
+*2026-12-08*
+
+The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.
+
+> 原文出處：[Social media ban will be 'emergency brake' for online harm to children, government says](https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -245,16 +255,6 @@ The body of Lilly Jones was found in Duffryn Park two days after she was reporte
 Education unions said they had no confidence in the system introduced in 2025.
 
 > 原文出處：[Ofsted school inspections to be changed after union criticism](https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Edwardian building to be replaced by 'glass box'
-
-*2026-12-08*
-
-Heritage groups support a campaign to save 68 Fenchurch Street after demolition gets the go-ahead.
-
-> 原文出處：[Edwardian building to be replaced by 'glass box'](https://www.bbc.co.uk/news/articles/c6lywpvvde47o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

@@ -8,8 +8,6 @@
 
 贝森特在华府宣布一系列新制裁措施时，向记者表示：「不要搞错了，一头狂暴、被逼入绝境且身受重伤的野兽是非常危险的。如果伊朗人想对我们的美军或我方盟友发动猛烈反扑，将会遭受到毁灭性的回击。」
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 这项制裁锁定一个由俄罗斯人士营运的大型跨国网络，财政部认为该网络涉嫌协助伊朗石油出口。
 
 财政部发表声明说，这项新制裁主要针对与乌克兰前国会议员巴伦丝基（Viktor Baranskyi）有关的一系列空壳公司及航运仲介网络，此网络据说曾协助运送与伊朗伊斯兰革命卫队（IRGC）有关的石油货物。
@@ -333,6 +331,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社莫斯科8日电） 俄罗斯新闻通讯社报导，一架美国政府的飞机今天再度飞抵俄罗斯，为3天内的第2次，引发外界揣测可能有美方高层到访。
 
 俄罗斯国营媒体引述不具名航空界消息人士报导，这架隶属于美国司法部的波音（Boeing）757飞机从拉脱维亚飞抵俄国首都莫斯科（Moscow）的伏努科沃机场（Vnukovo Airport），停留90分钟后，继续飞往圣彼得堡（Saint Petersburg）。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 同一架飞机6日曾在莫斯科短暂停留1小时，随后返回拉脱维亚首都里加（Riga）。
 
@@ -1641,29 +1641,3 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[美军打击加勒比海船只　击毙两名毒品恐怖分子](https://www.swissinfo.ch/chi/%e7%be%8e%e5%86%9b%e6%89%93%e5%87%bb%e5%8a%a0%e5%8b%92%e6%af%94%e6%b5%b7%e8%88%b9%e5%8f%aa%e3%80%80%e5%87%bb%e6%af%99%e4%b8%a4%e5%90%8d%e6%af%92%e5%93%81%e6%81%90%e6%80%96%e5%88%86%e5%ad%90/92497523)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 甘比亚大选　现任总统巴罗赢得第3任期
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92497464.jpg%3Fver%3Df52e94cb&q=75)
-
-（法新社甘比亚班竹6日电） 西非国家甘比亚选举委员会宣布，总统巴罗今天以39%的得票率赢得第3个任期，获得新的民意授权，在执政10年后继续掌权。
-
-独立选举委员会（Independent Electoral Commission）主席柯里（Joseph Colley）在这场7人角逐的选举结束后告诉记者：「本人在此宣布，巴罗（Adama Barrow）正式当选甘比亚共和国总统。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-失业、移民、贪腐及总统任期限制等都是影响选民投票意向的议题。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[甘比亚大选　现任总统巴罗赢得第3任期](https://www.swissinfo.ch/chi/%e7%94%98%e6%af%94%e4%ba%9a%e5%a4%a7%e9%80%89%e3%80%80%e7%8e%b0%e4%bb%bb%e6%80%bb%e7%bb%9f%e5%b7%b4%e7%bd%97%e8%b5%a2%e5%be%97%e7%ac%ac3%e4%bb%bb%e6%9c%9f/92497477)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

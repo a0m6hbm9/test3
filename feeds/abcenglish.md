@@ -1,3 +1,43 @@
+## Second commissioner to be appointed to Big Build royal commission
+
+*2026-12-08｜Rachel Eddie*
+
+The royal commission into corruption in Victoria's Big Build will be broadened to include more unions and greater coercive powers.
+
+> 原文出處：[Second commissioner to be appointed to Big Build royal commission](https://www.abc.net.au/news/2026-12-09/victorian-government-royal-commission-changes/107478270)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Mad Max director George Miller quits AFI to create new film body
+
+*2026-12-08｜Velvet Winter*
+
+The Mad Max director says the Australian Film Institute in its current state is not “effective” or “viable”.
+
+> 原文出處：[Mad Max director George Miller quits AFI to create new film body](https://www.abc.net.au/news/2026-12-09/george-miller-aacta-afi/107478418)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## ED patients waiting more than 45 hours at Western Sydney hospitals
+
+*2026-12-08｜Jean Kennedy*
+
+New data from the Bureau of Health Information shows patients in Greater Western Sydney hospitals are facing long waits for care.
+
+> 原文出處：[ED patients waiting more than 45 hours at Western Sydney hospitals](https://www.abc.net.au/news/2026-12-09/nsw-bureau-of-health-information-report-western-sydney-ed/107477766)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Transperth bus driver charged over fatal crash in Perth's north
+
+*2026-12-08*
+
+Police charge a 56-year-old Perth bus driver over a crash in Wanneroo that left a 61-year-old passenger dead and six others injured earlier this year.
+
+> 原文出處：[Breaking: Transperth bus driver charged over fatal crash in Perth's north](https://www.abc.net.au/news/2026-12-09/transperth-bus-driver-charged-over-fatal-crash-in-wanneroo/107478300)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Heywire winners tell 'honest and courageous' stories of regional life
 
 *2026-12-08*
@@ -28,13 +68,13 @@ Twelve-year-old RJ Pershouse achieves what many cricketers can only dream of, ta
 
 
 ---
-## Breaking: Tasmania's salmon industry granted emergency antibiotic permit, MP says
+## Tasmania's salmon industry granted emergency antibiotic permit
 
 *2026-12-08｜Jano Gibson*
 
-Independent MP Peter George says the approval of an emergency permit to use florfenicol comes despite fierce opposition from other commercial fishers, doctors and community groups.
+The approval of an emergency permit to use florfenicol comes despite fierce opposition from other commercial fishers, doctors and community groups.
 
-> 原文出處：[Breaking: Tasmania's salmon industry granted emergency antibiotic permit, MP says](https://www.abc.net.au/news/2026-12-09/tas-florfenicol-approved-in-salmon-industry/107447618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Tasmania's salmon industry granted emergency antibiotic permit](https://www.abc.net.au/news/2026-12-09/tas-florfenicol-approved-in-salmon-industry/107447618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -78,13 +118,13 @@ The race to hear the whispers of the early universe before the roar of AI data c
 
 
 ---
-## Recovering water ‘never the end goal’ says Murray-Darling plan boss
+## Recovering water 'never the end goal' says Murray-Darling plan boss
 
 *2026-12-08｜Justine Longmore*
 
 The first major review of the Murray-Darling Basin Plan has made 46 recommendations aimed at advancing water reform across the massive river system.
 
-> 原文出處：[Recovering water ‘never the end goal’ says Murray-Darling plan boss](https://www.abc.net.au/news/2026-12-09/murray-darling-basin-review-water-reform/107474208)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Recovering water 'never the end goal' says Murray-Darling plan boss](https://www.abc.net.au/news/2026-12-09/murray-darling-basin-review-water-reform/107474208)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -130,7 +170,7 @@ The attorney-general says charges levelled against a Sydney man accused of spyin
 ---
 ## Live: AI may have played role in Woolworths cyber attack, expert says
 
-*2026-12-08｜Brianna Morris-Grant and Jason Dasey*
+*2026-12-08｜Brianna Morris-Grant, Stephen Letts, and Stephanie Chalmers*
 
 Woolworths is dealing with the fallout from a cyber attack, which forced the suspension of online shopping services, while Australia Post faces questions over a separate data breach affecting five million customers. Follow our live business blog.
 
@@ -182,7 +222,7 @@ Victoria faces a gas shortfall by 2030, and environmental groups say gas is not 
 
 *2026-12-08*
 
-Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, with the company yet to provide information about deliveries or potential refunds.
+Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, and have been left out of pocket.
 
 > 原文出處：[Shoppers 'feel very vulnerable' online after Woolworths hack](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -190,7 +230,7 @@ Many Australians are in the dark about their online Woolworths orders following 
 ---
 ## How China's spy agency turns everyday people into overseas informants
 
-*2026-12-08｜Allyson Horn and Girish Sawlani*
+*2026-12-08｜Allyson Horn, Girish Sawlani, and Phoebe Hosier*
 
 One of the world's largest spy networks has been thrust into the spotlight after being linked to several high-profile incidents. So what is China's Ministry of State Security?
 
@@ -205,43 +245,3 @@ One of the world's largest spy networks has been thrust into the spotlight after
 Adelaide University research reveals a pregnant woman's metabolism increases as the body burns more energy to support a growing baby.
 
 > 原文出處：[Body adapts during pregnancy without extra food or exercise, study shows](https://www.abc.net.au/news/2026-12-09/adelaide-research-finds-pregnancy-boosts-metabolism/107452492)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Call to expand program helping people with intellectual disability avoid jail
-
-*2026-12-08｜Rhiannon Hobbins and Nas Campanella*
-
-There are calls to expand a NSW court diversion program helping people with intellectual or cognitive disabilities avoid conviction and reduce reoffending.
-
-> 原文出處：[Call to expand program helping people with intellectual disability avoid jail](https://www.abc.net.au/news/2026-12-09/court-disability-diversion-program/107458036)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Army officer believed he had conflict of interest before taking weapons job
-
-*2026-12-08｜Mark Willacy*
-
-A high-ranking Australian Army officer told the Department of Defence he believed he had an "actual" conflict of interest in joining Lockheed Martin, Freedom of Information documents show.
-
-> 原文出處：[Army officer believed he had conflict of interest before taking weapons job](https://www.abc.net.au/news/2026-12-09/adf-officers-conflict-of-interest-lockheed-martin/107470824)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Travel quiz: From Brazil to NZ, we're going on a trip
-
-*2026-12-08*
-
-Which Australian state has a beach that shares a name with Rio de Janeiro's Copacabana? And what’s the state capital of Alaska?
-
-> 原文出處：[Travel quiz: From Brazil to NZ, we're going on a trip](https://www.abc.net.au/news/2026-12-09/travel-quiz-december-9/107336218)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## From Madonna to Mulga Bore: The 50 best albums of 2026
-
-*2026-12-08*
-
-For the first time, Australian artists claim the entire top five in Double J's 50 best albums of the year.
-
-> 原文出處：[From Madonna to Mulga Bore: The 50 best albums of 2026](https://www.abc.net.au/news/2026-12-09/50-best-albums-2026-madonna-fontaines-raye-phoebe-bridgers/107456094)｜授權：版權屬澳洲廣播公司（ABC）及公眾

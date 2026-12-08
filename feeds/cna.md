@@ -362,6 +362,82 @@
 
 
 ---
+## 美參議員致函戰爭部長及國務卿　G20峰會前推進對台撥款計畫 | 政治 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社記者 廖漢原 華盛頓8日專電）跨黨派美國聯邦參議員今天致函戰爭部長赫格塞斯及國務卿盧比歐，要求在G20峰會前，盡速就已通過的「對外軍事融資」及「台灣安全合作倡議」計畫撥款，並說明140億美元對台軍售案進度。
+
+民主黨籍聯邦參議員班奈特（Michael Bennet）與共和黨籍聯邦參議員匡希恆（John Curtis），8日聯合致函戰爭部長赫格塞斯（Pete Hegseth）和國務卿盧比歐（Marco Rubio），要求行政部門立即推動國會已通過的對台款項及140億美元軍售案。
+
+20國集團（G20）峰會下週將在佛羅里達州舉行，美中元首預料將進行今年第4度會晤。
+
+跨黨派議員在信函中要求，總統川普（Donald Trump）與中國國家主席習近平在G20峰會會晤前，立即推動國會已批准的對台款項。特別是2026財政年度「對外軍事融資」（Foreign Military Financing，FMF）的3億美元，「台灣安全合作倡議」（Taiwan Security Cooperation Initiative，TSCI）的10億美元。
+
+議員並要求，正式通知國會兩黨在1月已通過的140億美元對台軍售案。
+
+班奈特與匡希恆批評行政部門至今未撥付「對外軍事融資」與「台灣安全合作倡議」款項，也未通知國會軍售案進度，會削弱第一島鏈拒止戰略的威懾力，這也是2026國防戰略的核心優先項目。
+
+議員們指出，在透過實力達到和平的戰略下，需向台灣提供必要的防禦性武器，以阻止中國侵略或封鎖台灣。這可能造成比疫情還嚴重的經濟危機，美國軍人將面臨風險，破壞維繫美國繁榮的區域安全架構。
+
+班奈特和匡希恆要求赫格塞斯、盧比歐，在21日前說明兩款項撥款日期，延遲撥款原因，及對台軍售進程。（編輯：田瑞華）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美參議員致函戰爭部長及國務卿　G20峰會前推進對台撥款計畫 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612090014.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 韓第3季GDP年增率上修至3.5%　製造業成長帶動擴張 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+韓第3季GDP年增率上修至3.5% 製造業成長帶動擴張
+
+（中央社首爾9日綜合外電報導）韓國第3季經濟成長優於初步估計。韓國中央銀行韓國銀行（BOK）今天公布修正數據顯示，第3季國內生產毛額（GDP）季增1.1%，較之前公布的初步估計高出0.1個百分點；年增幅度則由原先估計的3.4%上修至3.5%。
+
+彭博（Bloomberg）報導，以產業來看，製造業表現最為突出，第3季產值季增2.6%，年增7.6%，成為推動經濟擴張的重要動力。
+
+建築業方面，第3季產值季增3.3%，年減0.1%，顯示產業復甦表現仍有差異。
+
+服務業則相對平穩，第3季產值與上一季持平，年增2.2%。
+
+整體而言，韓國第3季經濟成長數據獲得上修，主要受製造業強勁帶動。（編譯：徐睿承）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[韓第3季GDP年增率上修至3.5%　製造業成長帶動擴張 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612093001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## G20峰會前　美副總統范斯將向企業領袖發表演說 | 國際 | 中央社 CNA
 
 *2026-12-09*
@@ -549,98 +625,6 @@ AI交易再承壓 美國股市收低、費半指數下挫近4%
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[美國國安局稱與AI業者合作　防範外國間諜 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090009.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-![中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，人們在地鐵站擺放鮮花。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F960x640_wmkn_094937591427_0.jpg&q=75)
-
-（中央社記者 廖漢原 華盛頓8日專電）中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，全案進入法庭審訊。梁傑財的表弟Jimmy Wu在媒體專訪表示，死者努力賺錢清償債務，生活已見改善，卻被人奪去生命。他向有相同生活處境的人哽咽說道：「努力賺錢，但也要好好照顧自己。」
-
-梁傑財的表弟Jimmy Wu，7日在哥倫比亞廣播公司（CBS）新聞訪問回憶得知梁傑財遇襲時說：「我叫著他的名字，不知道發生什麼，不知道他們為何如此對待他。」
-
-他表示，梁傑財當晚工作結束回家。他為了更好的生活來到美國，賺錢償還向親人的借款，努力工作2、3年後終於清償債務。他的生活開始改善不久，就遇到那樣的事。
-
-他哭著說：「沒人願意接受這種現實，他的生活比較好了，但卻被人奪去生命。他無法回中國探視母親。他是個乖兒子，我們無法接受這個事實。」
-
-Jimmy Wu回憶，梁傑財搬來美國時感到很開心，終於有家人能在一起。那時大部分時間孤獨一人，梁是廚師，很早起床做早餐。他會敲門說：「麵煮好了，來吃。」
-
-Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解路人街上談話時，有人會詛咒你。人們會不喜歡彼此，但有時根本沒有理由。
-
-對於美國司法制度，他指出，整個系統有許多需要改進之處，包括教育。雖不知道結果，但不想恨他們，因為仇恨只會製造更多問題，只希望下個世代情況可能會有改善。
-
-記者問道，對不認識梁傑財的人有什麼想說的。Jimmy Wu哽咽說：「想告訴所有的梁傑財，請好好照顧自己。賺錢，但也在自己身上花一點，不要全部都給家裡。照顧自己，為自己存點，買想要的，吃想吃的。想唱歌時，就在街上開口吧。」
-
-梁傑財家人委任律師Jennifer Wu在有線電視新聞網（CNN）表示，梁傑財是Jimmy Wu最好的朋友，兩人計劃做餐車生意，他們都有美國夢。事發後一週，家屬知道悲傷的不只有他們，全世界都有相同感受。
-
-她說，梁傑財家屬之後接到大量電話、網上募款湧入，有人親自拜訪，他們感謝各界支持。（編輯：洪啓原）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 涉與Megaspeed合作轉運輝達晶片　中國籍商人遭美起訴 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-![美國司法部8日指控一名中國籍商人與新加坡雲端服務業者Megaspeed合作，違反美國出口管制法規，將搭載輝達晶片的伺服器轉運中國。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F960x640_wmkn_821213588007_0.jpg&q=75)
-
-（中央社華盛頓8日綜合外電報導）美國司法部今天指控一名中國籍商人與新加坡雲端服務業者Megaspeed合作，違反美國出口管制法規，將搭載輝達（Nvidia）晶片的伺服器轉運中國。
-
-路透社報導，這份在曼哈頓聯邦法院提出的最新起訴書指控，中國籍商人邵書偉（Shuwei Shao，音譯）提供資金，為Megaspeed及其客戶採購搭載輝達晶片的電腦伺服器，並協調將伺服器運往中國。
-
-起訴書指出，邵書偉與美超微（Super Micro Computer）一名共同創辦人，以及另一名與這家總部位於加州的伺服器公司有關的被告共謀參與一項計畫，非法將價值逾25億美元、內含輝達晶片的美超微伺服器轉運至中國。
-
-起訴書將邵書偉列為被告，與1993年共同創辦美超微的廖益賢，以及美超微銷售經理張瑞滄一同列為被告。廖益賢與張瑞滄今年3月已遭起訴。
-
-曼哈頓聯邦檢察官麥唐納（Jamie McDonald）表示，這群被告「代表Megaspeed及其客戶（包括與中國軍方有關聯的對象）採購整合輝達敏感技術的伺服器，並將伺服器轉運至中國」。
-
-他並強調：「這些非法轉運計畫對我們的國家安全構成重大威脅，必須予以遏止。」
-
-司法部新聞稿指出，Megaspeed「聲稱提供合法雲端運算服務，但同時也協助將受出口管制的技術轉移至中國」。
-
-司法部指出，52歲的邵書偉「利用自己的公司作為掩護，以隱瞞他代表Megaspeed及中國客戶下的伺服器訂單，其中包括一家與中國軍方有關的科技集團」。
-
-司法部聲明指出，廖益賢已表示不認罪，目前正等待審判；張瑞滄與邵書偉目前仍未被羈押。
-
-眾議院委員會8日公布的證詞顯示，輝達法務長泰特（Tim Teter）表示，輝達將Megaspeed列為潛在客戶進行審查時，該公司營收資料欠缺或股權結構不明等情況，並未引發嚴重疑慮。（編譯： 劉淑琴 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[涉與Megaspeed合作轉運輝達晶片　中國籍商人遭美起訴 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -896,23 +880,77 @@ Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解�
 
 
 ---
-## 外交部發布太平洋友邦專題影片　呈現共榮共好夥伴關係 | 政治 | 中央社 CNA
+## 中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債 | 國際 | 中央社 CNA
 
-*2026-12-08*
+*2026-12-09*
 
-（中央社記者 楊堯茹 台北8日電）外交部今天發布太平洋友邦專題影片「攜手台灣 共創美好」，透過在地故事，呈現台灣與帛琉、馬紹爾群島及吐瓦魯等太平洋友邦共榮共好的夥伴關係；影片在外交部官方社群平台發布，並將透過網路投放。
+![中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，人們在地鐵站擺放鮮花。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F960x640_wmkn_094937591427_0.jpg&q=75)
 
-外交部透過新聞稿發布太平洋友邦專題影片「攜手台灣 共創美好」（Create a Brighter Future with Taiwan），透過台灣與帛琉共和國、馬紹爾群島共和國及吐瓦魯國的合作案例，呈現台灣在「總合外交」架構下推動「榮邦計畫」，促進友邦在地發展的具體成果。
+（中央社記者 廖漢原 華盛頓8日專電）中國移民廚師梁傑財在紐約地鐵站遭攻擊死亡，全案進入法庭審訊。梁傑財的表弟Jimmy Wu在媒體專訪表示，死者努力賺錢清償債務，生活已見改善，卻被人奪去生命。他向有相同生活處境的人哽咽說道：「努力賺錢，但也要好好照顧自己。」
 
-影片從友邦民眾的日常生活出發，包括帛琉小學教師分享，學童在台灣技術團協助下，透過親手種植及採收蔬菜，認識健康飲食；當地果農談到調整栽培方式後，水果品質逐步改善；馬紹爾群島馬久羅醫院醫師分享透過「醫師養成計畫」來台求學、將所學帶回家鄉服務的經驗。
+梁傑財的表弟Jimmy Wu，7日在哥倫比亞廣播公司（CBS）新聞訪問回憶得知梁傑財遇襲時說：「我叫著他的名字，不知道發生什麼，不知道他們為何如此對待他。」
 
-影片也呈現帛琉國家棒球隊來台移地集訓後，在去年第12屆「太平洋迷你運動會」（Pacific Mini Games）棒球項目中，時隔18年再度奪冠的歷程，展現台帛體育交流成果。
+他表示，梁傑財當晚工作結束回家。他為了更好的生活來到美國，賺錢償還向親人的借款，努力工作2、3年後終於清償債務。他的生活開始改善不久，就遇到那樣的事。
 
-外交部說，透過低碳能源、社會賦權、智慧農業、智慧醫療、數位韌性及基礎建設6項主題，影片呈現台灣與太平洋友邦如何因應在地需求推動合作。片中案例包括帛琉的電動巴士、高齡關懷、「婦女、青年暨中小企業轉融資計畫」及援建道路工程，馬紹爾群島的婦女創業小額貸款循環基金、農業與畜牧生產及人工智慧暨遠距醫療中心，以及吐瓦魯的水耕垂直農場、海底電纜及海岸調適計畫。
+他哭著說：「沒人願意接受這種現實，他的生活比較好了，但卻被人奪去生命。他無法回中國探視母親。他是個乖兒子，我們無法接受這個事實。」
 
-影片也記錄外交部長林佳龍今年8月27日至9月3日率團訪問帛琉期間，出席第55屆「太平洋島國論壇」（Pacific Islands Forum, PIF）峰會相關活動，並與帛琉政府政要及理念相近國家代表共同參觀「太平洋繁榮特展」的情形，傳達台灣將持續作為太平洋地區值得信賴、願意長期投入的發展夥伴，與「太平洋大家庭」攜手推動區域繁榮與永續發展。
+Jimmy Wu回憶，梁傑財搬來美國時感到很開心，終於有家人能在一起。那時大部分時間孤獨一人，梁是廚師，很早起床做早餐。他會敲門說：「麵煮好了，來吃。」
 
-外交部指出，影片製有中文及英文完整版，各約4分鐘，另剪輯為1分鐘及30秒精華短片，其中30秒短片另有日文版。影片同步於外交部YouTube、Facebook、Instagram、Threads及X等官方社群平台發布，並將透過網路投放。（編輯：萬淑彰）1151208
+Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解路人街上談話時，有人會詛咒你。人們會不喜歡彼此，但有時根本沒有理由。
+
+對於美國司法制度，他指出，整個系統有許多需要改進之處，包括教育。雖不知道結果，但不想恨他們，因為仇恨只會製造更多問題，只希望下個世代情況可能會有改善。
+
+記者問道，對不認識梁傑財的人有什麼想說的。Jimmy Wu哽咽說：「想告訴所有的梁傑財，請好好照顧自己。賺錢，但也在自己身上花一點，不要全部都給家裡。照顧自己，為自己存點，買想要的，吃想吃的。想唱歌時，就在街上開口吧。」
+
+梁傑財家人委任律師Jennifer Wu在有線電視新聞網（CNN）表示，梁傑財是Jimmy Wu最好的朋友，兩人計劃做餐車生意，他們都有美國夢。事發後一週，家屬知道悲傷的不只有他們，全世界都有相同感受。
+
+她說，梁傑財家屬之後接到大量電話、網上募款湧入，有人親自拜訪，他們感謝各界支持。（編輯：洪啓原）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 涉與Megaspeed合作轉運輝達晶片　中國籍商人遭美起訴 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+![美國司法部8日指控一名中國籍商人與新加坡雲端服務業者Megaspeed合作，違反美國出口管制法規，將搭載輝達晶片的伺服器轉運中國。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F960x640_wmkn_821213588007_0.jpg&q=75)
+
+（中央社華盛頓8日綜合外電報導）美國司法部今天指控一名中國籍商人與新加坡雲端服務業者Megaspeed合作，違反美國出口管制法規，將搭載輝達（Nvidia）晶片的伺服器轉運中國。
+
+路透社報導，這份在曼哈頓聯邦法院提出的最新起訴書指控，中國籍商人邵書偉（Shuwei Shao，音譯）提供資金，為Megaspeed及其客戶採購搭載輝達晶片的電腦伺服器，並協調將伺服器運往中國。
+
+起訴書指出，邵書偉與美超微（Super Micro Computer）一名共同創辦人，以及另一名與這家總部位於加州的伺服器公司有關的被告共謀參與一項計畫，非法將價值逾25億美元、內含輝達晶片的美超微伺服器轉運至中國。
+
+起訴書將邵書偉列為被告，與1993年共同創辦美超微的廖益賢，以及美超微銷售經理張瑞滄一同列為被告。廖益賢與張瑞滄今年3月已遭起訴。
+
+曼哈頓聯邦檢察官麥唐納（Jamie McDonald）表示，這群被告「代表Megaspeed及其客戶（包括與中國軍方有關聯的對象）採購整合輝達敏感技術的伺服器，並將伺服器轉運至中國」。
+
+他並強調：「這些非法轉運計畫對我們的國家安全構成重大威脅，必須予以遏止。」
+
+司法部新聞稿指出，Megaspeed「聲稱提供合法雲端運算服務，但同時也協助將受出口管制的技術轉移至中國」。
+
+司法部指出，52歲的邵書偉「利用自己的公司作為掩護，以隱瞞他代表Megaspeed及中國客戶下的伺服器訂單，其中包括一家與中國軍方有關的科技集團」。
+
+司法部聲明指出，廖益賢已表示不認罪，目前正等待審判；張瑞滄與邵書偉目前仍未被羈押。
+
+眾議院委員會8日公布的證詞顯示，輝達法務長泰特（Tim Teter）表示，輝達將Megaspeed列為潛在客戶進行審查時，該公司營收資料欠缺或股權結構不明等情況，並未引發嚴重疑慮。（編譯： 劉淑琴 ）1151209
 
 ---
 
@@ -930,7 +968,7 @@ Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解�
 
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
-> 原文出處：[外交部發布太平洋友邦專題影片　呈現共榮共好夥伴關係 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/202612080223.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+> 原文出處：[涉與Megaspeed合作轉運輝達晶片　中國籍商人遭美起訴 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1006,6 +1044,8 @@ Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解�
 
 *2026-12-09*
 
+![美國聯準會總部外觀。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261209%2F2000x1333_wmky_874546171186_202306150001000000.jpg&q=75)
+
 （中央社華盛頓8日綜合外電報導）美國聯邦準備理事會（Fed）今天起召開為期兩天的決策會議，市場預期聯準會將升息1碼（0.25個百分點），以對抗居高不下的通膨。
 
 法新社報導，聯邦公開市場委員會（FOMC）12名具投票權委員的利率決議，將於美東時間9日下午2時（台北時間10日凌晨3時）公布，隨後聯準會主席華許（Kevin Warsh）將召開記者會。
@@ -1039,56 +1079,6 @@ FOMC今年9月決議升息，為3年來首度升息，接下來在10月的決策
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[美國聯準會召開決策會議　市場預期升息1碼 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 路透揭伊朗遇襲後中國助重建產能　工程師赴伊安裝精密設備 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社巴黎8日綜合外電報導）根據路透社查閱的公司文件及知情人士的說法，來自中國的工程師曾到伊朗一座工廠協助安裝精密機具，而這座工廠由一家被美國制裁、與伊朗武裝部隊有關聯的航太公司經營。
-
-這項之前未曾曝光的計畫，凸顯出中國對伊朗的協助程度。伊朗在過去兩年與美國、以色列發生兩場衝突後，正試圖重建武器庫存。
-
-路透社查閱的會議紀錄與往來函件顯示，有人曾安排外部「專家」於今年1月前往航空發動機設計製造公司（Design and Manufacturing of Aero Engines）的一座工廠，安裝精密鑄造設備並進行試運轉。
-
-一名伊朗高官、一名駐該區域外交官及另一名聽取過計畫簡報的人士證實，文件中列出的5人是從中國前往伊朗執行這項工作。
-
-其中兩名消息人士表示，去年6月，以色列與美國曾對伊朗進行為期12天的空襲，而上述工作的目的是恢復在那波空襲中受損的製造產能。
-
-路透社無法確認這座工廠是否在今年的戰爭中倖存，這場戰爭在中國人員到訪一個月後爆發。
-
-路透社也無法確認這座去年遇襲工廠的地點、廠內生產何種產品，以及新設備將如何使用。
-
-航空發動機設計製造公司也稱為渦輪工程製造公司（Turbine Engineering Manufacturing，簡稱TEM）。總部位於英國、追蹤衝突中所用武器的組織「衝突軍備研究所」（Conflict Armament Research）資深分析家辛茲（Fabian Hinz）表示，TEM是伊朗「首屈一指」的渦輪噴射發動機製造商之一。
-
-辛茲表示，TEM公司一部分發動機曾被用在巡弋飛彈上，「因此，任何能讓他們有機會重建、擴充或改善生產線的協助，都具有重大意義」。
-
-中國外交部回覆路透社詳細提問時表示：「不了解您所描述的情況。」
-
-中國外交部在聲明中還提到：「我們堅決反對將區域戰鬥與中國惡意掛鉤，或抹黑中國聲譽的企圖。」
-
-路透社無法聯繫上TEM及另一家參與這項計畫的伊朗公司。派出專家的中國公司及伊朗駐日內瓦（Geneva）聯合國代表團，均未回覆針對這篇報導的提問。
-
-中國也曾為伊朗的作戰行動提供其他關鍵協助。路透社10月刊出的報導發現，自2025年以來，伊朗進口大量製造飛彈與無人機所需原料，其中包括在運輸文件上註明原產地為中國的硬體及化學品。（編譯： 楊昭彥 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[路透揭伊朗遇襲後中國助重建產能　工程師赴伊安裝精密設備 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1778,36 +1768,6 @@ FOMC今年9月決議升息，為3年來首度升息，接下來在10月的決策
 
 
 ---
-## 宏碁11月營收逾305億元　近13年同期新高 | 證券 | 中央社 CNA
-
-*2026-12-08*
-
-![圖為宏碁董事長陳俊聖。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1200x900_wmky_431038900307_202609040211000000.jpg&q=75)
-
-（中央社記者 吳家豪 台北8日電）電腦品牌廠宏碁今天公布11月合併營收約新台幣305.68億元，月增15.8%、年增24.3%，創下近13年同期新高；累計今年前11月合併營收3065.08億元，年增24%，也改寫13年同期新高。
-
-觀察宏碁營運亮點，整體個人電腦（PC）營收11月年增19.8%，累計前11月營收年增20.9%；Chromebook筆記型電腦營收11月年增率持平，累計前11月營收年增12.6%；商用產品營收11月年增22.2%，累計前11月營收年增36.2%；受惠於大型標案挹注，平板營收11月年增37倍，累計前11月年增152%。
-
-宏碁發布新聞稿指出，建立多重事業引擎的策略持續發酵，旗下16家公開發行子公司皆已公告營收，累計前11月合併營收年增48.1%；整體電腦及顯示器事業累計前11月營收年增19%。（編輯：黃國倫）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[宏碁11月營收逾305億元　近13年同期新高 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080308.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## AI疑慮環伺　歐股收低 | 證券 | 中央社 CNA
 
 *2026-12-09*
@@ -1913,6 +1873,36 @@ FOMC今年9月決議升息，為3年來首度升息，接下來在10月的決策
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[佳能11月營收年月雙增　玉晶光前11月業績成長6.8% | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080316.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 宏碁11月營收逾305億元　近13年同期新高 | 證券 | 中央社 CNA
+
+*2026-12-08*
+
+![圖為宏碁董事長陳俊聖。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1200x900_wmky_431038900307_202609040211000000.jpg&q=75)
+
+（中央社記者 吳家豪 台北8日電）電腦品牌廠宏碁今天公布11月合併營收約新台幣305.68億元，月增15.8%、年增24.3%，創下近13年同期新高；累計今年前11月合併營收3065.08億元，年增24%，也改寫13年同期新高。
+
+觀察宏碁營運亮點，整體個人電腦（PC）營收11月年增19.8%，累計前11月營收年增20.9%；Chromebook筆記型電腦營收11月年增率持平，累計前11月營收年增12.6%；商用產品營收11月年增22.2%，累計前11月營收年增36.2%；受惠於大型標案挹注，平板營收11月年增37倍，累計前11月年增152%。
+
+宏碁發布新聞稿指出，建立多重事業引擎的策略持續發酵，旗下16家公開發行子公司皆已公告營收，累計前11月合併營收年增48.1%；整體電腦及顯示器事業累計前11月營收年增19%。（編輯：黃國倫）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[宏碁11月營收逾305億元　近13年同期新高 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080308.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
