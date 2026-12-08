@@ -1,3 +1,81 @@
+## 逾1.7万军警与配偶履责 选委会放眼95%投票率 - TVS
+
+*2026-12-08*
+
+（古晋8日讯）第13届砂选举今日迎来提前投票日，全砂共有1万7647名军警人员及其配偶参与提前投票，履行公民责任。
+
+选举委员会主席拿督斯里南兰哈伦表示，选委会今日在全砂设立52个提前投票中心，让军警人员及其配偶行使投票权。
+
+他说，在上述提前投票选民中，军人及其配偶占1万零40人，警察及其配偶则有7607人。
+
+“所有提前投票中心已于今早8时开放，并将分阶段关闭。其中11个投票中心于中午12时关闭，14个于下午2时关闭，其余27个则于下午5时关闭。”
+
+南兰哈伦今日前往砂警察普通行动部队总部巡视提前投票情况后，接受媒体访问时，如是指出。
+
+他表示，截至巡视时，全砂各提前投票中心运作顺畅，投票率已达30.16%。
+
+“我们预计今日投票过程将顺利进行，目前天气状况良好，希望更多军警人员踊跃出来投票。”
+
+他指出，选委会放眼今日提前投票率达到95%，期望军警人员及其配偶积极履行公民责任。
+
+提前投票是本届砂选举的重要环节之一，旨在确保军警人员及其配偶顺利行使投票权，同时保障整体选举工作有序进行。
+
+随着提前投票正式展开，第13届砂选举也进入倒数阶段。
+
+本届砂选举将于12月12日迎来正式投票日，届时，各选区选民将前往投票中心，投下手中神圣一票，选出新一届砂立法议会的人民代议士。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-10.23.06-AM-1.jpeg&q=75)
+
+> 原文出處：[逾1.7万军警与配偶履责 选委会放眼95%投票率 - TVS](https://www.tvsarawak.my/2026/12/08/%e9%80%be1-7%e4%b8%87%e5%86%9b%e8%ad%a6%e4%b8%8e%e9%85%8d%e5%81%b6%e5%b1%a5%e8%b4%a3-%e9%80%89%e5%a7%94%e4%bc%9a%e6%94%be%e7%9c%bc95%e6%8a%95%e7%a5%a8%e7%8e%87/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 民省迎现代化滤水站 料2030年前竣工 - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-07T172609.975.png&q=75)
+
+（民都鲁8日讯）民都鲁预计在2030年前迎来首座现代化滤水站，这项耗资2亿2500万令吉的发展项目，预计将惠及约5万名居民。
+
+砂副总理拿督阿玛沈桂贤医生指出，该项目涵盖现有滤水处理系统的现代化升级，以及铺设长达16公里的滤水管道网络，将居民住宅直接连接至有关滤水站。
+
+他说，联邦政府已批准2亿2500万令吉的贷款，目前也已委任顾问负责相关工程的设计工作。
+
+“顾问将负责设计长达16公里的滤水管道网络，包括如何将管道连接至居民住宅及其他相关设施。”
+
+他指出，一旦顾问完成设计工作，预计该项目将于明年公开招标，并在招标后36个月内竣工。
+
+沈桂贤补充，砂政府也计划向联邦政府申请第二笔贷款，以便在同一地点兴建另一座滤水站，进一步扩大滤水服务的覆盖范围。
+
+他说，这项计划旨在将滤水服务容量提升至10万人，相当于民都鲁约三分之一的人口。
+
+> 原文出處：[民省迎现代化滤水站 料2030年前竣工 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%b0%91%e7%9c%81%e8%bf%8e%e7%8e%b0%e4%bb%a3%e5%8c%96%e6%bb%a4%e6%b0%b4%e7%ab%99-%e6%96%992030%e5%b9%b4%e5%89%8d%e7%ab%a3%e5%b7%a5/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 教部收紧试卷保密机制 限制人员任职期限 - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6.png&q=75)
+
+（吉隆坡8日讯）教育部将进一步强化考试试卷保密室管理的标准作业程序（SOP），包括限制相关工作人员的任职期限，并落实多项安全措施，以防止试卷泄露事件发生。
+
+教育部长拿督斯里法丽娜指出，教育部将通过采用生物识别认证系统、安装定时锁，以及实施闭路电视不间断监控，进一步加强试卷保密室的安全管控。
+
+“我们也将加强定期及突击安全审查，同时完善早期侦测机制及紧急应对计划，以识别安全漏洞并防止泄密事件发生。”
+
+她是在国会下议院参与有关2026年大马教育文凭考试（SPM）试卷泄露事件的部长说明动议辩论时，如是指出。
+
+法丽娜表示，相关管控措施也包括禁止携带电子设备进入试卷保密室区域，并确保所有考试材料的处理工作均由多名人员共同执行，且须完整记录在案。
+
+针对工作人员的任职期限，她指出，相关人员须每三至五年进行岗位轮换，以避免同一名官员长期负责有关事务。
+
+> 原文出處：[教部收紧试卷保密机制 限制人员任职期限 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%95%99%e9%83%a8%e6%94%b6%e7%b4%a7%e8%af%95%e5%8d%b7%e4%bf%9d%e5%af%86%e6%9c%ba%e5%88%b6-%e9%99%90%e5%88%b6%e4%ba%ba%e5%91%98%e4%bb%bb%e8%81%8c%e6%9c%9f%e9%99%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 马拉端99名警员提前投票 投票率达100% - TVS
 
 *2026-12-08*
@@ -41,90 +119,6 @@
 他指出，这项建议符合砂政府拓展航空网络的方针，同时也有助于进一步提升砂作为国际旅游目的地的吸引力。
 
 > 原文出處：[美里有望直飞济州岛  吸引韩国高球游客 - TVS](https://www.tvsarawak.my/2026/12/08/%e7%be%8e%e9%87%8c%e6%9c%89%e6%9c%9b%e7%9b%b4%e9%a3%9e%e6%b5%8e%e5%b7%9e%e5%b2%9b-%e5%90%b8%e5%bc%95%e9%9f%a9%e5%9b%bd%e9%ab%98%e7%90%83%e6%b8%b8%e5%ae%a2/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 砂自资8亿建美里港口 强化贸易物流拓展商机 - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-22.35.58-2.jpeg&q=75)
-
-（美里8日讯）砂政府自资约8亿令吉推动的美里港口发展项目目前已接近竣工，预计将创造更多商业契机，并进一步带动当地经济发展。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，该港口发展项目是砂政府强化贸易与物流活动的战略举措之一，同时也将惠及当地商界。
-
-他昨晚出席美里中华总商会（MCCCI）感恩晚宴致词时，如是指出。
-
-他表示，美里港口发展项目由砂政府自行出资建设，涉及约8亿令吉的资金。
-
-“目前工程已接近竣工，谁将获得商业机会？就是美里人民。这也将进一步带动我们的经济活动。”
-
-阿邦佐哈里指出，美里甲醇与氨产业的发展，也为当地商界创造更多商机，让他们有机会参与航运业配套设施建设及相关支援服务。
-
-其中包括为停靠美里港口的船舶提供燃料补给服务，涵盖燃油及甲醇供应。
-
-他进一步指出，这些多元化的服务有望创造更多收入，并为美里居民及当地商界带来经济效益。
-
-> 原文出處：[砂自资8亿建美里港口 强化贸易物流拓展商机 - TVS](https://www.tvsarawak.my/2026/12/08/%e7%a0%82%e8%87%aa%e8%b5%848%e4%ba%bf%e5%bb%ba%e7%be%8e%e9%87%8c%e6%b8%af%e5%8f%a3-%e5%bc%ba%e5%8c%96%e8%b4%b8%e6%98%93%e7%89%a9%e6%b5%81%e6%8b%93%e5%b1%95%e5%95%86%e6%9c%ba/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 砂续争取MA63油气权 人民支持至关重要 - TVS
-
-*2026-12-08*
-
-（美里9日讯）砂拉越政府将继续捍卫1963年大马建国契约赋予砂拉越的权益，尤其是石油与天然气产业监管及天然气分销权。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-10.35.59-PM.jpeg&q=75)
-
-（美里8日讯）砂拉越政府将继续捍卫1963年大马建国契约赋予砂拉越的权益，尤其是石油与天然气产业监管及天然气分销权。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，砂在与联邦政府谈判时能否占据有利地位，取决于人民的团结与支持。
-
-他昨晚出席美里中华总商会感恩晚宴致词时，如是指出。
-
-他说，砂政府目前正持续努力争取1963年大马建国契约所赋予砂的石油与天然气产业管理权。
-
-“如果我们足够强大，就能与联邦政府展开谈判，争取我们在1963年大马建国契约下应有的权益。”
-
-他透露，目前砂政府正就天然气聚合商的相关权益展开谈判，并指出，根据相关法律及1963年大马建国契约，砂有权管理石油与天然气领域的聚合业务，包括天然气分销。
-
-阿邦佐哈里补充，人民的支持同样至关重要，以确保砂拥有足够的力量，继续争取相关权益。
-
-他也以美里为例，指出若支持力量出现分裂，或在选举中失去议席，将削弱争取砂拉越石油资源权益的力量。
-
-“因此，我需要砂人民站在我的身后，支持我们争取应有的权益。”
-
-阿邦佐哈里也强调，人民团结是确保砂利益与权益持续受到捍卫的重要基础。
-
-> 原文出處：[砂续争取MA63油气权 人民支持至关重要 - TVS](https://www.tvsarawak.my/2026/12/08/%e7%a0%82%e7%bb%ad%e4%ba%89%e5%8f%96ma63%e6%b2%b9%e6%b0%94%e6%9d%83-%e4%ba%ba%e6%b0%91%e6%94%af%e6%8c%81%e8%87%b3%e5%85%b3%e9%87%8d%e8%a6%81/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 砂财政收入达356亿 稳健财务支撑发展 - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-22.35.58.jpeg&q=75)
-
-（美里8日讯）砂拉越单是石油产品销售税收入就达273亿令吉，而包括石油相关收入在内，砂整体财政收入高达356亿令吉。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，这项成绩反映出砂善用自身经济资源创造财政收入的能力。
-
-“单是石油产品销售税，我们的收入就达273亿7300万令吉。若计入石油相关收入，砂整体财政收入则达356亿令吉。”
-
-他昨晚出席美里中华总商会感恩晚宴致词时，如是指出。
-
-阿邦佐哈里表示，稳健的财政状况让砂政府有能力提供融资安排，以落实各项战略性发展项目，包括桥梁建设及基础设施发展。
-
-他解释，相关融资安排是根据砂财政实力制定，而工程款项则依据项目进度，分阶段支付予承包商。
-
-“我们根据自身的财政实力进行融资，无须一次性支付全部款项，而是按照工程进度分阶段付款。”
-
-阿邦佐哈里也强调，审慎的财政管理对于确保砂拉越持续发展，以及维持财政储备、惠及未来世代至关重要。
-
-> 原文出處：[砂财政收入达356亿 稳健财务支撑发展 - TVS](https://www.tvsarawak.my/2026/12/08/%e7%a0%82%e8%b4%a2%e6%94%bf%e6%94%b6%e5%85%a5%e8%be%be356%e4%ba%bf-%e7%a8%b3%e5%81%a5%e8%b4%a2%e5%8a%a1%e6%94%af%e6%92%91%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -218,6 +212,32 @@ Pada PRU DUN Sarawak ke-13, Alexander berdepan saingan tiga penjuru menentang An
 
 
 ---
+## AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-10.35.59-PM.jpeg&q=75)
+
+MIRI, 7 Dis: Cadangan memperluas jaringan penerbangan AirBorneo ke Korea Selatan berpotensi membuka peluang baharu kepada sektor pelancongan dan perniagaan di Miri, khususnya menerusi kemasukan pelancong dari negara itu.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kedudukan Miri yang lebih dekat dengan Korea berbanding beberapa destinasi lain di Sarawak boleh dimanfaatkan bagi menarik lebih ramai pelancong, termasuk mereka yang berminat dengan aktiviti golf.
+
+Menurutnya, kehadiran pelancong Korea bukan sahaja memberi manfaat kepada sektor pelancongan, malah berpotensi merancakkan industri perkhidmatan tempatan, termasuk restoran dan perniagaan berkaitan hospitaliti.
+
+“Apabila pelancong dari Korea datang ke Miri untuk bermain golf, mereka juga akan berkunjung ke restoran dan menggunakan perkhidmatan tempatan. Ini akan memberi peluang kepada sektor perniagaan di Miri untuk berkembang,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Makan Malam Penghargaan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) di sini, malam tadi.
+
+Tambahnya, peluasan jaringan penerbangan antarabangsa menerusi AirBorneo mampu memperkukuh hubungan Sarawak dengan pasaran luar, selain mewujudkan limpahan ekonomi kepada komuniti perniagaan tempatan.
+
+Cadangan menghubungkan Sarawak dengan Korea Selatan turut memberi tumpuan kepada Pulau Jeju, yang terkenal sebagai destinasi pelancongan dan diiktiraf sebagai UNESCO Global Geopark.
+
+Usaha itu selaras dengan pendekatan kerajaan negeri untuk memperluas akses udara serta meningkatkan daya tarikan Sarawak sebagai destinasi pelancongan antarabangsa. – TVS
+
+> 原文出處：[AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS](https://www.tvsarawak.my/2026/12/07/airborneo-ke-korea-berpotensi-perkasa-sektor-pelancongan-miri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 黄笃荣强调砂盟政治实力 关系砂争取MA63权益 - TVS
 
 *2026-12-07*
@@ -247,31 +267,3 @@ Pada PRU DUN Sarawak ke-13, Alexander berdepan saingan tiga penjuru menentang An
 他强调，政治最终必须回归人民实际需求，并希望通过加强选区与政府决策层之间的联系，将发展政策转化为具体建设成果，为浮罗岸居民及下一代创造更好发展条件。
 
 > 原文出處：[黄笃荣强调砂盟政治实力 关系砂争取MA63权益 - TVS](https://www.tvsarawak.my/2026/12/07/%e9%bb%84%e7%ac%83%e8%8d%a3%e5%bc%ba%e8%b0%83%e7%a0%82%e7%9b%9f%e6%94%bf%e6%b2%bb%e5%ae%9e%e5%8a%9b-%e5%85%b3%e7%b3%bb%e7%a0%82%e4%ba%89%e5%8f%96ma63%e6%9d%83%e7%9b%8a/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Faskar.banjir-e1796623566883.jpg&q=75)
-
-KUALA LUMPUR, 7 Dis: Angkatan Tentera Malaysia (ATM) berada dalam kesiapsiagaan tinggi bagi memastikan keselamatan rakyat terpelihara sepanjang Monsun Timur Laut (MTL) 2026/2027.
-
-Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin berkata, kementerian setakat ini bersedia menggembleng 5,234 anggota dan pelbagai aset operasi bagi menghadapi kemungkinan banjir di seluruh negara.
-
-Jelas beliau, kekuatan anggota yang dikenal pasti untuk melaksanakan Op Murni tahun ini meningkat 18 peratus berbanding tahun sebelumnya membabitkan Tentera Darat Malaysia (TDM), Tentera Laut Diraja Malaysia (TLDM) dan Tentera Udara Diraja Malaysia (TUDM).
-
-“ATM turut menyediakan 5,589 aset mobiliti darat, 344 aset perairan dan 17 aset udara bagi memastikan pergerakan anggota serta bantuan kepada mangsa banjir dapat dilaksanakan mengikut keperluan operasi.
-
-“Aset udara khususnya berperanan penting untuk membawa anggota, bekalan makanan dan ubat-ubatan ke kawasan terpencil yang sukar diakses menerusi laluan darat ketika berlaku banjir.
-
-“Op Murni ini melibatkan ketiga-tiga perkhidmatan ATM, manakala Panglima Tentera Darat bertindak sebagai peneraju yang menyelaras serta menggerakkan kesiapsiagaan pasukan dalam menghadapi bencana banjir,” katanya pada sidang media selepas menyaksikan persiapan Op Murni di Kementerian Pertahanan, di sini, hari ini.
-
-Menurut Mohamed Khaled, persiapan operasi turut mengambil kira lokasi panas banjir yang dikenal pasti Agensi Pengurusan Bencana Negara (NADMA), selain rekod kejadian terdahulu dan maklumat ramalan cuaca bagi membolehkan penempatan anggota serta aset dibuat lebih awal.
-
-Beliau berkata, MTL yang bermula pada Oktober lalu dijangka berterusan sehingga Mac 2027, menjadikan tempoh kesiapsiagaan ATM kali ini lebih panjang berbanding kebiasaan, khususnya apabila negara turut berdepan pengaruh fenomena Super El Nino.
-
-“ATM bukan sahaja melaksanakan tanggungjawab tindak balas dan sokongan ketika bencana berlaku, malah turut membantu kerja pemulihan selepas banjir termasuk membersihkan rumah, kawasan kediaman dan infrastruktur yang terjejas,”katanya. -TVS.
-
-> 原文出處：[ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS](https://www.tvsarawak.my/2026/12/07/atm-kerah-5234-anggota-lebih-5900-aset-hadapi-monsun-timur-laut/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

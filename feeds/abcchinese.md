@@ -1,3 +1,125 @@
+## 美中科技战扩展至人形机器人领域 中国企业主导全球市场
+
+*2026-12-07*
+
+中国引领人形机器人产业发展，但新的出口贸易限制揭示出两个超级大国之间日益加剧的紧张关系。
+
+![A humanoid robot walks in front of a human in a fashion show](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa028ccea96d8dfd92be178a2c0abd061&q=75)
+
+从时装秀到体育赛事，人形机器人已经出现在各种场合。 ( Reuters: Kim Hong-Ji )
+
+它们曾与海地的士兵并肩行动，在日本搬运行李，还在迪拜协助警方巡逻。
+
+如今，中国中央电视台（CCTV）播出的最新画面让外界得以一窥北京眼中这项技术的未来——人形机器人士兵。
+
+这款机器人由国有军工企业中国北方工业集团（Norinco）生产，画面显示它匍匐钻过铁丝网，并与四足“机器狼”一起投放模拟炸药。
+
+报道没有说明这款机器人能否自主作业，也没有透露已生产多少台。
+
+这段画面公开的几天前，中国刚宣布对重型机器人，以及用于研发这些机器人的仿真软件、操作系统和AI模型训练系统实施出口管制。相关规定将于本月生效。
+
+此举正值 英伟达（Nvidia）丑闻 余波未平之际。此前美国因担心芯片被转运至中国，进一步收紧了芯片出口。
+
+今年早些时候，美国限制进口新的外国制造的人形机器人，受影响的绝大部分是中国产品。
+
+中国已是全球最大的人形机器人制造国，工业和信息化部预计，2026年中国将生产超过10万台人形机器人。
+
+这个行业的崛起折射出北京的雄心：让机器人技术成为国家优先发展领域之一，并引导投资和科研人才投入其设想的未来。
+
+2016年，26岁的王兴兴在无人机制造商大疆短暂任职后决定创办一家机器人公司。据中国媒体报道，他的启动资金是早期投资人提供的200万元人民币（约合45.3万澳元）。
+
+根据9月在中国举行的一场行业会议上公布的数据，五家中国企业如今合计占全球人形机器人出货量的74%。王兴兴创办的宇树科技（Unitree Robotics）是其中之一。
+
+![A robot dog with a gun attached to it fires into a dark doorway as a man with a gun stands to its left](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F779ab8e683482489bfa00cacdfab9248&q=75)
+
+萨尔瓦多总统分享了一段视频，显示一只机器狗上月在海地的突袭行动中与该国军队一同开火。 ( Supplied: X: Nayib Bukele )
+
+悉尼科技大学（UTS）科技与地缘政治专家张越副教授说，这表明“有创业精神的企业可以借助成熟的工业生态系统，进入一个全新的市场”。
+
+主导全球市场的五家中国企业是宇树科技、智元机器人（AgiBot）、乐聚机器人（Leju Robot）、加速进化（Booster Robotics）和优必选（UBTech）。
+
+这些企业成功的共同点是年轻的创业者获得了政府支持。
+
+至少有四家企业的投资方中包括国有关联基金。
+
+中国国家发展和改革委员会一名发言人说，到2030年，该行业产值将达到4000亿元人民币（约合906亿澳元）。
+
+中国政府在推动人形机器人产业发展，但这项技术尚未普及。不过专家表示，未来它有可能进入我们的家庭、仓库乃至战场。
+
+张教授说，先进机器人可以利用摄像头、传感器和麦克风“收集数据、做出决策、在物理环境中移动，并有可能与关键基础设施产生互动”。
+
+她说商用机器人可能具有“军民两用”的用途，模糊了民用与军用技术的界限，引发了合理的安全担忧。
+
+不过她补充说这个行业仍处于早期阶段，中国出口管制带来的直接经济影响“相对有限”。
+
+![A humanoid robot stands next to a large metal cargo container on wheels](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff6cd3573ed43ec3c772174a432d8099b&q=75)
+
+日本航空今年早些时候在东京羽田机场启动人形机器人试验，协助搬运货舱内的重型货柜。 ( Supplied: Japan Airlines )
+
+大多数人形机器人的技能有限，只能执行预设程序或由操作员控制，而且主要是在受控环境中测试。
+
+德国墨卡托中国研究中心（MERICS）的一份报告认为，这项技术距离完全自主还有很长的路要走。
+
+MERICS发现，中国的人形机器人产业在开发机器人智能方面严重依赖英伟达的技术，并警告这可能会拖慢其发展。
+
+报告还发现，2025年中国生产的12,870台人形机器人中大部分用于中国的研究实验室、物流枢纽、制造业和汽车行业。
+
+特朗普政府在宣布机器人进口禁令时提出了对机器人通过“后门”遭黑客入侵的担忧，也担心机器人会生成“高精度地图”之类对情报机构有价值的数据。
+
+昆士兰科技大学机器人学教授乔纳森·罗伯茨（Jonathan Roberts）说，自动驾驶汽车、手机和智能家居设备已经能够收集敏感数据。
+
+![Black and white humanoid robots stand on display behind a black table](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F094297735dbf8748fd282684e00367ca&q=75)
+
+特斯拉的Optimus人形机器人似乎将成为该公司未来的关键部分。 ( Reuters: Go Nakamura )
+
+他说理论上“不法分子”可以入侵机器人，但“后门”通常是技术人员远程维修所必需的。
+
+他说产品设计将决定数据如何存储，而机器人用户将决定数据如何使用，并补充说开发者会把这些数据视为“黄金”，因为它们有助于推动未来的技术进步。
+
+安东·范登亨格尔（Anton van den Hengel）是阿德莱德大学机器学习教授，也是澳大利亚Metacognition公司首席执行官，该公司致力于让人们通过对话来控制机器人。他说，数据的安全存储比存储位置更重要。
+
+范登亨格尔教授说，人们需要确信自己的数据是安全的，并会像对待手机等其他技术一样，自行决定如何看待隐私问题。
+
+“你会花很多时间在上面输入自己最深、最黑暗的秘密，但笔记本电脑或手机并没有全球性的监管机构，”他说。
+
+他补充说中国的人形机器人企业比美国同行价格更低、技术更先进，美国的进口禁令可能反而会进一步刺激本已领先的中国产业。
+
+他说，消费者现在在中国可以花5000美元（7500澳元）买到一台人形机器人，而类似的美国技术，价格要高出四到五倍，人们很难买到。
+
+除了在电视上跳舞和表演武术，人形机器人也已成为中国推动习近平所称“新质生产力”的重要组成部分。习近平于2023年提出这一概念。
+
+张教授说，中国的人形机器人产业大大受益于在电子、电动汽车和无人机等其他制造业领域积累的能力。
+
+不过，她对这个行业的前景持“谨慎乐观”态度。
+
+她说，中国能制造价格实惠的机器人，并不意味着它们能在陌生环境中可靠地完成复杂任务。
+
+![A red robot lays on a blue floor on fire with bright orange sparks coming from its body](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2158c6e349de786610c0d4a33788389d&q=75)
+
+在中国举行的2026年世界人形机器人运动会上，荣耀公司的“闪电”人形机器人在100米赛跑后起火。 ( Reuters: Tingshu Wang )
+
+中国国家发展和改革委员会发言人李超承认这个行业的增长可能伴随风险，她说“速度与泡沫”是需要把握和平衡的问题。
+
+根据中国工信部数据，截至2025年，中国有140多家人形机器人制造商，推出了330多款人形机器人型号。
+
+而这波热潮的背后是数十年的研究、实验和工业发展。
+
+1986年，中国启动了国家高技术研究发展计划（863计划），将智能机器人列为重点方向，张教授形容这在很大程度上是“国家主导的追赶”。
+
+但此后多年，由于依赖进口，中国一直是日本、德国和美国等机器人强国的追随者。
+
+国内制造业在2000年代和2010年代加速发展，根据国际机器人联合会（IFR）的数据，2013年中国超过日本成为全球最大的工业机器人市场。
+
+自2018年以来与美国的贸易紧张局势进一步强化了北京追求技术自立的决心。
+
+张教授说，中国目前在硬件工程、供应链和快速商业化方面具有优势，而美国则拥有先进的AI芯片、基础模型和前沿研究。
+
+"[但]这些优势既不是排他的，也不是一成不变的，”她说。
+
+> 原文出處：[美中科技战扩展至人形机器人领域 中国企业主导全球市场](https://www.abc.net.au/chinese/2026-12-08/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107470352)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## 金正恩盛赞习近平 北京对朝鲜核问题“避而不谈”
 
 *2026-12-03*
@@ -5158,41 +5280,41 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
-Alarm over violence towards First Nations community
+'The Odyssey' leads Golden Globe nominations
 
-![Jana Stewart](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fef31c4ebfae399b78b731f7ad1c6b21e&q=75)
+![Christopher Nolan on set with arm up, Matt Damon and Zendaya in character off to one side](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F867fd3ebea015e23142fe3f501459bbb&q=75)
 
-Has Audio Duration: 6 minutes 5 seconds .
+Has Audio Duration: 3 minutes 51 seconds .
 
-Record number of deaths in custody
+German far-right leader on verge of governing
 
-![Racism Hearing in Darwin](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F81485f031444b9c325298787aa7b0361&q=75)
+![A man in a suit holds a sign in the shape of a loveheart, decorated with Ulrich Siegmund's face.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdc52f21296a5963f61e783f98930e8c0&q=75)
 
-Has Audio Duration: 3 minutes 23 seconds .
+Has Audio Duration: 3 minutes 45 seconds .
 
-Calls to tax mining companies for Diesel
+UK Storm Shadow missile pledge
 
-![A mining shovel and a haul truck in the Super Pit gold mine.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcb425a04c639bbe8dfd6a2afb41f0b04&q=75)
+![Three servicemen in uniform stand near an underground shelter, as smoke rises from rubble.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2f19efe72a340d5544f0b5ff2dfbebec&q=75)
 
-Has Audio Duration: 1 minute 34 seconds .
+Has Audio Duration: 4 minutes 11 seconds .
 
-Experts warn 'public safety at risk' in mental health plea to PM
+Interest rate decision looms
 
-![A photo of a man in a suit with a white bear and white hair.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F32fedd94e8d7b06fb2cc9c9df1996521&q=75)
-
-Has Audio Duration: 4 minutes 30 seconds .
-
-Australian man faces Thai murder trial
-
-![A man behind a screen on the telephone speaking to a reporter.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0278fec174cb9f72e8659fcd05569121&q=75)
+![New houses in a sub division in Tasmania.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd6bd323d59f3cf145675de292a57475e&q=75)
 
 Has Audio Duration: 2 minutes 33 seconds .
 
-Report finds renewables cheapest for future energy
+Record number of deaths in custody
 
-![Generic images from a mine site, wind turbine against a cloudy sky.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F82e4d3b753ffc80259bdf3e310d2a8a3&q=75)
+![Protesters at a deaths in custody](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F84e2abb10cc0dc3537bc86f91f5c2c78&q=75)
 
-Has Audio Duration: 3 minutes 4 seconds .
+Has Audio Duration: 4 minutes 35 seconds .
+
+Racism inquiry recommends truth telling
+
+![Two men and two women sit behind a table with laptops and papers.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F84ef972effadfd5f598612f3843e2e48&q=75)
+
+Has Audio Duration: 4 minutes 52 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -10243,103 +10365,3 @@ ABC《Insiders》节目主持人大卫·斯皮尔斯（David Speers）第五次�
 但分析人士表示，60%的目标将极具挑战性，尤其是在稀土和磁体加工领域，中国控制着全球90%的产量。
 
 > 原文出處：[头条：美伊正式签署谅解备忘录 结束战争并重开霍尔木兹海峡](https://www.abc.net.au/chinese/2026-06-18/us-iran-ceasefire-deal-new-detail-revealed-urainium-and-lebanon/106812326)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 头条：招标文件显示美国将在澳洲建立战备武器库
-
-*2026-06-17*
-
-![Several fighter jets in the sky seen from below and behind a couple of people looking up.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb37a3fb96787f6c37193f633d2132ab9&q=75)
-
-美国海军的招标文件显示，已拨款3000万美元，在维州东南部建设仓库和办公设施。（资料图） ( Supplied: Royal Australian Air Force )
-
-每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是6月17日，星期三。
-
-法新社引述招标文件及对美军官员的采访后证实，美国军方正计划在澳大利亚东南部为其海军陆战队建立一个永久性的战备武器库，地点位于大多数中国导弹射程之外。
-
-分析人士称，这是海军陆战队首次在澳大利亚建立此类武器库，也正值美国希望利用澳大利亚在南太平洋的战略位置以应对中国迅速增强的军力之际。
-
-美国海军陆战队在冷战期间就已开始在全球预置军事物资——包括部署在船只上的浮动仓储以及挪威洞穴中的储备，用于存放武器、弹药和车辆，以支持部队持续作战。
-
-预计亚太地区首个陆上库存将于今年在菲律宾启用，地点靠近南海潜在冲突热点区域。
-
-![A small group of US Marines crouching or standing in a row in red dirt, holding rifles.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffcd7b5f06bd97d4129845d5100a3607d&q=75)
-
-美国海军陆战队在冷战期间就已开始在全球预置军事物资。 ( ABC News: Michael Franchi )
-
-美国海军本月公布的招标文件显示，澳大利亚库存项目的规划工作已相当成熟，并已拨款3000万美元，在维州东南部建设仓库和办公设施，用于“关键前沿补给”。
-
-招标文件显示，这些物资将先存放在墨尔本，随后将转移至维州东北部班迪亚纳（Bandiana）的一处澳大利亚军事基地内的美国仓库，这个仓库将于明年建设。
-
-由于澳大利亚不允许外国在其领土上设立军事基地，这一安排相当敏感。澳大利亚虽与美国结有安全同盟，但仅允许美军以轮换形式驻扎在本国防务基地。
-
-这份招标文件还显示，美国海军正与一家全球防务承包商合作，计划雇用约110名工程师、机械师以及物资和安全专家来管理这些储备。
-
-美国海军陆战队太平洋部队一名发言人向法新社表示：“在澳大利亚的海军陆战队活动通过维持随时可发放的装备和物资，支持全球一体化保障，以满足印太地区的行动和演习需求。”
-
-该发言人拒绝对合同细节或兵力规划假设发表评论，但表示海军陆战队的装备处于“高度备战状态”。
-
-他补充说，该设施的合同安排和运营将与澳大利亚国防部密切协调。
-
-“这些活动提升了响应能力，加强了与盟友和伙伴的互操作性，并支持印太地区的各类任务。”
-
-![World leaders and their partners assemble for a 'family photo' on outdoor stairs.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F68568afb6ac3efe523a59d523eb2b2d3&q=75)
-
-七国集团（G7）峰会的“全家福”合影。 ( Reuters: Ludovic Marin/Pool )
-
-美国总统特朗普与其他七国集团（G7）领导人在峰会期间重新将乌克兰战争列为优先议题，美国或将很快恢复对俄罗斯石油出口的制裁，这距离俄罗斯发动全面入侵已逾四年。
-
-虽然伊朗战争分散了人们对乌克兰问题注意，但特朗普表示，随着美伊停火协议达成，他希望将关注重心重新转向乌克兰。特朗普称，伊朗问题很快将“成为过去式”。
-
-他表示，随着更多石油得以通过霍尔木兹海峡，此前为压低油价而在伊朗战争期间放宽的对俄制裁可以重新收紧。
-
-“很快我们就能这么做了，因为石油现在已经在流动，”特朗普在G7峰会举办地、法国边境小城埃维昂对记者表示，“我们很快就能付诸行动，”他说。
-
-美国今年3月曾以国际油价急剧上涨为由，暂时放宽了对部分俄罗斯石油出口的制裁，该豁免此后已多次延期。
-
-乌克兰总统泽连斯基出席了G7领导人就乌克兰战争举行的专题会谈，会议仅举行75分钟便宣告结束。
-
-泽连斯基表示，乌克兰对和平是认真的，而俄罗斯却在戏耍各国领导人。“今天，‘七国’全体一致支持乌克兰，”他说。
-
-泽连斯基还透露，G7领导人支持乌克兰获得更多爱国者导弹的需求，并就通过授权生产来扩大产能进行了讨论。爱国者导弹能够有效拦截俄罗斯对乌克兰电网和城市发动的弹道导弹袭击。
-
-随着特朗普政府削减对乌援助，法国及其欧洲盟友如今已成为向基辅提供军事和财政支持的最大来源。
-
-特朗普对俄乌战争对美国的影响轻描淡写，但对伤亡人数表示痛惜。“这整件事荒唐透顶，所以，我会尽我所能，” 他说。
-
-与此同时，英国宣布对俄罗斯用于运输油气的“影子船队”及其规避西方制裁的金融网络实施新一轮制裁。
-
-峰会周一正式开幕前数小时，俄罗斯向乌克兰多个主要城市发动了数百架无人机和数十枚导弹的饱和打击，造成11人死亡。
-
-![Teen Ethan Hoac was killed when he was 14 in 2023. He is pictured here smiling outside and making the OK symbol.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9c666f64b793c9b7db5ee4b6b27d9145&q=75)
-
-14岁少年伊桑·霍克于2023年6月26日晚被车撞倒然后被捅死。 ( Supplied )
-
-维州最高法院判决，一名20岁男子被判谋杀罪名成立，他之前故意驾车撞向一名14岁男孩，并眼睁睁看着其他人用砍刀将其捅死。
-
-这一判决决意味着，目前已有三人因2023年6月26日晚在墨尔本西北部的圣奥尔本斯发生的14岁少年伊桑·霍克（Ethan Hoac）谋杀案而被追究责任。
-
-法庭获悉，伊桑和两名朋友当时在弗隆路（Furlong Road）上遭到三人袭击，这三人乘坐一辆SUV。
-
-司机驾车撞向伊桑，将其撞倒在地，随后车上手持砍刀的两人下了车，用刀捅了伊桑数十刀。
-
-袭击者们随后驾车逃离现场。这场无端袭击持续不到一分钟。
-
-所有涉案人员在案发时均未满18岁，出于法律原因，他们的身份无法公开。
-
-2025年，其中一名凶手被判处最高17年监禁。法官在宣判时表示，这起谋杀案的恐怖程度令人难以置信，并称其“骇人听闻”且“极其残忍”。
-
-澳大利亚广播公司（ABC）现在可以报道的是，杀害伊桑的另一名凶手已于今年5月认罪。
-
-最近的这场审判主要围绕司机的行为展开，以及他是否构成共犯谋杀罪。
-
-检方认为，这名当时17岁的男子并未直接刺伤伊桑，而是与其他凶手合谋谋杀或严重伤害伊桑。
-
-被告的律师辩称，袭击伊桑并非预谋，而是事态“迅速失控，酿成悲剧”，并称造成伊桑死亡的是SUV上的乘客，而非他的当事人。
-
-然而，经过四天的审议，陪审团裁定司机也对谋杀罪负有刑事责任。
-
-此案中的这位司机自2023年7月以来一直被羁押，将于日后接受判决。
-
-> 原文出處：[头条：招标文件显示美国将在澳洲建立战备武器库](https://www.abc.net.au/chinese/2026-06-17/us-plans-to-build-weapons-stockpile-in-australia/106806944)｜授權：版權屬澳洲廣播公司（ABC）及公眾

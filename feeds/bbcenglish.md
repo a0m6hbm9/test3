@@ -132,7 +132,7 @@ When will the social media ban come in, what's included, how will age checks wor
 
 *2026-12-08*
 
-The US actress and fellow stars Steve Martin and Martin Short on filming Only Murders in the Building during a London heatwave.
+The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.
 
 > 原文出處：[Selena Gomez on her hot British summer of 2026](https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 

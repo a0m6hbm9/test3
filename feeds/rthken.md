@@ -1,3 +1,41 @@
+## Growing IOMed membership 'shows interest in mediation'
+
+Growing IOMed membership 'shows interest in mediation'
+
+2026-12-08 HKT 12:14
+
+![Teresa Cheng says the number of disputes referred to IOMed for resolution is in the double digits. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880707_1_L_20261208112847.jpg&q=75)
+
+Teresa Cheng says the number of disputes referred to IOMed for resolution is in the double digits. Photo: RTHK
+
+The membership of the International Organization for Mediation (IOMed) has grown to 51 signatory and acceding states as well as 21 contracting states, its secretary-general Teresa Cheng said on Tuesday . She made the remarks at the inaugural IOMed Forum, which gathered more than 750 participants including representatives of the organisation's member states, government officials, business leaders, mediators, legal professionals and scholars from around the world. "This growth in the international family from 37 signatory states and with eight contracting states on the day of our inauguration in October 2025 illustrates the interest in the work of the IOMed, the reliance and trust on mediation, and of course instils confidence in our work," Cheng said. Cases that have been referred to IOMed for resolution or been resolved, she added, have reached double-digit numbers so far. These included a maritime charter dispute between parties from China and Singapore and a construction dispute involving a major infrastructure project in Malaysia. Both cases were concluded after a one-day mediation session, Cheng said. She said that the organisation, which aims to enhance the development of a global mediation ecosystem, also focused on raising awareness of mediation and offering training this year. Six training activities were conducted for state-to-state and international investment mediation at its headquarters in Wan Chai. Cheng added that the body had carried out extensive outreach over the past year to build connections and partnerships with governments, international organisations, businesses, academics and practitioners, to promoting cooperation and strengthening its international presence. She said key efforts in the promotion of mediation in 2027 would include regional visits, the completion of an initial curriculum for formalised and systematic training by IOMed, as well as the establishment of an online platform for mediation. She also vowed to reinforce the organisation’s internal governance, improve its digitalisation capabilities and strengthen its human resources.
+
+Edited by Edmond Fong
+
+> 原文出處：[Growing IOMed membership 'shows interest in mediation'](https://news.rthk.hk/rthk/en/component/k2/1880707-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## China Nov exports up 30.2pc, imports surge 41.8pc
+
+China's trade surplus swelled to a record US$1.16 trillion in the first 11 months of the year, supporting economic...
+
+China Nov exports up 30.2pc, imports surge 41.8pc
+
+2026-12-08 HKT 12:04
+
+![The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880704_1_L_20261208113551.jpg&q=75)
+
+The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters
+
+China's trade surplus swelled to a record US$1.16 trillion in the first 11 months of the year, supporting economic growth. Exports rose 30.2 percent in November from a year earlier, customs data showed on Tuesday, roughly in line with a poll forecast for a 30.5 percent increase, though slowing from October's 35.2 percent surge. Imports rose 41.8 percent on year, surpassing the forecast for 40 percent growth and a 41.6 percent expansion the previous month. Strong exports, fuelled by the global AI boom, have helped boost the world's second-largest economy. For the first 11 months of the year, total imports and exports grew 20.8 percent year on year to 49.8 trillion yuan, accelerating from 20 percent in the first 10 months, according to the General Administration of Customs. Imports surged 24.6 percent whereas exports rose 18.1 percent during the January-November period. China's full-year trade surplus for 2026 is on track to surpass last year's record of US$1.19 trillion. The gap was US$117.54 billion in November, widening from US$105.28 billion the previous month. Supported by strong exports, China's economy is on track to meet the government's 4.5 to 5 percent growth target this year, despite weak consumption and a property downturn. Analysts expect exports to remain resilient in the near term, but say this year's pace of growth is unlikely to be sustained over the longer run. They cited challenges such as AI-linked industries outperforming more traditional sectors grappling with weak demand and squeezed profits, as well as friction with trading partners and uncertainty over the AI investment cycle posing risks to export growth. A US-China trade truce that has kept tariffs within agreed limits and maintained flows of Chinese critical minerals is due to expire on January 10. Its extension is expected to feature in talks between President Xi Jinping and US President Donald Trump at an anticipated summit in Miami this month. Investors are also watching China's annual Central Economic Work Conference, typically held in December, for clues on policy priorities and growth support measures for 2027. (Reuters/Xinhua)
+
+Edited by Edmond Fong
+
+> 原文出處：[China Nov exports up 30.2pc, imports surge 41.8pc](https://news.rthk.hk/rthk/en/component/k2/1880704-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Lee says design, innovation key to pension schemes
 
 Chief Executive John Lee opened this year’s Global Forum on Private Pensions on Tuesday, saying good designs and i...
@@ -1729,39 +1767,3 @@ The Security Bureau led the disciplined services in a flag-raising ceremony on F
 Edited by Cecil Wong
 
 > 原文出處：[HK marks Constitution Day with flag-raising ceremony](https://news.rthk.hk/rthk/en/component/k2/1880291-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Absconders working to destabilise HK, govt warns
-
-Absconders working to destabilise HK, govt warns
-
-2026-12-04 HKT 08:44
-
-![A Security Bureau spokesman says some people and organisations have been exploiting social issues and disasters to incite the public. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880278_2_L_20261204110400.jpg&q=75)
-
-A Security Bureau spokesman says some people and organisations have been exploiting social issues and disasters to incite the public. File photo: RTHK
-
-The Security Bureau warned on Thursday that some people and organisations who had absconded overseas have been seeking to destabilise Hong Kong. A spokesman said some have been reaching out to local networks through foreign media or online, exploiting social issues and disasters to incite the public. The spokesman urged the community to stay on guard against anyone engaging in acts that endanger national security under the guise of freedom of the press or freedom of speech. In a statement, he said tactics of soft resistance "remain commonplace to this day, smearing the Central Authorities and the HKSAR Government by taking things out of context or even distorting the facts, exploiting individual social issues, disasters and other topics to incite sentiment and create division, and attempting to destabilise Hong Kong through disasters and undermine social stability and security." The SAR Government will continue to resolutely uphold the constitutional order and safeguard national security in all respects, the spokesman said.
-
-Edited by Cecil Wong
-
-> 原文出處：[Absconders working to destabilise HK, govt warns](https://news.rthk.hk/rthk/en/component/k2/1880278-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## US unemployment claims tumble to lowest since 1969
-
-US unemployment claims tumble to lowest since 1969
-
-2026-12-04 HKT 08:19
-
-![US companies are not laying off many workers, but they are not aggressively hiring either. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880246_1_L_20261204001642.jpg&q=75)
-
-US companies are not laying off many workers, but they are not aggressively hiring either. File photo: Reuters
-
-The number of Americans filing for unemployment benefits tumbled last week to the lowest level since May 1969, another sign that lay-offs remain scarce and most Americans enjoy job security. The US Labour Department reported on Thursday that US jobless claims tumbled to 181,000 last week from a revised 189,000 the week before. The four-week average of claims, which smooths out week-to-week volatility, fell to 194,000. Applications for jobless benefits are a proxy for lay-offs, and economists watch them closely because they can provide signs of where the job market is headed. Claims have remained at historically low levels so far this year, never topping 230,000 in a single week. They've hovered around 200,000 a week since mid-September. Still, Thomas Simons, chief US economist at the financial firm Jefferies, cautioned that last week's reading might not be reliable because "there is always some seasonal adjustment noise around Thanksgiving... The number is good, but difficult to trust.'' So far this year, employers – companies, government agencies and non-profits – have been adding an average of 86,000 jobs a month, including a surprisingly strong 165,000 in October. That is modest by historic standards but an improvement on a lacklustre 2025 when monthly job creation averaged 9,700 as high interest rates and US President Donald Trump’s unpredictable trade policies discouraged hiring. When the Labour Department releases November jobs figures on Friday, they are expected to show that the economy generated a solid 90,000 net new jobs last month and that the unemployment rate stayed at a low 4.1 percent, according to a survey of forecasters by the data firm FactSet. Companies aren't laying off many workers. But they aren't aggressively hiring either. On Tuesday, the Labour Department reported that gross hiring – before subtracting those who lost or quit their jobs – fell slightly in October. Economists refer to this as a low-hire, low-fire job market in which the unemployed and young people seeking to break into the job market can struggle to find work. (AP)
-
-Edited by Cecil Wong
-
-> 原文出處：[US unemployment claims tumble to lowest since 1969](https://news.rthk.hk/rthk/en/component/k2/1880246-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

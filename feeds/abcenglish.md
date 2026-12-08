@@ -1,10 +1,50 @@
-## Breaking: Woolworths shuts down website, rewards program after new cyber attack
+## Lawyer who left woman injured after hit-run loses practising certificate
 
-*2026-12-08*
+*2026-12-08｜Jordanna Schriever*
 
-Woolworths has shut down its website and rewards program as it investigates another cyber security incident.
+An Adelaide criminal defence lawyer's practising certificate has been cancelled, after a court ruled his conduct in the wake of a hit-run crash was "motivated by a desire to distance himself from the events and avoid the risk of public scrutiny".
 
-> 原文出處：[Breaking: Woolworths shuts down website, rewards program after new cyber attack](https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Lawyer who left woman injured after hit-run loses practising certificate](https://www.abc.net.au/news/2026-12-08/lawyer-peter-hill-loses-practising-certificate-hit-run-crash/107473640)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man jailed for using samurai sword to sever neighbour's finger
+
+*2026-12-08｜Lily Nothling*
+
+A Canberra man who severed his neighbour's finger with a samurai sword has been jailed for two years and seven months.
+
+> 原文出處：[Man jailed for using samurai sword to sever neighbour's finger](https://www.abc.net.au/news/2026-12-08/man-jailed-for-severing-neighhbours-finger-with-samurai-sword/107475202)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Sports lawyers slam sandpaper forum as wait for answers drags on
+
+*2026-12-08｜David Mark*
+
+As the Australian Cricketers Association waits for answers on Cricket Australia's sandpaper forum almost two weeks after it was announced, leading sports lawyers believe the forum lacks rigour and legal protection for players.
+
+> 原文出處：[Sports lawyers slam sandpaper forum as wait for answers drags on](https://www.abc.net.au/news/2026-12-08/cricket-australia-sandpaper-forum-legal-cummins-bancroft/107473236)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Former building commissioner considered CFMEU organiser his 'boss', inquiry hears
+
+*2026-12-08｜Will Murray*
+
+Former QBCC commissioner Brett Bassett has told a commission of inquiry into the CFMEU he was under union and political pressure in his time in the role and feared he would be "punted" from his job.
+
+> 原文出處：[Former building commissioner considered CFMEU organiser his 'boss', inquiry hears](https://www.abc.net.au/news/2026-12-08/cfmeu-inquiry-tuesday-qbcc-de-brenni-bassett/107474452)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Woolworths shuts down website, rewards program after cyber attack
+
+*2026-12-08｜Emilia Terzon and Scout Wallen*
+
+Woolworths shuts down its website and rewards program in Australia and New Zealand as it investigates another cybersecurity incident.
+
+> 原文出處：[Breaking: Woolworths shuts down website, rewards program after cyber attack](https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -68,13 +108,13 @@ Chess world champion Gukesh Dommaraju has reignited the defence of his title, gr
 
 
 ---
-## Breaking: RBA board leaves cash rate on hold in unanimous decision
+## RBA board leaves cash rate on hold in unanimous decision
 
 *2026-12-08｜Stephanie Chalmers*
 
 The RBA has held interest rates steady as expected at 4.85 per cent, bringing reprieve from further mortgage pain to Australian households. The central bank board next meets in February.
 
-> 原文出處：[Breaking: RBA board leaves cash rate on hold in unanimous decision](https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[RBA board leaves cash rate on hold in unanimous decision](https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -205,43 +245,3 @@ The contests in seven seats are either too close or different kinds of contests 
 Police say Jessica Lancini walked out of the prison posing as her daughter, who was left behind in her place, after exchanging clothes in a private room.
 
 > 原文出處：[Belgian murderer escapes prison in daughter's clothing](https://www.abc.net.au/news/2026-12-08/belgian-woman-escapes-prison-swapped-places-with-daughter/107473710)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 14yo girl allegedly attacked by group armed with machete and baseball bat
-
-*2026-12-08｜Elsie Lange and Stewart Brash*
-
-Northern Territory Police are investigating an incident in Alice Springs where a group of 12 people allegedly attacked a 14-year-old girl with a machete and a baseball bat, and an alleged retaliatory attack on a "wrongly accused" 16-year-old boy.
-
-> 原文出處：[14yo girl allegedly attacked by group armed with machete and baseball bat](https://www.abc.net.au/news/2026-12-08/nt-machete-attack-on-two-teenagers-in-alice-springs/107473288)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man to be charged after allegedly hiring private eye as part of Chinese spy plot
-
-*2026-12-08｜Stephen Dziedzic and Olivia Caisley*
-
-AFP sources told the ABC the man was born in China and has been an Australian citizen for at least 10 years.
-
-> 原文出處：[Man to be charged after allegedly hiring private eye as part of Chinese spy plot](https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Dezi Freeman's wife expected to give evidence at coronial inquest
-
-*2026-12-08｜Erin Somerville*
-
-The wife of police killer Dezi Freeman has topped the list of witnesses expected to give evidence at a coronial inquest examining the deaths of two Victoria Police officers at Porepunkah.
-
-> 原文出處：[Dezi Freeman's wife expected to give evidence at coronial inquest](https://www.abc.net.au/news/2026-12-08/dezi-freemans-wife-coronial-inquest/107473892)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Japanese residents suing over data centre built 11m from their home
-
-*2026-12-08｜Natalie Whiting*
-
-Residents in Japan are pushing back against a wave of new data centres, with one citizens' group writing to an Australian company to request a halt to its construction.
-
-> 原文出處：[Japanese residents suing over data centre built 11m from their home](https://www.abc.net.au/news/2026-12-08/japanese-residents-suing-over-data-centre/107470722)｜授權：版權屬澳洲廣播公司（ABC）及公眾

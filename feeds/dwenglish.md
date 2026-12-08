@@ -1,3 +1,13 @@
+## India news: Bangladesh says Indian drones violated its airspace
+
+*2026-12-08*
+
+Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was "unacceptable." DW has the lastest.
+
+> 原文出處：[India news: Bangladesh says Indian drones violated its airspace](https://www.dw.com/en/india-news-bangladesh-says-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## We are currently experiencing issues with the DW app
 
 *2026-12-08*
@@ -185,16 +195,6 @@ The search for the flight, which went missing over a decade ago, will be held ov
 A top conservative says members of his CDU who vote for a far-right candidate in Saxony-Anhalt will be expelled. A court has handed down a verdict in the trial of a man accused of sadistic online crimes.
 
 > 原文出處：[Germany news: Merz ally warns against backing far right in state vote](https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## India: Supreme Court allows Bilkis Bano to join convicts' appeals
-
-*2026-12-07*
-
-The top court allowed Bilkis Bano to be heard in the appeals of convicts granted bail, after she said she got no notice. Meanwhile the Congress has won most seats in Ladakh's first polls since the councils were expanded.
-
-> 原文出處：[India: Supreme Court allows Bilkis Bano to join convicts' appeals](https://www.dw.com/en/india-supreme-court-allows-bilkis-bano-to-join-convicts-appeals/live-80154444?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

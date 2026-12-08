@@ -1,3 +1,147 @@
+## 大家滑手機的時候
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+大家滑手機的時候
+
+記得花 10 秒鐘去檢查一下 LINE 的
+
+最新設定喔！⚠️
+
+這個預設好像是直接開啟的
+
+如果沒有自己手動關掉，就等於默許授權了🥲
+
+所以想趕快來提醒大家～
+
+只要跟著這兩步檢查一下就好：
+
+📍1. LINE「設定」＞「相簿」＞關閉「同意提供相簿項目資訊」
+
+📍2. LINE「設定」＞「隱私設定」＞「提供使用資料」＞關閉「聊天室資訊」
+
+因為我們平常上傳的照片、影片
+
+甚至連拍攝的時間跟地點
+
+都可能會被系統蒐集
+
+甚至分享給相關企業或合作廠商。
+
+特別是手機相簿裡
+
+有存身分證、護照、重要文件，或是滿滿寶貝與家人生活照的朋友，真的要多留意一點！
+
+我已經先去把這兩個選項都關掉了
+
+自己的生活紀錄和隱私，還是自己把關最安心 ❤️ 快順手轉傳給另一半跟好朋友，
+
+提醒大家一起檢查吧！
+
+> 原文出處：[大家滑手機的時候](https://cofacts.tw/article/169oc51bwtz0e)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## CBS News:
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+CBS News:
+
+Inside Nvidia's "secret agreement" with Beijing, hidden from the U.S. until last week
+
+By Updated on: December 7, 2026 / 8:33 PM EST
+
+Nvidia made a "secret agreement" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S. export controls and buy thousands of its chips, Chinese corporate and government filings show.
+
+The giant U.S. chipmaker didn't tell investors about the agreement until more than three years later — and still hasn't disclosed everything — including that the deal contained a guarantee that Nvidia would promise "not to onshore critical technology to the United States" from a firm in Israel that Nvidia had bought.
+
+Under questioning from Congress last week, Nvidia's chief counsel Tim Teter acknowledged that Nvidia entered into what Rep. John Moolenaar, a Michigan Republican, called a "secret agreement" with Beijing, according to a readout of his testimony. That summary revealed the deal for the firm in Israel.
+
+The cryptic disclosure left Congressional investigators with more questions than answers.
+
+"He was unable to give straight answers about NVIDIA's export control compliance," Moolenaar, who chairs the House Select Committee on China, said of Teter in a statement.
+
+Nvidia, the Chinese government and the Chinese companies involved did not respond to requests for comment.
+
+Over the past week, CBS News has interviewed trade experts, law enforcement sources and reviewed Chinese corporate and government filings seeking answers about Nvidia's allegedly covert deal relating to the Israeli firm.
+
+Those documents reveal that the story began in 2020, when its CEO Jensen Huang first sought to acquire the Israeli firm and its high-speed networking technology, which he believed would be highly valuable to Nvidia.
+
+The Israeli firm, Mellanox, did hundreds of millions of dollars of business in China, so the acquisition fell under the purview of the Chinese anti-monopoly regulator.
+
+In order to get the purchase approved, Nvidia entered a "legally binding" pact with the Chinese regulator to "keep supplying Nvidia GPU accelerators" to "the Chinese market."
+
+The decision to ink the deal with China wasn't unprecedented – other U.S. companies have made similar agreements with the Chinese, and the U.S. government rarely gets involved when they do. What made this deal unique, trade experts said at the time, was that two of the agreement's seven clauses were kept "confidential" by the Chinese regulator.
+
+One of those secret clauses, revealed by the Nvidia chief counsel on Wednesday, was a promise by the chipmaker never to bring the Israeli firm's world-leading technology to America – an apparent attempt by the Chinese government to prevent Nvidia from sharing its benefits with the U.S.. Nvidia agreed.
+
+In last week's interview, Teter told lawmakers that Chinese regulators insisted Nvidia "maintain the business of Mellanox, kind of the way it was," without reducing staffing in Israel or moving the company's operations to the United States.
+
+"[We] inferred a concern that if we move Mellanox to the U.S., then all of a sudden Mellanox would be controlled by the U.S. and they couldn't access whatever they were accessing from Mellanox before," Teter said, according to a transcript released Monday.
+
+Teter described it as a "weird provision" that "made no sense." But he said it was an "easy" thing for Nvidia to agree to because the company was planning to maintain Mellanox's presence in Israel anyways.
+
+"They were basically asking us to do something that we wanted to do," he said.
+
+The acquisition was ultimately approved by the Chinese government, and Nvidia started legally selling products enhanced with its new Israeli subsidiary's super-fast networking technology, into China.
+
+Shenzhen corporate filings show the pact did not help Chinese government-controlled firms get their hands on Nvidia's highly sensitive chips that were banned in China. Instead, the Chinese companies were able to take the chipmaker's less powerful chips and boost them with Mellanox technology, speeding up their AI projects and sidestepping U.S. export controls.
+
+Subsequently those chips – known as H800s – were blocked for sale to China by the U.S. That put Nvidia in a bind: comply with U.S. restrictions , or follow through on its promises to China, trade experts told CBS News.
+
+In a week when almost the entire U.S. political establishment has been focused on Nvidia's relationship with China, the revelations go to the heart of allegations from lawmakers and critics that the chipmaking giant compromised America's national security. Allegations the company denies.
+
+"It is perverse for American companies to quietly accept Beijing's demands while loudly attacking U.S. restrictions designed to protect national security," former National Security Council official David Feith, a U.S.-China relations and technology expert, told CBS News. "The Nvidia-Mellanox revelations should prompt greater scrutiny of what American companies promise Chinese regulators behind closed doors."
+
+How China benefited
+
+Nvidia's $6.9 billion purchase of the Israeli computer networking company Mellanox in 2020 made sense on the face of it, Feith said. The chipmaker saw Mellanox as a kind of force multiplier. The Mellanox network technology allows large numbers of Nvidia chip-powered servers to work together at high speeds. Huang called Mellanox "the most advanced high-performance computing networking company in the world," at a 2023 event.
+
+Since 2022, U.S. export restrictions only allowed lower-powered, slower servers to be sold to China – part of protections aimed at keeping America ahead in the artificial intelligence race. But using Mellanox's technology, Chinese companies were able to daisy-chain together weaker, slower servers to create more powerful computing systems to train advanced Chinese AI models, a development that American export controls were intended to limit.
+
+And it worked. DeepSeek, China's version of ChatGPT, which was released in Dec. 2024 as a rival to U.S. artificial intelligence models, said in a technical report that it was created using lower-grade Nvidia chips networked with super-fast Mellanox technology.
+
+Beijing regulators had a say in Nvidia's purchase of Mellanox because the Israeli firm was already doing substantial business with China ($372 million of its $1.3 billion revenue in 2019 according to filings).
+
+China's State Administration for Market Regulation imposed seven conditions on Nvidia to allow the acquisition, including an agreement to keep supplying China with Nvidia chips, Mellanox networking hardware, and other material.
+
+The Beijing regulators published those obligations in 2020, saying they were "legally binding on both parties," but kept the last two conditions "confidential."
+
+At the time, partners at the London and Washington, D.C. offices of law firm Akin Gump, including former senior Commerce enforcement official Kevin Wolf, remarked that it was the first decision by the regulator ever published with redactions, adding that the secrecy may be "for national security reasons."
+
+One of those redacted promises Nvidia made to Beijing was a "secret agreement … not to onshore critical technology to the United States," according to a description of what Teter told Congress in his testimony on Wednesday.
+
+That meant Nvidia promised China that it would not move the production of Mellanox products from Israel to the U.S., where Americans could exert control over the technology reaching China, trade experts said.
+
+"If there is a deal with the Chinese government that gives them leverage over Nvidia, that is a national security problem for the United States," said Chris McGuire, a member of the Council on Foreign Relations and former Director for Technology and National Security at the National Security Council. "They should not be cutting those deals."
+
+In the years following the acquisition, Nvidia was torn between the pact it made with Beijing to "keep supplying Nvidia GPU accelerators" and its obligation under U.S. law to comply with "applicable U.S. export controls," according to its own filings.
+
+All the while, evidence shows that Chinese state-controlled companies continued to benefit.
+
+For instance, Hangjin Technology, a Chinese company controlled by the Wuhan local government, signed a non-binding five-year agreement in 2024 to use the "latest generation" Nvidia chips connected with Mellanox technology, according to a Chinese public filing.
+
+Another company called Greattown, majority-owned by a Chinese state-owned fund, set up a cluster of an estimated 1,000 Nvidia H800 chips linked by an "Nvidia/Mellanox high-speed training network" in May 2024, its public filing said.
+
+The U.S. had banned sales of H800 chips to China the previous year.
+
+It is unclear whether the chips were newly purchased, potentially violating U.S. law, or bought before the ban came into force. Nvidia says it always complied with export regulations.
+
+But the project was an example of the kind of sophisticated computing power that could be harnessed from less advanced chips using Mellanox's fast networking technology.
+
+Hundreds more H800 chips were set up in Shanghai servers using Mellanox technology in November 2023, according to a Chinese corporate filing. That deal, worth at least $18 million, was signed in September 2023 and delivered just after the H800 ban took effect in November 2023, the filing said.
+
+The filings do not say how or when the chips were originally sold into China, which would determine whether the sale was legal.
+
+The servers containing those chips were run by Shanghai Century Litong Data Services, one of the companies in the network of firms connected to Alice Huang – the woman with whom Nvidia's chief had an affair – and her family, according to a Bloomberg report.
+
+The man Alice introduced to acquaintances as her husband, Kang Wei, had a private equity firm that was an early investor in Century Litong's parent company, Reuters r
+
+> 原文出處：[CBS News:](https://cofacts.tw/article/13n0pb83j8zhg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://www.facebook.com/share/v/1LArT8Prtk/
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -2107,23 +2251,3 @@ SM／F罩杯／空姐制服／口爆／各種性癖通通可以。
 加LINE：aynb9
 
 > 原文出處：[每天工作這麼辛苦，下班之後是不是想好好放鬆一下？](https://cofacts.tw/article/2xee4mg20par)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 九合一選戰落幕，民進黨中國部今天（6日）表示，選舉最後階段，圍繞水庫光電、索羅斯與「藍色天空1010」的負面訊息接連流傳，相關操作不能隨著投票結束就被輕輕帶過。…
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-九合一選戰落幕，民進黨中國部今天（6日）表示，選舉最後階段，圍繞水庫光電、索羅斯與「藍色天空1010」的負面訊息接連流傳，相關操作不能隨著投票結束就被輕輕帶過。境外勢力介選是台灣民主的一大隱憂，為了捍衛人民自由選擇的權利，政府與民間都應嚴肅因應。
-
-> 原文出處：[九合一選戰落幕，民進黨中國部今天（6日）表示，選舉最後階段，圍繞水庫光電、索羅斯與「藍色天空1010」的負面訊息接連流傳，相關操作不能隨著投票結束就被輕輕帶過。…](https://cofacts.tw/article/1z3jihbd30j3z)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 他犯最嚴重的錯誤的是對晶片的流向不實的報導（前後對媒體的報導毛盾），此外非常不合邏輯的遊說川普，若不放寬低階晶片賣給中國，那麼中國自己研發就會很快超越美國，這是…
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-他犯最嚴重的錯誤的是對晶片的流向不實的報導（前後對媒體的報導毛盾），此外非常不合邏輯的遊說川普，若不放寬低階晶片賣給中國，那麼中國自己研發就會很快超越美國，這是非常不合邏輯的說法。晶片安全禁令已經在拜登時代簽署了，竟然在這兩個大商人面前做出了這樣不可掉以輕心的事實，對國安的考量放在哪裏？ 現在在伊朗戰事之中，美國軍機頻傳被打下來的消息，這是怎麼會發生的。中共提供給伊朗的導彈系統已經把美國的晶片upgrade 賣給伊朗了，這個代價大不大？ 我們這種晶片外都外行之人，黃怎麼可以犯下這樣的錯，非常不可思議！看看國會議員不分共和和民主兩黨的審問重點在此，尤其是E.Warren ！
-
-> 原文出處：[他犯最嚴重的錯誤的是對晶片的流向不實的報導（前後對媒體的報導毛盾），此外非常不合邏輯的遊說川普，若不放寬低階晶片賣給中國，那麼中國自己研發就會很快超越美國，這是…](https://cofacts.tw/article/2hhspp0jz69a9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

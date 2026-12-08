@@ -158,6 +158,8 @@ There are currently 17 active dengue clusters islandwide, including three hotspo
 
 ![骨痛热症病例持续高于去年同期 专家：或与病毒基因差异有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ang_mo_kio_dengue_cluster.jpeg%3Fitok%3DhncIZJmD&q=70)
 
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
+
 > 原文出處：[骨痛热症病例回升 三个黑区集中在宏茂桥一带](https://www.8world.com/singapore/dengue-update-3363246)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -472,6 +474,8 @@ Azalea表示，目前正持续监测相关平台和渠道，截至发送电邮�
 
 “我们不想仅仅活着，而是希望真正活出精彩的人生。”
 
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
+
 > 原文出處：[父亲推脑瘫女儿跑半马 新加坡国际马拉松赛温情冲线](https://www.8world.com/singapore/msian-dad-carried-daughter-with-cerebral-palsy-across-marathon-finish-line-3363096)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -528,6 +532,30 @@ Azalea表示，目前正持续监测相关平台和渠道，截至发送电邮�
 
 
 ---
+## 福布斯百大最具权势女性 高市早苗夺冠
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-11-18t135112z_1328145141_rc2aqoajiteo_rtrmadp_3_apec-summit.jpg%3Fitok%3DVkgqI8S8&q=75)
+
+今年度的《福布斯》全球百大最具权势的女性排行榜出炉，日本首相高市早苗位居榜首，新加坡星展银行总裁陈淑珊再度榜上有名。
+
+在今年的榜单中，排名前四的都是国际政坛的女领导人。其中，欧盟委员会主席冯德莱恩（Ursula von der Leyen）排名第二，意大利总理梅洛尼（Giorgia Meloni）位居第三，墨西哥总统辛鲍姆（Claudia Sheinbaum）排名第四。
+
+企业界排名最高的是花旗集团董事长兼首席执行官弗雷泽（Jane Fraser），排在第五位；超微半导体（AMD）董事长兼首席执行官苏姿丰排名第六。
+
+新加坡今年有两名女性入榜，她们是星展银行总裁陈淑珊和淡马锡新加坡投资组合管理公司总裁方静仪，排名分别为第26名和第63名。陈淑珊也是排名第三高的亚洲女性。
+
+今年上榜的女性来自26个国家，她们的影响力遍及经济总量占全球国内生产总值一半以上的国家。她们所领导的机构营收总额近6万亿美元，雇员超过800万人。
+
+《福布斯》连续23年发布这项排行榜，根据财力、媒体曝光度、实际影响力和影响范围四大指标，对来自政治、金融、科技、媒体与娱乐、商业及慈善六大领域的女性领袖进行评选。
+
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
+
+> 原文出處：[福布斯百大最具权势女性 高市早苗夺冠](https://www.8world.com/world/forbes-women-3363346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 东京今年降雨量破纪录
 
 *2026-12-08*
@@ -535,6 +563,16 @@ Azalea表示，目前正持续监测相关平台和渠道，截至发送电邮�
 日本东京市中心地带今年的降雨量打破纪录。日本气象厅表示，东京市中心今年的降雨量达到2230毫米，创下1875年有记录以来的新高，并刷新1938年的旧纪录。东京的雨季一般在6月，但今年整个夏季，当地频频出现强降雨。单是9月份，降雨量就达到70厘米，比平均水平高出三倍。此外，东京今年也连续37天出现雨天，创下历史纪录。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fistock-691761614.jpg%3Fitok%3DdoARCBSN&q=75)
+
+东京市中心今年降雨量达2230毫米，创1875年有记录以来新高。
+
+东京夏季频现强降雨；9月降雨量达70厘米，是平均水平3倍多。
+
+东京今年也连续37天出现雨天，创历史纪录。
+
+Tokyo's rainfall hits record high this year
+
+Rainfall in central Tokyo has reached 2,230mm this year, the highest since records began in 1875. Heavy rain was frequent in Tokyo over the summer. Rainfall in September hit 70cm, more than three times the average level. Tokyo also recorded 37 consecutive rainy days this year, a historic high.
 
 日本东京市中心地带今年的降雨量打破纪录。
 
@@ -605,6 +643,8 @@ South Korean battery maker LG Energy Solution has resumed operations at 13 of it
 其余两个预计将在完成系统安全检查后，分阶段恢复生产。
 
 公司前天（6日）凌晨侦测到外部网络攻击后，暂停全球所有工厂的生产，并关闭网络系统，以防止损失进一步扩大。
+
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[因网络攻击而停运 LG新能源13厂复工](https://www.8world.com/world/lg-energy-solution-3363291)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -792,6 +832,8 @@ Donald Trump warned that if the federal government shuts down, the United States
 
 当被问及是否知道超速国际把英伟达晶片转运到中国时，泰特回应说，他至今都不清楚此事，没有人对晶片被转运一事提出质疑。
 
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
+
 ![美国司法部长：无证据显示黄仁勋或英伟达犯罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F1796622322-image.jpg%3Fitok%3DT56mOoQF&q=75)
 
 ![涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
@@ -857,36 +899,6 @@ Accenture Americas chief executive Jimmy Etheredge Walsh was fired for failing t
 晶片巨头英伟达首席执行官黄仁勋上个月在被揭露出轨的对象包括公司女高管后，一度辞职。不过，公司董事会上个月23日，同意让他复职。
 
 > 原文出處：[隐瞒与员工私人关系 埃森哲美洲区首席执行官被解雇](https://www.8world.com/world/accenture-3363191)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 日本明年防卫预算或突破10万亿日元 创历史新高
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-11-27t102927z_2020557342_rc2qyiaxjkx0_rtrmadp_3_year-end-2026-photos-ai.jpg%3Fitok%3DP-AySKuc&q=75)
-
-日本举行年度新年军事演习，Ghost Robotics Vision 60四足机器人参与演习。照片摄于2026年1月11日。（图：路透社）
-
-日本明年防卫预算可能首次突破10万亿日元，创历史新高。
-
-增幅来自防卫省8万9000亿日元申请外，政府拟批准未列明金额的“事项要求”项目。
-
-预算重点应对新型作战方式，包括导入拦截无人机、AI指挥辅助和战术AI卫星。
-
-Japan's defence budget next year may top ¥10 trillion for first time, hitting record high
-
-Japan's defence budget for next year could exceed ¥10 trillion for the first time, setting a record high. The increase would come not only from the Defence Ministry's ¥8.9 trillion request, but also from unspecified "items for request" that the government plans to approve. The budget will focus on responding to new forms of warfare, including the introduction of drone interceptors, AI-assisted command support and tactical AI satellites.
-
-日本明年的防卫开支预算可能首次突破10万亿日元或623亿5万500万美元（约820亿新元），创下纪录。
-
-日本《共同社》引述相关人士的消息说，防卫省早前提出约8万9000亿日元的预算申请，但政府也计划批准未列明具体金额的“事项要求”项目，包括实验制作用于导弹制导的战术人工智能卫星等，令总金额增加到超过10万亿日元。
-
-此外，当局还计划增设负责同其他国家开展防卫合作的国际政策局。
-
-报道说，明年的预算案主要用于应对“新型作战方式”，包括配备拦截用无人机、引进辅助自卫队指挥统制的人工智能等；而战术人工智能卫星将分析在太空收集的大量信息，识别目标，并预测行进路线。
-
-> 原文出處：[日本明年防卫预算或突破10万亿日元 创历史新高](https://www.8world.com/world/japan-3363186)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -960,6 +972,8 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 English Premier League
 
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
+
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -973,6 +987,8 @@ English Premier League
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151251z_1468521518_up1emc6169dc8_rtrmadp_3_soccer-italy-laz-ata.jpg%3Fitok%3DnkMmpsJL&q=75)
 
 拉齐奥队门将曼达斯（Christos Mandas）在比赛中对亚特兰大队球员克尔斯托维奇（Nikola Krstovic）犯规，导致球队被判罚点球。照片摄于12月6日。（图：路透社）
+
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[意甲：拉齐奥憾平亚特兰大](https://www.8world.com/sports/serie-a-3362346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1006,6 +1022,8 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 
 这是维斯塔潘第六次在阿布扎比赛道称王，创下纪录，也是他职业生涯的第76场胜利。
 
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
+
 > 原文出處：[F1阿布扎比大奖赛：维斯塔潘夺冠](https://www.8world.com/sports/f1-abu-dhabi-3362336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1019,6 +1037,8 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fap26340656377580.jpg%3Fitok%3DfZjV7uCZ&q=75)
 
 多特蒙德队门将科贝尔（Gregor Kobel）在对垒沙尔克队的比赛中扑球。照片摄于12月6日。（图：美联社）
+
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[德甲：沙尔克不敌多特蒙德](https://www.8world.com/sports/bundesliga-3362331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1088,6 +1108,8 @@ Singapore rower Fu Xuehua won the women's lightweight 500m title at the World Ro
 
 View this post on Instagram
 
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
+
 > 原文出處：[傅雪鏵成为新加坡首位赛艇世界冠军](https://www.8world.com/sports/joan-poh-3361566)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -1113,6 +1135,8 @@ View this post on Instagram
 客场作战的曼彻斯特市队遭布伦特福德以1比1踢和，错失了把与领头羊阿申纳的积分差距缩小到1分的绝佳机会。
 
 English Premier League
+
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[英超：曼联3比1击败考文垂](https://www.8world.com/sports/english-premier-league-3361541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1155,6 +1179,8 @@ Premier League: Tottenham drew 1-1 with Fulham.
 Italian Cup round of 16: Juventus beat Sassuolo 2-1 to advance to the quarter-finals.
 
 尤文图斯在16强赛中，以2比1击退萨索洛，成功打进复赛。
+
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 > 原文出處：[足坛消息：托特纳姆在英超 以1比1踢和富勒姆](https://www.8world.com/sports/epl-itacup-3359941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
