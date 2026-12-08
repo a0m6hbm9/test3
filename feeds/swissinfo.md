@@ -1,33 +1,3 @@
-## 川普：美国政府若停摆　恐被迫从亚洲等地撤走美军
-
-*2026-12-07*
-
-川普：美国政府若停摆 恐被迫从亚洲等地撤走美军
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503600.jpg%3Fver%3D08b6c6c0&q=75)
-
-（法新社华盛顿7日电） 美国总统川普（Donald Trump）今天指出，若国会没能避免联邦政府在耶诞节期间停摆，将被迫撤走驻扎于亚洲和欧洲等地区的美军。 美国国会议员正忙于在11日期限前达成联邦政府经费的协议。
-
-川普于自家社群平台「真实社群」（Truth Social）发文写道：「如果民主党迫使政府关门，我们将被迫从亚洲、欧洲（包括乌克兰与北大西洋公约组织）、非洲及世界其他地区撤出我们的部队。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-他还表示：「除此之外，我们将无法提供任何进一步的对外援助，包括对乌克兰。」
-
-俄罗斯全面侵略乌克兰的战争期间，美国有派驻少数军事顾问到乌国，但并未在当地驻扎部队。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[川普：美国政府若停摆　恐被迫从亚洲等地撤走美军](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%ef%bc%9a%e7%be%8e%e5%9b%bd%e6%94%bf%e5%ba%9c%e8%8b%a5%e5%81%9c%e6%91%86%e3%80%80%e6%81%90%e8%a2%ab%e8%bf%ab%e4%bb%8e%e4%ba%9a%e6%b4%b2%e7%ad%89%e5%9c%b0%e6%92%a4%e8%b5%b0%e7%be%8e%e5%86%9b/92503613)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ## 德国外长呼吁中国 施压普丁来结束俄乌战争
 
 *2026-12-07*

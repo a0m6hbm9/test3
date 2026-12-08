@@ -308,6 +308,16 @@ Manchester United believe the Premier League's refusal to allow them more time t
 
 
 ---
+## VAR dominates narrative in cup final dress rehearsal
+
+*2026-12-07*
+
+All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.
+
+> 原文出處：[VAR dominates narrative in cup final dress rehearsal](https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Former England captain Knight retires from cricket
 
 *2026-12-07*

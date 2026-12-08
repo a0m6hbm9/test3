@@ -1,3 +1,33 @@
+## Home approval spike near Olympic sites could push out low-income locals
+
+*2026-12-08*
+
+New home approvals have more than doubled within 1 kilometre of Brisbane 2032 venues, while homelessness is up 36 per cent.
+
+> 原文出處：[Home approval spike near Olympic sites could push out low-income locals](https://www.abc.net.au/news/2026-12-08/housing-ahead-of-olympics-brisbane-2032/107471750)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## New Banksy graffiti pays tribute to Michael Caine
+
+*2026-12-07*
+
+The simple caricature features a U-shaped nose spray-painted on a brick wall below surveillance cameras and a horizontal line rising slightly in Caine's signature smirk.
+
+> 原文出處：[New Banksy graffiti pays tribute to Michael Caine](https://www.abc.net.au/news/2026-12-08/bansky-unveils-michael-caine-tribute/107473418)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## How a 'small Canberra health service' is informing global drug regulations
+
+*2026-12-07｜Madeleine Rojahn*
+
+Four years since Australia's first drug-checking facility opened, the ACT service says it's struggling to meet demand despite recent success informing international drug regulations.
+
+> 原文出處：[How a 'small Canberra health service' is informing global drug regulations](https://www.abc.net.au/news/2026-12-08/canberra-drug-checking-turning-people-away/107472866)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Community fights cost of living with subsidised groceries and cheap coffee
 
 *2026-12-07｜Aston Brown*
@@ -138,13 +168,13 @@ The Reserve Bank is expected to hold rates steady as it meets for the final time
 
 
 ---
-## Live: Labor senator says Indigenous deaths in custody an 'indictment on all of us'
+## Live: Australian man arrested on suspicion of spying for China
 
 *2026-12-07｜Joshua Boscaini*
 
-Jana Stewart says record First Nations deaths in custody are "incredibly devastating". Follow live.
+The Australian Federal Police says an Australian citizen has been arrested on suspicion of spying for China. Follow live.
 
-> 原文出處：[Live: Labor senator says Indigenous deaths in custody an 'indictment on all of us'](https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Australian man arrested on suspicion of spying for China](https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -215,33 +245,3 @@ The Queensland Fire Department says lithium-ion batteries have caused 280 fires 
 Army reservists deliver 3,000 hampers to Dubbo as charities report more working families looking for help.
 
 > 原文出處：[Thousands of Christmas hampers trucked west as charity demand soars](https://www.abc.net.au/news/2026-12-08/changing-face-of-christmas-hardship/107469334)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## NSW man feared to have Ebola diagnosed with malaria instead
-
-*2026-12-07｜Caitlan Charles and Samuel O'Brien*
-
-A man feared to have Ebola after returning from the Democratic Republic of the Congo has tested negative, but has tested positive for malaria.
-
-> 原文出處：[NSW man feared to have Ebola diagnosed with malaria instead](https://www.abc.net.au/news/2026-12-08/nsw-traveller-suspected-ebola-case-returns-negative-result-nsw/107470164)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Meet Tarlie and Stan, the dogs working to preserve history
-
-*2026-12-07｜Briana Fiore*
-
-Sniffer dogs Tarlie and Stan are being used to save some of Australia's most priceless historical objects before deterioration begins.
-
-> 原文出處：[Meet Tarlie and Stan, the dogs working to preserve history](https://www.abc.net.au/news/2026-12-08/sniffer-dogs-tarlie-and-stan-protect-cultural-artefacts/107469640)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## BOM blames 'quieter' weather, AI for massive website drop-off
-
-*2026-12-07｜Justine Longmore and Warwick Long*
-
-The BOM says calmer weather, and not disappointment with the new online offering, is behind the dramatic visitation drop-off.
-
-> 原文出處：[BOM blames 'quieter' weather, AI for massive website drop-off](https://www.abc.net.au/news/2026-12-08/bureau-of-meteorology-new-website-visits-down-326-million/107457012)｜授權：版權屬澳洲廣播公司（ABC）及公眾

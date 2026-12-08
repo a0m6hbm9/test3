@@ -1,3 +1,147 @@
+## https://vt.tiktok.com/ZSswpcs5F/
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://vt.tiktok.com/ZSswpcs5F/
+
+> 原文出處：[https://vt.tiktok.com/ZSswpcs5F/](https://cofacts.tw/article/2muz1ljqmgqnw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## suhan112245>第一型糖尿
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+suhan112245>第一型糖尿
+
+病3小時
+
++
+
+告訴各位一件事!!拜託不要讓孩
+
+子喝珍奶
+
+為什麼呢?
+
+因為大家都知道我兒子有第一型
+
+糖尿病,有一天他班上去學校比
+
+賽完,好像是家長請大家喝奶
+
+茶,我兒子有事先報備說喝奶
+
+茶,以我過往經驗奶茶會升糖但
+
+是不會到超高也不會降不下來,
+
+結果他中午喝可能下午喝,結果
+
+晚上他血糖吃飯前超級
+
+高!!!!!!打了胰島素下降後:
+
+到了晚上睡覺期間又突然飆升
+
+而且飆升到亂七八糟!!
+
+,
+
+而且半夜補打都下不來,血糖飆
+
+升了八個小時
+
+後來我看了一篇文章了解,珍奶
+
+在我們的胃是無法消化的,喝了
+
+珍奶三個小時照電腦斷層珍珠還
+
+沒有消失!!!!胃液裡面沒有分
+
+解珍珠澱粉的酵素!!!!胃只能
+
+把它磨一磨就推進小腸裡封
+
+小腸才有酵素可以分解
+
++
+
+他就開始散發出葡萄糖透廻物叨壁
+
+進入到你的血液
+
+> 原文出處：[suhan112245>第一型糖尿](https://cofacts.tw/article/iTn3UqIBEY7yIwhpn2pY)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 後來我看了一篇文章了解,珍奶
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+後來我看了一篇文章了解,珍奶
+
+在我們的胃是無法消化的,喝了
+
+珍奶三個小時照電腦斷層珍珠還
+
+沒有消失!!!!胃液裡面沒有分
+
+解珍珠澱粉的酵素!!!!胃只能
+
+把它磨一磨就推進小腸裡,到了
+
+小腸才有酵素可以分解,分解完
+
+他就開始散發出葡萄糖透過腸壁
+
+進入到你的血液9999你吞
+
+下的珍珠最後都會變成你血液的
+
+糖!然後他的血糖就一直延遲飆
+
+升
+
+真的非常可怕!!
+
+> 原文出處：[後來我看了一篇文章了解,珍奶](https://cofacts.tw/article/iDn3UqIBEY7yIwhpn2pX)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/v/1H8fGf9oZ9/
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1H8fGf9oZ9/
+
+> 原文出處：[https://www.facebook.com/share/v/1H8fGf9oZ9/](https://cofacts.tw/article/1vdvwghdzn4x5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/p/1A3CNBNxuy/
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/p/1A3CNBNxuy/
+
+> 原文出處：[https://www.facebook.com/share/p/1A3CNBNxuy/](https://cofacts.tw/article/8w7buauz21dj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 【轉發的】梁傑才，42歲，紐約布魯克林的一名華人廚師，每天在廚房工作11個多小時，養活遠在中國的妻子、75歲的母親和11歲的兒子。感恩節前夜，他下班乘地鐵回家，…
+
+*2026-12-07｜Cofacts 真的假的（社群查核資料）*
+
+【轉發的】梁傑才，42歲，紐約布魯克林的一名華人廚師，每天在廚房工作11個多小時，養活遠在中國的妻子、75歲的母親和11歲的兒子。感恩節前夜，他下班乘地鐵回家，被三名青少年活活打死。他去世當晚，有人在X上寫下"Chinese lives matter"（華人的生命同樣重要），馬斯克回復了一個詞："Yes。"現在，我們把這句話變成行動：請到 everyonelawyer.com 的"華人的生命同樣重要"專題頁面簽名，要求布魯克林檢察官以二級謀殺罪起訴並成年審判17歲涉案者，讓正義不因他是移民、英語不好而打折。簽名只需姓名和郵箱，目標10,000人，計數公開可見；您可以選擇公開姓名，也可以匿名簽名——簽下，就是為他發聲,也是為自己發聲！黑命貴，華命也貴！
+
+专题签名直达链接：https://everyonelawyer.com/topic.html?slug=chinese-lives-matter
+
+> 原文出處：[【轉發的】梁傑才，42歲，紐約布魯克林的一名華人廚師，每天在廚房工作11個多小時，養活遠在中國的妻子、75歲的母親和11歲的兒子。感恩節前夜，他下班乘地鐵回家，…](https://cofacts.tw/article/awhbjh4ihsho)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 【謝謝你賣台灣！】
 
 *2026-12-07｜Cofacts 真的假的（社群查核資料）*
@@ -2071,155 +2215,3 @@ Google Play 的預設購買驗證方法，將由 Google 帳戶密碼改為生物
 17：00返回新竹溫暖的家
 
 > 原文出處：[2/13-14參訪佛光山之旅](https://cofacts.tw/article/yt6smru5w5b)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 📣📣公告開會通知
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-📣📣公告開會通知
-
-大慈山萬緣寺116年1月2日全國大朝山 、舍利展、33觀音巡禮籌備會報通知
-
-會議時間：民國115年11月29日（星期日）早上9:00
-
-會議地點：大慈山萬緣寺原大殿
-
-出席人員：各組堂口職事人員 、各分會會長、副會長 、各分會幹部、組長、領隊、義工等
-
-> 原文出處：[📣📣公告開會通知](https://cofacts.tw/article/3r5dewjphbaps)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 我與弘騰師的因緣：
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-我與弘騰師的因緣：
-
-弘騰師俗家名字林文忠
-
-這兩年才皈依佛門
-
-我兩年前去萬緣寺佛七的時候認識他，當時他還是在家居士身份，沒工作，準遊民（流浪漢），聽說是被萬緣寺的法師看到他在橋墩下夜宿，勸他入寺常住開始修行。
-
-一路三皈五戒、
-
-沙彌戒、（是否有受在家菩薩戒我未查證）而圓滿比丘具足戒（潮音寺三壇大戒）
-
-短短兩年要拼到往生西方淨土。
-
-我每次去佛七都會與他討論佛法學佛心得。
-
-這個筆記本是他整理學佛筆記本，原稿我與張泰傑（智雄）師兄有在一次佛七圓滿日時至大雄三寮房與弘騰師一同校稿法義。
-
-之後弘騰師再重新用新筆記本謄寫定稿。
-
-弘騰師在「在家修行版」中提到遺言，就是勸請念佛助念往生西方，而他自己臨終時就是要靠自己的努力了。（見其中照片）
-
-勸請諸位蓮友善士念佛迴向釋弘騰
-
-慚愧佛弟子觀松（鄭清松）禮敬合什
-
-🙏
-
-阿彌陀佛
-
-> 原文出處：[我與弘騰師的因緣：](https://cofacts.tw/article/3tggr8w3rej3x)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 水陸二十四席介紹
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-水陸二十四席介紹
-
-【上堂十席】
-
-奉請宇宙中的聖者，惟第十席是『僧俗俱列』
-
-第一席 諸佛
-
-第二席 法寶
-
-第三席 菩薩
-
-第四席 緣覺
-
-第五席 阿羅漢
-
-第六席 諸宗祖師
-
-第七席 神仙
-
-第八席 諸天
-
-第九席 護法
-
-第十席 弘揚水陸者
-
-【下堂十四席】
-
-奉請六道一切眾生
-
-第十一席 天眾
-
-第十二席 福德諸神、家庭香火
-
-第十三席 歷代君臣儒宗、未得道果僧尼
-
-第十四席 各行各業、祖宗親眷冤親債主
-
-第十五席 阿修羅道
-
-第十六席 諸餓鬼眾
-
-第十七席 閰摩羅眾
-
-第十八席 諸大地獄幽冥眾
-
-第十九席 畜牲道
-
-第二十席 中陰身眾生
-
-第二十一席 城隍列廟守護諸神
-
-第二十二席 地基主地靈公、灶神
-
-第二十三席 先遠歷代昭穆宗親、無祀孤魂眾
-
-第二十四席 度亡亡靈
-
-> 原文出處：[水陸二十四席介紹](https://cofacts.tw/article/g7cee9c5l4ev)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1C713X3vDC/
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1C713X3vDC/
-
-> 原文出處：[https://www.facebook.com/share/v/1C713X3vDC/](https://cofacts.tw/article/1i5c8tf28w603)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1HXKkktoML/?mibextid=wwXIfr
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1HXKkktoML/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/v/1HXKkktoML/?mibextid=wwXIfr](https://cofacts.tw/article/2u4mv53skphie)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.businesstoday.com.tw/article/category/183029/post/202209080010/?utm_…
-
-*2026-12-06｜Cofacts 真的假的（社群查核資料）*
-
-https://www.businesstoday.com.tw/article/category/183029/post/202209080010/?utm_source=FB&utm_medium=article&utm_campaign=261205&fbclid=IwRlRTSAWCv8hleHRuA2FlbQIxMQBwZG9mBWZkaWQWUTnWbPj5nneFf0bUC4CPIScN4RAE2nNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR87Gt-1DrcgcKwHMP3g_cGeR0cr1DEXsyNZNE3cLEY346U3I8wEyPsOLQlGdQ_aem_EjUjFc6kbo9ASMZZ5IiOBg
-
-> 原文出處：[https://www.businesstoday.com.tw/article/category/183029/post/202209080010/?utm_…](https://cofacts.tw/article/1m09jj8t73xd8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

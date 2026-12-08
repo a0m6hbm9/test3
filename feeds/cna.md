@@ -312,6 +312,172 @@
 
 
 ---
+## AI族群承壓　法人：台股關注輝達事件後續發展 | 證券 | 中央社 CNA
+
+*2026-12-08*
+
+![台股示意圖。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1152x768_wmky_950662416453_c20250602000070.jpg&q=75)
+
+（中央社記者 張建中 台北8日電）輝達遞延提交季報，執行長黃仁勳近日要再回美國國會接受更多詢問，AI族群承壓，美股主要指數全面收跌，費半指數下挫3.96%，台積電ADR下跌4.91%，台指期夜盤下跌377點。法人表示，輝達事件後續發展是市場關注重點。
+
+人工智慧（AI）晶片龍頭輝達（NVIDIA）遞延提交季報，並傳出重查台灣特定供應產品出貨，黃仁勳預計10日將出席美國聯邦眾議院情報委員會機密閉門聽證會，輝達股價持續走弱，下跌5.72%，連帶影響AI族群表現。
+
+超微（AMD）下跌4.98%，Anthropic下挫逾8%，美超微電腦（Super Micro Computer）下跌5.91%，台積電美國存託憑證（ADR）下跌4.91%。特斯拉（Tesla）宣布終止與太空探索科技（SpaceX）合併談判，特斯拉大跌逾10%，SpaceX下跌2.89%。
+
+美股主要指數全面收跌，道瓊工業指數下跌340.18點，跌幅0.67%，標準普爾500指數下跌74.53點，跌幅1.02%；那斯達克指數下跌360.74點，跌幅1.49%，費城半導體指數下跌370.64點，跌幅3.96%。
+
+台股7日大跌2077.18點，創史上收盤第4大跌點，一舉失守月線約40445點、年線39977點及4萬點關卡，收在38886.28點。
+
+法人表示，輝達（NVIDIA）季報提交情況及黃仁勳出席眾議院情報委員會機密閉門聽證會表現等，將持續牽動AI族群，是市場關注焦點。此外，聯邦準備理事會（Fed）貨幣政策會議結果也是投資人關心重點。（編輯：張均懋）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[AI族群承壓　法人：台股關注輝達事件後續發展 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080013.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 德國薩克森安哈特邦長選舉登場　主流政黨合作阻極右翼AfD | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社記者 林尚縈 柏林8日專電）德國東部薩克森安哈特邦議會今天將選舉新任邦長，為阻止極右翼另類選擇黨（AfD）首度取得邦級政權，社民黨昨天撤回候選人，與綠黨共同支持基民盟候選人。然而，即使再獲左派黨支持，4黨合計席次也僅與另類選擇黨相當。
+
+德國薩克森安哈特邦（Saxony-Anhalt）議會今天將舉行備受全國矚目的邦長選舉，基民盟（CDU）昨天確認推派現任邦內政部長茨尚（Tamara Zieschang）競選邦長。社民黨（SPD）隨後撤回原先與綠黨（Greens）共同推出的候選人格林班內（Petra Grimm-Benne），兩黨轉支持茨尚。
+
+左派黨（Die Linke）候選人馮安格恩（Eva von Angern）仍將參加首輪投票，但已排除參加第三輪投票，左派黨也未排除在第三輪投票支持基民盟候選人的可能性。
+
+德國主流政黨長期拒絕與另類選擇黨合作，形成政治「防火牆」。基民盟秘書長霍珀曼（Franziska Hoppermann）近日警告，黨籍議員若公開支持另類選擇黨候選人或明確協助其當選邦長，就不應繼續留在黨內。
+
+然而，跨黨合作仍難化解議會席次僵局。薩克森安哈特邦今年9月舉行邦議會選舉，另類選擇黨以43.8%得票率拿下83席中的39席，成為議會最大黨。基民盟、社民黨、綠黨及左派黨合計39席，另有5席由莎拉瓦根克內希特聯盟（BSW）掌握。
+
+根據薩克森安哈特邦憲法，邦長選舉前兩輪投票須獲全體議員過半數支持，即至少42票。若兩輪均未能選出邦長，且議會未通過提前改選決議，將進入第三輪投票，屆時僅須取得有效票過半即可當選，棄權票不列入計算。
+
+莎拉瓦根克內希特聯盟昨天重申將維持棄權立場。若該黨5名議員在第三輪全數棄權，即使其餘4黨一致支持茨尚，也只能與另類選擇黨候選人席格蒙德（Ulrich Siegmund）打成39票平手。此時，茨尚陣營只要再有1人棄權，席格蒙德便可能當選。
+
+若席格蒙德當選，將是另類選擇黨自2013年創黨以來，首度取得邦級執政權，由於該黨薩克森安哈特邦黨部已被當地憲法保護局認定為極右翼組織，且長期被視為親俄中等國，外界擔憂，若另類選擇黨取得邦級執政權，有機會接觸及外洩敏感情報，引發國安疑慮。
+
+對此，德國聯邦內政部長多布林特（Alexander Dobrindt）4日表示，德國安全機關已為另類選擇黨可能取得邦級政權做好準備，未來將依「知情必要性原則」，僅在執行任務確有需要的情況下共享情報，以保護涉及國安的敏感資訊。（編輯：田瑞華）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[德國薩克森安哈特邦長選舉登場　主流政黨合作阻極右翼AfD | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080014.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 台灣紀錄片影展匈牙利登場  聚焦多元議題獲熱烈迴響 | 生活 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社記者 劉郁葶 布拉格7日專電）「台灣紀錄片影展」（Taiwan Dox）近日在布達佩斯登場，精選5部台灣紀錄片，並以「造山者」擔綱開幕片，現場滿座，觀眾反應熱烈。本屆影展呈現台灣科技發展、歷史記憶、原住民文化、性別認同與威權歷史等題材，勾勒台灣豐富的社會面貌。
+
+第10屆「台灣紀錄片影展」（Taiwan Dox）4日至5日在匈牙利布達佩斯Corvin電影院舉行。今年影展擴大辦理，首度在布達佩斯主要地鐵站與公共交通樞紐刊登廣告。
+
+主辦單位表示，今年適逢影展10週年，放映作品以過去與現在的連結、生存與重新出發，以及個人與集體認同為主軸，帶領匈牙利觀眾認識台灣的歷史經驗、文化傳承與當代社會議題。除了放映紀錄片，影展也舉辦映後座談，邀請影評人與專家與談，促進台匈文化交流與深度對話。
+
+Taiwan Dox以蕭菊貞執導的「造山者」（A Chip Odyssey）作為開幕片。這部片記錄台灣半導體產業的發展歷程，呈現台灣如何成為全球晶片製造與人工智慧產業的重要基地。開幕當晚近300個座位座無虛席，部分觀眾因影廳客滿而未能入場，反應空前熱烈。
+
+駐匈牙利代表王翼龍致詞表示，「造山者」不僅記錄台灣半導體產業從無到有、躋身全球領先地位的歷程，更展現台灣人民面對挑戰的堅毅精神與社會韌性。
+
+映後交流酒會上，多位與會人士肯定台灣發展高科技產業的前瞻眼光，並就科技成就背後的人文精神、人才培育，以及如何兼顧工業發展與環境永續等議題熱烈交換意見，展現匈牙利各界對台灣發展經驗的高度興趣。
+
+本屆另放映4部紀錄片，包含吳璠執導的「刺水」（Piercing Water），以蘭嶼達悟族兩名年輕人的故事，探討文化傳承、成長與創傷；以及林羿綺執導的「島上有聲，霧裡有人，夢中有神」（Island, Fog, God of Dreams），透過馬祖家族4代女性的記憶，呈現戰爭威脅與軍事統治留下的世代創傷。
+
+另外也放映陳冠君執導的「一生二命」（Second Round），記錄跨性別男性Birdy追尋自我認同的歷程；以及盧元奇執導的「傳奇女伶高菊花」（La Paloma）以歌手寶娜娜的生命故事及解密檔案，重現白色恐怖時期的政治迫害與家族沉痛記憶。
+
+王翼龍另接受影展主辦單位專訪，分享影展在匈牙利深耕10年的意義，以及透過電影深化台匈交流與相互理解的重要性。
+
+Taiwan Dox自2015年創辦以來，10年間已向匈牙利觀眾放映56部台灣紀錄片，逐步成為台灣紀錄片走向匈牙利觀眾的重要文化交流平台。
+
+本屆影展藉由擴大規模及強化宣傳，讓匈牙利民眾從台灣的科技成就進一步認識背後的人文價值與社會韌性，提升台灣在匈牙利的能見度。（編輯：韋樞）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[台灣紀錄片影展匈牙利登場  聚焦多元議題獲熱烈迴響 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612080012.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 中國移民廚師命案紐約開庭　涉案青少年面臨謀殺與過失殺人等罪 | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+（中央社記者 廖漢原 華盛頓7日專電）中國移民廚師梁傑財在紐約地鐵站遭青少年攻擊死亡案，今天在紐約布魯克林家庭法院首次開庭，涉案的其中2名青少年被以謀殺與過失殺人等重罪起訴。
+
+梁傑財11月25日深夜在紐約布魯克林一處地鐵站遭3名青少年暴力攻擊，數日後身亡，涉案的13歲男性與15歲女性青少年，7日首次在布魯克林家庭法院出庭應訊。數十名亞裔人士在開庭期間於法庭外手持標語要求法律主持公道。
+
+13歲青少年涉嫌暴力襲擊梁傑財時為12歲，被控2項二級謀殺罪與1項過失殺人罪。15歲的少女被控1項意圖攻擊罪、1項盜用服務罪（未支付車資）與1項三級威脅罪。
+
+大陪審團另案處理另一名涉案的17歲青少年，起訴罪名包括謀殺、過失殺人和攻擊。
+
+布魯克林地區檢察官龔薩雷茲（Eric Gonzalez）指出，涉案的17歲青少年預計14日出庭審訊，這部分案件將在成人法庭審理。
+
+美國媒體早前報導已提及涉案青少年姓名，由於3人在案發期間在法律上均屬未成年，警方調查文件未寫明姓名。
+
+有線電視新聞網（CNN）報導，檢察官指出，尚未排除以仇恨犯罪罪名起訴的可能。這起暴力事件在紐約及全美掀起亞裔美國人遭暴力攻擊必須維護公理正義的聲浪。
+
+案件涉及敏感的美國多元族裔關係，有人在change.org網站發起訴願，指承審梁案的紐約州最高法院法官華克（Craig Walker）不適任，要求更換。發起人引用媒體公開報導認為，華克過去處理青少年案件的談話，顯示他不適合擔任承審法官。（編輯：唐聲揚）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中國移民廚師命案紐約開庭　涉案青少年面臨謀殺與過失殺人等罪 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080011.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 早安世界》116年軍公教通案調薪4%　職位愈基層調幅愈高 | 生活 | 中央社 CNA
 
 *2026-12-08*
@@ -357,46 +523,6 @@
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[早安世界》116年軍公教通案調薪4%　職位愈基層調幅愈高 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612085001.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 中國移民廚師命案紐約開庭　涉案青少年面臨謀殺與過失殺人等罪 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社記者 廖漢原 華盛頓7日專電）中國移民廚師梁傑財在紐約地鐵站遭青少年攻擊死亡案，今天在紐約布魯克林家庭法院首次開庭，涉案的其中2名青少年被以謀殺與過失殺人等重罪起訴。
-
-梁傑財11月25日深夜在紐約布魯克林一處地鐵站遭3名青少年暴力攻擊，數日後身亡，涉案的13歲男性與15歲女性青少年，7日首次在布魯克林家庭法院出庭應訊。數十名亞裔人士在開庭期間於法庭外手持標語要求法律主持公道。
-
-13歲青少年涉嫌暴力襲擊梁傑財時為12歲，被控2項二級謀殺罪與1項過失殺人罪。15歲的少女被控1項意圖攻擊罪、1項盜用服務罪（未支付車資）與1項三級威脅罪。
-
-大陪審團另案處理另一名涉案的17歲青少年，起訴罪名包括謀殺、過失殺人和攻擊。
-
-布魯克林地區檢察官龔薩雷茲（Eric Gonzalez）指出，涉案的17歲青少年預計14日出庭審訊，這部分案件將在成人法庭審理。
-
-美國媒體早前報導已提及涉案青少年姓名，由於3人在案發期間在法律上均屬未成年，警方調查文件未寫明姓名。
-
-有線電視新聞網（CNN）報導，檢察官指出，尚未排除以仇恨犯罪罪名起訴的可能。這起暴力事件在紐約及全美掀起亞裔美國人遭暴力攻擊必須維護公理正義的聲浪。
-
-案件涉及敏感的美國多元族裔關係，有人在change.org網站發起訴願，指承審梁案的紐約州最高法院法官華克（Craig Walker）不適任，要求更換。發起人引用媒體公開報導認為，華克過去處理青少年案件的談話，顯示他不適合擔任承審法官。（編輯：唐聲揚）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[中國移民廚師命案紐約開庭　涉案青少年面臨謀殺與過失殺人等罪 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080011.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -509,140 +635,6 @@ AI疑慮揮之不去 美股多開低那指跌逾1%
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[中東地區供應持續回升　國際油價下滑 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080008.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-川普稱美國政府若停擺 恐被迫從亞洲等地撤走美軍
-
-![美國總統川普7日指出，若國會沒能避免聯邦政府在耶誕節期間停擺，將被迫撤走駐紮於亞洲和歐洲等地區的美軍。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F2000x1336_wmky_224741622299_0.jpg&q=75)
-
-美國總統川普7日指出，若國會沒能避免聯邦政府在耶誕節期間停擺，將被迫撤走駐紮於亞洲和歐洲等地區的美軍。（中央社檔案照片）
-
-（中央社華盛頓7日綜合外電報導）美國總統川普（Donald Trump）今天指出，若國會沒能避免聯邦政府在耶誕節期間停擺，將被迫撤走駐紮於亞洲和歐洲等地區的美軍。
-
-法新社報導，美國國會議員正忙於在11日期限前達成聯邦政府經費的協議。
-
-川普於自家社群平台「真實社群」（Truth Social）發文寫道：「如果民主黨迫使政府關門，我們將被迫從亞洲、歐洲（包括烏克蘭與北大西洋公約組織）、非洲及世界其他地區撤出我們的部隊。」
-
-他還表示：「除此之外，我們將無法提供任何進一步的對外援助，包括對烏克蘭。」
-
-俄羅斯全面侵略烏克蘭的戰爭期間，美國有派駐少數軍事顧問到烏國，但並未在當地駐紮部隊。（編譯：）1151208
-
-川普力推1.5兆國防預算 赫格塞斯籲國會支持
-
-回顧》川普稱若民主黨贏得國會多數席次 他將變成「否決先生」
-
-回顧》美國期中選舉民主黨大勝 川普：接受結果願合作
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 范斯：美方告訴黃仁勳他未受調查 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-![美國副總統范斯。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1280x854_wmkn_408217629770_0.jpg&q=75)
-
-（中央社華盛頓7日綜合外電報導）美國副總統范斯（JD Vance）今天表示，美國政府告訴晶片巨擘輝達（NVIDIA）執行長黃仁勳他並未受到調查。
-
-路透社報導，范斯在華府告訴媒體：「我們對黃仁勳說的是他並未受到調查，因為事實上他就是沒有。黃仁勳目前沒有受到調查，先前也沒有。」
-
-范斯表示，針對輝達的公開聽證會引發外界對先進半導體的合理疑慮。
-
-他說：「我會鼓勵國會非常認真地看待強化出口管制一事。」
-
-黃仁勳上週接受聯邦眾議院兩個委員會閉門詢問，之後出席聯邦參議院銀行委員會公開聽證會，預定將於10日向聯邦眾議院情報委員會閉門作證。（編譯：）1151208
-
-美司法部長不排除約談黃仁勳 稱由檢察官決定
-
-黃仁勳稱范斯曾致電 轉達政府願就回任執行長向董事會提供保證
-
-回顧》黃仁勳眾院作證逐字稿重點一次看 坦承存在晶片走私轉運
-
-輝達法務長眾院作證逐字稿出爐 稱不知黃仁勳在想什麼
-
-輝達投資人提訴訟 控董事會讓黃仁勳回鍋違反職責
-
-「七夜怪談西洋篇」童星長大成美眾院法律顧問 閉門質詢黃仁勳
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[范斯：美方告訴黃仁勳他未受調查 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 輝達投資人提訴訟　控董事會讓黃仁勳回鍋違反職責 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-![輝達一名投資人向公司董事會提訴訟，稱在有消息披露黃仁勳與據報被美國官員懷疑是中國情報人員的女子黃樂發生婚外情後，他們仍恢復其執行長職務，此舉違反董事職責。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1365x768_wmky_382755098361_c20250327000002.jpg&q=75)
-
-（中央社多佛7日綜合外電報導）晶片巨擘輝達一名投資人向公司董事會提訴訟，稱在有消息披露黃仁勳與據報被美國官員懷疑是中國情報人員的女子黃樂發生婚外情後，他們仍恢復其執行長職務，此舉違反董事職責。
-
-彭博（Bloomberg News）報導，該訴訟案於4日向德拉瓦州衡平法院提起，這是黃仁勳上週在美國國會作證並坦承知道輝達（NVIDIA）人工智慧（AI）處理器被走私至中國後所出現的首起訴訟。
-
-訴狀指稱，輝達董事會不應屈服於美國總統川普（Donald Trump）的壓力，在黃仁勳辭去執行長等職務僅11天後就讓他復職。
-
-投資人簡尼斯（Rob Jennis）的律師在訴狀中表示：「輝達董事會做出復職決定依據一位總統的個人背書，而這位總統自己也承認對有關黃樂的情報知之甚少，且如果出現新事證，他可能撤回支持。」
-
-訴狀還寫道：「董事們知道這種背書不能替代他們自己的調查，但他們還是恢復了黃仁勳的職務。」
-
-輝達發言人暫時沒有回覆置評請求，該公司曾於4日指出，外部律師事務所對於黃仁勳及其與黃樂關係的調查仍在進行中。
-
-訴狀還宣稱，輝達11名董事中至少有一半無法獨立於黃仁勳行事，黃仁勳本人也是董事之一，每位董事都投票支持他復職，證明董事會是在按照他的指示行事。（編輯：陳彥鈞）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[輝達投資人提訴訟　控董事會讓黃仁勳回鍋違反職責 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612083002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -918,6 +910,140 @@ AI疑慮揮之不去 美股多開低那指跌逾1%
 
 
 ---
+## 川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍 | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+川普稱美國政府若停擺 恐被迫從亞洲等地撤走美軍
+
+![美國總統川普7日指出，若國會沒能避免聯邦政府在耶誕節期間停擺，將被迫撤走駐紮於亞洲和歐洲等地區的美軍。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F2000x1336_wmky_224741622299_0.jpg&q=75)
+
+美國總統川普7日指出，若國會沒能避免聯邦政府在耶誕節期間停擺，將被迫撤走駐紮於亞洲和歐洲等地區的美軍。（中央社檔案照片）
+
+（中央社華盛頓7日綜合外電報導）美國總統川普（Donald Trump）今天指出，若國會沒能避免聯邦政府在耶誕節期間停擺，將被迫撤走駐紮於亞洲和歐洲等地區的美軍。
+
+法新社報導，美國國會議員正忙於在11日期限前達成聯邦政府經費的協議。
+
+川普於自家社群平台「真實社群」（Truth Social）發文寫道：「如果民主黨迫使政府關門，我們將被迫從亞洲、歐洲（包括烏克蘭與北大西洋公約組織）、非洲及世界其他地區撤出我們的部隊。」
+
+他還表示：「除此之外，我們將無法提供任何進一步的對外援助，包括對烏克蘭。」
+
+俄羅斯全面侵略烏克蘭的戰爭期間，美國有派駐少數軍事顧問到烏國，但並未在當地駐紮部隊。（編譯：）1151208
+
+川普力推1.5兆國防預算 赫格塞斯籲國會支持
+
+回顧》川普稱若民主黨贏得國會多數席次 他將變成「否決先生」
+
+回顧》美國期中選舉民主黨大勝 川普：接受結果願合作
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080007.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 范斯：美方告訴黃仁勳他未受調查 | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+![美國副總統范斯。（路透社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1280x854_wmkn_408217629770_0.jpg&q=75)
+
+（中央社華盛頓7日綜合外電報導）美國副總統范斯（JD Vance）今天表示，美國政府告訴晶片巨擘輝達（NVIDIA）執行長黃仁勳他並未受到調查。
+
+路透社報導，范斯在華府告訴媒體：「我們對黃仁勳說的是他並未受到調查，因為事實上他就是沒有。黃仁勳目前沒有受到調查，先前也沒有。」
+
+范斯表示，針對輝達的公開聽證會引發外界對先進半導體的合理疑慮。
+
+他說：「我會鼓勵國會非常認真地看待強化出口管制一事。」
+
+黃仁勳上週接受聯邦眾議院兩個委員會閉門詢問，之後出席聯邦參議院銀行委員會公開聽證會，預定將於10日向聯邦眾議院情報委員會閉門作證。（編譯：）1151208
+
+美司法部長不排除約談黃仁勳 稱由檢察官決定
+
+黃仁勳稱范斯曾致電 轉達政府願就回任執行長向董事會提供保證
+
+回顧》黃仁勳眾院作證逐字稿重點一次看 坦承存在晶片走私轉運
+
+輝達法務長眾院作證逐字稿出爐 稱不知黃仁勳在想什麼
+
+輝達投資人提訴訟 控董事會讓黃仁勳回鍋違反職責
+
+「七夜怪談西洋篇」童星長大成美眾院法律顧問 閉門質詢黃仁勳
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[范斯：美方告訴黃仁勳他未受調查 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 輝達投資人提訴訟　控董事會讓黃仁勳回鍋違反職責 | 國際 | 中央社 CNA
+
+*2026-12-08*
+
+![輝達一名投資人向公司董事會提訴訟，稱在有消息披露黃仁勳與據報被美國官員懷疑是中國情報人員的女子黃樂發生婚外情後，他們仍恢復其執行長職務，此舉違反董事職責。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1365x768_wmky_382755098361_c20250327000002.jpg&q=75)
+
+（中央社多佛7日綜合外電報導）晶片巨擘輝達一名投資人向公司董事會提訴訟，稱在有消息披露黃仁勳與據報被美國官員懷疑是中國情報人員的女子黃樂發生婚外情後，他們仍恢復其執行長職務，此舉違反董事職責。
+
+彭博（Bloomberg News）報導，該訴訟案於4日向德拉瓦州衡平法院提起，這是黃仁勳上週在美國國會作證並坦承知道輝達（NVIDIA）人工智慧（AI）處理器被走私至中國後所出現的首起訴訟。
+
+訴狀指稱，輝達董事會不應屈服於美國總統川普（Donald Trump）的壓力，在黃仁勳辭去執行長等職務僅11天後就讓他復職。
+
+投資人簡尼斯（Rob Jennis）的律師在訴狀中表示：「輝達董事會做出復職決定依據一位總統的個人背書，而這位總統自己也承認對有關黃樂的情報知之甚少，且如果出現新事證，他可能撤回支持。」
+
+訴狀還寫道：「董事們知道這種背書不能替代他們自己的調查，但他們還是恢復了黃仁勳的職務。」
+
+輝達發言人暫時沒有回覆置評請求，該公司曾於4日指出，外部律師事務所對於黃仁勳及其與黃樂關係的調查仍在進行中。
+
+訴狀還宣稱，輝達11名董事中至少有一半無法獨立於黃仁勳行事，黃仁勳本人也是董事之一，每位董事都投票支持他復職，證明董事會是在按照他的指示行事。（編輯：陳彥鈞）1151208
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[輝達投資人提訴訟　控董事會讓黃仁勳回鍋違反職責 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612083002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 墨西哥2027年調漲最低工資10.5%　來到1萬588披索 | 國際 | 中央社 CNA
 
 *2026-12-08*
@@ -1029,42 +1155,6 @@ AI疑慮揮之不去 美股多開低那指跌逾1%
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[「七夜怪談西洋篇」童星長大成美眾院法律顧問　閉門質詢黃仁勳 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070301.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 德外長籲中國施壓普丁結束俄烏戰爭　稱歐洲準備好捍衛對中貿易 | 國際 | 中央社 CNA
-
-*2026-12-07*
-
-（中央社北京7日綜合外電報導）德國外交部長瓦德福今天在北京呼籲中國運用對俄羅斯總統普丁的影響力，來推動俄烏戰爭結束。他還表示，歐洲與中國的貿易失衡「無法繼續下去」，歐洲已準備好捍衛自身利益。
-
-法新社報導，瓦德福（Johann Wadephul）在與中國外長及其他官員會談後告訴媒體記者：「俄羅斯能否繼續這場戰爭，中國具有影響力，因此中國必須向普丁（Vladimir Putin）表明清楚，他的這場非法侵略戰爭不會得逞。」
-
-瓦德福進一步直言：「若有人支持普丁的行動，又宣稱立場中立，會令人非常難以相信。」
-
-至於和俄羅斯的和談前景，瓦德福表示：「過去幾天普丁展現我們再熟悉不過的模式：設法迴避談判，並一再提出新要求。他並不想認真談判。」
-
-針對歐中貿易議題，瓦德福說：「中國知道我們注意到貿易失衡，而對於歐洲市場而言，這種情況無法長久持續下去。」
-
-瓦德福透露，他已告訴中國商務部長王文濤，歐洲不會躲拒和中國競爭，「但競爭必須以透明且公平的規則為基礎，適用於所有人」。（編譯： 張正芊 ）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[德外長籲中國施壓普丁結束俄烏戰爭　稱歐洲準備好捍衛對中貿易 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612070300.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1956,36 +2046,6 @@ AI交易再承壓 美國股市收低、費半指數下挫近4%
 
 
 ---
-## AI資料中心需求成長　智邦11月營收創高年增106% | 證券 | 中央社 CNA
-
-*2026-12-07*
-
-![網通廠智邦科技公布自結11月合併營收新台幣465.98億元，創歷史新高，較去年同期增加約106.61%，連4個月都超過400億元；前11月合併營收3776.63億元，年增69.95%；圖為智邦總經理李訓德。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F1200x900_wmky_599935247472_202512190151000000.jpg&q=75)
-
-（中央社記者 潘智義 台北7日電）AI資料中心需求持續成長，網通廠智邦科技今天公布自結11月合併營收新台幣465.98億元，創歷史新高，較去年同期增加約106.61%，連4個月都超過400億元；前11月合併營收3776.63億元，年增69.95%。
-
-智邦科技先前法說會指出，看好光引擎與光收發模組（CPO）、近封裝光學（NPO）並存，透過AI系統級整合、高密度機櫃與系統設計電源、散熱與驗證及AI資料中心需求持續成長。除800G交換器之外，1.6T交換器明年也可望放量。
-
-智邦日前發布重大訊息，現金增資發行普通股1000萬股，每股面額10元，發行總面額1億元，現金增資每股發行價格訂為1217元，公開銷售方式及股數為此次發行新股總數10%，計100萬股，對外公開承銷。（編輯：楊蘭軒）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[AI資料中心需求成長　智邦11月營收創高年增106% | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612070244.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
 ## 輝達微軟OpenAI結盟　推動AI代理資料互通 | 科技 | 中央社 CNA
 
 *2026-12-08*
@@ -2607,48 +2667,6 @@ AI新創MirWork創辦人謝凱文則認為，開放與封閉模型各有優勢�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[衛福部9日開會　了解空審中心救護協調官勞保爭議 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070256.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 未來一週2波東北季風接力　8日午後北、東部轉雨 | 生活 | 中央社 CNA
-
-*2026-12-07*
-
-![氣象署表示，8日午後鋒面接近，9日起至12日受鋒面及東北季風接力影響，北部、東半部有雨降溫。圖為民眾在台北市區街頭穿著外套、長袖衣物或短褲等不同服裝。（中央社檔案照片）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261207%2F2000x1332_wmky_51692881873417_202611180232000000.jpg&q=75)
-
-（中央社記者 張雄風 台北7日電）氣象署表示，明天午後鋒面接近，9日起至12日受鋒面及東北季風接力影響，北部、東半部有雨降溫；14日至16日下一波東北季風影響，且冷空氣較強，北部低溫下探至攝氏16度。
-
-中央氣象署預報員賴欣國告訴中央社記者，明天中午後鋒面接近，北部、東半部及恆春半島轉為局部短暫雨，其他地區多雲到晴；西半部高溫約31至33度、東半部28至29度，要注意日夜溫差大。
-
-賴欣國提醒，明天金門、馬祖地區清晨易有局部霧或低雲，影響能見度。
-
-賴欣國表示，9日、10日鋒面通過及東北季風增強，加上中高層水氣移入影響，是未來一週降雨範圍最廣的2天，除南部地區為多雲到晴外，其餘地區皆有局部短暫陣雨；其中基隆北海岸、大台北山區及東北部地區留意局部較大雨勢。
-
-賴欣國說，11日、12日受東北季風影響，北部及花東地區、恆春半島有局部短暫雨，中南部平地轉為多雲到晴；其中基隆北海岸及東北部地區有短暫陣雨，並有局部大雨發生。
-
-賴欣國提到，13日東北季風減弱並轉偏東風，北部、東北部有局部短暫雨；14日至16日下一波東北季風影響，迎風面北部、東半部及恆春半島為局部短暫雨。
-
-氣溫方面，賴欣國指出，9日東北季風增強、白天氣溫略降；10日至12日東北季風影響感受偏涼，中部以北高溫約22、23度，南部約26至28度；低溫部分，中部以北及宜蘭約17至20度，南部約20至22度。
-
-賴欣國說，13日白天略為回溫，但14日起下一波東北季風增強，且冷空氣強度較強，北台灣高溫降至約20度，夜晚清晨低溫約16度；中部高溫約24至26度、低溫約18度；南部高溫約26至28度、低溫約20度。（編輯：李亨山）1151207
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[未來一週2波東北季風接力　8日午後北、東部轉雨 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/202612070225.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

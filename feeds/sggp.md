@@ -110,6 +110,20 @@
 
 
 ---
+## 越南驻俄罗斯大使邓明魁：推动越俄议会合作走深走实
+
+*2026-12-08*
+
+据越通社报道，应俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏和夫人将率领越南高级代表团于12月10日至13日对俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[越南驻俄罗斯大使邓明魁：推动越俄议会合作走深走实](https://cn.sggp.org.vn/越南驻俄罗斯大使邓明魁推动越俄议会合作走深走实-post147365.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 拓展越南与塔吉克斯坦之间的发展潜力
 
 *2026-12-08*
@@ -163,20 +177,6 @@
 党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[推动越塔关系迈上新高度](https://cn.sggp.org.vn/推动越塔关系迈上新高度-post147352.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 党中央总书记、国家主席苏林会见新加坡国会议长谢健平
-
-*2026-12-07*
-
-据越通社报道，12月7日，党中央总书记、国家主席苏林在河内会见正在对越南进行正式访问的新加坡国会议长谢健平。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[党中央总书记、国家主席苏林会见新加坡国会议长谢健平](https://cn.sggp.org.vn/党中央总书记国家主席苏林会见新加坡国会议长谢健平-post147375.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -250,6 +250,20 @@
 
 
 ---
+## 党中央总书记、国家主席苏林会见新加坡国会议长谢健平
+
+*2026-12-07*
+
+据越通社报道，12月7日，党中央总书记、国家主席苏林在河内会见正在对越南进行正式访问的新加坡国会议长谢健平。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[党中央总书记、国家主席苏林会见新加坡国会议长谢健平](https://cn.sggp.org.vn/党中央总书记国家主席苏林会见新加坡国会议长谢健平-post147375.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 越南查鱼力争2027年出口额达24亿美元
 
 *2026-12-07*
@@ -289,20 +303,6 @@
 300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
 
 > 原文出處：[人类活动导致的气候变化让厄尔尼诺更强](https://cn.sggp.org.vn/人类活动导致的气候变化让厄尔尼诺更强-post147372.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 公布2026年胡志明市旅游奖
-
-*2026-12-07*
-
-12月7日，胡志明市旅游厅举行新闻发布会，公布2026年胡志明市旅游奖——Vibrant Awards 2026。这是一项每年举办的旅游行业专业奖项，旨在表彰为胡志明市旅游业作出切实贡献的组织、企业、个人、旅游目的地、产品、服务及传媒单位。
-
-![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
-
-2026年前11月越南工业生产增长13% 动力来自加工制造业
-
-> 原文出處：[公布2026年胡志明市旅游奖](https://cn.sggp.org.vn/公布2026年胡志明市旅游奖-post147373.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -418,6 +418,20 @@
 
 
 ---
+## 公布2026年胡志明市旅游奖
+
+*2026-12-07*
+
+12月7日，胡志明市旅游厅举行新闻发布会，公布2026年胡志明市旅游奖——Vibrant Awards 2026。这是一项每年举办的旅游行业专业奖项，旨在表彰为胡志明市旅游业作出切实贡献的组织、企业、个人、旅游目的地、产品、服务及传媒单位。
+
+![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+
+2026年前11月越南工业生产增长13% 动力来自加工制造业
+
+> 原文出處：[公布2026年胡志明市旅游奖](https://cn.sggp.org.vn/公布2026年胡志明市旅游奖-post147373.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 向困难家庭移交“大团结屋”
 
 *2026-12-07*
@@ -485,20 +499,6 @@
 300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
 
 > 原文出處：[北部87个气象站中有39个录得破纪录高温](https://cn.sggp.org.vn/北部87个气象站中有39个录得破纪录高温-post147367.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 国会主席夫人与新加坡国会主席夫人参访镇国寺
-
-*2026-12-07*
-
-据越通社报道，12月7日上午，在新加坡国会议长谢健平对越南进行正式访问期间，越南国会主席陈青敏夫人阮氏清娥与新加坡国会议长夫人Jean Yap Hong Meng一同参访了位于河内西湖畔的古刹——镇国寺。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[国会主席夫人与新加坡国会主席夫人参访镇国寺](https://cn.sggp.org.vn/国会主席夫人与新加坡国会主席夫人参访镇国寺-post147363.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

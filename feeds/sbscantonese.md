@@ -1,3 +1,13 @@
+## SBS廣東話新聞（2026 年 12 月 8 日）
+
+*2026-12-08*
+
+2026 年 12 月 8 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[SBS廣東話新聞（2026 年 12 月 8 日）](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261208/c1lj8cdvm)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## SBS九點半新聞 (2026 年 12 月 8 日)
 
 *2026-12-08*
@@ -985,13 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 一份最新報告顯示，澳洲樓價急跌，但借貸成本上升，抵銷樓價下跌帶來的購買力改善，令整體置業負擔能力只錄得輕微改善。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[最新報告揭示一首府城市樓價較雪梨更難負擔](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/new-report-found-fallen-house-prices-still-cannot-make-buying-a-property-more-affordable/ji7xowhai)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS廣東話新聞 (2026 年 11 月 25 日)
-
-*2026-11-25*
-
-2026 年 11 月 25 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS廣東話新聞 (2026 年 11 月 25 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-25112026/ym07lypva)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

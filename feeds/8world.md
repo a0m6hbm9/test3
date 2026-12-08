@@ -538,6 +538,68 @@ Life of Imitation。（图：本地艺术家黄汉明）
 
 
 ---
+## 隐瞒与员工私人关系 埃森哲美洲区首席执行官遭解雇
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fcopy_of_w.e.f_24_oct_2024_yt_template_13.jpg%3Fitok%3DKPeq-6f-&q=75)
+
+国际咨询公司埃森哲（Accenture）的美洲区首席执行官沃尔什（John Walsh）。（图：彭博社）
+
+埃森哲美洲区首席执行官沃尔什因未披露与员工的私人关系，被公司开除。
+
+埃森哲称，外部法律顾问审查认定沃尔什违反公司政策；离职与业务、客户项目或财务表现无关。
+
+首席战略与服务官夏尔马将兼任美洲区首席执行官，接替沃尔什。
+
+Accenture Americas CEO fired over undisclosed relationship with employee
+
+Accenture Americas chief executive Jimmy Etheredge Walsh was fired for failing to disclose a personal relationship with an employee. Accenture said a review by external legal counsel found that Walsh had violated company policy, and that his departure was unrelated to the business, client projects or financial performance. Chief Strategy and Services Officer Manish Sharma will also serve as chief executive of the Americas, replacing Walsh.
+
+国际咨询公司埃森哲（Accenture）的美洲区首席执行官因为同一名员工存在未披露的私人关系，而被开除。
+
+埃森哲说，经外部法律顾问独立审查后，确定美洲区首席执行官沃尔什（John Walsh）违反了公司政策，并强调他的离职同公司的业务运营、客户合作项目或财务表现无关。
+
+公司也宣布，现任首席战略与服务官夏尔马（Manish Sharma）兼任美洲区首席执行官。夏尔马曾在2024和2025财政年，担任美洲区首席执行官，因此能无缝接手有关职务。
+
+沃尔什是最新一名因未申报与同事之间的私人关系，而被上市公司解雇的高层主管。
+
+晶片巨头英伟达首席执行官黄仁勋上个月在被揭露出轨的对象包括公司女高管后，一度辞职。不过，公司董事会上个月23日，同意让他复职。
+
+> 原文出處：[隐瞒与员工私人关系 埃森哲美洲区首席执行官遭解雇](https://www.8world.com/world/accenture-3363191)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 日本明年防卫预算或突破10万亿日元 创历史新高
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-11-27t102927z_2020557342_rc2qyiaxjkx0_rtrmadp_3_year-end-2026-photos-ai.jpg%3Fitok%3DP-AySKuc&q=75)
+
+日本举行年度新年军事演习，Ghost Robotics Vision 60四足机器人参与演习。照片摄于2026年1月11日。（图：路透社）
+
+日本明年防卫预算可能首次突破10万亿日元，创历史新高。
+
+增幅来自防卫省8万9000亿日元申请外，政府拟批准未列明金额的“事项要求”项目。
+
+预算重点应对新型作战方式，包括导入拦截无人机、AI指挥辅助和战术AI卫星。
+
+Japan's defence budget next year may top ¥10 trillion for first time, hitting record high
+
+Japan's defence budget for next year could exceed ¥10 trillion for the first time, setting a record high. The increase would come not only from the Defence Ministry's ¥8.9 trillion request, but also from unspecified "items for request" that the government plans to approve. The budget will focus on responding to new forms of warfare, including the introduction of drone interceptors, AI-assisted command support and tactical AI satellites.
+
+日本明年的防卫开支预算可能首次突破10万亿日元或623亿5万500万美元（约820亿新元），创下纪录。
+
+日本《共同社》引述相关人士的消息说，防卫省早前提出约8万9000亿日元的预算申请，但政府也计划批准未列明具体金额的“事项要求”项目，包括实验制作用于导弹制导的战术人工智能卫星等，令总金额增加到超过10万亿日元。
+
+此外，当局还计划增设负责同其他国家开展防卫合作的国际政策局。
+
+报道说，明年的预算案主要用于应对“新型作战方式”，包括配备拦截用无人机、引进辅助自卫队指挥统制的人工智能等；而战术人工智能卫星将分析在太空收集的大量信息，识别目标，并预测行进路线。
+
+> 原文出處：[日本明年防卫预算或突破10万亿日元 创历史新高](https://www.8world.com/world/japan-3363186)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 英伟达、微软、OpenAI组联盟 推动AI代理互通
 
 *2026-12-08*
@@ -873,74 +935,6 @@ South Korea said the United States has largely lifted restrictions on sharing wi
 警方已公布涉案男子的照片，呼吁知情公众提供线索，协助确认他的身份及下落。
 
 > 原文出處：[一岁女童商场内遭挥拳打脸 男子若无其事离开](https://www.8world.com/world/man-wanted-for-punching-1-year-old-girl-in-the-face-at-kings-plaza-3362761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 经DNA比对确认身份 尼泊尔当局归还十具洪灾遇难者遗体
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_161643.png%3Fitok%3DHN2i0GuW&q=70)
-
-尼泊尔当局6日首次归还经DNA比对确认身份的洪灾遇难者遗体，共10具。
-
-当局早前通过亲属DNA样本确认13名遇难者身份；检测期间，遗体和残肢暂葬加德满都郊外临时地点。
-
-政府已宣布8月灾害中失踪的3915人全部遇难，包括19国623名外国人和9名新加坡人。
-
-Nepal returns 10 flood victims' bodies after confirming identities through DNA matching
-
-Nepalese authorities on the 6th returned, for the first time, the bodies of flood victims whose identities had been confirmed through DNA matching, with a total of 10 bodies handed over. Earlier, authorities had confirmed the identities of 13 victims using DNA samples from their relatives. During the testing period, bodies and body parts were temporarily buried at a site on the outskirts of Kathmandu. The government has declared that all 3,915 people reported missing in the August disaster are dead, including 623 foreigners from 19 countries and nine Singaporeans.
-
-尼泊尔当局把十具经过脱氧核糖核酸（DNA）比对、确认身份的洪灾遇难者遗体归还家属。
-
-《美联社》报道，这是当地自今年8月发生山洪灾难后，当局首次将脱氧核糖核酸核实身份的遇难者遗体归还家属。
-
-加德满都首席行政官保德尔说，当局早前已通过比对亲属提供的脱氧核糖核酸样本，
-
-脱氧核糖核酸检测期间，当局把寻获的遗体和残肢暂时安葬在加德满都郊外东北部的临时地点。
-
-当局昨天（6日）安排其中10名遇难者的家属到临时地点，由士兵负责挖掘遗体并完成记录后，再将遗体搬上货车，让家属运回准备葬礼。
-
-在这之前，当局已归还了112名可凭肉眼辨认身份的遇难者遗体给家属。
-
-尼泊尔政府上个星期宣布，，当中有来自19个国家的623名外国人，包括九名新加坡人。
-
-在8月严重灾害中失踪的3915人全部遇难
-
-> 原文出處：[经DNA比对确认身份 尼泊尔当局归还十具洪灾遇难者遗体](https://www.8world.com/world/nepal-returns-remains-of-10-flood-victims-to-families-3362726)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 女按摩师涉性侵被捕 男顾客事后在车内痛哭
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F1e5211b9-f05a-4b89-984f-209691d35f59.png%3Fitok%3DK8nT7J2L&q=75)
-
-美国犹他州穆雷市女按摩师涉性侵被捕。（图：ABC4新闻网）
-
-美国犹他州一名男子到按摩院消费时，疑遭一名58岁女按摩师性侵，对方还擅自从他的信用卡收取50美元（约64新元）的小费。男子事后在车内痛哭发抖，被巡逻警员发现。涉案女按摩师已被捕。
-
-据美国ABC4新闻网报道，穆雷市警方于11月22日发现一辆汽车驶离一家按摩院后，转弯时没有打方向灯，于是将车辆截停。
-
-警员上前查看时，发现男司机情绪激动，不断哭泣和发抖，并声称自己刚遭到性侵。
-
-男子向警方透露，女按摩师在按摩过程中对他作出不当触碰，尽管他已明确表示拒绝，对方仍继续侵犯他。
-
-女按摩师随后还刷了他的信用卡，擅自收取50美元小费。
-
-警方根据按摩院停车场的车辆资料及早前的调查，锁定58岁的冯静（Jing Feng）为嫌犯。男子几天后接受警方问话时，也认出她就是涉案按摩师。
-
-警方此前曾接获举报，指涉事按摩院“999 Nice Massage”涉及卖淫活动。
-
-调查人员透露，多名接受警方盘查的顾客承认曾付费购买性服务。
-
-一名卧底警员到访按摩院时，也有员工主动提出提供性服务。
-
-冯静于星期二（1日）因涉嫌强制性性侵犯及从事卖淫活动被捕，目前被扣留在盐湖县监狱，不获保释，尚未被正式提控。
-
-> 原文出處：[女按摩师涉性侵被捕 男顾客事后在车内痛哭](https://www.8world.com/world/woman-jailed-for-sexual-assault-prostitution-at-murray-massage-studio-3362716)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
