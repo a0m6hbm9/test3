@@ -228,9 +228,9 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 澳洲警察擬起訴一名40歲的澳洲華人會計師「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集一名香港民主活動人士的個人資料。
 
-![澳洲聯邦警察國家安全調查副警監希爾達·西雷克（Hilda Sirec）在坎培拉會見記者（8/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14c0%2Flive%2Fe5ead1d0-f2b5-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
+![一名身穿白色襯衫男子（左）被一名身穿藍色「澳洲聯邦警察」外套警員押送，兩人背對鏡頭（8/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b51%2Flive%2Fcbf17b10-f2bc-11f1-aa81-9b4e0421d89b.png.webp&q=75)
 
-圖像來源， AAP via Reuters
+圖像來源， Australian Federal Police
 
 澳洲聯邦警察（AFP）宣佈拘捕一名涉嫌為中國從事間諜活動的40歲男子，他將面臨「蓄意外國干預」等控罪。若被法院裁定成立，最高可判監禁20年。
 
@@ -245,6 +245,10 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 「我們知道部分資訊本身可能無關痛癢，看似無害，但把這些資訊拼湊起來，就會形成一幅拼圖，建立起對澳洲各類資訊的更全面認識。」
 
 西雷克稱，目前未有情報顯示任何個人的人身安全受到威脅。
+
+![澳洲聯邦警察國家安全調查副警監希爾達·西雷克（Hilda Sirec）在坎培拉會見記者（8/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F14c0%2Flive%2Fe5ead1d0-f2b5-11f1-99b6-a35a62fa4264.jpg.webp&q=75)
+
+圖像來源， AAP via Reuters
 
 澳洲廣播公司（ABC）引述消息來源稱，被捕男子出生於中國，最初以學生身份赴澳修讀會計課程，2015年成為澳洲公民。
 

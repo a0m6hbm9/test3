@@ -1,3 +1,17 @@
+## 越南与捷克联合声明（全文）
+
+*2026-12-08*
+
+据越通社报道， 值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表联合声明。全文如下：
+
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+> 原文出處：[越南与捷克联合声明（全文）](https://cn.sggp.org.vn/越南与捷克联合声明全文-post147396.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 越南政府总理黎明兴会见新加坡国会议长谢健平
 
 *2026-12-08*
@@ -82,34 +96,6 @@
 
 
 ---
-## 胡志明市发挥主动性与创造性 推动对外工作及国际融入
-
-*2026-12-03*
-
-12月3日，在胡志明市，外交部党委常务处与胡志明市委常务处举行签署仪式，签署2026-2030年对外工作及国际融入协调配合机制。
-
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
-
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
-
-> 原文出處：[胡志明市发挥主动性与创造性 推动对外工作及国际融入](https://cn.sggp.org.vn/胡志明市发挥主动性与创造性-推动对外工作及国际融入-post147189.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南与捷克联合声明（全文）
-
-*2026-12-08*
-
-据越通社报道， 值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表联合声明。全文如下：
-
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
-
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
-
-> 原文出處：[越南与捷克联合声明（全文）](https://cn.sggp.org.vn/越南与捷克联合声明全文-post147396.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 胡志明市人民议会2026年颁布238项决议
 
 *2026-12-08*
@@ -177,6 +163,20 @@
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[胡志明市潮州义安会馆恭祝周仓将军宝诞](https://cn.sggp.org.vn/胡志明市潮州义安会馆恭祝周仓将军宝诞-post147402.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 党中央政治局同意成立隆城经济特区 打造国家发展新动力
+
+*2026-12-08*
+
+据越通社报道，党中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
+
+![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
+
+美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+
+> 原文出處：[党中央政治局同意成立隆城经济特区 打造国家发展新动力](https://cn.sggp.org.vn/党中央政治局同意成立隆城经济特区-打造国家发展新动力-post147401.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -261,20 +261,6 @@
 2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
 
 > 原文出處：[指尖墨香连古今，活字丹心铸春秋](https://cn.sggp.org.vn/指尖墨香连古今活字丹心铸春秋-post147388.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 2026年12月7日越南重点经济要闻
-
-*2026-12-08*
-
-2026年12月7日，越南经济领域涌现多项值得关注的重要资讯。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[2026年12月7日越南重点经济要闻](https://cn.sggp.org.vn/2026年12月7日越南重点经济要闻-post147391.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -388,6 +374,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+## 2026年12月7日越南重点经济要闻
+
+*2026-12-08*
+
+2026年12月7日，越南经济领域涌现多项值得关注的重要资讯。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[2026年12月7日越南重点经济要闻](https://cn.sggp.org.vn/2026年12月7日越南重点经济要闻-post147391.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 未来三天南部地区持续炎热天气
 
 *2026-12-08*
@@ -408,9 +408,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，美国佐治亚大学有一支研究团队，专门从事失踪人员遗骸搜寻、收迁和身份鉴定工作。佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆（Stephen Mihm）教授表示，利用技术搜寻人体遗骸、为越南提供支持的项目正在搭建人与人之间的联系，并产生切实影响。
 
-![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
+![2026年越南“一乡一品”（OCOP）盛会欢迎拱门在胡志明市人委会总部前格外耀眼夺目。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_06%2Fanh-ocop-4027-5069-2811-3335.jpg&q=75)
 
-300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
+2026年越南“一乡一品”盛会：都市中心绽放三地文化精华
 
 > 原文出處：[美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸](https://cn.sggp.org.vn/美国佐治亚大学研究团队利用环境dna技术协助越南搜寻失踪烈士遗骸-post147380.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -469,20 +469,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
 
 > 原文出處：[2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://cn.sggp.org.vn/2027-apec越南年三大优势和四大优先领域助力越南留下深刻印记-post147348.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 推动越塔关系迈上新高度
-
-*2026-12-07*
-
-据越通社报道，应党中央总书记、国家主席苏林的邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙（Emomali Rahmon）将于12月8日至10日对越南进行正式访问。
-
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
-
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
-
-> 原文出處：[推动越塔关系迈上新高度](https://cn.sggp.org.vn/推动越塔关系迈上新高度-post147352.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -856,8 +842,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 党中央总书记、国家主席苏林出席2026年全军军政会议
 
-胡志明市发挥主动性与创造性 推动对外工作及国际融入
-
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 
 ![SGGP Đầu tư Tài chính](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75)
@@ -908,8 +892,6 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林出席2026年全军军政会议
 
-胡志明市发挥主动性与创造性 推动对外工作及国际融入
-
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 
 ![SGGP Đầu tư Tài chính](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75)
@@ -959,8 +941,6 @@ quangcaohoavan09@gmail.com;
 越南国会主席陈青敏将主持关于创新立法思维的论坛
 
 党中央总书记、国家主席苏林出席2026年全军军政会议
-
-胡志明市发挥主动性与创造性 推动对外工作及国际融入
 
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 

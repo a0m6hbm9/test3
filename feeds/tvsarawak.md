@@ -1,3 +1,35 @@
+## 紫霞阁20日办冬祭大典 近20神主牌晋龛安奉 - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-11.06.18-AM.jpeg&q=75)
+
+（古晋8日讯）砂德教会紫霞阁显德堂将于12月20日（星期日），即农历丙午年十一月十二日，上午9时至中午12时，在该阁举行冬祭暨晋龛大典，预计将有近20个神主牌正式晋龛安奉。
+
+大典将通过庄严肃穆的传统祭祀仪式，缅怀先人、弘扬孝道文化，传承慎终追远与饮水思源的中华传统美德。
+
+冬祭是中华民族历史悠久的传统祭祀活动，一般于冬至前后举行，旨在表达对先人的追思与敬意，同时祈愿祖德流芳、阖家安康、风调雨顺及国泰民安。
+
+这项传统仪式不仅体现中华文化对孝道与伦理的重视，也融合德教教义与宗教礼仪，具有深厚文化及宗教意义。
+
+目前，由该阁副阁长贝清俊领导的冬祭筹备小组，正积极展开各项筹备工作，以确保大典顺利圆满举行。
+
+砂德教会紫霞阁显德堂自创立以来，一直是古晋市区重要的先人灵位安奉场所，并于每年岁末举行冬祭暨晋龛大典，延续中华传统祭祀文化。
+
+今年的祭祀仪式将依循传统礼俗进行，预计约有40人参与。届时，该阁将准备三牲、纸扎银币及冥钱等祭品，以传统礼仪敬奉先祖，表达对先人的敬仰与追思。
+
+此外，该阁促请过去一年在显德堂购置神主牌灵位者或其家属，于12月14日前前往砂德教会紫霞阁办事处，核对即将晋龛的神主牌姓名及相关资料。
+
+若发现姓名或资料有误，应及时向办事处反映，以便在大典举行前完成修正，确保晋龛安奉仪式顺利进行。
+
+当天上午9时，主办方将率先在师尊坛前举行参拜师尊仪式，随后进行冬祭暨晋龛大典。
+
+该阁也欢迎已在显德堂安奉神主牌的家属，以及各界善信与公众人士踊跃出席，共同缅怀先人、传承孝道，延续中华传统祭祀文化。
+
+> 原文出處：[紫霞阁20日办冬祭大典 近20神主牌晋龛安奉 - TVS](https://www.tvsarawak.my/2026/12/08/%e7%b4%ab%e9%9c%9e%e9%98%8120%e6%97%a5%e5%8a%9e%e5%86%ac%e7%a5%ad%e5%a4%a7%e5%85%b8-%e8%bf%9120%e7%a5%9e%e4%b8%bb%e7%89%8c%e6%99%8b%e9%be%9b%e5%ae%89%e5%a5%89/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 公平施政彰显多元价值 黄笃荣盼推动浮罗岸发展 - TVS
 
 *2026-12-08*
@@ -120,28 +152,6 @@
 
 
 ---
-## 教部收紧试卷保密机制 限制人员任职期限 - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6.png&q=75)
-
-（吉隆坡8日讯）教育部将进一步强化考试试卷保密室管理的标准作业程序（SOP），包括限制相关工作人员的任职期限，并落实多项安全措施，以防止试卷泄露事件发生。
-
-教育部长拿督斯里法丽娜指出，教育部将通过采用生物识别认证系统、安装定时锁，以及实施闭路电视不间断监控，进一步加强试卷保密室的安全管控。
-
-“我们也将加强定期及突击安全审查，同时完善早期侦测机制及紧急应对计划，以识别安全漏洞并防止泄密事件发生。”
-
-她是在国会下议院参与有关2026年大马教育文凭考试（SPM）试卷泄露事件的部长说明动议辩论时，如是指出。
-
-法丽娜表示，相关管控措施也包括禁止携带电子设备进入试卷保密室区域，并确保所有考试材料的处理工作均由多名人员共同执行，且须完整记录在案。
-
-针对工作人员的任职期限，她指出，相关人员须每三至五年进行岗位轮换，以避免同一名官员长期负责有关事务。
-
-> 原文出處：[教部收紧试卷保密机制 限制人员任职期限 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%95%99%e9%83%a8%e6%94%b6%e7%b4%a7%e8%af%95%e5%8d%b7%e4%bf%9d%e5%af%86%e6%9c%ba%e5%88%b6-%e9%99%90%e5%88%b6%e4%ba%ba%e5%91%98%e4%bb%bb%e8%81%8c%e6%9c%9f%e9%99%90/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Polis edar gambar ahli politik dipercayai dalang seludup dadah guna aset TUDM - TVS
 
 *2026-12-07*
@@ -204,32 +214,6 @@ Keseluruhan rampasan dadah dalam kes berprofil tinggi itu dianggarkan seberat 1,
 
 
 ---
-## AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-10.35.59-PM.jpeg&q=75)
-
-MIRI, 7 Dis: Cadangan memperluas jaringan penerbangan AirBorneo ke Korea Selatan berpotensi membuka peluang baharu kepada sektor pelancongan dan perniagaan di Miri, khususnya menerusi kemasukan pelancong dari negara itu.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kedudukan Miri yang lebih dekat dengan Korea berbanding beberapa destinasi lain di Sarawak boleh dimanfaatkan bagi menarik lebih ramai pelancong, termasuk mereka yang berminat dengan aktiviti golf.
-
-Menurutnya, kehadiran pelancong Korea bukan sahaja memberi manfaat kepada sektor pelancongan, malah berpotensi merancakkan industri perkhidmatan tempatan, termasuk restoran dan perniagaan berkaitan hospitaliti.
-
-“Apabila pelancong dari Korea datang ke Miri untuk bermain golf, mereka juga akan berkunjung ke restoran dan menggunakan perkhidmatan tempatan. Ini akan memberi peluang kepada sektor perniagaan di Miri untuk berkembang,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Makan Malam Penghargaan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) di sini, malam tadi.
-
-Tambahnya, peluasan jaringan penerbangan antarabangsa menerusi AirBorneo mampu memperkukuh hubungan Sarawak dengan pasaran luar, selain mewujudkan limpahan ekonomi kepada komuniti perniagaan tempatan.
-
-Cadangan menghubungkan Sarawak dengan Korea Selatan turut memberi tumpuan kepada Pulau Jeju, yang terkenal sebagai destinasi pelancongan dan diiktiraf sebagai UNESCO Global Geopark.
-
-Usaha itu selaras dengan pendekatan kerajaan negeri untuk memperluas akses udara serta meningkatkan daya tarikan Sarawak sebagai destinasi pelancongan antarabangsa. – TVS
-
-> 原文出處：[AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS](https://www.tvsarawak.my/2026/12/07/airborneo-ke-korea-berpotensi-perkasa-sektor-pelancongan-miri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Sikie nafi Anyi calon mesra GPS, minta pengundi tidak terkeliru - TVS
 
 *2026-12-07*
@@ -255,6 +239,32 @@ Terdahulu, Anyi mengambil keputusan bertanding sebagai calon bebas selepas tidak
 Pada PRU DUN Sarawak ke-13, Alexander berdepan saingan tiga penjuru menentang Anyi dan calon Parti Bansa Dayak Sarawak (PBDS), Tedwin Beti.-TVS
 
 > 原文出處：[Sikie nafi Anyi calon mesra GPS, minta pengundi tidak terkeliru - TVS](https://www.tvsarawak.my/2026/12/07/sikie-nafi-anyi-calon-mesra-gps-minta-pengundi-tidak-terkeliru/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-10.35.59-PM.jpeg&q=75)
+
+MIRI, 7 Dis: Cadangan memperluas jaringan penerbangan AirBorneo ke Korea Selatan berpotensi membuka peluang baharu kepada sektor pelancongan dan perniagaan di Miri, khususnya menerusi kemasukan pelancong dari negara itu.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kedudukan Miri yang lebih dekat dengan Korea berbanding beberapa destinasi lain di Sarawak boleh dimanfaatkan bagi menarik lebih ramai pelancong, termasuk mereka yang berminat dengan aktiviti golf.
+
+Menurutnya, kehadiran pelancong Korea bukan sahaja memberi manfaat kepada sektor pelancongan, malah berpotensi merancakkan industri perkhidmatan tempatan, termasuk restoran dan perniagaan berkaitan hospitaliti.
+
+“Apabila pelancong dari Korea datang ke Miri untuk bermain golf, mereka juga akan berkunjung ke restoran dan menggunakan perkhidmatan tempatan. Ini akan memberi peluang kepada sektor perniagaan di Miri untuk berkembang,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Makan Malam Penghargaan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) di sini, malam tadi.
+
+Tambahnya, peluasan jaringan penerbangan antarabangsa menerusi AirBorneo mampu memperkukuh hubungan Sarawak dengan pasaran luar, selain mewujudkan limpahan ekonomi kepada komuniti perniagaan tempatan.
+
+Cadangan menghubungkan Sarawak dengan Korea Selatan turut memberi tumpuan kepada Pulau Jeju, yang terkenal sebagai destinasi pelancongan dan diiktiraf sebagai UNESCO Global Geopark.
+
+Usaha itu selaras dengan pendekatan kerajaan negeri untuk memperluas akses udara serta meningkatkan daya tarikan Sarawak sebagai destinasi pelancongan antarabangsa. – TVS
+
+> 原文出處：[AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS](https://www.tvsarawak.my/2026/12/07/airborneo-ke-korea-berpotensi-perkasa-sektor-pelancongan-miri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---

@@ -1,3 +1,31 @@
+## 旋转拍卖五个市场中 我国二手物品交易量最高
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F21%2F2025-11-21_15h08_55.png%3Fitok%3Dukx5Jcma&q=75)
+
+电商平台旋转拍卖（Carousell）。（图：CNA）
+
+我国今年的二手物品交易量，在电商平台旋转拍卖（Carousell）的五个市场中位居榜首。数据显示，新加坡旋转拍卖上售出的商品中，有57%是二手商品。
+
+旋转拍卖今天（8日）公布2026年二手商品交易趋势报告。报告分析了新加坡、香港、马来西亚、菲律宾和台湾五个市场的用户，从去年10月1日到今年10月31日的买卖活动。
+
+本地今年在平台上交易量最高的类别是玩具和收藏品，主要由集换式卡牌交易带动，手办和模型也深受欢迎。排在第二的是女性时尚用品，第三则是家具和家居用品。
+
+搜索关键词方面，iPhone位居榜首，宝可梦、乐高和劳力士紧随其后。
+
+随着宝可梦集换式卡牌游戏公布30周年纪念系列，玩具和收藏品的搜索量在6月份达到高峰，比5月份增加约76%。
+
+另外，报告也指出，本地卖家今年通过旋转拍卖平均赚取大约2500元。如果以美元计算，金额是五个市场中最高的，约为香港卖家平均所赚到的两倍。
+
+平台今年也推出直播购物服务。我国是平台推出这项服务的市场中最活跃的，平均每星期有48场直播。
+
+旋转拍卖估计，同购买全新物品相比，本地消费者今年购买的二手商品，估计能减少大约6000万公斤的二氧化碳当量排放，相当于为手机充电近80亿次所产生的碳排放，也占五个市场预估减排总量的近四成。
+
+> 原文出處：[旋转拍卖五个市场中 我国二手物品交易量最高](https://www.8world.com/singapore/singapore-top-carousell-secondhand-transactions-3363451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 星展推出代币化实体黄金交易服务
 
 *2026-12-08*
@@ -366,57 +394,51 @@ There are currently 17 active dengue clusters islandwide, including three hotspo
 
 
 ---
-## 【一文看懂】海外购物回国须缴消费税？ 拆包装、穿新品能免税吗？
+## 与探监女儿互换衣服 比利时女囚成功逃狱
 
-*2026-12-07*
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F06%2F14%2F448385345_779903404330781_5596080987155963315_n.jpg%3Fitok%3DhzXh7_1n&q=75)
+比利时44岁谋杀重犯兰奇尼在哈伦监狱冒充15岁女儿，趁探监时从正门逃走。
 
-旅客在管关卡通关。（图：Facebook/移民局）
+兰奇尼因2019年杀害前夫，今年3月被判监30年；目前仍下落不明，被列入比利时和欧洲通缉名单。
 
-出国旅游购物，回国时可别忘了申报和缴付消费税！除了自己购买的物品，在海外收到的礼物，甚至是帮亲友代购的商品，都可能须缴付消费税。
+警方逮捕与她互换身份的女儿调查；哈伦监狱一个多月内第二次越狱，司法部长下令彻查安保漏洞。
 
-《8视界新闻网》 报道 ，今年首十个月，共有3万4936名旅客在海陆空关卡入境时被发现，没有如实为物品申报应缴交的消费税和关税，总共被罚款830万元。
+Belgian female inmate swaps clothes with visiting daughter, escapes prison
 
-入境我国时可享有多少消费税减免额？新买的名牌包或手表，如果已经拆掉包装或使用过，还须缴税吗？没有如实申报又会面对什么处罚？
+A 44-year-old Belgian murder convict, Ranchini, escaped through the main entrance of Haren Prison by posing as her 15-year-old daughter during a prison visit. Ranchini was sentenced in March to 30 years' jail for killing her ex-husband in 2019, and remains at large on wanted lists in Belgium and across Europe. Police have arrested the daughter who swapped identities with her for investigation, and the Justice Minister has ordered a thorough probe into security lapses after Haren Prison recorded its second jailbreak in just over a month.
 
-根据新加坡关税局的规定，离境48小时或以上的旅客，可享有500元的消费税减免额；离境不满48小时的旅客，减免额则为100元。
+比利时发生逃狱事件。一名因谋杀前夫罪成被判监30年的女囚犯，冒充探监的女儿光明正大离开监狱。警方已将她列为头号通缉犯，司法部长也下令彻查安保漏洞。
 
-离境天数从出境当天算至回国前一天，不受出入境的具体时间影响。
+据比利时媒体报道，44岁的谋杀重犯兰奇尼，周末趁她的男友和两名未成年的女儿，到首都布鲁塞尔附近的哈伦监狱探视她时，同15岁的女儿交换衣服，让女儿冒充自己留在监狱，自己则假扮成女儿，大摇大摆从监狱正门坐上男友的车离开。
 
-如果符合减免条件的物品总值超过减免额，旅客就必须为超出的部分缴付9%的消费税。
+兰奇尼目前仍下落不明。警方已将她列入比利时和欧洲的通缉名单，并逮捕同她互换身份的女儿展开调查。
 
-有些人出国购买名牌包或手表后，可能会直接背上或戴上，但这并不意味着他们可以免缴消费税。
+兰奇尼原本是一名精神科医生，因在2019年杀害前夫，今年3月被判监禁30年。
 
-即使在旅途中已拆除商品包装、剪掉价格标签或开始使用商品，又或是在当地已缴税，回国时仍须按规定缴付消费税。
+在上诉早前被驳回后，她一直在研究可采取的法律途径。
 
-旅客原本就拥有、从新加坡带出国的个人使用的物品，则不占用上述减免额。
+这已是哈伦监狱短短一个多月内，发生的第二起越狱事件，另一名囚犯上个月也成功逃脱，随后在布鲁塞尔市中心落网，引发外界对监狱安保措施的质疑。比利时司法部长已要求当局彻查监狱的安保漏洞。
 
-在海外收到的礼物和购买的纪念品，以及帮亲友代购或携带回国的物品，则无法豁免消费税。
+> 原文出處：[与探监女儿互换衣服 比利时女囚成功逃狱](https://www.8world.com/world/belgium-prison-break-3363461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-旅客应保留购物收据。如果无法出示收据，当局可根据相同或类似商品的价值估算应缴税额。
 
-以两名符合减免条件的本地居民为例，两人分别在海外购买一个价值3000新元的名牌包，但因离境天数不同，须缴付的消费税也不同。
+---
+## 联合国人权理事会谴责缅甸暴行 促遵守国际法院裁决
 
-如果到新山游玩10个小时后回国，扣除100元的减免额度后，须为剩余的2900元缴付261元，相当于9%的消费税。
+*2026-12-08*
 
-如果到日本东京旅游七天，则可享有500元的减免额度，只须为剩余的2500元缴付225元消费税。
+联合国人权理事会谴责缅甸近来的暴力行为，并呼吁缅甸政府遵守国际法院上个月作出的裁决，停止侵犯人权的行为，并允许罗兴亚人安全返回家园，以及向受害者提供赔偿。
 
-旅客可在抵达新加坡前三天内，通过新加坡关税局的Customs@SG网页版应用程序，在网上申报和缴付消费税。
+联合国安全理事就缅甸问题举行公开会议。联合国秘书长缅甸问题特使毕晓普呼吁国际社会，解决罗兴亚人遭受暴力对待的根源问题，以及缅甸自2021年军事政变以来所面对的危机。
 
-旅客只须输入抵境资料，以及在海外新购入物品的总值，就可在网上缴付系统计算出的消费税，并保留收据作为缴税凭证，并通过绿色通道入境新加坡。
+毕晓普说：“缅甸境内及区域内针对罗兴亚人的仇恨言论令人深感忧虑，这可能使贬低罗兴亚人人格尊严的行为常态化，而类似情况过去就是暴力事件的前兆。联合国成员国须保障寻求庇护者获得庇护的权利，确保他们不被强制遣返到或面临危险的地方。”
 
-旅客也可在抵境后，通过红色通道申报，或使用关卡的关税申报自助服务机缴税。
+中国常驻联合国代表傅聪说：“缅甸问题本质上属于内政范畴缅甸的主权、政治独立、领土完整国家统一必须得到切实维护。”
 
-没有如实申报应缴税物品属于违法行为。当局可在绿色通道进行抽查。
+联合国人权事务高级专员蒂尔克则指出，在国际法院裁决军方的行动，构成对罗兴亚人的种族灭绝后，缅甸近来反而加强军事攻势，造成至少80人死亡,包括儿童。他呼吁缅甸当局从根本上改变，立即恢复罗兴亚人的公民身份，并保障他们享有各项权利。
 
-违例者可面对最高5000元的销案罚款，情节严重者则可能被控上法庭。
-
-根据《关税法令》，没有申报或申报不实者一旦罪成，可被判罚款高达逃缴税额的20倍、或监禁最长两年，或两者兼施。
-
-旅客出国购物时，应留意自己可享有的消费税减免额，如实申报物品，并缴付应缴的消费税，以免触法。
-
-> 原文出處：[【一文看懂】海外购物回国须缴消费税？ 拆包装、穿新品能免税吗？](https://www.8world.com/singapore/tax-evasion-3363141)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[联合国人权理事会谴责缅甸暴行 促遵守国际法院裁决](https://www.8world.com/world/un-myanmar-3363446)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -584,8 +606,6 @@ South Korean battery maker LG Energy Solution has resumed operations at 13 of it
 
 晶片巨头英伟达又被股东起诉。英伟达一名股东上星期五（4日）入禀特拉华州法院，指控公司董事会在首席执行官黄仁勋被揭发同涉嫌同中国情报机构有关联的女高管黄乐发生婚外情后，仍决定让黄仁勋复职，违反了董事会应尽的受托责任。诉状也指控黄仁勋隐瞒同黄乐的关系，同样违反了受托责任。起诉人要求英伟达董事和黄仁勋赔偿公司所蒙受的损失。这些损失可能包括董事会去年批准的总额达2900亿美元（约3749亿新元）的股票回购计划。起诉人认为，黄仁勋当时隐瞒婚外情，导致英伟达股价被人为抬高，而董事会在股价虚高的情况下，批准回购计划。黄仁勋的发言人拒绝对起诉置评；英伟达则还未作出回应。英伟达此前面对投资者提出的联邦证券集体诉讼。美国证券交易委员会、司法部、各州总检察长、国会和英伟达董事会的独立委员会已分别展开调查。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3Dryi1qqEX&q=75)
-
 英伟达股东4日入禀特拉华州法院，指董事会让黄仁勋复职违反受托责任。
 
 诉状称黄仁勋隐瞒与女高管黄乐的婚外情，黄乐被指同中国情报机构有关联。
@@ -609,6 +629,12 @@ A Nvidia shareholder filed a suit in a Delaware court on the 4th, alleging that 
 英伟达此前面对投资者提出的联邦证券集体诉讼。
 
 美国证券交易委员会、司法部、各州总检察长、国会和英伟达董事会的独立委员会已分别展开调查。
+
+![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
+
+英伟达总法律顾问：审核超速国际时未发现任何危险信号
+
+![英伟达总法律顾问：审核超速国际时未发现任何危险信号](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-02t140059z_310974290_rc2pzoad7nqd_rtrmadp_3_nvidia-ceo-lawyer.jpg%3Fitok%3Di4B-fFJ2&q=75)
 
 美国司法部长：无证据显示黄仁勋或英伟达犯罪
 
@@ -692,8 +718,6 @@ Nestle is investigating a suspected cyber security incident and said business op
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fap26341731115617.jpg%3Fitok%3DKgt5FOyk&q=75)
-
 特朗普警告，若联邦政府停摆，美国将从亚洲、欧洲等地撤走驻军。
 
 他称停摆也将使美国无法继续对外援助，包括削减对乌克兰资助。
@@ -717,64 +741,6 @@ Donald Trump warned that if the federal government shuts down, the United States
 美国联邦政府的临时拨款星期五（11日）到期。共和、民主两党正设法在期限前达成协议，避免联邦政府停摆。
 
 > 原文出處：[特朗普警告若政府停摆 将撤军削减援乌资金](https://www.8world.com/world/donald-trump-3363221)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 英伟达总法律顾问：审核超速国际时未发现任何危险信号
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-02t140059z_310974290_rc2pzoad7nqd_rtrmadp_3_nvidia-ceo-lawyer.jpg%3Fitok%3DkZbwBvDy&q=75)
-
-英伟达（NVIDIA）总法律顾问蒂姆·泰特。（图：路透社）
-
-晶片巨头英伟达的总法律顾问泰特（Tim Teter）表示，公司在审核总部设在新加坡的云计算服务公司超速国际（Megaspeed）是否适合成为客户时，对方缺乏营收和股权结构的情况，并未引起公司高管的担忧。
-
-泰特上星期接受众议院中国问题特设委员会和外交事务委员会的闭门质询。两个委员会昨天（7日）公布长达183页的问询记录。
-
-泰特向委员会解释，对超速国际的尽职调查没有发现任何危险信号，因此公司在2023年将超速国际纳入客户名单。
-
-泰特也对公司没有追踪售出晶片的做法辩护，并将公司销售晶片的情况，同丰田汽车生产的车辆最终落入活跃于中东和非洲的恐怖组织伊斯兰国手中，相提并论。
-
-根据问询记录，泰特在超速国际拒绝让英伟达进入位于马来西亚的设施进行合规检查后，指示将超速国际列入英伟达的禁售名单，并随即通知首席执行官黄仁勋。不过，英伟达没有将这项决定告知美国政府。
-
-当被问及是否知道超速国际把英伟达晶片转运到中国时，泰特回应说，他至今都不清楚此事，没有人对晶片被转运一事提出质疑。
-
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
-
-![美国司法部长：无证据显示黄仁勋或英伟达犯罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F1796622322-image.jpg%3Fitok%3DT56mOoQF&q=75)
-
-![涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
-
-> 原文出處：[英伟达总法律顾问：审核超速国际时未发现任何危险信号](https://www.8world.com/world/nvidia-jensen-huang-3363216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 伊朗冲突让美国家庭承担额外开销 每户超过3000元
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t092033z_2142292265_rc2v2pap8ipp_rtrmadp_3_iran-crisis.jpg%3Fitok%3DwT0V_p7J&q=75)
-
-伊朗首都德黑兰（Tehran）的街道上绘有美国国旗图案。照片摄于2026年12月7日。（图：路透社）
-
-经济师估计，伊朗冲突使美国家庭平均承担2340美元（约3040新元）的额外开销，比两个月前估计的多出340美元（约442新元）。
-
-根据穆迪分析（Moody's Analytics）首席经济师赞迪（Mark Zandi）在职场社交平台领英（LinkedIn）分享的最新估算，自今年2月底冲突爆发以来，能源成本上涨了近三成，利率也上升，军费开支也增加。
-
-许多消费者，尤其是低收入家庭，都因为冲突推高生活费，而缩减开支，进而迫使零售商压低价格，加大促销力度。
-
-零售商克罗格（Kroger）和达乐公司（Dollar General）上星期都强调，需要维持低价。克罗格首席执行官福兰（Greg Foran）预计，美国明年的通货膨胀将进一步加剧，和沃尔玛高管上月初发表的看法类似。
-
-更多相关报道，请浏览 《美以空袭伊朗》专页 。
-
-![对美以联手打击伊朗持开放态度 艾森科特驳斥阻挠行动指控](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_084019.png%3Fitok%3D4w_Z3WT5&q=75)
-
-![美军：霍峡坠毁F-16遭同袍锁定为攻击目标](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F063_2284681737.jpg%3Fitok%3D5l7jVebO&q=75)
-
-![沙特联军空袭也门多省 胡塞武装称至少八死十伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F1796555747-image.jpg%3Fitok%3DZWfd3-Fa&q=75)
-
-> 原文出處：[伊朗冲突让美国家庭承担额外开销 每户超过3000元](https://www.8world.com/world/iran-3363196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1584,6 +1550,46 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
+## Jollibee新品Dynamite鸡肉汉堡登场，韩式辣劲一吃即“爆”！
+
+*2026-12-08*
+
+这个12月，全岛掀起韩流热潮，连快餐界也跟着刮起韩式辣旋风！Jollibee即日起在本地全岛分店推出全新Dynamite Chicken Sandwich，主打品牌至今最辣的K-Spicy酱料，为年末增添几分“火辣”滋味！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_joliibee_dynamite_chicken_sandwich_01.jpg%3Fitok%3Dr4GW0PgI&q=75)
+
+这个12月，全岛掀起韩流热潮，连快餐界也跟着刮起韩式辣旋风！
+
+Jollibee即日起在本地全岛分店推出全新Dynamite Chicken Sandwich，主打品牌至今最辣的K-Spicy酱料，为年末增添几分“火辣”滋味！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_joliibee_dynamite_chicken_sandwich_02.jpg%3Fitok%3D3-xwLPtt&q=75)
+
+新登场的鸡肉汉堡以松软的Brioche Bun夹着Jollibee招牌金黄酥脆的炸鸡肉，再佐以满满的韩式辣酱（K-Spicy Sauce），口感和风味层次丰富。辣酱入口甜咸交织，再慢慢释放出层层辣劲，后劲十足！
+
+想单点尝鲜，Dynamite Chicken Sandwich售价为$7.90，若想吃得更饱足，不妨选择$9.50的超值套餐，附中份薯条和中杯饮料。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_jollibee_dynamite_chicken_sandwich_03.jpg%3Fitok%3D1j9_G3wA&q=75)
+
+你也可以约上好友一起挑战吃辣功力！售价$21.90的双人套餐（Dynamite Combo Deal for 2），除了2个劲辣鸡肉汉堡，还包括2份中份薯条、6块原味鸡块和2杯中杯饮料。
+
+详情可浏览 https://jollibee.com.sg/
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_jollibee_dynamite_chicken_sandwich_04.jpg%3Fitok%3DCqg_FnGf&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Jollibee新品Dynamite鸡肉汉堡登场，韩式辣劲一吃即“爆”！](https://www.8world.com/food/jollibee-dynamite-chicken-sandwich-3363441)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 梁烈唯发悼念帖引发误会，网友以为92岁罗兰离世！
 
 *2026-12-08*
@@ -1595,6 +1601,16 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_oscar-leung-tribute-post-sparks-death-rumours-about-92-year-old-helena-law.jpeg%3Fitok%3Dyrj2CJjw&q=75)
+
+Oscar Leung's mourning post sparks confusion, with netizens fearing 92-year-old Helena Law had died
+
+Oscar Leung recently posted images of a purple hyacinth and folded hands on social media without any explanation. Because the platform surfaced prompts related to “Sister Lo Lan”, some netizens briefly mistook it as news that 92-year-old Helena Law had died. It was later confirmed that Leung was mourning Chinese chef Leung Kit Choi, who was attacked in Brooklyn, New York, and died after nine days in intensive care. Leung and Lo Lan had worked together many times at TVB and also kept in touch privately. In the end, the mix-up was caused by related search suggestions and turned out to be a false alarm.
+
+梁烈唯近日在社媒发出紫色风信子和双手合十图片，未写说明；因平台跳出“罗兰姐”相关提示，网友一度误会92岁的罗兰离世。
+
+事后证实，梁烈唯悼念的是在美国纽约布鲁克林遇袭、经9天抢救后身亡的华裔厨师梁杰财。
+
+梁烈唯与罗兰曾在TVB多次合作，私下也常往来；这次因关联搜索引发乌龙，最终只是虚惊一场。
 
 （综合讯）梁烈唯近日在社媒上发布一张紫色风信子及双手合十的图片，没有附上文字，引起网友猜测。由于平台自动出现“罗兰姐”的相关搜索提示，不少网友误以为92岁的资深演员罗兰离世，消息一度引发恐慌，幸好随后有网友澄清只是一场误会。
 
@@ -2241,70 +2257,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！](https://www.8world.com/food/ah-ong-hokkien-mee-reopens-3362666)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验
-
-*2026-12-03*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75)
-
-![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_01.jpg%3Fitok%3DGNqehOH9&q=75)
-
-![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_08.jpg%3Fitok%3DUZxcgmwt&q=75)
-
-![（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_09.jpg%3Fitok%3DNuPo21IV&q=75)
-
-抹茶控又有新去处！主打沉浸式抹茶体验的全新咖啡馆Watcha Matcha，在新加坡市中心Stanley Street开业。从过滤水质、现场研磨茶叶，到闻香、筛粉、打茶，每一个制作步骤都在你的眼前完成，喝抹茶也变得很有仪式感。
-
-店内采用茶道级（Ceremonial Grade）抹茶，你可以通过闻香，认识来自日本、韩国和中国3个不同产地的抹茶，探索自己喜欢的风味。
-
-![玻璃过滤水柱。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_05.jpg%3Fitok%3DMosPmcG-&q=75)
-
-![石磨实验室。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_06.jpg%3Fitok%3DEK2EKaHS&q=75)
-
-![闻香区。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_07.jpg%3Fitok%3DBNY8BJg3&q=75)
-
-店内设有玻璃过滤水柱，让水经过3层过滤介质，带出抹茶的清甜与鲜味。
-
-另一大看点是Stone Mill Lab（石磨实验室），店家自行研磨茶叶，顾客可以亲眼看着石磨缓缓转动，茶叶变成鲜绿色的细腻粉末。
-
-这里提供来自日本（宇治、鹿儿岛、静冈县）、韩国（宝城郡、济州岛、河东）和中国（贵州、河北、浙江）的抹茶，单从闻香就能感受到细微差别。个人觉得中国抹茶的香气最浓重，日本抹茶偏清香，韩国抹茶则介于两者之间。
-
-当天试喝纯抹茶（Core Matcha，$7）时选了产地韩国的，原以为不加奶的纯抹茶会带有明显苦涩味，没想到喝起来非常顺口，苦味不明显，即使不是资深抹茶控，接受度应该也很高。
-
-Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典抹茶，还有坚果、水果等创意风味，也会搭配适合的抹茶产地制作。
-
-![纯抹茶（左）、黑芝麻抹茶。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_02.jpg%3Fitok%3D6mnFg3TO&q=75)
-
-![草莓抹茶云朵（左）、芒果抹茶拿铁。（图：店家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_03.jpg%3Fitok%3D9pp6Dr3J&q=75)
-
-最惊喜的是黑芝麻抹茶（Black Sesame，$9）。黑芝麻香气明显，却完全不抢韩国抹茶的风头，两者融合得恰到好处，谁也没有盖过谁，是这次试喝的私心第一名！
-
-芒果抹茶拿铁（Mango Latte，$12）表现也不错，芒果果香自然，配上中国抹茶带来不一样的风味。
-
-最上镜的则是草莓抹茶云朵（Strawberry Cloud，$12），粉嫩草莓色配上抹茶绿，光看就很讨喜，顶部的抹茶奶油也相当浓郁。
-
-当然也有抹茶风味甜品，Crackissant（$9）可以理解为外皮更加酥脆的可颂，里面挤满浓郁的抹茶奶油，酥脆外皮与绵滑内馅形成鲜明对比，一口咬下去大满足。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ls_watcha-matcha_04.jpg%3Fitok%3DkSL121Kb&q=75)
-
-店内装潢以抹茶绿、拉丝金属和混凝土为设计主调，开放式吧台让筛粉、打茶、倒茶的过程一览无遗，光是看着一杯抹茶慢慢完成，就颇为疗愈。
-
-地点： 15 & 16 Stanley Street, Singapore 068734 营业时间： 10am-6pm
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[喝杯抹茶竟然这么讲究！从现场石磨到闻香选茶，Watcha Matcha带来沉浸式体验](https://www.8world.com/food/watcha-matcha-3359481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

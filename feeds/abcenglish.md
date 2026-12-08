@@ -1,3 +1,33 @@
+## Socceroos-Argentina clash in Perth sunk amid political row
+
+*2026-12-08｜Courtney Withers*
+
+Roger Cook says an opportunity to host a friendly between Argentina and the Socceroos in Perth "has now passed", partly blaming the Opposition for airing "negativity" and politicising the issue.
+
+> 原文出處：[Socceroos-Argentina clash in Perth sunk amid political row](https://www.abc.net.au/news/2026-12-08/potential-socceroos-argentina-game-in-perth-falls-through/107475152)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 'Undervalued and insulted' nurses reject latest pay offer
+
+*2026-12-08｜Monty Jacka*
+
+Tasmania's nurses and midwives have rejected the latest pay offer from the government, with their union saying they are sick of "propping up a chronically under-resourced health system".
+
+> 原文出處：['Undervalued and insulted' nurses reject latest pay offer](https://www.abc.net.au/news/2026-12-08/tas-nurses-strike-across-tasmania-over-pay-and-conditions/107474094)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Super Netball defies player opposition with new rules
+
+*2026-12-08｜Brittany Carter*
+
+Super Netball will go ahead with a series of rule changes for the 2027 season despite vocal opposition from players and umpires.
+
+> 原文出處：[Super Netball defies player opposition with new rules](https://www.abc.net.au/news/2026-12-08/super-netball-confirms-rule-changes-for-2027/107476056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Canberra man recycles one-millionth container through ACT deposit scheme
 
 *2026-12-08｜Caitlin Maloney*
@@ -68,13 +98,13 @@ Perth Bears announce the punishment for inaugural coach Mal Meninga after he was
 
 
 ---
-## Live: Cummins speaks to media ahead of first Test since Sandpaper saga reignited
+## Cummins 'really glad' Bancroft published 4,500-word sandpaper tell-all
 
 *2026-12-08｜Michael Doyle*
 
-Australia's men's Test cricket captain Pat Cummins will be addressing the media from Perth ahead of the first Test match against New Zealand, which begins tomorrow. Follow live.
+Pat Cummins has said he is "really glad" Cameron Bancroft, who was caught in the infamous Sandpapergate Test match, published a 4,500-word piece that contradicted his own accounts of that day.
 
-> 原文出處：[Live: Cummins speaks to media ahead of first Test since Sandpaper saga reignited](https://www.abc.net.au/news/2026-12-08/australia-cricket-captain-pat-cummins-speaks-to-media/107475562)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Cummins 'really glad' Bancroft published 4,500-word sandpaper tell-all](https://www.abc.net.au/news/2026-12-08/australia-cricket-captain-pat-cummins-speaks-to-media/107475562)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -215,33 +245,3 @@ The RBA has held interest rates steady as expected at 4.85 per cent, bringing re
 The first meeting of the new Coalition cabinet has resolved to pursue new laws after the death of Sayera Zaki and her unborn baby on Friday.
 
 > 原文出處：[Victoria to adopt new laws for crimes affecting unborn babies](https://www.abc.net.au/news/2026-12-08/victoria-to-pursue-specific-offence-for-crimes-unborn-babies/107473862)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Hoons on notice as noise camera roll-out considered by SA councils
-
-*2026-12-08｜Daniel Keane*
-
-Noise detection cameras are being investigated by Adelaide councils as a means of cracking down on hoon driving, following trials interstate.
-
-> 原文出處：[Hoons on notice as noise camera roll-out considered by SA councils](https://www.abc.net.au/news/2026-12-08/noise-detection-camera-push-to-target-hoon-driving-on-sa-roads/107473360)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## China shows off latest robots, jets and drones at expo
-
-*2026-12-08*
-
-US military heavyweights have been spotted at China's biggest military expo, which showcases the country's latest technological developments to the world.
-
-> 原文出處：[China shows off latest robots, jets and drones at expo](https://www.abc.net.au/news/2026-12-08/airshow-china-humanoid-robot-soldier-jets-drones/107473338)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Paramedics 'deserve to do their jobs without fear' as abuse increases
-
-*2026-12-08｜Monte Bovill*
-
-Paramedics and ambulance call-takers in the ACT are facing increasing incidents of violence and aggression, prompting a call for Canberrans to "do much better than this".
-
-> 原文出處：[Paramedics 'deserve to do their jobs without fear' as abuse increases](https://www.abc.net.au/news/2026-12-08/occupational-violence-act-paramedics-ambulance-call-takers/107474496)｜授權：版權屬澳洲廣播公司（ABC）及公眾

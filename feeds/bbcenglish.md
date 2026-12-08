@@ -30,7 +30,7 @@ With just over a fortnight to go before Andy Burnham's self-imposed deadline, co
 ---
 ## AI told the BBC how to build and detonate a bomb
 
-*2026-12-07*
+*2026-12-08*
 
 A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.
 
@@ -288,13 +288,13 @@ The independent commission's report into Manchester City's financial breaches st
 
 
 ---
-## Pochettino criticises Premier League over Yoro injury
+## Man Utd drawn away to Chelsea in FA Cup third round
 
 *2026-12-07*
 
-Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.
+Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.
 
-> 原文出處：[Pochettino criticises Premier League over Yoro injury](https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Man Utd drawn away to Chelsea in FA Cup third round](https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -328,13 +328,13 @@ BBC Sport looks at the key talking points heading into arguably the biggest figh
 
 
 ---
-## Who are the Man City officials in 'sham' funding 'circle of trust'?
+## I'm a Celebrity winner Rooney's brand could 'skyrocket'
 
-*2026-12-07*
+*2026-12-08*
 
-BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.
+Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Here!
 
-> 原文出處：[Who are the Man City officials in 'sham' funding 'circle of trust'?](https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[I'm a Celebrity winner Rooney's brand could 'skyrocket'](https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

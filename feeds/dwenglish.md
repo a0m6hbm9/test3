@@ -1,3 +1,13 @@
+## Saxony-Anhalt: Far-right AfD makes historic bid to govern
+
+*2026-12-08*
+
+If elected, Ulrich Siegmund would be Germany's first far-right state premier since the defeat of Nazism in 1945. Follow DW.
+
+> 原文出處：[Saxony-Anhalt: Far-right AfD makes historic bid to govern](https://www.dw.com/en/saxony-anhalt-far-right-afd-makes-historic-bid-to-govern/live-80147209?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Trump threatens Ukraine aid cuts if US government shuts down
 
 *2026-12-08*
@@ -185,16 +195,6 @@ Two years after the end of the Assad dictatorship, Syria's new leadership has in
 A German-Iranian man has been convicted of abusing children and young people online, causing one to kill themselves.
 
 > 原文出處：[Germany: 'White Tiger' online abuser gets over 9 years in jail](https://www.dw.com/en/germany-white-tiger-online-abuser-gets-over-9-years-in-jail/a-80157407?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Malaysia confirms MH370 search has resumed
-
-*2026-12-07*
-
-The search for the flight, which went missing over a decade ago, will be held over a period of 60 days. It is being carried out by a private US and UK-based firm with the understanding of the Malaysian government.
-
-> 原文出處：[Malaysia confirms MH370 search has resumed](https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
