@@ -16,7 +16,7 @@
 - 官方網站：https://thewitnesshk.com/
 - 授權條款：CC BY 4.0
 - 轉載條件：須標明出處《法庭線》；相片及影片版權保留，本轉載 只轉載文字。
-- 最新文章時間：2026-12-08 06:22 UTC
+- 最新文章時間：2026-12-08 06:38 UTC
 - 訂閱：[XML](thewitness.xml)｜[MD](thewitness.md)
 
 ## 集誌社 The Collecture
@@ -192,7 +192,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 14:14 UTC
+- 最新文章時間：2026-12-08 14:28 UTC
 - 訂閱：[XML](cna.xml)｜[MD](cna.md)
 
 ## SBS 中文（澳洲特別廣播服務）
@@ -228,7 +228,7 @@
 - 授權條款：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 - 轉載條件：新傳媒為新加坡政府全資擁有（淡馬錫控股）的媒體集團；須註明出處 8world 並附原文連結。
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 14:18 UTC
+- 最新文章時間：2026-12-08 14:28 UTC
 - 訂閱：[XML](8world.xml)｜[MD](8world.md)
 
 ## BBC News 中文（繁體）
@@ -300,7 +300,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 06:21 UTC
+- 最新文章時間：2026-12-08 06:30 UTC
 - 訂閱：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)
 
 ## ABC News English（澳洲廣播公司英文）
@@ -318,7 +318,7 @@
 - 授權條款：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 - 轉載條件：韓聯社內容受版權保護，須註明出處 韓聯社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：韓聯社為韓國法定國家通訊社，接受政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 15:24 UTC
+- 最新文章時間：2026-12-08 15:32 UTC
 - 訂閱：[XML](yna.xml)｜[MD](yna.md)
 
 ## 原視新聞網 TITV News（財團法人原住民族文化事業基金會）
@@ -336,7 +336,7 @@
 - 授權條款：版權屬客家公共傳播基金會及公眾
 - 轉載條件：客新聞由客家委員會公帑設立之客家公共傳播基金會營運；須註明出處 客新聞並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：客新聞（HakkaNews）由台灣客家委員會公帑設立之客家公共傳播基金會營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 11:54 UTC
+- 最新文章時間：2026-12-08 14:12 UTC
 - 訂閱：[XML](hakkanews.xml)｜[MD](hakkanews.md)
 
 ## 聯合早報（新報業媒體信託 SPH Media）
@@ -345,7 +345,7 @@
 - 授權條款：版權屬新報業媒體信託（SPH Media Trust）所有
 - 轉載條件：聯合早報由新加坡政府資助之新報業媒體信託出版；須註明出處 聯合早報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：聯合早報所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 14:23 UTC
+- 最新文章時間：2026-12-08 14:40 UTC
 - 訂閱：[XML](zaobao.xml)｜[MD](zaobao.md)
 
 ## 紅螞蟻 RedAnts（新報業媒體信託 SPH Media）

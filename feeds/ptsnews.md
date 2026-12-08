@@ -490,7 +490,7 @@ NASA表示，位於美國新墨西哥州、澳洲和日本的地面站，每天�
 
 金融業資安事件連環爆，繼永豐銀行客戶存款遭盜轉、新光人壽500多件電子保單遭非法下載後，如今台灣人壽也爆出資安事件，初估54萬筆客戶資料遭異常存取。專家提醒，個資一旦落入詐騙集團手中，恐讓民眾更容易受騙。面對駭客可能利用AI發動攻擊，企業更應強化身分驗證、權限控管，並即時偵測異常行為。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304098%2Fconversions%2FRENzkkGmB9woTLyDVGKIfjotleuTHPzivhDdeuEO-cover_lg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304178%2Fconversions%2FBvPjxioZMvFgkHXj5GS0WKeYR7dAGJdXiDrz7Erm-cover_lg.webp&q=75)
 
 在平板上登入系統，完成身分驗證後，保險業務員就能查閱客戶資料、辦理投保，這是台灣人壽的行動投保系統，取代傳統紙本作業。不過如今系統中的行動投保建議書工具，卻爆出資安事件。台灣人壽母公司中信金發布重訊，證實行動投保建議書系統遭未經授權查詢，已啟動防禦措施，並通報主管機關。
 

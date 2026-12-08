@@ -1,3 +1,45 @@
+## 东海岸路住宅地段 两公司以约1亿4226万元标得
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fura_award_tender_east_coast_road.png%3Fitok%3DS9Cd7PfK&q=75)
+
+东海岸路的住宅地段（图：市区重建局网站）
+
+东海岸路一幅99年地契的住宅地段，由Teambuild Village和Macritchie Developments两家公司组成的财团，以约1亿4226万元标得。
+
+地段在今年9月29日推出招标，这个月3日截止招标，共收到五份竞标书；得标价相等于每平方米总楼面面积约1万6157元。
+
+地段由两幅地块组成，总面积为5503平方米，最高许可总楼面面积为8805平方米，预计可兴建约85个住宅单位。
+
+2 firms win East Coast Road residential site with bid of about S$142.26 million
+
+Teambuild Village and Macritchie Developments has won the tender for a 99-year leasehold residential site on East Coast Road with a bid of about S$142.26 million.
+
+The site was launched for tender on Sep 29 this year, with the tender closing on the 3rd of this month, and drew five bids. The winning bid works out to about S$16,157 per square metre per plot ratio.
+
+The site comprises two plots with a total area of 5,503 square metres and a maximum permissible gross floor area of 8,805 square metres, and is expected to yield about 85 residential units.
+
+东海岸路一幅99年地契的住宅地段，由两家公司组成的财团以最高价标下。得标价超过1亿4000万元。
+
+市区重建局今天（8日）发表文告指出，这幅住宅地段由Teambuild Village和Macritchie Developments两家公司联合标得。
+
+得标价为1亿4225万8000元。相等于每平方米总楼面面积1万6156.50元。
+
+，这幅地段在今年9月29日推出招标，并在这个月3日截止招标，共收到五份竞标书。
+
+地段由两幅地块组成，面积分别为2481.1平方米和3021.9平方米。地段可用于住宅发展，最高许可总楼面面积为8805平方米。
+
+市建局早前估计，这幅地段可兴建约85个住宅单位。
+
+东海岸路住宅地段招标截止 最高出价达1亿4226万元
+
+![东海岸路住宅地段招标截止 最高出价达1亿4226万元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F29%2Fscreenshot_2026-09-29_133921.png%3Fitok%3DKr-3rWXC&q=75)
+
+> 原文出處：[东海岸路住宅地段 两公司以约1亿4226万元标得](https://www.8world.com/singapore/ura-award-tender-for-east-coast-road-site-3363471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 旋转拍卖五个市场中 我国二手物品交易量最高
 
 *2026-12-08*
@@ -368,29 +410,25 @@ There are currently 17 active dengue clusters islandwide, including three hotspo
 
 
 ---
-## 两狮城男涉境外大耳窿集团 遭印尼遣返后在樟宜机场被捕
+## 美洲风暴肆虐 多地房屋受损
 
-*2026-12-07*
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Ftwo_men_charged.jpg%3Fitok%3Dw6n8kBL_&q=75)
+极端天气持续吹袭全球多地，日本气象厅表示，东京今年的累计降雨量达到2230毫米，创下151年来的有记录新高。美国南部近来则遭暴雨和多股龙卷风侵袭，造成20多人受伤。
 
-两嫌犯抵达樟宜机场后，随即被刑事侦查局人员逮捕。（图：新加坡警察部队）
+美国佐治亚州周末时遭强风侵袭，一座旧教堂的屋顶被掀翻。附近居民表示风暴来袭前，没有听到任何警报。
 
-两名涉嫌参与境外无牌放贷集团活动的新加坡籍男子，从印度尼西亚被遣返回国后遭警方逮捕。他们将在星期二（8日）被控上法庭。
+居民克里斯滕说：“我听到外头的风势越来越强，再次走出屋外时，天空泛着绿光，还听到像货运列车驶过的巨响，我赶紧躲进屋内把门关上。”
 
-警方星期一晚间（7日）发文告说，两名男子分别36岁和38岁，因涉嫌参与一个以本地居民为目标的境外无牌放贷集团，早前被警方通缉。警方相信，这个集团与至少1500起非法放贷活动的报案有关。
+这股大型风暴横扫美国南部多个地区，并在多个州带来暴雨和龙卷风天气。密西西比州有多栋房屋被摧毁，阿肯色州也有超过200栋建筑物受损，当地州长已宣布进入紧急状态。
 
-两人早前因涉嫌在印尼从事犯罪活动，而在峇厘岛被拘留。印尼移民当局星期天（6日）将他们遣返回新加坡。两人抵达樟宜机场后，随即被刑事侦查局人员逮捕。
+巴西圣保罗州则受到正在南部移动的温带气旋影响，当地超过180棵树木被暴风雨天气吹倒，90万用户一度断电。大规模停电也影响机场和医院运作。超过八成受影响的用户，在同一天已陆续恢复供电。
 
-两人因涉嫌协助经营无牌放贷业务，抵触《放贷人法令》，星期二将被控上法庭。
+卡萨地带连日来的狂风暴雨也让140万名流离失所的巴勒斯坦人雪上加霜。当地过去一个星期有10万多顶帐篷被淹或受损，超过22万人受到影响。
 
-根据法令，初犯者一旦罪成，将面对最长四年监禁、3万至30万元罚款，以及最多六下鞭刑。
+这名巴勒斯坦男子表示家当都已湿透，不知道晚上能带孩子到哪里过夜。
 
-刑事侦查局局长林玮扬高级助理警察总监表示，警方将不遗余力追查涉及非法放贷集团的不法分子，并将他们绳之以法。他也感谢印尼当局协助将两名男子遣返回国。
-
-警方呼吁公众，如果掌握任何涉及非法放贷活动的线索，可拨打警方热线1800-255-0000，或通过警方网站提供资料。所有信息都将保密。
-
-> 原文出處：[两狮城男涉境外大耳窿集团 遭印尼遣返后在樟宜机场被捕](https://www.8world.com/singapore/two-men-unlicensed-moneylending-3363146)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[美洲风暴肆虐 多地房屋受损](https://www.8world.com/world/storm-3363476)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -711,36 +749,6 @@ Nestle is investigating a suspected cyber security incident and said business op
 组织威胁，如果雀巢不以加密货币比特币（Bitcoin）或门罗币（Monero）支付8000万美元的赎金，就会在这个月26日左右，公开这些数据。
 
 > 原文出處：[黑客盗文件勒索逾1亿元 雀巢展开调查](https://www.8world.com/world/nestle-3363231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 特朗普警告若政府停摆 将撤军削减援乌资金
-
-*2026-12-08*
-
-特朗普警告，若联邦政府停摆，美国将从亚洲、欧洲等地撤走驻军。
-
-他称停摆也将使美国无法继续对外援助，包括削减对乌克兰资助。
-
-美国临时拨款11日到期，两党正赶在期限前谈判避免停摆。
-
-Donald Trump warns of troop withdrawals, less Ukraine funding if government shuts down
-
-Donald Trump warned that if the federal government shuts down, the United States will withdraw troops stationed in Asia, Europe and elsewhere. He said a shutdown would also leave the US unable to continue foreign aid, including cuts to funding for Ukraine. Temporary US government funding expires on the 11th, and both parties are negotiating ahead of the deadline to avoid a shutdown.
-
-美国总统特朗普警告，如果联邦政府停摆，美国将从亚洲和欧洲撤走驻军，并进一步削减对乌克兰的资助。
-
-特朗普在自家社交平台发文说，如果民主党迫使政府停摆，美国将被迫从亚洲、欧洲包括乌克兰和北大西洋公约组织盟国、以及非洲和其他地区撤走美军。
-
-此外，美国也将无法继续对外提供任何援助，包括对乌克兰的援助，也无法向入境美国的非法移民发放救助金。
-
-他说，在来自索马里的非法移民群体中，多达98%依靠纳税人资助的社会福利维生。
-
-特朗普在另一则帖文中批评，国会愿意向乌克兰提供无限量的资金、弹药和全球最先进的武器，却拒绝通过他要求的庞大军费预算，做法实在讽刺。
-
-美国联邦政府的临时拨款星期五（11日）到期。共和、民主两党正设法在期限前达成协议，避免联邦政府停摆。
-
-> 原文出處：[特朗普警告若政府停摆 将撤军削减援乌资金](https://www.8world.com/world/donald-trump-3363221)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

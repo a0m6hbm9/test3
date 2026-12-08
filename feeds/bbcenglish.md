@@ -18,13 +18,13 @@ The girl will become only the second child to be awarded the UK's highest civili
 
 
 ---
-## Has Burnham's pledge to end homelessness by Christmas hit a rough patch?
+## Is Burnham on track to meet target of ending rough sleeping by Christmas?
 
 *2026-12-08*
 
 With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.
 
-> 原文出處：[Has Burnham's pledge to end homelessness by Christmas hit a rough patch?](https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Is Burnham on track to meet target of ending rough sleeping by Christmas?](https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -108,16 +108,6 @@ French billionaire Vincent Bolloré was hit in the face by a bystander, as he en
 
 
 ---
-## Seven key questions about the UK's social media ban for under-16s
-
-*2026-12-07*
-
-When will the social media ban come in, what's included, how will age checks work and other questions answered.
-
-> 原文出處：[Seven key questions about the UK's social media ban for under-16s](https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Two years after Assad, optimism gives way to realism in Syria
 
 *2026-12-08*
@@ -125,6 +115,16 @@ When will the social media ban come in, what's included, how will age checks wor
 It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.
 
 > 原文出處：[Two years after Assad, optimism gives way to realism in Syria](https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Seven key questions about the UK's social media ban for under-16s
+
+*2026-12-07*
+
+When will the social media ban come in, what's included, how will age checks work and other questions answered.
+
+> 原文出處：[Seven key questions about the UK's social media ban for under-16s](https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,6 +288,16 @@ The independent commission's report into Manchester City's financial breaches st
 
 
 ---
+## I'm a Celebrity winner Rooney's brand could 'skyrocket'
+
+*2026-12-08*
+
+Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Here!
+
+> 原文出處：[I'm a Celebrity winner Rooney's brand could 'skyrocket'](https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Man Utd drawn away to Chelsea in FA Cup third round
 
 *2026-12-07*
@@ -295,6 +305,16 @@ The independent commission's report into Manchester City's financial breaches st
 Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.
 
 > 原文出處：[Man Utd drawn away to Chelsea in FA Cup third round](https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Former England captain Knight retires
+
+*2026-12-07*
+
+Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.
+
+> 原文出處：[Former England captain Knight retires](https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -308,16 +328,6 @@ All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the 
 
 
 ---
-## Former England captain Knight retires from cricket
-
-*2026-12-07*
-
-Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.
-
-> 原文出處：[Former England captain Knight retires from cricket](https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## A punch machine and overnight trains - Fury-Joshua talking points
 
 *2026-12-07*
@@ -328,20 +338,10 @@ BBC Sport looks at the key talking points heading into arguably the biggest figh
 
 
 ---
-## I'm a Celebrity winner Rooney's brand could 'skyrocket'
+## Vote for your Sports Personality Team of the Year
 
 *2026-12-08*
 
-Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Here!
+Arsenal men, Mercedes F1 and Europe's Solheim Cup team are shortlisted for the BBC Sports Personality Team of the Year award.
 
-> 原文出處：[I'm a Celebrity winner Rooney's brand could 'skyrocket'](https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Two Major League Baseball pitchers convicted in six-figure gambling scheme
-
-*2026-12-07*
-
-The Cleveland Guardians players had been accused of rigging bets placed on individual pitches.
-
-> 原文出處：[Two Major League Baseball pitchers convicted in six-figure gambling scheme](https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Vote for your Sports Personality Team of the Year](https://www.bbc.co.uk/sport/articles/ckge3x8yzd27o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

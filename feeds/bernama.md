@@ -22,11 +22,11 @@
 
 她也透露，下议院议长丹斯里佐哈里阿都在与公账会会面时，建议公账会在本次国会会议期间将报告装订成册，以便存放在国会图书馆，作为学术参考资料。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
 
 > 原文出處：[公共采购及项目管理漏洞频现 · 公账会忧滥权资金流失恐重演](https://bernama.com/man/news.php?id=2645352)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -68,11 +68,11 @@ MyDigital ID公司总执行长聂希山指出，这三个受监管领域是该�
 
 目前MyDigital ID已整合约235个公共及私人领域应用程序，并提供超过1000项服务，注册人数从2025年底的700万人，增至目前的1500万人。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
 
 > 原文出處：[MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗](https://bernama.com/man/news.php?id=2645319)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -118,11 +118,11 @@ MyDigital ID公司总执行长聂希山指出，这三个受监管领域是该�
 
 这起运毒案于上月被揭发，执法人员当时在准备装上一架空军运输机的行李中，查获重达96.64公斤的疑似冰毒（黑市价值达483万令吉），以及6.98公斤化学物质。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[利用空军设施运毒案·警揭主谋协调人身份](https://bernama.com/man/news.php?id=2645017)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -182,13 +182,49 @@ SPM泄题案: 3教师被控24罪不允保释【视
 
 考试局随后将2026年SPM受影响科目的重考日期定于2027年1月11日至18日。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
+
+> 原文出處：[SPM泄题案: 3教师被控24罪不允保释【视频】](https://bernama.com/man/news.php?id=2644938)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 三苏申请永久取回护照被驳回 · 允赴海外活动明年125须归还
+
+*BERNAMA*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa&q=75)
+
+（吉隆坡8日马新社讯）吉隆坡地庭今日驳回首相前高级政治秘书拿督斯里三苏依斯干达提出永久取回其国际护照的申请，以方便他出席数项海外活动。
+
+法官苏扎娜在聆审三苏依斯干达代表律师提呈的宣誓书，以及控方的书面陈词后，作出上述裁决。
+
+“不过，法庭批准律师提出的申请，准许即日起将护照暂时交还申请人（三苏依斯干达），申请人必须在2027年1月25日或之前将护照交还法庭，并且必须出席任何法庭排定的每一次审讯。”
+
+今日出庭者包括三苏依斯干达的代表律师拿督阿米尔韩沙及郑清丰，以及副检察司诺莎兹瓦妮和埃丝特雅辛莎。
+
+现年51岁的三苏依斯干达提出申请的理由是他需要在今年11月和12月期间前往海外参加数项活动，包括前往爱尔兰，以及波斯尼亚和黑塞哥维那。
+
+他面对两项控罪，被控同意收受商人拿督刁健城给予的14万令吉现金贿赂，作为协助后者旗下公司获得沙巴矿产勘探执照批准的报酬。
+
+他还面对另两项控罪，即从同一人处获得价值1万4580令吉零3仙和2万2249令吉的家具和电器作为贿赂，以达成上述相同目的。
+
+根据控状，上述罪行于2023年12月7日至2024年1月31日，以及2023年11月24日至2024年3月5日期间，在武吉班达拉雅一个场所、吉隆坡苏丹希沙慕丁路一家酒店的停车场，以及布城14区P14A 1/1路发生。
+
+三苏依斯干达也面对另一项控罪，即获得总额6万4924令吉的贿赂，该笔款项存入Rahmalidya Buyong名下的联昌银行账户，用于支付武吉班达拉雅一间房屋的租金，以协助刁健城旗下公司获得沙巴矿产勘探执照的批准。
+
+他被控抵触2009年反贪污委员会法令第17(a)条文（索取或收受贿赂），并可在同法令第24（1）条文下治罪，一旦罪成，可被判最高20年监禁，以及罚款不少于贿金的5倍或1万令吉，视何者更高。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
-> 原文出處：[SPM泄题案: 3教师被控24罪不允保释【视频】](https://bernama.com/man/news.php?id=2644938)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[三苏申请永久取回护照被驳回 · 允赴海外活动明年125须归还](https://bernama.com/man/news.php?id=2645391)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -218,11 +254,11 @@ SPM泄题案: 3教师被控24罪不允保释【视
 
 欲掌握第13届砂拉越州选的最新消息，可浏览马新社专页 https://election.bernama.com/prn/sarawak/2026/ 。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[继森甲后砂州选也采OCR-VA · 选委会放眼全国大选全面推行](https://bernama.com/man/news.php?id=2645286)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -246,6 +282,10 @@ SPM泄题案: 3教师被控24罪不允保释【视
 
 RelatedNews Recommended
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
+三苏申请永久取回护照被驳回 · 允赴海外活动明年125须归还
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 公共采购及项目管理漏洞频现 · 公账会忧滥权资金流失恐重演
@@ -254,25 +294,21 @@ RelatedNews Recommended
 
 马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
-
 > 原文出處：[柔佛发展工程优先本地承包商 · 元首：确保本土公司直接参与](https://bernama.com/man/news.php?id=2645277)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
-## 砂州选12时提前投票率70.84% · 38违规投报交警方2宗呈反贪会
+## 砂州选2时提前投票率88.69% · 38违规投报交警方2宗呈反贪会
 
 *BERNAMA*
 
-砂州选12时提前投票率70.84% · 38违规投
+砂州选2时提前投票率88.69% · 38违规投�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F74057dfd1826d60328d8e01dac252afe6b1772a2c9c08&q=75)
 
-（古晋8日马新社讯）第13届砂拉越州选举今日举行提前投票，38个出现竞选的州议席的52个提前投票中心于今早8时准时开放，截至中午12时的投票率已达70.84%。
+（古晋8日马新社讯）第13届砂拉越州选举今日举行提前投票，38个出现竞选的州议席的52个提前投票中心于今早8时准时开放，截至下午2时的投票率已达88.69%。
 
-根据选举委员会面子书贴文，截至上述时间已有1万2501人投票，其中5977人为警察、普通行动部队成员及配偶（占78.57%），以及6524名军人及配偶（64.98%）。
+根据选举委员会面子书贴文，截至上述时间已有1万5652人投票，其中6819人为警察、普通行动部队成员及配偶（占89.64%），以及8833名军人及配偶（87.98%）。
 
 另外，选委会主席拿督斯里南兰哈伦指出，在巴莱林呤州议席的所有6名提前投票选民，已于上午8时55分完成投票。
 
@@ -296,13 +332,13 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 欲掌握第13届砂拉越州选的最新消息，可浏览马新社专页 https://election.bernama.com/prn/sarawak/2026/ 。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-> 原文出處：[砂州选12时提前投票率70.84% · 38违规投报交警方2宗呈反贪会](https://bernama.com/man/news.php?id=2645276)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[砂州选2时提前投票率88.69% · 38违规投报交警方2宗呈反贪会](https://bernama.com/man/news.php?id=2645276)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -336,11 +372,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 “移民拘留营向每一名拘留者提供饮食的费用为每天15令吉，因此，试想想我们耗费的金钱总数。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[马泰陆路边界可疑入境活动增 · 印度公民明年起恢复签证措施](https://bernama.com/man/news.php?id=2644998)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -382,67 +418,13 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 全国也已鉴定8180所临时疏散中心，总容量约187万人，以应对可能发生的水灾。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[武装部队5234军人950设备·就绪应对东北季候风水灾](https://bernama.com/man/news.php?id=2644951)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 大马次阶遣返行动·遣返1450缅被扣者【视频】
-
-*BERNAMA*
-
-大马次阶遣返行动·遣返1450缅被扣者�
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F489565ff8848dd3e82d9a343712413666b164ec155036&q=75)
-
-（红土坎7日马新社讯）马来西亚今日展开第二阶段遣返行动（Ops Pier 2.0），将大马半岛14座移民局扣留营的1450名缅甸籍被扣者遣返原籍国。
-
-上述被扣者包括1265名男性、152名女性和33名儿童。
-
-移民局（行动）副总监拿督洛曼艾芬迪说，两个阶段遣返行动累计遣返人数已达2926人，朝两国商定的5000人遣返目标迈进。
-
-他说，本次遣返行动通过位于红土坎的大马皇家海军港口进行，动用3艘缅甸海军舰艇，包括一艘医疗船，并有来自多个政府机构的约900人参与。
-
-“这是昌明政府为解决外籍人士长期被扣留在移民局扣留营的问题所采取的方案之一。”
-
-他今日在红土坎海军基地就第二阶段缅甸籍被扣者遣返计划，在“KD马哈旺沙号”（KD Mahawangsa）军舰上召开记者会时这么说。
-
-洛曼指出，此举也有助于缓解扣留营拥挤问题，减轻政府财政负担，并优化国家执法资源和能力。
-
-他说，这项行动援引1959/63年移民法令（155法令）展开，涉及身份和国籍核实、文件处理、法律筛查、自愿遣返意愿确认，以及健康检查等程序。
-
-他指出，有关程序充分考量每名被扣者的身份和个人情况，以确保遣返工作有序、安全且符合人道原则。
-
-他解释，本次行动仅涉及移民局扣留营内的缅甸籍被扣者，并非全面遣返难民的计划；整体难民管理方面，政府正通过移民局推行难民登记文件（DPP）制度，以便根据经过核实的数据，展开更系统化和目标式管理工作。
-
-此外，洛曼透露，从今年1月1日至今，大马已陆续将总计1万4263名缅甸公民遣返原籍国。
-
-“因此，这项工作一直持续进行，目前还有一些人留在扣留营内等待遣返。”
-
-他说，大马与缅甸携手推行该行动，体现两国在应对非正规移民挑战和移民管理方面的共同利益。
-
-不过，他强调，该合作并不影响大马针对缅甸局势所秉持的立场，以及对东盟“五点共识”的承诺。
-
-“昌明政府将继续采取坚定、有规划且负责任的措施处理外籍人士管理问题，在不忽视人道原则的前提下，优先维护国家安全、主权、公共秩序和大马人民福祉。”
-
-遣返行动于今早8时开始，动用43辆巴士载送被扣者。
-
-今年9月29日，我国展开首阶段遣返行动，动用3艘缅甸海军舰艇，从同一座海军基地遣返1476名缅甸籍被扣者。
-
-此前，首相拿督斯里安华于7月29日宣布，经过两国政府协商，缅甸同意接收约5000名被大马扣留的缅甸公民。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-> 原文出處：[大马次阶遣返行动·遣返1450缅被扣者【视频】](https://bernama.com/man/news.php?id=2644877)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -478,11 +460,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 国际反贪日定于每年12月8日举行，以彰显全球打击贪污的共同承诺，且体现2003年10月31日通过的《联合国反腐败公约》（UNCAC）的精神。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[廉正是经济发展基石而非障碍 · 反贪会：建立负责任商业生态](https://bernama.com/man/news.php?id=2645303)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -506,11 +488,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 “重要的是，数码化发展必须带来切实的效益，无论是让人民拥有获取教育的更佳途径、更方便处理日常事务，还是为人民提供更开放的商业机会。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[安华促扩大教育机构互联网覆盖](https://bernama.com/man/news.php?id=2645052)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -536,11 +518,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 2023年9月，一家洋灰生产商在法庭上诉中胜诉，获准将该寺庙逐出有关地段，不过，此举遭到文化遗产和自然保育团体反对，他们要求保护拱桥山的文化价值和独特生态系统。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[安华促尽快解决释迦圣法岩寺课题](https://bernama.com/man/news.php?id=2644984)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -572,11 +554,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F97919d9af7e26f865b3f88da1d4c553b5ed60c4c5fc14-medium&q=75)
 
 > 原文出處：[马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信](https://bernama.com/man/news.php?id=2645350)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -622,11 +604,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 他希望双方通过分享专业知识及经验，能够加强两国应对安全挑战的能力，同时提高灾害管理方面的应急准备。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[卡塔尔投资局有意拓展在马投资·扎希：加强安全及灾害管理合作](https://bernama.com/man/news.php?id=2645249)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -664,11 +646,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 卡塔尔是大马在西亚的主要战略伙伴之一，两国去年的双边贸易额达33亿7000万令吉（7亿9000万美元）。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[扎希：大马愿与格鲁吉亚分享清真认证专业](https://bernama.com/man/news.php?id=2645057)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -698,11 +680,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 他解释，部门通过MIDA持续鼓励企业采用创新的节能节水技术，以改善和优化各自数据中心设施在运作阶段的PUE及WUE表现。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[特工队批准60数码中心项目·未达水电效率目标不获激励](https://bernama.com/man/news.php?id=2644816)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -734,11 +716,11 @@ MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗
 
 他说，国人能够理解其他社群的语言、文化、习俗及信仰，使我国在与中国及西亚国家开展商业往来时具备优势。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[批近9亿融资予槟城7000企业家·沈志强：拨款2.3亿助华裔商贩](https://bernama.com/man/news.php?id=2644191)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -768,10 +750,10 @@ Karpowership 是一家全球能源企业，三十余年来始终致力于交付�
 
 SOURCE: KARPOWERSHIP GLOBAL DMCC
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3a3d6fa1d0e5e982682b39858c14584d66fd270c2b118-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F207963b5c6e9fa1d8624efe3fd76b2b66acdada45ac41-medium&q=75)
 
 > 原文出處：[Karpowership 凭借塞内加尔开创性 LNG-to-Power 项目荣获能源转型奖](https://bernama.com/man/news.php?id=2644940)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有

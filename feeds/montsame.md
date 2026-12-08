@@ -1372,18 +1372,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 
 ---
-## 芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
-
-*2026-11-06*
-
-芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
-
-![6aed8f6a467f0.jpeg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6aed8f6a467f0.jpeg&q=75)
-
-> 原文出處：[芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演](https://montsame.mn/cn/article/mpost-414869)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
-
-
----
 ## 全球女性议员大会圆满结束
 
 *2026-10-13*
@@ -1403,3 +1391,15 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ![6ab9bfac9a609.jpeg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ab9bfac9a609.jpeg&q=75)
 
 > 原文出處：[蒙古国记者团参访中国四川之行](https://montsame.mn/cn/article/mpost-410835)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有
+
+
+---
+## “感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱
+
+*2026-09-24*
+
+“感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱
+
+![6ab4ca9c22f71.jpeg](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ab4ca9c22f71.jpeg&q=75)
+
+> 原文出處：[“感知中国”内蒙古文化周文艺演出深受蒙古国观众喜爱](https://montsame.mn/cn/article/mpost-410668)｜授權：版權屬蒙古國家通訊社（MONTSAME）所有

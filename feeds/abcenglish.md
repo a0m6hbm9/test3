@@ -160,7 +160,7 @@ Former QBCC commissioner Brett Bassett has told a commission of inquiry into the
 ---
 ## Woolworths shuts down website and rewards program after cyber attack
 
-*2026-12-08｜Emilia Terzon and Scout Wallen*
+*2026-12-08｜Emilia Terzon, Scout Wallen, and Andrew Thorpe*
 
 Woolworths shuts down its website and rewards program in Australia and New Zealand as it investigates a further cybersecurity incident.
 
