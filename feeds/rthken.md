@@ -1,6 +1,18 @@
-## https://news.rthk.hk/rthk/en/component/k2/1880712-20261208.htm
+## Hong Kong hosts Olympic assembly for first time
 
-> 原文出處：[https://news.rthk.hk/rthk/en/component/k2/1880712-20261208.htm](https://news.rthk.hk/rthk/en/component/k2/1880712-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+Hong Kong hosts Olympic assembly for first time
+
+2026-12-08 HKT 13:21
+
+![The 28th Association of National Olympic Committees (ANOC) General Assembly opens at AsiaWorld-Expo. Photo courtesy of Sports Federation and Olympic Committee of Hong Kong, China](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880712_1_L_20261208120834.jpg&q=75)
+
+The 28th Association of National Olympic Committees (ANOC) General Assembly opens at AsiaWorld-Expo. Photo courtesy of Sports Federation and Olympic Committee of Hong Kong, China
+
+Hong Kong is hosting the 28th Association of National Olympic Committees (ANOC) General Assembly for the first time, bringing leaders from more than 200 national Olympic committees to the city. The four-day gathering gives global sports leaders a platform to discuss the future of the Olympic movement. Speaking at the opening ceremony on Tuesday, Chief Secretary Eric Chan described hosting the assembly as a historic moment for Hong Kong, saying sport has a unique power to bring people together. He said Hong Kong has long shared the core Olympic values of excellence, friendship and respect and remains committed to promoting sports locally. "Over the past decades, Hong Kong has steadily transformed its sporting culture," he said. "We are dedicating our efforts and resources on five key policy objectives: promoting sports in the community, supporting elite sports development, enhancing sports professionalism, promoting Hong Kong as a centre for major international sports events, and developing sports as an industry." Chan added that Hong Kong has proven its ability to host major international sporting events, citing last year’s co-hosting of the National Games as well as flagship events such as the World Fencing Championships and the Rugby Sevens. Over the coming days, interactive discussions and panel sessions will address issues facing the global Olympic community, including athlete welfare and career transitions, good governance, youth engagement and the road to Los Angeles 2028. ANOC President Robin Mitchell said the event is extremely important for advancing the Olympic movement. "We welcome your views, ideas and perspectives, and our diversity is our greatest strength. By engaging in constructive discussions, we can ensure we emerge even stronger," he said. During the assembly, an election will be held to choose his successor. The two candidates for the 2026-2030 presidency are Mustapha Berraf of Algeria and Alejandro Blanco of Spain. For his part, Timothy Fok, president of the Sports Federation and Olympic Committee of Hong Kong, China, said the gathering of Olympic leaders under one roof is a powerful reminder of unity and friendship. He said the event is not only a proud milestone but also shows the SAR's commitment to advancing international sport.
+
+Edited by Edmond Fong
+
+> 原文出處：[Hong Kong hosts Olympic assembly for first time](https://news.rthk.hk/rthk/en/component/k2/1880712-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -40,15 +52,43 @@ Edited by Edmond Fong
 
 
 ---
-## https://news.rthk.hk/rthk/en/component/k2/1880704-20261208.htm
+## China Nov exports up 30.2pc, imports surge 41.8pc
 
-> 原文出處：[https://news.rthk.hk/rthk/en/component/k2/1880704-20261208.htm](https://news.rthk.hk/rthk/en/component/k2/1880704-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+China's trade surplus swelled to a record US$1.16 trillion in the first 11 months of the year, supporting economic...
+
+China Nov exports up 30.2pc, imports surge 41.8pc
+
+2026-12-08 HKT 12:04
+
+![The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880704_1_L_20261208113551.jpg&q=75)
+
+The country's trade surplus reached US$1.16 trillion in the January-November period and is on track to surpass last year's full-year record. File photo: Reuters
+
+China's trade surplus swelled to a record US$1.16 trillion in the first 11 months of the year, supporting economic growth. Exports rose 30.2 percent in November from a year earlier, customs data showed on Tuesday, roughly in line with a poll forecast for a 30.5 percent increase, though slowing from October's 35.2 percent surge. Imports rose 41.8 percent on year, surpassing the forecast for 40 percent growth and a 41.6 percent expansion the previous month. Strong exports, fuelled by the global AI boom, have helped boost the world's second-largest economy. For the first 11 months of the year, total imports and exports grew 20.8 percent year on year to 49.8 trillion yuan, accelerating from 20 percent in the first 10 months, according to the General Administration of Customs. Imports surged 24.6 percent whereas exports rose 18.1 percent during the January-November period. China's full-year trade surplus for 2026 is on track to surpass last year's record of US$1.19 trillion. The gap was US$117.54 billion in November, widening from US$105.28 billion the previous month. Supported by strong exports, China's economy is on track to meet the government's 4.5 to 5 percent growth target this year, despite weak consumption and a property downturn. Analysts expect exports to remain resilient in the near term, but say this year's pace of growth is unlikely to be sustained over the longer run. They cited challenges such as AI-linked industries outperforming more traditional sectors grappling with weak demand and squeezed profits, as well as friction with trading partners and uncertainty over the AI investment cycle posing risks to export growth. A US-China trade truce that has kept tariffs within agreed limits and maintained flows of Chinese critical minerals is due to expire on January 10. Its extension is expected to feature in talks between President Xi Jinping and US President Donald Trump at an anticipated summit in Miami this month. Investors are also watching China's annual Central Economic Work Conference, typically held in December, for clues on policy priorities and growth support measures for 2027. (Reuters/Xinhua)
+
+Edited by Edmond Fong
+
+> 原文出處：[China Nov exports up 30.2pc, imports surge 41.8pc](https://news.rthk.hk/rthk/en/component/k2/1880704-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
-## https://news.rthk.hk/rthk/en/component/k2/1880700-20261208.htm
+## Lee says design, innovation key to pension schemes
 
-> 原文出處：[https://news.rthk.hk/rthk/en/component/k2/1880700-20261208.htm](https://news.rthk.hk/rthk/en/component/k2/1880700-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+Chief Executive John Lee opened this year’s Global Forum on Private Pensions on Tuesday, saying good designs and i...
+
+Lee says design, innovation key to pension schemes
+
+2026-12-08 HKT 11:32
+
+![John Lee says digitalisation and openness to innovation have strengthened member protection while improving efficiency and lowering costs. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880700_1_L_20261208104757.jpg&q=75)
+
+John Lee says digitalisation and openness to innovation have strengthened member protection while improving efficiency and lowering costs. Photo: RTHK
+
+Chief Executive John Lee opened this year’s Global Forum on Private Pensions on Tuesday, saying good designs and innovation can strengthen retirement payment systems and better protect scheme members. The annual forum in Wan Chai brings together more than 1,000 participants, including pension regulators, experts and representatives from other international organisations. In his address, Lee said empowering pensions means harnessing market forces while guiding the system with purpose. Citing Hong Kong’s first five-year plan, he described the Mandatory Provident Fund, the city’s retirement savings system, as a fully funded, privately managed pillar of retirement protection. Under the "one country, two systems" principle, he added, pension funds can access both mainland and global capital markets through a trusted regulatory framework supported by the rule of law, a low-tax regime and deep asset-management expertise. "In short, Hong Kong empowers pension funds access to a sophisticated ecosystem of investment products, easily and safely," Lee said. "That's where 'good design' comes in. Our MPF system is mandatory. It covers nearly all employees and the self-employed, helping members build retirement savings throughout their working lives. "The system supports adequacy through mandatory contributions from both employers and employees. This is supplemented by voluntary contributions, including tax deductible voluntary contributions, together with the means of supporting employers in providing voluntary contributions to their employees." Lee added that reforms such as the eMPF platform, fee transparency and greater portability have improved cost efficiency and choice. Diversified fund options and member education, he said, are equally important in helping people make informed retirement decisions. Innovation has also delivered tangible results, from the default investment strategy – ready-made, globally diversified, fee-capped options that reduce risks as members approach retirement – to the completed eMPF platform, which covers all 24 MPF schemes. Together, Lee said, digitalisation and openness to innovation have strengthened member protection while improving efficiency and lowering costs. This is the second time Hong Kong has hosted the flagship event, with the last one being a decade ago. The two-day forum runs until Wednesday.
+
+Edited by Edmond Fong
+
+> 原文出處：[Lee says design, innovation key to pension schemes](https://news.rthk.hk/rthk/en/component/k2/1880700-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -88,15 +128,41 @@ Edited by Edmond Fong
 
 
 ---
-## https://news.rthk.hk/rthk/en/component/k2/1880686-20261208.htm
+## Shanghai Marathon winner hails China event organisers
 
-> 原文出處：[https://news.rthk.hk/rthk/en/component/k2/1880686-20261208.htm](https://news.rthk.hk/rthk/en/component/k2/1880686-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+The men's winner of the 2026 Shanghai Marathon has praised organisers of the event after his maiden victory at the...
+
+Shanghai Marathon winner hails China event organisers
+
+2026-12-08 HKT 09:35
+
+![Uganda's Joshua Cheptegei crosses the finish line to win the Shanghai Marathon. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880686_1_L_20261208092610.jpg&q=75)
+
+Uganda's Joshua Cheptegei crosses the finish line to win the Shanghai Marathon. Photo: Reuters
+
+The men's winner of the 2026 Shanghai Marathon has praised organisers of the event after his maiden victory at the distance. Ugandan distance runner Joshua Cheptegei crossed the finish line first at the weekend, clocking two hours and seven minutes. He praised China's high standards of organisation and hospitality. "I am very happy that finally I won my first marathon since shifting from the shorter races about two years ago. I thank China for the high level of good organisation of the event," Cheptegei told Xinhua. The two-time Olympic champion finished more than a minute ahead of Eritrea's Samsom Amare (2:08:02) and fellow Ugandan Abel Chelangat (2:08:15). Despite the hot weather conditions, Cheptegei said his race strategy had worked well. "Shanghai has given me my first marathon victory and I am so grateful," the 30-year-old added. The world record holder in the 5,000 and 10,000 metres finished 12th at the London Marathon earlier this year before going on to claim bronze in the half marathon at the World Athletics Road Running Championships in Copenhagen in September. Cheptegei's victory in Shanghai also secured him qualification for the 2028 Los Angeles Olympic Games. He won the 5,000-metre gold medal at the Tokyo Olympics in 2021 and the 10,000-metre title at the 2024 Paris Olympics. (Xinhua)
+
+Edited by Altis Wong
+
+> 原文出處：[Shanghai Marathon winner hails China event organisers](https://news.rthk.hk/rthk/en/component/k2/1880686-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
-## https://news.rthk.hk/rthk/en/component/k2/1880678-20261208.htm
+## Mum escapes prison by swapping clothes with daughter
 
-> 原文出處：[https://news.rthk.hk/rthk/en/component/k2/1880678-20261208.htm](https://news.rthk.hk/rthk/en/component/k2/1880678-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+Mum escapes prison by swapping clothes with daughter
+
+2026-12-08 HKT 07:58
+
+![Jessica Lancini was serving a 30-year prison sentence for murdering her former husband, but escaped by disguising herself as her own teenage daughter. File photo: handout via Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880678_1_L_20261208075803.jpg&q=75)
+
+Jessica Lancini was serving a 30-year prison sentence for murdering her former husband, but escaped by disguising herself as her own teenage daughter. File photo: handout via Reuters
+
+A Belgian prisoner serving 30 years for murder escaped from jail by swapping clothes with her 15-year-old daughter and slipping past the guards, authorities said on Monday. Jessica Lancini pulled off the brazen escape from Haren prison in Brussels on Sunday when her partner and two daughters visited her, Belgium's prison administration told AFP. Lancini is now on the country's most-wanted list, with the federal police issuing photos of the 44-year-old fugitive late on Monday. "The escape was meticulously planned," said a prison administration spokesperson. "The mother and daughter look very much alike. And by the time the change of person was noticed, it was too late, the exit door was already open." Lancini swapped clothes with her elder daughter during the visit, which was unsupervised. Leaving her daughter behind, she walked out to the car park with her partner and her other daughter. Lancini, originally from Namur, was sentenced to 30 years in prison in March for the murder of her ex-husband, a conviction confirmed last week when her appeal was rejected. While she had originally refused to appear at the trial, she turned herself in after the verdict. Her mother was also convicted in the case, receiving a 14-year prison sentence for complicity, according to Belgian media. Lancini faces up to an additional three years in prison for the offence of escape, which was added to the Belgian Penal Code this year. Her 15-year-old daughter, arrested after the incident, is expected to be brought before a youth judge. Belgium is grappling with chronic prison overcrowding, and inmates' living conditions are regularly criticised by NGOs. Despite being an ultra-modern facility inaugurated in 2022, Haren prison has not escaped criticism, with prison officers' unions saying it is understaffed and relies too much on surveillance through new technologies. "Haren is a hi-tech prison, everything is computerised, automated. If there were a bit more human control, I think Sunday's escape would not have been possible," said Mohamed Bercha, head of the CSC union, on public broadcaster RTBF. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Mum escapes prison by swapping clothes with daughter](https://news.rthk.hk/rthk/en/component/k2/1880678-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -136,15 +202,41 @@ Edited by Cecil Wong
 
 
 ---
-## https://news.rthk.hk/rthk/en/component/k2/1880661-20261208.htm
+## Nigeria declared Ebola-free after no new cases
 
-> 原文出處：[https://news.rthk.hk/rthk/en/component/k2/1880661-20261208.htm](https://news.rthk.hk/rthk/en/component/k2/1880661-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+Nigeria's health minister on Monday declared Africa's most populous country free of Ebola after 42 days withou...
+
+Nigeria declared Ebola-free after no new cases
+
+2026-12-08 HKT 07:21
+
+![It has been 42 days since a Swiss woman, who has recovered, was evacuated from Nigeria. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880661_1_L_20261208024518.jpg&q=75)
+
+It has been 42 days since a Swiss woman, who has recovered, was evacuated from Nigeria. File photo: Reuters
+
+Nigeria's health minister on Monday declared Africa's most populous country free of Ebola after 42 days without a new case following the evacuation of its only infection in the current outbreak. The country reported a case in October involving a 42-year-old Swiss woman, who contracted the strain of Ebola linked to the ongoing outbreak in the Democratic Republic of the Congo while on a trip to Uganda. She was evacuated from Nigeria to Switzerland for treatment and has recovered. "Today is exactly 42 days since that case basically left our shores. We have contained it effectively and fortunately without a single case. We are declaring ourselves Ebola-free from today," Health Minister Muhammad Ali Pate said. The minister made the announcement in an address at the start of a global ministerial conference on antimicrobial resistance in the capital Abuja. World Health Organization (WHO) chief Tedros Adhanom Ghebreyesus, who is attending the conference, hailed Nigeria for its handling of the case. "This milestone is a testament to the swift response of the federal ministry of health, Nigerian CDC, frontline health workers and the vigilance of Nigerians everywhere," Tedros said. The WHO chief at the weekend warned that escalating violence in the eastern DRC was threatening to make the Ebola outbreak in the country "nearly impossible" to contain. The ongoing Ebola epidemic has killed over 6,000 people out of 12,254 cases in the DRC since it was declared in May, making it the worst outbreak of the disease on record in the country. Trials of a vaccine against the Bundibugyo strain started last week, raising hopes of a breakthrough in fighting the spiralling epidemic. The Ebola outbreak is the 17th in the DRC, a vast central African country whose mineral-rich east has been mired in conflict and instability for more than three decades. But no specific vaccine or treatment is approved for the Bundibugyo strain, which is behind the current outbreak. Uganda was declared Ebola-free in August after registering 20 cases, including two deaths. Kenya recorded nine cases. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：[Nigeria declared Ebola-free after no new cases](https://news.rthk.hk/rthk/en/component/k2/1880661-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
-## https://news.rthk.hk/rthk/en/component/k2/1880655-20261208.htm
+## 'Duterte drugs killings turned on and off like water'
 
-> 原文出處：[https://news.rthk.hk/rthk/en/component/k2/1880655-20261208.htm](https://news.rthk.hk/rthk/en/component/k2/1880655-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+'Duterte drugs killings turned on and off like water'
+
+2026-12-08 HKT 07:16
+
+![Rodrigo Duterte faces three counts of crimes against humanity over alleged murders committed as part of a crackdown on drug users and pushers. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880655_1_L_20261208003801.jpg&q=75)
+
+Rodrigo Duterte faces three counts of crimes against humanity over alleged murders committed as part of a crackdown on drug users and pushers. File photo: Reuters
+
+The killings related to former Philippines president Rodrigo Duterte's war on drugs ebbed and flowed, suggesting they were centrally controlled, a political expert told his crimes against humanity trial on Monday. Duterte was able to escalate violence "like a tap" but the killings also declined around events like elections, controversies, or when public opinion turned sour, prosecution witness Sol Iglesias, from the University of the Philippines, told judges. "Turning violence on like water out of a tap, but then being able to turn it off, was something that I saw that was quite remarkable," said the expert. "The violence responded to scrutiny, to democratic scrutiny," she added, noting that lulls in the killings appeared to occur around elections. Iglesias is the third prosecution witness in the blockbuster trial of Duterte, the first Asian former leader to stand in the dock at the ICC. She compiled a report for the prosecution, concluding Duterte had targeted "a fragmented, disorganised urban poor that had little means to fight back." The expert said that she had established what she described as "a pattern of centralised control in the war on drugs under President Duterte." Duterte faces three counts of crimes against humanity over alleged murders committed as part of his brutal crackdown on drug users and pushers, first as mayor of southern Davao City, then as president. Prosecutors say hundreds were killed in Davao and thousands throughout the country when he was president, mostly from poorer communities. Duterte, who sat impassively throughout Monday's hearing, has pleaded not guilty to all three charges. His defence team does not dispute that killings occurred but says they do not reach the necessary threshold for "crimes against humanity" required to be tried at the ICC. They argue that any crimes should be tried in the Philippines. The trial kicked off last Monday with opening statements and included witness testimony from Nobel Peace Prize-winning journalist Maria Ressa. (AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：['Duterte drugs killings turned on and off like water'](https://news.rthk.hk/rthk/en/component/k2/1880655-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---
@@ -190,9 +282,23 @@ Edited by Cecil Wong
 
 
 ---
-## https://news.rthk.hk/rthk/en/component/k2/1880672-20261208.htm
+## 'No green light for Iran-US nuclear talks'
 
-> 原文出處：[https://news.rthk.hk/rthk/en/component/k2/1880672-20261208.htm](https://news.rthk.hk/rthk/en/component/k2/1880672-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+Iran's nuclear chief Mohammad Eslami on Monday said the country's supreme leader Ayatollah Mojtaba Khamenei ha...
+
+'No green light for Iran-US nuclear talks'
+
+2026-12-08 HKT 06:46
+
+![Mohammad Eslami told a group of university students in Tehran that supreme leader Mojtaba Khamenei has not issued any permission for holding nuclear talks. File photo: AFP](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880672_1_L_20261208064634.jpg&q=75)
+
+Mohammad Eslami told a group of university students in Tehran that supreme leader Mojtaba Khamenei has not issued any permission for holding nuclear talks. File photo: AFP
+
+Iran's nuclear chief Mohammad Eslami on Monday said the country's supreme leader Ayatollah Mojtaba Khamenei has not given the permission for nuclear negotiations with the United States. "Up until now, he has not given any permission regarding nuclear negotiations. The other side principally wants it and insists on nuclear negotiations, but we do not have such an order," Eslami said during remarks aired on state TV. Eslami said Iran's negotiating team operates on the basis of decisions made by a committee within the country's Supreme National Security Council, with issues to be raised with the other side reviewed and submitted to the supreme leader in advance. He said the supreme leader has the final say on such matters and his decisions determine the negotiating team's position. The head of Iran's Atomic Energy Organisation also downplayed US President Donald Trump's threats of attacking the Pickaxe Mountain in central Iran, a suspected nuclear site which Tehran denies is such a facility. "Look at the Pickaxe Mountain that they are highlighting so much now. They are constantly stirring it up. So, go and hit that mountain. It is a mountain. They can go and hit it until they die," he told a group of university students in Tehran. In late October, Trump said he still had to "take care" of one or two targets in Iran including the so-called Pickaxe Mountain. "You probably could look at Pickaxe Mountain, and you have to take care of that. We can do that all very quickly," the US president said. The United States and Israel launched the Middle East war on February 28, killing Iran's supreme leader and many other high-ranking military and political officials. The war plunged the region into chaos, with Tehran's retaliatory strikes targeting Washington's Gulf allies, while it argues that it only targets US military bases and facilities in those countries. Tehran has since insisted that Washington meet conditions including the release of frozen assets abroad, sanctions removal and an end to the US naval blockade of Iranian ports in exchange for reopening the strategic Strait of Hormuz, which in normal circumstances carries about one-fifth of global oil supplies. (Xinhua/AFP)
+
+Edited by Cecil Wong
+
+> 原文出處：['No green light for Iran-US nuclear talks'](https://news.rthk.hk/rthk/en/component/k2/1880672-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
 
 ---

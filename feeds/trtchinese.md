@@ -1,28 +1,38 @@
-## TRT 中文 - 埃尔多安总统主持内阁会议
+## TRT 中文 - 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
 *2026-12-08*
 
-“对土耳其而言，尤其是在国防工业领域，增强军事实力、形成强大威慑力，不仅是一种选择，更是一项必然要求。”
+迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出
 
-![埃尔多安总统主持内阁会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16b468c50a863289a5b910%2Foriginal%2Ff50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg&q=75)
+这件夹克在一支音乐录影带中穿过之后，成为拍卖会上售价最高的服装。
 
-总统雷杰普·塔伊普·埃尔多安表示：“我们已跻身全球国防工业前三强。”
+![迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F10%2F6af36cff8ce0b2557cd1f18e%2Foriginal%2F68cab5b3-dff6-42b7-be77-2c213ab2b033-1794338047561.jpg&q=75)
 
-埃尔多安在总统府举行的内阁会议结束后发表了讲话。
+（资料图）迈克尔·杰克逊在《Thriller》MV中穿过的标志性夹克以1330万美元售出 / Reuters (Wire)
 
-埃尔多安表示，他们又一次完成了内阁会议，讨论了国内和国际议程上的重要问题。
+在阿拉伯联合酋长国（阿联酋）首都阿布扎比举行的一场拍卖会上，世界知名美国歌手迈克尔·杰克逊在《Thriller》音乐视频中穿过的夹克以1330万美元成交，创下纪录。
 
-埃尔多安强调，所有人都看到了加沙和黎巴嫩发生的事情，他们没有忘记此前在全世界眼前发生的斯雷布雷尼察种族灭绝。他说，叙利亚、伊拉克、阿富汗、若开邦以及其他许多地方发生的屠杀所造成的创伤仍在流血。
+据美国有线电视新闻网（CNN）报道，杰克逊在其风靡20世纪80年代的歌曲《Thriller》音乐视频中穿过的一件带黑色条纹和垫肩的红色皮夹克，在阿布扎比的一家拍卖行拍卖。
 
-埃尔多安表示，尽管叙利亚革命已过去两年，叙利亚人仍在土耳其于国防、交通和能源等各领域提供的有力支持下努力疗愈创伤。他说：“我们曾说过，对土耳其而言，在军事领域，尤其是在国防工业方面保持强大和威慑力，不仅是一种选择，更是一种必然。24年来，我们一直努力增强国家的国防能力和威慑力，提升各项能力。我们不能仅凭几个产品或项目来衡量国防工业取得的进展。我们在这一领域建立了一个庞大的生态体系，并根据时代需求，在训练、人员、组织、技术、装备和弹药方面对土耳其武装部队进行了重组。”
+这件夹克由一名身份未公开的买家以1330万美元购得，成为在音乐视频中穿过后于拍卖会上售出的最昂贵服装。
 
-埃尔多安说：“我们在无人机领域取得的成功，是国防工业转型最具体的例证之一。在这个过去依赖他国的领域，我们如今已跻身世界前三。作为首个将‘红苹果’（KIZILELMA）无人战斗机列装的国家，可以说，我们现在是在与自己竞争。我们的国产战斗机项目KAAN也在继续推进。在一些目前还不能在这里公开的具体领域，我们的国防工业机构正紧锣密鼓地开展工作。”
+这件夹克由黛博拉·纳杜尔曼·兰迪斯设计，旨在让杰克逊的肩膀显得更宽，使其身形呈现明显的V字形。它在20世纪80年代成为全球流行文化的一部分，并在时尚界掀起了一股潮流。
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
 
+外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+
 ![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+埃尔多安：我们正努力使我国成为全球经济的强大力量之一
 
 ![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
 
@@ -30,53 +40,95 @@
 
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
+埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
+
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 ![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
 
+美国一半的年轻人和32%的民众将以色列视为敌人
+
 ![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
 
 ![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
 
+印尼“独立日”抗议活动期间的死亡人数升至62人
+
 ![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
+
+库什纳和威特科夫在华盛顿与欧洲代表举行会谈
 
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
+土耳其就叙利亚军人在沙特事故中遇难表示哀悼
 
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-> 原文出處：[TRT 中文 - 埃尔多安总统主持内阁会议](https://www.trtzhongwen.com/article/f217d69ae37f)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+> 原文出處：[TRT 中文 - 迈克尔·杰克逊在《Thriller》MV中穿着的标志性夹克以1330万美元售出](https://www.trtzhongwen.com/article/a4128fa041ea)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
-## TRT 中文 - 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
+## TRT 中文 - NASA公开其下一代太空望远镜的首批"神奇"图像
 
-*2026-12-07*
+*2026-12-08*
 
-据法国媒体报道，这把剑由这位法国军事领袖在1800年马伦戈战役中佩戴，其弯曲的设计借鉴了奥斯曼弯刀，预计可拍得约580万美元。
+NASA最新的旗舰级项目南希·格雷斯·罗曼太空望远镜于今年8月从佛罗里达发射升空，目前已运行在距离地球160万公里的位置，并发布了七张首批图像，展现了其非凡的能力。
 
-![拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b1683c3d316702fbae7429c%2Foriginal%2Fcc16bf2a-6ad7-4865-9fc3-76552f4862b9-1796637635572.jpg&q=75)
+![NASA公开其下一代太空望远镜的首批"神奇"图像](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F07%2F6b172a63c50a863289a5da1c%2Foriginal%2Ffc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg&q=75)
 
-拿破仑·波拿巴在其一次重大军事胜利中佩戴的一把佩剑，定于周四在巴黎拍卖。
+美国国家航空航天局（NASA）发布了其最新旗舰天文台——南希·格蕾丝·罗曼空间望远镜拍摄的首批图像，展现了银河系繁密的中心区域以及或近或远的星系等宇宙景象。
 
-据苏富比拍卖行介绍，这把佩剑的弯曲造型受到奥斯曼土耳其弯刀的启发。1800年6月14日，拿破仑在意大利北部与奥地利军队交战的马伦戈战役中佩戴了这把剑。
+NASA局长贾里德·艾萨克曼周一在加利福尼亚州举行的新闻发布会上展示这些图像时说：“这简直太神奇了。”罗曼望远镜于8月发射，目前正在轨运行。
 
-这场胜利帮助拿破仑巩固了他在法国的政治权力，四年后他成为皇帝。
+罗曼望远镜的任务是探索天体物理学和宇宙学中的一些重大谜题，包括寻找太阳系外行星、研究神秘的暗能量和暗物质，以及研究大尺度上的引力。
 
-这把长97厘米的佩剑约于1800年由法国枪械制作大师尼古拉-诺埃尔·布泰在凡尔赛兵工厂打造，饰有金质装饰，配有乌木剑柄，并刻有星月图案。
+它拥有广阔的宇宙视野，快速巡天能力使科学家有机会以前所未有的方式研究宇宙，通过大视场巡天考察宇宙的结构、组成和演化。
 
-苏富比表示，这把佩剑融合了法国工艺和拿破仑1798年开始的埃及军事远征所带来的影响。
+NASA周一发布了多张图像，让人们初步了解罗曼望远镜的能力，同时展现宇宙的广袤与美丽。
 
-1805年，拿破仑将这把佩剑赠予弟弟热罗姆。此后，佩剑一直由波拿巴家族持有，直到2007年首次在拍卖会上售出。
+罗曼项目科学家多米尼克·本福德说：“第一次看到其中一些图像时，我承认自己有些热泪盈眶。”
 
-这把佩剑自1978年起被法国列为历史文物，因此未来的持有人将受到法国文化遗产法的相关限制。
+其中一张图像展现了银河系中心璀璨的景象，恒星密集分布在中心超大质量黑洞人马座A*附近。该黑洞的质量约为太阳的400万倍。
 
-拍卖定于周四当地时间下午5时30分（格林尼治标准时间16时30分）举行。
+罗曼项目高级科学家朱莉·麦克恩里说：“在它闪耀的中心，可以看到银河系另一侧大小不一的恒星透过来发出的光。靠近中心的地方，明亮而密集的恒星群环绕着位于银河系中心的巨大黑洞旋转。”
 
-苏富比尚未公开估价，但法国媒体报道称，这把佩剑的成交价可能达到约500万欧元（580万美元）。
+另一张图像展示了银河系船底座星云中名为“宇宙悬崖”的区域，呈现出恒星诞生区、色彩斑斓的尘埃云和明亮的星团。
+
+罗曼望远镜还拍摄到了邻近星系内部深处的景象，图像显示了大麦哲伦星云中的棒状结构——一条密集的恒星和气体带。大麦哲伦星云是一个矮星系，距离规模大得多的银河系相对较近。
+
+另一张图像展示了另外两个星系：天炉座A和NGC 1317。
+
+NASA戈达德太空飞行中心的天体物理学家约书亚·施利德说：“这是罗曼将观测到的众多星系组合中的第一个。在这张图像中，这对星系恰好占据了罗曼广域仪器的视场。”
+
+另一张图像展示了一片宇宙大尺度结构，罗曼望远镜旨在解读宇宙的架构。
+
+罗曼望远镜是1990年发射的哈勃空间望远镜和2021年发射的詹姆斯·韦布空间望远镜的后续项目，其能力可以拓展这两座开创性天文台所获得的知识。哈勃和韦布目前仍在运行。
+
+罗曼望远镜从NASA位于佛罗里达州的肯尼迪航天中心发射，目前在距离地球约100万英里（160万公里）的第二拉格朗日点附近绕轨运行。
+
+其核心光学系统最初属于美国的一个侦察卫星项目，后来被NASA改作其他用途。
+
+NASA官员表示，罗曼望远镜的正式调试过程接近尾声，有望于下个月开始科学运行，预计将开展多年的工作。
+
+麦克恩里说：“我们的燃料足以支持至少22年，远超5年的要求和10年的目标。”
+
+自20世纪90年代以来，科学家已发现超过6470颗太阳系外行星。随着科学家寻找地球以外可能存在生命的证据，预计罗曼望远镜还将发现约10万颗此类行星。
+
+罗曼望远镜采用新技术，直接拍摄一些相对较近的系外行星。周一发布的一张单颗恒星图像展示了罗曼的日冕仪：这种仪器通过消除恒星光，使系外行星等较暗的宇宙天体能够被观测到。
+
+英国曼彻斯特大学天体物理学家埃蒙·克林斯说：“我们将首次在银河系距离尺度上探测行星系统的整体架构。”他是欧洲航天局指定参与罗曼系外行星巡天的科学家。
+
+宇宙中的物质和能量包括普通物质——恒星、行星、气体、尘埃以及地球上所有熟悉的物质——还有物理本质仍不明的暗物质和暗能量。普通物质可能约占宇宙总量的5%。
+
+暗物质通过其对星系和恒星的引力影响为人们所知，可能约占27%；暗能量可能约占68%。
+
+NASA官员期待罗曼望远镜可能带来的新知识。
+
+NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天我心中充满了喜悦。”
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
@@ -104,11 +156,7 @@
 
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-> 原文出處：[TRT 中文 - 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://www.trtzhongwen.com/article/ec2e1e66515d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+> 原文出處：[TRT 中文 - NASA公开其下一代太空望远镜的首批"神奇"图像](https://www.trtzhongwen.com/article/aea032b73ff5)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -218,6 +266,8 @@
 
 那么，我们面临的问题是：人类能否在为时已晚之前，找到一个共同利用太空的解决方案？
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
 ![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
@@ -245,8 +295,6 @@
 ![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
 
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 太空中的无声威胁：54,000个物体，零规则](https://www.trtzhongwen.com/article/e0e5236e4958)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -330,98 +378,6 @@
 
 耶尔迪兹补充道：“土耳其政府发自内心地相信，德鲁兹派是叙利亚不可分割的一部分。”
 
-![英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F01%2F6a44e740d3598b9956e9ebaf%2Foriginal%2F370367b1-b1f0-49d4-ba02-0307bafd861a-1782900544245.jpg&q=75)
-
-![泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fdd57929359140e1f84b7%2Foriginal%2F4f03bfbb-7266-4b74-83bd-77e8de4cb5ba-1796201815107.webp&q=75)
-
-![联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F26%2F6a8f60e152231eda9c1c6fb0%2Foriginal%2F96e76b94-77eb-4baa-aa6d-d77224337ca9-1787781345738.jpg&q=75)
-
-![数千人在巴黎示威要求增加教育经费预算](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F26%2F6b0846063cee95fa80d09683%2Foriginal%2Fc1a65b48-0972-423a-8407-64205c5c6c88-1795704326147.jpg&q=75)
-
-![阿根廷和巴拉圭领导人就"深化"双边关系达成一致](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F26%2F6b083c1b3cee95fa80d091ad%2Foriginal%2F33eac7e4-165f-4428-a4cf-4a55dac52c78-1795701787353.jpg&q=75)
-
-![北塞浦路斯土耳其人的斗争：北塞浦路斯土耳其共和国迎来43周年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F15%2F6af9a0c52b4a62392e76a3b4%2Foriginal%2Fda43fe67-5a0d-4024-994a-a8c465162763-1794744517714.jpg&q=75)
-
-![特朗普表示，他们不会向中国或俄罗斯寻求帮助以结束与伊朗的战争：](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F19%2F6afe9b82d5fa73b50961e574%2Foriginal%2F0ce6a3c1-6ff4-476f-a503-a2995dd6b555-1795070850605.jpg&q=75)
-
-![特朗普访华出席亚太经合组织峰会，并与习近平和普京举行“全球和平”会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F18%2F6afd94acacf0f04047617507%2Foriginal%2F294dfe4c-a10c-4ac8-a1f1-c05c8ee0019f-1795003564087.jpg&q=75)
-
-![外长菲丹：土耳其的核心作用受到各方赞赏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F16%2F6afb5fd5f182b2e1d0238afd%2Foriginal%2F4a2df13d-359c-41c1-a41b-1709fddf1077-1794858965783.jpg&q=75)
-
-![埃尔多安总统：我们将在任何平台上以最强有力的方式捍卫巴勒斯坦事业](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F16%2F6a08776ede488d070369835f%2Foriginal%2Fd01e11ab-3a9c-44dc-a3fe-dca44d376059-1778939758321.webp&q=75)
-
-![德国将向乌克兰提供2亿欧元冬季援助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F29%2F6abbf422981d92d6127f8e56%2Foriginal%2Fd8879923-81ab-4a59-90d4-f41017b66efe-1790702626439.jpg&q=75)
-
-![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75)
-
-![欧盟称“显而易见，我们的自身安全取决于乌克兰的安全”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F12%2F6af5a52b82b670fa7c7ac1bd%2Foriginal%2F8647dcff-1d08-4ff6-8928-145032620b13-1794483499512.jpg&q=75)
-
-![美国代表在都柏林与泽连斯基举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F12%2F6af62620bf73f4a78c8ec47c%2Foriginal%2Fd0deccad-b47b-4926-bdeb-9b2f41257e81-1794516512049.jpg&q=75)
-
-![COP31将为土耳其带来什么？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adb0520b784819b9510374c%2Foriginal%2F5d21f224-bbb0-4bc7-b652-0a2a260c1792-1792738592517.jpg&q=75)
-
-![旨在结束俄乌战争的阿联酋三方谈判进入第二天](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F11%2F6af463a84a69bdeb7912dddc%2Foriginal%2Fc42cbaa6-0a5d-40de-bf6c-c7bda8b1b2d1-1794401192060.jpg&q=75)
-
-![葡萄牙对北约秘书长吕特的言论表示不满](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F22%2F6a0ffe98de5f8f840710f95c%2Foriginal%2Fb6c7674c-990b-4de0-a668-8ffe21a2e401-1779433112024.jpg&q=75)
-
-![乌克兰：关于俄罗斯入侵乌克兰的会谈在阿布扎比与美欧代表启动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F10%2F6af2d5916a2fbd0bc74f3307%2Foriginal%2Fa67704c3-d942-49c9-99ec-3e30d6a0260d-1794299281863.jpg&q=75)
-
-![特朗普表示期待在中国峰会期间与普京和习近平会晤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F08%2F6af1063a68b97fe9ae54d528%2Foriginal%2F2f7b4617-5dd4-4cb2-b7f2-42d1d8a1adb5-1794180666215.jpg&q=75)
-
-![美国国务卿表示可能“无法”与伊朗达成外交协议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F08%2F6af0fe2068b97fe9ae54d376%2Foriginal%2Fe5c4253c-8041-4ce2-9352-fc5a7460b97e-1794178592781.jpg&q=75)
-
-> 原文出處：[TRT 中文 - 以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://www.trtzhongwen.com/article/b7037f71a0d9)｜授權：版權屬土耳其廣播電視公司（TRT）所有
-
-
----
-## TRT 中文 - 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
-
-*2026-12-08*
-
-这笔交易是土耳其规模最大的海外投资项目之一，彰显了土耳其私营部门的雄厚财力。随着人工智能数据中心和工业基础设施领域需求不断增长，Koç集团正借此扩大其在制冷技术领域的业务布局。
-
-![土耳其Koç集团控股将斥资18.3亿美元收购Guntner](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b169cd7be91838f6fddacee%2Foriginal%2F9047a276-32c7-4cda-8b0f-a2d523014cfd-1796644055464.png%3Fwidth%3D1440%26format%3Dwebp%26quality%3D80&q=75)
-
-土耳其Koç控股公司已同意收购德国制冷技术企业Guntner 集团 75%的股权，该公司的总估值为16.9亿欧元（约合18.3亿美元）。这是土耳其规模最大的海外投资之一。
-
-这项与Guntner所有者A-HEAT Allied Heat Exchange Technology AG签署的交易，凸显了土耳其私营企业开展大型国际收购、扩大全球业务版图的财务实力。
-
-根据协议，Koç将通过为此次交易设立的子公司收购上述股权，A-HEAT则保留该公司25%的股权。
-
-Guntner成立于1931年，在五个国家设有生产设施，为工业和商业应用提供制冷及传热技术。
-
-Koç表示，此次收购将使其能够把制造和工程专长应用于新的业务领域，实现业务组合多元化，并加强其国际业务布局。
-
-人工智能数据中心迅速扩张，加上工业领域对提高能源和资源利用效率的技术需求增加，推动了对先进冷却系统的需求。Koç希望把握这一增长机遇。
-
-Guntner的节水技术也符合Koç集团的可持续发展理念。其低噪声冷却解决方案在包括数据中心在内的大型基础设施项目中具有优势，此类项目越来越重视环境表现。
-
-该公司的产品还用于商业和工业制冷及能源系统。
-
-Guntner预计2026财年营收约为9.2亿欧元（约合10亿美元），较去年增长超过30%。
-
-其产品组合包括干式冷却器、空气冷却器、冷凝器、气体冷却器和混合冷却器。
-
-随着行业转向使用天然制冷剂、工业热泵应用日益广泛、能效要求更加严格，以及能源基础设施投资持续增加，该公司有望从中受益。
-
-Koç集团首席执行官莱文特·恰克勒奥卢表示，人工智能的快速发展正在加速对配套基础设施的需求，使冷却系统的战略地位日益凸显。
-
-他说：“如今，考虑到数据中心不断增长的冷却需求，以及全球日益加剧的水资源压力，干式冷却系统的战略重要性就更加明显。”
-
-恰克勒奥卢表示，Guntner拥有广泛的产品组合和全球制造网络，是快速扩张的数据中心行业的重要解决方案提供商。
-
-他说，Koç希望凭借长期积累的制造和工程专长，支持该公司的发展。
-
-A-HEAT首席执行官胡贝尔特·施佩格尔表示，公司选择Koç作为合作伙伴，是因为其工业背景以及双方共同的长期愿景。
-
-他说，这一合作关系有助于加快Guntner的国际扩张，强化现有业务，并提升其在全球市场的竞争力。
-
-Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务增长。
-
-此次收购预计将于2027年上半年完成，但仍需获得必要的监管批准和许可。
-
-在此期间，A-HEAT将继续持有Guntner集团25%的股权。
-
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -452,7 +408,89 @@ Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务
 
 ![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
-> 原文出處：[TRT 中文 - 土耳其Koç集团控股将斥资18.3亿美元收购Guntner](https://www.trtzhongwen.com/article/b75fbfd43b68)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+> 原文出處：[TRT 中文 - 以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://www.trtzhongwen.com/article/b7037f71a0d9)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+
+
+---
+## TRT 中文 - 英国和乌克兰呼吁俄罗斯认真参与和平谈判
+
+*2026-12-08*
+
+英国首相安迪·伯纳姆与乌克兰总统弗拉基米尔·泽连斯基强调，乌克兰将实现的和平必须以具体、明确的安全保障作为支撑。
+
+![英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16c0d7c50a863289a5bce0%2Foriginal%2Fd20fb148-d64b-419e-b927-1a1cfd58a8ac-1796653271899.jpg&q=75)
+
+英国首相安迪·伯纳姆与乌克兰总统弗拉基米尔·泽连斯基在伦敦举行会晤 / Anadolu Agency (Wire)
+
+据英国首相府唐宁街10号发表的书面声明，伯纳姆在伦敦举行的第五届国际克里米亚平台议会峰会结束后，在首相府会见了泽连斯基。
+
+会谈中，英国首相伯纳姆表示，英国将继续在前线和谈判桌上支持乌克兰，直至不再需要这种支持。
+
+伯纳姆表示，俄罗斯在乌克兰及整个欧洲通过混合攻击加剧其侵略行动，将进一步巩固欧洲的团结及其对乌克兰的坚定支持。
+
+两国领导人呼吁俄罗斯认真参与谈判，强调有必要举行和平谈判，加快以公正、持久的方式结束流血冲突。
+
+以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府
+
+中情局局长称伊朗的石油出口将于12月底停止
+
+沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个
+
+泽连斯基表示乌克兰与俄罗斯核设施火灾无关
+
+双方一致认为，乌克兰实现的任何和平都必须有具体、明确的安全保障作为支撑。
+
+英国首相伯纳姆表示，为促使俄罗斯总统弗拉基米尔·普京走上谈判桌，乌克兰的伙伴继续加大对俄罗斯的财政压力至关重要。
+
+伯纳姆指出，为此，需要与欧洲伙伴共同推进利用被冻结俄罗斯资产的相关工作。
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
+
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
+外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+埃尔多安：我们正努力使我国成为全球经济的强大力量之一
+
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
+
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
+
+![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
+
+美国一半的年轻人和32%的民众将以色列视为敌人
+
+![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
+
+![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
+
+印尼“独立日”抗议活动期间的死亡人数升至62人
+
+![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
+
+库什纳和威特科夫在华盛顿与欧洲代表举行会谈
+
+![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
+
+土耳其就叙利亚军人在沙特事故中遇难表示哀悼
+
+> 原文出處：[TRT 中文 - 英国和乌克兰呼吁俄罗斯认真参与和平谈判](https://www.trtzhongwen.com/article/ea6c6c5e9d60)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -556,6 +594,8 @@ Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务
 
 在缺乏针对相互竞争的海洋主权主张的谈判的情况下，该争端有陷入外交抗议僵局的风险，而土耳其和利比亚则继续在东地中海巩固其地位。
 
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -583,8 +623,6 @@ Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
 ![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://www.trtzhongwen.com/article/fcc6414f3cf5)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -674,6 +712,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -701,8 +741,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
 ![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 从柏林到安塔利亚：全球气候外交31年的历程](https://www.trtzhongwen.com/article/a4c18c5dc8f2)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -774,6 +812,10 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 塔什奇表示，土耳其在开展外交接触的同时保持实地存在，这对发展与利比亚各派系的关系起到了积极作用。预计未来双方的合作将围绕维护利比亚的统一、保护其资源以及捍卫其在东地中海的权益而推进。
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -799,10 +841,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 ![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
 
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 土耳其与利比亚的海上管辖权协议为何重要？](https://www.trtzhongwen.com/article/fa12b6b08065)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1006,47 +1044,173 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 解决爱琴海争端需要基于相关国际文书和当事方法律立场的一致评估。雅典需要停止围绕虚构边界制造紧张，否则即便是长期来看，爱琴海也无法建立起真正的对话基础。
 
-![英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F01%2F6a44e740d3598b9956e9ebaf%2Foriginal%2F370367b1-b1f0-49d4-ba02-0307bafd861a-1782900544245.jpg&q=75)
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
-![以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06ce247331dc7bbccb8ef6%2Foriginal%2Fb5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp&q=75)
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
 
-![泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fdd57929359140e1f84b7%2Foriginal%2F4f03bfbb-7266-4b74-83bd-77e8de4cb5ba-1796201815107.webp&q=75)
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
 
-![联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F26%2F6a8f60e152231eda9c1c6fb0%2Foriginal%2F96e76b94-77eb-4baa-aa6d-d77224337ca9-1787781345738.jpg&q=75)
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
 
-![数千人在巴黎示威要求增加教育经费预算](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F26%2F6b0846063cee95fa80d09683%2Foriginal%2Fc1a65b48-0972-423a-8407-64205c5c6c88-1795704326147.jpg&q=75)
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
 
-![阿根廷和巴拉圭领导人就"深化"双边关系达成一致](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F26%2F6b083c1b3cee95fa80d091ad%2Foriginal%2F33eac7e4-165f-4428-a4cf-4a55dac52c78-1795701787353.jpg&q=75)
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
-![北塞浦路斯土耳其人的斗争：北塞浦路斯土耳其共和国迎来43周年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F15%2F6af9a0c52b4a62392e76a3b4%2Foriginal%2Fda43fe67-5a0d-4024-994a-a8c465162763-1794744517714.jpg&q=75)
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
-![特朗普表示，他们不会向中国或俄罗斯寻求帮助以结束与伊朗的战争：](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F19%2F6afe9b82d5fa73b50961e574%2Foriginal%2F0ce6a3c1-6ff4-476f-a503-a2995dd6b555-1795070850605.jpg&q=75)
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
-![特朗普访华出席亚太经合组织峰会，并与习近平和普京举行“全球和平”会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F18%2F6afd94acacf0f04047617507%2Foriginal%2F294dfe4c-a10c-4ac8-a1f1-c05c8ee0019f-1795003564087.jpg&q=75)
+![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
 
-![外长菲丹：土耳其的核心作用受到各方赞赏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F16%2F6afb5fd5f182b2e1d0238afd%2Foriginal%2F4a2df13d-359c-41c1-a41b-1709fddf1077-1794858965783.jpg&q=75)
+![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
 
-![埃尔多安总统：我们将在任何平台上以最强有力的方式捍卫巴勒斯坦事业](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F16%2F6a08776ede488d070369835f%2Foriginal%2Fd01e11ab-3a9c-44dc-a3fe-dca44d376059-1778939758321.webp&q=75)
+![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
 
-![德国将向乌克兰提供2亿欧元冬季援助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F29%2F6abbf422981d92d6127f8e56%2Foriginal%2Fd8879923-81ab-4a59-90d4-f41017b66efe-1790702626439.jpg&q=75)
+![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
 
-![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75)
+![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
-![欧盟称“显而易见，我们的自身安全取决于乌克兰的安全”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F12%2F6af5a52b82b670fa7c7ac1bd%2Foriginal%2F8647dcff-1d08-4ff6-8928-145032620b13-1794483499512.jpg&q=75)
+![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
 
-![美国代表在都柏林与泽连斯基举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F12%2F6af62620bf73f4a78c8ec47c%2Foriginal%2Fd0deccad-b47b-4926-bdeb-9b2f41257e81-1794516512049.jpg&q=75)
-
-![COP31将为土耳其带来什么？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adb0520b784819b9510374c%2Foriginal%2F5d21f224-bbb0-4bc7-b652-0a2a260c1792-1792738592517.jpg&q=75)
-
-![旨在结束俄乌战争的阿联酋三方谈判进入第二天](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F11%2F6af463a84a69bdeb7912dddc%2Foriginal%2Fc42cbaa6-0a5d-40de-bf6c-c7bda8b1b2d1-1794401192060.jpg&q=75)
-
-![葡萄牙对北约秘书长吕特的言论表示不满](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F22%2F6a0ffe98de5f8f840710f95c%2Foriginal%2Fb6c7674c-990b-4de0-a668-8ffe21a2e401-1779433112024.jpg&q=75)
-
-![乌克兰：关于俄罗斯入侵乌克兰的会谈在阿布扎比与美欧代表启动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F10%2F6af2d5916a2fbd0bc74f3307%2Foriginal%2Fa67704c3-d942-49c9-99ec-3e30d6a0260d-1794299281863.jpg&q=75)
-
-![特朗普表示期待在中国峰会期间与普京和习近平会晤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F08%2F6af1063a68b97fe9ae54d528%2Foriginal%2F2f7b4617-5dd4-4cb2-b7f2-42d1d8a1adb5-1794180666215.jpg&q=75)
+![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 希腊所谓的“侵犯”言论，实际上是在维护一条并不存在的领空边界](https://www.trtzhongwen.com/article/365ba6605ec3)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+
+
+---
+## TRT 中文 - 埃尔多安总统主持内阁会议
+
+*2026-12-08*
+
+“对土耳其而言，尤其是在国防工业领域，增强军事实力、形成强大威慑力，不仅是一种选择，更是一项必然要求。”
+
+![埃尔多安总统主持内阁会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b16b468c50a863289a5b910%2Foriginal%2Ff50a466a-27f9-4b2f-939c-f75bdb272e27-1796650088405.jpg&q=75)
+
+总统雷杰普·塔伊普·埃尔多安表示：“我们已跻身全球国防工业前三强。”
+
+埃尔多安在总统府举行的内阁会议结束后发表了讲话。
+
+埃尔多安表示，他们又一次完成了内阁会议，讨论了国内和国际议程上的重要问题。
+
+埃尔多安强调，所有人都看到了加沙和黎巴嫩发生的事情，他们没有忘记此前在全世界眼前发生的斯雷布雷尼察种族灭绝。他说，叙利亚、伊拉克、阿富汗、若开邦以及其他许多地方发生的屠杀所造成的创伤仍在流血。
+
+埃尔多安表示，尽管叙利亚革命已过去两年，叙利亚人仍在土耳其于国防、交通和能源等各领域提供的有力支持下努力疗愈创伤。他说：“我们曾说过，对土耳其而言，在军事领域，尤其是在国防工业方面保持强大和威慑力，不仅是一种选择，更是一种必然。24年来，我们一直努力增强国家的国防能力和威慑力，提升各项能力。我们不能仅凭几个产品或项目来衡量国防工业取得的进展。我们在这一领域建立了一个庞大的生态体系，并根据时代需求，在训练、人员、组织、技术、装备和弹药方面对土耳其武装部队进行了重组。”
+
+埃尔多安说：“我们在无人机领域取得的成功，是国防工业转型最具体的例证之一。在这个过去依赖他国的领域，我们如今已跻身世界前三。作为首个将‘红苹果’（KIZILELMA）无人战斗机列装的国家，可以说，我们现在是在与自己竞争。我们的国产战斗机项目KAAN也在继续推进。在一些目前还不能在这里公开的具体领域，我们的国防工业机构正紧锣密鼓地开展工作。”
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
+
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
+
+![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
+
+![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
+
+![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
+
+![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
+
+![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
+
+> 原文出處：[TRT 中文 - 埃尔多安总统主持内阁会议](https://www.trtzhongwen.com/article/f217d69ae37f)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+
+
+---
+## TRT 中文 - 土耳其Koç集团控股将斥资18.3亿美元收购Guntner
+
+*2026-12-08*
+
+这笔交易是土耳其规模最大的海外投资项目之一，彰显了土耳其私营部门的雄厚财力。随着人工智能数据中心和工业基础设施领域需求不断增长，Koç集团正借此扩大其在制冷技术领域的业务布局。
+
+![土耳其Koç集团控股将斥资18.3亿美元收购Guntner](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b169cd7be91838f6fddacee%2Foriginal%2F9047a276-32c7-4cda-8b0f-a2d523014cfd-1796644055464.png%3Fwidth%3D1440%26format%3Dwebp%26quality%3D80&q=75)
+
+土耳其Koç控股公司已同意收购德国制冷技术企业Guntner 集团 75%的股权，该公司的总估值为16.9亿欧元（约合18.3亿美元）。这是土耳其规模最大的海外投资之一。
+
+这项与Guntner所有者A-HEAT Allied Heat Exchange Technology AG签署的交易，凸显了土耳其私营企业开展大型国际收购、扩大全球业务版图的财务实力。
+
+根据协议，Koç将通过为此次交易设立的子公司收购上述股权，A-HEAT则保留该公司25%的股权。
+
+Guntner成立于1931年，在五个国家设有生产设施，为工业和商业应用提供制冷及传热技术。
+
+Koç表示，此次收购将使其能够把制造和工程专长应用于新的业务领域，实现业务组合多元化，并加强其国际业务布局。
+
+人工智能数据中心迅速扩张，加上工业领域对提高能源和资源利用效率的技术需求增加，推动了对先进冷却系统的需求。Koç希望把握这一增长机遇。
+
+Guntner的节水技术也符合Koç集团的可持续发展理念。其低噪声冷却解决方案在包括数据中心在内的大型基础设施项目中具有优势，此类项目越来越重视环境表现。
+
+该公司的产品还用于商业和工业制冷及能源系统。
+
+Guntner预计2026财年营收约为9.2亿欧元（约合10亿美元），较去年增长超过30%。
+
+其产品组合包括干式冷却器、空气冷却器、冷凝器、气体冷却器和混合冷却器。
+
+随着行业转向使用天然制冷剂、工业热泵应用日益广泛、能效要求更加严格，以及能源基础设施投资持续增加，该公司有望从中受益。
+
+Koç集团首席执行官莱文特·恰克勒奥卢表示，人工智能的快速发展正在加速对配套基础设施的需求，使冷却系统的战略地位日益凸显。
+
+他说：“如今，考虑到数据中心不断增长的冷却需求，以及全球日益加剧的水资源压力，干式冷却系统的战略重要性就更加明显。”
+
+恰克勒奥卢表示，Guntner拥有广泛的产品组合和全球制造网络，是快速扩张的数据中心行业的重要解决方案提供商。
+
+他说，Koç希望凭借长期积累的制造和工程专长，支持该公司的发展。
+
+A-HEAT首席执行官胡贝尔特·施佩格尔表示，公司选择Koç作为合作伙伴，是因为其工业背景以及双方共同的长期愿景。
+
+他说，这一合作关系有助于加快Guntner的国际扩张，强化现有业务，并提升其在全球市场的竞争力。
+
+Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务增长。
+
+此次收购预计将于2027年上半年完成，但仍需获得必要的监管批准和许可。
+
+在此期间，A-HEAT将继续持有Guntner集团25%的股权。
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
+
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
+
+![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
+
+![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
+
+![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
+
+![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
+
+![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
+
+> 原文出處：[TRT 中文 - 土耳其Koç集团控股将斥资18.3亿美元收购Guntner](https://www.trtzhongwen.com/article/b75fbfd43b68)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -1079,6 +1243,12 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 安理会重申，其立场是任何形式和表现的恐怖主义都是对国际和平与安全的“最严重威胁之一”，并强调必须追究责任人的责任。
 
 声明说：“安理会成员重申，任何恐怖主义行为都是犯罪行为，都不可辩解，无论其动机如何，无论在何时、何地、由何人实施。”
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
@@ -1120,107 +1290,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其就叙利亚军人在沙特事故中遇难表示哀悼
 
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
-
 > 原文出處：[TRT 中文 - 联合国安理会谴责巴基斯坦雷科迪克矿场遭受的恐怖袭击](https://www.trtzhongwen.com/article/164fff45518b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
-
-
----
-## TRT 中文 - NASA公开其下一代太空望远镜的首批"神奇"图像
-
-*2026-12-08*
-
-NASA最新的旗舰级项目南希·格雷斯·罗曼太空望远镜于今年8月从佛罗里达发射升空，目前已运行在距离地球160万公里的位置，并发布了七张首批图像，展现了其非凡的能力。
-
-![NASA公开其下一代太空望远镜的首批"神奇"图像](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F07%2F6b172a63c50a863289a5da1c%2Foriginal%2Ffc2f021f-9791-4253-8be1-f0dc50f9626c-1796680291682.jpg&q=75)
-
-美国国家航空航天局（NASA）发布了其最新旗舰天文台——南希·格蕾丝·罗曼空间望远镜拍摄的首批图像，展现了银河系繁密的中心区域以及或近或远的星系等宇宙景象。
-
-NASA局长贾里德·艾萨克曼周一在加利福尼亚州举行的新闻发布会上展示这些图像时说：“这简直太神奇了。”罗曼望远镜于8月发射，目前正在轨运行。
-
-罗曼望远镜的任务是探索天体物理学和宇宙学中的一些重大谜题，包括寻找太阳系外行星、研究神秘的暗能量和暗物质，以及研究大尺度上的引力。
-
-它拥有广阔的宇宙视野，快速巡天能力使科学家有机会以前所未有的方式研究宇宙，通过大视场巡天考察宇宙的结构、组成和演化。
-
-NASA周一发布了多张图像，让人们初步了解罗曼望远镜的能力，同时展现宇宙的广袤与美丽。
-
-罗曼项目科学家多米尼克·本福德说：“第一次看到其中一些图像时，我承认自己有些热泪盈眶。”
-
-其中一张图像展现了银河系中心璀璨的景象，恒星密集分布在中心超大质量黑洞人马座A*附近。该黑洞的质量约为太阳的400万倍。
-
-罗曼项目高级科学家朱莉·麦克恩里说：“在它闪耀的中心，可以看到银河系另一侧大小不一的恒星透过来发出的光。靠近中心的地方，明亮而密集的恒星群环绕着位于银河系中心的巨大黑洞旋转。”
-
-另一张图像展示了银河系船底座星云中名为“宇宙悬崖”的区域，呈现出恒星诞生区、色彩斑斓的尘埃云和明亮的星团。
-
-罗曼望远镜还拍摄到了邻近星系内部深处的景象，图像显示了大麦哲伦星云中的棒状结构——一条密集的恒星和气体带。大麦哲伦星云是一个矮星系，距离规模大得多的银河系相对较近。
-
-另一张图像展示了另外两个星系：天炉座A和NGC 1317。
-
-NASA戈达德太空飞行中心的天体物理学家约书亚·施利德说：“这是罗曼将观测到的众多星系组合中的第一个。在这张图像中，这对星系恰好占据了罗曼广域仪器的视场。”
-
-另一张图像展示了一片宇宙大尺度结构，罗曼望远镜旨在解读宇宙的架构。
-
-罗曼望远镜是1990年发射的哈勃空间望远镜和2021年发射的詹姆斯·韦布空间望远镜的后续项目，其能力可以拓展这两座开创性天文台所获得的知识。哈勃和韦布目前仍在运行。
-
-罗曼望远镜从NASA位于佛罗里达州的肯尼迪航天中心发射，目前在距离地球约100万英里（160万公里）的第二拉格朗日点附近绕轨运行。
-
-其核心光学系统最初属于美国的一个侦察卫星项目，后来被NASA改作其他用途。
-
-NASA官员表示，罗曼望远镜的正式调试过程接近尾声，有望于下个月开始科学运行，预计将开展多年的工作。
-
-麦克恩里说：“我们的燃料足以支持至少22年，远超5年的要求和10年的目标。”
-
-自20世纪90年代以来，科学家已发现超过6470颗太阳系外行星。随着科学家寻找地球以外可能存在生命的证据，预计罗曼望远镜还将发现约10万颗此类行星。
-
-罗曼望远镜采用新技术，直接拍摄一些相对较近的系外行星。周一发布的一张单颗恒星图像展示了罗曼的日冕仪：这种仪器通过消除恒星光，使系外行星等较暗的宇宙天体能够被观测到。
-
-英国曼彻斯特大学天体物理学家埃蒙·克林斯说：“我们将首次在银河系距离尺度上探测行星系统的整体架构。”他是欧洲航天局指定参与罗曼系外行星巡天的科学家。
-
-宇宙中的物质和能量包括普通物质——恒星、行星、气体、尘埃以及地球上所有熟悉的物质——还有物理本质仍不明的暗物质和暗能量。普通物质可能约占宇宙总量的5%。
-
-暗物质通过其对星系和恒星的引力影响为人们所知，可能约占27%；暗能量可能约占68%。
-
-NASA官员期待罗曼望远镜可能带来的新知识。
-
-NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天我心中充满了喜悦。”
-
-![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
-
-![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
-
-![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
-
-![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
-
-![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
-
-![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
-
-![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-> 原文出處：[TRT 中文 - NASA公开其下一代太空望远镜的首批"神奇"图像](https://www.trtzhongwen.com/article/aea032b73ff5)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -1258,6 +1328,12 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 首相高市早苗也表示，政府计划为地方政府提出追加预算方案，以应对国内日益增多的熊袭击事件。
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -1298,15 +1374,67 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 土耳其就叙利亚军人在沙特事故中遇难表示哀悼
 
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
+> 原文出處：[TRT 中文 - 日本发生熊袭人事件：2人受伤](https://www.trtzhongwen.com/article/603f4c4e9d17)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
+
+---
+## TRT 中文 - 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
+
+*2026-12-07*
+
+据法国媒体报道，这把剑由这位法国军事领袖在1800年马伦戈战役中佩戴，其弯曲的设计借鉴了奥斯曼弯刀，预计可拍得约580万美元。
+
+![拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b1683c3d316702fbae7429c%2Foriginal%2Fcc16bf2a-6ad7-4865-9fc3-76552f4862b9-1796637635572.jpg&q=75)
+
+拿破仑·波拿巴在其一次重大军事胜利中佩戴的一把佩剑，定于周四在巴黎拍卖。
+
+据苏富比拍卖行介绍，这把佩剑的弯曲造型受到奥斯曼土耳其弯刀的启发。1800年6月14日，拿破仑在意大利北部与奥地利军队交战的马伦戈战役中佩戴了这把剑。
+
+这场胜利帮助拿破仑巩固了他在法国的政治权力，四年后他成为皇帝。
+
+这把长97厘米的佩剑约于1800年由法国枪械制作大师尼古拉-诺埃尔·布泰在凡尔赛兵工厂打造，饰有金质装饰，配有乌木剑柄，并刻有星月图案。
+
+苏富比表示，这把佩剑融合了法国工艺和拿破仑1798年开始的埃及军事远征所带来的影响。
+
+1805年，拿破仑将这把佩剑赠予弟弟热罗姆。此后，佩剑一直由波拿巴家族持有，直到2007年首次在拍卖会上售出。
+
+这把佩剑自1978年起被法国列为历史文物，因此未来的持有人将受到法国文化遗产法的相关限制。
+
+拍卖定于周四当地时间下午5时30分（格林尼治标准时间16时30分）举行。
+
+苏富比尚未公开估价，但法国媒体报道称，这把佩剑的成交价可能达到约500万欧元（580万美元）。
+
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
+
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
+
+![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
+
+![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
+
+![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
+
+![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
+
+![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
+
+![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
 
 ![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
-阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
-
-> 原文出處：[TRT 中文 - 日本发生熊袭人事件：2人受伤](https://www.trtzhongwen.com/article/603f4c4e9d17)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+> 原文出處：[TRT 中文 - 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖](https://www.trtzhongwen.com/article/ec2e1e66515d)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -1342,6 +1470,10 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 卡哲尔表示，在与国际芯片制造商的谈判中，联合投资、技术转让、研究和人才培训是重点议题。
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -1367,10 +1499,6 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 ![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
 
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 卡哲尔：力争2027年前建成新的芯片生产基础设施](https://www.trtzhongwen.com/article/3f69307a62c9)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1404,6 +1532,8 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 国际法院11月19日裁定，缅甸对若开邦穆斯林犯下种族灭绝罪，并应赔偿受害者所遭受的损失。
 
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -1431,8 +1561,6 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
 ![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 马来西亚将遣返约1500名缅甸公民](https://www.trtzhongwen.com/article/7149eedfe141)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1470,6 +1598,12 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 网络安全专家警告称，勒索软件可能通过内部网络传播，导致服务器和生产设备瘫痪、敏感数据泄露，并可能对工厂运营造成影响。
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -1510,14 +1644,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 土耳其就叙利亚军人在沙特事故中遇难表示哀悼
 
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
-
 > 原文出處：[TRT 中文 - LG新能源遭网络攻击暂停全球生产](https://www.trtzhongwen.com/article/4e1d73949dd3)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1548,6 +1674,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 “因此，我们建立关系时也将在这一框架内进行密切磋商，我们的政府将继续坚定地推进此前已经启动的工作和项目，特别是战略项目。因为土耳其希望塞浦路斯土耳其族人生活富足，希望塞浦路斯土耳其族人能够自立并拥有强大的体制架构。我们也将继续朝着这一方向开展工作。”
 
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -1575,8 +1703,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
 ![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 土耳其就北塞选举发表声明](https://www.trtzhongwen.com/article/1b427e8ba331)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1610,8 +1736,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 以色列媒体报道称，亚沙尔党预计将在组阁后继续就联合托拉犹太教党加入联盟一事进行谈判。
 
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
-
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -1639,6 +1763,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
 ![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
+
+![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府](https://www.trtzhongwen.com/article/39db67a2db45)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1670,6 +1796,12 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 帕内尔表示，此类事件今后将被称为“错误锁定目标”（incorrect targeting）。
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -1710,14 +1842,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 土耳其就叙利亚军人在沙特事故中遇难表示哀悼
 
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
-
 > 原文出處：[TRT 中文 - 美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://www.trtzhongwen.com/article/0c5fcb5bff72)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -1742,6 +1866,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 “我们担心地区局势陷入动荡，因为战争初期，我们与伊朗同行就应该和不应该对土耳其采取哪些行动进行了非常明确的沟通。在这方面，我认为他们非常清楚这些条件。但在战争中，紧张局势可能出现意料之外的升级。我们在乌克兰与俄罗斯的战争中看到了这一点，在海湾地区也看到了这一点。因此，紧张局势升级的风险始终存在。正因如此，我们正在为结束这场战争作出巨大努力。我们正努力防止战争再次爆发，因为一旦重启，战火可能很快蔓延到其他地区。我们不希望看到这种情况。”
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -1768,83 +1896,7 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
 > 原文出處：[TRT 中文 - 外交部长菲丹：我们正竭尽全力结束战争](https://www.trtzhongwen.com/article/03592783780b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
-
-
----
-## TRT 中文 - 土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
-
-*2026-12-06*
-
-土耳其安卡拉方面就巴基斯坦俾路支省一处铜金矿项目遭袭事件向伊斯兰堡表达声援。该袭击造成8名平民死亡。
-
-![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
-
-土耳其强烈谴责针对巴基斯坦西南部俾路支省雷科迪克铜金矿项目的恐怖袭击，并表示在巴基斯坦打击恐怖主义的斗争中与其团结一致。
-
-土耳其共和国驻伊斯兰堡大使馆周日发表声明，称此次袭击“令人发指”，并向遇难者家属表示哀悼。
-
-大使馆表示：“我们祈求真主仁慈，眷顾在此次恐怖袭击中丧生的人们，并向他们的家属致以诚挚的慰问。我们也祝愿伤者早日康复。”
-
-大使馆补充说，土耳其将继续与“兄弟国家巴基斯坦完全团结一致”，共同打击一切形式和表现的恐怖主义。
-
-此次袭击的目标是查盖地区雷科迪克矿业项目的一处营地，包括外国公民在内的数十名工人被劫为人质。
-
-巴基斯坦安全部队展开行动，营救人质并确保现场安全。军方表示，行动结束时，七名袭击者全部被击毙，1000多名员工获救。
-
-巴基斯坦当局称，袭击造成八名平民死亡，其中包括一名澳大利亚公民和两名南非公民。一名巴基斯坦士兵也在最初的交火中丧生。
-
-俾路支解放阵线（BLF）宣称对袭击负责，而巴基斯坦当局将袭击归咎于其所称的“Fitna al-Hindustan”网络中的组织。印度否认了其支持在俾路支省活动的非法武装组织的指控。
-
-雷科迪克项目由加拿大巴里克矿业公司与巴基斯坦联邦及省级政府机构合作运营，是巴基斯坦主要的铜金开发项目之一。
-
-该项目被认为对巴基斯坦矿业和长期经济发展具有战略重要性。
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
-![土耳其国防部：我们在采取各项措施时，始终以国家利益为重](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11324616a1426db9e5e9f0%2Foriginal%2Fa442b462-6153-4e64-88ce-7bcd0c748cdd-1796289094346.jpg&q=75)
-
-![外交部长菲丹出席了北约外长会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F22%2F6a10b8c4d57f6b2c1b7d032a%2Foriginal%2Fea038f28-0e61-41c8-bd7e-145e7bbca915-1779480772931.jpg&q=75)
-
-![土耳其：重返F-35项目是我们最重要的战略目标之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F05%2F22%2F6a10d3c208e931208d849e0c%2Foriginal%2F99875c9a-774a-42bb-97d4-a19a111ae3f9-1779487682082.jpg&q=75)
-
-![土耳其谴责以色列非法定居者袭击被占约旦河西岸教堂](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F01%2F6b0edea0f94b3d13b41d7867%2Foriginal%2F014d6807-c511-4672-b135-209cf5e14cb6-1796136608601.jpg&q=75)
-
-![土耳其语的国际标准考试：土耳其语水平考试（TYS）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F30%2F6b0d7705b69a61b9d6990834%2Foriginal%2F3f98ce66-f2c1-4e44-9fda-88a15d951a42-1796044549902.jpg&q=75)
-
-![土耳其与加拿大推动通过合资无人机生产项目深化防务合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F30%2F6b0d42e0e1e720fca7a223d0%2Foriginal%2F5898db13-fdbd-47d6-893c-6398736d16e8-1796031200568.jpg&q=75)
-
-![利比亚拒绝欧洲议会关于与土耳其海事协议的决议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F30%2F6b0ce080e3c66f9d2584ca28%2Foriginal%2F412a680d-a874-403a-9995-945ee5a0ce11-1796006016552.JPG&q=75)
-
-![杜兰就“声援巴勒斯坦人民国际日”发表致辞](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F29%2F6b0c195cd316702fbae724a8%2Foriginal%2Fedccc199-24f3-4df5-85fb-5cb780a3666f-1795955036918.webp&q=75)
-
-![议长库尔图尔穆什：我们将使我们的地区变得非常强大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F29%2F6b0c1503d316702fbae7249e%2Foriginal%2F4d9b7d80-73ed-42fb-9d53-e4bfce26ffad-1795953923200.jpg&q=75)
-
-![通讯署署长杜兰出席第八届TRT人道主义电影节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F26%2F69ee8290a86652345213004a%2Foriginal%2F04d356ce-8743-467f-bec1-7f60151874b2-1777238672518.jpg&q=75)
-
-![埃尔多安总统与希腊总统塔苏拉斯会面](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F28%2F6b0ae899ef5e08e4a841f3fc%2Foriginal%2Fa83414ea-d24a-49e3-be42-1ffa0269ba1a-1795877017792.jpg&q=75)
-
-![菲丹强调巴勒斯坦问题是“道德指南针”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F28%2F6b0aa355f8213c8c19b6b756%2Foriginal%2F69645be1-0612-4387-9a76-41fed0b1bf22-1795859285817.jpg&q=75)
-
-![埃尔多安总统明日将会见塔苏拉斯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3deb78c273a09abbdabb3%2Foriginal%2F0ea85b9d-ad1e-411d-ba54-45c6f77da712-1775492791571.jpg&q=75)
-
-![格鲁吉亚警方使用胡椒喷雾干预土耳其球迷](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F27%2F6b090bc77331dc7bbccb94af%2Foriginal%2F9beeb7cc-0207-417f-bc33-65c46a033815-1795754951044.jpg&q=75)
-
-![俄罗斯：“我们愿进一步深化与土耳其的伙伴关系”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F26%2F6b080976b7d6fd877a13a8d5%2Foriginal%2F15815388-ddda-4482-a0c0-5a23aa9d467b-1795688822947.jpg&q=75)
-
-> 原文出處：[TRT 中文 - 土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://www.trtzhongwen.com/article/4fe7c518fd8e)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -1868,6 +1920,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -1893,10 +1949,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
 
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 中情局局长称伊朗的石油出口将于12月底停止](https://www.trtzhongwen.com/article/9b13601e7591)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1920,6 +1972,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -1945,10 +2001,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
 
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个](https://www.trtzhongwen.com/article/5bf0b02d9650)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1980,13 +2032,17 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个
 
-英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈
-
 俄罗斯紧急情况部12月4日发表声明称，下诺夫哥罗德州萨罗夫市的一处核中心12月3日发生了“异常情况”。
 
 声明称，异常情况发生后引发火灾，相关人员进行了处置并扑灭火势。
 
 声明指出，事件发生在一处进行非核生产的场所，事发时正在开展日常工作。声明称：“不幸的是，5名工作人员在事件中丧生。”
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
@@ -2027,14 +2083,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
 土耳其就叙利亚军人在沙特事故中遇难表示哀悼
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
 
 > 原文出處：[TRT 中文 - 泽连斯基表示乌克兰与俄罗斯核设施火灾无关](https://www.trtzhongwen.com/article/ad2aa372ce0e)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2078,8 +2126,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 他强调，华盛顿已向莫斯科明确表示，欧洲必须派代表参与有关“欧洲安全架构”的讨论。
 
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
-
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -2108,109 +2154,71 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 ![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
 
+![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
+
 > 原文出處：[TRT 中文 - 英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈](https://www.trtzhongwen.com/article/ea550cbc4cb2)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
-## TRT 中文 - 泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”
+## TRT 中文 - 土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
 
-*2026-12-02*
+*2026-12-06*
 
-泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”
+土耳其安卡拉方面就巴基斯坦俾路支省一处铜金矿项目遭袭事件向伊斯兰堡表达声援。该袭击造成8名平民死亡。
 
-乌克兰总统表示，莫斯科正准备对乌克兰的城镇、乡村、桥梁以及能源基础设施发动新一轮袭击。
+![土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b1529acbe91838f6fdda877%2Foriginal%2Fca74a32b-468e-44f8-b0b9-b184f4582c6d-1796549036328.webp&q=75)
 
-![泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fdd57929359140e1f84b7%2Foriginal%2F4f03bfbb-7266-4b74-83bd-77e8de4cb5ba-1796201815107.webp&q=75)
+土耳其强烈谴责针对巴基斯坦西南部俾路支省雷科迪克铜金矿项目的恐怖袭击，并表示在巴基斯坦打击恐怖主义的斗争中与其团结一致。
 
-Президент Украины Владимир Зеленский
+土耳其共和国驻伊斯兰堡大使馆周日发表声明，称此次袭击“令人发指”，并向遇难者家属表示哀悼。
 
-乌克兰总统弗拉基米尔·泽连斯基周二发表声明表示，为促使俄罗斯为其在乌克兰发动的全面战争寻求外交解决方案，乌克兰将扩大针对俄罗斯境内的远程打击范围。
+大使馆表示：“我们祈求真主仁慈，眷顾在此次恐怖袭击中丧生的人们，并向他们的家属致以诚挚的慰问。我们也祝愿伤者早日康复。”
 
-泽连斯基在晚间发表的讲话中指出，俄罗斯正筹划对乌克兰各城市、村庄、桥梁及能源基础设施发动新的打击行动。
+大使馆补充说，土耳其将继续与“兄弟国家巴基斯坦完全团结一致”，共同打击一切形式和表现的恐怖主义。
 
-泽连斯基强调：“我们必将对俄罗斯的此类袭击予以坚决回应；我们的军队已接获一切必要指令。”
+此次袭击的目标是查盖地区雷科迪克矿业项目的一处营地，包括外国公民在内的数十名工人被劫为人质。
 
-以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府
+巴基斯坦安全部队展开行动，营救人质并确保现场安全。军方表示，行动结束时，七名袭击者全部被击毙，1000多名员工获救。
 
-中情局局长称伊朗的石油出口将于12月底停止
+巴基斯坦当局称，袭击造成八名平民死亡，其中包括一名澳大利亚公民和两名南非公民。一名巴基斯坦士兵也在最初的交火中丧生。
 
-沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个
+俾路支解放阵线（BLF）宣称对袭击负责，而巴基斯坦当局将袭击归咎于其所称的“Fitna al-Hindustan”网络中的组织。印度否认了其支持在俾路支省活动的非法武装组织的指控。
 
-泽连斯基表示乌克兰与俄罗斯核设施火灾无关
+雷科迪克项目由加拿大巴里克矿业公司与巴基斯坦联邦及省级政府机构合作运营，是巴基斯坦主要的铜金开发项目之一。
 
-泽连斯基向乌克兰国内武器制造商发出呼吁，敦促其为应对俄方袭击所实施的远程军事行动提供充足保障。他表示：“我们的远程打击能力将持续扩大，这将促使俄罗斯方面更加切实地考虑通过真正的外交途径结束战争。”
+该项目被认为对巴基斯坦矿业和长期经济发展具有战略重要性。
 
-此外，泽连斯基还表示，实现全面战俘交换的前景“已愈发临近”。
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
 
-![英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F01%2F6a44e740d3598b9956e9ebaf%2Foriginal%2F370367b1-b1f0-49d4-ba02-0307bafd861a-1782900544245.jpg&q=75)
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
-英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
-![以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06ce247331dc7bbccb8ef6%2Foriginal%2Fb5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp&q=75)
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
 
-以色列在叙利亚的代理人游戏：安卡拉将如何回应？
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
 
-![联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F26%2F6a8f60e152231eda9c1c6fb0%2Foriginal%2F96e76b94-77eb-4baa-aa6d-d77224337ca9-1787781345738.jpg&q=75)
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
 
-联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
 
-![数千人在巴黎示威要求增加教育经费预算](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F26%2F6b0846063cee95fa80d09683%2Foriginal%2Fc1a65b48-0972-423a-8407-64205c5c6c88-1795704326147.jpg&q=75)
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
-![阿根廷和巴拉圭领导人就"深化"双边关系达成一致](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F26%2F6b083c1b3cee95fa80d091ad%2Foriginal%2F33eac7e4-165f-4428-a4cf-4a55dac52c78-1795701787353.jpg&q=75)
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
-阿根廷和巴拉圭领导人就"深化"双边关系达成一致
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
-![北塞浦路斯土耳其人的斗争：北塞浦路斯土耳其共和国迎来43周年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F15%2F6af9a0c52b4a62392e76a3b4%2Foriginal%2Fda43fe67-5a0d-4024-994a-a8c465162763-1794744517714.jpg&q=75)
+![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
 
-北塞浦路斯土耳其人的斗争：北塞浦路斯土耳其共和国迎来43周年
+![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
 
-![特朗普表示，他们不会向中国或俄罗斯寻求帮助以结束与伊朗的战争：](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F19%2F6afe9b82d5fa73b50961e574%2Foriginal%2F0ce6a3c1-6ff4-476f-a503-a2995dd6b555-1795070850605.jpg&q=75)
+![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
 
-特朗普表示，他们不会向中国或俄罗斯寻求帮助以结束与伊朗的战争：
+![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
 
-![特朗普访华出席亚太经合组织峰会，并与习近平和普京举行“全球和平”会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F18%2F6afd94acacf0f04047617507%2Foriginal%2F294dfe4c-a10c-4ac8-a1f1-c05c8ee0019f-1795003564087.jpg&q=75)
+![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
-特朗普访华出席亚太经合组织峰会，并与习近平和普京举行“全球和平”会谈
-
-![外长菲丹：土耳其的核心作用受到各方赞赏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F16%2F6afb5fd5f182b2e1d0238afd%2Foriginal%2F4a2df13d-359c-41c1-a41b-1709fddf1077-1794858965783.jpg&q=75)
-
-![埃尔多安总统：我们将在任何平台上以最强有力的方式捍卫巴勒斯坦事业](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F16%2F6a08776ede488d070369835f%2Foriginal%2Fd01e11ab-3a9c-44dc-a3fe-dca44d376059-1778939758321.webp&q=75)
-
-埃尔多安总统：我们将在任何平台上以最强有力的方式捍卫巴勒斯坦事业
-
-![德国将向乌克兰提供2亿欧元冬季援助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F29%2F6abbf422981d92d6127f8e56%2Foriginal%2Fd8879923-81ab-4a59-90d4-f41017b66efe-1790702626439.jpg&q=75)
-
-![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75)
-
-利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战
-
-![欧盟称“显而易见，我们的自身安全取决于乌克兰的安全”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F12%2F6af5a52b82b670fa7c7ac1bd%2Foriginal%2F8647dcff-1d08-4ff6-8928-145032620b13-1794483499512.jpg&q=75)
-
-欧盟称“显而易见，我们的自身安全取决于乌克兰的安全”
-
-![美国代表在都柏林与泽连斯基举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F12%2F6af62620bf73f4a78c8ec47c%2Foriginal%2Fd0deccad-b47b-4926-bdeb-9b2f41257e81-1794516512049.jpg&q=75)
-
-![COP31将为土耳其带来什么？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adb0520b784819b9510374c%2Foriginal%2F5d21f224-bbb0-4bc7-b652-0a2a260c1792-1792738592517.jpg&q=75)
-
-![旨在结束俄乌战争的阿联酋三方谈判进入第二天](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F11%2F6af463a84a69bdeb7912dddc%2Foriginal%2Fc42cbaa6-0a5d-40de-bf6c-c7bda8b1b2d1-1794401192060.jpg&q=75)
-
-旨在结束俄乌战争的阿联酋三方谈判进入第二天
-
-![葡萄牙对北约秘书长吕特的言论表示不满](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F22%2F6a0ffe98de5f8f840710f95c%2Foriginal%2Fb6c7674c-990b-4de0-a668-8ffe21a2e401-1779433112024.jpg&q=75)
-
-![乌克兰：关于俄罗斯入侵乌克兰的会谈在阿布扎比与美欧代表启动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F10%2F6af2d5916a2fbd0bc74f3307%2Foriginal%2Fa67704c3-d942-49c9-99ec-3e30d6a0260d-1794299281863.jpg&q=75)
-
-乌克兰：关于俄罗斯入侵乌克兰的会谈在阿布扎比与美欧代表启动
-
-![特朗普表示期待在中国峰会期间与普京和习近平会晤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F08%2F6af1063a68b97fe9ae54d528%2Foriginal%2F2f7b4617-5dd4-4cb2-b7f2-42d1d8a1adb5-1794180666215.jpg&q=75)
-
-特朗普表示期待在中国峰会期间与普京和习近平会晤
-
-![美国国务卿表示可能“无法”与伊朗达成外交协议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F08%2F6af0fe2068b97fe9ae54d376%2Foriginal%2Fe5c4253c-8041-4ce2-9352-fc5a7460b97e-1794178592781.jpg&q=75)
-
-美国国务卿表示可能“无法”与伊朗达成外交协议
-
-> 原文出處：[TRT 中文 - 泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”](https://www.trtzhongwen.com/article/bbc13e85f869)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+> 原文出處：[TRT 中文 - 土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://www.trtzhongwen.com/article/4fe7c518fd8e)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
@@ -2277,10 +2285,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
 土耳其就叙利亚军人在沙特事故中遇难表示哀悼
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
 
 > 原文出處：[TRT 中文 - 凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://www.trtzhongwen.com/article/d12b3d828846)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2366,6 +2370,12 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 “但是，当这一想法与以色列的目标结合在一起时，事情就变得复杂得多。此外，伊朗领导层的变化也使决策过程和体系内部达成共识变得复杂得多。这些就是目前摆在我们面前的障碍，但并非无法克服。这些是可以克服的。我们必须克服所有这些障碍。”
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
 
 外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
@@ -2374,65 +2384,35 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 埃尔多安：我们正努力使我国成为全球经济的强大力量之一
 
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
 ![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
 埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
 
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
+
+![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
+
+美国一半的年轻人和32%的民众将以色列视为敌人
+
+![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
+
+![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
+
+印尼“独立日”抗议活动期间的死亡人数升至62人
+
+![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
+
+库什纳和威特科夫在华盛顿与欧洲代表举行会谈
 
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
 土耳其就叙利亚军人在沙特事故中遇难表示哀悼
-
-![土耳其国防部：我们在采取各项措施时，始终以国家利益为重](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11324616a1426db9e5e9f0%2Foriginal%2Fa442b462-6153-4e64-88ce-7bcd0c748cdd-1796289094346.jpg&q=75)
-
-土耳其国防部：我们在采取各项措施时，始终以国家利益为重
-
-![外交部长菲丹出席了北约外长会议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F22%2F6a10b8c4d57f6b2c1b7d032a%2Foriginal%2Fea038f28-0e61-41c8-bd7e-145e7bbca915-1779480772931.jpg&q=75)
-
-![土耳其：重返F-35项目是我们最重要的战略目标之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F05%2F22%2F6a10d3c208e931208d849e0c%2Foriginal%2F99875c9a-774a-42bb-97d4-a19a111ae3f9-1779487682082.jpg&q=75)
-
-土耳其：重返F-35项目是我们最重要的战略目标之一
-
-![土耳其谴责以色列非法定居者袭击被占约旦河西岸教堂](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F01%2F6b0edea0f94b3d13b41d7867%2Foriginal%2F014d6807-c511-4672-b135-209cf5e14cb6-1796136608601.jpg&q=75)
-
-土耳其谴责以色列非法定居者袭击被占约旦河西岸教堂
-
-![土耳其语的国际标准考试：土耳其语水平考试（TYS）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F30%2F6b0d7705b69a61b9d6990834%2Foriginal%2F3f98ce66-f2c1-4e44-9fda-88a15d951a42-1796044549902.jpg&q=75)
-
-土耳其语的国际标准考试：土耳其语水平考试（TYS）
-
-![土耳其与加拿大推动通过合资无人机生产项目深化防务合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F30%2F6b0d42e0e1e720fca7a223d0%2Foriginal%2F5898db13-fdbd-47d6-893c-6398736d16e8-1796031200568.jpg&q=75)
-
-土耳其与加拿大推动通过合资无人机生产项目深化防务合作
-
-![利比亚拒绝欧洲议会关于与土耳其海事协议的决议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F30%2F6b0ce080e3c66f9d2584ca28%2Foriginal%2F412a680d-a874-403a-9995-945ee5a0ce11-1796006016552.JPG&q=75)
-
-利比亚拒绝欧洲议会关于与土耳其海事协议的决议
-
-![杜兰就“声援巴勒斯坦人民国际日”发表致辞](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F29%2F6b0c195cd316702fbae724a8%2Foriginal%2Fedccc199-24f3-4df5-85fb-5cb780a3666f-1795955036918.webp&q=75)
-
-杜兰就“声援巴勒斯坦人民国际日”发表致辞
-
-![议长库尔图尔穆什：我们将使我们的地区变得非常强大](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F29%2F6b0c1503d316702fbae7249e%2Foriginal%2F4d9b7d80-73ed-42fb-9d53-e4bfce26ffad-1795953923200.jpg&q=75)
-
-议长库尔图尔穆什：我们将使我们的地区变得非常强大
-
-![通讯署署长杜兰出席第八届TRT人道主义电影节](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F26%2F69ee8290a86652345213004a%2Foriginal%2F04d356ce-8743-467f-bec1-7f60151874b2-1777238672518.jpg&q=75)
-
-通讯署署长杜兰出席第八届TRT人道主义电影节
-
-![埃尔多安总统与希腊总统塔苏拉斯会面](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F28%2F6b0ae899ef5e08e4a841f3fc%2Foriginal%2Fa83414ea-d24a-49e3-be42-1ffa0269ba1a-1795877017792.jpg&q=75)
-
-![菲丹强调巴勒斯坦问题是“道德指南针”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F28%2F6b0aa355f8213c8c19b6b756%2Foriginal%2F69645be1-0612-4387-9a76-41fed0b1bf22-1795859285817.jpg&q=75)
-
-![埃尔多安总统明日将会见塔苏拉斯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3deb78c273a09abbdabb3%2Foriginal%2F0ea85b9d-ad1e-411d-ba54-45c6f77da712-1775492791571.jpg&q=75)
-
-![格鲁吉亚警方使用胡椒喷雾干预土耳其球迷](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F27%2F6b090bc77331dc7bbccb94af%2Foriginal%2F9beeb7cc-0207-417f-bc33-65c46a033815-1795754951044.jpg&q=75)
-
-![俄罗斯：“我们愿进一步深化与土耳其的伙伴关系”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F26%2F6b080976b7d6fd877a13a8d5%2Foriginal%2F15815388-ddda-4482-a0c0-5a23aa9d467b-1795688822947.jpg&q=75)
-
-俄罗斯：“我们愿进一步深化与土耳其的伙伴关系”
 
 > 原文出處：[TRT 中文 - 外长菲丹就美伊核问题解决方案发表评论](https://www.trtzhongwen.com/article/7ef7ce3df89a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2518,6 +2498,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 埃尔多安总统还祝愿论坛期间的讨论和提出的观点带来积极成果。
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
 ![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
@@ -2556,10 +2540,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 土耳其就叙利亚军人在沙特事故中遇难表示哀悼
 
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
-
 > 原文出處：[TRT 中文 - 埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://www.trtzhongwen.com/article/cbe114c27dbc)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2590,45 +2570,33 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 2013年12月5日，联合国教科文组织将土耳其咖啡文化和传统列入遗产名录。此后，每年都会庆祝世界土耳其咖啡日，以推广土耳其咖啡文化，建立文化纽带。
 
-![世界上最美的词是什么？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F11%2F6af40b2dbe945d1c01ed821c%2Foriginal%2Fdc4de5fa-7bee-4256-b1a6-296aa0df311b-1794378541119.jpg&q=40)
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
-![埃米内·埃尔多安在首尔为尤努斯·埃姆雷文化中心揭幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeae9310edc355a84131225%2Foriginal%2F9bfbc6e5-c1ac-4b00-b4de-a04b1a9bc88e-1793780017879.jpg&q=75)
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
 
-![认识发现世界上最古老沉船的土耳其考古学家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F26%2F6adf4124e678e7bd27abca0e%2Foriginal%2F9d0c2a30-2300-4f64-ada0-a0aca086663e-1793016100359.jpg&q=75)
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
 
-![基尔库克第四届传统石榴节开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F27%2F6ae056834c55048e9294f246%2Foriginal%2F877091ec-8182-4038-a831-499252693f19-1793087107220.jpg&q=65)
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
 
-![土耳其第一夫人敬谒伊玛目布哈里陵墓](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F23%2F6adb9390d771a40749c9057a%2Foriginal%2F40d3f4db-a815-4ab9-85c7-a27b999331b8-1792775056907.jpg&q=75)
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
 
-![语言联结的地域：突厥语族与旅游桥梁](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F06%2F05%2F6a2282a0c66dff6f4fa7987c%2Foriginal%2F17458b4b-76c7-4ca3-9053-a62c03df8d6e-1780646560266.jpg&q=75)
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
-![土耳其禁止社交媒体向15岁以下儿童提供服务](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F10%2F6aca05d1fc108253ed5de637%2Foriginal%2F0e5cdf24-5468-4b91-b4ee-1e14658b9dd0-1791624657776.jpg&q=75)
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
-![突厥世界的联合组织：突厥国家组织](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F01%2F6abe96bfbcb1c019efe1c2f7%2Foriginal%2Fa29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg&q=75)
+![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
 
-![2026年诺贝尔文学奖获得者已揭晓](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F10%2F08%2F6ac78a38e856e3c5013f87cf%2Foriginal%2F074dbe5a-c15d-4b19-9689-4a737c2b8425-1791461944954.jpg&q=75)
+![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
 
-![科学家们在意大利发现了一个女性寿命异常长的小村庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F08%2F6ac74d182b4c0a686bb2e84b%2Foriginal%2F08a74f39-9798-4793-973f-1dd8f4fc32e4-1791446296907.jpg&q=75)
+![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
 
-![透过意大利摄影师奥利沃·巴尔比耶里的镜头看世界](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F02%2F6abf971a54d01395e0a79709%2Foriginal%2F061f25cd-f2fa-46fd-b6f3-4c23c5e13838-1790940954284.jpeg&q=75)
+![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
 
-![埃尔多安总统参观“家庭节”活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F05%2F6ac39aa554d01395e0a7a2b8%2Foriginal%2F4eea3b3a-e714-4b3b-951c-38b88bcd848c-1791204005827.jpg&q=75)
+![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
-![土耳其唯一一个不喜欢吸烟的村庄的故事](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F01%2F6abe6ee93b6cae2d06a31a49%2Foriginal%2F0eaf340f-6722-459e-bd5c-28596636b920-1790865129483.jpg&q=55)
+![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
 
-![第77届国际宇航大会在安塔利亚开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F10%2F6aa311c51b6cb019406c830d%2Foriginal%2F3d3aae10-7fdc-4094-9c8a-b92211b7ce54-1789071813907.jpg&q=75)
-
-![TEKNOFEST东南部活动迎来第三天](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F23%2F69ea3c2f2580f4ec6ddd38e2%2Foriginal%2F6789bdc2-add1-4562-a1b8-3f89a738113c-1776958511968.jpg&q=75)
-
-![TEKNOFEST东南部天空上演精彩飞行表演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F30%2F6abcd22f25234406350ae06a%2Foriginal%2F44c44607-5430-4ec4-a548-75da8709cb38-1790759471878.jpg&q=75)
-
-![杜兰：土耳其语承载深厚文明积淀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2026%2F9%2F26%2Fcropped%2Fimage%2F136d4c42-0fd1-4b30-bc22-6090052a3cce-1783671813979_MAIN.jpg&q=75)
-
-![新加坡鼓励读书应对“末日刷屏”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F30%2F69f3429e37d1681dabf7bade%2Foriginal%2F8d278e0c-b180-4d26-ace6-c3cadfefb890-1777549982578.jpg&q=75)
-
-!["蛋白质摄入越多，就越健康"——这种认知正确吗？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F26%2F6a8edce4a3d67535e8263442%2Foriginal%2F4a026ab6-02eb-436d-aa21-d6ea291c0df1-1787747556071.jpg&q=75)
-
-![土耳其尚勒乌尔法发现一尊距今1.1万年的复合雕像](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F25%2F6a8d47686e1da6be3178ba9c%2Foriginal%2Fefaec9fb-aa88-4239-8efa-9a9c7f520fbe-1787643752018.jpg&q=75)
+![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - “世界土耳其咖啡日”在世界各地得到庆祝](https://www.trtzhongwen.com/article/9dcb28712673)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2658,6 +2626,12 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 百度地图显示，周六上午，隧道附近的部分高速公路路段已关闭，当地实施了“交通管制措施”。
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -2696,14 +2670,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 土耳其就叙利亚军人在沙特事故中遇难表示哀悼
 
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
-
 > 原文出處：[TRT 中文 - 中国隧道火灾致20余人死亡](https://www.trtzhongwen.com/article/0715cbc56718)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -2727,6 +2693,12 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击
 
 埃尔多安表示，南高加索地区的持久和平与安宁也将对该地区产生积极影响，土耳其正密切关注这一进程。
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
@@ -2763,14 +2735,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
 土耳其就叙利亚军人在沙特事故中遇难表示哀悼
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
 
 > 原文出處：[TRT 中文 - 埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://www.trtzhongwen.com/article/e714f650ea10)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2802,6 +2766,12 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 由于实施种族灭绝的以色列自2023年10月起发动种族灭绝袭击，加沙超过80%的建筑被毁或受损。在约有220万巴勒斯坦人居住的加沙，超过150万因杀人凶手以色列的袭击而被迫流离失所的巴勒斯坦人，正住在临时搭建的帐篷里艰难求生。
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -2839,14 +2809,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
 土耳其就叙利亚军人在沙特事故中遇难表示哀悼
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
 
 > 原文出處：[TRT 中文 - 加沙地带12个帐篷营地被淹没](https://www.trtzhongwen.com/article/4f871b3a8c45)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2946,6 +2908,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 调查显示，美国两党中都存在对以色列的反感情绪。民主党人中，将以色列视为盟友的比例在一年内从57%降至49%；共和党人中的这一比例则从77%降至72%。
 
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -2971,8 +2935,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
 ![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 美国一半的年轻人和32%的民众将以色列视为敌人](https://www.trtzhongwen.com/article/9a09a2f246a1)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -3005,8 +2967,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 如果满足必要条件，欧盟将在年底前向乌克兰提供额外139亿欧元的财政支持。
 
 自2022年俄乌战争爆发以来，欧盟及其成员国向乌克兰政府提供的支持总额已达2530亿欧元，其中38亿欧元来自被冻结的俄罗斯资产所产生的收益。
-
-![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
@@ -3050,6 +3010,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 人形AI机器人沿纽约第五大道行走，吸引大批围观人群
 
+![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
+
+阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
+
 > 原文出處：[TRT 中文 - 欧盟向乌克兰提供17.9亿欧元拨款](https://www.trtzhongwen.com/article/0f4131d8cdb1)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -3084,6 +3048,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 该地区每年12月1日举行纪念活动时都会出现抗议活动及与印度尼西亚安全部队之间的紧张局面。
 
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
 ![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
 ![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
@@ -3107,10 +3075,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
 
 ![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
 
 > 原文出處：[TRT 中文 - 印尼“独立日”抗议活动期间的死亡人数升至62人](https://www.trtzhongwen.com/article/0b7ffa61c74b)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -3144,15 +3108,33 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 威特科夫也在社交媒体上发文，同样表示有关会谈“富有成效”。
 
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
-
-美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机
-
 ![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
 
 凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
 
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
+
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
+外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+埃尔多安：我们正努力使我国成为全球经济的强大力量之一
+
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
+
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
 
 ![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
 
@@ -3164,51 +3146,9 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 印尼“独立日”抗议活动期间的死亡人数升至62人
 
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
+![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
 
-阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
-
-![俄罗斯安全委员会副主席梅德韦杰夫对3个国家发出核打击威胁](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F30%2F69f3231751c6661d706fe14b%2Foriginal%2Fb6a81145-e46a-4ae2-a8dd-168728da7f8f-1777541911468.jpg&q=75)
-
-俄罗斯安全委员会副主席梅德韦杰夫对3个国家发出核打击威胁
-
-![沙特遭导弹袭击 4人受伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F03%2F6b110ff00db52e6ccb7f7319%2Foriginal%2F8eb5a4dc-42cc-4310-91ff-a9f2289602a7-1796280304208.jpg&q=75)
-
-![法国银行遭遇网络攻击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b1039d716a1426db9e5e662%2Foriginal%2Fad57adde-d1bb-45cd-9caf-12e568089f3d-1796225495748.jpg&q=75)
-
-![教宗良十四世谴责针对巴勒斯坦教堂的“种族主义”袭击](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0ffc6bd52c4d84bbfac8b5%2Foriginal%2Fd035c767-5242-42d4-89d3-0c546c514b14-1796209771779.JPG&q=75)
-
-教宗良十四世谴责针对巴勒斯坦教堂的“种族主义”袭击
-
-![乌克兰：俄罗斯袭击哈尔科夫汽车站致6人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F09%2F6a7829c799a49d7afd1573b3%2Foriginal%2F450f2d9b-917e-4d21-8c21-2db40fe7e58d-1786259911851.jpg&q=65)
-
-乌克兰：俄罗斯袭击哈尔科夫汽车站致6人死亡
-
-![一艘从俄罗斯向伊朗运送货物的货船在里海沿岸沉没 船员失踪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F08%2F69d64de2ad75c3133965b727%2Foriginal%2F73f2442d-3dc8-4cfc-b0a3-8c8882e3858e-1775652322834.jpg&q=75)
-
-一艘从俄罗斯向伊朗运送货物的货船在里海沿岸沉没 船员失踪
-
-![《华尔街日报》：俄罗斯专家就洲际弹道导弹技术向伊朗提供协助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F28%2F6a91a64f3ee5c3eca11ac0a6%2Foriginal%2Fa38fe1bf-e376-4f4c-af5c-341562d9e3f1-1787930191429.jpg&q=75)
-
-《华尔街日报》：俄罗斯专家就洲际弹道导弹技术向伊朗提供协助
-
-![泽连斯基与格林克维奇及欧盟代表讨论安全保障](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F29%2F6b0bf165d316702fbae72450%2Foriginal%2F6f0b72c0-a2a8-487d-8288-e7b57e788e03-1795944805451.webp&q=75)
-
-泽连斯基与格林克维奇及欧盟代表讨论安全保障
-
-![联合国评估速度放缓的全球人类发展进程](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F16%2F6aaac3b2c48453a35e347308%2Foriginal%2Fb538b8cc-5a52-4abf-80e3-64ce8ff29148-1789576114057.jpg&q=75)
-
-![伊拉克判处七名“达伊沙”法国公民终身监禁](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F30%2F6b0d4e0ed52c4d84bbfac211%2Foriginal%2F8bde0542-729c-4444-95a0-d84a7a85df02-1796034062386.JPG&q=75)
-
-伊拉克判处七名“达伊沙”法国公民终身监禁
-
-![土耳其寻求在CAATSA制裁和F-35问题上与美国取得突破](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e2803d52c4d84bbfac3d5%2Foriginal%2F1b23af3f-2d18-4682-9c09-3ef7294f90c3-1796089859122.jpg&q=75)
-
-土耳其寻求在CAATSA制裁和F-35问题上与美国取得突破
-
-![巴士坠入山谷致缅甸24人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F24%2F6b059739e155f4abc3d38d4f%2Foriginal%2Fe5519d21-1b76-4e31-a4dd-d61a6c8bcd6b-1795528505780.jpg&q=75)
-
-![近3.8万名儿童被从乌克兰带往俄罗斯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F27%2F6b09a50c21d4f0ced60da813%2Foriginal%2Faeac77b3-da1f-4239-9bae-68c75e2dcfa3-1795794188742.jpg&q=75)
+土耳其就叙利亚军人在沙特事故中遇难表示哀悼
 
 > 原文出處：[TRT 中文 - 库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://www.trtzhongwen.com/article/a16adbe31561)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -3282,167 +3222,23 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 
 ---
-## TRT 中文 - 人形AI机器人沿纽约第五大道行走，吸引大批围观人群
-
-*2026-12-04*
-
-美国机器人公司 FF EAI Robotics 将这款售价 8.9 万美元的仿人机器人定位为育儿助手和前厅接待服务人员。
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-一台由人工智能驱动的人形机器人行走在曼哈顿拥挤的第五大道上，吸引了不少好奇的路人驻足观看。它穿行于繁忙的人行道，没有与行人发生碰撞。
-
-这台名为“Futurist”的机器人在这条购物街上停下脚步，默默查看一份热狗菜单，让一名街头小吃摊贩感到困惑。这台机器人售价为8.9万美元。
-
-“它一直盯着我看，”一名路人说，并展示了一张照片，照片中的机器人似乎正斜眼看人。“挺吓人的。”
-
-一名身着西装的旁观者带着怀疑的神情注视着它，机器人则用两只灵活的手比出爱心，并在一家商店外摆姿势。
-
-数十名午间出行的路人停下来，拍摄它用双腿行走的步态，并听它开口回答问题。
-
-这台机器由美国公司FF EAI Robotics研发，主要被推广为家庭育儿助手。它内置ChatGPT软件，旨在帮助在校儿童完成学业。
-
-36岁的执行董事长王佳伟（Jerry Wang）表示，尽管调查显示约55%的美国人对人工智能有所疑虑，这台机器仍可在商业场所担任礼宾员，或在餐厅和酒吧迎宾。
-
-他预测，未来的型号将能在餐饮场所收拾餐具并提供桌边服务。
-
-“这是我们目前最先进的一款。”王佳伟站在机器人身旁说。这台机器人有数字显示屏作为眼睛，但没有嘴巴。
-
-“我们的下一代将与机器人一起成长和生活，所以父母会希望孩子熟悉机器人。”
-
-王佳伟补充说：“它也非常适合酒店接待服务，比如前台、酒店入住和退房手续，而且它能说大约30到40种不同的语言。”他表示，除了体型更小、价格更低的版本外，公司已售出约12台全尺寸机器人。
-
-除了表演查尔斯顿舞等舞蹈动作，这台人形机器人还展示了一套特别的自动收纳流程：它缓缓进入一个尺寸贴合的运输箱，口头描述操作过程，然后向后躺下，将双脚抬至与头部齐平的位置，在关机前发出一阵白噪声。
-
-![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
-
-![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
-
-![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
-
-![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
-
-![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
-
-![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
-
-![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-> 原文出處：[TRT 中文 - 人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://www.trtzhongwen.com/article/97819504bd27)｜授權：版權屬土耳其廣播電視公司（TRT）所有
-
-
----
-## TRT 中文 - 联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议
+## TRT 中文 - 泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”
 
 *2026-12-02*
 
-联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议
+泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”
 
-该决议重申，支持在1967年边界基础上使以色列与巴勒斯坦人和平共处的“两国方案”，以实现中东地区公正且持久的和平。
+乌克兰总统表示，莫斯科正准备对乌克兰的城镇、乡村、桥梁以及能源基础设施发动新一轮袭击。
 
-![联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F26%2F6a8f60e152231eda9c1c6fb0%2Foriginal%2F96e76b94-77eb-4baa-aa6d-d77224337ca9-1787781345738.jpg&q=75)
+![泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fdd57929359140e1f84b7%2Foriginal%2F4f03bfbb-7266-4b74-83bd-77e8de4cb5ba-1796201815107.webp&q=75)
 
-ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Anadolu Agency (Wire)
+Президент Украины Владимир Зеленский
 
-由塞内加尔作为主要提案国起草并提交的决议草案在联合国大会进行了表决。
+乌克兰总统弗拉基米尔·泽连斯基周二发表声明表示，为促使俄罗斯为其在乌克兰发动的全面战争寻求外交解决方案，乌克兰将扩大针对俄罗斯境内的远程打击范围。
 
-在题为“和平解决巴勒斯坦问题”的决议草案表决中，有151个成员国投了赞成票，以以色列和美国为首的8个国家投了反对票。
+泽连斯基在晚间发表的讲话中指出，俄罗斯正筹划对乌克兰各城市、村庄、桥梁及能源基础设施发动新的打击行动。
 
-第A/81/L.22号决议重申，坚定支持在1967年边界基础上由以色列与巴勒斯坦人和平共处的“两国方案”，以实现中东地区的公正与持久和平。
-
-以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府
-
-中情局局长称伊朗的石油出口将于12月底停止
-
-沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个
-
-泽连斯基表示乌克兰与俄罗斯核设施火灾无关
-
-决议呼吁立即停止以色列对包括被占东耶路撒冷在内的巴勒斯坦领土的占领、土地强占以及房屋拆毁行为。
-
-决议对土耳其、卡塔尔、埃及和美国斡旋促成的加沙停火表示欢迎，同时强调拒绝任何改变该地区人口结构或领土现状的企图，并明确指出加沙必须在巴勒斯坦权力机构管辖下与被占约旦河西岸重新实现统一。
-
-决议还呼吁重新汇聚国际力量，以保障巴勒斯坦人民的自决权，妥善解决难民问题，并确保建立一个独立的巴勒斯坦国。
-
-![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
-
-![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
-
-外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
-
-![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
-
-埃尔多安：我们正努力使我国成为全球经济的强大力量之一
-
-![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
-
-![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
-
-![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
-
-埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
-
-![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
-
-![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
-
-美国一半的年轻人和32%的民众将以色列视为敌人
-
-![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
-
-![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
-
-印尼“独立日”抗议活动期间的死亡人数升至62人
-
-![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
-
-库什纳和威特科夫在华盛顿与欧洲代表举行会谈
-
-![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
-
-土耳其就叙利亚军人在沙特事故中遇难表示哀悼
-
-![人形AI机器人沿纽约第五大道行走，吸引大批围观人群](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F03%2F6b11f8fb929359140e1f8be3%2Foriginal%2Fd9ff5b62-3b75-44d8-8e05-43de411861d9-1796339963033.jpg&q=75)
-
-人形AI机器人沿纽约第五大道行走，吸引大批围观人群
-
-![阿尔巴尼亚否认与对俄罗斯船只袭击事件有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F28%2F6aba4246ba5734bc36335bf5%2Foriginal%2F004a55d5-1515-4edd-90ea-71a7ef23976e-1790591558456.JPG&q=75)
-
-阿尔巴尼亚否认与对俄罗斯船只袭击事件有关
-
-> 原文出處：[TRT 中文 - 联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议](https://www.trtzhongwen.com/article/641d877a76a4)｜授權：版權屬土耳其廣播電視公司（TRT）所有
-
-
----
-## TRT 中文 - 数千人在巴黎示威要求增加教育经费预算
-
-*2026-11-27*
-
-![数千人在巴黎示威要求增加教育经费预算](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F26%2F6b0846063cee95fa80d09683%2Foriginal%2Fc1a65b48-0972-423a-8407-64205c5c6c88-1795704326147.jpg&q=75)
-
-巴黎数千人举行示威，要求增加教育预算。 / Anadolu Agency (Wire)
-
-法国首都巴黎日前有数千人走上街头，要求政府加大教育领域的预算投入。
-
-应学生组织和教育工会的号召，数千名学生和教育工作者于昨日当地时间14时在巴士底广场集结。
-
-游行队伍中，有人举着“对暴力零容忍”“400名学生被开除”等标语牌。示威者要求高校增加招生名额，并要求为中小学增派教师。
+泽连斯基强调：“我们必将对俄罗斯的此类袭击予以坚决回应；我们的军队已接获一切必要指令。”
 
 以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府
 
@@ -3450,13 +3246,9 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 
 沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个
 
-泽连斯基表示乌克兰与俄罗斯核设施火灾无关
+泽连斯基向乌克兰国内武器制造商发出呼吁，敦促其为应对俄方袭击所实施的远程军事行动提供充足保障。他表示：“我们的远程打击能力将持续扩大，这将促使俄罗斯方面更加切实地考虑通过真正的外交途径结束战争。”
 
-示威者高呼“团结一致，举行总罢工”“即使马克龙不愿意，我们也要为劳动者的尊严和更美好的世界站出来”“以色列是凶手，马克龙是帮凶”“巴勒斯坦人民的抵抗万岁”等口号。他们同时抗议在持续两个月的高中生抗议活动中，警方对学生采取暴力行为。
-
-游行终点处，一棵圣诞树被点燃，警方随即迅速将火扑灭。
-
-与此同时，巴黎以及其他城市的警察也聚集在各警局门前。他们要求改善工作条件，并将风险津贴提高35%。
+此外，泽连斯基还表示，实现全面战俘交换的前景“已愈发临近”。
 
 ![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
@@ -3504,74 +3296,160 @@ ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Ana
 
 人形AI机器人沿纽约第五大道行走，吸引大批围观人群
 
-> 原文出處：[TRT 中文 - 数千人在巴黎示威要求增加教育经费预算](https://www.trtzhongwen.com/article/bcc3b2655df7)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+> 原文出處：[TRT 中文 - 泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”](https://www.trtzhongwen.com/article/bbc13e85f869)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
 ---
-## TRT 中文 - 阿根廷和巴拉圭领导人就"深化"双边关系达成一致
+## TRT 中文 - 联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议
 
-*2026-11-27*
+*2026-12-02*
 
-阿根廷总统米莱成为访问11月7日就任的阿利亚纳的首位国家元首。
+联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议
 
-![阿根廷和巴拉圭领导人就"深化"双边关系达成一致](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F26%2F6b083c1b3cee95fa80d091ad%2Foriginal%2F33eac7e4-165f-4428-a4cf-4a55dac52c78-1795701787353.jpg&q=75)
-
-阿根廷总统哈维尔·米莱与巴拉圭总统佩德罗·阿利亚纳就“深化”两国双边关系达成一致。
-
-米莱对巴拉圭进行正式访问。巴拉圭新任领导人阿利亚纳在首都亚松森的政府宫前为其举行了欢迎仪式。
-
-前总统桑蒂亚戈·佩尼亚因乌埃诺银行(Ueno Bank)倒闭事件被免职，阿利亚纳于11月7日就任。米莱由此成为“首位访问阿利亚纳的外国国家元首”。
-
-访问被视为对双边、地区及全球关系的再确认
-
-阿根廷外交、国际贸易和宗教事务部长巴勃罗·基尔诺在政府宫与巴拉圭外长鲁文·拉米雷斯举行联合发布会时表示,米莱与阿利亚纳在单独会谈中同意深化两国双边关系。
-
-基尔诺指出，乌埃诺银行被接管后，阿根廷政府已派出经济和金融团队，为这个邻国提供支持，帮助巴拉圭“以尽可能好的方式”渡过危机。
-
-巴拉圭外长拉米雷斯表示，两国领导人重申并加强了两国政府和人民之间的“兄弟情谊”，并称此次访问“意味着对双边、地区和全球关系的再确认”。
-
-拉米雷斯说，双方为给两国关系“注入新动力”，讨论了共同议程中的多项议题，并将基础设施互联互通等实体一体化问题放在优先位置。
-
-拉米雷斯还表示，双方会晤了两国共同运营的亚西雷塔水电站，以及旨在推进能源合作的科珀斯克里斯蒂(Corpus Christi)和伊塔科拉-伊塔蒂(Ita Cora-Itati)水电项目。
-
-![英国、法国、德国官员与美国就俄乌战争举行“富有成效”的会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F01%2F6a44e740d3598b9956e9ebaf%2Foriginal%2F370367b1-b1f0-49d4-ba02-0307bafd861a-1782900544245.jpg&q=75)
-
-![以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06ce247331dc7bbccb8ef6%2Foriginal%2Fb5acf2fb-5f15-4882-9333-957694f728cc-1795608100971.webp&q=75)
-
-![泽连斯基：“为结束战争，我们将扩大对俄罗斯本土纵深目标的打击”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fdd57929359140e1f84b7%2Foriginal%2F4f03bfbb-7266-4b74-83bd-77e8de4cb5ba-1796201815107.webp&q=75)
+该决议重申，支持在1967年边界基础上使以色列与巴勒斯坦人和平共处的“两国方案”，以实现中东地区公正且持久的和平。
 
 ![联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F26%2F6a8f60e152231eda9c1c6fb0%2Foriginal%2F96e76b94-77eb-4baa-aa6d-d77224337ca9-1787781345738.jpg&q=75)
 
+ABD'de BM Genel Kurulu'nun barış operasyonları toplantısı düzenlendi / Anadolu Agency (Wire)
+
+由塞内加尔作为主要提案国起草并提交的决议草案在联合国大会进行了表决。
+
+在题为“和平解决巴勒斯坦问题”的决议草案表决中，有151个成员国投了赞成票，以以色列和美国为首的8个国家投了反对票。
+
+第A/81/L.22号决议重申，坚定支持在1967年边界基础上由以色列与巴勒斯坦人和平共处的“两国方案”，以实现中东地区的公正与持久和平。
+
+以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府
+
+中情局局长称伊朗的石油出口将于12月底停止
+
+沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个
+
+决议呼吁立即停止以色列对包括被占东耶路撒冷在内的巴勒斯坦领土的占领、土地强占以及房屋拆毁行为。
+
+决议对土耳其、卡塔尔、埃及和美国斡旋促成的加沙停火表示欢迎，同时强调拒绝任何改变该地区人口结构或领土现状的企图，并明确指出加沙必须在巴勒斯坦权力机构管辖下与被占约旦河西岸重新实现统一。
+
+决议还呼吁重新汇聚国际力量，以保障巴勒斯坦人民的自决权，妥善解决难民问题，并确保建立一个独立的巴勒斯坦国。
+
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
+
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
+
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
+
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
+
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
+
+外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+埃尔多安：我们正努力使我国成为全球经济的强大力量之一
+
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
+
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
+
+![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
+
+美国一半的年轻人和32%的民众将以色列视为敌人
+
+![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
+
+![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
+
+印尼“独立日”抗议活动期间的死亡人数升至62人
+
+![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
+
+库什纳和威特科夫在华盛顿与欧洲代表举行会谈
+
+![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
+
+土耳其就叙利亚军人在沙特事故中遇难表示哀悼
+
+> 原文出處：[TRT 中文 - 联合国大会以151票赞成通过要求和平解决巴勒斯坦问题的决议](https://www.trtzhongwen.com/article/641d877a76a4)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+
+
+---
+## TRT 中文 - 数千人在巴黎示威要求增加教育经费预算
+
+*2026-11-27*
+
 ![数千人在巴黎示威要求增加教育经费预算](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F26%2F6b0846063cee95fa80d09683%2Foriginal%2Fc1a65b48-0972-423a-8407-64205c5c6c88-1795704326147.jpg&q=75)
 
-![北塞浦路斯土耳其人的斗争：北塞浦路斯土耳其共和国迎来43周年](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F15%2F6af9a0c52b4a62392e76a3b4%2Foriginal%2Fda43fe67-5a0d-4024-994a-a8c465162763-1794744517714.jpg&q=75)
+巴黎数千人举行示威，要求增加教育预算。 / Anadolu Agency (Wire)
 
-![特朗普表示，他们不会向中国或俄罗斯寻求帮助以结束与伊朗的战争：](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F19%2F6afe9b82d5fa73b50961e574%2Foriginal%2F0ce6a3c1-6ff4-476f-a503-a2995dd6b555-1795070850605.jpg&q=75)
+法国首都巴黎日前有数千人走上街头，要求政府加大教育领域的预算投入。
 
-![特朗普访华出席亚太经合组织峰会，并与习近平和普京举行“全球和平”会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F18%2F6afd94acacf0f04047617507%2Foriginal%2F294dfe4c-a10c-4ac8-a1f1-c05c8ee0019f-1795003564087.jpg&q=75)
+应学生组织和教育工会的号召，数千名学生和教育工作者于昨日当地时间14时在巴士底广场集结。
 
-![外长菲丹：土耳其的核心作用受到各方赞赏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F16%2F6afb5fd5f182b2e1d0238afd%2Foriginal%2F4a2df13d-359c-41c1-a41b-1709fddf1077-1794858965783.jpg&q=75)
+游行队伍中，有人举着“对暴力零容忍”“400名学生被开除”等标语牌。示威者要求高校增加招生名额，并要求为中小学增派教师。
 
-![埃尔多安总统：我们将在任何平台上以最强有力的方式捍卫巴勒斯坦事业](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F16%2F6a08776ede488d070369835f%2Foriginal%2Fd01e11ab-3a9c-44dc-a3fe-dca44d376059-1778939758321.webp&q=75)
+以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府
 
-![德国将向乌克兰提供2亿欧元冬季援助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F29%2F6abbf422981d92d6127f8e56%2Foriginal%2Fd8879923-81ab-4a59-90d4-f41017b66efe-1790702626439.jpg&q=75)
+中情局局长称伊朗的石油出口将于12月底停止
 
-![利比亚批准与土耳其签署的海洋管辖权协议对希腊构成挑战](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75)
+沙拉：联合国中支持戈兰高地为叙利亚领土的国家数量增至138个
 
-![欧盟称“显而易见，我们的自身安全取决于乌克兰的安全”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F12%2F6af5a52b82b670fa7c7ac1bd%2Foriginal%2F8647dcff-1d08-4ff6-8928-145032620b13-1794483499512.jpg&q=75)
+示威者高呼“团结一致，举行总罢工”“即使马克龙不愿意，我们也要为劳动者的尊严和更美好的世界站出来”“以色列是凶手，马克龙是帮凶”“巴勒斯坦人民的抵抗万岁”等口号。他们同时抗议在持续两个月的高中生抗议活动中，警方对学生采取暴力行为。
 
-![美国代表在都柏林与泽连斯基举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F12%2F6af62620bf73f4a78c8ec47c%2Foriginal%2Fd0deccad-b47b-4926-bdeb-9b2f41257e81-1794516512049.jpg&q=75)
+游行终点处，一棵圣诞树被点燃，警方随即迅速将火扑灭。
 
-![COP31将为土耳其带来什么？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adb0520b784819b9510374c%2Foriginal%2F5d21f224-bbb0-4bc7-b652-0a2a260c1792-1792738592517.jpg&q=75)
+与此同时，巴黎以及其他城市的警察也聚集在各警局门前。他们要求改善工作条件，并将风险津贴提高35%。
 
-![旨在结束俄乌战争的阿联酋三方谈判进入第二天](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F11%2F6af463a84a69bdeb7912dddc%2Foriginal%2Fc42cbaa6-0a5d-40de-bf6c-c7bda8b1b2d1-1794401192060.jpg&q=75)
+![凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b150c597331dc7bbccbb6a8%2Foriginal%2F17f6a596-b2da-4e23-98ea-2e51d9a80377-1796541529018.JPG&q=75)
 
-![葡萄牙对北约秘书长吕特的言论表示不满](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F22%2F6a0ffe98de5f8f840710f95c%2Foriginal%2Fb6c7674c-990b-4de0-a668-8ffe21a2e401-1779433112024.jpg&q=75)
+凶手以色列对加沙发动的袭击造成3名巴勒斯坦人死亡
 
-![乌克兰：关于俄罗斯入侵乌克兰的会谈在阿布扎比与美欧代表启动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F10%2F6af2d5916a2fbd0bc74f3307%2Foriginal%2Fa67704c3-d942-49c9-99ec-3e30d6a0260d-1794299281863.jpg&q=75)
+![土耳其语与遗产电影节在纽约开始首映放映](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F06%2F6b14fe266f649c4aa3fda398%2Foriginal%2F90ed938d-fdcc-4692-bda9-b004a51fa429-1796537894734.jpg&q=75)
 
-![特朗普表示期待在中国峰会期间与普京和习近平会晤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F08%2F6af1063a68b97fe9ae54d528%2Foriginal%2F2f7b4617-5dd4-4cb2-b7f2-42d1d8a1adb5-1794180666215.jpg&q=75)
+![外长菲丹就美伊核问题解决方案发表评论](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F17%2F6a329235c2de51fdb66caf82%2Foriginal%2F91e90dc1-0479-437a-ab50-bae4894bb5da-1781699125557.jpg&q=75)
 
-![美国国务卿表示可能“无法”与伊朗达成外交协议](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F08%2F6af0fe2068b97fe9ae54d376%2Foriginal%2Fe5c4253c-8041-4ce2-9352-fc5a7460b97e-1794178592781.jpg&q=75)
+![外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F12%2F6a030f3cb0e29f3f0b93caf7%2Foriginal%2Fe1cd768c-e7d2-4a5a-ac81-eabef49e9da8-1778585404215.jpg&q=75)
 
-> 原文出處：[TRT 中文 - 阿根廷和巴拉圭领导人就"深化"双边关系达成一致](https://www.trtzhongwen.com/article/d504e50a20d3)｜授權：版權屬土耳其廣播電視公司（TRT）所有
+外交部长菲丹："土耳其随时准备竭尽所能，将稳定、和平与繁荣带到我们的地区"
+
+![埃尔多安：我们正努力使我国成为全球经济的强大力量之一](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13b93216a1426db9e5f0c3%2Foriginal%2F6df214a4-0868-4c87-a2ac-626a04857ef4-1796454706394.jpg&q=75)
+
+埃尔多安：我们正努力使我国成为全球经济的强大力量之一
+
+![“世界土耳其咖啡日”在世界各地得到庆祝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75)
+
+![中国隧道火灾致20余人死亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75)
+
+![埃尔多安总统与阿塞拜疆总统阿利耶夫通电话](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8e829a577b9c7fe624aa9%2Foriginal%2F2a5c407d-bf09-456c-8d26-e5e9bdb906c1-1792600105466.jpg&q=75)
+
+埃尔多安总统与阿塞拜疆总统阿利耶夫通电话
+
+![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
+
+![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
+
+![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
+
+美国一半的年轻人和32%的民众将以色列视为敌人
+
+![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
+
+![印尼“独立日”抗议活动期间的死亡人数升至62人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F01%2F6b0e9f796f649c4aa3fd9011%2Foriginal%2Fd0fa228e-d757-44ce-8fa5-569657e879cb-1796120441567.jpg&q=75)
+
+印尼“独立日”抗议活动期间的死亡人数升至62人
+
+![库什纳和威特科夫在华盛顿与欧洲代表举行会谈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F24%2F69ebab0f1830789b0cd991a8%2Foriginal%2F2c52b991-d7fb-43a0-b3d2-712bbe7fee79-1777052431358.jpg&q=75)
+
+库什纳和威特科夫在华盛顿与欧洲代表举行会谈
+
+![土耳其就叙利亚军人在沙特事故中遇难表示哀悼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F02%2F6b0fcca0f25e0d27a04803e1%2Foriginal%2Fd7a45eea-4af2-410c-bda4-f1edb3c21456-1796197536543.webp&q=75)
+
+土耳其就叙利亚军人在沙特事故中遇难表示哀悼
+
+> 原文出處：[TRT 中文 - 数千人在巴黎示威要求增加教育经费预算](https://www.trtzhongwen.com/article/bcc3b2655df7)｜授權：版權屬土耳其廣播電視公司（TRT）所有

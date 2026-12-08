@@ -1,3 +1,13 @@
+## Why Fields Medal winner Peter Scholze refuses to use AI
+
+*2026-12-08*
+
+AI systems are now producing proposed proofs for some of mathematics' hardest problems. Fields Medal winner Peter Scholze says he has never typed a prompt. He explains why, and what he thinks the machines are missing.
+
+> 原文出處：[Why Fields Medal winner Peter Scholze refuses to use AI](https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Saxony-Anhalt: Far-right AfD makes historic bid to govern
 
 *2026-12-08*
@@ -25,16 +35,6 @@ US President Donald Trump's warning comes as Republicans and Democrats continue 
 Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was "unacceptable." DW has the lastest.
 
 > 原文出處：[India news: Bangladesh claims Indian drones violated its airspace](https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## We are experiencing issues with the DW app
-
-*2026-12-08*
-
-DW is working to resolve the issue as soon as possible. We apologize for the inconvenience.
-
-> 原文出處：[We are experiencing issues with the DW app](https://www.dw.com/en/we-are-experiencing-issues-with-the-dw-app/a-80163820?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

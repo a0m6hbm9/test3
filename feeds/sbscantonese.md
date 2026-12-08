@@ -1,3 +1,13 @@
+## SBS 晚間新聞 (2026 年 12 月 8 日)
+
+*2026-12-08*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbscantonese #cantonese
+
+> 原文出處：[SBS 晚間新聞 (2026 年 12 月 8 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261208-sbscantonese-nightly-news/elak5j93o)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## 全球軍費開支飆升創歷史新高 百大軍火商完整排名
 
 *2026-12-08*
@@ -32,7 +42,7 @@
 
 *2026-12-08*
 
-財長將公布《年中經濟及財政展望》，面對外界要求政府削減開支、紓緩通脹壓力，查默斯承諾推出 100 項節省開支措施，其中 6 項預計每項可節省至少 10 億元。 #sbsaudiopodcast #sbscantonese #cantonese
+財長將公布年中經濟及財政展望。面對外界要求政府削減開支、紓緩通脹壓力，查默斯承諾推出 100 項節省開支措施，其中 6 項預計每項可節省至少 10 億元。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/myefo-grim-picture-unemployment-climbs-economic-growth-slow/wue7bjiua)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -985,13 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS 晚間新聞 (2026 年 11 月 25 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261125-sbscantonese-nightly-news/8hognvgps)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 陪審團一致裁定新州前警員兩項謀殺罪成
-
-*2026-11-25*
-
-陪審團於周三 (11 月 25 日) 對康登 (Beau Lamarre-Condon) 三項控罪，包括兩項謀殺及一項擅闖私人地方罪作出裁決。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[陪審團一致裁定新州前警員兩項謀殺罪成](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/beau-lamarre-condon-found-guilty-in-double-murder-trial/ss60dsee0)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

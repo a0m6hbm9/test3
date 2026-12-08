@@ -1,3 +1,71 @@
+## 墨西哥2027年调升最低工资10.5%　来到1万588披索
+
+*2026-12-08*
+
+墨西哥2027年调升最低工资10.5% 来到1万588披索
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92504353.jpg%3Fver%3D8fb5138b&q=75)
+
+（法新社墨西哥市7日电） 墨西哥总统薛恩鲍姆（Claudia Sheinbaum）今天宣布，明年全国最低工资将调涨10.5%。
+
+墨西哥调涨工资后，会让这个拉丁美洲第2大经济体的最低工资升至每月1万588.65披索（约新台币1万7600元）。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+薛恩鲍姆在每日例行记者会表示：「这代表从2018年以来，实质增长了173%。」
+
+根据法新社汇整资料，新的最低工资数据将使墨西哥在拉丁美洲排名第5位，仅次于哥斯大黎加、巴拿马、乌拉圭及智利。
+
+调涨最低工资一直是当前执政的国家复兴运动党（Morena）重要政策主张。
+
+薛恩鲍姆政府估计，到了今年底，低于贫穷线的墨西哥民众比起2018年将减少1730万人。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[墨西哥2027年调升最低工资10.5%　来到1万588披索](https://www.swissinfo.ch/chi/%e5%a2%a8%e8%a5%bf%e5%93%a52027%e5%b9%b4%e8%b0%83%e5%8d%87%e6%9c%80%e4%bd%8e%e5%b7%a5%e8%b5%8410%2e5%25%e3%80%80%e6%9d%a5%e5%88%b01%e4%b8%87588%e6%8a%ab%e7%b4%a2/92504366)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 最新数据优于预期　中国贸易顺差濒临创纪录
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92504204.jpg%3Fver%3Dbdf0f9ea&q=75)
+
+（法新社北京8日电） 中国最新贸易数据超越预期，顺差逼近历史新高。今天公布的数据显示，中国上月出口激增近1/3，尽管国内经济陷入困境，全年贸易顺差仍有望再创新高点。
+
+中国海关总署表示，11月海外出货量较去年同期跃增30.2%，进口则暴增41.8%。
+
+这使中国单月贸易顺差达到约1175亿美元，略低于彭博（Bloomberg）预估之1207亿美元。
+
+不过，这些数据让中国1月至11月贸易顺差累计达约1.16兆美元，可望打破去年写下的1.19兆美元纪录。
+
+在中国领导人苦于提振国内经济活动之际，亮眼的贸易表现为这个全球第2大经济体提供了关键支撑。
+
+然而，不断扩大的顺差也让中国与主要贸易伙伴之间的紧张关系恶化，包括欧洲联盟（EU）。批评人士指出，大量涌入的中国商品正排挤当地制造商。
+
+德国外交部长瓦德福（Johann Wadephul）本周访问中国，同行的欧洲高层官员还包括波兰总理图斯克（Donald Tusk）与法国外交部长巴霍（Jean-Noel Barrot）。
+
+瓦德福今天告诉记者，欧盟对中国的贸易逆差目前约为每天11亿美元，这种情况「无法持续」，欧盟已准备好捍卫自身利益。
+
+中国上月对美国出口较去年同期跃增40.2%，达到474亿美元，高于12个月前的338亿美元。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[最新数据优于预期　中国贸易顺差濒临创纪录](https://www.swissinfo.ch/chi/%e6%9c%80%e6%96%b0%e6%95%b0%e6%8d%ae%e4%bc%98%e4%ba%8e%e9%a2%84%e6%9c%9f%e3%80%80%e4%b8%ad%e5%9b%bd%e8%b4%b8%e6%98%93%e9%a1%ba%e5%b7%ae%e6%bf%92%e4%b8%b4%e5%88%9b%e7%ba%aa%e5%bd%95/92504217)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 涉协助中国情报机构　澳洲男子遭起诉
 
 *2026-12-08*
@@ -1231,63 +1299,3 @@
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[巴基斯坦矿场遇袭　增至8死](https://www.swissinfo.ch/chi/%e5%b7%b4%e5%9f%ba%e6%96%af%e5%9d%a6%e7%9f%bf%e5%9c%ba%e9%81%87%e8%a2%ad%e3%80%80%e5%a2%9e%e8%87%b38%e6%ad%bb/92494513)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 斯里兰卡扫荡网路诈骗　逮捕120人
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494361.jpg%3Fver%3D759978a5&q=75)
-
-（法新社可伦坡6日电） 斯里兰卡官员今天表示，警方根据中国当局提供的情报，突袭首都一处疑似网路诈骗中心，逮捕120名外籍人士，其中包括39名中国人、79名越南人及2名柬埔寨人。
-
-警方指出，一支协助当地调查人员打击跨国犯罪的中国团队提供情资后，警方于4日展开行动，「结果共有120名犯嫌因涉及电脑相关犯罪而遭逮捕」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-警方透过声明表示，「斯里兰卡不是网路诈骗分子或国际网路犯罪网络的避风港」，当局将持续行动，保护民众免受网路诈骗及数位犯罪危害。
-
-斯里兰卡正加强与外国执法机关合作打击网路犯罪。该国警方上月与中方达成协议，以强化对网路诈骗行为的调查，同时亦向美国联邦调查局（FBI）寻求协助，以提升技术能力。
-
-当局表示，斯里兰卡相对宽松的签证规定及可靠的高速网路基础设施，吸引国际诈骗网络将据点转移至此。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[斯里兰卡扫荡网路诈骗　逮捕120人](https://www.swissinfo.ch/chi/%e6%96%af%e9%87%8c%e5%85%b0%e5%8d%a1%e6%89%ab%e8%8d%a1%e7%bd%91%e8%b7%af%e8%af%88%e9%aa%97%e3%80%80%e9%80%ae%e6%8d%95120%e4%ba%ba/92494374)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 中国高速公路隧道火烧车　酿26死
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494375.jpg%3Fver%3D1e6d7b68&q=75)
-
-（法新社北京5日电） 中国沈海高速公路福建省宁德市路段一处隧道今天凌晨发生火烧车，造成26人死亡。中共福建省委书记赵龙表示，这起事故「教训惨痛」，福建全省各级党政单位要深入开展安全隐患「大排查（清查）、大整治」，严密防范并坚决遏制重特大事故发生。
-
-中共福建省委机关报福建日报报导，赵龙当天在福州主持福建省「安全生产工作部署会」时说，全省各地、各部门须对照中央考核巡查组回馈的问题，全面系统清查、逐项整改，不放过任何漏洞隐患。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-赵龙表示，全省每个地方、部门、领域都要认真组织开展清查、精准整治，紧盯重点领域、重点地区、重点时段，突出对道路交通安全等领域重点问题查处力度。
-
-他还要求，全省各级党委政府要确实负起属地责任，坚决避免「看天吃饭、躺平摆烂」的消极心态和「头痛医头、脚痛医脚」的短视行为，各有关部门严格落实监管责任，「多检查勤督促、严追责严问责」，做到「守土有责、守土负责、守土尽责」。
-
-5日凌晨0时左右，沈海高速吉坑隧道内1辆大货车发生轮胎起火，产生大量浓烟，但驾驶却抛下后方的车斗自行驾驶车头离去。而车斗装载的大量塑胶制品冒出大火及浓烟，困住了后方的1辆大客车，导致车上乘客吸入大量浓烟，造成其中26人死亡。
-
-事发后，中国国务院安委会宣布对这起事故查处挂牌督办，福建省政府也成立事故调查组清查事故原因，至于上述的客车及货车司机等5人已被当地警方控制。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[中国高速公路隧道火烧车　酿26死](https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e9%ab%98%e9%80%9f%e5%85%ac%e8%b7%af%e9%9a%a7%e9%81%93%e7%81%ab%e7%83%a7%e8%bd%a6%e3%80%80%e9%85%bf26%e6%ad%bb/92494388)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

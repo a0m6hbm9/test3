@@ -28,6 +28,26 @@ With just over a fortnight to go before Andy Burnham's self-imposed deadline, co
 
 
 ---
+## Mother of Henry Nowak's killer set for prison release
+
+*2026-12-08*
+
+Vickrum Digwa's mother Kiran Kaur was jailed for three years in July for assisting an offender.
+
+> 原文出處：[Mother of Henry Nowak's killer set for prison release](https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## A conversion practices ban is long awaited - why is there debate over what it should cover?
+
+*2026-12-08*
+
+If a ban on conversion practices becomes law, those guilty could face up to five years in jail.
+
+> 原文出處：[A conversion practices ban is long awaited - why is there debate over what it should cover?](https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## AI told the BBC how to build and detonate a bomb
 
 *2026-12-08*
@@ -48,13 +68,13 @@ Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Ro
 
 
 ---
-## Stars of Avengers: Doomsday keep it spoiler-free at UK fan event
+## Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down
 
-*2026-12-07*
+*2026-12-08*
 
-Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the "black carpet".
+The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.
 
-> 原文出處：[Stars of Avengers: Doomsday keep it spoiler-free at UK fan event](https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down](https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -65,16 +85,6 @@ Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying ti
 Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.
 
 > 原文出處：[I'm A Celebrity 2026 winner crowned in series final](https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down
-
-*2026-12-08*
-
-The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.
-
-> 原文出處：[Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down](https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,16 +108,6 @@ The start of December has left many parts of the UK with very little recorded su
 
 
 ---
-## Moment French billionaire is slapped in the face as he arrives at court
-
-*2026-12-08*
-
-French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.
-
-> 原文出處：[Moment French billionaire is slapped in the face as he arrives at court](https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Two years after Assad, optimism gives way to realism in Syria
 
 *2026-12-08*
@@ -128,13 +128,13 @@ When will the social media ban come in, what's included, how will age checks wor
 
 
 ---
-## Selena Gomez on her hot British summer of 2026
+## Stars of Avengers: Doomsday keep it spoiler-free at UK fan event
 
-*2026-12-08*
+*2026-12-07*
 
-The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.
+Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the "black carpet".
 
-> 原文出處：[Selena Gomez on her hot British summer of 2026](https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Stars of Avengers: Doomsday keep it spoiler-free at UK fan event](https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -148,6 +148,16 @@ So-called "seesaw marriages" see partners toggle who can focus entirely on their
 
 
 ---
+## Selena Gomez on her hot British summer of 2026
+
+*2026-12-08*
+
+The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.
+
+> 原文出處：[Selena Gomez on her hot British summer of 2026](https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'
 
 *2026-12-08*
@@ -158,16 +168,6 @@ Many front pages focus on the incoming social media ban for under-16s.
 
 
 ---
-## The unexpected and surprising details in the 958-page Man City document
-
-*2026-12-07*
-
-The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.
-
-> 原文出處：[The unexpected and surprising details in the 958-page Man City document](https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## What we know about New York subway killing of chef Liang Jie Cai
 
 *2026-12-07*
@@ -175,6 +175,26 @@ The independent commission's report into Manchester City's financial breaches st
 Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.
 
 > 原文出處：[What we know about New York subway killing of chef Liang Jie Cai](https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Moment French billionaire is slapped in the face as he arrives at court
+
+*2026-12-08*
+
+French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.
+
+> 原文出處：[Moment French billionaire is slapped in the face as he arrives at court](https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## More than 10,000 homes built on flood-risk land this year
+
+*2026-12-08*
+
+Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.
+
+> 原文出處：[More than 10,000 homes built on flood-risk land this year](https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -195,16 +215,6 @@ Opponents are scrambling to stop the AfD from forming its first regional governm
 The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes.
 
 > 原文出處：[Banksy tribute to Michael Caine appears in London](https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
-
-*2026-12-07*
-
-It marks the Ukrainian president's first official audience with the Prince of Wales.
-
-> 原文出處：[UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -235,16 +245,6 @@ MPs give the green light to a draft law to deliver deals unveiled by the prime m
 He is accused of hiring a private investigator to compile information about a Hong Kong activist.
 
 > 原文出處：[Australia police arrest accountant accused of spying for China](https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## More than 10,000 homes built on flood-risk land this year
-
-*2026-12-08*
-
-Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.
-
-> 原文出處：[More than 10,000 homes built on flood-risk land this year](https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

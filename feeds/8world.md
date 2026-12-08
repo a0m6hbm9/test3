@@ -1566,6 +1566,46 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
+## 迟来的“毕业派对”！陈罗密欧趁休息日宠粉，自掏腰包备礼答谢10年陪伴
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_romeo-tan-belated-graduation-party_01.jpeg%3Fitok%3D97Gg4AzM&q=75)
+
+第31届《红星大奖》已于2026年4月19日在新传媒剧场圆满举行。今年双双晋升“神台”、获颁“超级红星”的是陈罗密欧与黄思恬，两人各自集齐了10座“十大最受欢迎男／女艺人”奖座。
+
+由于得奖后一直忙于拍戏，陈罗密欧迟至12月6日（星期天），才终于抽出空档与粉丝后援会“The Juliet Club”（简称TJC）聚会补庆。他今天（8日）在社媒上分享了聚会视频，记录下当天与粉丝零距离互动的温馨点滴。
+
+陈罗密欧在视频中难掩兴奋地说：“今天（6日）是我的休息日，也是我们The Juliet Club的聚会日！你们都知道我拿到‘超级红星’已经很多个月了，但我一直忙着拍戏，没时间和大家庆祝。今天终于能和他们相聚一天，我也提前准备了很多小礼物要送给他们，像是手工制作的钥匙扣、speaker，还有一些我觉得很可爱的小玩具，等一下都会一一送给大家。”
+
+宠粉的举动还不止于此，粉丝们同样用满满的心意回应偶像——视频的背景音乐，正是粉丝特意用AI为他创作的专属应援歌曲，字里行间尽是支持与祝福。从现场剪辑的画面可见，会场布置得格外用心，不仅备有丰富美食，陈罗密欧更全程与粉丝近距离聊天、合照、送礼……现场笑声不断，气氛甜蜜又温馨。
+
+除了分享视频，陈罗密欧今天也在粉丝专页感性晒出当天所拍的多张聚会照片，向一路同行的TJC大家庭深情告白。他用英文写下：
+
+我终于完成了连续10次荣获“十大最受欢迎奖”的旅程！但今天的意义不只是这些奖杯，更重要的是一路陪伴我的“TJC”大家庭。
+
+我举办这场聚会，是想向大家表达最真挚的感谢。一路走来，你们始终陪伴着我——无论是出席活动、在群组里保持热络互动，还是在我失落时私讯鼓励我、为我打气，你们一直给予我支持和力量。
+
+你们最初只是我的粉丝，如今却成为了真正的朋友。我们一起走过这段旅程，没有你们的陪伴，我也无法走到今天。
+
+希望未来我们还能继续携手同行，延续这份珍贵的友谊！🥂 感谢你们让这场特别的“毕业典礼”成为可能。我爱你们！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[迟来的“毕业派对”！陈罗密欧趁休息日宠粉，自掏腰包备礼答谢10年陪伴](https://www.8world.com/e-news/romeo-tan-belated-graduation-party-3363496)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## Jollibee新品Dynamite鸡肉汉堡登场，韩式辣劲一吃即“爆”！
 
 *2026-12-08*

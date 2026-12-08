@@ -1,3 +1,243 @@
+## 3:38
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+3:38
+
+> 原文出處：[3:38](https://cofacts.tw/article/XzmXVKIBEY7yIwhpoG5D)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 尤其水悅灣社區怎麼可能跟我有關係！
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+尤其水悅灣社區怎麼可能跟我有關係！
+
+> 原文出處：[尤其水悅灣社區怎麼可能跟我有關係！](https://cofacts.tw/article/14gfnzxwo3lml)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 助理提醒我這樣加錯賴會被當成詐騙集團，是真的？
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+助理提醒我這樣加錯賴會被當成詐騙集團，是真的？
+
+> 原文出處：[助理提醒我這樣加錯賴會被當成詐騙集團，是真的？](https://cofacts.tw/article/35nn7t987pm6q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 還真被他說中了
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+還真被他說中了
+
+> 原文出處：[還真被他說中了](https://cofacts.tw/article/gxs6161ofqxp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 我就想確診件事
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+我就想確診件事
+
+> 原文出處：[我就想確診件事](https://cofacts.tw/article/3t6hfrp21ivqd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 沒錯
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+沒錯
+
+> 原文出處：[沒錯](https://cofacts.tw/article/ics6rfo6gbdj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 應該我比你大
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+應該我比你大
+
+> 原文出處：[應該我比你大](https://cofacts.tw/article/yzmquppa4mj1)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 哈哈😆
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+哈哈😆
+
+小老弟！好了！不用這麼老實、還跟我講星座、這不重要
+
+因爲我不認識你
+
+我很難再跟你說什麼？
+
+只希望彼此都有自己的幸福小天地
+
+透過這個line誤會而認識雖有緣但也怪怪的
+
+> 原文出處：[哈哈😆](https://cofacts.tw/article/2gmz05u07o7pz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 我是70年次的巨蟹
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+我是70年次的巨蟹
+
+> 原文出處：[我是70年次的巨蟹](https://cofacts.tw/article/220o9tu0yk5b3)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 哈哈哈！比較年輕一點點的時候、這不重要、因爲我不是靠臉吃飯的、我年紀一定比你大、這樣你解惑了吧！
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+哈哈哈！比較年輕一點點的時候、這不重要、因爲我不是靠臉吃飯的、我年紀一定比你大、這樣你解惑了吧！
+
+> 原文出處：[哈哈哈！比較年輕一點點的時候、這不重要、因爲我不是靠臉吃飯的、我年紀一定比你大、這樣你解惑了吧！](https://cofacts.tw/article/wvvy03i48r7i)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 妳應該比我小很多
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+妳應該比我小很多
+
+> 原文出處：[妳應該比我小很多](https://cofacts.tw/article/1w25ga0fatbda)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 哈哈哈！怎麼可能❗️
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+哈哈哈！怎麼可能❗️
+
+> 原文出處：[哈哈哈！怎麼可能❗️](https://cofacts.tw/article/32rknsh3h5fxj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 自娛自樂下也不錯哈哈
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+自娛自樂下也不錯哈哈
+
+> 原文出處：[自娛自樂下也不錯哈哈](https://cofacts.tw/article/y8aaodk340ov)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 周日好
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+周日好
+
+> 原文出處：[周日好](https://cofacts.tw/article/1i422w70tidgq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 是妳本人？
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+是妳本人？
+
+> 原文出處：[是妳本人？](https://cofacts.tw/article/3apfdvxid7yfs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 照片感覺有點像AI的
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+照片感覺有點像AI的
+
+> 原文出處：[照片感覺有點像AI的](https://cofacts.tw/article/29hj93o4hxl2n)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 剛無聊點開妳頭貼看了下
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+剛無聊點開妳頭貼看了下
+
+> 原文出處：[剛無聊點開妳頭貼看了下](https://cofacts.tw/article/11269fa5pjqbq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 哈哈哈😄沒有這麼嚴重啦！拜👋
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+哈哈哈😄沒有這麼嚴重啦！拜👋
+
+> 原文出處：[哈哈哈😄沒有這麼嚴重啦！拜👋](https://cofacts.tw/article/2u9uwruds8rpm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 太尷尬了，美女拜拜
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+太尷尬了，美女拜拜
+
+> 原文出處：[太尷尬了，美女拜拜](https://cofacts.tw/article/2nmwx4v6n9cbu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 抱歉，18-2的房子不是你們家的嗎？  水悅灣社區這邊
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+抱歉，18-2的房子不是你們家的嗎？ 水悅灣社區這邊
+
+> 原文出處：[抱歉，18-2的房子不是你們家的嗎？  水悅灣社區這邊](https://cofacts.tw/article/8ub1o5kq470l)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 抱歉打擾
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+抱歉打擾
+
+> 原文出處：[抱歉打擾](https://cofacts.tw/article/1wknblxa4wcom)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 好吧，可能管理員大哥出錯了
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+好吧，可能管理員大哥出錯了
+
+> 原文出處：[好吧，可能管理員大哥出錯了](https://cofacts.tw/article/22cc3yyu6l1o7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 不好意思！不是
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+不好意思！不是
+
+> 原文出處：[不好意思！不是](https://cofacts.tw/article/g310lso6g0mc)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 想好去哪裡玩了嗎
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -238,16 +478,6 @@
 
 
 ---
-## 自己的錢還不能有存取的自由了
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-自己的錢還不能有存取的自由了
-
-> 原文出處：[自己的錢還不能有存取的自由了](https://cofacts.tw/article/3aq1zz9k61jex)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## 現在的銀行都這樣嗎
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -255,6 +485,16 @@
 現在的銀行都這樣嗎
 
 > 原文出處：[現在的銀行都這樣嗎](https://cofacts.tw/article/33sxqxbmc33aj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 自己的錢還不能有存取的自由了
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+自己的錢還不能有存取的自由了
+
+> 原文出處：[自己的錢還不能有存取的自由了](https://cofacts.tw/article/3aq1zz9k61jex)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -288,16 +528,6 @@ https://wa.me/+601160907489
 
 
 ---
-## 我沒有車位要出售啊！
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-我沒有車位要出售啊！
-
-> 原文出處：[我沒有車位要出售啊！](https://cofacts.tw/article/t5801205y7mw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## 是這樣的，聽鄰居說你們家車位要出售是嗎？
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -308,13 +538,13 @@ https://wa.me/+601160907489
 
 
 ---
-## 您好，我是17-3住戶
+## 我沒有車位要出售啊！
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
 
-您好，我是17-3住戶
+我沒有車位要出售啊！
 
-> 原文出處：[您好，我是17-3住戶](https://cofacts.tw/article/kivtpqvlmuvd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+> 原文出處：[我沒有車位要出售啊！](https://cofacts.tw/article/t5801205y7mw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -325,6 +555,16 @@ https://wa.me/+601160907489
 請問有什麼事情嗎？
 
 > 原文出處：[請問有什麼事情嗎？](https://cofacts.tw/article/2o0f7xse4eb0d)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 您好，我是17-3住戶
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+您好，我是17-3住戶
+
+> 原文出處：[您好，我是17-3住戶](https://cofacts.tw/article/kivtpqvlmuvd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -1237,431 +1477,3 @@ https://koyumi-tokyo.com/zh-tw/products/renaissance-cream?utm_source=Facebook&ut
 #個資安全
 
 > 原文出處：[平常有在用 LINE 相簿的朋友，記得去檢查一下自己的設定喔！](https://cofacts.tw/article/32fv5fo4tm96a)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 密碼鎖定
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-密碼鎖定
-
-隱私設定
-
-允許利用 ID 加入好友
-
-其他用戶可透過ID搜尋將您加入好友。
-
-阻擋訊息
-
-可拒絕來自非好友用戶的訊息。若關閉此設定,您將會收到來
-
-自非好友用戶的邀請訊息,且訊息將會顯示於「來自非好友用
-
-戶的邀請」列表。
-
-更新行動條碼
-
-外部應用程式存取
-
-將您加入好友的用戶若允許外部應用程式存取其好友名單資料
-
-時,您在此處的設定可允許或拒絕該外部應用程式存取您的個
-
-人檔案。
-
-提供使用資料
-
-廣告相關設定
-
-> 原文出處：[密碼鎖定](https://cofacts.tw/article/ijnbUKIBEY7yIwhpTWg3)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/eQ0UviNDlsA?si=5VJTFcm7ES6021Va
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/eQ0UviNDlsA?si=5VJTFcm7ES6021Va
-
-> 原文出處：[https://youtube.com/shorts/eQ0UviNDlsA?si=5VJTFcm7ES6021Va](https://cofacts.tw/article/1k1m3kahl1h1p)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.threads.com/share/_sFSN-X-8
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/_sFSN-X-8
-
-> 原文出處：[https://www.threads.com/share/_sFSN-X-8](https://cofacts.tw/article/43w010idl0l5)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/152iRJnFb7Q/?mibextid=wwXIfr
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/152iRJnFb7Q/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/r/152iRJnFb7Q/?mibextid=wwXIfr](https://cofacts.tw/article/2m1pm828x8jzi)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/1Eh4aoN6uo/
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1Eh4aoN6uo/
-
-> 原文出處：[https://www.facebook.com/share/r/1Eh4aoN6uo/](https://cofacts.tw/article/1wz2t7y8xk6nn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/TEHeAbfke4Y?si=3H_mR07zXx6VZT-N
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/TEHeAbfke4Y?si=3H_mR07zXx6VZT-N
-
-> 原文出處：[https://youtube.com/shorts/TEHeAbfke4Y?si=3H_mR07zXx6VZT-N](https://cofacts.tw/article/3l76e7z69l9m3)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1FHmfc4wTs/
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1FHmfc4wTs/
-
-> 原文出處：[https://www.facebook.com/share/v/1FHmfc4wTs/](https://cofacts.tw/article/2w28hq676hdxe)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/19wtsr3WhG/
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/19wtsr3WhG/
-
-> 原文出處：[https://www.facebook.com/share/r/19wtsr3WhG/](https://cofacts.tw/article/3cwm4kp30egmf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 台積電魏哲家：我不會提拔沒有結婚的人當經理。
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-台積電魏哲家：我不會提拔沒有結婚的人當經理。
-
-「我問我的員工：如果你想晉升為經理，你就得結婚。」
-
-「你知道如何管理好自己的家庭，那麼你就會成為一名優秀的經理。」
-
-「我不是開玩笑。我告訴他們，如果你還沒有結婚，我就不會提拔你當經理。」
-
---------
-
-這段話有明顯的 #儒家 思想影子。
-
-儒家核心觀念之一就是「修身、齊家、治國、平天下」。
-
-《大學》裡講得很清楚：先能管理好自己的家庭（齊家），才有能力治理更大的事務。魏哲家說的「你知道如何管理好自己的家庭，那麼你就會成為一名優秀的經理」，幾乎就是把「齊家」直接套用到現代企業管理上。
-
-在傳統儒家價值裡：
-
-* 婚姻與家庭被視為一個人成熟、負責任的重要標誌
-
-* 能把家裡管好（夫妻關係、家庭秩序），被認為是有能力管理他人的基本證明
-
-* 強調角色、秩序與責任，而不是純粹以個人能力或自由為優先
-
-所以他說「沒結婚就不提拔當經理」，雖然講法比較直接甚至強硬，但邏輯上確實是從儒家「齊家」的觀念延伸出來的企業用人標準。
-
-> 原文出處：[台積電魏哲家：我不會提拔沒有結婚的人當經理。](https://cofacts.tw/article/2dkexsthahecs)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/5FHOQuKH4-c?si=KAPujwfoUvHvKLtW
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/5FHOQuKH4-c?si=KAPujwfoUvHvKLtW
-
-> 原文出處：[https://youtube.com/shorts/5FHOQuKH4-c?si=KAPujwfoUvHvKLtW](https://cofacts.tw/article/1l91szlbqizsd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 【國泰航空｜訂位交易核對通知】
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-【國泰航空｜訂位交易核對通知】
-
-親愛的旅客您好：
-
-系統偵測到您於今日完成一筆機票訂購，因金額較高，為保障您的旅遊權益與交易安全，請協助核對以下訂位明細：
-
-訂購時間：2026-12-07
-
-航空公司：國泰航空（Cathay Pacific）
-
-航班號：CX450
-
-航線：台北桃園（TPE，第1航廈） → 東京成田（NRT，第2航廈）
-
-起降時間：2026-12-08-12:50 出發 — 2026-12-08-16:50 抵達
-
-票價：NT$10,860 × 1
-
-訂單總計：NT$10,860
-
-付款方式：網路刷卡（Mastercard 金融卡／信用卡）
-
-開票方式：電子機票
-
-訂位狀態：待開票
-
-【後續處理方式】
-
-確認為本人訂購：若此筆訂位為您的實際旅遊需求，請直接忽略本通知，我們將依約為您完成開票並寄送電子機票。
-
-非本人訂購或需取消：若您並未訂購此航班，或懷疑帳號與卡片資訊有外洩風險，請務必於 2026-12-07 23:59:59 前 聯繫官方客服辦理取消，以免產生票款。
-
-【聯繫與取消方式】
-
-官方 LINE 客服 ID：@058eymno
-
-官方 LINE 連結：https://lin.ee/u2d7ZrT
-
-感謝您的支持與配合，祝您旅途愉快！
-
-【國泰航空】敬上
-
-> 原文出處：[【國泰航空｜訂位交易核對通知】](https://cofacts.tw/article/2kialtf9d2843)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 8:39
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-8:39
-
-Shorts.
-
-高盛喊買的六檔
-
-世芯:2028進2奈米
-
-創意:CPU→ AI ASIC
-
-智原:2奈米 ASIC 專案
-
-. 智慧鏡頭
-
-日月光:CoWoS 全製程、CPO
-
-京元電︰測試變久、系統級測
-
-漢測:CPO測試設備
-
-【漢測搶進CPO測試設備
-
-62
-
-已儲存
-
-态
-
-分享。
-
-Remix
-
-@AllYouNeedIsAViewTW
-
-訂閱
-
-高盛喊買六檔台廠,押的是二乘等 CC BY-S
-
-8
-
-+
-
-(特生
-
-> 原文出處：[8:39](https://cofacts.tw/article/wzmFUKIBEY7yIwhpGWf3)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/s02guzDt_Ek?si=3Wpv8vaimw4byJ4E
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/s02guzDt_Ek?si=3Wpv8vaimw4byJ4E
-
-> 原文出處：[https://youtube.com/shorts/s02guzDt_Ek?si=3Wpv8vaimw4byJ4E](https://cofacts.tw/article/ql8uv6qsws94)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 它是最毀腎醬料！害人慘洗腎保命　沙茶醬只排第四 | 三立新聞網 | LINE TODAY
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-它是最毀腎醬料！害人慘洗腎保命 沙茶醬只排第四 | 三立新聞網 | LINE TODAY
-
-https://liff.line.me/1454987169-1WAXAP3K/v3/article/JPL0wn7?utm_source=lineshare
-
-> 原文出處：[它是最毀腎醬料！害人慘洗腎保命　沙茶醬只排第四 | 三立新聞網 | LINE TODAY](https://cofacts.tw/article/3i3tqk0gxivmk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## pov : t'es à l'aéroport et tu vois les valises faire un tour de manège
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-pov : t'es à l'aéroport et tu vois les valises faire un tour de manège
-
-> 原文出處：[pov : t'es à l'aéroport et tu vois les valises faire un tour de manège](https://cofacts.tw/article/pTl3UKIBEY7yIwhpl2eK)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 影／ 難怪行李箱常摔壞？法國機場地勤卸貨畫面曝光　高速衝下滑道「空中翻一圈」落地
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-影／ 難怪行李箱常摔壞？法國機場地勤卸貨畫面曝光 高速衝下滑道「空中翻一圈」落地
-
-> 原文出處：[影／ 難怪行李箱常摔壞？法國機場地勤卸貨畫面曝光　高速衝下滑道「空中翻一圈」落地](https://cofacts.tw/article/87opbrf5r6el)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## ‘’6 年過去了——他們仍在從接種過 COVID 疫苗的人身上取出巨大的纖維血塊。
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-‘’6 年過去了——他們仍在從接種過 COVID 疫苗的人身上取出巨大的纖維血塊。
-
-這名女子接種輝瑞疫苗後，醫生從她的靜脈中取出一條又長又有彈性的血塊。她明顯鬆了一口氣……但這件事應該讓每個接種過疫苗的人都感到恐懼。
-
-100% 的接種者體內都有微血栓。水凝膠。棘蛋白。這一切仍在發生。
-
-如果你打過這支疫苗——立刻去做血液黏度檢測。你的生命可能就繫於這一檢。‘’
-
-> 原文出處：[‘’6 年過去了——他們仍在從接種過 COVID 疫苗的人身上取出巨大的纖維血塊。](https://cofacts.tw/article/bt85l6ihs3j7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1Dovt9qbHr/?mibextid=wwXIfr
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1Dovt9qbHr/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/v/1Dovt9qbHr/?mibextid=wwXIfr](https://cofacts.tw/article/1ghlpxcm8ltuy)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 【胡思二手書店 WhoseBooks｜書籍訂購資料】
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-【胡思二手書店 WhoseBooks｜書籍訂購資料】
-
-感謝您的選購，以下提供書籍及相關訂購資訊，供您與實際訂單紀錄核對。
-
-選購書目：
-
-－源氏物語（上、下兩冊合售）
-
-－與成功有約：高效能人士的七個習慣（故事版）
-
-訂購日期：2026.12.07
-
-合計金額：NT$17,400
-
-訂購期數：12期
-
-付款方式：金融卡／信用卡
-
-書籍配送地點：
-
-台北市中山區新生北路二段62巷38之12號
-
-商品寄送時程及付款安排，均以實際訂單紀錄為準。
-
-若有書籍內容查詢、收件資料異動或訂購方案調整等需求，請與客服人員聯繫。
-
-LINE 搜尋客服：@568kyiue
-
-電子發票開立完成後，將另行提供相關資訊。
-
-謝謝您的惠顧，祝您閱讀愉快。
-
-本通知供訂購資料核對及留存。
-
-> 原文出處：[【胡思二手書店 WhoseBooks｜書籍訂購資料】](https://cofacts.tw/article/1e79wnwwph0oq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## Hi 若 曦
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-Hi 若 曦
-
-蜂狂行銷很高興今天有機會與大家相識，無論你來自哪個領域，都希望透過今天的交流，讓你看見我們團隊的熱情以及這個平台的無限可能。
-
-期待接下來能與你並肩前行，一起創造更多精彩！
-
-有關蜂狂行銷也可以上到 beebmm.com 查看資訊🌟
-
-> 原文出處：[Hi 若 曦](https://cofacts.tw/article/1czsukm2dsht4)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 💠The Rich Of Mindset.
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-💠The Rich Of Mindset.
-
-巴菲特21歲就娶了19歲的蘇珊！為了追到心上人 他竟然先說服了未來岳父
-
-1952年，21歲的巴菲特與19歲的蘇珊結婚。這段婚姻的開始，還有一段有趣的故事。
-
-兩人從小住在同一個街區，雙方父親也是好友。巴菲特一直喜歡蘇珊，但當時蘇珊已經有男朋友。
-
-不過，巴菲特並沒有輕易放棄。
-
-他直接找到蘇珊的父親，分析自己的優勢，還把自己比喻成一支值得投資的潛力股。
-
-他的意思很簡單：自己年紀輕輕就懂得投資，將來一定有能力給女兒幸福。
-
-沒想到，這番話竟然說動了蘇珊的父親，甚至願意幫忙撮合兩人。
-
-最後，蘇珊嫁給了這位年輕的投資愛好者。
-
-巴菲特不只懂得挑選投資標的，年輕時追求愛情，也很懂得如何推銷自己的價值。
-
-> 原文出處：[💠The Rich Of Mindset.](https://cofacts.tw/article/32f1d5i065xll)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 雄富房產投資有限公司
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-雄富房產投資有限公司
-
-> 原文出處：[雄富房產投資有限公司](https://cofacts.tw/article/11d6xpxw32olf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 你好～我是【微光試香室】的徵選助理，負責協助工作說明以及徵選，請問你有在我們的粉專，留下有意願了解香水評測的工作對嗎？
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-你好～我是【微光試香室】的徵選助理，負責協助工作說明以及徵選，請問你有在我們的粉專，留下有意願了解香水評測的工作對嗎？
-
-> 原文出處：[你好～我是【微光試香室】的徵選助理，負責協助工作說明以及徵選，請問你有在我們的粉專，留下有意願了解香水評測的工作對嗎？](https://cofacts.tw/article/1v8upofuuk26d)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

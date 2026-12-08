@@ -1,3 +1,23 @@
+## China-linked mining investors sued by Australia amid security concerns
+
+*2026-12-08｜Jasmine Hughes*
+
+Four China-linked investors in Northern Minerals, a key player in the Australian rare earths industry, will face Federal Court action over allegations they failed to follow a government order to sell their shares.
+
+> 原文出處：[China-linked mining investors sued by Australia amid security concerns](https://www.abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Bushfire so intense it spawned its own storm cloud
+
+*2026-12-08｜Kate Forrester and Joanna Prendergast*
+
+Farmers near Bodallin, in WA's Eastern Wheatbelt, say the bushfire they battled for more than a week was like something out of a horror film.
+
+> 原文出處：[Bushfire so intense it spawned its own storm cloud](https://www.abc.net.au/news/2026-12-08/bushfire-cloud-forms-after-intense-western-australia-blaze/107474986)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Company fined almost $1 million over fatal university roof collapse
 
 *2026-12-08｜David Weber*
@@ -34,17 +54,17 @@ Stunning images showcase the extraordinary detail and breadth of the universe ca
 
 The NT's Parks and Wildlife Commission has been accused of continued "disregard for the law" after it burned sacred trees a decade after being convicted of "identical conduct in an identical location".
 
-> 原文出處：[NT government pleads guilty to burning sacred trees it was warned to protect](https://www.abc.net.au/news/2026-12-08/parks-pleads-guilty-burning-ghost-gums-sacred-site/107465706)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[NT government pleads guilty to burning sacred trees it was warned to protect](https://www.abc.net.au/news/2026-12-08/nt-parks-pleads-guilty-to-burning-ghost-gums-sacred-site/107465706)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Ex NSW Police officer jailed for exchanging information for cocaine
+## Ex-NSW Police officer jailed for exchanging information for cocaine
 
 *2026-12-08｜Anne Delaney*
 
 A legal technicality means a former NSW Police officer who exchanged information for free cocaine will serve his sentence in jail rather than the community.
 
-> 原文出處：[Ex NSW Police officer jailed for exchanging information for cocaine](https://www.abc.net.au/news/2026-12-08/former-nsw-police-officer-jailed-exchanging-information-cocaine/107475234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Ex-NSW Police officer jailed for exchanging information for cocaine](https://www.abc.net.au/news/2026-12-08/former-nsw-police-officer-jailed-exchanging-information-cocaine/107475234)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ An Adelaide criminal defence lawyer's practising certificate has been cancelled,
 A Canberra man who severed his neighbour's finger with a samurai sword has been jailed for two years and seven months.
 
 > 原文出處：[Man jailed for using samurai sword to sever neighbour's finger](https://www.abc.net.au/news/2026-12-08/man-jailed-for-severing-neighhbours-finger-with-samurai-sword/107475202)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Sports lawyers slam sandpaper forum as wait for answers drags on
-
-*2026-12-08｜David Mark*
-
-As the Australian Cricketers Association waits for answers on Cricket Australia's sandpaper forum almost two weeks after it was announced, leading sports lawyers believe the forum lacks rigour and legal protection for players.
-
-> 原文出處：[Sports lawyers slam sandpaper forum as wait for answers drags on](https://www.abc.net.au/news/2026-12-08/cricket-australia-sandpaper-forum-legal-cummins-bancroft/107473236)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Former building commissioner considered CFMEU organiser his 'boss', inquiry hears
-
-*2026-12-08｜Will Murray*
-
-Former QBCC commissioner Brett Bassett has told a commission of inquiry into the CFMEU he was under union and political pressure in his time in the role and feared he would be "punted" from his job.
-
-> 原文出處：[Former building commissioner considered CFMEU organiser his 'boss', inquiry hears](https://www.abc.net.au/news/2026-12-08/cfmeu-inquiry-tuesday-qbcc-de-brenni-bassett/107474452)｜授權：版權屬澳洲廣播公司（ABC）及公眾
