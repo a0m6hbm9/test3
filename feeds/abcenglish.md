@@ -1,10 +1,80 @@
-## Breaking: Australia Post hacked, data of 5 million Australians exposed
+## Less online bullying, sexual harassment of children after social media ban
+
+*2026-12-08｜Ewa Staszewska and Nicole Asher*
+
+Australian children are experiencing less online harm than before the social media ban but more complex types of abuse, such as sexual extortion or catfishing, persist.
+
+> 原文出處：[Less online bullying, sexual harassment of children after social media ban](https://www.abc.net.au/news/2026-12-08/social-media-ban-linked-to-lower-online-harms/107477334)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Dad of dead teenager testifies in Thailand alleged murder case
+
+*2026-12-08｜Karishma Vyas*
+
+The trial of an Australian man accused of murdering a Thailand teenager started off with testimony from the deceased girl's family.
+
+> 原文出處：[Dad of dead teenager testifies in Thailand alleged murder case](https://www.abc.net.au/news/2026-12-08/simon-carman-pattaya-trial-day-one/107475292)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Cold case inquest hears of secret phone recording in Marilyn Wallman case
+
+*2026-12-08｜Bryn Wakefield*
+
+An inquest hears a person of interest said he "wouldn't be sitting here today" if police had visited him straight after the Mackay schoolgirl's disappearance in 1972.
+
+> 原文出處：[Cold case inquest hears of secret phone recording in Marilyn Wallman case](https://www.abc.net.au/news/2026-12-08/marilyn-wallman-cold-case-inquest-hears-secret-phone-call/107475590)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## How to protect yourself against large-scale data breaches like the Woolworths hack
+
+*2026-12-08｜Jeremy Cook and Georgie Hewson*
+
+There's a high chance your data is for sale on the dark web if you have shopped online at Woolworths or have an Everyday Rewards account. Here's how you can protect yourself.
+
+> 原文出處：[How to protect yourself against large-scale data breaches like the Woolworths hack](https://www.abc.net.au/news/2026-12-08/what-you-can-do-with-a-cyber-breach-like-woolworths/107475976)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Alleged lone wolf spy for China has Australian business past
+
+*2026-12-08｜Xiaoning Mo and Echo Hui*
+
+Shen Yixin, who is accused of spying for China, spent years in Australia directing businesses after arriving to study accounting.
+
+> 原文出處：[Alleged lone wolf spy for China has Australian business past](https://www.abc.net.au/news/2026-12-08/shen-yixin-alleged-spy-for-china/107475114)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Veteran omitted as rookie spinner named for first Test
 
 *2026-12-08*
 
+Australian veteran Josh Hazlewood will not play in the first Test against New Zealand with rookie spinner Corey Rocchiccioli to make his international debut in his home state.
+
+> 原文出處：[Veteran omitted as rookie spinner named for first Test](https://www.abc.net.au/news/2026-12-08/australia-first-test-team-news-hazlewood-rocchiccioli/107477262)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Executive overseeing Western Sydney air traffic control to depart agency
+
+*2026-12-08｜Pat McGrath and Kirsten Robb*
+
+Australia's air traffic control authority has announced the executive in charge of its operations at the new Western Sydney airport is leaving the agency, a day after the ABC revealed major technical faults and a huge cost blowout at its high-tech control tower.
+
+> 原文出處：[Executive overseeing Western Sydney air traffic control to depart agency](https://www.abc.net.au/news/2026-12-08/airservices-australia-executive-peter-curran-to-depart-agency/107476120)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Australia Post hack exposes data of 5 million Australians
+
+*2026-12-08｜Ange Lavoipierre*
+
 Australia Post suffered a hack that exposed the personal information of more than 5 million Australians, but says its operations have not been affected.
 
-> 原文出處：[Breaking: Australia Post hacked, data of 5 million Australians exposed](https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Australia Post hack exposes data of 5 million Australians](https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -175,73 +245,3 @@ Ryan Gilligan's mum founded RecycleAbilities to support her son's communication 
 A magistrate rejects a bid from a teenager charged over a crash that killed a pregnant woman to keep his name out of the media.
 
 > 原文出處：[Driver loses bid to keep identity secret after pregnant woman's death](https://www.abc.net.au/news/2026-12-08/narre-warren-fatal-crash-teen-court-sayera-zaki-aylin/107474596)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Alan Jones witness lied in court to protect broadcaster, trial told
-
-*2026-12-08｜Isobel Roe*
-
-Mr Jones showed a pattern of behaviour when he allegedly indecently assaulted and sexually touched five men over a period of about 20 years, the Crown has argued.
-
-> 原文出處：[Alan Jones witness lied in court to protect broadcaster, trial told](https://www.abc.net.au/news/2026-12-08/nsw-sydney-alan-jones-trial-court-closing-arguments/107475686)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man's body recovered after search for missing jetski rider
-
-*2026-12-08｜Janel Shorthouse and Jessica Ross*
-
-Police divers have recovered a body after a man went missing at a popular waterway north of Brisbane.
-
-> 原文出處：[Man's body recovered after search for missing jetski rider](https://www.abc.net.au/news/2026-12-08/jetski-rider-body-found-after-lake-search/107475728)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Coles and Woolworths underpayment dispute could take years to finalise
-
-*2026-12-08｜Bronwyn Herbert*
-
-The litigation case affects almost 30,000 supermarket employees who claim their annual salaries did not cover overtime, penalty rates and other entitlements.
-
-> 原文出處：[Coles and Woolworths underpayment dispute could take years to finalise](https://www.abc.net.au/news/2026-12-08/woolworths-coles-underpayment-federal-court-case/107469476)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## SA man dies after alleged domestic violence stabbing
-
-*2026-12-08*
-
-Police say a man has died in hospital from serious injuries sustained in an alleged domestic violence incident in Port Augusta West last week.
-
-> 原文出處：[SA man dies after alleged domestic violence stabbing](https://www.abc.net.au/news/2026-12-08/indulkana-man-dies-after-alleged-domestic-violence-stabbing/107475336)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Perth Bears announce sanction for Mal Meninga
-
-*2026-12-08*
-
-Perth Bears announce the punishment for inaugural coach Mal Meninga after he was charged with drink driving earlier this week.
-
-> 原文出處：[Perth Bears announce sanction for Mal Meninga](https://www.abc.net.au/news/2026-12-08/perth-bears-mal-meninga-coach-drink-driving/107475584)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Cummins 'really glad' Bancroft published 4,500-word sandpaper tell-all
-
-*2026-12-08｜Michael Doyle*
-
-Pat Cummins has said he is "really glad" Cameron Bancroft, who was caught in the infamous Sandpapergate Test match, published a 4,500-word piece that contradicted his own accounts of that day.
-
-> 原文出處：[Cummins 'really glad' Bancroft published 4,500-word sandpaper tell-all](https://www.abc.net.au/news/2026-12-08/australia-cricket-captain-pat-cummins-speaks-to-media/107475562)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man accused of stealing three Melbourne Cups refused bail
-
-*2026-12-08｜Olivia Jenkins*
-
-Sama Mirzaagha was already on bail for other offences when police say he stole Makybe Diva's three consecutive Melbourne Cups, an Emirates Pavilion trophy and the 1948 Caulfield Cup in a spate of robberies.
-
-> 原文出處：[Man accused of stealing three Melbourne Cups refused bail](https://www.abc.net.au/news/2026-12-08/melbourne-cup-gold-alleged-thief-court-bail/107475282)｜授權：版權屬澳洲廣播公司（ABC）及公眾

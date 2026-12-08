@@ -272,31 +272,11 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrw61N-2Hdw_InnitylEkM2f0N4Z8UnwIZXejXtjpy-VXEMBhKSQB6wcYCpo_1lOaSWFdp2SrtThTmnynNqKPDAWLIJUD61C8ybQu5xM5i8eQ%2Fvnanet-potal-dai-su-nguyen-thanh-le-tra-loi-phong-van.jpg.webp&q=75)
 
-2026年12月07日星期一 16:07
+2026年12月07日星期一 18:00
 
-越南与捷克力争早日将双边贸易额提升至50亿美元
-
-越南政府总理黎明兴与捷克共和国总理安德烈·巴比什（Andrej Babiš）12月7日上午举行会谈取得圆满成功后共同会见了记者，通报会谈成果。
+越共中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
 
 > 原文出處：[推动越哈议会合作，拓展同中亚地区互联互通](https://cn.nhandan.vn/article-post163862.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南国家主席向冲入铁轨救人的男子授予勇敢勋章
-
-*2026-12-06*
-
-12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqZ6Ki8o7zGdwiuFAfhSla9WULpDmiAcMGKw5BhMEab8TO1wOPS4O0MDENEVmZB0EceQ7eLTZ5qgOcH71XJjh1u%2F008081b1-24a6-4c60-8349-f795c2929d35.jpg.webp&q=75)
-
-2026年12月08日星期二 11:59
-
-广治省批准两项总投资超6648万美元的排雷项目
-
-12月8日，广治省人民委员会表示，已批准该省以北和以南地区两项炸弹、地雷及未爆物清除项目第八阶段总体规划，预计总经费超过6648万美元。
-
-> 原文出處：[越南国家主席向冲入铁轨救人的男子授予勇敢勋章](https://cn.nhandan.vn/article-post163860.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -332,19 +312,35 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 
 ---
-## 夯实越新全面战略伙伴关系的政治和法律基础
+## 越南国家主席向冲入铁轨救人的男子授予勇敢勋章
+
+*2026-12-06*
+
+12月6日，越共中央竞赛奖励委员会与岘港市人民委员会联合举行仪式，受国家主席委托，向岘港市三英乡59岁男子申仁授予勇敢勋章，以表彰其12月2日冲入铁轨救人的英勇行为。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqZ6Ki8o7zGdwiuFAfhSla9WULpDmiAcMGKw5BhMEab8TO1wOPS4O0MDENEVmZB0EceQ7eLTZ5qgOcH71XJjh1u%2F008081b1-24a6-4c60-8349-f795c2929d35.jpg.webp&q=75)
+
+2026年12月04日星期五 23:11
+
+越共中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
+
+12月4日晚，主题为“启迪科学，创造繁荣”的2026年VinFuture全球科技奖颁奖典礼在河内还剑湖剧院举行，旨在表彰推动知识进步、助力解决人类重大挑战的杰出科学成就。越共中央总书记、国家主席苏林出席典礼。
+
+> 原文出處：[越南国家主席向冲入铁轨救人的男子授予勇敢勋章](https://cn.nhandan.vn/article-post163860.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南政府总理黎明兴出席三大国家数据平台启动仪式【组图】
 
 *2026-12-05*
 
-继新加坡总理黄循财对越南进行工作访问之后，新加坡国会议长谢健平及夫人应越南国会主席陈青敏及夫人的邀请，将于12月6日至8日对越南进行正式访问。这是两国国会一项值得关注的对外活动，表明越新全面战略伙伴关系正通过政府和国会两个渠道同步得到发展和巩固。
+12月5日下午，越南政府总理黎明兴在河内出席国家数据中心的国家数据交易平台和国家区块链平台（NDAChain）正式启用仪式，并宣布国家产品和货物身份标识、认证及溯源平台（VNUID）启动试运行。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hJDVx8aaZSwv50PnEkSY5nqYg5qkzps_kqBeYaZwRJkw%2F512singgapo.jpg.webp&q=75)
+![越南国会主席陈青敏偕夫人主持仪式，欢迎新加坡国会议长谢健平偕夫人访越。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cw0g8Lz3knBJURHsSVvSphm%2F01-7764.jpg.avif&q=75)
 
-2026年12月07日星期一 18:00
+越南国会主席陈青敏偕夫人主持仪式 欢迎新加坡国会议长谢健平偕夫人访越【组图】
 
-越共中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
-
-> 原文出處：[夯实越新全面战略伙伴关系的政治和法律基础](https://cn.nhandan.vn/article-post163836.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+> 原文出處：[越南政府总理黎明兴出席三大国家数据平台启动仪式【组图】](https://cn.nhandan.vn/article-post163835.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -352,11 +348,15 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 *2026-12-08*
 
+面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw0R6B4upn-Ku_mpnX5wWJM6Z8KnDxZ_wY1zMAqMABs63A%2F1-2947.jpg.webp&q=75)
 
-2026年12月08日星期二 13:52
+2026年11月20日星期五 09:06
 
-面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
+越南外汇和黄金市场的相关信息【图表新闻】
+
+2026年11月20日上午，越南国家银行所公布的越盾对美元的中心汇率为25659。
 
 > 原文出處：[ESG标准化——提升上市企业竞争力](https://cn.nhandan.vn/article-post163957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -384,13 +384,15 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 *2026-12-08*
 
+越南可提议建立区域内大学间应用研究项目联合资助机制，并搭建企业对接平台，以促进技术合作与转让。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2NUq70xp0cvjWycXy7_mUMZKTu0w0Uej8U_RdlX-nx9A%2F1-5112.jpg.webp&q=75)
 
-2026年12月08日星期二 13:45
+2026年12月01日星期二 22:46
 
-APEC 2027：越南提出科技合作倡议的契机
+84项优秀成果在第18届全国技术创新竞赛中获奖
 
-越南可提议建立区域内大学间应用研究项目联合资助机制，并搭建企业对接平台，以促进技术合作与转让。
+11月30日晚，越南科学技术协会联合会与科学技术部、越南劳动总联合会和胡志明共青团中央委员会在河内市联合举行第18届全国技术创新竞赛（2024—2025年）总结暨颁奖典礼。
 
 > 原文出處：[APEC 2027：越南提出科技合作倡议的契机](https://cn.nhandan.vn/article-post163956.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -404,11 +406,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1OL6FV99Z3tL6u8oMvq1StAA-zCu9TulAlg5kCwEDe_QyzKv0yVLmoxFiny5muMN5Gf93s_REiOq0fjB88D7mU%2Fvnanet-potal-doi-nu-ra-pha-bom-min-o-quang-tri.jpg.webp&q=75)
 
-2026年12月08日星期二 13:45
+2026年12月05日星期六 15:18
 
-APEC 2027：越南提出科技合作倡议的契机
-
-越南可提议建立区域内大学间应用研究项目联合资助机制，并搭建企业对接平台，以促进技术合作与转让。
+莱州省正通过同步投资基础设施、构建数据库以及将数字技能普及至高地村寨，切实贯彻落实越共中央政治局关于国家科学、技术、创新与数字化转型突破发展的第57-NQ/TW号决议。
 
 > 原文出處：[广治省批准两项总投资超6648万美元的排雷项目](https://cn.nhandan.vn/article-post163953.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -422,9 +422,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2ShZTedwkoZCnjfJEXQFFDdaJebVxR33z-kGn7hJGkAQ%2F1-6460.jpg.webp&q=75)
 
-2026年12月05日星期六 02:04
+2026年12月08日星期二 13:52
 
-从开展手工艺村产品推广直播到推出“OCOP HA NOI”TikTok账号，河内市采取多项措施支持生产单位转型，大力推动电子商务发展，使其为首都经济作出日益重要的贡献。
+面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
 
 > 原文出處：[越南政府部署年底重点任务：力争公共投资资金拨付率达100%](https://cn.nhandan.vn/article-post163946.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -438,9 +438,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRYB0xXbAL7Uzc5BtM3StESv6PM3KstCA8zX61x8GZQ_A%2Fgiaoduc.jpg.webp&q=75)
 
-2026年11月06日星期五 08:43
+2026年11月07日星期六 20:09
 
-制定推动英语成为学校第二语言的路线图是越南教育培训部对2026-2027学年高等教育工作提出的任务之一。在扩大英语授课项目的同时，各所大学还需要提升教学能力，更新课程设置和教学资料，并逐步营造国际化学术环境。
+来自40个国家和地区的770名海外越南语教师参加2026年教学法培训班
+
+11月6日，越南外交部海外越南人国家委员会与河内国家大学社会科学与人文大学、越南教育出版社联合举行2026年海外越南语教师教学法培训班开班仪式。
 
 > 原文出處：[数字时代越南艺术教育的发展](https://cn.nhandan.vn/article-post163904.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -470,11 +472,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2W9EvYXKQ1Xy0KuGING_mSSrqxcRe9vKkKVIf5LVnCGg%2F1-9784.jpg.webp&q=75)
 
-2026年12月08日星期二 14:17
+2026年11月30日星期一 12:25
 
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+在文化产业日益成为推动经济增长和宣传国家形象的重要动力的背景下，发掘、培养艺术人才并为其成长创造良好条件显得尤为重要。
 
 > 原文出處：[文化底蕴赋能越南品牌走向世界](https://cn.nhandan.vn/article-post163900.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -602,11 +602,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年11月27日星期五 11:31
+2026年11月21日星期六 12:12
 
-老挝总理沙伦塞·贡马西和夫人对越南进行正式访问：推动越老关系日益紧密
+社论：携手共建充满活力、富有韧性、繁荣昌盛的亚太地区
 
-应越南政府总理黎明兴邀请，老挝政府总理沙伦塞·贡马西和夫人于2026年11月27日至28日对越南进行正式访问，并出席第12届柬埔寨、老挝、缅甸和越南合作峰会（CLMV-12）及第11届伊洛瓦底江—湄南河—湄公河经济合作战略峰会（ACMECS-11）。
+越共中央总书记、国家主席苏林偕夫人以及越南高级代表团刚圆满结束的在中国深圳举行的2026年亚太经合组织（APEC）领导人会议周并开展双边活动。此访是应中国共产党中央委员会总书记、中华人民共和国主席习近平及夫人的邀请进行的。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -620,9 +620,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月01日星期二 11:06
+2026年11月29日星期日 21:37
 
-从高棉族同胞欢快激昂的柴耶丹（Chhay - dăm）鼓舞，到丰富多彩的传统节庆和古老寺庙，西宁省拥有颇具特色的文化遗产，成为吸引游客的亮点。
+林同省吉仙地区的玛族妇女通过一针一线的编织技艺、色彩搭配和图案设计，延续传统织锦手工艺，展现这一民族独具特色的文化印记。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -698,9 +698,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGyC5o4UuGcPDP1mJgGffPb45v8mTRNo4kf2WHw_Z0t-Q%2Fvideoframe-48606.png.webp&q=75)
 
-2026年11月09日星期一 18:09
+2026年11月04日星期三 20:45
 
-捷克民众在2026—2027年圣诞节和新年假期期间前往远途目的地旅游的需求持续增长，其中，越南、泰国和桑给巴尔日益受到关注。值得注意的是，前往河内的航班受到的关注度同比增长47%。
+岘港市：越南唯一城市入选2027年'全球最佳目的地'榜单
+
+知名旅游指南《孤独星球》（Lonely Planet）近日将越南岘港市列入2027年最佳旅行目的地（Best in Travel 2027）榜单，并将其推介为山海风光、独特文化与精美美食交相辉映的理想目的地。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -746,11 +748,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ%2F2-12-anh-fifa.jpg.webp&q=75)
 
-2026年12月07日星期一 16:07
+2026年12月08日星期二 15:29
 
-越南与捷克力争早日将双边贸易额提升至50亿美元
+借助G20契机深化越美合作 拓展发展新空间
 
-越南政府总理黎明兴与捷克共和国总理安德烈·巴比什（Andrej Babiš）12月7日上午举行会谈取得圆满成功后共同会见了记者，通报会谈成果。
+应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林将率领越南高级代表团于12月12日至15日赴美国出席2026年二十国集团（G20）领导人峰会并举行双边会晤。
 
 > 原文出處：[国际足联主席承诺全面支持越南足球发展](https://cn.nhandan.vn/article-post163716.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -826,15 +828,13 @@ APEC 2027：越南提出科技合作倡议的契机
 
 *2026-12-07*
 
-捷克首都布拉格的圣诞集市是欧洲最美丽、最负盛名的圣诞集市之一，充满了浓郁的中欧传统节日氛围。主要集市位于老城广场（Old Town Square），这里最引人注目的是一棵装饰华丽、灯光璀璨的巨型圣诞树，以及一排排充满童话色彩的木质摊位。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrFb9simyKM8-xZ09Y5dTqy51kXOWYrAMkQEdOsX7oy-g%2Fdscf8778.jpg.webp&q=75)
 
-2026年11月17日星期二 22:46
+2026年12月07日星期一 15:29
 
-柬埔寨媒体密集报道越共中央总书记、国家主席苏林出席第20届法语国家组织峰会之旅
+布拉格圣诞集市：邂逅欧洲冬日浪漫【组图】
 
-据越通社报道，柬埔寨媒体近日密集报道了越共中央总书记、国家主席苏林11月14日至16日赴柬埔寨首都金边出席第20届法语国家组织峰会之旅。
+捷克首都布拉格的圣诞集市是欧洲最美丽、最负盛名的圣诞集市之一，充满了浓郁的中欧传统节日氛围。主要集市位于老城广场（Old Town Square），这里最引人注目的是一棵装饰华丽、灯光璀璨的巨型圣诞树，以及一排排充满童话色彩的木质摊位。
 
 > 原文出處：[布拉格圣诞集市：邂逅欧洲冬日浪漫【组图】](https://cn.nhandan.vn/article-post163856.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -864,11 +864,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75)
 
-2026年06月01日星期一 17:02
+2026年08月11日星期二 20:04
 
-关于越南社会主义共和国与菲律宾共和国增强型战略伙伴关系的联合声明
+越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
 
-越共中央总书记、国家主席苏林偕夫人吴芳璃于2026年5月31日至6月1日对菲律宾进行国事访问期间，两国领导人发表了《关于越南与菲律宾增强型战略伙伴关系的联合声明》。
+在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -940,9 +940,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJe8SykLnLnL4TkNkVAuUyI8KKOsJEpSGFPL0hrzqmb-w%2Fbia-ck.png.webp&q=75)
 
-2026年12月08日星期二 13:52
+2026年11月23日星期一 09:00
 
-面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
+越南外汇和黄金市场的相关信息【图表新闻】
+
+2026年11月23日上午，越南国家银行所公布的越盾对美元的中心汇率为25668。
 
 > 原文出處：[12月7日越南证券市场数据一览 【图表新闻】](https://cn.nhandan.vn/article-post163923.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -956,11 +958,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75)
 
-2026年11月26日星期四 21:25
+2026年11月25日星期三 21:06
 
-11月26日越南证券市场数据一览 【图表新闻】
+2026年11月25日越南证券市场数据一览 【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1629.68点和226.57点。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1687.45点和227.46点。
 
 > 原文出處：[广宁市全国率先实现清真认证餐厅落地【图表新闻】](https://cn.nhandan.vn/article-post163870.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

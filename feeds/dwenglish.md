@@ -1,3 +1,33 @@
+## Soaring prices: Can central banks bring inflation under control?
+
+*2026-12-08*
+
+Inflation in the eurozone and the United States has remained sticky, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.
+
+> 原文出處：[Soaring prices: Can central banks bring inflation under control?](https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Australian police charge accountant with spying for China
+
+*2026-12-08*
+
+A Sydney man has been arrested for allegedly spying for China's intelligence agency. The incident comes as recently fraught ties between Canberra and Beijing seem to be improving.
+
+> 原文出處：[Australian police charge accountant with spying for China](https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war
+
+*2026-12-08*
+
+Speaking in London, Zelenskyy said Russia is the "weakest" it has been on the battlefield in years. On Tuesday, the Ukrainian president headed for Finland to host an international security summit. DW has the latest.
+
+> 原文出處：[Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war](https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## UK youth social media ban set to start in May
 
 *2026-12-08*
@@ -18,13 +48,13 @@ AI systems are now producing proposed proofs for some of mathematics' hardest pr
 
 
 ---
-## Saxony-Anhalt: Far-right AfD makes historic bid to govern
+## Saxony-Anhalt: AfD fails in first-round bid for state premiership
 
 *2026-12-08*
 
-If elected, Ulrich Siegmund would be Germany's first far-right state premier since the defeat of Nazism in 1945. Follow DW.
+In the first round of voting, Ulrich Siegmund fell short by one vote in his quest to become Germany's first far-right state premier since the defeat of Nazism in 1945. Follow DW.
 
-> 原文出處：[Saxony-Anhalt: Far-right AfD makes historic bid to govern](https://www.dw.com/en/saxony-anhalt-far-right-afd-makes-historic-bid-to-govern/live-80147209?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Saxony-Anhalt: AfD fails in first-round bid for state premiership](https://www.dw.com/en/saxony-anhalt-afd-fails-in-first-round-bid-for-state-premiership/live-80147209?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -165,36 +195,6 @@ Germany's foreign minister is visiting Beijing, with trade imbalances, access to
 The Nigerian government declared the country Ebola-free after 42 days had passed, the required monitoring period, without a new case of the disease.
 
 > 原文出處：[Nigeria is declared free of Ebola virus, WHO confirms](https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Malaysia begins deporting 1,450 Myanmar nationals
-
-*2026-12-07*
-
-Three Myanmar navy ships will carry people from a Malaysian naval base. Despite assurances that returns are voluntary, rights advocates say people sent back in an earlier operation were given no choice.
-
-> 原文出處：[Malaysia begins deporting 1,450 Myanmar nationals](https://www.dw.com/en/malaysia-begins-deporting-1-450-myanmar-nationals/a-80155639?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Ukraine: Zelenskyy meets with UK's Andy Burnham in London
-
-*2026-12-07*
-
-Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.
-
-> 原文出處：[Ukraine: Zelenskyy meets with UK's Andy Burnham in London](https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Syria 2 years after Assad's ouster: Progress, but obstacles remain
-
-*2026-12-07*
-
-Two years after the end of the Assad dictatorship, Syria's new leadership has international recognition and reconstruction aid. But inside the country, problems with security, justice, politics and human rights remain.
-
-> 原文出處：[Syria 2 years after Assad's ouster: Progress, but obstacles remain](https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

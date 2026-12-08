@@ -1,3 +1,197 @@
+## https://www.facebook.com/share/p/1Dmcp5GYRN/
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/p/1Dmcp5GYRN/
+
+> 原文出處：[https://www.facebook.com/share/p/1Dmcp5GYRN/](https://cofacts.tw/article/1hmkerhhokq9m)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.threads.com/share/BASsQCkrCo
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BASsQCkrCo
+
+> 原文出處：[https://www.threads.com/share/BASsQCkrCo](https://cofacts.tw/article/3q0s1g4ym8him)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/reel/1794971448473503/?mibextid=ZZyLBr
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/reel/1794971448473503/?mibextid=ZZyLBr
+
+> 原文出處：[https://www.facebook.com/reel/1794971448473503/?mibextid=ZZyLBr](https://cofacts.tw/article/1edxkm3mtuo1e)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 未來真的已經來了。沒有電門，也沒有剎車，也沒有後照鏡。非常的魔幻。這個外觀呢，非常的漂亮，非常地高調。Model Y 的牙膏留到 Cybercab 才用。這個行…
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+未來真的已經來了。沒有電門，也沒有剎車，也沒有後照鏡。非常的魔幻。這個外觀呢，非常的漂亮，非常地高調。Model Y 的牙膏留到 Cybercab 才用。這個行駛的成本，甚至是跟坐捷運是一樣便宜的。未來的人是不需要自己有車的。
+
+不得了了各位。哇。全台灣第一台無人駕駛車來了。就是在我旁邊的 Cybercab。它就停在信義的 A11。這一台呢，會巡迴在台灣六個城市展，所以呢大家都很有機會看到。個人非常非常地激動，因為它是真正達到 Level 4 的自動駕駛。之前試的美國式的 FSD 呢，你基本上還是 supervised，你還是要一個人那邊監督，你要坐在駕駛座上面。但這台不用。待會你們會看到它裡面呢，沒有電門、沒有剎車、也沒有後照鏡。坐在裡面就是自動駕駛，未來真的已經來了。這個是非常非常震撼，當然我知道它在美國已經上路一陣子了。可是它直接來到台灣是更震撼的點，是因為台灣連 FSD 都還沒上，結果就已經先出現了，自動駕駛的這個 Cybercab。那 Cybercab 就是特斯拉旗下的，他們在接下來的未來呢會大量生產，他們的目標呢是要鋪滿全球。他們甚至已經把產線，包括了 Model S 啊、Model X 都停產，它要拿來生產這個 Cybercab，它就是要做出非常大量。在遙遠的未來呢，你是不需要有車子的，就跟現在的人沒有馬一樣。可能再過 20 年，再過 30 年，我們再跟那些小孩子講說，我們有車，對他們來說都是一種傳說。因為未來的人是不需要自己有車的，未來就是會像這樣的無人駕駛的車子。
+
+那我們來講一下外觀吧。這個外觀呢，非常的漂亮，非常地高調。強光照射下是亮面的，但其實夜晚的時候，它又有一點消光金的感覺，非常地好看。而且呢，這個金色你會覺得說會不會很貴，因為如果這個出現在超跑上面啊，或是一般的車子都是要加錢的。但沒有，特斯拉本著這個第一性原理，它這個金屬漆在出廠的時候就是這個顏色，所以反而省錢的，你敢信。
+
+然後首先呢這個 Cybercab 可以看到是貫穿式的頭燈。那這個貫穿式的頭燈呢，是有一個像 Model Y 的風格，但差別在於這裡。Model Y 這裡會有一個斷，有沒有？但 Cybercab 沒有。這個就是我以前講的嘛，Model Y 的牙膏留到 Cybercab 才用，就是要貫穿才帥啊，Model Y 差一咪咪。而且這個頭燈呢，其實它是可以變顏色，它是一個 RGB 燈。目標是因為未來在路上會有很多很多台 Cybercab，所以你要怎麼認，哪一台 Cybercab 是你叫到的 Cybercab？它會亮不同的顏色。
+
+那從車頭看它像 Model Y，但其實它的車格是比較接近 Model 3 的。它是一台小台的車子，為什麼？因為它是雙門雙座。這個蝴蝶門非常非常地帥，這應該是地表可能最便宜，你可以買到的有蝴蝶門的雙門的車。外觀還這麼帥。它的這個車門按鈕隱藏在這裡，這邊就關起來。它整個車長呢，比 Model 3 再短大約快 30 公分。以電動車來說算相對小巧，車重也相對輕的一台車。
+
+那一開始我看到 Cybercab 是雙門雙座的設計的時候，我是很納悶的。因為其實你第一直覺，像我之前去美國試 Waymo 的這個無人駕駛，它也是用這個 Jaguar 車改的，它理論上是四座的。然後我想說它怎麼做雙門雙座的，這樣就會少坐人啊。但是後來我去查了一下資料才發現，其實據統計大概 80%，甚至某些資料是寫 90% 的人，叫計程車是只有一到兩個人。所以，在極大部分的情況下呢，雙座就夠了。的確我我自己一個人叫車，大部分都是一個人，甚至兩個人都不常見。與其做四座的無人計程車，不如做兩座的，然後把車子的這個尺寸做小，然後做更多台，把每一台車的成本壓低，把數量做多。因為其實像其他家的車廠的無人計程車在美國，例如像 Waymo 新的那個車廠，它的預估成本可能要超過 10 萬美金，但這一台 Cybercab 的成本已經壓到了 3 萬美金內，一定是低於 3 萬美金的。因為它賣給消費者就賣 3 萬，所以它一定是低於 3 萬。甚至有其他的機構分析，它的成本可能只要 2 萬美金，也就是 60 幾萬台幣就可以做出一台。就一部分就是因為它做雙門雙座。
+
+（試一下電動門）其實正常應該是按 App 的那個按鈕，它就會自動打開來。它會自動打開來接你。所以正常這個實體按鈕，應該只是備用的，只是它現在在台灣是不能上路啦。
+
+> 原文出處：[未來真的已經來了。沒有電門，也沒有剎車，也沒有後照鏡。非常的魔幻。這個外觀呢，非常的漂亮，非常地高調。Model Y 的牙膏留到 Cybercab 才用。這個行…](https://cofacts.tw/article/jDkyVaIBEY7yIwhpDW8q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 17:46
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+17:46
+
+9名移工涉吸毒遭解僱
+
+安置費竟是就安基金出
+
+⑥政客爆卦局
+
+凸
+
+2.2萬
+
+嘉義全株
+
+3,704
+
+就安基金5年支出
+
+政客
+
+47億元安置移工
+
+政客爆
+
+爆卦局 ♣ 政客爆卦局·原始音
+
+追蹤
+
+713
+
+移工遭解雇拒離境,最後竟是就安
+
+基金買單!......更多
+
+留言
+
+=
+
+[GIF]
+
+> 原文出處：[17:46](https://cofacts.tw/article/TzkOVaIBEY7yIwhppG-V)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 當然公司會用公司的資金幫您製做財力證明，不需要您自己出一分錢，所以您不用擔心
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+當然公司會用公司的資金幫您製做財力證明，不需要您自己出一分錢，所以您不用擔心
+
+> 原文出處：[當然公司會用公司的資金幫您製做財力證明，不需要您自己出一分錢，所以您不用擔心](https://cofacts.tw/article/1selbgq7u1pvj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 公司用這配合的交易平台來幫您製做財力證明 我們會幫您美化您自身的財力條件，包裝成您每天都有在做理財，以自己有在做投資理財的名義去申請這筆創業貸款
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+公司用這配合的交易平台來幫您製做財力證明 我們會幫您美化您自身的財力條件，包裝成您每天都有在做理財，以自己有在做投資理財的名義去申請這筆創業貸款
+
+幫您包裝數據跟流水出來，之後提交給銀行，讓銀行證實您有這樣的能力去做這樣的買賣，
+
+> 原文出處：[公司用這配合的交易平台來幫您製做財力證明 我們會幫您美化您自身的財力條件，包裝成您每天都有在做理財，以自己有在做投資理財的名義去申請這筆創業貸款](https://cofacts.tw/article/1omezf4egqeqv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 合約上您應該有看到 我們幫你送的是台新銀行創業貸款
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+合約上您應該有看到 我們幫你送的是台新銀行創業貸款
+
+創業貸主要看您帳號的的資金流動，公司這裡會協助您您申請一個叫做BitoPro的交易所，他上面是可以買賣貨幣並受我們台灣金管會管制的
+
+> 原文出處：[合約上您應該有看到 我們幫你送的是台新銀行創業貸款](https://cofacts.tw/article/22ray0y75y26z)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 稍微跟您簡單說一下您要做的東西 以及為甚麼要做這些東西的原因
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+稍微跟您簡單說一下您要做的東西 以及為甚麼要做這些東西的原因
+
+> 原文出處：[稍微跟您簡單說一下您要做的東西 以及為甚麼要做這些東西的原因](https://cofacts.tw/article/jwdyocqj227x)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 好的了解
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+好的了解
+
+> 原文出處：[好的了解](https://cofacts.tw/article/eg6bd39nr4a9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 現在幫您註冊財力證明的平台
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+現在幫您註冊財力證明的平台
+
+> 原文出處：[現在幫您註冊財力證明的平台](https://cofacts.tw/article/853n4o8lvwon)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 你富邦有外幣賬戶嗎這邊了解下
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+你富邦有外幣賬戶嗎這邊了解下
+
+> 原文出處：[你富邦有外幣賬戶嗎這邊了解下](https://cofacts.tw/article/2rhvrbjmen5ao)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 系統通知：您尚未領取【LV鑰匙零錢包】抽獎券！活動於月底失效，逾期不補！至遠傳來電答鈴申辦抽 fetrbt.net/VNznl O1920
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+系統通知：您尚未領取【LV鑰匙零錢包】抽獎券！活動於月底失效，逾期不補！至遠傳來電答鈴申辦抽 fetrbt.net/VNznl O1920
+
+> 原文出處：[系統通知：您尚未領取【LV鑰匙零錢包】抽獎券！活動於月底失效，逾期不補！至遠傳來電答鈴申辦抽 fetrbt.net/VNznl O1920](https://cofacts.tw/article/3b8siqemue28d)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/0g48IFOqqnw?si=d8yiYO1yIWh3nJb5
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/0g48IFOqqnw?si=d8yiYO1yIWh3nJb5
+
+> 原文出處：[https://youtube.com/shorts/0g48IFOqqnw?si=d8yiYO1yIWh3nJb5](https://cofacts.tw/article/34cseq853y6mr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://vt.tiktok.com/ZSsKKqdHe/
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -38,16 +232,6 @@ https://vt.tiktok.com/ZSsKKqdHe/
 
 
 ---
-## 還真被他說中了
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-還真被他說中了
-
-> 原文出處：[還真被他說中了](https://cofacts.tw/article/gxs6161ofqxp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## 我就想確診件事
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -55,6 +239,16 @@ https://vt.tiktok.com/ZSsKKqdHe/
 我就想確診件事
 
 > 原文出處：[我就想確診件事](https://cofacts.tw/article/3t6hfrp21ivqd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 還真被他說中了
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+還真被他說中了
+
+> 原文出處：[還真被他說中了](https://cofacts.tw/article/gxs6161ofqxp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -118,16 +312,6 @@ https://vt.tiktok.com/ZSsKKqdHe/
 
 
 ---
-## 妳應該比我小很多
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-妳應該比我小很多
-
-> 原文出處：[妳應該比我小很多](https://cofacts.tw/article/1w25ga0fatbda)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## 哈哈哈！怎麼可能❗️
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -145,6 +329,16 @@ https://vt.tiktok.com/ZSsKKqdHe/
 自娛自樂下也不錯哈哈
 
 > 原文出處：[自娛自樂下也不錯哈哈](https://cofacts.tw/article/y8aaodk340ov)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 妳應該比我小很多
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+妳應該比我小很多
+
+> 原文出處：[妳應該比我小很多](https://cofacts.tw/article/1w25ga0fatbda)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -528,16 +722,6 @@ https://wa.me/+601160907489
 
 
 ---
-## 黃小姐早安，我是隔壁的陳先生，有點小事可能需要跟妳溝通，方便時回我下，感謝
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-黃小姐早安，我是隔壁的陳先生，有點小事可能需要跟妳溝通，方便時回我下，感謝
-
-> 原文出處：[黃小姐早安，我是隔壁的陳先生，有點小事可能需要跟妳溝通，方便時回我下，感謝](https://cofacts.tw/article/3bd5o39owa40j)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
 ## 是這樣的，聽鄰居說你們家車位要出售是嗎？
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -555,6 +739,16 @@ https://wa.me/+601160907489
 我沒有車位要出售啊！
 
 > 原文出處：[我沒有車位要出售啊！](https://cofacts.tw/article/t5801205y7mw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 黃小姐早安，我是隔壁的陳先生，有點小事可能需要跟妳溝通，方便時回我下，感謝
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+黃小姐早安，我是隔壁的陳先生，有點小事可能需要跟妳溝通，方便時回我下，感謝
+
+> 原文出處：[黃小姐早安，我是隔壁的陳先生，有點小事可能需要跟妳溝通，方便時回我下，感謝](https://cofacts.tw/article/3bd5o39owa40j)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 
 
 ---
@@ -1191,253 +1385,3 @@ https://www.facebook.com/share/v/1H8fGf9oZ9/
 https://www.facebook.com/share/p/1A3CNBNxuy/
 
 > 原文出處：[https://www.facebook.com/share/p/1A3CNBNxuy/](https://cofacts.tw/article/8w7buauz21dj)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 【轉發的】梁傑才，42歲，紐約布魯克林的一名華人廚師，每天在廚房工作11個多小時，養活遠在中國的妻子、75歲的母親和11歲的兒子。感恩節前夜，他下班乘地鐵回家，…
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-【轉發的】梁傑才，42歲，紐約布魯克林的一名華人廚師，每天在廚房工作11個多小時，養活遠在中國的妻子、75歲的母親和11歲的兒子。感恩節前夜，他下班乘地鐵回家，被三名青少年活活打死。他去世當晚，有人在X上寫下"Chinese lives matter"（華人的生命同樣重要），馬斯克回復了一個詞："Yes。"現在，我們把這句話變成行動：請到 everyonelawyer.com 的"華人的生命同樣重要"專題頁面簽名，要求布魯克林檢察官以二級謀殺罪起訴並成年審判17歲涉案者，讓正義不因他是移民、英語不好而打折。簽名只需姓名和郵箱，目標10,000人，計數公開可見；您可以選擇公開姓名，也可以匿名簽名——簽下，就是為他發聲,也是為自己發聲！黑命貴，華命也貴！
-
-专题签名直达链接：https://everyonelawyer.com/topic.html?slug=chinese-lives-matter
-
-> 原文出處：[【轉發的】梁傑才，42歲，紐約布魯克林的一名華人廚師，每天在廚房工作11個多小時，養活遠在中國的妻子、75歲的母親和11歲的兒子。感恩節前夜，他下班乘地鐵回家，…](https://cofacts.tw/article/awhbjh4ihsho)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 【謝謝你賣台灣！】
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-【謝謝你賣台灣！】
-
-12 月 4 日，台積電亞利桑那第五座晶圓廠動土。川普親自到場，場面很大。
-
-台上的美國商務部長盧特尼克，心情很好，轉頭對川普報告成果。然後他說了一句話：
-
-「您派我去跟台灣談成協議，確保台灣的中央政府讓這些人過來。因為他們有點綁在一起。」
-
-「這些人」是台積電。
-
-我看到這句的第一個反應是：部長，這種話我們都是關起門來講的，你怎麼在台上講？
-
-第二個反應是：謝謝你。
-
-謝謝你替我們證實了。這幾年誰敢說政府把台積電送去美國，就會被罵唱衰台灣、中共同路人。現在好了，美國的部長拿著麥克風，在總統面前，自己說出來。
-
-這不是陰謀論。這是業績報告。
-
-我們來看這筆買賣
-
-部長很得意地算了一筆帳：川普上任的時候，台積電在美國的投資計畫是 650 億美元。現在是 2,650 億。他說，這是另一個星球的數字。
-
-川普在旁邊補了一句：是 3,650 億。
-
-部長馬上說：喔，抱歉，3,650 億。
-
-一千億美元，就這樣在台上一句話加上去了。台灣一整年的中央政府總預算，大概也就這個數字上下。人家聊天的時候順口就加了。
-
-那買方出了什麼價？
-
-川普自己說了。他告訴這些企業：你們有兩年時間，之後關稅提高到 200%。
-
-所以出價是：不來，就罰你。
-
-這種買賣，在我們那個年代有另一個名字。但人家是盟友，所以叫貿易談判。
-
-更厲害的在後面
-
-一般人賣東西，是收錢的。
-
-今年 1 月的台美協議，台灣這邊除了企業去投資 2,500 億美元，政府還另外提供 2,500 億美元的信用保證。
-
-翻成白話：東西給你，搬運費我出，你付不出來我還幫你擔保。
-
-賣東西賣到倒貼，這已經不是賣，是嫁女兒。而且是聘金沒收到、嫁妝先送過去的那種。
-
-然後是買方的目標
-
-部長講得很清楚：川普上任的時候，美國用的最尖端晶片，不到 2% 在美國製造。現在的目標是 40%，然後 50%。
-
-請大家想一下這個數字的另一面。
-
-那些晶片本來在哪裡做？在台灣。
-
-美國自己做一半，意思是台灣少做那一半。我們天天掛在嘴上的護國神山、矽盾，邏輯是「全世界不能沒有台灣的晶片，所以不能不管台灣」。
-
-現在人家的計畫是：五成自己來。
-
-神山搬走一半，盾還剩多厚？這題留給當初說「台積電去美國是擴大影響力」的人回答。
-
-把話說公道
-
-第一，3,650 億是台上喊出來的數字。台積電事後對路透說，正式的承諾仍然是 2,650 億。
-
-第二，200% 的關稅目前沒有任何法律依據，是談判桌上的喊價。現行的晶片關稅是 25%，而且投資美國的公司可以抵減。
-
-第三，台積電是民營公司。政府可以說，這是企業自己的全球佈局，政府只是在關稅談判裡替它爭取條件。這個說法不是完全沒道理，不去，關稅那一刀是真的會砍下來。
-
-第四，最先進的製程目前還是在台灣。
-
-但這四點加起來，改變不了那句話。
-
-「確保台灣的中央政府讓這些人過來」。
-
-不是台灣的在野黨說的，不是對岸說的，不是我說的。是坐在談判桌另一邊、拿到東西的那個人說的。
-
-最後
-
-這幾年我們聽了很多次「抗中保台」。
-
-抗了半天，保住了什麼，我不確定。但送出去了什麼，現在有人幫我們列出來了，還附上金額。
-
-一切都是等價交換。我們付了半座神山和兩千五百億美元的擔保，換到了關稅少砍一點，和一句當眾的感謝。
-
-所以，真的，謝謝你。
-
-謝謝你賣台灣。更謝謝你買的人這麼老實。
-
-> 原文出處：[【謝謝你賣台灣！】](https://cofacts.tw/article/dj3mueg697lw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://share.google/HqNrEXoiKZdtYIZfC
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://share.google/HqNrEXoiKZdtYIZfC
-
-> 原文出處：[https://share.google/HqNrEXoiKZdtYIZfC](https://cofacts.tw/article/1zluiqtp4pygb)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.zentocrv.com
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.zentocrv.com
-
-> 原文出處：[https://www.zentocrv.com](https://cofacts.tw/article/2w5zgk95avyfe)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1A7XP7bNFU/?mibextid=wwXIfr
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1A7XP7bNFU/?mibextid=wwXIfr
-
-> 原文出處：[https://www.facebook.com/share/v/1A7XP7bNFU/?mibextid=wwXIfr](https://cofacts.tw/article/n8erxl8lif1q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.instagram.com/reel/DgpU1-XS3_x/?fqnt=OWtjbTUzNDZ4ZW42
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.instagram.com/reel/DgpU1-XS3_x/?fqnt=OWtjbTUzNDZ4ZW42
-
-> 原文出處：[https://www.instagram.com/reel/DgpU1-XS3_x/?fqnt=OWtjbTUzNDZ4ZW42](https://cofacts.tw/article/zyde3qus3s8q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 我問了移民署的工作人員他們說最好是要去登記，因為現在移民比較敏感，怕到時候查到近期購買了卻沒有登記，會重新審覈之前報備的
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-我問了移民署的工作人員他們說最好是要去登記，因為現在移民比較敏感，怕到時候查到近期購買了卻沒有登記，會重新審覈之前報備的
-
-> 原文出處：[我問了移民署的工作人員他們說最好是要去登記，因為現在移民比較敏感，怕到時候查到近期購買了卻沒有登記，會重新審覈之前報備的](https://cofacts.tw/article/127fkt2t21cvt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/stories/1331645050297957/UzpfSVNDOjE1NTAyMTU3NzgxNjk2NT…
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/stories/1331645050297957/UzpfSVNDOjE1NTAyMTU3NzgxNjk2NTQ=/?view_single=1&source=shared_permalink
-
-> 原文出處：[https://www.facebook.com/stories/1331645050297957/UzpfSVNDOjE1NTAyMTU3NzgxNjk2NT…](https://cofacts.tw/article/lst7oj5o5l5r)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://liff.line.me/1454987169-1WAXAP3K/v3/article/JPL0wn7?utm_source=lineshare
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://liff.line.me/1454987169-1WAXAP3K/v3/article/JPL0wn7?utm_source=lineshare
-
-> 原文出處：[https://liff.line.me/1454987169-1WAXAP3K/v3/article/JPL0wn7?utm_source=lineshare](https://cofacts.tw/article/zw7rulujc8tt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 大便為何「有的浮、有的沉？」　醫揭真相：5警訊要就醫
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-大便為何「有的浮、有的沉？」 醫揭真相：5警訊要就醫
-
-https://www.ettoday.net/news/20261207/3284500.htm?from=ettoday_app
-
-> 原文出處：[大便為何「有的浮、有的沉？」　醫揭真相：5警訊要就醫](https://cofacts.tw/article/2t96ixoy3zklx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.threads.com/share/BAvRp6-Bd5
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BAvRp6-Bd5
-
-> 原文出處：[https://www.threads.com/share/BAvRp6-Bd5](https://cofacts.tw/article/eoefoxs8wwb9)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 終於遠離美國左傾學界，有些事情終於可以自由地講，不用擔心被迫害。
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-終於遠離美國左傾學界，有些事情終於可以自由地講，不用擔心被迫害。
-
-華裔廚師梁傑財在感恩節前夕，於紐約地鐵被3個黑人青少年毆打致死，隨後數千人上街要求正義。當然，美國媒體並沒有像白人殺害黑人那樣大張旗鼓。
-
-為什麼在文化上黑人與白左那麼恨亞裔？因為亞洲人的存在，在美國認同政治的意義，是打破了有色人種與白人之間，一個敢勒索，一個甘願被勒索的恐怖平衡。
-
-美國的黑白認同政治，建立在奴隸制度與其遺緒的歷史上。現在的種族理論（Critical Race Theory）的核心假設，把先在黑人與其他有色人種，被鎖在美國下層的原因，歸咎於奴隸制度的遺緒。而接受這個說法的白左精神狀態，則是出於對於過往加害黑人的罪惡感，而無條件接受這個說法。順著這思路走下去，就是無止盡地對黑人補償、忽略黑人犯罪、與容忍黑人在社會上各種暴力與偏差行為。
-
-亞洲移民的出現，完全瓦解「黑人的困境是歧視於奴隸的遺緒」這種說法。歷史上黑人與亞裔都被歧視；黑人有奴隸制度與Jim Crow，亞裔有排華法案，限制移民，二戰期間甚至西岸日裔社群整個被搬進沙漠裡的集中營。
-
-但是亞洲人不同於黑人：他們尊重制度，並且努力工作。他們給美國的訊息是：「雖然艱難，但努力的最後會導向成功」；他們證明美國夢是真的，美國夢不只是一種變形的種族迫害。如今，亞洲人在大學考試當中碾壓所有人種，在今天也是美國收入最高的群體。他們在美國社會的人口佔約6.5-8.5%，但是佔了所有醫生與工程師各約20%的人口。
-
-反觀，今天美國的罪犯中，有高比例是黑人：黑人在美國人口佔13%，卻犯下超過一半的謀殺重罪。雖然不能明說，但任何留學生與旅人都知道，去美國要遠離黑人與黑人社區，以策安全。
-
-亞裔的成功，打破了「黑人之所以困苦是因為被歧視」這種論述，拆穿了種族理論的核心假設，超越了加害與受害心理。一瞬間他們成為了維護論述的眾矢之的，這也是為什麼那麼多人嫉妒與怨恨亞洲人的成功。我也認為這是為什麼梁傑財被黑人殺害，卻沒有得到該有關注，最根本原因。
-
-我們終究得承認，奠定一個群體成功與否的因素，是這個群體有沒有刻苦勤勉向上的文化，而不是歧視。
-
-照片是布魯克林大橋。
-
-https://www.facebook.com/share/1LQiMJfo1f/?mibextid=wwXIfr
-
-> 原文出處：[終於遠離美國左傾學界，有些事情終於可以自由地講，不用擔心被迫害。](https://cofacts.tw/article/a9ikco4znant)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://instagram.com/p/DgnHnDCtVgE/
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://instagram.com/p/DgnHnDCtVgE/
-
-> 原文出處：[https://instagram.com/p/DgnHnDCtVgE/](https://cofacts.tw/article/3l3g11t9ro5dw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://koyumi-tokyo.com/zh-tw/products/renaissance-cream?utm_source=Facebook&ut…
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://koyumi-tokyo.com/zh-tw/products/renaissance-cream?utm_source=Facebook&utm_medium=Broad%20TW%20%7C%20Purchase%20%7C%20renaissance-cream%20%7C%20LP&utm_campaign=Testing%20%C2%B7%20Cr%C3%A8me%20Renaissance%20%C2%B7%20TW&utm_content=FENNKO-TW-136%20%7C%20vid%C3%A9o%20%7C%20koriderm%20i07%20%7C%20VO%20TW&campaign_id=120249749911960046&ad_id=120249879378680046&utm_id=120249749911960046&utm_term=120249749972500046&fbclid=PAdGRzdgWDpC9leHRuA2FlbQEwAHBkb2YCYWRpZAGrNr_gSYyOc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn-NCh_hoinIIMxZFLaETSpeEJmCpdh6I__8tqRQtViYwNABdVw3vYYMG3IfU_aem_1SMakQP_lqTN-33Hw_XiKg
-
-> 原文出處：[https://koyumi-tokyo.com/zh-tw/products/renaissance-cream?utm_source=Facebook&ut…](https://cofacts.tw/article/3igxrjbsgyjz8)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

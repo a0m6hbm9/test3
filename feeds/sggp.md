@@ -96,6 +96,34 @@
 
 
 ---
+## 越南国会主席陈青敏和夫人开始对哈萨克斯坦共和国进行正式访问
+
+*2026-12-08*
+
+当地时间12月8日中午，越南国会主席陈青敏和夫人阮氏清娥率领的越南高级代表团已抵达哈萨克斯坦首都阿斯塔纳努尔苏丹·纳扎尔巴耶夫国际机场，开始应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达杰拜的邀请对哈萨克斯坦共和国进行正式访问。
+
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+> 原文出處：[越南国会主席陈青敏和夫人开始对哈萨克斯坦共和国进行正式访问](https://cn.sggp.org.vn/越南国会主席陈青敏和夫人开始对哈萨克斯坦共和国进行正式访问-post147422.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 捷克总理：越南青年将成为推动两国合作项目落地的重要力量
+
+*2026-12-08*
+
+据越通社报道，捷克总理安德烈·巴比什（Andrej Babiš）表示，越南青年，特别是河内国立大学的大学生将为推动两国合作项目落地发挥重要作用。捷克希望重启越南护理人员赴捷工作计划，进一步深化两国在医疗卫生、教育培训和人才交流等领域的合作。
+
+![泰国总理阿努廷抵达河内出席第十一届伊洛瓦底江—湄南河—湄公河经济合作战略峰会。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_28%2Fthai-pm-3295-6653.jpeg&q=75)
+
+泰国总理阿努廷抵达河内出席第十一届伊洛瓦底江—湄南河—湄公河经济合作战略峰会
+
+> 原文出處：[捷克总理：越南青年将成为推动两国合作项目落地的重要力量](https://cn.sggp.org.vn/捷克总理越南青年将成为推动两国合作项目落地的重要力量-post147416.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
 
 *2026-12-08*
@@ -138,20 +166,6 @@
 
 
 ---
-## 胡志明市人民议会2026年颁布238项决议
-
-*2026-12-08*
-
-截至2026年11月30日，胡志明市人民议会已举行8次会议，颁布238项决议；同时加强监督工作，创新民愿工作，并推行“数字人民议会”模式。
-
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
-
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
-
-> 原文出處：[胡志明市人民议会2026年颁布238项决议](https://cn.sggp.org.vn/胡志明市人民议会2026年颁布238项决议-post147397.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 胡志明市潮州义安会馆恭祝周仓将军宝诞
 
 *2026-12-08*
@@ -163,6 +177,90 @@
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[胡志明市潮州义安会馆恭祝周仓将军宝诞](https://cn.sggp.org.vn/胡志明市潮州义安会馆恭祝周仓将军宝诞-post147402.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 就黄仁勋复职 英伟达股东起诉董事会
+
+*2026-12-08*
+
+据中新社报道，近日，英伟达一名股东起诉公司董事会，指控英伟达董事会在黄仁勋及其婚外情曝光后，仍重新任命他出任首席执行官，违反董事信义义务。
+
+![世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_05%2Fimg-8367-3464-8825.png&q=75)
+
+世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员
+
+> 原文出處：[就黄仁勋复职 英伟达股东起诉董事会](https://cn.sggp.org.vn/就黄仁勋复职-英伟达股东起诉董事会-post147413.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 联合国首次通过武装冲突中医疗设施保护决议
+
+*2026-12-08*
+
+当地时间12月7日，联合国安理会通过第2840号《决议》，旨在加强武装冲突中对病人、医务人员和医疗设施的保护。
+
+![世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_05%2Fimg-8367-3464-8825.png&q=75)
+
+世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员
+
+> 原文出處：[联合国首次通过武装冲突中医疗设施保护决议](https://cn.sggp.org.vn/联合国首次通过武装冲突中医疗设施保护决议-post147414.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 外资净卖出近1.990万亿元，VN-Index大幅下跌
+
+*2026-12-08*
+
+由于大盘股遭遇抛售压力，市场一片红色，唯有KLB股票连续第四个交易日涨停。
+
+![11月2日上午，DatViet VAC Group Holdings股份公司在胡志明市证券交易所举行股票上市敲锣仪式。图：绒阮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_02%2Fkait9142-1-8887-621-6259-8330.jpeg&q=75)
+
+DatVietVAC正式在胡志明市证券交易所挂牌上市 市值逾6万1000亿元
+
+> 原文出處：[外资净卖出近1.990万亿元，VN-Index大幅下跌](https://cn.sggp.org.vn/外资净卖出近1990万亿元vn-index大幅下跌-post147419.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 特朗普总统称从未考虑邀请泽连斯基出席二十国集团峰会
+
+*2026-12-08*
+
+美国总统唐纳德·特朗普表示，他从未考虑邀请乌克兰总统弗拉基米尔·泽连斯基出席在迈阿密举行的二十国集团（G20）峰会。此番表态之际，基辅希望借助此次峰会推动结束与俄罗斯冲突的努力。
+
+![世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_05%2Fimg-8367-3464-8825.png&q=75)
+
+世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员
+
+> 原文出處：[特朗普总统称从未考虑邀请泽连斯基出席二十国集团峰会](https://cn.sggp.org.vn/特朗普总统称从未考虑邀请泽连斯基出席二十国集团峰会-post147415.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 油价连续第四个交易日下跌
+
+*2026-12-08*
+
+截至12月8日亚洲市场交易时段，世界油价连续第四个交易日下跌。显示供应改善的迹象压过了市场对霍尔木兹海峡运输中断的担忧。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[油价连续第四个交易日下跌](https://cn.sggp.org.vn/油价连续第四个交易日下跌-post147418.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 安江省：成立外务厅，旅游厅停止运作
+
+*2026-12-08*
+
+12月8日，在第十一届安江省人民议会第八次会议（专题会议）上，各位代表一致通过关于调整、健全安江省人委会所属专责机构的决议，新机构自2027年1月1日起正式运行。
+
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+> 原文出處：[安江省：成立外务厅，旅游厅停止运作](https://cn.sggp.org.vn/安江省成立外务厅旅游厅停止运作-post147412.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -191,6 +289,102 @@
 世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员
 
 > 原文出處：[梁杰财案两名嫌疑人被控谋杀 特朗普称嫌疑人必须付出“更大代价”](https://cn.sggp.org.vn/梁杰财案两名嫌疑人被控谋杀-特朗普称嫌疑人必须付出更大代价-post147410.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南出口发力冲刺2026年6000亿美元大关
+
+*2026-12-08*
+
+据2026年11月政府例行会议公布的数据显示，今年前11个月，越南累计出口额达5647亿美元。其中，11月FDI经济出口额达556亿美元，增长79%；内资经济出口额近100亿美元，增长17.5%。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[越南出口发力冲刺2026年6000亿美元大关](https://cn.sggp.org.vn/越南出口发力冲刺2026年6000亿美元大关-post147399.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
+
+*2026-12-08*
+
+12月8日上午，2026-2031年任期第十一届胡志明市人民议会举行第八次会议（2026年年终例会）开幕式，旨在全面审议和评估2026年经济社会发展任务执行成果，决定2027年的方向和重点任务，并审议、决定多项重要事项。
+
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+> 原文出處：[2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://cn.sggp.org.vn/2026-2031年任期第十一届胡志明市人民议会第八次会议开幕-post147394.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 鸣凤坊向贫困户移交“大团结”屋
+
+*2026-12-08*
+
+为改善贫困家庭居住条件，弘扬团结互助、扶危济困精神，胡志明市鸣凤坊越南祖国阵线委员会于12月6日上午举行“大团结”屋移交仪式，将修缮后的住房移交给贫困家庭吴氏莲花。鸣凤坊领导及茶山庆云南院住持周华邦应邀出席。
+
+![胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75)
+
+胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
+
+> 原文出處：[鸣凤坊向贫困户移交“大团结”屋](https://cn.sggp.org.vn/鸣凤坊向贫困户移交大团结屋-post147395.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 未来三天南部地区持续炎热天气
+
+*2026-12-08*
+
+据南部气象水文台12月8日上午发布的最新气象公报，在未来三天，引发降雨的低压槽逐步减弱，南部地区天气将逐渐转为少雨、白天强日照的晴热形态。
+
+![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
+
+预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
+
+> 原文出處：[未来三天南部地区持续炎热天气](https://cn.sggp.org.vn/未来三天南部地区持续炎热天气-post147386.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南-捷克战略伙伴关系
+
+*2026-12-08*
+
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+> 原文出處：[越南-捷克战略伙伴关系](https://cn.sggp.org.vn/越南-捷克战略伙伴关系-post147384.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南查鱼力争2027年出口额达24亿美元
+
+*2026-12-07*
+
+据越通社报道，越南查鱼产业提出2027年全国查鱼产量保持在约190万吨，并力争实现出口额达24亿美元的目标。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[越南查鱼力争2027年出口额达24亿美元](https://cn.sggp.org.vn/越南查鱼力争2027年出口额达24亿美元-post147376.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## Shark Thủy 被提议判处无期徒刑
+
+*2026-12-07*
+
+12月7日上午，对被告阮玉水（又称“Shark Thủy”）——Egroup教育集团股份公司、Egame投资与分销股份公司董事长兼总经理庭审结束审讯环节，并转入辩论。
+
+![涉案人员。岘港市公安厅供图](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75)
+
+AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
+
+> 原文出處：[Shark Thủy 被提议判处无期徒刑](https://cn.sggp.org.vn/shark-thuy-被提议判处无期徒刑-post147354.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -250,116 +444,6 @@
 
 
 ---
-## 越南出口发力冲刺2026年6000亿美元大关
-
-*2026-12-08*
-
-据2026年11月政府例行会议公布的数据显示，今年前11个月，越南累计出口额达5647亿美元。其中，11月FDI经济出口额达556亿美元，增长79%；内资经济出口额近100亿美元，增长17.5%。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[越南出口发力冲刺2026年6000亿美元大关](https://cn.sggp.org.vn/越南出口发力冲刺2026年6000亿美元大关-post147399.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 鸣凤坊向贫困户移交“大团结”屋
-
-*2026-12-08*
-
-为改善贫困家庭居住条件，弘扬团结互助、扶危济困精神，胡志明市鸣凤坊越南祖国阵线委员会于12月6日上午举行“大团结”屋移交仪式，将修缮后的住房移交给贫困家庭吴氏莲花。鸣凤坊领导及茶山庆云南院住持周华邦应邀出席。
-
-![胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75)
-
-胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
-
-> 原文出處：[鸣凤坊向贫困户移交“大团结”屋](https://cn.sggp.org.vn/鸣凤坊向贫困户移交大团结屋-post147395.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南查鱼力争2027年出口额达24亿美元
-
-*2026-12-07*
-
-据越通社报道，越南查鱼产业提出2027年全国查鱼产量保持在约190万吨，并力争实现出口额达24亿美元的目标。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[越南查鱼力争2027年出口额达24亿美元](https://cn.sggp.org.vn/越南查鱼力争2027年出口额达24亿美元-post147376.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南-捷克战略伙伴关系
-
-*2026-12-08*
-
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
-
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
-
-> 原文出處：[越南-捷克战略伙伴关系](https://cn.sggp.org.vn/越南-捷克战略伙伴关系-post147384.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## Shark Thủy 被提议判处无期徒刑
-
-*2026-12-07*
-
-12月7日上午，对被告阮玉水（又称“Shark Thủy”）——Egroup教育集团股份公司、Egame投资与分销股份公司董事长兼总经理庭审结束审讯环节，并转入辩论。
-
-![涉案人员。岘港市公安厅供图](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75)
-
-AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
-
-> 原文出處：[Shark Thủy 被提议判处无期徒刑](https://cn.sggp.org.vn/shark-thuy-被提议判处无期徒刑-post147354.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南成为韩国半导体供应链的重要据点
-
-*2026-12-07*
-
-韩国产业研究院（KIET）12月6日公布关于韩国与东盟成员国及印度之间半导体产业合作的研究报告显示，2025年韩国对越南的半导体出口额达246亿美元，占韩国半导体出口总额的14.2%。越南所占比重远高于马来西亚（2.9%）、印度（1.9%）和菲律宾（1.7%）。
-
-![加拿大音乐巨星迈克尔·布伯。Kiley Gray供图](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fmichaelbuble-photo-6491-1686.jpg&q=75)
-
-全球音乐巨星迈克尔·布伯雷将在2026年VinFuture奖颁奖典礼上带来特别演出
-
-> 原文出處：[越南成为韩国半导体供应链的重要据点](https://cn.sggp.org.vn/越南成为韩国半导体供应链的重要据点-post147343.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 穗城会馆赞助华人学生越文补习班
-
-*2026-12-07*
-
-12月7日上午，麦剑雄中学与穗城会馆配合举行2026-2027学年度华人学生越文补习班开课仪式。
-
-![胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75)
-
-胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
-
-> 原文出處：[穗城会馆赞助华人学生越文补习班](https://cn.sggp.org.vn/穗城会馆赞助华人学生越文补习班-post147341.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 热带低气压减弱并逐渐消散
-
-*2026-12-07*
-
-国家气象水文预报中心发布12月7日天气预报称，今天清晨，东海上的热带低气压已减弱为低压区，位于黄沙特区西北面海域。
-
-![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
-
-预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
-
-> 原文出處：[热带低气压减弱并逐渐消散](https://cn.sggp.org.vn/热带低气压减弱并逐渐消散-post147339.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 中国人民银行2026年11月增加黄金储备
 
 *2026-12-08*
@@ -371,76 +455,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
 
 > 原文出處：[中国人民银行2026年11月增加黄金储备](https://cn.sggp.org.vn/中国人民银行2026年11月增加黄金储备-post147389.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 2026年12月7日国际经济要闻
-
-*2026-12-08*
-
-2026年12月7日，国际经济领域有多项值得关注的消息。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[2026年12月7日国际经济要闻](https://cn.sggp.org.vn/2026年12月7日国际经济要闻-post147392.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 12月8日国际要闻：俄乌本周或交换逾千名战俘
-
-*2026-12-08*
-
-12月8日上午值得关注的国际动态包括：俄乌可能交换逾千名战俘、美国总统特朗普支持率保持稳定、英伟达（Nvidia）—微软—OpenAI组建人工智能联盟、《纽约时报》斥资收购电影社交平台Letterboxd、法国公布增加教育投资计划以及新加坡2027年房地产市场预测。
-
-![世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_05%2Fimg-8367-3464-8825.png&q=75)
-
-世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员
-
-> 原文出處：[12月8日国际要闻：俄乌本周或交换逾千名战俘](https://cn.sggp.org.vn/12月8日国际要闻俄乌本周或交换逾千名战俘-post147393.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 指尖墨香连古今，活字丹心铸春秋
-
-*2026-12-08*
-
-墨香流转千年，文字浸润人心。日前，文郎大学外语系中国语言专业师生开展了一场“印刷媒介与历史溯源”沉浸式教学实践。在陈志明老师指导下，青年学子不仅动手体验北宋活字印刷与世界最早纸币“交子”的制作流程，更追溯胡志明市本土革命新闻史，深情探寻华文《西贡解放日报》前身在战火岁月中的地下印刷传奇。
-
-![各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75)
-
-2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
-
-> 原文出處：[指尖墨香连古今，活字丹心铸春秋](https://cn.sggp.org.vn/指尖墨香连古今活字丹心铸春秋-post147388.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问
-
-*2026-12-08*
-
-12月8日，国会主席陈青敏及夫人阮氏清娥和越南高级代表团离开河内，启程对哈萨克斯坦和俄罗斯进行正式访问。并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
-
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
-
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
-
-> 原文出處：[越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问](https://cn.sggp.org.vn/越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问-post147390.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 2026年12月7日越南重点经济要闻
-
-*2026-12-08*
-
-2026年12月7日，越南经济领域涌现多项值得关注的重要资讯。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[2026年12月7日越南重点经济要闻](https://cn.sggp.org.vn/2026年12月7日越南重点经济要闻-post147391.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -542,6 +556,34 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+## 指尖墨香连古今，活字丹心铸春秋
+
+*2026-12-08*
+
+墨香流转千年，文字浸润人心。日前，文郎大学外语系中国语言专业师生开展了一场“印刷媒介与历史溯源”沉浸式教学实践。在陈志明老师指导下，青年学子不仅动手体验北宋活字印刷与世界最早纸币“交子”的制作流程，更追溯胡志明市本土革命新闻史，深情探寻华文《西贡解放日报》前身在战火岁月中的地下印刷传奇。
+
+![各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75)
+
+2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
+
+> 原文出處：[指尖墨香连古今，活字丹心铸春秋](https://cn.sggp.org.vn/指尖墨香连古今活字丹心铸春秋-post147388.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 穗城会馆赞助华人学生越文补习班
+
+*2026-12-07*
+
+12月7日上午，麦剑雄中学与穗城会馆配合举行2026-2027学年度华人学生越文补习班开课仪式。
+
+![胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75)
+
+胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
+
+> 原文出處：[穗城会馆赞助华人学生越文补习班](https://cn.sggp.org.vn/穗城会馆赞助华人学生越文补习班-post147341.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 中文系华人传统文化体验日
 
 *2026-12-06*
@@ -637,6 +679,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
 
 > 原文出處：[公安部救援队已抵达15名被困人员所在区域](https://cn.sggp.org.vn/公安部救援队已抵达15名被困人员所在区域-post140085.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南成为韩国半导体供应链的重要据点
+
+*2026-12-07*
+
+韩国产业研究院（KIET）12月6日公布关于韩国与东盟成员国及印度之间半导体产业合作的研究报告显示，2025年韩国对越南的半导体出口额达246亿美元，占韩国半导体出口总额的14.2%。越南所占比重远高于马来西亚（2.9%）、印度（1.9%）和菲律宾（1.7%）。
+
+![加拿大音乐巨星迈克尔·布伯。Kiley Gray供图](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fmichaelbuble-photo-6491-1686.jpg&q=75)
+
+全球音乐巨星迈克尔·布伯雷将在2026年VinFuture奖颁奖典礼上带来特别演出
+
+> 原文出處：[越南成为韩国半导体供应链的重要据点](https://cn.sggp.org.vn/越南成为韩国半导体供应链的重要据点-post147343.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

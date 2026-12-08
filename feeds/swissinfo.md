@@ -1,3 +1,69 @@
+## 德国萨克森安哈特邦长选举　极右「另类选择党」可望首度执政
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92505595.jpg%3Fver%3D515accdb&q=75)
+
+（法新社马德堡8日电） 德国极右翼另类选择党期盼今天首度组成政府，让36岁候选人席格蒙德出任萨克森安哈特邦（Saxony-Anhalt）邦长。这个位于德国东部、幅员不大的邦，过去曾在共产政权统治之下。
+
+法新社导，另类选择党（AfD）若成功执政，将打破第二次世界大战后的禁忌，成为德国自1945年以来首个极右派政府。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+另类选择党3个月前赢得邦议会选举，但以些微差距未能取得过半席次。另类选择党候选人席格蒙德（Ulrich Siegmund）希望争取其他政党少数几名议员支持，助他登上邦长之位。
+
+德国总理梅尔茨（Friedrich Merz）一直竭力阻止旗下保守派基民盟（CDU）的邦议员倒戈，在不记名投票中支持反移民的另类选择党。
+
+这道已维持逾10年、旨在阻挡另类选择党的「防火墙」一旦出现任何缺口，都将严重动摇梅尔茨与中间偏左社民党（SPD）在联邦层级组成的脆弱联合政府。
+
+德国国内情报机关将另类选择党的萨克森安哈特邦党部列为「右翼极端主义」组织，部分党员曾加入如今已遭查禁的新纳粹团体。
+
+由于席格蒙德外型上镜，经常笑容满面，在社群媒体上拥有大批追随者。他对这类指控嗤之以鼻，坚称另类选择党是一股爱国的保守力量。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[德国萨克森安哈特邦长选举　极右「另类选择党」可望首度执政](https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e8%90%a8%e5%85%8b%e6%a3%ae%e5%ae%89%e5%93%88%e7%89%b9%e9%82%a6%e9%95%bf%e9%80%89%e4%b8%be%e3%80%80%e6%9e%81%e5%8f%b3%e3%80%8c%e5%8f%a6%e7%b1%bb%e9%80%89%e6%8b%a9%e5%85%9a%e3%80%8d%e5%8f%af%e6%9c%9b%e9%a6%96%e5%ba%a6%e6%89%a7%e6%94%bf/92505608)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 川普拟动用TikTok和解金99亿元　在华府建造仿凯旋门巨型拱门
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92504966.jpg%3Fver%3Df7f67fe8&q=75)
+
+（法新社华盛顿7日电） 美国官员今天表示，总统川普计划动用政府与TikTok达成的3亿美元（约新台币99亿元）庭外和解金，作为在华府兴建1座巨型拱门的经费。
+
+法新社报导，今年8月TikTok同意向美国联邦政府支付这笔款项，就遭控非法搜集儿童个人资料一案达成和解。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+曾是房地产开发商的川普（Donald Trump）正在美国首都推动多项兴建与整修工程，而根据「纽约时报」（The New York Times）报导，他计划动用这笔和解金来建造他构想以法国巴黎的凯旋门（Arc de Triomphe）为蓝本的1座纪念碑。
+
+这座被称为「川普门」（Arc de Trump）的建筑，是80岁的川普在他第2、也是最后1个总统任期内，试图在华府留下个人印记的最新行动。
+
+身为共和党籍亿万富豪的川普一再坚称，他的建设计画不会花纳税人一毛钱，经费将由私人捐款和他本人支付。
+
+然而，1名白宫官员接受法新社询问相关媒体报导时回覆说：「这笔资金的使用方式已经过司法部详尽审查，确认符合法律规定。」美国副总统范斯（JD Vance）与司法部长布兰希（Todd Blanche）随后也为动用TikTok和解金兴建这座拱门辩护。
+
+范斯在白宫对媒体记者表示：「依照和解协议，我们思考如何让这笔归于美国纳税人的钱用来造福美国人民。而…川普总统很久以来有个感觉，…美国是世界上最强大的国家，但我们的首都却有些破旧。」
+
+之前担任川普私人律师的布兰希则说，质疑司法部是否有权将这笔资金转用于兴建这座新拱门，是「荒谬的」。「（政府和解金）有时会拨给行政部门内的特定机关，有时会付给被害人，都视情况而定。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[川普拟动用TikTok和解金99亿元　在华府建造仿凯旋门巨型拱门](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e6%8b%9f%e5%8a%a8%e7%94%a8tiktok%e5%92%8c%e8%a7%a3%e9%87%9199%e4%ba%bf%e5%85%83%e3%80%80%e5%9c%a8%e5%8d%8e%e5%ba%9c%e5%bb%ba%e9%80%a0%e4%bb%bf%e5%87%af%e6%97%8b%e9%97%a8%e5%b7%a8%e5%9e%8b%e6%8b%b1%e9%97%a8/92504979)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 全球亿万富豪“比以往任何时候都更富有”
 
 *2026-12-08*
@@ -180,8 +246,6 @@
 
 这名男子在雪梨中央商业区（Central Business District）被捕。法院文件显示，他被控蓄意进行外国干预，以及明知而支持外国情报机构等2项罪名，在澳洲最重可分别判处20年与15年徒刑。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 警方表示，这名男子是会计师且具澳洲公民身分。法院文件显示，这名住在雪梨的男子沈伊森（Yixen Shen，音译）将于明天出庭应讯。
 
 澳洲联邦警署（Australian Federal Police）副署长席瑞克（Hilda Sirec）告诉记者，这名男子涉嫌搜集「支持香港民主运动人士、高阶宗教领袖、澳洲高层公职人员及其他政府官员」的公开来源情报。
@@ -252,8 +316,6 @@
 
 大陪审团也针对这起攻击中国移民厨师梁杰财的案件，以谋杀罪名起诉另一名17岁少年。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 事件发生在11月25日，根据当天拍摄的影片，42岁的梁杰财当时正下班搭地铁返回布鲁克林区（Brooklyn）住处，在车厢内遭到3名青少年找碴。
 
 法庭审理时指出，他逃到月台后，仍有两名男性攻击者紧追在后并对他「拳打、脚踢、猛踩」。
@@ -283,8 +345,6 @@
 （法新社华盛顿7日电） 美国国家广播公司新闻网（NBC News）披露，用来汇款给全球各地美国人员的支付工具两周前遭骇客入侵。消息曝光后，美国国务院今天证实发生资安外泄事件。
 
 国务院发言人在给法新社的声明中表示，当局「发现潜在的不当活动」，且「国务院已主动采取行动保护敏感资讯」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 声明补充道：「国务院正透过迅速识别并修补漏洞、加强监控与系统区隔，积极提升整体技术生态系统的资安防护态势。」
 
@@ -353,8 +413,6 @@
 （法新社雪梨7日电） 澳洲财政部长查默斯（Jim Chalmers）今天表示，他已对稀土矿商北方矿业（Northern Minerals）4名国际投资人提起法院诉讼，指控他们未遵守外国投资法。
 
 查默斯曾命令这些涉中资投资人，包括香港英德公司（Hong Kong Ying Tak Limited）、Real International Resources Limited、Qogir Trading & Service Co. Limited与 Chuanyou Cong（音译：丛川友），在7月前将所持北方矿业股份出售「予非其关联方人士」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 他在声明中表示：「在澳洲的外国投资人必须遵守澳洲法律。」
 
@@ -1349,29 +1407,3 @@
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
 > 原文出處：[教宗良十四世吁援助加萨水患灾民　重申实现乌克兰和平](https://www.swissinfo.ch/chi/%e6%95%99%e5%ae%97%e8%89%af%e5%8d%81%e5%9b%9b%e4%b8%96%e5%90%81%e6%8f%b4%e5%8a%a9%e5%8a%a0%e8%90%a8%e6%b0%b4%e6%82%a3%e7%81%be%e6%b0%91%e3%80%80%e9%87%8d%e7%94%b3%e5%ae%9e%e7%8e%b0%e4%b9%8c%e5%85%8b%e5%85%b0%e5%92%8c%e5%b9%b3/92495386)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 以色列：哈玛斯武装部门首脑遭击毙
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494886.jpg%3Fver%3Dc9c799a9&q=75)
-
-（法新社耶路撒冷6日电） 以色列总理今天表示，以军夜间空袭加萨，击毙哈玛斯（Hamas）武装部门首脑斯贝。
-
-法新社报导，以色列总理办公室指出，斯贝（Nafez Sbeih）在这次攻击中丧生，他曾策划攻击「以色列平民及军人」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-斯贝是哈玛斯在加萨卡萨姆旅（Al-Qassam Brigades）的首脑。与哈玛斯关系密切的消息人士证实他已丧命。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[以色列：哈玛斯武装部门首脑遭击毙](https://www.swissinfo.ch/chi/%e4%bb%a5%e8%89%b2%e5%88%97%ef%bc%9a%e5%93%88%e7%8e%9b%e6%96%af%e6%ad%a6%e8%a3%85%e9%83%a8%e9%97%a8%e9%a6%96%e8%84%91%e9%81%ad%e5%87%bb%e6%af%99/92494899)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

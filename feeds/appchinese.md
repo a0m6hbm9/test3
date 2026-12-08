@@ -72,6 +72,10 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 
 活动期间，一名孔子学院学生演唱了一首中文歌曲。学生们还引用《论语》中的名言，并在纸上写下感谢中国的句子，包括：“有朋自远方来，不亦乐乎？”以及“三人行，必有我师焉”，以此感谢中国帮助巴基斯坦打开太空探索的大门，并表达对中国这位良师益友的感激之情。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75)
@@ -83,10 +87,6 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fcpec.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-03-at-10.08.15-PM-1536x864-1.jpeg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
 
 > 原文出處：[巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升](https://chinese.app.com.pk/2026/12/07/35660/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
@@ -110,6 +110,14 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 
 巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
+
+巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
+
+巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
 
 中国外交部亚洲司司长会见巴基斯坦驻华大使Ali Asad Gilani
@@ -130,14 +138,6 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 
 2026年人民文化节展现巴基斯坦文化多样性人民音乐之夜令观众陶醉
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
-
-大使：中巴联合航天任务标志着双边战略合作的历史性里程碑
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
-
-总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
-
 > 原文出處：[巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼](https://chinese.app.com.pk/2026/12/07/35658/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 
 
@@ -155,6 +155,14 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义
 
 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75)
+
+巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75)
+
+巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-06-164203.png&q=75)
 
@@ -175,14 +183,6 @@ Shen Minjuan表示，中方愿继续深化与巴基斯坦在航天及其他领�
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-03-at-10.08.15-PM-1536x864-1.jpeg&q=75)
 
 2026年人民文化节展现巴基斯坦文化多样性人民音乐之夜令观众陶醉
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75)
-
-大使：中巴联合航天任务标志着双边战略合作的历史性里程碑
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP68-011226PM-Moscow-768x612-1.jpg&q=75)
-
-总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
 
 > 原文出處：[巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺](https://chinese.app.com.pk/2026/12/07/35654/)｜授權：版權屬巴基斯坦聯合通訊社（APP）所有
 

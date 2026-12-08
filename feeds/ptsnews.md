@@ -1,3 +1,791 @@
+## 異鄉田埂上的堅韌身影：越南女性撐起台南白河的農村日常 ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+"在台南白河的田野間，一群來自越南的女性，每天頂著陽光、彎身耕作，在陌生的土地上用雙手維持生計，也為台灣農村注入不可或缺的勞動力量。她們種植秋葵、辣椒、番茄與小黃瓜，白河當地的老農說，如果沒有這些新住民，當地的農業無法維持下去。來自越南、在台工作多年的白領移工蘇明軍，很早就注意到這些存在於田野中的同鄉身影。他拿起相機，以越南女性在白河的農耕生活為主軸，透過Hoang、Ut與Tinh三位女性的生命經
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304247%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+"在台南白河的田野間，一群來自越南的女性，每天頂著陽光、彎身耕作，在陌生的土地上用雙手維持生計，也為台灣農村注入不可或缺的勞動力量。她們種植秋葵、辣椒、番茄與小黃瓜，白河當地的老農說，如果沒有這些新住民，當地的農業無法維持下去。
+
+來自越南、在台工作多年的白領移工蘇明軍，很早就注意到這些存在於田野中的同鄉身影。他拿起相機，以越南女性在白河的農耕生活為主軸，透過Hoang、Ut與Tinh三位女性的生命經驗，呈現她們在異鄉工作的辛勞、與韌性，也凸顯出台灣農業缺工的困境。
+
+其中，Hoang女士的故事尤其令人動容。她曾在工作中遭遇工傷，身體承受傷痛，卻仍肩負起一家四口的生活重擔。從受傷前的辛勤耕作，到面對意外後的生活挑戰，她的經歷不僅是一名女性農業工作者的生命縮影，也映照出許多移居女性在異鄉承擔家庭責任、努力求生的共同處境。
+
+鏡頭也走進Ut與Tinh的日常，記錄她們在秋葵、辣椒、番茄及小黃瓜田間的工作身影，並透過台灣蓮花農戶的在地觀點，呈現越南女性與白河農業社區之間的互動與連結。
+
+她們來到台灣，或許最初只是為了尋找一份工作、支撐遠方的家庭，然而，隨著日復一日的耕耘，她們早已成為地方農業生產與社區生活的一部分。
+
+這不只是一群越南女性的工作紀錄，更是一段關於勞動、尊嚴、責任與土地情感的故事。透過蘇明軍的鏡頭，我們看見那些長年被忽略的身影，也重新思考：誰在默默支撐台灣農村？而這片土地，又如何因為她們的付出，成為另一個值得扎根的家園？"
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304245%2Fphoto.jpg&q=75)
+
+"Những "bóng hồng" gốc Việt giữ nhịp mùa vụ trên cánh đồng Bạch Hà, Đài Nam Giữa nắng gió trên những cánh đồng ở Bạch Hà, thành phố Đài Nam, những người phụ nữ gốc Việt vẫn ngày ngày cần mẫn lao động, bám đất mưu sinh nơi xứ người, góp phần duy trì nhịp sản xuất của nông nghiệp địa phương. Từ những luống đậu bắp, ớt, cà chua đến giàn dưa leo, đôi bàn tay của họ âm thầm vun trồng, thu hoạch, trở thành một phần quan trọng nhưng ít được nhắc đến trong bức tranh nông thôn Đài Loan.
+
+Xuất phát từ sự đồng cảm và mong muốn ghi lại những đóng góp thầm lặng ấy, tác giả Tô Minh Quân đã thực hiện phóng sự về cuộc sống của ba nhân vật: chị Hoàng, chị Út và chị Tình. Qua những câu chuyện đời thường, tác phẩm khắc họa chân thực những nhọc nhằn, nghị lực và sự bền bỉ của phụ nữ nhập cư, đồng thời phản ánh bài toán thiếu hụt nhân lực đang đặt ra nhiều thách thức cho ngành nông nghiệp Đài Loan.
+
+Để lại nhiều xúc động là câu chuyện của chị Hoàng. Từng gặp tai nạn lao động và phải chịu đựng những di chứng kéo dài, chị vẫn gắng gượng vượt qua đau đớn để tiếp tục làm việc, gánh vác kinh tế gia đình. Từ những ngày miệt mài trên đồng ruộng đến hành trình đứng dậy sau biến cố, câu chuyện của chị là lát cắt chân thực về những khó khăn và sức mạnh nội tại của người phụ nữ Việt nơi đất khách.
+
+Bên cạnh đó, ống kính của Tô Minh Quân còn theo chân chị Út và chị Tình trong nhịp lao động thường nhật trên những luống rau màu. Những câu chuyện của họ được đan xen với góc nhìn từ các hộ trồng sen địa phương, qua đó cho thấy sự gắn bó và giao thoa giữa lao động nhập cư Việt Nam với cộng đồng nông nghiệp bản xứ.
+
+Ban đầu, họ đến Đài Loan với mong muốn kiếm sống, cải thiện kinh tế và chăm lo cho gia đình nơi quê nhà. Nhưng qua năm tháng gắn bó với đồng ruộng, những người phụ nữ ấy không chỉ góp sức vào hoạt động sản xuất nông nghiệp mà còn dần trở thành một phần của cộng đồng địa phương.
+
+Không dừng lại ở việc ghi lại công việc đồng áng, phóng sự còn tôn vinh giá trị lao động, phẩm giá và nghị lực của những người phụ nữ nhập cư. Bằng cách đưa những phận người vốn ít được chú ý đến gần hơn với công chúng, tác phẩm mở ra góc nhìn sâu sắc về những đóng góp thầm lặng đang góp phần duy trì sức sống của nông thôn Đài Loan, đồng thời đặt ra suy ngẫm về hành trình để một vùng đất xa lạ dần trở thành quê hương thứ hai."
+
+> 原文出處：[異鄉田埂上的堅韌身影：越南女性撐起台南白河的農村日常 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839147)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 每年3次免費心理諮商擴大對象 明年起適用年齡擬下修至12歲 ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+總統府今（8）日宣布，現行提供15至45歲民眾、每人每年3次免費心理諮商的「心理健康支持方案」，將於明（2027）年起擴大適用年齡至12歲，以納入國中階段孩童的心理困擾與支持需求。此外，幼兒專責醫師照護年齡，也將由3歲延伸至6歲。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304239%2Fconversions%2FJzgOpA2ucoWRGewAusiWykwfSqWiUf0Ot0jKQ4GL-cover_lg.webp&q=75)
+
+總統府今日召開「健康台灣推動委員會第9次委員會議」，並宣布自明年起投入4.3億元，將現行提供15至45歲民眾， 每人每年3次免費心理諮商服務 ，擴大下修適用年齡至12歲。
+
+衛福部表示，考量國中階段學生的自殺通報反映其心理困擾與支持需求，未來將推動3項配套措施，包括強化高風險個案在健保醫療、學生輔導及社安網絡單位間之轉銜；訂定兒少心理諮商知情同意能力評估指引；持續拓展通訊心理諮商合作機構，並改善偏遠地區醫療機構的服務條件。
+
+衛福部常務次長莊人祥指出，自2024年8月起至今（2026）年10月為止，心理健康支持方案服務總人數達7.1萬人，其中15至17歲者有3383人、占比4.7%；數據顯示，民眾諮商後幸福感提升、心理困擾降低，還有7成高風險兒少個案在諮商後，順利銜接健保精神醫療。
+
+此外，明年7月起， 幼兒專責醫師 照護年齡也將由3歲延伸至6歲， 由專責醫師為孩童提供「個人化健康管理」服務 ，包辦視力保健、口腔健康、肥胖防治與兒童發展篩檢等連續性照護與預防保健，並銜接婦產科，及早建立兒童健康管理。
+
+> 原文出處：[每年3次免費心理諮商擴大對象 明年起適用年齡擬下修至12歲 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839146)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 美眾議院公布輝達法務長183頁證詞 與黃仁勳說法差異一次看 ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+輝達執行長黃仁勳因婚外情引發國安風波後，輝達法務長泰特2日赴美國眾議院閉門作證，美國聯邦眾議院7日公布183頁完整逐字稿，其中有多段內容與輝達執行長黃仁勳的證詞有所出入，包含輝達何時停止向Megaspeed出售晶片、Megaspeed是否轉運晶片至中國，以及黃仁勳是否攜帶個人裝置前往中國等。黃仁勳與泰特證詞主要差異點有哪些？
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304237%2Fconversions%2FheviCzLIMgixhAKBOdGbRCqPWwI86tz0tVB4XlCx-cover_lg.webp&q=75)
+
+輝達執行長黃仁勳因婚外情引發國安風波，美國聯邦眾議院於1日及2日分別以閉門方式詢問黃仁勳及輝達法務長泰特（Tim Teter），並於7日公布共183頁泰特的完整 證詞逐字稿 ，其中多項細節與黃仁勳的說法出現落差。而黃仁勳則預計於11日再度接受眾議院情報委員會閉門詢問。
+
+美國媒體CNBC 報導，黃仁勳1日被問到輝達何時決定停止向Megaspeed出售晶片時表示，自己「直到後來才知道，事實上是過了相當久才知道」（I didn’t know until later, quite a bit later, in fact.），並稱自己不記得輝達將Megaspeed列入禁止銷售名單的確切原因，「沒有人問過我」。
+
+不過，泰特2日作證時卻答覆，2025年10月Megaspeed拒絕讓輝達進入馬來西亞的設施查核後，他親自下令停止向該公司銷售晶片，且「立刻」通知黃仁勳，「我告訴他（黃仁勳）應該這麼做，他也接受了」，並強調黃仁勳「完全沒有反對」。
+
+外媒報導指出，黃仁勳先前曾表示，輝達的出口管制合規工作，最終是由法務長負責。
+
+但泰特對此表示，出口管制工作是由「整個團隊與公司共同努力」，不過他在後續的證詞中也承認，負責合規的部門確實隸屬於他主管的法務團隊。
+
+根據CNBC報導，黃仁勳曾在1日閉門作證時表示，據他所知，Megaspeed並未轉運輝達晶片，不過3日的聽證會上，黃仁勳改口表示，自己確實認為有搭載輝達晶片的電腦流入中國。
+
+泰特的證詞則指出，輝達對Megaspeed的查核確實未發現違規轉運證據，但他也坦承當時團隊並未實際查驗每一顆GPU，因此無法排除晶片遭小規模或事後轉運的可能性。
+
+BBC報導 指出，黃仁勳在自己的證詞中承認，曾在前往中國時攜帶個人設備。對此泰特表示，自己上次前往中國時，使用的是向公司借用的另一支手機，「我不知道黃仁勳當時是怎麼想的」，並稱據自己經驗所知，輝達工程師前往中國時「都相當謹慎」。
+
+泰特證詞中也提及，根據輝達規定，前往中國的員工，應攜帶公司提供的智慧型手機和筆記型電腦等設備，而非日常使用的個人裝置，以確保公司業務資訊安全。
+
+> 原文出處：[美眾議院公布輝達法務長183頁證詞 與黃仁勳說法差異一次看 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839145)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Lương thuyền viên tuyển từ nước ngoài chưa tới 20.000 Đài tệ/tháng ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+Ngay trước thềm cuộc họp "thẩm định mức lương tối thiểu cho thuyền viên nước ngoài" do Sở Ngư nghiệp Đài Loan tổ chức diễn ra vào hôm nay, Công đoàn Lao động Nghề cá huyện Bình Đông đã tổ chức họp báo, chỉ trích mức lương tối thiểu của lao động nước ngoài trên tàu cá viễn dương, hiện chỉ là 570 USD/tháng, tức là chưa đến 20.000 Đài tệ, đáng chú ý trong cuộc họp thẩm định lần này, phía người lao động chỉ có một đại diện, khiến quyền lợi của thuyền viên không được bảo đảm.
+
+Hô vang khẩu hiệu "Tự do cho lao động nghề cá" bằng tiếng Indonesia, Công đoàn Lao động Nghề cá huyện Bình Đông cùng các đoàn thể dân sự đã tổ chức họp báo yêu cầu áp dụng mức lương công bằng cho lao động đánh bắt cá xa bờ. Chia sẻ về thực trạng khắc nghiệt trên biển, một thuyền viên Indonesia cho biết mỗi chuyến đi biển buộc họ phải xa gia đình ít nhất hai năm, giờ giấc làm việc bấp bênh, và đối mặt nhiều rủi ro nghề nghiệp. Không ít người trở về phải mang trên mình đầy thương tật và bệnh tật, nhưng chỉ nhận được mức lương 570 USD (tương đương khoảng 18.000 Đài tệ) mỗi tháng.
+
+==Anh Slamet // Thành viên Công đoàn Lao động Nghề cá huyện Bình Đông== Nếu một lao động nghề cá làm việc 12 tiếng một ngày thì tính ra khoảng 50 Đài tệ mỗi giờ. Nếu anh ta làm việc 20 tiếng một ngày thì lương theo giờ chỉ còn 30 Đài tệ.
+
+Với cường độ làm việc lên tới 20 tiếng mỗi ngày nhưng lương chỉ 30 Đài tệ/giờ, nam thuyền viên chất vấn liệu người lao động Đài Loan có thể chấp nhận mức thu nhập như vậy hay không? Tổng thư ký công đoàn cũng nêu rõ, căn cứ theo Hiệp định Thương mại Mỹ và Đài Loan ký kết vào tháng 2 năm nay, lao động đánh bắt cá xa bờ phải được hưởng quyền lợi bảo vệ tương đương lao động bản địa trong vòng 3 năm tới. Thế nhưng, Kế hoạch Hành động Nghề cá và Nhân quyền giai đoạn hai công bố vào tháng trước lại hoàn toàn vắng bóng lộ trình cụ thể để đưa cam kết này vào thực tế.
+
+==Tổng thư ký Achmad Mudzakir // Công đoàn Lao động Nghề cá huyện Bình Đông== Mỗi năm điều chỉnh tăng 20 USD (khoảng 600 Đài tệ) thì đến năm 2029 tiền lương của chúng tôi cũng chỉ đạt khoảng 20.000 Đài tệ.
+
+Tại cuộc họp bàn về mức lương tối thiểu cho lao động nghề cá diễn ra vào ngày 8, ông Mudzakir đề xuất lộ trình tăng lương bắt đầu từ năm 2027 và hướng tới mức tối thiểu 30.900 Đài tệ trước năm 2029. Tuy nhiên, trong tổng số 15 ủy viên tham gia hội đồng lần này, lẽ ra phải có 4 đại diện phía người lao động nhưng thực tế chỉ có duy nhất ông Mudzakir đứng ra bảo vệ tiếng nói cho nhóm lao động này.
+
+==Tổng thư ký Dương Thư Vĩ // Hiệp hội Mặt trận Lao động Đài Loan== Lẽ ra họ phải được hưởng chế độ tốt hơn mức bảo đảm điều kiện lao động tối thiểu của Đài Loan, tức là phải cao hơn quy định về mức lương tối thiểu hiện hành.
+
+Các đoàn thể dân sự nhận định Luật Lương tối thiểu đã được thông qua, nên việc Sở Ngư nghiệp tự lập riêng cuộc họp "Thẩm định mức lương tối thiểu" là đi ngược lại luật gốc và cần bị xem là vô hiệu.
+
+> 原文出處：[Lương thuyền viên tuyển từ nước ngoài chưa tới 20.000 Đài tệ/tháng ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839144)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Khảo sát: 15% lao động xây dựng thường uống đồ chứa cồn ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+Theo khảo sát mới nhất, khoảng 15% lao động ngành xây dựng có thói quen uống các loại nước tăng lực như Whisbih và Paolita B, trong đó hơn một nửa thường uống ngay trong giờ làm việc. Tuy nhiên, các sản phẩm này chứa cả cồn và caffeine, sử dụng lâu dài có thể gây nghiện, thậm chí đe dọa an toàn lao động, giới Y tế kiến nghị người lao động tại công trường nên được kiểm tra nồng độ cồn trước khi vào ca làm việc.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304242%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Do đặc thù công việc nặng nhọc và tiêu hao nhiều thể lực, nên không ít lao động tại các công trường thường dùng các loại nước tăng lực có chứa cồn để bổ sung năng lượng và duy trì sự tỉnh táo. Tuy nhiên, các bác sĩ cảnh báo các loại đồ uống này chứa cả cồn lẫn caffeine; nếu lạm dụng không chỉ gây hại cho sức khỏe, dễ gây nghiện, mà còn tiềm ẩn nguy cơ mất an toàn lao động.
+
+==Bác sĩ Diệp Khải Bân // Khoa Tâm thần, Bệnh viện Đa khoa Lục Hải Không quân== Là bởi vì trạng thái hưng phấn của bạn bị đẩy lên cao, khi tinh thần hưng phấn như vậy mà đi khuân vác những vật nặng hoặc làm những công việc nguy hiểm thì có thể sẽ dẫn đến các vấn đề về an toàn trong công việc.
+
+Nhằm đánh giá thực trạng sử dụng, Bệnh viện Đại học Quốc lập Đài Loan chi nhánh Tân Trúc đã tiến hành khảo sát 379 lao động xây dựng quốc tịch Đài Loan từ 18 tuổi trở lên trong năm 2025. Kết quả cho thấy 14,5% thường xuyên dùng thức uống tăng lực "có chứa cồn"; khoảng một nửa trong số này, uống ít nhất 1 chai mỗi tuần và có 8 người uống từ 5 chai trở lên mỗi tuần. Đáng chú ý, 54% thường uống ngay trong giờ làm việc và gần 60% có thói quen pha chung với nước ngọt có gas. Trước thực tế này, giới y khoa đề xuất áp dụng quy định kiểm tra nồng độ cồn bắt buộc trước ca làm đối với lao động ở các môi trường đặc thù tương tự phi công hay tài xế xe khách, không cho phép vào công trường nếu vượt ngưỡng quy định.
+
+==Chủ tịch Giản Văn Nghi // Hiệp hội Giám sát Công trường Xây dựng Trung Hoa Dân Quốc== Chúng tôi tán thành việc phải có biện pháp kiểm soát về việc kiểm soát này, các quy định pháp luật liên quan nên do cơ quan an toàn lao động thực thi thì sẽ phù hợp hơn và công ty lập dự toán ngân sách chuyên trách để triển khai.
+
+Về 2 sản phẩm Paolyta B và Whisbih, Sở Quản lý Thực phẩm và Dược phẩm nhấn mạnh, đây không phải là loại thức uống giải khát mà thuộc danh mục thuốc chỉ định, chỉ được phép bán tại nhà thuốc. Thời gian tới, sẽ triệu tập cuộc họp liên bộ ngành để thảo luận các biện pháp quản lý và chính sách hỗ trợ đồng bộ.
+
+Bộ Lao động nhấn mạnh, theo Quy định an toàn lao động khi làm việc trên cao hiện hành, người sử dụng lao động không được phép bố trí người đang say rượu hoặc có biểu hiện say rượu làm việc trên cao; trường hợp vi phạm có thể bị phạt tối đa lên tới 3 triệu Đài tệ.
+
+> 原文出處：[Khảo sát: 15% lao động xây dựng thường uống đồ chứa cồn ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839143)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Thêm ca nhiễm sởi nhập cảnh từ Việt Nam, nguy cơ sốt xuất huyết cao ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+Khi du lịch nước ngoài dịp cuối năm, người dân cần đặc biệt lưu ý. Hôm nay, Đài Loan ghi nhận thêm một ca sởi ngoại nhập từ Việt Nam, với 120 người tiếp xúc đang được theo dõi. Ngoài ra, thời tiết mùa đông ấm do hiện tượng El Niño cũng khiến nguy cơ bùng phát sốt xuất huyết trong nước vẫn hiện hữu.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304241%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Một người đàn ông ngoài 30 tuổi ở miền Trung Đài Loan mắc bệnh sởi sau chuyến đi Việt Nam. Tám ngày sau khi về nước, người này xuất hiện triệu chứng sốt, ho, tiêu chảy, dù đã ba lần đi khám nhưng mãi đến khi phát ban ở mặt, ngực và lưng mới được chẩn đoán mắc sởi. Từ đầu năm đến nay, Đài Loan ghi nhận 12 ca mắc sởi, trong đó 9 ca nhiễm từ nước ngoài, chủ yếu từ Việt Nam, Indonesia, Thái Lan và Malaysia. Ngành y tế khuyến cáo phụ nữ mang thai và trẻ dưới một tuổi tránh đến những vùng có dịch. Bên cạnh đó, nguy cơ sốt xuất huyết cũng cần được cảnh giác. Hiện vẫn còn hai ổ dịch trong nước đang được theo dõi. Cùng với hiện tượng El Niño tiếp diễn, khiến nguy cơ lây lan trong cộng đồng có thể gia tăng.
+
+> 原文出處：[Thêm ca nhiễm sởi nhập cảnh từ Việt Nam, nguy cơ sốt xuất huyết cao ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839142)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## FBI điều tra Alice Huang về nghi vấn hoạt động cho Trung Quốc ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+Giám đốc điều hành Nvidia ông Jensen Huang, dự kiến ngày 10/12 sẽ tiếp tục ra điều trần kín trước Quốc hội Mỹ, về việc ngăn chặn các dòng chip thuộc diện kiểm soát xuất khẩu lọt vào Trung Quốc, và việc truy tìm chip bị chuyển qua nước thứ ba. Trong khi đó, FBI cũng mở rộng điều tra bà Alice Huang, người được cho là có quan hệ ngoài hôn nhân với ông Jensen Huang, về nghi vấn hoạt động tình báo cho Trung Quốc.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304240%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Ngày 10/12, Giám đốc điều hành NVIDIA Jensen Huang sẽ tham dự phiên điều trần kín của Ủy ban Tình báo Hạ viện Mỹ; trọng tâm chất vấn tiếp tục tập trung vào cơ chế ngăn chặn chip thuộc diện kiểm soát xuất khẩu rò rỉ vào Trung Quốc, cũng như mức độ chủ động truy vết các vụ trung chuyển trái phép vào Trung Quốc của tập đoàn này.
+
+Hiện cả hai đảng tại Quốc hội Mỹ đang cùng lúc siết chặt giám sát việc quản lý chip tiên tiến: một mặt đưa quy định bắt buộc theo dõi đường đi của chip cao cấp vào Đạo luật Ủy quyền Quốc phòng thường niên, mặt khác chuẩn bị rà soát lại quyền hạn và trách nhiệm kiểm soát xuất khẩu của Bộ Thương mại.
+
+Phạm vi cuộc điều tra an ninh quốc gia tiếp tục được mở rộng khi giới chức tình báo cấp cao xác nhận Cục Điều tra Liên bang (FBI) đã khởi động điều tra hình sự đối với bà Alice Huang, người có quan hệ tình cảm ngoài luồng với ông Jensen Huang và cũng từng giữ vị trí lãnh đạo cấp cao tại trung tâm dữ liệu của công ty Megaspeed ở Singapore, nhằm làm rõ nghi vấn vi phạm luật đăng ký đại diện cho nước ngoài (FARA - yêu cầu cá nhân đại diện cho lợi ích nước ngoài phải đăng ký và công khai với Bộ Tư pháp Mỹ).
+
+==Tổng thống Mỹ Donald Trump== (Mỹ có biết hiện giờ Alice Huang đang ở đâu không?) Không, tôi không nghĩ vậy Có lẽ họ biết, ý tôi là tôi phải hỏi cơ quan tình báo họ biết rất nhiều.
+
+Theo thông tin từ tờ The New York Times, Giám đốc CIA gần đây cũng lần đầu lên tiếng về vụ việc liên quan đến NVIDIA; ông gián tiếp xác nhận Alice Huang có liên hệ với Bộ An ninh Quốc gia Trung Quốc, đồng thời ủng hộ mở rộng điều tra công tác an ninh thông tin của NVIDIA.
+
+Bên cạnh đó, bí mật công nghệ cao của Đài Loan cũng bị rò rỉ sang Trung Quốc. Một người đàn ông họ Tống bị cáo buộc đánh cắp hơn 5,39 triệu dữ liệu cơ mật cốt lõi từ hai công ty cũ là CO-TECH và TUC (Taiwan Union Technology Corporation), sau đó đầu quân cho doanh nghiệp Cửu Giang Đức Phúc (Jiujang Defu) tại Trung Quốc, để đổi lấy mức đãi ngộ cao cùng tiền thưởng nghiên cứu và phát triển. Ước tính từ cơ quan công tố cho thấy sự cố rò rỉ có thể gây thiệt hại cho hai doanh nghiệp Đài Loan hơn 4 tỷ Đài tệ trong 3 năm tới. Vụ việc đã được khởi tố theo Luật Bí mật Kinh doanh với mức án đề nghị là 9 năm tù.
+
+> 原文出處：[FBI điều tra Alice Huang về nghi vấn hoạt động cho Trung Quốc ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839141)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Cao Hùng: mùi lạ ban đêm, xác định do 3 loài cây ven đường ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+Gần đây, Cục Bảo vệ môi trường Cao Hùng liên tục nhận được phản ánh về mùi lạ xuất hiện ban đêm tại các quận Feng-shan và Ling-ya. Tuy nhiên, kết quả kiểm tra không phát hiện chỉ số ô nhiễm bất thường. Qua kiểm tra, nguyên nhân được xác định là do một số cây ven đường vào mùa ra hoa hoặc rụng quả khi mùa đông đến, phát sinh mùi đặc trưng.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304238%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Nhân viên Cục Bảo vệ môi trường Cao Hùng dùng thiết bị kiểm tra tại các khu vực cây xanh trong công viên nhưng không phát hiện bất thường về khí CO hay hợp chất hữu cơ dễ bay hơi. Tuy nhiên, thời gian gần đây người dân sống gần công viên và các tuyến đường có hàng cây xanh liên tục phản ánh xuất hiện mùi lạ, đặc biệt rõ vào ban đêm. Qua tìm hiểu, nguyên nhân được xác định là do cây xanh ven đường. Trong đó, cây hoa sữa khi bước vào mùa ra hoa đầu đông thường tỏa ra mùi hơi giống mùi xác thối. Cây sơn lãm lá to cũng có hiện tượng tương tự khi ra hoa. Riêng cây phúc mộc lại phát ra mùi đặc trưng khi quả chín, rụng xuống và bị phân hủy.
+
+> 原文出處：[Cao Hùng: mùi lạ ban đêm, xác định do 3 loài cây ven đường ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839140)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 雪霸國家公園揭最新生態監測 台灣黑熊、山羌紀錄顯著增加 ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+雪霸國家公園管理處公布最新陸域野生動物監測成果，包含觀霧、雪見等地區的野生動物相對豐富度，均較20年前顯著增加，如台灣長鬃山羊增加6倍、山羌增15倍，台灣黑熊也穩定現蹤。此外，雪管處自2022年起架設58處紅外線自動相機，5年來也已累積逾120萬張照片，展現出長期生態保育成效。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304218%2Fconversions%2F8zTGtol7Os4QQ6AFu30R3VkivzKLUda8p2Q5d0Pt-cover_lg.webp&q=75)
+
+雪霸國家公園管理處（雪管處）近期公布雪霸陸域野生動物最新監測成果，根據2025年監測資料顯示，在觀霧、雪見等地區共有10種野生動物相對豐富度，較20年前大幅提升，包含台灣野山羊（長鬃山羊）豐富度上升6倍、山羌增15倍、台灣水鹿增9倍，另外台灣黑熊紀錄樣點也持續增加。
+
+此外，為掌握野生動物族群的長期動態，雪管處自2022年起於觀霧、雪見及武陵等三大地區，共架設58個紅外線自動相機樣點，5年來已累積超過120萬張照片，以及約6萬5000筆影片檔案。
+
+若進一步將這5年的監測數據與過去20年（2004年起）的調查資料對比，園區內的多數中大型哺乳動物與地棲型鳥類，不僅分布範圍擴張，族群相對豐富度也顯著上升，展現出長期的生態保育成效。
+
+![雪霸國家公園在觀霧、雪見及武陵三大地區架設58處紅外線自動相機進行觀測。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304223%2Fconversions%2F01M9AENBD8HCZ49W4NTJWAJ519-webp.webp&q=75)
+
+水鹿、長鬃山羊與野豬等10種物種相對豐富度均大幅提升，其中山羌的出現頻度指數（OI值）從2004年的4.18，大幅躍升至2025年的60.54，成長近15倍；2017年才首次在當地被記錄到的水鹿，OI值亦從0.08增加至0.71，成長近9倍。
+
+指特定物種在單位時間內被自動相機記錄到的次數，OI值越高，代表該物種在當地的出沒程度、豐富度越高。
+
+![觀霧地區拍攝到的台灣野豬身影。（圖／雪管處）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304220%2Fconversions%2F01M9AEESS1CJK1H0DWVJ1P6B9B-webp.webp&q=75)
+
+雪見地區在2025年3月首度拍攝到水鹿出沒，增添當地物種新紀錄；過去僅零星出現的台灣黑熊，也自2023年起轉為穩定現蹤。其他多數物種數量也都呈現上升狀態，包含山羌OI值成長約7倍、長鬃山羊上升6倍、野豬上升3.3倍、白鼻心上升4.6倍與台灣獼猴7.3倍，另外黃喉貂則由0提升至0.73。
+
+![雪見地區拍到長鬃山羊（圖／雪管處）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304221%2Fconversions%2F01M9AEESZP0DQRH7ZABNBTVPND-webp.webp&q=75)
+
+武陵地區的物種紀錄包含，食蟹獴及黃喉貂均於2020年起開始有現身紀錄，但其餘多數物種OI值在2022至2026年間均呈現年間波動，進一步比較2008至2024年與2019至2026年2個區間，多數物種OI值均無顯著升降趨勢。
+
+雪管處林文和處長表示，未來將持續推動園區長期生態監測，累積更完整的科學資料，作為保育管理與因應環境變遷的重要依據。
+
+![觀霧地區拍攝到山羌互相理毛畫面。（圖／雪管處）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304222%2Fconversions%2F01M9AEET4EWRD59H72FGTP5RB0-webp.webp&q=75)
+
+> 原文出處：[雪霸國家公園揭最新生態監測 台灣黑熊、山羌紀錄顯著增加 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839139)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## แรงงานประมงต่างชาติเงินเดือนไม่ถึง 20,000 TWD ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+วันนี้ (8 ธ.ค. 69) กรมประมงไต้หวันจะจัดการประชุมพิจารณาค่าจ้างขั้นต่ำสำหรับแรงงานประมงต่างชาติ ด้านสหภาพแรงงานประมงผิงตงได้จัดแถลงข่าวก่อนการประชุม โดยชี้ว่าปัจจุบันแรงงานประมงต่างชาติมีเงินเดือนขั้นต่ำเพียง 570 ดอลลาร์สหรัฐ หรือไม่ถึง 20,000 เหรียญไต้หวัน อีกทั้งคณะกรรมการพิจารณาค่าจ้างขั้นต่ำฯ ชุดนี้ ยังมีตัวแทนฝ่ายแรงงานเพียงคนเดียว ทำให้แรงงานประมงต่างชาติเสียเปรียบและเสียผลประโยชน์
+
+เสียงตะโกนเรียกร้อง “อิสรภาพให้แรงงานประมง” เป็นภาษาอินโดนีเซีย ดังขึ้นขณะสหภาพแรงงานประมงผิงตงเดินทางมาสมทบองค์กรภาคประชาชนในกรุงไทเปเรียกร้องค่าจ้างที่เป็นธรรมให้แรงงานประมงน้ำลึก แรงงานชาวอินโดนีเซียรายนี้เผยว่า ทุกครั้งที่ต้องจากครอบครัวอย่างน้อย 2 ปี ชั่วโมงทำงานกลางทะเลไม่แน่นอน อีกทั้งมีความเสี่ยงสูง บางคนกลับเข้าฝั่งพร้อมอาการเจ็บป่วย แต่กลับได้รับค่าจ้างเพียงเดือนละ 570 เหรียญสหรัฐ หรือประมาณ 18,000 เหรียญไต้หวัน
+
+==Slamet//สมาชิกสหภาพแรงงานประมงผิงตง (FOSPI-PMFU)== ถ้าแรงงานประมงทำงานวันละ 12 ชั่วโมง จะได้ค่าจ้างประมาณชั่วโมงละ 50 เหรียญไต้หวัน แต่ถ้าทำงานวันละ 20 ชั่วโมง ค่าจ้างจะเหลือเพียงชั่วโมงละ 30 เหรียญไต้หวัน
+
+สหภาพฯตั้งคำถามว่า จะมีแรงงานไต้หวันคนใดยอมทำงานวันละ 20 ชั่วโมง แต่ได้ค่าจ้างเพียงชั่วโมงละ 30 เหรียญไต้หวันบ้าง ขณะที่เลขาธิการสหภาพฯ ระบุว่า ตามข้อตกลงการค้าต่างตอบแทนไต้หวัน-สหรัฐฯ ที่ลงนามเมื่อเดือนกุมภาพันธ์ (2569) แรงงานประมงน้ำลึกต้องได้รับความคุ้มครองเทียบเท่าแรงงานไต้หวันภายใน 3 ปี แต่แผนปฏิบัติการด้านการประมงและสิทธิมนุษยชนระยะที่ 2 ที่ประกาศเมื่อเดือนที่แล้ว กลับไม่มีแนวทางที่ชัดเจนในการบรรลุเป้าหมายดังกล่าว
+
+==Achmad Mudzakir//เลขาธิการสหภาพแรงงานประมงผิงตง (FOSPI-PMFU)== หากขึ้นค่าจ้างปีละ 20 เหรียญสหรัฐ (ประมาณ 600 เหรียญไต้หวัน) พอถึงปี 2029 เงินเดือนของพวกเรา ก็ยังอยู่ที่ประมาณ 20,000 เหรียญไต้หวันเท่านั้น
+
+วันนี้ (8 ธ.ค. 69) นายอาห์เหม็ด มุดซากีร์ (Achmad Mudzakir) แกนนำนักเคลื่อนไหวด้านสิทธิแรงงานต่างชาติในไต้หวัน ได้เข้าร่วมประชุมพิจารณาค่าจ้างขั้นต่ำแรงงานประมง โดยเรียกร้องให้ปรับขึ้นค่าจ้างอย่างเป็นรูปธรรมตั้งแต่ปีหน้า และเพิ่มเป็นอย่างน้อย 30,900 เหรียญไต้หวันก่อนปี 2572 อย่างไรก็ตาม คณะกรรมการพิจารณาค่าจ้างทั้ง 15 คน ควรมีตัวแทนฝ่ายแรงงาน 4 คน แต่กลับมีนาย มุดซากีร์ เป็นตัวแทนฝ่ายแรงงานเพียงคนเดียว
+
+==หยางซูเหว่ย//เลขาธิการสมาคมแนวร่วมแรงงานไต้หวัน== มาตรฐานการคุ้มครองแรงงานก็ควรสูงกว่า มาตรฐานขั้นต่ำที่ไต้หวันกำหนดไว้ กล่าวคือ ควรให้สิทธิประโยชน์สูงกว่า ที่ระบบค่าจ้างขั้นต่ำกำหนดไว้
+
+องค์กรภาคประชาชนมองว่า ไต้หวันได้ผ่านกฎหมายค่าจ้างขั้นต่ำแล้ว การที่กรมประมงจัดตั้งคณะกรรมการพิจารณาค่าจ้างขั้นต่ำขึ้นมาแยกต่างหาก จึงขัดต่อกฎหมายแม่บทและไม่ควรมีผลบังคับใช้
+
+> 原文出處：[แรงงานประมงต่างชาติเงินเดือนไม่ถึง 20,000 TWD ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839138)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## ผลสำรวจ: แรงงานก่อสร้าง 15% ดื่มเครื่องดื่มแอลกอฮอล์เป็นประจำ ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+ผลสำรวจล่าสุดพบว่าแรงงานก่อสร้างราว 15% ติดการดื่มเครื่องดื่มชูกำลัง อาทิ Paolyta-B และ WHISBIH โดยกว่าครึ่งมักดื่มระหว่างทำงาน แต่เนื่องจากเครื่องดื่มเหล่านี้มีส่วนผสมของแอลกอฮอล์และคาเฟอีน หากดื่มต่อเนื่องเป็นเวลานานอาจเสพติดและเกิดอุบัติเหตุขณะทำงานได้ แพทย์จึงแนะนำให้มีการตรวจวัดแอลกอฮอล์ก่อนเข้างาน
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304235%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+แรงงานก่อสร้างต้องใช้แรงกายอย่างหนัก บางคนจึงนิยมดื่มเครื่องดื่มชูกำลังผสมแอลกอฮอล์เพื่อให้รู้สึกตื่นตัวและมีแรงทำงาน อย่างไรก็ตาม แพทย์เตือนว่า ผลิตภัณฑ์เหล่านี้มีทั้งแอลกอฮอล์และคาเฟอีน หากดื่มเป็นเวลานานหรือดื่มมากเกินไป ไม่เพียงส่งผลเสียต่อสุขภาพ แต่ยังเสี่ยงต่อการเสพติดและอาจก่อให้เกิดอุบัติเหตุในการทำงานด้วย
+
+==นพ.เย่ฉี่ปิน//จิตแพทย์โรงพยาบาลTri-Service General Hospital== เพราะเครื่องดื่มไปกระตุ้นอารมณ์ให้ตื่นตัวมากขึ้น เมื่ออยู่ในภาวะเช่นนี้แล้วไปยกของหนัก หรือทำงานที่มีความเสี่ยง ก็อาจก่อให้เกิดปัญหาด้านความปลอดภัยในการทำงาน
+
+ผลสำรวจของโรงพยาบาลมหาวิทยาลัยแห่งชาติไต้หวัน สาขาซินจู๋ เมื่อปี 2568 ในกลุ่มแรงงานก่อสร้างชาวไต้หวันอายุ 18 ปีขึ้นไป จำนวน 379 คน พบว่า 14.5% ดื่มเครื่องดื่มชูกำลังผสมแอลกอฮอล์เป็นประจำ ในจำนวนนี้ครึ่งหนึ่งดื่มอย่างน้อยสัปดาห์ละ 1 ขวด และมี 8 คนดื่มตั้งแต่ 5 ขวดขึ้นไปต่อสัปดาห์ ขณะที่ 54% มักดื่มระหว่างทำงาน และเกือบ 60% นิยมผสมกับน้ำอัดลม แพทย์จึงแนะให้ตรวจวัดแอลกอฮอล์ในกลุ่มแรงงานที่ทำงานเสี่ยงก่อนเริ่มงาน เช่นเดียวกับนักบินและพนักงานขับรถโดยสาร หากพบแอลกอฮอล์เกินเกณฑ์ ห้ามเข้าพื้นที่ทำงาน
+
+==เจี่ยนเหวินอี๋//นายกสมาคมผู้ควบคุมงานก่อสร้างไต้หวัน== เราเห็นด้วยว่าต้องมีมาตรการควบคุม ส่วนการบังคับใช้กฎหมายที่เกี่ยวข้อง ควรให้หน่วยงานด้านความปลอดภัยในการทำงานเป็นผู้รับผิดชอบ และให้บริษัทจัดสรรงบประมาณสำหรับดำเนินการโดยเฉพาะ
+
+ด้านสำนักงานอาหารและยาไต้หวันเผยว่า เป่าลี่ต๋า บี (Paolyta B) และ เหวยซื่อปี่ (Whisbih) จัดเป็นยาที่ต้องใช้ตามคำแนะนำของบุคลากรทางการแพทย์ และจำหน่ายได้เฉพาะในร้านขายยา ซึ่งเร็ว ๆ นี้จะมีการประชุมร่วมกับหน่วยงานที่เกี่ยวข้อง เพื่อหารือมาตรการควบคุมและแนวทางรองรับ
+
+กระทรวงแรงงานไต้หวันย้ำว่า กฎหมายห้ามนายจ้างให้แรงงานที่มีอาการหรือเข้าข่ายมึนเมาจากแอลกอฮอล์ปฏิบัติงานบนที่สูง หากฝ่าฝืนมีโทษปรับสูงสุด 3 ล้านเหรียญไต้หวัน
+
+> 原文出處：[ผลสำรวจ: แรงงานก่อสร้าง 15% ดื่มเครื่องดื่มแอลกอฮอล์เป็นประจำ ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839137)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## พบผู้ป่วยโรคหัดจากเวียดนามเพิ่ม 1 ราย เตือนระวังคลัสเตอร์ไข้เลือดออก ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+ผู้ที่วางแผนไปเที่ยวต่างประเทศช่วงปลายปีต้องเพิ่มความระมัดระวัง วันนี้ (8 ธ.ค. 69) กรมควบคุมโรคไต้หวันแถลงยืนยันพบผู้ป่วยโรคหัดที่ติดเชื้อจากต่างประเทศเพิ่มอีก 1 ราย โดยผู้ป่วยรายนี้มีประวัติเดินทางไปเวียดนาม เจ้าหน้าที่เร่งติดตามผู้สัมผัสใกล้ชิด 120 คน ขณะเดียวกัน ยังเตือนให้เฝ้าระวังโรคไข้เลือดออกอย่างใกล้ชิด เนื่องจากฤดูหนาวปีนี้อากาศอุ่นกว่าปกติจากปรากฏการณ์เอลนีโญ ซึ่งเสี่ยงเกิดการระบาดเป็นกลุ่มก้อน
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304233%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+ชายวัย 30 ปีเศษในภาคกลาง เดินทางไปเวียดนามเมื่อช่วงกลางเดือนพฤศจิกายน หลังกลับไต้หวันได้ 8 วันเริ่มมีไข้ ไอ และท้องเสีย เข้าพบแพทย์ถึง 3 ครั้ง จนมีผื่นขึ้นบริเวณใบหน้า หน้าอก และแผ่นหลัง จึงได้รับการยืนยันว่าป่วยเป็นโรคหัด ปัจจุบันทั่วไต้หวันมียอดผู้ป่วยสะสมรวม 12 ราย ในจำนวนนี้เป็นผู้ติดเชื้อจากต่างประเทศ 9 ราย โดยมีประวัติเดินทางมาจากเวียดนาม อินโดนีเซีย ไทย และมาเลเซีย ทั้งนี้ กลุ่มเสี่ยงอย่างหญิงตั้งครรภ์และทารกอายุน้อยกว่า 1 ปี ควรหลีกเลี่ยงการเดินทางไปยังพื้นที่ที่มีการระบาด นอกจากนี้ยังต้องเฝ้าระวังโรคไข้เลือดออกอย่างใกล้ชิด เนื่องจากยังมี 2 คลัสเตอร์ในประเทศที่อยู่ในช่วงเฝ้าระวัง ประกอบกับปรากฏการณ์เอลนีโญ ซึ่งอาจเพิ่มความเสี่ยงต่อการแพร่ระบาดในชุมชน
+
+> 原文出處：[พบผู้ป่วยโรคหัดจากเวียดนามเพิ่ม 1 ราย เตือนระวังคลัสเตอร์ไข้เลือดออก ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839136)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## FBI ขยายการสอบสวน Alice Huang ปมพัวพันหน่วยข่าวกรองจีน ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+เจนเซน หวง ซีอีโอ Nvidia มีกำหนดเข้าชี้แจงต่อรัฐสภาสหรัฐฯ อีกครั้งวันที่ 10 ธันวาคมนี้ ท่ามกลางการจับตาเรื่องมาตรการสกัดชิปไม่ให้หลุดไปจีนและการตรวจสอบการลักลอบส่งต่อชิป ขณะเดียวกัน FBI อยู่ระหว่างการสอบสวน อลิซ หวง หญิงที่มีความสัมพันธ์นอกสมรสกับเจนเซน หวง ว่ามีความเกี่ยวพันกับหน่วยข่าวกรองจีนหรือไม่
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304234%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+ในวันที่ 10 ธันวาคม (2569) Jensen Huang ซีอีโอ Nvidia เตรียมเข้าร่วมการประชุมลับกับคณะกรรมาธิการข่าวกรองสภาผู้แทนราษฎรสหรัฐฯ โดยประเด็นหลักยังคงอยู่ที่มาตรการป้องกันชิปที่ถูกควบคุมการส่งออกหลุดไปยังจีน และการติดตามตรวจสอบการส่งต่อชิปผ่านประเทศที่สาม
+
+ปัจจุบันสมาชิกสภาคองเกรสกำลังเพิ่มความเข้มงวดในการกำกับดูแล โดยผลักดันมาตรการบังคับติดตามเส้นทางชิปขั้นสูงผ่านร่างกฎหมายงบประมาณกลาโหมประจำปี พร้อมเตรียมทบทวนอำนาจหน้าที่ของกระทรวงพาณิชย์ในการควบคุมการส่งออก
+
+เจ้าหน้าที่ข่าวกรองระดับสูงยืนยันว่า FBI ได้เปิดการสอบสวนคดีอาญา Alice Huang อดีตผู้บริหาร Megaspeed (บริษัทศูนย์ข้อมูลในสิงคโปร์) ซึ่งมีข่าวความสัมพันธ์นอกสมรสกับ Jensen Huang เพื่อตรวจสอบว่าเข้าข่ายละเมิดกฎหมาย 2 ฉบับ รวมถึงกฎหมายว่าด้วยการขึ้นทะเบียนตัวแทนต่างชาติหรือไม่
+
+==โดนัลด์ ทรัมป์//ประธานาธิบดีสหรัฐฯ== (สหรัฐฯ ทราบไหมว่าตอนนี้ Alice Huang อยู่ที่ไหน) ไม่ ผมคิดว่าไม่ทราบ แต่พวกเขาอาจจะรู้ คือว่า ผมต้องถามหน่วยข่าวกรองดู พวกเขารู้อะไรเยอะมาก
+
+หนังสือพิมพ์ The New York Times รายงานว่า John Ratcliffe ผู้อำนวยการสำนักข่าวกรองกลางสหรัฐฯ (CIA) ได้กล่าวถึงกรณี Nvidia เป็นครั้งแรกเมื่อไม่นานมานี้ โดยยืนยันทางอ้อมว่า Alice Huang มีความเชื่อมโยงกับกระทรวงความมั่นคงแห่งชาติจีน พร้อมสนับสนุนให้ขยายการตรวจสอบมาตรการรักษาความปลอดภัยของข้อมูลของ Nvidia
+
+ไต้หวันก็เผชิญปัญหาข้อมูลลับด้านเทคโนโลยีรั่วไหลไปยังจีนเช่นกัน โดยนายซ่งถูกกล่าวหาว่าขโมยข้อมูลลับกว่า 5.39 ล้านรายการจากอดีตนายจ้าง 2 บริษัท ได้แก่ Co-Tech และ Taiwan Union Technology ก่อนย้ายไปเป็นหัวหน้านักวิทยาศาสตร์ของบริษัทจิ่วเจียงเต๋อฝู (九江德福)ในจีน แลกกับค่าตอบแทนสูง อัยการประเมินว่าทั้งสองบริษัทอาจสูญเสียกว่า 4,000 ล้านเหรียญไต้หวันในช่วง 3 ปีข้างหน้า ล่าสุดสั่งฟ้องฐานละเมิดกฎหมายความลับทางการค้า พร้อมขอให้ศาลลงโทษจำคุก 9 ปี
+
+> 原文出處：[FBI ขยายการสอบสวน Alice Huang ปมพัวพันหน่วยข่าวกรองจีน ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839135)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## ชาวบ้านในเกาสงได้กลิ่นเหม็นตอนค่ำ พบต้นตอมาจากต้นไม้ริมทาง ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+ช่วงนี้กองอนุรักษ์สิ่งแวดล้อมนครเกาสงได้รับแจ้งจากชาวบ้านในเขตเฟิ่งซานและเขตหลิงหย่าบ่อยครั้งว่าได้กลิ่นไม่พึงประสงค์ในช่วงค่ำ เมื่อสืบหาสาเหตุจึงพบว่าเกิดจากต้นไม้ริมทางที่ส่งกลิ่นเฉพาะตัวตอนออกดอกหรือผลร่วงเมื่อเข้าฤดูหนาว
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304231%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+เจ้าหน้าที่กองอนุรักษ์สิ่งแวดล้อมลงพื้นที่ตรวจวัดคุณภาพอากาศในสวนสาธารณะนครเกาสง ไม่พบก๊าซคาร์บอนมอนอกไซด์หรือสารระเหยผิดปกติ แต่ช่วงนี้ชาวบ้านที่อยู่ใกล้สวนสาธารณะหรือต้นไม้ริมถนนต่างบ่นว่าได้กลิ่นไม่พึงประสงค์ โดยเฉพาะช่วงหัวค่ำ เมื่อสืบหาสาเหตุจึงพบว่ากลิ่นเหล่านี้มาจากต้นไม้ริมทาง ทั้งต้นพญาสัตบรรณที่มักส่งกลิ่นเน่าอ่อนๆ ตอนออกดอกช่วงเข้าฤดูหนาว ต้นต้าเย่ซานหลั่น (ไม้พื้นเมืองของไต้หวัน) ที่ส่งกลิ่นช่วงออกดอกเช่นกัน รวมถึงต้นพะวาที่มีกลิ่นเฉพาะตัวตอนผลสุกหรือร่วงหล่นและเน่าเปื่อย
+
+> 原文出處：[ชาวบ้านในเกาสงได้กลิ่นเหม็นตอนค่ำ พบต้นตอมาจากต้นไม้ริมทาง ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839134)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Perikanan lepas pantai Taiwan rekrut ABK migran, diupah tak sampai NT$20 ribu ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+Administrasi Perikanan (FA) hari ini menggelar rapat peninjauan upah minimum awak kapal asing yang direkrut di luar Taiwan. Sebelumnya, FOSPI-PMFU menggelar konferensi pers memprotes upah bulanan minimum awak kapal laut lepas yang hanya US$570 atau di bawah NT$20 ribu. Mereka juga menyoroti ketimpangan representasi karena pihak pekerja hanya diwakili satu orang dalam kelompok peninjau.
+
+Lewat slogan "Kebebasan bagi ABK" dalam bahasa Indonesia, Forum Silaturahmi Pelaut Indonesia (FOSPI) yang berada di bawah naungan Serikat ABK Migran Kabupaten Pingtung (PMFU) bertolak ke wilayah utara dan bergabung dengan ormas sipil untuk menuntut upah rasional bagi ABK sektor industri perikanan lepas pantai. Seorang ABK Indonesia menuturkan, ia harus berpisah dari keluarganya selama minimal dua tahun untuk melakukan pekerjaan berisiko tinggi dengan durasi tak menentu. Ada yang bahkan melaut di saat sakit namun hanya diupah US$570/bulan atau sekitar NT$18.000.
+
+Dengan jam kerja 20 per hari yang berarti upah NT$30 per jam, ABK sangsi di Taiwan ada yang sanggup menerima kondisi serupa. Sekjen serikat menunjukkan, berdasarkan kesepakatan perdagangan resiprokal Taiwan-AS pada Februari lalu, pekerja sektor perikanan lepas pantai berhak mendapatkan perlindungan ketenagakerjaan selama tiga tahun, setara dengan pekerja Taiwan. Namun, fase kedua Program HAM dan Industri Perikanan yang dirilis bulan lalu tidak menjabarkan cara merealisasikan target tersebut.
+
+Mudzakir akan menghadiri rapat tanggal 8 untuk membahas masalah upah minimum. Ia mendesak agar upah dinaikkan per 2027 hingga mencapai minimal NT$30.900 pada 2029. Namum, dalam rapat beranggotakan 15 orang tersebut, pihak ABK yang seharusnya diwakili oleh empat pekerja malah cuma diwakili oleh Mudzakir seorang diri.
+
+==Yang Shu-wei// Sekjen Taiwan Labor Front== Kondisinya seharusnya lebih baik daripada Standar minimum perlindungan tenaga kerja di Taiwan Dengan kata lain, standarnya harus lebih tinggi dari Ketentuan yang diatur dalam sistem upah minimum
+
+Ormas menilai, UU Upah Minimum telah disahkan. Oleh karena itu, rapat kelompok peninjau upah minimum oleh Administrasi Perikanan (FA) bertentangan dengan undang-undang induk, sehingga seharusnya dinyatakan tidak sah.
+
+> 原文出處：[Perikanan lepas pantai Taiwan rekrut ABK migran, diupah tak sampai NT$20 ribu ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839133)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Survei: 15% pekerja konstruksi terbiasa mengonsumsi minuman energi beralkohol ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+Survei terbaru menemukan, sekitar 15% pekerja konstrusi terbiasa mengonsumsi minuman penambah stamina seperti Paolyta-B dan Whisbih, lebih dari separuh bahkan meminumnya saat jam kerja. Namun, kandungan alkohol dan kafein di dalamnya dapat memicu ketergantungan jangka panjang serta membahayakan keselamatan kerja. Kalangan medis pun menyarankan agar pekerja konstruksi menjalani tes alkohol sebelum mulai bertugas.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304227%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Rutinitas yang menguras tenaga mendorong sebagian pekerja konstruksi untuk beralih ke minuman energi beralkohol untuk menjaga vitalitas dan kondisi prima. Namun, pakar medis memperingatkan, produk semacam ini mengandung alkohol dan kafein, konsumsi berlebihan dalam jangka panjang bukan cuma dapat membahayakan kesehatan, namun juga berpotensi menimbulkan kecanduan bahkan mengancam keselamatan kerja.
+
+==Yeh Chi-bin // Dokter Spesialis Departemen Psikiatri, RSU Tri-Service== Karena kondisi emosional Anda dipacu Maka saat Anda mengangkat barang berat di bawah kondisi emosional ini Atau melakukan aktivitas berbahaya Mungkin hal ini berisiko membahayakan keselamatan kerja
+
+Dalam rangka mengkaji kebiasaan konsumsi minuman beralkohol di kalangan pekerja konstruksi, tahun 2025, RSU Tri-Service Cabang Hsinchu melakukan survei terhadap 379 pekerja konstruksi Taiwan di atas usia 18 tahun. Hasil survei menunjukkan, 14,5% responden sering mengonsumsi minuman energi beralkohol, separuh di antaranya mengonsumsi setidaknya satu botol per minggu, delapan lainnya mengonsumsi lebih dari lima botol per minggu, 54% mengonsumsi minuman ini saat bekerja, dan hampir 60% mencampurnya dengan minuman soda. Oleh sebab itu, pakar medis menyerukan penerapan tes alkohol praoperasional bagi pekerja di lingkungan berisiko tinggi dengan mengadopsi protokol yang diberlakukan terhadap pilot pesawat dan sopir bus, yang dilarang melanjutkan pekerjaan bila kadar alkohol dalam darahnya melampaui ambang batas tertentu.
+
+==Jian Wen-yi // Ketua Asosiasi Manajer Sektor Konstruksi (TCCA)== Kami mendukung penerapan protokol pengendalian Hukum terkait mekanisme pengendalian ini Mungkin lebih tepat untuk ditegakkan oleh instansi keselamatan kerja Anggaran pelaksanaan protokol dialokasikan oleh pihak perusahaan
+
+Administrasi Pengawas Obat dan Makanan (FDA) menyatakan, Paolyta-B dan Whisbih bukan minuman biasa, melainkan produk farmasi yang memerlukan petunjuk medis dan hanya bisa dibeli di apotek. FDA akan mengadakan rapat antar-kementerian dalam waktu dekat guna membahas manajemen regulasi lebih lanjut dan langkah pendukung lainnya.
+
+Kementerian Ketenagakerjaan (MOL) menegaskan, berdasarkan "Standar Langkah Perlindungan Pekerja yang Bertugas di Atas Ketinggian" saat ini, majikan dilarang menugaskan pekerja mabuk atau yang disinyalir mabuk untuk bekerja di atas ketinggian. Yang melanggar akan didenda maksimal NT$3 juta.
+
+> 原文出處：[Survei: 15% pekerja konstruksi terbiasa mengonsumsi minuman energi beralkohol ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839132)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Bertambah satu kasus campak impor Vietnam, ancaman DBD berlanjut ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+CDC Taiwan hari ini mengumumkan satu kasus campak impor dari Vietnam dengan 120 kontak dalam pemantauan. Selain itu, masyarakat diimbau mewaspadai penularan kluster DBD di dalam negeri, karena fenomena El Niño membuat musim dingin tahun ini lebih hangat.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304226%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Pria berusia 30-an asal Taiwan tengah bepergian ke Vietnam pada pertengahan November. Delapan hari setelah kembali, ia mengalami demam, batuk, serta diare, dan sempat berobat sebanyak 3 kali, sebelum akhirnya terdiagnosis campak saat ruam muncul. Sejauh ini tahun ini, Taiwan mencatat 12 kasus campak, termasuk 9 kasus impor dari Vietnam, Indonesia, Tailan, dan Malaysia. Ibu hamil serta bayi di bawah satu tahun diimbau menunda perjalanan ke daerah wabah. Selain itu, masyarakat juga perlu mewaspadai risiko DBD, mengingat dua kluster lokal masih dipantau di tengah fenomena El Niño.
+
+> 原文出處：[Bertambah satu kasus campak impor Vietnam, ancaman DBD berlanjut ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839131)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Cegah berkendaraan saat lelah, TTSB kelompokkan "kelelahan" dalam 7 level ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+Taiwan memiliki lebih dari 440.000 pengemudi profesional. Menyadari bahwa kelelahan merupakan salah satu faktor risiko yang kerap ditemukan dalam kecelakaan besar, Dewan Keselamatan Transportasi Taiwan (TTSB) meliris indikator penilaian kelelahan sebagai acuan bagi perusahaan transportasi. Namun, Asosiasi Transportasi Bus Pariwisata Nasional menyebut akar masalah terletak pada kekurangan tenaga kerja dan mendesak pemerintah melonggarkan perekrutan pengemudi asing.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304229%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Kecelakaan bus yang menewaskan empat orang dan melukai 22 korban terjadi di Jalan Tol Nasional No. 3 pada ruas jalan Gukeng tiga tahun silam. Hasil investigasi Dewan Keselamatan Transportasi Taiwan (TTSB) mengungkapkan, sopir bus hanya tidur sekitar empat jam pada malam sebelumnya, sehingga defisiensi tidur diduga menjadi salah satu faktor penyebab insiden. Guna mencegah masalah berkendaraan di bawah kondisi lelah, TTSB untuk pertama kalinya menyusun tabel evaluasi kelelahan dan indikator gejala, mengklasifikasikan faktor kelelahan ke dalam tujuh level sebagai acuan bagi operator industri trasportasi.
+
+==Charles Lin Shinn-der // Ketua TTSB== Dalam topik yang disampaikan kepada Kementerian Transportasi dan Komunikasi Kami juga berharap MOTC menggunakan laporan kami Sebagai dasar untuk menyusun standar dan pedoman Agar ke depannya Bisa dijadikan acuan opersional oleh operator bus dan perkeretaapian
+
+Biro Perkeretaapian telah menyediakan tabel evaluasi untuk dijadikan referensi oleh instansi perkertaapian. Mulai tahun ini, Biro Jalan Raya mewajibkan operator bus pariwisata untuk memasang perangkat identifikasi sopir guna memantau jam kerja staf melalui sistem pendukung sekaligus memasukkan saran TTSB ke dalam standar manajemen operator.
+
+Kendati demikian, Asosiasi Transportasi Bus Pariwisata Nasional menyampaikan, walau tabel evaluasi kelelahan dapat dijadikan acuan, kekurangan sopir bus saat ini barulah faktor yang berpotensi memicu bahaya berkendaraan saat lelah.
+
+==Lu Hsiao-ya // Ketua Asosiasi Transportasi Bus Pariwisata Nasional== Pihak majikan semuanya merasa Sopir bus perlu memiliki jadwal kerja normal dengan jam istirahat memadai Namun di bawah situasi kekurangan sopir bus saat ini Pemernitah memaksa kalangan pekerja ini untuk tidak bisa beristirahat dengan baik
+
+Pihak operator menuturkan, negara-negara tetangga telah membuka lowongan untuk merekrut sopir migran. Hal ini perlu ditanggapi secara proaktif guna mengatasi masalah mengemudi di bawah kondisi lelah.
+
+> 原文出處：[Cegah berkendaraan saat lelah, TTSB kelompokkan "kelelahan" dalam 7 level ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839130)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## Pemimpin militer Hamas tewas dalam serangan Israel ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+Pemimpin militer tertinggi Hamas, Nafez Sbeih tewas dalam serangan Israel pada Minggu dini hari. Ia menjadi pemimpin militer kelima kelompok tersebut yang tewas sejak perang Israel-Hamas pecah. Dalam serangan udara yang sama, tiga komando senior Hamas lainnya juga dilaporkan tewas.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304230%2Fconversions%2Fcover-cover_lg.webp&q=75)
+
+Militer Israel merilis sebuah video yang mengklaim bahwa serangan udara di Kota Gaza pada dini hari Minggu, 6 Desember, telah menewaskan Nafez Sbeih, kepala sayap bersenjata Hamas bersama tiga komando senior lainnya.
+
+Hamas mengonfirmasi kabar tersebut dan menyebutnya sebagai tragedi besar. Sbeih merupakan pemimpin militer Hamas kelima yang tewas akibat serangan Israel sejak perang pecah pada 2023, ia baru menjabat selama enam bulan. Serangan udara itu turut menghantam sebuah gedung apartemen dan menewaskan serta melukai sejumlah warga sipil. Menurut data PBB, Israel terus melancarkan serangan ke Gaza setelah gencatan senjata berlaku sejak 2025, hingga kini menewaskan sedikitnya 1.700 warga Palestina.
+
+> 原文出處：[Pemimpin militer Hamas tewas dalam serangan Israel ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839129)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 英國16歲社群禁令明年5月上路 未落實查核業者最高可罰7.6億 ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+英國政府宣布，將從明（2027）年5月26日起，正式禁止全國16歲以下兒少使用社群媒體，範圍預計涵蓋YouTube、Facebook、Instagram與TikTok等主要社群平台。這些社群平台業者若未能落實年齡查核、有效阻止未滿16歲者使用，最高可能面臨台幣7.6億元，或全球營收10%的鉅額罰款。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304194%2Fconversions%2FhQYtk0t2Mo0rAWg1EUn2qpWhlNNjJs5Ss7X2kB8l-cover_lg.webp&q=75)
+
+BBC今（8）日報導指出， 英國政府宣布 ，將於2027年5月26日起，對未滿16歲者正式實施社群媒體禁令，相關社群平台業者必須在使用者登入帳號或使用服務時，確認其年齡是否已滿16歲。
+
+根據英國文化媒體暨體育部（DCMS）規劃，包含YouTube、X、Facebook、Instagram、Snapchat、TikTok、Reddit、Discord、Twitch、Pinterest及Threads等各大社群平台，都將納入禁令實施範圍，不過最終名單仍須由英國通訊監管機構Ofcom確認，並於明年5月初正式公布。
+
+報導指出，社群平台業者若未遵守禁令，最高將面臨最高1800萬英鎊、約相當於台幣7.6億元，或全球營收10%的鉅額罰款；違規情節嚴重者，英國政府也有權要求封鎖相關網站。被點名平台之一的 TikTok對此回應 ，正在針對最新規範檢視相關措施，會遵守英國政府及國會的決定。
+
+不過英國政府也強調，並非所有兒童與青少年使用的網路服務都會受到限制，像是通訊、影音串流、遊戲、教育、網路購物或地圖導航等，例如WhatsApp、Spotify與、Duolingo等APP，原則上都 不在禁令規範範圍內 。
+
+英國政府表示，將會依據平台服務性質及功能判斷是否納入禁令管制，判斷標準包括，平台每月活躍使用者是否超過100萬人、是否具有無限滾動（Infinite Scroll）等容易讓使用者持續停留的設計，以及是否提供使用者上傳、分享內容功能；若平台業者移除相關功能，使其提供的服務不再觸及禁令規範， 就有機會免於限制 。
+
+此外，英國政府也要求業者須建立有效的 年齡查核機制 ，例如採用人臉年齡估算、銀行資料驗證、身分證件比對自拍照，或是數位身分證明等方式；業者也必須留意未滿16歲的用戶，是否透過VPN變更網路位置等方式規避年齡驗證。
+
+BBC指出，目前已經擁有社群帳號、但尚未滿16歲的青少年，其社群帳號在禁令上路後不一定會被直接刪除，各平台可自行決定是否保存青少年的帳號資料，待其年滿16歲後再重新啟用；但英國政府也建議，青少年可在新制上路前，先下載帳號內的重要照片、訊息及聯絡人資料。
+
+此外，這項規定主要針對社群平台業者，未滿16歲的兒少即使繞過限制繼續使用社群媒體，兒少本人及其家長都不會受到處罰，也不會因此觸法或留下犯罪紀錄。至於年滿16、17歲的青少年，英國政府則預計實施「 社群宵禁令 」，禁止其在午夜12時至凌晨6時之間使用社群媒體。
+
+![各國祭出社群「年齡禁令」，真能保護兒少嗎？【獨立特派員】 ｜ 公視新聞 PNN](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F292947%2Fconversions%2Fcover-big.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75)
+
+> 原文出處：[英國16歲社群禁令明年5月上路 未落實查核業者最高可罰7.6億 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839128)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 來台求學，還是填補缺工？僑生專班背後的勞動困境 ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+在少子化與高齡化加劇缺工的背景下，台灣透過「產學攜手合作僑生專班」，試圖為外籍生搭建兼顧學業與實務的橋樑。然而，走進印尼與菲律賓籍學生的真實日常，高強度工時、實習重擔與受限的選擇權，甚至生病仍被迫上工的處境，卻讓求學之路蒙上陰影。面對菲律賓學生透過馬尼拉經濟文化辦事處（MECO）發聲，以及僑委會的回應，這群遠道而來的年輕人究竟是來台培育的專業人才，還是變相填補缺口的廉價勞力？
+
+來自菲律賓，目前在中國科技大學就讀的Kurt Sachi Tolentino ，就觀察到自己周圍已4+1學程來台就學的外籍生，面臨每週的工時比上課時數還多的困境。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304208%2Fphoto.jpg&q=75)
+
+This report examines the postives and negative challenges faced by international students under Taiwan's Industry-Academia International Program, which is designed to provide both academic education and professional training. Through interviews with Indonesian and Filipino students, it highlights concerns about demanding work schedules, internship pressure, limited choices, and alleged unfair treatment, including being pressured to work despite illness. It also discusses concerns raised by Filipino students through the Manila Economic and Cultural Office (MECO) and the response from Taiwan's Overseas Community Affairs Council (OCAC). While acknowledging Taiwan's declining birth rate, aging population, and growing labor shortage, the report questions whether the program is prioritizing students' education and welfare or using them primarily to address workforce shortages. Ultimately, it calls for greater government oversight and accountability to ensure that international students are treated as students first, with their education, rights, and well-being protected.
+
+> 原文出處：[來台求學，還是填補缺工？僑生專班背後的勞動困境 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839097)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
+## 《奧德賽》獲金球獎9項提名 阿湯哥《挖掘者》爭喜劇影帝【完整名單】 ｜ 公視新聞 PNN
+
+*2026-12-08*
+
+2027金球獎入圍名單7日揭曉，克里斯多福諾蘭執導的《奧德賽》獲9項提名，男主角麥特戴蒙、女配角安海瑟薇與珊曼莎摩頓均入圍，成為本屆入圍最大贏家。《開放性邀請》導演兼女主角奧莉薇亞・魏爾德同時獲得2項提名；「阿湯哥」湯姆克魯斯則憑《挖掘者》入圍音樂或喜劇類最佳男主角。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304187%2Fconversions%2F6yjeW7pQWqkFclc6VCwIrrUoZFVhB5jw5E3fUrPD-cover_lg.webp&q=75)
+
+好萊塢年度盛會「金球獎」，於當地7日公布 第84屆電影及電視作品入圍名單 ，由克里斯多福・諾蘭（Christopher Nolan）執導的史詩電影《奧德賽》，一共獲得9項提名，成為本屆入圍最大贏家。
+
+《奧德賽》入圍項目包括麥特戴蒙（Matt Damon）角逐「最佳劇情片男主角」，安海瑟薇（Anne Hathaway）、珊曼莎摩頓（Samantha Morton）雙雙入圍最佳女配角，以及最佳導演及最佳劇情片等獎項。
+
+至於由奧莉薇亞・魏爾德（Olivia Wilde）自導自演的喜劇片《開放性邀請》（The Invite），以及西班牙同志戰爭史詩電影《黑球》（La Bola Negra），則皆以7項提名緊追在後。
+
+《開放性邀請》飾演兩對夫妻的4位主要演員全數入圍演技獎項，身兼導演與主演的魏爾德，則同時囊括最佳導演、音樂及喜劇類電影最佳女主角提名，是金球獎 相隔逾40年後，再度有女性導演同時獲得2項提名 。
+
+![（圖／法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304188%2Fconversions%2F01M9A9YZRNM5VY1M5EASX398T0-webp.webp&q=75)
+
+其他入圍者中，「阿湯哥」湯姆克魯斯（Tom Cruise）憑《挖掘者》入圍音樂或喜劇類最佳男主角；南韓影后全道嬿以李滄東執導的新作《假如愛有如果》，闖進劇情類最佳女主角戰局， 成為南韓史上首位爭奪金球獎影后的演員 。
+
+![（圖／法新社）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304189%2Fconversions%2F01M9A9YZWJQKDS6G5ANKWDV9WB-webp.webp&q=75)
+
+電視類獎項部分，影集《怒嗆人生》入圍5項最多；《頭號外交官》、《DTF聖路易日記》、《伊甸園東》均入圍4項。首度拍攝電視劇的尼可拉斯・凱吉（Nicholas Cage），也以《暗影蜘蛛》入圍「音樂或喜劇類影集最佳男主角」。本屆金球獎頒獎典禮將於明（2027）年1月10日舉行。
+
+《一瞬間》（All of a Sudden）
+
+《假如愛有如果》（Possible Love）
+
+《極限返航》（Project Hail Mary）
+
+《我就是洛基》（I Play Rocky）
+
+《野馬九號》（Wild Horse Nine）
+
+《威利狼全面開告》（Coyote vs. Acme）
+
+《雷岡恩：黑暗星城》（Ray Gunn）
+
+《玩具總動員5》（Toy Story 5）
+
+《哥吉拉-0.0》（Godzilla Minus Zero）
+
+《蜘蛛人：重生日》（Spider-Man: Brand New Day）
+
+《玩具總動員5》（Toy Story 5）
+
+《袒裎相見》（You Can See Everything）
+
+《一瞬間》（All of a Sudden），法國
+
+《完美家庭風暴》（Fjord），法國／挪威／羅馬尼亞
+
+《牛頭怪的迷宮》（Minotaur），法國
+
+《1949》（Fatherland），波蘭
+
+《黑球》（La Bola Negra），西班牙
+
+《假如愛有如果》（Possible Love），韓國
+
+艾蜜莉布朗（Emily Blunt），《揭密日》（Disclosure Day）
+
+維吉妮艾菲亞（Virginie Efira），《一瞬間》（All of a Sudden）
+
+蕾娜特萊茵斯薇（Renate Reinsve），《完美家庭風暴》（Fjord）
+
+全道嬿（Jeon Do-yeon），《假如愛有如果》（Possible Love）
+
+桑德拉惠勒（Sandra Hüller），《雙面蘿絲》（Rose）
+
+蕾雅瑟杜（Léa Seydoux），《親密怪物》（Gentle Monster）
+
+麥特戴蒙（Matt Damon），《奧德賽》（The Odyssey）
+
+羅伯派汀森（Robert Pattinson），《實境誘捕》（Primetime）
+
+賽巴斯汀史坦（Sebastian Stan），《完美家庭風暴》（Fjord）
+
+佩德羅帕斯卡（Pedro Pascal），《巨獸！》（Behemoth!，暫譯）
+
+安德魯史考特（Andrew Scott），《艾爾西諾》（Elsinore）
+
+約翰特托羅（John Turturro），《紐約最後一個扒手》（The Only Living Pickpocket in New York）
+
+奧莉薇亞柯爾曼（Olivia Colman），《就是柳柳的他》（Wicker）
+
+漢娜艾賓德（Hannah Einbinder），《屍控片場性愛死》（Teenage Sex and Death at Camp Miasma）
+
+茱莉安摩爾（Julianne Moore），《出道即天后》（The Debut）
+
+英德納瓦雷特（Inde Navarrette），《愛你致死不渝》（Obsession）
+
+奧莉薇亞魏爾德（Olivia Wilde），《開放性邀請》（The Invite）
+
+辛蒂亞（Zendaya），《抓馬戀人》（The Drama）
+
+尤里鮑里索夫（Yura Borisov），《人工智慧》（Artificial，暫譯）
+
+萊恩葛斯林（Ryan Gosling），《極限返航》（Project Hail Mary）
+
+約翰馬可維奇（John Malkovich），《野馬九號》（Wild Horse Nine）
+
+湯姆克魯斯（Tom Cruise），《挖掘者》（Digger）
+
+安東尼伊波利托（Anthony Ippolito），《我就是洛基》（I Play Rocky）
+
+塞斯羅根（Seth Rogen），《開放性邀請》（The Invite）
+
+潘妮洛普克魯茲（Penélope Cruz），《開放性邀請》（The Invite）
+
+桑德拉惠勒（Sandra Hüller），《1949》（Fatherland）
+
+凱特歐弗林（Kate O’Flynn），《關懷備至》（Tender Loving Care，暫譯）
+
+安海瑟薇（Anne Hathaway），《奧德賽》（The Odyssey）
+
+莎曼珊摩頓（Samantha Morton），《奧德賽》（The Odyssey）
+
+岡本多緒（Tao Okamoto），《一瞬間》（All of a Sudden）
+
+安德魯加菲爾德（Andrew Garfield），《人工智慧》（Artificial，暫譯）
+
+Guitarricadelafuente，《黑球》（La Bola Negra）
+
+艾德華諾頓（Edward Norton），《開放性邀請》（The Invite）
+
+保羅吉馬蒂（Paul Giamatti），《出道即天后》（The Debut）
+
+約翰李古查摩（John Leguizamo），《奧德賽》（The Odyssey）
+
+山姆洛克威爾（Sam Rockwell），《野馬九號》（Wild Horse Nine）
+
+哈維爾卡爾沃（Javier Calvo）、哈維爾安布羅西（Javier Ambrossi），《黑球》（La Bola Negra）
+
+阿利安卓崗札雷伊納利圖（Alejandro G. Iñárritu），《挖掘者》（Digger）
+
+克里斯多福諾蘭（Christopher Nolan），《奧德賽》（The Odyssey）
+
+傑西艾森柏格（Jesse Eisenberg），《出道即天后》（The Debut）
+
+馬丁麥多納（Martin McDonagh），《野馬九號》（Wild Horse Nine）
+
+奧莉薇亞魏爾德（Olivia Wilde），《開放性邀請》（The Invite）
+
+哈維爾卡爾沃（Javier Calvo）、哈維爾安布羅西（Javier Ambrossi）、阿爾貝托科內赫羅（Alberto Conejero），《黑球》（La Bola Negra）
+
+傑西艾森柏格（Jesse Eisenberg），《出道即天后》（The Debut）
+
+威爾麥柯馬克（Will McCormack）、拉希達瓊斯（Rashida Jones），《開放性邀請》（The Invite）
+
+李滄東（Lee Chang-dong）、吳政美（Oh Jung-mi），《假如愛有如果》（Possible Love）
+
+濱口龍介（Ryusuke Hamaguchi），《一瞬間》（All of a Sudden）
+
+馬丁麥多納（Martin McDonagh），《野馬九號》（Wild Horse Nine）
+
+戴蒙亞邦（Damon Albarn），《人工智慧》（Artificial，暫譯）
+
+魯德維格葛蘭森（Ludwig Göransson），《奧德賽》（The Odyssey）
+
+Raül Refree，《黑球》（La Bola Negra）
+
+The Behemoth! Collective，《巨獸！》（Behemoth!，暫譯）
+
+丹尼爾彭伯頓（Daniel Pemberton），《極限返航》（Project Hail Mary）
+
+漢斯季默（Hans Zimmer），《沙丘：第三部》（Dune: Part Three）
+
+〈I Knew It, I Knew You〉——《玩具總動員5》（Toy Story 5）
+
+〈La Nieve〉——《黑球》（La Bola Negra）
+
+〈The Better Part of Bravery〉——《野林守護戰》（Wildwood）
+
+〈This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)〉——《出道即天后》（The Debut）
+
+〈When I'm Home〉——《奧德賽》（The Odyssey）
+
+〈Your God Is Sleeping〉——《巨獸！》（Behemoth!，暫譯）
+
+《頭號外交官》（The Diplomat）
+
+《七王國的騎士》（A Knight of the Seven Kingdoms）
+
+《外放特務組》（Slow Horses）
+
+《瑪歌沒錢途》（Margo’s Got Money Troubles）
+
+《破案三人行》（Only Murders in the Building）
+
+《DTF聖路易日記》（DTF St. Louis）
+
+《伊甸之東》（East of Eden）
+
+《愛情故事：甘迺迪與貝塞特》（Love Story: John F. Kennedy Jr. & Carolyn Bessette）
+
+凱莉庫恩（Carrie Coon），《鍍金年代》（The Gilded Age）
+
+蜜雪兒菲佛（Michelle Pfeiffer），《The Madison》
+
+凱莉羅素（Keri Russell），《頭號外交官》（The Diplomat）
+
+蔡斯英菲尼迪（Chase Infiniti），《證詞》（The Testaments）
+
+艾美羅森（Emmy Rossum），《Furious》
+
+辛蒂亞（Zendaya），《高校十八禁》（Euphoria）
+
+史特林K布朗（Sterling K. Brown），《極樂凶間》（Paradise）
+
+湯姆哈迪（Tom Hardy），《MobLand》
+
+魯佛斯塞維爾（Rufus Sewell），《頭號外交官》（The Diplomat）
+
+柯林法洛（Colin Farrell），《謎探休格》（Sugar）
+
+蓋瑞歐德曼（Gary Oldman），《外放特務組》（Slow Horses）
+
+諾亞懷勒（Noah Wyle），《匹茲堡醫魂》（The Pitt）
+
+阿尤艾德維利（Ayo Edebiri），《大熊餐廳》（The Bear）
+
+蒂娜費（Tina Fey），《四季情》（The Four Seasons）
+
+珍史瑪特（Jean Smart），《天后與草莓》（Hacks）
+
+艾兒芬妮（Elle Fanning），《瑪歌沒錢途》（Margo’s Got Money Troubles）
+
+麗莎庫卓（Lisa Kudrow），《The Comeback》
+
+漢娜沃丁厄姆（Hannah Waddingham），《泰德拉索：錯棚教練趣事多》（Ted Lasso）
+
+傑瑞米艾倫懷特（Jeremy Allen White），《大熊餐廳》（The Bear）
+
+史提夫卡爾（Steve Carell），《Rooster》
+
+馬修瑞斯（Matthew Rhys），《寡婦灣》（Widow’s Bay）
+
+尼可拉斯凱吉（Nicolas Cage），《Spider-Noir》
+
+伊森霍克（Ethan Hawke），《The Lowdown》
+
+傑森蘇戴西斯（Jason Sudeikis），《泰德拉索：錯棚教練趣事多》（Ted Lasso）
+
+艾美亞當斯（Amy Adams），《Cape Fear》
+
+凱莉墨里根（Carey Mulligan），《怒嗆人生》（Beef）
+
+佛蘿倫絲普伊（Florence Pugh），《伊甸之東》（East of Eden）
+
+茱莉亞加納（Julia Garner），《The Altruists》
+
+莎拉皮金（Sarah Pidgeon），《愛情故事：甘迺迪與貝塞特》（Love Story: John F. Kennedy Jr. & Carolyn Bessette）
+
+安雅泰勒喬伊（Anya Taylor-Joy），《Lucky》
+
+克里斯多福阿波特（Christopher Abbott），《伊甸之東》（East of Eden）
+
+哈維爾巴登（Javier Bardem），《Cape Fear》
+
+傑米貝爾（Jamie Bell），《Half Man》
+
+里茲阿邁德（Riz Ahmed），《Bait》
+
+傑森貝特曼（Jason Bateman），《DTF聖路易日記》（DTF St. Louis）
+
+奧斯卡伊薩克（Oscar Isaac），《怒嗆人生》（Beef）
+
+琳達卡迪林妮（Linda Cardellini），《DTF聖路易日記》（DTF St. Louis）
+
+漢娜艾賓德（Hannah Einbinder），《天后與草莓》（Hacks）
+
+艾莉森珍妮（Allison Janney），《頭號外交官》（The Diplomat）
+
+凱特歐弗林（Kate O’Flynn），《寡婦灣》（Widow’s Bay）
+
+蜜雪兒菲佛（Michelle Pfeiffer），《瑪歌沒錢途》（Margo’s Got Money Troubles）
+
+卡莉史派妮（Cailee Spaeny），《怒嗆人生》（Beef）
+
+哈里遜福特（Harrison Ford），《誠實診療室》（Shrinking）
+
+李勳（Hoon Lee），《伊甸之東》（East of Eden）
+
+查爾斯梅爾頓（Charles Melton），《怒嗆人生》（Beef）
+
+大衛哈伯（David Harbour），《DTF聖路易日記》（DTF St. Louis）
+
+傑克洛登（Jack Lowden），《外放特務組》（Slow Horses）
+
+班衛蕭（Ben Whishaw），《黑鴿》（Black Doves）
+
+《Jamie Foxx: Take Care of Yourself》
+
+《Nikki Glaser: Good Girl》
+
+《Marcello Hernández: American Boy》
+
+《Trevor Noah: Joy in the Trenches》
+
+《Wanda Sykes: Legacy》
+
+《Ramy Youssef: In Love》
+
+《Conan O’Brien Needs a Friend》
+
+《Las Culturistas with Matt Rogers and Bowen Yang》
+
+《Good Hang with Amy Poehler》
+
+《The Mel Robbins Podcast》
+
+《This American Life》
+
+> 原文出處：[《奧德賽》獲金球獎9項提名 阿湯哥《挖掘者》爭喜劇影帝【完整名單】 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839096)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
+
+
+---
 ## 北北基計程車明年4月起調漲 起跳價100元、夜間加成增至30元 ｜ 公視新聞 PNN
 
 *2026-12-08*
@@ -66,7 +854,7 @@
 
 *2026-12-08*
 
-陸軍花東防衛指揮部今（8）日清晨在台東太麻里溪出海口展開正義操演，動員戰車、機槍、迫砲進行實彈射擊，也首度運用無人機加入操演。另外國防部擬擴大教召人數及梯次，傳出規畫明（2027）年起，將過去的「2年一召」改成「每年一召」。
+國軍持續提升實戰化訓練，陸軍花東防衛指揮部今（8）日清晨在台東太麻里溪出海口展開正義操演，動員戰車、機槍、迫砲進行實彈射擊，也首度運用無人機加入操演。另外國防部擴大教召人數跟梯次，傳出規畫明（2027）年起，將過去的「2年一召」改成「每年一召」，引發關注。
 
 清晨拂曉，M60A3戰車現蹤台東太麻里溪出海口，全線集結，開砲射擊，現場砲聲隆隆，陸軍花東防衛指揮部8日展開正義操演，模擬共軍從東部外海登陸，國軍運用機槍、迫擊砲、榴彈砲，建構綿密火網，現場直擊無人機首度加入實彈操演。
 
@@ -76,17 +864,17 @@
 
 民眾說：「這次的軍事演習射擊精彩萬分，對國軍的戰力非常有信心。」
 
-國軍也持續調整後備軍人制度，除了教召維持14天、總次數4次不變之外，傳出規劃明年起，從過去的「兩年一召」改成「每年一召」，等於義務役服完兵役後，會在退伍4年內完成4次教召，而教召查詢系統延後到9日開放查詢，引發關注。
+國軍也持續調整後備軍人制度，除了教召維持14天、總次數4次不變之外，傳出規劃明年起，從過去的「2年一召」改成「每年一召」，等於義務役服完兵役後，會在退伍4年內完成4次教召，而教召查詢系統延後到9日開放查詢，引發關注。
 
 民進黨立委王定宇表示，「教召的期程一樣維持在14天，並沒有任何加長的計畫。」
 
 國民黨立委賴士葆則認為，「民進黨主政底下，到底真的緊張還是假的緊張？反正不管怎樣，它就要製造緊張。」
 
-今年漢光演習，後備軍人投入縱深防禦及持久作戰，配合常備部隊模擬遲滯共軍行動，任務吃重，對於國軍明年擴大教召，不論是教召人數、梯次都會增加，外界解讀是否跟「戴維森窗口」有關，也就是中共目標2027年達成具備犯台能力，有學者認為兩者未必有直接關聯。
+今年漢光演習，後備軍人投入縱深防禦及持久作戰，配合常備部隊模擬遲滯共軍行動，任務吃重，對於國軍明年擴大教召，不論是教召人數、梯次都會增加，外界解讀是否跟「戴維森窗口」有關，也就是中共目標2027年達成具備犯台能力，有學者認為兩者未必有直接關聯，但也指出後備軍人若能更密集接受訓練，就能加速由民轉兵的節奏。
 
 國防院政軍所副研究員舒孝煌指出，「這役男要學習的東西，不只是像過去可能只有基本的作戰訓練，他學的東西可能相當多，那還有些武器的專業射擊訓練等等，這些可能他的技巧，都必須要讓他持續保持熟練。」
 
-學者表示，後備軍人若能更密集接受訓練，一旦兩岸發生狀況，就能加速由民轉兵的節奏，成為即戰力，守護家園。
+國防部則回應，依「兵役法施行法」第27條，後備軍人列管時間內，教召以4次為限、每次不超過20日，都依法執行並會持續精進教召訓練。
 
 > 原文出處：[國軍擬擴大教召規模 查詢系統延至9日開放 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/839092)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
 
@@ -274,8 +1062,6 @@ Mudzakir將在8日下午代表台灣遠洋漁工出席漁工最低工資會議�
 
 世界衛生組織今（2026）年7月發布降低認知退化及失智症風險指引，其中指出適當處理聽力損傷有助於降低失智風險，但多個團體與立委認為，長輩聽力逐漸退化自己未必察覺，因此呼籲衛福部將純音聽力檢查列入65歲以上長者公費健檢項目，提早發現治療聽力問題，希望能進一步降低國內失智症可能病例數目。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304179%2Fconversions%2FDlgi7vN0wyS7zffJfIaOwhj4WKNTFGag9Vr5idYb-cover_lg.webp&q=75)
-
 「失智預防要趁早！」高喊口號，呼籲長者公費健檢升級聽力檢查項目，由現行施測人員輕聲唸出數字，再由長輩複誦的方式改為聽力室裡的純音檢查，才能精準發現聽力在不同頻率下的微小異常狀況，提早治療。
 
 聽力師公會全國聯合會秘書長蔡鋕鑫認為，「我們不應該只是單純的讓他知道說有聽到、沒聽到，我們應該很明確的告訴我們的民眾說，其實你是右耳的高音差了一點，或你是左耳的低音差了一點，那麼我們才能夠所謂的對症下藥。」
@@ -299,8 +1085,6 @@ Mudzakir將在8日下午代表台灣遠洋漁工出席漁工最低工資會議�
 *2026-12-08*
 
 全國洗腎人口約9萬人，新發洗腎平均起始年齡達68歲，顯示台灣透析照護正加速邁向高齡化，其中約9成病友選擇到院所進行血液透析。不過馬偕醫院最新研究顯示，居家腹膜透析可以兼顧工作與家庭，5年存活率近7成，腎友平均腹膜炎發生次數僅有0.172次，可提供腎友多一個治療選擇。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304156%2Fconversions%2FP4nXOpjyuwqQpy5mR67CKyiW1iyHVM0hfdyrDXg9-cover_lg.webp&q=75)
 
 57歲的黃先生是紀錄片導演，年輕時忙著拍片、熬夜剪輯，忽視自己健康，直到3年前確診尿毒症，必須靠洗腎才能活命，經過醫師評估後，他選擇居家腹膜透析，現在到外縣市或偏鄉工作都來去自如，不受影響，連職場同事也都不知道他是洗腎病友。
 
@@ -326,8 +1110,6 @@ Mudzakir將在8日下午代表台灣遠洋漁工出席漁工最低工資會議�
 
 桃園中壢新明市場因為被鑑定為海砂屋，市府決定採用先建後拆的方式改建為社宅。不過位在廣明2停車場興建的中繼商場，總預算卻暴增到5億元，引發市議員質疑，花這麼多錢蓋中繼設施，未來是不是要直接就地永久化？市府回應，中繼商場確實以永久使用標準興建，現階段定位為中繼用途，未來發展暫未定案。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304180%2Fconversions%2FWvNZEJH96dWOmAnFuAdF60jpGgGp0E5zahFQubpi-cover_lg.webp&q=75)
-
 新明市場大樓，人潮明顯較外攤商少。這座被鑑定為海砂屋的傳統市場，2024年複檢耐震能力再度惡化，市府決定明（2027）年10月開工改建為社會住宅，但原市場100多個攤商，目前只有40幾攤願意搬進中繼商場，其餘多數選擇退場。
 
 攤商蕭老闆娘表示，「有想要去中繼市場，想要傳承下去，讓年輕人有工作好做啊。一些人是年紀太大了他要退下來，只是說現在我們要過去，也不知道會變怎樣。」
@@ -351,8 +1133,6 @@ Mudzakir將在8日下午代表台灣遠洋漁工出席漁工最低工資會議�
 *2026-12-08*
 
 宜蘭縣舊蘭陽鐵公路橋歷史建築文資身分廢止出現爭議。文化部近期開會，依處分有瑕疵為由，要求縣政府先恢復鐵公路橋文資身分，並請橋梁主管機關在兼顧公共安全和維護文化資產前提下，研擬修復及再利用計畫。但縣政府認為，根據《文資法》的法規設計，如果恢復文資身分還拆橋，即便透過修復再利用計畫處理，橋梁主管機關還是會面臨罰款的問題，已請示文化部詢問如何解套。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304181%2Fconversions%2FjhEvE43S7PHAPyqYyjBzpvTw3foBCO8CDneWmwXT-cover_lg.webp&q=75)
 
 宜蘭舊蘭陽鐵公路橋過去民眾可以自由進出，如今已放上鐵柵欄並上鎖，這座橋梁的歷史建築身分因蘭陽大橋改建需求要拆除，然而遭廢止後爭議不斷，文化部和縣政府對於廢止處分的適法性看法不同，陷入僵局。
 
@@ -380,8 +1160,6 @@ Mudzakir將在8日下午代表台灣遠洋漁工出席漁工最低工資會議�
 
 高市環保局近來常接獲民眾通報在鳳山區或是苓雅區等地，常在晚間聞到異味，派員透過儀器檢測卻沒有異常數值，清查發現是週邊的行道樹因為入冬，進入開花期或是落果而飄出的特殊異味。市府表示，樹木都有定期委外修剪，若有竄根破壞住家等公共安全之虞則會立即移植苗圃。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304182%2Fconversions%2FH42Uk5gkENKlTuqfvGt2OIcJma3TBRq8stKri0xy-cover_lg.webp&q=70)
-
 這個月6日環保局人員帶著科學儀器檢測公園綠蔭，數值顯示為零，沒出現一氧化碳、可燃性氣體、揮發性有機物等氣體濃度異常的情況。近來高雄市區的公園或是鄰近行道樹周邊居民，都反映聞到異味，尤其晚間最明顯。
 
 高雄市民形容，「就聞起來不怎麼舒服，尤其是晚上，因為早上的時候好像不怎麼明顯，可是晚上滿明顯。」
@@ -406,8 +1184,6 @@ Mudzakir將在8日下午代表台灣遠洋漁工出席漁工最低工資會議�
 
 疾管署今（8）日公布國內新增1例麻疹境外移入病例，是一名中部30多歲男性，11月中旬前往越南後確診，已經匡列120名接觸者監測。此外今（2026）年適逢聖嬰暖冬，國內仍有2起本土登革熱群聚在監測期。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304186%2Fconversions%2F6MCG3Y3NoS5qAv83hrtqvrqAXCjlO6uF6kyK3Kwd-cover_lg.webp&q=75)
-
 歲末出國旅遊要特別小心，疾管署公布，國內新增1例麻疹境外移入病例，是一名中部30多歲本國籍男性，11月中旬前往越南，返國8天後出現發燒、咳嗽及腹瀉，前後3度就醫，直到臉部及胸背出疹才確診麻疹，衛生單位已匡列120名接觸者監測。
 
 疾管署防疫醫師林詠青指出，「他曾經有先到診所跟後來到急診就醫，這兩個地方醫師分別診斷他是腸胃型感冒跟腸胃炎，不過他在發病之後的2天就出現了紅疹。」
@@ -427,8 +1203,6 @@ Mudzakir將在8日下午代表台灣遠洋漁工出席漁工最低工資會議�
 *2026-12-08*
 
 每年12月至隔年3月是雲林虎尾糖廠製糖期，也是目前仍可以能看見五分車載運甘蔗穿越城鎮獨特景象。為了和民眾分享虎尾糖業文化特色，雲縣府也推出結合糖業歷史、鐵道景觀與地方美食等主軸活動，串聯起將近120年歷史的虎尾糖廠核心區、中山一街商業軸心以及建國眷村3條路線，要讓旅客透過步行漫遊與實地參與，認識台灣糖業發展歷史脈絡與當地聚落生活。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304183%2Fconversions%2FuBTe79FhdYbNFlg1b4alcPE5wCi6LCtVDVeaCXJy-cover_lg.webp&q=75)
 
 拋下甘蔗象徵啟動每年12月至隔年3月份的製糖季，已擁有119年歷史的虎尾糖廠是全台唯一還用五分車載運甘蔗作業，也是國內僅存2座甘蔗製糖之一，今（2026）年開工預計採收24萬公噸，產製本土二砂2.1萬公噸。
 
@@ -451,8 +1225,6 @@ Mudzakir將在8日下午代表台灣遠洋漁工出席漁工最低工資會議�
 *2026-12-08*
 
 台中地檢署會同相關單位接連破獲2起以合法掩護非法的大型環保犯罪集團，業者把收受的營建混合物與工程廢土交由無照車隊，趁夜載往5個縣市的河川地與農地偷倒，總傾倒量高達6萬5000立方公尺。全案偵結起訴，並聲請沒收超過2億元不法所得。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304184%2Fconversions%2FEOp3kF8Wkpmw6iqnTlyr2v7thR83oPGtbjoadRti-cover_lg.webp&q=75)
 
 專案小組人員來到這座堆滿營建廢棄物與廢土的場區展開調查，只見大量夾雜鋼筋、瀝青與塑膠管的廢棄物就這樣直接暴露，專案組也釐清來源。
 
@@ -479,8 +1251,6 @@ Mudzakir將在8日下午代表台灣遠洋漁工出席漁工最低工資會議�
 *2026-12-08*
 
 川普政府強力收緊移民政策，大規模拘留及遣返移民。一位原本在美國德州建立家庭、生活多年的宏都拉斯移民，2019年已獲裁定，基於生命安全受威脅而不得遣返原籍國，然而今（2026）年2月在例行報到時仍遭移民執法人員拘留，並於8月依川普政府的第三國遣返政策，被送往西非國家賴比瑞亞。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304185%2Fconversions%2FuITSjHU4gvlwTqRtjwV07zQ6LAiZKNJ9VlzCTuRN-cover_lg.webp&q=75)
 
 艾維斯羅德里格斯本來以為，聯邦執法人員在他們一家越過美國南部邊境、進入德州隨後帶走他年僅6歲兒子的那一刻，已經是他經歷過最糟糕的事。當時他面臨的是美國總統川普（Donald Trump）第一任期所推動的強硬移民政策，沒想到今年這位來自宏都拉斯的移民遭遣送到賴比瑞亞。
 
@@ -1909,517 +2679,3 @@ Pakar menyarankan pengembangan kendaraan logistik otonom di jalur yang menghubun
 而衛福部則強調，草案預告期到12月11日為止，蒐集各界意見，新制預計明年元旦起上路，現行法定免部分負擔的重大傷病對象，或是其他單位補助的低收入戶等弱勢對象，將不受影響。
 
 > 原文出處：[健保住院自負額上限擬調高 估明年元旦上路、影響近萬人 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838912)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 賴清德接見捷克跨黨派國會團 強調持續與理念相近國深化合作 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-總統賴清德今（7）日接見捷克跨黨派國會議員團，除了感謝捷克總統帕維爾（Petr Pavel）在聯合國大會關切台海情勢、聲援台灣，也強調面對威權主義威脅，台灣會持續跟理念相近國家深化合作，共同維護國際秩序。捷克市長及獨立人士黨黨主席拉庫森（Vít Rakušan）提到，捷克會借鏡台灣的全社會防衛韌性經驗，也喊話在民主日益倒退的世界中，雙方強化經濟等交流是重要任務。
-
-一一握手致意，總統賴清德7日接見捷克跨黨派國會議員團，這次訪團成員包含捷克市長及獨立人士黨黨主席拉庫森、捷克海盜黨副主席史密達（Martin Šmída）等人。賴清德致詞時特別感謝捷克總統帕維爾在聯合國大會關切台海情勢、聲援台灣。
-
-賴清德表示，「兩國也共同面對威權主義擴張的威脅，我要特別感謝帕維爾總統，今（2026）年再次在聯合國大會對台海情勢提出關切，公開聲援台灣。我始終相信，和平靠實力、實力靠韌性、韌性靠團結。」
-
-拉庫森強調，捷克會借鏡台灣的全社會防衛韌性經驗，也喊話在充滿不確定性、民主日益倒退的世界中，雙方強化經濟等交流是重要任務之一。
-
-拉庫森指出，「在這個充滿不確定性的、民主日益倒退的世界中，雙方緊密的經濟與文化交流，讓我們攜手合作。」
-
-賴清德表態，會持續跟捷克在晶片、人才培育等領域深化合作，也重申和平需要實力，台灣會持續加強自我防衛，目標2030年前把國防預算提升到占GDP的5%，會跟理念相近國家共同維護國際秩序。
-
-> 原文出處：[賴清德接見捷克跨黨派國會團 強調持續與理念相近國深化合作 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838911)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 台中公車故障停專用道 業者緊急安排接駁 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-台中市303號公車6日晚間行駛途中突然發生故障，整輛車停在專用道上動彈不得，車內燈光也全暗，讓滿車乘客一度不知所措。駕駛嘗試重置電腦仍無法排除問題，最後只能安排其他公車接駁，不過乘客也擔心，臨時換車過程恐有安全疑慮。
-
-公車停在專用道上動彈不得，車內燈光全暗，車廂內卻擠滿乘客，大家議論紛紛，猜測是不是車輛故障，得換車搭乘。駕駛則留在座位上，試圖排除故障，車輛一度嘗試往前行駛，卻又突然急煞，讓站立的乘客險些站不穩。
-
-事發在6日晚間10時許，台中市303號公車行經西屯區東海別墅站時，突然無法繼續行駛，車內也失去電力，讓不少乘客一度以為是車輛跳電。
-
-統聯客運經理林元凱澄清，「不是跳電啦，就是駕駛長他儀表板出現了一個故障碼，那他當下是有停靠東別、東海別墅站，然後那駕駛長他有把手煞車拉起來，然後到那個車後去把總電關起來，重置電腦。本來如果說你重置電腦以後，如果能夠排除，它是能夠繼續行駛的。」
-
-客運業者表示，駕駛發現儀表板出現故障碼，才會將車輛停靠站點，嘗試重置電腦排除問題。不過重新啟動後故障仍未解除，只能安排後方車輛接駁乘客，並將故障公車開回檢修。
-
-台中市民眾馬先生說：「公車都會出問題，所以就很常會換下一輛車，所以我覺得沒什麼問題。」
-
-另一名台中市民眾吳先生則表示，「因為本身是下坡嘛，那個他們的公車裡面客人會比較多、會比較擠，當然會危險啊，上下車啦。」
-
-公車突發故障，雖然業者緊急安排接駁，但乘客也關心，臨時換車過程中的安全問題。尤其在車流量大的路段，更希望業者能做好應變措施，避免乘客暴露在交通風險中。
-
-> 原文出處：[台中公車故障停專用道 業者緊急安排接駁 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838910)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 運安會訂疲勞駕駛指標 客運業者指人力不足才是根源 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-國內有超過44萬位職業駕駛，運安會在過去重大事故調查中發現，睡眠不足很可能與肇因相關，因此首度訂定「疲勞自我評估表」和「疲勞症狀指標」，將疲勞程度區分為7個等級，作為運輸業者管理參考，目前交通部鐵道局和公路局都已經收到這份資料。不過遊覽車客運商業同業公會全聯會理事長魯孝亞直言，疲勞的根源就來自缺員，政府因儘速放寬外籍駕駛。
-
-3年前「健全遊覽車」在國道3號古坑路段發生側撞事故，釀成4死、22傷。運安會調查，事故駕駛員前一日工作負荷高於平日勤務，整晚睡眠時數僅約有4小時，睡眠不足很可能與肇因相關。
-
-疲勞駕駛過去沒有客觀標準，運安會首度完成「疲勞自我評估表」和「疲勞症狀指標」，從身體認知與情緒3大面向，涵蓋生理影響、注意力、警覺度、記憶力、反應時間以及問題解決能力等例子，將疲勞程度區分為7個等級，供運輸業者參考。
-
-運安會主委林信得表示，「給交通部的議題裡面，也希望他們根據我們的報告做一些指標、指引，後續他們各公路鐵路在做的時候可以比照。」
-
-鐵道局指出，目前駕駛人員及行控人員已有自主健康管理規範，已把運安會最新完成的「疲勞自我評估表」和「疲勞症狀指標」提供各鐵路機構參考。公路局表示，今（2026）年起針對遊覽車客運業增加駕駛識別功能設備，透過後端動態來檢核工時，後續將運安會建議納入業者管理端。
-
-公路局運輸組副組長陳俊宏回應，「公路局我們會來再研議，在運輸業者自主的安全考核檢查表當中，適時地把它納入。」
-
-不過，遊覽車客運商業同業公會表示，雖然訂出疲勞標準可作為管理參考，但目前以大車為例，缺員成為常態，才是導致駕駛疲勞的根源。
-
-遊覽車客運商業同業公會理事長魯孝亞認為，「資方都認為是讓司機有正常的休息跟正常工時 ，可是現在缺人力的情形下，你政府逼他們這些人沒辦法休息。」
-
-業者認為，鄰近國家都已經開放外籍駕駛員聘僱，面對職業駕駛缺員的老問題，相關機關必須更積極面對。
-
-> 原文出處：[運安會訂疲勞駕駛指標 客運業者指人力不足才是根源 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838909)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 關係企業工會申請送件40日無果 美光工會展開無限期絕食抗議 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-不滿籌組「台灣美光關係企業工會」申請案送件滿40天仍無下文，美光桃園工會今（7）日上午在桃園市政府前召開記者會後，展開無限期絕食抗爭，要求市府即刻核發成立證書。對此桃園市勞動局到場關心，強調涉及跨縣市管轄權與《公司法》控制從屬關係認定，已3度函詢相關部會查證，絕非拖延。
-
-美光桃園工會和勞團7日早上在桃園市政府前召開記者會，表示自10月21日美光台中工會幹部和公司簽訂黑箱協議，導致超過萬名台中會員喪失協商空間，台中和桃園勞工籌組「台灣美光關係企業工會」申請成立卻卡關超過40天，批評桃園市政府和經濟部聯手打假球。
-
-台灣美光桃園工會理事長林哲瑞表示，「包含等待的人，可能也有1萬的員工在等我們的牌，我們只希望透過關係企業工會，讓台中員工的心聲也可以發出來，而不是被禁聲。」
-
-工會批評經濟部耗時34天，仍未回覆「美光晶圓」和「美光記憶體」是否為關係企業。上午10時起由理事長林哲瑞、秘書陳彥凱代表展開無限期絕食抗議，並由其他多名幹部輪流聲援，直到核發成立證書為止。
-
-桃園市勞動局勞資關係科長董純惠回應，「他們要來市府前面進行絕食抗議的動作，其實我們也非常地關心，馬上就請衛生局這邊可以提供一些健康醫療的關懷協助。」
-
-勞動局強調並非拖延，因為工會章程涵蓋多家公司且跨越多個縣市，依《工會法》須先釐清控制從屬關係及主管機關權責，已3度函請經濟部查證並多次去電追蹤，待事實與法律疑義釐清後，將依法妥適處理。
-
-> 原文出處：[關係企業工會申請送件40日無果 美光工會展開無限期絕食抗議 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838906)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 長榮拒認外籍機師部分年資 桃園機師工會赴勞動部抗議 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-不滿長榮航空拒絕承認多名外籍機師部分年資，導致影響他們的退休金、晉升等權益，桃園市機師職業工會今（7）日到勞動部外抗議，要求勞動部停止核發長榮後續的外籍機師僱用許可。
-
-控訴長榮航空拒絕承認多名外籍機師的部分年資，導致大約50名的外籍機師損失包括退休金、晉升等權益。機師工會7日到勞動部外抗議，痛批長榮的違法行為保守估計省下約1.5億元成本，卻犧牲了勞動者的權益。
-
-機師工會常務理事李信燕質疑，「難道今天你是在欺騙勞動部嗎？你今天用這個名義去跟勞動部申請了聘僱許可，但是你卻不認列他的年資，不認為他是長榮航空的員工。」
-
-長榮的外籍機師也站上第一線為自己爭取權益，強調已經在長榮工作10多年，勞保也是長榮投保，堅信自己是長榮的一員，希望長榮遵守勞動法令。
-
-長榮航空外籍技師Armando表示，「我目前在長榮航空服務，身為長榮航空的機師，我今天在這裡的主張非常地簡單，也非常地明確，就是希望長榮航空能夠確認我們的僱傭關係與服務年資。」
-
-對於工會的訴求，勞動部派員接下陳情書，強調會督促長榮進行勞資協調，如有違法會依法處理。
-
-勞動部勞發署科長張裕欣回應，「機師所主張聘僱期間的年資計算的部分，經查其勞保均由長榮航空進行投保，其聘僱許可所登載雇主的身分均為長榮航空。」
-
-工會強調，日前有跟長榮進行調解不成，如果長榮持續不認列這些年資，勞動部應該停止核發後續的外籍機師聘僱許可，也強調會視全案進展，評估透過管道向國際民航組織申報。
-
-> 原文出處：[長榮拒認外籍機師部分年資 桃園機師工會赴勞動部抗議 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838905)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 誆可介紹大型活動市集擺攤 台東攤商控遭詐1.4萬訂金 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-台東市知名的鐵花聚落微光市集有一名來自南部的調酒攤商，表示自己認識南部大型活動市集，可以包場擺攤做生意但要先付訂金，有一家攤商不疑有他交付訂金，但台東的攤商追查卻發現，南部根本沒有這樣的活動，6日晚間會同其他攤商一起要討回訂金並報警處理。
-
-6日晚間台東市區微光市集的攤商圍著一個南部來的攤商，疑似被詐騙訂金。南部來的攤商向市集攤商佯稱可以合作到高雄大型活動市集擺攤，但要先付訂金，其中一個攤商已交付1萬4000元，接著又要他付訂金參加另一場市集，但受害攤商一查發現高雄跟本沒有這樣的活動，向要這名南部來的攤商還回訂金，雙方發生口角。
-
-市集攤商表示，「因為他又要再騙第2次，才在想說好像是不是有什麼問題，聯繫他之前講的一些知名餐車，然後那個知名的餐車就跟他說沒有這個活動。」
-
-警方隨後趕到，帶回這名楊姓攤商偵訊。而微光市集攤商也在網路社群追查，發現這名楊姓攤商早就詐騙過其他縣市市集攤商，還被法院判刑。台東警方表示，會深入調查釐清案情和事證，再依法送辦。
-
-台東分局偵查隊長林義博說明，「惟報案人後續詢問活動相關細節時，認為對方未能說明清楚，雙方因而發生糾紛，本案件警方已受理在案。」
-
-警方呼籲民眾，與他人合作發生金錢交易，應該要查明合作對象和相關契約並保留證物，也不要輕易交出個人財物。
-
-> 原文出處：[誆可介紹大型活動市集擺攤 台東攤商控遭詐1.4萬訂金 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838903)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 馬頭山動物遭遊蕩犬攻擊致死 環團籲政府加強防治、查緝 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-高雄馬頭山近年發生多起梅花鹿、穿山甲等野生動物，遭遊蕩犬攻擊致死、啃食的案件，上（11）月還出現疑似染上狂犬病的鼬獾闖入民宅院子追逐家犬。當地環團今早召開記者會，希望政府能設法防治並加強查緝。
-
-草叢散落梅花鹿的遺骸，骨頭斷面有啃食痕跡。環團7日召開記者會，指出高雄馬頭山遊蕩犬問題日益嚴重，去（2025）年至今梅花鹿遭獵殺案就超過10起，且攻擊模式已從單純咬死升級到以野生動物為食。
-
-高雄市馬頭山自然人文協會會長黃惠敏指出，「原本是遊嬉戲這些野生動物，但是我們現在所觀察，實際記錄到的是已經開始生食、啃食這一些野生動物，那這個也是我們非常擔憂的。」
-
-不只梅花鹿，屏科大今年在當地追蹤的11隻穿山甲幼獸目前有6隻死亡，其中3隻確定死於遊蕩犬攻擊。
-
-屏科大野保所助理教授孫敬閔表示，「屍體都散落在地上各處，甚至有一些個體只剩鱗片跟內臟，其他部位都不見了，應該是被遊蕩犬吃掉的狀況。」
-
-遊蕩犬因獵殺漸漸出現野性，儘管動保處持續捕捉，數量卻沒有減少；不只野生動物遭殃，社區老人及小孩也曾遭攻擊。
-
-高雄旗山區三協里里長劉文寶說道，「小孩若沒有2個以上，像小孩他若是一個人，有時候遊蕩犬會去咬小孩，裡面大人若在樓上，沒人知道就會發生事情。這若不處理早晚有一天會發生，因為你看來的狗不是1隻、2隻，是一大群至少4、5隻。」
-
-監視器拍下鼬獾在院子追逐家犬，環團懷疑鼬獾疑似染上狂犬病才異常躁動，萬一染病鼬獾跟遊蕩犬發生衝突，恐怕使疫情擴散。環團呼籲政府正視問題，從源頭加強查緝不當餵養及棄養，別讓居民及野生動物生活在恐懼中。
-
-> 原文出處：[馬頭山動物遭遊蕩犬攻擊致死 環團籲政府加強防治、查緝 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838902)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 薔琵巨浪將卡車、吊車打入海中 花蓮港務公司耗時近月吊掛上岸 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-今（2026）年10月薔琵颱風帶來強勁的巨浪，將花蓮港東堤來不及撤退的一輛工程吊車和一台卡車打入海中，因墜落的地點深達20幾米且海流強勁打撈不易，花蓮港務分公司耗時近1個月才將這2台重機械吊起。
-
-薔琵颱風帶來的巨浪相當驚人，花蓮港東堤上的紅燈塔都快要被吞沒，當時就有工程單位來不及撤退，一輛載著4人的卡車遭浪捲入海中，所幸第一時間都被海巡隊救起。
-
-花蓮漁港安檢所所長蔡柏寧少校説明，「本所人員接獲通報後隨即啟動救援機制，駕駛救生艇抵達現場後順利完成救援任務，經初步檢視4名落海民眾意識清楚，其中2名有輕微擦挫傷情形。」
-
-沒想到隔天10月22日巨浪又將另外一輛已無法撤退的吊車打入海中，因墜落地點屬於航道，為避免影響船隻進出，花蓮港公司隨即進行打撈工作。
-
-花蓮港務分公司工程處處長鄭璟生表示，「我們必須要潛水人員下去，用鋼索把它找到最佳的吊起支撐點；第2個就是說它掉下去的時候會沉底，沉底的話必須要有一定浮力去讓它上來，所以這部分，我們是用每一次車機吊起來都是用4個以上的大型浮筒去打氣。」
-
-由於該位置水深約20幾米，加上水流強勁，導致打撈工作相當不易，包括確認位置後又遇到吊車卡入海底石塊與鋼筋，最後利用大型水塔當作浮筒拉升才完成工作，對潛水員來說是不小壓力。
-
-花蓮港公司委託打撈團隊和平潛水張冠正教練回應，「我們是為了健康，才到減壓艙再做一個安全體檢的動作，因為我們連續在水下至少待4到5支氣瓶的時間了，平均都是在25米到27米深的地方。」
-
-花蓮港務分公司強調，東堤碼頭近年來受到地震與颱風帶來的強勁海浪侵襲下，不少區域都在進行修復工程，這次事件所幸沒有人員傷亡，未來會要求廠商在颱風來臨前人員和機具都必須提早撤離。
-
-> 原文出處：[薔琵巨浪將卡車、吊車打入海中 花蓮港務公司耗時近月吊掛上岸 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838901)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 台中透天厝深夜遭祝融 1家6口平安獲救 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-中市北屯區昌平路一段一間透天民宅今（7）日凌晨1時許驚傳火警，由於1樓當時陷入火海，起火後竄出大量濃煙不斷往上竄，導致樓上正在熟睡的1家6口受困無法下樓。消防局獲報後緊急出動破壞器材鋸開鐵捲門搶救，並利用共生面罩順利將6人全數救出，所幸都沒有受傷；住戶白天重回現場整理時透露，疑似是行動電源在1樓充電引發火勢，但詳細原因仍有待火調人員進一步釐清。
-
-大批消防車輛與警消人員，接獲報案後緊急趕往台中市北屯區昌平路一段的這處透天厝，現場冒出大量濃煙，警消趕緊動用破壞器材破門搶救，因為傳出裡頭有1家6人受困在樓上。
-
-附近民眾陳先生表示，「一樓燒起來，要下來衝不下來，只好又跑上去呀。」
-
-火警發生在7日凌晨1時左右，台中市消防局立刻派遣16車共33人馳援到現場，發現建築物為4樓RC結構加蓋4樓鐵皮，當時1樓已經濃煙密布，6名住戶因為濃煙無法下樓。消防人員趕抵現場破門灌救，並迅速以共生面罩將6人全數平安救出，火勢也在半小時內控制及撲滅。
-
-台中市消防局文昌分隊小隊長林永濬說明，「2樓有3個受困者，3樓有3個，我們同仁用共生面罩上去把人帶下來，應該都在睡夢當中，所以都穿著睡衣，然後就是阿嬤年紀比較大有受到驚嚇。」
-
-而白天重回現場，這棟透天厝1樓是從事賣檳榔的店面，客廳的家電與雜物燒得焦黑，火調人員也在現場仔細採證。倖存的住戶回到家裡收拾善後，表示起火原因疑似是當時有行動電源正在1樓充電所致。
-
-同住家人黃小姐指出，「有可能是插座，因為我們就習慣性就會插著行充，可能是那個地方行充著火，老房子可能線路也舊了，所以應該是那個原因。」
-
-同住家人表示，當時為了避免吸入濃煙只能往上跑，所幸消防人員迅速到場破門，協助將6人平安救出，所幸都僅受到驚嚇、身體並無大礙。至於確實的起火原因是否為行動電源充電引發，還有待火調進一步調查釐清。
-
-> 原文出處：[台中透天厝深夜遭祝融 1家6口平安獲救 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838900)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 紐約華裔廚師遭青少年圍毆身亡 數千人聚集布魯克林大橋抗議 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-紐約一名42歲的華裔移民廚師11月底搭地鐵返家途中，遭多名青少年追打成重傷，經多日搶救還是在12月4日傷重不治，引發亞裔社群憤慨。紐約民眾5日走上布魯克林大橋，要求司法還死者公道，也呼籲政府加強地鐵安全。
-
-手持標語、高喊口號，數千名紐約民眾5日聚集布魯克林大橋，為不幸喪命的華裔移民梁杰才上街示威，並要求當局追究責任。
-
-示威者表示，「我今天非常憤怒，我要為梁討回公道，去年我自己也曾在布魯克林遭到一群孩子攻擊，我報了警，但警方告訴我因為對方未成年。」
-
-紐約乘客聯盟創辦人暨主席德蘇薩質疑，「凌晨12時到5時的地鐵安全巡邏呢？根本看不到人。」
-
-今（2026）年42歲的梁杰才，2022年從廣東移民到美國紐約，在布魯克林一家粵菜餐館擔任廚師，並將大部分收入寄回老家，扶養75歲的母親、11歲的兒子，以及需要長期醫療照護的妻子。
-
-11月25日晚間下班搭地鐵返家途中遭到3名青少年攻擊，從車廂一路追打到月台，頭部受到嚴重創傷，送醫搶救9天仍在12月4日不治，家屬忍痛決定捐出他的器官，希望延續他人生命。事件也引發外界質疑，是否涉及反亞裔仇恨犯罪。舊金山6日舉行燭光追思會。
-
-悼念者認為，「毫無疑問，這起案件就是仇恨犯罪，沒有任何藉口也沒有任何理由。」
-
-3名嫌犯年齡分別為12歲、15歲和17歲，其中2人被控企圖謀殺及傷害罪，另1人則被控幫派暴力攻擊等罪名。布魯克林地方檢察官表示，待法醫完成驗屍報告後，將尋求對17歲嫌犯追加謀殺罪。
-
-紐約市長曼達尼（Zohran Mamdani）則表示，梁杰才的遭遇讓亞裔、華裔社群及全市服務業工作者深感悲痛，所有深夜下班搭車返家的民眾都應該能夠平安回家。
-
-> 原文出處：[紐約華裔廚師遭青少年圍毆身亡 數千人聚集布魯克林大橋抗議 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838899)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 艾森科特宣告組閣成功 以色列國會1週內舉行信任投票 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-以色列政壇將迎關鍵歷史轉折。在加薩戰火中痛失愛子的以軍前總參謀長艾森科特（Gadi Eisenkot），在組閣期限屆滿前3小時壓線達陣，成功整合在野勢力，只要本週國會信任投票過關，將正式終結納坦雅胡（Benjamin Netanyahu）長達19年的執政，為撕裂的以色列開啟變革和修復新局。
-
-以色列正直黨黨魁、前參謀總長艾森科特，在28天組閣期限屆滿前3小時，成功整合在野政黨勢力，6日晚間正式通知總統赫佐格（Isaac Herzog），表示決定將以色列第38屆政府提交國會尋求批准，國會1星期內將進行表決。
-
-艾森科特說明，「別無選擇，只能先組成一個新政府、一個緊急政府，並以此為基礎，在穩定且強勢的立場上，繼續協商以擴大執政聯盟。」
-
-艾森科特並沒有等待以色列極端正統派政黨點頭入閣才宣布，而是果斷決定先以變革陣營既有的47席組成少數派緊急政府。
-
-根據以色列議會規則，信任投票只需贊成票多於反對票的簡單多數即可通過，並不需要達到過半的61票，加上阿拉伯政黨共19席集體表態，以「拉下納坦雅胡」為優先目標，以及前總理貝內特（Naftali Bennett）政黨6名議員倒戈加入正直黨，也大幅穩固了艾森科特領導的正當性。
-
-艾森科特表示，「而現在正確的做法就是成立一個新政府，讓它踏上這段漫長、艱辛卻必要的旅程，邁向穩定與安全的避風港。」
-
-現年66歲的艾森科特，為摩洛哥的猶太移民，長達41年的軍旅生涯，曾擔任以色列國防軍參謀總長，2023年加薩戰爭爆發，他25歲的小兒子跟兩名外甥先後戰死。經歷喪子之痛，艾森科特公開痛批納坦雅胡為了政治私利拖延戰爭，促使他在2024年退出戰時內閣，2025年成立正直黨。
-
-如果艾森科特通過國會表決順利上台，將正式終結納坦雅胡超過19年的執政，加上艾森科特已經表態，以色列目前沒有立即重啟對伊朗軍事打擊的迫切需求，與美國總統川普（Donald Trump）主張先不挑起新衝突的立場一致。
-
-同時，艾森科特也願意配合川普的加薩戰後和平計畫，引入國際穩定部隊與人道援助，並承諾強力打擊約旦河西岸屯墾者的暴力，有望修補與美歐及阿拉伯鄰國的關係。
-
-> 原文出處：[艾森科特宣告組閣成功 以色列國會1週內舉行信任投票 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838889)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 聖嬰現象引發連日豪雨 厄瓜多5童遭土石流活埋 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-極端天氣導致全球災情頻傳，在南美洲的厄瓜多，因為聖嬰現象引發連日豪雨，西北部偏遠地區發生土石流，造成一戶民宅遭土石掩埋，至少5名孩童不幸喪命；而在日本的九州和四國，6日同樣降下暴雨，香川縣和愛媛縣大約有2000戶停電，就連歷史悠久的福岡國際馬拉松也因此取消。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304018%2Fconversions%2FlvjcWpgojAZcy20O2OeJbgizv0KiBJWpUzC5HviT-cover_lg.webp&q=75)
-
-連日暴雨讓厄瓜多不少道路被洪水淹沒、滿目瘡痍，中部省分偏遠社區，週六晚間更發生嚴重山崩，民宅遭到土石掩埋；救難人員連夜開挖，尋獲同一戶人家的5名孩童遺體，當地也宣布哀悼3日；西部的聖文森特，同樣因為豪雨爆發土石流與洪水、災情慘重。
-
-聖文森特居民賈西亞說道，「我往外看，就看到土石流衝過來。這場土石流規模非常大，根本來不及反應，也來不及搶救任何東西。什麼都沒了，就這樣一直衝過來，現場簡直是一片混亂。」
-
-厄瓜多從8月底發布聖嬰紅色警戒以來，已累計超過2500起惡劣天氣事件，與數十起死亡案例；西部馬納比省長指出，聖文森特這波災情嚴重程度，堪稱當地近幾十年來前所未見。
-
-馬納比省長奧蘭多（Leonardo Orlando）指出，「聖文森特目前的情況堪稱近幾十年來前所未見的災難，這就像2016年的地震，以及1997到1998年間聖嬰現象時一樣嚴重。」
-
-鏡頭轉到亞洲，日本九州與四國6日出現強降雨與雷雨，香川縣和愛媛縣合計約有2000戶停電，部分研判為遭到雷擊；九州多地發布土石災害警戒與疏散令，6日往返福岡、長崎、佐賀、熊本等地的航班也紛紛取消或延誤，原定當天舉行的「福岡國際馬拉松」更因暴雨考量安全而取消。
-
-包括九州北部在內的49個觀測點，測得12月歷史最高降雨紀錄，福岡縣、佐賀縣及長崎縣部分地區，更發布第4級大雨危險警報。
-
-佐賀小城市居民表示，「還沒反應過來我就身處水中，水位上升得非常快。」
-
-同一天在沖繩舉行的「那霸馬拉松」，卻在12月意外碰上高溫天氣，導致中暑跑者增加，主辦單位在開跑後首度提前喊停。
-
-從南美的山崩洪災，到日本的暴雨與異常高溫，極端氣候正持續考驗各地的防災與應變能力。
-
-> 原文出處：[聖嬰現象引發連日豪雨 厄瓜多5童遭土石流活埋 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838883)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 台中26歲駕駛衝撞路旁6機車 警方確認無毒駕、酒駕 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-昨（6）日下午，台中西區忠明南路上，一名年約26歲的朱姓男子疑似精神不濟，開車失控衝向路邊，撞毀停車格裡的6輛機車，最後撞到大樓柱子才停下，警方確認駕駛沒有酒駕或毒駕，所幸路人當下及時閃避，沒有造成人員傷亡。
-
-黑色休旅車車頭嚴重凹陷，直接卡進了大樓的柱子裡，人行道上零件散落一地，還有機車被撞得車殼碎裂，連坐墊都不翼而飛，橫躺在路邊。
-
-這起車禍發生在6日下午3時半左右，一名年約26歲的朱姓男子開車疑似精神不濟，突然失控偏離車道，直接朝路邊的停車格與人行道猛烈衝撞。
-
-目擊民眾表示，「他就說他睡著了，然後從那邊就機車這樣一路撞過去，然後撞到柱子上去。覺得很恐怖，有路人差點被撞到。」
-
-事發在台中的忠明南路上，朱姓男子一路往公益路方向行駛，失控橫掃停車格裡的6輛機車，還波及到大樓外牆，警方到場實施檢測，確認駕駛沒有酒駕或毒駕，詳細肇事原因仍有待進一步釐清。
-
-台中第一分局交通分隊小隊長蔡世杰說明，「行駛不慎失控，碰撞停放於忠明南路停車格內之6輛機車及大樓外牆。本件事故無人受傷，經調查駕駛無酒、毒駕之情事，警方詳細蒐證交由鑑定單位釐清肇事原因。」
-
-路過行人心有餘悸，所幸這起意外沒有造成任何人員傷亡，不過現場6輛機車和大樓設施都有受損的情形，後續賠償責任還需要進一步確認，警方也呼籲用路人切勿疲勞駕駛，以免一時分神波及無辜。
-
-> 原文出處：[台中26歲駕駛衝撞路旁6機車 警方確認無毒駕、酒駕 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838880)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 外媒指輝達要求暫停伺服器出貨 華碩、仁寶發重訊強調一切正常 ｜ 公視新聞 PNN
-
-*2026-12-07*
-
-外媒指輝達要求暫停伺服器出貨 華碩、仁寶發重訊強調一切正常
-
-隨著美國持續收緊AI晶片出口管制，輝達也開始重新檢視台灣供應鏈的出貨流向。有外媒報導，輝達要求台灣部分合作夥伴，暫停搭載先進晶片的AI伺服器出貨，華碩、仁寶一度遭點名，不過2家公司在昨（6）日晚間都發布重訊澄清。
-
-兩家公司都強調，伺服器業務及出貨一切正常，並嚴格遵循各國出口管制相關法規。
-
-對此，經濟部昨日晚間也發布3點聲明，已經和美方合作，針對高階AI伺服器違規轉運問題展開調查，目前已有數起案件進入司法程序。另外，經濟部也正依據台美對等貿易協定及《貿易法》授權，研議擴大高階晶片等高科技貨品的出口管制配套。
-
-> 原文出處：[外媒指輝達要求暫停伺服器出貨 華碩、仁寶發重訊強調一切正常 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838878)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 高雄嘉興國小百年雨豆樹 成岡山區唯一「受保護樹木」 ｜ 公視新聞 PNN
-
-*2026-12-06*
-
-高雄市岡山區嘉興國小有一棵百年老樹，為了讓這棵樹有足夠成長的空間，先前學校改建，就把跑道中斷40公尺。這段故事流傳至今，農業局特地把這棵百年老樹列為保護樹木。
-
-校園中奇特的景象，操場的跑道突然中斷消失不見了，原來這是嘉興國小師生為保護校園內一棵約130歲的百年雨豆樹，刻意做的友善設計。
-
-民國102年當嘉興國小進行校舍和操場改建時，師生摒棄工程師興建截根牆的設計，除了將新校舍退後，也將跑道中斷40公尺，讓老樹根系有足夠空間生長，形成全國少見的「U型跑道」，為的就是這棵在學校創立之前就已經存在的老樹。
-
-嘉興國小六年級學生蔡傑任認為，「這棵大樹就像全校一起撐起的大傘。」
-
-另一名嘉興國小五年級學生柯昕妍則說道，「陪伴我們從一年級到五年級，我覺得這是一個很棒的生活。」
-
-跑道為老樹縮短40公尺，曾引發部份家長的反對，但現在卻成為「人為樹讓路」的校園實踐教材，看似少了一段跑道，卻多了環境永續的空間。
-
-嘉興國小校長鍾季娟表示，「在跑道上鋪上石灰、石灰線，就像以前我們小時候還沒有PU跑道的時候那個情景，空間的退讓也是讓小朋友學到尊重與共融。」
-
-在嘉興國小5日的106週年校慶中，農業局為老樹舉辦「受保護樹揭牌儀式」，並頒發身份證。
-
-高雄市政府農業局副局長高鎮遠表示，「希望讓更多的人知道這一段感人的故事以外，也希望更多的市民能夠愛惜我們高雄的老樹。」
-
-農業局表示，高雄市目前列管734棵特定紀念樹木，僅18棵列為受保護樹木，而嘉興國小這棵百年雨豆樹，是岡山區首棵且目前唯一受保護的樹木，兼具保育和教育的雙重意義。
-
-> 原文出處：[高雄嘉興國小百年雨豆樹 成岡山區唯一「受保護樹木」 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838860)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 林保署與花縣合作優化棲地 盼提升一級保育類狐蝠數量 ｜ 公視新聞 PNN
-
-*2026-12-06*
-
-花蓮是全台臺灣狐蝠族群最穩定生長的縣市，近年來數量已從50隻增加到210隻，但因還是處於極度瀕危的一級保育類野生動物，林保署與花蓮縣府合作優化棲地，目標5年內將花蓮的台灣狐蝠數量提升至500隻。
-
-研究人員在花蓮市的美崙山、美崙溪、北濱出海口等處仰著頭，不斷的搜尋一級保育類野生動物台灣狐蝠，不過牠們白天幾乎都掛在樹上睡覺可不太好找，只能靠接收器來搜索。
-
-洄瀾風生態研究團隊人員指出，「聽這個聲音，有這個聲音表示牠在附近，嘟嘟（訊號的聲音），這個聲音嘟嘟嘟。」
-
-好不容易在縣議會門口的大王椰子樹上，發現了一隻叫做小美的母蝠，牠因為附近修剪樹木曾失蹤一陣子，研究人員表示，這幾年狐蝠的數量雖然從50幾隻增加到210隻，但還是屬於極度瀕危的野生動物，只要有天然災害或人為干擾，都會影響族群數量。
-
-林保署花蓮分署保育科技正朱何宗說明，「譬如說連續的颱風，那個植物，果實的植物青黃不接的話，對牠們來講都是一個致命性的威脅，另外比如說像突然的疾病，也有可能造成族群量的崩毀，在人為干擾的部分，樹木修剪或者是農藥使用都有可能會對牠造成非常嚴重的潛在影響。」
-
-為了要讓花蓮的台灣狐蝠可以穩定成長，林保署花蓮分署特別與花蓮縣府合作，串聯各機關、學校成立狐蝠保育聯盟，並取得OECM其他有效地區保育認證。
-
-林保署花蓮分署分署長黃群策表示，「以學校、公園、機關用地為單位，讓它強化這些相關的，牠的食源跟牠的日棲所，這樣我想我們應該未來5年，我們跟縣府一起合作，我們希望說能夠讓花蓮的狐蝠，能夠從現在的200多隻，變成500隻的一個願景。」
-
-林保署強調，花蓮是台灣狐蝠族群最穩定生長的縣市，主要棲地為市區的美崙山、美崙溪一直延伸到出海口，狐蝠每年只能繁殖一次、一次只有一胎，因此族群數量成長緩慢，需要大家一起保護。
-
-> 原文出處：[林保署與花縣合作優化棲地 盼提升一級保育類狐蝠數量 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838859)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 疑煙火威力過猛震碎3民宅玻璃 雲林參天宮允全額賠償 ｜ 公視新聞 PNN
-
-*2026-12-06*
-
-雲林縣四湖鄉的參天宮，5日晚間因為友宮贊香而施放大型煙火助興，引起強烈爆炸聲響，疑似煙火威力過大，不僅震得監視器劇烈晃動，附近3戶民宅玻璃也出現碎裂，讓居民飽受驚嚇。廟方事後承諾全額賠償，但消防局表示，當晚並未接獲施放煙火申請，施放是否符合相關規定，也引發關注。
-
-宮廟活動現場，廟前廣場擠滿人潮，主持人帶領民眾倒數，準備施放煙火。隨著倒數結束，煙火接連升空，板車上的煙火不斷發射，強烈火光伴隨震耳欲聾的爆炸聲，場面相當驚人。
-
-煙火接連爆炸，威力驚人，瞬間白煙竄天，伴隨劇烈火光，就連廟宇前的監視器都被震得不斷晃動。這是5日晚間，雲林縣四湖鄉參天宮，因友宮贊香活動施放煙火的畫面。不過，疑似煙火施放威力過大，附近民宅的玻璃也被震碎。
-
-來到參天宮附近民宅，落地窗上方的玻璃幾乎全數碎裂，突如其來的狀況，讓附近居民既無奈又心驚。一共有3戶民宅玻璃都因此破損，有的玻璃全破，有的碎成了蜘蛛網狀。好在當時沒有人站在門窗邊，否則後果不堪設想。
-
-另一名受影響居民則說道，「住在這邊聽放炮，沒有像昨日那種炮。」
-
-還有其他受影響居民表示，「一開始我們認為就是這麼近，所以有這麼大的震動，但是我們實際上去二樓看，就是玻璃都震碎，不知道這一批是煙火的問題，還是施放人的問題不曉得，但就是膛炸。」
-
-施放煙火造成鄰近民宅玻璃破損，廟方表示，這是意外，事發後第一時間就前往住戶家中關心，也承諾針對所有受損財物，全額負起賠償責任。
-
-參天宮總務股長吳川上回應，「安全第一呀，放炮一定會放，但是不要放太多，呼籲他們不要放太多。」
-
-宮廟為了營造熱鬧氣氛施放煙火，卻造成鄰近民宅受損，不僅讓居民受到驚嚇，事後還得自行清理滿地碎玻璃。雲林縣消防局則表示，當晚並未接獲宮廟申請施放煙火，提醒民眾，若發現疑似違規施放爆竹煙火，可立即通報警方或消防單位，共同維護公共安全。
-
-> 原文出處：[疑煙火威力過猛震碎3民宅玻璃 雲林參天宮允全額賠償 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838858)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 國道拖吊費30年首調漲 2027年元旦起漲10%至20% ｜ 公視新聞 PNN
-
-*2026-12-06*
-
-30年沒有調整過的國道拖吊救援費，高公局決定明（2027）年元旦調漲，漲幅大約1到2成。另外為了反映夜間救援風險跟成本，每晚8時到清晨6時將加收500元夜間作業費。
-
-下坡路段4輛車追撞，五楊高架泰山轉接道北上出口這起車禍，由於時間正值週日下午3時15分左右，大量北返車潮導致後方立刻塞車，國道警察趕緊到場，所幸拖吊車將事故車輛載走後，路況得以恢復正常。類似的場景不時都在高速公路上演，而國道拖吊救援費率也是每天一樣，30年來沒有調整過，業者高喊成本吃不消，高公局決定明年起調漲，漲幅約10%至20%。
-
-交通部高公局交通管理組主任工程司蔡明哲表示，「包括像是消費者物價指數，還有基本的時薪，來當作我們這次調整的一個參考，30年來物價指數已經飆漲到45%，跟消基會討論後是，大概20%當作我們的上限，以避免民眾負擔過大。」
-
-桃園市汽車拖吊商業同業公會理事長許雅玲指出，「這些年人員的薪資、車輛購置、維修保養、油料以及國道通行費都不斷增加，尤其是現在夜間人力也非常難找，雖然只是反應部分的成本，但我們非常肯定高公局願意傾聽第一線的聲音。」
-
-2027年起高速公路拖吊救援最基本收費：車輛底盤15公分以上、10公里內基本拖救費從1500元調高到1800元，漲幅剛好是高公局設定的最高漲幅20%。另外還增加夜間費用，晚間8時至隔日上午6時，每次加收500元。
-
-蔡明哲說明，「考量到國道在夜間的作業風險是比較高，而且為了國道夜間的事故能夠盡量來做排除，如果在晚上的一個時間有發生事故要進行拖救的話，會收取一個500元的拖救費用。」
-
-而在非國道的快速道路部分，公路局表示為了讓高速公路與快速公路拖吊救援費率收費標準一致，所以也正在研議修正相關規定，預計一樣從明年元旦起，比照國道調漲費率。
-
-> 原文出處：[國道拖吊費30年首調漲 2027年元旦起漲10%至20% ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838857)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## AI恐加速生化武器研發 英情報首長點名中國網攻示警 ｜ 公視新聞 PNN
-
-*2026-12-06*
-
-人工智慧快速發展，英國倫敦5日有民眾上街，要求加強AI監管。同一天，英國軍情六處首長也在卡達杜哈論壇示警，AI可能加速、生化武器研發等，帶來災難性風險。
-
-高舉要求加強監管AI的標語，示威民眾走上倫敦街頭。兩大科技巨頭祖克柏和馬斯克，也被做成巨型人偶，出現在英國首相官邸所在的唐寧街。示威民眾呼籲政府加強AI監管，並暫停資料中心的擴張。
-
-示威民眾賈桂琳說，「占用土地、破壞自然環境，還涉及農地、水資源及廢熱等問題，而且所有的錢都流向上層人士，我們失去工作，他們卻因此大發利市。」
-
-AI潛在的風險，也可能危及國家安全。英國軍情六處首長梅特維利，5日在卡達杜哈論壇發表罕見的公開演說，對AI發展敲響警鐘。
-
-英國軍情六處首長梅特維利指出，「最近幾週我們已經看到AI對網路安全造成的衝擊，資安人員正分秒必爭，修補AI發現的漏洞，以免漏洞曝光並遭到利用，我們應該預期未來將面臨大規模且複雜的網路安全動盪。」
-
-梅特維利警告，AI可能加速生化及自主武器的研發。英國國家網路安全中心日前也預警，未來兩年內，英國關鍵基礎設施可能遭到利用AI發動的網路攻擊，並評估中國可能最具備發動這類攻擊的能力。
-
-梅特維利估計，俄羅斯全面入侵烏克蘭以來，已經有超過60萬名俄軍陣亡。她指出，俄羅斯在戰場上受挫，因而升高對歐洲的敵對行動。
-
-梅特維利認為，「我們應該預期未來的認知作戰將更加激烈，俄羅斯大幅增加假訊息操作預算，AI更讓針對個人的操弄得以大規模進行。」
-
-不過俄羅斯過去多次否認散播假消息以及干預他國政治的指控。梅特維利強調，西方國家有必要與中國合作，共同管理AI風險。英國也將在2027年接任20國集團輪值主席後，把AI安全列為首要議題，希望促成全球AI安全協議。
-
-> 原文出處：[AI恐加速生化武器研發 英情報首長點名中國網攻示警 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838841)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 冒充客運、美妝業者發簡訊詐財 至少40人報案受害 ｜ 公視新聞 PNN
-
-*2026-12-06*
-
-要留意詐騙手法，詐騙集團日前冒充客運、美妝等業者，發送假的交易簡訊，營造信用卡、被盜刷的假象。新竹有一名被害人，按照訊息聯繫假客服，損失將近50萬。刑事局初步統計，11月中下旬以來，不到半個月就至少有40人報案受害。
-
-手機跳通知，訊息收不完，釣魚簡訊席捲而來。冒充和欣客運、小三美日，還有Apple公司，大量發出車票、購物的交易提醒，營造信用卡遭盜刷假象。
-
-台北上班族謝女士說，「通常就是我看前面，我就會知道說那可能是詐騙，通常就不會再細看，可能Email後面就是那種看不懂的網域。」
-
-台北市民沈先生表示，「目前還是比較少遇到，也會直接上官網。」
-
-簡訊四處轟炸，隨機挑人上鉤，新竹就有被害人，收到冒名Apple的帳單通知，謊稱刷了6萬元，買遊戲虛擬寶物，因為信用卡授權失敗，系統將重新扣款。驚慌失措的她從訊息內找到LINE客服，加好友聯繫，損失近50萬元不說，還被拐去操作網銀預借現金，揹上數十萬債務。
-
-刑事局預防科警務正張佳勳指出，「詐騙集團會請民眾開啟自己手邊的網路銀行，把訂單的編號輸入在你的轉帳的帳號上面，那下面的金額請你幫我設定這個止付扣款的這個密碼，交易如果顯示成功的話，那代表你這筆的訂單已經成功地解除。」
-
-11月中下旬以來，不到半個月，至少40人受害。警方示警，詐團不僅用文字誘導，現在也頻頻開LINE視訊，要求被害人點下「派對模式」。一旦照著做，手機螢幕畫面就會同步分享出去，包含被害人輸入網銀帳密等所有操作，以及手機上的任何內容，詐團都能即時看到，有個資等外洩風險。
-
-中央警察大學刑事警察學系教授林裕順說，「透過這個過程，詐團他可以得到你個人的個資，或是金融帳戶的一些資料，更全面的掌握你，知道你的需求，這樣又可以拉近彼此的距離。」
-
-這類釣魚訊息，名目與手法都不斷翻新，像是遠通電收ETC的詐騙簡訊或郵件，也從以往的「催繳停車費」，變成現在的「年度帳戶餘額退費」。可疑訊息滿天飛，國內仍舊詐欺成災，民眾防不勝防。
-
-> 原文出處：[冒充客運、美妝業者發簡訊詐財 至少40人報案受害 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838827)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 台灣人壽、新光人壽爆資安異常 金管會要求檢討身分驗證機制 ｜ 公視新聞 PNN
-
-*2026-12-06*
-
-台灣人壽、新光人壽爆資安異常 金管會要求檢討身分驗證機制
-
-中信金控子公司台灣人壽發生資安事件，而且部分客戶的個資還遭到外洩。今（6）日下午，中信金代台壽發出重訊，指出在12月4日，台壽使用的投保建議書系統，遭未經授權查詢，目前已經啟動相關防禦措施。
-
-這次的異常存取狀況，台壽在官網發聲明致歉，指出部分客戶的姓名、身分證、地址跟電話等個資，已遭到外流，如果接到可疑訊息，要透過官方管道查證。而日前，新光人壽也爆出，電子保單下載系統遭到異常存取，金管會除了要求新光人壽8日提交調查報告，也將要求產壽險公會全面檢討身分驗證機制。
-
-> 原文出處：[台灣人壽、新光人壽爆資安異常 金管會要求檢討身分驗證機制 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838826)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
-
-
----
-## 選後立委補選是否藍白合成焦點 綠委內閣改組將隨情勢討論中 ｜ 公視新聞 PNN
-
-*2026-12-06*
-
-九合一大選落幕，藍綠白三黨都面臨布局立委補選跟2028大選的課題。選後內閣是否改組，同樣牽動民進黨的選戰規劃，綠委郭國文強調，高層一直針對情勢變化有所討論。而藍白合作也成焦點，民眾黨主席黃國昌強調，如果要合作，藍營說到做到是重點。國民黨文傳會主委陳以信回應，健全合作機制是共同課題，檢討合作模式也不等於否定合作方向。
-
-九合一大選結果牽動地方執政跟國會版圖變化，藍綠白面臨立委補選跟2028大選的課題。民眾黨主席黃國昌直言，立委補選黨內有人表達意願，而國民黨還沒有跟民眾黨展開聯繫，至於國民黨主席鄭麗文選前喊出選後將重新檢討跟友黨的合作模式，黃國昌強調，還沒等到藍營的答案。
-
-民眾黨主席黃國昌說，「我題目已經丟出去了，但我沒有得到中國國民黨黨中央任何的回應跟答案，如果要合作的話，怎麼樣讓大家相信會說到做到，這才是重點。」
-
-國民黨立委李彥秀表示，「2028年的總統立委在野黨合作的大方向，是非常明確的，面對民進黨早就已經定位，藍白兩黨的溝通程序也應該要盡早來啟動，凝聚在野的戰力，下架民進黨。」
-
-國民黨文傳會主委陳以信回應，選舉檢討需要時間，檢討合作模式不等於否定合作方向，深化互信、健全合作機制，是藍白兩黨共同面對的課題。而民進黨則面臨選後內閣是否改組，先前行政院長卓榮泰就表態，沒有做深入討論，而為了國家長遠發展，政府會回應社會看法。
-
-民進黨立委郭國文指出，「我覺得內閣改不改組，這個其實沒有太多討論的空間，因為這個畢竟是情勢的變化，其實高層也不斷在討論當中，是否改組。」
-
-包含高雄市長陳其邁、總統府秘書長潘孟安都被點名是可能接任閣揆的人選，而台南市長黃偉哲則證實，已跟總統賴清德談過未來安排，但還沒做出決定。內閣如何變動、藍白合會有什麼改變，都將牽動藍綠白未來的選戰布局。
-
-> 原文出處：[選後立委補選是否藍白合成焦點 綠委內閣改組將隨情勢討論中 ｜ 公視新聞 PNN](https://news.pts.org.tw/article/838825)｜授權：版權屬公共電視文化事業基金會（公視）及公眾
