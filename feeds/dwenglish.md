@@ -1,3 +1,13 @@
+## French billionaire Vincent Bollore slapped at opening of graft trial
+
+*2026-12-08*
+
+The assailant appeared to reference an old dispute between the media tycoon and a former French prime minister after they fell out over a West African railway project.
+
+> 原文出處：[French billionaire Vincent Bollore slapped at opening of graft trial](https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Belgian murderer escapes prison by swapping clothes with teen daughter
 
 *2026-12-07*
@@ -185,16 +195,6 @@ The top court allowed Bilkis Bano to be heard in the appeals of convicts granted
 The opposition has accused PM Anutin Charnvirakul of abusing power and manipulating the 2024 Senate elections.
 
 > 原文出處：[Thailand: PM Anutin faces no-confidence motion](https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Gadi Eisenkot: A former IDF general and Israel's next prime minister
-
-*2026-12-06*
-
-Gadi Eisenkot looks set to take on Israel's top job. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.
-
-> 原文出處：[Gadi Eisenkot: A former IDF general and Israel's next prime minister](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

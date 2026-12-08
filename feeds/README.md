@@ -48,7 +48,7 @@
 - 官方網站：https://cofacts.tw/
 - 授權條款：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間：2026-12-08 01:46 UTC
+- 最新文章時間：2026-12-08 02:41 UTC
 - 訂閱：[XML](cofacts.xml)｜[MD](cofacts.md)
 
 ## 大城誌
@@ -192,7 +192,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 09:42 UTC
+- 最新文章時間：2026-12-08 10:34 UTC
 - 訂閱：[XML](cna.xml)｜[MD](cna.md)
 
 ## SBS 中文（澳洲特別廣播服務）
@@ -228,7 +228,7 @@
 - 授權條款：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 - 轉載條件：新傳媒為新加坡政府全資擁有（淡馬錫控股）的媒體集團；須註明出處 8world 並附原文連結。
 - 公帑資助聲明：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 09:45 UTC
+- 最新文章時間：2026-12-08 10:30 UTC
 - 訂閱：[XML](8world.xml)｜[MD](8world.md)
 
 ## BBC News 中文（繁體）
@@ -237,7 +237,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 中文 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公幣資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 00:39 UTC
+- 最新文章時間：2026-12-08 02:35 UTC
 - 訂閱：[XML](bbcchinese.xml)｜[MD](bbcchinese.md)
 
 ## BBC News 中文（简体）
@@ -246,7 +246,7 @@
 - 授權條款：版权属英国广播公司（BBC）及公眾
 - 轉載條件：BBC 内容受版权保护，须注明出处 BBC News 中文 并附原文连结，仅作资讯传遂。
 - 公帑資助聲明：BBC 由英国纳税人电视牌照费（licence fee）公帑资助；因此公众可以将其内容用于非营利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 00:39 UTC
+- 最新文章時間：2026-12-08 02:35 UTC
 - 訂閱：[XML](bbcsimp.xml)｜[MD](bbcsimp.md)
 
 ## 澳廣視 TDM 新聞（澳門廣播電視股份有限公司）
@@ -255,7 +255,7 @@
 - 授權條款：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 - 轉載條件：TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 09:35 UTC
+- 最新文章時間：2026-12-08 10:33 UTC
 - 訂閱：[XML](tdm.xml)｜[MD](tdm.md)
 
 ## 自由亞洲電台粵語 RFA Cantonese
@@ -273,7 +273,7 @@
 - 授權條款：版權屬澳洲特別廣播服務公司（SBS）及公眾
 - 轉載條件：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS Cantonese 並附原文連結。
 - 公帑資助聲明：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 12:46 UTC
+- 最新文章時間：2026-12-08 13:44 UTC
 - 訂閱：[XML](sbscantonese.xml)｜[MD](sbscantonese.md)
 
 ## NHK World Radio Japan News（English）
@@ -291,7 +291,7 @@
 - 授權條款：版權屬德國之聲（Deutsche Welle）及公眾
 - 轉載條件：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-07 22:46 UTC
+- 最新文章時間：2026-12-08 02:41 UTC
 - 訂閱：[XML](dwenglish.xml)｜[MD](dwenglish.md)
 
 ## BBC News English（英國廣播公司英文）
@@ -300,7 +300,7 @@
 - 授權條款：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 01:32 UTC
+- 最新文章時間：2026-12-08 02:43 UTC
 - 訂閱：[XML](bbcenglish.xml)｜[MD](bbcenglish.md)
 
 ## ABC News English（澳洲廣播公司英文）
@@ -309,7 +309,7 @@
 - 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 01:52 UTC
+- 最新文章時間：2026-12-08 02:45 UTC
 - 訂閱：[XML](abcenglish.xml)｜[MD](abcenglish.md)
 
 ## 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -318,7 +318,7 @@
 - 授權條款：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 - 轉載條件：韓聯社內容受版權保護，須註明出處 韓聯社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：韓聯社為韓國法定國家通訊社，接受政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 10:33 UTC
+- 最新文章時間：2026-12-08 11:19 UTC
 - 訂閱：[XML](yna.xml)｜[MD](yna.md)
 
 ## 原視新聞網 TITV News（財團法人原住民族文化事業基金會）
@@ -372,7 +372,7 @@
 - 授權條款：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 - 轉載條件：TVS 由砂拉越州政府全資擁有之 Sarawak Media Group 營運；須註明出處 TVS 華語並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：砂拉越電視台（TVS）由砂拉越州政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-07 17:02 UTC
+- 最新文章時間：2026-12-08 02:44 UTC
 - 訂閱：[XML](tvsarawak.xml)｜[MD](tvsarawak.md)
 
 ## VietnamPlus 中文（越南通訊社 VNA）
@@ -381,7 +381,7 @@
 - 授權條款：版權屬越南通訊社（Vietnam News Agency）所有
 - 轉載條件：VietnamPlus 屬越南國家通訊社（國家財政撥款）；須註明出處 VietnamPlus 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：VietnamPlus 由越南國家通訊社（國家財政撥款）營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 08:00 UTC
+- 最新文章時間：2026-12-08 09:20 UTC
 - 訂閱：[XML](vietnamplus.xml)｜[MD](vietnamplus.md)
 
 ## 越南人民報網中文 Nhan Dan（越共中央機關報）
@@ -399,7 +399,7 @@
 - 授權條款：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 - 轉載條件：西貢解放日報為胡志明市市委機關報（越南唯一華文日報）；須註明出處 西貢解放日報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：西貢解放日報為胡志明市市委機關報（國有黨政媒體）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 08:59 UTC
+- 最新文章時間：2026-12-08 09:45 UTC
 - 訂閱：[XML](sggp.xml)｜[MD](sggp.md)
 
 ## 柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）
@@ -444,7 +444,7 @@
 - 授權條款：版權屬卡巴爾國家通訊社（Kabar）所有
 - 轉載條件：Kabar 為吉爾吉斯官方國家通訊社；須註明出處 卡巴爾通訊社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：卡巴爾通訊社（Kabar）為吉爾吉斯官方國家通訊社（公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 07:59 UTC
+- 最新文章時間：2026-12-08 08:46 UTC
 - 訂閱：[XML](kabar.xml)｜[MD](kabar.md)
 
 ## 烏茲別克國家通訊社中文 UzA

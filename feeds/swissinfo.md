@@ -156,6 +156,8 @@
 
 艾森科特（Gadi Eisenkot）昨天宣布，他已取得足够支持，可将新政府名单提交国会，以取代长期执政的总理尼坦雅胡（Benjamin Netanyahu）。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 早在以色列10月27日举行国会选举之前，尼坦雅胡便不断扬言将再次打击伊朗。选后尼坦雅胡领导的右翼阵营猛烈抨击艾森科特可能仰赖以色列国会中阿拉伯少数族裔议员的票数，来成功组阁执政。
 
 以色列看守国防部长卡兹（Israel Katz）在艾森科特宣布消息后，在社群媒体平台X发文写道：「艾森科特急着宣布『我已成功』，唯一目的就是要在以色列新政府组成之前，防止以美两国可能联手攻击伊朗。」
@@ -185,6 +187,8 @@
 （法新社贝鲁特6日电） 黎巴嫩政军组织「真主党」（Hezbollah）的支持者今天持续抗议黎巴嫩政府打压真主党，封锁通往首都贝鲁特机场的主要道路，无视总统奥恩呼吁避免让情势进一步升高。
 
 黎巴嫩国营媒体和真主党旗下媒体报导，这波动乱今天进入第6天，抗议民众以卡车、成堆瓦砾和燃烧的轮胎，阻断通往黎巴嫩唯一国际机场的主要公路。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 真主党旗下「玛纳电视台」（Al-Manar）报导，真主党籍国会议员哈山（Hussein Hajj Hassan）表示，不会撤出机场道路上的抗议行动，还说真主党正在「重新组织当地的抗议活动」。
 
@@ -317,8 +321,6 @@
 （法新社北京7日电） 美国纽约一名移民厨师在地铁上遭3名青少年攻击后伤重不治，中国今天敦促美方防范「歧视性」攻击。
 
 中国外交部发言人毛宁在记者会上表示，中方希望美国「采取切实有效措施，防止歧视性的暴力行为」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 42岁的厨师梁杰财11月25日在纽约被3名未成年人殴打后身亡，当地时间12月5日，纽约政界人士和大批市民在纽约举行大规模游行，呼吁为他伸张正义。
 
@@ -1291,8 +1293,6 @@
 （法新社伦敦5日电） 英国警方表示，有2名男子搭乘小船横渡英吉利海峡前往英国途中丧命。就在前一天，另有1名女童在同样危险的偷渡航程中死亡。
 
 英格兰东南部肯特郡（Kent）警方发布声明指出，中午接获通报，得知有2名男子搭乘小型船只横渡海峡时情况令人担忧。警消人员随后赶赴多佛港（Dover）西码头（Western Docks），确认两人皆已死亡，目前正与相关单位合作调查事发经过。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 根据法新社依据官方资料所作的统计，最新这起事故使今年因横渡英吉利海峡而丧命的人数增至至少32人。
 

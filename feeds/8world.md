@@ -1,3 +1,45 @@
+## 骨痛热症病例回升 三个黑区集中在宏茂桥一带
+
+*2026-12-08*
+
+![Screenshot 2025-12-28 at 5.20.05 pm](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F28%2Fscreenshot_2025-12-28_at_5.20.05_pm.png%3Fitok%3D0bJdYvO3&q=75)
+
+本地骨痛热症病例再次回升，截至上星期六（5日）的一周内，共通报92起病例，比前个星期多了14起。
+
+国家环境局网站的最新数据显示，本地今年已累计通报3244起骨痛热症病例。
+
+全岛目前有17个骨痛热症活跃区，当中包括三个集中在宏茂桥一带的黑区。
+
+Dengue cases rise again, with 3 hotspots concentrated in Ang Mo Kio
+
+Local dengue cases have risen again, with 92 cases reported in the week ending last Saturday (Dec 5), 14 more than the previous week.
+
+The latest data on the National Environment Agency website showed that 3,244 dengue cases have been reported locally so far this year.
+
+There are currently 17 active dengue clusters islandwide, including three hotspots concentrated in the Ang Mo Kio area.
+
+本地骨痛热症病例再次回升。截至上个星期六（5日）的一周内，共通报92起骨痛热症病例，比前个星期多了14起。
+
+国家环境局网站的最新数据显示，截至昨天（7日），本地今年已累计通报3244起骨痛热症病例。
+
+全岛目前有17个骨痛热症活跃区，当中包括三个累计出现至少十起病例的黑区。
+
+其中，位于伦多花园（Lentor Gardens）和孟诗阿都拉道（Munshi Abdullah Avenue）一带的黑区，已累计出现38起骨痛热症病例。
+
+另外，宏茂桥4道和5道一带目前也累计出现18起病例。
+
+而宏茂桥2道和西利那德径（Serenade Walk）一带则累计出现15起病例。
+
+我国目前没有出现兹卡病毒和基孔肯雅病毒感染群。
+
+骨痛热症病例持续高于去年同期 专家：或与病毒基因差异有关
+
+![骨痛热症病例持续高于去年同期 专家：或与病毒基因差异有关](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ang_mo_kio_dengue_cluster.jpeg%3Fitok%3DhncIZJmD&q=70)
+
+> 原文出處：[骨痛热症病例回升 三个黑区集中在宏茂桥一带](https://www.8world.com/singapore/dengue-update-3363246)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 【958印象古早】锣鼓声中的风华年代：一代粤剧名伶廖醒华与翡翠玉
 
 *2026-12-08*
@@ -448,39 +490,67 @@ Tharman Shanmugaratnam
 
 
 ---
-## 能源价格高涨 本地商家如何应对成本压力？
+## 涉间谍罪 澳洲逮捕中国男子
 
-*2026-12-07*
+*2026-12-08*
 
-能源价格上涨加剧本地企业的营运成本压力。有蛋糕店8月和9月的电费增加100元到200元。
+澳大利亚警方逮捕一名涉嫌为中国从事间谍活动的男子。当地警方说，这名40岁的澳洲公民今天（8日）在悉尼中央商业区被捕。他被指曾为中国国家安全部收集情报。男子预计将被控外国干预罪。澳洲联邦警察副总长西雷克（Hilda Sirec）告诉记者，男子曾雇用私家侦探，收集一名居住在澳洲、支持香港民主运动的知名活跃人士的资料，包括住址、职业、银行资料、资产和交往人士。《澳洲广播公司》（ABC）报道，男子原籍中国，最初以学生身份到澳洲，并在2015年取得澳洲公民身份。
 
-为节省开支，蛋糕店更换电力零售商、减少蛋糕种类，并减少使用冰箱。专家指出，依赖柴油的企业也可能被迫将额外成本转嫁给消费者。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FB43268EF-318F-46B4-BE28-D7FB3D7B0F91.jpeg%3Fitok%3D4kyd5nVf&q=75)
 
-为降低海外能源供应受阻的风险，我国公布五年计划，加强能源基础设施，并推动能源来源多元化。
+澳大利亚警方逮捕一名涉嫌为中国从事间谍活动的男子。
 
-As energy prices surge, how are businesses in Singapore coping with cost pressures?
+当地警方说，这名40岁的澳洲公民今天（8日）在悉尼中央商业区被捕。他被指曾为中国国家安全部收集情报。男子预计将被控外国干预罪。
 
-Rising energy prices have added to operating costs for local businesses. A bakery saw its electricity bills increase by $100 to $200 in August and September.
+澳洲联邦警察副总长西雷克（Hilda Sirec）告诉记者，男子曾雇用私家侦探，收集一名居住在澳洲、支持香港民主运动的知名活跃人士的资料，包括住址、职业、银行资料、资产和交往人士。
 
-To cut costs, the bakery switched electricity retailers, reduced its cake offerings and used fewer refrigerators. An economist said diesel-reliant businesses may also have to pass additional costs on to consumers.
+《澳洲广播公司》（ABC）报道，男子原籍中国，最初以学生身份到澳洲，并在2015年取得澳洲公民身份。
 
-To reduce the risk of overseas energy supply disruptions, Singapore unveiled a five-year plan to strengthen its energy infrastructure and diversify its energy sources.
+> 原文出處：[涉间谍罪 澳洲逮捕中国男子](https://www.8world.com/world/australia-3363256)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-伊朗战争推高能源价格。国际油价自今年以来已增加超过四成，电价也随之飙升。本地第三季的电价创新高，加剧家庭和企业的成本压力。
 
-受访蛋糕店表示，电费自6月起明显上涨，8、9月的电费增加100元到200元。
+---
+## 不满黄仁勋复职 英伟达股东起诉董事会
 
-为了节省开支，业者除了更换电力零售商，也简化了烘焙流程。
+*2026-12-08*
 
-蛋糕店创办人周俊杰说：“我们减少了店面出售的蛋糕种类，这样就不必制作那么多蛋糕，也能减少储存空间。我们因此不必使用那么多冰箱。就能节省电费。”
+晶片巨头英伟达又被股东起诉。英伟达一名股东上星期五（4日）入禀特拉华州法院，指控公司董事会在首席执行官黄仁勋被揭发同涉嫌同中国情报机构有关联的女高管黄乐发生婚外情后，仍决定让黄仁勋复职，违反了董事会应尽的受托责任。诉状也指控黄仁勋隐瞒同黄乐的关系，同样违反了受托责任。起诉人要求英伟达董事和黄仁勋赔偿公司所蒙受的损失。这些损失可能包括董事会去年批准的总额达2900亿美元（约3749亿新元）的股票回购计划。起诉人认为，黄仁勋当时隐瞒婚外情，导致英伟达股价被人为抬高，而董事会在股价虚高的情况下，批准回购计划。黄仁勋的发言人拒绝对起诉置评；英伟达则还未作出回应。英伟达此前面对投资者提出的联邦证券集体诉讼。美国证券交易委员会、司法部、各州总检察长、国会和英伟达董事会的独立委员会已分别展开调查。
 
-在这同时，本地车主也感受到油价上涨带来的压力。柴油一度比汽油还贵，依赖柴油的商家负担更重。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3Dryi1qqEX&q=75)
 
-南洋理工大学经济学助理教授蔡耀辉博士表示：“对这些企业来说，柴油占营运成本相当大的比重。因此当柴油价格上涨时，企业一般有两个选择。一是自行承担额外成本但利润会减少，二是把增加的成本转嫁给消费者。”
+英伟达股东4日入禀特拉华州法院，指董事会让黄仁勋复职违反受托责任。
 
-为降低海外能源供应受阻带来的风险，我国公布五年计划，加强能源基础设施，并推动能源来源多元化。
+诉状称黄仁勋隐瞒与女高管黄乐的婚外情，黄乐被指同中国情报机构有关联。
 
-> 原文出處：[能源价格高涨 本地商家如何应对成本压力？](https://www.8world.com/singapore/rising-energy-prices-singapore-businesses-coping-with-higher-costs-3362981)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+起诉人要求赔偿公司损失，称隐瞒关系推高股价，影响2900亿美元股票回购决定；多方已展开调查。
+
+Nvidia shareholder sues board over Jensen Huang's reinstatement
+
+A Nvidia shareholder filed a suit in a Delaware court on the 4th, alleging that the board breached its fiduciary duty by allowing Jensen Huang to return to his post. The complaint said Huang had concealed an extramarital affair with female executive Huang Le, who was alleged to have links to Chinese intelligence agencies. The plaintiff is seeking compensation for the company's losses, saying the concealed relationship inflated the share price and affected a US$290 billion stock buyback decision; investigations have already been launched by multiple parties.
+
+英伟达一名股东上星期五（4日）入禀特拉华州法院，指控公司董事会在首席执行官黄仁勋被揭发同涉嫌同中国情报机构有关联的女高管黄乐发生婚外情后，仍决定让黄仁勋复职，违反了董事会应尽的受托责任。
+
+诉状也指控黄仁勋隐瞒同黄乐的关系，同样违反了受托责任。
+
+起诉人要求英伟达董事和黄仁勋赔偿公司所蒙受的损失。这些损失可能包括董事会去年批准的总额达2900亿美元（）的股票回购计划。
+
+起诉人认为，黄仁勋当时隐瞒婚外情，导致英伟达股价被人为抬高，而董事会在股价虚高的情况下，批准回购计划。
+
+黄仁勋的发言人拒绝对起诉置评；英伟达则还未作出回应。
+
+英伟达此前面对投资者提出的联邦证券集体诉讼。
+
+美国证券交易委员会、司法部、各州总检察长、国会和英伟达董事会的独立委员会已分别展开调查。
+
+美国司法部长：无证据显示黄仁勋或英伟达犯罪
+
+![美国司法部长：无证据显示黄仁勋或英伟达犯罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F1796622322-image.jpg%3Fitok%3DT56mOoQF&q=75)
+
+涉违反外国代理人相关法律 黄乐据报遭美国刑事调查
+
+![涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
+
+> 原文出處：[不满黄仁勋复职 英伟达股东起诉董事会](https://www.8world.com/world/nvidia-jensen-huang-3363251)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -601,8 +671,6 @@ Donald Trump warned that if the federal government shuts down, the United States
 根据问询记录，泰特在超速国际拒绝让英伟达进入位于马来西亚的设施进行合规检查后，指示将超速国际列入英伟达的禁售名单，并随即通知首席执行官黄仁勋。不过，英伟达没有将这项决定告知美国政府。
 
 当被问及是否知道超速国际把英伟达晶片转运到中国时，泰特回应说，他至今都不清楚此事，没有人对晶片被转运一事提出质疑。
-
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
 
 ![美国司法部长：无证据显示黄仁勋或英伟达犯罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F1796622322-image.jpg%3Fitok%3DT56mOoQF&q=75)
 
@@ -806,79 +874,29 @@ Russia said progress in trilateral talks involving the United States, Russia and
 
 
 ---
-## 特斯拉与SpaceX无法达成共识 终止合并谈判
+## 意甲：菲奥伦蒂那击退卡利亚里
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-03t160207z_1053646335_rc2dslacnrxo_rtrmadp_3_tesla-agm.jpg%3Fitok%3D1W92kOFC&q=75)
+意大利甲组足球联赛消息：威尼斯以2比1，击败萨索洛。菲奥伦蒂那以3比1，击退卡利亚里。
 
-美国太空探索科技公司SpaceX创办人、首席执行官马斯克（Elon Musk）。（图：路透社）
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fap26341737028951.jpg%3Fitok%3DBNnQOt__&q=75)
 
-特斯拉和SpaceX因无法就估值等条件达成共识，终止合并谈判。
+菲奥伦蒂那队球员希门尼斯（Alex Jimenez）在对垒卡利亚里队的比赛中带球前进。照片摄于12月7日。（图：美联社）
 
-特斯拉向美国证券交易委员会提交文件公布消息；特斯拉股价一度跌12%，SpaceX股价持平。
-
-马斯克原希望借合并整合特斯拉能源、机器人和制造业务，以及SpaceX火箭、星链和xAI业务，推动AI发展。
-
-Tesla, SpaceX end merger talks after failing to reach agreement
-
-Tesla and SpaceX have ended merger talks after failing to reach agreement on terms including valuation. Tesla disclosed the news in a filing to the US Securities and Exchange Commission; Tesla shares fell as much as 12 per cent, while SpaceX shares were unchanged. Elon Musk had hoped the merger would integrate Tesla's energy, robotics and manufacturing businesses with SpaceX's rockets, Starlink and xAI operations to advance AI development.
-
-美国电动车制造商特斯拉（Tesla）和太空探索科技公司（SpaceX）因为无法就估值等条件达成共识，终止合并谈判。
-
-特斯拉向美国证券交易委员会（SEC）提交文件，宣布这个消息。
-
-特斯拉股价应声下跌，跌幅一度达12%；太空探索科技公司股价则持平。
-
-拥有这两家公司的美国富商马斯克（Elon Musk）原本希望通过合并，整合他的商业王国，加速推进人工智能的发展。如果成功，这将是史上规模最大的企业合并之一，并把特斯拉的能源、机械人和制造业务，同太空探索科技公司的火箭、星链（Starlink）卫星网络和xAI业务整合。
-
-> 原文出處：[特斯拉与SpaceX无法达成共识 终止合并谈判](https://www.8world.com/world/tesla-3363161)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[意甲：菲奥伦蒂那击退卡利亚里](https://www.8world.com/sports/serie-a-3363276)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 澳洲男子涉当街施暴打死女友 驾车逃跑撞伤女司机
+## 西甲：塞维利亚轻取马拉加
 
-*2026-12-07*
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712au.jpg%3Fitok%3DqcJ1dfCe&q=75)
+西班牙甲组足球联赛消息：塞维利亚以6比1，轻取马拉加。
 
-警方封锁案发现场进行调查。（图：ABC News）
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F14%2Fistock-1417647975.jpg%3Fitok%3Dz59WaTI0&q=75)
 
-澳大利亚一名22岁男子涉嫌违反警方发出的家庭暴力保护指示，对23岁女友施暴致死。他事后驾车逃离现场，途中与另一辆轿车相撞，导致一名56岁女司机受伤。
-
-英国《卫报》报道，警方指出，这起命案于星期天（6日）清晨6点40分之前，发生在布里斯班（Brisbane）市中心的玛格丽特街（Margaret Street）。
-
-事发后，多名路人停下脚步，协助受伤女子。
-
-她随后被送院抢救，但最终于当天（6日）下午伤重不治。
-
-警方指出，嫌犯和死者在案发前正在交往，并同住于布里斯班斯普林希尔（Spring Hill）的一处住所，双方此前都曾与警方有过接触。
-
-北布里斯班地区刑事调查督察保罗·布朗（Paul Browne）形容，这起袭击事件特别暴力，警方仍在调查男子的犯案动机。
-
-布朗说，警方需要时间厘清两人在案发前的行踪，以及他们为何会出现在案发现场。
-
-警方相信，男子涉嫌施暴后，驾驶一辆属于女死者的酒红色轿车逃离现场。
-
-他随后在菲利克斯街（Felix Street）与玛格丽特街交界处，与一辆白色轿车相撞，导致车内一名56岁女司机受伤。
-
-布朗说，女伤者已送院治疗，预计能够完全康复。
-
-男子也在车祸中受伤，被送往皇家布里斯班医院（Royal Brisbane Hospital）接受治疗。
-
-警方今天（7日）正式起诉男子，罪名包括一项谋杀罪、导致他人身体受伤的袭击罪、涉及勒颈、窒息或绞杀的罪名，以及非法剥夺他人自由罪。相关罪名均涉及家庭暴力。
-
-男子也被控在受酒精或药物等致醉物质影响下危险驾驶，并导致他人严重身体受伤，以及违反警方保护指示。
-
-男子预计将于当地时间明天（8日）在布里斯班地方法院出庭面控。
-
-警方目前认为，这起袭击事件并非事先策划，而是随机发生，但已确认男子与女死者当时正处于亲密关系，两人也同住一处。
-
-根据报道，昆士兰州警方于2025年推出警方保护指示（Police Protection Directions），旨在减少警员处理家庭暴力事件时所需的文书工作。
-
-这项制度取代了过去的临时保护通知（Protection Notices）。旧制度下，临时保护通知只在法官聆讯正式家庭暴力保护令申请之前有效；新制度则允许警方在现场直接发出保护指示，有效期长达一年，而且无须经过法庭监督。
-
-> 原文出處：[澳洲男子涉当街施暴打死女友 驾车逃跑撞伤女司机](https://www.8world.com/world/brisbane-man-charged-murder-partner-domestic-violence-order-3363001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[西甲：塞维利亚轻取马拉加](https://www.8world.com/sports/laliga-3363266)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1123,66 +1141,6 @@ Italian Cup round of 16: Juventus beat Sassuolo 2-1 to advance to the quarter-fi
 尤文图斯在16强赛中，以2比1击退萨索洛，成功打进复赛。
 
 > 原文出處：[足坛消息：托特纳姆在英超 以1比1踢和富勒姆](https://www.8world.com/sports/epl-itacup-3359941)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 亚洲冠军杯二级足球联赛 狮城水手队晋级16强
-
-*2026-12-03*
-
-亚洲冠军杯二级足球联赛消息：F组的我国狮城水手队在惹兰勿刹体育场举行的最后一场小组赛中，以3比0轻取香港大埔队，以五胜一和的不败战绩，晋级16强。另外，G组的我国淡滨尼流浪队客场以1比2不敌日本的町田泽维亚队，六战全败，在小组垫底，被淘汰出局。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F939506213_1143425398461185_7262481354817357470_n.jpg%3Fitok%3Dg4lWUdGJ&q=75)
-
-我国狮城水手队。（图：Lion City Sailors Football Club）
-
-亚洲冠军杯二级联赛F组，狮城水手3比0击败香港大埔，以五胜一和不败战绩晋级16强。
-
-G组淡滨尼流浪客场1比2不敌日本町田泽维亚，六战全败小组垫底出局。
-
-Lion City Sailors reach Asian Champions League Two round of 16
-
-In Group F of the Asian Champions League Two, Lion City Sailors beat Hong Kong's Tai Po 3-0 to advance to the round of 16 with an unbeaten record of five wins and one draw. In Group G, Tampines Rovers lost 2-1 away to Japan's Machida Zelvia and finished bottom of the group with six straight defeats, exiting the competition.
-
-F组的我国狮城水手队在惹兰勿刹体育场举行的最后一场小组赛中，以3比0轻取香港大埔队，以五胜一和的不败战绩，晋级16强。
-
-另外，G组的我国淡滨尼流浪队客场以1比2不敌日本的町田泽维亚队，六战全败，在小组垫底，被淘汰出局。
-
-Lion City Sailors Football Club
-
-> 原文出處：[亚洲冠军杯二级足球联赛 狮城水手队晋级16强](https://www.8world.com/sports/afc-champions-3359876)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 国际乒联混合团体世界杯：中国和日本队提前晋级半决赛
-
-*2026-12-03*
-
-国际乒乓球联合会混合团体世界杯消息：中国和日本队分别在小组赛中取得七战全胜的战绩，双双提前获得半决赛资格。其中，第一组的中国在今天的小组赛中，以8比0横扫克罗地亚；第二组的日本也以8比2轻取波兰，分别在各自小组中排名第一，稳获四强资格。被列在第一组的新加坡队在前面六场比赛中，取得1胜5负的成绩，唯一一场胜仗是以8比1战胜英国。本届混合团体世界杯采取15局8胜制，每场团体赛由混合双打、男子单打、女子单打、男子双打或混合双打、女子双打或混合双打等盘数组成。每盘原则上打满3局，先累计赢得8局的队伍获胜。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_203412.png%3Fitok%3D2CSVGv1K&q=75)
-
-中国队在小组赛中，以8比0横扫克罗地亚。（图：新华社）
-
-中国和日本队在国际乒联混合团体世界杯小组赛七战全胜，提前晋级半决赛。
-
-中国以8比0横扫克罗地亚，日本以8比2击败波兰，分别稳居各自小组第一。
-
-新加坡队前6场取得1胜5负，唯一胜仗是以8比1战胜英国。
-
-ITTF Mixed Team World Cup: China and Japan advance early to semi-finals
-
-China and Japan both booked their places in the semi-finals early after winning all seven of their group-stage matches at the ITTF Mixed Team World Cup. China thrashed Croatia 8-0, while Japan beat Poland 8-2, leaving both teams firmly top of their respective groups. Singapore have managed one win and five losses from their first six matches, with their only victory an 8-1 win over Britain.
-
-中国和日本队分别在小组赛中取得七战全胜的战绩，双双提前获得半决赛资格。
-
-其中，第一组的中国在今天的小组赛中，以8比0横扫克罗地亚；第二组的日本也以8比2轻取波兰，分别在各自小组中排名第一，稳获四强资格。
-
-被列在第一组的新加坡队在前面六场比赛中，取得1胜5负的成绩，唯一一场胜仗是以8比1战胜英国。
-
-本届混合团体世界杯采取15局8胜制，每场团体赛由混合双打、男子单打、女子单打、男子双打或混合双打、女子双打或混合双打等盘数组成。每盘原则上打满3局，先累计赢得8局的队伍获胜。
-
-> 原文出處：[国际乒联混合团体世界杯：中国和日本队提前晋级半决赛](https://www.8world.com/sports/ttf-mixed-team-world-cup-3359686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1708,6 +1666,70 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 
 ---
+## 《新谣，我们的歌，我们的故事》呈现15首本地原创歌曲
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_culture_xinyao-our-songs-our-story.jpeg%3Fitok%3D3aLiVNZo&q=75)
+
+由新加坡华文教育学会及锡山文艺中心联合主办，新加坡作家协会、新加坡文艺协会及大士文艺协办，并获推广华文学习委员会与德馨学堂支持的《新谣，我们的歌，我们的故事》，将于2027年1月24日（星期日）下午1.30pm至4.30pm，在国家图书馆16楼观景阁举行，入场免费。届时，外交部兼能源、贸易及工业部政务部长颜晓芳将担任主宾。
+
+这场演出以新谣为起点，汇聚诗人、作家、音乐人、歌手及师生共同参与，呈现15首风格各异的本地原创歌曲，借由文学与音乐的跨界碰撞，推动新谣文化的传承与发展。15首曲目创作来源丰富，其中包括新加坡文化奖得主陈志锐副教授的诗作，并由张耀天谱曲、演唱；作曲家兼指挥家郭永秀、音乐人曲班长及作家陈帅等人的作品也将一一呈现，展现本地艺文界多元的创作面貌。此外，歌手张玉华等也将参与演出。
+
+节目策划及发起人林义平早年也是新谣创作人及歌手，参与过新谣专辑《新的起步》与相关演出；投身教育界之后，他也积极在校园推广新谣。此次演出特别邀请2026年“新空下”校园新谣比赛创意组与公开组冠军得主登台，演绎各自的原创作品，实现资深音乐人与年轻学子的跨代交流。
+
+![38年前旧作遇上27岁新声，林义平携手张嘉思唱响《情诗》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_music_chris-lim-new-xinyao-song-mv-launched_01.png%3Fitok%3DUWurxVAX&q=75)
+
+![蔡淳佳的第一位音乐伯乐，是他！林义平让新谣在新时代继续发光](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F12%2Fwhatsapp_image_2026-07-12_at_11.31.58_1.jpeg%3Fitok%3D9ggRFbEC&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[《新谣，我们的歌，我们的故事》呈现15首本地原创歌曲](https://www.8world.com/arts-culture/xinyao-our-songs-our-story-3363286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 舞台剧《夹心》征求女主角 45岁的“林美玲”，你在哪里？
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_mandarin-play-sandwiched-seeks-female-lead.jpeg%3Fitok%3D9j48XcWK&q=75)
+
+本地资深演员吴开深与演员兼编剧卓奕，首次联手打造原创华语舞台剧《夹心》，并正式启动公开选角，以“妹妹，回家吧！”为号召，急寻饰演剧中妹妹“林美玲”的女演员。
+
+预计于2027年5月13日至16日在Centre 42黑箱剧场上演的《夹心》，是一部聚焦新加坡“夹心世代”与失智症照护课题的家庭悲喜剧。吴开深与卓奕不仅担任联合制作人，也将分别饰演大哥“林建华”与二哥“林建明”，目前“三妹林美玲””一角悬空。
+
+在《夹心》的设定中，三兄妹因母亲患上失智症而重新聚首，商讨未来的长期照护安排。由于大哥、二哥各有事业与家庭重担，远嫁并定居悉尼的小妹“林美玲”成了左右一家人决定的关键人物。
+
+根据角色设定，“林美玲“现年45岁，是一名事业有成、育有青春期女儿的职场女性。她并非只是回来探亲的配角，而是与两位哥哥戏份同等吃重的核心灵魂人物。游走于女儿、母亲与专业人士的多重身份之间，“林美玲”既要面对与哥哥们的观念冲突，也要消化内心的愧疚与挣扎。团队希望寻找一位能同时驾驭喜剧节奏、情感爆发力及细腻内心戏的女演员，透过对白与肢体展现丰富的舞台层次。
+
+“林美玲”一角欢迎资深女演员、昔日电视艺人、独立演员及剧场工作者前来试镜，需具备良好的华语表达能力，并能配合2027年5月演出前的排练日程。拥有影视或舞台表演经验者将获优先考虑。
+
+有意者请将个人演艺履历、近期照片、演出片段（如有）及联络方式，电邮至sandwiched2027@gmail.com。入围者将获个别通知安排试镜。
+
+![由卓奕担任导演，《好孩子》原型人物阿真推出圣诞歌舞脱口秀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_sammizhen.jpg%3Fitok%3Dit_9IUjg&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[舞台剧《夹心》征求女主角 45岁的“林美玲”，你在哪里？](https://www.8world.com/e-news/mandarin-play-sandwiched-seeks-female-lead-3363271)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## NONO入狱后，朱海君被目击现身旗山天后宫
 
 *2026-12-08*
@@ -2041,44 +2063,6 @@ B. 算了，没带就没带吧！反正没有十万火急的大事，既来之�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！](https://www.8world.com/life/quiz-are-you-a-control-freak-or-a-free-spirit-when-you-left-your-phone-at-3362921)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 万梓良婉拒与李修贤见面？好友揭背后原因
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_alex_man_01.jpg%3Fitok%3Dtr0Vho8M&q=75)
-
-（综合讯）曾演出本地戏剧《金枕头》、《陌生人》以及经典港剧和电影的69岁影帝万梓良，近年淡出演艺圈，移居中国长沙生活，却屡次传出健康状况不佳，过去出席公开活动时，不仅被拍到走路不稳、需要工作人员搀扶，甚至得靠轮椅代步。近日与他交情深厚的港星吴志雄在直播中透露，李修贤一直挂念老友，希望能安排两人见面，没想到万梓良却直接婉拒，让外界相当关注他的近况。
-
-万梓良传出定居中国长沙， 好友“大B哥”吴志雄透露李修贤一直想和万梓良相聚叙旧，希望透过他居中牵线，未料，却遭万梓良一口婉拒：“这段时间不方便，暂时不会见人了”。消息传出后，让外界好奇两人是否不合，对此，吴志雄否认此事，他澄清万梓良只是状况欠佳，想要在家里安静休养，并非彼此有嫌隙。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_alex_man_02.jpeg%3Fitok%3D26zyRQaO&q=75)
-
-万梓良过去曾透露自己患有遗传性糖尿病，必须长期服药并注射胰岛素控制病情，近年健康状况反覆，双腿不时出现严重红肿，甚至影响神经系统，导致行动明显迟缓，外出时也曾需要仰赖轮椅代步。
-
-![离婚万梓良30年，恬妞享受单身生活：一个人多逍遥！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ent_tien-niu-tian-xiwei_01.jpg%3Fitok%3DUr-xQoQs&q=75)
-
-![68岁万梓良健康亮红灯？王晶揭老友长期酗酒导致糖尿病，如今靠轮椅代步](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F03%2F20260303_ent_alex-man-1.jpg%3Fitok%3Dh6FLsmNP&q=75)
-
-![67岁万梓良罹病难行走，王晶爆料：靠酒吧卖唱维生](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F01%2F20260301_ent_wan-zi-liang-wong-jing_01.jpg%3Fitok%3DjsKD2w-Y&q=75)
-
-![67岁万梓良恶疾缠身仍坚持演出 登台腿软险摔倒](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F04%2F07%2F20250407_ent_alex-man-1.jpg%3Fitok%3DseHuE42f&q=75)
-
-![近年频传健康状况不佳 万梓良3字亲曝现状](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F05%2F20241005_ent_wan-ziliang.jpg%3Fitok%3DZTYbaHKh&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[万梓良婉拒与李修贤见面？好友揭背后原因](https://www.8world.com/e-news/alex-man-3362866)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2423,54 +2407,6 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[海南宝剩余三间餐馆全关？樟宜机场过境区咖啡吐司店照常营业](https://www.8world.com/food/the-hainan-story-closes-remaining-restaurants-3360371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 把优质狗粮当一餐 “Human-grade”宠物食品真的可以安心吃？
-
-*2026-12-07*
-
-一名新加坡女生为了支持同学创业，竟把狗粮当成晚餐，还一口气吃光两包！她将同学研发的三文鱼鳕鱼味和鸭肉味“人类级别”（Human-grade）湿狗粮解冻、加味精加热后当正餐享用。“Human-grade”这个标签通常仅代表“原料达到人类食用级别”，并不意味着整款产品的营养配方、加工杀菌与监管标准都符合人类食品规范。偶尔出于好奇尝一两口未必伤身，但若当成正餐长期食用，健康隐患可不小。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_01.jpg%3Fitok%3DerFyK5qx&q=75)
-
-一名新加坡女生为了支持同学创业，竟把狗粮当成晚餐，还一口气吃光两包！
-
-她将同学研发的三文鱼鳕鱼味和鸭肉味“人类级别”（Human-grade）湿狗粮解冻、加味精加热后当正餐享用。
-
-“Human-grade”这个标签通常仅代表“原料达到人类食用级别”，并不意味着整款产品的营养配方、加工杀菌与监管标准都符合人类食品规范。偶尔出于好奇尝一两口未必伤身，但若当成正餐长期食用，健康隐患可不小。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_03.jpg%3Fitok%3DecPxrsxj&q=75)
-
-猫狗与人类的生理代谢截然不同，狗粮配方专为动物打造，若人类长期照单全收，容易引发以下失衡：
-
-脂溶性维生素过量：部分狗粮会强化维生素A和D，人类过量摄取会在体内累积，长期恐导致肝脏损伤、骨骼疼痛及高钙血症。
-
-高蛋白与高嘌呤负担：动物蛋白、内脏与肉粉比例偏高，长期大量食用会加重代谢负担，推高尿酸、痛风及结石风险。
-
-缺乏纤维与维生素C：狗粮无法提供人体必需的膳食纤维与植物营养素，长期代餐容易引发营养不良及便秘。
-
-该名女生在视频中先解冻再开火加热，虽能降低部分微生物风险，却未必能完全消除隐患。宠物食品与人类食品的加工、包装及储运标准不同，尤其是生肉、冻干或未经充分杀菌的产品，较易潜藏沙门氏菌、大肠杆菌及李斯特菌。若解冻温控不当或加热不彻底，轻则腹痛、腹泻、呕吐，重则引发严重感染。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_02.jpg%3Fitok%3DDOTSJ3jH&q=70)
-
-为补充钙质与矿物质，狗粮常添加骨粉、软骨及特定内脏，此外不少湿粮为提升适口性，钠和脂肪含量也偏高。这些成分未必有毒，但若处理与加工未达人类食用级标准，未磨细的骨骼碎片可能划伤消化道，而长期高油高钠饮食，更会对血压与心血管造成负担。
-
-说到底，“原料可给人吃”与“成品适合人吃”完全是两回事。若真把狗粮当成日常蛋白质来源或平价代餐，可就是拿自己的健康开玩笑了！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[把优质狗粮当一餐 “Human-grade”宠物食品真的可以安心吃？](https://www.8world.com/bodysos/is-human-grade-et-food-really-safe-for-humans-3362821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

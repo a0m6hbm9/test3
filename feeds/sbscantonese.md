@@ -1,10 +1,30 @@
-## 【醫家等你call】白內障何時需要做手術？
+## 全球軍費開支飆升至歷史新高 百大軍火商完整排名
 
 *2026-12-08*
 
-白內障是常見的眼睛疾病，患者會因為眼睛內的晶狀體逐漸混濁，導致視力模糊，影響日常生活。 #sbsaudiopodcast #sbscantonese #cantonese
+隨着全球武裝衝突增加及國防開支上升，全球最大型軍火製造商的總收入創下歷史新高。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[【醫家等你call】白內障何時需要做手術？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/talkback-cataract/4vou7bsz2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[全球軍費開支飆升至歷史新高 百大軍火商完整排名](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/global-military-spend-europeans-lead-increase/4av2gx73t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【房貸監獄擴大】 3% 壓力測試築起轉貸高牆
+
+*2026-12-08*
+
+在利率攀升至18年高位之際，外界開始質疑澳洲的房貸壓力測試規定是否需要重新檢討。因銀行在評估借款人還款能力時，必須在貸款利率之外額外加計3個百分點。在高利率環境下，這使得民眾更難轉貸至利率較低的方案。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【房貸監獄擴大】 3% 壓力測試築起轉貸高牆](https://www.sbs.com.au/language/chinese/yue/podcast-episode/mortgage-prison-08-12-2026/ddy6qediy)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
+## 【醫家等你Call】白內障手術應該何時做？
+
+*2026-12-08*
+
+白內障是常見的眼睛疾病，患者因眼睛內的晶狀體逐漸混濁，導致視力模糊，影響日常生活。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【醫家等你Call】白內障手術應該何時做？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/talkback-cataract/4vou7bsz2)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -12,7 +32,7 @@
 
 *2026-12-08*
 
-財長將公布《年中經濟及財政展望》，面對外界要求政府削減開支、紓緩通脹壓力，查默斯承諾推出100項節省開支措施，其中六項預計每項可節省至少10億元。 #sbsaudiopodcast #sbscantonese #cantonese
+財長將公布《年中經濟及財政展望》，面對外界要求政府削減開支、紓緩通脹壓力，查默斯承諾推出 100 項節省開支措施，其中 6 項預計每項可節省至少 10 億元。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/myefo-grim-picture-unemployment-climbs-economic-growth-slow/wue7bjiua)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -975,23 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 陪審團於周三 (11 月 25 日) 對康登 (Beau Lamarre-Condon) 三項控罪，包括兩項謀殺及一項擅闖私人地方罪作出裁決。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[陪審團一致裁定新州前警員兩項謀殺罪成](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/beau-lamarre-condon-found-guilty-in-double-murder-trial/ss60dsee0)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 【醫療體系負荷】報告：精神健康患者於急症室需輪候近24小時
-
-*2026-11-25*
-
-最新報告顯示，部份精神健康患者在醫院急症室的輪候時間長近 24 小時。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[【醫療體系負荷】報告：精神健康患者於急症室需輪候近24小時](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/new-report-card-on-mental-health-patients-waiting-entire-day-in-emergency-departments/jdaifovob)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 水耕栽培與土壤耕種哪種更優勝？
-
-*2026-11-25*
-
-比較使用水培和土壤耕種的方式，哪種會令植物生長得更快、更健康？ #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[水耕栽培與土壤耕種哪種更優勝？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/which-plants-can-be-grown-both-hydroponically-and-in-soil/ans5lasdd)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

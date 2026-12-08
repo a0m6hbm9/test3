@@ -1,3 +1,65 @@
+## 峇旺阿山需积极代议士 沈桂贤：争取发展改善民生 - TVS
+
+*2026-12-08*
+
+（诗巫7日讯）砂副总理拿督阿玛沈桂贤指出，峇旺阿山需要一名积极主动、懂得把握机会，并勇于向砂政府争取发展与建设的人民代议士，而刘可杰正是积极为当地争取机会的人选。
+
+“如果阿邦佐哈里相信你的话，这座桥已经在策划中，只是还没有机会进行招标。”
+
+沈桂贤表示，一旦跨河桥梁落实，峇旺阿山的整体发展将迎来改变，也将为当地居民带来新的发展契机。
+
+他认为，刘可杰一有机会就积极为当地争取建设，这正是峇旺阿山所需要的人民代议士。
+
+沈桂贤也提到，今年中国驻马来西亚大使表达希望有机会到砂拉越走访达雅节及长屋，刘可杰获悉后，随即主动安排相关行程。
+
+他说，刘可杰安排中国大使到访峇旺阿山长屋，让对方首次有机会深入了解砂拉越长屋文化。
+
+他指出，从争取跨河桥梁建设，到安排中国大使到访长屋，都反映刘可杰善于把握机会，积极为峇旺阿山争取发展及提升当地的曝光度。
+
+“刘可杰一向来，有机会、有任何东西，都想要带给峇旺阿山。如果他成为峇旺阿山的人民代议士，你觉得他还有什么不会去争取？”
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fots-2-pru-raw-cutways-Sambutan-Pra-Krismas-Bersama-Masyarakat-Sibu-n53-bawang-assan-20261207.jpg.jpeg&q=75)
+
+沈桂贤吁凝聚民意力量 支持阿邦佐争取砂权益
+
+沈桂贤强调，一个选区的发展需要有人主动争取，不能只是等待机会，而是必须在有机会时积极向政府反映地方需求，为居民争取更多建设与发展资源。
+
+他也呼吁诗巫选民支持砂盟，包括武吉阿瑟区候选人钱进一、柏拉旺区候选人拿督程明智、峇旺阿山区候选人刘可杰、都东区候选人拿督斯里张庆信，以及南甲区候选人拿督安华拉拜。
+
+他指出，砂总理需要获得强大的民意支持，才能在与联邦政府的谈判中拥有更强的力量，继续争取砂教育自主权、医疗自主权及其他权益。
+
+沈桂贤也强调，砂华人同样是砂拉越子民（Anak Sarawak），应共同关注砂拉越的发展与未来，让砂拉越在我国拥有更重要的地位。
+
+> 原文出處：[峇旺阿山需积极代议士 沈桂贤：争取发展改善民生 - TVS](https://www.tvsarawak.my/2026/12/08/%e5%b3%87%e6%97%ba%e9%98%bf%e5%b1%b1%e9%9c%80%e7%a7%af%e6%9e%81%e4%bb%a3%e8%ae%ae%e5%a3%ab-%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e4%ba%89%e5%8f%96%e5%8f%91%e5%b1%95%e6%94%b9%e5%96%84%e6%b0%91%e7%94%9f/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 沈桂贤：诗巫拟设卫星心脏中心 强化中区心脏医疗服务 - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-11.05.23-PM-1.jpeg&q=75)
+
+（诗巫7日讯）砂政府计划在诗巫设立卫星心脏中心，进一步提升当地心脏疾病诊断与治疗能力，让诗巫及周边地区患者获得更完善的专科医疗服务。
+
+砂副总理拿督阿玛沈桂贤指出，诗巫已经引进心脏磁共振成像（MRI）设备，这是砂拉越第二个专门用于心脏检查的相关设备，全国拥有这类设备的医院也不多，进一步加强诗巫作为卫星心脏医疗中心的条件。
+
+他说，诗巫医院引进这项先进医疗设备，是加强当地心脏医疗服务的重要一步，未来配合卫星心脏中心的发展，将有助于提升砂中区的医疗服务水平。
+
+沈桂贤昨晚出席峇旺阿山区圣诞文娱晚会上表示，砂心脏中心自2011年成立以来，已经为约30万名砂人提供治疗服务，证明专科医疗设施对砂拉越人民的重要性。
+
+他回顾，当年心脏中心成立时，曾面对外界对建设成本及收费的质疑，但经过多年发展，该中心已成为砂重要的医疗设施。
+
+“如果没有这间心脏中心，多少砂拉越人可能无法及时获得所需的心脏治疗？”
+
+沈桂贤强调，医疗建设不能只着眼于大型医院，也必须逐步扩大专科医疗服务的覆盖范围，让不同地区的人民都能受惠。
+
+他表示，诗巫设立卫星心脏中心的方向，正是要进一步完善砂拉越的心脏医疗网络，让当地患者拥有更多就近接受检查及治疗的机会。
+
+> 原文出處：[沈桂贤：诗巫拟设卫星心脏中心 强化中区心脏医疗服务 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e8%af%97%e5%b7%ab%e6%8b%9f%e8%ae%be%e5%8d%ab%e6%98%9f%e5%bf%83%e8%84%8f%e4%b8%ad%e5%bf%83-%e5%bc%ba%e5%8c%96%e4%b8%ad%e5%8c%ba%e5%bf%83%e8%84%8f%e5%8c%bb%e7%96%97/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## 鼓声激荡弦音悠扬 节令鼓Sape跨界交融 - TVS
 
 *2026-12-07*
@@ -92,52 +154,6 @@ Drum Talker Percussion 与古晋中华第一中学二十四节令鼓队期望，
 
 
 ---
-## 军方部署5234军人应对东北季候风 - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FKHALID-PERISIKAN-e1796620867123.jpg&q=75)
-
-（吉隆坡7日讯）为应对东北季候风期间，全国各地可能发生的水灾情况，国防卫队已做好充分准备，随时动员5234名军人以及各类行动资产投入救灾。
-
-国防部长拿督斯里莫哈末卡立今日在国防部军营阅兵场主持“亲善行动”（Op Murni）汇报和推介礼后指出，今年的行动涉及陆、海、空三军，较去年的4428人增加806人，增幅约18%。
-
-“国防部同时也调配了陆海空三方面各类资产，包括5589辆陆路机动装备、344项水上机动装备及17项空中机动装备。”
-
-他补充，所有装备均根据实际行动需求进行配置，包括在发生水灾时，负责将救援人员、粮食及药物运送至陆路交通中断的偏远地区。
-
-他指出，国防卫队也特备关注国家天灾管理机构（NADMA）所鉴定的水灾热点地区、过往灾情记录以及气象局的天气预报，以确保能在第一时间提前调派兵力与救灾装备进驻高风险地区。
-
-国防部也在文告中表示，根据汇报，全国目前鉴定出2414个水灾热点，其中彭亨州最多，共571个，其次是柔佛州312个及霹雳州271个。
-
-> 原文出處：[军方部署5234军人应对东北季候风 - TVS](https://www.tvsarawak.my/2026/12/07/%e5%86%9b%e6%96%b9%e9%83%a8%e7%bd%b25234%e5%86%9b%e4%ba%ba%e5%ba%94%e5%af%b9%e4%b8%9c%e5%8c%97%e5%ad%a3%e5%80%99%e9%a3%8e/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 合约医生问题分批处理 卫长：料明年底前全面解决 - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fzul-doktor-e1796619245270.jpg&q=75)
-
-（布城7日讯）尽管首相拿督斯里安华要求在今年底前解决合约医生问题，但卫生部长拿督斯里祖基菲里阿末坦言，鉴于永久职位的填补工作必须分阶段进行，预计有关问题将在2027年底前全面解决。
-
-祖基菲里今日出席卫生部常月集会后接受媒体访问时表示，由于涉及招聘程序及相关行政机制，整个过程仍需要一定时间。
-
-他说，尽管无法按照首相要求，在今年内全面解决合约医生问题，但卫生部将分阶段推进相关工作，确保各项招聘程序及安排顺利落实。
-
-“虽然有关职位已存在，但相关编制尚未落实。因此，招聘程序将分4批进行，预计最后一批将在2027年10月完成。”
-
-沙砂获750特别职位 已接获452份申请
-
-另一方面，祖基菲里指出，卫生部近期也特别为沙巴及砂拉越提供750个职位，目前已接获约452份申请，反应比预期理想。
-
-他说，为吸引更多医生前往沙巴及砂拉越服务，卫生部也提供多项激励措施，包括让医生有机会继续攻读硕士课程，以及申请联邦全额培训奖励，以促进医生的专业发展。
-
-> 原文出處：[合约医生问题分批处理 卫长：料明年底前全面解决 - TVS](https://www.tvsarawak.my/2026/12/07/%e5%90%88%e7%ba%a6%e5%8c%bb%e7%94%9f%e9%97%ae%e9%a2%98%e5%88%86%e6%89%b9%e5%a4%84%e7%90%86-%e5%8d%ab%e9%95%bf%ef%bc%9a%e6%96%99%e6%98%8e%e5%b9%b4%e5%ba%95%e5%89%8d%e5%85%a8%e9%9d%a2%e8%a7%a3%e5%86%b3/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Polis edar gambar ahli politik dipercayai dalang seludup dadah guna aset TUDM - TVS
 
 *2026-12-07*
@@ -200,34 +216,6 @@ Keseluruhan rampasan dadah dalam kes berprofil tinggi itu dianggarkan seberat 1,
 
 
 ---
-## ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Faskar.banjir-e1796623566883.jpg&q=75)
-
-KUALA LUMPUR, 7 Dis: Angkatan Tentera Malaysia (ATM) berada dalam kesiapsiagaan tinggi bagi memastikan keselamatan rakyat terpelihara sepanjang Monsun Timur Laut (MTL) 2026/2027.
-
-Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin berkata, kementerian setakat ini bersedia menggembleng 5,234 anggota dan pelbagai aset operasi bagi menghadapi kemungkinan banjir di seluruh negara.
-
-Jelas beliau, kekuatan anggota yang dikenal pasti untuk melaksanakan Op Murni tahun ini meningkat 18 peratus berbanding tahun sebelumnya membabitkan Tentera Darat Malaysia (TDM), Tentera Laut Diraja Malaysia (TLDM) dan Tentera Udara Diraja Malaysia (TUDM).
-
-“ATM turut menyediakan 5,589 aset mobiliti darat, 344 aset perairan dan 17 aset udara bagi memastikan pergerakan anggota serta bantuan kepada mangsa banjir dapat dilaksanakan mengikut keperluan operasi.
-
-“Aset udara khususnya berperanan penting untuk membawa anggota, bekalan makanan dan ubat-ubatan ke kawasan terpencil yang sukar diakses menerusi laluan darat ketika berlaku banjir.
-
-“Op Murni ini melibatkan ketiga-tiga perkhidmatan ATM, manakala Panglima Tentera Darat bertindak sebagai peneraju yang menyelaras serta menggerakkan kesiapsiagaan pasukan dalam menghadapi bencana banjir,” katanya pada sidang media selepas menyaksikan persiapan Op Murni di Kementerian Pertahanan, di sini, hari ini.
-
-Menurut Mohamed Khaled, persiapan operasi turut mengambil kira lokasi panas banjir yang dikenal pasti Agensi Pengurusan Bencana Negara (NADMA), selain rekod kejadian terdahulu dan maklumat ramalan cuaca bagi membolehkan penempatan anggota serta aset dibuat lebih awal.
-
-Beliau berkata, MTL yang bermula pada Oktober lalu dijangka berterusan sehingga Mac 2027, menjadikan tempoh kesiapsiagaan ATM kali ini lebih panjang berbanding kebiasaan, khususnya apabila negara turut berdepan pengaruh fenomena Super El Nino.
-
-“ATM bukan sahaja melaksanakan tanggungjawab tindak balas dan sokongan ketika bencana berlaku, malah turut membantu kerja pemulihan selepas banjir termasuk membersihkan rumah, kawasan kediaman dan infrastruktur yang terjejas,”katanya. -TVS.
-
-> 原文出處：[ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS](https://www.tvsarawak.my/2026/12/07/atm-kerah-5234-anggota-lebih-5900-aset-hadapi-monsun-timur-laut/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Sikie nafi Anyi calon mesra GPS, minta pengundi tidak terkeliru - TVS
 
 *2026-12-07*
@@ -253,3 +241,31 @@ Terdahulu, Anyi mengambil keputusan bertanding sebagai calon bebas selepas tidak
 Pada PRU DUN Sarawak ke-13, Alexander berdepan saingan tiga penjuru menentang Anyi dan calon Parti Bansa Dayak Sarawak (PBDS), Tedwin Beti.-TVS
 
 > 原文出處：[Sikie nafi Anyi calon mesra GPS, minta pengundi tidak terkeliru - TVS](https://www.tvsarawak.my/2026/12/07/sikie-nafi-anyi-calon-mesra-gps-minta-pengundi-tidak-terkeliru/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Faskar.banjir-e1796623566883.jpg&q=75)
+
+KUALA LUMPUR, 7 Dis: Angkatan Tentera Malaysia (ATM) berada dalam kesiapsiagaan tinggi bagi memastikan keselamatan rakyat terpelihara sepanjang Monsun Timur Laut (MTL) 2026/2027.
+
+Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin berkata, kementerian setakat ini bersedia menggembleng 5,234 anggota dan pelbagai aset operasi bagi menghadapi kemungkinan banjir di seluruh negara.
+
+Jelas beliau, kekuatan anggota yang dikenal pasti untuk melaksanakan Op Murni tahun ini meningkat 18 peratus berbanding tahun sebelumnya membabitkan Tentera Darat Malaysia (TDM), Tentera Laut Diraja Malaysia (TLDM) dan Tentera Udara Diraja Malaysia (TUDM).
+
+“ATM turut menyediakan 5,589 aset mobiliti darat, 344 aset perairan dan 17 aset udara bagi memastikan pergerakan anggota serta bantuan kepada mangsa banjir dapat dilaksanakan mengikut keperluan operasi.
+
+“Aset udara khususnya berperanan penting untuk membawa anggota, bekalan makanan dan ubat-ubatan ke kawasan terpencil yang sukar diakses menerusi laluan darat ketika berlaku banjir.
+
+“Op Murni ini melibatkan ketiga-tiga perkhidmatan ATM, manakala Panglima Tentera Darat bertindak sebagai peneraju yang menyelaras serta menggerakkan kesiapsiagaan pasukan dalam menghadapi bencana banjir,” katanya pada sidang media selepas menyaksikan persiapan Op Murni di Kementerian Pertahanan, di sini, hari ini.
+
+Menurut Mohamed Khaled, persiapan operasi turut mengambil kira lokasi panas banjir yang dikenal pasti Agensi Pengurusan Bencana Negara (NADMA), selain rekod kejadian terdahulu dan maklumat ramalan cuaca bagi membolehkan penempatan anggota serta aset dibuat lebih awal.
+
+Beliau berkata, MTL yang bermula pada Oktober lalu dijangka berterusan sehingga Mac 2027, menjadikan tempoh kesiapsiagaan ATM kali ini lebih panjang berbanding kebiasaan, khususnya apabila negara turut berdepan pengaruh fenomena Super El Nino.
+
+“ATM bukan sahaja melaksanakan tanggungjawab tindak balas dan sokongan ketika bencana berlaku, malah turut membantu kerja pemulihan selepas banjir termasuk membersihkan rumah, kawasan kediaman dan infrastruktur yang terjejas,”katanya. -TVS.
+
+> 原文出處：[ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS](https://www.tvsarawak.my/2026/12/07/atm-kerah-5234-anggota-lebih-5900-aset-hadapi-monsun-timur-laut/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

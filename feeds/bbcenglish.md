@@ -68,16 +68,6 @@ Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Ro
 
 
 ---
-## Football regulator investigating senior Man City officials
-
-*2026-12-07*
-
-BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.
-
-> 原文出處：[Football regulator investigating senior Man City officials](https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## I'm A Celebrity 2026 winner crowned in series final
 
 *2026-12-07*
@@ -118,6 +108,16 @@ Opponents are scrambling to stop the AfD from forming its first regional governm
 
 
 ---
+## Moment French billionaire is slapped in the face as he arrives at court
+
+*2026-12-08*
+
+French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.
+
+> 原文出處：[Moment French billionaire is slapped in the face as he arrives at court](https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Seven key questions about the UK's social media ban for under-16s
 
 *2026-12-07*
@@ -148,13 +148,13 @@ So-called "seesaw marriages" see partners toggle who can focus entirely on their
 
 
 ---
-## Israel is on the verge of a new government. What next?
+## The unexpected and surprising details in the 958-page Man City document
 
 *2026-12-07*
 
-Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.
+The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.
 
-> 原文出處：[Israel is on the verge of a new government. What next?](https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The unexpected and surprising details in the 958-page Man City document](https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,23 +168,23 @@ Many front pages focus on the incoming social media ban for under-16s.
 
 
 ---
-## The unexpected and surprising details in the 958-page Man City document
+## Israel is on the verge of a new government. What next?
 
 *2026-12-07*
 
-The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.
+Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.
 
-> 原文出處：[The unexpected and surprising details in the 958-page Man City document](https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Israel is on the verge of a new government. What next?](https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Why reading to kids can boost their life chances
+## What we know about New York subway killing of chef Liang Jie Cai
 
 *2026-12-07*
 
-Parents tell BBC News how a reading project is helping their children's chances of a healthy future.
+Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.
 
-> 原文出處：[Why reading to kids can boost their life chances](https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[What we know about New York subway killing of chef Liang Jie Cai](https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,13 +228,13 @@ The start of December has left many parts of the UK with very little recorded su
 
 
 ---
-## New IRA suspected to have sent letter bomb to army barracks in England
+## Australia police arrest accountant accused of spying for China
 
-*2026-12-07*
+*2026-12-08*
 
-Two further "suspicious" items are also being examined after being found at the barracks on Monday, counter terrorism police said.
+He is accused of hiring a private investigator to compile information about a Hong Kong activist.
 
-> 原文出處：[New IRA suspected to have sent letter bomb to army barracks in England](https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Australia police arrest accountant accused of spying for China](https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -248,13 +248,13 @@ Thousands of new homes have been built on flood zones this year, analysis by Ord
 
 
 ---
-## Man Utd drawn away to Chelsea in FA Cup third round
+## New IRA suspected to have sent letter bomb to army barracks in England
 
 *2026-12-07*
 
-Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.
+Two further "suspicious" items are also being examined after being found at the barracks on Monday, counter terrorism police said.
 
-> 原文出處：[Man Utd drawn away to Chelsea in FA Cup third round](https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[New IRA suspected to have sent letter bomb to army barracks in England](https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

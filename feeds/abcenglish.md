@@ -1,3 +1,43 @@
+## Copyright changes to allow AI scraping a threat to creatives, lawyers say
+
+*2026-12-08｜Malcolm Sutton*
+
+Law experts say legislative changes could affect existing contracts between authors and publishers and that there needs to be a "compelling justification and genuine consultation with the people affected".
+
+> 原文出處：[Copyright changes to allow AI scraping a threat to creatives, lawyers say](https://www.abc.net.au/news/2026-12-08/ai-copyright-laws-existing-contracts-publishers-authors/107469508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Driver charged over fatal crash into Launceston food court
+
+*2026-12-08｜Hayden Smith*
+
+It is alleged a 66-year-old Tasmanian driver charged with one count of causing death by negligent driving is susceptible to uncontrolled seizures.
+
+> 原文出處：[Driver charged over fatal crash into Launceston food court](https://www.abc.net.au/news/2026-12-08/christopher-broadhurst-wayne-mortys-food-court-fatal-crash-bail/107473994)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## How to watch and follow Test cricket this summer with all the start times
+
+*2026-12-08｜Michael Doyle*
+
+Here is what you need to know about the four-Test series between Australia and New Zealand, which begins tomorrow in Perth.
+
+> 原文出處：[How to watch and follow Test cricket this summer with all the start times](https://www.abc.net.au/news/2026-12-08/australia-new-zealand-cricket-test-start-time-how-to-watch/107473932)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## I'm learning that healing from cancer is a journey in itself
+
+*2026-12-08*
+
+Survivorship is hard. Much harder than I expected. And sometimes I just want my pre-cancer life back.
+
+> 原文出處：[I'm learning that healing from cancer is a journey in itself](https://www.abc.net.au/news/2026-12-08/perspective-being-cancer-free/107390422)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Takashi Murakami combines manga with traditional techniques in new show
 
 *2026-12-08｜Hannah Story*
@@ -18,13 +58,13 @@ Lim Pedro Molita is accused of seriously assaulting his partner Charlene Niaring
 
 
 ---
-## Breaking: RAAF pilot appeals conviction for staging murder as a lawnmower accident
+## Former RAAF pilot appeals conviction for staging murder as a lawnmower accident
 
 *2026-12-08｜Talissa Siganto*
 
-Prosecutors successfully proved their case, that the 49-year-old strangled his wife before he manipulated her body and the scene to make it look like a tragic accident.
+Prosecutors successfully proved their case that the 49-year-old strangled his wife before he manipulated her body and the scene to make it look like a tragic accident.
 
-> 原文出處：[Breaking: RAAF pilot appeals conviction for staging murder as a lawnmower accident](https://www.abc.net.au/news/2026-12-08/qld-robert-crawford-appeals-sentence/107474046)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Former RAAF pilot appeals conviction for staging murder as a lawnmower accident](https://www.abc.net.au/news/2026-12-08/qld-robert-crawford-appeals-sentence/107474046)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -68,13 +108,13 @@ AFP sources told the ABC the man was born in China and has been an Australian ci
 
 
 ---
-## Breaking: Dezi Freeman's wife expected to give evidence at coronial inquest
+## Dezi Freeman's wife expected to give evidence at coronial inquest
 
 *2026-12-08｜Erin Somerville*
 
 The wife of police killer Dezi Freeman has topped the list of witnesses expected to give evidence at a coronial inquest examining the deaths of two Victoria Police officers at Porepunkah.
 
-> 原文出處：[Breaking: Dezi Freeman's wife expected to give evidence at coronial inquest](https://www.abc.net.au/news/2026-12-08/dezi-freemans-wife-coronial-inquest/107473892)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Dezi Freeman's wife expected to give evidence at coronial inquest](https://www.abc.net.au/news/2026-12-08/dezi-freemans-wife-coronial-inquest/107473892)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -205,43 +245,3 @@ Education and medical experts say Queensland children could suffer under new rul
 Sydney-based Melbourne City vice-chairman Simon Pearce is named 860 times in the investigation into allegations that Manchester City artificially inflated its revenue.
 
 > 原文出處：[Sydney-based official named 860 times in Manchester City investigation](https://www.abc.net.au/news/2026-12-08/australian-official-simon-pearce-named-in-manchester-city-report/107472900)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Bulmer Farms admits to underpaying migrant workers $640,000
-
-*2026-12-07｜Emma Field*
-
-Victorian producer Bulmer Farms appeared in the Federal Circuit Court charged with 18 breaches of the Fair Work Act.
-
-> 原文出處：[Bulmer Farms admits to underpaying migrant workers $640,000](https://www.abc.net.au/news/2026-12-08/bulmers-admits-to-underpaying-migrant-vegetable-workers/107469056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Police offer $500k reward for information on Darwin double-fatality
-
-*2026-12-07｜Joseph Hathaway-Wilson*
-
-Northern Territory Police will today announce a $500,000 reward for information that solves a two-year-old hit-and-run cold case in Darwin's northern suburbs.
-
-> 原文出處：[Police offer $500k reward for information on Darwin double-fatality](https://www.abc.net.au/news/2026-12-08/darwin-double-fatal-hit-and-run-500k-reward-announced/107470788)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Teen escaped fatal crash and climbed Blue Mountains cliff to raise alarm
-
-*2026-12-07*
-
-A nine-year-old boy has died and a four-year-old girl is critical after a car drove off a cliff and down a steep embankment in the NSW Blue Mountains.
-
-> 原文出處：[Teen escaped fatal crash and climbed Blue Mountains cliff to raise alarm](https://www.abc.net.au/news/2026-12-08/blue-mountains-hawkesbury-heights-cliff-crash-9yo-boy-dies/107472766)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## New program addresses lack of lawyers for domestic violence victims
-
-*2026-12-07｜Lily Kristanto*
-
-People seeking family violence help in the regions are often turned away because there are not enough community lawyers. A new program is working to change that.
-
-> 原文出處：[New program addresses lack of lawyers for domestic violence victims](https://www.abc.net.au/news/2026-12-08/domestic-violence-legal-program-emerging-lawyers-program/107446346)｜授權：版權屬澳洲廣播公司（ABC）及公眾

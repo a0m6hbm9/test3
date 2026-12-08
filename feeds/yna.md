@@ -1,3 +1,55 @@
+## 首尔市长吴世勋会见上海市长朱忠明 | 韩联社
+
+*2026-12-08*
+
+韩联社上海12月8日电 首尔市市长吴世勋7日在上海市人民政府大楼会见上海市市长朱忠明，双方签署《首尔特别市与上海市深化友好交流备忘录》。
+
+![12月7日，在上海市人民政府，吴世勋（左）和朱忠明在《首尔特别市与上海市深化友好交流备忘录》上签字。 韩联社/首尔市政府供图（图片严禁转载复制）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F08%2FACK20261208001100881_04_i_P4.jpg&q=75)
+
+12月7日，在上海市人民政府，吴世勋（左）和朱忠明在《首尔特别市与上海市深化友好交流备忘录》上签字。 韩联社/首尔市政府供图（图片严禁转载复制）
+
+两市于2014年11月建立国际友好交流城市关系，其间在经贸、交通、文化、旅游等多领域积极开展交流。根据此次签署的备忘录，两市将进一步加强未来产业领域的务实合作。
+
+目前，首尔市积极推动人工智能（AI）、生物、机器人、金融科技产业发展，上海市则积极培育半导体、生物医药、AI产业。首尔市计划携手上海市推动两市AI、生物企业开展技术交流与共同研发，进一步深化数字金融领域企业、投资机构之间的交流。两市还将就夜间经济发展进行政策交流。
+
+吴世勋4日开启亚洲五市访问之旅，先后对 深圳 和香港进行访问，7日转赴上海。他还将访问泰国曼谷和日本东京。他在深圳对城市空中交通、自动驾驶出租车、机器人等先进产业相关设施进行参观考察，抵达上海后到访大韩民国临时政府旧址。（完）
+
+![12月7日，在上海市人民政府，吴世勋（左）与朱忠明握手合影。 韩联社/首尔市政府供图（图片严禁转载复制）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F08%2FACK20261208001100881_02_i_P4.jpg&q=75)
+
+12月7日，在上海市人民政府，吴世勋（左）与朱忠明握手合影。 韩联社/首尔市政府供图（图片严禁转载复制）
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+
+> 原文出處：[首尔市长吴世勋会见上海市长朱忠明 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+
+
+---
+## 韩国普莱米娅航空开通仁川至宁波航线 | 韩联社
+
+*2026-12-08*
+
+韩联社首尔12月8日电 韩国普莱米娅航空（Air Premia）8日表示，公司于本月6日开通韩国仁川至中国宁波的定期航线。
+
+仁川至宁波航线既是普莱米娅航空开通的首条中国大陆定期航线，也是目前韩国航司中由其独家运营的航线，每周三、周五和周日各执飞一班。具体来看，航班上午10时（以下均为当地时间）从仁川起飞，上午11时30分抵达宁波，之后于下午1时从宁波起飞，下午4时35分抵达仁川机场。
+
+由此，包括香港航线在内，普莱米娅航空的中国航线增至两条。公司还计划明年开通上海航线。（完）
+
+![资料图片：普莱米娅航空客机 普莱米娅航空供图](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F08%2FACK20261208001000881_01_i_P4.jpg&q=75)
+
+资料图片：普莱米娅航空客机 普莱米娅航空供图
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+
+LG新能源大部分工厂复产 最早明日全部复工
+
+> 原文出處：[韩国普莱米娅航空开通仁川至宁波航线 | 韩联社](https://cn.yna.co.kr/view/ACK20261208001000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+
+
+---
 ## LG新能源大部分工厂复产 最早明日全部复工 | 韩联社
 
 *2026-12-08*
@@ -14,7 +66,7 @@ LG新能源于6日凌晨遭到网络攻击，为防止损失进一步扩大，�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[LG新能源大部分工厂复产 最早明日全部复工 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -72,7 +124,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[TXT将为联合国儿基会80周年纪念活动发表演讲 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -116,7 +168,9 @@ KOSPI开盘报5113.64点，较前一交易日下跌110.30点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
+
+LG新能源大部分工厂复产 最早明日全部复工
 
 > 原文出處：[股市开盘:KOSPI▼110.30 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -262,7 +316,7 @@ LG新能源大部分工厂复产 最早明日全部复工
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月8日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261104004600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -286,9 +340,9 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
-韩10月国际收支经常项目顺差503.6亿美元
+LG新能源大部分工厂复产 最早明日全部复工
 
 SM娱乐控告两名涉嫌擅闯艺人宿舍外籍“私生粉”
 
@@ -314,7 +368,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[韩文体部长官人选：“韩流”有望进一步拓展中国市场 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -338,7 +392,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[韩政府发布公共机构招聘考试防AI作弊指南 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -370,7 +424,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月7日韩联社要闻简报 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -396,7 +450,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[首尔中央地方法院法官集体反对弹劾最高院院长 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -420,7 +474,7 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[LG新能源部分工厂复工 在华工厂尚待复产 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -448,7 +502,7 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[李在明：要以五大地方机场为依托提振地方旅游 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -470,46 +524,6 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
+![LG新能源大部分工厂复产 最早明日全部复工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006700038_P1.jpg&q=75)
 
 > 原文出處：[韩总统府：美方部分解除与韩共享涉朝情报限制 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
-
-
----
-## 李在明执政以来首次从青瓦台官邸上班 | 韩联社
-
-*2026-12-07*
-
-韩联社首尔12月7日电 7日上午，韩国总统李在明执政以来首次从总统府青瓦台内部的总统官邸出发上班。
-
-李在明夫妇前一天下午正式入住青瓦台总统官邸。由此，韩国总统时隔1672天重返青瓦台官邸。2022年5月9日，时任总统文在寅离开青瓦台官邸。文在寅离任后，时任总统尹锡悦将总统府迁至首尔市龙山区的国防部办公楼，并将总统官邸迁至龙山区汉南洞。李在明去年6月就任后，一直在龙山总统府办公，并入住汉南洞官邸。
-
-随着去年底青瓦台主楼、国家危机管理中心、与民馆、春秋馆等主要设施修缮工作完毕，李在明于同年12月29日起到青瓦台办公。但当时官邸修缮工作仍在进行中，李在明其间一直往返于汉南洞官邸和青瓦台之间。待修缮结束后，他前一天正式入住，实现了“职住一体”。
-
-青瓦台相关人士当天在接受记者采访时表示，青瓦台官邸环境整治、维修工程及搬迁等费用共计51亿韩元（约合人民币2588万元）。（完）
-
-![12月7日，在总统府青瓦台，李在明（左二）与幕僚一同前往办公室。 韩联社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F07%2FPYH2026120702970001300_P4.jpg&q=75)
-
-12月7日，在总统府青瓦台，李在明（左二）与幕僚一同前往办公室。 韩联社
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
-
-> 原文出處：[李在明执政以来首次从青瓦台官邸上班 | 韩联社](https://cn.yna.co.kr/view/ACK20261207001900881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
-
-
----
-## 股市收盘:KOSDAQ▼4.12 | 韩联社
-
-*2026-12-07*
-
-KOSDAQ收盘报707.27点，较前一交易日下跌4.12点。
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩10月国际收支经常项目顺差503.6亿美元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208006600038_P1.jpg&q=75)
-
-韩10月国际收支经常项目顺差503.6亿美元
-
-> 原文出處：[股市收盘:KOSDAQ▼4.12 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有

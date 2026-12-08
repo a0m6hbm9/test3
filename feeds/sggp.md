@@ -96,6 +96,20 @@
 
 
 ---
+## 越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问
+
+*2026-12-08*
+
+12月8日，国会主席陈青敏及夫人阮氏清娥和越南高级代表团离开河内，启程对哈萨克斯坦和俄罗斯进行正式访问。并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问](https://cn.sggp.org.vn/越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问-post147390.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 党中央总书记、国家主席苏林：越捷需要推动经济合作取得强劲转变
 
 *2026-12-08*
@@ -124,31 +138,17 @@
 
 
 ---
-## 越南驻俄罗斯大使邓明魁：推动越俄议会合作走深走实
+## 国会主席陈青敏会见捷克总理安德烈·巴比什
 
 *2026-12-08*
 
-据越通社报道，应俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏和夫人将率领越南高级代表团于12月10日至13日对俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
+据越通社报道，12月7日下午，越南国会主席陈青敏在国会大厦会见自12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什（Andrej Babis）。
 
 ![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
 党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
-> 原文出處：[越南驻俄罗斯大使邓明魁：推动越俄议会合作走深走实](https://cn.sggp.org.vn/越南驻俄罗斯大使邓明魁推动越俄议会合作走深走实-post147365.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-*2026-12-08*
-
-流入越南的外商直接投资继续保持积极增长，2026年前11个月实际到位资金达到近5年来同期最高水平。然而，为充分发挥这股资金流的效益，越南需要推动外资企业与国内企业加强联系，发展配套产业，提升生产能力，使越南企业更深入地参与全球供应链。
-
-![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
-
-2026年前11月越南工业生产增长13% 动力来自加工制造业
-
-> 原文出處：[越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位](https://cn.sggp.org.vn/越南吸引fdi规模持续增长提升越南企业在全球供应链中的地位-post147360.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[国会主席陈青敏会见捷克总理安德烈·巴比什](https://cn.sggp.org.vn/国会主席陈青敏会见捷克总理安德烈巴比什-post147387.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -163,6 +163,18 @@
 2027年福建二府会馆闽裔孤寡贫困老人补助金暨闽裔高龄乡亲敬老会启事
 
 > 原文出處：[胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事](https://cn.sggp.org.vn/胡志明市培德精舍第廿六届-2026年11月施棺善信芳名录-鸣谢启事-post147140.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南-捷克战略伙伴关系
+
+*2026-12-08*
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[越南-捷克战略伙伴关系](https://cn.sggp.org.vn/越南-捷克战略伙伴关系-post147384.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -191,6 +203,34 @@
 300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
 
 > 原文出處：[美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸](https://cn.sggp.org.vn/美国佐治亚大学研究团队利用环境dna技术协助越南搜寻失踪烈士遗骸-post147380.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+*2026-12-08*
+
+流入越南的外商直接投资继续保持积极增长，2026年前11个月实际到位资金达到近5年来同期最高水平。然而，为充分发挥这股资金流的效益，越南需要推动外资企业与国内企业加强联系，发展配套产业，提升生产能力，使越南企业更深入地参与全球供应链。
+
+![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+
+2026年前11月越南工业生产增长13% 动力来自加工制造业
+
+> 原文出處：[越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位](https://cn.sggp.org.vn/越南吸引fdi规模持续增长提升越南企业在全球供应链中的地位-post147360.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南驻俄罗斯大使邓明魁：推动越俄议会合作走深走实
+
+*2026-12-08*
+
+据越通社报道，应俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏和夫人将率领越南高级代表团于12月10日至13日对俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[越南驻俄罗斯大使邓明魁：推动越俄议会合作走深走实](https://cn.sggp.org.vn/越南驻俄罗斯大使邓明魁推动越俄议会合作走深走实-post147365.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -233,48 +273,6 @@
 党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[推动越塔关系迈上新高度](https://cn.sggp.org.vn/推动越塔关系迈上新高度-post147352.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南与马尔代夫推动经济、贸易和旅游合作
-
-*2026-12-07*
-
-据越通社报道，12月6日下午，越南—马尔代夫旅游、贸易与投资促进座谈会暨马尔代夫—越南企业协会（MVEA）亮相仪式在马尔代夫胡鲁马累隆重举行。马尔代夫有关部委、越南驻马尔代夫大使馆、30多家马尔代夫企业代表及众多嘉宾出席活动。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[越南与马尔代夫推动经济、贸易和旅游合作](https://cn.sggp.org.vn/越南与马尔代夫推动经济贸易和旅游合作-post147379.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇
-
-*2026-12-07*
-
-在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇](https://cn.sggp.org.vn/越南与以色列在实施越以自贸协定两年后拓展贸易与投资机遇-post147370.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 捷克总理安德烈·巴比什参观文庙—国子监 体验越南茶艺
-
-*2026-12-07*
-
-据越通社报道， 12月7日下午，在对越南进行正式访问期间，捷克总理安德烈·巴比什及代表团参观了文庙—国子监国家级特别遗迹区（河内市），并体验越南人的品茶艺术。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[捷克总理安德烈·巴比什参观文庙—国子监 体验越南茶艺](https://cn.sggp.org.vn/捷克总理安德烈巴比什参观文庙国子监-体验越南茶艺-post147378.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -376,17 +374,45 @@
 
 
 ---
-## 中文系华人传统文化体验日
+## 越南与马尔代夫推动经济、贸易和旅游合作
 
-*2026-12-06*
+*2026-12-07*
 
-12月6日，胡志明市师范大学中文系举行2026年中文系俱乐部嘉年华暨华人传统文化体验日，吸引该校广大学生踊跃参与。
+据越通社报道，12月6日下午，越南—马尔代夫旅游、贸易与投资促进座谈会暨马尔代夫—越南企业协会（MVEA）亮相仪式在马尔代夫胡鲁马累隆重举行。马尔代夫有关部委、越南驻马尔代夫大使馆、30多家马尔代夫企业代表及众多嘉宾出席活动。
 
-![胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75)
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
 
-胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
 
-> 原文出處：[中文系华人传统文化体验日](https://cn.sggp.org.vn/中文系华人传统文化体验日-post147316.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[越南与马尔代夫推动经济、贸易和旅游合作](https://cn.sggp.org.vn/越南与马尔代夫推动经济贸易和旅游合作-post147379.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇
+
+*2026-12-07*
+
+在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇](https://cn.sggp.org.vn/越南与以色列在实施越以自贸协定两年后拓展贸易与投资机遇-post147370.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 捷克总理安德烈·巴比什参观文庙—国子监 体验越南茶艺
+
+*2026-12-07*
+
+据越通社报道， 12月7日下午，在对越南进行正式访问期间，捷克总理安德烈·巴比什及代表团参观了文庙—国子监国家级特别遗迹区（河内市），并体验越南人的品茶艺术。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[捷克总理安德烈·巴比什参观文庙—国子监 体验越南茶艺](https://cn.sggp.org.vn/捷克总理安德烈巴比什参观文庙国子监-体验越南茶艺-post147378.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -460,62 +486,6 @@
 
 
 ---
-## 人类活动导致的气候变化让厄尔尼诺更强
-
-*2026-12-07*
-
-据中新网援引科技日报报道，澳大利亚墨尔本大学研究团队发现，人类活动导致的全球变暖，正在让2026年至2027年厄尔尼诺事件变得更强。研究显示，气候变化使此次强厄尔尼诺事件发生的可能性提高了约6倍。如果目前的预测成为现实，它可能成为有可靠观测记录以来最强的一次。相关研究发表于最新一期《环境研究快报》杂志。
-
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
-
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
-
-> 原文出處：[人类活动导致的气候变化让厄尔尼诺更强](https://cn.sggp.org.vn/人类活动导致的气候变化让厄尔尼诺更强-post147372.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 公布2026年胡志明市旅游奖
-
-*2026-12-07*
-
-12月7日，胡志明市旅游厅举行新闻发布会，公布2026年胡志明市旅游奖——Vibrant Awards 2026。这是一项每年举办的旅游行业专业奖项，旨在表彰为胡志明市旅游业作出切实贡献的组织、企业、个人、旅游目的地、产品、服务及传媒单位。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[公布2026年胡志明市旅游奖](https://cn.sggp.org.vn/公布2026年胡志明市旅游奖-post147373.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 向困难家庭移交“大团结屋”
-
-*2026-12-07*
-
-12月7日上午，胡志明市平阳坊越南祖国阵线委员会举行仪式，向居住在平阳坊富美2街区的阮氏礼家庭移交“大团结屋”。
-
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
-
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
-
-> 原文出處：[向困难家庭移交“大团结屋”](https://cn.sggp.org.vn/向困难家庭移交大团结屋-post147374.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 国会主席陈青敏会见捷克总理安德烈·巴比什
-
-*2026-12-08*
-
-据越通社报道，12月7日下午，越南国会主席陈青敏在国会大厦会见自12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什（Andrej Babis）。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[国会主席陈青敏会见捷克总理安德烈·巴比什](https://cn.sggp.org.vn/国会主席陈青敏会见捷克总理安德烈巴比什-post147387.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## Shark Thủy 被提议判处无期徒刑
 
 *2026-12-07*
@@ -555,6 +525,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
 
 > 原文出處：[安东坊公安成功破获盗窃案 将青釉瓷香炉归还义安会馆](https://cn.sggp.org.vn/安东坊公安成功破获盗窃案-将青釉瓷香炉归还义安会馆-post147207.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 2026年12月7日越南重点经济要闻
+
+*2026-12-08*
+
+2026年12月7日，越南经济领域涌现多项值得关注的重要资讯。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[2026年12月7日越南重点经济要闻](https://cn.sggp.org.vn/2026年12月7日越南重点经济要闻-post147391.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -600,6 +584,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+## 人类活动导致的气候变化让厄尔尼诺更强
+
+*2026-12-07*
+
+据中新网援引科技日报报道，澳大利亚墨尔本大学研究团队发现，人类活动导致的全球变暖，正在让2026年至2027年厄尔尼诺事件变得更强。研究显示，气候变化使此次强厄尔尼诺事件发生的可能性提高了约6倍。如果目前的预测成为现实，它可能成为有可靠观测记录以来最强的一次。相关研究发表于最新一期《环境研究快报》杂志。
+
+![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
+
+美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+
+> 原文出處：[人类活动导致的气候变化让厄尔尼诺更强](https://cn.sggp.org.vn/人类活动导致的气候变化让厄尔尼诺更强-post147372.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 越南地域特色借助“一乡一品”产品走向欧洲市场
 
 *2026-12-07*
@@ -625,6 +623,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员
 
 > 原文出處：[马航370航班客机残骸搜寻工作重启](https://cn.sggp.org.vn/马航370航班客机残骸搜寻工作重启-post147337.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 中文系华人传统文化体验日
+
+*2026-12-06*
+
+12月6日，胡志明市师范大学中文系举行2026年中文系俱乐部嘉年华暨华人传统文化体验日，吸引该校广大学生踊跃参与。
+
+![胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75)
+
+胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
+
+> 原文出處：[中文系华人传统文化体验日](https://cn.sggp.org.vn/中文系华人传统文化体验日-post147316.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -852,6 +864,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+## 公布2026年胡志明市旅游奖
+
+*2026-12-07*
+
+12月7日，胡志明市旅游厅举行新闻发布会，公布2026年胡志明市旅游奖——Vibrant Awards 2026。这是一项每年举办的旅游行业专业奖项，旨在表彰为胡志明市旅游业作出切实贡献的组织、企业、个人、旅游目的地、产品、服务及传媒单位。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[公布2026年胡志明市旅游奖](https://cn.sggp.org.vn/公布2026年胡志明市旅游奖-post147373.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 文化特色赋能社区旅游发展
 
 *2026-12-06*
@@ -870,6 +896,10 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 *2025-07-31*
 
+越南政府总理黎明兴会见新加坡国会议长谢健平
+
+党中央总书记、国家主席苏林：越捷需要推动经济合作取得强劲转变
+
 胡志明市市委书记陈留光：从2027年伊始便全面提速
 
 越南与捷克竭尽全力将战略伙伴关系框架内涵落到实处
@@ -883,12 +913,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 党中央总书记、国家主席苏林出席2026年全军军政会议
 
 胡志明市发挥主动性与创造性 推动对外工作及国际融入
-
-越南与白俄罗斯发表联合声明，推动战略伙伴关系深入发展
-
-党中央总书记、国家主席苏林出席2026年中央公安党委会议
-
-越南党中央总书记、国家主席苏林与白俄罗斯总统会见记者
 
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 
@@ -976,6 +1000,10 @@ quangcaohoavan09@gmail.com;
 
 *2025-07-29*
 
+越南政府总理黎明兴会见新加坡国会议长谢健平
+
+党中央总书记、国家主席苏林：越捷需要推动经济合作取得强劲转变
+
 胡志明市市委书记陈留光：从2027年伊始便全面提速
 
 越南与捷克竭尽全力将战略伙伴关系框架内涵落到实处
@@ -989,12 +1017,6 @@ quangcaohoavan09@gmail.com;
 党中央总书记、国家主席苏林出席2026年全军军政会议
 
 胡志明市发挥主动性与创造性 推动对外工作及国际融入
-
-越南与白俄罗斯发表联合声明，推动战略伙伴关系深入发展
-
-党中央总书记、国家主席苏林出席2026年中央公安党委会议
-
-越南党中央总书记、国家主席苏林与白俄罗斯总统会见记者
 
 ![SGGP Online](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75)
 
