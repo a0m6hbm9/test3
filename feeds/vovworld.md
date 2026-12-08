@@ -54,9 +54,19 @@
 
 
 ---
-## https://vovworld.vn/zh-CN/xinwen/yilangyuanzhongxinkaifanghuoermuzihaixia-2486201.vov5
+## 伊朗愿重新开放霍尔木兹海峡
 
-> 原文出處：[https://vovworld.vn/zh-CN/xinwen/yilangyuanzhongxinkaifanghuoermuzihaixia-2486201.vov5](https://vovworld.vn/zh-CN/xinwen/yilangyuanzhongxinkaifanghuoermuzihaixia-2486201.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_fms_10.jpg&q=75)
+
+星期二, 11:38, 08/12/2026
+
+[VOVWORLD] - 伊朗愿重新开放霍尔木兹海峡
+
+12月7日，伊朗外长阿巴斯·阿拉格奇在接受美国媒体人士塔克·卡尔森采访时表示，如果美国采取双方在6月份达成的一项初步协议中所商定的步骤，伊朗将立即重新开放霍尔木兹海峡，并恢复旨在达成最终协议的谈判。此外，德黑兰方面还可能考虑恢复与负责监督伊朗核活动的机构——国际原子能机构合作。 然而，伊朗原子能组织负责人穆罕默德·埃斯拉米在当天发表的另一项重要声明中指出，伊朗最高领袖阿亚图拉阿里·哈梅内伊尚未授权就核问题与美国进行谈判；而华盛顿方面则坚决主张，核问题必须被纳入任何谈判议程之中。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[伊朗愿重新开放霍尔木兹海峡](https://vovworld.vn/zh-CN/xinwen/yilangyuanzhongxinkaifanghuoermuzihaixia-2486201.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -248,9 +258,47 @@ Latest Tab Most Popular Tab
 
 
 ---
-## https://vovworld.vn/zh-CN/yizhouyinpin/20261207-2486153.vov5
+## 2026/12/07
 
-> 原文出處：[https://vovworld.vn/zh-CN/yizhouyinpin/20261207-2486153.vov5](https://vovworld.vn/zh-CN/yizhouyinpin/20261207-2486153.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+星期一, 21:18, 07/12/2026
+
+Latest Tab Most Popular Tab
+
+2026年越南国际防务展开幕式第二次彩排
+
+陈青敏及夫人抵达阿斯塔纳首都，开始对哈萨克斯坦共和国进行正式访问
+
+塔吉克斯坦总统埃莫马利·拉赫蒙开始对越南进行正式访问
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2026年概览：世界仍在努力应对气候变化
+
+兴安省：工业基础设施突破发展，推动经济实现两位数增长
+
+朝鲜最高领导人金正恩将对中国进行国事访问
+
+2026年概要：美伊冲突深刻改变中东格局
+
+欧盟反对美国关于向中国出口芯片制造设备的法案
+
+越南提出促进《禁止核武器条约》执行的三个优先事项
+
+国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
+
+越南一贯尊重缅甸的独立、主权、统一和领土完整
+
+越南和新加坡一致推动VSIP在全部34个省市建设
+
+2026年国防外交：增强互信，提升国家地位
+
+在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
+
+2026年越南国际防务展将展出现代化武器、装备和技术
+
+推动越南与白俄罗斯战略伙伴关系迅猛、务实发展
+
+> 原文出處：[2026/12/07](https://vovworld.vn/zh-CN/yizhouyinpin/20261207-2486153.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -298,9 +346,23 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## https://vovworld.vn/zh-CN/xinwen/yuenanyiliaobaojianlingyufazhanrengongzhinengqianlijuda-2486352.vov5
+## 越南医疗保健领域发展人工智能潜力巨大
 
-> 原文出處：[https://vovworld.vn/zh-CN/xinwen/yuenanyiliaobaojianlingyufazhanrengongzhinengqianlijuda-2486352.vov5](https://vovworld.vn/zh-CN/xinwen/yuenanyiliaobaojianlingyufazhanrengongzhinengqianlijuda-2486352.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_8.12_am_22_anh_2.jpg&q=75)
+
+星期二, 18:17, 08/12/2026
+
+[VOVWORLD] - 越南需要建设共同创造社区，汇聚科学家、专家和社会多方力量，共同确定优先问题、调动资源并开发适合的技术解决方案。
+
+在2026年VinFuture科学技术周框架内，“人工智能与医疗数字化转型”研讨会12月8日在河内举行。
+
+中国香港城市大学的洪燕教授在会上强调，越南在年轻人力资源、优秀学生和良好数学基础方面具有优势。这是助力越南在人工智能技术研究与发展方面走得更远的重要基础，而不是仅仅使用现有模型。
+
+专家们强调，为使人工智能在医疗领域真正发挥作用，越南要重视数据建设和标准化，加强科学家、研究机构和医院之间的合作，同时确保模型在应用于临床实践前的安全性、可靠性和可验证性。 强调越南要利用人工智能，同时推动合作以解决国家的实际问题并为世界作出贡献，美国圣路易斯华盛顿大学医学院的教授杰弗里·戈登（Jeffrey I. Gordon）认为，越南需要建设共同创造社区，汇聚科学家、专家和社会多方力量，共同确定优先问题、调动资源并开发适合的技术解决方案。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[越南医疗保健领域发展人工智能潜力巨大](https://vovworld.vn/zh-CN/xinwen/yuenanyiliaobaojianlingyufazhanrengongzhinengqianlijuda-2486352.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -350,9 +412,25 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## https://vovworld.vn/zh-CN/xinwen/meiguozhaneyuguojiwentiyanjiuzhongxinpingguzaig20kuangjiaxiatuijinmeiyuemaoyiguanxideqianjing-2486269.vov5
+## 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
-> 原文出處：[https://vovworld.vn/zh-CN/xinwen/meiguozhaneyuguojiwentiyanjiuzhongxinpingguzaig20kuangjiaxiatuijinmeiyuemaoyiguanxideqianjing-2486269.vov5](https://vovworld.vn/zh-CN/xinwen/meiguozhaneyuguojiwentiyanjiuzhongxinpingguzaig20kuangjiaxiatuijinmeiyuemaoyiguanxideqianjing-2486269.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_ams_12.jpeg&q=75)
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+星期二, 15:54, 08/12/2026
+
+[VOVWORLD] - 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+美国专家认为，定于12月14日至15日在佛罗里达州迈阿密举行的二十国集团峰会将为越南和美国推进经贸合作提供重要契机，面向最终达成一项对等贸易协定。
+
+战略与国际问题研究中心东南亚项目主任格雷戈里·波林12月7日在华盛顿战略与国际问题研究中心举行的新闻发布会上指出，近期双边贸易谈判取得的进展，已为两国达成关税协定奠定了基础。此外，越共中央总书记、国家主席苏林出席在美国举行的20国集团峰会，将开启高层接触的契机，并为谈判进程注入新的动力。
+
+美国战略与国际问题研究中心的专家指出，两年来越南对美出口的强劲增长，凸显了越美两国经贸关系日益重要的地位。随着美国调整贸易政策并推动供应链重组，及时达成一项对等贸易协定，对于维护稳定的商业环境及确保越南的竞争力至关重要。专家们强调，在迈阿密举行的20国集团峰会，不仅为越南参与促进国际经济增长与合作提供了平台，也是进一步加强与包括美国在内的大伙伴关系的良机。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景](https://vovworld.vn/zh-CN/xinwen/meiguozhaneyuguojiwentiyanjiuzhongxinpingguzaig20kuangjiaxiatuijinmeiyuemaoyiguanxideqianjing-2486269.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -380,17 +458,17 @@ Latest Tab Most Popular Tab
 
 欧盟反对美国关于向中国出口芯片制造设备的法案
 
-国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
-
 越南提出促进《禁止核武器条约》执行的三个优先事项
+
+国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
 
 越南一贯尊重缅甸的独立、主权、统一和领土完整
 
 越南和新加坡一致推动VSIP在全部34个省市建设
 
-在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
-
 2026年国防外交：增强互信，提升国家地位
+
+在全球经济放缓背景下，越南巩固了高水平人类发展国家地位
 
 2026年越南国际防务展将展出现代化武器、装备和技术
 
@@ -424,9 +502,23 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## https://vovworld.vn/zh-CN/xinwen/yuezhongguojimaoyiluyoubolanhuikaimu-2484071.vov5
+## 越中国际贸易旅游博览会开幕
 
-> 原文出處：[https://vovworld.vn/zh-CN/xinwen/yuezhongguojimaoyiluyoubolanhuikaimu-2484071.vov5](https://vovworld.vn/zh-CN/xinwen/yuezhongguojimaoyiluyoubolanhuikaimu-2484071.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F29.11-am-5-khai_mac_hoi_cho.jpg&q=75)
+
+星期日, 18:06, 29/11/2026
+
+[VOVWORLD] - 越中国际贸易旅游博览会开幕
+
+越中国际商品、旅游交易会11月28日晚在谅山开幕。交易会每两年举办一次，由越南谅山省与中国广西凭祥市轮流承办。
+
+主题为“谅山——越南、东盟与中国之间的贸易门户”的本届交易会于11月27日至12月3日在谅山贸易博览中心举行。交易会为企业和贸易商提供了交流对接、展示推广产品、进行商品交易及建立商业联系的平台。此外，它还旨在促进合资与合作，以拓展产品市场，并推动谅山省与国内外各类企业及地区在旅游领域的协同发展。
+
+谅山省与中国广西壮族自治区接壤，边界线长达231多公里。该省设有2个国际口岸、4条通关通道，其中包括友谊国际口岸的一条专用通道、1个国家级口岸以及5个辅助口岸。其中，友谊国际口岸是越中边境规模最大、最繁忙的口岸之一。2026年前11个月，经由友谊国际口岸进行的越中进出口贸易总额超过1165亿美元，较2025年同期增长39%。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[越中国际贸易旅游博览会开幕](https://vovworld.vn/zh-CN/xinwen/yuezhongguojimaoyiluyoubolanhuikaimu-2484071.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -530,15 +622,47 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## https://vovworld.vn/zh-CN/xinwen/guojixingshifayuankaitingshenlifeilubinqianzongtongluodeligeduteertean-2484439.vov5
+## 国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
 
-> 原文出處：[https://vovworld.vn/zh-CN/xinwen/guojixingshifayuankaitingshenlifeilubinqianzongtongluodeligeduteertean-2484439.vov5](https://vovworld.vn/zh-CN/xinwen/guojixingshifayuankaitingshenlifeilubinqianzongtongluodeligeduteertean-2484439.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_8.jpg&q=75)
+
+国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案
+
+星期二, 11:49, 01/12/2026
+
+[VOVWORLD] - 杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
+
+2025年3月14日，菲律宾前总统罗德里戈·杜特尔特在荷兰海牙国际刑事法院的视频听证会上 图自: THX/TTXVN
+
+11月30日，菲律宾前总统罗德里戈·杜特尔特在位于荷兰海牙的国际刑事法院（ICC）开庭受审，他对反人类罪的指控拒不认罪。随后，控方代表、辩方律师以及各方法律代表分别进行了开庭陈述。控方计划在庭审期间传唤多名证人。预计庭审将持续到2027年，之后由三名法官组成的合议庭将在合理的时间范围内作出判决。
+
+杜特尔特被控在其担任达沃市市长及后来的菲律宾总统期间，参与了禁毒运动中的杀戮事件。检方称，这场运动导致数千人死亡。
+
+这是杜特尔特自2025年3月因与备受争议的禁毒运动相关的逮捕令被捕并被移送至国际刑事法院拘留所以来，第二次在国际刑事法院公开出庭。他于2016年至2022年担任菲律宾总统。2025年11月28日，国际刑事法院驳回了他以年迈体弱为由提出的释放申请。4月23日，法院维持了对他的三项反人类罪指控，并决定对其进行审判。
+
+Audio Player Latest Section Popular Section
+
+> 原文出處：[国际刑事法院开庭审理菲律宾前总统罗德里戈·杜特尔特案](https://vovworld.vn/zh-CN/xinwen/guojixingshifayuankaitingshenlifeilubinqianzongtongluodeligeduteertean-2484439.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
-## https://vovworld.vn/zh-CN/xinwen/yuenantichucujinjinzhihewuqitiaoyuezhixingdesangeyouxianshixiang-2484726.vov5
+## 越南提出促进《禁止核武器条约》执行的三个优先事项
 
-> 原文出處：[https://vovworld.vn/zh-CN/xinwen/yuenantichucujinjinzhihewuqitiaoyuezhixingdesangeyouxianshixiang-2484726.vov5](https://vovworld.vn/zh-CN/xinwen/yuenantichucujinjinzhihewuqitiaoyuezhixingdesangeyouxianshixiang-2484726.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+[VOVWORLD] - 当地时间11月30日在纽约联合国总部，由南非主持的《禁止核武器条约》（TPNW）缔约国第一次审议大会正式开幕。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F2.12-am_sang-7-viet_nam.jpeg&q=75)
+
+越南常驻联合国代表团团长杜雄越大使在一般性讨论会上发言指出，鉴于核风险日益增加以及军控机制面临诸多挑战，越南重申，本次大会应重申《禁止核武器条约》在全球裁军和不扩散体系中的关键作用，并重点关注三项优先行动。
+
+这三项行动分别是：通过定期宣传、接触和对话促进条约的普及；提高国际社会对核武器试验和使用造成的长期人道主义后果的认识；加强成员国、非政府组织、专家、科学家、受害群体和年轻一代之间的合作，以利制定优先考虑人类安全和共同未来的政策。
+
+[VOVWORLD] - 9月29日在美国纽约联合国总部，联合国大会举行纪念和宣传彻底消除核武器国际日高级别全体会议。
+
+[VOVWORLD] - 历时4周，《不扩散核武器条约》第十一次审议大会5月23日在美国纽约联合国总部闭幕，但未能就最终成果文件达成共识。这是《不扩散核武器条约》审议大会连续第三次因部分成员国之间无法妥协的深刻分歧而未能通过最终文件。
+
+[VOVWORLD] - 本周，越南常驻联合国代表团团长杜雄越大使在纽约联合国总部与第80届联合国大会主席安娜莱娜·贝尔伯克举行工作会谈，就4月27日至5月22日在纽约举行的第十一次《不扩散核武器条约》审议大会的进程进行交流。
+
+> 原文出處：[越南提出促进《禁止核武器条约》执行的三个优先事项](https://vovworld.vn/zh-CN/xinwen/yuenantichucujinjinzhihewuqitiaoyuezhixingdesangeyouxianshixiang-2484726.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---
@@ -920,9 +1044,17 @@ Audio Player Latest Section Popular Section
 
 
 ---
-## https://vovworld.vn/zh-CN/shishipinglun/2027nianapecfeizhengshigaoguanhuiisomcongshouchanghuodongbianliuxiayinji-2485457.vov5
+## 2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
 
-> 原文出處：[https://vovworld.vn/zh-CN/shishipinglun/2027nianapecfeizhengshigaoguanhuiisomcongshouchanghuodongbianliuxiayinji-2485457.vov5](https://vovworld.vn/zh-CN/shishipinglun/2027nianapecfeizhengshigaoguanhuiisomcongshouchanghuodongbianliuxiayinji-2485457.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
+[VOVWORLD] - 2027年亚太经合组织（APEC）非正式高官会（ISOM）于12月7日至9日在归仁坊举行。作为2027APEC年系列活动的揭幕，此次会议不仅启动21个成员经济体的合作进程，也是越南展现主动、负责任作用以及为亚太合作未来贡献方向的契机。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F05.12_tsct_am_anh1.jpg&q=75)
+
+这是越南继2006年和2017年后第三次主办APEC会议。在国家进入新发展阶段，以快速可持续发展为要求，以科学技术、创新创意和数字化转型为动力的背景下，主办2027年APEC不仅是提升国际地位的机会，还能帮助越南通过区域合作推动发展优先事项。 ISOM塑造合作优先方向 预计有近400名代表参加，包括21个成员经济体高官、APEC秘书处代表、企业界、国际组织和专家，本次会议是越南就东道主年的主题、优先方向和合作方向与各伙伴进行磋商、交流的论坛。 越南为2027APEC年提出的三大合作优先方向包括：提升经济生产率；促进区域贸易和投资；增强经济自主性和活力，并与改善人民生活相结合。 通过这些优先方向，越南希望推动合作进入具体领域，为成员经济体创造长期价值。外交部常务副部长阮明武强调： “通过这三大优先方向，越南作为2027年APEC东道主希望与APEC成员深入探讨切实的合作问题和内容、具体倡议和合作，创造长期价值。从而，为实现《2040年亚太经合组织布特拉加亚愿景》作出直接贡献。” 越南不仅着眼于具有方向性的议程，还注重推动有能力实施并产生实际效果的倡议。
+
+从地方推广越南形象 除议程外，选择嘉莱省，以归仁坊会议中心为开幕活动举办地，也具有特别意义。这是越南拓展国家形象推广空间的方式，将大型对外活动带到更具有潜力、文化特色和发展优势的地方。 通过这种方式，越南形象不仅通过大型经济中心得到推广，还通过各地的多样性和丰富特色得到展现。嘉莱省人民委员会副主席阮氏青历说： “通过本次活动，越南和嘉莱介绍和推广国家与人民、文化、经济、潜力和优势，以服务文化外交、经济外交、民间外交和政治外交。我省希望传递的是越南人民和嘉莱人民的好客与重情，让来到嘉莱的游客和代表感到惬意、舒适、非常愉快。” 为使这些推广活动转化为国际友人的美好印象，地方的筹备工作发挥着重要作用。嘉莱省文化中心主任黄协安说：“省领导经常关心、检查、监督，以确保工作进度和质量，用最好的条件服务本次会议，确保会议在嘉莱成功举办。” 本次非正式高官会是首场活动，对地区全年合作具有方向性意义。凭借主动准备、明确合作优先方向和负责任精神，越南正在为成功举办2027APEC年奠定基础，同时再次展现一个积极、可信赖、随时准备为构建自强、创新和共同繁荣的亚太作出贡献的成员形象。
+
+> 原文出處：[2027年APEC非正式高官会（ISOM）：从首场活动便留下印记](https://vovworld.vn/zh-CN/shishipinglun/2027nianapecfeizhengshigaoguanhuiisomcongshouchanghuodongbianliuxiayinji-2485457.vov5)｜授權：版權屬越南之聲（Voice of Vietnam）所有
 
 
 ---

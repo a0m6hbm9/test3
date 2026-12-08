@@ -192,7 +192,7 @@
 - 授權條款：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-09 04:59 UTC
+- 最新文章時間：2026-12-09 05:33 UTC
 - 訂閱：[XML](cna.xml)｜[MD](cna.md)
 
 ## SBS 中文（澳洲特別廣播服務）
@@ -255,7 +255,7 @@
 - 授權條款：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 - 轉載條件：TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明：TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 23:48 UTC
+- 最新文章時間：2026-12-09 05:46 UTC
 - 訂閱：[XML](tdm.xml)｜[MD](tdm.md)
 
 ## 自由亞洲電台粵語 RFA Cantonese
@@ -309,7 +309,7 @@
 - 授權條款：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間：2026-12-08 21:06 UTC
+- 最新文章時間：2026-12-08 21:31 UTC
 - 訂閱：[XML](abcenglish.xml)｜[MD](abcenglish.md)
 
 ## 韓聯社中文網 Yonhap News（韓國國家通訊社）

@@ -285,3 +285,35 @@ Penduduk berharap cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk dapat dir
 Untuk rekod, tapak cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk telah dikenal pasti pada 2025, sekali gus memberikan harapan kepada penduduk setempat agar kemudahan itu dapat dibangunkan.-TVS
 
 > 原文出處：[Penduduk Data Kakus harap klinik desa direalisasikan - TVS](https://www.tvsarawak.my/2026/12/08/penduduk-data-kakus-harap-klinik-desa-direalisasikan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-2026-12-08T175239.421.jpg&q=75)
+
+KUALA LUMPUR, 8 Dis: Penghayatan watak yang mendalam sehingga disangka anggota polis sebenar menjadi pengalaman menarik buat pelakon Salina Saibi dan A. Galak sepanjang membintangi drama Gerak Khas.
+
+Membawakan watak Asisten Superintenden Polis (ASP) Salina dan Sarjan Hashim, kedua-dua pelakon itu mengakui karakter tersebut semakin sebati dalam diri mereka sehingga penonton dan anggota polis sendiri menganggap mereka sebahagian daripada pasukan keselamatan berkenaan.
+
+Salina berkata, beliau bersyukur apabila terus diberi kepercayaan oleh penerbit dan pengarah, Datuk Dr Yusof Haslam untuk meneruskan watak ASP Salina bagi musim kedua.
+
+Katanya, beliau sering menerima maklum balas positif, malah ada yang terus mengaitkan dirinya dengan watak ASP Salina apabila bertemu di luar lokasi penggambaran.
+
+“Alhamdulillah, terima kasih kepada Datuk Yusof Haslam kerana masih lagi memerlukan saya dan memberi kepercayaan untuk meneruskan watak ASP Salina.
+
+“Bukan tugas mudah sebab satu karakter yang amat lasak, garang, memang seorang ASP yang berdedikasi, yang banyak memberi impak dari segi kekeluargaan, persahabatan dengan aksi lasak semua,” katanya.
+
+Beliau berkata demikian ketika ditemui pada sidang media Gerak Khas 2.0 musim kedua di ibu negara, pada Selasa.
+
+Sementara itu, A. Galak yang membawakan watak Sarjan Hashim berkata, pengalaman paling mengesankan apabila anggota polis sebenar yang ditemuinya di luar penggambaran memberikan tabik hormat kerana menyangka beliau juga anggota pasukan itu.
+
+Katanya, pengalaman tersebut bukan sahaja mencetuskan rasa terharu dan bangga, malah membuktikan bagaimana penghayatan watak mampu meninggalkan kesan mendalam sehingga di luar layar televisyen.
+
+“Walaupun saya bukan polis betul, tapi di luar penggambaran mereka semua menganggap saya ini polis betul. Jadi ke mana saya pergi kalau jumpa anggota polis, mereka bagi hormat pada saya.
+
+“Seolah-olah saya ini betul-betul polis, itu saya rasa macam terharu. Saya rasa bangga yang mereka itu menganggap saya macam keluarga mereka,” katanya. –TVS
+
+> 原文出處：[Watak polis terlalu sebati, Salina Saibi, A Galak disangka anggota polis - TVS](https://www.tvsarawak.my/2026/12/08/watak-polis-terlalu-sebati-salina-saibi-a-galak-disangka-anggota-polis/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

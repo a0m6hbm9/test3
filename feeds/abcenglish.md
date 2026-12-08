@@ -1,3 +1,13 @@
+## Athletics world mourns rising Ethiopian runner found dead her in home
+
+*2026-12-08*
+
+Ethiopian steeplechaser Frehiwot Gesese is found dead in her home, with police finding her husband's body in a forest nearby.
+
+> 原文出處：[Athletics world mourns rising Ethiopian runner found dead her in home](https://www.abc.net.au/news/2026-12-09/ethiopian-runner-frehiwot-gesese-dead-husband-main-suspect/107477954)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## House fire survivor urges homeowners to check smoke alarms ahead of deadline
 
 *2026-12-08｜Meghan Dansie*
@@ -8,13 +18,13 @@ Homeowners are being urged to check their smoke alarm compliance as a new year d
 
 
 ---
-## Remote astronomers increasingly alarmed by SpaceX's million-satellite plan
+## Elon Musk's plan to launch a million orbital data centres has scientists worried
 
 *2026-12-08｜Chris Lewis*
 
 The race to hear the whispers of the early universe before the roar of AI data centres drowns them out.
 
-> 原文出處：[Remote astronomers increasingly alarmed by SpaceX's million-satellite plan](https://www.abc.net.au/news/2026-12-09/fight-for-quiet-sky-square-kilometre-array-spacex/107469442)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Elon Musk's plan to launch a million orbital data centres has scientists worried](https://www.abc.net.au/news/2026-12-09/fight-for-quiet-sky-square-kilometre-array-spacex/107469442)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -68,13 +78,13 @@ Amanda Rishworth defends the federal government's moves to address bracket creep
 
 
 ---
-## Live: Woolworths and Australia Post react to major cyber attacks
+## Live: AI may have played role in Woolworths cyber attack, expert says
 
 *2026-12-08｜Brianna Morris-Grant and Jason Dasey*
 
 Woolworths is dealing with the fallout from a cyber attack, which forced the suspension of online shopping services, while Australia Post faces questions over a separate data breach affecting five million customers. Follow our live business blog.
 
-> 原文出處：[Live: Woolworths and Australia Post react to major cyber attacks](https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: AI may have played role in Woolworths cyber attack, expert says](https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ An ABC investigation can reveal links between illegal tips on the outskirts of M
 After five interest rate hikes this past year and inflation increasing more than the Reserve Bank would like, here's how to budget for the year ahead.
 
 > 原文出處：[Borrowers should budget for a tough year in 2027](https://www.abc.net.au/news/2026-12-09/should-you-budget-for-further-interest-rate-hikes-in-2027/107473848)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Girls at increased risk of concussion in rugby league, study finds
-
-*2026-12-08｜Kate O'Halloran*
-
-New research from James Cook University finds girls under 17 sustain twice the average number of concussions as older players of both sexes.
-
-> 原文出處：[Girls at increased risk of concussion in rugby league, study finds](https://www.abc.net.au/news/2026-12-09/concussion-risk-girls-adults-rugby-league-la-trobe-research/107431450)｜授權：版權屬澳洲廣播公司（ABC）及公眾

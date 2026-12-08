@@ -1250,6 +1250,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 63岁的家庭主妇舒兹（Bonilda Schultz）说：「这简直难以忍受，我们觉得肺部很沉重。」她把丈夫的呼吸道问题归咎于这片霾害。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 人口36万的桑塔林，是巴西亚马逊地区这波野火中受创最严重的城市之一。
 
 圣婴气候现象使当地气温升高、降雨减少，导致植被干燥并助长火势蔓延。
@@ -1507,6 +1509,8 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社贝鲁特6日电） 黎巴嫩真主党（Hezbollah）支持者今天升高抗议行动，反对政府打压这个伊朗撑腰的组织，并封锁通往贝鲁特机场的主要道路，无视总统奥恩呼吁避免局势进一步升级。
 
 根据官方和真主党媒体报导，抗议今天已连续第6天爆发，示威者用卡车、瓦砾堆和燃烧的轮胎，阻断通往黎巴嫩唯一国际机场的主要公路。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 真主党旗下的玛纳电视台（Al-Manar）报导，真主党国会议员哈山（Hussein Hajj Hassan）表示，机场道路上的抗议行动「不会撤退」，真主党「正在重新部署当地的抗议行动」。
 

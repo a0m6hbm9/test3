@@ -350,6 +350,34 @@
 
 
 ---
+## 市場交投清淡抑制買盤　國際油價微幅收高 | 產經 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社紐約8日綜合外電報導）儘管近期波斯灣多艘油輪遇襲引發擔憂，但在市場交投清淡抑制買盤的情況下，國際油價今天微幅收漲。
+
+紐約商品交易所西德州中級原油2027年1月交割價上漲70美分或0.86%，收報每桶82.29美元。
+
+倫敦北海布倫特原油2027年2月交割價上漲86美分或0.96%，收在每桶90.75美元。（編譯：）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[市場交投清淡抑制買盤　國際油價微幅收高 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090010.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 美國國安局稱與AI業者合作　防範外國間諜 | 國際 | 中央社 CNA
 
 *2026-12-09*
@@ -577,46 +605,6 @@ Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[AI疑慮環伺　歐股收低 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美國聯準會召開決策會議　市場預期升息1碼 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社華盛頓8日綜合外電報導）美國聯邦準備理事會（Fed）今天起召開為期兩天的決策會議，市場預期聯準會將升息1碼（0.25個百分點），以對抗居高不下的通膨。
-
-法新社報導，聯邦公開市場委員會（FOMC）12名具投票權委員的利率決議，將於美東時間9日下午2時（台北時間10日凌晨3時）公布，隨後聯準會主席華許（Kevin Warsh）將召開記者會。
-
-FOMC今年9月決議升息，為3年來首度升息，接下來在10月的決策會議上，決定維持利率不變。
-
-聯準會已近6年未能達到2%的長期通膨目標。在伊朗戰爭、美國總統川普（Donald Trump）的關稅政策及人工智慧（AI）熱潮推波助瀾下，物價漲勢近幾個月來加速。
-
-聯準會偏好的通膨指標10月升至3.8%，創下3年來高點。分析師警告，與伊朗戰爭相關的能源價格上漲效應正擴散至其他商品。
-
-目前聯準會利率目標區間介於3.75%至4.00%之間。芝加哥商品交易所（CME）的FedWatch工具顯示，市場認為Fed本週升息1碼的機率高達95%。
-
-外界預期聯準會未來還會進一步升息，多數分析師認為，若要實質減緩需求面通膨，聯準會至少還需要再升息兩次。
-
-聯準會理事華勒（Chris Waller）11月曾表示，12月會議可能升息2碼，以展現聯準會遏止物價上漲的決心。（編譯： 劉淑琴 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美國聯準會召開決策會議　市場預期升息1碼 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -947,6 +935,46 @@ FOMC今年9月決議升息，為3年來首度升息，接下來在10月的決策
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[日本京都通過公車雙重票價制　非市民車資擬漲至74元 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080322.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
+## 美國聯準會召開決策會議　市場預期升息1碼 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社華盛頓8日綜合外電報導）美國聯邦準備理事會（Fed）今天起召開為期兩天的決策會議，市場預期聯準會將升息1碼（0.25個百分點），以對抗居高不下的通膨。
+
+法新社報導，聯邦公開市場委員會（FOMC）12名具投票權委員的利率決議，將於美東時間9日下午2時（台北時間10日凌晨3時）公布，隨後聯準會主席華許（Kevin Warsh）將召開記者會。
+
+FOMC今年9月決議升息，為3年來首度升息，接下來在10月的決策會議上，決定維持利率不變。
+
+聯準會已近6年未能達到2%的長期通膨目標。在伊朗戰爭、美國總統川普（Donald Trump）的關稅政策及人工智慧（AI）熱潮推波助瀾下，物價漲勢近幾個月來加速。
+
+聯準會偏好的通膨指標10月升至3.8%，創下3年來高點。分析師警告，與伊朗戰爭相關的能源價格上漲效應正擴散至其他商品。
+
+目前聯準會利率目標區間介於3.75%至4.00%之間。芝加哥商品交易所（CME）的FedWatch工具顯示，市場認為Fed本週升息1碼的機率高達95%。
+
+外界預期聯準會未來還會進一步升息，多數分析師認為，若要實質減緩需求面通膨，聯準會至少還需要再升息兩次。
+
+聯準會理事華勒（Chris Waller）11月曾表示，12月會議可能升息2碼，以展現聯準會遏止物價上漲的決心。（編譯： 劉淑琴 ）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[美國聯準會召開決策會議　市場預期升息1碼 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090003.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1725,42 +1753,6 @@ FOMC今年9月決議升息，為3年來首度升息，接下來在10月的決策
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[中電明年基層平均調薪3%　月薪未滿4萬調升5% | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080297.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 宏達電11月營收年減2成　AI眼鏡與隨身產品拓市 | 產經 | 中央社 CNA
-
-*2026-12-08*
-
-![宏達電加速拓展個人AI產品全球市場布局，AI智慧眼鏡、隨身陪伴產品陸續於海內外開賣，盼挹注後續營收。（宏達電提供） 中央社記者江明晏傳真 115年12月8日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F1347x900_wmkn_0_C20261208000188.jpg&q=75)
-
-（中央社記者 江明晏 台北8日電）宏達電11月自結合併營收新台幣2.27億元，年減23.81%，宏達電加速拓展個人AI產品全球市場布局，AI智慧眼鏡、隨身陪伴產品陸續於海內外開賣，盼挹注後續營收。
-
-宏達電今天公布11月自結合併營收新台幣2.27億元，年減23.81%，累計前11月營收24.9億元，年減4.54%。
-
-HTC AI智慧眼鏡VIVE Eagle推出全新圓框款並同步軟體升級，於歐洲、北美及澳洲市場上市，進一步擴大全球市場布局。
-
-宏達電持續拓展AI於智慧醫療與專業教育領域的應用，旗下醫療AI團隊DeepQ與國防醫學大學簽署「智慧醫療平台開發合作備忘錄（MOU）」，開創智慧醫療與教育新模式。
-
-此外，宏達電加速拓展個人AI產品全球市場布局，隨身AI產品VIVEE於12月3日在台開賣，透過多元銷售通路搶攻年末消費及耶誕送禮商機；全球市場方面，繼北美率先開放預購後，台灣、日本及英國陸續開賣。（編輯：楊凱翔）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[宏達電11月營收年減2成　AI眼鏡與隨身產品拓市 | 產經 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080296.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
