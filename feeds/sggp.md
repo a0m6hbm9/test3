@@ -60,9 +60,9 @@
 
 12月7日上午，2025-2030年任期第一届胡志明市党部执委会举行第十一次会议（扩大会议）。党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持会议。
 
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
 
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
 > 原文出處：[胡志明市党部执委会第十一次会议开幕](https://cn.sggp.org.vn/胡志明市党部执委会第十一次会议开幕-post147346.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -74,9 +74,9 @@
 
 据越通社报道，据国会办公厅的消息，12月7日上午，国会常委会将在河内举行以“为国家快速可持续发展目标创新立法思维”为主题的第二次立法论坛。党中央政治局委员、国会主席陈青敏和各位党中央委员主持论坛。
 
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
 
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
 > 原文出處：[越南国会主席陈青敏将主持关于创新立法思维的论坛](https://cn.sggp.org.vn/越南国会主席陈青敏将主持关于创新立法思维的论坛-post147284.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -88,11 +88,25 @@
 
 12月3日，在胡志明市，外交部党委常务处与胡志明市委常务处举行签署仪式，签署2026-2030年对外工作及国际融入协调配合机制。
 
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+
+> 原文出處：[胡志明市发挥主动性与创造性 推动对外工作及国际融入](https://cn.sggp.org.vn/胡志明市发挥主动性与创造性-推动对外工作及国际融入-post147189.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
+
+*2026-12-08*
+
+12月8日上午，2026-2031年任期第十一届胡志明市人民议会举行第八次会议（2026年年终例会）开幕式，旨在全面审议和评估2026年经济社会发展任务执行成果，决定2027年的方向和重点任务，并审议、决定多项重要事项。
+
 ![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
 党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
-> 原文出處：[胡志明市发挥主动性与创造性 推动对外工作及国际融入](https://cn.sggp.org.vn/胡志明市发挥主动性与创造性-推动对外工作及国际融入-post147189.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://cn.sggp.org.vn/2026-2031年任期第十一届胡志明市人民议会第八次会议开幕-post147394.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -163,6 +177,34 @@
 2027年福建二府会馆闽裔孤寡贫困老人补助金暨闽裔高龄乡亲敬老会启事
 
 > 原文出處：[胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事](https://cn.sggp.org.vn/胡志明市培德精舍第廿六届-2026年11月施棺善信芳名录-鸣谢启事-post147140.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 指尖墨香连古今，活字丹心铸春秋
+
+*2026-12-08*
+
+墨香流转千年，文字浸润人心。日前，文郎大学外语系中国语言专业师生开展了一场“印刷媒介与历史溯源”沉浸式教学实践。在陈志明老师指导下，青年学子不仅动手体验北宋活字印刷与世界最早纸币“交子”的制作流程，更追溯胡志明市本土革命新闻史，深情探寻华文《西贡解放日报》前身在战火岁月中的地下印刷传奇。
+
+![各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75)
+
+2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
+
+> 原文出處：[指尖墨香连古今，活字丹心铸春秋](https://cn.sggp.org.vn/指尖墨香连古今活字丹心铸春秋-post147388.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 2026年12月7日越南重点经济要闻
+
+*2026-12-08*
+
+2026年12月7日，越南经济领域涌现多项值得关注的重要资讯。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[2026年12月7日越南重点经济要闻](https://cn.sggp.org.vn/2026年12月7日越南重点经济要闻-post147391.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -248,31 +290,17 @@
 
 
 ---
-## 2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+## Shark Thủy 被提议判处无期徒刑
 
 *2026-12-07*
 
-在全球经济面临保护主义抬头和战略竞争加剧的背景下，马来西亚国际地缘政治分析师、国防研究专家恩佐·西姆认为，越南正汇聚三大突出战略优势，有望有效发挥桥梁作用，推动成员经济体之间的合作并凝聚共识。
+12月7日上午，对被告阮玉水（又称“Shark Thủy”）——Egroup教育集团股份公司、Egame投资与分销股份公司董事长兼总经理庭审结束审讯环节，并转入辩论。
 
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+![涉案人员。岘港市公安厅供图](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75)
 
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
-> 原文出處：[2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://cn.sggp.org.vn/2027-apec越南年三大优势和四大优先领域助力越南留下深刻印记-post147348.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 推动越塔关系迈上新高度
-
-*2026-12-07*
-
-据越通社报道，应党中央总书记、国家主席苏林的邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙（Emomali Rahmon）将于12月8日至10日对越南进行正式访问。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[推动越塔关系迈上新高度](https://cn.sggp.org.vn/推动越塔关系迈上新高度-post147352.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[Shark Thủy 被提议判处无期徒刑](https://cn.sggp.org.vn/shark-thuy-被提议判处无期徒刑-post147354.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -318,20 +346,6 @@
 
 
 ---
-## 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
-
-*2026-12-06*
-
-在2026年嘉莱国家旅游年，嘉莱省接待游客约达1600万人次，同比增长29%，旅游总收入预计达36.1万亿元，同比增长24.5%。这是文体与旅游部12月6日同嘉莱省人委会联合举行的2026年嘉莱国家旅游年总结会议上提供的消息。
-
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_02%2Fda-nang-top-diem-den-giang-sinh-nam-moi-h84-h84-6301-6820.jpeg&q=60)
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-> 原文出處：[2026年国家旅游年: 嘉莱省接待游客同比增长近30%](https://cn.sggp.org.vn/2026年国家旅游年-嘉莱省接待游客同比增长近30-post147333.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 逾30万人次参观越南2026年OCOP博览会
 
 *2026-12-06*
@@ -346,31 +360,59 @@
 
 
 ---
+## 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
+
+*2026-12-06*
+
+在2026年嘉莱国家旅游年，嘉莱省接待游客约达1600万人次，同比增长29%，旅游总收入预计达36.1万亿元，同比增长24.5%。这是文体与旅游部12月6日同嘉莱省人委会联合举行的2026年嘉莱国家旅游年总结会议上提供的消息。
+
+![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_02%2Fda-nang-top-diem-den-giang-sinh-nam-moi-h84-h84-6301-6820.jpeg&q=60)
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+> 原文出處：[2026年国家旅游年: 嘉莱省接待游客同比增长近30%](https://cn.sggp.org.vn/2026年国家旅游年-嘉莱省接待游客同比增长近30-post147333.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 捷克总理安德烈·巴比什漫步河内古街，品尝河内美食
 
 *2026-12-06*
 
 2026年12月6日下午，抵达河内后，捷克共和国总理安德烈·巴比什漫步河内古街，品尝河粉和河内传统咖啡，体验首都的特色美食与风土人情。
 
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
 
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
 > 原文出處：[捷克总理安德烈·巴比什漫步河内古街，品尝河内美食](https://cn.sggp.org.vn/捷克总理安德烈巴比什漫步河内古街品尝河内美食-post147334.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
-## 向火车疾驰时冲上铁轨救人英雄授予勇敢勋章
+## 2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
-*2026-12-06*
+*2026-12-07*
 
-12月6日，岘港市人委会與中央竞赛奖励委员会配合為在火车疾驰接近之际挺身而出勇救他人的岘港市三英乡居民申仁舉行授予国家主席颁发“勇敢勋章”儀式。
+在全球经济面临保护主义抬头和战略竞争加剧的背景下，马来西亚国际地缘政治分析师、国防研究专家恩佐·西姆认为，越南正汇聚三大突出战略优势，有望有效发挥桥梁作用，推动成员经济体之间的合作并凝聚共识。
 
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
 
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
-> 原文出處：[向火车疾驰时冲上铁轨救人英雄授予勇敢勋章](https://cn.sggp.org.vn/向火车疾驰时冲上铁轨救人英雄授予勇敢勋章-post147318.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+> 原文出處：[2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://cn.sggp.org.vn/2027-apec越南年三大优势和四大优先领域助力越南留下深刻印记-post147348.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 推动越塔关系迈上新高度
+
+*2026-12-07*
+
+据越通社报道，应党中央总书记、国家主席苏林的邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙（Emomali Rahmon）将于12月8日至10日对越南进行正式访问。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[推动越塔关系迈上新高度](https://cn.sggp.org.vn/推动越塔关系迈上新高度-post147352.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -458,48 +500,6 @@
 
 
 ---
-## 越南查鱼力争2027年出口额达24亿美元
-
-*2026-12-07*
-
-据越通社报道，越南查鱼产业提出2027年全国查鱼产量保持在约190万吨，并力争实现出口额达24亿美元的目标。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[越南查鱼力争2027年出口额达24亿美元](https://cn.sggp.org.vn/越南查鱼力争2027年出口额达24亿美元-post147376.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
-
-*2026-12-07*
-
-党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动](https://cn.sggp.org.vn/党中央总书记国家主席苏林将赴美国出席二十国集团峰会并开展双边活动-post147364.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## Shark Thủy 被提议判处无期徒刑
-
-*2026-12-07*
-
-12月7日上午，对被告阮玉水（又称“Shark Thủy”）——Egroup教育集团股份公司、Egame投资与分销股份公司董事长兼总经理庭审结束审讯环节，并转入辩论。
-
-![涉案人员。岘港市公安厅供图](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75)
-
-AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
-
-> 原文出處：[Shark Thủy 被提议判处无期徒刑](https://cn.sggp.org.vn/shark-thuy-被提议判处无期徒刑-post147354.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 侦破非法跨境运输黄金团伙
 
 *2026-12-04*
@@ -525,20 +525,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
 
 > 原文出處：[安东坊公安成功破获盗窃案 将青釉瓷香炉归还义安会馆](https://cn.sggp.org.vn/安东坊公安成功破获盗窃案-将青釉瓷香炉归还义安会馆-post147207.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 2026年12月7日越南重点经济要闻
-
-*2026-12-08*
-
-2026年12月7日，越南经济领域涌现多项值得关注的重要资讯。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[2026年12月7日越南重点经济要闻](https://cn.sggp.org.vn/2026年12月7日越南重点经济要闻-post147391.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -637,20 +623,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[中文系华人传统文化体验日](https://cn.sggp.org.vn/中文系华人传统文化体验日-post147316.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 通过话剧演出开展校园禁毒宣传
-
-*2026-12-01*
-
-11月30日，胡志明市越南祖国阵线委员会常务处在平利乡黎明春高中学校举办2026年校园禁毒话剧演出与互动交流宣传活动。
-
-![各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75)
-
-2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
-
-> 原文出處：[通过话剧演出开展校园禁毒宣传](https://cn.sggp.org.vn/通过话剧演出开展校园禁毒宣传-post147066.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

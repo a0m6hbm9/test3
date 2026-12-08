@@ -1,10 +1,30 @@
-## Copyright changes to allow AI scraping a threat to creatives, lawyers say
+## China shows off latest robots, jets and drones at expo
+
+*2026-12-08*
+
+US military heavyweights have been spotted at China's biggest military expo, which showcases the country's latest technological developments to the world.
+
+> 原文出處：[China shows off latest robots, jets and drones at expo](https://www.abc.net.au/news/2026-12-08/airshow-china-humanoid-robot-soldier-jets-drones/107473338)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Occupational violence 'a daily part' of the job for ACT paramedics
+
+*2026-12-08｜Monte Bovill*
+
+Paramedics and ambulance call-takers in the ACT are facing increasing incidents of violence and aggression, prompting a call for Canberrans to "do much better than this".
+
+> 原文出處：[Occupational violence 'a daily part' of the job for ACT paramedics](https://www.abc.net.au/news/2026-12-08/occupational-violence-act-paramedics-ambulance-call-takers/107474496)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Copyright changes to allow AI scraping a threat to contracts, lawyers say
 
 *2026-12-08｜Malcolm Sutton*
 
 Law experts say legislative changes could affect existing contracts between authors and publishers and that there needs to be a "compelling justification and genuine consultation with the people affected".
 
-> 原文出處：[Copyright changes to allow AI scraping a threat to creatives, lawyers say](https://www.abc.net.au/news/2026-12-08/ai-copyright-laws-existing-contracts-publishers-authors/107469508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Copyright changes to allow AI scraping a threat to contracts, lawyers say](https://www.abc.net.au/news/2026-12-08/ai-copyright-laws-existing-contracts-publishers-authors/107469508)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -168,13 +188,13 @@ The ABC Gives appeal is supporting Foodbank as more people struggle to put food 
 
 
 ---
-## Racism inquiry calls for national truth-telling process
+## Racism inquiry calls for truth-telling and action on violent extremism
 
 *2026-12-07｜Kirstie Wellauer and Dana Morse*
 
-The federal inquiry into racism against First Peoples has called for a national truth-telling process, stronger action to combat online hate and rising extremism threats and strategies to address racism in schools, hospitals and media.
+A federal inquiry into racism against First Peoples has called for a truth-telling process, stronger action to combat online hate and rising extremism threats and strategies to address racism in schools, hospitals and the media.
 
-> 原文出處：[Racism inquiry calls for national truth-telling process](https://www.abc.net.au/news/2026-12-08/racism-inquiry-calls-for-national-truth-telling-process/107473246)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Racism inquiry calls for truth-telling and action on violent extremism](https://www.abc.net.au/news/2026-12-08/racism-inquiry-calls-for-national-truth-telling-process/107473246)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ A year on from the devastating Bondi terror attack, survivor Jessica Rozen says 
 As the influx of summer visitors and backpackers hits Margaret River, this travellers' paradise is again facing a lack of beds and tensions over illegal camping.
 
 > 原文出處：[Margaret River's summer rush brings bed shortage and simmering frustrations](https://www.abc.net.au/news/2026-12-08/margaret-river-overflow-camp-backpackers/107472160)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Children at risk from cognitive testing policy change, experts warn
-
-*2026-12-07｜Mark Rigby*
-
-Education and medical experts say Queensland children could suffer under new rules restricting who can perform intellectual and cognitive assessments in schools.
-
-> 原文出處：[Children at risk from cognitive testing policy change, experts warn](https://www.abc.net.au/news/2026-12-08/cognitive-testing-changes-guidance-officers-pearson/107456524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Sydney-based official named 860 times in Manchester City investigation
-
-*2026-12-07*
-
-Sydney-based Melbourne City vice-chairman Simon Pearce is named 860 times in the investigation into allegations that Manchester City artificially inflated its revenue.
-
-> 原文出處：[Sydney-based official named 860 times in Manchester City investigation](https://www.abc.net.au/news/2026-12-08/australian-official-simon-pearce-named-in-manchester-city-report/107472900)｜授權：版權屬澳洲廣播公司（ABC）及公眾

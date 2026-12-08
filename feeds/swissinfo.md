@@ -322,6 +322,8 @@
 
 中国外交部发言人毛宁在记者会上表示，中方希望美国「采取切实有效措施，防止歧视性的暴力行为」。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 42岁的厨师梁杰财11月25日在纽约被3名未成年人殴打后身亡，当地时间12月5日，纽约政界人士和大批市民在纽约举行大规模游行，呼吁为他伸张正义。
 
 11月25日当日，梁杰财在结束了11小时的轮班厨师工作后，乘坐纽约D线地铁回家。在布鲁克林汉密尔顿堡公园大道站（Fort Hamilton Parkway），他在车厢内和月台上遭到3名未成年人残酷殴打。而他原计划第二天，也就是11月26日飞回中国。
@@ -1225,85 +1227,3 @@
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[德州胡德堡枪击案凶嫌伏法　受害者家属到场见证](https://www.swissinfo.ch/chi/%e5%be%b7%e5%b7%9e%e8%83%a1%e5%be%b7%e5%a0%a1%e6%9e%aa%e5%87%bb%e6%a1%88%e5%87%b6%e5%ab%8c%e4%bc%8f%e6%b3%95%e3%80%80%e5%8f%97%e5%ae%b3%e8%80%85%e5%ae%b6%e5%b1%9e%e5%88%b0%e5%9c%ba%e8%a7%81%e8%af%81/92494182)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 鲨鱼在澳洲咬死冲浪客　搜救人员寻获遗骸
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494080.jpg%3Fver%3D453c2da4&q=75)
-
-（法新社雪梨6日电） 澳洲新南威尔斯州一处海滩附近今晨有人被鲨鱼咬死。警方表示，搜救失踪男子期间已发现人体遗骸。
-
-这名失踪男子年约20几岁，他今天上午在纳鲁玛（Narooma）的手帕海滩（Handkerchief Beach）下落不明，使当局随即启动搜救行动。他失踪的地点位在雪梨（Sydney）以南约400公里处。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-新南威尔斯州（New South Wales）警方透过声明表示，「搜救期间寻获人体遗骸以及部分冲浪板，而这块冲浪板据信是属于这名失踪的20几岁男性冲浪客」。
-
-澳洲今年发生多起鲨鱼袭人致死案。今年9月，一名男子在澳洲西部城市伯斯（Perth）的知名海滩游泳时，被鲨鱼咬死，成为澳洲今年第5起鲨鱼袭人致死案。
-
-根据记录鲨鱼与人类接触事件的资料库，自1791年以来，澳洲境内约发生1300起鲨鱼攻击事件，其中逾260起事件造成人员死亡。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[鲨鱼在澳洲咬死冲浪客　搜救人员寻获遗骸](https://www.swissinfo.ch/chi/%e9%b2%a8%e9%b1%bc%e5%9c%a8%e6%be%b3%e6%b4%b2%e5%92%ac%e6%ad%bb%e5%86%b2%e6%b5%aa%e5%ae%a2%e3%80%80%e6%90%9c%e6%95%91%e4%ba%ba%e5%91%98%e5%af%bb%e8%8e%b7%e9%81%97%e9%aa%b8/92494093)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 鲨鱼在澳洲攻击冲浪客　1名男子失踪
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494094.jpg%3Fver%3D2f595041&q=75)
-
-（法新社雪梨6日电） 澳洲新南威尔斯州一处海滩附近今天疑似发生鲨鱼攻击事件，造成1人下落不明。救护单位及警方表示，救援人员已展开搜索。
-
-新南威尔斯州救护服务局一名发言人告诉法新社，紧急救援单位于上午7时45分左右，接获通报，指澳洲东部纳鲁马（Narooma）的手帕海滩（Handkerchief Beach）可能发生鲨鱼攻击事件。该地位于雪梨以南约400公里处。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-警方表示，已展开「陆地及水域资源共同参与的协调搜索行动」。
-
-鲨鱼监测应用程式（SharkSmart）显示，这起「鲨鱼事件」发生后，事发地区周边所有海滩均已关闭，直到另行通知为止。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[鲨鱼在澳洲攻击冲浪客　1名男子失踪](https://www.swissinfo.ch/chi/%e9%b2%a8%e9%b1%bc%e5%9c%a8%e6%be%b3%e6%b4%b2%e6%94%bb%e5%87%bb%e5%86%b2%e6%b5%aa%e5%ae%a2%e3%80%801%e5%90%8d%e7%94%b7%e5%ad%90%e5%a4%b1%e8%b8%aa/92494107)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 英吉利海峡偷渡船事故　2男子丧命
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494108.jpg%3Fver%3D8157461e&q=75)
-
-（法新社伦敦5日电） 英国警方表示，有2名男子搭乘小船横渡英吉利海峡前往英国途中丧命。就在前一天，另有1名女童在同样危险的偷渡航程中死亡。
-
-英格兰东南部肯特郡（Kent）警方发布声明指出，中午接获通报，得知有2名男子搭乘小型船只横渡海峡时情况令人担忧。警消人员随后赶赴多佛港（Dover）西码头（Western Docks），确认两人皆已死亡，目前正与相关单位合作调查事发经过。
-
-根据法新社依据官方资料所作的统计，最新这起事故使今年因横渡英吉利海峡而丧命的人数增至至少32人。
-
-肯特郡警方昨天曾表示，这片海域发生涉及小型船只的事故，造成1名女童死亡。这名女童当时被直升机空运至医院抢救，但最终仍宣告不治。
-
-移民搭乘小船横渡这条全球最繁忙航道之一的危险行动，2019年开始大规模出现，至今仍难以遏止，也助长英国反移民情绪升温。尽管英国政府强调与法国加强合作，使2026年迄今的移民抵达人数较去年同期减少逾1/3，但内政部统计显示，在横渡海峡的行动沉寂数周后，昨天仍有303名移民抵达英国。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[英吉利海峡偷渡船事故　2男子丧命](https://www.swissinfo.ch/chi/%e8%8b%b1%e5%90%89%e5%88%a9%e6%b5%b7%e5%b3%a1%e5%81%b7%e6%b8%a1%e8%88%b9%e4%ba%8b%e6%95%85%e3%80%802%e7%94%b7%e5%ad%90%e4%b8%a7%e5%91%bd/92494121)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

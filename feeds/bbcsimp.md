@@ -4,8 +4,6 @@
 
 真人短劇遇冷之際，橫店推出遊客自費拍攝短劇體驗。從《甄嬛傳》到「龍王歸來」，普通人花388元圓主角夢，在鏡頭前宣洩現實生活中無法釋放的情緒。
 
-![橫店影視城裡，古裝扮相的兩個人正在搭戲。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d9e%2Flive%2Fdbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp&q=75)
-
 「娘娘，娘娘，臣妾要告發熹貴妃私通，穢亂後宮，罪不容誅！」
 
 話音剛落，現場便爆出一陣笑聲。有人忘詞，有人笑場，有人還沒從「打工人」的身份切換成深宮妃嬪。
@@ -21,6 +19,8 @@
 近年來，隨著微短劇爆發式增長，橫店這座中國最大的影視拍攝基地也開始將「當演員」本身包裝成一種旅遊產品。當真人短劇行業進入調整期，越來越多普通觀眾卻願意為一次短暫的「主角夢」掏錢買單。
 
 在橫店影視城負責素人短劇拍攝項目的張金泉導演記得，在今年國慶假期，僅明清宮一個區域，每天就要給來自中國各地的遊客拍攝上百部體驗式短劇，這意味著明清宮的7個取景地需要同時開工，每個待機導演需要拍攝15部以上。
+
+![菲律賓移工伊莉莎白接受BBC採訪時提及其他幹部也因抗爭遭解僱，忍不住傷心落淚。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde72%2Flive%2F4abde4f0-196b-11f1-8943-0f02ddbbd48f.jpg.webp&q=75)
 
 「這還是我們只拍了提前預約的遊客的情況下，有些遊客想現場買票來玩，我們都拒絕了，真的拍不過來。」張金泉這樣說。
 
@@ -328,7 +328,7 @@ AI人工智慧競賽大幅提升對某些先進晶片的需求，這些晶片為
 
 與此同時，印度的晶片製造業因數十年忽視而停滯——直到政府五年前啟動該使命，才帶來快速變化。
 
-![橫店影視城裡，古裝扮相的兩個人正在搭戲。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d9e%2Flive%2Fdbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp&q=75)
+![菲律賓移工伊莉莎白接受BBC採訪時提及其他幹部也因抗爭遭解僱，忍不住傷心落淚。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde72%2Flive%2F4abde4f0-196b-11f1-8943-0f02ddbbd48f.jpg.webp&q=75)
 
 根據券商傑富瑞（Jefferies）近期報告，印度的抱負已從「政策意圖」轉為「執行」。憑藉至少12座製造設施的200億美元投資，以及政府的大額財政補貼，印度已成功讓一座晶片製造廠動工。
 
@@ -410,7 +410,7 @@ BBC已就此向海洋無限和馬來西亞航空尋求回應。
 
 馬來西亞政府已給予海洋無限期限，要求公司最遲於2027年6月30日前完成搜尋工作。根據2025年達成的「找不到殘骸，不收取費用」（No find, no fee）協議，若海洋無限成功找到客機殘骸，將可獲得7,000萬美元報酬。
 
-![橫店影視城裡，古裝扮相的兩個人正在搭戲。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d9e%2Flive%2Fdbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp&q=75)
+![菲律賓移工伊莉莎白接受BBC採訪時提及其他幹部也因抗爭遭解僱，忍不住傷心落淚。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde72%2Flive%2F4abde4f0-196b-11f1-8943-0f02ddbbd48f.jpg.webp&q=75)
 
 今次搜尋範圍涵蓋南印度洋一個面積達1.5萬平方公里的海域。
 
@@ -864,7 +864,7 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 網絡流傳的畫面顯示，梁傑財在車廂內受到多名青少年的滋擾，隨後發生肢體衝突。他逃離地鐵車廂後，被追到月台上毆打。
 
-![橫店影視城裡，古裝扮相的兩個人正在搭戲。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d9e%2Flive%2Fdbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg.webp&q=75)
+![菲律賓移工伊莉莎白接受BBC採訪時提及其他幹部也因抗爭遭解僱，忍不住傷心落淚。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde72%2Flive%2F4abde4f0-196b-11f1-8943-0f02ddbbd48f.jpg.webp&q=75)
 
 《紐約郵報》獲得的一段影片顯示，一名男子躺在月台的地上，而一名身穿紅衣的青少年跳起來猛踩他的頭部，後者已似乎沒有意識。
 

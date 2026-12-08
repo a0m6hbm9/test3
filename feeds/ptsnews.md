@@ -204,7 +204,7 @@
 
 輝達國安風波持續延燒，因為內控疑慮而延後申報的季度財報，9日將提報給美國證管會。執行長黃仁勳也將在10日，再次前往國會接受訊問。目前美國聯邦調查局已經擴大調查黃仁勳婚外情對象黃樂，是否涉及中國情報代理活動。司法部長與白宮發言人，則強調目前沒有證據顯示輝達或黃仁勳涉及國安風險。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304113%2Fconversions%2F8gGwhvyNUUgOfnEOqBtQN9wFWMzTR2u5dSQ3ibBK-cover_lg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304143%2Fconversions%2FY7LSXNKlwQx7P9oWxzdq7nteaZbmJ8x9RikUUEn5-cover_lg.webp&q=75)
 
 輝達執行長黃仁勳10日將出席眾議院情報委員會的機密會議，輝達如何防止出口受管制的晶片流入中國，以及是否積極追查晶片遭轉運的情況，仍是拷問焦點。
 

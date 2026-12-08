@@ -64,6 +64,14 @@ There are currently 17 active dengue clusters islandwide, including three hotspo
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Ffeicuiyuhaibao_0.jpeg%3Fitok%3DTQr_5GAS&q=75)
 
+廖醒华与翡翠玉后来在马来西亚演出时相识，成为舞台上的搭档。两人经常在马六甲、芙蓉、怡保等地演出，也曾在新加坡的大世界、新世界等游乐场登台。翡翠玉曾与红线女同台演出，十六岁时已在印尼演出担纲正花旦。廖醒华则以武生见长，不仅在新马拥有名气，也曾受邀到香港，与邓碧云、何非凡等知名演员同台演出，是少数能够在香港戏班担纲的新加坡演员。
+
+两人除了演出，也乐于提携后辈。翡翠玉曾指导在 1981 年获得新加坡文化奖的胡桂馨老师，甚至能够教授一整套戏的不同角色；廖醒华则曾指点年轻演员朱振邦等人。
+
+虽然廖伟堂从小耳濡目染，也对戏曲和艺术有兴趣，但父母并不希望他继承衣钵。他们深知戏班生活奔波辛苦，希望儿子能有一份稳定的工作。
+
+如今，父母留下的演出照片、戏服和鞋子，成为廖博士珍藏的回忆。对他而言，父母不仅是舞台上的名伶，更是一个时代的见证者。他也希望透过这些珍贵记忆，让早年粤剧艺人的风采继续留存。
+
 > 原文出處：[【958印象古早】锣鼓声中的风华年代：一代粤剧名伶廖醒华与翡翠玉](https://www.8world.com/singapore/958-nostalgia-3363206)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -490,6 +498,68 @@ Tharman Shanmugaratnam
 
 
 ---
+## 明年5月起 英国16岁以下青少年禁用社媒
+
+*2026-12-08*
+
+英国宣布，将从明年5月26日起，禁止16岁以下儿童使用社交媒体。禁令预计涵盖YouTube、facebook、Instagram、TikTok等多个社媒平台。英国通信管理局（Ofcom）将在明年五月初公布最终名单。英国政府表示，新规定将针对让用户浏览他人发布的内容，并设置让用户延长在线时间功能的平台，例如无限滚动浏览、显示点赞数，以及限时显示的动态内容等。服务供应商如果修改平台功能，就有机会获得豁免。禁令生效后，受管制的平台服务供应商必须采用高度有效的年龄验证措施，阻止16岁以下儿童使用平台。违规平台可能面对最高相当于全球营业额10%的罚款。根据《法新社》今年9月的统计，全球已有超过20个国家采取措施，禁止或限制儿童使用社交媒体。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F2026-07-21_21h53_53.png%3Fitok%3Drd4QOZcm&q=75)
+
+英国将从明年5月26日起，禁止16岁以下儿童使用社交媒体。
+
+禁令预计涵盖YouTube、Facebook、Instagram、TikTok等平台；英国通信管理局明年5月初公布最终名单。
+
+受管制平台须采用有效年龄验证措施；违规者最高可被罚全球营业额10%。
+
+UK to ban under-16s from social media from next May
+
+Britain will ban children under 16 from using social media from May 26 next year. The Injunction is expected to cover platforms such as YouTube, Facebook, Instagram and TikTok, with Ofcom to publish the final list in early May next year. Regulated platforms must adopt effective age verification measures, and violators can be fined up to 10 per cent of their global turnover.
+
+英国宣布，将从明年5月26日起，禁止16岁以下儿童使用社交媒体。
+
+禁令预计涵盖YouTube、facebook、Instagram、TikTok等多个社媒平台。英国通信管理局（Ofcom）将在明年五月初公布最终名单。
+
+英国政府表示，新规定将针对让用户浏览他人发布的内容，并设置让用户延长在线时间功能的平台，例如无限滚动浏览、显示点赞数，以及限时显示的动态内容等。服务供应商如果修改平台功能，就有机会获得豁免。
+
+禁令生效后，受管制的平台服务供应商必须采用高度有效的年龄验证措施，阻止16岁以下儿童使用平台。违规平台可能面对最高相当于全球营业额10%的罚款。
+
+根据《法新社》今年9月的统计，全球已有超过20个国家采取措施，禁止或限制儿童使用社交媒体。
+
+> 原文出處：[明年5月起 英国16岁以下青少年禁用社媒](https://www.8world.com/world/uk-social-media-ban-3363296)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 因网络攻击而停运 LG新能源13厂复工
+
+*2026-12-08*
+
+遭到网络攻击而关闭工厂运作的韩国电池制造商LG新能源解决方案公司（LG Energy Solution）表示，在全球15个厂房中，13个已恢复运作。其余两个预计将在完成系统安全检查后，分阶段恢复生产。公司前天（6日）凌晨侦测到外部网络攻击后，暂停全球所有工厂的生产，并关闭网络系统，以防止损失进一步扩大。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t040027z_85800633_rc220r9486dt_rtrmadp_3_cyberattack-companies.jpg%3Fitok%3Dk9YZi6WG&q=75)
+
+韩国电池制造商LG新能源解决方案公司。（图：路透社）
+
+韩国电池制造商LG新能源遭网络攻击后，全球15个厂房中已有13个恢复运作。
+
+其余2个厂房将在完成系统安全检查后，分阶段复产。
+
+公司6日凌晨侦测到外部网络攻击后，暂停全球工厂生产并关闭网络系统，以防损失扩大。
+
+LG Energy Solution resumes operations at 13 plants after cyberattack
+
+South Korean battery maker LG Energy Solution has resumed operations at 13 of its 15 plants worldwide after a cyberattack. The remaining two plants will restart production in phases after system security checks are completed. The company detected an external cyberattack early on the 6th and suspended production at its global plants while shutting down its network systems to prevent further losses.
+
+遭到网络攻击而的韩国电池制造商LG新能源解决方案公司（LG Energy Solution）表示，在全球15个厂房中，13个已恢复运作。
+
+其余两个预计将在完成系统安全检查后，分阶段恢复生产。
+
+公司前天（6日）凌晨侦测到外部网络攻击后，暂停全球所有工厂的生产，并关闭网络系统，以防止损失进一步扩大。
+
+> 原文出處：[因网络攻击而停运 LG新能源13厂复工](https://www.8world.com/world/lg-energy-solution-3363291)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 涉间谍罪 澳洲逮捕中国男子
 
 *2026-12-08*
@@ -549,6 +619,10 @@ A Nvidia shareholder filed a suit in a Delaware court on the 4th, alleging that 
 涉违反外国代理人相关法律 黄乐据报遭美国刑事调查
 
 ![涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
+
+约8.5万人兑换480万元保费折扣 支付终身健保保费
+
+![约8.5万人兑换480万元保费折扣 支付终身健保保费](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F6179180255352917583.jpg%3Fitok%3Dgtujqn6m&q=75)
 
 > 原文出處：[不满黄仁勋复职 英伟达股东起诉董事会](https://www.8world.com/world/nvidia-jensen-huang-3363251)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -800,80 +874,6 @@ Nvidia, Microsoft and OpenAI will form an alliance to promote compatibility amon
 
 
 ---
-## 涉打死华裔厨师 纽约两青少年改控谋杀
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DESm8Z7_2&q=75)
-
-涉嫌在美国纽约布鲁克林地铁站殴打华裔厨师的两名嫌犯。（图：路透社）
-
-涉嫌在美国纽约地铁站殴打并导致华裔厨师死亡的17岁青年和13岁少年被改控谋杀罪。
-
-布鲁克林地区检察官说，在法医鉴定死者梁杰财（Jacky Liang Jie Cai ）死于他杀后，大陪审团昨天（7日）也取得了更多证据，并迅速投票通过加重17岁青年的控状，包括谋杀罪、过失杀人罪、袭击罪和其他多项相关罪名。
-
-预计，他下星期一（14日）将出庭面控。他将面对二级谋杀罪，一旦罪名成立，最高刑罚是监禁25年或终身监禁。
-
-《美国有线电视新闻网》（CNN）报道，涉案的13岁少年则被控两项二级谋杀罪和一项过失杀人罪。他犯案时只有12岁，原本被控谋杀未遂和多项袭击罪名。
-
-另外，涉案的15岁少女的控状已减轻为一项袭击未遂罪、一项盗用服务罪和一项三级恐吓罪。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fcopy_of_w.e.f_24_oct_2024_yt_template_12.jpg%3Fitok%3DpYxwAG_7&q=75)
-
-42岁华裔厨师梁杰财在纽约布鲁克林地铁站遭一群少年殴打，送院治疗后伤重不治。（图：路透社）
-
-42岁的死者梁杰财上个月25日晚上下班回家途中，在地铁列车和月台遭到三名青少年袭击，头部多次遭到拳打脚踢，留医超过一个星期后，伤重不治。
-
-事件引起纽约亚裔社区的愤怒，数以千计的人上星期六（5日）上街游行，要求为梁杰财伸张正义。
-
-> 原文出處：[涉打死华裔厨师 纽约两青少年改控谋杀](https://www.8world.com/world/new-york-murder-3363176)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 俄罗斯：与美乌三方谈判进程停滞
-
-*2026-12-08*
-
-俄罗斯透露，同美国和乌克兰的三方谈判进程停滞。俄罗斯官方通讯社《塔斯社》引述克里姆林宫发言人佩斯科夫的话说，三方还未就新年前举行新一轮谈判的事宜达成具体协议。这意味着谈判可能超出白宫设定的时间表。白宫曾向欧洲和乌克兰官员表示，希望最迟在下个月初，通过谈判，结束俄乌战争。上一轮的美俄乌三方谈判上个月11日，在阿拉伯联合酋长国首都阿布扎比举行，各方就大规模交换被俘虏人员达成协议，但在结束冲突、领土争议、乌克兰安全保障、欧洲未来安全架构等关键问题上，仍存在重大分歧。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t070006z_1529979318_rc2v2pau5frp_rtrmadp_3_ukraine-crisis-dailylife.jpg%3Fitok%3Dx8oqG0M8&q=75)
-
-乌克兰首都基辅（Kyiv）的国家歌剧院前，遭俄罗斯12月2日无人机袭击烧毁的汽车残骸被积雪覆盖。照片摄于2026年12月7日。（图：路透社）
-
-俄罗斯称美俄乌三方谈判进程停滞，新年前举行新一轮谈判尚无具体协议。
-
-谈判可能超出白宫时间表；白宫希望最迟下月初通过谈判结束俄乌战争。
-
-上轮谈判仅就大规模换俘达成协议，结束冲突、领土和安全保障等关键问题仍有重大分歧。
-
-Russia says progress in trilateral talks with US, Ukraine has stalled
-
-Russia said progress in trilateral talks involving the United States, Russia and Ukraine had stalled, and there was still no concrete agreement on holding a new round of talks before the New Year. The negotiations may run beyond the White House's timetable, with the White House hoping to end the Russia-Ukraine war through talks by early next month at the latest. The previous round of talks produced an agreement only on a large-scale prisoner swap, while major differences remain over key issues such as ending the conflict, territory and security guarantees.
-
-俄罗斯透露，同美国和乌克兰的三方谈判进程停滞。
-
-俄罗斯官方通讯社《塔斯社》引述克里姆林宫发言人佩斯科夫的话说，三方还未就新年前举行新一轮谈判的事宜达成具体协议。
-
-这意味着谈判可能超出白宫设定的时间表。白宫曾向欧洲和乌克兰官员表示，希望最迟在下个月初，通过谈判，结束俄乌战争。
-
-上一轮的美俄乌三方谈判上个月11日，在阿拉伯联合酋长国首都阿布扎比举行，各方就大规模交换被俘虏人员达成协议，但在结束冲突、领土争议、乌克兰安全保障、欧洲未来安全架构等关键问题上，仍存在重大分歧。
-
-吕特：北约准备长期向乌克兰提供军事和经济援助
-
-![吕特：北约准备长期向乌克兰提供军事和经济援助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F1796221219-image.jpg%3Fitok%3DJNMM8w33&q=75)
-
-俄军袭击乌能源设施致八地区断电 巴士总站遇袭酿6死12伤
-
-![俄军袭击乌能源设施致八地区断电 巴士总站遇袭酿6死12伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2Fscreenshot_2026-12-02_184646.png%3Fitok%3D3sxMoat0&q=75)
-
-乌军击沉停靠利比亚俄护卫舰 泽连斯基称未事先与欧洲盟友协调
-
-![乌军击沉停靠利比亚俄护卫舰 泽连斯基称未事先与欧洲盟友协调](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Fscreenshot_2026-11-23_222835.png%3Fitok%3DOFKTlyR4&q=75)
-
-> 原文出處：[俄罗斯：与美乌三方谈判进程停滞](https://www.8world.com/world/russia-3363171)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 意甲：菲奥伦蒂那击退卡利亚里
 
 *2026-12-08*
@@ -944,6 +944,10 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 English Premier League
 
+约8.5万人兑换480万元保费折扣 支付终身健保保费
+
+![约8.5万人兑换480万元保费折扣 支付终身健保保费](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F6179180255352917583.jpg%3Fitok%3Dgtujqn6m&q=75)
+
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -957,6 +961,10 @@ English Premier League
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151251z_1468521518_up1emc6169dc8_rtrmadp_3_soccer-italy-laz-ata.jpg%3Fitok%3DnkMmpsJL&q=75)
 
 拉齐奥队门将曼达斯（Christos Mandas）在比赛中对亚特兰大队球员克尔斯托维奇（Nikola Krstovic）犯规，导致球队被判罚点球。照片摄于12月6日。（图：路透社）
+
+约8.5万人兑换480万元保费折扣 支付终身健保保费
+
+![约8.5万人兑换480万元保费折扣 支付终身健保保费](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F6179180255352917583.jpg%3Fitok%3Dgtujqn6m&q=75)
 
 > 原文出處：[意甲：拉齐奥憾平亚特兰大](https://www.8world.com/sports/serie-a-3362346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1003,6 +1011,10 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fap26340656377580.jpg%3Fitok%3DfZjV7uCZ&q=75)
 
 多特蒙德队门将科贝尔（Gregor Kobel）在对垒沙尔克队的比赛中扑球。照片摄于12月6日。（图：美联社）
+
+约8.5万人兑换480万元保费折扣 支付终身健保保费
+
+![约8.5万人兑换480万元保费折扣 支付终身健保保费](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F6179180255352917583.jpg%3Fitok%3Dgtujqn6m&q=75)
 
 > 原文出處：[德甲：沙尔克不敌多特蒙德](https://www.8world.com/sports/bundesliga-3362331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 

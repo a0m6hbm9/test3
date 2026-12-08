@@ -1,10 +1,10 @@
-## 全球軍費開支飆升至歷史新高 百大軍火商完整排名
+## 全球軍費開支飆升創歷史新高 百大軍火商完整排名
 
 *2026-12-08*
 
-隨着全球武裝衝突增加及國防開支上升，全球最大型軍火製造商的總收入創下歷史新高。 #sbsaudiopodcast #sbscantonese #cantonese
+全球武裝衝突增加及國防開支上升，全球最大型軍火製造商的總收入創下歷史新高。 #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[全球軍費開支飆升至歷史新高 百大軍火商完整排名](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/global-military-spend-europeans-lead-increase/4av2gx73t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[全球軍費開支飆升創歷史新高 百大軍火商完整排名](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/global-military-spend-europeans-lead-increase/4av2gx73t)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---

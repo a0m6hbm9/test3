@@ -848,6 +848,44 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 
 ---
+## China extends 30-day visa-free policy for two years
+
+*2026-12-02*
+
+RNZ / News / 中文 / 英语新闻
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2941378%2Fchina-extends-30-day-visa-free-policy-for-two-years
+
+![Terracotta warriors in Xi'an, China](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--03Tolz86--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE9CHE_terracotta_warriors_in_Xi_an_4_jpg&q=75)
+
+China has extended its unilateral visa-free policy for 49 countries, including New Zealand, until the end of 2028.
+
+Chinese Foreign Ministry spokesperson Mao Ning confirmed the extension at a regular press conference on Tuesday.
+
+"To further expand high-standard opening up and facilitate cross-border travels, China decides to extend its visa-waiver policy for France and 48 other countries to 31 December 2028," she said.
+
+The visa-free policy for New Zealand passport holders was first introduced in 2024 after Chinese Premier Li Qiang's visit.
+
+The move was welcomed by tourism operators and other businesses , saying it could help boost exchanges between the two countries.
+
+Under the policy, passport holders of 49 countries travelling to China for business, tourism, family/friend visits, exchange and transit, and staying not more than 30 days, may enter China without a visa.
+
+People who do not meet the visa-free entry conditions will need to apply for a visa before entry, according to China's Ministry of Foreign Affairs.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
+
+![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
+
+![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
+
+![Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--StaVOWmp--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JEM1U6_Ben_Yang_and_his_logos_jpg&q=75)
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2941378%2Fchina-extends-30-day-visa-free-policy-for-two-years
+
+> 原文出處：[China extends 30-day visa-free policy for two years](https://www.rnz.co.nz/news/chinese/2941378/china-extends-30-day-visa-free-policy-for-two-years)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
+
+
+---
 ## 每个党都有自己的重点政策，四党谈判会有阻力吗？
 
 *2026-12-02*
@@ -2271,176 +2309,6 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2799403
 
 > 原文出處：[活到老学到老，华人长者通过学英语开启新生活](https://www.rnz.co.nz/news/chinese/2799403/article)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
-
-
----
-## English lessons give older migrants a new lease of life
-
-*2026-11-26*
-
-RNZ / News / 中文 / 英语新闻
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2790385%2Fenglish-lessons-give-older-migrants-a-new-lease-of-life
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75)
-
-![Browns Bay Senior Citizens Association English class senior Chinese](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--p84Eyqse--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JF04G7_20261117_0S8A9097_jpg&q=75)
-
-Learning a new language in your 60s or 70s can be daunting.
-
-However, many older Chinese migrants in Auckland are finding that taking some time to learn English helps them gain independence, build confidence and develop a stronger sense of belonging in New Zealand.
-
-According to the latest Census, more than 279,000 individuals in New Zealand identified as Chinese in 2023 , with nearly 70 percent living in Auckland.
-
-About one in five reported being unable to speak English.
-
-The Ministry for Ethnic Communities said people with limited English proficiency could face difficulties accessing health, education, housing and employment, making it harder to settle in New Zealand and live independently.
-
-For older migrants who speak little English, even routine tasks can present significant challenges.
-
-Community English classes have become a place for them to develop the language skills they need to navigate everyday life, from catching a bus to visiting a doctor.
-
-Video player removed for printing
-
-On a rainy Wednesday in Auckland, a group of older Chinese immigrants aged 60 to 85 gathered at the Browns Bay Senior Citizens Club for their weekly English lesson.
-
-The topic of the day was a seemingly simple task: taking the bus to class.
-
-With guidance from their teacher, they practised asking which bus to catch, how long they would have to wait and when they would reach Queen Street.
-
-Seventy-nine-year-old Qingyuan Lu has been learning English with the group for about four years.
-
-He said one of the biggest challenges of learning a new language at his age was his declining memory.
-
-"When I was young, I could remember entire textbooks for exams," he said.
-
-"But now, if I read something in English today, I'll have forgotten it by tomorrow. And it's only getting worse."
-
-![Lu Qingyuan](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eMDJVzrU--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF0159_20261118_0S8A9124_jpg&q=75)
-
-Seventy-nine-year-old Qingyuan Lu has been learning English for about four years.
-
-Despite those difficulties, Lu said the weekly classes had become an important part of his life, providing him with a social network and making everyday tasks easier.
-
-"Now when I go out, I feel a bit more confident," he said.
-
-"If I can't find a toilet, I can simply ask, 'Where is the toilet?' in English."
-
-"When I'm at the supermarket, I can also manage things like checking out [items] on my own," he added.
-
-"It really makes my daily life much easier."
-
-For Junrong Liu, 70, six years of English lessons have brought a similar sense of progress.
-
-When she first joined the class, she barely knew the English alphabet.
-
-Today, she can confidently talk about her family in English.
-
-![Liu Junrong](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--go8MgvI0--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF01C2_20261118_0S8A9119_jpg&q=75)
-
-Junrong Liu, 70, has been learning English for six years and can now confidently talk about her family in English.
-
-Learning English, Liu said, had changed not only her daily life but also the way her family saw her.
-
-"My daughter told me, 'Mummy is very good. Yourself make everything' [sic]."
-
-Bronwyn Young, an English teacher with English Language Partners North Shore in Auckland, has been teaching older Chinese migrants for about 17 years.
-
-Over that time, she has taken pride in watching many of her students progress from barely knowing English to confidently holding conversations with locals.
-
-"I had a student many years ago who said she only spoke to me in English," Young said.
-
-"I had to give her strategies to maybe go for a walk and speak to someone she sees.
-
-"It sort of opened the door for her to speak to everyone, and now her English is quite good."
-
-Young said older students tended to learn more slowly than children and needed more repetition.
-
-She regularly used pictures in her lessons to help students understand and remember new words.
-
-![Bronwyn Young](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LDCTTO9u--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF05G4_20261117_0S8A9070_jpg&q=75)
-
-Bronwyn Young has helped older Chinese migrants learn English for about 17 years, watching many progress from knowing only a few words to confidently chatting with locals.
-
-A second-generation Chinese New Zealander herself, Young has also learnt some Mandarin to help her connect with her students and make her lessons easier to follow.
-
-"The students that do well are those that come every week," Young said.
-
-"It doesn't matter how long they come for. As long as they come regularly, they will pick up English for everyday use."
-
-For Young, progress could be measured in small, everyday encounters, such as a student walking into a supermarket and greeting a checkout operator in English.
-
-She said those seemingly ordinary interactions helped older migrants build the confidence to navigate life beyond the classroom.
-
-Elsewhere on Auckland's North Shore, about 30 older Chinese migrants aged 60 to 75 regularly attend an early morning online English class run by the North Shore Chinese Association.
-
-The students meet online from 7:30am to 8:30am every Wednesday and Friday.
-
-![Older Chinese migrants attend an Early Bird English online class on Wednesday and Friday mornings.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---e23qfUz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JELTJH_early_bird_english_class_jpg&q=75)
-
-Older Chinese migrants attend Early Bird English online classes on Wednesday and Friday mornings.
-
-Nancy Yan, chairperson of the association, who teaches the classes, said learning English alongside their peers had become a "happy moment" for the older migrants.
-
-"Sometimes their grandchildren laugh at the way they pronounce English words," Yan said.
-
-"In the classroom, however, no one makes fun of their pronunciation. Their English is improving step by step."
-
-Yan said learning English had also encouraged older migrants to engage more with the wider community.
-
-"We often invite local people to join our community activities," she said.
-
-"Being able to greet people with a few simple words in English and te reo Māori helps our members feel more connected and gives them a stronger sense of belonging.
-
-"They've definitely built their confidence through the process. They no longer end up sitting in a corner during meetings because of the language barrier."
-
-![Lu Qingyuan](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9INmF6XR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF04YY_20261117_0S8A9088_jpg&q=75)
-
-An older Chinese immigrant learns practical English for taking the bus using illustrated everyday scenarios.
-
-According to the Tertiary Education Commission, the two main funding schemes supporting migrants to learn English are English Language Teaching (ELT) and Pre-purchased English Language Tuition (PELT).
-
-Gillian Dudgeon, deputy chief executive of the commission, said ELT provided fees-free English language, literacy and numeracy learning opportunities for adults, particularly migrants and refugees for whom English was a second language.
-
-"A person’s immigration or residency status can affect whether they are eligible for government-funded study," Dudgeon said.
-
-The commission also administers the PELT scheme on behalf of Immigration New Zealand.
-
-Dudgeon said some migrants were required to pay English language tuition fees as part of their visa application.
-
-The migrants could then enrol in English-language courses offered by approved providers across New Zealand.
-
-"The amount of the entitlement available to each migrant depends on their English-language proficiency at the time they applied for their visa and the amount they paid to Immigration New Zealand," Dudgeon said.
-
-![Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--27fn5x2y--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KQX43H_GillianDx2_jpg&q=75)
-
-Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission
-
-More than 1000 Chinese migrants aged 65 or older had received over 298,000 hours of English Language Teaching support since the beginning of 2025, Dudgeon said.
-
-She said demand for English-language courses had generally increased in recent years, particularly among those seeking to pursue further study or find employment.
-
-Between 2022 and 2025, the number of older migrants receiving support through government-funded language, literacy and numeracy programmes increased by 15.3 percent, while the total hours of tuition rose by 6.5 percent.
-
-Growth was more pronounced among older Chinese migrants.
-
-Over the same period, the number of Chinese learners increased by 20.9 percent, while their hours of tuition rose by 8.4 percent.
-
-![Browns Bay Senior Citizens Association](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Qeo91l0r--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF00TV_20261118_0S8A9139_jpg&q=75)
-
-Older Chinese immigrants join an English lesson at the Browns Bay Senior Citizens Club.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75)
-
-![Papatoetoe.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--TtFtMYV2--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75)
-
-![Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MIZ6knRr--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75)
-
-![Terracotta warriors in Xi'an, China](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--i5g2QYd8--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JE9CHE_terracotta_warriors_in_Xi_an_4_jpg&q=75)
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/2790385%2Fenglish-lessons-give-older-migrants-a-new-lease-of-life
-
-> 原文出處：[English lessons give older migrants a new lease of life](https://www.rnz.co.nz/news/chinese/2790385/english-lessons-give-older-migrants-a-new-lease-of-life)｜授權：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 
 
 ---
