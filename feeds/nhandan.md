@@ -1,32 +1,144 @@
+## 新加坡国会议长谢健平访问北宁
+
+*2026-12-08*
+
+12月8日，北宁市委书记阮鸿泰会见了来访的新加坡国会议长谢健平（Seah Kian Peng）代表团一行。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1f-jcdiRIVDG8C_K5cTo8gYEVul8YGS1O3r7KKQqajCg%2F1-948.jpg.webp&q=75)
+
+2026年12月08日星期二 16:42
+
+对俄方而言，在成功举行俄罗斯联邦会议新一届国家杜马选举后，随即接待越南国会主席陈青敏赴俄进行正式访问，表明俄方高度重视对越关系，将越南视为俄罗斯在亚太地区的优先合作伙伴之一。
+
+> 原文出處：[新加坡国会议长谢健平访问北宁](https://cn.nhandan.vn/article-post163973.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 德国专家：进一步完善能源基础设施 提升高技术产业招商引资能力
+
+*2026-12-08*
+
+国际律师、财务会计与审计专家、德茂律师事务所 (Duane Morris)越南分公司总经理奥利弗·马斯曼（Oliver Massmann）建议，越南应重点推进输电系统建设，完善电力交易机制，扩大绿电供应范围，从而提升高科技产业吸引外资能力。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1JPv0pDpvzsLIq-cG0GTYSJ4OJAdBQ2rH5dDSZzzHJJPoT0Dj-d19ubRQB4MjQzfT1sGVm45Z7cbqKPlfzRG8G4hQNJEwqPktgIlY9aseRYGfUJVOIEoPzHmo9wGtpVnSsaRC0GHIBYiSmzT9pGm7Q%2Fvnanet-potal-tay-ninh-tang-cuong-phong-chay-doi-voi-cong-trinh-dien-nang-luong-mat-troi.jpg.webp&q=75)
+
+2026年12月01日星期二 22:46
+
+84项优秀成果在第18届全国技术创新竞赛中获奖
+
+11月30日晚，越南科学技术协会联合会与科学技术部、越南劳动总联合会和胡志明共青团中央委员会在河内市联合举行第18届全国技术创新竞赛（2024—2025年）总结暨颁奖典礼。
+
+> 原文出處：[德国专家：进一步完善能源基础设施 提升高技术产业招商引资能力](https://cn.nhandan.vn/article-post163971.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 第三届“越南海警和朋友们”交流活动在河内举行【组图】
+
+*2026-12-08*
+
+12月8日上午，越南海警在河内举行2026年第三届“越南海警和朋友们”交流活动。来自10个国家的海上执法力量代表团成员、国际机构和组织代表，以及越南海警首长、职能机构代表出席开幕式。
+
+![越南国会主席陈青敏偕夫人主持仪式，欢迎新加坡国会议长谢健平偕夫人访越。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cw0g8Lz3knBJURHsSVvSphm%2F01-7764.jpg.avif&q=75)
+
+越南国会主席陈青敏偕夫人主持仪式 欢迎新加坡国会议长谢健平偕夫人访越【组图】
+
+> 原文出處：[第三届“越南海警和朋友们”交流活动在河内举行【组图】](https://cn.nhandan.vn/article-post163970.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问【组图】
+
+*2026-12-08*
+
+12月8日上午，塔吉克斯坦共和国总统埃莫马利·拉赫蒙抵达河内，开始应越共中央总书记、国家主席苏林邀请，于12月8日至10日对越南进行正式访问。
+
+![越南国会主席陈青敏偕夫人主持仪式，欢迎新加坡国会议长谢健平偕夫人访越。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cw0g8Lz3knBJURHsSVvSphm%2F01-7764.jpg.avif&q=75)
+
+越南国会主席陈青敏偕夫人主持仪式 欢迎新加坡国会议长谢健平偕夫人访越【组图】
+
+> 原文出處：[塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问【组图】](https://cn.nhandan.vn/article-post163979.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 推动越俄议会合作提质升级
+
+*2026-12-08*
+
+对俄方而言，在成功举行俄罗斯联邦会议新一届国家杜马选举后，随即接待越南国会主席陈青敏赴俄进行正式访问，表明俄方高度重视对越关系，将越南视为俄罗斯在亚太地区的优先合作伙伴之一。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH5bpQlrH4YQLl4YAolmf0JHkO3i02eaoDnB-9VyY4dbg%2Fdsc02849.jpg.webp&q=75)
+
+2026年12月07日星期一 21:30
+
+政府总理黎明兴与捷克总理安德烈·巴比什出席双方合作文件交换仪式【组图】
+
+继欢迎仪式和正式会谈之后，黎明兴总理与捷克共和国总理安德烈·巴比什12月7日上午在政府总部共同出席合作文件交换仪式，并共同会见记者。
+
+> 原文出處：[推动越俄议会合作提质升级](https://cn.nhandan.vn/article-post163967.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 捷克总理：越南青年将成为推动两国合作项目落地的重要力量
+
+*2026-12-08*
+
+捷克总理安德烈·巴比什（Andrej Babiš）表示，越南青年，特别是河内国家大学的学生将为推动两国合作项目落地发挥重要作用。捷克希望重启越南护理人员赴捷工作计划，进一步深化两国在医疗卫生、教育培训和人才交流等领域的合作。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2gg9ukubBj6CJqA8daAW7T8XG8fCSmVKghKMP9LMzuzQ%2F16.jpg.webp&q=75)
+
+2026年12月08日星期二 19:01
+
+12月8日，北宁市委书记阮鸿泰会见了来访的新加坡国会议长谢健平（Seah Kian Peng）代表团一行。
+
+> 原文出處：[捷克总理：越南青年将成为推动两国合作项目落地的重要力量](https://cn.nhandan.vn/article-post163968.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 塔吉克斯坦共和国总统向英雄烈士敬献花圈并入陵瞻仰胡志明主席遗容
+
+*2026-12-08*
+
+12月8日上午，塔吉克斯坦共和国总统埃莫马利·拉赫蒙前往河内北山路英雄烈士纪念碑敬献花圈，并在胡志明主席陵敬献花圈和瞻仰胡志明主席遗容。
+
+![越南国会主席陈青敏偕夫人主持仪式，欢迎新加坡国会议长谢健平偕夫人访越。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cw0g8Lz3knBJURHsSVvSphm%2F01-7764.jpg.avif&q=75)
+
+越南国会主席陈青敏偕夫人主持仪式 欢迎新加坡国会议长谢健平偕夫人访越【组图】
+
+> 原文出處：[塔吉克斯坦共和国总统向英雄烈士敬献花圈并入陵瞻仰胡志明主席遗容](https://cn.nhandan.vn/article-post163966.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 加强协调配合 推动越俄关系发展
+
+*2026-12-08*
+
+双方一致同意，继续加强协调配合，深化经济、贸易、投资、科技、文化、教育等领域上的合作，推动越南与俄罗斯全面战略伙伴关系取得更加务实的成果，更好地造福两国人民。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhzeYMDFESglVNp3-NQL0_zpCk1RNfCdzf9gd5gFU7d6Q%2Fnga.jpg.webp&q=75)
+
+2026年12月07日星期一 21:45
+
+越共中央总书记、国家主席苏林会见新加坡国会议长谢健平
+
+越共中央总书记、国家主席苏林12月7日在河内会见正在对越南进行正式访问的新加坡国会议长谢健平。
+
+> 原文出處：[加强协调配合 推动越俄关系发展](https://cn.nhandan.vn/article-post163961.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ## 借助G20契机深化越美合作 拓展发展新空间
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0LoY7wxYfWlAu7Wi31RYlPTDMo0NzfsdSM25Y7BKjH0Q%2F1-2968.jpg.webp&q=75)
-
-2026年12月08日星期二 15:29
-
-借助G20契机深化越美合作 拓展发展新空间
-
 应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林将率领越南高级代表团于12月12日至15日赴美国出席2026年二十国集团（G20）领导人峰会并举行双边会晤。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0LoY7wxYfWlAu7Wi31RYlPTDMo0NzfsdSM25Y7BKjH0Q%2F1-2968.jpg.webp&q=75)
+
+2026年12月08日星期二 19:01
+
+12月8日，北宁市委书记阮鸿泰会见了来访的新加坡国会议长谢健平（Seah Kian Peng）代表团一行。
+
 > 原文出處：[借助G20契机深化越美合作 拓展发展新空间](https://cn.nhandan.vn/article-post163965.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## APEC 2027: 越南可成为组织区域合作议程的中等强国
-
-*2026-12-08*
-
-中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3NJrDdRf4kM8QJ3iO7HHkdyC5Y_Kw3Ab4jRNDglYNEQw%2F1-1402.jpg.webp&q=75)
-
-2026年12月04日星期五 23:22
-
-12月4日，东南亚研究中心（CSEAS）在印度尼西亚丹格朗市举行越南与印度尼西亚学者对话会，围绕海上合作、安全及地区问题交换意见。
-
-> 原文出處：[APEC 2027: 越南可成为组织区域合作议程的中等强国](https://cn.nhandan.vn/article-post163964.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -38,11 +150,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1MCNcvdYiscH445fma-3cwHkO3i02eaoDnB-9VyY4dbg%2F1-78.jpg.webp&q=75)
 
-2026年12月07日星期一 17:17
+2026年12月08日星期二 19:01
 
-越南国会主席夫人与新加坡国会主席夫人参访镇国寺
-
-在新加坡国会议长谢健平对越南进行正式访问期间，12月7日上午，越南国会主席陈青敏夫人阮氏清娥与新加坡国会议长夫人Jean Yap Hong Meng一同参访了位于河内西湖畔的古刹——镇国寺。
+12月8日，北宁市委书记阮鸿泰会见了来访的新加坡国会议长谢健平（Seah Kian Peng）代表团一行。
 
 > 原文出處：[塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问](https://cn.nhandan.vn/article-post163963.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -52,33 +162,15 @@
 
 *2026-12-08*
 
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw0gAHAzbjZQ437kUp157b9JdaJebVxR33z-kGn7hJGkAQ%2F1-9040.jpg.webp&q=75)
 
-2026年12月08日星期二 14:17
+2026年12月01日星期二 11:06
 
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+从高棉族同胞欢快激昂的柴耶丹（Chhay - dăm）鼓舞，到丰富多彩的传统节庆和古老寺庙，西宁省拥有颇具特色的文化遗产，成为吸引游客的亮点。
 
 > 原文出處：[国际合作在顺化遗产保护工作中发挥重要作用](https://cn.nhandan.vn/article-post163960.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南河粉的故事：从一道美食到文化象征的漫长历程
-
-*2026-12-08*
-
-继2026年河粉节成功举办后，2027年3月底，该活动将继续在兴安省举行，并推出多项创新举措，既保留民族美食的独特风貌、核心风味和传统特色，又融入现代元素，旨在彰显河粉作为国家文化象征和当代“活态遗产”的价值。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2zijzwV16DotTHyTmXtoYsZ8KnDxZ_wY1zMAqMABs63A%2F1-9057.jpg.webp&q=75)
-
-2026年12月08日星期二 14:17
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[越南河粉的故事：从一道美食到文化象征的漫长历程](https://cn.nhandan.vn/article-post163959.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -90,11 +182,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpCTTZKFyKExdUwrp4TKxBEF-iJYXjORKCPztkJzAGFEB-0SMYDJiY3Gw1pAa1PQiEuRPakHLrZgA8liDmsT6vTgrUSpn8hd8reHF5qjrmEsb9DTWIwbYkAOY5AxEiQx4B3EOF_szfnoD7PCYOBBz-F%2F1796613189975-2299616843599713976-8424000689258790073-ada674eb571ebac50367f6255e361743.jpg.webp&q=75)
 
-2026年12月08日星期二 15:29
+2026年12月08日星期二 16:22
 
-APEC 2027: 越南可成为组织区域合作议程的中等强国
-
-中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+保加利亚愿向越南分享核电领域的经验，同时支持加强两国教育机构、专业机构和企业之间的交流合作，深化人才培养与科研合作。
 
 > 原文出處：[2027年APEC年优先事项国际会议开幕](https://cn.nhandan.vn/article-post163920.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -108,11 +198,11 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1fSODXMPGeQxNVR4T6qXHldaJebVxR33z-kGn7hJGkAQ%2F1-2880.jpg.webp&q=75)
 
-2026年12月08日星期二 15:29
+2026年12月07日星期一 21:45
 
-借助G20契机深化越美合作 拓展发展新空间
+越共中央总书记、国家主席苏林会见新加坡国会议长谢健平
 
-应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林将率领越南高级代表团于12月12日至15日赴美国出席2026年二十国集团（G20）领导人峰会并举行双边会晤。
+越共中央总书记、国家主席苏林12月7日在河内会见正在对越南进行正式访问的新加坡国会议长谢健平。
 
 > 原文出處：[越俄积极落实两国高层达成的共识](https://cn.nhandan.vn/article-post163955.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -134,133 +224,39 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 
 ---
-## 社论：越南与塔吉克斯坦加强合作 共谋发展
+## 推动越南与保加利亚能源合作
 
 *2026-12-08*
 
-应越南共产党中央委员会总书记、越南社会主义共和国主席苏林的邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。
+保加利亚愿向越南分享核电领域的经验，同时支持加强两国教育机构、专业机构和企业之间的交流合作，深化人才培养与科研合作。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGsFobyb6CrjScTNmQl0wlTQCnHe1l8Nc-aTvzqpcxFM3SS7hWCAiYVveG7wLKrzvG3ED_H8UD8X9C6ZmL7NYXH3xPQB_2IAMuCYIa1fZH4mw11OLh9NgWnsMNfXnLoc6I%2Fdai-su-nguyen-thi-minh-nguyet-va-bo-truong-bo-nang-luong-bulgaria-iva-petrova.jpg.webp&q=75)
 
-2026年12月08日星期二 12:27
+2026年12月04日星期五 23:24
 
-社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展
+越南出色完成2026年科伦坡计划理事会轮值主席国职责
 
-应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达杰拜（Aibek Dadebay）和俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请，越南国会主席陈青敏及夫人率领越南国会高级代表团，于2026年12月8日至13日对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+2026年，越南出色完成科伦坡计划理事会轮值主席国职责，为确保理事会高效运作，加强成员国之间的协调，促进该组织共同议程作出了许多努力。
 
-> 原文出處：[社论：越南与塔吉克斯坦加强合作 共谋发展](https://cn.nhandan.vn/article-post163949.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+> 原文出處：[推动越南与保加利亚能源合作](https://cn.nhandan.vn/article-post163969.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
-## 连接地方特色价值，推动农村经济发展【组图】
+## APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSQFxMI467c6Ku7SfhTkP9gHkO3i02eaoDnB-9VyY4dbg%2Focop.jpg.webp&q=75)
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
-2026年12月08日星期二 10:51
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3NJrDdRf4kM8QJ3iO7HHkdyC5Y_Kw3Ab4jRNDglYNEQw%2F1-1402.jpg.webp&q=75)
 
-连接地方特色价值，推动农村经济发展【组图】
+2026年12月04日星期五 23:24
 
-在胡志明市举办的2026年越南OCOP节为期4天，吸引了超过30万国内外游客，直接销售收入和合同及贸易协定的总价值估计接近4000亿越盾。
+越南出色完成2026年科伦坡计划理事会轮值主席国职责
 
-> 原文出處：[连接地方特色价值，推动农村经济发展【组图】](https://cn.nhandan.vn/article-post163947.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+2026年，越南出色完成科伦坡计划理事会轮值主席国职责，为确保理事会高效运作，加强成员国之间的协调，促进该组织共同议程作出了许多努力。
 
-
----
-## 越南与捷克联合声明（全文）
-
-*2026-12-08*
-
-值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ%2Fdsc.jpg.webp&q=75)
-
-2026年08月11日星期二 20:04
-
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
-
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
-
-> 原文出處：[越南与捷克联合声明（全文）](https://cn.nhandan.vn/article-post163944.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南国会主席和夫人启程对哈萨克斯坦和俄罗斯联邦进行正式访问 【组图】
-
-*2026-12-08*
-
-12月8日上午，越南国会主席陈青敏和夫人阮氏青娥率越南高级代表团离开河内，启程对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，并于2026年12月8日至13日共同主持越南国会与俄罗斯联邦会议国家杜马的议会间合作委员会第五次会议。
-
-![越南国会主席陈青敏偕夫人主持仪式，欢迎新加坡国会议长谢健平偕夫人访越。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cw0g8Lz3knBJURHsSVvSphm%2F01-7764.jpg.avif&q=75)
-
-越南国会主席陈青敏偕夫人主持仪式 欢迎新加坡国会议长谢健平偕夫人访越【组图】
-
-> 原文出處：[越南国会主席和夫人启程对哈萨克斯坦和俄罗斯联邦进行正式访问 【组图】](https://cn.nhandan.vn/article-post163943.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问
-
-*2026-12-08*
-
-12月8日，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团离开河内，启程对哈萨克斯坦和俄罗斯进行正式访问。并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1KuOmttxIPtD2JsYMdMOADpCk1RNfCdzf9gd5gFU7d6Q%2F1.jpg.webp&q=75)
-
-2026年12月08日星期二 15:29
-
-借助G20契机深化越美合作 拓展发展新空间
-
-应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林将率领越南高级代表团于12月12日至15日赴美国出席2026年二十国集团（G20）领导人峰会并举行双边会晤。
-
-> 原文出處：[越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问](https://cn.nhandan.vn/article-post163941.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南政府总理黎明兴和捷克共和国总理安德烈·巴比什出席越捷企业论坛【组图】
-
-*2026-12-07*
-
-12月7日下午，越南政府总理黎明兴和捷克共和国总理安德烈·巴比什（Andrej Babis）出席由越南工贸部与捷克驻越南大使馆联合举行的越捷企业论坛。各部委、行业领导和两国企业代表一同出席。
-
-![越南国会主席陈青敏偕夫人主持仪式，欢迎新加坡国会议长谢健平偕夫人访越。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cw0g8Lz3knBJURHsSVvSphm%2F01-7764.jpg.avif&q=75)
-
-越南国会主席陈青敏偕夫人主持仪式 欢迎新加坡国会议长谢健平偕夫人访越【组图】
-
-> 原文出處：[越南政府总理黎明兴和捷克共和国总理安德烈·巴比什出席越捷企业论坛【组图】](https://cn.nhandan.vn/article-post163939.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越共中央政治局同意成立隆城经济特区 打造国家发展新动力
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1OL6FV99Z3tL6u8oMvq1StnDJTKMcnY_wYTY3IBw-uwDTUfHX6g-b0udqvV7Kck6AwsXYNPCDsKpIkBjOOvmokG4Loz2AvjFG3gFfPmv70Ah5Dt4tNnmqA5wfvVcmOHW4%2Fvnanet-potal-chinh-thuc-dua-vao-khai-thac-toan-bo-nut-giao-long-thanh.jpg.webp&q=75)
-
-2026年12月08日星期二 14:03
-
-越共中央政治局同意成立隆城经济特区 打造国家发展新动力
-
-越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
-
-> 原文出處：[越共中央政治局同意成立隆城经济特区 打造国家发展新动力](https://cn.nhandan.vn/article-post163958.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南出口发力冲刺2026年6000亿美元大关
-
-*2026-12-08*
-
-据2026年11月政府例行会议公布的数据显示，今年前11个月，越南累计出口额达5647亿美元。其中，11月外资经济出口额达556亿美元，增长79%；内资经济出口额近100亿美元，增长17.5%。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1OL6FV99Z3tL6u8oMvq1St45eE8B8cnd_5PD4tey8UMGABm8NFz0yMa7wjeKou7rYmEzlWvnXMzeAYA4513MnShJeq9Df6QtlJ2i2fcQ2_9XgHR-q-2BPuSqUe8d5MFvg%2Fvnanet-potal-kim-ngach-xuat-khau-hang-hoa-cua-tinh-dong-thap-dat-hon-22-ty-usd.jpg.webp&q=75)
-
-2026年12月08日星期二 13:52
-
-面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
-
-> 原文出處：[越南出口发力冲刺2026年6000亿美元大关](https://cn.nhandan.vn/article-post163954.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+> 原文出處：[APEC 2027: 越南可成为组织区域合作议程的中等强国](https://cn.nhandan.vn/article-post163964.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -288,11 +284,11 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpPpyxSd4m07QH2Z_WBRb0cRcykMW9OQZl5Kxb3tK739VXJ9Airw_U1dLnFLh1p2UsUIHJ8znvTSPmvsFAwYmMDSmK_R_-f4vXWg3dOgsw3M9nOJmmXw-sGeoRJWdBzR7lsxGYzR08_PCwvKkzg1vuO8E0xn4U9x1H6QVOjSR2dbPCfhIj7g9pJOP6nmE0u65M%2F211634-potal-40-nam-cuoc-chien-dau-bao-ve-bien-gioi-phia-bac-thanh-pho-lao-cai-doi-thay-tung-ngay-183200897-stand.jpg.webp&q=75)
 
-2026年11月26日星期四 14:13
+2026年12月07日星期一 19:12
 
-越南国际贸易博览会举办在即 拓展国际合作新空间
+越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇
 
-题为“汇聚商贸合作—激发增长动力”的第24届越南国际贸易博览会将于12月3日至5日在胡志明市西贡会展中心举行。
+在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。这是12月6日越南驻以色列大使馆在特拉维夫举办的“评估VIFTA实施进程及推动未来合作机遇研讨会”上公布的信息。
 
 > 原文出處：[越南老街推动与中国云南之间的跨境经济和物流合作](https://cn.nhandan.vn/article-post163853.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -346,6 +342,22 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 
 ---
+## “V2纯净之美”：传递对自然的热爱，弘扬人文价值
+
+*2026-12-08*
+
+画家阮氏金德以自然之美为灵感创作的31幅作品在“V2纯净之美”画展上展出，不仅让观众感受和欣赏艺术之美，也传递积极向善的生活理念，弘扬现代生活中的人文价值。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAETiBqWVyzgWhfwCcNphlpnHkO3i02eaoDnB-9VyY4dbg%2Fhson9877.jpg.webp&q=75)
+
+2026年12月01日星期二 11:06
+
+从高棉族同胞欢快激昂的柴耶丹（Chhay - dăm）鼓舞，到丰富多彩的传统节庆和古老寺庙，西宁省拥有颇具特色的文化遗产，成为吸引游客的亮点。
+
+> 原文出處：[“V2纯净之美”：传递对自然的热爱，弘扬人文价值](https://cn.nhandan.vn/article-post163962.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ## ESG标准化——提升上市企业竞争力
 
 *2026-12-08*
@@ -372,11 +384,11 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hWC0thZDgkFbI3hrnTTdaEHkO3i02eaoDnB-9VyY4dbg%2F812vietnga.jpg.webp&q=75)
 
-2026年12月07日星期一 21:45
+2026年12月07日星期一 22:14
 
-越共中央总书记、国家主席苏林会见新加坡国会议长谢健平
+越共中央总书记、国家主席苏林会见新加坡国会议长谢健平【组图】
 
-越共中央总书记、国家主席苏林12月7日在河内会见正在对越南进行正式访问的新加坡国会议长谢健平。
+越共中央总书记、国家主席苏林12月7日下午在河内会见正在对越南进行正式访问的新加坡国会议长谢健平。
 
 > 原文出處：[知识合作——越俄关系的重要支柱](https://cn.nhandan.vn/article-post163951.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -390,11 +402,11 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2NUq70xp0cvjWycXy7_mUMZKTu0w0Uej8U_RdlX-nx9A%2F1-5112.jpg.webp&q=75)
 
-2026年12月01日星期二 22:46
+2026年12月01日星期二 19:27
 
-84项优秀成果在第18届全国技术创新竞赛中获奖
+2026年VinFuture科技周：破解越南海洋与农业发展难题
 
-11月30日晚，越南科学技术协会联合会与科学技术部、越南劳动总联合会和胡志明共青团中央委员会在河内市联合举行第18届全国技术创新竞赛（2024—2025年）总结暨颁奖典礼。
+据2026年VinFuture科技周组委会消息，“VinFuture探索未来系列对话”活动将在2026年继续携手越南各科研院所与高等院校，拓展全新合作网络，将学术探讨的版图从广阔深海延伸至越南中部农业生态系统，从而推动全球重大前沿科学议题更紧密地贴近越南本土科研界与实践一线。
 
 > 原文出處：[APEC 2027：越南提出科技合作倡议的契机](https://cn.nhandan.vn/article-post163956.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -424,9 +436,9 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2ShZTedwkoZCnjfJEXQFFDdaJebVxR33z-kGn7hJGkAQ%2F1-6460.jpg.webp&q=75)
 
-2026年12月08日星期二 13:52
+2026年12月05日星期六 02:04
 
-面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
+从开展手工艺村产品推广直播到推出“OCOP HA NOI”TikTok账号，河内市采取多项措施支持生产单位转型，大力推动电子商务发展，使其为首都经济作出日益重要的贡献。
 
 > 原文出處：[越南政府部署年底重点任务：力争公共投资资金拨付率达100%](https://cn.nhandan.vn/article-post163946.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -436,15 +448,11 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 *2026-12-07*
 
-数字化转型和人工智能正在为艺术教学开辟新途径，同时也对课程改革、培养方式创新和人才队伍建设提出了新的要求。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRYB0xXbAL7Uzc5BtM3StESv6PM3KstCA8zX61x8GZQ_A%2Fgiaoduc.jpg.webp&q=75)
 
-2026年11月07日星期六 20:09
+2026年12月07日星期一 22:14
 
-来自40个国家和地区的770名海外越南语教师参加2026年教学法培训班
-
-11月6日，越南外交部海外越南人国家委员会与河内国家大学社会科学与人文大学、越南教育出版社联合举行2026年海外越南语教师教学法培训班开班仪式。
+数字化转型和人工智能正在为艺术教学开辟新途径，同时也对课程改革、培养方式创新和人才队伍建设提出了新的要求。
 
 > 原文出處：[数字时代越南艺术教育的发展](https://cn.nhandan.vn/article-post163904.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -474,9 +482,9 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2W9EvYXKQ1Xy0KuGING_mSSrqxcRe9vKkKVIf5LVnCGg%2F1-9784.jpg.webp&q=75)
 
-2026年11月30日星期一 12:25
+2026年12月01日星期二 11:06
 
-在文化产业日益成为推动经济增长和宣传国家形象的重要动力的背景下，发掘、培养艺术人才并为其成长创造良好条件显得尤为重要。
+从高棉族同胞欢快激昂的柴耶丹（Chhay - dăm）鼓舞，到丰富多彩的传统节庆和古老寺庙，西宁省拥有颇具特色的文化遗产，成为吸引游客的亮点。
 
 > 原文出處：[文化底蕴赋能越南品牌走向世界](https://cn.nhandan.vn/article-post163900.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -490,27 +498,27 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3CS_sfcbHqr4UYXRUacU10HkO3i02eaoDnB-9VyY4dbg%2F01-8976.jpg.webp&q=75)
 
-2026年12月08日星期二 13:52
+2026年12月04日星期五 22:05
 
-面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
+越共中央政治局2025年8月20日颁布关于至2030年和至2045年愿景保障国家能源安全的第70-NQ/TW号决议，以及越共第十四届中央委员会第三次全体会议第20号决议和越共中央政治局第76号结论为建设和发展国家工业—能源中心确立了重要方向。
 
 > 原文出處：[2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾](https://cn.nhandan.vn/article-post163922.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
-## 越南地域特色借助“一乡一品”产品走向欧洲市场
+## 越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问
 
-*2026-12-07*
+*2026-12-08*
 
-在意大利米兰举行的2026年意大利米兰国际礼品工艺品展览会上，越南设立面积达80平方米的展位，展示“一乡一品”（OCOP）产品、特色农产品和越南手工艺品，为越南产品开拓欧洲市场创造更多机会，满足欧洲市场对产品质量、溯源和可持续性的高标准。
+12月8日，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团离开河内，启程对哈萨克斯坦和俄罗斯进行正式访问。并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3KrTdxrMrvjiu7dFTQRTZ4RYfK0TMhThGrSAbIyO6Q1GnBN9BTnIhGcYomHHS3lRcIZIN8QOkst5EZgbi5jwjxgsMIK2zMbdRVFXU9hLeQE86o6VMHKG4HbIkuvyIruISlZ_djTMS_88WmoshdE9uQ%2Fvnapotaltphochiminhdiendanocopvakinhtexanhnetzerovaketnoigiaothuongsanphamocop9198726-1636.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1KuOmttxIPtD2JsYMdMOADpCk1RNfCdzf9gd5gFU7d6Q%2F1.jpg.webp&q=75)
 
-2026年12月08日星期二 13:52
+2026年12月08日星期二 19:01
 
-面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
+12月8日，北宁市委书记阮鸿泰会见了来访的新加坡国会议长谢健平（Seah Kian Peng）代表团一行。
 
-> 原文出處：[越南地域特色借助“一乡一品”产品走向欧洲市场](https://cn.nhandan.vn/article-post163921.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+> 原文出處：[越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问](https://cn.nhandan.vn/article-post163941.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -554,11 +562,9 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月08日星期二 13:45
+2026年12月05日星期六 15:18
 
-APEC 2027：越南提出科技合作倡议的契机
-
-越南可提议建立区域内大学间应用研究项目联合资助机制，并搭建企业对接平台，以促进技术合作与转让。
+莱州省正通过同步投资基础设施、构建数据库以及将数字技能普及至高地村寨，切实贯彻落实越共中央政治局关于国家科学、技术、创新与数字化转型突破发展的第57-NQ/TW号决议。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -572,11 +578,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75)
 
-2026年12月08日星期二 13:45
+2026年12月08日星期二 17:23
 
-APEC 2027：越南提出科技合作倡议的契机
+德国专家：进一步完善能源基础设施 提升高技术产业招商引资能力
 
-越南可提议建立区域内大学间应用研究项目联合资助机制，并搭建企业对接平台，以促进技术合作与转让。
+国际律师、财务会计与审计专家、德茂律师事务所 (Duane Morris)越南分公司总经理奥利弗·马斯曼（Oliver Massmann）建议，越南应重点推进输电系统建设，完善电力交易机制，扩大绿电供应范围，从而提升高科技产业吸引外资能力。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -590,11 +596,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年11月20日星期五 23:29
+2026年11月25日星期三 23:35
 
-谅山省向总投资额6.36万亿越盾的两座风电项目颁发投资登记证
-
-文朗1号风电场和禄平3号风电场将向国家电网提供清洁、稳定的电力，为保障能源安全、推动当地经济社会发展作出贡献。
+凭借日照、风能资源优势以及发展燃气发电的潜力，庆和省正迎来成为区域能源中心的重要机遇。目前，一系列大型能源项目正在加快推进，然而，为了充分释放能源发展潜力，该省正着力破解项目实施中的瓶颈，切实加快建设进度。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -608,11 +612,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年11月27日星期五 11:31
+2026年12月08日星期二 12:27
 
-老挝总理沙伦塞·贡马西和夫人对越南进行正式访问：推动越老关系日益紧密
+社论：推动议会合作，促进越南与俄罗斯和哈萨克斯坦关系强劲发展
 
-应越南政府总理黎明兴邀请，老挝政府总理沙伦塞·贡马西和夫人于2026年11月27日至28日对越南进行正式访问，并出席第12届柬埔寨、老挝、缅甸和越南合作峰会（CLMV-12）及第11届伊洛瓦底江—湄南河—湄公河经济合作战略峰会（ACMECS-11）。
+应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达杰拜（Aibek Dadebay）和俄罗斯国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）邀请，越南国会主席陈青敏及夫人率领越南国会高级代表团，于2026年12月8日至13日对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -626,25 +630,43 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月01日星期二 11:06
+2026年12月08日星期二 15:42
 
-从高棉族同胞欢快激昂的柴耶丹（Chhay - dăm）鼓舞，到丰富多彩的传统节庆和古老寺庙，西宁省拥有颇具特色的文化遗产，成为吸引游客的亮点。
+“V2纯净之美”：传递对自然的热爱，弘扬人文价值
+
+画家阮氏金德以自然之美为灵感创作的31幅作品在“V2纯净之美”画展上展出，不仅让观众感受和欣赏艺术之美，也传递积极向善的生活理念，弘扬现代生活中的人文价值。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
-## 越共中央书记处常务书记陈锦秀会见新加坡国会议长谢健平【组图】
+## 连接地方特色价值，推动农村经济发展【组图】
 
-*2026-12-07*
+*2026-12-08*
 
-12月7日下午，越共中央书记处常务书记陈锦秀在河内会见了于12月6日至8日对越南进行正式访问的新加坡国会议长谢健平（Seah Kian Peng）。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSQFxMI467c6Ku7SfhTkP9gHkO3i02eaoDnB-9VyY4dbg%2Focop.jpg.webp&q=75)
+
+2026年12月08日星期二 10:51
+
+连接地方特色价值，推动农村经济发展【组图】
+
+在胡志明市举办的2026年越南OCOP节为期4天，吸引了超过30万国内外游客，直接销售收入和合同及贸易协定的总价值估计接近4000亿越盾。
+
+> 原文出處：[连接地方特色价值，推动农村经济发展【组图】](https://cn.nhandan.vn/article-post163947.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南国会主席和夫人启程对哈萨克斯坦和俄罗斯联邦进行正式访问 【组图】
+
+*2026-12-08*
+
+12月8日上午，越南国会主席陈青敏和夫人阮氏青娥率越南高级代表团离开河内，启程对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，并于2026年12月8日至13日共同主持越南国会与俄罗斯联邦会议国家杜马的议会间合作委员会第五次会议。
 
 ![越南国会主席陈青敏偕夫人主持仪式，欢迎新加坡国会议长谢健平偕夫人访越。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7cw0g8Lz3knBJURHsSVvSphm%2F01-7764.jpg.avif&q=75)
 
 越南国会主席陈青敏偕夫人主持仪式 欢迎新加坡国会议长谢健平偕夫人访越【组图】
 
-> 原文出處：[越共中央书记处常务书记陈锦秀会见新加坡国会议长谢健平【组图】](https://cn.nhandan.vn/article-post163937.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+> 原文出處：[越南国会主席和夫人启程对哈萨克斯坦和俄罗斯联邦进行正式访问 【组图】](https://cn.nhandan.vn/article-post163943.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -652,15 +674,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 *2026-11-17*
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH06o48YBrptvJdgyX5GzpfuHPbjSd4WyWrkXxK7GA3Yw%2Fvideoframe-1201.png.webp&q=75)
 
-2026年06月01日星期一 22:21
+2026年11月17日星期二 22:30
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
-
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -708,9 +726,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGyC5o4UuGcPDP1mJgGffPb45v8mTRNo4kf2WHw_Z0t-Q%2Fvideoframe-48606.png.webp&q=75)
 
-2026年12月06日星期日 16:43
+2026年11月09日星期一 18:09
 
-胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
+捷克民众在2026—2027年圣诞节和新年假期期间前往远途目的地旅游的需求持续增长，其中，越南、泰国和桑给巴尔日益受到关注。值得注意的是，前往河内的航班受到的关注度同比增长47%。
 
 > 原文出處：[越南跻身亚洲前三大重复到访目的地【视频】](https://cn.nhandan.vn/article-post162049.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -734,19 +752,37 @@ APEC 2027：越南提出科技合作倡议的契机
 
 
 ---
-## 西原地区与全国一道铸就辉煌战功
+## 越南出口发力冲刺2026年6000亿美元大关
 
 *2026-12-08*
 
-在越南民族长期进行的两次抗战中，西原地区各族同胞克服重重艰难险阻，作出巨大牺牲，弘扬爱国精神、顽强意志和团结传统，与全国人民一道铸就了辉煌战功。
+据2026年11月政府例行会议公布的数据显示，今年前11个月，越南累计出口额达5647亿美元。其中，11月外资经济出口额达556亿美元，增长79%；内资经济出口额近100亿美元，增长17.5%。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjA7jmMLaX7FDuszAPe5w0QpCk1RNfCdzf9gd5gFU7d6Q%2Fvoi.jpg.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1OL6FV99Z3tL6u8oMvq1St45eE8B8cnd_5PD4tey8UMGABm8NFz0yMa7wjeKou7rYmEzlWvnXMzeAYA4513MnShJeq9Df6QtlJ2i2fcQ2_9XgHR-q-2BPuSqUe8d5MFvg%2Fvnanet-potal-kim-ngach-xuat-khau-hang-hoa-cua-tinh-dong-thap-dat-hon-22-ty-usd.jpg.webp&q=75)
 
-2026年12月05日星期六 15:18
+2026年12月08日星期二 13:52
 
-莱州省正通过同步投资基础设施、构建数据库以及将数字技能普及至高地村寨，切实贯彻落实越共中央政治局关于国家科学、技术、创新与数字化转型突破发展的第57-NQ/TW号决议。
+面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
 
-> 原文出處：[西原地区与全国一道铸就辉煌战功](https://cn.nhandan.vn/article-post163948.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+> 原文出處：[越南出口发力冲刺2026年6000亿美元大关](https://cn.nhandan.vn/article-post163954.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南河粉的故事：从一道美食到文化象征的漫长历程
+
+*2026-12-08*
+
+继2026年河粉节成功举办后，2027年3月底，该活动将继续在兴安省举行，并推出多项创新举措，既保留民族美食的独特风貌、核心风味和传统特色，又融入现代元素，旨在彰显河粉作为国家文化象征和当代“活态遗产”的价值。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2zijzwV16DotTHyTmXtoYsZ8KnDxZ_wY1zMAqMABs63A%2F1-9057.jpg.webp&q=75)
+
+2026年12月08日星期二 15:42
+
+“V2纯净之美”：传递对自然的热爱，弘扬人文价值
+
+画家阮氏金德以自然之美为灵感创作的31幅作品在“V2纯净之美”画展上展出，不仅让观众感受和欣赏艺术之美，也传递积极向善的生活理念，弘扬现代生活中的人文价值。
+
+> 原文出處：[越南河粉的故事：从一道美食到文化象征的漫长历程](https://cn.nhandan.vn/article-post163959.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -804,33 +840,15 @@ APEC 2027：越南提出科技合作倡议的契机
 
 
 ---
-## 为越哈议会外交注入新动力
-
-*2026-12-07*
-
-越南国会主席陈青敏和夫人将率领越南高级代表团对哈萨克斯坦共和国进行正式访问。在访问前，哈萨克斯坦驻越南大使卡纳特·图米什就此次访问的意义接受了越通社记者采访。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULZcms9QyZ4EAcE4ZTy-Vf5elH6JDlnQ4VGxtbdhEv6BP9mMbDQVaz8GyDFB9dSAN7oceLmO8yLtUqjcFu414UF_88dUfB4oChqWNAKQY53tRKlMV3VBCLmboS5Tmfznzg%2Fpotal-tao-xung-luc-moi-cho-ngoai-giao-nghi-vien-viet-nam-kazakhstan-9203324.jpg.webp&q=75)
-
-2026年12月04日星期五 23:22
-
-12月4日，东南亚研究中心（CSEAS）在印度尼西亚丹格朗市举行越南与印度尼西亚学者对话会，围绕海上合作、安全及地区问题交换意见。
-
-> 原文出處：[为越哈议会外交注入新动力](https://cn.nhandan.vn/article-post163915.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
 ## 努力重建海上航线的信任
 
 *2026-12-07*
 
-2026年，大洋上的“咽喉要道”接连被卷入地缘政治竞争和武装冲突的漩涡。在联合国安理会最近的一次公开辩论会上，联合国秘书长安东尼奥·古特雷斯再次敲响警钟，指出海上风险正威胁全球供应链。
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJwkAsviGAHnPnygSSv9_PX8XG8fCSmVKghKMP9LMzuzQ%2Fttklhq.jpg.webp&q=75)
 
-2026年11月18日星期三 18:57
+2026年12月07日星期一 19:37
 
-随着近期试图前往西班牙加那利群岛或意大利撒丁岛的非法移民人数激增，移民问题再次成为欧盟2026年议程中的热点。欧盟正致力于收紧边境管控，但这并不足以长期、有效地应对非法移民潮。
+2026年，大洋上的“咽喉要道”接连被卷入地缘政治竞争和武装冲突的漩涡。在联合国安理会最近的一次公开辩论会上，联合国秘书长安东尼奥·古特雷斯再次敲响警钟，指出海上风险正威胁全球供应链。
 
 > 原文出處：[努力重建海上航线的信任](https://cn.nhandan.vn/article-post163919.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -868,6 +886,20 @@ APEC 2027：越南提出科技合作倡议的契机
 
 
 ---
+## 越南与捷克联合声明（全文）
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ%2Fdsc.jpg.webp&q=75)
+
+2026年12月08日星期二 09:33
+
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+
+> 原文出處：[越南与捷克联合声明（全文）](https://cn.nhandan.vn/article-post163944.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ## 抗战首都内的一场外交宴会
 
 *2026-11-26*
@@ -894,11 +926,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75)
 
-2026年08月11日星期二 20:04
+2026年12月08日星期二 09:33
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
-
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://cn.nhandan.vn/article-post162753.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -1038,8 +1068,10 @@ APEC 2027：越南提出科技合作倡议的契机
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpTTH-_mJIwDR3oV_6zWgNDIMB1RfwGj0oZQgiaZRffEtz4-J__GfwfWZ1IT-Id-TVQ3ViGXztbWahLUTVBwmJOlQip88HAdX5JVTB1D_-6_z4rnZPM0JGM_6CidH3lgL09fd8RtHq1U3fP3vDXXMJq%2F1796547609788-2299616843599713976-4963452192194971056-6a0bb29956f605f53c639f13da04e93e.jpg.webp&q=75)
 
-2026年12月07日星期一 22:15
+2026年12月02日星期三 15:18
 
-越共中央政治局关于在新纪元推动越南旅游业发展成为支柱产业的第26-NQ/TW号决议不仅明确企业是先锋力量，还提出了到2030年越南拥有15家具有较强品牌影响力和国际竞争力的旅游集团和总公司的目标。
+广治省新化旅游村被评为 2026 年越南最佳乡村旅游目的地
+
+11月29日，广治省文化体育旅游厅称，广治省金富乡新化旅游村荣获2026年越南“最佳乡村旅游目的地”称号。这对2026年广治文化旅游周期间的当地旅游业来说是个好消息。
 
 > 原文出處：[2026年国家旅游年: 嘉莱省接待游客同比增长近30%](https://cn.nhandan.vn/article-post163863.html)｜授權：版權屬越南人民報（Nhan Dan）所有

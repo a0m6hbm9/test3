@@ -110,6 +110,22 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 
 ---
+## 越南12岁杂技新秀在俄罗斯国际杂技节荣获金奖
+
+*2026-12-08*
+
+越南12岁杂技新秀阮裴嘉欣在俄罗斯联邦图拉市举行的第五届“世界的语言”（By the Language of the World）国际儿童和青少年杂技艺术节上表现出色，荣获金奖。
+
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+> 原文出處：[越南12岁杂技新秀在俄罗斯国际杂技节荣获金奖](https://zh.vietnamplus.vn/article-post272273.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 推动越卡两国投资、能源与贸易合作
 
 *2026-12-08*
@@ -171,22 +187,6 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
 
 > 原文出處：[亚洲开发银行支持越南与老挝开展扩大跨境电力贸易研究](https://zh.vietnamplus.vn/article-post272266.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## ☕️ 越通社新闻下午茶（2026.12.8）
-
-*2026-12-08*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
-
-APEC 2027: 越南可成为组织区域合作议程的中等强国
-
-中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
-
-> 原文出處：[☕️ 越通社新闻下午茶（2026.12.8）](https://zh.vietnamplus.vn/article-post272265.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -265,6 +265,22 @@ APEC 2027：越南提出三大重点优先事项
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## ☕️ 越通社新闻下午茶（2026.12.8）
+
+*2026-12-08*
+
+越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
+
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
+
+APEC 2027: 越南可成为组织区域合作议程的中等强国
+
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+
+> 原文出處：[☕️ 越通社新闻下午茶（2026.12.8）](https://zh.vietnamplus.vn/article-post272265.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -359,22 +375,6 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[借助G20契机深化越美合作 拓展发展新空间](https://zh.vietnamplus.vn/article-post272245.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越俄积极落实两国高层达成的共识
-
-*2026-12-08*
-
-越南驻俄罗斯联邦大使邓明魁与俄罗斯联邦副总理、越俄政府间经贸和科技合作委员会俄方主席德米特里·切尔内申科（Dmitry Chernyshenko）7日在俄罗斯联邦政府办公厅驻地举行了工作会谈。
-
-![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
-
-APEC 2027: 越南可成为组织区域合作议程的中等强国
-
-中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
-
-> 原文出處：[越俄积极落实两国高层达成的共识](https://zh.vietnamplus.vn/article-post272244.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -835,22 +835,6 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 > 原文出處：[越共中央书记处常务书记陈锦秀出席“广岘——不屈的精神源流”特别艺术晚会](https://zh.vietnamplus.vn/article-post272169.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2026年越南文化日：加拿大多元文化生活中的越南面包
-
-*2026-12-06*
-
-在加拿大多伦多，越南面包走上了当地食客的午餐餐桌，也摆上了国际学生的交流餐桌。从一位曾赴加留学的越南人开设的越南面包店，到维加学院（Vega Academy）的体验活动，这道对越南人而言再熟悉不过的朴实美食，正帮助国际友人进一步了解越南文化。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[2026年越南文化日：加拿大多元文化生活中的越南面包](https://zh.vietnamplus.vn/article-post272143.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

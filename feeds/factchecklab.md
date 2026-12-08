@@ -204,57 +204,9 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 
 
 ---
-## 網傳帖文稱「民主黨支持者在聚會中感到怪異」，惟挪用索馬里獨立慶祝活動影片
+## https://www.factchecklab.org/20261121-2/
 
-*2026-11-20*
-
-2026年美國中期選舉民主黨大勝後，網上流傳宣稱是「民主黨支持者實體聚會」的影片，實際上是數個月前索馬里獨立的慶祝活動影片。
-
-2026年美國中期選舉於當地時間11月3日舉行，美國民主黨大勝，在眾議院及參議院分別增加了逾40席及9席，取得兩院控制權。 [1,2]
-
-2026年11月5日，Threads用戶「作者」發佈一張圖片，正中間為一名白人男子，身旁有多名穆斯林，前方有兩人頭戴印上索馬里國旗的帽。「作者」未有說明圖片內容，根據其文字描述為「慶功現場」。帖文獲得3,067個讚好、43個留言、331次分享及8.5萬次瀏覽。 [3] 翌日「作者」的Facebook專頁發佈相同圖片及帖文，獲得2,555個讚好、118個留言及180次分享。 [4]
-
-同日，Facebook專頁「新唐人快報」發佈相同畫面的影片，表示這是「民主黨支持者在實體聚會中感到怪異的那一刻」，影片中亦有相同文字及加上問句「都是中東臉孔？」。帖文獲得284個讚好、38個留言及24次分享。 [5]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-writerhk.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-------.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook----------------.png&q=75)
-
-圖1-3：Threads用戶「作者」、Facebook專頁「作者」及「新唐人快報」帖文截圖。
-
-上述帖文均沒有提供圖片或影片出處，亦沒有說明拍攝時間及地點等資訊，僅指影片顯示「慶功」或「民主黨支持者實體聚會」。
-
-在Google逆向搜尋「作者」的圖片，可找到一則Reddit帖文顯示圖片於2026年7月1日已在網上流傳，發文者問其他用戶可否把該圖製成迷因，但未有提供圖片出處。 [6] 在逆向搜尋時加入「before:2026-07-01」，把結果限制於2026年7月1日之前，Google AI摘要顯示其中一個出處為X用戶「Visegrád 24」的帖文。 [7] 「Visegrád 24」過往曾被多家事實查核機構指出發佈錯誤訊息。 [8-10]
-
-「Visegrád 24」帖文附上的影片左下方顯示「Aaboom16🇸🇴」，點擊可前往同名X用戶於2026年6月30日發佈的帖文，提到當時為美國明尼蘇達州明尼亞波利斯市（Minneapolis）的國際索馬里周（International Somali Week）慶祝活動，並指片中男子自得其樂，沒有人打擾他，他亦以自己的方式享受。 [11]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Aaboom16--------.png&q=75)
-
-在Google搜尋「Somali Week Minnesota」，可找到《CBS》2026年6月28日的新聞報導，提到紀念索馬里獨立的活動正在進行。 [12] 另外亦可找到YouTube頻道「Somali TV of Minnesota」於2026年6月29日發佈的影片，標題為「SOMALI WEEK MINNESOTA」，內容為音樂表演及演講。影片中可以見到同樣身穿藍衣及頭戴印有白色T字帽的男子在台下，與網傳影像中一致（見圖5及圖6紅框）。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FYouTube-Somali-TV-of-Minesota-2826-edited.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FYouTube-Somali-TV-of-Minesota-3937-edited.png&q=75)
-
-在Google搜尋「Somali Week Minnesota」亦可找到活動網站，其中關於2026年活動的報告提到，索馬里獨立日慶祝活動在6月27日於湖街西段（West Lake Street）舉行。 [13] 在Google地圖搜尋可發現與圖5背景環境相符的地點（見圖7）。 [14]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FGoogle-Maps.png&q=75)
-
-綜合以上資料判斷，網傳影片拍攝時間及地點為2026年6月底美國明尼蘇達州明尼亞波利斯市，影片中的人正參與索馬里獨立的慶祝活動，台上有音樂表演。網傳帖文宣稱為「慶功現場」或「民主黨支持者實體聚會」錯誤描述影片內容。
-
-2026年11月，美國中期選舉民主黨大勝，取得兩院控制權。
-
-其後網上流傳影像，顯示一名白人男子身旁有多名穆斯林，前方兩人戴上印有索馬里國旗的帽，有關帖文宣稱為「民主黨支持者實體聚會」或「慶功現場」，指該男子「感到怪異」。
-
-經搜尋，影片在2026年6月底已經流傳，並非在美國中期選舉後拍攝。
-
-綜合資料判斷，拍攝地點為美國明尼蘇達州明尼亞波利斯市，影片中的人正參與索馬里獨立的慶祝活動，台上有音樂表演。
-
-影片與美國中期選舉無關，網傳帖文宣稱為「慶功現場」或「民主黨支持者實體聚會」錯誤描述影片內容。
-
-> 原文出處：[網傳帖文稱「民主黨支持者在聚會中感到怪異」，惟挪用索馬里獨立慶祝活動影片](https://www.factchecklab.org/20261121-2/)｜授權：CC BY-ND 4.0
+> 原文出處：[https://www.factchecklab.org/20261121-2/](https://www.factchecklab.org/20261121-2/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -600,133 +552,15 @@ Facebook上有其他用戶分享了「張桂堂」的帖文，例如用戶「蘇
 
 
 ---
-## 網傳「巴黎街頭販賣騷亂期間名店失竊贓物」影片實際攝於西班牙｜Factcheck Lab
+## https://www.factchecklab.org/20261030/
 
-*2026-10-30*
-
-2026年10月，社交媒體流傳帖文，宣稱一段影片顯示巴黎街頭販賣騷亂期間名店失竊贓物。然而該影片實際上在同年9月於西班牙馬德里拍攝。
-
-2026年9月起，法國學生舉行抗議活動反對教育經費不足，後議題擴大並演變為全國性示威，法國多地爆發騷亂，有暴力和搶劫事件發生。 [1,2] Facebook專頁「渾水財經Channel」於2026年10月20日發佈一張商販在街邊出售手袋的圖片，宣稱「巴黎名店被搶，戰火蔓延至歐洲各地，網傳第二日已經擺地攤兜售」。 [3] Facebook專頁「8视界新闻新加坡 8world News」於10月21日發佈相似影片，字幕宣稱法國街頭有疑似騷亂失竊贓物的名牌貨遭出售，但帖文則指可信度「有待證實」。 [4] 以上帖文獲得9,533個讚好、858個回應及831次分享。
-
-Threads用戶「劉小涼」於10月20日發佈相似影片並作類似宣稱。帖文獲得逾1.9萬次讚好、605個留言，逾3萬次分享及逾215萬次瀏覽。 [5]
-
-相似影片亦於YouTube傳播。YouTube頻道「财经冷眼」10月21日發佈的影片獲得逾1,700次喜歡、419個評論及9.5萬次觀看。 [6]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-4.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-4.png&q=75)
-
-圖1-3：Facebook專頁「渾水財經Channel」、「8视界新闻新加坡 8world News」及Threads用戶「劉小涼」帖文截圖。
-
-Facebook專頁「8视界新闻新加坡 8world News」影片左上角註明來源為X用戶「@duritos7」，在X搜尋可見同名用戶「날먹봇(Premium+)」發佈於2026年10月20日的影片。 [7] 該影片下方顯示讀者添加的「社群筆記」，根據X內置的中文翻譯理解，社群筆記指影片顯示「在馬德里Gran Vía等地銷售的假冒偽劣名牌包」。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F4-4.png&q=75)
-
-進一步檢視該影片的細節，第13秒畫面（見圖5）與Facebook專頁「渾水財經Channel」發佈圖片場景及人物一致。畫面左上角有一塊模糊不清的標牌，但文字近似「Gran Via」。使用Google地圖搜尋「Gran Via」，可找到西班牙馬德里的街道格蘭大道（Gran Vía）。 [8] 通過Google地圖查看該街道實景，可發現格蘭大道地鐵站的一處出口標誌和欄杆設計與X影片第13秒處一致。 [9]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F6-1.jpg&q=75)
-
-圖5-6：X用戶「날먹봇(Premium+)」影片第13秒和Google地圖實景截圖。
-
-此外，地鐵站附近另一處地點的建築物和綠色十字藥店招牌與該影片第31秒一致。 [10] 由此可見，網傳影片實際攝於西班牙馬德里的格蘭大道，並非巴黎。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F7-1.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F8.jpg&q=75)
-
-圖7-8：X用戶「날먹봇(Premium+)」影片第13秒和Google地圖實景截圖。
-
-在Google搜尋「Gran Vía Los manteros」（格蘭大道 街頭小販），可以發現西班牙媒體《國家報》（EL PAÍS）2018年的相關報導，提到格蘭大道有多個小販在行人路上擺攤售賣冒牌的手袋、運動鞋、香水及衣物等，影響行人和附近商戶。[11]西班牙歐洲通訊社（Europa Press）2019年報導顯示，警方在格蘭大道沿線街頭小販的儲物櫃中查獲逾千件假冒商品。 [12]
-
-西班牙查核組織「Maldita.es」於2026年10月發布查核報告，判定網傳影片實際攝於馬德里 ，並且在法國發生搶劫事件之前就已流傳。 [13] 《法新社》事實查核（AFP Fact Check）則聯絡到網傳影片的原始發佈者，確認片段攝於2026年9月的馬德里。 [14]
-
-據法國經濟財政部網站，法國抗議事件中有大量贓物被發佈在網絡交易平台出售，當局推出監管措施要求平台打擊贓物轉售，並加強與有關部門的合作。 [15]
-
-2026年9月起，法國學生舉行抗議活動反對教育經費不足，後演變為全國性示威，有暴力和搶劫事件發生。
-
-社交媒體流傳一段商販在街邊擺攤售賣手袋等物品的影片，相關說法宣稱法國巴黎街頭有人販賣名店失竊贓物。
-
-對比Google地圖街景，可確認網傳影片攝於西班牙馬德里的格蘭大道（Gran Vía）。《法新社》聯絡到影片原始發佈者，確認攝於2026年9月。
-
-法國抗議事件中有贓物被發佈在網絡交易平台出售，當局推出監管措施，要求平台打擊贓物轉售。
-
-> 原文出處：[網傳「巴黎街頭販賣騷亂期間名店失竊贓物」影片實際攝於西班牙｜Factcheck Lab](https://www.factchecklab.org/20261030/)｜授權：CC BY-ND 4.0
+> 原文出處：[https://www.factchecklab.org/20261030/](https://www.factchecklab.org/20261030/)｜授權：CC BY-ND 4.0
 
 
 ---
-## 網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab
+## https://www.factchecklab.org/20261029/
 
-*2026-10-29*
-
-社交媒體流傳帖文及影片，宣稱2026年10月法國示威期間，有人在巴黎鐵塔頂部掛上巴勒斯坦國旗，惟該影片為AI生成。
-
-2026年9月，法國巴黎有高中生不滿教育資源與人手短缺而封鎖校門抗議，示威其後擴展至其他地區，議題亦由教育政策擴大至對警暴、不平等、公共開支及生活水平等的不滿。 [1-3] 至10月17及18日的週末，法國多地爆發騷亂，有人焚燒汽車和建築物、搶掠店鋪。 [4,5]
-
-在10月19日，Threads用戶「G時新聞」發佈影片，顯示有人在鐵塔頂部掛上兩面旗幟，其中較低位置垂掛的為巴勒斯坦旗，懸掛的則為加上白色五角星的巴勒斯坦旗（但並非約旦國旗，後者紅色部分中間為白色七角星）。影片下方顯示黑底白字「巴勒斯坦首都 ～巴黎」及「網：那些毫無選擇地引進共匪移民的傢伙是不是應該被追責？」。「G時新聞」帖文亦與影片中的文字類似（沒有「共匪」兩字及把「傢伙」換成「人」），並加上多個標籤。 [6] 同日，Threads用戶「Tsubasa Asuka」發佈同一影片截圖及表示「法國巴黎鐵塔升上巴勒斯坦國旗」。 [7] 兩則帖文合共獲得4,575個讚好、242個留言、3,355次分享及超過41萬次瀏覽。
-
-同日，Facebook用戶「Chiu Saki」於群組「香港交通及突發事故報料區」發佈同一影片截圖，批評難民「吞埋人哋國家」及「客家佔地主」。帖文獲得1,264個表情反應、588個留言及86次分享。 [8]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-f34.5777.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-asukaryosuke.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Chiu-Saki---------------------------------------.png&q=75)
-
-圖1-3：Threads用戶「G時新聞」、「Tsubasa Asuka」及「Chiu Saki」帖文截圖。
-
-在Google逆向搜尋影片截圖，選取上方沒有中文字的部分並檢視「完全相符的結果」，可找到Instagram用戶「Jaranor Films」在2026年10月18日發佈的影片，為目前可見之最早出處。
-
-該影片與網傳影片相同，但沒有下方的黑底白字。影片介紹為法語，透過Instagram內置翻譯為英語理解，發佈者宣稱「巴勒斯坦旗在巴黎鐵塔（Tour Eiffel，又譯作艾菲爾鐵塔）上」，但同時括註「虛假內容 — AI」。Instagram顯示該介紹經編輯，惟系統並無顯示編輯記錄，影片亦沒有加上AI內容標籤。 [9,10]
-
-檢視「Jaranor Films」的主頁，可見此用戶曾發佈大量類似影片（見圖5）。其簡介顯示為「影音製作者及AI」，並附上相關的Facebook專頁及YouTube頻道連結。 [11] 在其YouTube頻道中，可找到同樣於2026年10月18日發佈的相同影片，而且註明為AI生成。 [12]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=55)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FYouTube-Jaranor-Films.png&q=75)
-
-圖4-6：Instagram用戶「Jaranor Films」帖文、Instagram頁面及其YouTube影片截圖。
-
-在「Jaranor Films」影片的首數秒可見，片中鐵塔中下方模糊不清，而且結構扭曲，畫面並不自然。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvideo-0003.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvideo-0004.jpg&q=75)
-
-在Google搜尋「Eiffel Tower top close up」，可找到圖庫網站Getty Images一張巴黎鐵塔頂端照片。 [13]
-
-另外亦可找到巴黎鐵塔網站頁面中，顯示了一張巴黎鐵塔頂部的圖片（見圖9）。 [14] 中文版及英文版《維基百科》的巴黎鐵塔相關條目中，分別有兩張顯示為2010年及2015年拍攝的巴黎鐵塔頂部照片（見圖10及圖11）。 [15,16] 對比以上四張圖片，可見細節、比例一致。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FEiffel-Tower-website.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FEiffel_Tower_spire-_10_October_2010.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FTour_Eiffel_le_sommet_08-2015-1.jpg&q=75)
-
-圖9-11：巴黎鐵塔網站截圖、《維基百科》照片（Photo Credit: Taxiarchos228, Siren-Com）
-
-對比網傳影片及圖10可見，網傳影片顯示的鐵塔頂部與真實照片結構不同，例如頂部最下方呈八角形的結構、遊客觀賞的位置有高於人群並向內彎的圍欄等。而且對比人和鐵塔的比例，可見網傳影片中的鐵塔比真實的巴黎鐵塔小（見圖12）。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fcomparison.jpg&q=75)
-
-《法新社》（AFP）、事實查核機構Full Fact及MyGoPen均有查核網傳影片，並同樣判斷為AI生成。 [17-19] 三篇查核報告均提到，Meta的AI偵測工具判斷該影片為AI生成。
-
-Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影像加入「Content Seal」隱形水印，可以使用其偵測工具檢查影像是否含有相關水印。 [20] Factcheck Lab使用該工具檢查「Jaranor Films」的影片[21]，結果顯示該影片含有Meta產生之隱形水印（見圖13）。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FMeta-AI-Identification.png&q=75)
-
-綜合以上資料，可判斷網傳影片為AI生成。
-
-2026年9月，法國有學生不滿教育資源不足而抗議，其後示威範圍、議題擴展，至10月中法國多地爆發騷亂。其後社交媒體流傳帖文及影片，宣稱有人在巴黎鐵塔頂部掛上巴勒斯坦國旗。
-
-經搜尋，可見之最早出處為一發佈AI生成影片的Instagram帳戶，影片介紹亦註明為AI生成。仔細檢視網傳影片可見，當中的鐵塔結構扭曲、頂部細節與真實照片不符，而且人物比例亦過大。
-
-使用Meta的偵測工具檢查影片，顯示網傳影片含有使用Meta AI影像生成工具附帶之隱形水印。
-
-> 原文出處：[網傳「巴黎鐵塔頂部掛巴勒斯坦旗」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20261029/)｜授權：CC BY-ND 4.0
+> 原文出處：[https://www.factchecklab.org/20261029/](https://www.factchecklab.org/20261029/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -2066,67 +1900,9 @@ MyGoPen的報告提到，被編輯的原始影片為《法新社》（AFP）2022
 
 
 ---
-## 網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck Lab
+## https://www.factchecklab.org/20260817/
 
-*2026-08-17*
-
-2026年7月底，網上流傳被指為韓國股民上街抗議的影片，實際上是當地罷工集會片段。
-
-據韓國《中央日報》，2026年7月，韓國綜合股價指數（KOSPI）下跌超過20%，短期反覆觸發熔斷機制，有散戶投資者蒙受巨額虧損。 [1,2] 2026年7月29日，Threads用戶「朦朦」發佈一段人群在街道集會的影片並表示「🇰🇷韓國股民真團結！虧了就集體維權！」 [3] 翌日Threads用戶「Tina娜娜娜」發佈相同影片並作類似宣稱。 [4] 以上帖文共獲得逾5,773個讚好、385個留言、6,561次分享及逾62萬次瀏覽。
-
-Facebook用戶「婷婷观世界」於7月31日發佈相同影片並附上一句「現在的韓國股民」。 [5] 帖文共獲得525個讚好、82個回應及70次分享。
-
-X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似宣稱。 [6] 片段獲得1,715個喜歡、502個留言、340次轉發分享以及逾53萬次查看。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F2.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F3.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F4.png&q=75)
-
-圖1-4：Threads用戶「朦朦」、「Tina娜娜娜」、Facebook用戶「婷婷观世界」和X用戶「艾米儿🥳BTC」帖文截圖。
-
-以上帖文均未提供出處。有用戶於X用戶「艾米儿🥳BTC」帖文以韓文留言，根據X內置AI工具「Grok」提供的中文翻譯為「兄弟們！那只是工人們的抗議而已，和我們沒關係啊」，另一用戶同樣稱片段顯示勞工工會抗議。[7,8]
-
-影片第1秒處可見一面黃色旗幟，使用Google翻譯將旗幟上的文字譯為中文，意為韓國醫療保健產業工會蔚山慶南地區總部。 [9] 搜尋可發現該工會網站，其標誌與網傳片段旗幟上的標誌一致。 [10]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F5.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F6-1.png&q=75)
-
-瀏覽該工會網站2026年7至8月發佈的內容並使用Google翻譯理解，可發現一篇7月16日的新聞稿。 [11] 文中指，韓國民主勞總（KCTU）於7月15日在首爾舉行總罷工集會，其中醫療衞生界有約2,500名隸屬於民主勞總的醫護人員罷工一天，要求提高基本工資、爭取獎金和補貼等權益。
-
-在Google搜尋「민주노총 7.15 파업대회」（民主勞總 7月15日 罷工集會）可發現民主勞總的YouTube頻道於2026年7月15日的集會現場直播影片。 [12] 該直播影片第1小時27秒處為韓國金屬工會會長朴相萬（音譯，韓文為박상만）在台上進行演說。 [13] 對比該片段和網傳片段第20秒處右上角的集會現場屏幕畫面，朴相萬的衣著、外觀以及右上角的手語主持均相似。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F7.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F8.png&q=75)
-
-圖7-8：YouTube片段第1小時1分4秒與網傳片段第20秒畫面截圖（紅框為Factcheck Lab所加）。
-
-另一Google搜尋結果為韓國《紐西斯通訊社》（Newsis）發佈於7月15日的民主勞總當日於首爾罷工集會現場圖片。 [14] 圖中的貨車、店鋪招牌、旗幟以及身穿綠色和橙色衣服的集會人群均與網傳片段一致，可以確定為同一場景。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F9.jpg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=55)
-
-圖9-10：韓國紐西斯通訊社圖片與網傳片段第19秒畫面截圖（紅框為Factcheck Lab所加）。
-
-根據韓國《朝鮮日報》報導和《路透社》平台Reuters Connect提供的照片，由於單一股票槓桿ETF被視為導致此次韓國股市震盪的原因之一，一個由7,000名投資者組成的團體於七月底向首爾汝矣島的國會議事堂致送弔唁花圈，呼籲取消單一股票槓桿ETF上市。 [15,16]
-
-在Google搜尋「주식시장 시위」（股市 抗議集會）並將搜索結果限制在2026年7至8月，並未發現與網傳影片中相似的大型集會抗議影像。 [17]
-
-2026年7月，韓國綜合股價指數（KOSPI）下跌超過20%，短期反覆觸發熔斷機制，有散戶投資者蒙受巨額虧損。
-
-其後網上流傳一段人群在街道集會的影片，帖文聲稱韓國股民虧損後集體上街抗議維權。
-
-網傳影片實際顯示韓國民主勞總（KCTU）於2026年7月15日在首爾舉行的罷工集會，畫面與該次罷工現場影像吻合。
-
-翻查報導，韓國股民近期並無舉行與網傳影片中相似的大型集會抗議。
-
-> 原文出處：[網傳「韓國股民上街抗議」影片，實為2026年7月罷工集會片段｜Factcheck Lab](https://www.factchecklab.org/20260817/)｜授權：CC BY-ND 4.0
+> 原文出處：[https://www.factchecklab.org/20260817/](https://www.factchecklab.org/20260817/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -2682,57 +2458,9 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 
 ---
-## 網傳「世界盃觀眾雙眼全黑」影片為AI生成｜Factcheck Lab
+## https://www.factchecklab.org/20260712/
 
-*2026-07-12*
-
-2026年7月初，社交媒體流傳一段AI生成影片，顯示身穿巴西球衣的男子雙眼完全漆黑，然後立即變回正常。
-
-2026年7月1日，Facebook專頁「無法理解的空中現象」發佈一段長約42秒的影片，顯示一名身穿巴西國家隊球衣的男子雙眼完全漆黑，約一秒後變回正常眼珠。影片多次重播該片段，普通話旁白宣稱該男子在2026年世界盃巴西對日本賽事的觀眾席上，以及指當他意識到被拍下時「立刻將眼睛轉換成人眼」。帖文內容與旁白相似。該影片在Facebook上獲得4,122個讚好、484個留言、538次分享及21萬次觀看。 [1]
-
-Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個帳戶名稱、帳號及頭像與「陳熯忠」相同的TikTok用戶在同日發佈相同影片及配上相同描述，影片獲得近1.8萬個讚好、793個留言、5,774次分享及逾100萬次觀看。 [3]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook----------.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-qoomessage.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTiktok-qoomessage.png&q=75)
-
-圖1-3：Facebook專頁「無法理解的空中現象」、Threads用戶「陳熯忠」及TikTok用戶「陳熯忠」影片截圖。
-
-在Google逆向搜尋「無法理解的空中現象」影片截圖，可發現X用戶「DeepWebSlinger」於2026年7月1日發佈相同男子影片，影片僅長9秒，同樣顯示該男子眼珠由全黑變為正常。影片沒有普通話旁白，也沒有多次重播相同片段，同時顯示更多畫面，如上方顯示巴西對日本的比分。影片顯示TikTok水印，包括其標誌、名字以及帳號「@theearthboys」。 [4]
-
-而在Google逆向搜尋「DeepWebSlinger」影片截圖，則可找到TikTok用戶「theearthboys」於6月30日發佈的相同影片，為目前可見之最早出處。該用戶帳號與「DeepWebSlinger」影片水印顯示相同。該影片在TikTok上獲得逾千萬次觀看及10萬次分享。 [5]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX-DeepWebSlinger.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTikTok-theearthboys.png&q=75)
-
-圖4-5：X用戶「DeepWebSlinger」及TikTok用戶「theearthboys」影片截圖。
-
-檢視「theearthboys」的主頁，可見該用戶在發佈網傳影片前，亦曾發佈三段相似影片，從縮圖可見，三段影片均顯示身穿阿根廷球衣的男子雙眼漆黑。 [6]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTikTok-theearthboys-profile.png&q=75)
-
-三段影片中，其中兩段影片中的男子雙眼全黑，再變回正常，另一段影片中的男子雙眼沒有變化。另外，其中兩段影片中的男子分別貌似已故巴西球星比利（Pelé）和阿根廷球星馬勒當拿（Diego Maradona），而網傳影片中的男子外貌亦與馬勒當拿相似。 [7-9] 兩人分別於2022年及2020年逝世。 [10,11]
-
-另外，把網傳影片截圖上傳至OpenAI的驗證工具，結果顯示有關影像使用OpenAI的工具生成，並含有源自OpenAI的SynthID水印。 [12] SynthID為Google Deepmind開發的技術，在AI生成的影像中加入肉眼無法察覺的數碼水印，以協助判斷影像是否由AI生成。 [13,14]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FOpenAI-verify-1.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FOpenAI-verify-2.png&q=75)
-
-圖7-8：OpenAI驗證工具網頁截圖。
-
-綜合以上內容判斷，網傳影片源自TikTok，透過AI生成，並非真實影像。
-
-2026年7月初，社交媒體流傳一段影片，顯示身穿巴西球衣的男子雙眼完全漆黑，然後立即變回正常。
-
-經搜尋，影片源自一個TikTok帳戶，該用戶曾發佈數段相似影片，顯示穿球衣的男子雙眼漆黑再變回正常。其中兩段影片中的人物分別貌似已故球星比利和馬勒當拿，網傳影片中的男子亦與馬勒當拿相似。
-
-上傳影片截圖至OpenAI的驗證工具，結果顯示網傳影片為AI生成，並非真實影像。
-
-> 原文出處：[網傳「世界盃觀眾雙眼全黑」影片為AI生成｜Factcheck Lab](https://www.factchecklab.org/20260712/)｜授權：CC BY-ND 4.0
+> 原文出處：[https://www.factchecklab.org/20260712/](https://www.factchecklab.org/20260712/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -3122,45 +2850,9 @@ Facebook用戶「王師」指圖片來源為X（前稱Twitter）。在Google逆�
 
 
 ---
-## 網傳韓國「步槍對著人民」片段攝於2024年戒嚴期間，非2026年選舉後事件
+## https://www.factchecklab.org/20260615/
 
-*2026-06-15*
-
-2026年6月3日，韓國舉行地方選舉，惟當日全國逾1萬4千個票站當中，有67個票站選票不足，部分一度暫停投票及延長投票時間。選票短缺引發質疑，有示威者包圍票站，阻止運送票箱。負責選舉籌備工作的中央選舉管理委員會主委盧泰嶽已宣佈請辭，總統李在明亦批評票站選票不足一事，並指示成立聯合偵查組徹查。 [1,2]
-
-2026年6月5日，Threads用戶「Yung Liang Jou」轉發一段影片，顯示一名女子握住軍人的步槍，該名軍人退後並一度把槍口對向該女子，然後離開。「Yung Liang Jou」在帖文加上主題「南韓民主加油」，並表示「他媽的步槍對著人民」及「還全副武裝」。 [3]
-
-翌日Threads用戶轉發同一影片，帖文加上主題「韓國」，同樣提到「步槍對著人民」及「還全副武裝」，並表示「這就是韓國民主遇到共產的侵略威脅」。兩則帖文合共獲得逾7萬次讚好、2,019個留言、11,707次分享及接近180萬次瀏覽。 [4]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-a6820092.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-ohhhpanpan.png&q=75)
-
-圖1-2：Threads用戶「Yung Liang Jou」及「Patty🤍」帖文截圖。
-
-點擊上述兩則帖文中影片左上角白字「raonhajaef」，可前往相同帳號用戶於2026年6月5日發佈之帖文。該帖文使用韓語，發文者在其帖文下以英語及簡體中文回應，當中提到影片為上次戒嚴時的影片。 [5,6] 透過Google翻譯為中文，兩句韓語意思為「Gwiryeong 的改變人生的短片」及「已重新發布，但引用後影片無法播放，因此我重新上傳」。 [7]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-raonhajaef.png&q=75)
-
-逆向搜尋影片截圖，可找到2024年12月《BBC》及《衛報》（The Guardian）報導，均附上相同影片。根據兩篇報導，片中女子為時任韓國共同民主黨發言人、前新聞主播安貴朎，事發為時任總統尹錫悅於同月3日宣佈戒嚴期間，她當時阻擋嘗試進入國會的軍隊並在直播中被拍下。 [8,9] 在Google搜尋「安貴朎」的影片，亦可見《BBC》發佈在YouTube的中文版報導影片。 [10] 安貴朎的英文名字為「Ahn Gwi-ryeong」，與上述韓語帖文中提及內容一致。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FYouTube-BBC.png&q=75)
-
-綜合以上資料，影片顯示的事件發生於2024年12月時任韓國總統尹錫悅宣佈戒嚴期間，而非2026年韓國選舉後的事件。
-
-翻查報導，時任總統尹錫悅於2024年12月3日突然宣佈戒嚴，並在電視廣播宣佈戒嚴令，其中提到「反國家勢力」和來自朝鮮的威脅。然而戒嚴令遭朝野兩黨領袖批評，韓國國會全體300名議員中，有190人趕回國會並一致通過決議案，要求解除戒嚴。戒嚴令在頒佈6小時後解除。 [11] 同月12日，韓國國會通過彈劾尹錫悅，並交由憲法法院裁定。 [12]
-
-至2025年4月，憲法法院一致通過罷免尹錫悅。 [13 同年6月，韓國舉行總統大選，尹錫悅所屬的國民力量黨落敗，共同民主黨候選人李在明當選，成為新一任總統。 [14] 2026年2月，尹錫悅內亂罪罪名成立，被判終身監禁。 [15]
-
-2026年6月，韓國舉行地方選舉，有票站選票不足引發質疑及抗議。其後網上流傳一段影片，顯示一名女子捉住軍人的步槍，有發文者形容為「韓國民主遇到共產的侵略威脅」。
-
-經查證，影片拍攝於2024年12月，為時任總統尹錫悅宣佈戒嚴期間，當時在野黨發言人阻止軍隊進入國會的片段。
-
-影片與2026年韓國地方選舉後的事件無關。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2023%2F08%2Fpatreon-V2.png&q=75)
-
-> 原文出處：[網傳韓國「步槍對著人民」片段攝於2024年戒嚴期間，非2026年選舉後事件](https://www.factchecklab.org/20260615/)｜授權：CC BY-ND 4.0
+> 原文出處：[https://www.factchecklab.org/20260615/](https://www.factchecklab.org/20260615/)｜授權：CC BY-ND 4.0
 
 
 ---
@@ -5770,79 +5462,9 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 
 
 ---
-## 帖文稱《CBC》描述馬杜羅為「民眾擁戴的人」說法源於譯文，並與報導內容不符
+## https://www.factchecklab.org/20260130-2/
 
-*2026-01-30*
-
-社交媒體流傳帖文指《CBC》稱委內瑞拉總統馬杜羅為「民眾擁戴的人」，有關報導實際上來自《法新社》，內文亦沒有指馬杜羅是「民眾擁戴的人」。
-
-2026年1月3日，美軍空襲委內瑞拉首都卡拉卡斯（Caracas），並迅速捉走該國總統馬杜羅（Nicolás Maduro）及其妻子弗洛雷斯（Cilia Flores）。 [1,2]
-
-2026年1月12日，Threads用戶「Wai Kuen Gary Wong」發文宣稱《加拿大廣播公司》（CBC）指「委內瑞拉獨裁者馬杜羅是『民眾擁戴的人』！」。帖文獲得1,144個讚好、87個留言、70次分享及超過2.3萬次瀏覽。 [3] 同日Facebook用戶「Philip Ma」亦發佈相同帖文，帖文獲得263個表情反應、17個留言及38次分享。 [4]
-
-上述兩則帖文均無提供資料來源。在Google搜尋「CBC 馬杜羅 民眾擁戴的人」，可發現Facebook專頁「雪行者2」於2026年1月5日發佈以粵語書寫的類似帖文，同樣指《CBC》稱馬杜羅是「民眾擁戴的人」，並附上一張截圖。帖文獲得431個表情反應（以「哈哈」為主）、72個留言及17次分享。 [5]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FThreads-waikuengary.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook-Philip-Ma.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook----2.png&q=75)
-
-圖1-3：Threads用戶「Wai Kuen Gary Wong」、Facebook用戶「Philip Ma」及專頁「雪行者2」帖文截圖。
-
-上述三則帖文中，僅「雪行者2」提供截圖作為資料來源。該圖片顯示為一則X（前稱Twitter）帖文截圖，來自《加拿大國際廣播電臺》（Radio-Canada，即《CBC》法語部門）的帳戶「Radio-Canda Info」。 [6] 在該帳戶搜尋「Nicolas Maduro」並把結果限制在2026年1月3日至5日期間，可找到該截圖顯示的帖文。 [7]
-
-該則《Radio-Canada》的X帖文於1月4日發佈，原文使用法語，而X提供的英語翻譯與「雪行者2」提供的截圖相同。 [8]
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FX-Radio-Canada-Info-original.png&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FX-Radio-Canada-Info-translated.png&q=75)
-
-圖4-5：X帳戶「Radio-Canada Info」帖文截圖。
-
-該帖文原文為「Nicolas Maduro, l’homme du peuple à la poigne de fer」，X翻譯成英語為「Nicolas Maduro, the man of the people with an iron grip」。該帖文亦附上一條連結，點擊可見為《Radio-Canada》網站上的法語報導，帖文內容為該報導之標題。 [9]
-
-文章來自《法新社》（Agence France-Presse, AFP），搜尋文章首段，可找到不同媒體均有使用同一報導，惟其標題較長。 [10-12] 以下為《Radio-Canada》所用之法語標題，及以Google翻譯成英語和中文的版文： [13]
-
-以下則為另外三個媒體所用標題及相應翻譯： [14]
-
-比較兩種語言的譯本可見，兩個標題接近，前者較短及把焦點放在馬杜羅身上，後者則強調其倒台。兩者對馬杜羅的描述均為「鐵腕統治」及「人民領袖」，其中「鐵腕統治」（原文為「à la poigne de fer」，X翻譯為「iron grip」，見圖5） 與「民眾擁戴的人」的正面意思有衝突。
-
-上述翻譯中「人民領袖」一詞原文為「homme du peuple」一詞，英譯則為「man of the people」，在英語中有「（看似）了解一般人並受其喜歡的人」的意思 [15,16] ，為網傳帖文指馬杜羅被描述為「民眾擁戴的人」的原因。
-
-在上述《Radio-Canada》的文章中搜尋「homme du peuple」一詞，可見內文僅出現一次，在第三段，該句為：
-
-以Google翻譯成英語及中文分別為[17]：
-
-「這位63歲的前公車司機身材高大，自豪地留著小鬍子，他經常回憶自己的出身，並喜歡塑造自己平易近人、樸實無華的形象。」
-
-使用另一翻譯網站DeepL譯為英語及中文則分別為： [18]
-
-結合兩個網站的中英文翻譯判斷，「homme du peuple」出現的脈絡為指馬杜羅希望塑造自己「與一般人相似」的形象，並以「simple et terre-à-terre」（英譯為「simple and down-to-earth」）描述這個形象。
-
-撰寫上述《法新社》報導之記者為霍特（Patrick Fort），搜尋其名字及相關字眼並把結果限制在2026年1月4日前 [19] ，可找到他同日為《法新社》撰寫之英語報導。 [20]
-
-該報導中「man of the people」一詞出現兩次。第一句稱馬杜羅以鐵腕統治（ruled with an iron fist）同時希望塑造自己為一個謙虛、「屬於人民的人」之形象（portray himself as a humble man of the people）。 [21] 第二句則指馬杜羅努力建立他「貼近一般人、屬於人民的人」（earthy man of the people）的形象，例如公開對棒球及薩爾薩舞（salsa）的熱愛等。 [22]
-
-整篇報導亦沒有任何內容顯示馬杜羅受民眾擁戴，反而有多處對他的批評，包括：
-
-透過Google翻譯理解上述《法新社》法語報導，當中亦提到2018及2024年兩次具爭議的選舉引起示威，並受到馬杜羅以他控制的警察及司法機構嚴厲打壓。 [26]
-
-從《法新社》法語報導相關譯文及同一記者英文報導的脈絡判斷，有關標題並非稱馬杜羅為「民眾擁戴的人」。若根據《Radio-Canada》X帖文英語翻譯中的「man of the people」一詞宣稱《CBC》描述馬杜羅是「民眾擁戴的人」，說法與相關報導內容不符，亦跟標題提及的「鐵腕統治」意思有衝突，說法並不準確。
-
-2026年1月初，委內瑞拉總統馬杜羅被美軍捉走後，社交媒體流傳帖文指加拿大《CBC》稱其為「民眾擁戴的人」。
-
-經搜尋，說法源自《CBC》法語部門《Radio-Canada》一則X帖文，原文相關法語報導之標題，英譯以「man of the people」一詞描述馬杜羅。
-
-該報導為《法新社》供稿，有其他使用該稿件之媒體用上類似標題，並同樣描述馬杜羅採取「鐵腕統治」，與「民眾擁戴的人」的正面意思有衝突。
-
-檢視文章內容，涉及的法語詞「homme du peuple」僅在內文出現一次。透過Google及DeepL分別翻譯成中文及英語理解，該詞出現的脈絡為指馬杜羅希望塑造自己與一般人相似的形象，而非指他是「民眾擁戴的人」。
-
-另外，該《法新社》記者同日亦有撰寫英語報導，提及馬杜羅打壓反對聲音、選舉被指舞弊等，並無宣稱他受民眾擁戴。
-
-有關帖文指《CBC》描述馬杜羅為「民眾擁戴的人」，說法並不準確。
-
-> 原文出處：[帖文稱《CBC》描述馬杜羅為「民眾擁戴的人」說法源於譯文，並與報導內容不符](https://www.factchecklab.org/20260130-2/)｜授權：CC BY-ND 4.0
+> 原文出處：[https://www.factchecklab.org/20260130-2/](https://www.factchecklab.org/20260130-2/)｜授權：CC BY-ND 4.0
 
 
 ---

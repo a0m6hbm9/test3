@@ -156,8 +156,6 @@
 
 法新社导，另类选择党（AfD）若成功执政，将打破第二次世界大战后的禁忌，成为德国自1945年以来首个极右派政府。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 另类选择党3个月前赢得邦议会选举，但以些微差距未能取得过半席次。另类选择党候选人席格蒙德（Ulrich Siegmund）希望争取其他政党少数几名议员支持，助他登上邦长之位。
 
 德国总理梅尔茨（Friedrich Merz）一直竭力阻止旗下保守派基民盟（CDU）的邦议员倒戈，在不记名投票中支持反移民的另类选择党。
@@ -245,8 +243,6 @@
 ![瑞士人仍是全球最富有的群体。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F06%2Fa4ee7896922766806a2cc198631d0b9a7d29ca47-91673237.jpg%3Fver%3D7a898953&q=75)
 
 此内容发布于 2026年07月01日 瑞士仍是全球人均财富最多的国家。据最新发布的《全球财富报告》统计，瑞士成年人人均持有财富910’382美元(约合人民币618万元)。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
@@ -390,6 +386,8 @@
 
 这名男子在雪梨中央商业区（Central Business District）被捕。法院文件显示，他被控蓄意进行外国干预，以及明知而支持外国情报机构等2项罪名，在澳洲最重可分别判处20年与15年徒刑。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 警方表示，这名男子是会计师且具澳洲公民身分。法院文件显示，这名住在雪梨的男子沈伊森（Yixen Shen，音译）将于明天出庭应讯。
 
 澳洲联邦警署（Australian Federal Police）副署长席瑞克（Hilda Sirec）告诉记者，这名男子涉嫌搜集「支持香港民主运动人士、高阶宗教领袖、澳洲高层公职人员及其他政府官员」的公开来源情报。
@@ -460,6 +458,8 @@
 
 大陪审团也针对这起攻击中国移民厨师梁杰财的案件，以谋杀罪名起诉另一名17岁少年。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 事件发生在11月25日，根据当天拍摄的影片，42岁的梁杰财当时正下班搭地铁返回布鲁克林区（Brooklyn）住处，在车厢内遭到3名青少年找碴。
 
 法庭审理时指出，他逃到月台后，仍有两名男性攻击者紧追在后并对他「拳打、脚踢、猛踩」。
@@ -519,6 +519,8 @@
 （法新社洛杉矶7日电） 「纽约时报」（The New York Times）今天报导，二次世界大战纳瓦荷族密码通讯员仅存成员之一贝盖（Thomas Begay）6日在新墨西哥州家中辞世，享寿约101岁。
 
 贝盖的确切出生日期并无纪录。他是数百名在美国陆战队担任密码通讯员的纳瓦荷族人之一，随着美军进逼日本帝国，在太平洋战区各部队之间传递并解读最高机密讯息。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 尽管美国原住民长期遭受歧视，1941年12月日本偷袭珍珠港、美国随后投入二次大战后，美军很快便发现他们能派上用场。
 

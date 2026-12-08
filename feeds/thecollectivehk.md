@@ -2930,9 +2930,9 @@ Fiona 同樣相信當大眾更了解植物時，會與它們發展出感情。�
 
 拍攝日落，要趕緊時間，若能捕捉到有趣的背景，會令醉人的夕陽，變得鬼馬。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FBBBBBB.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261208-YIK_5915-1-e1796731003433.jpeg%3Fv%3D1796731008&q=75)
 
-這一個月，香港有什麼私隱被外洩？ 最少 28 機構「失守」 累計逾 400 萬人次受影響
+酷熱天氣｜綠色和平指暑熱十年殺逾三千人 林超英聯署 團體遞信 提九項訴求應對高温
 
 > 原文出處：[圖輯｜夕陽無限 fun](https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e5%a4%95%e9%99%bd%e7%84%a1%e9%99%90-fun/)｜授權：CC BY（見官方版權聲明）
 

@@ -770,7 +770,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 Published 7 December 2026 10:39 am
 
-Updated 1 day ago, 11:26 am
+Updated 2 days ago, 11:26 am
 
 一名從剛果民主共和國工作返澳後的新州男子，返回新州中北岸家中後，出現發燒、肌肉及關節疼痛等，與感染伊波拉病毒有關的症狀。
 

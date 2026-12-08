@@ -58,13 +58,23 @@ Regulator Ofcom says too many customers are experiencing difficulties with parce
 
 
 ---
-## Nasa publishes first images of the Universe from new space telescope
+## Double killer admits murdering security guard
 
-*2026-12-07*
+*2026-12-08*
 
-Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.
+Gary Stanley died in February after he was stabbed at Centre:MK in Milton Keynes.
 
-> 原文出處：[Nasa publishes first images of the Universe from new space telescope](https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Double killer admits murdering security guard](https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Household levy being considered for BBC funding, minister confirms
+
+*2026-12-08*
+
+The culture secretary says the only funding options ruled out were "full-scale commercialisation" or through general taxation.
+
+> 原文出處：[Household levy being considered for BBC funding, minister confirms](https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,13 +88,13 @@ A BBC investigation finds step-by-step details on how to make and detonate a pip
 
 
 ---
-## Double killer admits murdering security guard
+## Harry wants to reconcile with family but hopes it will not take 10 years
 
 *2026-12-08*
 
-Gary Stanley died in February after he was stabbed at Centre:MK in Milton Keynes.
+The prince was asked, at an event at Washington's Georgtown University, where he wanted to be in 10 years' time.
 
-> 原文出處：[Double killer admits murdering security guard](https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Harry wants to reconcile with family but hopes it will not take 10 years](https://www.bbc.co.uk/news/articles/cmkgkpzrkxv5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,23 +108,23 @@ The auction illustrates the enduring popularity of Jackson - who died in 2009 - 
 
 
 ---
-## A conversion practices ban is long awaited - why is there debate over what it should cover?
+## We earn $290,000 - how our seesaw marriage has helped our careers
 
 *2026-12-08*
 
-If a ban on conversion practices becomes law, those guilty could face up to five years in jail.
+So-called "seesaw marriages" see partners toggle who can focus entirely on their job ambitions.
 
-> 原文出處：[A conversion practices ban is long awaited - why is there debate over what it should cover?](https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[We earn $290,000 - how our seesaw marriage has helped our careers](https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Two years after Assad, optimism gives way to realism in Syria
+## Watch: The harsh reality of life in Syria two years after the fall of Assad
 
 *2026-12-08*
 
-It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.
+Middle East correspondent Hugo Bachega visits a family in Syria, two years on from the fall of the Assad regime.
 
-> 原文出處：[Two years after Assad, optimism gives way to realism in Syria](https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Watch: The harsh reality of life in Syria two years after the fall of Assad](https://www.bbc.co.uk/news/videos/ck30g2py4yglo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -128,13 +138,13 @@ With just over a fortnight to go before Andy Burnham's self-imposed deadline, co
 
 
 ---
-## We earn $290,000 - how our seesaw marriage has helped our careers
+## A conversion practices ban is long awaited - why is there debate over what it should cover?
 
 *2026-12-08*
 
-So-called "seesaw marriages" see partners toggle who can focus entirely on their job ambitions.
+If a ban on conversion practices becomes law, those guilty could face up to five years in jail.
 
-> 原文出處：[We earn $290,000 - how our seesaw marriage has helped our careers](https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[A conversion practices ban is long awaited - why is there debate over what it should cover?](https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,6 +188,16 @@ The move is intended to pressure Democrats and Republicans to come to an agreeme
 
 
 ---
+## Nasa publishes first images of the Universe from new space telescope
+
+*2026-12-07*
+
+Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.
+
+> 原文出處：[Nasa publishes first images of the Universe from new space telescope](https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## India to release bulk whisky held in trade tariff row
 
 *2026-12-08*
@@ -205,26 +225,6 @@ Extending the legal limit from 14 days after an egg is fertilised up to 30 days 
 Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.
 
 > 原文出處：[Nvidia made 'non-public' agreement with China, top lawyer tells Congress](https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## I'm A Celebrity 2026 winner crowned in series final
-
-*2026-12-07*
-
-Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.
-
-> 原文出處：[I'm A Celebrity 2026 winner crowned in series final](https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## NewJeans to return as duo after bruising battle with record label
-
-*2026-12-08*
-
-Only two of the original five members will release a new album as NewJeans, the record label Ador said.
-
-> 原文出處：[NewJeans to return as duo after bruising battle with record label](https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

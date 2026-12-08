@@ -1,3 +1,23 @@
+## Ethiopian athlete, 20, dies with husband named as suspect
+
+*2026-12-08*
+
+Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspect in the case. Gesese's death comes amid increasing concern over the killing of female athletes in East Africa in recent years.
+
+> 原文出處：[Ethiopian athlete, 20, dies with husband named as suspect](https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany's AfD becomes first far-right party to lead a state since WWII
+
+*2026-12-08*
+
+In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the defeat of Nazism in 1945. Follow DW.
+
+> 原文出處：[Germany's AfD becomes first far-right party to lead a state since WWII](https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Who is Ulrich Siegmund, Germany's first AfD premier?
 
 *2026-12-08*
@@ -55,16 +75,6 @@ Under 16-year-olds in the UK will be banned from using several social media plat
 AI systems are now producing proposed proofs for some of mathematics' hardest problems. Fields Medal winner Peter Scholze says he has never typed a prompt. He explains why, and what he thinks the machines are missing.
 
 > 原文出處：[Why Fields Medal winner Peter Scholze refuses to use AI](https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany's AfD becomes first far-right party to lead a state since WWII
-
-*2026-12-08*
-
-In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the defeat of Nazism in 1945. Follow DW.
-
-> 原文出處：[Germany's AfD becomes first far-right party to lead a state since WWII](https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -185,16 +195,6 @@ Every European arms maker in a global top 100 ranking increased its military sal
 Millions of Afghan women face shrinking opportunities under Taliban rule. Yet, some are building livelihoods through handicrafts, carpet weaving and small businesses to support their families.
 
 > 原文出處：[Taliban crackdown forces Afghan women into informal jobs](https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany-China diplomacy stuck on trade tensions, Russia support
-
-*2026-12-07*
-
-Germany's foreign minister is visiting Beijing, with trade imbalances, access to rare earths and China's support for Russia dominating the agenda.
-
-> 原文出處：[Germany-China diplomacy stuck on trade tensions, Russia support](https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
