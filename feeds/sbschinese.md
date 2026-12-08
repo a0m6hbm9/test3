@@ -8,7 +8,7 @@
 
 Published 8 December 2026 9:13 am
 
-Updated 5 min ago, 11:13 am
+Updated 28 min ago, 11:13 am
 
 一名早前懷疑感染致命伊波拉病毒的新州男子，最新病毒檢測結果呈陰性。外界一度憂慮他可能成為澳洲首宗伊波拉病毒感染個案。
 
@@ -50,7 +50,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 7 December 2026 3:53 pm
 
-Updated 16 hrs ago, 7:16 pm
+Updated 17 hrs ago, 7:16 pm
 
 Woolworths 上周四 (12 月 3 日) 晚上偵測到系統出現異常活動，翌日確認顧客資料遭洩露。行政總裁巴德韋爾 (Amanda Bardwell) 已去信顧客致歉。
 

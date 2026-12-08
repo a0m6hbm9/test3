@@ -5030,7 +5030,7 @@ MeToo事件里，发声与记录的第一阶段过去后，便会迎来第二个
 
 她后来这样说，“我们不断在发声，又不断被压制”，但在被压制之后，她仍然想要追求一种力量，一种存在于一体的、属于女性与酷儿的，破坏与骄傲的力量。而这种力量给予我们秩序重塑的可能。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e76b4f8-996d-4c70-af73-ab66384e67b0_6240x4160.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e76b4f8-996d-4c70-af73-ab66384e67b0_6240x4160.jpeg&q=1)
 
 红底、黑锁，只露出双眼的少女与向上飘扬的长发。
 

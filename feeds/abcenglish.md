@@ -1,3 +1,33 @@
+## Suspected Chinese spy arrested in Sydney
+
+*2026-12-08｜Stephen Dziedzic*
+
+AFP sources told the ABC the man was born in China and has been an Australian citizen for at least 10 years.
+
+> 原文出處：[Suspected Chinese spy arrested in Sydney](https://www.abc.net.au/news/2026-12-08/afp-arrests-suspected-chinese-spy-in-sydney/107473820)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Dezi Freeman's wife expected to give evidence at coronial inquest
+
+*2026-12-08｜Erin Somerville*
+
+The wife of police killer Dezi Freeman has topped the list of witnesses expected to give evidence at a coronial inquest examining the deaths of two Victoria Police officers at Porepunkah.
+
+> 原文出處：[Breaking: Dezi Freeman's wife expected to give evidence at coronial inquest](https://www.abc.net.au/news/2026-12-08/dezi-freemans-wife-coronial-inquest/107473892)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Japanese residents suing over data centre built 11m from their home
+
+*2026-12-08｜Natalie Whiting*
+
+Residents in Japan are pushing back against a wave of new data centres, with one citizens' group writing to an Australian company to request a halt to its construction.
+
+> 原文出處：[Japanese residents suing over data centre built 11m from their home](https://www.abc.net.au/news/2026-12-08/japanese-residents-suing-over-data-centre/107470722)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Home approval spike near Olympic sites could push out low-income locals
 
 *2026-12-08*
@@ -142,7 +172,7 @@ Northern Territory Police will today announce a $500,000 reward for information 
 
 *2026-12-07*
 
-A nine-year-old boy has died and a teenage girl is critical after a car drove off a cliff and down a steep embankment in the NSW Blue Mountains.
+A nine-year-old boy has died and a four-year-old girl is critical after a car drove off a cliff and down a steep embankment in the NSW Blue Mountains.
 
 > 原文出處：[9yo boy killed, family in hospital after car plunged 50m off NSW cliff](https://www.abc.net.au/news/2026-12-08/blue-mountains-hawkesbury-heights-cliff-crash-9yo-boy-dies/107472766)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -215,33 +245,3 @@ Leading psychiatrists, advocates and Australians with psychotic illness are call
 In an exclusive Chatham House interview with just a handful of the world's media in the room, Ukrainian President Volodymyr Zelenskyy appealed for the United States to increase pressure on Russia to end its war — and had a stark warning for Britain.
 
 > 原文出處：[Inside Zelenskyy's London briefing, he had a stark warning for Britain](https://www.abc.net.au/news/2026-12-08/zelenskyy-warns-uk-russian-threat/107472668)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Parents stunned, advocates 'disturbed' by photos of bullied schoolgirl
-
-*2026-12-07｜Emily Anderson*
-
-A Queensland Catholic school failed to tell the parents of a student with disabilities that a photo of their child on the toilet was being circulated online.
-
-> 原文出處：[Parents stunned, advocates 'disturbed' by photos of bullied schoolgirl](https://www.abc.net.au/news/2026-12-08/alleged-cyberbullying-incident-of-townsville-catholic-schoolgirl/107458646)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Hundreds of lithium-ion battery fires prompt Christmas warning
-
-*2026-12-07*
-
-The Queensland Fire Department says lithium-ion batteries have caused 280 fires this year.
-
-> 原文出處：[Hundreds of lithium-ion battery fires prompt Christmas warning](https://www.abc.net.au/news/2026-12-08/qld-lithium-ion-batteries-fire-warning/107471888)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Thousands of Christmas hampers trucked west as charity demand soars
-
-*2026-12-07｜Catherine James*
-
-Army reservists deliver 3,000 hampers to Dubbo as charities report more working families looking for help.
-
-> 原文出處：[Thousands of Christmas hampers trucked west as charity demand soars](https://www.abc.net.au/news/2026-12-08/changing-face-of-christmas-hardship/107469334)｜授權：版權屬澳洲廣播公司（ABC）及公眾

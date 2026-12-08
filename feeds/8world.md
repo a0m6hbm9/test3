@@ -1,3 +1,31 @@
+## 【958印象古早】锣鼓声中的风华年代：一代粤剧名伶廖醒华与翡翠玉
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Ffeicuiyuliguangyao.jpeg%3Fitok%3DHfy5ZhhM&q=75)
+
+廖醒华在一场慈善筹款演出后从李光耀先生手上接过感谢状。（照片：廖伟棠）
+
+新加坡从事西方草药治疗的廖伟堂博士，他的父母廖醒华先生与翡翠玉女士，曾是上世纪三十至七十年代活跃于新马一带的粤剧名伶。廖博士接受《印象古早》访问时，分享父母当年投身戏曲的经历，也让人一窥早年粤剧艺人的舞台人生。
+
+廖醒华出生于新加坡，年幼时随祖父回到广州生活。约十三岁那年，他偶然看了一场粤剧，从此迷上戏曲。由于家境不宽裕，他早年曾当学徒做粗工，后来才逐渐接触戏班，跟着前辈学习演戏。那时候没有正规的训练制度，艺人往往靠着观察、模仿和实际演出累积功夫。
+
+翡翠玉则出生于槟城，外婆是戏班班主，家中长辈也有人从事戏曲和音乐工作。她十岁左右便开始学戏，起初在茶馆演唱，帮补家计。由于从小在戏班环境中成长，她逐渐掌握不同角色的表演技巧，后来成为当时颇有名气的花旦。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Ffeicuiyu2_0.jpeg%3Fitok%3DsBFx0QDD&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Ffeicuiyubaozhang_0.jpeg%3Fitok%3DrHA_FV77&q=20)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Ffeicuiyu_0.jpeg%3Fitok%3DvXM2fZap&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Ffeicuiyuhuangfeihong_0.jpeg%3Fitok%3DWyqNQL31&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Ffeicuiyuhaibao_0.jpeg%3Fitok%3DTQr_5GAS&q=75)
+
+> 原文出處：[【958印象古早】锣鼓声中的风华年代：一代粤剧名伶廖醒华与翡翠玉](https://www.8world.com/singapore/958-nostalgia-3363206)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 约8.5万人兑换480万元保费折扣 支付终身健保保费
 
 *2026-12-08*
@@ -456,89 +484,37 @@ To reduce the risk of overseas energy supply disruptions, Singapore unveiled a f
 
 
 ---
-## 东南亚最大波普艺术群展周五开幕 逾200件作品亮相国家美术馆
+## 伊朗冲突让美国家庭承担额外开销 每户超过3000元
 
-*2026-12-07*
+*2026-12-08*
 
-从布满圆点的巨型南瓜、张嘴咆哮的漫画狗，到用胶带贴在墙上的香蕉，新加坡国家美术馆将在这个星期五（11日）举办东南亚规模最大的波普艺术群展，展出超过200件作品。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t092033z_2142292265_rc2v2pap8ipp_rtrmadp_3_iran-crisis.jpg%3Fitok%3DwT0V_p7J&q=75)
 
-展览名为《Pop after Pop: Art around Us》，将持续到明年4月4日。展览汇集超过100名艺术家的作品，其中超过六成参展艺术家来自东南亚。这也是首次有博物馆展览系统性地探讨波普艺术在东南亚的发展和影响。
+伊朗首都德黑兰（Tehran）的街道上绘有美国国旗图案。照片摄于2026年12月7日。（图：路透社）
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fmaurizio_cattelan._comedian._2019._.jpg%3Fitok%3DSVOGrLrV&q=75)
+经济师估计，伊朗冲突使美国家庭平均额外承担2340美元开销，比两个月前估计多340美元。
 
-胶带贴香蕉作品。（图：意大利艺术家毛里齐奥·卡特兰）
+穆迪分析首席经济师赞迪称，自2月底冲突爆发以来，能源成本涨近三成，利率和军费开支也上升；估算仍属保守。
 
-展出的代表作品包括美国著名波普艺术家安迪·沃霍尔（Andy Warhol）创作的毛泽东肖像、罗伊·利希滕斯坦（Roy Lichtenstein）的漫画狗作品，以及日本艺术家 草间弥生 （Yayoi Kusama）的黄色巨型南瓜。
+生活费上涨令许多消费者尤其低收入家庭缩减开支，零售商被迫压低价格并加大促销。
 
-意大利艺术家毛里齐奥·卡特兰（Maurizio Cattelan）以胶带将香蕉贴在墙上的作品《喜剧演员》（Comedian），也将在明年1月首次在东南亚亮相。
+Iran conflict adds more than US$3,000 to burden on US households
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fyayoi_kusama._great_gigantic_pumpkin._2011.jpg%3Fitok%3DOyd_dpha&q=35)
+Economists estimate that the Iran conflict has added an average of US$2,340 in extra costs for US households, US$340 more than estimated two months ago. Moody's Analytics chief economist Mark Zandi said energy costs have risen by nearly 30 per cent since the conflict broke out in late February, while interest rates and military spending have also increased; he said the estimate remains conservative. Rising living costs have forced many consumers, especially lower-income households, to cut spending, while retailers have been compelled to lower prices and step up promotions.
 
-黄色巨型南瓜。（图：日本艺术家草间弥生）
+经济师估计，伊朗冲突使美国家庭平均承担2340美元（约3040新元）的额外开销，比两个月前估计的多出340美元（约442新元）。
 
-此次展览除了呈现西方波普艺术的经典作品，也聚焦东南亚艺术家如何结合本地文化和社会背景，赋予这种艺术形式新的意义。
+根据穆迪分析（Moody's Analytics）首席经济师赞迪（Mark Zandi）在职场社交平台领英（LinkedIn）分享的最新估算，自今年2月底冲突爆发以来，能源成本上涨了近三成，利率也上升，军费开支也增加。
 
-例如，菲律宾艺术家Antipas Delotavo的作品，以巨大的可口可乐标志与劳动阶层人物形成强烈对比，反映消费文化对社会的影响。
+许多消费者，尤其是低收入家庭，都因为冲突推高生活费，而缩减开支，进而迫使零售商压低价格，加大促销力度。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fantipas_delotavo._itak_sa_puso_ni_mang_juan_dagger_at_the_heart_of_mang_juan._1978.jpg%3Fitok%3D_N1VQnrU&q=75)
+零售商克罗格（Kroger）和达乐公司（Dollar General）上星期都强调，需要维持低价。克罗格首席执行官福兰（Greg Foran）预计，美国明年的通货膨胀将进一步加剧，和沃尔玛高管上月初发表的看法类似。
 
-可口可乐标志与劳动阶层人物。（图：菲律宾艺术家Antipas Delotavo）
-
-本地艺术家黄汉明（Ming Wong）则通过手绘电影广告牌，将新加坡的电影文化与好莱坞元素结合，呈现不同文化之间的联系。
-
-波普艺术在上世纪50至60年代兴起于英国和美国，艺术家将广告、漫画、消费品和日常生活中的元素融入创作，打破传统艺术与流行文化之间的界限。
-
-展览分为“物品”、“城市”、“反思”和“大众”四大主题，探讨艺术家如何运用日常物品、都市景观、广告和大众媒体，表达对社会、政治及文化的看法。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fming_wong._life_of_imitation._2009.jpg%3Fitok%3DakanqN2G&q=75)
-
-Life of Imitation。（图：本地艺术家黄汉明）
-
-展览由新加坡国家美术馆策划，并同纽约所罗门·R·古根海姆基金会（Solomon R. Guggenheim Foundation）合作，展出部分来自该基金会收藏的作品。
-
-其他参展艺术家包括美国的罗伯特·劳森伯格（Robert Rauschenberg）和杰夫·昆斯（Jeff Koons）、英国的大卫·霍克尼（David Hockney），以及菲律宾的Ronald Ventura和印度尼西亚的FX Harsono等。
-
-展览将在美术馆多个展厅及公共空间举行，让访客在展厅之外也能欣赏艺术作品。
-
-美术馆也将在本月12日举办开幕周末活动，延长开放时间，并安排互动艺术体验和现场表演。
-
-新加坡公民和永久居民的特别展览门票为15元，外国居民和游客则为25元。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fphunk._peace._2026_1.jpg%3Fitok%3DSi07xZtH&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fmartha_rosler._red_stripe_kitchen_from_the_series_house_beautiful_bringing_the_war_home._c._1967-1972.jpg%3Fitok%3Dvui89eW3&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fronald_ventura._breath_-_anito_bart._c._2022.png%3Fitok%3DtOMMY08m&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fvu_dan_tan._suitcases_of_a_pilgrim._1996._1.jpg%3Fitok%3DmGbShITz&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fvu_dan_tan._suitcases_of_a_pilgrim._1996.jpg%3Fitok%3Dd9WR6Ti6&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Froy_lichtenstein._grrrrrrrrrrr._1965.jpg%3Fitok%3D_COuAGje&q=30)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fdavid_hockney._pool_made_with_paper_blue_ink_for_book._1980.jpg%3Fitok%3DacuP59MX&q=70)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Ftomas_vu._exhibition_view_of_blackstar_16_25_60._2022-2025.jpg%3Fitok%3DLbwWIcJn&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fdavid_hockney._lithograph_of_water_made_of_lines_and_a_green_wash._1978-1980.jpg%3Fitok%3Drz9urQpB&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fdavid_hockney._lithographic_water_made_of_lines_and_crayon._1978-1980.jpg.jpg%3Fitok%3D_4xxC_DJ&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Feisa_jocson._becoming_white._2018.jpg%3Fitok%3Dqc6K7Zvr&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fbarbara_kruger._untitled_money_money_money._2011.jpg%3Fitok%3DlsVUbkTW&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fandy_warhol._mao._1972.jpg%3Fitok%3DRP3vB8QS&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fdavid_hockney._afternoon_swimming._1979-1980.jpg%3Fitok%3DUbSyZ3ZO&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Falfonso_ossorio._12_67_animula._1967.jpg%3Fitok%3Dm8QvnnyW&q=75)
-
-> 原文出處：[东南亚最大波普艺术群展周五开幕 逾200件作品亮相国家美术馆](https://www.8world.com/singapore/national-gallery-pop-art-exhibition-1230-530pm-3362861)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[伊朗冲突让美国家庭承担额外开销 每户超过3000元](https://www.8world.com/world/iran-3363196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 隐瞒与员工私人关系 埃森哲美洲区首席执行官遭解雇
+## 隐瞒与员工私人关系 埃森哲美洲区首席执行官被解雇
 
 *2026-12-08*
 
@@ -566,7 +542,7 @@ Accenture Americas chief executive Jimmy Etheredge Walsh was fired for failing t
 
 晶片巨头英伟达首席执行官黄仁勋上个月在被揭露出轨的对象包括公司女高管后，一度辞职。不过，公司董事会上个月23日，同意让他复职。
 
-> 原文出處：[隐瞒与员工私人关系 埃森哲美洲区首席执行官遭解雇](https://www.8world.com/world/accenture-3363191)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[隐瞒与员工私人关系 埃森哲美洲区首席执行官被解雇](https://www.8world.com/world/accenture-3363191)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -903,38 +879,6 @@ South Korea said the United States has largely lifted restrictions on sharing wi
 根据韩国的部长任命制度，与国务总理的任命必须获得国会同意不同，内阁部长的任命无须获得国会批准。 虽然韩俊镐必须接受国会人事听证会的审查，但即使国会议员认为他不适合担任有关职务，韩国总统李在明仍有权任命他。 接下来的人事听证会，将让国会议员有机会进一步审视韩俊镐对种族平等的看法，以及他计划如何应对韩国社会日益多元化所带来的挑战。 不过，韩俊镐最终能否出任行政安全部长，决定权仍掌握在李在明手中。
 
 > 原文出處：[【一文看懂】歧视新加坡人言论惹议 韩俊镐还能当韩国部长吗？](https://www.8world.com/world/racist-remarks-on-singapore-whats-at-stake-for-han-jun-ho-nomination-3362771)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 一岁女童商场内遭挥拳打脸 男子若无其事离开
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F5640b8c7-912a-4876-bcb2-95267fe2b812.png%3Fitok%3Dq9Zf4VGg&q=75)
-
-一岁女童商场内遭黑衣男子挥拳打脸受伤。（视频截图：News12)
-
-美国纽约一名一岁女童在购物中心内走近一名男子时，突然遭对方挥拳打脸，导致头部和嘴唇受伤。男子事后若无其事地离开现场，警方正追查他的下落。
-
-综合美国媒体News 12和ABC7报道，事件于星期六（5日）下午约1点30分，发生在纽约布鲁克林的国王广场购物中心（Kings Plaza Shopping Center）。
-
-纽约警方公布的闭路电视画面显示，男子当时坐在商场休息区，女童走近他时，他突然挥拳打向女童的脸部，导致她向后倒地。
-
-男子随后若无其事地拿起外套，起身离开现场。
-
-警方表示，女童头部和嘴唇受伤，事后由救护人员送院治疗。
-
-女童30岁的母亲接受《纽约邮报》访问时回忆，自己当时就坐在商场休息区，女儿像其他小孩一样，在附近跑来跑去，没想到竟突然遭人袭击。
-
-她以西班牙语受访时说：“他打了她，然后就走了。他很快就离开了，我当时完全吓呆了。”
-
-她说，女儿遇袭后开始大哭，一名目睹事发经过的路人随后拨电报警。
-
-事件引起当地居民和购物者的震惊及愤慨。一名购物者受访时直斥男子的行为令人发指，更何况受害者只是一名年幼的孩子。
-
-警方已公布涉案男子的照片，呼吁知情公众提供线索，协助确认他的身份及下落。
-
-> 原文出處：[一岁女童商场内遭挥拳打脸 男子若无其事离开](https://www.8world.com/world/man-wanted-for-punching-1-year-old-girl-in-the-face-at-kings-plaza-3362761)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

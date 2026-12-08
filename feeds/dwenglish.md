@@ -122,7 +122,7 @@ Three Myanmar navy ships will carry people from a Malaysian naval base. Despite 
 
 *2026-12-07*
 
-Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians. DW has more.
+Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.
 
 > 原文出處：[Ukraine: Zelenskyy meets with UK's Andy Burnham in London](https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 

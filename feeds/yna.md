@@ -1,3 +1,27 @@
+## TXT将为联合国儿基会80周年纪念活动发表演讲 | 韩联社
+
+*2026-12-08*
+
+韩联社首尔12月8日电 联合国儿童基金会（UNICEF）韩国委员会8日表示，韩国男团TOMORROW X TOGETHER（TXT）将出席于当地时间11日上午10时在美国纽约联合国本部举行的联合国儿童基金会成立80周年纪念活动，并发表演讲。
+
+此次活动将回顾联合国儿童基金会80年来的发展历程，并展望未来发展方向。各国政府代表、联合国相关人士及联合国儿童基金会亲善大使将出席活动。据悉，作为联合国儿童基金会的儿童、青少年心理健康项目的全球伙伴，TXT将在此次演讲中强调心理健康的重要性，以及倾听和共情的价值，同时呼吁人们在遭遇困难时相互陪伴、给予慰藉，强调团结互助的必要性。
+
+联合国儿童基金会方面表示，鉴于TXT长期传递的“共同价值”以及韩国从受援国发展成为主要贡献国的历史经验，基金会决定邀请TXT发表演讲。此次活动将通过联合国网络电视（UN Web TV)）进行实况转播。（完）
+
+![男团TXT UNICEF韩国委员会供图（图片严禁转载复制）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F08%2FACK20261208000700881_01_i_P4.jpg&q=75)
+
+男团TXT UNICEF韩国委员会供图（图片严禁转载复制）
+
+zhanglili456@yna.co.kr
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
+
+> 原文出處：[TXT将为联合国儿基会80周年纪念活动发表演讲 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000700881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
+
+
+---
 ## 韩国电影《可能的爱》获金球奖四项提名 | 韩联社
 
 *2026-12-08*
@@ -22,7 +46,7 @@
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[韩国电影《可能的爱》获金球奖四项提名 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -36,9 +60,7 @@ KOSPI开盘报5113.64点，较前一交易日下跌110.30点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
-韩总统府：美方部分解除与韩共享涉朝情报限制
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[股市开盘:KOSPI▼110.30 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -52,9 +74,7 @@ KOSDAQ开盘报695.84点，较前一交易日下跌11.43点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
-韩总统府：美方部分解除与韩共享涉朝情报限制
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[股市开盘:KOSDAQ▼11.43 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -84,7 +104,7 @@ KOSDAQ开盘报695.84点，较前一交易日下跌11.43点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[详讯：韩10月国际收支经常项目顺差503.6亿美元 | 韩联社](https://cn.yna.co.kr/view/ACK20261208000300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -118,9 +138,7 @@ KOSDAQ开盘报695.84点，较前一交易日下跌11.43点。
 
 2026年11月25日韩国主要报纸头条新闻
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
-韩总统府：美方部分解除与韩共享涉朝情报限制
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 2026年12月8日韩国主要报纸头条新闻
 
@@ -136,9 +154,7 @@ KOSDAQ开盘报695.84点，较前一交易日下跌11.43点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
-韩总统府：美方部分解除与韩共享涉朝情报限制
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 快讯：韩10月国际收支经常项目顺差503.6亿美元
 
@@ -184,7 +200,7 @@ KOSDAQ开盘报695.84点，较前一交易日下跌11.43点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月8日韩国历史上的今天 | 韩联社](https://cn.yna.co.kr/view/ACK20261104004600881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -208,9 +224,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
-韩总统府：美方部分解除与韩共享涉朝情报限制
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 SM娱乐控告两名涉嫌擅闯艺人宿舍外籍“私生粉”
 
@@ -236,7 +250,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[韩文体部长官人选：“韩流”有望进一步拓展中国市场 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -260,7 +274,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[韩政府发布公共机构招聘考试防AI作弊指南 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -292,7 +306,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[2026年12月7日韩联社要闻简报 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002500881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -318,7 +332,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[首尔中央地方法院法官集体反对弹劾最高院院长 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -342,7 +356,7 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[LG新能源部分工厂复工 在华工厂尚待复产 | 韩联社](https://cn.yna.co.kr/view/ACK20261207003200881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -370,7 +384,7 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[李在明：要以五大地方机场为依托提振地方旅游 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002400881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -392,7 +406,7 @@ LG新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[韩总统府：美方部分解除与韩共享涉朝情报限制 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002000881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -430,9 +444,7 @@ KOSDAQ收盘报707.27点，较前一交易日下跌4.12点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
-韩总统府：美方部分解除与韩共享涉朝情报限制
+![韩国电影《可能的爱》获金球奖四项提名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F08%2FMYH20261208003200038_P1.jpg&q=75)
 
 > 原文出處：[股市收盘:KOSDAQ▼4.12 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002300881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 
@@ -469,27 +481,3 @@ KOSPI收盘报5223.94点，较前一交易日下跌17.61点。
 15：30外汇汇率:1美元=1314.4韩元
 
 > 原文出處：[15：30外汇汇率:1美元=1314.4韩元 | 韩联社](https://cn.yna.co.kr/view/ACK20261207002100881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有
-
-
----
-## 韩国防部：韩美战权移交后特定联合指挥体系尚无定论 | 韩联社
-
-*2026-12-07*
-
-韩联社首尔12月7日电 韩国国防部7日就韩军收回战时作战指挥权后的韩美联合指挥结构表示，所谓“双方确定特定指挥结构或解除联合司令部已成定局”的说法不属实。
-
-国防部发言人郑缤娜（音）当天在例行记者会上就“韩美已就并列型指挥结构缩小分歧”的提问表述如上，并表示，战权移交后的联合指挥结构是韩美在过去20年来始终讨论的议题。
-
-![资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）和美国战争部（国防部）部长皮特·赫格塞思在第13届东盟防长扩大会期间会晤。 韩联社/国防部供图（图片严禁转载复制）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F07%2FACK20261207001800881_03_i_P4.jpg&q=75)
-
-资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）和美国战争部（国防部）部长皮特·赫格塞思在第13届东盟防长扩大会期间会晤。 韩联社/国防部供图（图片严禁转载复制）
-
-韩美已就战权移交后成立未来联合军司令部，并由韩美上将分别担任司令和副司令达成一致，而国防部有关“韩美尚未敲定特定指挥结构”的表态引发关注。此番话可被解读为，韩方不排除与美方商讨改变此前达成协议的未来联合司体制。
-
-据悉，美方就未来联合司的垂直指挥体系表达了抵触立场，并表示有意改变既有协议。有观点指出，美方可能提出双方各自对本国军队行使指挥权的“并列型指挥体系”方案。韩方也认为，有关问题可协商沟通，但应在维持现有的联合司令部框架的基础上寻求折中方案。（完）
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-![韩总统府：美方部分解除与韩共享涉朝情报限制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F07%2FMYH20261207011500038_P1.jpg&q=75)
-
-> 原文出處：[韩国防部：韩美战权移交后特定联合指挥体系尚无定论 | 韩联社](https://cn.yna.co.kr/view/ACK20261207001800881)｜授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有

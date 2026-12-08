@@ -110,6 +110,20 @@
 
 
 ---
+## 越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+*2026-12-08*
+
+流入越南的外商直接投资继续保持积极增长，2026年前11个月实际到位资金达到近5年来同期最高水平。然而，为充分发挥这股资金流的效益，越南需要推动外资企业与国内企业加强联系，发展配套产业，提升生产能力，使越南企业更深入地参与全球供应链。
+
+![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+
+2026年前11月越南工业生产增长13% 动力来自加工制造业
+
+> 原文出處：[越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位](https://cn.sggp.org.vn/越南吸引fdi规模持续增长提升越南企业在全球供应链中的地位-post147360.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 越南驻俄罗斯大使邓明魁：推动越俄议会合作走深走实
 
 *2026-12-08*
@@ -166,20 +180,6 @@
 
 
 ---
-## 推动越塔关系迈上新高度
-
-*2026-12-07*
-
-据越通社报道，应党中央总书记、国家主席苏林的邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙（Emomali Rahmon）将于12月8日至10日对越南进行正式访问。
-
-![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
-
-党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
-
-> 原文出處：[推动越塔关系迈上新高度](https://cn.sggp.org.vn/推动越塔关系迈上新高度-post147352.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 *2026-12-07*
@@ -194,15 +194,29 @@
 
 
 ---
+## 推动越塔关系迈上新高度
+
+*2026-12-07*
+
+据越通社报道，应党中央总书记、国家主席苏林的邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙（Emomali Rahmon）将于12月8日至10日对越南进行正式访问。
+
+![党中央总书记、国家主席苏林检阅公安部仪仗队。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cong-an-toan-quoc-lan-thu-82-3-7224-6949.jpg&q=75)
+
+党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
+
+> 原文出處：[推动越塔关系迈上新高度](https://cn.sggp.org.vn/推动越塔关系迈上新高度-post147352.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 越南与马尔代夫推动经济、贸易和旅游合作
 
 *2026-12-07*
 
 据越通社报道，12月6日下午，越南—马尔代夫旅游、贸易与投资促进座谈会暨马尔代夫—越南企业协会（MVEA）亮相仪式在马尔代夫胡鲁马累隆重举行。马尔代夫有关部委、越南驻马尔代夫大使馆、30多家马尔代夫企业代表及众多嘉宾出席活动。
 
-![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
 
-2026年前11月越南工业生产增长13% 动力来自加工制造业
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
 
 > 原文出處：[越南与马尔代夫推动经济、贸易和旅游合作](https://cn.sggp.org.vn/越南与马尔代夫推动经济贸易和旅游合作-post147379.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -214,9 +228,9 @@
 
 在实施《越南—以色列自由贸易协定》（VIFTA）两年后，两国经贸合作持续取得积极成果，2026年双边货物贸易额预计将达到约44亿美元。
 
-![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
 
-2026年前11月越南工业生产增长13% 动力来自加工制造业
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
 
 > 原文出處：[越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇](https://cn.sggp.org.vn/越南与以色列在实施越以自贸协定两年后拓展贸易与投资机遇-post147370.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -242,9 +256,9 @@
 
 据越通社报道，2016年至2025年期间，越南以43起注册次数，位居韩国医疗机构海外扩张目的国第二位。这一成绩充分表明，越南市场在韩国医疗产业国际化战略中的地位正日益凸显。
 
-![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
 
-2026年前11月越南工业生产增长13% 动力来自加工制造业
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
 
 > 原文出處：[越南成为韩国医疗产业海外扩张的第二大目的地](https://cn.sggp.org.vn/越南成为韩国医疗产业海外扩张的第二大目的地-post147371.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -270,9 +284,9 @@
 
 据越通社报道，越南查鱼产业提出2027年全国查鱼产量保持在约190万吨，并力争实现出口额达24亿美元的目标。
 
-![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
 
-2026年前11月越南工业生产增长13% 动力来自加工制造业
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
 
 > 原文出處：[越南查鱼力争2027年出口额达24亿美元](https://cn.sggp.org.vn/越南查鱼力争2027年出口额达24亿美元-post147376.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -289,20 +303,6 @@
 党中央总书记、国家主席苏林：推动“三最”竞赛运动深入基层，成为每位干部战士的自觉、自愿行动
 
 > 原文出處：[党中央总书记、国家主席苏林将赴美国出席二十国集团峰会并开展双边活动](https://cn.sggp.org.vn/党中央总书记国家主席苏林将赴美国出席二十国集团峰会并开展双边活动-post147364.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 人类活动导致的气候变化让厄尔尼诺更强
-
-*2026-12-07*
-
-据中新网援引科技日报报道，澳大利亚墨尔本大学研究团队发现，人类活动导致的全球变暖，正在让2026年至2027年厄尔尼诺事件变得更强。研究显示，气候变化使此次强厄尔尼诺事件发生的可能性提高了约6倍。如果目前的预测成为现实，它可能成为有可靠观测记录以来最强的一次。相关研究发表于最新一期《环境研究快报》杂志。
-
-![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
-
-300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
-
-> 原文出處：[人类活动导致的气候变化让厄尔尼诺更强](https://cn.sggp.org.vn/人类活动导致的气候变化让厄尔尼诺更强-post147372.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -368,9 +368,9 @@
 
 12月6日晚，为期4天（12月3日至6日）的越南2026年“一乡一品”（OCOP）博览会在胡志明市阮惠步行街举行闭幕式。
 
-![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
 
-2026年前11月越南工业生产增长13% 动力来自加工制造业
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
 
 > 原文出處：[逾30万人次参观越南2026年OCOP博览会](https://cn.sggp.org.vn/逾30万人次参观越南2026年ocop博览会-post147335.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -418,15 +418,29 @@
 
 
 ---
+## 人类活动导致的气候变化让厄尔尼诺更强
+
+*2026-12-07*
+
+据中新网援引科技日报报道，澳大利亚墨尔本大学研究团队发现，人类活动导致的全球变暖，正在让2026年至2027年厄尔尼诺事件变得更强。研究显示，气候变化使此次强厄尔尼诺事件发生的可能性提高了约6倍。如果目前的预测成为现实，它可能成为有可靠观测记录以来最强的一次。相关研究发表于最新一期《环境研究快报》杂志。
+
+![300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_05%2Fhang-hoa-tiep-te-6354-2716.jpg&q=75)
+
+300人背运物资 为因山体滑坡而与外界隔离的2000人提供补给
+
+> 原文出處：[人类活动导致的气候变化让厄尔尼诺更强](https://cn.sggp.org.vn/人类活动导致的气候变化让厄尔尼诺更强-post147372.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 公布2026年胡志明市旅游奖
 
 *2026-12-07*
 
 12月7日，胡志明市旅游厅举行新闻发布会，公布2026年胡志明市旅游奖——Vibrant Awards 2026。这是一项每年举办的旅游行业专业奖项，旨在表彰为胡志明市旅游业作出切实贡献的组织、企业、个人、旅游目的地、产品、服务及传媒单位。
 
-![2026年前11月越南工业生产增长13% 动力来自加工制造业。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-thuc-day-doi-moi-sang-tao-trong-cong-nghiep-tu-ung-dung-cong-nghe-den-san-pham-9189377-1229-6175.jpg&q=75)
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
 
-2026年前11月越南工业生产增长13% 动力来自加工制造业
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
 
 > 原文出處：[公布2026年胡志明市旅游奖](https://cn.sggp.org.vn/公布2026年胡志明市旅游奖-post147373.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 

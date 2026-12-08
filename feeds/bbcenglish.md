@@ -108,13 +108,13 @@ Two further "suspicious" items are also being examined after being found at the 
 
 
 ---
-## Girl, 16, died from neck compression, inquest told
+## Germany facing watershed as far-right AfD nears real power for first time
 
-*2026-12-07*
+*2026-12-08*
 
-Wania Islam was found unresponsive at her home address in Newham on 27 November, the inquest hears.
+Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.
 
-> 原文出處：[Girl, 16, died from neck compression, inquest told](https://www.bbc.co.uk/news/articles/cw782rz829ymo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Germany facing watershed as far-right AfD nears real power for first time](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,6 +198,16 @@ Jessica Lancini was serving 30 years in prison near Brussels for the murder of h
 
 
 ---
+## Girl, 16, died from neck compression, inquest told
+
+*2026-12-07*
+
+Wania Islam was found unresponsive at her home address in Newham on 27 November, the inquest hears.
+
+> 原文出處：[Girl, 16, died from neck compression, inquest told](https://www.bbc.co.uk/news/articles/cw782rz829ymo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Finding out about Huang's affair was 'not good', Nvidia's top lawyer says
 
 *2026-12-07*
@@ -225,16 +235,6 @@ Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for ac
 Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.
 
 > 原文出處：[Man Utd drawn away to Chelsea in FA Cup third round](https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Hospitals given two years to eradicate corridor care
-
-*2026-12-07*
-
-Health secretary brings forward deadline to end practice of treating patients in makeshift areas.
-
-> 原文出處：[Hospitals given two years to eradicate corridor care](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
