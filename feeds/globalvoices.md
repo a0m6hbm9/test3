@@ -12,7 +12,7 @@
 
 這場 極端氣候所引發的天災 ，不但摧毀了怒瓦闊特這個風光一時的旅遊景點，也毀掉了當地的自然美景和經濟機會。房子成了瓦礫，馬路、橋梁和水力發電等 關鍵基礎設施 也 被沖毀，觸目所及在在令人心碎。至於確切的死亡人數，則有待官方證實。
 
-![倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FSurvivors-still-come.webp&q=65)
+![倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FSurvivors-still-come.webp&q=65)
 
 怒瓦闊特縣的德維加特村──不時仍有村民會回到這裡，看看還能找到些什麼／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -28,7 +28,7 @@
 
 當局尚未對長期重建計畫的具體進度發布 更進一步的消息 。 大部分的外援目前仍然用於滿足醫療援助、食物和臨時住所（如帳篷）等緊急需求 。
 
-![空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=1)
+![空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FWhat-are-the-houses.webp&q=15)
 
 空無一人的房子還能叫做家嗎？本文作者 Susmita Aryal 在 2026 年 10 月 7 日，於怒瓦闊特縣比德爾市的廢墟之中留下了身影（照片由 Maya Devi Aryal 提供；經授權使用）
 
@@ -2018,7 +2018,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 *2023-08-28*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=75)
 
 櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
 
@@ -2048,7 +2048,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 而這組化石的故事背後所揭露的，正是蒙古古生物學界所面臨到的最大挑戰：恐龍化石的走私行為──這組勇士特暴龍化石當初差點在 2012 年一場紐約的拍賣會上被賣掉，後來才在 2013 年被 歸還 給蒙古。而在 2016 年，更有超過 30 組化石是在美國的拍賣會上被找回來的；現如今，這些化石都各自被陳列在蒙古恐龍中央博物館的 不同展廳 之中。 據說 ，在當初被尋回的恐龍化石之中，有一組正是由好萊塢演員 尼可拉斯凱吉 所買下的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345-scaled.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345.jpg&q=75)
 
 勇士特暴龍 化石／烏蘭巴托蒙古恐龍中央博物館（照片由作者提供／經授權使用）
 
@@ -2420,7 +2420,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 而事實上，就像〔長途〕巴士需要停下來加油，途經 Mugling 的 旅客 也多半會在當地來點達八，先填飽肚子、再重新上路。
 
-![Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2FDV2.jpg&q=1)
+![Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2FDV2.jpg&q=75)
 
 攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用
 
@@ -2438,7 +2438,7 @@ When we say dal bhat, it is only a short form that also includes tarkari (curry)
 
 Sharma 又說道：「而且我們吃的實際上不只是白飯──扁豆湯、蔬菜咖哩、還有其他的綠葉蔬菜，每樣配菜都讓米飯嘗起來更加地芳香可口，讓整道料理吃起來更加美味。」
 
-![Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv4.jpg&q=1)
+![Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv4.jpg&q=75)
 
 攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用
 
@@ -2582,7 +2582,7 @@ This guided tours remind us that we must be patient and should not become indiff
 
 台灣的賽德克族也曾有過一段為了自身權益、挺身對抗日本殖民政權的歷史。
 
-![A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=1)
+![A traditional Seediq House. Image by Kaisanan Ahuan. Used with permission.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FSeediq-House.png&q=65)
 
 賽德克族的傳統建築（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2616,7 +2616,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 而霧社事件也以電影的形式被記錄了下來 ── 由 魏德聖 所導演的《 賽德克．巴萊 》（意即「真正的賽德克」或「真正的人」）便是以霧社事件為藍本改編而來的；其獨特之處在於，裡面的演員是真正以賽德克語來演出。這部電影在賽德克族人之間廣受歡迎，並且在 2012 年的威尼斯影展獲得 金獅獎 （最佳影片）的提名。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FWall-Painting.png&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2019%2F07%2FWall-Painting.png&q=75)
 
 南投霧社事件紀念公園裡的壁畫（照片：Kaisanan Ahuan／經許可使用）
 
@@ -2856,7 +2856,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 經過一番抽絲剝繭，大家才慢慢找到了答案。一開始，科學家發現海鳥〔在辨識不明物體的時候〕，不只會用到視覺、 也會用到嗅覺 ；嗅覺不只可以幫助牠們導航、覓食，還可以 讓牠們知道自己飛到了哪裡 。幾年前，又有研究發現，海鳥會吃塑膠，不全然是因為塑膠看起來像食物，而是因為它連聞起來都像──原來，塑膠在海上漂流了一段時間之後，會開始 釋放出一種特定的物質 ，叫做 二甲硫醚 ，簡稱 DMS。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita1-800x600.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita1.jpg&q=75)
 
 在潮間帶的滿潮線附近，經常可以見到塑膠廢棄物的蹤影（攝影：Michał Karmelita／經許可使用）
 
@@ -2864,7 +2864,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 所以，我們已經知道塑膠對動物有害，也知道我們應該找出對應之道──除了限制塑膠的生產和使用，我們也該盡力地去移除自然環境裡的這些人為污染。但要找到可行的辦法，我們得先知道海裡、海邊到底有多少塑膠，而它們又是怎麼去到那裡的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-5.jpg&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-5.jpg&q=75)
 
 波羅的海、格但斯克灣畔，格丁尼亞的海灘（攝影：Michał Karmelita／經許可使用）
 
@@ -2874,7 +2874,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 「公民科學」的概念，就是鼓勵未經訓練的社會大眾〔一起投入科學活動〕，來協助專業團隊達成他們的研究目標；這些民眾可以參與的任務也是相當多元，比方說：在美國航太總署的「 特徵獵人 」計畫中，他們就在資料分析方面幫了大忙；在「 看見鬣蜥 」的計畫裡，他們也在瀕危物種的數量統計中起到了作用；有時候，他們也會協助收集樣本 ── 收集塑膠碎片的活動，便是這樣的例子。我總認為，如果可以從宏觀的角度去看事情、再搭配生活中的在地實踐，那麼便可以期待最好的結果 ── 因為你在拯救地球的同時，也可以造福鄉里。我在我任職的科學中心負責推動這項有關塑膠碎片的公民科學計畫時，也是這樣想的。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-4.jpg&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FFot.-Michal-Karmelita-4.jpg&q=65)
 
 公民科學的參與者是尋找塑膠碎片的重要助力（攝影：Michał Karmelita／經許可使用）
 
@@ -3074,7 +3074,7 @@ This story is part of Global Voices’ special coverage of COVID-19 and offers a
 
 倘若能秉持「性別中立」與「多元共融」的精神、放寬衣著標準，職場中的少數族群──如身心障礙者、LGBTQ+ 群體──便可望迎來更多機會。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2Fimage1-1.png&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F06%2Fimage1-1.png&q=75)
 
 插畫／© Galina Hasanova（經許可使用）
 
@@ -4796,7 +4796,7 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 因應這種情況，非政府組織和原住民組織 組成 聯盟，要求秘魯政府確保原住民能有 參與諮詢的權利 ，向相關企業問責。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR.jpeg&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2FDAR.jpeg&q=75)
 
 柲魯亞馬遜森林，靠近58號區塊。照片來自DAR。授權使用。
 
@@ -4908,7 +4908,7 @@ Entry to Urubamba district, where Lote 58 is located. Photo from DAR, used with 
 
 *2021-05-03*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2F3-RTF_Collage.jpg&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F04%2F3-RTF_Collage.jpg&q=75)
 
 以「三指為民主」為主意象的拼貼畫；取材自「三指禮」（Raise Three Fingers）網站。
 
@@ -5454,7 +5454,7 @@ In the image: “The world says it already misses you. Come back!”.
 
 詩人Valzhyna Mort表示：過去幾個月來我們看到最大的弱點是，政府對其人民所知甚少。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2FValzhynaMort2019Kapitonava-800x533.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F08%2FValzhynaMort2019Kapitonava.jpg&q=75)
 
 圖為白俄羅斯詩人Valzhyna Mort。照片由Tanya Kapitonova提供，經授權使用。
 

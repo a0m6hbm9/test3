@@ -1,97 +1,3 @@
-## 越共中央总书记、国家主席苏林：越捷需要推动经济合作取得强劲转变
-
-*2026-12-07*
-
-12月7日，越共中央总书记、国家主席苏林在河内会见了正在对越南进行正式访问的捷克总理安德烈·巴比什。
-
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
-
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
-
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
-
-> 原文出處：[越共中央总书记、国家主席苏林：越捷需要推动经济合作取得强劲转变](https://zh.vietnamplus.vn/article-post272224.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越共中央书记处常务书记陈锦秀会见新加坡国会议长谢健平
-
-*2026-12-07*
-
-12月7日下午，越共中央政治局委员、中央书记处常务书记陈锦秀会见新加坡国会议长谢健平（Seah Kian Peng）。
-
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
-
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
-
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
-
-> 原文出處：[越共中央书记处常务书记陈锦秀会见新加坡国会议长谢健平](https://zh.vietnamplus.vn/article-post272223.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 捷克总理安德烈·巴比什参观文庙—国子监，体验越南茶艺
-
-*2026-12-07*
-
-12月7日下午，在对越南进行正式访问期间，捷克总理安德烈·巴比什及代表团参观了文庙—国子监国家级特别遗迹区（河内市），并体验越南人的品茶艺术。
-
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
-
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
-
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
-
-> 原文出處：[捷克总理安德烈·巴比什参观文庙—国子监，体验越南茶艺](https://zh.vietnamplus.vn/article-post272221.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南-捷克战略伙伴关系
-
-*2026-12-08*
-
-应越南政府总理黎明兴的邀请，捷克总理安德烈·巴比什于12月6日至9日对越南进行正式访问。
-
-![越南与瑞士良好合作关系](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD38XIDeMy9zVZagoO2NKG4bMRSppmA6el9dBvbFom_KuWzMzfv-el15-MJXTZhbJrA%2Fava-viet-nam-thuy-sy-2791.png.avif&q=75)
-
-应波兰总理唐纳德·图斯克、捷克总理佩特尔·菲亚拉、世界经济论坛创始人克劳斯·施瓦布的邀请，越南政府总理范明政和夫人率领越南高级代表团于2025年1月21日至22日出席在瑞士达沃斯举行的第55届世界经济论坛年会，并在瑞士开展双边活动。经过半个多世纪的携手同行，越南与瑞士的关系在多个领域日益强劲发展，从政治外交、贸易投资到发展合作、文化教育以及民间交流等方面均取得了显著成就。
-
-> 原文出處：[越南-捷克战略伙伴关系](https://zh.vietnamplus.vn/article-post272194.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南民族大团结日首次在海外举办
-
-*2026-09-26*
-
-越南祖国阵线中央常务委员会于2026年9月11日颁发第12/HD-MTTW-BTT号指导文件，指导在海外越南人社区举办越南民族大团结日活动。根据该指导文件，捷克共和国首都布拉格被选为越南民族大团结日举办地，标志着该活动首次在海外开展。
-
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-> 原文出處：[越南民族大团结日首次在海外举办](https://zh.vietnamplus.vn/article-post268617.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南-捷克战略伙伴关系
-
-*2025-11-19*
-
-应越南社会主义共和国国会主席陈青敏的邀请，捷克参议院议长米洛什‧维斯特奇尔（Milos Vystrcil）将于2025年11月18日至22日 对越南进行正式访问。越南与捷克于1950年2月2日建交。捷克是世界上最早承认并与越南建交的十个国家之一；是中东欧地区第一个与越南建立战略伙伴关系框架的国家；并将越南视为亚太地区的优先合作伙伴。
-
-![岘港入选全球十大圣诞与新年理想旅游目的地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75)
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-> 原文出處：[越南-捷克战略伙伴关系](https://zh.vietnamplus.vn/article-post252370.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 越南政府总理黎明兴会见新加坡国会议长谢健平
 
 *2026-12-07*
@@ -121,6 +27,94 @@
 2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
 > 原文出處：[越南国会主席陈青敏会见捷克总理安德烈·巴比什](https://zh.vietnamplus.vn/article-post272225.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央总书记、国家主席苏林：越捷需要推动经济合作取得强劲转变
+
+*2026-12-07*
+
+12月7日，越共中央总书记、国家主席苏林在河内会见了正在对越南进行正式访问的捷克总理安德烈·巴比什。
+
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+
+> 原文出處：[越共中央总书记、国家主席苏林：越捷需要推动经济合作取得强劲转变](https://zh.vietnamplus.vn/article-post272224.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+*2026-12-08*
+
+2027年亚太经济合作组织（APEC）非正式高官会议（ISOM APEC 2027）于2026年12月7日至9日在越南嘉莱省会议中心举行，正式拉开2027年越南APEC年系列活动的序幕。本届APEC年的主题为“共建自立自强、创新创意与共同繁荣的新纪元”。
+
+![苏林总书记、国家主席出席2026年APEC领导人非正式会议并接任2027年东道主职责](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FukmaoHArA0rGq-ukw9E3mRISrmgFd9pZCW3nhWkM4FV0coGtpXRjoFSIVHqioQ4a9Mlg9WFY01qidYwb1N6odPFz4WzO3s9DVeIeIF1-g4YBtHbOy73M-1yBszUCQSpKOoT15nawy90anaIgX_COCeKm1fXaZuydPr9ZbyUiRyOy-VuFwPnQ69w0v_SzZVEEKwUJ5J2t4nS9LPtOV0yE2Q%2Ftong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165025.jpg.avif&q=75)
+
+苏林总书记、国家主席出席2026年APEC领导人非正式会议并接任2027年东道主职责
+
+> 原文出處：[2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://zh.vietnamplus.vn/article-post272196.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央总书记、国家主席夫人出席APEC各经济体领导人及代表配偶活动
+
+*2026-11-19*
+
+2026年11月19日上午，在陪同越共中央总书记、国家主席苏林出席亚太经合组织第三十三次领导人非正式会议期间，越共中央总书记、国家主席夫人吴芳璃在深圳出席APEC各经济体领导人及代表配偶活动。
+
+![苏林总书记、国家主席出席APEC第三十三次领导人会议并提出推动区域合作的三大方向](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lOk94yLYSEmgYE7MYYYw-jo4cRe8tqXvbdhRfD4W3TFBbtsYkshzvnafc277OLB4N8KCRu0r64TLpjJmn_k-tEHqwrrmIV0zpG1YC93qgEFAC7XdQw9XIRb6IFeqUtGK6UaLgOY_NatAak7TN8c2KSKXAPZfH-FFdyXYshlbHBBTOWKUXkURcGOb0HxR-LW-Ew%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164712.jpg.avif&q=75)
+
+苏林总书记、国家主席出席APEC第三十三次领导人会议并提出推动区域合作的三大方向
+
+> 原文出處：[越共中央总书记、国家主席夫人出席APEC各经济体领导人及代表配偶活动](https://zh.vietnamplus.vn/article-post271456.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 苏林总书记、国家主席出席2026年APEC领导人非正式会议并接任2027年东道主职责
+
+*2026-11-19*
+
+2026年11月19日，越共中央总书记、国家主席苏林出席2026年亚太经合组织第33次领导人非正式会议并接任2027年东道主职责。
+
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+> 原文出處：[苏林总书记、国家主席出席2026年APEC领导人非正式会议并接任2027年东道主职责](https://zh.vietnamplus.vn/article-post271424.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问
+
+*2026-12-08*
+
+12月8日，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团离开河内，启程对哈萨克斯坦和俄罗斯进行正式访问。并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+
+> 原文出處：[越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问](https://zh.vietnamplus.vn/article-post272230.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南-捷克战略伙伴关系
+
+*2026-12-08*
+
+应越南政府总理黎明兴的邀请，捷克总理安德烈·巴比什于12月6日至9日对越南进行正式访问。
+
+![越南与瑞士良好合作关系](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD38XIDeMy9zVZagoO2NKG4bMRSppmA6el9dBvbFom_KuWzMzfv-el15-MJXTZhbJrA%2Fava-viet-nam-thuy-sy-2791.png.avif&q=75)
+
+应波兰总理唐纳德·图斯克、捷克总理佩特尔·菲亚拉、世界经济论坛创始人克劳斯·施瓦布的邀请，越南政府总理范明政和夫人率领越南高级代表团于2025年1月21日至22日出席在瑞士达沃斯举行的第55届世界经济论坛年会，并在瑞士开展双边活动。经过半个多世纪的携手同行，越南与瑞士的关系在多个领域日益强劲发展，从政治外交、贸易投资到发展合作、文化教育以及民间交流等方面均取得了显著成就。
+
+> 原文出處：[越南-捷克战略伙伴关系](https://zh.vietnamplus.vn/article-post272194.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -188,22 +182,6 @@
 
 
 ---
-## 越共中央书记处常务书记陈锦秀：提高战略参谋质量，推动数字化转型取得实效
-
-*2026-12-07*
-
-12月7日，越共中央政治局委员、中央书记处常务书记、中央党机关党委书记陈锦秀在河内主持召开中央党机关党委常务委员会会议，按照越共中央政治局第366-QĐ/TW号规定，对集体和个人进行检视、评估和分类定级。
-
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
-
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
-
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
-
-> 原文出處：[越共中央书记处常务书记陈锦秀：提高战略参谋质量，推动数字化转型取得实效](https://zh.vietnamplus.vn/article-post272222.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
@@ -263,6 +241,22 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越共中央书记处常务书记陈锦秀：提高战略参谋质量，推动数字化转型取得实效
+
+*2026-12-07*
+
+12月7日，越共中央政治局委员、中央书记处常务书记、中央党机关党委书记陈锦秀在河内主持召开中央党机关党委常务委员会会议，按照越共中央政治局第366-QĐ/TW号规定，对集体和个人进行检视、评估和分类定级。
+
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+
+> 原文出處：[越共中央书记处常务书记陈锦秀：提高战略参谋质量，推动数字化转型取得实效](https://zh.vietnamplus.vn/article-post272222.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -358,22 +352,6 @@
 
 
 ---
-## 美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
-
-*2026-12-07*
-
-美国佐治亚大学有一支研究团队，专门从事失踪人员遗骸搜寻、收迁和身份鉴定工作。佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆（Stephen Mihm）教授表示，利用技术搜寻人体遗骸、为越南提供支持的项目正在搭建人与人之间的联系，并产生切实影响。
-
-![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
-
-嘉莱省全力筹备2027年APEC高官会议
-
-从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
-
-> 原文出處：[美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸](https://zh.vietnamplus.vn/article-post272213.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 第十六届国会第二次会议：正式新增两个法定带薪节假日
 
 *2026-11-21*
@@ -417,20 +395,6 @@
 越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动
 
 > 原文出處：[越共中央总书记、国家主席苏林与中共中央总书记、国家主席习近平举行会谈](https://zh.vietnamplus.vn/article-post271308.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 苏林总书记、国家主席出席2026年APEC领导人非正式会议并接任2027年东道主职责
-
-*2026-11-19*
-
-2026年11月19日，越共中央总书记、国家主席苏林出席2026年亚太经合组织第33次领导人非正式会议并接任2027年东道主职责。
-
-![苏林总书记、国家主席: 推动APEC真正成为合作、创新与共同繁荣的空间](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FukmaoHArA0rGq-ukw9E3mWIxv2tPbkGhlW3tkyJtyTEYixaM62GQTCYWJ6MliHY1bugT9Mujjz0GBi_3hTDdzv3vC_QQZCtSToUmTHO5kgZGy2HtUKjftfZtF55OvgJBIq1q10XTOvl1FLcHOcIeli_y3U4EUo_ti6ZTmb5K5c1D4lr0V6gtpbaCPxKQQ2XH%2Fvnanet_tong-bi-thu-chu-tich-nuoc-to-lam-phat-bieu-tai-hoi-nghi-thuong-dinh-doanh-nghiep-apec-2026-9163437.jpg.avif&q=75)
-
-苏林总书记、国家主席: 推动APEC真正成为合作、创新与共同繁荣的空间
-
-> 原文出處：[苏林总书记、国家主席出席2026年APEC领导人非正式会议并接任2027年东道主职责](https://zh.vietnamplus.vn/article-post271424.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -566,9 +530,9 @@
 
 在色彩斑斓的古街巷中，灯笼早已成为岘港市会安古城独具魅力的标志性景观。通过2026年会安国际灯笼节，传统材料与创新设计再次碰撞融合，为传统手工艺产品注入新活力，同时进一步传播当地文化价值。
 
-![越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lABjV1Y5GUdsMWcQRDvifsZmPK59VMZo1i6Vk7hO2TRbuwT6JwMA0_AwgKIa3PlMzbHRHLjuqNm_w_6YxxHvr1ibIa3Vc8fBf4BzX7pirnl_MMtXtbGYX9dTE-eWKD3Q2w%2Fphu-nhan-tong-bi-thu-chu-tich-nuoc-va-phu-nhan-tong-thong-azerbaijan-8738.jpg.avif&q=75)
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
 
-越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 > 原文出處：[推进标准化建设 守护会安灯笼传统工艺品牌](https://zh.vietnamplus.vn/article-post272061.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -594,25 +558,11 @@
 
 青板瑶的传统服饰以黑色为主色调，辅以精美的刺绣和丰富多样的纹样，生动展现了当地自然环境与社区生活的文化印记。
 
-![越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lABjV1Y5GUdsMWcQRDvifsZmPK59VMZo1i6Vk7hO2TRbuwT6JwMA0_AwgKIa3PlMzbHRHLjuqNm_w_6YxxHvr1ibIa3Vc8fBf4BzX7pirnl_MMtXtbGYX9dTE-eWKD3Q2w%2Fphu-nhan-tong-bi-thu-chu-tich-nuoc-va-phu-nhan-tong-thong-azerbaijan-8738.jpg.avif&q=75)
+![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
 
-越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 > 原文出處：[越南青板瑶传统服饰的绚丽色彩](https://zh.vietnamplus.vn/article-post271979.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南文化在当代手工艺中焕发新活力
-
-*2026-12-05*
-
-在宁平省群山环绕的自然环境中，艺人裴文字从山羊的形态、习性以及其在崎岖山地间灵活攀行的特点中汲取灵感，秉承“观物取象”的理念进行艺术创作。
-
-![越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lABjV1Y5GUdsMWcQRDvifsZmPK59VMZo1i6Vk7hO2TRbuwT6JwMA0_AwgKIa3PlMzbHRHLjuqNm_w_6YxxHvr1ibIa3Vc8fBf4BzX7pirnl_MMtXtbGYX9dTE-eWKD3Q2w%2Fphu-nhan-tong-bi-thu-chu-tich-nuoc-va-phu-nhan-tong-thong-azerbaijan-8738.jpg.avif&q=75)
-
-越共中央总书记、国家主席夫人与阿塞拜疆总统夫人在河内古街品茶、欣赏歌筹表演
-
-> 原文出處：[越南文化在当代手工艺中焕发新活力](https://zh.vietnamplus.vn/article-post271980.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -677,6 +627,22 @@
 12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
 
 > 原文出處：[超级邮轮搭载数百名国际高端游客探索嘉莱文化](https://zh.vietnamplus.vn/article-post272101.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+
+*2026-12-07*
+
+美国佐治亚大学有一支研究团队，专门从事失踪人员遗骸搜寻、收迁和身份鉴定工作。佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆（Stephen Mihm）教授表示，利用技术搜寻人体遗骸、为越南提供支持的项目正在搭建人与人之间的联系，并产生切实影响。
+
+![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+
+嘉莱省全力筹备2027年APEC高官会议
+
+从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+
+> 原文出處：[美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸](https://zh.vietnamplus.vn/article-post272213.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

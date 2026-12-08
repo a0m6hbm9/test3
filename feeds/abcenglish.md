@@ -1,10 +1,60 @@
-## Suspected Chinese spy arrested in Sydney
+## Man remanded in custody over alleged DV murder in Brisbane CBD
 
-*2026-12-08｜Stephen Dziedzic*
+*2026-12-08｜Hannah Moon*
+
+Lim Pedro Molita is accused of seriously assaulting his partner Charlene Niaring, who later died in hospital. He is also facing a string of other domestic violence offences.
+
+> 原文出處：[Man remanded in custody over alleged DV murder in Brisbane CBD](https://www.abc.net.au/news/2026-12-08/qld-domestic-violence-murder-court/107473796)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: Murderer Robert Crawford appeals his conviction
+
+*2026-12-08｜Talissa Siganto*
+
+Prosecutors successfully proved their case, that the 49-year-old strangled his wife before he manipulated her body and the scene to make it look like a tragic accident.
+
+> 原文出處：[Breaking: Murderer Robert Crawford appeals his conviction](https://www.abc.net.au/news/2026-12-08/qld-robert-crawford-appeals-sentence/107474046)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Ten days after Victoria's election, these seats remain in doubt
+
+*2026-12-08｜Casey Briggs*
+
+The contests in seven seats are either too close or different kinds of contests so there is still doubt as to the eventual winner and Victorians likely won't know until the end of the week.
+
+> 原文出處：[Ten days after Victoria's election, these seats remain in doubt](https://www.abc.net.au/news/2026-12-08/vic-election-seats-in-doubt-latest-results-broadmeadows-essendon/107473336)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Belgian murderer escapes prison in daughter's clothing
+
+*2026-12-08*
+
+Police say Jessica Lancini walked out of the prison posing as her daughter, who was left behind in her place, after exchanging clothes in a private room.
+
+> 原文出處：[Belgian murderer escapes prison in daughter's clothing](https://www.abc.net.au/news/2026-12-08/belgian-woman-escapes-prison-swapped-places-with-daughter/107473710)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## 14yo girl allegedly attacked by group armed with machete and baseball bat
+
+*2026-12-08｜Elsie Lange and Stewart Brash*
+
+Northern Territory Police are investigating an incident in Alice Springs where a group of 12 people allegedly attacked a 14-year-old girl with a machete and a baseball bat, and an alleged retaliatory attack on a "wrongly accused" 16-year-old boy.
+
+> 原文出處：[14yo girl allegedly attacked by group armed with machete and baseball bat](https://www.abc.net.au/news/2026-12-08/nt-machete-attack-on-two-teenagers-in-alice-springs/107473288)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man charged after allegedly hiring private eye as part of Chinese spy plot
+
+*2026-12-08｜Stephen Dziedzic and Olivia Caisley*
 
 AFP sources told the ABC the man was born in China and has been an Australian citizen for at least 10 years.
 
-> 原文出處：[Suspected Chinese spy arrested in Sydney](https://www.abc.net.au/news/2026-12-08/afp-arrests-suspected-chinese-spy-in-sydney/107473820)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Man charged after allegedly hiring private eye as part of Chinese spy plot](https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -68,13 +118,13 @@ The ABC Gives appeal is supporting Foodbank as more people struggle to put food 
 
 
 ---
-## Breaking: Racism inquiry calls for national truth-telling process
+## Racism inquiry calls for national truth-telling process
 
 *2026-12-07｜Kirstie Wellauer and Dana Morse*
 
 The federal inquiry into racism against First Peoples has called for a national truth-telling process, stronger action to combat online hate and rising extremism threats and strategies to address racism in schools, hospitals and media.
 
-> 原文出處：[Breaking: Racism inquiry calls for national truth-telling process](https://www.abc.net.au/news/2026-12-08/racism-inquiry-calls-for-national-truth-telling-process/107473246)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Racism inquiry calls for national truth-telling process](https://www.abc.net.au/news/2026-12-08/racism-inquiry-calls-for-national-truth-telling-process/107473246)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -108,13 +158,13 @@ Tahlia Wilson's WBBL season ended just shy of a remarkable rescue, but Alyssa He
 
 
 ---
-## Jessica Rozen lost her innocence at Bondi. She can't get it back
+## Jessica Rozen lost her 'sense of innocence' at Bondi. She can't get it back
 
 *2026-12-07｜Jessica Kidd and Danuta Kozaki*
 
 A year on from the devastating Bondi terror attack, survivor Jessica Rozen says the trauma is layered with another kind of grief that will never fully go away.
 
-> 原文出處：[Jessica Rozen lost her innocence at Bondi. She can't get it back](https://www.abc.net.au/news/2026-12-08/psychological-trauma-lingers-for-bondi-terror-attack-suvivors/107461104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Jessica Rozen lost her 'sense of innocence' at Bondi. She can't get it back](https://www.abc.net.au/news/2026-12-08/psychological-trauma-lingers-for-bondi-terror-attack-suvivors/107461104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -158,23 +208,23 @@ Victorian producer Bulmer Farms appeared in the Federal Circuit Court charged wi
 
 
 ---
-## Police offer $500k reward for information in Darwin double road fatality
+## Police offer $500k reward for information on Darwin double-fatality
 
 *2026-12-07｜Joseph Hathaway-Wilson*
 
 Northern Territory Police will today announce a $500,000 reward for information that solves a two-year-old hit-and-run cold case in Darwin's northern suburbs.
 
-> 原文出處：[Police offer $500k reward for information in Darwin double road fatality](https://www.abc.net.au/news/2026-12-08/darwin-double-fatal-hit-and-run-500k-reward-announced/107470788)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Police offer $500k reward for information on Darwin double-fatality](https://www.abc.net.au/news/2026-12-08/darwin-double-fatal-hit-and-run-500k-reward-announced/107470788)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## 9yo boy killed, family in hospital after car plunged 50m off NSW cliff
+## Teen escaped fatal crash and climbed Blue Mountains cliff to raise alarm
 
 *2026-12-07*
 
 A nine-year-old boy has died and a four-year-old girl is critical after a car drove off a cliff and down a steep embankment in the NSW Blue Mountains.
 
-> 原文出處：[9yo boy killed, family in hospital after car plunged 50m off NSW cliff](https://www.abc.net.au/news/2026-12-08/blue-mountains-hawkesbury-heights-cliff-crash-9yo-boy-dies/107472766)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Teen escaped fatal crash and climbed Blue Mountains cliff to raise alarm](https://www.abc.net.au/news/2026-12-08/blue-mountains-hawkesbury-heights-cliff-crash-9yo-boy-dies/107472766)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -195,53 +245,3 @@ People seeking family violence help in the regions are often turned away because
 The Reserve Bank is expected to hold rates steady as it meets for the final time this year. Follow the day's events on the ABC News live markets blog.
 
 > 原文出處：[Live: RBA expected to leave interest rates at 18-year high](https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: Australian man arrested on suspicion of spying for China
-
-*2026-12-07｜Joshua Boscaini*
-
-The Australian Federal Police says an Australian citizen has been arrested on suspicion of spying for China. Follow live.
-
-> 原文出處：[Live: Australian man arrested on suspicion of spying for China](https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Live: First stunning photos from NASA's 'next great observatory' released
-
-*2026-12-07｜Rudi Maxwell, Genelle Weule, Jacinta Bowler, and Thomas Morgan*
-
-The refurbished former spy satellite, named after a trailblazing American astronomer, has been taking extraordinarily detailed, wide-angle pictures of the universe since being launched in August. Follow live.
-
-> 原文出處：[Live: First stunning photos from NASA's 'next great observatory' released](https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Melbourne gym targeted in shooting
-
-*2026-12-07*
-
-Police say a gym at Altona was extensively damaged when multiple shots were fired into the building overnight.
-
-> 原文出處：[Melbourne gym targeted in shooting](https://www.abc.net.au/news/2026-12-08/vic-altona-gym-shooting/107472830)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Experts warn tragedy inevitable without mental health overhaul
-
-*2026-12-07｜Sara Tomevska*
-
-Leading psychiatrists, advocates and Australians with psychotic illness are calling on the federal government to urgently prioritise complex mental health care, or risk tragedy.
-
-> 原文出處：[Experts warn tragedy inevitable without mental health overhaul](https://www.abc.net.au/news/2026-12-08/calls-for-urgent-mental-health-overhaul/107471424)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Inside Zelenskyy's London briefing, he had a stark warning for Britain
-
-*2026-12-07｜Kathryn Diss and Thomas Morgan*
-
-In an exclusive Chatham House interview with just a handful of the world's media in the room, Ukrainian President Volodymyr Zelenskyy appealed for the United States to increase pressure on Russia to end its war — and had a stark warning for Britain.
-
-> 原文出處：[Inside Zelenskyy's London briefing, he had a stark warning for Britain](https://www.abc.net.au/news/2026-12-08/zelenskyy-warns-uk-russian-threat/107472668)｜授權：版權屬澳洲廣播公司（ABC）及公眾

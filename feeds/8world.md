@@ -484,6 +484,134 @@ To reduce the risk of overseas energy supply disruptions, Singapore unveiled a f
 
 
 ---
+## 中国厨师伤重逝世同天 纽约地铁再有男子被刺身亡
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fnew_york.jpg%3Fitok%3Dx6MllAiI&q=75)
+
+纽约公共交通系统今年以来发生的10起凶杀案。（图：纽约邮报）
+
+42岁中国籍厨师梁杰财在美国纽约地铁遭围殴不治身亡 。就在他逝世当天，一名37岁美国男子在地铁上与另一名乘客因座位发生争执，在与妻子准备下车时遭对方连刺两刀，送院后不治。
+
+这是纽约公共交通系统今年以来发生的第十起凶杀案。
+
+美国媒体《纽约邮报》引述执法消息人士报道，这起袭击发生于上星期五（4日）下午4点左右，地点在曼哈顿第59街-哥伦布圆环站（Columbus Circle station）北向列车。
+
+报道称，死者迈克尔·布朗（Michael Brown）当时和妻子在列车上，布朗随后与另一名乘客因座位发生口角。
+
+而当两人准备从地铁站下车时，对方突然拔刀对布朗连刺两刀，随后逃离现场。
+
+监控画面显示，布朗受伤后抓着扶手，踉跄地走上楼梯来到街面，妻子陪在他身边。他被紧急送院，过后宣告不治。
+
+警方说，嫌疑人约19岁，留着辫发、身穿黑衣。当时与他同行的还有一名身穿米色外套、年龄约20多岁的女子。
+
+在布朗遇刺当天， 早前在布鲁克林一座地铁站遭三个青少年围殴的42岁中国籍厨师梁杰财也伤重不治 。
+
+梁杰财于11月25日下班回家途中在地铁遇袭，导致颅骨骨折及脑出血，送院后于上星期五（4日）伤重不治。
+
+他遇袭后陷入昏迷，靠设备维持生命超过一星期。
+
+报道指出，纽约公共交通系统今年以来的重大罪案同比增加近4%。
+
+![华裔厨师遇袭身亡 特朗普同意助家属取得赴美签证](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2307850749.jpg%3Fitok%3DXyCLeNSm&q=75)
+
+![纽约地铁上遭少年围殴 华裔厨师昏迷九天后不治](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Funtitled.jpg%3Fitok%3DsJMMR7tr&q=75)
+
+> 原文出處：[中国厨师伤重逝世同天 纽约地铁再有男子被刺身亡](https://www.8world.com/world/spat-over-subway-seat-sparked-fatal-nyc-stabbing-3363236)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 黑客盗文件勒索逾1亿元 雀巢展开调查
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F16%2F000_78ux7g4.jpg%3Fitok%3DYgJtgpjj&q=75)
+
+雀巢疑似发生网络安全事件，已展开调查，并称业务照常运作。
+
+雀巢发现迹象后委托外部专家评估，表示将按调查进展采取适当措施。
+
+黑客组织Emperador声称窃取约36万个文件、51GB数据，并索要8000万美元赎金。
+
+Hackers steal files, demand over US$80 million from Nestle; company launches probe
+
+Nestle is investigating a suspected cyber security incident and said business operations remain normal. After detecting signs of a possible breach, it engaged external experts to carry out an assessment and said it will take appropriate measures as the investigation progresses. The hacker group Emperador claimed to have stolen about 360,000 files and 51GB of data, and demanded a ransom of US$80 million.
+
+全球最大的包装食品公司雀巢（Nestle）疑似发生网络安全事件，公司已展开调查，并表示业务照常运作。
+
+公司说，在发现网安事件迹象后，立即委托外部专家评估情况。调查工作还在进行中，公司会根据调查进展，采取适当措施。
+
+根据网安监测网站FrenchBreaches和Cyberattaque.org，黑客组织Emperador前天（6日）声称，窃取了雀巢约36万个文件、共51吉字节（Gigabyte）的数据。
+
+组织威胁，如果雀巢不以加密货币比特币（Bitcoin）或门罗币（Monero）支付8000万美元的赎金，就会在这个月26日左右，公开这些数据。
+
+> 原文出處：[黑客盗文件勒索逾1亿元 雀巢展开调查](https://www.8world.com/world/nestle-3363231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 特朗普警告若政府停摆 将撤军削减援乌资金
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fap26341731115617.jpg%3Fitok%3DKgt5FOyk&q=75)
+
+特朗普警告，若联邦政府停摆，美国将从亚洲、欧洲等地撤走驻军。
+
+他称停摆也将使美国无法继续对外援助，包括削减对乌克兰资助。
+
+美国临时拨款11日到期，两党正赶在期限前谈判避免停摆。
+
+Donald Trump warns of troop withdrawals, less Ukraine funding if government shuts down
+
+Donald Trump warned that if the federal government shuts down, the United States will withdraw troops stationed in Asia, Europe and elsewhere. He said a shutdown would also leave the US unable to continue foreign aid, including cuts to funding for Ukraine. Temporary US government funding expires on the 11th, and both parties are negotiating ahead of the deadline to avoid a shutdown.
+
+美国总统特朗普警告，如果联邦政府停摆，美国将从亚洲和欧洲撤走驻军，并进一步削减对乌克兰的资助。
+
+特朗普在自家社交平台发文说，如果民主党迫使政府停摆，美国将被迫从亚洲、欧洲包括乌克兰和北大西洋公约组织盟国、以及非洲和其他地区撤走美军。
+
+此外，美国也将无法继续对外提供任何援助，包括对乌克兰的援助，也无法向入境美国的非法移民发放救助金。
+
+他说，在来自索马里的非法移民群体中，多达98%依靠纳税人资助的社会福利维生。
+
+特朗普在另一则帖文中批评，国会愿意向乌克兰提供无限量的资金、弹药和全球最先进的武器，却拒绝通过他要求的庞大军费预算，做法实在讽刺。
+
+美国联邦政府的临时拨款星期五（11日）到期。共和、民主两党正设法在期限前达成协议，避免联邦政府停摆。
+
+> 原文出處：[特朗普警告若政府停摆 将撤军削减援乌资金](https://www.8world.com/world/donald-trump-3363221)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 英伟达总法律顾问：审核超速国际时没发现异常
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-02t140059z_310974290_rc2pzoad7nqd_rtrmadp_3_nvidia-ceo-lawyer.jpg%3Fitok%3DkZbwBvDy&q=75)
+
+英伟达（NVIDIA）总法律顾问蒂姆·泰特。（图：路透社）
+
+晶片巨头英伟达的总法律顾问泰特（Tim Teter）表示，公司在审核总部设在新加坡的云计算服务公司超速国际（Megaspeed）是否适合成为客户时，对方缺乏营收和股权结构的情况，并未引起公司高管的担忧。
+
+泰特上星期接受众议院中国问题特设委员会和外交事务委员会的闭门质询。两个委员会昨天（7日）公布长达183页的问询记录。
+
+泰特向委员会解释，对超速国际的尽职调查没有发现任何危险信号，因此公司在2023年将超速国际纳入客户名单。
+
+泰特也对公司没有追踪售出晶片的做法辩护，并将公司销售晶片的情况，同丰田汽车生产的车辆最终落入活跃于中东和非洲的恐怖组织伊斯兰国手中，相提并论。
+
+根据问询记录，泰特在超速国际拒绝让英伟达进入位于马来西亚的设施进行合规检查后，指示将超速国际列入英伟达的禁售名单，并随即通知首席执行官黄仁勋。不过，英伟达没有将这项决定告知美国政府。
+
+当被问及是否知道超速国际把英伟达晶片转运到中国时，泰特回应说，他至今都不清楚此事，没有人对晶片被转运一事提出质疑。
+
+![美国司法部长：无证据显示黄仁勋或英伟达犯罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F1796622322-image.jpg%3Fitok%3DT56mOoQF&q=75)
+
+![涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
+
+![美司法部长：无证据指英伟达或黄仁勋涉刑事罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-03t173906z_1813827766_rc2h0pa2koty_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3Deu3tNOmJ&q=75)
+
+> 原文出處：[英伟达总法律顾问：审核超速国际时没发现异常](https://www.8world.com/world/nvidia-jensen-huang-3363216)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 伊朗冲突让美国家庭承担额外开销 每户超过3000元
 
 *2026-12-08*
@@ -492,16 +620,6 @@ To reduce the risk of overseas energy supply disruptions, Singapore unveiled a f
 
 伊朗首都德黑兰（Tehran）的街道上绘有美国国旗图案。照片摄于2026年12月7日。（图：路透社）
 
-经济师估计，伊朗冲突使美国家庭平均额外承担2340美元开销，比两个月前估计多340美元。
-
-穆迪分析首席经济师赞迪称，自2月底冲突爆发以来，能源成本涨近三成，利率和军费开支也上升；估算仍属保守。
-
-生活费上涨令许多消费者尤其低收入家庭缩减开支，零售商被迫压低价格并加大促销。
-
-Iran conflict adds more than US$3,000 to burden on US households
-
-Economists estimate that the Iran conflict has added an average of US$2,340 in extra costs for US households, US$340 more than estimated two months ago. Moody's Analytics chief economist Mark Zandi said energy costs have risen by nearly 30 per cent since the conflict broke out in late February, while interest rates and military spending have also increased; he said the estimate remains conservative. Rising living costs have forced many consumers, especially lower-income households, to cut spending, while retailers have been compelled to lower prices and step up promotions.
-
 经济师估计，伊朗冲突使美国家庭平均承担2340美元（约3040新元）的额外开销，比两个月前估计的多出340美元（约442新元）。
 
 根据穆迪分析（Moody's Analytics）首席经济师赞迪（Mark Zandi）在职场社交平台领英（LinkedIn）分享的最新估算，自今年2月底冲突爆发以来，能源成本上涨了近三成，利率也上升，军费开支也增加。
@@ -509,6 +627,14 @@ Economists estimate that the Iran conflict has added an average of US$2,340 in e
 许多消费者，尤其是低收入家庭，都因为冲突推高生活费，而缩减开支，进而迫使零售商压低价格，加大促销力度。
 
 零售商克罗格（Kroger）和达乐公司（Dollar General）上星期都强调，需要维持低价。克罗格首席执行官福兰（Greg Foran）预计，美国明年的通货膨胀将进一步加剧，和沃尔玛高管上月初发表的看法类似。
+
+更多相关报道，请浏览 《美以空袭伊朗》专页 。
+
+![对美以联手打击伊朗持开放态度 艾森科特驳斥阻挠行动指控](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_084019.png%3Fitok%3D4w_Z3WT5&q=75)
+
+![美军：霍峡坠毁F-16遭同袍锁定为攻击目标](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F063_2284681737.jpg%3Fitok%3D5l7jVebO&q=75)
+
+![沙特联军空袭也门多省 胡塞武装称至少八死十伤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F1796555747-image.jpg%3Fitok%3DZWfd3-Fa&q=75)
 
 > 原文出處：[伊朗冲突让美国家庭承担额外开销 每户超过3000元](https://www.8world.com/world/iran-3363196)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -606,7 +732,7 @@ Nvidia, Microsoft and OpenAI will form an alliance to promote compatibility amon
 
 
 ---
-## 涉打死华裔厨师 纽约两少年改控谋杀
+## 涉打死华裔厨师 纽约两青少年改控谋杀
 
 *2026-12-08*
 
@@ -632,7 +758,7 @@ Nvidia, Microsoft and OpenAI will form an alliance to promote compatibility amon
 
 事件引起纽约亚裔社区的愤怒，数以千计的人上星期六（5日）上街游行，要求为梁杰财伸张正义。
 
-> 原文出處：[涉打死华裔厨师 纽约两少年改控谋杀](https://www.8world.com/world/new-york-murder-3363176)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[涉打死华裔厨师 纽约两青少年改控谋杀](https://www.8world.com/world/new-york-murder-3363176)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -753,132 +879,6 @@ Tesla and SpaceX have ended merger talks after failing to reach agreement on ter
 这项制度取代了过去的临时保护通知（Protection Notices）。旧制度下，临时保护通知只在法官聆讯正式家庭暴力保护令申请之前有效；新制度则允许警方在现场直接发出保护指示，有效期长达一年，而且无须经过法庭监督。
 
 > 原文出處：[澳洲男子涉当街施暴打死女友 驾车逃跑撞伤女司机](https://www.8world.com/world/brisbane-man-charged-murder-partner-domestic-violence-order-3363001)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 对美以联手打击伊朗持开放态度 艾森科特驳斥阻挠行动指控
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_084019.png%3Fitok%3DK2lnU9cI&q=75)
-
-以色列总理候选人艾森科特。（图：路透社）
-
-以色列总理候选人艾森科特所属政党称，他对以美联合攻击伊朗持开放态度。
-
-正直党驳斥看守国防部长卡茨指他加快组阁是为阻止对伊军事行动的说法，称卡茨撒谎。
-
-伊朗外交部重申，无论以色列由谁领导，对伊朗都没有区别。
-
-Open to joint US-Israeli strike on Iran, Eisenkot rejects claims he obstructed action
-
-The party of Israeli prime ministerial candidate Eisenkot said he is open to a joint Israeli-US strike on Iran. It rejected caretaker Minister for Defence Katz's claim that he was speeding up coalition talks to block military action against Iran, saying Katz was lying. Iran's MFA reiterated that it makes no difference to Iran who leads Israel.
-
-以色列总理候选人艾森科特（Gadi Eisenkot）所属政党表示，艾森科特对以色列和美国联合攻击伊朗持开放态度，并驳斥看守政府指控他加快组阁，是为了阻止新一轮对伊军事行动的说法。
-
-较早前，艾森科特宣布，，以取代长期执政的总理内坦亚胡。
-
-以色列看守国防部长卡茨（Israel Katz）在社交平台X发文指责艾森科特急于宣布组阁成功，是因为艾森科特担心，如果以色列攻击伊朗，支持他组阁的阿拉伯裔国会议员可能撤回支持。
-
-艾森科特所属政党正直党随即发表声明，指责卡茨撒谎。声明强调，艾森科特已告诉内坦亚胡，他将支持以色列和美国联合对伊朗采取军事行动。
-
-另一方面，伊朗外交部重申，无论以色列由谁领导，对伊朗来说，都不会有任何区别。
-
-> 原文出處：[对美以联手打击伊朗持开放态度 艾森科特驳斥阻挠行动指控](https://www.8world.com/world/israels-eisenkot-open-to-attacking-iran-party-says-3362936)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 伊朗外长后天访伊拉克 将会晤巴格达与库尔德自治区高官
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_174420.png%3Fitok%3DzHpru1vW&q=75)
-
-伊朗外长阿拉格齐9日将访问伊拉克，会晤巴格达中央政府和库尔德自治区高级官员。
-
-访问正值美国施压伊拉克限制同伊朗贸易，并要求关闭大部分伊朗边境口岸。
-
-伊拉克外长警告关口岸或损害经济；伊朗称美国压力不应影响两国关系。
-
-Iranian foreign minister to visit Iraq on Oct 9, meet senior officials in Baghdad and Kurdistan region
-
-Iranian Foreign Minister Araghchi will visit Iraq on Oct 9 and meet senior officials from the central government in Baghdad and the Kurdistan region. The visit comes as the United States pressures Iraq to curb trade with Iran and calls for most border crossings with Iran to be closed. Iraq's foreign minister has warned that shutting the crossings could harm the economy, while Iran said US pressure should not affect ties between the two countries.
-
-伊朗外交部长阿拉格齐（Abbas Araqchi）将在后天（9日）访问伊拉克，同巴格达中央政府和库尔德自治区高级官员举行会谈。
-
-《路透社》报道，伊朗外交部发言人巴加埃（Esmaeil Baghaei）表示，阿拉格齐将在明天（8日）前往阿拉伯联合酋长国首都阿布扎比，出席国际水资源会议，随后在星期三访问伊拉克。
-
-阿拉格齐的访问正值美国向伊拉克政府施压，要求限制与伊朗的贸易往来之际。
-
-伊拉克外长侯赛因（Fuad Hussein）上个月透露，美国已要求巴格达关闭同伊朗之间的大部分边境口岸，只保留两个口岸开放。
-
-侯赛因警告，关闭这些边境口岸可能对伊拉克经济造成损害。
-
-伊朗方面则表示，美国对伊拉克施加的压力，不应影响两个邻国之间的双边关系。
-
-> 原文出處：[伊朗外长后天访伊拉克 将会晤巴格达与库尔德自治区高官](https://www.8world.com/world/iran-foreign-minister-to-visit-iraq-on-wednesday-3362806)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 韩国：美国大幅解除与韩共享部分朝鲜情报限制
-
-*2026-12-07*
-
-韩国表示，美国当局在很大程度上解除了跟韩方共享部分朝鲜相关情报的限制。《韩国联合通讯社》报道，韩国总统府青瓦台一名高级官员今天（7日）回应媒体询问时，否认美方解除涉朝情报共享的限制，同韩国更换所谓“自主派”外交和安全事务负责人有关。官员强调，这是韩美双方保持战略沟通的结果。所谓的“自主派”奉行以韩朝关系为重心，确立外交与安全路线的原则。“同盟派”则主张以韩美同盟为基础，树立外交路线。韩国总统李在明上个月23日宣布改组内阁。被视为是“自主派”代表人物的统一部长郑东泳和国家情报院院长李锺奭双双被撤换，引起关注。报道指，美方曾多次就郑东泳、李锺奭等人负责外交与安全事务，向韩方表达不满。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F20%2F2026-10-20_16h39_27.png%3Fitok%3DLIBCrtJX&q=75)
-
-韩国表示，美国在很大程度上解除部分涉朝情报对韩共享限制。
-
-青瓦台官员否认此举同韩国撤换“自主派”外交安全负责人有关，称是韩美战略沟通结果。
-
-韩国总统李在明上月23日改组内阁，撤换统一部长郑东泳和国情院院长李锺奭；美方据报曾对相关人事表达不满。
-
-South Korea says US has largely lifted curbs on sharing some North Korea intelligence
-
-South Korea said the United States has largely lifted restrictions on sharing with Seoul some intelligence related to North Korea. A Cheong Wa Dae official denied that the move was linked to South Korea replacing foreign and security officials seen as part of the “autonomy camp”, saying it was the result of strategic communication between Seoul and Washington. South Korean President Lee Jae Myung reshuffled the Cabinet on the 23rd of last month, replacing Unification Minister Chung Dong-young and National Intelligence Service chief Lee Jong-seok; the US side was reportedly unhappy with the personnel changes.
-
-韩国表示，美国当局在很大程度上解除了跟韩方共享部分朝鲜相关情报的限制。
-
-《韩国联合通讯社》报道，韩国总统府青瓦台一名高级官员今天（7日）回应媒体询问时，否认美方解除涉朝情报共享的限制，同韩国更换所谓“自主派”外交和安全事务负责人有关。官员强调，这是韩美双方保持战略沟通的结果。
-
-所谓的“自主派”奉行以韩朝关系为重心，确立外交与安全路线的原则。“同盟派”则主张以韩美同盟为基础，树立外交路线。
-
-韩国总统李在明上个月23日宣布改组内阁。被视为是“自主派”代表人物的统一部长郑东泳和国家情报院院长李锺奭双双被撤换，引起关注。
-
-报道指，美方曾多次就郑东泳、李锺奭等人负责外交与安全事务，向韩方表达不满。
-
-> 原文出處：[韩国：美国大幅解除与韩共享部分朝鲜情报限制](https://www.8world.com/world/south-korea-says-us-intelligence-sharing-restrictions-largely-lifted-3362776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 【一文看懂】歧视新加坡人言论惹议 韩俊镐还能当韩国部长吗？
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_170302.png%3Fitok%3DX1XcVA_J&q=75)
-
-韩国行政安全部长提名人韩俊镐15年前发表涉及新加坡种族歧视的言论，近日被韩国媒体翻出，引发国际舆论关注。尽管他已公开道歉，韩国在野党仍质疑他是否适合出任负责促进多元文化社会融合的部长职务。 韩俊镐当年究竟说了什么？这场风波为何影响他的部长提名？韩国总统是否仍能任命他？《8视界新闻网》带你一文看懂。
-
-《韩国先驱报》报道，有关争议言论源自韩国文化广播公司（MBC）官方网站博客2011年刊登的一篇访问。当时，韩俊镐仍在该电视台担任主播。 韩俊镐（Han Jun-ho）曾到新加坡考察，并在回国后撰写书籍，探讨新加坡政府如何通过公共行政服务，包括住房及环境卫生政策，照顾居民的日常生活。 不过，他在赞扬新加坡政府行政效率的同时， 却发表带有种族歧视色彩的言论 ，甚至形容新加坡华族、马来族和印度族等三大族群是“世界上最肮脏的种族”。 根据新加坡2020年人口普查数据，华族占我国居民人口的74.3%，马来族占13.5%，印度族则占9%。 韩俊镐在谈及新加坡政府如何通过有效政策推动经济发展时，也发表贬低新加坡人智力的言论。 “新加坡人并没有那么聪明，在那里读书的韩国人更聪明。” 他当时也质疑，为何韩国比新加坡贫穷，以及新加坡这样一个小国，在他认为人才不多的情况下，仍能取得如此发展。 这篇访问在相隔15年后，于上星期五（4日）被韩国媒体重新翻出。截至昨天（6日）早上，原文仍可在MBC的博客上查阅，内容并未修改。 韩俊镐上星期五已就有关言论公开道歉 ，表示自己当年在受访时用词欠妥。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_152633.png%3Fitok%3DCcHMZlCn&q=75)
-
-韩国行政安全部长提名人韩俊镐（Han Jun-ho）公开道歉。（图：朝鲜日报）
-
-韩俊镐的言论曝光后，迅速引起国际媒体关注。 不少网民批评韩俊镐根据种族和国籍对他人作出笼统评价，也有人对一名获提名担任韩国政府高级官员的人士曾发表这类言论表示担忧。 有网也留言指出，不能以国籍判断一个人的智力，也不应该以偏概全，贬低整个国家的人民。 不过，也有网民认为，有关言论毕竟是在15年前发表，评估韩俊镐目前的观点时，也应该考虑他此后的行为，以及道歉是否真诚。
-
-韩俊镐获提名领导的韩国行政安全部，除了负责地方行政、灾害管理及公共安全事务，也协助地方政府为外籍居民提供支援，促进他们融入韩国社会。 因此，韩国在野党议员质疑，韩俊镐过去发表的言论，是否与该部门的职责相符。 韩国改革新党国会议员李俊锡指出，对于负责促进多元文化社会融合的行政安全部长而言，平等尊重所有人是一项基本要求。 他质疑，为何应该任命一名曾违背这一基本原则的人士，并认为韩俊镐是否具备足够的专业知识和能力，仍有待审视。 韩国最大在野党国民力量党议员罗卿瑗也担忧，一旦韩俊镐获任命，有关争议可能引发外交摩擦。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_114957.png%3Fitok%3Dz3w7-1s-&q=75)
-
-韩国行政安全部长提名人韩俊镐（Han Jun-ho）。（图：News1）
-
-除了涉及新加坡的种族歧视言论，韩俊镐的学历和工作经历也受到质疑。 其中，他被指未披露自己曾从一所两年制专科学校毕业，之后于1997年转入延世大学原州校区就读的经历。 此外，他过去对自身经济困难、就业经历、智商及是否为高智商人士组织门萨（Mensa）会员的描述，也被发现存在不一致之处。 韩俊镐的人事听证会筹备团队已就资料遗漏及不准确之处道歉，并解释有关问题源于对资料申报要求的误解，以及记忆有误。 国民力量党星期六（5日）表示，正准备对韩俊镐提出刑事控告。不过，执政党共同民主党否认他蓄意造假。
-
-根据韩国的部长任命制度，与国务总理的任命必须获得国会同意不同，内阁部长的任命无须获得国会批准。 虽然韩俊镐必须接受国会人事听证会的审查，但即使国会议员认为他不适合担任有关职务，韩国总统李在明仍有权任命他。 接下来的人事听证会，将让国会议员有机会进一步审视韩俊镐对种族平等的看法，以及他计划如何应对韩国社会日益多元化所带来的挑战。 不过，韩俊镐最终能否出任行政安全部长，决定权仍掌握在李在明手中。
-
-> 原文出處：[【一文看懂】歧视新加坡人言论惹议 韩俊镐还能当韩国部长吗？](https://www.8world.com/world/racist-remarks-on-singapore-whats-at-stake-for-han-jun-ho-nomination-3362771)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1708,6 +1708,122 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 
 ---
+## 金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+*2026-12-08*
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
+
+3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_movies_84th-golden-globe-nominations-jeon-do-yeon-makes-history.jpeg%3Fitok%3DPt0uhrNU&q=75)
+
+Golden Globe nominations out: Jeon Do-yeon becomes first Korean actor nominated for Best Actress, Drama
+
+The nominations for the 84th Golden Globe Awards have been announced, with Jeon Do-yeon in the running for Best Actress in a Motion Picture, Drama for “If Love Has a Tomorrow”, making her the first Korean actor to be nominated in that category; “If Love Has a Tomorrow” received four nominations in total. Christopher Nolan’s “The Odyssey” picked up nine nominations, making it this year’s most nominated film and setting a personal record for the most nominations for a single film by the director; Anne Hathaway is up for Best Supporting Actress in a Motion Picture for the film. Zendaya received nominations for leading actress in the film and television categories for “The Drama” and “Euphoria” respectively; Taylor Swift was nominated for Best Original Song for the end-credits track of “Toy Story 5”, while “Black Ball” and “Open Invitation” received seven nominations each.
+
+第84届金球奖入围名单出炉，全道嬿凭《假如爱有如果》角逐“最佳剧情片女主角”，成为首位获该奖项提名的韩国演员；《假如爱有如果》共入围4项。
+
+Christopher Nolan执导的“The Odyssey”拿下9项提名，成今年提名最多电影，也刷新他个人单片入围纪录；Anne Hathaway凭该片竞逐“最佳电影女配角”。
+
+Zendaya分别以“The Drama”和“Euphoria”入围电影、电视类女主角；Taylor Swift凭“Toy Story 5”片尾曲获“最佳原创歌曲”提名，“Black Ball”和“Open Invitation”各得7项提名。
+
+（综合讯）第84届金球奖（Golden Globe Awards）入围名单昨天（7日）公布。韩国影后全道嬿凭导演李沧东执导的《假如爱有如果》入围“最佳剧情片女主角”，成为首位获得金球奖该奖项提名的韩国演员，创下历史纪录。《假》共获4项提名。
+
+Anne Hathaway凭“The Odyssey”角逐“最佳电影女配角”。由Christopher Nolan执导的“The Odyssey”，以9项提名成为本届最大赢家，也创下其个人金球奖生涯单片最高提名纪录。
+
+Zendaya凭“The Drama”入围“电影音乐及喜剧类最佳女主角”，并凭电视剧“Euphoria”入围“电视剧情类最佳女主角”。
+
+Taylor Swift则凭“Toy Story 5”片尾曲入围“最佳原创歌曲”。
+
+“Black Ball”和“Open Invitation”则各获得7项提名。
+
+84th Golden Globe Awards
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[金球奖入围名单揭晓！影后全道嬿创韩国演员纪录](https://www.8world.com/movies-shows/84th-golden-globe-nominations-jeon-do-yeon-makes-history-3363226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+*2026-12-08*
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
+
+3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_diana-yang-words-sparked-a-fight-between-bobby-chen-and-chyi-chin.jpeg%3Fitok%3DEj6t1m6B&q=75)
+
+One remark by Diana Yang led Bobby Chen and Chyi Chin to fight in a restaurant
+
+In an interview, Bobby Chen recalled that before his debut, he had produced albums including Diana Yang's Glass Heart and Chyi Chin's Wolf, and also spoke for the first time about the inside story behind his early conflict with Chyi Chin. Back then, Yang thanked Chyi Chin on a programme as the “producer” of Glass Heart, without mentioning Bobby Chen, who had actually overseen the production, leaving him feeling deeply slighted. Bobby Chen later brought up the matter while drinking with Chyi Chin, and the argument escalated into a physical fight at a restaurant before Chen Hsiao-hsia stepped in to break it up; after years of not speaking, the two publicly reconciled because of arrangements made by a Hunan TV programme, and still keep in touch occasionally now.
+
+陈升受访回忆出道前曾制作杨林《玻璃心》、齐秦《狼》等专辑，也首度谈及自己与齐秦早年的冲突内幕。
+
+当年杨林在节目中感谢齐秦是《玻璃心》“制作老师”，未提真正操刀制作的陈升，让陈升深感受冷落。
+
+陈升后来与齐秦喝酒谈及此事，两人在餐厅争执升级并动手，最终由陈小霞劝开；双方冷战多年后，因湖南卫视节目安排公开和解，如今偶尔仍有联系。
+
+（综合讯）陈升近日接受访问，回忆出道当歌手前曾担任杨林《玻璃心》、齐秦《狼》等专辑制作人的往事，也揭开了他与齐秦曾在餐厅大打出手的内幕。
+
+虽然轰动一时的《玻》是齐秦的词曲创作，当年杨林上电视节目时，却公开感谢齐秦是她最感激的“制作老师”，却没有提到真正负责《玻》制作的陈升。
+
+陈升当时刚好在母亲面前夸耀自己的制作成果，看到节目后顿时觉得受到冷落，甚至气得哭了，心里有种被兄弟出卖的感觉。
+
+后来齐秦约陈升喝酒，两人谈起此事发生争执。陈升当面质问齐秦：“兄弟是这样当的？”齐秦也不甘示弱，两人一言不合便动手互殴，打到鼻子流血、餐厅玻璃瓶碎落一地，最后靠陈小霞出面劝架才平息。
+
+事后两人冷战多年，直到多年后齐秦邀请陈升上湖南卫视节目，安排机会公开和解，两人才重新找回昔日兄弟情谊。
+
+两人如今偶尔仍有联系，也回到了从前的感觉。 觉。
+
+66岁陈升传乌龙死讯！恬娃紧急撤回悼念文
+
+![66岁陈升传乌龙死讯！恬娃紧急撤回悼念文](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F07%2F20250307_ent_bobby-chen_01.jpg%3Fitok%3DKUnOU6Q-&q=75)
+
+经典金曲陪你跨年，齐秦、林峯、光良滨海湾金沙接力开唱！
+
+![经典金曲陪你跨年，齐秦、林峯、光良滨海湾金沙接力开唱！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F20261116_ent_mbs_concert_01.jpg%3Fitok%3DuHZzgtmp&q=75)
+
+与齐秦分手后单身至今！王祖贤坦言：情债已经还完
+
+![与齐秦分手后单身至今！王祖贤坦言：情债已经还完](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ent_joey-wong.jpg%3Fitok%3DkuHRfNUa&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[因为杨林的一句话，陈升和齐秦在餐厅打起来了！](https://www.8world.com/e-news/diana-yang-words-sparked-a-fight-between-bobby-chen-and-chyi-chin-3363211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 在一个数码时代，我们还需要圣诞老人吗？
 
 *2026-12-07*
@@ -1950,6 +2066,56 @@ B. 算了，没带就没带吧！反正没有十万火急的大事，既来之�
 
 
 ---
+## Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+一首是1974年的华语电影主题曲，一首是2026年岁末推出的英语原创圣诞歌；语言、曲风与背景截然不同，前奏却意外“撞了个正着”！
+
+本地知名DJ Jean Danker近日推出温馨欢快的圣诞单曲 “What Is A Merry Christmas” ，没想到有资深乐迷一听前奏便直呼“耳熟”——开头最初两个小节的编曲，竟和凤飞飞1974年演唱的电影同名主题曲《半山飘雨半山晴》如出一辙！
+
+两首八竿子打不着的作品跨越半世纪隔空交会，并非刻意致敬，而是制作团队事前根本没听过凤飞飞这首歌。面对这份意外的音乐缘分，作曲人曲班长和编曲人林思彤和vibes分享了幕后趣事。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_music_jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-moviue-classic_02.png%3Fitok%3D8ecVlmGe&q=75)
+
+（左起）Jean Danker、林思彤和曲班长。（图：曲班长提供）
+
+听说两首歌“撞前奏”后，作曲人曲班长特地找来《半》一探究竟。他笑言，自己之前从未听过这首歌，但听到前奏第一、二小节时确实吓了一跳，直呼奇妙！
+
+在他看来，新歌前奏一响起，当代听众就能秒懂其中的圣诞氛围，没想到这股浓浓的佳节感，早在半个多世纪前就已出现在一首描写晴雨的华语流行曲中。
+
+曲班长对“What Is A Merry Christmas”的编曲赞不绝口。他透露，当初收到林思彤交来的编曲初稿时，不仅零修改直接过关，成品甚至比预期更理想，完美烘托出圣诞气息，让团队迅速拍板进棚录音。
+
+相比于曲班长的惊讶，被指“撞前奏”的编曲人林思彤坦言制作前确实没听过《半》，不存在模仿之说。在流行音乐中，经典的和弦走向、旋律组合与节奏形态，本就容易让不同世代的音乐人在毫无预谋的情况下不约而同地使用。“如果新歌能勾起听众对50多年前的音乐回忆，反而证明了音乐的迷人与趣味。”
+
+在林思彤眼中，时代、审美与制作技术虽然不断演变，但音乐作为共通语言，某些旋律带给人的感动不会随时间褪色，反而能跨越年代引发共鸣。
+
+至于“What Is A Merry Christmas”的编曲灵感，林思彤揭秘，曲班长最初提供了两首圣诞神曲让它参考——一首是Mariah Carey的“All I Want for Christmas Is You”，另一首则是英国乐团Wizzard的“I Wish It Could Be Christmas Everyday”。
+
+不过她强调，这两首歌仅作为氛围参考，而非编曲蓝本。团队希望在热闹之外，营造出更温暖、令人心情愉悦的幸福感，因此从乐器配置、和声到节奏层次，全都围绕旋律本身与Jean Danker的声线特质量身打造。“编曲始终是为歌曲服务，把作品原本的情感放大，听众才能感受到温度。”
+
+短短两个小节的相似，虽不代表两首歌有任何创作关联，却成功让新旧乐迷有了共同话题，也让年轻听众有机会重新认识凤飞飞的经典。
+
+今年圣诞节，当“What Is A Merry Christmas”的前奏响起时，大家不妨也顺道点开《半山飘雨半山晴》对比一番。一首唱圣诞，一首唱风雨，这份不期而遇的缘分，不正是乐坛提前送来的最佳圣诞彩蛋吗？
+
+![CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DmV40wVS8&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！](https://www.8world.com/music/jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-3362461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 玄彬、孙艺真东京约会被偶遇，夫妻真实日常藏不住！
 
 *2026-12-07*
@@ -2017,96 +2183,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[玄彬、孙艺真东京约会被偶遇，夫妻真实日常藏不住！](https://www.8world.com/jk-zone/hyun-bin-son-yejin-3362746)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-一首是1974年的华语电影主题曲，一首是2026年岁末推出的英语原创圣诞歌；语言、曲风与背景截然不同，前奏却意外“撞了个正着”！
-
-本地知名DJ Jean Danker近日推出温馨欢快的圣诞单曲 “What Is A Merry Christmas” ，没想到有资深乐迷一听前奏便直呼“耳熟”——开头最初两个小节的编曲，竟和凤飞飞1974年演唱的电影同名主题曲《半山飘雨半山晴》如出一辙！
-
-两首八竿子打不着的作品跨越半世纪隔空交会，并非刻意致敬，而是制作团队事前根本没听过凤飞飞这首歌。面对这份意外的音乐缘分，作曲人曲班长和编曲人林思彤和vibes分享了幕后趣事。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_music_jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-moviue-classic_02.png%3Fitok%3D8ecVlmGe&q=75)
-
-（左起）Jean Danker、林思彤和曲班长。（图：曲班长提供）
-
-听说两首歌“撞前奏”后，作曲人曲班长特地找来《半》一探究竟。他笑言，自己之前从未听过这首歌，但听到前奏第一、二小节时确实吓了一跳，直呼奇妙！
-
-在他看来，新歌前奏一响起，当代听众就能秒懂其中的圣诞氛围，没想到这股浓浓的佳节感，早在半个多世纪前就已出现在一首描写晴雨的华语流行曲中。
-
-曲班长对“What Is A Merry Christmas”的编曲赞不绝口。他透露，当初收到林思彤交来的编曲初稿时，不仅零修改直接过关，成品甚至比预期更理想，完美烘托出圣诞气息，让团队迅速拍板进棚录音。
-
-相比于曲班长的惊讶，被指“撞前奏”的编曲人林思彤坦言制作前确实没听过《半》，不存在模仿之说。在流行音乐中，经典的和弦走向、旋律组合与节奏形态，本就容易让不同世代的音乐人在毫无预谋的情况下不约而同地使用。“如果新歌能勾起听众对50多年前的音乐回忆，反而证明了音乐的迷人与趣味。”
-
-在林思彤眼中，时代、审美与制作技术虽然不断演变，但音乐作为共通语言，某些旋律带给人的感动不会随时间褪色，反而能跨越年代引发共鸣。
-
-至于“What Is A Merry Christmas”的编曲灵感，林思彤揭秘，曲班长最初提供了两首圣诞神曲让它参考——一首是Mariah Carey的“All I Want for Christmas Is You”，另一首则是英国乐团Wizzard的“I Wish It Could Be Christmas Everyday”。
-
-不过她强调，这两首歌仅作为氛围参考，而非编曲蓝本。团队希望在热闹之外，营造出更温暖、令人心情愉悦的幸福感，因此从乐器配置、和声到节奏层次，全都围绕旋律本身与Jean Danker的声线特质量身打造。“编曲始终是为歌曲服务，把作品原本的情感放大，听众才能感受到温度。”
-
-短短两个小节的相似，虽不代表两首歌有任何创作关联，却成功让新旧乐迷有了共同话题，也让年轻听众有机会重新认识凤飞飞的经典。
-
-今年圣诞节，当“What Is A Merry Christmas”的前奏响起时，大家不妨也顺道点开《半山飘雨半山晴》对比一番。一首唱圣诞，一首唱风雨，这份不期而遇的缘分，不正是乐坛提前送来的最佳圣诞彩蛋吗？
-
-![CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DmV40wVS8&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！](https://www.8world.com/music/jean-danker-christmas-song-draws-comparisons-to-fong-fei-fei-52-year-old-3362461)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 健身房遭偷拍、录音喘气声，刘宇宁开直播怒呛“变态”！
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_liu_yuning_01.jpeg%3Fitok%3DBmrpGxr3&q=75)
-
-（综合讯）刘宇宁近日在酒店内的健身房锻炼，竟被私生饭尾随并持续跟拍，还偷偷录下他运动时的喘气声，让他忍无可忍，气得随即开直播与该名粉丝当面对质，怒呛“你变态啊！”，超过2000万名网友涌入观看。
-
-刘宇宁于5日晚间在酒店健身房运动，怎料竟有私生饭一路尾随，不仅掌握他的行程，被发现后更变本加厉，改用录音方式录下他运动时的喘气声，刘宇宁索性直接拿手机开直播反击，对着镜头开骂：“给你一个人看不如开直播，让大家一起看！”
-
-据悉，刘宇宁当时在与对方沟通时要求删除偷拍视频，但对方放弃摄影后竟改为私下录音，这举动彻底惹怒刘宇宁，严肃表示健身房属于公共区域，虽欢迎自由使用，但禁止任何人进行偷拍或长时间盯梢，并警告私生饭不准外流录音，“你回家偷摸听，你不要给我传播”。
-
-刘宇宁在结束直播后，很快就将视频下架，据传是为了顾及当时画面中不慎入镜的民众个资，同时他在直播中解释，因隔天有工作行程且觉得自己体态变肿，才临时安排夜间健身，事发后“刘宇宁怒斥私生饭”的话题迅速登上热搜，大批网友留言支持他维护隐私，并强烈抨击私生饭偷录音的夸张行径。
-
-![F✦FOREVER与刘宇宁惊喜合唱新歌！阿信预告：还有无限可能](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F23%2F20261023_ent_fforever-liu-yuning.png%3Fitok%3DR_Hzb0_n&q=75)
-
-![与龚俊综艺互动掀争议！刘宇宁遭持续抹黑，工作室喊告](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F23%2F20260723_ent_liu-yu-ning-gong-jun-wow-the-world_01.jpg%3Fitok%3DofPWQy7q&q=75)
-
-![刘宇宁推龚俊下高台惹怒粉丝，双方急发声灭火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F20%2F20260720_ent_liu-yuning_gong_jun_02.jpg%3Fitok%3DocfUvpDD&q=75)
-
-![王鹤棣、沈月疑8年友情生变！网翻出刘宇宁过往“1句话”狂赞神预言](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F25%2F20260525_ent_dylan-wang-shen-yue-liu-yuning.jpg%3Fitok%3D_D-oXL7P&q=75)
-
-![一句“不走柔弱路线”引热议，刘宇宁遭疑暗讽张凌赫？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F03%2F20260530_liu-yuning_zhang-linghe_01.jpg%3Fitok%3D6O5WpLf-&q=75)
-
-![爆合作《折腰》与宋祖儿擦爱火 刘宇宁首正面回应，6字终结恋情传闻！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F24%2F20260424_ent_the-prisoner-of-beauty-liu-yu-ning-song-zu-er-1.jpg%3Fitok%3DUAlICAkb&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[健身房遭偷拍、录音喘气声，刘宇宁开直播怒呛“变态”！](https://www.8world.com/e-news/liu-yuning-3362691)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2201,58 +2277,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[新片上映：Zero A.D.: The Birth of Christ](https://www.8world.com/movies-shows/zero-ad-3362481)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 郭富城新片化身讨债人，拍重头戏整晚哭不停！
-
-*2026-12-06*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_arron-kwok_01.jpg%3Fitok%3DMru0ygRK&q=75)
-
-（综合讯） 郭富城 主演的新片《请不走的门神》已在中国上映，日前他与导演兼编剧张忠华、童星赵轩莹及梁宗耀等演员齐齐现身西安首映礼，分享幕后拍摄点滴。谈到片中一场除夕夜的重头戏，郭富城坦言自己完全沉浸在角色情绪中：“整个晚上我没停过哭。”
-
-郭富城在片中饰演讨债人“武争良”，原本为了追讨债务闯入一对姐弟的生活，却阴差阳错与两人建立起深厚感情。
-
-谈及角色在除夕夜作出重要抉择的戏份，郭富城感性表示：“武争良的放下是放过别人，也是放过自己。”
-
-导演张忠华也在首映礼上解读角色名字背后的深意。他表示，“武争良”既是讨债的人，也是被逼债的人，起初执着于“争钱”，但随着故事发展，最终争的是一颗良知。
-
-为了让角色更贴近现实生活，郭富城更亲自参与造型设计，特意为角色加上一颗金牙。
-
-他透露：“我在纪录片里看到过一个普通农民嘴里有一颗金牙，很真实也很有趣，所以为武争良也加入了这个细节，还原真人真事的本色。”
-
-首次与影帝郭富城合作，两名童星赵轩莹和梁宗耀坦言心情既忐忑又开心。郭富城则对两人的表现赞不绝口，认为情绪转换及情感释放并不容易，但两人都完成得相当出色。
-
-电影近日也公开一段名为“临时家庭”的正片片段。片中，姐弟俩买来蛋糕庆生，却意外发现“武争良”与弟弟“李金龙”竟是同一天生日，3人因此度过一个特别的生日。
-
-原本充满欢笑的时刻，弟弟许下的生日愿望却令人鼻酸：“希望姐姐能挣很多钱，不用再卖头发还债。”
-
-孩子稚嫩的话语，道尽对姐姐的心疼，也让“武争良”逐渐体会到姐弟俩生活中的艰辛，原本因债务而产生交集的3人，也渐渐建立起宛如家人般的情感。
-
-![郭富城61岁生日全家福曝光！方媛甜办派对，3个女儿高颜值罕见同框](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F20261027_ent_aaron-kwok-1.jpg%3Fitok%3DoHnE9EBf&q=75)
-
-![萧芳芳罕见与郭富城同场出席公益活动 耳疾缠身多年，连朋友都少见！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_josephine_siao_01.jpg%3Fitok%3DEkIDL0to&q=75)
-
-![郭富城吉隆坡开唱，口误喊“新加坡”机智救场](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F14%2F20260914_ent_aaronkwok.jpg%3Fitok%3D-pFo7Vqz&q=75)
-
-![“国际学校来来去去就那几间”郭富城曝选校考量 两女儿与刘德华爱女同校](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F07%2F20260907_ent_aaron-kwok-1.jpg%3Fitok%3DuCzy-QZ7&q=75)
-
-![郭富城书法作品刚拍出24万高价，再挥毫题字庆祝张智霖55岁生日](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F29%2F20260829_ent_julian-cheung-aaron-kwok.jpg%3Fitok%3DqNc-v85M&q=75)
-
-![能唱能跳也会书法！郭富城为慈善拍卖挥毫题字，两幅作品筹得逾24万新元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F23%2F20260823_ent_aaron_kwok_01.jpg%3Fitok%3DB110BTW1&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[郭富城新片化身讨债人，拍重头戏整晚哭不停！](https://www.8world.com/movies-shows/aaron-kwok-iou-3361616)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

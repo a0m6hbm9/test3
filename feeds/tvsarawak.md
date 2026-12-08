@@ -168,34 +168,6 @@ Keseluruhan rampasan dadah dalam kes berprofil tinggi itu dianggarkan seberat 1,
 
 
 ---
-## ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Faskar.banjir-e1796623566883.jpg&q=75)
-
-KUALA LUMPUR, 7 Dis: Angkatan Tentera Malaysia (ATM) berada dalam kesiapsiagaan tinggi bagi memastikan keselamatan rakyat terpelihara sepanjang Monsun Timur Laut (MTL) 2026/2027.
-
-Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin berkata, kementerian setakat ini bersedia menggembleng 5,234 anggota dan pelbagai aset operasi bagi menghadapi kemungkinan banjir di seluruh negara.
-
-Jelas beliau, kekuatan anggota yang dikenal pasti untuk melaksanakan Op Murni tahun ini meningkat 18 peratus berbanding tahun sebelumnya membabitkan Tentera Darat Malaysia (TDM), Tentera Laut Diraja Malaysia (TLDM) dan Tentera Udara Diraja Malaysia (TUDM).
-
-“ATM turut menyediakan 5,589 aset mobiliti darat, 344 aset perairan dan 17 aset udara bagi memastikan pergerakan anggota serta bantuan kepada mangsa banjir dapat dilaksanakan mengikut keperluan operasi.
-
-“Aset udara khususnya berperanan penting untuk membawa anggota, bekalan makanan dan ubat-ubatan ke kawasan terpencil yang sukar diakses menerusi laluan darat ketika berlaku banjir.
-
-“Op Murni ini melibatkan ketiga-tiga perkhidmatan ATM, manakala Panglima Tentera Darat bertindak sebagai peneraju yang menyelaras serta menggerakkan kesiapsiagaan pasukan dalam menghadapi bencana banjir,” katanya pada sidang media selepas menyaksikan persiapan Op Murni di Kementerian Pertahanan, di sini, hari ini.
-
-Menurut Mohamed Khaled, persiapan operasi turut mengambil kira lokasi panas banjir yang dikenal pasti Agensi Pengurusan Bencana Negara (NADMA), selain rekod kejadian terdahulu dan maklumat ramalan cuaca bagi membolehkan penempatan anggota serta aset dibuat lebih awal.
-
-Beliau berkata, MTL yang bermula pada Oktober lalu dijangka berterusan sehingga Mac 2027, menjadikan tempoh kesiapsiagaan ATM kali ini lebih panjang berbanding kebiasaan, khususnya apabila negara turut berdepan pengaruh fenomena Super El Nino.
-
-“ATM bukan sahaja melaksanakan tanggungjawab tindak balas dan sokongan ketika bencana berlaku, malah turut membantu kerja pemulihan selepas banjir termasuk membersihkan rumah, kawasan kediaman dan infrastruktur yang terjejas,”katanya. -TVS.
-
-> 原文出處：[ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS](https://www.tvsarawak.my/2026/12/07/atm-kerah-5234-anggota-lebih-5900-aset-hadapi-monsun-timur-laut/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## 砂同心善堂喜迎一甲子 秉慈悲精神持续济世 - TVS
 
 *2026-12-07*
@@ -225,6 +197,34 @@ Beliau berkata, MTL yang bermula pada Oktober lalu dijangka berterusan sehingga 
 宋大峰祖师慈悲济世、无私奉献精神，也成为善堂世代传承及推动慈善公益事业的重要理念。
 
 > 原文出處：[砂同心善堂喜迎一甲子 秉慈悲精神持续济世 - TVS](https://www.tvsarawak.my/2026/12/07/%e7%a0%82%e5%90%8c%e5%bf%83%e5%96%84%e5%a0%82%e5%96%9c%e8%bf%8e%e4%b8%80%e7%94%b2%e5%ad%90-%e7%a7%89%e6%85%88%e6%82%b2%e7%b2%be%e7%a5%9e%e6%8c%81%e7%bb%ad%e6%b5%8e%e4%b8%96/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Faskar.banjir-e1796623566883.jpg&q=75)
+
+KUALA LUMPUR, 7 Dis: Angkatan Tentera Malaysia (ATM) berada dalam kesiapsiagaan tinggi bagi memastikan keselamatan rakyat terpelihara sepanjang Monsun Timur Laut (MTL) 2026/2027.
+
+Menteri Pertahanan, Datuk Seri Mohamed Khaled Nordin berkata, kementerian setakat ini bersedia menggembleng 5,234 anggota dan pelbagai aset operasi bagi menghadapi kemungkinan banjir di seluruh negara.
+
+Jelas beliau, kekuatan anggota yang dikenal pasti untuk melaksanakan Op Murni tahun ini meningkat 18 peratus berbanding tahun sebelumnya membabitkan Tentera Darat Malaysia (TDM), Tentera Laut Diraja Malaysia (TLDM) dan Tentera Udara Diraja Malaysia (TUDM).
+
+“ATM turut menyediakan 5,589 aset mobiliti darat, 344 aset perairan dan 17 aset udara bagi memastikan pergerakan anggota serta bantuan kepada mangsa banjir dapat dilaksanakan mengikut keperluan operasi.
+
+“Aset udara khususnya berperanan penting untuk membawa anggota, bekalan makanan dan ubat-ubatan ke kawasan terpencil yang sukar diakses menerusi laluan darat ketika berlaku banjir.
+
+“Op Murni ini melibatkan ketiga-tiga perkhidmatan ATM, manakala Panglima Tentera Darat bertindak sebagai peneraju yang menyelaras serta menggerakkan kesiapsiagaan pasukan dalam menghadapi bencana banjir,” katanya pada sidang media selepas menyaksikan persiapan Op Murni di Kementerian Pertahanan, di sini, hari ini.
+
+Menurut Mohamed Khaled, persiapan operasi turut mengambil kira lokasi panas banjir yang dikenal pasti Agensi Pengurusan Bencana Negara (NADMA), selain rekod kejadian terdahulu dan maklumat ramalan cuaca bagi membolehkan penempatan anggota serta aset dibuat lebih awal.
+
+Beliau berkata, MTL yang bermula pada Oktober lalu dijangka berterusan sehingga Mac 2027, menjadikan tempoh kesiapsiagaan ATM kali ini lebih panjang berbanding kebiasaan, khususnya apabila negara turut berdepan pengaruh fenomena Super El Nino.
+
+“ATM bukan sahaja melaksanakan tanggungjawab tindak balas dan sokongan ketika bencana berlaku, malah turut membantu kerja pemulihan selepas banjir termasuk membersihkan rumah, kawasan kediaman dan infrastruktur yang terjejas,”katanya. -TVS.
+
+> 原文出處：[ATM kerah 5,234 anggota, lebih 5,900 aset hadapi Monsun Timur Laut - TVS](https://www.tvsarawak.my/2026/12/07/atm-kerah-5234-anggota-lebih-5900-aset-hadapi-monsun-timur-laut/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---

@@ -1,3 +1,13 @@
+## 【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩
+
+*2026-12-08*
+
+財長將公布《年中經濟及財政展望》，面對外界要求政府削減開支、紓緩通脹壓力，查默斯承諾推出100項節省開支措施，其中六項預計每項可節省至少10億元。 #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/myefo-grim-picture-unemployment-climbs-economic-growth-slow/wue7bjiua)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## SBS廣東話新聞（2026 年 12 月 8 日）
 
 *2026-12-08*
@@ -18,13 +28,13 @@
 
 
 ---
-## 收到公司清盤通知是否等同失業？律師分析僱員保障權益
+## 【華文報紙疑清盤】僱員收到通知等同失業？律師分析權益保障
 
 *2026-12-07*
 
-近期全澳多間企業接連裁員，部份公司進入清盤程序。當收到公司結業或清盤通知時，是否等於失去工作？欠薪、退休金和遣散費又能否追回？ #sbsaudiopodcast #sbscantonese #cantonese
+早前有華文報紙發出清盤通知，引發結業猜測。當僱員收到公司相關通知時，是否等於失去工作？欠薪、退休金和遣散費又能否追回？ #sbsaudiopodcast #sbscantonese #cantonese
 
-> 原文出處：[收到公司清盤通知是否等同失業？律師分析僱員保障權益](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/does-a-company-liquidation-mean-job-loss-lawyer-explains-workers-rights/qd0gfpu1g)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+> 原文出處：[【華文報紙疑清盤】僱員收到通知等同失業？律師分析權益保障](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/does-a-company-liquidation-mean-job-loss-lawyer-explains-workers-rights/qd0gfpu1g)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
 
 ---
@@ -52,7 +62,7 @@
 
 *2026-12-07*
 
-12 月 6 日數以千計民眾聚集邦迪海灘，參與光明節慶祝活動。距離去年造成多人死亡的恐怖襲擊，至今近一年。政界及社區領袖藉活動呼籲社會團結，並譴責仇恨。 #sbsaudiopodcast #sbscantonese #cantonese
+12 月 6 日數以萬計民眾聚集邦迪海灘，參與光明節慶祝活動。距離去年造成多人死亡的恐怖襲擊，至今近一年。政界及社區領袖藉活動呼籲社會團結，並譴責仇恨。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【重返邦廸海灘】走出悲痛慶祝光明節 譴責仇恨延續凝聚力](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/hanukkah-celebrations-return-to-bondi-beach/vsehnixij)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
 
@@ -985,13 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 微軟高層向員工發出最高級別的「紅色警報」(Code Red) ，要求全面檢討系統。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[微軟全球大故障揭系統漏洞 高層發「紅色警報」全面檢討](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/microsoft-issues-code-red-after-global-outage-exposes-system-vulnerabilities/aeswpazbn)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## 最新報告揭示一首府城市樓價較雪梨更難負擔
-
-*2026-11-25*
-
-一份最新報告顯示，澳洲樓價急跌，但借貸成本上升，抵銷樓價下跌帶來的購買力改善，令整體置業負擔能力只錄得輕微改善。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[最新報告揭示一首府城市樓價較雪梨更難負擔](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/new-report-found-fallen-house-prices-still-cannot-make-buying-a-property-more-affordable/ji7xowhai)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

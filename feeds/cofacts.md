@@ -1,3 +1,115 @@
+## https://www.facebook.com/share/r/1CmVtv9xPo/
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1CmVtv9xPo/
+
+> 原文出處：[https://www.facebook.com/share/r/1CmVtv9xPo/](https://cofacts.tw/article/1ul2b5lptgnti)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.storm.mg/lifestyle/11187808?differ_push_day=202612080920&utm_source=…
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.storm.mg/lifestyle/11187808?differ_push_day=202612080920&utm_source=likr&utm_medium=web_notification&utm_content=web_notification01
+
+> 原文出處：[https://www.storm.mg/lifestyle/11187808?differ_push_day=202612080920&utm_source=…](https://cofacts.tw/article/2z91yqxk5jena)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 萬家福/樂家康會員吳俊文先生/小姐 您好：恭喜您09-10月電子發票中獎，請您於116/3/2前持身分證及出示此簡訊(會員載具卡號為GID03582301336…
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+萬家福/樂家康會員吳俊文先生/小姐 您好：恭喜您09-10月電子發票中獎，請您於116/3/2前持身分證及出示此簡訊(會員載具卡號為GID03582301336766)至萬家福/樂家康任一分店列印中獎發票,
+
+祝您有美好的一天
+
+> 原文出處：[萬家福/樂家康會員吳俊文先生/小姐 您好：恭喜您09-10月電子發票中獎，請您於116/3/2前持身分證及出示此簡訊(會員載具卡號為GID03582301336…](https://cofacts.tw/article/180v2opdzdwoa)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## LINE相簿「1功能預設開啟」照片、個資恐外洩 網急喊快關閉
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+LINE相簿「1功能預設開啟」照片、個資恐外洩 網急喊快關閉
+
+https://www.chinatimes.com/realtimenews/20261208001120-260405
+
+> 原文出處：[LINE相簿「1功能預設開啟」照片、個資恐外洩 網急喊快關閉](https://cofacts.tw/article/2l1mykbcvv7lq)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 我今天不在家哦，麻煩你趕快把便當拿回去
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+我今天不在家哦，麻煩你趕快把便當拿回去
+
+> 原文出處：[我今天不在家哦，麻煩你趕快把便當拿回去](https://cofacts.tw/article/11ewcadct89af)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 【Apple Pay 交易進度通知】
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+【Apple Pay 交易進度通知】
+
+終端機代碼：8102938475612
+
+商店代號（MID）：000987654321
+
+批次號碼：000142
+
+交易序號：000891
+
+交易類別：一般消費（SALE）
+
+交易日期：2026-12-04
+
+交易金額：NT$29,789
+
+付款方式：Apple Pay 感應式支付
+
+驗證方式：裝置 Face ID／密碼驗證
+
+交易狀態：處理中，待發卡銀行確認
+
+扣款方式：依綁定之信用卡或簽帳金融卡進行款項處理。
+
+本筆交易資料已提交授權程序，目前尚待發卡銀行回覆最終確認結果。
+
+為避免重複請款，請暫時不要再次感應或重新操作付款，直至交易狀態完成更新。
+
+若您已確認此筆消費資訊，請以實際銀行交易紀錄為準。
+
+如對本筆交易有疑問，若並非本人操作，您的帳號密碼與信用卡或金融卡資料疑似外洩並遭到盜刷。
+
+請立即聯絡 Apple 支援官方客服。
+
+Apple 支援官方客服LINE ID：@073svrhr
+
+此致
+
+Apple 支援
+
+> 原文出處：[【Apple Pay 交易進度通知】](https://cofacts.tw/article/ln27yxf73epi)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.threads.com/share/BAV8VTMCkm
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BAV8VTMCkm
+
+> 原文出處：[https://www.threads.com/share/BAV8VTMCkm](https://cofacts.tw/article/38dl8lgw31j5n)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 跟媽媽說約禮拜四早上9:30到10點，因為我會開完會會再過去
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -2119,99 +2231,3 @@ SM／F罩杯／空姐制服／口爆／各種性癖通通可以。
 https://www.facebook.com/share/v/1DDSgtp5Gy/
 
 > 原文出處：[https://www.facebook.com/share/v/1DDSgtp5Gy/](https://cofacts.tw/article/1x1dd9zbr8zhn)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://shuidian-zh-tw.crearis.online/?src=ad1&fbclid=IwZXh0bgNhZW0BMABwZG9mAWFk…
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://shuidian-zh-tw.crearis.online/?src=ad1&fbclid=IwZXh0bgNhZW0BMABwZG9mAWFkaWQBqzYh_-o2DXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6olHQL_4VnHT8FUzbXQd_hh7J9IqDKm1uhYuLfwNPmCkqTztYnCtjO2sIIE_aem_ZT5Hn3pMT9xRtyNmMh_-sg&utm_medium=paid&utm_source=fb&utm_id=120249334597200125&utm_content=120249334657940125&utm_term=120249334602070125&utm_campaign=120249334597200125
-
-> 原文出處：[https://shuidian-zh-tw.crearis.online/?src=ad1&fbclid=IwZXh0bgNhZW0BMABwZG9mAWFk…](https://cofacts.tw/article/29eb05mhwlbp7)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.threads.com/share/_vuePdoyN
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/_vuePdoyN
-
-> 原文出處：[https://www.threads.com/share/_vuePdoyN](https://cofacts.tw/article/3ghjip19gq1zx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/reel/994704803323881/?mibextid=DkBdlG
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/reel/994704803323881/?mibextid=DkBdlG
-
-> 原文出處：[https://www.facebook.com/reel/994704803323881/?mibextid=DkBdlG](https://cofacts.tw/article/2tsnfaaqqq9ra)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/18c7kRwJFR/
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/18c7kRwJFR/
-
-> 原文出處：[https://www.facebook.com/share/v/18c7kRwJFR/](https://cofacts.tw/article/3mzztpjps0wmi)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 我跟線鳳明天沒去萬緣寺星期二才去喔他要拿藥我要看醫生
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-我跟線鳳明天沒去萬緣寺星期二才去喔他要拿藥我要看醫生
-
-> 原文出處：[我跟線鳳明天沒去萬緣寺星期二才去喔他要拿藥我要看醫生](https://cofacts.tw/article/1apb0iuk428sd)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 共  修  公  告
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-共 修 公 告
-
-時間訂於：
-
-國曆：12月5日至7日
-
-農曆：10月27日至29日,共3天
-
-第一天，第二天：
-
-上午：9點恭誦地藏菩薩本願功德經,
-
-下午：2點30分唸佛或拜佛
-
-第三天
-
-上午：9點恭誦地藏菩薩本願功德經
-
-地點：信修精舍
-
-地址：苗栗縣三灣鄉銅鏡村小銅鑼圈15之3號
-
-電話：037-831-966
-
-0933-374-065
-
-請大眾踴躍參加
-
-> 原文出處：[共  修  公  告](https://cofacts.tw/article/1254gmphex4g2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/1Hi6CDDa7Z/
-
-*2026-12-07｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1Hi6CDDa7Z/
-
-> 原文出處：[https://www.facebook.com/share/r/1Hi6CDDa7Z/](https://cofacts.tw/article/259ue1vb1r3vg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

@@ -18,33 +18,33 @@ The BBC's technology editor Zoe Kleinman explains how the ban will work when enf
 
 
 ---
-## UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
+## Girl awarded George Cross for heroism during Southport attack
 
-*2026-12-07*
+*2026-12-08*
 
-It marks the Ukrainian president's first official audience with the Prince of Wales.
+The girl will become only the second child to be awarded the UK's highest peacetime bravery award.
 
-> 原文出處：[UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Football regulator investigating senior Man City officials
-
-*2026-12-07*
-
-BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.
-
-> 原文出處：[Football regulator investigating senior Man City officials](https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Girl awarded George Cross for heroism during Southport attack](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Nasa publishes first images of the Universe from new space telescope
+## Has Burnham's pledge to end homelessness by Christmas hit a rough patch?
+
+*2026-12-08*
+
+With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.
+
+> 原文出處：[Has Burnham's pledge to end homelessness by Christmas hit a rough patch?](https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## AI told the BBC how to build and detonate a bomb
 
 *2026-12-07*
 
-Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.
+A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.
 
-> 原文出處：[Nasa publishes first images of the Universe from new space telescope](https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[AI told the BBC how to build and detonate a bomb](https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,6 +58,26 @@ Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying ti
 
 
 ---
+## Nasa publishes first images of the Universe from new space telescope
+
+*2026-12-07*
+
+Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.
+
+> 原文出處：[Nasa publishes first images of the Universe from new space telescope](https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Football regulator investigating senior Man City officials
+
+*2026-12-07*
+
+BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.
+
+> 原文出處：[Football regulator investigating senior Man City officials](https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## I'm A Celebrity 2026 winner crowned in series final
 
 *2026-12-07*
@@ -68,43 +88,23 @@ Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or q
 
 
 ---
-## Israel is on the verge of a new government. What next?
+## UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
 
 *2026-12-07*
 
-Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.
+It marks the Ukrainian president's first official audience with the Prince of Wales.
 
-> 原文出處：[Israel is on the verge of a new government. What next?](https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Banksy tribute to Michael Caine appears in London
+## Allow scientists to experiment on more advanced embryos, says major report
 
-*2026-12-07*
+*2026-12-08*
 
-The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes.
+Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say.
 
-> 原文出處：[Banksy tribute to Michael Caine appears in London](https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## MPs back Burnham's EU reset bill as Brexit divisions return
-
-*2026-12-07*
-
-MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month.
-
-> 原文出處：[MPs back Burnham's EU reset bill as Brexit divisions return](https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## New IRA suspected to have sent letter bomb to army barracks in England
-
-*2026-12-07*
-
-Two further "suspicious" items are also being examined after being found at the barracks on Monday, counter terrorism police said.
-
-> 原文出處：[New IRA suspected to have sent letter bomb to army barracks in England](https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Allow scientists to experiment on more advanced embryos, says major report](https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -128,6 +128,46 @@ When will the social media ban come in, what's included, how will age checks wor
 
 
 ---
+## Selena Gomez on her hot British summer of 2026
+
+*2026-12-08*
+
+The US actress and fellow stars Steve Martin and Martin Short on filming Only Murders in the Building during a London heatwave.
+
+> 原文出處：[Selena Gomez on her hot British summer of 2026](https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## We earn $290,000 - how our seesaw marriage has helped our careers
+
+*2026-12-08*
+
+So-called "seesaw marriages" see partners toggle who can focus entirely on their job ambitions.
+
+> 原文出處：[We earn $290,000 - how our seesaw marriage has helped our careers](https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Israel is on the verge of a new government. What next?
+
+*2026-12-07*
+
+Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.
+
+> 原文出處：[Israel is on the verge of a new government. What next?](https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'
+
+*2026-12-08*
+
+Many front pages focus on the incoming social media ban for under-16s.
+
+> 原文出處：[The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'](https://www.bbc.co.uk/news/articles/cv0l3e50e252o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## The unexpected and surprising details in the 958-page Man City document
 
 *2026-12-07*
@@ -135,26 +175,6 @@ When will the social media ban come in, what's included, how will age checks wor
 The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.
 
 > 原文出處：[The unexpected and surprising details in the 958-page Man City document](https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Eisenkot's plan could make him Israel's next PM - but it's a gamble
-
-*2026-12-07*
-
-The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.
-
-> 原文出處：[Eisenkot's plan could make him Israel's next PM - but it's a gamble](https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## What do Australian teenagers think of the social media ban one year on?
-
-*2026-12-07*
-
-The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.
-
-> 原文出處：[What do Australian teenagers think of the social media ban one year on?](https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,23 +188,23 @@ Parents tell BBC News how a reading project is helping their children's chances 
 
 
 ---
-## Rapper Nemzzz on holding on to his Mancunian roots on a global stage
+## Banksy tribute to Michael Caine appears in London
 
 *2026-12-07*
 
-The 22-year-old's in the middle of a world tour and his track with Travis Scott is in Grand Theft Auto 6.
+The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes.
 
-> 原文出處：[Rapper Nemzzz on holding on to his Mancunian roots on a global stage](https://www.bbc.co.uk/news/articles/c6p3e8nx32l2o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Banksy tribute to Michael Caine appears in London](https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## What we know about New York subway killing of chef Liang Jie Cai
+## MPs back Burnham's EU reset bill as Brexit divisions return
 
 *2026-12-07*
 
-Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.
+MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month.
 
-> 原文出處：[What we know about New York subway killing of chef Liang Jie Cai](https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[MPs back Burnham's EU reset bill as Brexit divisions return](https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,33 +218,33 @@ Jessica Lancini was serving 30 years in prison near Brussels for the murder of h
 
 
 ---
-## Girl, 16, died from neck compression, inquest told
+## Feeling gloomy? Parts of the UK have gone a week without sunshine
 
-*2026-12-07*
+*2026-12-08*
 
-Wania Islam was found unresponsive at her home address in Newham on 27 November, the inquest hears.
+The start of December has left many parts of the UK with very little recorded sunshine, if any at all.
 
-> 原文出處：[Girl, 16, died from neck compression, inquest told](https://www.bbc.co.uk/news/articles/cw782rz829ymo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Finding out about Huang's affair was 'not good', Nvidia's top lawyer says
-
-*2026-12-07*
-
-Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair.
-
-> 原文出處：[Finding out about Huang's affair was 'not good', Nvidia's top lawyer says](https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Feeling gloomy? Parts of the UK have gone a week without sunshine](https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off
+## New IRA suspected to have sent letter bomb to army barracks in England
 
 *2026-12-07*
 
-Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards.
+Two further "suspicious" items are also being examined after being found at the barracks on Monday, counter terrorism police said.
 
-> 原文出處：[The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off](https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[New IRA suspected to have sent letter bomb to army barracks in England](https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## More than 10,000 homes built on flood-risk land this year
+
+*2026-12-08*
+
+Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.
+
+> 原文出處：[More than 10,000 homes built on flood-risk land this year](https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -235,26 +255,6 @@ Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for ac
 Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.
 
 > 原文出處：[Man Utd drawn away to Chelsea in FA Cup third round](https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Man murdered partner while their six children were in house
-
-*2026-12-07*
-
-The murder of Lisa Smith was a "callous, ferocious, cowardly" attack, Leeds Crown Court hears.
-
-> 原文出處：[Man murdered partner while their six children were in house](https://www.bbc.co.uk/news/articles/cw053d00e5vgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Family tucks into gran's final Christmas pudding made in 1974
-
-*2026-12-07*
-
-A man gives his verdict after gathering with family to bravely try his late gran's final Christmas pudding.
-
-> 原文出處：[Family tucks into gran's final Christmas pudding made in 1974](https://www.bbc.co.uk/news/articles/c5pv9x7x1zkjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
