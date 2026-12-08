@@ -1,3 +1,13 @@
+## We are currently experiencing issues with the DW app
+
+*2026-12-08*
+
+DW is working to resolve the issue as soon as possible. We apologize for the inconvenience.
+
+> 原文出處：[We are currently experiencing issues with the DW app](https://www.dw.com/en/we-are-currently-experiencing-issues-with-the-dw-app/a-80163820?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## French billionaire Vincent Bollore slapped at opening of graft trial
 
 *2026-12-08*
@@ -185,16 +195,6 @@ A top conservative says members of his CDU who vote for a far-right candidate in
 The top court allowed Bilkis Bano to be heard in the appeals of convicts granted bail, after she said she got no notice. Meanwhile the Congress has won most seats in Ladakh's first polls since the councils were expanded.
 
 > 原文出處：[India: Supreme Court allows Bilkis Bano to join convicts' appeals](https://www.dw.com/en/india-supreme-court-allows-bilkis-bano-to-join-convicts-appeals/live-80154444?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Thailand: PM Anutin faces no-confidence motion
-
-*2026-12-07*
-
-The opposition has accused PM Anutin Charnvirakul of abusing power and manipulating the 2024 Senate elections.
-
-> 原文出處：[Thailand: PM Anutin faces no-confidence motion](https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

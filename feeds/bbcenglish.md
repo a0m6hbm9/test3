@@ -78,13 +78,13 @@ Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or q
 
 
 ---
-## UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
+## Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down
 
-*2026-12-07*
+*2026-12-08*
 
-It marks the Ukrainian president's first official audience with the Prince of Wales.
+The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.
 
-> 原文出處：[UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down](https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,6 +198,16 @@ The graffiti has appeared on a brick wall just off Whitehall and uses two securi
 
 
 ---
+## UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
+
+*2026-12-07*
+
+It marks the Ukrainian president's first official audience with the Prince of Wales.
+
+> 原文出處：[UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## MPs back Burnham's EU reset bill as Brexit divisions return
 
 *2026-12-07*
@@ -245,16 +255,6 @@ He is accused of hiring a private investigator to compile information about a Ho
 Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.
 
 > 原文出處：[More than 10,000 homes built on flood-risk land this year](https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## New IRA suspected to have sent letter bomb to army barracks in England
-
-*2026-12-07*
-
-Two further "suspicious" items are also being examined after being found at the barracks on Monday, counter terrorism police said.
-
-> 原文出處：[New IRA suspected to have sent letter bomb to army barracks in England](https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

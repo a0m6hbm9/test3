@@ -1,3 +1,19 @@
+## 越南政府部署年底重点任务：力争公共投资资金拨付率达100%
+
+*2026-12-08*
+
+越南政府总理黎明兴代表政府签署第418/NQ-CP号决议，部署2026年11月政府例行会议提出的各项任务和措施。
+
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+
+> 原文出處：[越南政府部署年底重点任务：力争公共投资资金拨付率达100%](https://zh.vietnamplus.vn/article-post272233.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 *2026-12-08*
@@ -12,33 +28,67 @@
 
 
 ---
-## 越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问
+## 越南河粉的故事：从一道美食到文化象征的漫长历程
 
 *2026-12-08*
 
-12月8日，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团离开河内，启程对哈萨克斯坦和俄罗斯进行正式访问。并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+继2026年河粉节成功举办后，2027年3月底，该活动将继续在兴安省举行，并推出多项创新举措，既保留民族美食的独特风貌、核心风味和传统特色，又融入现代元素，旨在彰显河粉作为国家文化象征和当代“活态遗产”的价值。
 
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
 
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+国际合作在顺化遗产保护工作中发挥重要作用
 
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
-> 原文出處：[越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问](https://zh.vietnamplus.vn/article-post272230.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南河粉的故事：从一道美食到文化象征的漫长历程](https://zh.vietnamplus.vn/article-post272236.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
-## 越南-捷克战略伙伴关系
+## 一名越裔美国人在哥伦比亚用河粉和鱼露留住故乡的味道
+
+*2026-11-08*
+
+越裔美国人孝黎（Hiếu Lê） 的越南语说得磕磕绊绊，一生中也只回过一次越南，但他仍然“大胆”地在哥伦比亚开起了越南餐厅，还尝试用沙丁鱼自酿鱼露。对他而言，这不仅是一门生意，更是让异国他乡的人们感受故乡味道的一种方式。
+
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+> 原文出處：[一名越裔美国人在哥伦比亚用河粉和鱼露留住故乡的味道](https://zh.vietnamplus.vn/article-post270812.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南河粉文化欧洲推广之旅热闹举行
+
+*2026-08-08*
+
+在2026年7月举行近三个星期的时间里，“2026年欧洲越南河粉文化推广之旅”（Phở Cultural Roadshow Europe 2026）在捷克、波兰、斯洛伐克、奥地利、匈牙利和德国等6个国家成功举办，共设有7处站点，给国际友人及海外越侨留下了深刻的印象。
+
+![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+
+嘉莱省全力筹备2027年APEC高官会议
+
+从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+
+> 原文出處：[越南河粉文化欧洲推广之旅热闹举行](https://zh.vietnamplus.vn/article-post266427.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南出口发力冲刺2026年6000亿美元大关
 
 *2026-12-08*
 
-应越南政府总理黎明兴的邀请，捷克总理安德烈·巴比什于12月6日至9日对越南进行正式访问。
+据2026年11月政府例行会议公布的数据显示，今年前11个月，越南累计出口额达5647亿美元。其中，11月FDI经济出口额达556亿美元，增长79%；内资经济出口额近100亿美元，增长17.5%。
 
-![越南与瑞士良好合作关系](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD38XIDeMy9zVZagoO2NKG4bMRSppmA6el9dBvbFom_KuWzMzfv-el15-MJXTZhbJrA%2Fava-viet-nam-thuy-sy-2791.png.avif&q=75)
+![附图。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FgHq-Lwx0Oq0GBtzEJGScM8eHfqmAxbqrjbkml-CZJ4xcQiAZkKnJoG1qSWJRciiFDDOJw4xdqnXfA2RY76ECnCXE_zUeaddLFOn3TkcGEZkocj0ee1mNc79Wqzi9cFy57SagQqB6eoVLLqK60dlQ2jmvdtRoaRDsQ-Nqg8PFmq0%2Fvnanet_potal-hai-quan-day-manh-chuyen-doi-so-ho-tro-doanh-nghiep-xuat-nhap-khau-9086601.jpg.avif&q=75)
 
-应波兰总理唐纳德·图斯克、捷克总理佩特尔·菲亚拉、世界经济论坛创始人克劳斯·施瓦布的邀请，越南政府总理范明政和夫人率领越南高级代表团于2025年1月21日至22日出席在瑞士达沃斯举行的第55届世界经济论坛年会，并在瑞士开展双边活动。经过半个多世纪的携手同行，越南与瑞士的关系在多个领域日益强劲发展，从政治外交、贸易投资到发展合作、文化教育以及民间交流等方面均取得了显著成就。
+越南10个月货物进出口额突破1万亿美元大关
 
-> 原文出處：[越南-捷克战略伙伴关系](https://zh.vietnamplus.vn/article-post272194.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+越南工贸部进出口局10月29日下午公布，2026年前10个月，越南货物进出口总额估计达1.0106万亿美元，同比增长32.3%，正式突破1万亿美元大关。其中，10月份进出口额估计达1222亿美元，同比增长47.6%。出口继续保持强劲增长势头，前10个月出口额估计达4990亿美元，增长27.4%，为实现并超越全年出口增长15%–16%的目标注入了积极动力。
+
+> 原文出處：[越南出口发力冲刺2026年6000亿美元大关](https://zh.vietnamplus.vn/article-post272235.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -58,43 +108,11 @@
 
 
 ---
-## 从“顺化遗产之门”展览中领略顺化文化遗产之美
-
-*2026-06-15*
-
-6月14日下午，顺化故都遗迹保育中心在顺化大内的建中殿举行了“顺化遗产之门”展览开幕式。这是2026年顺化艺术节框架内的重要活动之一。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[从“顺化遗产之门”展览中领略顺化文化遗产之美](https://zh.vietnamplus.vn/article-post261948.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 宁平省希望联合国教科文组织继续支持遗产保护与价值弘扬
-
-*2026-12-01*
-
-12月1日下午，宁平省领导在沛顶寺会见了由联合国教育、科学及文化组织（UNESCO）总干事哈立德·埃尔-埃纳尼（Khaled El-Enany）率领的代表团。
-
-![芒巫仪式是芒族社群世代实践并传承的一系列习俗和信仰仪式。图自文化遗产局](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzWV1SArvvxzWqLYBsC9TWCIfPN-C37DNy3rbFCMYdhtc%2Fmo-muong.png.avif&q=75)
-
-越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》
-
-据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。
-
-> 原文出處：[宁平省希望联合国教科文组织继续支持遗产保护与价值弘扬](https://zh.vietnamplus.vn/article-post271932.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南政府部署年底重点任务：力争公共投资资金拨付率达100%
+## 越共中央政治局同意成立隆城经济特区 打造国家发展新动力
 
 *2026-12-08*
 
-越南政府总理黎明兴代表政府签署第418/NQ-CP号决议，部署2026年11月政府例行会议提出的各项任务和措施。
+越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
 
 ![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
 
@@ -102,7 +120,23 @@
 
 2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
-> 原文出處：[越南政府部署年底重点任务：力争公共投资资金拨付率达100%](https://zh.vietnamplus.vn/article-post272233.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越共中央政治局同意成立隆城经济特区 打造国家发展新动力](https://zh.vietnamplus.vn/article-post272238.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南在韩国大力推进旅游推介与商贸对接
+
+*2026-12-08*
+
+越南旅游推介暨越韩企业对接活动12月7日在韩国首都首尔举行。该活动是在韩国首尔和釜山举办的两场旅游推介与商贸对接系列活动的第一站。
+
+![曼谷—岘港直达航线开通仪式。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjzNZaPPeQ7RJB57Ys0s4GmJMEDNYE0AaSGUAQ1dDzy5jdZeOjsSyFI9cvWArG3-khpKRp0x57fGPI1TTlaWATKQNLSYsk7JocW-DONG7p34EjssKMwaXJ7NmudqCCZRNkDMffOv2NmtBzuzwUpZL87o%2Fvnanet_potal-da-nang-tang-cuong-ket-noi-hang-khong-mo-rong-thi-truong-khach-duong-dai-9190683.jpg.avif&q=75)
+
+泰国国家航空公司正式开通曼谷—岘港直达航线
+
+12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
+
+> 原文出處：[越南在韩国大力推进旅游推介与商贸对接](https://zh.vietnamplus.vn/article-post272237.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -152,38 +186,6 @@
 
 
 ---
-## 2026年前11月越南工业生产增长13% 动力来自加工制造业
-
-*2026-12-08*
-
-据越南财政部统计局公布的最新报告，2026年11月越南工业生产保持积极增长势头。工业生产指数（IIP）预计环比增长3.6%，同比增长18.6%。
-
-![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
-
-2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
-
-12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
-
-> 原文出處：[2026年前11月越南工业生产增长13% 动力来自加工制造业](https://zh.vietnamplus.vn/article-post272158.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 保护和发挥昆岛自然价值
-
-*2026-12-08*
-
-胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
-
-![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
-
-嘉莱省全力筹备2027年APEC高官会议
-
-从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
-
-> 原文出處：[保护和发挥昆岛自然价值](https://zh.vietnamplus.vn/article-post272121.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
@@ -197,6 +199,20 @@
 2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南-捷克战略伙伴关系
+
+*2026-12-08*
+
+应越南政府总理黎明兴的邀请，捷克总理安德烈·巴比什于12月6日至9日对越南进行正式访问。
+
+![越南与瑞士良好合作关系](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD38XIDeMy9zVZagoO2NKG4bMRSppmA6el9dBvbFom_KuWzMzfv-el15-MJXTZhbJrA%2Fava-viet-nam-thuy-sy-2791.png.avif&q=75)
+
+应波兰总理唐纳德·图斯克、捷克总理佩特尔·菲亚拉、世界经济论坛创始人克劳斯·施瓦布的邀请，越南政府总理范明政和夫人率领越南高级代表团于2025年1月21日至22日出席在瑞士达沃斯举行的第55届世界经济论坛年会，并在瑞士开展双边活动。经过半个多世纪的携手同行，越南与瑞士的关系在多个领域日益强劲发展，从政治外交、贸易投资到发展合作、文化教育以及民间交流等方面均取得了显著成就。
+
+> 原文出處：[越南-捷克战略伙伴关系](https://zh.vietnamplus.vn/article-post272194.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -229,6 +245,38 @@
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 2026年前11月越南工业生产增长13% 动力来自加工制造业
+
+*2026-12-08*
+
+据越南财政部统计局公布的最新报告，2026年11月越南工业生产保持积极增长势头。工业生产指数（IIP）预计环比增长3.6%，同比增长18.6%。
+
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
+
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
+
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
+
+> 原文出處：[2026年前11月越南工业生产增长13% 动力来自加工制造业](https://zh.vietnamplus.vn/article-post272158.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 保护和发挥昆岛自然价值
+
+*2026-12-08*
+
+胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
+
+![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+
+嘉莱省全力筹备2027年APEC高官会议
+
+从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+
+> 原文出處：[保护和发挥昆岛自然价值](https://zh.vietnamplus.vn/article-post272121.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -324,47 +372,17 @@
 
 
 ---
-## 越南查鱼力争2027年出口额达24亿美元
-
-*2026-12-07*
-
-越南查鱼产业提出2027年全国查鱼产量保持在约190万吨，并力争实现出口额达24亿美元的目标。
-
-![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
-
-2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
-
-12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
-
-> 原文出處：[越南查鱼力争2027年出口额达24亿美元](https://zh.vietnamplus.vn/article-post272212.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南政府总理黎明兴与捷克共和国总理安德烈·巴比什举行会谈
-
-*2026-12-07*
-
-12月7日上午，越南政府总理黎明兴与捷克共和国总理安德烈·巴比什（Andrej Babiš）举行了会谈。
-
-![西原锣钲遗产的保护与传播之旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75)
-
-锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
-
-> 原文出處：[越南政府总理黎明兴与捷克共和国总理安德烈·巴比什举行会谈](https://zh.vietnamplus.vn/article-post272215.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 第十六届国会第二次会议：正式新增两个法定带薪节假日
 
 *2026-11-21*
 
 在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。
 
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+![公安部部长梁三光大将。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FNZKylzS-zcQXynWO9yyT_IWJGGYEGASONTRNQPm6eqJ24g14iM_dgDWLxJGSCmuzQ_9O7wpnJ4NK-wzPjBhR8Ok8Dkeb_l9cL-11GdP1y24LZvTEhMy5zd_rfJTzuxs1zjtOllmPlPTvS4qtEypyf59cE9RzkbdPlH4ZnLjbuqk%2Fvnanet_potal-quoc-hoi-thao-luan-ve-du-an-luat-giao-dich-hang-hoa-phai-sinh-9168620.jpg.avif&q=75)
 
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+第十六届国会第二次会议：通过关于司法与防范打击犯罪的3部法律和2项决议
 
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+11月20日下午，国会表决通过了《刑法（修正案）》、《国会关于施行〈刑法（修正案）〉的决议》、《刑事侦查机关组织法（修正案）》、《行政违法处理法（修正案）》以及《关于批准2026—2035年阶段预防和打击毒品与犯罪国家目标计划投资主张的决议》。
 
 > 原文出處：[第十六届国会第二次会议：正式新增两个法定带薪节假日](https://zh.vietnamplus.vn/article-post271528.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -420,11 +438,11 @@
 
 应日本国邀请，越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人吴芳璃于11月8日至11日对日本进行正式访问。访问期间，苏林总书记、国家主席及夫人会见了日本天皇与皇后，同日本首相高市早苗举行会谈、共同出席双方合作文件交换仪式并发表联合新闻公报。
 
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+![同奈市隆城互通立交。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkwcxJlscdZGmfo7vN5Lc0hDsZNxaDRgQy2th6e5z8j19-0YRGQ5ccowHPsqZ4ilMoZoromXnyzKfqkiWOs1uek6VCC3OvCpc137UZsDS3tDYgrs2n9ZuKPDE6oG4El_sAA%2Fvnanet_potal-chinh-thuc-dua-vao-khai-thac-toan-bo-nut-giao-long-thanh-8809541.jpg.avif&q=75)
 
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+越共中央政治局同意成立隆城经济特区 打造国家发展新动力
 
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://zh.vietnamplus.vn/article-post270930.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -462,22 +480,6 @@
 
 
 ---
-## 2026年河内创意设计节创意空间释放持久活力
-
-*2026-12-01*
-
-以“创意经济”为主题的本届创意设计节吸引近1000名工匠、艺术家、建筑师、设计师和创意主体参与，其中包括来自21个国家的近100名国际艺术家，通过将创意融入与城市生活密切相关的空间留下了深刻印象，为开发首都文化资源开辟了新思路。
-
-![芒巫仪式是芒族社群世代实践并传承的一系列习俗和信仰仪式。图自文化遗产局](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzWV1SArvvxzWqLYBsC9TWCIfPN-C37DNy3rbFCMYdhtc%2Fmo-muong.png.avif&q=75)
-
-越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》
-
-据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。
-
-> 原文出處：[2026年河内创意设计节创意空间释放持久活力](https://zh.vietnamplus.vn/article-post271918.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 促进胡志明市与瓦努阿图伙伴的合作
 
 *2026-12-04*
@@ -510,6 +512,38 @@
 
 
 ---
+## 越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问
+
+*2026-12-08*
+
+12月8日，越南国会主席陈青敏及夫人阮氏清娥和越南高级代表团离开河内，启程对哈萨克斯坦和俄罗斯进行正式访问。并共同主持越南国会与俄罗斯国家杜马合作委员会第五次会议。
+
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+
+> 原文出處：[越南国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问](https://zh.vietnamplus.vn/article-post272230.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南查鱼力争2027年出口额达24亿美元
+
+*2026-12-07*
+
+越南查鱼产业提出2027年全国查鱼产量保持在约190万吨，并力争实现出口额达24亿美元的目标。
+
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
+
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
+
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
+
+> 原文出處：[越南查鱼力争2027年出口额达24亿美元](https://zh.vietnamplus.vn/article-post272212.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇
 
 *2026-12-07*
@@ -523,20 +557,6 @@
 以色列目前被评为全球半导体技术领域顶尖的创新中心之一。在越南立志成为全球半导体供应链中重要一环以及《越南-以色列自由贸易协定》（VIFTA）大力展开的背景下，越通社驻以色列记者就以色列半导体产业发展战略及两国高科技合作前景，对拥有逾40年从业经验、曾就职于国际商用机器公司（IBM）长达37年的资深技术专家梅尔·沙莱夫（Mel Shalev）进行了采访。
 
 > 原文出處：[越南与以色列在实施《越以自贸协定》两年后拓展贸易与投资机遇](https://zh.vietnamplus.vn/article-post272205.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
-
-*2026-12-07*
-
-12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
-
-![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
-
-越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
-
-> 原文出處：[2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾](https://zh.vietnamplus.vn/article-post272207.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -627,22 +647,6 @@
 12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
 
 > 原文出處：[越南新增韩松洞全年探险旅游线路](https://zh.vietnamplus.vn/article-post272111.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 超级邮轮搭载数百名国际高端游客探索嘉莱文化
-
-*2026-12-04*
-
-12月4日，巴哈马籍超级邮轮“世界号”（The World）搭载约200名国际高端游客抵达嘉莱省归仁市，开启海上探索越南的行程。除了游览名胜古迹外，游客还亲身体验了当地文化、特色美食及风土人情，为面向高消费客群开发文化旅游产品开辟了新机遇。
-
-![曼谷—岘港直达航线开通仪式。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjzNZaPPeQ7RJB57Ys0s4GmJMEDNYE0AaSGUAQ1dDzy5jdZeOjsSyFI9cvWArG3-khpKRp0x57fGPI1TTlaWATKQNLSYsk7JocW-DONG7p34EjssKMwaXJ7NmudqCCZRNkDMffOv2NmtBzuzwUpZL87o%2Fvnanet_potal-da-nang-tang-cuong-ket-noi-hang-khong-mo-rong-thi-truong-khach-duong-dai-9190683.jpg.avif&q=75)
-
-泰国国家航空公司正式开通曼谷—岘港直达航线
-
-12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
-
-> 原文出處：[超级邮轮搭载数百名国际高端游客探索嘉莱文化](https://zh.vietnamplus.vn/article-post272101.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -795,22 +799,6 @@
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 > 原文出處：[2026年越南文化日：加拿大多元文化生活中的越南面包](https://zh.vietnamplus.vn/article-post272143.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会
-
-*2026-12-06*
-
-值此越南全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行。越共中央总书记、国家主席、中央军委书记苏林出席活动。
-
-![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
-
-第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
-
-2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
-
-> 原文出處：[越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会](https://zh.vietnamplus.vn/article-post272150.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

@@ -1,3 +1,23 @@
+## Lee says design, innovation key to pension schemes
+
+Chief Executive John Lee opened this year’s Global Forum on Private Pensions on Tuesday, saying good designs and i...
+
+Lee says design, innovation key to pension schemes
+
+2026-12-08 HKT 11:32
+
+![John Lee says digitalisation and openness to innovation have strengthened member protection while improving efficiency and lowering costs. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880700_1_L_20261208104757.jpg&q=75)
+
+John Lee says digitalisation and openness to innovation have strengthened member protection while improving efficiency and lowering costs. Photo: RTHK
+
+Chief Executive John Lee opened this year’s Global Forum on Private Pensions on Tuesday, saying good designs and innovation can strengthen retirement payment systems and better protect scheme members. The annual forum in Wan Chai brings together more than 1,000 participants, including pension regulators, experts and representatives from other international organisations. In his address, Lee said empowering pensions means harnessing market forces while guiding the system with purpose. Citing Hong Kong’s first five-year plan, he described the Mandatory Provident Fund, the city’s retirement savings system, as a fully funded, privately managed pillar of retirement protection. Under the "one country, two systems" principle, he added, pension funds can access both mainland and global capital markets through a trusted regulatory framework supported by the rule of law, a low-tax regime and deep asset-management expertise. "In short, Hong Kong empowers pension funds access to a sophisticated ecosystem of investment products, easily and safely," Lee said. "That's where 'good design' comes in. Our MPF system is mandatory. It covers nearly all employees and the self-employed, helping members build retirement savings throughout their working lives. "The system supports adequacy through mandatory contributions from both employers and employees. This is supplemented by voluntary contributions, including tax deductible voluntary contributions, together with the means of supporting employers in providing voluntary contributions to their employees." Lee added that reforms such as the eMPF platform, fee transparency and greater portability have improved cost efficiency and choice. Diversified fund options and member education, he said, are equally important in helping people make informed retirement decisions. Innovation has also delivered tangible results, from the default investment strategy – ready-made, globally diversified, fee-capped options that reduce risks as members approach retirement – to the completed eMPF platform, which covers all 24 MPF schemes. Together, Lee said, digitalisation and openness to innovation have strengthened member protection while improving efficiency and lowering costs. This is the second time Hong Kong has hosted the flagship event, with the last one being a decade ago. The two-day forum runs until Wednesday.
+
+Edited by Edmond Fong
+
+> 原文出處：[Lee says design, innovation key to pension schemes](https://news.rthk.hk/rthk/en/component/k2/1880700-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Funding delay may affect US troop deployment
 
 Funding delay may affect US troop deployment
@@ -1745,21 +1765,3 @@ The number of Americans filing for unemployment benefits tumbled last week to th
 Edited by Cecil Wong
 
 > 原文出處：[US unemployment claims tumble to lowest since 1969](https://news.rthk.hk/rthk/en/component/k2/1880246-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Barca's Yamal out until new year with hamstring injury
-
-Barca's Yamal out until new year with hamstring injury
-
-2026-12-04 HKT 08:16
-
-![Lamine Yamal's goal on Wednesday helped the Catalans go six points clear in La Liga. Photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880248_1_L_20261204002451.jpg&q=75)
-
-Lamine Yamal's goal on Wednesday helped the Catalans go six points clear in La Liga. Photo: Reuters
-
-Lamine Yamal will be out of action until after La Liga's Christmas break after picking up a hamstring injury, Barcelona said on Thursday. Barca said in a short statement: "Lamine Yamal has a mild right hamstring injury. He is expected to rejoin first team training after the break for the festive season." Star attacker Yamal played and scored in Wednesday's 2-1 win over Atletico Madrid which sent Barca six points clear at the top of the Spanish top flight. His injury means he will miss four domestic fixtures and Barca's Champions League match against Manchester City on Tuesday. The 19-year-old, who has scored 15 times in 19 appearances so far this season, could be back for Barca's local derby with Espanyol on January 3. (AFP)
-
-Edited by Cecil Wong
-
-> 原文出處：[Barca's Yamal out until new year with hamstring injury](https://news.rthk.hk/rthk/en/component/k2/1880248-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

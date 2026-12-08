@@ -1,3 +1,125 @@
+## 嫌执照费太贵不更新却继续非法酿酒逃税 韩国烧烤店两董事被罚逾19万元
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2Fstate_courts_file_cna_jeremy_long.png%3Fitok%3DXiCcqoo1&q=75)
+
+国家法院档案照。（图：CNA/Jeremy Long）
+
+韩国烧烤餐馆和韩式酒吧的两名董事嫌酿酒执照费太贵，决定不更新执照，却继续非法酿制韩国米酒（Makgeolli），并在两家餐饮场所出售牟利。两人多年来逃税逾4万元，认罪后被判罚款合计逾19万元。
+
+控方原本要求法官判两人合计罚款约28万至32万元，在法官下判后已针对刑罚提出上诉。
+
+国家法院的判词显示，两名被告分别是Kristin Tan Eu Lin和Lim Jian Ji, Jamie。他们是8 Colours Singapore私人有限公司及Joo Bar私人有限公司的董事，两家公司分别经营韩国烧烤餐馆Eight Korean BBQ和韩式酒吧Joo Bar。
+
+两人各面对十项抵触《关税法令》的控状，各承认其中四项，余项交由法官下判时一并考虑。
+
+判词显示，8 Colours从2014年12月至2017年11月持有酿酒执照，获准在韩国烧烤餐馆内酿制韩国米酒。
+
+Kristin负责处理执照及缴税事宜，Jamie则是向当局申报的酿酒师，负责监督酿酒工作。由于米酒产量不高，执照费用相对昂贵，公司于2017年11月决定不再更新执照。
+
+两人明知从同年11月29日起不得再酿酒，却继续非法酿酒。Jamie指示厨师继续酿制米酒，Kristin则负责安排购买及进口原材料，酿制的米酒在两家餐饮场所出售牟利。 两人明知须缴付酒税，却担心申请关税局准证会引起当局调查，揭发米酒来源，因此蓄意不申请准证，以节省执照费和酒税，增加利润。
+
+新加坡关税局人员去年3月12日突击检查两家餐饮场所，在Eight Korean BBQ发现五缸自酿韩国米酒，在Joo Bar则发现一缸。
+
+调查显示，这批米酒是在去年2月25日及3月1日非法酿制的，总量达52.73公升，未缴付的酒税约400元。
+
+关税局进一步调查后，揭发两人多年来非法酿酒及逃税的行为。两人单在2020年、2022年和2023年就非法酿制及出售超过2600公升米酒，逃税逾2万元。
+
+两人已于今年1月28日向关税局全额补缴逾4万3000元酒税。
+
+控辩双方均同意，Jamie负责餐馆日常运作及酿酒工作，还直接指示员工非法酿酒，罪责比主要扮演协助角色的Kristin重。
+
+不过，双方对逃税罪行应采用的量刑框架及罚款金额存在分歧。
+
+控方要求法官判两人合计罚款约28万至32万元，辩方则认为，控方建议采用的量刑框架并不适用于涉及酒类的逃税案件。
+
+法官认同辩方的论点，转而参考过去涉及酒税的案例下判。法官指出，两人为了增加利润蓄意犯案多年，并非一时冲动。不过，两人没有涉及犯罪集团，也没有采用复杂的逃税手段。
+
+考虑到两人没有犯罪前科、及早认罪，并已全额补缴酒税，法官最终就四项罪状判Kristin罚款约8万5220元，Jamie则被判罚款约10万5522元。
+
+两人目前正分期缴付罚款，控方已针对两人的刑罚提出上诉。
+
+> 原文出處：[嫌执照费太贵不更新却继续非法酿酒逃税 韩国烧烤店两董事被罚逾19万元](https://www.8world.com/singapore/korean-bbq-restaurant-and-bar-directors-fined-3363301)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 30亿元洗钱案被充公资产 维护和管理费达910万元
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F3b_money_laundering_case_asset_auction.png%3Fitok%3D_wFAWhAJ&q=75)
+
+格美华庭（Gramercy Park）一个双层顶楼公寓单位的内部。（图：莱坊）
+
+我国30亿元洗钱案中，当局须耗资910万元对被充公的资产进行维护和管理。过去三个月举行的九场房产拍卖会中，大约70个推出拍卖的房地产单位中，只有五个成功拍出。由于大部分房地产仍难以找到买家，维护这些资产的成本正持续增加。
+
+警方答复亚洲新闻台CNA询问时表示，警方和受委任的清盘人德勤（Deloitte）在2023到2025财政年，共花费910万元维护和管理被充公的资产，包括房地产、车辆和奢侈品等。这笔费用不包括缴付给政府的房地产税。
+
+尚未售出的房地产主要是豪华公寓，也包括少数商业房地产。拍卖起价从195万元到超过2500万元不等。
+
+受访拍卖业者指出，拍卖反应冷淡的主要原因是买卖双方对价格的预期存在差距。
+
+另外，这类总价高昂的房地产，潜在买家群体也相当有限。额外买方印花税（Additional Buyer's Stamp Duty，简称ABSD）的规定，也使豪华住宅许多“惯常的买家群体”却步。
+
+即使买家在拍卖会上出价，如果无法通过背景审查，也可能无法买入有关房地产。
+
+不过，也有部分买家选择在拍卖会结束后私下洽谈，并成功达成交易。目前不清楚总共有多少房地产通过私下洽谈成功出售。然而继续持有房地产也涉及成本。
+
+受访专家指出，当局有责任确保这些房地产以合理价格售出，不应为了加快销售而大幅降价。
+
+Lighthouse Property Consultants创办人Samuel Eyo表示：“对于一个价值4亿至5亿元的房地产组合，每降价1%，就意味着损失400万至500万元。这比一年的持有成本还高。卖得太便宜，所损失的价值会比多等一段时间更大。”
+
+他也认为，迄今花费的910万元维护费用，最终是可以收回的。10月拍卖会上以850万元售出的一个New Futura单位，已经几乎足以抵消三年的维护开支。
+
+针对尚未售出的房地产将如何处理，德勤答复亚洲新闻台询问时表示，出售房地产的工作仍在进行中。
+
+德勤将根据个别房地产的情况和当前市场状况，考虑采取适当的销售方式，包括再次举行拍卖会或采用其他合适的销售方式。
+
+德勤也将评估那些持续未能售出的房地产，还有哪些可行的变现方式。
+
+警方表示，截至今年3月底，累计已有14亿元款项纳入政府统合基金（Consolidated Fund），包括涉案银行户头内的现金和其他资产变现所得的款项。
+
+> 原文出處：[30亿元洗钱案被充公资产 维护和管理费达910万元](https://www.8world.com/singapore/91-million-spent-to-manage-3b-money-laundering-case-seized-assets-3363306)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 工料测量师行业推四项新措施 吸引人才推动AI应用
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fgrab_20261208_102922_742.jpg%3Fitok%3D2n-x4bdC&q=75)
+
+英兰妮在新加坡工料测量师大会上，宣布工料测量师行业的新措施。
+
+本地建筑工料测量师（quantity surveyors）行业推出四项新措施，以吸引更多人才加入、更清楚阐述工料测量工作的价值从而促进更公平的专业服务报酬，以及推动业者有效和负责任地使用人工智能。
+
+总理公署部长兼财政部及国家发展部第二部长英兰妮今天（8日）在新加坡工料测量师大会（Quantity Surveyors Convention）上，宣布其中三项措施。
+
+英兰妮说，工料测量师在我国建筑环境领域转型过程中扮演重要角色。为探讨如何提升行业水平而成立的工料测量师工作小组，今年9月发布报告，下一阶段就是落实建议。
+
+为吸引更多人才加入行业，新加坡测量师与估价师学会（Singapore Institute of Surveyors and Valuers）推出工料测量师职业发展指南（QS Playbook），主要对象是学生、家长和有意转行的人士。
+
+指南介绍工料测量师的工作性质、职业发展机会，以及入行所需的教育途径。公众可通过学会网站免费获取指南。学会也将同高等学府和学校合作推广指南。
+
+在这同时，学会也制定了工料测量专业价值阐述框架（Value Articulation Framework），列明工料测量师在项目不同阶段提供的服务范围，以及一般所需的时间和人力资源。
+
+这有助业者竞标时提出更能反映工作范围、复杂程度和所需资源的报价，也让客户能更全面地评估投标方案，从而提高行业透明度，促进更公平的专业服务报酬。
+
+此外，学会还推出工料测量行业人工智能应用指南（AI Guidelines for the QS Profession），涵盖数据保护、核实人工智能生成的内容、专业问责和对客户保持透明度等方面。
+
+英兰妮指出，采用人工智能能减轻工料测量师处理日常重复性工作的负担，让他们专注于提供更高增值的服务。
+
+“在发挥人工智能优势的同时，制定有效的保障措施同样重要，确保工料测量师继续运用专业判断并承担责任，同时让新入行者获得充分的实践机会和培训，培养专业判断能力。”
+
+根据新加坡测量师与估价师学会的文告，学会也将推出第四项措施，推出工料测量软件评测平台（QS Software Review Hub），协助从业者了解和评估新兴数码及人工智能解决方案。
+
+![政府成立工作小组 探讨提升工料测量师职业](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F04%2Fistock-1140392911.jpg%3Fitok%3DBMZW8VYo&q=75)
+
+> 原文出處：[工料测量师行业推四项新措施 吸引人才推动AI应用](https://www.8world.com/singapore/four-key-industry-initiatives-to-transform-the-qs-profession-3363261)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 骨痛热症病例回升 三个黑区集中在宏茂桥一带
 
 *2026-12-08*
@@ -406,95 +528,23 @@ Azalea表示，目前正持续监测相关平台和渠道，截至发送电邮�
 
 
 ---
-## 兀兰组屋凌晨失火 两人送院约60人疏散
+## 东京今年降雨量破纪录
 
-*2026-12-07*
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_222712.png%3Fitok%3Dm3NSOU3-&q=75)
+日本东京市中心地带今年的降雨量打破纪录。日本气象厅表示，东京市中心今年的降雨量达到2230毫米，创下1875年有记录以来的新高，并刷新1938年的旧纪录。东京的雨季一般在6月，但今年整个夏季，当地频频出现强降雨。单是9月份，降雨量就达到70厘米，比平均水平高出三倍。此外，东京今年也连续37天出现雨天，创下历史纪录。
 
-兀兰52通道第622座组屋一个二楼单位12月7日凌晨发生火灾。（图：谷歌地图）
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fistock-691761614.jpg%3Fitok%3DdoARCBSN&q=75)
 
-兀兰一座组屋凌晨发生火患，消防员从失火单位的卧室救出一人。现场约60人紧急疏散，两人因吸入浓烟被送往医院，
+日本东京市中心地带今年的降雨量打破纪录。
 
-民防部队答复《8视界新闻网》询问时表示，今天（7日）凌晨2点35分左右接获通报，指兀兰52通道第622座组屋发生火患。
+日本气象厅表示，东京市中心今年的降雨量达到2230毫米，创下1875年有记录以来的新高，并刷新1938年的旧纪录。
 
-火患涉及二楼一个单位客厅内的置物架，消防员使用一支水枪将火扑灭。
+东京的雨季一般在6月，但今年整个夏季，当地频频出现强降雨。单是9月份，降雨量就达到70厘米，比平均水平高出三倍。
 
-消防员在灭火行动中发现失火单位卧室内有一人，立即将他救出。
+此外，东京今年也连续37天出现雨天，创下历史纪录。
 
-两人因吸入浓烟被送往新加坡中央医院，其中一人来自失火单位。
-
-约60人在民防部队抵达前已从涉事组屋疏散。
-
-民防部队表示起火原因仍在调查中，并提醒公众提高警惕，预防火患。
-
-民防部队提醒，住宅火患最常见的三大原因是烹煮食物时无人看管、电器故障，以及点燃的物品无人看管。
-
-当局呼吁居民烹煮食物时不要离开，并保持炉灶、抽油烟机和烤箱清洁，避免油脂堆积。此外，也应避免电插座超负荷，以及让电子设备在无人看管或过夜时持续充电。
-
-民防部队也提醒公众，不要让点燃的香或香烟无人看管，并确保这些物品完全熄灭后才丢弃。
-
-> 原文出處：[兀兰组屋凌晨失火 两人送院约60人疏散](https://www.8world.com/singapore/woodlands-hdb-fire-3363056)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 新邮政推出羊年生肖邮票 明天起开放网上预购
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fsingpost_goat_stamp.jpg%3Fitok%3D6sh9mkGX&q=75)
-
-新加坡邮政推出羊年生肖邮票。（图：新加坡邮政）
-
-新加坡邮政推出羊年生肖邮票，公众明天（8日）起可上网预购，邮票将于明年1月8日正式发售。
-
-新邮政今天（7日）发文告说，羊年邮票共有两种面值，分别是6角2分的第一级本地邮资（1st Local）和2元邮票，图案由本地插画师林愿玲设计。
-
-6角2分的邮票采用白底蓝羊的设计，羊身上饰有花卉图案，羊角则融入多种色彩。2元邮票则以蓝色为背景，印有一大一小两只白羊，配上色彩鲜艳的花卉图案。
-
-贴有全套邮票并盖上羊年特别邮戳的首日封售价为4.95元，邮票纪念套售价为5.35元。
-
-新邮政也推出珍藏版羊年邮票张，内含一枚面值10元的纪念邮票，售价为19.15元。其他收藏品还包括明信片和小型张等。
-
-公众明天起可通过新邮政网上商店（shop.singpost.com）预购羊年邮票。
-
-明年1月8日起，公众也可到邮政总局的集邮柜台、淡滨尼集邮商店或新邮政网上商店购买邮票及相关礼品，售完为止。
-
-新邮政也将于明年1月6日至10日，在新邮政中心（SingPost Centre）中庭举办一年一度的农历新年集邮路演，时间为每天上午10点半至晚上9点。
-
-路演除了展售生肖邮票，也将推出促销优惠和节庆活动。集邮爱好者还可在现场取得路演独有的限量版日期邮戳和纪念戳。
-
-限量版羊年主题邮费标签也将从1月8日起在路演现场推出。
-
-> 原文出處：[新邮政推出羊年生肖邮票 明天起开放网上预购](https://www.8world.com/singapore/singpost-year-of-the-goat-stamps-3363031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 我国和阿曼寻求深化基建及再生能源合作
-
-*2026-12-07*
-
-尚达曼总统在阿曼展开国事访问的第二天，会见了当地高层官员，了解阿曼的经济转型计划。两国希望在基础设施和再生能源等领域深化合作。
-
-尚达曼总统同阿曼主管经济事务的副首相迪亚赞一起听取阿曼2040愿景发展蓝图的简报，了解阿曼如何推动经济转型，减少对石油和天然气的依赖。
-
-总统较早时也参观了阿曼国家博物馆，了解当地丰富的文化遗产和海洋历史，并会见马斯喀特之珠号仿古商船的船长。这艘仿照九世纪商船建造的船只，曾在2010年从阿曼航行到新加坡。
-
-Singapore and Oman seek deeper cooperation in infrastructure and renewable energy
-
-Singapore President Tharman Shanmugaratnam met with senior Omani officials on the second day of his state visit to the Sultanate. Among the key engagements, a briefing on Oman's ambitious plans to transform its economy, as both countries look to deepen cooperation in areas ranging from infrastructure to renewable energy.
-
-Mr Tharman received a briefing with the country's Deputy Prime Minister for Economic Affairs on its long-term development blueprint - or what's been termed Oman Vision 2040.
-
-Earlier in the day, Mr Tharman visited the National Museum, where he was given a glimpse into the Sultanate's rich cultural heritage and maritime history. He met with the captain who sailed the Jewel of Muscat - a reconstruction of a ninth-century trading vessel that famously sailed all the way from Oman to Singapore in 2010.
-
-总统较早时也参观了阿曼国家博物馆，了解当地丰富的文化遗产和海洋历史，并会见了马斯喀特之珠号仿古商船的船长。这艘仿照九世纪商船建造的船只，曾在2010年从阿曼一路航行到新加坡。
-
-尚达曼总统也同阿曼青年组织的代表交流。总统接下来将会见由新加坡工商联合总会率领的商务代表团成员，并在今晚出席招待会，同旅居阿曼的新加坡人交流。
-
-Tharman Shanmugaratnam
-
-> 原文出處：[我国和阿曼寻求深化基建及再生能源合作](https://www.8world.com/singapore/tharman-in-oman-day-2-3363006)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[东京今年降雨量破纪录](https://www.8world.com/world/japan-rain-3363336)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -619,10 +669,6 @@ A Nvidia shareholder filed a suit in a Delaware court on the 4th, alleging that 
 涉违反外国代理人相关法律 黄乐据报遭美国刑事调查
 
 ![涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
-
-约8.5万人兑换480万元保费折扣 支付终身健保保费
-
-![约8.5万人兑换480万元保费折扣 支付终身健保保费](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F6179180255352917583.jpg%3Fitok%3Dgtujqn6m&q=75)
 
 > 原文出處：[不满黄仁勋复职 英伟达股东起诉董事会](https://www.8world.com/world/nvidia-jensen-huang-3363251)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -844,36 +890,6 @@ Japan's defence budget for next year could exceed ¥10 trillion for the first ti
 
 
 ---
-## 英伟达、微软、OpenAI组联盟 推动AI代理互通
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t115829z_1729927235_rc2b6oawdyvc_rtrmadp_3_global-markets-bis.jpg%3Fitok%3DPFsxa_SD&q=75)
-
-英伟达、微软和OpenAI将筹组联盟，推动不同AI代理之间的兼容性。
-
-企业承诺支持新旧标准，让AI代理可共享数据和上下文信息，并邀请其他机构加入。
-
-倡议强调并非所有数据都须共享，聊天记录、记忆和个性化设置可保留在原平台。
-
-Nvidia, Microsoft and OpenAI form alliance to drive interoperability among AI agents
-
-Nvidia, Microsoft and OpenAI will form an alliance to promote compatibility among different AI agents. The companies pledged to support both new and old standards so AI agents can share data and contextual information, and invited other organisations to join. The initiative stressed that not all data has to be shared, and that chat histories, memories and personalised settings can remain on the original platform.
-
-晶片巨头英伟达、科技企业微软和人工智能企业OpenAI将筹组联盟，推进各类人工智能代理之间的兼容性。
-
-《彭博社》报道，根据倡议官网发布的信函，各企业承诺加大对全新和现有标准的支持，实现不同人工智能代理之间的数据和上下文信息共享。
-
-各企业也邀请其他机构加入。即使不加入，人工智能软件制造商也能通过应用程序介面，提升产品的兼容性。
-
-信函也指出，并非所有数据都需要共享，尤其是聊天记录、记忆和个性化设置，都可以合理地保留在人工智能代理或平台上。
-
-这项倡议的参与方还包括效率软件初创公司Notion。
-
-> 原文出處：[英伟达、微软、OpenAI组联盟 推动AI代理互通](https://www.8world.com/world/nvidia-microsoft-openai-3363181)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 意甲：菲奥伦蒂那击退卡利亚里
 
 *2026-12-08*
@@ -944,10 +960,6 @@ France's Christo Popov and South Korea's An Se-young won the BWF's annual awards
 
 English Premier League
 
-约8.5万人兑换480万元保费折扣 支付终身健保保费
-
-![约8.5万人兑换480万元保费折扣 支付终身健保保费](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F6179180255352917583.jpg%3Fitok%3Dgtujqn6m&q=75)
-
 > 原文出處：[英超：纽卡斯尔败给桑德兰](https://www.8world.com/sports/english-premier-league-3362371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
@@ -961,10 +973,6 @@ English Premier League
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-12-06t151251z_1468521518_up1emc6169dc8_rtrmadp_3_soccer-italy-laz-ata.jpg%3Fitok%3DnkMmpsJL&q=75)
 
 拉齐奥队门将曼达斯（Christos Mandas）在比赛中对亚特兰大队球员克尔斯托维奇（Nikola Krstovic）犯规，导致球队被判罚点球。照片摄于12月6日。（图：路透社）
-
-约8.5万人兑换480万元保费折扣 支付终身健保保费
-
-![约8.5万人兑换480万元保费折扣 支付终身健保保费](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F6179180255352917583.jpg%3Fitok%3Dgtujqn6m&q=75)
 
 > 原文出處：[意甲：拉齐奥憾平亚特兰大](https://www.8world.com/sports/serie-a-3362346)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1011,10 +1019,6 @@ Red Bull driver Max Verstappen won the Formula One Abu Dhabi Grand Prix. It was 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fap26340656377580.jpg%3Fitok%3DfZjV7uCZ&q=75)
 
 多特蒙德队门将科贝尔（Gregor Kobel）在对垒沙尔克队的比赛中扑球。照片摄于12月6日。（图：美联社）
-
-约8.5万人兑换480万元保费折扣 支付终身健保保费
-
-![约8.5万人兑换480万元保费折扣 支付终身健保保费](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F6179180255352917583.jpg%3Fitok%3Dgtujqn6m&q=75)
 
 > 原文出處：[德甲：沙尔克不敌多特蒙德](https://www.8world.com/sports/bundesliga-3362331)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
@@ -1156,6 +1160,118 @@ Italian Cup round of 16: Juventus beat Sassuolo 2-1 to advance to the quarter-fi
 
 
 ---
+## 因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+*2026-12-08*
+
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+One remark by Diana Yang led Bobby Chen and Chyi Chin to fight in a restaurant
+
+In an interview, Bobby Chen recalled that before his debut, he had produced albums including Diana Yang's Glass Heart and Chyi Chin's Wolf, and also spoke for the first time about the inside story behind his early conflict with Chyi Chin. Back then, Yang thanked Chyi Chin on a programme as the “producer” of Glass Heart, without mentioning Bobby Chen, who had actually overseen the production, leaving him feeling deeply slighted. Bobby Chen later brought up the matter while drinking with Chyi Chin, and the argument escalated into a physical fight at a restaurant before Chen Hsiao-hsia stepped in to break it up; after years of not speaking, the two publicly reconciled because of arrangements made by a Hunan TV programme, and still keep in touch occasionally now.
+
+陈升受访回忆出道前曾制作杨林《玻璃心》、齐秦《狼》等专辑，也首度谈及自己与齐秦早年的冲突内幕。
+
+当年杨林在节目中感谢齐秦是《玻璃心》“制作老师”，未提真正操刀制作的陈升，让陈升深感受冷落。
+
+陈升后来与齐秦喝酒谈及此事，两人在餐厅争执升级并动手，最终由陈小霞劝开；双方冷战多年后，因湖南卫视节目安排公开和解，如今偶尔仍有联系。
+
+（综合讯）陈升近日接受访问，回忆出道当歌手前曾担任杨林《玻璃心》、齐秦《狼》等专辑制作人的往事，也揭开了他与齐秦曾在餐厅大打出手的内幕。
+
+虽然轰动一时的《玻》是齐秦的词曲创作，当年杨林上电视节目时，却公开感谢齐秦是她最感激的“制作老师”，却没有提到真正负责《玻》制作的陈升。
+
+陈升当时刚好在母亲面前夸耀自己的制作成果，看到节目后顿时觉得受到冷落，甚至气得哭了，心里有种被兄弟出卖的感觉。
+
+后来齐秦约陈升喝酒，两人谈起此事发生争执。陈升当面质问齐秦：“兄弟是这样当的？”齐秦也不甘示弱，两人一言不合便动手互殴，打到鼻子流血、餐厅玻璃瓶碎落一地，最后靠陈小霞出面劝架才平息。
+
+事后两人冷战多年，直到多年后齐秦邀请陈升上湖南卫视节目，安排机会公开和解，两人才重新找回昔日兄弟情谊。
+
+两人如今偶尔仍有联系，也回到了从前的感觉。 觉。
+
+66岁陈升传乌龙死讯！恬娃紧急撤回悼念文
+
+![66岁陈升传乌龙死讯！恬娃紧急撤回悼念文](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F07%2F20250307_ent_bobby-chen_01.jpg%3Fitok%3DKUnOU6Q-&q=75)
+
+经典金曲陪你跨年，齐秦、林峯、光良滨海湾金沙接力开唱！
+
+![经典金曲陪你跨年，齐秦、林峯、光良滨海湾金沙接力开唱！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F20261116_ent_mbs_concert_01.jpg%3Fitok%3DuHZzgtmp&q=75)
+
+与齐秦分手后单身至今！王祖贤坦言：情债已经还完
+
+![与齐秦分手后单身至今！王祖贤坦言：情债已经还完](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ent_joey-wong.jpg%3Fitok%3DkuHRfNUa&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[因为杨林的一句话，陈升和齐秦在餐厅打起来了！](https://www.8world.com/e-news/diana-yang-words-sparked-a-fight-between-bobby-chen-and-chyi-chin-3363211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+*2026-12-08*
+
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+Golden Globe nominations out: Jeon Do-yeon becomes first Korean actor nominated for Best Actress, Drama
+
+The nominations for the 84th Golden Globe Awards have been announced, with Jeon Do-yeon in the running for Best Actress in a Motion Picture, Drama for “If Love Has a Tomorrow”, making her the first Korean actor to be nominated in that category; “If Love Has a Tomorrow” received four nominations in total. Christopher Nolan’s “The Odyssey” picked up nine nominations, making it this year’s most nominated film and setting a personal record for the most nominations for a single film by the director; Anne Hathaway is up for Best Supporting Actress in a Motion Picture for the film. Zendaya received nominations for leading actress in the film and television categories for “The Drama” and “Euphoria” respectively; Taylor Swift was nominated for Best Original Song for the end-credits track of “Toy Story 5”, while “Black Ball” and “Open Invitation” received seven nominations each.
+
+第84届金球奖入围名单出炉，全道嬿凭《假如爱有如果》角逐“最佳剧情片女主角”，成为首位获该奖项提名的韩国演员；《假如爱有如果》共入围4项。
+
+Christopher Nolan执导的“The Odyssey”拿下9项提名，成今年提名最多电影，也刷新他个人单片入围纪录；Anne Hathaway凭该片竞逐“最佳电影女配角”。
+
+Zendaya分别以“The Drama”和“Euphoria”入围电影、电视类女主角；Taylor Swift凭“Toy Story 5”片尾曲获“最佳原创歌曲”提名，“Black Ball”和“Open Invitation”各得7项提名。
+
+（综合讯）第84届金球奖（Golden Globe Awards）入围名单昨天（7日）公布。韩国影后全道嬿凭导演李沧东执导的《假如爱有如果》入围“最佳剧情片女主角”，成为首位获得金球奖该奖项提名的韩国演员，创下历史纪录。《假》共获4项提名。
+
+Anne Hathaway凭“The Odyssey”角逐“最佳电影女配角”。由Christopher Nolan执导的“The Odyssey”，以9项提名成为本届最大赢家，也创下其个人金球奖生涯单片最高提名纪录。
+
+Zendaya凭“The Drama”入围“电影音乐及喜剧类最佳女主角”，并凭电视剧“Euphoria”入围“电视剧情类最佳女主角”。
+
+Taylor Swift则凭“Toy Story 5”片尾曲入围“最佳原创歌曲”。
+
+“Black Ball”和“Open Invitation”则各获得7项提名。
+
+84th Golden Globe Awards
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[金球奖入围名单揭晓！影后全道嬿创韩国演员纪录](https://www.8world.com/movies-shows/84th-golden-globe-nominations-jeon-do-yeon-makes-history-3363226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
 
 *2026-12-07*
@@ -1229,102 +1345,6 @@ Italian Cup round of 16: Juventus beat Sassuolo 2-1 to advance to the quarter-fi
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！](https://www.8world.com/people/shannon-lee-3362721)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
-
-（图：艺人IG/ Steven Ong）
-
-在没有社媒和即时通讯软件的年代，想和偶像交流，靠的是一封封亲笔写下的信，而等待偶像回信的那份期待，也是如今不少资深电视迷难忘的追星回忆。
-
-一名网友Steven Ong 在FB群组“Heritage SG Memories”晒出一封珍藏了44年的亲笔回信，勾起昔日追星的美好回忆，而写信人正是本地资深艺人向云！
-
-这位网友配文写道：“1982年12月7日，你在哪里？”，他忆述当年年仅17岁的自己，曾写信给心仪的偶像向云。
-
-“这位小男孩，当年才17岁，他也真爱问，问东问西，问长问短，而这位姐姐还颇有耐性，不厌其烦一一回答他的所问。”
-
-网友形容，当时收到偶像回信的喜悦，非笔墨所能形容，而这封信连同照片，一收藏就是44年。
-
-从网友晒出的亲笔信可见，向云当年以工整的字迹，逐一回答这名小粉丝提出的问题，从为何改艺名、曾主持过哪些节目，到自己的生日、籍贯及兴趣等，都耐心地一一作答。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_xiangyun_02.jpeg%3Fitok%3DUVBFLw-D&q=75)
-
-谈及为何取艺名，向云在信中透露，这是公司的意思，认为这个名字比她的本名陈翠嫦来得更好听。她也提到，除了主持《信不信由你》和《斗歌竞艺》，也曾主持《歌林新蕾》，当时则较少在儿童剧中演出。
-
-有趣的是，向云还透露自己喜欢唱歌，却谦虚地表示唱得不好。得知粉丝希望听她唱歌，她也不忘提醒对方，自己曾在最后一期《信》中献唱，相信对方应该有看过。
-
-尽管粉丝足足等了8个月才收到回信，向云也特地在信中解释，虽然对方早在4月份寄出信件，但自己直到最近几个星期才收到，因此未能及时回复，并请对方原谅。
-
-信末，她不忘感谢粉丝的支持与鼓励，表示希望下次再收到对方的回信，还特地附上照片，最后以“顺祝：安康”和俏皮的“Bye-Bye”作结，并留下亲笔签名及日期。
-
-这篇珍贵又温暖的亲笔信照片曝光后，瞬间掀起不少集体回忆，也有人标注向云，并纷纷留言称赞她私下亲切友善的一面。
-
-![向云迎来65岁生日 步入“空巢期”曝晚年心愿](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F20261027_ent_xiangyun.jpg%3Fitok%3DsNHdumgG&q=75)
-
-![结婚37周年罕放闪 向云甜蜜告白陈之财！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F06%2F20260606_ent_xiang-yun-edmund-chen-1.jpg%3Fitok%3DKV-Bnj5Y&q=75)
-
-![如何在AI年代生存？AI给予向云超正面答复](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ent_xiangyun_ai.jpg%3Fitok%3D7UrnPWSl&q=75)
-
-![欧萱和“妈妈”向云畅聊拍戏往事，难忘和黄文永片场点滴](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F10%2F20260510_ent_xiangyun_jeanetteaw_huangwenyong.jpg%3Fitok%3DThPUTX_a&q=75)
-
-![陈熙日本举行婚礼 感谢向云缺席《红星大奖》见证自己的人生大事！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F19%2F20260419_ent_e-nerws_chen-xi-holds_wedding-in-japan_02.jpeg%3Fitok%3D7uH_GqQV&q=75)
-
-![7届视帝陈汉玮再争“最佳男主角”掀讨论，向云这样说！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F18%2F20260318_ent_xiangyun_01.jpg%3Fitok%3DetkUL9Np&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆](https://www.8world.com/e-news/xiang-yun-3362831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
-
-*2026-12-07*
-
-今年8月因摊主健康问题宣布结业的Ah Ong Hokkien Mee，时隔3个多月捎来好消息，已于12月1日在Geylang Bahru原址重新开档。
-
-店家日前在FB以中英文宣布复业的消息，并向一路支持他们的食客致谢：“感谢大家一直以来的耐心等候，感恩！期待再次与大家见面！”
-
-回顾今年7月，Ah Ong Hokkien Mee曾多次发布暂停营业的通知，随后于8月26日无奈宣布因摊主的健康状况而结束营业。如今重新开档才数日，已有网友在网上分享享用美食的照片，并直呼：“又能吃到久违的好味道了！”
-
-据悉，摊位自2023年开业，摊主Alvin Ong曾是圣淘沙名胜世界（Resorts World Sentosa）的酒店厨师，也相当重视食客的意见。他的招牌福建炒虾面主打镬气和采用鲜虾，分别有$6、$8、$10和$12 4种价位。
-
-地址：68 Geylang Bahru, 68 Choices Eating House, Singapore 330068 营业时间：11am至8.30pm（星期六休息）
-
-![不接父业，3年“炒”出10间分店！28岁小贩再创新品牌，升级版炒福建虾面追米其林梦](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_hawker_the_hokkien_mee_club_01.jpg%3Fitok%3DL_tKX9L-&q=75)
-
-![外婆的美食记忆埋下契机，前化学工程师开档卖“吃不腻”的炒福建虾面！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2F20260807_ls_hawker_mdm_zhang_hokkien_mee_01.jpg%3Fitok%3DUCcxGhvW&q=75)
-
-![工程系毕业生勇闯餐饮业！28岁年轻人开档卖炒福建虾面，$3起吃到](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ls_hawker_herng_haochi_01.jpg%3Fitok%3DeMPZgqlK&q=75)
-
-![CAPITAL 958《午餐GO GO GO》直击“隐形长龙”炒福建虾面，摊主亲曝美味秘诀！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F20%2F20260320_ls_capital-958_lunch_gogogo_01.jpg%3Fitok%3DpGBEOW1M&q=75)
-
-![“Uncle Peter炒福建虾面”搬新址！古早美味赢得好口碑的秘诀是……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F26%2F20250926_ls_uncle-peter-hokkien-mee_01.jpg%3Fitok%3DP5Fyl7HE&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！](https://www.8world.com/food/ah-ong-hokkien-mee-reopens-3362666)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1480,6 +1500,60 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 
 ---
+## 在一个数码时代，我们还需要圣诞老人吗？
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+在一个屏幕无处不在、电玩随时开启、人工智能几乎无所不能的年代，我们还需要圣诞老人吗？
+
+过去，孩子们盼着圣诞老人，是因为相信他会在平安夜驾着驯鹿雪橇，从遥远的北方赶来，把玩具和糖果悄悄塞进袜子里。那份快乐，源于一年一度的期待与纯真的想象。反观今天的孩子，有疑问可以问AI，想娱乐有无数网游，想要新玩具，父母也未必等到年底才买。科技让愿望实现得越来越快，却也让许多曾经珍贵的情感体验变得稀缺。
+
+正因如此，在这个什么都讲求效率的时代，圣诞老人不仅没有过时，反而显得更加必要。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_lifetips_do-we-still-need-santa-claus_02.jpg%3Fitok%3DW7QB6lSx&q=75)
+
+数码时代崇尚速度：点击屏幕，答案立刻跳出；输入指令，内容瞬间生成。习惯了“即时满足”的孩子，很容易忽略等待本身的价值。
+
+然而，圣诞老人一年只来一次。孩子必须提前写信、怀抱期盼，在平安夜前夕静静守候。这种一年一度的仪式感，教会孩子一个朴素的道理：美好的事物并非唾手可得，愿望也未必能立刻实现。懂得耐心等待，才会更珍惜拥有的一切，也才懂得心怀感恩。在万物加速的今天，这种“慢下来”的能力，比任何昂贵的礼物都更值得送给孩子。
+
+今天的孩子从不缺少玩具，缺少的是不被屏幕打扰的家庭时光。父母忙于工作，孩子沉迷手机，一家人即便坐在同一张沙发上，也未必有真正的交流。
+
+因此，圣诞老人的礼物，未必要是最新款的电子产品，它完全可以是一份“陪伴的约定”——一家人暂时放下手机，围坐一起玩桌游；在夜晚走到户外看星星；或者一起动手制作圣诞卡片，写下平日羞于启齿的感谢。圣诞老人提醒着孩子，也提醒着大人：真正的快乐不在虚拟世界里，一顿用心的晚餐、一场全情投入的游戏，本身就是最好的礼物。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_lifetips_do-we-still-need-santa-claus_04.jpg%3Fitok%3DkuffJLIT&q=75)
+
+人工智能可以生成华丽的祝福语，大数据也能精准推送孩子喜欢的商品，但真正打动人心的，从来不是礼物的价格或算法的精准，而是背后那份“愿意为你花心思”的诚意。
+
+圣诞老人顶着风雪、在深夜悄悄派送礼物的传说，看似充满童话色彩，实则传递着最真实的价值观：爱与关怀，需要付出与行动。科技让沟通变得无比便捷，却无法保证心与心的贴近——我们可以随时群发祝福，却未必愿意停下来倾听；可以一键下单网购，却未必肯花时间了解对方真正需要什么。圣诞老人守护的，正是这份算法算不出来的温度。
+
+或许，我们根本不必替圣诞老人换上高科技战衣，也不必让他改用无人机派送礼物。就让他继续穿着红衣、留着白胡子，驾着那架古老的驯鹿雪橇，在平安夜不慌不忙地到来。
+
+因为在数码时代，我们享受科技便利的同时，更需要为人与人之间的真实情感留出一块自留地。
+
+只要我们依然看重善意、期盼与真心，我们就永远需要——圣诞老人。
+
+![CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DmV40wVS8&q=75)
+
+![异国相遇、远嫁法国、携手创业，卓僡仪让葡萄酒的醇香飘进新加坡人的生活](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_food_sarah-toh-talks-about-french-wines_01.jpeg%3Fitok%3D4Kz60lWE&q=75)
+
+![新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[在一个数码时代，我们还需要圣诞老人吗？](https://www.8world.com/life/do-we-still-need-santa-claus-3363101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
 
 *2026-12-07*
@@ -1622,47 +1696,53 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
-## Coliwoo Hotel Changi Expo 2027年1月开业，入住能下厨、泡澡、唱K，还能录Podcast！
+## 何润东揭爱情剧背后人性黑暗面 现场改剧本挑战泰国女主角极限
 
-*2026-12-07*
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_01.jpg%3Fitok%3DRejv7p7h&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_cai-cheng-jun-tsao-yu-ning-peter-ho_01.jpg%3Fitok%3D8TFdmWyy&q=75)
 
-继今年7月开设走度假风路线的 Coliwoo Resort Changi 后，本地共享居住空间业者Coliwoo将于2027年1月推出全新的Coliwoo Hotel Changi Expo，让你的酒店住宿玩出新花样！
+爱情里的占有欲能让人走向多极端的地步？如果改变自己的命运，代价却是牺牲他人的幸福，你又会如何选择？由何润东担任导演兼编剧，曹佑宁、蔡程俊等参演的新台合拍剧《对你心动的预言》，结合爱情与穿越元素，隐藏着对人性、亲情及命运的深层探讨，3人畅谈剧集看点、角色塑造，也分享跨国剧组合作的幕后趣事。
 
-这家拥有368间客房的酒店，距离新加坡博览中心（Singapore EXPO）和 Expo地铁站仅5分钟步行路程，前往樟宜机场也只需约9分钟车程。除了地理位置便利，酒店内还能游泳、做瑜伽、唱K，甚至有专属Podcast录制空间！
+谈及剧集的最大看点，何润东直言爱情与穿越仅仅是故事的第一层，随着剧情推进，观众将看到更多关于人性与情感的刻画。
 
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_03.jpg%3Fitok%3DjPcNgXvk&q=75)
+何润东不避讳在作品中呈现人性的黑暗面，并透露自己向来喜欢探讨人性较为黑暗的一面，因此观众或许一开始以为自己在看一部爱情穿越剧，之后却会逐渐发现故事中埋藏的悬疑伏笔，以及令人意想不到的反转。
 
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_02.jpg%3Fitok%3DIPs_vF52&q=75)
+演员出身的何润东，此次身兼导演与编剧两职。他透露在创作剧本的过程中，自己早已在脑海中将每一个角色演过一遍。但他并不要求演员复制自己的表演方式，而是希望他们在保有个人诠释的同时，达到他心目中的表演高度。
 
-![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_04.jpg%3Fitok%3DGArYK3TA&q=75)
+在他看来，一部剧能否成功，关键在于观众是否相信角色是真实存在的，并愿意随着角色经历成长与喜怒哀乐。
 
-楼高10层的Coliwoo Hotel Changi Expo设有7种房型，从适合独自出差人士入住的Deluxe Single Studio，到最多可容纳6名成人的Three-Bedroom Studio，一个人住自在，多人同行也有足够的空间。
+对于何润东的执导风格，曹佑宁形容他是一名温暖、能给予演员安全感的导演。他不仅会给予演员发挥空间，也会明确传达自己对角色及表演的期待。蔡程俊则笑称，何润东是一名会让演员心甘情愿为他拼搏的导演，因为他总能透过沟通，让演员理解每一场戏背后的用意。
 
-客房设计以新加坡的热带自然景观为灵感，墙面绘有热带植物、花卉和鸟类图案，搭配翠绿色家具、暖色木纹地板和柔和色调的窗帘，加上大片窗户引入自然光，为空间增添几分绿意与度假氛围。
+曾是运动员的曹佑宁，此次在剧中饰演运动选手“何秉勋”，相似的背景也让他对角色多了一份共鸣。剧中角色背负着父亲的期待，而这份看似出于爱的关怀，却也为他带来沉重的压力。
 
-每间客房都配备附有浴缸的独立浴室、小厨房、洗烘一体机及办公空间，想泡个澡放松、自己下厨煮点宵夜，或是随时清洗衣物，都没问题。
+为了更深入理解角色，曹佑宁想起过去曾有类似经历的同学，并重新思考对方当年从事运动时的心情：“他当时在从事这个运动的时候，到底开不开心？这个喜欢的事情，到底有没有在他心里面变了质？”
 
-客房清洁服务也可根据住客的作息灵活安排。位于2楼的Panoramic Studio更采用轮椅友善设计，方便有行动需求的住客前往公共设施。
+另一边厢，蔡程俊饰演的“阿霖”是一名阳光、单纯的暖男，对待自己喜欢和深爱的人始终真诚，喜怒哀乐也毫不掩饰地写在脸上。蔡程俊坦言，最打动自己的正是角色身上那份难得的纯真。随着年龄增长，人们往往不再像年轻时那般单纯，而“阿霖”身上的特质，也让他格外有感触。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_05.jpeg%3Fitok%3DxvTvLrze&q=75)
+《对》集结新加坡、台湾及泰国演员，不同语言与文化背景，也为拍摄过程增添不少趣事。蔡程俊回忆，演员们初次见面时都有些害羞，甚至不知道该用华语还是泰语与泰国女主角Aokbab Chutimon Chuengcharoensukyin打招呼。由于她在开拍前对自己的华语能力还不太有信心，蔡程俊一度化身剧组里的临时翻译，在她遇到表达困难时伸出援手。
 
-住酒店除了睡个好觉，你也可到户外顶楼泳池游泳，或到健身房、瑜伽室活动筋骨，还可使用桑拿及冷水浸泡设施。
+曹佑宁也大赞Aokbab努力学习华文，积极融入剧组。随着拍摄时间渐长，大家之间的距离感也逐渐消失。
 
-想和朋友聚聚、展现歌喉，酒店也设有卡拉OK娱乐室、共享休闲空间及多功能活动室。有创作灵感时，甚至还有Podcast录制室可以使用。
+尽管女主角来自泰国，何润东在拍摄现场却丝毫没有因此降低要求，甚至维持自己临场修改剧本的习惯，让她现场背诵新台词。何润东解释之所以敢这么做，是因为相信Aokbab有这样的能力，而对方也明白修改剧本是为了让作品及角色变得更好，因此从未拒绝他的要求。
 
-酒店也计划推出一系列社群活动，包括健身养生活动、下班后的社交聚会及休闲娱乐节目，让住客有机会走出房间，认识新朋友。
+他笑言自己不断挑战Aokbab的极限，同时也肯定她对表演有着极高的自我要求，许多时候甚至不需要导演开口。
 
-酒店内还将设有由第三方业者经营的餐饮及零售店，想外出觅食或购物，附近就是Changi City Point购物商场，吃喝购物、采购日常用品都十分方便。
+呼应剧中关于改变命运的主题，当被问及如果改变自己的人生会影响他人，是否仍愿意这么做时，3人也分享了各自的人生观。
 
-Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从一晚至12个月灵活安排，无论是短期出差、参加展会，还是有较长期的住宿需求，都多了一个好选择！
+何润东认为，人与人之间本就存在着千丝万缕的联系，成年人在做决定时，应该考虑自己的行为会为他人带来什么后果，但也不能因为社会的道德压力而失去自我。如何在为自己着想与顾及他人之间取得平衡，是他认为每个人都必须面对的人生课题。
 
-地址：2 Changi Business Park Avenue 1 网站： https://coliwoo.com/
+曹佑宁则强调善的循环与包容的重要性，认为人与人之间若能多一些体谅，生活中的压力也会随之减少。蔡程俊则表示自己不愿意为了改变命运而影响他人，比起改写过去，他更愿意接受人生中的好与坏，因为正是这些经历，成就了今天的自己。
 
-![东部新度假选择！Coliwoo Resort Changi 7月开幕，380间客房打造新加坡首个共居度假村](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2F20260716_ls_coliwoo-resort-changi-_2_0.jpg%3Fitok%3D9sZ8GxuM&q=70)
+![新传媒ATF推介3部新剧 演员分享幕后拍摄趣事与挑战](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F1000104265.jpg%3Fitok%3D5sY9KdoE&q=75)
+
+![周益如挑战动作戏从零开始 获导演赞“真正的武打明星”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_zhou-yiru_02.jpg%3Fitok%3DYS6amO9n&q=75)
+
+![华策公布多部AI影视新作 章若楠现身ATF推介活动](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_zhang-ruonan-atf_01_0.jpg%3Fitok%3DU7t2W08o&q=75)
+
+![新传媒发掘亚洲原创故事 韩国作品“My Ex's Honeymoon”脱颖而出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_atf-mediacorp-coproduction-pitch_01.jpg%3Fitok%3DizfZ2HxZ&q=75)
 
 ---
 
@@ -1674,7 +1754,39 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[Coliwoo Hotel Changi Expo 2027年1月开业，入住能下厨、泡澡、唱K，还能录Podcast！](https://www.8world.com/travel/coliwoo-hotel-changi-expo-3362541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[何润东揭爱情剧背后人性黑暗面 现场改剧本挑战泰国女主角极限](https://www.8world.com/movies-shows/peter-ho-reveals-the-dark-side-of-human-nature-behind-romance-drama-love-3363311)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 伍思凯女儿录音前突失联，急坏制作人！
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_sky-wu-daughter-missing-before-recording.jpeg%3Fitok%3DjMI9DQWU&q=75)
+
+伍思凯的女儿伍悦是海豚刑警主唱。（图：互联网）
+
+（综合讯）《咱的歌2026：台语囡仔歌创作合辑》于12月1日正式上架，由金曲歌王陈建玮担任评审团总召及专辑总制作人，携手多位音乐人共同打造。这次作品风格多元，不仅融入不同音乐元素，甚至大胆将重金属唱腔加入儿歌，为传统儿童歌曲带来新鲜感。
+
+其中，海豚刑警（Dolphin Police）主唱伍悦（伍思凯的女儿）跨界演唱歌曲《弟弟弟弟》。接到邀约时，她自信表示：“儿歌？我的地盘！”没想到得知必须用台语演唱后，马上笑说：“台语喔……又要去淡水补习了！”她形容这次是自己录音生涯中最没有章法、最肆无忌惮的一次演出，也期待未来有机会挑战配音工作。
+
+负责制作歌曲的李英宏爆料，伍悦曾因为设错闹钟，录音前突然失联，让他一度担心是不是发生了什么意外，虚惊一场。
+
+歌曲《弟弟弟弟》以黑色幽默呈现孩子被大人捉弄时的委屈与反应。李英宏也借此分享自己的童年趣事，自曝小时候特别爱赖床，妈妈为了让他起床，竟然直接把冰块倒在他身上，让他瞬间惊醒，至今仍印象深刻。
+
+私底下喜欢小孩、也很享受当保姆的伍悦，更期待未来海豚刑警乐团有机会挑战儿歌创作，为乐坛带来不一样的音乐作品。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[伍思凯女儿录音前突失联，急坏制作人！](https://www.8world.com/e-news/wu-sikais-daughter-missing-before-recording-3363316)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1746,11 +1858,11 @@ Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从�
 
 *2026-12-08*
 
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
-
-没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
-
-3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_angel-chu-spotted-at-qishan-tianhou-temple-after-nono-imprisonment.jpeg%3Fitok%3DOL63-3tN&q=75)
 
@@ -1806,187 +1918,17 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 
 
 ---
-## 金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
-
-*2026-12-08*
-
-4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
-
-没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
-
-3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_movies_84th-golden-globe-nominations-jeon-do-yeon-makes-history.jpeg%3Fitok%3DPt0uhrNU&q=75)
-
-Golden Globe nominations out: Jeon Do-yeon becomes first Korean actor nominated for Best Actress, Drama
-
-The nominations for the 84th Golden Globe Awards have been announced, with Jeon Do-yeon in the running for Best Actress in a Motion Picture, Drama for “If Love Has a Tomorrow”, making her the first Korean actor to be nominated in that category; “If Love Has a Tomorrow” received four nominations in total. Christopher Nolan’s “The Odyssey” picked up nine nominations, making it this year’s most nominated film and setting a personal record for the most nominations for a single film by the director; Anne Hathaway is up for Best Supporting Actress in a Motion Picture for the film. Zendaya received nominations for leading actress in the film and television categories for “The Drama” and “Euphoria” respectively; Taylor Swift was nominated for Best Original Song for the end-credits track of “Toy Story 5”, while “Black Ball” and “Open Invitation” received seven nominations each.
-
-第84届金球奖入围名单出炉，全道嬿凭《假如爱有如果》角逐“最佳剧情片女主角”，成为首位获该奖项提名的韩国演员；《假如爱有如果》共入围4项。
-
-Christopher Nolan执导的“The Odyssey”拿下9项提名，成今年提名最多电影，也刷新他个人单片入围纪录；Anne Hathaway凭该片竞逐“最佳电影女配角”。
-
-Zendaya分别以“The Drama”和“Euphoria”入围电影、电视类女主角；Taylor Swift凭“Toy Story 5”片尾曲获“最佳原创歌曲”提名，“Black Ball”和“Open Invitation”各得7项提名。
-
-（综合讯）第84届金球奖（Golden Globe Awards）入围名单昨天（7日）公布。韩国影后全道嬿凭导演李沧东执导的《假如爱有如果》入围“最佳剧情片女主角”，成为首位获得金球奖该奖项提名的韩国演员，创下历史纪录。《假》共获4项提名。
-
-Anne Hathaway凭“The Odyssey”角逐“最佳电影女配角”。由Christopher Nolan执导的“The Odyssey”，以9项提名成为本届最大赢家，也创下其个人金球奖生涯单片最高提名纪录。
-
-Zendaya凭“The Drama”入围“电影音乐及喜剧类最佳女主角”，并凭电视剧“Euphoria”入围“电视剧情类最佳女主角”。
-
-Taylor Swift则凭“Toy Story 5”片尾曲入围“最佳原创歌曲”。
-
-“Black Ball”和“Open Invitation”则各获得7项提名。
-
-84th Golden Globe Awards
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[金球奖入围名单揭晓！影后全道嬿创韩国演员纪录](https://www.8world.com/movies-shows/84th-golden-globe-nominations-jeon-do-yeon-makes-history-3363226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 因为杨林的一句话，陈升和齐秦在餐厅打起来了！
-
-*2026-12-08*
-
-4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
-
-没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
-
-3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_diana-yang-words-sparked-a-fight-between-bobby-chen-and-chyi-chin.jpeg%3Fitok%3DEj6t1m6B&q=75)
-
-One remark by Diana Yang led Bobby Chen and Chyi Chin to fight in a restaurant
-
-In an interview, Bobby Chen recalled that before his debut, he had produced albums including Diana Yang's Glass Heart and Chyi Chin's Wolf, and also spoke for the first time about the inside story behind his early conflict with Chyi Chin. Back then, Yang thanked Chyi Chin on a programme as the “producer” of Glass Heart, without mentioning Bobby Chen, who had actually overseen the production, leaving him feeling deeply slighted. Bobby Chen later brought up the matter while drinking with Chyi Chin, and the argument escalated into a physical fight at a restaurant before Chen Hsiao-hsia stepped in to break it up; after years of not speaking, the two publicly reconciled because of arrangements made by a Hunan TV programme, and still keep in touch occasionally now.
-
-陈升受访回忆出道前曾制作杨林《玻璃心》、齐秦《狼》等专辑，也首度谈及自己与齐秦早年的冲突内幕。
-
-当年杨林在节目中感谢齐秦是《玻璃心》“制作老师”，未提真正操刀制作的陈升，让陈升深感受冷落。
-
-陈升后来与齐秦喝酒谈及此事，两人在餐厅争执升级并动手，最终由陈小霞劝开；双方冷战多年后，因湖南卫视节目安排公开和解，如今偶尔仍有联系。
-
-（综合讯）陈升近日接受访问，回忆出道当歌手前曾担任杨林《玻璃心》、齐秦《狼》等专辑制作人的往事，也揭开了他与齐秦曾在餐厅大打出手的内幕。
-
-虽然轰动一时的《玻》是齐秦的词曲创作，当年杨林上电视节目时，却公开感谢齐秦是她最感激的“制作老师”，却没有提到真正负责《玻》制作的陈升。
-
-陈升当时刚好在母亲面前夸耀自己的制作成果，看到节目后顿时觉得受到冷落，甚至气得哭了，心里有种被兄弟出卖的感觉。
-
-后来齐秦约陈升喝酒，两人谈起此事发生争执。陈升当面质问齐秦：“兄弟是这样当的？”齐秦也不甘示弱，两人一言不合便动手互殴，打到鼻子流血、餐厅玻璃瓶碎落一地，最后靠陈小霞出面劝架才平息。
-
-事后两人冷战多年，直到多年后齐秦邀请陈升上湖南卫视节目，安排机会公开和解，两人才重新找回昔日兄弟情谊。
-
-两人如今偶尔仍有联系，也回到了从前的感觉。 觉。
-
-66岁陈升传乌龙死讯！恬娃紧急撤回悼念文
-
-![66岁陈升传乌龙死讯！恬娃紧急撤回悼念文](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F07%2F20250307_ent_bobby-chen_01.jpg%3Fitok%3DKUnOU6Q-&q=75)
-
-经典金曲陪你跨年，齐秦、林峯、光良滨海湾金沙接力开唱！
-
-![经典金曲陪你跨年，齐秦、林峯、光良滨海湾金沙接力开唱！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F20261116_ent_mbs_concert_01.jpg%3Fitok%3DuHZzgtmp&q=75)
-
-与齐秦分手后单身至今！王祖贤坦言：情债已经还完
-
-![与齐秦分手后单身至今！王祖贤坦言：情债已经还完](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ent_joey-wong.jpg%3Fitok%3DkuHRfNUa&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[因为杨林的一句话，陈升和齐秦在餐厅打起来了！](https://www.8world.com/e-news/diana-yang-words-sparked-a-fight-between-bobby-chen-and-chyi-chin-3363211)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 在一个数码时代，我们还需要圣诞老人吗？
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-在一个屏幕无处不在、电玩随时开启、人工智能几乎无所不能的年代，我们还需要圣诞老人吗？
-
-过去，孩子们盼着圣诞老人，是因为相信他会在平安夜驾着驯鹿雪橇，从遥远的北方赶来，把玩具和糖果悄悄塞进袜子里。那份快乐，源于一年一度的期待与纯真的想象。反观今天的孩子，有疑问可以问AI，想娱乐有无数网游，想要新玩具，父母也未必等到年底才买。科技让愿望实现得越来越快，却也让许多曾经珍贵的情感体验变得稀缺。
-
-正因如此，在这个什么都讲求效率的时代，圣诞老人不仅没有过时，反而显得更加必要。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_lifetips_do-we-still-need-santa-claus_02.jpg%3Fitok%3DW7QB6lSx&q=75)
-
-数码时代崇尚速度：点击屏幕，答案立刻跳出；输入指令，内容瞬间生成。习惯了“即时满足”的孩子，很容易忽略等待本身的价值。
-
-然而，圣诞老人一年只来一次。孩子必须提前写信、怀抱期盼，在平安夜前夕静静守候。这种一年一度的仪式感，教会孩子一个朴素的道理：美好的事物并非唾手可得，愿望也未必能立刻实现。懂得耐心等待，才会更珍惜拥有的一切，也才懂得心怀感恩。在万物加速的今天，这种“慢下来”的能力，比任何昂贵的礼物都更值得送给孩子。
-
-今天的孩子从不缺少玩具，缺少的是不被屏幕打扰的家庭时光。父母忙于工作，孩子沉迷手机，一家人即便坐在同一张沙发上，也未必有真正的交流。
-
-因此，圣诞老人的礼物，未必要是最新款的电子产品，它完全可以是一份“陪伴的约定”——一家人暂时放下手机，围坐一起玩桌游；在夜晚走到户外看星星；或者一起动手制作圣诞卡片，写下平日羞于启齿的感谢。圣诞老人提醒着孩子，也提醒着大人：真正的快乐不在虚拟世界里，一顿用心的晚餐、一场全情投入的游戏，本身就是最好的礼物。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_lifetips_do-we-still-need-santa-claus_04.jpg%3Fitok%3DkuffJLIT&q=75)
-
-人工智能可以生成华丽的祝福语，大数据也能精准推送孩子喜欢的商品，但真正打动人心的，从来不是礼物的价格或算法的精准，而是背后那份“愿意为你花心思”的诚意。
-
-圣诞老人顶着风雪、在深夜悄悄派送礼物的传说，看似充满童话色彩，实则传递着最真实的价值观：爱与关怀，需要付出与行动。科技让沟通变得无比便捷，却无法保证心与心的贴近——我们可以随时群发祝福，却未必愿意停下来倾听；可以一键下单网购，却未必肯花时间了解对方真正需要什么。圣诞老人守护的，正是这份算法算不出来的温度。
-
-或许，我们根本不必替圣诞老人换上高科技战衣，也不必让他改用无人机派送礼物。就让他继续穿着红衣、留着白胡子，驾着那架古老的驯鹿雪橇，在平安夜不慌不忙地到来。
-
-因为在数码时代，我们享受科技便利的同时，更需要为人与人之间的真实情感留出一块自留地。
-
-只要我们依然看重善意、期盼与真心，我们就永远需要——圣诞老人。
-
-![CLASS 95 DJ Jean Danker跨界献声，推出首支原创圣诞单曲“What Is A Merry Christmas?”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_music_jean-danker-christmas-song_01.jpeg%3Fitok%3DmV40wVS8&q=75)
-
-![异国相遇、远嫁法国、携手创业，卓僡仪让葡萄酒的醇香飘进新加坡人的生活](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_food_sarah-toh-talks-about-french-wines_01.jpeg%3Fitok%3D4Kz60lWE&q=75)
-
-![新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[在一个数码时代，我们还需要圣诞老人吗？](https://www.8world.com/life/do-we-still-need-santa-claus-3363101)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
 ## 食谱：参巴虾米苏东
 
 *2026-12-07*
 
 材料：苏东（去内脏、去皮、洗净）/300g食用油/2汤匙红葱蓉/1汤匙红辣椒（剁碎）/1条小米椒（剁碎）/4条虾米（浸软后剁碎）/50g调味料：蚝油/1汤匙酱油/半汤匙白糖/4茶匙绍兴酒/1汤匙做法：1. 将处理好的苏东彻底洗净，在苏东内侧轻轻划上十字花刀，再切成适口大小。2. 锅中烧水至沸腾，放入苏东快速汆烫约10–20秒。看到苏东开始卷曲，立即捞起，沥干备用。3. 将油倒入锅中，以中火加热，放入红葱蓉，炒至微金黄色。4. 加入红辣椒、小米椒和虾米碎，持续翻炒2分钟，直到虾米香气充分释放，呈现浓郁干香。5. 加入调味料，快速翻炒均匀，让调味料与虾米辣椒充分融合。炒至酱汁稍微浓稠、香气四溢。6. 将汆烫好的苏东铺在盘中，把炒好的辣椒虾米酱均匀淋在苏东上，轻轻拌匀，让苏东吸收酱料的鲜香，趁热上桌。
 
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
-
-没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
-
-3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_food_sambal-sotong-with-dried-shrimp-recipe.jpeg%3Fitok%3DJByrzIJ4&q=75)
 
@@ -2025,56 +1967,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[食谱：参巴虾米苏东](https://www.8world.com/food/sambal-sotong-with-dried-shrimp-recipe-3363011)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！
-
-*2026-12-07*
-
-人已经在路上了，一摸口袋，你才发现自己把手机落在家里了！你的第一反应是：A. 天塌下来也要回去拿！不管前面有什么要事，都要火速折返。B. 算了，没带就没带吧！反正没有十万火急的大事，既来之则安之，难得清静一天。解析选A：高度自律的“掌控型人格”手机早已是你与外界保持秩序的桥梁。离开它，你焦虑的不是不便，而是“失控感”——怕漏接重要讯息、怕耽误正事，更怕生活节奏被打乱。你做事有条理、责任感极强，习惯把一切握在手里，在别人眼中非常靠谱；但只有你自己知道，你的神经其实常年紧绷，很少允许自己真正“断线”。天其实没那么容易塌下来。试着在周末给自己留一两小时的“无手机时间”，你会发现，世界离了你半天依然转得好好的，而你的心却能得到难得的喘息。选B：自带边界的“松弛感哲学家”你拥有极强的“心理钝感力”，不会被即时信息牵着鼻子走，甚至对这种被迫“人间蒸发”的清静隐隐有一丝享受。你活得通透，精神世界自给自足。没有手机刷，你也能看看窗外发呆，或专注享受眼前的时光——对你而言，“当下的体验”远比“随时的连线”重要。这份洒脱是你对抗内耗的最佳武器。不过遇上需要协作的场合，不妨借用身边人的电话或电脑给关键联系人报个平安，既保住从容，也不让等你的人白白焦急。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png%3Fitok%3DfisOC929&q=75)
-
-人已经在路上了，一摸口袋，你才发现自己把手机落在家里了！
-
-A. 天塌下来也要回去拿！不管前面有什么要事，都要火速折返。
-
-B. 算了，没带就没带吧！反正没有十万火急的大事，既来之则安之，难得清静一天。
-
-手机早已是你与外界保持秩序的桥梁。离开它，你焦虑的不是不便，而是“失控感”——怕漏接重要讯息、怕耽误正事，更怕生活节奏被打乱。
-
-你做事有条理、责任感极强，习惯把一切握在手里，在别人眼中非常靠谱；但只有你自己知道，你的神经其实常年紧绷，很少允许自己真正“断线”。
-
-天其实没那么容易塌下来。试着在周末给自己留一两小时的“无手机时间”，你会发现，世界离了你半天依然转得好好的，而你的心却能得到难得的喘息。
-
-你拥有极强的“心理钝感力”，不会被即时信息牵着鼻子走，甚至对这种被迫“人间蒸发”的清静隐隐有一丝享受。
-
-你活得通透，精神世界自给自足。没有手机刷，你也能看看窗外发呆，或专注享受眼前的时光——对你而言，“当下的体验”远比“随时的连线”重要。
-
-这份洒脱是你对抗内耗的最佳武器。不过遇上需要协作的场合，不妨借用身边人的电话或电脑给关键联系人报个平安，既保住从容，也不让等你的人白白焦急。
-
-![什么时候为手机充电，暴露了你的真实个性！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F20261012_ls_lifetips_quiz-when-will-you-charge-your-handphone_01.jpg%3Fitok%3DeJ4kk-rk&q=75)
-
-![一家人气新餐厅开张了，你会……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3DcJOl7lQt&q=75)
-
-![从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg%3Fitok%3DzvCHJlo9&q=75)
-
-![如果世界只剩下黑与白，你会站在哪一块领土？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_lifetips_quiz-black-or-white.png%3Fitok%3D139Ni4Rv&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！](https://www.8world.com/life/quiz-are-you-a-control-freak-or-a-free-spirit-when-you-left-your-phone-at-3362921)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2270,11 +2162,11 @@ B. 算了，没带就没带吧！反正没有十万火急的大事，既来之�
 
 中国歌手en王翊恩即将带着全新“LISTEN”世界巡回演唱会来新加坡开唱！继“你好，en世界巡回演唱会”之后，王翊恩开启全新巡演，并将于2027年1月24日（星期日）6pm在圣淘沙名胜世界会议中心与新加坡歌迷见面，透过音乐分享自己的成长与创作历程。这次巡演不仅延续他独特的音乐风格，也将在舞台视觉、音响配置及曲目编排方面带来全新呈现，为歌迷带来不一样的视听体验。对于一直透过耳机聆听王翊恩歌曲的歌迷来说，这次终于有机会在现场感受熟悉的旋律，与全场观众一起大合唱，留下难忘的音乐回忆。演唱会主办方目前尚未公布票价、售票日期及其他相关详情，有待进一步官宣。en王翊恩“LISTEN”世界巡回演唱会（新加坡站）日期：2027年1月24日（星期日）时间：6pm地点：圣淘沙名胜世界会议中心
 
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
-
-没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
-
-3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2F20261206_ent_en_01.jpg%3Fitok%3D5PcicjIR&q=75)
 
@@ -2325,6 +2217,46 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[en王翊恩2027年1月来新开唱！](https://www.8world.com/music/en-wang-yien-3361831)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_ah_ong_hokkien_mee_01.jpg%3Fitok%3D-5EgfK7k&q=75)
+
+今年8月因摊主健康问题宣布结业的Ah Ong Hokkien Mee，时隔3个多月捎来好消息，已于12月1日在Geylang Bahru原址重新开档。
+
+店家日前在FB以中英文宣布复业的消息，并向一路支持他们的食客致谢：“感谢大家一直以来的耐心等候，感恩！期待再次与大家见面！”
+
+回顾今年7月，Ah Ong Hokkien Mee曾多次发布暂停营业的通知，随后于8月26日无奈宣布因摊主的健康状况而结束营业。如今重新开档才数日，已有网友在网上分享享用美食的照片，并直呼：“又能吃到久违的好味道了！”
+
+据悉，摊位自2023年开业，摊主Alvin Ong曾是圣淘沙名胜世界（Resorts World Sentosa）的酒店厨师，也相当重视食客的意见。他的招牌福建炒虾面主打镬气和采用鲜虾，分别有$6、$8、$10和$12 4种价位。
+
+地址：68 Geylang Bahru, 68 Choices Eating House, Singapore 330068 营业时间：11am至8.30pm（星期六休息）
+
+![不接父业，3年“炒”出10间分店！28岁小贩再创新品牌，升级版炒福建虾面追米其林梦](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_hawker_the_hokkien_mee_club_01.jpg%3Fitok%3DL_tKX9L-&q=75)
+
+![外婆的美食记忆埋下契机，前化学工程师开档卖“吃不腻”的炒福建虾面！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F07%2F20260807_ls_hawker_mdm_zhang_hokkien_mee_01.jpg%3Fitok%3DUCcxGhvW&q=75)
+
+![工程系毕业生勇闯餐饮业！28岁年轻人开档卖炒福建虾面，$3起吃到](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ls_hawker_herng_haochi_01.jpg%3Fitok%3DeMPZgqlK&q=75)
+
+![CAPITAL 958《午餐GO GO GO》直击“隐形长龙”炒福建虾面，摊主亲曝美味秘诀！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F20%2F20260320_ls_capital-958_lunch_gogogo_01.jpg%3Fitok%3DpGBEOW1M&q=75)
+
+![“Uncle Peter炒福建虾面”搬新址！古早美味赢得好口碑的秘诀是……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F26%2F20250926_ls_uncle-peter-hokkien-mee_01.jpg%3Fitok%3DP5Fyl7HE&q=75)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！](https://www.8world.com/food/ah-ong-hokkien-mee-reopens-3362666)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2392,21 +2324,41 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 
 
 ---
-## 海南宝剩余三间餐馆全关？樟宜机场过境区咖啡吐司店照常营业
+## 手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！
 
-*2026-12-04*
+*2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75)
+人已经在路上了，一摸口袋，你才发现自己把手机落在家里了！你的第一反应是：A. 天塌下来也要回去拿！不管前面有什么要事，都要火速折返。B. 算了，没带就没带吧！反正没有十万火急的大事，既来之则安之，难得清静一天。解析选A：高度自律的“掌控型人格”手机早已是你与外界保持秩序的桥梁。离开它，你焦虑的不是不便，而是“失控感”——怕漏接重要讯息、怕耽误正事，更怕生活节奏被打乱。你做事有条理、责任感极强，习惯把一切握在手里，在别人眼中非常靠谱；但只有你自己知道，你的神经其实常年紧绷，很少允许自己真正“断线”。天其实没那么容易塌下来。试着在周末给自己留一两小时的“无手机时间”，你会发现，世界离了你半天依然转得好好的，而你的心却能得到难得的喘息。选B：自带边界的“松弛感哲学家”你拥有极强的“心理钝感力”，不会被即时信息牵着鼻子走，甚至对这种被迫“人间蒸发”的清静隐隐有一丝享受。你活得通透，精神世界自给自足。没有手机刷，你也能看看窗外发呆，或专注享受眼前的时光——对你而言，“当下的体验”远比“随时的连线”重要。这份洒脱是你对抗内耗的最佳武器。不过遇上需要协作的场合，不妨借用身边人的电话或电脑给关键联系人报个平安，既保住从容，也不让等你的人白白焦急。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_the-hainan-story-1.jpg%3Fitok%3D0jVAMtFT&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
 
-本地餐饮连锁“海南宝”（The Hainan Story）近期传出关闭旗下最后3间餐馆，裕廊坊、星耀樟宜和Hotel Boss的门店陆续被拍到大门深锁，引发不少食客关注。不过，并非品牌旗下所有业务都停摆，樟宜机场集团（Changi Airport Group）答复媒体询问时表示，位于机场过境区的The Hainan Story Coffee & Toast分店仍照常营业。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png%3Fitok%3DfisOC929&q=75)
 
-从11月底开始，社交媒体上陆续流传海南宝在裕廊坊、星耀樟宜和Hotel Boss的店面已关闭的照片，品牌官网也显示“暂时无法使用”。
+人已经在路上了，一摸口袋，你才发现自己把手机落在家里了！
 
-这已不是海南宝第一次关店。今年2月，品牌位于Hillion Mall和Tampines Mall的分店结束营业时，就曾引发外界对其前景的猜测。当时海南宝回应称，关店是“更广泛的战略业务检讨与重组计划”的一部分，目的是加强品牌的长期可持续性，让公司能精简运营、缩小足迹，并在充满挑战的营运环境中谨慎管理成本，提升剩余门店的整体效率。
+A. 天塌下来也要回去拿！不管前面有什么要事，都要火速折返。
 
-海南宝创立于2020年，主打现代化海南与新加坡风味料理，旗下有全服务餐馆、烘焙坊和休闲餐饮。巅峰时期，品牌在新加坡共经营13间门店。如今最后3间餐馆也熄灯，品牌接下来会如何调整，仍有待官方进一步说明。
+B. 算了，没带就没带吧！反正没有十万火急的大事，既来之则安之，难得清静一天。
+
+手机早已是你与外界保持秩序的桥梁。离开它，你焦虑的不是不便，而是“失控感”——怕漏接重要讯息、怕耽误正事，更怕生活节奏被打乱。
+
+你做事有条理、责任感极强，习惯把一切握在手里，在别人眼中非常靠谱；但只有你自己知道，你的神经其实常年紧绷，很少允许自己真正“断线”。
+
+天其实没那么容易塌下来。试着在周末给自己留一两小时的“无手机时间”，你会发现，世界离了你半天依然转得好好的，而你的心却能得到难得的喘息。
+
+你拥有极强的“心理钝感力”，不会被即时信息牵着鼻子走，甚至对这种被迫“人间蒸发”的清静隐隐有一丝享受。
+
+你活得通透，精神世界自给自足。没有手机刷，你也能看看窗外发呆，或专注享受眼前的时光——对你而言，“当下的体验”远比“随时的连线”重要。
+
+这份洒脱是你对抗内耗的最佳武器。不过遇上需要协作的场合，不妨借用身边人的电话或电脑给关键联系人报个平安，既保住从容，也不让等你的人白白焦急。
+
+![什么时候为手机充电，暴露了你的真实个性！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F20261012_ls_lifetips_quiz-when-will-you-charge-your-handphone_01.jpg%3Fitok%3DeJ4kk-rk&q=75)
+
+![一家人气新餐厅开张了，你会……](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3DcJOl7lQt&q=75)
+
+![从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg%3Fitok%3DzvCHJlo9&q=75)
+
+![如果世界只剩下黑与白，你会站在哪一块领土？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_lifetips_quiz-black-or-white.png%3Fitok%3D139Ni4Rv&q=75)
 
 ---
 
@@ -2418,7 +2370,111 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
-> 原文出處：[海南宝剩余三间餐馆全关？樟宜机场过境区咖啡吐司店照常营业](https://www.8world.com/food/the-hainan-story-closes-remaining-restaurants-3360371)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！](https://www.8world.com/life/quiz-are-you-a-control-freak-or-a-free-spirit-when-you-left-your-phone-at-3362921)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 把优质狗粮当一餐 “Human-grade”宠物食品真的可以安心吃？
+
+*2026-12-07*
+
+一名新加坡女生为了支持同学创业，竟把狗粮当成晚餐，还一口气吃光两包！她将同学研发的三文鱼鳕鱼味和鸭肉味“人类级别”（Human-grade）湿狗粮解冻、加味精加热后当正餐享用。“Human-grade”这个标签通常仅代表“原料达到人类食用级别”，并不意味着整款产品的营养配方、加工杀菌与监管标准都符合人类食品规范。偶尔出于好奇尝一两口未必伤身，但若当成正餐长期食用，健康隐患可不小。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_01.jpg%3Fitok%3DerFyK5qx&q=75)
+
+一名新加坡女生为了支持同学创业，竟把狗粮当成晚餐，还一口气吃光两包！
+
+她将同学研发的三文鱼鳕鱼味和鸭肉味“人类级别”（Human-grade）湿狗粮解冻、加味精加热后当正餐享用。
+
+“Human-grade”这个标签通常仅代表“原料达到人类食用级别”，并不意味着整款产品的营养配方、加工杀菌与监管标准都符合人类食品规范。偶尔出于好奇尝一两口未必伤身，但若当成正餐长期食用，健康隐患可不小。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_03.jpg%3Fitok%3DecPxrsxj&q=75)
+
+猫狗与人类的生理代谢截然不同，狗粮配方专为动物打造，若人类长期照单全收，容易引发以下失衡：
+
+脂溶性维生素过量：部分狗粮会强化维生素A和D，人类过量摄取会在体内累积，长期恐导致肝脏损伤、骨骼疼痛及高钙血症。
+
+高蛋白与高嘌呤负担：动物蛋白、内脏与肉粉比例偏高，长期大量食用会加重代谢负担，推高尿酸、痛风及结石风险。
+
+缺乏纤维与维生素C：狗粮无法提供人体必需的膳食纤维与植物营养素，长期代餐容易引发营养不良及便秘。
+
+该名女生在视频中先解冻再开火加热，虽能降低部分微生物风险，却未必能完全消除隐患。宠物食品与人类食品的加工、包装及储运标准不同，尤其是生肉、冻干或未经充分杀菌的产品，较易潜藏沙门氏菌、大肠杆菌及李斯特菌。若解冻温控不当或加热不彻底，轻则腹痛、腹泻、呕吐，重则引发严重感染。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_02.jpg%3Fitok%3DDOTSJ3jH&q=70)
+
+为补充钙质与矿物质，狗粮常添加骨粉、软骨及特定内脏，此外不少湿粮为提升适口性，钠和脂肪含量也偏高。这些成分未必有毒，但若处理与加工未达人类食用级标准，未磨细的骨骼碎片可能划伤消化道，而长期高油高钠饮食，更会对血压与心血管造成负担。
+
+说到底，“原料可给人吃”与“成品适合人吃”完全是两回事。若真把狗粮当成日常蛋白质来源或平价代餐，可就是拿自己的健康开玩笑了！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[把优质狗粮当一餐 “Human-grade”宠物食品真的可以安心吃？](https://www.8world.com/bodysos/is-human-grade-et-food-really-safe-for-humans-3362821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## Coliwoo Hotel Changi Expo 2027年1月开业，入住能下厨、泡澡、唱K，还能录Podcast！
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_01.jpg%3Fitok%3DRejv7p7h&q=75)
+
+继今年7月开设走度假风路线的 Coliwoo Resort Changi 后，本地共享居住空间业者Coliwoo将于2027年1月推出全新的Coliwoo Hotel Changi Expo，让你的酒店住宿玩出新花样！
+
+这家拥有368间客房的酒店，距离新加坡博览中心（Singapore EXPO）和 Expo地铁站仅5分钟步行路程，前往樟宜机场也只需约9分钟车程。除了地理位置便利，酒店内还能游泳、做瑜伽、唱K，甚至有专属Podcast录制空间！
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_03.jpg%3Fitok%3DjPcNgXvk&q=75)
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_02.jpg%3Fitok%3DIPs_vF52&q=75)
+
+![（图：商家提供）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_04.jpg%3Fitok%3DGArYK3TA&q=75)
+
+楼高10层的Coliwoo Hotel Changi Expo设有7种房型，从适合独自出差人士入住的Deluxe Single Studio，到最多可容纳6名成人的Three-Bedroom Studio，一个人住自在，多人同行也有足够的空间。
+
+客房设计以新加坡的热带自然景观为灵感，墙面绘有热带植物、花卉和鸟类图案，搭配翠绿色家具、暖色木纹地板和柔和色调的窗帘，加上大片窗户引入自然光，为空间增添几分绿意与度假氛围。
+
+每间客房都配备附有浴缸的独立浴室、小厨房、洗烘一体机及办公空间，想泡个澡放松、自己下厨煮点宵夜，或是随时清洗衣物，都没问题。
+
+客房清洁服务也可根据住客的作息灵活安排。位于2楼的Panoramic Studio更采用轮椅友善设计，方便有行动需求的住客前往公共设施。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_coliwoo_hotel_changi_expo_05.jpeg%3Fitok%3DxvTvLrze&q=75)
+
+住酒店除了睡个好觉，你也可到户外顶楼泳池游泳，或到健身房、瑜伽室活动筋骨，还可使用桑拿及冷水浸泡设施。
+
+想和朋友聚聚、展现歌喉，酒店也设有卡拉OK娱乐室、共享休闲空间及多功能活动室。有创作灵感时，甚至还有Podcast录制室可以使用。
+
+酒店也计划推出一系列社群活动，包括健身养生活动、下班后的社交聚会及休闲娱乐节目，让住客有机会走出房间，认识新朋友。
+
+酒店内还将设有由第三方业者经营的餐饮及零售店，想外出觅食或购物，附近就是Changi City Point购物商场，吃喝购物、采购日常用品都十分方便。
+
+Coliwoo Hotel Changi Expo提供企业和长住住宿配套，住宿期限可从一晚至12个月灵活安排，无论是短期出差、参加展会，还是有较长期的住宿需求，都多了一个好选择！
+
+地址：2 Changi Business Park Avenue 1 网站： https://coliwoo.com/
+
+![东部新度假选择！Coliwoo Resort Changi 7月开幕，380间客房打造新加坡首个共居度假村](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2F20260716_ls_coliwoo-resort-changi-_2_0.jpg%3Fitok%3D9sZ8GxuM&q=70)
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[Coliwoo Hotel Changi Expo 2027年1月开业，入住能下厨、泡澡、唱K，还能录Podcast！](https://www.8world.com/travel/coliwoo-hotel-changi-expo-3362541)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2607,132 +2663,6 @@ Watcha Matcha提供超过15款选择，饮品售价介于$7至$12，除了经典
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[浮罗交怡：海岛假期的另一面](https://www.8world.com/travel/langkawi-3361686)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区
-
-*2026-12-05*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-main.jpg%3Fitok%3DPQHi2SYO&q=75)
-
-去曼谷只懂逛街、按摩、跑咖啡馆？这次不妨换个玩法！从Lisa新歌“SaWaDiKa”MV取景地Dib Bangkok当代艺术馆，到规模直逼两个VivoCity的新晋创意园区Cloud 11，都值得加入你的旅行清单。跟着这张文青新地图，解锁不一样的曼谷！
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib1.jpg%3Fitok%3DTv-MbKq5&q=75)
-
-谁能想到，一座1980年代的钢铁仓库，竟摇身一变成为曼谷最潮的艺术打卡地，连Lisa都来这里拍MV！
-
-去年12月开幕的当代艺术馆Dib Bangkok，由日本建筑大师安藤忠雄的弟子、泰裔建筑师Kulapat Yantrasast操刀设计，保留旧仓库的工业建筑元素，巧妙融入清水混凝土、玻璃与自然光。“Dib”在泰语里有原始真实之意，整个空间没有过多装饰，光影本身就是一道风景。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib2.jpg%3Fitok%3Dqy83o8y4&q=75)
-
-白色螺旋楼梯：从地下停车场盘旋而上，流畅的弧线搭配极简的纯白空间，随手一拍就是艺术大片。想复刻MV同款画面，记得从楼梯下方往上拍。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib3.jpg%3Fitok%3DrctwiCTc&q=75)
-
-通往“Straight Up”的楼梯：笔直的阶梯连接美国艺术家James Turrell创作的圆柱形艺术空间，利落的几何线条在蓝天衬托下格外抢眼。MV中，Lisa与舞群就在这里霸气登场。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib4.jpg%3Fitok%3DhFn1kORe&q=75)
-
-户外广场与“Pars pro Toto”：粗犷的工业风建筑、造型独特的锥形展厅，加上德国艺术家Alicja Kwade创作的石球装置“Pars pro Toto”，让整个广场宛如科幻电影场景，为Lisa与舞群的劲歌热舞增添几分神秘感。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib5.jpg%3Fitok%3DDmqyesTB&q=75)
-
-难得来到这里，不妨买票好好逛展。正在举行的“Giving Life”特展汇集33名泰国及国际艺术家的逾160件作品，展期至2027年5月3日。泰国当代艺术先驱Montien Boonma将佛教思想融入创作，甚至运用草药香气，让观众不只用眼睛，也能用鼻子欣赏艺术。
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib7.jpg%3Fitok%3DC_rNQfDr&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib6.jpg%3Fitok%3DU_ZFKe9z&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib9.jpg%3Fitok%3DX54NqWgV&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib8.jpg%3Fitok%3DLCIBt7e5&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib10.jpg%3Fitok%3Dru7olXS3&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib11.jpg%3Fitok%3DcKObBcU2&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib12.jpg%3Fitok%3Dw9yjrdV3&q=40)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-dib13.jpg%3Fitok%3DV7-3XjJH&q=75)
-
-另一名泰国艺术家Somboon Hormtientong的装置作品“The Unheard Voice”也颇有意思。他将旧佛寺的木柱视如逝去的亲人，还请来14名僧侣为它们举行丧葬仪式。馆方特地备有坐垫，据导览员透露，甚至有访客在这里静坐冥想。
-
-地址 ：111 Soi Sukhumvit 40, Bangkok 交通 ：搭乘BTS至Ekkamai站，步行约20分钟，或转搭德士前往。 门票 ：700泰铢（约S$28） 网站 ： https://dibbangkok.org
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud1.jpg%3Fitok%3DdCfQ3SdV&q=75)
-
-本地最大商场VivoCity已经够你逛到腿软了吧？曼谷新晋创意地标Cloud 11的总楼面面积达25.4万平方米，相当于近两个VivoCity！
-
-今年7月开幕的Cloud 11，由屡获国际大奖的挪威建筑事务所Snøhetta联手泰国A49设计。通透的玻璃建筑、抢眼的明黄色步道，加上错落有致的绿植，光是建筑本身就够你拍个不停。
-
-Cloud 11的野心可不小，目标是成为亚洲创意产业的大本营。从专业录音棚、内容制作空间，到独立电影院、艺术画廊及现场音乐表演空间Melt Livehouse，连时下流行的板式网球（Padel）球场都有。创意工作者在这里追梦，游客也能玩出新花样。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud2.jpg%3Fitok%3DjG1wxE0I&q=75)
-
-法国艺术家JR把Cloud 11变成巨型艺术画布！“Thailand Creative Archive”是JR的全球艺术计划“Inside Out Project”迄今在东南亚规模最大的展览。来自泰国11个创意领域的逾2500张黑白人物肖像，遍布Cloud 11建筑内外。平时负责制造精彩画面的人，这回自己成了主角。展览持续至2027年1月31日，免费参观。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud3.jpg%3Fitok%3DDSeciWKj&q=75)
-
-喜欢泰国潮玩艺术的朋友，不妨来Trendy Gallery寻宝。人气玩偶CRYBABY的创作者，以及擅长描绘梦幻海洋世界的Mackcha，都是这家画廊合作的艺术家。展品不定期更换，出发前记得查看最新展讯。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud4.jpg%3Fitok%3DitKt2JKi&q=75)
-
-继Thonglor及Saladaeng之后，theCOMMONS在Cloud 11开设第3家分店，也是迄今最大的一家，横跨4楼及5楼，占地5420平方米。
-
-除了逾40家特色餐饮店，还设有共享办公空间及宠物友善休闲区。想来场高空野餐？到theCOMMONS Clubhouse租张野餐垫，就能在草坪上悠闲度过一个下午。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud5.jpg%3Fitok%3Dz-sYG8EF&q=75)
-
-Cloud 11 Park的空中花园是散步放空的好所在，还能俯瞰素坤逸南部一带的城市景观。园区不定期举办音乐节、户外电影放映等活动。我到访的那个周末，现场正筹备身心健康主题活动。下次再来，说不定又有新玩法。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud6.jpg%3Fitok%3Dsfq_UO9f&q=75)
-
-喜欢本地独立电影院Filmhouse的影迷，不妨到曼谷的Doc Club & Friends挖掘小众佳作。这里主打纪录片及艺术电影，观影前记得查询放映时间及字幕语言。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud7.jpg%3Fitok%3D8Zrnkk84&q=75)
-
-额外彩蛋：连7-Eleven都不走寻常路线！这里的特色概念店设有专属茶饮吧、烘焙区和关东煮专柜，便利店控别错过。
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud10.jpg%3Fitok%3DV__ecO8U&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud11.jpg%3Fitok%3Don6GVkoX&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud12.jpg%3Fitok%3DfGfah0on&q=55)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud13.jpg%3Fitok%3Dk7Zn-KTn&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud14.jpg%3Fitok%3DrsDfe-R9&q=45)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud8.jpg%3Fitok%3DaunJ3pJ3&q=75)
-
-![（图：陈宝珠）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-cloud9.jpg%3Fitok%3DSs0Om5LM&q=50)
-
-Cloud 11目前仍在分阶段开放，陆续会有更多商户及设施进驻。园区对面就是科技及创业园区True Digital Park，再往Bang Na方向，还有正在建设中的大型商场Bangkok Mall。未来几年，这一带说不定会成为曼谷下一个旅游夯点。趁还没爆红，赶紧来踩点。
-
-地址 ：888 Sukhumvit Road, Bang Chak, Phra Khanong, Bangkok 交通 ：搭乘BTS至Punnawithi站，经空中步道前往。 网站 ： https://cloud11bangkok.com
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ls_bkk-yotel.jpg%3Fitok%3D3ohQI35M&q=75)
-
-白天探索创意园区，晚上入住科技感十足的酒店，连客房服务都有惊喜。
-
-与Cloud 11相连的YOTEL Bangkok Sukhumvit于今年10月开幕，是这个英国酒店品牌进军泰国的首家酒店，共设250间客房。入住手续可以自助搞定，SmartBed智能床按个键就能变成沙发，想多拿瓶水或毛巾，还有机器人员工送上门。
-
-酒店设有结合餐饮及共享办公的Komyuniti休闲空间，适合边度假边办公的数字游民。想探索曼谷其他潮流地带？酒店经空中步道连接BTS，前往Thong Lo、Ekkamai及Asok都很方便。
-
-机器人员工到底靠不靠谱？智能床又有多好睡？记得留意vibes接下来的酒店开箱实测！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区](https://www.8world.com/travel/new-arts-space-bkk-3361286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -3236,11 +3166,11 @@ JR东日本计划明年春天再引进山羊除草，但会否返聘这对明星
 
 平时都是人类掏钱养AI，没想到AI也有自己打工赚生活费的一天！近日，年仅17岁的独立软件开发者vechen在X分享了一项匪夷所思的AI实验。他将Google新一代AI模型Gemini 4 Neon放进虚拟机，留下一封告知主人已经去世的信，却没有交代任何任务。
 
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
 4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
-
-没有社媒的年代如何追星？网友晒向云44年前亲笔回信，勾起集体回忆
-
-3个多月前因摊主健康问题结业，Ah Ong炒福建虾面重新开档！
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_ai-survival_02.jpg%3Fitok%3DfPCkJeuh&q=75)
 

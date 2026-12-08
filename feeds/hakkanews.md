@@ -1,3 +1,241 @@
+## 今晚變天！兩波鋒面接力報到　週四北台灣明顯轉涼 - 客新聞 HakkaNews
+
+*2026-12-08*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
+
+【生活中心／綜合報導】中央氣象署表示，今（8）日鋒面接近，北部、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴，明（9）起鋒面通過及東北季風逐漸增強，北部及東北部氣溫下降、有短暫陣雨。氣象專家吳德榮指出，14、15日將迎下一波冷空氣較強的東北季風，北台灣仍再轉涼，但未達大陸冷氣團標準。
+
+![苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-602336663-900064089337150-1940267557771029443-n.webp&q=60)
+
+![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
+
+氣象署說明，今天上午各地仍為多雲可見陽光的天氣，不過下半天起隨著鋒面接近，北部、東半部地區及恆春半島降雨機率逐漸增加，有局部短暫雨，外出請攜帶雨具備用，中南部地區仍為多雲到晴的天氣。
+
+溫度方面，白天持續偏暖到悶熱，基隆及東半部高溫約27到29度，西半部約30到32度，而夜晚清晨各地低溫21至24度，日夜溫差仍稍大。
+
+![本週天氣先暖後涼，8日起北東轉雨。翻攝報天氣 – 中央氣象署FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-8-fb.webp&q=75)
+
+中央大學大氣科學系兼任副教授吳德榮在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲模式模擬顯示，9日至12日鋒面及東北風挾弱冷空氣南下，北部及東半部轉雨、氣溫逐日漸降，其中10至12日北台灣明顯轉涼，達東北季風標準。
+
+吳德榮預估，13日白天有短暫空檔，氣溫回升，14、15日另一波東北季風南下，北部及東半部轉雨、氣溫下降，北台灣轉涼，冷空氣比前波略強，但仍未達大陸冷氣團標準。
+
+![週末迎暖冬！氣象署：北部恐達33度 下週二轉雨降溫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-02-gma36-1557.webp&q=75)
+
+![白天暖陽如春、早晚涼 吳德榮：週四起高溫上看32度](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-file-1796007495.webp&q=75)
+
+![超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-2026-1.webp&q=75)
+
+![投票日晴朗 下週氣溫逐日上升、首波大陸冷氣團還得等](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-20-dsc05750.webp&q=75)
+
+![週末好天氣！吳德榮：投票日晴朗穩定 下週起暖如春](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-1.webp&q=75)
+
+![明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-13-.webp&q=75)
+
+![降溫有感！本週四至週六最冷 北部最低溫下探14°C](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FA0001852.jpg&q=75)
+
+![北部偏涼、東半部偶有雨 週四起全台氣溫緩升](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-6bd964c578b17ba211df5b84d7a3fddem.webp&q=75)
+
+![東北季風減弱！北部氣溫回暖 今起一連3天全台多雲到晴](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-1mom01930.webp&q=75)
+
+![不斷更新／週五放假有望？薔琵來襲全台停班停課一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-1-3.webp&q=75)
+
+![薔琵11：30將發陸警 氣象署：暴風圈擴大、恐滯留打轉](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-20261130-1-0.webp&q=75)
+
+![薔琵週五影響最劇烈 北北基桃明晚8時宣布週五是否停班課](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-21-2026-8-1.webp&q=75)
+
+![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
+
+![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
+
+![嗶！桃園捷運行動支付升級 明年3月全線閘門可刷手機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-54242452.webp&q=75)
+
+![竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-218.webp&q=75)
+
+![後生文學獎投稿427件創新高 評審肯定年輕人書寫自己的時代](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-3.webp&q=75)
+
+![勞工紓困貸款12/18起開辦 每人最高可貸10萬元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F09%2FDSC09752-2-jpg.webp&q=75)
+
+![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
+
+![【詐騙】Threads流傳當選市長就送筆電？留言加LINE好友？當心釣魚網站！假客服誘騙轉帳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Ffnet.webp&q=75)
+
+![【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796381338435.webp&q=75)
+
+![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
+
+![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
+
+> 原文出處：[今晚變天！兩波鋒面接力報到　週四北台灣明顯轉涼 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/08/316579/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
+## 客庄老屋修繕添新血！客委會培育15名人才傳承瓦作 - 客新聞 HakkaNews
+
+*2026-12-08*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
+
+【客庄中心／綜合報導】客庄老屋修繕人才培育計畫啟動！客家委員會7日在新竹縣新瓦屋客家文化保存區舉辦「客庄老屋再生『以修代訓』瓦作工作坊開訓典禮」，招募15名學員，將透過師徒制及實際修繕場域學習傳統瓦作技藝，培育在地修繕人才，讓客庄老屋保存與傳統工法得以延續。
+
+客委會表示，本次工作坊南、北區案場共有52人報名，考量匠師與學員的培訓比例，最後錄取北區7人、南區8人，共15名正取學員。學員背景包括泥作師傅、建築與藝術科系學生、農夫及文史導覽員等，涵蓋不同世代與專業領域。開訓典禮中，客委會主委古秀妃頒贈象徵技藝傳承的紅色教學工作安全帽給陳順添、林正宏及李玄斌等3位瓦作教學匠師。
+
+![工作坊學員背景涵蓋泥作、建築、藝術、農業及文史導覽等領域，透過跨領域交流投入客庄老屋保存工作。客委會提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-s-72229003-0.webp&q=75)
+
+除開訓儀式外，昨日活動也安排實地參訪及講座交流，上午首先參訪芎林百年祠堂「鄭氏家廟」，由講師鄭香辰導覽及分享修繕歷程，介紹一堂二橫的建築格局，以及筒板瓦、燕尾脊等傳統建築修復細節，也分享家族如何凝聚共識，推動老屋修繕。
+
+下午則前往竹北「新瓦屋10號瓦屋」，由進駐團隊「Mr. One Cajon」總監王萬沂帶領學員認識老屋活化方式，分享如何結合音樂教學與藝文推廣，讓歷史空間保存與當代使用並行。
+
+![客委會舉辦客庄老屋再生「以修代訓」瓦作工作坊，培育傳統建築修繕人才。圖為鄭氏家廟，客委會提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-s-72228998-0.webp&q=75)
+
+此外，瓦作教學匠師陳順添分享傳統瓦作施作程序及實務經驗，協同主持人、建築師鍾心怡說明人才傳習培育計畫，並由新竹縣政府文化局長朱淑敏及客家傳統建築保存研敏耀分享究者劉10號瓦屋傳習工坊的實作經驗。
+
+後續學員將在匠師帶領下，進入屏東內埔「三間屋」及新竹新埔「天祿堂」兩處示範案場實作，透過現場觀摩與交流建立基礎知識。此外，也將邀請重要土水修造技術保存者廖文蜜司阜擔任技術顧問，協助教學匠師及學員精進傳統漢瓦技術工法。
+
+客委會主委古秀妃表示，過去政府透過文化資產保存政策，支持古蹟及歷史建築的維護修復，但客庄還有許多未列入文化資產的一般民宅，同樣承載地方歷史、生活記憶與客庄文化特色。客委會希望透過實際修繕，保存這些老屋，延續客庄原有的環境風貌。
+
+古秀妃指出，許多老屋屋主雖有保存意願，卻面臨找不到師傅修繕的困境，因此計畫將結合傳統匠師、專業團隊及學員，建立客庄老屋修繕人才培育體系，讓老屋保存工作能持續推動，也讓傳統技藝有人接續。
+
+客委會表示，未來完成培訓並經核定的學員，將獲頒培訓時數認證證書，並納入瓦作人才名冊。希望透過「以修代訓」工作坊，讓學員在實際修繕過程中累積經驗，逐步培育客庄老屋修繕人才，讓傳統建築技藝在地方扎根，也使老屋保存後能持續融入當代生活。
+
+![客委會主委古秀妃出席「以修代訓」瓦作工作坊開訓典禮，宣布人才培育計畫啟動，盼透過師徒制實作傳承傳統修繕工藝。客委會提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-s-72229002-0.webp&q=75)
+
+![客家委員會7日在新竹縣新瓦屋客家文化保存區舉辦「客庄老屋再生『以修代訓』瓦作工作坊開訓典禮」，培育客庄老屋修繕人才，傳承傳統瓦作技藝。客委會提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-s-72229000-0-e1796698649107.webp&q=75)
+
+![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
+
+![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
+
+![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
+
+![法語版《異鄉人》映後迴響熱 學者：呼應台灣母語受壓抑歷史](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-img-2549.webp&q=75)
+
+![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
+
+![陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796388761.webp&q=75)
+
+![語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796387843.webp&q=75)
+
+![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
+
+![穿雨衣頂烈日排練數月 臺藝大揭國慶客家曲目演出幕後](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796362582.webp&q=75)
+
+![116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-116-1.webp&q=75)
+
+![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
+
+![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
+
+![苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-602336663-900064089337150-1940267557771029443-n.webp&q=60)
+
+![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75)
+
+![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
+
+![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796606953.webp&q=75)
+
+![當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1.webp&q=75)
+
+![候鳥抵達中！香山濕地水鳥季12/12登場 設解說站讓新手輕鬆體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1-3.webp&q=75)
+
+![見證竹塹百年風華！金山寺施食臺、淡水廳城碑記等4古物獲指定文資](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796373700.webp&q=75)
+
+![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
+
+![崙背謝平安！媽祖車巡酪農區為乳牛祈福 十二班將軍詔安客語開道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796282537.webp&q=75)
+
+![米其林綠星主廚揭福菜美味秘密 種子生活節12/5登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-6-0-0.webp&q=75)
+
+![來銅鑼吃「銅鑼燒」！客庄杭菊變身甜點、牛奶冰淇淋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796271183.webp&q=75)
+
+![芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1.webp&q=75)
+
+> 原文出處：[客庄老屋修繕添新血！客委會培育15名人才傳承瓦作 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/08/316576/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
+## 墨西哥2027年調漲最低工資10.5%　來到1萬588披索 - 客新聞 HakkaNews
+
+*2026-12-08*
+
+墨西哥2027年調漲最低工資10.5% 來到1萬588披索 【江芮敏／苗栗市四縣腔】墨西哥總統薛恩鮑姆（Claudia Sheinbaum）今天宣布，明年全國最低工資將調升10.5%。根據報導，墨西哥調漲工資後，會讓這個拉丁美洲第2大經濟體的最低工資升至每月1萬588.65披索（約新台幣1萬7600元）。薛恩鮑姆在每日...
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+【江芮敏／苗栗市四縣腔】墨西哥總統薛恩鮑姆（Claudia Sheinbaum）今天宣布，明年全國最低工資將調升10.5%。根據報導，墨西哥調漲工資後，會讓這個拉丁美洲第2大經濟體的最低工資升至每月1萬588.65披索（約新台幣1萬7600元）。薛恩鮑姆在每日例行記者會表示：「這代表從2018年以來，實質增長了173%。」根據法新社彙整資料，新的最低工資數據將使墨西哥在拉丁美洲排名第5位，僅次於哥斯大黎加、巴拿馬、烏拉圭及智利。調漲最低工資一直是當前執政的國家復興運動黨（Morena）重要政策主張。薛恩鮑姆政府估計，到了今年底，低於貧窮線的墨西哥民眾比起2018年將減少1730萬人。 (中央社)
+
+中東地區原油供應持續恢復，蓋過了近期多艘油輪遇襲引發的擔憂，使國際油價今天呈現挫跌。紐約商品交易所西德州中級原油2027年1月交割價下跌1.56美元或1.88%，來到每桶81.59美元。倫敦北海布倫特原油2027年2月交割價下挫1.74美元或1.9%，來到每桶89.89美元。(中央社)
+
+氣象專家吳德榮表示，今天北台灣雲量略增，明天至12日鋒面及東北季風接力，北部、東半部有雨轉涼；14、15日再迎下一波冷空氣較強的東北季風。中央大學大氣科學系兼任副教授吳德榮今天表示，最新歐洲模式模擬顯示，今天微弱鋒面掠過、影響輕微，北台灣雲量略增，北部、宜花偶有局部短暫雨，氣溫微降；其他各地仍多雲時晴、天氣偏暖，金馬易有霧。吳德榮指出，最新歐洲模式模擬顯示，明天至12日鋒面及東北風挾「弱冷空氣」南下，北部及東半部轉雨、氣溫逐日漸降，其中10至12日北台灣明顯轉涼，達「東北季風」標準。吳德榮提到，最新模式模擬顯示，13日白天有短暫空檔，氣溫回升。14、15日另一波東北季風南下，北部及東半部轉雨、氣溫下降，北台灣轉涼，冷空氣比前波略強、但仍未達「大陸冷氣團」標準。16日東北季風減弱，氣溫回升。(中央社)
+
+墨西哥總統薛恩鮑姆今晡日宣布，明年全國最低工資愛調高10.5%。根據報導，墨西哥工資提高以後，會分這隻拉丁美洲第2大經濟體个最低工資提高到逐隻月1萬588.65披索（大約新台票1萬7600銀）。薛恩鮑姆在逐日例行記者會表示：「這代表對2018年以來，實質增加了173%。」根據法新社整理个資料，新个最低工資數據會讓墨西哥在拉丁美洲排名第5，淨在哥斯大黎加、巴拿馬、烏拉圭還有智利後背。提高最低工資一直係這下執政个國家復興運動黨重要政策主張。薛恩鮑姆政府預估，到今年底，在貧窮線以下个墨西哥民眾比2018年會減少1730萬人。
+
+中東地區原油供應持續恢復，緩解了這站仔當多油輪分人攻擊引發个愁慮，分國際油價今晡日呈現落價。紐約商品交易所西德州中級原油2027年1月交割價落1.56美金或者係1.88%，來到逐桶81.59美金。倫敦北海布倫特原油2027年2月交割價落1.74美金抑係1.9%，來到逐桶89.89美金。
+
+氣象專家吳德榮表示，今晡日北台灣雲量有兜增加，天光日到12號鋒面同東北季風接等來，北部、東半部會落水轉較涼；14、15號再來下一波冷空氣較強个東北季風。中央大學大氣科學系兼任副教授吳德榮今晡日表示，最新歐洲模式模擬顯示，今晡日較弱个鋒面經過、影響較輕，北台灣雲量增加，北部、宜蘭花蓮有成時會落局部短暫雨，溫度有兜仔降低；其他各地區還係多雲時晴、天時較燒暖，金門馬祖容易起濛煙。吳德榮指出，最新歐洲模式模擬顯示，天光日到12號鋒面同東北風帶等「較弱个冷空氣」下南，北部摎東半部轉落水、溫度定定仔降低，其中10號到12號北台灣明顯轉涼，達著「東北季風」个標準。吳德榮講著，最新模式模擬顯示，13號日時頭有短暫个時間，溫度會轉較燒暖。14號、15號另外一波東北季風下南，北部摎東半部會落雨、溫度降低，北台灣轉涼，冷空氣比前一波強、毋過吂達著「大陸冷氣團」个標準。16號東北季風減弱，溫度轉較燒暖。
+
+官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
+
+![是否普發2萬？卓榮泰：不舉債等3條件下審慎檢視](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-de0fc47ecb842697b6eec789b264600d.webp&q=75)
+
+![​​​​​​​東部有雨、中南部晴朗上看34度](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-30-4792afafb477cc68d49809746ccec2ef.webp&q=75)
+
+![新北石門凌晨19.2度 吳德榮：7至9日全台平均低溫探16度](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-06-af9a419fc16e0d0d4ac2931486415e7c.webp&q=75)
+
+![雙北就近運動更便利 25場館10月試行跨市票券](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-30-7550aa33012534ae17eef9fb4f8e3a72.webp&q=75)
+
+![舒力基最快25日增強中颱 28日桃園以北、宜蘭有雨](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-24-f929bc18139b4858c66e51058ef8bfd1.webp&q=75)
+
+![美伊爆發7月以來最大規模交火 中東局勢恐再升級](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-04-576cd4f60b504fa4820922826c30896b.webp&q=75)
+
+![劉世芳：照顧百萬戶租屋家庭政策不變 續推租金補貼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-18-0036680b6df6ce2497ed359322397a1a.webp&q=75)
+
+![11縣市防高溫 吳德榮：7月起全台37度以上](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-30-05df4bee1fa83b375328110a06f56bb3.webp&q=75)
+
+![​​​​​​​端午連假高溫飆38度 吳德榮：熱帶擾動可能成颱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-22-a7d59fe5a327d6058313606f9cad6866.webp&q=75)
+
+![農業部：農業競賽獎金不影響老農津貼資格](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-16-27aed9ccda08d32696947f46114ac7ce.webp&q=70)
+
+![​​​​​​​國際泳渡澎湖灣 13日起2550位選手下場挑戰](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-12-d5947ff9b08fc3660dd41edecdfddd78.webp&q=75)
+
+![​​​​​​​​​​​​​​中度磁暴傍晚起影響21小時 導航、通訊恐短暫中斷](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-08-d213f3898d94976e622505a462b38422.webp&q=75)
+
+![林國漳首談宜蘭小內閣 擬增青年與女性比例](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-8826488862f007e4f28b3b1b4acb555d.webp&q=75)
+
+![​​​​​​​台南文化中心演藝廳將整修 閉館前明華園壓軸演出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2c541ab2caaf8f8ce9f01a251a7a6dba.webp&q=75)
+
+![花蓮縣長選舉驗票再生波瀾 豐濱鄉公所用餘票放錯袋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-69ac7435b7a4b84fe41ed6d935e650f9.webp&q=75)
+
+![竹北首座森林特色公園 設竹縣最長18公尺滑梯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-a36aa4c806c764c4455017463ac95c7d.webp&q=75)
+
+![光寶集團創辦人捐贈100萬股股票 助高科大培育人才](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-b325a9695b9c4532637324f507698669.webp&q=75)
+
+![​​​​​​​豐原醫院愛心義賣31年 所得助獨長送餐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0706ecfa01cb3260ec842e1941d1d94b.webp&q=75)
+
+![防AI找出加密漏洞 傳美國安局擬限制AI業者密碼學研究](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-aec8a4cdb166779c3a0c14eb74607e4c.webp&q=75)
+
+![​​​​​​​花蓮至天祥客運恢復通車 每天2班往返](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-74db524ca5eee9117d8ab57df14880a8.webp&q=75)
+
+![《高雄．好客》創刊號！曾貴海、林生祥登首期人物](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0f2b322b694962773fd0123b0c4b9fb6.webp&q=75)
+
+![AI改寫經濟結構 今年民間消費占GDP比重估跌破4成](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-53486efc13d58a91fa08874734794cad.webp&q=75)
+
+![推廣台南胡麻 沈伯洋體驗麻油雞、古早味椪餅蛋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-cc2b89f58d732f522c2b779dd7fa6b5c.webp&q=75)
+
+![尋找熊本熊和虎將 台南推出美好搜查任務集章](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-51fb6d4287ba8ff7d5a24edf816ca355.webp&q=75)
+
+> 原文出處：[墨西哥2027年調漲最低工資10.5%　來到1萬588披索 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/08/316662/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
 ## 【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹 - 客新聞 HakkaNews
 
 *2026-12-08*
@@ -148,6 +386,8 @@
 
 ![創世基金會擴大到宅服務 守護弱勢防長照悲歌](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F08%2F2025-08-14-837b6e9b03918d86d21256612b1b5e6fm.webp&q=75)
 
+![墨西哥2027年調漲最低工資10.5% 來到1萬588披索](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-b42ec3961583a42e0bf05ec31e8ee10c.webp&q=75)
+
 ![​​​​​​​台南文化中心演藝廳將整修 閉館前明華園壓軸演出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2c541ab2caaf8f8ce9f01a251a7a6dba.webp&q=75)
 
 ![花蓮縣長選舉驗票再生波瀾 豐濱鄉公所用餘票放錯袋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-69ac7435b7a4b84fe41ed6d935e650f9.webp&q=75)
@@ -169,8 +409,6 @@
 ![推廣台南胡麻 沈伯洋體驗麻油雞、古早味椪餅蛋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-cc2b89f58d732f522c2b779dd7fa6b5c.webp&q=75)
 
 ![尋找熊本熊和虎將 台南推出美好搜查任務集章](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-51fb6d4287ba8ff7d5a24edf816ca355.webp&q=75)
-
-![高雄水果月曆、手繪年曆亮相 12/10起開放索取](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-f2c436a64951d71fab8af31d75e99dcd.webp&q=75)
 
 > 原文出處：[林國漳首談宜蘭小內閣　擬增青年與女性比例 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316604/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -326,6 +564,8 @@
 
 ![澎湖整合性六癌篩檢巡迴服務 預計篩檢2500人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-12-bf8222cfabddb838c5292d69d3aa4cd1.webp&q=75)
 
+![墨西哥2027年調漲最低工資10.5% 來到1萬588披索](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-b42ec3961583a42e0bf05ec31e8ee10c.webp&q=75)
+
 ![林國漳首談宜蘭小內閣 擬增青年與女性比例](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-8826488862f007e4f28b3b1b4acb555d.webp&q=75)
 
 ![花蓮縣長選舉驗票再生波瀾 豐濱鄉公所用餘票放錯袋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-69ac7435b7a4b84fe41ed6d935e650f9.webp&q=75)
@@ -347,8 +587,6 @@
 ![高雄水果月曆、手繪年曆亮相 12/10起開放索取](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-f2c436a64951d71fab8af31d75e99dcd.webp&q=75)
 
 ![12/7前高溫32度以上 吳德榮：下週鋒面北、東部轉雨](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-ed9f47df81fba3bf09f8d2ec3c866d1f.webp&q=75)
-
-![國健署揪7000多人拚腰瘦 3個月減腰圍相當50層樓高](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-cb3e873189bb793cf9d71181433bc3cc.webp&q=75)
 
 > 原文出處：[​​​​​​​台南文化中心演藝廳將整修　閉館前明華園壓軸演出 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316606/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -400,6 +638,8 @@
 
 ![8/10、8/13兩波行動降速演練 中部以北14縣市手機只能通話簡訊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-20-814fb.webp&q=75)
 
+![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75)
+
 ![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
 
 ![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
@@ -421,8 +661,6 @@
 ![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
 
 ![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
-
-![迎2027第一道曙光 阿里山觀日列車12/10開放預約購票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
 
 > 原文出處：[嗶！桃園捷運行動支付升級　明年3月全線閘門可刷手機 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316527/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -598,246 +836,6 @@
 
 
 ---
-## 竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」 - 客新聞 HakkaNews
-
-*2026-12-07*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-218.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
-
-【客庄中心／綜合報導】新竹縣孩子的放電新樂園！竹北市公所將占地約6600平方公尺的西區蓮花公園，改造成竹北首座森林特色公園，保留原有健康喬木，結合地形設置各式遊具，其中樹屋溜滑梯高約2層樓、長18公尺，為新竹縣最長滑梯。
-
-竹北市長鄭朝方以「山谷中的童趣」形容全新落成的蓮花公園，​他並表示，在這裡，我們依循山林地景打造了融入林間的樹屋溜滑梯，把自然山林、日常散步與生活美學帶進城市，讓每個角落都能讓人慢下腳步、好好呼吸，這也是我一直想留給竹北的美好風景。
-
-鄭朝方指出，蓮花公園占地約6600平方公尺，這次改造邀請樹醫生進行專業診斷，在保留原有健康喬木的前提下，善用地形打造高低錯落的探索空間，讓各式遊具圍繞喬木設置，除長18公尺的森林溜滑梯，也設有坡度較緩和的磨石子滑梯，滿足不同年齡層孩童遊戲需求。
-
-遊戲區周邊設有攀爬網、觀景平台及休憩躺椅，入口廣場以開闊的緩坡草皮引導動線，另規劃松樹步道區，打造適合全齡市民使用的休憩空間。
-
-![改造後的蓮花公園保留原有健康喬木，結合地形設置各式遊具。翻攝鄭朝方FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-fb-1.webp&q=75)
-
-竹北市公所說明，原有的蓮花公園因設施老舊、年久失修，加上樹木過於茂密導致光線不足，成為蚊蟲孳生熱區；部分步道因長年潮濕而長出青苔，增加民眾行走時滑倒的風險，讓許多市民望之卻步，因此編列2000萬元疏理蓮花公園，成為孩子的放電樂園。
-
-鄭朝方也推薦，竹北東區水圳公園以親水景觀為特色，西區蓮花公園則以森林探索為主題，民眾到蓮花公園遊憩後，也可前往鄰近的新月沙灣踏浪、欣賞夕陽，感受竹北西區海洋與森林特色。
-
-![竹北市長鄭朝方以「山谷中的童趣」形容全新落成的蓮花公園。翻攝鄭朝方FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-fb.webp&q=75)
-
-![竹北市文興國小校舍今啟用 耗資15億為1400位兒童打造綠建築校園](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-04-2-2.webp&q=75)
-
-![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
-
-![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
-
-![嗶！桃園捷運行動支付升級 明年3月全線閘門可刷手機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-54242452.webp&q=75)
-
-![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
-
-![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75)
-
-![後生文學獎投稿427件創新高 評審肯定年輕人書寫自己的時代](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-3.webp&q=75)
-
-![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
-
-![客座教授安烈炫／黃賢強：從抵制美貨運動認識華人社會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0-4.webp&q=75)
-
-![勞工紓困貸款12/18起開辦 每人最高可貸10萬元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F09%2FDSC09752-2-jpg.webp&q=75)
-
-![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
-
-![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
-
-![【寫客文】好滋味肚个大學問](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1-1.webp&q=75)
-
-![【詐騙】Threads流傳當選市長就送筆電？留言加LINE好友？當心釣魚網站！假客服誘騙轉帳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Ffnet.webp&q=75)
-
-![【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796381338435.webp&q=75)
-
-![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
-
-![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
-
-![迎2027第一道曙光 阿里山觀日列車12/10開放預約購票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
-
-![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1.webp&q=75)
-
-![【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796290360243.webp&q=75)
-
-![2027連假雙鐵搶票日一次看！農曆春節車票1/4、1/5開賣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-202620271-41-5-1.webp&q=75)
-
-![澎湖冬日農村小旅行走進南寮社區 捏雞母狗、吃傳統米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796289377-e1796289653639.webp&q=75)
-
-![12/14「雙子座流星雨」登場 平安夜迎接最大滿月](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-8dd759f3-c153-4f96-b220-0389bc781b94.webp&q=75)
-
-![中美館推無階梯漫遊地圖 輪椅、嬰兒車皆可通](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286671-e1796287063233.webp&q=75)
-
-![行憲及元旦連假國道避塞攻略！好走時段、易塞路段一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286620.webp&q=75)
-
-> 原文出處：[竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316439/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
-## 花蓮縣長選舉驗票再生波瀾　豐濱鄉公所用餘票放錯袋 - 客新聞 HakkaNews
-
-*2026-12-07*
-
-花蓮縣長選舉驗票再生波瀾 豐濱鄉公所用餘票放錯袋 【朱品諭／高雄美濃四縣腔】無黨籍花蓮縣長候選人張峻以357票之差，敗給國民黨候選人游淑貞，向花蓮地方法院聲請驗票。花蓮地院啟動重新計票作業，4日已完成52處投開票所查驗，週休2天後，今天起恢復驗票， 上午驗票時，發現豐濱鄉公所誤將鄉長用餘票放入縣長用餘票彌封袋內，豐濱鄉...
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-69ac7435b7a4b84fe41ed6d935e650f9.webp&q=75)
-
-【朱品諭／高雄美濃四縣腔】無黨籍花蓮縣長候選人張峻以357票之差，敗給國民黨候選人游淑貞，向花蓮地方法院聲請驗票。花蓮地院啟動重新計票作業，4日已完成52處投開票所查驗，週休2天後，今天起恢復驗票， 上午驗票時，發現豐濱鄉公所誤將鄉長用餘票放入縣長用餘票彌封袋內，豐濱鄉公所秘書周崇仁受訪表示，「接到縣選委會通知，公所誤將鄉長的用餘票，放到縣長的用餘票封袋裡面，所以我們把那個選票封袋拿回去檢查，中午左右已經送到縣選委會。」目前在雙方律師見證下，已將誤放的用餘票收妥，再行清點。（中央社）
-
-「羅布森書蟲房」本為偏鄉孩子闢建閱讀空間，5年前轉型無償支持照顧學校使用，麗明營造今年購入原址承諾未來5年繼續無償提供照顧學校，深耕人才培育、社區連結與共生照顧實踐，位於台中市烏日區溪尾里的「照顧學校 Care For Taiwan」，今天舉辦「一個空間，十年共善」公益交接儀式，由羅布森董事長汪世旭與麗明營造董事長吳春山共同見證跨越10年的公益接力。現場播放影音呈現原鄉照顧經驗，另也分享人才培育的成果。（中央社）
-
-冬季異常氣候襲擊日韓，日本九州北部雨量刷新12月觀測紀錄，福岡國際馬拉松近80年來首度停辦；韓國濟州島則降下高爾夫球大小的冰雹，砸壞車輛和柑橘作物。（中央社）
-
-無黨籍花蓮縣長候選人張峻用357票之差，輸分國民黨候選人游淑貞，向花蓮地方法院聲請驗票。花蓮地院啟動重新計票作業，初4已經完成52個投開票所查驗，拜六禮拜尞2日以後，今晡日繼續驗票，朝晨發現豐濱鄉公所撖選鄉長用伸个票放入選縣長用伸个票个袋仔裡背，豐濱鄉公所秘書周崇仁受訪表示，已經撖選票封袋拿歸去檢查，當晝左右已經送到縣選委會。這下在雙方律師个見證底下，已經撖放毋著个用伸選票收好，再來清點。
-
-「羅布森書蟲房」本來為偏鄉細人仔提供看書个所在，5年前轉型無償支持照顧學校使用，麗明營造今年撖原址買下來，承諾未來5年繼續無償提供照顧學校，深耕人才培育、社區連結同共生照顧，位在台中市烏日區溪尾里个「照顧學校 Care For Taiwan」，今晡日舉辦「一個空間，十年共善」公益交接儀式，係羅布森董事長汪世旭撖麗明營造董事長吳春山共下見證橫跨10年个公益接力。現場放送个影音呈現原鄉照顧經驗，乜分享人才培育个成果。
-
-冬季異常氣候影響日本韓國，日本九州北部雨量破12月觀察紀錄，福岡國際馬拉松這80年來第一擺停辦；韓國濟州島落冰角，撖車仔𢼛壞，造成柑仔等作物个損害。
-
-官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
-
-![林國漳首談宜蘭小內閣 擬增青年與女性比例](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-8826488862f007e4f28b3b1b4acb555d.webp&q=75)
-
-![​​​​​​​台南文化中心演藝廳將整修 閉館前明華園壓軸演出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2c541ab2caaf8f8ce9f01a251a7a6dba.webp&q=75)
-
-![竹北首座森林特色公園 設竹縣最長18公尺滑梯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-a36aa4c806c764c4455017463ac95c7d.webp&q=75)
-
-![光寶集團創辦人捐贈100萬股股票 助高科大培育人才](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-b325a9695b9c4532637324f507698669.webp&q=75)
-
-![​​​​​​​豐原醫院愛心義賣31年 所得助獨長送餐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0706ecfa01cb3260ec842e1941d1d94b.webp&q=75)
-
-![防AI找出加密漏洞 傳美國安局擬限制AI業者密碼學研究](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-aec8a4cdb166779c3a0c14eb74607e4c.webp&q=75)
-
-![​​​​​​​花蓮至天祥客運恢復通車 每天2班往返](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-74db524ca5eee9117d8ab57df14880a8.webp&q=75)
-
-![《高雄．好客》創刊號！曾貴海、林生祥登首期人物](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0f2b322b694962773fd0123b0c4b9fb6.webp&q=75)
-
-![AI改寫經濟結構 今年民間消費占GDP比重估跌破4成](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-53486efc13d58a91fa08874734794cad.webp&q=75)
-
-![推廣台南胡麻 沈伯洋體驗麻油雞、古早味椪餅蛋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-cc2b89f58d732f522c2b779dd7fa6b5c.webp&q=75)
-
-![尋找熊本熊和虎將 台南推出美好搜查任務集章](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-51fb6d4287ba8ff7d5a24edf816ca355.webp&q=75)
-
-![高雄水果月曆、手繪年曆亮相 12/10起開放索取](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-f2c436a64951d71fab8af31d75e99dcd.webp&q=75)
-
-![12/7前高溫32度以上 吳德榮：下週鋒面北、東部轉雨](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-ed9f47df81fba3bf09f8d2ec3c866d1f.webp&q=75)
-
-![國健署揪7000多人拚腰瘦 3個月減腰圍相當50層樓高](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-cb3e873189bb793cf9d71181433bc3cc.webp&q=75)
-
-![民進黨選後6天新增3508名黨員 40歲以下逾7成](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-4dc18e633f70423dcaa8dd8064600ba3.webp&q=75)
-
-![新北深坑老街辦桌飄香 多福宴12/4開放報名](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-a9f48afdba47a17192bc463a2ca79630.webp&q=75)
-
-![台南男網兜售保育類「鯊魚劍」 海巡署上門查獲送辦](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-5c4d8d797d39f4e831c678886184bf6e.webp&q=75)
-
-![花蓮縣府擴大公務員交通補助 估116年上路盼留任人才](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-ee259704868a69982ec476f1f42b0a9b.webp&q=75)
-
-![追星族盼健康幣折抵演唱會門票 衛福部：努力研議](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-0186dac56a1e6b053ccd086e01238438.webp&q=75)
-
-![台灣學者代表團訪盧森堡 聚焦氫能與水處理科研](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-9e7da2fce7222c35afe97c4be0feacab.webp&q=75)
-
-![全國運動中心首創 高雄大寮無人機足球常設球場啟用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2bec1cb4ed918a6de3088c879dfc3167.webp&q=75)
-
-![雲林地院已受理4件驗票 12/4起展開](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-4ee12a5dd7063b17630977f37bdf9644.webp&q=75)
-
-![嘉義3村長落選人聲請重新計票 嘉院20天內公布結果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-e78e9a5872cba79d1bfcd352f1783091.webp&q=60)
-
-![桃園準公托116年元旦起調高1000元 市府全額補助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-0401160dba16a02a39ad5d0f8b3dccc7.webp&q=75)
-
-> 原文出處：[花蓮縣長選舉驗票再生波瀾　豐濱鄉公所用餘票放錯袋 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316564/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
-## 苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱 - 客新聞 HakkaNews
-
-*2026-12-07*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-602336663-900064089337150-1940267557771029443-n.webp&q=60)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
-
-【客庄中心／綜合報導】苗栗耶誕城演出陣容揭曉，活動將於12月24日至27日連續四晚在竹南運動公園李科永紀念圖書館後方大草地開唱，由韋禮安、丁噹、Marz23、蕭秉治、怕胖團等多組音樂人輪番登台。苗栗縣政府今（7）日舉辦宣傳記者會，邀請金曲客家女聲林沛蕎與鐵肺唱將卓義峯率先獻唱暖身。
-
-苗栗耶誕城演唱會12月24日平安夜首場「今晚上頭中－潮流之夜」，集結創作才子韋禮安、搖滾龐克代表Marz23、金曲得主呂士軒、潮流男神KIRE以及新生代歌手Juicy Boy，更跨海邀請泰國新星VOLVO SUPAKIT登台獻唱。
-
-緊接著12月25日耶誕節當晚「今晚重播中-主題曲之夜」則走深情回憶殺路線，由「偶像劇歌姬」丁噹、「療癒系女聲」Freya 林凡領軍，攜手人氣創作歌手魏嘉瑩、邱振哲與林沛蕎接力開唱。
-
-![金曲客家女聲林沛蕎在記者會上率先獻唱，為苗栗耶誕城暖身。苗栗縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-380fc380-f2dc-4b9b-8d21-b2ac3577f35a.webp&q=75)
-
-12月26日「今晚回聲中－金曲之夜」集結蕭秉治、客語金曲歌王黃連煜、林曉培、卓義峯，以及李芷婷、元若藍LAN等歌手登台；12月27日最終場「今晚炸裂中－搖滾之夜」，邀請怕胖團PAPUN BAND、甜約翰Sweet John、八十八顆芭樂籽、旺福、鳳小岳＆壓克力柿子，以及苗栗在地客家樂團J HALL輪番演出，以搖滾樂為4天活動畫下句點。
-
-除了演唱會舞台，白天時段的「苗栗 CHILL & FUN」親子同樂活動於12月26日至27日下午1時至晚間6時熱鬧登場，有小朋友喜愛的YOYO哥哥姊姊帶動唱、親子互動舞台，以及結合在地特色的闖關集點遊戲，還有每日7場、總計420個名額的「苗栗節日王手作坊」。
-
-![鐵肺唱將卓義峯在記者會上率先獻唱，為苗栗耶誕城暖身。苗栗縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-7b2db82e-6bca-440e-ae68-7f2c042229e1.webp&q=75)
-
-此外更祭出豐富好康回饋觀眾，12月24日開幕當天將發放限量100 份耶誕開幕禮與100份面額300元的「苗栗幣」；12月27日閉幕式更將壓軸抽出 3台最新款「2026 MacBook Neo」筆記型電腦大獎。
-
-苗栗縣政府文化觀光局局長林彥甫表示，今年演唱會四天打造截然不同的音樂主題，橫跨潮流嘻哈、經典主題曲、實力唱將與熱血搖滾。邀請樂迷在歲末年終之際享受夜色與音樂時光。
-
-![拉拉熊、角落小夥伴進駐！苗栗耶誕城11/20登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-ee2467cf-1a06-4ae1-95fd-88cc607f8fb4.webp&q=75)
-
-![屏東可可慶典12/5屏菸登場 可可聖誕樹、手作、義法餐桌一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews%2Fassets%2Fimg%2Fplaceholder.png&q=75)
-
-![苗栗縣政府7日舉辦苗栗耶誕城宣傳記者會，正式公布連續4天演出卡司及活動亮點。苗栗縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-f4f5a65c-5940-4b59-bebb-c1168bb4dacd.webp&q=75)
-
-![苗栗耶誕城集結韋禮安、丁噹、Marz23、蕭秉治、怕胖團等歌手及樂團，連續4晚接力開唱。苗栗縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-26f7ee83-dfed-46c5-94de-8b0f92851acc.webp&q=75)
-
-![佩佩豬聯名！桃園仙草嘉年華12/5開跑 亮點及交通一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F11%2FDSC_5527-2-scaled.jpg&q=75)
-
-![《魯冰花》郭雲天老師原聲是他！新加坡客家人李榮德用歌聲守住母語](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-file-1796025370.webp&q=75)
-
-![六堆秋收祭野餐打粢粑 客語電音趴接力登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-6-0.webp&q=75)
-
-![武獅、客語闖關齊上陣 新竹縣客家武術舞獅協會帶親子玩客家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-s-55607376-0-e1792460316294.webp&q=75)
-
-![新屋藝文之夜9/19登場 TRASH、邱鋒澤開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-09-482221206-623987293731433-255795338390978871-n.webp&q=55)
-
-![雨夜湧5千人！義民之夜八音震撼開場 羅文裕偕群星唱響客家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-30-1.webp&q=75)
-
-![早鳥報名送禮券！「客在我心底的笑話」短影音競賽、「客語家庭」招募開跑](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-25-22119f35-214c-4626-ba81-384e4b739ee1-e1787626356429.webp&q=75)
-
-![小鐵人參賽！搬紅粄、挑擔競走 600位大小朋友闖關認識客家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-24-0-0-4-e1787539859683.webp&q=75)
-
-![杉林親子食農一日遊玩出客家味 長者笑喊「70歲第一次做發粄」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-14-70.webp&q=75)
-
-![眾神機甲尬擬真恐龍！竹東客家七夕情人祭8/20登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-05-1-1.webp&q=75)
-
-![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
-
-![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75)
-
-![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
-
-![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
-
-![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796606953.webp&q=75)
-
-![當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1.webp&q=75)
-
-![候鳥抵達中！香山濕地水鳥季12/12登場 設解說站讓新手輕鬆體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1-3.webp&q=75)
-
-![見證竹塹百年風華！金山寺施食臺、淡水廳城碑記等4古物獲指定文資](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796373700.webp&q=75)
-
-![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
-
-![穿雨衣頂烈日排練數月 臺藝大揭國慶客家曲目演出幕後](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796362582.webp&q=75)
-
-![崙背謝平安！媽祖車巡酪農區為乳牛祈福 十二班將軍詔安客語開道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796282537.webp&q=75)
-
-![米其林綠星主廚揭福菜美味秘密 種子生活節12/5登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-6-0-0.webp&q=75)
-
-> 原文出處：[苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316475/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
 ## 全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金 - 客新聞 HakkaNews
 
 *2026-12-07*
@@ -958,6 +956,8 @@
 
 ![今年全國中小學客家藝文競賽總決賽共吸引71校、86隊、961人晉級角逐。客委會提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-3-1.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
 
 ![法語版《異鄉人》映後迴響熱 學者：呼應台灣母語受壓抑歷史](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-img-2549.webp&q=75)
@@ -979,8 +979,6 @@
 ![徐彩雲／當AI懂客語之後：聲音主權與文化現場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-12-02-ai-1.webp&q=75)
 
 ![甘耀明12/5新竹開講 從《我的鴉鵲公主》談客語文學之美](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-1.webp&q=75)
-
-![9語言通通有！景美人權館「手機導覽系統」上線 保障文化近用權](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796121263.webp&q=75)
 
 ![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
 
@@ -1060,6 +1058,8 @@
 
 ![客座教授安烈炫／柯雪潤：布賴客家的文化內容與認同形式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-12-1-2.webp&q=75)
 
+![楊國鑫／竹塹城東的人，怎麼這麼愛打來打去](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75)
+
 ![蔡濟民／一間老屋，如何長成客家青年的「地方」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-12-04-hak-1.webp&q=75)
 
 ![鄧君婷／科學城之外，尋轉大隘的後生人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-hak-1-1.webp&q=75)
@@ -1081,8 +1081,6 @@
 ![陳權欣／拉氏清溪蟹的雙人探戈與「色字頭上一把刀」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-1-0-1.webp&q=75)
 
 ![羅世宏／客庄經濟的選戰想像：品牌化背後的困境](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-1-0-2.webp&q=70)
-
-![彭莉惠／掛上客語招牌、放完煙火之後呢？給客庄縣市長候選人的四個政策提問](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-2026.webp&q=75)
 
 > 原文出處：[客座教授安烈炫／黃賢強：從抵制美貨運動認識華人社會 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/315997/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -1204,6 +1202,8 @@
 
 ![客委會副主委廖育珮與《我的胸口長石頭》傳主陳欽生及其家屬。客委會提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0-2-e1796612076707.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
 ![法語版《異鄉人》映後迴響熱 學者：呼應台灣母語受壓抑歷史](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-img-2549.webp&q=75)
@@ -1226,7 +1226,7 @@
 
 ![高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-2.webp&q=75)
 
-![客家音樂推手黃義桂辭世 客委會頒贈旌揚狀表彰畢生貢獻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-11.webp&q=75)
+![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75)
 
 ![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
 
@@ -1249,8 +1249,6 @@
 ![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
 
 ![迎2027第一道曙光 阿里山觀日列車12/10開放預約購票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
-
-![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1.webp&q=75)
 
 > 原文出處：[白色恐怖受難故事化作繪本　陳欽生：胸口石頭淬鍊成寶石 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316351/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -1478,6 +1476,8 @@
 
 ![高雄吉洋國小狂奪4冠！美濃師生語文競賽亮眼 9人征戰全國賽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-17-115.webp&q=70)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
 
 ![苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-602336663-900064089337150-1940267557771029443-n.webp&q=60)
@@ -1500,133 +1500,7 @@
 
 ![米其林綠星主廚揭福菜美味秘密 種子生活節12/5登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-6-0-0.webp&q=75)
 
-![來銅鑼吃「銅鑼燒」！客庄杭菊變身甜點、牛奶冰淇淋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796271183.webp&q=75)
-
 > 原文出處：[千人湧入高雄「嘎呼拉斯音樂節」　林生祥、國客兒六堆團驚喜跨界合作 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/05/316204/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
-## 法語版《異鄉人》映後迴響熱　學者：呼應台灣母語受壓抑歷史 - 客新聞 HakkaNews
-
-*2026-12-05*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-img-2549.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
-
-【蔡依璇、朱愷元／台北報導】法國名導歐容（François Ozon）改編自卡繆（Albert Camus）同名經典小說的黑白電影《異鄉人》（L’Étranger）4日於台北華山，作為客家委員會「 語言復振影展 」的開幕片首映。這是《異鄉人》作品問世近85年來，首度由法籍導演以母語法語搬上大銀幕。語文學者何信翰表示，《異鄉人》探討了語言與族群、階級的權力落差，為影展開幕別具意義，也呼應台灣過去母語受壓抑的歷史經驗。
-
-客委會「語言復振影展」選映9部國內外電影巡迴全台，並於各場次舉辦映後座談，盼喚起大眾關注語言議題。其中，在《異鄉人》放映座談上，台中教育大學台灣語文學系教授何信翰、陽明交大教授羅烈師從社會學剖析殖民下的語言權力關係，以及母語承載的文化情感認同；生態攝影家徐仁修與台藝大傳播學院院長吳珮慈則從文學與鏡頭語言出發，對照卡繆筆下的荒謬哲學、黑白片的視覺張力，為觀眾帶來思辨。
-
-![「語言復振影展」開幕片由異鄉人打頭陣。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2.webp&q=75)
-
-![台中教育大學台灣語文學系教授何信翰（中）、生態攝影家徐仁修（右）與台藝大傳播學院院長吳珮慈（左），帶領觀眾對照卡繆筆下的荒謬哲學、黑白片的視覺張力，為觀眾帶來思辨。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-3.webp&q=75)
-
-![語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796387843.webp&q=75)
-
-何信翰點出殖民下的語言權力關係，片中遭槍殺的阿拉伯男子直到電影最後一幕才出現名字，審判過程中，法庭也只以「被害者」稱呼他，彷彿他的身分與名字都不重要，呈現「去識別化」的處境。
-
-「當一個人說他的母語時，變成沒有人在乎他，語言變成歧視的理由。」何信翰認為，電影雖然不是以台灣母語為主題，卻呈現出不同國家、族群曾經歷的語言壓迫與階級問題。
-
-他也將電影與台灣過去的語言環境連結，指出台灣曾出現「講台語的角色是壞人」、客語在影視作品中缺乏能見度等現象，因此語言不只是溝通工具，也可能成為社會區分階級、貼上標籤的方式。
-
-展覽手冊指出，《異鄉人》提醒了大眾語言的消失不只是詞彙與發音的流失，也意味族群的歷史與聲音逐漸從主流敘事中消失，當優勢語言壟斷公共領域，失去發聲位置的少數族群也將成為無聲的「異鄉人」。
-
-![何信翰認為，電影雖然不是以台灣母語為主題，卻呈現出不同國家、族群曾經歷的語言壓迫與階級問題。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-5.webp&q=75)
-
-![法國名導歐容的最新黑白電影《異鄉人》，該片創下卡繆同名經典小說問世近85年來，首度以原著母語法語搬上大銀幕紀錄。海鵬電影提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-05-202685.webp&q=75)
-
-「電影非常好看，還要不斷溫習！」羅烈師觀影後分享，電影中法語與阿拉伯語交替出現的場景讓他印象深刻。他雖然不懂這兩種語言，但仍在電影中看到語言與人的深刻連結，「我猜在這兩個語言遊走的人會有強烈的感覺。」
-
-他也開玩笑提到，如果電影中的祈禱聲換成客語，或許能讓自己更貼近地揣摩其中的情緒。羅烈師認為，這是電影改編令人驚豔之處，讓人看到語言「不只是一個溝通的媒介而已，它連結的情感認同太深。」
-
-曾在法國攻讀電影、長期擔任影展評審的台藝大教授吳佩慈從原著法文談起，她指出，卡繆在小說前半段文法使用簡潔的過去式，後半段則轉向未完成過去式，影像上要轉譯這樣的時間感與人物心理，並不容易。
-
-吳佩慈認為，電影並非單純重現小說，更用新的電影語言與原著對話。她舉例，有別於小說著名的開場「今天媽媽走了」，導演歐容選擇以「我殺死了那個阿拉伯人」開頭，並透過倒敘法「這種很電影的說故事方式展開」。
-
-此外，吳佩慈提到，電影以黑白畫面、1.66比1畫格比例，以及地中海炙熱的陽光、刀刃反射的白光等影像細節，以及莫梭在海灘開槍的瞬間，都讓觀眾感受到「光線」如何成為推進劇情、傳達人物心理的重要元素。
-
-![台藝大教授吳佩慈認為，電影並非單純重現小說，更用新的電影語言與原著對話。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-10.webp&q=75)
-
-談到影像敘事，長期投入生態攝影與文學創作、今年甫獲行政院文化獎的徐仁修分享，自己特別喜歡電影以黑白呈現，因為黑白能過濾色彩帶來的干擾，讓人物神情、內在與環境氛圍更加鮮明。
-
-「我一輩子都在拍照片，以前學拍攝就是從黑白開始。」徐仁修說，自己拍攝大自然時會保留自然原有的色彩，但拍攝人物時仍偏好黑白影像。
-
-他指出，片中馬車載著遺體行經原野、以及主角走上斷頭台的兩個畫面尤其令他難忘，「就是一張非常完美的黑白照片」，讓人感受到生存與死亡之間的重量。
-
-![徐仁修分享，自己特別喜歡電影以黑白呈現，因為黑白能過濾色彩帶來的干擾，讓人物神情、內在與環境氛圍更加鮮明。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-12.webp&q=75)
-
-![《異鄉人》榮獲2026法國盧米埃獎最佳影片、最佳男主角及最佳攝影三項大獎，圖為男主角班傑明·瓦贊。海鵬電影提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-05-20262026benjamin-voisin.webp&q=75)
-
-本次影展策展人葉天倫導演分享選片理念，他說自己高中時就非常喜歡卡繆的小說《異鄉人》，還一度以男主角「莫梭」作為自己的外文名，因此這次選擇最新電影版本作為開幕，希望讓觀眾看見當代世界仍持續關注語言與文化之間的關係。
-
-至於閉幕片則選擇侯孝賢執導的《悲情城市》，他說，除了希望以台灣電影收尾，也因為作品本身呈現豐富的語言層次，「片中除了臺灣台語，也有粵語、手語，語言隔閡成為電影的重要題材之一。」
-
-此外，映後與談人更是大有來頭，包括金馬執委會執行長聞天祥、資深影評人藍祖蔚與塗翔文亦，金馬導演張吉安還將專程自馬來西亞前來；還有金獎導演徐麗雯、許卉林、蔡銀娟，以及剛奪下金曲獎最佳原住民語歌手獎的音樂家舒米恩等。
-
-![影展策展人葉天倫導演。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-son05024.webp&q=75)
-
-客委會主委古秀妃指出，「語言復振影展」以「多重語宙－我說我的母語」為主題，規劃「失語的年代」、「母語的尊嚴」及「母語的復振」三大單元，9部電影涵蓋十多種語言，帶領觀眾從不同國家、族群與文化背景，看見語言流失、壓迫與復振的經驗。影展各場次均免費，民眾可至 活動專頁 登記索票。
-
-古秀妃表示，語言復振不只是保存一種語言，更是保障每個人使用自身語言、表達自我及延續文化的權利。客委會長期致力於客語保存、傳承與發展，持續透過教育推廣、友善環境與社區參與，讓客語走進家庭、學校與公共生活。邀請大家透過影展走進多元「語」宙，在日常自信大聲說出「阿姆話」！
-
-![古秀妃表示，今年跨出文化行政的範疇，盼藉由影像喚起語言關注。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-son04959.webp&q=75)
-
-![客委會首屆「語言復振影展」4日於台北光點華山電影館開幕。 朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-son05094.webp&q=75)
-
-《異鄉人》法國歐容執導，改編自卡繆同名小說 《吹動大麥的風》以愛爾蘭獨立運動為背景，坎城金棕櫚獎 《出走巴黎》探討移民與身分認同，柏林影展金熊獎作品 《白色情迷》數位修復，波蘭導演奇士勞斯基作品 《太陽的孩子》描寫台灣阿美族部落的土地正義與文化傳承 《台灣男子葉石濤》從作家葉石濤的人生回望台灣文學與語言歷史 《小包袱》改編台灣本土文學的客語電影，獲5項金鐘獎提名 《咽喉密語》以紀錄片形式探討口音、語言與社會階級 《悲情城市》侯孝賢執導，威尼斯影展金獅獎
-
-![陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796388761.webp&q=75)
-
-![當《悲情城市》遇上《異鄉人》 語言復振影展12月全台巡迴](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-10-1-2.webp&q=75)
-
-![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
-
-![客座教授安烈炫／黃賢強：從抵制美貨運動認識華人社會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0-4.webp&q=75)
-
-![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
-
-![蔡濟民／一間老屋，如何長成客家青年的「地方」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-12-04-hak-1.webp&q=75)
-
-![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
-
-![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
-
-![徐彩雲／當AI懂客語之後：聲音主權與文化現場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-12-02-ai-1.webp&q=75)
-
-![甘耀明12/5新竹開講 從《我的鴉鵲公主》談客語文學之美](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-1.webp&q=75)
-
-![9語言通通有！景美人權館「手機導覽系統」上線 保障文化近用權](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796121263.webp&q=75)
-
-![116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-116-1.webp&q=75)
-
-![全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796629780.webp&q=75)
-
-![胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-emma.webp&q=75)
-
-![黃珮舒專輯《其島》大膽丟譜突破自我 手風琴大師助唱「四海大平安」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1-1.webp&q=75)
-
-![Pokémon GO Tour明年重返高雄 異色毒貝比初登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2026pokemon-go-tour2-1.webp&q=75)
-
-![桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-a16-1.webp&q=75)
-
-![張惠妹新歌〈不情之請〉曝光 明年唱進台積電](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-3.webp&q=75)
-
-![胡瓜當年借11萬趕辦婚禮 小禎意外揭爸媽婚姻秘辛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-202611-1-0.webp&q=75)
-
-![頭戴笠嫲、開口就是客家味 社群創作者Momo靠「客家國語」闖新路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-momo-1.webp&q=75)
-
-![「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-28-05012026-e1795602509141.webp&q=75)
-
-![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
-
-![金馬63／舒淇奪「新導演」淚謝恩師 「沒有侯孝賢，就沒有《女孩》。」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-63-1.webp&q=75)
-
-![金馬63／代表業界獲頒「傑出電影工作者」 周佳聖：調光一定要帥](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-22-63-1-4.webp&q=75)
-
-> 原文出處：[法語版《異鄉人》映後迴響熱　學者：呼應台灣母語受壓抑歷史 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/05/316087/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
@@ -2632,6 +2506,130 @@
 
 
 ---
+## 法語版《異鄉人》映後迴響熱　學者：呼應台灣母語受壓抑歷史 - 客新聞 HakkaNews
+
+*2026-12-05*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-img-2549.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
+
+【蔡依璇、朱愷元／台北報導】法國名導歐容（François Ozon）改編自卡繆（Albert Camus）同名經典小說的黑白電影《異鄉人》（L’Étranger）4日於台北華山，作為客家委員會「 語言復振影展 」的開幕片首映。這是《異鄉人》作品問世近85年來，首度由法籍導演以母語法語搬上大銀幕。語文學者何信翰表示，《異鄉人》探討了語言與族群、階級的權力落差，為影展開幕別具意義，也呼應台灣過去母語受壓抑的歷史經驗。
+
+客委會「語言復振影展」選映9部國內外電影巡迴全台，並於各場次舉辦映後座談，盼喚起大眾關注語言議題。其中，在《異鄉人》放映座談上，台中教育大學台灣語文學系教授何信翰、陽明交大教授羅烈師從社會學剖析殖民下的語言權力關係，以及母語承載的文化情感認同；生態攝影家徐仁修與台藝大傳播學院院長吳珮慈則從文學與鏡頭語言出發，對照卡繆筆下的荒謬哲學、黑白片的視覺張力，為觀眾帶來思辨。
+
+![「語言復振影展」開幕片由異鄉人打頭陣。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2.webp&q=75)
+
+![台中教育大學台灣語文學系教授何信翰（中）、生態攝影家徐仁修（右）與台藝大傳播學院院長吳珮慈（左），帶領觀眾對照卡繆筆下的荒謬哲學、黑白片的視覺張力，為觀眾帶來思辨。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-3.webp&q=75)
+
+![語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796387843.webp&q=75)
+
+何信翰點出殖民下的語言權力關係，片中遭槍殺的阿拉伯男子直到電影最後一幕才出現名字，審判過程中，法庭也只以「被害者」稱呼他，彷彿他的身分與名字都不重要，呈現「去識別化」的處境。
+
+「當一個人說他的母語時，變成沒有人在乎他，語言變成歧視的理由。」何信翰認為，電影雖然不是以台灣母語為主題，卻呈現出不同國家、族群曾經歷的語言壓迫與階級問題。
+
+他也將電影與台灣過去的語言環境連結，指出台灣曾出現「講台語的角色是壞人」、客語在影視作品中缺乏能見度等現象，因此語言不只是溝通工具，也可能成為社會區分階級、貼上標籤的方式。
+
+展覽手冊指出，《異鄉人》提醒了大眾語言的消失不只是詞彙與發音的流失，也意味族群的歷史與聲音逐漸從主流敘事中消失，當優勢語言壟斷公共領域，失去發聲位置的少數族群也將成為無聲的「異鄉人」。
+
+![何信翰認為，電影雖然不是以台灣母語為主題，卻呈現出不同國家、族群曾經歷的語言壓迫與階級問題。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-5.webp&q=75)
+
+![法國名導歐容的最新黑白電影《異鄉人》，該片創下卡繆同名經典小說問世近85年來，首度以原著母語法語搬上大銀幕紀錄。海鵬電影提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-05-202685.webp&q=75)
+
+「電影非常好看，還要不斷溫習！」羅烈師觀影後分享，電影中法語與阿拉伯語交替出現的場景讓他印象深刻。他雖然不懂這兩種語言，但仍在電影中看到語言與人的深刻連結，「我猜在這兩個語言遊走的人會有強烈的感覺。」
+
+他也開玩笑提到，如果電影中的祈禱聲換成客語，或許能讓自己更貼近地揣摩其中的情緒。羅烈師認為，這是電影改編令人驚豔之處，讓人看到語言「不只是一個溝通的媒介而已，它連結的情感認同太深。」
+
+曾在法國攻讀電影、長期擔任影展評審的台藝大教授吳佩慈從原著法文談起，她指出，卡繆在小說前半段文法使用簡潔的過去式，後半段則轉向未完成過去式，影像上要轉譯這樣的時間感與人物心理，並不容易。
+
+吳佩慈認為，電影並非單純重現小說，更用新的電影語言與原著對話。她舉例，有別於小說著名的開場「今天媽媽走了」，導演歐容選擇以「我殺死了那個阿拉伯人」開頭，並透過倒敘法「這種很電影的說故事方式展開」。
+
+此外，吳佩慈提到，電影以黑白畫面、1.66比1畫格比例，以及地中海炙熱的陽光、刀刃反射的白光等影像細節，以及莫梭在海灘開槍的瞬間，都讓觀眾感受到「光線」如何成為推進劇情、傳達人物心理的重要元素。
+
+![台藝大教授吳佩慈認為，電影並非單純重現小說，更用新的電影語言與原著對話。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-10.webp&q=75)
+
+談到影像敘事，長期投入生態攝影與文學創作、今年甫獲行政院文化獎的徐仁修分享，自己特別喜歡電影以黑白呈現，因為黑白能過濾色彩帶來的干擾，讓人物神情、內在與環境氛圍更加鮮明。
+
+「我一輩子都在拍照片，以前學拍攝就是從黑白開始。」徐仁修說，自己拍攝大自然時會保留自然原有的色彩，但拍攝人物時仍偏好黑白影像。
+
+他指出，片中馬車載著遺體行經原野、以及主角走上斷頭台的兩個畫面尤其令他難忘，「就是一張非常完美的黑白照片」，讓人感受到生存與死亡之間的重量。
+
+![徐仁修分享，自己特別喜歡電影以黑白呈現，因為黑白能過濾色彩帶來的干擾，讓人物神情、內在與環境氛圍更加鮮明。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-12.webp&q=75)
+
+![《異鄉人》榮獲2026法國盧米埃獎最佳影片、最佳男主角及最佳攝影三項大獎，圖為男主角班傑明·瓦贊。海鵬電影提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-05-20262026benjamin-voisin.webp&q=75)
+
+本次影展策展人葉天倫導演分享選片理念，他說自己高中時就非常喜歡卡繆的小說《異鄉人》，還一度以男主角「莫梭」作為自己的外文名，因此這次選擇最新電影版本作為開幕，希望讓觀眾看見當代世界仍持續關注語言與文化之間的關係。
+
+至於閉幕片則選擇侯孝賢執導的《悲情城市》，他說，除了希望以台灣電影收尾，也因為作品本身呈現豐富的語言層次，「片中除了臺灣台語，也有粵語、手語，語言隔閡成為電影的重要題材之一。」
+
+此外，映後與談人更是大有來頭，包括金馬執委會執行長聞天祥、資深影評人藍祖蔚與塗翔文亦，金馬導演張吉安還將專程自馬來西亞前來；還有金獎導演徐麗雯、許卉林、蔡銀娟，以及剛奪下金曲獎最佳原住民語歌手獎的音樂家舒米恩等。
+
+![影展策展人葉天倫導演。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-son05024.webp&q=75)
+
+客委會主委古秀妃指出，「語言復振影展」以「多重語宙－我說我的母語」為主題，規劃「失語的年代」、「母語的尊嚴」及「母語的復振」三大單元，9部電影涵蓋十多種語言，帶領觀眾從不同國家、族群與文化背景，看見語言流失、壓迫與復振的經驗。影展各場次均免費，民眾可至 活動專頁 登記索票。
+
+古秀妃表示，語言復振不只是保存一種語言，更是保障每個人使用自身語言、表達自我及延續文化的權利。客委會長期致力於客語保存、傳承與發展，持續透過教育推廣、友善環境與社區參與，讓客語走進家庭、學校與公共生活。邀請大家透過影展走進多元「語」宙，在日常自信大聲說出「阿姆話」！
+
+![古秀妃表示，今年跨出文化行政的範疇，盼藉由影像喚起語言關注。朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-son04959.webp&q=75)
+
+![客委會首屆「語言復振影展」4日於台北光點華山電影館開幕。 朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-son05094.webp&q=75)
+
+《異鄉人》法國歐容執導，改編自卡繆同名小說 《吹動大麥的風》以愛爾蘭獨立運動為背景，坎城金棕櫚獎 《出走巴黎》探討移民與身分認同，柏林影展金熊獎作品 《白色情迷》數位修復，波蘭導演奇士勞斯基作品 《太陽的孩子》描寫台灣阿美族部落的土地正義與文化傳承 《台灣男子葉石濤》從作家葉石濤的人生回望台灣文學與語言歷史 《小包袱》改編台灣本土文學的客語電影，獲5項金鐘獎提名 《咽喉密語》以紀錄片形式探討口音、語言與社會階級 《悲情城市》侯孝賢執導，威尼斯影展金獅獎
+
+![陸弈靜苦練客語「醒著就一直聽」 吳奕蓉讚已能用客語聊天](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796388761.webp&q=75)
+
+![當《悲情城市》遇上《異鄉人》 語言復振影展12月全台巡迴](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-10-1-2.webp&q=75)
+
+![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
+
+![客座教授安烈炫／黃賢強：從抵制美貨運動認識華人社會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0-4.webp&q=75)
+
+![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
+
+![蔡濟民／一間老屋，如何長成客家青年的「地方」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-12-04-hak-1.webp&q=75)
+
+![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
+
+![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
+
+![徐彩雲／當AI懂客語之後：聲音主權與文化現場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-12-02-ai-1.webp&q=75)
+
+![甘耀明12/5新竹開講 從《我的鴉鵲公主》談客語文學之美](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-1.webp&q=75)
+
+![9語言通通有！景美人權館「手機導覽系統」上線 保障文化近用權](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796121263.webp&q=75)
+
+![116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-116-1.webp&q=75)
+
+![全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796629780.webp&q=75)
+
+![胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-emma.webp&q=75)
+
+![黃珮舒專輯《其島》大膽丟譜突破自我 手風琴大師助唱「四海大平安」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1-1.webp&q=75)
+
+![Pokémon GO Tour明年重返高雄 異色毒貝比初登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2026pokemon-go-tour2-1.webp&q=75)
+
+![桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-a16-1.webp&q=75)
+
+![張惠妹新歌〈不情之請〉曝光 明年唱進台積電](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-3.webp&q=75)
+
+![胡瓜當年借11萬趕辦婚禮 小禎意外揭爸媽婚姻秘辛](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-202611-1-0.webp&q=75)
+
+![頭戴笠嫲、開口就是客家味 社群創作者Momo靠「客家國語」闖新路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-momo-1.webp&q=75)
+
+![「說自家的故事」音樂會12/20台北開唱 金曲歌后米莎、邱淑蟬獻聲演出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-28-05012026-e1795602509141.webp&q=75)
+
+![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
+
+![金馬63／舒淇奪「新導演」淚謝恩師 「沒有侯孝賢，就沒有《女孩》。」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-63-1.webp&q=75)
+
+![金馬63／代表業界獲頒「傑出電影工作者」 周佳聖：調光一定要帥](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-22-63-1-4.webp&q=75)
+
+> 原文出處：[法語版《異鄉人》映後迴響熱　學者：呼應台灣母語受壓抑歷史 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/05/316087/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
 ## 陸弈靜苦練客語「醒著就一直聽」　吳奕蓉讚已能用客語聊天 - 客新聞 HakkaNews
 
 *2026-12-04*
@@ -2680,6 +2678,8 @@
 
 ![當《悲情城市》遇上《異鄉人》 語言復振影展12月全台巡迴](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-10-1-2.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
 ![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
@@ -2699,8 +2699,6 @@
 ![伯公照護站用繪本陪伴長輩 86歲阿公愛上變裝秀找回笑容](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-4.webp&q=75)
 
 ![高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-2.webp&q=75)
-
-![客家音樂推手黃義桂辭世 客委會頒贈旌揚狀表彰畢生貢獻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-11.webp&q=75)
 
 ![全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796629780.webp&q=75)
 
@@ -2762,6 +2760,8 @@
 
 ![即日起一個月將展開全台16場巡迴放映，各場次映後更邀請導演、影評和各領域專家學者參與座談。 朱愷元攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-son05094.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
 ![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
@@ -2781,8 +2781,6 @@
 ![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
 
 ![伯公照護站用繪本陪伴長輩 86歲阿公愛上變裝秀找回笑容](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-4.webp&q=75)
-
-![高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-2.webp&q=75)
 
 ![全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796629780.webp&q=75)
 
@@ -3000,6 +2998,86 @@
 
 
 ---
+## 竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」 - 客新聞 HakkaNews
+
+*2026-12-07*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-218.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
+
+【客庄中心／綜合報導】新竹縣孩子的放電新樂園！竹北市公所將占地約6600平方公尺的西區蓮花公園，改造成竹北首座森林特色公園，保留原有健康喬木，結合地形設置各式遊具，其中樹屋溜滑梯高約2層樓、長18公尺，為新竹縣最長滑梯。
+
+竹北市長鄭朝方以「山谷中的童趣」形容全新落成的蓮花公園，​他並表示，在這裡，我們依循山林地景打造了融入林間的樹屋溜滑梯，把自然山林、日常散步與生活美學帶進城市，讓每個角落都能讓人慢下腳步、好好呼吸，這也是我一直想留給竹北的美好風景。
+
+鄭朝方指出，蓮花公園占地約6600平方公尺，這次改造邀請樹醫生進行專業診斷，在保留原有健康喬木的前提下，善用地形打造高低錯落的探索空間，讓各式遊具圍繞喬木設置，除長18公尺的森林溜滑梯，也設有坡度較緩和的磨石子滑梯，滿足不同年齡層孩童遊戲需求。
+
+遊戲區周邊設有攀爬網、觀景平台及休憩躺椅，入口廣場以開闊的緩坡草皮引導動線，另規劃松樹步道區，打造適合全齡市民使用的休憩空間。
+
+![改造後的蓮花公園保留原有健康喬木，結合地形設置各式遊具。翻攝鄭朝方FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-fb-1.webp&q=75)
+
+竹北市公所說明，原有的蓮花公園因設施老舊、年久失修，加上樹木過於茂密導致光線不足，成為蚊蟲孳生熱區；部分步道因長年潮濕而長出青苔，增加民眾行走時滑倒的風險，讓許多市民望之卻步，因此編列2000萬元疏理蓮花公園，成為孩子的放電樂園。
+
+鄭朝方也推薦，竹北東區水圳公園以親水景觀為特色，西區蓮花公園則以森林探索為主題，民眾到蓮花公園遊憩後，也可前往鄰近的新月沙灣踏浪、欣賞夕陽，感受竹北西區海洋與森林特色。
+
+![竹北市長鄭朝方以「山谷中的童趣」形容全新落成的蓮花公園。翻攝鄭朝方FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-fb.webp&q=75)
+
+![竹北市文興國小校舍今啟用 耗資15億為1400位兒童打造綠建築校園](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-04-2-2.webp&q=75)
+
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
+![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
+
+![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
+
+![嗶！桃園捷運行動支付升級 明年3月全線閘門可刷手機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-54242452.webp&q=75)
+
+![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
+
+![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75)
+
+![後生文學獎投稿427件創新高 評審肯定年輕人書寫自己的時代](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-3.webp&q=75)
+
+![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
+
+![客座教授安烈炫／黃賢強：從抵制美貨運動認識華人社會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0-4.webp&q=75)
+
+![勞工紓困貸款12/18起開辦 每人最高可貸10萬元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F09%2FDSC09752-2-jpg.webp&q=75)
+
+![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
+
+![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
+
+![【詐騙】Threads流傳當選市長就送筆電？留言加LINE好友？當心釣魚網站！假客服誘騙轉帳](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Ffnet.webp&q=75)
+
+![【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796381338435.webp&q=75)
+
+![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
+
+![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
+
+![迎2027第一道曙光 阿里山觀日列車12/10開放預約購票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
+
+![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1.webp&q=75)
+
+![【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796290360243.webp&q=75)
+
+![2027連假雙鐵搶票日一次看！農曆春節車票1/4、1/5開賣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-202620271-41-5-1.webp&q=75)
+
+![澎湖冬日農村小旅行走進南寮社區 捏雞母狗、吃傳統米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796289377-e1796289653639.webp&q=75)
+
+![12/14「雙子座流星雨」登場 平安夜迎接最大滿月](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-8dd759f3-c153-4f96-b220-0389bc781b94.webp&q=75)
+
+![中美館推無階梯漫遊地圖 輪椅、嬰兒車皆可通](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286671-e1796287063233.webp&q=75)
+
+![行憲及元旦連假國道避塞攻略！好走時段、易塞路段一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286620.webp&q=75)
+
+> 原文出處：[竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316439/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
 ## 傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化 - 客新聞 HakkaNews
 
 *2026-12-07*
@@ -3068,6 +3146,8 @@
 
 ![六堆秋收祭號召千人醃蘿蔔 重現客庄「完福」場景](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-08-0-1.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
 
 ![苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-602336663-900064089337150-1940267557771029443-n.webp&q=60)
@@ -3086,9 +3166,91 @@
 
 ![崙背謝平安！媽祖車巡酪農區為乳牛祈福 十二班將軍詔安客語開道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796282537.webp&q=75)
 
-![米其林綠星主廚揭福菜美味秘密 種子生活節12/5登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-6-0-0.webp&q=75)
-
 > 原文出處：[傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316499/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
+## 苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱 - 客新聞 HakkaNews
+
+*2026-12-07*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-602336663-900064089337150-1940267557771029443-n.webp&q=60)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
+
+【客庄中心／綜合報導】苗栗耶誕城演出陣容揭曉，活動將於12月24日至27日連續四晚在竹南運動公園李科永紀念圖書館後方大草地開唱，由韋禮安、丁噹、Marz23、蕭秉治、怕胖團等多組音樂人輪番登台。苗栗縣政府今（7）日舉辦宣傳記者會，邀請金曲客家女聲林沛蕎與鐵肺唱將卓義峯率先獻唱暖身。
+
+苗栗耶誕城演唱會12月24日平安夜首場「今晚上頭中－潮流之夜」，集結創作才子韋禮安、搖滾龐克代表Marz23、金曲得主呂士軒、潮流男神KIRE以及新生代歌手Juicy Boy，更跨海邀請泰國新星VOLVO SUPAKIT登台獻唱。
+
+緊接著12月25日耶誕節當晚「今晚重播中-主題曲之夜」則走深情回憶殺路線，由「偶像劇歌姬」丁噹、「療癒系女聲」Freya 林凡領軍，攜手人氣創作歌手魏嘉瑩、邱振哲與林沛蕎接力開唱。
+
+![金曲客家女聲林沛蕎在記者會上率先獻唱，為苗栗耶誕城暖身。苗栗縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-380fc380-f2dc-4b9b-8d21-b2ac3577f35a.webp&q=75)
+
+12月26日「今晚回聲中－金曲之夜」集結蕭秉治、客語金曲歌王黃連煜、林曉培、卓義峯，以及李芷婷、元若藍LAN等歌手登台；12月27日最終場「今晚炸裂中－搖滾之夜」，邀請怕胖團PAPUN BAND、甜約翰Sweet John、八十八顆芭樂籽、旺福、鳳小岳＆壓克力柿子，以及苗栗在地客家樂團J HALL輪番演出，以搖滾樂為4天活動畫下句點。
+
+除了演唱會舞台，白天時段的「苗栗 CHILL & FUN」親子同樂活動於12月26日至27日下午1時至晚間6時熱鬧登場，有小朋友喜愛的YOYO哥哥姊姊帶動唱、親子互動舞台，以及結合在地特色的闖關集點遊戲，還有每日7場、總計420個名額的「苗栗節日王手作坊」。
+
+![鐵肺唱將卓義峯在記者會上率先獻唱，為苗栗耶誕城暖身。苗栗縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-7b2db82e-6bca-440e-ae68-7f2c042229e1.webp&q=75)
+
+此外更祭出豐富好康回饋觀眾，12月24日開幕當天將發放限量100 份耶誕開幕禮與100份面額300元的「苗栗幣」；12月27日閉幕式更將壓軸抽出 3台最新款「2026 MacBook Neo」筆記型電腦大獎。
+
+苗栗縣政府文化觀光局局長林彥甫表示，今年演唱會四天打造截然不同的音樂主題，橫跨潮流嘻哈、經典主題曲、實力唱將與熱血搖滾。邀請樂迷在歲末年終之際享受夜色與音樂時光。
+
+![拉拉熊、角落小夥伴進駐！苗栗耶誕城11/20登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-ee2467cf-1a06-4ae1-95fd-88cc607f8fb4.webp&q=75)
+
+![屏東可可慶典12/5屏菸登場 可可聖誕樹、手作、義法餐桌一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews%2Fassets%2Fimg%2Fplaceholder.png&q=75)
+
+![苗栗縣政府7日舉辦苗栗耶誕城宣傳記者會，正式公布連續4天演出卡司及活動亮點。苗栗縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-f4f5a65c-5940-4b59-bebb-c1168bb4dacd.webp&q=75)
+
+![苗栗耶誕城集結韋禮安、丁噹、Marz23、蕭秉治、怕胖團等歌手及樂團，連續4晚接力開唱。苗栗縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-26f7ee83-dfed-46c5-94de-8b0f92851acc.webp&q=75)
+
+![佩佩豬聯名！桃園仙草嘉年華12/5開跑 亮點及交通一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F11%2FDSC_5527-2-scaled.jpg&q=75)
+
+![《魯冰花》郭雲天老師原聲是他！新加坡客家人李榮德用歌聲守住母語](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-file-1796025370.webp&q=75)
+
+![六堆秋收祭野餐打粢粑 客語電音趴接力登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-6-0.webp&q=75)
+
+![武獅、客語闖關齊上陣 新竹縣客家武術舞獅協會帶親子玩客家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-s-55607376-0-e1792460316294.webp&q=75)
+
+![新屋藝文之夜9/19登場 TRASH、邱鋒澤開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-09-482221206-623987293731433-255795338390978871-n.webp&q=55)
+
+![雨夜湧5千人！義民之夜八音震撼開場 羅文裕偕群星唱響客家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-30-1.webp&q=75)
+
+![早鳥報名送禮券！「客在我心底的笑話」短影音競賽、「客語家庭」招募開跑](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-25-22119f35-214c-4626-ba81-384e4b739ee1-e1787626356429.webp&q=75)
+
+![小鐵人參賽！搬紅粄、挑擔競走 600位大小朋友闖關認識客家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-24-0-0-4-e1787539859683.webp&q=75)
+
+![杉林親子食農一日遊玩出客家味 長者笑喊「70歲第一次做發粄」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-14-70.webp&q=75)
+
+![眾神機甲尬擬真恐龍！竹東客家七夕情人祭8/20登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-05-1-1.webp&q=75)
+
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
+![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
+
+![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75)
+
+![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
+
+![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
+
+![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796606953.webp&q=75)
+
+![當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1.webp&q=75)
+
+![候鳥抵達中！香山濕地水鳥季12/12登場 設解說站讓新手輕鬆體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1-3.webp&q=75)
+
+![見證竹塹百年風華！金山寺施食臺、淡水廳城碑記等4古物獲指定文資](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796373700.webp&q=75)
+
+![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
+
+![穿雨衣頂烈日排練數月 臺藝大揭國慶客家曲目演出幕後](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796362582.webp&q=75)
+
+![崙背謝平安！媽祖車巡酪農區為乳牛祈福 十二班將軍詔安客語開道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796282537.webp&q=75)
+
+> 原文出處：[苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316475/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
@@ -3250,6 +3412,8 @@
 
 ![新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1-4.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
 
 ![苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-602336663-900064089337150-1940267557771029443-n.webp&q=60)
@@ -3271,8 +3435,6 @@
 ![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
 
 ![穿雨衣頂烈日排練數月 臺藝大揭國慶客家曲目演出幕後](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796362582.webp&q=75)
-
-![崙背謝平安！媽祖車巡酪農區為乳牛祈福 十二班將軍詔安客語開道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796282537.webp&q=75)
 
 > 原文出處：[竹縣敬老愛心卡再擴大156據點　涵蓋農會、藥局及醫療院所 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/01/315288/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -3362,88 +3524,6 @@
 
 
 ---
-## 花蓮全民運動館啟用　溫水泳池、健身房收費一次看 - 客新聞 HakkaNews
-
-*2026-12-02*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-12.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
-
-【客庄中心／綜合報導】花蓮人運動新去處！在花蓮市區斥資3億所建造的花蓮縣全民運動館，日前迎來開幕營運，全館為地上4層樓建築，設有溫水游泳池、體適能中心、幼兒空間、韻律教室、銀髮族與身心障礙者友善健身器材等，收費方式為泳池全票每次110元，體適能中心全票每小時60元等，營業時間也從今（2）起正式改為早上6時至晚間20時止。
-
-花蓮縣全民運動館為昔日「花蓮復健游泳池」重建而成，全館地上4層樓建築，館內1樓設有溫水游泳池，以計次收費，全票110元、學生票77元、幼兒票及優待票皆55元，並提供SPA池、蒸氣室及烤箱等設施，讓民眾在運動之餘也能放鬆身心；2樓為行政區辦公室。
-
-![花蓮縣全民運動館1樓溫水游泳池，入場全票為110元。運動部提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-1110.webp&q=75)
-
-3樓體適能中心配備心肺有氧及肌力訓練器材，包括跑步機、滑步機、自由重量訓練區及固定式阻力器材，並特別規劃銀髮族與身心障礙者友善健身器材，該區以小時計費，全票60元、優待票30元；另設有身體組成檢測儀器與血壓機，以每次200元收費提供健康監測。
-
-此外，花蓮縣65歲以上縣民、55歲以上原住民及低收入戶縣民，可憑證免費使用游泳池（含）SPA 池、烤箱、蒸氣室及體適能中心。
-
-![花蓮縣全民運動館3樓體適能中心，全票每小時60元。運動部提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-360.webp&q=75)
-
-4樓教室空間，設有幼兒體能活動空間、有氧、瑜珈及韻律等多元團體課程，更引進專業醫療級皮拉提斯核心床（Reformer）及挪威紅繩（Redcord）懸吊訓練系統，結合專業指導，提供一對一及小班制課程，針對體態雕塑、深層核心肌群訓練、產後恢復及運動復健等不同需求，另未排課時段提供桌球使用，滿足不同年齡層及族群的運動需求。
-
-運動部強調，花蓮縣首座全民運動館正式啟用，是中央與地方攜手投入東部運動建設的重要成果；總工程經費約3億元，其中運動部補助1億元（花蓮縣府自籌2億元），自11月24日起試營運7日，未來將成為花蓮縣民運動休閒、健康促進及社區交流的重要核心場域。
-
-花蓮縣政府表示，全民運動館以「山海之光、全齡共享、運動平權」為核心精神，營運管理依《促進民間參與公共建設法》採民間參與營運（ROT）模式，由雷萬鈞股份有限公司負責經營管理，透過公私協力整合專業資源與營運能量，提供民眾多元、優質且符合不同年齡層及身心障礙者體適能需求的運動服務，打造真正屬於全民的健康運動空間。
-
-![館內提供有氧、瑜珈及韻律等多元教室空間。花蓮縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-file-1796180555.webp&q=75)
-
-![胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-emma.webp&q=75)
-
-![玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-316964c3-bad6-487b-a961-10f70f7932c2-1.webp&q=75)
-
-![熟齡市場國旅趨勢調查：5成退休族偏愛平日旅遊、價值重於價格](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-1-4.webp&q=75)
-
-![湖面列車「鯉想號」啟航！花蓮鯉魚潭光影節11/29點燈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-202611-2-1.webp&q=75)
-
-![12月兩大連假僅隔4天 行憲紀念、元旦國道管制搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-4.webp&q=75)
-
-![花蓮「吉野休閒農業區」成立 力推吉安四寶、低碳農村體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-1-1.webp&q=75)
-
-![曹佑寧驚喜現身《胡來旅行社》！小禎、Emma母女一秒變粉絲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1.webp&q=75)
-
-![台中對決！何欣純擘畫新交通路網拚首都規格 江啟臣端20分鐘生活圈推會展經濟](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-18-2026-12-1.webp&q=75)
-
-![客家子弟深耕農業有成！林俊傑獲十大神農、新竹莊正燈當選模範農民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-10-file-1794277148.webp&q=75)
-
-![胡瓜挑戰垂降驚喊「會不會死在這裡」 小禎吐槽：救人反被救](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-12-1-1.webp&q=75)
-
-![「鐵定有客」花東百年鐵路台東巡展 重現月台便當叫賣場景](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-5-121.webp&q=75)
-
-![北部偏涼、東半部偶有雨 週四起全台氣溫緩升](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-6bd964c578b17ba211df5b84d7a3fddem.webp&q=75)
-
-![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
-
-![苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-602336663-900064089337150-1940267557771029443-n.webp&q=60)
-
-![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75)
-
-![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
-
-![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
-
-![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796606953.webp&q=75)
-
-![當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1.webp&q=75)
-
-![候鳥抵達中！香山濕地水鳥季12/12登場 設解說站讓新手輕鬆體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1-3.webp&q=75)
-
-![見證竹塹百年風華！金山寺施食臺、淡水廳城碑記等4古物獲指定文資](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796373700.webp&q=75)
-
-![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
-
-![穿雨衣頂烈日排練數月 臺藝大揭國慶客家曲目演出幕後](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796362582.webp&q=75)
-
-![崙背謝平安！媽祖車巡酪農區為乳牛祈福 十二班將軍詔安客語開道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796282537.webp&q=75)
-
-> 原文出處：[花蓮全民運動館啟用　溫水泳池、健身房收費一次看 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/02/315478/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
 ## 桃園富岡鐵道藝術生活節　百年伯公廟中廟、楊梅仙草花田一日遊 - 客新聞 HakkaNews
 
 *2026-12-01*
@@ -3500,6 +3580,8 @@
 
 ![賞花海、品仙草！救援小英雄波力亮相 關西仙草節12/12登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-1-5.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
 
 ![苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-602336663-900064089337150-1940267557771029443-n.webp&q=60)
@@ -3522,9 +3604,89 @@
 
 ![崙背謝平安！媽祖車巡酪農區為乳牛祈福 十二班將軍詔安客語開道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796282537.webp&q=75)
 
-![米其林綠星主廚揭福菜美味秘密 種子生活節12/5登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-6-0-0.webp&q=75)
-
 > 原文出處：[桃園富岡鐵道藝術生活節　百年伯公廟中廟、楊梅仙草花田一日遊 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/01/315409/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
+## 花蓮全民運動館啟用　溫水泳池、健身房收費一次看 - 客新聞 HakkaNews
+
+*2026-12-02*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-12.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
+
+【客庄中心／綜合報導】花蓮人運動新去處！在花蓮市區斥資3億所建造的花蓮縣全民運動館，日前迎來開幕營運，全館為地上4層樓建築，設有溫水游泳池、體適能中心、幼兒空間、韻律教室、銀髮族與身心障礙者友善健身器材等，收費方式為泳池全票每次110元，體適能中心全票每小時60元等，營業時間也從今（2）起正式改為早上6時至晚間20時止。
+
+花蓮縣全民運動館為昔日「花蓮復健游泳池」重建而成，全館地上4層樓建築，館內1樓設有溫水游泳池，以計次收費，全票110元、學生票77元、幼兒票及優待票皆55元，並提供SPA池、蒸氣室及烤箱等設施，讓民眾在運動之餘也能放鬆身心；2樓為行政區辦公室。
+
+![花蓮縣全民運動館1樓溫水游泳池，入場全票為110元。運動部提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-1110.webp&q=75)
+
+3樓體適能中心配備心肺有氧及肌力訓練器材，包括跑步機、滑步機、自由重量訓練區及固定式阻力器材，並特別規劃銀髮族與身心障礙者友善健身器材，該區以小時計費，全票60元、優待票30元；另設有身體組成檢測儀器與血壓機，以每次200元收費提供健康監測。
+
+此外，花蓮縣65歲以上縣民、55歲以上原住民及低收入戶縣民，可憑證免費使用游泳池（含）SPA 池、烤箱、蒸氣室及體適能中心。
+
+![花蓮縣全民運動館3樓體適能中心，全票每小時60元。運動部提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-360.webp&q=75)
+
+4樓教室空間，設有幼兒體能活動空間、有氧、瑜珈及韻律等多元團體課程，更引進專業醫療級皮拉提斯核心床（Reformer）及挪威紅繩（Redcord）懸吊訓練系統，結合專業指導，提供一對一及小班制課程，針對體態雕塑、深層核心肌群訓練、產後恢復及運動復健等不同需求，另未排課時段提供桌球使用，滿足不同年齡層及族群的運動需求。
+
+運動部強調，花蓮縣首座全民運動館正式啟用，是中央與地方攜手投入東部運動建設的重要成果；總工程經費約3億元，其中運動部補助1億元（花蓮縣府自籌2億元），自11月24日起試營運7日，未來將成為花蓮縣民運動休閒、健康促進及社區交流的重要核心場域。
+
+花蓮縣政府表示，全民運動館以「山海之光、全齡共享、運動平權」為核心精神，營運管理依《促進民間參與公共建設法》採民間參與營運（ROT）模式，由雷萬鈞股份有限公司負責經營管理，透過公私協力整合專業資源與營運能量，提供民眾多元、優質且符合不同年齡層及身心障礙者體適能需求的運動服務，打造真正屬於全民的健康運動空間。
+
+![館內提供有氧、瑜珈及韻律等多元教室空間。花蓮縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-file-1796180555.webp&q=75)
+
+![胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-emma.webp&q=75)
+
+![玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-316964c3-bad6-487b-a961-10f70f7932c2-1.webp&q=75)
+
+![熟齡市場國旅趨勢調查：5成退休族偏愛平日旅遊、價值重於價格](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-1-4.webp&q=75)
+
+![湖面列車「鯉想號」啟航！花蓮鯉魚潭光影節11/29點燈](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-202611-2-1.webp&q=75)
+
+![12月兩大連假僅隔4天 行憲紀念、元旦國道管制搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-4.webp&q=75)
+
+![花蓮「吉野休閒農業區」成立 力推吉安四寶、低碳農村體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-1-1.webp&q=75)
+
+![曹佑寧驚喜現身《胡來旅行社》！小禎、Emma母女一秒變粉絲](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1.webp&q=75)
+
+![台中對決！何欣純擘畫新交通路網拚首都規格 江啟臣端20分鐘生活圈推會展經濟](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-18-2026-12-1.webp&q=75)
+
+![客家子弟深耕農業有成！林俊傑獲十大神農、新竹莊正燈當選模範農民](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-10-file-1794277148.webp&q=75)
+
+![胡瓜挑戰垂降驚喊「會不會死在這裡」 小禎吐槽：救人反被救](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-12-1-1.webp&q=75)
+
+![「鐵定有客」花東百年鐵路台東巡展 重現月台便當叫賣場景](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-5-121.webp&q=75)
+
+![北部偏涼、東半部偶有雨 週四起全台氣溫緩升](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-6bd964c578b17ba211df5b84d7a3fddem.webp&q=75)
+
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
+![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
+
+![苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-602336663-900064089337150-1940267557771029443-n.webp&q=60)
+
+![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75)
+
+![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
+
+![封肉配小炒「雙味福氣堡」上桌！六堆千人食福宴席開130桌 民眾讚太超值](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796599917.webp&q=65)
+
+![千人湧入高雄「嘎呼拉斯音樂節」 林生祥、國客兒六堆團驚喜跨界合作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796606953.webp&q=75)
+
+![當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1.webp&q=75)
+
+![候鳥抵達中！香山濕地水鳥季12/12登場 設解說站讓新手輕鬆體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1-3.webp&q=75)
+
+![見證竹塹百年風華！金山寺施食臺、淡水廳城碑記等4古物獲指定文資](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796373700.webp&q=75)
+
+![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
+
+![穿雨衣頂烈日排練數月 臺藝大揭國慶客家曲目演出幕後](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796362582.webp&q=75)
+
+> 原文出處：[花蓮全民運動館啟用　溫水泳池、健身房收費一次看 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/02/315478/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
@@ -3600,6 +3762,8 @@
 
 ![客家親子劇《燈怪》首登嘉義連演3場！「千支螢光棒」打造兒童演唱會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-11-file-1789112596.webp&q=75)
 
+![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75)
+
 ![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
 
 ![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
@@ -3619,8 +3783,6 @@
 ![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
 
 ![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
-
-![迎2027第一道曙光 阿里山觀日列車12/10開放預約購票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
 
 > 原文出處：[後生文學獎投稿427件創新高　評審肯定年輕人書寫自己的時代 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316402/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -3824,6 +3986,8 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 【詐騙】Threads貼文幫宣傳就送iPhone、筆電？假抽獎真詐財！誘騙加LINE與賣貨便實名認證陷阱 【學起來】好康逗相報？留言抽筆電？5個分辨臉書與社群抽獎詐騙的方法
 
+![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75)
+
 ![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
 
 ![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
@@ -3870,77 +4034,51 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 ![週末迎暖冬！氣象署：北部恐達33度 下週二轉雨降溫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-02-gma36-1557.webp&q=75)
 
-![泡湯美食搬上火車！台鐵「溫泉尋味便當」金沙豆腐、魷魚螺肉蒜入菜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-496484-1-e1796265748393.webp&q=75)
-
 > 原文出處：[【詐騙】Threads流傳當選市長就送筆電？留言加LINE好友？當心釣魚網站！假客服誘騙轉帳 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/06/316340/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
-## 迎2027第一道曙光　阿里山觀日列車12/10開放預約購票 - 客新聞 HakkaNews
+## 【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤 - 客新聞 HakkaNews
 
 *2026-12-04*
 
 ![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796290360243.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
+編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
 
-【生活中心／綜合報導】 阿里山 海拔最高的祝山車站，每年吸引大批旅客慕名上山 跨年 ，迎接元旦第一道曙光，阿里山 林鐵 推出跨年觀日列車，2027第一班列車預計在清晨2:50開出，12月10日起分階段開放團體、個人預約及預售，歡迎旅客搭乘林鐵迎日出，凌晨5:30前往祝山觀日平台欣賞日出印象音樂會。
+（1）台中 1175 投開票所確實曾發生記票與唱票不一情事，但民眾反映後已立即停止唱票並進行修正。
 
-![祝山觀日。吳明翰攝／阿里山林業鐵路及文化資產管理處提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796287643.webp&q=75)
+（2）選舉開票完成後，該投開票所逐一核對計票紙劃記數字，確認得票數與實際選票相符。
 
-阿里山國家森林遊樂區將迎接2027年元旦第一道曙光的旅客，阿里山林業鐵路及文化資產管理處為疏運前往旅客，規劃於元旦當日清晨2時50分開行第1班祝山觀日列車；觀日列車車票自年12月10日起分階段開放預約及預售，包含團體電話預約、個人網路訂票及車站現場購票，並提醒旅客留意各階段開放時間，提早規劃行程。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg1dTwAkFZ9vW-D78J_xZga7OdJHIMRjrYVmrW9R_oK5HNh2-sCj4Y3-fsVGGy1dhrWsQOplEPJ7MPbec8PGzQzXs9_d2QQwWA5shhq6fh9P43xLX9Q03wRWxuIElYL2IHU5YX5rltJvjBw5WX5E8LAkDYvcIY3jyjsD2p8J2nPHvsqQUkXb4TRhQ_-ouk%2Fs1600%2Fsocial-cover-1796290360243.png&q=75)
 
-林鐵及文資處表示，元旦日出時間約為7時5分，建議旅客遊程規劃，白天先至全台海拔最高的祝山車站欣賞紅楓，凌晨5時30分前往祝山觀日平台，聆聽由樂興之時管絃樂團、李齊及離譜樂團等帶來的「日出印象音樂會」；此外，旅客也可登上小笠原山觀景平台，欣賞星月尚未隱去、玉山群峰逐漸迎來晨曦的山景，感受元旦日出之美。
+《抓到了！台中市長開票爆重大缺失》 #嘴巴明明唸江 #卻連續兩次畫給何
 
-為分流購票人潮，阿里山林業鐵路及文化資產管理處規劃分階段受理購票，旅客可依團體或個人需求選擇適用方式：
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjdvymcTN5MC9btyeqEneK2e3Q4454eK1vjZ3uArX2ZAfvLkbDKBHw3ar7MdvFIyGSq1-q6gbBQr32y3Q83UNgiS9sjfAOI6_TSkG-TOe-B0U6thGin0l8zQjTBPbz9i1yGbRf9jbh2xuyqUO9DriE-UR69A5zZiJGBpFyXi65Xqp7VQVwli8NURuqaq4I%2Fs1600%2F%E6%88%AA%E5%9C%96+2026-12-03+%E4%B8%8B%E5%8D%885.25.25-side.png&q=75)
 
-團體電話預約：12月10日至13日，每日上午9時至下午4時，開放50人以上團體電話預約，去、回程共計21班次、3100張車票。預約專線：阿里山車站05-2679833。
+MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 投開票所，畫面顯示唱票員唸了兩次「3 號江啟臣一票」，但記票員卻記在何欣純的投票欄位，後續民眾出聲制止才修正，聲稱是嚴重選舉舞弊。
 
-個人網路訂票：12月18日至30日，每日上午6時至晚上12時開放網路訂票；12月31日則於上午6時至中午12時開放，每一身分證字號限購6張。網路訂票與後續車站現場購票，去、回程合計提供3900張車票。
+以「台中 1175 投開票所」等關鍵字進行搜索，發現 Threads、Facebook 等社群平台皆有流傳。根據台中市選委會於 11 月 30 日發布的聲明稿， 表示經北屯區選務作業中心向該投開票所主任管理員查證，確認現場曾出現計票劃記與實際唱票進度不一致的情形，經現場即時說明及開票結束後重新核對，確認各候選人得票數與實際選票相符，尚無發現影響計票公正性的情況 。
 
-個人車站現場購票：12月31日下午1時至5時，可至阿里山車站1樓購票。
+台中市選委會說明，該投開票所於市長選舉開票期間，經現場民眾反映何候選人計票紙上多劃記 2 票，主任管理員隨即向在場民眾說明，並補劃記江候選人應有票數，同時留意先前多劃記何候選人的 2 票。後來實際開出何欣純選票 2 張時，有再次向民眾說明，將該 2 張實際開出選票，對應先前已劃記的票數，避免重複計入。
 
-元旦當日剩餘車票：如仍有未售完車票，自2027年1月1日凌晨2時20分起，於阿里山車站1樓現場販售，每人每次限購10張，售完為止。
+後續市長選舉開票完成後，該投開票所再次清點各候選人選票，逐一核對計票紙劃記數字，確認得票數與實際選票相符。1175 投開票所最終票數，何欣純 437 票，江啟臣 436 票。
 
-林鐵及文資處提醒旅客，優先利用電話預約或網路訂票，以減少現場排隊等候時間；網路訂票完成付款後，可於發車前至林鐵售票車站或全台7-ELEVEN便利商店取票。
+總結來說，網傳影片屬於選務瑕疵，民眾出聲制止後已隨即中斷唱票，後續核對選票張數與選舉計票紙後，確認得票數與實際選票相同。
 
-元旦當日回程第1班列車於上午7時15分發車，末班車為上午9時15分；林鐵及文資處說，山區清晨氣溫偏低，請旅客做好保暖準備。列車開行時刻詳情，請至 林鐵及文資處官網 或 臉書粉絲專頁 查詢。
+臺中市選舉委員會 – 臺中市選委會說明北屯區第1175號投開票所計票疑義 確認票數無誤
 
-![祝山觀日列車。吳明翰攝/阿里山林業鐵路及文化資產管理處提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796287612.webp&q=75)
-
-![2027年元旦祝山線觀日列車時刻表。阿里山林業鐵路及文化資產管理處提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2027.webp&q=75)
-
-![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
-
-![國道拖救費明年元旦調漲最高2成 夜間加收500元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-729769082-27550101951342812-8827721171648673635-n-0.webp&q=75)
-
-![桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-a16-1.webp&q=75)
-
-![阿里山限定金黃浪漫！遊頂湖、石棹步道賞銀杏品高山茶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-file-1796010743.webp&q=45)
-
-![12月兩大連假僅隔4天 行憲紀念、元旦國道管制搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-4.webp&q=75)
-
-![台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-07-line-album-20261119-261119-8-0.webp&q=75)
-
-![Taiwan PASS新納7條台灣好行 太魯閣、東海岸、日月潭等熱門路線全上](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-17-taiwan-pass.webp&q=75)
-
-![台灣仲夏節9/12嘉義牛埔仔草原登場 6組熱力卡司開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-07-file-1788772114.webp&q=75)
-
-![燃煤還是藍莓？阿里山火車聯名乖乖新口味 限量2.5萬包開搶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-1788262164042.webp&q=75)
-
-![阿里山推夏季「星空鐵道之旅」 8/28開放線上訂雙日、單日票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-19-file-1787125608.webp&q=75)
-
-![不用攀爬就能走入阿里山 石棹步道群私房景點漫遊品茶席](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-02-0043788320260701208722516m.webp&q=75)
-
-![楊國鑫專欄／從原鄉到新天地 台灣客家二次移民遍布全台](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-07-01-20261.webp&q=75)
+【查證】台中發生選務人員自行計票爭議？自己開票？選務瑕疵！後續已重新唱票、計票 【誤導】網傳台北市長唱票與計票不同步的影片？選舉舞弊？屬計票瑕疵！當下喊停後隨即修正
 
 ![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
 
 ![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
 
 ![嗶！桃園捷運行動支付升級 明年3月全線閘門可刷手機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-54242452.webp&q=75)
+
+![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
 
 ![竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-218.webp&q=75)
 
@@ -3958,9 +4096,31 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 ![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
 
+![迎2027第一道曙光 阿里山觀日列車12/10開放預約購票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
+
 ![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1.webp&q=75)
 
-> 原文出處：[迎2027第一道曙光　阿里山觀日列車12/10開放預約購票 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/04/315660/)｜授權：版權屬客家公共傳播基金會及公眾
+![2027連假雙鐵搶票日一次看！農曆春節車票1/4、1/5開賣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-202620271-41-5-1.webp&q=75)
+
+![澎湖冬日農村小旅行走進南寮社區 捏雞母狗、吃傳統米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796289377-e1796289653639.webp&q=75)
+
+![12/14「雙子座流星雨」登場 平安夜迎接最大滿月](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-8dd759f3-c153-4f96-b220-0389bc781b94.webp&q=75)
+
+![中美館推無階梯漫遊地圖 輪椅、嬰兒車皆可通](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286671-e1796287063233.webp&q=75)
+
+![行憲及元旦連假國道避塞攻略！好走時段、易塞路段一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286620.webp&q=75)
+
+![雲林縣首座總圖「耕雲圖」花12億落腳虎尾 估2031年完工](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1-2.webp&q=75)
+
+![國道拖救費明年元旦調漲最高2成 夜間加收500元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-729769082-27550101951342812-8827721171648673635-n-0.webp&q=75)
+
+![黃珮舒專輯《其島》大膽丟譜突破自我 手風琴大師助唱「四海大平安」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1-1.webp&q=75)
+
+![週末迎暖冬！氣象署：北部恐達33度 下週二轉雨降溫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-02-gma36-1557.webp&q=75)
+
+![泡湯美食搬上火車！台鐵「溫泉尋味便當」金沙豆腐、魷魚螺肉蒜入菜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-496484-1-e1796265748393.webp&q=75)
+
+> 原文出處：[【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/04/315930/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
@@ -4052,35 +4212,65 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 
 ---
-## 雀巢「啟賦奶粉」恐用到含菌原料　下架兩批號、8.3萬罐 - 客新聞 HakkaNews
+## 迎2027第一道曙光　阿里山觀日列車12/10開放預約購票 - 客新聞 HakkaNews
 
-*2026-01-08*
+*2026-12-04*
 
 ![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-08-0.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
 
-【生活中心／綜合報導】 國際食品大廠雀巢（Nestlé）嬰兒奶粉檢出仙人掌桿菌，多國召回 。衛生福利部食品藥物管理署今天（8日）表示，台灣雖未販售問題批次，但因無法排除是否使用到問題原料，預防性下架倆批號、總共8萬3496罐。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
 
-食藥署副署長蔡淑貞說，台灣雀巢公司今天自主通報，經與總公司聯繫後，發現去年進口的兩批號產品，「無法排除使用到可能受源自仙人掌桿菌物質污染的原料，」基於對消費者健康安全的重視，啟動預防性自主下架。
+【生活中心／綜合報導】 阿里山 海拔最高的祝山車站，每年吸引大批旅客慕名上山 跨年 ，迎接元旦第一道曙光，阿里山 林鐵 推出跨年觀日列車，2027第一班列車預計在清晨2:50開出，12月10日起分階段開放團體、個人預約及預售，歡迎旅客搭乘林鐵迎日出，凌晨5:30前往祝山觀日平台欣賞日出印象音樂會。
 
-根據食藥署提供資訊，台灣雀巢預防性自主下架產品分別為「啟賦幼兒成長專用配方（產品批號51690017C1）」、「啟賦幼童成長專用配方（產品批號51680017C2）」，總共8萬3496罐。
+![祝山觀日。吳明翰攝／阿里山林業鐵路及文化資產管理處提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796287643.webp&q=75)
 
-國際食品大廠雀巢嬰兒奶粉傳出品質疑慮，目前歐洲至少12國召回。根據雀巢官網聲明，例行監測時，在生產線部分區域檢出「仙人掌桿菌（Bacillus cereus）」，追查發現來自供應商的微量原料、花生四烯酸油（Arachidonic acid oil）遭污染。
+阿里山國家森林遊樂區將迎接2027年元旦第一道曙光的旅客，阿里山林業鐵路及文化資產管理處為疏運前往旅客，規劃於元旦當日清晨2時50分開行第1班祝山觀日列車；觀日列車車票自年12月10日起分階段開放預約及預售，包含團體電話預約、個人網路訂票及車站現場購票，並提醒旅客留意各階段開放時間，提早規劃行程。
 
-蔡淑貞提醒，如果民眾買到前述批號產品，「請立即停止食用」，仙人掌桿菌毒素（cereulide）為仙人掌桿菌（Bacillus cereus）可能產生的毒素，耐熱且不易經烹調破壞。如果攝入，可能出現噁心、嘔吐及脹氣等症狀。
+林鐵及文資處表示，元旦日出時間約為7時5分，建議旅客遊程規劃，白天先至全台海拔最高的祝山車站欣賞紅楓，凌晨5時30分前往祝山觀日平台，聆聽由樂興之時管絃樂團、李齊及離譜樂團等帶來的「日出印象音樂會」；此外，旅客也可登上小笠原山觀景平台，欣賞星月尚未隱去、玉山群峰逐漸迎來晨曦的山景，感受元旦日出之美。
 
-林口長庚醫院臨床毒物中心主任顏宗海表示，仙人掌桿菌在環境中分布廣泛，食品加工過程中，若加熱溫度不足，未能殺滅仙人掌桿菌孢子，或加熱後食品放置在室溫下的時間過長，孢子萌發促使仙人掌桿菌大量繁殖並產生毒素，導致食品中毒。
+為分流購票人潮，阿里山林業鐵路及文化資產管理處規劃分階段受理購票，旅客可依團體或個人需求選擇適用方式：
 
-仙人掌桿菌引起中毒症狀可分為「嘔吐型」及「腹瀉型」兩類。顏宗海指出，「嘔吐型」的潛伏期較短，約30分鐘到6小時就會發作，症狀有噁心及嘔吐等；「腹瀉型」的潛伏期較長，約6到15小時，症狀有腹瀉及腹痛，以腸炎表現為主。
+團體電話預約：12月10日至13日，每日上午9時至下午4時，開放50人以上團體電話預約，去、回程共計21班次、3100張車票。預約專線：阿里山車站05-2679833。
 
-顏宗海提醒，嬰幼兒的抵抗力較弱，若不小心吃下受污染食品，症狀會比大人嚴重很多，除了急性腸胃炎，最嚴重還可能引發敗血症，且仙人掌桿菌毒素耐熱、不易經烹調破壞，這是為什麼業者要回收。
+個人網路訂票：12月18日至30日，每日上午6時至晚上12時開放網路訂票；12月31日則於上午6時至中午12時開放，每一身分證字號限購6張。網路訂票與後續車站現場購票，去、回程合計提供3900張車票。
 
-食藥署提醒，食品業者應依據《食品安全衛生管理法》第7條，落實自主管理，若發現產品有危害衛生安全疑慮，應即主動停止販賣及回收並通報所在地衛生局。
+個人車站現場購票：12月31日下午1時至5時，可至阿里山車站1樓購票。
 
-![台灣雀巢預防性自主下架產品](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-08-page-0001-2.webp&q=75)
+元旦當日剩餘車票：如仍有未售完車票，自2027年1月1日凌晨2時20分起，於阿里山車站1樓現場販售，每人每次限購10張，售完為止。
 
-![憂遭仙人掌桿菌污染產生毒素 雀巢全球召回多款嬰兒配方奶粉](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-07-sma0jpg.webp&q=75)
+林鐵及文資處提醒旅客，優先利用電話預約或網路訂票，以減少現場排隊等候時間；網路訂票完成付款後，可於發車前至林鐵售票車站或全台7-ELEVEN便利商店取票。
+
+元旦當日回程第1班列車於上午7時15分發車，末班車為上午9時15分；林鐵及文資處說，山區清晨氣溫偏低，請旅客做好保暖準備。列車開行時刻詳情，請至 林鐵及文資處官網 或 臉書粉絲專頁 查詢。
+
+![祝山觀日列車。吳明翰攝/阿里山林業鐵路及文化資產管理處提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796287612.webp&q=75)
+
+![2027年元旦祝山線觀日列車時刻表。阿里山林業鐵路及文化資產管理處提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2027.webp&q=75)
+
+![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
+
+![國道拖救費明年元旦調漲最高2成 夜間加收500元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-729769082-27550101951342812-8827721171648673635-n-0.webp&q=75)
+
+![桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-a16-1.webp&q=75)
+
+![阿里山限定金黃浪漫！遊頂湖、石棹步道賞銀杏品高山茶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-file-1796010743.webp&q=45)
+
+![12月兩大連假僅隔4天 行憲紀念、元旦國道管制搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-4.webp&q=75)
+
+![台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-07-line-album-20261119-261119-8-0.webp&q=75)
+
+![Taiwan PASS新納7條台灣好行 太魯閣、東海岸、日月潭等熱門路線全上](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-17-taiwan-pass.webp&q=75)
+
+![台灣仲夏節9/12嘉義牛埔仔草原登場 6組熱力卡司開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-07-file-1788772114.webp&q=75)
+
+![燃煤還是藍莓？阿里山火車聯名乖乖新口味 限量2.5萬包開搶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-1788262164042.webp&q=75)
+
+![阿里山推夏季「星空鐵道之旅」 8/28開放線上訂雙日、單日票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-19-file-1787125608.webp&q=75)
+
+![不用攀爬就能走入阿里山 石棹步道群私房景點漫遊品茶席](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-02-0043788320260701208722516m.webp&q=75)
+
+![楊國鑫專欄／從原鄉到新天地 台灣客家二次移民遍布全台](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-07-01-20261.webp&q=75)
 
 ![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
 
@@ -4088,21 +4278,11 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 ![嗶！桃園捷運行動支付升級 明年3月全線閘門可刷手機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-54242452.webp&q=75)
 
-![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
-
 ![竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-218.webp&q=75)
 
 ![後生文學獎投稿427件創新高 評審肯定年輕人書寫自己的時代](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-3.webp&q=75)
 
-![全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796629780.webp&q=75)
-
-![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
-
-![客座教授安烈炫／黃賢強：從抵制美貨運動認識華人社會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0-4.webp&q=75)
-
 ![勞工紓困貸款12/18起開辦 每人最高可貸10萬元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F09%2FDSC09752-2-jpg.webp&q=75)
-
-![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
 
 ![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
 
@@ -4114,23 +4294,9 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 ![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
 
-![迎2027第一道曙光 阿里山觀日列車12/10開放預約購票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
-
 ![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1.webp&q=75)
 
-![【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796290360243.webp&q=75)
-
-![2027連假雙鐵搶票日一次看！農曆春節車票1/4、1/5開賣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-202620271-41-5-1.webp&q=75)
-
-![澎湖冬日農村小旅行走進南寮社區 捏雞母狗、吃傳統米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796289377-e1796289653639.webp&q=75)
-
-![12/14「雙子座流星雨」登場 平安夜迎接最大滿月](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-8dd759f3-c153-4f96-b220-0389bc781b94.webp&q=75)
-
-![中美館推無階梯漫遊地圖 輪椅、嬰兒車皆可通](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286671-e1796287063233.webp&q=75)
-
-![行憲及元旦連假國道避塞攻略！好走時段、易塞路段一次看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796286620.webp&q=75)
-
-> 原文出處：[雀巢「啟賦奶粉」恐用到含菌原料　下架兩批號、8.3萬罐 - 客新聞 HakkaNews](https://hakkanews.tw/2026/01/08/253011/)｜授權：版權屬客家公共傳播基金會及公眾
+> 原文出處：[迎2027第一道曙光　阿里山觀日列車12/10開放預約購票 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/04/315660/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
@@ -4600,6 +4766,8 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 ![宋廷棟以「We are one」形容各個客家相關單位的夥伴關係，讓客家語言及文化傳承有更多可能性。范修語攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-12-dsc05502.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
 ![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
@@ -4621,8 +4789,6 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 ![116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-116-1.webp&q=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
-
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
 
 ![TCCF星光特映首發《丟包》 文策院董事長王時思讚：台灣獨特性的最好答案](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-file-1794387091.webp&q=75)
 
@@ -4968,6 +5134,8 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
 ![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
@@ -4989,8 +5157,6 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 ![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
 
 ![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
-
-![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1.webp&q=75)
 
 ![雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75)
 
@@ -5462,98 +5628,6 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 
 ---
-## 經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews
-
-*2025-02-02*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-0-3.webp&q=75)
-
-【宋佩遙／綜合報導】每當提到客家菜，很多人會想到那些簡單卻富有深厚文化的美味佳餚。最經典的就是客家的「四炆四炒」，其中客家小炒無疑是經典中的經典。這道料理不僅是客家人生活中的常見菜色，也是許多餐廳的招牌菜。無論是過年過節，還是家常飯，客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。
-
-四炆四炒是客家菜的傳統特色，展現客家人惜物的精神。「炆」是指用慢火將食材煮至熟軟，而「炒」則是利用熱油將食材爆炒至香氣四溢。四炆包括：鹹菜炆豬肚、炆爌肉、排骨炆菜頭與肥湯炆筍乾；四炒則有：客家小炒、豬腸炒薑絲、鴨血炒韭菜以及鹹酸甜味的豬肺鳳梨炒木耳。這些菜色雖不奢華，每道都色香味俱佳，讓人一試成主顧。
-
-「客家小炒」起源於客家人傳統祭祀習俗，每逢初一、十五，客家人會祭拜伯公、阿公婆等儀式，祭品中的三牲常包括雞、豬肉、豆干或乾魷魚等，這些食材經燙過處理後，搭配蔥、芹菜等配菜，與五花肉一起大火快炒，成就了這道色香味俱全的經典菜餚。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-21.webp&q=75)
-
-雖然名字簡單，但要做出一盤好吃的客家小炒，其實有很多小技巧。朱愷元攝
-
-雖然名字簡單，但要做出一盤好吃的客家小炒，有很多小技巧；今天，就讓我們一起來了解如何在家輕鬆做出這道傳統的客家小炒。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-20.webp&q=75)
-
-五花肉、豆干、芹菜、蔥、辣椒、蒜頭、香菇、蝦米、乾魷魚。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-19.webp&q=75)
-
-熱鍋中放入蒜頭、香菇、蝦米翻炒，直到香氣四溢，再加入蔥白段一起翻炒。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-17.webp&q=75)
-
-五花肉的肥瘦相間能在炒製過程中釋放出香氣，讓整道菜更具口感層次。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-18.webp&q=75)
-
-將所有食材放入鍋中，一起大火快炒，沿著鍋壁淋上一些米酒嗆出鍋氣。朱愷元攝
-
-過年假期是與家人團聚的好時光，不妨在家一起動手做這道客家小炒。這道菜不僅操作簡單，而且所有食材都能輕鬆在市場上找到，最重要的是，它能帶來滿滿的家庭味和溫暖感，一起品嚐屬於你們客家味。
-
-![客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。李台源攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-b0000863.webp&q=75)
-
-![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
-
-![法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75)
-
-![老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-4.webp&q=60)
-
-![選戰客家／徐欣瑩無懼科技人口沖淡客家 端美食打造竹縣成世界客都](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-2026-1-0-4.webp&q=75)
-
-![桃園客家星級粄食36店家名單揭曉 中壢「答嘴鼓」牛汶水獲五星](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-0.webp&q=75)
-
-![北埔老街店家齊推客家「睡虎宴」 菜色曝光30桌即秒殺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-18-file-1787062501.webp&q=75)
-
-![粄條尬桔醬！美濃客家米食營隊創意爆發 面帕粄6吃搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-03-1.webp&q=75)
-
-![美食展沁涼抗暑！關西仙草、大湖草莓做成Gelato 一口吃下客庄味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-1-5.webp&q=75)
-
-![福菜可麗露、髒髒豆堡顛覆味蕾 台灣美食展客家館全場最潮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-2026-1-2.webp&q=75)
-
-![「為了包一顆粽子，種出整片山谷」 客庄職人的風土與米香記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-1.webp&q=75)
-
-![客食新星征戰環球廚藝賽 翻轉紅蔥頭、紫蘇奪雙銀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0.webp&q=75)
-
-![大武山下，竹田醬油X內埔黑豬肉的美味雙重奏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-x-1.webp&q=75)
-
-![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
-
-![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
-
-![ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70)
-
-![季節限定！阿里山賞楓列車11/17開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70)
-
-![尋找貓裏紅：從古圳到山城甜點的風味旅行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55)
-
-![台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75)
-
-![龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70)
-
-![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
-
-![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
-
-![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
-
-![香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75)
-
-![艾粄、芋頭粄、梅乾扣肉粽該怎麼選？台灣美食展客家必吃米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-2.webp&q=75)
-
-> 原文出處：[經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews](https://hakkanews.tw/2025/02/02/175837/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
 ## 美食絕品！客庄七大經典粄食　沒吃過別說懂客家 - 客新聞 HakkaNews
 
 *2022-03-24*
@@ -5748,6 +5822,98 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 
 ---
+## 經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews
+
+*2025-02-02*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-0-3.webp&q=75)
+
+【宋佩遙／綜合報導】每當提到客家菜，很多人會想到那些簡單卻富有深厚文化的美味佳餚。最經典的就是客家的「四炆四炒」，其中客家小炒無疑是經典中的經典。這道料理不僅是客家人生活中的常見菜色，也是許多餐廳的招牌菜。無論是過年過節，還是家常飯，客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。
+
+四炆四炒是客家菜的傳統特色，展現客家人惜物的精神。「炆」是指用慢火將食材煮至熟軟，而「炒」則是利用熱油將食材爆炒至香氣四溢。四炆包括：鹹菜炆豬肚、炆爌肉、排骨炆菜頭與肥湯炆筍乾；四炒則有：客家小炒、豬腸炒薑絲、鴨血炒韭菜以及鹹酸甜味的豬肺鳳梨炒木耳。這些菜色雖不奢華，每道都色香味俱佳，讓人一試成主顧。
+
+「客家小炒」起源於客家人傳統祭祀習俗，每逢初一、十五，客家人會祭拜伯公、阿公婆等儀式，祭品中的三牲常包括雞、豬肉、豆干或乾魷魚等，這些食材經燙過處理後，搭配蔥、芹菜等配菜，與五花肉一起大火快炒，成就了這道色香味俱全的經典菜餚。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-21.webp&q=75)
+
+雖然名字簡單，但要做出一盤好吃的客家小炒，其實有很多小技巧。朱愷元攝
+
+雖然名字簡單，但要做出一盤好吃的客家小炒，有很多小技巧；今天，就讓我們一起來了解如何在家輕鬆做出這道傳統的客家小炒。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-20.webp&q=75)
+
+五花肉、豆干、芹菜、蔥、辣椒、蒜頭、香菇、蝦米、乾魷魚。朱愷元攝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-19.webp&q=75)
+
+熱鍋中放入蒜頭、香菇、蝦米翻炒，直到香氣四溢，再加入蔥白段一起翻炒。朱愷元攝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-17.webp&q=75)
+
+五花肉的肥瘦相間能在炒製過程中釋放出香氣，讓整道菜更具口感層次。朱愷元攝
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-18.webp&q=75)
+
+將所有食材放入鍋中，一起大火快炒，沿著鍋壁淋上一些米酒嗆出鍋氣。朱愷元攝
+
+過年假期是與家人團聚的好時光，不妨在家一起動手做這道客家小炒。這道菜不僅操作簡單，而且所有食材都能輕鬆在市場上找到，最重要的是，它能帶來滿滿的家庭味和溫暖感，一起品嚐屬於你們客家味。
+
+![客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。李台源攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-b0000863.webp&q=75)
+
+![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
+
+![法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75)
+
+![老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-4.webp&q=60)
+
+![選戰客家／徐欣瑩無懼科技人口沖淡客家 端美食打造竹縣成世界客都](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-2026-1-0-4.webp&q=75)
+
+![桃園客家星級粄食36店家名單揭曉 中壢「答嘴鼓」牛汶水獲五星](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-0.webp&q=75)
+
+![北埔老街店家齊推客家「睡虎宴」 菜色曝光30桌即秒殺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-18-file-1787062501.webp&q=75)
+
+![粄條尬桔醬！美濃客家米食營隊創意爆發 面帕粄6吃搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-03-1.webp&q=75)
+
+![美食展沁涼抗暑！關西仙草、大湖草莓做成Gelato 一口吃下客庄味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-1-5.webp&q=75)
+
+![福菜可麗露、髒髒豆堡顛覆味蕾 台灣美食展客家館全場最潮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-2026-1-2.webp&q=75)
+
+![「為了包一顆粽子，種出整片山谷」 客庄職人的風土與米香記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-1.webp&q=75)
+
+![客食新星征戰環球廚藝賽 翻轉紅蔥頭、紫蘇奪雙銀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0.webp&q=75)
+
+![大武山下，竹田醬油X內埔黑豬肉的美味雙重奏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-x-1.webp&q=75)
+
+![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
+
+![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
+
+![ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70)
+
+![季節限定！阿里山賞楓列車11/17開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70)
+
+![尋找貓裏紅：從古圳到山城甜點的風味旅行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55)
+
+![台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75)
+
+![龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70)
+
+![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
+
+![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
+
+![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
+
+![香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75)
+
+![艾粄、芋頭粄、梅乾扣肉粽該怎麼選？台灣美食展客家必吃米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-2.webp&q=75)
+
+> 原文出處：[經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews](https://hakkanews.tw/2025/02/02/175837/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
 ## 跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜 - 客新聞 HakkaNews
 
 *2026-11-23*
@@ -5890,6 +6056,8 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 ![六堆限定美食「客家漢堡肉」將失傳 客家維骨力竟是用這個做的](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F2026-05-22-10.webp&q=75)
 
+![楊國鑫／竹塹城東的人，怎麼這麼愛打來打去](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75)
+
 ![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75)
 
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
@@ -5911,8 +6079,6 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 ![徐彩雲／當AI懂客語之後：聲音主權與文化現場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-12-02-ai-1.webp&q=75)
 
 ![甘耀明12/5新竹開講 從《我的鴉鵲公主》談客語文學之美](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-1.webp&q=75)
-
-![9語言通通有！景美人權館「手機導覽系統」上線 保障文化近用權](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796121263.webp&q=75)
 
 ![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
 
@@ -6222,6 +6388,10 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 ![《客家電影院－屋下無人》共入圍入圍迷你劇集（電視電影）導演、編劇、男主角、男配角、最具潛力新人獎、戲劇類原創歌曲獎等多達8項獎。廖晟文攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-42.webp&q=75)
 
+![楊國鑫／竹塹城東的人，怎麼這麼愛打來打去](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75)
+
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
 ![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
@@ -6241,10 +6411,6 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
 
 ![胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-emma.webp&q=75)
-
-![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
-
-![徐彩雲／當AI懂客語之後：聲音主權與文化現場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-12-02-ai-1.webp&q=75)
 
 ![全國嘻哈擂台賽在新竹！YoungWhite & ZUBO 封王抱走5萬獎金](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796629780.webp&q=75)
 
@@ -6444,6 +6610,10 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 ![「客庄市場好好玩」體驗區，不只有文化介紹、講客採買體驗，還有客食小學堂教導如何醃漬蘿蔔乾。廖晟文攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-19-16.webp&q=75)
 
+![楊國鑫／竹塹城東的人，怎麼這麼愛打來打去](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75)
+
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
 ![法語版《異鄉人》映後迴響熱 學者：呼應台灣母語受壓抑歷史](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-img-2549.webp&q=75)
@@ -6464,9 +6634,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 ![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
 
-![普發2萬需4700億 行政院：今年歲計賸餘僅857億要怎發？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796281527.webp&q=75)
-
-![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
+![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75)
 
 ![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
 
@@ -6489,8 +6657,6 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 ![【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796381338435.webp&q=75)
 
 ![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
-
-![迎2027第一道曙光 阿里山觀日列車12/10開放預約購票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
 
 > 原文出處：[總統府前開市！「大FUN凱道」客庄市場百位兒童挑戰獨自買菜 - 客新聞 HakkaNews](https://hakkanews.tw/2026/09/19/304293/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -6766,6 +6932,8 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![重現1960年代經典！客發中心發表《歲月的客音》復刻遠東唱片客家八音](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-3.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
 
 ![苗栗耶誕城連嗨四晚！韋禮安、林沛蕎、J HALL樂團開唱](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-602336663-900064089337150-1940267557771029443-n.webp&q=60)
@@ -6787,8 +6955,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
 
 ![穿雨衣頂烈日排練數月 臺藝大揭國慶客家曲目演出幕後](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796362582.webp&q=75)
-
-![崙背謝平安！媽祖車巡酪農區為乳牛祈福 十二班將軍詔安客語開道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796282537.webp&q=75)
 
 > 原文出處：[義民祭／放水燈引領水路孤魂　大茅埔全庄動員：把習俗延續下去 - 客新聞 HakkaNews](https://hakkanews.tw/2026/08/31/300385/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -6840,6 +7006,10 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![2026大FUN凱道府內活動地圖。富邦文教基金會提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-28-112026fun.webp&q=75)
 
+![楊國鑫／竹塹城東的人，怎麼這麼愛打來打去](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75)
+
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![後生文學獎投稿427件創新高 評審肯定年輕人書寫自己的時代](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-3.webp&q=75)
 
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
@@ -6860,9 +7030,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
 
-![徐彩雲／當AI懂客語之後：聲音主權與文化現場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-12-02-ai-1.webp&q=75)
-
-![甘耀明12/5新竹開講 從《我的鴉鵲公主》談客語文學之美](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-1.webp&q=75)
+![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75)
 
 ![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
 
@@ -6885,8 +7053,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ![迎2027第一道曙光 阿里山觀日列車12/10開放預約購票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75)
 
 ![候鳥季來了！ 東方澤鵟再度現蹤高雄茄萣濕地](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-1.webp&q=75)
-
-![【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796290360243.webp&q=75)
 
 > 原文出處：[客庄市場9/19總統府前擺攤　古秀妃：讓孩子看見客家原貌 - 客新聞 HakkaNews](https://hakkanews.tw/2026/08/28/300073/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -7080,6 +7246,8 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 ![暖化衝擊供應鏈 日本鮭魚卵價格10年漲10倍面臨下架危機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-18-gs15kuiamaatlov-1.webp&q=75)
 
+![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75)
+
 ![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
 
 ![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
@@ -7101,8 +7269,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ![【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796381338435.webp&q=75)
 
 ![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
-
-![東海岸最美圖書館 台東縣圖獲「國家建築金獎」首獎](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-1.webp&q=75)
 
 > 原文出處：[桃園「看海巨人」遭浪侵蝕、基座鋼筋外露　市府：每天有派員巡查 - 客新聞 HakkaNews](https://hakkanews.tw/2026/08/17/297849/)｜授權：版權屬客家公共傳播基金會及公眾
 
@@ -8358,6 +8524,8 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 ![國姓福龜休閒農業區攤位展售木鱉果衍伸產品，包括果汁、膠囊等。李宥妍攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-mom04001.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75)
 
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
@@ -8379,8 +8547,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 ![邱適珩／年輕人一直都在](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-hak-1.webp&q=65)
 
 ![玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-316964c3-bad6-487b-a961-10f70f7932c2-1.webp&q=75)
-
-![屏東盃曾紀恩全國棒球錦標賽2000人逐夢 國中、高中組12月接力迎戰](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-file-1796178325.webp&q=75)
 
 ![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
 
@@ -8742,6 +8908,8 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 ![客家幣2.0合作店家與銀行。范修語攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-20-8.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
 ![勞工紓困貸款12/18起開辦 每人最高可貸10萬元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F09%2FDSC09752-2-jpg.webp&q=75)
@@ -8763,8 +8931,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 ![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
-
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
 
 ![尋找客語家庭！客委會表揚報名至7/31止 每人可領千元客家幣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-12-1-19.webp&q=75)
 
@@ -8852,6 +9018,8 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 ![客家幣2.0合作店家與銀行。范修語攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-20-8.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
 ![勞工紓困貸款12/18起開辦 每人最高可貸10萬元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F09%2FDSC09752-2-jpg.webp&q=75)
@@ -8873,8 +9041,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 ![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
 
 ![普發2萬需4700億 行政院：今年歲計賸餘僅857億要怎發？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796281527.webp&q=75)
-
-![116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-116-1.webp&q=75)
 
 ![尋找客語家庭！客委會表揚報名至7/31止 每人可領千元客家幣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-12-1-19.webp&q=75)
 
@@ -8936,6 +9102,8 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 ![【寫客文】得獎有感 記110年度客語家庭表揚活動](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F09%2F%25E9%258D%25BE%25E5%25AD%259D%25E6%2598%2587-%25E7%258B%2597%25E5%2585%2592.jpg&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
 ![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
@@ -8957,8 +9125,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 ![116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-116-1.webp&q=75)
 
 ![客語通行語上路8年 古秀妃：檢討達標率並研議鼓勵措施](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-8.webp&q=75)
-
-![立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75)
 
 ![客家幣2.0全台650店家適用 古秀妃：讓講客語的人有地方用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-9.webp&q=75)
 
@@ -9104,6 +9270,10 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 ![客家幣2.0全台可用 古秀妃：18歲以下學生修客語直接領](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-01-2026211.webp&q=75)
 
+![楊國鑫／竹塹城東的人，怎麼這麼愛打來打去](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75)
+
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![南崁褒忠亭創建200週年 歷經5年重建今安座揭匾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1f208cb9-54de-4b89-a48c-5fd122d53748.webp&q=75)
 
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
@@ -9123,10 +9293,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 ![語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796387843.webp&q=75)
 
 ![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
-
-![鄧君婷／科學城之外，尋轉大隘的後生人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-hak-1-1.webp&q=75)
-
-![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
 
 ![客家幣2.0全台650店家適用 古秀妃：讓講客語的人有地方用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-9.webp&q=75)
 
@@ -9200,6 +9366,8 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 ![古秀妃上講客電臺專訪 揭客家幣將放寬、推閱讀翻轉客庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-06-1-14.webp&q=75)
 
+![客庄老屋修繕添新血！客委會培育15名人才傳承瓦作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796700539.webp&q=75)
+
 ![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
 
 ![白色恐怖受難故事化作繪本 陳欽生：胸口石頭淬鍊成寶石](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1-0.webp&q=75)
@@ -9221,8 +9389,6 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 ![普發2萬行政院不副署 卓揆：違反權力分立、破壞財政紀律](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2-1.webp&q=75)
 
 ![何來美／鄭永金、鄭朝方父子的參政傳奇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-1.webp&q=75)
-
-![116年度客語認證12/1開放報名 全年多梯次應試、未滿19歲免費](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-116-1.webp&q=75)
 
 ![客家幣2.0全台650店家適用 古秀妃：讓講客語的人有地方用](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-9.webp&q=75)
 
@@ -9252,109 +9418,37 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 
 ---
-## 竹北首座森林特色公園　設竹縣最長18公尺滑梯 - 客新聞 HakkaNews
+## 花蓮縣長選舉驗票再生波瀾　豐濱鄉公所用餘票放錯袋 - 客新聞 HakkaNews
 
 *2026-12-07*
 
-竹北首座森林特色公園 設竹縣最長18公尺滑梯 【鍾惠欣／桃園龍潭四縣腔】新竹縣竹北市公所表示，西區蓮花公園已改造成竹北首座森林特色公園，保留原有健康喬木，結合地形設置各式遊具，其中森林溜滑梯高約2層樓、長18公尺，為新竹縣最長滑梯。 新竹縣竹北市長鄭朝方說，西區蓮花公園則以森林探索為主題，遊戲區周邊設有攀爬網、觀景平台...
+花蓮縣長選舉驗票再生波瀾 豐濱鄉公所用餘票放錯袋 【朱品諭／高雄美濃四縣腔】無黨籍花蓮縣長候選人張峻以357票之差，敗給國民黨候選人游淑貞，向花蓮地方法院聲請驗票。花蓮地院啟動重新計票作業，4日已完成52處投開票所查驗，週休2天後，今天起恢復驗票， 上午驗票時，發現豐濱鄉公所誤將鄉長用餘票放入縣長用餘票彌封袋內，豐濱鄉...
 
 ![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-a36aa4c806c764c4455017463ac95c7d.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-69ac7435b7a4b84fe41ed6d935e650f9.webp&q=75)
 
-【鍾惠欣／桃園龍潭四縣腔】新竹縣竹北市公所表示，西區蓮花公園已改造成竹北首座森林特色公園，保留原有健康喬木，結合地形設置各式遊具，其中森林溜滑梯高約2層樓、長18公尺，為新竹縣最長滑梯。
+【朱品諭／高雄美濃四縣腔】無黨籍花蓮縣長候選人張峻以357票之差，敗給國民黨候選人游淑貞，向花蓮地方法院聲請驗票。花蓮地院啟動重新計票作業，4日已完成52處投開票所查驗，週休2天後，今天起恢復驗票， 上午驗票時，發現豐濱鄉公所誤將鄉長用餘票放入縣長用餘票彌封袋內，豐濱鄉公所秘書周崇仁受訪表示，「接到縣選委會通知，公所誤將鄉長的用餘票，放到縣長的用餘票封袋裡面，所以我們把那個選票封袋拿回去檢查，中午左右已經送到縣選委會。」目前在雙方律師見證下，已將誤放的用餘票收妥，再行清點。（中央社）
 
-新竹縣竹北市長鄭朝方說，西區蓮花公園則以森林探索為主題，遊戲區周邊設有攀爬網、觀景平台及休憩躺椅，入口廣場以開闊的緩坡草皮引導動線，另規劃松樹步道區，打造適合全齡市民使用的休憩空間。（中央社）
+「羅布森書蟲房」本為偏鄉孩子闢建閱讀空間，5年前轉型無償支持照顧學校使用，麗明營造今年購入原址承諾未來5年繼續無償提供照顧學校，深耕人才培育、社區連結與共生照顧實踐，位於台中市烏日區溪尾里的「照顧學校 Care For Taiwan」，今天舉辦「一個空間，十年共善」公益交接儀式，由羅布森董事長汪世旭與麗明營造董事長吳春山共同見證跨越10年的公益接力。現場播放影音呈現原鄉照顧經驗，另也分享人才培育的成果。（中央社）
 
-為健身族群、需要補充營養蛋白的消費者把關食安，台北市衛生局今天透過新聞稿發布網路平台115年度蛋白粉及冷凍雞胸肉的抽驗結果。
+冬季異常氣候襲擊日韓，日本九州北部雨量刷新12月觀測紀錄，福岡國際馬拉松近80年來首度停辦；韓國濟州島則降下高爾夫球大小的冰雹，砸壞車輛和柑橘作物。（中央社）
 
-衛生局說，總計抽驗41件產品，包含蛋白粉20件，計1件蛋白粉產品粗蛋白未達標示值80%、3件冷凍雞胸肉產品的包裝標示不合格，4件違規蝦皮占3件。衛生局說，以上違規產品若查證屬實，依違反食品安全衛生管理法相關規定執法，可處分業者新台幣3萬元以上、300萬元以下罰鍰。（中央社）
+無黨籍花蓮縣長候選人張峻用357票之差，輸分國民黨候選人游淑貞，向花蓮地方法院聲請驗票。花蓮地院啟動重新計票作業，初4已經完成52個投開票所查驗，拜六禮拜尞2日以後，今晡日繼續驗票，朝晨發現豐濱鄉公所撖選鄉長用伸个票放入選縣長用伸个票个袋仔裡背，豐濱鄉公所秘書周崇仁受訪表示，已經撖選票封袋拿歸去檢查，當晝左右已經送到縣選委會。這下在雙方律師个見證底下，已經撖放毋著个用伸選票收好，再來清點。
 
-新竹縣竹北市公所表示，西區个蓮花公園既經重新規劃變做竹北第一座森林特色公園，保留原旦个健康喬木，結合地形來設置各類型个遊戲器材，其中有規劃一個2層樓高、長18公尺个森林溜溜崎，這係新竹縣最長个溜溜崎。
+「羅布森書蟲房」本來為偏鄉細人仔提供看書个所在，5年前轉型無償支持照顧學校使用，麗明營造今年撖原址買下來，承諾未來5年繼續無償提供照顧學校，深耕人才培育、社區連結同共生照顧，位在台中市烏日區溪尾里个「照顧學校 Care For Taiwan」，今晡日舉辦「一個空間，十年共善」公益交接儀式，係羅布森董事長汪世旭撖麗明營造董事長吳春山共下見證橫跨10年个公益接力。現場放送个影音呈現原鄉照顧經驗，乜分享人才培育个成果。
 
-新竹縣竹北市長鄭朝方表示，西區个蓮花公園係用森林探索來做規劃个主題，遊戲區个邊脣有設置攀爬網、觀景平台還有歇睏个賴凳，入口个廣場係規劃一個當闊个草坪，另外還有規劃松樹步道區，打造一個全部年齡層民眾都做得使用歇睏个空間。
-
-為健身族群、還有需要補充營養卵白質个消費者來做好食品安全管理，台北市衛生局今晡日透過新聞稿發布，網路平台115年度卵白粉還有冷凍雞胸肉个抽驗結果。
-
-衛生局表示，總共有抽驗41件商品，包含卵白粉20件，共有1件卵白粉產品个粗卵白係無達到標示值80%、還有3件冷凍雞胸肉个包裝標示係無符合規定，以上4件違規个商品，其中3件商品係在蝦皮平台來販售。衛生局表示，以上違規个產品係講查證屬實，會照違反食品安全衛生管理法相關个規定來辦理，處分業者新臺票3萬銀以上、300萬銀以下个罰鍰。
+冬季異常氣候影響日本韓國，日本九州北部雨量破12月觀察紀錄，福岡國際馬拉松這80年來第一擺停辦；韓國濟州島落冰角，撖車仔𢼛壞，造成柑仔等作物个損害。
 
 官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
-
-![新竹縣總圖10/29試營運 試營運開箱電競體驗區、吳濁流主題書展](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-11-02-2c6fc9e1e749cbe7dd296c3259a64c5a.webp&q=75)
-
-![「菜奇鴨」彩繪稻田亮相 交織台南後壁農村地景](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-12-d4efe881aef921a53183258aa04c8b87.webp&q=75)
-
-![動物大搬家40週年 檔案局開箱老照片重現圍觀盛況](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-15-1f211d1df0a4f15734191ce1f98dbc88.webp&q=75)
-
-![4月豪雨致災 高雄洋香瓜、西瓜等農損救助5月起受理](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-05-04-2702953be487e32b2fe1e1f97665259d.webp&q=60)
-
-![竹北鳳岡花海波斯菊盛放 5月向日葵接力登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-27-68e9b1e438306e3275250e1e0df98da4.webp&q=30)
-
-![春節飲食作息易傷腦 失智基金會籲注意長輩健康](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-235d83ae96555247bfc460b66b48ea0em.webp&q=75)
-
-![新瓦屋「FULL 客人生」31日登場 看彩繪馬、賞遺址藝術](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-29-62231098314333735714879995273057974197948977n.webp&q=50)
-
-![生活型態調整助降糖尿病風險 醫師：效果更勝藥物](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F08%2F2025-08-07-14c7a0a55116f605775c5d4bab53da84m.webp&q=75)
-
-![新竹縣美術館設計競賽竹間團隊獲首獎 開放性、伙房概念受著肯定](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F04%2F2025-05-02-49492648310798106241820025109960038131949966n.webp&q=75)
-
-![喵的奇幻漂流 內惟藝術中心18隻貓咪看電影](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F04%2F2025-04-17-zh-1.webp&q=75)
-
-![清潔隊颱風天出勤 高雄市推出「加班費再給補休」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F10%2Fhakkanews.tw-2024-10-24_15-34-00_165876-jpg.webp&q=75)
-
-![跨海跳島馬拉松！澎湖11／3登場 主打海鮮美食補給](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F10%2Fhakkanews.tw-2024-10-17_18-04-13_733854-jpg.webp&q=75)
 
 ![林國漳首談宜蘭小內閣 擬增青年與女性比例](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-8826488862f007e4f28b3b1b4acb555d.webp&q=75)
 
 ![​​​​​​​台南文化中心演藝廳將整修 閉館前明華園壓軸演出](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2c541ab2caaf8f8ce9f01a251a7a6dba.webp&q=75)
 
-![花蓮縣長選舉驗票再生波瀾 豐濱鄉公所用餘票放錯袋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-69ac7435b7a4b84fe41ed6d935e650f9.webp&q=75)
+![竹北首座森林特色公園 設竹縣最長18公尺滑梯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-a36aa4c806c764c4455017463ac95c7d.webp&q=75)
 
 ![光寶集團創辦人捐贈100萬股股票 助高科大培育人才](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-b325a9695b9c4532637324f507698669.webp&q=75)
-
-![​​​​​​​豐原醫院愛心義賣31年 所得助獨長送餐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0706ecfa01cb3260ec842e1941d1d94b.webp&q=75)
-
-![防AI找出加密漏洞 傳美國安局擬限制AI業者密碼學研究](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-aec8a4cdb166779c3a0c14eb74607e4c.webp&q=75)
-
-![​​​​​​​花蓮至天祥客運恢復通車 每天2班往返](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-74db524ca5eee9117d8ab57df14880a8.webp&q=75)
-
-![《高雄．好客》創刊號！曾貴海、林生祥登首期人物](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0f2b322b694962773fd0123b0c4b9fb6.webp&q=75)
-
-![AI改寫經濟結構 今年民間消費占GDP比重估跌破4成](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-53486efc13d58a91fa08874734794cad.webp&q=75)
-
-![推廣台南胡麻 沈伯洋體驗麻油雞、古早味椪餅蛋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-cc2b89f58d732f522c2b779dd7fa6b5c.webp&q=75)
-
-![尋找熊本熊和虎將 台南推出美好搜查任務集章](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-51fb6d4287ba8ff7d5a24edf816ca355.webp&q=75)
-
-![高雄水果月曆、手繪年曆亮相 12/10起開放索取](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-f2c436a64951d71fab8af31d75e99dcd.webp&q=75)
-
-> 原文出處：[竹北首座森林特色公園　設竹縣最長18公尺滑梯 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316555/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
-## 光寶集團創辦人捐贈100萬股股票　助高科大培育人才 - 客新聞 HakkaNews
-
-*2026-12-07*
-
-光寶集團創辦人捐贈100萬股股票 助高科大培育人才 【江芮敏／苗栗市四縣腔】光寶集團創辦人宋恭源捐贈國立高雄科技大學100萬股股票，今天舉行捐贈儀式，高科大表示，未來將妥善運用捐贈資源，持續深化跨校合作與產學協力，讓企業支持轉化為人才培育的實質力量。高科大校長吳忠信表示，科技產業除了需要高階研發人才，更需要製程、設備及...
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-b325a9695b9c4532637324f507698669.webp&q=75)
-
-【江芮敏／苗栗市四縣腔】光寶集團創辦人宋恭源捐贈國立高雄科技大學100萬股股票，今天舉行捐贈儀式，高科大表示，未來將妥善運用捐贈資源，持續深化跨校合作與產學協力，讓企業支持轉化為人才培育的實質力量。高科大校長吳忠信表示，科技產業除了需要高階研發人才，更需要製程、設備及實務工程人才。高科大將發揮技職教育優勢，培育從研發到製造所需的專業人才，補足產業人才鏈，讓高雄建立更完整的科技人才培育體系。高科大表示，未來將妥善運用捐贈資源，持續深化跨校合作與產學協力，整合各校特色及專業優勢，培養具備跨域整合與實務解決問題能力的人才，讓企業支持轉化為人才培育的實質力量。 (中央社)
-
-勞動部今天公告116年勞工紓困貸款，將於18日起受理申貸，每人最高可貸新台幣10萬元，受理截止日至明年1月4日，符合申貸資格者可透過網路、臨櫃或郵遞等方式申請。勞動部於今天公告「116年勞工保險被保險人紓困貸款」，委由土地銀行於18日起至明年1月4日受理申請。每人最高可貸10萬元，貸款期間3年，年利率目前為2.335%，前6個月按月付息不還本，第7個月起按月平均攤還本息。勞動部勞工保險局說明，本貸款申貸資格為生活困難需要紓困、參加勞工保險年資滿15年（計算至受理截止日明年1月4日止）、無欠繳勞工保險費及滯納金、未曾借貸勞保紓困貸款，或曾借貸已繳清貸款本金及利息。勞保局指出，已請領老年給付、終身無工作能力的失能給付或向其所屬機關請領勞工保險補償金者，不得申請。勞保局呼籲，為簡化申辦作業流程，建議民眾優先利用網路線上申請，例假日同樣全天開放受理；另外，也提醒貸款後務必按時還款，避免未來保險事故發生時，保險給付遭扣減而影響經濟生活。(中央社)
-
-光寶集團創辦人宋恭源捐贈100萬股股票分國立高雄科技大學，今晡日舉行捐贈儀式，高科大表示，未來會妥善運用捐贈个資源，持續深化跨校合作同產學協力，分企業支持轉化變做人才培育个實質力量。高科大校長吳忠信表示，科技產業需要高階研發人才以外，還需要製程、設備摎實務工程人才。高科大會發揮技職教育優勢，培育對研發到製造所需要个專業人才，補足產業人才鏈，分高雄建立還較完整个科技人才培育體系。高科大表示，未來會妥善運用捐贈資源，持續深化跨校合作同產學協力，整合逐間學校特色還有專業優勢，培養有跨領域整合同實務解決問題能力个人才，分企業支持轉化變做人才培育个實質力量。
-
-勞動部今晡日公告116年勞工紓困貸款，愛在18號開始受理申請貸款，逐儕人最高做得借新台票10萬銀，申請期限到明年1月初4，符合申請資格个人做得透過網路、臨櫃抑係用寄个方式申請。勞動部在今晡日公告「116年勞工保險被保險人紓困貸款」，委託土地銀行在18號開始到明年1月初4受理申請。逐儕人最高做得借10萬銀，貸款期間3年，年利率目前係2.335%，前6隻月還利息就好毋使還本金，第7隻月開始逐隻月愛還利息還有本金。勞動部勞工保險局說明，這貸款申請个資格係生活困難需要紓困、在明年1月初4以前參加勞工保險年資淰15年、無欠勞工保險費還有滯納金、毋識貸款過勞保紓困貸款，抑係識借過已經還忒貸款本金同利息。勞保局指出，已經領老年給付、歸身人無做事能力个失能給付抑係向所屬機關請領勞工保險補償金个人，無法度申請。勞保局呼籲，為著簡化申辦作業流程，建議民眾先利用網路線上申請，例假日共樣歸日開放受理；另外，乜提醒貸款以後一定愛照時間還錢，避免未來保險事故發生个時節，保險給付分人扣忒來影響經濟生活。
-
-官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
-
-![花蓮縣長選舉驗票再生波瀾 豐濱鄉公所用餘票放錯袋](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-69ac7435b7a4b84fe41ed6d935e650f9.webp&q=75)
-
-![竹北首座森林特色公園 設竹縣最長18公尺滑梯](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-a36aa4c806c764c4455017463ac95c7d.webp&q=75)
 
 ![​​​​​​​豐原醫院愛心義賣31年 所得助獨長送餐](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-0706ecfa01cb3260ec842e1941d1d94b.webp&q=75)
 
@@ -9396,160 +9490,4 @@ Pokémon GO Tour明年重返高雄 異色毒貝比初登場
 
 ![桃園準公托116年元旦起調高1000元 市府全額補助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-0401160dba16a02a39ad5d0f8b3dccc7.webp&q=75)
 
-![投資傳奇巴菲特96歲辭世](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-9d928ce1f625b7470991de8d5ca4c7f4.webp&q=75)
-
-![台北德里重啟直飛 印度民眾：台灣觀光價值被低估](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-6fc75a6763a9bf3fa620deaa2ae706d3.webp&q=75)
-
-> 原文出處：[光寶集團創辦人捐贈100萬股股票　助高科大培育人才 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316506/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
-## 會計碩士返香山用九降風曬烏魚子　吸引黑白大廚光臨 - 客新聞 HakkaNews
-
-*2026-02-16*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-11-20261-7.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
-
-【蔡依璇、章倩萍／新竹報導】烏魚子是台灣春節必備的高檔年菜、伴手禮，和魚子醬、松露、伊比利火腿並列為全球頂級珍饈。知名的韓國電視節目《黑白大廚：料理階級大戰》第2季參賽的韓國米其林星級主廚金度潤（Kim Do-yoon），今年元旦當天，輕車簡從地到新竹香山「竹魚水產」購買許順隆、許志豪父子生態養殖、新竹九降風乾的烏魚子，回韓國入菜。
-
-除了金度潤，「竹魚水產」與米其林一星的mume、二星的logy、祥雲龍吟等合作，總統府新春聯誼餐會也曾採用竹魚水產許家的烏魚子。許順隆、許志豪父子的烏魚子，是全台灣第一批獲得產銷履歷的烏魚子，通過百餘項農藥、重金屬檢測，得到SGS認證，拿到全國十大金鑽烏魚子、新竹市十大伴手禮等榮譽。
-
-![韓國黑白大廚之一的金度潤（右三），今年元旦當天赴竹魚水產選購烏魚子。翻攝竹魚水產FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-60619102813671565654260373629563551141985251n-2.webp&q=75)
-
-![竹魚水產的烏魚子獲獎紀錄豐富，也曾是總統府宴客採購的食材。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son04315.webp&q=75)
-
-烏魚子是台灣春節必備的高檔年菜與伴手禮，因其色澤象徵「富貴」與「多子多孫」，通常在年夜飯或煎、或烤、表面淋酒炙燒後，搭配白蘿蔔、蘋果片、水梨片、蒜苗食用。野生與養殖烏魚子各有人愛，野生烏魚子風味濃郁、口感黏牙、油脂分布不均；養殖烏魚子品質穩定、口感綿密軟嫩、油脂豐厚。近年因技術提升，高品質養殖烏魚子漸成主流，風味與價格不輸野生。 其中知名客庄竹北、香山是台灣緯度最北的養殖產地。
-
-農業部指出，烏魚（ Mugilcephalus ）又名鯔魚，是一種廣鹽、廣溫、適應性強的魚種，也是季節性的洄游魚類。烏魚母魚卵巢取出製成的烏魚子，富含蛋白質、脂肪、維生素和礦物質，堪稱魚卵中的極品，每尾母烏僅有一副卵巢可做成烏魚子，烏魚因此有「烏金」美稱。
-
-臺灣烏魚子來源主要有天然烏魚及養殖烏魚。天然烏魚每年冬天11月至翌年1月下旬，隨沿岸海水溫度約攝氏19 至21℃ 等溫線，結群從東海南下洄游到臺灣西南部海域產卵，因此有「信魚」別稱，冬至前後10天左右是盛漁期。隨著大陸漁民攔截撈捕，加上海洋資源匱乏，野生烏魚愈來愈少，目前台灣超過9成都是養殖烏魚或進口烏魚卵。
-
-水產試驗所沿近海資源研究中心指出，台灣在1980 年代海烏捕獲量在百萬尾以上，1998年降到50萬尾以下，2010年創歷史新低的2萬多尾。2011年後逐步回升，2018年曾重返118萬尾巔峰，隔年又降到46萬尾。
-
-臺灣烏魚養殖發展多年，目前新竹往南至彰化、雲林、臺南、高雄及屏東等地，都有完善的烏魚養殖場，利用天然烏魚苗， 約兩到三年即可養成取卵。近年漁民提升養殖技術、加工製程不斷改良，養殖烏魚子供應量大幅增加，風味與口感，不輸給野生烏魚子，漸成市場主流。
-
-目前年高七旬的許順隆回憶，他是在1988年開始養殖烏魚，原先他是養草蝦，當時因緣際會在報紙上看到台灣大學有教授發表養殖烏魚可取卵晾曬烏魚子新聞，起了轉業的念頭，他就主動聯繫漁會，希望漁會能夠找人來教他們學習養殖烏魚的知識與技術，就這樣成為竹北、香山這一帶地區第一個養殖烏魚、以九降風晾曬烏魚子的魚農。
-
-![許順隆回憶1988年從養殖草蝦，改養殖烏魚的歷史往事。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son04090.webp&q=75)
-
-許志豪回憶，1996年的西北颱、賀伯颱風，大水淹沒家裡的魚池，當時還有三個月就可收成的烏魚，統統都被沖走，損失慘重。當年這場風災，不但造成烏魚毫無收成，連家都沒辦法住，全家都借居到稍遠的朋友家避難，在他心裡留下龐大的陰影。不過在許志豪2011年返鄉接手家業，邊忙烏魚養殖、晾曬烏魚子同時，結識了目前在醫院工作的太太，太太正是當年許家在賀伯颱風夜借住的人家女兒，這緣分讓許志豪都覺得不可思議。
-
-賀伯颱風吹走許家即將收成的烏魚、血本無歸，但從事養殖漁業多年的許順隆，沒有因此灰心，持續精進烏魚養殖技術。 他領悟到，烏魚卵的重量和烏魚的年齡有關，烏魚要養足三年，卵囊才可達7、8兩，如果卵囊重量太小，就會影響到長大後的外形。不過他認真養殖烏魚、用新竹知名的九降風晾曬烏魚子，卻只能批發給物產行，沒有打出自己的名號。
-
-許志豪大學是會計專業，也唸到會計碩士學位，本來在台北金融業工作，後來在父母「威脅利誘」下，於2011年辭職返鄉，開始和爸爸學習養殖烏魚，自創品牌「竹魚水產」販售烏魚子。
-
-![許順隆、許志豪父子，聯手打造出竹魚水產烏魚子，囊獲多位米其林主廚和老顧客的心。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son04115.webp&q=75)
-
-目前許家父子的養殖漁池占地約三公頃，鄰近香山地區海邊，每個魚池的海水濃度不一，分別放養魚苗、一年生、二年生、三年生的烏魚，魚池輪流休養、讓它恢復地力。許家抽取海洋表層水，以半鹹水飼養烏魚，輔餵以益生菌，不放化學藥劑，率先在2008年通過魚體和水質檢驗、獲得產銷履歷認證。
-
-魚池上放置許多風車，提高池內的氧氣濃度。這天風大，許志豪判斷不需要開風車、池內的氧氣應該足夠，就關掉風車電力。他說，在養殖階段，每天日出，就先巡視魚池，早上餵魚，觀察魚的吃料狀況、是否需要以及添加多少的益生菌等。
-
-![許家的烏魚養殖池，就在住家後面、香山海邊。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son04004.webp&q=75)
-
-到了年底的收成階段，一般大概養足三年的烏魚，就會開始不太吃料，許志豪說，在正式收穫前，他們會先抓幾條烏魚「試殺」，觀察烏魚的體內油脂，轉化成魚卵的程度，決定哪一天撈魚、宰殺、取魚卵。許家的烏魚子，聲名遠播，還吸引日本節目特地到「竹魚水產」拍攝撈魚、宰殺、取魚卵、風乾晾曬烏魚子的全程實況。
-
-許家一年平均約捕撈一萬條烏魚。捕撈日當天，出動大型推吊車，車上放置特別訂製的超大白鐵魚缸，魚缸內放置冰塊，烏魚一批批打撈上車，然後開到許家旁邊的空地，幾十人的殺魚取卵部隊已經在場等候，車斗升起、板子拉開，一萬尾的烏魚傾瀉而下，這一年一度的壯觀作業，被攝影愛好者稱為「魚瀑」，殺魚取卵部隊成員，身手俐落地用特製的刀，切開烏魚肚，取出烏魚卵；另一邊的團隊，則將這一付付金黃色的烏魚卵，用線綁起，用湯匙將魚卵表面的血管膜刮乾淨，清洗後隨即保溫，全程作業非常快速、順暢，以確保烏魚子的保鮮。
-
-![竹魚水產捕撈烏魚，卸貨的狀況魚瀑景象。許志豪提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-wmv000189389.webp&q=75)
-
-![許家一般都取養殖滿三年的烏魚，宰殺取烏魚卵。許志豪提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-wmv000097664.webp&q=75)
-
-![工作人員熟練地切開魚腹、取出烏魚卵。許志豪提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-1-2.webp&q=75)
-
-![竹魚水產的烏魚子不放血，取出後，表皮刮乾淨，就放入冷凍。許志豪提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-10-wmv000255355-1.webp&q=75)
-
-![竹魚水產的烏魚，從打撈開始都全程保鮮。許志豪提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-10-1-4.webp&q=75)
-
-「我家的烏魚子不放血，」許志豪說，一般坊間的烏魚子會放血，這樣會讓「烏魚子的色澤比較透亮、賣像較好，但會拖延烏魚子的保鮮程度。」對於坊間口耳相傳的烏魚子顏色挑選建議，許志豪說，其實烏魚子的色澤差異，和烏魚子的成熟度也有關係，顏色太深的一般是成熟度有點過，色澤深淺和風味也有關係。
-
-![許家的烏魚子晾曬場，特地搭篷維護清潔衛生。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son04137.webp&q=75)
-
-![竹魚水產的烏魚子，採日曬、九降風乾。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son04140-2.webp&q=75)
-
-![竹魚水產的烏魚子，在網室內晾曬、九降風乾，工作人員約一小時翻面一次，並仔細擦乾淨曬板。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son03958.webp&q=75)
-
-許志豪指出，如果是室內冷乾的烏魚子，一般色澤會比較淺、也是一般國人比較喜歡的色澤程度，因為是室內冷乾，也比較不受天氣影響；竹風水產的烏魚子，白天通常清晨五點起就開始晾曬，加上晾曬季節的新竹地區東北季風、九降風，盡可能每小時翻面一次，晾曬場會搭起網子，以維持衛生，一般大約晾曬7到10天，是7分乾的最好狀態。另外，許家的烏魚子白天做完「日光浴」後，晚上會以鐵塊重壓定型，除了定型外，藉由魚卵相互擠壓、脫水效率會比較好。
-
-![許志豪說，烏魚子的色澤和日曬與否、魚卵的成熟度、曬多久都有關係。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son04177.webp&q=75)
-
-「他們家的烏魚子比較不鹹、吃起來中間有點Q，」中原大學體育組長蔡宗憲說，這一天，他特地從中壢開車載著太太，到新竹香山的「竹魚水產」購買烏魚子，一買就是18片。蔡宗憲說他是嘉義布袋人，很熟悉雲嘉南地區的烏魚子，但吃過許家父子從養殖到晾曬一條龍製作的烏魚子後，八年來，每逢過年，都親自到香山選購。
-
-位於海邊的竹魚水產，沒有招牌、沒有店面，也不在香山鬧區，住家旁邊就是烏魚子的晾曬場，後面就是緊臨海邊的養殖場，真的很難發現這裡有賣烏魚子。許志豪說，因為多半都是熟客購買，加上烏魚子比較是季節性產品，因此沒有裝修門面。
-
-![竹魚水產的店面緊鄰住家、養殖場，很不起眼。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son04339.webp&q=75)
-
-![竹魚水產的烏魚子，每片都真空包裝，店面樸實無華。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son04321.webp&q=75)
-
-蔡宗憲說，許家父子產製的烏魚子，是他吃過不少的烏魚子中，風味最喜歡的。「雖然沒有其他家的烏魚子厚，但風味很好，不像一般的烏魚子那麼鹹，」一口咬下，有一點Q的感覺，也不像有些烏魚子一口咬下會碎掉，一買成主顧。
-
-![中原大學體育組長蔡宗憲盛讚竹魚水產的烏魚子，不那麼鹹、魚子中心有點Q。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son04204.webp&q=75)
-
-![中原大學體育組長蔡宗憲，遠從中壢載太太到新竹香山，採購烏魚子。蔡依璇攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-23-son04197.webp&q=75)
-
-儘管已經返鄉養殖烏魚十多年，許志豪說，面對氣候變遷，現在每一年都有新挑戰。他說，兩年前買不到足夠的烏魚苗，原來儘管現在台灣烏魚絕大多數是養殖的，但魚苗不是人工培育，而是魚苗商到海裡撈取的；颱風天，許家父子最擔心停電，一旦停電，魚池裡的烏魚，隨時都可能面臨生命危險；突如其來超大豪雨，也會讓許家心驚肉跳。
-
-在競爭激烈的烏魚子市場，許家的「竹風水產」脫穎而出，吸引多位米其林主廚的目光、日本電視節目的報導，要訣為何？「在outstanding（傑出）之前，你要先 stand out（站出來），」許志豪笑著說，機會是留給準備好的人，除了產品品質要足夠好之外，他家的烏魚養殖場，長年配合政府相關部門、機關學校的食農教育活動，這些看似沒有利潤、只會增加工作的活動，對於打開自家產品品牌的知名度，還是有不少貢獻，加上口耳相傳，口碑就這樣慢慢建立起來。
-
-談起兒子的工作表現，許順隆說，兒子的表現是做得不錯，但是否讓許家賺到「黑金」，他則搖搖頭說，養魚要看天吃飯，可以吃得飽，但沒辦法吃得有多好。
-
-被稱為「海洋黃金」的烏子魚，來自於三千多年前的尼羅河流域，埃及漁民醃製烏魚卵，作為長時間航行的糧食。活躍於地中海的腓尼基人（Phoenicians）將這種技術帶到地中海沿岸，隨著貿易發展，烏魚子透過阿拉伯商人與海上絲綢之路傳入亞洲。在明朝時期，福建漁民發現，台灣海峽適合烏魚生長與繁殖，並將醃製技術帶入台灣，讓台灣烏魚子成為知名美食。
-
-到了日治時期（1895－1945），日本殖民政府發現台灣的烏魚子品質極佳，將其列為高級貢品，進貢給日本皇室，讓台灣烏魚子聲名大噪，成為與西方的魚子醬、伊比利火腿並列的珍饈之一。至今，日本的高級餐廳仍然偏愛台灣烏魚子，視為奢華食材。
-
-至於如何料理烏魚子最能吃出其美味，許志豪說，現在烏魚子的料理方法很多，以他家的九降風乾烏魚子來說，他認為，只要輕微炙燒烏魚子表面，切開來，內裡有一點點溏心，就是最好吃的狀態，聊及要夾蘿蔔片、蘋果片或水梨片，身為製作販售烏魚子的他，當然是選擇直接入口最好吃、最有滿足感。
-
-![許志豪說，他家的烏魚子只要輕微炙燒表面，內裡有輕微的溏心感，是最佳口感。許志豪提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-1128-1707.webp&q=75)
-
-![米糧俱樂部展售臺北登場 互動遊戲認識臺灣花生標章拿好禮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-1-2.webp&q=75)
-
-![蕭秀琴／包有朳仔个屋後背](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-2026-1.webp&q=75)
-
-![賞花海、品仙草！救援小英雄波力亮相 關西仙草節12/12登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-1-5.webp&q=75)
-
-![31家企業投入林保署碳匯平台 以科技保育、購買支持友善農特產](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-04-file-1793759402.webp&q=45)
-
-![霜降觀天象／水金逆行舊情復燃祕密浮現 金融震盪與權力角力再掀風暴](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-21-1-4.webp&q=75)
-
-![柚子五大品種一次看 農業部公開「選柚小撇步」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-24-file-1790244845.webp&q=75)
-
-![北車大廳棋盤格變身「貘魚廣場」 農業部推國產魚搶攻中秋商機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-18-cherng.webp&q=75)
-
-![豬價上揚、短期葉菜產能剩6成 農業部：加強中秋調配](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-08-6-1.webp&q=75)
-
-![花創中心推園藝療育 八旬長者花卉認知分數大躍進](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-28-ff2941f9dccb14da4289ed01735b8a9bm-e1787912535854.webp&q=75)
-
-![豪雨農損近億元！嘉南高屏啟動「農產全品項」救助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-26-file-1787734543.webp&q=75)
-
-![300元寵物券大放送！9月前完成寵物登記就能抽](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-26-file-1787718422.webp&q=75)
-
-![農業部推「台灣標章」區隔進口花生 適用花生仁、花生糖等原型產品](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-18-1-1.webp&q=75)
-
-![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
-
-![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
-
-![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
-
-![ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70)
-
-![季節限定！阿里山賞楓列車11/17開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70)
-
-![尋找貓裏紅：從古圳到山城甜點的風味旅行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55)
-
-![台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75)
-
-![龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70)
-
-![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
-
-![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
-
-![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
-
-![香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75)
-
-> 原文出處：[會計碩士返香山用九降風曬烏魚子　吸引黑白大廚光臨 - 客新聞 HakkaNews](https://hakkanews.tw/2026/02/16/254943/)｜授權：版權屬客家公共傳播基金會及公眾
+> 原文出處：[花蓮縣長選舉驗票再生波瀾　豐濱鄉公所用餘票放錯袋 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/07/316564/)｜授權：版權屬客家公共傳播基金會及公眾

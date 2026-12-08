@@ -624,7 +624,7 @@ noindex /noindex /noindex
 
 ![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
 
-Monday, 7 December 2026
+Tuesday, 8 December 2026
 
 ![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
 
@@ -878,9 +878,117 @@ noindex /noindex /noindex
 
 
 ---
-## https://chn.belta.by/society/view/-49841-2026/
+## 白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
 
-> 原文出處：[https://chn.belta.by/society/view/-49841-2026/](https://chn.belta.by/society/view/-49841-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
+![Rss](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75)
+
+Monday, 7 December 2026
+
+![Flag](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75)
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75)
+
+白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名
+
+联合国副秘书长高度评价白俄罗斯实现可持续发展目标的国家架构效率
+
+保障公民和经济主体平等权利：谢尔盖延科谈议会大会任务
+
+白俄罗斯1至10月商品对外贸易额增至近869亿美元
+
+沃洛金：西方想摧毁白俄罗斯和俄罗斯经济，破坏两国主权
+
+第三届联盟国家国际论坛"伟大遗产——共同未来"将献给莫斯科会战85周年
+
+沃洛金：白俄罗斯与中国、印度并列成为俄罗斯三大主要贸易伙伴之一
+
+谢尔盖延科：议会大会青年工作重点聚焦保存历史记忆
+
+沃洛金再次当选白俄罗斯和俄罗斯联盟议会大会主席
+
+谢尔盖延科：议会大会工作旨在取得具体成果、改善人民生活
+
+速滑运动员米格达列夫连续两站U23世界杯夺得三金
+
+“孩子们像备战世界锦标赛一样准备”：青少年舞者亮相“成为冠军！”大奖赛决赛
+
+花样滑冰选手安德烈耶娃和布利诺夫在布达佩斯冰舞比赛中获亚军
+
+最高拉达议员：乌克兰人无人可依靠，也无处获得保护
+
+水作为国际资源：联合国为何在阿布扎比召集世界领导人
+
+白俄罗斯棋手拉扎维克夺得欧洲快棋锦标赛冠军
+
+现场乐队与竞争精神：明斯克WDSF公开赛参赛者谈舞蹈赛事氛围
+
+乌克兰议员：卢卡申科以父辈方式呼吁理性看待和平谈判
+
+"白俄罗斯航空"计划2027年开通哪些航线
+
+法列伊在法国WTA-125赛事中获得第二名
+
+白俄罗斯队获悉2028年欧洲杯预选赛对手
+
+最高层级的"远弧"：总统周总结——阿曼和越南之行
+
+白俄罗斯约三分之二的公证行为已可远程办理
+
+卢卡申科会见王储、阿曼苏丹国负责经济事务的副首相
+
+波列西耶的花岗岩之心：白俄罗斯如何发展采石业和工业旅游
+
+从贸易走向合作：越南对与白俄罗斯合作哪些方向感兴趣
+
+"不在欧洲或土耳其"：乌克兰议员解释和谈应在何处举行
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796644877_49841_big.jpg&q=75)
+
+白通社明斯克12月7日电 白通社从白俄罗斯艺术体操协会新闻处获悉。白俄罗斯选手达里娅·格罗霍托娃在塔什干举行的“天空优雅”杯国际艺术体操比赛中获奖。
+
+格罗霍托娃在跳绳操项目中获得铜牌，在圈操决赛中位列第四。达里娅在全能项目中获得第八名，另外两名白俄罗斯选手玛格丽塔·茹罗维奇和阿纳斯塔西娅·伊利延科分别位列第18和第23名。俄罗斯选手玛丽亚·鲍里索娃夺得冠军。
+
+![X](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fdesimages%2F1.png&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796642648_49840_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796639402_49836_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796638710_49834_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796632183_49831_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796630726_49830_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1796628974_49829_medium.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1796551859_49803_small.jpg&q=75)
+
+卢卡申科：白俄罗斯与阿曼可在短期内落实既定计划
+
+noindex /noindex /noindex
+
+谢尔盖延科将率白俄罗斯代表团出席在莫斯科举行的白俄罗斯和俄罗斯联盟议会大会第71届会议
+
+疗养院与牛奶加工厂：纳扎罗夫检查新项目建设进展
+
+卢卡申科指出白俄罗斯有意在各层面扩大与泰国的联系
+
+乌克兰议员：乌克兰目前尚不存在能够带领国家走向和平的 “ 架构 ”
+
+速滑运动员米宁在青年世界杯分站赛3000米比赛中打破白俄罗斯纪录
+
+花样滑冰选手斯塔霍维奇和克尼亚泽娃在布达佩斯赛事中获奖牌
+
+白俄罗斯明确与欧安组织合作优先方向，并与瑞士讨论新项目
+
+拟赦免近 800 人，以纪念白俄罗斯妇女年
+
+![BelTA](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000203_b4e79204c8350f71db0058db7b392663_work.jpg&q=75)
+
+![RSS](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75)
+
+> 原文出處：[白俄罗斯选手格罗霍托娃在塔什干"天空优雅"杯跳绳操决赛中获得第三名](https://chn.belta.by/society/view/-49841-2026/)｜授權：版權屬白俄羅斯國家通訊社（BelTA）所有
 
 
 ---

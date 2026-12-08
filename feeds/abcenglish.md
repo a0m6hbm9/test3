@@ -1,3 +1,103 @@
+## Breaking: Woolworths shuts down website, rewards program after new cyber attack
+
+*2026-12-08*
+
+Woolworths has shut down its website and rewards program as it investigates another cyber security incident.
+
+> 原文出處：[Breaking: Woolworths shuts down website, rewards program after new cyber attack](https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Couple jailed for obtaining dead man's $6.7m estate by creating fake will
+
+*2026-12-08｜Grace Crivellaro*
+
+The Wollongong pair's elaborate scheme resulted in them acquiring four properties, life savings and more than $600,000 in superannuation.
+
+> 原文出處：[Couple jailed for obtaining dead man's $6.7m estate by creating fake will](https://www.abc.net.au/news/2026-12-08/couple-jailed-for-fake-will-to-obtain-estate/107474212)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## The nervous wait for news about young cricketer struck by lightning
+
+*2026-12-08｜Peter Sanders, Kristy Reading, and Juno Robertson*
+
+Zane Perrett remains in a critical condition after being struck by lightning, with his family overwhelmed by support from the Tamworth community.
+
+> 原文出處：[The nervous wait for news about young cricketer struck by lightning](https://www.abc.net.au/news/2026-12-08/zane-perrett-lightning-strike-community-support/107473156)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Coroner urges doctors to listen to parents after infant death
+
+*2026-12-08｜Zaarkacha Marlan*
+
+A NSW coroner says a baby's death could serve as a "cautionary tale" for clinicians after her mother recalled being dismissed as an overly concerned first-time mum at Mudgee Hospital.
+
+> 原文出處：[Coroner urges doctors to listen to parents after infant death](https://www.abc.net.au/news/2026-12-08/mudgee-hospital-phoebe-yeo-death-coronial-inquest/107457632)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Albemarle to shut down Kemerton lithium refinery permanently
+
+*2026-12-08｜Kirsty Lichtenstein*
+
+Albemarle announces it will permanently shut its Kemerton lithium refinery in WA's South West, with restructuring expected to cost the company more than $3.5 billion.
+
+> 原文出處：[Albemarle to shut down Kemerton lithium refinery permanently](https://www.abc.net.au/news/2026-12-08/albemarle-to-shut-down-kemerton-lithium-refinery-permanently/107474170)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Man charged with murder over death of 46yo partner in Darwin
+
+*2026-12-08｜Joseph Hathaway-Wilson*
+
+A 44-year-old man has been charged with murder over the death of his partner who was found dead in a Darwin home on Friday.
+
+> 原文出處：[Man charged with murder over death of 46yo partner in Darwin](https://www.abc.net.au/news/2026-12-08/nt-police-charge-man-with-murder-over-malak-womans-death/107473704)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## World champ Gukesh reignites title defence after crucial mistake
+
+*2026-12-08｜Michael Doyle*
+
+Chess world champion Gukesh Dommaraju has reignited the defence of his title, grinding out a desperately needed victory to close within one point of challenger Javokhir Sindarov.
+
+> 原文出處：[World champ Gukesh reignites title defence after crucial mistake](https://www.abc.net.au/news/2026-12-08/gukesh-dommaraju-wins-game-11-of-world-chess-championship/107475096)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Breaking: RBA board leaves cash rate on hold in unanimous decision
+
+*2026-12-08｜Stephanie Chalmers*
+
+The RBA has held interest rates steady as expected at 4.85 per cent, bringing reprieve from further mortgage pain to Australian households. The central bank board next meets in February.
+
+> 原文出處：[Breaking: RBA board leaves cash rate on hold in unanimous decision](https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Victoria to adopt new laws for crimes affecting unborn babies
+
+*2026-12-08｜Melissa Brown*
+
+The first meeting of the new Coalition cabinet has resolved to pursue new laws after the death of Sayera Zaki and her unborn baby on Friday.
+
+> 原文出處：[Victoria to adopt new laws for crimes affecting unborn babies](https://www.abc.net.au/news/2026-12-08/victoria-to-pursue-specific-offence-for-crimes-unborn-babies/107473862)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Hoons on notice as noise camera roll-out considered by SA councils
+
+*2026-12-08｜Daniel Keane*
+
+Noise detection cameras are being investigated by Adelaide councils as a means of cracking down on hoon driving, following trials interstate.
+
+> 原文出處：[Hoons on notice as noise camera roll-out considered by SA councils](https://www.abc.net.au/news/2026-12-08/noise-detection-camera-push-to-target-hoon-driving-on-sa-roads/107473360)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## China shows off latest robots, jets and drones at expo
 
 *2026-12-08*
@@ -8,13 +108,13 @@ US military heavyweights have been spotted at China's biggest military expo, whi
 
 
 ---
-## Occupational violence 'a daily part' of the job for ACT paramedics
+## Paramedics 'deserve to do their jobs without fear' as abuse increases
 
 *2026-12-08｜Monte Bovill*
 
 Paramedics and ambulance call-takers in the ACT are facing increasing incidents of violence and aggression, prompting a call for Canberrans to "do much better than this".
 
-> 原文出處：[Occupational violence 'a daily part' of the job for ACT paramedics](https://www.abc.net.au/news/2026-12-08/occupational-violence-act-paramedics-ambulance-call-takers/107474496)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Paramedics 'deserve to do their jobs without fear' as abuse increases](https://www.abc.net.au/news/2026-12-08/occupational-violence-act-paramedics-ambulance-call-takers/107474496)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -145,103 +245,3 @@ The wife of police killer Dezi Freeman has topped the list of witnesses expected
 Residents in Japan are pushing back against a wave of new data centres, with one citizens' group writing to an Australian company to request a halt to its construction.
 
 > 原文出處：[Japanese residents suing over data centre built 11m from their home](https://www.abc.net.au/news/2026-12-08/japanese-residents-suing-over-data-centre/107470722)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Home approval spike near Olympic sites could push out low-income locals
-
-*2026-12-08*
-
-New home approvals have more than doubled within 1 kilometre of Brisbane 2032 venues, while homelessness is up 36 per cent.
-
-> 原文出處：[Home approval spike near Olympic sites could push out low-income locals](https://www.abc.net.au/news/2026-12-08/housing-ahead-of-olympics-brisbane-2032/107471750)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## New Banksy graffiti pays tribute to Michael Caine
-
-*2026-12-07*
-
-The simple caricature features a U-shaped nose spray-painted on a brick wall below surveillance cameras and a horizontal line rising slightly in Caine's signature smirk.
-
-> 原文出處：[New Banksy graffiti pays tribute to Michael Caine](https://www.abc.net.au/news/2026-12-08/bansky-unveils-michael-caine-tribute/107473418)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How a 'small Canberra health service' is informing global drug regulations
-
-*2026-12-07｜Madeleine Rojahn*
-
-Four years since Australia's first drug-checking facility opened, the ACT service says it's struggling to meet demand despite recent success informing international drug regulations.
-
-> 原文出處：[How a 'small Canberra health service' is informing global drug regulations](https://www.abc.net.au/news/2026-12-08/canberra-drug-checking-turning-people-away/107472866)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Community fights cost of living with subsidised groceries and cheap coffee
-
-*2026-12-07｜Aston Brown*
-
-The ABC Gives appeal is supporting Foodbank as more people struggle to put food on the table due to the rising cost of living.
-
-> 原文出處：[Community fights cost of living with subsidised groceries and cheap coffee](https://www.abc.net.au/news/2026-12-08/padstow-community-care-helps-cost-of-living-cheap-groceries/107469714)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Racism inquiry calls for truth-telling and action on violent extremism
-
-*2026-12-07｜Kirstie Wellauer and Dana Morse*
-
-A federal inquiry into racism against First Peoples has called for a truth-telling process, stronger action to combat online hate and rising extremism threats and strategies to address racism in schools, hospitals and the media.
-
-> 原文出處：[Racism inquiry calls for truth-telling and action on violent extremism](https://www.abc.net.au/news/2026-12-08/racism-inquiry-calls-for-national-truth-telling-process/107473246)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mother furious after baby killer gets parole 'on his first attempt'
-
-*2026-12-07｜Ashleigh Barraclough*
-
-Tasmanian man Daniel John Ridgers is set to be released on parole today, after three years in custody for causing a baby boy's death by dropping and shaking him.
-
-> 原文出處：[Mother furious after baby killer gets parole 'on his first attempt'](https://www.abc.net.au/news/2026-12-08/daniel-ridgers-release-prison-parole-dropping-shaking-baby-death/107472964)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Second tree poisoning attack suspected at popular Sunshine Coast shoreline
-
-*2026-12-07｜Owen Jacques*
-
-The Sunshine Coast Council says trees along the Dicky Beach shoreline appear to have been targeted with poison, the second such attack in recent months.
-
-> 原文出處：[Second tree poisoning attack suspected at popular Sunshine Coast shoreline](https://www.abc.net.au/news/2026-12-08/second-tree-poisoning-dicky-beach-sunshine-coast/107472946)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Centimetres from WBBL glory, Tahlia Wilson eyes baggy green
-
-*2026-12-07｜Kelly Fuller*
-
-Tahlia Wilson's WBBL season ended just shy of a remarkable rescue, but Alyssa Healy believes the wicketkeeper has what it takes for international cricket.
-
-> 原文出處：[Centimetres from WBBL glory, Tahlia Wilson eyes baggy green](https://www.abc.net.au/news/2026-12-08/tahlia-wilson-alyssa-healy-australian-selection-wbbl/107469844)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Jessica Rozen lost her 'sense of innocence' at Bondi. She can't get it back
-
-*2026-12-07｜Jessica Kidd and Danuta Kozaki*
-
-A year on from the devastating Bondi terror attack, survivor Jessica Rozen says the trauma is layered with another kind of grief that will never fully go away.
-
-> 原文出處：[Jessica Rozen lost her 'sense of innocence' at Bondi. She can't get it back](https://www.abc.net.au/news/2026-12-08/psychological-trauma-lingers-for-bondi-terror-attack-suvivors/107461104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Margaret River's summer rush brings bed shortage and simmering frustrations
-
-*2026-12-07｜Gabrielle Becerra Mellet*
-
-As the influx of summer visitors and backpackers hits Margaret River, this travellers' paradise is again facing a lack of beds and tensions over illegal camping.
-
-> 原文出處：[Margaret River's summer rush brings bed shortage and simmering frustrations](https://www.abc.net.au/news/2026-12-08/margaret-river-overflow-camp-backpackers/107472160)｜授權：版權屬澳洲廣播公司（ABC）及公眾
