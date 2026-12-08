@@ -1,3 +1,13 @@
+## https://youtube.com/shorts/7pgvZRB2LOw?si=IQ-Y7cFa6VVhgDfR
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/7pgvZRB2LOw?si=IQ-Y7cFa6VVhgDfR
+
+> 原文出處：[https://youtube.com/shorts/7pgvZRB2LOw?si=IQ-Y7cFa6VVhgDfR](https://cofacts.tw/article/jn372worlmcf)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## 這則網傳訊息屬於缺乏具名消息來源、混合真實媒體報導與強烈政治立場的網路傳言，不宜直接當作客觀事實全盤接受。根據 Cofacts 真的假的等查核與社群討論紀錄，這…
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1337,13 +1347,3 @@ https://wa.me/+601160907489
 是這樣的，聽鄰居說你們家車位要出售是嗎？
 
 > 原文出處：[是這樣的，聽鄰居說你們家車位要出售是嗎？](https://cofacts.tw/article/3406w4polnv91)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 我沒有車位要出售啊！
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-我沒有車位要出售啊！
-
-> 原文出處：[我沒有車位要出售啊！](https://cofacts.tw/article/t5801205y7mw)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

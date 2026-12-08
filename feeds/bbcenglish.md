@@ -88,6 +88,16 @@ Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding 
 
 
 ---
+## Woman dies after brick thrown at bus on Teesside
+
+*2026-12-08*
+
+The 69-year-old was struck as the vehicle went by on Saturday night, police say.
+
+> 原文出處：[Woman dies after brick thrown at bus on Teesside](https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Household levy being considered for BBC funding, minister confirms
 
 *2026-12-08*
@@ -95,16 +105,6 @@ Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding 
 The culture secretary says the only funding options ruled out were "full-scale commercialisation" or through general taxation.
 
 > 原文出處：[Household levy being considered for BBC funding, minister confirms](https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Mother of Nowak killer detained under immigration powers after early prison sentence release
-
-*2026-12-08*
-
-Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.
-
-> 原文出處：[Mother of Nowak killer detained under immigration powers after early prison sentence release](https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -125,6 +125,16 @@ After eight years as presenter, she is due to host her last edition on 20 Decemb
 The number of meetings Andy Burnham had with the scandal-hit club may be about to become clear.
 
 > 原文出處：[What we know about Burnham's meetings with Man City](https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## AOC puts White House ambitions on hold with safer bet on Senate run
+
+*2026-12-08*
+
+Betting on the Senate is a gamble nonetheless, one that offers a window into the congresswoman's political calculations.
+
+> 原文出處：[AOC puts White House ambitions on hold with safer bet on Senate run](https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,16 +168,6 @@ Estonia's defence minister has questioned whether Nato would be ready to fend of
 
 
 ---
-## Is Burnham on track to meet his rough sleeping pledge by Christmas?
-
-*2026-12-08*
-
-With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.
-
-> 原文出處：[Is Burnham on track to meet his rough sleeping pledge by Christmas?](https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## We earn $290,000 - how our seesaw marriage has helped our careers
 
 *2026-12-08*
@@ -188,13 +188,23 @@ If a ban on conversion practices becomes law, those guilty could face up to five
 
 
 ---
-## Alexandria Ocasio-Cortez to run for Senate in 2028
+## School trust fined £140k for Russia sanction breach
 
 *2026-12-08*
 
-She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.
+The trust running the Royal Russell School in Croydon "inadvertently breached the rules", it says.
 
-> 原文出處：[Alexandria Ocasio-Cortez to run for Senate in 2028](https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[School trust fined £140k for Russia sanction breach](https://www.bbc.co.uk/news/articles/cmlydpzl2d5go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Mother of Nowak killer detained under immigration powers after early prison sentence release
+
+*2026-12-08*
+
+Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.
+
+> 原文出處：[Mother of Nowak killer detained under immigration powers after early prison sentence release](https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -218,23 +228,13 @@ The body of Lilly Jones was found in Duffryn Park two days after she was reporte
 
 
 ---
-## School trust fined £140k for Russia sanction breach
+## Edwardian building to be replaced by 'glass box'
 
 *2026-12-08*
 
-The trust running the Royal Russell School in Croydon "inadvertently breached the rules", it says.
+Heritage groups support a campaign to save 68 Fenchurch Street after demolition gets the go-ahead.
 
-> 原文出處：[School trust fined £140k for Russia sanction breach](https://www.bbc.co.uk/news/articles/cmlydpzl2d5go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## TRNSMT organisers axe Scotland's biggest music festival
-
-*2026-12-08*
-
-DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.
-
-> 原文出處：[TRNSMT organisers axe Scotland's biggest music festival](https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Edwardian building to be replaced by 'glass box'](https://www.bbc.co.uk/news/articles/c6lywpvvde47o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

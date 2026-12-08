@@ -1,3 +1,33 @@
+## Farmers and environmental groups raise concerns about Coalition's gas plan
+
+*2026-12-08｜Jean Bell*
+
+Victoria faces a gas shortfall by 2030, and environmental groups say gas is not the answer to the state's energy woes.
+
+> 原文出處：[Farmers and environmental groups raise concerns about Coalition's gas plan](https://www.abc.net.au/news/2026-12-09/environment-and-farming-groups-raise-concerns-with-gas-policy/107442058)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Online shoppers in limbo as Woolworths hack disrupts purchases
+
+*2026-12-08*
+
+Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, with the company yet to provide information about deliveries or potential refunds.
+
+> 原文出處：[Online shoppers in limbo as Woolworths hack disrupts purchases](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## What we know about the Chinese agency linked to the suspected Sydney spy case
+
+*2026-12-08｜Allyson Horn and Girish Sawlani*
+
+One of the world's largest spy networks has been thrust into the spotlight after being linked to several high-profile incidents. So what is China's Ministry of State Security?
+
+> 原文出處：[What we know about the Chinese agency linked to the suspected Sydney spy case](https://www.abc.net.au/news/2026-12-09/china-spy-agency-ministry-of-state-security/107475034)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Eating for two during pregnancy not necessary, study finds
 
 *2026-12-08｜Natarsha Kallios*
@@ -58,13 +88,13 @@ For the first time, Australian artists claim the entire top five in Double J's 5
 
 
 ---
-## NSW corruption reports reach 30-year high, amid election betting warning
+## NSW corruption reports reach 30-year high amid election betting warning
 
 *2026-12-08｜Alexander Lewis*
 
 Corruption referrals skyrocketed following an investigation that found a former premier and MP engaged in corrupt conduct while in an undisclosed "close personal relationship", the watchdog's chief commissioner says.
 
-> 原文出處：[NSW corruption reports reach 30-year high, amid election betting warning](https://www.abc.net.au/news/2026-12-09/nsw-corruption-reports-reach-30-year-high-icac-election-betting/107476318)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[NSW corruption reports reach 30-year high amid election betting warning](https://www.abc.net.au/news/2026-12-09/nsw-corruption-reports-reach-30-year-high-icac-election-betting/107476318)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -108,26 +138,6 @@ New research from James Cook University finds girls under 17 sustain twice the a
 
 
 ---
-## Time to strip juice of 'health halo', experts say amid new dietary guidelines
-
-*2026-12-08｜Paige Cockburn*
-
-With sales already down, citrus growers and the beverage industry push back on new dietary guidelines grouping juice with soft drinks.
-
-> 原文出處：[Time to strip juice of 'health halo', experts say amid new dietary guidelines](https://www.abc.net.au/news/2026-12-09/fruit-juice-industry-to-fight-new-diet-advice/107460850)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Nvidia scandal still sending shockwaves through China's corridors of power
-
-*2026-12-08｜Bang Xiao*
-
-The shock purging of a top Chinese official shows how quickly things can go wrong in the race to capitalise on AI technology.
-
-> 原文出處：[Nvidia scandal still sending shockwaves through China's corridors of power](https://www.abc.net.au/news/2026-12-09/china-shanghai-chen-jining-purge-nvidia-ai-chips-megaspeed/107470104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
 ## The 'death tourism' rule stopping some from dying when they choose
 
 *2026-12-08｜April McLennan*
@@ -145,6 +155,26 @@ Voluntary assisted dying is legal in all states and territories across Australia
 Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.
 
 > 原文出處：[Mortgage stress rising as research reveals huge daily cost of rate rises](https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Time to strip juice of 'health halo', experts say amid new dietary guidelines
+
+*2026-12-08｜Paige Cockburn*
+
+With sales already down, citrus growers and the beverage industry push back on new dietary guidelines grouping juice with soft drinks.
+
+> 原文出處：[Time to strip juice of 'health halo', experts say amid new dietary guidelines](https://www.abc.net.au/news/2026-12-09/fruit-juice-industry-to-fight-new-diet-advice/107460850)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## China's politics and AI sector shaken as new links emerge in Nvidia probe
+
+*2026-12-08｜Bang Xiao*
+
+The shock purging of a top Chinese official shows how quickly things can go wrong in the race to capitalise on AI technology.
+
+> 原文出處：[China's politics and AI sector shaken as new links emerge in Nvidia probe](https://www.abc.net.au/news/2026-12-09/china-shanghai-chen-jining-purge-nvidia-ai-chips-megaspeed/107470104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -215,33 +245,3 @@ The Alternative for Germany (AfD) party will form the country's first far-right 
 Australian children are experiencing less online harm than before the social media ban but more complex types of abuse, such as sexual extortion or catfishing, persist.
 
 > 原文出處：[Less online bullying, sexual harassment of children after social media ban](https://www.abc.net.au/news/2026-12-08/social-media-ban-linked-to-lower-online-harms/107477334)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Dad of dead teenager testifies in Thailand alleged murder case
-
-*2026-12-08｜Karishma Vyas and Supattra Vimonsuknopparat*
-
-The trial of an Australian man accused of murdering a Thailand teenager started off with testimony from the deceased girl's family.
-
-> 原文出處：[Dad of dead teenager testifies in Thailand alleged murder case](https://www.abc.net.au/news/2026-12-08/simon-carman-pattaya-trial-day-one/107475292)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Cold case inquest hears of secret phone recording in Marilyn Wallman case
-
-*2026-12-08｜Bryn Wakefield*
-
-An inquest hears a person of interest said he "wouldn't be sitting here today" if police had visited him straight after the Mackay schoolgirl's disappearance in 1972.
-
-> 原文出處：[Cold case inquest hears of secret phone recording in Marilyn Wallman case](https://www.abc.net.au/news/2026-12-08/marilyn-wallman-cold-case-inquest-hears-secret-phone-call/107475590)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## How to protect yourself against large-scale data breaches like the Woolworths hack
-
-*2026-12-08｜Jeremy Cook and Georgie Hewson*
-
-There's a high chance your data is for sale on the dark web if you have shopped online at Woolworths or have an Everyday Rewards account. Here's how you can protect yourself.
-
-> 原文出處：[How to protect yourself against large-scale data breaches like the Woolworths hack](https://www.abc.net.au/news/2026-12-08/what-you-can-do-with-a-cyber-breach-like-woolworths/107475976)｜授權：版權屬澳洲廣播公司（ABC）及公眾
