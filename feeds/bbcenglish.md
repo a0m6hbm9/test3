@@ -278,16 +278,6 @@ A school inspector's plans go awry when he is kicked in the head by a donkey and
 
 
 ---
-## Manchester City say their defence is irrefutable - this is their argument
-
-*2026-12-08*
-
-BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.
-
-> 原文出處：[Manchester City say their defence is irrefutable - this is their argument](https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Klitschko predicts victory for 'powerhouse' Joshua
 
 *2026-12-08*
@@ -298,30 +288,10 @@ Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-an
 
 
 ---
-## Ethiopian athlete Gesese killed and body hidden under bed
+## Manchester City say their defence is irrefutable - this is their argument
 
 *2026-12-08*
 
-Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.
+BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.
 
-> 原文出處：[Ethiopian athlete Gesese killed and body hidden under bed](https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## McLaren seek to overturn Norris penalty which cost team £7.7m
-
-*2026-12-08*
-
-McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.
-
-> 原文出處：[McLaren seek to overturn Norris penalty which cost team £7.7m](https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Australia's civil war rumbles on - could they really get booed?
-
-*2026-12-08*
-
-Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.
-
-> 原文出處：[Australia's civil war rumbles on - could they really get booed?](https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Manchester City say their defence is irrefutable - this is their argument](https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

@@ -8,8 +8,6 @@
 
 贝森特在华府宣布一系列新制裁措施时，向记者表示：「不要搞错了，一头狂暴、被逼入绝境且身受重伤的野兽是非常危险的。如果伊朗人想对我们的美军或我方盟友发动猛烈反扑，将会遭受到毁灭性的回击。」
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 这项制裁锁定一个由俄罗斯人士营运的大型跨国网络，财政部认为该网络涉嫌协助伊朗石油出口。
 
 财政部发表声明说，这项新制裁主要针对与乌克兰前国会议员巴伦丝基（Viktor Baranskyi）有关的一系列空壳公司及航运仲介网络，此网络据说曾协助运送与伊朗伊斯兰革命卫队（IRGC）有关的石油货物。

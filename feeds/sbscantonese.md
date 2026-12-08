@@ -1,3 +1,13 @@
+## 【全年五度加息】抗通脹只能靠加息？儲銀還有甚麼選擇？
+
+*2026-12-09*
+
+儲銀 RBA 昨日公布今年最後一次議息結果，決定維持現金利率在 4.85 厘不變。回顧 2026 年，合共加息五次，累計加息 1.25 厘。加息是儲銀抗通脹唯一出路嗎？ #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[【全年五度加息】抗通脹只能靠加息？儲銀還有甚麼選擇？](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-09122026/q6a131l1r)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施
 
 *2026-12-09*
@@ -985,13 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 英國政府於今年 10 月 22 日推出「Be Ready」緊急應變宣傳活動，提醒民眾為應對惡劣天氣、停電或網絡攻擊等突發情況做好準備，建議每個家庭儲備至少 3 天的必需物資。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[【環球薈報】英收緊永居門檻 BNO港人須達更高英語水平](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/uk-bno-visa-english-requirement/9jjthzwa1)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS九點半新聞 (2026 年 11 月 26 日)
-
-*2026-11-26*
-
-2026 年 11 月 26 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS九點半新聞 (2026 年 11 月 26 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-26112026/1m46scgjg)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

@@ -1,3 +1,13 @@
+## Grommets hailed as 'legends' after saving drowning woman
+
+*2026-12-08｜Rachel Jennings*
+
+When friends Hendrix and Ryder spotted a woman struggling to stay afloat off a WA tourist town, they sprung into action.
+
+> 原文出處：[Grommets hailed as 'legends' after saving drowning woman](https://www.abc.net.au/news/2026-12-09/young-grommets-save-drowning-woman-in-ocean/107463132)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Athletics world mourns rising Ethiopian runner found dead her in home
 
 *2026-12-08*
@@ -68,13 +78,13 @@ Frank Miller was the prolific and influential comic book artist and filmmaker be
 
 
 ---
-## Live: Minister defends Labor's action on bracket creep after rate hold
+## Live: Accused spy had 'broad range' of targets, attorney-general says
 
 *2026-12-08｜Joshua Boscaini*
 
-Amanda Rishworth defends the federal government's moves to address bracket creep. Follow live.
+The attorney-general says charges levelled against a Sydney man accused of spying for China are "very serious". Follow live.
 
-> 原文出處：[Live: Minister defends Labor's action on bracket creep after rate hold](https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Live: Accused spy had 'broad range' of targets, attorney-general says](https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -188,16 +198,6 @@ Which Australian state has a beach that shares a name with Rio de Janeiro's Copa
 
 
 ---
-## Can Avengers: Doomsday save the Marvel Cinematic Universe?
-
-*2026-12-08｜Jamie Tram*
-
-Avengers: Doomsday sees the return of Robert Downey Jr and Chris Evans to the Marvel Cinematic Universe. But even their star power might not be enough to rescue the franchise.
-
-> 原文出處：[Can Avengers: Doomsday save the Marvel Cinematic Universe?](https://www.abc.net.au/news/2026-12-09/avengers-doomsday-marvel-cinematic-universe/107474422)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
 ## From Madonna to Mulga Bore: The 50 best albums of 2026
 
 *2026-12-08*
@@ -205,6 +205,16 @@ Avengers: Doomsday sees the return of Robert Downey Jr and Chris Evans to the Ma
 For the first time, Australian artists claim the entire top five in Double J's 50 best albums of the year.
 
 > 原文出處：[From Madonna to Mulga Bore: The 50 best albums of 2026](https://www.abc.net.au/news/2026-12-09/50-best-albums-2026-madonna-fontaines-raye-phoebe-bridgers/107456094)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Can Avengers: Doomsday save the Marvel Cinematic Universe?
+
+*2026-12-08｜Jamie Tram*
+
+Avengers: Doomsday sees the return of Robert Downey Jr and Chris Evans to the Marvel Cinematic Universe. But even their star power might not be enough to rescue the franchise.
+
+> 原文出處：[Can Avengers: Doomsday save the Marvel Cinematic Universe?](https://www.abc.net.au/news/2026-12-09/avengers-doomsday-marvel-cinematic-universe/107474422)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -235,13 +245,3 @@ New ferry terminals being proposed for Greater Hobart are expected to accommodat
 An ABC investigation can reveal links between illegal tips on the outskirts of Melbourne and convicted criminals, demolition companies and a large waste disposal firm.
 
 > 原文出處：['Whole country' complicit in illegal dumping, demolition operator claims](https://www.abc.net.au/news/2026-12-09/illegal-dumping-tips-criminals-demolition-waste-disposal/107408524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Borrowers should budget for a tough year in 2027
-
-*2026-12-08｜Jessica Irvine*
-
-After five interest rate hikes this past year and inflation increasing more than the Reserve Bank would like, here's how to budget for the year ahead.
-
-> 原文出處：[Borrowers should budget for a tough year in 2027](https://www.abc.net.au/news/2026-12-09/should-you-budget-for-further-interest-rate-hikes-in-2027/107473848)｜授權：版權屬澳洲廣播公司（ABC）及公眾

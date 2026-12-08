@@ -350,6 +350,52 @@
 
 
 ---
+## 聯準會公布利率決策前夕　美股多收高 | 證券 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社紐約8日綜合外電報導）美國聯邦準備理事會（Fed）今天起召開為期2天的決策會議，市場預估聯準會將升息1碼（0.25個百分點）以對抗居高不下的通膨，許多大型科技股反彈走高，美股今天多收紅。
+
+道瓊工業指數上漲318.19點或0.63%，收報50738.80點。
+
+標普500指數小幅上漲34.54點或0.48%，收在7257.08點。
+
+那斯達克指數揚升200.07點或0.84%，收24026.11點。
+
+費城半導體指數下跌58.02點或0.65%，收8933.82點。（編譯：）1151209
+
+美股夜盤初登場 亞洲投資人熱烈參與照亮前景
+
+AI交易再承壓 美國股市收低、費半指數下挫近4%
+
+與SpaceX合併談判破局 特斯拉早盤股價重挫逾12%
+
+AI疑慮揮之不去 美股多開低那指跌逾1%
+
+美股23小時交易啟動 輝達夜盤成交值逾4.6億美元居冠
+
+美股23/5新制將起跑 台美市場全天候掛鉤
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[聯準會公布利率決策前夕　美股多收高 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090011.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 市場交投清淡抑制買盤　國際油價微幅收高 | 產經 | 中央社 CNA
 
 *2026-12-09*
@@ -569,42 +615,6 @@ Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## AI疑慮環伺　歐股收低 | 證券 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社倫敦8日綜合外電報導）外界對人工智慧（AI）領域獲利能力和輝達（NVIDIA）執行長黃仁勳引發的風波仍感憂心，拖累科技股下挫，歐洲股市主要指數今天全面收低。
-
-倫敦FTSE 100指數下跌25.19點或0.23%，收報10951.74點。
-
-法蘭克福DAX指數下挫40.37點或0.16%，收在25758.99點。
-
-巴黎CAC 40指數滑落36.29點或0.43%，收8310.46點。（編譯：）1151209
-
-輝達收購邁倫科技牽出對中秘密協議 美國安疑慮升高
-
-輝達加碼捐白宮宴會廳 美議員質疑付費換晶片銷中
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[AI疑慮環伺　歐股收低 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -1786,6 +1796,42 @@ FOMC今年9月決議升息，為3年來首度升息，接下來在10月的決策
 
 
 ---
+## AI疑慮環伺　歐股收低 | 證券 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社倫敦8日綜合外電報導）外界對人工智慧（AI）領域獲利能力和輝達（NVIDIA）執行長黃仁勳引發的風波仍感憂心，拖累科技股下挫，歐洲股市主要指數今天全面收低。
+
+倫敦FTSE 100指數下跌25.19點或0.23%，收報10951.74點。
+
+法蘭克福DAX指數下挫40.37點或0.16%，收在25758.99點。
+
+巴黎CAC 40指數滑落36.29點或0.43%，收8310.46點。（編譯：）1151209
+
+輝達收購邁倫科技牽出對中秘密協議 美國安疑慮升高
+
+輝達加碼捐白宮宴會廳 美議員質疑付費換晶片銷中
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[AI疑慮環伺　歐股收低 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612090004.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 美股開盤反彈　輝達可望終結連4跌 | 證券 | 中央社 CNA
 
 *2026-12-08*
@@ -2007,36 +2053,6 @@ AI伺服器方面，緯創表示，目前AI產品占整體營收比重相當高�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[昇達科、精測股票爆違約交割　合計4344萬元 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080293.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 王品前11月營收創同期高　12月再開11店 | 證券 | 中央社 CNA
-
-*2026-12-08*
-
-王品前11月營收創同期高 12月再開11店
-
-（中央社記者台北8日電）王品集團今天公布11月自結合併營收新台幣21.3億元，年增6.08%，已連10個月改寫同期新高，累計前11月自結合併營收237.9億元，年增11.95%，同樣刷新集團新紀錄。
-
-王品指出，台灣事業群受惠展店效應，11月營收達17.2億元，年增4.38%，累計前11月營收達192億元，年增10.07%，均創同期新高。大陸事業群11月營收4.1億元，年增13.94%，累計前11月營收45.9億元，年增20.54%，延續雙位數成長幅度。
-
-店數方面，王品表示，全台已有372家分店，是創業以來新紀錄，搶攻年末、跨年聚餐旺季，12月預定將再開出11家店。（編輯：黃國倫）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[王品前11月營收創同期高　12月再開11店 | 證券 | 中央社 CNA](https://www.cna.com.tw/news/afe/202612080287.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

@@ -5280,39 +5280,41 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+Help for people with disabilities negotiating legal system
+
+![A white man with short hair sitting at a kitchen table](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff549fab8bf91046bc58554505ca749cc&q=75)
+
+Has Audio Duration: 3 minutes 3 seconds .
+
+2026 has proved a tough economic year
+
+![A woman at a lectern with her hand raised to her collarbone](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d3884daa76ad34bbd991bc87ffc9b52&q=75)
+
+Has Audio Duration: 3 minutes 25 seconds .
+
+On the frontlines of Yemen's Civil War
+
+![Yemen Frontline](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0264c9d652967f453b4ff38ef0f73b78&q=75)
+
+Has Audio Duration: 2 minutes 53 seconds .
+
+AI-driven cyberattacks emerging threat
+
+![Alistair MacGibbon Cyber security](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fcf56af03b0907d8e47403f0db8b2ca97&q=75)
+
+Has Audio Duration: 6 minutes 9 seconds .
+
+The social media ban's about to turn one and studies show its having an impact
+
+![A generic photo of two teenage schoolkids sitting side by side, using their phones.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F32bd2e27ab438bf36bd1ef264972e4c6&q=75)
+
+Has Audio Duration: 3 minutes 10 seconds .
+
 Massive cyberattack cripples Woolworths
 
 ![Woolworths sign outside the store with two W logos, generic.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0a55dae814aacc393acaee2eace7735e&q=75)
 
 Has Audio Duration: 3 minutes 47 seconds .
-
-Kelpie's big vocab celebrated
-
-![Billie, a kelpie-border collie cross, surrounded by her toy collection she knows by name and retrieve them on command.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe5d7c1e19c47c1a6f6b25bd1e11be0ca&q=75)
-
-Has Audio Duration: 4 minutes 4 seconds .
-
-Indigenous racism inquiry calls for truth telling
-
-![Two men and two women sit behind a table with laptops and papers.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F84ef972effadfd5f598612f3843e2e48&q=75)
-
-Has Audio Duration: 4 minutes 47 seconds .
-
-RBA leaves cash rate unchanged
-
-![Image of a house, percentage sign and money for interest rates](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F24159aaeddda5a9f53c01009b6983592&q=75)
-
-Has Audio Duration: 4 minutes 6 seconds .
-
-Suspected Chinese spy arrested in Sydney
-
-![Man in white escorted by two police officers](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F61c8a23e228ce77be1608da037f4c26a&q=75)
-
-Has Audio Duration: 3 minutes 10 seconds .
-
-Carman murder trial starts in Thailand
-
-![A man with dark circles under his eyes holds a phone to his ear, behind bars and a metal screen.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F259df11529e78abc2ad8011e2916a6aa&q=75)
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
