@@ -20,7 +20,7 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
-![數千民眾走過布魯克林大橋。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9ca%2Flive%2F193aff10-f13a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 
@@ -410,7 +410,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 許智峯曾任香港立法會與香港中西區區議會議員，2021年與家人抵達澳洲後申請政治庇護，2025年8月獲得批准。他及後先後取得澳洲與新西蘭律師執業資格。
 
-![數千民眾走過布魯克林大橋。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9ca%2Flive%2F193aff10-f13a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
 
 2023年，香港警察國安處對多名流亡海外的香港民主活動人士懸賞100萬港元（12.8萬美元；85.2萬元人民幣；421.2萬元新台幣）通緝。
 
@@ -478,7 +478,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 在橫店影視城負責素人短劇拍攝項目的張金泉導演記得，在今年國慶假期，僅明清宮一個區域，每天就要給來自中國各地的遊客拍攝上百部體驗式短劇，這意味著明清宮的7個取景地需要同時開工，每個待機導演需要拍攝15部以上。
 
-![數千民眾走過布魯克林大橋。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9ca%2Flive%2F193aff10-f13a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
 
 「這還是我們只拍了提前預約的遊客的情況下，有些遊客想現場買票來玩，我們都拒絕了，真的拍不過來。」張金泉這樣說。
 
@@ -730,7 +730,7 @@ AI人工智慧競賽大幅提升對某些先進晶片的需求，這些晶片為
 
 與此同時，印度的晶片製造業因數十年忽視而停滯——直到政府五年前啟動該使命，才帶來快速變化。
 
-![數千民眾走過布魯克林大橋。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9ca%2Flive%2F193aff10-f13a-11f1-a094-5fdc692f3e33.jpg.webp&q=75)
+![Nvidia 首席律師蒂姆·泰特（Tim Teter）戴著老花眼鏡，身穿西裝、領帶和大衣，站在國會大樓內的電梯間（2/12/2026）](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd6fd%2Flive%2Fa36955a0-f29e-11f1-9170-a97d37364e7d.jpg.webp&q=75)
 
 根據券商傑富瑞（Jefferies）近期報告，印度的抱負已從「政策意圖」轉為「執行」。憑藉至少12座製造設施的200億美元投資，以及政府的大額財政補貼，印度已成功讓一座晶片製造廠動工。
 

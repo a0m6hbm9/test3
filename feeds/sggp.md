@@ -4,9 +4,9 @@
 
 据越通社报道， 值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表联合声明。全文如下：
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[越南与捷克联合声明（全文）](https://cn.sggp.org.vn/越南与捷克联合声明全文-post147396.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -18,9 +18,9 @@
 
 12月7日下午，越南政府总理黎明兴在河内会见正对越南进行正式访问的新加坡国会议长谢健平。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[越南政府总理黎明兴会见新加坡国会议长谢健平](https://cn.sggp.org.vn/越南政府总理黎明兴会见新加坡国会议长谢健平-post147385.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -32,9 +32,9 @@
 
 12月7日，2025—2030年任期第一届胡志明市党部执委会召开第十一次会议（扩大会议）。党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持会议。
 
-![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
 
-2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
 > 原文出處：[胡志明市市委书记陈留光：从2027年伊始便全面提速](https://cn.sggp.org.vn/胡志明市市委书记陈留光从2027年伊始便全面提速-post147362.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -46,9 +46,9 @@
 
 12月7日上午，越南政府总理黎明兴与捷克共和国总理安德烈·巴比什（Andrej Babiš）举行了会谈。
 
-![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
 
-2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
 > 原文出處：[越南与捷克竭尽全力将战略伙伴关系框架内涵落到实处](https://cn.sggp.org.vn/越南与捷克竭尽全力将战略伙伴关系框架内涵落到实处-post147366.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -74,9 +74,9 @@
 
 12月7日上午，2025-2030年任期第一届胡志明市党部执委会举行第十一次会议（扩大会议）。党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持会议。
 
-![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
 
-2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
 > 原文出處：[胡志明市党部执委会第十一次会议开幕](https://cn.sggp.org.vn/胡志明市党部执委会第十一次会议开幕-post147346.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -88,9 +88,9 @@
 
 据越通社报道，据国会办公厅的消息，12月7日上午，国会常委会将在河内举行以“为国家快速可持续发展目标创新立法思维”为主题的第二次立法论坛。党中央政治局委员、国会主席陈青敏和各位党中央委员主持论坛。
 
-![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
+![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
 
-2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
+2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
 
 > 原文出處：[越南国会主席陈青敏将主持关于创新立法思维的论坛](https://cn.sggp.org.vn/越南国会主席陈青敏将主持关于创新立法思维的论坛-post147284.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -102,9 +102,9 @@
 
 据越通社报道，12月8日下午，越南外交部与有关部门和地方配合在河内举行第五届全球海外越南人大会开幕式。党中央总书记、国家主席苏林出席并发表讲话，强调要为海外越南人参与国家建设发展创造更多机会，充分发挥侨胞的智慧、人才和资源优势。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[苏林总书记、国家主席：为海外越南人参与国家发展创造更多机会](https://cn.sggp.org.vn/苏林总书记国家主席为海外越南人参与国家发展创造更多机会-post147425.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -116,9 +116,9 @@
 
 当地时间12月8日中午，越南国会主席陈青敏和夫人阮氏清娥率领的越南高级代表团已抵达哈萨克斯坦首都阿斯塔纳努尔苏丹·纳扎尔巴耶夫国际机场，开始应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达杰拜的邀请对哈萨克斯坦共和国进行正式访问。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[越南国会主席陈青敏和夫人开始对哈萨克斯坦共和国进行正式访问](https://cn.sggp.org.vn/越南国会主席陈青敏和夫人开始对哈萨克斯坦共和国进行正式访问-post147422.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -130,9 +130,9 @@
 
 在2027年27项主要指标中，胡志明市提出新增发展1万2075套社会住房的指标。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[胡志明市提出2027年新增1万2075套社会住房指标](https://cn.sggp.org.vn/胡志明市提出2027年新增1万2075套社会住房指标-post147421.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -144,9 +144,9 @@
 
 对越南进行正式访问期间，12月8日，捷克共和国总理安德烈·巴比什率高级代表团访问兴安省。兴安省人委会主席阮孟权及省人委会、各厅局领导与捷克代表团举行工作会谈。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[捷克总理安德烈·巴比什访问兴安省](https://cn.sggp.org.vn/捷克总理安德烈巴比什访问兴安省-post147420.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -270,9 +270,9 @@ DatVietVAC正式在胡志明市证券交易所挂牌上市 市值逾6万1000亿�
 
 12月8日，在第十一届安江省人民议会第八次会议（专题会议）上，各位代表一致通过关于调整、健全安江省人委会所属专责机构的决议，新机构自2027年1月1日起正式运行。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[安江省：成立外务厅，旅游厅停止运作](https://cn.sggp.org.vn/安江省成立外务厅旅游厅停止运作-post147412.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -312,9 +312,9 @@ DatVietVAC正式在胡志明市证券交易所挂牌上市 市值逾6万1000亿�
 
 12月8日上午，2026-2031年任期第十一届胡志明市人民议会举行第八次会议（2026年年终例会）开幕式，旨在全面审议和评估2026年经济社会发展任务执行成果，决定2027年的方向和重点任务，并审议、决定多项重要事项。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![第五届全球海外越南人大会开幕。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_08%2Fpotal-khai-mac-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9206724-5273-4131.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+第五届全球海外越南人大会开幕：凝聚侨胞力量 增强国家综合实力
 
 > 原文出處：[2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://cn.sggp.org.vn/2026-2031年任期第十一届胡志明市人民议会第八次会议开幕-post147394.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -352,9 +352,9 @@ DatVietVAC正式在胡志明市证券交易所挂牌上市 市值逾6万1000亿�
 
 *2026-12-08*
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[越南-捷克战略伙伴关系](https://cn.sggp.org.vn/越南-捷克战略伙伴关系-post147384.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -455,6 +455,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
 
 > 原文出處：[党中央政治局同意成立隆城经济特区 打造国家发展新动力](https://cn.sggp.org.vn/党中央政治局同意成立隆城经济特区-打造国家发展新动力-post147401.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 第五届全球海外越南人大会开幕：凝聚侨胞力量 增强国家综合实力
+
+*2026-12-08*
+
+12月8日下午，越南外交部联合有关部门在河内举行第五届全球海外越南人大会开幕式。本届大会以“海外越南人社群为增强国家综合实力作出贡献”为主题，旨在汇聚侨胞智慧、人才和资源，助力国家发展。越南党中南党央总书记、国家主席苏林出席大会并发表讲话。
+
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
+
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
+
+> 原文出處：[第五届全球海外越南人大会开幕：凝聚侨胞力量 增强国家综合实力](https://cn.sggp.org.vn/第五届全球海外越南人大会开幕凝聚侨胞力量-增强国家综合实力-post147424.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

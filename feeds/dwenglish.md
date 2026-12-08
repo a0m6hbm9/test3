@@ -1,3 +1,13 @@
+## Pakistan attacks Afghan site after terror attack on mine project
+
+*2026-12-08*
+
+Pakistan says it has killed dozens of militants in an overnight strike in Afghanistan's Nimroz province. The attack comes after Islamabad blamed an assault on a mining site in Balochistan on Afghanistan-based militants.
+
+> 原文出處：[Pakistan attacks Afghan site after terror attack on mine project](https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Ethiopian athlete, 20, dies with husband named as suspect
 
 *2026-12-08*
@@ -185,16 +195,6 @@ Germany has long sought to remember Nazi-era crimes to avert future atrocities. 
 Every European arms maker in a global top 100 ranking increased its military sales in 2025. Meanwhile, two US firms focused on military AI made their debut to the list of weapon makers grew faster than any other company.
 
 > 原文出處：[Europe drives global arms sales to a record high](https://www.dw.com/en/europe-drives-global-arms-sales-to-a-record-high/a-80158880?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Taliban crackdown forces Afghan women into informal jobs
-
-*2026-12-07*
-
-Millions of Afghan women face shrinking opportunities under Taliban rule. Yet, some are building livelihoods through handicrafts, carpet weaving and small businesses to support their families.
-
-> 原文出處：[Taliban crackdown forces Afghan women into informal jobs](https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

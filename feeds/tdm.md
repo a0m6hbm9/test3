@@ -246,7 +246,9 @@
 
 *2026-12-08｜澳廣視 TDM（澳門廣播電視）*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca6a0bc4b885ddff7d3036b04eceaa8f.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc13cdbb6719d311ea6b12e0b430dd0ac.jpg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F149ac183d73410bb6718e5440632b57d.jpg&q=75)
 
 (澳門電台消息) 中國文學藝術界聯合會第十二次全國代表大會、中國作家協會第十一次全國代表大會，在北京人民大會堂開幕。
 

@@ -10,7 +10,7 @@ Australian children are experiencing less online harm than before the social med
 ---
 ## Dad of dead teenager testifies in Thailand alleged murder case
 
-*2026-12-08｜Karishma Vyas*
+*2026-12-08｜Karishma Vyas and Supattra Vimonsuknopparat*
 
 The trial of an Australian man accused of murdering a Thailand teenager started off with testimony from the deceased girl's family.
 

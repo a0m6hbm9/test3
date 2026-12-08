@@ -1,3 +1,35 @@
+## Asian Sports Lawyers Association to be based in HK
+
+Asian Sports Lawyers Association to be based in HK
+
+2026-12-08 HKT 20:59
+
+![Chief Executive John Lee attends the MoU signing ceremony to promote the SAR as an international centre for resolving sports disputes. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880778_1_L_20261208205922.jpg&q=75)
+
+Chief Executive John Lee attends the MoU signing ceremony to promote the SAR as an international centre for resolving sports disputes. Photo: RTHK
+
+The Asian Sports Lawyers Association is set to establish its headquarters and secretariat in Hong Kong following the signing of a memorandum of understanding (MoU) to promote the SAR as an international centre for resolving sports disputes. The signing ceremony took place on Tuesday evening during the 28th General Assembly of the Association of National Olympic Committees, which is currently being held in Hong Kong. The Department of Justice, the Sports Federation & Olympic Committee of Hong Kong, China, the Olympic Council of Asia, the Asian Sports Lawyers Association, and the Asian International Sports Arbitration Centre jointly signed the MoU. Speaking at the ceremony before witnessing the signing, Chief Executive John Lee highlighted three reasons why Hong Kong was chosen as the association's headquarters and secretariat. He pointed out that the territory sits at the heart of Asia, where East meets West, and is the only bilingual common law jurisdiction in the world operating in both Chinese and English. Hong Kong, he said, is a leading centre for international arbitration, ranked first in the Asia-Pacific region and second globally as a preferred seat of arbitration, according to the 2025 Queen Mary University of London International Arbitration Survey. Hong Kong is also home to a thriving hub of international legal organisations, the CE said, adding that the SAR receives strong backing from China in deepening its role as an international legal and dispute resolution services centre. He expressed confidence that Hong Kong will become a home for sports lawyers across Asia. "Sportsmanship is the rule of law written into the human heart. And it is exactly what Hong Kong stands for: a level playing field, transparent rules, and merit rewarded," he said. "I have every confidence that the association, with its headquarters and secretariat to be located in downtown Central, will become a home for sports lawyers and dispute resolution practitioners across the region." Lee added that Hong Kong's five-year plan also sets a clear goal of promoting the city's rise as an international sports dispute resolution centre.
+
+> 原文出處：[Asian Sports Lawyers Association to be based in HK](https://news.rthk.hk/rthk/en/component/k2/1880778-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Evening News on TV32 - Dec 8
+
+Top stories for Tuesday, Dec 8, 2026 &l...
+
+Evening News on TV32 - Dec 8
+
+2026-12-08 HKT 20:41
+
+- Bus fares for three franchised operators are to go up in January. - The International Organization for Mediation holds its first forum in Hong Kong. - China is on track for a record full-year trade surplus.
+
+Top stories for Tuesday, Dec 8, 2026
+
+> 原文出處：[Evening News on TV32 - Dec 8](https://news.rthk.hk/rthk/en/component/k2/1880779-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Water pipe-replacement works loom for Fairview Park
 
 Water pipe-replacement works loom for Fairview Park
@@ -1717,39 +1749,3 @@ The government has been urged to offer more support to middle-income families am
 Edited by Edmond Fong
 
 > 原文出處：['More help for middle-income families over childbirth'](https://news.rthk.hk/rthk/en/component/k2/1880344-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Beverage makers to carry the can in recycling push
-
-Beverage makers to carry the can in recycling push
-
-2026-12-04 HKT 17:36
-
-![Beverage suppliers will, under the producer responsibility scheme, have to collect used containers. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880325_1_L_20261204163512.jpg&q=75)
-
-Beverage suppliers will, under the producer responsibility scheme, have to collect used containers. File photo: RTHK
-
-The government is proposing a producer responsibility scheme for beverage containers that would require suppliers to meet recovery targets and offer consumers rebates for returning plastic bottles and drink cartons. In a paper submitted to the Legislative Council environmental affairs panel for consultation next Wednesday, the Environment and Ecology Bureau and the Environmental Protection Department said the scheme would cover beverages sold in plastic containers and cartons with capacities of between 100 millilitres and two litres, with pouch-type drinks and beverages made on site in catering premises such as bubble tea excluded. Under the proposal, beverage suppliers would have to register with the department and report every six months on distribution numbers. They would also have to collect used containers from the market – either by doing it themselves or by hiring a registered scheme operator – to meet legal recycling targets. The public would receive a rebate of at least HK$0.10 for each registered container returned at designated points, mainly reverse vending machines. The government aims to set up about 1,000 designated return points in the initial stage, covering large retail stores, government venues, public housing estates and private buildings. It is proposing four phases of statutory recovery targets: plastic bottles would rise from 30 to 75 percent, and cartons from 10 to 50 percent. Each phase would last up to three years, and missing the target would trigger a recycling payment. The scheme will be rolled out in stages, with the first phase covering plastic beverage containers only. Beverage cartons will be added later when recycling capacity and public participation have become more mature. The government aims to submit subsidiary legislation to Legco in early 2028. If it passes, a preparatory period would begin that year, followed by an adaptation period in 2029 and full implementation in 2031. Authorities said a public consultation received more than 4,600 submissions, with over 95 percent supporting the scheme.
-
-Edited by Edmond Fong
-
-> 原文出處：[Beverage makers to carry the can in recycling push](https://news.rthk.hk/rthk/en/component/k2/1880325-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## HK, regional markets retreat as OpenAI fuels AI fears
-
-HK, regional markets retreat as OpenAI fuels AI fears
-
-2026-12-04 HKT 17:26
-
-![The Shenzhen Component Index dived 334 points, or 3.03 percent, to 10,701. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880329_1_L_20261204165757.jpg&q=75)
-
-The Shenzhen Component Index dived 334 points, or 3.03 percent, to 10,701. File photo: Reuters
-
-Mainland and Hong Kong stock benchmarks each fell more than 1 percent on Friday to log a weekly loss as a policy-driven rally faded and mood in Asian markets soured, even as cybersecurity shares surged amid mounting fears over data security. In Hong Kong, the Hang Seng Index ended 264 points, or 1.2 percent, lower at 22,272 on turnover of HK$255.43 billion, wiping out early-week gains. The tech index fell 48 points, or 1.4 percent, to 3,469 while the China enterprises index was 73 points, or one percent, lower at 7,459. Up north, the Shanghai Composite Index ended 45 points, or 1.24 percent, down at 3,618 on turnover of 934.16 billion yuan. The Shenzhen Component Index dived 334 points, or 3.03 percent, to 10,701 on turnover of 1.09 trillion yuan while the ChiNext Index plunged 110 points, or 4.48 percent, to 2,354 on turnover of 518.06 billion yuan. The losses come after a sharp rally triggered by Beijing's call last Friday for "national team" state investors to buy stocks. State investor Central Huijin ploughed in roughly 479 billion yuan over the past month into the stock market via several exchange-traded funds, according to a Reuters estimate. China's cybersecurity stocks jumped after US technology companies urged organisations to urgently adopt more advanced encryption standards, following warnings from US security officials about AI-related discoveries that could threaten data security. "AI has undermined confidence in long-term security of cyberspace, highlighting the growing importance of cryptographic technologies," Kaiyuan Securities said in a report, recommending cybersecurity stocks including Quantum CTek and Jilin University Zhengyuan Information Technologies. Guotai Haitong Securities estimates China's AI security sector revenue will grow 50 percent annually over the next five years, reaching 34 billion yuan in 2030. Shanghai-listed shares of Quantum CTek jumped five percent, bringing this week's gain to 49 percent. Peer Koal Software surged 10 percent while Sansec Technology shot up 20 percent. Elsewhere, AI stocks fell amid fears that US moves to further restrict Chinese access to Nvidia chips could slow their model and business development. New energy vehicle stocks dropped sharply as the US House of Representatives is set to vote next week on a ban on Chinese vehicles, while Chinese car exports also face growing protectionism in Europe. In Tokyo, a pessimistic report on OpenAI earnings weighed on stocks, sending the Nikkei down 1,665 points, or 2.7 percent, to 59,944 and SoftBank, a major investor in the AI pioneer, surging up 15.1 percent in the morning and diving up to 10.3 percent in the afternoon. For the week, the 225 benchmark was up 2.1 percent. The broader Topix slipped 69 points, or 1.73 percent, to 3,916. In Seoul, the Kospi closed down 276 points, or 5.01 percent, at 5,241 after, like with the Nikkei, hitting a one-month high in the morning and seeing losses of 6.07 percent for Samsung Electronics and 6.28 percent for SK Hynix. The benchmark still rose 6.6 percent for the week. (Agencies)
-
-Edited by Edmond Fong
-
-> 原文出處：[HK, regional markets retreat as OpenAI fuels AI fears](https://news.rthk.hk/rthk/en/component/k2/1880329-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

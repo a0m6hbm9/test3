@@ -1,3 +1,35 @@
+## 衣索比亚田径女将遭杀害　警方称丈夫轻生留信
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506500.jpg%3Fver%3D44f453bf&q=75)
+
+（法新社阿迪斯阿贝巴8日电） 衣索比亚田径选手葛塞塞（Frehiwot Gesese）被发现身亡，成为东非田径界最新一起疑似女性遭杀害案件。
+
+20岁的葛塞塞专攻3000公尺障碍赛，曾代表衣索比亚赴秘鲁参加世界田径总会（World Athletics）U20世界田径锦标赛。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+近年来，东非已有多名女性运动员遭伴侣杀害，倡议人士表示，当地几乎未采取措施解决这个问题。
+
+衣索比亚田径协会（Ethiopian Athletics Federation）昨天表示，对葛塞塞逝世「深感悲痛」，并称她「代表国家出赛，表现杰出」。
+
+葛塞塞的丈夫随后也被发现身亡。一名警方发言人告诉英国广播公司（BBC），他死于自杀，并留下一封信。
+
+衣索比亚首都阿迪斯阿贝巴（Addis Ababa）警方尚未回应法新社的置评请求。
+
+**珍惜生命，自杀不能解决问题，生命一定可以找到出路；若需谘商或相关协助可拨生命线专线「1995」、张老师服务专线「1980」或卫福部安心专线「1925」。**
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[衣索比亚田径女将遭杀害　警方称丈夫轻生留信](https://www.swissinfo.ch/chi/%e8%a1%a3%e7%b4%a2%e6%af%94%e4%ba%9a%e7%94%b0%e5%be%84%e5%a5%b3%e5%b0%86%e9%81%ad%e6%9d%80%e5%ae%b3%e3%80%80%e8%ad%a6%e6%96%b9%e7%a7%b0%e4%b8%88%e5%a4%ab%e8%bd%bb%e7%94%9f%e7%95%99%e4%bf%a1/92506513)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## 波兰总理访北京　与习近平会面
 
 *2026-12-08*
@@ -156,6 +188,8 @@
 
 法新社导，另类选择党（AfD）若成功执政，将打破第二次世界大战后的禁忌，成为德国自1945年以来首个极右派政府。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 另类选择党3个月前赢得邦议会选举，但以些微差距未能取得过半席次。另类选择党候选人席格蒙德（Ulrich Siegmund）希望争取其他政党少数几名议员支持，助他登上邦长之位。
 
 德国总理梅尔茨（Friedrich Merz）一直竭力阻止旗下保守派基民盟（CDU）的邦议员倒戈，在不记名投票中支持反移民的另类选择党。
@@ -185,6 +219,8 @@
 （法新社华盛顿7日电） 美国官员今天表示，总统川普计划动用政府与TikTok达成的3亿美元（约新台币99亿元）庭外和解金，作为在华府兴建1座巨型拱门的经费。
 
 法新社报导，今年8月TikTok同意向美国联邦政府支付这笔款项，就遭控非法搜集儿童个人资料一案达成和解。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 曾是房地产开发商的川普（Donald Trump）正在美国首都推动多项兴建与整修工程，而根据「纽约时报」（The New York Times）报导，他计划动用这笔和解金来建造他构想以法国巴黎的凯旋门（Arc de Triomphe）为蓝本的1座纪念碑。
 
@@ -244,6 +280,8 @@
 
 此内容发布于 2026年07月01日 瑞士仍是全球人均财富最多的国家。据最新发布的《全球财富报告》统计，瑞士成年人人均持有财富910’382美元(约合人民币618万元)。
 
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
@@ -287,6 +325,8 @@
 经济学家指出，全球经济之所以表现如此强劲，有多方面的原因。首先，许多国家目前正通过大规模的财政计划支持经济增长。美国预算赤字约占国内生产总值的8%便是例证；中国的预算赤字规模也与之相当。此外，在数据中心建设、能源供应等人工智能领域的投资热潮也为经济增长注入了活力。
 
 与此同时，能源供应的不确定性，也促使各方加大了对能源资源、运输能力和储能设施的投资。最后，市场对重大经济不确定性的适应能力也有所增强。相关新闻稿表示：“如今，即使出现新的负面消息，需求也不再立即崩塌。”
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
@@ -1523,35 +1563,3 @@
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[法国青少年吁政府修法　年满16岁即享投票权](https://www.swissinfo.ch/chi/%e6%b3%95%e5%9b%bd%e9%9d%92%e5%b0%91%e5%b9%b4%e5%90%81%e6%94%bf%e5%ba%9c%e4%bf%ae%e6%b3%95%e3%80%80%e5%b9%b4%e6%bb%a116%e5%b2%81%e5%8d%b3%e4%ba%ab%e6%8a%95%e7%a5%a8%e6%9d%83/92496014)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 教宗良十四世吁援助加萨水患灾民　重申实现乌克兰和平
-
-*2026-12-06*
-
-教宗良十四世吁援助加萨水患灾民 重申实现乌克兰和平
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92495373.jpg%3Fver%3Dfcd149c3&q=75)
-
-（法新社梵蒂冈市6日电） 罗马天主教教宗良十四世（Pope Leo XIV）今天呼吁，应紧急向加萨流离失所的平民提供人道援助，当地民众正面临豪雨及洪水。他也再次呼吁在乌克兰实现和平。
-
-法新社报导，教宗在圣伯多禄广场（St. Peter’s Square）诵读完三钟经（Angelus Prayer）表示：「加萨走廊再度遭洪水侵袭，当地平民本已处于极度匮乏。我向许多流离失所者致上关怀，并呼吁各方提供适当且紧急的人道援助。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-教宗说，与此同时，近日在乌克兰，「许多人在从事日常活动时遭到攻击」，「无论基于什么理由，都不能合理化针对平民的暴力与攻击」。
-
-他还说：「我再次明确呼吁终止这场冲突。国际人道法必须受到尊重，平民也必须获得保障。」
-
-良十四世为首位美国籍教宗，一再呼吁结束乌克兰战争，同时表达对加萨平民的声援。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[教宗良十四世吁援助加萨水患灾民　重申实现乌克兰和平](https://www.swissinfo.ch/chi/%e6%95%99%e5%ae%97%e8%89%af%e5%8d%81%e5%9b%9b%e4%b8%96%e5%90%81%e6%8f%b4%e5%8a%a9%e5%8a%a0%e8%90%a8%e6%b0%b4%e6%82%a3%e7%81%be%e6%b0%91%e3%80%80%e9%87%8d%e7%94%b3%e5%ae%9e%e7%8e%b0%e4%b9%8c%e5%85%8b%e5%85%b0%e5%92%8c%e5%b9%b3/92495386)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

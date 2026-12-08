@@ -48,13 +48,13 @@ The girl will become only the second child to be awarded the UK's highest civili
 
 
 ---
-## 'Knock louder, wait longer': Parcel delivery firms face stricter rules
+## 'Knock louder, wait longer': Parcel delivery firms may face stricter rules
 
 *2026-12-08*
 
 Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.
 
-> 原文出處：['Knock louder, wait longer': Parcel delivery firms face stricter rules](https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['Knock louder, wait longer': Parcel delivery firms may face stricter rules](https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -278,6 +278,16 @@ Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000
 
 
 ---
+## Fury wary of flu but predicts 'early night' against Joshua
+
+*2026-12-08*
+
+Tyson Fury says he will need just one round to work out how to approach his fight with Anthony Joshua and is expecting an "early night" against his British heavyweight rival.
+
+> 原文出處：[Fury wary of flu but predicts 'early night' against Joshua](https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Rooney's brand could 'skyrocket' after I'm a Celebrity
 
 *2026-12-08*
@@ -298,23 +308,13 @@ Australia captain Pat Cummins believes the parties linked to the 2018 ball-tampe
 
 
 ---
-## Trump given NBA championship ring by Knicks owner
+## Speed merchant Mbaye only getting started at Villa
 
 *2026-12-08*
 
-New York Knicks owner James Dolan gives US President Donald Trump an NBA championship ring after a report that the team's players chose to skip a White House visit.
+Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?
 
-> 原文出處：[Trump given NBA championship ring by Knicks owner](https://www.bbc.co.uk/sport/basketball/articles/cm4gn0qwzj71o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'I felt like a rotten potato' - Crowley on injury
-
-*2026-12-08*
-
-Ireland and Munster fly-half Jack Crowley says there is no concrete timeline for his return to action and admits to feeling like a "rotten potato" while recovering from an unusual injury over the summer.
-
-> 原文出處：['I felt like a rotten potato' - Crowley on injury](https://www.bbc.co.uk/sport/rugby-union/articles/cq36grz0z189o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Speed merchant Mbaye only getting started at Villa](https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
