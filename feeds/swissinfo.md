@@ -1,595 +1,3 @@
-## 衣索比亚田径女将遭杀害　警方称丈夫轻生留信
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506500.jpg%3Fver%3D44f453bf&q=75)
-
-（法新社阿迪斯阿贝巴8日电） 衣索比亚田径选手葛塞塞（Frehiwot Gesese）被发现身亡，成为东非田径界最新一起疑似女性遭杀害案件。
-
-20岁的葛塞塞专攻3000公尺障碍赛，曾代表衣索比亚赴秘鲁参加世界田径总会（World Athletics）U20世界田径锦标赛。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-近年来，东非已有多名女性运动员遭伴侣杀害，倡议人士表示，当地几乎未采取措施解决这个问题。
-
-衣索比亚田径协会（Ethiopian Athletics Federation）昨天表示，对葛塞塞逝世「深感悲痛」，并称她「代表国家出赛，表现杰出」。
-
-葛塞塞的丈夫随后也被发现身亡。一名警方发言人告诉英国广播公司（BBC），他死于自杀，并留下一封信。
-
-衣索比亚首都阿迪斯阿贝巴（Addis Ababa）警方尚未回应法新社的置评请求。
-
-**珍惜生命，自杀不能解决问题，生命一定可以找到出路；若需谘商或相关协助可拨生命线专线「1995」、张老师服务专线「1980」或卫福部安心专线「1925」。**
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[衣索比亚田径女将遭杀害　警方称丈夫轻生留信](https://www.swissinfo.ch/chi/%e8%a1%a3%e7%b4%a2%e6%af%94%e4%ba%9a%e7%94%b0%e5%be%84%e5%a5%b3%e5%b0%86%e9%81%ad%e6%9d%80%e5%ae%b3%e3%80%80%e8%ad%a6%e6%96%b9%e7%a7%b0%e4%b8%88%e5%a4%ab%e8%bd%bb%e7%94%9f%e7%95%99%e4%bf%a1/92506513)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 波兰总理访北京　与习近平会面
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506228.jpg%3Fver%3D3f4ef56a&q=75)
-
-（法新社北京8日电） 中国官方媒体报导，中国国家主席习近平今天在北京会晤波兰总理图斯克（Donald Tusk）时表示，中国与欧洲的分歧是「阶段性的」。
-
-中国中央电视台引述习近平的说法报导，中国与欧洲之间存在的分歧很多是「阶段性的」，「可以在发展中得到解决」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[波兰总理访北京　与习近平会面](https://www.swissinfo.ch/chi/%e6%b3%a2%e5%85%b0%e6%80%bb%e7%90%86%e8%ae%bf%e5%8c%97%e4%ba%ac%e3%80%80%e4%b8%8e%e4%b9%a0%e8%bf%91%e5%b9%b3%e4%bc%9a%e9%9d%a2/92506241)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 德国极右派角逐邦长　首轮表决差一票未能过关
-
-*2026-12-08*
-
-德国极右派角逐邦长 首轮表决差一票未能过关
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506042.jpg%3Fver%3D55b58eab&q=75)
-
-（法新社马德堡8日电） 德国极右派「另类选择党」（AfD）希望今天让党内新星席格蒙德（Ulrich Siegmund）出任东部一个小邦的邦长，但在邦议会首轮投票中，以一票之差未能胜出。
-
-如果另类选择党在后续几轮投票中，成功拿下位于前共产东德地区的萨克森-安哈特邦（Saxony-Anhalt）邦长职位，将是第二次世界大战以来，极右派首度在德国组成政府。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-另类选择党3个月前在当地邦议会选举大胜，但距离过半席次仍差3席。
-
-席格蒙德希望争取其他政党议员支持，助他出任邦长。
-
-在今天首轮不记名投票中，另类选择党距离胜选仅一步之遥，在83席议员中获得41票，距离所需的过半门槛仅差一票，显示有两名其他政党议员投票支持。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[德国极右派角逐邦长　首轮表决差一票未能过关](https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e6%9e%81%e5%8f%b3%e6%b4%be%e8%a7%92%e9%80%90%e9%82%a6%e9%95%bf%e3%80%80%e9%a6%96%e8%bd%ae%e8%a1%a8%e5%86%b3%e5%b7%ae%e4%b8%80%e7%a5%a8%e6%9c%aa%e8%83%bd%e8%bf%87%e5%85%b3/92506055)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 卡达控伊朗锁定攻击液化天然气运输船　斥升高情势
-
-*2026-12-08*
-
-卡达控伊朗锁定攻击液化天然气运输船 斥升高情势
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506070.jpg%3Fver%3D25553c29&q=75)
-
-（法新社杜哈8日电） 卡达今天表示，伊朗锁定卡达一艘液化天然气（LNG）运输船发动攻击，此举使情势危险升高。就在几天前，伊朗外交部长才在卡达首都杜哈（Doha）与卡达外长会面。
-
-卡达外交部表示：「卡达以最强烈措辞，谴责针对卡达天然气运输公司（Qatar Gas Transport Company）旗下LNG运输船乌姆沙拉尔号（Umm Salal）的攻击。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-卡达外交部并呼吁伊朗停止攻击邻国，声明补充道：「这起攻击危险地升高情势，并反映出违背睦邻原则、破坏缓和情势努力的鲁莽行事方式。」
-
-声明并未提到这艘运输船是在何时何地遇袭。
-
-卡达并称「有权采取一切必要措施，以保护自身安全、利益与资产」。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[卡达控伊朗锁定攻击液化天然气运输船　斥升高情势](https://www.swissinfo.ch/chi/%e5%8d%a1%e8%be%be%e6%8e%a7%e4%bc%8a%e6%9c%97%e9%94%81%e5%ae%9a%e6%94%bb%e5%87%bb%e6%b6%b2%e5%8c%96%e5%a4%a9%e7%84%b6%e6%b0%94%e8%bf%90%e8%be%93%e8%88%b9%e3%80%80%e6%96%a5%e5%8d%87%e9%ab%98%e6%83%85%e5%8a%bf/92506083)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 巴基斯坦证实攻击阿富汗境内据点　称击毙逾30人
-
-*2026-12-08*
-
-巴基斯坦证实攻击阿富汗境内据点 称击毙逾30人
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92506056.jpg%3Fver%3D65808ce3&q=75)
-
-（法新社伊斯兰马巴德8日电） 巴基斯坦今天证实，已于夜间攻击阿富汗西南部边境宁罗兹省（Nimroz）一处据点，造成「逾36人」死亡。
-
-新闻部长塔拉（Attaullah Tarar）表示，这次「精准打击」击毙数名「高价值目标」，并称该据点是「恐怖分子策划及支援活动的设施」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-阿富汗当局今天稍早表示，巴基斯坦空袭宁罗兹省一处安全哨所，造成阿富汗部队3名成员丧生。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[巴基斯坦证实攻击阿富汗境内据点　称击毙逾30人](https://www.swissinfo.ch/chi/%e5%b7%b4%e5%9f%ba%e6%96%af%e5%9d%a6%e8%af%81%e5%ae%9e%e6%94%bb%e5%87%bb%e9%98%bf%e5%af%8c%e6%b1%97%e5%a2%83%e5%86%85%e6%8d%ae%e7%82%b9%e3%80%80%e7%a7%b0%e5%87%bb%e6%af%99%e9%80%be30%e4%ba%ba/92506069)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 俄媒：美政府飞机3天内两度赴俄
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92505889.jpg%3Fver%3Db790d313&q=75)
-
-（法新社莫斯科8日电） 俄罗斯新闻通讯社报导，一架美国政府的飞机今天再度飞抵俄罗斯，为3天内的第2次，引发外界揣测可能有美方高层到访。
-
-俄罗斯国营媒体引述不具名航空界消息人士报导，这架隶属于美国司法部的波音（Boeing）757飞机从拉脱维亚飞抵俄国首都莫斯科（Moscow）的伏努科沃机场（Vnukovo Airport），停留90分钟后，继续飞往圣彼得堡（Saint Petersburg）。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-同一架飞机6日曾在莫斯科短暂停留1小时，随后返回拉脱维亚首都里加（Riga）。
-
-官方并未公布关于这架飞机的消息，也未宣布有美国官员访俄。
-
-昨天被问及这架飞机首次短暂停留一事时，克里姆林宫发言人培斯科夫（Dmitry Peskov）拒绝置评。
-
-根据航班追踪网站资料，一架美国空军运输机8月曾从拉脱维亚飞抵莫斯科。克宫随后宣布，美国中央情报局（CIA）局长雷克里夫（John Ratcliffe）曾到访，进行情报机构间的会谈。
-
-美国总统川普（Donald Trump）当时称雷克里夫那趟访问是「半例行性质」。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[俄媒：美政府飞机3天内两度赴俄](https://www.swissinfo.ch/chi/%e4%bf%84%e5%aa%92%ef%bc%9a%e7%be%8e%e6%94%bf%e5%ba%9c%e9%a3%9e%e6%9c%ba3%e5%a4%a9%e5%86%85%e4%b8%a4%e5%ba%a6%e8%b5%b4%e4%bf%84/92505902)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 德国萨克森安哈特邦长选举　极右「另类选择党」可望首度执政
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92505595.jpg%3Fver%3D515accdb&q=75)
-
-（法新社马德堡8日电） 德国极右翼另类选择党期盼今天首度组成政府，让36岁候选人席格蒙德出任萨克森安哈特邦（Saxony-Anhalt）邦长。这个位于德国东部、幅员不大的邦，过去曾在共产政权统治之下。
-
-法新社导，另类选择党（AfD）若成功执政，将打破第二次世界大战后的禁忌，成为德国自1945年以来首个极右派政府。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-另类选择党3个月前赢得邦议会选举，但以些微差距未能取得过半席次。另类选择党候选人席格蒙德（Ulrich Siegmund）希望争取其他政党少数几名议员支持，助他登上邦长之位。
-
-德国总理梅尔茨（Friedrich Merz）一直竭力阻止旗下保守派基民盟（CDU）的邦议员倒戈，在不记名投票中支持反移民的另类选择党。
-
-这道已维持逾10年、旨在阻挡另类选择党的「防火墙」一旦出现任何缺口，都将严重动摇梅尔茨与中间偏左社民党（SPD）在联邦层级组成的脆弱联合政府。
-
-德国国内情报机关将另类选择党的萨克森安哈特邦党部列为「右翼极端主义」组织，部分党员曾加入如今已遭查禁的新纳粹团体。
-
-由于席格蒙德外型上镜，经常笑容满面，在社群媒体上拥有大批追随者。他对这类指控嗤之以鼻，坚称另类选择党是一股爱国的保守力量。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[德国萨克森安哈特邦长选举　极右「另类选择党」可望首度执政](https://www.swissinfo.ch/chi/%e5%be%b7%e5%9b%bd%e8%90%a8%e5%85%8b%e6%a3%ae%e5%ae%89%e5%93%88%e7%89%b9%e9%82%a6%e9%95%bf%e9%80%89%e4%b8%be%e3%80%80%e6%9e%81%e5%8f%b3%e3%80%8c%e5%8f%a6%e7%b1%bb%e9%80%89%e6%8b%a9%e5%85%9a%e3%80%8d%e5%8f%af%e6%9c%9b%e9%a6%96%e5%ba%a6%e6%89%a7%e6%94%bf/92505608)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 川普拟动用TikTok和解金99亿元　在华府建造仿凯旋门巨型拱门
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92504966.jpg%3Fver%3Df7f67fe8&q=75)
-
-（法新社华盛顿7日电） 美国官员今天表示，总统川普计划动用政府与TikTok达成的3亿美元（约新台币99亿元）庭外和解金，作为在华府兴建1座巨型拱门的经费。
-
-法新社报导，今年8月TikTok同意向美国联邦政府支付这笔款项，就遭控非法搜集儿童个人资料一案达成和解。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-曾是房地产开发商的川普（Donald Trump）正在美国首都推动多项兴建与整修工程，而根据「纽约时报」（The New York Times）报导，他计划动用这笔和解金来建造他构想以法国巴黎的凯旋门（Arc de Triomphe）为蓝本的1座纪念碑。
-
-这座被称为「川普门」（Arc de Trump）的建筑，是80岁的川普在他第2、也是最后1个总统任期内，试图在华府留下个人印记的最新行动。
-
-身为共和党籍亿万富豪的川普一再坚称，他的建设计画不会花纳税人一毛钱，经费将由私人捐款和他本人支付。
-
-然而，1名白宫官员接受法新社询问相关媒体报导时回覆说：「这笔资金的使用方式已经过司法部详尽审查，确认符合法律规定。」美国副总统范斯（JD Vance）与司法部长布兰希（Todd Blanche）随后也为动用TikTok和解金兴建这座拱门辩护。
-
-范斯在白宫对媒体记者表示：「依照和解协议，我们思考如何让这笔归于美国纳税人的钱用来造福美国人民。而…川普总统很久以来有个感觉，…美国是世界上最强大的国家，但我们的首都却有些破旧。」
-
-之前担任川普私人律师的布兰希则说，质疑司法部是否有权将这笔资金转用于兴建这座新拱门，是「荒谬的」。「（政府和解金）有时会拨给行政部门内的特定机关，有时会付给被害人，都视情况而定。」
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[川普拟动用TikTok和解金99亿元　在华府建造仿凯旋门巨型拱门](https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e6%8b%9f%e5%8a%a8%e7%94%a8tiktok%e5%92%8c%e8%a7%a3%e9%87%9199%e4%ba%bf%e5%85%83%e3%80%80%e5%9c%a8%e5%8d%8e%e5%ba%9c%e5%bb%ba%e9%80%a0%e4%bb%bf%e5%87%af%e6%97%8b%e9%97%a8%e5%b7%a8%e5%9e%8b%e6%8b%b1%e9%97%a8/92504979)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 全球亿万富豪“比以往任何时候都更富有”
-
-*2026-12-08*
-
-瑞银最新报告显示，今年全球亿万富豪人数首次突破三千人，财富总额增长也创下历史新高。瑞士亿万富豪人数在西欧仅次于德国，其财富增长幅度也高于全球平均水平。女性亿万富豪人数虽少，但财富增长速度超过男性。
-
-![全球亿万富豪比以往任何时候都更富有。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Faf731faabfc3f693b530625bda949efb71ae9f47-92480617.jpg%3Fver%3Da75e2623&q=75)
-
-瑞银发布的《亿万富豪报告》(Billionaire Ambitions Report)指出，今年全球亿万富豪的财富总额增长了近四分之一。与此同时，亿万富豪人数增长13%，达到3302人。
-
-13%的人数增幅创下五年来的最高水平，2025年的增幅尚为8.8%。自2017年以来，亿万富豪的财富总额从当年的8.9万亿美元增长了约120%。
-
-![2025年11月4日,瑞士商界精英(从右至左)：丹尼尔·耶吉(Mercuria)、阿尔弗雷德·甘特纳(Partners Group)、约翰·鲁珀特(历峰集团)、 让-弗雷德里克·杜福尔(劳力士)、马万·沙卡奇(MKS PAMP)，在美国华盛顿白宫椭圆形办公室与美国总统唐纳德·特朗普会面。 此次会晤旨在巩固瑞士与美国之间的经济关系。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F10%2Fkeystone-highres-687152115_e68973.jpg%3Fver%3D9a133871&q=75)
-
-此内容发布于 2026年11月12日 富人在民主制度中扮演什么角色？面对全球贫富差距不断扩大的趋势，就连富人们自己也在思考这个问题。
-
-瑞士的亿万富豪人数及其财富也有所增长。目前瑞士共有91名亿万富豪(其中略过半数为白手起家)，整个西欧共有621名。瑞士超级富豪的财富总额增长26%，达到6550亿美元(约合4.37万亿元人民币)。
-
-由于统计方法不同，媒体公布的亿万富豪数据可能与瑞银的统计结果存在差异。例如，瑞士财经杂志《资产》(Bilanz)列出了163名瑞士亿万富豪，而瑞银报告中的人数为91人。
-
-在受调查的13个西欧国家中，只有德国的亿万富豪人数超过瑞士，达到193人。英国以90人位居第三。
-
-亚太地区的亿万富豪人数最多(1200人)，美国紧随其后，其亿万富豪人数约占报告统计总人数的三分之一。不过，美国亿万富豪的财富总额约占全球亿万富豪财富总额的44%。
-
-瑞银报告还显示，中国内地共有562名亿万富豪，比2025年增加92人，增幅达20%。他们的财富总额增长29.3%，达到约2.28万亿美元(约合15.2万亿元人民币)。其中，98%的亿万富豪被归类为白手起家者，远高于瑞士的53%。此外，香港拥有82名亿万富豪，台湾地区则有63名。
-
-与此同时，女性亿万富豪的人数仍远少于男性，共有447人。报告指出，2026年女性亿万富豪人数增长了近五分之一，其财富总额增长近23%，超过2.4万亿美元(约合16万亿元人民币)。
-
-过去五年，女性亿万富豪的财富总额年均增长率超过11%，而男性亿万富豪的这一增幅为7.6%。
-
-《亿万富豪报告》结合了对瑞银超级富豪客户的问卷调查，以及普华永道(PwC)对全球47个市场约3000名亿万富豪财富变化趋势的分析。瑞银于2026年6月25日-9月20日期间开展了此次线上调查。
-
-![瑞士人仍是全球最富有的群体。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F06%2Fa4ee7896922766806a2cc198631d0b9a7d29ca47-91673237.jpg%3Fver%3D7a898953&q=75)
-
-此内容发布于 2026年07月01日 瑞士仍是全球人均财富最多的国家。据最新发布的《全球财富报告》统计，瑞士成年人人均持有财富910’382美元(约合人民币618万元)。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-![符合JTI标准](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75)
-
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
-
-> 原文出處：[全球亿万富豪“比以往任何时候都更富有”](https://www.swissinfo.ch/chi/finance-banking/%e5%85%a8%e7%90%83%e4%ba%bf%e4%b8%87%e5%af%8c%e8%b1%aa%e6%af%94%e4%bb%a5%e5%be%80%e4%bb%bb%e4%bd%95%e6%97%b6%e5%80%99%e9%83%bd%e6%9b%b4%e5%af%8c%e6%9c%89/92489056)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 瑞士经济联合会上调经济增长预期
-
-*2026-12-08*
-
-2025年底，经济学家曾预计瑞士2026年GDP仅增长1.0%，对经济前景持谨慎态度。然而，受益于全球经济韧性增强、出口和私人消费稳健增长等利好因素，2026年临近年末之际，经济学家大幅上调瑞士经济增长预期，将全年增幅预测提高至1.9%。
-
-![瑞士经济联合会经济学家大幅上调经济增长预期。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Ff7651d50a43f0ae11c6e68103d3115ce7b2b4ffe-92472835.jpg%3Fver%3Dda9815d3&q=75)
-
-瑞士经济联合会于周三(12月2日)宣布，将瑞士2026年实际国内生产总值(GDP)增长预期从1.0%上调至1.9%；2027年预期从1.2%调升至1.7%。
-
-经济学家解释称，尽管地缘政治局势紧张，能源价格居高不下，全球经济仍展现出超出预期的增长势头，瑞士出口行业也因此获益。
-
-尽管在个别市场面临销售压力，但制表、纺织、化工和工程等经济周期性敏感行业表现相当稳健。此外，随着人们医疗保健意识日益增强，制药和医疗技术行业也从中受益。
-
-这类行业的业绩表现、盈利能力和股价走势与宏观经济周期(繁荣、衰退、萧条、复苏)高度相关。在经济扩张期(繁荣/复苏)，需求和投资旺盛，这类行业利润暴增，表现大幅跑赢大盘。在经济收缩期(衰退/萧条)企业和消费者削减开支，这类行业首当其冲受到冲击，业绩迅速下滑。
-
-经济增长的另一助力来自私人消费。实际工资正增长(在扣除通货膨胀因素后，劳动者的工资增长率依然大于零)，加上移民人口不断流入，推动了居民消费稳步增加。不仅如此，部分消费者此前推迟了大额消费，如今正在陆续补上这部分支出。
-
-与此同时，能源价格上涨也在一定程度上抑制了经济增长。由于近期通胀明显加速，瑞士经济联合会预计，瑞士央行可能最早于未来几周收紧货币政策，将政策利率从目前的0.00%上调至0.25%，并预计2027年还将再次调整。
-
-尽管目前通胀率仍处于央行设定的0%-2%的目标区间内，不过，专家警告称，如果能源价格上涨进一步传导至工资和其他商品及服务价格，形成所谓的“第二轮通胀效应”，局势就可能变得棘手。联合会预期，2027年瑞士全年平均通胀率将达到1.0%。
-
-经济学家指出，全球经济之所以表现如此强劲，有多方面的原因。首先，许多国家目前正通过大规模的财政计划支持经济增长。美国预算赤字约占国内生产总值的8%便是例证；中国的预算赤字规模也与之相当。此外，在数据中心建设、能源供应等人工智能领域的投资热潮也为经济增长注入了活力。
-
-与此同时，能源供应的不确定性，也促使各方加大了对能源资源、运输能力和储能设施的投资。最后，市场对重大经济不确定性的适应能力也有所增强。相关新闻稿表示：“如今，即使出现新的负面消息，需求也不再立即崩塌。”
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-![符合JTI标准](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75)
-
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
-
-> 原文出處：[瑞士经济联合会上调经济增长预期](https://www.swissinfo.ch/chi/%e7%91%9e%e5%a3%ab%e7%bb%8f%e6%b5%8e/%e7%91%9e%e5%a3%ab%e7%bb%8f%e6%b5%8e%e8%81%94%e5%90%88%e4%bc%9a%e4%b8%8a%e8%b0%83%e7%bb%8f%e6%b5%8e%e5%a2%9e%e9%95%bf%e9%a2%84%e6%9c%9f/92488737)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 墨西哥2027年调升最低工资10.5%　来到1万588披索
-
-*2026-12-08*
-
-墨西哥2027年调升最低工资10.5% 来到1万588披索
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92504353.jpg%3Fver%3D8fb5138b&q=75)
-
-（法新社墨西哥市7日电） 墨西哥总统薛恩鲍姆（Claudia Sheinbaum）今天宣布，明年全国最低工资将调涨10.5%。
-
-墨西哥调涨工资后，会让这个拉丁美洲第2大经济体的最低工资升至每月1万588.65披索（约新台币1万7600元）。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-薛恩鲍姆在每日例行记者会表示：「这代表从2018年以来，实质增长了173%。」
-
-根据法新社汇整资料，新的最低工资数据将使墨西哥在拉丁美洲排名第5位，仅次于哥斯大黎加、巴拿马、乌拉圭及智利。
-
-调涨最低工资一直是当前执政的国家复兴运动党（Morena）重要政策主张。
-
-薛恩鲍姆政府估计，到了今年底，低于贫穷线的墨西哥民众比起2018年将减少1730万人。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[墨西哥2027年调升最低工资10.5%　来到1万588披索](https://www.swissinfo.ch/chi/%e5%a2%a8%e8%a5%bf%e5%93%a52027%e5%b9%b4%e8%b0%83%e5%8d%87%e6%9c%80%e4%bd%8e%e5%b7%a5%e8%b5%8410%2e5%25%e3%80%80%e6%9d%a5%e5%88%b01%e4%b8%87588%e6%8a%ab%e7%b4%a2/92504366)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 最新数据优于预期　中国贸易顺差濒临创纪录
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92504204.jpg%3Fver%3Dbdf0f9ea&q=75)
-
-（法新社北京8日电） 中国最新贸易数据超越预期，顺差逼近历史新高。今天公布的数据显示，中国上月出口激增近1/3，尽管国内经济陷入困境，全年贸易顺差仍有望再创新高点。
-
-中国海关总署表示，11月海外出货量较去年同期跃增30.2%，进口则暴增41.8%。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-这使中国单月贸易顺差达到约1175亿美元，略低于彭博（Bloomberg）预估之1207亿美元。
-
-不过，这些数据让中国1月至11月贸易顺差累计达约1.16兆美元，可望打破去年写下的1.19兆美元纪录。
-
-在中国领导人苦于提振国内经济活动之际，亮眼的贸易表现为这个全球第2大经济体提供了关键支撑。
-
-然而，不断扩大的顺差也让中国与主要贸易伙伴之间的紧张关系恶化，包括欧洲联盟（EU）。批评人士指出，大量涌入的中国商品正排挤当地制造商。
-
-德国外交部长瓦德福（Johann Wadephul）本周访问中国，同行的欧洲高层官员还包括波兰总理图斯克（Donald Tusk）与法国外交部长巴霍（Jean-Noel Barrot）。
-
-瓦德福今天告诉记者，欧盟对中国的贸易逆差目前约为每天11亿美元，这种情况「无法持续」，欧盟已准备好捍卫自身利益。
-
-中国上月对美国出口较去年同期跃增40.2%，达到474亿美元，高于12个月前的338亿美元。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[最新数据优于预期　中国贸易顺差濒临创纪录](https://www.swissinfo.ch/chi/%e6%9c%80%e6%96%b0%e6%95%b0%e6%8d%ae%e4%bc%98%e4%ba%8e%e9%a2%84%e6%9c%9f%e3%80%80%e4%b8%ad%e5%9b%bd%e8%b4%b8%e6%98%93%e9%a1%ba%e5%b7%ae%e6%bf%92%e4%b8%b4%e5%88%9b%e7%ba%aa%e5%bd%95/92504217)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 涉协助中国情报机构　澳洲男子遭起诉
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503959.jpg%3Fver%3D108b8d29&q=75)
-
-（法新社雪梨8日电） 澳洲警方今天起诉1名40岁会计师，指控他涉嫌为中国情报机构搜集情报，包括刺探支持香港民主运动人士、宗教领袖及政府官员的详细资料。
-
-这名男子在雪梨中央商业区（Central Business District）被捕。法院文件显示，他被控蓄意进行外国干预，以及明知而支持外国情报机构等2项罪名，在澳洲最重可分别判处20年与15年徒刑。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-警方表示，这名男子是会计师且具澳洲公民身分。法院文件显示，这名住在雪梨的男子沈伊森（Yixen Shen，音译）将于明天出庭应讯。
-
-澳洲联邦警署（Australian Federal Police）副署长席瑞克（Hilda Sirec）告诉记者，这名男子涉嫌搜集「支持香港民主运动人士、高阶宗教领袖、澳洲高层公职人员及其他政府官员」的公开来源情报。
-
-她说：「随后他涉嫌雇用1名私人侦探，搜集1名澳洲居民的个人资料，这名居民是知名挺港民主运动人士…这些资料包括受害者的住址、职业、银行资料、资产和往来对象。」
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[涉协助中国情报机构　澳洲男子遭起诉](https://www.swissinfo.ch/chi/%e6%b6%89%e5%8d%8f%e5%8a%a9%e4%b8%ad%e5%9b%bd%e6%83%85%e6%8a%a5%e6%9c%ba%e6%9e%84%e3%80%80%e6%be%b3%e6%b4%b2%e7%94%b7%e5%ad%90%e9%81%ad%e8%b5%b7%e8%af%89/92503972)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 东京市中心年雨量破纪录 气象厅称创1875年以来新高
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503973.jpg%3Fver%3D2f2bf982&q=75)
-
-（法新社东京8日电） 日本气象机构表示，2026年东京市中心降下破纪录雨量，超越1938年创下的前高。
-
-日本气象厅（Japan Meteorological Agency，JMA）今天表示，市中心降雨量达到2230毫米，成为1875年开始有纪录以来最潮湿的一年。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-这项数据是在日本国会与政府建筑所在的东京千代田区测得。
-
-日本首都的雨季通常在6月，但今年整个夏季都出现规律的倾盆大雨，大东京地区也发生致命洪灾。
-
-化石燃料排放助长的气候变迁增加了大气中的水气，使豪雨更易发生。
-
-日本首都光是9月降雨量就将近700毫米，是平均值的3倍。
-
-邻近的千叶部分地区今年也遭遇破纪录降雨。8月的倾盆大雨造成13人丧生、数十人受伤，并损毁数万户民宅。
-
-日本气象厅表示，今年夏天计画开始发布两周预报，以更妥善因应极端天气事件，高于目前的7天。
-
-而今年10月底左右，东京与大阪气温突破摄氏30度，成为两座城市历年出现此类高温的最晚时间。
-
-气象单位在气温达到摄氏40度时，也开始使用一个新词「酷暑日」，呼吁大众将极端高温视为天灾看待。
-
-今年全球天气正受到圣婴现象（El Nino）形塑，圣婴现象会改变风向、气压与云系型态，并可能为部分地区带来豪雨，在其他地方则引发干旱。
-
-日本气象厅表示，由于当地低气压系统与锋面影响，预估东京及首都周边地区直到1月初都将出现温暖天气与降雨。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[东京市中心年雨量破纪录 气象厅称创1875年以来新高](https://www.swissinfo.ch/chi/%e4%b8%9c%e4%ba%ac%e5%b8%82%e4%b8%ad%e5%bf%83%e5%b9%b4%e9%9b%a8%e9%87%8f%e7%a0%b4%e7%ba%aa%e5%bd%95-%e6%b0%94%e8%b1%a1%e5%8e%85%e7%a7%b0%e5%88%9b1875%e5%b9%b4%e4%bb%a5%e6%9d%a5%e6%96%b0%e9%ab%98/92503986)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 中国移民厨师纽约地铁遭殴致死 13岁与17岁少年被控谋杀
-
-*2026-12-08*
-
-中国移民厨师纽约地铁遭殴致死 13岁与17岁少年被控谋杀
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503987.jpg%3Fver%3Dc9eb9c19&q=75)
-
-（法新社纽约8日电） 一名13岁少年因涉嫌在美国纽约地铁殴打一名中国移民厨师致死，被控谋杀罪名；这起案件已引爆纽约亚裔社群的怒火。
-
-大陪审团也针对这起攻击中国移民厨师梁杰财的案件，以谋杀罪名起诉另一名17岁少年。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-事件发生在11月25日，根据当天拍摄的影片，42岁的梁杰财当时正下班搭地铁返回布鲁克林区（Brooklyn）住处，在车厢内遭到3名青少年找碴。
-
-法庭审理时指出，他逃到月台后，仍有两名男性攻击者紧追在后并对他「拳打、脚踢、猛踩」。
-
-被害人家属在声明中表示：「我们无法想像，究竟有多大的仇恨才会做出这种事。」
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[中国移民厨师纽约地铁遭殴致死 13岁与17岁少年被控谋杀](https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e7%a7%bb%e6%b0%91%e5%8e%a8%e5%b8%88%e7%ba%bd%e7%ba%a6%e5%9c%b0%e9%93%81%e9%81%ad%e6%ae%b4%e8%87%b4%e6%ad%bb-13%e5%b2%81%e4%b8%8e17%e5%b2%81%e5%b0%91%e5%b9%b4%e8%a2%ab%e6%8e%a7%e8%b0%8b%e6%9d%80/92504000)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 美国务院证实遭骇客入侵　积极修补漏洞强化资安
-
-*2026-12-08*
-
-美国务院证实遭骇客入侵 积极修补漏洞强化资安
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503926.jpg%3Fver%3Dbb56cfba&q=75)
-
-（法新社华盛顿7日电） 美国国家广播公司新闻网（NBC News）披露，用来汇款给全球各地美国人员的支付工具两周前遭骇客入侵。消息曝光后，美国国务院今天证实发生资安外泄事件。
-
-国务院发言人在给法新社的声明中表示，当局「发现潜在的不当活动」，且「国务院已主动采取行动保护敏感资讯」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-声明补充道：「国务院正透过迅速识别并修补漏洞、加强监控与系统区隔，积极提升整体技术生态系统的资安防护态势。」
-
-由国务卿卢比欧（Marco Rubio）领导的国务院是美国的外交机构，在全球设有数百座大使馆、领事馆与驻外使团。
-
-国家广播公司新闻网报导，这套遭入侵的中央财务系统（centralized financial hub），供派驻海外的美国人员用来向当地厂商支付学费、房租及其他日常开销。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-> 原文出處：[美国务院证实遭骇客入侵　积极修补漏洞强化资安](https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e5%8a%a1%e9%99%a2%e8%af%81%e5%ae%9e%e9%81%ad%e9%aa%87%e5%ae%a2%e5%85%a5%e4%be%b5%e3%80%80%e7%a7%af%e6%9e%81%e4%bf%ae%e8%a1%a5%e6%bc%8f%e6%b4%9e%e5%bc%ba%e5%8c%96%e8%b5%84%e5%ae%89/92503939)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 纳瓦荷族密码通讯员贝盖辞世　享寿约101岁
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92503912.jpg%3Fver%3Ddb386028&q=75)
-
-（法新社洛杉矶7日电） 「纽约时报」（The New York Times）今天报导，二次世界大战纳瓦荷族密码通讯员仅存成员之一贝盖（Thomas Begay）6日在新墨西哥州家中辞世，享寿约101岁。
-
-贝盖的确切出生日期并无纪录。他是数百名在美国陆战队担任密码通讯员的纳瓦荷族人之一，随着美军进逼日本帝国，在太平洋战区各部队之间传递并解读最高机密讯息。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-尽管美国原住民长期遭受歧视，1941年12月日本偷袭珍珠港、美国随后投入二次大战后，美军很快便发现他们能派上用场。
-
-纳瓦荷语是一种没有文字的声调语言，仅与其他美洲原住民族语言有亲缘关系。由于语言复杂、使用者相对稀少，纳瓦荷语被用来编制敌军难以破解的密码。
-
-尽管纳瓦荷语是1940年代使用最普遍的美洲原住民族语言之一，族人以外却鲜少有人会说，因此陆战队招募29名精通纳瓦荷语的人员，以这种语言设计密码。
-
-密码通讯小组随后跟随各部队分赴太平洋各地，让美军得以舍弃笨重的加密设备，改由熟记密码的无线电通讯员两人一组执行任务。
-
-1942年至1945年间，美国陆战队发动的每一场重大战役都有纳瓦荷族密码通讯员参与，包括进攻瓜达卡纳岛（Guadalcanal）、塔拉瓦（Tarawa）及硫磺岛。
-
-曾参与攻占硫磺岛行动的陆战队第5师通信官康诺尔（Howard Connor）表示，战役最初两天，他麾下6名密码通讯员日夜不停工作，收发超过800则讯息，全都正确无误。
-
-根据美国海军历史与遗产司令部（Naval History and Heritage Command）的资料，他说：「若没有纳瓦荷族人，陆战队绝不可能攻下硫磺岛。」
-
-纳瓦荷语密码通讯计画在1960年代解密后，曾在硫磺岛作战的贝盖与其他成员获誉为英雄。
-
-贝盖于2001年获颁国会银质奖章，并曾在白宫先后接受欧巴马（Barack Obama）及川普（Donald Trump）两位总统的表扬。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[纳瓦荷族密码通讯员贝盖辞世　享寿约101岁](https://www.swissinfo.ch/chi/%e7%ba%b3%e7%93%a6%e8%8d%b7%e6%97%8f%e5%af%86%e7%a0%81%e9%80%9a%e8%ae%af%e5%91%98%e8%b4%9d%e7%9b%96%e8%be%9e%e4%b8%96%e3%80%80%e4%ba%ab%e5%af%bf%e7%ba%a6101%e5%b2%81/92503925)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ## 澳洲提告4名中资稀土投资人 疑违反外国投资法
 
 *2026-12-08*
@@ -688,8 +96,6 @@
 
 瓦德福（Johann Wadephul）在与中国外长及其他官员会谈后告诉媒体记者：「俄罗斯能否继续这场战争，中国具有影响力，因此中国必须向普丁（Vladimir Putin）表明清楚，他的这场非法侵略战争不会得逞。」
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 瓦德福进一步直言：「若有人支持普丁的行动，又宣称立场中立，会令人非常难以相信。」
 
 至于和俄罗斯的和谈前景，瓦德福表示：「过去几天普丁展现我们再熟悉不过的模式：设法回避谈判，并一再提出新要求。他并不想认真谈判。」
@@ -720,8 +126,6 @@
 
 泽伦斯基在伦敦举行的「克里米亚平台」（Crimea Platform）会议上指出：「只要对侵略者施压，美国就能停止这场战争。」
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 他并警告，与俄罗斯总统普丁（Vladimir Putin）靠拢的政治人物「正在失去公众信任，也正在输掉选举」。
 
 泽伦斯基昨天抵达英国访问，寻求「深化」与伦敦的合作，预计今天与英国首相柏南（Andy Burnham）会晤。?
@@ -747,8 +151,6 @@
 （法新社耶路撒冷7日电） 有望成为以色列新总理的艾森科特领导的正直党今天表示，艾森科特对攻击伊朗持开放态度，驳斥他藉由推进组阁、试图阻挠以色列对伊朗采取新一波军事行动。
 
 艾森科特（Gadi Eisenkot）昨天宣布，他已取得足够支持，可将新政府名单提交国会，以取代长期执政的总理尼坦雅胡（Benjamin Netanyahu）。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 早在以色列10月27日举行国会选举之前，尼坦雅胡便不断扬言将再次打击伊朗。选后尼坦雅胡领导的右翼阵营猛烈抨击艾森科特可能仰赖以色列国会中阿拉伯少数族裔议员的票数，来成功组阁执政。
 
@@ -824,8 +226,6 @@
 
 地方长老穆罕默德（Adan Mohamed）表示：「从昨天至今，已在市郊发现约20具遗体。」
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 地方民兵指挥官莫阿里姆（Ibrahim Moalim）表示，战斗「仍在持续」，并说他们已「折损超过10名士兵」。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
@@ -849,8 +249,6 @@
 （法新社安卡拉7日电） 非洲联盟（African Union）一名官员今天告诉法新社，每5年举行一次、原订本周在利比亚的黎波里（Tripoli）登场的土耳其与非洲峰会已延期。
 
 非洲联盟执行委员会资深新闻官卡拉尔（Gamal Eldin Ahmed A. Karrar）表示：「伙伴关系峰会已延期，何时举行另行通知。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 这项消息公布前不到两周，土耳其总统艾尔段（Recep Tayyip Erdogan）才在首都安卡拉（Ankara）会见利比亚东部军事领袖哈夫塔（Khalifa Haftar）。
 
@@ -881,8 +279,6 @@
 （法新社吉隆坡7日电） 马来西亚今天证实，已重启MH370失踪客机搜寻行动，为解开这起逾十年的航空谜团带来新希望。
 
 马来西亚交通部在声明中表示，深海搜寻船Armada 86-05将在南印度洋一处被评估为「最有可能寻获飞机」的海域展开搜寻。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 过去的搜寻行动均无所获，但自这架客机2014年3月8日从吉隆坡（Kuala Lumpur）飞往北京途中从雷达萤幕上消失以来，机上239人的家属始终要求查明真相。
 
@@ -966,8 +362,6 @@
 
 此内容发布于 2026年10月27日 黑色素瘤临床试验取得积极结果，让根据每位患者肿瘤特征定制的疫苗更显前景。然而，仅过了几天，罗氏参与研发的一款疫苗就遭遇挫折。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
@@ -995,8 +389,6 @@
 （法新社纳比雷7日电） 印尼军方发布声明表示，正从印尼最东端的巴布亚（Papua）地区撤离数以百计平民。撤离原因为上周发生的暴动造成64人死亡，外界担心当地民众恐遭报复攻击。
 
 印尼国军（TNI）宣布，已将共806名「难民」从巴布亚中部高地的瓦梅纳镇（Wamena），撤往巴布亚省滨海首府查亚普拉（Jayapura）。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 其他人则被送往苏拉威西岛（Sulawesi）锡江（Makassar）等城市，以及比亚克岛（Biak）。
 
@@ -1033,8 +425,6 @@
 （法新社加拿大纽马克特7日电） 加拿大民众支持总理卡尼（Mark Carney）寻求海外贸易协议，以因应美国关税冲击，但对加拿大锡克社群而言，卡尼向印度示好无异于再揭锡克社群伤疤，带来痛楚。
 
 印度总理莫迪（Narendra Modi）本周访问加拿大，预料将签署扩大双边经济关系的协议。与此同时，莫迪政府否认曾策划在加拿大境内恐吓及暴力对待锡克社运人士，包括涉及一起谋杀案。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 世界锡克组织（World Sikh Organization）成员辛赫（Balpreet Singh）在多伦多以北的纽马克特（Newmarket）接受法新社访问时指出，卡尼邀请莫迪访问加拿大令人不安。纽马克特是加拿大锡克社群数十年来蓬勃发展的郊区社区之一。
 
@@ -1136,8 +526,6 @@
 
 根据报导，警方车队护送巴士进入马来西亚西部的红土坎海军基地（Lumut naval base），这批移民今天稍晚预计将在此处登上缅甸海军船舰。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 马来西亚首相安华（Anwar Ibrahim）上个月宣布，将把超过6500名移民遣送回缅甸。
 
 马来西亚资深移民官员周末强调，最新一批约1450名缅甸移民中，不包含难民或寻求庇护者。这批移民将搭乘3艘缅甸海军船舰返回缅甸。
@@ -1169,8 +557,6 @@
 （法新社拉尔莫巴登6日电） 耶诞节将至，法国一名警察乘船拿着双筒望远镜巡视海岸线沿线的生蚝养殖场，同时也有直升机在海域上空盘旋搜寻，严防宵小偷窃贝类海产。
 
 生蚝养殖户欧布瑞（Pierre-Henri Aubry）表示，很高兴布列塔尼（Brittany）警方在节庆前加强监控，确保他能顺利将海鲜出货给巴黎的顾客。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 他在沿海村庄拉尔莫巴登（Larmor-Baden）接受法新社访问时说：「我可承担不起耶诞节出任何差错。」这波节庆旺季占了他全年营业额近20%。
 
@@ -1258,8 +644,6 @@
 
 泽伦斯基在伦敦西北方的布莱兹诺顿（Brize Norton）皇家空军（RAF）基地降落后，在停机坪上受到英国国防大臣斯特里廷（Wes Streeting）及其他英国高层官员迎接。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 这位乌克兰领袖在脸书贴文中表示：「我们正致力强化合作，并准备做出非常重要的决策。」
 
 他说，他也会与「在这里与英国、加拿大和美国进行第一阶段联合飞行训练」的乌克兰飞官会面。
@@ -1301,8 +685,6 @@
 （法新社巴黎6日电） 巴黎市长葛瑞格华今天表示，将以40年前遭警察殴打致死的阿尔及利亚裔学生乌塞金命名一条大道。
 
 1986年12月6日晚间，乌塞金（Malik Oussekine）在巴黎拉丁区（Latin Quarter）听完爵士音乐会后返家，途中遭2名骑机车的警察追赶并殴打，警方显然误以为他是附近学生抗议活动的示威者。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 这名22岁青年遇害后，法国陷入数周动荡，他也成为法国警察暴力对待少数族裔的象徵。
 
@@ -1362,8 +744,6 @@
 
 澳洲数十年来为遏阻人口走私，将搭船前来寻求庇护者送往诺鲁，由诺鲁处理庇护申请并向诺鲁支付相关费用。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 然而，首批中国船民抵达诺鲁的时间点，恰好是北京2024年与诺鲁建交的时候，这是中国扩大太平洋影响力布局的一环。
 
 北京军方今年7月朝太平洋试射1枚洲际弹道飞弹，太平洋岛国领袖群起抗议，诺鲁却是唯一持不同意见的岛国，凸显诺鲁不愿得罪中国的立场。
@@ -1410,8 +790,6 @@
 
 此前，加州官员曾因约翰韦恩（John Wayne）的白人至上主义观点，决定将他的名字从一座机场名称中移除。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 川普4日说：「有人喜欢那个主意吗？我不喜欢。我喜欢约翰韦恩。我不认识他，也从没见过他。我喜欢他。他是个真汉子。」
 
 这位共和党籍总统签署命令，将洛杉矶以东的圣伯纳地诺国家森林（San Bernardino National Forest）更名为约翰韦恩国家森林（John Wayne National Forest），签署时约翰韦恩的家属也一同站上台见证。
@@ -1448,8 +826,6 @@
 
 这起空袭是美军针对其所称涉及走私毒品船只发动的一系列打击行动之一，人权团体与法律专家表示，这类攻击可能构成法外处决。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 美军南方司令部（US Southern Command）表示，这艘「高速快艇」当时正「沿着已知的毒品走私路线航行」，「经证实的情报显示」，这艘船只与毒品走私有关。
 
 如同先前宣布的消息，美军南方司令部还附上一段黑白影片，显示这艘船只在疑似遭一枚投射物击中后爆炸。这艘船只在爆炸前似乎没有在移动。
@@ -1477,8 +853,6 @@
 （法新社甘比亚班竹6日电） 西非国家甘比亚选举委员会宣布，总统巴罗今天以39%的得票率赢得第3个任期，获得新的民意授权，在执政10年后继续掌权。
 
 独立选举委员会（Independent Electoral Commission）主席柯里（Joseph Colley）在这场7人角逐的选举结束后告诉记者：「本人在此宣布，巴罗（Adama Barrow）正式当选甘比亚共和国总统。」
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 失业、移民、贪腐及总统任期限制等都是影响选民投票意向的议题。
 
@@ -1563,3 +937,257 @@
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 > 原文出處：[法国青少年吁政府修法　年满16岁即享投票权](https://www.swissinfo.ch/chi/%e6%b3%95%e5%9b%bd%e9%9d%92%e5%b0%91%e5%b9%b4%e5%90%81%e6%94%bf%e5%ba%9c%e4%bf%ae%e6%b3%95%e3%80%80%e5%b9%b4%e6%bb%a116%e5%b2%81%e5%8d%b3%e4%ba%ab%e6%8a%95%e7%a5%a8%e6%9d%83/92496014)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 教宗良十四世吁援助加萨水患灾民　重申实现乌克兰和平
+
+*2026-12-06*
+
+教宗良十四世吁援助加萨水患灾民 重申实现乌克兰和平
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92495373.jpg%3Fver%3Dfcd149c3&q=75)
+
+（法新社梵蒂冈市6日电） 罗马天主教教宗良十四世（Pope Leo XIV）今天呼吁，应紧急向加萨流离失所的平民提供人道援助，当地民众正面临豪雨及洪水。他也再次呼吁在乌克兰实现和平。
+
+法新社报导，教宗在圣伯多禄广场（St. Peter’s Square）诵读完三钟经（Angelus Prayer）表示：「加萨走廊再度遭洪水侵袭，当地平民本已处于极度匮乏。我向许多流离失所者致上关怀，并呼吁各方提供适当且紧急的人道援助。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+教宗说，与此同时，近日在乌克兰，「许多人在从事日常活动时遭到攻击」，「无论基于什么理由，都不能合理化针对平民的暴力与攻击」。
+
+他还说：「我再次明确呼吁终止这场冲突。国际人道法必须受到尊重，平民也必须获得保障。」
+
+良十四世为首位美国籍教宗，一再呼吁结束乌克兰战争，同时表达对加萨平民的声援。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[教宗良十四世吁援助加萨水患灾民　重申实现乌克兰和平](https://www.swissinfo.ch/chi/%e6%95%99%e5%ae%97%e8%89%af%e5%8d%81%e5%9b%9b%e4%b8%96%e5%90%81%e6%8f%b4%e5%8a%a9%e5%8a%a0%e8%90%a8%e6%b0%b4%e6%82%a3%e7%81%be%e6%b0%91%e3%80%80%e9%87%8d%e7%94%b3%e5%ae%9e%e7%8e%b0%e4%b9%8c%e5%85%8b%e5%85%b0%e5%92%8c%e5%b9%b3/92495386)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 以色列：哈玛斯武装部门首脑遭击毙
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494886.jpg%3Fver%3Dc9c799a9&q=75)
+
+（法新社耶路撒冷6日电） 以色列总理今天表示，以军夜间空袭加萨，击毙哈玛斯（Hamas）武装部门首脑斯贝。
+
+法新社报导，以色列总理办公室指出，斯贝（Nafez Sbeih）在这次攻击中丧生，他曾策划攻击「以色列平民及军人」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+斯贝是哈玛斯在加萨卡萨姆旅（Al-Qassam Brigades）的首脑。与哈玛斯关系密切的消息人士证实他已丧命。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[以色列：哈玛斯武装部门首脑遭击毙](https://www.swissinfo.ch/chi/%e4%bb%a5%e8%89%b2%e5%88%97%ef%bc%9a%e5%93%88%e7%8e%9b%e6%96%af%e6%ad%a6%e8%a3%85%e9%83%a8%e9%97%a8%e9%a6%96%e8%84%91%e9%81%ad%e5%87%bb%e6%af%99/92494899)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 巴基斯坦矿场遇袭　增至8死
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494500.jpg%3Fver%3D76d8a0ad&q=75)
+
+（法新社奎达市6日专电）巴基斯坦俾路支省（Balochistan）一矿场遇袭，酿成8死、14伤惨剧，针对巴基斯坦官方指称此事为「印度代理人」策画，印度外交部严正驳斥。
+
+巴基斯坦政府5日表示，加拿大巴瑞克矿业公司（Barrick Mining Corporation）营运的雷科迪克（Reko Diq）矿场遭武装分子袭击，有8人因此丧命，其中有3人非巴基斯坦人。
+
+巴基斯坦政府5日晚间进一步指出，巴国陆军特种部队的营救行动，成功救出超过1000名员工，而7名作案的恐怖分子全数遭到击毙。在这次袭击的消息传开后不久，分离主义团体俾路支解放阵线（Balochistan Liberation Front）便宣称犯案。
+
+印度人报（The Hindu）今天报导，巴基斯坦方面指控这次袭击的背后，是由长期与巴国关系紧张的印度所资助。
+
+今日印度（India Today）指出，俾路支数十年来饱受战乱之苦，当地叛军持续寻求脱离巴基斯坦独立，并控诉巴基斯坦军方犯下严重的侵犯人权罪行。
+
+雷科迪克与阿富汗、伊朗接壤，拥有大片未开发的铜金矿，因此受到西方国家、中东国家关注，这对经济状况欠佳的巴基斯坦来说，雷科迪克的铜金矿是振兴经济的一大关键。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[巴基斯坦矿场遇袭　增至8死](https://www.swissinfo.ch/chi/%e5%b7%b4%e5%9f%ba%e6%96%af%e5%9d%a6%e7%9f%bf%e5%9c%ba%e9%81%87%e8%a2%ad%e3%80%80%e5%a2%9e%e8%87%b38%e6%ad%bb/92494513)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 斯里兰卡扫荡网路诈骗　逮捕120人
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494361.jpg%3Fver%3D759978a5&q=75)
+
+（法新社可伦坡6日电） 斯里兰卡官员今天表示，警方根据中国当局提供的情报，突袭首都一处疑似网路诈骗中心，逮捕120名外籍人士，其中包括39名中国人、79名越南人及2名柬埔寨人。
+
+警方指出，一支协助当地调查人员打击跨国犯罪的中国团队提供情资后，警方于4日展开行动，「结果共有120名犯嫌因涉及电脑相关犯罪而遭逮捕」。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+警方透过声明表示，「斯里兰卡不是网路诈骗分子或国际网路犯罪网络的避风港」，当局将持续行动，保护民众免受网路诈骗及数位犯罪危害。
+
+斯里兰卡正加强与外国执法机关合作打击网路犯罪。该国警方上月与中方达成协议，以强化对网路诈骗行为的调查，同时亦向美国联邦调查局（FBI）寻求协助，以提升技术能力。
+
+当局表示，斯里兰卡相对宽松的签证规定及可靠的高速网路基础设施，吸引国际诈骗网络将据点转移至此。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[斯里兰卡扫荡网路诈骗　逮捕120人](https://www.swissinfo.ch/chi/%e6%96%af%e9%87%8c%e5%85%b0%e5%8d%a1%e6%89%ab%e8%8d%a1%e7%bd%91%e8%b7%af%e8%af%88%e9%aa%97%e3%80%80%e9%80%ae%e6%8d%95120%e4%ba%ba/92494374)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 中国高速公路隧道火烧车　酿26死
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494375.jpg%3Fver%3D1e6d7b68&q=75)
+
+（法新社北京5日电） 中国沈海高速公路福建省宁德市路段一处隧道今天凌晨发生火烧车，造成26人死亡。中共福建省委书记赵龙表示，这起事故「教训惨痛」，福建全省各级党政单位要深入开展安全隐患「大排查（清查）、大整治」，严密防范并坚决遏制重特大事故发生。
+
+中共福建省委机关报福建日报报导，赵龙当天在福州主持福建省「安全生产工作部署会」时说，全省各地、各部门须对照中央考核巡查组回馈的问题，全面系统清查、逐项整改，不放过任何漏洞隐患。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+赵龙表示，全省每个地方、部门、领域都要认真组织开展清查、精准整治，紧盯重点领域、重点地区、重点时段，突出对道路交通安全等领域重点问题查处力度。
+
+他还要求，全省各级党委政府要确实负起属地责任，坚决避免「看天吃饭、躺平摆烂」的消极心态和「头痛医头、脚痛医脚」的短视行为，各有关部门严格落实监管责任，「多检查勤督促、严追责严问责」，做到「守土有责、守土负责、守土尽责」。
+
+5日凌晨0时左右，沈海高速吉坑隧道内1辆大货车发生轮胎起火，产生大量浓烟，但驾驶却抛下后方的车斗自行驾驶车头离去。而车斗装载的大量塑胶制品冒出大火及浓烟，困住了后方的1辆大客车，导致车上乘客吸入大量浓烟，造成其中26人死亡。
+
+事发后，中国国务院安委会宣布对这起事故查处挂牌督办，福建省政府也成立事故调查组清查事故原因，至于上述的客车及货车司机等5人已被当地警方控制。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[中国高速公路隧道火烧车　酿26死](https://www.swissinfo.ch/chi/%e4%b8%ad%e5%9b%bd%e9%ab%98%e9%80%9f%e5%85%ac%e8%b7%af%e9%9a%a7%e9%81%93%e7%81%ab%e7%83%a7%e8%bd%a6%e3%80%80%e9%85%bf26%e6%ad%bb/92494388)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 南韩内政部长提名人失言惹议　在野党吁撤回提名
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494198.jpg%3Fver%3D149cda06&q=75)
+
+（法新社首尔6日电） 南韩内政部长提名人韩俊镐（Han Jun-ho）今天为过去形容新加坡是全球「最肮脏种族居住地」的言论道歉。
+
+法新社报导，现年52岁、曾任电视主播的国会议员韩俊镐获总统李在明（Lee Jae Myung）提名，将掌管负责公共安全及外籍居民支持政策的部会。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+南韩媒体4日报导，韩俊镐2011年接受韩国文化广播公司（MBC）旗下部落格访问时，曾发表涉及新加坡的争议言论。
+
+韩俊镐当时说，「新加坡住着华裔、马来裔和印度裔人士，是世界上最肮脏种族共同生活的国家，但那里却很干净，不是吗？」
+
+他还说，「其实新加坡人并没有那么聪明，在那里留学的韩国学生比较聪明」。他并表示，尽管自己认为新加坡面临一些发展障碍，他仍对这个岛国的经济成长状况感到好奇。
+
+韩俊镐今天向法新社发布简短声明称，「我为自己在那次访谈中欠缺思虑的言论道歉。」
+
+南韩在野党议员则呼吁李在明撤回提名，认为韩俊镐不适合出任内政部长。
+
+议员李俊锡（Lee Jun-seok）5日在脸书发文表示，内政部长要负责促进多元文化社会的凝聚力，「平等尊重所有人，是这项职务的基本要求」。
+
+他呼吁对撤回韩俊镐的提名，以「展现韩国坚守不容忍种族歧视的原则」。
+
+此外，韩俊镐的学经历也遭质疑，被指与相关资料有出入。
+
+韩俊镐将接受国会人事听证会审查，但无须国会批准，总统仍可任命他出任部长。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[南韩内政部长提名人失言惹议　在野党吁撤回提名](https://www.swissinfo.ch/chi/%e5%8d%97%e9%9f%a9%e5%86%85%e6%94%bf%e9%83%a8%e9%95%bf%e6%8f%90%e5%90%8d%e4%ba%ba%e5%a4%b1%e8%a8%80%e6%83%b9%e8%ae%ae%e3%80%80%e5%9c%a8%e9%87%8e%e5%85%9a%e5%90%81%e6%92%a4%e5%9b%9e%e6%8f%90%e5%90%8d/92494211)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 美军F-16坠毁飞官获救　伊朗称遭友军误击
+
+*2026-12-06*
+
+美军F-16坠毁飞官获救 伊朗称遭友军误击
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494183.jpg%3Fver%3D9fca307f&q=75)
+
+（法新社华盛顿5日电） 美国总统川普（Donald Trump）表示，一架美军F-16战机在伊朗附近失事后，飞行员已获救，目前「状况非常好」，但他尚不清楚战机失事原因。
+
+不过，伊朗军方指挥部表示，根据该国防空系统接获的资料，这架美军战机是遭另一架F-16友军误击而坠毁。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+伊朗伊斯兰革命卫队（Islamic Revolutionary Guard Corps）也宣称，已掳获一艘经其辨识为「海盗」（Corsair）的无人水面艇，并将其带回伊朗岸上，声称这艘艇是美军派来救援飞行员的。
+
+伊朗国营电视台在社群平台X发布影片，画面中一艘符合上述描述的船艇停在海滩上。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+> 原文出處：[美军F-16坠毁飞官获救　伊朗称遭友军误击](https://www.swissinfo.ch/chi/%e7%be%8e%e5%86%9bf-16%e5%9d%a0%e6%af%81%e9%a3%9e%e5%ae%98%e8%8e%b7%e6%95%91%e3%80%80%e4%bc%8a%e6%9c%97%e7%a7%b0%e9%81%ad%e5%8f%8b%e5%86%9b%e8%af%af%e5%87%bb/92494196)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 德州胡德堡枪击案凶嫌伏法　受害者家属到场见证
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92494169.jpg%3Fver%3D788d8dbe&q=75)
+
+（法新社胡德堡5日电） 美国陆军行刑队今天处决2009年德州胡德堡（Fort Hood）军事基地枪击案凶嫌哈山（Nidal Hasan），这是美军睽违60余年来首度执行死刑。
+
+法新社报导，哈山曾是陆军精神科医师，受到盖达组织（Al-Qaeda）启发，在胡德堡基地开枪扫射，造成13人死亡。胡德堡当时是美军部署至海外战区前的集结地点。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+美国陆军发布声明表示，56岁的哈山于美中部标准时间下午1时17分（格林威治时间19时17分）被宣告死亡。
+
+这起案件近期引发不少争议，起因是战争部长赫格塞斯（Pete Hegseth）史无前例地推动全程直播行刑过程，引发国内外反弹声浪，总统川普随后取消这项计画。
+
+川普今天表示，这次处决是为受害者「伸张正义」，并形容哈山是「凶残的杀人犯」。他在社群媒体发文指出，在他的领导下，「美国绝不会成为残杀、攻击无辜美国人的恐怖分子避风港」。
+
+哈山并未发表临终陈述。美国陆军表示，行刑现场有军方人员、法律代表、媒体，以及55名受害者和家属在场见证。
+
+曾遭哈山开枪击中7次的退役陆军中士隆斯福（Alonzo Lunsford）也出席见证。他表示，这让一切「有个了结，这是我能想到最贴切的说法」。另名曾中弹2次的受害者托克森（Kiara Torkelson）含泪表示，「正义已经伸张，这也为事件划下句点。」
+
+在接受处决前9天，哈山曾采取法律行动，试图阻止行刑，但美国最高法院2度拒绝暂缓执行，第2次裁定甚至是在行刑前不久。
+
+由于枪击案发生在军事基地，因此由军事司法体系审判并定罪。美军上一次执行死刑是在1961年，当时班奈特（John Bennett）因强暴及杀人未遂罪遭处绞刑。
+
+目前美国有5个州允许以行刑队执行死刑，但近期只有南卡罗来纳州实际采用，去年有3名死囚以此方式伏法。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[德州胡德堡枪击案凶嫌伏法　受害者家属到场见证](https://www.swissinfo.ch/chi/%e5%be%b7%e5%b7%9e%e8%83%a1%e5%be%b7%e5%a0%a1%e6%9e%aa%e5%87%bb%e6%a1%88%e5%87%b6%e5%ab%8c%e4%bc%8f%e6%b3%95%e3%80%80%e5%8f%97%e5%ae%b3%e8%80%85%e5%ae%b6%e5%b1%9e%e5%88%b0%e5%9c%ba%e8%a7%81%e8%af%81/92494182)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有

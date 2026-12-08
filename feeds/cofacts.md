@@ -1,3 +1,255 @@
+## 414 萬元，你覺得夠在花蓮安穩養老幾年？這筆鉅款竟然因為一場看似熱血的淨灘公益活動，全部進了詐騙集團的口袋。
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+414 萬元，你覺得夠在花蓮安穩養老幾年？這筆鉅款竟然因為一場看似熱血的淨灘公益活動，全部進了詐騙集團的口袋。
+
+這年頭，詐騙集團的劇本真的越來越像八點檔，連最神聖的公益場合，都成了他們尋找肥羊的選妃大會。
+
+日前，花蓮有一名 73 歲的陳姓婦人，在朋友的熱心介紹下，去參加了一場淨灘活動。
+
+老人家退休了，想說出門走走、做做善事，順便結交一些志同道合的新朋友，這原本是再正常不過的日常。
+
+誰能料到，這片沙灘上清理的不只是海廢垃圾，還隱藏著準備把她積蓄「清理」得一乾二淨的吸血鬼。
+
+在活動現場，大家挽起袖子撿垃圾，氣氛融洽又充滿正能量。陳婦也因此認識了一名熱情親切的女子。
+
+這名女子自稱與一家名為「華生株式會社」的投資事業有關。
+
+她沒有像傳統直銷那樣，一見面就拿著宣傳單逼人掏錢，而是先用一起做公益的善良形象，成功瓦解了老人家所有的戒心。
+
+等到雙方建立起「我們都是好人」的革命情感後，這名女子才開始不經意地聊起所謂的賺錢管道。
+
+她向陳婦推銷「醫療器材」與「幹細胞」等投資項目。
+
+這些專業名詞，對於一位 73 歲的長輩來說，聽起來既高端又充滿未來感。加上對方不斷保證能獲取高額報酬，陳婦徹底心動了。
+
+在女子的溫柔指導下，陳婦拿出手機，下載了一款名為「華生」的專屬投資 APP，正式踏入這個精心布置的陷阱。
+
+從今年 4 月 30 日開始，陳婦為了這個高科技大夢，陸陸續續掏出現金加碼。不知不覺間，累積投入的本金竟然高達 414 萬元。
+
+你以為詐騙集團拿到錢就會馬上人間蒸發嗎？錯了，現在的騙子比以前更有耐心，也更懂心理學。
+
+在投資期間，陳婦的 APP 帳面上不僅數字漂亮，詐騙集團還真的讓她成功領回了 63 萬元的「獲利」。
+
+這 63 萬，簡直是世界上最毒的誘餌。
+
+嚐到甜頭的陳婦，不僅沒有起疑，反而更加堅信這是一門穩賺不賠的好生意。
+
+她滿心以為自己遇到了財神爺，甚至可能還暗自慶幸當初有去參加那場淨灘活動，主動把更多的養老金投進去。
+
+直到不久前，這個完美的粉紅泡泡終於破裂。
+
+陳婦打開手機，發現「華生」APP 突然全面癱瘓。不僅系統顯示異常，所有的投資明細與獲利紀錄，竟然在一夕之間全部消失。💸
+
+她急得像熱鍋上的螞蟻，趕緊去聯絡那位一起撿垃圾的「好朋友」。
+
+但對方一改之前的熱絡，隨便敷衍了事，根本不給出具體交代，最後甚至求助無門。
+
+直到這刻，陳婦才驚覺自己深陷騙局，趕緊衝去派出所報案。但那 414 萬的真金白銀，早就不知道被洗去哪個無名帳戶了。
+
+這則新聞真的讓人看得很無奈。
+
+以前我們教長輩防陌生來電、防網路交友，現在竟然連親自見面、一起揮汗做公益的「好心人」，都可能是詐騙集團派來的暗樁。
+
+用 63 萬的蠅頭小利，釣走人家 414 萬的棺材本。這些騙子披著善良的皮，做著最沒天良的事，到底是把台灣的信任社會糟蹋到什麼地步才甘心？
+
+> 原文出處：[414 萬元，你覺得夠在花蓮安穩養老幾年？這筆鉅款竟然因為一場看似熱血的淨灘公益活動，全部進了詐騙集團的口袋。](https://cofacts.tw/article/2gs8vkhm1vlot)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.tiktok.com/t/ZS954LwsPVq47-a9Xxq/
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.tiktok.com/t/ZS954LwsPVq47-a9Xxq/
+
+> 原文出處：[https://www.tiktok.com/t/ZS954LwsPVq47-a9Xxq/](https://cofacts.tw/article/2bsg14mn59dqm)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 9:42
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+9:42
+
+thuhong13011989@
+
+gmail.com
+
+電子郵件 5
+
+thuhong13011989@gmail.com
+
+新增聯絡人
+
+加入現有的聯絡人
+
+隱藏提示
+
+傳送讀取回條
+
+分享專注模式狀態
+
+封鎖聯絡人
+
+624
+
+開啟聯絡人密鑰驗證
+
+所有iMessage對話會安全地使用端對端加密,對話在裝
+
+> 原文出處：[9:42](https://cofacts.tw/article/IznmVaIBEY7yIwhpoXFv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 9:42
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+9:42
+
+491
+
+624
+
+thuhong13011989...》
+
+【A Apple 帳號安全警示 ▲】
+
+帳號異常。偵測到不正常購買
+
+行為。
+
+2026/12/8 提交之 Apple 禮品
+
+卡訂單被系統攔截,交易未能
+
+成功。
+
+項目:Nintendo eShop 禮物卡
+
+3000元(30張)。
+
+總計金額:NT$90,000。
+
+狀態:等待付款。
+
+交易與消費習慣不符。登入裝置
+
+異常。為防止鎖定ID並保護帳號
+
+安全,請於2026/12/8 23:59 前
+
+聯絡 Apple 支援中心客服。
+
+本人正常購買者,請勿手動嘗
+
+試付款。系統將自動扣款於名
+
+下所有「信用卡/簽帳金融卡」
+
+並寄出。
+
+未授權此交易者,ID帳號密碼可
+
+能外洩。請立即聯絡 Apple 支援
+
+中心 Line:https://line.me/ti/p/
+
+-@507wnebb
+
+支援中心 Line ID:@507wnebb
+
+若未預期收到來自未知寄件人的此訊息,其可能為垃圾訊息。
+
++
+
+iMessage
+
+回報垃圾訊息
+
+> 原文出處：[9:42](https://cofacts.tw/article/ITnmVaIBEY7yIwhpmXGD)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/BZKrQVoH6yU?si=aBx43lsqv7oxqoKZ
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/BZKrQVoH6yU?si=aBx43lsqv7oxqoKZ
+
+> 原文出處：[https://youtube.com/shorts/BZKrQVoH6yU?si=aBx43lsqv7oxqoKZ](https://cofacts.tw/article/1yfpgnqow4owu)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/ZEL1RHw2PNM?si=P1E1KaYN4J_8GzWy
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/ZEL1RHw2PNM?si=P1E1KaYN4J_8GzWy
+
+> 原文出處：[https://youtube.com/shorts/ZEL1RHw2PNM?si=P1E1KaYN4J_8GzWy](https://cofacts.tw/article/36qgu56nk6fun)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## 您好，依您目前的需求，為您試算以下貸款方案：
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+您好，依您目前的需求，為您試算以下貸款方案：
+
+貸款金額：新臺幣 120 萬元
+
+貸款期間：10 年（共 120 期）
+
+還款方式：本利平均攤還
+
+每月應繳金額：約新臺幣 11,754 元。
+
+再請您協助確認每月還款金額是否符合您的財務規劃及還款能力。
+
+本方案綁約期間為 3 年，相關提前清償規定如下：
+
+綁約期間 3 年內提前清償，將依約收取貸款本金 0.5%～1% 之違約金。
+
+綁約期滿 3 年後提前清償，則免收提前清償違約金。
+
+> 原文出處：[您好，依您目前的需求，為您試算以下貸款方案：](https://cofacts.tw/article/kjy7a7udvp0y)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/v/19poDWqHZY/
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/19poDWqHZY/
+
+> 原文出處：[https://www.facebook.com/share/v/19poDWqHZY/](https://cofacts.tw/article/3qoxx5eg08kt0)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/IQBlJxHH-2A?si=DPnnUiNuMQpa2Xqs
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/IQBlJxHH-2A?si=DPnnUiNuMQpa2Xqs
+
+> 原文出處：[https://youtube.com/shorts/IQBlJxHH-2A?si=DPnnUiNuMQpa2Xqs](https://cofacts.tw/article/3f4dsrcwl1rki)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://www.facebook.com/share/r/1CoGDhya1G/?mibextid=wwXIfr
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1CoGDhya1G/?mibextid=wwXIfr
+
+> 原文出處：[https://www.facebook.com/share/r/1CoGDhya1G/?mibextid=wwXIfr](https://cofacts.tw/article/392qkxal5sudg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## ❤️♻️ 第三波愛心募集｜讓二手袋子，成為尼泊爾家庭的守護！
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1083,227 +1335,3 @@ LINE視訊功能竟可能成為詐騙集團的監控工具！警方提醒，近�
 https://share.google/KJzq1V27t2lBNth4m
 
 > 原文出處：[https://share.google/KJzq1V27t2lBNth4m](https://cofacts.tw/article/o4jiz1wefd0q)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 🦵老人養生，最怕跌倒。民間有「一摔減三壽」之說。96歲高齡的投資界傳奇人物沃倫·巴菲特於12月1日安詳離世，伯克希爾·哈撒韋公司宣布消息時未公布具體死因。巴菲特…
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-🦵老人養生，最怕跌倒。民間有「一摔減三壽」之說。96歲高齡的投資界傳奇人物沃倫·巴菲特於12月1日安詳離世，伯克希爾·哈撒韋公司宣布消息時未公布具體死因。巴菲特在離世前數月曾因跌倒導致腿部骨折，之後只能坐輪椅，且始終未完全康復。——完整報導見留言👇
-
-> 原文出處：[🦵老人養生，最怕跌倒。民間有「一摔減三壽」之說。96歲高齡的投資界傳奇人物沃倫·巴菲特於12月1日安詳離世，伯克希爾·哈撒韋公司宣布消息時未公布具體死因。巴菲特…](https://cofacts.tw/article/o02t9bmps7yr)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 大家滑手機的時候
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-大家滑手機的時候
-
-記得花 10 秒鐘去檢查一下 LINE 的
-
-最新設定喔！⚠️
-
-這個預設好像是直接開啟的
-
-如果沒有自己手動關掉，就等於默許授權了🥲
-
-所以想趕快來提醒大家～
-
-只要跟著這兩步檢查一下就好：
-
-📍1. LINE「設定」＞「相簿」＞關閉「同意提供相簿項目資訊」
-
-📍2. LINE「設定」＞「隱私設定」＞「提供使用資料」＞關閉「聊天室資訊」
-
-因為我們平常上傳的照片、影片
-
-甚至連拍攝的時間跟地點
-
-都可能會被系統蒐集
-
-甚至分享給相關企業或合作廠商。
-
-特別是手機相簿裡
-
-有存身分證、護照、重要文件，或是滿滿寶貝與家人生活照的朋友，真的要多留意一點！
-
-我已經先去把這兩個選項都關掉了
-
-自己的生活紀錄和隱私，還是自己把關最安心 ❤️ 快順手轉傳給另一半跟好朋友，
-
-提醒大家一起檢查吧！
-
-> 原文出處：[大家滑手機的時候](https://cofacts.tw/article/169oc51bwtz0e)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## CBS News:
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-CBS News:
-
-Inside Nvidia's "secret agreement" with Beijing, hidden from the U.S. until last week
-
-By Updated on: December 7, 2026 / 8:33 PM EST
-
-Nvidia made a "secret agreement" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S. export controls and buy thousands of its chips, Chinese corporate and government filings show.
-
-The giant U.S. chipmaker didn't tell investors about the agreement until more than three years later — and still hasn't disclosed everything — including that the deal contained a guarantee that Nvidia would promise "not to onshore critical technology to the United States" from a firm in Israel that Nvidia had bought.
-
-Under questioning from Congress last week, Nvidia's chief counsel Tim Teter acknowledged that Nvidia entered into what Rep. John Moolenaar, a Michigan Republican, called a "secret agreement" with Beijing, according to a readout of his testimony. That summary revealed the deal for the firm in Israel.
-
-The cryptic disclosure left Congressional investigators with more questions than answers.
-
-"He was unable to give straight answers about NVIDIA's export control compliance," Moolenaar, who chairs the House Select Committee on China, said of Teter in a statement.
-
-Nvidia, the Chinese government and the Chinese companies involved did not respond to requests for comment.
-
-Over the past week, CBS News has interviewed trade experts, law enforcement sources and reviewed Chinese corporate and government filings seeking answers about Nvidia's allegedly covert deal relating to the Israeli firm.
-
-Those documents reveal that the story began in 2020, when its CEO Jensen Huang first sought to acquire the Israeli firm and its high-speed networking technology, which he believed would be highly valuable to Nvidia.
-
-The Israeli firm, Mellanox, did hundreds of millions of dollars of business in China, so the acquisition fell under the purview of the Chinese anti-monopoly regulator.
-
-In order to get the purchase approved, Nvidia entered a "legally binding" pact with the Chinese regulator to "keep supplying Nvidia GPU accelerators" to "the Chinese market."
-
-The decision to ink the deal with China wasn't unprecedented – other U.S. companies have made similar agreements with the Chinese, and the U.S. government rarely gets involved when they do. What made this deal unique, trade experts said at the time, was that two of the agreement's seven clauses were kept "confidential" by the Chinese regulator.
-
-One of those secret clauses, revealed by the Nvidia chief counsel on Wednesday, was a promise by the chipmaker never to bring the Israeli firm's world-leading technology to America – an apparent attempt by the Chinese government to prevent Nvidia from sharing its benefits with the U.S.. Nvidia agreed.
-
-In last week's interview, Teter told lawmakers that Chinese regulators insisted Nvidia "maintain the business of Mellanox, kind of the way it was," without reducing staffing in Israel or moving the company's operations to the United States.
-
-"[We] inferred a concern that if we move Mellanox to the U.S., then all of a sudden Mellanox would be controlled by the U.S. and they couldn't access whatever they were accessing from Mellanox before," Teter said, according to a transcript released Monday.
-
-Teter described it as a "weird provision" that "made no sense." But he said it was an "easy" thing for Nvidia to agree to because the company was planning to maintain Mellanox's presence in Israel anyways.
-
-"They were basically asking us to do something that we wanted to do," he said.
-
-The acquisition was ultimately approved by the Chinese government, and Nvidia started legally selling products enhanced with its new Israeli subsidiary's super-fast networking technology, into China.
-
-Shenzhen corporate filings show the pact did not help Chinese government-controlled firms get their hands on Nvidia's highly sensitive chips that were banned in China. Instead, the Chinese companies were able to take the chipmaker's less powerful chips and boost them with Mellanox technology, speeding up their AI projects and sidestepping U.S. export controls.
-
-Subsequently those chips – known as H800s – were blocked for sale to China by the U.S. That put Nvidia in a bind: comply with U.S. restrictions , or follow through on its promises to China, trade experts told CBS News.
-
-In a week when almost the entire U.S. political establishment has been focused on Nvidia's relationship with China, the revelations go to the heart of allegations from lawmakers and critics that the chipmaking giant compromised America's national security. Allegations the company denies.
-
-"It is perverse for American companies to quietly accept Beijing's demands while loudly attacking U.S. restrictions designed to protect national security," former National Security Council official David Feith, a U.S.-China relations and technology expert, told CBS News. "The Nvidia-Mellanox revelations should prompt greater scrutiny of what American companies promise Chinese regulators behind closed doors."
-
-How China benefited
-
-Nvidia's $6.9 billion purchase of the Israeli computer networking company Mellanox in 2020 made sense on the face of it, Feith said. The chipmaker saw Mellanox as a kind of force multiplier. The Mellanox network technology allows large numbers of Nvidia chip-powered servers to work together at high speeds. Huang called Mellanox "the most advanced high-performance computing networking company in the world," at a 2023 event.
-
-Since 2022, U.S. export restrictions only allowed lower-powered, slower servers to be sold to China – part of protections aimed at keeping America ahead in the artificial intelligence race. But using Mellanox's technology, Chinese companies were able to daisy-chain together weaker, slower servers to create more powerful computing systems to train advanced Chinese AI models, a development that American export controls were intended to limit.
-
-And it worked. DeepSeek, China's version of ChatGPT, which was released in Dec. 2024 as a rival to U.S. artificial intelligence models, said in a technical report that it was created using lower-grade Nvidia chips networked with super-fast Mellanox technology.
-
-Beijing regulators had a say in Nvidia's purchase of Mellanox because the Israeli firm was already doing substantial business with China ($372 million of its $1.3 billion revenue in 2019 according to filings).
-
-China's State Administration for Market Regulation imposed seven conditions on Nvidia to allow the acquisition, including an agreement to keep supplying China with Nvidia chips, Mellanox networking hardware, and other material.
-
-The Beijing regulators published those obligations in 2020, saying they were "legally binding on both parties," but kept the last two conditions "confidential."
-
-At the time, partners at the London and Washington, D.C. offices of law firm Akin Gump, including former senior Commerce enforcement official Kevin Wolf, remarked that it was the first decision by the regulator ever published with redactions, adding that the secrecy may be "for national security reasons."
-
-One of those redacted promises Nvidia made to Beijing was a "secret agreement … not to onshore critical technology to the United States," according to a description of what Teter told Congress in his testimony on Wednesday.
-
-That meant Nvidia promised China that it would not move the production of Mellanox products from Israel to the U.S., where Americans could exert control over the technology reaching China, trade experts said.
-
-"If there is a deal with the Chinese government that gives them leverage over Nvidia, that is a national security problem for the United States," said Chris McGuire, a member of the Council on Foreign Relations and former Director for Technology and National Security at the National Security Council. "They should not be cutting those deals."
-
-In the years following the acquisition, Nvidia was torn between the pact it made with Beijing to "keep supplying Nvidia GPU accelerators" and its obligation under U.S. law to comply with "applicable U.S. export controls," according to its own filings.
-
-All the while, evidence shows that Chinese state-controlled companies continued to benefit.
-
-For instance, Hangjin Technology, a Chinese company controlled by the Wuhan local government, signed a non-binding five-year agreement in 2024 to use the "latest generation" Nvidia chips connected with Mellanox technology, according to a Chinese public filing.
-
-Another company called Greattown, majority-owned by a Chinese state-owned fund, set up a cluster of an estimated 1,000 Nvidia H800 chips linked by an "Nvidia/Mellanox high-speed training network" in May 2024, its public filing said.
-
-The U.S. had banned sales of H800 chips to China the previous year.
-
-It is unclear whether the chips were newly purchased, potentially violating U.S. law, or bought before the ban came into force. Nvidia says it always complied with export regulations.
-
-But the project was an example of the kind of sophisticated computing power that could be harnessed from less advanced chips using Mellanox's fast networking technology.
-
-Hundreds more H800 chips were set up in Shanghai servers using Mellanox technology in November 2023, according to a Chinese corporate filing. That deal, worth at least $18 million, was signed in September 2023 and delivered just after the H800 ban took effect in November 2023, the filing said.
-
-The filings do not say how or when the chips were originally sold into China, which would determine whether the sale was legal.
-
-The servers containing those chips were run by Shanghai Century Litong Data Services, one of the companies in the network of firms connected to Alice Huang – the woman with whom Nvidia's chief had an affair – and her family, according to a Bloomberg report.
-
-The man Alice introduced to acquaintances as her husband, Kang Wei, had a private equity firm that was an early investor in Century Litong's parent company, Reuters r
-
-> 原文出處：[CBS News:](https://cofacts.tw/article/13n0pb83j8zhg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1LArT8Prtk/
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1LArT8Prtk/
-
-> 原文出處：[https://www.facebook.com/share/v/1LArT8Prtk/](https://cofacts.tw/article/2dnaevsvrlpfy)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/v/1eUgXZDXsr/
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1eUgXZDXsr/
-
-> 原文出處：[https://www.facebook.com/share/v/1eUgXZDXsr/](https://cofacts.tw/article/2m0gmbdn30fvz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://news.tvbs.com.tw/local/4061706?utm_source=facebook&utm_medium=fbarticlep…
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://news.tvbs.com.tw/local/4061706?utm_source=facebook&utm_medium=fbarticlepic&fbclid=IwdGRzaAWEQMBleHRuA2FlbQIxMQBwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0KNq3nL9GwxUBrdrPf1hoYuHh69qprjI5p7Xi59cHXRkwxF_hfJLSZ7BEN8_aem_h8eNoaDS_5UI5v5SXO0PNQ
-
-> 原文出處：[https://news.tvbs.com.tw/local/4061706?utm_source=facebook&utm_medium=fbarticlep…](https://cofacts.tw/article/nuza1mnslah6)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/iu-KSm8J-a0?si=m1ZhETRxRZ1mzuzC
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/iu-KSm8J-a0?si=m1ZhETRxRZ1mzuzC
-
-> 原文出處：[https://youtube.com/shorts/iu-KSm8J-a0?si=m1ZhETRxRZ1mzuzC](https://cofacts.tw/article/2t3zsyvtpmtlt)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 親愛的保戶您好，三商美邦人壽已獲准於115年12月1日更名為玉山人壽，台端於本公司之既有權益不受影響，若有疑義，可至本公司官網查詢
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-親愛的保戶您好，三商美邦人壽已獲准於115年12月1日更名為玉山人壽，台端於本公司之既有權益不受影響，若有疑義，可至本公司官網查詢
-
-> 原文出處：[親愛的保戶您好，三商美邦人壽已獲准於115年12月1日更名為玉山人壽，台端於本公司之既有權益不受影響，若有疑義，可至本公司官網查詢](https://cofacts.tw/article/10mpnegkkih7r)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://youtube.com/shorts/9EfOXm5JoxQ?si=z0H20qGJZepXY45N
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/9EfOXm5JoxQ?si=z0H20qGJZepXY45N
-
-> 原文出處：[https://youtube.com/shorts/9EfOXm5JoxQ?si=z0H20qGJZepXY45N](https://cofacts.tw/article/12279ye84jtjp)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## https://www.facebook.com/share/r/1CmVtv9xPo/
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1CmVtv9xPo/
-
-> 原文出處：[https://www.facebook.com/share/r/1CmVtv9xPo/](https://cofacts.tw/article/1ul2b5lptgnti)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

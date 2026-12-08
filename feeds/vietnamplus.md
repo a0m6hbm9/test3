@@ -1,3 +1,35 @@
+## 第五届全球海外越南人大会开幕：凝聚侨胞力量 增强国家综合实力
+
+*2026-12-08*
+
+12月8日下午，越南外交部联合有关部门在河内举行第五届全球海外越南人大会开幕式。本届大会以“海外越南人社群为增强国家综合实力作出贡献”为主题，旨在汇聚侨胞智慧、人才和资源，助力国家发展。越共中央总书记、国家主席苏林出席大会并发表讲话。
+
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
+
+APEC 2027: 越南可成为组织区域合作议程的中等强国
+
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+
+> 原文出處：[第五届全球海外越南人大会开幕：凝聚侨胞力量 增强国家综合实力](https://zh.vietnamplus.vn/article-post272264.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 捷克总理安德烈·巴比什访问兴安省
+
+*2026-12-08*
+
+对越南进行正式访问期间，12月8日，捷克共和国总理安德烈·巴比什率高级代表团访问兴安省。兴安省人民委员会主席阮孟权及省人委会、各厅局领导与捷克代表团举行工作会谈。
+
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
+
+APEC 2027: 越南可成为组织区域合作议程的中等强国
+
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+
+> 原文出處：[捷克总理安德烈·巴比什访问兴安省](https://zh.vietnamplus.vn/article-post272258.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 新加坡国会议长谢健平访问北宁
 
 *2026-12-08*
@@ -14,35 +46,67 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 
 ---
-## 胡志明市拟于2027年继续实行免费公交政策
+## 为越南与塔吉克斯坦经济合作注入新动力
 
 *2026-12-08*
 
-自2027年1月1日至12月31日，凡乘坐全部运营线路均在胡志明市行政区划范围内的市内公交车的乘客，均可享受100%的票价补贴。
+塔吉克斯坦共和国总统埃莫马利·拉赫蒙在对越南进行正式访问期间，于12月8日下午在河内与越南大型代表性企业领导人举行座谈会。越共中央政治局委员、政府常务副总理范家足出席座谈会。
 
-![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
 
-嘉莱省全力筹备2027年APEC高官会议
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
 
-从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
 
-> 原文出處：[胡志明市拟于2027年继续实行免费公交政策](https://zh.vietnamplus.vn/article-post272256.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[为越南与塔吉克斯坦经济合作注入新动力](https://zh.vietnamplus.vn/article-post272280.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
-## 越南国会主席陈青敏和夫人开始对哈萨克斯坦共和国进行正式访问
+## 塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问
 
 *2026-12-08*
 
-当地时间12月8日中午，越南国会主席陈青敏和夫人阮氏清娥率领的越南高级代表团已抵达哈萨克斯坦首都阿斯塔纳努尔苏丹·纳扎尔巴耶夫国际机场，开始应哈萨克斯坦共和国库鲁尔泰（议会）议长艾别克·达杰拜的邀请对哈萨克斯坦共和国进行正式访问。
+12月8日上午，塔吉克斯坦共和国总统埃莫马利·拉赫蒙抵达河内，开始应越共中央总书记、国家主席苏林邀请，于12月8日至10日对越南进行正式访问。
 
-![越南驻哈萨克斯坦大使阮成黎。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8AhgEDWQe5SasHEhAx89_qP4h-NFsElGYY6Tal1rDUSuLNMhOKjqRDmkiI58N9k4waVKP1qoUPaR2ITLDS2nkjnTY0uwF4aefzg83EPz4cusS%2Fvnanet_potal-dai-su-nguyen-thanh-le-tra-loi-phong-van-8992628.jpg.avif&q=75)
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
 
-推动越哈议会合作，拓展同中亚地区互联互通
+APEC 2027: 越南可成为组织区域合作议程的中等强国
 
-在越南国会主席陈青敏及夫人应哈萨克斯坦议长艾别克·达德巴伊（Aibek Dadebay）邀请于12月8日至10日率越南高级代表团对哈萨克斯坦进行正式访问前夕，越南驻哈萨克斯坦大使阮成黎向越通社驻独联体（SNG）记者表示，此访彰显越南将发展同哈萨克斯坦关系视为越南对中亚地区外交政策中的首要优先。
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
-> 原文出處：[越南国会主席陈青敏和夫人开始对哈萨克斯坦共和国进行正式访问](https://zh.vietnamplus.vn/article-post272257.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问](https://zh.vietnamplus.vn/article-post272246.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 塔吉克斯坦总统埃莫马利·拉赫蒙将对越南进行正式访问
+
+*2026-12-04*
+
+应越共中央总书记、国家主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙将于2026年12月8日至10日对越南进行正式访问。
+
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
+
+APEC 2027: 越南可成为组织区域合作议程的中等强国
+
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+
+> 原文出處：[塔吉克斯坦总统埃莫马利·拉赫蒙将对越南进行正式访问](https://zh.vietnamplus.vn/article-post272115.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南政府总理黎明兴：充分发挥全球越南人的智慧、才华和创造力
+
+*2026-12-08*
+
+12月8日下午，越南政府总理黎明兴在政府驻地会见了回国出席第五届全球海外越南人大会的海外越南人代表。
+
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFDxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+
+> 原文出處：[越南政府总理黎明兴：充分发挥全球越南人的智慧、才华和创造力](https://zh.vietnamplus.vn/article-post272277.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -62,11 +126,27 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 
 ---
-## 第五届全球海外越南人大会开幕：凝聚侨胞力量 增强国家综合实力
+## 全球海外越南人大会：凝聚侨商力量 提升越南品牌影响力
 
 *2026-12-08*
 
-12月8日下午，越南外交部联合有关部门在河内举行第五届全球海外越南人大会开幕式。本届大会以“海外越南人社群为增强国家综合实力作出贡献”为主题，旨在汇聚侨胞智慧、人才和资源，助力国家发展。越共中央总书记、国家主席苏林出席大会并发表讲话。
+12月8日下午，越南外交部牵头，会同各部委和地方联合举办题为“海外越南人社群为增强国家综合实力作出贡献”的第五届全球海外越南人大会开幕式。
+
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
+
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
+
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
+
+> 原文出處：[全球海外越南人大会：凝聚侨商力量 提升越南品牌影响力](https://zh.vietnamplus.vn/article-post272279.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 全球海外越南人大会：发挥越南智慧，传播民族文化特色
+
+*2026-12-08*
+
+12月8日下午，题为“海外越南人社群为增强国家综合实力作出贡献”的第五届全球海外越南人大会在河内开幕。
 
 ![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
 
@@ -74,39 +154,7 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
-> 原文出處：[第五届全球海外越南人大会开幕：凝聚侨胞力量 增强国家综合实力](https://zh.vietnamplus.vn/article-post272264.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 全球海外越南人第五次会议：推动海外越南知识分子与国内科研需求有效对接
-
-*2026-12-07*
-
-全球海外越南人第五次会议将于2026年12月8日至10日举行，主题为“海外越南人社群为提升国家综合实力作出贡献”。
-
-![附图 第四届全球越南人大会。图片来源：Vietnam+。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FNZKylzS-zcQXynWO9yyT_F0UOxxJHt_ANlXXGvo4XedIiAbf_RNejOuWZnTB_pzZT9CUf-dW5Obkuqfk9pWnv_a7bAcCBLGZnlmKdG62JhY%2Fvnanet_hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-6.jpg.avif&q=75)
-
-第五届全球海外越南人会议：续写与祖国共同发展的新篇章
-
-以“海外越南人社群为增强国家综合实力作出贡献”为主题的第五届全球海外越南人会议预计于2026年12月在河内举行。越南外交部副部长黎氏秋姮在题为《携手续写越南发展新篇章》的文章中强调，应创新海外越南人工作思路和方式，从动员、团结凝聚转向携手同行、完善机制，推动海外同胞更加切实地参与国家建设和发展。
-
-> 原文出處：[全球海外越南人第五次会议：推动海外越南知识分子与国内科研需求有效对接](https://zh.vietnamplus.vn/article-post272179.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 捷克总理安德烈·巴比什访问兴安省
-
-*2026-12-08*
-
-对越南进行正式访问期间，12月8日，捷克共和国总理安德烈·巴比什率高级代表团访问兴安省。兴安省人民委员会主席阮孟权及省人委会、各厅局领导与捷克代表团举行工作会谈。
-
-![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
-
-APEC 2027: 越南可成为组织区域合作议程的中等强国
-
-中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
-
-> 原文出處：[捷克总理安德烈·巴比什访问兴安省](https://zh.vietnamplus.vn/article-post272258.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[全球海外越南人大会：发挥越南智慧，传播民族文化特色](https://zh.vietnamplus.vn/article-post272274.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -153,38 +201,6 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[加强越泰新闻合作 迈向可持续数字时代](https://zh.vietnamplus.vn/article-post272275.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 越南12岁杂技新秀在俄罗斯国际杂技节荣获金奖
-
-*2026-12-08*
-
-越南12岁杂技新秀阮裴嘉欣在俄罗斯联邦图拉市举行的第五届“世界的语言”（By the Language of the World）国际儿童和青少年杂技艺术节上表现出色，荣获金奖。
-
-![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
-
-国际合作在顺化遗产保护工作中发挥重要作用
-
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
-
-> 原文出處：[越南12岁杂技新秀在俄罗斯国际杂技节荣获金奖](https://zh.vietnamplus.vn/article-post272273.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 推动越卡两国投资、能源与贸易合作
-
-*2026-12-08*
-
-越南鼓励卡塔尔投资基金和企业积极参与越南战略性基础设施建设项目，投资设在胡志明市和岘港市的越南国际金融中心；同时建议拓展科技、航空、物流、旅游及医疗康养旅游等领域的合作。
-
-![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
-
-2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
-
-12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
-
-> 原文出處：[推动越卡两国投资、能源与贸易合作](https://zh.vietnamplus.vn/article-post272271.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -266,6 +282,38 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
+## 越南12岁杂技新秀在俄罗斯国际杂技节荣获金奖
+
+*2026-12-08*
+
+越南12岁杂技新秀阮裴嘉欣在俄罗斯联邦图拉市举行的第五届“世界的语言”（By the Language of the World）国际儿童和青少年杂技艺术节上表现出色，荣获金奖。
+
+![在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75)
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+> 原文出處：[越南12岁杂技新秀在俄罗斯国际杂技节荣获金奖](https://zh.vietnamplus.vn/article-post272273.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 推动越卡两国投资、能源与贸易合作
+
+*2026-12-08*
+
+越南鼓励卡塔尔投资基金和企业积极参与越南战略性基础设施建设项目，投资设在胡志明市和岘港市的越南国际金融中心；同时建议拓展科技、航空、物流、旅游及医疗康养旅游等领域的合作。
+
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
+
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
+
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
+
+> 原文出處：[推动越卡两国投资、能源与贸易合作](https://zh.vietnamplus.vn/article-post272271.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南国防部长潘文江大将为阿尔及利亚国防部长级代表赛义德·谢赫里亚访越举行欢迎仪式
 
 *2026-12-08*
@@ -288,11 +336,9 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 越南公安部12月7日举行新闻发布会，通报环境监测与分析领域违法案件的调查进展。截至目前，公安机关已对32起刑事案件立案侦查，涉案人员150名。此外，公安部对越美医疗投资股份公司相关案件立案调查，涉案人员12名。
 
-![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
 
-嘉莱省全力筹备2027年APEC高官会议
-
-从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
 
 > 原文出處：[越南环境监测数据造假案已对32起案件立案侦查 涉案人员150名](https://zh.vietnamplus.vn/article-post272268.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -343,38 +389,6 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[越南同10国海警共同维护好和平安宁的海上秩序](https://zh.vietnamplus.vn/article-post272263.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 日本与新加坡合作在东盟设立投资基金
-
-*2026-12-08*
-
-由日本政府全资拥有的日本政策投资银行（DBJ）将与新加坡国有投资机构淡马锡控股（Temasek Holdings）合作，成立专注于收购东南亚企业的投资基金。
-
-![2025年前11个月越南实际到位外商直接投资达236亿美元。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkC6l1aHcBnm82gjvn8SI2mPvf4dHv1czYT6PDJ0scqjVoXBcGclguDNzam-04wfvJw%2Fanh-su-kien-2-1.jpg.avif&q=75)
-
-亚洲开发银行：2026年越南经济迎来三大战略机遇
-
-2025年收官之际，越南经济在全球环境不确定性加剧的背景下依然实现强劲增长，取得了令人瞩目的成绩。越通社记者就2025年越南经济形势及2026年前景，采访了亚洲开发银行（ADB）驻越南首席代表尚塔努·查克拉博蒂（Shantanu Chakraborty）。
-
-> 原文出處：[日本与新加坡合作在东盟设立投资基金](https://zh.vietnamplus.vn/article-post272259.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 顺化市优先吸引先进技术和高附加值项目
-
-*2026-12-08*
-
-顺化市正着力开展有选择性的招商引资工作，优先吸引技术先进、附加值高、资源利用高效、环境友好且对当地经济具有较强辐射带动能力的投资项目。
-
-![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
-
-2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
-
-12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
-
-> 原文出處：[顺化市优先吸引先进技术和高附加值项目](https://zh.vietnamplus.vn/article-post272249.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -508,11 +522,9 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 胡志明市昆岛特区共有16座岛屿，总面积约7600公顷。其中，昆岛国家公园管理14座岛屿，面积近6000公顷。此外，昆岛国家公园还管理1.4万公顷海洋保护区，旨在构建森林与海洋相连、丰富多样且不可分割的生态系统。
 
-![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg%2Fphoi-canh-cao-toc.png.avif&q=75)
 
-嘉莱省全力筹备2027年APEC高官会议
-
-从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
 
 > 原文出處：[保护和发挥昆岛自然价值](https://zh.vietnamplus.vn/article-post272121.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -531,38 +543,6 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[促进胡志明市与瓦努阿图伙伴的合作](https://zh.vietnamplus.vn/article-post272102.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2027 APEC“越南年”优先事项国际会议：凝聚共识，提出多项务实合作方案
-
-*2026-12-08*
-
-2027 APEC“越南年”优先事项国际会议于12月7日晚闭幕。来自APEC成员经济体和国际组织的20多位演讲嘉宾及专家出席会议，并提出了多项有价值的政策建议，为明确合作内容、推动2027年APEC年取得务实成果作出了贡献。
-
-![2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75)
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-2027年亚太经济合作组织（APEC）非正式高官会议（ISOM APEC 2027）于2026年12月7日至9日在越南嘉莱省会议中心举行，正式拉开2027年越南APEC年系列活动的序幕。本届APEC年的主题为“共建自立自强、创新创意与共同繁荣的新纪元”。
-
-> 原文出處：[2027 APEC“越南年”优先事项国际会议：凝聚共识，提出多项务实合作方案](https://zh.vietnamplus.vn/article-post272269.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 岘港企业寻求机会将商品打入国际分销渠道
-
-*2026-12-08*
-
-在12月7日下午举行的“2026岘港跨境电商与全球生态互联高层论坛”框架内，岘港市工贸局举办了“2026年外国企业团与岘港市采购对接活动”。
-
-![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
-
-2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
-
-12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
-
-> 原文出處：[岘港企业寻求机会将商品打入国际分销渠道](https://zh.vietnamplus.vn/article-post272240.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -699,6 +679,22 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
 
 > 原文出處：[越南新增韩松洞全年探险旅游线路](https://zh.vietnamplus.vn/article-post272111.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 胡志明市拟于2027年继续实行免费公交政策
+
+*2026-12-08*
+
+自2027年1月1日至12月31日，凡乘坐全部运营线路均在胡志明市行政区划范围内的市内公交车的乘客，均可享受100%的票价补贴。
+
+![嘉莱省为2027年APEC高官会议做好周密筹备。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu_bntcZ9HqYQNl_tfJy1_KyKBzR77cOUMVMplX__7K5uYNshXyGKgYDZ5BKa-4_MPtMHAp6sHldUznsUJBlPS9bbHEV1zKFedpbQKBPPT3QFoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chuan-bi-chu-dao-cho-hoi-nghi-isom-apec-2027-9193757.jpg.avif&q=75)
+
+嘉莱省全力筹备2027年APEC高官会议
+
+从基础设施、人力资源、后勤保障，到交通、医疗、安保以及地方形象宣传，嘉莱省正加紧完善各项服务条件，全力筹备2027年亚太经合组织（APEC）高官会议（ISOM）。作为越南主办2027年APEC年的开篇活动，该会议预计将于12月7日至9日在嘉莱省举行，期间将举办多项外事、招商引资及文化旅游推介活动。
+
+> 原文出處：[胡志明市拟于2027年继续实行免费公交政策](https://zh.vietnamplus.vn/article-post272256.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -883,6 +879,22 @@ APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
 据越南农业与环境部堤防与防灾管理局统计，截至11月11日17时，中部地区强降雨已造成2人受伤（顺化市）；38座房屋屋顶被掀翻或受损（广治省12座、顺化市8座、广义省15座、得乐省3座）；11座房屋受到山体滑坡影响（岘港市9座、广义省2座）。目前，广义省福江乡低洼地区仍有部分房屋被淹，平均水深约0.5米。
 
 > 原文出處：[保护臭氧层助力越南减少约2.6亿吨二氧化碳排放](https://zh.vietnamplus.vn/article-post271922.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 日本与新加坡合作在东盟设立投资基金
+
+*2026-12-08*
+
+由日本政府全资拥有的日本政策投资银行（DBJ）将与新加坡国有投资机构淡马锡控股（Temasek Holdings）合作，成立专注于收购东南亚企业的投资基金。
+
+![2025年前11个月越南实际到位外商直接投资达236亿美元。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkC6l1aHcBnm82gjvn8SI2mPvf4dHv1czYT6PDJ0scqjVoXBcGclguDNzam-04wfvJw%2Fanh-su-kien-2-1.jpg.avif&q=75)
+
+亚洲开发银行：2026年越南经济迎来三大战略机遇
+
+2025年收官之际，越南经济在全球环境不确定性加剧的背景下依然实现强劲增长，取得了令人瞩目的成绩。越通社记者就2025年越南经济形势及2026年前景，采访了亚洲开发银行（ADB）驻越南首席代表尚塔努·查克拉博蒂（Shantanu Chakraborty）。
+
+> 原文出處：[日本与新加坡合作在东盟设立投资基金](https://zh.vietnamplus.vn/article-post272259.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

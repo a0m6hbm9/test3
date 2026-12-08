@@ -1,14 +1,30 @@
+## Ocasio-Cortez announces run for US Senate
+
+Ocasio-Cortez announces run for US Senate
+
+2026-12-08 HKT 21:54
+
+![Alexandria Ocasio-Cortez became the youngest woman ever elected to the House of Representatives in 2018. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880788_1_L_20261208215444.jpg&q=75)
+
+Alexandria Ocasio-Cortez became the youngest woman ever elected to the House of Representatives in 2018. File photo: Reuters
+
+Star US Democratic congresswoman Alexandria Ocasio-Cortez announced on Tuesday that she will run for New York's open Senate seat in 2028, all but ending speculation that she would seek the presidency. The announcement in a video message laid out the 37-year-old's determination to "take on the oligarchy" and fight for the middle class. "Today, I am declaring my intention to run for the United States Senate in 2028. I do not make this decision lightly, and I want every New Yorker from the Bronx to Buffalo and beyond to know that I do not take a single measure of support for granted," she said in a video posted on X. She added that she would formally launch a campaign in the new year. Ocasio-Cortez, popularly known as "AOC", became the youngest woman ever elected to the House of Representatives in 2018 and is immensely popular on the left of the Democratic Party. Speculation had been swirling for months over whether she would run for president in 2028 or challenge Democratic Senator Chuck Schumer, but he announced on Sunday that he would not seek reelection. (AFP/Reuters)
+
+> 原文出處：[Ocasio-Cortez announces run for US Senate](https://news.rthk.hk/rthk/en/component/k2/1880788-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Asian Sports Lawyers Association to be based in HK
 
 Asian Sports Lawyers Association to be based in HK
 
 2026-12-08 HKT 20:59
 
-![Chief Executive John Lee attends the MoU signing ceremony to promote the SAR as an international centre for resolving sports disputes. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880778_1_L_20261208205922.jpg&q=75)
+![Chief Executive John Lee attends the MoU signing ceremony to promote the SAR as an international centre for resolving sports disputes. Photo courtesy of Information Services Department](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880778_2_L_20261208212311.jpg&q=75)
 
-Chief Executive John Lee attends the MoU signing ceremony to promote the SAR as an international centre for resolving sports disputes. Photo: RTHK
+Chief Executive John Lee attends the MoU signing ceremony to promote the SAR as an international centre for resolving sports disputes. Photo courtesy of Information Services Department
 
-The Asian Sports Lawyers Association is set to establish its headquarters and secretariat in Hong Kong following the signing of a memorandum of understanding (MoU) to promote the SAR as an international centre for resolving sports disputes. The signing ceremony took place on Tuesday evening during the 28th General Assembly of the Association of National Olympic Committees, which is currently being held in Hong Kong. The Department of Justice, the Sports Federation & Olympic Committee of Hong Kong, China, the Olympic Council of Asia, the Asian Sports Lawyers Association, and the Asian International Sports Arbitration Centre jointly signed the MoU. Speaking at the ceremony before witnessing the signing, Chief Executive John Lee highlighted three reasons why Hong Kong was chosen as the association's headquarters and secretariat. He pointed out that the territory sits at the heart of Asia, where East meets West, and is the only bilingual common law jurisdiction in the world operating in both Chinese and English. Hong Kong, he said, is a leading centre for international arbitration, ranked first in the Asia-Pacific region and second globally as a preferred seat of arbitration, according to the 2025 Queen Mary University of London International Arbitration Survey. Hong Kong is also home to a thriving hub of international legal organisations, the CE said, adding that the SAR receives strong backing from China in deepening its role as an international legal and dispute resolution services centre. He expressed confidence that Hong Kong will become a home for sports lawyers across Asia. "Sportsmanship is the rule of law written into the human heart. And it is exactly what Hong Kong stands for: a level playing field, transparent rules, and merit rewarded," he said. "I have every confidence that the association, with its headquarters and secretariat to be located in downtown Central, will become a home for sports lawyers and dispute resolution practitioners across the region." Lee added that Hong Kong's five-year plan also sets a clear goal of promoting the city's rise as an international sports dispute resolution centre.
+The Asian Sports Lawyers Association is set to establish its headquarters and secretariat in Hong Kong following the signing of a memorandum of understanding (MoU) to promote the SAR as an international centre for resolving sports disputes. The signing ceremony took place on Tuesday evening during the 28th General Assembly of the Association of National Olympic Committees, which is currently being held in Hong Kong. The Department of Justice, the Sports Federation & Olympic Committee of Hong Kong, China, the Olympic Council of Asia, the Asian Sports Lawyers Association, and the Asian International Centre of Arbitration for Sport jointly signed the MoU. Speaking at the ceremony before witnessing the signing, Chief Executive John Lee highlighted three reasons why Hong Kong was chosen as the association's headquarters and secretariat. He pointed out that the territory sits at the heart of Asia, where East meets West, and is the only bilingual common law jurisdiction in the world operating in both Chinese and English. Hong Kong, he said, is a leading centre for international arbitration, ranked first in the Asia-Pacific region and second globally as a preferred seat of arbitration, according to the 2025 Queen Mary University of London International Arbitration Survey. Hong Kong is also home to a thriving hub of international legal organisations, the CE said, adding that the SAR receives strong backing from China in deepening its role as an international legal and dispute resolution services centre. He expressed confidence that Hong Kong will become a home for sports lawyers across Asia. "Sportsmanship is the rule of law written into the human heart. And it is exactly what Hong Kong stands for: a level playing field, transparent rules, and merit rewarded," he said. "I have every confidence that the association, with its headquarters and secretariat to be located in downtown Central, will become a home for sports lawyers and dispute resolution practitioners across the region." Lee added that Hong Kong's five-year plan also sets a clear goal of promoting the city's rise as an international sports dispute resolution centre.
 
 > 原文出處：[Asian Sports Lawyers Association to be based in HK](https://news.rthk.hk/rthk/en/component/k2/1880778-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 
@@ -122,7 +138,9 @@ At least 11 injured in Tseung Kwan O collision
 
 An online photo shows the double-decker bus ending with its front end atop the road divider on Tseung Kwan O Tunnel Road.
 
-At least 11 people were injured in a collision between a KMB bus and light goods vehicle in Tseung Kwan O on Tuesday afternoon. Police received a report at around 2.30pm that the two vehicles had collided on Tseung Kwan O Tunnel Road while headed towards Po Lam. Both drivers and at least nine bus passengers were injured. Some of them were taken to hospital for treatment. A preliminary investigation indicated that the light goods vehicle had broken down before the bus struck it from behind, officers said. Online photos showed the force of the impact caused the double-decker bus to mount the road divider and end up with severe damage to its front.
+At least 11 people were injured in a collision between a KMB bus and light goods vehicle in Tseung Kwan O on Tuesday afternoon. Police received a report at around 2.30pm that the two vehicles had collided on Tseung Kwan O Tunnel Road while headed towards Po Lam. Both drivers and at least nine bus passengers were injured. Some of them were taken to hospital for treatment. A preliminary investigation indicated that the light goods vehicle had broken down before the bus struck it from behind, officers said. In a statement late on Tuesday, KMB said it suspended the bus driver involved, and will cooperate with the police probe. It said preliminary investigations show the light goods vehicle was not moving at the time, while the overhead lane control signal was indicating that the lane was open to normal traffic The firm added the bus driver had swerved to avoid the light goods vehicle. Online photos showed the force of the impact caused the double-decker bus to mount the road divider and end up with severe damage to its front. _____________________________
+
+Last updated: 2026-12-08 HKT 21:05
 
 Edited by Edmond Fong
 
@@ -1729,23 +1747,3 @@ An emergency that triggered a fire at Russia's main nuclear research centre in S
 Edited by Edmond Fong
 
 > 原文出處：[Five killed in fire at Russia's nuclear research hub](https://news.rthk.hk/rthk/en/component/k2/1880340-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## 'More help for middle-income families over childbirth'
-
-'More help for middle-income families over childbirth'
-
-2026-12-04 HKT 18:09
-
-![The Hong Kong Future Economy Institute says compared with low-income or wealthier families, middle-income households benefit the least from the government's pro-birth incentives. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880344_1_L_20261204181004.jpg&q=75)
-
-The Hong Kong Future Economy Institute says compared with low-income or wealthier families, middle-income households benefit the least from the government's pro-birth incentives. Photo: RTHK
-
-Dawn Chan speaks to Alysha Bibi
-
-The government has been urged to offer more support to middle-income families amid efforts to boost the city's birth rate. The call by the Hong Kong Future Economy Institute came after its study showed that they benefit the least from the government's pro-birth incentives. It said low-income households benefit from the Working Family Allowance and means-tested aid and wealthier families gain the most from child tax allowances, whereas middle-income families earn too much to qualify for the allowance but too little to make full use of the tax breaks. "We've seen middle-income families not benefiting as much compared to other income groups on tax allowances and also means-tested payments, and hence, perhaps a more direct form of support like cash payments will be able to fill the gap for these specific groups of families," said Dawn Chan, the institute's honorary fellow. "What that means is, on top of, for example, our baby bonus initiative, that same system, we could perhaps extend that and provide additional cash incentives for their children, and extend, for example, the age at which children are eligible for those." Michael Wong, the institute's founding director, said there was evidence that cash-based support has a bigger effect for the second and third child in terms of boosting fertility. The group called on the government to introduce a non-means-tested child allowance as well as more childcare places with longer hours, among other measures.
-
-Edited by Edmond Fong
-
-> 原文出處：['More help for middle-income families over childbirth'](https://news.rthk.hk/rthk/en/component/k2/1880344-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

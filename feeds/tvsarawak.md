@@ -190,48 +190,6 @@ Usaha itu selaras dengan pendekatan kerajaan negeri untuk memperluas akses udara
 
 
 ---
-## Jalan baharu buka akses ke Ulu Batang Ai - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-18.jpg&q=75)
-
-LUBOK ANTU, 7 Dis: Projek pembinaan jalan baharu yang menghubungkan kawasan Ulu Batang Ai disambut baik penduduk Rumah Panjang Wong Panjai kerana bakal memudahkan perhubungan antara kampung, selain membuka peluang ekonomi kepada masyarakat setempat.
-
-Penduduk Wong Panjai, Ramayah Siam berkata, kemudahan jalan berkenaan amat bermakna kepada penduduk kerana sebelum ini hubungan perjalanan antara kawasan Lubok Antu dengan Ulu Batang Ai agak terhad.
-
-Menurutnya, jalan baharu itu bukan sahaja memudahkan penduduk mengunjungi ahli keluarga di kawasan Ulu Batang Ai, malah membantu mereka memasarkan hasil pertanian ke pekan Lubok Antu.
-
-“Kami sangat gembira apabila mendapat projek jalan baharu yang masuk dari Lubok Antu ke Ulu Batang Ai. Sebelum ini, hubungan perjalanan ke kawasan Ulu Batang Ai agak terhad iaitu hanya menggunakan laluan sungai.
-
-“Dengan adanya jalan ini, kami lebih mudah berhubung dengan keluarga di Ulu Batang Ai. Jika ada hasil tanaman seperti buah-buahan, sayur-sayuran dan getah untuk dijual, kami juga lebih mudah membawanya ke pekan Lubok Antu,” katanya ketika ditemui TVS.
-
-Bagaimanapun, Ramayah berharap pembangunan jalan berkenaan turut disusuli pemasangan lampu jalan bagi meningkatkan keselamatan penduduk, khususnya ketika berhadapan situasi kecemasan pada waktu malam.
-
-Katanya, kemudahan pencahayaan jalan penting bagi memudahkan pergerakan penduduk sekiranya berlaku kecemasan termasuk apabila ada ahli keluarga yang jatuh sakit.
-
-Sementara itu, seorang lagi penduduk Wong Panjai, Kevin Servin Jabeh berkata, kemudahan jalan berkenaan akan memberi manfaat besar kepada penduduk yang bergantung kepada sektor pertanian, khususnya dalam urusan pengangkutan hasil tanaman.
-
-Menurutnya, akses jalan yang lebih baik memudahkan pergerakan kenderaan untuk mengangkut hasil pertanian termasuk kelapa sawit, sekali gus membantu penduduk menguruskan aktiviti ekonomi mereka.
-
-“Dengan adanya jalan ini, semua urusan pengangkutan hasil pertanian, terutamanya kelapa sawit, akan menjadi lebih mudah dan memudahkan kami menguruskan tanaman.
-
-“Kami berterima kasih kepada pihak kerajaan kerana telah meluluskan projek jalan ke Ulu Batang Ai. Ia juga memudahkan kami berhubung dengan ahli keluarga di kawasan Ulu tanpa perlu bergantung kepada perjalanan melalui jalan air,” ujarnya.
-
-Dalam pada itu, Kevin turut berharap kerajaan dapat memberi perhatian kepada keperluan bekalan air bersih melalui pemasangan sistem paip air bagi mengatasi masalah gangguan bekalan air yang dihadapi penduduk.
-
-Katanya, penduduk ketika ini masih bergantung kepada sistem air graviti yang sering terjejas terutama ketika musim kemarau sehingga menyukarkan urusan harian masyarakat rumah panjang.
-
-Kevin berkata, penyediaan bekalan air bersih yang lebih stabil amat diperlukan bagi memastikan penduduk menikmati kemudahan asas yang lebih baik.
-
-Selain itu, Kevin turut menyatakan sokongan terhadap calon GPS bagi kerusu DUN Batang Ai, Datuk Dr Malcolm Mussen Lamoh, sambil berharap kesinambungan pelaksanaan projek pembangunan di kawasan berkenaan dapat diteruskan.
-
-Menurutnya, pelbagai projek pembangunan termasuk melalui Program Transformasi Luar Bandar (RTP) dan Projek Kecil Luar Bandar (MRP) telah memberi manfaat kepada beberapa rumah panjang di kawasan tersebut.-TVS
-
-> 原文出處：[Jalan baharu buka akses ke Ulu Batang Ai - TVS](https://www.tvsarawak.my/2026/12/07/jalan-baharu-buka-akses-ke-ulu-batang-ai/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Pendekatan DBNA percepat pengeluaran geran tanah hingga 30 kali ganda - TVS
 
 *2026-12-07*
@@ -313,3 +271,29 @@ Beliau berkata, perkembangan industri metanol dan ammonia turut membuka ruang ke
 Katanya, pembangunan pelabuhan itu dijangka memberi limpahan ekonomi kepada Miri, termasuk dalam sektor perdagangan, logistik dan perkhidmatan. – TVS
 
 > 原文出處：[Pelabuhan Miri hampir siap, buka peluang ekonomi baharu – Abang Johari - TVS](https://www.tvsarawak.my/2026/12/07/pelabuhan-miri-hampir-siap-buka-peluang-ekonomi-baharu-abang-johari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Hasil Sarawak cecah RM35.6 bilion, bakal meningkat tahun hadapan - Abang Johari - TVS
+
+*2026-12-07*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-22.35.58-2.jpeg&q=75)
+
+MIRI, 7 Dis: Sarawak merekodkan hasil RM27.3 bilion daripada cukai jualan petroleum sahaja, manakala jumlah keseluruhan hasil negeri termasuk petroleum mencecah RM35.6 bilion.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pencapaian itu mencerminkan keupayaan negeri menjana pendapatan melalui sumber ekonominya.
+
+“Daripada cukai jualan petroleum sahaja, hasil kita berjumlah RM27.373 bilion. Jika termasuk petroleum, jumlah keseluruhan hasil negeri ialah RM35.6 bilion,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Makan Malam Penghargaan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) di sini, malam tadi.
+
+Menurutnya, kedudukan kewangan itu membolehkan kerajaan negeri menyediakan kemudahan pembiayaan bagi melaksanakan projek pembangunan strategik, termasuk pembinaan jambatan dan infrastruktur.
+
+Jelasnya, pembiayaan tersebut diurus berdasarkan kemampuan kewangan negeri, manakala pembayaran kepada kontraktor dibuat secara berperingkat mengikut kemajuan projek.
+
+“Pembiayaan ini dilaksanakan berdasarkan kekuatan kewangan negeri. Kita tidak perlu membuat pembayaran sekaligus, sebaliknya mengikut kemajuan projek,” katanya.
+
+Abang Johari berkata, pengurusan kewangan secara berhemah turut penting bagi memastikan pembangunan berterusan dan simpanan negeri dapat dikekalkan untuk manfaat generasi akan datang. – TVS
+
+> 原文出處：[Hasil Sarawak cecah RM35.6 bilion, bakal meningkat tahun hadapan - Abang Johari - TVS](https://www.tvsarawak.my/2026/12/07/hasil-sarawak-cecah-rm35-6-bilion-bakal-meningkat-tahun-hadapan-abang-johari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

@@ -1,10 +1,10 @@
-## Mother of Nowak killer detained under immigration powers after early prison sentence release
+## I was 14. How could the man accused of raping me argue successfully I consented to sex?
 
 *2026-12-08*
 
-Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.
+Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.
 
-> 原文出處：[Mother of Nowak killer detained under immigration powers after early prison sentence release](https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[I was 14. How could the man accused of raping me argue successfully I consented to sex?](https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -18,6 +18,16 @@ Opponents had tried to stop the AfD from forming its first regional government i
 
 
 ---
+## Mother of Nowak killer detained under immigration powers after early prison sentence release
+
+*2026-12-08*
+
+Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.
+
+> 原文出處：[Mother of Nowak killer detained under immigration powers after early prison sentence release](https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Watch: What we know about UK's under-16s social media ban
 
 *2026-12-07*
@@ -28,43 +38,13 @@ The BBC's technology editor Zoe Kleinman explains how the ban will work when enf
 
 
 ---
-## Police officer who raped girl and woman in Shetland jailed for nine years
-
-*2026-12-08*
-
-Carmichael John Williamson, who committed the crimes between 2014 and 2022, will also be supervised for two years after his release.
-
-> 原文出處：[Police officer who raped girl and woman in Shetland jailed for nine years](https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Girl awarded George Cross for heroism during Southport attack
-
-*2026-12-08*
-
-The girl will become only the second child to be awarded the UK's highest civilian bravery award.
-
-> 原文出處：[Girl awarded George Cross for heroism during Southport attack](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'Knock louder, wait longer': Parcel delivery firms may face stricter rules
-
-*2026-12-08*
-
-Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.
-
-> 原文出處：['Knock louder, wait longer': Parcel delivery firms may face stricter rules](https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Double killer admits murdering security guard
+## Double killer admits murdering security guard at shopping centre
 
 *2026-12-08*
 
 Gary Stanley died in February after he was stabbed at Centre:MK in Milton Keynes.
 
-> 原文出處：[Double killer admits murdering security guard](https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Double killer admits murdering security guard at shopping centre](https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,33 +58,53 @@ The culture secretary says the only funding options ruled out were "full-scale c
 
 
 ---
-## AI told the BBC how to build and detonate a bomb
+## 'Knock louder, wait longer': Parcel delivery firms may face stricter rules
 
 *2026-12-08*
 
-A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.
+Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.
 
-> 原文出處：[AI told the BBC how to build and detonate a bomb](https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['Knock louder, wait longer': Parcel delivery firms may face stricter rules](https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Harry wants to reconcile with family but hopes it will not take 10 years
+## TRNSMT organisers axe Scotland's biggest music festival
 
 *2026-12-08*
 
-The prince was asked, at an event at Washington's Georgtown University, where he wanted to be in 10 years' time.
+DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.
 
-> 原文出處：[Harry wants to reconcile with family but hopes it will not take 10 years](https://www.bbc.co.uk/news/articles/cmkgkpzrkxv5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[TRNSMT organisers axe Scotland's biggest music festival](https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Michael Jackson's Thriller jacket sells for $13.3m at auction
+## Alexandria Ocasio-Cortez to run for Senate in 2028
 
 *2026-12-08*
 
-The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations.
+The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.
 
-> 原文出處：[Michael Jackson's Thriller jacket sells for $13.3m at auction](https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Alexandria Ocasio-Cortez to run for Senate in 2028](https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Girl awarded George Cross for heroism during Southport attack
+
+*2026-12-08*
+
+The girl will become only the second child to be awarded the UK's highest civilian bravery award.
+
+> 原文出處：[Girl awarded George Cross for heroism during Southport attack](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Ofsted school inspections shaken up after union criticism
+
+*2026-12-08*
+
+Education unions said they had no confidence in the system introduced in 2025.
+
+> 原文出處：[Ofsted school inspections shaken up after union criticism](https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,6 +178,16 @@ The start of December has left many parts of the UK with very little recorded su
 
 
 ---
+## Harry wants to reconcile with family but hopes it will not take 10 years
+
+*2026-12-08*
+
+The prince was asked, at an event at Washington's Georgtown University, where he wanted to be in 10 years' time.
+
+> 原文出處：[Harry wants to reconcile with family but hopes it will not take 10 years](https://www.bbc.co.uk/news/articles/cmkgkpzrkxv5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down
 
 *2026-12-08*
@@ -188,43 +198,33 @@ The move is intended to pressure Democrats and Republicans to come to an agreeme
 
 
 ---
-## Nasa publishes first images of the Universe from new space telescope
-
-*2026-12-07*
-
-Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.
-
-> 原文出處：[Nasa publishes first images of the Universe from new space telescope](https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## India to release bulk whisky held in trade tariff row
+## Michael Jackson's Thriller jacket sells for $13.3m at auction
 
 *2026-12-08*
 
-The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.
+The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations.
 
-> 原文出處：[India to release bulk whisky held in trade tariff row](https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Allow scientists to experiment on more advanced embryos, says major report
-
-*2026-12-08*
-
-Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say.
-
-> 原文出處：[Allow scientists to experiment on more advanced embryos, says major report](https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Michael Jackson's Thriller jacket sells for $13.3m at auction](https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Nvidia made 'non-public' agreement with China, top lawyer tells Congress
+## Police officer who raped girl and woman in Shetland jailed for nine years
 
 *2026-12-08*
 
-Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.
+Carmichael John Williamson, who committed the crimes between 2014 and 2022, will also be supervised for two years after his release.
 
-> 原文出處：[Nvidia made 'non-public' agreement with China, top lawyer tells Congress](https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Police officer who raped girl and woman in Shetland jailed for nine years](https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## AI told the BBC how to build and detonate a bomb
+
+*2026-12-08*
+
+A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.
+
+> 原文出處：[AI told the BBC how to build and detonate a bomb](https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,16 +268,6 @@ Manchester United's Premier League win against Coventry was their best performan
 
 
 ---
-## Ethiopian athlete Gesese killed and body hidden under bed
-
-*2026-12-08*
-
-Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.
-
-> 原文出處：[Ethiopian athlete Gesese killed and body hidden under bed](https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Fury wary of flu but predicts 'early night' against Joshua
 
 *2026-12-08*
@@ -288,23 +278,43 @@ Tyson Fury says he will need just one round to work out how to approach his figh
 
 
 ---
-## Rooney's brand could 'skyrocket' after I'm a Celebrity
+## Ethiopian athlete Gesese killed and body hidden under bed
 
 *2026-12-08*
 
-Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including a successful appearance on I'm a Celebrity... Get Me Out of Here!
+Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.
 
-> 原文出處：[Rooney's brand could 'skyrocket' after I'm a Celebrity](https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Ethiopian athlete Gesese killed and body hidden under bed](https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Sandpapergate may never be resolved - Cummins
+## F1 prospect, 16, signals change in McLaren focus
 
 *2026-12-08*
 
-Australia captain Pat Cummins believes the parties linked to the 2018 ball-tampering scandal might need to "respectfully agree to disagree" and "move on" following a month of renewed scrutiny.
+McLaren are focusing on younger driving talent and view 16-year-old Dries van Langendonck as their next likely candidate for a Formula 1 seat.
 
-> 原文出處：[Sandpapergate may never be resolved - Cummins](https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[F1 prospect, 16, signals change in McLaren focus](https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Australia's civil war rumbles on - could they really get booed?
+
+*2026-12-08*
+
+Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.
+
+> 原文出處：[Australia's civil war rumbles on - could they really get booed?](https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Man Utd fan group rules out protest before Leipzig game
+
+*2026-12-08*
+
+Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.
+
+> 原文出處：[Man Utd fan group rules out protest before Leipzig game](https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -315,13 +325,3 @@ Australia captain Pat Cummins believes the parties linked to the 2018 ball-tampe
 Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?
 
 > 原文出處：[Speed merchant Mbaye only getting started at Villa](https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Vote for your Sports Personality Team of the Year
-
-*2026-12-08*
-
-Arsenal men, Mercedes F1 and Europe's Solheim Cup team are shortlisted for the BBC Sports Personality Team of the Year award.
-
-> 原文出處：[Vote for your Sports Personality Team of the Year](https://www.bbc.co.uk/sport/articles/ckge3x8yzd27o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

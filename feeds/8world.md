@@ -1,3 +1,79 @@
+## 阿曼在区域贸易中或扮演更重要角色 本地企业可从觅得新商机
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Foman_new_city.jpg%3Fitok%3Du9KhNmHN&q=75)
+
+尚达曼总统表示，霍尔木兹海峡局势不明朗，可能促使阿曼在区域贸易中扮演更重要的角色，而这可能为本地企业带来新机遇，例如在物流和基础设施开发方面。 约15家企业加入了这次随行的商务考察团。 阿曼正在打造一座智慧城市，苏丹海赛姆城预计可容纳至少10万名居民。它的总体规划出自一家总部位于我国的工程公司。 工程公司Meinhardt总裁沙赫扎德表示：“这是阿曼以苏丹命名的旗舰项目，也是当地的重点发展项目。这座高度智能化、宜居的城市，将吸引企业、不同社群以及外籍人士来到阿曼。” 这座城市将有一条“新加坡街”，可为本地企业带来商机，不过要在当地站稳脚步，还需要做好功课。 企业发展局中东与非洲区总监拉胡尔说：“许多新加坡企业认为中东各国都一样，但其实并非如此。阿曼有自己的特点，企业必须花时间了解当地的法规、政策以及经商方式等。企业必须投入时间去了解当地市场。” 企发局表示，商业关系也很重要，企业还必须愿意花时间去建立和经营。
+
+> 原文出處：[阿曼在区域贸易中或扮演更重要角色 本地企业可从觅得新商机](https://www.8world.com/singapore/sg-business-in-oman-3363826)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 明年3月1日起收紧酒驾标准 每100毫升呼气含15微克酒精就算酒驾
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fjia_7505.jpg%3Fitok%3DhyGNi0XY&q=75)
+
+律政部长兼内政部第二部长唐振辉在年度杜绝醉酒驾驶运动上宣布，明年3月1日起收紧酒驾标准。（图：CNA/Mak Jia Kee）
+
+政府将从明年3月1日起收紧酒驾标准，将构成酒驾的门槛从每100毫升呼气含有35微克酒精，下调至15微克。血液酒精浓度上限也会从每100毫升80毫克收紧到30毫克。
+
+律政部长兼内政部第二部长唐振辉在年度杜绝醉酒驾驶运动上做出这项宣布。
+
+今年上半年，本地共有888人因酒驾被捕，比去年同期的874人略多。
+
+唐振辉指出，即使体内酒精含量较低，也会明显影响驾驶者的反应速度和判断力。
+
+他表示：“现有研究一致显示，即使体内的酒精含量较低，也会明显影响驾驶者的反应速度，判断力和专注力，以及安全应对路况的能力。”
+
+当局也将从这个月底开始，在咖啡店、酒吧和夜店等场所推广防酒驾桌面贴纸，提醒公众在喝酒前就安排好回家的交通方式。
+
+当局今晚也推出全国道路安全运动，鼓励驾驶者、骑士和行人互相礼让，多照顾较弱势的公路使用者。
+
+![酒驾标准拟下调 代驾订单询问翻倍](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F28%2Fboat_quay.jpg%3Fitok%3D_q7HQwj-&q=75)
+
+![内政部拟下调酒驾标准上限 每100毫升呼气含15微克酒精就算酒驾](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F27%2Fistock-1129278897.jpg%3Fitok%3DmvbnX9nI&q=75)
+
+> 原文出處：[明年3月1日起收紧酒驾标准 每100毫升呼气含15微克酒精就算酒驾](https://www.8world.com/singapore/drink-driving-and-road-safety-measures-3363811)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 组屋楼下非礼女子 21岁男同天被捕明面控
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F15%2Fsingapore-police-arresting-handcuffs-2_0.png%3Fitok%3DSOGNdoOL&q=75)
+
+逮捕示意档案照。（图：亚洲新闻台CNA/Hanidah Amin）
+
+一名21岁男子涉嫌在义顺一座组屋底层非礼陌生女子，在干案同天被逮捕。
+
+警方透露，是在昨天凌晨12点30分左右接获求助电话。初步调查显示，一名女子在义顺环路第141座组屋底层被陌生男嫌犯非礼。
+
+涉嫌男子昨天被捕，明天将在非礼罪名下被控上法庭。
+
+一名21岁男子涉嫌在义顺一座组屋底层非礼陌生女子，在干案当天被逮捕。警方今天（8日）发文告透露，昨天（7日）凌晨12点30分左右接获求助电话。初步调查显示，一名女子在义顺环路第141座组屋底层被陌生男子非礼。来自兀兰警署及警方行动指挥中心（Police Operations Command Centre）的警员通过后续跟进及警方电眼录到的影像确定男嫌犯的身份，并在同一天将他逮捕。这名21岁男子将在明天（9日）以非礼罪被控上法庭。非礼罪名一旦成立，男子可面对最长三年监禁、罚款或鞭刑，或这三类惩罚的任一组合。警方重申，对威胁社区个人安全的性罪犯采取零容忍的态度。违法者必定会依法严惩。“公众务必保持警惕。一旦发现性犯罪或得知有人被非礼，应立即向警方报案。”
+
+组屋楼下非礼女子 21岁男同天被捕明面控
+
+F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元
+
+![F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F141843.jpg%3Fitok%3DM9jELvRL&q=75)
+
+迷恋女性腰部频偷拍和非礼 自闭少年被令入住少年之家
+
+![迷恋女性腰部频偷拍和非礼 自闭少年被令入住少年之家](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F27%2Fmolest.jpg%3Fitok%3D73G39CuX&q=75)
+
+超市内非礼12岁女童臀部 商品陈列员被判坐牢五周
+
+![超市内非礼12岁女童臀部 商品陈列员被判坐牢五周](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F18%2Fistock-637755688.jpg%3Fitok%3DjM1Wswj5&q=75)
+
+> 原文出處：[组屋楼下非礼女子 21岁男同天被捕明面控](https://www.8world.com/singapore/man-arrested-for-alleged-outrage-of-modesty-hdb-void-deck-3363776)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 滨海湾金沙夜店传打人事件 男子被指边笑边挥拳打人
 
 *2026-12-08*
@@ -314,133 +390,87 @@ Jobstreet的职场幸福感指数调查显示，新加坡有三分之一的员�
 
 
 ---
-## 本地圣诞树销量增幅达18% 消费者提早下单迎佳节
+## 日本京都巴士将实施双重收费 游客车资涨约57%
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fimg_3587_enhanced.jpg%3Fitok%3DO0IJxUSw&q=55)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_at_9.47.24_pm.png%3Fitok%3Ditp3EWLV&q=75)
 
-岛屿园艺（Island Landscape & Nursery）工作人员进行圣诞树包装。（图：李怡桦）
+日本京都市为应对过度旅游问题，将实施巴士双重收费制度，当地居民的车资将下调至200日元（约1.60新元），包括游客在内的非居民则须支付360日元（约2.90新元）。新收费制度预计于2027财政年度实施。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F88854fc3-0c58-4f8e-aa39-b51a00b7c08b%2Fimage.jpg%3Ft%3D1796728259%26size%3DMedium&q=75)
+据日本广播协会（NHK）报道，京都市议会今天（8日）在全体会议上以多数票通过相关条例修正案。
 
-圣诞节将至，本地天然圣诞树需求升温，部分受访商家的销量比去年增加10%至18%。除了酒店和购物中心等商业客户带动需求，也有更多消费者提早下单，部分热门尺寸的圣诞树已售罄。
+随着游客人数增加，京都市内的巴士经常出现拥挤情况，导致当地居民难以搭车。
 
-圣诞节将至，本地天然圣诞树需求升温，部分受访商家的销量比去年增加10%至18%。除了酒店和购物中心等商业客户带动需求，也有更多消费者提早下单，部分热门尺寸的圣诞树已售罄。
+新收费制度将适用于目前统一收费230日元（约1.90新元）的巴士路线。这意味着，当地居民的车资将下调约13%，游客等非居民的车资则将上涨约57%。
 
-岛屿园艺（Island Landscape & Nursery）今年的圣诞树销量同比增加约18%，主要是因为酒店和购物中心等商业客户的需求增加。
+京都市政府也考虑要求当地居民搭车时，使用与个人编号卡（My Number Card）绑定的交通卡，以核实居民身份。
 
-岛屿园艺销售员林正雄说，六至七英尺高的圣诞树最受本地家庭欢迎，购物商场和酒店则倾向选购10到12英尺高的圣诞树。今年也有更多顾客选购九到十英尺高的圣诞树，目前这个尺寸的圣诞树只剩一棵。
+京都市政府表示，这是日本首次为应对过度旅游问题，在公共交通系统引入双重收费制度。
 
-谈到天然圣诞树的吸引力，林正雄说：“气氛当然是不一样的，香味在他们家里，真的树就看起来真的漂亮一点。”
+京都市议会也通过另一项条例修正案，调整世界文化遗产二条城的入场费。
 
-尽管今年的运输成本上涨5%到10%，商家仍尽量维持售价，自行承担额外成本，以留住多年来光顾的老顾客。
+当地居民的入场费将定为1000日元（约8新元），非居民则须支付2000日元（约16新元），是当地居民的两倍。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fchatgpt_image_dec_8_2026_04_08_51_pm.jpg%3Fitok%3Dyp5Rmx4g&q=70)
-
-远东花卉的天然圣诞树需求比去年高，不仅有更多顾客提早下单，网上订单也有所增加。（图：李怡桦）
-
-远东花卉今年的天然圣诞树需求也比去年旺盛，不仅有更多顾客提早下单，网上订单也有所增加。
-
-商家今年比往年提早约一个月开放预订，从9月底就开放接受订单，消费者可享有高达125元的早鸟折扣。
-
-商家主要从美国进口高4到12英尺的圣诞树，其中五到八英尺的圣诞树最受本地家庭欢迎，既能增添节日气氛，又不会占用太多空间。
-
-目前，八到十英尺高的圣诞树已所剩无几。不过，实体店仍有存货供顾客选购。
-
-除了通过网上订购，也有不少家庭选择亲自到店挑选圣诞树，享受迎接佳节的乐趣。
-
-远东花卉高级经理许凯婷说：“对许多顾客来说，更重要的是一家人亲自到现场挑选圣诞树，再回家一起装饰，创造共同的圣诞回忆。这已成为不少家庭每年的传统。”
-
-甜甜花卉（Candy Floriculture）负责人吴瑞芬观察到，越来越多年轻消费者倾向购买天然圣诞树，这同他们的环保意识和居住空间有关。
-
-商家也提供节后回收服务，让天然圣诞树在佳节过后得到再利用。
-
-她说：“圣诞节过后我们都有一个服务，就是把那些节日过后就把它们运载回来，然后送到这一个重新把它分解，变成泥土又可以种植。”
-
-商家早在8月就开始接受订单，客户以酒店、购物中心和俱乐部等商业客户为主。目前，五到六英尺高以及八到九英尺高的圣诞树均已售罄。
-
-另一家商家The Green Corner今年的圣诞树销量同比增加约10%。
-
-商家在9月开放预订后，10月的销量同比增加10%到15%，并在12月首个星期迎来另一波销售高峰。
-
-The Green Corner业务部经理陈威豪指出，商家的客户主要是本地家庭，六到七英尺高的圣诞树整体最畅销，今年七到八英尺高的圣诞树占总销量的比重也有所增加。
-
-他说：“8到12英尺高的圣诞树在11月中旬就已售罄，五英尺和七英尺高的圣诞树也在12月初卖完，这是因为需求强劲。”
-
-目前，商家只剩少量四英尺和六英尺高的圣诞树。
-
-商家今年也调低了大部分尺寸圣诞树的售价，并将送货、安装和回收服务分开收费，让消费者按自身需求选择所需服务。
-
-以一棵六英尺高的圣诞树为例，连同送货和回收服务在内的总收费，比去年低约10%。
-
-> 原文出處：[本地圣诞树销量增幅达18% 消费者提早下单迎佳节](https://www.8world.com/singapore/christmas-trees-demand-2026-3363526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[日本京都巴士将实施双重收费 游客车资涨约57%](https://www.8world.com/world/kyoto-bus-fare-dual-pricing-3363816)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
-## 东海岸路住宅地段 两公司以约1亿4226万元标得
+## 华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤
 
 *2026-12-08*
 
-东海岸路一幅99年地契的住宅地段，由Teambuild Village和Macritchie Developments两家公司组成的财团，以约1亿4226万元标得。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_at_9.06.05_pm.png%3Fitok%3DNlbQaeNd&q=75)
 
-地段在今年9月29日推出招标，这个月3日截止招标，共收到五份竞标书；得标价相等于每平方米总楼面面积约1万6157元。
+涉案少女的母亲玛丽·安·盖伊（Mary Ann Gay）承认女儿事发时在场，但坚称女儿并未造成梁杰财死亡。（图：纽约邮报）
 
-地段由两幅地块组成，总面积为5503平方米，最高许可总楼面面积为8805平方米，预计可兴建约85个住宅单位。
+美国纽约华裔厨师梁杰财遭青少年围殴身亡的案件持续引发关注。其中一名涉案15岁少女的母亲接受媒体访问时为女儿辩护，声称女儿当时只是一时激动，脚碰到梁杰财，并未造成严重伤害。
 
-2 firms win East Coast Road residential site with bid of about S$142.26 million
+综合美国《纽约邮报》和《纽约每日新闻》报道，涉案少女的母亲玛丽·安·盖伊（Mary Ann Gay）承认女儿事发时在场，但坚称女儿并未造成梁杰财死亡。
 
-Teambuild Village and Macritchie Developments has won the tender for a 99-year leasehold residential site on East Coast Road with a bid of about S$142.26 million.
+她声称，女儿当时遭梁杰财推倒，才作出踢人的动作，认为女儿是在自卫。
 
-The site was launched for tender on Sep 29 this year, with the tender closing on the 3rd of this month, and drew five bids. The winning bid works out to about S$16,157 per square metre per plot ratio.
+“她当时有些激动，脚只是碰到对方，并没有造成伤害。她没有导致任何人的头部受到撞击，那些事情都不是她做的。”
 
-The site comprises two plots with a total area of 5,503 square metres and a maximum permissible gross floor area of 8,805 square metres, and is expected to yield about 85 residential units.
+她也不满警方广泛公布女儿的照片，认为女儿遭到诋毁，被视为导致梁杰财重伤昏迷的罪魁祸首。
 
-东海岸路一幅99年地契的住宅地段，由两家公司组成的财团以最高价标下。得标价超过1亿4000万元。
+她质疑，即使当局要针对女儿踢人的行为提出指控，也不应将她当成重犯对待。
 
-市区重建局今天（8日）发表文告指出，这幅住宅地段由Teambuild Village和Macritchie Developments两家公司联合标得。
+她早前受访时也表示，女儿被捕后可能已受到心理创伤，并认为当局应该向女儿道歉。
 
-得标价为1亿4225万8000元。相等于每平方米总楼面面积1万6156.50元。
+涉案少女与母亲同住在康涅狄格州斯坦福市（Stamford）。
 
-，这幅地段在今年9月29日推出招标，并在这个月3日截止招标，共收到五份竞标书。
+母亲透露，女儿过去曾因使用一张捡到的信用卡而触法，并被令佩戴电子脚镣长达六个月。
 
-地段由两幅地块组成，面积分别为2481.1平方米和3021.9平方米。地段可用于住宅发展，最高许可总楼面面积为8805平方米。
+据美联社报道，检察官昨天（7日）在庭上指出，少女近几个月已离家出走超过十次，大部分时候是为了到纽约布鲁克林与男友见面。
 
-市建局早前估计，这幅地段可兴建约85个住宅单位。
+少女的律师则透露，她平时兼职当模特儿，也重视自己的心理健康。
 
-东海岸路住宅地段招标截止 最高出价达1亿4226万元
+律师指出，少女是在母亲陪同下主动向警方自首，并未参与导致梁杰财死亡的殴打行为，对社区安全也不构成重大威胁，因此要求法官释放她，交由母亲看管。
 
-![东海岸路住宅地段招标截止 最高出价达1亿4226万元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F29%2Fscreenshot_2026-09-29_133921.png%3Fitok%3DKr-3rWXC&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_164618.png%3Fitok%3DQM44lKtp&q=75)
 
-> 原文出處：[东海岸路住宅地段 两公司以约1亿4226万元标得](https://www.8world.com/singapore/ura-award-tender-for-east-coast-road-site-3363471)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+数以千计的民众上星期六上街游行，要求为梁杰财伸张正义。（图：法新社）
 
+42岁的梁杰财于上个月25日下班回家途中， 在纽约布鲁克林遭青少年袭击 ，头部严重受创，于本月4日伤重不治。
 
----
-## 旋转拍卖五个市场中 我国二手物品交易量最高
+据早前报道，涉案15岁少女的控罪已减轻为一项袭击未遂罪、一项盗用服务罪及一项三级恐吓罪。她并未被指控导致梁杰财死亡。
 
-*2026-12-08*
+另外两名分别为17岁和13岁的涉案少年， 昨天被改控二级谋杀罪 。其中，13岁少年事发时年仅12岁。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F21%2F2025-11-21_15h08_55.png%3Fitok%3Dukx5Jcma&q=75)
+事件引发当地华人和亚裔社区愤怒，数以千计的民众上星期六（5日）走上街头，要求为梁杰财伸张正义。
 
-电商平台旋转拍卖（Carousell）。（图：CNA）
+他的表亲早前在众筹平台GoFundMe发起募款活动，协助死者家属渡过难关，短短七天内已筹得逾690万美元（约892万6000新元）。
 
-我国今年的二手物品交易量，在电商平台旋转拍卖（Carousell）的五个市场中位居榜首。数据显示，新加坡旋转拍卖上售出的商品中，有57%是二手商品。
+![华裔厨师遭围殴身亡案 特朗普怒斥青少年嫌犯是“野兽”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Funtitled_design_4.jpg%3Fitok%3DQVV9m8oJ&q=75)
 
-旋转拍卖今天（8日）公布2026年二手商品交易趋势报告。报告分析了新加坡、香港、马来西亚、菲律宾和台湾五个市场的用户，从去年10月1日到今年10月31日的买卖活动。
+![中国厨师纽约遇袭亡 13岁嫌犯曾涉袭击他人两度被捕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fwhatsapp_image_2026-12-08_at_4.22.35_pm.jpeg%3Fitok%3DNtpsW4u_&q=75)
 
-本地今年在平台上交易量最高的类别是玩具和收藏品，主要由集换式卡牌交易带动，手办和模型也深受欢迎。排在第二的是女性时尚用品，第三则是家具和家居用品。
+![涉打死华裔厨师 纽约两青少年改控谋杀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-07t221000z_1275522773_rc2a3pau1czu_rtrmadp_3_usa-crime-new-york.jpg%3Fitok%3DoVpO2UO_&q=75)
 
-搜索关键词方面，iPhone位居榜首，宝可梦、乐高和劳力士紧随其后。
+![华裔厨师遇袭身亡 特朗普同意助家属取得赴美签证](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2307850749.jpg%3Fitok%3DXyCLeNSm&q=75)
 
-随着宝可梦集换式卡牌游戏公布30周年纪念系列，玩具和收藏品的搜索量在6月份达到高峰，比5月份增加约76%。
-
-另外，报告也指出，本地卖家今年通过旋转拍卖平均赚取大约2500元。如果以美元计算，金额是五个市场中最高的，约为香港卖家平均所赚到的两倍。
-
-平台今年也推出直播购物服务。我国是平台推出这项服务的市场中最活跃的，平均每星期有48场直播。
-
-旋转拍卖估计，同购买全新物品相比，本地消费者今年购买的二手商品，估计能减少大约6000万公斤的二氧化碳当量排放，相当于为手机充电近80亿次所产生的碳排放，也占五个市场预估减排总量的近四成。
-
-> 原文出處：[旋转拍卖五个市场中 我国二手物品交易量最高](https://www.8world.com/singapore/singapore-top-carousell-secondhand-transactions-3363451)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+> 原文出處：[华裔厨师遇袭身亡 少女母亲辩称女儿未造成致命伤](https://www.8world.com/world/mother-of-teen-involved-in-nyc-subway-assault-claims-daughter-is-innocent-3363796)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -729,64 +759,6 @@ Pakistan confirmed an overnight air strike in Afghanistan's Nimruz province, say
 日本气象厅预测，拥有多个著名滑雪场的北海道，出现高于平均气温的几率为40%；有“日本阿尔卑斯山脉”称号的日本东部和中部地区，出现高于平均气温的几率则高达60%。
 
 > 原文出處：[日韩12月天气异常温暖 多个滑雪场积雪不足被迫关闭](https://www.8world.com/world/unusually-warm-winter-in-south-korea-japan-disrupts-holiday-plans-3363561)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 法国媒体大亨涉贪腐出庭受审 遭掌掴被斥“小偷”
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_at_4.01.35_pm.png%3Fitok%3DJZfrQsbO&q=75)
-
-法国媒体大亨、亿万富豪文森特·博洛雷（Vincent Bollore）出庭受审时，遭一名男子当众掌掴，并被怒斥为“小偷“。（图：法新社）
-
-法国媒体大亨、亿万富豪文森特·博洛雷（Vincent Bollore）因涉及十多年前西非国家多哥和几内亚竞选活动的腐败案件出庭受审时，遭一名男子当众掌掴，并被怒斥为“小偷”。
-
-据法新社报道，事件发生在昨天（7日）。当时，博洛雷刚抵达巴黎一家法院外，一名男子便朝他走去。博洛雷主动伸手准备同对方握手，不料却被对方打了一记耳光。
-
-男子随后指着博洛雷大喊：“你是个小偷！你偷走了米歇尔·罗卡尔（Michel Rocard）的东西！”
-
-罗卡尔曾于1988年至1991年担任法国总理。
-
-法新社确认，这名男子是一名铁路专家，曾与罗卡尔合作参与西非一项铁路工程。
-
-博洛雷最初曾与罗卡尔所属的财团合作，但最终独自拿下项目合约。罗卡尔于2015年指控博洛雷窃取该项目，但他隔年逝世，当时双方的纠纷仍未解决。
-
-涉事男子已被警方扣留，检方也针对这起涉嫌有预谋的袭击事件展开初步调查。
-
-博洛雷旗下的商业帝国拥有庞大的媒体资产，过去也曾在非洲投资多个基础设施项目。
-
-多哥和几内亚均位于非洲西部，曾受法国殖民统治。两国都拥有重要港口，也是博洛雷集团过去在非洲发展港口及物流业务的地区。
-
-这起案件的主要指控之一，是博洛雷涉嫌在2010年多哥总统选举期间，为时任总统福雷·纳辛贝（Faure Gnassingbe）的竞选活动提供媒体服务，以换取利润丰厚的港口经营合约。
-
-一旦罪成，博洛雷和一名高层主管将各面临最长十年监禁，另一名高层主管则面临最长三年监禁。三人也将各面临最高37万5000欧元（约52万6900新元）的罚款。
-
-> 原文出處：[法国媒体大亨涉贪腐出庭受审 遭掌掴被斥“小偷”](https://www.8world.com/world/man-slaps-vincent-bollore-and-calls-him-a-thief-3363521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 英伟达被指曾与中国达成秘密协议 助中企绕过美国出口管制
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_160341.png%3Fitok%3D4H2uICYn&q=75)
-
-据报道，美国晶片巨头英伟达被指在2020年同中国政府达成秘密协议，让中国企业得以绕过美国出口管制的限制，提升人工智能运算能力。
-
-美国哥伦比亚广播公司新闻网（CBS News）引述中国政府和企业文件报道，英伟达在2020年斥资69亿美元，收购以色列网络技术公司迈络思（Mellanox）时，为取得中国监管机构的批准，同北京达成具有法律约束力的协议，承诺继续向中国市场供应晶片。
-
-由于迈络思在中国拥有数亿美元的业务，因此收购案须获得中国反垄断监管机构批准。
-
-协议包含七项条件，其中两项并未公开。英伟达首席法律顾问泰特（Tim Teter）上星期接受美国国会议员质询时证实，其中一项保密条款规定，英伟达不得把迈络思的关键技术转移到美国。
-
-报道指出，中国企业利用迈络思的高速网络技术，将性能较低的英伟达晶片连接起来，组成运算能力更强的系统，用于训练先进的人工智能模型，从而削弱美国出口管制措施的成效。
-
-中国企业的申报文件也显示，一家由中国国有基金控股的企业在2024年5月，利用大约1000枚英伟达H800晶片，组成一个运算系统。不过，目前还不清楚这些晶片是否在美国2023年实施出口禁令前购入。
-
-目前，英伟达、中国政府和涉及事件的中国企业都没有对报道做出回应。
-
-> 原文出處：[英伟达被指曾与中国达成秘密协议 助中企绕过美国出口管制](https://www.8world.com/world/nvidia-secret-agreement-china-3363516)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1460,6 +1432,136 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 
 ---
+## 街头突遇恶意袭击，该如何防身与脱险？
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_01.jpg%3Fitok%3D5kD3e_Tt&q=75)
+
+近日，一名华裔厨师在纽约街头不幸遇害的事件令人痛心，也再次敲响了公共安全的警钟。
+
+突如其来的恶意挑衅与街头暴力，可能发生在任何人身边。面对无法用常理沟通的袭击者，盲目硬拼往往带来更大伤害；如何在混乱中保持冷静、护住要害并安全脱身，是每个普通人都必须掌握的生存必修课。
+
+街头袭击往往没有规则可言，袭击者可能携带凶器、有同伙，或处于酒精及药物影响下，切勿试图与其讲道理。在危机时刻，请始终牢记一个核心原则：生命安全高于财物，安全脱身高于反击，避免纠缠高于争论。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_02.jpg%3Fitok%3Dz7iwnmnN&q=75)
+
+故意撞肩、吐口水或辱骂通常是激怒受害者的陷阱。一旦停下争论，极易演变为肢体冲突。
+
+这时候一定要压制愤怒，不作任何挑衅动作。察觉对方有攻击意图时，立即结束接触并离开。
+
+与此同时，双手自然抬至胸前、掌心朝外（既示弱避战，又构筑防护空间）。不要紧盯对方，也不要完全背对，用余光观察其手部动作、周围环境及潜在同伙。
+
+迅速走向灯光明亮、有监控、有保安或店员的场所（如便利店、商场、酒店大堂）。若发现被尾随，切勿直接回家，避免暴露住址。
+
+一旦发生挥拳、推撞或抓扯，立即将重心放在护住头颈部和寻找逃生空隙上。
+
+当生命受威胁时，立即放弃背包、手机或外套，切勿因拉扯而陷入缠斗。
+
+不要惊慌沉默，应大声呼喊引起注意并指明危险（如“救命！快报警！”或当地紧急求助语），直接向附近的店员、保安或路人求助。
+
+一般上，人在倒地后极易遭受重创，应立即采取以下动作，待出现空隙后迅速起身撤离：
+
+双手抱紧后脑勺与颈部，防止头部撞地；双肘收紧，护住面部及头部两侧；身体尽量蜷缩，保护胸腹部要害。
+
+切记，不要在袭击者撤离后切勿追赶；若怀疑对方持刀或危险物品，立即寻找掩护、拉开距离并报警，切勿徒手搏斗。
+
+不要因为怕麻烦或觉得伤势较轻而放弃追责，合法维权能有效遏制暴力。
+
+立即拨打当地紧急报警电话，清晰说明事发地点、经过及伤情（在海外若语言不通，可要求提供母语翻译）。若袭击涉及歧视或仇恨言论，务必如实向警方说明。
+
+即使肉眼所见仅轻微擦伤，也要排查头部撞击、头晕、恶心等隐性内伤。完整保留急诊与医疗记录，作为后续法律维权的关键依据。
+
+趁记忆清晰记录时间、地点、袭击者外貌衣着特征；联系周边商家及警方调取监控，防止录像过期覆盖；寻找目击者并留存联系方式。必要时可寻求律师协助，了解合法自卫边界与后续赔偿程序。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ls_lifetips_how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street_03.jpg%3Fitok%3D2oJ3S95V&q=75)
+
+夜间尽量结伴而行，避开偏僻暗巷，选择照明充足、营业店铺多的路线或正规交通工具。
+
+在路口、地铁站、停车场等区域，避免长时间佩戴降噪耳机或低头刷手机，随时留意异常脚步声与刻意接近的人。
+
+养成留意沿途便利店、警务室等避险点的习惯，遇险时果断改道。可参加正规防身课程，重点学习摆脱抓扯与安全撤离技巧。
+
+真正懂得自卫的人，不是能够把袭击者打倒的人，而是在危险来临时，能够冷静判断、保护自己，并且平安回家的人。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[街头突遇恶意袭击，该如何防身与脱险？](https://www.8world.com/life/how-to-protect-yourself-and-escape-when-suddenly-attacked-on-the-street-3363821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
+## 发文悼念纽约遇害华裔厨师，刘亦菲捐出6万美元帮助受害者家人
+
+*2026-12-08*
+
+没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
+
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_liu-yifei-donates-to-new-york-slain-chef-family.jpeg%3Fitok%3D3LmBWM_j&q=75)
+
+Liu Yifei mourns Chinese chef killed in New York, donates US$60,000 to help his family
+
+Liu Yifei posted a tribute on Dec 8 over the killing of Chinese chef Liang Jiecai in New York, saying she was angry and heartbroken, and donated US$60,000 (about S$77,588) to help his family through the ordeal. In her post, Liu said Liang had worked hard all his life before tragedy struck suddenly, and called on society to support one another when others fall into hardship, providing practical help through collective action. Liang moved to the United States in 2022 and worked as a chef at a Cantonese restaurant in New York. He was attacked while taking the subway home after work, suffered severe head injuries, and died on Dec 4 after undergoing surgery in hospital.
+
+刘亦菲8日就纽约华裔厨师梁杰财遇害事件发文悼念，表示愤怒与心痛，并捐出6万美元（约7万7588新元）协助家属度过难关。
+
+刘亦菲在文中称，梁杰财一生勤奋却突遭不幸，呼吁社会在他人陷入困境时彼此扶持，以团结行动提供实际帮助。
+
+梁杰财于2022年移居美国，在纽约一家粤菜餐馆任厨师；他下班搭地铁回家途中遇袭，头部重创，送院手术后于12月4日离世。
+
+（综合讯）拥有美国籍的刘亦菲近日因纽约华裔厨师梁杰财遇害事件引起关注。事发后，她迟迟未公开表态，遭部分网民涌入社交平台留言要求回应。刘亦菲今天（8日）终于发文悼念死者，除了表达对家属的支持，更捐出6万美元（约7万7588新元），希望实际帮助受害者家人度过难关。
+
+刘亦菲在微博发文表示，得知事件后感到愤怒与心痛，并提到梁杰财一生勤奋，只希望为自己所爱的人提供更好的生活，如今却遭遇不幸，令人难以接受。她也感慨，这个世界不应该辜负每一位努力生活的人，呼吁社会在有人陷入困境时彼此扶持，以团结的力量伸出援手。
+
+文末，她特别向梁杰财致意，写下：“永远怀念Jacky（梁杰财），我们的心与他的家人同在。”
+
+梁杰财于2022年移居美国，在纽约一家粤菜餐馆担任厨师。事发当晚，他下班后搭乘地铁回家，途中遭人袭击，头部重创，送院接受紧急手术后，最终于12月4日不幸离世。事件曝光后引起外界广泛关注。
+
+![刘亦菲晒零滤镜生图，素颜获网友大赞](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F202261110_ent_liu-yifei_01.jpg%3Fitok%3DHA2WXs8t&q=75)
+
+中国2026 VOGUE盛典 迪丽热巴嘴衔蝴蝶获封“毯神”、刘亦菲压轴当“凤凰神女”
+
+![中国2026 VOGUE盛典 迪丽热巴嘴衔蝴蝶获封“毯神”、刘亦菲压轴当“凤凰神女”](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F24%2F20261024_ls_vogue_dilireba.jpg%3Fitok%3DRgNBdZSR&q=75)
+
+网传950万天价片酬吓跑剧组，刘亦菲因3年没戏拍痛失4代言？
+
+![网传950万天价片酬吓跑剧组，刘亦菲因3年没戏拍痛失4代言？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_liu-yi-fei_01_0.jpg%3Fitok%3DgGofpauf&q=75)
+
+刘亦菲晒合照竟裁掉越南女星，挨轰“缺乏素养”！
+
+![刘亦菲晒合照竟裁掉越南女星，挨轰“缺乏素养”！](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260910_ent_liu-yifei.jpg%3Fitok%3DLYIOgxwJ&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[发文悼念纽约遇害华裔厨师，刘亦菲捐出6万美元帮助受害者家人](https://www.8world.com/e-news/liu-yifei-donates-to-new-york-slain-chef-family-3363791)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 田曦薇提告黑粉，索賠之外，还要求對方露臉录影道歉！
 
 *2026-12-08*
@@ -1468,7 +1570,7 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 
 （综合讯）中国女星田曦薇近日对多次恶意抹黑她的网民采取法律行动，相关名誉权案件于今天（8日）在福建闽侯县人民法院开庭。除了要求对方删除侵权内容、公开道歉及赔偿损失，她更提出特别要求，必须由被告本人露脸拍摄道歉视频，并将道歉声明置顶30天。
 
-据报道，一名网民长期在微博账号发布多篇贬损田曦薇的言论。田曦薇团队决定提告，要求对方在个人微博主页公开道歉，除了发布亲笔签名及捺印的声明，还必须亲自出镜录制道歉影片，连续发布至少30天，相关内容也须经过田曦薇及法官审核。
+据报道，一名网民长期在微博账号发布多篇贬损田曦薇的言论。田曦薇团队决定提告，要求对方在个人微博主页公开道歉，除了发布亲笔签名及捺印的声明，还必须亲自出镜录制道歉视频，连续发布至少30天，相关内容也须经过田曦薇及法官审核。
 
 赔偿方面，田曦薇要求对方支付5万人民币（约9698新元）精神损害抚慰金，以及1.01万人民币（约1959新元）元维权合理开支。
 
@@ -1905,66 +2007,6 @@ Jok Thong以曼谷街头的粥店为灵感，推出泰式粥品，搭配按照Ch
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[癌过有情天！日本服装设计师Yoshiyuki Konishi小西良幸宣布与离婚20年前妻复婚](https://www.8world.com/jk-zone/japanese-designer-yoshiyuki-konishi-remarries-ex-wife-20-years-after-3363576)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 人在牢狱 吴宗宪曝NONO仍在“宪宪家族”群组
-
-*2026-12-08*
-
-没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬
-
-因为杨林的一句话，陈升和齐秦在餐厅打起来了！
-
-金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_nono-is-still-in-jacky-wu-family-group-chat.png%3Fitok%3DIl-saRLR&q=75)
-
-NONO still in ‘Xian Xian Family’ group chat despite being in prison, says Jacky Wu
-
-NONO has been sentenced to two years and six months in prison in a sexual assault case and has already started serving his term. Jacky Wu revealed that although NONO has not spoken in the “Xian Xian Family” group chat for many years, he has never left the group. Wu said that if NONO applies for parole after serving one and a half years and it is approved, he could be released as early as two months later and restart his life. Separately, Wu will reunite with Lulu and Hank Chen to host the new variety show Super Big Hot, which is expected to start airing on Jan 17, 2027.
-
-NONO因性侵案被判2年6个月，目前已入狱服刑；吴宗宪透露，NONO多年未在“宪宪家族”群组发言，但一直没有退群。
-
-吴宗宪表示，若NONO服刑满1年半后申请假释获准，最快可在之后两个月内出狱，重新展开生活。
-
-另外，吴宗宪将与Lulu、陈汉典再度合体，主持全新综艺节目《超级大热门》，预计2027年1月17日起播出。
-
-（综合讯）NONO因性侵案罪成，被判刑2年6个月，目前已入狱服刑。近日，吴宗宪谈及NONO时透露，对方虽然已经多年没有在“宪宪家族”群组发言，却始终没有退出群组。
-
-吴宗宪表示，NONO服刑达到1年半后，预计可能申请假释，若获批准，最快有机会在之后两个月内出狱，重新开始生活。
-
-他感慨表示，NONO在群组里潜水多年，始终舍不得退出，自己对此也感到难。
-
-另一方面，吴宗宪、Lulu及陈汉典将再度合体，主持全新综艺节目《超级大热门》，节目预计于2027年1月17日起播出。
-
-NONO入狱后，朱海君被目击现身旗山天后宫
-
-![NONO入狱后，朱海君被目击现身旗山天后宫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_angel-chu-spotted-at-qishan-tianhou-temple-after-nono-imprisonment.jpeg%3Fitok%3DDBD-7seX&q=75)
-
-NONO刚入狱，另涉性侵女员工、猥亵粉丝案 二审仍判无罪
-
-![NONO刚入狱，另涉性侵女员工、猥亵粉丝案 二审仍判无罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F23%2F20260423_ent_nono.jpg%3Fitok%3DUnL-p8dC&q=75)
-
-NONO性侵未遂案上诉遭驳回，确定入狱服刑2年半！检方启动防逃机制
-
-![NONO性侵未遂案上诉遭驳回，确定入狱服刑2年半！检方启动防逃机制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_nono.jpg%3Fitok%3Dlrl2OLBS&q=75)
-
-Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
-
-Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[人在牢狱 吴宗宪曝NONO仍在“宪宪家族”群组](https://www.8world.com/e-news/nono-did-not-leave-jack-wu-group-chat-3363546)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -2541,54 +2583,6 @@ B. 算了，没带就没带吧！反正没有十万火急的大事，既来之�
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！](https://www.8world.com/life/quiz-are-you-a-control-freak-or-a-free-spirit-when-you-left-your-phone-at-3362921)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 把优质狗粮当一餐 “Human-grade”宠物食品真的可以安心吃？
-
-*2026-12-07*
-
-一名新加坡女生为了支持同学创业，竟把狗粮当成晚餐，还一口气吃光两包！她将同学研发的三文鱼鳕鱼味和鸭肉味“人类级别”（Human-grade）湿狗粮解冻、加味精加热后当正餐享用。“Human-grade”这个标签通常仅代表“原料达到人类食用级别”，并不意味着整款产品的营养配方、加工杀菌与监管标准都符合人类食品规范。偶尔出于好奇尝一两口未必伤身，但若当成正餐长期食用，健康隐患可不小。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_01.jpg%3Fitok%3DerFyK5qx&q=75)
-
-一名新加坡女生为了支持同学创业，竟把狗粮当成晚餐，还一口气吃光两包！
-
-她将同学研发的三文鱼鳕鱼味和鸭肉味“人类级别”（Human-grade）湿狗粮解冻、加味精加热后当正餐享用。
-
-“Human-grade”这个标签通常仅代表“原料达到人类食用级别”，并不意味着整款产品的营养配方、加工杀菌与监管标准都符合人类食品规范。偶尔出于好奇尝一两口未必伤身，但若当成正餐长期食用，健康隐患可不小。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_03.jpg%3Fitok%3DecPxrsxj&q=75)
-
-猫狗与人类的生理代谢截然不同，狗粮配方专为动物打造，若人类长期照单全收，容易引发以下失衡：
-
-脂溶性维生素过量：部分狗粮会强化维生素A和D，人类过量摄取会在体内累积，长期恐导致肝脏损伤、骨骼疼痛及高钙血症。
-
-高蛋白与高嘌呤负担：动物蛋白、内脏与肉粉比例偏高，长期大量食用会加重代谢负担，推高尿酸、痛风及结石风险。
-
-缺乏纤维与维生素C：狗粮无法提供人体必需的膳食纤维与植物营养素，长期代餐容易引发营养不良及便秘。
-
-该名女生在视频中先解冻再开火加热，虽能降低部分微生物风险，却未必能完全消除隐患。宠物食品与人类食品的加工、包装及储运标准不同，尤其是生肉、冻干或未经充分杀菌的产品，较易潜藏沙门氏菌、大肠杆菌及李斯特菌。若解冻温控不当或加热不彻底，轻则腹痛、腹泻、呕吐，重则引发严重感染。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_bodysos_is-human-grade-et-food-really-safe-for-humans_02.jpg%3Fitok%3DDOTSJ3jH&q=70)
-
-为补充钙质与矿物质，狗粮常添加骨粉、软骨及特定内脏，此外不少湿粮为提升适口性，钠和脂肪含量也偏高。这些成分未必有毒，但若处理与加工未达人类食用级标准，未磨细的骨骼碎片可能划伤消化道，而长期高油高钠饮食，更会对血压与心血管造成负担。
-
-说到底，“原料可给人吃”与“成品适合人吃”完全是两回事。若真把狗粮当成日常蛋白质来源或平价代餐，可就是拿自己的健康开玩笑了！
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[把优质狗粮当一餐 “Human-grade”宠物食品真的可以安心吃？](https://www.8world.com/bodysos/is-human-grade-et-food-really-safe-for-humans-3362821)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

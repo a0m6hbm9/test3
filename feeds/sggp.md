@@ -32,9 +32,9 @@
 
 12月7日，2025—2030年任期第一届胡志明市党部执委会召开第十一次会议（扩大会议）。党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持会议。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[胡志明市市委书记陈留光：从2027年伊始便全面提速](https://cn.sggp.org.vn/胡志明市市委书记陈留光从2027年伊始便全面提速-post147362.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -46,9 +46,9 @@
 
 12月7日上午，越南政府总理黎明兴与捷克共和国总理安德烈·巴比什（Andrej Babiš）举行了会谈。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[越南与捷克竭尽全力将战略伙伴关系框架内涵落到实处](https://cn.sggp.org.vn/越南与捷克竭尽全力将战略伙伴关系框架内涵落到实处-post147366.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -74,9 +74,9 @@
 
 12月7日上午，2025-2030年任期第一届胡志明市党部执委会举行第十一次会议（扩大会议）。党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持会议。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[胡志明市党部执委会第十一次会议开幕](https://cn.sggp.org.vn/胡志明市党部执委会第十一次会议开幕-post147346.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -88,9 +88,9 @@
 
 据越通社报道，据国会办公厅的消息，12月7日上午，国会常委会将在河内举行以“为国家快速可持续发展目标创新立法思维”为主题的第二次立法论坛。党中央政治局委员、国会主席陈青敏和各位党中央委员主持论坛。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[越南国会主席陈青敏将主持关于创新立法思维的论坛](https://cn.sggp.org.vn/越南国会主席陈青敏将主持关于创新立法思维的论坛-post147284.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -107,6 +107,20 @@
 2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[苏林总书记、国家主席：为海外越南人参与国家发展创造更多机会](https://cn.sggp.org.vn/苏林总书记国家主席为海外越南人参与国家发展创造更多机会-post147425.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金
+
+*2026-12-08*
+
+12月8日下午，在2026—2031年任期第十一届胡志明市人民议会第八次会议上，各代表小组就经济社会领域的重点问题进行了分组讨论。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金](https://cn.sggp.org.vn/胡志明市2027年要实现104增长需动员逾1000万亿元社会投资资金-post147430.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -152,20 +166,6 @@
 
 
 ---
-## 捷克总理：越南青年将成为推动两国合作项目落地的重要力量
-
-*2026-12-08*
-
-据越通社报道，捷克总理安德烈·巴比什（Andrej Babiš）表示，越南青年，特别是河内国立大学的大学生将为推动两国合作项目落地发挥重要作用。捷克希望重启越南护理人员赴捷工作计划，进一步深化两国在医疗卫生、教育培训和人才交流等领域的合作。
-
-![泰国总理阿努廷抵达河内出席第十一届伊洛瓦底江—湄南河—湄公河经济合作战略峰会。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_28%2Fthai-pm-3295-6653.jpeg&q=75)
-
-泰国总理阿努廷抵达河内出席第十一届伊洛瓦底江—湄南河—湄公河经济合作战略峰会
-
-> 原文出處：[捷克总理：越南青年将成为推动两国合作项目落地的重要力量](https://cn.sggp.org.vn/捷克总理越南青年将成为推动两国合作项目落地的重要力量-post147416.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 胡志明市潮州义安会馆恭祝周仓将军宝诞
 
 *2026-12-08*
@@ -180,15 +180,43 @@
 
 
 ---
+## 新加坡国会议长谢健平访问北宁
+
+*2026-12-08*
+
+据越通社报道，12月8日，北宁市市委书记阮鸿泰会见了来访的新加坡国会议长谢健平（Seah Kian Peng）代表团一行。
+
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
+
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
+
+> 原文出處：[新加坡国会议长谢健平访问北宁](https://cn.sggp.org.vn/新加坡国会议长谢健平访问北宁-post147427.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 胡志明市拟于2027年继续实行免费公交政策
+
+*2026-12-08*
+
+自2027年1月1日至12月31日，凡乘坐全部运营线路均在胡志明市行政区划范围内的市内公交车的乘客，均可享受100%的票价补贴。
+
+![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
+
+预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
+
+> 原文出處：[胡志明市拟于2027年继续实行免费公交政策](https://cn.sggp.org.vn/胡志明市拟于2027年继续实行免费公交政策-post147426.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 顺化市优先吸引先进技术和高附加值项目
 
 *2026-12-08*
 
 据越通社报道，顺化市正着力开展有选择性的招商引资工作，优先吸引技术先进、附加值高、资源利用高效、环境友好且对当地经济具有较强辐射带动能力的投资项目。
 
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+![各代表小组在胡志明市人民议会会议上进行讨论。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fcac-to-thao-luan-tai-ky-hop-hdnd-tphcm-2454-9808.jpg&q=75)
 
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金
 
 > 原文出處：[顺化市优先吸引先进技术和高附加值项目](https://cn.sggp.org.vn/顺化市优先吸引先进技术和高附加值项目-post147423.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -256,39 +284,11 @@ DatVietVAC正式在胡志明市证券交易所挂牌上市 市值逾6万1000亿�
 
 截至12月8日亚洲市场交易时段，世界油价连续第四个交易日下跌。显示供应改善的迹象压过了市场对霍尔木兹海峡运输中断的担忧。
 
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+![各代表小组在胡志明市人民议会会议上进行讨论。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fcac-to-thao-luan-tai-ky-hop-hdnd-tphcm-2454-9808.jpg&q=75)
 
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金
 
 > 原文出處：[油价连续第四个交易日下跌](https://cn.sggp.org.vn/油价连续第四个交易日下跌-post147418.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 安江省：成立外务厅，旅游厅停止运作
-
-*2026-12-08*
-
-12月8日，在第十一届安江省人民议会第八次会议（专题会议）上，各位代表一致通过关于调整、健全安江省人委会所属专责机构的决议，新机构自2027年1月1日起正式运行。
-
-![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
-
-2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
-
-> 原文出處：[安江省：成立外务厅，旅游厅停止运作](https://cn.sggp.org.vn/安江省成立外务厅旅游厅停止运作-post147412.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 胡志明市拟为学生提供最高70万元的安全游泳课程补助
-
-*2026-12-08*
-
-预计从2027年初起，胡志明市公立普通教育单位的三、四、五年级学生将获得每人每期最高70万元的补助，用于参加安全游泳课程。
-
-![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
-
-预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
-
-> 原文出處：[胡志明市拟为学生提供最高70万元的安全游泳课程补助](https://cn.sggp.org.vn/胡志明市拟为学生提供最高70万元的安全游泳课程补助-post147409.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -298,9 +298,9 @@ DatVietVAC正式在胡志明市证券交易所挂牌上市 市值逾6万1000亿�
 
 据2026年11月政府例行会议公布的数据显示，今年前11个月，越南累计出口额达5647亿美元。其中，11月FDI经济出口额达556亿美元，增长79%；内资经济出口额近100亿美元，增长17.5%。
 
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+![各代表小组在胡志明市人民议会会议上进行讨论。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fcac-to-thao-luan-tai-ky-hop-hdnd-tphcm-2454-9808.jpg&q=75)
 
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金
 
 > 原文出處：[越南出口发力冲刺2026年6000亿美元大关](https://cn.sggp.org.vn/越南出口发力冲刺2026年6000亿美元大关-post147399.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -366,9 +366,9 @@ DatVietVAC正式在胡志明市证券交易所挂牌上市 市值逾6万1000亿�
 
 据越通社报道，越南查鱼产业提出2027年全国查鱼产量保持在约190万吨，并力争实现出口额达24亿美元的目标。
 
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+![各代表小组在胡志明市人民议会会议上进行讨论。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fcac-to-thao-luan-tai-ky-hop-hdnd-tphcm-2454-9808.jpg&q=75)
 
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金
 
 > 原文出處：[越南查鱼力争2027年出口额达24亿美元](https://cn.sggp.org.vn/越南查鱼力争2027年出口额达24亿美元-post147376.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -385,6 +385,34 @@ DatVietVAC正式在胡志明市证券交易所挂牌上市 市值逾6万1000亿�
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
 > 原文出處：[Shark Thủy 被提议判处无期徒刑](https://cn.sggp.org.vn/shark-thuy-被提议判处无期徒刑-post147354.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 安江省：成立外务厅，旅游厅停止运作
+
+*2026-12-08*
+
+12月8日，在第十一届安江省人民议会第八次会议（专题会议）上，各位代表一致通过关于调整、健全安江省人委会所属专责机构的决议，新机构自2027年1月1日起正式运行。
+
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
+
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
+
+> 原文出處：[安江省：成立外务厅，旅游厅停止运作](https://cn.sggp.org.vn/安江省成立外务厅旅游厅停止运作-post147412.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 胡志明市拟为学生提供最高70万元的安全游泳课程补助
+
+*2026-12-08*
+
+预计从2027年初起，胡志明市公立普通教育单位的三、四、五年级学生将获得每人每期最高70万元的补助，用于参加安全游泳课程。
+
+![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
+
+预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
+
+> 原文出處：[胡志明市拟为学生提供最高70万元的安全游泳课程补助](https://cn.sggp.org.vn/胡志明市拟为学生提供最高70万元的安全游泳课程补助-post147409.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -408,9 +436,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月8日上午，各银行越南盾（VND）兑美元（USD）和人民币（NDT）汇率同步下跌。
 
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+![各代表小组在胡志明市人民议会会议上进行讨论。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fcac-to-thao-luan-tai-ky-hop-hdnd-tphcm-2454-9808.jpg&q=75)
 
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金
 
 > 原文出處：[12月8日汇率：美元和人民币汇率同步下跌](https://cn.sggp.org.vn/12月8日汇率美元和人民币汇率同步下跌-post147406.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -422,9 +450,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 目前，胡志明市辖区内的毒品罪犯正呈现团伙化、组织严密化趋势，且有外籍人士深度参与，形成跨国犯罪网络，作案手法日趋隐蔽狡猾。
 
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
 
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[胡志明市成功破获近7000起毒品案 警惕跨国操控作案新手段](https://cn.sggp.org.vn/胡志明市成功破获近7000起毒品案-警惕跨国操控作案新手段-post147407.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -436,9 +464,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
 
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+![各代表小组在胡志明市人民议会会议上进行讨论。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fcac-to-thao-luan-tai-ky-hop-hdnd-tphcm-2454-9808.jpg&q=75)
 
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金
 
 > 原文出處：[ESG标准化——提升上市企业竞争力](https://cn.sggp.org.vn/esg标准化提升上市企业竞争力-post147403.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -483,20 +511,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
 
 > 原文出處：[预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴](https://cn.sggp.org.vn/预计向盛安昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴-post147411.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 广治省批准两项总投资超6648万美元的排雷项目
-
-*2026-12-08*
-
-12月8日，广治省人委会表示，已批准该省以北和以南地区两项炸弹、地雷及未爆物清除项目第八阶段总体规划，预计总经费超过6648万美元。
-
-![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
-
-预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
-
-> 原文出處：[广治省批准两项总投资超6648万美元的排雷项目](https://cn.sggp.org.vn/广治省批准两项总投资超6648万美元的排雷项目-post147405.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---

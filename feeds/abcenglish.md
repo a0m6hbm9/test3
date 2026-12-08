@@ -1,3 +1,13 @@
+## AfD to lead Germany's first far-right state government since World War II
+
+*2026-12-08*
+
+The Alternative for Germany (AfD) party will form the country's first far-right state government since World War II, marking another setback for Chancellor Friedrich Merz and prompting protests.
+
+> 原文出處：[AfD to lead Germany's first far-right state government since World War II](https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Less online bullying, sexual harassment of children after social media ban
 
 *2026-12-08｜Ewa Staszewska and Nicole Asher*
@@ -235,13 +245,3 @@ Super Netball will go ahead with a series of rule changes for the 2027 season de
 Ryan Gilligan's mum founded RecycleAbilities to support her son's communication and decision making.
 
 > 原文出處：[Canberra man recycles one-millionth container through ACT deposit scheme](https://www.abc.net.au/news/2026-12-08/canberra-man-recycles-one-millionth-container/107474978)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Driver loses bid to keep identity secret after pregnant woman's death
-
-*2026-12-08｜Alexandra Alvaro*
-
-A magistrate rejects a bid from a teenager charged over a crash that killed a pregnant woman to keep his name out of the media.
-
-> 原文出處：[Driver loses bid to keep identity secret after pregnant woman's death](https://www.abc.net.au/news/2026-12-08/narre-warren-fatal-crash-teen-court-sayera-zaki-aylin/107474596)｜授權：版權屬澳洲廣播公司（ABC）及公眾
