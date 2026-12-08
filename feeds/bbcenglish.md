@@ -132,7 +132,7 @@ The number of meetings Andy Burnham had with the scandal-hit club may be about t
 
 *2026-12-08*
 
-Betting on the Senate is a gamble nonetheless, one that offers a window into the congresswoman's political calculations.
+Betting on the Senate is a gamble nonetheless, one that offers a window into her political calculations.
 
 > 原文出處：[AOC puts White House ambitions on hold with safer bet on Senate run](https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 

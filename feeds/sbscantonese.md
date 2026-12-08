@@ -1,3 +1,13 @@
+## Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施
+
+*2026-12-09*
+
+Practise speaking the dialogue from episode #124 Talking about accessibility - 讓我們一同練習上星期在第 124 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese
+
+> 原文出處：[Bonus Practice: #124 Asking about accessibility (Med) - 【SBS學英語】重溫 124 集：了解無障礙設施](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/bonus-practice-124-talking-about-accessibility/kb49nhxkm)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
+
+
+---
 ## SBS 晚間新聞 (2026 年 12 月 8 日)
 
 *2026-12-08*
@@ -985,13 +995,3 @@ Experts say racism is still underreported in Australia, but recent research show
 2026 年 11 月 26 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
 
 > 原文出處：[SBS九點半新聞 (2026 年 11 月 26 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-26112026/1m46scgjg)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾
-
-
----
-## SBS 晚間新聞 (2026 年 11 月 25 日)
-
-*2026-11-25*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-> 原文出處：[SBS 晚間新聞 (2026 年 11 月 25 日)](https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261125-sbscantonese-nightly-news/8hognvgps)｜授權：版權屬澳洲特別廣播服務公司（SBS）及公眾

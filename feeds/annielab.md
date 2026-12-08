@@ -3682,7 +3682,7 @@ Annie Lab曾聯繫上述兩個YouTube頻道，以詢問更多資訊，惟截稿�
 
 這些以她為主角的影片，故事主軸都圍繞一名聲稱被不忠丈夫拋棄的單親媽媽帶着年幼兒子艱難過活，影片內容富有戲劇色彩、鏡頭角度多變。這系列影片的敘事和越南網絡影片常見的「貧困單親媽媽田野生活」內容相似。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1.png&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_7.1.png&q=65)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45)
 

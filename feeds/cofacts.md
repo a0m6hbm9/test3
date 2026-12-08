@@ -1,3 +1,13 @@
+## เงินไม่เค้า
+
+*2026-12-08｜Cofacts 真的假的（社群查核資料）*
+
+เงินไม่เค้า
+
+> 原文出處：[เงินไม่เค้า](https://cofacts.tw/article/1yjj0hasl8972)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://youtube.com/shorts/7pgvZRB2LOw?si=IQ-Y7cFa6VVhgDfR
 
 *2026-12-08｜Cofacts 真的假的（社群查核資料）*
@@ -1337,13 +1347,3 @@ https://vt.tiktok.com/ZSsKKqdHe/
 https://wa.me/+601160907489
 
 > 原文出處：[https://wa.me/+601160907489](https://cofacts.tw/article/gqszjh3ygsvk)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 是這樣的，聽鄰居說你們家車位要出售是嗎？
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-是這樣的，聽鄰居說你們家車位要出售是嗎？
-
-> 原文出處：[是這樣的，聽鄰居說你們家車位要出售是嗎？](https://cofacts.tw/article/3406w4polnv91)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

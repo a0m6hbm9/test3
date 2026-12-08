@@ -486,11 +486,11 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 
 ---
-## 亚洲开发银行支持越南与老挝开展扩大跨境电力贸易研究
+## ESG标准化——提升上市企业竞争力
 
-*2026-12-08*
+*2026-12-09*
 
-老挝与越南日前已同意将在亚洲开发银行（ADB）的支持下，就两国电力基础设施、相关法规及贸易机制开展一项联合研究，以扩大跨境电力贸易活动。
+面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
 
 ![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
 
@@ -498,7 +498,7 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
 
-> 原文出處：[亚洲开发银行支持越南与老挝开展扩大跨境电力贸易研究](https://zh.vietnamplus.vn/article-post272266.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[ESG标准化——提升上市企业竞争力](https://zh.vietnamplus.vn/article-post272241.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

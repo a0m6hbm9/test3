@@ -1,3 +1,53 @@
+## Live: Minister defends Labor's action on bracket creep after rate hold
+
+*2026-12-08｜Joshua Boscaini*
+
+Amanda Rishworth defends the federal government's moves to address bracket creep. Follow live.
+
+> 原文出處：[Live: Minister defends Labor's action on bracket creep after rate hold](https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Live: Woolworths and Australia Post react to major cyber attacks
+
+*2026-12-08｜Brianna Morris-Grant and Jason Dasey*
+
+Woolworths is dealing with the fallout from its second cyber attack in days, which forced the suspension of online shopping services, while Australia Post faces questions over a separate data breach affecting five million customers. Follow our live business blog.
+
+> 原文出處：[Live: Woolworths and Australia Post react to major cyber attacks](https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Nurse sends angry essay to politicians after child removed from waitlist
+
+*2026-12-08｜Jade Toomey*
+
+The mother says she was forced to use her knowledge of the public health system to get her daughter seen by a paediatric immunologist after the child was culled from a years-long waitlist.
+
+> 原文出處：[Nurse sends angry essay to politicians after child removed from waitlist](https://www.abc.net.au/news/2026-12-09/canberra-nurse-essay-paediatric-allergy-waitlist/107475868)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Apprentice jockey's death triggers Racing NSW policy changes
+
+*2026-12-08｜Lily Plass*
+
+The death of a French apprentice jockey has triggered a review of Racing NSW rules surrounding injured horses returning to work.
+
+> 原文出處：[Apprentice jockey's death triggers Racing NSW policy changes](https://www.abc.net.au/news/2026-12-09/racing-nsw-announces-changes-after-jockey-death-inquest/107471302)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Police lock down Gold Coast streets after car ploughs into unit
+
+*2026-12-08｜Ciara Jones*
+
+Emergency services were called at about 4am after a vehicle reportedly crashed into a home on Coolangatta Road, setting it alight.
+
+> 原文出處：[Police lock down Gold Coast streets after car ploughs into unit](https://www.abc.net.au/news/2026-12-09/gold-coast-lockdown-car-crash-unit-fire/107477800)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Farmers and environmental groups raise concerns about Coalition's gas plan
 
 *2026-12-08｜Jean Bell*
@@ -48,13 +98,13 @@ There are calls to expand a NSW court diversion program helping people with inte
 
 
 ---
-## ADF officers took jobs with US arms firms despite conflicts of interest
+## Army officer believed he had conflict of interest before taking weapons job
 
 *2026-12-08｜Mark Willacy*
 
 A high-ranking Australian Army officer told the Department of Defence he believed he had an "actual" conflict of interest in joining Lockheed Martin, Freedom of Information documents show.
 
-> 原文出處：[ADF officers took jobs with US arms firms despite conflicts of interest](https://www.abc.net.au/news/2026-12-09/adf-officers-conflict-of-interest-lockheed-martin/107470824)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Army officer believed he had conflict of interest before taking weapons job](https://www.abc.net.au/news/2026-12-09/adf-officers-conflict-of-interest-lockheed-martin/107470824)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -195,53 +245,3 @@ The website and rewards program of Australia's largest supermarket remain "tempo
 The US Justice Department indicts a Chinese electronics executive working on behalf of Megaspeed, alleging they conspired with other businessmen to divert computer servers containing Nvidia's AI chips to China.
 
 > 原文出處：[US Justice Department indicts CEO over alleged Nvidia chip smuggling](https://www.abc.net.au/news/2026-12-09/us-megaspeed-indictment-chip-smuggling/107477716)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Trump's envoy to Israel hits out at settler violence in West Bank
-
-*2026-12-08｜Matthew Doran*
-
-US Ambassador Mike Huckabee says it is difficult to understand how Israel could pursue Palestinian criminals while taking months to prosecute offences allegedly committed by Israelis in the West Bank.
-
-> 原文出處：[Trump's envoy to Israel hits out at settler violence in West Bank](https://www.abc.net.au/news/2026-12-09/mike-huckabee-envoy-criticises-israel-settlers/107477684)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Zelenskyy urges US-Europe unity as Trump threatens troop pullout and Kyiv aid cuts
-
-*2026-12-08*
-
-A looming budget fight in US Congress could shut down the federal government, with Defense Secretary Pete Hegseth indicating he could withdraw troops from Europe and end aid to Ukraine.
-
-> 原文出處：[Zelenskyy urges US-Europe unity as Trump threatens troop pullout and Kyiv aid cuts](https://www.abc.net.au/news/2026-12-09/us-threatens-to-withdraw-ukraine-aid-russia-government-shutdown/107477618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Alexandria Ocasio-Cortez announces 2028 run for Senate
-
-*2026-12-08｜Claire Campbell*
-
-The 37-year-old will run in New York Senator Chuck Schumer's seat after he announced he would not seek re-election.
-
-> 原文出處：[Alexandria Ocasio-Cortez announces 2028 run for Senate](https://www.abc.net.au/news/2026-12-09/alexandria-ocasio-cortez-announces-run-for-senate/107477566)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## AfD to lead Germany's first far-right state government since World War II
-
-*2026-12-08*
-
-The Alternative for Germany (AfD) party will form the country's first far-right state government since World War II, marking another setback for Chancellor Friedrich Merz and prompting protests.
-
-> 原文出處：[AfD to lead Germany's first far-right state government since World War II](https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Less online bullying, sexual harassment of children after social media ban
-
-*2026-12-08｜Ewa Staszewska and Nicole Asher*
-
-Australian children are experiencing less online harm than before the social media ban but more complex types of abuse, such as sexual extortion or catfishing, persist.
-
-> 原文出處：[Less online bullying, sexual harassment of children after social media ban](https://www.abc.net.au/news/2026-12-08/social-media-ban-linked-to-lower-online-harms/107477334)｜授權：版權屬澳洲廣播公司（ABC）及公眾
