@@ -164,40 +164,6 @@
 
 
 ---
-## Pendekatan DBNA percepat pengeluaran geran tanah hingga 30 kali ganda - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-22.49.06.jpeg&q=75)
-
-SERIAN, 7 Dis: Pendekatan Persatuan Kebangsaan Dayak Bidayuh (DBNA) dalam membantu mempercepatkan proses pengukuran tanah Hak Adat Bumiputera (NCR) berpotensi meningkatkan kadar pengeluaran geran tanah sehingga 30 kali ganda berbanding kaedah konvensional.
-
-Timbalan Premier Sarawak, Datuk Amar Douglas Uggah Embas berkata, pendekatan itu memberi peluang kepada masyarakat mengambil inisiatif sendiri dalam melaksanakan persediaan pengukuran tanah mengikut garis panduan yang ditetapkan Jabatan Tanah dan Survei (JTS).
-
-Menurutnya, kaedah berkenaan sah di sisi undang-undang kerana pelaksanaannya telah dibincangkan dan dipersetujui bersama JTS.
-
-“Berdasarkan pengalaman di kawasan saya, saya menggunakan pakai model DBNA.
-
-“Melalui pendekatan itu, saya melihat kita mampu mempercepatkan pengeluaran hak milik tanah sehingga hampir 20 hingga 30 kali ganda berbanding sebelum ini kerana kita sendiri melaksanakan kerja-kerja pengukuran tanah,” katanya.
-
-Beliau berkata demikian ketika ditemui pemberita selepas berkempen bersama calon Gabungan Parti Sarawak (GPS) bagi kerusi Dewan Undangan Negeri (DUN) Bukit Semuja, John Ilus di Kampung Triboh, di sini, hari ini.
-
-Mengulas lanjut, Uggah berkata, antara kekangan utama kaedah konvensional ialah keperluan semua pemilik tanah berjiran hadir secara serentak bagi membolehkan kerja-kerja pengukuran dilaksanakan.
-
-Bagaimanapun katanya, menerusi pendekatan DBNA, pemilik tanah boleh mengadakan mesyuarat terlebih dahulu menetapkan tarikh bersesuaian dan melaksanakan pengukuran secara bersama.
-
-“Dengan cara itu, proses berkenaan dapat diteruskan tanpa perlu menunggu kehadiran setiap pemilik tanah secara berasingan,” ujarnya.
-
-Dalam pada itu, beliau berkata, kerajaan memahami kebimbangan serta harapan rakyat berhubung kelewatan proses pengukuran dan pengeluaran hak milik tanah NCR.
-
-Sehubungan itu, kerajaan turut meningkatkan kapasiti JTS menerusi penambahan lebih 400 kakitangan bagi memperkukuh keupayaan penyampaian perkhidmatan jabatan berkenaan.
-
-Bagaimanapun, Uggah berharap JTS terus meningkatkan keupayaan dan prestasi kerja bagi memastikan proses pengukuran serta pengeluaran geran tanah dapat dipercepatkan demi kepentingan rakyat.-TVS
-
-> 原文出處：[Pendekatan DBNA percepat pengeluaran geran tanah hingga 30 kali ganda - TVS](https://www.tvsarawak.my/2026/12/07/pendekatan-dbna-percepat-pengeluaran-geran-tanah-hingga-30-kali-ganda/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## 鼓声激荡弦音悠扬 节令鼓Sape跨界交融 - TVS
 
 *2026-12-07*
@@ -234,30 +200,6 @@ Drum Talker Percussion 与古晋中华第一中学二十四节令鼓队期望，
 
 
 ---
-## 民省迎现代化滤水站 料2030年前竣工 - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-07T172609.975.png&q=75)
-
-（民都鲁8日讯）民都鲁预计在2030年前迎来首座现代化滤水站，这项耗资2亿2500万令吉的发展项目，预计将惠及约5万名居民。
-
-砂副总理拿督阿玛沈桂贤医生指出，该项目涵盖现有滤水处理系统的现代化升级，以及铺设长达16公里的滤水管道网络，将居民住宅直接连接至有关滤水站。
-
-他说，联邦政府已批准2亿2500万令吉的贷款，目前也已委任顾问负责相关工程的设计工作。
-
-“顾问将负责设计长达16公里的滤水管道网络，包括如何将管道连接至居民住宅及其他相关设施。”
-
-他指出，一旦顾问完成设计工作，预计该项目将于明年公开招标，并在招标后36个月内竣工。
-
-沈桂贤补充，砂政府也计划向联邦政府申请第二笔贷款，以便在同一地点兴建另一座滤水站，进一步扩大滤水服务的覆盖范围。
-
-他说，这项计划旨在将滤水服务容量提升至10万人，相当于民都鲁约三分之一的人口。
-
-> 原文出處：[民省迎现代化滤水站 料2030年前竣工 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%b0%91%e7%9c%81%e8%bf%8e%e7%8e%b0%e4%bb%a3%e5%8c%96%e6%bb%a4%e6%b0%b4%e7%ab%99-%e6%96%992030%e5%b9%b4%e5%89%8d%e7%ab%a3%e5%b7%a5/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## 沈桂贤：诗巫拟设卫星心脏中心 强化中区心脏医疗服务 - TVS
 
 *2026-12-08*
@@ -281,6 +223,30 @@ Drum Talker Percussion 与古晋中华第一中学二十四节令鼓队期望，
 他表示，诗巫设立卫星心脏中心的方向，正是要进一步完善砂拉越的心脏医疗网络，让当地患者拥有更多就近接受检查及治疗的机会。
 
 > 原文出處：[沈桂贤：诗巫拟设卫星心脏中心 强化中区心脏医疗服务 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e8%af%97%e5%b7%ab%e6%8b%9f%e8%ae%be%e5%8d%ab%e6%98%9f%e5%bf%83%e8%84%8f%e4%b8%ad%e5%bf%83-%e5%bc%ba%e5%8c%96%e4%b8%ad%e5%8c%ba%e5%bf%83%e8%84%8f%e5%8c%bb%e7%96%97/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## 民省迎现代化滤水站 料2030年前竣工 - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-07T172609.975.png&q=75)
+
+（民都鲁8日讯）民都鲁预计在2030年前迎来首座现代化滤水站，这项耗资2亿2500万令吉的发展项目，预计将惠及约5万名居民。
+
+砂副总理拿督阿玛沈桂贤医生指出，该项目涵盖现有滤水处理系统的现代化升级，以及铺设长达16公里的滤水管道网络，将居民住宅直接连接至有关滤水站。
+
+他说，联邦政府已批准2亿2500万令吉的贷款，目前也已委任顾问负责相关工程的设计工作。
+
+“顾问将负责设计长达16公里的滤水管道网络，包括如何将管道连接至居民住宅及其他相关设施。”
+
+他指出，一旦顾问完成设计工作，预计该项目将于明年公开招标，并在招标后36个月内竣工。
+
+沈桂贤补充，砂政府也计划向联邦政府申请第二笔贷款，以便在同一地点兴建另一座滤水站，进一步扩大滤水服务的覆盖范围。
+
+他说，这项计划旨在将滤水服务容量提升至10万人，相当于民都鲁约三分之一的人口。
+
+> 原文出處：[民省迎现代化滤水站 料2030年前竣工 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%b0%91%e7%9c%81%e8%bf%8e%e7%8e%b0%e4%bb%a3%e5%8c%96%e6%bb%a4%e6%b0%b4%e7%ab%99-%e6%96%992030%e5%b9%b4%e5%89%8d%e7%ab%a3%e5%b7%a5/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
@@ -327,3 +293,35 @@ Penduduk berharap cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk dapat dir
 Untuk rekod, tapak cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk telah dikenal pasti pada 2025, sekali gus memberikan harapan kepada penduduk setempat agar kemudahan itu dapat dibangunkan.-TVS
 
 > 原文出處：[Penduduk Data Kakus harap klinik desa direalisasikan - TVS](https://www.tvsarawak.my/2026/12/08/penduduk-data-kakus-harap-klinik-desa-direalisasikan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Roland kecam kenyataan jentera kempen PBDS terhadap DBNA - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-19-2.png&q=75)
+
+SERIAN, 8 Dis: Penasihat Persatuan Kebangsaan Dayak Bidayuh (DBNA), Dato Sri Roland Sagah Wee Inn mengecam kenyataan yang didakwa dibuat oleh jentera kempen Parti Bansa Dayak Sarawak (PBDS) serta calonnya di Dewan Undangan Negeri (DUN) N.20 Tarat terhadap persatuan itu.
+
+Beliau yang juga calon Gabungan Parti Sarawak (GPS) DUN Tarat menyifatkan kenyataan berkenaan sebagai tidak berasas dan berunsur fitnah, selain tidak mencerminkan semangat masyarakat Bidayuh.
+
+Menurutnya, DBNA yang ditubuhkan kira-kira 70 tahun lalu mempunyai peranan khusus dalam menjaga kepentingan serta kebajikan masyarakat Bidayuh dan tidak seharusnya dikaitkan dengan kepentingan politik mana-mana pihak.
+
+“Saya selaku penasihat DBNA ingin menegaskan bahawa kenyataan tidak berasas dan berunsur fitnah yang dibuat oleh jentera kempen PBDS, malah calon parti itu di DUN N.20 Tarat, amat dikesali dan sama sekali tidak mencerminkan semangat masyarakat Bidayuh,” katanya.
+
+Roland berkata demikian dalam satu sidang media di Pejabat PBB Cawangan N.20 Tarat di sini, hari ini.
+
+Roland turut menegaskan bahawa DBNA merupakan sebuah pertubuhan sosial bukan politik dan tidak terbabit dalam Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13 mahupun sebarang kempen pilihan raya.
+
+Katanya, pendirian itu turut termaktub dalam perlembagaan persatuan berkenaan.
+
+“Jangan heret DBNA ke dalam arena politik kerana kita mempunyai pendirian bahawa persatuan ini tidak akan sekali-kali terlibat dalam politik,” katanya.
+
+Beliau berkata, penglibatan mana-mana ahli DBNA dalam kegiatan politik merupakan hak demokrasi individu, namun perkara itu tidak bermakna persatuan berkenaan boleh dikaitkan dengan aktiviti politik mereka.
+
+Dalam pada itu, Roland menafikan tuduhan berkaitan prestasi lemah serta dakwaan penipuan terhadap DBNA, sambil menyifatkannya sebagai fitnah yang tidak sepatutnya dilemparkan.
+
+Beliau turut menggesa pihak yang bertanggungjawab supaya menghentikan kenyataan sedemikian dan berharap semua cawangan DBNA di seluruh Sarawak, termasuk di Kuala Lumpur, menyatakan pendirian terhadap tuduhan berkenaan.
+
+> 原文出處：[Roland kecam kenyataan jentera kempen PBDS terhadap DBNA - TVS](https://www.tvsarawak.my/2026/12/08/roland-kecam-kenyataan-jentera-kempen-pbds-terhadap-dbna/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

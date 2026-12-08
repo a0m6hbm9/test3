@@ -364,11 +364,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqZ6Ki8o7zGdwiuFAfhSla9WULpDmiAcMGKw5BhMEab8TO1wOPS4O0MDENEVmZB0EceQ7eLTZ5qgOcH71XJjh1u%2F008081b1-24a6-4c60-8349-f795c2929d35.jpg.webp&q=75)
 
-2026年12月08日星期二 17:23
+2026年12月08日星期二 21:31
 
-德国专家：进一步完善能源基础设施 提升高技术产业招商引资能力
+越南环境监测数据造假案已对32起案件立案侦查 涉案人员150名
 
-国际律师、财务会计与审计专家、德茂律师事务所 (Duane Morris)越南分公司总经理奥利弗·马斯曼（Oliver Massmann）建议，越南应重点推进输电系统建设，完善电力交易机制，扩大绿电供应范围，从而提升高科技产业吸引外资能力。
+越南公安部12月7日举行新闻发布会，通报环境监测与分析领域违法案件的调查进展。截至目前，公安机关已对32起刑事案件立案侦查，涉案人员150名。此外，公安部对越美医疗投资股份公司相关案件立案调查，涉案人员12名。
 
 > 原文出處：[越南国家主席向冲入铁轨救人的男子授予勇敢勋章](https://cn.nhandan.vn/article-post163860.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -548,9 +548,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75)
 
-2026年12月06日星期日 11:27
+2026年12月08日星期二 21:31
 
-越共中央政治局颁布的关于推进国家科技、创新和数字化转型突破性发展的第57-NQ/TW号决议实施近两年来，提高科技投资效益，将科研与实际需求相结合并增强科研成果商业化能力的要求日益迫切。各地方正通过创新科技任务遴选方式，规划战略技术研究和应用空间，将这一发展方向具体化。
+越南环境监测数据造假案已对32起案件立案侦查 涉案人员150名
+
+越南公安部12月7日举行新闻发布会，通报环境监测与分析领域违法案件的调查进展。截至目前，公安机关已对32起刑事案件立案侦查，涉案人员150名。此外，公安部对越美医疗投资股份公司相关案件立案调查，涉案人员12名。
 
 > 原文出處：[解除IUU'黄牌'警告：海防市实现全部渔船数据标准化](https://cn.nhandan.vn/article-post162207.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -564,11 +566,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75)
 
-2026年12月07日星期一 13:18
+2026年12月06日星期日 11:27
 
-500个昼夜行动：美国得克萨斯理工大学支持越南搜寻战争中失踪烈士
-
-搜寻战争中越南失踪人员的努力不仅具有深远的人道主义意义，帮助各家庭找回牺牲亲人的信息和遗物，还有助于抚平战争留下的创伤、增进相互理解并推动越美合作关系发展。
+越共中央政治局颁布的关于推进国家科技、创新和数字化转型突破性发展的第57-NQ/TW号决议实施近两年来，提高科技投资效益，将科研与实际需求相结合并增强科研成果商业化能力的要求日益迫切。各地方正通过创新科技任务遴选方式，规划战略技术研究和应用空间，将这一发展方向具体化。
 
 > 原文出處：[解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装](https://cn.nhandan.vn/article-post161935.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -582,9 +582,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75)
 
-2026年12月08日星期二 20:10
+2026年11月26日星期四 14:16
 
-顺化市正着力开展有选择性的招商引资工作，优先吸引技术先进、附加值高、资源利用高效、环境友好且对当地经济具有较强辐射带动能力的投资项目。
+越南北南高速铁路项目最重要咨询标段正式签约
+
+11月25日下午，升龙项目管理委员会举行北南高速铁路项目TV-02咨询标段合同签约仪式。该标段工作内容包括项目勘察、编制可行性研究报告（包括总体技术设计，即FEED）以及编制招标文件。
 
 > 原文出處：[第68号决议为经济增长释放新空间](https://cn.nhandan.vn/article-post153277.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -598,11 +600,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75)
 
-2026年11月27日星期五 15:52
+2026年12月08日星期二 21:52
 
-时评：面对网络上的'救火'言论应保持冷静
-
-11月25日上午，越共中央总书记、国家主席苏林向河内市阮文雪街疑似燃气泄漏引发爆炸事故中的遇难者家属表示慰问。越南党和国家最高领导人指示河内市政府及有关部门迅速帮助受影响居民稳定住所和生活，同时对居民区消防安全工作进行检查与完善。
+越南国会主席陈青敏对哈正式访问，彰显越南将发展对哈关系视为本国对中亚地区外交政策中的头等优先。此访有助于深化越南与哈萨克斯坦战略伙伴关系。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -616,11 +616,9 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75)
 
-2026年12月01日星期二 20:34
+2026年12月08日星期二 19:23
 
-2026年越南文化、体育与旅游十大新闻评选活动正式启动
-
-2026年越南文化、体育与旅游十大新闻评选新闻发布会12月1日上午在河内举行。
+12月7日晚，河内市友好组织联合会与古巴驻越南大使馆、智利驻越南大使馆及拉丁美洲各国驻越南大使馆联合举办第十四届拉丁美洲音乐之夜活动。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -660,11 +658,15 @@
 
 *2026-11-17*
 
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH06o48YBrptvJdgyX5GzpfuHPbjSd4WyWrkXxK7GA3Yw%2Fvideoframe-1201.png.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -678,9 +680,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGrIWCR_0GCtoyzxT9_vGt3jpkHBZ4u9oDwd38aizhwgA%2Fvideoframe-11453.png.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -694,9 +698,11 @@
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUK1GGojPNWwocP2Rxyg8rCqRANI-xBFmWxEQ0Zgy2UL402pI6TIzB-0lLOHQt9IruOlOHxb--0_h4G2Dbbr-BCnhINO_nHFRakrwcfZ9Xz5GQ%2Flang-bac-edit-1793666733753730282209-261-0-1601-2560-crop.jpg.webp&q=75)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

@@ -392,6 +392,8 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 多伦多公共卫生局的数据显示，自9月1日以来，多伦多确诊猴痘病例增至113例，6人住院。
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
 
 ![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
@@ -431,10 +433,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
-
-美国一半的年轻人和32%的民众将以色列视为敌人
 
 > 原文出處：[TRT 中文 - 加拿大多伦多因猴痘病例增加而宣布进入疫情状态](https://www.trtzhongwen.com/article/1c4c5b57f980)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -658,6 +656,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
 
 ![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
@@ -685,8 +685,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 从柏林到安塔利亚：全球气候外交31年的历程](https://www.trtzhongwen.com/article/a4c18c5dc8f2)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1106,6 +1104,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 愿真主使他安息于天堂，赐予他崇高的地位。”
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
 
 ![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
@@ -1145,10 +1145,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
-
-美国一半的年轻人和32%的民众将以色列视为敌人
 
 > 原文出處：[TRT 中文 - 埃尔多安总统就博兹达逝世致哀](https://www.trtzhongwen.com/article/6ccd871b7b2a)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1714,6 +1710,8 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 首相高市早苗也表示，政府计划为地方政府提出追加预算方案，以应对国内日益增多的熊袭击事件。
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
 
 ![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
@@ -1753,10 +1751,6 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
-
-美国一半的年轻人和32%的民众将以色列视为敌人
 
 > 原文出處：[TRT 中文 - 日本发生熊袭人事件：2人受伤](https://www.trtzhongwen.com/article/603f4c4e9d17)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1854,6 +1848,8 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 
 卡哲尔表示，在与国际芯片制造商的谈判中，联合投资、技术转让、研究和人才培训是重点议题。
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
 
 ![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
@@ -1881,8 +1877,6 @@ NASA科学任务理事会负责人尼古拉·福克斯对记者说：“今天�
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 卡哲尔：力争2027年前建成新的芯片生产基础设施](https://www.trtzhongwen.com/article/3f69307a62c9)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2480,6 +2474,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 该项目被认为对巴基斯坦矿业和长期经济发展具有战略重要性。
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
+![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
+
 ![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
 
 ![外交部长菲丹：我们正竭尽全力结束战争](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F05%2F6b13e1b0c50a863289a513a0%2Foriginal%2F41601c00-47e1-4184-805d-6cafbf31fd01-1796465072542.jpg&q=75)
@@ -2503,10 +2501,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
-
-![欧盟向乌克兰提供17.9亿欧元拨款](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F03%2F6ae9eaa4cec0cc0fc1e78706%2Foriginal%2F3860418b-73e0-4089-bc2f-bc85823ce8fd-1793714852730.jpg&q=75)
 
 > 原文出處：[TRT 中文 - 土耳其谴责巴基斯坦雷科迪克矿场发生的致命恐怖袭击](https://www.trtzhongwen.com/article/4fe7c518fd8e)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -2904,6 +2898,8 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 百度地图显示，周六上午，隧道附近的部分高速公路路段已关闭，当地实施了“交通管制措施”。
 
+![LG新能源遭网络攻击暂停全球生产](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F15%2F69df63bc918f093128e80819%2Foriginal%2Fc3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg&q=75)
+
 ![土耳其就北塞选举发表声明](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F07%2F6b15f8adc50a863289a58c28%2Foriginal%2Fd78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg&q=75)
 
 ![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b1356856f649c4aa3fd9ea0%2Foriginal%2F3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png&q=75)
@@ -2941,10 +2937,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 ![加沙地带12个帐篷营地被淹没](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F18%2F69e3d0eea8e45814fbaf4d92%2Foriginal%2Fcc9b517a-241b-4b98-8818-2d8dfeb74ea9-1776537838100.jpg&q=75)
 
 ![副总统耶尔马兹会晤阿塞拜疆总理阿萨多夫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F02%2F69ce83fbffb6012db4b845e6%2Foriginal%2F5ecb84fc-37b1-412d-bcc8-9f404a282b09-1775141883655.jpg&q=75)
-
-![美国一半的年轻人和32%的民众将以色列视为敌人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12badebe91838f6fdda10c%2Foriginal%2F2776db4a-814d-4636-858e-9192c9cb19bc-1796389598589.jpg&q=75)
-
-美国一半的年轻人和32%的民众将以色列视为敌人
 
 > 原文出處：[TRT 中文 - 中国隧道火灾致20余人死亡](https://www.trtzhongwen.com/article/0715cbc56718)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 

@@ -1,6 +1,6 @@
 ## 共和国总统接见刚果碳氢化合物部长
 
-![圖片](https://www.aps.dz/cn/assets/article/3ccd5441c7fe3c4b9fc11508e94acaa9.webp)
+![圖片](https://www.aps.dz/cn/assets/article/519de51b7779c609d68289bc51a6272b.webp)
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本（Abdelmadjid Tebboune）先生于本周二接见了刚果共和国碳氢化合物部长史蒂夫·桑普利斯·奥南加（Steve Simplice Onanga）先生，后者向其转交了刚果共和国总统的信函。
 
@@ -80,6 +80,18 @@
 
 
 ---
+## 纳斯里接见透明度、预防和打击腐败高级权力机构代理主席
+
+![圖片](https://www.aps.dz/cn/assets/article/d1d267f68f78405d170f9b3c93a557ec.webp)
+
+纳斯里接见透明度、预防和打击腐败高级权力机构代理主席
+
+阿尔及尔——阿尔及利亚民族院（议会上院）发表公报称，民族院议长阿祖兹·纳斯里（Azouz Nasri）先生于本周二在民族院总部接见了透明度、预防和打击腐败高级权力机构代理主席穆罕默德·杰拉维（M'hamed Djellaoui）先生。
+
+> 原文出處：[纳斯里接见透明度、预防和打击腐败高级权力机构代理主席](https://www.aps.dz/cn/algerie/actualite-nationale/mxev0jtx-纳斯里接见透明度-预防和打击腐败高级权力机构代理主席)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+
+
+---
 ## 布菲代什女士出席在蒙罗维亚举行的非洲议会议长会议第四届大会
 
 ![圖片](https://www.aps.dz/cn/assets/article/cb012b2045614da75d4267a98939747b.webp)
@@ -92,22 +104,12 @@
 
 
 ---
-## 宪法法院院长会见印度尼西亚共和国驻阿尔及利亚大使
+## 阿塔夫先生在安曼会见印度尼西亚共和国外交部副部长
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F8b7f9a98fe866ff1c6f40705b7a67853.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F89d162f0a3330d2c1e631c8d29c500cb.webp&q=75)
 
-宪法法院院长会见印度尼西亚共和国驻阿尔及利亚大使
+阿塔夫先生在安曼会见印度尼西亚共和国外交部副部长
 
-阿尔及尔——据宪法法院的一份公报称，宪法法院院长莱拉·阿斯拉维（Leïla Aslaoui）女士周一在宪法法院总部会见了印度尼西亚共和国驻阿尔及利亚大使尤斯龙·巴哈乌丁·安巴里（Yusron Bahauddin Ambary）。此次会见是应大使礼节性拜访而举行的。
+阿尔及尔——据阿尔及利亚外交部发布的一份公报，国务部长、外交、海外侨民和非洲事务部长艾哈迈德·阿塔夫（Ahmed Attaf）先生周一在约旦首都安曼，会见了印度尼西亚共和国外交部副部长阿里夫·哈瓦斯·奥格罗塞诺（Arif Havas Oegroseno）先生。此次会晤是在阿塔夫代表共和国总统阿卜杜勒-马吉德·特本（Abdelmadjid Tebboune）出席“在战争时期维护人性”高级别国际会议期间举行的。
 
-> 原文出處：[宪法法院院长会见印度尼西亚共和国驻阿尔及利亚大使](https://www.aps.dz/cn/algerie/actualite-nationale/mxd9yd58-宪法法院院长会见印度尼西亚共和国驻阿尔及利亚大使)｜授權：版權屬阿爾及利亞新聞社（APS）所有
-
-
----
-## 阿尔及利亚新增三名议员以加强代表力量
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F56a5625484320ba99a44f92ee86d0aa3.webp&q=75)
-
-米德兰（南非）——阿尔及利亚国民议会（APN）的三名议员周一在南非米德兰宣誓就职，正式加入泛非议会（PAP），从而进一步加强了阿尔及利亚在这一大陆级立法机构中的代表力量。
-
-> 原文出處：[阿尔及利亚新增三名议员以加强代表力量](https://www.aps.dz/cn/monde/afrique/mxdg8kye-阿尔及利亚新增三名议员以加强代表力量)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+> 原文出處：[阿塔夫先生在安曼会见印度尼西亚共和国外交部副部长](https://www.aps.dz/cn/algerie/actualite-nationale/mxdk2nye-阿塔夫先生在安曼会见印度尼西亚共和国外交部副部长)｜授權：版權屬阿爾及利亞新聞社（APS）所有

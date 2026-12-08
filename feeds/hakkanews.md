@@ -4340,6 +4340,94 @@ IP的影視化所要投注的心力和曠日費時，不亞於新創。火紅的
 
 
 ---
+## 雲林縣首座總圖「耕雲圖」花12億落腳虎尾　估2031年完工 - 客新聞 HakkaNews
+
+*2026-12-03*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1-2.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
+
+【生活中心／綜合報導】 雲林 將迎全新閱讀文化基地！斥資逾12億元建造的第一座縣立圖書館總館「耕雲圖」，將落腳於虎尾高鐵特定區行政專用區，基地面積17247平方公尺，換算坪數約5217坪，預計規劃地下一樓停車場，地上四樓建築，除圖書閱覽功能外，也設有創客基地、演講廳等空間，預估2031年完工。
+
+![雲林首座縣立圖書館總館「耕雲圖」。翻攝雲林縣公共圖書館/分區資源中心-文化觀光處FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-fb-1.webp&q=75)
+
+![「耕雲圖」基地面積為17247平方公尺，換算坪數約5217坪。雲林縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-172475217.webp&q=75)
+
+![接觸客語朗讀僅2年 台師大廖家儀「唯一詔安腔」奪特優](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-1-1.webp&q=75)
+
+![投入詔安客語近20年 李秉承率崙背國小屢奪全國特優](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-20-1.webp&q=75)
+
+雲林縣政府於昨（2）天舉行「雲林縣立圖書館總館．耕雲圖啟動發布會」，文化觀光處長謝明璇透露，一、二樓為圖書空間，融入樂齡閱讀區、演講廳、藝文空間，三樓規劃創客基地，提供多媒體創作室，四樓則為行政辦公空間，地下一樓為停車場，預計明年進入細部規劃設計，若順利後年動工，將於2031年完工。
+
+謝明璇說明，「耕雲圖」的命名，取其耕耘土地、培育文化的深厚意涵，蘊含雲林深厚的土地精神與文化意象；選址於虎尾高鐵特定區（虎尾鎮大學段162地號），具有交通便利與區域發展潛力等優勢，未來可望串聯高鐵特定區及周邊醫療、科技與教育資源。
+
+![「耕雲圖」內部裝潢模擬示意圖。翻攝張麗善FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-fb-2.webp&q=75)
+
+![雲林首座縣立圖書館總館「耕雲圖」模擬示意圖。翻攝雲林縣公共圖書館/分區資源中心-文化觀光處FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-fb.webp&q=75)
+
+雲林縣長張麗善表示，雲林總圖建設能夠正式啟動，特別感謝教育部對雲林文化建設的大力支持，由教育部補助3億6000萬元及雲林縣政府自籌8億6078萬元共同投入，建設經費共計12億2078萬元，展現中央與地方攜手推動公共文化建設的決心。
+
+雲林縣政府指出，現有圖書館空間及館藏量已逐漸面臨使用需求增加的挑戰，因此規劃興建「耕雲圖」，期盼打造雲林首座縣級圖書總館；也因縣立美術館已落腳斗六市，圖書總館則選擇進駐虎尾鎮，以利鄉鎮山海平衡，並回應不同世代的需求，未來館內將融合智慧科技、創新學習、文化體驗及全齡共融等多元功能。
+
+![雲林首座縣立圖書館總館「耕雲圖」，斥資逾12億元，將落腳於虎尾高鐵特定區行政專用區。雲林縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-12.webp&q=75)
+
+![雲林縣政府2日舉行「雲林縣立圖書館總館．耕雲圖啟動發布會」，由縣長張麗善（中）帶頭剪綵。雲林縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2.webp&q=75)
+
+![週末想安排一趟客庄放鬆之旅，你比較喜歡哪一種行程風格？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-26-file-1787719449.webp&q=75)
+
+![雲林伯公照護站齊聚崙背 老幼同樂交流客家文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-11-7528ee3d-c169-433f-b069-43898a4016b8.webp&q=75)
+
+![千人澹仔火迎暗景 雲林詔安客家節9/19登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-09-1.webp&q=75)
+
+![崙背謝平安！媽祖車巡酪農區為乳牛祈福 十二班將軍詔安客語開道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796282537.webp&q=75)
+
+![屏東客家總圖斥資3.28億拚2028完工 卓揆：支持客庄文化建設](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1.webp&q=75)
+
+![國旅平日住宿獎助延長至年底！ 生日券、地方加碼優惠接力](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-1-5.webp&q=75)
+
+![屏東客青基地暨托嬰中心2028年完工 古秀妃：語言傳承從幼教做起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-file-1793589253.webp&q=75)
+
+![竹市圖書館龍山分館擴建啟用！新增4萬冊館藏空間、160席閱覽位](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-16-2026-09-16-100212-e1789524614794.webp&q=75)
+
+![200萬冊圖書館藏互通！「大新竹通借通還」今正式啟動](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-04-699255818-1424975699656773-4604668260263669723-n.webp&q=75)
+
+![台東香草圖書館開展 看香草標本、探索香氣記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-file-1788243033.webp&q=75)
+
+![「翻開崙背的客家故事」開展 聽詔安歌謠、看獨特開口獅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-31-file-1788170411.webp&q=75)
+
+![豪雨農損近億元！嘉南高屏啟動「農產全品項」救助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-26-file-1787734543.webp&q=75)
+
+![雲林崙背民宅火警 2人OHCA送醫急救](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-25-photo.webp&q=75)
+
+![桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-54242452.webp&q=75)
+
+![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75)
+
+![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp&q=75)
+
+![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-2.webp&q=75)
+
+![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75)
+
+![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
+
+![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
+
+![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
+
+![竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-218.webp&q=75)
+
+![後生文學獎投稿427件創新高 評審肯定年輕人書寫自己的時代](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-3.webp&q=75)
+
+![勞工紓困貸款12/18起開辦 每人最高可貸10萬元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F09%2FDSC09752-2-jpg.webp&q=75)
+
+> 原文出處：[雲林縣首座總圖「耕雲圖」花12億落腳虎尾　估2031年完工 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/03/315730/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
 ## 【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤 - 客新聞 HakkaNews
 
 *2026-12-04*
@@ -4501,94 +4589,6 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 ![【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796290360243.webp&q=75)
 
 > 原文出處：[雀巢「啟賦奶粉」恐用到含菌原料　下架兩批號、8.3萬罐 - 客新聞 HakkaNews](https://hakkanews.tw/2026/01/08/253011/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
-## 雲林縣首座總圖「耕雲圖」花12億落腳虎尾　估2031年完工 - 客新聞 HakkaNews
-
-*2026-12-03*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1-2.webp&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
-
-【生活中心／綜合報導】 雲林 將迎全新閱讀文化基地！斥資逾12億元建造的第一座縣立圖書館總館「耕雲圖」，將落腳於虎尾高鐵特定區行政專用區，基地面積17247平方公尺，換算坪數約5217坪，預計規劃地下一樓停車場，地上四樓建築，除圖書閱覽功能外，也設有創客基地、演講廳等空間，預估2031年完工。
-
-![雲林首座縣立圖書館總館「耕雲圖」。翻攝雲林縣公共圖書館/分區資源中心-文化觀光處FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-fb-1.webp&q=75)
-
-![「耕雲圖」基地面積為17247平方公尺，換算坪數約5217坪。雲林縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-172475217.webp&q=75)
-
-![接觸客語朗讀僅2年 台師大廖家儀「唯一詔安腔」奪特優](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-1-1.webp&q=75)
-
-![投入詔安客語近20年 李秉承率崙背國小屢奪全國特優](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-20-1.webp&q=75)
-
-雲林縣政府於昨（2）天舉行「雲林縣立圖書館總館．耕雲圖啟動發布會」，文化觀光處長謝明璇透露，一、二樓為圖書空間，融入樂齡閱讀區、演講廳、藝文空間，三樓規劃創客基地，提供多媒體創作室，四樓則為行政辦公空間，地下一樓為停車場，預計明年進入細部規劃設計，若順利後年動工，將於2031年完工。
-
-謝明璇說明，「耕雲圖」的命名，取其耕耘土地、培育文化的深厚意涵，蘊含雲林深厚的土地精神與文化意象；選址於虎尾高鐵特定區（虎尾鎮大學段162地號），具有交通便利與區域發展潛力等優勢，未來可望串聯高鐵特定區及周邊醫療、科技與教育資源。
-
-![「耕雲圖」內部裝潢模擬示意圖。翻攝張麗善FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-fb-2.webp&q=75)
-
-![雲林首座縣立圖書館總館「耕雲圖」模擬示意圖。翻攝雲林縣公共圖書館/分區資源中心-文化觀光處FB](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-fb.webp&q=75)
-
-雲林縣長張麗善表示，雲林總圖建設能夠正式啟動，特別感謝教育部對雲林文化建設的大力支持，由教育部補助3億6000萬元及雲林縣政府自籌8億6078萬元共同投入，建設經費共計12億2078萬元，展現中央與地方攜手推動公共文化建設的決心。
-
-雲林縣政府指出，現有圖書館空間及館藏量已逐漸面臨使用需求增加的挑戰，因此規劃興建「耕雲圖」，期盼打造雲林首座縣級圖書總館；也因縣立美術館已落腳斗六市，圖書總館則選擇進駐虎尾鎮，以利鄉鎮山海平衡，並回應不同世代的需求，未來館內將融合智慧科技、創新學習、文化體驗及全齡共融等多元功能。
-
-![雲林首座縣立圖書館總館「耕雲圖」，斥資逾12億元，將落腳於虎尾高鐵特定區行政專用區。雲林縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-12.webp&q=75)
-
-![雲林縣政府2日舉行「雲林縣立圖書館總館．耕雲圖啟動發布會」，由縣長張麗善（中）帶頭剪綵。雲林縣政府提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-2.webp&q=75)
-
-![週末想安排一趟客庄放鬆之旅，你比較喜歡哪一種行程風格？](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-26-file-1787719449.webp&q=75)
-
-![雲林伯公照護站齊聚崙背 老幼同樂交流客家文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-11-7528ee3d-c169-433f-b069-43898a4016b8.webp&q=75)
-
-![千人澹仔火迎暗景 雲林詔安客家節9/19登場](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-09-1.webp&q=75)
-
-![崙背謝平安！媽祖車巡酪農區為乳牛祈福 十二班將軍詔安客語開道](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-file-1796282537.webp&q=75)
-
-![屏東客家總圖斥資3.28億拚2028完工 卓揆：支持客庄文化建設](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1.webp&q=75)
-
-![國旅平日住宿獎助延長至年底！ 生日券、地方加碼優惠接力](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-16-1-5.webp&q=75)
-
-![屏東客青基地暨托嬰中心2028年完工 古秀妃：語言傳承從幼教做起](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-file-1793589253.webp&q=75)
-
-![竹市圖書館龍山分館擴建啟用！新增4萬冊館藏空間、160席閱覽位](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-16-2026-09-16-100212-e1789524614794.webp&q=75)
-
-![200萬冊圖書館藏互通！「大新竹通借通還」今正式啟動](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-04-699255818-1424975699656773-4604668260263669723-n.webp&q=75)
-
-![台東香草圖書館開展 看香草標本、探索香氣記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-file-1788243033.webp&q=75)
-
-![「翻開崙背的客家故事」開展 聽詔安歌謠、看獨特開口獅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-31-file-1788170411.webp&q=75)
-
-![豪雨農損近億元！嘉南高屏啟動「農產全品項」救助](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-26-file-1787734543.webp&q=75)
-
-![雲林崙背民宅火警 2人OHCA送醫急救](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-25-photo.webp&q=75)
-
-![桃園市民卡乘車碼可搭桃捷 轉乘公車享優惠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-54242452.webp&q=75)
-
-![客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75)
-
-![行動電源冒煙起火頻傳 修法大眾運輸「皆需通報運安會」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-smartphone-charging-with-power-bank-2023-11-27-05-17-12-utc.webp&q=75)
-
-![漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-2.webp&q=75)
-
-![今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75)
-
-![【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796647904928.webp&q=75)
-
-![史博館71周年館慶登場 客籍藝術家蔡蔭棠、范振金捐創作](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-71-1.webp&q=75)
-
-![淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65)
-
-![竹縣最長18公尺！竹北首座森林特色公園藏「樹屋溜滑梯」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-218.webp&q=75)
-
-![後生文學獎投稿427件創新高 評審肯定年輕人書寫自己的時代](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-3.webp&q=75)
-
-![勞工紓困貸款12/18起開辦 每人最高可貸10萬元](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F09%2FDSC09752-2-jpg.webp&q=75)
-
-> 原文出處：[雲林縣首座總圖「耕雲圖」花12億落腳虎尾　估2031年完工 - 客新聞 HakkaNews](https://hakkanews.tw/2026/12/03/315730/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
@@ -6002,98 +6002,6 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 
 
 ---
-## 經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews
-
-*2025-02-02*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-0-3.webp&q=75)
-
-【宋佩遙／綜合報導】每當提到客家菜，很多人會想到那些簡單卻富有深厚文化的美味佳餚。最經典的就是客家的「四炆四炒」，其中客家小炒無疑是經典中的經典。這道料理不僅是客家人生活中的常見菜色，也是許多餐廳的招牌菜。無論是過年過節，還是家常飯，客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。
-
-四炆四炒是客家菜的傳統特色，展現客家人惜物的精神。「炆」是指用慢火將食材煮至熟軟，而「炒」則是利用熱油將食材爆炒至香氣四溢。四炆包括：鹹菜炆豬肚、炆爌肉、排骨炆菜頭與肥湯炆筍乾；四炒則有：客家小炒、豬腸炒薑絲、鴨血炒韭菜以及鹹酸甜味的豬肺鳳梨炒木耳。這些菜色雖不奢華，每道都色香味俱佳，讓人一試成主顧。
-
-「客家小炒」起源於客家人傳統祭祀習俗，每逢初一、十五，客家人會祭拜伯公、阿公婆等儀式，祭品中的三牲常包括雞、豬肉、豆干或乾魷魚等，這些食材經燙過處理後，搭配蔥、芹菜等配菜，與五花肉一起大火快炒，成就了這道色香味俱全的經典菜餚。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-21.webp&q=75)
-
-雖然名字簡單，但要做出一盤好吃的客家小炒，其實有很多小技巧。朱愷元攝
-
-雖然名字簡單，但要做出一盤好吃的客家小炒，有很多小技巧；今天，就讓我們一起來了解如何在家輕鬆做出這道傳統的客家小炒。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-20.webp&q=75)
-
-五花肉、豆干、芹菜、蔥、辣椒、蒜頭、香菇、蝦米、乾魷魚。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-19.webp&q=75)
-
-熱鍋中放入蒜頭、香菇、蝦米翻炒，直到香氣四溢，再加入蔥白段一起翻炒。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-17.webp&q=75)
-
-五花肉的肥瘦相間能在炒製過程中釋放出香氣，讓整道菜更具口感層次。朱愷元攝
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-18.webp&q=75)
-
-將所有食材放入鍋中，一起大火快炒，沿著鍋壁淋上一些米酒嗆出鍋氣。朱愷元攝
-
-過年假期是與家人團聚的好時光，不妨在家一起動手做這道客家小炒。這道菜不僅操作簡單，而且所有食材都能輕鬆在市場上找到，最重要的是，它能帶來滿滿的家庭味和溫暖感，一起品嚐屬於你們客家味。
-
-![客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。李台源攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-b0000863.webp&q=75)
-
-![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
-
-![法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75)
-
-![老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-4.webp&q=60)
-
-![選戰客家／徐欣瑩無懼科技人口沖淡客家 端美食打造竹縣成世界客都](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-2026-1-0-4.webp&q=75)
-
-![桃園客家星級粄食36店家名單揭曉 中壢「答嘴鼓」牛汶水獲五星](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-0.webp&q=75)
-
-![北埔老街店家齊推客家「睡虎宴」 菜色曝光30桌即秒殺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-18-file-1787062501.webp&q=75)
-
-![粄條尬桔醬！美濃客家米食營隊創意爆發 面帕粄6吃搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-03-1.webp&q=75)
-
-![美食展沁涼抗暑！關西仙草、大湖草莓做成Gelato 一口吃下客庄味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-1-5.webp&q=75)
-
-![福菜可麗露、髒髒豆堡顛覆味蕾 台灣美食展客家館全場最潮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-2026-1-2.webp&q=75)
-
-![「為了包一顆粽子，種出整片山谷」 客庄職人的風土與米香記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-1.webp&q=75)
-
-![客食新星征戰環球廚藝賽 翻轉紅蔥頭、紫蘇奪雙銀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0.webp&q=75)
-
-![大武山下，竹田醬油X內埔黑豬肉的美味雙重奏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-x-1.webp&q=75)
-
-![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
-
-![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
-
-![ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70)
-
-![季節限定！阿里山賞楓列車11/17開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70)
-
-![尋找貓裏紅：從古圳到山城甜點的風味旅行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55)
-
-![台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75)
-
-![龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70)
-
-![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
-
-![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
-
-![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
-
-![香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75)
-
-![艾粄、芋頭粄、梅乾扣肉粽該怎麼選？台灣美食展客家必吃米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-2.webp&q=75)
-
-> 原文出處：[經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews](https://hakkanews.tw/2025/02/02/175837/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
 ## 秋季黃澄澄風景正夯！北埔六塘石柿餅　迎九降風Q彈上市 - 客新聞 HakkaNews
 
 *2026-10-15*
@@ -6196,73 +6104,83 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 
 
 ---
-## 酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃 - 客新聞 HakkaNews
+## 經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews
 
-*2026-11-26*
+*2025-02-02*
 
 ![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-0-3.webp&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
+【宋佩遙／綜合報導】每當提到客家菜，很多人會想到那些簡單卻富有深厚文化的美味佳餚。最經典的就是客家的「四炆四炒」，其中客家小炒無疑是經典中的經典。這道料理不僅是客家人生活中的常見菜色，也是許多餐廳的招牌菜。無論是過年過節，還是家常飯，客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。
 
-【蔡依璇／綜合報導】煙波集團旗下頂級客家料理「滿月樓」將於12月1日推出冬季限定套餐「季藏獨饗宴・冬」，端出九降風烏魚子、手工冬筍餛飩、紅糟雞、胡椒客家臘肉及擂茶燒仙草等菜色。本季菜單由行政主廚蔡瑞郎操刀設計，並攜手國立陽明交通大學客家文化學院進行田調，從釀造、米食到山海食材呈現客家人順應節氣及歲末圍爐的飲食智慧。套餐每位3280元、另加10%服務費。
+四炆四炒是客家菜的傳統特色，展現客家人惜物的精神。「炆」是指用慢火將食材煮至熟軟，而「炒」則是利用熱油將食材爆炒至香氣四溢。四炆包括：鹹菜炆豬肚、炆爌肉、排骨炆菜頭與肥湯炆筍乾；四炒則有：客家小炒、豬腸炒薑絲、鴨血炒韭菜以及鹹酸甜味的豬肺鳳梨炒木耳。這些菜色雖不奢華，每道都色香味俱佳，讓人一試成主顧。
 
-![煙波大飯店新竹湖濱館滿月樓推出冬季限定套餐「季藏獨饗宴・冬」，以客庄歲時飲食文化為靈感。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673243.webp&q=75)
+「客家小炒」起源於客家人傳統祭祀習俗，每逢初一、十五，客家人會祭拜伯公、阿公婆等儀式，祭品中的三牲常包括雞、豬肉、豆干或乾魷魚等，這些食材經燙過處理後，搭配蔥、芹菜等配菜，與五花肉一起大火快炒，成就了這道色香味俱全的經典菜餚。
 
-煙波集團表示，「季藏獨饗宴・冬」菜單首先從風與日照出發，「九降風烏魚子」經鹽漬、曬壓與風乾，再以高粱輕炙，呈現外香內軟的口感；「手工冬筍餛飩」以夏曬鳳尾筍乾慢熬雞湯，襯托冬採鮮筍的清甜脆嫩。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-21.webp&q=75)
 
-![開席三品：九降風烏魚子、紅糟雞、鹹甜粄。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673240.webp&q=50)
+雖然名字簡單，但要做出一盤好吃的客家小炒，其實有很多小技巧。朱愷元攝
 
-![手工冬筍餛飩。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673233.webp&q=75)
+雖然名字簡單，但要做出一盤好吃的客家小炒，有很多小技巧；今天，就讓我們一起來了解如何在家輕鬆做出這道傳統的客家小炒。
 
-另外，「茴香鮮魚蟳肉丸」結合東勢客庄冬日常見的茴香、基隆崁仔頂一支釣鮮魚及紅蟳肉餡；「白玉柿餅鵝上湯」則將新埔九降風與冬陽孕育的柿餅融入雲林白羅曼母鵝慢熬的澄清鵝湯，搭配時令蘿蔔，呈現溫潤甘醇的風味。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-20.webp&q=75)
 
-![茴香鮮魚蟳肉丸。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673227.webp&q=75)
+五花肉、豆干、芹菜、蔥、辣椒、蒜頭、香菇、蝦米、乾魷魚。朱愷元攝
 
-![白玉柿餅鵝上湯。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673223.webp&q=55)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-19.webp&q=75)
 
-客庄也透過釀造與醃藏保存食材，菜單中「紅糟雞」選用主廚自製紅糟浸漬放牧晃山雞，以米釀發酵的酒香封存肉質；「酒釀龍蝦生當歸」以60日慢釀的純米甜酒釀，搭配新鮮山當歸入汁，襯托波士頓活龍蝦的鮮甜；「胡椒客家臘肉」則選用亞麻籽豬，經七日醃製、七日風乾，搭配百年純釀豆腐乳及自然農法酸菜，呈現豐潤脂香與清爽酸香。
+熱鍋中放入蒜頭、香菇、蝦米翻炒，直到香氣四溢，再加入蔥白段一起翻炒。朱愷元攝
 
-![酒釀龍蝦生當歸。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673231.webp&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-17.webp&q=75)
 
-![胡椒客家臘肉。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673229.webp&q=75)
+五花肉的肥瘦相間能在炒製過程中釋放出香氣，讓整道菜更具口感層次。朱愷元攝
 
-米食是客家飲食重要元素，從歲末祭祖到天穿日，各式粄食承載著農村生活與敬天惜福的文化意涵，主廚將傳統米食轉化為精緻料理，「鹹甜粄」以水磨糯米揉合亞麻籽豬、油蔥酥、金勾蝦及高山有機段木香菇，呈現軟Q鹹香；「鵝肉燥水粄」以手作在來米水粄搭配自製風乾去骨鵝腿肉燥及客庄手工菜脯，展現米香與肉燥風味。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-23-1-18.webp&q=75)
 
-最後甜點則以「擂茶燒仙草、芝麻豆沙粿圓」作結，結合阿里山與新竹仙草乾、堅果香氣及白鳳豆沙，為冬宴留下圓滿滋味。
+將所有食材放入鍋中，一起大火快炒，沿著鍋壁淋上一些米酒嗆出鍋氣。朱愷元攝
 
-![鵝肉燥水粄。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673225.webp&q=65)
+過年假期是與家人團聚的好時光，不妨在家一起動手做這道客家小炒。這道菜不僅操作簡單，而且所有食材都能輕鬆在市場上找到，最重要的是，它能帶來滿滿的家庭味和溫暖感，一起品嚐屬於你們客家味。
 
-![擂茶燒仙草、芝麻豆沙粿圓。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673220.webp&q=50)
+![客家小炒總能給人帶來一份熱騰騰的溫暖與滿足。李台源攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F01%2F2025-01-23-b0000863.webp&q=75)
 
-煙波集團表示，本季除了將陽明交大客院的文史田調成果轉化為套餐，也隨餐推出「客家文化小手冊」，收錄各道料理背後的客庄知識與文化故事，讓饕客在品嚐料理之餘，也能認識食材、節氣與客家生活文化。滿月樓冬藏菜單自12月1日起正式供應，即日起全面開放預訂。
-
-![2027連假雙鐵搶票日一次看！農曆春節車票1/4、1/5開賣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-202620271-41-5-1.webp&q=75)
-
-![芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1.webp&q=75)
-
-![竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796113133.webp&q=75)
-
-![蕭秀琴／包有朳仔个屋後背](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-2026-1.webp&q=75)
-
-![客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75)
-
-![台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-81-1.webp&q=75)
+![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
 
 ![法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75)
 
-![楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2026-1.webp&q=75)
+![老店翻轉客庄味！苗栗銅鑼杭菊化身限定發糕與護手霜 搶攻花季商機](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-13-1-4.webp&q=60)
 
-![溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-2.webp&q=75)
+![選戰客家／徐欣瑩無懼科技人口沖淡客家 端美食打造竹縣成世界客都](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-2026-1-0-4.webp&q=75)
 
-![2026吳濁流文學獎名單出爐！賴嘉騏〈半秒〉、〈心臼話〉成雙料得主](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-20262026-1-0.webp&q=75)
+![桃園客家星級粄食36店家名單揭曉 中壢「答嘴鼓」牛汶水獲五星](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-01-0.webp&q=75)
 
-![台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-07-line-album-20261119-261119-8-0.webp&q=75)
+![北埔老街店家齊推客家「睡虎宴」 菜色曝光30桌即秒殺](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-18-file-1787062501.webp&q=75)
 
-![新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1-4.webp&q=75)
+![粄條尬桔醬！美濃客家米食營隊創意爆發 面帕粄6吃搶先看](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-03-1.webp&q=75)
+
+![美食展沁涼抗暑！關西仙草、大湖草莓做成Gelato 一口吃下客庄味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-1-5.webp&q=75)
+
+![福菜可麗露、髒髒豆堡顛覆味蕾 台灣美食展客家館全場最潮](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-2026-1-2.webp&q=75)
+
+![「為了包一顆粽子，種出整片山谷」 客庄職人的風土與米香記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-1.webp&q=75)
+
+![客食新星征戰環球廚藝賽 翻轉紅蔥頭、紫蘇奪雙銀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0.webp&q=75)
+
+![大武山下，竹田醬油X內埔黑豬肉的美味雙重奏](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-x-1.webp&q=75)
+
+![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
 
 ![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
+
+![ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70)
+
+![季節限定！阿里山賞楓列車11/17開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70)
+
+![尋找貓裏紅：從古圳到山城甜點的風味旅行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55)
+
+![台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75)
+
+![龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70)
 
 ![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
 
@@ -6270,7 +6188,11 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 
 ![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
 
-> 原文出處：[酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃 - 客新聞 HakkaNews](https://hakkanews.tw/2026/11/26/314679/)｜授權：版權屬客家公共傳播基金會及公眾
+![香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75)
+
+![艾粄、芋頭粄、梅乾扣肉粽該怎麼選？台灣美食展客家必吃米食](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-30-0-2.webp&q=75)
+
+> 原文出處：[經典不敗：《客新聞》記者手把手　教做客家小炒 - 客新聞 HakkaNews](https://hakkanews.tw/2025/02/02/175837/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
@@ -6363,100 +6285,6 @@ MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 
 ![客聲獎總獎金80萬！宋廷棟：盼青年投入助客語聲音內容與時俱進](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-10-1-23.webp&q=75)
 
 > 原文出處：[美食絕品！客庄七大經典粄食　沒吃過別說懂客家 - 客新聞 HakkaNews](https://hakkanews.tw/2022/03/24/11672/)｜授權：版權屬客家公共傳播基金會及公眾
-
-
----
-## 現場直擊！《臺灣漫遊錄》楊双子筆下「煎𧊅仔」　真實的客庄飲食記憶 - 客新聞 HakkaNews
-
-*2026-05-22*
-
-![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
-
-【客庄中心／桃園報導】「客語的青蛙讀作『𧊅仔』，剁碎後煎食，叫做『煎𧊅仔』，或許可以翻譯為煎青蛙肉餅。」日前以《臺灣漫遊錄》獲得國際文學大獎「布克國際獎（International Booker Prize）」的作家楊双子，在書中有一段文章描述客家人會將青蛙剁碎做成肉餅與肉丸子；客委會特別在臉書粉絲團發文描繪這段農業時代客庄真實的飲食記憶，並感謝楊双子與譯者金翎「讓如此精彩的臺灣，被更多人閱讀與認識。」
-
-![《臺灣漫遊錄》奪布克國際獎 楊双子：幸運生為台灣人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-20-20261.webp&q=75)
-
-而楊双子在書中敘述的「煎𧊅仔」煎青蛙肉餅，在《客新聞》隨機街訪客庄節目「不要怕說出來」中，也曾前進高雄美濃，全記錄美濃耆老阿財伯從抓青蛙到製作「𧊅圓」青蛙丸的過程。
-
-![美濃山頂上土雞城製作的「𧊅圓（guaiˋ ianˇ，又稱青蛙丸、青蛙肉圓）。范修語攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2FB0008741-jpg.webp&q=75)
-
-![《臺灣漫遊錄》奪布克國際獎，作者楊双子（左）和譯者金翎（右）共同領獎。布克獎基金會提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-20-40b850a7c1b3dd1ab3ed74cef7806f8fm.webp&q=75)
-
-《臺灣漫遊錄》是首度有台灣文學作品獲頒布克國際獎的作品，這是2024年獲得美國國家圖書獎「翻譯文學獎」後再度得獎，台灣文學站上世界舞台，讓更多人注意到書中的臺灣飲食文化。
-
-客委會粉專發文指出，其中有一段寫到客家人會將青蛙剁碎做成肉餅與肉丸子。對現在的讀者來說，也許有些陌生，「卻是早期南部客庄真實存在過的飲食記憶。」因為在農業時代，青蛙其實是農村重要的蛋白質來源。
-
-《客新聞》也曾報導，在那個物資缺乏的年代，過去南部客庄流傳，若骨頭「著傷（cog songˊ）」，就會食𧊅仔補身體。因此，逐漸發展出一道現在已少見的料理「𧊅圓」。𧊅圓，又叫青蛙丸、青蛙肉圓，是將小型澤蛙去骨後剁碎、製成肉丸。
-
-美濃作家鍾鐵民也曾在散文中寫道：「青蛙在早期農村是美味。剖開去除了內臟，可以煮九層塔清湯，可以紅燒，還可以剁碎了加點麵粉煎成肉餅。」鍾鐵民說，不知道是什麼時候人們不再食用田蛙，實際上從農田頻頻施用農藥後，有好長一段時間田間不見青蛙。
-
-敘述這些語言的細節，其實也保存著客家人與土地長久相處的生活經驗。老一輩的客家長輩也常說，細時節若無肉食，大家就會相約去「釣𧊅仔」、放陷阱捉青蛙；若運氣好、收穫多，燉湯、快炒都做得；若恰巧還有豬肉，細人仔最期待的，就是𧊅仔肉餅。隨著環境變遷，青蛙愈來愈少，食用的人也少了，早年的「𧊅仔肉餅」，慢慢演變成今日六堆客庄仍常見的「鹹魚肉餅」。
-
-![阿財伯叮嚀，專業青蛙獵人網子通常是自製較深的網（如他手上拿的網，是他自己做的），來讓獵物不易逃跑，深網在市面現在也較少見。張凱清攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2FJES1271-jpg.webp&q=75)
-
-在《臺灣漫遊錄》的段文字敘述，《客新聞》記者在2023年到美濃拍攝「不要怕說出來」節目時，就曾完整記錄這道獨特的客庄飲食，美濃耆老阿財伯無私分享他抓青蛙的經驗，從抓青蛙的器材到深夜帶記者去看他們抓青蛙的現場，一直到最後的製作過程，都完整記錄，對記者來說，這段經驗前所謂見，感覺相當獨特。
-
-阿財伯說：「我在年輕時也很會抓青蛙的獵人，就常抓青蛙來賣；在5、6年前，他最多能一晚抓到30至40斤的大小青蛙，從早上6點抓到晚上10點，有時還抓到清晨3、4點，但現在環境變遷、青蛙繁殖速度慢，最多一晚也只能抓到2、3斤。」在更早期美濃的農民甚至會跑去高雄內門台地那抓青蛙，那樣才有機會「大豐收」。
-
-楊双子獲獎時說道，有些人認為藝術與文學必須遠離政治，「但我認為，文學無法自外於它所生長的土壤。」而就是秉持這樣的心情，「煎𧊅仔」描述的這段台灣客庄飲食記憶描述，才會隨著她的獲獎被國際看見。
-
-![南部客庄獨有的美食「煎𧊅仔」，其實就是煎青蛙肉餅。范修語攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-22-b0008738.webp&q=75)
-
-![南部客庄獨有的美食「煎𧊅仔」，其實就是煎青蛙肉餅。范修語攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-22-b0008751.webp&q=75)
-
-![六堆限定美食「客家漢堡肉」將失傳 客家維骨力竟是用這個做的](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F2026-05-22-10.webp&q=75)
-
-![A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1796728479651.webp&q=75)
-
-![收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-3.webp&q=75)
-
-![楊國鑫／竹塹城東的人，怎麼這麼愛打來打去](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75)
-
-![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75)
-
-![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
-
-![法語版《異鄉人》映後迴響熱 學者：呼應台灣母語受壓抑歷史](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-img-2549.webp&q=75)
-
-![蔡濟民／一間老屋，如何長成客家青年的「地方」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-12-04-hak-1.webp&q=75)
-
-![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
-
-![語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796387843.webp&q=75)
-
-![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
-
-![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
-
-![邱適珩／年輕人一直都在](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-hak-1.webp&q=65)
-
-![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
-
-![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
-
-![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
-
-![ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70)
-
-![季節限定！阿里山賞楓列車11/17開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70)
-
-![尋找貓裏紅：從古圳到山城甜點的風味旅行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55)
-
-![台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75)
-
-![龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70)
-
-![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
-
-![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
-
-![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
-
-![香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75)
-
-> 原文出處：[現場直擊！《臺灣漫遊錄》楊双子筆下「煎𧊅仔」　真實的客庄飲食記憶 - 客新聞 HakkaNews](https://hakkanews.tw/2026/05/22/279420/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---
@@ -6557,6 +6385,178 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 ![美食展沁涼抗暑！關西仙草、大湖草莓做成Gelato 一口吃下客庄味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-31-1-5.webp&q=75)
 
 > 原文出處：[跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜 - 客新聞 HakkaNews](https://hakkanews.tw/2026/11/23/313752/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
+## 酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃 - 客新聞 HakkaNews
+
+*2026-11-26*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
+
+【蔡依璇／綜合報導】煙波集團旗下頂級客家料理「滿月樓」將於12月1日推出冬季限定套餐「季藏獨饗宴・冬」，端出九降風烏魚子、手工冬筍餛飩、紅糟雞、胡椒客家臘肉及擂茶燒仙草等菜色。本季菜單由行政主廚蔡瑞郎操刀設計，並攜手國立陽明交通大學客家文化學院進行田調，從釀造、米食到山海食材呈現客家人順應節氣及歲末圍爐的飲食智慧。套餐每位3280元、另加10%服務費。
+
+![煙波大飯店新竹湖濱館滿月樓推出冬季限定套餐「季藏獨饗宴・冬」，以客庄歲時飲食文化為靈感。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673243.webp&q=75)
+
+煙波集團表示，「季藏獨饗宴・冬」菜單首先從風與日照出發，「九降風烏魚子」經鹽漬、曬壓與風乾，再以高粱輕炙，呈現外香內軟的口感；「手工冬筍餛飩」以夏曬鳳尾筍乾慢熬雞湯，襯托冬採鮮筍的清甜脆嫩。
+
+![開席三品：九降風烏魚子、紅糟雞、鹹甜粄。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673240.webp&q=50)
+
+![手工冬筍餛飩。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673233.webp&q=75)
+
+另外，「茴香鮮魚蟳肉丸」結合東勢客庄冬日常見的茴香、基隆崁仔頂一支釣鮮魚及紅蟳肉餡；「白玉柿餅鵝上湯」則將新埔九降風與冬陽孕育的柿餅融入雲林白羅曼母鵝慢熬的澄清鵝湯，搭配時令蘿蔔，呈現溫潤甘醇的風味。
+
+![茴香鮮魚蟳肉丸。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673227.webp&q=75)
+
+![白玉柿餅鵝上湯。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673223.webp&q=55)
+
+客庄也透過釀造與醃藏保存食材，菜單中「紅糟雞」選用主廚自製紅糟浸漬放牧晃山雞，以米釀發酵的酒香封存肉質；「酒釀龍蝦生當歸」以60日慢釀的純米甜酒釀，搭配新鮮山當歸入汁，襯托波士頓活龍蝦的鮮甜；「胡椒客家臘肉」則選用亞麻籽豬，經七日醃製、七日風乾，搭配百年純釀豆腐乳及自然農法酸菜，呈現豐潤脂香與清爽酸香。
+
+![酒釀龍蝦生當歸。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673231.webp&q=75)
+
+![胡椒客家臘肉。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673229.webp&q=75)
+
+米食是客家飲食重要元素，從歲末祭祖到天穿日，各式粄食承載著農村生活與敬天惜福的文化意涵，主廚將傳統米食轉化為精緻料理，「鹹甜粄」以水磨糯米揉合亞麻籽豬、油蔥酥、金勾蝦及高山有機段木香菇，呈現軟Q鹹香；「鵝肉燥水粄」以手作在來米水粄搭配自製風乾去骨鵝腿肉燥及客庄手工菜脯，展現米香與肉燥風味。
+
+最後甜點則以「擂茶燒仙草、芝麻豆沙粿圓」作結，結合阿里山與新竹仙草乾、堅果香氣及白鳳豆沙，為冬宴留下圓滿滋味。
+
+![鵝肉燥水粄。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673225.webp&q=65)
+
+![擂茶燒仙草、芝麻豆沙粿圓。煙波國際觀光集團提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-file-1795673220.webp&q=50)
+
+煙波集團表示，本季除了將陽明交大客院的文史田調成果轉化為套餐，也隨餐推出「客家文化小手冊」，收錄各道料理背後的客庄知識與文化故事，讓饕客在品嚐料理之餘，也能認識食材、節氣與客家生活文化。滿月樓冬藏菜單自12月1日起正式供應，即日起全面開放預訂。
+
+![2027連假雙鐵搶票日一次看！農曆春節車票1/4、1/5開賣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-202620271-41-5-1.webp&q=75)
+
+![芎林農會玩客語諧音！推「食檬柑夏」等2款冰棒 週末開逛農產市集](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-1.webp&q=75)
+
+![竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796113133.webp&q=75)
+
+![蕭秀琴／包有朳仔个屋後背](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-2026-1.webp&q=75)
+
+![客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75)
+
+![台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-81-1.webp&q=75)
+
+![法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75)
+
+![楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2026-1.webp&q=75)
+
+![溪南客家新地標！竹東客家文化大禾埕11/25辦招商說明會](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-2.webp&q=75)
+
+![2026吳濁流文學獎名單出爐！賴嘉騏〈半秒〉、〈心臼話〉成雙料得主](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-20262026-1-0.webp&q=75)
+
+![台北車站變身耶誕森林 77棵耶誕樹點亮「星願奇蹟之森」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-07-line-album-20261119-261119-8-0.webp&q=75)
+
+![新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1-4.webp&q=75)
+
+![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
+
+![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
+
+![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
+
+![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
+
+> 原文出處：[酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃 - 客新聞 HakkaNews](https://hakkanews.tw/2026/11/26/314679/)｜授權：版權屬客家公共傳播基金會及公眾
+
+
+---
+## 現場直擊！《臺灣漫遊錄》楊双子筆下「煎𧊅仔」　真實的客庄飲食記憶 - 客新聞 HakkaNews
+
+*2026-05-22*
+
+![2026 縣市長大選 選戰客家互動地圖](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews-election2026%2Fassets%2Fimg%2F2026-election-banner.gif&q=10)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fplugins%2Ftts%2Ffront%2Ficon.svg%3F240412&q=75)
+
+【客庄中心／桃園報導】「客語的青蛙讀作『𧊅仔』，剁碎後煎食，叫做『煎𧊅仔』，或許可以翻譯為煎青蛙肉餅。」日前以《臺灣漫遊錄》獲得國際文學大獎「布克國際獎（International Booker Prize）」的作家楊双子，在書中有一段文章描述客家人會將青蛙剁碎做成肉餅與肉丸子；客委會特別在臉書粉絲團發文描繪這段農業時代客庄真實的飲食記憶，並感謝楊双子與譯者金翎「讓如此精彩的臺灣，被更多人閱讀與認識。」
+
+![《臺灣漫遊錄》奪布克國際獎 楊双子：幸運生為台灣人](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-20-20261.webp&q=75)
+
+而楊双子在書中敘述的「煎𧊅仔」煎青蛙肉餅，在《客新聞》隨機街訪客庄節目「不要怕說出來」中，也曾前進高雄美濃，全記錄美濃耆老阿財伯從抓青蛙到製作「𧊅圓」青蛙丸的過程。
+
+![美濃山頂上土雞城製作的「𧊅圓（guaiˋ ianˇ，又稱青蛙丸、青蛙肉圓）。范修語攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2FB0008741-jpg.webp&q=75)
+
+![《臺灣漫遊錄》奪布克國際獎，作者楊双子（左）和譯者金翎（右）共同領獎。布克獎基金會提供](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-20-40b850a7c1b3dd1ab3ed74cef7806f8fm.webp&q=75)
+
+《臺灣漫遊錄》是首度有台灣文學作品獲頒布克國際獎的作品，這是2024年獲得美國國家圖書獎「翻譯文學獎」後再度得獎，台灣文學站上世界舞台，讓更多人注意到書中的臺灣飲食文化。
+
+客委會粉專發文指出，其中有一段寫到客家人會將青蛙剁碎做成肉餅與肉丸子。對現在的讀者來說，也許有些陌生，「卻是早期南部客庄真實存在過的飲食記憶。」因為在農業時代，青蛙其實是農村重要的蛋白質來源。
+
+《客新聞》也曾報導，在那個物資缺乏的年代，過去南部客庄流傳，若骨頭「著傷（cog songˊ）」，就會食𧊅仔補身體。因此，逐漸發展出一道現在已少見的料理「𧊅圓」。𧊅圓，又叫青蛙丸、青蛙肉圓，是將小型澤蛙去骨後剁碎、製成肉丸。
+
+美濃作家鍾鐵民也曾在散文中寫道：「青蛙在早期農村是美味。剖開去除了內臟，可以煮九層塔清湯，可以紅燒，還可以剁碎了加點麵粉煎成肉餅。」鍾鐵民說，不知道是什麼時候人們不再食用田蛙，實際上從農田頻頻施用農藥後，有好長一段時間田間不見青蛙。
+
+敘述這些語言的細節，其實也保存著客家人與土地長久相處的生活經驗。老一輩的客家長輩也常說，細時節若無肉食，大家就會相約去「釣𧊅仔」、放陷阱捉青蛙；若運氣好、收穫多，燉湯、快炒都做得；若恰巧還有豬肉，細人仔最期待的，就是𧊅仔肉餅。隨著環境變遷，青蛙愈來愈少，食用的人也少了，早年的「𧊅仔肉餅」，慢慢演變成今日六堆客庄仍常見的「鹹魚肉餅」。
+
+![阿財伯叮嚀，專業青蛙獵人網子通常是自製較深的網（如他手上拿的網，是他自己做的），來讓獵物不易逃跑，深網在市面現在也較少見。張凱清攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2FJES1271-jpg.webp&q=75)
+
+在《臺灣漫遊錄》的段文字敘述，《客新聞》記者在2023年到美濃拍攝「不要怕說出來」節目時，就曾完整記錄這道獨特的客庄飲食，美濃耆老阿財伯無私分享他抓青蛙的經驗，從抓青蛙的器材到深夜帶記者去看他們抓青蛙的現場，一直到最後的製作過程，都完整記錄，對記者來說，這段經驗前所謂見，感覺相當獨特。
+
+阿財伯說：「我在年輕時也很會抓青蛙的獵人，就常抓青蛙來賣；在5、6年前，他最多能一晚抓到30至40斤的大小青蛙，從早上6點抓到晚上10點，有時還抓到清晨3、4點，但現在環境變遷、青蛙繁殖速度慢，最多一晚也只能抓到2、3斤。」在更早期美濃的農民甚至會跑去高雄內門台地那抓青蛙，那樣才有機會「大豐收」。
+
+楊双子獲獎時說道，有些人認為藝術與文學必須遠離政治，「但我認為，文學無法自外於它所生長的土壤。」而就是秉持這樣的心情，「煎𧊅仔」描述的這段台灣客庄飲食記憶描述，才會隨著她的獲獎被國際看見。
+
+![南部客庄獨有的美食「煎𧊅仔」，其實就是煎青蛙肉餅。范修語攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-22-b0008738.webp&q=75)
+
+![南部客庄獨有的美食「煎𧊅仔」，其實就是煎青蛙肉餅。范修語攝](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F05%2F2026-05-22-b0008751.webp&q=75)
+
+![六堆限定美食「客家漢堡肉」將失傳 客家維骨力竟是用這個做的](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F2026-05-22-10.webp&q=75)
+
+![A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1796728479651.webp&q=75)
+
+![收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-3.webp&q=75)
+
+![楊國鑫／竹塹城東的人，怎麼這麼愛打來打去](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75)
+
+![傳承逾85年傳統！屏東內埔福善堂入校園推「盤花與花包」文化](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-file-1796630607.webp&q=75)
+
+![全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65)
+
+![法語版《異鄉人》映後迴響熱 學者：呼應台灣母語受壓抑歷史](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-06-img-2549.webp&q=75)
+
+![蔡濟民／一間老屋，如何長成客家青年的「地方」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-12-04-hak-1.webp&q=75)
+
+![27位客家後生海外實習 芎林青年蹲點馬來西亞「開發網路遊戲」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-27-2.webp&q=75)
+
+![語言復振9部電影全台巡迴16場 古秀妃：用影像打開母語新路](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796387843.webp&q=75)
+
+![徐佩鈴任客委會副主委盼深耕文化觀光 「客家文化已刻入身體」](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75)
+
+![彰化永靖謝平安12/12封街登場 千人搓湯圓、《超級夜總會》陪過節](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-11.webp&q=75)
+
+![邱適珩／年輕人一直都在](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-03-hak-1.webp&q=65)
+
+![酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75)
+
+![跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75)
+
+![旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75)
+
+![ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70)
+
+![季節限定！阿里山賞楓列車11/17開放訂票](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70)
+
+![尋找貓裏紅：從古圳到山城甜點的風味旅行](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55)
+
+![台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75)
+
+![龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70)
+
+![南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70)
+
+![從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75)
+
+![秋季黃澄澄風景正夯！北埔六塘石柿餅 迎九降風Q彈上市](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-file-1792074489.webp&q=75)
+
+![香山濕地藝術季開跑 趁退潮創造海上作品成打卡亮點](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-08-file-1791452047.webp&q=75)
+
+> 原文出處：[現場直擊！《臺灣漫遊錄》楊双子筆下「煎𧊅仔」　真實的客庄飲食記憶 - 客新聞 HakkaNews](https://hakkanews.tw/2026/05/22/279420/)｜授權：版權屬客家公共傳播基金會及公眾
 
 
 ---

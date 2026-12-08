@@ -8,6 +8,16 @@ Sadie says the law failed her when a man in his 30s was allowed to argue she had
 
 
 ---
+## Thousands involved in online drug rape networks, says National Crime Agency
+
+*2026-12-08*
+
+The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.
+
+> 原文出處：[Thousands involved in online drug rape networks, says National Crime Agency](https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Far right takes power in German state for first time since World War Two
 
 *2026-12-08*
@@ -15,16 +25,6 @@ Sadie says the law failed her when a man in his 30s was allowed to argue she had
 Germany's chancellor warns of a "profound turning-point" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.
 
 > 原文出處：[Far right takes power in German state for first time since World War Two](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Mother of Nowak killer detained under immigration powers after early prison sentence release
-
-*2026-12-08*
-
-Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.
-
-> 原文出處：[Mother of Nowak killer detained under immigration powers after early prison sentence release](https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -38,6 +38,16 @@ School pupils react to the government's plans to ban under-16s from using social
 
 
 ---
+## Boy, 14, found guilty of murdering teenager stabbed multiple times
+
+*2026-12-08*
+
+The body of Lilly Jones was found in Duffryn Park two days after she was reported missing.
+
+> 原文出處：[Boy, 14, found guilty of murdering teenager stabbed multiple times](https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Lauren Laverne to step down as Desert Island Discs host
 
 *2026-12-08*
@@ -45,26 +55,6 @@ School pupils react to the government's plans to ban under-16s from using social
 After eight years as presenter, she is due to host her last edition on 20 December.
 
 > 原文出處：[Lauren Laverne to step down as Desert Island Discs host](https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Double killer admits murdering security guard at shopping centre
-
-*2026-12-08*
-
-Gary Stanley died in February after he was stabbed at Centre:MK in Milton Keynes.
-
-> 原文出處：[Double killer admits murdering security guard at shopping centre](https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## 'Knock louder, wait longer': Parcel delivery firms may face stricter rules
-
-*2026-12-08*
-
-Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.
-
-> 原文出處：['Knock louder, wait longer': Parcel delivery firms may face stricter rules](https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,6 +68,16 @@ DF Concerts confirmed the news following weeks of speculation over the future of
 
 
 ---
+## Mother of Nowak killer detained under immigration powers after early prison sentence release
+
+*2026-12-08*
+
+Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.
+
+> 原文出處：[Mother of Nowak killer detained under immigration powers after early prison sentence release](https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Household levy being considered for BBC funding, minister confirms
 
 *2026-12-08*
@@ -85,6 +85,16 @@ DF Concerts confirmed the news following weeks of speculation over the future of
 The culture secretary says the only funding options ruled out were "full-scale commercialisation" or through general taxation.
 
 > 原文出處：[Household levy being considered for BBC funding, minister confirms](https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Double killer admits murdering security guard at shopping centre
+
+*2026-12-08*
+
+Gary Stanley died in February after he was stabbed at Centre:MK in Milton Keynes.
+
+> 原文出處：[Double killer admits murdering security guard at shopping centre](https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,43 +108,23 @@ She is seeking to replace Senate Minority Leader Chuck Schumer, who recently ann
 
 
 ---
-## Ofsted school inspections shaken up after union criticism
+## French right-winger Lisnard shakes up presidential race and challenges front-runners
 
 *2026-12-08*
 
-Education unions said they had no confidence in the system introduced in 2025.
+David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.
 
-> 原文出處：[Ofsted school inspections shaken up after union criticism](https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## We earn $290,000 - how our seesaw marriage has helped our careers
-
-*2026-12-08*
-
-So-called "seesaw marriages" see partners toggle who can focus entirely on their job ambitions.
-
-> 原文出處：[We earn $290,000 - how our seesaw marriage has helped our careers](https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[French right-winger Lisnard shakes up presidential race and challenges front-runners](https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Watch: The harsh reality of life in Syria two years after the fall of Assad
-
-*2026-12-08*
-
-Middle East correspondent Hugo Bachega visits a family in Syria, two years on from the fall of the Assad regime.
-
-> 原文出處：[Watch: The harsh reality of life in Syria two years after the fall of Assad](https://www.bbc.co.uk/news/videos/ck30g2py4yglo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Is Burnham on track to meet target of ending rough sleeping by Christmas?
+## Is Burnham on track to meet his rough sleeping pledge by Christmas?
 
 *2026-12-08*
 
 With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.
 
-> 原文出處：[Is Burnham on track to meet target of ending rough sleeping by Christmas?](https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Is Burnham on track to meet his rough sleeping pledge by Christmas?](https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -158,6 +148,26 @@ Princess Lilian's romance with husband Prince Bertil became one of Sweden's best
 
 
 ---
+## Drones, commandos and goats: The hunt for a tiger on the loose in India
+
+*2026-12-08*
+
+The 12-year-old tiger escaped from a wildlife rehabilitation centre near the southern city of Chennai.
+
+> 原文出處：[Drones, commandos and goats: The hunt for a tiger on the loose in India](https://www.bbc.co.uk/news/videos/cvx2x1pj1p7go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## We earn $290,000 - how our seesaw marriage has helped our careers
+
+*2026-12-08*
+
+So-called "seesaw marriages" see partners toggle who can focus entirely on their job ambitions.
+
+> 原文出處：[We earn $290,000 - how our seesaw marriage has helped our careers](https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## A conversion practices ban is long awaited - why is there debate over what it should cover?
 
 *2026-12-08*
@@ -168,23 +178,33 @@ If a ban on conversion practices becomes law, those guilty could face up to five
 
 
 ---
-## How Selena Gomez fell in love with London while filming Only Murders
+## 'Knock louder, wait longer': Parcel delivery firms may face stricter rules
 
 *2026-12-08*
 
-The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.
+Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.
 
-> 原文出處：[How Selena Gomez fell in love with London while filming Only Murders](https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：['Knock louder, wait longer': Parcel delivery firms may face stricter rules](https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Girl awarded George Cross for heroism during Southport attack
+## Boy convicted of trying to murder pupils at school
 
 *2026-12-08*
 
-The girl will become only the second child to be awarded the UK's highest civilian bravery award.
+The teenager stabbed two fellow school pupils in the neck in an attack he recorded on his phone.
 
-> 原文出處：[Girl awarded George Cross for heroism during Southport attack](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Boy convicted of trying to murder pupils at school](https://www.bbc.co.uk/news/articles/cxzd97m3n5mqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Ofsted school inspections to be changed after union criticism
+
+*2026-12-08*
+
+Education unions said they had no confidence in the system introduced in 2025.
+
+> 原文出處：[Ofsted school inspections to be changed after union criticism](https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,13 +218,13 @@ The prince was asked, at an event at Washington's Georgtown University, where he
 
 
 ---
-## Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down
+## Men plead guilty to arson over mosque fire
 
 *2026-12-08*
 
-The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.
+Jack Slowey and Ricky Ryder plead guilty to setting fire to Peacehaven mosque in October 2025.
 
-> 原文出處：[Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down](https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Men plead guilty to arson over mosque fire](https://www.bbc.co.uk/news/articles/cq0k62g8v6l6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -215,26 +235,6 @@ The move is intended to pressure Democrats and Republicans to come to an agreeme
 The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations.
 
 > 原文出處：[Michael Jackson's Thriller jacket sells for $13.3m at auction](https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Police officer who raped girl and woman in Shetland jailed for nine years
-
-*2026-12-08*
-
-Carmichael John Williamson, who committed the crimes between 2014 and 2022, will also be supervised for two years after his release.
-
-> 原文出處：[Police officer who raped girl and woman in Shetland jailed for nine years](https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## AI told the BBC how to build and detonate a bomb
-
-*2026-12-08*
-
-A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.
-
-> 原文出處：[AI told the BBC how to build and detonate a bomb](https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

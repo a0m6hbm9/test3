@@ -1,3 +1,23 @@
+## Trump's envoy to Israel hits out at settler violence in West Bank
+
+*2026-12-08｜Matthew Doran*
+
+US Ambassador Mike Huckabee says it is difficult to understand how Israel could pursue Palestinian criminals while taking months to prosecute offences allegedly committed by Israelis in the West Bank.
+
+> 原文出處：[Trump's envoy to Israel hits out at settler violence in West Bank](https://www.abc.net.au/news/2026-12-09/mike-huckabee-envoy-criticises-israel-settlers/107477684)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Zelenskyy urges US-Europe unity as Trump threatens troop pullout and Kyiv aid cuts
+
+*2026-12-08*
+
+A looming budget fight in US Congress could shut down the federal government, with Defense Secretary Pete Hegseth indicating he could withdraw troops from Europe and end aid to Ukraine.
+
+> 原文出處：[Zelenskyy urges US-Europe unity as Trump threatens troop pullout and Kyiv aid cuts](https://www.abc.net.au/news/2026-12-09/us-threatens-to-withdraw-ukraine-aid-russia-government-shutdown/107477618)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Alexandria Ocasio-Cortez announces 2028 run for Senate
 
 *2026-12-08｜Claire Campbell*
@@ -225,23 +245,3 @@ Hundreds of workers return to Tahmoor Colliery almost two years after operations
 Roger Cook says an opportunity to host a friendly between Argentina and the Socceroos in Perth "has now passed", partly blaming the Opposition for airing "negativity" and politicising the issue.
 
 > 原文出處：[Socceroos-Argentina clash in Perth sunk amid political row](https://www.abc.net.au/news/2026-12-08/potential-socceroos-argentina-game-in-perth-falls-through/107475152)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## 'Undervalued and insulted' nurses reject latest pay offer
-
-*2026-12-08｜Monty Jacka*
-
-Tasmania's nurses and midwives have rejected the latest pay offer from the government, with their union saying they are sick of "propping up a chronically under-resourced health system".
-
-> 原文出處：['Undervalued and insulted' nurses reject latest pay offer](https://www.abc.net.au/news/2026-12-08/tas-nurses-strike-across-tasmania-over-pay-and-conditions/107474094)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Super Netball defies player opposition with new rules
-
-*2026-12-08｜Brittany Carter*
-
-Super Netball will go ahead with a series of rule changes for the 2027 season despite vocal opposition from players and umpires.
-
-> 原文出處：[Super Netball defies player opposition with new rules](https://www.abc.net.au/news/2026-12-08/super-netball-confirms-rule-changes-for-2027/107476056)｜授權：版權屬澳洲廣播公司（ABC）及公眾

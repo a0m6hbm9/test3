@@ -1,3 +1,13 @@
+## Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?
+
+*2026-12-08*
+
+The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it that protests could escalate into a wider, more dangerous conflict?
+
+> 原文出處：[Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?](https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Senegal: Is Russia intentionally forging a political crisis in Dakar?
 
 *2026-12-08*
@@ -5,6 +15,26 @@
 A Russian social media channel has leaked documents on Senegal's military cooperation with France. This could further divide political rivals and deepen the domestic crisis.
 
 > 原文出處：[Senegal: Is Russia intentionally forging a political crisis in Dakar?](https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Is the North Korea-Russia alliance on the rocks?
+
+*2026-12-08*
+
+Reports of a complete rift between Moscow and Pyongyang may be overblown, but changes on the battlefield in Ukriane mean the alliance may hold less appeal.
+
+> 原文出處：[Is the North Korea-Russia alliance on the rocks?](https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Germany treads carefully in 'de-risking' China partnership
+
+*2026-12-08*
+
+For Europe and Germany, China is a critical, but risky, trade and technology partner. A delicate balancing act is underway between protecting markets and not pushing Chinese partners too hard.
+
+> 原文出處：[Germany treads carefully in 'de-risking' China partnership](https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -165,36 +195,6 @@ Dhaka said its air force detected UAVs suspected to be Indian drones. It said th
 The assailant appeared to reference an old dispute between the media tycoon and a former French prime minister after they fell out over a West African railway project.
 
 > 原文出處：[French billionaire Vincent Bollore slapped at opening of graft trial](https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Belgian murderer escapes prison by swapping clothes with teen daughter
-
-*2026-12-07*
-
-A Belgian prisoner has been added to the country's "most wanted" list after she escaped prison during an unsupervised family visit. Her 15-year-old daughter has been taken for questioning.
-
-> 原文出處：[Belgian murderer escapes prison by swapping clothes with teen daughter](https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Audi greenlights US plant amid German auto sector woes
-
-*2026-12-07*
-
-Audi CEO Gernot Döllner had announced the plant in Georgia alongside US President Donald Trump at a rally, drawing criticism. At the same time, Audi proposed to continue production at its German Neckarsulm factory.
-
-> 原文出處：[Audi greenlights US plant amid German auto sector woes](https://www.dw.com/en/audi-greenlights-us-plant-amid-german-auto-sector-woes/a-80162698?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## China condemns killing of immigrant chef Liang Jie Cai in New York
-
-*2026-12-07*
-
-Liang, also known as Jacky, was allegedly attacked by youths in New York's subway while coming home from a restaurant shift. Beijing has called for justice for the 42-year-old Chinese citizen.
-
-> 原文出處：[China condemns killing of immigrant chef Liang Jie Cai in New York](https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

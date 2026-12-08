@@ -1,79 +1,3 @@
-## OpenAI、Anthropic揭各自AI发展计速指标 为安全尽力
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92508033.jpg%3Fver%3D3fc38b60&q=75)
-
-（法新社旧金山8日电） 正当人工智慧（AI）发展可能带来的危险引发愈来愈多反弹声浪，全球2大领先开发商OpenAI和Anthropic正在公开辩论一套共同计量标准，来评估何时应放慢开发脚步。
-
-这两家公司近日首度揭露各自在模型开发上犹如「速度计」的数据，尽管双方对于衡量单位及踩煞车门槛，仍意见分歧。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-Anthropic在4日发布从未公开过的自身研发进度数据。OpenAI首席科学家帕霍茨基（Jakub Pachocki）告诉「麻省理工科技评论」（MIT Technology Review），这类数据具有商业敏感性，通常受到严格保密。
-
-Anthropic首席科学家凯普兰（Jared Kaplan）也在当天写道：「实验室很少分享这类数据。」他同时赞扬OpenAI公开自身资料是「宝贵贡献」。
-
-Anthropic是由OpenAI前员工在2021年创立。美国科技业podcast频道「机器神」（Machine Gods）主持人罗斯（Kevin Roose）在最近1集节目中谈到凯普兰公开赞扬前东家时表示：「考量到这2家公司的敌对历史，这意义重大。」
-
-自从今年夏天发生OpenAI开发的自主AI代理脱离测试环境、骇入AI新创公司Hugging Face的基础设施后，AI业界工程师和企业高层便此起彼落呼吁放慢开发速度，以确保有足够时间建立更多安全防护。
-
-原本没有任何公司愿意放慢脚步，因为担心这可能让行事更不谨慎的竞争者有超车机会，尤其是来自中国的对手。
-
-不过，在发生数起资安事件后，OpenAI和Anthropic近几个月已放慢步伐。其中OpenAI将其8和9月排定的训练暂停一部分，Anthropic则将其下阶段冲刺开发延后到明年1月。但两公司鉴于仍面临来自Google（谷歌）和Meta的竞争，因此并未停止推出新模型。
-
-曾与他人共同撰写1份探讨AI失控议题热门报告的OpenAI前研究员柯科塔伊洛（Daniel Kokotajlo）表示，这些努力「还不算太晚」，但迄今所做的仍「太少」，「除非他们确实达成具体共识，并遵守协议，否则不会有任何放缓」。
-
-上述「速度计」做法也还不成气候，因为各AI公司采用的衡量指标仍无法相互比较，原因是他们各自评估自家模型的方式不同。
-
-Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳言说：「如果没有Google参与，这顶多只能让进展放慢几个月。」
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[OpenAI、Anthropic揭各自AI发展计速指标 为安全尽力](https://www.swissinfo.ch/chi/openai%e3%80%81anthropic%e6%8f%ad%e5%90%84%e8%87%aaai%e5%8f%91%e5%b1%95%e8%ae%a1%e9%80%9f%e6%8c%87%e6%a0%87-%e4%b8%ba%e5%ae%89%e5%85%a8%e5%b0%bd%e5%8a%9b/92508046)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
-## 伊朗宣布明天为国定假日
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92507783.jpg%3Fver%3D86bc19f1&q=75)
-
-（法新社德黑兰8日电） 伊朗政府宣布，基于流感蔓延以及节约能源需要，订明天为国定假日，政府机关将关闭，但课程改为线上授课。官员警告，天然气供应出现庞大缺口，部分原因在于美伊战争。
-
-伊朗虽然是天然气生产大国，却长期面临供暖用天然气短缺问题，过去几个冬季也曾呼吁商家暂停营业，以降低商家及公共设施的供暖需求。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
-今年2月爆发的美伊战争加剧了天然气短缺问题。美国联手以色列发动空袭，击中了包括天然气设施在内的关键基础设施。
-
-政府发言人莫哈杰拉尼（Fatemeh Mohajerani）在国营电视台转播的记者会上表示：「鉴于流感蔓延，加上节省燃料的需要，明天，也就是星期三…是全国国定假日。」
-
-政府办公室明天虽然会关闭，但课程改为线上授课，军事和执法机关也将维持开放。
-
-伊朗冬季气温经常降至摄氏零度以下，尤其是北部地区。
-
-伊朗国家天然气公司（NIGC）总经理塔瓦科利（Saeed Tavakoli）上个月曾告诉伊朗学生通讯社（ISNA），全国天然气供应缺口在用量高峰期间，每天约达2亿5000万至3亿立方公尺。
-
-他警告，在冬季最寒冷的日子，每日供应缺口可能达到4亿3000万立方公尺。
-
-官员近几周已呼吁伊朗民众减少用量，以确保供应稳定。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-> 原文出處：[伊朗宣布明天为国定假日](https://www.swissinfo.ch/chi/%e4%bc%8a%e6%9c%97%e5%ae%a3%e5%b8%83%e6%98%8e%e5%a4%a9%e4%b8%ba%e5%9b%bd%e5%ae%9a%e5%81%87%e6%97%a5/92507796)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
-
-
----
 ## 京都通过公车「双重票价制」以因应过度观光
 
 *2026-12-08*
@@ -85,8 +9,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社东京8日电） 日本历史名城京都正苦于应对游客激增的问题，京都市议会今天通过一项计画，将针对市营公车实施双重票价制，向非当地居民收取较高的车资。
 
 随着访日游客人数屡创新高，过度观光（overtourism）已成一大挑战。日本去年外国游客人数达4200万人次，并计画于2030年达到每年6000万人次的目标。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 京都作为热门旅游胜地，长期饱受交通壅塞与公车过度拥挤所苦，甚至经常导致当地居民无法上车。
 
@@ -156,8 +78,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 20岁的葛塞塞专攻3000公尺障碍赛，曾代表衣索比亚赴秘鲁参加世界田径总会（World Athletics）U20世界田径锦标赛。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 近年来，东非已有多名女性运动员遭伴侣杀害，倡议人士表示，当地几乎未采取措施解决这个问题。
 
 衣索比亚田径协会（Ethiopian Athletics Federation）昨天表示，对葛塞塞逝世「深感悲痛」，并称她「代表国家出赛，表现杰出」。
@@ -187,8 +107,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社北京8日电） 中国官方媒体报导，中国国家主席习近平今天在北京会晤波兰总理图斯克（Donald Tusk）时表示，中国与欧洲的分歧是「阶段性的」。
 
 中国中央电视台引述习近平的说法报导，中国与欧洲之间存在的分歧很多是「阶段性的」，「可以在发展中得到解决」。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
 
@@ -246,8 +164,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 卡达外交部表示：「卡达以最强烈措辞，谴责针对卡达天然气运输公司（Qatar Gas Transport Company）旗下LNG运输船乌姆沙拉尔号（Umm Salal）的攻击。」
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 卡达外交部并呼吁伊朗停止攻击邻国，声明补充道：「这起攻击危险地升高情势，并反映出违背睦邻原则、破坏缓和情势努力的鲁莽行事方式。」
 
 声明并未提到这艘运输船是在何时何地遇袭。
@@ -278,8 +194,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 新闻部长塔拉（Attaullah Tarar）表示，这次「精准打击」击毙数名「高价值目标」，并称该据点是「恐怖分子策划及支援活动的设施」。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 阿富汗当局今天稍早表示，巴基斯坦空袭宁罗兹省一处安全哨所，造成阿富汗部队3名成员丧生。
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
@@ -303,8 +217,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社莫斯科8日电） 俄罗斯新闻通讯社报导，一架美国政府的飞机今天再度飞抵俄罗斯，为3天内的第2次，引发外界揣测可能有美方高层到访。
 
 俄罗斯国营媒体引述不具名航空界消息人士报导，这架隶属于美国司法部的波音（Boeing）757飞机从拉脱维亚飞抵俄国首都莫斯科（Moscow）的伏努科沃机场（Vnukovo Airport），停留90分钟后，继续飞往圣彼得堡（Saint Petersburg）。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 同一架飞机6日曾在莫斯科短暂停留1小时，随后返回拉脱维亚首都里加（Riga）。
 
@@ -367,8 +279,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社华盛顿7日电） 美国官员今天表示，总统川普计划动用政府与TikTok达成的3亿美元（约新台币99亿元）庭外和解金，作为在华府兴建1座巨型拱门的经费。
 
 法新社报导，今年8月TikTok同意向美国联邦政府支付这笔款项，就遭控非法搜集儿童个人资料一案达成和解。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 曾是房地产开发商的川普（Donald Trump）正在美国首都推动多项兴建与整修工程，而根据「纽约时报」（The New York Times）报导，他计划动用这笔和解金来建造他构想以法国巴黎的凯旋门（Arc de Triomphe）为蓝本的1座纪念碑。
 
@@ -537,8 +447,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社北京8日电） 中国最新贸易数据超越预期，顺差逼近历史新高。今天公布的数据显示，中国上月出口激增近1/3，尽管国内经济陷入困境，全年贸易顺差仍有望再创新高点。
 
 中国海关总署表示，11月海外出货量较去年同期跃增30.2%，进口则暴增41.8%。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 这使中国单月贸易顺差达到约1175亿美元，略低于彭博（Bloomberg）预估之1207亿美元。
 
@@ -1639,3 +1547,37 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 在 Google 搜索结果中查看更多 Swissinfo 报道。
 
 > 原文出處：[甘比亚大选　现任总统巴罗赢得第3任期](https://www.swissinfo.ch/chi/%e7%94%98%e6%af%94%e4%ba%9a%e5%a4%a7%e9%80%89%e3%80%80%e7%8e%b0%e4%bb%bb%e6%80%bb%e7%bb%9f%e5%b7%b4%e7%bd%97%e8%b5%a2%e5%be%97%e7%ac%ac3%e4%bb%bb%e6%9c%9f/92497477)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
+## 伊朗首度准许女性申请机车驾照　但上路仍得戴头巾
+
+*2026-12-06*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92496310.jpg%3Fver%3D89c44f8f&q=75)
+
+（法新社德黑兰6日电） 伊朗警方首长今天表示，该国女性如今可以申请机车驾照，这是首度开放女性申请，但必须遵守当地服装规定佩戴头巾。
+
+法新社报导，伊朗法律并未明文禁止女性骑乘机车或速克达，但直到现在，驾照都只核发给男性。这使女性处于法律灰色地带，即使事故并非她们的过失，她们也经常被追究责任。
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+官媒伊朗通讯社（IRNA）报导，伊朗警察首长拉丹（Ahmad-Reza Radan）今天指出，在法律中的矛盾之处解决后，「如今已不再有任何法律上的禁令」。
+
+他表示，女性只要遵守4项规定即可申请驾照，其中包括佩戴头巾。头巾是伊朗法律规定女性必须佩戴的服饰。
+
+拉丹说：「我们期待女性取得驾照后，遵守安全规范及佩戴头巾的规定，并在骑机车方面成为男性骑士的榜样。」
+
+伊朗国营电视台今天播出的画面显示，有女性在德黑兰一处考试场地，头盔下戴着头巾，蛇行绕过场地内的三角锥。
+
+自1979年伊斯兰革命后不久，伊朗法律便规定女性在公共场合必须遵守严格的服装规范，包括遮盖头部及颈部。
+
+2022年伊朗库德族女子艾米尼（Mahsa Amini）因涉嫌违反服装规定遭到逮捕，在拘留期间丧命，引发大规模抗议。自此之后，许多女性便不戴头巾公开露面。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[伊朗首度准许女性申请机车驾照　但上路仍得戴头巾](https://www.swissinfo.ch/chi/%e4%bc%8a%e6%9c%97%e9%a6%96%e5%ba%a6%e5%87%86%e8%ae%b8%e5%a5%b3%e6%80%a7%e7%94%b3%e8%af%b7%e6%9c%ba%e8%bd%a6%e9%a9%be%e7%85%a7%e3%80%80%e4%bd%86%e4%b8%8a%e8%b7%af%e4%bb%8d%e5%be%97%e6%88%b4%e5%a4%b4%e5%b7%be/92496323)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
