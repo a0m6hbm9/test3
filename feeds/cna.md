@@ -350,6 +350,46 @@
 
 
 ---
+## 中國廚師紐約地鐵站遇襲喪命　全美各地12日集會聲援亞裔 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社記者 侯姿瑩 華盛頓8日專電）中國移民廚師梁傑財日前在紐約地鐵站遭攻擊死亡，美國總統川普痛批被控謀殺的青少年是「畜生」。這起命案再度引起美國社會關注種族仇恨犯罪、青少年教育與都市治安等問題，全美各地將於12日舉行集會，聲援在美亞裔族群。
+
+美媒報導，42歲的梁傑財（Liang Jie Cai）11月25日深夜於紐約布魯克林一處地鐵站遭3名青少年暴力攻擊，9天後傷重不治，紐約亞裔社群12月5日發起遊行，吸引數千人上街參與。
+
+隨著這起事件受到越來越多關注，本週末在全美多個城市將發起多場集會，聲援在美亞裔族群。根據美國華人聯盟（United Chinese Americans）網站資訊，12日將舉行National Jacky Liang Day活動（Jacky為梁傑財英文名字），當天在至少近40個城市將舉行集會，包括華府、紐約、芝加哥、費城、舊金山、洛杉磯、休士頓等。
+
+3名涉案青少年案發時分別為17歲、15歲及12歲，均已遭到起訴。
+
+據美媒報導，13歲青少年在案發當時為12歲，被控二級謀殺罪與過失殺人罪；15歲的少女被控意圖攻擊罪、1項盜用服務罪（未支付車資）與威脅罪。
+
+另外，涉案17歲青少年的起訴罪名則包括謀殺、過失殺人和攻擊。
+
+梁傑財親人在募款平台GoFundMe發起捐款活動，目前已募得超過800萬美元。
+
+除了華裔人士聲援，韓裔美國人也紛紛挺身表達支持，包括韓裔的民主黨籍聯邦參議員金安迪（Andy Kim），以及韓裔美籍演員金大賢（Daniel Dae Kim）、韓裔美國喜劇演員鄭肯（Ken Jeong）等。（編輯：洪啓原）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![google news](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[中國廚師紐約地鐵站遇襲喪命　全美各地12日集會聲援亞裔 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090012.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 聯準會公布利率決策前夕　美股多收高 | 證券 | 中央社 CNA
 
 *2026-12-09*
@@ -367,14 +407,6 @@
 美股夜盤初登場 亞洲投資人熱烈參與照亮前景
 
 AI交易再承壓 美國股市收低、費半指數下挫近4%
-
-與SpaceX合併談判破局 特斯拉早盤股價重挫逾12%
-
-AI疑慮揮之不去 美股多開低那指跌逾1%
-
-美股23小時交易啟動 輝達夜盤成交值逾4.6億美元居冠
-
-美股23/5新制將起跑 台美市場全天候掛鉤
 
 ---
 
@@ -579,42 +611,6 @@ Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解�
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090006.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應 | 國際 | 中央社 CNA
-
-*2026-12-09*
-
-（中央社華盛頓8日綜合外電報導）美國財政部長貝森特（Scott Bessent）今天揚言說，若伊朗攻擊美軍或美軍區域盟友，藉此報復華府對德黑蘭日益緊縮的制裁網，美方將會祭出「毀滅性的回應」。
-
-法新社報導，貝森特在華府宣布一系列新制裁措施時，向記者表示：「不要搞錯了，一頭狂暴、被逼入絕境且身受重傷的野獸是非常危險的。如果伊朗人想對我們的美軍或我方盟友發動猛烈反撲，將會遭受到毀滅性的回擊。」
-
-這項制裁鎖定一個由俄羅斯人士經營的大型跨國網絡，財政部認為該網絡涉嫌協助伊朗石油出口。
-
-財政部發表聲明說，這項新制裁主要針對與烏克蘭前國會議員巴倫絲基（Viktor Baranskyi）有關的一系列空殼公司及航運仲介網絡，此網絡據說曾協助運送與伊朗伊斯蘭革命衛隊（IRGC）有關的石油貨物。
-
-聲明指出，遭財政部制裁的所謂「巴蘭斯基網絡」（Baranskyi Network）據稱透過多名俄羅斯籍及「親俄」烏克蘭籍人士運作，涵蓋設於摩爾多瓦和香港的企業，以及至少8家位於英國的公司。
-
-貝森特表示：「隨著（伊朗）影子艦隊遭受重創、經濟命脈被切斷，加上美國戰爭部在伊朗家門口成功實施封鎖，伊朗如今已無計可施。在『經濟放逐行動』（Operation Economic Outcast）之下，我們將繼續追查伊朗政權的網絡，以確保它一滴石油也賣不出去。」（編譯： 洪啓原 ）1151209
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---
@@ -948,6 +944,42 @@ Jimmy Wu已在美國生活了17年，他表示，英文程度如果無法瞭解�
 
 
 ---
+## 貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應 | 國際 | 中央社 CNA
+
+*2026-12-09*
+
+（中央社華盛頓8日綜合外電報導）美國財政部長貝森特（Scott Bessent）今天揚言說，若伊朗攻擊美軍或美軍區域盟友，藉此報復華府對德黑蘭日益緊縮的制裁網，美方將會祭出「毀滅性的回應」。
+
+法新社報導，貝森特在華府宣布一系列新制裁措施時，向記者表示：「不要搞錯了，一頭狂暴、被逼入絕境且身受重傷的野獸是非常危險的。如果伊朗人想對我們的美軍或我方盟友發動猛烈反撲，將會遭受到毀滅性的回擊。」
+
+這項制裁鎖定一個由俄羅斯人士經營的大型跨國網絡，財政部認為該網絡涉嫌協助伊朗石油出口。
+
+財政部發表聲明說，這項新制裁主要針對與烏克蘭前國會議員巴倫絲基（Viktor Baranskyi）有關的一系列空殼公司及航運仲介網絡，此網絡據說曾協助運送與伊朗伊斯蘭革命衛隊（IRGC）有關的石油貨物。
+
+聲明指出，遭財政部制裁的所謂「巴蘭斯基網絡」（Baranskyi Network）據稱透過多名俄羅斯籍及「親俄」烏克蘭籍人士運作，涵蓋設於摩爾多瓦和香港的企業，以及至少8家位於英國的公司。
+
+貝森特表示：「隨著（伊朗）影子艦隊遭受重創、經濟命脈被切斷，加上美國戰爭部在伊朗家門口成功實施封鎖，伊朗如今已無計可施。在『經濟放逐行動』（Operation Economic Outcast）之下，我們將繼續追查伊朗政權的網絡，以確保它一滴石油也賣不出去。」（編譯： 洪啓原 ）1151209
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
+
+![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
+
+> 原文出處：[貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090005.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
+
+
+---
 ## 美國聯準會召開決策會議　市場預期升息1碼 | 國際 | 中央社 CNA
 
 *2026-12-09*
@@ -1035,48 +1067,6 @@ FOMC今年9月決議升息，為3年來首度升息，接下來在10月的決策
 ![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
 
 > 原文出處：[路透揭伊朗遇襲後中國助重建產能　工程師赴伊安裝精密設備 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612090002.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
-
-
----
-## 美國對亞洲貿易逆差創新高　川普關稅未能扭轉趨勢 | 國際 | 中央社 CNA
-
-*2026-12-08*
-
-（中央社紐約8日綜合外電報導）儘管美國總統川普祭出關稅措施，美國10月對亞太地區13個主要經濟體的商品貿易逆差仍較前一個月擴大15%，達1213億美元，全年對此地區的貿易逆差恐將進一步擴大。
-
-「日經亞洲」（Nikkei Asia）報導，根據今天公布的美國貿易數據，這項單月逆差較去年同期的654億美元增加近一倍，部分原因是建置人工智慧（AI）基礎設施所需設備與零組件的需求大增。
-
-美國10月對中國的貿易逆差達206億美元，回升至川普（Donald Trump）2025年1月就任後大舉祭出關稅前的水準。川普政府先前主張，提高關稅將能縮小貿易逆差，並帶動製造業回流美國。
-
-與此同時，越南對美國出口的終端消費品持續增加，促使美國對越南的單月貿易逆差自3月以來屢創新高。10月雙邊貿易逆差則達346億美元，創單月紀錄新高。
-
-台灣和韓國持續帶動美國進口電子產品及其他資料中心零組件，也使得美國對這兩個經濟體的單月貿易逆差雙雙創下新高。
-
-今年前10個月，美國對這13個亞洲經濟體的貿易逆差合計達9089億美元，超越2025年同期水準。
-
-法國外貿銀行（Natixis）亞太區首席經濟學家艾雷洛（Alicia Garcia-Herrero）預期，今年美國對這個地區的貿易逆差將超過去年全年總額。
-
-她說：「AI仍然是亞洲出口的關鍵所在，台灣和韓國尤為重要。該領域目前依然火熱，而且應該會持續到2027年，除非大型科技公司突然停止支出。」
-
-不過，經濟學人資訊社（EIU）全球貿易首席分析師馬志昂（Nick Marro）表示，即使AI相關商品需求放緩，美國對亞洲仍可能持續出現貿易逆差。（編譯： 楊昭彥 ）1151208
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75)
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-![iOS App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75)
-
-![Android App下載](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75)
-
-> 原文出處：[美國對亞洲貿易逆差創新高　川普關稅未能扭轉趨勢 | 國際 | 中央社 CNA](https://www.cna.com.tw/news/aopl/202612080339.aspx)｜授權：版權屬中央通訊社（中央社 CNA）及公眾
 
 
 ---

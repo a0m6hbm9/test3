@@ -28,23 +28,13 @@ The operation has led to hundreds of global online networks being identified and
 
 
 ---
-## Far right takes power in a German state for first time since World War Two
-
-*2026-12-08*
-
-Germany's chancellor warns of a "profound turning-point" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.
-
-> 原文出處：[Far right takes power in a German state for first time since World War Two](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## How AfD's Ulrich Siegmund made history in Germany after election win
+## How AfD made history in Germany after election win
 
 *2026-12-08*
 
 The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.
 
-> 原文出處：[How AfD's Ulrich Siegmund made history in Germany after election win](https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[How AfD made history in Germany after election win](https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -65,6 +55,16 @@ Best known for his acclaimed comic book series, including Sin City and 300, Mill
 The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.
 
 > 原文出處：[Prince William serves beers at Christmas market in Birmingham](https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Louise Minchin says she had toes removed after Arctic challenge
+
+*2026-12-08*
+
+The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
+
+> 原文出處：[Louise Minchin says she had toes removed after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -118,16 +118,6 @@ After eight years as presenter, she is due to host her last edition on 20 Decemb
 
 
 ---
-## What we know about Burnham's meetings with Man City
-
-*2026-12-08*
-
-The number of meetings Andy Burnham had with the scandal-hit club may be about to become clear.
-
-> 原文出處：[What we know about Burnham's meetings with Man City](https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## AOC puts White House ambitions on hold with safer bet on Senate run
 
 *2026-12-08*
@@ -135,6 +125,16 @@ The number of meetings Andy Burnham had with the scandal-hit club may be about t
 Betting on the Senate is a gamble nonetheless, one that offers a window into her political calculations.
 
 > 原文出處：[AOC puts White House ambitions on hold with safer bet on Senate run](https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## What we know about Burnham's meetings with Man City
+
+*2026-12-08*
+
+The number of meetings Andy Burnham had with the scandal-hit club may be about to become clear.
+
+> 原文出處：[What we know about Burnham's meetings with Man City](https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,6 +198,16 @@ Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding 
 
 
 ---
+## Girl says Southport attack bravery medal is 'bittersweet'
+
+*2026-12-08*
+
+A girl who helped others to safety during the Southport attack says all the survivors deserve recognition.
+
+> 原文出處：[Girl says Southport attack bravery medal is 'bittersweet'](https://www.bbc.co.uk/news/articles/cqrlgpxd1rw8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Household levy being considered for BBC funding, minister confirms
 
 *2026-12-08*
@@ -205,16 +215,6 @@ Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding 
 The culture secretary says the only funding options ruled out were "full-scale commercialisation" or through general taxation.
 
 > 原文出處：[Household levy being considered for BBC funding, minister confirms](https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## School trust fined £140k for Russia sanction breach
-
-*2026-12-08*
-
-The trust running the Royal Russell School in Croydon "inadvertently breached the rules", it says.
-
-> 原文出處：[School trust fined £140k for Russia sanction breach](https://www.bbc.co.uk/news/articles/cmlydpzl2d5go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

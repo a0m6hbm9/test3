@@ -18,13 +18,13 @@ Ethiopian steeplechaser Frehiwot Gesese is found dead in her home, with police f
 
 
 ---
-## House fire survivor urges homeowners to check smoke alarms ahead of deadline
+## House fire survivor urges home owners to check smoke alarms ahead of deadline
 
 *2026-12-08｜Meghan Dansie*
 
-Homeowners are being urged to check their smoke alarm compliance as a new year deadline approaches.
+Home owners are being urged to check their smoke alarm compliance as a new year deadline approaches.
 
-> 原文出處：[House fire survivor urges homeowners to check smoke alarms ahead of deadline](https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[House fire survivor urges home owners to check smoke alarms ahead of deadline](https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -138,13 +138,13 @@ Victoria faces a gas shortfall by 2030, and environmental groups say gas is not 
 
 
 ---
-## Shoppers in limbo as Woolworths hack disrupts online purchases
+## Shoppers 'feel very vulnerable' online after Woolworths hack
 
 *2026-12-08*
 
 Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, with the company yet to provide information about deliveries or potential refunds.
 
-> 原文出處：[Shoppers in limbo as Woolworths hack disrupts online purchases](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Shoppers 'feel very vulnerable' online after Woolworths hack](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
