@@ -1,3 +1,19 @@
+## 国际合作在顺化遗产保护工作中发挥重要作用
+
+*2026-12-08*
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+![芒巫仪式是芒族社群世代实践并传承的一系列习俗和信仰仪式。图自文化遗产局](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzWV1SArvvxzWqLYBsC9TWCIfPN-C37DNy3rbFCMYdhtc%2Fmo-muong.png.avif&q=75)
+
+越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》
+
+据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。
+
+> 原文出處：[国际合作在顺化遗产保护工作中发挥重要作用](https://zh.vietnamplus.vn/article-post272234.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越南河粉的故事：从一道美食到文化象征的漫长历程
 
 *2026-12-08*
@@ -30,6 +46,54 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 
 ---
+## 捷克总理：越南青年将成为推动两国合作项目落地的重要力量
+
+*2026-12-08*
+
+捷克总理安德烈·巴比什（Andrej Babiš）表示，越南青年，特别是河内国家大学的学生将为推动两国合作项目落地发挥重要作用。捷克希望重启越南护理人员赴捷工作计划，进一步深化两国在医疗卫生、教育培训和人才交流等领域的合作。
+
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
+
+APEC 2027: 越南可成为组织区域合作议程的中等强国
+
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+
+> 原文出處：[捷克总理：越南青年将成为推动两国合作项目落地的重要力量](https://zh.vietnamplus.vn/article-post272252.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南与捷克联合声明（全文）
+
+*2026-12-07*
+
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
+
+APEC 2027: 越南可成为组织区域合作议程的中等强国
+
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+
+> 原文出處：[越南与捷克联合声明（全文）](https://zh.vietnamplus.vn/article-post272229.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 越南国会主席陈青敏会见捷克总理安德烈·巴比什
+
+*2026-12-07*
+
+12月7日下午，越南国会主席陈青敏在国会大厦会见自12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
+
+![2026年越日学术合作冬季论坛现场。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75)
+
+第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
+
+2026年越日学术合作冬季论坛于12月6日举行，越南驻日本大使馆代表、科学家、专家、学者、各组织和企业代表，以及众多在日本学习和工作的越南知识分子、研究人员和留学生出席，论坛旨在继续具体落实越共中央政治局第23-NQ/TW号决议提出的方针，将海外越南人视为直接参与祖国建设、发展和保卫事业的“战略资源”。
+
+> 原文出處：[越南国会主席陈青敏会见捷克总理安德烈·巴比什](https://zh.vietnamplus.vn/article-post272225.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问
 
 *2026-12-08*
@@ -43,22 +107,6 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问](https://zh.vietnamplus.vn/article-post272246.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 塔吉克斯坦总统埃莫马利·拉赫蒙将对越南进行正式访问
-
-*2026-12-04*
-
-应越共中央总书记、国家主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙将于2026年12月8日至10日对越南进行正式访问。
-
-![同奈市隆城互通立交。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkwcxJlscdZGmfo7vN5Lc0hDsZNxaDRgQy2th6e5z8j19-0YRGQ5ccowHPsqZ4ilMoZoromXnyzKfqkiWOs1uek6VCC3OvCpc137UZsDS3tDYgrs2n9ZuKPDE6oG4El_sAA%2Fvnanet_potal-chinh-thuc-dua-vao-khai-thac-toan-bo-nut-giao-long-thanh-8809541.jpg.avif&q=75)
-
-越共中央政治局同意成立隆城经济特区 打造国家发展新动力
-
-越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
-
-> 原文出處：[塔吉克斯坦总统埃莫马利·拉赫蒙将对越南进行正式访问](https://zh.vietnamplus.vn/article-post272115.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -78,19 +126,35 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 
 ---
-## 国际合作在顺化遗产保护工作中发挥重要作用
+## 顺化市优先吸引先进技术和高附加值项目
 
 *2026-12-08*
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+顺化市正着力开展有选择性的招商引资工作，优先吸引技术先进、附加值高、资源利用高效、环境友好且对当地经济具有较强辐射带动能力的投资项目。
 
-![芒巫仪式是芒族社群世代实践并传承的一系列习俗和信仰仪式。图自文化遗产局](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzWV1SArvvxzWqLYBsC9TWCIfPN-C37DNy3rbFCMYdhtc%2Fmo-muong.png.avif&q=75)
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
 
-越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
 
-据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
 
-> 原文出處：[国际合作在顺化遗产保护工作中发挥重要作用](https://zh.vietnamplus.vn/article-post272234.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[顺化市优先吸引先进技术和高附加值项目](https://zh.vietnamplus.vn/article-post272249.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 推动越南—保加利两国能源合作
+
+*2026-12-08*
+
+近日越南驻保加利亚大使阮氏明月同保加利亚能源部长伊娃·彼得罗娃（Iva Petrova）在保加利亚能源部驻地举行工作会谈，就核电、可再生能源及电力系统运行等领域的合作前景深入交换意见，旨在将2025年10月建立的越保战略伙伴关系落到实处。
+
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
+
+APEC 2027: 越南可成为组织区域合作议程的中等强国
+
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
+
+> 原文出處：[推动越南—保加利两国能源合作](https://zh.vietnamplus.vn/article-post272247.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -137,38 +201,6 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[越俄积极落实两国高层达成的共识](https://zh.vietnamplus.vn/article-post272244.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## APEC 2027：越南提出科技合作倡议的契机
-
-*2026-12-08*
-
-越南可提议建立区域内大学间应用研究项目联合资助机制，并搭建企业对接平台，以促进技术合作与转让。
-
-![APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lGaO7kUlpgKSxz_tqoZnuQoqHMykn-dC8N2s-xW68OyLX2atBX2B2Gcmt4UpDrpYGuYzduAs0U2wg0_14DcG7VIHDmGF2Z_oYmbXwEaecvYKQeJ2AXtlXJmG29AFarFa8A%2Fts-sxtt-15752-bieu-trung-nam-apec-2027-nobarmp4-snapshot-0001280.jpg.avif&q=75)
-
-APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
-
-越南已正式接过2027年亚太经合组织（APEC）东道主接力棒，确定会议主题为“携手开创一个更具韧性、创新活力和共同繁荣的新时代”。在世界和地区经济形势复杂多变的背景下，承办这一盛会不仅为越南提升国际影响力、发挥更大作用提供了重要机遇，也有助于推动务实合作倡议落地，促进亚太地区互联互通、增强发展韧性，实现包容和共同繁荣。
-
-> 原文出處：[APEC 2027：越南提出科技合作倡议的契机](https://zh.vietnamplus.vn/article-post272243.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 宁平省设立沟通交流机制 帮助日本企业排忧解难
-
-*2026-12-08*
-
-12月7日，宁平省投资与贸易促进中心举行日本企业和投资者见面会，了解企业在当地投资、生产经营过程中遇到的困难和问题。
-
-![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
-
-2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
-
-12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
-
-> 原文出處：[宁平省设立沟通交流机制 帮助日本企业排忧解难](https://zh.vietnamplus.vn/article-post272239.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -245,6 +277,38 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## APEC 2027：越南提出科技合作倡议的契机
+
+*2026-12-08*
+
+越南可提议建立区域内大学间应用研究项目联合资助机制，并搭建企业对接平台，以促进技术合作与转让。
+
+![APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lGaO7kUlpgKSxz_tqoZnuQoqHMykn-dC8N2s-xW68OyLX2atBX2B2Gcmt4UpDrpYGuYzduAs0U2wg0_14DcG7VIHDmGF2Z_oYmbXwEaecvYKQeJ2AXtlXJmG29AFarFa8A%2Fts-sxtt-15752-bieu-trung-nam-apec-2027-nobarmp4-snapshot-0001280.jpg.avif&q=75)
+
+APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
+
+越南已正式接过2027年亚太经合组织（APEC）东道主接力棒，确定会议主题为“携手开创一个更具韧性、创新活力和共同繁荣的新时代”。在世界和地区经济形势复杂多变的背景下，承办这一盛会不仅为越南提升国际影响力、发挥更大作用提供了重要机遇，也有助于推动务实合作倡议落地，促进亚太地区互联互通、增强发展韧性，实现包容和共同繁荣。
+
+> 原文出處：[APEC 2027：越南提出科技合作倡议的契机](https://zh.vietnamplus.vn/article-post272243.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 宁平省设立沟通交流机制 帮助日本企业排忧解难
+
+*2026-12-08*
+
+12月7日，宁平省投资与贸易促进中心举行日本企业和投资者见面会，了解企业在当地投资、生产经营过程中遇到的困难和问题。
+
+![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
+
+2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
+
+12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
+
+> 原文出處：[宁平省设立沟通交流机制 帮助日本企业排忧解难](https://zh.vietnamplus.vn/article-post272239.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -328,49 +392,17 @@ APEC 2027: 越南可成为组织区域合作议程的中等强国
 
 
 ---
-## ☀️ 越通社早安咖啡（2026.12.8）
-
-*2026-12-08*
-
-越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
-
-![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
-
-APEC 2027: 越南可成为组织区域合作议程的中等强国
-
-中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
-
-> 原文出處：[☀️ 越通社早安咖啡（2026.12.8）](https://zh.vietnamplus.vn/article-post272231.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 2026年前11月越南工业生产增长13% 动力来自加工制造业
-
-*2026-12-08*
-
-据越南财政部统计局公布的最新报告，2026年11月越南工业生产保持积极增长势头。工业生产指数（IIP）预计环比增长3.6%，同比增长18.6%。
-
-![活动期间，特色产品展位连续4天人气旺盛。图片来源：tuoitre.vn](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkxSKcIVQoyTG8yRFmdDM0DPsgZo3nvjD_RxvjlK0KT1W9kiIPE5vFJ28bkcIKQd3hhDnzPA3kVl7rt3KsDHK6Ew%2F2aoborhdfpcp9snhaeywddtdxy1kuihylmdqqxbo.jpg.avif&q=75)
-
-2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
-
-12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
-
-> 原文出處：[2026年前11月越南工业生产增长13% 动力来自加工制造业](https://zh.vietnamplus.vn/article-post272158.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 第十六届国会第二次会议：正式新增两个法定带薪节假日
 
 *2026-11-21*
 
 在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。
 
-![公安部部长梁三光大将。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FNZKylzS-zcQXynWO9yyT_IWJGGYEGASONTRNQPm6eqJ24g14iM_dgDWLxJGSCmuzQ_9O7wpnJ4NK-wzPjBhR8Ok8Dkeb_l9cL-11GdP1y24LZvTEhMy5zd_rfJTzuxs1zjtOllmPlPTvS4qtEypyf59cE9RzkbdPlH4ZnLjbuqk%2Fvnanet_potal-quoc-hoi-thao-luan-ve-du-an-luat-giao-dich-hang-hoa-phai-sinh-9168620.jpg.avif&q=75)
+![APEC 2027: 越南可成为组织区域合作议程的中等强国](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FZ560jGVG8_xAQSO8TRJhwTVAdsHum3J25G__NuGO-GP-xY89dRuuwmzm-X__agt3vDBYKDbraiKKx-rU6MhYX7UP3xi3_NDPmYFd-yyElPNALyHWqqrtKLF8bux6XoWSWk4ikzl9cqYy8WlPMOPjVN52_yUSnqF5jk7LEpudcVLmgli-wso7hKv8TG8KHd6bDRvtYG7iqexDWMpEyj1zcA%2Fvnanet_potal-tao-them-dong-luc-moi-cho-hoat-dong-trao-doi-chien-luoc-cap-cao-giua-hai-dang-va-hai-nuoc-viet-trung-9156527.jpg.avif&q=75)
 
-第十六届国会第二次会议：通过关于司法与防范打击犯罪的3部法律和2项决议
+APEC 2027: 越南可成为组织区域合作议程的中等强国
 
-11月20日下午，国会表决通过了《刑法（修正案）》、《国会关于施行〈刑法（修正案）〉的决议》、《刑事侦查机关组织法（修正案）》、《行政违法处理法（修正案）》以及《关于批准2026—2035年阶段预防和打击毒品与犯罪国家目标计划投资主张的决议》。
+中国专家认为，越南主办2027年APEC领导人会议具有一种特殊的“接力”意义。2026年APEC“中国年”在深圳通过了“深圳展望”以及贸易、联通、创新领域三项成果文件，越南从中国手中接过东道主“接力棒”，这在APEC历史上是不多见的相邻两年由两个山水相接的邻国先后主办。
 
 > 原文出處：[第十六届国会第二次会议：正式新增两个法定带薪节假日](https://zh.vietnamplus.vn/article-post271528.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 

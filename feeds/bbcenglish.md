@@ -32,7 +32,7 @@ With just over a fortnight to go before Andy Burnham's self-imposed deadline, co
 
 *2026-12-08*
 
-Vickrum Digwa's mother Kiran Kaur was jailed for three years in July for assisting an offender.
+The BBC understands the government plans to deport Kiran Kaur following her release.
 
 > 原文出處：[Mother of Henry Nowak's killer set for early prison release](https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -98,13 +98,13 @@ Extending the legal limit from 14 days after an egg is fertilised up to 30 days 
 
 
 ---
-## Feeling gloomy? Parts of the UK have gone a week without sunshine
+## Parts of the UK have gone a week without sunshine - when will it return?
 
 *2026-12-08*
 
 The start of December has left many parts of the UK with very little recorded sunshine, if any at all.
 
-> 原文出處：[Feeling gloomy? Parts of the UK have gone a week without sunshine](https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Parts of the UK have gone a week without sunshine - when will it return?](https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -278,13 +278,13 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
-## I'm a Celebrity winner Rooney's brand could 'skyrocket'
+## Rooney's brand could 'skyrocket' after I'm a Celebrity
 
 *2026-12-08*
 
-Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Here!
+Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year.
 
-> 原文出處：[I'm a Celebrity winner Rooney's brand could 'skyrocket'](https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Rooney's brand could 'skyrocket' after I'm a Celebrity](https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -328,13 +328,13 @@ The Cleveland Guardians players had been accused of rigging bets placed on indiv
 
 
 ---
-## Norwich boss Clement to take medical leave
+## Arsenal midfielder Rice commits to new long-term contract
 
-*2026-12-07*
+*2026-12-08*
 
-Norwich City boss Philippe Clement will take a "period of medical leave" from his role as head coach, the Championship club have announced.
+Arsenal midfielder Declan Rice signs a new contract which is understood to commit him to the club until the summer of 2031.
 
-> 原文出處：[Norwich boss Clement to take medical leave](https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Arsenal midfielder Rice commits to new long-term contract](https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

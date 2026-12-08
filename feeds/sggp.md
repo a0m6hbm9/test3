@@ -96,6 +96,20 @@
 
 
 ---
+## 预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
+
+*2026-12-08*
+
+预计自2027年1月1日起，胡志明市将在部分地区向贫户、贫穷边缘户、优抚政策家庭、少数民族家庭，以及盛安乡、昆岛特区居民提供资金支持，用于安装屋顶太阳能发电系统和储能系统。每户最高补助3500万元。
+
+![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
+
+美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+
+> 原文出處：[预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴](https://cn.sggp.org.vn/预计向盛安昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴-post147411.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问
 
 *2026-12-08*
@@ -138,20 +152,6 @@
 
 
 ---
-## 2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
-
-*2026-12-08*
-
-12月8日上午，2026-2031年任期第十一届胡志明市人民议会举行第八次会议（2026年年终例会）开幕式，旨在全面审议和评估2026年经济社会发展任务执行成果，决定2027年的方向和重点任务，并审议、决定多项重要事项。
-
-![2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_07%2Fpotal-dai-hoi-xiv-cua-dang-bieu-tuong-cua-su-on-dinh-va-khat-vong-tang-truong-8546467-9536-2710.jpeg&q=75)
-
-2027 APEC“越南年”：三大优势和四大优先领域助力越南留下深刻印记
-
-> 原文出處：[2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://cn.sggp.org.vn/2026-2031年任期第十一届胡志明市人民议会第八次会议开幕-post147394.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 胡志明市潮州义安会馆恭祝周仓将军宝诞
 
 *2026-12-08*
@@ -163,6 +163,34 @@
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[胡志明市潮州义安会馆恭祝周仓将军宝诞](https://cn.sggp.org.vn/胡志明市潮州义安会馆恭祝周仓将军宝诞-post147402.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 胡志明市拟为学生提供最高70万元的安全游泳课程补助
+
+*2026-12-08*
+
+预计从2027年初起，胡志明市公立普通教育单位的三、四、五年级学生将获得每人每期最高70万元的补助，用于参加安全游泳课程。
+
+![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
+
+预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
+
+> 原文出處：[胡志明市拟为学生提供最高70万元的安全游泳课程补助](https://cn.sggp.org.vn/胡志明市拟为学生提供最高70万元的安全游泳课程补助-post147409.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 梁杰财案两名嫌疑人被控谋杀 特朗普称嫌疑人必须付出“更大代价”
+
+*2026-12-08*
+
+据中新社12月8日报道，美国纽约司法机构12月7日表示，中国厨师梁杰财遇袭身亡案三名嫌疑人中的两人已被升级指控，罪名均包括二级谋杀罪。美国总统特朗普同日说，嫌疑人的行为非常暴力、非常残忍，他们必须付出代价。
+
+![世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_05%2Fimg-8367-3464-8825.png&q=75)
+
+世界早报（12月5日）：美军在霍尔木兹海峡附近救出失事F-16战机飞行员
+
+> 原文出處：[梁杰财案两名嫌疑人被控谋杀 特朗普称嫌疑人必须付出“更大代价”](https://cn.sggp.org.vn/梁杰财案两名嫌疑人被控谋杀-特朗普称嫌疑人必须付出更大代价-post147410.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -214,9 +242,9 @@
 
 据越通社报道，党中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
 
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
+![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
 
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
 
 > 原文出處：[党中央政治局同意成立隆城经济特区 打造国家发展新动力](https://cn.sggp.org.vn/党中央政治局同意成立隆城经济特区-打造国家发展新动力-post147401.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -247,20 +275,6 @@
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 > 原文出處：[鸣凤坊向贫困户移交“大团结”屋](https://cn.sggp.org.vn/鸣凤坊向贫困户移交大团结屋-post147395.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 中国人民银行2026年11月增加黄金储备
-
-*2026-12-08*
-
-根据12月7日公布的数据，中国人民银行（PBoC，中国央行）在黄金价格已跌至一年多来最低水平的背景下，2026年11月增持约64万盎司黄金，使其连续购金纪录延长至25个月。
-
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
-
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
-
-> 原文出處：[中国人民银行2026年11月增加黄金储备](https://cn.sggp.org.vn/中国人民银行2026年11月增加黄金储备-post147389.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -338,11 +352,25 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 国家气象水文预报中心发布12月7日天气预报称，今天清晨，东海上的热带低气压已减弱为低压区，位于黄沙特区西北面海域。
 
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
+![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
 
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
 
 > 原文出處：[热带低气压减弱并逐渐消散](https://cn.sggp.org.vn/热带低气压减弱并逐渐消散-post147339.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 中国人民银行2026年11月增加黄金储备
+
+*2026-12-08*
+
+根据12月7日公布的数据，中国人民银行（PBoC，中国央行）在黄金价格已跌至一年多来最低水平的背景下，2026年11月增持约64万盎司黄金，使其连续购金纪录延长至25个月。
+
+![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+
+越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+
+> 原文出處：[中国人民银行2026年11月增加黄金储备](https://cn.sggp.org.vn/中国人民银行2026年11月增加黄金储备-post147389.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -416,43 +444,15 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-## 未来三天南部地区持续炎热天气
-
-*2026-12-08*
-
-据南部气象水文台12月8日上午发布的最新气象公报，在未来三天，引发降雨的低压槽逐步减弱，南部地区天气将逐渐转为少雨、白天强日照的晴热形态。
-
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
-
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
-
-> 原文出處：[未来三天南部地区持续炎热天气](https://cn.sggp.org.vn/未来三天南部地区持续炎热天气-post147386.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
-
-*2026-12-08*
-
-据越通社报道，美国佐治亚大学有一支研究团队，专门从事失踪人员遗骸搜寻、收迁和身份鉴定工作。佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆（Stephen Mihm）教授表示，利用技术搜寻人体遗骸、为越南提供支持的项目正在搭建人与人之间的联系，并产生切实影响。
-
-![2026年越南“一乡一品”（OCOP）盛会欢迎拱门在胡志明市人委会总部前格外耀眼夺目。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_06%2Fanh-ocop-4027-5069-2811-3335.jpg&q=75)
-
-2026年越南“一乡一品”盛会：都市中心绽放三地文化精华
-
-> 原文出處：[美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸](https://cn.sggp.org.vn/美国佐治亚大学研究团队利用环境dna技术协助越南搜寻失踪烈士遗骸-post147380.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 广治省批准两项总投资超6648万美元的排雷项目
 
 *2026-12-08*
 
 12月8日，广治省人委会表示，已批准该省以北和以南地区两项炸弹、地雷及未爆物清除项目第八阶段总体规划，预计总经费超过6648万美元。
 
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
+![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
 
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
 
 > 原文出處：[广治省批准两项总投资超6648万美元的排雷项目](https://cn.sggp.org.vn/广治省批准两项总投资超6648万美元的排雷项目-post147405.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -478,9 +478,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 2026年11月4日中午，义安会馆工作人员发现安东坊安平街146号的安平医院院区内祠堂神龛上的一个青釉瓷香炉不翼而飞。闻讯后，安东坊公安机关立即与胡志明市公安厅刑警科（PC02）配合展开查明工作。
 
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
+![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
 
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
 
 > 原文出處：[安东坊公安成功破获盗窃案 将青釉瓷香炉归还义安会馆](https://cn.sggp.org.vn/安东坊公安成功破获盗窃案-将青釉瓷香炉归还义安会馆-post147207.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -618,9 +618,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 胡志明市正进入加快都市整饬的阶段，决心到2030年完成迁移逾4万间在河涌与沿涌住房的目标。
 
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
+![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
 
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
 
 > 原文出處：[为河涌换新颜](https://cn.sggp.org.vn/为河涌换新颜-post140603.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -632,9 +632,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 7月1日上午，正在委内瑞拉执行国际救援任务的越南公安部工作组通报称，救援力量已抵达位于拉瓜伊拉州一栋倒塌的9层居民楼现场。目前，仍有15名居民被困在废墟之中。
 
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
+![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
 
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
 
 > 原文出處：[公安部救援队已抵达15名被困人员所在区域](https://cn.sggp.org.vn/公安部救援队已抵达15名被困人员所在区域-post140085.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 

@@ -1,3 +1,63 @@
+## 本地圣诞树销量增幅达18% 消费者提早下单迎佳节
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fimg_3587_enhanced.jpg%3Fitok%3DO0IJxUSw&q=55)
+
+岛屿园艺（Island Landscape & Nursery）工作人员进行圣诞树包装。（图：李怡桦）
+
+圣诞节将至，本地天然圣诞树需求升温，部分受访商家的销量比去年增加10%至18%。除了酒店和购物中心等商业客户带动需求，也有更多消费者提早下单，部分热门尺寸的圣诞树已售罄。
+
+岛屿园艺（Island Landscape & Nursery）今年的圣诞树销量同比增加约18%，主要是因为酒店和购物中心等商业客户的需求增加。
+
+岛屿园艺销售员林正雄说，六至七英尺高的圣诞树最受本地家庭欢迎，购物商场和酒店则倾向选购10到12英尺高的圣诞树。今年也有更多顾客选购九到十英尺高的圣诞树，目前这个尺寸的圣诞树只剩一棵。
+
+谈到天然圣诞树的吸引力，林正雄说：“气氛当然是不一样的，香味在他们家里，真的树就看起来真的漂亮一点。”
+
+尽管今年的运输成本上涨5%到10%，商家仍尽量维持售价，自行承担额外成本，以留住多年来光顾的老顾客。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fchatgpt_image_dec_8_2026_04_08_51_pm.jpg%3Fitok%3Dyp5Rmx4g&q=70)
+
+远东花卉的天然圣诞树需求比去年高，不仅有更多顾客提早下单，网上订单也有所增加。（图：李怡桦）
+
+远东花卉今年的天然圣诞树需求也比去年旺盛，不仅有更多顾客提早下单，网上订单也有所增加。
+
+商家今年比往年提早约一个月开放预订，从9月底就开放接受订单，消费者可享有高达125元的早鸟折扣。
+
+商家主要从美国进口高4到12英尺的圣诞树，其中五到八英尺的圣诞树最受本地家庭欢迎，既能增添节日气氛，又不会占用太多空间。
+
+目前，八到十英尺高的圣诞树已所剩无几。不过，实体店仍有存货供顾客选购。
+
+除了通过网上订购，也有不少家庭选择亲自到店挑选圣诞树，享受迎接佳节的乐趣。
+
+远东花卉高级经理许凯婷说：“对许多顾客来说，更重要的是一家人亲自到现场挑选圣诞树，再回家一起装饰，创造共同的圣诞回忆。这已成为不少家庭每年的传统。”
+
+甜甜花卉（Candy Floriculture）负责人吴瑞芬观察到，越来越多年轻消费者倾向购买天然圣诞树，这同他们的环保意识和居住空间有关。
+
+商家也提供节后回收服务，让天然圣诞树在佳节过后得到再利用。
+
+她说：“圣诞节过后我们都有一个服务，就是把那些节日过后就把它们运载回来，然后送到这一个重新把它分解，变成泥土又可以种植。”
+
+商家早在8月就开始接受订单，客户以酒店、购物中心和俱乐部等商业客户为主。目前，五到六英尺高以及八到九英尺高的圣诞树均已售罄。
+
+另一家商家The Green Corner今年的圣诞树销量同比增加约10%。
+
+商家在9月开放预订后，10月的销量同比增加10%到15%，并在12月首个星期迎来另一波销售高峰。
+
+The Green Corner业务部经理陈威豪指出，商家的客户主要是本地家庭，六到七英尺高的圣诞树整体最畅销，今年七到八英尺高的圣诞树占总销量的比重也有所增加。
+
+他说：“8到12英尺高的圣诞树在11月中旬就已售罄，五英尺和七英尺高的圣诞树也在12月初卖完，这是因为需求强劲。”
+
+目前，商家只剩少量四英尺和六英尺高的圣诞树。
+
+商家今年也调低了大部分尺寸圣诞树的售价，并将送货、安装和回收服务分开收费，让消费者按自身需求选择所需服务。
+
+以一棵六英尺高的圣诞树为例，连同送货和回收服务在内的总收费，比去年低约10%。
+
+> 原文出處：[本地圣诞树销量增幅达18% 消费者提早下单迎佳节](https://www.8world.com/singapore/christmas-trees-demand-2026-3363526)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 东海岸路住宅地段 两公司以约1亿4226万元标得
 
 *2026-12-08*
@@ -378,35 +438,43 @@ There are currently 17 active dengue clusters islandwide, including three hotspo
 
 
 ---
-## 约8.5万人兑换480万元保费折扣 支付终身健保保费
+## 法国媒体大亨涉贪腐出庭受审 遭掌掴被斥“小偷”
 
 *2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F16%2F6179180255352917583.jpg%3Fitok%3DlBPylQuV&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_at_4.01.35_pm.png%3Fitok%3DJZfrQsbO&q=75)
 
-保健卫生部。（图：亚洲新闻台/Ili Nadhirah Mansor）
+法国媒体大亨、亿万富豪文森特·博洛雷（Vincent Bollore）出庭受审时，遭一名男子当众掌掴，并被怒斥为“小偷“。（图：法新社）
 
-用健康积分兑换终身健保计划（MediShield Life）保费折扣的试点计划推出超过一年，已有约8万5000名终身健保计划投保人使用健康积分，兑换了总值约480万元的保费折扣，平均每笔兑换的保费折扣金额为56元。
+法国媒体大亨、亿万富豪文森特·博洛雷（Vincent Bollore）因涉及十多年前西非国家多哥和几内亚竞选活动的腐败案件出庭受审时，遭一名男子当众掌掴，并被怒斥为“小偷”。 据法新社报道，事件发生在昨天（7日）。当时，博洛雷刚抵达巴黎一家法院外，一名男子便朝他走去。博洛雷主动伸手准备同对方握手，不料却被对方打了一记耳光。 男子随后指着博洛雷大喊：“你是个小偷！你偷走了米歇尔·罗卡尔（Michel Rocard）的东西！” 罗卡尔曾于1988年至1991年担任法国总理。 法新社确认，这名男子是一名铁路专家，曾与罗卡尔合作参与西非一项铁路工程。 博洛雷最初曾与罗卡尔所属的财团合作，但最终独自拿下项目合约。罗卡尔于2015年指控博洛雷窃取该项目，但他隔年逝世，当时双方的纠纷仍未解决。 涉事男子已被警方扣留，检方也针对这起涉嫌有预谋的袭击事件展开初步调查。
 
-保健卫生部昨天（7日）答复《8视界新闻网》询问时说，50岁至59岁的投保人兑换折扣的情况最踊跃，其次是40岁至49岁和60岁至69岁的人士。各年龄层兑换折扣的女性人数都略多于男性。
+博洛雷旗下的商业帝国拥有庞大的媒体资产，过去也曾在非洲投资多个基础设施项目。 多哥和几内亚均位于非洲西部，曾受法国殖民统治。两国都拥有重要港口，也是博洛雷集团过去在非洲发展港口及物流业务的地区。 这起案件的主要指控之一，是博洛雷涉嫌在2010年多哥总统选举期间，为时任总统福雷·纳辛贝（Faure Gnassingbe）的竞选活动提供媒体服务，以换取利润丰厚的港口经营合约。 一旦罪成，博洛雷和一名高层主管将各面临最长十年监禁，另一名高层主管则面临最长三年监禁。三人也将各面临最高37万5000欧元（约52万6900新元）的罚款。
 
-大部分兑换保费折扣的人士，是通过参与保健促进局的各项活动来累积健康积分。
+> 原文出處：[法国媒体大亨涉贪腐出庭受审 遭掌掴被斥“小偷”](https://www.8world.com/world/man-slaps-vincent-bollore-and-calls-him-a-thief-3363521)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
-健卫部是在去年9月18日展开这项试点计划 ，让40岁以上的终身健保计划投保人通过“Healthy 365”应用的健康积分兑换保费折扣，每150个积分可兑换2元的折扣，以鼓励民众培养健康的生活习惯。
 
-当局说，由于试点计划为期三年，因此并没有为首年的兑换人数或金额设定目标，不过目前的反应令人鼓舞。以兑换金额来看，终身健保计划保费折扣是“Healthy 365”应用内兑换金额最高的奖励之一。
+---
+## 英伟达被指曾与中国达成秘密协议 助中企绕过美国出口管制
 
-当局将继续关注民众的参与情况和其他相关指标，以评估计划的成效。
+*2026-12-08*
 
-另外，针对10月公布的 2025年全国人口健康调查（National Population Health Survey，简称NPHS） 结果，健卫部表示，很欣慰看到更多人的运动量达标。
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fscreenshot_2026-12-08_160341.png%3Fitok%3D4H2uICYn&q=75)
 
-当局说，随着健康SG计划（Healthier SG）和保健促进局各项健康推广活动的开展，调查结果令人鼓舞，反映出国人越来越重视健康，也更加意识到保持健康的重要性。
+据报道，美国晶片巨头英伟达被指在2020年同中国政府达成秘密协议，让中国企业得以绕过美国出口管制的限制，提升人工智能运算能力。
 
-![40岁及以上本地居民 可用Healthy 365健康积分兑换保费折扣](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F18%2Fistock-1158362998.jpg%3Fitok%3DHuaYWcf5&q=75)
+美国哥伦比亚广播公司新闻网（CBS News）引述中国政府和企业文件报道，英伟达在2020年斥资69亿美元，收购以色列网络技术公司迈络思（Mellanox）时，为取得中国监管机构的批准，同北京达成具有法律约束力的协议，承诺继续向中国市场供应晶片。
 
-![调查：更多本地居民采取健康生活方式](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F09%2Fistock-1822413583.jpg%3Fitok%3D-fWxGJbI&q=75)
+由于迈络思在中国拥有数亿美元的业务，因此收购案须获得中国反垄断监管机构批准。
 
-> 原文出處：[约8.5万人兑换480万元保费折扣 支付终身健保保费](https://www.8world.com/singapore/redeem-medishield-life-premium-discounts-using-healthpoints-update-3363166)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+协议包含七项条件，其中两项并未公开。英伟达首席法律顾问泰特（Tim Teter）上星期接受美国国会议员质询时证实，其中一项保密条款规定，英伟达不得把迈络思的关键技术转移到美国。
+
+报道指出，中国企业利用迈络思的高速网络技术，将性能较低的英伟达晶片连接起来，组成运算能力更强的系统，用于训练先进的人工智能模型，从而削弱美国出口管制措施的成效。
+
+中国企业的申报文件也显示，一家由中国国有基金控股的企业在2024年5月，利用大约1000枚英伟达H800晶片，组成一个运算系统。不过，目前还不清楚这些晶片是否在美国2023年实施出口禁令前购入。
+
+目前，英伟达、中国政府和涉及事件的中国企业都没有对报道做出回应。
+
+> 原文出處：[英伟达被指曾与中国达成秘密协议 助中企绕过美国出口管制](https://www.8world.com/world/nvidia-secret-agreement-china-3363516)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -418,7 +486,7 @@ There are currently 17 active dengue clusters islandwide, including three hotspo
 
 美国纽约一名男子在地铁月台大声叫骂和威胁，随后试图动手攻击乘客。（图：Thanyarat Facebook）
 
-美国纽约地铁再传袭击事件。一名泰国女子与同事下班后等候地铁时，遭一名男子持棍威胁和袭击。女子接受《8视界新闻网》访问时坦言，这次经历让她更加担忧日常通勤的安全。
+美国纽约地铁再传袭击事件。一名泰国女子与同事下班后等候地铁时，遭一名男子持棍威胁和袭击。女子接受《8视界新闻网》访问时说，这次经历让她更加担忧日常通勤的安全。
 
 34岁的内容创作者塔尼亚拉特（Thanyarat）昨天（7日）在Facebook发布视频。她称事件发生在发帖前几小时，至今想起仍心有余悸。
 
@@ -689,74 +757,6 @@ South Korean battery maker LG Energy Solution has resumed operations at 13 of it
 公司前天（6日）凌晨侦测到外部网络攻击后，暂停全球所有工厂的生产，并关闭网络系统，以防止损失进一步扩大。
 
 > 原文出處：[因网络攻击而停运 LG新能源13厂复工](https://www.8world.com/world/lg-energy-solution-3363291)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 涉间谍罪 澳洲逮捕中国男子
-
-*2026-12-08*
-
-澳大利亚警方逮捕一名涉嫌为中国从事间谍活动的男子。当地警方说，这名40岁的澳洲公民今天（8日）在悉尼中央商业区被捕。他被指曾为中国国家安全部收集情报。男子预计将被控外国干预罪。澳洲联邦警察副总长西雷克（Hilda Sirec）告诉记者，男子曾雇用私家侦探，收集一名居住在澳洲、支持香港民主运动的知名活跃人士的资料，包括住址、职业、银行资料、资产和交往人士。《澳洲广播公司》（ABC）报道，男子原籍中国，最初以学生身份到澳洲，并在2015年取得澳洲公民身份。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FB43268EF-318F-46B4-BE28-D7FB3D7B0F91.jpeg%3Fitok%3D4kyd5nVf&q=75)
-
-澳大利亚警方逮捕一名涉嫌为中国从事间谍活动的男子。
-
-当地警方说，这名40岁的澳洲公民今天（8日）在悉尼中央商业区被捕。他被指曾为中国国家安全部收集情报。男子预计将被控外国干预罪。
-
-澳洲联邦警察副总长西雷克（Hilda Sirec）告诉记者，男子曾雇用私家侦探，收集一名居住在澳洲、支持香港民主运动的知名活跃人士的资料，包括住址、职业、银行资料、资产和交往人士。
-
-《澳洲广播公司》（ABC）报道，男子原籍中国，最初以学生身份到澳洲，并在2015年取得澳洲公民身份。
-
-> 原文出處：[涉间谍罪 澳洲逮捕中国男子](https://www.8world.com/world/australia-3363256)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 不满黄仁勋复职 英伟达股东起诉董事会
-
-*2026-12-08*
-
-晶片巨头英伟达又被股东起诉。英伟达一名股东上星期五（4日）入禀特拉华州法院，指控公司董事会在首席执行官黄仁勋被揭发同涉嫌同中国情报机构有关联的女高管黄乐发生婚外情后，仍决定让黄仁勋复职，违反了董事会应尽的受托责任。诉状也指控黄仁勋隐瞒同黄乐的关系，同样违反了受托责任。起诉人要求英伟达董事和黄仁勋赔偿公司所蒙受的损失。这些损失可能包括董事会去年批准的总额达2900亿美元（约3749亿新元）的股票回购计划。起诉人认为，黄仁勋当时隐瞒婚外情，导致英伟达股价被人为抬高，而董事会在股价虚高的情况下，批准回购计划。黄仁勋的发言人拒绝对起诉置评；英伟达则还未作出回应。英伟达此前面对投资者提出的联邦证券集体诉讼。美国证券交易委员会、司法部、各州总检察长、国会和英伟达董事会的独立委员会已分别展开调查。
-
-英伟达股东4日入禀特拉华州法院，指董事会让黄仁勋复职违反受托责任。
-
-诉状称黄仁勋隐瞒与女高管黄乐的婚外情，黄乐被指同中国情报机构有关联。
-
-起诉人要求赔偿公司损失，称隐瞒关系推高股价，影响2900亿美元股票回购决定；多方已展开调查。
-
-Nvidia shareholder sues board over Jensen Huang's reinstatement
-
-A Nvidia shareholder filed a suit in a Delaware court on the 4th, alleging that the board breached its fiduciary duty by allowing Jensen Huang to return to his post. The complaint said Huang had concealed an extramarital affair with female executive Huang Le, who was alleged to have links to Chinese intelligence agencies. The plaintiff is seeking compensation for the company's losses, saying the concealed relationship inflated the share price and affected a US$290 billion stock buyback decision; investigations have already been launched by multiple parties.
-
-英伟达一名股东上星期五（4日）入禀特拉华州法院，指控公司董事会在首席执行官黄仁勋被揭发同涉嫌同中国情报机构有关联的女高管黄乐发生婚外情后，仍决定让黄仁勋复职，违反了董事会应尽的受托责任。
-
-诉状也指控黄仁勋隐瞒同黄乐的关系，同样违反了受托责任。
-
-起诉人要求英伟达董事和黄仁勋赔偿公司所蒙受的损失。这些损失可能包括董事会去年批准的总额达2900亿美元（）的股票回购计划。
-
-起诉人认为，黄仁勋当时隐瞒婚外情，导致英伟达股价被人为抬高，而董事会在股价虚高的情况下，批准回购计划。
-
-黄仁勋的发言人拒绝对起诉置评；英伟达则还未作出回应。
-
-英伟达此前面对投资者提出的联邦证券集体诉讼。
-
-美国证券交易委员会、司法部、各州总检察长、国会和英伟达董事会的独立委员会已分别展开调查。
-
-![不满黄仁勋复职 英伟达股东起诉董事会](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-04t142754z_320372625_rc211pa0az9t_rtrmadp_3_business-ai.jpg%3Fitok%3DwLm3pihV&q=75)
-
-英伟达总法律顾问：审核超速国际时未发现任何危险信号
-
-![英伟达总法律顾问：审核超速国际时未发现任何危险信号](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F2026-12-02t140059z_310974290_rc2pzoad7nqd_rtrmadp_3_nvidia-ceo-lawyer.jpg%3Fitok%3Di4B-fFJ2&q=75)
-
-美国司法部长：无证据显示黄仁勋或英伟达犯罪
-
-![美国司法部长：无证据显示黄仁勋或英伟达犯罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F1796622322-image.jpg%3Fitok%3DT56mOoQF&q=75)
-
-涉违反外国代理人相关法律 黄乐据报遭美国刑事调查
-
-![涉违反外国代理人相关法律 黄乐据报遭美国刑事调查](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F2026-11-16t180057z_1044404862_rc2138adpet8_rtrmadp_3_nvidia-ceo.jpg%3Fitok%3D4i5sSJ6i&q=75)
-
-> 原文出處：[不满黄仁勋复职 英伟达股东起诉董事会](https://www.8world.com/world/nvidia-jensen-huang-3363251)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -1566,6 +1566,66 @@ DBS/POSB持卡顾客也可享有购物折扣，消费满$150可减$10、满$200�
 
 
 ---
+## 人在牢狱 吴宗宪曝NONO仍在“宪宪家族”群组
+
+*2026-12-08*
+
+因为杨林的一句话，陈升和齐秦在餐厅打起来了！
+
+金球奖入围名单揭晓！影后全道嬿创韩国演员纪录
+
+4岁丧父难忘父爱，李香凝亲揭李小龙鲜为人知的一面！
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_nono-is-still-in-jacky-wu-family-group-chat.png%3Fitok%3DIl-saRLR&q=75)
+
+NONO still in ‘Xian Xian Family’ group chat despite being in prison, says Jacky Wu
+
+NONO has been sentenced to two years and six months in prison in a sexual assault case and has already started serving his term. Jacky Wu revealed that although NONO has not spoken in the “Xian Xian Family” group chat for many years, he has never left the group. Wu said that if NONO applies for parole after serving one and a half years and it is approved, he could be released as early as two months later and restart his life. Separately, Wu will reunite with Lulu and Hank Chen to host the new variety show Super Big Hot, which is expected to start airing on Jan 17, 2027.
+
+NONO因性侵案被判2年6个月，目前已入狱服刑；吴宗宪透露，NONO多年未在“宪宪家族”群组发言，但一直没有退群。
+
+吴宗宪表示，若NONO服刑满1年半后申请假释获准，最快可在之后两个月内出狱，重新展开生活。
+
+另外，吴宗宪将与Lulu、陈汉典再度合体，主持全新综艺节目《超级大热门》，预计2027年1月17日起播出。
+
+（综合讯）NONO因性侵案罪成，被判刑2年6个月，目前已入狱服刑。近日，吴宗宪谈及NONO时透露，对方虽然已经多年没有在“宪宪家族”群组发言，却始终没有退出群组。
+
+吴宗宪表示，NONO服刑达到1年半后，预计可能申请假释，若获批准，最快有机会在之后两个月内出狱，重新开始生活。
+
+他感慨表示，NONO在群组里潜水多年，始终舍不得退出，自己对此也感到难。
+
+另一方面，吴宗宪、Lulu及陈汉典将再度合体，主持全新综艺节目《超级大热门》，节目预计于2027年1月17日起播出。
+
+NONO入狱后，朱海君被目击现身旗山天后宫
+
+![NONO入狱后，朱海君被目击现身旗山天后宫](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_angel-chu-spotted-at-qishan-tianhou-temple-after-nono-imprisonment.jpeg%3Fitok%3DDBD-7seX&q=75)
+
+NONO刚入狱，另涉性侵女员工、猥亵粉丝案 二审仍判无罪
+
+![NONO刚入狱，另涉性侵女员工、猥亵粉丝案 二审仍判无罪](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F23%2F20260423_ent_nono.jpg%3Fitok%3DUnL-p8dC&q=75)
+
+NONO性侵未遂案上诉遭驳回，确定入狱服刑2年半！检方启动防逃机制
+
+![NONO性侵未遂案上诉遭驳回，确定入狱服刑2年半！检方启动防逃机制](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_nono.jpg%3Fitok%3Dlrl2OLBS&q=75)
+
+Mister Donut联名KITKAT、Ichiban Boshi推寿司圣诞树！RE&S集团节庆美食$28.90起
+
+Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤飞飞的这首电影主题曲！
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
+
+![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
+
+![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
+
+> 原文出處：[人在牢狱 吴宗宪曝NONO仍在“宪宪家族”群组](https://www.8world.com/e-news/nono-did-not-leave-jack-wu-group-chat-3363546)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## 韩国影后家中遭持刀劫匪闯入！抢匪竟嫌“没钻石”、要求汇款
 
 *2026-12-08*
@@ -1925,40 +1985,6 @@ Jean Danker圣诞新歌前奏被指“似曾相识” 原创曲撞上52年前凤
 ![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
 
 > 原文出處：[《新谣，我们的歌，我们的故事》呈现15首本地原创歌曲](https://www.8world.com/arts-culture/xinyao-our-songs-our-story-3363286)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 舞台剧《夹心》征求女主角 45岁的“林美玲”，你在哪里？
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_mandarin-play-sandwiched-seeks-female-lead.jpeg%3Fitok%3D9j48XcWK&q=75)
-
-本地资深演员吴开深与演员兼编剧卓奕，首次联手打造原创华语舞台剧《夹心》，并正式启动公开选角，以“妹妹，回家吧！”为号召，急寻饰演剧中妹妹“林美玲”的女演员。
-
-预计于2027年5月13日至16日在Centre 42黑箱剧场上演的《夹心》，是一部聚焦新加坡“夹心世代”与失智症照护课题的家庭悲喜剧。吴开深与卓奕不仅担任联合制作人，也将分别饰演大哥“林建华”与二哥“林建明”，目前“三妹林美玲””一角悬空。
-
-在《夹心》的设定中，三兄妹因母亲患上失智症而重新聚首，商讨未来的长期照护安排。由于大哥、二哥各有事业与家庭重担，远嫁并定居悉尼的小妹“林美玲”成了左右一家人决定的关键人物。
-
-根据角色设定，“林美玲“现年45岁，是一名事业有成、育有青春期女儿的职场女性。她并非只是回来探亲的配角，而是与两位哥哥戏份同等吃重的核心灵魂人物。游走于女儿、母亲与专业人士的多重身份之间，“林美玲”既要面对与哥哥们的观念冲突，也要消化内心的愧疚与挣扎。团队希望寻找一位能同时驾驭喜剧节奏、情感爆发力及细腻内心戏的女演员，透过对白与肢体展现丰富的舞台层次。
-
-“林美玲”一角欢迎资深女演员、昔日电视艺人、独立演员及剧场工作者前来试镜，需具备良好的华语表达能力，并能配合2027年5月演出前的排练日程。拥有影视或舞台表演经验者将获优先考虑。
-
-有意者请将个人演艺履历、近期照片、演出片段（如有）及联络方式，电邮至sandwiched2027@gmail.com。入围者将获个别通知安排试镜。
-
-![由卓奕担任导演，《好孩子》原型人物阿真推出圣诞歌舞脱口秀](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_sammizhen.jpg%3Fitok%3Dit_9IUjg&q=75)
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-![订阅电邮简报](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75)
-
-![下载《8视界》应用程序](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75)
-
-![加入Telegram群组](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75)
-
-> 原文出處：[舞台剧《夹心》征求女主角 45岁的“林美玲”，你在哪里？](https://www.8world.com/e-news/mandarin-play-sandwiched-seeks-female-lead-3363271)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

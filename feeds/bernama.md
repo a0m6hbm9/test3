@@ -42,11 +42,11 @@
 
 他说，泰国明年将主办首届交通合作联合部长级委员会会议，以敲定跨境交通互联互通蓝图。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
 
 > 原文出處：[马泰放眼年底前解决3项课题 · 安华：通过对话促进泰南和平](https://bernama.com/man/news.php?id=2645449)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -76,11 +76,11 @@
 
 她也透露，下议院议长丹斯里佐哈里阿都在与公账会会面时，建议公账会在本次国会会议期间将报告装订成册，以便存放在国会图书馆，作为学术参考资料。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
 
 > 原文出處：[公共采购及项目管理漏洞频现 · 公账会忧滥权资金流失恐重演](https://bernama.com/man/news.php?id=2645352)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -122,11 +122,11 @@ MyDigital ID公司总执行长聂希山指出，这三个受监管领域是该�
 
 目前MyDigital ID已整合约235个公共及私人领域应用程序，并提供超过1000项服务，注册人数从2025年底的700万人，增至目前的1500万人。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
 
 > 原文出處：[MyDigital ID明年拓展3领域 · 加强身份核实遏制网络诈骗](https://bernama.com/man/news.php?id=2645319)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -172,13 +172,49 @@ MyDigital ID公司总执行长聂希山指出，这三个受监管领域是该�
 
 这起运毒案于上月被揭发，执法人员当时在准备装上一架空军运输机的行李中，查获重达96.64公斤的疑似冰毒（黑市价值达483万令吉），以及6.98公斤化学物质。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
+
+> 原文出處：[利用空军设施运毒案·警揭主谋协调人身份](https://bernama.com/man/news.php?id=2645017)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 高教毕业生就业率达92.3% · 政府料明年呈乐龄保护法案
+
+*BERNAMA*
+
+高教毕业生就业率达92.3% · 政府料明�
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60&q=75)
+
+（吉隆坡8日马新社讯）高等教育部长拿督斯里赞比里博士说，目前国家高教学府毕业生的就业率达92.3%，其中68.1%成功学以致用，从事与所学领域相关的工作。
+
+他指出，在获得工作的毕业生当中，72%从事技能型职业，另有29%的收入超过3000令吉。
+
+“当他们毕业之后，我们将尝试通过高教部的毕业生追踪系统找出他们的下落，有关他们是否已就业…经常提到的问题是，他们是否在所学的领域找到工作，或只是找份工作而已。”
+
+他今天在国会上议院，代表部门总结2027年供应法案辩论时这么说。
+
+另一方面，妇女、家庭及社会发展部正加快完成乐龄人士保护法案的起草工作，以期明年将法案提呈国会。
+
+妇女部副部长林慧英指出，该部正积极整理各方交流所得的意见，确保法案内容全面、与时俱进且切实可行，并能在法律及执行层面有效落实。
+
+“交流环节不仅涉及联邦政府机构，同时所有州政府、非政府组织、老年病学专家、学术研究人员、社运份子或社区闻人也参与其中。
+
+“这过程耗时，尤其是一部分人士超过一次接受咨询，以确保将拟定的法律达到理想的目标，即保护乐龄人士免受任何形式的疏忽照顾、虐待及剥削。”
+
+然而，她说，关于提呈法案的日期及相关会议安排，胥视与利益相关者包括州政府共同深入磋商所取得的成果，以及完成法律检视工作而定。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
-
-> 原文出處：[利用空军设施运毒案·警揭主谋协调人身份](https://bernama.com/man/news.php?id=2645017)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[高教毕业生就业率达92.3% · 政府料明年呈乐龄保护法案](https://bernama.com/man/news.php?id=2645459)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -220,11 +256,11 @@ Lindung 24覆盖914万雇员 · 5个月批逾万�
 
 “若有具体及个别情况，通常将与有关专家一起讨论，以探讨相关疾病是否在工作场所引起。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
 
 > 原文出處：[Lindung 24覆盖914万雇员 · 5个月批逾万宗索偿赔1838万](https://bernama.com/man/news.php?id=2645439)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -256,11 +292,11 @@ Lindung 24覆盖914万雇员 · 5个月批逾万�
 
 他被控抵触2009年反贪污委员会法令第17(a)条文（索取或收受贿赂），并可在同法令第24（1）条文下治罪，一旦罪成，可被判最高20年监禁，以及罚款不少于贿金的5倍或1万令吉，视何者更高。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
 
 > 原文出處：[三苏申请永久取回护照被驳回 · 允赴海外活动明年125须归还](https://bernama.com/man/news.php?id=2645391)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -292,11 +328,11 @@ Lindung 24覆盖914万雇员 · 5个月批逾万�
 
 欲掌握第13届砂拉越州选的最新消息，可浏览马新社专页 https://election.bernama.com/prn/sarawak/2026/ 。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
 
 > 原文出處：[继森甲后砂州选也采OCR-VA · 选委会放眼全国大选全面推行](https://bernama.com/man/news.php?id=2645286)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -320,17 +356,17 @@ Lindung 24覆盖914万雇员 · 5个月批逾万�
 
 RelatedNews Recommended
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
+高教毕业生就业率达92.3% · 政府料明年呈乐龄保护法案
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
 
 马泰放眼年底前解决3项课题 · 安华：通过对话促进泰南和平
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-Lindung 24覆盖914万雇员 · 5个月批逾万宗索偿赔1838万
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
-
-倪可敏：153罪案黑区治安改善 · 房政部拨5000万续推安城计划
 
 > 原文出處：[柔佛发展工程优先本地承包商 · 元首：确保本土公司直接参与](https://bernama.com/man/news.php?id=2645277)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -370,53 +406,13 @@ Lindung 24覆盖914万雇员 · 5个月批逾万宗索偿赔1838万
 
 欲掌握第13届砂拉越州选的最新消息，可浏览马新社专页 https://election.bernama.com/prn/sarawak/2026/ 。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
 
 > 原文出處：[砂州选2时提前投票率88.69% · 38违规投报交警方2宗呈反贪会](https://bernama.com/man/news.php?id=2645276)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 马泰陆路边界可疑入境活动增 · 印度公民明年起恢复签证措施
-
-*BERNAMA*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16b3bbe658b08af37cf006f5b3af68c06b167a555eae0&q=75)
-
-（吉隆坡7日马新社讯）鉴于马泰陆路边界的可疑入境活动攀升，政府决定自明年1月1日起不再向印度公民给予免签入境便利，该国公民在入境我国前，必须先申请有效签证。
-
-内政部副部长拿督斯里山苏安努亚博士说，移民局记录显示，持社交访问通行证的印度公民通过马泰陆路边界入境后，未有出境记录的情况有所增加。
-
-他说：“因此，该记录作为风险指标，并与移民局执法记录的逾期逗留案数据一同评估。”
-
-他今天在国会上议院总结2027年供应法案辩论时，这么说。
-
-山苏安努亚说，恢复签证之举可让移民局通过评估行程目的及申请者支持文件，进行入境前审查，可尽早鉴定具滥用便利风险的申请者。
-
-他指出，该审查可完善我国入境处的检查，以及入境后针对违反证件规定行为所采取的目标式执法行动。
-
-他说：“这项综合措施可让移民局加强应对从签证申请阶段至访客逗留期限届满各个阶段的风险。”
-
-山苏安努亚说，根据目前的观察，印度公民违反社交访问规定的趋势日益上升，包括逾期逗留、滥用访问通行证等等。
-
-他指出，有鉴于此，内政部维持终止印度公民短期社交访问免签30天便利的决定。
-
-另一方面，山苏安努亚说，至11月30日，全国移民局扣留营一共安置1万1853名缅甸籍扣留者，其中6364人是罗兴亚人。
-
-他说，内政部正考虑建立法律基础的建议，以向在难民登记文件下被鉴定为难民的人士发出卡式特别证件。
-
-“移民拘留营向每一名拘留者提供饮食的费用为每天15令吉，因此，试想想我们耗费的金钱总数。”
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
-
-> 原文出處：[马泰陆路边界可疑入境活动增 · 印度公民明年起恢复签证措施](https://bernama.com/man/news.php?id=2644998)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -450,11 +446,11 @@ Lindung 24覆盖914万雇员 · 5个月批逾万宗索偿赔1838万
 
 他说，该系统也记录259个已拨作兴建学校用途的地段，这些地段价值超过13亿5000万令吉，并有望为政府节省征地成本。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F35c58e8f3687970bd7dd53e4ef4c01c869f02dd686ffa-medium&q=75)
 
 > 原文出處：[倪可敏：153罪案黑区治安改善 · 房政部拨5000万续推安城计划](https://bernama.com/man/news.php?id=2645437)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -492,11 +488,11 @@ Lindung 24覆盖914万雇员 · 5个月批逾万宗索偿赔1838万
 
 国际反贪日定于每年12月8日举行，以彰显全球打击贪污的共同承诺，且体现2003年10月31日通过的《联合国反腐败公约》（UNCAC）的精神。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
 
 > 原文出處：[廉正是经济发展基石而非障碍 · 反贪会：建立负责任商业生态](https://bernama.com/man/news.php?id=2645303)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -520,11 +516,11 @@ Lindung 24覆盖914万雇员 · 5个月批逾万宗索偿赔1838万
 
 “重要的是，数码化发展必须带来切实的效益，无论是让人民拥有获取教育的更佳途径、更方便处理日常事务，还是为人民提供更开放的商业机会。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
 
 > 原文出處：[安华促扩大教育机构互联网覆盖](https://bernama.com/man/news.php?id=2645052)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -556,11 +552,11 @@ Lindung 24覆盖914万雇员 · 5个月批逾万宗索偿赔1838万
 
 两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
 
 > 原文出處：[马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信](https://bernama.com/man/news.php?id=2645350)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -606,11 +602,11 @@ Lindung 24覆盖914万雇员 · 5个月批逾万宗索偿赔1838万
 
 他希望双方通过分享专业知识及经验，能够加强两国应对安全挑战的能力，同时提高灾害管理方面的应急准备。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
 
 > 原文出處：[卡塔尔投资局有意拓展在马投资·扎希：加强安全及灾害管理合作](https://bernama.com/man/news.php?id=2645249)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -648,13 +644,59 @@ Lindung 24覆盖914万雇员 · 5个月批逾万宗索偿赔1838万
 
 卡塔尔是大马在西亚的主要战略伙伴之一，两国去年的双边贸易额达33亿7000万令吉（7亿9000万美元）。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
+
+> 原文出處：[扎希：大马愿与格鲁吉亚分享清真认证专业](https://bernama.com/man/news.php?id=2645057)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工
+
+*BERNAMA*
+
+首10月贸易额提前超越2027目标 · 马泰�
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903&q=75)
+
+（曼谷8日马新社讯）首相拿督斯里安华指出，今年首10个月，马来西亚与泰国的双边贸易额增长29.8%，达1273亿令吉，提前超越原定于2027年实现的目标。
+
+他说，这项令人鼓舞的发展反映两国经济关系保持正面势头，同时也体现双方在基础设施、互联互通及能源合作等项目取得的进展。
+
+他今日与泰国首相阿努廷举行双边会谈后在联合记者会上，这么说。此次会谈旨在评估今年7月在布城会晤达成共识后，各项合作的落实进展。
+
+他说，兰斗班让至哥乐河第二座友谊大桥项目也取得进展，预计明年3月动工，同时双方也致力于重启跨境铁路路线及加强能源领域合作。
+
+“两国也强调加强边境安全、解决水灾问题、促进人民往来、扩大农产品及渔业产品的市场准入，以及探索清真产业的潜力。”
+
+谈及区域和平方面，安华表示，他欢迎泰南和平进程取得的正面进展，同时强调马来西亚将继续支持泰国与柬埔寨之间的和平努力，以及推动缅甸的和平解决方案。
+
+“我们的决心是确保每项承诺能转化为人民切实感受到的成果，尤其是两国边境居民。”
+
+此外，安华也感谢阿努廷在此次访问期间设宴款待马来西亚代表团。
+
+他在午宴上简短致词时形容马泰的关系就如密友，不仅在政府层面建立稳固关系，也在两国人民之间扎根。
+
+他说，两国关系超越外交界限，也有着历史记载的家族渊源，包括马来西亚国父已故东姑阿都拉曼的母亲仄曼查拉拉出身泰裔家庭。
+
+安华也形容阿努廷是老朋友，在他顺境或逆境时始终相伴，并表示这些温馨时刻将成为两位领导人心中珍贵的回忆。
+
+另一方面，阿努廷也形容安华是其导师，并感谢马来西亚在和平对话中发挥斡旋作用，协助减少暴力，并营造有利环境，以实现该国持久和平。
+
+他说，减少暴力及营造有利氛围，对于确保实现持久和平的进程能够持续推进依然至关重要。
+
+2025年，泰国是马来西亚全球第六大贸易伙伴，也是东盟国家中第二大贸易伙伴，双边贸易总额达1185亿7000万令吉（277亿3000万美元）。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
-
-> 原文出處：[扎希：大马愿与格鲁吉亚分享清真认证专业](https://bernama.com/man/news.php?id=2645057)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工](https://bernama.com/man/news.php?id=2645465)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -682,46 +724,10 @@ Lindung 24覆盖914万雇员 · 5个月批逾万宗索偿赔1838万
 
 他解释，部门通过MIDA持续鼓励企业采用创新的节能节水技术，以改善和优化各自数据中心设施在运作阶段的PUE及WUE表现。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F76be3f1cdb0eb06c49b3fc6f5f9e70fb63609ed138e60-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
 
 > 原文出處：[特工队批准60数码中心项目·未达水电效率目标不获激励](https://bernama.com/man/news.php?id=2644816)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 批近9亿融资予槟城7000企业家·沈志强：拨款2.3亿助华裔商贩
-
-*BERNAMA*
-
-批近9亿融资予槟城7000企业家·沈志强�
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F734f502d31436f54582ad96ccd6361ce6aade87d55095&q=75)
-
-（乔治市5日马新社讯）企业及合作社发展部长沈志强指出，该部通过旗下机构，在今年初至10月底，已批准近9亿令吉融资予逾7000名槟城企业家及合作社。
-
-他说，这是企合部同期为全国逾31万3000名企业家及合作社批准的121亿5000万令吉融资总额的一部分。
-
-他说，企合部的使命是全面赋能马来西亚企业，不分种族、宗教或州属，确保每位投身创业的大马人能获得援助拓展业务，推动国家经济繁荣惠及社会各阶层。
-
-他今日在槟城培新华小为昌明社区领养村及昌明领养学校计划主持推介仪式，致词时这么说。
-
-沈志强提到，除了增加拨款协助马来企业家，该部也扩大对印裔及华裔企业家的支持，包括小贩、小商家，以及中小微型企业。
-
-他说，国家创业集团商业基金（TEKUN Nasional）为印裔企业家提供援助拨款，最初为3000万令吉，随后增加至5000万令吉，之后对印裔企业的支持扩大至2亿2000万令吉。
-
-“此外，政府也拨出2亿3000万令吉，以协助华裔企业家、小贩及小商家。”
-
-另外，沈志强指出，马来西亚人民在语言、文化及宗教方面的多元性，是国家吸引外资及建立国际商业关系的一项竞争优势。
-
-他说，国人能够理解其他社群的语言、文化、习俗及信仰，使我国在与中国及西亚国家开展商业往来时具备优势。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4df85ca5ae3ec21141fcb9a7e8277ba46a437c958b40a-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fee5e0edde4cf26dc368eefe5dd52463b6b17b2ba0f008-medium&q=75)
-
-> 原文出處：[批近9亿融资予槟城7000企业家·沈志强：拨款2.3亿助华裔商贩](https://bernama.com/man/news.php?id=2644191)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有

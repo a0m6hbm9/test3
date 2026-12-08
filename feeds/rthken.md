@@ -1,3 +1,39 @@
+## At least 11 injured in Tseung Kwan O collision
+
+At least 11 injured in Tseung Kwan O collision
+
+2026-12-08 HKT 16:35
+
+![An online photo shows the double-decker bus ending with its front end atop the road divider on Tseung Kwan O Tunnel Road.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880740_1_L_20261208154749.jpg&q=75)
+
+An online photo shows the double-decker bus ending with its front end atop the road divider on Tseung Kwan O Tunnel Road.
+
+At least 11 people were injured in a collision between a KMB bus and light goods vehicle in Tseung Kwan O on Tuesday afternoon. Police received a report at around 2.30pm that the two vehicles had collided on Tseung Kwan O Tunnel Road while headed towards Po Lam. Both drivers and at least nine bus passengers were injured. Some of them were taken to hospital for treatment. A preliminary investigation indicated that the light goods vehicle had broken down before the bus struck it from behind, officers said. Online photos showed the force of the impact caused the double-decker bus to mount the road divider and end up with severe damage to its front.
+
+Edited by Edmond Fong
+
+> 原文出處：[At least 11 injured in Tseung Kwan O collision](https://news.rthk.hk/rthk/en/component/k2/1880740-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
+## Govt approves higher bus fares
+
+Govt approves higher bus fares
+
+2026-12-08 HKT 16:16
+
+![The government says smaller fare increases would help to minimise the impact on people's livelihoods. Photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880748_1_L_20261208161729.jpg&q=75)
+
+The government says smaller fare increases would help to minimise the impact on people's livelihoods. Photo: RTHK
+
+The Chief Executive in Council on Tuesday approved higher bus fares but the increments were smaller than what the franchised operators had sought. Fares at Kowloon Motor Bus (KMB) will go up by 7.3 percent. KMB had applied for an increase of 16 percent. The urban and New Territories network of Citybus will raise fares by 9 percent, compared with the proposed 17.7 percent. Fares at New Lantao Bus will rise by 8.5 percent, lower than 9.8 percent it had applied for. Meanwhile, the government rejected the fare-hike application by Long Win, which had sought an 8.1 percent increase. The new fares take effect on January 3. A government spokesman said the administration had taken a careful and rigorous approach in vetting the applications, weighing all relevant factors as well as the views of the Legislative Council's transport panel and the Transport Advisory Committee. It said it decided to substantially adjust the increases sought by the operators and to reject one application, so as to minimise the impact on people's livelihoods while taking into account the operators' financial sustainability, enabling them to keep providing reliable, safe and quality public transport. "In arriving at the actual fare increase rates of individual routes, the Government has looked into the service nature and existing fares of these routes and made appropriate adjustments, effecting relatively lower rates of increase on routes for daily commuters in order to minimise the impact of fare increases on the public," the spokesman said in a statement. The government said under the new fares, 99.9 percent of passenger trips will see increases of HK$2 or less, and more than 90 percent will see increases of HK$1 or less. For those enjoying the HK$2 concession scheme, more than half of the trips will be unaffected, with passengers continuing to pay HK$2 per trip. The operators have pledged to continue investing in their bus operations and to enhance fare concessions such as two-way sectional fares and interchange concessions, the spokesman added. He also said patronage has still not returned to pre-pandemic levels because of changed consumption and travel habits, and that operators are expected to keep facing a challenging operating environment. The spokesman noted that diesel prices surged due to the war in the Middle East and are expected to stay high, putting heavy financial pressure on operators, while they must make long-term investments, including transitioning to new energy bus fleets and installing related facilities, and offer reasonable pay to attract quality staff.
+
+Edited by Edmond Fong
+
+> 原文出處：[Govt approves higher bus fares](https://news.rthk.hk/rthk/en/component/k2/1880748-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Hong Kong hosts Olympic assembly for first time
 
 Hong Kong hosts Olympic assembly for first time
@@ -1729,41 +1765,3 @@ Edited by Edmond Fong
 Edited by Edmond Fong
 
 > 原文出處：['Kwong family gets what they deserve’](https://news.rthk.hk/rthk/en/component/k2/1880318-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Nepal returns flood victims' bodies after DNA matches
-
-Nepal returns flood victims' bodies after DNA matches
-
-2026-12-04 HKT 15:04
-
-![Children use a damaged suspension bridge to cross Trishuli River in Nuwakot district following deadly flash floods in August. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880321_1_L_20261204145425.jpg&q=75)
-
-Children use a damaged suspension bridge to cross Trishuli River in Nuwakot district following deadly flash floods in August. File photo: Reuters
-
-Nepal has started handing over the remains of victims killed in an August flood disaster to their families following the first confirmed DNA matches, officials said on Friday. The August 26 flood, caused by the collapse of a mountain glacier on the China-Nepal border which experts say was fuelled by climate change, killed more than 4,000 people and left nearly 2,000 missing. "We have sent 13 body identification reports to relevant districts for handover to their relatives," said Dharam Raj Uprety, chief of Nepal's disaster authority. "The districts will take the process forward for handover." Hundreds of foreigners are among the dead and missing, but all 13 people identified through DNA testing so far are Nepalis. The Himalayan nation faces a huge task identifying victims of one of its worst natural disasters. Authorities recovered more than 1,400 bodies, but only 112 were initially identified and returned to their families, with DNA testing now helping identify the rest. At Nepal's two forensic laboratories in the capital Kathmandu, experts are analysing more than 3,300 DNA samples, taken from recovered bodies and their relatives. "It is a challenging process," said Mukul Pradhan, spokesman at the National Forensic Science Laboratory. "The pool of samples we are dealing with is very large, and the task of finding the match is not straightforward." Nepal has buried more than 1,200 bodies, carefully numbering and tagging them so they can be retrieved once a DNA match is made. Several countries sent forensic teams to help with the identification process. On Thursday Nepal declared as dead some 3,915 people previously listed as missing, taking the official death toll in the country to 4,027, with 1,370 unaccounted for. In China, the toll is 43 dead and 519 missing, according to state media. Among those declared dead in Nepal are 213 people from India, 85 from China, 69 from the United States, 54 each from Ukraine and Malaysia. There are also 33 dead from Australia, 32 from Britain, 27 from Canada and 11 from Russia, as well as nine citizens each from Singapore and South Korea – and several other nations. (Reuters)
-
-> 原文出處：[Nepal returns flood victims' bodies after DNA matches](https://news.rthk.hk/rthk/en/component/k2/1880321-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Trio found guilty of murdering Abby Choi
-
-Abby Choi's ex-husband, his father and brother were on Friday found guilty of murdering the 28-year-old celebrity m...
-
-Trio found guilty of murdering Abby Choi
-
-2026-12-04 HKT 12:31
-
-![Abby Choi's former father-in-law and his two sons are convicted of murder. File photo: RTHK](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880303_2_L_20261204133134.jpg&q=75)
-
-Abby Choi's former father-in-law and his two sons are convicted of murder. File photo: RTHK
-
-Abby Choi's ex-husband, his father and brother were on Friday found guilty of murdering the 28-year-old celebrity more than three years ago. The eight-member High Court jury, which had been deliberating since Thursday, found Choi's ex-husband Alex Kwong guilty in a 7-1 majority verdict. In the case of his father Kwong Kau and brother Anthony Kwong, the verdict was unanimous. Deputy High Court Judge Brian Keith sentenced the trio to life imprisonment. He said “this wasn't just murder, it was butchery,” stressing that Choi’s life was taken by at least two people she'd trusted. Keith pointed out parts of her body remain missing to this day. The judge also said the case has left four young children without a mother and shocked the entire city. Keith said the guilty verdicts established that Choi died as the result of a premeditated murder plot. He identified Kwong Kau as the mastermind, adding that he believed Alex Kwong was the one who carried out the killing and Anthony Kwong followed his father’s instructions and helped prepare to dismember Choi's body. The three defendants were also sentenced to prison terms ranging from three years and nine months to seven years each for preventing the lawful burial of Choi's body, to run concurrently with their life sentences. The trio had denied murdering Choi on February 21, 2023, at Lung Mei Village in Tai Po, though they earlier admitted preventing the lawful burial of her body. The judge extended his condolences to Choi’s family. He also thanked the jurors for their service and granted them a lifetime exemption from jury duty. _____________________________
-
-Last updated: 2026-12-04 HKT 15:41
-
-Edited by Edmond Fong
-
-> 原文出處：[Trio found guilty of murdering Abby Choi](https://news.rthk.hk/rthk/en/component/k2/1880303-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

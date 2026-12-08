@@ -1,10 +1,30 @@
-## China-linked mining investors sued by Australia amid security concerns
+## Breaking: Australia Post hacked, data of 5 million Australians exposed
+
+*2026-12-08*
+
+Australia Post suffered a hack that exposed the personal information of more than 5 million Australians, but says its operations have not been affected.
+
+> 原文出處：[Breaking: Australia Post hacked, data of 5 million Australians exposed](https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Gangland hitman charged over alleged cold case murder
+
+*2026-12-08｜Andrew Mangelsdorf*
+
+Police allege Stephen John Asling murdered Terrence Blewitt in 2004 after the pair travelled to the Victoria-New South Wales border to break into a golf club.
+
+> 原文出處：[Gangland hitman charged over alleged cold case murder](https://www.abc.net.au/news/2026-12-08/victorian-man-charged-over-alleged-cold-case-murder-on-border/107476036)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Australia sues China-linked rare earths investors on national security grounds
 
 *2026-12-08｜Jasmine Hughes*
 
 Four China-linked investors in Northern Minerals, a key player in the Australian rare earths industry, will face Federal Court action over allegations they failed to follow a government order to sell their shares.
 
-> 原文出處：[China-linked mining investors sued by Australia amid security concerns](https://www.abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Australia sues China-linked rare earths investors on national security grounds](https://www.abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -18,13 +38,13 @@ Farmers near Bodallin, in WA's Eastern Wheatbelt, say the bushfire they battled 
 
 
 ---
-## Company fined almost $1 million over fatal university roof collapse
+## Company fined $935k after botched welding led to fatal roof collapse
 
 *2026-12-08｜David Weber*
 
 A company responsible for constructing a roof which collapsed at Curtin University, killing one man and injuring others, is fined after admitting guilt.
 
-> 原文出處：[Company fined almost $1 million over fatal university roof collapse](https://www.abc.net.au/news/2026-12-08/company-sentenced-over-fatal-curtin-university-roof-collapse/107242776)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Company fined $935k after botched welding led to fatal roof collapse](https://www.abc.net.au/news/2026-12-08/company-sentenced-over-fatal-curtin-university-roof-collapse/107242776)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -225,23 +245,3 @@ Pat Cummins has said he is "really glad" Cameron Bancroft, who was caught in the
 Sama Mirzaagha was already on bail for other offences when police say he stole Makybe Diva's three consecutive Melbourne Cups, an Emirates Pavilion trophy and the 1948 Caulfield Cup in a spate of robberies.
 
 > 原文出處：[Man accused of stealing three Melbourne Cups refused bail](https://www.abc.net.au/news/2026-12-08/melbourne-cup-gold-alleged-thief-court-bail/107475282)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Lawyer who left woman injured after hit-run loses practising certificate
-
-*2026-12-08｜Jordanna Schriever*
-
-An Adelaide criminal defence lawyer's practising certificate has been cancelled, after a court ruled his conduct in the wake of a hit-run crash was "motivated by a desire to distance himself from the events and avoid the risk of public scrutiny".
-
-> 原文出處：[Lawyer who left woman injured after hit-run loses practising certificate](https://www.abc.net.au/news/2026-12-08/lawyer-peter-hill-loses-practising-certificate-hit-run-crash/107473640)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Man jailed for using samurai sword to sever neighbour's finger
-
-*2026-12-08｜Lily Nothling*
-
-A Canberra man who severed his neighbour's finger with a samurai sword has been jailed for two years and seven months.
-
-> 原文出處：[Man jailed for using samurai sword to sever neighbour's finger](https://www.abc.net.au/news/2026-12-08/man-jailed-for-severing-neighhbours-finger-with-samurai-sword/107475202)｜授權：版權屬澳洲廣播公司（ABC）及公眾

@@ -1,3 +1,13 @@
+## UK youth social media ban set to start in May
+
+*2026-12-08*
+
+Under 16-year-olds in the UK will be banned from using several social media platforms, the government says. The move comes as many countries across the world have already enforced or are mulling similar bans.
+
+> 原文出處：[UK youth social media ban set to start in May](https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Why Fields Medal winner Peter Scholze refuses to use AI
 
 *2026-12-08*
@@ -975,16 +985,6 @@ Joshua Kimmich has slammed Bayern Munich's leadership over comments about Jamal 
 A court has awarded the highest damages ever in Germany to a victim of sexual abuse linked to the Catholic Church. An alleged spy and suspected terrorists are also making headlines in Germany on Thursday.
 
 > 原文出處：[Germany news: Cologne court awards record damages in Catholic sex abuse case](https://www.dw.com/en/germany-news-cologne-court-awards-record-damages-in-catholic-sex-abuse-case/live-80056746?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany: 2 arrested, suspected of plotting synagogue attack
-
-*2026-11-26*
-
-Federal prosecutors say they have ordered the arrest of two members of a pro-Iranian group on suspicion of planning an attack on a synagogue. They were detained in the cities of Heidelberg and Cologne.
-
-> 原文出處：[Germany: 2 arrested, suspected of plotting synagogue attack](https://www.dw.com/en/germany-2-arrested-suspected-of-plotting-synagogue-attack/a-80057715?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
