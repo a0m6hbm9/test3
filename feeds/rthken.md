@@ -1,3 +1,19 @@
+## Elderly services group data breach hits 41,000
+
+Elderly services group data breach hits 41,000
+
+2026-12-08 HKT 22:20
+
+![The Senior Citizen Home Safety Association says it discovered unauthorised third-party access to staff accounts on its "EasyHome" system. Graphic courtesy of the Senior Citizen Home Safety Association](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880789_1_L_20261208220329.jpg&q=75)
+
+The Senior Citizen Home Safety Association says it discovered unauthorised third-party access to staff accounts on its "EasyHome" system. Graphic courtesy of the Senior Citizen Home Safety Association
+
+The Senior Citizen Home Safety Association said on Tuesday that a cyber attack on its emergency alarm system has exposed the personal data of about 40,000 account holders and users. The elderly services group said it discovered unauthorised third-party access to staff accounts on its "EasyHome" system on Monday. Preliminary investigations indicate that the compromised information included names, genders, addresses, emails and phone numbers, though identification numbers were not exposed, the group said. It added that the personal data of around 1,000 contract workers could also be affected. The association said it took immediate response measures, including restricting access to EasyHome, closely monitoring the system's access status, and conducting a comprehensive security assessment. The association has reported the incident to the Office of the Privacy Commissioner for Personal Data and the police, and will also notify affected individuals. EasyHome users are urged to stay alert to suspicious calls, emails, text messages or links, and not to disclose any personal information to third parties.
+
+> 原文出處：[Elderly services group data breach hits 41,000](https://news.rthk.hk/rthk/en/component/k2/1880789-20261208.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
+
+
+---
 ## Ocasio-Cortez announces run for US Senate
 
 Ocasio-Cortez announces run for US Senate
@@ -1727,23 +1743,3 @@ Evening News on TV32 - Dec 4
 Top stories for Friday, Dec 4, 2026
 
 > 原文出處：[Evening News on TV32 - Dec 4](https://news.rthk.hk/rthk/en/component/k2/1880350-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
-
-
----
-## Five killed in fire at Russia's nuclear research hub
-
-An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the cou...
-
-Five killed in fire at Russia's nuclear research hub
-
-2026-12-04 HKT 18:31
-
-![Kremlin spokesman Dmitry Peskov says the Russian government would offer assistance to the families of the victims. File photo: Reuters](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880340_2_L_20261204183110.jpg&q=75)
-
-Kremlin spokesman Dmitry Peskov says the Russian government would offer assistance to the families of the victims. File photo: Reuters
-
-An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the country's Emergency Ministry said on Friday. The emergency occurred at an industrial site unrelated to the nuclear cycle and “there was no threat to people and the environment,” the research centre said. It said in a statement that its operation remained unhindered by the incident and the emergency was over. The centre didn’t immediately specify a cause or provide any further details. Asked to comment on the incident, Kremlin spokesman Dmitry Peskov said that the government would offer assistance to the families of the victims. The All-Russian Scientific Research Institute of Experimental Physics is located in Sarov, which is about 350 kilometres east of Moscow in the Nizhny Novgorod region. Since its founding in 1946, the centre has served as the main hub for nuclear weapons research and production. It's operated by the state nuclear corporation Rosatom. (AFP)
-
-Edited by Edmond Fong
-
-> 原文出處：[Five killed in fire at Russia's nuclear research hub](https://news.rthk.hk/rthk/en/component/k2/1880340-20261204.htm)｜授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾

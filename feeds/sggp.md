@@ -180,6 +180,20 @@
 
 
 ---
+## 黎氏莲公园已归集1222具烈士遗骸
+
+*2026-12-08*
+
+12月8日，据胡志明市司令部所属烈士遗骸归集队的报告，各力量在胡志明市和兴坊黎氏莲公园B区继续搜寻、发现并归集了6具烈士遗骸。
+
+![胡志明市人民议会代表出席会议。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fimg-2408-7530-6976-3297-6289.jpeg&q=75)
+
+预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
+
+> 原文出處：[黎氏莲公园已归集1222具烈士遗骸](https://cn.sggp.org.vn/黎氏莲公园已归集1222具烈士遗骸-post147431.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 新加坡国会议长谢健平访问北宁
 
 *2026-12-08*
@@ -278,20 +292,6 @@ DatVietVAC正式在胡志明市证券交易所挂牌上市 市值逾6万1000亿�
 
 
 ---
-## 油价连续第四个交易日下跌
-
-*2026-12-08*
-
-截至12月8日亚洲市场交易时段，世界油价连续第四个交易日下跌。显示供应改善的迹象压过了市场对霍尔木兹海峡运输中断的担忧。
-
-![各代表小组在胡志明市人民议会会议上进行讨论。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fcac-to-thao-luan-tai-ky-hop-hdnd-tphcm-2454-9808.jpg&q=75)
-
-胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金
-
-> 原文出處：[油价连续第四个交易日下跌](https://cn.sggp.org.vn/油价连续第四个交易日下跌-post147418.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
 ## 越南出口发力冲刺2026年6000亿美元大关
 
 *2026-12-08*
@@ -385,6 +385,20 @@ DatVietVAC正式在胡志明市证券交易所挂牌上市 市值逾6万1000亿�
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
 > 原文出處：[Shark Thủy 被提议判处无期徒刑](https://cn.sggp.org.vn/shark-thuy-被提议判处无期徒刑-post147354.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
+## 油价连续第四个交易日下跌
+
+*2026-12-08*
+
+截至12月8日亚洲市场交易时段，世界油价连续第四个交易日下跌。显示供应改善的迹象压过了市场对霍尔木兹海峡运输中断的担忧。
+
+![各代表小组在胡志明市人民议会会议上进行讨论。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fcac-to-thao-luan-tai-ky-hop-hdnd-tphcm-2454-9808.jpg&q=75)
+
+胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金
+
+> 原文出處：[油价连续第四个交易日下跌](https://cn.sggp.org.vn/油价连续第四个交易日下跌-post147418.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -486,6 +500,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+## 越南同10国海警共同维护好和平安宁的海上秩序
+
+*2026-12-08*
+
+12月8日上午，越南海警在河内举行2026年第三届“越南海警与朋友们”交流活动开幕式。来自10个国家的海上执法力量及多个国际组织代表出席活动，旨在增进互信、分享经验并推动海上安全保障合作。 ​
+
+![2026-2031年任期第十一届胡志明市人民议会第八次会议开幕](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_08%2F1796692713038-5842312963394305847-g4950761968878799511-c73ba3a7048e701292a99c73fc3bb047-8691-7481-8315-9568.jpg&q=75)
+
+2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
+
+> 原文出處：[越南同10国海警共同维护好和平安宁的海上秩序](https://cn.sggp.org.vn/越南同10国海警共同维护好和平安宁的海上秩序-post147428.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
+
+
+---
 ## 第五届全球海外越南人大会开幕：凝聚侨胞力量 增强国家综合实力
 
 *2026-12-08*
@@ -497,20 +525,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 2026-2031年任期第十一届胡志明市人民议会第八次会议开幕
 
 > 原文出處：[第五届全球海外越南人大会开幕：凝聚侨胞力量 增强国家综合实力](https://cn.sggp.org.vn/第五届全球海外越南人大会开幕凝聚侨胞力量-增强国家综合实力-post147424.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
-
-
----
-## 预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴
-
-*2026-12-08*
-
-预计自2027年1月1日起，胡志明市将在部分地区向贫户、贫穷边缘户、优抚政策家庭、少数民族家庭，以及盛安乡、昆岛特区居民提供资金支持，用于安装屋顶太阳能发电系统和储能系统。每户最高补助3500万元。
-
-![佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆教授接受越通社驻华盛顿记者采访。图自越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_07%2Fpotal-chien-dich-500-ngay-dem-gia-tri-lon-nhat-cua-nghien-cuu-la-giup-cac-gia-dinh-viet-nam-tim-lai-nguoi-than-2337-3629.jpg&q=75)
-
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
-
-> 原文出處：[预计向盛安、昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴](https://cn.sggp.org.vn/预计向盛安昆岛贫戶安装屋顶太阳能发电系统提供最高3500万元补贴-post147411.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
 
 ---
@@ -772,9 +786,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，2016年至2025年期间，越南以43起注册次数，位居韩国医疗机构海外扩张目的国第二位。这一成绩充分表明，越南市场在韩国医疗产业国际化战略中的地位正日益凸显。
 
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+![各代表小组在胡志明市人民议会会议上进行讨论。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fcac-to-thao-luan-tai-ky-hop-hdnd-tphcm-2454-9808.jpg&q=75)
 
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金
 
 > 原文出處：[越南成为韩国医疗产业海外扩张的第二大目的地](https://cn.sggp.org.vn/越南成为韩国医疗产业海外扩张的第二大目的地-post147371.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 
@@ -870,9 +884,9 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月7日，胡志明市旅游厅举行新闻发布会，公布2026年胡志明市旅游奖——Vibrant Awards 2026。这是一项每年举办的旅游行业专业奖项，旨在表彰为胡志明市旅游业作出切实贡献的组织、企业、个人、旅游目的地、产品、服务及传媒单位。
 
-![加工制造业继续在吸引外资中发挥主力作用。图：越通社](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_07%2Fpotal-ninh-binh-cong-nghiep-duy-tri-da-tang-truong-tao-dong-luc-phat-trien-kinh-te-8953125-8082-9846.jpg&q=75)
+![各代表小组在胡志明市人民议会会议上进行讨论。图：越勇](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_08%2Fcac-to-thao-luan-tai-ky-hop-hdnd-tphcm-2454-9808.jpg&q=75)
 
-越南吸引FDI规模持续增长：提升越南企业在全球供应链中的地位
+胡志明市2027年要实现10.4%增长，需动员逾1000万亿元社会投资资金
 
 > 原文出處：[公布2026年胡志明市旅游奖](https://cn.sggp.org.vn/公布2026年胡志明市旅游奖-post147373.html)｜授權：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 

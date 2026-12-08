@@ -56,7 +56,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 8 December 2026 9:13 am
 
-Updated 14 hrs ago, 11:13 am
+Updated 15 hrs ago, 11:13 am
 
 一名早前懷疑感染致命伊波拉病毒的新州男子，最新病毒檢測結果呈陰性。外界一度憂慮他可能成為澳洲首宗伊波拉病毒感染個案。
 
@@ -138,7 +138,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 6 December 2026 noon
 
-Updated 1 day ago, 1:45 pm
+Updated 2 days ago, 1:45 pm
 
 巴基斯坦外交部證實，武裝分子襲擊加拿大礦業公司巴里克 (Barrick)，位於巴基斯坦的雷科迪克 (Reko Diq) 銅金礦項目，一名澳洲人質在事件中遇害。
 

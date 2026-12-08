@@ -1,10 +1,10 @@
-## 部长会议公报
+## 共和国总统接见刚果碳氢化合物部长
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F77d0339432536dfdf1b73ac0e77c5f0b.webp&q=75)
+![圖片](https://www.aps.dz/cn/assets/article/3ccd5441c7fe3c4b9fc11508e94acaa9.webp)
 
-阿尔及尔——共和国总统、武装部队最高统帅兼国防部长阿卜杜勒马吉德·特本先生于星期日主持召开部长会议，会议听取了涉及多个领域的报告。以下为阿尔及利亚新闻社提供的部长会议公报译文：
+阿尔及尔——共和国总统阿卜杜勒马吉德·特本（Abdelmadjid Tebboune）先生于本周二接见了刚果共和国碳氢化合物部长史蒂夫·桑普利斯·奥南加（Steve Simplice Onanga）先生，后者向其转交了刚果共和国总统的信函。
 
-> 原文出處：[部长会议公报](https://www.aps.dz/cn/presidence-news/mxcy82if-部长会议公报)｜授權：版權屬阿爾及利亞新聞社（APS）所有
+> 原文出處：[共和国总统接见刚果碳氢化合物部长](https://www.aps.dz/cn/presidence-news/mxet6fex-共和国总统接见刚果碳氢化合物部长)｜授權：版權屬阿爾及利亞新聞社（APS）所有
 
 
 ---

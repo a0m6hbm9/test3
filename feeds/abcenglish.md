@@ -1,3 +1,13 @@
+## Alexandria Ocasio-Cortez announces 2028 run for Senate
+
+*2026-12-08｜Claire Campbell*
+
+The 37-year-old will run in New York Senator Chuck Schumer's seat after he announced he would not seek re-election.
+
+> 原文出處：[Alexandria Ocasio-Cortez announces 2028 run for Senate](https://www.abc.net.au/news/2026-12-09/alexandria-ocasio-cortez-announces-run-for-senate/107477566)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## AfD to lead Germany's first far-right state government since World War II
 
 *2026-12-08*
@@ -235,13 +245,3 @@ Tasmania's nurses and midwives have rejected the latest pay offer from the gover
 Super Netball will go ahead with a series of rule changes for the 2027 season despite vocal opposition from players and umpires.
 
 > 原文出處：[Super Netball defies player opposition with new rules](https://www.abc.net.au/news/2026-12-08/super-netball-confirms-rule-changes-for-2027/107476056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Canberra man recycles one-millionth container through ACT deposit scheme
-
-*2026-12-08｜Caitlin Maloney*
-
-Ryan Gilligan's mum founded RecycleAbilities to support her son's communication and decision making.
-
-> 原文出處：[Canberra man recycles one-millionth container through ACT deposit scheme](https://www.abc.net.au/news/2026-12-08/canberra-man-recycles-one-millionth-container/107474978)｜授權：版權屬澳洲廣播公司（ABC）及公眾

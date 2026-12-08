@@ -164,32 +164,6 @@
 
 
 ---
-## AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS
-
-*2026-12-07*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-10.35.59-PM.jpeg&q=75)
-
-MIRI, 7 Dis: Cadangan memperluas jaringan penerbangan AirBorneo ke Korea Selatan berpotensi membuka peluang baharu kepada sektor pelancongan dan perniagaan di Miri, khususnya menerusi kemasukan pelancong dari negara itu.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kedudukan Miri yang lebih dekat dengan Korea berbanding beberapa destinasi lain di Sarawak boleh dimanfaatkan bagi menarik lebih ramai pelancong, termasuk mereka yang berminat dengan aktiviti golf.
-
-Menurutnya, kehadiran pelancong Korea bukan sahaja memberi manfaat kepada sektor pelancongan, malah berpotensi merancakkan industri perkhidmatan tempatan, termasuk restoran dan perniagaan berkaitan hospitaliti.
-
-“Apabila pelancong dari Korea datang ke Miri untuk bermain golf, mereka juga akan berkunjung ke restoran dan menggunakan perkhidmatan tempatan. Ini akan memberi peluang kepada sektor perniagaan di Miri untuk berkembang,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Makan Malam Penghargaan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) di sini, malam tadi.
-
-Tambahnya, peluasan jaringan penerbangan antarabangsa menerusi AirBorneo mampu memperkukuh hubungan Sarawak dengan pasaran luar, selain mewujudkan limpahan ekonomi kepada komuniti perniagaan tempatan.
-
-Cadangan menghubungkan Sarawak dengan Korea Selatan turut memberi tumpuan kepada Pulau Jeju, yang terkenal sebagai destinasi pelancongan dan diiktiraf sebagai UNESCO Global Geopark.
-
-Usaha itu selaras dengan pendekatan kerajaan negeri untuk memperluas akses udara serta meningkatkan daya tarikan Sarawak sebagai destinasi pelancongan antarabangsa. – TVS
-
-> 原文出處：[AirBorneo ke Korea berpotensi perkasa sektor pelancongan Miri - TVS](https://www.tvsarawak.my/2026/12/07/airborneo-ke-korea-berpotensi-perkasa-sektor-pelancongan-miri/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
 ## Pendekatan DBNA percepat pengeluaran geran tanah hingga 30 kali ganda - TVS
 
 *2026-12-07*
@@ -224,76 +198,132 @@ Bagaimanapun, Uggah berharap JTS terus meningkatkan keupayaan dan prestasi kerja
 
 
 ---
-## Perjuangan hak di bawah MA63, keutamaan Kerajaan Sarawak - Abang Johari - TVS
+## 鼓声激荡弦音悠扬 节令鼓Sape跨界交融 - TVS
 
 *2026-12-07*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-22.35.58.jpeg&q=75)
+（古晋8日讯）当充满力量的二十四节令鼓，遇上悠扬独特的砂传统乐器沙贝，会擦出怎样的音乐火花？
 
-MIRI, 7 Dis: Kerajaan Sarawak akan terus memperjuangkan hak negeri di bawah Perjanjian Malaysia 1963 (MA63), khususnya dalam aspek kawal selia industri minyak dan gas serta pengagihan gas.
+在 2026 年 12 月 5 日至 6 日举行的 HyperFreedom 音乐节上， Drum Talker Percussion 携手古晋中华第一中学二十四节令鼓队及 SJ Borneo 展开跨界音乐合作，将二十四节令鼓与砂传统音乐元素巧妙结合，以鼓声与弦音交织出独具特色的舞台演出，展现砂多元文化的艺术魅力。
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kekuatan kedudukan Sarawak dalam rundingan dengan Kerajaan Persekutuan bergantung kepada kesatuan dan sokongan rakyat.
+此次演出以二十四节令鼓强劲鲜明的节奏为主轴，融入沙贝富有民族特色旋律，通过不同音乐元素交汇与融合，呈现传统与现代相互碰撞的艺术效果。
 
-Menurutnya, kerajaan negeri kini sedang meneruskan usaha mendapatkan hak Sarawak dalam pengurusan industri minyak dan gas seperti yang diperuntukkan di bawah MA63.
+鼓声气势磅礴，弦音悠扬婉转，两种风格迥异的音乐元素在舞台上相互呼应，为观众带来耳目一新的听觉体验。
 
-“Di bawah undang-undang dan MA63, kita mempunyai hak untuk menguruskan industri minyak dan gas, termasuk pengagihan gas,” katanya.
+演出过程中， Drum Talker Percussion 与古晋中华第一中学二十四节令鼓队鼓手们，以充满力量的击鼓技巧、鲜明节奏变化及富有张力的肢体动作，展现二十四节令鼓独有艺术感染力。
 
-Beliau berkata, sokongan rakyat penting bagi memastikan Sarawak mempunyai kekuatan untuk meneruskan perjuangan berkenaan.
+同时， SJ Borneo 的沙贝演奏者则以传统弦乐器独特的音色，为整场演出注入浓厚的砂本土文化气息。鼓与弦之间交错配合，不仅丰富了音乐层次，也让不同文化背景的艺术元素在同一舞台上产生共鸣。
 
-“Jika sokongan di belakang saya berpecah, bagaimana saya hendak meneruskan perjuangan ini? Saya memerlukan sokongan rakyat Sarawak dalam usaha mendapatkan kembali hak negeri,” katanya ketika berucap pada Majlis Makan Malam Penghargaan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) di sini, malam tadi.
+这次三方合作不仅是一场不同乐器之间的音乐交流，更是一次跨文化艺术融合的尝试。通过结合二十四节令鼓与沙贝，演出突破传统单一乐器表演形式，为传统音乐注入现代舞台元素，探索本土文化艺术更多元发展可能。
 
-Abang Johari turut menegaskan perpaduan rakyat menjadi asas penting dalam memastikan kepentingan dan hak Sarawak terus dipertahankan. – TVS
+对 Drum Talker Percussion 及古晋中华第一中学二十四节令鼓队而言，这次演出也是一次难得艺术交流与舞台实践机会。通过与不同音乐领域演奏者合作，年轻鼓手得以接触多元音乐文化、拓展艺术视野，并从中探索二十四节令鼓在当代舞台上的创新表现方式。
 
-> 原文出處：[Perjuangan hak di bawah MA63, keutamaan Kerajaan Sarawak - Abang Johari - TVS](https://www.tvsarawak.my/2026/12/07/perjuangan-hak-di-bawah-ma63-keutamaan-kerajaan-sarawak-abang-johari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+此次在 HyperFreedom 音乐节的跨界演出，不仅让观众感受到鼓声与弦音交织的独特魅力，也进一步展现砂多元文化所蕴含的艺术潜力。
+
+当传统鼓艺遇上本土弦乐，碰撞的不只是节奏与旋律，更是不同文化之间的交流与共鸣。
+
+Drum Talker Percussion 与古晋中华第一中学二十四节令鼓队期望，未来能继续推动更多跨界合作，让传统艺术以创新形式走进大众视野，并透过音乐向更多人展现砂丰富多元文化特色。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-9.44.53-PM.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-9.44.54-PM-2.jpeg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-9.44.54-PM.jpeg&q=75)
+
+> 原文出處：[鼓声激荡弦音悠扬 节令鼓Sape跨界交融 - TVS](https://www.tvsarawak.my/2026/12/08/%e9%bc%93%e5%a3%b0%e6%bf%80%e8%8d%a1%e5%bc%a6%e9%9f%b3%e6%82%a0%e6%89%ac-%e8%8a%82%e4%bb%a4%e9%bc%93sape%e8%b7%a8%e7%95%8c%e4%ba%a4%e8%9e%8d/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Pelabuhan Miri hampir siap, buka peluang ekonomi baharu – Abang Johari - TVS
+## 民省迎现代化滤水站 料2030年前竣工 - TVS
 
-*2026-12-07*
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-22.35.58-1.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-07T172609.975.png&q=75)
 
-MIRI, 7 Dis: Pembangunan Pelabuhan Miri bernilai kira-kira RM800 juta kini hampir siap dan dijangka membuka lebih banyak peluang ekonomi serta perniagaan kepada komuniti setempat.
+（民都鲁8日讯）民都鲁预计在2030年前迎来首座现代化滤水站，这项耗资2亿2500万令吉的发展项目，预计将惠及约5万名居民。
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pembangunan pelabuhan itu merupakan antara langkah strategik kerajaan negeri untuk memperkukuh aktiviti perdagangan dan logistik di Miri.
+砂副总理拿督阿玛沈桂贤医生指出，该项目涵盖现有滤水处理系统的现代化升级，以及铺设长达16公里的滤水管道网络，将居民住宅直接连接至有关滤水站。
 
-Menurutnya, kemudahan berkenaan turut berpotensi menyokong aktiviti pembekalan bahan api alternatif seperti metanol kepada kapal yang beroperasi di rantau ini.
+他说，联邦政府已批准2亿2500万令吉的贷款，目前也已委任顾问负责相关工程的设计工作。
 
-“Siapa yang akan mendapat peluang perniagaan ini? Sudah tentu rakyat. Pembangunan ini akan menambah aktiviti ekonomi kita,” katanya.
+“顾问将负责设计长达16公里的滤水管道网络，包括如何将管道连接至居民住宅及其他相关设施。”
 
-Beliau berkata demikian ketika berucap pada Majlis Makan Malam Penghargaan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) di sini, malam tadi.
+他指出，一旦顾问完成设计工作，预计该项目将于明年公开招标，并在招标后36个月内竣工。
 
-Beliau berkata, perkembangan industri metanol dan ammonia turut membuka ruang kepada penglibatan komuniti perniagaan tempatan, khususnya dalam menyediakan kemudahan dan perkhidmatan berkaitan industri perkapalan.
+沈桂贤补充，砂政府也计划向联邦政府申请第二笔贷款，以便在同一地点兴建另一座滤水站，进一步扩大滤水服务的覆盖范围。
 
-“Kita boleh menyediakan kemudahan pembekalan bahan api kepada kapal-kapal yang singgah di sini. Mereka boleh mendapatkan bekalan minyak dan metanol. Ini akan membawa kemakmuran kepada Miri,” katanya.
+他说，这项计划旨在将滤水服务容量提升至10万人，相当于民都鲁约三分之一的人口。
 
-Katanya, pembangunan pelabuhan itu dijangka memberi limpahan ekonomi kepada Miri, termasuk dalam sektor perdagangan, logistik dan perkhidmatan. – TVS
-
-> 原文出處：[Pelabuhan Miri hampir siap, buka peluang ekonomi baharu – Abang Johari - TVS](https://www.tvsarawak.my/2026/12/07/pelabuhan-miri-hampir-siap-buka-peluang-ekonomi-baharu-abang-johari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[民省迎现代化滤水站 料2030年前竣工 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%b0%91%e7%9c%81%e8%bf%8e%e7%8e%b0%e4%bb%a3%e5%8c%96%e6%bb%a4%e6%b0%b4%e7%ab%99-%e6%96%992030%e5%b9%b4%e5%89%8d%e7%ab%a3%e5%b7%a5/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
 
 
 ---
-## Hasil Sarawak cecah RM35.6 bilion, bakal meningkat tahun hadapan - Abang Johari - TVS
+## 沈桂贤：诗巫拟设卫星心脏中心 强化中区心脏医疗服务 - TVS
 
-*2026-12-07*
+*2026-12-08*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-22.35.58-2.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-07-at-11.05.23-PM-1.jpeg&q=75)
 
-MIRI, 7 Dis: Sarawak merekodkan hasil RM27.3 bilion daripada cukai jualan petroleum sahaja, manakala jumlah keseluruhan hasil negeri termasuk petroleum mencecah RM35.6 bilion.
+（诗巫7日讯）砂政府计划在诗巫设立卫星心脏中心，进一步提升当地心脏疾病诊断与治疗能力，让诗巫及周边地区患者获得更完善的专科医疗服务。
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pencapaian itu mencerminkan keupayaan negeri menjana pendapatan melalui sumber ekonominya.
+砂副总理拿督阿玛沈桂贤指出，诗巫已经引进心脏磁共振成像（MRI）设备，这是砂拉越第二个专门用于心脏检查的相关设备，全国拥有这类设备的医院也不多，进一步加强诗巫作为卫星心脏医疗中心的条件。
 
-“Daripada cukai jualan petroleum sahaja, hasil kita berjumlah RM27.373 bilion. Jika termasuk petroleum, jumlah keseluruhan hasil negeri ialah RM35.6 bilion,” katanya.
+他说，诗巫医院引进这项先进医疗设备，是加强当地心脏医疗服务的重要一步，未来配合卫星心脏中心的发展，将有助于提升砂中区的医疗服务水平。
 
-Beliau berkata demikian ketika berucap pada Majlis Makan Malam Penghargaan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) di sini, malam tadi.
+沈桂贤昨晚出席峇旺阿山区圣诞文娱晚会上表示，砂心脏中心自2011年成立以来，已经为约30万名砂人提供治疗服务，证明专科医疗设施对砂拉越人民的重要性。
 
-Menurutnya, kedudukan kewangan itu membolehkan kerajaan negeri menyediakan kemudahan pembiayaan bagi melaksanakan projek pembangunan strategik, termasuk pembinaan jambatan dan infrastruktur.
+他回顾，当年心脏中心成立时，曾面对外界对建设成本及收费的质疑，但经过多年发展，该中心已成为砂重要的医疗设施。
 
-Jelasnya, pembiayaan tersebut diurus berdasarkan kemampuan kewangan negeri, manakala pembayaran kepada kontraktor dibuat secara berperingkat mengikut kemajuan projek.
+“如果没有这间心脏中心，多少砂拉越人可能无法及时获得所需的心脏治疗？”
 
-“Pembiayaan ini dilaksanakan berdasarkan kekuatan kewangan negeri. Kita tidak perlu membuat pembayaran sekaligus, sebaliknya mengikut kemajuan projek,” katanya.
+沈桂贤强调，医疗建设不能只着眼于大型医院，也必须逐步扩大专科医疗服务的覆盖范围，让不同地区的人民都能受惠。
 
-Abang Johari berkata, pengurusan kewangan secara berhemah turut penting bagi memastikan pembangunan berterusan dan simpanan negeri dapat dikekalkan untuk manfaat generasi akan datang. – TVS
+他表示，诗巫设立卫星心脏中心的方向，正是要进一步完善砂拉越的心脏医疗网络，让当地患者拥有更多就近接受检查及治疗的机会。
 
-> 原文出處：[Hasil Sarawak cecah RM35.6 bilion, bakal meningkat tahun hadapan - Abang Johari - TVS](https://www.tvsarawak.my/2026/12/07/hasil-sarawak-cecah-rm35-6-bilion-bakal-meningkat-tahun-hadapan-abang-johari/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+> 原文出處：[沈桂贤：诗巫拟设卫星心脏中心 强化中区心脏医疗服务 - TVS](https://www.tvsarawak.my/2026/12/08/%e6%b2%88%e6%a1%82%e8%b4%a4%ef%bc%9a%e8%af%97%e5%b7%ab%e6%8b%9f%e8%ae%be%e5%8d%ab%e6%98%9f%e5%bf%83%e8%84%8f%e4%b8%ad%e5%bf%83-%e5%bc%ba%e5%8c%96%e4%b8%ad%e5%8c%ba%e5%bf%83%e8%84%8f%e5%8c%bb%e7%96%97/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
+## Penduduk Data Kakus harap klinik desa direalisasikan - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-3-2.png&q=75)
+
+BELAGA, 8 Dis: Penduduk Kampung Data Kakus di pedalaman Belaga berharap cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk dapat direalisasikan bagi memudahkan mereka mendapatkan akses kepada perkhidmatan kesihatan yang lebih dekat dan mudah.
+
+Ketua Biro Wanita Kampung Data Kakus, Elizabeth Pita Angkau berkata, kemudahan klinik desa amat diperlukan memandangkan penduduk terpaksa menempuh perjalanan antara satu hingga dua jam untuk mendapatkan rawatan di klinik terdekat di Belaga.
+
+“Kami sangat memerlukan klinik desa di sini kerana jarak ke klinik terdekat di Belaga mengambil masa antara satu hingga dua jam.
+
+“Dengan adanya kemudahan itu, penduduk akan lebih mudah mendapatkan perkhidmatan kesihatan,” katanya ketika ditemui TVS di Kampung Data Kakus, Belaga, pada Isnin.
+
+Sementara itu, Ketua Kaum Data Kakus yang juga Ketua Kampung JKK Umat Berangin, Johnny Lenjau berkata, hasrat penduduk untuk mendapatkan kemudahan berkenaan telah lama disuarakan.
+
+Beliau berharap cadangan pembinaan klinik desa itu terus diberi perhatian dan dipertimbangkan bagi memenuhi keperluan kesihatan masyarakat setempat.
+
+“Kami berharap cadangan ini dapat diteruskan dan dipertimbangkan supaya klinik desa dapat dilaksanakan secepat mungkin kerana ia merupakan satu keperluan penting bagi penduduk Data Kakus,” ujarnya.
+
+Senada dengan beliau, Diu Ipit berkata, kemudahan itu amat penting khususnya bagi membantu warga emas yang tinggal di rumah panjang dan berdepan kekangan pengangkutan.
+
+Menurutnya, perjalanan jauh ke Belaga menyukarkan penduduk mendapatkan rawatan, lebih-lebih lagi ketika berdepan keadaan cuaca tidak menentu.
+
+“Klinik desa ini sangat penting bagi kami, terutamanya warga emas, ibu yang hendak melahirkan anak dan mereka yang memerlukan rawatan kecemasan.
+
+“Kami berharap klinik ini dapat diwujudkan bagi memudahkan penduduk mendapatkan rawatan serta bekalan ubat-ubatan,” jelasnya.
+
+Dalam pada itu, Penghulu Komuniti Kenyah Kawasan Ulu Kakus, Tatau, Michael George Nyoring berkata, kemudahan kesihatan yang lebih dekat amat diperlukan bagi membantu golongan ibu dan kanak-kanak, terutama ketika berdepan situasi kecemasan.
+
+Beliau menjelaskan, tindakan awal mendapatkan rawatan merupakan aspek penting yang boleh membantu menyelamatkan nyawa.
+
+“Klinik desa ini sangat diperlukan, terutamanya untuk memudahkan ibu-ibu dan anak-anak mendapatkan rawatan.
+
+“Dalam situasi kecemasan, masa amat penting kerana tindakan awal boleh membantu menyelamatkan nyawa,” katanya.
+
+Beliau turut berharap pembangunan kemudahan lain, termasuk jalan perhubungan dan infrastruktur asas, terus dipertingkatkan bagi meningkatkan kesejahteraan masyarakat di kawasan pedalaman.
+
+Penduduk berharap cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk dapat direalisasikan bagi memastikan masyarakat Kampung Data Kakus menikmati akses perkhidmatan kesihatan yang lebih dekat, mudah dan cepat.
+
+Untuk rekod, tapak cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk telah dikenal pasti pada 2025, sekali gus memberikan harapan kepada penduduk setempat agar kemudahan itu dapat dibangunkan.-TVS
+
+> 原文出處：[Penduduk Data Kakus harap klinik desa direalisasikan - TVS](https://www.tvsarawak.my/2026/12/08/penduduk-data-kakus-harap-klinik-desa-direalisasikan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

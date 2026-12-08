@@ -1,3 +1,53 @@
+## Senegal: Is Russia intentionally forging a political crisis in Dakar?
+
+*2026-12-08*
+
+A Russian social media channel has leaked documents on Senegal's military cooperation with France. This could further divide political rivals and deepen the domestic crisis.
+
+> 原文出處：[Senegal: Is Russia intentionally forging a political crisis in Dakar?](https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## What Barrow's third term means for Gambia
+
+*2026-12-08*
+
+Ten years after ousting longtime ruler Yahya Jammeh, Gambian President Adama Barrow is now firmly part of the establishment. His third term could reshape Gambian politics as challenges such as youth unemployment persist.
+
+> 原文出處：[What Barrow's third term means for Gambia](https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## AfD in power: What their rule will mean for Saxony-Anhalt
+
+*2026-12-08*
+
+The small eastern state of Saxony-Anhalt is now making history as the AfD takes over the government. What do they want to change?
+
+> 原文出處：[AfD in power: What their rule will mean for Saxony-Anhalt](https://www.dw.com/en/afd-in-power-what-their-rule-will-mean-for-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Who owns what? Humboldt Forum explores responsibility issues
+
+*2026-12-08*
+
+Amid complex restitution debates, Berlin's Humboldt Forum launches reflections on ownership with its new thematic focus, "Mine. Yours. Ours!?."
+
+> 原文出處：[Who owns what? Humboldt Forum explores responsibility issues](https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## Serbia: Muted presidential race after a political earthquake
+
+*2026-12-08*
+
+Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.
+
+> 原文出處：[Serbia: Muted presidential race after a political earthquake](https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Pakistan attacks Afghan site after terror attack on mine project
 
 *2026-12-08*
@@ -22,7 +72,7 @@ Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspe
 
 *2026-12-08*
 
-In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the defeat of Nazism in 1945. Follow DW.
+In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the Nazis were defeated in 1945. Follow DW.
 
 > 原文出處：[Germany's AfD becomes first far-right party to lead a state since WWII](https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -148,13 +198,13 @@ Liang, also known as Jacky, was allegedly attacked by youths in New York's subwa
 
 
 ---
-## Will Balochistan militancy harm Pakistan's foreign investment push?
+## Why music is good for the brain
 
 *2026-12-07*
 
-Pakistani authorities want to attract more investors to mining and infrastructure projects, but a recent militant attack has provided a grim reminder of security risks.
+The "Notes and Neurons" concert series explores how music can support brain health, emotional connection and even prevent disease. Researchers hope to gain new insights with the help of audiences.
 
-> 原文出處：[Will Balochistan militancy harm Pakistan's foreign investment push?](https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Why music is good for the brain](https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -168,33 +218,13 @@ In Afghanistan, Roya Karimi escaped a forced marriage. In Norway, she's built a 
 
 
 ---
-## Why music is good for the brain
+## Far-right AfD takes aim at how Germany remembers the Holocaust
 
 *2026-12-07*
 
-The "Notes and Neurons" concert series explores how music can support brain health, emotional connection and even prevent disease. Researchers hope to gain new insights with the help of audiences.
+Germany has long sought to remember Nazi-era crimes to avert future atrocities. But as the far-right Alternative for Germany (AfD) gains clout, historians, survivors and minority groups warn the past is being questioned.
 
-> 原文出處：[Why music is good for the brain](https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Far-right AfD takes aim at Germany's Holocaust remembrance culture
-
-*2026-12-07*
-
-Germany has long sought to remember Nazi-era crimes to avert future atrocities. But as the far-right Alternative for Germany (AfD) gains clout, historians, survivors and minority groups say the past is being questioned.
-
-> 原文出處：[Far-right AfD takes aim at Germany's Holocaust remembrance culture](https://www.dw.com/en/far-right-afd-takes-aim-at-germany-s-holocaust-remembrance-culture/a-80159376?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Europe drives global arms sales to a record high
-
-*2026-12-07*
-
-Every European arms maker in a global top 100 ranking increased its military sales in 2025. Meanwhile, two US firms focused on military AI made their debut to the list of weapon makers grew faster than any other company.
-
-> 原文出處：[Europe drives global arms sales to a record high](https://www.dw.com/en/europe-drives-global-arms-sales-to-a-record-high/a-80158880?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+> 原文出處：[Far-right AfD takes aim at how Germany remembers the Holocaust](https://www.dw.com/en/far-right-afd-takes-aim-at-how-germany-remembers-the-holocaust/a-80159376?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -965,33 +995,3 @@ World football's governing body says the cyberattack targeted personal and busin
 The agreement offers new export and investment opportunities for Jakarta and Brussels. But can Indonesia turn Europe's growing interest in its markets and critical minerals into sustainable gains at home?
 
 > 原文出處：[EU-Indonesia trade deal opens new markets, but challenges remain](https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Joshua Kimmich critcizes Bayern bosses over Musiala health comments
-
-*2026-11-26*
-
-Joshua Kimmich has slammed Bayern Munich's leadership over comments about Jamal Musiala's health issues. The bosses have questioned whether the player can return to previous form – and is still worth his high salary.
-
-> 原文出處：[Joshua Kimmich critcizes Bayern bosses over Musiala health comments](https://www.dw.com/en/joshua-kimmich-critcizes-bayern-bosses-over-musiala-health-comments/a-80060155?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany news: Cologne court awards record damages in Catholic sex abuse case
-
-*2026-11-26*
-
-A court has awarded the highest damages ever in Germany to a victim of sexual abuse linked to the Catholic Church. An alleged spy and suspected terrorists are also making headlines in Germany on Thursday.
-
-> 原文出處：[Germany news: Cologne court awards record damages in Catholic sex abuse case](https://www.dw.com/en/germany-news-cologne-court-awards-record-damages-in-catholic-sex-abuse-case/live-80056746?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## German firms eye Africa as global trade shocks hit traditional markets
-
-*2026-11-25*
-
-German businesses are optimistic about Africa, but Berlin's cautious approach to risk is holding them back from cashing in on the opportunities that their competitors from countries like the UAE and Turkey are seizing.
-
-> 原文出處：[German firms eye Africa as global trade shocks hit traditional markets](https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾

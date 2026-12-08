@@ -12,7 +12,7 @@ Sadie says the law failed her when a man in his 30s was allowed to argue she had
 
 *2026-12-08*
 
-Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.
+Germany's chancellor warns of a "profound turning-point" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.
 
 > 原文出處：[Far right takes power in German state for first time since World War Two](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
@@ -28,13 +28,23 @@ Indian national Kiran Kaur faces an immigration hearing as the government looks 
 
 
 ---
-## Watch: What we know about UK's under-16s social media ban
+## Mindless drivel or useful tool? How social media impacts UK pupils' lives
 
-*2026-12-07*
+*2026-12-08*
 
-The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.
+School pupils react to the government's plans to ban under-16s from using social media from next year
 
-> 原文出處：[Watch: What we know about UK's under-16s social media ban](https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Mindless drivel or useful tool? How social media impacts UK pupils' lives](https://www.bbc.co.uk/news/videos/cm1742ewy0x0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Lauren Laverne to step down as Desert Island Discs host
+
+*2026-12-08*
+
+After eight years as presenter, she is due to host her last edition on 20 December.
+
+> 原文出處：[Lauren Laverne to step down as Desert Island Discs host](https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -45,16 +55,6 @@ The BBC's technology editor Zoe Kleinman explains how the ban will work when enf
 Gary Stanley died in February after he was stabbed at Centre:MK in Milton Keynes.
 
 > 原文出處：[Double killer admits murdering security guard at shopping centre](https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Household levy being considered for BBC funding, minister confirms
-
-*2026-12-08*
-
-The culture secretary says the only funding options ruled out were "full-scale commercialisation" or through general taxation.
-
-> 原文出處：[Household levy being considered for BBC funding, minister confirms](https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,23 +78,23 @@ DF Concerts confirmed the news following weeks of speculation over the future of
 
 
 ---
+## Household levy being considered for BBC funding, minister confirms
+
+*2026-12-08*
+
+The culture secretary says the only funding options ruled out were "full-scale commercialisation" or through general taxation.
+
+> 原文出處：[Household levy being considered for BBC funding, minister confirms](https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Alexandria Ocasio-Cortez to run for Senate in 2028
 
 *2026-12-08*
 
-The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.
+She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.
 
 > 原文出處：[Alexandria Ocasio-Cortez to run for Senate in 2028](https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Girl awarded George Cross for heroism during Southport attack
-
-*2026-12-08*
-
-The girl will become only the second child to be awarded the UK's highest civilian bravery award.
-
-> 原文出處：[Girl awarded George Cross for heroism during Southport attack](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -138,16 +138,6 @@ With just over a fortnight to go before Andy Burnham's self-imposed deadline, co
 
 
 ---
-## A conversion practices ban is long awaited - why is there debate over what it should cover?
-
-*2026-12-08*
-
-If a ban on conversion practices becomes law, those guilty could face up to five years in jail.
-
-> 原文出處：[A conversion practices ban is long awaited - why is there debate over what it should cover?](https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## How will the under-16s social media ban work?
 
 *2026-12-08*
@@ -155,6 +145,26 @@ If a ban on conversion practices becomes law, those guilty could face up to five
 When will the social media ban come in, what's included, how will age checks work and other questions answered.
 
 > 原文出處：[How will the under-16s social media ban work?](https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## From Swansea to Sweden - the Cinderella story of a Welsh woman who became a Nordic princess
+
+*2026-12-08*
+
+Princess Lilian's romance with husband Prince Bertil became one of Sweden's best-known love stories.
+
+> 原文出處：[From Swansea to Sweden - the Cinderella story of a Welsh woman who became a Nordic princess](https://www.bbc.co.uk/news/articles/cr0qj9p57ddwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## A conversion practices ban is long awaited - why is there debate over what it should cover?
+
+*2026-12-08*
+
+If a ban on conversion practices becomes law, those guilty could face up to five years in jail.
+
+> 原文出處：[A conversion practices ban is long awaited - why is there debate over what it should cover?](https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,13 +178,13 @@ The US actress - as well as Steve Martin and Martin Short - speak to the BBC abo
 
 
 ---
-## Parts of the UK have gone a week without sunshine - when will it return?
+## Girl awarded George Cross for heroism during Southport attack
 
 *2026-12-08*
 
-The start of December has left many parts of the UK with very little recorded sunshine, if any at all.
+The girl will become only the second child to be awarded the UK's highest civilian bravery award.
 
-> 原文出處：[Parts of the UK have gone a week without sunshine - when will it return?](https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Girl awarded George Cross for heroism during Southport attack](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -228,23 +238,13 @@ A BBC investigation finds step-by-step details on how to make and detonate a pip
 
 
 ---
-## Ethiopian athlete Frehiwot Gesese found killed at home
-
-*2026-12-08*
-
-Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.
-
-> 原文出處：[Ethiopian athlete Frehiwot Gesese found killed at home](https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Download now
 
 *2025-04-30*
 
 Top stories, breaking news, live reporting, and follow news topics that match your interests
 
-> 原文出處：[Download now](https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Download now](https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
