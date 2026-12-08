@@ -48,16 +48,6 @@ The former air freshener salesman became the first state premier from a far-righ
 
 
 ---
-## Neglect arrests after child's body found in pond
-
-*2026-12-08*
-
-A man and a woman are arrested on suspicion of neglect after a child's body was found in Guildford.
-
-> 原文出處：[Neglect arrests after child's body found in pond](https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Batman and Daredevil comic book author Frank Miller dies at 69
 
 *2026-12-08*
@@ -65,6 +55,16 @@ A man and a woman are arrested on suspicion of neglect after a child's body was 
 Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.
 
 > 原文出處：[Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Prince William serves beers at Christmas market in Birmingham
+
+*2026-12-08*
+
+The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.
+
+> 原文出處：[Prince William serves beers at Christmas market in Birmingham](https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -78,13 +78,13 @@ The restrictions for under-16s will come into force in May and affect a host of 
 
 
 ---
-## Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
+## Neglect arrests after child's body found in pond
 
 *2026-12-08*
 
-Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
+A man and a woman are arrested on suspicion of neglect after a child's body was found in Guildford.
 
-> 原文出處：[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Neglect arrests after child's body found in pond](https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -98,13 +98,13 @@ The 69-year-old was struck as the vehicle went by on Saturday night, police say.
 
 
 ---
-## Household levy being considered for BBC funding, minister confirms
+## MPs approve initial £3bn to begin revamp of Parliament
 
 *2026-12-08*
 
-The culture secretary says the only funding options ruled out were "full-scale commercialisation" or through general taxation.
+A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030.
 
-> 原文出處：[Household levy being considered for BBC funding, minister confirms](https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[MPs approve initial £3bn to begin revamp of Parliament](https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -188,6 +188,26 @@ If a ban on conversion practices becomes law, those guilty could face up to five
 
 
 ---
+## Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
+
+*2026-12-08*
+
+Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
+
+> 原文出處：[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Household levy being considered for BBC funding, minister confirms
+
+*2026-12-08*
+
+The culture secretary says the only funding options ruled out were "full-scale commercialisation" or through general taxation.
+
+> 原文出處：[Household levy being considered for BBC funding, minister confirms](https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## School trust fined £140k for Russia sanction breach
 
 *2026-12-08*
@@ -208,16 +228,6 @@ Indian national Kiran Kaur faces an immigration hearing as the government looks 
 
 
 ---
-## 'Knock louder, wait longer': Parcel delivery firms may face stricter rules
-
-*2026-12-08*
-
-Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.
-
-> 原文出處：['Knock louder, wait longer': Parcel delivery firms may face stricter rules](https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Boy, 14, found guilty of murdering teenager stabbed multiple times
 
 *2026-12-08*
@@ -225,16 +235,6 @@ Regulator Ofcom says too many customers are experiencing difficulties with parce
 The body of Lilly Jones was found in Duffryn Park two days after she was reported missing.
 
 > 原文出處：[Boy, 14, found guilty of murdering teenager stabbed multiple times](https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Edwardian building to be replaced by 'glass box'
-
-*2026-12-08*
-
-Heritage groups support a campaign to save 68 Fenchurch Street after demolition gets the go-ahead.
-
-> 原文出處：[Edwardian building to be replaced by 'glass box'](https://www.bbc.co.uk/news/articles/c6lywpvvde47o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -248,13 +248,13 @@ Education unions said they had no confidence in the system introduced in 2025.
 
 
 ---
-## Men plead guilty to arson over mosque fire
+## Edwardian building to be replaced by 'glass box'
 
 *2026-12-08*
 
-Jack Slowey and Ricky Ryder plead guilty to setting fire to Peacehaven mosque in October 2025.
+Heritage groups support a campaign to save 68 Fenchurch Street after demolition gets the go-ahead.
 
-> 原文出處：[Men plead guilty to arson over mosque fire](https://www.bbc.co.uk/news/articles/cq0k62g8v6l6o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Edwardian building to be replaced by 'glass box'](https://www.bbc.co.uk/news/articles/c6lywpvvde47o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -308,6 +308,16 @@ Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000
 
 
 ---
+## McLaren seek to overturn Norris penalty which cost team £7.7m
+
+*2026-12-08*
+
+McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.
+
+> 原文出處：[McLaren seek to overturn Norris penalty which cost team £7.7m](https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Australia's civil war rumbles on - could they really get booed?
 
 *2026-12-08*
@@ -315,13 +325,3 @@ Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000
 Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.
 
 > 原文出處：[Australia's civil war rumbles on - could they really get booed?](https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Athletes should not be punished if their country is at war - Coventry
-
-*2026-12-08*
-
-International Olympic Committee president Kirsty Coventry says "athletes should not be punished" with bans even if their countries are at war.
-
-> 原文出處：[Athletes should not be punished if their country is at war - Coventry](https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

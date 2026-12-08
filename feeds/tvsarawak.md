@@ -214,6 +214,34 @@
 
 
 ---
+## Willie Mongin jelaskan cabaran wakil rakyat di blok pembangkang - TVS
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-15.43.24.jpeg&q=75)
+
+LUNDU, 8 Dis: Wakil rakyat yang berada di blok pembangkang dikhuatiri berdepan cabaran membawa masuk peruntukan pembangunan bagi memenuhi keperluan kawasan masing-masing.
+
+Ahli Parlimen Puncak Borneo, Datuk Willie Mongin berkata, keadaan itu berikutan jumlah perbelanjaan yang besar diperlukan untuk memenuhi pelbagai keperluan penduduk di sesuatu kawasan.
+
+“Sekiranya calon itu menang namun bukan berada dalam blok kerajaan mana mungkin mereka dapat membawa pembangunan danjuga memenuhi permohonan daripada persatuan, JKKK, tempat ibadat dan banyak lagi.
+
+“Ini adalah reality yang sememangnya berlaku, bukan kita ingin menekan atau mengugut tetapi inilah reality politik di mana mana,” katanya ketika menyertai Kempen Gabungan Parti Sarawak (GPS) di Dewan Undangan Negeri (DUN) Opar, di sini, hari ini.
+
+Beliau berkata demikian ketika ditemui media dalam lawatan di Kampung Bitokan 2 di Dewan CR Asiang Gihep, Kpg Bitokan/Selampit (DUN Opar), di sini, hari ini.
+
+Jelasnya, perancangan pembangunan lebih mudah dilaksanakan apabila wakil rakyat berada dalam blok kerajaan menerusi pelbagai program kerajaan.
+
+“Tempoh 5 tahun itu bukan tempoh yang singkat, kita boleh ketinggalan jauh dari sudut pembangunan. Memilih calon hendaklah berdasarkan rekod pembangunan yang telah dibawa bukan berasaskan emosi.
+
+“Kita tidak membenci pembangkang, pembangkang ad aitu sangat bagus menunjukkan semangat demokrasi tetapi kita juga harus melihat realitinya,” ujarnya.
+
+DUN Opar menyaksikan pertembungan empat penjuru pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13 dengan GPS diwakili Billy Sujang, Parti Bansa Dayak Sarawak (PBDS), Bayang Teron, Parti Aspirasi Rakyat Sarawak (ASPIRASI) Jileng Kion dan Parti Tindakan Demokratik (DAP), Lim Nee Kon. – TVS
+
+> 原文出處：[Willie Mongin jelaskan cabaran wakil rakyat di blok pembangkang - TVS](https://www.tvsarawak.my/2026/12/08/willie-mongin-jelaskan-cabaran-wakil-rakyat-di-blok-pembangkang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
+
+
+---
 ## Penduduk Data Kakus harap klinik desa direalisasikan - TVS
 
 *2026-12-08*
@@ -257,57 +285,3 @@ Penduduk berharap cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk dapat dir
 Untuk rekod, tapak cadangan pembinaan Klinik Desa di Ulu Sungai Beburuk telah dikenal pasti pada 2025, sekali gus memberikan harapan kepada penduduk setempat agar kemudahan itu dapat dibangunkan.-TVS
 
 > 原文出處：[Penduduk Data Kakus harap klinik desa direalisasikan - TVS](https://www.tvsarawak.my/2026/12/08/penduduk-data-kakus-harap-klinik-desa-direalisasikan/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## Willie Mongin jelaskan cabaran wakil rakyat di blok pembangkang - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-15.43.24.jpeg&q=75)
-
-LUNDU, 8 Dis: Wakil rakyat yang berada di blok pembangkang dikhuatiri berdepan cabaran membawa masuk peruntukan pembangunan bagi memenuhi keperluan kawasan masing-masing.
-
-Ahli Parlimen Puncak Borneo, Datuk Willie Mongin berkata, keadaan itu berikutan jumlah perbelanjaan yang besar diperlukan untuk memenuhi pelbagai keperluan penduduk di sesuatu kawasan.
-
-“Sekiranya calon itu menang namun bukan berada dalam blok kerajaan mana mungkin mereka dapat membawa pembangunan danjuga memenuhi permohonan daripada persatuan, JKKK, tempat ibadat dan banyak lagi.
-
-“Ini adalah reality yang sememangnya berlaku, bukan kita ingin menekan atau mengugut tetapi inilah reality politik di mana mana,” katanya ketika menyertai Kempen Gabungan Parti Sarawak (GPS) di Dewan Undangan Negeri (DUN) Opar, di sini, hari ini.
-
-Beliau berkata demikian ketika ditemui media dalam lawatan di Kampung Bitokan 2 di Dewan CR Asiang Gihep, Kpg Bitokan/Selampit (DUN Opar), di sini, hari ini.
-
-Jelasnya, perancangan pembangunan lebih mudah dilaksanakan apabila wakil rakyat berada dalam blok kerajaan menerusi pelbagai program kerajaan.
-
-“Tempoh 5 tahun itu bukan tempoh yang singkat, kita boleh ketinggalan jauh dari sudut pembangunan. Memilih calon hendaklah berdasarkan rekod pembangunan yang telah dibawa bukan berasaskan emosi.
-
-“Kita tidak membenci pembangkang, pembangkang ad aitu sangat bagus menunjukkan semangat demokrasi tetapi kita juga harus melihat realitinya,” ujarnya.
-
-DUN Opar menyaksikan pertembungan empat penjuru pada Pilihan Raya Umum (PRU) DUN Sarawak ke-13 dengan GPS diwakili Billy Sujang, Parti Bansa Dayak Sarawak (PBDS), Bayang Teron, Parti Aspirasi Rakyat Sarawak (ASPIRASI) Jileng Kion dan Parti Tindakan Demokratik (DAP), Lim Nee Kon. – TVS
-
-> 原文出處：[Willie Mongin jelaskan cabaran wakil rakyat di blok pembangkang - TVS](https://www.tvsarawak.my/2026/12/08/willie-mongin-jelaskan-cabaran-wakil-rakyat-di-blok-pembangkang/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾
-
-
----
-## 公平施政彰显多元价值 黄笃荣盼推动浮罗岸发展 - TVS
-
-*2026-12-08*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-08-at-1.09.46-PM.jpeg&q=75)
-
-（古晋8日讯）砂盟浮罗岸区候选人黄笃荣表示，砂盟政府多年来通过实际行动践行公平施政理念，展现对华社的重视与支持。他希望选民给予砂盟机会，让其执政团队在浮罗岸推动实质建设，为当地注入新发展动力。
-
-黄笃荣今日发文告指出，砂总理拿督巴丁宜阿邦佐哈里昨日接受中文媒体访问时强调，华社与土著同样是砂子民，砂政府有责任公平对待各族人民，而这一理念也具体落实在各项施政方针与政策中。
-
-“阿邦佐哈里明确表示，砂政府拨款资助华校，并非因为越来越多土著学生就读华校，而是基于公平原则。”
-
-黄笃荣认为，这番谈话具有重要意义，充分说明砂政府对华文教育的支持，并非取决于学生种族背景，而是基于对华文教育在砂多元社会中所扮演角色及贡献的肯定。
-
-他也认同阿邦佐哈里将多元语言与文化视为砂经济发展优势的观点，并指华社长期积累的商业网络、专业知识及多语能力，在砂拓展国际贸易、吸引外资及推动经济转型方面，发挥重要作用。
-
-谈及浮罗岸发展，黄笃荣指出，当地拥有深厚华人文化底蕴及多元社区特色，其传统商业、历史建筑与文化旅游资源，皆是砂多元经济的重要组成部分。
-
-他说，此次以阿邦佐哈里团队一员身份出战浮罗岸，若获得选民委托，他将积极争取砂政府的政策支持与发展资源，推动老城区建设与发展，同时保留当地独特历史文化及传统商业特色。
-
-他强调，公平施政不仅体现在尊重各族人民，也应落实在各地区发展机会上，让浮罗岸居民及商家共同分享砂发展成果。
-
-> 原文出處：[公平施政彰显多元价值 黄笃荣盼推动浮罗岸发展 - TVS](https://www.tvsarawak.my/2026/12/08/%e5%85%ac%e5%b9%b3%e6%96%bd%e6%94%bf%e5%bd%b0%e6%98%be%e5%a4%9a%e5%85%83%e4%bb%b7%e5%80%bc-%e9%bb%84%e7%ac%83%e8%8d%a3%e7%9b%bc%e6%8e%a8%e5%8a%a8%e6%b5%ae%e7%bd%97%e5%b2%b8%e5%8f%91%e5%b1%95/)｜授權：版權屬砂拉越州政府 Sarawak Media Group 及公眾

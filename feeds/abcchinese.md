@@ -532,7 +532,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 墨尔本并非第一次被称为“小哥谭”或“犯罪之都”。每当发生严重暴力袭击，这类说法常常会在社交媒体上再度浮现。
 
-![A memorial covered with bouquets of flowers, candles and handwritten messages.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=70)
+![A memorial covered with bouquets of flowers, candles and handwritten messages.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=75)
 
 有的人将墨尔本称为“犯罪之都”。 ( ABC News: Jason Fang )
 
@@ -5280,6 +5280,12 @@ After five years, it’s come back around again: Tuesday the 11th of August is C
 
 Stories from ABC News
 
+Massive cyberattack cripples Woolworths
+
+![Woolworths sign outside the store with two W logos, generic.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0a55dae814aacc393acaee2eace7735e&q=75)
+
+Has Audio Duration: 3 minutes 47 seconds .
+
 Kelpie's big vocab celebrated
 
 ![Billie, a kelpie-border collie cross, surrounded by her toy collection she knows by name and retrieve them on command.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe5d7c1e19c47c1a6f6b25bd1e11be0ca&q=75)
@@ -5307,14 +5313,6 @@ Has Audio Duration: 3 minutes 10 seconds .
 Carman murder trial starts in Thailand
 
 ![A man with dark circles under his eyes holds a phone to his ear, behind bars and a metal screen.](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F259df11529e78abc2ad8011e2916a6aa&q=75)
-
-Has Audio Duration: 3 minutes 47 seconds .
-
-Cyber security incident forces Woolworths offline
-
-![Phone screen shows unavailable online shopping on Woolworths app](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fde0b216998d4d862115f8ad28aee9322&q=75)
-
-Has Audio Duration: 3 minutes 39 seconds .
 
 > 原文出處：[英文音频节目： 人口普查是什么？如果不参加人口普查会怎样？](https://www.abc.net.au/chinese/2026-08-07/naus_censusexplainermkod_0708/107010056)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 

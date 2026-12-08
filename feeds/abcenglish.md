@@ -1,3 +1,63 @@
+## House fire survivor urges homeowners to check smoke alarms ahead of deadline
+
+*2026-12-08｜Meghan Dansie*
+
+Homeowners are being urged to check their smoke alarm compliance as a new year deadline approaches.
+
+> 原文出處：[House fire survivor urges homeowners to check smoke alarms ahead of deadline](https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Remote astronomers increasingly alarmed by SpaceX's million-satellite plan
+
+*2026-12-08｜Chris Lewis*
+
+The race to hear the whispers of the early universe before the roar of AI data centres drowns them out.
+
+> 原文出處：[Remote astronomers increasingly alarmed by SpaceX's million-satellite plan](https://www.abc.net.au/news/2026-12-09/fight-for-quiet-sky-square-kilometre-array-spacex/107469442)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Review of Murray-Darling Basin Plan finds climate change complicating reform
+
+*2026-12-08｜Justine Longmore*
+
+The first major review of the Murray-Darling Basin Plan has made 46 recommendations aimed at advancing water reform across the massive river system.
+
+> 原文出處：[Review of Murray-Darling Basin Plan finds climate change complicating reform](https://www.abc.net.au/news/2026-12-09/murray-darling-basin-review-water-reform/107474208)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Inner West mayor defends housing plan as residents rally against rezoning
+
+*2026-12-08｜Aston Brown*
+
+Mayor Darcy Byrne will move to scale back the second stage of the council's Fairer Future housing plan after more than 4,000 submissions.
+
+> 原文出處：[Inner West mayor defends housing plan as residents rally against rezoning](https://www.abc.net.au/news/2026-12-09/sydney-inner-west-mayor-scales-back-fairer-future-housing-plan/107474976)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Female paramedic critically injured in truck crash
+
+*2026-12-08｜Piper Duffy*
+
+A female paramedic in her 30s is in a critical condition after the ambulance vehicle she was driving collided with a truck in the NSW Upper Hunter region.
+
+> 原文出處：[Female paramedic critically injured in truck crash](https://www.abc.net.au/news/2026-12-09/nsw-paramedic-critically-injured-muswellbrook-truck-crash/107477790)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Frank Miller, comic writer of Batman and Daredevil, dies aged 69
+
+*2026-12-08*
+
+Frank Miller was the prolific and influential comic book artist and filmmaker behind 300, Sin City and Batman: The Dark Knight Returns.
+
+> 原文出處：[Frank Miller, comic writer of Batman and Daredevil, dies aged 69](https://www.abc.net.au/news/2026-12-09/comic-book-icon-frank-miller-dies/107477778)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Live: Minister defends Labor's action on bracket creep after rate hold
 
 *2026-12-08｜Joshua Boscaini*
@@ -12,7 +72,7 @@ Amanda Rishworth defends the federal government's moves to address bracket creep
 
 *2026-12-08｜Brianna Morris-Grant and Jason Dasey*
 
-Woolworths is dealing with the fallout from its second cyber attack in days, which forced the suspension of online shopping services, while Australia Post faces questions over a separate data breach affecting five million customers. Follow our live business blog.
+Woolworths is dealing with the fallout from a cyber attack, which forced the suspension of online shopping services, while Australia Post faces questions over a separate data breach affecting five million customers. Follow our live business blog.
 
 > 原文出處：[Live: Woolworths and Australia Post react to major cyber attacks](https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
@@ -58,23 +118,23 @@ Victoria faces a gas shortfall by 2030, and environmental groups say gas is not 
 
 
 ---
-## Online shoppers in limbo as Woolworths hack disrupts purchases
+## Shoppers in limbo as Woolworths hack disrupts online purchases
 
 *2026-12-08*
 
 Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, with the company yet to provide information about deliveries or potential refunds.
 
-> 原文出處：[Online shoppers in limbo as Woolworths hack disrupts purchases](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Shoppers in limbo as Woolworths hack disrupts online purchases](https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## What we know about the Chinese agency linked to the suspected Sydney spy case
+## How China's spy agency turns everyday people into overseas informants
 
 *2026-12-08｜Allyson Horn and Girish Sawlani*
 
 One of the world's largest spy networks has been thrust into the spotlight after being linked to several high-profile incidents. So what is China's Ministry of State Security?
 
-> 原文出處：[What we know about the Chinese agency linked to the suspected Sydney spy case](https://www.abc.net.au/news/2026-12-09/china-spy-agency-ministry-of-state-security/107475034)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[How China's spy agency turns everyday people into overseas informants](https://www.abc.net.au/news/2026-12-09/china-spy-agency-ministry-of-state-security/107475034)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -128,13 +188,13 @@ Avengers: Doomsday sees the return of Robert Downey Jr and Chris Evans to the Ma
 
 
 ---
-## From Madonna to Mulga Bore: the 50 best albums of 2026
+## From Madonna to Mulga Bore: The 50 best albums of 2026
 
 *2026-12-08*
 
 For the first time, Australian artists claim the entire top five in Double J's 50 best albums of the year.
 
-> 原文出處：[From Madonna to Mulga Bore: the 50 best albums of 2026](https://www.abc.net.au/news/2026-12-09/50-best-albums-2026-madonna-fontaines-raye-phoebe-bridgers/107456094)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[From Madonna to Mulga Bore: The 50 best albums of 2026](https://www.abc.net.au/news/2026-12-09/50-best-albums-2026-madonna-fontaines-raye-phoebe-bridgers/107456094)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -158,13 +218,13 @@ New ferry terminals being proposed for Greater Hobart are expected to accommodat
 
 
 ---
-## Tracing the players behind Melbourne's illegal dumping sites
+## 'Whole country' complicit in illegal dumping, demolition operator claims
 
 *2026-12-08｜Elise Kinsella*
 
 An ABC investigation can reveal links between illegal tips on the outskirts of Melbourne and convicted criminals, demolition companies and a large waste disposal firm.
 
-> 原文出處：[Tracing the players behind Melbourne's illegal dumping sites](https://www.abc.net.au/news/2026-12-09/illegal-dumping-tips-criminals-demolition-waste-disposal/107408524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：['Whole country' complicit in illegal dumping, demolition operator claims](https://www.abc.net.au/news/2026-12-09/illegal-dumping-tips-criminals-demolition-waste-disposal/107408524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
@@ -185,63 +245,3 @@ After five interest rate hikes this past year and inflation increasing more than
 New research from James Cook University finds girls under 17 sustain twice the average number of concussions as older players of both sexes.
 
 > 原文出處：[Girls at increased risk of concussion in rugby league, study finds](https://www.abc.net.au/news/2026-12-09/concussion-risk-girls-adults-rugby-league-la-trobe-research/107431450)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## The 'death tourism' rule stopping some from dying when they choose
-
-*2026-12-08｜April McLennan*
-
-Voluntary assisted dying is legal in all states and territories across Australia, but some people are still struggling to access the procedure due to residency requirements.
-
-> 原文出處：[The 'death tourism' rule stopping some from dying when they choose](https://www.abc.net.au/news/2026-12-09/vad-residency-rules/107456510)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Mortgage stress rising as research reveals huge daily cost of rate rises
-
-*2026-12-08｜Nassim Khadem*
-
-Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.
-
-> 原文出處：[Mortgage stress rising as research reveals huge daily cost of rate rises](https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Time to strip juice of 'health halo', experts say amid new dietary guidelines
-
-*2026-12-08｜Paige Cockburn*
-
-With sales already down, citrus growers and the beverage industry push back on new dietary guidelines grouping juice with soft drinks.
-
-> 原文出處：[Time to strip juice of 'health halo', experts say amid new dietary guidelines](https://www.abc.net.au/news/2026-12-09/fruit-juice-industry-to-fight-new-diet-advice/107460850)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## China's politics and AI sector shaken as new links emerge in Nvidia probe
-
-*2026-12-08｜Bang Xiao*
-
-The shock purging of a top Chinese official shows how quickly things can go wrong in the race to capitalise on AI technology.
-
-> 原文出處：[China's politics and AI sector shaken as new links emerge in Nvidia probe](https://www.abc.net.au/news/2026-12-09/china-shanghai-chen-jining-purge-nvidia-ai-chips-megaspeed/107470104)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Woolworths still reeling from cyber attack as online services remain shut down
-
-*2026-12-08｜Thomas Morgan and Eden  Regan*
-
-The website and rewards program of Australia's largest supermarket remain "temporarily unavailable" after its second cyber incident in under a week.
-
-> 原文出處：[Woolworths still reeling from cyber attack as online services remain shut down](https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## US Justice Department indicts CEO over alleged Nvidia chip smuggling
-
-*2026-12-08*
-
-The US Justice Department indicts a Chinese electronics executive working on behalf of Megaspeed, alleging they conspired with other businessmen to divert computer servers containing Nvidia's AI chips to China.
-
-> 原文出處：[US Justice Department indicts CEO over alleged Nvidia chip smuggling](https://www.abc.net.au/news/2026-12-09/us-megaspeed-indictment-chip-smuggling/107477716)｜授權：版權屬澳洲廣播公司（ABC）及公眾

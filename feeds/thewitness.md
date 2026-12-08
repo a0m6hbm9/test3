@@ -20,7 +20,7 @@
 
 翻查政府的「大埔宏福苑支援服務網頁」，整個屋苑的業權份數為 25,794 份，每個住宅單位佔 12 至 14 份。按此推算投票結果，由政府為收購業權而成立的「收購宏福苑業權有限公司」應該有投票。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-19.png&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-19.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-14.png&q=75)
 
@@ -60,7 +60,7 @@
 
 遺屬葉家駒則指，他一早知道單位已轉名，所以被拒入內時沒有糾纏，選擇在休息室內等候。對業主大會，他直言「點會有期望呀」，解釋指雖然已獲合安退款，但仍對一些屋苑項目的款項有所質疑。
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-23.png&q=1)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-23.png&q=75)
 
 另外，歐太入場前受訪，批評 Now 新聞主管陳鐵彪早前指她煽動他人，更將她牽扯至國安問題，是向她「扣帽子」，要求對方道歉。
 

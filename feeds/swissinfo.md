@@ -1,3 +1,33 @@
+## 美财长称伊朗若攻击美军或盟友　将招致毁灭性回应
+
+*2026-12-08*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92509330.jpg%3Fver%3D1c8385ab&q=75)
+
+（法新社华盛顿8日电） 美国财政部长贝森特（Scott Bessent）今天扬言说，若伊朗攻击美军或美军区域盟友，藉此报复华府对德黑兰日益紧缩的制裁网，美方将会祭出「毁灭性的回应」。
+
+贝森特在华府宣布一系列新制裁措施时，向记者表示：「不要搞错了，一头狂暴、被逼入绝境且身受重伤的野兽是非常危险的。如果伊朗人想对我们的美军或我方盟友发动猛烈反扑，将会遭受到毁灭性的回击。」
+
+![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
+
+这项制裁锁定一个由俄罗斯人士营运的大型跨国网络，财政部认为该网络涉嫌协助伊朗石油出口。
+
+财政部发表声明说，这项新制裁主要针对与乌克兰前国会议员巴伦丝基（Viktor Baranskyi）有关的一系列空壳公司及航运仲介网络，此网络据说曾协助运送与伊朗伊斯兰革命卫队（IRGC）有关的石油货物。
+
+声明指出，遭财政部制裁的所谓「巴兰斯基网络」（Baranskyi Network）据称透过多名俄罗斯籍及「亲俄」乌克兰籍人士运作，涵盖设于摩尔多瓦和香港的企业，以及至少8家位于英国的公司。
+
+贝森特表示：「随着（伊朗）影子舰队遭受重创、经济命脉被切断，加上美国战争部在伊朗家门口成功实施封锁，伊朗如今已无计可施。在『经济放逐行动』（Operation Economic Outcast）之下，我们将继续追查伊朗政权的网络，确保它一滴石油也卖不出去。」
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-gradient.svg&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Ficon-google-white.svg&q=75)
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+> 原文出處：[美财长称伊朗若攻击美军或盟友　将招致毁灭性回应](https://www.swissinfo.ch/chi/%e7%be%8e%e8%b4%a2%e9%95%bf%e7%a7%b0%e4%bc%8a%e6%9c%97%e8%8b%a5%e6%94%bb%e5%87%bb%e7%be%8e%e5%86%9b%e6%88%96%e7%9b%9f%e5%8f%8b%e3%80%80%e5%b0%86%e6%8b%9b%e8%87%b4%e6%af%81%e7%81%ad%e6%80%a7%e5%9b%9e%e5%ba%94/92509343)｜授權：版權屬瑞士廣播電視集團（SRG SSR）所有
+
+
+---
 ## OpenAI、Anthropic揭各自AI发展计速指标 为安全尽力
 
 *2026-12-08*
@@ -1220,8 +1250,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 
 63岁的家庭主妇舒兹（Bonilda Schultz）说：「这简直难以忍受，我们觉得肺部很沉重。」她把丈夫的呼吸道问题归咎于这片霾害。
 
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
-
 人口36万的桑塔林，是巴西亚马逊地区这波野火中受创最严重的城市之一。
 
 圣婴气候现象使当地气温升高、降雨减少，导致植被干燥并助长火势蔓延。
@@ -1479,8 +1507,6 @@ Anthropic便认为，OpenAI的指标容易被玩弄。柯科塔伊洛更不讳�
 （法新社贝鲁特6日电） 黎巴嫩真主党（Hezbollah）支持者今天升高抗议行动，反对政府打压这个伊朗撑腰的组织，并封锁通往贝鲁特机场的主要道路，无视总统奥恩呼吁避免局势进一步升级。
 
 根据官方和真主党媒体报导，抗议今天已连续第6天爆发，示威者用卡车、瓦砾堆和燃烧的轮胎，阻断通往黎巴嫩唯一国际机场的主要公路。
-
-![ad manager 中文，男性 阅读 平板电脑 新闻](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75)
 
 真主党旗下的玛纳电视台（Al-Manar）报导，真主党国会议员哈山（Hussein Hajj Hassan）表示，机场道路上的抗议行动「不会撤退」，真主党「正在重新部署当地的抗议行动」。
 
