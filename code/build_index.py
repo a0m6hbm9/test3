@@ -61,7 +61,10 @@ def main():
         dt = latest_pub(slug)
         lines.append("- 最新文章時間 Latest article：" + (dt.strftime("%Y-%m-%d %H:%M UTC") if dt else "未知（尚未生成）unknown (not generated yet)"))
         if os.path.exists(os.path.join(FEEDS_DIR, slug + ".xml")):
-            lines.append("- 訂閱 Subscribe：[XML](" + slug + ".xml)｜[MD](" + slug + ".md)")
+            sub = "- 訂閱 Subscribe：[XML](" + slug + ".xml)｜[MD](" + slug + ".md)"
+            if os.path.exists(os.path.join(FEEDS_DIR, slug + "_hd.xml")):
+                sub += "｜[XML 高清 HD](" + slug + "_hd.xml)｜[MD 高清 HD](" + slug + "_hd.md)"
+            lines.append(sub)
         lines.append("")
     out = os.path.join(FEEDS_DIR, "README.md")
     io.open(out, "w", encoding="utf-8").write("\n".join(lines).rstrip() + "\n")

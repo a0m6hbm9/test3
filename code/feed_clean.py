@@ -630,6 +630,10 @@ def dedup_items(slug, items):
         it["content_html"] = clean_article_html(
             slug, it.get("content_html") or "", drop_srcs=drop, drop_texts=drop_t
         )
+        if it.get("content_hd") is not None:
+            it["content_hd"] = clean_article_html(
+                slug, it["content_hd"], drop_srcs=drop, drop_texts=drop_t
+            )
     return items
 
 

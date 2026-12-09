@@ -426,11 +426,12 @@ def main():
     md_files = [p for p in md_files if os.path.basename(p) != "README.md"]
     for md_path in md_files:
         slug = os.path.splitext(os.path.basename(md_path))[0]
+        base_slug = slug[:-3] if slug.endswith("_hd") else slug
         xml_path = os.path.join(FEEDS_DIR, slug + ".xml")
         if os.path.exists(xml_path):
-            _clean_rss(slug, xml_path)
+            _clean_rss(base_slug, xml_path)
             print("cleaned xml:", slug)
-        _clean_markdown(slug, md_path)
+        _clean_markdown(base_slug, md_path)
         print("cleaned md:", slug)
 
 

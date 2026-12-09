@@ -411,7 +411,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 轉載條件 Reuse terms：AKP 為柬埔寨新聞部轄下國家通訊社；須註明出處 柬埔寨新聞社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：柬埔寨新聞社（AKP）由柬埔寨新聞部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
 - 最新文章時間 Latest article：未知（尚未生成）unknown (not generated yet)
-- 訂閱 Subscribe：[XML](akp.xml)｜[MD](akp.md)
+- 訂閱 Subscribe：[XML](akp.xml)｜[MD](akp.md)｜[XML 高清 HD](akp_hd.xml)｜[MD 高清 HD](akp_hd.md)
 
 ## 巴基斯坦聯合通訊社中文 APP（Associated Press of Pakistan）
 

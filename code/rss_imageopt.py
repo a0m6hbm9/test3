@@ -291,13 +291,13 @@ def strip_image_transforms(url):
     return urllib.parse.urlunsplit((parts.scheme or "https", parts.netloc, path, clean_query, ""))
 
 
-def wsrv_base_url(original_url):
+def wsrv_base_url(original_url, width=800):
     # 同 rthk.py process_article 入面嘅做法一致：q 參數留返俾 modify_image_url 處理
-    return "https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=" + urllib.parse.quote(strip_image_transforms(original_url), safe="")
+    return "https://wsrv.nl/?n=-1&we&w=" + str(width) + "&output=webp&trim=1&url=" + urllib.parse.quote(strip_image_transforms(original_url), safe="")
 
 
-def wsrv_base_url_raw(original_url):
-    return "https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=" + urllib.parse.quote(original_url, safe="")
+def wsrv_base_url_raw(original_url, width=800):
+    return "https://wsrv.nl/?n=-1&we&w=" + str(width) + "&output=webp&trim=1&url=" + urllib.parse.quote(original_url, safe="")
 
 
 _WP_PROXY_RE = re.compile(r"^https?://i\d\.wp\.com/([^/?#]+)(/[^?#]*)")
@@ -343,7 +343,7 @@ DDG_IMAGE_PREFIX = "https://external-content.duckduckgo.com/iu/?u="
 WP_PROXY_HOST = "i3.wp.com"
 
 
-def candidate_wsrv_bases(wsrv_base):
+def candidate_wsrv_bases(wsrv_base, width=800):
     # 三級候選鏈：直連 → DDG 圖片代理組合 → i3.wp.com 組合（wp.com 只收無參數圖片）
     bases = [wsrv_base]
     match = re.search(r"[?&]url=([^&]+)", wsrv_base)
@@ -353,11 +353,11 @@ def candidate_wsrv_bases(wsrv_base):
     ddg_url = DDG_IMAGE_PREFIX + urllib.parse.quote(original, safe="")
     # 注意：呢度要用 raw 版（唔經 strip），否則 strip 會將 DDG／Photon 包裝拆返做原圖，
     # 候選鏈會塌縮做同一條 wsrv URL，後備永遠試唔到
-    bases.append(wsrv_base_url_raw(ddg_url))
+    bases.append(wsrv_base_url_raw(ddg_url, width))
     parsed = urllib.parse.urlsplit(original)
     if parsed.netloc and parsed.path:
         wp_url = "https://" + WP_PROXY_HOST + "/" + parsed.netloc + parsed.path
-        bases.append(wsrv_base_url_raw(wp_url))
+        bases.append(wsrv_base_url_raw(wp_url, width))
     return bases
 
 
@@ -389,7 +389,7 @@ def _safe_int(v):
         return 0
 
 
-async def _optimize_with_base(client, wsrv_base, article="", category="", failures=None, attempts=3, lock=None):
+async def _optimize_with_base(client, wsrv_base, article="", category="", failures=None, attempts=3, lock=None, fixed_q=None):
     # 單一候選 base 嘅 q 優化循環：成功回傳 (chosen_url, chosen_q, original_size, final_size)，
     # 候選層級失敗（網路錯誤／HTTP 拒絕）回傳 None 交由呼叫者改試下一個候選
     q = 75
@@ -406,6 +406,32 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
                 target.append(entry)
         else:
             target.append(entry)
+
+    if fixed_q is not None:
+        # 高清版：固定 q（唔行階梯、唔卡 100 KB），淨係驗證可攞到
+        url_fixed = modify_image_url(wsrv_base, fixed_q)
+        response = None
+        last_err = None
+        for attempt in range(1, attempts + 1):
+            try:
+                response = await client.head(url_fixed, timeout=15, follow_redirects=True)
+                break
+            except Exception as exc:
+                last_err = exc
+                await asyncio.sleep(attempt)
+        if response is None or 400 <= response.status_code < 600:
+            _log("⚠️", f"固定質素圖片失敗（{base_label(wsrv_base)}）─ {short_url(wsrv_base)}")
+            _append(failures, {
+                    "url": wsrv_base,
+                    "article": article or "(未知標題)",
+                    "category": category or "",
+                    "reason": f"固定質素 HEAD 失敗（{base_label(wsrv_base)}）",
+                    "error": f"{type(last_err).__name__}: {last_err}" if response is None else f"HTTP {response.status_code}",
+                })
+            return None
+        cl = _safe_int(response.headers.get("content-length", 0))
+        up = _safe_int(response.headers.get("x-upstream-response-length", 0))
+        return (url_fixed, fixed_q, up or cl, cl)
 
     while True:
         url_with_q = modify_image_url(wsrv_base, q)
@@ -479,11 +505,11 @@ async def _optimize_with_base(client, wsrv_base, article="", category="", failur
     return chosen_imgUrl, chosen_q, original_size, final_size
 
 
-async def optimize_image_quality(client, wsrv_base, article="", category="", records=None, failures=None, attempts=3, lock=None):
+async def optimize_image_quality(client, wsrv_base, article="", category="", records=None, failures=None, attempts=3, lock=None, width=800, fixed_q=None):
     # 優化圖片品質：由 q=75 開始，每輪 -5 直至 q=1，確保最終圖片細過 MAX_IMAGE_BYTES（100 KB）
     # 三級候選鏈：wsrv 直連失敗（failed / timed out / refused / denied）→ wsrv+DDG 組合 →
     # wsrv+i3.wp.com 組合（wp.com 只收無參數圖片，candidate_wsrv_bases 已自動剝走 query）
-    bases = candidate_wsrv_bases(wsrv_base)
+    bases = candidate_wsrv_bases(wsrv_base, width)
     chosen_imgUrl = None
     chosen_q = 1
     original_size = 0
@@ -508,6 +534,7 @@ async def optimize_image_quality(client, wsrv_base, article="", category="", rec
             failures=failures if last else None,
             attempts=attempts,
             lock=lock,
+            fixed_q=fixed_q,
         )
         if result is not None:
             chosen_imgUrl, chosen_q, original_size, final_size = result

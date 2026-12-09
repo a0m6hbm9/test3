@@ -93,6 +93,8 @@ FETCH_FULLTEXT = False
 LOAD_ARTICLE_PAGE = True
 OUTPUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'hkcitycreation' + ".xml")
 OUTPUT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'hkcitycreation' + ".md")
+OUTPUT_HD_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'hkcitycreation' + "_hd.xml")
+OUTPUT_MD_HD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "feeds", 'hkcitycreation' + "_hd.md")
 LOG_FILE = os.environ.get("LOG_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'hkcitycreation' + ".log"))
 HTTP_CACHE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'hkcitycreation' + ".httpcache")
 STATE_DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", 'hkcitycreation' + ".state.sqlite3")
@@ -606,7 +608,17 @@ async def process_item(client, item):
         promoted = clean_article_html('hkcitycreation', item["summary"])
         if len(promoted) > len(item["content_html"] or ""):
             item["content_html"] = promoted
+    orig_content = item["content_html"]
     await optimize_item_images(client, item)
+    sd_content = item["content_html"]
+    if NO_IMAGES or "<img" not in (orig_content or ""):
+        item["content_hd"] = sd_content
+    else:
+        # 高清版：由原圖重新以固定 w=1200、q=75 處理；單張失敗就用返省流版張圖
+        item["content_html"] = orig_content
+        await optimize_item_images(client, item, width=1200, fixed_q=75, record_stats=False)
+        item["content_hd"] = _merge_hd_fallback(item["content_html"], sd_content)
+        item["content_html"] = sd_content
 
 
 def _image_identity(src):
@@ -614,7 +626,23 @@ def _image_identity(src):
     return (parts.netloc.lower().removeprefix("www."), parts.path)
 
 
-async def optimize_item_images(client, item):
+def _merge_hd_fallback(hd_html, sd_html):
+    # 高清版個別圖失敗（仲係原圖 URL）就用返省流版張圖；兩邊圖順序一致（同一批原圖、同一去重）
+    if not hd_html or not sd_html:
+        return hd_html
+    hd_soup = BeautifulSoup(hd_html, "lxml")
+    sd_soup = BeautifulSoup(sd_html, "lxml")
+    hd_imgs = [t for t in hd_soup.find_all("img") if (t.get("src") or "").startswith("http")]
+    sd_imgs = [t for t in sd_soup.find_all("img") if (t.get("src") or "").startswith("http")]
+    for hd_img, sd_img in zip(hd_imgs, sd_imgs):
+        hd_src = hd_img.get("src") or ""
+        sd_src = sd_img.get("src") or ""
+        if hd_src != sd_src and "wsrv.nl" not in hd_src and "weserv" not in hd_src and ("wsrv.nl" in sd_src or "weserv" in sd_src):
+            hd_img["src"] = sd_src
+    return str(hd_soup)
+
+
+async def optimize_item_images(client, item, width=800, fixed_q=None, record_stats=True):
     body = item["content_html"]
     if not body:
         return
@@ -635,20 +663,24 @@ async def optimize_item_images(client, item):
             original = normalize_original_url(src)
             chosen = await optimize_image_quality(
                 client,
-                wsrv_base_url(original),
+                wsrv_base_url(original, width),
                 article=item["title"][:60],
-                records=IMAGE_RECORDS,
+                records=IMAGE_RECORDS if record_stats else None,
                 failures=None,
                 lock=stats_lock,
+                width=width,
+                fixed_q=fixed_q,
             )
             if chosen is None:
                 chosen = await optimize_image_quality(
                     client,
-                    wsrv_base_url_raw(original),
+                    wsrv_base_url_raw(original, width),
                     article=item["title"][:60],
-                    records=IMAGE_RECORDS,
-                    failures=IMAGE_FAILURES,
+                    records=IMAGE_RECORDS if record_stats else None,
+                    failures=IMAGE_FAILURES if record_stats else None,
                     lock=stats_lock,
+                    width=width,
+                    fixed_q=fixed_q,
                 )
                 if chosen is None:
                     # 代理候選全部失敗：直接 HEAD 原圖，只有明確 404（原圖已下線）
@@ -669,16 +701,19 @@ async def optimize_item_images(client, item):
         with stats_lock:
             if dead:
                 img.decompose()
-                COUNTERS["dead_dropped"] = COUNTERS.get("dead_dropped", 0) + 1
+                if record_stats:
+                    COUNTERS["dead_dropped"] = COUNTERS.get("dead_dropped", 0) + 1
             elif chosen:
                 img["src"] = chosen
                 img["loading"] = "lazy"
-                COUNTERS["changed"] += 1
+                if record_stats:
+                    COUNTERS["changed"] += 1
             if not dead:
                 for attr in ("srcset", "sizes"):
                     if img.attrs and attr in img.attrs:
                         del img.attrs[attr]
-            COUNTERS["total"] += 1
+            if record_stats:
+                COUNTERS["total"] += 1
 
     for img in soup.find_all("img"):
         src = (img.get("src") or img.get("data-src") or "").strip()
@@ -775,7 +810,7 @@ def _latest_pub(items):
     return max(stamps) if stamps else datetime.now(timezone.utc)
 
 
-def build_feed(items):
+def build_feed(items, hd=False):
     fg = FeedGenerator()
     fg.id(SOURCE_URL)
     fg.title(SOURCE)
@@ -793,7 +828,7 @@ def build_feed(items):
             fe.updated(it["published"])
         if it["author"]:
             fe.author({"name": it["author"]})
-        body = it["content_html"]
+        body = it.get("content_hd") if hd and it.get("content_hd") is not None else it["content_html"]
         if len(body) < 100 and it["summary"]:
             body = "<p>" + it["summary"] + "</p>"
         if not body:
@@ -804,7 +839,7 @@ def build_feed(items):
     return fg
 
 
-def build_markdown(items):
+def build_markdown(items, hd=False):
     lines = []
     for idx, it in enumerate(items):
         if idx:
@@ -819,7 +854,7 @@ def build_markdown(items):
         if meta:
             lines.append("")
             lines.append("*" + "｜".join(meta) + "*")
-        body = it["content_html"]
+        body = it.get("content_hd") if hd and it.get("content_hd") is not None else it["content_html"]
         if len(body) < 100 and it["summary"]:
             body = "<p>" + it["summary"] + "</p>"
         if body:
@@ -1077,9 +1112,17 @@ def main():
         atomic_write(OUTPUT_FILE, xml_text)
         size = os.path.getsize(OUTPUT_FILE)
         atomic_write(OUTPUT_MD, build_markdown(items))
+        fg_hd = build_feed(list(reversed(items)), hd=True)
+        xml_hd = fg_hd.rss_str(pretty=True).decode("utf-8")
+        xml_hd = unescape_feed_xml(xml_hd)
+        xml_hd = chr(10).join(line for line in xml_hd.splitlines() if "<lastBuildDate>" not in line and "<docs>" not in line)
+        atomic_write(OUTPUT_HD_FILE, xml_hd)
+        atomic_write(OUTPUT_MD_HD, build_markdown(items, hd=True))
         elapsed = (datetime.now() - started).total_seconds()
         log("💾", f"已寫入 {OUTPUT_FILE}（{size} bytes）")
         log("💾", f"已寫入 {OUTPUT_MD}（{os.path.getsize(OUTPUT_MD)} bytes）")
+        log("💾", f"已寫入 {OUTPUT_HD_FILE}（{os.path.getsize(OUTPUT_HD_FILE)} bytes）")
+        log("💾", f"已寫入 {OUTPUT_MD_HD}（{os.path.getsize(OUTPUT_MD_HD)} bytes）")
         print_image_stats(IMAGE_RECORDS, IMAGE_FAILURES)
         failed_links = {f.get("url") for f in IMAGE_FAILURES}
         done_items = [it for it in items if it["link"] not in failed_links]

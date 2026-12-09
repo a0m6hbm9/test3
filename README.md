@@ -84,6 +84,10 @@ Use the raw XML URL directly in your RSS reader, for example:
 https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness.xml
 ```
 
+高清版（固定 `w=1200`、`q=75`，檔案較大）：將 slug 加上 `_hd`，例如 `https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness_hd.xml`（Markdown 版同理改 `.md`）。上方表格連結為省流版（預設）。
+
+HD version (fixed `w=1200`, `q=75`; larger files): append `_hd` to the slug, e.g. `https://raw.githubusercontent.com/a0m6hbm9/test3/main/feeds/thewitness_hd.xml` (same for `.md`). Table links above are the 省流 (data-saver) default.
+
 ## 來源與授權 · Sources and licenses
 
 | 腳本 | 媒體 | 地區 | 授權 | 抓取模式 |
@@ -184,6 +188,8 @@ Each script is fully asynchronous (httpx over HTTP/2 with multiplexing + asyncio
 - Every image is then served via wsrv.nl with proportional scaling only (`w=800`, no height, no cropping) + `trim=1` (trims pure black/white borders without changing image meaning) + `output=webp`; quality steps down from q=75 by 5 to q=1 so each image stays ≤100 KB.
 - wsrv 拿不到原圖（被來源／CDN 阻擋、404 等）時自動走三級後備：wsrv 直連 → wsrv＋DuckDuckGo 圖片代理 → wsrv＋i3.wp.com（只收沒有 query 參數的 URL，參數會先剝走）；三級全敗再直接 HEAD 原圖，只有明確 404 才剔除該圖，403／連不上會保留原圖連結（可能只是針對機房 IP 不友善）。
 - When wsrv.nl cannot fetch the original (blocked by the site/CDN, 404, etc.), a three-level fallback runs automatically: wsrv direct → wsrv + DuckDuckGo image proxy → wsrv + i3.wp.com (accepts parameter-free URLs only; parameters are stripped first). If all three fail, the original is HEAD-checked directly and dropped only on an explicit 404; 403/unreachable keeps the original link (possibly just datacenter-IP hostility).
+- 高清版（`_hd`）使用同一套剝 transform 與三級後備鏈，僅改為固定 `w=1200`、`q=75`（不走階梯、不卡 100 KB）；單張高清圖失敗時自動改用省流版同位置的圖片。
+- The HD (`_hd`) edition uses the same transform stripping and three-level fallback chain, only with fixed `w=1200` and `q=75` (no quality ladder, no 100 KB cap); any image that fails at HD quality automatically falls back to the data-saver version's image at the same position.
 
 ## 架構 · Architecture (modular)
 
