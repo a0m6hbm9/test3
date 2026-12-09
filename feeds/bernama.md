@@ -1,3 +1,45 @@
+## 陆兆福重返交通部长岗位·工作聚焦东铁及柔新捷运
+
+*BERNAMA*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186&q=75)
+
+（布城9日马新社讯）交通部长陆兆福今日重返岗位，首要任务是推动国家交通发展议程，包括确保东海岸铁路计划（ECRL）及柔新捷运系统（RTS Link）顺利运作。
+
+他今早出席由首相拿督斯里安华在布城首相署主持的内阁会议后，于中午1时30分抵达交通部。
+
+他在记者会上说，他重返岗位是遵照国家元首苏丹依布拉欣的谕令，重新履行昌明政府部长职务。
+
+“我们目前的首要任务，当然是确保东铁服务能够尽可能顺利地展开。
+
+“此外，我们也希望确保柔新捷运项目顺利推进，这两项工程是交通部的首要重点。”
+
+谈及东铁路将于本周末启用，陆兆福说，启用仪式将由首相与中国政府代表共同主持。
+
+他说，他也关注国家基建公司及马来亚铁道公司的列车服务中断问题。
+
+针对部分人士批评他决定重返岗位，陆兆福说，这些批评在政治上是常态。
+
+“假设民主行动党中委会决定让我坚持原本辞职的立场，我们知道届时也会出现批评，也会引发各种争议，并被某些人士大肆炒作。
+
+“他们可能会指我们违抗元首、不尊重元首等。因此，在这种情况下，我们知道无论作出什么决定，都会面对批评，但我们选择尊重国家元首的建议和劝告。”
+
+此前，行动党中委会议决，该党秘书长陆兆福应重返交通部长岗位履职，并将部长薪金及津贴捐作教育用途。
+
+这项决定是在国家元首苏丹依布拉欣于12月2日谕令陆兆福重新履行交通部长职务后作出。
+
+陆兆福于今年9月28日向首相辞呈，并于11月10日宣布辞职即日起生效，以配合该党对吉隆坡高庭批准前首相拿督斯里纳吉居家服刑所采取的立场。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
+
+> 原文出處：[陆兆福重返交通部长岗位·工作聚焦东铁及柔新捷运](https://bernama.com/man/news.php?id=2645857)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
 ## 张念群：数码平台须12至16小时删有害内容
 
 *BERNAMA*
@@ -30,11 +72,11 @@
 
 “有10宗案件已被提控上庭，其中6宗被判处罚款，总额为1万9500令吉，另有4宗仍在司法程序中。此外，7宗案件接获总额75万5000令吉的罚单通知，另发出17封警告信。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[张念群：数码平台须12至16小时删有害内容](https://bernama.com/man/news.php?id=2645778)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -68,11 +110,11 @@
 
 教育部也强调，将确保有效落实后续行动，并保护相关人士免受任何报复，以维护学生对教育部投诉管理系统的信心。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[明年增聘400教师助理·派驻小学减轻教师负担](https://bernama.com/man/news.php?id=2645761)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -102,67 +144,13 @@
 
 根据报道，全国警察总长丹斯里莫哈末卡立指出，警方将保持高度警惕，随时追踪、评估及应对任何可能威胁国家安全、主权和利益的活动。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[以公民在边境落脚存隐忧 · 安华：泰国保证加强监督](https://bernama.com/man/news.php?id=2645560)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 马泰放眼年底前解决3项课题 · 安华：通过对话促进泰南和平
-
-*BERNAMA*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4b04a949757467cbb53b5adc84a75ea6b17b64d61674&q=75)
-
-（曼谷8日马新社讯）马来西亚与泰国同意加强边境安全、经济发展及互联互通合作，放眼在今年底前解决数项悬而未决的课题，并推进各项重点计划。
-
-首相拿督斯里安华指出，两国将加强情报共享及联合行动，以应对走私、贩毒及网络诈骗等安全挑战。
-
-他也重申，马来西亚致力通过对话支持泰南和平进程，并强调两国拥有共同目标，即确保该区域实现持久和平。
-
-“我们必须确保泰南通过对话实现和平，我们将协助推动这一进程。”
-
-他今日在泰国政府大楼与泰国首相阿努廷举行联合记者会时，这么说。
-
-较早前，安华与阿努廷见证两国外交部长交换照会仪式，内容涉及修订马泰国际边境单一围栏建设与维护职权范围，该围栏将设在马来西亚吉打州黑木山及泰国沙道一带。
-
-安华指出，他与阿努廷的讨论也涵盖基础设施及互联互通计划，包括素叻他尼至巴东勿刹，以及哥乐河至兰斗班让路线，同时探讨联合发展倡议，以促进跨境人员往来及民间交流。
-
-他说，此次访问对解决数项迫切的双边课题至关重要，包括边境课题、拟议的桥梁计划，以及打击走私和贩毒活动。
-
-“我们有太多迫切课题必须在今年底前解决，包括这些边境定居点、桥梁计划，以及走私和毒品问题。”
-
-在经济合作方面，安华指出，双边贸易额在今年首9个月增长30%，反映两国致力扩大贸易与投资的坚定承诺。
-
-他也提及马来西亚国家石油公司（Petronas）与泰国能源领域的合作进展，并形容这项合作是邻国在国际舞台上携手合作的典范。
-
-其他讨论领域包括农业、粮食安全、渔业及投资机会，其中包括泰国公司参与马来西亚大型建筑工程。
-
-安华也欢迎双方加强金融结算及跨境数码支付合作，尤其是使用本地货币结算，以降低面对外部金融压力的风险。
-
-另一方面，阿努廷感谢马来西亚在和平对话进程中担任调解方，并表明泰国同意加强情报共享及协调边境巡逻行动。
-
-“我们期待明年签署国防领域合作谅解备忘录，并加强打击网络诈骗的执法合作。”
-
-阿努廷指出，泰国内阁也已批准素叻他尼至巴东勿刹双轨铁路计划，这将加强与马来西亚的铁路连接。
-
-“我们希望将货运服务连接至玻璃市内陆港，使巴东勿刹成为区域铁路货运枢纽。”
-
-阿努廷说，他与安华也讨论延长巴东勿刹及旺柏拉占-旺吉辇边境检查站的运作时间，以促进当地经济发展。
-
-他说，泰国明年将主办首届交通合作联合部长级委员会会议，以敲定跨境交通互联互通蓝图。
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
-
-> 原文出處：[马泰放眼年底前解决3项课题 · 安华：通过对话促进泰南和平](https://bernama.com/man/news.php?id=2645449)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -198,11 +186,11 @@
 
 该跨境铁路服务专为每个方向每小时运载最多1万名乘客而设计，两站之间的车程约为5分钟。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium&q=75)
 
 > 原文出處：[柔警方获增设107职位·加强柔新捷运安全部署](https://bernama.com/man/news.php?id=2645834)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -240,11 +228,11 @@
 
 通讯部说，政府将继续扩大推广数码教育和素养的工作，尤其是对乡区及内陆地区人民，以提升他们鉴定假新闻、避免成为数码诈骗受害者，以及安全和负责任地上网的能力。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[通讯部：自2022年逾41万诈骗内容遭下架](https://bernama.com/man/news.php?id=2645784)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -286,11 +274,11 @@
 
 “因此，已讨论过的多项标准或层面，包括年龄分级、年龄保障、默认安全设置及家长监控，我们将尽快提呈或敲定所有讨论。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[通讯委会仍研究线上游戏风险 · 张念群：无意设特别执照要求](https://bernama.com/man/news.php?id=2645766)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -328,11 +316,11 @@
 
 该部强调，创作自由必须与保护用户，以及维护社会价值观和道德规范的责任相辅相成。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[通讯部：讥讽标签未能免责 · 散播诽谤内容可受法律对付](https://bernama.com/man/news.php?id=2645745)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -360,15 +348,15 @@
 
 RelatedNews Recommended
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+陆兆福重返交通部长岗位·工作聚焦东铁及柔新捷运
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
 
 J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-柔警方获增设107职位·加强柔新捷运安全部署
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[重新安排明年开学日期·法丽娜促家长提早规划](https://bernama.com/man/news.php?id=2645704)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -412,11 +400,11 @@ J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
 “我不要说我们已成功。这场战争仍在持续中，我保证我们将在明年采取更积极的行动。”
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[11个有组织犯罪集团遭瓦解 · 警方援引SOSMA逮捕143人](https://bernama.com/man/news.php?id=2645563)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -448,11 +436,11 @@ J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
 罗芝雅随后与高层管理人员进行会谈，并听取部门简介汇报。她也将礼貌拜会通讯部长拿督斯里法米，并于今午出席内阁会议后会议。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[罗芝雅即日起任通讯部秘书长](https://bernama.com/man/news.php?id=2645698)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -482,15 +470,15 @@ J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
 RelatedNews Recommended
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+陆兆福重返交通部长岗位·工作聚焦东铁及柔新捷运
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
 
 J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-柔警方获增设107职位·加强柔新捷运安全部署
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[变电站火灾9分钟内处理 · 安华赞扬国能应急效率](https://bernama.com/man/news.php?id=2645573)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -528,11 +516,11 @@ J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
 他说，马来西亚对人口贩运罪行坚持零容忍政策，包括严厉对付任何滥用职权或辜负人民信任的公务员。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[避免误将人贩受害者当“人蛇” · 7执法机构3000人加强识别力](https://bernama.com/man/news.php?id=2645498)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -564,11 +552,11 @@ J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
 两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信](https://bernama.com/man/news.php?id=2645350)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -614,11 +602,11 @@ J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
 他希望双方通过分享专业知识及经验，能够加强两国应对安全挑战的能力，同时提高灾害管理方面的应急准备。
 
-![圖片](https://web14.bernama.com/storage/photos/513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
 
 > 原文出處：[卡塔尔投资局有意拓展在马投资·扎希：加强安全及灾害管理合作](https://bernama.com/man/news.php?id=2645249)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -656,13 +644,43 @@ J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
 卡塔尔是大马在西亚的主要战略伙伴之一，两国去年的双边贸易额达33亿7000万令吉（7亿9000万美元）。
 
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
+
+> 原文出處：[扎希：大马愿与格鲁吉亚分享清真认证专业](https://bernama.com/man/news.php?id=2645057)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+
+
+---
+## 2022至今年9月制造业创逾33万工作
+
+*BERNAMA*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40&q=75)
+
+（吉隆坡9日马新社讯）在2022年至今年9月期间，于投资、贸易及工业部和大马投资发展局（MIDA）监管下的制造业项目，一共创造33万9741个就业机会。
+
+投贸部副部长沈志勤说，其中13万6676个就业机会或40.2%涉及管理、专业、工程、监督及熟练技能组别。
+
+他指出，其余13万5013个就业机会或39.7%，属于器械操作员及装配工组别；5万1174个就业机会或15.1%涉及一般工人；另有1万6878个就业机会或5%涵盖销售员、文职人员及其他职业组别。
+
+他说：“在薪金方面，多达1万8487个就业机会提供超过1万令吉的收入，其中大部分员工属于管理、技术及监督组别。
+
+“此外，一共有4万4876个就业机会的薪金介于5000至1万令吉，另有7万4541个就业机会提供3000至5000令吉的薪金。”
+
+他今天在上议院总结2027年供应法案辩论时，这么说。
+
+有鉴于此，沈志勤说，该数据显示我国人民的就业机会增加，尤其是在就业质量及薪金有所提升。
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
+
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
-
-> 原文出處：[扎希：大马愿与格鲁吉亚分享清真认证专业](https://bernama.com/man/news.php?id=2645057)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
+> 原文出處：[2022至今年9月制造业创逾33万工作](https://bernama.com/man/news.php?id=2645864)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -698,59 +716,13 @@ J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%
 
 “许多制造业公司也面对同样的问题，他们无法达到相关要求。”
 
-![圖片](https://web14.bernama.com/storage/photos/513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
 
 > 原文出處：[扎富睿：英伟达晶片许可短期不影响大马](https://bernama.com/man/news.php?id=2645833)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
-
-
----
-## 首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工【视频】
-
-*BERNAMA*
-
-首10月贸易额提前超越2027目标 · 马泰�
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6518e93fd91342c3de7d1e84afacaa086b17bf6902903&q=75)
-
-（曼谷8日马新社讯）首相拿督斯里安华指出，今年首10个月，马来西亚与泰国的双边贸易额增长29.8%，达1273亿令吉，提前超越原定于2027年实现的目标。
-
-他说，这项令人鼓舞的发展反映两国经济关系保持正面势头，同时也体现双方在基础设施、互联互通及能源合作等项目取得的进展。
-
-他今日与泰国首相阿努廷举行双边会谈后在联合记者会上，这么说。此次会谈旨在评估今年7月在布城会晤达成共识后，各项合作的落实进展。
-
-他说，兰斗班让至哥乐河第二座友谊大桥项目也取得进展，预计明年3月动工，同时双方也致力于重启跨境铁路路线及加强能源领域合作。
-
-“两国也强调加强边境安全、解决水灾问题、促进人民往来、扩大农产品及渔业产品的市场准入，以及探索清真产业的潜力。”
-
-谈及区域和平方面，安华表示，他欢迎泰南和平进程取得的正面进展，同时强调马来西亚将继续支持泰国与柬埔寨之间的和平努力，以及推动缅甸的和平解决方案。
-
-“我们的决心是确保每项承诺能转化为人民切实感受到的成果，尤其是两国边境居民。”
-
-此外，安华也感谢阿努廷在此次访问期间设宴款待马来西亚代表团。
-
-他在午宴上简短致词时形容马泰的关系就如密友，不仅在政府层面建立稳固关系，也在两国人民之间扎根。
-
-他说，两国关系超越外交界限，也有着历史记载的家族渊源，包括马来西亚国父已故东姑阿都拉曼的母亲仄曼查拉拉出身泰裔家庭。
-
-安华也形容阿努廷是老朋友，在他顺境或逆境时始终相伴，并表示这些温馨时刻将成为两位领导人心中珍贵的回忆。
-
-另一方面，阿努廷也形容安华是其导师，并感谢马来西亚在和平对话中发挥斡旋作用，协助减少暴力，并营造有利环境，以实现该国持久和平。
-
-他说，减少暴力及营造有利氛围，对于确保实现持久和平的进程能够持续推进依然至关重要。
-
-2025年，泰国是马来西亚全球第六大贸易伙伴，也是东盟国家中第二大贸易伙伴，双边贸易总额达1185亿7000万令吉（277亿3000万美元）。
-
-![圖片](https://web14.bernama.com/storage/photos/513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-> 原文出處：[首10月贸易额提前超越2027目标 · 马泰第二座友谊大桥明年3月动工【视频】](https://bernama.com/man/news.php?id=2645465)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
 
 ---
@@ -788,11 +760,11 @@ Amazon Leo 是 Amazon 的低地球轨道卫星网络。其使命是为现有网�
 
 本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/72d9b084-f23c-483e-a34c-2eb208d754f2
 
-![圖片](https://web14.bernama.com/storage/photos/513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
 
 > 原文出處：[SPACE42 与 Amazon Leo 在阿联酋推出低地球轨道宽带服务](https://bernama.com/man/news.php?id=2645497)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -838,11 +810,11 @@ Gartner 于 2026 年 10 月警告称：“攻击者往往会在环境中潜伏�
 
 研究结果进一步表明，行业正日益将重心转向身份韧性：安全负责人不仅要检测威胁，还必须持续了解身份风险暴露情况、遏制安全失陷，并在预防措施失效时恢复可信的业务运行。
 
-![圖片](https://web14.bernama.com/storage/photos/513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
 
 > 原文出處：[Quest Software 推动新一代身份安全发展，65% 的企业认为非人类身份是最大威胁](https://bernama.com/man/news.php?id=2645487)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -886,11 +858,11 @@ J&T Express 马来西亚首席执行员刘伟盛在开幕仪式上表示，该�
 
 J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持续加强全国物流基础设施的一部分，未来将继续配合国内电子商务市场的发展，提升物流服务能力。
 
-![圖片](https://web14.bernama.com/storage/photos/513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d-medium&q=75)
 
 > 原文出處：[J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%](https://bernama.com/man/news.php?id=2645836)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有
 
@@ -930,10 +902,10 @@ J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持�
 
 本次活动也见证由ChildESG™创办人叶秀菡发起、VIP Media Group开发的大马数码平台ChildESG™首次试点应用，旨在通过人工智能及数码科技连接家庭、学校、企业、政府机构及民间组织，让社会贡献能够被记录、追踪及衡量。
 
-![圖片](https://web14.bernama.com/storage/photos/513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40-medium&q=75)
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F513d38202d328e77645f26fe8a8d64eb6b19068cf0186-medium&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4beec222c9f1c6131192d5545b5a7ad6b190121bf3e7-medium&q=75)
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03-medium&q=75)
 
 > 原文出處：[青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根](https://bernama.com/man/news.php?id=2645532)｜授權：版權屬馬來西亞國家新聞社（BERNAMA）所有

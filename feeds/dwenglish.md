@@ -1,3 +1,13 @@
+## Germany: Merz faces questions after Ulrich Siegmund's victory
+
+*2026-12-09*
+
+Chancellor Friedrich Merz is set to address questions from lawmakers as AfD's Ulrich Siegmund settles into his seat as premier of Saxony-Anhalt. Follow DW for more.
+
+> 原文出處：[Germany: Merz faces questions after Ulrich Siegmund's victory](https://www.dw.com/en/germany-merz-faces-questions-after-ulrich-siegmund-s-victory/live-80174550?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## India news: Cyclone Kaani likely to intensify
 
 *2026-12-09*
@@ -895,16 +905,6 @@ An EU leaders summit on the bloc's seven-year budget fell apart amid divisions o
 A major addition to Europe's cultural scene: Kanal-Centre Pompidou, the new contemporary art museum in a former Citroen factory complex, is celebrating its opening with a free, nonstop weekend program.
 
 > 原文出處：[Kanal-Centre Pompidou, Brussels' most anticipated new art museum, opens its doors](https://www.dw.com/en/kanal-centre-pompidou-brussels-most-anticipated-new-art-museum-opens-its-doors/a-80001444?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong
-
-*2026-11-27*
-
-The tiny Vallarta mud turtle was only discovered in 2018. It's critically endangered with around 300 thought to live in the wild. Almost one tenth of that number were stashed in a traveler's luggage, bound in duct tape.
-
-> 原文出處：[Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong](https://www.dw.com/en/dutch-authorities-seize-26-critically-endangered-turtles-from-luggage-of-passenger-bound-for-hong-kong/a-80077824?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

@@ -1,3 +1,37 @@
+## 义顺环路交通事故 39岁男司机涉酒驾被捕
+
+*2026-12-09*
+
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fyishun_accident_.jpeg%3Fitok%3DBfl_gNeG&q=75)
+
+义顺环路星期一（7日）晚间发生一起交通事故。一辆轿车疑似撞上道路中央的分界堤，导致车头严重损毁。（图：Telegram/SGRoad Blocks/Traffic News）
+
+义顺环路一带星期一（7日）晚间发生一起交通事故。一辆轿车疑似撞上道路中央的分界堤，导致车头严重损毁。
+
+民防部队答复《8视界新闻网》询问时表示，救援人员赶到现场后，将一人送往邱德拔医院。
+
+警方受询时则表示，这起交通事故涉及两辆轿车。一名39岁的男性司机因涉嫌酒后驾驶已被逮捕。警方调查仍在进行中。
+
+Nee Soon Ring Road accident: 39-year-old driver arrested for suspected drink-driving
+
+A traffic accident occurred in the Nee Soon Ring Road area on Monday (Jul 7) evening. A car is believed to have crashed into the road divider, leaving its front badly damaged. Responding to queries from 8World News, the SCDF said one person was taken to Khoo Teck Puat Hospital after rescue personnel arrived at the scene. The police, meanwhile, said the accident involved two cars. A 39-year-old male driver was arrested for suspected drink-driving. Investigations are ongoing.
+
+义顺环路星期一（7日）晚间发生一起交通事故。一辆轿车疑似撞上道路中央的分界堤，导致车头严重损毁。一名39岁的男性司机因涉嫌酒后驾驶被捕。
+
+Telegram群组SGRoad Blocks/Traffic News流传的现场照片显示，一辆银色轿车停在中央分界堤旁，车头凹陷，前保险杠部分脱落，附近分界堤的部分栏杆也已损坏。
+
+民防部队答复《8视界新闻网》询问时表示，7日晚间9点35分左右接获通报，指义顺环路发生一起交通事故。
+
+民防部队人员赶到现场后，将一人送往邱德拔医院。
+
+警方受询时也证实接获通报。事故发生在义顺环路往义顺2道方向的路段，共涉及两辆轿车。
+
+警方表示，一名39岁的男性轿车司机涉嫌酒后驾驶已被逮捕。
+
+> 原文出處：[义顺环路交通事故 39岁男司机涉酒驾被捕](https://www.8world.com/singapore/yishun-ring-road-car-accident-3365231)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+
+
+---
 ## BTS演唱会部分门票作废重售 专家：二手渠道购票存在风险
 
 *2026-12-09*
@@ -360,35 +394,39 @@ Shamil Zainuddin认为，这项措施意义重大，有助协会了解个别司�
 
 
 ---
-## 四青年疑企图偷摩托车现金卡 遭居民喝止后逃离
+## 伊朗宣布今天为公共假日 以节省燃料遏制流感传播
 
-*2026-12-08*
+*2026-12-09*
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fcashcard_suspected_theft_hero_image.jpg%3Fitok%3Derr78vYW&q=75)
+![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-11-20t111157z_1982061155_rc2kroa0z8yc_rtrmadp_3_iran-crisis.jpg%3Fitok%3D8SEMrmlS&q=75)
 
-四名青年被怀疑企图偷取摩托车智能行车器里的现金卡。（图：辛格）
+伊朗因战事持续导致燃料供应紧张，政府宣布全国政府机关和公共机构今天关闭一天，以节省燃料及遏制流感传播，预计影响数千万人。
 
-四名青年在金文泰一个露天停车场徘徊，被居民怀疑企图偷取摩托车智能行车器（OBU）里的现金卡。他们遭喝止后便立即逃离现场。
+伊朗长期受到国际制裁，加上战事持续，天然气供应短缺。当局强调，必须控制天然气用量，避免严冬期间供应长时间中断。
 
-这起事件发生在星期一（7日）傍晚6点30分到40分之间，地点是金文泰西2街第711座至第713座组屋的露天停车场。
+此外，伊朗11月和12月的流感病例激增，当局早前已下令全国数十所学校停课数天，以遏制疫情蔓延。
 
-48岁的居民辛格（Singh）在社交媒体Instagram上传相关视频，提醒附近居民多加留意。
+Iran declares one-day public holiday to save fuel, curb flu spread
 
-辛格接受《8视界新闻网》访问时说，妻子当时发现几名青年在他的摩托车旁徘徊，于是叫他查看。
+Iran has ordered government offices and public institutions nationwide to close on Dec 9 to conserve fuel amid shortages caused by international sanctions and the ongoing war. The move is expected to affect tens of millions of people.
 
-“我起初以为这些青年只是在欣赏我的摩托车，直到看见他们骑着脚踏车到其他摩托车旁，其中一人还打开其他摩托车的智能行车器。我当下就知道他们想干什么，于是大声喝止，他们马上就逃走了。”
+The government said the closure would also help curb the spread of flu, following a surge in cases in November and December. Dozens of schools had earlier been ordered to close for several days.
 
-由于辛格怀疑这群青年企图偷取智能行车器里面的现金卡，所以报警处理。他透露，警方已确认其中两人的身份。
+Authorities stressed the need to control natural gas consumption, particularly in northern Iran, to prevent prolonged supply disruptions during winter.
 
-他指出，由于一些摩托车的智能行车器没有上锁，现金卡遭窃的情况并不罕见。
+伊朗因战事持续，燃料供应日益紧张，政府下令全国政府机关和公共机构今天（9日）关闭一天，以节省燃料。
 
-他提醒摩托车骑士，停车后记得取出现金卡，并锁好车把和储物箱。
+《英国广播公司BBC》报道，伊朗政府发言人穆哈杰拉尼在记者会上宣布，将今天列为公共假日，除了节省燃料，也有助于遏制流感传播。
 
-他也呼吁公众提高警惕，不要因为新加坡的治安良好，就忽视自身和财物的安全。
+伊朗的流感病例在11月和12月激增，政府早前已下令全国数十所学校停课数天，以遏制疫情蔓延。
 
-警方回复《8视界新闻网》询问时证实，接到报案，调查正在进行中。
+伊朗多年来受到国际制裁，加上战事持续，导致天然气供应短缺。
 
-> 原文出處：[四青年疑企图偷摩托车现金卡 遭居民喝止后逃离](https://www.8world.com/singapore/teenagers-suspected-of-stealing-obu-cash-cards-from-motorbikes-3363491)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
+穆哈杰拉尼说，伊朗必须妥善控制天然气用量，尤其是北部地区，以免重演过去严冬期间天然气供应长时间中断的情况。
+
+这次全国政府机关和公共机构关闭一天，预计将影响数千万人。
+
+> 原文出處：[伊朗宣布今天为公共假日 以节省燃料遏制流感传播](https://www.8world.com/world/iran-declares-public-shutdown-over-flu-outbreak-and-gas-shortages-3365226)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---
@@ -677,40 +715,6 @@ After a case in Tokyo in which a Chinese student was suspected of pushing a Japa
 ![东京月台发生命案 女子遭推落轨道身亡](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F1796124619-image.jpg%3Fitok%3DMwvTxPsR&q=75)
 
 > 原文出處：[东京女大学生遭推下铁轨身亡 铁路公司表示加强站台安全](https://www.8world.com/world/jr-japan-enhance-platform-safety-following-fatal-shoving-incident-3364031)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
-
-
----
-## 路透社：GIC将成印度Oyo母公司上市主要锚定投资者之一
-
-*2026-12-09*
-
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-08t173456z_3_lynxmpemb71ez_rtroptp_4_singapore-gic.jpg%3Fitok%3DR1XOdhXs&q=75)
-
-2023年7月13日，新加坡主权财富基金新加坡政府投资公司（GIC）办公室的标志。（图：路透社档案照）
-
-据报道，GIC预计将成为Oyo母公司PRISM首次公开售股的最大锚定投资者之一。
-
-PRISM计划向锚定投资者筹集约150亿7000万印度卢比；GIC、Oyo和印度人寿保险公司未置评。
-
-PRISM定11日公开售股，18日在印度两大交易所挂牌，估值最高25亿美元。
-
-GIC reportedly set to be among key anchor investors in Oyo parent's India listing
-
-GIC is expected to be among the largest anchor investors in Oyo parent PRISM's initial public offering, according to reports. PRISM plans to raise about 15.07 billion Indian rupees from anchor investors. GIC, Oyo and the Life Insurance Corporation of India did not comment. PRISM is set to launch its public offering on Nov 11 and list on India's two main exchanges on Nov 18, at a valuation of up to US$2.5 billion.
-
-据报道，新加坡政府投资公司GIC预计将成为印度经济型连锁酒店Oyo母公司首次公开售股的最大锚定投资者（anchor investor）之一。
-
-这项上市计划已延宕多时。《路透社》引述银行业消息人士的话说，Oyo母公司PRISM计划向锚定投资者筹集150亿7000万印度卢比，约相等于2亿1000多万新元。
-
-Oyo、GIC和另一家潜在锚定投资者印度人寿保险公司，都还没有对报道置评。
-
-PRISM定后天（11日）正式公开售股，为期五天。锚定投资者可从明天（10日）起认购股票。
-
-公司计划通过首次公开售股，总共筹集3亿6千零25万美元，使公司估值最高可达25亿美元，远低于《路透社》早前报道、公司在2021年寻求高达120亿美元的估值。
-
-公司计划下个星期五（18日）在印度国家证券交易所和孟买证券交易所挂牌上市。
-
-> 原文出處：[路透社：GIC将成印度Oyo母公司上市主要锚定投资者之一](https://www.8world.com/world/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-3363986)｜授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 
 
 ---

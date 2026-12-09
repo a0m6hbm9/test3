@@ -18,6 +18,16 @@ Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingd
 
 
 ---
+## Man charged with spying on UK Foreign Office staff
+
+*2026-12-09*
+
+It is alleged he carried out surveillance on Foreign, Commonwealth and Development Office staff.
+
+> 原文出處：[Man charged with spying on UK Foreign Office staff](https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Anthropic restricts new AI models over hacking fears as cyber-security warnings grow
 
 *2026-12-09*
@@ -48,13 +58,13 @@ Under paused plans the current system of county, district and borough councils w
 
 
 ---
-## Iran declares public shutdown over flu outbreak and gas shortages
+## Iran in public shutdown over flu outbreak and gas shortages
 
 *2026-12-09*
 
-Wednesday's shutdown comes ahead of a winter Iran says will be worse because of US attacks on its gas infrastructure.
+This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.
 
-> 原文出處：[Iran declares public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -105,16 +115,6 @@ The National Audit Office says 44,000 students are at institutions that could fo
 The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.
 
 > 原文出處：[Louise Minchin says she had toe amputations after Arctic challenge](https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Burnham to hold cross-party talks on social care ahead of review
-
-*2026-12-09*
-
-It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
-
-> 原文出處：[Burnham to hold cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,13 +178,23 @@ The boy accused of stomping on the victim's neck could walk free long before his
 
 
 ---
-## No protests, but no win - Man Utd continue with baby steps
+## No protests, but no win - Man Utd take precautions after fan unrest
 
 *2026-12-08*
 
-Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.
+Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off.
 
-> 原文出處：[No protests, but no win - Man Utd continue with baby steps](https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[No protests, but no win - Man Utd take precautions after fan unrest](https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Burnham to hold cross-party talks on social care ahead of review
+
+*2026-12-09*
+
+It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.
+
+> 原文出處：[Burnham to hold cross-party talks on social care ahead of review](https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -215,16 +225,6 @@ The 69-year-old was struck as the vehicle went by on Saturday night, police say.
 The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.
 
 > 原文出處：[Ferrari boss says controversial EV was launched in wrong colour](https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Grammy-winning singer James Taylor's Massachusetts home destroyed by fire
-
-*2026-12-08*
-
-The musician was not home at the time of the blaze, according to his representatives.
-
-> 原文出處：[Grammy-winning singer James Taylor's Massachusetts home destroyed by fire](https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,13 +268,13 @@ A school inspector's plans go awry when he is kicked in the head by a donkey and
 
 
 ---
-## No protests, but no win - Man Utd continue with baby steps
+## No protests, but no win - Man Utd take precautions after fan unrest
 
 *2026-12-08*
 
-Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.
+Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off.
 
-> 原文出處：[No protests, but no win - Man Utd continue with baby steps](https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[No protests, but no win - Man Utd take precautions after fan unrest](https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---

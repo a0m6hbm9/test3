@@ -1,40 +1,40 @@
-## Risk of solo policing in remote NT not 'taken seriously', says union
+## Former police officer speaks on stress of solo policing in the remote NT
 
 *2026-12-09｜Courtney Barrett Peters*
 
 A former NT Police officer has joined the NT Police Association in highlighting the dangers of "one-up policing", following a solo female officer finding herself at risk at a remote NT station.
 
-> 原文出處：[Risk of solo policing in remote NT not 'taken seriously', says union](https://www.abc.net.au/news/2026-12-09/nt-call-to-end-remote-solo-policing-after-kintore-incident/107476838)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Former police officer speaks on stress of solo policing in the remote NT](https://www.abc.net.au/news/2026-12-09/nt-call-to-end-remote-solo-policing-after-kintore-incident/107476838)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## New poll shows majority of Tasmanians believe stadium unaffordable
+## Josh Willie 'safe as leader' after stadium cost divide, Labor says
 
 *2026-12-09｜Paddy Manning*
 
 Ahead of the expected signing of the Hobart stadium construction contract by the end of next week, new polling shows that 63 per cent of Tasmanians believe the state cannot afford the build.
 
-> 原文出處：[New poll shows majority of Tasmanians believe stadium unaffordable](https://www.abc.net.au/news/2026-12-09/tasmanians-believe-stadium-unaffordable-polling-shows/107478882)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Josh Willie 'safe as leader' after stadium cost divide, Labor says](https://www.abc.net.au/news/2026-12-09/tasmanians-believe-stadium-unaffordable-polling-shows/107478882)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Breaking: NAB races to restore services after online banking goes down
+## NAB races to restore services after online banking goes down
 
 *2026-12-09｜Emilia Terzon*
 
 NAB customers are reporting difficulty accessing the bank's online banking services.
 
-> 原文出處：[Breaking: NAB races to restore services after online banking goes down](https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[NAB races to restore services after online banking goes down](https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---
-## Breaking: Australian company set to be named as preferred Whyalla steelworks buyer
+## Australian company set to be named as preferred Whyalla steelworks buyer
 
 *2026-12-09*
 
 The future of the Whyalla's steelworks has moved a step closer, with sources telling the ABC the identity of the government's preferred buyer.
 
-> 原文出處：[Breaking: Australian company set to be named as preferred Whyalla steelworks buyer](https://www.abc.net.au/news/2026-12-09/whyalla-steelworks-preferred-buyer-revealed/107447524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+> 原文出處：[Australian company set to be named as preferred Whyalla steelworks buyer](https://www.abc.net.au/news/2026-12-09/whyalla-steelworks-preferred-buyer-revealed/107447524)｜授權：版權屬澳洲廣播公司（ABC）及公眾
 
 
 ---

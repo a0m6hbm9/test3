@@ -1,3 +1,67 @@
+## kingofkigi 18 小時
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+kingofkigi 18 小時
+
+Puma 解釋國民黨紅統化
+
++
+
+②
+
+國民黨在台灣實施直接民選後適應不良,又面臨
+
+《不當黨產條例》,一直以來的黨國利益體系逐漸
+
+鬆動。
+
+2004年連宋敗選後,連戰於2005年大動作訪
+
+中,開啟了兩岸買辦時代。當時主要是紅頂商人
+
+的商業資金對接,後續逐漸擴大至地方黑道、宮
+
+廟,近年更已擴及主要政黨與立法院政治人物,
+
+甚至走向檯面。
+
+選舉與組織發展都需要大量資金。當國民黨原有
+
+的黨國利益體系失靈,小黨又缺乏資源時,就形
+
+成紅統利益體系全面滲透的空間。
+
+而且,在中國開公司所收受的政治性補貼,最後
+
+可能化整為零,轉化為一般商業金流進入台灣。
+
+台灣又缺乏跨境調查權,形成證據斷點,讓這類
+
+資金流向極難被發現。
+
+hsuweihao
+
++
+
+國民黨迅速地進入了紅統化的階段
+
+頻道
+
+> 原文出處：[kingofkigi 18 小時](https://cofacts.tw/article/fznTWaIBEY7yIwhpR3gv)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
+## https://youtube.com/shorts/XMqtTHNPuYs?si=pLdJSsLjIB0uRH2t
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/XMqtTHNPuYs?si=pLdJSsLjIB0uRH2t
+
+> 原文出處：[https://youtube.com/shorts/XMqtTHNPuYs?si=pLdJSsLjIB0uRH2t](https://cofacts.tw/article/38bzngiyc6zkx)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## https://youtu.be/QXgDo6121S0?si=Y4nsJ-tKftc-iJQ7
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*
@@ -1467,23 +1531,3 @@ https://vt.tiktok.com/ZSsKKqdHe/
 不過現在本來就是越來越嚴格是沒錯
 
 > 原文出處：[不過現在本來就是越來越嚴格是沒錯](https://cofacts.tw/article/3894u9h3dnr6w)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 我沒有領這麼多現金出來過、所以不用問我
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-我沒有領這麼多現金出來過、所以不用問我
-
-> 原文出處：[我沒有領這麼多現金出來過、所以不用問我](https://cofacts.tw/article/m6rseizs7x8h)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 警察來了也是這樣說
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-警察來了也是這樣說
-
-> 原文出處：[警察來了也是這樣說](https://cofacts.tw/article/2k3f3awb76oqg)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

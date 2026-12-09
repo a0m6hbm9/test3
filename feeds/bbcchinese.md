@@ -22,7 +22,7 @@
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
@@ -90,8 +90,6 @@
 
 新加坡公司超速國際（Megaspeed）因 Nvidia 與黃仁勳的持續醜聞而被推到風口浪尖上。
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
-
 圖像來源， US Department of Justice
 
 最新法律文件顯示，代表新加坡公司超速國際（Megaspeed）行事的一名高管非法將 Nvidia（輝達／英偉達）電腦芯片（晶片）轉運至中國。
@@ -109,6 +107,8 @@ Nvidia 發言人表示：「我們正與美國政府及執法部門合作，以�
 美國政府律師表示，邵樹偉的公司在文件中被稱為「電子公司1」（Electronic company-1），並與中國軍方有關聯。除了為 Megaspeed 承接業務外，該公司還生產「用於中國雷達及導彈系統的零部件」。
 
 透過邵樹偉及 Megaspeed 被轉運至中國的美國技術，包括由 Nvidia 製造的電腦芯片。由於這些芯片具備處理海量數據的能力，因此幾乎是所有從事人工智慧相關業務的公司所需的重要產品。
+
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 美國政府律師表示，與邵樹偉合作的另外兩名男子，廖益賢（Yih-Shyan "Wally" Liaw）及張瑞滄（Ruei-Tsang "Steven" Chang），均任職於一家生產電腦伺服器的美國公司。
 
@@ -426,7 +426,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 此後，「辣堡」把這些回覆發佈到Instagram，配文三個字「扶貧中」。
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 其後，Threads上有網民開始批評她「高高在上」。她的發言被網友轉發至小紅書，招來了更多的批評。小紅書網友用「mean（刻薄）」來形容辣堡，質問「為什麼時尚行業的人一定要這麼說話」，還有人問「現在不想看辣堡瞧不起誰了，想看辣堡瞧得起誰」，更多人在問「給辣堡去信的同學你還好嗎？」。
 
@@ -492,7 +492,7 @@ NASA戈達德太空飛行中心（Goddard Space Flight Center）羅曼太空望�
 
 ![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75)
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
 
 警方表示，11月25日晚上美東時間約9時30分，梁傑財在粵菜餐館下班後乘搭地鐵回家，期間在布魯克林一列地鐵車廂內遭兩名男童接近。
 
@@ -1030,6 +1030,8 @@ Scalp 導彈及其英國版本「風暴影」此前已由英國和法國提供�
 
 印度砸千億及高端人才拚晶片自主，工廠動工、補貼加碼，卻仍難追上台積電與三星的技術領先，專家表示。
 
+![2026 年 9 月 17 日，在德里舉行的 SEMICON India 2026 會議暨展覽會上，一名參觀者走過塔塔電子展位，該展位展示了一款微處理器晶片。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2F9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg.webp&q=75)
+
 圖像來源， AFP via Getty Images
 
 印度正嘗試少數國家成功做到的事：幾乎從零開始建立半導體產業。
@@ -1049,8 +1051,6 @@ AI人工智慧競賽大幅提升對某些先進晶片的需求，這些晶片為
 圖像來源， AFP via Getty Images
 
 與此同時，印度的晶片製造業因數十年忽視而停滯——直到政府五年前啟動該使命，才帶來快速變化。
-
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
 
 根據券商傑富瑞（Jefferies）近期報告，印度的抱負已從「政策意圖」轉為「執行」。憑藉至少12座製造設施的200億美元投資，以及政府的大額財政補貼，印度已成功讓一座晶片製造廠動工。
 
@@ -1908,8 +1908,6 @@ Meta提供的進一步說明指出，使用者可點擊「最新」來控制留�
 
 案件在香港高等法院審理，由暫委法官祁彥輝（Brian Keith）負責引導「陪審團」。
 
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
-
 死者的前大伯鄺港傑、前家翁鄺球、前夫鄺港智各被控謀殺，以及阻止合法埋葬屍體罪，三人否認謀殺罪、承認阻止合法埋葬屍體罪。
 
 案情指，三人在2023年2月21日在大埔龍尾村一村屋住宅單位謀殺蔡天鳳，並於2月21 日至23日期間，阻止其屍體被合法埋葬。
@@ -2261,8 +2259,6 @@ Christy問女兒：「那你現在在哪裡？」
 這款外貌年輕、與真人等身的人形機器人同時推出女性和男性版本，買家甚至可以自行訂製外觀。
 
 有人擔憂，這款人形機器人以及其他公司推出的類似產品，最終可能取代現實生活中的親密關係。然而，工信部提出的方案（將進行公眾諮詢），旨在規範用於日常及非親密互動的機器人。
-
-![邵樹偉（音譯；左）與廖益賢（右）微笑握手，在一家未具名美國科技公司位於加州的辦公大樓外合照。](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb394%2Flive%2F785bc720-f32b-11f1-be71-e7f20e05de79.png.webp&q=75)
 
 工信部表示，人形機器人正「快速」進入中國家庭，在長者照護、醫療需求及兒童看護等方面提供協助。
 
