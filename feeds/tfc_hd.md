@@ -584,7 +584,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 三讀法規上路後，水庫設置或累積設置裝置容量1萬瓩以上或是面積5公頃以上，須經環評。新法不溯及既往，但若以 目前有設置浮動式光電的6座水庫來看 ，僅有烏山頭水庫（裝置容量13.7MW、光電設置面積11.5公頃）、阿公店（光電設置面積14公頃）需依法環評，其餘水庫皆低於容量或面積門檻。
 
-![若以現行對水面型光電的環評標準，審視現已設置浮動式光電的水庫，僅有烏山頭水庫和阿公店水庫，依法需環評。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156806%EF%BC%BF4.png&q=75)
+![若以現行對水面型光電的環評標準，審視現已設置浮動式光電的水庫，僅有烏山頭水庫和阿公店水庫，依法需環評。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156806%EF%BC%BF4.png&q=75)
 
 台灣自2022年起也未有水庫增設浮動式光電計畫，水利署近期也表示，目前水域光電的裝置容量已經達標，不會再推動該計畫。
 
@@ -1968,6 +1968,8 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 ---
 ## 2026 選舉工具箱｜地方選舉與公投查核專區
 
+*2026-12-08*
+
 台灣事實查核中心「2026選舉工具箱」，掌握九合一選舉與公投的即時查核報告、破解常見謠言，以及查核中心發起的「拒絕深偽造假自律倡議」。拒絕資訊操弄！看懂訊息，做出知情的選擇。
 
 在眾聲喧嘩之中，讓事實成為判斷的起點。從即時查核、資訊操弄解析到投票知識，陪你看懂訊息，做出知情的選擇。
@@ -1986,7 +1988,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 台中市長選舉結果備受關注，近期網傳一段開票影片，指出唱票者喊出「江啟臣一票」時，記票者卻劃記在何欣純的欄位中，質疑是重大違規、公然作票。台中市選委會指出，這是記票管理員一時疏忽導致，已在現場被民眾指正，主任管理員當下也介入處理，並未影響到最終結果。
 
-![高雄有選務人員開公投票時便宜行事，直接將記票用紙放在桌上劃記，但並未影響市長、市議員等開票項目](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4435-1.jpg&q=75)
+![高雄有選務人員開公投票時便宜行事，直接將記票用紙放在桌上劃記，但並未影響市長、市議員等開票項目](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4435-1.jpg&q=75)
 
 近期網路流傳一張高雄投票所的開票照片，兩位選務人員將記票用紙放在桌上，並手拿著簽字筆劃記，疑似是在桌上執行開票作業。高雄市選委會表示，當時是開公投票，選務人員便宜行事所致，事後已經加強教育訓練，並強調公投以外項目的開票，皆遵守選務規定進行。
 
@@ -2072,7 +2074,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 近期網路流傳訊息，聲稱投票時要注意選票有無被工作人員劃記，否則可能變廢票。經查證，傳言挪用自美國期中選舉期間流傳的不實訊息，與台灣即將進行的九合一選舉無關。針對「選務人員作票」相關傳言，中選會強調，選務人員主要由公教人員、警察、跨政黨監察員組成，過程公開透明可受監督。
 
-![查核報告封面](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4409_5.jpg&q=75)
+![查核報告封面](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4409_5.jpg&q=75)
 
 網路近期流傳「輝達總部確定不來 松南基地開發變了」的圖卡，貼文附上的文章引用台北市議員許淑華質詢北市產發局的內容，指稱「松南基地」將轉作AI產業聚落。經查證，網傳連結文章出自內容農場，且引用今年4月22日舊新聞，當時已確認輝達總部落址北士科，松南營區變更用途並非受輝達近況影響。
 
@@ -2094,7 +2096,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 「翡翠水庫能否設置光電」成了近期台北選戰焦點，也帶動飲用水安全的討論。查核中心先回顧水庫光電此一政策，還原當時背景，包括如何挑選水庫場址等關鍵議題，再探討翡翠水庫事件核心，檢視法規限制，釐清中央與台北市府的爭執。
 
-![用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F202611204.jpg&q=75)
+![用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F202611204.jpg&q=75)
 
 社群平台Threads內建Meta AI後，不少網友標記AI協助查證，但Meta AI多次錯把AI生成影像判定為真，混淆農藥名稱與標準，甚至把選舉老謠言當成正解。
 
@@ -3200,7 +3202,7 @@ StopFake團隊也向智庫「新地緣政治研究網絡」（New Geopolitics Re
 
 日前中國爆出不肖業者以甲醛溶液浸泡大白菜根部保鮮，台灣社群也颳起一陣討論，不少民眾也拍出自家娃娃菜，擔心同樣泡過甲醛、標示越南進口但害怕是中國洗產地。查核中心也發佈〈 娃娃菜冰3週不壞的秘密 關鍵是採後處理、冷鏈技術 〉供讀者參考。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154697_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154697_1.png&q=75)
 
 近期一則訊息稱，柚子和香蕉或搭配優酪乳一起吃會中毒；這是流傳多年的謠言，每年9月中秋前後必定熱傳，查核中心在2018年時已經發佈查核報告。
 
@@ -3676,7 +3678,7 @@ https://view.genially.com/6a7ab6e9d559dbdf42a47969
 
 在網友反映後，財政部已迅速關閉網站的轉寄服務；然而，類似漏洞仍存在於其他單位。查核記者實際進行測試，包含食藥署、關務署、林保署轄下網站等，均可透過類似功能進行不法操作。部分網站甚至允許隱藏原本的頁面內容，直接置入釣魚網址；或者自訂寄件者地址後，由官方伺服器代發信件。這類漏洞如果被詐團大量利用，民眾分辨真偽。
 
-![查核記者實測，部分政府網站「轉寄給朋友」功能，可以自行加入訊息，並以「gov.tw」網域的Email發送。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2FGOVmail-3.jpg&q=75)
+![查核記者實測，部分政府網站「轉寄給朋友」功能，可以自行加入訊息，並以「gov.tw」網域的Email發送。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2FGOVmail-3.jpg&q=75)
 
 資安專家劉彥伯分析，這樣的釣魚手法，大多會把釣魚連結、騙人的地方寫在郵件內文，引誘使用者點擊，或是透過其他的社交工程來進行，目的就是為了讓收件者卸下心防。
 
@@ -3748,7 +3750,7 @@ https://view.genially.com/6a7ab6e9d559dbdf42a47969
 
 毒駕事件頻傳，台灣社會關注喪屍煙彈（依托咪酯 ）氾濫程度。今年6月，社群平台流傳一張「台灣喪屍煙彈氾濫情形縣市地圖」，以不同顏色標示各縣市情況。圖卡作者說明，資料來源是政府資料公開平台114年3月至115年3月的各鄉鎮毒品案件，從中篩選出依託咪酯相關案件後，再除以鄉鎮人口數，製作這張「每萬人發生次數」的地圖。作者也進一步指出，地圖顯示桃園、基隆、嘉義三縣市依託咪酯氾濫情況較為嚴重。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F202608111.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F202608111.jpg&q=75)
 
 不過，單憑這張地圖，真的能看出哪些縣市可能是「喪屍煙彈重災區」或毒品問題較嚴重的地區嗎？
 
@@ -3768,7 +3770,7 @@ https://view.genially.com/6a7ab6e9d559dbdf42a47969
 
 警政署統計查詢網也提醒，各縣市區域特性不同，且犯罪是社會問題，刑案數據不等同治安好壞，因此在使用相關治安數據時，須特別注意勿直接比較各縣市數據而導出結論，否則可能因過於簡化或不完整的分析而產生誤導性的觀點。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F202608113.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F202608113.jpg&q=75)
 
 可能影響毒品查獲件數的因素很多，例如某地區的案件數較高，可能代表查緝勤務較密集、警察取締力度較強等，也不一定代表當地毒品施用人口最多或毒品交易最猖獗。黃俊能說，當個別縣市加強查緝時，查獲件數就會隨之增加，且都會區因為員警密度跟查緝頻率普遍較高，其執法強度也比較強，因此，不能將案件數字直接視為當地毒品問題的全貌。
 
@@ -3888,7 +3890,7 @@ Delfi調查發現，這支影片最早於2026年1月13日出現由一個Facebook
 
 中聯油品事件引發全民關注油品安全與苯駢芘風險，也衍生許多網路傳言。查核中心整理地方政府檢驗情況、食品安全知識與常見傳言查核，協助民眾快速掌握事件與辨識錯誤資訊。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F153715_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F153715_2.png&q=75)
 
 7月1日爆發中聯油脂生產的大豆沙拉油遭驗出致癌物苯駢芘（BaP）超標，影響台灣三大沙拉油製油廠、波及1,006家使用油品的下游業者、440項產品預防性下架。
 
@@ -3916,11 +3918,11 @@ Delfi調查發現，這支影片最早於2026年1月13日出現由一個Facebook
 
 網傳「台北、台中、台南、高雄油品檢驗次數」圖卡，數據有誤且基期不一致，難直接比較
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F4260-5.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F4260-5.jpg&q=75)
 
 網傳「地方政府沒能力驗苯駢芘」是錯誤訊息，可送民間實驗室檢驗
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F4259-1.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F4259-1.jpg&q=75)
 
 網傳「台灣近年肺癌增加是因為食物有致癌物質」，過於武斷、缺乏明確科學證據
 
@@ -4184,7 +4186,7 @@ AccessNow於2016年在全球發布 #KeepItOn運動 ，反對各國政府透過�
 
 《油不得你》影片引發的「查水表」風波，在朝野政治人物攻防下也成熱議話題。查核中心發佈《 義大利政黨簽署自律條款 拒用深偽內容攻擊對手 》，義大利查核組織的成功經驗或可成為台灣借鏡。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F153482_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F153482_1.png&q=75)
 
 ｜從科學論述到預算、縣市選舉攻防 油品謠言熱度不墜
 
@@ -4306,7 +4308,7 @@ https://view.genially.com/6a685dc92e2fe60dda2b992a
 
 為了讓台灣與烏克蘭社會了解境外資訊操弄與訊類型與手法，台灣事實查核中心與烏克蘭查核組織StopFake合作，精選與介紹彼此的查核報告與分析文章。本文由StopFake發表於2026年5月19日——點此前往原始文章。我們為什麼選這一篇文章：這個案例展現資訊操弄常見的手法之一，刻意扭曲事件脈絡，將針對俄羅斯違法行為
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F153421_3.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F153421_3.jpg&q=75)
 
 俄羅斯官媒今年5月大肆 宣傳 一個無中生有的說法，宣稱「日益衰落的歐洲」正在制裁「兒童」及其「救援者」。這場政治宣傳攻勢甚至升級為對歐盟成員國的 公開威脅 ：「這場特別軍事行動必須以俄羅斯的勝利告終——否則將無法阻止歐洲任意地制裁俄羅斯兒童。」
 

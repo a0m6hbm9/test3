@@ -576,7 +576,7 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 歐太指，合安開會時表示有民政事務處人員在場，但當業主要求民政提供協助，審視情況是否符合《建築物管理條例》時，卻無民政代表協助。她指，合安單方面結束投票時間，亦在沒業主監票下，「強行自己通過投票」。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-17.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-17.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-16.png&q=75)
 
@@ -584,7 +584,7 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 她形容業主大會荒謬、感失望，現場只有一半業主投票，其他業主手持票紙離開會場。「連棄權、反對都唔會投，因為我質疑緊你程序嘅時候，我有乜理由聽你合安講先投票，根本成件事唔合理、有問題嘅時候，我投咗票都係一個唔負責任嘅決定，大家都覺得，與其不明不白去投票，倒不如我哋揸返自己張選票。」
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-21.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-21.png&q=75)
 
 父母在大火離世、宏泰閣居民 Toby 則指，會議秘書起初稱票紙會列明業權份數，惟最終未見相關資料，主席僅重申投票程序合法，「咁我都唔知佢呢個法例喺邊一度啦。」
 
@@ -592,7 +592,7 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 她又指，合安在問答環節只回答了兩條問題，其中一條與光纖有關，其後有街坊不滿，「喂你畀人問埋個問題，你答埋先啦。」她批評合安無視業主，並指會議原定至 10 時結束，「咪覺得過份囉。你明明講去到 10 點。」
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-18.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-18.png&q=75)
 
 遺屬、宏昌閣 Phyllis 表示，首度參與合安舉辦的業主大會，「我未嚟過好想睇吓，咪感受吓合安舉辦嘅大會⋯⋯熟悉吓 344 章（《建築物管理條例》）都好呀嘛。」她形容，對將來要出席自己物業的業主大會有用，「作為業主真係要行出嚟」。她同樣指投票不清晰，「（主席）猛咁話過機就會知（業權份數）㗎喇。過機知道，你知我唔知㗎嘛。」
 
@@ -608,7 +608,7 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 遺屬葉家駒則指，他一早知道單位已轉名，所以被拒入內時沒有糾纏，選擇在休息室內等候。對業主大會，他直言「點會有期望呀」，解釋指雖然已獲合安退款，但仍對一些屋苑項目的款項有所質疑。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-23.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-23.png&q=75)
 
 民政事務總署周三（9 日）回覆指，合安恪守《建築物管理條例》的規定，在上一次業主周年大會後 12 至 15 個月內，再次舉行業主周年大會，且會議安排妥當。
 

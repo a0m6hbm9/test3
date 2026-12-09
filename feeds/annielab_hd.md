@@ -266,7 +266,7 @@ At 26:28 , 26:50 , and 28:53 , officers can be seen walking in formation at the 
 
 “Everything seems fairly organized at this point. Police presence is very high. I haven’t seen any military at all. No tanks, no vehicles of that nature,” the content creator says in the video.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage5-e1794550656728.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage5-e1794550656728.png&q=75)
 
 At 59:32 , four police officers are seen arresting a person wearing a black hoodie. A group of protesters are seen throwing tear gas on the streets a few minutes before this happened.
 
@@ -1100,7 +1100,7 @@ The same man appeared in news photographs from each visit, although he was not i
 
 The image follows a social media trend and was created by AI tools. Japan’s microchip pet registration system does not require a photo of the animal.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_1.png&q=75)
 
 An image featuring portraits of a cat with different facial expressions has been circulating widely in recent months. It is often shared as an official Japanese government guide for photos required on a “pet license.”
 
@@ -1148,7 +1148,7 @@ The program covers five sparsely populated municipalities on the island: the cit
 
 Meanwhile, in Kanagawa prefecture (神奈川県), digital photo pet ID cards were once issued in 2020 to promote the microchip program, but those ID cards were for social media sharing and not part of official documentation.
 
-![Sample of the Dog Citizen Card and Cat Citizen Card once issued in the Kanagawa prefecture for promotion (Source: SoraNews24)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_3.png&q=75)
+![Sample of the Dog Citizen Card and Cat Citizen Card once issued in the Kanagawa prefecture for promotion (Source: SoraNews24)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_catID_3.png&q=75)
 
 > 原文出處：[Viral cat photo ID guide is a meme, not a Japanese pet license requirement](https://annielab.org/2026/08/13/viral-cat-photo-id-guide-is-a-meme-not-a-japanese-pet-license-requirement/)｜授權：CC BY-ND 4.0
 
@@ -1176,7 +1176,7 @@ Annie Lab翻查歷年的衛星圖片、照片及工程學術文章，發現所�
 
 該帖文的衛星圖片擷取自 Google地圖 ，座標為 北緯30°49’07.23″，東經110°59’54.77″ ；該位置上的標籤和其他特徵都與網圖相符。根據Google地球的資料，這張最新衛星圖片攝於 2024 年。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260722_tgd-Chi-1-e1786079600438.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260722_tgd-Chi-1-e1786079600438.png&q=75)
 
 三峽大壩 的兩岸大壩設有發電機組，其中左廠房有14台，右廠房則有12台。
 
@@ -1782,7 +1782,7 @@ None of the three Arabic speakers consulted by Annie Lab said Egypt’s team “
 
 The six videos of pre-match prayers uploaded by Egypt’s team are listed below:
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260708_FIFA-Egypt_1-e1784269718831.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2F20260708_FIFA-Egypt_1-e1784269718831.png&q=75)
 
 During the match against Argentina on July 7, Egypt’s head coach Hassan held his arms in a cross over his head, a signal for reporting racist incidents.
 
@@ -2006,7 +2006,7 @@ A photo compilation by a local blogger on Douyin (archived here ) dated June 24 
 
 Geolocation using Baidu Maps confirms that these images we gathered all depict the same location.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage3-e1782966427459.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage3-e1782966427459.png&q=75)
 
 Meanwhile, several posts shortly before the event captured the barriers, including a Douyin clip (archived here ) that discussed the recent installation, and other posts on Xiaohongshu and Douyin (archived here and here ) showing the parade rehearsal on June 18.
 
@@ -2374,7 +2374,7 @@ In its written response, Europe Direct said it cannot interpret EU law or assess
 
 DNA vaccines are a form of immunization, not gene therapy. No hantavirus vaccines have been in widespread use, with most candidates still in early‑stage research and development.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fimage1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F05%2Fimage1.png&q=75)
 
 In early May, shortly after reports of a hantavirus cluster on the cruise ship MV Hondius emerged, Nicolas Hulscher , a known vaccine skeptic with more than 247,700 followers on X, claimed in a video that U.S. Army and pharmaceutical companies have already developed or are developing 13 hantavirus vaccines or gene‑based treatments.
 
@@ -2530,7 +2530,7 @@ A scene in the viral clip (from 0:44 to 0:45) shows shelled shrimps on a conveyo
 
 While Annie Lab did not find an exact match, a reverse image search indicates that what it shows is likely industrial freezing equipment commonly used in the seafood industry (see similar machines found on Douyin and a supplier’s website ; archived here and here ).
 
-![The machine seen in the viral video (left) is similar to the freezing machine in Douyin video (right)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_6.png&q=75)
+![The machine seen in the viral video (left) is similar to the freezing machine in Douyin video (right)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260428_FakeShrimp_6.png&q=75)
 
 The segment from 0:45 to 0:47 is a horizontally flipped version of a Douyin video (archived here ) posted by a processed seafood company.
 
@@ -2884,7 +2884,7 @@ Detailed age-at-death statistics are primarily collected during the National Pop
 
 The most recent comprehensive data on mortality breakdowns by age and gender comes from the 2020 National Population Census released in May 2021.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260305_death_2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260305_death_2.png&q=75)
 
 Using data from the 2020 Census Yearbook, which tracked deaths between November 2019 and October 2020, Annie Lab calculated that the median ages at death for men and women in China were approximately 73 and 79 years, respectively. That is a gap of six years, not the 12-year difference claimed in the posts.
 
@@ -3052,7 +3052,7 @@ According to other videos (for example, here and here ) by the same TikTok user,
 
 Additional uploads from the same account feature the same corridor layout and identical location tags ( here and here ; archived here and here ).
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260320_US-army-in-UAE.2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260320_US-army-in-UAE.2.png&q=75)
 
 Versions of the clip circulating on social media omit the original location tag and include misleading captions, falsely suggesting it was filmed in a different location in the Gulf.
 
@@ -3100,7 +3100,7 @@ Tzofar-Red Alert , a platform that compiles historical data from Israel’s offi
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fisrael-nuclear_2.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fisrael-nuclear_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fisrael-nuclear_1.png&q=75)
 
 Israel and the United States carried out airstrikes against Iran on Feb. 28 “to remove threats” from Tehran, followed by retaliatory attacks in early March.
 
@@ -3168,7 +3168,7 @@ SynthID is a digital watermarking technology developed by Google DeepMind that e
 
 Although no AI detection tool is foolproof, and SynthID only works with content generated by Google’s AI models, a positive detection result means those invisible markers are present. These digital fingerprints indicate that the content was created by one of Google’s AI models.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2FScreenshot-2026-03-19-at-10.20.25.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2FScreenshot-2026-03-19-at-10.20.25.png&q=75)
 
 The Taiwanese media, citing the falsified image, also quoted unnamed sources to suggest Maduro’s distress behind bars.
 
@@ -3208,7 +3208,7 @@ The post on Xiaohongshu even suggested prospective applicants should submit an e
 
 However, none of these claims is reflected in Hong Kong’s immigration law or official policy.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260202_HKPR_points_2-v2-e1773046545521.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260202_HKPR_points_2-v2-e1773046545521.png&q=75)
 
 To qualify for permanent residency, an applicant must have “ordinarily resided” in Hong Kong for at least seven continuous years with a valid, eligible visa, such as an employment, dependent, or student visa. Non-Chinese nationals must also declare the city as their permanent home.
 
@@ -3284,7 +3284,7 @@ The earliest version (archived here ) of this video we found was posted on TikTo
 
 A longer version (archived here ) uploaded by the same account in 2025 shows a Taco Bell drive-through sign at 0:15, indicating the footage was shot in a restaurant restroom, not an aircraft carrier.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260306_USS-Ford_4-203x300.png&q=75)
 
 Another video used to illustrate alleged sewage overflows on the Ford was found in a TikTok post on Jan. 28, 2023, by a user who describes himself as a Naval Engineer Officer in San Diego, California (archived here ).
 
@@ -3368,7 +3368,7 @@ Lee said the overall size, proportions, and form of the distal limb are “consi
 
 Footage shows SpaceX-style model rocket tested in Nevada by an Australian engineer with no ties to China
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2FChinaRocket.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2FChinaRocket.jpg&q=75)
 
 On Feb. 2, 2026, a post on X claimed a Chinese civilian team had successfully developed reusable rocket technology with a video depicting a white rocket model descending vertically and being caught by mechanical arms extending from a launch tower.
 
@@ -3378,7 +3378,7 @@ Similar claims also spread on Douyin, WeChat channels, and Weibo , where edited 
 
 One Douyin post from an account with 11,000 followers garnered over 2,000 likes and used hashtags such as #OutdoorTechnology and #RecyclableRockets, along with a Chinese overlay text that reads, “civilian teams have achieved preliminary success in making rockets reusable.”
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203_ChinaRocket_2.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203_ChinaRocket_2.jpg&q=75)
 
 Many users seem to have taken the video at its face value and interpreted it as evidence that a Chinese private-sector team had achieved a major technological breakthrough.
 
@@ -3444,7 +3444,7 @@ The article (archived here ) was written during the height of mass demonstration
 
 As of this writing, the U.S. President has not personally commented on Lai’s 20-year sentence, but Secretary of State Marco Rubio released a statement and called for a “humanitarian parole” (archived here ).
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260215_trump-xi_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260215_trump-xi_1.png&q=75)
 
 The most recent on-the-record remark from Trump about Lai that Annie Lab could find dates back to Dec. 15, 2025, the day Lai was convicted. According to AFP (archived here ), the U.S. president said, “I feel so badly. I spoke to President Xi about it, and I asked to consider his release.”
 
@@ -3790,7 +3790,7 @@ Set against a backdrop of muddy grounds and dilapidated village homes, the video
 
 It has attracted more than 13,000 likes, 1,500 comments, and 18,000 shares on Douyin, with most comments expressing shock and sympathy, though some users question whether the “custom” is real.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_7.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_7.png&q=75)
 
 Through keyword and reverse image searches, Annie Lab identified similar claims and narratives using the same clips on Bilibili , YouTube , Facebook , X , and Instagram (Instagram reels could not be archived).
 
@@ -3876,7 +3876,7 @@ In this version, according to Nguyen’s translation, she calls out “Có ai kh
 
 Further uploads Annie Lab has gone through show the same woman in different, possibly scripted, situations, consistent with a “daily life” series about single mothers in poverty, a popular genre in Vietnamese online video (screenshots below).
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=75)
 
@@ -3918,7 +3918,7 @@ These fact-checking stories revealed a pattern. Some footage gets repeatedly mis
 
 The video conflates footage of established seafood alternatives. It also contains unrelated clips showing a signature dessert at a fine-dining restaurant in Australia.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber_cover.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber_cover.png&q=75)
 
 In mid-November 2025, a post in Korean on X shared a video purportedly showing “fake” sea cucumbers in China. The clip and its subtitles detail how the fraudulent products are made from start to finish, with ingredients listed.
 
@@ -3954,7 +3954,7 @@ The ad says these molds are designed to closely replicate real sea cucumbers, ad
 
 Vegan sea cucumber, often made from the konjac plant, is emerging as an alternative delicacy across East Asia, particularly in China. Some manufacturers (archived here ) blend konjac flour, tapioca starch, and bamboo charcoal to mimic the chewiness and appearance of traditional sea cucumber, while Hong Kong and Taiwanese producers (see examples here and here ) have introduced ready-to-cook versions to hotpot restaurants and supermarkets.
 
-![Product page for a vegan sea cucumber substitute, showing a packaged frozen item and its price.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-3.png&q=75)
+![Product page for a vegan sea cucumber substitute, showing a packaged frozen item and its price.](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251114_Fake-sea-cucumber-3.png&q=75)
 
 These vegan alternatives appeal to health-conscious customers and vegetarians who want familiar flavors without the environmental cost associated with wild harvesting.
 
@@ -4708,13 +4708,13 @@ It also reported that security personnel guided the setup of more than 100 tents
 
 画面中机械为该公司一款轨道拆除机（ 备份链接 ）。在该公司 Instagram 帐号 中，我们找到同一工地从另一角度拍摄的 影片 （ 备份链接 ）。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_4.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_4.png&q=75)
 
 所有影片均呈现相同特征：双层建筑、黑屋顶、红框窗户，以及印有 “Thunstrasse 42 Me” 的白色长型广告牌。
 
 在谷歌搜索 “Thunstrasse 42” 能找到伯尔尼市一家广告公司 Messerli Kommunikation （ 备份链接 ），其商标与影片中建筑外墙显示的相符。公司网站显示办公地址为 “Thunstrasse 42, 3074 Muri b. Bern”。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251029_poland-demolish-railway_5.png&q=75)
 
 影片中黄色金属集装箱的 “Marti” 标志，经查为伯尔尼市建筑承建商 Marti AG Bern （ 备份链接 ）。查阅该承建商文件与影片后，确认画面记录的是 2023 年 2 月至 10 月期间、Muri b. Bern 至 Egghölzli 区间 1.2 公里电车轨道翻修工程初期阶段。Marti、Eberhard 及影片中另一商标 Frutiger，均列于该工程团队名单。
 
@@ -4760,7 +4760,7 @@ Reverse image searches first led to a reel (archived here ) on Instagram posted 
 
 We then located the same video in the user’s Story collection, titled “Gleisabbruch” in German (meaning “track demolition” in English), dated March 27, 2023.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20251014_SLUG_3.png&q=75)
 
 The excavator in the video bore the logo of Eberhard Unternehmungen, a Swiss company. According to its LinkedIn profile and official website (archived here and here ), the company manufactures machinery and undertakes projects including pit excavation, track dismantling, earthworks, and hydraulic engineering.
 
@@ -4884,7 +4884,7 @@ The original instruction does not mention payment. To release the flotation ring
 
 In mid-September, an image of instructional signage in Simplified Chinese for unlocking a lifebuoy went viral with a claim that a 100-yuan deposit is required before using the emergency flotation ring.
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_Lifebuoy_1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_Lifebuoy_1.png&q=75)
 
 The instruction in the image directs users to pay by scanning a QR code before pressing the button to release the lifebuoy secured to the device.
 
@@ -5104,7 +5104,7 @@ Annie Lab是SynthID偵測工具的早期測試者之一；偵測工具在涉事�
 
 儘管AI生成圖像和影片的質量顯著提升，但偶爾仍會留下生成式模型常見的痕跡。以這段天氣預報影片為例，雖然人物動作和語氣驟眼看來頗為逼真，但咪高峰和雨衣上的標誌並非真實傳媒機構。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico5.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico5.png&q=75)
 
 > 原文出處：[虛假：Google人工智能生成影片被誤當真實電視新聞](https://annielab.org/2025/06/20/%e8%99%9b%e5%81%87%ef%bc%9agoogle%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd%e7%94%9f%e6%88%90%e5%bd%b1%e7%89%87%e8%a2%ab%e8%aa%a4%e7%95%b6%e7%9c%9f%e5%af%a6%e9%9b%bb%e8%a6%96%e6%96%b0%e8%81%9e/)｜授權：CC BY-ND 4.0
 
@@ -5434,7 +5434,7 @@ Strait Daobao (archived here ) and a YouTube video (archived here ) reported on 
 
 事件发生后，英国广播公司（BBC） 俄语网 、 塔斯社 （TASS）和俄语媒体 The Insider （备份链接 1 、 2 、 3 ）等进行了报道，其中The Insider将同一视频截图加入到报道中。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250415_China_abuse-chi2-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250415_China_abuse-chi2-2.png&q=75)
 
 媒体报道提到，该 视频 （ 备份 ）最早由一位用户于2020年11月6日上传至俄语社交媒体网站VK（ВКонтакте），该用户目睹了视频中的虐待过程并录制了下来。
 

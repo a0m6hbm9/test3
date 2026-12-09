@@ -176,6 +176,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 那么，我们面临的问题是：人类能否在为时已晚之前，找到一个共同利用太空的解决方案？
 
+![LG新能源遭网络攻击暂停全球生产](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/15/69df63bc918f093128e80819/original/c3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg?width=512&format=webp&quality=80)
+
+![土耳其就北塞选举发表声明](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b15f8adc50a863289a58c28/original/d78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg?width=512&format=webp&quality=80)
+
 > 原文出處：[太空中的无声威胁：54,000个物体，零规则](https://www.trtzhongwen.com/article/e0e5236e4958)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -257,10 +261,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 耶尔迪兹指出，安卡拉特别重视叙利亚政府与除哈贾里（其立场多为反以）以外的德鲁兹派代表建立联系，并准备在调解方面发挥引领作用。
 
 耶尔迪兹补充道：“土耳其政府发自内心地相信，德鲁兹派是叙利亚不可分割的一部分。”
-
-![LG新能源遭网络攻击暂停全球生产](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/15/69df63bc918f093128e80819/original/c3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg?width=512&format=webp&quality=80)
-
-![土耳其就北塞选举发表声明](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b15f8adc50a863289a58c28/original/d78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg?width=512&format=webp&quality=80)
 
 > 原文出處：[以色列在叙利亚的代理人游戏：安卡拉将如何回应？](https://www.trtzhongwen.com/article/b7037f71a0d9)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -632,12 +632,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
-![LG新能源遭网络攻击暂停全球生产](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/15/69df63bc918f093128e80819/original/c3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg?width=512&format=webp&quality=80)
-
-![土耳其就北塞选举发表声明](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b15f8adc50a863289a58c28/original/d78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg?width=512&format=webp&quality=80)
-
-![美国飞机在霍尔木兹海峡附近击落另一架属于美国的F-16战机](https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/05/6b1356856f649c4aa3fd9ea0/original/3bc27f3d-0496-4bd8-99d9-ef3ef261549f-1796429445886.png?width=512&format=webp&quality=80)
-
 > 原文出處：[算法性的“煽动”：人工智能在医疗保健中的隐藏危害](https://www.trtzhongwen.com/article/3c5dc52f3ff6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -934,8 +928,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
 
-![LG新能源遭网络攻击暂停全球生产](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/15/69df63bc918f093128e80819/original/c3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg?width=512&format=webp&quality=80)
-
 > 原文出處：[日本各机场发生的系统故障导致航班延误和取消](https://www.trtzhongwen.com/article/097f72a52a3f)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
 
@@ -992,8 +984,6 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 
 美国总统特朗普也对记者表示：“如果政府停摆，就没有钱给乌克兰或其他任何人了。”
 
-加拿大多伦多因猴痘病例增加而宣布进入疫情状态
-
 中国就南海局势紧张问题对菲律宾发出严厉警告
 
 伊拉克总理扎伊迪与菲丹外长讨论双边关系及“发展之路”项目
@@ -1009,6 +999,10 @@ NASA公开其下一代太空望远镜的首批"神奇"图像
 拿破仑的战剑灵感源自奥斯曼弯刀，将于巴黎拍卖
 
 卡哲尔：力争2027年前建成新的芯片生产基础设施
+
+![LG新能源遭网络攻击暂停全球生产](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/15/69df63bc918f093128e80819/original/c3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg?width=512&format=webp&quality=80)
+
+![土耳其就北塞选举发表声明](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b15f8adc50a863289a58c28/original/d78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg?width=512&format=webp&quality=80)
 
 > 原文出處：[英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕](https://www.trtzhongwen.com/article/1dd70324d7b6)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 
@@ -1737,10 +1731,6 @@ Koç还表示，希望与A-HEAT及Guntner共同探索机会，推动国际业务
 此次收购预计将于2027年上半年完成，但仍需获得必要的监管批准和许可。
 
 在此期间，A-HEAT将继续持有Guntner集团25%的股权。
-
-![LG新能源遭网络攻击暂停全球生产](https://d341l694dl30ad.cloudfront.net/images/reuters/2026/04/15/69df63bc918f093128e80819/original/c3a7dacf-b1d5-4d7c-9700-483a78ab08cb-1776247740941.jpg?width=512&format=webp&quality=80)
-
-![土耳其就北塞选举发表声明](https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/07/6b15f8adc50a863289a58c28/original/d78c3a92-2f1e-4a33-b1f5-578d48770f24-1796602029603.jpg?width=512&format=webp&quality=80)
 
 > 原文出處：[土耳其Koç集团控股将斥资18.3亿美元收购Guntner](https://www.trtzhongwen.com/article/b75fbfd43b68)｜授權：版權屬土耳其廣播電視公司（TRT）所有
 

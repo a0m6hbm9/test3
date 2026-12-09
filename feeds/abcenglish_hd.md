@@ -1,3 +1,13 @@
+## Houthi drones repeatedly target Saudi skyscrapers in Riyadh
+
+*2026-12-09*
+
+Video shows smoke and damage at the 300-metre tall Kingdom Tower in Riyadh, with 13 injuries reported.
+
+> 原文出處：[Houthi drones repeatedly target Saudi skyscrapers in Riyadh](https://www.abc.net.au/news/2026-12-10/saudi-tower-faisaliah-tower-riyadh/107468388)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Iran declares one-day shutdown as war strains energy supplies
 
 *2026-12-09*
@@ -235,13 +245,3 @@ The Woolworths data breach leaves survivors of domestic violence and mobility-im
 One Nation headed into the Victorian election wanting to govern. It has since secured one seat and leads in the race for two others.
 
 > 原文出處：[One Nation scraps for Victoria's final seats after wanting to govern](https://www.abc.net.au/news/2026-12-09/one-nation-eureka-candidate-victorian-election/107478560)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Frontier AI companies 'losing control', Microsoft president warns
-
-*2026-12-09｜Rudi Maxwell*
-
-Humanity is living on "borrowed time" without urgent action on artificial intelligence, Microsoft president Brad Smith has warned.
-
-> 原文出處：[Frontier AI companies 'losing control', Microsoft president warns](https://www.abc.net.au/news/2026-12-09/microsoft-ai-warning-brad-smith/107479002)｜授權：版權屬澳洲廣播公司（ABC）及公眾

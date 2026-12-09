@@ -1,3 +1,19 @@
+## 越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲
+
+*2026-12-09*
+
+越通社特派记者报道，在对哈萨克斯坦进行正式访问期间，当地时间12月9日，越南国会主席陈青敏访问欧亚国立大学——哈萨克斯坦和中亚地区知名培训、研究中心，并在该校发表施政演讲。哈萨克斯坦国会副主席努尔兰·别克纳扎罗夫出席。
+
+![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+
+越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+
+12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+
+> 原文出處：[越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲](https://zh.vietnamplus.vn/article-post272348.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
 ## 越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈
 
 *2026-12-09*
@@ -30,65 +46,19 @@
 
 
 ---
-## 世行：2026年越南经济增速有望达到三十年来最高水平
+## 越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心
 
 *2026-12-09*
 
-继2025年正式跻身中等偏上收入经济体行列后，越南经济继续保持强劲增长势头。2026年越南有望再创新里程碑，即经济增数达到三十年来最高水平。
+越通社特派记者报道，在对哈萨克斯坦进行正式访问期间，当地时间12月9日下午，越南国会主席陈青敏和越南高级代表团在阿斯塔纳参观哈萨克斯坦人工智能发展战略重点项目之一——Alem.ai国际人工智能中心以及阿斯塔纳国际金融中心。
 
-![郑明孟大使与各位代表为WOFX 2026越南展区揭幕。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6WWRcLpAd7jrZldYFyFU4_qv8sEcxpIIFuEF3D52uajd_nUB0xfxGNFDdF71QbF07z_u6GYqTT_-mAPjc6jDObc89gQFIz-q24b1ExHfiL7Cw/vnanet_potal-mo-canh-cua-giup-do-go-viet-nam-chinh-phuc-thi-truong-an-do-9208658.jpg.avif)
+![2026年VinFuture大奖奖金为300万美元，由越共中央总书记、国家主席苏林颁发给六位科学家。图自越通社](https://mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPidNUhf1_V0ZRWcI62tnXWK_k6iLivxb9r5hZ7SKRAv9Lh3uMk_5ZNgFvouvgYzRgBEQt29f4s-z2AmxwWxNU34tDz96RSf8Yg_F8ZHOhqWCK_KKXZyRwdHuM-v-eKs0NB5rvJuceXbN9cMDtKLAloQ/vnanet_potal-le-trao-giai-thuong-vinfuture-2026-khoa-hoc-khai-mo-kien-tao-phon-vinh-9199895.jpg.avif)
 
-12月8日，第六届2026年世界家具国际展览会在印度马哈拉施特拉邦孟买展览中心开幕。越南展区由越南驻印度商务处组织，一些国内企业和行业协会参加。越南驻印度大使郑明孟出席开幕式并发言。这是越南企业宣传产品、对接伙伴、发展分销网络并拓展印度及南亚市场的良好机会。
+2026年VinFuture大奖表彰海洋跨学科科学领域的开创性贡献
 
-> 原文出處：[世行：2026年越南经济增速有望达到三十年来最高水平](https://zh.vietnamplus.vn/article-post272332.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+12月4日晚，来自世界各地的数百位杰出人才齐聚河内还剑湖歌剧院，出席第六届全球年度科技奖VinFuture颁奖典礼。本届活动以“启迪科学，创造繁荣”（Science Drives - Prosperity Rises）为主题。颁奖典礼由越南电视台VTV1频道现场直播，同时在多个社交媒体平台进行网络直播。
 
-
----
-## 越南政府总理黎明兴会见塔吉克斯坦总统埃莫马利·拉赫蒙
-
-*2026-12-09*
-
-12月9日下午，越南政府总理黎明兴在政府驻地会见了正在对越南进行正式访问的塔吉克斯坦共和国总统埃莫马利·拉赫蒙。
-
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
-
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
-
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
-
-> 原文出處：[越南政府总理黎明兴会见塔吉克斯坦总统埃莫马利·拉赫蒙](https://zh.vietnamplus.vn/article-post272353.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问
-
-*2026-12-08*
-
-12月8日上午，塔吉克斯坦共和国总统埃莫马利·拉赫蒙抵达河内，开始应越共中央总书记、国家主席苏林邀请，于12月8日至10日对越南进行正式访问。
-
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
-
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
-
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
-
-> 原文出處：[塔吉克斯坦共和国总统埃莫马利·拉赫蒙开始对越南进行正式访问](https://zh.vietnamplus.vn/article-post272246.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 塔吉克斯坦总统埃莫马利·拉赫蒙将对越南进行正式访问
-
-*2026-12-04*
-
-应越共中央总书记、国家主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙将于2026年12月8日至10日对越南进行正式访问。
-
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
-
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
-
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
-
-> 原文出處：[塔吉克斯坦总统埃莫马利·拉赫蒙将对越南进行正式访问](https://zh.vietnamplus.vn/article-post272115.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南国会主席陈青敏参观哈萨克斯坦人工智能中心和金融中心](https://zh.vietnamplus.vn/article-post272362.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -108,11 +78,11 @@
 
 
 ---
-## 越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲
+## 越南政府总理黎明兴会见塔吉克斯坦总统埃莫马利·拉赫蒙
 
 *2026-12-09*
 
-越通社特派记者报道，在对哈萨克斯坦进行正式访问期间，当地时间12月9日，越南国会主席陈青敏访问欧亚国立大学——哈萨克斯坦和中亚地区知名培训、研究中心，并在该校发表施政演讲。哈萨克斯坦国会副主席努尔兰·别克纳扎罗夫出席。
+12月9日下午，越南政府总理黎明兴在政府驻地会见了正在对越南进行正式访问的塔吉克斯坦共和国总统埃莫马利·拉赫蒙。
 
 ![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
 
@@ -120,7 +90,39 @@
 
 12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
 
-> 原文出處：[越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲](https://zh.vietnamplus.vn/article-post272348.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+> 原文出處：[越南政府总理黎明兴会见塔吉克斯坦总统埃莫马利·拉赫蒙](https://zh.vietnamplus.vn/article-post272353.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 为越捷战略伙伴关系注入新动力
+
+*2026-12-09*
+
+应越南政府总理黎明兴的邀请，捷克共和国总理安德烈·巴比什于2026年12月6日至9日对越南进行正式访问。值此机会，越南外交部副部长吴黎文就此访的意义、成果以及落实双方共识的方向接受了媒体采访。
+
+![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+
+越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+
+12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+
+> 原文出處：[为越捷战略伙伴关系注入新动力](https://zh.vietnamplus.vn/article-post272361.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 让海外越南人的智慧与经验为河内发展作出切实贡献
+
+*2026-12-09*
+
+越共中央委员、河内市人民委员会主席武大胜在见面会上强调，河内市始终将海外越南知识分子、科学家和企业家队伍视为知识与科技领域的宝贵资源，同时也是连接首都与世界顶尖创新中心的重要桥梁。
+
+![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+
+越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+
+12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+
+> 原文出處：[让海外越南人的智慧与经验为河内发展作出切实贡献](https://zh.vietnamplus.vn/article-post272360.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -172,49 +174,17 @@
 
 
 ---
-## 第十五次越美政治、安全、国防对话在河内举行
-
-*2026-12-09*
-
-12月9日，越南外交部副部长邓黄江与美国国务院助理国务卿弗利特·怀特在河内共同主持第十五次越美政治、安全、国防对话。
-
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
-
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
-
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
-
-> 原文出處：[第十五次越美政治、安全、国防对话在河内举行](https://zh.vietnamplus.vn/article-post272355.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 政府总理黎明兴会见塔吉克斯坦总统埃莫马利·拉赫蒙
-
-*2026-12-09*
-
-12月9日下午，越南政府总理黎明兴在政府驻地会见了正在对越南进行正式访问的塔吉克斯坦共和国总统埃莫马利·拉赫蒙。
-
-![APEC 2027：越南提出三大重点优先事项](https://mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ/vnanet_05-isom-apec.jpg.avif)
-
-APEC 2027：越南提出三大重点优先事项
-
-越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
-
-> 原文出處：[政府总理黎明兴会见塔吉克斯坦总统埃莫马利·拉赫蒙](https://zh.vietnamplus.vn/article-post272357.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14*
 
 人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
 
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
 
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+马来西亚武装部队总司令对越南进行正式访问
 
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
 
 > 原文出處：[📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略](https://zh.vietnamplus.vn/article-post269697.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -233,6 +203,22 @@ APEC 2027：越南提出三大重点优先事项
 国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
 
 > 原文出處：[2027年APEC非正式高官会：2027年越南APEC年的开场活动](https://zh.vietnamplus.vn/article-post272253.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 政府总理黎明兴会见塔吉克斯坦总统埃莫马利·拉赫蒙
+
+*2026-12-09*
+
+12月9日下午，越南政府总理黎明兴在政府驻地会见了正在对越南进行正式访问的塔吉克斯坦共和国总统埃莫马利·拉赫蒙。
+
+![APEC 2027：越南提出三大重点优先事项](https://mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl2Ws3yKCuqxARsp9PhPMoeQ6RqhWtoJ7YSaMEux2Md3_QnaehN9CZr5BgkPTyGZZwQ/vnanet_05-isom-apec.jpg.avif)
+
+APEC 2027：越南提出三大重点优先事项
+
+越南提出将2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。这是越南政府常务副总理、2027年APEC国家委员会主席范家足于12月7日在嘉莱省会议中心举行的2027 APEC“越南年”优先事项国际会议上强调的内容。
+
+> 原文出處：[政府总理黎明兴会见塔吉克斯坦总统埃莫马利·拉赫蒙](https://zh.vietnamplus.vn/article-post272357.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -265,6 +251,22 @@ APEC 2027：越南提出三大重点优先事项
 本周，极端高温天气导致越南全国用电量连续刷新纪录。据国家电力系统与市场调度运行公司消息， 5月26日国家电力系统及北部地区系统在最大功率和用电量上同步创下2026年新高。其中，国家系统最大功率达58,103兆瓦，较2025年纪录增长5.7%；日产量达12.12亿千瓦时，增长9.1%。北部系统最大功率达29,716兆瓦，增长5.4%；产量达6.29亿千瓦时，增长5.4%。
 
 > 原文出處：[2027年APEC：越南彰显地位，助力塑造亚太合作未来](https://zh.vietnamplus.vn/article-post271753.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 第十五次越美政治、安全、国防对话在河内举行
+
+*2026-12-09*
+
+12月9日，越南外交部副部长邓黄江与美国国务院助理国务卿弗利特·怀特在河内共同主持第十五次越美政治、安全、国防对话。
+
+![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+
+越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+
+12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+
+> 原文出處：[第十五次越美政治、安全、国防对话在河内举行](https://zh.vietnamplus.vn/article-post272355.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -362,47 +364,17 @@ APEC 2027：越南提出三大重点优先事项
 
 
 ---
-## 越南政府副总理范氏清茶：“500个昼夜行动”取得全面成果，弘扬饮水思源传统美德
-
-*2026-12-09*
-
-截至2026年12月4日，越南全国共搜寻归葬烈士遗骸5183具，完成“500个昼夜行动”既定目标的74%，其中184具烈士遗骸已确认身份。
-
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
-
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
-
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
-
-> 原文出處：[越南政府副总理范氏清茶：“500个昼夜行动”取得全面成果，弘扬饮水思源传统美德](https://zh.vietnamplus.vn/article-post272338.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 海外越南人可通过税务部门官网查询暂缓出境信息
-
-*2026-12-09*
-
-海外越南人无需登录eTax Mobile应用程序，即可通过越南税务部门官方网站查询暂缓出境通知及个人纳税情况。这项便民措施旨在帮助无法完成电子身份认证的海外越南人提前了解自身税务状况，避免因欠税影响回国行程。
-
-![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg/phoi-canh-cao-toc.png.avif)
-
-越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
-
-> 原文出處：[海外越南人可通过税务部门官网查询暂缓出境信息](https://zh.vietnamplus.vn/article-post272343.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
 ## 第十六届国会第二次会议：正式新增两个法定带薪节假日
 
 *2026-11-21*
 
 在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。
 
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
 
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+马来西亚武装部队总司令对越南进行正式访问
 
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
 
 > 原文出處：[第十六届国会第二次会议：正式新增两个法定带薪节假日](https://zh.vietnamplus.vn/article-post271528.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -456,11 +428,11 @@ APEC 2027：越南提出三大重点优先事项
 
 应日本国邀请，越南共产党中央委员会总书记、越南社会主义共和国主席苏林及夫人吴芳璃于11月8日至11日对日本进行正式访问。访问期间，苏林总书记、国家主席及夫人会见了日本天皇与皇后，同日本首相高市早苗举行会谈、共同出席双方合作文件交换仪式并发表联合新闻公报。
 
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
+![马来西亚武装部队总司令马利克·拉扎克·本·苏莱曼欢迎仪式。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6XLvKcwEdoydojqTY56uWtJ/vnanet_malay.jpg.avif)
 
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
+马来西亚武装部队总司令对越南进行正式访问
 
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
+12月9日，在河内，越共中央委员、中央军委常委、越南人民军总参谋长、国防部副部长阮新疆大将主持仪式，欢迎马来西亚武装部队总司令丹斯里·达图·斯里·哈吉·马利克·拉扎克·本·苏莱曼（Tan Sri Dato’ Seri Haji Malek Razak bin Sulaiman）大将及代表团成员正式访问越南。欢迎仪式后，双方举行了会谈。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://zh.vietnamplus.vn/article-post270930.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
@@ -493,22 +465,6 @@ APEC 2027：越南提出三大重点优先事项
 12月8日，第六届2026年世界家具国际展览会在印度马哈拉施特拉邦孟买展览中心开幕。越南展区由越南驻印度商务处组织，一些国内企业和行业协会参加。越南驻印度大使郑明孟出席开幕式并发言。这是越南企业宣传产品、对接伙伴、发展分销网络并拓展印度及南亚市场的良好机会。
 
 > 原文出處：[河内市研究设立自由贸易区](https://zh.vietnamplus.vn/article-post272330.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## 苏林总书记、国家主席与塔吉克斯坦总统拉赫蒙出席合作文件交换仪式并会见记者
-
-*2026-12-09*
-
-12月9日上午，在国会大厦举行会谈后，越共中央总书记、国家主席苏林与塔吉克斯坦总统埃莫马利·拉赫蒙共同签署《越南社会主义共和国与塔吉克斯坦共和国关于在新时代继续发展友好关系和互利全面合作的联合声明》。
-
-![嘉莱省领导向企业颁发投资许可证。图自越通社](https://mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk68CbPBYpxJU7dfZ5PGKQwDOQCGvZj7b-POzw4tlkcvZR1-TL8PwkU6_A17jiGzSZ6FkUIMUNL8lskNx2WRmmU8duUDPJodAV2Po3ObIj6K2YQbiWN5RzmYF4tO5GNA2ntc06GgtCry5XdnANxaMAjFCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-isom-apec-2027-gia-lai-thu-hut-300-du-an-voi-tong-von-dau-tu-hon-402000-ty-dong-9207619.jpg.avif)
-
-越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾
-
-12月8日，2026年嘉莱省投资、贸易与旅游促进会议举行。会上，该省向203个项目颁发投资主张批准决定和投资登记证书，注册资本总额达136.072万亿越盾（约合52亿美元）；同时与97个项目签署投资合作谅解备忘录，预计投资额达266.713万亿越盾（约合103亿美元）。300个项目投资总额预计超过402.785万亿越盾（约合155亿美元），涵盖工业、能源、农林渔业、贸易、旅游、基础设施、房地产和物流等领域。
-
-> 原文出處：[苏林总书记、国家主席与塔吉克斯坦总统拉赫蒙出席合作文件交换仪式并会见记者](https://zh.vietnamplus.vn/article-post272324.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -567,6 +523,20 @@ APEC 2027：越南提出三大重点优先事项
 12月8日，第六届2026年世界家具国际展览会在印度马哈拉施特拉邦孟买展览中心开幕。越南展区由越南驻印度商务处组织，一些国内企业和行业协会参加。越南驻印度大使郑明孟出席开幕式并发言。这是越南企业宣传产品、对接伙伴、发展分销网络并拓展印度及南亚市场的良好机会。
 
 > 原文出處：[世界银行集团通过新伙伴关系框架支持越南推动经济转型](https://zh.vietnamplus.vn/article-post272349.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 世行：2026年越南经济增速有望达到三十年来最高水平
+
+*2026-12-09*
+
+继2025年正式跻身中等偏上收入经济体行列后，越南经济继续保持强劲增长势头。2026年越南有望再创新里程碑，即经济增数达到三十年来最高水平。
+
+![郑明孟大使与各位代表为WOFX 2026越南展区揭幕。图自越通社](https://mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbB34qtMN62D7u1OVxi8QG6WWRcLpAd7jrZldYFyFU4_qv8sEcxpIIFuEF3D52uajd_nUB0xfxGNFDdF71QbF07z_u6GYqTT_-mAPjc6jDObc89gQFIz-q24b1ExHfiL7Cw/vnanet_potal-mo-canh-cua-giup-do-go-viet-nam-chinh-phuc-thi-truong-an-do-9208658.jpg.avif)
+
+12月8日，第六届2026年世界家具国际展览会在印度马哈拉施特拉邦孟买展览中心开幕。越南展区由越南驻印度商务处组织，一些国内企业和行业协会参加。越南驻印度大使郑明孟出席开幕式并发言。这是越南企业宣传产品、对接伙伴、发展分销网络并拓展印度及南亚市场的良好机会。
+
+> 原文出處：[世行：2026年越南经济增速有望达到三十年来最高水平](https://zh.vietnamplus.vn/article-post272332.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -703,6 +673,20 @@ APEC 2027：越南提出三大重点优先事项
 12月1日上午，泰国国家航空公司（Thai Airways）搭载160多名乘客从泰国曼谷起飞的TG558航班于9时45分降落在越南岘港国际机场，标志着该航空公司曼谷—岘港直达航线的正式开通。这条航线不仅提升岘港与泰国之间航空联通性，也为通过曼谷这一中转枢纽吸引来自欧洲、澳大利亚等远程市场的游客创造了机遇。
 
 > 原文出處：[越南新增韩松洞全年探险旅游线路](https://zh.vietnamplus.vn/article-post272111.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
+
+
+---
+## 海外越南人可通过税务部门官网查询暂缓出境信息
+
+*2026-12-09*
+
+海外越南人无需登录eTax Mobile应用程序，即可通过越南税务部门官方网站查询暂缓出境通知及个人纳税情况。这项便民措施旨在帮助无法完成电子身份认证的海外越南人提前了解自身税务状况，避免因欠税影响回国行程。
+
+![木州—山罗—奠边高速公路山罗省境内路段项目效果图。图自sggp.org.vn.png](https://mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl7qaL-kgeKREs39tlHkYZ4XYoYABQ-DCS7XqVLn6B3-HNfcNxTC6UwhNIo1OVqXQXg/phoi-canh-cao-toc.png.avif)
+
+越南国会主席陈青敏已签发3项决议，分别为关于保河—莱州高速公路保河—新丰路段建设项目投资方向的第56/2026/QH16号决议；关于广义—昆嵩高速公路建设项目投资方向的第57/2026/QH16号决议和关于木州—山罗—奠边高速公路山罗省境内路段建设项目投资方向的第58/2026/QH16号决议。
+
+> 原文出處：[海外越南人可通过税务部门官网查询暂缓出境信息](https://zh.vietnamplus.vn/article-post272343.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---
@@ -865,22 +849,6 @@ APEC 2027：越南提出三大重点优先事项
 据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。
 
 > 原文出處：[国际合作在顺化遗产保护工作中发挥重要作用](https://zh.vietnamplus.vn/article-post272234.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
-
-
----
-## APEC 2027：越南提出科技合作倡议的契机
-
-*2026-12-08*
-
-越南可提议建立区域内大学间应用研究项目联合资助机制，并搭建企业对接平台，以促进技术合作与转让。
-
-![APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣](https://mediazh.vietnamplus.vn/images/kq-r0hqTrT8ZUQM7fQ-9lGaO7kUlpgKSxz_tqoZnuQoqHMykn-dC8N2s-xW68OyLX2atBX2B2Gcmt4UpDrpYGuYzduAs0U2wg0_14DcG7VIHDmGF2Z_oYmbXwEaecvYKQeJ2AXtlXJmG29AFarFa8A/ts-sxtt-15752-bieu-trung-nam-apec-2027-nobarmp4-snapshot-0001280.jpg.avif)
-
-APEC 2027：越南贡献智慧与力量，促进亚太共同繁荣
-
-越南已正式接过2027年亚太经合组织（APEC）东道主接力棒，确定会议主题为“携手开创一个更具韧性、创新活力和共同繁荣的新时代”。在世界和地区经济形势复杂多变的背景下，承办这一盛会不仅为越南提升国际影响力、发挥更大作用提供了重要机遇，也有助于推动务实合作倡议落地，促进亚太地区互联互通、增强发展韧性，实现包容和共同繁荣。
-
-> 原文出處：[APEC 2027：越南提出科技合作倡议的契机](https://zh.vietnamplus.vn/article-post272243.vnp)｜授權：版權屬越南通訊社（Vietnam News Agency）所有
 
 
 ---

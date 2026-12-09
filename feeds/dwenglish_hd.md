@@ -1,3 +1,13 @@
+## Nigeria: Can technology deliver credible 2027 elections?
+
+*2026-12-09*
+
+As Nigeria prepares for general elections, new digital tools promise greater transparency and independent oversight. But can they rebuild public trust in an electoral process plagued by questions of credibility?
+
+> 原文出處：[Nigeria: Can technology deliver credible 2027 elections?](https://www.dw.com/en/nigeria-can-technology-deliver-credible-2027-elections/a-80182649?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Turkish Cypriot election result boosts federal camp ahead of UN talks
 
 *2026-12-09*
@@ -185,16 +195,6 @@ Reports of a complete breakdown in the Russia-North Korea relationship may be ov
 For Europe and Germany, China is a critical, but risky, trade and technology partner. A delicate balancing act is underway between protecting markets and not pushing Chinese partners too hard.
 
 > 原文出處：[Germany treads carefully in 'de-risking' China partnership](https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## What Barrow's third term means for Gambia
-
-*2026-12-08*
-
-Ten years since he ousted longtime ruler Yahya Jammeh, President Adama Barrow is now a firm part of the establishment. His third term could reshape Gambian politics as challenges such as youth unemployment persist.
-
-> 原文出處：[What Barrow's third term means for Gambia](https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

@@ -1,6 +1,6 @@
 ## Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
 
-*2026-12-01*
+*2026-12-09*
 
 ![圖片](https://chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1-533x300.jpg)
 
@@ -28,7 +28,7 @@
 ---
 ## 阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为
 
-*2026-12-01*
+*2026-12-09*
 
 ![圖片](https://chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1-664x300.png)
 
@@ -52,7 +52,7 @@
 ---
 ## 巴基斯坦与波兰同意加强能源和矿产领域的合作
 
-*2026-12-01*
+*2026-12-09*
 
 ![圖片](https://chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-133501.png)
 
@@ -78,7 +78,7 @@
 ---
 ## 总统扎尔达里祝贺坦桑尼亚独立日
 
-*2026-12-01*
+*2026-12-09*
 
 ![圖片](https://chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410-547x300.png)
 
@@ -108,7 +108,7 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 ---
 ## 巴基斯坦与中国探索能源领域合作新途径
 
-*2026-12-01*
+*2026-12-09*
 
 ![圖片](https://chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.35.33-1-450x300.jpeg)
 
@@ -136,7 +136,7 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 ---
 ## 达尔与澳大利亚外长通电话对雷科迪克袭击事件中澳大利亚公民遇难表示哀悼
 
-*2026-12-01*
+*2026-12-08*
 
 ![圖片](https://chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553-561x300.jpg)
 
@@ -168,7 +168,7 @@ Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛�
 ---
 ## 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
-*2026-12-01*
+*2026-12-08*
 
 ![圖片](https://chinese.app.com.pk/wp-content/uploads/2026/12/Australia10-533x300.jpg)
 
@@ -196,7 +196,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 ---
 ## 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
 
-*2026-12-01*
+*2026-12-08*
 
 ![圖片](https://chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3-413x300.jpg)
 

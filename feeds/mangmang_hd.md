@@ -2622,7 +2622,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 2024年上映的电影《逆行人生》描述了这样一个典型画像：人到中年，在互联网公司上班的程序员高志磊遭遇裁员，房贷断供、父亲住院、女儿上学种种压力随之而来，他几次尝试面试都遭遇年龄歧视——35岁被认为是互联网行业的一道生死线——最终他选择成为一名外卖员。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21nWm-%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4fc6ebc3-780a-47b8-b451-173c4488f941.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21nWm-%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4fc6ebc3-780a-47b8-b451-173c4488f941.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21j9zJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F34c49540-36ab-412a-b600-e22038814b85.jpeg&q=75)
 
@@ -2792,7 +2792,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p8Pg%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9db655a7-8326-453a-96b2-1166b516e8e4_3213x5712.jpeg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=75)
 
@@ -4556,7 +4556,7 @@ Qin来自湖南的一个县城。因为求学她走出县城，生命轨迹延�
 
 Qin的疑问，对于小于来说，可以同等置换为一个有性恋关系里的经典拷问：没有性的爱情成立吗？去年10月，小于和在一起十年的同性恋人在英国登记为民事伴侣。今年的骄傲游行，她举了一块“Sexless Life is FINE”的标语牌。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215VDb%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F50aac80e-d2aa-46d3-b854-c30fab370343_452x339.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%215VDb%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F50aac80e-d2aa-46d3-b854-c30fab370343_452x339.jpeg&q=75)
 
 但对于有性恋者来说，没有性的关系显然是不fine的。小于曾浏览豆瓣“无性恋小组”的讨论，发现不少无性恋者对亲密关系，要么持悲观态度，要么出于愧疚，和担心关系完蛋的无奈，选择开放式关系。小于虽是无性恋者，但她对性和关系的理解，有一套符合社会期待的道德规范，即“在关系中满足伴侣的性需求”，尽管，性在小于眼里无异于“家务劳动”——“做起来很麻烦，但伴侣高兴就好”。
 
@@ -5820,7 +5820,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 沈阳市和平区人民法院没有回复《莽莽》的置评请求。判决书并未公开 7 ，《莽莽》得到了一份判决书的副本。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21UM75%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3b27f543-884d-49f6-a5ee-4d0a4e0c11cd_1170x1156.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21UM75%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3b27f543-884d-49f6-a5ee-4d0a4e0c11cd_1170x1156.png&q=75)
 
 献给709律师，和律师的律师，和律师的律师的律师…… █
 
@@ -7172,7 +7172,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 
 我对这份工作的理解是，它提供一定的福祉保障，为心理状态不佳的隔离人员解决困难、尽可能避免其在这段时间内遭遇创伤。但是，在这片土地上，这一意义更多体现为“维持各项制度稳定运行”的目标。我想起之前某精神专科医院的医师开展培训，说哪些患者是高风险、哪些是低风险；医生、社区、警察形成的网络会怎样管理这些人云云。如果人被叙述成了“需要管理的风险”，而不是有能动性的生命，何谈去帮助和关怀呢？
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21u-pZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F65efa072-0db5-47da-8c3a-2ac59d1952a3_904x1280.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21u-pZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F65efa072-0db5-47da-8c3a-2ac59d1952a3_904x1280.jpeg&q=75)
 
 从服务隔离人员的工作者成为隔离人员，就在一瞬间
 
@@ -7278,7 +7278,7 @@ Trigger Warning：文内提及精神疾病相关名词。
 
 从白纸运动到后来国内防疫政策转变，你其实能感觉到当局用这种转弯式的放开来报复民众，它告诉你，你要闹的话，我要让你看到闹的后果是什么。它用这种极端的方式一方面消耗了自己的公信力，另一方面又以此加强了对民众的控制力。这是非常没有人性的行为。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%211559%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faf8da7f6-48ef-4d53-a5c9-d0b97dd0d434_368x270.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%211559%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faf8da7f6-48ef-4d53-a5c9-d0b97dd0d434_368x270.jpeg&q=75)
 
 铤而走险出来寻求庇护，是因为在国内的状态已经无法再支撑我继续生活下去了
 
@@ -7944,7 +7944,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21n6DZ%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8a9de72b-945f-48ce-af56-7c735931b4cc_1280x1184.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21uss3%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2b634324-7293-4cda-a87a-84f26c757cc3_1280x1184.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21uss3%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2b634324-7293-4cda-a87a-84f26c757cc3_1280x1184.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21IMfY%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fdb0539ec-c764-499c-bf37-0cf4c8a4ff8c_1280x1184.png&q=75)
 
@@ -7956,7 +7956,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 2020年8月， 李公开自己的指定居所监视居住的细节经历 。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21I4hT%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7e97ab57-d161-4fdb-b5e5-c9f1422b3a28_1080x600.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21I4hT%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7e97ab57-d161-4fdb-b5e5-c9f1422b3a28_1080x600.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%218x4L%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff0191f39-f862-4079-911e-6219a8a628ac_2224x1668.png&q=75)
 
@@ -8282,7 +8282,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 这所学校被称作是藏人的哈佛大学，它的被迫关停对整个藏地的意义重大。如今，身在海外的我听闻学校被迫关停的消息，看到朋友圈里的藏人伙伴们以泪洗面，却因为微信的审查机制，连用母语发表哀痛的机会都没有。我强烈地感到远方的学校和遥远的哭声牵动我心，都与我息息相关。身在海外的我决定把这一切都写下来。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CHeJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F07b65eb6-2fbf-420c-a45e-fb463f330057_1009x758.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CHeJ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F07b65eb6-2fbf-420c-a45e-fb463f330057_1009x758.jpeg&q=75)
 
 吉美坚赞（下称校长）是果洛当地一名僧人，他于1994年创立拉加学校，这是青海省第一所民办福利学校，也是当时藏地首屈一指的教育改革。
 
@@ -8314,7 +8314,7 @@ June举自己的例子说，ta和维吾尔同学今年也一起在学校张贴�
 
 拉加学校是一所男校。在海拔近4000米的牧区，黄河上游的岸边草地上，除了有自由奔跑的兔子、土拨鼠、闲散的牧牛牧羊，还有学生成群成列的散开而坐，背诵每日学习的重点知识，每天傍晚清晨，朗朗的读书声在校园里传响，可谓是学校一景。另外，学生们不分僧俗，每天都有一对一或者一对多的辩论，他们手拿念珠，常常争得面红耳赤、口沫飞溅，我虽然听不懂，但也能感到他们年轻的活力和执着。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%219u6C%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fcb9d8539-bd06-435e-a592-3228040ddbcf_1080x493.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%219u6C%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fcb9d8539-bd06-435e-a592-3228040ddbcf_1080x493.jpeg&q=75)
 
 校长为学校命名为雪域知明院（意为雪域智慧宝洲）。学校的课余时间，除了每日的在室外的群体朗诵和辩经，还有每周固定时间举行的丰富多彩的活动，如藏汉英三语辩论会、演讲比赛、脑筋急转弯、诗歌朗诵会、绕口令、相声小品、历史问答、科技、法律常识问答比赛，甚至还有作文竞赛，藏语新语术语翻译比赛等等。几乎所有的活动都是由学生自己组织，由高年级学长传承给学弟经验。
 
@@ -8430,7 +8430,7 @@ T老师的态度却很乐观，Ta告诉我，一切都没有定数，也许学�
 
 关校的消息最后传到的，是在学校教了四年汉语文的L老师。她直到看到学生们用僧袍和哈达掩面哭泣、走出校门的那一刻她才知道，学校真的要关掉了。她是个修行人，在学校教了四年书，不问世事，甚至不在学校的教师群里，因为她读不懂藏文。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kwQn%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd82b4e09-8781-4038-a72f-1769ccda4e4f_926x521.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kwQn%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd82b4e09-8781-4038-a72f-1769ccda4e4f_926x521.jpeg&q=75)
 
 拉加学校的最后一课，没有人在黑板上写下“法兰西万岁”。毕业生们在毕业典礼上听到了学校要停办的消息，他们身着绿色的绶带，听着台上老师对他们未来人生的鼓励，他们低下头，抹着眼泪。高一高二的学生也不会在拉加学校有毕业典礼了，毕业生走后，他们也被聚集在一起，听着老师说：学校要关了，你们今天也毕业了。
 
@@ -9512,7 +9512,7 @@ Hello大家好，我的英文名字是Sophie（張詠瑛），目前在纽泽西
 
 我铺陈这么久是为了讲说，这个感觉呢，就是我觉得在白纸运动发生的时候，在INS上一直刷讯息，然后就是从彭立发在四通桥挂布条的那一天开始，我就follow，然后观察我自己的情绪，发现蛮开心的。我开心的原因是我觉得长久以来的那个感觉疏通了一点点。我没办法解释为什么，以及谁帮我疏通，但我知道那个感受。我后来一直follow各种INS的账号。有一些台湾朋友可能跟我有很类似的感受，人也在美国，他们也会互相分享，说有像热风这样的团体或别的团体，有办线下见面的活动，有机会的时候大家就会想来参加，然后认识中国朋友，彼此聊天看看。▶
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21pMXU%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9cd10463-0feb-4459-8f75-164c3b7beaa7_2890x2890.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21pMXU%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9cd10463-0feb-4459-8f75-164c3b7beaa7_2890x2890.jpeg&q=75)
 
 > 原文出處：[莽原热风 | 与台湾朋友聊聊：去殖民化与社会运动（上）](https://read.mangmang.run/p/f22)｜授權：CC BY-NC-ND 2.0
 

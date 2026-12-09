@@ -1,36 +1,242 @@
-## 巨型灯笼上的500张竹根雕刻人脸
+## 越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明
 
 *2026-12-09*
 
-由艺人黄方红制作的高4米、重近800公斤的巨型灯笼以500张由竹根手工雕刻而成的人脸这一独特之处吸引许多游客驻足观赏并给他们留下深刻的印象。
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR7qvUWrs2xW-DDS__ggI_tDhOO7EsLlUWa8RteqPW4Og/kyket.jpg.webp)
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSfJAofEAZ2Cgqi7DHFCtgAFxwheYQQ3i8vRjKf2_TH1Q/denlong.jpg.webp)
+2026年12月09日星期三 23:19
 
-2026年12月02日星期三 13:59
+越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明
 
-越南佳丽丁氏青垂荣获2026年东南亚女企业家小姐桂冠
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。值此机会，双方发表了关于在新时期进一步发展越塔友好和全面互利合作关系的联合声明。
 
-在11月30日晚于岘港市举行的决赛之夜中，越南佳丽丁氏青垂击败诸多国内外佳丽，成功摘下2026 年东南亚女企业家小姐桂冠。
-
-> 原文出處：[巨型灯笼上的500张竹根雕刻人脸](https://cn.nhandan.vn/article-post164062.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+> 原文出處：[越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明](https://cn.nhandan.vn/article-post164078.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
-## 海外越南人可通过税务部门官网查询暂缓出境信息
+## 潘文江大将会见斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克
 
 *2026-12-09*
 
-海外越南人无需登录eTax Mobile应用程序，即可通过越南税务部门官方网站查询暂缓出境通知及个人纳税情况。这项便民措施旨在帮助无法完成电子身份认证的海外越南人提前了解自身税务状况，避免因欠税影响回国行程。
+12月9日下午，越共中央政治局委员、中央军委副书记、政府副总理、国防部长潘文江大将在河内会见了斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克。
 
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSeFfaJoHBb-ndEECNXoyd8HkO3i02eaoDnB-9VyY4dbg/etax.jpg.webp)
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ-rzPhBw8XdZbvbXDIPAPXjNGvLHoTm4iqV0DQ2f6sHA/qp2.png.webp)
 
-2026年12月07日星期一 21:48
+2026年12月09日星期三 23:19
 
-美国佐治亚大学研究团队利用环境DNA技术协助越南搜寻失踪烈士遗骸
+越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明
 
-美国佐治亚大学有一支研究团队，专门从事失踪人员遗骸搜寻、收迁和身份鉴定工作。佐治亚大学富兰克林文理学院副院长斯蒂芬·米姆（Stephen Mihm）教授表示，利用技术搜寻人体遗骸、为越南提供支持的项目正在搭建人与人之间的联系，并产生切实影响。
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。值此机会，双方发表了关于在新时期进一步发展越塔友好和全面互利合作关系的联合声明。
 
-> 原文出處：[海外越南人可通过税务部门官网查询暂缓出境信息](https://cn.nhandan.vn/article-post164059.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+> 原文出處：[潘文江大将会见斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克](https://cn.nhandan.vn/article-post164076.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 以勒阿弗尔与岘港合作为纽带 推动越法地方合作
+
+*2026-12-09*
+
+12月8日，越共中央书记处书记、政府副总理范氏清茶在政府总部会见来访的法国勒阿弗尔市负责文化与国际事务的副市长、法国城市联合会（Cités Unies France）越南国家小组主席卡罗琳·勒克莱尔（Caroline Leclercq）。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1LfLy3XtCQxEYM9uf7nrBTV5l_EUedF0Td-3ON4tMeNw/1-8342.jpg.webp)
+
+2026年12月09日星期三 23:19
+
+越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明
+
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。值此机会，双方发表了关于在新时期进一步发展越塔友好和全面互利合作关系的联合声明。
+
+> 原文出處：[以勒阿弗尔与岘港合作为纽带 推动越法地方合作](https://cn.nhandan.vn/article-post164072.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 第十五次越美政治、安全、国防对话在河内举行
+
+*2026-12-09*
+
+12月9日，越南外交部副部长邓黄江与美国国务院助理国务卿弗利特·怀特在河内共同主持第十五次越美政治、安全、国防对话。
+
+![圖片](https://cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg)
+
+2026年12月09日星期三 23:19
+
+越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明
+
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。值此机会，双方发表了关于在新时期进一步发展越塔友好和全面互利合作关系的联合声明。
+
+> 原文出處：[第十五次越美政治、安全、国防对话在河内举行](https://cn.nhandan.vn/article-post164075.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南国会主席陈青敏造访哈萨克斯坦Alem.AI国际人工智能中心【组图】
+
+*2026-12-09*
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTvtBWj_ezKNzo6Q5_Qhus58XG8fCSmVKghKMP9LMzuzQ/ai.jpg.webp)
+
+2026年12月09日星期三 23:12
+
+越南国会主席陈青敏造访哈萨克斯坦Alem.AI国际人工智能中心【组图】
+
+2026年12月9日下午（当地时间），在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏和越南高级代表团在首都阿斯塔纳访问哈萨克斯坦Alem.AI国际人工智能中心。该中心是哈萨克斯坦人工智能发展战略中的重点项目之一。
+
+> 原文出處：[越南国会主席陈青敏造访哈萨克斯坦Alem.AI国际人工智能中心【组图】](https://cn.nhandan.vn/article-post164073.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南政府总理黎明兴会见塔吉克斯坦总统埃莫马利·拉赫蒙
+
+*2026-12-09*
+
+会见中，黎明兴总理强调，越南一向重视并希望不断巩固和发展越塔传统友谊与良好合作关系。他重申，越南政府将同塔方密切配合，有效落实两国高层达成的共识和协议。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgm91CZn6KxAO5iPUXwNcKkJ_qCQ0WvAxDacU64z4HPug/5-8848.jpg.webp)
+
+2026年12月09日星期三 23:19
+
+越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明
+
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。值此机会，双方发表了关于在新时期进一步发展越塔友好和全面互利合作关系的联合声明。
+
+> 原文出處：[越南政府总理黎明兴会见塔吉克斯坦总统埃莫马利·拉赫蒙](https://cn.nhandan.vn/article-post164071.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 马来西亚武装部队总司令对越南进行正式访问
+
+*2026-12-09*
+
+阮新疆大将在会谈上表示，马来西亚武装部队总司令及夫人和代表团首次访问越南具有重要意义，正直越马双边关系强劲发展，2024年11月两国关系提升为全面战略伙伴关系。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhoXyHW0iKStHCvV6ygyaNN4TcwPZtlkhE5BIVyDA9Jjs52ElJGlhN59VgrtjdI92BAHAhvcxulV93AwPGdQXJH/0912-tu-lenh-quoc-phong-malaysia-tham-viet-nam.jpg.webp)
+
+2026年12月09日星期三 23:19
+
+越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明
+
+应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，塔吉克斯坦共和国总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。值此机会，双方发表了关于在新时期进一步发展越塔友好和全面互利合作关系的联合声明。
+
+> 原文出處：[马来西亚武装部队总司令对越南进行正式访问](https://cn.nhandan.vn/article-post164070.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲
+
+*2026-12-09*
+
+正在对哈萨克斯坦进行正式访问的越南国会主席陈青敏当地时间12月9日访问欧亚国立大学——哈萨克斯坦和中亚地区知名培训、研究中心，并在该校发表施政演讲。哈萨克斯坦库鲁尔泰副主席努尔兰·别克纳扎罗夫在座。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgKRyEme71H8q05LsHnbX_68J-EiPuD2kk4_qeYTS7rkw/ctqh.jpg.webp)
+
+2026年10月01日星期四 10:46
+
+越南国会副主席阮氏清访问瑞士并举行工作会谈
+
+9月28日至30日，越共中央委员、国会副主席阮氏清率越南国会代表团对瑞士联邦进行工作访问。
+
+> 原文出處：[越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲](https://cn.nhandan.vn/article-post164064.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南政府总理黎明兴会见塔吉克斯坦总统拉赫蒙【组图】
+
+*2026-12-09*
+
+越南政府总理黎明兴12月9日下午在河内会见了对越南进行正式访问的塔吉克斯坦共和国总统埃莫马利·拉赫蒙。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg0Es7famYYzIjhSvEERmrGJ_qCQ0WvAxDacU64z4HPug/1-2995.jpg.webp)
+
+2026年12月09日星期三 23:12
+
+越南国会主席陈青敏造访哈萨克斯坦Alem.AI国际人工智能中心【组图】
+
+2026年12月9日下午（当地时间），在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏和越南高级代表团在首都阿斯塔纳访问哈萨克斯坦Alem.AI国际人工智能中心。该中心是哈萨克斯坦人工智能发展战略中的重点项目之一。
+
+> 原文出處：[越南政府总理黎明兴会见塔吉克斯坦总统拉赫蒙【组图】](https://cn.nhandan.vn/article-post164066.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南国会主席陈青敏荣获欧亚国立大学“荣誉教授”称号【组图】
+
+*2026-12-09*
+
+当地时间12月9日下午，正在对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏在阿斯塔纳发表施政演讲，并在欧亚国立大学获颁“荣誉教授”称号。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg7brH_Se3eBKCjmlp0APKIJ_qCQ0WvAxDacU64z4HPug/1-6465.jpg.webp)
+
+2026年12月09日星期三 23:12
+
+越南国会主席陈青敏造访哈萨克斯坦Alem.AI国际人工智能中心【组图】
+
+2026年12月9日下午（当地时间），在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏和越南高级代表团在首都阿斯塔纳访问哈萨克斯坦Alem.AI国际人工智能中心。该中心是哈萨克斯坦人工智能发展战略中的重点项目之一。
+
+> 原文出處：[越南国会主席陈青敏荣获欧亚国立大学“荣誉教授”称号【组图】](https://cn.nhandan.vn/article-post164068.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫
+
+*2026-12-09*
+
+哈萨克斯坦总理奥尔扎斯·别克捷诺夫强调，哈萨克斯坦将越南视为本地区的重要伙伴，愿在包括议会渠道在内的各层级、各渠道加强同越南的合作。哈萨克斯坦政府将努力推进落实两国高层达成的共识和承诺，推动双边关系在各领域全面发展。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhmftak1Ifcq0nHhMpRwWkJWLIJUD61C8ybQu5xM5i8eQ/hoi-kien.jpg.webp)
+
+2026年12月08日星期二 23:32
+
+12月8日下午，胡志明市人民委员会主席黎国峰会见了在对越南进行正式访问期间造访胡志明市的捷克共和国总理安德烈·巴比什（Andrej Babis ）。
+
+> 原文出處：[越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫](https://cn.nhandan.vn/article-post164067.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南政府副总理范氏清茶：'500个昼夜行动'取得全面成果，弘扬饮水思源传统美德
+
+*2026-12-09*
+
+截至2026年12月4日，越南全国共搜寻归葬烈士遗骸5183具，完成“500个昼夜行动”既定目标的74%，其中184具烈士遗骸已确认身份。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSNXpPXNnmLxUuO7KOhLmsiCbXkgSouFRwmfomEFZrNRw/thanhtra.jpg.webp)
+
+2026年12月08日星期二 09:19
+
+2026年共梳理7000余份法律规范性文件
+
+在全国范围内开展法律规范性文件体系全面梳理工作过程中，截至2026年10月31日，中央及地方各级机构已确定并汇总了43701份现行有效或尚未生效、属于全面梳理对象和范围的法律规范性文件。
+
+> 原文出處：[越南政府副总理范氏清茶：'500个昼夜行动'取得全面成果，弘扬饮水思源传统美德](https://cn.nhandan.vn/article-post164060.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 菲律宾国防部长对越南进行正式访问
+
+*2026-12-09*
+
+12月9日，越共中央政治局委员、政府副总理、国防部长潘文江大将在国防部总部主持仪式，欢迎菲律宾国防部长吉尔伯托·C·特奥多罗二世正式访越。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTqwcS64NWEF4L9xDerAVTRSdM9XAPFeVYyh6HsdiCdzA/quocphong.jpg.webp)
+
+2026年12月09日星期三 10:45
+
+12月8日晚，捷克总理安德烈·巴比什离开胡志明市，圆满结束应越南政府总理黎明兴邀请对越南进行的正式访问。
+
+> 原文出處：[菲律宾国防部长对越南进行正式访问](https://cn.nhandan.vn/article-post164056.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 老挝与越南加快解决双方战略项目中存在的问题和障碍
+
+*2026-12-09*
+
+12月8日，老挝副总理兼财政部部长、老越合作委员会主席桑提帕·丰威汉主持召开会议，就预计于2027年初举行的老越双边合作政府间联合委员会第49次会议文件草案征求意见。
+
+![圖片](https://cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg)
+
+2026年12月09日星期三 10:45
+
+12月8日晚，捷克总理安德烈·巴比什离开胡志明市，圆满结束应越南政府总理黎明兴邀请对越南进行的正式访问。
+
+> 原文出處：[老挝与越南加快解决双方战略项目中存在的问题和障碍](https://cn.nhandan.vn/article-post164074.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -50,22 +256,6 @@
 
 
 ---
-## 越南多项倡议在2027年APEC非正式高官会上获广泛支持
-
-*2026-12-09*
-
-12月7日至9日，2027年亚太经合组织（APEC）非正式高官会（ISOM）在越南嘉莱省举行并圆满闭幕，近400名各成员经济体高级官员、国际组织代表、专家及企业界人士出席。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQfBo71jw9OgxnIwaaeWhmCnSiyQenwNArSajAvtIuhQBOkPoYV82__Sgasx_dzLii1wIkndlo13KSdB5MNvZiEYLac6W899eHeVuDVjZVeEQ/vnanet-potal-isom-apec-2027-be-mac-phien-hop-som-toan-the.jpg.webp)
-
-2026年11月23日星期一 22:51
-
-古巴《波希米亚》（Bohemia）杂志近日刊登了作者玛丽亚·维多利亚·巴尔德斯·罗达（Maria Victoria Valdes Rodda）的文章，高度赞扬了越南始终砥砺前行、不断谋求发展与革新以及凝聚团结力量的精神。
-
-> 原文出處：[越南多项倡议在2027年APEC非正式高官会上获广泛支持](https://cn.nhandan.vn/article-post164055.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
 ## 河内市研究设立自由贸易区
 
 *2026-12-09*
@@ -77,214 +267,6 @@
 河内市人民委员会责成市工贸局牵头研究并推进设立首都自由贸易区和自由经济区，同时发展配套产业、完善基础设施，支持国内企业融入外商直接投资（FDI）企业的价值链和供应链。
 
 > 原文出處：[河内市研究设立自由贸易区](https://cn.nhandan.vn/article-post164061.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲
-
-*2026-12-09*
-
-正在对哈萨克斯坦进行正式访问的越南国会主席陈青敏当地时间12月9日访问欧亚国立大学——哈萨克斯坦和中亚地区知名培训、研究中心，并在该校发表施政演讲。哈萨克斯坦库鲁尔泰副主席努尔兰·别克纳扎罗夫在座。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgKRyEme71H8q05LsHnbX_68J-EiPuD2kk4_qeYTS7rkw/ctqh.jpg.webp)
-
-2026年12月09日星期三 20:01
-
-越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫
-
-哈萨克斯坦总理奥尔扎斯·别克捷诺夫强调，哈萨克斯坦将越南视为本地区的重要伙伴，愿在包括议会渠道在内的各层级、各渠道加强同越南的合作。哈萨克斯坦政府将努力推进落实两国高层达成的共识和承诺，推动双边关系在各领域全面发展。
-
-> 原文出處：[越南国会主席陈青敏在哈萨克斯坦欧亚国立大学发表施政演讲](https://cn.nhandan.vn/article-post164064.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南政府总理黎明兴会见塔吉克斯坦总统拉赫蒙【组图】
-
-*2026-12-09*
-
-越南政府总理黎明兴12月9日下午在河内会见了对越南进行正式访问的塔吉克斯坦共和国总统埃莫马利·拉赫蒙。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg0Es7famYYzIjhSvEERmrGJ_qCQ0WvAxDacU64z4HPug/1-2995.jpg.webp)
-
-2026年12月09日星期三 20:20
-
-越南国会主席陈青敏荣获欧亚国立大学“荣誉教授”称号【组图】
-
-当地时间12月9日下午，正在对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏在阿斯塔纳发表施政演讲，并在欧亚国立大学获颁“荣誉教授”称号。
-
-> 原文出處：[越南政府总理黎明兴会见塔吉克斯坦总统拉赫蒙【组图】](https://cn.nhandan.vn/article-post164066.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南国会主席陈青敏荣获欧亚国立大学“荣誉教授”称号【组图】
-
-*2026-12-09*
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg7brH_Se3eBKCjmlp0APKIJ_qCQ0WvAxDacU64z4HPug/1-6465.jpg.webp)
-
-2026年12月09日星期三 20:20
-
-越南国会主席陈青敏荣获欧亚国立大学“荣誉教授”称号【组图】
-
-当地时间12月9日下午，正在对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏在阿斯塔纳发表施政演讲，并在欧亚国立大学获颁“荣誉教授”称号。
-
-> 原文出處：[越南国会主席陈青敏荣获欧亚国立大学“荣誉教授”称号【组图】](https://cn.nhandan.vn/article-post164068.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫
-
-*2026-12-09*
-
-哈萨克斯坦总理奥尔扎斯·别克捷诺夫强调，哈萨克斯坦将越南视为本地区的重要伙伴，愿在包括议会渠道在内的各层级、各渠道加强同越南的合作。哈萨克斯坦政府将努力推进落实两国高层达成的共识和承诺，推动双边关系在各领域全面发展。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhmftak1Ifcq0nHhMpRwWkJWLIJUD61C8ybQu5xM5i8eQ/hoi-kien.jpg.webp)
-
-2026年12月09日星期三 20:54
-
-二十国集团峰会为推动越美合作开辟更多机遇
-
-美国咨询与投资公司SRO Partners首席执行官萨姆·范（Sam Van）在接受越通社记者采访时认为，美国是越南最大的出口市场，此次G20峰会为双方提供了探讨如何推动这一增长朝着长期平衡与可持续方向发展的契机。
-
-> 原文出處：[越南国会主席陈青敏会见哈萨克斯坦总理奥尔扎斯·别克捷诺夫](https://cn.nhandan.vn/article-post164067.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南政府副总理范氏清茶：'500个昼夜行动'取得全面成果，弘扬饮水思源传统美德
-
-*2026-12-09*
-
-截至2026年12月4日，越南全国共搜寻归葬烈士遗骸5183具，完成“500个昼夜行动”既定目标的74%，其中184具烈士遗骸已确认身份。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSNXpPXNnmLxUuO7KOhLmsiCbXkgSouFRwmfomEFZrNRw/thanhtra.jpg.webp)
-
-2026年12月09日星期三 20:59
-
-海外越南人可通过税务部门官网查询暂缓出境信息
-
-海外越南人无需登录eTax Mobile应用程序，即可通过越南税务部门官方网站查询暂缓出境通知及个人纳税情况。这项便民措施旨在帮助无法完成电子身份认证的海外越南人提前了解自身税务状况，避免因欠税影响回国行程。
-
-> 原文出處：[越南政府副总理范氏清茶：'500个昼夜行动'取得全面成果，弘扬饮水思源传统美德](https://cn.nhandan.vn/article-post164060.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 菲律宾国防部长对越南进行正式访问
-
-*2026-12-09*
-
-12月9日，越共中央政治局委员、政府副总理、国防部长潘文江大将在国防部总部主持仪式，欢迎菲律宾国防部长吉尔伯托·C·特奥多罗二世正式访越。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTqwcS64NWEF4L9xDerAVTRSdM9XAPFeVYyh6HsdiCdzA/quocphong.jpg.webp)
-
-2026年12月09日星期三 20:54
-
-二十国集团峰会为推动越美合作开辟更多机遇
-
-美国咨询与投资公司SRO Partners首席执行官萨姆·范（Sam Van）在接受越通社记者采访时认为，美国是越南最大的出口市场，此次G20峰会为双方提供了探讨如何推动这一增长朝着长期平衡与可持续方向发展的契机。
-
-> 原文出處：[菲律宾国防部长对越南进行正式访问](https://cn.nhandan.vn/article-post164056.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越共中央书记处常务书记陈锦秀：越通社维持主力新闻机构地位 加快数字化转型
-
-*2026-12-09*
-
-12月9日上午，越通社在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席会议并发表指导讲话。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRsrKUMXv9YnleAel0QkkNv0jTKMoDlWnai0X4K9wQymw/1-9298.jpg.webp)
-
-2026年12月09日星期三 21:00
-
-由艺人黄方红制作的高4米、重近800公斤的巨型灯笼以500张由竹根手工雕刻而成的人脸这一独特之处吸引许多游客驻足观赏并给他们留下深刻的印象。
-
-> 原文出處：[越共中央书记处常务书记陈锦秀：越通社维持主力新闻机构地位 加快数字化转型](https://cn.nhandan.vn/article-post164058.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南国会主席陈青敏参观哈萨克斯坦国家博物馆
-
-*2026-12-09*
-
-在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏及夫人与越南高级代表团于当地时间9日上午参观了哈萨克斯坦国家博物馆。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQIZxfu_Wi9QBkIW_QXQEdDzNemasnqCjKxxHjSQN7b8Q/baotang.jpg.webp)
-
-2026年12月09日星期三 20:54
-
-二十国集团峰会为推动越美合作开辟更多机遇
-
-美国咨询与投资公司SRO Partners首席执行官萨姆·范（Sam Van）在接受越通社记者采访时认为，美国是越南最大的出口市场，此次G20峰会为双方提供了探讨如何推动这一增长朝着长期平衡与可持续方向发展的契机。
-
-> 原文出處：[越南国会主席陈青敏参观哈萨克斯坦国家博物馆](https://cn.nhandan.vn/article-post164048.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈
-
-*2026-12-09*
-
-越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙确定，经贸和投资合作是今后优先发展的方向；一致同意为两国企业界加强对接创造便利条件，推动贸易促进活动，互相交换各自国家有需求的商品目录以及贸易、投资信息，努力进一步提高双边贸易额。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRoGHKrLkPXkddeG4H-uropcDPS2cDDAf39gXDnzBHa5Q/hoidam.jpg.webp)
-
-2026年12月09日星期三 20:54
-
-二十国集团峰会为推动越美合作开辟更多机遇
-
-美国咨询与投资公司SRO Partners首席执行官萨姆·范（Sam Van）在接受越通社记者采访时认为，美国是越南最大的出口市场，此次G20峰会为双方提供了探讨如何推动这一增长朝着长期平衡与可持续方向发展的契机。
-
-> 原文出處：[越共中央总书记、国家主席苏林与塔吉克斯坦总统拉赫蒙举行会谈](https://cn.nhandan.vn/article-post164063.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南国会主席陈青敏参观哈萨克斯坦国家博物馆【组图】
-
-*2026-12-09*
-
-正在对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏及夫人与越南高级代表团于当地时间12月9日上午参观了哈萨克斯坦国家博物馆。哈萨克斯坦议会副议长努尔兰·别克纳扎罗夫陪同参观。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjlboSloTeXORzm1-TmzmWC8XG8fCSmVKghKMP9LMzuzQ/1-603.jpg.webp)
-
-2026年12月09日星期三 20:20
-
-越南国会主席陈青敏荣获欧亚国立大学“荣誉教授”称号【组图】
-
-当地时间12月9日下午，正在对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏在阿斯塔纳发表施政演讲，并在欧亚国立大学获颁“荣誉教授”称号。
-
-> 原文出處：[越南国会主席陈青敏参观哈萨克斯坦国家博物馆【组图】](https://cn.nhandan.vn/article-post164053.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越共中央总书记、国家主席苏林与塔吉克斯坦总统埃莫马利·拉赫蒙共同签署联合声明【组图】
-
-*2026-12-09*
-
-12月9日上午，在国会大厦举行会谈后，越共中央总书记、国家主席苏林与塔吉克斯坦总统埃莫马利·拉赫蒙共同签署《越南社会主义共和国与塔吉克斯坦共和国关于在新时代继续发展友好关系和互利全面合作的联合声明》。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSoyYxlECeznrf4t8BJ02k4J_qCQ0WvAxDacU64z4HPug/ky2.jpg.webp)
-
-2026年12月07日星期一 22:32
-
-越南国会主席陈青敏会见捷克共和国总理安德烈·巴比什【组图】
-
-越南国会主席陈青敏12月7日在国会大厦会见于12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
-
-> 原文出處：[越共中央总书记、国家主席苏林与塔吉克斯坦总统埃莫马利·拉赫蒙共同签署联合声明【组图】](https://cn.nhandan.vn/article-post164044.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 越南侨胞代表团入陵瞻仰胡志明主席遗容【组图】
-
-*2026-12-09*
-
-在出席第五届全球海外越南人会议期间，越南侨胞代表团12月9日上午敬献花圈并入陵瞻仰胡志明主席遗容，在主席府参观胡志明主席遗迹区。
-
-![越共中央总书记、国家主席苏林和Vingroup集团董事长范日旺出席典礼。](https://cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXneWoGFPT1F7sl2RqcsJzjH/tbt.jpg.avif)
-
-越共中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼【组图】
-
-> 原文出處：[越南侨胞代表团入陵瞻仰胡志明主席遗容【组图】](https://cn.nhandan.vn/article-post164040.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -326,9 +308,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAETiBqWVyzgWhfwCcNphlpnHkO3i02eaoDnB-9VyY4dbg/hson9877.jpg.webp)
 
-2026年12月09日星期三 21:00
+2026年12月09日星期三 23:12
 
-由艺人黄方红制作的高4米、重近800公斤的巨型灯笼以500张由竹根手工雕刻而成的人脸这一独特之处吸引许多游客驻足观赏并给他们留下深刻的印象。
+越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动
+
+12月6日至7日，越南驻匈牙利兼驻克罗地亚大使馆在两国主办了多项文化外交和慈善活动，为宣传越南形象，同时在国际社会传播友爱、团结与互助精神作出了贡献。
 
 > 原文出處：[“V2纯净之美”：传递对自然的热爱，弘扬人文价值](https://cn.nhandan.vn/article-post163962.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -376,9 +360,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrw61N-2Hdw_InnitylEkM2f0N4Z8UnwIZXejXtjpy-VXEMBhKSQB6wcYCpo_1lOaSWFdp2SrtThTmnynNqKPDAWLIJUD61C8ybQu5xM5i8eQ/vnanet-potal-dai-su-nguyen-thanh-le-tra-loi-phong-van.jpg.webp)
 
-2026年12月09日星期三 18:34
+2026年12月09日星期三 23:13
 
-12月9日，越共中央政治局委员、政府副总理、国防部长潘文江大将在国防部总部主持仪式，欢迎菲律宾国防部长吉尔伯托·C·特奥多罗二世正式访越。
+潘文江大将会见斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克
+
+12月9日下午，越共中央政治局委员、中央军委副书记、政府副总理、国防部长潘文江大将在河内会见了斯洛伐克副总理兼国防部长罗伯特·卡利尼亚克。
 
 > 原文出處：[推动越哈议会合作，拓展同中亚地区互联互通](https://cn.nhandan.vn/article-post163862.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -402,19 +388,99 @@
 
 
 ---
+## 越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动
+
+*2026-12-09*
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnT-vu1uMzFaE7POIhQIPU51x-dazIJWSrTyBAFfvOT3wg/vanhoa.jpg.webp)
+
+2026年12月09日星期三 23:12
+
+越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动
+
+12月6日至7日，越南驻匈牙利兼驻克罗地亚大使馆在两国主办了多项文化外交和慈善活动，为宣传越南形象，同时在国际社会传播友爱、团结与互助精神作出了贡献。
+
+> 原文出處：[越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动](https://cn.nhandan.vn/article-post164077.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 就全球安全与发展保持对话的价值
+
+*2026-12-09*
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2h0LqkOCEsk4rvJV6r5wrcpCk1RNfCdzf9gd5gFU7d6Q/1.jpg.webp)
+
+2026年12月09日星期三 20:37
+
+以“重塑全球信任”为主题的多哈论坛在卡塔尔举行，重点讨论安全与发展挑战，寻求在日益激烈的战略竞争、面临挑战的国际承诺以及效力下降的对话机制等背景下恢复国家间信任的解决方案。论坛期间，各方为寻求解决美伊冲突的途径而展开的密集外交接触表明，尽管存在诸多障碍，对话仍然是防止紧张局势失控的不可替代的途径。
+
+> 原文出處：[就全球安全与发展保持对话的价值](https://cn.nhandan.vn/article-post164069.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 巨型灯笼上的500张竹根雕刻人脸
+
+*2026-12-09*
+
+由艺人黄方红制作的高4米、重近800公斤的巨型灯笼以500张由竹根手工雕刻而成的人脸这一独特之处吸引许多游客驻足观赏并给他们留下深刻的印象。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSfJAofEAZ2Cgqi7DHFCtgAFxwheYQQ3i8vRjKf2_TH1Q/denlong.jpg.webp)
+
+2026年12月09日星期三 23:12
+
+越南驻匈牙利兼驻克罗地亚使馆举办系列慈善与文化推广活动
+
+12月6日至7日，越南驻匈牙利兼驻克罗地亚大使馆在两国主办了多项文化外交和慈善活动，为宣传越南形象，同时在国际社会传播友爱、团结与互助精神作出了贡献。
+
+> 原文出處：[巨型灯笼上的500张竹根雕刻人脸](https://cn.nhandan.vn/article-post164062.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 海外越南人可通过税务部门官网查询暂缓出境信息
+
+*2026-12-09*
+
+海外越南人无需登录eTax Mobile应用程序，即可通过越南税务部门官方网站查询暂缓出境通知及个人纳税情况。这项便民措施旨在帮助无法完成电子身份认证的海外越南人提前了解自身税务状况，避免因欠税影响回国行程。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSeFfaJoHBb-ndEECNXoyd8HkO3i02eaoDnB-9VyY4dbg/etax.jpg.webp)
+
+2026年12月08日星期二 09:19
+
+2026年共梳理7000余份法律规范性文件
+
+在全国范围内开展法律规范性文件体系全面梳理工作过程中，截至2026年10月31日，中央及地方各级机构已确定并汇总了43701份现行有效或尚未生效、属于全面梳理对象和范围的法律规范性文件。
+
+> 原文出處：[海外越南人可通过税务部门官网查询暂缓出境信息](https://cn.nhandan.vn/article-post164059.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南多项倡议在2027年APEC非正式高官会上获广泛支持
+
+*2026-12-09*
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQfBo71jw9OgxnIwaaeWhmCnSiyQenwNArSajAvtIuhQBOkPoYV82__Sgasx_dzLii1wIkndlo13KSdB5MNvZiEYLac6W899eHeVuDVjZVeEQ/vnanet-potal-isom-apec-2027-be-mac-phien-hop-som-toan-the.jpg.webp)
+
+2026年12月09日星期三 20:58
+
+越南多项倡议在2027年APEC非正式高官会上获广泛支持
+
+12月7日至9日，2027年亚太经合组织（APEC）非正式高官会（ISOM）在越南嘉莱省举行并圆满闭幕，近400名各成员经济体高级官员、国际组织代表、专家及企业界人士出席。
+
+> 原文出處：[越南多项倡议在2027年APEC非正式高官会上获广泛支持](https://cn.nhandan.vn/article-post164055.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ## 从国际游客接待量创新高到保持市场发展势头
 
 *2026-12-09*
 
-今年前11个月，越南国际游客接待量创下历史新高，彰显了越南旅游业的吸引力和强劲的突破性增长能力。当前面临的课题是如何充分利用年底旅游旺季，实现增长目标，保持市场发展势头，为下一阶段发展注入可持续动力。
-
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iletwdhkdlgEy3PVnRneZCHkO3i02eaoDnB-9VyY4dbg/912giunhip.jpg.webp)
 
-2026年12月03日星期四 17:10
+2026年12月09日星期三 20:55
 
-2026年前11个月越南国际游客到访量达2160万人次
+从国际游客接待量创新高到保持市场发展势头
 
-据越南国家旅游局统计，2026年前11个月，越南接待国际游客2160万人次，同比增长12.6%。
+今年前11个月，越南国际游客接待量创下历史新高，彰显了越南旅游业的吸引力和强劲的突破性增长能力。当前面临的课题是如何充分利用年底旅游旺季，实现增长目标，保持市场发展势头，为下一阶段发展注入可持续动力。
 
 > 原文出處：[从国际游客接待量创新高到保持市场发展势头](https://cn.nhandan.vn/article-post164054.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -442,13 +508,13 @@
 
 *2026-12-09*
 
+美国咨询与投资公司SRO Partners首席执行官萨姆·范（Sam Van）在接受越通社记者采访时认为，美国是越南最大的出口市场，此次G20峰会为双方提供了探讨如何推动这一增长朝着长期平衡与可持续方向发展的契机。
+
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnToa1O-EGYrNm9HbT9LCR6ZJ_qCQ0WvAxDacU64z4HPug/sro.jpg.webp)
 
-2026年12月09日星期三 20:54
+2026年12月09日星期三 10:45
 
-二十国集团峰会为推动越美合作开辟更多机遇
-
-美国咨询与投资公司SRO Partners首席执行官萨姆·范（Sam Van）在接受越通社记者采访时认为，美国是越南最大的出口市场，此次G20峰会为双方提供了探讨如何推动这一增长朝着长期平衡与可持续方向发展的契机。
+12月8日晚，捷克总理安德烈·巴比什离开胡志明市，圆满结束应越南政府总理黎明兴邀请对越南进行的正式访问。
 
 > 原文出處：[二十国集团峰会为推动越美合作开辟更多机遇](https://cn.nhandan.vn/article-post164047.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -462,9 +528,9 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhs_HFSy89JDtai70DbRZQy/hy.jpg.webp)
 
-2026年12月09日星期三 20:58
+2026年12月08日星期二 20:10
 
-河内市人民委员会责成市工贸局牵头研究并推进设立首都自由贸易区和自由经济区，同时发展配套产业、完善基础设施，支持国内企业融入外商直接投资（FDI）企业的价值链和供应链。
+顺化市正着力开展有选择性的招商引资工作，优先吸引技术先进、附加值高、资源利用高效、环境友好且对当地经济具有较强辐射带动能力的投资项目。
 
 > 原文出處：[兴安省位列公共投资资金拨付率较高的省市行列](https://cn.nhandan.vn/article-post164046.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -483,40 +549,6 @@
 11月26日，越南与巴拿马经贸与投资合作混合委员会第二次会议以视频方式在河内和巴拿马城举行，越南工贸部副部长梁皇太和巴拿马工商部副部长奥马尔·托雷斯·德莱昂（Omar Torres De León）共同主持会议。
 
 > 原文出處：[越南嘉莱省吸引300个投资项目 预计投资总额逾402万亿越盾](https://cn.nhandan.vn/article-post164038.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 决定实力的因素
-
-*2026-12-09*
-
-欧盟即将走过充满动荡的2026年，地区安全环境面临的压力日益加大。在应对地缘政治冲突、权力竞争以及网络安全领域威胁等挑战的过程中，坚持战略自主、加强团结，以巩固自身实力、提升国际地位已成为欧盟的必然选择。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiGYesLuY0conRa27WjLHSD-MPBzRn8NCXj0TimSXvlsXcCupe4ZVkJ9M-oJqFPL9BACDhaS-mdj80e7aa3c9qwpoPcIE72lQgIAfpkZBV5P6ph86TicdbYoPLM8Ns2rImkKTVE18J3N_2B3mAVTt3p/vna-potal-nghi-vien-chau-au-de-xuat-lo-trinh-moi-cho-thi-truong-carbon-sau-nam-2030.jpg.webp)
-
-2026年11月18日星期三 18:57
-
-随着近期试图前往西班牙加那利群岛或意大利撒丁岛的非法移民人数激增，移民问题再次成为欧盟2026年议程中的热点。欧盟正致力于收紧边境管控，但这并不足以长期、有效地应对非法移民潮。
-
-> 原文出處：[决定实力的因素](https://cn.nhandan.vn/article-post164051.html)｜授權：版權屬越南人民報（Nhan Dan）所有
-
-
----
-## 2026年中文歌曲演唱比赛颁发3个金奖
-
-*2026-12-09*
-
-12月8日晚，2026年中文歌曲演唱比赛越南全国总决赛暨颁奖典礼在河内欧姬艺术中心举行，为推动越中两国文化艺术交流作出积极贡献。
-
-![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQEj7zCwDzmhpnEohyEksPUHkO3i02eaoDnB-9VyY4dbg/hat1.jpg.webp)
-
-2026年11月16日星期一 22:22
-
-为越中两党两国的高层战略沟通增加一个新维度
-
-在越共中央总书记、国家主席苏林赴中国出席亚太经合组织（APEC）第三十三次领导人非正式会议前夕接受越通社驻京记者的采访时，复旦大学中国与周边关系研究中心主任赵卫华教授强调，苏林总书记、国家主席出席深圳APEC领导人非正式会议并开展系列双边活动，时间节点本身就具有清晰的外交含义。
-
-> 原文出處：[2026年中文歌曲演唱比赛颁发3个金奖](https://cn.nhandan.vn/article-post164036.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -630,11 +662,9 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp)
 
-2026年11月27日星期五 15:52
+2026年12月08日星期二 21:52
 
-时评：面对网络上的'救火'言论应保持冷静
-
-11月25日上午，越共中央总书记、国家主席苏林向河内市阮文雪街疑似燃气泄漏引发爆炸事故中的遇难者家属表示慰问。越南党和国家最高领导人指示河内市政府及有关部门迅速帮助受影响居民稳定住所和生活，同时对居民区消防安全工作进行检查与完善。
+越南国会主席陈青敏对哈正式访问，彰显越南将发展对哈关系视为本国对中亚地区外交政策中的头等优先。此访有助于深化越南与哈萨克斯坦战略伙伴关系。
 
 > 原文出處：[越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由](https://cn.nhandan.vn/article-post154496.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -648,11 +678,49 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg/laichau.jpg.webp)
 
-2026年12月02日星期三 16:16
+2026年12月01日星期二 20:43
 
-2026年12月1日至2027年1月3日，以“迎接2027年新年”为主题的一系列活动将在河内市越南各民族文化旅游村举行。活动将通过仪式、节庆、民歌和民间舞蹈、美食以及社区交流活动，带领游客踏上探索各民族文化风采之旅。
+2026年河内创意设计节创意空间释放持久活力
+
+据越通社报道，以“创意经济”为主题的2026年河内创意设计节吸引近1000名工匠、艺术家、建筑师、设计师和创意主体参与，其中包括来自21个国家的近100名国际艺术家，通过将创意融入与城市生活密切相关的空间留下了深刻印象，为开发首都文化资源开辟了新思路。
 
 > 原文出處：[莱州省力争到2030年无特困乡村](https://cn.nhandan.vn/article-post153174.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越南国会主席陈青敏参观哈萨克斯坦国家博物馆【组图】
+
+*2026-12-09*
+
+正在对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏及夫人与越南高级代表团于当地时间12月9日上午参观了哈萨克斯坦国家博物馆。哈萨克斯坦议会副议长努尔兰·别克纳扎罗夫陪同参观。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjlboSloTeXORzm1-TmzmWC8XG8fCSmVKghKMP9LMzuzQ/1-603.jpg.webp)
+
+2026年12月09日星期三 23:12
+
+越南国会主席陈青敏造访哈萨克斯坦Alem.AI国际人工智能中心【组图】
+
+2026年12月9日下午（当地时间），在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏和越南高级代表团在首都阿斯塔纳访问哈萨克斯坦Alem.AI国际人工智能中心。该中心是哈萨克斯坦人工智能发展战略中的重点项目之一。
+
+> 原文出處：[越南国会主席陈青敏参观哈萨克斯坦国家博物馆【组图】](https://cn.nhandan.vn/article-post164053.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 越共中央总书记、国家主席苏林与塔吉克斯坦总统埃莫马利·拉赫蒙共同签署联合声明【组图】
+
+*2026-12-09*
+
+12月9日上午，在国会大厦举行会谈后，越共中央总书记、国家主席苏林与塔吉克斯坦总统埃莫马利·拉赫蒙共同签署《越南社会主义共和国与塔吉克斯坦共和国关于在新时代继续发展友好关系和互利全面合作的联合声明》。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSoyYxlECeznrf4t8BJ02k4J_qCQ0WvAxDacU64z4HPug/ky2.jpg.webp)
+
+2026年12月07日星期一 22:32
+
+越南国会主席陈青敏会见捷克共和国总理安德烈·巴比什【组图】
+
+越南国会主席陈青敏12月7日在国会大厦会见于12月6日至9日对越南进行正式访问的捷克共和国总理安德烈·巴比什。
+
+> 原文出處：[越共中央总书记、国家主席苏林与塔吉克斯坦总统埃莫马利·拉赫蒙共同签署联合声明【组图】](https://cn.nhandan.vn/article-post164044.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -660,13 +728,11 @@
 
 *2026-11-17*
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
-
 ![圖片](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif)
 
-2026年05月11日星期一 13:10
+2026年11月17日星期二 22:30
 
-据越南财政部统计局数据，2026年4月，越南工业生产指数环比增长3%，同比增长近10%。累计今年前四个月，工业全行业增长9.2%，显示出生产领域的稳步复苏与扩张态势。
+越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
 > 原文出處：[越南跻身基建明显改善国家行列【视频】](https://cn.nhandan.vn/article-post162957.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -680,9 +746,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s/1080.jpg.avif)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[河内市坚持实现地区生产总值增长11%以上的目标【视频】](https://cn.nhandan.vn/article-post162409.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -696,9 +764,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk/1080.jpg.avif)
 
-2026年11月17日星期二 22:30
+2026年06月01日星期一 22:21
 
-越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
+大群海豚现身广宁省盖旃岛近岸海域【视频】
+
+6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
 
 > 原文出處：[胡志明主席陵11月3日重新开放，迎接人民和国际游客【视频】](https://cn.nhandan.vn/article-post162256.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -754,6 +824,22 @@
 
 
 ---
+## 越共中央书记处常务书记陈锦秀：越通社维持主力新闻机构地位 加快数字化转型
+
+*2026-12-09*
+
+12月9日上午，越通社在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记陈锦秀出席会议并发表指导讲话。
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRsrKUMXv9YnleAel0QkkNv0jTKMoDlWnai0X4K9wQymw/1-9298.jpg.webp)
+
+2026年12月02日星期三 16:16
+
+2026年12月1日至2027年1月3日，以“迎接2027年新年”为主题的一系列活动将在河内市越南各民族文化旅游村举行。活动将通过仪式、节庆、民歌和民间舞蹈、美食以及社区交流活动，带领游客踏上探索各民族文化风采之旅。
+
+> 原文出處：[越共中央书记处常务书记陈锦秀：越通社维持主力新闻机构地位 加快数字化转型](https://cn.nhandan.vn/article-post164058.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
 ## 国际足联女足年终排名出炉 越南女足队名列东南亚首位
 
 *2026-12-09*
@@ -778,9 +864,9 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjZiafbw7_1qniBMeK3ik64gfpRi3gjFer4BZXh4ZS3AQ/2-12-anh-fifa.jpg.webp)
 
-2026年12月09日星期三 18:34
+2026年12月09日星期三 10:45
 
-12月9日，越共中央政治局委员、政府副总理、国防部长潘文江大将在国防部总部主持仪式，欢迎菲律宾国防部长吉尔伯托·C·特奥多罗二世正式访越。
+12月8日晚，捷克总理安德烈·巴比什离开胡志明市，圆满结束应越南政府总理黎明兴邀请对越南进行的正式访问。
 
 > 原文出處：[国际足联主席承诺全面支持越南足球发展](https://cn.nhandan.vn/article-post163716.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -801,6 +887,20 @@
 10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
 
 > 原文出處：[2026年U17男足世界杯：越南U17男足队赛后回国【组图】](https://cn.nhandan.vn/article-post163475.html)｜授權：版權屬越南人民報（Nhan Dan）所有
+
+
+---
+## 2026年中文歌曲演唱比赛颁发3个金奖
+
+*2026-12-09*
+
+![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQEj7zCwDzmhpnEohyEksPUHkO3i02eaoDnB-9VyY4dbg/hat1.jpg.webp)
+
+2026年12月09日星期三 17:12
+
+12月8日晚，2026年中文歌曲演唱比赛越南全国总决赛暨颁奖典礼在河内欧姬艺术中心举行，为推动越中两国文化艺术交流作出积极贡献。
+
+> 原文出處：[2026年中文歌曲演唱比赛颁发3个金奖](https://cn.nhandan.vn/article-post164036.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
 
 ---
@@ -844,11 +944,9 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjBISDVl6PwSDBpcGdghqPz8eoTv0Y75whsSt0MpVYHTg/un-tourism.jpg.webp)
 
-2026年12月09日星期三 20:58
+2026年11月23日星期一 22:51
 
-越南多项倡议在2027年APEC非正式高官会上获广泛支持
-
-12月7日至9日，2027年亚太经合组织（APEC）非正式高官会（ISOM）在越南嘉莱省举行并圆满闭幕，近400名各成员经济体高级官员、国际组织代表、专家及企业界人士出席。
+古巴《波希米亚》（Bohemia）杂志近日刊登了作者玛丽亚·维多利亚·巴尔德斯·罗达（Maria Victoria Valdes Rodda）的文章，高度赞扬了越南始终砥砺前行、不断谋求发展与革新以及凝聚团结力量的精神。
 
 > 原文出處：[2026年前9个月全球国际游客人数增长1.3%](https://cn.nhandan.vn/article-post164045.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -876,11 +974,11 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug/thu-do.jpg.webp)
 
-2026年08月11日星期二 20:04
+2026年06月01日星期一 17:02
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
+关于越南社会主义共和国与菲律宾共和国增强型战略伙伴关系的联合声明
 
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+越共中央总书记、国家主席苏林偕夫人吴芳璃于2026年5月31日至6月1日对菲律宾进行国事访问期间，两国领导人发表了《关于越南与菲律宾增强型战略伙伴关系的联合声明》。
 
 > 原文出處：[抗战首都内的一场外交宴会](https://cn.nhandan.vn/article-post163371.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -894,11 +992,9 @@
 
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5/vnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp)
 
-2026年08月11日星期二 20:04
+2026年12月08日星期二 09:33
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
-
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 > 原文出處：[越南与日本发表《共同愿景声明》](https://cn.nhandan.vn/article-post162753.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 
@@ -988,13 +1084,13 @@
 
 *2026-12-09*
 
-在全球旅游业预计仅增长1%至2%的背景下，2026年越南旅游业继续保持积极增长势头。前11个月，国际游客人数增长12.5%，国内游客人数增长8.8%，旅游总收入增长11%。然而，全年接待2500万人次国际游客的目标恐难实现。
-
 ![圖片](https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRU15xH7ZsAAkWECVVt6zUWZ1nYUea9xGjWBM_UgFfklw/dulich.jpg.webp)
 
-2026年11月09日星期一 18:09
+2026年12月09日星期三 10:33
 
-捷克民众在2026—2027年圣诞节和新年假期期间前往远途目的地旅游的需求持续增长，其中，越南、泰国和桑给巴尔日益受到关注。值得注意的是，前往河内的航班受到的关注度同比增长47%。
+越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次
+
+在全球旅游业预计仅增长1%至2%的背景下，2026年越南旅游业继续保持积极增长势头。前11个月，国际游客人数增长12.5%，国内游客人数增长8.8%，旅游总收入增长11%。然而，全年接待2500万人次国际游客的目标恐难实现。
 
 > 原文出處：[越南旅游业增长12.5% 力争2027年接待国际游客 2800万至2900万人次](https://cn.nhandan.vn/article-post164010.html)｜授權：版權屬越南人民報（Nhan Dan）所有
 

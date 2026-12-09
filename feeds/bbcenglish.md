@@ -8,13 +8,13 @@ The prime minister was asked about adding a charge to utility bills or streaming
 
 
 ---
-## Andrew Tate charged in UK with sexual offences against girl of 15
+## Andrew Tate charged in UK with sexual offences against a child
 
 *2026-12-09*
 
-Andrew Tate is charged with four offences of sexual activity with a 15-year-old girl in 2012.
+Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.
 
-> 原文出處：[Andrew Tate charged in UK with sexual offences against girl of 15](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Andrew Tate charged in UK with sexual offences against a child](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,13 +58,13 @@ Iranian leaders have warned people that this winter will be worse because of US 
 
 
 ---
-## Man charged with spying on UK Foreign Office staff for Iran
+## Germany's Merz heavily criticised as far-right AfD takes charge in eastern state
 
 *2026-12-09*
 
-It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.
+Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.
 
-> 原文出處：[Man charged with spying on UK Foreign Office staff for Iran](https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Germany's Merz heavily criticised as far-right AfD takes charge in eastern state](https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -178,13 +178,13 @@ At least 13 people have been injured after one of the tallest skyscrapers in the
 
 
 ---
-## Boys charged with murder of woman on bus appear in court
+## Man charged with spying on UK Foreign Office staff for Iran
 
 *2026-12-09*
 
-Three teenagers appear in court charged over the death of a woman hit by a piece of concrete on a bus.
+It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.
 
-> 原文出處：[Boys charged with murder of woman on bus appear in court](https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Man charged with spying on UK Foreign Office staff for Iran](https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -208,13 +208,13 @@ The Welsh government wants to offer the money to the parents of 15,000 children 
 
 
 ---
-## Minister rejects calls to ban new homes on flood-risk land
+## Boys charged with murder of woman on bus appear in court
 
 *2026-12-09*
 
-Emma Hardy insists it is possible to build more homes in a way that protects them from flooding.
+Three teenagers appear in court charged over the death of a woman hit by a piece of concrete on a bus.
 
-> 原文出處：[Minister rejects calls to ban new homes on flood-risk land](https://www.bbc.co.uk/news/articles/cj20q2y6qze5o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Boys charged with murder of woman on bus appear in court](https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -288,6 +288,16 @@ Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen r
 
 
 ---
+## Bowlers shine but familiar errors hurt England in warm-up
+
+*2026-12-09*
+
+England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.
+
+> 原文出處：[Bowlers shine but familiar errors hurt England in warm-up](https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Concern or defiance? Man City fans' verdict on the club they love
 
 *2026-12-09*
@@ -315,13 +325,3 @@ Charlotte Caslick, an Olympic gold medallist and two-time Sevens player of the y
 Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out.
 
 > 原文出處：[What xG tells us about how well Premier League teams are playing](https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## The friends who risked a house deposit on radio rights after sandpapergate
-
-*2026-12-09*
-
-How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.
-
-> 原文出處：[The friends who risked a house deposit on radio rights after sandpapergate](https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾

@@ -4,8 +4,6 @@
 
 “护理+生产”一条龙服务 点击阅读全文。
 
-![画面中，刚生产后的女子躺在担架上被抬出店，准备送往医院；一位身穿黑衣的男士则抱着裹得严严实实的宝宝紧随其后，脸上尽是笑意。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3f762c10570989a6c7b88e852416dd10d292e7be260b23447ec320768de70b73&q=75)
-
 一位即将临盆的准妈妈在洗发店进行护理时，顺利产下宝宝。
 
 3月25日中午12点左右，在牛车水芳林大厦一家名为“Smart Cat Head Spa”的洗发店，这位准妈妈突然感觉阵痛。
@@ -36,8 +34,6 @@
 
 这对夫妇事后对司机杨先生表达谢意。Grab也为宝宝安排了满月庆祝会，送上8000新元Grab礼券以及一件连身衣。那名司机也获得800新元的添油礼券。
 
-![杨时兴（右一）一家昨天在Grab的安排下，与杨姓私召车司机（左一）见面，一同庆祝宝宝满月。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1665b90b174e4fed1a852f2b74f46a5dbd599bc460cb0bf4aebf7755ff2eefff&q=75)
-
 相比之下，这次在洗发店“报到”的小宝宝，感觉应该不会享有类似大手笔的“福利”。但店主已经放话，过后会为母子准备一份特别的小礼物，目前先让母子安心休息。
 
 至于网友打趣的“终身免费剪发”会否落实还未可知，不过这名宝宝的“诞生地”的招牌显示，它不仅仅是理发店也是洗发店，给宝宝和妈妈颁个“终身VIP会员”应该不过分吧？毕竟这些“福宝宝”，不仅特别有福气，还将福气分给了“诞生地”，带旺对方的生意。
@@ -53,8 +49,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 ## AI冲击下越来越多新加坡人产生焦虑　该如何找回快乐？ - 红蚂蚁
 
 *2026-03-26*
-
-![2026年的《全球幸福报告》中，新加坡排在第36位。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7cb9b46843244739b419609636a1ea1eb1d604021dcd549881dead44010ce724&q=75)
 
 3月20日是国际幸福日。最新的《全球幸福报告》显示，在147个国家和地区中，芬兰连续九年拿下“全球最幸福国家”的桂冠。其后依次为冰岛、丹麦、哥斯达黎加、瑞典和挪威。
 
@@ -76,8 +70,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 “如果缺乏这些情感能力，再先进的科技也无法让人感到幸福。孩子若连真诚打招呼、道歉的能力都没有，AI带来的再多便利，也无法填补内心的孤单。”
 
-![芬兰学校注重教导孩子如何通过眼神和语言建立真实的联系。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4559a1ac5756acbb6b2e2aa8398dda2018ca5d27023e6cce9d2ad2cc8c879087&q=75)
-
 芬兰人对AI不感到焦虑，是因为整个社会早已具备高度危机意识。
 
 他们很早就意识到过度数字化的潜在风险，从小推行媒体素养教育、限制电子设备使用、回归纸本学习。
@@ -95,8 +87,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 有约40.8%的商业领导将“代理型 AI”（agentic AI）列为重点关注领域。
 
 新加坡的AI焦虑不仅仅是担心失业而已，更多反映在全民缺乏同步应对科技变革的“万众一心”。
-
-![在AI冲击下，新加坡员工担心会被取代。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ffdb038855beee3d11059b517666b4fce6b86663fb382923fd029de295497b74a&q=75)
 
 面对AI普及化的趋势，新加坡今年推出了1547亿新元的史上最大财政预算案，启动了新的人工智能发展愿景（AI Missions）。政府表示会全力支持愿意学习新技能的新加坡人，保障他们获得良好的就业机会。
 
@@ -118,8 +108,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 *2026-03-26*
 
-![（林慧彦制图）](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcac49a4f51bb8f08dc2fafde2cd277d8164dbc36023ce1ef58aa2857abea68d8&q=75)
-
 1998年1月13日下午4时20分，丹娜美拉河退潮。
 
 河水像一张疲惫的布，被缓缓揭起，露出了不该被看见的东西……
@@ -133,8 +121,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 他对站在身边的特别罪案调查组主任林明义助理警监说：
 
 “绳结打得很熟练，不是渔民常用的滑结，是军队或登山常用的固定结。”
-
-![绑在死者右脚踝的布袋。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0d155bf4b70679c26a2a9d65bedc004a9a832d48689dd5804990e4d759b504b6&q=75)
 
 他蹲下身，用镊子轻轻拨开女尸颈部开始软化的皮肤。
 
@@ -158,15 +144,11 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 死亡时间、地点、物证——拼图开始出现第一块边角。
 
-![两名查案人员所站的位置，下面就是发现女尸的地点。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F74d2d584c36291597b22de9ea922eab39e1ce9f4763d320cbe0b05038b39ef05&q=75)
-
 她叫丹妮·艾波丝托洛娃，26岁，保加利亚籍。
 
 选美皇后、学生、陪游、商人、炒手、拳击爱好者……
 
 她在人前戴着不同的面具，却始终站在光里。
-
-![艾波丝托洛娃遇害时，年仅26岁。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe4f7d6106b87c7ad30353f2f8097f4c7d167bf4cf842a614ad4a8f11438d5008&q=75)
 
 赵自成翻看她的照片：明眸皓齿，身形健美，站姿笔直，像个习惯掌控身体的女人。
 
@@ -181,8 +163,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 “而且，厨房与浴室的血迹高度不一致，说明她在不同位置被拖行。”
 
 赵自成站在厨房中央，灯光亮起的一瞬间，他几乎能“看到”曾经存在过的血迹。
-
-![案发现场：德普路组屋单位的厨房。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F87ede7dab3e223ff2d5bca6836428606d2cff96a971ae50ab2ccb170c256b108&q=75)
 
 几天后，化验报告印证了他的判断——微量血迹，与嫌凶沙夫亚当血型相符。
 
@@ -204,8 +184,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 “从法医学角度，这两者不是并列，而是连续。 换句话说： 凶手在明知她可能会死的情况下，仍然选择了第二种方式，来‘确保’死亡。”
 
-![民防部队与警察部队人员利用担架，移走死者遗体。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8b02579a0969d040df19469b215776c197dc938dfa0fb8dde9b09bf376c7bcc7&q=75)
-
 “注意这些刀伤。 分布零散，深浅不一，没有一刀是干净利落的致命刺击。”
 
 “他犹豫、试探、情绪失控，却又不敢一次下死手。”
@@ -222,8 +200,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 
 没想到，拥车证大跌，新元兑换美元汇率也下滑，车子卖不了好价钱，两人为此经常吵架。
 
-![导致死者和沙夫不和的跑车。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F57cdbf4e283c4b8fccaabddc68704c3e20c430c44e334e4bad7661e37803bab3&q=75)
-
 沙夫亚当的妻子琳达也被扣留，她为丈夫不在场的证明撒了谎。
 
 案发后第六天，沙夫亚当被控谋杀丹妮，还押扣留室的两天后，即1月21日，26岁马来男子前来投案，说是跟丹妮之死有关。他自称是“帮凶”，但强调只是协助弃尸，没参与杀人。
@@ -231,8 +207,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 男子名叫诺里斯，罗厘司机，外号弹丸，是沙夫亚当国民服役时军队同袍。
 
 “案发后，我无法安眠，夜夜噩梦，决定自首。”
-
-![沙夫亚当（左）与诺里斯（右）。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe59b95215a47bf93c558a9f9e1a4214d686b1d6a170223cdc46b016652545db4&q=75)
 
 沙夫亚当知道有人自首，竟然顺水推舟，将所有罪责推在诺里斯身上。 他推翻先前的口供，指称对丹妮做出致命最后一击的是诺里斯！
 
@@ -251,8 +225,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 “凶手并非冷血无情，而是惧怕死亡，却又执意制造死亡。”
 
 主控官形容，此案是精心策划、手法残酷的。
-
-![《新明日报》1998年8月8日报道，被告声称，干案时担心被组屋对面多层停车场的人看到，因此关掉厨房的电灯，点燃蜡烛。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F34a3762099f966cff5b604d92507e6d357ead97350ab0b894c4e59f54b78e884&q=75)
 
 1998年7月29日开审以来，法庭座无虚席，轰动一时。
 
@@ -287,8 +259,6 @@ Red Anthill Ventures Pte. Ltd. 版权所有
 承审法官下判说，两被告将性命垂危的丹妮“装箱”后，拿了钓具，假扮钓鱼客，将丹妮抛入河里的举动，进一步显示谋杀意图。
 
 沙夫亚当临终时，申请跟还在狱中服刑的琳达办理离婚手续，琳达拒绝，他最终的愿望落空。
-
-![《联合晚报》1999年7月2日报道，沙夫亚当之所以要和妻子离婚，是因为不想将遗产留给她。](https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd8004cc104e6ffdb98830f7c745b574cc82687cd2feeaec9235d7ac0d264b977&q=75)
 
 “她死于一群人的决定——她不该再活着。”
 

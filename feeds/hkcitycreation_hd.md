@@ -712,7 +712,7 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 
 ![IMG](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F08%2FIMG_2048.jpg&q=75)
 
-![IMG](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F08%2FIMG_2020.jpg&q=75)
+![IMG](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F08%2FIMG_2020.jpg&q=75)
 
 今年六月初，網上流傳的片段揭發，籃球教練翁金驊曾在漢華中學當眾掌摑學生，廿秒內至少連環摑八次。翁金驊其後在社交媒體發帖文向被摑學生道歉，指無論學生犯了任何規則或過失，亦不應以此方式責罰，又表示會「深刻反省，絕不會蹈覆轍」。警方其後以涉嫌普通襲擊拘捕翁金驊，他的道歉帖文亦消失。記者就陳學宇的經歷透過社交媒體向翁查詢，暫未獲回覆。
 
@@ -930,7 +930,7 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 
 根據中國香港籃球總會的教練行為守則，訂明教練員應該是球員及社會的榜樣和教育工作者，教練員應珍重自己的地位和名聲。教練應避免以粗鄙言詞、下流手勢、口頭或身體暴力行為侵犯與籃球運動有關的人員、對手、觀眾或其他人。
 
-![20260602 漢華中學籃球教練掌摑學生 WEB](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_%25E6%25BC%25A2%25E8%258F%25AF%25E4%25B8%25AD%25E5%25AD%25B8%25E7%25B1%2583%25E7%2590%2583%25E6%2595%2599%25E7%25B7%25B4%25E6%258E%258C%25E6%2591%2591%25E5%25AD%25B8%25E7%2594%259F_WEB.png&q=75)
+![20260602 漢華中學籃球教練掌摑學生 WEB](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F06%2F20260602_%25E6%25BC%25A2%25E8%258F%25AF%25E4%25B8%25AD%25E5%25AD%25B8%25E7%25B1%2583%25E7%2590%2583%25E6%2595%2599%25E7%25B7%25B4%25E6%258E%258C%25E6%2591%2591%25E5%25AD%25B8%25E7%2594%259F_WEB.png&q=75)
 
 > 原文出處：[漢華中學籃球教練涉掌摑學生　廿秒連環摑八次　助教旁觀不作為](https://hkcitycreation.com/2026/06/02/%e6%bc%a2%e8%8f%af%e4%b8%ad%e5%ad%b8%e7%b1%83%e7%90%83%e6%95%99%e7%b7%b4%e6%b6%89%e6%8e%8c%e6%91%91%e5%ad%b8%e7%94%9f%e3%80%80%e5%bb%bf%e7%a7%92%e9%80%a3%e7%92%b0%e6%91%91%e5%85%ab%e6%ac%a1%e3%80%80/)｜授權：CC BY-NC 4.0
 
@@ -1442,7 +1442,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 信中最後願讀者繼續選擇做個聰明而善良的人。「這樣，今後即使再無《Yahoo新聞》，我們5年來的努力和堅持，也就無負時代。搏盡無悔，理得心安。來日方長，各位珍重！」
 
-![Yahoo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FYahoo_4.png&q=75)
+![Yahoo](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FYahoo_4.png&q=75)
 
 記得小二電腦堂，是我人生第一次接觸那厚重重的電腦。無記錯的話，印象中，第一個接觸的網站就是雅虎香港。
 
@@ -1486,7 +1486,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 對他而言，做電影節最痛苦的是，無法在電影節期間專心看電影。他記得有一年放映《東邪西毒》終極版，既是自己最喜歡的華語電影，也是紀念哥哥張國榮的放映，那天更是他的生日，但因為工作最後看不到，如今門票仍然在手，心裏耿耿於懷。他覺得電影的世界很大，不同人有不同的表達方式，當每個地方的電影人拍攝自己地方的故事、身邊的事物時，人們透過看電影，其世界也會變得更大更遼闊：「人一生的體驗是有限的，但透過電影可以看得更多、體驗得更多，就像人生會長三倍。」這也是他樂此不疲留在協會接近廿載的原因。
 
-![P1004511](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2FP1004511.jpg&q=75)
+![P1004511](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2FP1004511.jpg&q=75)
 
 香港國際電影節是港英政府時期的遺物，最初由市政局舉辦，後來市政局解散，一度由康文署及藝發局接手籌辦，如今變成非官方、非牟利的香港國際電影節協會統籌，但獲得文體旅局、電影發展基金、藝發局等官方及其他機構資助。走過五十年，時移世易，並不容易。
 
@@ -1518,7 +1518,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 ![March](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2F260310_1332_NH102519.jpg&q=75)
 
-![March](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2F260310_1502_HN204813.jpg&q=75)
+![March](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2F260310_1502_HN204813.jpg&q=75)
 
 筆者細細個都是看香港國際電影節長大，記得有一年在香港文化中心看法國電影《My Name is Hmmm…》，初嘗法國電影「慢慢」說故事的滋味，淡淡然訴說一個成長創傷的故事。電影講述一名被爸爸性侵的少女離家出走，爬進一架貨櫃車內，司機在途中發現女童，嚇了一頓。在女童的請求下，司機沒有趕女童下車，還真誠地照顧了女童一段時間。在車窗望出去的風景、這趟短暫的旅途，卻成了女童感到最舒服和自由自在的時刻。但後來女童被發現是失蹤人士，這位熱心司機被控上拐帶兒童等一系列罪名，而女童被爸爸性侵的問題、真正而看不見的惡卻沒有被正視。原來天意就是這麼弄人，現實社會就是有這樣的複雜性，這可能就是受訪者口中，藝術讓人打開眼界的例子。
 
@@ -1550,7 +1550,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 值得一提的是，電影節獲發的准映證不等於商業公映的准映證，若電影節過後仍要上映，或要另外再申請電檢准映證。據知，高先電影為香港的發行商，上映的版本片長為134分鐘。
 
-![HKIFF26](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2FHKIFF26_3.png&q=75)
+![HKIFF26](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2FHKIFF26_3.png&q=75)
 
 而闊別銀幕多年的香港演員梁朝偉，亦有新作上映《寂靜的朋友》，片中研究人與樹的心靈交流。
 
@@ -1660,7 +1660,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 ![P1004397](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FP1004397-2.jpg&q=75)
 
-![P1004381](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FP1004381-2.jpg&q=75)
+![P1004381](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FP1004381-2.jpg&q=75)
 
 亞：拾荒的人：香港拾荒者勞動紀實／DirtyPress
 
@@ -1678,7 +1678,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 拾荒的人——香港拾荒者勞動紀實／DirtyPress
 
-![P1004233](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FP1004233.jpg&q=75)
+![P1004233](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FP1004233.jpg&q=75)
 
 > 原文出處：[《雨中的香港》奪獨立書店推薦大獎冠軍　吳靄儀：在艱難中互相慰問　創作新日常](https://hkcitycreation.com/2026/01/27/%e3%80%8a%e9%9b%a8%e4%b8%ad%e7%9a%84%e9%a6%99%e6%b8%af%e3%80%8b%e5%a5%aa%e7%8d%a8%e7%ab%8b%e6%9b%b8%e5%ba%97%e6%8e%a8%e8%96%a6%e5%a4%a7%e7%8d%8e%e5%86%a0%e8%bb%8d%e3%80%80%e5%90%b3%e9%9d%84%e5%84%80/)｜授權：CC BY-NC 4.0
 
@@ -1918,7 +1918,7 @@ The Surreal Times／PEN SO ARTLAB
 
 ![20251230 場地伙伴 IG](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251230_%25E5%25A0%25B4%25E5%259C%25B0%25E4%25BC%2599%25E4%25BC%25B4_IG.png&q=75)
 
-![20251230 場地伙伴](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251230_%25E5%25A0%25B4%25E5%259C%25B0%25E4%25BC%2599%25E4%25BC%25B4_1.jpg&q=75)
+![20251230 場地伙伴](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251230_%25E5%25A0%25B4%25E5%259C%25B0%25E4%25BC%2599%25E4%25BC%25B4_1.jpg&q=75)
 
 無得留低的，包括剛在香港文化中心上演港版《羅密歐與茱麗葉》的「香港芭蕾舞團」，其近年多次將經典名著改編，加入香港元素，並計劃創作李小龍等劇目，將功夫融入芭蕾舞等港式製作，再帶到國際舞台，但最終不獲入選場地伙伴。
 
@@ -2040,7 +2040,7 @@ The Surreal Times／PEN SO ARTLAB
 
 ![21](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F21.jpg&q=75)
 
-![22](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F22.jpg&q=75)
+![22](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F22.jpg&q=75)
 
 ![23](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F23.jpg&q=75)
 
@@ -2058,7 +2058,7 @@ The Surreal Times／PEN SO ARTLAB
 
 浸大回覆《大城誌》，確認發信，即時暫停浸大學生會臨時行政委員會的運作，原因包括臨委會在不同範疇未有展現遵守大學規章的意願。有關決定跟告示板貼上字句有沒有關係？校方會否與學生會代表見面溝通？校方均未有回應。
 
-![20251205 BU](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251205_BU.png&q=75)
+![20251205 BU](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251205_BU.png&q=75)
 
 浸大學生會周二在告示板，貼上「沉痛哀悼宏福苑大火死者，WE ARE HONGKONGERS，懇請政府從善如流，回應公眾需求，公義得到伸張」的字句，翌日遭校方以水馬圍封告示板。
 
@@ -2082,7 +2082,7 @@ The Surreal Times／PEN SO ARTLAB
 
 學生會強烈譴責校方無理行徑，不但否定學生會幹事的努力付出，更沒有為同學福利權益着想，指控校方一直以來一意孤行、不願溝通的態度，不但令一直默默耕耘的幹事感到痛心，亦必令浸大一眾莘莘學子感到寒心。促校方反思對待學生應有之態度，並要求與校方直接對話，以維持學生會之正常運作。
 
-![20251205 BU](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251205_BU_2.png&q=75)
+![20251205 BU](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251205_BU_2.png&q=75)
 
 浸大回覆《大城誌》，確認昨日發信通知浸大學生會臨時行政委員會，即時暫停該委員會的運作，直至另行通知。浸大指，作出這項決定的原因包括：僅有小部分浸大學生成為浸大學生會會員；臨時行政委員會在不同範疇未有展現遵守大學規章的意願，例如財務管理等。
 
@@ -2104,7 +2104,7 @@ The Surreal Times／PEN SO ARTLAB
 
 另一電影《蒲公英 （4K修復版）》是1985年的電影，講述寡婦獨力經營亡夫留下的拉麵店，奈何廚藝不精，生意冷清，更有流氓滋擾，後來地獄式特訓，苦練令人食指大動的真功夫，原本同樣都有兩場放映；至於《甜味人間》則由製作銅鑼燒，訴說被社會誤解及歧視的弱勢群體，也有一場放映。
 
-![海鷗食堂](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F%25E6%25B5%25B7%25E9%25B7%2597%25E9%25A3%259F%25E5%25A0%2582.jpg&q=75)
+![海鷗食堂](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F%25E6%25B5%25B7%25E9%25B7%2597%25E9%25A3%259F%25E5%25A0%2582.jpg&q=75)
 
 ![甜味人間](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F%25E7%2594%259C%25E5%2591%25B3%25E4%25BA%25BA%25E9%2596%2593.jpg&q=75)
 
@@ -2134,7 +2134,7 @@ The Surreal Times／PEN SO ARTLAB
 
 ![IMG](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_3728.jpg&q=75)
 
-![IMG](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_3726.jpg&q=75)
+![IMG](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_3726.jpg&q=75)
 
 ![IMG](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_3725.jpg&q=75)
 
@@ -2274,7 +2274,7 @@ The Surreal Times／PEN SO ARTLAB
 
 ![P1001736](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2FP1001736.jpg&q=75)
 
-![P1001770](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2FP1001770.jpg&q=75)
+![P1001770](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2FP1001770.jpg&q=75)
 
 在撲不滅的大火之中，各人也渴望盡一己之力。半夜時分，大埔宏福苑仍然火光熊熊，旁邊的廣福邨平台，數十名市民將送贈而來的衣物分類，讓有需要的居民能及時取得合適衣物。人群之中，有幾名身穿校服的中學生，翻開垃圾桶，找來一張張紙皮幫忙鋪在地上。
 
@@ -2376,7 +2376,7 @@ View this post on Instagram
 
 ![P1001127](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001127.jpg&q=75)
 
-![P1001157](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001157.jpg&q=75)
+![P1001157](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001157.jpg&q=75)
 
 十多位街坊透過話劇，講述著自己的真實經歷。有人昔日由灣仔板間房、旺角舊唐樓，獲分發來到彩虹邨，終於有屬於自己的廚房，部分單位更可容納十多人，旁人聽到，個個都羨慕。彩虹邨有11幢大樓，各有不同顏色，3幢低座，其餘8幢高座，有20層高，屬於當時規模最大的公共屋邨，高層居民就看著一架架飛機往來啟德機場。
 
@@ -2386,7 +2386,7 @@ View this post on Instagram
 
 ![P1001074](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001074.jpg&q=75)
 
-![P1001059](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001059.jpg&q=75)
+![P1001059](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001059.jpg&q=75)
 
 ![P1001038](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001038.jpg&q=75)
 
@@ -2422,7 +2422,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 ![P1001180](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001180.jpg&q=75)
 
-![P1001178](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001178.jpg&q=75)
+![P1001178](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001178.jpg&q=75)
 
 ![P1001175](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001175.jpg&q=75)
 
@@ -2594,9 +2594,9 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 ![dsc9999](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FDSC9999.jpg&q=75)
 
-![dsc0073 (1)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FDSC0073-1.jpg&q=75)
+![dsc0073 (1)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FDSC0073-1.jpg&q=75)
 
-![dsc0045 (1)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FDSC0045-1.jpg&q=75)
+![dsc0045 (1)](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FDSC0045-1.jpg&q=75)
 
 ![dsc0104 2](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FDSC0104-2.jpg&q=75)
 
@@ -2662,7 +2662,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 也許，如同當日死者家屬走入警署求助，換來的回應。
 
-![Hkcitycreation](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fhkcitycreation.jpg&q=75)
+![Hkcitycreation](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fhkcitycreation.jpg&q=75)
 
 > 原文出處：[陳輝旺遭警箍頸亡｜家屬追尋死因13年　憶父流淚問：有誰替我拿回公道？](https://hkcitycreation.com/2025/09/16/%e9%99%b3%e8%bc%9d%e6%97%ba%e9%81%ad%e8%ad%a6%e7%ae%8d%e9%a0%b8%e4%ba%a1%ef%bd%9c%e5%ae%b6%e5%b1%ac%e8%bf%bd%e5%b0%8b%e6%ad%bb%e5%9b%a013%e5%b9%b4%e3%80%80%e6%86%b6%e7%88%b6%e6%b5%81%e6%b7%9a%e5%95%8f/)｜授權：CC BY-NC 4.0
 
@@ -2674,7 +2674,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 的士司機陳輝旺報警求助，最終被警員「箍頸」押上警車，全身癱瘓後死亡，死因庭兩度裁定屬「非法被殺」。家屬苦尋真相接近13年，向《大城誌》寫下近4500字信件，拷問「當局會否嚴正處理、進行刑事調查？為何一名市民身受重傷，他的家屬於其生前死後，要求立案調查是如此困難重重？這件『非法被殺』的案件，最後是否會不了了之？大家一直在等待答案。」家屬促請公權機構尊重人命、嚴守法律，犯錯就承擔，避免悲劇重演。
 
-![Hkcitycreation b&w](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fhkcitycreation_bw.jpg&q=75)
+![Hkcitycreation b&w](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fhkcitycreation_bw.jpg&q=75)
 
 十三年兩度審訊，法庭以刑事案件標準，即毫無合理疑點下，兩度裁定我爸非法被殺，死因是警員意圖箍頸，此動作危險及非法，事件發生在警方看守時刻。十三年來，我們一直等待當局嚴肅處理與正式交待。
 
@@ -2930,7 +2930,7 @@ OK，既然乘客案件結束，我明確告知值日官：「我要求報案，
 
 ![Img 2769](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2FIMG_2769.jpg&q=75)
 
-![Img 2789](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2FIMG_2789.jpg&q=75)
+![Img 2789](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2FIMG_2789.jpg&q=75)
 
 去年底上任的日本駐港總領事三浦潤現身電影節。他向《大城誌》說，這是第一次參加香港這類電影節，他形容《九龍大眾浪漫》有趣、奇幻、帶點神秘，要不斷找出細節，認為這次放映正是一個很好渠道，讓香港觀眾看到日本文化。
 
@@ -3022,7 +3022,7 @@ OK，既然乘客案件結束，我明確告知值日官：「我要求報案，
 
 蝦皮說：「輸那刻當然覺得有點不甘心，不過事後回想覺得自己已經做到最好，今次對整個Meta的解讀有點不足（即當前版本的精靈、招式和策略，對戰表現最佳及最常被使用的組合），下季轉Meta後，我會更加努力，下年再爭取一個比今年更好的成績，爭回口氣！」
 
-![10 蝦皮因打遊戲機而結識了不少朋友。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F10_%25E8%259D%25A6%25E7%259A%25AE%25E5%259B%25A0%25E6%2589%2593%25E9%2581%258A%25E6%2588%25B2%25E6%25A9%259F%25E8%2580%258C%25E7%25B5%2590%25E8%25AD%2598%25E4%25BA%2586%25E4%25B8%258D%25E5%25B0%2591%25E6%259C%258B%25E5%258F%258B%25E3%2580%2582.jpeg&q=75)
+![10 蝦皮因打遊戲機而結識了不少朋友。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F10_%25E8%259D%25A6%25E7%259A%25AE%25E5%259B%25A0%25E6%2589%2593%25E9%2581%258A%25E6%2588%25B2%25E6%25A9%259F%25E8%2580%258C%25E7%25B5%2590%25E8%25AD%2598%25E4%25BA%2586%25E4%25B8%258D%25E5%25B0%2591%25E6%259C%258B%25E5%258F%258B%25E3%2580%2582.jpeg&q=75)
 
 ![17 比賽出結後，其他選手上前安慰蝦皮，有選手送上擁抱。](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F17_%25E6%25AF%2594%25E8%25B3%25BD%25E5%2587%25BA%25E7%25B5%2590%25E5%25BE%258C%25EF%25BC%258C%25E5%2585%25B6%25E4%25BB%2596%25E9%2581%25B8%25E6%2589%258B%25E4%25B8%258A%25E5%2589%258D%25E5%25AE%2589%25E6%2585%25B0%25E8%259D%25A6%25E7%259A%25AE%25EF%25BC%258C%25E6%259C%2589%25E9%2581%25B8%25E6%2589%258B%25E9%2580%2581%25E4%25B8%258A%25E6%2593%2581%25E6%258A%25B1%25E3%2580%2582.jpeg&q=75)
 
@@ -3030,7 +3030,7 @@ OK，既然乘客案件結束，我明確告知值日官：「我要求報案，
 
 旅途結束，回來香港，他即將成為一名大學生。他希望將來找到一份有穩定收入的工作，自己贊助自己繼續出國比賽。他又打算拍片講解自己玩「Pokémon Go」的心得和技巧，盡己所能幫助其他玩家，讓其他人都有機會如他一樣可以出國參加比賽。「以前聽過大人說，不少人因為現實而放棄自己兒時的興趣和夢想。我希望可以保持這份初心，到很多年後仍然堅持對Pokemon的熱愛。」
 
-![蝦皮](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F%25E8%259D%25A6%25E7%259A%25AE_.jpg&q=75)
+![蝦皮](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F%25E8%259D%25A6%25E7%259A%25AE_.jpg&q=75)
 
 > 原文出處：[美國直擊｜捉精靈捉到入中大　蝦皮世一滑落笑看成敗　盼為自己爭氣](https://hkcitycreation.com/2025/08/22/%e7%be%8e%e5%9c%8b%e7%9b%b4%e6%93%8a%ef%bd%9c%e6%8d%89%e7%b2%be%e9%9d%88%e6%8d%89%e5%88%b0%e5%85%a5%e4%b8%ad%e5%a4%a7%e3%80%80%e8%9d%a6%e7%9a%ae%e4%b8%96%e4%b8%80%e6%bb%91%e8%90%bd%e7%ac%91%e7%9c%8b/)｜授權：CC BY-NC 4.0
 
@@ -3060,7 +3060,7 @@ Bryan從小到大都是《寵物小精靈》的粉絲，會看動畫、玩遊戲
 
 他寄語追夢者：「香港是一個很繁榮的地方，很容易令你忘記了自己的夢想，但我希望藉著蝦皮的故事跟大家說『Nothing is impossible』，最重要是你對自己有信心，去追求自己的路，其實很多時都能達成你的夢想。」
 
-![Whatsapp image 2025 08 15 at 7.25.27 pm](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2FWhatsApp-Image-2025-08-15-at-7.25.27-PM-e1755822486958.jpeg&q=75)
+![Whatsapp image 2025 08 15 at 7.25.27 pm](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2FWhatsApp-Image-2025-08-15-at-7.25.27-PM-e1755822486958.jpeg&q=75)
 
 ![(左起)蝦皮、bryan](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F%25E5%25B7%25A6%25E8%25B5%25B7%25E8%259D%25A6%25E7%259A%25AE%25E3%2580%2581Bryan.jpg&q=75)
 
@@ -3078,7 +3078,7 @@ Bryan從小到大都是《寵物小精靈》的粉絲，會看動畫、玩遊戲
 
 本身是會計師的阿Ling，今次在團隊中擔任其中一位領隊，「主要是幫助蝦皮採購限定商品，讓他專心比賽，不用為其他事情煩惱。」她認為成為「世一」需要天時地利人和，但先要好好裝備自己，「有足夠的判斷力、智慧去判斷比賽現場。當然也可能有時也需要少許運氣方可勝出。」她鼓勵大家：「希望香港人都可以Follow Your Dream（追隨自己的夢想），可以勇敢去追夢！」
 
-![(左起)june、bryan、蝦皮、ling](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F%25E5%25B7%25A6%25E8%25B5%25B7June%25E3%2580%2581Bryan%25E3%2580%2581%25E8%259D%25A6%25E7%259A%25AE%25E3%2580%2581Ling.jpg&q=75)
+![(左起)june、bryan、蝦皮、ling](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F%25E5%25B7%25A6%25E8%25B5%25B7June%25E3%2580%2581Bryan%25E3%2580%2581%25E8%259D%25A6%25E7%259A%25AE%25E3%2580%2581Ling.jpg&q=75)
 
 > 原文出處：[童夢背後｜ 姑姐相伴打機　腫瘤科醫生願當隊醫　勉勵毋忘夢想](https://hkcitycreation.com/2025/08/22/%e7%ab%a5%e5%a4%a2%e8%83%8c%e5%be%8c%ef%bd%9c-%e5%a7%91%e5%a7%90%e7%9b%b8%e4%bc%b4%e6%89%93%e6%a9%9f%e3%80%80%e8%85%ab%e7%98%a4%e7%a7%91%e9%86%ab%e7%94%9f%e9%a1%98%e7%95%b6%e9%9a%8a%e9%86%ab%e3%80%80/)｜授權：CC BY-NC 4.0
 
@@ -3144,7 +3144,7 @@ Bryan從小到大都是《寵物小精靈》的粉絲，會看動畫、玩遊戲
 
 尤妮絲的沉默不是退讓，而是一種堅持；她的記憶不是個人的，而是歷史的火種。一代一代地傳承下去，避免歷史的真相埋沒於謊言當中。
 
-![Aea eunice 04](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F07%2FAEA-EUNICE-04.jpg&q=75)
+![Aea eunice 04](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F07%2FAEA-EUNICE-04.jpg&q=75)
 
 > 原文出處：[影評︱一紙死亡證　奮鬥25年　《我生如是繼續》：在謊言中活出真實](https://hkcitycreation.com/2025/07/26/%e5%bd%b1%e8%a9%95%ef%b8%b1%e4%b8%80%e7%b4%99%e6%ad%bb%e4%ba%a1%e8%ad%89%e3%80%80%e5%a5%ae%e9%ac%a525%e5%b9%b4%e3%80%80%e3%80%8a%e6%88%91%e7%94%9f%e5%a6%82%e6%98%af%e7%b9%bc%e7%ba%8c%e3%80%8b%ef%bc%9a/)｜授權：CC BY-NC 4.0
 
@@ -3164,7 +3164,7 @@ Bryan從小到大都是《寵物小精靈》的粉絲，會看動畫、玩遊戲
 
 阿強補充指，今次事件與主辦方無關，抱歉為旁邊的檔主和主辦方帶來麻煩，而今次市集要先行告退，不會出現第二日展覽。最後說道：「多謝大家鍾意我嘅畫，我都依然鍾意香港，但我希望呢到可以繼續畀我畫下公仔。」
 
-![P1003751](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2022%2F08%2Fp1003751_.jpg&q=75)
+![P1003751](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2022%2F08%2Fp1003751_.jpg&q=75)
 
 阿強曾在《大城誌》受訪，說過自己會選擇繼續畫、繼續出版，題材不局限於政治，而是取決社會發生何事觸動到她。「無人天生想做一個政治插畫家，如果因為政治而讓人認識，反映呢個地方嘅政治環境真係好差，這是一件很沉重的事情，你問我係咪真係好開心呢？其實又唔係，你知你用緊嗰件事，唔係一件開心嘅事，我只不過在畫的過程抒發些感受，而大家又有共鳴。」
 
@@ -3208,7 +3208,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 因他相信：「人類很多時候是需要不同聲音，好的建設、不同的可能就會出現，這個環境才有點意思。如果不好的東西一直重覆，人類是沒有甚麼進步的可能性。」
 
-![P1081998 2](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1081998-2.jpg&q=75)
+![P1081998 2](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1081998-2.jpg&q=75)
 
 就像從小到大，家人都不相信他能夠拍電影、靠電影活下去。家人會覺得：「這麼多專業學電影的人，生活都過得艱難，最後也要轉行。像他這樣非科班的人，不是來自專業院校的人，不要耽誤時間，趕緊做點小生意，開個小超市、小雜貨店，務實一點。」
 
@@ -3256,9 +3256,9 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 近年，他更加放膽，亮相不同媒體受訪，也拍下性感照片放上社交平台。他享受自己不被性別束縛的狀態，遊走男或女的身體形象，因他相信追求美麗，不應被性別劃分，美麗應該屬於每一個人。他珍視自己的獨特，不會視自己為小眾、邊緣、異類，希望大眾也能擁抱自己。
 
-![Ts016799](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FTS016799.jpg&q=75)
+![Ts016799](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FTS016799.jpg&q=75)
 
-![Ts016879](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FTS016879.jpg&q=75)
+![Ts016879](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FTS016879.jpg&q=75)
 
 ![Ts016933](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FTS016933.jpg&q=75)
 
@@ -3286,7 +3286,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 ![P1082834](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082834.jpg&q=75)
 
-![P1082985](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082985.jpg&q=75)
+![P1082985](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082985.jpg&q=75)
 
 移英港人黃雋亮相《全英一叮》 寄語放遠目光：我們有很多可能
 
@@ -3308,7 +3308,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 保安局及律政司今日向立法會 提交文件 ，建議在《維護國家安全條例》第110條中訂立多項附屬法例，並建議根據第42條，宣布國安公署劃為禁地，有關修訂將進行「先訂立，後審議」程序。當局提出的立法修訂，包括：
 
-![20250512 law ig](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2F20250512_LAW_IG.png&q=75)
+![20250512 law ig](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2F20250512_LAW_IG.png&q=75)
 
 當局建議在附屬法例加入條文，描述國安委及其秘書處在落實國安公署工作的監督指導角色。當中包括，國安委有權對是否涉及國家安全問題作出判斷和決定，工作訊息不予公開；國安委作出的決定不受司法覆核，具有可執行的法律效力；香港特區任何機構、組織、個人均不得干涉國安委的工作，應當尊重並執行國安委的決定。
 
@@ -3362,7 +3362,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 ![Moon man production international trailer of songs of slow burning earth directed by olha zhurba rd1xduyb ju 1280x720 1m12s](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fmoon-man-production-International-trailer-of-Songs-of-Slow-Burning-Earth-directed-by-Olha-Zhurba-Rd1XdUyB_JU-1280x720-1m12s.png&q=75)
 
-![Songsofslowburningearth main 13 2](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FSongsOfSlowBurningEarth_MAIN_13-2.jpg&q=75)
+![Songsofslowburningearth main 13 2](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FSongsOfSlowBurningEarth_MAIN_13-2.jpg&q=75)
 
 她記得有一段日子，她和團隊前往東部小鎮米高拉伊夫（Mykolaiv）的一個麵包工廠拍攝，那個地方非常接近俄軍，屬於火砲的射程範圍內，而該款火砲是在陸地上使用，沒有空中防禦系統可以阻截得到，是不可預測的。無論是白天或晚上，隨時都有火砲或無人機攻擊，所以當時他們長期處於高壓狀態。
 
@@ -3372,7 +3372,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 有時候，他們也會餵一些流浪動物。有一次在夏爾奇夫（Kharkiv），有隻貓貓向她走近，她跟著上前，就差那麼一點點，她幾乎碰到一枚手榴彈：「我瞬間意識到，那是一枚落在平民住宅的手榴彈，這枚手榴彈竟放在如此難以預測的地方，我非常震驚。」
 
-![P1082070](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082070.jpg&q=75)
+![P1082070](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082070.jpg&q=75)
 
 她說：「這些小地雷就像『禮物』一樣無處不在。你要非常小心，因為俄軍停留這些地區很長時間，到處都留下了這樣的『禮物』。我將手榴彈的照片拿給村內的礦工看，問他如果我碰到會怎樣？對方說，我就會變成碎片。你永遠不會知道自己會死在哪些隱藏的東西裏。」
 
@@ -3412,7 +3412,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 其實這幾年她都有走入校園，擔當浸會大學電影學院表演系的講師，每當談起新一代，她立即又很有信心、很肯定地說：「我們有很多很出色的戲劇工作者，我們絕對有能力將香港的戲劇發展得更加好。」
 
-![P1082405](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082405.jpg&q=75)
+![P1082405](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082405.jpg&q=75)
 
 這令她想起，這晚看見的每一張面孔。「無論是剛剛畢業的、年青的、像我做了三十多年的、甚至如祿叔大半世人奉獻給戲劇的、還是我的老師前輩們，他們都是用了畢生的精力，對於戲劇的專業和堅持，令香港戲劇一直發展至今，我們不要辜負他們的付出，我們要好好保護、守護這塊土壤。」
 
@@ -3440,7 +3440,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 「只要我們精神仍然在，我們一定找個機會、找個地方，讓你們盡情說出你們的感言，將你們的心願、理想、信念，盡量透露出來，這是我們香港的未來，這是我們香港的文化產業。」劇協會長馮祿德在頒獎禮尾聲，字字鏗鏘說出這番話，台下人們叫聲讚好，熱淚盈眶。
 
-![P1082190](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082190.jpg&q=75)
+![P1082190](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082190.jpg&q=75)
 
 不獲康文署借場、不獲藝發局資助、更被剔除選民資格的第33屆香港舞台劇獎，星期一晚以「The show must go on」為主題，在灣仔Pier 1929舉行。在頒獎禮尾聲，馮祿德走上舞台，他說：「今晚我們見到戲劇的未來，愈來愈多後生好有創意、好多製作，我們香港戲劇已經有相當的成就，但我們相信仍會有進一步的成就。」
 
@@ -3454,7 +3454,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 他說：「風車草不是很多資源，或者很多資助的劇團，但我們很努力，我們真的很努力，我們努力是來自很愛香港的劇場，我們很想去講我們想講的故仔，我們每一次謝幕都會講，希望大家會繼續支持香港的劇場和舞台劇作品，每一個劇場和每一個舞台劇作品，只要你們繼續支持，我們會繼續講我們應該講的故事，多謝各位！劇場見！I Love You All！」
 
-![P1082344](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082344.jpg&q=75)
+![P1082344](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082344.jpg&q=75)
 
 梁祖堯亦憑《Di-Dar》奪喜鬧劇最佳男主角，他在台上聲淚俱下說：「有無提名都好開心，因為我們很愛這個行業，行了很多很多很難行的路，但我們會繼續堅持下去，無嘢阻到我們！我們想講嘅嘢，我們會用力去講，會用智慧去講。我們會繼續去愛我們的城市，繼續愛大家！」
 
@@ -3486,7 +3486,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 他得獎後受訪，認為YouTube的創作自由度比現實大，這次獲獎顯示戲協的接受程度大、包容能力很高。他說，很多創作靈感都是來自「地獄梗」、多些留意身邊的事。作為一個創作人，他坦誠自己近年收斂了，以往很多作品是社會時事話題、有批判意味重，如今轉向搞笑風格、幽默方向，對創作人來說，是一個課題。
 
-![P1082292](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082292.jpg&q=75)
+![P1082292](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082292.jpg&q=75)
 
 ![P1082453](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082453.jpg&q=75)
 
@@ -3500,7 +3500,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 劇協指，香港舞台劇獎自1992年創辦，為業界盛事，本屆頒獎禮雖繼續未能獲藝發局資助及康文署的場地贊助，但劇協仍肩負使命堅持舉行，而今屆候選者數目更是歷史新高。
 
-![P1082408](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082408.jpg&q=75)
+![P1082408](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082408.jpg&q=75)
 
 最佳製作：《Di-Dar》風車草劇團 監製：湯駿業
 
@@ -3810,7 +3810,7 @@ A post shared by 你好，我來自香港，我叫阿強 (@iam_error505)
 
 他形容那段經歷有點孤獨，但他不斷告訴自己：「我可以的，我做到的，不要害怕，就像很多移英港人一樣，想盡辦法克服困難。」幾年前，他經BNO簽證來到英國，誰想到一步一步走，可以登上《全英一叮》，向眾人分享自己喜歡的雜技，向世界訴說自己來自香港。他想勉勵港人：「只要努力，把目光放遠，我們有很多可能的。」
 
-![Jimmy ig](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FJimmy_IG.png&q=75)
+![Jimmy ig](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FJimmy_IG.png&q=75)
 
 「我來自香港，但如今身在倫敦。」這句話出現在《全英一叮》的節目當中。
 
@@ -3908,7 +3908,7 @@ Hair: Lupus Chui @Orient4
 
 另一巴勒斯坦導演巴素說：「我們從奧斯卡回來後，每一天都遭遇襲擊。可能是他們對我們拍這部電影的報復，感覺就像是一種懲罰。」
 
-![97th oscars, academy awards](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F03%2F97_TC_0487.jpg&q=75)
+![97th oscars, academy awards](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F03%2F97_TC_0487.jpg&q=75)
 
 ![97th oscars, academy awards](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F03%2F97_TC_0850.jpg&q=75)
 
@@ -4140,7 +4140,7 @@ Hair: Lupus Chui @Orient4
 
 ![0025](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F02%2F0025.png&q=75)
 
-![0014](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F02%2F0014.png&q=75)
+![0014](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F02%2F0014.png&q=75)
 
 翻查處方在2022年的服務標準承諾，一般申請電檢的程序，申請人要將影片送到電影、報刊及物品管理辦事處，處方需時大約七個工作日，才能確定是否接納申請，為影片編排檢查檔期，之後會在大約八個工作日內，將影片評級決定通知申請人。簡單來說，即是說一般會在十五日內完成整個電檢申請。
 
@@ -4208,7 +4208,7 @@ Hair: Lupus Chui @Orient4
 
 她由以前會懷緬過去的好成績，到突然接受了自己的不足。「四徑的失敗，連同新賽季的表現不好，跑步時間慢了很多，讓我要學習謙虛，清楚了解自己的選擇，如果我選擇了工作，別人選擇了練跑，別人取得好成績，是天經地義的，我又不是天才。」
 
-![31](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F02%2F31.jpg&q=75)
+![31](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F02%2F31.jpg&q=75)
 
 自幼在大圍公屋長大，就讀大角嘴的小學和中學，她形容「細個無樣嘢叻」，自己不是讀書的材料，從來都是一個很平庸的人。中七考模擬試，其中兩科還落得全班最尾。
 
