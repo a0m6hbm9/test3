@@ -1,3 +1,13 @@
+## https://youtube.com/shorts/SBhz-oeB68g?si=e8ofPt81uoiIplov
+
+*2026-12-09｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/SBhz-oeB68g?si=e8ofPt81uoiIplov
+
+> 原文出處：[https://youtube.com/shorts/SBhz-oeB68g?si=e8ofPt81uoiIplov](https://cofacts.tw/article/1snqosp5pgin2)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
+
+
+---
 ## Tingyu Chen
 
 *2026-12-09｜Cofacts 真的假的（社群查核資料）*
@@ -1855,13 +1865,3 @@ https://vt.tiktok.com/ZSsKKqdHe/
 透過這個line誤會而認識雖有緣但也怪怪的
 
 > 原文出處：[哈哈😆](https://cofacts.tw/article/2gmz05u07o7pz)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
-
-
----
-## 哈哈哈！比較年輕一點點的時候、這不重要、因爲我不是靠臉吃飯的、我年紀一定比你大、這樣你解惑了吧！
-
-*2026-12-08｜Cofacts 真的假的（社群查核資料）*
-
-哈哈哈！比較年輕一點點的時候、這不重要、因爲我不是靠臉吃飯的、我年紀一定比你大、這樣你解惑了吧！
-
-> 原文出處：[哈哈哈！比較年輕一點點的時候、這不重要、因爲我不是靠臉吃飯的、我年紀一定比你大、這樣你解惑了吧！](https://cofacts.tw/article/wvvy03i48r7i)｜授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）

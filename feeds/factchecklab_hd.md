@@ -82,7 +82,7 @@ X用戶「れみ」於留言貼上另一用戶「スーパーマダオ」（@sup
 
 在Google逆向搜尋圖片，可找到X用戶「Patriot」於2026年11月10日發佈的帖文，附上網傳圖片。 [7] 「Patriot」的意思為「愛國者」，與「Tian Xie」帖文內容吻合，而且該用戶帳號為「_Patriot1776Q_」，與圖片水印吻合。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Patriot.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Patriot.png&q=75)
 
 在Google搜尋「Texas voter registration data」可以找到德州州務卿網站上的2026年11月選民登記數字，可見德州有超過1,904萬名選民，若排除待確認選民（Suspense Voters），則有接近1,728萬名選民。該頁亦列出德州每個縣的已登記選民、待確認選民及非待確認選民數字。[8]根據德州政府的選舉事務網站解釋，待確認選民是指選民登記官不確定其住址的選民。通常在選民登記證、陪審員傳票或其他郵件無法投遞時，選民登記官便會寄出地址確認通知（Notice of Address Confirmation）並把該選民列作待確認狀態。 [9]
 
@@ -1644,7 +1644,7 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F5.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F6.png&q=75)
 
 圖5-6：Instagram用戶「Leigh Coates」帖文及回覆截圖。
 
@@ -1730,7 +1730,7 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 參考「作者」帖文附圖，在X搜尋帳戶「SenRonJohnson」中包含「Dr. Fauci January 2021」的帖文，可找到詹森於2026年8月11日發佈的帖文。 [6] 該帳戶亦於帖文下貼出連結，點擊可見為詹森網站的新聞稿。 [7] 翻查報導，詹森為美國參議院國土安全與政府事務委員會常設調查小組委員會（Senate Homeland Security Permanent Subcommittee on Investigations）主席，在8月6日表示透過美國衛生及公共服務部（The Department of Health and Human Services）取得有關電話記錄。 [8,9]
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-SenRonJohnson.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-SenRonJohnson.png&q=75)
 
 在該篇新聞稿中，可以見到一張青綠色背景白字的圖片，與其帖文附圖相同。根據新聞稿整理的時間線，福奇於2021年1月25日傳出該訊息，提到接種第二劑疫苗後不少人出現的免疫反應「 理論上可能 跟在第一孕期（1st trimester）流產相關」（theorectically could be associated with miscarriage in the 1st trimester），並在2月3日表示「FDA（美國食品及藥物管理局）至今——我們需要小心，但至今未發現跟孕婦相關的危險訊號」（[FDA] have found thus far and we have to be careful but thus far no red flags about that, about pregnant women）。 [10]
 
@@ -1866,7 +1866,7 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 觀察網傳影片可發現其中存在若干可疑細節，包括：
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F6.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F6.jpg&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F7-1.jpg&q=75)
 
@@ -2020,7 +2020,7 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-akirshayashi.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook-------.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook-------.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-xw73370.png&q=75)
 
@@ -2078,7 +2078,7 @@ MyGoPen的報告提到，被編輯的原始影片為《法新社》（AFP）2022
 
 在網傳影片中，電話響起時顯示的字幕為「but our nuclear weapons cannot be bound to only one mission」，但《法新社》的影片中該處沒有「軍官電話響後急忙拿出電話掛斷」的片段，金正恩繼續發言，並沒有暫停及望向後方。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-4-------.jpg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-4-------.jpg&q=75)
 
 進一步查看網傳影片，可發現不合理之處，金正恩轉頭時他的臉突然凹陷（見圖5）。
 
@@ -2112,7 +2112,7 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F2.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F3.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F4.png&q=75)
 
@@ -2130,9 +2130,9 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 在Google搜尋「민주노총 7.15 파업대회」（民主勞總 7月15日 罷工集會）可發現民主勞總的YouTube頻道於2026年7月15日的集會現場直播影片。 [12] 該直播影片第1小時27秒處為韓國金屬工會會長朴相萬（音譯，韓文為박상만）在台上進行演說。 [13] 對比該片段和網傳片段第20秒處右上角的集會現場屏幕畫面，朴相萬的衣著、外觀以及右上角的手語主持均相似。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F7.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F7.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F8.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F8.png&q=75)
 
 圖7-8：YouTube片段第1小時1分4秒與網傳片段第20秒畫面截圖（紅框為Factcheck Lab所加）。
 
@@ -2140,7 +2140,7 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F9.jpg&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=75)
 
 圖9-10：韓國紐西斯通訊社圖片與網傳片段第19秒畫面截圖（紅框為Factcheck Lab所加）。
 
@@ -2172,7 +2172,7 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-siliaome.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-wilsonthewhite.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-wilsonthewhite.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-yeongee1.png&q=75)
 
@@ -2184,7 +2184,7 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-BrandonFalco.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FHive-Detect.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FHive-Detect.png&q=75)
 
 圖4-5：X用戶「BrandonFalco」帖文及「Hive Detect」網頁截圖。
 
@@ -2244,7 +2244,7 @@ Facebook專頁「Manhwa Time Z」的帖文在2026年8月6日早上4時發佈，�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-----1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-wheatjourney.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-wheatjourney.png&q=75)
 
 圖1-3：Threads用戶「朱承鎧」、Facebook用戶「張嘉文」及Instagram用戶「自然健康麥子之路」帖文截圖。
 
@@ -2302,7 +2302,7 @@ Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-101bio.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-aninraelccc.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-aninraelccc.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook----.png&q=75)
 
@@ -2436,7 +2436,7 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 
 在百度識圖逆向搜尋影片截圖，可發現類似內容同樣最早於2021年7月21日在網絡流傳，例如2021年7月21日抖音用戶「福派麻椒鸡，」發佈的影片以及微博用戶「周大静同学」發佈的帖文附圖。這些影象都是靜態圖片，而非雨中的影片。 [6,7]
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-6-------.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-6-------.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-7-------.png&q=75)
 
@@ -2588,7 +2588,7 @@ Facebook專頁「中華微視」於2026年6月26日發佈另一建築物倒塌�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F2.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F3.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F3.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F4.png&q=75)
 
@@ -2608,7 +2608,7 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F7.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F8.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F8.png&q=75)
 
 圖7-8：Google地圖截圖和網傳片段截圖（紅框為Factcheck Lab所加）
 
@@ -2622,9 +2622,9 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 使用Google逆向搜尋片段截圖，可發現YouTube頻道「Apung Pinung Plays」發佈於2023年9月24日的影片。 [13] 經比對，YouTube影片顯示畫面更完整且清晰，片段二截取自該影片約第5至19秒處。結合影片標題和簡介可知，這是一款名為《Teardown》的遊戲中模擬地震的畫面。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F10.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F10.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F11.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F11.png&q=75)
 
 圖10-11：YouTube頻道「Apung Pinung Plays」影片和網傳片段截圖。
 
@@ -2770,7 +2770,7 @@ Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-thomas.c.1984.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-god_bless_america0.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-god_bless_america0.png&q=75)
 
 圖1-3：Threads用戶「IDS」、「Thomas」及「#TRUCK _ BEST TRUCKS」帖文截圖。
 
@@ -2978,7 +2978,7 @@ Facebook專頁「全民起義 改朝換代」於6月6日發佈相同片段，同
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F3-1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F4-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F4-1.png&q=75)
 
 圖1-4：Threads用戶「David Chou」、「Dexter NG」、Facebook專頁「全民起義 改朝換代」和X用戶「郑敏」帖文截圖。
 
@@ -3206,7 +3206,7 @@ Threads用戶「時間小偷」的圖片中顯示「@varo_magazine」，在Googl
 
 使用Google逆向搜尋網傳圖片，可發現TikTok用戶「fintoonstory」發佈於5月23日的影片，畫面與網傳圖片相似。 [9] 惟影片出現可疑畫面，如大象行走期間出現第五隻腿又消失，影片亦被TikTok標註為包含AI生成媒體。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6.png&q=75)
 
 Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈於2026年5月22日的泰語帖文，帖文附上兩張大象圖片，其中一張與網傳圖片相似，但顯示更多畫面亦更為清晰。 [10] 使用Google翻譯理解帖文，內容為「猜猜是誰？」並附上「#小象」和「#AI」的標籤。 [11]
 
@@ -3246,7 +3246,7 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-_effortgogo_.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-weimachou.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-weimachou.png&q=75)
 
 圖1-3：Threads用戶「Sensei聲賒🇭🇰」、「正能量小語」及「Weima Chou」帖文截圖。
 
@@ -3274,7 +3274,7 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20251217.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20251228.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20251228.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20260524.png&q=75)
 
@@ -3320,7 +3320,7 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 同一圖片亦在Facebook上流傳，用戶「暴將軍」於5月28日發佈該張圖片，表示「印度現在正執行高溫殺菌模式」，又指圖中灰色部分為60度。帖文獲得976個讚好、124個留言及828次分享。 [7]
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-rabbit_3961847386.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-rabbit_3961847386.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-tachibananosuke.png&q=75)
 
@@ -3844,7 +3844,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FX-JoshHall2024-profile.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FX-JoshHall2024.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FX-JoshHall2024.png&q=75)
 
 圖4-5：X用戶「Joshua Hall」主頁及帖文截圖。
 
@@ -4038,7 +4038,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 《衛報》影片簡介提到，片段為金正恩在2019年朝鮮新年致辭上談論全面無核化。根據《衛報》提供的英文字幕，影片第28秒至1分18秒間金正恩發言內容如下，並未提及伊朗：
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F4-2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F4-2.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F5.jpg&q=75)
 
@@ -4328,7 +4328,7 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F1.png&q=75)
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F2.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F2.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F3.png&q=75)
 
@@ -4346,7 +4346,7 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 「HK AI Studio」的帳戶簡介稱「用 AI 重新演繹港澳日台中的荒誕與日常」及「以誇張映照真實，以影像迫人思考」，顯示其帳戶內容以AI生成。該用戶曾發佈多段超現實影片，例如巴士使用安全帶倒掛乘客及懸掛兒童、慈禧太后隨著賀年歌曲跳舞等。 [7,8]
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F6.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F6.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F7.png&q=75)
 
@@ -5550,7 +5550,7 @@ Facebook用戶「Ng Hok Fai」、「Kok Keong Chong」和「全景」於2026年2
 
 Google搜尋結果中的第4頁可發現Harald Seiwert藝術項目「Cumrades」的網站，使用Wayback Machine可檢視該網站2012年的版本。簡介顯示，「Cumrades」是一組有關男同性戀者的裸體藝術作品，通過篩選模特、拍攝照片再進行後期處理而製成。 [17,18] 點擊年滿18歲的同意按鈕後可瀏覽該項目的所有作品，第一頁即為網傳的雞肉圖片，未有加上黑色方塊，同樣有水印顯示Harald Seiwert的名字，惟位置及年份有別。 [19]
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F12-1.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F12-1.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F13.png&q=75)
 
@@ -5560,7 +5560,7 @@ Google搜尋結果中的第4頁可發現Harald Seiwert藝術項目「Cumrades」
 
 該網站下方附有「Cumrades」項目同名書籍的出版社頁面連結 [20] ，該書在購物網站Amazon亦有售，簡介顯示出版日期為2004年。 [21]
 
-![圖片](https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F15.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F15.png&q=75)
 
 由此可見，該圖片為照片拼貼作品，早已在網上流傳，並非食人場景。
 

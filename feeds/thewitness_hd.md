@@ -568,7 +568,7 @@ X 在錄影會面表示，她不想與被告性交，她亦因被告強行性交
 
 翻查政府的「大埔宏福苑支援服務網頁」，整個屋苑的業權份數為 25,794 份，每個住宅單位佔 12 至 14 份。按此推算投票結果，由政府為收購業權而成立的「收購宏福苑業權有限公司」應該有投票。
 
-![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-19-1024x682.png&q=75)
+![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-19.png&q=75)
 
 ![圖片](https://wsrv.nl/?n=-1&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-08-14.png&q=75)
 

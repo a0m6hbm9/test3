@@ -1,3 +1,23 @@
+## Diana's 'revenge dress' sells for record $8.7 million at auction
+
+*2026-12-09*
+
+The final sale price, which is recorded before taxes, far surpassed the estimated US$150,000 to US$300,000 that Sotheby's expected that the daring off-the-shoulder gown would fetch.
+
+> 原文出處：[Diana's 'revenge dress' sells for record $8.7 million at auction](https://www.abc.net.au/news/2026-12-10/diana-revenge-dress-record-auction/107482126)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
+## Andrew Tate charged with four child sex offences in UK relating to 15yo girl
+
+*2026-12-09｜Riley Stuart*
+
+Prosecutors are seeking to extradite the manosphere influencer from Miami to the UK, where he now faces a total of 46 criminal charges, including 10 counts of rape.
+
+> 原文出處：[Andrew Tate charged with four child sex offences in UK relating to 15yo girl](https://www.abc.net.au/news/2026-12-10/andrew-tate-charged-with-four-child-sex-offences-in-uk/107482082)｜授權：版權屬澳洲廣播公司（ABC）及公眾
+
+
+---
 ## Houthi drones repeatedly target Saudi skyscrapers in Riyadh
 
 *2026-12-09*
@@ -20,7 +40,7 @@ Iran has shutdown its government amid energy supply concerns, as the US claims t
 ---
 ## Israeli ultra-Orthodox party gives support to Netanyahu rival Eisenkot
 
-*2026-12-09*
+*2026-12-09｜Matthew Doran and Matthew Doran*
 
 The support of the United Torah Judaism faction lends extra support to Gadi Eisenkot in his bid to oust Benjamin Netanyahu from the prime ministership.
 
@@ -225,23 +245,3 @@ A man who found part of Marilyn Wallman's skull and used it as an ashtray apolog
 The former Gold Coast councillor told emergency services he "choked" his stepfather Robert Lumsden in a Triple Zero call and police body cam vision played to the jury in his murder trial.
 
 > 原文出處：[Ryan Bayldon-Lumsden's Triple Zero call played in murder trial](https://www.abc.net.au/news/2026-12-09/ryan-bayldon-lumsden-trial-hears-triple-zero-police-video/107478610)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## Woolworths shoppers distressed with accessibility options cut off after hack
-
-*2026-12-09｜Zena Chamas, Elissa Fitzgerald, and Hanan Dervisevic*
-
-The Woolworths data breach leaves survivors of domestic violence and mobility-impaired customers scrambling in the lead-up to Christmas, after the supermarket halted its online services following a cyber attack.
-
-> 原文出處：[Woolworths shoppers distressed with accessibility options cut off after hack](https://www.abc.net.au/news/2026-12-09/australians-caught-fallout-woolworths-cyber-hack-online-shopping/107478938)｜授權：版權屬澳洲廣播公司（ABC）及公眾
-
-
----
-## One Nation scraps for Victoria's final seats after wanting to govern
-
-*2026-12-09｜Coco Veldkamp*
-
-One Nation headed into the Victorian election wanting to govern. It has since secured one seat and leads in the race for two others.
-
-> 原文出處：[One Nation scraps for Victoria's final seats after wanting to govern](https://www.abc.net.au/news/2026-12-09/one-nation-eureka-candidate-victorian-election/107478560)｜授權：版權屬澳洲廣播公司（ABC）及公眾

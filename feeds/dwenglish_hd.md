@@ -1,8 +1,28 @@
+## EU announces economic protection measures
+
+*2026-12-09*
+
+Although not mentioned by name, China appears to be the target of a package of European Union economic protection proposals. The EU insists that it is "not seeking revenge" on anybody and is merely looking to diversify.
+
+> 原文出處：[EU announces economic protection measures](https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
+## AfD government in Saxony-Anhalt: How far-right is it?
+
+*2026-12-09*
+
+The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past.
+
+> 原文出處：[AfD government in Saxony-Anhalt: How far-right is it?](https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
+
+
+---
 ## Nigeria: Can technology deliver credible 2027 elections?
 
 *2026-12-09*
 
-As Nigeria prepares for general elections, new digital tools promise greater transparency and independent oversight. But can they rebuild public trust in an electoral process plagued by questions of credibility?
+As Nigeria prepares for general elections, new digital tools promise greater transparency and independent oversight. But can they help to rebuild public trust in an electoral process plagued by questions of credibility?
 
 > 原文出處：[Nigeria: Can technology deliver credible 2027 elections?](https://www.dw.com/en/nigeria-can-technology-deliver-credible-2027-elections/a-80182649?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
@@ -185,16 +205,6 @@ A Russian social media channel has leaked documents on Senegal's military cooper
 Reports of a complete breakdown in the Russia-North Korea relationship may be overblown, but changes on the battlefield in Ukraine mean the alliance might hold less appeal.
 
 > 原文出處：[Are Russia and North Korea no longer partners?](https://www.dw.com/en/are-russia-and-north-korea-no-longer-partners/a-80170149?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Germany treads carefully in 'de-risking' China partnership
-
-*2026-12-08*
-
-For Europe and Germany, China is a critical, but risky, trade and technology partner. A delicate balancing act is underway between protecting markets and not pushing Chinese partners too hard.
-
-> 原文出處：[Germany treads carefully in 'de-risking' China partnership](https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---
@@ -915,16 +925,6 @@ German courts are being overwhelmed by AI-generated lawsuits, many riddled with 
 Azerbaijani opposition leader Ali Karimli has been in prison since November 2025. Authorities accuse him of attempting to seize power by force, but human rights groups say his prosecution is politically motivated.
 
 > 原文出處：[Azerbaijan's opposition leader Ali Karimli: A year behind bars](https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
-
-
----
-## Ukraine's expertise comes in handy for international drone alliances
-
-*2026-11-28*
-
-Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.
-
-> 原文出處：[Ukraine's expertise comes in handy for international drone alliances](https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-rdf)｜授權：版權屬德國之聲（Deutsche Welle）及公眾
 
 
 ---

@@ -1,20 +1,30 @@
-## Burnham refuses to rule out options including household levy to fund
+## Authorities warn adding BBC levy to council tax could see non-payment rise
 
 *2026-12-09*
 
 The prime minister was asked about adding a charge to utility bills or streaming subscriptions, to replace the licence fee.
 
-> 原文出處：[Burnham refuses to rule out options including household levy to fund](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Authorities warn adding BBC levy to council tax could see non-payment rise](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
-## Andrew Tate charged in UK with sexual offences against a child
+## Andrew Tate charged in UK with sexual activity with a child
 
 *2026-12-09*
 
 Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.
 
-> 原文出處：[Andrew Tate charged in UK with sexual offences against a child](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Andrew Tate charged in UK with sexual activity with a child](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## National Insurance numbers stolen in Hargreaves Lansdown cyber attack
+
+*2026-12-09*
+
+Other personal information including names and dates of birth have been compromised in the incident.
+
+> 原文出處：[National Insurance numbers stolen in Hargreaves Lansdown cyber attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -28,6 +38,16 @@ Kiran Kaur was detained under immigration powers after she was released early fr
 
 
 ---
+## Watch the moment iconic dress sells
+
+*2026-12-09*
+
+The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.
+
+> 原文出處：[Watch the moment iconic dress sells](https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
 ## Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party
 
 *2026-12-09*
@@ -35,6 +55,16 @@ Kiran Kaur was detained under immigration powers after she was released early fr
 The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.
 
 > 原文出處：[Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party](https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Germany's Merz heavily criticised as far-right AfD takes charge in eastern state
+
+*2026-12-09*
+
+Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.
+
+> 原文出處：[Germany's Merz heavily criticised as far-right AfD takes charge in eastern state](https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -58,26 +88,6 @@ Iranian leaders have warned people that this winter will be worse because of US 
 
 
 ---
-## Germany's Merz heavily criticised as far-right AfD takes charge in eastern state
-
-*2026-12-09*
-
-Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.
-
-> 原文出處：[Germany's Merz heavily criticised as far-right AfD takes charge in eastern state](https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Burnham's Man City disclosures held up by fears of missing meetings
-
-*2026-12-09*
-
-Concerns that some of the PM's dealings with the club were still missing has delayed publication.
-
-> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
 ## Boy, 14, denied mental health support before committing murder
 
 *2026-12-09*
@@ -88,13 +98,13 @@ A review finds bodies do not always work as closely as they should in dealing wi
 
 
 ---
-## Boulder blown up above Rest and Be Thankful road
+## Decade of acrimony spills out at chaotic Fury-AJ news conference
 
 *2026-12-09*
 
-Bear Scotland carried out the controlled blast after the rock was left in a "perilous position" following landslides.
+A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.
 
-> 原文出處：[Boulder blown up above Rest and Be Thankful road](https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Decade of acrimony spills out at chaotic Fury-AJ news conference](https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -168,13 +178,23 @@ English Heritage will allow couples to book legal civil ceremonies at the site f
 
 
 ---
-## Watch: Riyadh skyscraper hit by Houthi projectile
+## Burnham's Man City disclosures held up by fears of missing meetings
 
 *2026-12-09*
 
-At least 13 people have been injured after one of the tallest skyscrapers in the Saudi capital, Riyadh, was damaged in an attack by Yemen's Houthi movement, authorities say.
+Concerns that some of the PM's dealings with the club were still missing has delayed publication.
 
-> 原文出處：[Watch: Riyadh skyscraper hit by Houthi projectile](https://www.bbc.co.uk/news/videos/cklyeppjgjzlo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Burnham's Man City disclosures held up by fears of missing meetings](https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Elephant grave offers rare glimpse into life of early humans
+
+*2026-12-09*
+
+The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.
+
+> 原文出處：[Elephant grave offers rare glimpse into life of early humans](https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -198,13 +218,13 @@ It comes ahead of the government-commissioned review into the adult care sector,
 
 
 ---
-## Thousands of families to receive £10 a week in Welsh government trial
+## UK government drops JCB from event after claims it sold diggers to Russia
 
 *2026-12-09*
 
-The Welsh government wants to offer the money to the parents of 15,000 children aged under six.
+The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.
 
-> 原文出處：[Thousands of families to receive £10 a week in Welsh government trial](https://www.bbc.co.uk/news/articles/c6n90pp09jx0o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[UK government drops JCB from event after claims it sold diggers to Russia](https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -225,16 +245,6 @@ Three teenagers appear in court charged over the death of a woman hit by a piece
 Mike Humphreys had been in an induced coma after being hit by a motorbike while running the length of South America for charity.
 
 > 原文出處：[I'm awake, says British endurance runner injured in Colombia crash](https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Ex-Aston Villa goalkeeper Martinez says Birmingham is 'ugly' and like a 'cemetery'
-
-*2026-12-09*
-
-Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a "cemetery" as he compares the city to London.
-
-> 原文出處：[Ex-Aston Villa goalkeeper Martinez says Birmingham is 'ugly' and like a 'cemetery'](https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -268,23 +278,13 @@ Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for
 
 
 ---
-## Boos for Australia captain Cummins as Clayton makes century on debut
+## Norwich boss Clement diagnosed with cancer
 
 *2026-12-09*
 
-Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.
+Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and will take an extended period of leave from the Championship club.
 
-> 原文出處：[Boos for Australia captain Cummins as Clayton makes century on debut](https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
-
-
----
-## Eriksen retires months after collapsing on pitch for second time
-
-*2026-12-09*
-
-Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.
-
-> 原文出處：[Eriksen retires months after collapsing on pitch for second time](https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Norwich boss Clement diagnosed with cancer](https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -298,13 +298,23 @@ England dismiss a Cricket South Africa XI for 52 but familiar batting errors pre
 
 
 ---
-## Concern or defiance? Man City fans' verdict on the club they love
+## Why the Man City scandal has been met by wall of silence in Abu Dhabi
 
 *2026-12-09*
 
-How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.
+The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.
 
-> 原文出處：[Concern or defiance? Man City fans' verdict on the club they love](https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[Why the Man City scandal has been met by wall of silence in Abu Dhabi](https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+
+
+---
+## Eriksen retires months after collapsing on pitch for second time
+
+*2026-12-09*
+
+Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.
+
+> 原文出處：[Eriksen retires months after collapsing on pitch for second time](https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
 
 
 ---
@@ -318,10 +328,10 @@ Charlotte Caslick, an Olympic gold medallist and two-time Sevens player of the y
 
 
 ---
-## What xG tells us about how well Premier League teams are playing
+## The 'Scottish Messi' on verge of leading team to MLS Cup final
 
 *2026-12-09*
 
-Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out.
+Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?
 
-> 原文出處：[What xG tells us about how well Premier League teams are playing](https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
+> 原文出處：[The 'Scottish Messi' on verge of leading team to MLS Cup final](https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss)｜授權：版權屬英國廣播公司（BBC）及公眾
